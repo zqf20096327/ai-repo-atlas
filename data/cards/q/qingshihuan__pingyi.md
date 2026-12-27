@@ -1,6 +1,6 @@
 # qingshihuan/pingyi
 
-⭐ 18 · C# · MIT · 推送 2026-12-26 · [GitHub](https://github.com/qingshihuan/pingyi) · 个人维护 · 中文 README
+⭐ 18 · C# · MIT · 推送 2026-12-27 · [GitHub](https://github.com/qingshihuan/pingyi) · 个人维护 · 中文 README
 
 **Windows/Ubuntu 桌面截图工具：本地大模型识字、翻译与朗读**
 

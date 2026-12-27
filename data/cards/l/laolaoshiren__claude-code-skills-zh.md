@@ -1,10 +1,10 @@
 # laolaoshiren/claude-code-skills-zh
 
-⭐ 950 · Python · MIT · 推送 2026-12-26 · [GitHub](https://github.com/laolaoshiren/claude-code-skills-zh) · [官网](https://claude-skills.bt199.com/) · 个人维护 · 中文 README
+⭐ 952 · Python · MIT · 推送 2026-12-27 · [GitHub](https://github.com/laolaoshiren/claude-code-skills-zh) · [官网](https://claude-skills.bt199.com/) · 个人维护 · 中文 README
 
-**面向中文开发者的 Claude Code Skills 精选清单与原创中文技能库**
+**面向中文开发者的 AI 编程技能精选集与 24 个原创中文技能库**
 
-一个 awesome 型技能策展仓库：收录并人工核验 492+ 个 Claude Code / Codex / Cursor / Gemini CLI 可用的 SKILL.md 技能资源，按热门、中文专属、自媒体运营、开发效率、内容创作、学术科研、AI Agent、金融商业等 8 类组织，附官网交互筛选与 21 个项目的中文深度指南。同时自带 24 个 MIT 许可的原创中文技能（代码审查、省 Token 模式、SKILL.md 汉化体检、README 生成等），通过 Claude Code 插件市场、npx skills CLI、git clone 或 ZIP 镜像安装。
+面向中文开发者的 Claude Code / Codex / Cursor / Gemini CLI 技能精选清单：收录 452+ 经人工核验的第三方技能资源，按 8 大分类组织（含公众号/小红书/飞书/企微等场景），并为 21 个高关注项目提供中文实战指南。仓库自身提供 24 个 MIT 许可的原创中文技能（代码审查、防过度工程纪律、英文 Skill 汉化体检等），通过 /plugin marketplace、npx skills CLI、git clone 复制到客户端技能目录或 ZIP 下载安装，兼容标准 SKILL.md 格式。
 
 ## 筛选速览
 
@@ -20,25 +20,25 @@
 
 ## 能力要点
 
-- 492+ 经人工核验真实资产与许可的第三方技能条目
-- 24 个仓库独有的原创中文技能（MIT 许可，附中文详解页）
-- 提供 Claude Code / Codex / Cursor / Gemini CLI / OpenClaw 的跨工具安装路径表
-- skill-translator 可将英文 SKILL.md 无损转中文触发版并做安全预检
+- 收录 452+ 经人工核验真实资产与许可的第三方技能条目
+- 24 个本仓库独有的 MIT 开源原创中文技能
+- 兼容 Claude Code / Codex / Cursor / Gemini CLI / OpenClaw 的 SKILL.md 技能目录规范
+- 支持 /plugin marketplace、npx skills、git clone、ZIP 下载多种安装方式
 
 ## 适用场景
 
-- 为 Claude Code / Cursor 等 CLI Agent 快速挑选并安装技能
-- 把高星英文技能汉化为中文触发版本
-- 找公众号 / 小红书 / 飞书办公自动化相关技能
-- 接手陌生代码库时用目录树与架构图类技能先摸清结构
+- 为 Claude Code 按场景挑选并一键安装中文技能
+- 将高星英文 SKILL.md 汉化为中文触发版并做安全体检
+- 提交 PR 前用 zh-code-reviewer 做分级中文代码审查
+- 获取海外 AI 编程项目的中文上手指南
 
 ## 场景标签
 
-`精选清单` · 领域:学习与行业
+`精选清单` `代码审查` · 领域:编码与开发
 
 ## 证据(README 行号)
 
-> L20: > 🚀 最实用的 Claude Code Skills / Agents / Plugins 合集 | 精选 492+ | 按场景分类 | 复制即装 | 持续更新
+> L20: > 🚀 最实用的 Claude Code Skills / Agents / Plugins 合集 | 精选 495+ | 按场景分类 | 复制即装 | 持续更新
 > L122: ## 🎁 原创中文技能（24 个 · 本仓库独有）
 > L288: > **怎么读这份列表**：每条均经人工核验真实可复用资产与开源许可后收录，优先写清「对中文用户有什么用」及前置风险边界。带 **🇨🇳** 标记的项目提供中文文档或中文官网；下方已将「🌏 中文专属」默认展开，其余 7 类一键展开
 
@@ -56,4 +56,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-26 · 置信度 mid · 依据 README sha `e1fafba08c0f` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-27 · 置信度 mid · 依据 README sha `0679ce30e50e` · [字段定义](../../DATASET.md)*

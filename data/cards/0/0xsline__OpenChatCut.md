@@ -1,6 +1,6 @@
 # 0xsline/OpenChatCut
 
-⭐ 3,817 · TypeScript · AGPL-3.0 · 推送 2026-12-25 · [GitHub](https://github.com/0xsline/OpenChatCut) · [官网](https://openchatcut.com) · 个人维护 · 中文 README
+⭐ 3,840 · TypeScript · AGPL-3.0 · 推送 2026-12-25 · [GitHub](https://github.com/0xsline/OpenChatCut) · [官网](https://openchatcut.com) · 个人维护 · 中文 README
 
 **对话式 AI 视频编辑器：Agent 与多轨时间线协同的本地项目编辑**
 

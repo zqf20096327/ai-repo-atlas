@@ -1,6 +1,6 @@
 # gabe-santana/corollary
 
-⭐ 19 · Python · MIT · 推送 2026-11-01 · [GitHub](https://github.com/gabe-santana/corollary) · [官网](https://pypi.org/project/corollary) · 个人维护
+⭐ 20 · Python · MIT · 推送 2026-11-01 · [GitHub](https://github.com/gabe-santana/corollary) · [官网](https://pypi.org/project/corollary) · 个人维护
 
 **以信念为状态单元的 LLM agent 运行时：事实修正自动级联更新结论**
 

@@ -1,6 +1,6 @@
 # binkljinokef/strix
 
-⭐ 558 · Python · NOASSERTION · 推送 2026-12-25 · [GitHub](https://github.com/binkljinokef/strix) · [官网](https://binkljinokef.github.io/strix/) · 个人维护
+⭐ 558 · Python · NOASSERTION · 推送 2026-12-27 · [GitHub](https://github.com/binkljinokef/strix) · [官网](https://binkljinokef.github.io/strix/) · 个人维护
 
 **开源 AI 渗透测试 CLI：扫描并验证应用漏洞**
 

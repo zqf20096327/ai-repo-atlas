@@ -1,6 +1,6 @@
 # google-deepmind/physics-IQ-benchmark
 
-⭐ 404 · Python · NOASSERTION · 推送 2026-12-23 · [GitHub](https://github.com/google-deepmind/physics-IQ-benchmark) · [官网](https://physics-iq.github.io/) · 组织维护
+⭐ 405 · Python · NOASSERTION · 推送 2026-12-23 · [GitHub](https://github.com/google-deepmind/physics-IQ-benchmark) · [官网](https://physics-iq.github.io/) · 组织维护
 
 **评测视频生成模型物理理解能力的基准数据集与榜单**
 

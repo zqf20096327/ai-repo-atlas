@@ -1,6 +1,6 @@
 # ANSSI-FR/DECODE
 
-⭐ 14 · Python · BSD-3-Clause · 推送 2026-03-07 · [GitHub](https://github.com/ANSSI-FR/DECODE) · 组织维护
+⭐ 19 · Python · BSD-3-Clause · 推送 2026-03-07 · [GitHub](https://github.com/ANSSI-FR/DECODE) · 组织维护
 
 **基于 DFIR-ORC 数据检测 Windows PE 文件异常的取证工具**
 

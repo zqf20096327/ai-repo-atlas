@@ -1,6 +1,6 @@
 # twayst0/phase
 
-⭐ 3 · Rust · MIT · 推送 2026-12-23 · [GitHub](https://github.com/twayst0/phase) · 个人维护 · 中文 README
+⭐ 3 · Rust · MIT · 推送 2026-12-27 · [GitHub](https://github.com/twayst0/phase) · 个人维护 · 中文 README
 
 **让 Windows/Linux/macOS 用户用语音指挥 AI 操作电脑**
 

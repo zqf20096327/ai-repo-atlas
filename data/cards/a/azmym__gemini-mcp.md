@@ -1,6 +1,6 @@
 # azmym/gemini-mcp
 
-⭐ 14 · Python · MIT · 推送 2026-09-22 · [GitHub](https://github.com/azmym/gemini-mcp) · 个人维护
+⭐ 15 · Python · MIT · 推送 2026-09-22 · [GitHub](https://github.com/azmym/gemini-mcp) · 个人维护
 
 **把 Gemini/Imagen/Veo 能力接入 Claude Code 的 MCP server**
 

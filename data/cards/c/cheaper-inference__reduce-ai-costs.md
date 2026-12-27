@@ -1,6 +1,6 @@
 # cheaper-inference/reduce-ai-costs
 
-⭐ 12 · JavaScript · MIT · 推送 2026-12-18 · [GitHub](https://github.com/cheaper-inference/reduce-ai-costs) · [官网](https://www.cheaperinference.com) · 组织维护
+⭐ 23 · JavaScript · MIT · 推送 2026-12-18 · [GitHub](https://github.com/cheaper-inference/reduce-ai-costs) · [官网](https://www.cheaperinference.com) · 组织维护
 
 **本地扫描代码库 LLM 调用并估算切换到 Cheaper Inference 的省钱 CLI**
 

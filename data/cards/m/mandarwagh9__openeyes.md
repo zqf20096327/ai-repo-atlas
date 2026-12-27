@@ -1,6 +1,6 @@
 # mandarwagh9/openeyes
 
-⭐ 101 · Python · Apache-2.0 · 推送 2026-12-14 · [GitHub](https://github.com/mandarwagh9/openeyes) · [官网](https://www.openeyes.cc/) · 个人维护
+⭐ 102 · Python · Apache-2.0 · 推送 2026-12-14 · [GitHub](https://github.com/mandarwagh9/openeyes) · [官网](https://www.openeyes.cc/) · 个人维护
 
 **面向边缘设备的开源机器人视觉框架，实时检测跟踪跟随人**
 

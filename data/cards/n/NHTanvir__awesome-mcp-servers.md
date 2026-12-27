@@ -1,6 +1,6 @@
 # NHTanvir/awesome-mcp-servers
 
-⭐ 3 · Python · CC0-1.0 · 推送 2026-12-25 · [GitHub](https://github.com/NHTanvir/awesome-mcp-servers) · 组织维护
+⭐ 4 · Python · CC0-1.0 · 推送 2026-12-27 · [GitHub](https://github.com/NHTanvir/awesome-mcp-servers) · 组织维护
 
 **每周核验的自托管 MCP 服务器精选清单**
 

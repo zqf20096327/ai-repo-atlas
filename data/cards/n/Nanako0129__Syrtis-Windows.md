@@ -1,6 +1,6 @@
 # Nanako0129/Syrtis-Windows
 
-⭐ 47 · C# · MIT · 推送 2026-12-23 · [GitHub](https://github.com/Nanako0129/Syrtis-Windows) · [官网](https://github.com/Nanako0129/syrtis) · 个人维护 · 中文 README
+⭐ 48 · C# · MIT · 推送 2026-12-23 · [GitHub](https://github.com/Nanako0129/Syrtis-Windows) · [官网](https://github.com/Nanako0129/syrtis) · 个人维护 · 中文 README
 
 **监控 AI 编码 Agent 用量的 Windows 托盘工具**
 

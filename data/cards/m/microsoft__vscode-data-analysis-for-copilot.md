@@ -1,6 +1,6 @@
 # microsoft/vscode-data-analysis-for-copilot
 
-⭐ 56 · TypeScript · MIT · 推送 2026-11-30 · [GitHub](https://github.com/microsoft/vscode-data-analysis-for-copilot) · 组织维护
+⭐ 56 · TypeScript · MIT · 推送 2026-12-27 · [GitHub](https://github.com/microsoft/vscode-data-analysis-for-copilot) · 组织维护
 
 **让 Copilot 代理执行 Python 完成数据分析的 VS Code 扩展**
 

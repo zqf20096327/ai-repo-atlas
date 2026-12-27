@@ -1,6 +1,6 @@
 # bharinosha/deepseek-harness-pojia
 
-⭐ 352 · Python · NOASSERTION · 推送 2026-12-25 · [GitHub](https://github.com/bharinosha/deepseek-harness-pojia) · [官网](https://bharinosha.github.io/deepseek-harness-pojia/) · 个人维护 · 中文 README
+⭐ 352 · Python · NOASSERTION · 推送 2026-12-27 · [GitHub](https://github.com/bharinosha/deepseek-harness-pojia) · [官网](https://bharinosha.github.io/deepseek-harness-pojia/) · 个人维护 · 中文 README
 
 **为 DeepSeek Web/桌面端提供提示词规则预设的一键安装插件**
 

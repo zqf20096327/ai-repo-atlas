@@ -1,6 +1,6 @@
 # inceptionstack/lowkey
 
-⭐ 76 · Shell · Apache-2.0 · 推送 2026-12-19 · [GitHub](https://github.com/inceptionstack/lowkey) · 组织维护
+⭐ 77 · Shell · Apache-2.0 · 推送 2026-12-27 · [GitHub](https://github.com/inceptionstack/lowkey) · 组织维护
 
 **向 AWS 账户部署自托管 AI 编码 Agent 的安装器**
 

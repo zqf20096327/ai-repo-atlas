@@ -1,6 +1,6 @@
 # egotv/open-cascade
 
-⭐ 170 · Python · Apache-2.0 · 推送 2026-12-24 · [GitHub](https://github.com/egotv/open-cascade) · [官网](https://huggingface.co/ego-ai/Gemma-4-31b-Persona-Voice) · 组织维护
+⭐ 171 · Python · Apache-2.0 · 推送 2026-12-24 · [GitHub](https://github.com/egotv/open-cascade) · [官网](https://huggingface.co/ego-ai/Gemma-4-31b-Persona-Voice) · 组织维护
 
 **全本地开源语音对语音通话栈，GPT-Live 的替代方案**
 

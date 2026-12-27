@@ -1,6 +1,6 @@
 # Abdulrahman-khyry/saaluk
 
-⭐ 5 · Python · AGPL-3.0 · 推送 2026-12-26 · [GitHub](https://github.com/Abdulrahman-khyry/saaluk) · [官网](https://saaluk.streamlit.app/) · 个人维护
+⭐ 7 · Python · AGPL-3.0 · 推送 2026-12-27 · [GitHub](https://github.com/Abdulrahman-khyry/saaluk) · [官网](https://saaluk.streamlit.app/) · 个人维护
 
 **127.4M 参数从零训练的阿拉伯古典诗歌生成模型及工具包**
 

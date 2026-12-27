@@ -1,6 +1,6 @@
 # samliew/local-mcp
 
-⭐ 6 · JavaScript · MIT · 推送 2026-12-26 · [GitHub](https://github.com/samliew/local-mcp) · [官网](https://samliew.github.io/local-mcp/) · 个人维护
+⭐ 6 · JavaScript · MIT · 推送 2026-12-27 · [GitHub](https://github.com/samliew/local-mcp) · [官网](https://samliew.github.io/local-mcp/) · 个人维护
 
 **经认证的本地 MCP 网关：把本地能力安全暴露给 AI 客户端**
 

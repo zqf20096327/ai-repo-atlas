@@ -1,6 +1,6 @@
 # phcp-tech/toolmaker-agent
 
-⭐ 92 · Apache-2.0 · 推送 2026-12-23 · [GitHub](https://github.com/phcp-tech/toolmaker-agent) · [官网](https://toolmaker.io) · 组织维护 · 中文 README
+⭐ 92 · Apache-2.0 · 推送 2026-12-27 · [GitHub](https://github.com/phcp-tech/toolmaker-agent) · [官网](https://toolmaker.io) · 组织维护 · 中文 README
 
 **人机协作的 AI SDLC 平台：需求/测试/UML 结构化管理**
 

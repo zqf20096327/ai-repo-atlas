@@ -1,6 +1,6 @@
 # dg1kjd/comfyui-v100-sxm2-minimax-h3
 
-⭐ 14 · Python · GPL-3.0 · 推送 2026-08-14 · [GitHub](https://github.com/dg1kjd/comfyui-v100-sxm2-minimax-h3) · 个人维护
+⭐ 15 · Python · GPL-3.0 · 推送 2026-08-14 · [GitHub](https://github.com/dg1kjd/comfyui-v100-sxm2-minimax-h3) · 个人维护
 
 **ComfyUI 多 GPU 节点：让 MiniMax H3 视频生成在多卡 V100 上并行加速**
 

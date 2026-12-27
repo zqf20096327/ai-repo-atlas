@@ -1,6 +1,6 @@
 # agentfront/enclave
 
-⭐ 10 · TypeScript · Apache-2.0 · 推送 2026-12-26 · [GitHub](https://github.com/agentfront/enclave) · [官网](https://enclave.agentfront.dev) · 组织维护
+⭐ 10 · TypeScript · Apache-2.0 · 推送 2026-12-27 · [GitHub](https://github.com/agentfront/enclave) · [官网](https://enclave.agentfront.dev) · 组织维护
 
 **给 AI agent 生成代码用的 JS 沙箱，安全执行与隔离**
 

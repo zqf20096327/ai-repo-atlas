@@ -1,6 +1,6 @@
 # fls-dev/JARVIS_Admin_Dashboard
 
-⭐ 5 · JavaScript · MIT · 推送 2026-11-18 · [GitHub](https://github.com/fls-dev/JARVIS_Admin_Dashboard) · [官网](https://fls-dev.github.io/JARVIS_Admin_Dashboard/) · 个人维护
+⭐ 6 · JavaScript · MIT · 推送 2026-11-18 · [GitHub](https://github.com/fls-dev/JARVIS_Admin_Dashboard) · [官网](https://fls-dev.github.io/JARVIS_Admin_Dashboard/) · 个人维护
 
 **面向 AI agent 运维面板的开源管理台 HTML 模板（两套）**
 

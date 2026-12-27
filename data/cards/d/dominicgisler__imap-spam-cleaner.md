@@ -1,6 +1,6 @@
 # dominicgisler/imap-spam-cleaner
 
-⭐ 23 · Go · GPL-3.0 · 推送 2026-12-25 · [GitHub](https://github.com/dominicgisler/imap-spam-cleaner) · 个人维护
+⭐ 23 · Go · GPL-3.0 · 推送 2026-12-27 · [GitHub](https://github.com/dominicgisler/imap-spam-cleaner) · 个人维护
 
 **自托管邮件清理工具：用 AI 检测并整理 IMAP 收件箱垃圾邮件**
 

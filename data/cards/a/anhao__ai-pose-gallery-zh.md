@@ -1,6 +1,6 @@
 # anhao/ai-pose-gallery-zh
 
-⭐ 11,312 · TypeScript · MIT · 推送 2026-12-24 · [GitHub](https://github.com/anhao/ai-pose-gallery-zh) · [官网](https://ai-pose-gallery.anhao.app) · 个人维护 · 中文 README
+⭐ 11,930 · TypeScript · MIT · 推送 2026-12-24 · [GitHub](https://github.com/anhao/ai-pose-gallery-zh) · [官网](https://ai-pose-gallery.anhao.app) · 个人维护 · 中文 README
 
 **AI 绘画创作者的中文角色/姿势/服装/人像参考图库与合成台**
 

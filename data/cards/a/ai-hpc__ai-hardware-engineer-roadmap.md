@@ -1,6 +1,6 @@
 # ai-hpc/ai-hardware-engineer-roadmap
 
-⭐ 328 · Python · MIT · 推送 2026-12-26 · [GitHub](https://github.com/ai-hpc/ai-hardware-engineer-roadmap) · [官网](https://ai-hpc.github.io/ai-hardware-engineer-roadmap/) · 组织维护
+⭐ 328 · Python · MIT · 推送 2026-12-27 · [GitHub](https://github.com/ai-hpc/ai-hardware-engineer-roadmap) · [官网](https://ai-hpc.github.io/ai-hardware-engineer-roadmap/) · 组织维护
 
 **面向工程师的 AI 硬件全栈学习路线图与课程集合**
 

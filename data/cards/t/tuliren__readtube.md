@@ -1,6 +1,6 @@
 # tuliren/readtube
 
-⭐ 11 · TypeScript · NOASSERTION · 推送 2026-12-22 · [GitHub](https://github.com/tuliren/readtube) · [官网](https://read.tube) · 个人维护
+⭐ 11 · TypeScript · NOASSERTION · 推送 2026-12-27 · [GitHub](https://github.com/tuliren/readtube) · [官网](https://read.tube) · 个人维护
 
 **把 YouTube 订阅转成可读可搜索的新闻通讯自托管服务**
 

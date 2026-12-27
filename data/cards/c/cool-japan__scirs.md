@@ -1,6 +1,6 @@
 # cool-japan/scirs
 
-⭐ 320 · Rust · Apache-2.0 · 推送 2026-12-26 · [GitHub](https://github.com/cool-japan/scirs) · [官网](https://github.com/cool-japan/scirs) · 组织维护
+⭐ 320 · Rust · Apache-2.0 · 推送 2026-12-27 · [GitHub](https://github.com/cool-japan/scirs) · [官网](https://github.com/cool-japan/scirs) · 组织维护
 
 **给 Rust 用户提供 SciPy 兼容的科学计算与 ML 库**
 

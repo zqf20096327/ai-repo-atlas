@@ -1,6 +1,6 @@
 # whyiyhw/seek
 
-⭐ 24 · Go · MIT · 推送 2026-12-26 · [GitHub](https://github.com/whyiyhw/seek) · [官网](https://seek.whyiyhw.com) · 个人维护 · 中文 README
+⭐ 24 · Go · MIT · 推送 2026-12-27 · [GitHub](https://github.com/whyiyhw/seek) · [官网](https://seek.whyiyhw.com) · 个人维护 · 中文 README
 
 **面向开发者的本地 coding-agent 引擎：脚本/编辑器驱动，单二进制**
 

@@ -1,6 +1,6 @@
 # jidekaixin2dian/fps-tune
 
-⭐ 17 · C# · MIT · 推送 2026-12-26 · [GitHub](https://github.com/jidekaixin2dian/fps-tune) · 个人维护 · 中文 README
+⭐ 17 · C# · MIT · 推送 2026-12-27 · [GitHub](https://github.com/jidekaixin2dian/fps-tune) · 个人维护 · 中文 README
 
 **给 Windows 玩家的系统层帧率调校与实测工具**
 

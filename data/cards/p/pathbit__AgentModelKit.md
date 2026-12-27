@@ -1,6 +1,6 @@
 # pathbit/AgentModelKit
 
-⭐ 4 · JavaScript · MIT · 推送 2026-12-03 · [GitHub](https://github.com/pathbit/AgentModelKit) · [官网](https://www.pathbit.com.br) · 组织维护
+⭐ 4 · JavaScript · MIT · 推送 2026-12-27 · [GitHub](https://github.com/pathbit/AgentModelKit) · [官网](https://www.pathbit.com.br) · 组织维护
 
 **为 OpenCode、VS Code 与 Copilot CLI 配置 AI 模型 provider 的 CLI**
 

@@ -1,6 +1,6 @@
 # Iamsdt/chess
 
-⭐ 38 · TypeScript · AGPL-3.0 · 推送 2026-12-23 · [GitHub](https://github.com/Iamsdt/chess) · [官网](https://iamsdt.github.io/chess/) · 个人维护
+⭐ 39 · TypeScript · AGPL-3.0 · 推送 2026-12-23 · [GitHub](https://github.com/Iamsdt/chess) · [官网](https://iamsdt.github.io/chess/) · 个人维护
 
 **面向国际象棋学习者的浏览器内 AI 教练与引擎分析平台**
 

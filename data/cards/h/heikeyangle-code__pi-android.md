@@ -1,6 +1,6 @@
 # heikeyangle-code/pi-android
 
-⭐ 56 · Kotlin · NOASSERTION · 推送 2026-12-26 · [GitHub](https://github.com/heikeyangle-code/pi-android) · 个人维护 · 中文 README
+⭐ 56 · Kotlin · NOASSERTION · 推送 2026-12-27 · [GitHub](https://github.com/heikeyangle-code/pi-android) · 个人维护 · 中文 README
 
 **面向 Android 开发者的原生 AI 编码代理客户端**
 

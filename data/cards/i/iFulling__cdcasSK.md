@@ -1,6 +1,6 @@
 # iFulling/cdcasSK
 
-⭐ 16 · JavaScript · MIT · 推送 2026-12-02 · [GitHub](https://github.com/iFulling/cdcasSK) · 个人维护 · 中文 README
+⭐ 17 · JavaScript · MIT · 推送 2026-12-02 · [GitHub](https://github.com/iFulling/cdcasSK) · 个人维护 · 中文 README
 
 **英华学堂刷课用户脚本：视频自动播放与考试 AI 搜题**
 

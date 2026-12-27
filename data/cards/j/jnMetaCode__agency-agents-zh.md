@@ -1,6 +1,6 @@
 # jnMetaCode/agency-agents-zh
 
-⭐ 22,956 · Shell · MIT · 推送 2026-12-25 · [GitHub](https://github.com/jnMetaCode/agency-agents-zh) · [官网](https://ao.aiolaola.com/experts) · 个人维护 · 中文 README
+⭐ 22,965 · Shell · MIT · 推送 2026-12-25 · [GitHub](https://github.com/jnMetaCode/agency-agents-zh) · [官网](https://ao.aiolaola.com/experts) · 个人维护 · 中文 README
 
 **为 AI 编程工具提供 328 个即插即用专家角色定义的中文角色库**
 

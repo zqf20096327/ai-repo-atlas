@@ -1,6 +1,6 @@
 # Llama-Recipe-Manager/llama-recipe-manager
 
-⭐ 10 · Svelte · MIT · 推送 2026-12-21 · [GitHub](https://github.com/Llama-Recipe-Manager/llama-recipe-manager) · [官网](https://llama-recipe-manager.github.io) · 个人维护
+⭐ 10 · Svelte · MIT · 推送 2026-12-26 · [GitHub](https://github.com/Llama-Recipe-Manager/llama-recipe-manager) · [官网](https://llama-recipe-manager.github.io) · 个人维护
 
 **管理 llama-server 启动参数的本地桌面启动器**
 

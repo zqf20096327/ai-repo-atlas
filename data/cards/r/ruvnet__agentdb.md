@@ -1,6 +1,6 @@
 # ruvnet/agentdb
 
-⭐ 114 · TypeScript · MIT · 推送 2026-11-11 · [GitHub](https://github.com/ruvnet/agentdb) · [官网](https://ruv.io) · 个人维护
+⭐ 115 · TypeScript · MIT · 推送 2026-11-11 · [GitHub](https://github.com/ruvnet/agentdb) · [官网](https://ruv.io) · 个人维护
 
 **面向 agent 的自学习向量记忆库：单文件存储+HNSW+MCP**
 

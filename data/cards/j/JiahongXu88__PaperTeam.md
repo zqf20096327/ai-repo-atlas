@@ -1,6 +1,6 @@
 # JiahongXu88/PaperTeam
 
-⭐ 79 · TypeScript · MIT · 推送 2026-12-20 · [GitHub](https://github.com/JiahongXu88/PaperTeam) · 个人维护 · 中文 README
+⭐ 78 · TypeScript · MIT · 推送 2026-12-20 · [GitHub](https://github.com/JiahongXu88/PaperTeam) · 个人维护 · 中文 README
 
 **自托管科研写作 AI 工作台：文献检索、证据核验到论文成稿**
 

@@ -1,6 +1,6 @@
 # Kihara777/NixKits
 
-⭐ 29 · Nix · NOASSERTION · 推送 2026-12-26 · [GitHub](https://github.com/Kihara777/NixKits) · 个人维护 · 中文 README
+⭐ 29 · Nix · NOASSERTION · 推送 2026-12-27 · [GitHub](https://github.com/Kihara777/NixKits) · 个人维护 · 中文 README
 
 **Nix/NixOS 用户与 AI 编码助手的软件、补丁与技能合集**
 

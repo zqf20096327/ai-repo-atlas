@@ -1,6 +1,6 @@
 # smyrgeorge/agent-ui
 
-⭐ 32 · Emacs Lisp · GPL-3.0 · 推送 2026-12-25 · [GitHub](https://github.com/smyrgeorge/agent-ui) · 个人维护
+⭐ 32 · Emacs Lisp · GPL-3.0 · 推送 2026-12-27 · [GitHub](https://github.com/smyrgeorge/agent-ui) · 个人维护
 
 **为 Emacs 中编码 agent 提供画布式工作可视化的包**
 

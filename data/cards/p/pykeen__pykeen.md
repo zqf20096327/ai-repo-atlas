@@ -1,6 +1,6 @@
 # pykeen/pykeen
 
-⭐ 2,059 · Python · MIT · 推送 2026-12-22 · [GitHub](https://github.com/pykeen/pykeen) · [官网](https://pykeen.readthedocs.io/en/stable/) · 组织维护
+⭐ 2,060 · Python · MIT · 推送 2026-12-22 · [GitHub](https://github.com/pykeen/pykeen) · [官网](https://pykeen.readthedocs.io/en/stable/) · 组织维护
 
 **面向研究者训练与评估知识图谱嵌入模型的 Python 库**
 

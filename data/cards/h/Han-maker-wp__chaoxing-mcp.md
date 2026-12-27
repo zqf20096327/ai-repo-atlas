@@ -1,6 +1,6 @@
 # Han-maker-wp/chaoxing-mcp
 
-⭐ 23 · Python · MIT · 推送 2026-12-19 · [GitHub](https://github.com/Han-maker-wp/chaoxing-mcp) · 个人维护 · 中文 README
+⭐ 24 · Python · MIT · 推送 2026-12-19 · [GitHub](https://github.com/Han-maker-wp/chaoxing-mcp) · 个人维护 · 中文 README
 
 **给学生的学习通 MCP 服务器：让 AI 助手查询作业与课程**
 

@@ -1,6 +1,6 @@
 # 4R9UN/mcp-kql-server
 
-⭐ 24 · Python · MIT · 推送 2026-08-03 · [GitHub](https://github.com/4R9UN/mcp-kql-server) · 个人维护
+⭐ 24 · Python · MIT · 推送 2026-12-26 · [GitHub](https://github.com/4R9UN/mcp-kql-server) · 个人维护
 
 **面向 Azure Data Explorer 的 MCP 服务器：自然语言生成并执行 KQL 查询**
 

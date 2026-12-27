@@ -1,6 +1,6 @@
 # MHKhan50/humanitarian-needs-triage-agents
 
-⭐ 6 · Python · NOASSERTION · 推送 2026-12-20 · [GitHub](https://github.com/MHKhan50/humanitarian-needs-triage-agents) · 个人维护
+⭐ 8 · Python · NOASSERTION · 推送 2026-12-20 · [GitHub](https://github.com/MHKhan50/humanitarian-needs-triage-agents) · 个人维护
 
 **人道主义需求分诊多智能体研究原型：也门案例+合成请求模拟器**
 

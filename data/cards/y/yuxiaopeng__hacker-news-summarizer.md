@@ -1,6 +1,6 @@
 # yuxiaopeng/hacker-news-summarizer
 
-⭐ 33 · Python · 推送 2026-12-25 · [GitHub](https://github.com/yuxiaopeng/hacker-news-summarizer) · [官网](https://yuxiaopeng.com/hacker-news-summarizer/) · 个人维护 · 中文 README
+⭐ 33 · Python · 推送 2026-12-26 · [GitHub](https://github.com/yuxiaopeng/hacker-news-summarizer) · [官网](https://yuxiaopeng.com/hacker-news-summarizer/) · 个人维护 · 中文 README
 
 **用 Gemini 每日生成 Hacker News Top100 中文摘要**
 

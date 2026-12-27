@@ -1,6 +1,6 @@
 # dorylab/dory
 
-⭐ 411 · TypeScript · Apache-2.0 · 推送 2026-12-26 · [GitHub](https://github.com/dorylab/dory) · [官网](https://getdory.dev) · 组织维护
+⭐ 444 · TypeScript · Apache-2.0 · 推送 2026-12-27 · [GitHub](https://github.com/dorylab/dory) · [官网](https://getdory.dev) · 组织维护
 
 **人与 AI agent 协作的数据分析工作区（SQL 客户端 + 报告生成）**
 

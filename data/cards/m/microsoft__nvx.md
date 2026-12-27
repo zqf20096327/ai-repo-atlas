@@ -1,6 +1,6 @@
 # microsoft/nvx
 
-⭐ 924 · Rust · MIT · 推送 2026-12-23 · [GitHub](https://github.com/microsoft/nvx) · 组织维护
+⭐ 925 · Rust · MIT · 推送 2026-12-23 · [GitHub](https://github.com/microsoft/nvx) · 组织维护
 
 **面向 Agent 工作负载的跨平台微型虚拟机沙箱**
 

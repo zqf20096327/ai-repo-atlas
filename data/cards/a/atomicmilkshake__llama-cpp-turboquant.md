@@ -1,6 +1,6 @@
 # atomicmilkshake/llama-cpp-turboquant
 
-⭐ 59 · C++ · MIT · 推送 2026-07-02 · [GitHub](https://github.com/atomicmilkshake/llama-cpp-turboquant) · [官网](https://huggingface.co/atomicmilkshake/llama-cpp-turboquant-binaries) · 个人维护
+⭐ 60 · C++ · MIT · 推送 2026-07-02 · [GitHub](https://github.com/atomicmilkshake/llama-cpp-turboquant) · [官网](https://huggingface.co/atomicmilkshake/llama-cpp-turboquant-binaries) · 个人维护
 
 **llama.cpp fork：TurboQuant 低比特量化 + TriAttention KV 缓存剪枝**
 

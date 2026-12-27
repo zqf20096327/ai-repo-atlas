@@ -1,6 +1,6 @@
 # leeguooooo/mail-use
 
-⭐ 48 · JavaScript · MIT · 推送 2026-12-25 · [GitHub](https://github.com/leeguooooo/mail-use) · 个人维护 · 中文 README
+⭐ 48 · JavaScript · MIT · 推送 2026-12-27 · [GitHub](https://github.com/leeguooooo/mail-use) · 个人维护 · 中文 README
 
 **给 AI agent 用的邮件 CLI/MCP：读取、搜索、发送与整理邮箱**
 

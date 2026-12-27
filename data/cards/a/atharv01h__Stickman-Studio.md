@@ -1,6 +1,6 @@
 # atharv01h/Stickman-Studio
 
-⭐ 82 · Python · MIT · 推送 2026-12-22 · [GitHub](https://github.com/atharv01h/Stickman-Studio) · [官网](https://stickmanstudio.netlify.app/) · 个人维护
+⭐ 89 · Python · MIT · 推送 2026-12-22 · [GitHub](https://github.com/atharv01h/Stickman-Studio) · [官网](https://stickmanstudio.netlify.app/) · 个人维护
 
 **离线本地运行的火柴人讲解短视频生成编辑器**
 

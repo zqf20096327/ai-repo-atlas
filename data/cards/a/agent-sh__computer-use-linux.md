@@ -1,6 +1,6 @@
 # agent-sh/computer-use-linux
 
-⭐ 1,158 · Rust · MIT · 推送 2026-12-25 · [GitHub](https://github.com/agent-sh/computer-use-linux) · 组织维护
+⭐ 1,171 · Rust · MIT · 推送 2026-12-25 · [GitHub](https://github.com/agent-sh/computer-use-linux) · 组织维护
 
 **给 AI agent 提供 Linux 桌面控制的 MCP 服务器与 CLI**
 

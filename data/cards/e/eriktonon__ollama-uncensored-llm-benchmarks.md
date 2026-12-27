@@ -1,6 +1,6 @@
 # eriktonon/ollama-uncensored-llm-benchmarks
 
-⭐ 25 · Python · Apache-2.0 · 推送 2026-12-26 · [GitHub](https://github.com/eriktonon/ollama-uncensored-llm-benchmarks) · [官网](https://eriktonon.github.io/ollama-uncensored-llm-benchmarks/) · 个人维护
+⭐ 25 · Python · Apache-2.0 · 推送 2026-12-27 · [GitHub](https://github.com/eriktonon/ollama-uncensored-llm-benchmarks) · [官网](https://eriktonon.github.io/ollama-uncensored-llm-benchmarks/) · 个人维护
 
 **52 个去审查化 Ollama 本地模型的基准评测与本地 Agent 配置套件**
 

@@ -1,10 +1,10 @@
 # alikon-art/DeterminFlow
 
-⭐ 1,002 · Python · NOASSERTION · 推送 2026-12-25 · [GitHub](https://github.com/alikon-art/DeterminFlow) · 组织维护 · 中文 README
+⭐ 1,002 · Python · NOASSERTION · 推送 2026-12-27 · [GitHub](https://github.com/alikon-art/DeterminFlow) · 个人维护 · 中文 README
 
-**面向生产的 AI 工作流运行时：编排、校验、恢复复杂流程**
+**给开发者的 AI 工作流运行时：编排、校验并恢复复杂多 Agent 流程**
 
-DeterminFlow 把 LLM、脚本、API 调用与人工审批组织成有版本、可校验、可重试、可恢复的工作流。每个 Agent Node 只读取局部上下文并持有白名单工具，输出经 JSON 解析、修复与定向重试；失败可从任意节点恢复，跨进程重启保留检查点。提供桌面安装包（Windows/macOS）与源码运行两种方式，通过 Plugin 打包分发流程，已在笔枢写作的小说生产链路中使用。许可证为 Sustainable Use License 1.0，商业授权需另行联系。
+DeterminFlow 是一个面向复杂 AI 流程的 Agent 与工作流框架，把 LLM、脚本、外部 API 与数据库操作组织成有版本、可校验、可重试、可恢复、可审计的工作流。每个 Agent 节点拥有独立会话、局部上下文与按节点收窄的工具白名单，输出不合格时自动修复、重试或请求人工审批；执行检查点支持跨进程重启恢复。提供 Windows/macOS 桌面安装包与源码运行两种方式，通过插件机制扩展模型供应商、CLI 会话与浏览器操作。
 
 ## 筛选速览
 
@@ -13,34 +13,34 @@ DeterminFlow 把 LLM、脚本、API 调用与人工审批组织成有版本、�
 | AI 角色 | `ai-ecosystem` | LLM/agent 周边工具 |
 | 许可风险 | `none` | NOASSERTION |
 | 部署形态 | `desktop` | 安装包/桌面程序 |
-| 模型依赖 | locked-api |  |
+| 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |
 | 安装摩擦 | `low` | 无编译、无系统依赖或容器化 |
 | 成熟度 | — | 结构信号不足 |
 
 ## 能力要点
 
-- Agent/Script/Approval/Subprocess 四类节点，可视化 Workflow Editor
-- 失败节点恢复与跨进程执行检查点
-- 节点级上下文隔离、Token 账本与工具白名单
-- Plugin 机制打包分发流程，含社区插件源
+- Agent/Script/Approval/Subprocess 四类节点，支持条件、并行、循环与人工审批
+- 任务启动时冻结 Workflow 定义，检查点支持从失败节点恢复，不必从头重跑
+- 节点级 Token 账本与工具白名单，按节点独立配置模型与失败处理
+- 官方插件提供 Claude Code 等 CLI 会话接入与 Chrome 浏览器操作
 
 ## 适用场景
 
-- 把多步 LLM 流程保存为可反复运行的服务
-- 长流程失败后从断点继续而不从头重跑
-- 将成熟 AI 流程打包成插件分享给他人安装
-- 为小说等长文本生产编排多写手与校验节点
+- 把已经明确的多 Agent 生产流程固化成可反复运行的服务
+- 长流程中从失败节点恢复执行，避免重跑已完成部分
+- 通过节点级上下文隔离降低整条流程的 Token 消耗
+- 把成熟流程打包成 Plugin 分享给他人安装
 
 ## 场景标签
 
-`工作流自动化` · 领域:效率与自动化
+`多智能体` `Agent 框架` · 领域:Agent 开发
 
 ## 证据(README 行号)
 
 > L27: DeterminFlow 是一个面向复杂 AI 流程的 Agent 与工作流框架。它把 LLM、脚本、外部 API 调用、数据库操作
 > L28: 和人工审批组织成有版本、可校验、可重试、可恢复、可审计的工作流，在你自己的电脑上运行。
-> L84: - 可视化 Workflow Editor，支持变量、条件、并行、循环、人工审批和子流程
+> L55: - **运行更稳定：** 模型只处理需要判断的部分，控制流和数据流交给 Runtime。
 
 ## 星数曲线
 
@@ -56,4 +56,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-26 · 置信度 mid · 依据 README sha `cf3027b48045` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-27 · 置信度 mid · 依据 README sha `55906af47da7` · [字段定义](../../DATASET.md)*

@@ -1,6 +1,6 @@
 # LaurentMazare/tch-rs
 
-⭐ 5,537 · Rust · Apache-2.0 · 推送 2026-12-22 · [GitHub](https://github.com/LaurentMazare/tch-rs) · 个人维护
+⭐ 5,539 · Rust · Apache-2.0 · 推送 2026-12-22 · [GitHub](https://github.com/LaurentMazare/tch-rs) · 个人维护
 
 **为 Rust 开发者提供 PyTorch C++ API 的绑定库**
 

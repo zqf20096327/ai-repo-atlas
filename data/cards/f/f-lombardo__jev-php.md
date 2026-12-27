@@ -1,6 +1,6 @@
 # f-lombardo/jev-php
 
-⭐ 10 · PHP · LGPL-2.1 · 推送 2026-11-22 · [GitHub](https://github.com/f-lombardo/jev-php) · 个人维护
+⭐ 10 · PHP · LGPL-2.1 · 推送 2026-12-27 · [GitHub](https://github.com/f-lombardo/jev-php) · 个人维护
 
 **PHP 库：类型安全地调用 Jev 分类 API 并解析结构化结果**
 

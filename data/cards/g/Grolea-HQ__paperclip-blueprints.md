@@ -1,6 +1,6 @@
 # Grolea-HQ/paperclip-blueprints
 
-⭐ 19 · Python · MIT · 推送 2026-09-14 · [GitHub](https://github.com/Grolea-HQ/paperclip-blueprints) · [官网](https://www.grolea.com/paperclip-blueprints) · 组织维护
+⭐ 19 · Python · MIT · 推送 2026-12-27 · [GitHub](https://github.com/Grolea-HQ/paperclip-blueprints) · [官网](https://grolea.com/paperclip-blueprints) · 组织维护
 
 **从 Markdown 简报生成可导入 Paperclip 的 agent 公司包**
 

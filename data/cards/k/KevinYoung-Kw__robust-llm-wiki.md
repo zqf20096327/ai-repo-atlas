@@ -1,6 +1,6 @@
 # KevinYoung-Kw/robust-llm-wiki
 
-⭐ 10 · Apache-2.0 · 推送 2026-04-18 · [GitHub](https://github.com/KevinYoung-Kw/robust-llm-wiki) · 个人维护 · 中文 README
+⭐ 10 · Python · Apache-2.0 · 推送 2026-12-27 · [GitHub](https://github.com/KevinYoung-Kw/robust-llm-wiki) · 个人维护 · 中文 README
 
 **面向 AI 维护者的 LLM Wiki 长期维护规则框架**
 

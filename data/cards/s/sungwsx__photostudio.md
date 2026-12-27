@@ -1,6 +1,6 @@
 # sungwsx/photostudio
 
-⭐ 3 · JavaScript · MIT · 推送 2026-12-26 · [GitHub](https://github.com/sungwsx/photostudio) · [官网](https://github.com/sungwsx/photostudio/releases/latest) · 个人维护 · 中文 README
+⭐ 5 · JavaScript · MIT · 推送 2026-12-27 · [GitHub](https://github.com/sungwsx/photostudio) · [官网](https://github.com/sungwsx/photostudio/releases/latest) · 个人维护 · 中文 README
 
 **本地离线中文优先的 Photoshop 风格图像编辑器，可被 Agent 调用**
 

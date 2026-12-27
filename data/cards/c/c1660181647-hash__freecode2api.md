@@ -1,6 +1,6 @@
 # c1660181647-hash/freecode2api
 
-⭐ 8 · Python · MIT · 推送 2026-12-25 · [GitHub](https://github.com/c1660181647-hash/freecode2api) · 个人维护 · 中文 README
+⭐ 12 · Python · MIT · 推送 2026-12-25 · [GitHub](https://github.com/c1660181647-hash/freecode2api) · 个人维护 · 中文 README
 
 **把 freecode.sh 转成 OpenAI 兼容 API 的多账号 Cookie 网关**
 

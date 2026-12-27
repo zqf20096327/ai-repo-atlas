@@ -1,6 +1,6 @@
 # youufis/SmartKBS
 
-⭐ 144 · Python · AGPL-3.0 · 推送 2026-12-26 · [GitHub](https://github.com/youufis/SmartKBS) · [官网](http://youufis.oicp.net:5200) · 个人维护 · 中文 README
+⭐ 146 · Python · AGPL-3.0 · 推送 2026-12-27 · [GitHub](https://github.com/youufis/SmartKBS) · [官网](http://youufis.oicp.net:5200) · 个人维护 · 中文 README
 
 **面向中小学全学段的一体化 AI 教学平台，覆盖教学练评管**
 

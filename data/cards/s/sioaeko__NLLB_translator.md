@@ -1,6 +1,6 @@
 # sioaeko/NLLB_translator
 
-⭐ 19 · Python · MIT · 推送 2026-10-15 · [GitHub](https://github.com/sioaeko/NLLB_translator) · [官网](https://huggingface.co/spaces/Asanari/nllb-translator) · 个人维护
+⭐ 19 · Python · MIT · 推送 2026-12-27 · [GitHub](https://github.com/sioaeko/NLLB_translator) · [官网](https://huggingface.co/spaces/Asanari/nllb-translator) · 个人维护
 
 **多引擎翻译 Web 应用：本地/云端模型统一界面译 200 种语言**
 

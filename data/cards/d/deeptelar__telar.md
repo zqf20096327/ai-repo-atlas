@@ -1,6 +1,6 @@
 # deeptelar/telar
 
-⭐ 17 · Kotlin · Apache-2.0 · 推送 2026-12-24 · [GitHub](https://github.com/deeptelar/telar) · [官网](https://deeptelar.github.io/telar/) · 个人维护
+⭐ 17 · Kotlin · Apache-2.0 · 推送 2026-12-27 · [GitHub](https://github.com/deeptelar/telar) · [官网](https://deeptelar.github.io/telar/) · 个人维护
 
 **Kotlin 多平台的 AI agent 工作流图构建库**
 

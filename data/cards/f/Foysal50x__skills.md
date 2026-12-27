@@ -1,6 +1,6 @@
 # Foysal50x/skills
 
-⭐ 12 · JavaScript · MIT · 推送 2026-12-05 · [GitHub](https://github.com/Foysal50x/skills) · 个人维护
+⭐ 12 · JavaScript · MIT · 推送 2026-12-26 · [GitHub](https://github.com/Foysal50x/skills) · 个人维护
 
 **面向 AI 编程 agent 的 Laravel 工程规则技能包（209 条规则+写作技能）**
 

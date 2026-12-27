@@ -1,6 +1,6 @@
 # stubbi/hermes-operator
 
-⭐ 46 · Go · Apache-2.0 · 推送 2026-12-21 · [GitHub](https://github.com/stubbi/hermes-operator) · [官网](https://paperclip.inc/hermes-agent) · 个人维护
+⭐ 46 · Go · Apache-2.0 · 推送 2026-12-26 · [GitHub](https://github.com/stubbi/hermes-operator) · [官网](https://paperclip.inc/hermes-agent) · 个人维护
 
 **在 Kubernetes 上声明式部署运维 hermes-agent 的 operator**
 

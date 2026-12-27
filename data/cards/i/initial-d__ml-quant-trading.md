@@ -1,6 +1,6 @@
 # initial-d/ml-quant-trading
 
-⭐ 119 · Python · MIT · 推送 2026-12-26 · [GitHub](https://github.com/initial-d/ml-quant-trading) · [官网](https://initial-d.github.io/ml-quant-trading/) · 个人维护 · 中文 README
+⭐ 119 · Python · MIT · 推送 2026-12-27 · [GitHub](https://github.com/initial-d/ml-quant-trading) · [官网](https://initial-d.github.io/ml-quant-trading/) · 个人维护 · 中文 README
 
 **基于 PyTorch 的 A 股多因子量化研究工具库**
 

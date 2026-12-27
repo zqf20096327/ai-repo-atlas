@@ -1,6 +1,6 @@
 # swarm-agent/swarm
 
-⭐ 11 · Go · Apache-2.0 · 推送 2026-12-26 · [GitHub](https://github.com/swarm-agent/swarm) · [官网](https://swarmagent.dev) · 组织维护
+⭐ 12 · Go · Apache-2.0 · 推送 2026-12-27 · [GitHub](https://github.com/swarm-agent/swarm) · [官网](https://swarmagent.dev) · 组织维护
 
 **Linux 自托管的 headless AI agent 平台，托管与调度多类 agent**
 

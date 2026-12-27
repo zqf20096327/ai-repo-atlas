@@ -1,6 +1,6 @@
 # IvanGoranov02/critics
 
-⭐ 4 · JavaScript · MIT · 推送 2026-12-26 · [GitHub](https://github.com/IvanGoranov02/critics) · [官网](https://igoranov.com) · 个人维护
+⭐ 5 · JavaScript · MIT · 推送 2026-12-26 · [GitHub](https://github.com/IvanGoranov02/critics) · [官网](https://igoranov.com) · 个人维护
 
 **用虚构顾客在真实浏览器中测试你的产品并报告流失点**
 

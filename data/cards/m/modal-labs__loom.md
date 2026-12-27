@@ -1,6 +1,6 @@
 # modal-labs/loom
 
-⭐ 8 · Python · MIT · 推送 2026-12-26 · [GitHub](https://github.com/modal-labs/loom) · 组织维护
+⭐ 10 · Python · MIT · 推送 2026-12-27 · [GitHub](https://github.com/modal-labs/loom) · 组织维护
 
 **面向 Spindle 的多 LoRA 分布式 LLM 训练库**
 

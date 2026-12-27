@@ -1,6 +1,6 @@
 # decompteam/decompdecomp
 
-⭐ 300 · Python · AGPL-3.0 · 推送 2026-12-26 · [GitHub](https://github.com/decompteam/decompdecomp) · [官网](https://decomp.ndelic.com/) · 组织维护
+⭐ 301 · Python · AGPL-3.0 · 推送 2026-12-27 · [GitHub](https://github.com/decompteam/decompdecomp) · [官网](https://decomp.ndelic.com/) · 组织维护
 
 **AI agent 反编译自有游戏为字节级等价 C/C++ 的桌面应用**
 

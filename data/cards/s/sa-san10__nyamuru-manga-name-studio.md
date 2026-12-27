@@ -1,6 +1,6 @@
 # sa-san10/nyamuru-manga-name-studio
 
-⭐ 40 · TypeScript · MIT · 推送 2026-10-17 · [GitHub](https://github.com/sa-san10/nyamuru-manga-name-studio) · [官网](https://sa-san10.github.io/nyamuru-manga-name-studio/) · 个人维护
+⭐ 41 · TypeScript · MIT · 推送 2026-10-17 · [GitHub](https://github.com/sa-san10/nyamuru-manga-name-studio) · [官网](https://sa-san10.github.io/nyamuru-manga-name-studio/) · 个人维护
 
 **与 LLM 和图像生成 AI 配合创作漫画分镜稿的开源 PWA 工作室**
 

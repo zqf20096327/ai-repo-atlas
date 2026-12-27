@@ -1,6 +1,6 @@
 # ageitgey/face_recognition
 
-⭐ 56,934 · Python · MIT · 推送 2026-12-25 · [GitHub](https://github.com/ageitgey/face_recognition) · 个人维护
+⭐ 56,937 · Python · MIT · 推送 2026-12-25 · [GitHub](https://github.com/ageitgey/face_recognition) · 个人维护
 
 **Python/命令行人脸识别库：检测、定位并识别照片中的人脸**
 

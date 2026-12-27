@@ -1,6 +1,6 @@
 # runmyai/tokenwing
 
-⭐ 124 · C++ · MIT · 推送 2026-12-26 · [GitHub](https://github.com/runmyai/tokenwing) · [官网](https://runmyai.org/tokenwing) · 组织维护
+⭐ 123 · C++ · MIT · 推送 2026-12-26 · [GitHub](https://github.com/runmyai/tokenwing) · [官网](https://runmyai.org/tokenwing) · 组织维护
 
 **在本地 PC 上以 NVMe 流式加载超大 MoE 模型的推理引擎**
 

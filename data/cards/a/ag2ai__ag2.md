@@ -1,6 +1,6 @@
 # ag2ai/ag2
 
-⭐ 5,152 · Python · Apache-2.0 · 推送 2026-12-26 · [GitHub](https://github.com/ag2ai/ag2) · [官网](https://ag2.ai) · 组织维护
+⭐ 5,153 · Python · Apache-2.0 · 推送 2026-12-27 · [GitHub](https://github.com/ag2ai/ag2) · [官网](https://ag2.ai) · 组织维护
 
 **构建多智能体协作的开源编程框架，简化 agentic AI 开发研究**
 

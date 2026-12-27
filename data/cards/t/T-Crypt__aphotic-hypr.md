@@ -1,6 +1,6 @@
 # T-Crypt/aphotic-hypr
 
-⭐ 105 · QML · GPL-3.0 · 推送 2026-12-26 · [GitHub](https://github.com/T-Crypt/aphotic-hypr) · 个人维护
+⭐ 105 · QML · GPL-3.0 · 推送 2026-12-27 · [GitHub](https://github.com/T-Crypt/aphotic-hypr) · 个人维护
 
 **基于 Quickshell 的模块化 Hyprland 桌面配置套件**
 

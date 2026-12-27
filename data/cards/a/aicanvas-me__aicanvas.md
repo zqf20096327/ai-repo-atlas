@@ -1,6 +1,6 @@
 # aicanvas-me/aicanvas
 
-⭐ 88 · TypeScript · MIT · 推送 2026-12-25 · [GitHub](https://github.com/aicanvas-me/aicanvas) · [官网](https://aicanvas.me) · 组织维护
+⭐ 88 · TypeScript · MIT · 推送 2026-12-27 · [GitHub](https://github.com/aicanvas-me/aicanvas) · [官网](https://aicanvas.me) · 组织维护
 
 **为 AI 编码 agent 提供的 React 设计系统与 78 个 MIT 组件**
 

@@ -1,6 +1,6 @@
 # ail-spec/ail
 
-⭐ 3 · TypeScript · Apache-2.0 · 推送 2026-12-23 · [GitHub](https://github.com/ail-spec/ail) · [官网](https://ail-spec.github.io/ail/) · 组织维护
+⭐ — · [GitHub]() · 组织维护
 
 **定义 AIL 开放链接格式：让二维码/链接唤起用户自己的 AI 助手并预填提示词**
 
@@ -11,7 +11,7 @@ AIL 是一个开放格式规范（实验性 v0.1）：用小型 JSON manifest �
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-ecosystem` | LLM/agent 周边工具 |
-| 许可风险 | `permissive` | Apache-2.0 |
+| 许可风险 | `permissive` | — |
 | 部署形态 | `library` | 以包/库形式分发 |
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |

@@ -1,6 +1,6 @@
 # hackthacker-sec/awesome-ai-system-design
 
-⭐ 16 · Apache-2.0 · 推送 2026-05-11 · [GitHub](https://github.com/hackthacker-sec/awesome-ai-system-design) · 个人维护
+⭐ 17 · Apache-2.0 · 推送 2026-05-11 · [GitHub](https://github.com/hackthacker-sec/awesome-ai-system-design) · 个人维护
 
 **150+ 公司的 800+ 篇 ML/LLM 系统设计案例研究清单**
 

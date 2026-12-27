@@ -1,6 +1,6 @@
 # GotiqLab/kaiken
 
-⭐ 9 · Python · Apache-2.0 · 推送 2026-12-26 · [GitHub](https://github.com/GotiqLab/kaiken) · [官网](https://gotiq.co) · 组织维护 · 中文 README
+⭐ 10 · Python · Apache-2.0 · 推送 2026-12-27 · [GitHub](https://github.com/GotiqLab/kaiken) · [官网](https://gotiq.co) · 组织维护 · 中文 README
 
 **给 AI 编码代理做授权渗透测试的安全测试框架**
 

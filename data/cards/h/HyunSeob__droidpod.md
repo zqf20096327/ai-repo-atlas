@@ -1,10 +1,10 @@
 # HyunSeob/droidpod
 
-⭐ 1,027 · Java · MIT · 推送 2026-12-26 · [GitHub](https://github.com/HyunSeob/droidpod) · [官网](https://hyunseob.github.io/droidpod/) · 个人维护
+⭐ 1,061 · Java · MIT · 推送 2026-12-27 · [GitHub](https://github.com/HyunSeob/droidpod) · [官网](https://hyunseob.github.io/droidpod/) · 个人维护
 
-**把闲置安卓手机变成远程 MCP 服务器供 AI agent 操作**
+**把闲置安卓手机变成 AI agent 可远程操控的 MCP 服务器**
 
-DroidPod 是一个安卓应用（APK），将闲置 Android 9+ 手机变为远程 MCP 服务器：内嵌 HTTPS 服务端，通过 Accessibility 读取屏幕、读取与回复通知、检索已安装应用、操作受管浏览器。支持 Streamable HTTP 与 OAuth 2.0，经 Tailscale 提供公网 Funnel 或仅限 tailnet 的私有接入，含六位数配对码、Sensitive App Guard、Pause/Revoke 等安全控制，并提供通知 webhook 转发与可选 agent skill。已知限制：无法输入 PIN/图案/密码。
+单个 APK 应用，将一台备用 Android 手机（9+，arm64/armeabi-v7a/x86_64）变成远程 MCP 服务器：内置 HTTPS 服务，无需 PC 与 root，通过 Streamable HTTP + OAuth 2.0 暴露给支持远程 MCP 的客户端。Agent 可打开原生应用、以文本或截图读取屏幕、回复通知、操作受管浏览器中的脚本任务；支持通知 webhook 转发、Take Control 人工接管、六位配对码与敏感应用保护等安全机制。网络接入依赖 Tailscale（Public Funnel 云连接或 Tailnet Only 私有模式）。
 
 ## 筛选速览
 
@@ -20,17 +20,16 @@ DroidPod 是一个安卓应用（APK），将闲置 Android 9+ 手机变为远�
 
 ## 能力要点
 
-- 一个 APK 将 Android 9+ 手机变为远程 MCP 服务器（Streamable HTTP + OAuth 2.0）
-- agent 可读取屏幕文本/截图、读取并内联回复通知、跨应用发送消息
-- Tailscale 双接入模式：Public Funnel 公网或 Tailnet Only 私有
-- 通知 webhook 转发与配对码、受保护应用、Pause 等安全机制
+- 单 APK 将备用 Android 变为远程 MCP 服务器，无需 PC 与 root
+- Agent 可读屏（文本/截图）、打开应用、回复通知、操作受管浏览器
+- Streamable HTTP + OAuth 2.0，配对码与敏感应用保护
+- 通知 webhook 可将选定应用的新通知转发到自有端点
 
 ## 适用场景
 
-- 让 agent 汇总错过的通知并代为回复
-- 通过自然语言让 agent 在手机上查信息、发消息
-- 把通知事件转发到自己的 webhook 做自动化流程
-- 在 Android 上以受管浏览器执行 web 任务
+- 让 agent 帮我汇总漏掉的通知并代为回复
+- 出差时让 agent 在备用机上查订单、比价并发消息
+- 通过 webhook 把指定应用的通知接入自己的自动化流程
 
 ## 场景标签
 
@@ -38,9 +37,9 @@ DroidPod 是一个安卓应用（APK），将闲置 Android 9+ 手机变为远�
 
 ## 证据(README 行号)
 
-> L12:  MCP Streamable HTTP + OAuth 2.0
 > L14: Turn a spare Android phone into a remote MCP server. Your agent can open native apps,
-> L69:  **Pair your agent.** Add the phone’s **MCP URL** to your client as a remote connector.
+> L12:  MCP Streamable HTTP + OAuth 2.0
+> L71:  **Pair your agent.** Add the phone’s **MCP URL** to your client as a remote connector.
 
 ## 星数曲线
 
@@ -56,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-26 · 置信度 high · 依据 README sha `753f265b4263` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-27 · 置信度 high · 依据 README sha `54933e495f93` · [字段定义](../../DATASET.md)*

@@ -1,6 +1,6 @@
 # anyin-ai/aperture
 
-⭐ 32 · TypeScript · MIT · 推送 2026-12-25 · [GitHub](https://github.com/anyin-ai/aperture) · 个人维护
+⭐ 32 · JavaScript · MIT · 推送 2026-12-26 · [GitHub](https://github.com/anyin-ai/aperture) · 个人维护
 
 **给品牌方监测自身在 AI 系统中的可见性**
 

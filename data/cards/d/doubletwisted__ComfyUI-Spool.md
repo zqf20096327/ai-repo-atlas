@@ -1,6 +1,6 @@
 # doubletwisted/ComfyUI-Spool
 
-⭐ 15 · JavaScript · GPL-3.0 · 推送 2026-12-25 · [GitHub](https://github.com/doubletwisted/ComfyUI-Spool) · 个人维护
+⭐ 16 · JavaScript · GPL-3.0 · 推送 2026-12-25 · [GitHub](https://github.com/doubletwisted/ComfyUI-Spool) · 个人维护
 
 **给 ComfyUI 用户加视频时间线的生成式影片工作台**
 

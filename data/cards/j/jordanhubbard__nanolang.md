@@ -1,6 +1,6 @@
 # jordanhubbard/nanolang
 
-⭐ 646 · C · Apache-2.0 · 推送 2026-12-26 · [GitHub](https://github.com/jordanhubbard/nanolang) · 个人维护
+⭐ 646 · C · Apache-2.0 · 推送 2026-12-27 · [GitHub](https://github.com/jordanhubbard/nanolang) · 个人维护
 
 **为 LLM 编码场景设计的实验性编程语言**
 

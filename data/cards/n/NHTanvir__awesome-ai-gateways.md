@@ -1,6 +1,6 @@
 # NHTanvir/awesome-ai-gateways
 
-⭐ 4 · Python · CC0-1.0 · 推送 2026-12-24 · [GitHub](https://github.com/NHTanvir/awesome-ai-gateways) · 组织维护
+⭐ 4 · Python · CC0-1.0 · 推送 2026-12-27 · [GitHub](https://github.com/NHTanvir/awesome-ai-gateways) · 组织维护
 
 **AI 网关/LLM 路由/代理的开源清单，含周检与 CI 校验**
 

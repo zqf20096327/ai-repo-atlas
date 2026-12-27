@@ -1,10 +1,10 @@
 # VPSDance/ai-proxy-rules
 
-⭐ 926 · TypeScript · MIT · 推送 2026-12-26 · [GitHub](https://github.com/VPSDance/ai-proxy-rules) · [官网](https://vps.dance/) · 个人维护 · 中文 README
+⭐ 935 · TypeScript · MIT · 推送 2026-12-27 · [GitHub](https://github.com/VPSDance/ai-proxy-rules) · [官网](https://vps.dance/) · 个人维护 · 中文 README
 
-**覆盖 200+ AI 服务的代理分流规则集，每日自动更新**
+**为代理客户端提供 200+ AI 服务分流规则，每日自动更新**
 
-为代理客户端提供的 AI 服务分流规则集：整合多来源规则并自动比对补漏，结合官方文档纠错，每日自动同步。规则按海外（global）、中国（cn）与全部（all）三种范围组织，另可按用途（coding/model/media）或单个服务订阅。以规则文件形式分发，通过客户端的规则集订阅链接加载，无安装步骤。README 同时给出分流顺序说明与 jsDelivr 镜像替换建议。
+面向代理客户端的 AI 服务分流规则集，覆盖海外与中国 200+ AI 服务域名，整合多个上游规则源并自动比对补漏，结合官方文档纠错，每日自动更新。规则按海外（global）、中国（cn）、全部（all）三种地区范围及 coding/model/media 用途组织，也可按单个服务订阅；维护侧通过编辑 YAML 并运行 pnpm 脚本生成多客户端格式。
 
 ## 筛选速览
 
@@ -20,16 +20,16 @@
 
 ## 能力要点
 
-- 覆盖海外与中国共 200+ AI 服务的域名分流规则
-- 按地区、用途（coding/model/media）或单个服务订阅
-- 适配 Clash/Mihomo、sing-box、Surge、Loon、Egern 等多客户端格式
-- 整合多源规则自动比对补漏，每日自动更新
+- 覆盖 200+ 海外与中国 AI 服务的域名分流规则
+- 按地区（global/cn/all）、用途（coding/model/media）或单个服务订阅
+- 多源整合、自动比对补漏，每日自动更新
+- 提供 Clash/Mihomo、sing-box、Surge 等 9 种客户端格式
 
 ## 适用场景
 
-- 在 Clash/Mihomo 中只对海外 AI 服务走代理分流
-- 为编程工具类 AI 服务单独配置规则集
-- 为特定服务（如 openai、anthropic、deepseek）单独订阅规则
+- 代理客户端只把海外 AI 服务流量走指定出口
+- 单独订阅某个 AI 服务（如 Claude）的分流规则
+- 按用途（编程工具/模型 API/音视频生成）批量分流
 
 ## 场景标签
 
@@ -38,8 +38,8 @@
 ## 证据(README 行号)
 
 > L7: AI 服务分流规则集，每日自动更新。整合多源规则，自动比对补漏，结合官方文档纠错。可按地区、用途或单个服务订阅，适配 Clash / Mihomo、sing-box、Surge、Surfboard、Shadowrocket、Loon
-> L11: 复制下表中对应的链接地址，添加到客户端的规则集订阅中。只需分流海外 AI 服务时，选择 `global` 即可。
-> L43:  海外 AI 服务: <code>global</code>
+> L55: ## 支持的服务
+> L214: - DeepSeek (`deepseek`): 深度求索 - `model`
 
 ## 星数曲线
 
@@ -55,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-24 · 置信度 high · 依据 README sha `4bebe4ddae5c` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-27 · 置信度 high · 依据 README sha `463a1b3e9760` · [字段定义](../../DATASET.md)*

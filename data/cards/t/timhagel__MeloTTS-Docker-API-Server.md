@@ -1,6 +1,6 @@
 # timhagel/MeloTTS-Docker-API-Server
 
-⭐ 56 · Python · MIT · 推送 2026-12-16 · [GitHub](https://github.com/timhagel/MeloTTS-Docker-API-Server) · 个人维护
+⭐ 57 · Python · MIT · 推送 2026-12-16 · [GitHub](https://github.com/timhagel/MeloTTS-Docker-API-Server) · 个人维护
 
 **用 Docker 将 MeloTTS 语音合成封装为 HTTP API 的服务器镜像**
 

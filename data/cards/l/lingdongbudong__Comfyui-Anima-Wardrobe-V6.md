@@ -1,6 +1,6 @@
 # lingdongbudong/Comfyui-Anima-Wardrobe-V6
 
-⭐ 158 · Python · NOASSERTION · 推送 2026-12-25 · [GitHub](https://github.com/lingdongbudong/Comfyui-Anima-Wardrobe-V6) · [官网](https://space.bilibili.com/516891894) · 个人维护 · 中文 README
+⭐ 172 · Python · NOASSERTION · 推送 2026-12-25 · [GitHub](https://github.com/lingdongbudong/Comfyui-Anima-Wardrobe-V6) · [官网](https://space.bilibili.com/516891894) · 个人维护 · 中文 README
 
 **ComfyUI 提示词随机装配节点：五级 NSFW 分档控制出词**
 

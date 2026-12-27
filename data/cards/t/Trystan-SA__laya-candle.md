@@ -1,6 +1,6 @@
 # Trystan-SA/laya-candle
 
-⭐ 12 · Rust · Apache-2.0 · 推送 2026-10-02 · [GitHub](https://github.com/Trystan-SA/laya-candle) · [官网](https://crates.io/crates/laya-candle) · 组织维护
+⭐ 13 · Rust · Apache-2.0 · 推送 2026-10-02 · [GitHub](https://github.com/Trystan-SA/laya-candle) · [官网](https://crates.io/crates/laya-candle) · 组织维护
 
 **Rust 库：本地对文本做分类打分与守门判定**
 

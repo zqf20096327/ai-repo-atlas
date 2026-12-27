@@ -1,10 +1,10 @@
 # CursorTouch/Windows-MCP
 
-⭐ 13,250 · Python · MIT · 推送 2026-12-25 · [GitHub](https://github.com/CursorTouch/Windows-MCP) · 组织维护 · 中文 README
+⭐ 13,270 · Python · MIT · 推送 2026-12-27 · [GitHub](https://github.com/CursorTouch/Windows-MCP) · 组织维护
 
-**让 AI agent 操作 Windows 的 MCP 服务器：文件、应用、UI 自动化**
+**让 AI agent 操控 Windows 的 MCP 服务器**
 
-连接 LLM 与 Windows 操作系统的 MCP 服务器，提供文件导航、应用控制、UI 交互、QA 测试等工具。不依赖传统计算机视觉或微调模型，配合任意 LLM 使用，视觉能力可选。支持键盘/鼠标操作与窗口/UI 状态捕获，提供浏览器 DOM 模式（Chrome、Edge、Firefox 等）。需 Windows 10/11 与 Python 3.14+，可经 uvx 从 PyPI 运行，或作为登录后台任务安装；提供 Claude Desktop、Claude Code、Gemini CLI、Codex 等多种客户端的接入配置。
+Windows-MCP 是一个开源 MCP 服务器，桥接 LLM 与 Windows 操作系统，向 AI agent 提供文件导航、应用控制、UI 交互、QA 测试等工具。基于 Windows UIA 与键鼠模拟实现，不依赖传统计算机视觉或微调模型，可配合任意 LLM 使用。通过 uvx 从 PyPI 运行，支持 stdio/SSE/streamable-http 传输，可注册为登录后台任务；README 给出在 Claude Desktop、Perplexity Desktop、Gemini CLI、Qwen Code、Codex、Claude Code 等客户端的配置方法。要求 Windows 10/11 与 Python 3.14+。
 
 ## 筛选速览
 
@@ -20,16 +20,16 @@
 
 ## 能力要点
 
-- 提供键盘/鼠标操作、窗口/UI 状态捕获等 UI 自动化工具集
-- 不依赖传统 CV 技术或特定微调模型，配合任意 LLM 使用，视觉可选
-- use_dom=True 模式过滤浏览器 UI 元素，支持 Chrome/Edge/Firefox 等 7 款浏览器
-- 支持 SSE 与 streamable-http 传输，可注册为登录时自启动的计划任务
+- MCP 服务器形式，提供文件导航、应用控制、UI 交互、QA 测试等工具
+- 支持任意 LLM，可选视觉，动作延迟 0.2–0.5 秒
+- DOM 模式浏览器自动化，支持 Chrome/Edge/Firefox 等多种浏览器
+- 可通过 uvx 从 PyPI 运行，支持登录时后台启动
 
 ## 适用场景
 
-- 让 Claude Desktop 或 Codex 等 MCP 客户端通过自然语言操作 Windows 应用
-- 在 Windows 上自动化执行文件导航、应用控制与 UI 交互任务
-- 浏览器页面的自动化操作与 QA 测试
+- 让 AI agent 自动化操作 Windows 应用与界面
+- 用 LLM agent 执行 Windows 上的 QA 测试
+- 通过对话控制浏览器完成网页自动化任务
 
 ## 场景标签
 
@@ -38,8 +38,8 @@
 ## 证据(README 行号)
 
 > L24: **Windows-MCP** is a lightweight, open-source project that enables seamless integration between AI agents and the W
-> L52: - **Use Any LLM (Vision Optional)**
 > L31: - Windows-MCP is now available on PyPI (thus supports `uvx windows-mcp`)
+> L52: - **Use Any LLM (Vision Optional)**
 
 ## 星数曲线
 
@@ -55,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-26 · 置信度 mid · 依据 README sha `6b0ac6e61e75` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-27 · 置信度 mid · 依据 README sha `4a1cae9593ad` · [字段定义](../../DATASET.md)*

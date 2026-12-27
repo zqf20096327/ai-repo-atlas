@@ -1,6 +1,6 @@
 # yetone/magpie
 
-⭐ 52,545 · Go · MIT · 推送 2026-12-26 · [GitHub](https://github.com/yetone/magpie) · [官网](https://usemagpie.ai) · 个人维护 · 中文 README
+⭐ 52,767 · Go · MIT · 推送 2026-12-27 · [GitHub](https://github.com/yetone/magpie) · [官网](https://usemagpie.ai) · 个人维护 · 中文 README
 
 **把多个已付费模型计划池化到本地网关，供任意 agent 使用**
 

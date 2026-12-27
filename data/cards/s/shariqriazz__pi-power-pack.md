@@ -1,6 +1,6 @@
 # shariqriazz/pi-power-pack
 
-⭐ 16 · TypeScript · MIT · 推送 2026-12-26 · [GitHub](https://github.com/shariqriazz/pi-power-pack) · [官网](https://pi.dev/packages/pi-power-pack) · 个人维护
+⭐ 16 · TypeScript · MIT · 推送 2026-12-27 · [GitHub](https://github.com/shariqriazz/pi-power-pack) · [官网](https://pi.dev/packages/pi-power-pack) · 个人维护
 
 **为 Pi 编码代理提供子代理/后台终端/压缩等扩展套件**
 

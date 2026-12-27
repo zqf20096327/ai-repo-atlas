@@ -1,6 +1,6 @@
 # BertilBraun/alphazero-chess
 
-⭐ 11 · Python · MIT · 推送 2026-10-03 · [GitHub](https://github.com/BertilBraun/alphazero-chess) · [官网](https://bertil-braun.de/projects/alphazero/) · 个人维护
+⭐ 12 · Python · MIT · 推送 2026-10-03 · [GitHub](https://github.com/BertilBraun/alphazero-chess) · [官网](https://bertil-braun.de/projects/alphazero/) · 个人维护
 
 **低算力自对弈训练的 AlphaZero 风格国际象棋引擎**
 

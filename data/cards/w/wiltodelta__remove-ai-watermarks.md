@@ -1,35 +1,36 @@
 # wiltodelta/remove-ai-watermarks
 
-⭐ 6,866 · Python · Apache-2.0 · 推送 2026-12-26 · [GitHub](https://github.com/wiltodelta/remove-ai-watermarks) · [官网](https://raiw.cc) · 个人维护
+⭐ 6,874 · Python · Apache-2.0 · 推送 2026-12-27 · [GitHub](https://github.com/wiltodelta/remove-ai-watermarks) · [官网](https://raiw.cc) · 个人维护
 
-**检测并去除图像/视频/音频/文本中的 AI 水印与溯源元数据**
+**检测并移除图片/视频/音频/文本中的 AI 水印与溯源元数据**
 
-Python 库、CLI 与 agent skill 三种形态：用 identify 读取文件的 AI 溯源信号，用 metadata/visible/audio/text 等子命令剥离 AI 元数据（C2PA、SynthID 签名、TC260 AIGC 标签等）、去除可见 AI 标记（Gemini、Sora、豆包等），可选配合公共音频水印模型检测与基于扩散的像素再生去除不可见水印。声明仅限对自己拥有内容依法使用，部分司法辖区限制去除 AI 标签。
+以 Python 库、CLI 与 agent skill 形式提供的 AI 溯源信号处理工具：identify 读取文件输出溯源判定，metadata 子命令检查或剥离 C2PA/AIGC 等元数据，visible 子命令移除已注册的可见 AI 标记，另有音频水印检测（AudioSeal/WavMark 等）与基于扩散模型的隐形水印去除（需 CUDA GPU）。覆盖视频批量处理与多类可见标记识别。声明为研究项目，仅供用户自有内容使用，不面向第三方付费内容水印；本地不含 SynthID 像素检测器。
 
 ## 筛选速览
 
 | 维度 | 判定 | 备注 |
 |---|---|---|
-| AI 角色 | `ai-enhanced` | 去掉 AI 部分产品仍成立 |
+| AI 角色 | `ai-native` | 本体是模型或模型工具 |
 | 许可风险 | `permissive` | Apache-2.0 |
 | 部署形态 | `library` | 以包/库形式分发 |
-| 模型依赖 | — | README 未给出锁定关系 |
+| 模型依赖 | local-ok | 支持本地模型 |
 | 硬件要求 | `cpu-ok` | |
 | 安装摩擦 | `medium` | 含编译或系统依赖之一 |
 | 成熟度 | — | 结构信号不足 |
 
 ## 能力要点
 
-- identify 只读检测，支持 C2PA、SynthID 签名、TC260 AIGC 元数据与 Unicode 隐写识别
-- 可见水印去除覆盖 Sora/Veo/Seedance/Doubao/Kling 等多种视频标记，支持目录批处理与选择性 GOP 流复制
-- 多种 pip extras 拆分安装模式，从纯 CPU 元数据处理到 CUDA 扩散再生
-- 同时提供 agent skill 与 MCP server 集成形态
+- identify 命令只读检测溯源信号，不改写文件
+- 覆盖图像、视频、音频、文本四类载体的元数据剥离
+- 支持 Wan 2.1 等扩散重生成路径去除隐形水印（CUDA/MPS）
+- 同一代码以 Python 库、CLI 与 agent skill 三种形态提供
 
 ## 适用场景
 
-- 检查自己生成图像的 AI 溯源与水印情况
-- 批量清理 AI 生成视频中的可见标记与元数据
-- 剥离生成文件中的 C2PA 内容凭证与 AIGC 标签
+- 检查自己生成图片的来源与嵌入的生成参数
+- 去除自有图片/视频上的可见 AI 标记与 AI 元数据
+- 批量清理视频目录中的可见标记与元数据
+- 把清理流程接入 n8n 表单或本地 agent 技能
 
 ## 场景标签
 
@@ -38,8 +39,8 @@ Python 库、CLI 与 agent skill 三种形态：用 identify 读取文件的 AI 
 ## 证据(README 行号)
 
 > L5: Check provenance and remove AI watermarks from images, video, audio, and text you generated or edited.
-> L82: |Goal|Command|GPU|
-> L133: ## Installation modes
+> L7: - Check where an image came from with `identify`. It reads the file without changing it.
+> L107: |Regenerate an image to disrupt invisible watermarks|`invisible`|Required (CUDA)|
 
 ## 星数曲线
 
@@ -55,4 +56,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-24 · 置信度 mid · 依据 README sha `0522da74323d` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-27 · 置信度 low · 依据 README sha `d82794e1b6e3` · [字段定义](../../DATASET.md)*

@@ -1,6 +1,6 @@
 # ethos-link/rails-conventions
 
-⭐ 19 · Ruby · MIT · 推送 2026-12-03 · [GitHub](https://github.com/ethos-link/rails-conventions) · 组织维护
+⭐ 19 · Ruby · MIT · 推送 2026-12-27 · [GitHub](https://github.com/ethos-link/rails-conventions) · 组织维护
 
 **面向编码 Agent 的 Rails 实现与审查技能包**
 

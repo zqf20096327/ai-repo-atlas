@@ -1,6 +1,6 @@
 # Tripstack-Corp/spyc
 
-⭐ 24 · Rust · BSD-3-Clause · 推送 2026-12-26 · [GitHub](https://github.com/Tripstack-Corp/spyc) · 组织维护
+⭐ 24 · Rust · BSD-3-Clause · 推送 2026-12-27 · [GitHub](https://github.com/Tripstack-Corp/spyc) · 组织维护
 
 **面向编码 agent 的终端工作区：共享文件管理器+多 agent 标签页**
 

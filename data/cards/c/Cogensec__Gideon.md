@@ -1,6 +1,6 @@
 # Cogensec/Gideon
 
-⭐ 41 · TypeScript · 推送 2026-06-25 · [GitHub](https://github.com/Cogensec/Gideon) · [官网](http://gideon.cogensec.com) · 组织维护
+⭐ 42 · TypeScript · 推送 2026-06-25 · [GitHub](https://github.com/Cogensec/Gideon) · [官网](http://gideon.cogensec.com) · 组织维护
 
 **自主安全运营与红队 agent：威胁调查、漏洞分析与 IOC 评估**
 

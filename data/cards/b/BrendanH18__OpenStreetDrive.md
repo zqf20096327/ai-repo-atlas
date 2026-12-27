@@ -1,6 +1,6 @@
 # BrendanH18/OpenStreetDrive
 
-⭐ 17 · JavaScript · MIT · 推送 2026-12-25 · [GitHub](https://github.com/BrendanH18/OpenStreetDrive) · [官网](https://brendanh18.github.io/OpenStreetDrive/) · 个人维护
+⭐ 17 · JavaScript · MIT · 推送 2026-12-27 · [GitHub](https://github.com/BrendanH18/OpenStreetDrive) · [官网](https://brendanh18.github.io/OpenStreetDrive/) · 个人维护
 
 **基于OpenStreetMap的3D驾驶模拟器与决策模型/LLM基准**
 

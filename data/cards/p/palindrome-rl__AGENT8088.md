@@ -1,6 +1,6 @@
 # palindrome-rl/AGENT8088
 
-⭐ 22 · Python · MIT · 推送 2026-12-25 · [GitHub](https://github.com/palindrome-rl/AGENT8088) · [官网](https://palindromerl.com) · 组织维护
+⭐ 22 · Python · MIT · 推送 2026-12-26 · [GitHub](https://github.com/palindrome-rl/AGENT8088) · [官网](https://palindromerl.com) · 组织维护
 
 **让小模型本地可靠完成任务的 agentic harness**
 

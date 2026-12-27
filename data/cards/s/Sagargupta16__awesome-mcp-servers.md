@@ -1,10 +1,10 @@
 # Sagargupta16/awesome-mcp-servers
 
-⭐ 940 · Python · CC0-1.0 · 推送 2026-12-26 · [GitHub](https://github.com/Sagargupta16/awesome-mcp-servers) · [官网](http://sagargupta.online/awesome-mcp-servers/) · 个人维护
+⭐ 992 · Python · CC0-1.0 · 推送 2026-12-27 · [GitHub](https://github.com/Sagargupta16/awesome-mcp-servers) · [官网](http://sagargupta.online/awesome-mcp-servers/) · 个人维护
 
-**MCP 服务器策展清单：为 AI 应用查找经过核验的工具服务器**
+**面向 AI 应用开发者的 MCP 服务器策展清单**
 
-一份按类别组织的 Model Context Protocol 服务器、工具与资源策展清单，每条入选条目经 CI 自动核验：须真实实现 MCP、声明开源许可、180 天内有提交且未归档、文档化安装配置方式，并在单一分类中仅出现一次；无公开源的托管服务器以 Remote 标记例外收录。清单每月复审并剔除失效条目，同时提供每小时从 README 重建的网页版（带搜索与过滤）和可被 agent 加载的 finder skill 用于检索。
+收录经人工检查的 MCP（Model Context Protocol）服务器、工具、框架与资源，按数据/数据库、开发者工具等类别以表格组织，标注实现语言与是否为 Remote 托管服务。收录规则由 CI 强制执行：须真实实现 MCP、声明开源许可、近 180 天内有提交且未归档、文档完整、每条仅归入一个类别；每月自动复审清理失效条目。提供 npx 安装的 finder skill 供 agent 查询，并有每小时重建的网页版检索。
 
 ## 筛选速览
 
@@ -20,16 +20,16 @@
 
 ## 能力要点
 
-- 每条收录均由 CI 强制核验格式、链接与许可
-- 月度复审机制检查并列出已失效的仓库
-- 提供 npx skills add 安装的 finder skill，供 agent 检索清单
-- 网页版每小时从 README 重建，含分类与语言过滤
+- 每条收录项均经过检查并附 CI 强制规则（许可/活跃度/文档要求）
+- 提供 npx skills add 安装的 finder skill，供 agent 检索本清单
+- 配套每小时从 README 重建的网页浏览版，含搜索与分类过滤
+- 收录无最低 star 数要求，社区可提交自己的 MCP 服务器
 
 ## 适用场景
 
-- 为 Claude、Cursor 等 AI 客户端查找某个数据源或工具的 MCP 服务器
-- 将自己开发的 MCP 服务器提交收录
-- 通过 agent 对话式检索是否有某类 MCP server
+- 为 Claude Code、Cursor 等客户端查找可用的 MCP 服务器
+- 开发者将自己编写的 MCP 服务器提交收录以获得曝光
+- 按数据库、开发者工具等类别浏览 MCP 生态资源
 
 ## 场景标签
 
@@ -39,6 +39,7 @@
 
 > L5: Awesome MCP Servers: every server checked before it is listed
 > L22: **This list is curated, not exhaustive, and open to anyone.** Bigger MCP lists exist. The point of this one is that
+> L32: Those rules are enforced by CI, not by good intentions: a pull request that breaks the format, adds a dead link, or
 
 ## 星数曲线
 
@@ -54,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-26 · 置信度 high · 依据 README sha `c76b9ebaff82` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-27 · 置信度 high · 依据 README sha `82cc6f1b5ce6` · [字段定义](../../DATASET.md)*

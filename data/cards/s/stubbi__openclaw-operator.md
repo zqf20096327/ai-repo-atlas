@@ -1,6 +1,6 @@
 # stubbi/openclaw-operator
 
-⭐ 402 · Go · Apache-2.0 · 推送 2026-12-26 · [GitHub](https://github.com/stubbi/openclaw-operator) · [官网](https://paperclip.inc/openclaw) · 组织维护
+⭐ 402 · Go · Apache-2.0 · 推送 2026-12-27 · [GitHub](https://github.com/stubbi/openclaw-operator) · [官网](https://paperclip.inc/openclaw) · 组织维护
 
 **在 Kubernetes 上声明式部署与管理 OpenClaw AI agent 实例的 operator**
 

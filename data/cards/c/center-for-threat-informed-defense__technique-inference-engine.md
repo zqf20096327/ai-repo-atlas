@@ -1,6 +1,6 @@
 # center-for-threat-informed-defense/technique-inference-engine
 
-⭐ 75 · Jupyter Notebook · Apache-2.0 · 推送 2026-11-10 · [GitHub](https://github.com/center-for-threat-informed-defense/technique-inference-engine) · [官网](https://ctid.io/tie) · 组织维护
+⭐ 74 · Jupyter Notebook · Apache-2.0 · 推送 2026-11-10 · [GitHub](https://github.com/center-for-threat-informed-defense/technique-inference-engine) · [官网](https://ctid.io/tie) · 组织维护
 
 **从已观测战术预测 ATT&CK 技术的 ML 模型**
 

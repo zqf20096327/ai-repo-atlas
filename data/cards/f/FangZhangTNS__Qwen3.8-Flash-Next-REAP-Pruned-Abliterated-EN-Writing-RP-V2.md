@@ -1,6 +1,6 @@
 # FangZhangTNS/Qwen3.8-Flash-Next-REAP-Pruned-Abliterated-EN-Writing-RP-V2
 
-⭐ 3 · Python · NOASSERTION · 推送 2026-12-13 · [GitHub](https://github.com/FangZhangTNS/Qwen3.8-Flash-Next-REAP-Pruned-Abliterated-EN-Writing-RP-V2) · 个人维护 · 中文 README
+⭐ 4 · Python · NOASSERTION · 推送 2026-12-13 · [GitHub](https://github.com/FangZhangTNS/Qwen3.8-Flash-Next-REAP-Pruned-Abliterated-EN-Writing-RP-V2) · 个人维护 · 中文 README
 
 **面向本地英文创作与角色扮演的 Qwen3.8-Flash-Next 剪枝量化 GGUF 模型**
 

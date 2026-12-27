@@ -1,6 +1,6 @@
 # Endgame-Labs/understudy
 
-⭐ 19 · Rust · MIT · 推送 2026-12-01 · [GitHub](https://github.com/Endgame-Labs/understudy) · 组织维护
+⭐ 20 · Rust · MIT · 推送 2026-12-01 · [GitHub](https://github.com/Endgame-Labs/understudy) · 组织维护
 
 **CPU 本地代理：为重复性窄问题训练小模型以替代上游决策模型调用**
 

@@ -1,6 +1,6 @@
 # better-vault/better-vault
 
-⭐ 171 · TypeScript · NOASSERTION · 推送 2026-12-15 · [GitHub](https://github.com/better-vault/better-vault) · [官网](https://better-vault.dev) · 组织维护
+⭐ 172 · TypeScript · NOASSERTION · 推送 2026-12-27 · [GitHub](https://github.com/better-vault/better-vault) · [官网](https://www.better-vault.dev) · 组织维护
 
 **开源 NotebookLM 替代品：用自选模型与来源对话并生成学习材料**
 

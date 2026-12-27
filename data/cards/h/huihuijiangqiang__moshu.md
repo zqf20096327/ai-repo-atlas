@@ -1,6 +1,6 @@
 # huihuijiangqiang/moshu
 
-⭐ 71 · Python · MIT · 推送 2026-12-24 · [GitHub](https://github.com/huihuijiangqiang/moshu) · [官网](https://ms.moshu-novel.com/) · 个人维护 · 中文 README
+⭐ 72 · Python · MIT · 推送 2026-12-27 · [GitHub](https://github.com/huihuijiangqiang/moshu) · [官网](https://ms.moshu-novel.com/) · 个人维护 · 中文 README
 
 **给中文长篇网文作者的 AI 小说写作工作台**
 

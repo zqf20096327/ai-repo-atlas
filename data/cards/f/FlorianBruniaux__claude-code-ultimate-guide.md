@@ -1,10 +1,10 @@
 # FlorianBruniaux/claude-code-ultimate-guide
 
-⭐ 7,784 · Python · CC-BY-SA-4.0 · 推送 2026-12-25 · [GitHub](https://github.com/FlorianBruniaux/claude-code-ultimate-guide) · [官网](https://cc.bruniaux.com/) · 个人维护
+⭐ 7,789 · Python · CC-BY-SA-4.0 · 推送 2026-12-27 · [GitHub](https://github.com/FlorianBruniaux/claude-code-ultimate-guide) · [官网](https://cc.bruniaux.com/) · 个人维护
 
-**面向工程师的 Claude Code 使用与 agent 工程指南（含 MCP 服务）**
+**面向开发者学习 Claude Code 的结构化教程与 MCP 索引库**
 
-关于 Claude Code 的结构化教程与参考资料仓库，内容以 Markdown 源文件形式存放，网站为主要阅读界面。覆盖安装、首个任务、学习路径、agent harness 工程、上下文与记忆、工作流、安全加固、评测与团队治理等主题，按 Start/Build/Scale/Resources/Updates 组织。提供 llms.txt 与 reference.yaml 等机器可读索引，并附带可通过 npx 安装的 MCP 服务器（17 个工具、7 个资源），供 Claude Code、Codex、Cursor 等客户端查询指南内容。指南本身采用 CC BY-SA 4.0 许可。
+围绕 Claude Code 的教学指南仓库：网站为主要阅读界面，仓库存放 Markdown 源文件、机器可读索引与贡献历史。内容按 Start/Build/Scale 组织，覆盖安装与首个任务、agent harness 工程、上下文工程、工作流、安全加固、可观测性、团队治理与成本核算等主题，并按角色（新手指引到工程经理）提供学习路径。附带 stdio MCP 服务器（npx 分发，17 个工具），可从 Claude Code、Codex、Cursor 等客户端查询指南内容。指南本体采用 CC BY-SA 4.0 许可。
 
 ## 筛选速览
 
@@ -20,25 +20,26 @@
 
 ## 能力要点
 
-- 按 Start/Build/Scale/Resources 组织的学习路径与角色分流建议
-- 以 Markdown 源文件加 navigation.json 机器可读索引的形式发布
-- 附带 npx 安装的 MCP 服务器，含 17 个工具与 7 个资源
-- 提供 CLAUDE.md 模板、速查表、测验与 PDF/EPUB 电子书
+- 按角色划分的七模块学习路径与知识测验/复习卡
+- 覆盖安全加固、权限、沙箱隔离与企业治理章节
+- 提供 stdio MCP 服务器（17 个工具）供任意 MCP 客户端查询指南
+- 提供 llms.txt 与 reference.yaml 机器可读索引
 
 ## 适用场景
 
-- 从零学习 Claude Code 的安装、权限模式与首个任务
-- 为团队设计 agent harness、上下文工程与安全边界
-- 把指南作为 MCP 服务器接入编码客户端随查随用
-- 团队推广前评估订阅策略、成本与治理方案
+- 团队从零学习并统一推广 Claude Code 使用规范
+- 设计 agent harness 与上下文工程方案时查阅模式与权衡
+- 通过 MCP 服务器在编码客户端中直接检索指南内容
+- 安全或平台角色制定权限与沙箱隔离策略
 
 ## 场景标签
 
-`教程课程` `提示工程` `模型评测` `网络安全` · 领域:Agent 开发
+`教程课程` · 领域:学习与行业
 
 ## 证据(README 行号)
 
 > L17: Learn Claude Code, build reliable agents, and scale their use safely. The website is the primary reading and discov
+> L240: |Machine-readable index|Search and retrieval by an AI assistant|Guide MCP|llms.txt and reference.yaml|
 > L242: ## MCP Server: Use the guide from any coding client
 
 ## 星数曲线
@@ -55,4 +56,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-26 · 置信度 high · 依据 README sha `747382b6bd0d` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-27 · 置信度 high · 依据 README sha `ddd22298fe2a` · [字段定义](../../DATASET.md)*

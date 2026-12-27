@@ -1,6 +1,6 @@
 # wisent-ai/ster
 
-⭐ 347 · Rust · MIT · 推送 2026-12-22 · [GitHub](https://github.com/wisent-ai/ster) · [官网](https://ster.wisent.com) · 组织维护
+⭐ 348 · Rust · MIT · 推送 2026-12-22 · [GitHub](https://github.com/wisent-ai/ster) · [官网](https://ster.wisent.com) · 组织维护
 
 **对开源权重 LLM 做表征读取与激活转向的 Rust 工具包**
 

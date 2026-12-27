@@ -1,6 +1,6 @@
 # skydost-team/skydost
 
-⭐ 3 · Python · MIT · 推送 2026-12-26 · [GitHub](https://github.com/skydost-team/skydost) · [官网](https://skydost-team.github.io/skydost/) · 组织维护
+⭐ 6 · Python · MIT · 推送 2026-12-27 · [GitHub](https://github.com/skydost-team/skydost) · [官网](https://skydost-team.github.io/skydost/) · 组织维护
 
 **给 Windows 用户的隐私优先语音桌面代理**
 

@@ -1,6 +1,6 @@
 # T8mars/Comfyui-Drama-3
 
-⭐ 37 · Python · GPL-3.0 · 推送 2026-11-11 · [GitHub](https://github.com/T8mars/Comfyui-Drama-3) · [官网](https://huggingface.co/t8star/Drama-3-Comfy) · 个人维护
+⭐ 37 · Python · GPL-3.0 · 推送 2026-12-27 · [GitHub](https://github.com/T8mars/Comfyui-Drama-3) · [官网](https://huggingface.co/t8star/Drama-3-Comfy) · 个人维护
 
 **给 ComfyUI 用户的本地 DRAMA-3 语音生成工作室与原生节点**
 

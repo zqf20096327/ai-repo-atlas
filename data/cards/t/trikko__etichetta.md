@@ -1,6 +1,6 @@
 # trikko/etichetta
 
-⭐ 23 · D · MIT · 推送 2026-10-06 · [GitHub](https://github.com/trikko/etichetta) · 个人维护
+⭐ 24 · D · MIT · 推送 2026-10-06 · [GitHub](https://github.com/trikko/etichetta) · 个人维护
 
 **D 语言编写的图像标注工具，面向 YOLO 数据集制作**
 

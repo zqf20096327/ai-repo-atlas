@@ -1,6 +1,6 @@
 # lucialuka/DroneLab
 
-⭐ 24 · Python · 推送 2026-12-26 · [GitHub](https://github.com/lucialuka/DroneLab) · [官网](https://dronelab-web.lucaf.me) · 个人维护 · 中文 README
+⭐ 61 · Python · 推送 2026-12-27 · [GitHub](https://github.com/lucialuka/DroneLab) · [官网](https://dronelab-web.lucaf.me) · 个人维护 · 中文 README
 
 **Mac/Web 端 3D 无人机仿真与在线强化学习训练平台**
 

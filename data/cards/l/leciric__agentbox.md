@@ -1,6 +1,6 @@
 # leciric/agentbox
 
-⭐ 25 · Go · MIT · 推送 2026-12-25 · [GitHub](https://github.com/leciric/agentbox) · [官网](https://agentbox.linting.dev) · 个人维护
+⭐ 25 · Go · MIT · 推送 2026-12-26 · [GitHub](https://github.com/leciric/agentbox) · [官网](https://agentbox.linting.dev) · 个人维护
 
 **在本机运行并管理一组 AI 编码 agent 的桌面应用**
 

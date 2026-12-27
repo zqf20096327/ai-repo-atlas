@@ -1,6 +1,6 @@
 # DaoyuanLi2816/pairjudge
 
-⭐ 172 · Python · MIT · 推送 2026-12-24 · [GitHub](https://github.com/DaoyuanLi2816/pairjudge) · [官网](https://daoyuanli2816.github.io/pairjudge/) · 个人维护
+⭐ 172 · Python · MIT · 推送 2026-12-26 · [GitHub](https://github.com/DaoyuanLi2816/pairjudge) · [官网](https://daoyuanli2816.github.io/pairjudge/) · 个人维护
 
 **以 Python 库形式提供 A/B/tie 成对 LLM 裁判的训练与推理**
 

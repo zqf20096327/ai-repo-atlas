@@ -1,6 +1,6 @@
 # notolog/notolog
 
-⭐ 32 · Python · MIT · 推送 2026-12-26 · [GitHub](https://github.com/notolog/notolog) · [官网](https://notolog.app) · 个人维护
+⭐ 33 · Python · MIT · 推送 2026-12-26 · [GitHub](https://github.com/notolog/notolog) · [官网](https://notolog.app) · 个人维护
 
 **面向写作者的本地优先 Markdown 编辑器，带 AI 助手**
 

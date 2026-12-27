@@ -1,6 +1,6 @@
 # chenkanglin198904/Personal_External_Brain
 
-⭐ 200 · Python · MIT · 推送 2026-09-29 · [GitHub](https://github.com/chenkanglin198904/Personal_External_Brain) · 个人维护 · 中文 README
+⭐ 201 · Python · MIT · 推送 2026-09-29 · [GitHub](https://github.com/chenkanglin198904/Personal_External_Brain) · 个人维护 · 中文 README
 
 **本地优先的个人知识图谱工具：从笔记/网页/PDF/音视频构建可溯源召回**
 

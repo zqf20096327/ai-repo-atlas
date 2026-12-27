@@ -1,6 +1,6 @@
 # sailry/sailry-harness
 
-⭐ 580 · Go · Apache-2.0 · 推送 2026-12-26 · [GitHub](https://github.com/sailry/sailry-harness) · [官网](https://sailry.dev) · 组织维护 · 中文 README
+⭐ 580 · Go · Apache-2.0 · 推送 2026-12-27 · [GitHub](https://github.com/sailry/sailry-harness) · [官网](https://sailry.dev) · 组织维护 · 中文 README
 
 **为 Go 开发者提供纯 Go 实现的 AI agent 运行时与原生应用 SDK**
 

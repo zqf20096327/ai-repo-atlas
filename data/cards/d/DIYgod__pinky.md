@@ -1,10 +1,10 @@
 # DIYgod/pinky
 
-⭐ 3,660 · Go · Apache-2.0 · 推送 2026-12-26 · [GitHub](https://github.com/DIYgod/pinky) · 个人维护 · 中文 README
+⭐ 3,674 · Go · Apache-2.0 · 推送 2026-12-27 · [GitHub](https://github.com/DIYgod/pinky) · 个人维护 · 中文 README
 
-**让 AI 代理在人工审批下操作 iPhone/Android 手机**
+**让 AI agent 在你监督下操作 iPhone/Android 手机的 MCP 网关应用**
 
-Pinky 是一个跨 macOS/Windows/Linux 的桌面应用，通过 MCP 协议让任意 AI 代理（Claude Code、Codex、Cursor 等）操作真实手机，同时用户在电脑上观看、批准高风险步骤、随时接管并查看带截图与录屏的操作记录。审批规则运行在 Pinky 自身的网关中，代理无法自行批准；银行/钱包类应用默认对代理不可见。手机端应用也可脱离电脑独立执行任务，模型可选 DeepSeek、Qwen、Kimi、Claude、Ollama 本地模型等。当前为 pre-alpha 状态。
+桌面应用（macOS/Windows/Linux）通过 MCP 协议让 Claude Code、Codex、Cursor 等任意 agent 操作真实手机：屏幕镜像、审批支付/删除/发送等敏感步骤、随时接管并生成步骤级记录报告。审批规则由 Pinky 网关强制执行而非 agent 提示词约束。手机端应用可脱离电脑独立执行任务，支持 DeepSeek/Qwen/Claude 等模型或 Ollama 本地模型。当前为 pre-alpha 状态，数据保留在本机。
 
 ## 筛选速览
 
@@ -20,16 +20,17 @@ Pinky 是一个跨 macOS/Windows/Linux 的桌面应用，通过 MCP 协议让任
 
 ## 能力要点
 
-- MCP 网关强制审批：支付、发消息、删除等步骤等待用户点击，代理无法自我批准
-- 支持 Android 10-17 与 iOS 16+，Windows/Linux/macOS 三平台原生应用（无 Electron）
-- 手机端应用可脱离电脑独立运行任务，模型可选云端或 Ollama/LM Studio 本地
-- 每步操作留存文字、截图与录屏，可导出 HTML 报告
+- MCP 网关强制审批：支付/删除/发送等步骤由网关拦截，agent 无法自行批准
+- Android 13+ 提供隐藏第二屏幕，agent 操作不影响本人使用手机
+- 每步含文字描述、截图与标记录屏，可导出 HTML 报告
+- 自带 adb，无需额外安装 Android 工具
 
 ## 适用场景
 
-- 让 Claude Code 等代理在手机上执行任务，我逐步审批放行
-- 手机端定时任务或条件触发的自动化，完成后留档可查
-- 锁着的手机从电脑端用 Touch ID 确认远程解锁
+- 让 Claude Code 等 agent 代为操作手机完成批量任务
+- 对支付、转账等敏感操作逐一人工审批
+- 手机上直接用自带应用执行语音输入的任务
+- 定时执行手机任务并记录全程操作
 
 ## 场景标签
 
@@ -39,6 +40,7 @@ Pinky 是一个跨 macOS/Windows/Linux 的桌面应用，通过 MCP 协议让任
 
 > L7: Pinky lets any agent (Claude Code, Claude Desktop, Codex, Cursor or a script) operate a real iPhone or Android phone
 > L11: - **Any agent, one click.** Settings › Agents connects Claude Code, Claude Desktop, Codex, Cursor and more, and any
+> L17:  You decide what waits: Pinky You approve the risky steps. Payments, trades and transfers wait for your click; in S
 
 ## 星数曲线
 
@@ -54,4 +56,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-24 · 置信度 high · 依据 README sha `c86f19f35b69` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-27 · 置信度 high · 依据 README sha `2863a666375a` · [字段定义](../../DATASET.md)*

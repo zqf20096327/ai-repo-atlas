@@ -1,6 +1,6 @@
 # MCDlu/SkyVision
 
-⭐ 3 · Python · 推送 2026-12-25 · [GitHub](https://github.com/MCDlu/SkyVision) · 个人维护 · 中文 README
+⭐ 4 · Python · 推送 2026-12-25 · [GitHub](https://github.com/MCDlu/SkyVision) · 个人维护 · 中文 README
 
 **给 Windows 用户的桌面 AI Agent：看网页、答题、自动操作浏览器与桌面**
 

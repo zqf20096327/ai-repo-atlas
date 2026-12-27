@@ -1,6 +1,6 @@
 # jrmy-dev/gitsu
 
-⭐ 6 · TypeScript · MIT · 推送 2026-12-26 · [GitHub](https://github.com/jrmy-dev/gitsu) · [官网](https://gitsu.byjrmy.dev) · 个人维护
+⭐ 7 · TypeScript · MIT · 推送 2026-12-27 · [GitHub](https://github.com/jrmy-dev/gitsu) · [官网](https://gitsu.byjrmy.dev) · 个人维护
 
 **跨平台桌面 Git 客户端：提交图、交互式 rebase、三方合并，无账号**
 

@@ -1,6 +1,6 @@
 # TWO-ICE/awesome-manyu
 
-⭐ 65 · Python · NOASSERTION · 推送 2026-12-21 · [GitHub](https://github.com/TWO-ICE/awesome-manyu) · [官网](https://canvas.luoshu.wavesbig.cn) · 个人维护 · 中文 README
+⭐ 66 · Python · NOASSERTION · 推送 2026-12-21 · [GitHub](https://github.com/TWO-ICE/awesome-manyu) · [官网](https://canvas.luoshu.wavesbig.cn) · 个人维护 · 中文 README
 
 **开源漫剧/AI 短剧工具清单：342 个项目按生产流水线分类**
 

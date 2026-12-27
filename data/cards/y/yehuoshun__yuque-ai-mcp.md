@@ -1,6 +1,6 @@
 # yehuoshun/yuque-ai-mcp
 
-⭐ 15 · TypeScript · MIT · 推送 2026-12-23 · [GitHub](https://github.com/yehuoshun/yuque-ai-mcp) · 个人维护 · 中文 README
+⭐ 16 · TypeScript · MIT · 推送 2026-12-23 · [GitHub](https://github.com/yehuoshun/yuque-ai-mcp) · 个人维护 · 中文 README
 
 **给 AI Agent 提供语雀全功能操作的 MCP Server**
 

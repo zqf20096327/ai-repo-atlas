@@ -1,6 +1,6 @@
 # JustInCache/awesome-mcp-collection
 
-⭐ 27 · Python · MIT · 推送 2026-12-26 · [GitHub](https://github.com/JustInCache/awesome-mcp-collection) · [官网](https://github.com/JustInCache/awesome-mcp-collection) · 个人维护
+⭐ 28 · Python · MIT · 推送 2026-12-27 · [GitHub](https://github.com/JustInCache/awesome-mcp-collection) · [官网](https://github.com/JustInCache/awesome-mcp-collection) · 个人维护
 
 **按分类整理的 MCP 服务器清单，附可用配置**
 

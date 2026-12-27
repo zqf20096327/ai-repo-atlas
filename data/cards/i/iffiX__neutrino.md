@@ -1,6 +1,6 @@
 # iffiX/neutrino
 
-⭐ 466 · Python · MIT · 推送 2026-12-26 · [GitHub](https://github.com/iffiX/neutrino) · [官网](https://neutrinohub.net/) · 个人维护 · 中文 README
+⭐ 481 · Python · MIT · 推送 2026-12-27 · [GitHub](https://github.com/iffiX/neutrino) · [官网](https://neutrinohub.net/) · 个人维护 · 中文 README
 
 **给程序员和学生的自托管远程访问中枢，一键部署 AI 工具**
 

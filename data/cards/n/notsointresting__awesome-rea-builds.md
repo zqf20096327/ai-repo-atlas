@@ -1,6 +1,6 @@
 # notsointresting/awesome-rea-builds
 
-⭐ 6 · HTML · MIT · 推送 2026-11-11 · [GitHub](https://github.com/notsointresting/awesome-rea-builds) · [官网](https://notsointresting.github.io/awesome-rea-builds/) · 个人维护
+⭐ — · [GitHub]() · 个人维护
 
 **面向逆向工程研究者的 REA 实际项目案例目录（44 例）**
 
@@ -11,7 +11,7 @@
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-knowledge` | 知识聚合/清单类 |
-| 许可风险 | `permissive` | MIT |
+| 许可风险 | `permissive` | — |
 | 部署形态 | `None` |  |
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |

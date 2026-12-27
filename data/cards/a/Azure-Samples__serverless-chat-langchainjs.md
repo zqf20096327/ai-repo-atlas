@@ -1,6 +1,6 @@
 # Azure-Samples/serverless-chat-langchainjs
 
-⭐ 871 · TypeScript · MIT · 推送 2026-12-11 · [GitHub](https://github.com/Azure-Samples/serverless-chat-langchainjs) · 组织维护
+⭐ 870 · TypeScript · MIT · 推送 2026-12-11 · [GitHub](https://github.com/Azure-Samples/serverless-chat-langchainjs) · 组织维护
 
 **开发者示例：用 LangChain.js 在 Azure 上搭建 RAG 聊天应用**
 

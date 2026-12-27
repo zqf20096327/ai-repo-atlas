@@ -1,6 +1,6 @@
 # john-rocky/coreai-model-zoo
 
-⭐ 471 · Python · NOASSERTION · 推送 2026-12-24 · [GitHub](https://github.com/john-rocky/coreai-model-zoo) · [官网](https://john-rocky.github.io/coreai-model-zoo/) · 个人维护
+⭐ 472 · Python · NOASSERTION · 推送 2026-12-24 · [GitHub](https://github.com/john-rocky/coreai-model-zoo) · [官网](https://john-rocky.github.io/coreai-model-zoo/) · 个人维护
 
 **为 iOS/macOS 开发者提供 Core AI 端侧模型目录与转换配方**
 

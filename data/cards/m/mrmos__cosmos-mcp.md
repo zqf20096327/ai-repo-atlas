@@ -1,6 +1,6 @@
 # mrmos/cosmos-mcp
 
-⭐ 30 · TypeScript · MIT · 推送 2026-11-20 · [GitHub](https://github.com/mrmos/cosmos-mcp) · [官网](https://www.npmjs.com/package/cosmos-mcp) · 个人维护
+⭐ 31 · TypeScript · MIT · 推送 2026-11-20 · [GitHub](https://github.com/mrmos/cosmos-mcp) · [官网](https://www.npmjs.com/package/cosmos-mcp) · 个人维护
 
 **让 AI 客户端搜索 Cosmos 并构建 moodboard 的 MCP 服务器**
 

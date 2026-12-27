@@ -1,6 +1,6 @@
 # freelensapp/freelens-ai-extension
 
-⭐ 38 · TypeScript · MIT · 推送 2026-12-26 · [GitHub](https://github.com/freelensapp/freelens-ai-extension) · [官网](https://freelens.app/) · 组织维护
+⭐ 38 · TypeScript · MIT · 推送 2026-12-27 · [GitHub](https://github.com/freelensapp/freelens-ai-extension) · [官网](https://freelens.app/) · 组织维护
 
 **Freelens 的 Kubernetes 集群 AI 聊天扩展，靠 LLM API 或本地模型运行**
 

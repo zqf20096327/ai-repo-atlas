@@ -1,6 +1,6 @@
 # sumioshi/wacrew
 
-⭐ 41 · TypeScript · Apache-2.0 · 推送 2026-12-23 · [GitHub](https://github.com/sumioshi/wacrew) · [官网](https://wacrew.com.br) · 个人维护
+⭐ 43 · TypeScript · Apache-2.0 · 推送 2026-12-23 · [GitHub](https://github.com/sumioshi/wacrew) · [官网](https://wacrew.com.br) · 个人维护
 
 **以本人口吻自动回复 WhatsApp 客户消息的自托管助手**
 

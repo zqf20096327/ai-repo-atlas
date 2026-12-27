@@ -1,6 +1,6 @@
 # KeyArgo/hail-hermes
 
-⭐ 9 · Python · MIT · 推送 2026-12-16 · [GitHub](https://github.com/KeyArgo/hail-hermes) · [官网](https://keyargo.github.io/hermes-suite/hail-hermes.html) · 个人维护
+⭐ — · [GitHub]() · 个人维护
 
 **给自托管 Hermes agent 加语音界面的插件，支持手表配对**
 
@@ -11,7 +11,7 @@ Hermes Agent 插件，包含 hub、桌面面板与手机/手表客户端，为�
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-native` | 本体是模型或模型工具 |
-| 许可风险 | `permissive` | MIT |
+| 许可风险 | `permissive` | — |
 | 部署形态 | `None` |  |
 | 模型依赖 | local-ok | 支持本地模型 |
 | 硬件要求 | — | 无带数字的原话,不猜 |

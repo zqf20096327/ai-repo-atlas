@@ -1,6 +1,6 @@
 # saksham10arora-dotcom/Margin
 
-⭐ 80 · Python · Apache-2.0 · 推送 2026-12-11 · [GitHub](https://github.com/saksham10arora-dotcom/Margin) · [官网](https://saksham.digital/margin) · 个人维护
+⭐ 80 · Python · Apache-2.0 · 推送 2026-12-27 · [GitHub](https://github.com/saksham10arora-dotcom/Margin) · [官网](https://saksham.digital/margin) · 个人维护
 
 **给在线课程学习者：边看视频边自动生成 Obsidian 学习笔记**
 

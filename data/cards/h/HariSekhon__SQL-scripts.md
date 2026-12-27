@@ -1,6 +1,6 @@
 # HariSekhon/SQL-scripts
 
-⭐ 492 · Shell · MIT · 推送 2026-12-24 · [GitHub](https://github.com/HariSekhon/SQL-scripts) · 个人维护
+⭐ 493 · Shell · MIT · 推送 2026-12-24 · [GitHub](https://github.com/HariSekhon/SQL-scripts) · 个人维护
 
 **给 DBA/DevOps 的 100+ 条多数据库 SQL 脚本集**
 

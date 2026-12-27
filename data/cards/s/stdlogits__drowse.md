@@ -1,6 +1,6 @@
 # stdlogits/drowse
 
-⭐ 17 · Python · AGPL-3.0 · 推送 2026-12-22 · [GitHub](https://github.com/stdlogits/drowse) · [官网](https://drowse.ai) · 个人维护
+⭐ 18 · Python · AGPL-3.0 · 推送 2026-12-27 · [GitHub](https://github.com/stdlogits/drowse) · [官网](https://drowse.ai) · 个人维护
 
 **LLM 机制可解释性研究工作台：激活转向与内部状态监控**
 

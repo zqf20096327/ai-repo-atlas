@@ -1,6 +1,6 @@
 # hu-zlatan/embodied-ai-radar
 
-⭐ 18 · Python · MIT · 推送 2026-12-26 · [GitHub](https://github.com/hu-zlatan/embodied-ai-radar) · [官网](https://embodied-ai-radar.com/) · 个人维护 · 中文 README
+⭐ 18 · Python · MIT · 推送 2026-12-27 · [GitHub](https://github.com/hu-zlatan/embodied-ai-radar) · [官网](https://embodied-ai-radar.com/) · 个人维护 · 中文 README
 
 **具身智能与机器人学习的中英双语每日更新论文/资源地图**
 

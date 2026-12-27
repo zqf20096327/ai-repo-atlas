@@ -1,6 +1,6 @@
 # dograh-hq/dograh
 
-⭐ 6,472 · Python · BSD-2-Clause · 推送 2026-12-26 · [GitHub](https://github.com/dograh-hq/dograh) · [官网](https://app.dograh.com) · 组织维护
+⭐ 6,475 · Python · BSD-2-Clause · 推送 2026-12-27 · [GitHub](https://github.com/dograh-hq/dograh) · [官网](https://app.dograh.com) · 组织维护
 
 **自托管开源语音 AI 平台：可视化搭建语音代理并接电话**
 

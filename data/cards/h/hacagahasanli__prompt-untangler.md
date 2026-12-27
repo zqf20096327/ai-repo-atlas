@@ -1,6 +1,6 @@
 # hacagahasanli/prompt-untangler
 
-⭐ 3 · Swift · MIT · 推送 2026-12-25 · [GitHub](https://github.com/hacagahasanli/prompt-untangler) · [官网](https://hacagahasanli.github.io/prompt-untangler/) · 个人维护
+⭐ 3 · Swift · MIT · 推送 2026-12-27 · [GitHub](https://github.com/hacagahasanli/prompt-untangler) · [官网](https://hacagahasanli.github.io/prompt-untangler/) · 个人维护
 
 **Mac/Windows 菜单栏小工具：把草稿提示词改写为结构化提示词**
 

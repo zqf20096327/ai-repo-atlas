@@ -1,6 +1,6 @@
 # open-neko/openneko
 
-⭐ 26 · Go · Apache-2.0 · 推送 2026-12-23 · [GitHub](https://github.com/open-neko/openneko) · [官网](https://openneko.app) · 个人维护
+⭐ 26 · Go · Apache-2.0 · 推送 2026-12-27 · [GitHub](https://github.com/open-neko/openneko) · [官网](https://openneko.app) · 个人维护
 
 **自托管的开源 AI 运营平台：连接企业数据回答问题、跑流程并执行待批操作**
 

@@ -1,6 +1,6 @@
 # topmindspace/dsh-super-kanban
 
-⭐ 195 · JavaScript · MIT · 推送 2026-12-26 · [GitHub](https://github.com/topmindspace/dsh-super-kanban) · [官网](https://topmindspace.github.io/dsh-super-kanban/) · 个人维护 · 中文 README
+⭐ 201 · JavaScript · MIT · 推送 2026-12-27 · [GitHub](https://github.com/topmindspace/dsh-super-kanban) · [官网](https://topmindspace.github.io/dsh-super-kanban/) · 个人维护 · 中文 README
 
 **面向 DeepSeek Harness 与 MiniMax Code 用户的本地优先任务看板插件**
 

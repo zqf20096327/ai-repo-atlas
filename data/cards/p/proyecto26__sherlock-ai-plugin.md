@@ -1,6 +1,6 @@
 # proyecto26/sherlock-ai-plugin
 
-⭐ 39 · TypeScript · MIT · 推送 2026-08-31 · [GitHub](https://github.com/proyecto26/sherlock-ai-plugin) · 个人维护
+⭐ 40 · TypeScript · MIT · 推送 2026-08-31 · [GitHub](https://github.com/proyecto26/sherlock-ai-plugin) · 个人维护
 
 **面向 Claude Code/Cursor 等的科研论文技能插件合集（6 个技能）**
 

@@ -1,6 +1,6 @@
 # postory-io/postory
 
-⭐ 105 · Python · AGPL-3.0 · 推送 2026-12-24 · [GitHub](https://github.com/postory-io/postory) · [官网](https://postory.io) · 组织维护
+⭐ 108 · Python · AGPL-3.0 · 推送 2026-12-26 · [GitHub](https://github.com/postory-io/postory) · [官网](https://postory.io) · 组织维护
 
 **自托管 AI 社媒排期与内容创作工具，多平台发布**
 

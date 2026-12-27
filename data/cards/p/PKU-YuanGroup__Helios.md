@@ -1,10 +1,10 @@
 # PKU-YuanGroup/Helios
 
-⭐ 2,321 · Python · Apache-2.0 · 推送 2026-11-01 · [GitHub](https://github.com/PKU-YuanGroup/Helios) · [官网](https://pku-yuangroup.github.io/Helios-Page) · 组织维护 · 中文 README
+⭐ 2,322 · Python · Apache-2.0 · 推送 2026-12-27 · [GitHub](https://github.com/PKU-YuanGroup/Helios) · [官网](https://pku-yuangroup.github.io/Helios-Page) · 组织维护 · 中文 README
 
-**14B 实时长视频生成模型：分钟级视频合成，支持图/文生视频**
+**14B 实时长视频生成模型：单卡 H100 以 19.5 FPS 生成分钟级视频**
 
-北大 Yuan Group 发布的视频生成模型官方实现，14B 参数，在单张 H100 上实现 19.5 FPS 端到端推理（Ascend NPU 约 10 FPS），可生成长达分钟级的视频，且不依赖常见防漂移策略与标准加速技巧。提供 Helios-Base/Mid/Distilled 三个权重，覆盖文生视频、图生视频、视频到视频与交互式生成；采用自回归分块方式，每块生成 33 帧。提供推理脚本、Group Offloading（约 6GB VRAM）、多卡上下文并行及 Diffusers/SGLang/vLLM-Omni 管线，已获 TPAMI 录用。
+北京大学 YuanGroup 发布的视频生成模型官方实现，提供 Helios-Base/Mid/Distilled 三个权重（均支持文生视频、图生视频、视频到视频与交互式生成）。采用自回归方式按 chunk 生成 33 帧，不依赖 anti-drifting 策略与 KV-cache 等常规加速技术；提供 Group Offloading（约 6GB VRAM）与多 GPU Context Parallelism 推理方案，并有 Diffusers、SGLang-Diffusion、vLLM-Omni、Ascend NPU 的 Day-0 支持。安装需 git clone 源码并从 HuggingFace/ModelScope 下载权重。
 
 ## 筛选速览
 
@@ -20,17 +20,17 @@
 
 ## 能力要点
 
-- 单张 H100 上 19.5 FPS 端到端实时推理（Ascend NPU 约 10 FPS）
-- 三个模型版本均支持 T2V/I2V/V2V/Interactive
-- Group Offloading 将 VRAM 降至约 6GB，支持多卡上下文并行（Ulysses/Ring/Unified 等）
-- Diffusers、SGLang-Diffusion、vLLM-Omni Day-0 支持
+- 三个 14B 权重（Base/Mid/Distilled）均支持 T2V/I2V/V2V/Interactive
+- 单 H100 端到端推理 19.5 FPS，Ascend NPU 约 10 FPS
+- Group Offloading 将 VRAM 需求降至约 6GB，并支持 4 种 Context Parallelism 后端
+- Day-0 支持 Diffusers、SGLang-Diffusion、vLLM-Omni 与 Ascend NPU
 
 ## 适用场景
 
-- 从文本或图片生成分分钟级的长视频
-- 消费级显卡上通过 Group Offloading 运行视频生成
-- 多 GPU 环境下并行推理生成高分辨率视频
-- 通过 Diffusers 管线将模型集成到现有工作流
+- 在单卡上生成长达分钟级的视频
+- 从一张图片生成视频（I2V）
+- GPU 显存有限时用 Group Offloading 运行推理
+- 多 GPU 环境下并行推理加速
 
 ## 场景标签
 
@@ -39,8 +39,8 @@
 ## 证据(README 行号)
 
 > L19: This repository is the official implementation of Helios, which is a breakthrough video generation model that achie
-> L125: We provide inference scripts for all models covering text-to-video, image-to-video, and video-to-video in this dir
-> L43: * `[2026.03.08]` 🚀 Helios now fully supports Group Offloading and Context Parallelism! These features significantly
+> L112: Helios uses an autoregressive approach that generates **33 frames per chunk**. For optimal performance, `num_frame
+> L146: Helios supports group offloading to significantly reduce VRAM consumption, allowing you to run on GPU with limited
 
 ## 星数曲线
 
@@ -56,4 +56,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-11-23 · 置信度 high · 依据 README sha `b51b9b2aafa8` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-27 · 置信度 high · 依据 README sha `569f14060e0e` · [字段定义](../../DATASET.md)*

@@ -1,6 +1,6 @@
 # Paca-AI/paca
 
-⭐ 2,236 · Go · Apache-2.0 · 推送 2026-12-26 · [GitHub](https://github.com/Paca-AI/paca) · [官网](https://paca-ai.org)
+⭐ 2,237 · Go · Apache-2.0 · 推送 2026-12-27 · [GitHub](https://github.com/Paca-AI/paca) · [官网](https://paca-ai.org)
 
 **自托管项目管理平台：AI 代理与人类同板协作的 Scrum 工具**
 

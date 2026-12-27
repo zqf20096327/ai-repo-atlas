@@ -1,6 +1,6 @@
 # Rimagination/clab
 
-⭐ 7 · TypeScript · MIT · 推送 2026-12-26 · [GitHub](https://github.com/Rimagination/clab) · [官网](https://www.clab.work/) · 个人维护 · 中文 README
+⭐ 8 · TypeScript · MIT · 推送 2026-12-27 · [GitHub](https://github.com/Rimagination/clab) · [官网](https://www.clab.work/) · 个人维护 · 中文 README
 
 **本地多 Agent 协作桌面应用：一个通讯录管理多个编码 Agent 并拉群协作**
 

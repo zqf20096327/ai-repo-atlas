@@ -1,6 +1,6 @@
 # hooosberg/tedcub
 
-⭐ 17 · TypeScript · MIT · 推送 2026-12-25 · [GitHub](https://github.com/hooosberg/tedcub) · [官网](https://tedcub.hooosberg.com/) · 个人维护 · 中文 README
+⭐ 18 · TypeScript · MIT · 推送 2026-12-27 · [GitHub](https://github.com/hooosberg/tedcub) · [官网](https://tedcub.hooosberg.com/) · 个人维护 · 中文 README
 
 **本地优先的多智能体桌面聊天 OS，接入自有 AI CLI 与 API**
 

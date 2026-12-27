@@ -1,10 +1,10 @@
 # jasonmanesis/Satellite-Imagery-Datasets-Containing-Ships
 
-⭐ 613 · MIT · 推送 2026-12-26 · [GitHub](https://github.com/jasonmanesis/Satellite-Imagery-Datasets-Containing-Ships) · 个人维护
+⭐ 613 · MIT · 推送 2026-12-27 · [GitHub](https://github.com/jasonmanesis/Satellite-Imagery-Datasets-Containing-Ships) · 个人维护
 
-**面向船舶检测/分割任务的雷达与光学卫星数据集清单**
+**面向船舶检测与分割任务的卫星影像数据集清单**
 
-以表格与逐条说明的形式整理用于船舶检测、分类、语义分割与实例分割的 SAR 与光学卫星数据集，每条条目包含作者、年份、支持任务、图像规格、标注格式、论文与数据集链接。面向计算机视觉、机器学习、遥感与海事分析领域的研究与实际应用（海事监控、海军行动、自主系统开发）使用者。本仓库本身不含代码或模型，仅作数据集编目。
+该仓库汇总用于船舶检测、分类、语义分割与实例分割任务的雷达（SAR）与光学卫星影像数据集，按雷达与光学两类以表格组织，列出数据集名称、作者、年份、支持任务与获取链接。每个数据集附有图像数量、分辨率、极化方式、标注格式等说明及论文与数据集下载链接。适用对象为从事计算机视觉、遥感与海事分析研究的用户。仓库本身不包含模型或代码，仅提供数据集索引与元信息。
 
 ## 筛选速览
 
@@ -20,27 +20,25 @@
 
 ## 能力要点
 
-- SAR 数据集以表格按任务（检测/语义分割/实例分割/分类/回归）标注支持情况
-- 每个数据集条目给出图像数量、分辨率、极化方式与标注格式等规格说明
-- 每条附论文链接与数据集获取链接
-- 同时覆盖雷达（SAR）与光学卫星数据两类
+- 按检测/语义分割/实例分割/分类/回归任务整理的数据集对照表
+- 每个数据集附图像规模、分辨率、极化、标注格式等元信息
+- 提供各数据集的论文链接与下载链接
 
 ## 适用场景
 
-- 为船舶检测或分割任务寻找合适的公开数据集
-- 查阅 SAR 船舶数据集的分辨率、标注格式与获取渠道
-- 海事监控相关研究的遥感数据选型
+- 为船舶检测/分割模型训练选择合适数据集
+- 调研 SAR 与光学遥感舰船数据集的标注格式与规模
+- 查找数据集对应论文以了解基准设置
 
 ## 场景标签
 
-`精选清单` · 领域:学习与行业
+`目标检测` `精选清单` · 领域:学习与行业
 
 ## 证据(README 行号)
 
-> L5: # **Satellite imagery datasets containing ships.**
-> L7: This repository provides a comprehensive list of radar and optical satellite datasets curated for ship detection, cl
-> L13: ## A) Table with available datasets:
+> L8: This repository provides a comprehensive list of radar and optical satellite datasets curated for ship detection, cl
+> L13: # :satellite: Radar Satellite Datasets
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-26 · 置信度 high · 依据 README sha `8932a5f5a6d5` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-27 · 置信度 high · 依据 README sha `ebd0c7d985fd` · [字段定义](../../DATASET.md)*

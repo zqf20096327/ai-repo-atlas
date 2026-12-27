@@ -1,6 +1,6 @@
 # d3ara1n/asterism
 
-⭐ 68 · TypeScript · MIT · 推送 2026-12-25 · [GitHub](https://github.com/d3ara1n/asterism) · [官网](https://asterism.dearain.dev) · 个人维护
+⭐ 69 · TypeScript · MIT · 推送 2026-12-25 · [GitHub](https://github.com/d3ara1n/asterism) · [官网](https://asterism.dearain.dev) · 个人维护
 
 **桌面画布环境：为 agent 组织资源并协作推进工作**
 

@@ -1,6 +1,6 @@
 # transparent-pegasus/utsurigi
 
-⭐ 9 · Rust · MIT · 推送 2026-11-17 · [GitHub](https://github.com/transparent-pegasus/utsurigi) · 个人维护
+⭐ — · [GitHub]() · 个人维护
 
 **为多服务 AI Bot 外置数据并统一管理的工具**
 
@@ -11,7 +11,7 @@ utsurigi 将 AI Bot 的数据外置到统一存储（默认经 Bot 连接器写�
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-ecosystem` | LLM/agent 周边工具 |
-| 许可风险 | `permissive` | MIT |
+| 许可风险 | `permissive` | — |
 | 部署形态 | `None` |  |
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |

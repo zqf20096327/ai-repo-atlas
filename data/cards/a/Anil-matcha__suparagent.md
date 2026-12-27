@@ -1,16 +1,16 @@
 # Anil-matcha/suparagent
 
-⭐ 7,423 · Python · Apache-2.0 · 推送 2026-12-26 · [GitHub](https://github.com/Anil-matcha/suparagent) · [官网](https://suparagent.ai) · 个人维护
+⭐ 7,429 · Python · Apache-2.0 · 推送 2026-12-27 · [GitHub](https://github.com/Anil-matcha/suparagent) · [官网](https://suparagent.ai) · 个人维护
 
-**自托管 AI 同事工作区：命名 agent、记忆、例程与审批**
+**自托管的 AI 同事工作区：命名 agent、记忆与审批**
 
-为 AI 同事提供统一工作区的开源应用：创建带名称、角色、引擎、工作区与审批设置的 agent，支持团队委派（lead 委派给专家）、记忆保存与召回、定时/webhook 例程、任务板与日历、MCP 工具市场与 Composio 应用连接，动作可设为 Ask-first 等审批模式。本身不含模型，需接入 Claude Code、Codex、Gemini CLI、OpenRouter 或 OpenAI 兼容 API 等引擎。桌面端从源码运行或下载实验性安装包，亦可自托管服务器；托管服务为独立产品。
+一个用于运行 AI 同事的工作区应用：用户创建命名 agent，为其分配角色、工作区、记忆与审批模式，支持团队 lead 将任务委托给专家 agent、定时/ webhook 触发的 routine、任务板与日历、可录制的操作回放（实验性）以及手机端配对控制。桌面版从源码运行，也可自托管服务器；不含模型，需自备引擎（Claude Code、Codex CLI、Gemini CLI、OpenRouter、Ollama 等）与 provider 账户。项目处于早期，安装包未签名。
 
 ## 筛选速览
 
 | 维度 | 判定 | 备注 |
 |---|---|---|
-| AI 角色 | `ai-ecosystem` | LLM/agent 周边工具 |
+| AI 角色 | `ai-native` | 本体是模型或模型工具 |
 | 许可风险 | `permissive` | Apache-2.0 |
 | 部署形态 | `desktop` | 安装包/桌面程序 |
 | 模型依赖 | local-ok | 支持本地模型 |
@@ -20,27 +20,26 @@
 
 ## 能力要点
 
-- 命名 agent 支持 job、workspace、记忆、例程与审批模式
-- 团队委派：lead agent 拆分任务交给专家并汇总
-- 接入多种引擎：Claude Code、Codex、Gemini CLI、OpenRouter、Ollama 等
-- 例程按计划/webhook/手动运行，动作需人工审批
+- 命名 agent 配独立工作区、记忆、routine 与审批模式（Ask first 等）
+- lead agent 可将任务拆分并委托给专家 agent 协作
+- 支持 Claude Code/Codex/Gemini CLI/ACP/OpenRouter/Ollama 等多种引擎
+- Today 视图汇总待审批、routine 结果与引擎失败
 
 ## 适用场景
 
-- 为不同岗位创建多个 AI 同事并分配工作区协作完成任务
-- 定时执行提示词例程并逐次审查结果
-- 通过 Composio/MCP 给 agent 接入 GitHub、Gmail 等工具
-- 自托管服务器上保持 agent 与例程持续可用
+- 组建 researcher+editor 类 agent 团队协作产出项目简报
+- 为重复任务设置定时 routine 并逐次审批结果
+- 自托管服务器让 agent 与 routine 持续可用
 
 ## 场景标签
 
-`AI 助手` `多智能体` · 领域:Agent 开发
+`AI 助手` `GUI 自动化` `多智能体` · 领域:Agent 开发
 
 ## 证据(README 行号)
 
+> L3: **A workspace for AI coworkers.**
+> L10: Bring your own engine and provider account. Suparagent does not include a model
 > L140: Connect an engine you already use: Claude Code or Codex CLI, Gemini CLI,
-> L143: as Ollama or LM Studio. Available tools vary by engine; image input and agent
-> L153: When an agent answers, the selected engine receives the prompt and the context
 
 ## 星数曲线
 
@@ -56,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-22 · 置信度 high · 依据 README sha `efe472539337` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-27 · 置信度 high · 依据 README sha `2b90db1a86fa` · [字段定义](../../DATASET.md)*

@@ -1,6 +1,6 @@
 # CHplus0/dsh-learning-mode
 
-⭐ 11 · JavaScript · NOASSERTION · 推送 2026-10-08 · [GitHub](https://github.com/CHplus0/dsh-learning-mode) · 个人维护 · 中文 README
+⭐ 12 · JavaScript · NOASSERTION · 推送 2026-10-08 · [GitHub](https://github.com/CHplus0/dsh-learning-mode) · 个人维护 · 中文 README
 
 **DeepSeek Harness 学习模式 agent 预设：边写代码边教学**
 

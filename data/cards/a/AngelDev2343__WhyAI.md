@@ -1,6 +1,6 @@
 # AngelDev2343/WhyAI
 
-⭐ 15 · HTML · 推送 2026-07-18 · [GitHub](https://github.com/AngelDev2343/WhyAI) · [官网](https://www.whyai.live/) · 组织维护
+⭐ — · [GitHub]() · 组织维护
 
 **浏览器内在线/离线双模式的生成式 AI 聊天助手**
 

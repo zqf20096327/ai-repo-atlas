@@ -1,6 +1,6 @@
 # Boom-Vitt/local-ai-gpt6-privacy-guide
 
-⭐ 10 · Python · MIT · 推送 2026-10-22 · [GitHub](https://github.com/Boom-Vitt/local-ai-gpt6-privacy-guide) · 个人维护
+⭐ 11 · Python · MIT · 推送 2026-10-22 · [GitHub](https://github.com/Boom-Vitt/local-ai-gpt6-privacy-guide) · 个人维护
 
 **泰语优先的本地 AI 隐私工作流指南：本地处理+掩码后经批准上云**
 

@@ -1,6 +1,6 @@
 # yPin9/Learning-with-Claude
 
-⭐ 50 · Python · 推送 2026-12-26 · [GitHub](https://github.com/yPin9/Learning-with-Claude) · [官网](https://ypin9.github.io/Learning-with-Claude/) · 个人维护 · 中文 README
+⭐ 51 · Python · 推送 2026-12-26 · [GitHub](https://github.com/yPin9/Learning-with-Claude) · [官网](https://ypin9.github.io/Learning-with-Claude/) · 个人维护 · 中文 README
 
 **用 Claude 協作撰寫的 92 門繁體中文技術教材合集**
 

@@ -1,6 +1,6 @@
 # kenz1117/dsh-ui-usage-billing
 
-⭐ 118 · TypeScript · MIT · 推送 2026-12-26 · [GitHub](https://github.com/kenz1117/dsh-ui-usage-billing) · [官网](https://www.npmjs.com/package/@kenz1117/dsh-ui-usage-billing) · 个人维护 · 中文 README
+⭐ 118 · TypeScript · MIT · 推送 2026-12-27 · [GitHub](https://github.com/kenz1117/dsh-ui-usage-billing) · [官网](https://www.npmjs.com/package/@kenz1117/dsh-ui-usage-billing) · 个人维护 · 中文 README
 
 **DSH 宿主的 LLM 用量计费仪表盘插件：聚合账本与峰谷计价**
 

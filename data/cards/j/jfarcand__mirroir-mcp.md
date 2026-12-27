@@ -1,6 +1,6 @@
 # jfarcand/mirroir-mcp
 
-⭐ 614 · Swift · Apache-2.0 · 推送 2026-12-20 · [GitHub](https://github.com/jfarcand/mirroir-mcp) · [官网](https://mirroir.dev) · 个人维护
+⭐ 616 · Swift · Apache-2.0 · 推送 2026-12-20 · [GitHub](https://github.com/jfarcand/mirroir-mcp) · [官网](https://mirroir.dev) · 个人维护
 
 **让 MCP agent 通过 iPhone Mirroring 操作真实 iPhone 的 MCP 服务器**
 

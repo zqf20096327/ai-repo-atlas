@@ -1,6 +1,6 @@
 # mah11-dot-ui/B14-A1-waste-collecting-platform
 
-⭐ 30 · TypeScript · 推送 2026-12-24 · [GitHub](https://github.com/mah11-dot-ui/B14-A1-waste-collecting-platform) · [官网](https://waste-collecting-platform-client.vercel.app) · 个人维护
+⭐ 34 · TypeScript · 推送 2026-12-24 · [GitHub](https://github.com/mah11-dot-ui/B14-A1-waste-collecting-platform) · [官网](https://waste-collecting-platform-client.vercel.app) · 个人维护
 
 **面向家庭/企业的垃圾分类回收预约与运营管理平台**
 

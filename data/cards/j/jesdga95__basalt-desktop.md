@@ -1,6 +1,6 @@
 # jesdga95/basalt-desktop
 
-⭐ 28 · Rust · MIT · 推送 2026-12-26 · [GitHub](https://github.com/jesdga95/basalt-desktop) · [官网](https://basaltllm.com) · 个人维护
+⭐ 36 · Rust · MIT · 推送 2026-12-27 · [GitHub](https://github.com/jesdga95/basalt-desktop) · [官网](https://basaltllm.com) · 个人维护
 
 **一键安装配置运行 Basalt 引擎的桌面客户端，本地或远程 GPU 跑 LLM**
 

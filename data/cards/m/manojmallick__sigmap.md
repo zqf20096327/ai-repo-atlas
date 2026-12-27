@@ -1,6 +1,6 @@
 # manojmallick/sigmap
 
-⭐ 656 · JavaScript · MIT · 推送 2026-12-25 · [GitHub](https://github.com/manojmallick/sigmap) · [官网](https://sigmap.io/) · 个人维护
+⭐ 657 · JavaScript · MIT · 推送 2026-12-27 · [GitHub](https://github.com/manojmallick/sigmap) · [官网](https://sigmap.io/) · 个人维护
 
 **给 AI 编码工具提供确定性代码签名地图与 AI 回答核验**
 

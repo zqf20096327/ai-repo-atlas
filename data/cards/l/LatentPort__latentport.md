@@ -1,6 +1,6 @@
 # LatentPort/latentport
 
-⭐ 47 · Python · Apache-2.0 · 推送 2026-12-26 · [GitHub](https://github.com/LatentPort/latentport) · [官网](https://latentport.com) · 个人维护
+⭐ 48 · Python · Apache-2.0 · 推送 2026-12-26 · [GitHub](https://github.com/LatentPort/latentport) · [官网](https://latentport.com) · 个人维护
 
 **给开发者的 LLM 内部状态快照库：捕获/迁移/压缩推理记忆**
 

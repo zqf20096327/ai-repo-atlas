@@ -1,6 +1,6 @@
 # zephel01/Abyss
 
-⭐ 100 · Cuda · MIT · 推送 2026-12-26 · [GitHub](https://github.com/zephel01/Abyss) · [官网](https://huggingface.co/zephel01) · 个人维护
+⭐ 101 · Cuda · MIT · 推送 2026-12-27 · [GitHub](https://github.com/zephel01/Abyss) · [官网](https://huggingface.co/zephel01) · 个人维护
 
 **单张消费级 GPU 上运行 50-280GB MoE 大模型的本地推理引擎**
 

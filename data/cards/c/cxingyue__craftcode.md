@@ -1,6 +1,6 @@
 # cxingyue/craftcode
 
-⭐ 3 · Python · MIT · 推送 2026-12-21 · [GitHub](https://github.com/cxingyue/craftcode) · 个人维护 · 中文 README
+⭐ 3 · Python · MIT · 推送 2026-12-27 · [GitHub](https://github.com/cxingyue/craftcode) · 个人维护 · 中文 README
 
 **从零实现的终端 AI 编程助手，Agent 内部过程可视化**
 

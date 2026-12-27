@@ -1,6 +1,6 @@
 # JonImmsWordpressDev/stratawp-seo
 
-⭐ 40 · PHP · GPL-2.0 · 推送 2026-12-26 · [GitHub](https://github.com/JonImmsWordpressDev/stratawp-seo) · [官网](https://stratawpseo.com) · 个人维护
+⭐ 40 · PHP · GPL-2.0 · 推送 2026-12-27 · [GitHub](https://github.com/JonImmsWordpressDev/stratawp-seo) · [官网](https://stratawpseo.com) · 个人维护
 
 **WordPress 插件：AI 内容生成加技术 SEO 加 AI 引用追踪**
 

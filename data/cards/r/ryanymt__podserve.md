@@ -1,6 +1,6 @@
 # ryanymt/podserve
 
-⭐ 62 · Go · Apache-2.0 · 推送 2026-12-26 · [GitHub](https://github.com/ryanymt/podserve) · 组织维护
+⭐ 63 · Go · Apache-2.0 · 推送 2026-12-27 · [GitHub](https://github.com/ryanymt/podserve) · 组织维护
 
 **在 GKE 上一条命令部署 Hugging Face 模型并提供 OpenAI 兼容 API**
 

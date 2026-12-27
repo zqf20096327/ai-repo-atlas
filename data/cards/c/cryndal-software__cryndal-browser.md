@@ -1,6 +1,6 @@
 # cryndal-software/cryndal-browser
 
-⭐ 10 · Kotlin · MPL-2.0 · 推送 2026-12-26 · [GitHub](https://github.com/cryndal-software/cryndal-browser) · [官网](https://cryndal.xyz/browser) · 组织维护 · 中文 README
+⭐ 10 · Kotlin · MPL-2.0 · 推送 2026-12-27 · [GitHub](https://github.com/cryndal-software/cryndal-browser) · [官网](https://cryndal.xyz/browser) · 组织维护 · 中文 README
 
 **Android 开源浏览器：内置 BYOK AI 助手与媒体下载**
 

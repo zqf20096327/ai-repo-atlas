@@ -1,10 +1,10 @@
 # Gentleman-Programming/gentle-shell-gpui
 
-⭐ 834 · Rust · MIT · 推送 2026-12-26 · [GitHub](https://github.com/Gentleman-Programming/gentle-shell-gpui) · [官网](https://gentlemanprogramming.com/gentle-shell-desktop/) · 个人维护 · 中文 README
+⭐ 841 · Rust · MIT · 推送 2026-12-27 · [GitHub](https://github.com/Gentleman-Programming/gentle-shell-gpui) · [官网](https://gentlemanprogramming.com/gentle-shell-desktop/) · 个人维护
 
-**面向 AI 编程 agent 的原生桌面工作区：终端/Git/预览一体**
+**AI 编码 agent 的原生桌面工作区：多机管理、平铺面板与生成式 UI**
 
-用 Rust 与 GPUI 构建的跨平台桌面应用，为 Gentle Shell 命令行 agent 提供图形宿主：每个 agent 标签页以 `gentle-shell --mode rpc` 启动并通过 Pi 的 RPC 协议通信，模型、权限、记忆、技能等能力由 Shell 侧提供。界面提供平铺窗格、真实 PTY 终端、文件树与 Git 图形操作、流式对话与工具卡片、生成式 UI 面板、内嵌浏览器与移动/远程访问。安装方式为下载安装包；旧版 Shell 存在功能限制，应用未做公证需手动放行。
+基于 Rust + GPUI 的桌面应用，为 Gentle Shell 编码 agent 提供原生宿主环境。每个 agent 标签页以 `gentle-shell --mode rpc` 启动并通过 Pi RPC 协议通信，不重实现 agent 本身。功能包括：跨多台机器的 Command center 统一收发消息、Hyprland 风格平铺面板、文件/Git/终端集成、流式对话与工具卡片、生成式 UI（图表/表单/画布）、内置浏览器与移动/模拟器预览，以及通过 gentle-shell-server 实现的远程会话与手机 Web 应用。提供 macOS/Windows/Linux 下载与源码构建。
 
 ## 筛选速览
 
@@ -20,16 +20,16 @@
 
 ## 能力要点
 
-- 每个 agent 标签通过 RPC 协议驱动 Gentle Shell，能力与终端一致
-- 平铺窗格、可自定义 leader key 与 keymap.json 的工作区管理
-- 生成式 UI：图表、表格、表单面板可直接编辑并回传给 agent
-- agent 运行于 gentle-shell-server，支持手机 Web 应用与远程机器访问
+- 每个标签页经 RPC 协议连接 Gentle Shell，agent 功能在终端与桌面保持一致
+- Command center 汇总本机与远程机器的全部会话，统一作答
+- 生成式 UI：agent 可在对话中输出可编辑的图表、表单与面板
+- agent 运行于 gentle-shell-server，应用关闭后会话继续
 
 ## 适用场景
 
-- 在一个原生窗口里同时管理多个 AI 编程 agent 会话
-- 不切窗口地查看 agent 改动的文件、diff 并提交
-- 在手机上查看和批准远程机器上运行的 agent 任务
+- 在多个项目与多台机器上并行管理编码 agent 会话
+- 在原生窗口中同时查看对话、终端、文件与 Git 变更
+- 通过手机在 tailnet 内远程查看并批准 agent 的提问
 
 ## 场景标签
 
@@ -38,8 +38,8 @@
 ## 证据(README 行号)
 
 > L5:  The Gentle Shell desktop app: a native workspace for AI coding agents, with your terminals, files, Git and previews
-> L58: The app does not reimplement Gentle Shell. Each agent tab starts `gentle-shell --mode rpc` and talks to it over Pi'
-> L26:  Your agents shouldn't live in a scrollback. gentle-shell-gpui gives Gentle Shell a native desktop home, built in R
+> L82: The app does not reimplement Gentle Shell. Each agent tab starts `gentle-shell --mode rpc` and talks to it over Pi'
+> L205: Agents run in `gentle-shell-server`, not in the window: close the app, sleep the laptop, and they keep working. Re
 
 ## 星数曲线
 
@@ -55,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-24 · 置信度 high · 依据 README sha `683c0635e26e` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-27 · 置信度 high · 依据 README sha `bb121e7e97fe` · [字段定义](../../DATASET.md)*

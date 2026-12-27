@@ -1,6 +1,6 @@
 # uoftcprg/pokerkit
 
-⭐ 540 · Python · MIT · 推送 2026-12-25 · [GitHub](https://github.com/uoftcprg/pokerkit) · [官网](https://pokerkit.readthedocs.io/) · 组织维护
+⭐ 540 · Python · MIT · 推送 2026-12-27 · [GitHub](https://github.com/uoftcprg/pokerkit) · [官网](https://pokerkit.readthedocs.io/) · 组织维护
 
 **纯 Python 扑克游戏模拟与牌力评估库，供扑克 AI 开发使用**
 

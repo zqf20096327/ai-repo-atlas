@@ -1,6 +1,6 @@
 # Ginfofinance/BovDBrepository
 
-⭐ 10 · Python · NOASSERTION · 推送 2026-08-25 · [GitHub](https://github.com/Ginfofinance/BovDBrepository) · [官网](https://doi.org/10.7910/DVN/TMB4IG) · 组织维护
+⭐ 11 · Python · NOASSERTION · 推送 2026-08-25 · [GitHub](https://github.com/Ginfofinance/BovDBrepository) · [官网](https://doi.org/10.7910/DVN/TMB4IG) · 组织维护
 
 **为 ML 研究者提供巴西 B3 全市场股票行情开放数据集**
 

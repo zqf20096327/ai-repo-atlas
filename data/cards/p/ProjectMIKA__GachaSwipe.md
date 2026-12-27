@@ -1,6 +1,6 @@
 # ProjectMIKA/GachaSwipe
 
-⭐ 4 · JavaScript · AGPL-3.0 · 推送 2026-12-23 · [GitHub](https://github.com/ProjectMIKA/GachaSwipe) · [官网](https://www.gachaswipe.com) · 个人维护
+⭐ 4 · JavaScript · AGPL-3.0 · 推送 2026-12-27 · [GitHub](https://github.com/ProjectMIKA/GachaSwipe) · [官网](https://www.gachaswipe.com) · 个人维护
 
 **Layla Network 宿主的 AI 角色养成/约会/RP 单文件 WebView 应用**
 

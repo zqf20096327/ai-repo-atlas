@@ -1,6 +1,6 @@
 # NotShrirang/tinygpt
 
-⭐ 19 · Jupyter Notebook · GPL-3.0 · 推送 2026-06-19 · [GitHub](https://github.com/NotShrirang/tinygpt) · [官网](https://tinygpt.streamlit.app/) · 个人维护
+⭐ 19 · Jupyter Notebook · GPL-3.0 · 推送 2026-12-27 · [GitHub](https://github.com/NotShrirang/tinygpt) · [官网](https://tinygpt.streamlit.app/) · 个人维护
 
 **教学向 GPT 系列：51M-183M 参数小型语言模型及指令微调版**
 

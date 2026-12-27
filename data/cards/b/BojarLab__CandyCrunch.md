@@ -1,6 +1,6 @@
 # BojarLab/CandyCrunch
 
-⭐ 39 · Python · MIT · 推送 2026-12-26 · [GitHub](https://github.com/BojarLab/CandyCrunch) · 组织维护
+⭐ 39 · Python · MIT · 推送 2026-12-27 · [GitHub](https://github.com/BojarLab/CandyCrunch) · 组织维护
 
 **从 LC-MS/MS 数据预测糖链结构的 Python 包与桌面应用**
 

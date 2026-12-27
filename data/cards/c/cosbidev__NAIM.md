@@ -1,6 +1,6 @@
 # cosbidev/NAIM
 
-⭐ 16 · Python · MIT · 推送 2026-03-14 · [GitHub](https://github.com/cosbidev/NAIM) · 组织维护
+⭐ 17 · Python · MIT · 推送 2026-03-14 · [GitHub](https://github.com/cosbidev/NAIM) · 组织维护
 
 **论文官方实现：面向含缺失值表格数据的 Transformer 分类模型**
 

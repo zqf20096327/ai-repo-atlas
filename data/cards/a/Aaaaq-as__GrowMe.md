@@ -1,6 +1,6 @@
 # Aaaaq-as/GrowMe
 
-⭐ 106 · MIT · 推送 2026-12-25 · [GitHub](https://github.com/Aaaaq-as/GrowMe) · 个人维护 · 中文 README
+⭐ 137 · MIT · 推送 2026-12-25 · [GitHub](https://github.com/Aaaaq-as/GrowMe) · 个人维护 · 中文 README
 
 **让 AI 助手从反馈中持续学习的 agent 技能**
 

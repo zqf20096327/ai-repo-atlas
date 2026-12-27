@@ -1,6 +1,6 @@
 # mobius-os/mobius
 
-⭐ 48 · Python · MIT · 推送 2026-12-26 · [GitHub](https://github.com/mobius-os/mobius) · [官网](https://www.mobius.you) · 组织维护
+⭐ 48 · Python · MIT · 推送 2026-12-27 · [GitHub](https://github.com/mobius-os/mobius) · [官网](https://www.mobius.you) · 组织维护
 
 **自托管的个人 AI agent 工作台：运行 agent 并生成应用**
 

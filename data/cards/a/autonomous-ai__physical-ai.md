@@ -1,10 +1,10 @@
 # autonomous-ai/physical-ai
 
-⭐ 680 · Rust · Apache-2.0 · 推送 2026-12-26 · [GitHub](https://github.com/autonomous-ai/physical-ai) · [官网](https://autonomous.ai/lamp) · 组织维护
+⭐ 683 · Rust · Apache-2.0 · 推送 2026-12-27 · [GitHub](https://github.com/autonomous-ai/physical-ai) · [官网](https://autonomous.ai/lamp) · 组织维护
 
-**给 AI agent 赋身体、给机器人赋智能的开源机器人操作系统**
+**给机器人与 AI agent 提供连接的开源机器人操作系统**
 
-面向机器人开发者的开源系统：以 Python SDK（pip install physical-ai-sdk）与 JavaScript 包形式提供 CLI（pai）和库，将摄像头、麦克风、触觉、电机等硬件抽象为 topic/service 消息层，让 Claude Code、Codex、OpenClaw、Hermes 等 agent 可驱动物理或虚拟机器人（Lamp、Intern、Reachy Mini、Unitree Go2-W）。架构分感知、知识、三层大脑（反射/快思考/慢思考）、动作五层；开发者可写程序、技能、环境，或移植新 agent 与新机器人。程序可部署到机器人上脱离笔记本独立运行。限制：无真实机器人时部分功能（如运行技能）不可用，虚拟机器人先用于开发。
+PhysicalAI 定位为 agentic robotics 的开源操作系统，通过五层架构（感官/知识/大脑/行动/机器人）让 AI agent 获得物理身体、让机器人获得推理能力。核心机制包括：基于 topic/service 的消息通信、三速大脑（无需联网的反射、快速模型对话、Claude Code/Codex 等 agent 处理长任务）、文本文件定义的 Skills。提供 Python 3.10-3.13 的 SDK 与 JavaScript/WebSocket 接口，支持虚拟机器人开发，程序可部署到真实机器人独立运行。面向想要为机器人编写行为的开发者，当前配套线上 hackathon（FILAMENT 等四个虚拟房间）与实体机器人 Lamp。
 
 ## 筛选速览
 
@@ -13,34 +13,33 @@
 | AI 角色 | `ai-ecosystem` | LLM/agent 周边工具 |
 | 许可风险 | `permissive` | Apache-2.0 |
 | 部署形态 | `library` | 以包/库形式分发 |
-| 模型依赖 | — | README 未给出锁定关系 |
+| 模型依赖 | locked-api |  |
 | 硬件要求 | — | 无带数字的原话,不猜 |
 | 安装摩擦 | `low` | 无编译、无系统依赖或容器化 |
 | 成熟度 | — | 结构信号不足 |
 
 ## 能力要点
 
-- topic/service 消息架构，单个程序崩溃不影响其余功能
-- 三层大脑：免网络的即时反射、快模型对话、慢 agent 长任务
-- 提供虚拟机器人（Lamp 模拟器），无需硬件即可开发
-- pai CLI 支持程序部署、日志、环境创建与提交
+- topic/service 消息机制连接各层小程序，单组件崩溃不影响其他功能
+- 三速大脑架构：本地反射、快速模型、慢速 agent 长任务
+- 支持 Claude Code、Codex、OpenClaw、Hermes 四种 agent 接入
+- 提供虚拟机器人（Lamp 模拟器）无需实体硬件即可开发
 
 ## 适用场景
 
-- 给桌面机器人编写感知触发的反射程序
-- 为 agent 接入物理机器人的语音、视觉与运动能力
-- 创建机器人行为测试环境并发布给他人挑战
-- 参加物理 AI 黑客松，在模拟环境中调试机器人程序
+- 用 Python/JS 编写机器人反射行为程序
+- 在虚拟环境中训练并提交机器人挑战程序
+- 将开发好的程序部署到实体机器人独立运行
 
 ## 场景标签
 
- · 领域:机器人/具身智能开发平台
+`Agent 框架` · 领域:Agent 开发
 
 ## 证据(README 行号)
 
 > L9: **PhysicalAI** is the open-source operating system that brings them together. **Give any agent a body**: eyes, ears,
+> L52: - **Slow thinking** takes minutes. An agent, such as Claude Code or Codex, does a longer task and reports back.
 > L62: Each layer is made of small programs with one job each. If the one that sees crashes, the robot can still hear you.
-> L80: pip install physical-ai-sdk
 
 ## 星数曲线
 
@@ -56,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-27 · 置信度 mid · 依据 README sha `653c55640a0e` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-27 · 置信度 high · 依据 README sha `e0ba7151a60a` · [字段定义](../../DATASET.md)*

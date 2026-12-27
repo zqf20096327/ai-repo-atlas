@@ -1,6 +1,6 @@
 # GianlucaBave/murmury
 
-⭐ 45 · Python · GPL-3.0 · 推送 2026-12-25 · [GitHub](https://github.com/GianlucaBave/murmury) · [官网](https://murmury.pages.dev) · 个人维护
+⭐ 45 · Python · GPL-3.0 · 推送 2026-12-27 · [GitHub](https://github.com/GianlucaBave/murmury) · [官网](https://murmury.pages.dev) · 个人维护
 
 **通话实时问答的本地 AI 助手：读会议音频，用你的文档作答且不被屏幕共享捕捉**
 

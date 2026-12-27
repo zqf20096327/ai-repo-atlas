@@ -1,6 +1,6 @@
 # jhd3197/Prompture
 
-⭐ 18 · Python · MIT · 推送 2026-12-26 · [GitHub](https://github.com/jhd3197/Prompture) · [官网](https://jhd3197.github.io/Prompture/) · 个人维护
+⭐ 18 · Python · MIT · 推送 2026-12-27 · [GitHub](https://github.com/jhd3197/Prompture) · [官网](https://jhd3197.github.io/Prompture/) · 个人维护
 
 **给开发者的 LLM 结构化 JSON 提取与多 provider 统一接入库**
 

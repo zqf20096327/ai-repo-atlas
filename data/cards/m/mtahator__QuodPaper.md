@@ -1,6 +1,6 @@
 # mtahator/QuodPaper
 
-⭐ 4 · Rust · Apache-2.0 · 推送 2026-12-26 · [GitHub](https://github.com/mtahator/QuodPaper) · [官网](https://quodlab.dev) · 个人维护
+⭐ 5 · Rust · Apache-2.0 · 推送 2026-12-27 · [GitHub](https://github.com/mtahator/QuodPaper) · [官网](https://quodlab.dev) · 个人维护
 
 **面向科研人员的 AI PDF 阅读器，回答逐条标注页码出处**
 

@@ -1,6 +1,6 @@
 # HansenChow/SafeLens
 
-⭐ 48 · Python · MIT · 推送 2026-12-14 · [GitHub](https://github.com/HansenChow/SafeLens) · 个人维护 · 中文 README
+⭐ 47 · Python · MIT · 推送 2026-12-14 · [GitHub](https://github.com/HansenChow/SafeLens) · 个人维护 · 中文 README
 
 **工厂视觉安全监控：禁区闯入与烟火检测告警系统**
 

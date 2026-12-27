@@ -1,6 +1,6 @@
 # Reider85/OryaObservability
 
-⭐ 12 · Python · Apache-2.0 · 推送 2026-12-13 · [GitHub](https://github.com/Reider85/OryaObservability) · 个人维护
+⭐ 18 · Python · Apache-2.0 · 推送 2026-12-13 · [GitHub](https://github.com/Reider85/OryaObservability) · 个人维护
 
 **为 LLM Agent 提供追踪与成本可观测的 SDK**
 

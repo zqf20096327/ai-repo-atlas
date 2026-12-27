@@ -1,6 +1,6 @@
 # dongrixinyu/JioNLP
 
-⭐ 3,880 · Python · Apache-2.0 · 推送 2026-12-26 · [GitHub](https://github.com/dongrixinyu/JioNLP) · [官网](https://www.jionlp.com/) · 个人维护 · 中文 README
+⭐ 3,881 · Python · Apache-2.0 · 推送 2026-12-26 · [GitHub](https://github.com/dongrixinyu/JioNLP) · [官网](https://www.jionlp.com/) · 个人维护 · 中文 README
 
 **中文 NLP 开发者的预处理与解析工具包**
 

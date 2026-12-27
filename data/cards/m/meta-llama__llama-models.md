@@ -1,6 +1,6 @@
 # meta-llama/llama-models
 
-⭐ 7,748 · Python · NOASSERTION · 推送 2026-12-25 · [GitHub](https://github.com/meta-llama/llama-models) · 组织维护
+⭐ 7,749 · Python · NOASSERTION · 推送 2026-12-25 · [GitHub](https://github.com/meta-llama/llama-models) · 组织维护
 
 **Meta Llama 模型官方仓库：下载 CLI 与推理工具**
 

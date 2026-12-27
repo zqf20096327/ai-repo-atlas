@@ -1,6 +1,6 @@
 # Zafer-Liu/Data-Analysis-Agent
 
-⭐ 2,691 · Python · Apache-2.0 · 推送 2026-12-26 · [GitHub](https://github.com/Zafer-Liu/Data-Analysis-Agent) · [官网](https://sage-agent.online/) · 个人维护 · 中文 README
+⭐ 2,692 · Python · Apache-2.0 · 推送 2026-12-26 · [GitHub](https://github.com/Zafer-Liu/Data-Analysis-Agent) · [官网](https://sage-agent.online/) · 个人维护 · 中文 README
 
 **自托管 AI 数据分析工作台：自然语言生成可验证 SQL、图表与报告**
 

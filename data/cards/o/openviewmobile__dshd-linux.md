@@ -1,6 +1,6 @@
 # openviewmobile/dshd-linux
 
-⭐ 5 · Shell · Apache-2.0 · 推送 2026-12-24 · [GitHub](https://github.com/openviewmobile/dshd-linux) · [官网](https://openviewmobile.github.io/dshd-linux/) · 组织维护
+⭐ — · [GitHub]() · 组织维护
 
 **为 Linux 用户打包分发 DeepSeek Harness 桌面客户端**
 
@@ -11,7 +11,7 @@ DSHD 是一个独立的打包与分发项目，将 DeepSeek Harness Desktop 以 
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-ecosystem` | LLM/agent 周边工具 |
-| 许可风险 | `permissive` | Apache-2.0 |
+| 许可风险 | `permissive` | — |
 | 部署形态 | `desktop` | 安装包/桌面程序 |
 | 模型依赖 | locked-api |  |
 | 硬件要求 | — | 无带数字的原话,不猜 |

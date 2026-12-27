@@ -1,6 +1,6 @@
 # aziis98/xellm
 
-⭐ 5 · C · AGPL-3.0 · 推送 2026-12-26 · [GitHub](https://github.com/aziis98/xellm) · 个人维护
+⭐ 6 · C · AGPL-3.0 · 推送 2026-12-27 · [GitHub](https://github.com/aziis98/xellm) · 个人维护
 
 **C 语言编写的独立 LLM 推理引擎，支持 CPU+Intel Arc iGPU 共享执行**
 

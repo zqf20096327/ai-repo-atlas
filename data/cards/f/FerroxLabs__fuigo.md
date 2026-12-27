@@ -1,6 +1,6 @@
 # FerroxLabs/fuigo
 
-⭐ 21 · Rust · Apache-2.0 · 推送 2026-12-26 · [GitHub](https://github.com/FerroxLabs/fuigo) · [官网](https://www.npmjs.com/package/fuigo) · 组织维护
+⭐ 21 · Rust · Apache-2.0 · 推送 2026-12-27 · [GitHub](https://github.com/FerroxLabs/fuigo) · [官网](https://www.npmjs.com/package/fuigo) · 组织维护
 
 **面向开发者的开源编码 agent：任意模型驱动、终端/CI/ACP 三形态**
 

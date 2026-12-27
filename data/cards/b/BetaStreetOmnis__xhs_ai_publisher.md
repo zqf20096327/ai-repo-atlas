@@ -1,44 +1,46 @@
 # BetaStreetOmnis/xhs_ai_publisher
 
-⭐ 2,106 · Python · Apache-2.0 · 推送 2026-12-21 · [GitHub](https://github.com/BetaStreetOmnis/xhs_ai_publisher) · [官网](https://xhs-ai-publisher.pages.dev/) · 个人维护 · 中文 README
+⭐ 2,107 · Python · Apache-2.0 · 推送 2026-12-27 · [GitHub](https://github.com/BetaStreetOmnis/xhs_ai_publisher) · [官网](https://xhs-ai-publisher.pages.dev/) · 个人维护 · 中文 README
 
-**小红书笔记的本地 AI 写稿、排版与发布工具**
+**给小红书创作者的桌面图文排版工具，支持 AI 改稿与一稿三发**
 
-面向小红书内容创作者的本地桌面工具：输入主题后调用可配置的模型（OpenAI 兼容/Claude/Ollama，未配置回退内置方案）生成标题与正文，经 humanizer-chinese 规则润色，再按 13 款模板排版封面与多页内容图。发布侧基于 Playwright 浏览器自动化，支持登录态保存与导入、预览、定时发布，并提供 FastAPI Web/API 与 Docker 服务模式（端口默认仅绑定本机，远程需令牌）。README 明确列有限流/封号风险与多项使用限制，建议以写稿预览为主、发布前人工核对。
+基于 PyQt 的桌面排版工具：写笔记、套模板（5 款摄影封面、13 款模板）、自动分页并导出 1080×1440 图片与文案。支持小红书、知乎、X 三平台分别导出，草稿自动保存最近 15 篇。AI 改稿为可选项：在设置中选 Claude、Kimi、GLM、Ollama 或 OpenAI 兼容接口，也可通过 MCP 在线排版。rc.3 提供浏览器自动填写上传，发布仍需用户在网页确认，不做定时发帖或自动互动。Windows/macOS/Linux 提供安装包，也可从源码运行。
 
 ## 筛选速览
 
 | 维度 | 判定 | 备注 |
 |---|---|---|
-| AI 角色 | `ai-native` | 本体是模型或模型工具 |
+| AI 角色 | `ai-enhanced` | 去掉 AI 部分产品仍成立 |
 | 许可风险 | `permissive` | Apache-2.0 |
 | 部署形态 | `self-host` | docker 或自建部署 |
 | 模型依赖 | local-ok | 支持本地模型 |
 | 硬件要求 | — | 无带数字的原话,不猜 |
 | 安装摩擦 | `low` | 无编译、无系统依赖或容器化 |
-| 成熟度 | `idea` | |
+| 成熟度 | — | 结构信号不足 |
 
 ## 能力要点
 
-- AI 生成标题/正文，支持 OpenAI 兼容/Claude/Ollama 接口配置，未配置回退内置方案
-- 13 款封面/内容图模板，本地排版生成封面+多页图文
-- 登录态保存/从 Chrome 导入，Playwright 自动化发布与定时任务
-- FastAPI Web/API 服务模式与 Docker 部署，默认仅本机访问，远程需 Bearer 令牌
+- 离线排版与导出，不用登录也不配模型即可写笔记
+- 一稿三发：小红书、知乎、X 分别生成并导出
+- AI 改稿支持 Claude/Kimi/GLM/Ollama/OpenAI 兼容接口，中文润色可关闭
+- 提供 MCP 在线排版服务，可在 Claude Code、Codex、OpenClaw 中出图
 
 ## 适用场景
 
-- 在小红书发布前用 AI 生成并润色笔记初稿
-- 用模板自动排版封面和多页内容图
-- 管理多账号登录态并预览、定时发布笔记
+- 在小红书发图文笔记前做排版和长文分页
+- 同一篇内容分发到小红书、知乎、X 三个平台
+- 用本地或在线模型润色文案后再发布
+- 在 coding 助手里通过 MCP 直接生成小红书排版图
 
 ## 场景标签
 
-`AI 写作` `图像生成` `浏览器自动化` · 领域:效率与自动化
+`AI 写作` · 领域:内容生成
 
 ## 证据(README 行号)
 
-> L41: 这是一个在电脑上写小红书笔记的工具。输入主题生成初稿，再改正文、选封面、做内容图，都可以在同一个界面里完成。模型和文案模板可以自己配置。默认文案按素材写，不强制凑字数或加收藏引导；测评需要实际体验记录。模型不可用时只预览原文。
-> L88: - 🔧 **自定义模型**: 支持配置 OpenAI 兼容/Claude/Ollama 等接口用于内容生成（未配置则回退到内置方案）
+> L9: **小和尚**是个开源的桌面排版工具。在电脑上写小红书笔记，配图、分页、导出都能离线完成。
+> L97: 用 64 位 Python 3.10 到 3.12。写笔记、排版和导出都能离线完成，不用登录，也不用配模型。
+> L119: 在「设置 → 模型配置」里可以选 Claude、Kimi、GLM、Ollama 或兼容 OpenAI 的接口。下面以千问为例。
 
 ## 星数曲线
 
@@ -54,4 +56,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-10-21 · 置信度 high · 依据 README sha `d8f294e72291` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-27 · 置信度 high · 依据 README sha `fb60c797a040` · [字段定义](../../DATASET.md)*

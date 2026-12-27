@@ -1,6 +1,6 @@
 # Vednix/venice-web-proxy
 
-⭐ 7 · JavaScript · MIT · 推送 2026-12-25 · [GitHub](https://github.com/Vednix/venice-web-proxy) · 个人维护
+⭐ 8 · JavaScript · MIT · 推送 2026-12-27 · [GitHub](https://github.com/Vednix/venice-web-proxy) · 个人维护
 
 **把 Venice.ai 网页订阅转成 OpenAI 兼容本地 API 代理**
 

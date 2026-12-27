@@ -1,6 +1,6 @@
 # raviq/Simultra
 
-⭐ 47 · C++ · GPL-3.0 · 推送 2026-03-20 · [GitHub](https://github.com/raviq/Simultra) · 个人维护
+⭐ 45 · C++ · GPL-3.0 · 推送 2026-03-20 · [GitHub](https://github.com/raviq/Simultra) · 个人维护
 
 **基于多智能体的混合道路交通仿真器（Qt/C++ + OSM）**
 

@@ -1,6 +1,6 @@
 # avivsinai/jenkins-cli
 
-⭐ 107 · Go · MIT · 推送 2026-12-26 · [GitHub](https://github.com/avivsinai/jenkins-cli) · [官网](https://github.com/avivsinai/jenkins-cli) · 个人维护
+⭐ 107 · Go · MIT · 推送 2026-12-27 · [GitHub](https://github.com/avivsinai/jenkins-cli) · [官网](https://github.com/avivsinai/jenkins-cli) · 个人维护
 
 **供 Jenkins 运维者在终端管理任务与日志的 CLI**
 

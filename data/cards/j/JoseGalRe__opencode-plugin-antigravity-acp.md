@@ -1,6 +1,6 @@
 # JoseGalRe/opencode-plugin-antigravity-acp
 
-⭐ 7 · TypeScript · MIT · 推送 2026-12-25 · [GitHub](https://github.com/JoseGalRe/opencode-plugin-antigravity-acp) · 个人维护
+⭐ 8 · TypeScript · MIT · 推送 2026-12-27 · [GitHub](https://github.com/JoseGalRe/opencode-plugin-antigravity-acp) · 个人维护
 
 **让 OpenCode 通过官方 agy ACP 服务器使用 Antigravity 订阅的插件**
 

@@ -1,10 +1,10 @@
 # molly554/whiteboard-ai-tutor
 
-⭐ 663 · HTML · MIT · 推送 2026-12-18 · [GitHub](https://github.com/molly554/whiteboard-ai-tutor) · [官网](https://molly554.github.io/whiteboard-ai-tutor/) · 组织维护 · 中文 README
+⭐ 667 · HTML · MIT · 推送 2026-12-27 · [GitHub](https://github.com/molly554/whiteboard-ai-tutor) · [官网](https://molly554.github.io/whiteboard-ai-tutor/) · 个人维护 · 中文 README
 
-**开源白板 AI 教学协议与基准：边画边讲、可打断**
+**AI 导师在交互白板上逐步画图讲解数学与科学**
 
-项目定义一个小协议：LLM 以 JSON 流式输出绘图指令，浏览器播放器逐步呈现为手写板书，学生打断时应用把当前板面回传给模型继续作答。仓库含该循环的参考实现（协议、播放器、Claude/Gemini/DeepSeek 三家 runner）和一个基准：同一冻结提示、8 个场景、6 个模型、288 次生成、64 块经盲审的板书，附带排行榜、模型对比页、课次 PDF 导出。录播课次可直接回放；生成新课次需自备 API key 运行 benchmark runner，不是托管教学应用。
+以浏览器播放器为核心的教学项目：LLM 按「冻结协议」输出叙述行与 JSON 绘图指令（write/line/rect/ellipse/path/erase 六种操作），浏览器逐步动画呈现白板课程，支持学生打断后模型基于当前板面继续绘制。附带 288 次、6 模型（Claude/Gemini/DeepSeek 家族）的盲评基准、64 块板的人工评审排行榜与成本/延迟数据，以及可拖拽交互组件实验和 PDF 导出。示例使用录播课程，无需 API key；生成新课程需 OpenRouter key。桌面端需 Chrome/Edge。
 
 ## 筛选速览
 
@@ -20,28 +20,26 @@
 
 ## 能力要点
 
-- 模型仅输出 JSON 绘图指令，播放器渲染为手写板书（6 种操作，1600×900 画布）
-- 学生可打断，应用将板面对象（id/类型/边界框/文本）回传模型续写
-- 6 模型 × 8 场景 × 288 次运行的基准，64 块盲审板书可回放与对比
-- 实验性 widget 操作（协议 v1.1 草案）支持学生拖拽图形作答
+- 开放绘图协议：LLM 输出叙述+JSON 绘图指令，浏览器逐笔动画
+- 打断续讲：把当前板面对象发给模型，仅生成增量步骤
+- 288 次运行、6 模型基准与盲评排行榜（含首笔延迟与单课成本）
+- 本地答案检查与 PDF 导出，无 API key 或服务端 PDF 服务
 
 ## 适用场景
 
-- 回放并对比不同 LLM 在同一问题上的白板讲解
-- 用 benchmark runner 和自己的 API key 生成新课次
-- 把完整课次导出为 A4 横向 PDF 用于复习
-- 复现或扩展该教学协议的评测方法
+- 给学生学习数学、科学、经济学的逐步白板讲解
+- 对比不同模型在同一问题上讲解与作图的表现
+- 离线回放录播课程并导出每一步的讲义 PDF
 
 ## 场景标签
 
-`模型评测` · 领域:评测与运维
+`模型评测` `AI 助手` · 领域:对话与助手
 
 ## 证据(README 行号)
 
-> L31: An AI tutor (or AI teacher) that writes, draws and erases on a whiteboard while it talks — and lets the student cut
-> L32: in — looks like a model capability. It isn't. It is a small protocol: the model streams drawing instructions as JSO
-> L37: - **A reference implementation** of that loop: the protocol, a whiteboard player, and a runner for Claude, Gemini a
-> L39: - **A benchmark** of how well they teach: same prompt, same eight scenarios (science, maths, economics), six models
+> L89: The open drawing protocol pairs a line of explanation with JSON drawing commands. The browser animates each step. A
+> L163: The original LLM benchmark covers **288 runs** across **6 models** in the Claude, Gemini and DeepSeek families. We
+> L19: - **AI tutor** · Why is the Northern Hemisphere warmer in July when Earth is farther from the Sun? Replay a student
 
 ## 星数曲线
 
@@ -57,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-18 · 置信度 mid · 依据 README sha `2a39072f1b47` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-27 · 置信度 high · 依据 README sha `f6bc537bd527` · [字段定义](../../DATASET.md)*

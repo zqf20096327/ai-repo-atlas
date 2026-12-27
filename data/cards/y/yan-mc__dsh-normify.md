@@ -1,6 +1,6 @@
 # yan-mc/dsh-normify
 
-⭐ 140 · TypeScript · MIT · 推送 2026-12-14 · [GitHub](https://github.com/yan-mc/dsh-normify) · 个人维护 · 中文 README
+⭐ 139 · TypeScript · MIT · 推送 2026-12-14 · [GitHub](https://github.com/yan-mc/dsh-normify) · 个人维护 · 中文 README
 
 **给 DSH（DeepSeek Harness）用的架构树插件：先建图后编程**
 

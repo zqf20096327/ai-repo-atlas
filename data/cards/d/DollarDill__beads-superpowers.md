@@ -1,6 +1,6 @@
 # DollarDill/beads-superpowers
 
-⭐ 37 · Shell · MIT · 推送 2026-12-09 · [GitHub](https://github.com/DollarDill/beads-superpowers) · [官网](https://algocents.com/beads-superpowers/) · 个人维护
+⭐ 37 · Shell · MIT · 推送 2026-12-27 · [GitHub](https://github.com/DollarDill/beads-superpowers) · [官网](https://algocents.com/beads-superpowers/) · 个人维护
 
 **为 AI 编程 agent 提供流程纪律与跨会话任务记忆的插件**
 

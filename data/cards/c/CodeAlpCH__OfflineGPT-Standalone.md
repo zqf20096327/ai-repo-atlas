@@ -1,6 +1,6 @@
 # CodeAlpCH/OfflineGPT-Standalone
 
-⭐ 3 · Kotlin · 推送 2026-12-12 · [GitHub](https://github.com/CodeAlpCH/OfflineGPT-Standalone) · [官网](https://offlinegpt.tech/) · 个人维护
+⭐ 3 · Kotlin · 推送 2026-12-27 · [GitHub](https://github.com/CodeAlpCH/OfflineGPT-Standalone) · [官网](https://offlinegpt.tech/) · 个人维护
 
 **本地离线运行的 Android AI 应用：模型在设备端完成推理**
 

@@ -1,6 +1,6 @@
 # loupistai/loupist
 
-⭐ 208 · TypeScript · MIT · 推送 2026-12-26 · [GitHub](https://github.com/loupistai/loupist) · [官网](https://loupist.com) · 组织维护
+⭐ 208 · TypeScript · MIT · 推送 2026-12-27 · [GitHub](https://github.com/loupistai/loupist) · [官网](https://loupist.com) · 组织维护
 
 **给个人投资者的本地优先 AI 投研工作台**
 

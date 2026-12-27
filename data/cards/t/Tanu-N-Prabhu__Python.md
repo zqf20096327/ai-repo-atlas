@@ -1,10 +1,10 @@
 # Tanu-N-Prabhu/Python
 
-⭐ 2,348 · Jupyter Notebook · 推送 2026-12-26 · [GitHub](https://github.com/Tanu-N-Prabhu/Python) · [官网](https://github.com/Tanu-N-Prabhu) · 个人维护
+⭐ 2,348 · Jupyter Notebook · 推送 2026-12-27 · [GitHub](https://github.com/Tanu-N-Prabhu/Python) · [官网](https://github.com/Tanu-N-Prabhu) · 个人维护
 
-**面向初学者的 Python、数据科学与机器学习教程合集**
+**从零学习 Python、数据科学与机器学习的教程合集**
 
-以 Jupyter Notebook 为主的编程学习资料库，按章节组织 Python 基础语法、内置函数、常用库（NumPy/Pandas）、API 使用、练习题、面试题与设计原则，另含数据科学分级教程和机器学习材料（回归、聚类、神经网络、MLOps 及十多个端到端项目如房价预测、情感分析、手写数字识别）。面向零基础学习者与求职者，运行环境推荐 Google Colab 或 Jupyter，无需本地安装即可使用。
+以 Jupyter Notebook 为主体的编程与机器学习学习资料库，内容分为 Python 编程（基础概念、内置函数、NumPy/Pandas 等库、API 调用、练习题、面试题、设计原则）、数据科学（数据探索、网页抓取、预处理与特征工程）与机器学习（回归、聚类、神经网络、模型部署）三部分，并附多个端到端实战项目示例与测验。面向初学者、数据爱好者与有经验开发者，推荐使用 VS Code、Jupyter Notebook 或 Google Colab 运行，内容按章节组织并持续更新。
 
 ## 筛选速览
 
@@ -20,17 +20,17 @@
 
 ## 能力要点
 
-- Python 9 章教程：基础语法、内置函数、NumPy/Pandas、API、练习与面试题
-- 数据科学分 Level 0-5 的分级学习路径与 25 道数据分析题
-- 机器学习材料覆盖回归、聚类、神经网络、MLOps 与 12 个端到端项目
-- 推荐在 Google Colab 云端运行，无需本地安装
+- Python 编程 9 章教程：基础、内置函数、库、API、练习、测验、面试题与设计原则
+- 数据科学分级材料（Level 0–5）与 25 个数据分析问答
+- 机器学习材料覆盖回归、分类、聚类、神经网络与部署监控
+- 10 余个端到端实战项目（房价预测、欺诈检测、推荐系统、MNIST 等）
 
 ## 适用场景
 
-- 从零开始系统学习 Python 编程基础
-- 按分级路径入门数据科学与机器学习
-- 准备 Python 或机器学习岗位的技术面试
-- 参考端到端项目案例学习模型构建流程
+- 从零系统学习 Python 编程基础
+- 按分级路径入门数据科学与数据分析
+- 通过实战项目练习机器学习建模
+- 准备 Python 与机器学习面试
 
 ## 场景标签
 
@@ -38,9 +38,9 @@
 
 ## 证据(README 行号)
 
-> L3:  The Best Place to Learn Python, Data Science and Machine Learning!
-> L130: #### 4. Machine Learning Materials
-> L47: 1. **Chapter 1 - Basic Concepts**
+> L32: Welcome to a treasure trove of Python programming expertise, Data Science mastery, and essential survival skills fo
+> L168: * **Python Proficiency** - Elevate your Python skills from beginner to advanced levels with my curated tutorials, 
+> L443:  - Convolutional Neural Networks
 
 ## 星数曲线
 
@@ -56,4 +56,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-26 · 置信度 high · 依据 README sha `3201c1a00763` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-27 · 置信度 high · 依据 README sha `5f58138073b2` · [字段定义](../../DATASET.md)*

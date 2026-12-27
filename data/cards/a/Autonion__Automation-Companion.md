@@ -1,6 +1,6 @@
 # Autonion/Automation-Companion
 
-⭐ 10 · Kotlin · NOASSERTION · 推送 2026-12-01 · [GitHub](https://github.com/Autonion/Automation-Companion) · [官网](https://play.google.com/store/apps/details?id=com.autonion.automationcompanion) · 组织维护
+⭐ 10 · Kotlin · NOASSERTION · 推送 2026-12-27 · [GitHub](https://github.com/Autonion/Automation-Companion) · [官网](https://play.google.com/store/apps/details?id=com.autonion.automationcompanion) · 组织维护
 
 **免 root 的离线优先 Android 自动化应用，支持本地/云端 LLM 驱动任务**
 

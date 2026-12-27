@@ -1,6 +1,6 @@
 # lusor-ai/phone-cli
 
-⭐ 19 · Rust · MIT · 推送 2026-12-26 · [GitHub](https://github.com/lusor-ai/phone-cli) · 组织维护
+⭐ 42 · Rust · MIT · 推送 2026-12-27 · [GitHub](https://github.com/lusor-ai/phone-cli) · 组织维护
 
 **让 AI agent 用 CLI/MCP 控制真实 iPhone 与 Android 手机**
 

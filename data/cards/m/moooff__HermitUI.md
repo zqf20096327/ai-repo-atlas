@@ -1,6 +1,6 @@
 # moooff/HermitUI
 
-⭐ 20 · HTML · AGPL-3.0 · 推送 2026-12-26 · [GitHub](https://github.com/moooff/HermitUI) · 个人维护
+⭐ 21 · HTML · AGPL-3.0 · 推送 2026-12-26 · [GitHub](https://github.com/moooff/HermitUI) · 个人维护
 
 **单 HTML 文件的本地私密 AI 聊天界面，浏览器内跑模型**
 

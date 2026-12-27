@@ -1,6 +1,6 @@
 # drscrewdriver/dsh-browser-cdp
 
-⭐ 96 · TypeScript · MIT · 推送 2026-12-26 · [GitHub](https://github.com/drscrewdriver/dsh-browser-cdp) · [官网](https://www.npmjs.com/package/dsh-browser-cdp) · 个人维护 · 中文 README
+⭐ 98 · TypeScript · MIT · 推送 2026-12-26 · [GitHub](https://github.com/drscrewdriver/dsh-browser-cdp) · [官网](https://www.npmjs.com/package/dsh-browser-cdp) · 个人维护 · 中文 README
 
 **DSH 插件：让 Agent 通过 CDP 接入真实浏览器并实时可见可接管**
 

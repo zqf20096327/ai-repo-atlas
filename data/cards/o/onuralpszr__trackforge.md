@@ -1,6 +1,6 @@
 # onuralpszr/trackforge
 
-⭐ 38 · Rust · MIT · 推送 2026-12-21 · [GitHub](https://github.com/onuralpszr/trackforge) · [官网](https://onuralpszr.github.io/trackforge/) · 个人维护
+⭐ 38 · Rust · MIT · 推送 2026-12-27 · [GitHub](https://github.com/onuralpszr/trackforge) · [官网](https://onuralpszr.github.io/trackforge/) · 个人维护
 
 **Rust 实现的多目标跟踪库：为 Python/Rust 开发者提供统一追踪算法接口**
 

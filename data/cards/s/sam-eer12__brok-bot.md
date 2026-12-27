@@ -1,6 +1,6 @@
 # sam-eer12/brok-bot
 
-⭐ 4 · Swift · Apache-2.0 · 推送 2026-12-22 · [GitHub](https://github.com/sam-eer12/brok-bot) · [官网](https://brokbot.vercel.app) · 个人维护
+⭐ 4 · Swift · Apache-2.0 · 推送 2026-12-27 · [GitHub](https://github.com/sam-eer12/brok-bot) · [官网](https://brokbot.vercel.app) · 个人维护
 
 **macOS 本地优先的个人 AI Agent 工作区，编排多代理自动化桌面工作流**
 

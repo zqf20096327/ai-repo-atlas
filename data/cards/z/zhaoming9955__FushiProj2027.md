@@ -1,6 +1,6 @@
 # zhaoming9955/FushiProj2027
 
-⭐ 5 · Python · NOASSERTION · 推送 2026-12-24 · [GitHub](https://github.com/zhaoming9955/FushiProj2027) · 组织维护 · 中文 README
+⭐ 5 · Python · NOASSERTION · 推送 2026-12-27 · [GitHub](https://github.com/zhaoming9955/FushiProj2027) · 组织维护 · 中文 README
 
 **面向408考研复试生的LLM从零实战教学仓库**
 

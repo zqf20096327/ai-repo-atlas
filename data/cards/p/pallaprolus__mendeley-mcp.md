@@ -1,6 +1,6 @@
 # pallaprolus/mendeley-mcp
 
-⭐ 59 · Python · MIT · 推送 2026-12-15 · [GitHub](https://github.com/pallaprolus/mendeley-mcp) · 个人维护
+⭐ 60 · Python · MIT · 推送 2026-12-15 · [GitHub](https://github.com/pallaprolus/mendeley-mcp) · 个人维护
 
 **让 Claude 等 MCP 客户端搜索管理 Mendeley 文献库的服务器**
 

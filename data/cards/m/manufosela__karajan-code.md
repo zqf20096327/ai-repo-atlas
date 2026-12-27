@@ -1,6 +1,6 @@
 # manufosela/karajan-code
 
-⭐ 46 · JavaScript · AGPL-3.0 · 推送 2026-12-26 · [GitHub](https://github.com/manufosela/karajan-code) · [官网](https://karajancode.com) · 个人维护
+⭐ 46 · JavaScript · AGPL-3.0 · 推送 2026-12-27 · [GitHub](https://github.com/manufosela/karajan-code) · [官网](https://karajancode.com) · 个人维护
 
 **为 AI 编码 agent 提供流程治理的工具：TDD、跨 AI 审查与 git 门禁**
 

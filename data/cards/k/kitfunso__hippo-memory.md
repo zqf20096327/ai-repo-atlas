@@ -1,10 +1,10 @@
 # kitfunso/hippo-memory
 
-⭐ 810 · TypeScript · MIT · 推送 2026-12-26 · [GitHub](https://github.com/kitfunso/hippo-memory) · [官网](https://hippo-memory.com) · 个人维护
+⭐ 810 · TypeScript · MIT · 推送 2026-12-27 · [GitHub](https://github.com/kitfunso/hippo-memory) · [官网](https://hippo-memory.com) · 个人维护
 
-**给编程 agent 提供跨工具共享记忆库**
+**为多个编码 agent 提供仓库内共享记忆存储的工具**
 
-以 npm 包形式提供的编程 agent 记忆工具：通过 session-end 钩子捕获用户纠正 agent 时的规则，写入项目内 `.hippo/` 存储（SQLite 加 markdown 镜像，可提交与 review），其他 agent 启动时读取同一存储。召回基于关键词加本地 Transformers.js 嵌入，默认路径存储记忆不经 LLM 调用；`hippo sleep`/`refine` 等三个命令在设置 `ANTHROPIC_API_KEY` 或 OpenAI 兼容端点时调用模型。支持 Claude Code 插件、Gemini CLI 扩展及通用 MCP server（13 个工具）。依赖 Node.js 22.16+，无其他运行时依赖。
+Hippo 把你纠正某个编码 agent 的经验写入仓库内的 SQLite 存储（附 markdown 镜像），其他 agent 读取同一存储，避免更换 agent 后重复纠错。捕获经会话结束 hook 与词模式匹配完成，默认路径存储记忆不需模型调用；召回支持关键词与本地 Transformers.js 嵌入的语义检索。依赖 Node.js 22.16+、零运行时依赖，通过 npm 全局安装，hippo init 完成项目初始化，hippo doctor 检查安装。README 提供预注册基准测试数据。
 
 ## 筛选速览
 
@@ -13,23 +13,23 @@
 | AI 角色 | `ai-ecosystem` | LLM/agent 周边工具 |
 | 许可风险 | `permissive` | MIT |
 | 部署形态 | `library` | 以包/库形式分发 |
-| 模型依赖 | — | README 未给出锁定关系 |
+| 模型依赖 | locked-api |  |
 | 硬件要求 | — | 无带数字的原话,不猜 |
 | 安装摩擦 | `low` | 无编译、无系统依赖或容器化 |
 | 成熟度 | — | 结构信号不足 |
 
 ## 能力要点
 
-- 默认路径存储一条记忆零模型调用，嵌入器本地运行（约 480 MB，可 --no-embeddings 跳过）
-- 单一存储被多个 agent 共读，支持从 CLAUDE.md、.cursorrules、Slack 等导入既有笔记
-- 提供关键词与语义两种召回，`hippo outcome --bad` 可弱化错误记忆
-- 本地 dashboard 展示记忆健康度、课程列表与审核队列，支持 Tailscale 远程访问
+- 一个存储被 Claude Code、Codex、Cursor、Gemini CLI 等多个 agent 读取
+- 默认存储路径零模型调用，markdown 镜像可 grep、提交与评审
+- 本地嵌入检索（可选 --no-embeddings 跳过），API 嵌入器为 opt-in
+- 提供 dashboard、sleep 合并、supersede 替换与 import 导入既有 agent 笔记
 
 ## 适用场景
 
-- 在 Claude Code、Codex、Cursor 等多个编程 agent 之间共享学到的项目规则
-- 将团队约定以 markdown 形式提交并经 pull request 审查
-- 从 git 提交历史批量提炼经验教训（hippo learn --git）
+- 在 Claude Code 中纠正过的错误，换到 Cursor/Codex 后不再重复
+- 团队把 markdown 记忆提交进仓库，在 PR 中评审规则
+- 通过 dashboard 审查、固定或遗忘各项目的记忆
 
 ## 场景标签
 
@@ -38,8 +38,8 @@
 ## 证据(README 行号)
 
 > L5: Inspired by the human hippocampus, hippo saves what you teach one coding agent in your repo, and your other agents r
-> L29: Dependencies:  Zero runtime deps. Node.js 22.16+. Embeddings: `hippo init` installs the local Transformers.js embed
-> L185: |Any MCP client|`hippo mcp`, 13 tools|
+> L28: Storage:       SQLite with markdown mirrors you can read and commit
+> L187: |Any MCP client|`hippo mcp`, 13 tools|
 
 ## 星数曲线
 
@@ -55,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-26 · 置信度 high · 依据 README sha `00bd7d85cbc8` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-27 · 置信度 high · 依据 README sha `dfd61ba6da3b` · [字段定义](../../DATASET.md)*

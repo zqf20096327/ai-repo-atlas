@@ -1,6 +1,6 @@
 # kmheckel/spyx
 
-⭐ 140 · Jupyter Notebook · MIT · 推送 2026-12-25 · [GitHub](https://github.com/kmheckel/spyx) · [官网](https://spyx.readthedocs.io/en/latest/) · 个人维护
+⭐ 140 · Jupyter Notebook · MIT · 推送 2026-12-27 · [GitHub](https://github.com/kmheckel/spyx) · [官网](https://spyx.readthedocs.io/en/latest/) · 个人维护
 
 **基于 JAX 的脉冲神经网络（SNN）构建与训练库**
 

@@ -1,6 +1,6 @@
 # rmellis/open-publisher
 
-⭐ 56 · JavaScript · GPL-2.0 · 推送 2026-12-26 · [GitHub](https://github.com/rmellis/open-publisher) · [官网](https://openpublisher.app) · 个人维护
+⭐ 56 · JavaScript · GPL-2.0 · 推送 2026-12-27 · [GitHub](https://github.com/rmellis/open-publisher) · [官网](https://openpublisher.app) · 个人维护
 
 **替代 Microsoft Publisher 的免费桌面排版应用，含 AI 生成功能**
 

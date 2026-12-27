@@ -1,10 +1,10 @@
 # notnotype/neuro-book
 
-⭐ 882 · TypeScript · AGPL-3.0 · 推送 2026-12-26 · [GitHub](https://github.com/notnotype/neuro-book) · [官网](https://neurobook.net/) · 个人维护 · 中文 README
+⭐ 883 · TypeScript · AGPL-3.0 · 推送 2026-12-27 · [GitHub](https://github.com/notnotype/neuro-book) · [官网](https://neurobook.net/) · 组织维护 · 中文 README
 
-**面向长篇小说作者的创作 IDE，AI 读写正文与设定辅助写作**
+**长篇小说创作 IDE：事件溯源世界观引擎加 Agent 辅助写作**
 
-NeuroBook 是写长篇小说的创作 IDE：正文为本地 Markdown 文件，围绕事件溯源式世界引擎组织设定，支持因果网、伏笔轴、知情表与自定义历法的故事时间，改一处设定可重算后续人物状态。AI 部分：写前简报、行内改写与写后体检工作流，可执行命令与操作文件的 Agent/Bot，Codex 视图，以及导入 SillyTavern 卡的扮演剧场（实验性）。提供 Windows/macOS 桌面版与浏览器内运行的 nbook CLI，插件系统用 TypeScript/Vue 编写。处于 canary（0.21.x）阶段，接口与界面仍会变化，桌面版无代码签名。
+NeuroBook 是面向长篇小说作者的创作 IDE，正文以本机文件夹中的 Markdown 存储。核心机制包括：基于事件溯源的世界引擎，按章节重算人物状态与关系；自定义历法与时间线；因果网、伏笔轴与知情表做一致性追踪。写作流程覆盖写前简报、行内改写（Ctrl/Cmd+J）、写后 AI 体检。内置可读写正文与设定、运行终端命令的 Agent 与 Bot，模型可通过 DeepSeek、Anthropic、OpenRouter、OpenAI 兼容中转及 Ollama/LM Studio 本机模型接入，也可对接 Codex、Claude Code 等外部 Agent。功能均以插件形式注册（TypeScript/Vue）。当前处于 canary 阶段（0.21.x），界面与接口仍会变动；桌面版未做代码签名。
 
 ## 筛选速览
 
@@ -20,26 +20,27 @@ NeuroBook 是写长篇小说的创作 IDE：正文为本地 Markdown 文件，�
 
 ## 能力要点
 
-- 事件溯源式世界引擎：任意章节可回看当时的人物状态与设定
-- 写前简报、行内改写（Ctrl/Cmd+J）与写后穿帮体检的 AI 工作流
-- 可读写正文/设定、运行命令的 Agent 与 Bot，支持子代理
-- 插件系统：视图、命令、Agent 工具、主题均由插件注册
+- 事件溯源世界引擎：任意章节查看当时的人物状态、数值与关系
+- 因果网、伏笔轴、知情表标注前后矛盾与漏记事实
+- Agent 可读写正文设定、运行命令、派子代理，支持本地模型接入
+- 一切皆插件：视图/命令/Agent 工具经 SDK 与插件市场分发
 
 ## 适用场景
 
-- 长篇连载中维护设定一致性与伏笔
-- 让 AI 按剧情账改稿并逐处收下或拒绝
-- 从 SillyTavern 文字卡导入进行回合扮演
+- 长篇连载中维护人物档案、伏笔与时间线的一致性
+- 让 AI 按剧情账做行内改写和写后穿帮检查
+- 导入 SillyTavern 角色卡进行回合制扮演并沉淀为章节
+- 用 TypeScript/Vue 编写插件扩展编辑器与 Agent 工具
 
 ## 场景标签
 
-`AI 写作` `知识库管理` · 领域:内容生成
+`AI 写作` · 领域:内容生成
 
 ## 证据(README 行号)
 
 > L17: NeuroBook 是写长篇小说的创作 IDE。正文、设定、剧情和 AI 在同一部作品里：在哪一章改了一条设定或剧情，后面的人物状态、伏笔和“谁知道什么”跟着重算，AI 动笔前读的也是这份账。
 > L85: - **模型自选**：DeepSeek、Anthropic、OpenRouter 等服务商，兼容 OpenAI 接口的中转站，Ollama、LM Studio 等本机模型；也可以试用 ChatGPT 账号登录。
-> L132: 第一次打开会带你选主题、写作偏好和 AI 协助程度，并接上模型；每一步都能跳过，不接模型也能写。桌面版没有代码签名，首次运行请按 Release 说明放行系统提示。
+> L147: 视图、命令、设置页、编辑器、主题、Agent 工具和 Bot 预设都由插件注册，内置功能也走同一套接口。插件用 TypeScript 和 Vue 编写：
 
 ## 星数曲线
 
@@ -55,4 +56,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-26 · 置信度 high · 依据 README sha `73570ea93cda` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-27 · 置信度 high · 依据 README sha `410cb91372d9` · [字段定义](../../DATASET.md)*

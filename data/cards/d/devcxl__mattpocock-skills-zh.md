@@ -1,10 +1,10 @@
 # devcxl/mattpocock-skills-zh
 
-⭐ 610 · Shell · MIT · 推送 2026-12-25 · [GitHub](https://github.com/devcxl/mattpocock-skills-zh) · 个人维护 · 中文 README
+⭐ 611 · JavaScript · MIT · 推送 2026-12-27 · [GitHub](https://github.com/devcxl/mattpocock-skills-zh) · 个人维护 · 中文 README
 
-**为中文开发者汉化的 Matt Pocock 编码智能体技能集**
+**Matt Pocock 编程智能体技能集的第三方中文翻译仓库**
 
-mattpocock/skills 的第三方简体中文汉化仓库，每日定时同步上游。收录一组面向工程实践的智能体技能文件，按“用户调用/模型调用”两类组织，覆盖盘问对齐需求、领域术语表建立、TDD 红绿重构、bug 诊断循环、架构扫描、规格转工单等场景。支持 Claude Code、Codex、Copilot、Gemini CLI 等多种 agent 的插件/技能安装路线，并提供 skills.sh 通用安装器；README 明确标注部分中文版路线尚未逐项实测。
+由 devcxl 维护的 mattpocock/skills 简体中文汉化版，非官方仓库，每日同步上游新 tag 并翻译后更新版本。技能以 slash 命令形式安装到 Claude Code、Codex、GitHub Copilot、Gemini CLI 等编程智能体，覆盖盘问会话、领域术语表构建、TDD、bug 诊断、代码架构扫描等工程实践；安装方式含各 agent 插件市场命令与 skills.sh 的 npx 安装器，多数中文版安装路线标注尚未逐项实测。
 
 ## 筛选速览
 
@@ -20,16 +20,16 @@ mattpocock/skills 的第三方简体中文汉化仓库，每日定时同步上�
 
 ## 能力要点
 
-- 用户调用与模型调用两级技能体系，覆盖需求对齐、TDD、诊断、架构、交接等环节
-- 兼容 Claude Code、Codex、Copilot、Gemini CLI 等多种智能体的安装路线
-- 每日中午同步上游 mattpocock/skills，README 标注中文版路线尚未逐项实测
-- 技能设计原则为小巧、易定制、可组合
+- 每日工作流检查上游新 tag，翻译同步后自动更新版本并打 tag
+- 提供 Claude Code/Codex/Copilot/Gemini CLI 等多 agent 安装路线
+- Engineering 与 Productivity 两类技能，区分用户调用与模型调用
+- 安装向导配置 Issue 跟踪器、triage 标签与文档位置
 
 ## 适用场景
 
-- 在中文环境下为 Claude Code / Codex 等编码智能体配置工程实践技能
-- 开发前通过盘问会话与智能体对齐需求和领域术语
-- 用红绿重构循环和诊断技能改善智能体产出的代码质量
+- 给编程智能体加入盘问对齐、TDD、代码评审等工程技能
+- 偏好中文版技能文件的 agent 用户安装使用
+- 在代码库上周期性运行架构扫描与改进建议
 
 ## 场景标签
 
@@ -38,8 +38,8 @@ mattpocock/skills 的第三方简体中文汉化仓库，每日定时同步上�
 ## 证据(README 行号)
 
 > L11: 本仓库由 `devcxl` 维护，是 Matt Pocock 的 `mattpocock/skills` 项目的第三方简体中文汉化版，非官方仓库。以下中文版安装方式均指向本仓库；英文原版见上游仓库。
-> L17: 这些技能的设计原则是：小巧、易定制、可组合。它们兼容任何模型。它们基于数十年的工程经验打磨而成。尽管折腾、改造成你自己的。Enjoy。
-> L207: 这些按一个维度划分：谁能触发它们。**用户调用**的技能只有在你键入它们时才可达（例如 `/grill-me`）；它们的职责是编排。**模型调用**的技能可以由你触发，或者在任务契合时由智能体自动拿起来用；它们承载着可复用的纪律
+> L13: Matt Pocock 的智能体技能集面向真正的工程实践，而非 vibe coding。
+> L25: 插件安装由各 agent 按其更新机制管理；skills.sh 将可编辑的中文版技能文件复制到项目中，需要手动更新。**按 agent 选择一种安装方式，避免同一技能重复安装。**本页中文版命令均指向 `devcxl/mattpo
 
 ## 星数曲线
 
@@ -55,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-15 · 置信度 high · 依据 README sha `688cbd12af17` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-27 · 置信度 high · 依据 README sha `f16d01c30b1d` · [字段定义](../../DATASET.md)*

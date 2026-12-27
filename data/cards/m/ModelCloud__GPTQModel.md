@@ -1,10 +1,10 @@
 # ModelCloud/GPTQModel
 
-⭐ 1,323 · Python · NOASSERTION · 推送 2026-12-26 · [GitHub](https://github.com/ModelCloud/GPTQModel) · [官网](https://x.com/Qubitium) · 组织维护
+⭐ 1,323 · Python · NOASSERTION · 推送 2026-12-27 · [GitHub](https://github.com/ModelCloud/GPTQModel) · [官网](https://x.com/Qubitium) · 组织维护
 
-**面向开发者的 LLM 量化压缩工具包，覆盖多硬件加速**
+**面向开发者的 LLM 量化压缩工具包，支持多硬件加速**
 
-GPTQModel 是一个可扩展的 LLM 量化（压缩）平台，提供压缩、评估与运行模型的能力。支持 GPTQ、AWQ 等多种量化方法及 SINQ、NVFP4、LLVQ 等新增量化器，硬件覆盖 Nvidia CUDA、AMD ROCm、Intel XPU、Tenstorrent、华为昇腾 NPU 及 Intel/AMD/Apple CPU。通过 PyPI 分发，可与 Transformers/HF、vLLM、SGLang 配合使用；7.15 起支持不安装 Transformers 的独立 PyTorch 运行路径。README 以版本更新日志为主，安装细节在可见窗口之外。
+GPTQModel 是一个可扩展的 LLM 量化平台，提供模型压缩、评估与运行能力，覆盖 GPU、加速器与 CPU。支持多种量化格式（GPTQ、AWQ、NVFP4、SINQ、TWLA、Tetra 等），提供校准配置、断点续跑、检查点打包为 GGUF 单文件（package API）、KV 缓存量化等机制。安装方式为 PyPI；7.x 版本起内置独立 PyTorch 运行时，可不依赖 Transformers 安装运行，但各模型的覆盖范围因架构与操作而异。
 
 ## 筛选速览
 
@@ -14,32 +14,32 @@ GPTQModel 是一个可扩展的 LLM 量化（压缩）平台，提供压缩、�
 | 许可风险 | `none` | NOASSERTION |
 | 部署形态 | `library` | 以包/库形式分发 |
 | 模型依赖 | local-ok | 支持本地模型 |
-| 硬件要求 | `cpu-ok` | |
+| 硬件要求 | — | 无带数字的原话,不猜 |
 | 安装摩擦 | `medium` | 含编译或系统依赖之一 |
 | 成熟度 | — | 结构信号不足 |
 
 ## 能力要点
 
-- 多种量化器：GPTQ、AWQ、QQQ、SINQ、NVFP4、LLVQ、FTQ 等
-- 硬件加速覆盖 CUDA、ROCm、XPU、Tenstorrent、昇腾 NPU、Metal
-- package() API 可将量化检查点打包为单文件运行时容器（如 llama.cpp GGUF）
-- 提供 gptqmodel doctor 环境检查等命令行工具
+- 多后端量化格式：GPTQ、AWQ、NVFP4、SINQ、TWLA、Tetra、LLVQ、FTQ 等
+- package() API 将量化检查点打包为单文件 GGUF（llama.cpp 字节级一致）
+- 硬件覆盖 Nvidia CUDA、AMD ROCm、Apple Metal/MLX、CPU，并提供校准与断点恢复机制
+- Standalone PyTorch 模式支持不安装 Transformers 进行量化与推理
 
 ## 适用场景
 
-- 把开源 LLM 压缩到 2-8 bit 以降低显存占用
-- 在非 Nvidia 硬件（ROCm/昇腾/Apple silicon）上运行量化推理
-- 为本地运行时打包生成 GGUF 检查点
+- 把大模型量化到低比特以减少显存占用
+- 在 AMD/Apple/Intel 等非 CUDA 硬件上运行量化模型
+- 量化后评估困惑度等指标并生成可分发检查点
 
 ## 场景标签
 
-`模型量化` `推理引擎` · 领域:训练与推理
+`推理引擎` `模型量化` · 领域:训练与推理
 
 ## 证据(README 行号)
 
+> L1: GPT-QModel — LLM quantization
 > L4:  An extensible platform for LLM quantization. Compress, evaluate, and run models across supported GPUs, accelerators
-> L26: - **Standalone PyTorch** now owns generation, continuous batching, paged KV caches, tokenizer and processor loading
-> L33: - **Inference kernels** add a large-prefill cuBLAS path for eligible grouped AllSpark weights, extend fused GPTQ on
+> L27: - **Standalone PyTorch** now owns generation, continuous batching, paged KV caches, tokenizer and processor loading
 
 ## 星数曲线
 
@@ -55,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-26 · 置信度 high · 依据 README sha `0bbfd4c6abee` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-27 · 置信度 high · 依据 README sha `900673cf18ae` · [字段定义](../../DATASET.md)*

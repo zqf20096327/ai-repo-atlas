@@ -1,6 +1,6 @@
 # jonwiggins/optio
 
-⭐ 1,168 · TypeScript · MIT · 推送 2026-12-25 · [GitHub](https://github.com/jonwiggins/optio) · [官网](https://optio.host/) · 个人维护
+⭐ 1,172 · TypeScript · MIT · 推送 2026-12-27 · [GitHub](https://github.com/jonwiggins/optio) · [官网](https://optio.host/) · 个人维护
 
 **自托管编排平台：把 issue 变 PR，统一运行 AI agent 工作**
 

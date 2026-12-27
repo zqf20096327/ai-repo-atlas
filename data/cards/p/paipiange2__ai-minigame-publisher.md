@@ -1,6 +1,6 @@
 # paipiange2/ai-minigame-publisher
 
-⭐ 8 · JavaScript · MIT · 推送 2026-12-26 · [GitHub](https://github.com/paipiange2/ai-minigame-publisher) · [官网](https://paipiange2.github.io/ai-minigame-publisher/) · 个人维护 · 中文 README
+⭐ 123 · JavaScript · MIT · 推送 2026-12-26 · [GitHub](https://github.com/paipiange2/ai-minigame-publisher) · [官网](https://paipiange2.github.io/ai-minigame-publisher/) · 个人维护 · 中文 README
 
 **让 AI Agent 一键发布小游戏到 13 个平台的 Skill**
 

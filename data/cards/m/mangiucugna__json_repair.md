@@ -1,6 +1,6 @@
 # mangiucugna/json_repair
 
-⭐ 5,151 · Python · MIT · 推送 2026-12-26 · [GitHub](https://github.com/mangiucugna/json_repair) · [官网](https://mangiucugna.github.io/json_repair/) · 个人维护
+⭐ 5,152 · Python · MIT · 推送 2026-12-26 · [GitHub](https://github.com/mangiucugna/json_repair) · [官网](https://mangiucugna.github.io/json_repair/) · 个人维护
 
 **为处理 LLM 等来源的畸形 JSON 提供修复的 Python 库**
 

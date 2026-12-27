@@ -1,6 +1,6 @@
 # mengrru/Spherse
 
-⭐ 109 · TypeScript · MIT · 推送 2026-12-26 · [GitHub](https://github.com/mengrru/Spherse) · [官网](https://spherse.mengru.work) · 个人维护 · 中文 README
+⭐ 110 · TypeScript · MIT · 推送 2026-12-26 · [GitHub](https://github.com/mengrru/Spherse) · [官网](https://spherse.mengru.work) · 个人维护 · 中文 README
 
 **本地运行的个人 Agent 运行时：多 Agent 共享数据空间并组装应用**
 

@@ -1,6 +1,6 @@
 # mw00/project-maya
 
-⭐ 4,521 · C++ · MIT · 推送 2026-12-26 · [GitHub](https://github.com/mw00/project-maya) · [官网](https://mayaengine.dev) · 个人维护 · 中文 README
+⭐ 4,549 · C++ · MIT · 推送 2026-12-27 · [GitHub](https://github.com/mw00/project-maya) · [官网](https://mayaengine.dev) · 个人维护 · 中文 README
 
 **本地运行 26B-748B 开源 MoE 模型的推理引擎**
 

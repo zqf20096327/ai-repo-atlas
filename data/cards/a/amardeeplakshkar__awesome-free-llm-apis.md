@@ -1,6 +1,6 @@
 # amardeeplakshkar/awesome-free-llm-apis
 
-⭐ 257 · CC0-1.0 · 推送 2026-12-26 · [GitHub](https://github.com/amardeeplakshkar/awesome-free-llm-apis) · [官网](https://github.com/amardeeplakshkar/awesome-free-llm-apis) · 个人维护
+⭐ 258 · CC0-1.0 · 推送 2026-12-27 · [GitHub](https://github.com/amardeeplakshkar/awesome-free-llm-apis) · [官网](https://github.com/amardeeplakshkar/awesome-free-llm-apis) · 个人维护
 
 **面向开发者的 60 家永久免费 LLM API 策展清单**
 

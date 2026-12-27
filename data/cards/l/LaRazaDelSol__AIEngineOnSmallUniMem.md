@@ -1,6 +1,6 @@
 # LaRazaDelSol/AIEngineOnSmallUniMem
 
-⭐ 56 · C++ · MIT · 推送 2026-12-18 · [GitHub](https://github.com/LaRazaDelSol/AIEngineOnSmallUniMem) · 个人维护
+⭐ 58 · C++ · MIT · 推送 2026-12-18 · [GitHub](https://github.com/LaRazaDelSol/AIEngineOnSmallUniMem) · 个人维护
 
 **在 PS5 Linux 上以 SSD 流式专家方式运行大模型的推理引擎**
 

@@ -1,6 +1,6 @@
 # Colton-z/AstraBox
 
-⭐ 18 · Python · Apache-2.0 · 推送 2026-12-25 · [GitHub](https://github.com/Colton-z/AstraBox) · [官网](https://www.astrabox.ai) · 个人维护 · 中文 README
+⭐ 18 · Python · Apache-2.0 · 推送 2026-12-27 · [GitHub](https://github.com/Colton-z/AstraBox) · [官网](https://www.astrabox.ai) · 个人维护 · 中文 README
 
 **自托管平台：在自己基础设施上以托管方式运行 Claude Code 等 Agent 程序**
 

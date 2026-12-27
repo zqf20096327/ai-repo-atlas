@@ -1,10 +1,10 @@
 # toby-bridges/api-relay-audit
 
-⭐ 944 · Python · AGPL-3.0 · 推送 2026-12-24 · [GitHub](https://github.com/toby-bridges/api-relay-audit) · [官网](https://apirelayaudit.com) · 个人维护 · 中文 README
+⭐ 944 · Python · AGPL-3.0 · 推送 2026-12-27 · [GitHub](https://github.com/toby-bridges/api-relay-audit) · [官网](https://apirelayaudit.com) · 个人维护 · 中文 README
 
-**本地审计 AI API 中转与 LLM 代理的安全检测工具**
+**给 API 中转/代理用户的本地安全审计工具**
 
-以本地脚本形式对第三方 API 中转、镜像站、网关与 LLM 代理执行 14 步安全检查，覆盖隐藏提示注入、上下文截断、工具调用改写、模型替换信号、SSE 流异常、错误响应泄漏及 Web3 钱包风险，生成分级（LOW/MEDIUM/HIGH）Markdown 报告并保留不确定项。分发方式包括零依赖的 audit.py 脚本、DeepSeek Harness dsh 插件包及 OpenClaw/Hermes agent 技能文件。运行需 Python 标准库与 curl，API key 仅发送到用户指定的中转地址。README 声明其报告不构成安全认证，不能替代人工安全审查。
+面向使用第三方 AI API 中转与 LLM 代理的用户，在本地对中转端点运行 14 步探针，检测隐藏提示注入、指令覆盖、上下文截断、工具调用改写、SSE 流异常、错误泄露及 Web3 钱包风险，生成带逐条证据和 LOW/MEDIUM/HIGH 分级的 Markdown/JSON 报告。分发为标准库加 curl 的零依赖独立脚本，另提供 MCP server、DeepSeek Harness 插件与 OpenClaw/Hermes Agent skill 形式。明确声明不认证中转安全、不替代人工审查。
 
 ## 筛选速览
 
@@ -20,16 +20,17 @@
 
 ## 能力要点
 
-- 14 步审计覆盖提示注入、模型替换、工具调用改写、SSE 异常与错误泄漏
-- 零 Python 依赖的单文件脚本 audit.py，本地运行，key 仅发往指定中转
-- general/web3/full 三种运行档位，web3 档含钱包安全探针（转账指引/签名/私钥拒绝）
-- 支持 --format json 输出与 MCP server（summarize_relay_audit）读取既有报告
+- 14 步本地探针覆盖提示注入、模型替换信号、上下文截断、错误泄露
+- general/web3/full 三种运行档位，web3 档含转账指引、签名交易与私钥泄露检查
+- 零依赖独立脚本 audit.py，API key 仅发送到用户指定中转 URL
+- 提供 MCP server、DSH 插件与 Agent Skill 三种接入形态
 
 ## 适用场景
 
-- 使用第三方 API 中转或镜像站前检查其是否注入提示或替换模型
-- 在生产流量、编码 agent 或钱包相关操作前测试中转行为
-- 需要本地可复现的审计报告而非要求提交 key 的网页工具
+- 接入第三方 Claude/OpenAI 兼容中转前先本地审计其行为
+- 检查代理是否注入提示、换模型或改写工具输出
+- 在 agent 触碰钱包签名操作前审计中转的钱包风险
+- 需要可复现的本地审计报告而非交出 API key 的网页工具
 
 ## 场景标签
 
@@ -37,9 +38,9 @@
 
 ## 证据(README 行号)
 
-> L43: API Relay Audit is an independent, local security audit tool for AI API relays
-> L118: API Relay Audit checks whether a relay modifies the request or response path between you and the model:
-> L129: - `audit.py`: zero-dependency standalone script for quick local audits
+> L45: API Relay Audit is an independent, local security audit tool for AI API relays
+> L46: and LLM proxies, informed by the paper. The current release checks observable
+> L137: - `audit.py`: zero-dependency standalone script for quick local audits
 
 ## 星数曲线
 
@@ -55,4 +56,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-24 · 置信度 high · 依据 README sha `374cf0771f14` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-27 · 置信度 high · 依据 README sha `46040a141e83` · [字段定义](../../DATASET.md)*

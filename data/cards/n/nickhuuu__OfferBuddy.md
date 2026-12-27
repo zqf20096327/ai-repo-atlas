@@ -1,6 +1,6 @@
 # nickhuuu/OfferBuddy
 
-⭐ 284 · Python · MIT · 推送 2026-12-24 · [GitHub](https://github.com/nickhuuu/OfferBuddy) · [官网](https://nickhuuu.github.io/OfferBuddy/) · 个人维护 · 中文 README
+⭐ 288 · Python · MIT · 推送 2026-12-24 · [GitHub](https://github.com/nickhuuu/OfferBuddy) · [官网](https://nickhuuu.github.io/OfferBuddy/) · 个人维护 · 中文 README
 
 **面向技术求职者的 AI 模拟面试与实战复盘平台**
 

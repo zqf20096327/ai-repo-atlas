@@ -1,6 +1,6 @@
 # RetifyLabs/RetifyOS
 
-⭐ 25 · TypeScript · MIT · 推送 2026-12-25 · [GitHub](https://github.com/RetifyLabs/RetifyOS) · [官网](https://retifyos.org) · 组织维护
+⭐ 25 · TypeScript · MIT · 推送 2026-12-27 · [GitHub](https://github.com/RetifyLabs/RetifyOS) · [官网](https://retifyos.org) · 组织维护
 
 **面向开发者的安全 AI agent 运行时：持久记忆、受限工具与隔离签名**
 

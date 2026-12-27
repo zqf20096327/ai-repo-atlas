@@ -1,6 +1,6 @@
 # lhotse-speech/lhotse
 
-⭐ 1,167 · Python · Apache-2.0 · 推送 2026-12-22 · [GitHub](https://github.com/lhotse-speech/lhotse) · [官网](https://lhotse.readthedocs.io/en/latest/) · 组织维护
+⭐ 1,165 · Python · Apache-2.0 · 推送 2026-12-22 · [GitHub](https://github.com/lhotse-speech/lhotse) · [官网](https://lhotse.readthedocs.io/en/latest/) · 组织维护
 
 **为多模态 ML 项目准备数据集与构建 PyTorch 数据管线的库**
 

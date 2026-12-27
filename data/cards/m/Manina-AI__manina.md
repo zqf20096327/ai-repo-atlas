@@ -1,6 +1,6 @@
 # Manina-AI/manina
 
-⭐ 310 · TypeScript · NOASSERTION · 推送 2026-12-26 · [GitHub](https://github.com/Manina-AI/manina) · [官网](https://manina.ai/cli) · 组织维护
+⭐ 313 · TypeScript · NOASSERTION · 推送 2026-12-27 · [GitHub](https://github.com/Manina-AI/manina) · [官网](https://manina.ai/cli) · 组织维护
 
 **用自研手机操作模型控制真实 iPhone 与 Android 的 CLI**
 

@@ -1,6 +1,6 @@
 # supElement/ComfyUI_Element_easy
 
-⭐ 16 · JavaScript · Apache-2.0 · 推送 2026-12-09 · [GitHub](https://github.com/supElement/ComfyUI_Element_easy) · 个人维护 · 中文 README
+⭐ 16 · JavaScript · Apache-2.0 · 推送 2026-12-27 · [GitHub](https://github.com/supElement/ComfyUI_Element_easy) · 个人维护 · 中文 README
 
 **给 ComfyUI 用户的可视化交互编辑节点合集**
 

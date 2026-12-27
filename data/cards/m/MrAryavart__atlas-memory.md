@@ -1,6 +1,6 @@
 # MrAryavart/atlas-memory
 
-⭐ 4 · Python · MIT · 推送 2026-12-25 · [GitHub](https://github.com/MrAryavart/atlas-memory) · [官网](https://github.com/MrAryavart/atlas-memory#readme) · 个人维护
+⭐ 5 · Python · MIT · 推送 2026-12-27 · [GitHub](https://github.com/MrAryavart/atlas-memory) · [官网](https://github.com/MrAryavart/atlas-memory#readme) · 个人维护
 
 **给 AI agent 提供本地化记忆：原子化事实存储与混合检索**
 

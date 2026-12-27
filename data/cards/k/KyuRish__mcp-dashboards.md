@@ -1,6 +1,6 @@
 # KyuRish/mcp-dashboards
 
-⭐ 55 · TypeScript · NOASSERTION · 推送 2026-12-24 · [GitHub](https://github.com/KyuRish/mcp-dashboards) · 个人维护
+⭐ 56 · TypeScript · NOASSERTION · 推送 2026-12-24 · [GitHub](https://github.com/KyuRish/mcp-dashboards) · 个人维护
 
 **让 AI agent 与人共享项目看板并在聊天中生成图表的 MCP 服务器**
 

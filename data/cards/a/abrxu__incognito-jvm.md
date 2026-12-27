@@ -1,6 +1,6 @@
 # abrxu/incognito-jvm
 
-⭐ 3 · Java · Apache-2.0 · 推送 2026-12-22 · [GitHub](https://github.com/abrxu/incognito-jvm) · 个人维护
+⭐ 4 · Java · Apache-2.0 · 推送 2026-12-26 · [GitHub](https://github.com/abrxu/incognito-jvm) · 个人维护
 
 **JVM 库：提示词发送给 AI 模型前对敏感数据做假名化**
 

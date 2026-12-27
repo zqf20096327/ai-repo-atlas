@@ -1,6 +1,6 @@
 # utkualsir/sharkyclips
 
-⭐ 48 · Python · MIT · 推送 2026-12-26 · [GitHub](https://github.com/utkualsir/sharkyclips) · [官网](https://utkualsir.github.io/sharkyclips-site/) · 组织维护
+⭐ 48 · Python · MIT · 推送 2026-12-27 · [GitHub](https://github.com/utkualsir/sharkyclips) · [官网](https://utkualsir.github.io/sharkyclips-site/) · 组织维护
 
 **给主播本地自动剪辑直播片段成 Shorts 的桌面应用**
 

@@ -1,6 +1,6 @@
 # Inozem/llm_api_adapter
 
-⭐ 26 · Python · MIT · 推送 2026-12-24 · [GitHub](https://github.com/Inozem/llm_api_adapter) · [官网](https://llm-api-adapter.dev/) · 个人维护
+⭐ 26 · Python · MIT · 推送 2026-12-27 · [GitHub](https://github.com/Inozem/llm_api_adapter) · [官网](https://llm-api-adapter.dev/) · 个人维护
 
 **统一调用 10+ 家 LLM API 的轻量 Python SDK**
 

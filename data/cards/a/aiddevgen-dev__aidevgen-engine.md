@@ -1,6 +1,6 @@
 # aiddevgen-dev/aidevgen-engine
 
-⭐ 56 · C++ · NOASSERTION · 推送 2026-12-24 · [GitHub](https://github.com/aiddevgen-dev/aidevgen-engine) · [官网](https://aidevgen.org) · 组织维护
+⭐ 58 · C++ · NOASSERTION · 推送 2026-12-24 · [GitHub](https://github.com/aiddevgen-dev/aidevgen-engine) · [官网](https://aidevgen.org) · 组织维护
 
 **基于 llama.cpp 的本地 LLM 推理引擎，面向消费级 CPU/GPU**
 

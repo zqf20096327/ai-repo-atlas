@@ -1,6 +1,6 @@
 # olano-ai/olano
 
-⭐ 21 · Python · MIT · 推送 2026-12-26 · [GitHub](https://github.com/olano-ai/olano) · [官网](https://docs.olano.ai/) · 组织维护 · 中文 README
+⭐ 21 · Python · MIT · 推送 2026-12-27 · [GitHub](https://github.com/olano-ai/olano) · [官网](https://docs.olano.ai/) · 组织维护 · 中文 README
 
 **自托管 AI agent 团队运行时：记忆、工具、调度与仪表盘**
 

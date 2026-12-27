@@ -1,6 +1,6 @@
 # jpezzulli/pennyroyal
 
-⭐ 236 · Python · Apache-2.0 · 推送 2026-12-26 · [GitHub](https://github.com/jpezzulli/pennyroyal) · [官网](https://msoexpert.com) · 个人维护
+⭐ 241 · Python · Apache-2.0 · 推送 2026-12-27 · [GitHub](https://github.com/jpezzulli/pennyroyal) · [官网](https://msoexpert.com) · 个人维护
 
 **面向个人开发者的 RTX PRO 6000 单/双卡长上下文本地推理运行时**
 

@@ -1,6 +1,6 @@
 # VedAstro/Vedic-Astrology-AI-MCP-Server
 
-⭐ 13 · TypeScript · MIT · 推送 2026-12-04 · [GitHub](https://github.com/VedAstro/Vedic-Astrology-AI-MCP-Server) · [官网](https://vedastro.org/MCPServerApp.html) · 组织维护
+⭐ 14 · TypeScript · MIT · 推送 2026-12-04 · [GitHub](https://github.com/VedAstro/Vedic-Astrology-AI-MCP-Server) · [官网](https://vedastro.org/MCPServerApp.html) · 组织维护
 
 **把吠陀占星计算通过 MCP 提供给 AI 助手的工具服务器**
 

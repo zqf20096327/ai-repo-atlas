@@ -1,6 +1,6 @@
 # andreadelorenzis/libremeal
 
-⭐ 3 · Python · AGPL-3.0 · 推送 2026-12-26 · [GitHub](https://github.com/andreadelorenzis/libremeal) · [官网](https://libremeal.org) · 个人维护
+⭐ 3 · Python · AGPL-3.0 · 推送 2026-12-27 · [GitHub](https://github.com/andreadelorenzis/libremeal) · [官网](https://libremeal.org) · 个人维护
 
 **自托管饮食记录应用：一句话/语音/照片记录餐食并计算营养**
 

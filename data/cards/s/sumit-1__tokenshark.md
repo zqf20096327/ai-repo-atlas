@@ -1,6 +1,6 @@
 # sumit-1/tokenshark
 
-⭐ 4 · Python · GPL-3.0 · 推送 2026-12-04 · [GitHub](https://github.com/sumit-1/tokenshark) · 个人维护
+⭐ — · [GitHub]() · 个人维护
 
 **面向研究人员与学习者在浏览器中检查、编辑和单步调试开源语言与图像模型**
 
@@ -11,7 +11,7 @@ Tokenshark 是一个在浏览器中运行的可视化调试环境，从纯 PyTor
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-native` | 本体是模型或模型工具 |
-| 许可风险 | `viral` | GPL-3.0 |
+| 许可风险 | `viral` | — |
 | 部署形态 | `library` | 以包/库形式分发 |
 | 模型依赖 | locked-api |  |
 | 硬件要求 | — | 无带数字的原话,不猜 |

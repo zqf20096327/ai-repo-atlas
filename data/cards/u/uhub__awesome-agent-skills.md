@@ -1,6 +1,6 @@
 # uhub/awesome-agent-skills
 
-⭐ 16 · 推送 2026-12-16 · [GitHub](https://github.com/uhub/awesome-agent-skills) · 组织维护 · 中文 README
+⭐ 17 · 推送 2026-12-16 · [GitHub](https://github.com/uhub/awesome-agent-skills) · 组织维护 · 中文 README
 
 **Agent Skills 框架、库与软件的策展清单**
 

@@ -1,6 +1,6 @@
 # WenzhuoXu/lawgent
 
-⭐ 26 · Python · MIT · 推送 2026-11-29 · [GitHub](https://github.com/WenzhuoXu/lawgent) · 个人维护 · 中文 README
+⭐ 27 · Python · MIT · 推送 2026-11-29 · [GitHub](https://github.com/WenzhuoXu/lawgent) · 个人维护 · 中文 README
 
 **面向执业律师的多法域法律 AI agent，带引文核验**
 

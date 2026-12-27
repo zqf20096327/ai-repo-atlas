@@ -1,6 +1,6 @@
 # CyberTofue/Superintelligence-1
 
-⭐ 125 · Python · Apache-2.0 · 推送 2026-12-26 · [GitHub](https://github.com/CyberTofue/Superintelligence-1) · 个人维护
+⭐ 282 · Python · Apache-2.0 · 推送 2026-12-27 · [GitHub](https://github.com/CyberTofue/Superintelligence-1) · 个人维护
 
 **72.9M 参数的开源推理语言模型及训练管线**
 

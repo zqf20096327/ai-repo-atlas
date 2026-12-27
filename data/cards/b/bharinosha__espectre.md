@@ -1,10 +1,10 @@
 # bharinosha/espectre
 
-⭐ 734 · Python · NOASSERTION · 推送 2026-12-25 · [GitHub](https://github.com/bharinosha/espectre) · [官网](https://bharinosha.github.io/espectre/) · 个人维护
+⭐ 734 · Python · NOASSERTION · 推送 2026-12-27 · [GitHub](https://github.com/bharinosha/espectre) · [官网](https://bharinosha.github.io/espectre/) · 个人维护
 
-**ESP32 上的 Wi-Fi 运动感知平台：把 Wi-Fi 信号变化转为存在/运动检测**
+**给智能家居开发者的 ESP32 Wi-Fi 无接触人体活动检测平台**
 
-面向 ESP32 的 Wi-Fi 运动感知平台，通过读取 Wi-Fi 信号变化生成存在与运动检测结果，无需摄像头、可穿戴设备或云订阅。提供 C++ SDK、ESPHome 组件和原生驱动，可运行在廉价 ESP32 开发板上，支持自托管，在本机运行。提供 Python CLI 入口（python -m espectre），源码通过 git clone 获取，采用 MIT 许可。
+espectre 通过分析 2.4 GHz 无线信号的多径扰动，把廉价 ESP32 微控制器固件节点变成无接触房间活动检测器，无需摄像头或穿戴标签。固件动态校准环境噪声阈值，识别人体存在与移动模式，并将实时占用事件发布到智能家居遥测代理。以 git clone 获取源码、python 模块方式运行，自托管在本地机器上，采用 MIT 许可证。
 
 ## 筛选速览
 
@@ -20,25 +20,25 @@
 
 ## 能力要点
 
-- 将 Wi-Fi 信号变化转为存在/运动检测
-- 提供 C++ SDK、ESPHome 组件与原生驱动
-- 无需摄像头、可穿戴设备或云订阅
-- 支持自托管，运行在 ESP32 板上
+- 利用 Wi-Fi 信道状态波动实现无接触人体存在与移动检测
+- 无需摄像头或穿戴标签的室内感知方案
+- 动态校准环境噪声阈值并发布实时占用事件
+- 自托管运行，MIT 许可证
 
 ## 适用场景
 
-- 用 ESP32 和现有 Wi-Fi 信号做房间内存在检测
-- 不想安装摄像头或穿戴设备的人体运动感知
-- 本地自托管的无云运动检测方案
+- 在智能家居系统中接入无接触的房间占用检测
+- 不用摄像头实现室内人体活动监测
+- 在本地自托管部署 ESP32 传感网络收集占用事件
 
 ## 场景标签
 
- · 领域:物联网/传感
+ · 领域:物联网/智能家居感知
 
 ## 证据(README 行号)
 
-> L15: - Turns ordinary Wi-Fi signal changes into presence / motion detection
-> L16: - C++ SDK, ESPHome component and native drivers
+> L13: Radio-frequency channel state fluctuations turn inexpensive ESP32 microcontrollers into contactless room-activity d
+> L25: **What is espectre?** — Wi-Fi motion sensing platform for ESP32
 
 ## 星数曲线
 
@@ -54,4 +54,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-26 · 置信度 mid · 依据 README sha `b606433cf747` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-27 · 置信度 mid · 依据 README sha `923cafaa5be1` · [字段定义](../../DATASET.md)*

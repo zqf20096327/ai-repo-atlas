@@ -1,6 +1,6 @@
 # danbiocchi/hermes-vcc-engine
 
-⭐ 55 · Python · Apache-2.0 · 推送 2026-12-25 · [GitHub](https://github.com/danbiocchi/hermes-vcc-engine) · [官网](https://hermes-agent.nousresearch.com/docs/plugins/hermes-vcc-engine) · 个人维护
+⭐ 60 · Python · Apache-2.0 · 推送 2026-12-25 · [GitHub](https://github.com/danbiocchi/hermes-vcc-engine) · [官网](https://hermes-agent.nousresearch.com/docs/plugins/hermes-vcc-engine) · 个人维护
 
 **为 Hermes Agent 提供无 LLM 调用的即时上下文压缩**
 

@@ -1,6 +1,6 @@
 # WispAgents/wisp
 
-⭐ 22 · Rust · MIT · 推送 2026-12-26 · [GitHub](https://github.com/WispAgents/wisp) · [官网](https://trywisp.dev/) · 个人维护
+⭐ 22 · Rust · MIT · 推送 2026-12-27 · [GitHub](https://github.com/WispAgents/wisp) · [官网](https://trywisp.dev/) · 个人维护
 
 **为开发者以代码方式声明并并行运行多个编码代理**
 

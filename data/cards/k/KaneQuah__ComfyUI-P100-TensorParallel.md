@@ -1,6 +1,6 @@
 # KaneQuah/ComfyUI-P100-TensorParallel
 
-⭐ 5 · Python · GPL-3.0 · 推送 2026-12-25 · [GitHub](https://github.com/KaneQuah/ComfyUI-P100-TensorParallel) · 个人维护
+⭐ 5 · Python · GPL-3.0 · 推送 2026-12-27 · [GitHub](https://github.com/KaneQuah/ComfyUI-P100-TensorParallel) · 个人维护
 
 **多张 Tesla P100 上张量并行运行 LTX-2.5/H3 视频模型的 ComfyUI 节点**
 

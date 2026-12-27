@@ -1,6 +1,6 @@
 # fleetifydev/fleetify
 
-⭐ 17 · Rust · NOASSERTION · 推送 2026-12-26 · [GitHub](https://github.com/fleetifydev/fleetify) · [官网](https://fleetify.dev) · 组织维护
+⭐ 17 · Rust · NOASSERTION · 推送 2026-12-27 · [GitHub](https://github.com/fleetifydev/fleetify) · [官网](https://fleetify.dev) · 组织维护
 
 **AI 编码 agent 的统一指挥台：一屏启动、调度、查看多个 CLI agent 会话**
 

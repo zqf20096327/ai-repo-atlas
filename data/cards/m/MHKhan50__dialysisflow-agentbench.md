@@ -1,6 +1,6 @@
 # MHKhan50/dialysisflow-agentbench
 
-⭐ 7 · Python · NOASSERTION · 推送 2026-12-25 · [GitHub](https://github.com/MHKhan50/dialysisflow-agentbench) · 个人维护
+⭐ 9 · Python · NOASSERTION · 推送 2026-12-25 · [GitHub](https://github.com/MHKhan50/dialysisflow-agentbench) · 个人维护
 
 **面向医疗调度研究者的透析服务中断多智能体基准（1,200 场景）**
 

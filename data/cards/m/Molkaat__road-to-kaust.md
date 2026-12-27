@@ -1,6 +1,6 @@
 # Molkaat/road-to-kaust
 
-⭐ 18 · HTML · NOASSERTION · 推送 2026-12-10 · [GitHub](https://github.com/Molkaat/road-to-kaust) · [官网](https://molkaat.github.io/road-to-kaust/) · 个人维护
+⭐ 18 · HTML · NOASSERTION · 推送 2026-12-27 · [GitHub](https://github.com/Molkaat/road-to-kaust) · [官网](https://molkaat.github.io/road-to-kaust/) · 个人维护
 
 **KAUST 全路径申请指南：申请链接与核实截止日期**
 

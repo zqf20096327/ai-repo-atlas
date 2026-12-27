@@ -1,6 +1,6 @@
 # lymvista/DeskDive
 
-⭐ 6,503 · Rust · Apache-2.0 · 推送 2026-12-26 · [GitHub](https://github.com/lymvista/DeskDive) · [官网](https://deskdive.dev/) · 组织维护 · 中文 README
+⭐ 6,661 · Rust · Apache-2.0 · 推送 2026-12-27 · [GitHub](https://github.com/lymvista/DeskDive) · [官网](https://deskdive.dev/) · 组织维护 · 中文 README
 
 **Rust 桌面控制工具：让 AI 模型/编码代理操控桌面，安全门控**
 

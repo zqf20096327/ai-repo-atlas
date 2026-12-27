@@ -1,6 +1,6 @@
 # LottoLottoLotto/endpointmaxxing
 
-⭐ 20 · Go · Apache-2.0 · 推送 2026-12-21 · [GitHub](https://github.com/LottoLottoLotto/endpointmaxxing) · [官网](https://localmaxxing.com) · 个人维护
+⭐ 20 · Go · Apache-2.0 · 推送 2026-12-27 · [GitHub](https://github.com/LottoLottoLotto/endpointmaxxing) · [官网](https://localmaxxing.com) · 个人维护
 
 **统一 CLI 与网关，一站式启动本地推理引擎并暴露单一端点**
 

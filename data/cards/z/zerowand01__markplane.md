@@ -1,6 +1,6 @@
 # zerowand01/markplane
 
-⭐ 200 · Rust · Apache-2.0 · 推送 2026-12-19 · [GitHub](https://github.com/zerowand01/markplane) · 个人维护
+⭐ 200 · Rust · Apache-2.0 · 推送 2026-12-26 · [GitHub](https://github.com/zerowand01/markplane) · 个人维护
 
 **仓库内 Markdown 项目管理工具，为 AI 编程助手提供项目上下文**
 

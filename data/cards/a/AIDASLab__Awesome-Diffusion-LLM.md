@@ -1,6 +1,6 @@
 # AIDASLab/Awesome-Diffusion-LLM
 
-⭐ 112 · JavaScript · 推送 2026-12-22 · [GitHub](https://github.com/AIDASLab/Awesome-Diffusion-LLM) · 组织维护
+⭐ 113 · JavaScript · 推送 2026-12-22 · [GitHub](https://github.com/AIDASLab/Awesome-Diffusion-LLM) · 组织维护
 
 **扩散大语言模型（dLLM）研究论文分类清单**
 

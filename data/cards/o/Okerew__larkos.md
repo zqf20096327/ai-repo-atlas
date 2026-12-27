@@ -1,6 +1,6 @@
 # Okerew/larkos
 
-⭐ 17 · C · Apache-2.0 · 推送 2026-11-11 · [GitHub](https://github.com/Okerew/larkos) · 个人维护
+⭐ 17 · C · Apache-2.0 · 推送 2026-12-27 · [GitHub](https://github.com/Okerew/larkos) · 个人维护
 
 **受大脑启发的去中心化神经网络架构的 C 语言实现**
 

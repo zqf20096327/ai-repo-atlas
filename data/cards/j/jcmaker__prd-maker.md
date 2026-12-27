@@ -1,6 +1,6 @@
 # jcmaker/prd-maker
 
-⭐ 18 · Python · MIT · 推送 2026-12-26 · [GitHub](https://github.com/jcmaker/prd-maker) · 个人维护 · 中文 README
+⭐ 18 · Python · MIT · 推送 2026-12-27 · [GitHub](https://github.com/jcmaker/prd-maker) · 个人维护 · 中文 README
 
 **通过访谈生成 AI 编码代理可执行 PRD.md 的 Claude Code/Codex 插件**
 

@@ -1,6 +1,6 @@
 # SebastienDegodez/copilot-instructions
 
-⭐ 198 · TypeScript · Apache-2.0 · 推送 2026-11-06 · [GitHub](https://github.com/SebastienDegodez/copilot-instructions) · [官网](https://sebastiendegodez.github.io/copilot-instructions/) · 个人维护
+⭐ 197 · TypeScript · Apache-2.0 · 推送 2026-11-06 · [GitHub](https://github.com/SebastienDegodez/copilot-instructions) · [官网](https://sebastiendegodez.github.io/copilot-instructions/) · 个人维护
 
 **为 GitHub Copilot 等 AI 编码工具提供的编码规范与提示词指令库**
 

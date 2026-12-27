@@ -1,10 +1,10 @@
 # amd/gaia
 
-⭐ 1,690 · Python · MIT · 推送 2026-12-26 · [GitHub](https://github.com/amd/gaia) · [官网](https://github.com/amd/gaia) · 组织维护
+⭐ 1,691 · Python · MIT · 推送 2026-12-27 · [GitHub](https://github.com/amd/gaia) · [官网](https://github.com/amd/gaia) · 组织维护
 
-**面向 PC 本地 AI agent 的开源框架与 SDK**
+**AMD 开源本地 AI agent 框架：在 PC 上构建运行私有 agent**
 
-AMD 开源的 agent 框架与 SDK（MIT），提供 Python 和 C++ 两套 SDK，用于构建、运行和嵌入本地 AI agent。原生 agent gaiacpp 是 11–19 MB 的单一二进制文件，默认在本机运行模型，覆盖 Windows、macOS（Apple Silicon）与 Linux，针对 AMD Ryzen AI PC 调优，可选接入云端模型。附带旗舰 GAIA agent、桌面应用、终端 UI、RAG 文档索引、语音（Whisper ASR + Kokoro TTS）与视觉（Qwen3-VL-4B）能力，并可通过 SKILL.md 与 evals 扩展和评测 agent。
+AMD 开源（MIT）的本地 AI agent 框架与 SDK，提供 Python 与 C++ SDK，用于构建、运行和嵌入本地 agent。原生 agent gaiacpp 为 18–28 MB 单一二进制，默认在本机推理以保持数据私密，支持离线部署，针对 AMD Ryzen AI PC（NPU+iGPU）调优，可选通过 Lemonade 接入 Fireworks AI 或 AMD LLM Gateway 云端模型，可用 network_policy 设为仅本地。提供桌面应用、终端 UI、CLI、RAG 文档索引、语音（Whisper ASR + Kokoro TTS）与 MCP 集成。
 
 ## 筛选速览
 
@@ -20,27 +20,26 @@ AMD 开源的 agent 框架与 SDK（MIT），提供 Python 和 C++ 两套 SDK，
 
 ## 能力要点
 
-- Python 与 C++ 双 SDK，gaiacpp 原生二进制 11–19 MB、无 Python 运行时
-- 本地推理默认运行，支持 air-gapped 部署与 local_ai_only 网络策略
-- RAG 支持 50+ 文件格式的索引与语义检索，集成 MCP 外部工具
+- gaiacpp 单二进制原生 agent，无 Python 运行时，支持 serve 为 OpenAI 兼容服务器
 - Agent Factory：skills、eval 基准与 --fix 自动修复循环
+- 本地推理优先，可配置 local_ai_only 拒绝所有云端模型
+- RAG 支持 50+ 文件格式的索引与语义检索
 
 ## 适用场景
 
-- 在本地 PC 上运行对话、文档问答与文件操作 agent
-- 处理医疗、金融等敏感数据的本地/离线部署
-- 为自己的应用嵌入 gaiacpp 或通过 OpenAI 兼容服务暴露 agent
-- 用 SKILL.md 与 evals 构建和改进自定义 agent harness
+- 在 Ryzen AI PC 上离线运行本地 AI agent 处理敏感数据
+- 用 Python/C++ SDK 构建并评测自己的 agent harness
+- 把 gaiacpp 嵌入自有应用，通过 MCP 提供工具能力
+- 对 Gmail/Outlook 邮箱做本地 agent 读取与搜索
 
 ## 场景标签
 
-`Agent 框架` `RAG` `文档问答` · 领域:Agent 开发
+`Agent 框架` `RAG` `模型评测` · 领域:Agent 开发
 
 ## 证据(README 行号)
 
 > L14: **GAIA** is AMD's open-source (MIT) agent framework and harness, with Python and C++ SDKs, for building, running an
-> L23: |**Build with GAIA**: make an agent harness with skills, evals and the SDK|Composing skills, Agent evals, SDK refer
-> L28: The terminal UI also supports optional **Fireworks AI** and **AMD LLM Gateway** chat through Lemonade. Use `/provid
+> L68: - **Agent Factory** — Skills, an eval benchmark, and `gaia eval agent --fix`, which patches failing scenarios and r
 
 ## 星数曲线
 
@@ -56,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-26 · 置信度 high · 依据 README sha `44a021ddf5f0` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-27 · 置信度 high · 依据 README sha `7e09a1d7add3` · [字段定义](../../DATASET.md)*

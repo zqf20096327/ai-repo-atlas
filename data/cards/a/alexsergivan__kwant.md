@@ -1,10 +1,10 @@
 # alexsergivan/kwant
 
-⭐ 746 · Rust · AGPL-3.0 · 推送 2026-12-26 · [GitHub](https://github.com/alexsergivan/kwant) · [官网](https://kwant.si) · 个人维护
+⭐ 748 · Rust · AGPL-3.0 · 推送 2026-12-27 · [GitHub](https://github.com/alexsergivan/kwant) · [官网](https://kwant.si) · 个人维护
 
-**自托管的 AI 机器人团队：分工协作、审批与定时任务**
+**自托管的 AI 机器人团队运行时：多 bot 协作+审批+例行任务**
 
-以单个 Rust 二进制（内嵌 React 网页）交付的自托管应用：多个 AI 机器人组成团队，共享聊天、@mention 交接任务、按日程运行 routine；Mission board 把工作变成卡片，只有 kwant 检查、队友评审或用户确认后才标记 Verified；风险步骤弹审批卡，支付类命令始终要求确认；按空间隔离 bots、账号与规则。支持 macOS/Linux/Windows 桌面应用、服务器二进制或 Docker、手机主屏访问。
+以单个约 50MB Rust 二进制（内嵌 React 界面）提供的自托管应用，组织多个各具角色、模型与规则的 bot：bot 间通过 @mention 移交工作，任务以 Mission board 卡片跟踪，仅在 kwant 检查、队友或用户确认后标记 Verified。支持多空间隔离、按计划的例行任务、风险步骤审批卡（支付类始终询问）、带引文校验的事实引用。桌面端提供 macOS/Linux/Windows 安装包，也可跑在服务器上。面向想在自己账号和服务器上运行 bot 团队的个人与团队。
 
 ## 筛选速览
 
@@ -20,26 +20,26 @@
 
 ## 能力要点
 
-- 机器人 @mention 交接与按消息自动选 bot 的路由机制
-- 任务仅经检查/评审/人工确认后标记 Verified 并保留证据收据
-- 多引擎多账号配默认与优先级，额度用尽自动切换
-- 风险步骤审批卡，支付命令在所有模式下必确认
+- bot 间 @mention 移交工作，消息自动路由到合适的 bot
+- 任务仅在检查通过后标记 Verified，附证据回执
+- 风险步骤审批卡机制，支付类命令始终要求确认
+- 每引擎可配置多个账号，用量耗尽自动切换下一账号
 
 ## 适用场景
 
-- 在个人服务器上运行自己的多机器人协作团队
-- 让机器人定时执行巡检/汇总类例行任务
-- 让机器人写代码但 push/deploy 等操作先经人工审批
-- 按工作/个人项目划分独立空间隔离机器人与账号
+- 在自己服务器上托管一个多 bot 协作团队，不依赖第三方托管服务
+- 让 bot 自动处理聊天、邮件与 GitHub 未完成事项，风险操作前人工审批
+- 按时间表运行例行检查任务并汇总到收件箱
+- 用多个 Claude/Grok/OpenAI 账号做用量故障切换
 
 ## 场景标签
 
-`多智能体` · 领域:Agent 开发
+`多智能体` `AI 助手` `工作流自动化` · 领域:Agent 开发
 
 ## 证据(README 行号)
 
+> L5:  A team of AI bots on your laptop or server. The lead bot hands work to the others, risky steps wait for your OK, an
 > L38: kwant gives you a team of bots that share chats, hand work to each other with an @mention and get it done on their 
-> L44: - **A team, not a chat tab.** Each bot has its own role, voice ("soul") and model. Bots @mention each other to hand
 > L49: - **Every account you have.** Several accounts per engine: Claude, Codex or Grok CLI logins, Anthropic, OpenAI or x
 
 ## 星数曲线
@@ -56,4 +56,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-26 · 置信度 mid · 依据 README sha `abe5403ac320` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-27 · 置信度 mid · 依据 README sha `19af7b69bd14` · [字段定义](../../DATASET.md)*

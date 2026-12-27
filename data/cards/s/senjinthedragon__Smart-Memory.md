@@ -1,6 +1,6 @@
 # senjinthedragon/Smart-Memory
 
-⭐ 83 · JavaScript · AGPL-3.0 · 推送 2026-12-03 · [GitHub](https://github.com/senjinthedragon/Smart-Memory) · [官网](https://smartmemory.hatchling.org/) · 个人维护
+⭐ 84 · JavaScript · AGPL-3.0 · 推送 2026-12-03 · [GitHub](https://github.com/senjinthedragon/Smart-Memory) · [官网](https://smartmemory.hatchling.org/) · 个人维护
 
 **给 SillyTavern AI 角色扮演提供多层记忆与叙事上下文的扩展**
 

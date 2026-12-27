@@ -1,6 +1,6 @@
 # PathGao/MoonDigest
 
-⭐ 353 · JavaScript · GPL-3.0 · 推送 2026-12-21 · [GitHub](https://github.com/PathGao/MoonDigest) · [官网](https://chromewebstore.google.com/detail/bnjihpbocpimaipifanfkjjpfdbigggd) · 个人维护 · 中文 README
+⭐ 357 · JavaScript · GPL-3.0 · 推送 2026-12-21 · [GitHub](https://github.com/PathGao/MoonDigest) · [官网](https://chromewebstore.google.com/detail/bnjihpbocpimaipifanfkjjpfdbigggd) · 个人维护 · 中文 README
 
 **用 AI 读完 B站/YouTube 收藏视频并分拣整理的 Chrome 扩展**
 

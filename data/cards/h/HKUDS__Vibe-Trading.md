@@ -1,10 +1,10 @@
 # HKUDS/Vibe-Trading
 
-⭐ 43,899 · Python · MIT · 推送 2026-12-26 · [GitHub](https://github.com/HKUDS/Vibe-Trading) · [官网](https://vibetrading.wiki/) · 组织维护 · 中文 README
+⭐ 44,251 · Python · MIT · 推送 2026-12-27 · [GitHub](https://github.com/HKUDS/Vibe-Trading) · [官网](https://vibetrading.wiki/) · 组织维护 · 中文 README
 
-**面向个人投资者的 LLM 量化交易研究与模拟交易 Agent**
+**个人量化交易 Agent：研究、回测与模拟交易一体化**
 
-基于 Python/FastAPI/React 的个人交易 Agent：通过对话完成公司研究、量化回测（Alpha Zoo/Alpha Bench）、模拟盘（Paper/Shadow Account）与组合管理，支持多 Agent 研究团队（Desk）、定时研究任务、Telegram/Discord/邮件通知与 CSV/PDF 报告导出，并提供 Web UI、CLI 与 API/MCP 接入方式。含引擎内置检查（前视偏差、缺失价格、成交核对）。模型调用可能产生费用；自动下单不直接发送券商订单。安装通过 pip。
+以 Python 包发布的个人交易 Agent 工具，围绕 LLM Agent 提供投资研究、策略构建、历史回测与模拟盘（paper trading）工作流：用自然语言描述投资逻辑生成可测试规则，将财报、电话会议、分析师预期转为可检验信号，支持因子生成与预测模型训练、执行约束模拟、回测与模拟盘差异追溯。提供 Web UI、CLI 与 API/MCP 接口，含图表选择问答、语音听新闻与语音输入、多语言界面，经 PyPI 分发，附技术报告。
 
 ## 筛选速览
 
@@ -27,26 +27,26 @@
 
 ## 能力要点
 
-- 对话式回测与研究：因子排名、滑点/费用敏感性、样本外检验
-- Paper 与 Shadow 模拟账户对比自有交易日志，自动结算
-- 多 Agent 研究团队 Desk，可自定义角色与工作流
-- API/MCP 接口与 Web UI、CLI 多种使用形态，支持 11 种语言
+- 自然语言构建与编辑交易策略，并解释个股入选原因
+- 因子生成、预测模型训练与滚动重训练调度
+- 回测→模拟盘同一策略版本衔接，含手续费、滑点与成交量上限模拟
+- 提供 API/MCP 接口、CLI、Web 与桌面端界面
 
 ## 适用场景
 
-- 把交易日志转成策略并回测、模拟验证
-- 用对话发起公司研究与估值假设对比
-- 定时跟踪持仓、业绩回撤并推送研究结论
+- 把投资想法转成可回测的策略规则并检验历史表现
+- 跨季报和电话会议追踪一家公司并复核估值假设
+- 在模拟盘上多策略共享资金运行并核对成交与费用
 
 ## 场景标签
 
-`金融量化` `多智能体` `AI 助手` · 领域:Agent 开发
+`金融量化` · 领域:学习与行业
 
 ## 证据(README 行号)
 
 > L5:  Vibe-Trading: Your Personal Trading Agent
-> L9:  📄 Read the Technical Report &nbsp; arXiv: 2611.24845
-> L50:  pip install vibe-trading-ai
+> L7:  One Command to Empower Your Agent with Comprehensive Trading Capabilities
+> L58:  - **Build and test strategies in natural language.** Describe your investment logic, edit the generated rules and 
 
 ## 星数曲线
 
@@ -62,4 +62,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-26 · 置信度 mid · 依据 README sha `47471514f677` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-27 · 置信度 high · 依据 README sha `8ff9e5db185d` · [字段定义](../../DATASET.md)*

@@ -1,6 +1,6 @@
 # Matlan1/localm
 
-⭐ 10 · Python · AGPL-3.0 · 推送 2026-12-26 · [GitHub](https://github.com/Matlan1/localm) · 个人维护
+⭐ 10 · Python · AGPL-3.0 · 推送 2026-12-27 · [GitHub](https://github.com/Matlan1/localm) · 个人维护
 
 **本机离线运行 LLM 的桌面/CLI 工具：聊天、编程代理与多模态生成**
 

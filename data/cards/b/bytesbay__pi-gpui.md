@@ -1,6 +1,6 @@
 # bytesbay/pi-gpui
 
-⭐ 306 · Rust · MIT · 推送 2026-12-26 · [GitHub](https://github.com/bytesbay/pi-gpui) · [官网](https://pi-gpui.dev) · 组织维护 · 中文 README
+⭐ 309 · Rust · MIT · 推送 2026-12-26 · [GitHub](https://github.com/bytesbay/pi-gpui) · [官网](https://pi-gpui.dev) · 组织维护 · 中文 README
 
 **pi 编码 agent 的原生 GUI 客户端，Rust/GPUI 编写**
 

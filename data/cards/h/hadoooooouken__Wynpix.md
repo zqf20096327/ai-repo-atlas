@@ -1,6 +1,6 @@
 # hadoooooouken/Wynpix
 
-⭐ 17 · C++ · GPL-3.0 · 推送 2026-12-24 · [GitHub](https://github.com/hadoooooouken/Wynpix) · [官网](https://github.com/hadoooooouken/wynpix/releases/latest) · 个人维护
+⭐ 17 · C++ · GPL-3.0 · 推送 2026-12-27 · [GitHub](https://github.com/hadoooooouken/Wynpix) · [官网](https://github.com/hadoooooouken/wynpix/releases/latest) · 个人维护
 
 **Windows GPU 加速图像查看器，含 AI 放大**
 

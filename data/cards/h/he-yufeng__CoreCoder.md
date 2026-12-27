@@ -1,10 +1,10 @@
 # he-yufeng/CoreCoder
 
-⭐ 2,013 · Python · MIT · 推送 2026-12-26 · [GitHub](https://github.com/he-yufeng/CoreCoder) · [官网](https://pypi.org/project/corecoder/) · 个人维护 · 中文 README
+⭐ 2,015 · Python · MIT · 推送 2026-12-27 · [GitHub](https://github.com/he-yufeng/CoreCoder) · [官网](https://pypi.org/project/corecoder/) · 个人维护 · 中文 README
 
-**供开发者阅读与 fork 的极简 AI 编程 agent（约千行 Python）**
+**极简 Python 编码 agent 教学引擎：读懂原理后自行分叉**
 
-以极简可读为目标的 AI 编程 agent：引擎约 2,655 行（整个包 31 个文件、7,235 行），用 while 循环加 8 个工具（bash、read_file、write_file、edit_file、glob、grep、todo_write、子 agent）实现完整 agent 回路，支持文件读写、shell 执行、三级上下文压缩、token 成本报告与本地花费上限，变更盘操作前需用户确认。默认说 OpenAI 兼容 API，两个环境变量切换提供商，可选 LiteLLM 后端路由上百个端点。定位是理解与 fork 的参考实现，非日常生产工具；附 8 篇双语解读文章。
+以约 2,655 行引擎（全包 31 文件 7,271 行纯 Python）实现编码 agent 的最小核心：模型循环加八个工具（bash、文件读写、glob、grep、todo、子 agent），支持三级上下文压缩、计划模式、变更前确认、token 与费用统计、MCP 扩展及工作区技能。面向想理解编码 agent 内部机制的开发者，配套中英双语八篇源码解读文章，并明确自身定位为学习底座而非与生产级工具竞争的产品。
 
 ## 筛选速览
 
@@ -16,20 +16,20 @@
 | 模型依赖 | local-ok | 支持本地模型 |
 | 硬件要求 | — | 无带数字的原话,不猜 |
 | 安装摩擦 | `low` | 无编译、无系统依赖或容器化 |
-| 成熟度 | — | 结构信号不足 |
+| 成熟度 | `idea` | |
 
 ## 能力要点
 
-- 完整可运行的 agent 回路：8 个工具、并行工具执行、三级上下文压缩
-- 通过环境变量切换 OpenAI 兼容提供商，可选 LiteLLM 后端
-- 计划模式（plan mode）、hooks、检查点与模型回退链
-- 本地花费上限（CORECODER_MAX_COST_USD）与每次运行的 token/费用报告
+- 引擎 2,655 行纯 Python，可一次性通读并断点修改
+- 八个内置工具加可选 MCP 工具扩展
+- 三级上下文压缩（50%/70%/90% 阈值逐级处理）
+- 提供 PyPI 包、源码安装及 Python 库调用方式
 
 ## 适用场景
 
-- 读懂 coding agent 的核心实现原理
-- fork 出自己的定制编程 agent
-- 以一次性 JSON 输出方式在脚本中运行 agent 任务
+- 理解编码 agent 的内部实现原理后自行分叉开发
+- 在本地通过 CLI 交互式或一次性模式执行编码任务
+- 通过 DeepSeek 或本地 Ollama 等自定义后端接入模型
 
 ## 场景标签
 
@@ -38,8 +38,7 @@
 ## 证据(README 行号)
 
 > L27: |What it's for|understand one, then fork your own|production coding assistant|terminal pair-programming|minimal GPT
-> L37: And it really runs: reads and writes files, executes shell, spawns sub-agents, compacts context in three tiers, and
-> L60: Give it a model and a key and it goes. It speaks the OpenAI-compatible API by default, and switching providers is u
+> L33: Strip a coding agent down and the core is a `while` loop around a model, plus a few tools that let it act. The hard
 
 ## 星数曲线
 
@@ -55,4 +54,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-26 · 置信度 high · 依据 README sha `edf5d7f6074a` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-27 · 置信度 high · 依据 README sha `c928b4429a23` · [字段定义](../../DATASET.md)*

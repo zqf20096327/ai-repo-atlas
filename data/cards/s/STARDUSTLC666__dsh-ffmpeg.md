@@ -1,6 +1,6 @@
 # STARDUSTLC666/dsh-ffmpeg
 
-⭐ 21 · JavaScript · MIT · 推送 2026-12-13 · [GitHub](https://github.com/STARDUSTLC666/dsh-ffmpeg) · [官网](https://github.com/STARDUSTLC666/dsh-suite) · 个人维护 · 中文 README
+⭐ 21 · JavaScript · MIT · 推送 2026-12-27 · [GitHub](https://github.com/STARDUSTLC666/dsh-ffmpeg) · [官网](https://github.com/STARDUSTLC666/dsh-suite) · 个人维护 · 中文 README
 
 **给 DeepSeek Harness 添加 FFmpeg 音视频剪辑工具的插件**
 

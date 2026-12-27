@@ -1,6 +1,6 @@
 # moment-timeseries-foundation-model/TimeSeriesGym
 
-⭐ 55 · Python · MIT · 推送 2026-10-28 · [GitHub](https://github.com/moment-timeseries-foundation-model/TimeSeriesGym) · 组织维护
+⭐ 54 · Python · MIT · 推送 2026-10-28 · [GitHub](https://github.com/moment-timeseries-foundation-model/TimeSeriesGym) · 组织维护
 
 **评测 AI agent 时序 ML 工程能力的基准框架**
 

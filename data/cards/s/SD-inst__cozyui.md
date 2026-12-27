@@ -1,6 +1,6 @@
 # SD-inst/cozyui
 
-⭐ 18 · TypeScript · MIT · 推送 2026-12-26 · [GitHub](https://github.com/SD-inst/cozyui) · 个人维护 · 中文 README
+⭐ 18 · TypeScript · MIT · 推送 2026-12-27 · [GitHub](https://github.com/SD-inst/cozyui) · 个人维护 · 中文 README
 
 **为 ComfyUI 提供图像/视频/音频生成的易用前端**
 

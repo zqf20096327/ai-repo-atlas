@@ -1,6 +1,6 @@
 # 6eanut/llm-wiki
 
-⭐ 51 · Shell · MIT · 推送 2026-05-13 · [GitHub](https://github.com/6eanut/llm-wiki) · 个人维护 · 中文 README
+⭐ 50 · Shell · MIT · 推送 2026-05-13 · [GitHub](https://github.com/6eanut/llm-wiki) · 个人维护 · 中文 README
 
 **Claude Code 技能：从源文档构建持久互联的知识库**
 

@@ -1,6 +1,6 @@
 # mdombrov-33/go-promptguard
 
-⭐ 15 · Go · MIT · 推送 2026-06-08 · [GitHub](https://github.com/mdombrov-33/go-promptguard) · [官网](https://pkg.go.dev/github.com/mdombrov-33/go-promptguard) · 个人维护
+⭐ 16 · Go · MIT · 推送 2026-06-08 · [GitHub](https://github.com/mdombrov-33/go-promptguard) · [官网](https://pkg.go.dev/github.com/mdombrov-33/go-promptguard) · 个人维护
 
 **Go 应用的 LLM 提示注入检测库与 CLI，拦截恶意输入**
 

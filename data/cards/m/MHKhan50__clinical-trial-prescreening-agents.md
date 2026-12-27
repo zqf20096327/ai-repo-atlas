@@ -1,6 +1,6 @@
 # MHKhan50/clinical-trial-prescreening-agents
 
-⭐ 6 · Python · NOASSERTION · 推送 2026-12-25 · [GitHub](https://github.com/MHKhan50/clinical-trial-prescreening-agents) · 个人维护
+⭐ 8 · Python · NOASSERTION · 推送 2026-12-25 · [GitHub](https://github.com/MHKhan50/clinical-trial-prescreening-agents) · 个人维护
 
 **临床试验预筛查多智能体原型：逐条可审计的资格评估**
 

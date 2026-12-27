@@ -1,6 +1,6 @@
 # rdegges/redline
 
-⭐ 16 · Go · MIT · 推送 2026-12-06 · [GitHub](https://github.com/rdegges/redline) · 个人维护
+⭐ 16 · Go · MIT · 推送 2026-12-27 · [GitHub](https://github.com/rdegges/redline) · 个人维护
 
 **本地 LLM 驱动的网站品牌信息一致性审计 CLI**
 

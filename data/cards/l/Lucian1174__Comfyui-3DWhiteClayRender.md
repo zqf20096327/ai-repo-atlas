@@ -1,6 +1,6 @@
 # Lucian1174/Comfyui-3DWhiteClayRender
 
-⭐ 4 · Python · MIT · 推送 2026-12-22 · [GitHub](https://github.com/Lucian1174/Comfyui-3DWhiteClayRender) · 个人维护 · 中文 README
+⭐ 5 · Python · MIT · 推送 2026-12-22 · [GitHub](https://github.com/Lucian1174/Comfyui-3DWhiteClayRender) · 个人维护 · 中文 README
 
 **ComfyUI 3D 白模姿势编辑节点：摆姿势生成参考图**
 

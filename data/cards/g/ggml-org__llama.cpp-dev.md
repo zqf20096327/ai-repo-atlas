@@ -1,6 +1,6 @@
 # ggml-org/llama.cpp-dev
 
-⭐ 10 · Shell · 推送 2026-12-26 · [GitHub](https://github.com/ggml-org/llama.cpp-dev) · 组织维护
+⭐ 10 · Shell · 推送 2026-12-27 · [GitHub](https://github.com/ggml-org/llama.cpp-dev) · 组织维护
 
 **监控 llama.cpp 开发进度与编译耗时的脚本集合**
 

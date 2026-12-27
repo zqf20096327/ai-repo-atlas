@@ -1,6 +1,6 @@
 # ZGMFX01A/OrigRead-Desktop
 
-⭐ 11 · TypeScript · AGPL-3.0 · 推送 2026-12-26 · [GitHub](https://github.com/ZGMFX01A/OrigRead-Desktop) · [官网](https://zgmfx01a.github.io/OrigRead-Desktop/) · 个人维护 · 中文 README
+⭐ 11 · TypeScript · AGPL-3.0 · 推送 2026-12-27 · [GitHub](https://github.com/ZGMFX01A/OrigRead-Desktop) · [官网](https://zgmfx01a.github.io/OrigRead-Desktop/) · 个人维护 · 中文 README
 
 **面向 RSS 读者的桌面应用，提供可核验的 AI 引用阅读**
 

@@ -1,10 +1,10 @@
 # leon-ai/leon
 
-⭐ 17,799 · TypeScript · MIT · 推送 2026-12-26 · [GitHub](https://github.com/leon-ai/leon) · [官网](https://getleon.ai) · 个人维护 · 中文 README
+⭐ 17,801 · TypeScript · MIT · 推送 2026-12-27 · [GitHub](https://github.com/leon-ai/leon) · [官网](https://getleon.ai) · 个人维护 · 中文 README
 
-**开源个人 AI 助手：记住你的偏好并代为执行任务**
+**开源个人 AI 助手：任务规划、工具执行与多层记忆**
 
-面向个人用户的开源 AI 助手，通过持续的 agent 循环完成任务规划与工具执行：工具在隔离 worker 中运行、渐进式上下文管理、多层记忆（临时上下文、持久偏好、每日摘要、近期对话）按 profile 隔离，并支持原生技能与 agent 技能两套工作流。提供桌面安装包（macOS/Windows/Linux，处于 pre-alpha）与源码运行方式（Node.js >= 24、pnpm），可运行于本地机器并连接本地或远程模型，附带生成式 UI 组件库 Aurora。
+面向个人用户的开源 AI 助手，提供 Web 应用与处于 pre-alpha 阶段的桌面端。内置持续的 agent 循环、隔离 worker 中的工具执行、渐进式上下文管理与多层记忆（临时上下文、持久事实偏好、每日摘要、按档案隔离）。支持本地与远程模型，可在自己机器上运行；技能分为原生技能与 agent 技能两类，共用同一工具系统；上下文文件描述架构与能力。
 
 ## 筛选速览
 
@@ -26,16 +26,16 @@
 
 ## 能力要点
 
-- 自主 agent 循环：任务规划、工具结果观察与失败恢复
-- 多层记忆机制，按 profile 隔离并按需检索
-- 工具声明式注册，在隔离 worker 中并发执行
-- 提供 macOS/Windows/Linux 桌面安装包与源码运行方式
+- 持续的 agent 循环：基于工具结果决策、检查结果并从失败恢复，独立工具调用可并发
+- 渐进式上下文管理与多层记忆，按档案隔离并可回查原始对话
+- 隔离 worker 中的工具执行，工具声明函数、设置、依赖与二进制
+- 桌面端提供 macOS/Windows/Linux 安装包，中国网络下自动选择中文镜像
 
 ## 适用场景
 
-- 让助手记住我的偏好并代为完成日常任务
-- 把个人工具接入助手，通过对话操作
-- 在自己机器上运行可连接本地模型的开源助手
+- 日常事务中让助手记住偏好并代为执行任务
+- 在自己机器上运行开源助手并自选本地/远程模型
+- 生成式 UI 查看图表、表单等可视化回答
 
 ## 场景标签
 
@@ -45,6 +45,7 @@
 
 > L4:  Your open-source personal AI assistant.
 > L88: A good model matters. So does everything around it. Leon has its own continuous agent loop, tool execution in isola
+> L123: - **Personal AI should belong to you.** An assistant that knows you well will hold things that matter to you. That
 
 ## 星数曲线
 
@@ -60,4 +61,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-26 · 置信度 mid · 依据 README sha `6ee498b05161` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-27 · 置信度 mid · 依据 README sha `0aed05c9c402` · [字段定义](../../DATASET.md)*

@@ -1,6 +1,6 @@
 # ronitgupta138/BurnRate
 
-⭐ 33 · Rust · MIT · 推送 2026-12-23 · [GitHub](https://github.com/ronitgupta138/BurnRate) · 个人维护
+⭐ 33 · Rust · MIT · 推送 2026-12-27 · [GitHub](https://github.com/ronitgupta138/BurnRate) · 个人维护
 
 **面向 AI 编码代理的终端 HUD 反向代理：硬性预算与缓存泄漏告警**
 

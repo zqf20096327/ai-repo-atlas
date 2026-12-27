@@ -1,6 +1,6 @@
 # Renanuya/buymeatokens-oss
 
-⭐ 17 · TypeScript · AGPL-3.0 · 推送 2026-12-26 · [GitHub](https://github.com/Renanuya/buymeatokens-oss) · [官网](https://buymeatokens.com) · 个人维护
+⭐ 17 · TypeScript · AGPL-3.0 · 推送 2026-12-27 · [GitHub](https://github.com/Renanuya/buymeatokens-oss) · [官网](https://buymeatokens.com) · 个人维护
 
 **面向开发者的开源赞助页面：读者为项目的 AI 工具开销出资**
 

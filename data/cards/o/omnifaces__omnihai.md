@@ -1,6 +1,6 @@
 # omnifaces/omnihai
 
-⭐ 37 · Java · NOASSERTION · 推送 2026-12-21 · [GitHub](https://github.com/omnifaces/omnihai) · [官网](https://omnihai.org) · 组织维护
+⭐ 37 · Java · NOASSERTION · 推送 2026-12-27 · [GitHub](https://github.com/omnifaces/omnihai) · [官网](https://omnihai.org) · 组织维护
 
 **统一 API 接入多家 AI 提供商的 Java 工具库**
 

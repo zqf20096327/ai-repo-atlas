@@ -1,6 +1,6 @@
 # hawerjamon/ai-character
 
-⭐ 274 · Python · NOASSERTION · 推送 2026-12-25 · [GitHub](https://github.com/hawerjamon/ai-character) · [官网](https://hawerjamon.github.io/ai-character/) · 个人维护
+⭐ 274 · Python · NOASSERTION · 推送 2026-12-27 · [GitHub](https://github.com/hawerjamon/ai-character) · [官网](https://hawerjamon.github.io/ai-character/) · 个人维护
 
 **AI 角色卡设计 CLI：生成并导出角色扮演提示词**
 

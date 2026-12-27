@@ -1,6 +1,6 @@
 # foreverse-app/character-card-skills
 
-⭐ 51 · Python · NOASSERTION · 推送 2026-12-25 · [GitHub](https://github.com/foreverse-app/character-card-skills) · [官网](https://foreverse.app) · 组织维护 · 中文 README
+⭐ 52 · Python · NOASSERTION · 推送 2026-12-25 · [GitHub](https://github.com/foreverse-app/character-card-skills) · [官网](https://foreverse.app) · 组织维护 · 中文 README
 
 **为角色卡作者提供 agent 技能、18 张原创角色卡与 AI 味检测工具**
 

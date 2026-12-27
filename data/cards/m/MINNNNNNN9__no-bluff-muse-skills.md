@@ -1,6 +1,6 @@
 # MINNNNNNN9/no-bluff-muse-skills
 
-⭐ 3 · Python · MIT · 推送 2026-12-20 · [GitHub](https://github.com/MINNNNNNN9/no-bluff-muse-skills) · 个人维护 · 中文 README
+⭐ 5 · Python · MIT · 推送 2026-12-20 · [GitHub](https://github.com/MINNNNNNN9/no-bluff-muse-skills) · 个人维护 · 中文 README
 
 **为 Muse agent 提供完成验证、证据审查与根因调试的技能包**
 

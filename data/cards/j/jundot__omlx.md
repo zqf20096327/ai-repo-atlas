@@ -1,10 +1,10 @@
 # jundot/omlx
 
-⭐ 26,352 · Python · Apache-2.0 · 推送 2026-12-26 · [GitHub](https://github.com/jundot/omlx) · [官网](https://omlx.ai) · 个人维护
+⭐ 26,410 · Python · Apache-2.0 · 推送 2026-12-27 · [GitHub](https://github.com/jundot/omlx) · [官网](https://omlx.ai) · 个人维护 · 中文 README
 
-**给 Mac 用户的 Apple Silicon 本地 LLM 推理服务器，菜单栏管理**
+**macOS 菜单栏管理的 Apple Silicon LLM 推理服务器**
 
-面向 Apple Silicon 的本地 LLM 推理服务器：在同一服务内加载文本 LLM、VLM、OCR、embedding 与 reranker 模型，提供 OpenAI 兼容 API（/v1）与管理 Web 界面。核心机制包括连续批处理、热内存+冷 SSD 两级 KV 缓存（前缀共享、重启后可复用）、LRU 驱逐/置顶/TTL 等多模型内存管理，以及实验性的多 Mac 流水线推理。需 macOS 15+ 与 Apple Silicon（M1–M5），Python 3.11–3.13。提供 macOS App、Homebrew 与源码三种安装方式，内置 HuggingFace 模型下载器与多语言管理面板。
+面向 Apple Silicon Mac 的本地 LLM 推理服务器，支持文本 LLM、VLM、OCR 模型、embedding 与 reranker，提供 OpenAI 兼容 API（/v1）。核心机制包括连续批处理、热内存/冷 SSD 两级 KV 缓存、LRU 驱逐/模型钉住/每模型 TTL 的多模型管理，以及菜单栏 App 和 Web 管理面板。需 macOS 15+、Python 3.11–3.13、Apple Silicon；可通过 Homebrew cask、dmg、Homebrew formula 或源码安装。
 
 ## 筛选速览
 
@@ -27,17 +27,16 @@
 
 ## 能力要点
 
-- 连续批处理与热内存+冷 SSD 两级 KV 缓存，缓存可跨请求与重启复用
-- 同一服务器内混合加载 LLM/VLM/OCR/embedding/reranker，支持 LRU 驱逐、置顶与按模型 TTL
-- 菜单栏 macOS App 与 Web 管理面板（聊天、监控、基准测试、一键集成配置）
-- 实验性多 Mac 分布式推理与 Prefill 加速器（可借调 Linux+NVIDIA 机器做 prefill）
+- 热内存+冷 SSD 两级 KV 缓存，重启后前缀缓存仍可复用
+- OpenAI 兼容 API，自动发现 LLM/VLM/embedding/reranker 模型
+- 管理面板支持监控、内置聊天、HuggingFace 模型下载与一键集成配置
+- 实验性多 Mac 分布式推理与 Prefill 加速（含 NVIDIA GPU Linux 辅助机）
 
 ## 适用场景
 
-- 在 Mac 上本地运行多模型推理服务，供 OpenAI 兼容客户端调用
-- 配合 Claude Code 等编码工具做本地长上下文编码任务
-- 多台 unequal-memory Mac 之间拆分大模型做分布式推理
-- 用菜单栏/管理面板统一管理本地模型的加载、下载与内存占用
+- 在 Mac 上本地部署多模型推理服务供编码工具调用
+- 在菜单栏管理多个模型的加载、钉住与卸载
+- 给本地 LLM 配置长上下文缓存以配合编码工作流
 
 ## 场景标签
 
@@ -46,8 +45,8 @@
 ## 证据(README 行号)
 
 > L4:  LLM inference, optimized for your Mac Continuous batching and tiered KV caching, managed directly from your menu ba
-> L94: The server discovers LLMs, VLMs, embedding models, and rerankers from subdirectories automatically. Any OpenAI-comp
-> L115: Supports text LLMs, vision-language models (VLM), OCR models, embeddings, and rerankers on Apple Silicon.
+> L100: The server discovers LLMs, VLMs, embedding models, and rerankers from subdirectories automatically. Any OpenAI-com
+> L177: Load LLMs, VLMs, embedding models, and rerankers within the same server. Models are managed through a combination 
 
 ## 星数曲线
 
@@ -63,4 +62,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-24 · 置信度 high · 依据 README sha `f9be341b0287` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-27 · 置信度 mid · 依据 README sha `3006128e137a` · [字段定义](../../DATASET.md)*

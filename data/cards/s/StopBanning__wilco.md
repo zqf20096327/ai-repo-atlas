@@ -1,6 +1,6 @@
 # StopBanning/wilco
 
-⭐ 3 · Rust · MIT · 推送 2026-12-26 · [GitHub](https://github.com/StopBanning/wilco) · 个人维护
+⭐ 3 · Swift · MIT · 推送 2026-12-27 · [GitHub](https://github.com/StopBanning/wilco) · 个人维护
 
 **无法用鼠标键盘者用语音操控 Mac 的辅助工具**
 

@@ -1,6 +1,6 @@
 # RUBRIC2013/FewerOC
 
-⭐ 12 · JavaScript · NOASSERTION · 推送 2026-12-24 · [GitHub](https://github.com/RUBRIC2013/FewerOC) · 个人维护
+⭐ 12 · JavaScript · NOASSERTION · 推送 2026-12-27 · [GitHub](https://github.com/RUBRIC2013/FewerOC) · 个人维护
 
 **OpenCode 上下文压缩插件：裁剪旧工具输出以减少 token 消耗**
 

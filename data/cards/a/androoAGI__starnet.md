@@ -1,10 +1,10 @@
 # androoAGI/starnet
 
-⭐ 2,134 · JavaScript · MIT · 推送 2026-12-09 · [GitHub](https://github.com/androoAGI/starnet) · [官网](https://github.com/androoAGI/starnet-releases/releases/latest) · 个人维护
+⭐ 2,137 · JavaScript · MIT · 推送 2026-12-27 · [GitHub](https://github.com/androoAGI/starnet) · [官网](https://github.com/androoAGI/starnet-releases/releases/latest) · 个人维护
 
-**像素风桌面 AI agent 基地：本地运行真实模型与工具的 agent 编排站**
+**本地优先的像素风桌面 AI agent 工作站：让多 agent 真实执行任务**
 
-StarNet 是本地优先的桌面 agent harness（Tauri/Rust 外壳 + Node sidecar 运行时）：创建带职业、人格与权限的多个 agent，编入像素风空间站，各自拥有独立工作区、记忆与受限权限并发执行真实模型调用与工具操作；房间布局即工作流。密钥存于 OS keychain，模型经 OpenRouter key 或 Anthropic/OpenAI/Google 账号接入，也可配 Ollama 本地模型免费运行。支持 Telegram/Discord/Slack 等远程对话、cron 定时任务、MCP 连接器、语音输入与 `starnet` 终端命令行。当前为早期发布，Windows 覆盖最充分，Linux 非公开支持目标。
+基于 Tauri/Rust + Node sidecar 的本地优先桌面 agent 运行环境：用户创建具独立工作区、记忆与受限权限的多个 agent，组织进像素空间站界面，界面为运行时状态的可视化投影。支持 BYOK API key（存于 OS keychain）、OAuth 登录、Ollama 本地模型；提供工作流编排、定时/触发器、MCP 连接器、语音交互、消费与预算记录，以及 `starnet` 终端命令行。桌面安装包支持 Windows 与 macOS；Linux 仅为内部构建产物。
 
 ## 筛选速览
 
@@ -20,27 +20,27 @@ StarNet 是本地优先的桌面 agent harness（Tauri/Rust 外壳 + Node sideca
 
 ## 能力要点
 
-- 多 agent 并发运行，各自独立工作区、记忆与受限权限
-- BYOK 接入 OpenRouter/Anthropic/OpenAI/Google，或 Ollama 本地模型
-- MCP 连接器、多聊天渠道接入、cron 调度与 Night Shift 无人值守
-- 终端命令行 starnet：仪表盘、审批、事件流与单次任务运行
+- 多 agent 并发运行，各自拥有工作区、transcript、记忆与受限权限
+- BYOK 接入 OpenRouter/OpenAI/Anthropic/Gemini，密钥存 OS keychain；支持 Ollama 本地模型
+- MCP 服务器连接器与 Telegram/Discord/Slack/Signal/Matrix 消息接入
+- 界面为运行时状态投影，产品约束为不展示无法证明的状态
 
 ## 适用场景
 
-- 在本地桌面编排多个 AI agent 并发执行真实任务
-- 用 Ollama 本地模型零成本体验多 agent 工作流
-- 通过 Telegram/Discord 等渠道远程指挥 agent 干活
-- 从 OpenClaw/Hermes 导入已有 agent 配置继续使用
+- 在自己的电脑上搭建并观察多个 AI agent 协作执行真实任务
+- 用像素空间站布局定义团队能力范围与交接流程
+- 无 API key 时用 Ollama 本地模型免费运行 agent
+- 通过工作流把 agent 链起来并按计划或 webhook 触发
 
 ## 场景标签
 
-`多智能体` `AI 助手` · 领域:Agent 开发
+`多智能体` `工作流自动化` · 领域:Agent 开发
 
 ## 证据(README 行号)
 
 > L18: StarNet is a local-first desktop harness where you create AI agents, organize them into a
-> L47: - Model calls stream through the local Node sidecar.
-> L155: |`sidecar/`|Local Node agent runtime: providers, tools, persistence, budgets, consent.|
+> L48: - Model calls stream through the local Node sidecar.
+> L157: |`sidecar/`|Local Node agent runtime: providers, tools, persistence, budgets, consent.|
 
 ## 星数曲线
 
@@ -56,4 +56,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-11 · 置信度 high · 依据 README sha `93e5726bfa32` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-27 · 置信度 high · 依据 README sha `f1f5b09adc4a` · [字段定义](../../DATASET.md)*

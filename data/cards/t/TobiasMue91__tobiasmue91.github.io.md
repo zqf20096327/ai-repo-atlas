@@ -1,6 +1,6 @@
 # TobiasMue91/tobiasmue91.github.io
 
-⭐ 59 · HTML · MIT · 推送 2026-12-26 · [GitHub](https://github.com/TobiasMue91/tobiasmue91.github.io) · [官网](https://www.gptgames.dev/) · 个人维护
+⭐ 59 · HTML · MIT · 推送 2026-12-27 · [GitHub](https://github.com/TobiasMue91/tobiasmue91.github.io) · [官网](https://www.gptgames.dev/) · 个人维护
 
 **面向玩家的纯前端浏览器游戏与工具集，绝大多数由 LLM 编写**
 

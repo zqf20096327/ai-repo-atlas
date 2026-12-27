@@ -1,6 +1,6 @@
 # omarourrami0-droid/skypilot-android
 
-⭐ 3 · Kotlin · MIT · 推送 2026-12-25 · [GitHub](https://github.com/omarourrami0-droid/skypilot-android) · [官网](https://omarourrami0-droid.github.io/skypilot-android/) · 个人维护
+⭐ 4 · Kotlin · MIT · 推送 2026-12-25 · [GitHub](https://github.com/omarourrami0-droid/skypilot-android) · [官网](https://omarourrami0-droid.github.io/skypilot-android/) · 个人维护
 
 **语音操控安卓手机的无障碍 AI Agent，免 PC 免 root**
 

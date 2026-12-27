@@ -1,6 +1,6 @@
 # mofan6/Yilan
 
-⭐ 11 · JavaScript · 推送 2026-09-30 · [GitHub](https://github.com/mofan6/Yilan) · [官网](https://github.com/mofan6/Yilan/releases/latest) · 个人维护 · 中文 README
+⭐ 12 · JavaScript · 推送 2026-09-30 · [GitHub](https://github.com/mofan6/Yilan) · [官网](https://github.com/mofan6/Yilan/releases/latest) · 个人维护 · 中文 README
 
 **Windows 离线翻译器：38 语言文本/截图 OCR/文档本地互译**
 

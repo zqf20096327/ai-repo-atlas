@@ -1,6 +1,6 @@
 # Miri-Labs/MoMo-Agent
 
-⭐ 59 · Swift · AGPL-3.0 · 推送 2026-12-26 · [GitHub](https://github.com/Miri-Labs/MoMo-Agent) · [官网](https://momoagent.im) · 组织维护 · 中文 README
+⭐ 60 · Swift · AGPL-3.0 · 推送 2026-12-27 · [GitHub](https://github.com/Miri-Labs/MoMo-Agent) · [官网](https://momoagent.im) · 组织维护 · 中文 README
 
 **运行在 Mac 上的个人 Agent，从手表录音生成跟进邮件与任务**
 

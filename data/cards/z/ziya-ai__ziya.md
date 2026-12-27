@@ -1,6 +1,6 @@
 # ziya-ai/ziya
 
-⭐ 42 · Python · MIT · 推送 2026-12-10 · [GitHub](https://github.com/ziya-ai/ziya) · [官网](https://github.com/ziya-ai/ziya) · 组织维护
+⭐ 42 · Python · MIT · 推送 2026-12-27 · [GitHub](https://github.com/ziya-ai/ziya) · [官网](https://github.com/ziya-ai/ziya) · 组织维护
 
 **自托管 AI 工作台：聊天 UI 与编码 agent 一体的本地工具**
 

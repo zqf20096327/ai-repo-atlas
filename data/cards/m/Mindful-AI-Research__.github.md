@@ -1,6 +1,6 @@
 # Mindful-AI-Research/.github
 
-⭐ 14 · HTML · MIT · 推送 2026-12-26 · [GitHub](https://github.com/Mindful-AI-Research/.github) · [官网](https://mindful-ai-research.github.io/.github/) · 组织维护
+⭐ 14 · HTML · NOASSERTION · 推送 2026-12-27 · [GitHub](https://github.com/Mindful-AI-Research/.github) · [官网](https://mindful-ai-research.github.io/.github/) · 组织维护
 
 **Mindful AI 组织简介：面向企业的 AI 助手/Agent 与治理知识库**
 
@@ -11,7 +11,7 @@
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-knowledge` | 知识聚合/清单类 |
-| 许可风险 | `permissive` | MIT |
+| 许可风险 | `permissive` | NOASSERTION |
 | 部署形态 | `None` |  |
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |

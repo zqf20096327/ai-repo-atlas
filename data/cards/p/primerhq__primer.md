@@ -1,6 +1,6 @@
 # primerhq/primer
 
-⭐ 16 · Python · NOASSERTION · 推送 2026-12-26 · [GitHub](https://github.com/primerhq/primer) · [官网](https://primerhq.github.io) · 组织维护
+⭐ 16 · Python · NOASSERTION · 推送 2026-12-27 · [GitHub](https://github.com/primerhq/primer) · [官网](https://primerhq.github.io) · 组织维护
 
 **自托管 AI Agent 操作系统：长时程定时与事件驱动任务**
 

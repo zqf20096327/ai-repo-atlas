@@ -1,6 +1,6 @@
 # Apertur3/headroom
 
-⭐ 18 · TypeScript · NOASSERTION · 推送 2026-12-25 · [GitHub](https://github.com/Apertur3/headroom) · [官网](https://github.com/Apertur3/headroom#readme) · 个人维护
+⭐ 18 · TypeScript · NOASSERTION · 推送 2026-12-27 · [GitHub](https://github.com/Apertur3/headroom) · [官网](https://github.com/Apertur3/headroom#readme) · 个人维护
 
 **为 AI 编码代理读取订阅限额的守护进程：回答 go/wait/reroute**
 

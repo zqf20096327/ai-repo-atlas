@@ -1,6 +1,6 @@
 # truecourse-ai/truecourse
 
-⭐ 536 · TypeScript · MIT · 推送 2026-10-14 · [GitHub](https://github.com/truecourse-ai/truecourse) · [官网](https://truecourse.dev) · 组织维护
+⭐ 535 · TypeScript · MIT · 推送 2026-10-14 · [GitHub](https://github.com/truecourse-ai/truecourse) · [官网](https://truecourse.dev) · 组织维护
 
 **把团队已有文档转化为可运行的端到端测试（基于 Claude Code）**
 

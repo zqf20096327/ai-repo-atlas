@@ -1,6 +1,6 @@
 # SuperJJ007/CSSwitch
 
-⭐ 498 · Rust · MIT · 推送 2026-08-22 · [GitHub](https://github.com/SuperJJ007/CSSwitch) · 个人维护 · 中文 README
+⭐ 497 · Rust · MIT · 推送 2026-08-22 · [GitHub](https://github.com/SuperJJ007/CSSwitch) · 个人维护 · 中文 README
 
 **macOS 菜单栏工具：让 Claude Science 接入第三方模型 API**
 

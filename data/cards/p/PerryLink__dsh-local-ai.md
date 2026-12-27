@@ -1,6 +1,6 @@
 # PerryLink/dsh-local-ai
 
-⭐ 29 · TypeScript · Apache-2.0 · 推送 2026-12-26 · [GitHub](https://github.com/PerryLink/dsh-local-ai) · [官网](https://www.npmjs.com/package/dsh-local-ai) · 个人维护 · 中文 README
+⭐ 30 · TypeScript · Apache-2.0 · 推送 2026-12-27 · [GitHub](https://github.com/PerryLink/dsh-local-ai) · [官网](https://www.npmjs.com/package/dsh-local-ai) · 个人维护 · 中文 README
 
 **把 Ollama 本地模型接入 DeepSeek Harness 并按规则分流的路由插件**
 

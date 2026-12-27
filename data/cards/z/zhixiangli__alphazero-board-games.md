@@ -1,6 +1,6 @@
 # zhixiangli/alphazero-board-games
 
-⭐ 10 · Python · Apache-2.0 · 推送 2026-12-26 · [GitHub](https://github.com/zhixiangli/alphazero-board-games) · 个人维护
+⭐ 10 · Python · Apache-2.0 · 推送 2026-12-27 · [GitHub](https://github.com/zhixiangli/alphazero-board-games) · 个人维护
 
 **终端可玩的 AlphaZero 五子棋/Connect4 训练与对弈实现**
 

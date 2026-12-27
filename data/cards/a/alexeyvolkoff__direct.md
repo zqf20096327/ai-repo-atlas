@@ -1,6 +1,6 @@
 # alexeyvolkoff/direct
 
-⭐ 4 · JavaScript · NOASSERTION · 推送 2026-12-25 · [GitHub](https://github.com/alexeyvolkoff/direct) · [官网](https://disk.direct) · 个人维护
+⭐ — · [GitHub]() · 个人维护
 
 **自托管个人云与本地 AI 助手，P2P WebRTC 直连**
 
@@ -11,7 +11,7 @@ Monorepo 形式的自托管个人云平台，由 C++/Qt 存储节点（文件、
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-native` | 本体是模型或模型工具 |
-| 许可风险 | `none` | NOASSERTION |
+| 许可风险 | `none` | — |
 | 部署形态 | `self-host` | docker 或自建部署 |
 | 模型依赖 | local-ok | 支持本地模型 |
 | 硬件要求 | — | 无带数字的原话,不猜 |

@@ -1,16 +1,16 @@
 # nejib1/Free-LLM
 
-⭐ 1,462 · JavaScript · MIT · 推送 2026-12-26 · [GitHub](https://github.com/nejib1/Free-LLM) · [官网](https://free-llm.com) · 个人维护
+⭐ 1,474 · JavaScript · MIT · 推送 2026-12-27 · [GitHub](https://github.com/nejib1/Free-LLM) · [官网](https://free-llm.com) · 个人维护 · 中文 README
 
-**为开发者聚合每日验证的免费 LLM API 与路由工具**
+**免费 LLM API 目录与本地路由：帮开发者找、配、聚合免费模型**
 
-追踪 88 个提供免费额度的 LLM API 服务商与 500+ 免费模型，每晚从数据库重建表格，逐条标注是否需要信用卡/手机号/邮箱及速率限制，并每日测试各服务商可用性。附带 Free-LLM Router：在本地把多个免费 key 叠加到一个 OpenAI/Anthropic 兼容地址，配额耗尽自动切换；提供 15 个框架的接入示例、Agent Skill 与 JSON 数据源。支持 npm、PowerShell、shell 脚本安装，密钥本地加密存储。
+聚合 93 家免费 LLM API 提供商与 580+ 免费模型，标注注册要求（无卡/邮箱/手机）与速率限制，数据每晚从数据库重建并每日检测可用性。附 Free-LLM Router：本地运行一个 OpenAI/Anthropic 兼容端点，聚合多个免费 key 并在配额用尽时故障转移，提供 15 个框架启动模板与 JSON 数据源。面向寻找免费模型接入途径的开发者。
 
 ## 筛选速览
 
 | 维度 | 判定 | 备注 |
 |---|---|---|
-| AI 角色 | `ai-knowledge` | 知识聚合/清单类 |
+| AI 角色 | `ai-ecosystem` | LLM/agent 周边工具 |
 | 许可风险 | `permissive` | MIT |
 | 部署形态 | `library` | 以包/库形式分发 |
 | 模型依赖 | local-ok | 支持本地模型 |
@@ -20,25 +20,26 @@
 
 ## 能力要点
 
-- 88 个免费 API 服务商、500+ 模型，每晚重建并每日可用性检测
-- Free-LLM Router 将多个免费 key 叠加为单一 OpenAI/Anthropic 兼容端点并自动故障转移
-- 标注各服务商的注册门槛（无卡/邮箱/手机号）与速率限制
-- 提供 JSON feed、Agent Skill 与 15 个框架的接入示例
+- 93 家提供商、580+ 免费模型的持续更新目录，每日可用性检测
+- 标注各提供商注册门槛（无卡/邮箱/手机/卡片）与速率限制
+- Free-LLM Router 在本地提供单一 OpenAI/Anthropic 兼容端点并做故障转移
+- 提供 JSON 数据源、Agent Skill 与 15 个框架（LangChain、CrewAI、Vercel AI SDK 等）启动模板
 
 ## 适用场景
 
-- 为零成本接入免费 LLM API 挑选服务商
-- 把 Claude Code、Codex、Cursor 等编码代理接到免费模型上
-- 用路由器合并多个免费额度避免触发限流
+- 为个人项目寻找无需信用卡的免费 LLM API
+- 给 Claude Code、Codex、Cursor 等编码工具配置免费模型后端
+- 把多家提供商的免费额度聚合成一个稳定端点
+- 需要程序化读取免费模型清单的 JSON 数据
 
 ## 场景标签
 
-`模型网关` `精选清单` · 领域:Agent 开发
+`精选清单` `模型网关` · 领域:Agent 开发
 
 ## 证据(README 行号)
 
-> L21:  free-llm.com: every free LLM API with limits, card status and a daily live check
-> L23: Free LLM APIs come and go every week: a model is retired, a free tier starts asking for a card, a trial quietly end
+> L3:  580+ free LLM models from 93 free API providers — find, compare &amp; configure free models in seconds, plus 9 loca
+> L28: - 🔁 **Never hit a wall**: the Free-LLM Router stacks all your free keys behind one address
 > L97: Every provider above gives a *small* free plan, each with its own key and limits. The router stacks them: your app 
 
 ## 星数曲线
@@ -55,4 +56,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-26 · 置信度 mid · 依据 README sha `a067c4666f85` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-27 · 置信度 high · 依据 README sha `8d61cf41d5bb` · [字段定义](../../DATASET.md)*

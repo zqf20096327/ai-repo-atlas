@@ -1,6 +1,6 @@
 # Intelligent-Internet/opencode-a2a
 
-⭐ 46 · Python · Apache-2.0 · 推送 2026-12-24 · [GitHub](https://github.com/Intelligent-Internet/opencode-a2a) · 组织维护
+⭐ 47 · Python · Apache-2.0 · 推送 2026-12-24 · [GitHub](https://github.com/Intelligent-Internet/opencode-a2a) · 组织维护
 
 **将 OpenCode 接入 A2A 协议的适配服务**
 

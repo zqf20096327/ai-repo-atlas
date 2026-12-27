@@ -1,6 +1,6 @@
 # CubicLM/CubicLM
 
-⭐ 23 · C++ · MIT · 推送 2026-12-26 · [GitHub](https://github.com/CubicLM/CubicLM) · [官网](https://cubiclm.vercel.app) · 个人维护
+⭐ 24 · C++ · MIT · 推送 2026-12-27 · [GitHub](https://github.com/CubicLM/CubicLM) · [官网](https://cubiclm.vercel.app) · 个人维护
 
 **跨平台 AI 聊天应用：手机本地跑 LLM 并接入 25 家云端**
 

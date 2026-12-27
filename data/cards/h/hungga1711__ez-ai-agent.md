@@ -1,6 +1,6 @@
 # hungga1711/ez-ai-agent
 
-⭐ 31 · TypeScript · MIT · 推送 2026-12-02 · [GitHub](https://github.com/hungga1711/ez-ai-agent) · 个人维护
+⭐ 32 · TypeScript · MIT · 推送 2026-12-02 · [GitHub](https://github.com/hungga1711/ez-ai-agent) · 个人维护
 
 **开发者用系统提示词快速生成 LLM 包装 API 的平台**
 

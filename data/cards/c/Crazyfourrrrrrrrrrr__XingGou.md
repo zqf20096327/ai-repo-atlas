@@ -1,6 +1,6 @@
 # Crazyfourrrrrrrrrrr/XingGou
 
-⭐ 22 · Python · GPL-3.0 · 推送 2026-11-19 · [GitHub](https://github.com/Crazyfourrrrrrrrrrr/XingGou) · 个人维护 · 中文 README
+⭐ 21 · Python · GPL-3.0 · 推送 2026-11-19 · [GitHub](https://github.com/Crazyfourrrrrrrrrrr/XingGou) · 个人维护 · 中文 README
 
 **千星奇域本机场景编辑器：原生资产布景并导出 GIA/GLB**
 

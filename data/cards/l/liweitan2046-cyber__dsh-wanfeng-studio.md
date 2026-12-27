@@ -1,6 +1,6 @@
 # liweitan2046-cyber/dsh-wanfeng-studio
 
-⭐ 5 · JavaScript · MIT · 推送 2026-11-12 · [GitHub](https://github.com/liweitan2046-cyber/dsh-wanfeng-studio) · 个人维护 · 中文 README
+⭐ 6 · JavaScript · MIT · 推送 2026-11-12 · [GitHub](https://github.com/liweitan2046-cyber/dsh-wanfeng-studio) · 个人维护 · 中文 README
 
 **短视频复刻五步流水线插件：换人、质检到成片**
 

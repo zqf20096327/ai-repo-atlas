@@ -1,6 +1,6 @@
 # quanliew28/baremetal.llm
 
-⭐ 253 · Rust · Apache-2.0 · 推送 2026-12-26 · [GitHub](https://github.com/quanliew28/baremetal.llm) · 个人维护
+⭐ 266 · Rust · Apache-2.0 · 推送 2026-12-27 · [GitHub](https://github.com/quanliew28/baremetal.llm) · 个人维护
 
 **把裸机 Rust 内核直接启动进 Qwen3.5 推理的研究项目**
 

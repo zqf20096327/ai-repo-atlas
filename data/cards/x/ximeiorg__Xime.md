@@ -1,6 +1,6 @@
 # ximeiorg/Xime
 
-⭐ 1,561 · Kotlin · GPL-3.0 · 推送 2026-12-26 · [GitHub](https://github.com/ximeiorg/Xime) · [官网](https://ime.ximei.me) · 个人维护 · 中文 README
+⭐ 1,564 · Kotlin · GPL-3.0 · 推送 2026-12-27 · [GitHub](https://github.com/ximeiorg/Xime) · [官网](https://ime.ximei.me) · 个人维护 · 中文 README
 
 **基于 Rime 的安卓五笔/拼音输入法，AI 预测联想**
 

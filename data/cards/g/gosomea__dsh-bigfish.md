@@ -1,6 +1,6 @@
 # gosomea/dsh-bigfish
 
-⭐ 33 · TypeScript · NOASSERTION · 推送 2026-11-12 · [GitHub](https://github.com/gosomea/dsh-bigfish) · [官网](https://www.npmjs.com/package/dsh-bigfish) · 个人维护 · 中文 README
+⭐ 34 · TypeScript · NOASSERTION · 推送 2026-11-12 · [GitHub](https://github.com/gosomea/dsh-bigfish) · [官网](https://www.npmjs.com/package/dsh-bigfish) · 个人维护 · 中文 README
 
 **DeepSeek Harness Web 的桌面宠物插件：陪伴等待中的用户**
 

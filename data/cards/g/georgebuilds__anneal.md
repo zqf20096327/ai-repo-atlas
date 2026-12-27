@@ -1,6 +1,6 @@
 # georgebuilds/anneal
 
-⭐ 37 · Go · AGPL-3.0 · 推送 2026-12-20 · [GitHub](https://github.com/georgebuilds/anneal) · [官网](https://georgebuilds.github.io/anneal/) · 个人维护
+⭐ 37 · Go · AGPL-3.0 · 推送 2026-12-27 · [GitHub](https://github.com/georgebuilds/anneal) · [官网](https://georgebuilds.github.io/anneal/) · 个人维护
 
 **Go 语言的张量编译器，tinygrad 从零移植版**
 

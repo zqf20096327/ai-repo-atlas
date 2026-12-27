@@ -1,6 +1,6 @@
 # the-ptf/milagre
 
-⭐ 30 · JavaScript · MIT · 推送 2026-12-26 · [GitHub](https://github.com/the-ptf/milagre) · [官网](https://milagre.dev) · 组织维护
+⭐ 30 · JavaScript · MIT · 推送 2026-12-27 · [GitHub](https://github.com/the-ptf/milagre) · [官网](https://milagre.dev) · 组织维护
 
 **桌面应用：多端应答与审批本地运行的编码 Agent**
 

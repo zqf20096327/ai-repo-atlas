@@ -1,6 +1,6 @@
 # subhashkhileri/agntree
 
-⭐ 10 · TypeScript · MIT · 推送 2026-11-26 · [GitHub](https://github.com/subhashkhileri/agntree) · [官网](https://subhashkhileri.github.io/agntree/) · 个人维护
+⭐ — · [GitHub]() · 个人维护
 
 **在 VS Code 侧边栏统一管理多个编码 agent 会话的工具**
 
@@ -11,7 +11,7 @@ VS Code 与 Cursor 扩展，把 Claude Code、Codex、opencode、Pi 四个编码
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-ecosystem` | LLM/agent 周边工具 |
-| 许可风险 | `permissive` | MIT |
+| 许可风险 | `permissive` | — |
 | 部署形态 | `None` |  |
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |

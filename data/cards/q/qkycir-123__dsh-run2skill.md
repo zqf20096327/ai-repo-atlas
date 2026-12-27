@@ -1,6 +1,6 @@
 # qkycir-123/dsh-run2skill
 
-⭐ 101 · TypeScript · MIT · 推送 2026-12-22 · [GitHub](https://github.com/qkycir-123/dsh-run2skill) · 个人维护 · 中文 README
+⭐ 101 · TypeScript · MIT · 推送 2026-12-27 · [GitHub](https://github.com/qkycir-123/dsh-run2skill) · 个人维护 · 中文 README
 
 **DSH 插件：把会话中的纠正经验整理成可复用 Agent Skill**
 

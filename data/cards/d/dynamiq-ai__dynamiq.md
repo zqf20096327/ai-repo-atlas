@@ -1,6 +1,6 @@
 # dynamiq-ai/dynamiq
 
-⭐ 1,073 · Python · Apache-2.0 · 推送 2026-12-23 · [GitHub](https://github.com/dynamiq-ai/dynamiq) · [官网](https://getdynamiq.ai) · 组织维护
+⭐ 1,074 · Python · Apache-2.0 · 推送 2026-12-23 · [GitHub](https://github.com/dynamiq-ai/dynamiq) · [官网](https://getdynamiq.ai) · 组织维护
 
 **给开发者的 agentic AI 与 LLM 应用编排框架**
 

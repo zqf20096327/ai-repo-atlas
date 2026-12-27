@@ -1,6 +1,6 @@
 # MasihMoafi/Elpis
 
-⭐ 55 · Rust · Apache-2.0 · 推送 2026-12-26 · [GitHub](https://github.com/MasihMoafi/Elpis) · [官网](https://elpis.masihmoafi.com/) · 个人维护
+⭐ 55 · Rust · Apache-2.0 · 推送 2026-12-27 · [GitHub](https://github.com/MasihMoafi/Elpis) · [官网](https://elpis.masihmoafi.com/) · 个人维护
 
 **Linux 上的开源编码 agent 工作区：按文件控制上下文与权限**
 

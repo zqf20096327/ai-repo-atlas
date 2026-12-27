@@ -1,6 +1,6 @@
 # mojomast/open-higgsfield-skills
 
-⭐ 229 · Python · MIT · 推送 2026-12-25 · [GitHub](https://github.com/mojomast/open-higgsfield-skills) · 个人维护
+⭐ 235 · Python · MIT · 推送 2026-12-25 · [GitHub](https://github.com/mojomast/open-higgsfield-skills) · 个人维护
 
 **让编码 Agent 把一句话变成短片的 38 个 ComfyUI 技能包**
 

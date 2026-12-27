@@ -1,6 +1,6 @@
 # jimdawdy-hub/Local-LLM-Launcher-GUI
 
-⭐ 52 · Python · NOASSERTION · 推送 2026-12-22 · [GitHub](https://github.com/jimdawdy-hub/Local-LLM-Launcher-GUI) · 个人维护
+⭐ 54 · Python · NOASSERTION · 推送 2026-12-27 · [GitHub](https://github.com/jimdawdy-hub/Local-LLM-Launcher-GUI) · 个人维护
 
 **本地 LLM 启动器 GUI：为多种推理引擎提供硬件感知引导**
 

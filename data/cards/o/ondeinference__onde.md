@@ -1,6 +1,6 @@
 # ondeinference/onde
 
-⭐ 31 · Rust · Apache-2.0 · 推送 2026-12-26 · [GitHub](https://github.com/ondeinference/onde) · [官网](https://ondeinference.com/sdk) · 个人维护
+⭐ 31 · Rust · Apache-2.0 · 推送 2026-12-27 · [GitHub](https://github.com/ondeinference/onde) · [官网](https://ondeinference.com/sdk) · 个人维护
 
 **给移动/桌面开发者在端侧运行 LLM 与图像模型的推理库**
 

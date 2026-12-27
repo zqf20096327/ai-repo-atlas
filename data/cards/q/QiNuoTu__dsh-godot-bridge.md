@@ -1,6 +1,6 @@
 # QiNuoTu/dsh-godot-bridge
 
-⭐ 6 · JavaScript · MIT · 推送 2026-12-26 · [GitHub](https://github.com/QiNuoTu/dsh-godot-bridge) · [官网](https://github.com/QiNuoTu/dsh-godot-bridge#readme) · 个人维护 · 中文 README
+⭐ 6 · JavaScript · MIT · 推送 2026-12-27 · [GitHub](https://github.com/QiNuoTu/dsh-godot-bridge) · [官网](https://github.com/QiNuoTu/dsh-godot-bridge#readme) · 个人维护 · 中文 README
 
 **DSH 插件：让 AI 通过 TCP 操作 Godot 引擎做全栈游戏开发**
 

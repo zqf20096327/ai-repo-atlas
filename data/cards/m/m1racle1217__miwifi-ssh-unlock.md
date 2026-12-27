@@ -1,6 +1,6 @@
 # m1racle1217/miwifi-ssh-unlock
 
-⭐ 24 · Python · MIT · 推送 2026-12-25 · [GitHub](https://github.com/m1racle1217/miwifi-ssh-unlock) · 个人维护 · 中文 README
+⭐ 28 · Python · MIT · 推送 2026-12-25 · [GitHub](https://github.com/m1racle1217/miwifi-ssh-unlock) · 个人维护 · 中文 README
 
 **给小米路由器用户：官方固件解锁 SSH 并支持 Agent 自动执行**
 

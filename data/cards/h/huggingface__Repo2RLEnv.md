@@ -1,6 +1,6 @@
 # huggingface/Repo2RLEnv
 
-⭐ 913 · Python · Apache-2.0 · 推送 2026-12-25 · [GitHub](https://github.com/huggingface/Repo2RLEnv) · [官网](https://huggingface.github.io/Repo2RLEnv/) · 组织维护
+⭐ 915 · Python · Apache-2.0 · 推送 2026-12-27 · [GitHub](https://github.com/huggingface/Repo2RLEnv) · [官网](https://huggingface.github.io/Repo2RLEnv/) · 组织维护
 
 **为 coding agent 把代码仓库转成可验证的 RL 环境任务**
 

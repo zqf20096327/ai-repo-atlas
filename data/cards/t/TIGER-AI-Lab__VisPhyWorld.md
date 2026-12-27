@@ -1,6 +1,6 @@
 # TIGER-AI-Lab/VisPhyWorld
 
-⭐ 15 · Python · MIT · 推送 2026-05-28 · [GitHub](https://github.com/TIGER-AI-Lab/VisPhyWorld) · [官网](https://tiger-ai-lab.github.io/VisPhyWorld/) · 组织维护
+⭐ 15 · Python · MIT · 推送 2026-12-27 · [GitHub](https://github.com/TIGER-AI-Lab/VisPhyWorld) · [官网](https://tiger-ai-lab.github.io/VisPhyWorld/) · 组织维护
 
 **评测 MLLM 物理推理的代码驱动视频重建框架与基准**
 

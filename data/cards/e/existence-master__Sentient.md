@@ -1,6 +1,6 @@
 # existence-master/Sentient
 
-⭐ 759 · Python · NOASSERTION · 推送 2026-12-01 · [GitHub](https://github.com/existence-master/Sentient) · [官网](https://existence.technology/sentient) · 组织维护
+⭐ 760 · Python · NOASSERTION · 推送 2026-12-27 · [GitHub](https://github.com/existence-master/Sentient) · [官网](https://existence.technology/sentient) · 组织维护
 
 **本地运行的个人 AI 助理：长任务、记忆、语音与设备配对**
 

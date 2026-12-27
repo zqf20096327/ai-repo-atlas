@@ -1,6 +1,6 @@
 # microsoft/project-osmos
 
-⭐ 27 · Python · NOASSERTION · 推送 2026-10-28 · [GitHub](https://github.com/microsoft/project-osmos) · 组织维护
+⭐ 28 · Python · NOASSERTION · 推送 2026-10-28 · [GitHub](https://github.com/microsoft/project-osmos) · 组织维护
 
 **面向 Copilot/Claude Code/Codex 的 Microsoft Fabric 数据工程技能插件**
 

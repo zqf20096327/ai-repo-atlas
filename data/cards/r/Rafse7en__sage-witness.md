@@ -1,6 +1,6 @@
 # Rafse7en/sage-witness
 
-⭐ 18 · Python · MIT · 推送 2026-12-17 · [GitHub](https://github.com/Rafse7en/sage-witness) · 组织维护
+⭐ 21 · Python · MIT · 推送 2026-12-17 · [GitHub](https://github.com/Rafse7en/sage-witness) · 组织维护
 
 **为 AI agent 提供带置信度衰减与矛盾追踪的记忆层**
 

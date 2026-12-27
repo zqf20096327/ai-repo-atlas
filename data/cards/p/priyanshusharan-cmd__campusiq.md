@@ -1,6 +1,6 @@
 # priyanshusharan-cmd/campusiq
 
-⭐ 46 · TypeScript · NOASSERTION · 推送 2026-12-24 · [GitHub](https://github.com/priyanshusharan-cmd/campusiq) · [官网](https://priyanshusharan-cmd.github.io/campusiq/) · 个人维护
+⭐ 46 · TypeScript · NOASSERTION · 推送 2026-12-27 · [GitHub](https://github.com/priyanshusharan-cmd/campusiq) · [官网](https://priyanshusharan-cmd.github.io/campusiq/) · 个人维护
 
 **大学生的时间表/考勤/成绩管理应用，AI 可选、本地优先**
 

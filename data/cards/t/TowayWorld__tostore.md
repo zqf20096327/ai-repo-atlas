@@ -1,6 +1,6 @@
 # TowayWorld/tostore
 
-⭐ 87 · Dart · Apache-2.0 · 推送 2026-12-12 · [GitHub](https://github.com/TowayWorld/tostore) · [官网](https://pub.dev/packages/tostore) · 组织维护 · 中文 README
+⭐ 88 · Dart · Apache-2.0 · 推送 2026-12-12 · [GitHub](https://github.com/TowayWorld/tostore) · [官网](https://pub.dev/packages/tostore) · 组织维护 · 中文 README
 
 **面向端边云的 Dart/Flutter 多模型数据引擎，支撑 RAG 与 Agent 存储**
 

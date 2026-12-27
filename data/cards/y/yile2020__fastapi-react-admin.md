@@ -1,6 +1,6 @@
 # yile2020/fastapi-react-admin
 
-⭐ 246 · Python · MIT · 推送 2026-12-26 · [GitHub](https://github.com/yile2020/fastapi-react-admin) · [官网](https://fra.qihanglabs.com) · 组织维护 · 中文 README
+⭐ 246 · Python · MIT · 推送 2026-12-27 · [GitHub](https://github.com/yile2020/fastapi-react-admin) · [官网](https://fra.qihanglabs.com) · 组织维护 · 中文 README
 
 **AI 友好的 FastAPI+React 后台管理基座：权限/审批/MCP 一体**
 

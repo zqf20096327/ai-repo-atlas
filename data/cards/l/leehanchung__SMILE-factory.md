@@ -1,6 +1,6 @@
 # leehanchung/SMILE-factory
 
-⭐ 106 · Python · Apache-2.0 · 推送 2026-12-21 · [GitHub](https://github.com/leehanchung/SMILE-factory) · 个人维护
+⭐ 106 · Python · Apache-2.0 · 推送 2026-12-26 · [GitHub](https://github.com/leehanchung/SMILE-factory) · 个人维护
 
 **合成数据生成与智能体训练评测的单体工厂仓库**
 

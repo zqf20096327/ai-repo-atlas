@@ -1,6 +1,6 @@
 # maruf009sultan/AIELTS-WRITING
 
-⭐ 24 · TypeScript · MIT · 推送 2026-01-10 · [GitHub](https://github.com/maruf009sultan/AIELTS-WRITING) · [官网](https://ielts-writing-orcin.vercel.app/) · 个人维护
+⭐ 25 · TypeScript · MIT · 推送 2026-01-10 · [GitHub](https://github.com/maruf009sultan/AIELTS-WRITING) · [官网](https://ielts-writing-orcin.vercel.app/) · 个人维护
 
 **面向雅思考生与英语学习者的 AI 写作评分与反馈 Web 应用**
 

@@ -1,6 +1,6 @@
 # GUYI-AI/gugu
 
-⭐ 530 · TypeScript · NOASSERTION · 推送 2026-12-26 · [GitHub](https://github.com/GUYI-AI/gugu) · [官网](https://gugu.nextmind.space) · 组织维护 · 中文 README
+⭐ 534 · TypeScript · NOASSERTION · 推送 2026-12-27 · [GitHub](https://github.com/GUYI-AI/gugu) · [官网](https://gugu.nextmind.space) · 组织维护 · 中文 README
 
 **开源企业数字员工平台：在自有设备上运行 agent 与团队协作**
 

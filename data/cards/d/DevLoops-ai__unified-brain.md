@@ -1,6 +1,6 @@
 # DevLoops-ai/unified-brain
 
-⭐ 42 · Python · AGPL-3.0 · 推送 2026-12-21 · [GitHub](https://github.com/DevLoops-ai/unified-brain) · [官网](https://www.devloops.ai) · 个人维护
+⭐ 42 · Python · AGPL-3.0 · 推送 2026-12-27 · [GitHub](https://github.com/DevLoops-ai/unified-brain) · [官网](https://www.devloops.ai) · 个人维护
 
 **给 coding agent 提供的 SQLite 持久记忆与证据检索层**
 

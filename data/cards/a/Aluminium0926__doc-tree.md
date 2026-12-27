@@ -1,6 +1,6 @@
 # Aluminium0926/doc-tree
 
-⭐ 3 · JavaScript · MIT · 推送 2026-12-24 · [GitHub](https://github.com/Aluminium0926/doc-tree) · 个人维护 · 中文 README
+⭐ — · [GitHub]() · 个人维护 · 中文 README
 
 **给读文档的人用：划词向 AI 提问且问答锚定原文可回看**
 
@@ -11,7 +11,7 @@
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-native` | 本体是模型或模型工具 |
-| 许可风险 | `permissive` | MIT |
+| 许可风险 | `permissive` | — |
 | 部署形态 | `desktop` | 安装包/桌面程序 |
 | 模型依赖 | locked-api |  |
 | 硬件要求 | — | 无带数字的原话,不猜 |

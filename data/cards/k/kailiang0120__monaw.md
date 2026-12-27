@@ -1,6 +1,6 @@
 # kailiang0120/monaw
 
-⭐ 91 · Python · Apache-2.0 · 推送 2026-12-23 · [GitHub](https://github.com/kailiang0120/monaw) · 个人维护 · 中文 README
+⭐ 91 · Python · Apache-2.0 · 推送 2026-12-27 · [GitHub](https://github.com/kailiang0120/monaw) · 个人维护 · 中文 README
 
 **面向 Windows 用户的文件/浏览器/桌面自动化 AI Agent 应用**
 

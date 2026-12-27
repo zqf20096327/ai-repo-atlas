@@ -1,6 +1,6 @@
 # model-delivery/registry
 
-⭐ 25 · Go · Apache-2.0 · 推送 2026-12-22 · [GitHub](https://github.com/model-delivery/registry) · [官网](https://model.delivery) · 组织维护
+⭐ 26 · Go · Apache-2.0 · 推送 2026-12-22 · [GitHub](https://github.com/model-delivery/registry) · [官网](https://model.delivery) · 组织维护
 
 **自托管的 Hugging Face 模型/数据集镜像仓库，供现有 HF 工具读写**
 

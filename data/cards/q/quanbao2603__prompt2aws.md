@@ -1,6 +1,6 @@
 # quanbao2603/prompt2aws
 
-⭐ 13 · Rust · MIT · 推送 2026-12-24 · [GitHub](https://github.com/quanbao2603/prompt2aws) · 个人维护
+⭐ 16 · Rust · MIT · 推送 2026-12-24 · [GitHub](https://github.com/quanbao2603/prompt2aws) · 个人维护
 
 **本地优先的 AWS 架构语义工作台：设计、评审、仿真与导出**
 

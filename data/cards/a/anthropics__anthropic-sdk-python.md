@@ -1,6 +1,6 @@
 # anthropics/anthropic-sdk-python
 
-⭐ 4,225 · Python · Apache-2.0 · 推送 2026-12-22 · [GitHub](https://github.com/anthropics/anthropic-sdk-python) · 组织维护
+⭐ 4,228 · Python · Apache-2.0 · 推送 2026-12-22 · [GitHub](https://github.com/anthropics/anthropic-sdk-python) · 组织维护
 
 **供 Python 应用调用 Claude API 的官方 SDK**
 

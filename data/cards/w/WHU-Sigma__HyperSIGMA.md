@@ -1,6 +1,6 @@
 # WHU-Sigma/HyperSIGMA
 
-⭐ 401 · Python · NOASSERTION · 推送 2026-12-22 · [GitHub](https://github.com/WHU-Sigma/HyperSIGMA) · 组织维护 · 中文 README
+⭐ 401 · Python · NOASSERTION · 推送 2026-12-27 · [GitHub](https://github.com/WHU-Sigma/HyperSIGMA) · 组织维护 · 中文 README
 
 **高光谱遥感影像解译基础模型：预训练权重与多任务微调代码**
 

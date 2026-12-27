@@ -1,10 +1,10 @@
 # Indras-Mirror/Xolotl
 
-⭐ 642 · C++ · MIT · 推送 2026-12-26 · [GitHub](https://github.com/Indras-Mirror/Xolotl) · [官网](https://indrasmirror.au/blog-xolotl-frontier-models-one-gaming-pc) · 个人维护
+⭐ 641 · C++ · MIT · 推送 2026-12-27 · [GitHub](https://github.com/Indras-Mirror/Xolotl) · [官网](https://indrasmirror.au/blog-xolotl-frontier-models-one-gaming-pc) · 个人维护
 
-**单张游戏显卡本地运行前沿 MoE 大模型的推理引擎与服务器**
+**在单台游戏 PC 上运行前沿 MoE 大模型的本地推理服务引擎**
 
-面向消费级 NVIDIA 显卡的本地 MoE 模型推理引擎与服务器：为 DeepSeek-V4.1、Qwen4-35B-A3B、GLM-5.3 等模型提供专用引擎，支持自研 XQ/XQ-EXL3 量化格式与 GGUF，以 OpenAI/Anthropic 兼容 API 对外服务。附带运行时 LoRA 加载、专家分层到第二张卡、xol-release 任务换卡机制。安装脚本自动下载模型、编译引擎并生成启动器。仅支持 Linux/Windows x86_64 + NVIDIA，MIT 许可。
+面向 Linux/NVIDIA 环境的本地 LLM 推理与部署工具：一条安装脚本下载模型、构建引擎并生成按硬件自调优的启动器，通过 OpenAI/Anthropic 兼容服务器对外提供。核心机制包括自研 XQ/XQ-EXL3 量化格式、专家分层到第二张显卡、NVMe 换页、drafting、运行时 LoRA 与 Focus 思考压缩；xol-release 允许已加载模型临时让出 GPU 执行图片生成、训练等任务后恢复会话。限制：XQ 系列文件需自家引擎，不兼容上游 llama.cpp/Ollama/LM Studio，仅支持 x86_64 + NVIDIA。
 
 ## 筛选速览
 
@@ -13,23 +13,23 @@
 | AI 角色 | `ai-ecosystem` | LLM/agent 周边工具 |
 | 许可风险 | `permissive` | MIT |
 | 部署形态 | `None` |  |
-| 模型依赖 | — | README 未给出锁定关系 |
+| 模型依赖 | locked-api |  |
 | 硬件要求 | — | 无带数字的原话,不猜 |
 | 安装摩擦 | `high` | 编译与系统依赖俱全 |
 | 成熟度 | — | 结构信号不足 |
 
 ## 能力要点
 
-- 单卡 4090 运行 Qwen4-35B-A3B 并支持 1M 上下文
-- 自研 XQ/XQ-EXL3 量化格式与 GGUF 并存
-- OpenAI 与 Anthropic 兼容服务器
-- xol-release：模型让出 GPU 执行外部任务后热恢复会话
+- 单卡/双卡运行 552B MoE 模型，专家分层与 NVMe 换页机制
+- OpenAI 与 Anthropic 兼容服务器，一条命令自调优安装
+- 运行时 LoRA、Focus 压缩文件与 drafting 等可选机制
+- xol-release 让模型让出 GPU 执行外部任务后恢复会话
 
 ## 适用场景
 
-- 在游戏 PC 上本地运行 552B 参数的 MoE 大模型
-- 通过 OpenAI 兼容 API 在本机提供多个前沿模型服务
-- 让本地大模型在对话中调度 GPU 任务（渲染/训练/构建）
+- 在单张 RTX 4090 或 4090+3060 上本地部署超大 MoE 模型
+- 用 OpenAI 兼容接口把本地模型接入下游应用
+- 让本地模型在对话中调用 GPU 跑渲染或训练任务
 
 ## 场景标签
 
@@ -55,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-26 · 置信度 high · 依据 README sha `86a7f8ae96da` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-27 · 置信度 high · 依据 README sha `09512f1b1635` · [字段定义](../../DATASET.md)*

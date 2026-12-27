@@ -1,6 +1,6 @@
 # captainsafia/stitch
 
-⭐ 12 · TypeScript · MIT · 推送 2025-12-31 · [GitHub](https://github.com/captainsafia/stitch) · 个人维护
+⭐ — · [GitHub]() · 个人维护
 
 **为开发者与 agent 记录代码变更意图并绑定 git 的意图日志工具**
 
@@ -11,7 +11,7 @@ stitch 是一款意图追踪工具：用户或 AI agent 创建记录变更意图
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-enhanced` | 去掉 AI 部分产品仍成立 |
-| 许可风险 | `permissive` | MIT |
+| 许可风险 | `permissive` | — |
 | 部署形态 | `None` |  |
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |

@@ -1,6 +1,6 @@
 # Kapilesh-T/jax-model-inference-benchmark
 
-⭐ 3 · Python · MIT · 推送 2026-12-25 · [GitHub](https://github.com/Kapilesh-T/jax-model-inference-benchmark) · [官网](https://kapilesh-t.github.io/jax-model-inference-benchmark/) · 个人维护
+⭐ 3 · Python · MIT · 推送 2026-12-27 · [GitHub](https://github.com/Kapilesh-T/jax-model-inference-benchmark) · [官网](https://kapilesh-t.github.io/jax-model-inference-benchmark/) · 个人维护
 
 **CPU 推理基准测试库，附教学性对抗鲁棒性实验**
 

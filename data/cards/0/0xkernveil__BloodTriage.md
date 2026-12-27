@@ -1,6 +1,6 @@
 # 0xkernveil/BloodTriage
 
-⭐ 3 · Python · MIT · 推送 2026-12-24 · [GitHub](https://github.com/0xkernveil/BloodTriage) · 个人维护
+⭐ 4 · Python · MIT · 推送 2026-12-24 · [GitHub](https://github.com/0xkernveil/BloodTriage) · 个人维护
 
 **AI 模型与发布二进制的零下载预检安全扫描器**
 

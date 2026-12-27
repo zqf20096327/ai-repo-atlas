@@ -1,6 +1,6 @@
 # devxdh/tokrim
 
-⭐ 109 · Rust · MIT · 推送 2026-12-26 · [GitHub](https://github.com/devxdh/tokrim) · [官网](https://medium.com/@devdhanadiya07/your-ai-agent-is-wasting-90-of-its-tokens-on-gh-and-curl-51e53bbe0d96) · 个人维护
+⭐ 118 · Rust · MIT · 推送 2026-12-27 · [GitHub](https://github.com/devxdh/tokrim) · [官网](https://medium.com/@devdhanadiya07/your-ai-agent-is-wasting-90-of-its-tokens-on-gh-and-curl-51e53bbe0d96) · 个人维护
 
 **给 AI 编码代理精简终端输出的本地 CLI，省 token 降成本**
 

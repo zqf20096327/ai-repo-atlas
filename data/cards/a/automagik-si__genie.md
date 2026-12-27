@@ -1,6 +1,6 @@
 # automagik-si/genie
 
-⭐ 352 · TypeScript · Apache-2.0 · 推送 2026-12-26 · [GitHub](https://github.com/automagik-si/genie) · [官网](https://docs.automagik.si/t/genie) · 组织维护
+⭐ 352 · TypeScript · Apache-2.0 · 推送 2026-12-27 · [GitHub](https://github.com/automagik-si/genie) · [官网](https://docs.automagik.si/t/genie) · 组织维护
 
 **给开发者的 CLI 编码 agent 工作流：从需求到 PR**
 

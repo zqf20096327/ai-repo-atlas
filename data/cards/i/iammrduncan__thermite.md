@@ -1,6 +1,6 @@
 # iammrduncan/thermite
 
-⭐ 122 · TypeScript · Apache-2.0 · 推送 2026-12-26 · [GitHub](https://github.com/iammrduncan/thermite) · [官网](https://usethermite.com) · 个人维护
+⭐ 123 · TypeScript · Apache-2.0 · 推送 2026-12-27 · [GitHub](https://github.com/iammrduncan/thermite) · [官网](https://usethermite.com) · 个人维护
 
 **在自有硬件上运行自主 agent 研究与优化的开源 harness**
 

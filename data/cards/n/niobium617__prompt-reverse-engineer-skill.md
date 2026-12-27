@@ -1,6 +1,6 @@
 # niobium617/prompt-reverse-engineer-skill
 
-⭐ 18 · Python · MIT · 推送 2026-12-26 · [GitHub](https://github.com/niobium617/prompt-reverse-engineer-skill) · 个人维护 · 中文 README
+⭐ 18 · Python · MIT · 推送 2026-12-27 · [GitHub](https://github.com/niobium617/prompt-reverse-engineer-skill) · 个人维护 · 中文 README
 
 **把文本/图片/视频/剧本/ComfyUI 工作流逆向拆解为可复用 Prompt 的 Agent 技能**
 

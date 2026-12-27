@@ -1,6 +1,6 @@
 # kerberos-io/vault
 
-⭐ 42 · 推送 2025-12-31 · [GitHub](https://github.com/kerberos-io/vault) · [官网](https://doc.kerberos.io/vault/first-things-first/) · 组织维护
+⭐ — · [GitHub]() · 组织维护
 
 **视频监控数据集中存储平台：自带存储后端，支撑机器学习扩展**
 

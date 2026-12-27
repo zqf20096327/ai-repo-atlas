@@ -1,6 +1,6 @@
 # appatalks/eva-agent
 
-⭐ 29 · Python · MIT · 推送 2026-12-22 · [GitHub](https://github.com/appatalks/eva-agent) · [官网](https://appatalks.github.io/eva-agent/) · 个人维护
+⭐ 29 · Python · MIT · 推送 2026-12-27 · [GitHub](https://github.com/appatalks/eva-agent) · [官网](https://appatalks.github.io/eva-agent/) · 个人维护
 
 **本地优先的桌面 AI 助手：对话、记忆、语音与自动化**
 

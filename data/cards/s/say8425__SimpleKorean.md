@@ -1,6 +1,6 @@
 # say8425/SimpleKorean
 
-⭐ 11 · Python · MIT · 推送 2026-11-19 · [GitHub](https://github.com/say8425/SimpleKorean) · [官网](https://say8425.github.io/SimpleKorean/) · 个人维护
+⭐ 12 · Python · MIT · 推送 2026-11-19 · [GitHub](https://github.com/say8425/SimpleKorean) · [官网](https://say8425.github.io/SimpleKorean/) · 个人维护
 
 **让 LLM 用简明韩语写技术文档与聊天回复的 agent 技能**
 

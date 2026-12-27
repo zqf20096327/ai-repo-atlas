@@ -1,6 +1,6 @@
 # vntrevx/Cataly
 
-⭐ 45 · Rust · MIT · 推送 2026-12-26 · [GitHub](https://github.com/vntrevx/Cataly) · [官网](https://cataly.dev) · 个人维护 · 中文 README
+⭐ 45 · Rust · MIT · 推送 2026-12-27 · [GitHub](https://github.com/vntrevx/Cataly) · [官网](https://cataly.dev) · 个人维护 · 中文 README
 
 **把你的 OMP 编码代理接入 Discord/Telegram/Slack 的桥接程序**
 

@@ -1,6 +1,6 @@
 # ashlrai/phantom-secrets
 
-⭐ 20 · Rust · MIT · 推送 2026-12-26 · [GitHub](https://github.com/ashlrai/phantom-secrets) · [官网](https://phm.dev/secrets) · 个人维护
+⭐ 20 · Rust · MIT · 推送 2026-12-27 · [GitHub](https://github.com/ashlrai/phantom-secrets) · [官网](https://phm.dev/secrets) · 个人维护
 
 **防 AI 编码代理泄露 API 密钥的本地保险库与代理**
 

@@ -1,6 +1,6 @@
 # marcikicnemking/Taricha
 
-⭐ 3 · Rust · MIT · 推送 2026-12-25 · [GitHub](https://github.com/marcikicnemking/Taricha) · 个人维护
+⭐ 14 · Rust · MIT · 推送 2026-12-27 · [GitHub](https://github.com/marcikicnemking/Taricha) · 个人维护
 
 **本地运行的桌面工作室：整合工程、设计与媒体应用**
 

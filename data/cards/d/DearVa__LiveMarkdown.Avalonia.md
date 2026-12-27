@@ -1,6 +1,6 @@
 # DearVa/LiveMarkdown.Avalonia
 
-⭐ 192 · C# · Apache-2.0 · 推送 2026-12-13 · [GitHub](https://github.com/DearVa/LiveMarkdown.Avalonia) · 个人维护 · 中文 README
+⭐ 193 · C# · Apache-2.0 · 推送 2026-12-13 · [GitHub](https://github.com/DearVa/LiveMarkdown.Avalonia) · 个人维护 · 中文 README
 
 **给 Avalonia 应用提供的实时 Markdown 流式渲染控件**
 

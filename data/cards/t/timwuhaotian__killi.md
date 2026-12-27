@@ -1,6 +1,6 @@
 # timwuhaotian/killi
 
-⭐ 61 · Rust · MIT · 推送 2026-12-26 · [GitHub](https://github.com/timwuhaotian/killi) · [官网](https://timwuhaotian.github.io/killi/) · 个人维护
+⭐ 61 · Rust · MIT · 推送 2026-12-27 · [GitHub](https://github.com/timwuhaotian/killi) · [官网](https://timwuhaotian.github.io/killi/) · 个人维护
 
 **Rust 编写的终端 AI 编码 agent，单二进制极省 token**
 

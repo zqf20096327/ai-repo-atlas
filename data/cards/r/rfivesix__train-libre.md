@@ -1,6 +1,6 @@
 # rfivesix/train-libre
 
-⭐ 23 · Dart · GPL-3.0 · 推送 2026-12-26 · [GitHub](https://github.com/rfivesix/train-libre) · [官网](https://trainlibre.com/) · 个人维护
+⭐ 23 · Dart · GPL-3.0 · 推送 2026-12-27 · [GitHub](https://github.com/rfivesix/train-libre) · [官网](https://trainlibre.com/) · 个人维护
 
 **开源离线优先健身与营养追踪 App（Android/iOS），带 AI 餐食识别**
 

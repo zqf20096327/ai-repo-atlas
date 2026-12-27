@@ -1,6 +1,6 @@
 # abess-team/abess
 
-⭐ 466 · C++ · NOASSERTION · 推送 2026-03-15 · [GitHub](https://github.com/abess-team/abess) · [官网](https://abess.readthedocs.io/) · 组织维护
+⭐ 467 · C++ · NOASSERTION · 推送 2026-03-15 · [GitHub](https://github.com/abess-team/abess) · [官网](https://abess.readthedocs.io/) · 组织维护
 
 **面向科研的快速最优子集选择库（Python/R）**
 

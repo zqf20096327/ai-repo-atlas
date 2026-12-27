@@ -1,10 +1,10 @@
 # leomaurodesenv/game-datasets
 
-⭐ 1,157 · CC-BY-4.0 · 推送 2026-12-17 · [GitHub](https://github.com/leomaurodesenv/game-datasets) · 个人维护
+⭐ 1,158 · CC-BY-4.0 · 推送 2026-12-26 · [GitHub](https://github.com/leomaurodesenv/game-datasets) · 个人维护
 
-**游戏 AI 与数据挖掘领域的数据集/工具精选清单**
+**游戏 AI 与数据挖掘领域的数据集与工具清单**
 
-一个 awesome 风格的策展仓库，为在数字游戏中从事人工智能或数据挖掘工作的人汇集资源：按 API（游戏数据接口）、Artificial Intelligence（AI 实验/竞赛平台与游戏）、Books、Dataset（对局、玩家、卡牌、评论等数据集）等目录组织条目。每个条目为名称加一句简介与外链。维护方式为 issue 提建议、pull request 贡献，采用 CC-BY-4.0 许可。仓库本身不包含可运行的代码或安装流程。
+一个策展型清单仓库，为在数字游戏中做人工智能或数据挖掘的工作者提供资源索引。内容按 API（30+ 个游戏数据接口）、AI 平台与竞技环境、书籍、数据集等分类组织，覆盖 Dota2、星际争霸、宝可梦、桌游等多个游戏的数据来源。通过 issue 收集建议、pull request 接受贡献，采用 CC-BY-4.0 许可，由 GitHub Workflow 维护流程。
 
 ## 筛选速览
 
@@ -20,16 +20,15 @@
 
 ## 能力要点
 
-- 按 API / AI / Books / Dataset 等类别组织的精选清单
-- 收录 30+ 游戏 AI 平台与竞赛环境条目
-- 收录 78+ 游戏相关数据集条目（含 CSV/JSON 格式说明）
-- CC-BY-4.0 许可，通过 issue 与 PR 开放贡献
+- 30+ 个游戏数据 API 的分类索引（Steam、Riot、OpenDota 等）
+- 按 API/AI 平台/书籍/数据集分类组织条目
+- 收录 80+ 条游戏相关数据集链接
 
 ## 适用场景
 
-- 为游戏 AI 研究寻找训练/评测数据集
-- 查找可获取游戏对局或玩家数据的 API
-- 调研游戏 AI 竞赛与实验平台
+- 为游戏 AI 研究寻找现成数据集
+- 为数据挖掘项目选择游戏数据 API
+- 查找游戏 AI 竞赛与实验平台
 
 ## 场景标签
 
@@ -54,4 +53,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-18 · 置信度 high · 依据 README sha `954e4e74ec35` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-27 · 置信度 high · 依据 README sha `8b1fa7b463d9` · [字段定义](../../DATASET.md)*

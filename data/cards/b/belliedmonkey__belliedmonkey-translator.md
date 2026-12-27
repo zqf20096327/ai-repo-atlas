@@ -1,6 +1,6 @@
 # belliedmonkey/belliedmonkey-translator
 
-⭐ 22 · JavaScript · GPL-3.0 · 推送 2026-12-26 · [GitHub](https://github.com/belliedmonkey/belliedmonkey-translator) · [官网](https://belliedmonkey.cc) · 个人维护 · 中文 README
+⭐ 22 · JavaScript · GPL-3.0 · 推送 2026-12-27 · [GitHub](https://github.com/belliedmonkey/belliedmonkey-translator) · [官网](https://belliedmonkey.cc) · 个人维护 · 中文 README
 
 **双语翻译应用与浏览器扩展：对照阅读、双字幕、口译与复习卡**
 

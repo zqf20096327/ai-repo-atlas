@@ -1,6 +1,6 @@
 # nethangabrielb/vctx
 
-⭐ 37 · TypeScript · MIT · 推送 2026-12-26 · [GitHub](https://github.com/nethangabrielb/vctx) · [官网](https://www.npmjs.com/package/pi-vctx) · 个人维护
+⭐ 39 · TypeScript · MIT · 推送 2026-12-27 · [GitHub](https://github.com/nethangabrielb/vctx) · [官网](https://vctx.nethangabrielb.dev/) · 个人维护
 
 **为 Pi/Oh My Pi 编码 agent 归档旧输出的上下文管理插件**
 

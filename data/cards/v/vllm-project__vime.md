@@ -1,6 +1,6 @@
 # vllm-project/vime
 
-⭐ 523 · Python · Apache-2.0 · 推送 2026-12-25 · [GitHub](https://github.com/vllm-project/vime) · 组织维护 · 中文 README
+⭐ 523 · Python · Apache-2.0 · 推送 2026-12-27 · [GitHub](https://github.com/vllm-project/vime) · 组织维护 · 中文 README
 
 **基于 vLLM 的 LLM 强化学习后训练框架，面向 RL 扩展**
 

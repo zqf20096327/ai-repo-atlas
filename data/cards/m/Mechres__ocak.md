@@ -1,6 +1,6 @@
 # Mechres/ocak
 
-⭐ 135 · Rust · MIT · 推送 2026-12-26 · [GitHub](https://github.com/Mechres/ocak) · [官网](https://ocak.mechres.dev/) · 个人维护
+⭐ 140 · Rust · MIT · 推送 2026-12-27 · [GitHub](https://github.com/Mechres/ocak) · [官网](https://ocak.mechres.dev/) · 个人维护
 
 **为消费级 GPU 用户从零实现的 Rust LLM 推理引擎与 API 服务器**
 

@@ -1,6 +1,6 @@
 # amaze-labs/MazeDNS
 
-⭐ 30 · Go · AGPL-3.0 · 推送 2026-12-22 · [GitHub](https://github.com/amaze-labs/MazeDNS) · 组织维护
+⭐ 31 · Go · AGPL-3.0 · 推送 2026-12-22 · [GitHub](https://github.com/amaze-labs/MazeDNS) · 组织维护
 
 **多站点自托管 DNS 过滤解析器，控制面统一管理**
 

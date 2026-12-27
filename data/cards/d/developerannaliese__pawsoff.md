@@ -1,6 +1,6 @@
 # developerannaliese/pawsoff
 
-⭐ 4 · JavaScript · MIT · 推送 2026-12-25 · [GitHub](https://github.com/developerannaliese/pawsoff) · [官网](https://pawsoff.mdkt.dev) · 个人维护
+⭐ 4 · JavaScript · MIT · 推送 2026-12-27 · [GitHub](https://github.com/developerannaliese/pawsoff) · [官网](https://pawsoff.mdkt.dev) · 个人维护
 
 **本地 PII 脱敏网关：控制 AI 编码工具能读什么数据**
 

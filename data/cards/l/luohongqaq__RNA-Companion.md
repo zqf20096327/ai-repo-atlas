@@ -1,6 +1,6 @@
 # luohongqaq/RNA-Companion
 
-⭐ 3 · Python · MIT · 推送 2026-11-12 · [GitHub](https://github.com/luohongqaq/RNA-Companion) · [官网](https://github.com/luohongqaq/RNA-Companion/releases) · 个人维护 · 中文 README
+⭐ — · [GitHub]() · 个人维护 · 中文 README
 
 **本地运行的 AI 角色陪伴桌宠，带分层记忆跨天记住聊天**
 
@@ -11,7 +11,7 @@ Electron + Vue + FastAPI 构建的桌面 AI 角色陪伴应用：角色卡驱动
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-native` | 本体是模型或模型工具 |
-| 许可风险 | `permissive` | MIT |
+| 许可风险 | `permissive` | — |
 | 部署形态 | `desktop` | 安装包/桌面程序 |
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |

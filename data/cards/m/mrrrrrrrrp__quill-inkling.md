@@ -1,6 +1,6 @@
 # mrrrrrrrrp/quill-inkling
 
-⭐ 6 · C++ · Apache-2.0 · 推送 2026-12-03 · [GitHub](https://github.com/mrrrrrrrrp/quill-inkling) · 个人维护
+⭐ 7 · C++ · Apache-2.0 · 推送 2026-12-03 · [GitHub](https://github.com/mrrrrrrrrp/quill-inkling) · 个人维护
 
 **面向 Windows+NVIDIA 的 Inkling 2 Mini 本地推理引擎与安装器**
 

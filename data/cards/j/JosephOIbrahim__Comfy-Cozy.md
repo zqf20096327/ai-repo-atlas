@@ -1,6 +1,6 @@
 # JosephOIbrahim/Comfy-Cozy
 
-⭐ 24 · Python · MIT · 推送 2026-12-23 · [GitHub](https://github.com/JosephOIbrahim/Comfy-Cozy) · 个人维护
+⭐ 25 · Python · MIT · 推送 2026-12-23 · [GitHub](https://github.com/JosephOIbrahim/Comfy-Cozy) · 个人维护
 
 **ComfyUI 的自然语言 AI copilot：编辑工作流并支持撤销**
 

@@ -1,6 +1,6 @@
 # nadilk/ai-photo-manager
 
-⭐ 7 · JavaScript · MIT · 推送 2026-12-25 · [GitHub](https://github.com/nadilk/ai-photo-manager) · 个人维护
+⭐ 7 · JavaScript · MIT · 推送 2026-12-27 · [GitHub](https://github.com/nadilk/ai-photo-manager) · 个人维护
 
 **Windows 本地照片/视频管理应用，用设备端 AI 整理与检索**
 

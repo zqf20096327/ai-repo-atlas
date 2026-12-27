@@ -1,6 +1,6 @@
 # cool-japan/quantrs
 
-⭐ 22 · Rust · Apache-2.0 · 推送 2026-12-25 · [GitHub](https://github.com/cool-japan/quantrs) · 组织维护
+⭐ 22 · Rust · Apache-2.0 · 推送 2026-12-27 · [GitHub](https://github.com/cool-japan/quantrs) · 组织维护
 
 **Rust 量子计算框架：量子电路模拟、算法开发与硬件连接工具包**
 

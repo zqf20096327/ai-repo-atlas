@@ -1,6 +1,6 @@
 # fraware/leanverifier
 
-⭐ 88 · Python · MIT · 推送 2026-11-18 · [GitHub](https://github.com/fraware/leanverifier) · 个人维护
+⭐ 88 · Python · MIT · 推送 2026-12-27 · [GitHub](https://github.com/fraware/leanverifier) · 个人维护
 
 **用 Lean 4 形式化验证仿射二分类器性质的框架**
 

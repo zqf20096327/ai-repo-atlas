@@ -1,6 +1,6 @@
 # fablestar/bayhaven
 
-⭐ 4 · JavaScript · MIT · 推送 2026-11-12 · [GitHub](https://github.com/fablestar/bayhaven) · [官网](https://fablestar.games/watch.html) · 组织维护
+⭐ — · [GitHub]() · 组织维护
 
 **AI 编程模型逐行编写的开源开放世界浏览器游戏**
 
@@ -11,7 +11,7 @@
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-enhanced` | 去掉 AI 部分产品仍成立 |
-| 许可风险 | `permissive` | MIT |
+| 许可风险 | `permissive` | — |
 | 部署形态 | `None` |  |
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |

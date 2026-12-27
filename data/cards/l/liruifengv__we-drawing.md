@@ -1,6 +1,6 @@
 # liruifengv/we-drawing
 
-⭐ 629 · TypeScript · MIT · 推送 2025-12-31 · [GitHub](https://github.com/liruifengv/we-drawing) · [官网](https://we-drawing.com) · 个人维护 · 中文 README
+⭐ — · [GitHub]() · 个人维护 · 中文 README
 
 **每天一句中国古诗词自动生成 AI 配图的网站项目**
 
@@ -11,7 +11,7 @@
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-native` | 本体是模型或模型工具 |
-| 许可风险 | `permissive` | MIT |
+| 许可风险 | `permissive` | — |
 | 部署形态 | `None` |  |
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |

@@ -1,6 +1,6 @@
 # sys-dissect/meta-muse-sandbox-architecture
 
-⭐ 10 · Shell · MIT · 推送 2026-12-19 · [GitHub](https://github.com/sys-dissect/meta-muse-sandbox-architecture) · 个人维护
+⭐ 11 · Shell · MIT · 推送 2026-12-19 · [GitHub](https://github.com/sys-dissect/meta-muse-sandbox-architecture) · 个人维护
 
 **对 Meta Muse agent 沙箱运行时的黑盒实测研究集合**
 

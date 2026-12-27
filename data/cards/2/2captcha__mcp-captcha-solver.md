@@ -1,6 +1,6 @@
 # 2captcha/mcp-captcha-solver
 
-⭐ 12 · Python · MIT · 推送 2026-04-16 · [GitHub](https://github.com/2captcha/mcp-captcha-solver) · 组织维护
+⭐ 13 · Python · MIT · 推送 2026-04-16 · [GitHub](https://github.com/2captcha/mcp-captcha-solver) · 组织维护
 
 **面向 AI agent 的 MCP 验证码工具服务器：以专用工具处理 reCAPTCHA v2**
 

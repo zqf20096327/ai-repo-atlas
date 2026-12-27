@@ -1,10 +1,10 @@
 # PurpleDoubleD/locally-uncensored
 
-⭐ 10,446 · TypeScript · AGPL-3.0 · 推送 2026-12-26 · [GitHub](https://github.com/PurpleDoubleD/locally-uncensored) · [官网](https://locallyuncensored.com) · 个人维护
+⭐ 10,537 · TypeScript · AGPL-3.0 · 推送 2026-12-26 · [GitHub](https://github.com/PurpleDoubleD/locally-uncensored) · [官网](https://locallyuncensored.com) · 个人维护
 
-**面向桌面用户的本地 AI 一站式应用：聊天、生图生视频与编程代理**
+**本地 AI 桌面工作台：聊天、图像视频生成与编码 Agent 一体**
 
-开源（AGPL-3.0）桌面应用，集成聊天、图像与视频生成、编码代理与通用代理模式，全部可在本地运行，无需 Docker、终端或配置文件。首次启动向导自动安装本地 AI 引擎与 ComfyUI；模型管理器按硬件标记适配模型并一键下载。提供 Windows、Linux、macOS（Apple Silicon）安装包与 Android APK。硬件门槛：聊天需 8 GB 内存，图像生成建议 6–8 GB 显存，大视频模型 12 GB 以上；可选 LU Cloud 云端运行大模型。
+一个开源桌面应用（AGPL-3.0），将聊天、图像与视频生成（Create）、编码 Agent 与通用 Agent 整合在同一窗口，强调无需 Docker、终端或配置文件。首次启动向导可自动安装 AI 引擎与 ComfyUI，模型管理器按硬件标记适配模型并一键下载，也可链接已有的 Ollama、LM Studio 模型。提供 Windows、Linux、macOS（Apple Silicon）安装包与 Android APK；本地模式免费，另有可选的 LU Cloud 托管 GPU 服务按积分或订阅收费。
 
 ## 筛选速览
 
@@ -20,27 +20,27 @@
 
 ## 能力要点
 
-- 本地运行聊天、图像、视频生成与编码代理，无需终端/Docker/云
-- 编码代理先展示 diff 再应用修改，运行测试并读取失败结果
-- 本地 API 把本地模型暴露为 OpenAI 兼容地址供其他工具使用
-- 支持语音对话、电脑控制（Beta）、MCP 服务器接入与权限门控
+- 聊天、Create（图像/视频）、Code、Agent 四个标签共存于一个窗口
+- 首次启动向导自动安装 AI 引擎与 ComfyUI，模型一键下载
+- 编码 Agent 显示 diff 后再应用更改，支持逐块审阅与回退
+- 本地 API 把本地模型暴露为 OpenAI 兼容地址供其他工具调用
 
 ## 适用场景
 
-- 在个人电脑上本地运行聊天与图像视频生成模型
-- 用编码代理对本地仓库做受限修改并审阅 diff
-- 让代理模式执行网页搜索、文件读写与代码执行等长任务
-- 在本地机器上与自己的文档进行问答
+- 在本机无终端操作地运行本地大模型聊天
+- 在同一应用里生成图像、视频并训练角色 LoRA
+- 用编码 Agent 修改仓库代码并预览 diff
+- 手机通过局域网访问家中电脑上的模型
 
 ## 场景标签
 
-`编码 Agent` `图像生成` `视频生成` `文档问答` · 领域:编码与开发
+`编码 Agent` `图像生成` `视频生成` `微调` · 领域:编码与开发
 
 ## 证据(README 行号)
 
 > L5: **The all-in-one local AI studio for your desktop. Chat, images, video and a coding agent in one app. Install it, pi
 > L30: - **What it is:** one desktop app for AI on your own machine: chat, a coding agent, images and video. Free and open
-> L99: **Chat.** Models that answer directly, without refusals, next to the mainstream ones in the same menu. Thinking is 
+> L82: 2. **Pick a model.** The model manager marks which models fit your hardware and downloads them in one click. It wor
 
 ## 星数曲线
 
@@ -56,4 +56,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-16 · 置信度 high · 依据 README sha `a3b2471e9a82` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-27 · 置信度 high · 依据 README sha `392907eae710` · [字段定义](../../DATASET.md)*

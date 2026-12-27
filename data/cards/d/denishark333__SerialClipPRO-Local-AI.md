@@ -1,6 +1,6 @@
 # denishark333/SerialClipPRO-Local-AI
 
-⭐ 123 · Python · MIT · 推送 2026-12-25 · [GitHub](https://github.com/denishark333/SerialClipPRO-Local-AI) · [官网](https://www.serialclip.pro/) · 个人维护
+⭐ 123 · Python · MIT · 推送 2026-12-27 · [GitHub](https://github.com/denishark333/SerialClipPRO-Local-AI) · [官网](https://www.serialclip.pro/) · 个人维护
 
 **本地 AI 自动把长 VOD 切成竖版字幕短视频，供主播发布**
 

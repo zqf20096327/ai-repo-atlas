@@ -1,6 +1,6 @@
 # DataTalksClub/machine-learning-zoomcamp
 
-⭐ 15,127 · Jupyter Notebook · 推送 2026-12-25 · [GitHub](https://github.com/DataTalksClub/machine-learning-zoomcamp) · [官网](https://datatalks.club/courses/ml-zoomcamp) · 组织维护
+⭐ 15,128 · Jupyter Notebook · 推送 2026-12-27 · [GitHub](https://github.com/DataTalksClub/machine-learning-zoomcamp) · [官网](https://datatalks.club/courses/ml-zoomcamp) · 组织维护
 
 **面向工程师的免费 4 个月 ML 工程实战课程**
 

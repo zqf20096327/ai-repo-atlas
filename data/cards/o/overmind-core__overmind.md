@@ -1,10 +1,10 @@
 # overmind-core/overmind
 
-⭐ 828 · Python · AGPL-3.0 · 推送 2026-12-26 · [GitHub](https://github.com/overmind-core/overmind) · [官网](https://overmindlab.ai) · 组织维护
+⭐ 830 · Python · AGPL-3.0 · 推送 2026-12-27 · [GitHub](https://github.com/overmind-core/overmind) · [官网](https://overmindlab.ai) · 组织维护
 
-**用生产 traces 持续微调与评估 AI agent 的训练平台**
+**用生产 trace 持续微调与评测 agent 的训练平台**
 
-Overmind 由 SDK/CLI（MIT）与平台（AGPL-3.0，可自托管）组成：扫描 agent 代码库生成能力图谱，将生产 traces 或数据集转为版本化评估与训练数据，按自定义评估指标微调模型，并通过统一的 OpenAI 兼容 API 提供推理，权重可下载或回滚。面向运行 AI agent 并希望持续改进其表现的开发团队，无需自建 ML 基础设施。提供 OpenTelemetry 观测、MCP server 接入 Cursor/Claude Code 等编码 agent，以及 REST API 与 Console。自托管需配置 OpenRouter、Modal、AWS、Hugging Face 等密钥并部署 Modal worker。
+面向 agent 开发者的持续训练平台：扫描 agent 代码库生成能力图谱，将 OpenTelemetry 生产 trace 或上传数据集转为版本化评测与训练数据，按能力定义 eval 指标，产出可下载权重的微调模型，并经统一的 OpenAI 兼容 API 提供。通过 pip 安装的 SDK/CLI（MIT）接入，平台 AGPL-3.0 可自托管，依赖 Postgres/Redis/Modal/AWS；MCP 服务器供 Cursor、Claude Code 等 coding agent 以命令驱动全流程。
 
 ## 筛选速览
 
@@ -13,27 +13,28 @@ Overmind 由 SDK/CLI（MIT）与平台（AGPL-3.0，可自托管）组成：扫�
 | AI 角色 | `ai-ecosystem` | LLM/agent 周边工具 |
 | 许可风险 | `dual` | AGPL-3.0 |
 | 部署形态 | `library` | 以包/库形式分发 |
-| 模型依赖 | — | README 未给出锁定关系 |
+| 模型依赖 | local-ok | 支持本地模型 |
 | 硬件要求 | — | 无带数字的原话,不猜 |
 | 安装摩擦 | `low` | 无编译、无系统依赖或容器化 |
 | 成熟度 | — | 结构信号不足 |
 
 ## 能力要点
 
-- 从生产 traces 构建版本化数据集并按能力进行微调训练
-- 统一 OpenAI 兼容 API 服务微调与前沿模型，权重可下载
-- MCP server 提供覆盖观测、数据集、评估、训练的工具链
-- 支持 OpenTelemetry 接入及 Langfuse/LangSmith/Braintrust/Galileo trace 同步
+- 生产 trace 自动打分并匹配到产生它的能力
+- trace/数据集→微调模型→与生产指标基准对比
+- 统一 OpenAI 兼容 API 同时服务训练模型与前沿模型
+- MCP 服务器提供覆盖项目/评测/训练的工具链与工作流 prompt
 
 ## 适用场景
 
-- 用生产流量持续微调自己的 agent 并对照评估指标验证
-- 将 agent traces 变成可版本管理的评估与训练数据集
-- 在自托管环境内保留 traces 与训练数据
+- 把 agent 生产日志转成可训练数据集并微调自有模型
+- 按能力定义评测指标并在线上 trace 与批量数据上度量
+- 自托管平台把 trace 与训练数据留在内网
+- 通过 coding agent 用 /overmind 命令迭代 prompt 与模型
 
 ## 场景标签
 
-`微调` `模型评测` · 领域:评测与运维
+`模型评测` `微调` · 领域:评测与运维
 
 ## 证据(README 行号)
 
@@ -55,4 +56,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-26 · 置信度 high · 依据 README sha `9a8a34cbb4e5` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-27 · 置信度 high · 依据 README sha `ab14e21c3b7e` · [字段定义](../../DATASET.md)*

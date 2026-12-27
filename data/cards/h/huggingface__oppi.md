@@ -1,6 +1,6 @@
 # huggingface/oppi
 
-⭐ 342 · TypeScript · Apache-2.0 · 推送 2026-12-26 · [GitHub](https://github.com/huggingface/oppi) · 组织维护
+⭐ 364 · TypeScript · Apache-2.0 · 推送 2026-12-26 · [GitHub](https://github.com/huggingface/oppi) · 组织维护
 
 **基于 Hugging Face 排行榜结论优化的 Pi agent 变体**
 

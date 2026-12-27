@@ -1,6 +1,6 @@
 # Dicklesworthstone/franken_whisper
 
-⭐ 101 · Rust · NOASSERTION · 推送 2026-12-25 · [GitHub](https://github.com/Dicklesworthstone/franken_whisper) · 个人维护
+⭐ 101 · Rust · NOASSERTION · 推送 2026-12-25 · [GitHub](https://github.com/Dicklesworthstone/franken_whisper) · [官网](https://franken-whisper.com) · 个人维护
 
 **给 LLM agent 的统一 Whisper 语音转写编排栈，纯 Rust 单二进制**
 

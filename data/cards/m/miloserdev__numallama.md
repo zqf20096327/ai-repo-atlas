@@ -1,6 +1,6 @@
 # miloserdev/numallama
 
-⭐ 21 · C · MIT · 推送 2026-12-22 · [GitHub](https://github.com/miloserdev/numallama) · 个人维护 · 中文 README
+⭐ 21 · C · MIT · 推送 2026-12-27 · [GitHub](https://github.com/miloserdev/numallama) · 个人维护 · 中文 README
 
 **面向多路 NUMA Arm 服务器的 CPU 端 LLM 推理引擎**
 

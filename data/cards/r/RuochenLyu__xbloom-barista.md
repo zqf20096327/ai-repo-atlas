@@ -1,6 +1,6 @@
 # RuochenLyu/xbloom-barista
 
-⭐ 4 · Python · MIT · 推送 2026-12-26 · [GitHub](https://github.com/RuochenLyu/xbloom-barista) · 个人维护 · 中文 README
+⭐ 4 · Python · MIT · 推送 2026-12-27 · [GitHub](https://github.com/RuochenLyu/xbloom-barista) · 个人维护 · 中文 README
 
 **给 xBloom Studio 用户的 AI 咖啡师：拍豆袋生成冲煮方案并蓝牙下发**
 

@@ -1,6 +1,6 @@
 # GeiserX/whisper-subs
 
-⭐ 140 · C# · GPL-3.0 · 推送 2026-12-25 · [GitHub](https://github.com/GeiserX/whisper-subs) · [官网](https://geiserx.github.io/whisper-subs/) · 个人维护
+⭐ 140 · C# · GPL-3.0 · 推送 2026-12-27 · [GitHub](https://github.com/GeiserX/whisper-subs) · [官网](https://geiserx.github.io/whisper-subs/) · 个人维护
 
 **Jellyfin 字幕插件：本地 Whisper 转录生成媒体字幕**
 

@@ -1,6 +1,6 @@
 # akshayaggarwal99/nodenest
 
-⭐ 30 · TypeScript · 推送 2025-12-31 · [GitHub](https://github.com/akshayaggarwal99/nodenest) · [官网](https://nodenest-blond.vercel.app/) · 个人维护
+⭐ — · [GitHub]() · 个人维护
 
 **可视化 AI 学习平台：把 AI 对话变成知识图谱**
 

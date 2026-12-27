@@ -1,6 +1,6 @@
 # olivaresai/olivares
 
-⭐ 26 · Go · AGPL-3.0 · 推送 2026-12-26 · [GitHub](https://github.com/olivaresai/olivares) · [官网](https://olivares.ai) · 组织维护 · 中文 README
+⭐ 26 · Go · AGPL-3.0 · 推送 2026-12-27 · [GitHub](https://github.com/olivaresai/olivares) · [官网](https://olivares.ai) · 组织维护 · 中文 README
 
 **自托管 AI 编码代理控制台：浏览器统一运行多种官方代理**
 

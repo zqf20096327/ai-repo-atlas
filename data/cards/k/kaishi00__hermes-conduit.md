@@ -1,40 +1,40 @@
 # kaishi00/hermes-conduit
 
-⭐ 939 · Swift · MIT · 推送 2026-12-26 · [GitHub](https://github.com/kaishi00/hermes-conduit) · [官网](https://hermesconduit.app) · 个人维护
+⭐ 945 · Swift · MIT · 推送 2026-12-27 · [GitHub](https://github.com/kaishi00/hermes-conduit) · [官网](https://hermesconduit.app) · 个人维护
 
-**自托管 Hermes Agent 的原生 iOS/iPadOS/Watch 客户端**
+**自托管 Hermes Agent 的原生 iOS/Watch 客户端**
 
-Conduit 是面向 Hermes Agent 的原生 SwiftUI 客户端，覆盖 iPhone、iPad、Apple Watch，另有 Mac/Windows/Linux 桌面版。用户连接自己运行的 Hermes dashboard，会话、profile、bot、定时任务与桌面端共享同一数据库。功能包括流式 Markdown/数学/Mermaid 聊天渲染、工具调用与 diff 审批卡片、文件浏览与 Artifacts 管理、Live Pages 小应用，以及基于 Gemini Live、Qwen Live、Grok Live、GPT-Live 或本地语音服务器的实时语音通话。通知与语音等增强功能需在主机安装免费的 Notifier 插件。通过 App Store 与 TestFlight 分发。
+Conduit 是面向 Hermes Agent 的原生 SwiftUI 客户端，覆盖 iPhone、iPad 与 Apple Watch，通过登录用户自托管的 Hermes 面板同步会话、bot、工具与定时任务，与桌面版共享同一数据库。聊天支持流式回复、Markdown、Mermaid、diff/review 卡片与文件浏览；语音部分提供 Gemini Live、Qwen Live、GPT-Live、Grok Live 及本地语音服务器的实时通话、CallKit 回呼与唤醒词。基础功能可独立连任意 Hermes 面板，通知、实时语音、Watch 通话等需在主机安装免费的 Notifier 插件。分发渠道为 App Store 与 TestFlight。
 
 ## 筛选速览
 
 | 维度 | 判定 | 备注 |
 |---|---|---|
-| AI 角色 | `ai-native` | 本体是模型或模型工具 |
+| AI 角色 | `ai-ecosystem` | LLM/agent 周边工具 |
 | 许可风险 | `permissive` | MIT |
 | 部署形态 | `self-host` | docker 或自建部署 |
-| 模型依赖 | locked-api |  |
+| 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |
 | 安装摩擦 | `low` | 无编译、无系统依赖或容器化 |
 | 成熟度 | — | 结构信号不足 |
 
 ## 能力要点
 
-- 多端共享同一 dashboard 数据库，会话跨设备接续
-- Gemini Live/Qwen Live/Grok Live/GPT-Live/本地语音服务器的实时语音通话
-- 工具调用审批、diff 审阅卡片与 Live Pages 交互渲染
-- CarPlay、Apple Watch 独立通话、Siri 与快捷指令入口
+- iPhone/iPad/Apple Watch/CarPlay 多端原生客户端，与自托管 Hermes 面板共享会话与数据库
+- 实时语音通话支持 Gemini Live、Qwen Live、GPT-Live、Grok Live 与本地语音服务器，可打断、锁屏续聊
+- 聊天内渲染 diff/review 卡片、HTML 预览页、Live Pages 小应用与 Artifacts 文件管理
+- CallKit 来电通知任务结果，支持 Siri、快捷指令与 Action Button 触发
 
 ## 适用场景
 
-- 在手机和手表上远程操控自己的 Hermes Agent
-- 与 agent 语音通话并审批它提交的命令
-- 在车上或锁屏时通过语音查询收件报告
-- 在 iOS 上浏览和编辑 agent 工作目录中的文件
+- 在手机和手表上随时随地与自托管的 Hermes Agent 对话和派活
+- 通勤或开车时通过 CarPlay/Watch 用语音查看和审批 Agent 的任务结果
+- 在手机上审阅 Agent 产出的代码改动 diff 并逐项批准或修改
+- 多设备间同步管理会话、项目文件夹与 Artifacts 文件
 
 ## 场景标签
 
-`聊天机器人` `AI 助手` `语音 Agent` · 领域:对话与助手
+`语音 Agent` `聊天机器人` `AI 助手` · 领域:对话与助手
 
 ## 证据(README 行号)
 
@@ -56,4 +56,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-26 · 置信度 low · 依据 README sha `521327f615b8` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-27 · 置信度 mid · 依据 README sha `42b3cd632153` · [字段定义](../../DATASET.md)*

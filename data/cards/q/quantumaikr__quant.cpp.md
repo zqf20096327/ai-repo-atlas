@@ -1,6 +1,6 @@
 # quantumaikr/quant.cpp
 
-⭐ 405 · C · Apache-2.0 · 推送 2026-04-26 · [GitHub](https://github.com/quantumaikr/quant.cpp) · 组织维护
+⭐ 406 · C · Apache-2.0 · 推送 2026-04-26 · [GitHub](https://github.com/quantumaikr/quant.cpp) · 组织维护
 
 **纯 C 实现的 LLM 推理库：KV 缓存压缩实现长上下文**
 

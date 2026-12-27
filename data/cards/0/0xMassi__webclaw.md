@@ -1,10 +1,10 @@
 # 0xMassi/webclaw
 
-⭐ 2,531 · Rust · AGPL-3.0 · 推送 2026-12-25 · [GitHub](https://github.com/0xMassi/webclaw) · [官网](https://webclaw.io) · 个人维护
+⭐ 2,533 · Rust · AGPL-3.0 · 推送 2026-12-27 · [GitHub](https://github.com/0xMassi/webclaw) · [官网](https://webclaw.io) · 个人维护
 
-**面向 LLM 的本地网页内容抽取工具：抓取、爬取、结构化输出**
+**给 AI agent 与 RAG 管道的本地网页内容提取 CLI/API**
 
-以 Rust 实现的网页内容抽取工具，将 URL 转为干净的 markdown、JSON 与面向 LLM 的上下文；提供 CLI、MCP server、REST API 与 SDK 形态，可自托管 OSS server，另有托管版 webclaw.io API。功能覆盖单页抓取、站点爬取、CSS/XPath 选择器取值、表格转 JSON、按文本/正则定位元素并以 --similar 泛化同类元素、按问题过滤段落、按 token 切分 chunk 供 RAG 检索、链接转编号引用。页面需要 JavaScript 时先渲染再抽取，Python 包内嵌二进制文件且无 API key。
+以 Rust 实现的网页抓取与内容提取工具：将 URL 转为干净的 markdown、JSON 或 LLM 优化文本，支持单页抓取、站点爬取、CSS/XPath 选择器取值、表格转 JSON、按文本/正则查找元素、按问题筛选内容块，以及面向检索索引/RAG 管道的分块输出（含 token 估算与重叠）。提供 CLI、MCP server、REST API、Python 包与可自托管服务器，托管的 webclaw.io API 与本仓库开源版并存。
 
 ## 筛选速览
 
@@ -20,17 +20,17 @@
 
 ## 能力要点
 
-- CLI / MCP server / REST API / Python SDK 多形态提供，无需 API key
-- CSS 与 XPath 选择器取值、--similar 一键泛化同类元素选择器
-- --chunk 按 token 切分并输出 heading_path，适配检索与 RAG 管道
-- 表格转 JSON、按问题打分保留相关内容块
+- 单工具输出 markdown/JSON/LLM 优化文本，含 --chunk 分块与 --citations 引用编号
+- CSS/XPath 选择器、--find-text/--similar 示例驱动的元素选取
+- CLI、MCP server、REST API、Python 包多种接入形态，无 API key 使用本地提取
+- npx create-webclaw 自动为 MCP 兼容客户端配置服务
 
 ## 适用场景
 
-- 给 AI agent 提供干净的网页上下文而非原始 HTML
-- 为 RAG 管道批量爬取站点并生成带标题路径的 chunk
-- 用选择器从电商或列表页批量抽取结构化字段
-- 通过 MCP 把网页抽取能力接入 Claude/Cursor 等客户端
+- 为 RAG 管道把文档站抓取并切成带 heading_path 的检索分块
+- 让 Claude/Cursor 等 agent 通过 MCP 直接抓取网页内容
+- 用 CSS/XPath 批量抽取商品、列表等结构化数据
+- 自托管提取服务替代调用托管 API
 
 ## 场景标签
 
@@ -40,7 +40,6 @@
 
 > L9:  Turn websites into clean markdown, JSON, and LLM-ready context.
 > L10:  CLI, MCP server, REST API, and SDKs for AI agents and RAG pipelines.
-> L31: webclaw.io is the hosted web extraction API for webclaw. This repo contains the open-source CLI, MCP server, extrac
 
 ## 星数曲线
 
@@ -56,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-18 · 置信度 high · 依据 README sha `c7b04cae9f16` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-27 · 置信度 high · 依据 README sha `57b8966c674f` · [字段定义](../../DATASET.md)*

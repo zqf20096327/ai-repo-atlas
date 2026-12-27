@@ -1,6 +1,6 @@
 # orcasecurity/orca-skills
 
-⭐ 67 · Python · MIT · 推送 2026-12-20 · [GitHub](https://github.com/orcasecurity/orca-skills) · [官网](https://orca.security/) · 组织维护
+⭐ 68 · Python · MIT · 推送 2026-12-27 · [GitHub](https://github.com/orcasecurity/orca-skills) · [官网](https://orca.security/) · 组织维护
 
 **为 Claude Code/Codex 提供 Orca 云安全分析技能与自动修复插件**
 

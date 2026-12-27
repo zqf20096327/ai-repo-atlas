@@ -1,6 +1,6 @@
 # Bytekeeper/rsbwapi
 
-⭐ 15 · Rust · 推送 2026-11-09 · [GitHub](https://github.com/Bytekeeper/rsbwapi) · 个人维护
+⭐ 16 · Rust · 推送 2026-11-09 · [GitHub](https://github.com/Bytekeeper/rsbwapi) · 个人维护
 
 **Rust 编写的 Brood War AI bot 客户端库**
 

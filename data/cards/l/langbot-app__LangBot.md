@@ -1,10 +1,10 @@
 # langbot-app/LangBot
 
-⭐ 27,269 · Python · Apache-2.0 · 推送 2026-12-26 · [GitHub](https://github.com/langbot-app/LangBot) · [官网](https://space.langbot.app/cloud) · 组织维护 · 中文 README
+⭐ 27,433 · Python · Apache-2.0 · 推送 2026-12-27 · [GitHub](https://github.com/langbot-app/LangBot) · [官网](https://space.langbot.app/cloud) · 组织维护 · 中文 README
 
-**自托管聊天机器人平台：把 AI agent 接入多平台群聊**
+**把 AI 机器人接入聊天平台的部署运行平台**
 
-开源的自托管机器人平台，将 AI 助手接入 Discord、Telegram、Slack、QQ、微信/企业微信、飞书、钉钉等聊天平台，用于社区答疑、团队内部检索、定时任务自动化和客服知识库问答。核心机制包括可视化工作流画布、多轮对话与工具调用、知识库、插件/MCP/Skill 扩展市场，以及 Web 仪表盘统一管理。企业功能涵盖限流、敏感词过滤、调用日志监控、角色协作与 CSV 导出，采用 Apache 2.0 许可并提供企业支持选项。
+将 AI 助手部署到 Slack、Discord、Telegram、微信、QQ、飞书等聊天应用的开源自托管平台，支持 Workflow、Agent、知识库与插件机制。提供 Web 仪表盘管理机器人、处理器与知识库，支持流式输出、工具调用、代码沙箱、限流与敏感词过滤。可接入云端模型或 Dify、Coze、n8n、Langflow 等既有应用，并内置 MCP Server、CLI（lbctl）等供 coding agent 部署管理的结构化接口。部署方式包括云服务、桌面应用、一键脚本、Docker Compose 等。
 
 ## 筛选速览
 
@@ -26,21 +26,21 @@
 
 ## 能力要点
 
-- 支持 9 个官方维护聊天平台与 6 个社区适配器
-- 可视化工作流画布，可对接 n8n/Dify/Langflow 现有应用
-- 内置 MCP Server 与 lbctl CLI，供 AI agent 部署和管理实例
-- Web 仪表盘管理多平台机器人、知识库与插件，含监控与角色协作
+- 官方维护 Discord/Telegram/Slack/LINE/QQ/微信/企业微信/飞书/钉钉共 9 类平台适配
+- 接入 OpenAI/Claude/Gemini/DeepSeek 等云端模型，或经 Ollama/LM Studio 运行本地模型
+- 可视化工作流画布与 n8n 流程对接，支持定时与事件触发
+- 内置 MCP Server、lbctl CLI、AGENTS.md 与 llms.txt，供 agent 自动化部署管理
 
 ## 适用场景
 
-- 在 Discord/QQ 社群里用自家文档回答新成员问题
-- 接入企业微信/飞书让团队在聊天中检索内部文档
-- 用知识库让机器人在公众号回答产品 FAQ 与客服问题
-- 配置定时提醒、报名、告警转发等工作流
+- 在社群群里部署回答问题、维护秩序的 AI 机器人
+- 让团队在 Slack/飞书里检索内部文档、总结讨论
+- 把产品 FAQ 与价格放入知识库做客服问答
+- 用可视化画布编排定时提醒与事件报名等工作流
 
 ## 场景标签
 
-`聊天机器人` `工作流自动化` `文档问答` · 领域:效率与自动化
+`聊天机器人` `工作流自动化` · 领域:效率与自动化
 
 ## 证据(README 行号)
 
@@ -62,4 +62,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-26 · 置信度 high · 依据 README sha `9c169410c729` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-27 · 置信度 high · 依据 README sha `bed61486b03a` · [字段定义](../../DATASET.md)*

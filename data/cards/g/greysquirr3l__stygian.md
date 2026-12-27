@@ -1,6 +1,6 @@
 # greysquirr3l/stygian
 
-⭐ 16 · Rust · AGPL-3.0 · 推送 2026-11-16 · [GitHub](https://github.com/greysquirr3l/stygian) · [官网](https://greysquirr3l.github.io/stygian) · 个人维护
+⭐ 17 · Rust · AGPL-3.0 · 推送 2026-11-16 · [GitHub](https://github.com/greysquirr3l/stygian) · [官网](https://greysquirr3l.github.io/stygian) · 个人维护
 
 **Rust 网页抓取工具集：图执行引擎与反检测浏览器自动化**
 

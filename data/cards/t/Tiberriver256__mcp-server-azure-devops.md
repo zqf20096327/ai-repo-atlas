@@ -1,6 +1,6 @@
 # Tiberriver256/mcp-server-azure-devops
 
-⭐ 409 · TypeScript · MIT · 推送 2026-12-26 · [GitHub](https://github.com/Tiberriver256/mcp-server-azure-devops) · 组织维护
+⭐ 409 · TypeScript · MIT · 推送 2026-12-27 · [GitHub](https://github.com/Tiberriver256/mcp-server-azure-devops) · 组织维护
 
 **把 AI 助手接入 Azure DevOps 的 MCP 服务器**
 

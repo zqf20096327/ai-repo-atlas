@@ -1,6 +1,6 @@
 # kerlos/pordee
 
-⭐ 331 · JavaScript · MIT · 推送 2026-07-09 · [GitHub](https://github.com/kerlos/pordee) · 个人维护
+⭐ 330 · JavaScript · MIT · 推送 2026-07-09 · [GitHub](https://github.com/kerlos/pordee) · 个人维护
 
 **让 Claude Code 用泰语简短回答以减少 output token 的插件**
 

@@ -1,6 +1,6 @@
 # openai/terraform-provider-openai
 
-⭐ 49 · Go Template · Apache-2.0 · 推送 2026-12-25 · [GitHub](https://github.com/openai/terraform-provider-openai) · 组织维护
+⭐ 49 · Go Template · Apache-2.0 · 推送 2026-12-26 · [GitHub](https://github.com/openai/terraform-provider-openai) · 组织维护
 
 **用 Terraform 管理组织级 OpenAI 资源的官方 provider**
 

@@ -1,6 +1,6 @@
 # f/ai-prompt
 
-⭐ 13 · JavaScript · GPL-2.0 · 推送 2026-08-20 · [GitHub](https://github.com/f/ai-prompt) · [官网](https://github.com/f/ai-prompt) · 个人维护
+⭐ 14 · JavaScript · GPL-2.0 · 推送 2026-08-20 · [GitHub](https://github.com/f/ai-prompt) · [官网](https://github.com/f/ai-prompt) · 个人维护
 
 **在 WordPress 文章中展示 AI 提示词的 Gutenberg 区块**
 

@@ -1,6 +1,6 @@
 # youichi-uda/unity-mcp-pro-plugin
 
-⭐ 81 · C# · MIT · 推送 2026-12-24 · [GitHub](https://github.com/youichi-uda/unity-mcp-pro-plugin) · [官网](https://unity-mcp.abyo.net/) · 个人维护
+⭐ 81 · C# · MIT · 推送 2026-12-27 · [GitHub](https://github.com/youichi-uda/unity-mcp-pro-plugin) · [官网](https://unity-mcp.abyo.net/) · 个人维护
 
 **让 AI 助手通过 MCP 操作 Unity 编辑器的插件**
 

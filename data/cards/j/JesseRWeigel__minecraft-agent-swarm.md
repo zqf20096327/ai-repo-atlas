@@ -1,6 +1,6 @@
 # JesseRWeigel/minecraft-agent-swarm
 
-⭐ 42 · TypeScript · MIT · 推送 2026-12-26 · [GitHub](https://github.com/JesseRWeigel/minecraft-agent-swarm) · 个人维护
+⭐ 42 · TypeScript · MIT · 推送 2026-12-27 · [GitHub](https://github.com/JesseRWeigel/minecraft-agent-swarm) · 个人维护
 
 **五个本地 LLM agent 协作玩 Minecraft：挖矿、耕种、建造、战斗**
 

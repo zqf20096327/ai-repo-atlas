@@ -1,6 +1,6 @@
 # bickov/slimsnap-schema
 
-⭐ 16 · MIT · 推送 2026-11-07 · [GitHub](https://github.com/bickov/slimsnap-schema) · [官网](https://slimsnap.ai) · 个人维护
+⭐ 17 · MIT · 推送 2026-11-07 · [GitHub](https://github.com/bickov/slimsnap-schema) · [官网](https://slimsnap.ai) · 个人维护
 
 **截图转 AI agent 可读 JSON 的开放 MIT 规格**
 

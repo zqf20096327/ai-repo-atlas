@@ -1,10 +1,10 @@
 # nubenetes/awesome-kubernetes
 
-⭐ 677 · HTML · Apache-2.0 · 推送 2026-12-26 · [GitHub](https://github.com/nubenetes/awesome-kubernetes) · [官网](https://nubenetes.com) · 个人维护
+⭐ 677 · HTML · Apache-2.0 · 推送 2026-12-27 · [GitHub](https://github.com/nubenetes/awesome-kubernetes) · [官网](https://nubenetes.com) · 个人维护
 
-**面向云原生工程师的 Kubernetes 与 Agentic AI 资源策展档案**
+**Kubernetes/云原生/Agentic AI 资源策展清单（22,000+ 链接）**
 
-自 2018 年持续维护的 Kubernetes、云原生与 Agentic AI 生态参考资料档案，包含 V1 检索型档案（193 个类别、21,800+ 链接）与 V2 精选门户（AI 评分、去重、成熟度徽章）双版本。仓库附带 Python 3.11+ 的自动化策展引擎，使用 Google Gemini 与 MCP 进行链接健康检查、许可合规监控与自主资源发现，并提供 SVG 架构图集与 64 个 YouTube 学习播放列表。
+自 2018 年维护的云原生技术资源存档，包含 V1 全量存档（193 个分类、21,800+ 链接）与 V2 AI 策展门户（182 页、AI 评分≥3.5、去重与成熟度徽章）双版本，另有 76 张 SVG 架构图集与 64 个视频播放列表。2026 年起采用基于 Google Gemini 与 MCP 的 Python agentic 引擎自动执行链接健康检查、许可合规监控、语义聚类与来源发现。
 
 ## 筛选速览
 
@@ -20,16 +20,16 @@
 
 ## 能力要点
 
-- V1 档案收录 21,900+ 链接，覆盖 193 个专业类别（195 个 MD 页面）
-- V2 门户由 AI 引擎评分（Impact ≥ 3.5）、去重并标注成熟度
-- 自动化策展流水线基于 Python 3.11+、Google Gemini 与 MCP
-- 76 张原创 SVG 架构图与 64 个精选视频播放列表
+- 22,000+ 技术链接按 200 个 MD 页面与语义支柱组织
+- Python 3.11+ agentic 引擎（Gemini + MCP）自动化策展
+- 许可合规守卫：向限制性许可（如 BSL）迁移自动标记
+- 76 张架构蓝图 SVG 与 64 个策展视频播放列表
 
 ## 适用场景
 
-- 查找 Kubernetes/云原生领域各主题的参考资源
-- 了解 AI Agents、MCP、MLOps 等方向的资料入口
-- 为平台工程与 DevSecOps 决策检索工具与文档
+- 查找 Kubernetes/云原生各领域的参考资料与工具
+- 了解 AI Agents/MCP/MLOps 相关资源索引
+- 按架构蓝图与学习路径做技术选型调研
 
 ## 场景标签
 
@@ -38,8 +38,8 @@
 ## 证据(README 行号)
 
 > L11: **Nubenetes** is a high-density, curated archive of the Kubernetes, Cloud Native, and Agentic AI ecosystem. Since i
-> L36: |**Automated Knowledge Pipeline**|**Agentic Source Code**|`src/`|Python 3.11+ agentic engine leveraging Google Gemi
-> L84: In 2026, Nubenetes moved beyond manual curation to an **Agentic AI Architecture**. This ensures:
+> L32: |**Comprehensive Research & Deep Dives**|**V1: Exhaustive Archive**|`docs/`|21,800+ links across 193 specialized ca
+> L170: This distribution is calculated dynamically from `data/inventory.yaml` across indexed V1 category references (incl
 
 ## 星数曲线
 
@@ -55,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-26 · 置信度 high · 依据 README sha `62f463127ae1` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-27 · 置信度 high · 依据 README sha `f3b6cc0bebf1` · [字段定义](../../DATASET.md)*

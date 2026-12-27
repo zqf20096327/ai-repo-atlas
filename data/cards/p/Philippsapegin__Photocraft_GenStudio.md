@@ -1,6 +1,6 @@
 # Philippsapegin/Photocraft_GenStudio
 
-⭐ 21 · Python · GPL-3.0 · 推送 2026-12-10 · [GitHub](https://github.com/Philippsapegin/Photocraft_GenStudio) · 个人维护
+⭐ 22 · Python · GPL-3.0 · 推送 2026-12-10 · [GitHub](https://github.com/Philippsapegin/Photocraft_GenStudio) · 个人维护
 
 **为 PhotoCraft 图像编辑器添加 AI 填充/选择/消除与生图功能**
 

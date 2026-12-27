@@ -1,6 +1,6 @@
 # heidsoft/itsm
 
-⭐ 102 · Go · Apache-2.0 · 推送 2026-12-26 · [GitHub](https://github.com/heidsoft/itsm) · [官网](https://cloudmesh.top) · 组织维护 · 中文 README
+⭐ 102 · Go · Apache-2.0 · 推送 2026-12-27 · [GitHub](https://github.com/heidsoft/itsm) · [官网](https://cloudmesh.top) · 组织维护 · 中文 README
 
 **面向国内企业的开源 ITIL 流程与工单管理系统**
 

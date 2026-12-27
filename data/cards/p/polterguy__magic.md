@@ -1,10 +1,10 @@
 # polterguy/magic
 
-⭐ 1,266 · C# · MIT · 推送 2026-12-26 · [GitHub](https://github.com/polterguy/magic) · [官网](https://hyperlambda.dev) · 个人维护
+⭐ 1,266 · C# · MIT · 推送 2026-12-27 · [GitHub](https://github.com/polterguy/magic) · [官网](https://hyperlambda.dev) · 个人维护
 
-**从自然语言生成全栈应用与 AI Agent 的低代码平台**
+**低代码平台：从自然语言生成全栈应用与 AI agent**
 
-基于 .NET 与 Hyperlambda 的开源低代码平台：将英文描述转为数据库、安全 REST API、业务逻辑与前端，全部运行在用户自有硬件上。内置 Dashboard 提供 Hyper IDE、SQL Studio、API/端点生成器、Web Designer、Chat Ops 等模块；Hyperlambda 以 AST 形式生成代码并按函数白名单做沙箱执行，配合 RBAC 控制调用权限。安装 MCP 插件后，平台端点可作为工具暴露给 MCP 客户端，并支持将网站爬取内容转为嵌入式聊天机器人的训练数据。MIT 许可，Docker 一键启动。
+基于 .NET 与 Hyperlambda 的开源低代码平台，用户用英文描述即可生成数据库、REST API、业务逻辑与前端。内置仪表盘提供 Hyper IDE、SQL Studio、Endpoint Generator、Web Designer 与 Chat Ops。安全机制包括 Hyperlambda 沙箱执行与 RBAC 函数白名单；MCP 插件可将所有端点暴露给 MCP 客户端。代码生成基于自研微调模型，生成 AST 而非文本以拒绝不存在的函数调用。Docker 一键启动，MIT 许可。
 
 ## 筛选速览
 
@@ -20,21 +20,21 @@
 
 ## 能力要点
 
-- 从自然语言生成数据库、REST API、业务逻辑与前端
-- MCP 插件将端点转为 Claude/Cursor/Codex 等客户端可调用的工具
-- Hyperlambda AST 级生成与执行层函数白名单沙箱
-- 基于 Gemma 微调模型的代码生成器，自报 401 项测试通过 79.2%
+- 自然语言生成全栈应用：数据库、安全 API 与前端
+- MCP 服务器将每个端点转为 agent 可调用的工具
+- Hyperlambda 沙箱执行与 RBAC 函数级白名单
+- 自研模型生成 AST，拒绝不存在的函数调用
 
 ## 适用场景
 
-- 为既有 MySQL/PostgreSQL/SQL Server 数据库快速生成 CRUD API
-- 构建可查询自有数据库、走自有 RBAC 的数据库驱动 AI Agent
-- 爬取网站内容生成可嵌入的自有内容聊天机器人
-- 粘贴 OpenAPI/Swagger 规范生成第三方 API 的包装端点
+- 用英文描述快速搭建 CRM、管理后台等业务系统
+- 为既有 MySQL/PostgreSQL 数据库生成 CRUD API
+- 爬取网站内容生成可嵌入的专属聊天机器人
+- 把第三方 OpenAPI 接口包装为 agent 工具
 
 ## 场景标签
 
-`代码生成` `聊天机器人` `Agent 框架` · 领域:Agent 开发
+`代码生成` `聊天机器人` · 领域:编码与开发
 
 ## 证据(README 行号)
 
@@ -56,4 +56,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-11-26 · 置信度 high · 依据 README sha `4d332ae4e9eb` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-27 · 置信度 high · 依据 README sha `657a45f55c94` · [字段定义](../../DATASET.md)*

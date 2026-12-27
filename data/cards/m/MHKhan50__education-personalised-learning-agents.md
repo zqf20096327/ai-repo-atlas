@@ -1,6 +1,6 @@
 # MHKhan50/education-personalised-learning-agents
 
-⭐ 6 · Python · NOASSERTION · 推送 2026-12-25 · [GitHub](https://github.com/MHKhan50/education-personalised-learning-agents) · 个人维护
+⭐ 8 · Python · NOASSERTION · 推送 2026-12-25 · [GitHub](https://github.com/MHKhan50/education-personalised-learning-agents) · 个人维护
 
 **基于学习者答题历史做个性化练习预测的研究代码**
 

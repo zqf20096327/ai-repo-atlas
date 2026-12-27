@@ -1,6 +1,6 @@
 # viettranx/emree-app
 
-⭐ 22 · Go · Apache-2.0 · 推送 2026-12-26 · [GitHub](https://github.com/viettranx/emree-app) · [官网](https://emree.app) · 个人维护 · 中文 README
+⭐ 36 · Go · Apache-2.0 · 推送 2026-12-27 · [GitHub](https://github.com/viettranx/emree-app) · [官网](https://emree.app) · 个人维护 · 中文 README
 
 **离线本地 AI 桌面应用：办公聊天/翻译/纪要/报表/图像生成**
 

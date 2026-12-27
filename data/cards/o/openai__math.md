@@ -1,10 +1,10 @@
 # openai/math
 
-⭐ 22,074 · Lean · Apache-2.0 · 推送 2026-12-20 · [GitHub](https://github.com/openai/math) · 组织维护
+⭐ 22,191 · Lean · Apache-2.0 · 推送 2026-12-27 · [GitHub](https://github.com/openai/math) · 组织维护
 
-**OpenAI 内部模型产出的数学论文与形式化证明合集**
+**OpenAI 内部模型产出的数学手稿与证明集合（764 篇）**
 
-收录由未发布内部模型产出的 756 篇数学手稿，组织为 381 个按数学学科分类的家族（含主结果、伴随论证、推论或另证）。仓库提供家族概述、手稿地图、preprints/ 目录下的 PDF 与源文件，以及 Lean 形式化目录与 Comparator 校验说明；约 42% 的主结果已 Lean 形式化，未形式化的结果可能存在问题。平均每个结果使用三小时该模型的推理算力，模型共被提出约 4,000 个问题。
+OpenAI 发布的数学手稿与配套证明材料仓库，内容由未发布的内部模型在开放研究问题评估中生成。集合含 764 篇手稿、382 个按数学学科分类的家族，约 42% 顶线结果已提供 Lean 形式化证明，不同结果处于不同验证阶段。preprints/ 目录提供 PDF、源文件与引用构建说明，并发布部分结果的推理摘要；平均每项结果消耗约 3 小时 ChatGPT Pro 思考算力。定位为原始研究数据而非成熟论文，版本修订保留公开历史。
 
 ## 筛选速览
 
@@ -25,25 +25,25 @@
 
 ## 能力要点
 
-- 756 篇手稿组织为 381 个按学科分类的家族
-- 约 42% 主结果附带 Lean 形式化证明
-- 发布部分结果的模型推理摘要（10 个家族）
-- 版本历史保留，修订以新版本记录
+- 764 篇手稿组织为 382 个按学科分类的家族
+- 约 42% 顶线结果附带 Lean 形式化证明
+- 发布 10 个家族的推理摘要
+- preprints/ 目录含 PDF、源文件与引用构建说明
 
 ## 适用场景
 
-- 查阅特定数学问题（如 π 无理性指数）的模型生成证明
-- 获取 Lean 形式化证明及其校验配置
-- 为个别手稿引用使用其 BibTeX
+- 查阅模型在开放数学问题上产出的证明材料
+- 为个别手稿获取 BibTeX 引用
+- 跟踪 Lean 形式化的更新与版本修订
 
 ## 场景标签
 
- · 领域:数学/科研数据集
+ · 领域:数学研究/知识资源
 
 ## 证据(README 行号)
 
 > L3: This repository contains mathematical manuscripts and supporting proof artifacts produced by an unnamed internal Ope
-> L16: The current catalogue contains 756 manuscripts organized into 381 families. A family groups related papers, which m
+> L16: The current catalogue contains 764 manuscripts organized into 382 families. A family groups related papers, which m
 > L21: - The Lean library and formalization catalogue describe the available formal proofs, their associated papers, and v
 
 ## 星数曲线
@@ -60,4 +60,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-20 · 置信度 high · 依据 README sha `603a6f0f655e` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-27 · 置信度 high · 依据 README sha `11623464dbc0` · [字段定义](../../DATASET.md)*

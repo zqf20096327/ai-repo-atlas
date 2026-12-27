@@ -1,6 +1,6 @@
 # anthony-maio/mnemos
 
-⭐ 33 · Python · MIT · 推送 2026-12-11 · [GitHub](https://github.com/anthony-maio/mnemos) · [官网](https://mnemos.making-minds.ai) · 个人维护
+⭐ 33 · Python · MIT · 推送 2026-12-27 · [GitHub](https://github.com/anthony-maio/mnemos) · [官网](https://mnemos.making-minds.ai) · 个人维护
 
 **给编码 agent 提供本地分区记忆的存储层**
 

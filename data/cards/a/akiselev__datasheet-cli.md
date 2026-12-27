@@ -1,6 +1,6 @@
 # akiselev/datasheet-cli
 
-⭐ 32 · Rust · GPL-3.0 · 推送 2026-11-28 · [GitHub](https://github.com/akiselev/datasheet-cli) · 个人维护
+⭐ 33 · Rust · GPL-3.0 · 推送 2026-11-28 · [GitHub](https://github.com/akiselev/datasheet-cli) · 个人维护
 
 **面向 LLM agent 与硬件工程师的元器件数据手册提取 CLI**
 

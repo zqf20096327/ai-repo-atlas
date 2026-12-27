@@ -1,6 +1,6 @@
 # Vela-Research/think-reason-learn
 
-⭐ 26 · Python · MIT · 推送 2026-12-18 · [GitHub](https://github.com/Vela-Research/think-reason-learn) · [官网](https://thinkreasonlearn.com/) · 组织维护
+⭐ 26 · Python · MIT · 推送 2026-12-27 · [GitHub](https://github.com/Vela-Research/think-reason-learn) · [官网](https://thinkreasonlearn.com/) · 组织维护
 
 **面向预测任务的决策库：用 LLM 推理给出可解释预测**
 

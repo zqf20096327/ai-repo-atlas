@@ -1,6 +1,6 @@
 # muandet-lab/ipml-course
 
-⭐ 151 · SCSS · MIT · 推送 2026-12-08 · [GitHub](https://github.com/muandet-lab/ipml-course) · 组织维护
+⭐ 151 · SCSS · MIT · 推送 2026-12-27 · [GitHub](https://github.com/muandet-lab/ipml-course) · 组织维护
 
 **不精确概率机器学习课程资料与课程网站仓库**
 

@@ -1,6 +1,6 @@
 # Mahakam-Moonlight-Studio/Kertomus
 
-⭐ 12 · TypeScript · MIT · 推送 2026-12-26 · [GitHub](https://github.com/Mahakam-Moonlight-Studio/Kertomus) · [官网](https://mahakam-moonlight-studio.github.io/Kertomus/) · 组织维护
+⭐ 13 · TypeScript · MIT · 推送 2026-12-27 · [GitHub](https://github.com/Mahakam-Moonlight-Studio/Kertomus) · [官网](https://mahakam-moonlight-studio.github.io/Kertomus/) · 组织维护
 
 **本地优先的 AI 写作工作室：聊天、故事圣经与段落找回**
 

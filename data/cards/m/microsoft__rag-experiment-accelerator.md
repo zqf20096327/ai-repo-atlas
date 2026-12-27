@@ -1,6 +1,6 @@
 # microsoft/rag-experiment-accelerator
 
-⭐ 321 · Python · NOASSERTION · 推送 2026-12-21 · [GitHub](https://github.com/microsoft/rag-experiment-accelerator) · [官网](https://github.com/microsoft/rag-experiment-accelerator) · 组织维护
+⭐ 322 · Python · NOASSERTION · 推送 2026-12-21 · [GitHub](https://github.com/microsoft/rag-experiment-accelerator) · [官网](https://github.com/microsoft/rag-experiment-accelerator) · 组织维护
 
 **加速基于 Azure AI Search 与 RAG 模式的实验与评测工具**
 

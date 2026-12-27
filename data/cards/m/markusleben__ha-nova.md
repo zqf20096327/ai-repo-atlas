@@ -1,6 +1,6 @@
 # markusleben/ha-nova
 
-⭐ 20 · Go · MIT · 推送 2026-12-22 · [GitHub](https://github.com/markusleben/ha-nova) · [官网](https://hanova.app) · 个人维护
+⭐ 20 · Go · MIT · 推送 2026-12-26 · [GitHub](https://github.com/markusleben/ha-nova) · [官网](https://hanova.app) · 个人维护
 
 **让 Claude/ChatGPT 等 AI 安全操控 Home Assistant 的桥接工具**
 

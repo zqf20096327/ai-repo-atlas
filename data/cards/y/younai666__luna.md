@@ -1,6 +1,6 @@
 # younai666/luna
 
-⭐ 11 · Rust · GPL-3.0 · 推送 2026-12-25 · [GitHub](https://github.com/younai666/luna) · [官网](https://github.com/younai666/luna/releases/latest) · 个人维护 · 中文 README
+⭐ 11 · Rust · GPL-3.0 · 推送 2026-12-27 · [GitHub](https://github.com/younai666/luna) · [官网](https://github.com/younai666/luna/releases/latest) · 个人维护 · 中文 README
 
 **安卓开源 AI 角色聊天应用：私聊、群聊、语音通话与本地记忆**
 

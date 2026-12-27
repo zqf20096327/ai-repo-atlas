@@ -1,10 +1,10 @@
 # emonney/QuickApp
 
-⭐ 1,352 · TypeScript · MIT · 推送 2026-12-25 · [GitHub](https://github.com/emonney/QuickApp) · [官网](https://www.ebenmonney.com/quickapp) · 个人维护
+⭐ 1,352 · TypeScript · MIT · 推送 2026-12-26 · [GitHub](https://github.com/emonney/QuickApp) · [官网](https://www.ebenmonney.com/quickapp) · 个人维护
 
-**给用 AI 工具开发的 Angular/.NET 项目提供安全的全栈脚手架**
+**给开发者提供可被 AI 工具安全扩展的全栈项目基础架构**
 
-Angular 22 + ASP.NET Core 10 的项目模板，预置 JWT 认证（OpenIddict/OAuth2）、用户与角色管理、权限授权、错误处理与日志等基础功能，并提供 ai-rules/AI_RULES.md 规则文件与示例代码供 AI 工具在提示词中引用。README 定位的使用方式是：先克隆模板，再由 ChatGPT、Copilot、Claude、Cursor 等 AI 工具按既有模式补全功能。运行需 .NET 10 SDK、Node.js 与 SQL Server；另有 Visual Studio 模板安装方式，并宣布后继项目 NetForge。
+Angular 22 + ASP.NET Core 10 的全栈项目模板，预置 OpenIddict/OAuth2 JWT 认证、基于角色与权限的授权、用户/角色管理界面、集中式错误处理与 EF Core 迁移等基础能力。其定位是让 ChatGPT、Copilot、Claude、Cursor 等 AI 编码工具在既有约束内填充业务功能：提供 ai-rules/AI_RULES.md 规则文件、BaseEntity/BaseApiController 等显式模式供提示词引用。限制：仅支持 SQL Server，Visual Studio 2022 无法构建。
 
 ## 筛选速览
 
@@ -20,16 +20,16 @@ Angular 22 + ASP.NET Core 10 的项目模板，预置 JWT 认证（OpenIddict/OA
 
 ## 能力要点
 
-- 预置 OpenIddict/OAuth2 JWT 认证、刷新令牌与角色权限管理
+- 预置 OpenIddict/OAuth2 JWT 认证与刷新令牌处理
+- 完整用户/角色管理 UI 与基于策略的授权
 - 提供 ai-rules/AI_RULES.md 规则文件供 AI 提示词引用
-- BaseEntity/BaseApiController 等固定模式与目录约定
-- 提供 Visual Studio Marketplace 模板（VSIX）安装方式
+- git clone 与 Visual Studio 模板两种安装方式
 
 ## 适用场景
 
-- 用 AI 工具开发全栈项目时复用现成的认证与授权实现
-- 团队需要统一的项目结构与授权策略模式
-- 让 AI 按既有 CRUD 模式新增实体与界面
+- 用 AI 工具加速全栈开发但需预置认证与授权逻辑
+- 团队项目需要统一的架构约束与代码结构
+- 让 AI 在既有模式内填充 CRUD 与业务功能
 
 ## 场景标签
 
@@ -37,8 +37,9 @@ Angular 22 + ASP.NET Core 10 的项目模板，预置 JWT 认证（OpenIddict/OA
 
 ## 证据(README 行号)
 
+> L8: **A hardened full-stack foundation designed to be safely extended by AI.**
 > L10: QuickApp is an opinionated Angular 22 + ASP.NET Core 10 starter that solves the *boring, fragile, and security-sens
-> L153: ## Installation
+> L136: - ✅ Guardrails instead of scaffolding
 
 ## 星数曲线
 
@@ -54,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-26 · 置信度 high · 依据 README sha `0abc918498dc` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-27 · 置信度 high · 依据 README sha `83bf4a55ff32` · [字段定义](../../DATASET.md)*

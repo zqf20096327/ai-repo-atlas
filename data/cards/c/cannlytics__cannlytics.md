@@ -1,6 +1,6 @@
 # cannlytics/cannlytics
 
-⭐ 85 · Python · MIT · 推送 2026-11-14 · [GitHub](https://github.com/cannlytics/cannlytics) · [官网](https://cannlytics.com) · 组织维护
+⭐ 86 · Python · MIT · 推送 2026-11-14 · [GitHub](https://github.com/cannlytics/cannlytics) · [官网](https://cannlytics.com) · 组织维护
 
 **大麻行业数据分析 Python 库：COA 解析、实验室结果与 Metrc 合规数据**
 

@@ -1,6 +1,6 @@
 # personamanagmentlayer/pcl
 
-⭐ 48 · TypeScript · Apache-2.0 · 推送 2026-12-23 · [GitHub](https://github.com/personamanagmentlayer/pcl) · [官网](https://pclang.org) · 组织维护
+⭐ 47 · TypeScript · Apache-2.0 · 推送 2026-12-23 · [GitHub](https://github.com/personamanagmentlayer/pcl) · [官网](https://pclang.org) · 组织维护
 
 **声明式 .pcl 语言：为应用中 LLM persona 编排提供治理与运行时**
 

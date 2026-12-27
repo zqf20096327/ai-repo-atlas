@@ -1,10 +1,10 @@
 # gufo-org/gufo
 
-⭐ 1,788 · C++ · MIT · 推送 2026-12-26 · [GitHub](https://github.com/gufo-org/gufo) · [官网](https://gufo.blog) · 组织维护
+⭐ 1,821 · C++ · MIT · 推送 2026-12-27 · [GitHub](https://github.com/gufo-org/gufo) · [官网](https://gufo.blog) · 组织维护
 
-**面向 AMD Ryzen AI 统一内存设备的开源推理引擎**
+**AMD Ryzen AI 硬件的本地推理引擎，单二进制提供多种模型 API**
 
-为带统一内存的 AMD Ryzen AI 机器（Strix Halo/Gorgon Halo/Strix Point/Gorgon Point，32–192 GiB）提供的单二进制推理引擎，以 OpenAI 兼容 API 提供文本、嵌入、重排序、语音识别与合成、图像、视频与音乐模型服务。按模型类别与槽位管理（每槽至多两个模型），内核针对 RDNA 3.5 调优，缓存面向 coding agents 的长对话重发场景，支持扩展安装第三方模型，两台机器可经 USB4 联合运行大模型。运行于 Linux 与 Windows。
+面向带统一内存的 AMD Ryzen AI 机器（Strix Halo、Gorgon Halo、Strix Point、Gorgon Point，32–192 GiB）的推理引擎：单一二进制内运行文本、视觉、嵌入、重排、语音识别与合成、图像、视频、音乐模型，通过 OpenAI 兼容 API 对外服务。内核针对 RDNA 3.5 调优，按类别/槽位管理模型（每槽至多两个），为编码 Agent 的长对话提供缓存，扩展机制可接入自选模型，还支持双机 USB4 跨机运行大模型。通过 Podman 容器快速启动，也提供 Debian/Arch 包、Nix、源码构建与 Windows 原生运行。
 
 ## 筛选速览
 
@@ -20,16 +20,16 @@
 
 ## 能力要点
 
-- 单二进制提供文本/嵌入/语音/图像/视频/音乐模型的 OpenAI 兼容 API
-- 内核针对 RDNA 3.5 统一内存 APU 编写与调优
-- 面向 coding agents 长对话的缓存机制，支持扩展注册表安装模型
-- 支持两台机器经 USB4 联合运行单一大模型
+- 单一二进制服务语言、嵌入、重排、语音、图像、视频、音乐模型
+- OpenAI 兼容 API，兼容 Open WebUI、OpenAI SDK、Codex 等
+- 面向编码 Agent 的长对话缓存与扩展机制
+- 模型逐个对照原始输出做质量校验，附质量报告
 
 ## 适用场景
 
-- 在 Strix Halo 等本地设备上托管多种模态的模型服务
-- 为 coding agents 提供本地 OpenAI 兼容推理后端
-- 按机器内存选择可容纳的模型类别并组合 companion 模型
+- 在 Strix Halo 等本地机器上离线运行大模型
+- 为本地部署的编码 Agent 提供缓存加速的推理服务
+- 用一台设备同时跑文本与语音/图像伴随模型
 
 ## 场景标签
 
@@ -38,8 +38,8 @@
 ## 证据(README 行号)
 
 > L14: Gufo is an open-source inference engine for AMD Ryzen AI machines with
+> L17: recognition, speech synthesis, image, video and music models over
 > L18: OpenAI-compatible APIs, from a single binary with kernels tuned
-> L115: Any OpenAI client works with the base URL `http://localhost:8080/v1`: Open
 
 ## 星数曲线
 
@@ -55,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-26 · 置信度 high · 依据 README sha `3938dd697013` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-27 · 置信度 high · 依据 README sha `fbf99bd5c3c0` · [字段定义](../../DATASET.md)*

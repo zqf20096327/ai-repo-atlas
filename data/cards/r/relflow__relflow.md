@@ -1,6 +1,6 @@
 # relflow/relflow
 
-⭐ 31 · Python · Apache-2.0 · 推送 2026-12-22 · [GitHub](https://github.com/relflow/relflow) · [官网](http://relflow.ai) · 组织维护
+⭐ 31 · Python · Apache-2.0 · 推送 2026-12-27 · [GitHub](https://github.com/relflow/relflow) · [官网](http://relflow.ai) · 组织维护
 
 **面向预测任务的关系型/嵌套数据预测建模框架**
 

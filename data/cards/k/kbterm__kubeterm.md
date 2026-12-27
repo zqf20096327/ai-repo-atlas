@@ -1,6 +1,6 @@
 # kbterm/kubeterm
 
-⭐ 234 · 推送 2026-12-26 · [GitHub](https://github.com/kbterm/kubeterm) · [官网](https://www.kubeterm.com) · 组织维护
+⭐ 234 · 推送 2026-12-27 · [GitHub](https://github.com/kbterm/kubeterm) · [官网](https://www.kubeterm.com) · 组织维护
 
 **桌面与移动端 Kubernetes 图形管理工具，内置运维 AI 助手**
 

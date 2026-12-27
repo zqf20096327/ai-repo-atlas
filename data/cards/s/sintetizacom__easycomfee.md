@@ -1,6 +1,6 @@
 # sintetizacom/easycomfee
 
-⭐ 28 · Python · MIT · 推送 2026-12-25 · [GitHub](https://github.com/sintetizacom/easycomfee) · 组织维护
+⭐ 29 · Python · MIT · 推送 2026-12-25 · [GitHub](https://github.com/sintetizacom/easycomfee) · 组织维护
 
 **面向创作者的 ComfyUI 一站式生成工作室：图/视频/音乐/配音**
 

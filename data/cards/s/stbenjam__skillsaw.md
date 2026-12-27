@@ -1,6 +1,6 @@
 # stbenjam/skillsaw
 
-⭐ 80 · Python · Apache-2.0 · 推送 2026-12-23 · [GitHub](https://github.com/stbenjam/skillsaw) · [官网](https://skillsaw.org/) · 个人维护
+⭐ 82 · Python · Apache-2.0 · 推送 2026-12-27 · [GitHub](https://github.com/stbenjam/skillsaw) · [官网](https://skillsaw.org/) · 个人维护
 
 **为 AI 编码 agent 的配置文件做 lint 检查的工具**
 

@@ -1,6 +1,6 @@
 # yzsind/wodenbase
 
-⭐ 563 · Rust · NOASSERTION · 推送 2026-12-26 · [GitHub](https://github.com/yzsind/wodenbase) · 个人维护 · 中文 README
+⭐ 566 · Rust · NOASSERTION · 推送 2026-12-27 · [GitHub](https://github.com/yzsind/wodenbase) · 个人维护 · 中文 README
 
 **兼容 MySQL 的 HTAP 数据库，为 AI agent 提供原生检索**
 

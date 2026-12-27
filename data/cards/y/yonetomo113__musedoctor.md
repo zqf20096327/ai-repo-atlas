@@ -1,6 +1,6 @@
 # yonetomo113/musedoctor
 
-⭐ 3 · Python · MIT · 推送 2026-12-20 · [GitHub](https://github.com/yonetomo113/musedoctor) · 个人维护 · 中文 README
+⭐ 5 · Python · MIT · 推送 2026-12-27 · [GitHub](https://github.com/yonetomo113/musedoctor) · 个人维护 · 中文 README
 
 **维护文件式 AI agent 记忆库的 Python CLI：预算检查与溢出搬迁**
 

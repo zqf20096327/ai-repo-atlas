@@ -1,10 +1,10 @@
 # bghira/SimpleTuner
 
-⭐ 2,973 · Python · AGPL-3.0 · 推送 2026-12-26 · [GitHub](https://github.com/bghira/SimpleTuner) · 个人维护
+⭐ 2,978 · Python · AGPL-3.0 · 推送 2026-12-27 · [GitHub](https://github.com/bghira/SimpleTuner) · 个人维护
 
-**面向图像/视频/音频扩散模型的微调训练套件**
+**图像/视频/音频扩散模型微调训练套件**
 
-SimpleTuner 是一个用于微调扩散与自回归生成模型的训练套件，覆盖图像、视频、音频三类模态及 LLM 文本继续预训练。提供 Web UI、CLI 与 API 三种操作入口，支持多 GPU/多节点分布式训练、DeepSpeed 与 FSDP2 分片、嵌入缓存、宽高比分桶、LoRA/LyCORIS 训练，并内置多用户企业功能（worker 编排、SSO、RBAC、配额、审批流）。多数模型可在 24G 显存训练，部分经优化可降至 16G。
+SimpleTuner 是面向扩散与自回归生成模型的训练工具，覆盖图像、视频、音频模态，并支持 LLM（如 Qwen4）的继续预训练与微调。提供 Web UI、CLI 与 API 三种操作界面，内置多 GPU/多节点分布式训练、嵌入缓存、宽高比分桶、LoRA/LyCORIS 训练、DeepSpeed 与 FSDP2 集成，以及含工作节点编排、SSO、RBAC、配额与审批流的多用户平台。多数模型可在 24G 显存 GPU 上训练。
 
 ## 筛选速览
 
@@ -20,26 +20,26 @@ SimpleTuner 是一个用于微调扩散与自回归生成模型的训练套件�
 
 ## 能力要点
 
-- 统一 Web UI/CLI/API 支持扩散与自回归训练，覆盖图像/视频/音频多模态
-- 多 GPU 与多节点分布式训练，DeepSpeed/FSDP2 优化器状态卸载与分片
-- 磁盘缓存嵌入、宽高比分桶、LoRA/LyCORIS 与概念滑块训练
-- 多用户平台功能：worker 编排、SSO/LDAP/OIDC、RBAC、配额与审批流
+- 统一 Web UI/CLI/API 管理图像、视频、音频生成模型训练
+- 多 GPU/多节点分布式训练与 DeepSpeed、FSDP2 分片集成
+- 支持 LoRA/LyCORIS、TREAD、AnyFlow 蒸馏等训练技术
+- 内置多用户训练平台：RBAC、配额、审批流与审计日志
 
 ## 适用场景
 
-- 微调 Flux、SDXL、Qwen Image 等图像生成模型
-- 训练 Wan Video、LTX Video 等视频生成模型
-- 在本地 GPU 上做 ACE-Step 文生音乐等音频模型训练
-- 团队/企业内搭建多用户训练平台与配额管理
+- 在自己的 GPU 或云算力上微调 Flux、SDXL、Wan Video 等模型
+- 为数据集批量生成标注（通过 CaptionFlow 集成）
+- 团队内搭建带配额与审批的训练平台
+- 在消费级 16-24G 显存设备上做 LoRA 训练
 
 ## 场景标签
 
-`微调` · 领域:训练与推理
+`微调` `模型训练` · 领域:训练与推理
 
 ## 证据(README 行号)
 
+> L5: Train large language models (LLMs) such as Qwen4 alongside image, video and audio models with **SimpleTuner**.
 > L34: SimpleTuner supports diffusion and autoregressive training through the same WebUI, CLI and API.
-> L39: - **Multi-modal training** - Unified pipeline for **Image, Video, and Audio** generative models
 > L41: - **Multi-GPU and multi-node training** — SimpleTuner charges no fee for distributed training. You supply the hardw
 
 ## 星数曲线
@@ -56,4 +56,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-21 · 置信度 high · 依据 README sha `40d010a372f2` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-27 · 置信度 high · 依据 README sha `7d6037ad0c67` · [字段定义](../../DATASET.md)*

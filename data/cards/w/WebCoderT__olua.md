@@ -1,6 +1,6 @@
 # WebCoderT/olua
 
-⭐ 34 · TypeScript · MIT · 推送 2026-12-25 · [GitHub](https://github.com/WebCoderT/olua) · [官网](http://yimw.cn) · 个人维护 · 中文 README
+⭐ 34 · TypeScript · MIT · 推送 2026-12-27 · [GitHub](https://github.com/WebCoderT/olua) · [官网](http://yimw.cn) · 个人维护 · 中文 README
 
 **可自建的 2D 传奇类 MMO 网游，全代码由 AI 编写**
 

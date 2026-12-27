@@ -1,6 +1,6 @@
 # KevinXC5/plume
 
-⭐ 18 · Go · GPL-3.0 · 推送 2026-12-26 · [GitHub](https://github.com/KevinXC5/plume) · [官网](https://kevinxc5.github.io/plume-site/) · 个人维护 · 中文 README
+⭐ 18 · Go · GPL-3.0 · 推送 2026-12-27 · [GitHub](https://github.com/KevinXC5/plume) · [官网](https://kevinxc5.github.io/plume-site/) · 个人维护 · 中文 README
 
 **面向个人用户的纯 Go 原生桌面邮件客户端，内置 AI 摘要**
 

@@ -1,6 +1,6 @@
 # friedrichor/WebTestBench
 
-⭐ 13 · Apache-2.0 · 推送 2026-12-26 · [GitHub](https://github.com/friedrichor/WebTestBench) · [官网](https://friedrichor.github.io/WebTestBench/) · 个人维护
+⭐ 13 · Apache-2.0 · 推送 2026-12-27 · [GitHub](https://github.com/friedrichor/WebTestBench) · [官网](https://friedrichor.github.io/WebTestBench/) · 个人维护
 
 **评估 LLM agent 能否完成端到端 Web 测试的基准**
 

@@ -1,6 +1,6 @@
 # future-agi/cookbooks
 
-⭐ 29 · Python · Apache-2.0 · 推送 2026-12-13 · [GitHub](https://github.com/future-agi/cookbooks) · [官网](https://app.futureagi.com) · 组织维护
+⭐ 30 · Python · Apache-2.0 · 推送 2026-12-13 · [GitHub](https://github.com/future-agi/cookbooks) · [官网](https://app.futureagi.com) · 组织维护
 
 **Future AGI 技术栈的示例项目集，覆盖 AI 应用开发与评测**
 

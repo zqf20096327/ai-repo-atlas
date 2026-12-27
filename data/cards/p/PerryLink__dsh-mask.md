@@ -1,6 +1,6 @@
 # PerryLink/dsh-mask
 
-⭐ 22 · JavaScript · Apache-2.0 · 推送 2026-12-26 · [GitHub](https://github.com/PerryLink/dsh-mask) · [官网](https://www.npmjs.com/package/dsh-mask) · 个人维护 · 中文 README
+⭐ 23 · JavaScript · Apache-2.0 · 推送 2026-12-27 · [GitHub](https://github.com/PerryLink/dsh-mask) · [官网](https://www.npmjs.com/package/dsh-mask) · 个人维护 · 中文 README
 
 **面向 DeepSeek Harness 的 PII 脱敏插件：进模型前遮蔽、显示层还原**
 

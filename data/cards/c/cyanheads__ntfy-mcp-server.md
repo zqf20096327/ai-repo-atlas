@@ -1,6 +1,6 @@
 # cyanheads/ntfy-mcp-server
 
-⭐ 29 · TypeScript · Apache-2.0 · 推送 2026-12-16 · [GitHub](https://github.com/cyanheads/ntfy-mcp-server) · [官网](https://www.npmjs.com/package/ntfy-mcp-server) · 个人维护
+⭐ 30 · TypeScript · Apache-2.0 · 推送 2026-12-16 · [GitHub](https://github.com/cyanheads/ntfy-mcp-server) · [官网](https://www.npmjs.com/package/ntfy-mcp-server) · 个人维护
 
 **让 MCP 客户端发送与管理 ntfy 推送通知的服务器**
 

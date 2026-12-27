@@ -1,6 +1,6 @@
 # voicetestdev/voicetest
 
-⭐ 42 · Python · Apache-2.0 · 推送 2026-12-10 · [GitHub](https://github.com/voicetestdev/voicetest) · [官网](https://voicetest.dev) · 组织维护
+⭐ 42 · Python · Apache-2.0 · 推送 2026-12-27 · [GitHub](https://github.com/voicetestdev/voicetest) · [官网](https://voicetest.dev) · 组织维护
 
 **语音 agent 工作流的开源测试工具**
 

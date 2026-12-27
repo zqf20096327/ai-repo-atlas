@@ -1,6 +1,6 @@
 # geekjourneyx/agora
 
-⭐ 174 · MIT · 推送 2026-04-09 · [GitHub](https://github.com/geekjourneyx/agora) · 个人维护 · 中文 README
+⭐ 173 · MIT · 推送 2026-04-09 · [GitHub](https://github.com/geekjourneyx/agora) · 个人维护 · 中文 README
 
 **面向 Claude Code 的多 Agent 审议技能集，31 位思想家辩证决策**
 

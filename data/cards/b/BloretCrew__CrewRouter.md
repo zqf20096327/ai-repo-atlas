@@ -1,6 +1,6 @@
 # BloretCrew/CrewRouter
 
-⭐ 36 · JavaScript · GPL-3.0 · 推送 2026-12-26 · [GitHub](https://github.com/BloretCrew/CrewRouter) · [官网](https://crewrouter.bloret.net) · 组织维护 · 中文 README
+⭐ 36 · JavaScript · GPL-3.0 · 推送 2026-12-27 · [GitHub](https://github.com/BloretCrew/CrewRouter) · [官网](https://crewrouter.bloret.net) · 组织维护 · 中文 README
 
 **面向团队的 AI 模型 API 网关：统一接入并转发多种上游提供商**
 

@@ -1,6 +1,6 @@
 # BlackMixture/Mix-Studio
 
-⭐ 312 · JavaScript · GPL-3.0 · 推送 2026-12-25 · [GitHub](https://github.com/BlackMixture/Mix-Studio) · [官网](https://blackmixture.com) · 组织维护
+⭐ 314 · JavaScript · GPL-3.0 · 推送 2026-12-25 · [GitHub](https://github.com/BlackMixture/Mix-Studio) · [官网](https://blackmixture.com) · 组织维护
 
 **给 ComfyUI 用户的图形化图像视频生成工作区**
 

@@ -1,6 +1,6 @@
 # OriginTrail/dkg
 
-⭐ 141 · TypeScript · Apache-2.0 · 推送 2026-12-26 · [GitHub](https://github.com/OriginTrail/dkg) · [官网](https://origintrail.io) · 组织维护
+⭐ 141 · TypeScript · Apache-2.0 · 推送 2026-12-27 · [GitHub](https://github.com/OriginTrail/dkg) · [官网](https://origintrail.io) · 组织维护
 
 **给 AI agent 提供可共享、可验证的知识图谱记忆的节点软件**
 

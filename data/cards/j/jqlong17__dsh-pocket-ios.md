@@ -1,6 +1,6 @@
 # jqlong17/dsh-pocket-ios
 
-⭐ 10 · Swift · MIT · 推送 2026-12-25 · [GitHub](https://github.com/jqlong17/dsh-pocket-ios) · [官网](https://pobbot.com) · 个人维护 · 中文 README
+⭐ 10 · Swift · MIT · 推送 2026-12-26 · [GitHub](https://github.com/jqlong17/dsh-pocket-ios) · [官网](https://pobbot.com) · 个人维护 · 中文 README
 
 **iOS 客户端+桥接插件：手机远程查看与操控本机 AI 编程 Agent**
 

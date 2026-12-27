@@ -1,6 +1,6 @@
 # Surya-Hariharan/Velune-CLI
 
-⭐ 18 · Python · Apache-2.0 · 推送 2026-12-26 · [GitHub](https://github.com/Surya-Hariharan/Velune-CLI) · [官网](https://velune-cli.vercel.app/) · 个人维护
+⭐ 18 · Python · Apache-2.0 · 推送 2026-12-27 · [GitHub](https://github.com/Surya-Hariharan/Velune-CLI) · [官网](https://velune-cli.vercel.app/) · 个人维护
 
 **终端里的本地优先 AI 编码 agent，支持本地与云端模型**
 

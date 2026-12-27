@@ -1,6 +1,6 @@
 # snomiao/agent-yes
 
-⭐ 35 · TypeScript · MIT · 推送 2026-12-26 · [GitHub](https://github.com/snomiao/agent-yes) · [官网](https://agent-yes.com) · 个人维护
+⭐ 35 · TypeScript · MIT · 推送 2026-12-27 · [GitHub](https://github.com/snomiao/agent-yes) · [官网](https://agent-yes.com) · 个人维护
 
 **驱动 Claude Code、Codex 等 CLI agent 的元管理工具**
 

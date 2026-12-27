@@ -1,6 +1,6 @@
 # NEXTINDIE/DeepSeek-Harness-for-VS-Code
 
-⭐ 15 · JavaScript · NOASSERTION · 推送 2026-11-14 · [GitHub](https://github.com/NEXTINDIE/DeepSeek-Harness-for-VS-Code) · 个人维护 · 中文 README
+⭐ 15 · JavaScript · NOASSERTION · 推送 2026-12-27 · [GitHub](https://github.com/NEXTINDIE/DeepSeek-Harness-for-VS-Code) · 个人维护 · 中文 README
 
 **在 VS Code 中接入 DeepSeek Harness（dsh）的扩展客户端**
 

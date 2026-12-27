@@ -1,6 +1,6 @@
 # SamsSide/Durhack-2026
 
-⭐ 3 · TypeScript · 推送 2026-11-15 · [GitHub](https://github.com/SamsSide/Durhack-2026) · 组织维护
+⭐ — · [GitHub]() · 组织维护
 
 ** hackathon 项目：一句话生成 AI 国家自治的 3D 行星模拟**
 

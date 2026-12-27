@@ -1,6 +1,6 @@
 # synheart-ai/sovittu
 
-⭐ 3 · Python · Apache-2.0 · 推送 2026-12-26 · [GitHub](https://github.com/synheart-ai/sovittu) · [官网](https://pypi.org/project/sovittu/) · 个人维护
+⭐ 3 · Python · Apache-2.0 · 推送 2026-12-27 · [GitHub](https://github.com/synheart-ai/sovittu) · [官网](https://pypi.org/project/sovittu/) · 个人维护
 
 **从团队对话中提取决策与承诺并溯源记录的本地 CLI**
 

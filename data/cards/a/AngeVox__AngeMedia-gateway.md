@@ -1,6 +1,6 @@
 # AngeVox/AngeMedia-gateway
 
-⭐ 11 · Python · Apache-2.0 · 推送 2026-12-02 · [GitHub](https://github.com/AngeVox/AngeMedia-gateway) · [官网](https://angehub.com/media/) · 个人维护 · 中文 README
+⭐ 11 · Python · Apache-2.0 · 推送 2026-12-27 · [GitHub](https://github.com/AngeVox/AngeMedia-gateway) · [官网](https://angehub.com/media/) · 个人维护 · 中文 README
 
 **为 AI Agent 提供兼容 OpenAI 的图像/视频生成网关**
 

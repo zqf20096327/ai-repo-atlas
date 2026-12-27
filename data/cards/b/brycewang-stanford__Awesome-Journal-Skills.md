@@ -1,10 +1,10 @@
 # brycewang-stanford/Awesome-Journal-Skills
 
-⭐ 1,613 · Stata · MIT · 推送 2026-12-02 · [GitHub](https://github.com/brycewang-stanford/Awesome-Journal-Skills) · [官网](https://www.copaper.ai) · 组织维护 · 中文 README
+⭐ 1,615 · Stata · MIT · 推送 2026-12-27 · [GitHub](https://github.com/brycewang-stanford/Awesome-Journal-Skills) · [官网](https://www.copaper.ai) · 组织维护 · 中文 README
 
-**为科研者提供按期刊定制的 Claude Code 技能包索引（300 包/744 刊）**
+**面向科研作者的按刊定制投稿前检查与审稿模拟技能包索引**
 
-由斯坦福 REAP 与 CoPaper.AI 维护的按期刊组织的 Agent Skill 包索引：共 300 个 pack、4166 个 skill，覆盖 744 个期刊与会议，横跨经管、社科、医学、计算机等 11 个学科板块。每个 pack 针对单一期刊沉淀格式规范、审稿标准与投稿流程，覆盖选题、识别策略、表格规范到审稿回复。安装方式为 Claude Code 插件 marketplace，另附确定性预检脚本（tools/preflight.py）与选刊检索脚本（tools/match_venues.py），后者基于 1738 篇论文的 gold set 评测并公开结果。
+由 Stanford REAP 团队维护的期刊技能包聚合仓库：为 758 本期刊与会议提供 303 个 pack、4202 个 skill，覆盖选题、识别策略、表格规范、复制包准备与审稿回复等环节。通过 Claude Code 的 plugin marketplace 命令安装，附带确定性预检脚本（python3 tools/preflight.py）检查篇幅、匿名、引用对应等；选刊路由由 tools/match_venues.py 完成，公开了 1739 篇论文 gold set 上的 recall@10 评测结果。深度包含 9-13 个 skill，广度合集为每刊一个轻量 skill 加 router。
 
 ## 筛选速览
 
@@ -20,16 +20,16 @@
 
 ## 能力要点
 
-- 300 个 pack / 4166 个 skill 覆盖 744 个期刊与会议
-- 投稿前确定性预检脚本检查篇幅、匿名、引用、图表等项
-- 选刊检索命令给出 reach/match/safe 三档投递阶梯
-- 中文期刊（经济研究、管理世界等）与英文顶刊均收录
+- 覆盖 758 个期刊/会议 venue、303 个 pack、4202 个 skill，按 11 个学科板块组织
+- 确定性预检脚本检查篇幅、匿名、声明、引用对应、图表与残留问题
+- 选刊路由工具按 reach/match/safe 三档输出投稿阶梯并公开评测结果
+- 通过 /plugin marketplace add 一条命令添加为插件源
 
 ## 适用场景
 
-- 为准备投稿的论文做投稿前机检与打分
-- 不确定投哪本期刊时获取选刊建议与排序
-- 按目标期刊的格式与审稿文化打磨稿件并起草回复
+- 投稿前按目标期刊规则逐项检查稿件的格式与合规问题
+- 模拟目标期刊的审稿意见并打磨回复信
+- 根据标题和摘要从索引中筛选候选投稿期刊顺序
 
 ## 场景标签
 
@@ -37,7 +37,7 @@
 
 ## 证据(README 行号)
 
-> L3:  Awesome Journal Skills (AJS)：4166 个 Agent Skill、300 个 Pack、744 个期刊与会议 venue
+> L3:  Awesome Journal Skills (AJS)：4202 个 Agent Skill、303 个 Pack、758 个期刊与会议 venue
 > L302: 按**期刊与会议**组织的 Agent Skill 包索引——每个 skill 覆盖论文生命周期的一个环节：选题、定位核心进展、识别策略、表格与图件规范、复制包 / 数据可得性准备、投稿与修改回复。收录范围横跨以下 **11 个
 
 ## 星数曲线
@@ -54,4 +54,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-11-29 · 置信度 high · 依据 README sha `df78bfadbe6e` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-27 · 置信度 high · 依据 README sha `0697f4a926e1` · [字段定义](../../DATASET.md)*

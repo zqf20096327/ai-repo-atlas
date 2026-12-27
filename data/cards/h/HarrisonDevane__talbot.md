@@ -1,6 +1,6 @@
 # HarrisonDevane/talbot
 
-⭐ 5 · C++ · MIT · 推送 2026-11-26 · [GitHub](https://github.com/HarrisonDevane/talbot) · [官网](https://harrisondevane.github.io/talbot/) · 个人维护
+⭐ 6 · C++ · MIT · 推送 2026-11-26 · [GitHub](https://github.com/HarrisonDevane/talbot) · [官网](https://harrisondevane.github.io/talbot/) · 个人维护
 
 **单张消费级 GPU 从零训练的 AlphaZero 风格国际象棋引擎**
 

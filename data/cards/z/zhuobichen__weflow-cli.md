@@ -1,6 +1,6 @@
 # zhuobichen/weflow-cli
 
-⭐ 349 · Python · MIT · 推送 2026-12-26 · [GitHub](https://github.com/zhuobichen/weflow-cli) · 个人维护 · 中文 README
+⭐ 352 · Python · MIT · 推送 2026-12-27 · [GitHub](https://github.com/zhuobichen/weflow-cli) · 个人维护 · 中文 README
 
 **给微信重度用户：本机查询导出聊天记录并接 AI**
 

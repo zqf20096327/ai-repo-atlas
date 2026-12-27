@@ -1,6 +1,6 @@
 # HarinezumIgel/RAG-LCC
 
-⭐ 38 · Python · MIT · 推送 2026-12-24 · [GitHub](https://github.com/HarinezumIgel/RAG-LCC) · [官网](https://harinezumigel.github.io/RAG-LCC/) · 个人维护
+⭐ 38 · Python · MIT · 推送 2026-12-26 · [GitHub](https://github.com/HarinezumIgel/RAG-LCC) · [官网](https://harinezumigel.github.io/RAG-LCC/) · 个人维护
 
 **本地 RAG 实验场：调试检索质量、置信度与过滤链**
 

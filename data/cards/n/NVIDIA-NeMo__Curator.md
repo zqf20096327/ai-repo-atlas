@@ -1,6 +1,6 @@
 # NVIDIA-NeMo/Curator
 
-⭐ 1,918 · Python · Apache-2.0 · 推送 2026-12-23 · [GitHub](https://github.com/NVIDIA-NeMo/Curator) · 组织维护
+⭐ 1,973 · Python · Apache-2.0 · 推送 2026-12-23 · [GitHub](https://github.com/NVIDIA-NeMo/Curator) · 组织维护
 
 **给 ML 工程师与数据团队的 GPU 加速 LLM 训练数据清洗流水线工具包**
 

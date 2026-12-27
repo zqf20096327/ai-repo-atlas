@@ -1,6 +1,6 @@
 # zou172866/Antigravity-agy-cmd
 
-⭐ 100 · JavaScript · MIT · 推送 2026-12-26 · [GitHub](https://github.com/zou172866/Antigravity-agy-cmd) · 个人维护 · 中文 README
+⭐ 102 · JavaScript · MIT · 推送 2026-12-27 · [GitHub](https://github.com/zou172866/Antigravity-agy-cmd) · 个人维护 · 中文 README
 
 **Antigravity 编码 agent 的护栏与自动路由插件**
 

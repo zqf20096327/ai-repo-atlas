@@ -1,6 +1,6 @@
 # duliangkuan/raise-an-ai
 
-⭐ 57 · JavaScript · MIT · 推送 2026-11-03 · [GitHub](https://github.com/duliangkuan/raise-an-ai) · [官网](https://raiseai.dufengyun.xyz) · 个人维护 · 中文 README
+⭐ 59 · JavaScript · MIT · 推送 2026-11-03 · [GitHub](https://github.com/duliangkuan/raise-an-ai) · [官网](https://raiseai.dufengyun.xyz) · 个人维护 · 中文 README
 
 **面向个人用户的本地养鲸鱼娘平台：自备模型、B站探索与飞书互动**
 

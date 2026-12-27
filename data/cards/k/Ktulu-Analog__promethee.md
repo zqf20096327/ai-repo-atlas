@@ -1,6 +1,6 @@
 # Ktulu-Analog/promethee
 
-⭐ 11 · Python · AGPL-3.0 · 推送 2026-05-29 · [GitHub](https://github.com/Ktulu-Analog/promethee) · 组织维护
+⭐ 10 · Python · AGPL-3.0 · 推送 2026-05-29 · [GitHub](https://github.com/Ktulu-Analog/promethee) · 组织维护
 
 **自托管企业级 AI 助手：RAG+工具调用+法国法律API**
 

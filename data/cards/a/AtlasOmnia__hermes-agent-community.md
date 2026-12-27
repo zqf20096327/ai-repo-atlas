@@ -1,6 +1,6 @@
 # AtlasOmnia/hermes-agent-community
 
-⭐ 43 · Python · NOASSERTION · 推送 2026-12-20 · [GitHub](https://github.com/AtlasOmnia/hermes-agent-community) · [官网](https://hermesagenttools.com/) · 组织维护
+⭐ 43 · Python · NOASSERTION · 推送 2026-12-27 · [GitHub](https://github.com/AtlasOmnia/hermes-agent-community) · [官网](https://hermesagenttools.com/) · 组织维护
 
 **Hermes Agent 社区指南与资源的镜像知识库**
 

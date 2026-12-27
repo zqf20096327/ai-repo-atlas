@@ -1,16 +1,16 @@
 # tt-a1i/archify
 
-⭐ 114,355 · JavaScript · Apache-2.0 · 推送 2026-12-26 · [GitHub](https://github.com/tt-a1i/archify) · [官网](https://archify.si) · 个人维护 · 中文 README
+⭐ 114,614 · JavaScript · Apache-2.0 · 推送 2026-12-27 · [GitHub](https://github.com/tt-a1i/archify) · [官网](https://archify.si) · 个人维护 · 中文 README
 
-**面向编码 Agent 的图表生成 Skill：将想法与代码库转为交互式图表**
+**面向编码 Agent 的图表技能：把想法或代码库变成可交互图表**
 
-以 Agent Skill 形式提供给 Claude Code、Codex、Cursor 等编码 Agent 使用，读取用户的想法描述、文档或代码仓库后生成经过验证的独立 HTML 交互图表，支持 10 种图表类型、离线 Shift+E 直接编辑、.excalidraw 与 .pptx 导出、8 语言架构诊断（依赖循环/耦合/热点）、PR 走查与 archify-action CI 漂移检查。也可作为浏览器内 Mermaid 转换工具零安装使用。Apache 2.0 许可，附微信/QQ 社群。
+一个安装到 Claude Code、Codex CLI、Cursor、OpenCode 等编码 Agent 的开源 Skill：用户用自然语言描述想法、文档或仓库，Agent 借助它生成经验证的独立交互式 HTML 图表，支持 10 种图表类型、离线 Shift+E 直接编辑、.excalidraw 与 .pptx 导出。还提供一页式问答页面（结论先行、带编号来源引用）、8 种语言的架构诊断（依赖环、耦合、复杂度热点）、PR 标注与 archify-action CI 漂移检查，以及 1080p 故事视频导出。浏览器端 Mermaid 编辑器可零安装试用。
 
 ## 筛选速览
 
 | 维度 | 判定 | 备注 |
 |---|---|---|
-| AI 角色 | `ai-native` | 本体是模型或模型工具 |
+| AI 角色 | `ai-ecosystem` | LLM/agent 周边工具 |
 | 许可风险 | `permissive` | Apache-2.0 |
 | 部署形态 | `desktop` | 安装包/桌面程序 |
 | 模型依赖 | — | README 未给出锁定关系 |
@@ -26,27 +26,27 @@
 
 ## 能力要点
 
-- 10 种图表类型与 8 种预设（含手绘风格）
-- Architecture Diagnosis 支持 JS/TS、Python、Java、Kotlin、Go、Rust、C/C++ 仓库诊断
-- Story 模式可录制 1080p/60fps 视频并导出可编辑 PPTX
-- archify-action GitHub Action 提供 fail-on-drift CI 检查与 PR 评论
+- 10 种图表类型 + 离线 Shift+E 直接编辑与 localStorage 草稿恢复
+- Architecture Diagnosis 支持 JS/TS、Python、Java、Kotlin、Go、Rust、C/C++
+- 一页式 Explainer：结论先行、来源引用固定到 commit、单文件 HTML 分享
+- archify-pr Skill 与 archify-action GitHub Action 支持 PR 标注与 CI drift guard
 
 ## 适用场景
 
-- 让编码 Agent 阅读仓库生成带来源引用的架构图
-- 诊断代码库的依赖循环、模块耦合与复杂度热点
-- 在 PR/MR 上一键附加架构图并自动化漂移检查
-- 生成带图表的单页解释性答案用于分享
+- 让 Agent 读取仓库生成带来源的架构图
+- 排查 P99 延迟等问题时让 Agent 输出一页式解释页面
+- 把 PR 变更标注到图表并导出讲解视频
+- 用 CI 检测架构图与代码的漂移
 
 ## 场景标签
 
-`代码生成` `代码审查` · 领域:编码与开发
+ · 领域:开发者工具/AI Agent 技能
 
 ## 证据(README 行号)
 
 > L3:  Interactive &amp; editable diagramming for AI agents — turn ideas, docs, or codebases into validated HTML visuals w
 > L9:  Describe an idea, doc, or repository to Claude Code, Codex, Cursor, or Devin, and Archify generates a validated, st
-> L140: **Architecture Diagnosis** reads a repository and shows how it actually hangs together: dependency cycles, tightly
+> L30:  Works with Claude Code, Codex, Cursor, OpenCode, and GitHub Copilot
 
 ## 星数曲线
 
@@ -62,4 +62,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-24 · 置信度 high · 依据 README sha `5c4c8e2a71a3` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-27 · 置信度 mid · 依据 README sha `bd28ae3eb5d5` · [字段定义](../../DATASET.md)*

@@ -1,6 +1,6 @@
 # china-cdw/dsh-soul-memory
 
-⭐ 9 · JavaScript · AGPL-3.0 · 推送 2026-12-10 · [GitHub](https://github.com/china-cdw/dsh-soul-memory) · [官网](https://ambervouch.com/soul-memory) · 个人维护 · 中文 README
+⭐ — · [GitHub]() · 个人维护 · 中文 README
 
 **给 DeepSeek Harness 装分层长期记忆的插件**
 
@@ -11,7 +11,7 @@
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-ecosystem` | LLM/agent 周边工具 |
-| 许可风险 | `dual` | AGPL-3.0 |
+| 许可风险 | `dual` | — |
 | 部署形态 | `self-host` | docker 或自建部署 |
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |

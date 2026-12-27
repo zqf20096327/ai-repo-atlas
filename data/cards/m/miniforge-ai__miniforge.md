@@ -1,6 +1,6 @@
 # miniforge-ai/miniforge
 
-⭐ 61 · Clojure · Apache-2.0 · 推送 2026-12-26 · [GitHub](https://github.com/miniforge-ai/miniforge) · 组织维护
+⭐ 61 · Clojure · Apache-2.0 · 推送 2026-12-27 · [GitHub](https://github.com/miniforge-ai/miniforge) · 组织维护
 
 **治理 AI 编码 agent 的开源运行时：控制权限、校验与合并部署**
 

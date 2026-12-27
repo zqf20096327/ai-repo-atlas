@@ -1,6 +1,6 @@
 # openaudr/audr
 
-⭐ 21 · TypeScript · Apache-2.0 · 推送 2026-12-19 · [GitHub](https://github.com/openaudr/audr) · [官网](https://openaudr.dev/) · 组织维护
+⭐ 21 · TypeScript · Apache-2.0 · 推送 2026-12-26 · [GitHub](https://github.com/openaudr/audr) · [官网](https://openaudr.dev/) · 组织维护
 
 **为 agent 运行归因与计量的开放 JSON 记录标准**
 

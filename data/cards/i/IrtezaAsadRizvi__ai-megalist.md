@@ -1,6 +1,6 @@
 # IrtezaAsadRizvi/ai-megalist
 
-⭐ 128 · TypeScript · MIT · 推送 2026-12-21 · [GitHub](https://github.com/IrtezaAsadRizvi/ai-megalist) · 个人维护
+⭐ 132 · TypeScript · MIT · 推送 2026-12-27 · [GitHub](https://github.com/IrtezaAsadRizvi/ai-megalist) · 个人维护
 
 **按任务场景分类的 369 个 AI 工具索引清单**
 

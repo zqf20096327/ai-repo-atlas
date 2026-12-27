@@ -1,6 +1,6 @@
 # NatLabRockies/COMPASS
 
-⭐ 18 · Python · BSD-3-Clause · 推送 2026-12-22 · [GitHub](https://github.com/NatLabRockies/COMPASS) · [官网](https://natlabrockies.github.io/COMPASS/) · 组织维护
+⭐ 17 · Python · BSD-3-Clause · 推送 2026-12-22 · [GitHub](https://github.com/NatLabRockies/COMPASS) · [官网](https://natlabrockies.github.io/COMPASS/) · 组织维护
 
 **面向能源基础设施开发的法规条例自动提取与编目工具**
 

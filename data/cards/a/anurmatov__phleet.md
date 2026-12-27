@@ -1,6 +1,6 @@
 # anurmatov/phleet
 
-⭐ 26 · C# · MIT · 推送 2026-12-26 · [GitHub](https://github.com/anurmatov/phleet) · [官网](https://phleet.org) · 个人维护
+⭐ 26 · C# · MIT · 推送 2026-12-27 · [GitHub](https://github.com/anurmatov/phleet) · [官网](https://phleet.org) · 个人维护
 
 **让个人用户用 Docker 在本地运行自己的多智能体 AI 团队**
 

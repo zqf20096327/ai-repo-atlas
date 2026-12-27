@@ -1,6 +1,6 @@
 # austincosmo/open-weather-mcp
 
-⭐ 3 · Python · MIT · 推送 2026-12-25 · [GitHub](https://github.com/austincosmo/open-weather-mcp) · 个人维护 · 中文 README
+⭐ 3 · Python · MIT · 推送 2026-12-27 · [GitHub](https://github.com/austincosmo/open-weather-mcp) · 个人维护 · 中文 README
 
 **为 AI agent 提供天气数据与 EPW 气象文件的 MCP 服务器**
 

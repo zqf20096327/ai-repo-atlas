@@ -1,6 +1,6 @@
 # MHKhan50/supply-chain-disruption-agents
 
-⭐ 6 · Python · NOASSERTION · 推送 2026-12-25 · [GitHub](https://github.com/MHKhan50/supply-chain-disruption-agents) · 个人维护
+⭐ 8 · Python · NOASSERTION · 推送 2026-12-25 · [GitHub](https://github.com/MHKhan50/supply-chain-disruption-agents) · 个人维护
 
 **FMCG 供应链需求预测与缺货预警的复现研究项目**
 

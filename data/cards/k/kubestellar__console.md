@@ -1,6 +1,6 @@
 # kubestellar/console
 
-⭐ 163 · TypeScript · Apache-2.0 · 推送 2026-12-26 · [GitHub](https://github.com/kubestellar/console) · [官网](https://console.kubestellar.io) · 组织维护
+⭐ 163 · TypeScript · Apache-2.0 · 推送 2026-12-27 · [GitHub](https://github.com/kubestellar/console) · [官网](https://console.kubestellar.io) · 组织维护
 
 **AI 多集群 Kubernetes 仪表盘，含 250+ CNCF 项目引导安装任务**
 

@@ -1,6 +1,6 @@
 # meysamhadeli/awesome-dotnet-tips
 
-⭐ 1,312 · C# · MIT · 推送 2026-12-22 · [GitHub](https://github.com/meysamhadeli/awesome-dotnet-tips) · [官网](https://meysamhadeli.github.io/awesome-dotnet-tips) · 个人维护
+⭐ 1,310 · C# · MIT · 推送 2026-12-22 · [GitHub](https://github.com/meysamhadeli/awesome-dotnet-tips) · [官网](https://meysamhadeli.github.io/awesome-dotnet-tips) · 个人维护
 
 **.NET/架构/云原生/数据与 AI 资源策展清单**
 

@@ -1,10 +1,10 @@
 # matiasbattocchia/open-bsp-api
 
-⭐ 689 · TypeScript · Unlicense · 推送 2026-12-23 · [GitHub](https://github.com/matiasbattocchia/open-bsp-api) · [官网](https://web.openbsp.dev) · 个人维护
+⭐ 709 · TypeScript · Unlicense · 推送 2026-12-26 · [GitHub](https://github.com/matiasbattocchia/open-bsp-api) · [官网](https://web.openbsp.dev) · 个人维护
 
-**给企业和代理服务商统一收发管理 WhatsApp/Instagram/TikTok 消息的 API 平台**
+**为企业和开发者统一接入 WhatsApp/Instagram/TikTok 消息与发布**
 
-基于 Deno、Postgres 与 Supabase 构建的多租户商业通讯平台：将三个社交平台的发帖、评论、私信、排程、分析、广告等能力统一为 REST API（PostgREST 数据库直出）、MCP 服务器、CLI 与 Claude Code 插件四种访问方式；消息以数据库行形式存取，webhook 推送并带签名校验。轻量 agent 可调用 MCP/SQL/HTTP 等内置工具，也可通过 chat-completions、responses 协议接入外部 agent；托管版按消息量与存储分四档收费。
+开源 Business Service Provider 平台，用 Deno 与 Postgres 构建、由 Supabase 托管，通过官方 WhatsApp 与 Instagram API 收发消息，支持发帖、评论回复、DM、分析、定时队列与自动评论转 DM。API 基于 PostgREST，每张表即端点；提供 webhook 事件推送（签名重试 12 小时）、CLI、n8n 节点、MCP server 与 Claude Code 插件。轻量 agents 支持内置 MCP/SQL/HTTP 工具，高级 agent（OpenAI SDK 等）需作为外部服务部署。另提供付费托管版（$0–$99/月按消息量计费）。
 
 ## 筛选速览
 
@@ -20,20 +20,20 @@
 
 ## 能力要点
 
-- 一个 API/MCP/CLI/UI 覆盖 WhatsApp、Instagram、TikTok 的消息与发布
-- MCP 服务器提供 status/inbox/reply/publish/metrics/query/change 等工具
-- webhook 事件带完整对话上下文与 Standard Webhooks 签名，失败重试 12 小时
-- 轻量 agent 内置 MCP/SQL/HTTP/calculator 工具，外部 agent 走 chat-completions/responses 协议
+- 一个 API/MCP/CLI/UI 覆盖 WhatsApp、Instagram、TikTok 三渠道
+- PostgREST 架构：每张表即 REST 端点，兼容 Supabase SDK
+- 内置 MCP server 与 Claude Code 插件，agent 可读取并回复消息
+- 多租户架构与 webhook 签名重试投递
 
 ## 适用场景
 
-- 把社媒私信和评论统一接进自己的客服或 CRM 流程
-- 让 Claude Code 或 n8n 自动读取并回复客户消息
-- 给多个客户组织做代运营，向 Meta Business Partner 转型
+- 用 agent 自动回复 WhatsApp 客户消息
+- 统一管理 Instagram/TikTok 发帖与评论
+- 把社媒对话接入 n8n 自动化流程
 
 ## 场景标签
 
- · 领域:社媒通讯/开发者API
+`工作流自动化` `聊天机器人` `Agent 框架` · 领域:Agent 开发
 
 ## 证据(README 行号)
 
@@ -55,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-22 · 置信度 high · 依据 README sha `ab430071b35a` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-27 · 置信度 mid · 依据 README sha `57f1cc21f9c3` · [字段定义](../../DATASET.md)*

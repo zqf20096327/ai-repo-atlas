@@ -1,6 +1,6 @@
 # mionio233-collab/dsharness-go
 
-⭐ 30 · Swift · AGPL-3.0 · 推送 2026-12-25 · [GitHub](https://github.com/mionio233-collab/dsharness-go) · [官网](https://dsharnessgo.top/) · 个人维护 · 中文 README
+⭐ 31 · Swift · AGPL-3.0 · 推送 2026-12-27 · [GitHub](https://github.com/mionio233-collab/dsharness-go) · [官网](https://dsharnessgo.top/) · 个人维护 · 中文 README
 
 **DeepSeek Harness 移动端客户端：手机本地/远程运行 AI 并控制手机**
 

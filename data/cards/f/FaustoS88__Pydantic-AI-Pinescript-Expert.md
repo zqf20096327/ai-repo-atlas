@@ -1,6 +1,6 @@
 # FaustoS88/Pydantic-AI-Pinescript-Expert
 
-⭐ 72 · Python · MIT · 推送 2026-12-25 · [GitHub](https://github.com/FaustoS88/Pydantic-AI-Pinescript-Expert) · 个人维护
+⭐ 72 · Python · MIT · 推送 2026-12-27 · [GitHub](https://github.com/FaustoS88/Pydantic-AI-Pinescript-Expert) · 个人维护
 
 **为 TradingView 用户解答与生成 Pine Script v6 代码的 RAG agent**
 

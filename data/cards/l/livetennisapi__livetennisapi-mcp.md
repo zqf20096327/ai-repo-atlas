@@ -1,6 +1,6 @@
 # livetennisapi/livetennisapi-mcp
 
-⭐ 125 · TypeScript · MIT · 推送 2026-12-23 · [GitHub](https://github.com/livetennisapi/livetennisapi-mcp) · [官网](https://docs.livetennisapi.com) · 组织维护
+⭐ 125 · TypeScript · MIT · 推送 2026-12-27 · [GitHub](https://github.com/livetennisapi/livetennisapi-mcp) · [官网](https://docs.livetennisapi.com) · 组织维护
 
 **给 MCP 客户端中的 LLM agent 提供实时网球比分与赔率的 MCP 服务器**
 

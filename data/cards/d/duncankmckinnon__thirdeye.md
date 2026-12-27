@@ -1,6 +1,6 @@
 # duncankmckinnon/thirdeye
 
-⭐ 15 · Python · MIT · 推送 2026-12-26 · [GitHub](https://github.com/duncankmckinnon/thirdeye) · [官网](https://third3y3.com/) · 个人维护
+⭐ 15 · Python · MIT · 推送 2026-12-27 · [GitHub](https://github.com/duncankmckinnon/thirdeye) · [官网](https://third3y3.com/) · 个人维护
 
 **将本机编码 agent 会话追踪为持久历史并导出 Logfire**
 

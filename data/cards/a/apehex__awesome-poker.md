@@ -1,6 +1,6 @@
 # apehex/awesome-poker
 
-⭐ 432 · 推送 2026-12-19 · [GitHub](https://github.com/apehex/awesome-poker) · 个人维护
+⭐ 432 · 推送 2026-12-26 · [GitHub](https://github.com/apehex/awesome-poker) · 个人维护
 
 **面向牌手与开发者的扑克工具与资源清单**
 

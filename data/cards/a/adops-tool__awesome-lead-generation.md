@@ -1,6 +1,6 @@
 # adops-tool/awesome-lead-generation
 
-⭐ 27 · Python · CC0-1.0 · 推送 2026-12-24 · [GitHub](https://github.com/adops-tool/awesome-lead-generation) · [官网](https://adops-tool.github.io/awesome-lead-generation/) · 个人维护
+⭐ 30 · Python · CC0-1.0 · 推送 2026-12-27 · [GitHub](https://github.com/adops-tool/awesome-lead-generation) · [官网](https://adops-tool.github.io/awesome-lead-generation/) · 个人维护
 
 **面向销售/增长团队的获客工具清单：覆盖信号、数据、触达与社媒监听**
 

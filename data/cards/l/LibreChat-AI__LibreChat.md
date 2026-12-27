@@ -1,6 +1,6 @@
 # LibreChat-AI/LibreChat
 
-⭐ 48,627 · TypeScript · MIT · 推送 2026-12-26 · [GitHub](https://github.com/LibreChat-AI/LibreChat) · [官网](https://librechat.ai/) · 组织维护 · 中文 README
+⭐ 48,653 · TypeScript · MIT · 推送 2026-12-27 · [GitHub](https://github.com/LibreChat-AI/LibreChat) · [官网](https://librechat.ai/) · 组织维护 · 中文 README
 
 **自托管 AI 聊天平台：统一接入多家模型与本地模型**
 

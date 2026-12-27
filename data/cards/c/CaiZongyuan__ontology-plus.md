@@ -1,6 +1,6 @@
 # CaiZongyuan/ontology-plus
 
-⭐ 3 · TypeScript · 推送 2026-11-25 · [GitHub](https://github.com/CaiZongyuan/ontology-plus) · 个人维护 · 中文 README
+⭐ — · [GitHub]() · 个人维护 · 中文 README
 
 **用自然语言建模业务系统的本体驱动开发工作台**
 

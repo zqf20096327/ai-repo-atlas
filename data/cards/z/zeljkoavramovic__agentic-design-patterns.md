@@ -1,6 +1,6 @@
 # zeljkoavramovic/agentic-design-patterns
 
-⭐ 131 · HTML · 推送 2026-05-26 · [GitHub](https://github.com/zeljkoavramovic/agentic-design-patterns) · [官网](https://zeljkoavramovic.github.io/agentic-design-patterns/) · 个人维护
+⭐ 133 · HTML · 推送 2026-05-26 · [GitHub](https://github.com/zeljkoavramovic/agentic-design-patterns) · [官网](https://zeljkoavramovic.github.io/agentic-design-patterns/) · 个人维护
 
 **29 种 agentic 设计模式的单文件交互式教程与参考**
 

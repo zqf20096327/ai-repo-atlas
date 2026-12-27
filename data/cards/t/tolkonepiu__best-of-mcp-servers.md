@@ -1,6 +1,6 @@
 # tolkonepiu/best-of-mcp-servers
 
-⭐ 452 · CC-BY-SA-4.0 · 推送 2026-12-26 · [GitHub](https://github.com/tolkonepiu/best-of-mcp-servers) · 个人维护
+⭐ 470 · CC-BY-SA-4.0 · 推送 2026-12-27 · [GitHub](https://github.com/tolkonepiu/best-of-mcp-servers) · 个人维护
 
 **面向开发者的 MCP 服务器排名清单（740 个，37 类，每周更新）**
 

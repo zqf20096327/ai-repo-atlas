@@ -1,6 +1,6 @@
 # MHKhan50/medical-document-explainer-agents
 
-⭐ 6 · Python · NOASSERTION · 推送 2026-12-20 · [GitHub](https://github.com/MHKhan50/medical-document-explainer-agents) · 个人维护
+⭐ 8 · Python · NOASSERTION · 推送 2026-12-20 · [GitHub](https://github.com/MHKhan50/medical-document-explainer-agents) · 个人维护
 
 **本地多智能体助手：用通俗语言解释医疗文档并准备问诊问题**
 

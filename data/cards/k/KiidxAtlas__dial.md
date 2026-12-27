@@ -1,6 +1,6 @@
 # KiidxAtlas/dial
 
-⭐ 25 · Rust · MIT · 推送 2026-12-24 · [GitHub](https://github.com/KiidxAtlas/dial) · [官网](https://dial.rootatlas.dev/) · 个人维护
+⭐ 25 · Rust · MIT · 推送 2026-12-27 · [GitHub](https://github.com/KiidxAtlas/dial) · [官网](https://dial.rootatlas.dev/) · 个人维护
 
 **终端编码 agent：每次编辑可撤销，先跑测试再报完成**
 

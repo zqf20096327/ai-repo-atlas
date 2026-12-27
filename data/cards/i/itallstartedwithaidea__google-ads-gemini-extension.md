@@ -1,6 +1,6 @@
 # itallstartedwithaidea/google-ads-gemini-extension
 
-⭐ 10 · JavaScript · MIT · 推送 2026-12-22 · [GitHub](https://github.com/itallstartedwithaidea/google-ads-gemini-extension) · [官网](https://itallstartedwithaidea.com/work/advertising-hub/) · 个人维护
+⭐ 10 · JavaScript · MIT · 推送 2026-12-27 · [GitHub](https://github.com/itallstartedwithaidea/google-ads-gemini-extension) · [官网](https://itallstartedwithaidea.com/work/advertising-hub/) · 个人维护
 
 **给广告投放者的 Gemini CLI 扩展：终端对话式管理 Google Ads**
 

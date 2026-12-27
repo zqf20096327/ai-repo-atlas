@@ -1,6 +1,6 @@
 # integrallis/vectors
 
-⭐ 18 · Java · Apache-2.0 · 推送 2026-12-26 · [GitHub](https://github.com/integrallis/vectors) · [官网](https://integrallis.github.io/vectors/) · 组织维护
+⭐ 18 · Java · Apache-2.0 · 推送 2026-12-27 · [GitHub](https://github.com/integrallis/vectors) · [官网](https://integrallis.github.io/vectors/) · 组织维护
 
 **JVM 应用内嵌的向量搜索与持久化库，免独立向量数据库**
 

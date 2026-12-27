@@ -1,6 +1,6 @@
 # grouzen/ollana
 
-⭐ 12 · Rust · MIT · 推送 2026-12-25 · [GitHub](https://github.com/grouzen/ollana) · 个人维护
+⭐ 12 · Rust · MIT · 推送 2026-12-27 · [GitHub](https://github.com/grouzen/ollana) · 个人维护
 
 **局域网自动发现 Ollama 服务器的 Rust 代理工具**
 

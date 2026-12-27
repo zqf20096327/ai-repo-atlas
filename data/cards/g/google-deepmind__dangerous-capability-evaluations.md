@@ -1,6 +1,6 @@
 # google-deepmind/dangerous-capability-evaluations
 
-⭐ 78 · Python · Apache-2.0 · 推送 2026-06-16 · [GitHub](https://github.com/google-deepmind/dangerous-capability-evaluations) · 组织维护
+⭐ 77 · Python · Apache-2.0 · 推送 2026-06-16 · [GitHub](https://github.com/google-deepmind/dangerous-capability-evaluations) · 组织维护
 
 **供复现前沿模型危险能力评测的资源数据集**
 

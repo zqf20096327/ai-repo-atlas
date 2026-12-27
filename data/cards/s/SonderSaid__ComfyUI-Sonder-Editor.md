@@ -1,6 +1,6 @@
 # SonderSaid/ComfyUI-Sonder-Editor
 
-⭐ 67 · Python · GPL-3.0 · 推送 2026-12-18 · [GitHub](https://github.com/SonderSaid/ComfyUI-Sonder-Editor) · 个人维护
+⭐ 67 · Python · GPL-3.0 · 推送 2026-12-27 · [GitHub](https://github.com/SonderSaid/ComfyUI-Sonder-Editor) · 个人维护
 
 **ComfyUI 的时间线视频编辑节点：按场景组织长视频生成**
 

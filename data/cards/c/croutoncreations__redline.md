@@ -1,6 +1,6 @@
 # croutoncreations/redline
 
-⭐ 33 · Go · Apache-2.0 · 推送 2026-12-26 · [GitHub](https://github.com/croutoncreations/redline) · [官网](https://croutonhq.com/redline) · 个人维护
+⭐ 33 · Go · Apache-2.0 · 推送 2026-12-27 · [GitHub](https://github.com/croutoncreations/redline) · [官网](https://croutonhq.com/redline) · 个人维护
 
 **监视订阅配额、调度 agent 任务的 macOS/CLI 工具**
 

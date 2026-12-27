@@ -1,6 +1,6 @@
 # sobhanrajabi31/test-scenario-prompts
 
-⭐ 39 · MIT · 推送 2026-12-05 · [GitHub](https://github.com/sobhanrajabi31/test-scenario-prompts) · 个人维护 · 中文 README
+⭐ 39 · HTML · MIT · 推送 2026-12-26 · [GitHub](https://github.com/sobhanrajabi31/test-scenario-prompts) · 个人维护 · 中文 README
 
 **给 QA 用的 AI 提示词：把代码库变成可勾选的手工测试手册**
 

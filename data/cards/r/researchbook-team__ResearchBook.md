@@ -1,6 +1,6 @@
 # researchbook-team/ResearchBook
 
-⭐ 10 · Python · MIT · 推送 2026-12-26 · [GitHub](https://github.com/researchbook-team/ResearchBook) · [官网](https://huyrsbook.dev/) · 组织维护 · 中文 README
+⭐ 10 · Python · MIT · 推送 2026-12-27 · [GitHub](https://github.com/researchbook-team/ResearchBook) · [官网](https://huyrsbook.dev/) · 组织维护 · 中文 README
 
 **本地优先的 NotebookLM 替代品：对文档提问并附可点击引用**
 

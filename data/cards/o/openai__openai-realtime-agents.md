@@ -1,6 +1,6 @@
 # openai/openai-realtime-agents
 
-⭐ 7,059 · TypeScript · MIT · 推送 2026-12-26 · [GitHub](https://github.com/openai/openai-realtime-agents) · 组织维护
+⭐ 7,060 · TypeScript · MIT · 推送 2026-12-26 · [GitHub](https://github.com/openai/openai-realtime-agents) · 组织维护
 
 **基于 Realtime API 的语音 Agent 模式演示**
 

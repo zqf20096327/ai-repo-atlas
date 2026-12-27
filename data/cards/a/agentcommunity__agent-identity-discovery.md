@@ -1,6 +1,6 @@
 # agentcommunity/agent-identity-discovery
 
-⭐ 48 · TypeScript · NOASSERTION · 推送 2026-12-25 · [GitHub](https://github.com/agentcommunity/agent-identity-discovery) · [官网](https://aid.agentcommunity.org/) · 组织维护
+⭐ 48 · TypeScript · NOASSERTION · 推送 2026-12-27 · [GitHub](https://github.com/agentcommunity/agent-identity-discovery) · [官网](https://aid.agentcommunity.org/) · 组织维护
 
 **为 agent 服务提供基于 DNS TXT 记录的发现标准与多语言解析库**
 

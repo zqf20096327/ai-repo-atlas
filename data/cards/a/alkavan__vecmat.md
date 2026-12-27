@@ -1,6 +1,6 @@
 # alkavan/vecmat
 
-⭐ 46 · C · BSD-3-Clause · 推送 2026-12-26 · [GitHub](https://github.com/alkavan/vecmat) · 个人维护
+⭐ 47 · C · BSD-3-Clause · 推送 2026-12-27 · [GitHub](https://github.com/alkavan/vecmat) · 个人维护
 
 **面向 2D/3D 图形、物理与机器学习场景的 C 语言数学与线性代数库**
 

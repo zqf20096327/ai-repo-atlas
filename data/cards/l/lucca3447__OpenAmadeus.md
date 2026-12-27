@@ -1,6 +1,6 @@
 # lucca3447/OpenAmadeus
 
-⭐ 21 · Python · AGPL-3.0 · 推送 2026-12-26 · [GitHub](https://github.com/lucca3447/OpenAmadeus) · [官网](https://www.openamadeus.tech/) · 个人维护
+⭐ 21 · Python · AGPL-3.0 · 推送 2026-12-27 · [GitHub](https://github.com/lucca3447/OpenAmadeus) · [官网](https://www.openamadeus.tech/) · 个人维护
 
 **在桌面本地运行 Steins;Gate 0 Amadeus 风格多模态 AI 陪伴**
 

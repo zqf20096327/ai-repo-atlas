@@ -1,6 +1,6 @@
 # Sudhendra/pretrain-index
 
-⭐ 1,817 · TypeScript · NOASSERTION · 推送 2026-12-24 · [GitHub](https://github.com/Sudhendra/pretrain-index) · [官网](https://pretrainindex.org) · 个人维护
+⭐ 1,824 · TypeScript · NOASSERTION · 推送 2026-12-26 · [GitHub](https://github.com/Sudhendra/pretrain-index) · [官网](https://pretrainindex.org) · 个人维护
 
 **面向 agent 的预训练技术知识库与轻量图（360 条规格）**
 

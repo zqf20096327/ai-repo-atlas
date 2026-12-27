@@ -1,6 +1,6 @@
 # Chethan616/Dex
 
-⭐ 11 · TypeScript · Apache-2.0 · 推送 2026-11-17 · [GitHub](https://github.com/Chethan616/Dex) · [官网](https://github.com/Chethan616/Dex/releases/latest) · 个人维护
+⭐ 11 · TypeScript · Apache-2.0 · 推送 2026-12-27 · [GitHub](https://github.com/Chethan616/Dex) · [官网](https://github.com/Chethan616/Dex/releases/latest) · 个人维护
 
 **在 Windows PC 后台执行实际任务的 AI agent，支持手机远程派活**
 

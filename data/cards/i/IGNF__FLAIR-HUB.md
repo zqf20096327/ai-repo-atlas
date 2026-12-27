@@ -1,6 +1,6 @@
 # IGNF/FLAIR-HUB
 
-⭐ 55 · Python · Apache-2.0 · 推送 2026-12-21 · [GitHub](https://github.com/IGNF/FLAIR-HUB) · [官网](https://ignf.github.io/FLAIR/FLAIR-HUB/flairhub.html) · 组织维护
+⭐ 56 · Python · Apache-2.0 · 推送 2026-12-21 · [GitHub](https://github.com/IGNF/FLAIR-HUB) · [官网](https://ignf.github.io/FLAIR/FLAIR-HUB/flairhub.html) · 组织维护
 
 **面向科研人员的 FLAIR-HUB 多模态遥感影像语义分割训练与推理代码**
 

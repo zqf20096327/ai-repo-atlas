@@ -1,6 +1,6 @@
 # brunoamaral/gregory-ai
 
-⭐ 59 · Python · NOASSERTION · 推送 2026-12-26 · [GitHub](https://github.com/brunoamaral/gregory-ai) · [官网](https://gregory-ai.com/) · 个人维护
+⭐ 59 · Python · NOASSERTION · 推送 2026-12-27 · [GitHub](https://github.com/brunoamaral/gregory-ai) · [官网](https://gregory-ai.com/) · 个人维护
 
 **给科研团队追踪临床研究并用 ML 过滤相关论文的工具**
 

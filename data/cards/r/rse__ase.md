@@ -1,6 +1,6 @@
 # rse/ase
 
-⭐ 80 · TypeScript · Apache-2.0 · 推送 2026-12-26 · [GitHub](https://github.com/rse/ase) · [官网](https://ase.tools) · 个人维护
+⭐ 81 · TypeScript · Apache-2.0 · 推送 2026-12-26 · [GitHub](https://github.com/rse/ase) · [官网](https://ase.tools) · 个人维护
 
 **为 Claude Code 用户提供软件工程全生命周期的 Agentic 技能工具包**
 

@@ -1,6 +1,6 @@
 # Waqar-743/DocuSage
 
-⭐ 10 · TypeScript · 推送 2026-12-25 · [GitHub](https://github.com/Waqar-743/DocuSage) · [官网](https://waqar-743.github.io/DocuSage/) · 个人维护
+⭐ 10 · TypeScript · 推送 2026-12-27 · [GitHub](https://github.com/Waqar-743/DocuSage) · [官网](https://waqar-743.github.io/DocuSage/) · 个人维护
 
 **本地文档问答桌面应用：离线模型或云端 AI 查询自己的文件**
 

@@ -1,6 +1,6 @@
 # rakutentech/query-craft
 
-⭐ 23 · TypeScript · MIT · 推送 2026-12-25 · [GitHub](https://github.com/rakutentech/query-craft) · 组织维护
+⭐ 23 · TypeScript · MIT · 推送 2026-12-27 · [GitHub](https://github.com/rakutentech/query-craft) · 组织维护
 
 **自然语言查询数据库的 SQL 生成 Web 工具**
 

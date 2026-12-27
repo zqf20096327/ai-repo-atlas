@@ -1,6 +1,6 @@
 # Thefrizzy1/The_frizzy1-Workflows
 
-⭐ 182 · Python · MIT · 推送 2026-12-26 · [GitHub](https://github.com/Thefrizzy1/The_frizzy1-Workflows) · [官网](https://civitai.com/user/The_frizzy1) · 个人维护
+⭐ 188 · Python · MIT · 推送 2026-12-26 · [GitHub](https://github.com/Thefrizzy1/The_frizzy1-Workflows) · [官网](https://civitai.com/user/The_frizzy1) · 个人维护
 
 **面向普通 GPU 用户的低显存 ComfyUI 工作流文档合集**
 

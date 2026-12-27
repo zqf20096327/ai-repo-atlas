@@ -1,6 +1,6 @@
 # foxminchan/BookWorm
 
-⭐ 510 · C# · MIT · 推送 2026-12-26 · [GitHub](https://github.com/foxminchan/BookWorm) · [官网](https://foxminchan.github.io/BookWorm/) · 个人维护
+⭐ 510 · C# · MIT · 推送 2026-12-27 · [GitHub](https://github.com/foxminchan/BookWorm) · [官网](https://foxminchan.github.io/BookWorm/) · 个人维护
 
 **给架构师与 .NET 工程师的云原生微服务 + 多 Agent 参考架构**
 

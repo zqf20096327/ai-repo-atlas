@@ -1,6 +1,6 @@
 # edtpui/essayharness
 
-⭐ 3 · TypeScript · AGPL-3.0 · 推送 2026-12-02 · [GitHub](https://github.com/edtpui/essayharness) · 个人维护
+⭐ 3 · TypeScript · AGPL-3.0 · 推送 2026-12-27 · [GitHub](https://github.com/edtpui/essayharness) · 个人维护
 
 **为申请者从本地经历库起草有依据的文书**
 

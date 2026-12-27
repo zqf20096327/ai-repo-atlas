@@ -1,6 +1,6 @@
 # zgsndzq/qwen4-35b-flash2
 
-⭐ 13 · C++ · NOASSERTION · 推送 2026-12-26 · [GitHub](https://github.com/zgsndzq/qwen4-35b-flash2) · 个人维护 · 中文 README
+⭐ 16 · C++ · NOASSERTION · 推送 2026-12-26 · [GitHub](https://github.com/zgsndzq/qwen4-35b-flash2) · 个人维护 · 中文 README
 
 **在 8 GB 笔记本 GPU 上本地运行 35B MoE 模型的推理引擎整合包**
 

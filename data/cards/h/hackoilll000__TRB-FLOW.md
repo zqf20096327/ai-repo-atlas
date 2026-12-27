@@ -1,6 +1,6 @@
 # hackoilll000/TRB-FLOW
 
-⭐ 6 · Kotlin · MIT · 推送 2026-12-24 · [GitHub](https://github.com/hackoilll000/TRB-FLOW) · 个人维护
+⭐ 7 · Kotlin · MIT · 推送 2026-12-24 · [GitHub](https://github.com/hackoilll000/TRB-FLOW) · 个人维护
 
 **Android 端全离线 AI 手机控制助手，本地 GGUF 模型驱动**
 

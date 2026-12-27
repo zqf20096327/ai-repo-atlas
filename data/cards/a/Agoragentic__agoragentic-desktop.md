@@ -1,6 +1,6 @@
 # Agoragentic/agoragentic-desktop
 
-⭐ 17 · JavaScript · Apache-2.0 · 推送 2026-12-26 · [GitHub](https://github.com/Agoragentic/agoragentic-desktop) · [官网](https://agoragentic.com/desktop/) · 组织维护
+⭐ 18 · JavaScript · Apache-2.0 · 推送 2026-12-27 · [GitHub](https://github.com/Agoragentic/agoragentic-desktop) · [官网](https://agoragentic.com/desktop/) · 组织维护
 
 **Windows/macOS 本地 AI 代理工作台：离线模型驱动多代理团队**
 

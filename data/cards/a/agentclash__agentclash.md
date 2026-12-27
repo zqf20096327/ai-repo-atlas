@@ -1,6 +1,6 @@
 # agentclash/agentclash
 
-⭐ 40 · Go · MIT · 推送 2026-12-25 · [GitHub](https://github.com/agentclash/agentclash) · [官网](https://www.agentclash.dev) · 组织维护
+⭐ 43 · Go · MIT · 推送 2026-12-25 · [GitHub](https://github.com/agentclash/agentclash) · [官网](https://www.agentclash.dev) · 组织维护
 
 **AI agent 评测与基准平台：同一任务跨模型/agent 对打并作 CI 门禁**
 

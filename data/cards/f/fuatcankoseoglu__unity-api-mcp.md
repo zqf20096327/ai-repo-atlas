@@ -1,6 +1,6 @@
 # fuatcankoseoglu/unity-api-mcp
 
-⭐ 65 · Python · MIT · 推送 2026-12-25 · [GitHub](https://github.com/fuatcankoseoglu/unity-api-mcp) · [官网](https://www.fuatcankoseoglu.com/) · 个人维护
+⭐ 64 · Python · MIT · 推送 2026-12-25 · [GitHub](https://github.com/fuatcankoseoglu/unity-api-mcp) · [官网](https://www.fuatcankoseoglu.com/) · 个人维护
 
 **给 AI 编码代理提供 Unity API 精确查询的 MCP 服务器**
 

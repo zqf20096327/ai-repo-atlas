@@ -1,6 +1,6 @@
 # everworld-games/EverWorld-Omni
 
-⭐ 24 · Python · Apache-2.0 · 推送 2026-12-26 · [GitHub](https://github.com/everworld-games/EverWorld-Omni) · [官网](https://everworld.games/omni/) · 组织维护 · 中文 README
+⭐ 25 · Python · Apache-2.0 · 推送 2026-12-27 · [GitHub](https://github.com/everworld-games/EverWorld-Omni) · [官网](https://everworld.games/omni/) · 组织维护 · 中文 README
 
 **33B 统一音视频生成模型：文本/关键帧/多模态参考生成 24fps 视频与立体声**
 

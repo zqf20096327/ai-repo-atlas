@@ -1,6 +1,6 @@
 # awoaCrim/AnonHub
 
-⭐ 18 · TypeScript · MIT · 推送 2026-12-25 · [GitHub](https://github.com/awoaCrim/AnonHub) · 个人维护 · 中文 README
+⭐ 18 · TypeScript · MIT · 推送 2026-12-27 · [GitHub](https://github.com/awoaCrim/AnonHub) · 个人维护 · 中文 README
 
 **自托管个人 AI 助手：角色扮演、长期记忆与 QQ/微信群聊 Bot**
 
@@ -34,7 +34,7 @@
 
 ## 场景标签
 
- · 领域:个人助理/聊天机器人
+`AI 助手` `聊天机器人` · 领域:对话与助手
 
 ## 证据(README 行号)
 

@@ -1,6 +1,6 @@
 # 1024XEngineer/ClawPet
 
-⭐ 15 · Go · MIT · 推送 2026-05-13 · [GitHub](https://github.com/1024XEngineer/ClawPet) · 组织维护 · 中文 README
+⭐ 16 · Go · MIT · 推送 2026-05-13 · [GitHub](https://github.com/1024XEngineer/ClawPet) · 组织维护 · 中文 README
 
 **基于 LLM 的桌面陪伴宠物，提供情绪理解与轻任务辅助**
 

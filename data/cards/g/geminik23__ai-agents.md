@@ -1,6 +1,6 @@
 # geminik23/ai-agents
 
-⭐ 38 · Rust · Apache-2.0 · 推送 2026-12-26 · [GitHub](https://github.com/geminik23/ai-agents) · [官网](https://ai-agents.rs) · 个人维护
+⭐ 38 · Rust · Apache-2.0 · 推送 2026-12-27 · [GitHub](https://github.com/geminik23/ai-agents) · [官网](https://ai-agents.rs) · 个人维护
 
 **开发者用 YAML 声明式定义并运行 AI agent 的 Rust 框架**
 

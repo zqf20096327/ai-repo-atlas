@@ -1,6 +1,6 @@
 # abundantbeing/sauce
 
-⭐ 6 · JavaScript · MIT · 推送 2026-12-22 · [GitHub](https://github.com/abundantbeing/sauce) · [官网](https://abundantbeing.github.io/sauce/) · 个人维护
+⭐ 8 · JavaScript · MIT · 推送 2026-12-22 · [GitHub](https://github.com/abundantbeing/sauce) · [官网](https://abundantbeing.github.io/sauce/) · 个人维护
 
 **为编码 agent 提供设计技能包，生成网站与应用**
 

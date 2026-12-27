@@ -1,10 +1,10 @@
 # artokun/comfyui-mcp
 
-⭐ 1,042 · TypeScript · MIT · 推送 2026-12-26 · [GitHub](https://github.com/artokun/comfyui-mcp) · [官网](https://comfyui-mcp.artokun.io/docs) · 组织维护 · 中文 README
+⭐ 1,044 · TypeScript · MIT · 推送 2026-12-27 · [GitHub](https://github.com/artokun/comfyui-mcp) · [官网](https://comfyui-mcp.artokun.io/docs) · 个人维护
 
-**为 ComfyUI 接入任意 LLM 的 MCP 服务器与侧边栏 Agent**
+**让任意 LLM 通过 MCP 驱动 ComfyUI 生成与改图的控制面**
 
-为 ComfyUI 提供 MCP 服务器与侧边栏 Agent 面板：读取本地已装模型与节点，在画布上逐节点生成/编辑工作流，执行图像、视频、音频生成，并管理模型与自定义节点。可用 Claude/ChatGPT/Gemini 订阅、Ollama 本地模型或任一 OpenAI 兼容 API key 驱动；内置 38 个 MCP 工具、42 个 AI skills、56 个安装包、12 条 slash 命令、4 个自治 agent，并提供 LLM Arena 对各模型在 ComfyUI 任务上打分。以桌面应用或 npx 运行，需 ComfyUI 先行启动。
+为 ComfyUI 提供 MCP 服务器加侧边栏 Agent 面板：在画布旁以自然语言读取本地安装环境、逐节点构建和修改工作流、执行渲染并产出图像/视频/音频，同时管理模型与自定义节点。支持接入 Claude、ChatGPT、Gemini 订阅、Ollama 本地模型或任意 OpenAI 兼容端点，内置 LLM Arena 在真实 ComfyUI 任务上为各模型打分。以桌面应用、npx 运行的独立 MCP 服务器或 Claude Code 插件三种形态分发，前置条件是 ComfyUI 已在运行。
 
 ## 筛选速览
 
@@ -20,25 +20,27 @@
 
 ## 能力要点
 
-- 38 个 MCP 工具与 42 个模型族 skill（Flux/WAN/LTX/Qwen/ERNIE 等）
-- 自然语言实时编辑已打开的 ComfyUI 工作流，变更可保留/回滚
-- 支持订阅计划免 API key，或 Ollama/任一 OpenAI 兼容端点
-- --tunnel 一键起认证 HTTP 服务器供 Claude Desktop 等远程客户端连接
+- 38 个 MCP 工具、42 个 AI 技能、12 个斜杠命令与 4 个自主 agent
+- 对当前打开的画布图做逐节点编辑，改动可 Keep 或回退
+- 一套配置连接本地、LAN、VPS 或 Comfy Cloud，支持 --tunnel 鉴权 HTTP 接入
+- 56 个一键安装包（installer packs）捆绑自定义节点、模型 URL 与工作流
 
 ## 适用场景
 
-- 在 ComfyUI 侧边栏用对话生成图像/视频并自动搭建工作流
-- 在 Claude Code 等客户端里通过 MCP 工具批量调参出图
-- 用安装包一键部署 WAN/Qwen/Z-Image 等模型+节点+工作流组合
+- 在 ComfyUI 侧边栏用对话构建和调整工作流并出图
+- 在 Claude Code 中作为 MCP 服务器按提示词自动选 checkpoint、建工作流、返回图片
+- 本地无订阅时用 Ollama 离线模型驱动 ComfyUI
+- 批量扫参出图、工作流 diff 对比与失败诊断
 
 ## 场景标签
 
-`图像生成` `视频生成` · 领域:内容生成
+`图像生成` `视频生成` `模型评测` · 领域:评测与运维
 
 ## 证据(README 行号)
 
 > L16: **The local-first, agent-native control plane for ComfyUI.** An MCP server plus a live sidebar agent that generates
-> L96: **What it does.** `comfyui-mcp` authors and edits the graph node by node, runs and iterates on workflows, manages m
+> L36: > ### Now available: the ComfyUI Agent Panel on ComfyUI-Manager & the Comfy Registry
+> L94: `comfyui-mcp` is **local-first**. A self-hosted ComfyUI on Mac/Linux/Windows is the primary target, and the same ag
 
 ## 星数曲线
 
@@ -54,4 +56,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-26 · 置信度 mid · 依据 README sha `cc9911c0e9df` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-27 · 置信度 mid · 依据 README sha `e6447f95aabf` · [字段定义](../../DATASET.md)*

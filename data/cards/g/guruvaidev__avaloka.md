@@ -1,6 +1,6 @@
 # guruvaidev/avaloka
 
-⭐ 153 · Python · Apache-2.0 · 推送 2026-12-25 · [GitHub](https://github.com/guruvaidev/avaloka) · [官网](https://www.avaloka.ai) · 组织维护
+⭐ 152 · Python · Apache-2.0 · 推送 2026-12-25 · [GitHub](https://github.com/guruvaidev/avaloka) · [官网](https://www.avaloka.ai) · 组织维护
 
 **数据分析 agent 团队：提问即得带代码与证据的分析报告**
 

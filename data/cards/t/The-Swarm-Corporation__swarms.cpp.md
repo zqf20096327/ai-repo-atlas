@@ -1,6 +1,6 @@
 # The-Swarm-Corporation/swarms.cpp
 
-⭐ 6 · C++ · Apache-2.0 · 推送 2026-12-15 · [GitHub](https://github.com/The-Swarm-Corporation/swarms.cpp) · [官网](https://swarms.ai) · 组织维护
+⭐ 7 · C++ · Apache-2.0 · 推送 2026-12-15 · [GitHub](https://github.com/The-Swarm-Corporation/swarms.cpp) · [官网](https://swarms.ai) · 组织维护
 
 **C++20 多智能体框架 Swarms 的精简实现**
 

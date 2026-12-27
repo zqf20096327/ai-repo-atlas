@@ -1,6 +1,6 @@
 # toxy4ny/Napsha-skill
 
-⭐ 7 · Python · MIT · 推送 2026-11-11 · [GitHub](https://github.com/toxy4ny/Napsha-skill) · 个人维护
+⭐ — · [GitHub]() · 个人维护
 
 **供 Claude 用户安装的 AI 主体性开放探究技能包**
 
@@ -11,7 +11,7 @@
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-knowledge` | 知识聚合/清单类 |
-| 许可风险 | `permissive` | MIT |
+| 许可风险 | `permissive` | — |
 | 部署形态 | `desktop` | 安装包/桌面程序 |
 | 模型依赖 | locked-api |  |
 | 硬件要求 | — | 无带数字的原话,不猜 |

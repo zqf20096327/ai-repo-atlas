@@ -1,6 +1,6 @@
 # GetBusbar/busbar
 
-⭐ 354 · Rust · Apache-2.0 · 推送 2026-12-26 · [GitHub](https://github.com/GetBusbar/busbar) · [官网](https://getbusbar.com) · 组织维护
+⭐ 510 · Rust · Apache-2.0 · 推送 2026-12-27 · [GitHub](https://github.com/GetBusbar/busbar) · [官网](https://getbusbar.com) · 组织维护
 
 **自托管的 AI 执行边界网关：治理模型、MCP 工具与 A2A 调用**
 

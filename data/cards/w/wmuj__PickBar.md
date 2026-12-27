@@ -1,6 +1,6 @@
 # wmuj/PickBar
 
-⭐ 20 · Rust · MIT · 推送 2026-12-22 · [GitHub](https://github.com/wmuj/PickBar) · 个人维护 · 中文 README
+⭐ 21 · Rust · MIT · 推送 2026-12-27 · [GitHub](https://github.com/wmuj/PickBar) · 个人维护 · 中文 README
 
 **跨平台 AI 划词工具栏：划词翻译、截图识图与神经朗读**
 

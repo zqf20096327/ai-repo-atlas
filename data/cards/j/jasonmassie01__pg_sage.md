@@ -1,6 +1,6 @@
 # jasonmassie01/pg_sage
 
-⭐ 17 · Go · AGPL-3.0 · 推送 2026-12-26 · [GitHub](https://github.com/jasonmassie01/pg_sage) · 个人维护
+⭐ 17 · Go · AGPL-3.0 · 推送 2026-12-27 · [GitHub](https://github.com/jasonmassie01/pg_sage) · 个人维护
 
 **面向 DBA 的 LLM 驱动 PostgreSQL 监控与优化代理**
 

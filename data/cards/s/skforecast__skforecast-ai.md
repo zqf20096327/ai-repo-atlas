@@ -1,6 +1,6 @@
 # skforecast/skforecast-ai
 
-⭐ 52 · Python · Apache-2.0 · 推送 2026-12-22 · [GitHub](https://github.com/skforecast/skforecast-ai) · [官网](https://ai.skforecast.org) · 组织维护 · 中文 README
+⭐ 52 · Python · Apache-2.0 · 推送 2026-12-27 · [GitHub](https://github.com/skforecast/skforecast-ai) · [官网](https://ai.skforecast.org) · 组织维护 · 中文 README
 
 **基于 skforecast 的时序预测助手：确定性决策+可解释脚本**
 

@@ -1,6 +1,6 @@
 # appergb/MoE-Turbo
 
-⭐ 105 · C++ · 推送 2026-12-26 · [GitHub](https://github.com/appergb/MoE-Turbo) · [官网](https://github.com/appergb/MoE-Turbo) · 个人维护 · 中文 README
+⭐ 106 · C++ · 推送 2026-12-26 · [GitHub](https://github.com/appergb/MoE-Turbo) · [官网](https://github.com/appergb/MoE-Turbo) · 个人维护 · 中文 README
 
 **Windows 8GB 显卡本地运行 35B MoE 模型的推理引擎**
 

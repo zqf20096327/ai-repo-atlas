@@ -1,6 +1,6 @@
 # hshiKoi/hsMuse
 
-⭐ 29 · 推送 2026-12-09 · [GitHub](https://github.com/hshiKoi/hsMuse) · [官网](https://www.patreon.com/c/hshiKoi) · 个人维护
+⭐ 30 · 推送 2026-12-09 · [GitHub](https://github.com/hshiKoi/hsMuse) · [官网](https://www.patreon.com/c/hshiKoi) · 个人维护
 
 **面向 AI 绘画创作者的本地提示词工作室与离线打标工作台**
 

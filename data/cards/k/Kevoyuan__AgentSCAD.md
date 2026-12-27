@@ -1,6 +1,6 @@
 # Kevoyuan/AgentSCAD
 
-⭐ 50 · TypeScript · MIT · 推送 2026-12-26 · [GitHub](https://github.com/Kevoyuan/AgentSCAD) · [官网](https://agentscad.vercel.app) · 个人维护 · 中文 README
+⭐ 51 · TypeScript · MIT · 推送 2026-12-26 · [GitHub](https://github.com/Kevoyuan/AgentSCAD) · [官网](https://agentscad.vercel.app) · 个人维护 · 中文 README
 
 **将自然语言描述转为经过几何校验的 OpenSCAD 模型的 CAD agent**
 

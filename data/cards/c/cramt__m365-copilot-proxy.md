@@ -1,6 +1,6 @@
 # cramt/m365-copilot-proxy
 
-⭐ 231 · TypeScript · MIT · 推送 2026-12-23 · [GitHub](https://github.com/cramt/m365-copilot-proxy) · 个人维护
+⭐ 231 · TypeScript · MIT · 推送 2026-12-27 · [GitHub](https://github.com/cramt/m365-copilot-proxy) · 个人维护
 
 **将企业版 M365 Copilot 包装为 OpenAI 兼容 API 供编码代理使用**
 

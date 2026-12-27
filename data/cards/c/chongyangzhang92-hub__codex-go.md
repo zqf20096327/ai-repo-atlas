@@ -1,6 +1,6 @@
 # chongyangzhang92-hub/codex-go
 
-⭐ 161 · Kotlin · Apache-2.0 · 推送 2026-12-26 · [GitHub](https://github.com/chongyangzhang92-hub/codex-go) · [官网](https://solnext.app/) · 个人维护 · 中文 README
+⭐ 164 · Kotlin · Apache-2.0 · 推送 2026-12-27 · [GitHub](https://github.com/chongyangzhang92-hub/codex-go) · [官网](https://solnext.app/) · 个人维护 · 中文 README
 
 **在 Android 上运行 Codex CLI，AI 代理操作虚拟屏幕上的应用**
 

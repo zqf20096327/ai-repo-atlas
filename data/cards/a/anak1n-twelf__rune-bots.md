@@ -1,6 +1,6 @@
 # anak1n-twelf/rune-bots
 
-⭐ 46 · JavaScript · MIT · 推送 2026-12-26 · [GitHub](https://github.com/anak1n-twelf/rune-bots) · 个人维护
+⭐ 48 · JavaScript · MIT · 推送 2026-12-27 · [GitHub](https://github.com/anak1n-twelf/rune-bots) · 个人维护
 
 **OpenCode Rune 插件：让 agent 成为带记忆与例程的持久队友**
 

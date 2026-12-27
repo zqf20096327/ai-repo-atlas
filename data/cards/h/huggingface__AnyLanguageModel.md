@@ -1,10 +1,10 @@
 # huggingface/AnyLanguageModel
 
-⭐ 1,002 · Swift · Apache-2.0 · 推送 2026-12-26 · [GitHub](https://github.com/huggingface/AnyLanguageModel) · 组织维护
+⭐ 1,002 · Swift · Apache-2.0 · 推送 2026-12-27 · [GitHub](https://github.com/huggingface/AnyLanguageModel) · 组织维护
 
-**Apple FoundationModels 的 API 兼容 Swift 替代库，支持自定义模型提供方**
+**Swift 包：兼容 Apple Foundation Models API、可接多家模型供应商**
 
-Swift 包，提供与 Apple Foundation Models 框架 API 兼容的接口，开发者仅需更改 import 语句即可切换；支持多后端模型提供方（Apple 本地/云、Core ML、MLX、llama.cpp、Ollama、Anthropic、Gemini、OpenAI 等），通过 Swift Package traits 按需启用后端依赖。功能覆盖 guided generation（@Generable/@Guide 强类型输出）、图像输入、Tool 调用与工具执行观察，并说明各 provider 的能力差异。面向 Swift/iOS/macOS 应用开发者，要求 Swift 6.3+ 与对应系统版本。
+一个 Swift 软件包，提供 Apple Foundation Models 框架的替代实现，开发者只需修改 import 语句即可切换；支持通过 traits 按需启用 Core ML、MLX、llama.cpp 等后端，从而减小二进制体积与构建时间。支持工具调用、结构化引导生成与图像输入，并给出 API 凭证的 BYO Keychain 与代理服务器两种安全管理方案。要求 Swift 6.3+/Xcode 26.4+，覆盖 iOS/macOS/tvOS/watchOS/visionOS/Linux/WASI 平台。
 
 ## 筛选速览
 
@@ -20,16 +20,16 @@ Swift 包，提供与 Apple Foundation Models 框架 API 兼容的接口，开�
 
 ## 能力要点
 
-- 更改 import 语句即可替换 FoundationModels 的 drop-in 接口
-- 通过 traits 按需启用 CoreML/MLX/Llama 等后端，减小二进制体积
-- 所有 on-device 模型支持 guided generation，多数 provider 支持图像输入与 Tool 调用
-- 给出 BYO Keychain 与代理服务器两种 API 凭据安全方案
+- 更换一行 import 即兼容 Apple Foundation Models API
+- 支持 Apple、Core ML、MLX、llama.cpp、Ollama、Anthropic、Gemini、OpenAI 等多种模型后端
+- 通过 Swift traits 按需启用后端依赖，控制二进制体积与构建时间
+- 支持 @Generable/@Guide 引导生成、图像输入与工具调用
 
 ## 适用场景
 
-- 在 Swift 应用中使用非 Apple 的语言模型后端而不改业务代码
-- 为 iOS/macOS 应用接入本地 GGUF 或 MLX 模型
-- 为生产应用设计 API key 的安全托管方案
+- iOS/macOS 应用中把基于 Foundation Models 的代码切换到其他模型供应商
+- 在 Apple 平台上用 Swift 统一接入本地与云端语言模型
+- 需要结构化输出、图像输入或工具调用的 Swift 应用集成 LLM
 
 ## 场景标签
 
@@ -39,7 +39,7 @@ Swift 包，提供与 Apple Foundation Models 框架 API 兼容的接口，开�
 
 > L3: A Swift package that provides a drop-in replacement for
 > L34: ## Features
-> L48: - [x] Open Responses (multi-provider Responses API–compatible endpoints)
+> L43: - [x] Ollama HTTP API
 
 ## 星数曲线
 
@@ -55,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-22 · 置信度 high · 依据 README sha `d22846ca0209` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-27 · 置信度 high · 依据 README sha `dc2d468a87a2` · [字段定义](../../DATASET.md)*

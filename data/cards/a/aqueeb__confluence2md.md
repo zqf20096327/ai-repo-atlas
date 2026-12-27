@@ -1,6 +1,6 @@
 # aqueeb/confluence2md
 
-⭐ 49 · Go · Apache-2.0 · 推送 2026-07-03 · [GitHub](https://github.com/aqueeb/confluence2md) · 个人维护
+⭐ 49 · Go · Apache-2.0 · 推送 2026-12-27 · [GitHub](https://github.com/aqueeb/confluence2md) · 个人维护
 
 **将 Confluence MIME 导出（.doc）转为 Markdown 的 CLI 工具**
 

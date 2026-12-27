@@ -1,6 +1,6 @@
 # cubinet-code/paperless-ngx-mcp
 
-⭐ 18 · TypeScript · ISC · 推送 2026-12-20 · [GitHub](https://github.com/cubinet-code/paperless-ngx-mcp) · [官网](https://www.npmjs.com/package/paperless-ngx-mcp) · 个人维护
+⭐ 18 · TypeScript · ISC · 推送 2026-12-27 · [GitHub](https://github.com/cubinet-code/paperless-ngx-mcp) · [官网](https://www.npmjs.com/package/paperless-ngx-mcp) · 个人维护
 
 **把 Paperless-ngx 文档管理暴露给 AI 助手的 MCP 服务器**
 

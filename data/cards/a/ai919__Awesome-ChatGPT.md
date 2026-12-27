@@ -1,6 +1,6 @@
 # ai919/Awesome-ChatGPT
 
-⭐ 406 · Python · MIT · 推送 2026-12-26 · [GitHub](https://github.com/ai919/Awesome-ChatGPT) · 个人维护 · 中文 README
+⭐ 406 · Python · MIT · 推送 2026-12-27 · [GitHub](https://github.com/ai919/Awesome-ChatGPT) · 个人维护 · 中文 README
 
 **ChatGPT/OpenAI 中文知识库：新手上手、Prompt 模板与选型指南**
 

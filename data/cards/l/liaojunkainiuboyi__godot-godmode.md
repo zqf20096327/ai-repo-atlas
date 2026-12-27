@@ -1,6 +1,6 @@
 # liaojunkainiuboyi/godot-godmode
 
-⭐ 3 · JavaScript · MIT · 推送 2026-12-25 · [GitHub](https://github.com/liaojunkainiuboyi/godot-godmode) · 个人维护 · 中文 README
+⭐ 4 · JavaScript · MIT · 推送 2026-12-25 · [GitHub](https://github.com/liaojunkainiuboyi/godot-godmode) · 个人维护 · 中文 README
 
 **面向 Godot 4 游戏开发的 MCP 服务器，让 AI Agent 操作引擎**
 

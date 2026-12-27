@@ -1,10 +1,10 @@
 # calmrocks/ai-engineer-notebooks
 
-⭐ 801 · Jupyter Notebook · MIT · 推送 2026-12-26 · [GitHub](https://github.com/calmrocks/ai-engineer-notebooks) · [官网](https://www.calm.rocks/resources/career-development/transition-fde-ai-engineer/) · 个人维护 · 中文 README
+⭐ 802 · Jupyter Notebook · MIT · 推送 2026-12-27 · [GitHub](https://github.com/calmrocks/ai-engineer-notebooks) · [官网](https://www.calm.rocks/resources/career-development/transition-fde-ai-engineer/?utm_source=github&utm_medium=about) · 个人维护
 
-**免费 AI 工程实战课程笔记本：从零构建 RAG、Agent 与评测**
+**面向工程师的免费 AI 工程实践课程：手写 RAG、Agent 与评测**
 
-以 Python 笔记本形式提供的 AI 工程课程，用原始 LLM API 从零实现 RAG、Agent 循环与评测，不依赖 LangChain 等 agent 框架。内容覆盖工具调用、混合检索与重排序、golden set 与 LLM 评审、提示注入防御、追踪与降级、GPU 服务部署与容量估算，并含案例研究与部署毕业项目。每个笔记本可在 Google Colab 打开，核心课程用 Groq 免费 API key 即可运行，面向转向 AI 工程的软件/后端工程师及面试备考者。
+一组 Python notebook 课程，用原生 LLM API 从零实现 RAG（NumPy 向量检索、BM25 混合、重排、分块）、Agent 循环（工具调用、预算、人工审批）与评测（golden set、LLM judge、回归测试），不经 LangChain 或 Agent 框架。内容还覆盖 prompt injection 防御、tracing、回退策略、GPU 服务成本测算、MCP、LoRA 微调对比等 11 个章节，每个 notebook 列出学习目标与依赖并可独立安装。核心课程在 Google Colab 上用免费 API key 运行，无需 GPU；GPU 仅用于可选附录。面向转型 AI 工程的后端工程师及面试准备者。
 
 ## 筛选速览
 
@@ -13,34 +13,33 @@
 | AI 角色 | `ai-knowledge` | 知识聚合/清单类 |
 | 许可风险 | `permissive` | MIT |
 | 部署形态 | `library` | 以包/库形式分发 |
-| 模型依赖 | — | README 未给出锁定关系 |
+| 模型依赖 | locked-api |  |
 | 硬件要求 | — | 无带数字的原话,不猜 |
 | 安装摩擦 | `low` | 无编译、无系统依赖或容器化 |
 | 成熟度 | — | 结构信号不足 |
 
 ## 能力要点
 
-- 用 NumPy 与原始 API 从零实现 RAG、Agent 循环与评测
-- 评测贯穿全程：golden set、LLM as judge、回归评测
-- 覆盖提示注入防御、追踪降级、GPU 容量估算与 vLLM 监控
-- 全部笔记本可在 Google Colab 运行，核心课程免费 API key 即可
+- 用原生 API 从零实现 RAG、Agent 循环与评测体系，不用 LangChain 等框架
+- 评测贯穿全程：golden sets、LLM judge、回归评测
+- 每章 notebook 列出学习目标、自带依赖安装、附练习
+- 11 个章节含 5 个案例研究，核心课程零成本零 GPU 运行
 
 ## 适用场景
 
-- 后端工程师转向 AI 工程时系统学习 RAG/Agent/评测
-- 不用框架直接理解工具调用与 Agent 循环的底层机制
-- 准备 AI Engineer/FDE/Applied AI 岗位面试
-- 学习 GPU 推理服务部署与容量估算
+- 后端工程师转入 AI 工程方向时系统学习 RAG 与 Agent 原理
+- 准备 AI Engineer / FDE / Solutions Engineer 面试
+- 在不依赖框架的前提下理解工具调用与评测机制
 
 ## 场景标签
 
-`教程课程` · 领域:学习与行业
+`教程课程` `RAG` `模型评测` · 领域:评测与运维
 
 ## 证据(README 行号)
 
 > L9: **A free, hands-on AI Engineering course in Python notebooks. Build RAG, AI agents,
-> L12: Every notebook opens in Google Colab, and the core course runs on a free API key with
 > L37: - **Software and backend engineers** moving into AI engineering.
+> L113: For the full track, work top to bottom. Each notebook lists what you'll learn and what you
 
 ## 星数曲线
 
@@ -56,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-26 · 置信度 high · 依据 README sha `59648b4ec50e` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-27 · 置信度 high · 依据 README sha `8b519df1c24e` · [字段定义](../../DATASET.md)*

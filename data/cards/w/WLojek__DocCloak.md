@@ -1,6 +1,6 @@
 # WLojek/DocCloak
 
-⭐ 36 · TypeScript · AGPL-3.0 · 推送 2026-12-21 · [GitHub](https://github.com/WLojek/DocCloak) · [官网](https://doccloak.com) · 个人维护
+⭐ 37 · TypeScript · AGPL-3.0 · 推送 2026-12-21 · [GitHub](https://github.com/WLojek/DocCloak) · [官网](https://doccloak.com) · 个人维护
 
 **浏览器本地运行的文档脱敏工具：分享给 AI 前替换 PII，回复后还原**
 

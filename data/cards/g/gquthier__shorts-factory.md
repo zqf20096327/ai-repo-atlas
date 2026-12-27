@@ -1,6 +1,6 @@
 # gquthier/shorts-factory
 
-⭐ 13 · TypeScript · MIT · 推送 2026-11-14 · [GitHub](https://github.com/gquthier/shorts-factory) · [官网](https://gquthier.github.io/shorts-factory/) · 个人维护 · 中文 README
+⭐ 14 · TypeScript · MIT · 推送 2026-11-14 · [GitHub](https://github.com/gquthier/shorts-factory) · [官网](https://gquthier.github.io/shorts-factory/) · 个人维护 · 中文 README
 
 **把自有长视频转为竖版短视频并完成发布复盘的 Mac 工作室**
 

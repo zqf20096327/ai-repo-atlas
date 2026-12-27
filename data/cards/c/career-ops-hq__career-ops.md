@@ -1,10 +1,10 @@
 # career-ops-hq/career-ops
 
-⭐ 90,809 · JavaScript · MIT · 推送 2026-12-26 · [GitHub](https://github.com/career-ops-hq/career-ops) · [官网](https://career-ops.org) · 个人维护
+⭐ 90,995 · JavaScript · MIT · 推送 2026-12-27 · [GitHub](https://github.com/career-ops-hq/career-ops) · [官网](https://career-ops.org) · 个人维护
 
-**求职者的 AI 求职 agent：评分岗位、定制简历并草拟申请材料**
+**本地运行的 AI 求职 agent：评估职位、定制简历、准备面试**
 
-运行在用户已有 AI CLI 中的开源求职 agent：粘贴职位后检查岗位是否仍开放、按用户真实 CV 打 1-5 匹配分并建议弱匹配跳过（可覆盖），生成 ATS 友好 PDF 简历、求职信、申请邮件草稿与 STAR+R 面试准备材料，并跟踪申请漏斗与拒信模式。共享的 Map 汇聚数千公司数百万岗位，仅发送搜索过滤词，CV 不上传。代码不含自动提交与邮件发送功能，提交由用户手动完成。首次扫描需同意接入 Map；CV 会发送给用户所选的 AI 提供商。
+面向求职者的本地 CLI 工具：粘贴职位后检查岗位是否仍在招聘，按用户 CV 对职位打 1-5 分，生成 ATS 可读简历 PDF、求职信、面试 STAR+R 故事与谈判脚本，并记录申请漏斗与拒稿模式。所有提交动作由用户手动完成，脚本不发送申请或邮件；CV 不离开本机，仅发送给用户自选的 AI 提供商。共享 Map 汇聚数万公司职位，经用户同意后仅发送搜索过滤条件。通过 npx 在已用的 AI CLI 中运行。
 
 ## 筛选速览
 
@@ -27,27 +27,27 @@
 
 ## 能力要点
 
-- 按 JD 逐条要求加权评分 CV 匹配度（1-5），低于 4.0/5 建议不投
-- 生成 ATS 可读的定制 PDF 简历与关键词对齐的求职信（HTML+Playwright 管线）
-- 共享 Map 提供数百万岗位，仅发送搜索过滤词，CV 不离开本机
-- 代码层面阻止自动提交与发信，PDF 数字须来自用户 CV 或文章摘要
+- 按用户 CV 对职位打 1-5 分并给出是否申请的建议（低于 4.0 会提示跳过，可覆盖）
+- 生成 ATS 可读简历 PDF 与关键词对应的研究型求职信，HTML+Playwright 管线
+- 共享 Map：数万公司职位注册表，仅发送搜索过滤条件，不发 CV
+- 内置代码检查防止简历编造事实，并标记招聘贴合法性与无赞助信号
 
 ## 适用场景
 
-- 投递前验证岗位是否真实开放、是否值得投
-- 针对每个 JD 定制 ATS 友好简历和求职信
-- 准备行为面试问题并积累 STAR 故事库
-- 跟踪申请漏斗与拒信模式、识别重发岗位
+- 投递前评估某职位与我的 CV 匹配度，决定值不值得申请
+- 为每个 JD 定制 ATS 友好简历和求职信 PDF
+- 追踪申请漏斗、分析拒稿模式与各 ATS 通道通过率
+- 积累面试故事库并生成薪资谈判脚本
 
 ## 场景标签
 
-`AI 写作` · 领域:内容生成
+ · 领域:职业/求职工具
 
 ## 证据(README 行号)
 
 > L3:  The open-source AI job search agent.
-> L116: Paste a job. It tells you whether that night is worth it.
-> L164: |**A-H Evaluation**|Role summary, CV match (with how much each requirement matters for this posting, and whether t
+> L119: - **Not you?** It scores the role against your real CV and tells you to skip a weak fit. You can override it.
+> L131: - **Auto-submit an application.** It drafts the answer to every field; you review and click Submit. The script nev
 
 ## 星数曲线
 
@@ -63,4 +63,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-26 · 置信度 high · 依据 README sha `db8f5649ccc7` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-27 · 置信度 mid · 依据 README sha `11be882e6a42` · [字段定义](../../DATASET.md)*

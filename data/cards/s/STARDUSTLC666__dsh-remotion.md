@@ -1,6 +1,6 @@
 # STARDUSTLC666/dsh-remotion
 
-⭐ 54 · JavaScript · MIT · 推送 2026-12-13 · [GitHub](https://github.com/STARDUSTLC666/dsh-remotion) · [官网](https://github.com/STARDUSTLC666/dsh-suite) · 个人维护 · 中文 README
+⭐ 54 · JavaScript · MIT · 推送 2026-12-27 · [GitHub](https://github.com/STARDUSTLC666/dsh-remotion) · [官网](https://github.com/STARDUSTLC666/dsh-suite) · 个人维护 · 中文 README
 
 **DSH 插件：用 React+Remotion 生成并本机渲染 MP4 视频**
 

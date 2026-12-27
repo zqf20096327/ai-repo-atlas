@@ -1,6 +1,6 @@
 # skypilot-org/skypilot
 
-⭐ 11,013 · Python · Apache-2.0 · 推送 2026-12-26 · [GitHub](https://github.com/skypilot-org/skypilot) · [官网](https://skypilot.ai/) · 组织维护
+⭐ 11,016 · Python · Apache-2.0 · 推送 2026-12-27 · [GitHub](https://github.com/skypilot-org/skypilot) · [官网](https://skypilot.ai/) · 组织维护
 
 **统一调度多云与 K8s GPU 算力的 AI 工作负载平台**
 

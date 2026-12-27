@@ -1,6 +1,6 @@
 # josephleblanc/ploke
 
-⭐ 96 · Rust · NOASSERTION · 推送 2026-08-02 · [GitHub](https://github.com/josephleblanc/ploke) · [官网](https://ploke.dev/) · 个人维护
+⭐ 96 · Rust · NOASSERTION · 推送 2026-12-27 · [GitHub](https://github.com/josephleblanc/ploke) · [官网](https://ploke.dev/) · 个人维护
 
 **Rust 代码库的终端 LLM 协作工具：向量图索引+语义检索**
 

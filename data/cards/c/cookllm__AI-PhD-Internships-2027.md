@@ -1,6 +1,6 @@
 # cookllm/AI-PhD-Internships-2027
 
-⭐ 17 · MIT · 推送 2026-12-26 · [GitHub](https://github.com/cookllm/AI-PhD-Internships-2027) · [官网](https://cookllm.com/en/jobs/board?utm_source=github&utm_medium=readme&utm_campaign=phd-internships&utm_content=about) · 个人维护
+⭐ 17 · MIT · 推送 2026-12-27 · [GitHub](https://github.com/cookllm/AI-PhD-Internships-2027) · [官网](https://cookllm.com/en/jobs/board?utm_source=github&utm_medium=readme&utm_campaign=phd-internships&utm_content=about) · 个人维护
 
 **面向博士生的 AI/ML 研究实习岗位清单（2027 夏季及非周期批次）**
 

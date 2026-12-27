@@ -1,10 +1,10 @@
 # tickernelz/opencode-mem
 
-⭐ 1,979 · TypeScript · MIT · 推送 2026-12-26 · [GitHub](https://github.com/tickernelz/opencode-mem) · [官网](https://opencode-mem.zhafron.my.id) · 个人维护
+⭐ 1,983 · TypeScript · MIT · 推送 2026-12-27 · [GitHub](https://github.com/tickernelz/opencode-mem) · [官网](https://opencode-mem.zhafron.my.id) · 个人维护
 
-**为 OpenCode 编码 agent 提供本地向量库持久记忆的插件**
+**为 OpenCode 编码 agent 提供跨会话持久记忆的插件**
 
-一个 OpenCode 插件，通过内嵌 Turso 数据库（F32_BLOB 向量、精确余弦搜索）为 AI 编码 agent 提供跨会话的持久记忆：会话空闲时由后台 AI 请求自动抽取项目记忆，并在后续对话中将相关记忆与用户画像注入模型上下文。支持多 provider 摘要、12+ 本地 CPU 嵌入模型或 OpenAI 兼容嵌入 API、Web UI、凭据脱敏、Markdown 导出与 Git 同步备份。限制：musl Linux 与 Intel Mac 无原生绑定，旧 libSQL/DiskANN 索引需手动迁移。
+OpenCode v2 的插件：会话空闲时由后台 AI 请求提取技术工作为项目记忆，检索到的记忆与用户画像注入模型上下文，实现跨会话长期上下文留存。存储用内嵌 Turso 数据库的 F32_BLOB 向量做精确余弦检索，本地嵌入模型走 CPU 无需 GPU，也支持 OpenAI 兼容嵌入 API。附记忆去重、凭据脱敏、Markdown 导出、JSON 备份/Git 同步与 Web UI。通过 OpenCode plugins 列表安装，运行依赖 Bun 环境。
 
 ## 筛选速览
 
@@ -20,16 +20,16 @@
 
 ## 能力要点
 
-- 内嵌 Turso 向量数据库，无需独立向量库或自编译 SQLite
-- 会话空闲时自动抽取记忆并注入后续模型上下文
-- 12+ 本地 CPU 嵌入模型（无 GPU 要求）或 OpenAI 兼容嵌入 API
-- 捕获前凭据脱敏与 <private> 标签保护，支持导出/导入/Git 同步
+- 内嵌 Turso 数据库原生向量检索，无需独立向量库
+- 会话空闲时自动提取记忆，并按相关性注入模型上下文
+- 捕获前凭据脱敏（GitHub token、AWS key、PEM 私钥等格式）
+- 12+ 本地 CPU 嵌入模型，无需 GPU
 
 ## 适用场景
 
-- 让 OpenCode 编码 agent 在多次会话间保留项目上下文
-- 学习用户偏好与工作流形成跨项目用户画像
-- 在本地离线环境下运行 agent 记忆而不依赖远程服务
+- 让 OpenCode 编码 agent 记住项目偏好与工作模式，跨会话延续上下文
+- 在无 GPU 的本地机器上运行带向量检索的 agent 记忆系统
+- 通过 Git 仓库在多台设备间同步 agent 记忆
 
 ## 场景标签
 
@@ -38,8 +38,8 @@
 ## 证据(README 行号)
 
 > L14: A persistent memory system for AI coding agents that enables long-term context retention across sessions using loca
-> L23: - **Multi-provider AI support:** any provider configured in OpenCode (`opencodeProvider` / `opencodeModel`), or a m
-> L116: For OpenCode v2, add the package to the native `plugins` list:
+> L19: - **Intelligent prompt-based memory extraction (auto-capture):** when a session goes idle, a background AI request 
+> L20: - **Automatic recall:** relevant memories and the user profile are injected into the model's context (`chatMessage`
 
 ## 星数曲线
 
@@ -55,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-26 · 置信度 high · 依据 README sha `f08cff0e38ff` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-27 · 置信度 high · 依据 README sha `819500b0f084` · [字段定义](../../DATASET.md)*

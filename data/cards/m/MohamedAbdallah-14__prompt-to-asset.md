@@ -1,6 +1,6 @@
 # MohamedAbdallah-14/prompt-to-asset
 
-⭐ 26 · TypeScript · MIT · 推送 2026-10-18 · [GitHub](https://github.com/MohamedAbdallah-14/prompt-to-asset) · [官网](https://www.npmjs.com/package/prompt-to-asset) · 个人维护
+⭐ 27 · TypeScript · MIT · 推送 2026-10-18 · [GitHub](https://github.com/MohamedAbdallah-14/prompt-to-asset) · [官网](https://www.npmjs.com/package/prompt-to-asset) · 个人维护
 
 **给开发者的免费图像资产生成 MCP server + CLI**
 

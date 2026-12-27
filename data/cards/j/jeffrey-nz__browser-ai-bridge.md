@@ -1,6 +1,6 @@
 # jeffrey-nz/browser-ai-bridge
 
-⭐ 17 · JavaScript · MIT · 推送 2026-12-26 · [GitHub](https://github.com/jeffrey-nz/browser-ai-bridge) · 个人维护
+⭐ 17 · JavaScript · MIT · 推送 2026-12-27 · [GitHub](https://github.com/jeffrey-nz/browser-ai-bridge) · 个人维护
 
 **经本地 REST API 统一调用浏览器中已登录的各 AI 网页服务**
 

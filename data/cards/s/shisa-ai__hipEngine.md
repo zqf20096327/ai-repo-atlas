@@ -1,6 +1,6 @@
 # shisa-ai/hipEngine
 
-⭐ 105 · Python · AGPL-3.0 · 推送 2026-12-26 · [GitHub](https://github.com/shisa-ai/hipEngine) · 组织维护
+⭐ 106 · Python · AGPL-3.0 · 推送 2026-12-27 · [GitHub](https://github.com/shisa-ai/hipEngine) · 组织维护
 
 **面向 AMD Radeon GPU 的 ROCm 原生本地 LLM 推理引擎**
 

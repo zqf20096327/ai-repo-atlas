@@ -1,6 +1,6 @@
 # shramanb113/ZENITH
 
-⭐ 35 · Go · MIT · 推送 2026-12-25 · [GitHub](https://github.com/shramanb113/ZENITH) · [官网](https://shramanb113.github.io/ZENITH/) · 个人维护
+⭐ 35 · Go · MIT · 推送 2026-12-27 · [GitHub](https://github.com/shramanb113/ZENITH) · [官网](https://shramanb113.github.io/ZENITH/) · 个人维护
 
 **给 AI agent 提供本地混合检索与引用来源的搜索库**
 

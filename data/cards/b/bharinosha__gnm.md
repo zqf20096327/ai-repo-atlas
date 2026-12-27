@@ -1,6 +1,6 @@
 # bharinosha/gnm
 
-⭐ 571 · Python · NOASSERTION · 推送 2026-12-25 · [GitHub](https://github.com/bharinosha/gnm) · [官网](https://bharinosha.github.io/gnm/) · 个人维护
+⭐ 570 · Python · NOASSERTION · 推送 2026-12-27 · [GitHub](https://github.com/bharinosha/gnm) · [官网](https://bharinosha.github.io/gnm/) · 个人维护
 
 **从普通视频恢复人体体型与姿态的人体参数模型与感知工具**
 

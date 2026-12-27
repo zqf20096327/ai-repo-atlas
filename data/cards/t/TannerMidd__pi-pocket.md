@@ -1,10 +1,10 @@
 # TannerMidd/pi-pocket
 
-⭐ 1,010 · TypeScript · MIT · 推送 2026-12-26 · [GitHub](https://github.com/TannerMidd/pi-pocket) · [官网](https://tannermidd.github.io/pi-pocket/) · 组织维护
+⭐ 1,013 · TypeScript · MIT · 推送 2026-12-27 · [GitHub](https://github.com/TannerMidd/pi-pocket) · [官网](https://tannermidd.github.io/pi-pocket/) · 个人维护
 
-**手机上访问与协作管理本地 Pi 编码 agent 会话的 Web 应用**
+**为 Pi 编码 agent 提供移动端多人自托管 Web 界面**
 
-为 Pi 编码 agent 提供移动端优先的多人文 Web 界面：会话在用户自己的机器上运行，可通过手机查看 diff、测试结果，并邀请队友共同驾驶会话。基于 Pi Durable，服务器重启后可从单个 SQLite 文件恢复；提供子代理与 Agent Teams、按需分组（Needs you/Ready to read 等）、本地 ONNX 分类模型 Pulse Nano、Discord/Slack/Telegram/Matrix 中继、记忆审批机制。需 Node.js 22.19+，Desktop 应用处于 alpha 阶段。
+基于 Pi Durable 的自托管、移动优先 Web 应用：在浏览器或手机上查看与操控本机运行的 Pi 编码 agent，Pi 在用户自己的机器与项目中运行。功能包括 SQLite 会话持久化、子代理与 Agent Teams、本地 ONNX 分类模型 Pulse Nano、接入 Discord/Slack/Telegram/Matrix 的 Relay、会话记忆与多人协作（邀请队友旁观或接管）。通过 npm 或安装包安装；另有独立的 Desktop 原生应用（alpha，自报约 97% 功能覆盖，交互场景建议用 Web 版）。
 
 ## 筛选速览
 
@@ -20,17 +20,16 @@
 
 ## 能力要点
 
-- 会话由 Pi Durable 从单个 SQLite 文件持久化，重启可恢复
-- 多人的同时驾驶/旁观，含会话优先级分组与 PiP 跟随
-- 本地 ONNX 分类模型 Pulse Nano（~123 MB，无云 API 调用）
-- 支持 Discord/Slack/Telegram/Matrix 中继接入与 tailscale/cloudflare 远程访问
+- Pi Durable 持久化：服务器重启后从单个 SQLite 文件恢复运行
+- 本地分类模型 Pulse Nano（约 123 MB ONNX，CPU 运行，无云 API 调用）
+- 多人会话：邀请队友旁观或接管，Priority 按状态分组会话
+- Relay 接入 Discord/Slack/Telegram/Matrix，无需公网服务器
 
 ## 适用场景
 
-- 在电脑上启动编码会话，用手机查看 diff 和测试结果
-- 邀请队友进入同一会话协作驾驶或排队追问
-- 自托管场景下通过局域网/tailnet/隧道访问本机 agent
-- 用 /schedule、/until、/watch 管理后台任务与 PR 监控
+- 在手机上查看电脑上 Pi 编码会话的 diff 与测试结果
+- 邀请队友共同查看或操控同一 agent 会话
+- 通过 Telegram/Discord 等向本地 Pi 会话发送消息
 
 ## 场景标签
 
@@ -56,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-23 · 置信度 high · 依据 README sha `57868e1839ef` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-27 · 置信度 high · 依据 README sha `bba47cea1dd5` · [字段定义](../../DATASET.md)*

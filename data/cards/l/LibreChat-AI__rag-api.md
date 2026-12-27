@@ -1,6 +1,6 @@
 # LibreChat-AI/rag-api
 
-⭐ 936 · Python · MIT · 推送 2026-12-24 · [GitHub](https://github.com/LibreChat-AI/rag-api) · [官网](https://librechat.ai/) · 组织维护
+⭐ 936 · Python · MIT · 推送 2026-12-27 · [GitHub](https://github.com/LibreChat-AI/rag-api) · [官网](https://librechat.ai/) · 组织维护
 
 **面向 LibreChat 的基于 ID 的 RAG 文档索引检索 API**
 

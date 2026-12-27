@@ -1,6 +1,6 @@
 # chrishayuk/larql
 
-⭐ 1,202 · Rust · Apache-2.0 · 推送 2026-12-26 · [GitHub](https://github.com/chrishayuk/larql) · [官网](https://vindex3.org) · 个人维护
+⭐ 1,203 · Rust · Apache-2.0 · 推送 2026-12-26 · [GitHub](https://github.com/chrishayuk/larql) · [官网](https://vindex3.org) · 个人维护
 
 **可查询与干预模型计算过程的机制可解释性推理引擎**
 

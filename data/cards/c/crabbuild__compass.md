@@ -1,6 +1,6 @@
 # crabbuild/compass
 
-⭐ 176 · Rust · NOASSERTION · 推送 2026-10-20 · [GitHub](https://github.com/crabbuild/compass) · [官网](https://compass.crab.build) · 组织维护
+⭐ 177 · Rust · NOASSERTION · 推送 2026-10-20 · [GitHub](https://github.com/crabbuild/compass) · [官网](https://compass.crab.build) · 组织维护
 
 **本地优先的代码知识图谱引擎：为人和编码助手提供代码库结构地图**
 

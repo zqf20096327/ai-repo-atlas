@@ -1,10 +1,10 @@
 # web-casa/divemakeup
 
-⭐ 1,514 · Go · Apache-2.0 · 推送 2026-12-26 · [GitHub](https://github.com/web-casa/divemakeup) · [官网](https://dive.makeup) · 组织维护 · 中文 README
+⭐ 1,525 · Go · Apache-2.0 · 推送 2026-12-27 · [GitHub](https://github.com/web-casa/divemakeup) · [官网](https://dive.makeup) · 组织维护 · 中文 README
 
-**开源跨平台桌面 AI 伴侣：语音+屏幕标注驱动的 Computer Use 助手**
+**开源桌面 AI 伴侣：看屏幕、代操作或指路**
 
-纯 Go 编写的可视化桌面 AI 教程与可控 Computer Use 伴侣，约 30 MB 内存、无 Electron，支持 macOS 14+、Windows 10/11 与 Linux（Wayland/X11）。通过截图进行视觉定位（48 元素 SoM grounding），提供语音到操作的实时执行、4 级安全模式（Full Auto/AI Auto/Ask First/Read-Only）、隔离审批进程与 0-LLM 撤销。模型侧采用 BYOK，接入多家云 API，并内置 5 后端本地引擎（llama-server、Ollama、LM Studio、Lemonade、oMLX）。提供 13 个 Ed25519 签名技能与 MCP 2.0（stdio/HTTP/SSE），从 GitHub Releases 下载安装包，源码构建需 Go 1.27.5。
+跨 macOS 14+/Windows/Linux 的开源桌面 AI 伴侣，纯 Go 原生实现，约占 30 MB 内存、无 Electron。用户语音或文字下达指令后，它读取屏幕内容，提供两种模式：代用户点击输入的 Do it for me，与圈出位置逐步讲解的 Just show me。内置四档安全模式（Full Auto 至 Read-Only）、撤销回放、独立审批进程与多进程隔离架构，支持 BYOK 接入云/本地模型并提供 MCP 2.0 服务器。默认读为主，终端命令、支付与删除需先批准。
 
 ## 筛选速览
 
@@ -20,27 +20,27 @@
 
 ## 能力要点
 
-- 语音到操作与只读屏幕标注，默认只读、4 模式安全控制
-- 5 后端本地 LLM 引擎（llama-server/Ollama/LM Studio/Lemonade/oMLX）与 BYOK 云端接入
-- 13 个 Ed25519 签名桌面技能 + MCP 2.0（stdio 与 HTTP/SSE）
-- 7 进程隔离架构：审批、Broker、监督与回放时间线
+- 纯 Go 原生，7 个隔离进程的纵深防御架构与独立审批二进制
+- 四档安全模式：Full Auto / AI Auto / Approval / Read-Only
+- BYOK：Qwen、Gemini、OpenAI 等云端模型与 llama-server、Ollama、LM Studio 等本地运行时
+- MCP 2.0 服务器（stdio + loopback HTTP/SSE）供其他 agent 接入
 
 ## 适用场景
 
-- 让 AI 依语音指令在桌面上执行分步操作并实时预览
-- 在本地模型/自有 API key 下运行 Computer Use 助手
-- 通过 MCP 将桌面观测能力接入 Claude/Cursor 等宿主
-- 对 AI 操作进行隔离审批与逐步审计回放
+- 语音指令让 AI 代为填写表单、整理文件、操作应用
+- 学习模式让 AI 圈点屏幕并逐步讲解操作方法
+- 以只读模式在桌面获得操作指引而不交出控制权
+- 通过 MCP 让其他 agent 调用桌面操作能力
 
 ## 场景标签
 
-`GUI 自动化` · 领域:效率与自动化
+`GUI 自动化` `AI 助手` · 领域:效率与自动化
 
 ## 证据(README 行号)
 
-> L15:  Open-source, cross-platform visual desktop AI tutor &amp; controllable Computer Use companion — built in 100% pure
-> L81: |**Models &amp; Privacy**|**BYOK + 5-Backend Local `$0` Engine + CLI Bridges** — Qwen Omni, Gemini Live, OpenAI, MO
-> L83: |**Ecosystem**|**13 Signed Visual Skills** (`dive.makeup/skills`) + **MCP 2.0** (`stdio` &amp; HTTP/SSE)|Closed plu
+> L15:  An open-source AI companion for your desktop. It sees your screen, then points the way or does it for you.
+> L54: - **Do it for me** — it clicks and types for you. Except in Full Auto, it asks first for terminal commands, payment
+> L89: - **Local, at no cost:** the built-in `llama-server`, or Ollama, LM Studio, Lemonade and oMLX.
 
 ## 星数曲线
 
@@ -56,4 +56,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-26 · 置信度 high · 依据 README sha `a90993e0c94f` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-27 · 置信度 high · 依据 README sha `aee5704f861b` · [字段定义](../../DATASET.md)*

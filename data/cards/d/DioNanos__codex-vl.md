@@ -1,6 +1,6 @@
 # DioNanos/codex-vl
 
-⭐ 17 · Rust · Apache-2.0 · 推送 2026-12-19 · [GitHub](https://github.com/DioNanos/codex-vl) · [官网](https://www.npmjs.com/package/@mmmbuto/codex-vl) · 个人维护
+⭐ 17 · Rust · Apache-2.0 · 推送 2026-12-26 · [GitHub](https://github.com/DioNanos/codex-vl) · [官网](https://www.npmjs.com/package/@mmmbuto/codex-vl) · 个人维护
 
 **OpenAI Codex CLI 的社区分支，为 Linux/Termux/macOS 加本地循环编排**
 

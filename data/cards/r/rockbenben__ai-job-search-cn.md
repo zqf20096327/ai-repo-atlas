@@ -1,6 +1,6 @@
 # rockbenben/ai-job-search-cn
 
-⭐ 59 · Python · MIT · 推送 2026-12-25 · [GitHub](https://github.com/rockbenben/ai-job-search-cn) · [官网](https://github.com/rockbenben/ai-job-search-cn/blob/main/SETUP.md) · 个人维护 · 中文 README
+⭐ 60 · Python · MIT · 推送 2026-12-25 · [GitHub](https://github.com/rockbenben/ai-job-search-cn) · [官网](https://github.com/rockbenben/ai-job-search-cn/blob/main/SETUP.md) · 个人维护 · 中文 README
 
 **AI 工具驱动的国内求职助手：搜岗筛选并备好投递材料**
 

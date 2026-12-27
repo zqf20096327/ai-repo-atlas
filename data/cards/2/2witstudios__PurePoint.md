@@ -1,6 +1,6 @@
 # 2witstudios/PurePoint
 
-⭐ 28 · Rust · MIT · 推送 2026-12-26 · [GitHub](https://github.com/2witstudios/PurePoint) · [官网](https://PurePoint.dev) · 组织维护
+⭐ 28 · Rust · MIT · 推送 2026-12-27 · [GitHub](https://github.com/2witstudios/PurePoint) · [官网](https://PurePoint.dev) · 组织维护
 
 **给开发者的编码 agent 多路复用器：集中编排 Claude Code/Codex 等**
 

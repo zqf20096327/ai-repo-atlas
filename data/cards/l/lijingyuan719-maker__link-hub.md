@@ -1,6 +1,6 @@
 # lijingyuan719-maker/link-hub
 
-⭐ 3 · Go · MIT · 推送 2026-12-21 · [GitHub](https://github.com/lijingyuan719-maker/link-hub) · 个人维护 · 中文 README
+⭐ 4 · Go · MIT · 推送 2026-12-21 · [GitHub](https://github.com/lijingyuan719-maker/link-hub) · 个人维护 · 中文 README
 
 **自部署多设备 AI Agent 中枢与低带宽远程桌面，手机操控多台电脑**
 

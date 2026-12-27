@@ -1,6 +1,6 @@
 # winlin926/dsh-carry
 
-⭐ 26 · TypeScript · MIT · 推送 2026-12-25 · [GitHub](https://github.com/winlin926/dsh-carry) · [官网](https://awesome-dsh-plugin.com/p/winlin926/dsh-carry/) · 个人维护 · 中文 README
+⭐ 26 · TypeScript · MIT · 推送 2026-12-26 · [GitHub](https://github.com/winlin926/dsh-carry) · [官网](https://awesome-dsh-plugin.com/p/winlin926/dsh-carry/) · 个人维护 · 中文 README
 
 **DSH 远程控制插件：手机扫码访问官方 Web 界面**
 

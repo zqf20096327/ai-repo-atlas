@@ -1,6 +1,6 @@
 # yyexee/crawl4ai
 
-⭐ 153 · Python · NOASSERTION · 推送 2026-12-25 · [GitHub](https://github.com/yyexee/crawl4ai) · [官网](https://yyexee.github.io/crawl4ai/) · 个人维护
+⭐ 153 · Python · NOASSERTION · 推送 2026-12-27 · [GitHub](https://github.com/yyexee/crawl4ai) · [官网](https://yyexee.github.io/crawl4ai/) · 个人维护
 
 **为 LLM 生成可直接使用的网页爬取与内容提取工具**
 

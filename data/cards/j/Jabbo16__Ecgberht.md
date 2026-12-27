@@ -1,6 +1,6 @@
 # Jabbo16/Ecgberht
 
-⭐ 27 · Java · MIT · 推送 2026-12-25 · [GitHub](https://github.com/Jabbo16/Ecgberht) · 个人维护
+⭐ 27 · Java · MIT · 推送 2026-12-27 · [GitHub](https://github.com/Jabbo16/Ecgberht) · 个人维护
 
 **Java 编写的 StarCraft: Brood War 游戏 AI bot**
 

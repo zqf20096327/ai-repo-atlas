@@ -1,6 +1,6 @@
 # whoashish115/meloryn-world
 
-⭐ 13 · Python · Apache-2.0 · 推送 2026-12-26 · [GitHub](https://github.com/whoashish115/meloryn-world) · 个人维护
+⭐ 15 · Python · Apache-2.0 · 推送 2026-12-27 · [GitHub](https://github.com/whoashish115/meloryn-world) · 个人维护
 
 **180M 扩散世界模型逐帧生成的像素风平台跳跃游戏**
 

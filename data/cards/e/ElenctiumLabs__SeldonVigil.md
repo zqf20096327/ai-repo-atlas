@@ -1,6 +1,6 @@
 # ElenctiumLabs/SeldonVigil
 
-⭐ 3 · C# · MIT · 推送 2026-12-10 · [GitHub](https://github.com/ElenctiumLabs/SeldonVigil) · 组织维护
+⭐ — · [GitHub]() · 组织维护
 
 **面向 AI Agent 系统的可观测、安全与治理平台**
 
@@ -11,7 +11,7 @@
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-ecosystem` | LLM/agent 周边工具 |
-| 许可风险 | `permissive` | MIT |
+| 许可风险 | `permissive` | — |
 | 部署形态 | `self-host` | docker 或自建部署 |
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |

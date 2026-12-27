@@ -1,6 +1,6 @@
 # YuyanYYt/AirCue
 
-⭐ 33 · Swift · Apache-2.0 · 推送 2026-12-26 · [GitHub](https://github.com/YuyanYYt/AirCue) · 个人维护 · 中文 README
+⭐ 34 · Swift · Apache-2.0 · 推送 2026-12-27 · [GitHub](https://github.com/YuyanYYt/AirCue) · 个人维护 · 中文 README
 
 **macOS 菜单栏实时语音视觉桌面操作助手，用户说出目标即可执行**
 

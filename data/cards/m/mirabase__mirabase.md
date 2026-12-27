@@ -1,10 +1,10 @@
 # mirabase/mirabase
 
-⭐ 1,709 · TypeScript · Apache-2.0 · 推送 2026-12-26 · [GitHub](https://github.com/mirabase/mirabase) · [官网](https://mirabase.io) · 组织维护 · 中文 README
+⭐ 1,796 · TypeScript · Apache-2.0 · 推送 2026-12-27 · [GitHub](https://github.com/mirabase/mirabase) · [官网](https://mirabase.io) · 组织维护
 
-**给 AI agent 提供共享文件、知识与长期记忆的上下文系统**
+**给 AI agent 提供跨会话共享的记忆与上下文系统**
 
-开源的 AI agent 上下文系统，Apache-2.0 许可。核心是 Context Compiler：将版本化文件系统、可检索知识库与长期记忆编译为每个任务一份带引用、有 token 预算的 context pack。文件每次修改生成不可变版本，可 diff 与回滚；记忆条目引用来源版本与句子并随文件变更后台更新（需接入语言模型）。多个 agent（MCP 客户端、REST API、TS/Python/Go SDK）共享同一 Space，各带独立权限。可自托管（Docker）或使用运行同引擎的官方云服务。
+开源的 AI agent 上下文系统（Apache-2.0），核心为 Context Compiler：将带版本的文件、可检索的知识库与长期记忆编译为单次任务引用的、受 token 预算约束的上下文包。文件每次修改生成不可变版本，支持 diff 与回滚；记忆条目引用来源版本与句子，文件变更后在后台更新。Claude Code、Codex、Cursor 等 MCP 客户端共享同一 Space，也可经 REST API 或 TypeScript/Python/Go SDK 接入。可 Docker 自托管或使用 Mirabase Cloud。
 
 ## 筛选速览
 
@@ -20,27 +20,26 @@
 
 ## 能力要点
 
-- Context Compiler 按任务输出带引用、带 token 预算的 context pack
-- 版本化文件系统：每次变更不可变，支持 diff、回滚与 If-Match 乐观写
-- 长期记忆引用来源版本与句子，文件变更后自动更新
-- 提供 MCP 服务器、REST API 与 TypeScript/Python/Go SDK 及多框架集成包
+- Context Compiler 按任务输出带引用、受 token 预算约束的上下文包
+- 文件不可变版本管理，写入可携带 base 版本防止覆盖（412 拒绝）
+- 记忆引用来源版本与句子，随文件变更后台更新
+- 提供 npm/PyPI 上的 LangChain、LlamaIndex、CrewAI 等集成包
 
 ## 适用场景
 
 - 让 Claude Code、Codex、Cursor 跨会话共享项目文件与记忆
-- 为自建 agent 或聊天产品提供统一的文件、搜索与记忆 API
-- 在文件改动后让新 agent 基于最新事实并引用来源作答
-- 用版本回滚与写前校验防止 agent 覆盖他人改动
+- 自托管一套替代文件存储+向量检索+记忆库的统一 API
+- 以本地 Ollama 或 provider key 配置记忆提取与引用回答
 
 ## 场景标签
 
-`Agent 记忆` `RAG` · 领域:Agent 开发
+`Agent 记忆` · 领域:Agent 开发
 
 ## 证据(README 行号)
 
 > L3: **Mirabase is an open-source context system for AI agents: everything you need to give your agents better context.**
+> L5: - **Who it is for:** People who want coding agents (Claude Code, Codex, Cursor) to share project files and memory ac
 > L98: Mirabase is an open-source context system for AI agents, licensed under Apache-2.0: one engine keeps a versioned fi
-> L107: - **Context Compiler.** One call returns the cited passages and memories a task needs within its token budget: on 
 
 ## 星数曲线
 
@@ -56,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-27 · 置信度 high · 依据 README sha `1e2c5cf71af2` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-27 · 置信度 high · 依据 README sha `534ccfaf16b3` · [字段定义](../../DATASET.md)*

@@ -1,6 +1,6 @@
 # DaoyuanLi2816/mini-verl
 
-⭐ 316 · Python · Apache-2.0 · 推送 2026-12-25 · [GitHub](https://github.com/DaoyuanLi2816/mini-verl) · [官网](https://daoyuanli2816.github.io/mini-verl/) · 个人维护 · 中文 README
+⭐ 316 · Python · Apache-2.0 · 推送 2026-12-27 · [GitHub](https://github.com/DaoyuanLi2816/mini-verl) · [官网](https://daoyuanli2816.github.io/mini-verl/) · 个人维护 · 中文 README
 
 **单 GPU 运行 PPO/GRPO/蒸馏的 verl 兼容训练库**
 

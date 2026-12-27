@@ -1,6 +1,6 @@
 # juliosuas/ghost
 
-⭐ 14 · Python · MIT · 推送 2026-12-25 · [GitHub](https://github.com/juliosuas/ghost) · [官网](https://github.com/juliosuas/ghost) · 个人维护
+⭐ 15 · Python · MIT · 推送 2026-12-26 · [GitHub](https://github.com/juliosuas/ghost) · [官网](https://github.com/juliosuas/ghost) · 个人维护
 
 **本地授权 OSINT 调查工作台：单目标多向量取证与带出处的报告**
 

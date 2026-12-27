@@ -1,6 +1,6 @@
 # docling-project/docling.rs
 
-⭐ 201 · Rust · MIT · 推送 2026-12-26 · [GitHub](https://github.com/docling-project/docling.rs) · 组织维护
+⭐ 201 · Rust · MIT · 推送 2026-12-27 · [GitHub](https://github.com/docling-project/docling.rs) · 组织维护
 
 **文档转 Markdown/JSON 的 Rust 实现，供 LLM 与 RAG 管线读取**
 

@@ -1,6 +1,6 @@
 # ThinkInAIXYZ/deepchat
 
-⭐ 6,466 · TypeScript · Apache-2.0 · 推送 2026-12-26 · [GitHub](https://github.com/ThinkInAIXYZ/deepchat) · [官网](https://deepchat.thinkinai.xyz/) · 组织维护 · 中文 README
+⭐ 6,466 · TypeScript · Apache-2.0 · 推送 2026-12-27 · [GitHub](https://github.com/ThinkInAIXYZ/deepchat) · [官网](https://deepchat.thinkinai.xyz/) · 组织维护 · 中文 README
 
 **本地优先的 AI Agent 桌面客户端，聚合多模型与工具**
 

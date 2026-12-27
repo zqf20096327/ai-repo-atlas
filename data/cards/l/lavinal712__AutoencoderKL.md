@@ -1,6 +1,6 @@
 # lavinal712/AutoencoderKL
 
-⭐ 93 · Python · MIT · 推送 2026-12-26 · [GitHub](https://github.com/lavinal712/AutoencoderKL) · 个人维护
+⭐ 93 · Python · MIT · 推送 2026-12-27 · [GitHub](https://github.com/lavinal712/AutoencoderKL) · 个人维护
 
 **为研究者提供训练、微调与评测自编码器的 PyTorch Lightning 工具包**
 

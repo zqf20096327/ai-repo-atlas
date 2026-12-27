@@ -1,6 +1,6 @@
 # Cosmo-Loop/action-gate
 
-⭐ 3 · TypeScript · Apache-2.0 · 推送 2026-12-23 · [GitHub](https://github.com/Cosmo-Loop/action-gate) · [官网](https://cosmoax.pages.dev) · 组织维护 · 中文 README
+⭐ 3 · TypeScript · Apache-2.0 · 推送 2026-12-27 · [GitHub](https://github.com/Cosmo-Loop/action-gate) · [官网](https://cosmoax.pages.dev) · 组织维护 · 中文 README
 
 **给业务系统 AI copilot 加审批门的执行管控库**
 

@@ -1,10 +1,10 @@
 # harry0703/MoneyPrinterTurbo
 
-⭐ 150,937 · Python · MIT · 推送 2026-12-26 · [GitHub](https://github.com/harry0703/MoneyPrinterTurbo) · 个人维护 · 中文 README
+⭐ 151,046 · Python · MIT · 推送 2026-12-27 · [GitHub](https://github.com/harry0703/MoneyPrinterTurbo) · 个人维护 · 中文 README
 
-**给创作者：按主题一键生成脚本、配音、字幕齐备的短视频**
+**输入主题关键词一键生成高清短视频的创作者工具**
 
-以主题或关键词为输入，自动化完成脚本生成、素材匹配、配音、字幕、配乐与剪辑合成，输出高清短视频，支持 9:16、16:9、1:1 三种画幅与批量生成。提供 WebUI、API、CLI 与 AI Agent 四种使用方式，并支持一键发布至 TikTok、Instagram、YouTube Shorts。脚本与配音环节依赖外部模型服务（LLM、TTS 多为云服务，部分需 API Key）；本地部署需 Python 3.11+，提供桌面版、pip、Docker 与源码多种安装途径，另可在 Google Colab 运行。
+从主题或关键词出发，自动完成视频脚本生成、素材匹配、配音、字幕与背景音乐合成，输出高清短视频。提供 WebUI、API、CLI 和桌面版多种使用入口，支持批量生成与任务历史。脚本生成接入多家 LLM 服务，配音集成 Edge TTS、Azure Speech 等多种 TTS，字幕可由本地 Whisper 生成，并可一键上传至 TikTok、Instagram 和 YouTube Shorts。GPU 非必需，但本地转录与批量处理建议使用独立显卡。
 
 ## 筛选速览
 
@@ -27,26 +27,26 @@
 
 ## 能力要点
 
-- 从主题自动完成脚本、配音、素材、字幕、配乐与剪辑全流程，支持各环节替换为自定义内容
-- 支持批量生成多条成片、任务历史与生成设置导入导出
-- 集成多种配音服务（含免费的 Edge TTS）与本地 Whisper 字幕生成
-- 生成后可自动上传至 TikTok、Instagram 和 YouTube Shorts
+- 四种使用方式：AI Agent、WebUI、API 和 CLI
+- 集成 Edge TTS（免费无需 API Key）等十余种配音服务，并支持声音克隆
+- 脚本、配音、素材、字幕、配乐全流程自动化，每环节可替换自定义内容
+- 生成后可自动发布至 TikTok、Instagram、YouTube Shorts
 
 ## 适用场景
 
-- 为短视频账号批量生产主题视频
-- 营销内容快速生成多平台分发素材
-- 不想手动剪辑，用关键词一键出片
+- 给一个主题批量产出多条短视频成片
+- 用本地图片视频或库存素材自动剪辑带配音字幕的视频
+- 生成后自动发布到短视频平台
 
 ## 场景标签
 
-`工作流自动化` `语音合成` `视频生成` · 领域:效率与自动化
+`视频生成` · 领域:内容生成
 
 ## 证据(README 行号)
 
 > L5: 只需提供视频 主题 或 关键词 ，即可自动生成视频脚本、匹配素材、生成字幕和背景音乐，并合成高清短视频。
 > L181: - [x] 支持 Kimi / Moonshot AI、OpenAI、Anthropic Claude、Google Gemini、DeepSeek、阿里云通义千问、Microsoft Azure OpenAI、火山引擎方舟、x
-> L220: - [x] 支持竖屏 `9:16（1080×1920）`、横屏 `16:9（1920×1080）` 和方形 `1:1（1080×1080）`
+> L173: - [x] 提供 **AI Agent、WebUI、API 和 CLI** 四种使用方式，既能快速上手，也能接入自动化流程
 
 ## 星数曲线
 
@@ -62,4 +62,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-26 · 置信度 high · 依据 README sha `747e8a4ee039` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-27 · 置信度 high · 依据 README sha `c61835ad4250` · [字段定义](../../DATASET.md)*

@@ -1,6 +1,6 @@
 # dshworks/awesome-dsh-plugins
 
-⭐ 39 · JavaScript · MIT · 推送 2026-12-26 · [GitHub](https://github.com/dshworks/awesome-dsh-plugins) · [官网](https://dsh.works/awesome-dsh-plugins/) · 组织维护 · 中文 README
+⭐ 39 · JavaScript · MIT · 推送 2026-12-27 · [GitHub](https://github.com/dshworks/awesome-dsh-plugins) · [官网](https://dsh.works/awesome-dsh-plugins/) · 组织维护 · 中文 README
 
 **dsh 插件/技能的开源数据化注册表（49,776 条）**
 

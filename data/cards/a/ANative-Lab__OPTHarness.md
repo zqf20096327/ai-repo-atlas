@@ -1,6 +1,6 @@
 # ANative-Lab/OPTHarness
 
-⭐ 27 · Python · MIT · 推送 2026-12-24 · [GitHub](https://github.com/ANative-Lab/OPTHarness) · 组织维护
+⭐ 30 · Python · MIT · 推送 2026-12-24 · [GitHub](https://github.com/ANative-Lab/OPTHarness) · 组织维护
 
 **构建、评测与优化任务专用 LLM agent harness 的模块化框架**
 

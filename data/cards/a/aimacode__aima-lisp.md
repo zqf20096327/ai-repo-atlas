@@ -1,6 +1,6 @@
 # aimacode/aima-lisp
 
-⭐ 444 · Common Lisp · MIT · 推送 2026-12-23 · [GitHub](https://github.com/aimacode/aima-lisp) · [官网](https://aima.cs.berkeley.edu/) · 组织维护
+⭐ 443 · Common Lisp · MIT · 推送 2026-12-23 · [GitHub](https://github.com/aimacode/aima-lisp) · [官网](https://aima.cs.berkeley.edu/) · 组织维护
 
 **AIMA 教材算法的 Common Lisp 实现，供学习配套使用**
 

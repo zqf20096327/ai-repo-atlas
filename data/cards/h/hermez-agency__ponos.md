@@ -1,6 +1,6 @@
 # hermez-agency/ponos
 
-⭐ 119 · TypeScript · MIT · 推送 2026-12-26 · [GitHub](https://github.com/hermez-agency/ponos) · [官网](https://the-ponos.app) · 组织维护
+⭐ 118 · TypeScript · MIT · 推送 2026-12-27 · [GitHub](https://github.com/hermez-agency/ponos) · [官网](https://the-ponos.app) · 组织维护
 
 **在本地看板上用 Claude Code 跑工单，产出 PR、文稿或发布**
 

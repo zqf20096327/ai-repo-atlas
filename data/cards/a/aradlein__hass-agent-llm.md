@@ -1,6 +1,6 @@
 # aradlein/hass-agent-llm
 
-⭐ 50 · Python · MIT · 推送 2026-11-16 · [GitHub](https://github.com/aradlein/hass-agent-llm) · 个人维护
+⭐ 49 · Python · MIT · 推送 2026-11-16 · [GitHub](https://github.com/aradlein/hass-agent-llm) · 个人维护
 
 **用任意 OpenAI 兼容 LLM 控制和查询 Home Assistant 智能家居**
 

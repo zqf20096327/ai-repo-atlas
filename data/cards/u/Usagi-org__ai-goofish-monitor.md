@@ -1,10 +1,10 @@
 # Usagi-org/ai-goofish-monitor
 
-⭐ 22,952 · Python · MIT · 推送 2026-12-18 · [GitHub](https://github.com/Usagi-org/ai-goofish-monitor) · 个人维护 · 中文 README
+⭐ 22,980 · Python · MIT · 推送 2026-12-27 · [GitHub](https://github.com/Usagi-org/ai-goofish-monitor) · 组织维护 · 中文 README
 
-**闲鱼商品监控工具：AI 分析帮用户筛选心仪商品**
+**用 Playwright+AI 监控闲鱼商品并智能筛选的系统**
 
-基于 Playwright 的闲鱼多任务监控系统，提供 Web 管理界面。用户可用自然语言描述需求，由 AI 生成筛选标准；抓取的商品经多模态模型深度分析后推送结果。支持多任务并发、Cron 定时调度、省/市/区三级区域筛选、多账号与代理池轮换，通过 ntfy.sh、企业微信、Bark、Telegram、Webhook 等渠道通知。数据存储于 SQLite，需配置 OpenAI 兼容接口的 API Key 方可使用 AI 功能。README 提示需遵守闲鱼用户协议，项目仅供学习研究。
+基于 Playwright 爬取闲鱼页面的多任务监控系统，提供 FastAPI + Vite 构建的 Web 管理界面。用户通过自然语言或关键词规则创建监控任务，配置价格范围、发布时间与省市区筛选，多模态模型对抓取到的商品图片与信息进行分析，结果存入 SQLite 并通过 ntfy、企业微信、Bark、Telegram、Webhook 推送。支持多账号登录态管理、代理池轮换、Cron 定时调度。AI 接入需自备 OpenAI 兼容接口的 API Key；抓取依赖闲鱼登录态，README 提醒遵守平台协议。
 
 ## 筛选速览
 
@@ -27,16 +27,16 @@
 
 ## 能力要点
 
-- 自然语言创建监控任务，AI 后台异步生成分析标准
-- 多模态模型分析商品，任务独立配置关键词、价格与 Prompt
-- 多账号管理与代理池轮换，含失败重试与暂停保护
-- Docker 一键部署，Web UI 覆盖任务/账号/日志/结果管理
+- 自然语言创建任务，多模态模型深度分析商品
+- 多账号登录态管理与代理池轮换、失败重试
+- 支持 ntfy.sh、企业微信、Bark、Telegram、Webhook 多渠道通知
+- Docker 一键部署，镜像内置 Chromium
 
 ## 适用场景
 
-- 监控闲鱼上特定关键词的低价商品并及时收到通知
-- 用自然语言描述需求，让 AI 帮我筛选二手商品
-- 在服务器或 NAS 上长期定时跑多个监控任务
+- 监控闲鱼上特定关键词与价格区间的新发布商品
+- 用 AI 按自定义标准自动研判商品是否符合需求
+- 在服务器/NAS 上长期定时挂机监控并推送提醒
 
 ## 场景标签
 
@@ -44,9 +44,8 @@
 
 ## 证据(README 行号)
 
-> L5: 基于 Playwright 和 AI 的闲鱼多任务实时监控，提供完整的 Web 管理界面。
-> L10: - **AI 驱动**: 自然语言创建任务，多模态模型深度分析商品
-> L13: - **即时通知**: 支持 ntfy.sh、企业微信、Bark、Telegram、Webhook等多渠道
+> L12: 基于 Playwright 和 AI 的闲鱼多任务实时监控，提供完整的 Web 管理界面。
+> L17: - **AI 驱动**: 自然语言创建任务，多模态模型深度分析商品
 
 ## 星数曲线
 
@@ -62,4 +61,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-18 · 置信度 mid · 依据 README sha `0dce392266bd` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-27 · 置信度 mid · 依据 README sha `7779d130aaca` · [字段定义](../../DATASET.md)*

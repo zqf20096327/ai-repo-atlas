@@ -1,6 +1,6 @@
 # IbrahimSiddiqui007/moe-cache
 
-⭐ 29 · Python · MIT · 推送 2026-12-26 · [GitHub](https://github.com/IbrahimSiddiqui007/moe-cache) · 个人维护
+⭐ 30 · Python · MIT · 推送 2026-12-27 · [GitHub](https://github.com/IbrahimSiddiqui007/moe-cache) · 个人维护
 
 **在普通 PC 的 RAM+SSD 上运行超出内存的 MoE 大模型**
 

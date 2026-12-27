@@ -1,6 +1,6 @@
 # NipunaRanasinghe/awesome-ai-agents
 
-⭐ 73 · HTML · CC0-1.0 · 推送 2026-12-26 · [GitHub](https://github.com/NipunaRanasinghe/awesome-ai-agents) · [官网](https://nipunaranasinghe.github.io/awesome-ai-agents) · 组织维护
+⭐ 73 · HTML · CC0-1.0 · 推送 2026-12-27 · [GitHub](https://github.com/NipunaRanasinghe/awesome-ai-agents) · [官网](https://nipunaranasinghe.github.io/awesome-ai-agents) · 组织维护
 
 **面向构建与部署 AI agent 的框架、工具与资源策展清单**
 

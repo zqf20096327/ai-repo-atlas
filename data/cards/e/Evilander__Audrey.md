@@ -1,6 +1,6 @@
 # Evilander/Audrey
 
-⭐ 26 · JavaScript · MIT · 推送 2026-12-23 · [GitHub](https://github.com/Evilander/Audrey) · [官网](https://www.npmjs.com/package/audrey) · 个人维护
+⭐ 27 · JavaScript · MIT · 推送 2026-12-23 · [GitHub](https://github.com/Evilander/Audrey) · [官网](https://www.npmjs.com/package/audrey) · 个人维护
 
 **为 Claude Code/Codex 提供 Agent 持久记忆与动作检查的引擎**
 

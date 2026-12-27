@@ -1,6 +1,6 @@
 # aincient-labs/atelier-cms
 
-⭐ 27 · PHP · GPL-2.0 · 推送 2026-12-21 · [GitHub](https://github.com/aincient-labs/atelier-cms) · [官网](https://aincient-labs.com) · 组织维护
+⭐ 27 · PHP · GPL-2.0 · 推送 2026-12-27 · [GitHub](https://github.com/aincient-labs/atelier-cms) · [官网](https://aincient-labs.com) · 组织维护
 
 **自托管 AI 网站构建器：描述业务即生成页面**
 

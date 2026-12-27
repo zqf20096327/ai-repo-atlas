@@ -1,6 +1,6 @@
 # nikolai-vysotskyi/trace-mcp
 
-⭐ 218 · TypeScript · MIT · 推送 2026-12-26 · [GitHub](https://github.com/nikolai-vysotskyi/trace-mcp) · [官网](https://trace-mcp.com) · 个人维护
+⭐ 219 · TypeScript · MIT · 推送 2026-12-27 · [GitHub](https://github.com/nikolai-vysotskyi/trace-mcp) · [官网](https://trace-mcp.com) · 个人维护
 
 **为 AI agent 提供代码库索引的 MCP 服务器，减少重复读取**
 

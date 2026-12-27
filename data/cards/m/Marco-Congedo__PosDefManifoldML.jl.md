@@ -1,6 +1,6 @@
 # Marco-Congedo/PosDefManifoldML.jl
 
-⭐ 26 · Julia · NOASSERTION · 推送 2026-06-22 · [GitHub](https://github.com/Marco-Congedo/PosDefManifoldML.jl) · 组织维护
+⭐ 26 · Julia · NOASSERTION · 推送 2026-12-26 · [GitHub](https://github.com/Marco-Congedo/PosDefManifoldML.jl) · 组织维护
 
 **正定矩阵黎曼流形上的机器学习分类 Julia 包**
 

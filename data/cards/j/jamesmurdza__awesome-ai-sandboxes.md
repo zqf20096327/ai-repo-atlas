@@ -1,6 +1,6 @@
 # jamesmurdza/awesome-ai-sandboxes
 
-⭐ 5 · CC0-1.0 · 推送 2026-12-19 · [GitHub](https://github.com/jamesmurdza/awesome-ai-sandboxes) · 个人维护
+⭐ 5 · CC0-1.0 · 推送 2026-12-27 · [GitHub](https://github.com/jamesmurdza/awesome-ai-sandboxes) · 个人维护
 
 **面向开发者的 AI agent 沙箱运行环境清单**
 

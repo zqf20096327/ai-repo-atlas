@@ -1,6 +1,6 @@
 # onetwothird/Vedit
 
-⭐ 19 · Python · MIT · 推送 2026-12-25 · [GitHub](https://github.com/onetwothird/Vedit) · [官网](https://vedit-website-nu.vercel.app/) · 个人维护
+⭐ 20 · Python · MIT · 推送 2026-12-25 · [GitHub](https://github.com/onetwothird/Vedit) · [官网](https://vedit-website-nu.vercel.app/) · 个人维护
 
 **开源 AI 视频剪辑工具：原始素材进，带字幕成片出**
 

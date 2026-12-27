@@ -1,6 +1,6 @@
 # MicTx/spec-harness
 
-⭐ 320 · Python · NOASSERTION · 推送 2026-12-24 · [GitHub](https://github.com/MicTx/spec-harness) · 个人维护 · 中文 README
+⭐ 320 · Python · NOASSERTION · 推送 2026-12-27 · [GitHub](https://github.com/MicTx/spec-harness) · 个人维护 · 中文 README
 
 **给 AI 编程智能体用的两相任务包工作流 CLI**
 

@@ -1,6 +1,6 @@
 # AFA06/hyqanot-radar
 
-⭐ 6 · TypeScript · NOASSERTION · 推送 2026-12-07 · [GitHub](https://github.com/AFA06/hyqanot-radar) · [官网](https://afa06.github.io/hyqanot-radar/) · 组织维护
+⭐ 7 · TypeScript · NOASSERTION · 推送 2026-12-07 · [GitHub](https://github.com/AFA06/hyqanot-radar) · [官网](https://afa06.github.io/hyqanot-radar/) · 组织维护
 
 **给航空公司收益与网络团队的竞争对手动向监测与决策支持平台**
 

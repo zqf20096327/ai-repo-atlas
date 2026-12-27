@@ -1,10 +1,10 @@
 # HarnessRouter/harnessrouter
 
-⭐ 4,831 · Python · Apache-2.0 · 推送 2026-12-26 · [GitHub](https://github.com/HarnessRouter/harnessrouter) · [官网](https://harnessrouter.ai/) · 组织维护
+⭐ 4,836 · Python · Apache-2.0 · 推送 2026-12-27 · [GitHub](https://github.com/HarnessRouter/harnessrouter) · [官网](https://harnessrouter.ai/) · 组织维护
 
-**自托管网关：让产品经统一 API 调用多种 agent harness**
+**自托管的 agent harness 统一接口：一个 API 运行多种编码 agent**
 
-面向构建 agent 产品的开发者，把 Codex、Claude Code、Hermes、Pi 等多个 agent harness 统一为可插拔后端：实现 Unified Harness Protocol（UHP），提供 OpenAI Responses 兼容 API，支持持久会话、流式进度、文件传输、任务取消、幂等重试与结构化失败处理。以 Docker 镜像自托管运行（约需 12GB 磁盘），自带 Console 控制台，用户需自备模型 provider API key，不内置模型。声称支持 35 个 harness 基座，并提供任务追踪（W3C Trace Context）与密钥脱敏机制。
+面向在产品中集成 agent 能力的开发者，将 Codex、Claude Code 等现有 harness 转为可插拔的 agent 后端。实现 Unified Harness Protocol (UHP)，提供 OpenAI Responses 兼容 API，处理持久会话、流式进度、文件、任务取消、幂等重试与结构化失败。以 Docker 镜像自托管运行，自带 Console 与 API 网关；模型请求需用户自带 provider API key，产品本身不捆绑模型。README 列出 35 个受支持的 harness 基座，并提供幻灯片、表格、看板、视频四类入门套件。
 
 ## 筛选速览
 
@@ -20,20 +20,21 @@
 
 ## 能力要点
 
-- 实现 Unified Harness Protocol（UHP），提供 OpenAI Responses 兼容 API
-- 统一管理 35 个 agent harness 基座，通过 metadata.harness_id 切换
-- 支持持久会话、流式 SSE、文件上传下载、任务取消与 Idempotency-Key 幂等重试
-- 密钥经 vault 引用注入并在输出/流/追踪记录中脱敏
+- 实现 Unified Harness Protocol，提供 OpenAI Responses 兼容 API
+- 支持 35 个 harness 基座，通过 metadata.harness_id 切换
+- 持久会话、流式进度、文件传输、取消与幂等重试（Idempotency-Key）
+- W3C Trace Context 追踪与密钥引用脱敏机制
 
 ## 适用场景
 
-- 在产品后端接入多个 coding agent harness 而无需逐一集成
-- 同一任务下对比切换不同 harness 与模型配置
-- 自托管环境用自己的 API key 运行 agent 任务
+- 在我的产品后端接入多个编码 agent 而无需逐个适配
+- 自托管部署，用自己的模型 key 控制成本与基础设施
+- 同一任务在不同 harness 与模型配置间切换对比
+- 为知识型工作（内容生成、数据分析）集成 agent 功能
 
 ## 场景标签
 
-`Agent 框架` `编码 Agent` `模型网关` · 领域:Agent 开发
+`Agent 框架` `编码 Agent` · 领域:Agent 开发
 
 ## 证据(README 行号)
 
@@ -54,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-24 · 置信度 high · 依据 README sha `69e2ce5ac4d5` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-27 · 置信度 high · 依据 README sha `3c144807224b` · [字段定义](../../DATASET.md)*

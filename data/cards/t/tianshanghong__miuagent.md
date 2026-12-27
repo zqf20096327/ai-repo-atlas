@@ -1,6 +1,6 @@
 # tianshanghong/miuagent
 
-⭐ 4 · TypeScript · MIT · 推送 2026-12-26 · [GitHub](https://github.com/tianshanghong/miuagent) · [官网](https://miuagent.com) · 个人维护 · 中文 README
+⭐ 7 · TypeScript · MIT · 推送 2026-12-27 · [GitHub](https://github.com/tianshanghong/miuagent) · [官网](https://miuagent.com) · 个人维护 · 中文 README
 
 **在浏览器中零安装运行 DeepSeek Harness agent 的工作区**
 

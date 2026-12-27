@@ -1,6 +1,6 @@
 # OneStepAt4time/aegis
 
-⭐ 12 · TypeScript · MIT · 推送 2026-12-23 · [GitHub](https://github.com/OneStepAt4time/aegis) · 个人维护
+⭐ 12 · TypeScript · MIT · 推送 2026-12-27 · [GitHub](https://github.com/OneStepAt4time/aegis) · 个人维护
 
 **通过 API 编排 Claude Code 会话的中间层服务器**
 

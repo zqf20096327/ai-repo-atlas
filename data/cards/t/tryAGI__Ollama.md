@@ -1,6 +1,6 @@
 # tryAGI/Ollama
 
-⭐ 210 · C# · MIT · 推送 2026-12-26 · [GitHub](https://github.com/tryAGI/Ollama) · [官网](https://tryagi.github.io/Ollama/) · 组织维护
+⭐ 210 · C# · MIT · 推送 2026-12-27 · [GitHub](https://github.com/tryAGI/Ollama) · [官网](https://tryagi.github.io/Ollama/) · 组织维护
 
 **面向 .NET 开发者的 Ollama 官方风格 SDK，接入本地 LLM**
 

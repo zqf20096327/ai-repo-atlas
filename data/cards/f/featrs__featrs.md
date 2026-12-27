@@ -1,6 +1,6 @@
 # featrs/featrs
 
-⭐ 77 · Rust · MIT · 推送 2026-12-26 · [GitHub](https://github.com/featrs/featrs) · [官网](https://crates.io/crates/featrs) · 个人维护
+⭐ 77 · Rust · MIT · 推送 2026-12-27 · [GitHub](https://github.com/featrs/featrs) · [官网](https://crates.io/crates/featrs) · 个人维护
 
 **Rust/Python 特征工程库：Polars DataFrame 上的预处理变换器集**
 

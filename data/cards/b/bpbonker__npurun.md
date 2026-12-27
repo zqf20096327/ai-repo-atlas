@@ -1,6 +1,6 @@
 # bpbonker/npurun
 
-⭐ 37 · Rust · Apache-2.0 · 推送 2026-07-23 · [GitHub](https://github.com/bpbonker/npurun) · [官网](https://github.com/bpbonker/hexrun) · 个人维护
+⭐ 38 · Rust · Apache-2.0 · 推送 2026-07-23 · [GitHub](https://github.com/bpbonker/npurun) · [官网](https://github.com/bpbonker/hexrun) · 个人维护
 
 **面向骁龙 X 系列 Windows-on-ARM 笔记本的 NPU 本地 LLM 运行时**
 

@@ -1,6 +1,6 @@
 # gerardogrisolini/ZenCODE
 
-⭐ 18 · Swift · MIT · 推送 2026-12-26 · [GitHub](https://github.com/gerardogrisolini/ZenCODE) · [官网](https://github.com/gerardogrisolini/ZenCODE/blob/main/Docs/why-zen.md) · 个人维护
+⭐ 18 · Swift · MIT · 推送 2026-12-27 · [GitHub](https://github.com/gerardogrisolini/ZenCODE) · [官网](https://github.com/gerardogrisolini/ZenCODE/blob/main/Docs/why-zen.md) · 个人维护
 
 **终端与 ACP 客户端的 Swift 原生 coding agent，单二进制**
 

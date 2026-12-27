@@ -1,6 +1,6 @@
 # Shubhjaiswal408/MeetingRecorder
 
-⭐ 23 · C++ · 推送 2026-11-27 · [GitHub](https://github.com/Shubhjaiswal408/MeetingRecorder) · [官网](https://www.youtube.com/watch?v=FhV9c0Vv3Ng) · 个人维护
+⭐ 24 · C++ · 推送 2026-11-27 · [GitHub](https://github.com/Shubhjaiswal408/MeetingRecorder) · [官网](https://www.youtube.com/watch?v=FhV9c0Vv3Ng) · 个人维护
 
 **ESP32-S3 自制会议录音机：实时转录、AI 摘要与会议问答**
 

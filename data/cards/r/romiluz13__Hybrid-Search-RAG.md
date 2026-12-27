@@ -1,6 +1,6 @@
 # romiluz13/Hybrid-Search-RAG
 
-⭐ 68 · Python · Apache-2.0 · 推送 2026-12-25 · [GitHub](https://github.com/romiluz13/Hybrid-Search-RAG) · 个人维护
+⭐ 68 · Python · Apache-2.0 · 推送 2026-12-27 · [GitHub](https://github.com/romiluz13/Hybrid-Search-RAG) · 个人维护
 
 **基于 MongoDB 的混合检索 RAG 与 agent 记忆 Python 包**
 

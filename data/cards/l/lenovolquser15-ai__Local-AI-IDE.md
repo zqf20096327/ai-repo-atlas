@@ -1,6 +1,6 @@
 # lenovolquser15-ai/Local-AI-IDE
 
-⭐ 6 · Python · MIT · 推送 2026-12-18 · [GitHub](https://github.com/lenovolquser15-ai/Local-AI-IDE) · [官网](https://t.me/RemingOstai) · 个人维护
+⭐ — · [GitHub]() · 个人维护
 
 **基于本地 LLM 的 Windows 桌面 agent harness，带 Web UI 与工具调用**
 
@@ -11,7 +11,7 @@
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-ecosystem` | LLM/agent 周边工具 |
-| 许可风险 | `permissive` | MIT |
+| 许可风险 | `permissive` | — |
 | 部署形态 | `desktop` | 安装包/桌面程序 |
 | 模型依赖 | local-ok | 支持本地模型 |
 | 硬件要求 | — | 无带数字的原话,不猜 |

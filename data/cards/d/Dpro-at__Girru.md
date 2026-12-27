@@ -1,10 +1,10 @@
 # Dpro-at/Girru
 
-⭐ 3,077 · TypeScript · MIT · 推送 2026-12-26 · [GitHub](https://github.com/Dpro-at/Girru) · [官网](https://girru.dev) · 组织维护
+⭐ 3,078 · TypeScript · MIT · 推送 2026-12-27 · [GitHub](https://github.com/Dpro-at/Girru) · [官网](https://girru.dev) · 组织维护
 
-**本地优先的开源 AI Agent 工作区：多智能体协作与记忆**
+**本地优先的开源 Agent 工作区：多智能体团队协作桌面应用**
 
-Girru 是一个开源、本地优先的桌面 Agent 工作区，把多个 AI 智能体、任务板、工具、记忆和联网计算机集中在一处；每个智能体可配置角色、性格、模型与技能，支持定时任务、审批流与 MCP 扩展。模型接入方式包括订阅登录（Claude Code/Codex/Google Antigravity）、本地模型（Ollama/LM Studio）与自带 API key。提供 macOS/Windows/Linux 桌面版，iPhone 伴侣应用已上架 App Store，Android 尚未发布。诊所、营销、客服三套预置团队（Setup）可从内置 Store 安装。
+开源、本地优先的桌面工作区，把多个 AI agent、项目、工具与连接的计算机组织在一起：每个 agent 具有独立角色、性格与记忆，支持团队级 Setup 模板（诊所、营销、客服）、定时任务看板、会议协作与 MCP 应用扩展。通过已有订阅（Claude Code/Codex/Antigravity）、本地模型（Ollama/LM Studio）或 API key 接入模型；内置记忆系统支持百万级条目检索。提供 macOS/Windows/Linux 桌面版与 iPhone 伴侣应用，Android 在路线图中。
 
 ## 筛选速览
 
@@ -16,24 +16,25 @@ Girru 是一个开源、本地优先的桌面 Agent 工作区，把多个 AI 智
 | 模型依赖 | local-ok | 支持本地模型 |
 | 硬件要求 | — | 无带数字的原话,不猜 |
 | 安装摩擦 | `low` | 无编译、无系统依赖或容器化 |
-| 成熟度 | `idea` | |
+| 成熟度 | — | 结构信号不足 |
 
 ## 能力要点
 
-- 多智能体团队协作：每个智能体有独立角色、性格、模型与记忆
-- 三级模型接入：订阅登录、本地模型（Ollama/LM Studio）、Provider API
-- 智能记忆系统：本地基准显示百万级记忆检索 36ms，5 条内正确率 94%
-- MCP 协议扩展与内置 Store（应用/技能/Setups）
+- 多 agent 团队协作：角色、权限、共享记忆与定时任务看板
+- 三种模型接入方式：订阅登录、本地模型（Ollama/LM Studio）、自备 API key
+- 记忆检索基准：100 万条 36–90 ms，1000 万条 0.27 s（项目自测数据）
+- Store 生态：可安装/贡献 apps、MCP servers、skills 与 Setup 模板
 
 ## 适用场景
 
-- 给诊所搭一个前台智能体团队做预约整理与提醒
-- 连接客服渠道让智能体起草回复并每周汇总
-- 在自有硬件上用本地模型组建私密的多智能体工作区
+- 为诊所/营销机构/客服团队一键安装现成的 agent 团队并按需调整
+- 在本地硬件上运行本地模型，数据与备份保留在自己电脑
+- 通过 Telegram/WhatsApp/Discord/Slack/Email 等渠道接入客户消息
+- 为企业客户搭建并维护 agent 工作区（FDE 模式）
 
 ## 场景标签
 
-`多智能体` `Agent 记忆` `AI 助手` · 领域:Agent 开发
+`多智能体` `AI 助手` · 领域:Agent 开发
 
 ## 证据(README 行号)
 
@@ -55,4 +56,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-26 · 置信度 high · 依据 README sha `70f318d2508b` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-27 · 置信度 high · 依据 README sha `342e1d27ecf4` · [字段定义](../../DATASET.md)*

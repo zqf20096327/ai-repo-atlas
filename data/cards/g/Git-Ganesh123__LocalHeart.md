@@ -1,6 +1,6 @@
 # Git-Ganesh123/LocalHeart
 
-⭐ 5 · Rust · MIT · 推送 2026-12-24 · [GitHub](https://github.com/Git-Ganesh123/LocalHeart) · [官网](https://git-ganesh123.github.io/LocalHeart/) · 个人维护
+⭐ 5 · Rust · MIT · 推送 2026-12-26 · [GitHub](https://github.com/Git-Ganesh123/LocalHeart) · [官网](https://git-ganesh123.github.io/LocalHeart/) · 个人维护
 
 **面向普通用户的本地 LLM 桌面客户端：选型、下载、离线对话**
 

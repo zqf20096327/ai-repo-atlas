@@ -1,6 +1,6 @@
 # genskyff/pot-plugins
 
-⭐ 10 · JavaScript · AGPL-3.0 · 推送 2026-12-25 · [GitHub](https://github.com/genskyff/pot-plugins) · 个人维护 · 中文 README
+⭐ 10 · JavaScript · AGPL-3.0 · 推送 2026-12-27 · [GitHub](https://github.com/genskyff/pot-plugins) · 个人维护 · 中文 README
 
 **为 Pot 提供多家 LLM 翻译与文字识别插件集合**
 

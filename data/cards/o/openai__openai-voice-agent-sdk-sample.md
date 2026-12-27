@@ -1,6 +1,6 @@
 # openai/openai-voice-agent-sdk-sample
 
-⭐ 262 · TypeScript · MIT · 推送 2026-12-25 · [GitHub](https://github.com/openai/openai-voice-agent-sdk-sample) · 组织维护
+⭐ 262 · TypeScript · MIT · 推送 2026-12-26 · [GitHub](https://github.com/openai/openai-voice-agent-sdk-sample) · 组织维护
 
 **面向开发者的 Agents SDK 语音助手示例应用**
 

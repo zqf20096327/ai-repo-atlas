@@ -1,6 +1,6 @@
 # BuFuuu/shiftgrid
 
-⭐ 53 · Python · MIT · 推送 2026-12-26 · [GitHub](https://github.com/BuFuuu/shiftgrid) · [官网](https://blog.shiftgrid.net/) · 个人维护
+⭐ 53 · Python · MIT · 推送 2026-12-27 · [GitHub](https://github.com/BuFuuu/shiftgrid) · [官网](https://blog.shiftgrid.net/) · 个人维护
 
 **带人工监督的 agentic 渗透测试 harness，供 agent 按清单测试**
 

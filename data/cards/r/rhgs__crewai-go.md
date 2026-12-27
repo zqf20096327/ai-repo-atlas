@@ -1,6 +1,6 @@
 # rhgs/crewai-go
 
-⭐ 18 · Go · MIT · 推送 2026-12-23 · [GitHub](https://github.com/rhgs/crewai-go) · [官网](https://pkg.go.dev/github.com/rhgs/crewai-go) · 个人维护
+⭐ 19 · Go · MIT · 推送 2026-12-23 · [GitHub](https://github.com/rhgs/crewai-go) · [官网](https://pkg.go.dev/github.com/rhgs/crewai-go) · 个人维护
 
 **Go 版多智能体编排框架：组装协作 agent 完成复杂任务**
 

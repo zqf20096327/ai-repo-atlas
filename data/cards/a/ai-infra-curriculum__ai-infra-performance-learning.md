@@ -1,6 +1,6 @@
 # ai-infra-curriculum/ai-infra-performance-learning
 
-⭐ 88 · Python · MIT · 推送 2026-12-01 · [GitHub](https://github.com/ai-infra-curriculum/ai-infra-performance-learning) · 组织维护
+⭐ 89 · Python · MIT · 推送 2026-12-01 · [GitHub](https://github.com/ai-infra-curriculum/ai-infra-performance-learning) · 组织维护
 
 **面向资深工程师的 AI/ML 性能优化学习课程（8 模块 3 项目）**
 

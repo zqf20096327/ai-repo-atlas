@@ -1,6 +1,6 @@
 # Rover1218/nova-1b
 
-⭐ 52 · Python · Apache-2.0 · 推送 2026-12-24 · [GitHub](https://github.com/Rover1218/nova-1b) · [官网](https://huggingface.co/Anindya121/Llama-Nova-1B-Chat) · 个人维护
+⭐ 75 · Python · Apache-2.0 · 推送 2026-12-24 · [GitHub](https://github.com/Rover1218/nova-1b) · [官网](https://huggingface.co/Anindya121/Llama-Nova-1B-Chat) · 个人维护
 
 **个人从零训练的 1B 代码+对话模型，附全部训练代码与过程记录**
 

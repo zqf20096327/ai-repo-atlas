@@ -1,6 +1,6 @@
 # mpi-astronomy/awesome-astro-datascience
 
-⭐ 65 · BSD-3-Clause · 推送 2026-12-21 · [GitHub](https://github.com/mpi-astronomy/awesome-astro-datascience) · 组织维护
+⭐ 66 · BSD-3-Clause · 推送 2026-12-21 · [GitHub](https://github.com/mpi-astronomy/awesome-astro-datascience) · 组织维护
 
 **面向天文学家的数据科学资源清单**
 

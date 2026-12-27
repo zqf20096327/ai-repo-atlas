@@ -1,10 +1,10 @@
 # nicedreamzapp/claude-code-local
 
-⭐ 3,734 · Python · MIT · 推送 2026-12-26 · [GitHub](https://github.com/nicedreamzapp/claude-code-local) · [官网](https://nicedreamzapp.github.io/claude-code-local/) · 个人维护
+⭐ 3,735 · Python · MIT · 推送 2026-12-27 · [GitHub](https://github.com/nicedreamzapp/claude-code-local) · [官网](https://nicedreamzapp.github.io/claude-code-local/) · 个人维护
 
-**让 Claude Code 在用量超限后继续用本地模型干活的代理服务器**
+**用量超限后用本地模型继续 Claude Code 会话的代理服务**
 
-一个 Python 代理服务器（proxy/server.py），用 Apple MLX（Linux/Windows 用 llama.cpp）在本机运行开源模型，并以 Anthropic Messages API 格式（含流式与工具调用 JSON 修复）响应 Claude Code，使其无需 API key、无云依赖地继续工作。附带单文件终端编码 Agent Native Engine、`keep going` 会话恢复工具（可切到 OpenRouter 免费云模型）、按内存选型的安装脚本与 Doctor 自检。要求 Apple Silicon Mac（M1+）或 Linux/Windows，8 GB 内存起步可用。
+一个 Python 代理服务器（proxy/server.py），用 Apple MLX（Mac）或 llama.cpp（Linux/Windows）在本地运行开源模型，并以 Anthropic Messages API 格式直接响应 Claude Code，使 Claude Code 无需 API key、不联网即可继续工作。组件包括 MLX 服务器（流式输出、工具调用格式转换与 JSON 修复、提示缓存）、单文件终端编码 Agent（Native Engine）、`keep going` 命令（在同一终端恢复上次 Claude Code 会话，可选 OpenRouter 免费云模型）。安装脚本按内存自动选模型；支持 8GB 起步。
 
 ## 筛选速览
 
@@ -20,16 +20,16 @@
 
 ## 能力要点
 
-- 代理服务器直接说 Anthropic API 格式，中间无需转换层
-- 将各家模型自身工具调用格式（Gemma/Qwen/Llama JSON）转为 Claude Code 工具调用
-- keep going 命令在同终端恢复上次 Claude Code 会话，支持免费云与本地模型
-- 安装脚本按内存选型（8GB 起提供分档模型表）
+- 代理服务器直接以 Anthropic Messages API 格式响应，无需中间翻译层
+- keep going 命令在同一终端恢复上次 Claude Code 会话
+- 按 Mac 内存自动匹配模型（8GB/16GB/32GB+/64GB+/96GB+ 分档）
+- 可选 add-on：语音、浏览器 agent、iPhone 控制、故障转移
 
 ## 适用场景
 
-- Claude Code 触发 5 小时/周用量上限时继续在本地干活
-- 代码不出本机的离线编程场景
-- 在同一项目同一会话中无缝切换本地与云模型
+- Claude Code 用量超限或额度不足时切换到本地模型继续任务
+- 离线环境下让 Claude Code 流程在本地模型上运行
+- 小内存 Mac（16GB）上运行本地编码助手
 
 ## 场景标签
 
@@ -37,9 +37,9 @@
 
 ## 证据(README 行号)
 
-> L50: **In one sentence:** a small Python server (`proxy/server.py`) runs open AI models on your Mac's chip with Apple's 
-> L57:  01. What I built. The glue that makes local models usable inside Claude Code
-> L62: - ⚡ **`proxy/server.py`**: the MLX server. Speaks the Anthropic Messages API with streaming, turns each model's own
+> L55: **In one sentence:** a small Python server (`proxy/server.py`) runs open AI models on your Mac's chip with Apple's 
+> L62:  01. What I built. The glue that makes local models usable inside Claude Code
+> L67: - ⚡ **`proxy/server.py`**: the MLX server. Speaks the Anthropic Messages API with streaming, turns each model's own
 
 ## 星数曲线
 
@@ -55,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-27 · 置信度 mid · 依据 README sha `30f0b4349589` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-27 · 置信度 mid · 依据 README sha `3d7602d1705e` · [字段定义](../../DATASET.md)*

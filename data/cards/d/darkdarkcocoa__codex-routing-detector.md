@@ -1,6 +1,6 @@
 # darkdarkcocoa/codex-routing-detector
 
-⭐ 30 · Python · MIT · 推送 2026-12-21 · [GitHub](https://github.com/darkdarkcocoa/codex-routing-detector) · [官网](https://github.com/darkdarkcocoa/codex-routing-detector/releases/latest) · 个人维护
+⭐ 31 · Python · MIT · 推送 2026-12-27 · [GitHub](https://github.com/darkdarkcocoa/codex-routing-detector) · [官网](https://github.com/darkdarkcocoa/codex-routing-detector/releases/latest) · 个人维护
 
 **检测 Codex 请求实际由哪个模型应答的 Windows/CLI 工具**
 

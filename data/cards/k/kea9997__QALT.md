@@ -1,6 +1,6 @@
 # kea9997/QALT
 
-⭐ 8 · Python · MIT · 推送 2026-12-26 · [GitHub](https://github.com/kea9997/QALT) · [官网](https://kea9997.github.io/QALT/) · 个人维护
+⭐ 9 · Python · MIT · 推送 2026-12-27 · [GitHub](https://github.com/kea9997/QALT) · [官网](https://kea9997.github.io/QALT/) · 个人维护
 
 **在 24GB 单卡/双 3090 上运行 223GB MoE 大模型的本地推理引擎**
 

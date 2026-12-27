@@ -1,6 +1,6 @@
 # wentbackward/hikyaku
 
-⭐ 14 · Go · MIT · 推送 2026-12-26 · [GitHub](https://github.com/wentbackward/hikyaku) · [官网](https://hikyaku.ai/) · 个人维护
+⭐ 14 · Go · MIT · 推送 2026-12-27 · [GitHub](https://github.com/wentbackward/hikyaku) · [官网](https://hikyaku.ai/) · 个人维护
 
 **AI 推理代理与负载均衡器：虚拟化模型、统一本地与云端后端**
 

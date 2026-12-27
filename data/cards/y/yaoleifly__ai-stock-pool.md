@@ -1,6 +1,6 @@
 # yaoleifly/ai-stock-pool
 
-⭐ 114 · JavaScript · MIT · 推送 2026-12-26 · [GitHub](https://github.com/yaoleifly/ai-stock-pool) · [官网](https://monk.party/invest/pool/) · 个人维护 · 中文 README
+⭐ 114 · JavaScript · MIT · 推送 2026-12-27 · [GitHub](https://github.com/yaoleifly/ai-stock-pool) · [官网](https://monk.party/invest/pool/) · 个人维护 · 中文 README
 
 **面向投研者的美股/A股 AI 产业链股票池研究工作台**
 

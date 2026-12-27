@@ -1,6 +1,6 @@
 # Olmustur/claude-ile-solidworks
 
-⭐ 5 · CC-BY-4.0 · 推送 2026-12-09 · [GitHub](https://github.com/Olmustur/claude-ile-solidworks) · 个人维护
+⭐ 6 · CC-BY-4.0 · 推送 2026-12-09 · [GitHub](https://github.com/Olmustur/claude-ile-solidworks) · 个人维护
 
 **教 AI 代理画 CAD 的实验日志：57 次尝试与 123 个模型文件**
 

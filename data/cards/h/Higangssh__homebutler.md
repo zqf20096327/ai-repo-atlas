@@ -1,6 +1,6 @@
 # Higangssh/homebutler
 
-⭐ 445 · Go · MIT · 推送 2026-12-24 · [GitHub](https://github.com/Higangssh/homebutler) · [官网](https://homebutler.dev) · 个人维护
+⭐ 446 · Go · MIT · 推送 2026-12-24 · [GitHub](https://github.com/Higangssh/homebutler) · [官网](https://homebutler.dev) · 个人维护
 
 **给 homelab 用户的运维工具：报告服务器上值得注意的变化**
 

@@ -1,6 +1,6 @@
 # datawhalechina/happy-llm
 
-⭐ 35,483 · Jupyter Notebook · NOASSERTION · 推送 2026-12-26 · [GitHub](https://github.com/datawhalechina/happy-llm) · [官网](https://datawhalechina.github.io/happy-llm/) · 组织维护 · 中文 README
+⭐ 35,493 · Jupyter Notebook · NOASSERTION · 推送 2026-12-26 · [GitHub](https://github.com/datawhalechina/happy-llm) · [官网](https://datawhalechina.github.io/happy-llm/) · 组织维护 · 中文 README
 
 **LLM 初学者的系统性教程：从原理到亲手搭建训练大模型**
 

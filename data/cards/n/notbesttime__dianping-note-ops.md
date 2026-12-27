@@ -1,6 +1,6 @@
 # notbesttime/dianping-note-ops
 
-⭐ 3 · Python · MIT · 推送 2026-12-14 · [GitHub](https://github.com/notbesttime/dianping-note-ops) · 个人维护 · 中文 README
+⭐ 4 · Python · MIT · 推送 2026-12-14 · [GitHub](https://github.com/notbesttime/dianping-note-ops) · 个人维护 · 中文 README
 
 **个人创作者的大众点评探店笔记自动化流水线**
 

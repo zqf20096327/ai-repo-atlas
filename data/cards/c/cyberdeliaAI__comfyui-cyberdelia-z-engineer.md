@@ -1,6 +1,6 @@
 # cyberdeliaAI/comfyui-cyberdelia-z-engineer
 
-⭐ 18 · Python · MIT · 推送 2026-10-30 · [GitHub](https://github.com/cyberdeliaAI/comfyui-cyberdelia-z-engineer) · 组织维护
+⭐ 18 · Python · MIT · 推送 2026-12-27 · [GitHub](https://github.com/cyberdeliaAI/comfyui-cyberdelia-z-engineer) · 组织维护
 
 **ComfyUI 节点：用 LLM 为图像工作流生成提示词**
 

@@ -1,10 +1,10 @@
 # whitecircle/halo
 
-⭐ 2,765 · Python · NOASSERTION · 推送 2026-12-26 · [GitHub](https://github.com/whitecircle/halo) · [官网](https://whitecircle.com/halo) · 组织维护
+⭐ 2,765 · Python · NOASSERTION · 推送 2026-12-27 · [GitHub](https://github.com/whitecircle/halo) · [官网](https://whitecircle.com/halo) · 组织维护
 
-**训练大语言与多模态模型的开源框架：单卡到多节点统一代码库**
+**训练大语言与多模态模型的开源框架**
 
-White Circle 开发的开源训练框架，覆盖预训练、SFT、偏好优化、蒸馏、奖励/分类/嵌入模型与异步多轮强化学习。直接训练 Hugging Face 模型且 checkpoint 保持标准 SafeTensors 格式；在既有模型代码上原位添加 EP/CP/TP/ETP/PP 并行与 FSDP2，而非维护分布式副本。训练与 rollout 服务分离进程运行，多轮环境 rollout 以 Ray actor 对接 vLLM/SGLang 服务器。通过 PyPI 的 whitehalo 启动器拉取按 GPU 架构区分的 Docker 镜像运行。
+White Circle 开发的开源训练框架，覆盖预训练、SFT、偏好优化、蒸馏、奖励、分类与嵌入模型训练及异步多轮强化学习。同一代码库可在单 GPU 或多节点运行，支持 EP/CP/TP/ETT/PP 并行、FSDP2、BF16 训练与分布式 rollout。直接训练 Hugging Face 模型，检查点保持标准 SafeTensors 格式。通过 PyPI 的 whitehalo 启动器拉取 Blackwell 或 Hopper 架构对应的 Docker 镜像运行，宿主机无需安装 torch 或 CUDA。
 
 ## 筛选速览
 
@@ -20,27 +20,25 @@ White Circle 开发的开源训练框架，覆盖预训练、SFT、偏好优化�
 
 ## 能力要点
 
-- 覆盖预训练、SFT、偏好优化、蒸馏到异步多轮 RL 的训练方法
-- EP/CP/TP/ETP/PP 五种并行与 FSDP2，配置时校验组合合法性
-- 异步 RL：训练与 rollout 服务分进程，权重经 NCCL 推送至 vLLM/SGLang
-- 内置面向编码代理的 agent skills 与 agent-docs 技术参考文档
+- 单一代码库覆盖预训练、SFT、DPO、蒸馏与异步多轮 RL
+- EP/CP/TP/ETT/PP 五种并行策略，配置期拒绝不支持的组合
+- 检查点为标准 SafeTensors，可用 from_pretrained 加载
+- 异步 RL：训练与 rollout 服务分离进程，经 NCCL 推送权重
 
 ## 适用场景
 
-- 在单卡或多节点上对 Hugging Face 模型做 SFT/LoRA 微调
-- 用异步 GRPO 跑多轮环境强化学习训练
-- 训练 MoE 模型并需要专家并行与 all-to-all 通信支持
-- 通过配置文件切换预训练/微调/RL 方法而复用同一套分布式实现
+- 对自有 Hugging Face 模型做 SFT 或 LoRA 微调
+- 运行带环境交互的异步 GRPO 多轮强化学习
+- 在多节点集群上做 MoE 大模型的分布式训练
 
 ## 场景标签
 
-`微调` `模型训练` `强化学习` `多模态` · 领域:感知与多模态
+`微调` `模型训练` `强化学习` · 领域:训练与推理
 
 ## 证据(README 行号)
 
 > L14: Halo is an open-source framework from White Circle for training large language and multimodal models. It covers pre
 > L16: The same codebase runs on a single GPU or across multiple nodes, with expert, context, tensor, expert-tensor and pi
-> L41: - RL is asynchronous: training and rollout serving run in separate processes. Multi-turn environment rollouts run a
 
 ## 星数曲线
 
@@ -56,4 +54,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-26 · 置信度 high · 依据 README sha `cff9591829fc` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-27 · 置信度 high · 依据 README sha `2447c2d83eb2` · [字段定义](../../DATASET.md)*

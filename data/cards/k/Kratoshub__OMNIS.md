@@ -1,6 +1,6 @@
 # Kratoshub/OMNIS
 
-⭐ 3 · Python · NOASSERTION · 推送 2026-12-26 · [GitHub](https://github.com/Kratoshub/OMNIS) · [官网](https://github.com/Kratoshub/OMNIS/releases/tag/v2.0.0) · 个人维护
+⭐ 3 · Python · NOASSERTION · 推送 2026-12-27 · [GitHub](https://github.com/Kratoshub/OMNIS) · [官网](https://github.com/Kratoshub/OMNIS/releases/tag/v2.0.0) · 个人维护
 
 **Windows 本地优先个人智能 OS：整合项目记忆、工作流与本地 AI**
 

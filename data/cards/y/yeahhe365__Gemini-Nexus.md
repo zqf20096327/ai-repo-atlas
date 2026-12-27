@@ -1,10 +1,10 @@
 # yeahhe365/Gemini-Nexus
 
-⭐ 1,138 · JavaScript · MIT · 推送 2026-12-26 · [GitHub](https://github.com/yeahhe365/Gemini-Nexus) · 个人维护 · 中文 README
+⭐ 1,138 · JavaScript · MIT · 推送 2026-12-27 · [GitHub](https://github.com/yeahhe365/Gemini-Nexus) · 个人维护 · 中文 README
 
-**Chrome 侧边栏 AI 助手扩展，集成 Gemini Web/API 与多提供商接口**
+**Chrome 侧边栏 AI 助手扩展：多模型接入与浏览器控制**
 
-面向 Chrome 用户的浏览器 AI 助手扩展（Manifest V3，侧边栏/独立标签页运行）：可对当前页面提问、引用选中文本、截图翻译、处理图像与 PDF。支持多种接入方式——Gemini Web（免 API key，通过后台标签页操作网页）、Gemini API、OpenAI 兼容/官方、DeepSeek、OpenRouter、Qwen/DashScope、Anthropic、Zhipu，每个提供商有专属驱动与端点配置。内置基于 Chrome DevTools Protocol 的浏览器控制工具循环（导航/交互/观察/脚本执行），可通过 SSE、streamable HTTP、WebSocket 连接外部 MCP 服务器。README 提示 Gemini Web 集成与水印去除功能可能违反 Google 服务条款，使用风险由用户承担。
+运行在 Chrome 侧边栏或独立标签页的 AI 助手浏览器扩展。用户可选择模型后对当前页面提问、选中文字引用、截屏翻译、读取 PDF，经 Gemini Web 或多家 API 服务获取回答。关键机制包括：Gemini Web 通过最小化窗口复用网页会话（无需 API key）、九类 API 提供商驱动、基于 Chrome DevTools Protocol 的浏览器控制工具循环（导航/交互/观察/脚本执行）、以及通过 SSE/HTTP/WebSocket 连接外部 MCP 服务器扩展工具。README 说明使用未公开接口可能违反 Google 服务条款，风险由用户承担。
 
 ## 筛选速览
 
@@ -20,21 +20,21 @@
 
 ## 能力要点
 
-- 多提供商切换：Gemini Web/API、OpenAI、DeepSeek、OpenRouter、Qwen、Anthropic、Zhipu，各带专属驱动
-- 基于 Chrome DevTools Protocol 的 agentic 浏览器控制工具循环（navigate/click/fill/evaluate_script 等）
-- 外部 MCP 服务器接入（SSE/streamable HTTP/WebSocket），多服务器工具路由
-- 页面问答、选中文本引用、截图与图像处理、PDF 读取，支持临时聊天与上下文压缩
+- 九种模型接入方式：Gemini Web（免 API key）、Gemini API、OpenAI 兼容/官方、DeepSeek、OpenRouter、Qwen/DashScope、Anthropic、Zhipu
+- 基于 Chrome DevTools Protocol 的 agentic 浏览器控制：页面导航、表单填写、快照观察、脚本执行
+- 支持通过 SSE、streamable HTTP、WebSocket 连接外部 MCP 服务器并纳入工具循环
+- 上下文摘要压缩与近期轮次裁剪，限制超出模型上下文的风险
 
 ## 适用场景
 
-- 在侧边栏对当前网页内容提问或翻译截图
-- 让 AI 通过工具循环代为操作浏览器页面
-- 用一套扩展界面切换多家模型 API 服务
-- 将外部 MCP 服务器工具接入浏览器对话
+- 在侧边栏中对当前网页提问、翻译截图或读取 PDF
+- 让 AI 通过工具循环代为执行浏览器操作任务
+- 用一个扩展切换多家模型服务并管理 API key
+- 连接本地 MCP 代理为对话扩展自定义工具
 
 ## 场景标签
 
-`浏览器自动化` `AI 助手` · 领域:效率与自动化
+`AI 助手` `浏览器自动化` · 领域:效率与自动化
 
 ## 证据(README 行号)
 
@@ -56,4 +56,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-26 · 置信度 high · 依据 README sha `bbef02dc9de1` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-27 · 置信度 high · 依据 README sha `a2d0c23c55f3` · [字段定义](../../DATASET.md)*

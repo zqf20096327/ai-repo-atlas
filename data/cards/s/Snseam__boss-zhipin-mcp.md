@@ -1,6 +1,6 @@
 # Snseam/boss-zhipin-mcp
 
-⭐ 185 · Python · MIT · 推送 2026-12-24 · [GitHub](https://github.com/Snseam/boss-zhipin-mcp) · 个人维护 · 中文 README
+⭐ 185 · Python · MIT · 推送 2026-12-27 · [GitHub](https://github.com/Snseam/boss-zhipin-mcp) · 个人维护 · 中文 README
 
 **给招聘者的 BOSS 直聘 MCP 服务器：查进度、看变化、起草消息**
 

@@ -1,6 +1,6 @@
 # HeiGeAi/HeiGe-GEO-SEO
 
-⭐ 121 · Python · NOASSERTION · 推送 2026-12-23 · [GitHub](https://github.com/HeiGeAi/HeiGe-GEO-SEO) · 个人维护 · 中文 README
+⭐ 122 · Python · NOASSERTION · 推送 2026-12-23 · [GitHub](https://github.com/HeiGeAi/HeiGe-GEO-SEO) · 个人维护 · 中文 README
 
 **面向内容运营者的 GEO+SEO 优化 CLI，提升被 AI 引擎引用的概率**
 

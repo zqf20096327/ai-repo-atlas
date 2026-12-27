@@ -1,6 +1,6 @@
 # RAZZULLIX/fast_topk_batched
 
-⭐ 18 · C · MIT · 推送 2026-03-20 · [GitHub](https://github.com/RAZZULLIX/fast_topk_batched) · 个人维护
+⭐ 18 · C · MIT · 推送 2026-12-27 · [GitHub](https://github.com/RAZZULLIX/fast_topk_batched) · 个人维护
 
 **CPU 批量 Top-K 选择 C 库：加速 LLM 采样环节**
 

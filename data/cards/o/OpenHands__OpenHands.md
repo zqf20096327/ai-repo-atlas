@@ -1,6 +1,6 @@
 # OpenHands/OpenHands
 
-⭐ 96,424 · TypeScript · MIT · 推送 2026-12-26 · [GitHub](https://github.com/OpenHands/OpenHands) · [官网](https://openhands.dev) · 组织维护
+⭐ 96,498 · TypeScript · MIT · 推送 2026-12-27 · [GitHub](https://github.com/OpenHands/OpenHands) · [官网](https://openhands.dev) · 组织维护
 
 **自托管的编码 agent 控制中心：管理运行多种 agent 与自动化**
 

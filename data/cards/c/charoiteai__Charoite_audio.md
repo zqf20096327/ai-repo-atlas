@@ -1,6 +1,6 @@
 # charoiteai/Charoite_audio
 
-⭐ 17 · Python · Apache-2.0 · 推送 2026-12-26 · [GitHub](https://github.com/charoiteai/Charoite_audio) · [官网](https://github.com/charoiteai/Charoite_audio/releases/latest) · 组织维护 · 中文 README
+⭐ 17 · Python · Apache-2.0 · 推送 2026-12-27 · [GitHub](https://github.com/charoiteai/Charoite_audio) · [官网](https://github.com/charoiteai/Charoite_audio/releases/latest) · 组织维护 · 中文 README
 
 **Mac 本地会议助手：转录、说话人分离并自更新知识图谱**
 

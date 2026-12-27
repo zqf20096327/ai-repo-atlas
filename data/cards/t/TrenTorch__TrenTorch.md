@@ -1,10 +1,10 @@
 # TrenTorch/TrenTorch
 
-⭐ 1,038 · Python · Apache-2.0 · 推送 2026-12-26 · [GitHub](https://github.com/TrenTorch/TrenTorch) · [官网](https://trentorch.com) · 组织维护
+⭐ 1,037 · Python · Apache-2.0 · 推送 2026-12-27 · [GitHub](https://github.com/TrenTorch/TrenTorch) · [官网](https://trentorch.com) · 组织维护
 
-**浏览器内用 NumPy 从零写 ML 的 2220 题学习平台**
+**面向 ML 学习者的浏览器内 2220 题编程练习平台**
 
-以编程练习为主的教学项目：2220 道机器学习题覆盖数学统计、经典 ML、深度学习、训练、序列建模、Transformer 与 LLM、推理（KV cache、量化）、视觉、系统性能、分布式、RL 与生产 ML 共 12 个领域，全部基于原生 NumPy，课程不引入 import torch。每题含题面、理论讲解、起始文件、测试与参考答案，含每日一题。网页版经 Pyodide 在浏览器运行 Python 3.12 并即时判题，进度保存到账户；本地运行需 Node.js 22 并使用 Supabase 登录。面向已使用 PyTorch 想了解底层机制的人及 ML 面试准备者，不需要 GPU。
+一个机器学习教育项目：2220 道编程题分布在数学统计、经典 ML、深度学习、Transformer/LLM、推理、视觉、分布式、RL 等 12 个主题区，全部基于原生 NumPy 实现，课程中不使用 import torch。题目经 Pyodide（WebAssembly）在浏览器中运行并即时判分，进度保存到账号。面向已使用 PyTorch 想了解底层机制的人及 ML 面试准备者。可在线使用，也可本地运行 SvelteKit Web 应用（需 Node.js 22），无需 GPU。
 
 ## 筛选速览
 
@@ -20,16 +20,16 @@
 
 ## 能力要点
 
-- 2220 道编程题覆盖 12 个主题领域，全部基于原生 NumPy
-- Python 3.12 通过 Pyodide 在浏览器内运行并即时判题
-- 每题含题面、理论、起始文件、测试与参考答案
-- 每日一题功能，进度随账户保存
+- 2220 道题覆盖 12 个主题区，全部用原生 NumPy 实现
+- Pyodide 在浏览器内运行 Python 并即时判分，无需服务器
+- 每题含题面、理论节、起始文件、测试与参考解
+- 提供本地运行方式：SvelteKit 应用，Node.js 22
 
 ## 适用场景
 
-- 已用 PyTorch 但想理解 loss.backward() 等底层机制
-- 通过刷题准备机器学习面试
-- 无 GPU、不装环境，在浏览器练习 ML 编程
+- 从零实现 loss.backward()、autograd、注意力等机制以理解框架底层
+- 准备 ML 面试时通过实际编程题练习
+- 按主题区系统学习推理、量化、KV cache 等系统知识
 
 ## 场景标签
 
@@ -55,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-26 · 置信度 high · 依据 README sha `4e16bd0af3a1` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-27 · 置信度 high · 依据 README sha `9c522a2c5394` · [字段定义](../../DATASET.md)*

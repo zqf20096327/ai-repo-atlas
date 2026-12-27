@@ -1,10 +1,10 @@
 # kittors/CliRelay
 
-⭐ 1,087 · Go · MIT · 推送 2026-12-25 · [GitHub](https://github.com/kittors/CliRelay) · 组织维护 · 中文 README
+⭐ 1,085 · Go · MIT · 推送 2026-12-27 · [GitHub](https://github.com/kittors/CliRelay) · 个人维护 · 中文 README
 
-**自托管 AI 网关：为编码 CLI 汇聚一个多租户托管端点**
+**自托管 AI 网关：为编码 CLI 提供统一多租户端点与用量管控**
 
-用 Go 编写、基于 PostgreSQL 15+ 和 Redis 7+ 的自托管网关，它将 AI CLI 订阅、OAuth 凭证、服务商 API 密钥和 OpenAI 兼容的上游统一在同一个管理的 API 层之后。客户端通过 OpenAI、Anthropic 或 Gemini 协议与单个端点通信；网关使用其自身的客户端密钥进行身份验证，采用轮询/填充优先/会话粘滞调度以及冷却和自动故障转移来路由至健康的上游，并在需要时翻译协议，记录每一次请求的令牌、延迟和成本。它专为团队运行而构建：具备租户、`resource.action` 权限、审计日志、消费配额以及一个位于 `/manage` 的 Web 控制面板，支持英语、简体中文和俄语。
+用 Go 编写的自托管网关，把 AI CLI 订阅账号、OAuth 凭据、API key 与 OpenAI 兼容上游聚合成一个受管理的 API 层，客户端以 OpenAI、Anthropic 或 Gemini 协议访问单端点。内置 Web 控制面板与请求日志，支持多租户隔离、角色权限、审计日志、按 5 小时/日/周/月的消费与 token 限额、故障转移路由与隐私脱敏。运行依赖 PostgreSQL 15+（运行时数据）与 Redis 7+（缓存、限流、队列），面向团队运营场景，支持多节点共享同一数据库。
 
 ## 筛选速览
 
@@ -20,16 +20,17 @@
 
 ## 能力要点
 
-- 一个端点支持 OpenAI/Anthropic/Gemini 协议，将多个服务商账户聚合在后面
-- 带有配额、RPM/TPM 限制和自动故障转移的通道路由
-- 包含健康评分、P50–P99 延迟、故障分析和可搜索请求日志的监控中心
-- 具备角色、`resource.action` 权限和审计日志的多租户架构
+- 单端点兼容 OpenAI/Anthropic/Gemini 协议，聚合多种上游账号与 API key
+- 多租户与角色权限、审计日志，面向团队运营
+- 请求日志与监控中心：延迟分布、成本、缓存命中率、配额窗口用量
+- 消费限额（5 小时/日/周/月/总量）、失败转移与渠道冷却调度
 
 ## 适用场景
 
-- 将 Claude Code、Codex 和 Gemini CLI 路由到团队已订阅的账户池中
-- 使用每日/周期/终身配额为团队成员发放 API 密钥
-- 审计每一次请求的令牌、延迟和成本
+- 把团队已付费的 Claude Code、Codex、Gemini CLI 订阅集中到一个自托管端点
+- 给团队成员分发 API key 并限制各自的消费与用量
+- 查看每个请求的通道、token、延迟与成本日志
+- 某账号配额耗尽时自动切换到其他上游账号
 
 ## 场景标签
 
@@ -37,9 +38,9 @@
 
 ## 证据(README 行号)
 
-> L9:  A self-hosted gateway that puts your AI coding subscriptions and API keys behind one endpoint — with a multi-tenant
-> L29: CliRelay turns AI CLI subscriptions, OAuth credentials, provider API keys and OpenAI-compatible upstreams into **on
-> L33: PostgreSQL 15+ is the source of truth for runtime data. Redis 7+ holds caches, locks, rate limits, queues and other
+> L32: CliRelay turns AI CLI subscriptions, OAuth credentials, provider API keys and OpenAI-compatible upstreams into **on
+> L34: It is built to be **run by a team**. Tenants keep their accounts, keys and data apart; users get roles with fine-gr
+> L36: PostgreSQL 15+ is the source of truth for runtime data. Redis 7+ holds caches, locks, rate limits, queues and other
 
 ## 星数曲线
 
@@ -55,4 +56,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-26 · 置信度 high · 依据 README sha `96bc9ed6a7ec` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-27 · 置信度 high · 依据 README sha `5333daac091a` · [字段定义](../../DATASET.md)*

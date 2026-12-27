@@ -1,6 +1,6 @@
 # haoruilee/DeepInfer-Mac
 
-⭐ 17 · Python · Apache-2.0 · 推送 2026-12-23 · [GitHub](https://github.com/haoruilee/DeepInfer-Mac) · 个人维护 · 中文 README
+⭐ 17 · Python · Apache-2.0 · 推送 2026-12-27 · [GitHub](https://github.com/haoruilee/DeepInfer-Mac) · 个人维护 · 中文 README
 
 **在 Apple Silicon Mac 上以 SSD 专家流式读取运行超大 MoE 模型**
 

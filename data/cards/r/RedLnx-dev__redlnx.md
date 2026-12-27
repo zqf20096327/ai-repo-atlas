@@ -1,6 +1,6 @@
 # RedLnx-dev/redlnx
 
-⭐ 94 · Rust · AGPL-3.0 · 推送 2026-12-26 · [GitHub](https://github.com/RedLnx-dev/redlnx) · [官网](https://redlnx.dev) · 个人维护
+⭐ 98 · Rust · AGPL-3.0 · 推送 2026-12-27 · [GitHub](https://github.com/RedLnx-dev/redlnx) · [官网](https://redlnx.dev) · 个人维护
 
 **本地优先的照片工作站：管理、修图并用本地 AI 辅助 RAW 处理**
 

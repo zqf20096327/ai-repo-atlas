@@ -1,6 +1,6 @@
 # ronitgupta138/Aero-Linux
 
-⭐ 76 · Python · MIT · 推送 2026-12-09 · [GitHub](https://github.com/ronitgupta138/Aero-Linux) · [官网](https://ronitgupta138.github.io/Aero-Linux/) · 个人维护
+⭐ 76 · Python · MIT · 推送 2026-12-27 · [GitHub](https://github.com/ronitgupta138/Aero-Linux) · [官网](https://ronitgupta138.github.io/Aero-Linux/) · 个人维护
 
 **面向开发者的轻量 Linux 发行版，含一键本地 LLM 功能**
 

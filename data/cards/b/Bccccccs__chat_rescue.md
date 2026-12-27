@@ -1,6 +1,6 @@
 # Bccccccs/chat_rescue
 
-⭐ 18 · Python · MIT · 推送 2026-12-03 · [GitHub](https://github.com/Bccccccs/chat_rescue) · 个人维护 · 中文 README
+⭐ 18 · Python · MIT · 推送 2026-12-27 · [GitHub](https://github.com/Bccccccs/chat_rescue) · 个人维护 · 中文 README
 
 **误删微信单聊的 Mac/Windows 离线恢复工具，支持 AI agent 代跑**
 

@@ -1,6 +1,6 @@
 # abstracta/browser-copilot
 
-⭐ 148 · TypeScript · Apache-2.0 · 推送 2026-12-17 · [GitHub](https://github.com/abstracta/browser-copilot) · 组织维护
+⭐ 149 · TypeScript · Apache-2.0 · 推送 2026-12-17 · [GitHub](https://github.com/abstracta/browser-copilot) · 组织维护
 
 **浏览器扩展+框架：为任意 Web 应用使用和构建 AI 助手**
 

@@ -1,6 +1,6 @@
 # serhatandic/kuvo
 
-⭐ 77 · Rust · NOASSERTION · 推送 2026-12-26 · [GitHub](https://github.com/serhatandic/kuvo) · [官网](https://www.kuvo.run) · 组织维护
+⭐ 78 · Rust · NOASSERTION · 推送 2026-12-27 · [GitHub](https://github.com/serhatandic/kuvo) · [官网](https://www.kuvo.run) · 组织维护
 
 **把多台电脑上的编码 agent 和 bot 汇总到一个桌面应用**
 

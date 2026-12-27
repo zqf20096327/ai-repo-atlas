@@ -1,6 +1,6 @@
 # DePasqualeOrg/swift-tokenizers
 
-⭐ 10 · Swift · Apache-2.0 · 推送 2026-11-17 · [GitHub](https://github.com/DePasqualeOrg/swift-tokenizers) · 组织维护
+⭐ 10 · Swift · Apache-2.0 · 推送 2026-12-27 · [GitHub](https://github.com/DePasqualeOrg/swift-tokenizers) · 组织维护
 
 **为 Swift 开发者封装 Hugging Face Rust tokenizer 的分词库**
 

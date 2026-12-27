@@ -1,6 +1,6 @@
 # djnightmare9909/Dungeon-master-OS-WFGY
 
-⭐ 21 · TypeScript · MIT · 推送 2026-10-25 · [GitHub](https://github.com/djnightmare9909/Dungeon-master-OS-WFGY) · [官网](https://dmos-one.vercel.app) · 个人维护
+⭐ 22 · TypeScript · MIT · 推送 2026-10-25 · [GitHub](https://github.com/djnightmare9909/Dungeon-master-OS-WFGY) · [官网](https://dmos-one.vercel.app) · 个人维护
 
 **面向单人游玩的 AI 地下城主：长篇 D&D 战役模拟**
 

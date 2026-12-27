@@ -1,6 +1,6 @@
 # datadrivenconstruction/OpenConstructionERP
 
-⭐ 1,758 · TypeScript · AGPL-3.0 · 推送 2026-12-25 · [GitHub](https://github.com/datadrivenconstruction/OpenConstructionERP) · [官网](https://openconstructionerp.com) · 组织维护
+⭐ 1,764 · TypeScript · AGPL-3.0 · 推送 2026-12-27 · [GitHub](https://github.com/datadrivenconstruction/OpenConstructionERP) · [官网](https://openconstructionerp.com) · 组织维护
 
 **面向建筑估算与项目管理团队的开源建筑 ERP**
 

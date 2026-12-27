@@ -1,6 +1,6 @@
 # yfedoseev/pdf_oxide
 
-⭐ 1,257 · Rust · Apache-2.0 · 推送 2026-12-26 · [GitHub](https://github.com/yfedoseev/pdf_oxide) · [官网](https://oxide.fyi) · 个人维护
+⭐ 1,258 · Rust · Apache-2.0 · 推送 2026-12-27 · [GitHub](https://github.com/yfedoseev/pdf_oxide) · [官网](https://oxide.fyi) · 个人维护
 
 **Rust 核心 PDF 工具库，为 20 种语言提供文本/图像提取与 PDF 编辑**
 

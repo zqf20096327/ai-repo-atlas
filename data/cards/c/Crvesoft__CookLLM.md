@@ -1,6 +1,6 @@
 # Crvesoft/CookLLM
 
-⭐ 42 · TypeScript · MIT · 推送 2026-12-25 · [GitHub](https://github.com/Crvesoft/CookLLM) · 个人维护 · 中文 README
+⭐ 44 · TypeScript · MIT · 推送 2026-12-25 · [GitHub](https://github.com/Crvesoft/CookLLM) · 个人维护 · 中文 README
 
 **给本地 LLM 用户的 Windows 桌面启动器，统一管理多引擎与显存预设**
 

@@ -1,6 +1,6 @@
 # 4ndr0666/gpt
 
-⭐ 28 · Python · Apache-2.0 · 推送 2026-12-22 · [GitHub](https://github.com/4ndr0666/gpt) · 个人维护
+⭐ 28 · Python · Apache-2.0 · 推送 2026-12-27 · [GitHub](https://github.com/4ndr0666/gpt) · [官网](https://4ndr0666.github.io/4ndr0site/) · 个人维护
 
 **面向研究者的对抗性 LLM 安全研究档案库**
 

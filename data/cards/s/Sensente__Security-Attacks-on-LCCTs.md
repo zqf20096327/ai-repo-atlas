@@ -1,6 +1,6 @@
 # Sensente/Security-Attacks-on-LCCTs
 
-⭐ 23 · Python · 推送 2025-12-31 · [GitHub](https://github.com/Sensente/Security-Attacks-on-LCCTs) · 组织维护
+⭐ — · [GitHub]() · 组织维护
 
 **针对 LLM 代码补全工具的安全攻击研究代码（AAAI 2025）**
 

@@ -1,6 +1,6 @@
 # riba2534/happyclaw
 
-⭐ 853 · TypeScript · MIT · 推送 2026-12-26 · [GitHub](https://github.com/riba2534/happyclaw) · [官网](https://happyclaw.cc/) · 个人维护
+⭐ 853 · TypeScript · MIT · 推送 2026-12-27 · [GitHub](https://github.com/riba2534/happyclaw) · [官网](https://happyclaw.cc/) · 个人维护
 
 **自托管多用户的 Claude Code 智能体工作台**
 

@@ -1,6 +1,6 @@
 # kaiumallimon/muse-vscode
 
-⭐ 4 · TypeScript · MIT · 推送 2026-12-23 · [GitHub](https://github.com/kaiumallimon/muse-vscode) · [官网](https://muse.ai) · 个人维护
+⭐ 4 · TypeScript · MIT · 推送 2026-12-27 · [GitHub](https://github.com/kaiumallimon/muse-vscode) · [官网](https://muse.ai) · 个人维护
 
 **让 Muse agent 安全访问 VS Code 工作区的桥接扩展**
 

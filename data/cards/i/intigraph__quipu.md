@@ -1,6 +1,6 @@
 # intigraph/quipu
 
-⭐ 22 · Rust · Apache-2.0 · 推送 2026-12-26 · [GitHub](https://github.com/intigraph/quipu) · [官网](https://intigraph.github.io/quipu/) · 组织维护
+⭐ 22 · Rust · Apache-2.0 · 推送 2026-12-27 · [GitHub](https://github.com/intigraph/quipu) · [官网](https://intigraph.github.io/quipu/) · 组织维护
 
 **为 AI agent 提供受治理的双时态知识图谱存储**
 

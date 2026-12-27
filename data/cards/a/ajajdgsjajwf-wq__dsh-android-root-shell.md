@@ -1,6 +1,6 @@
 # ajajdgsjajwf-wq/dsh-android-root-shell
 
-⭐ 4 · JavaScript · AGPL-3.0 · 推送 2026-12-19 · [GitHub](https://github.com/ajajdgsjajwf-wq/dsh-android-root-shell) · 个人维护 · 中文 README
+⭐ 5 · JavaScript · AGPL-3.0 · 推送 2026-12-19 · [GitHub](https://github.com/ajajdgsjajwf-wq/dsh-android-root-shell) · 个人维护 · 中文 README
 
 **给 AI 提供经审查的 Android root 命令通道的 Cordis 插件**
 

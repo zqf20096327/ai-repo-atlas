@@ -1,6 +1,6 @@
 # KunlunMeta-dev/Kcoder
 
-⭐ 32 · Rust · MIT · 推送 2026-12-26 · [GitHub](https://github.com/KunlunMeta-dev/Kcoder) · [官网](https://github.com/KunlunMeta-dev/Kcoder/releases) · 组织维护 · 中文 README
+⭐ 32 · Rust · MIT · 推送 2026-12-27 · [GitHub](https://github.com/KunlunMeta-dev/Kcoder) · [官网](https://github.com/KunlunMeta-dev/Kcoder/releases) · 组织维护 · 中文 README
 
 **面向开发者的 agentic 编码平台：CLI/TUI 与桌面端运行多步任务**
 

@@ -1,6 +1,6 @@
 # yaroslavyaroslav/OpenAI-sublime-text
 
-⭐ 470 · Python · MIT · 推送 2026-11-24 · [GitHub](https://github.com/yaroslavyaroslav/OpenAI-sublime-text) · 个人维护
+⭐ 471 · Python · MIT · 推送 2026-11-24 · [GitHub](https://github.com/yaroslavyaroslav/OpenAI-sublime-text) · 个人维护
 
 **Sublime Text 编辑器的 AI 助手插件，支持多模型对话与补全**
 

@@ -1,6 +1,6 @@
 # CilantroPU/CilantroTab
 
-⭐ 20 · Rust · GPL-3.0 · 推送 2026-12-25 · [GitHub](https://github.com/CilantroPU/CilantroTab) · [官网](https://github.com/CilantroPU/CilantroTab/releases) · 个人维护 · 中文 README
+⭐ 20 · Rust · GPL-3.0 · 推送 2026-12-26 · [GitHub](https://github.com/CilantroPU/CilantroTab) · [官网](https://github.com/CilantroPU/CilantroTab/releases) · 个人维护 · 中文 README
 
 **本地多环境指纹浏览器：隔离配置+原生代理协议+AI Agent API**
 

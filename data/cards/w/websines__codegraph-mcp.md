@@ -1,6 +1,6 @@
 # websines/codegraph-mcp
 
-⭐ 24 · Rust · 推送 2026-02-14 · [GitHub](https://github.com/websines/codegraph-mcp) · [官网](https://www.subh.work/projects/codegraph-mcp) · 个人维护
+⭐ 25 · Rust · 推送 2026-02-14 · [GitHub](https://github.com/websines/codegraph-mcp) · [官网](https://www.subh.work/projects/codegraph-mcp) · 个人维护
 
 **给 AI 编码 agent 提供代码图谱与持久记忆的 Rust MCP 服务器**
 

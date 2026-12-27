@@ -1,6 +1,6 @@
 # ambujone/frugl
 
-⭐ 20 · Rust · MIT · 推送 2026-12-26 · [GitHub](https://github.com/ambujone/frugl) · [官网](https://ambujone.github.io/frugl/) · 个人维护
+⭐ 20 · Rust · MIT · 推送 2026-12-27 · [GitHub](https://github.com/ambujone/frugl) · [官网](https://ambujone.github.io/frugl/) · 个人维护
 
 **在笔记本上训练自己的小模型的语言与编译器，无需云 GPU 和 API key**
 

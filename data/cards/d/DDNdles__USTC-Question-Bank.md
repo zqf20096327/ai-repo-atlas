@@ -1,6 +1,6 @@
 # DDNdles/USTC-Question-Bank
 
-⭐ 22 · Python · MIT · 推送 2026-12-22 · [GitHub](https://github.com/DDNdles/USTC-Question-Bank) · 个人维护 · 中文 README
+⭐ 23 · Python · MIT · 推送 2026-12-22 · [GitHub](https://github.com/DDNdles/USTC-Question-Bank) · 个人维护 · 中文 README
 
 **中科大本科课程结构化题库：96 门课 32,815 题可编程复用**
 

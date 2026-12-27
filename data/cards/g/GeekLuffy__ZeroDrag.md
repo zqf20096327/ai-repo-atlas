@@ -1,6 +1,6 @@
 # GeekLuffy/ZeroDrag
 
-⭐ 44 · Rust · MIT · 推送 2026-12-26 · [GitHub](https://github.com/GeekLuffy/ZeroDrag) · [官网](https://zerodrag.pro) · 个人维护
+⭐ 47 · Rust · MIT · 推送 2026-12-27 · [GitHub](https://github.com/GeekLuffy/ZeroDrag) · [官网](https://zerodrag.pro) · 个人维护
 
 **给 Windows/Linux 用户的语音与桌面操作 agent，本地快速执行**
 

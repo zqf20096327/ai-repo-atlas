@@ -1,6 +1,6 @@
 # aimeos/pagible
 
-⭐ 616 · PHP · MIT · 推送 2026-12-25 · [GitHub](https://github.com/aimeos/pagible) · [官网](https://pagible.com) · 组织维护
+⭐ 615 · PHP · MIT · 推送 2026-12-27 · [GitHub](https://github.com/aimeos/pagible) · [官网](https://pagible.com) · 组织维护
 
 **Laravel 应用内安装的 AI 驱动 CMS 包：写、译、发布内容与生成图片**
 

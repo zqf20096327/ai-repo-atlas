@@ -1,6 +1,6 @@
 # lucidrains/clinical-calculator-tooluse
 
-⭐ 317 · Python · MIT · 推送 2026-12-26 · [GitHub](https://github.com/lucidrains/clinical-calculator-tooluse) · 个人维护
+⭐ 317 · Python · MIT · 推送 2026-12-27 · [GitHub](https://github.com/lucidrains/clinical-calculator-tooluse) · 个人维护
 
 **训练开源 LLM 从病史调用临床计算器的实验代码库**
 

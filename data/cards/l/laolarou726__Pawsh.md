@@ -1,6 +1,6 @@
 # laolarou726/Pawsh
 
-⭐ 65 · Rust · MIT · 推送 2026-12-26 · [GitHub](https://github.com/laolarou726/Pawsh) · [官网](https://pawsh.larou.io) · 个人维护 · 中文 README
+⭐ 70 · Rust · MIT · 推送 2026-12-27 · [GitHub](https://github.com/laolarou726/Pawsh) · [官网](https://pawsh.larou.io) · 个人维护 · 中文 README
 
 **跨平台 GPU 加速终端与一体化远程工作台**
 

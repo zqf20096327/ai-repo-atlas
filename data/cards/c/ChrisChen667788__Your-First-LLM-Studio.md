@@ -1,6 +1,6 @@
 # ChrisChen667788/Your-First-LLM-Studio
 
-⭐ 79 · TypeScript · MIT · 推送 2026-12-26 · [GitHub](https://github.com/ChrisChen667788/Your-First-LLM-Studio) · [官网](https://github.com/ChrisChen667788/Your-First-LLM-Studio) · 个人维护 · 中文 README
+⭐ 79 · TypeScript · MIT · 推送 2026-12-27 · [GitHub](https://github.com/ChrisChen667788/Your-First-LLM-Studio) · [官网](https://github.com/ChrisChen667788/Your-First-LLM-Studio/blob/main/docs/README.md) · 个人维护 · 中文 README
 
 **在本地设备上用自己的任务对比测试 LLM 并验证 LoRA 收益**
 

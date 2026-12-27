@@ -1,6 +1,6 @@
 # vector-index-bench/vibe
 
-⭐ 84 · Python · MIT · 推送 2026-12-23 · [GitHub](https://github.com/vector-index-bench/vibe) · [官网](https://vector-index-bench.github.io) · 组织维护
+⭐ 85 · Python · MIT · 推送 2026-12-23 · [GitHub](https://github.com/vector-index-bench/vibe) · [官网](https://vector-index-bench.github.io) · 组织维护
 
 **用现代 embedding 数据集评测向量索引算法的基准框架**
 

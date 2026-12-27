@@ -1,10 +1,10 @@
 # jiabaobei/memory-bridge
 
-⭐ 641 · Python · MIT · 推送 2026-11-24 · [GitHub](https://github.com/jiabaobei/memory-bridge) · 个人维护 · 中文 README
+⭐ 649 · Python · MIT · 推送 2026-12-27 · [GitHub](https://github.com/jiabaobei/memory-bridge) · 个人维护 · 中文 README
 
-**给 AI 助手提供跨设备共享记忆层的 MCP 服务**
+**给跨设备使用 AI 的用户共享一份语义记忆层**
 
-基于 CDSMP 架构的 AI 共享记忆层：以 SQLite 存储记忆条目、语义向量与关联边，通过网盘同步加密差分包实现手机/PC/平板间的记忆连续性，支持边缘预加载与内容冻结（不改写原始记忆）。经 MCP 协议接入 Claude Code、Cursor、Cline 等客户端，并支持网关基站模式供手机浏览器读写。核心零依赖、纯标准库实现，检索为向量+关键词+图谱三路混合，写入依赖用户显式提交而非 LLM 自动蒸馏。
+CDSMP 架构的官方工程实现：以 MCP Server + CLI 形式提供跨设备共享记忆，核心零依赖、零 LLM。机制包括差分增量同步（经网盘中转、端到端加密）、三路混合检索（向量+关键词+图谱）+ RRF 融合、热度预加载、内容冻结原则（只增不改写）、PAMS 隐私分级。通过 membridge init 自动接入 Claude Code、Cursor、Cline 等 MCP 客户端，手机端走 gateway 基站 HTTP 模式。限制：同步依赖用户自有网盘；未做 LLM 自动蒸馏入库。
 
 ## 筛选速览
 
@@ -20,27 +20,26 @@
 
 ## 能力要点
 
-- 跨设备增量差分同步（DSS），网盘只传输端到端加密包
-- MCP Server 供任意 MCP 客户端接入，支持 HTTP 远程模式
-- 向量+关键词+SAN 图谱三路混合检索与 RRF 融合
-- 内容冻结原则：只提取语义关联，不改写原始记忆内容
+- MCP Server 形式，任意 MCP 客户端即插即用，--http 远程模式供扣子等平台接入
+- 差分同步走网盘中转，端到端加密，无服务器无账号无 API key
+- 三路混合检索 + RRF 融合，Path A 按预算注入记忆
+- 内容冻结原则与 PAMS 隐私门控，Markdown 导出只读可审计视图
 
 ## 适用场景
 
-- 在手机上开始的 AI 对话上下文，回到 PC 继续使用
-- 多个 MCP 客户端（Claude Code/Cursor/Cline）共享同一份记忆库
-- 用旧手机搭建零云端的本地记忆+推理个人 AI 栈
-- 需要记忆内容可审计、可导出为 Markdown 存档的场景
+- 手机和电脑上与 AI 协作时延续同一份上下文记忆
+- 多个 MCP 客户端共享同一记忆库
+- 旧手机当基站，搭配本地模型组零云端个人 AI 栈
 
 ## 场景标签
 
-`Agent 记忆` · 领域:Agent 开发
+`Agent 记忆` `语义搜索` · 领域:Agent 开发
 
 ## 证据(README 行号)
 
+> L5: > CDSMP（大模型跨设备语义记忆连续性架构）的官方工程实现。
 > L26: 同时，记忆桥是**跨平台**的：通过 MCP 协议，同一个记忆库可以被 Claude Code、Cursor、Cline 等任意 MCP 客户端共享使用（平台覆盖详情见下文矩阵）。
-> L75: |MCP Server|任意 MCP 客户端即插即用；`--http` 远程模式供扣子 Coze 等平台接入|✅ v0 已实现|
-> L55: |三路混合检索 + RRF|向量 + 关键词（字面命中兜底）+ SAN 图谱一跳三路召回，按排名做 RRF 融合（k=60）——多路共识天然加分，无新参数可调|✅ v0.9|
+> L76: |MCP Server|任意 MCP 客户端即插即用；`--http` 远程模式供扣子 Coze 等平台接入|✅ v0 已实现|
 
 ## 星数曲线
 
@@ -56,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-11-26 · 置信度 mid · 依据 README sha `1da8cf3a0ce8` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-27 · 置信度 mid · 依据 README sha `4e9396162326` · [字段定义](../../DATASET.md)*

@@ -1,6 +1,6 @@
 # matthewyjiang/rho
 
-⭐ 18 · Rust · MIT · 推送 2026-12-26 · [GitHub](https://github.com/matthewyjiang/rho) · [官网](https://matthewyjiang.github.io/rho/) · 个人维护
+⭐ 18 · Rust · MIT · 推送 2026-12-27 · [GitHub](https://github.com/matthewyjiang/rho) · [官网](https://matthewyjiang.github.io/rho/) · 个人维护
 
 **面向开发者的轻量 Rust agent 编排 CLI**
 

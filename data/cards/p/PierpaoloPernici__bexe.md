@@ -1,6 +1,6 @@
 # PierpaoloPernici/bexe
 
-⭐ 8 · Rust · NOASSERTION · 推送 2026-12-26 · [GitHub](https://github.com/PierpaoloPernici/bexe) · 个人维护
+⭐ 10 · Rust · NOASSERTION · 推送 2026-12-27 · [GitHub](https://github.com/PierpaoloPernici/bexe) · 个人维护
 
 **本地终端 TUI：启动并监控 Basalt 推理服务器**
 

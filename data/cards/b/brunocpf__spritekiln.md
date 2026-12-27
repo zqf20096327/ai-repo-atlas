@@ -1,6 +1,6 @@
 # brunocpf/spritekiln
 
-⭐ 86 · Python · GPL-3.0 · 推送 2026-12-25 · [GitHub](https://github.com/brunocpf/spritekiln) · 个人维护
+⭐ 87 · Python · GPL-3.0 · 推送 2026-12-25 · [GitHub](https://github.com/brunocpf/spritekiln) · 个人维护
 
 **本地免费 2D 游戏美术生成：ComfyUI 节点包+40 工作流**
 

@@ -1,6 +1,6 @@
 # MHKhan50/log-threat-triage-agents
 
-⭐ 6 · Python · MIT · 推送 2026-12-20 · [GitHub](https://github.com/MHKhan50/log-threat-triage-agents) · 个人维护
+⭐ 8 · Python · MIT · 推送 2026-12-20 · [GitHub](https://github.com/MHKhan50/log-threat-triage-agents) · 个人维护
 
 **本地多 Agent 防御性日志分诊实验室：安全日志生成结构化发现与风险评级**
 

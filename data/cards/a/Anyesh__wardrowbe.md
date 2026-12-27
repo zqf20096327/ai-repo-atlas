@@ -1,6 +1,6 @@
 # Anyesh/wardrowbe
 
-⭐ 979 · Python · MIT · 推送 2026-12-26 · [GitHub](https://github.com/Anyesh/wardrowbe) · [官网](https://wardrowbe.com) · 个人维护
+⭐ 983 · Python · MIT · 推送 2026-12-26 · [GitHub](https://github.com/Anyesh/wardrowbe) · [官网](https://wardrowbe.com) · 个人维护
 
 **自托管 AI 衣橱管理应用：拍照入库并生成穿搭建议**
 

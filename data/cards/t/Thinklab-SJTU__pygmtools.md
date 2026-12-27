@@ -1,6 +1,6 @@
 # Thinklab-SJTU/pygmtools
 
-⭐ 352 · Python · NOASSERTION · 推送 2026-11-19 · [GitHub](https://github.com/Thinklab-SJTU/pygmtools) · [官网](https://pygmtools.readthedocs.io/) · 组织维护 · 中文 README
+⭐ 353 · Python · NOASSERTION · 推送 2026-11-19 · [GitHub](https://github.com/Thinklab-SJTU/pygmtools) · [官网](https://pygmtools.readthedocs.io/) · 组织维护 · 中文 README
 
 **Python 图匹配求解器库：给研究者的组合优化与深度学习图匹配工具**
 

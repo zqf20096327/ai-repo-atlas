@@ -1,6 +1,6 @@
 # suwubee/browserbot
 
-⭐ 3 · JavaScript · MIT · 推送 2026-12-25 · [GitHub](https://github.com/suwubee/browserbot) · 个人维护 · 中文 README
+⭐ 3 · JavaScript · MIT · 推送 2026-12-27 · [GitHub](https://github.com/suwubee/browserbot) · 个人维护 · 中文 README
 
 **Chrome/Edge 浏览器自动化插件：录制回放、AI 流程与 MCP 服务**
 

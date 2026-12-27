@@ -1,6 +1,6 @@
 # a907261404-cpu/judian-kefu
 
-⭐ 3 · NOASSERTION · 推送 2026-12-20 · [GitHub](https://github.com/a907261404-cpu/judian-kefu) · [官网](http://8.134.177.47:8328) · 个人维护 · 中文 README
+⭐ 4 · NOASSERTION · 推送 2026-12-20 · [GitHub](https://github.com/a907261404-cpu/judian-kefu) · [官网](http://8.134.177.47:8328) · 个人维护 · 中文 README
 
 **面向国内电商卖家的六平台 AI 客服桌面软件**
 

@@ -1,6 +1,6 @@
 # ZealHaven/Zeal-JobHunt
 
-⭐ 3 · JavaScript · AGPL-3.0 · 推送 2026-12-20 · [GitHub](https://github.com/ZealHaven/Zeal-JobHunt) · 组织维护
+⭐ 3 · JavaScript · AGPL-3.0 · 推送 2026-12-27 · [GitHub](https://github.com/ZealHaven/Zeal-JobHunt) · 组织维护
 
 **自托管求职助手：抓取职位、匹配简历并生成定制 CV 与求职信**
 

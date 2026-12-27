@@ -1,6 +1,6 @@
 # SillyBunnyTeam/SillyBunny
 
-⭐ 171 · JavaScript · AGPL-3.0 · 推送 2026-12-26 · [GitHub](https://github.com/SillyBunnyTeam/SillyBunny) · 组织维护
+⭐ 171 · JavaScript · AGPL-3.0 · 推送 2026-12-27 · [GitHub](https://github.com/SillyBunnyTeam/SillyBunny) · 组织维护
 
 **面向角色扮演 AI 聊天与故事写作的 SillyTavern 分支前端**
 

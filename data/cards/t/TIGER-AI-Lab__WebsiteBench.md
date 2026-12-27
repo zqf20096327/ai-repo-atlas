@@ -1,6 +1,6 @@
 # TIGER-AI-Lab/WebsiteBench
 
-⭐ 1,250 · Python · Apache-2.0 · 推送 2026-12-25 · [GitHub](https://github.com/TIGER-AI-Lab/WebsiteBench) · [官网](https://website-bench.com/) · 组织维护
+⭐ 1,254 · Python · Apache-2.0 · 推送 2026-12-25 · [GitHub](https://github.com/TIGER-AI-Lab/WebsiteBench) · [官网](https://website-bench.com/) · 组织维护
 
 **评测 agent 能否通过浏览器探索复刻全栈网站的基准**
 

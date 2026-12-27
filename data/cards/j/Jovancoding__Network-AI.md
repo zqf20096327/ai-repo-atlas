@@ -1,6 +1,6 @@
 # Jovancoding/Network-AI
 
-⭐ 95 · TypeScript · MIT · 推送 2026-12-26 · [GitHub](https://github.com/Jovancoding/Network-AI) · [官网](https://network-ai.org/) · 个人维护
+⭐ 95 · TypeScript · MIT · 推送 2026-12-27 · [GitHub](https://github.com/Jovancoding/Network-AI) · [官网](https://network-ai.org/) · 个人维护
 
 **给多 agent 编排加协调、护栏与预算控制的 TypeScript 运行层**
 

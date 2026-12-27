@@ -1,6 +1,6 @@
 # rsandx/AlphaSuite
 
-⭐ 253 · Python · MIT · 推送 2026-12-22 · [GitHub](https://github.com/rsandx/AlphaSuite) · [官网](https://alphasuite.aitransformer.net) · 个人维护
+⭐ 254 · Python · MIT · 推送 2026-12-22 · [GitHub](https://github.com/rsandx/AlphaSuite) · [官网](https://alphasuite.aitransformer.net) · 个人维护
 
 **给交易员/分析师的量化分析与策略回测平台**
 

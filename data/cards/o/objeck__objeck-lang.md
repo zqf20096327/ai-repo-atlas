@@ -1,6 +1,6 @@
 # objeck/objeck-lang
 
-⭐ 168 · C++ · NOASSERTION · 推送 2026-12-25 · [GitHub](https://github.com/objeck/objeck-lang) · [官网](https://objeck.org) · 组织维护
+⭐ 168 · C++ · NOASSERTION · 推送 2026-12-27 · [GitHub](https://github.com/objeck/objeck-lang) · [官网](https://objeck.org) · 组织维护
 
 **带内置 AI/MCP 能力的通用编程语言与 JIT 运行时**
 

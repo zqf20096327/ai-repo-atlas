@@ -1,10 +1,10 @@
 # steipete/summarize
 
-⭐ 6,924 · TypeScript · MIT · 推送 2026-12-25 · [GitHub](https://github.com/steipete/summarize) · [官网](https://summarize.sh) · 个人维护
+⭐ 6,924 · TypeScript · MIT · 推送 2026-12-27 · [GitHub](https://github.com/steipete/summarize) · [官网](https://summarize.sh) · 个人维护
 
-**面向开发者的 URL/视频/音频/文件内容摘要 CLI 与浏览器扩展**
+**对 URL/视频/播客/文件生成摘要的 CLI 与浏览器扩展**
 
-从网页、PDF、图片、YouTube、播客及音视频文件提取干净文本并生成摘要，提供 Node.js CLI、npm 库（@steipete/summarize-core）及 Chrome 侧边栏/Firefox 侧栏扩展。摘要由配置的模型提供方生成，默认 auto 模式在已配置 provider 间自动选择，也可调用已登录的编码 CLI。无需 API key 时仍可运行 --extract 做纯文本提取。界面支持 14 种语言；媒体转写优先使用已有字幕，可选安装 ffmpeg/yt-dlp/tesseract 扩展编解码、幻灯片与 OCR 能力，另内置 WebAssembly FFmpeg 路径。
+从网页、PDF/图片/文本文件、YouTube、播客及其他音视频提取干净文本并产出摘要。提供 Node.js CLI、Chrome 侧边栏与 Firefox 侧边栏扩展三种使用形态。本地抽取无需 API key；生成摘要需配置模型提供方或已认证的编码 CLI。支持 14 种界面语言、视频幻灯片帧与 OCR、本地或云端转录，提供 @steipete/summarize-core 程序库供编程调用。npm 包要求 Node.js 24 以上。
 
 ## 筛选速览
 
@@ -20,27 +20,25 @@
 
 ## 能力要点
 
-- 支持网页/PDF/图片/YouTube/播客/音视频的文本提取与摘要
-- 无需 API key 的本地 --extract 提取路径
-- 模型 ID 使用 provider/model 命名，支持 OpenAI 兼容端点与 Ollama 等
-- Chrome/Firefox 扩展可摘要当前标签页、与内容对话并处理视频转写与幻灯片
+- 网页/PDF/YouTube/播客/音视频多类输入的文本抽取与摘要
+- --extract 本地抽取路径无需 API key
+- 支持配置 API 提供方、OpenAI 兼容端点、Ollama、OpenRouter 及已认证编码 CLI 作为后端
+- 视频幻灯片帧抽取、可选 OCR 与时间戳输出
 
 ## 适用场景
 
-- 把长网页或 YouTube 视频压缩成短摘要
-- 给播客音频生成带说话人标签的转写文本
-- 通过 --json 输出把摘要嵌入自动化流水线
-- 在浏览器侧边栏中边看网页边提问与摘要
+- 快速获取网页文章或长视频的要点摘要
+- 为播客和音视频生成或回退到转录文本
+- 通过 --json 输出接入自动化流程
 
 ## 场景标签
 
-`语音识别` `OCR` · 领域:感知与多模态
+`文档解析` `AI 写作` · 领域:内容生成
 
 ## 证据(README 行号)
 
 > L8: Summarize extracts clean text and produces summaries from web pages, files, YouTube videos, podcasts, and other audi
 > L112: Model IDs use `provider/model` names. Summarize works with configured API providers, OpenAI-compatible endpoints, 
-> L81: |Audio and video|Local or cloud transcription, with optional speaker labels|
 
 ## 星数曲线
 
@@ -56,4 +54,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-24 · 置信度 high · 依据 README sha `a0cc2b2c3461` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-27 · 置信度 high · 依据 README sha `a201df06c9f9` · [字段定义](../../DATASET.md)*

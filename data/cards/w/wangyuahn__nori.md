@@ -1,6 +1,6 @@
 # wangyuahn/nori
 
-⭐ 5 · JavaScript · 推送 2026-12-26 · [GitHub](https://github.com/wangyuahn/nori) · 个人维护 · 中文 README
+⭐ 5 · JavaScript · 推送 2026-12-27 · [GitHub](https://github.com/wangyuahn/nori) · 个人维护 · 中文 README
 
 **Rust 编写的编码 agent 运行框架：插件热加载+可编辑上下文+任务分派**
 

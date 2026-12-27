@@ -1,6 +1,6 @@
 # Meterbit/PIXLPAL-M1
 
-⭐ 36 · C · NOASSERTION · 推送 2026-12-26 · [GitHub](https://github.com/Meterbit/PIXLPAL-M1) · [官网](https://meterbitcyb.com) · 组织维护
+⭐ 36 · C · LGPL-3.0 · 推送 2026-12-27 · [GitHub](https://github.com/Meterbit/PIXLPAL-M1) · [官网](https://meterbitcyb.com) · 组织维护
 
 **ESP32-S3 桌面 AIoT 伴侣机器人（RGB LED 矩阵屏）的固件**
 
@@ -11,7 +11,7 @@ Meterbit Cybernetics 的 Pixlpal-M1 固件，运行于 ESP32-S3（N16R8）之上
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-enhanced` | 去掉 AI 部分产品仍成立 |
-| 许可风险 | `none` | NOASSERTION |
+| 许可风险 | `none` | LGPL-3.0 |
 | 部署形态 | `None` |  |
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |

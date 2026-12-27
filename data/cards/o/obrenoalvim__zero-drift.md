@@ -1,6 +1,6 @@
 # obrenoalvim/zero-drift
 
-⭐ 35 · JavaScript · MIT · 推送 2026-12-21 · [GitHub](https://github.com/obrenoalvim/zero-drift) · [官网](https://github.com/obrenoalvim/zero-drift) · 个人维护
+⭐ 35 · JavaScript · MIT · 推送 2026-12-26 · [GitHub](https://github.com/obrenoalvim/zero-drift) · [官网](https://github.com/obrenoalvim/zero-drift) · 个人维护
 
 **让 Claude Code 长会话保持不漂移的任务交接技能**
 

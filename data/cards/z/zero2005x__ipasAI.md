@@ -1,6 +1,6 @@
 # zero2005x/ipasAI
 
-⭐ 47 · Python · NOASSERTION · 推送 2026-11-30 · [GitHub](https://github.com/zero2005x/ipasAI) · [官网](https://zero2005x.github.io/ipasAI/) · 个人维护 · 中文 README
+⭐ 48 · Python · NOASSERTION · 推送 2026-12-27 · [GitHub](https://github.com/zero2005x/ipasAI) · [官网](https://zero2005x.github.io/ipasAI/) · 个人维护 · 中文 README
 
 **iPAS AI 應用規劃師初級＋中級考試的開源備考教科書與題庫**
 

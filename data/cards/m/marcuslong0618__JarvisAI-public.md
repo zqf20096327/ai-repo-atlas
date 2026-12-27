@@ -1,6 +1,6 @@
 # marcuslong0618/JarvisAI-public
 
-⭐ 4 · TypeScript · Apache-2.0 · 推送 2026-12-26 · [GitHub](https://github.com/marcuslong0618/JarvisAI-public) · 个人维护 · 中文 README
+⭐ 5 · TypeScript · Apache-2.0 · 推送 2026-12-27 · [GitHub](https://github.com/marcuslong0618/JarvisAI-public) · 个人维护 · 中文 README
 
 **本地优先的跨端个人 AI 助手：手机+桌面+云账户**
 

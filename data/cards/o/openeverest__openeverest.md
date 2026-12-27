@@ -1,16 +1,16 @@
 # openeverest/openeverest
 
-⭐ 1,025 · Go · Apache-2.0 · 推送 2026-12-26 · [GitHub](https://github.com/openeverest/openeverest) · [官网](https://openeverest.io/) · 组织维护
+⭐ 1,026 · Go · Apache-2.0 · 推送 2026-12-27 · [GitHub](https://github.com/openeverest/openeverest) · [官网](https://openeverest.io/) · 组织维护
 
-**面向开发者在 Kubernetes 上部署管理数据库/存储/LLM 的平台**
+**Kubernetes 上的数据库、存储与 LLM 供给管理平台**
 
-OpenEverest 是运行在 Kubernetes 上的开源云原生数据库平台，提供点击式创建数据库实例、扩缩容、维护、监控、备份自动化与数据安全等能力，目标是减少数据库管理开销并控制 DBaaS 成本。支持通过 Helm chart 或 everestctl CLI（含向导与 headless 模式）安装，可管理多个 namespace 与 MongoDB/PostgreSQL/MySQL 等数据库 operator。当前 main 分支为 v2（未 GA，API 可能变动），v1.x 为当前 GA 版本，v2 GA 后 v1 再获 6 个月修复支持。提供商业支持与社区支持渠道。
+面向开发者的云原生数据库平台：在 Kubernetes 集群上供给和管理数据库、存储与 LLM 工作负载，提供 Web UI 与 everestctl CLI 两种入口，支持 MongoDB/PostgreSQL/MySQL 等数据库 operator，具备实例创建、扩缩容、备份自动化、监控与密码哈希存储等机制。可通过 Helm chart 或 CLI 安装，需既有 K8s 集群；v2 尚未 GA，API 可能变动，v1.x 为当前 GA 版本。提供商业支持与社区支持渠道。
 
 ## 筛选速览
 
 | 维度 | 判定 | 备注 |
 |---|---|---|
-| AI 角色 | `ai-ecosystem` | LLM/agent 周边工具 |
+| AI 角色 | `ai-enhanced` | 去掉 AI 部分产品仍成立 |
 | 许可风险 | `permissive` | Apache-2.0 |
 | 部署形态 | `library` | 以包/库形式分发 |
 | 模型依赖 | — | README 未给出锁定关系 |
@@ -20,26 +20,26 @@ OpenEverest 是运行在 Kubernetes 上的开源云原生数据库平台，提�
 
 ## 能力要点
 
-- 提供 Helm 与 everestctl CLI 两种安装方式，支持向导与 headless 模式
-- 安装时可选装 MongoDB/PostgreSQL/MySQL 数据库 operator
-- 默认不暴露外部 IP，提供 Port Forwarding 与 LoadBalancer 访问方式
-- 提供商业支持（认证合作伙伴）与社区支持渠道
+- 支持 Helm 与 everestctl CLI（含 headless 模式）两种安装方式
+- 管理 MongoDB/PostgreSQL/MySQL 数据库 operator 与命名空间
+- 提供 Web UI、初始管理员密码生成与哈希存储机制
+- 可部署于云端或本地任意 Kubernetes 基础设施
 
 ## 适用场景
 
-- 在云上或本地 Kubernetes 集群中自建数据库即服务（DBaaS）
-- 为开发团队提供一键创建和管理数据库实例的自助平台
-- 统一管理多个 namespace 下的数据库 operator 与备份策略
+- 在 K8s 集群上以几次点击的方式创建数据库实例
+- 为开发团队降低数据库管理开销并快速扩缩部署
+- 统一管理云端与本地环境的数据工作负载
 
 ## 场景标签
 
- · 领域:云原生/数据库管理
+ · 领域:云基础设施/数据库运维
 
 ## 证据(README 行号)
 
-> L3: OpenEverest - Run Data Workloads on Kubernetes
+> L16: > This branch (`main`) carries OpenEverest v2, progressing toward GA — not yet for production. The architecture is 
 > L20: OpenEverest is an open source cloud-native database platform that helps developers deploy code faster, scale deploy
-> L161:    everestctl install --namespaces <namespace-name1>,<namespace-name2> --operator.mongodb=true --operator.postgres
+> L162:    everestctl install --namespaces <namespace-name1>,<namespace-name2> --operator.mongodb=true --operator.postgres
 
 ## 星数曲线
 
@@ -55,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-11-28 · 置信度 mid · 依据 README sha `ef6ef5840042` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-27 · 置信度 high · 依据 README sha `72b60c74e3af` · [字段定义](../../DATASET.md)*

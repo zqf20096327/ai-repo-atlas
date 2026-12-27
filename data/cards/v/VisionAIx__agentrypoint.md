@@ -1,6 +1,6 @@
 # VisionAIx/agentrypoint
 
-⭐ 12 · TypeScript · Apache-2.0 · 推送 2026-12-26 · [GitHub](https://github.com/VisionAIx/agentrypoint) · [官网](https://agentrypoint.com) · 组织维护
+⭐ 16 · TypeScript · Apache-2.0 · 推送 2026-12-26 · [GitHub](https://github.com/VisionAIx/agentrypoint) · [官网](https://agentrypoint.com) · 组织维护
 
 **用真实浏览器测试 AI agent 能否在你的电商店完成购买流程**
 

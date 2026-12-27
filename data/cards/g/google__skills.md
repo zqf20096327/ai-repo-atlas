@@ -1,6 +1,6 @@
 # google/skills
 
-⭐ 27,725 · Python · Apache-2.0 · 推送 2026-12-24 · [GitHub](https://github.com/google/skills) · 组织维护
+⭐ 27,793 · Python · Apache-2.0 · 推送 2026-12-27 · [GitHub](https://github.com/google/skills) · 组织维护
 
 **Google 产品与技术的 Agent Skills 官方技能集合**
 

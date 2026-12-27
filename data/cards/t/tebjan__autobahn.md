@@ -1,6 +1,6 @@
 # tebjan/autobahn
 
-⭐ 22 · Python · 推送 2026-12-26 · [GitHub](https://github.com/tebjan/autobahn) · [官网](https://tebjan.github.io/autobahn) · 组织维护
+⭐ 24 · Python · 推送 2026-12-27 · [GitHub](https://github.com/tebjan/autobahn) · [官网](https://autolocal.app/) · 组织维护
 
 **本地 AI 工作站与个人助手：扫描硬件并下载适配模型**
 

@@ -1,6 +1,6 @@
 # lfnovo/esperanto
 
-⭐ 231 · Python · MIT · 推送 2026-12-26 · [GitHub](https://github.com/lfnovo/esperanto) · 个人维护
+⭐ 231 · Python · MIT · 推送 2026-12-27 · [GitHub](https://github.com/lfnovo/esperanto) · 个人维护
 
 **统一接口库：用同一套代码调用 15+ 家 LLM/嵌入/语音服务商**
 

@@ -1,6 +1,6 @@
 # Lanerra/saga
 
-⭐ 151 · Python · Apache-2.0 · 推送 2026-12-23 · [GitHub](https://github.com/Lanerra/saga) · 个人维护
+⭐ 153 · Python · Apache-2.0 · 推送 2026-12-23 · [GitHub](https://github.com/Lanerra/saga) · 个人维护
 
 **用本地模型的图形化小说写作助手：规划、逐章审阅与修订**
 

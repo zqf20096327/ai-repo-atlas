@@ -1,10 +1,10 @@
 # lucidrains/transfusion-pytorch
 
-⭐ 1,414 · Python · MIT · 推送 2026-12-26 · [GitHub](https://github.com/lucidrains/transfusion-pytorch) · 个人维护
+⭐ 1,414 · Python · MIT · 推送 2026-12-27 · [GitHub](https://github.com/lucidrains/transfusion-pytorch) · 个人维护
 
-**研究者用的 Transfusion 多模态模型 PyTorch 实现**
+**面向研究者的 Transfusion 多模态模型 PyTorch 实现**
 
-MetaAI 论文《Predict the Next Token and Diffuse Images with One Multi-Modal Model》的 PyTorch 实现。以 flow matching 替代原论文中的扩散（作者注明受 Flux 影响），并尝试扩展到任意数量模态：支持语言（causal 离散流）与任意混合的离散/连续流模态注册，各模态可配 encoder/decoder。提供 classifier free guidance、KV cache 批量并行采样（sample_many）、生成时强制起始模态、预填充演示视频复用 KV cache 等机制，并附带多个可运行训练示例（多模态 MNIST、TTS+STT、MuJoCo 操作等）。面向研究复现与实验。
+MetaAI 论文 Transfusion（同一多模态模型中同时预测下一 token 与扩散图像）的 PyTorch 实现。作者将扩散替换为 flow matching，并尝试扩展到任意数量模态：支持注册多个离散或连续模态（各自可选 encoder/decoder）、文本与模态交错采样、生成起始强制指定模态、prefill 演示视频到 KV cache 后按帧采样动作块。提供 pip 安装与文本/音频/图像 MNIST、TTS+STT、MuJoCo 等训练示例脚本。
 
 ## 筛选速览
 
@@ -20,20 +20,20 @@ MetaAI 论文《Predict the Next Token and Diffuse Images with One Multi-Modal M
 
 ## 能力要点
 
-- 单一 Transformer 同时做下一 token 预测与流匹配图像生成
-- 可注册任意数量离散/连续模态，各模态独立 encoder/decoder
-- sample_many 批量并行解码：文本共享 kv-cache 前向、模态共享 odeint 轨迹
-- In-Context Dexterity：prefill 演示视频后按实时帧采样动作块
+- 单模型同时处理文本 token 预测与 flow matching 图像生成
+- 支持注册任意数量的离散/连续模态，各带可选 encoder/decoder
+- sample_many 并行批量采样交错文本+模态样本，共享 kv-cache 前向
+- 提供 forward 返回逐层中间状态的 research 接口
 
 ## 适用场景
 
-- 复现或实验文本+图像多模态联合生成
-- 扩展 Transfusion 到音频、视频、动作等自定义模态
-- 跑通 MNIST、TTS+STT 等小型多模态训练示例
+- 复现或实验 Transfusion 式多模态预训练
+- 训练跨文本、音频、图像的统一模型（如多模态 MNIST、TTS+STT 示例）
+- 基于视频演示做上下文模仿的机器人动作块生成
 
 ## 场景标签
 
-`图像生成` `多模态` · 领域:内容生成
+`多模态` `模型训练` `科研工具` · 领域:学习与行业
 
 ## 证据(README 行号)
 
@@ -55,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-26 · 置信度 high · 依据 README sha `9f2cc6905a7c` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-27 · 置信度 high · 依据 README sha `b3d69b628d87` · [字段定义](../../DATASET.md)*

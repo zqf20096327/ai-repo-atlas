@@ -1,6 +1,6 @@
 # PerryLink/dsh-mcp-panel
 
-⭐ 102 · JavaScript · Apache-2.0 · 推送 2026-12-26 · [GitHub](https://github.com/PerryLink/dsh-mcp-panel) · [官网](https://www.npmjs.com/package/dsh-mcp-panel) · 组织维护 · 中文 README
+⭐ 103 · JavaScript · Apache-2.0 · 推送 2026-12-27 · [GitHub](https://github.com/PerryLink/dsh-mcp-panel) · [官网](https://www.npmjs.com/package/dsh-mcp-panel) · 组织维护 · 中文 README
 
 **为 DSH 宿主提供的 MCP 服务器管理与诊断控制台插件**
 

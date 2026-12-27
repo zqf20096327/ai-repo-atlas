@@ -1,6 +1,6 @@
 # amitpuri/agentic-healthcare-ai
 
-⭐ 16 · Python · MIT · 推送 2026-06-04 · [GitHub](https://github.com/amitpuri/agentic-healthcare-ai) · 个人维护
+⭐ 16 · Python · MIT · 推送 2026-12-27 · [GitHub](https://github.com/amitpuri/agentic-healthcare-ai) · 个人维护
 
 **面向医护的多智能体医疗评估演示系统（FHIR+React）**
 

@@ -1,6 +1,6 @@
 # tyxak/remotepower
 
-⭐ 86 · Python · MIT · 推送 2026-12-23 · [GitHub](https://github.com/tyxak/remotepower) · [官网](https://remotepower.tvipper.com) · 个人维护
+⭐ 86 · Python · MIT · 推送 2026-12-27 · [GitHub](https://github.com/tyxak/remotepower) · [官网](https://remotepower.tvipper.com) · 个人维护
 
 **给自托管服务器团队提供一站式监控、补丁与资产管理**
 

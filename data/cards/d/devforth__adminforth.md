@@ -1,6 +1,6 @@
 # devforth/adminforth
 
-⭐ 392 · TypeScript · MIT · 推送 2026-12-26 · [GitHub](https://github.com/devforth/adminforth) · [官网](https://adminforth.dev) · 组织维护
+⭐ 392 · TypeScript · MIT · 推送 2026-12-27 · [GitHub](https://github.com/devforth/adminforth) · [官网](https://adminforth.dev) · 组织维护
 
 **供开发者与 AI agent 使用的开源后台管理面板框架**
 

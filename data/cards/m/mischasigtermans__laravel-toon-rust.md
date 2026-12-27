@@ -1,6 +1,6 @@
 # mischasigtermans/laravel-toon-rust
 
-⭐ 3 · Rust · MIT · 推送 2026-12-26 · [GitHub](https://github.com/mischasigtermans/laravel-toon-rust) · [官网](https://mischa.sigtermans.me/project/laravel-toon-rust) · 个人维护
+⭐ 3 · Rust · MIT · 推送 2026-12-27 · [GitHub](https://github.com/mischasigtermans/laravel-toon-rust) · [官网](https://mischa.sigtermans.me/project/laravel-toon-rust) · 个人维护
 
 **Rust 库：将数据编码为 TOON 格式以减少发送给 LLM 的 token**
 

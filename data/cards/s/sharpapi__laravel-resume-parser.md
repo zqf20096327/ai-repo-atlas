@@ -1,6 +1,6 @@
 # sharpapi/laravel-resume-parser
 
-⭐ 10 · PHP · MIT · 推送 2026-12-23 · [GitHub](https://github.com/sharpapi/laravel-resume-parser) · [官网](https://sharpapi.com/en/catalog/ai/hr-tech/resume-cv-parsing) · 组织维护
+⭐ 11 · PHP · MIT · 推送 2026-12-23 · [GitHub](https://github.com/sharpapi/laravel-resume-parser) · [官网](https://sharpapi.com/en/catalog/ai/hr-tech/resume-cv-parsing) · 组织维护
 
 **为 Laravel 应用接入简历解析与数据提取的 PHP 包**
 

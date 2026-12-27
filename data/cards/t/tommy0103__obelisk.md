@@ -1,6 +1,6 @@
 # tommy0103/obelisk
 
-⭐ 1,046 · JavaScript · AGPL-3.0 · 推送 2026-12-26 · [GitHub](https://github.com/tommy0103/obelisk) · [官网](https://obelisk.antinomie.org) · 个人维护 · 中文 README
+⭐ 1,048 · JavaScript · AGPL-3.0 · 推送 2026-12-27 · [GitHub](https://github.com/tommy0103/obelisk) · [官网](https://obelisk.antinomie.org) · 个人维护 · 中文 README
 
 **给 coding agent 提供可查询历史会话的本地上下文引擎**
 

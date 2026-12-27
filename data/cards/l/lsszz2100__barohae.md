@@ -1,6 +1,6 @@
 # lsszz2100/barohae
 
-⭐ 5 · Python · MIT · 推送 2026-12-24 · [GitHub](https://github.com/lsszz2100/barohae) · 个人维护
+⭐ 5 · Python · MIT · 推送 2026-12-27 · [GitHub](https://github.com/lsszz2100/barohae) · 个人维护
 
 **Windows 桌面语音/聊天控件：说话即可自动完成点击输入操作**
 

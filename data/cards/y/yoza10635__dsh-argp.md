@@ -1,6 +1,6 @@
 # yoza10635/dsh-argp
 
-⭐ 21 · TypeScript · MIT · 推送 2026-12-23 · [GitHub](https://github.com/yoza10635/dsh-argp) · 个人维护 · 中文 README
+⭐ 20 · TypeScript · MIT · 推送 2026-12-27 · [GitHub](https://github.com/yoza10635/dsh-argp) · 个人维护 · 中文 README
 
 **dsh 的上下文压缩插件：确定性剪枝工具结果，遗忘可撤销**
 

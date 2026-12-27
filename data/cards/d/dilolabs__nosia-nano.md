@@ -1,6 +1,6 @@
 # dilolabs/nosia-nano
 
-⭐ 8 · Cuda · Apache-2.0 · 推送 2026-12-24 · [GitHub](https://github.com/dilolabs/nosia-nano) · 组织维护
+⭐ 9 · Cuda · Apache-2.0 · 推送 2026-12-27 · [GitHub](https://github.com/dilolabs/nosia-nano) · 组织维护
 
 **单台 DGX Spark 上运行 NemoChonk Nano 的 Rust/CUDA 推理引擎**
 

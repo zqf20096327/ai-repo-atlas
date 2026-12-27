@@ -1,6 +1,6 @@
 # binkljinokef/twenty
 
-⭐ 152 · Python · NOASSERTION · 推送 2026-12-25 · [GitHub](https://github.com/binkljinokef/twenty) · [官网](https://binkljinokef.github.io/twenty/) · 个人维护
+⭐ 152 · Python · NOASSERTION · 推送 2026-12-27 · [GitHub](https://github.com/binkljinokef/twenty) · [官网](https://binkljinokef.github.io/twenty/) · 个人维护
 
 **面向 AI 使用场景的开源 CRM 系统**
 

@@ -1,6 +1,6 @@
 # off-grid-ai/OGAC
 
-⭐ 34 · TypeScript · NOASSERTION · 推送 2026-12-25 · [GitHub](https://github.com/off-grid-ai/OGAC) · [官网](https://console.getoffgridai.co) · 组织维护
+⭐ 34 · TypeScript · NOASSERTION · 推送 2026-12-27 · [GitHub](https://github.com/off-grid-ai/OGAC) · [官网](https://console.getoffgridai.co) · 组织维护
 
 **为小企业代建并运行 AI 自动化，支持自装**
 

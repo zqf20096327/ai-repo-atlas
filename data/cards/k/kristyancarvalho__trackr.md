@@ -1,6 +1,6 @@
 # kristyancarvalho/trackr
 
-⭐ 3 · Python · GPL-3.0 · 推送 2026-12-26 · [GitHub](https://github.com/kristyancarvalho/trackr) · [官网](https://trackr.kristyan.dev) · 个人维护
+⭐ 4 · Python · GPL-3.0 · 推送 2026-12-26 · [GitHub](https://github.com/kristyancarvalho/trackr) · [官网](https://trackr.kristyan.dev) · 个人维护
 
 **自托管新闻阅读器，自带 AI 翻译与摘要（用你自己的 key）**
 

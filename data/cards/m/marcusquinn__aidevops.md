@@ -1,6 +1,6 @@
 # marcusquinn/aidevops
 
-⭐ 490 · Shell · MIT · 推送 2026-12-26 · [GitHub](https://github.com/marcusquinn/aidevops) · [官网](https://www.aidevops.sh) · 个人维护
+⭐ 490 · Shell · MIT · 推送 2026-12-27 · [GitHub](https://github.com/marcusquinn/aidevops) · [官网](https://www.aidevops.sh) · 个人维护
 
 **给 AI 编码工作流提供跨 harness 的 DevOps 运行层**
 

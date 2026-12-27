@@ -1,10 +1,10 @@
 # Haozhe-Xing/agent_learning
 
-⭐ 870 · HTML · MIT · 推送 2026-12-19 · [GitHub](https://github.com/Haozhe-Xing/agent_learning) · [官网](https://haozhe-xing.github.io/agent_learning/) · 个人维护 · 中文 README
+⭐ 872 · HTML · MIT · 推送 2026-12-27 · [GitHub](https://github.com/Haozhe-Xing/agent_learning) · [官网](https://haozhe-xing.github.io/agent_learning/) · 个人维护 · 中文 README
 
-**面向开发者的系统化 AI Agent 开发开源教程书（26 章，中英双语）**
+**面向工程师的中英双语 AI Agent 开发教科书（26 章）**
 
-定位为从『会调用 LLM API』到『能构建、评估、部署 Agent 系统』的结构化教材：26 章覆盖工具调用、记忆、规划、RAG、上下文工程、Agentic RL、多智能体、评估、安全与部署，配套 330+ SVG 图解、5 个交互式演示和论文精读笔记（ReAct、MemGPT、GraphRAG、GRPO、MCP 等）。附可运行的 reference-agent 教学基线（ReAct 循环、MCP server、FastAPI、离线测试），使用 mdBook 构建，中英双语内容同步维护。示例部分可离线运行，无需 API key。
+开源 AI Agent 教学与学习仓库，目标覆盖从会调用 LLM API 到能构建、评估、加固并部署 Agent 系统的进阶路径。包含 26 章英文/中文双语 mdBook 书稿、330+ 原创图表、6 个交互式演示，内容覆盖工具调用、记忆、规划、RAG、上下文工程、Agentic RL、多智能体、评估与安全部署，并附 ReAct、MemGPT/Letta、GraphRAG、GRPO、MCP 等论文解读与各章阅读清单。仓库附带一个可运行的 reference-agent 教学基线实现（ReAct 循环、离线 FakeProvider、可选 OpenAI provider、MCP server、FastAPI 端点与离线测试），无需 API key 即可离线运行示例。
 
 ## 筛选速览
 
@@ -20,16 +20,17 @@
 
 ## 能力要点
 
-- 26 章系统教程：基础、核心能力、框架实践、多智能体、生产工程、毕业项目
-- 330+ 原创图表与 5 个交互式演示，中英双语内容对齐
-- 可运行的 reference-agent 基线：ReAct 循环、MCP server、FastAPI、离线测试
-- 覆盖 LangChain/LangGraph/Claude Code 等框架实践章节
+- 26 章双语书稿（mdBook），330+ SVG 图与 6 个交互式演示
+- 附带可运行的 reference-agent 教学基线：ReAct 循环、工具注册、评估与离线测试
+- 离线示例无需 API key，用 Python 标准库即可复现
+- 各章维护论文阅读清单，并提供 offline 引用比对脚本
 
 ## 适用场景
 
-- 从零系统学习 AI Agent 开发原理与工程实践
-- 按章节动手实践 ReAct、工具调用、记忆与规划机制
-- 跟踪 ReAct/GRPO/GraphRAG 等论文的工程化解读
+- 从零系统学习 LLM Agent 开发的机制与工程实践
+- 按章节阅读 ReAct、MemGPT、GraphRAG、GRPO、MCP 等论文笔记
+- 以 reference-agent 为基线动手搭建并测试自己的 Agent
+- 查阅 Agent 评估、安全与生产部署章节做工程参考
 
 ## 场景标签
 
@@ -37,9 +38,9 @@
 
 ## 证据(README 行号)
 
-> L46: `agent_learning` is an open-source AI Agent textbook and learning repository. It is designed for the gap between **
-> L54: - **26 chapters** across foundations, core capabilities, frameworks, multi-agent systems, production, and capstone 
-> L60: > This is not an awesome-list and not a framework manual. It is a structured path from first principles to producti
+> L50: `agent_learning` is an open-source AI Agent textbook and learning repository. It is designed for the gap between **
+> L58: - **26 chapters** across foundations, core capabilities, frameworks, multi-agent systems, production, and capstone 
+> L62: - **`reference-agent/`**, a small runnable Agent baseline with tool calling, input checks, evaluation, an MCP serve
 
 ## 星数曲线
 
@@ -55,4 +56,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-17 · 置信度 mid · 依据 README sha `f696120e11ac` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-27 · 置信度 mid · 依据 README sha `08503e4cca32` · [字段定义](../../DATASET.md)*

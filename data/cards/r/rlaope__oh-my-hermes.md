@@ -1,10 +1,10 @@
 # rlaope/oh-my-hermes
 
-⭐ 6,866 · Python · MIT · 推送 2026-12-26 · [GitHub](https://github.com/rlaope/oh-my-hermes) · [官网](https://omher.app/) · 个人维护
+⭐ 6,898 · Python · MIT · 推送 2026-12-27 · [GitHub](https://github.com/rlaope/oh-my-hermes) · [官网](https://omher.app/) · 个人维护 · 中文 README
 
-**给 Hermes Agent 用户的并行多模型编码工作层**
+**为 Hermes Agent 提供多模型并行协作层的 agentic 编码框架**
 
-oh-my-hermes 是 Hermes Agent 的操作层：用户仍与 Hermes 对话，OMH 为每条工作通道配置独立技能与模型链，按任务类别（ultrabrain/deep/visual-engineering/quick 等）选择模型与推理强度，provider 拒绝模型时链路自动切换下一模型。提供 Agents 并行分工、DAG 依赖步骤执行与 Persistent 持续推进三种编排模式，附 LSP 工具、记忆审查机制与 omh 本地 TUI。不改 Hermes 核心；完成状态需经测试/评审/CI 门槛验证。安装覆盖 macOS/Linux/Windows，另有桌面应用。
+oh-my-hermes 是构建在 Hermes Agent 之上的操作层，不修改 Hermes 核心：按工作类别（ultrabrain、deep、quick 等）为每条任务通道分配模型链与推理强度，支持 Agents 并行分工、DAG 依赖编排、Persistent 持续推进目标，并提供 TUI（omh）与桌面应用（omher/omh-desktop）。内置 100+ 专家技能由路由器按需加载，带 LSP 集成与验证门槛（测试/评审/CI 通过才算完成）。提供 curl/brew/npm/bun 等安装方式及本地模型运行时检测。
 
 ## 筛选速览
 
@@ -20,26 +20,27 @@ oh-my-hermes 是 Hermes Agent 的操作层：用户仍与 Hermes 对话，OMH �
 
 ## 能力要点
 
-- 按任务类别为每条通道分配模型链与推理强度，可编辑并自动 failover
-- Agents/DAG/Persistent 三种编排：并行分工、依赖图执行、持续迭代目标
-- 本地模型适配：omh local-setup 自动发现 Ollama/llama.cpp/LM Studio/vLLM/MLX
-- 证据门槛：verified 仅在测试/评审/CI 实际通过时成立
+- 多通道并行：每个 lane 按类别选模型链，provider 拒绝时自动切换下一模型
+- Agents/DAG/Persistent 三种工作流，DAG 按依赖顺序并行执行并验证结果
+- 100+ omh-* 专家技能由路由器按需加载为工具调用
+- 本地模型适配：omh local-setup 检测 Ollama/llama.cpp/LM Studio/vLLM/MLX 并生成预设
 
 ## 适用场景
 
-- 在 Hermes Agent 中并行运行多个子代理完成独立编码任务
-- 把一个开发目标拆成依赖图分步执行并验证结果
-- 用本地模型搭建 OMH 的 local-only 或 hybrid 模型链
+- 在终端里把一个开发任务拆给多个 agent 并行执行
+- 用 DAG 工作流按依赖顺序构建功能并自动验证
+- 在本地模型环境下运行多 agent 编码工作流
+- 用桌面应用统一管理 Hermes bot 与线程
 
 ## 场景标签
 
-`编码 Agent` `多智能体` · 领域:Agent 开发
+`多智能体` `编码 Agent` `工作流自动化` `Agent 框架` · 领域:Agent 开发
 
 ## 证据(README 行号)
 
+> L5: **The agentic coding framework built for Hermes-Agent**
 > L16: **oh-my-hermes** is an operating layer for Hermes Agent.
-> L297: Hermes Agent already runs the loop. OMH decides what goes into it: which
-> L34:  Each lane is tagged with a work category: `ultrabrain`, `deep`, `visual-engineering`, `quick` and more.
+> L102: > Hermes Agent by Nous Research The self-improving agent OMH runs on — independent plugin and skill layer with zer
 
 ## 星数曲线
 
@@ -55,4 +56,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-26 · 置信度 high · 依据 README sha `2fff97dd6d2a` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-27 · 置信度 high · 依据 README sha `bfec81804b89` · [字段定义](../../DATASET.md)*

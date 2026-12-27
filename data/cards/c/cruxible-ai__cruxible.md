@@ -1,6 +1,6 @@
 # cruxible-ai/cruxible
 
-⭐ 18 · Python · Apache-2.0 · 推送 2026-12-23 · [GitHub](https://github.com/cruxible-ai/cruxible) · [官网](https://cruxible.ai) · 组织维护
+⭐ 18 · Python · Apache-2.0 · 推送 2026-12-27 · [GitHub](https://github.com/cruxible-ai/cruxible) · [官网](https://cruxible.ai) · 组织维护
 
 **为 AI agent 提供本地优先、Git 支撑的共享状态引擎**
 

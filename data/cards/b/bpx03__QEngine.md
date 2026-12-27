@@ -1,6 +1,6 @@
 # bpx03/QEngine
 
-⭐ 338 · C++ · MIT · 推送 2026-12-26 · [GitHub](https://github.com/bpx03/QEngine) · 个人维护
+⭐ 409 · C++ · MIT · 推送 2026-12-26 · [GitHub](https://github.com/bpx03/QEngine) · 个人维护
 
 **在 RTX 30/40/50 系显卡上本地运行大模型的推理引擎**
 

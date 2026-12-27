@@ -1,10 +1,10 @@
 # atomicstrata/llm-wiki-compiler
 
-⭐ 2,352 · TypeScript · MIT · 推送 2026-12-26 · [GitHub](https://github.com/atomicstrata/llm-wiki-compiler) · [官网](https://llmwiki.atomicstrata.ai) · 个人维护
+⭐ 2,353 · TypeScript · MIT · 推送 2026-12-27 · [GitHub](https://github.com/atomicstrata/llm-wiki-compiler) · [官网](https://llmwiki.atomicstrata.ai) · 个人维护
 
-**把笔记/PDF/网页编译成可溯源 Markdown wiki 的 CLI**
+**CLI 知识编译器：将笔记/PDF/网页编译为带引用的本地 Markdown wiki**
 
-llmwiki 是一个 Node.js CLI/SDK/MCP 服务器：把笔记、PDF、转录、网页等原始资料经两阶段 LLM 流水线编译为互相链接、带来源引用的本地 Markdown wiki。提供混合检索（语义分块 + BM25 重排 + wikilink 图扩展）、审查队列、lint 校验、新鲜度修复与 eval 评测；通过 profile.json 定义实体、关系与生命周期门禁，由运行时强制执行而非提示约定。支持 Windows/macOS/Linux，通过 MCP 向 agent 暴露工具，并支持多种导出格式。
+llmwiki 实现 Karpathy 的 LLM Wiki 模式：原始资料在编译阶段经两阶段 LLM 流水线抽取概念，生成 concept/entity/comparison/overview 四类带引用的 wiki 页面，查询时直接使用编译产物而非临时检索。支持混合检索（语义分块+BM25+wikilink 图扩展）、页审队列、新鲜度修复与 eval 健康度评估；通过 CLI、SDK、MCP server 与本地只读 viewer 暴露能力，可导出 OKF/JSON/GraphML/Marp。不可用作通用静态站点生成器或重型本体数据库。
 
 ## 筛选速览
 
@@ -20,17 +20,17 @@ llmwiki 是一个 Node.js CLI/SDK/MCP 服务器：把笔记、PDF、转录、网
 
 ## 能力要点
 
-- 两阶段流水线生成 concept/entity/comparison/overview 四类页面，段落与声明引用来源文件及行号
-- 混合检索：语义分块搜索、BM25 重排、wikilink 图扩展生成证据包
-- MCP 服务器暴露 ingest/compile/query/lint/eval/context-pack 等工具
-- Lifecycle Profiles 以 profile.json 声明实体模式与信任门禁，违规写入 fail-closed
+- 编译期生成带段落级源引用的互链 wiki 页面，llmwiki lint 校验链接
+- MCP server 暴露 ingest/compile/query/lint/eval/context-pack 等工具给兼容 agent
+- Configurable Lifecycle Profiles 以 fail-closed 的 profile.json 声明实体 schema、关系与信任门
+- 跨 17 类 provider 可移植（Anthropic、OpenAI 兼容服务器、Ollama 等）
 
 ## 适用场景
 
-- 把论文和实验记录编译成带引用的可查询研究知识库
-- 给 AI agent 提供稳定的引用感知 context pack
-- 需要来源可审计、带审查队列的知识生产流程
-- 通过 MCP 让 agent 读写和查询已编译的 wiki
+- 把论文、笔记、转录稿和网页编译成可审计的持久知识库
+- 给 agent 提供带引用的稳定上下文包而非一堆散文件
+- 通过 MCP 让本地 agent 查询和续编团队知识库
+- 用 AutoSci/Newsroom 模板搭建研究或编辑部知识工作流
 
 ## 场景标签
 
@@ -39,8 +39,8 @@ llmwiki 是一个 Node.js CLI/SDK/MCP 服务器：把笔记、PDF、转录、网
 ## 证据(README 行号)
 
 > L12: llmwiki turns your notes, PDFs, transcripts, and web pages into a local Markdown wiki. It links related topics and 
-> L100: - **Compiled wiki, not chunks.** A two-phase LLM pipeline extracts concepts, then generates typed pages: `concept`
 > L110: - **MCP server.** `llmwiki serve` exposes ingest, compile, query, lint, read, status, eval, context-pack, and OKF 
+> L147: The key shift is moving work from query time to compile time. Traditional RAG repeatedly retrieves raw chunks and 
 
 ## 星数曲线
 
@@ -56,4 +56,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-26 · 置信度 high · 依据 README sha `29ed325406f4` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-27 · 置信度 high · 依据 README sha `228866d8267c` · [字段定义](../../DATASET.md)*

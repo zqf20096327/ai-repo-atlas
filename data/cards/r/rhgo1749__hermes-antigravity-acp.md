@@ -1,6 +1,6 @@
 # rhgo1749/hermes-antigravity-acp
 
-⭐ 25 · Python · MIT · 推送 2026-12-26 · [GitHub](https://github.com/rhgo1749/hermes-antigravity-acp) · 个人维护
+⭐ 27 · Python · MIT · 推送 2026-12-26 · [GitHub](https://github.com/rhgo1749/hermes-antigravity-acp) · 个人维护
 
 **让 Hermes Agent 通过官方 Antigravity ACP 服务器接入模型的插件**
 

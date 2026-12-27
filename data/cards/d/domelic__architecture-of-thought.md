@@ -1,6 +1,6 @@
 # domelic/architecture-of-thought
 
-⭐ 21 · TeX · NOASSERTION · 推送 2026-11-30 · [GitHub](https://github.com/domelic/architecture-of-thought) · [官网](https://doi.org/10.5281/zenodo.18275169) · 个人维护
+⭐ 22 · TeX · NOASSERTION · 推送 2026-11-30 · [GitHub](https://github.com/domelic/architecture-of-thought) · [官网](https://doi.org/10.5281/zenodo.18275169) · 个人维护
 
 **人机协作方法论著作与 Claude Code 技能包（DCF 框架）**
 

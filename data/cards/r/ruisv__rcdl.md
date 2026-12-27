@@ -1,6 +1,6 @@
 # ruisv/rcdl
 
-⭐ 115 · C++ · Apache-2.0 · 推送 2026-12-26 · [GitHub](https://github.com/ruisv/rcdl) · 组织维护 · 中文 README
+⭐ 116 · C++ · Apache-2.0 · 推送 2026-12-27 · [GitHub](https://github.com/ruisv/rcdl) · 组织维护 · 中文 README
 
 **RK3588/RK3576 NPU 上的视觉、语音与大模型开发框架**
 

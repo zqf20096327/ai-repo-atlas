@@ -1,6 +1,6 @@
 # future-agi/agent-learning-kit
 
-⭐ 140 · Python · Apache-2.0 · 推送 2026-12-25 · [GitHub](https://github.com/future-agi/agent-learning-kit) · [官网](https://futureagi.com) · 组织维护
+⭐ 142 · Python · Apache-2.0 · 推送 2026-12-25 · [GitHub](https://github.com/future-agi/agent-learning-kit) · [官网](https://futureagi.com) · 组织维护
 
 **AI Agent 测试、仿真、红队与优化的本地 SDK/CLI 工具包**
 

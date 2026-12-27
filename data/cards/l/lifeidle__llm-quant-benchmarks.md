@@ -1,6 +1,6 @@
 # lifeidle/llm-quant-benchmarks
 
-⭐ 19 · HTML · 推送 2026-12-22 · [GitHub](https://github.com/lifeidle/llm-quant-benchmarks) · [官网](https://models.specul.com/benchmark/) · 个人维护 · 中文 README
+⭐ 19 · HTML · 推送 2026-12-27 · [GitHub](https://github.com/lifeidle/llm-quant-benchmarks) · [官网](https://models.specul.com/benchmark/) · 个人维护 · 中文 README
 
 **GGUF 量化质量对比与模型选型的基准数据集**
 

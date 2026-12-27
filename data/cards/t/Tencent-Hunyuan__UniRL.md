@@ -1,6 +1,6 @@
 # Tencent-Hunyuan/UniRL
 
-⭐ 1,078 · Python · NOASSERTION · 推送 2026-12-26 · [GitHub](https://github.com/Tencent-Hunyuan/UniRL) · [官网](https://unirl-project.github.io/unirl/) · 组织维护 · 中文 README
+⭐ 1,079 · Python · NOASSERTION · 推送 2026-12-26 · [GitHub](https://github.com/Tencent-Hunyuan/UniRL) · [官网](https://unirl-project.github.io/unirl/) · 组织维护 · 中文 README
 
 **对多模态生成模型做 RL 后训练的统一框架**
 

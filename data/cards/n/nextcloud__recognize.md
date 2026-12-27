@@ -1,6 +1,6 @@
 # nextcloud/recognize
 
-⭐ 703 · PHP · AGPL-3.0 · 推送 2026-12-26 · [GitHub](https://github.com/nextcloud/recognize) · [官网](https://apps.nextcloud.com/apps/recognize) · 组织维护
+⭐ 702 · PHP · AGPL-3.0 · 推送 2026-12-27 · [GitHub](https://github.com/nextcloud/recognize) · [官网](https://apps.nextcloud.com/apps/recognize) · 组织维护
 
 **为 Nextcloud 媒体库自动打标签：识别人脸、物体、地标、音乐流派**
 

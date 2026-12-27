@@ -1,10 +1,10 @@
 # CoWork-OS/CoWork-OS
 
-⭐ 588 · TypeScript · MIT · 推送 2026-12-26 · [GitHub](https://github.com/CoWork-OS/CoWork-OS) · [官网](https://coworkosapp.com) · 组织维护 · 中文 README
+⭐ 591 · TypeScript · MIT · 推送 2026-12-27 · [GitHub](https://github.com/CoWork-OS/CoWork-OS) · [官网](https://coworkosapp.com) · 组织维护 · 中文 README
 
-**本地运行的桌面 AI 代理应用：代替 Claude Cowork 执行文件/邮件/浏览器任务**
+**本地运行的开源桌面 AI agent，处理文件/收件箱/浏览器任务**
 
-面向 macOS 和 Windows 的开源桌面 AI 代理应用，在用户本机运行任务：处理文件与表格、管理收件箱草稿、可观察的浏览器操作、定时机器人（Telegram/Slack/Discord/WhatsApp）、终端命令执行等。每步操作在时间线可见，默认审批配置下离开工作区的动作（发送、联网、凭据）先询问。模型通过 API key（OpenAI、Anthropic、Gemini、OpenRouter 等）或本地 Ollama/LM Studio 接入，工作区、记忆与历史保留在本机。安装支持 macOS/Windows 安装脚本与 npm，Linux 提供无头服务器包。
+面向 macOS 和 Windows 的开源桌面 AI agent 应用，以 MIT 许可发布，自称是 Claude Cowork 的替代品。agent 可在用户本机上操作文件与文档、生成表格/文档/PDF、分拣并起草邮件回复、在可视浏览器中做带来源的研究、运行定时机器人（Telegram/Slack/Discord/WhatsApp），并通过审批卡与时间线展示每一步操作，默认配置下越出工作区的动作需用户批准。模型可自选：粘贴 API key、OpenRouter 免费模型登录、或本地 Ollama/LM Studio。安装提供 curl 脚本、PowerShell 脚本与 npm 全局安装，另含 cowork CLI 与 Linux headless 服务器。
 
 ## 筛选速览
 
@@ -20,27 +20,27 @@
 
 ## 能力要点
 
-- 工作区内的动作自动执行，离开工作区的动作弹出审批卡等待确认
-- 记忆为本地 git 文件夹中的可编辑 markdown，可链接 Obsidian/Git/Notion 笔记
-- 支持从 Hermes Agent、OpenClaw、Claude Code、Cursor 导入配置（人格、记忆、技能、MCP 服务器）
-- 任意模型可切换：OpenRouter 登录、ChatGPT 登录、本地 Ollama/LM Studio 或 API key
+- 支持任意模型接入：API key、OpenRouter 免费模型、ChatGPT 登录、本地 Ollama/LM Studio
+- 审批卡与访问配置（Ask for approval 等 4 档）控制越界操作
+- 记忆以本地 git 文件夹中的 markdown 存储，可读可改
+- 支持从 Hermes/OpenClaw/Claude Code/Cursor 导入配置
 
 ## 适用场景
 
-- 把文件夹里的发票整理成带汇总的电子表格
-- 让代理分拣邮件、总结并起草回复，由我确认后发送
-- 给 Telegram/Slack/Discord 挂一个定时汇报的机器人
-- 在可观看可接管的浏览器窗口里让代理做调研并输出带来源的报告
+- 把一堆发票文件夹变成汇总表格并继续修改
+- 让 agent 分拣收件箱并起草回复，发送前我审批
+- 在本机用 Ollama 本地模型跑定时 Telegram/Slack 机器人
+- 从 Hermes/OpenClaw 迁移到桌面端 agent
 
 ## 场景标签
 
-`AI 助手` `浏览器自动化` · 领域:效率与自动化
+`AI 助手` `浏览器自动化` `工作流自动化` · 领域:效率与自动化
 
 ## 证据(README 行号)
 
 > L17: CoWork OS is a free, open-source alternative to Claude Cowork: an AI agent desktop app for macOS and Windows that d
-> L46: |**See every step, approve the risky ones**|The timeline shows each file read, command and edit as it happens. Acce
-> L104: 4. **Watch and approve.** The timeline shows each step. Work inside the workspace runs on its own; anything that s
+> L3:  The free, open-source Claude Cowork alternative that runs on your own machine.
+> L69: **macOS** (Apple Silicon, macOS 13 or later). No Gatekeeper dialog:
 
 ## 星数曲线
 
@@ -56,4 +56,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-27 · 置信度 high · 依据 README sha `4bb7c0ea348c` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-27 · 置信度 high · 依据 README sha `37c9d0fb03d4` · [字段定义](../../DATASET.md)*

@@ -1,6 +1,6 @@
 # google/aetherux
 
-⭐ 18 · Rust · Apache-2.0 · 推送 2026-12-26 · [GitHub](https://github.com/google/aetherux) · [官网](https://aetherux.dev/) · 组织维护
+⭐ 24 · Rust · Apache-2.0 · 推送 2026-12-27 · [GitHub](https://github.com/google/aetherux) · [官网](https://aetherux.dev/) · 组织维护
 
 **验证与修复 AI 生成 UI 并嵌入原生沙盒的 Rust 工具**
 

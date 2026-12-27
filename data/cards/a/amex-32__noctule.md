@@ -1,6 +1,6 @@
 # amex-32/noctule
 
-⭐ 20 · Python · MIT · 推送 2026-12-26 · [GitHub](https://github.com/amex-32/noctule) · 个人维护
+⭐ 21 · Python · MIT · 推送 2026-12-26 · [GitHub](https://github.com/amex-32/noctule) · 个人维护
 
 **本地优先的桌面 OSINT 启动器：调查、实体图与报告，可选本地 AI**
 

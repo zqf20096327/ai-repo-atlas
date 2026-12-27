@@ -1,6 +1,6 @@
 # crackallergicaleinstein/crackagravity
 
-⭐ 3 · JavaScript · MIT · 推送 2026-11-18 · [GitHub](https://github.com/crackallergicaleinstein/crackagravity) · 个人维护
+⭐ 4 · JavaScript · MIT · 推送 2026-12-27 · [GitHub](https://github.com/crackallergicaleinstein/crackagravity) · 个人维护
 
 **将 Antigravity 订阅额度转为本地 OpenAI/Claude 兼容 API**
 

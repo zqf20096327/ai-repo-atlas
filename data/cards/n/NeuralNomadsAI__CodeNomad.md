@@ -1,10 +1,10 @@
 # NeuralNomadsAI/CodeNomad
 
-⭐ 2,737 · Rust · MIT · 推送 2026-12-26 · [GitHub](https://github.com/NeuralNomadsAI/CodeNomad) · [官网](https://codenomad.neuralnomadsai.org/) · 组织维护
+⭐ 2,740 · Rust · MIT · 推送 2026-12-27 · [GitHub](https://github.com/NeuralNomadsAI/CodeNomad) · [官网](https://codenomad.neuralnomadsai.org/) · 组织维护
 
-**开发者的 Rust 原生 OpenCode 客户端工作区**
+**为开发者提供的 OpenCode 原生 Rust 客户端与工作区**
 
-基于 Rust 与 Rune UI 框架的 OpenCode 客户端，覆盖桌面、WebAssembly 浏览器与移动端，一套代码编译到 Windows、macOS、Linux、Android、iOS，运行时无需 Node.js/npm。核心是给 OpenCode 编码引擎提供工作区：会话管理与全历史搜索、Git worktree 切换、递归 Mission 任务树、嵌入式浏览器预览、语音输入、沙箱 JS/TS 面板扩展与 SideCars，支持通过 OpenTunnel 远程配对服务器。桌面端提供安装包，服务器端 codenomad-rs 有脚本一键安装；依赖外部 OpenCode V2（≥2.6.7）与可用的 Git。
+基于 Rust 与 Rune UI 框架的 OpenCode 桌面/Web/移动客户端，一套代码编译到 Windows、macOS、Linux、WebAssembly 浏览器、Android 与 iOS，运行时不依赖 Electron、Chromium 或 Node.js。提供本地与远程多后端工作区、递归 Missions 任务树、会话历史检索、Git worktree 管理、内嵌浏览器预览、语音输入与 JS/TS 面板扩展。需 OpenCode V2 2.6.7+ 作为引擎；桌面版提供安装包，服务器端提供脚本一键安装。
 
 ## 筛选速览
 
@@ -20,17 +20,16 @@
 
 ## 能力要点
 
-- 一套 Rust 代码覆盖桌面/Web/Android/iOS，无 Electron 与 Node.js 运行时
-- 递归 Missions 任务树：协调者向 OpenCode 会话分发有界子任务，支持定时与事件驱动
-- 会话全历史搜索、分叉对话与 Git worktree 管理
-- OpenTunnel 远程配对：无需开放入站端口即可连接远程服务器
+- 一套 Rust 代码覆盖桌面、浏览器、Android/iOS 六类平台
+- 递归 Missions：以无头任务树将长任务委派给多个 OpenCode 会话
+- 本地与远程多后端工作区，支持 OpenTunnel 中继免开入站端口
+- 会话家族浏览、全历史检索与 Git worktree 切换
 
 ## 适用场景
 
-- 为本地项目的 OpenCode 编码会话提供桌面工作区界面
-- 手机或浏览器远程连接家中/服务器上的 codenomad-rs 后端
-- 用任务树把长时间编码任务拆解给多个 agent 会话执行
-- 在多项目与多个 worktree 之间浏览和对比代码差异
+- 在统一界面里管理多个项目的 AI 编码会话
+- 把长任务拆解为任务树交给多个 agent 会话执行
+- 通过手机或浏览器远程接入家里/服务器上的编码环境
 
 ## 场景标签
 
@@ -40,7 +39,7 @@
 
 > L5: ## The Native Rust OpenCode Client for Developers
 > L9: > OpenCode gives you the engine. CodeNomad gives you the workspace.
-> L103: CodeNomad requires **OpenCode V2 2.6.7 or later**. Newer or custom version labels undergo authenticated `/openapi.
+> L105: CodeNomad requires **OpenCode V2 2.6.7 or later**. Newer or custom version labels undergo authenticated `/openapi.
 
 ## 星数曲线
 
@@ -56,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-26 · 置信度 mid · 依据 README sha `6b21dae40301` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-27 · 置信度 mid · 依据 README sha `53429d7d6d60` · [字段定义](../../DATASET.md)*

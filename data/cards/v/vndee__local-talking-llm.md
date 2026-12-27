@@ -1,6 +1,6 @@
 # vndee/local-talking-llm
 
-⭐ 898 · Python · MIT · 推送 2026-04-04 · [GitHub](https://github.com/vndee/local-talking-llm) · [官网](https://blog.duy.dev/build-your-own-voice-assistant-and-run-it-locally/) · 个人维护
+⭐ 899 · Python · MIT · 推送 2026-04-04 · [GitHub](https://github.com/vndee/local-talking-llm) · [官网](https://blog.duy.dev/build-your-own-voice-assistant-and-run-it-locally/) · 个人维护
 
 **本地离线语音助手：Whisper 语音识别+Ollama 对话+Chatterbox 合成**
 

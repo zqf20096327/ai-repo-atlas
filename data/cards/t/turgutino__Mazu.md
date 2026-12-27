@@ -1,6 +1,6 @@
 # turgutino/Mazu
 
-⭐ 11 · Python · MIT · 推送 2026-10-27 · [GitHub](https://github.com/turgutino/Mazu) · 个人维护
+⭐ 11 · Python · MIT · 推送 2026-12-27 · [GitHub](https://github.com/turgutino/Mazu) · 个人维护
 
 **本地运行的记忆增强编码 agent：持久记忆、检查点与成本控制**
 

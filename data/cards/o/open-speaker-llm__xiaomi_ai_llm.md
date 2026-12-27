@@ -1,6 +1,6 @@
 # open-speaker-llm/xiaomi_ai_llm
 
-⭐ 116 · Shell · MIT · 推送 2026-12-26 · [GitHub](https://github.com/open-speaker-llm/xiaomi_ai_llm) · 个人维护 · 中文 README
+⭐ 122 · Shell · MIT · 推送 2026-12-27 · [GitHub](https://github.com/open-speaker-llm/xiaomi_ai_llm) · 个人维护 · 中文 README
 
 **让旧款小爱音箱直连 DeepSeek 等大模型语音问答**
 

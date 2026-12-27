@@ -1,6 +1,6 @@
 # FrontiersMindAI/decisionformer
 
-⭐ 78 · Python · Apache-2.0 · 推送 2026-11-13 · [GitHub](https://github.com/FrontiersMindAI/decisionformer) · 个人维护
+⭐ 79 · Python · Apache-2.0 · 推送 2026-11-13 · [GitHub](https://github.com/FrontiersMindAI/decisionformer) · 个人维护
 
 **在任意 Hugging Face 模型上微调并部署决策模型**
 

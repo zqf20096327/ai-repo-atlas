@@ -1,6 +1,6 @@
 # shiker1996/jianzi-editroom
 
-⭐ 19 · JavaScript · MIT · 推送 2026-12-26 · [GitHub](https://github.com/shiker1996/jianzi-editroom) · [官网](https://guide.shiker.tech/) · 个人维护 · 中文 README
+⭐ 19 · JavaScript · MIT · 推送 2026-12-27 · [GitHub](https://github.com/shiker1996/jianzi-editroom) · [官网](https://guide.shiker.tech/) · 个人维护 · 中文 README
 
 **面向中文创作者的本地优先公众号图文编辑工作台**
 

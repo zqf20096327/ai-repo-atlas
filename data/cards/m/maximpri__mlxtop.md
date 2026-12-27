@@ -1,6 +1,6 @@
 # maximpri/mlxtop
 
-⭐ 169 · Rust · MIT · 推送 2026-12-25 · [GitHub](https://github.com/maximpri/mlxtop) · 个人维护
+⭐ 170 · Rust · MIT · 推送 2026-12-26 · [GitHub](https://github.com/maximpri/mlxtop) · 个人维护
 
 **本地 LLM 推理慢因诊断工具：内存/GPU/令牌速率一览**
 

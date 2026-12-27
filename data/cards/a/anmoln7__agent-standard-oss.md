@@ -1,6 +1,6 @@
 # anmoln7/agent-standard-oss
 
-⭐ 19 · Shell · MIT · 推送 2026-12-25 · [GitHub](https://github.com/anmoln7/agent-standard-oss) · [官网](https://anmoln7.github.io/agent-standard-oss/) · 个人维护
+⭐ 19 · Shell · MIT · 推送 2026-12-27 · [GitHub](https://github.com/anmoln7/agent-standard-oss) · [官网](https://anmoln7.github.io/agent-standard-oss/) · 个人维护
 
 **给 AI 编码 agent 的指令文件维护规范与配套脚本**
 

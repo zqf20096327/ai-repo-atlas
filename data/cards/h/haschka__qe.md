@@ -1,6 +1,6 @@
 # haschka/qe
 
-⭐ 38 · C · MIT · 推送 2026-12-22 · [GitHub](https://github.com/haschka/qe) · 个人维护
+⭐ 40 · C · MIT · 推送 2026-12-22 · [GitHub](https://github.com/haschka/qe) · 个人维护
 
 **面向单台 CPU 机器手工调优的 Qwen3.8 推理引擎**
 

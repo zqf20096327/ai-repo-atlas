@@ -1,6 +1,6 @@
 # LegacyGH7/prompt-bar
 
-⭐ 6 · TypeScript · MIT · 推送 2026-12-26 · [GitHub](https://github.com/LegacyGH7/prompt-bar) · [官网](https://www.tiktok.com/@randomaimods) · 个人维护
+⭐ 6 · TypeScript · MIT · 推送 2026-12-27 · [GitHub](https://github.com/LegacyGH7/prompt-bar) · [官网](https://www.tiktok.com/@randomaimods) · 个人维护
 
 **给 Claude Code/Codex 用户的提示词清理与改写插件**
 

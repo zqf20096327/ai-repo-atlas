@@ -1,6 +1,6 @@
 # ccch1mneyyy/dsh-Go
 
-⭐ 79,757 · Dart · AGPL-3.0 · 推送 2026-12-26 · [GitHub](https://github.com/ccch1mneyyy/dsh-Go) · [官网](go.chimneys.ai) · 个人维护 · 中文 README
+⭐ 81,649 · Dart · AGPL-3.0 · 推送 2026-12-27 · [GitHub](https://github.com/ccch1mneyyy/dsh-Go) · [官网](go.chimneys.ai) · 个人维护 · 中文 README
 
 **在手机上本机运行与遥控编码 Agent 的多端客户端**
 

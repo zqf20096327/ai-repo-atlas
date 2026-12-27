@@ -1,6 +1,6 @@
 # kruschdev/krusch-context-mcp
 
-⭐ 83 · JavaScript · MIT · 推送 2026-11-23 · [GitHub](https://github.com/kruschdev/krusch-context-mcp) · [官网](https://krusch.dev) · 个人维护
+⭐ 83 · JavaScript · MIT · 推送 2026-12-27 · [GitHub](https://github.com/kruschdev/krusch-context-mcp) · [官网](https://krusch.dev) · 个人维护
 
 **给 AI 编码 agent 提供跨会话持久记忆的 MCP 服务器**
 

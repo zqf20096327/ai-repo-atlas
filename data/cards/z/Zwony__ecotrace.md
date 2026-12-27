@@ -1,6 +1,6 @@
 # Zwony/ecotrace
 
-⭐ 44 · Python · MIT · 推送 2026-12-20 · [GitHub](https://github.com/Zwony/ecotrace) · [官网](https://ecotracelibrary.com) · 个人维护
+⭐ 44 · Python · MIT · 推送 2026-12-27 · [GitHub](https://github.com/Zwony/ecotrace) · [官网](https://ecotracelibrary.com) · 个人维护
 
 **Python/AI/LLM 工作负载的进程级能耗与碳排放测量库**
 

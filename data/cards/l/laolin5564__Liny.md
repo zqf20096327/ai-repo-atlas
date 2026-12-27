@@ -1,6 +1,6 @@
 # laolin5564/Liny
 
-⭐ 7 · Swift · MIT · 推送 2026-12-26 · [GitHub](https://github.com/laolin5564/Liny) · [官网](https://liny.laolin.ai/) · 个人维护 · 中文 README
+⭐ 7 · Swift · MIT · 推送 2026-12-27 · [GitHub](https://github.com/laolin5564/Liny) · [官网](https://liny.laolin.ai/) · 个人维护 · 中文 README
 
 **在电脑和手机上调度多位 AI 编程助手的开源客户端**
 

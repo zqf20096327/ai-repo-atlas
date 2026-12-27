@@ -1,6 +1,6 @@
 # bruc3van/dsh-market-pro
 
-⭐ 142 · TypeScript · MIT · 推送 2026-12-26 · [GitHub](https://github.com/bruc3van/dsh-market-pro) · [官网](https://dsh-market-pro.com) · 个人维护 · 中文 README
+⭐ 147 · TypeScript · MIT · 推送 2026-12-27 · [GitHub](https://github.com/bruc3van/dsh-market-pro) · [官网](https://dsh-market-pro.com) · 个人维护 · 中文 README
 
 **给 DSH Agent 用户的插件/技能/MCP 一站式市场与 AI 选型工具**
 

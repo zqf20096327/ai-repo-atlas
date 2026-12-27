@@ -1,6 +1,6 @@
 # Alex4386/inaba
 
-⭐ 7 · Swift · MIT · 推送 2026-12-24 · [GitHub](https://github.com/Alex4386/inaba) · [官网](https://inaba.alex4386.me) · 个人维护
+⭐ 7 · Swift · MIT · 推送 2026-12-27 · [GitHub](https://github.com/Alex4386/inaba) · [官网](https://inaba.alex4386.me) · 个人维护
 
 **自托管远程编码代理平台：在自有机器上运行 agent 并从浏览器驱动**
 

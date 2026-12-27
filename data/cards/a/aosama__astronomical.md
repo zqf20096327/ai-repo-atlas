@@ -1,6 +1,6 @@
 # aosama/astronomical
 
-⭐ 34 · Rust · Apache-2.0 · 推送 2026-12-26 · [GitHub](https://github.com/aosama/astronomical) · [官网](https://getastronomical.com) · 个人维护
+⭐ 34 · Rust · Apache-2.0 · 推送 2026-12-27 · [GitHub](https://github.com/aosama/astronomical) · [官网](https://getastronomical.com) · 个人维护
 
 **给 Mac 用户在内存上限内本地运行大模型的工作室**
 

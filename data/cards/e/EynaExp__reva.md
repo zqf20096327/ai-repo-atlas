@@ -1,6 +1,6 @@
 # EynaExp/reva
 
-⭐ 72 · JavaScript · MIT · 推送 2026-12-26 · [GitHub](https://github.com/EynaExp/reva) · [官网](https://github.com/EynaExp/reva#readme) · 个人维护
+⭐ 191 · JavaScript · MIT · 推送 2026-12-26 · [GitHub](https://github.com/EynaExp/reva) · [官网](https://github.com/EynaExp/reva#readme) · 个人维护
 
 **自托管逆向工程工作台：AI 分析师驱动沙箱内二进制分析**
 

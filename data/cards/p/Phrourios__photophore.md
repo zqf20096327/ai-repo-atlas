@@ -1,6 +1,6 @@
 # Phrourios/photophore
 
-⭐ 8 · Python · Apache-2.0 · 推送 2026-12-23 · [GitHub](https://github.com/Phrourios/photophore) · [官网](https://photophore.dev) · 组织维护
+⭐ 8 · Python · Apache-2.0 · 推送 2026-12-27 · [GitHub](https://github.com/Phrourios/photophore) · [官网](https://photophore.dev) · 组织维护
 
 **自托管 AI 的安全监控：发现无鉴权服务并留存证据**
 

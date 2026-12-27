@@ -1,6 +1,6 @@
 # jafreck/AAMF
 
-⭐ 13 · TypeScript · MIT · 推送 2026-12-26 · [GitHub](https://github.com/jafreck/AAMF) · 个人维护
+⭐ 13 · TypeScript · MIT · 推送 2026-12-27 · [GitHub](https://github.com/jafreck/AAMF) · 个人维护
 
 **协调多个编码 agent 完成大规模语言迁移的编排框架**
 

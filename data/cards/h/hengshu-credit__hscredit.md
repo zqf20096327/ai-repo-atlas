@@ -1,6 +1,6 @@
 # hengshu-credit/hscredit
 
-⭐ 30 · Python · MIT · 推送 2026-12-26 · [GitHub](https://github.com/hengshu-credit/hscredit) · [官网](https://hscredit.hengshucredit.com/) · 组织维护 · 中文 README
+⭐ 30 · Python · MIT · 推送 2026-12-27 · [GitHub](https://github.com/hengshu-credit/hscredit) · [官网](https://hscredit.hengshucredit.com/) · 组织维护 · 中文 README
 
 **面向信贷风控人员的一站式评分卡建模与策略回测工具箱**
 

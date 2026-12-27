@@ -1,6 +1,6 @@
 # StageCodes/openharn
 
-⭐ 4 · JavaScript · MIT · 推送 2026-12-02 · [GitHub](https://github.com/StageCodes/openharn) · 个人维护 · 中文 README
+⭐ 5 · JavaScript · MIT · 推送 2026-12-02 · [GitHub](https://github.com/StageCodes/openharn) · 个人维护 · 中文 README
 
 **把 OpenCode 引擎包装成本地桌面 Agent 工作台的 Electron 外壳**
 

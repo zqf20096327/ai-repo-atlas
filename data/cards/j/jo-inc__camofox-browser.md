@@ -1,10 +1,10 @@
 # jo-inc/camofox-browser
 
-⭐ 12,842 · JavaScript · MIT · 推送 2026-12-26 · [GitHub](https://github.com/jo-inc/camofox-browser) · [官网](https://github.com/jo-inc/camofox-browser#readme) · 组织维护
+⭐ 12,858 · JavaScript · MIT · 推送 2026-12-27 · [GitHub](https://github.com/jo-inc/camofox-browser) · [官网](https://github.com/jo-inc/camofox-browser#readme) · 组织维护
 
-**给 AI agent 用的反检测无头浏览器 REST 服务**
+**给 AI agent 提供反检测无头浏览的 REST API 服务器**
 
-基于 Camoufox（C++ 层修改指纹的 Firefox 分支）封装的浏览器服务器，通过 REST API 与 MCP/OpenClaw 工具（共 31 个）供 agent 调用：返回 accessibility 快照与稳定元素引用以减少 token 消耗，支持 cookie 导入、会话隔离与持久化、代理 + GeoIP、YouTube 字幕提取、结构化抽取、VNC 交互登录等。以 npm 包/源码/Docker 部署，也可装为 OpenClaw 插件；首次启动下载约 300MB 的 Camoufox 二进制。
+基于 Camoucat（原 Camoufox，C++ 层伪造指纹的 Firefox 分支）封装的无头浏览器服务器，通过 REST API 向 AI agent 暴露浏览器操作：无障碍树快照（较原始 HTML 缩小约 90%）、稳定元素引用、搜索宏、cookie 导入、会话隔离与持久化、VNC 交互登录、结构化抽取、Playwright trace 采集。支持 Docker、Fly.io、Railway 部署，亦提供 OpenClaw 插件与 31 个 MCP 工具，附带自动生成的 OpenAPI 文档。可选依赖 yt-dlp 用于 YouTube 字幕提取。
 
 ## 筛选速览
 
@@ -20,16 +20,17 @@
 
 ## 能力要点
 
-- 基于 Camoufox 在 C++ 层伪装浏览器指纹（WebGL、WebRTC、屏幕几何等）
-- 面向 agent 的 REST API 与 31 个 MCP/OpenClaw 工具，含 HTTP↔工具一致性测试门
-- accessibility 快照比原始 HTML 小约 90%，提供稳定元素 ref
-- 支持 Docker、Fly.io、Railway 部署，空闲内存约 40MB
+- C++ 层指纹伪造（WebGL、AudioContext、WebRTC 等），绕过 Cloudflare 等机器人检测
+- 无障碍快照较原始 HTML 缩小约 90%，元素引用稳定
+- HTTP API 与 31 个 MCP/OpenClaw 工具由单一契约保证一致性
+- 支持 cookie 导入、会话持久化、VNC 登录与代理 GeoIP
 
 ## 适用场景
 
-- 让 AI agent 自动浏览被 Cloudflare 等反爬机制拦截的网站
-- 导入浏览器 cookie 让 agent 以已登录状态抓取 LinkedIn、Amazon 等站点
-- 以低成本 VPS/Raspberry Pi 部署共享给多用户的浏览器服务
+- 让 AI agent 访问有反爬检测的网站并稳定抓取内容
+- 用 token 更省的无障碍快照驱动 agent 浏览器操作
+- 导入已有浏览器 cookie 让 agent 以登录态访问站点
+- 在树莓派或低配 VPS 上与既有服务共享部署浏览器服务
 
 ## 场景标签
 
@@ -37,9 +38,9 @@
 
 ## 证据(README 行号)
 
-> L3:  Anti-detection browser server for AI agents, powered by Camoufox
-> L34: This project wraps that engine in a REST API built for agents: accessibility snapshots instead of bloated HTML, sta
-> L76: **Full HTTP ↔ agent-tool parity.** Every browser action Camofox exposes over HTTP is also a first-class MCP / OpenC
+> L3:  Anti-detection browser server for AI agents, powered by Camoucat (formerly Camoufox)
+> L36: This project wraps that engine in a REST API built for agents: accessibility snapshots instead of bloated HTML, sta
+> L78: **Full HTTP ↔ agent-tool parity.** Every browser action Camofox exposes over HTTP is also a first-class MCP / OpenC
 
 ## 星数曲线
 
@@ -55,4 +56,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-11-22 · 置信度 mid · 依据 README sha `d4c3679d2ab7` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-27 · 置信度 mid · 依据 README sha `40816eed92d3` · [字段定义](../../DATASET.md)*

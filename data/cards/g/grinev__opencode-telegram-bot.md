@@ -1,10 +1,10 @@
 # grinev/opencode-telegram-bot
 
-⭐ 1,410 · TypeScript · MIT · 推送 2026-12-25 · [GitHub](https://github.com/grinev/opencode-telegram-bot) · 个人维护
+⭐ 1,411 · TypeScript · MIT · 推送 2026-12-27 · [GitHub](https://github.com/grinev/opencode-telegram-bot) · [官网](https://opencode-telegram.github.io/) · 个人维护
 
-**通过 Telegram 手机远程运行和监控本地 OpenCode 编码任务**
+**OpenCode 的 Telegram 移动客户端：手机端运行与监控本地 AI 编码任务**
 
-运行在本机的 Telegram 机器人，作为 OpenCode CLI 的远程客户端：从手机发送编码任务、跟踪实时进度、切换模型、管理会话与 git worktree。支持 OpenCode V1/V2，提供消息队列与 Steer、定时任务、语音消息经 Whisper 兼容 API 转写、文件收发、交互式问答审批、上下文与费用查看等功能。通过 Node.js 运行，仅连接本地 OpenCode 服务与 Telegram Bot API，不开放端口；提供用户 ID 白名单。
+运行在本机的 OpenCode CLI Telegram 客户端，通过连接本地 OpenCode 服务器与 Telegram Bot API 工作，不开端口不暴露 API。功能覆盖远程发送编码任务、会话与项目管理、实时状态跟踪、模型切换、Plan/Build 模式切换、语音消息转写（Whisper 兼容 API）、文件附件、定时任务、消息队列与 git worktree 切换；带用户 ID 白名单与 14 种界面语言，支持 Docker 部署，依赖 Node.js 22.14+ 与 OpenCode。
 
 ## 筛选速览
 
@@ -20,26 +20,26 @@
 
 ## 能力要点
 
-- 支持 OpenCode V1/V2，本地运行、无开放端口
-- 会话/项目/worktree 管理与实时状态、子代理进度展示
-- 语音消息转写与文件（图片/PDF/文本）收发
-- Docker 部署与 systemd/pm2 进程管理支持
+- 通过 Telegram 远程发送/监控编码任务，结果代码以文件形式回传
+- 会话、项目、worktree、模型、MCP 服务器与自定义命令的聊天内管理
+- 语音消息转写（Whisper 兼容 API）与可选语音回复
+- 用户 ID 白名单安全机制，本地通信不开端口
 
 ## 适用场景
 
-- 在手机上远程给本地编码代理发任务并监控进度
-- 通勤或外出时继续推进本地代码会话
-- 通过定时任务让编码任务按计划自动运行
+- 外出时用手机远程派发和跟进本地机器上的 AI 编码任务
+- 在聊天里切换模型、切换 worktree、管理多个会话
+- 用定时任务让编码代理按计划执行提示词
 
 ## 场景标签
 
-`编码 Agent` `AI 助手` · 领域:编码与开发
+`编码 Agent` · 领域:编码与开发
 
 ## 证据(README 行号)
 
 > L11: OpenCode Telegram Bot is a secure Telegram client for OpenCode CLI that runs on your local machine.
 > L13: Run AI coding tasks, monitor progress, switch models, and manage sessions from your phone.
-> L30: - **OpenCode V2 support** — works with the new OpenCode V2 as well as the classic V1; for setup details, see Old an
+> L36: - **Model switching** — pick models from OpenCode favorites and recent history directly in the chat (favorites are 
 
 ## 星数曲线
 
@@ -55,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-26 · 置信度 high · 依据 README sha `3f440bd96439` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-27 · 置信度 high · 依据 README sha `736f7f2bb07f` · [字段定义](../../DATASET.md)*

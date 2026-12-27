@@ -1,6 +1,6 @@
 # snamper/our-skydive
 
-⭐ 3 · PowerShell · NOASSERTION · 推送 2026-12-20 · [GitHub](https://github.com/snamper/our-skydive) · 个人维护 · 中文 README
+⭐ 3 · PowerShell · NOASSERTION · 推送 2026-12-27 · [GitHub](https://github.com/snamper/our-skydive) · 个人维护 · 中文 README
 
 **面向 AI Agent 的跨平台无头桌面控制执行网关，HTTP/WS/gRPC/MCP 直连**
 

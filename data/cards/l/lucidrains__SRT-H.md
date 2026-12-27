@@ -1,6 +1,6 @@
 # lucidrains/SRT-H
 
-⭐ 30 · Python · MIT · 推送 2026-12-23 · [GitHub](https://github.com/lucidrains/SRT-H) · 个人维护
+⭐ 30 · Python · MIT · 推送 2026-12-27 · [GitHub](https://github.com/lucidrains/SRT-H) · 个人维护
 
 **SRT-H 手术机器人模仿学习模型架构实现**
 

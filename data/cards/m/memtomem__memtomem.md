@@ -1,6 +1,6 @@
 # memtomem/memtomem
 
-⭐ 26 · Python · Apache-2.0 · 推送 2026-12-26 · [GitHub](https://github.com/memtomem/memtomem) · [官网](https://memtomem.com/ltm/) · 组织维护 · 中文 README
+⭐ 26 · Python · Apache-2.0 · 推送 2026-12-27 · [GitHub](https://github.com/memtomem/memtomem) · [官网](https://memtomem.com/ltm/) · 组织维护 · 中文 README
 
 **为 AI 编码 agent 提供本地 Markdown 长期记忆库与跨工具共享检索**
 

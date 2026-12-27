@@ -1,6 +1,6 @@
 # hybroai/hybro
 
-⭐ 26 · Python · Apache-2.0 · 推送 2026-12-26 · [GitHub](https://github.com/hybroai/hybro) · [官网](https://hybro.ai) · 组织维护
+⭐ 26 · Python · Apache-2.0 · 推送 2026-12-27 · [GitHub](https://github.com/hybroai/hybro) · [官网](https://hybro.ai) · 组织维护
 
 **连接多框架 AI agents 的互操作平台，通过 A2A/MCP 协作**
 

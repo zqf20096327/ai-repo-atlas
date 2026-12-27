@@ -1,6 +1,6 @@
 # kelvins/awesome-mlops
 
-⭐ 5,337 · Python · 推送 2026-12-20 · [GitHub](https://github.com/kelvins/awesome-mlops) · 个人维护
+⭐ 5,338 · Python · 推送 2026-12-20 · [GitHub](https://github.com/kelvins/awesome-mlops) · 个人维护
 
 **为搭建 MLOps 流程的工程师提供分类 MLOps 工具清单**
 

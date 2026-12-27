@@ -1,6 +1,6 @@
 # wyolet/relay
 
-⭐ 32 · Go · Apache-2.0 · 推送 2026-12-26 · [GitHub](https://github.com/wyolet/relay) · [官网](https://docs.wyolet.com) · 个人维护
+⭐ 32 · Go · Apache-2.0 · 推送 2026-12-27 · [GitHub](https://github.com/wyolet/relay) · [官网](https://docs.wyolet.com) · 个人维护
 
 **自托管 LLM 网关路由器：统一端点管理自有 provider 密钥**
 

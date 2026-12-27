@@ -1,6 +1,6 @@
 # syuchua/zpi
 
-⭐ 36 · Zig · MIT · 推送 2026-12-26 · [GitHub](https://github.com/syuchua/zpi) · [官网](https://zpiagent.com) · 个人维护 · 中文 README
+⭐ 52 · Zig · MIT · 推送 2026-12-26 · [GitHub](https://github.com/syuchua/zpi) · [官网](https://zpiagent.com) · 个人维护 · 中文 README
 
 **给开发者的 Zig 原生终端编码 Agent，附 MCP 服务端**
 

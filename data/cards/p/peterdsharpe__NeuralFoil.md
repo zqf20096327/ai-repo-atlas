@@ -1,6 +1,6 @@
 # peterdsharpe/NeuralFoil
 
-⭐ 525 · Python · MIT · 推送 2026-12-26 · [GitHub](https://github.com/peterdsharpe/NeuralFoil) · [官网](https://peterdsharpe.github.io/NeuralFoil/) · 个人维护
+⭐ 526 · Python · MIT · 推送 2026-12-27 · [GitHub](https://github.com/peterdsharpe/NeuralFoil) · [官网](https://peterdsharpe.github.io/NeuralFoil/) · 个人维护
 
 **给飞行器设计者的翼型气动快速分析工具（ML+物理模型）**
 

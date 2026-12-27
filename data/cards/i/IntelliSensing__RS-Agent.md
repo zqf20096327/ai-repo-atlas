@@ -1,6 +1,6 @@
 # IntelliSensing/RS-Agent
 
-⭐ 146 · Python · Apache-2.0 · 推送 2026-08-26 · [GitHub](https://github.com/IntelliSensing/RS-Agent) · [官网](https://jarvis33yu.github.io/RS-Agent-website/) · 组织维护 · 中文 README
+⭐ 147 · Python · Apache-2.0 · 推送 2026-08-26 · [GitHub](https://github.com/IntelliSensing/RS-Agent) · [官网](https://jarvis33yu.github.io/RS-Agent-website/) · 组织维护 · 中文 README
 
 **面向遥感的 LLM 智能体：对话式完成遥感图像分析任务**
 

@@ -1,6 +1,6 @@
 # jiang198012/workbuddian
 
-⭐ 83 · TypeScript · MIT · 推送 2026-12-26 · [GitHub](https://github.com/jiang198012/workbuddian) · [官网](https://obsidian.md/plugins?id=workbuddian) · 个人维护 · 中文 README
+⭐ 83 · TypeScript · MIT · 推送 2026-12-27 · [GitHub](https://github.com/jiang198012/workbuddian) · [官网](https://obsidian.md/plugins?id=workbuddian) · 个人维护 · 中文 README
 
 **Obsidian 插件：把本机 CodeBuddy CLI/Hermes agent 变成 vault 内 AI 聊天**
 

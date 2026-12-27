@@ -1,6 +1,6 @@
 # sherawatkamal/Newcomer
 
-⭐ 12 · Python · Apache-2.0 · 推送 2026-12-26 · [GitHub](https://github.com/sherawatkamal/Newcomer) · [官网](https://sherawatkamal.github.io/Newcomer/) · 个人维护
+⭐ 13 · Python · Apache-2.0 · 推送 2026-12-26 · [GitHub](https://github.com/sherawatkamal/Newcomer) · [官网](https://sherawatkamal.github.io/Newcomer/) · 个人维护
 
 **面向开发者的本地 AI 调试 CLI：定位命令失败原因并验证修复**
 

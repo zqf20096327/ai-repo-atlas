@@ -1,10 +1,10 @@
 # ArvinLovegood/go-stock
 
-⭐ 8,480 · Go · GPL-3.0 · 推送 2026-12-26 · [GitHub](https://github.com/ArvinLovegood/go-stock) · [官网](https://go-stock.vip) · 个人维护 · 中文 README
+⭐ 8,484 · Go · GPL-3.0 · 推送 2026-12-27 · [GitHub](https://github.com/ArvinLovegood/go-stock) · [官网](https://go-stock.vip) · 个人维护 · 中文 README
 
-**面向个人投资研究者的桌面 AI 股票分析工作台**
+**给个人投资者的大模型驱动桌面股票分析工作台**
 
-基于 Wails + Vue 3 + Go + 大语言模型的桌面应用，覆盖 A股/港股/美股/ETF/基金/合约行情与 K 线技术分析，内置 React/PlanExecute/DeepAgents 三种模式的 AI 智能体（150+ 数据工具、MCP、知识库、多轮记忆）、每日复盘、盘前策略、15 路买卖点信号监控与飞书/钉钉/桌面推送、提示词回测。本地 REST 与 MCP 接口监听 127.0.0.1:32168，带 Token 鉴权与三级权限控制。提供 Windows/Linux/macOS 发布产物，数据保留在本地。
+基于 Wails+Vue3+Go 构建的桌面应用，覆盖 A股/港股/美股/ETF/合约行情、K线技术分析与资讯聚合；接入大模型实现 AI 智能体研究、每日复盘、盘前策略、买卖点信号监控与提示词回测。本地 REST+MCP 接口暴露 170+ 工具供外部 agent 客户端调用，数据保留在本地。支持 Windows/Linux/macOS 的 Release 二进制分发，GPLv3 许可，附带 VIP 赞助计划提供额外功能。
 
 ## 筛选速览
 
@@ -20,27 +20,27 @@
 
 ## 能力要点
 
-- AI 智能体支持 React、PlanExecute、DeepAgents 三种模式与 150+ 数据工具
-- 本地 REST + MCP Streamable HTTP 接入，暴露 170+ 工具并按域订阅
-- 15 路买卖点信号后台监控与飞书/钉钉/桌面通知
-- 提示词回测：历史行情重放，输出胜率/回撤/夏普等指标对比
+- AI 智能体三种模式（React/PlanExecute/DeepAgents）与 150+ 数据工具、MCP、视觉理解
+- 本地 REST + MCP Streamable HTTP 接入，仅回环监听 + Token 鉴权 + 三级授权
+- 15 路买卖点信号监控，飞书/钉钉/桌面通知推送
+- 知识库（chromem-go 向量库）与长期记忆、提示词回测
 
 ## 适用场景
 
-- 用 AI 智能体对自选股做深度研究和对话提问
-- 每天自动生成复盘报告与盘前策略并推送到飞书/钉钉
-- 后台常驻监控买卖点信号并接收预警
-- 通过 MCP 把行情与选股工具接入其他 AI 客户端
+- 用 AI 智能体对个股做深度研究和每日复盘
+- 后台监控自选股与合约的买卖点信号并推送预警
+- 用历史行情回测对比不同提示词模板的效果
+- 把行情与选股工具通过 MCP 接入其他 agent 客户端
 
 ## 场景标签
 
-`金融量化` · 领域:学习与行业
+`金融量化` `提示工程` · 领域:Agent 开发
 
 ## 证据(README 行号)
 
-> L3: ### 面向个人投资研究的桌面智能分析工作台
 > L5: 基于 Wails、Vue 3 和大语言模型，覆盖股票、基金、行情、K 线、资讯、AI 智能体、知识库与本地工具集成能力。
 > L21: |AI 智能体|React、PlanExecute、DeepAgents 三种模式；150+ 数据工具、技能、MCP、视觉理解与多轮记忆|
+> L117: 启动后在本机 `127.0.0.1:32168` 提供接口，同时支持 REST 与 MCP Streamable HTTP，可把 go-stock 作为连接器接入 WorkBuddy 等 MCP 客户端。
 
 ## 星数曲线
 
@@ -56,4 +56,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-26 · 置信度 mid · 依据 README sha `042a86af7092` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-27 · 置信度 high · 依据 README sha `c6e1bd6f929d` · [字段定义](../../DATASET.md)*

@@ -1,6 +1,6 @@
 # surlymochan/evalid
 
-⭐ 11 · JavaScript · MIT · 推送 2026-12-25 · [GitHub](https://github.com/surlymochan/evalid) · [官网](https://www.npmjs.com/package/@surlymochan/openflow) · 个人维护
+⭐ 11 · JavaScript · MIT · 推送 2026-12-27 · [GitHub](https://github.com/surlymochan/evalid) · [官网](https://www.npmjs.com/package/@surlymochan/openflow) · 个人维护
 
 **为编码 agent 的测试声明做密封重放的运行时验证层**
 

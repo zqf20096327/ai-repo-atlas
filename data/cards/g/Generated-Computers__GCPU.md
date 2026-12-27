@@ -1,6 +1,6 @@
 # Generated-Computers/GCPU
 
-⭐ 368 · Python · Apache-2.0 · 推送 2026-12-26 · [GitHub](https://github.com/Generated-Computers/GCPU) · [官网](https://generatedcomputers.com) · 组织维护
+⭐ 370 · Python · Apache-2.0 · 推送 2026-12-27 · [GitHub](https://github.com/Generated-Computers/GCPU) · [官网](https://generatedcomputers.com) · 组织维护
 
 **让 AI agent 的代码与沙箱全在 GPU 内运行的系统**
 

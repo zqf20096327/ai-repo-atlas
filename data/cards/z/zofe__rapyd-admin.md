@@ -1,6 +1,6 @@
 # zofe/rapyd-admin
 
-⭐ 863 · PHP · MIT · 推送 2026-11-06 · [GitHub](https://github.com/zofe/rapyd-admin) · 个人维护
+⭐ 864 · PHP · MIT · 推送 2026-11-06 · [GitHub](https://github.com/zofe/rapyd-admin) · 个人维护
 
 **面向 Laravel/SaaS 团队的开源后台管理面板**
 

@@ -1,10 +1,10 @@
 # ChrisChen667788/wind-comic
 
-⭐ 781 · TypeScript · MIT · 推送 2026-12-26 · [GitHub](https://github.com/ChrisChen667788/wind-comic) · [官网](https://github.com/ChrisChen667788/wind-comic) · 个人维护 · 中文 README
+⭐ 785 · TypeScript · MIT · 推送 2026-12-27 · [GitHub](https://github.com/ChrisChen667788/wind-comic) · [官网](https://github.com/ChrisChen667788/wind-comic/blob/main/docs/creator-guide.md) · 个人维护 · 中文 README
 
-**多 Agent AI 工作室：一句话生成完整短剧**
+**自托管 AI 视频工作台：一行文本生成带配音字幕的短剧成片**
 
-以多 Agent 流水线组织创作：写手、导演、制片、角色设计、分镜、配音、剪辑等 8 个角色按一致性契约交接，从一句话生成剧本、角色设定、多镜头分镜、配音、时间线与最终 mp4。提供导演控片台（3D 布景、镜头调度、布局草图）、可复用角色与 3D 模型库、实时多人协作时间线、Vision-Audit 重试与多引擎竞速。LLM 网关可切换/回退多个模型供应商，媒体引擎经统一路由接入 12+ 个；数据库双驱动（SQLite/PostgreSQL）。Node 20+ 运行，MIT 许可，提供 npm/docker/源码安装途径。
+基于 Next.js 的自托管短剧/漫剧生产工作台：输入一行剧本，经 Writer、Director、Producer、Storyboard 等 8 角色多 agent 流水线产出剧本、角色设定、分镜、配音、BGM 与口型同步，最终导出带字幕的 MP4。提供 3D 布景排演（GLB 模型库、24 个内置白模）、镜头级重拍（Vision-Audit 重试与多引擎竞速）、实时多人协作时间线。LLM 网关支持 DeepSeek→MiniMax 降级，12+ 媒体引擎经统一路由接入；数据库双驱动 SQLite⇄PostgreSQL。未配置 API key 时可导入示例项目体验，实际生成会产生服务商费用。
 
 ## 筛选速览
 
@@ -14,32 +14,32 @@
 | 许可风险 | `permissive` | MIT |
 | 部署形态 | `self-host` | docker 或自建部署 |
 | 模型依赖 | local-ok | 支持本地模型 |
-| 硬件要求 | — | 无带数字的原话,不猜 |
+| 硬件要求 | `cpu-ok` | |
 | 安装摩擦 | `low` | 无编译、无系统依赖或容器化 |
 | 成熟度 | — | 结构信号不足 |
 
 ## 能力要点
 
-- 8 角色 Agent 流水线，各环节产物独立持久化且可单独重跑
-- LLM 网关零代码改动回退 DeepSeek → MiniMax，12+ 媒体引擎统一路由
-- 导演控片台：3D 布景、几何推导景别/机位、生成前确定性构图审计
-- 多引擎竞速（Seedance/Kling/Veo/Vidu 先出合格片段者胜）与 Vision-Audit 自动重生成
+- 8 角色多 agent 流水线，单行文本产出完整短剧成片
+- 3D 排演与可复用 GLB 模型库（含 24 个 Blender 脚本生成的白模，MIT 许可）
+- Vision-Audit 重试循环与 Seedance/Kling/Veo/Vidu 多引擎竞速
+- LLM 网关无代码改动降级（DeepSeek→MiniMax），双数据库驱动
 
 ## 适用场景
 
-- 从一句话或长篇小说自动生成带分镜与配音的短剧成片
-- 团队在多人时间线上协作剪辑与改写镜头
-- 利用 3D 模型库与布局草图控制镜头构图后再生成
+- 把一句话剧本走完分镜、配音到成片的完整流程
+- 团队多人协作剪辑时间线并逐镜头重拍
+- 用 3D 模型库搭建场景后生成布局草图控制构图
 
 ## 场景标签
 
-`多智能体` `视频生成` `AI 写作` · 领域:Agent 开发
+`多智能体` `视频生成` `语音合成` · 领域:Agent 开发
 
 ## 证据(README 行号)
 
-> L44: It works because it doesn't try to be one giant model. It's an **honest multi-agent pipeline** where each role (Wri
-> L59:  **System architecture** — five layers, top to bottom. The **Director** threads control across the seven pipeline a
-> L6:  Multi-agent AI studio · reusable characters · novel→season splitting · director's control room · real-time collab ·
+> L6:  Block the scene in 3D, reuse cast and props, review each shot, then export an MP4 with dialogue and subtitles.
+> L45: Most "AI video" tools give you a 5-second clip from a one-line prompt. **Wind Comic gives you a finished short-form
+> L62:  **System architecture** — five layers, top to bottom. The **Director** threads control across the seven pipeline a
 
 ## 星数曲线
 
@@ -55,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-26 · 置信度 high · 依据 README sha `25f23c7aae66` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-27 · 置信度 high · 依据 README sha `eaca5659c924` · [字段定义](../../DATASET.md)*

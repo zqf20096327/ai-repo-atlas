@@ -1,6 +1,6 @@
 # adonaiongaia/MikroTitan
 
-⭐ 6 · Rust · GPL-3.0 · 推送 2026-12-22 · [GitHub](https://github.com/adonaiongaia/MikroTitan) · 个人维护
+⭐ — · [GitHub]() · 个人维护
 
 **本地双引擎 LLM 桌面工作室：支持超内存模型运行**
 
@@ -11,7 +11,7 @@
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-ecosystem` | LLM/agent 周边工具 |
-| 许可风险 | `viral` | GPL-3.0 |
+| 许可风险 | `viral` | — |
 | 部署形态 | `desktop` | 安装包/桌面程序 |
 | 模型依赖 | local-ok | 支持本地模型 |
 | 硬件要求 | `cpu-ok` | |

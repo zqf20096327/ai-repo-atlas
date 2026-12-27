@@ -1,6 +1,6 @@
 # inference-gateway/adk
 
-⭐ 27 · Go · Apache-2.0 · 推送 2026-12-22 · [GitHub](https://github.com/inference-gateway/adk) · 组织维护
+⭐ 27 · Go · Apache-2.0 · 推送 2026-12-27 · [GitHub](https://github.com/inference-gateway/adk) · 组织维护
 
 **Go 库：按 A2A 协议构建可互操作的 AI agent**
 

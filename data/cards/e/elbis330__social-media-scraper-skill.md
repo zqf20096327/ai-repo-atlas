@@ -1,6 +1,6 @@
 # elbis330/social-media-scraper-skill
 
-⭐ 10 · Shell · MIT · 推送 2026-06-06 · [GitHub](https://github.com/elbis330/social-media-scraper-skill) · 个人维护
+⭐ 11 · Shell · MIT · 推送 2026-06-06 · [GitHub](https://github.com/elbis330/social-media-scraper-skill) · 个人维护
 
 **给 AI agent 的社交媒体帖抓取技能：链接转结构化数据**
 

@@ -1,6 +1,6 @@
 # ZakeryZhu/Agent-for-Research
 
-⭐ 121 · Python · MIT · 推送 2026-12-25 · [GitHub](https://github.com/ZakeryZhu/Agent-for-Research) · 个人维护 · 中文 README
+⭐ 125 · Python · MIT · 推送 2026-12-25 · [GitHub](https://github.com/ZakeryZhu/Agent-for-Research) · 个人维护 · 中文 README
 
 **面向 Zotero 用户的 AI 科研助手插件：查文献、读 PDF、核来源**
 

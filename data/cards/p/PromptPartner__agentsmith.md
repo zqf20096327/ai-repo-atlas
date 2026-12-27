@@ -1,6 +1,6 @@
 # PromptPartner/agentsmith
 
-⭐ 146 · Python · MIT · 推送 2026-12-26 · [GitHub](https://github.com/PromptPartner/agentsmith) · [官网](https://agentsmith.diy) · 组织维护 · 中文 README
+⭐ 146 · Python · MIT · 推送 2026-12-27 · [GitHub](https://github.com/PromptPartner/agentsmith) · [官网](https://agentsmith.diy) · 组织维护 · 中文 README
 
 **给 AI agent 交付工作加验证与凭证的 harness 工具**
 

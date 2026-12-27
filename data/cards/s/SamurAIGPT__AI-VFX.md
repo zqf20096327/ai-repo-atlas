@@ -1,6 +1,6 @@
 # SamurAIGPT/AI-VFX
 
-⭐ 34 · JavaScript · MIT · 推送 2026-02-05 · [GitHub](https://github.com/SamurAIGPT/AI-VFX) · [官网](https://video-generator-three-kappa.vercel.app/) · 组织维护
+⭐ 35 · JavaScript · MIT · 推送 2026-02-05 · [GitHub](https://github.com/SamurAIGPT/AI-VFX) · [官网](https://video-generator-three-kappa.vercel.app/) · 组织维护
 
 **面向创作者的 AI 视频特效生成 Web 应用**
 

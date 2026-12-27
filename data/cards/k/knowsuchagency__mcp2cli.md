@@ -1,6 +1,6 @@
 # knowsuchagency/mcp2cli
 
-⭐ 2,471 · Go · MIT · 推送 2026-12-26 · [GitHub](https://github.com/knowsuchagency/mcp2cli) · [官网](https://pypi.org/project/mcp2cli/) · 个人维护
+⭐ 2,473 · Python · MIT · 推送 2026-12-27 · [GitHub](https://github.com/knowsuchagency/mcp2cli) · [官网](https://pypi.org/project/mcp2cli/) · 个人维护
 
 **面向开发者的工具：运行时把 MCP/OpenAPI/GraphQL 服务变为 CLI，无需代码生成**
 

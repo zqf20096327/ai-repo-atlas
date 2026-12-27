@@ -1,6 +1,6 @@
 # Dh-atomheart/lingxi-agent
 
-⭐ 32 · Python · MIT · 推送 2026-12-25 · [GitHub](https://github.com/Dh-atomheart/lingxi-agent) · 个人维护 · 中文 README
+⭐ 52 · Python · MIT · 推送 2026-12-25 · [GitHub](https://github.com/Dh-atomheart/lingxi-agent) · 个人维护 · 中文 README
 
 **本地优先的个人 AI 助手：记忆存 SQLite，本地运行**
 

@@ -1,6 +1,6 @@
 # life908/china-manufacturing-knowledge-base
 
-⭐ 62 · Python · NOASSERTION · 推送 2026-12-26 · [GitHub](https://github.com/life908/china-manufacturing-knowledge-base) · [官网](https://zhizaofde.com/wiki/) · 个人维护 · 中文 README
+⭐ 62 · Python · NOASSERTION · 推送 2026-12-27 · [GitHub](https://github.com/life908/china-manufacturing-knowledge-base) · [官网](https://zhizaofde.com/wiki/) · 个人维护 · 中文 README
 
 **面向工厂人员与外贸买家的中国制造业中文知识库**
 

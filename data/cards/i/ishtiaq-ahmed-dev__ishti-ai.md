@@ -1,6 +1,6 @@
 # ishtiaq-ahmed-dev/ishti-ai
 
-⭐ 3 · Python · MIT · 推送 2026-12-09 · [GitHub](https://github.com/ishtiaq-ahmed-dev/ishti-ai) · [官网](https://github.com/ishtiaq-ahmed-dev/ishti-ai#readme) · 个人维护
+⭐ 3 · Python · MIT · 推送 2026-12-09 · [GitHub](https://github.com/ishtiaq-ahmed-dev/ishti-ai) · [官网](https://ishtiaqahmed-portfolio.vercel.app/work/ishti) · 个人维护
 
 **Windows 本地优先的个人 AI 助手：语音、记忆、120+ 技能与 MCP 工具**
 

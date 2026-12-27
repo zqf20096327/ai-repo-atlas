@@ -1,6 +1,6 @@
 # camgitt/memoir
 
-⭐ 15 · JavaScript · MIT · 推送 2026-11-19 · [GitHub](https://github.com/camgitt/memoir) · [官网](https://memoir.sh) · 个人维护
+⭐ 15 · JavaScript · MIT · 推送 2026-12-26 · [GitHub](https://github.com/camgitt/memoir) · [官网](https://memoir.sh) · 个人维护
 
 **给编码 Agent 的跨工具持久记忆与项目交接工具**
 

@@ -1,6 +1,6 @@
 # Zsolver1/AlphaForge-Agent
 
-⭐ 4 · Python · MIT · 推送 2026-12-26 · [GitHub](https://github.com/Zsolver1/AlphaForge-Agent) · 个人维护 · 中文 README
+⭐ 13 · Python · MIT · 推送 2026-12-27 · [GitHub](https://github.com/Zsolver1/AlphaForge-Agent) · 个人维护 · 中文 README
 
 **A股量化因子挖掘与个股打分荐股的 Agent 框架**
 

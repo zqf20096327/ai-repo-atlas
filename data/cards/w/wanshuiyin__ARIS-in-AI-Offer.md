@@ -1,6 +1,6 @@
 # wanshuiyin/ARIS-in-AI-Offer
 
-⭐ 695 · Python · MIT · 推送 2026-12-25 · [GitHub](https://github.com/wanshuiyin/ARIS-in-AI-Offer) · 个人维护 · 中文 README
+⭐ 697 · Python · MIT · 推送 2026-12-25 · [GitHub](https://github.com/wanshuiyin/ARIS-in-AI-Offer) · 个人维护 · 中文 README
 
 **面向 AI 秋招人群的双语面试速查手册集合（35 篇）**
 

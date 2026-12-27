@@ -1,6 +1,6 @@
 # mlverse/cuda.ml
 
-⭐ 53 · R · NOASSERTION · 推送 2026-08-31 · [GitHub](https://github.com/mlverse/cuda.ml) · [官网](https://mlverse.github.io/cuda.ml/) · 组织维护
+⭐ 53 · R · NOASSERTION · 推送 2026-12-27 · [GitHub](https://github.com/mlverse/cuda.ml) · [官网](https://mlverse.github.io/cuda.ml/) · 组织维护
 
 **RAPIDS cuML 的 R 接口包：在 R 中调用 GPU 加速机器学习算法**
 

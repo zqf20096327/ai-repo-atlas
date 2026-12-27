@@ -1,6 +1,6 @@
 # ai-markdown/ai-markdown
 
-⭐ 171 · TypeScript · MIT · 推送 2026-12-26 · [GitHub](https://github.com/ai-markdown/ai-markdown) · [官网](https://ai-markdown.github.io/) · 个人维护 · 中文 README
+⭐ 171 · TypeScript · MIT · 推送 2026-12-27 · [GitHub](https://github.com/ai-markdown/ai-markdown) · [官网](https://ai-markdown.github.io/) · 个人维护 · 中文 README
 
 **给 AI 聊天应用提供的流式 Markdown 渲染组件库**
 

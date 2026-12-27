@@ -1,6 +1,6 @@
 # joshuaeroman/plasmallm
 
-⭐ 31 · JavaScript · GPL-2.0 · 推送 2026-12-25 · [GitHub](https://github.com/joshuaeroman/plasmallm) · 个人维护
+⭐ 31 · JavaScript · GPL-2.0 · 推送 2026-12-27 · [GitHub](https://github.com/joshuaeroman/plasmallm) · 个人维护
 
 **KDE Plasma 6 桌面的 LLM 聊天小组件**
 

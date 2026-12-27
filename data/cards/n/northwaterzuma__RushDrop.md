@@ -1,6 +1,6 @@
 # northwaterzuma/RushDrop
 
-⭐ 4 · Rust · GPL-3.0 · 推送 2026-12-26 · [GitHub](https://github.com/northwaterzuma/RushDrop) · 个人维护 · 中文 README
+⭐ 5 · Rust · GPL-3.0 · 推送 2026-12-26 · [GitHub](https://github.com/northwaterzuma/RushDrop) · 个人维护 · 中文 README
 
 **Rust 原生跨平台下载管理器，支持浏览器视频嗅探与 AI Agent 接入**
 

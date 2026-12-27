@@ -1,6 +1,6 @@
 # voidful/llm-codec
 
-⭐ 23 · Python · 推送 2026-05-03 · [GitHub](https://github.com/voidful/llm-codec) · [官网](http://eric-lam.com/llm-codec/) · 个人维护
+⭐ 23 · Python · 推送 2026-12-26 · [GitHub](https://github.com/voidful/llm-codec) · [官网](http://eric-lam.com/llm-codec/) · 个人维护
 
 **训练框架：微调神经音频编解码器使其 token 更易被 LM 预测**
 

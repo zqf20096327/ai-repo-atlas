@@ -1,6 +1,6 @@
 # cnblogs/dashscope-sdk
 
-⭐ 119 · C# · MIT · 推送 2026-12-24 · [GitHub](https://github.com/cnblogs/dashscope-sdk) · [官网](https://www.nuget.org/packages/Cnblogs.DashScope.AspNetCore) · 组织维护 · 中文 README
+⭐ 119 · C# · MIT · 推送 2026-12-27 · [GitHub](https://github.com/cnblogs/dashscope-sdk) · [官网](https://www.nuget.org/packages/Cnblogs.DashScope.AspNetCore) · 组织维护 · 中文 README
 
 **.NET 开发者接入阿里云百炼 DashScope 服务的 SDK**
 

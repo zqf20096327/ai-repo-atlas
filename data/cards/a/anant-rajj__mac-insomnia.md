@@ -1,6 +1,6 @@
 # anant-rajj/mac-insomnia
 
-⭐ 12 · Python · MIT · 推送 2026-11-04 · [GitHub](https://github.com/anant-rajj/mac-insomnia) · 个人维护
+⭐ — · [GitHub]() · 个人维护
 
 **macOS 合盖保持唤醒的轻量 CLI 工具，供本机跑 LLM 与后台任务**
 
@@ -11,7 +11,7 @@
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-ecosystem` | LLM/agent 周边工具 |
-| 许可风险 | `permissive` | MIT |
+| 许可风险 | `permissive` | — |
 | 部署形态 | `None` |  |
 | 模型依赖 | local-ok | 支持本地模型 |
 | 硬件要求 | — | 无带数字的原话,不猜 |

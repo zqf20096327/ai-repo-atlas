@@ -1,6 +1,6 @@
 # cn0xroot/CC-Monitor
 
-⭐ 67 · JavaScript · MIT · 推送 2026-09-28 · [GitHub](https://github.com/cn0xroot/CC-Monitor) · [官网](www.cc-monitor.com) · 个人维护 · 中文 README
+⭐ 68 · JavaScript · MIT · 推送 2026-09-28 · [GitHub](https://github.com/cn0xroot/CC-Monitor) · [官网](www.cc-monitor.com) · 个人维护 · 中文 README
 
 **监控并审计 Claude Code 在本机行为的工具，高风险操作可拦截**
 

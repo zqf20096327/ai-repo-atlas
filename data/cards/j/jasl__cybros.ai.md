@@ -1,6 +1,6 @@
 # jasl/cybros.ai
 
-⭐ 20 · Ruby · NOASSERTION · 推送 2026-12-23 · [GitHub](https://github.com/jasl/cybros.ai) · [官网](https://cybros.pages.dev/) · 个人维护
+⭐ 20 · Ruby · NOASSERTION · 推送 2026-12-26 · [GitHub](https://github.com/jasl/cybros.ai) · [官网](https://cybros.pages.dev/) · 个人维护
 
 **自托管 agent 内核平台：自建与运行 agent 的统一服务**
 

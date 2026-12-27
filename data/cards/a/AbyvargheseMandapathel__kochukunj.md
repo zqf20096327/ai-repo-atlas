@@ -1,6 +1,6 @@
 # AbyvargheseMandapathel/kochukunj
 
-⭐ 7 · Rust · AGPL-3.0 · 推送 2026-12-25 · [GitHub](https://github.com/AbyvargheseMandapathel/kochukunj) · [官网](https://kochukunj.com) · 个人维护
+⭐ 8 · Rust · AGPL-3.0 · 推送 2026-12-25 · [GitHub](https://github.com/AbyvargheseMandapathel/kochukunj) · [官网](https://kochukunj.com) · 个人维护
 
 **在本地一个窗口集中运行多个 AI 编码代理的桌面客户端**
 

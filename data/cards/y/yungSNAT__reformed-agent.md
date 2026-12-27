@@ -1,10 +1,10 @@
 # yungSNAT/reformed-agent
 
-⭐ 1,152 · Rust · MIT · 推送 2026-12-26 · [GitHub](https://github.com/yungSNAT/reformed-agent) · [官网](https://duguid.com.au/reformed-agent) · 个人维护 · 中文 README
+⭐ 1,153 · Rust · MIT · 推送 2026-12-27 · [GitHub](https://github.com/yungSNAT/reformed-agent) · [官网](https://duguid.com.au/reformed-agent) · 个人维护 · 中文 README
 
-**无需 Python/Node 的 Rust 自主 agent 运行时，CLI 与聊天平台运行**
+**Hermes Agent 的 Rust 移植：无 Python/Node 依赖的自主 agent 运行时**
 
-基于 Hermes Agent 的 Rust 移植版自主 agent 运行时，以命令行或聊天平台网关方式运行，安装为 Rust 原生二进制，不依赖 Python 或 Node.js，目标是与 NousResearch/hermes-agent 功能对等。提供可靠性、安全与运维监督控制，发布物带 SHA256 校验、cosign 签名与构建来源证明。分发形式覆盖预编译二进制、Homebrew、deb/rpm、容器镜像、cargo 源码安装，v0.23.0 起提供桌面应用（MSI/DMG/AppImage）。
+基于 NousResearch/hermes-agent 的 Rust 重写版自主 agent 运行时，目标与其功能对等。以预编译二进制安装，无需 Python 3.14、Node.js、npm、pnpm 等上游安装器所需的工具链；支持命令行、桌面应用（MSI/DMG/AppImage）、容器镜像与树莓派等单板计算机部署。提供安装校验（SHA256SUMS、cosign 签名与构建来源证明）、原地自更新、共享网关等可靠性/安全控制。工具调用仍可能需要 FFmpeg 等外部程序。
 
 ## 筛选速览
 
@@ -20,25 +20,25 @@
 
 ## 能力要点
 
-- 安装为 Rust 二进制，运行无需 Python 或 Node.js 运行时
-- 发布物带 SHA256SUMS 校验、cosign 签名与构建来源证明
-- 支持 CLI、共享网关与桌面应用（含窗口关闭后继续运行回合）
-- 提供 reformed update 原地更新与签名验证机制
+- 以 Rust 二进制安装，不依赖 Python/Node.js 运行时
+- 安装脚本支持 SHA256 校验与 cosign 签名验证，自更新限定本仓库签名版本
+- 提供 Linux/macOS/Windows 预编译二进制、.deb/.rpm 包、容器镜像与桌面应用
+- 支持 x86_64/aarch64/armv7/i686/riscv64 多架构，覆盖树莓派等单板机
 
 ## 适用场景
 
-- 在无 Python/Node 环境的机器或单板计算机上运行 agent
-- 通过聊天平台网关接入消息渠道的本地优先 agent
-- 需要可验证供应链的自主 agent 部署
+- 在没有 Python/Node 环境的机器上运行 Hermes Agent 类自主 agent
+- 在树莓派等单板计算机上部署常驻 agent 网关
+- 需要带签名校验和供应链证明的本地 agent 部署
 
 ## 场景标签
 
-`Agent 框架` `AI 助手` · 领域:Agent 开发
+`Agent 框架` · 领域:Agent 开发
 
 ## 证据(README 行号)
 
 > L13: Reformed Agent is a Rust-first autonomous agent runtime based on Hermes Agent that you run from the command line or
-> L11: Install · Use · Against Hermes Agent · Against OpenClaw · Status · Footprint · What Reformed changes · Documentatio
+> L163: After installation, configure the agent and run the gateway in the foreground.
 
 ## 星数曲线
 
@@ -54,4 +54,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-26 · 置信度 mid · 依据 README sha `8c448dc0e9c3` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-27 · 置信度 mid · 依据 README sha `ca843b9a8ee2` · [字段定义](../../DATASET.md)*

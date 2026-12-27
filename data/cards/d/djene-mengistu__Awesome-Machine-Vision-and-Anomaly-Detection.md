@@ -1,6 +1,6 @@
 # djene-mengistu/Awesome-Machine-Vision-and-Anomaly-Detection
 
-⭐ 21 · Python · 推送 2026-12-03 · [GitHub](https://github.com/djene-mengistu/Awesome-Machine-Vision-and-Anomaly-Detection) · [官网](https://github.com/djene-mengistu/Awesome-Machine-Vision-and-Anomaly-Detection) · 个人维护
+⭐ 22 · Python · 推送 2026-12-03 · [GitHub](https://github.com/djene-mengistu/Awesome-Machine-Vision-and-Anomaly-Detection) · [官网](https://github.com/djene-mengistu/Awesome-Machine-Vision-and-Anomaly-Detection) · 个人维护
 
 **工业异常检测与缺陷分割的论文策展清单**
 

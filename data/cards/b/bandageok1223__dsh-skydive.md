@@ -1,6 +1,6 @@
 # bandageok1223/dsh-skydive
 
-⭐ 4 · TypeScript · MIT · 推送 2026-12-24 · [GitHub](https://github.com/bandageok1223/dsh-skydive) · [官网](https://github.com/bandageok1223/dsh-skydive/releases/latest) · 个人维护 · 中文 README
+⭐ 4 · TypeScript · MIT · 推送 2026-12-27 · [GitHub](https://github.com/bandageok1223/dsh-skydive) · [官网](https://github.com/bandageok1223/dsh-skydive/releases/latest) · 个人维护 · 中文 README
 
 **DeepSeek Harness 的桌面悬浮输入层插件，语音圈选驱动 Computer Use**
 

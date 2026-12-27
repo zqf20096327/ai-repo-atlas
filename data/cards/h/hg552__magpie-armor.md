@@ -1,6 +1,6 @@
 # hg552/magpie-armor
 
-⭐ 879 · JavaScript · MIT · 推送 2026-12-25 · [GitHub](https://github.com/hg552/magpie-armor) · [官网](https://github.com/hg552/magpie-armor/releases) · 个人维护 · 中文 README
+⭐ 886 · JavaScript · MIT · 推送 2026-12-25 · [GitHub](https://github.com/hg552/magpie-armor) · [官网](https://github.com/hg552/magpie-armor/releases) · 个人维护 · 中文 README
 
 **Magpie 模型插件：破甲链路、拒答回退与候选择优**
 

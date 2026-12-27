@@ -1,6 +1,6 @@
 # OPTIMETA/PAIDEIA
 
-⭐ 96 · Python · MIT · 推送 2026-07-11 · [GitHub](https://github.com/OPTIMETA/PAIDEIA) · [官网](https://taewoopark.com/projects/paideia) · 个人维护 · 中文 README
+⭐ 97 · Python · MIT · 推送 2026-07-11 · [GitHub](https://github.com/OPTIMETA/PAIDEIA) · [官网](https://taewoopark.com/projects/paideia) · 个人维护 · 中文 README
 
 **把个人课程资料转化为本地学习图谱的备考用 Claude Code 插件**
 

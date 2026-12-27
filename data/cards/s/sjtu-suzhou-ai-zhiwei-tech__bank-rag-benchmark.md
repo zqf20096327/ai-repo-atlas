@@ -1,6 +1,6 @@
 # sjtu-suzhou-ai-zhiwei-tech/bank-rag-benchmark
 
-⭐ 14 · CC-BY-4.0 · 推送 2026-08-11 · [GitHub](https://github.com/sjtu-suzhou-ai-zhiwei-tech/bank-rag-benchmark) · 组织维护 · 中文 README
+⭐ 15 · CC-BY-4.0 · 推送 2026-08-11 · [GitHub](https://github.com/sjtu-suzhou-ai-zhiwei-tech/bank-rag-benchmark) · 组织维护 · 中文 README
 
 **面向中文银行知识库 RAG 系统的评测基准数据集**
 

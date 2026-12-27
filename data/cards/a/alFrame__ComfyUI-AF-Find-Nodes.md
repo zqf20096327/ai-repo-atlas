@@ -1,6 +1,6 @@
 # alFrame/ComfyUI-AF-Find-Nodes
 
-⭐ 27 · JavaScript · GPL-3.0 · 推送 2026-09-01 · [GitHub](https://github.com/alFrame/ComfyUI-AF-Find-Nodes) · 个人维护
+⭐ 28 · JavaScript · GPL-3.0 · 推送 2026-09-01 · [GitHub](https://github.com/alFrame/ComfyUI-AF-Find-Nodes) · 个人维护
 
 **ComfyUI 工作流节点查找与统计扩展**
 

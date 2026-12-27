@@ -1,6 +1,6 @@
 # liuzy0708/Awesome-OL
 
-⭐ 27 · Python · GPL-3.0 · 推送 2026-12-24 · [GitHub](https://github.com/liuzy0708/Awesome-OL) · 组织维护 · 中文 README
+⭐ 27 · Python · GPL-3.0 · 推送 2026-12-27 · [GitHub](https://github.com/liuzy0708/Awesome-OL) · 组织维护 · 中文 README
 
 **在线学习/在线主动学习/在线半监督算法工具包**
 

@@ -1,6 +1,6 @@
 # atj393/promt-save-reuse-chatgpt-and-gemini
 
-⭐ 10 · JavaScript · NOASSERTION · 推送 2026-09-05 · [GitHub](https://github.com/atj393/promt-save-reuse-chatgpt-and-gemini) · [官网](https://chromewebstore.google.com/detail/prompt-save-reuse-chatgpt/fldaklkfolpnnlgoejcgcgjmklmheaim) · 个人维护
+⭐ — · [GitHub]() · 个人维护
 
 **浏览器扩展：在 ChatGPT/Gemini 等 7 个聊天界面保存并一键回贴提示词**
 
@@ -11,7 +11,7 @@ Manifest V3 浏览器扩展，把用户在 AI 聊天输入框中键入的文本�
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-enhanced` | 去掉 AI 部分产品仍成立 |
-| 许可风险 | `none` | NOASSERTION |
+| 许可风险 | `none` | — |
 | 部署形态 | `None` |  |
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |

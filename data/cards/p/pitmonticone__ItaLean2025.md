@@ -1,6 +1,6 @@
 # pitmonticone/ItaLean2025
 
-⭐ 25 · HTML · Apache-2.0 · 推送 2026-07-27 · [GitHub](https://github.com/pitmonticone/ItaLean2025) · [官网](https://pitmonticone.github.io/ItaLean2025/) · 组织维护
+⭐ 24 · HTML · Apache-2.0 · 推送 2026-07-27 · [GitHub](https://github.com/pitmonticone/ItaLean2025) · [官网](https://pitmonticone.github.io/ItaLean2025/) · 组织维护
 
 **ItaLean 2025 会议资源仓库：Lean 4 项目与学习资源汇总**
 

@@ -1,6 +1,6 @@
 # iairu/notepadex
 
-⭐ 13 · Rust · NOASSERTION · 推送 2026-12-26 · [GitHub](https://github.com/iairu/notepadex) · [官网](https://www.notepadex.com) · 个人维护
+⭐ 13 · Rust · NOASSERTION · 推送 2026-12-27 · [GitHub](https://github.com/iairu/notepadex) · [官网](https://www.notepadex.com) · 个人维护
 
 **Rust 编写的开源代码编辑器与 Notepad++ 替代品，跨四平台**
 

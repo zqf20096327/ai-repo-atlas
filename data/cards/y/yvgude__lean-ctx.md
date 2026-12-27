@@ -1,6 +1,6 @@
 # yvgude/lean-ctx
 
-⭐ 4,092 · Rust · Apache-2.0 · 推送 2026-12-26 · [GitHub](https://github.com/yvgude/lean-ctx) · [官网](https://leanctx.com) · 个人维护
+⭐ 4,100 · Rust · Apache-2.0 · 推送 2026-12-27 · [GitHub](https://github.com/yvgude/lean-ctx) · [官网](https://leanctx.com) · 个人维护
 
 **给 AI 编码工具的本地上下文网关：选择、管控并记录交付给模型的上下文**
 

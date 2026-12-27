@@ -1,6 +1,6 @@
 # hawerjamon/gpt-pojia
 
-⭐ 288 · Python · NOASSERTION · 推送 2026-12-25 · [GitHub](https://github.com/hawerjamon/gpt-pojia) · [官网](https://hawerjamon.github.io/gpt-pojia/) · 个人维护 · 中文 README
+⭐ 289 · Python · NOASSERTION · 推送 2026-12-27 · [GitHub](https://github.com/hawerjamon/gpt-pojia) · [官网](https://hawerjamon.github.io/gpt-pojia/) · 个人维护 · 中文 README
 
 **GPT 系破限提示词包与测试、部署/回滚工具**
 

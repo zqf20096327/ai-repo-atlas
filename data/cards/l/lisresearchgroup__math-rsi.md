@@ -1,6 +1,6 @@
 # lisresearchgroup/math-rsi
 
-⭐ 84 · Lean · MIT · 推送 2026-12-25 · [GitHub](https://github.com/lisresearchgroup/math-rsi) · [官网](https://lisresearchgroup.github.io/math-rsi/) · 组织维护 · 中文 README
+⭐ 85 · Lean · MIT · 推送 2026-12-25 · [GitHub](https://github.com/lisresearchgroup/math-rsi) · [官网](https://lisresearchgroup.github.io/math-rsi/) · 组织维护 · 中文 README
 
 **面向数学研究的自改进 agent 工作流：从选题到可验证证明**
 

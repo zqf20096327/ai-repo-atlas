@@ -1,6 +1,6 @@
 # gianpaj/sexyvoice
 
-⭐ 33 · TypeScript · NOASSERTION · 推送 2026-12-26 · [GitHub](https://github.com/gianpaj/sexyvoice) · [官网](https://sexyvoice.ai) · 个人维护
+⭐ 33 · TypeScript · NOASSERTION · 推送 2026-12-27 · [GitHub](https://github.com/gianpaj/sexyvoice) · [官网](https://sexyvoice.ai) · 个人维护
 
 **面向内容创作者与开发者的语音克隆、AI 通话与文本转语音平台**
 

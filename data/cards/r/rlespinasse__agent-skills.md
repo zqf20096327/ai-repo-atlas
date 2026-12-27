@@ -1,6 +1,6 @@
 # rlespinasse/agent-skills
 
-⭐ 13 · Just · MIT · 推送 2026-12-20 · [GitHub](https://github.com/rlespinasse/agent-skills) · 个人维护
+⭐ 14 · Just · MIT · 推送 2026-12-27 · [GitHub](https://github.com/rlespinasse/agent-skills) · 个人维护
 
 **面向 AI 编码助手的 Agent Skills 技能集合（9 个技能）**
 

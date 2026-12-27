@@ -1,6 +1,6 @@
 # ShelbyJenkins/llm_client
 
-⭐ 254 · Rust · MIT · 推送 2026-12-26 · [GitHub](https://github.com/ShelbyJenkins/llm_client) · 个人维护
+⭐ 254 · Rust · MIT · 推送 2026-12-27 · [GitHub](https://github.com/ShelbyJenkins/llm_client) · 个人维护
 
 **Rust 开发者管理并调用本地 llama.cpp 服务的类型化接口库**
 

@@ -1,6 +1,6 @@
 # zyycn/codex-proxy-rs
 
-⭐ 1,739 · Rust · Apache-2.0 · 推送 2026-12-26 · [GitHub](https://github.com/zyycn/codex-proxy-rs) · [官网](https://codex-proxy-rs.ainz.cc) · 个人维护 · 中文 README
+⭐ 1,750 · Rust · Apache-2.0 · 推送 2026-12-27 · [GitHub](https://github.com/zyycn/codex-proxy-rs) · [官网](https://codex-proxy-rs.ainz.cc) · 个人维护 · 中文 README
 
 **给多账号 Codex/Claude Code/Grok/Antigravity 用户的自托管代理网关**
 

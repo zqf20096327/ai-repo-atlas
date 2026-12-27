@@ -1,6 +1,6 @@
 # josephgoksu/TaskWing
 
-⭐ 90 · Go · AGPL-3.0 · 推送 2026-12-26 · [GitHub](https://github.com/josephgoksu/TaskWing) · [官网](https://taskwing.app) · 个人维护
+⭐ 90 · Go · AGPL-3.0 · 推送 2026-12-27 · [GitHub](https://github.com/josephgoksu/TaskWing) · [官网](https://taskwing.app) · 个人维护
 
 **为开发者编排编码 agent 的任务执行工具**
 

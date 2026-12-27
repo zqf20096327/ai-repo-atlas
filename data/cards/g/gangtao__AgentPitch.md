@@ -1,6 +1,6 @@
 # gangtao/AgentPitch
 
-⭐ 30 · HTML · Apache-2.0 · 推送 2026-12-26 · [GitHub](https://github.com/gangtao/AgentPitch) · [官网](https://gangtao.github.io/AgentPitch/) · 个人维护
+⭐ 30 · Python · Apache-2.0 · 推送 2026-12-27 · [GitHub](https://github.com/gangtao/AgentPitch) · [官网](https://gangtao.github.io/AgentPitch/) · 个人维护
 
 **LLM 足球模拟：场上每个球员都是 AI agent**
 

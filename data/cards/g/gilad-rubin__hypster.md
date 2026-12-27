@@ -1,6 +1,6 @@
 # gilad-rubin/hypster
 
-⭐ 61 · Python · MIT · 推送 2026-12-26 · [GitHub](https://github.com/gilad-rubin/hypster) · [官网](https://gilad-rubin.gitbook.io/hypster) · 个人维护
+⭐ 61 · Python · MIT · 推送 2026-12-27 · [GitHub](https://github.com/gilad-rubin/hypster) · [官网](https://hypster.giladrubin.com) · 个人维护
 
 **面向 AI/ML 工作流的 Python 配置与超参优化框架**
 

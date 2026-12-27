@@ -1,6 +1,6 @@
 # lmassaron/gemma_from_scratch
 
-⭐ 39 · Jupyter Notebook · NOASSERTION · 推送 2026-09-28 · [GitHub](https://github.com/lmassaron/gemma_from_scratch) · 个人维护
+⭐ 40 · Jupyter Notebook · NOASSERTION · 推送 2026-09-28 · [GitHub](https://github.com/lmassaron/gemma_from_scratch) · 个人维护
 
 **教学向 Gemma 3 从零实现：PyTorch 训练与推理**
 

@@ -1,6 +1,6 @@
 # zizifamily/zizi
 
-⭐ 4 · HTML · GPL-3.0 · 推送 2026-12-22 · [GitHub](https://github.com/zizifamily/zizi) · [官网](https://zizifamily.com) · 组织维护
+⭐ 4 · HTML · GPL-3.0 · 推送 2026-12-27 · [GitHub](https://github.com/zizifamily/zizi) · [官网](https://zizifamily.com) · 组织维护
 
 **Mac 上离线运行的免费家庭助理，数据不出本地**
 

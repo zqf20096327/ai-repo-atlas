@@ -1,6 +1,6 @@
 # joygram/DeukPack
 
-⭐ 20 · TypeScript · Apache-2.0 · 推送 2026-12-25 · [GitHub](https://github.com/joygram/DeukPack) · [官网](https://deuklab.com/deukpack) · 组织维护
+⭐ 20 · TypeScript · Apache-2.0 · 推送 2026-12-27 · [GitHub](https://github.com/joygram/DeukPack) · [官网](https://deuklab.com/deukpack) · 组织维护
 
 **为 AI 编码代理生成多语言类型与序列化代码的 CLI**
 

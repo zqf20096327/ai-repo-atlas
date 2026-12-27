@@ -1,6 +1,6 @@
 # 0xbrando/dictate
 
-⭐ 20 · Python · MIT · 推送 2026-12-26 · [GitHub](https://github.com/0xbrando/dictate) · 个人维护
+⭐ 20 · Python · MIT · 推送 2026-12-27 · [GitHub](https://github.com/0xbrando/dictate) · 个人维护
 
 **Apple Silicon Mac 本地语音输入：按键说话转文字粘贴**
 

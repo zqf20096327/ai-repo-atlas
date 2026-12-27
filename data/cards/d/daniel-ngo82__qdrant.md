@@ -1,6 +1,6 @@
 # daniel-ngo82/qdrant
 
-⭐ 376 · Rust · NOASSERTION · 推送 2026-12-24 · [GitHub](https://github.com/daniel-ngo82/qdrant) · [官网](https://daniel-ngo82.github.io/qdrant/) · 个人维护
+⭐ 437 · Rust · NOASSERTION · 推送 2026-12-24 · [GitHub](https://github.com/daniel-ngo82/qdrant) · [官网](https://daniel-ngo82.github.io/qdrant/) · 个人维护
 
 **面向 Windows 用户的 Qdrant 向量数据库参考页与安装器**
 

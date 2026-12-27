@@ -1,6 +1,6 @@
 # ShiromiyaG/ShiroRVC
 
-⭐ 10 · Python · MIT · 推送 2026-12-15 · [GitHub](https://github.com/ShiromiyaG/ShiroRVC) · [官网](https://discord.com/invite/tAdPHFAbud) · 个人维护
+⭐ 10 · Python · MIT · 推送 2026-12-27 · [GitHub](https://github.com/ShiromiyaG/ShiroRVC) · [官网](https://discord.com/invite/tAdPHFAbud) · 个人维护
 
 **基于修正流的声音转换工具：语音与歌声换声**
 

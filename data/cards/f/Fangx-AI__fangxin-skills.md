@@ -1,10 +1,10 @@
 # Fangx-AI/fangxin-skills
 
-⭐ 1,035 · JavaScript · NOASSERTION · 推送 2026-12-15 · [GitHub](https://github.com/Fangx-AI/fangxin-skills) · [官网](https://fxin.cc) · 个人维护 · 中文 README
+⭐ 1,035 · JavaScript · NOASSERTION · 推送 2026-12-27 · [GitHub](https://github.com/Fangx-AI/fangxin-skills) · [官网](https://fxin.cc) · 个人维护 · 中文 README
 
-**给一人公司实践者提供可安装的 Agent Skills 与实战记录**
+**给一人公司实践者的一键安装 Agent Skills 与收入纪实合集**
 
-该仓库收录作者自研及第三方的 Agent Skills，覆盖短视频诊断、口播文案、GEO 诊断与文章生成、效率指南等板块，通过 npx skills add 命令安装到 Claude Code、Codex 等兼容 skills 规范的 Agent 中使用；同时包含 229 期《一人公司纪实》连载文章列表。内置 Skills 个人非商业用途免费，商业用途需向作者申请书面授权；部分子模块附带 MIT 等开源许可证。
+以 Skills 集合与连载记录两部分组织的仓库：前者提供抖音账号诊断、口播文案二创、口播视频白板剪辑、企业官网 GEO 体检与 GEO 文章生成等技能，通过 npx skills add 命令安装到 Claude Code、Codex、Antigravity 等兼容 skills 规范的 Agent；后者收录 190+ 篇《一人公司纪实》公开记录。内置 Skills 个人非商业使用免费，商业用途需联系作者授权，带独立许可证的模块除外。
 
 ## 筛选速览
 
@@ -20,17 +20,16 @@
 
 ## 能力要点
 
-- 一键安装 Skills（npx skills add）到 Claude Code/Codex 等兼容 Agent
-- 自媒体板块：抖音账号诊断、数据与口播文案提取、封面制作等 Skills
-- GEO 板块：企业官网 GEO 体检、高引用 GEO 文章生成
-- 内置切片与诊断脚本仅本地只读分析，不上传用户私有数据
+- 一键 npx 命令安装全部或单个 Skills，兼容 Claude Code/Codex/Antigravity
+- 自媒体板块：抖音账号诊断、数据与口播文案抓取、白板动效剪辑等技能
+- GEO 板块：企业官网 GEO 体检与高引用文章生成技能
+- 内置脚本仅本地只读分析，不上传私有数据与账号凭据
 
 ## 适用场景
 
-- 给自己的抖音账号做诊断并提取口播文案做二创
-- 诊断企业官网在 AI 搜索中的可读性并生成 GEO 文章
-- 为兼容 skills 规范的 Agent 快速安装自媒体工作流
-- 查阅一人公司运营与 AI 工具使用的连载记录
+- 给支持 skills 规范的 Agent 添加自媒体诊断与剪辑技能
+- 用 geo-doctor 检查企业官网在 AI 搜索下的可读性
+- 了解一人公司从零起步的收入与踩坑记录
 
 ## 场景标签
 
@@ -38,9 +37,9 @@
 
 ## 证据(README 行号)
 
-> L5: 把 AI 变成一人公司真能赚钱的工作流：可一键安装的实战 Agent Skills + 229 期《一人公司纪实》真实公开记录（已跑到月盈利 1–2 万元，持续更新中）。
+> L5: 把 AI 变成一人公司真能赚钱的工作流。这里有可一键安装的实战 Agent Skills，也有《一人公司纪实》的公开记录（已跑到月盈利 1–2 万元，持续更新中）。
 > L11: 支持 Claude Code、Codex、Antigravity 等兼容 `skills` 规范的 Agent：
-> L98: ## 四、一人公司纪实板块（229 期完整公开记录）
+> L20: ## 一、自媒体增长与创作板块
 
 ## 星数曲线
 
@@ -56,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-17 · 置信度 high · 依据 README sha `7414dac5cda6` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-27 · 置信度 high · 依据 README sha `6a95c1004d69` · [字段定义](../../DATASET.md)*

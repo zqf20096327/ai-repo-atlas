@@ -1,6 +1,6 @@
 # corveil/crow
 
-⭐ 22 · Swift · Apache-2.0 · 推送 2026-12-26 · [GitHub](https://github.com/corveil/crow) · 个人维护
+⭐ 22 · Swift · Apache-2.0 · 推送 2026-12-27 · [GitHub](https://github.com/corveil/crow) · 个人维护
 
 **自托管 Web 界面并行编排多个 AI 编码 agent 的会话管理器**
 

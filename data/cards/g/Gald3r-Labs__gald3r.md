@@ -1,6 +1,6 @@
 # Gald3r-Labs/gald3r
 
-⭐ 31 · Python · NOASSERTION · 推送 2026-12-26 · [GitHub](https://github.com/Gald3r-Labs/gald3r) · [官网](https://www.gald3r.ai/) · 组织维护
+⭐ 31 · Python · NOASSERTION · 推送 2026-12-27 · [GitHub](https://github.com/Gald3r-Labs/gald3r) · [官网](https://www.gald3r.ai/) · 组织维护
 
 **给多个 AI 编码工具共享同一任务与约束看板的 CLI 套件**
 

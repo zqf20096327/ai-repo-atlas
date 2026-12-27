@@ -1,6 +1,6 @@
 # Karim-53/pdll
 
-⭐ 23 · Python · Apache-2.0 · 推送 2026-10-25 · [GitHub](https://github.com/Karim-53/pdll) · 个人维护
+⭐ 23 · Python · Apache-2.0 · 推送 2026-12-27 · [GitHub](https://github.com/Karim-53/pdll) · 个人维护
 
 **scikit-learn 兼容的元估计器：把多分类转为点对同异二分类**
 

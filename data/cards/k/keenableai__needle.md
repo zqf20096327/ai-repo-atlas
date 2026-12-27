@@ -1,6 +1,6 @@
 # keenableai/needle
 
-⭐ 55 · Python · MIT · 推送 2026-12-26 · [GitHub](https://github.com/keenableai/needle) · [官网](https://keenableai.github.io/needle/) · 组织维护
+⭐ 55 · Python · MIT · 推送 2026-12-27 · [GitHub](https://github.com/keenableai/needle) · [官网](https://keenableai.github.io/needle/) · 组织维护
 
 **面向开发者评估搜索引擎的检索基准套件**
 

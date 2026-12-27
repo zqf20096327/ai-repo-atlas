@@ -1,6 +1,6 @@
 # aruiki/Asteria-Japanese-IME
 
-⭐ 17 · Rust · AGPL-3.0 · 推送 2026-12-26 · [GitHub](https://github.com/aruiki/Asteria-Japanese-IME) · [官网](https://www.stemstudio.jp/asteria) · 个人维护
+⭐ 17 · Rust · AGPL-3.0 · 推送 2026-12-27 · [GitHub](https://github.com/aruiki/Asteria-Japanese-IME) · [官网](https://www.stemstudio.jp/asteria) · 个人维护
 
 **面向 Windows 用户的本地 LLM 日语输入法：按上下文选汉字**
 

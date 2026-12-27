@@ -1,6 +1,6 @@
 # apoapostolov/hermes-agent-awesome-plugins
 
-⭐ 73 · Python · MIT · 推送 2026-12-26 · [GitHub](https://github.com/apoapostolov/hermes-agent-awesome-plugins) · 个人维护
+⭐ 73 · Python · MIT · 推送 2026-12-27 · [GitHub](https://github.com/apoapostolov/hermes-agent-awesome-plugins) · 个人维护
 
 **为 Hermes Agent 桌面与 CLI 用户提供 28 个插件的插件包**
 

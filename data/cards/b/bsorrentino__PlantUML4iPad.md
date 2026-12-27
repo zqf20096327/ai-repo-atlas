@@ -1,6 +1,6 @@
 # bsorrentino/PlantUML4iPad
 
-⭐ 18 · JavaScript · MIT · 推送 2026-02-04 · [GitHub](https://github.com/bsorrentino/PlantUML4iPad) · 个人维护
+⭐ 18 · JavaScript · MIT · 推送 2026-12-27 · [GitHub](https://github.com/bsorrentino/PlantUML4iPad) · 个人维护
 
 **iPad 原生 PlantUML 图表编辑器，AI 辅助手绘识别与提示生成**
 

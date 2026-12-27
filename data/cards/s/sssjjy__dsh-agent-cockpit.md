@@ -1,6 +1,6 @@
 # sssjjy/dsh-agent-cockpit
 
-⭐ 5 · JavaScript · NOASSERTION · 推送 2026-12-25 · [GitHub](https://github.com/sssjjy/dsh-agent-cockpit) · 个人维护 · 中文 README
+⭐ 7 · JavaScript · NOASSERTION · 推送 2026-12-27 · [GitHub](https://github.com/sssjjy/dsh-agent-cockpit) · 个人维护 · 中文 README
 
 **面向 DeepSeek Harness 的多智能体贾维斯控制工作台插件**
 

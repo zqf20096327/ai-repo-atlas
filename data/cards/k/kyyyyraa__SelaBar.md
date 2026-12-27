@@ -1,6 +1,6 @@
 # kyyyyraa/SelaBar
 
-⭐ 6 · Rust · MIT · 推送 2026-12-25 · [GitHub](https://github.com/kyyyyraa/SelaBar) · [官网](https://github.com/kyyyyraa/SelaBar/releases/latest) · 个人维护
+⭐ 6 · Rust · MIT · 推送 2026-12-27 · [GitHub](https://github.com/kyyyyraa/SelaBar) · [官网](https://github.com/kyyyyraa/SelaBar/releases/latest) · 个人维护
 
 **Windows 桌面灵动岛/刘海小组件，带语音文本屏幕 AI 助手**
 

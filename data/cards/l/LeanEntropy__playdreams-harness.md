@@ -1,6 +1,6 @@
 # LeanEntropy/playdreams-harness
 
-⭐ 3 · JavaScript · Apache-2.0 · 推送 2026-12-22 · [GitHub](https://github.com/LeanEntropy/playdreams-harness) · [官网](https://playdreams.dev) · 个人维护
+⭐ 5 · JavaScript · Apache-2.0 · 推送 2026-12-27 · [GitHub](https://github.com/LeanEntropy/playdreams-harness) · [官网](https://playdreams.dev) · 个人维护
 
 **面向小游戏团队的 Claude Code 游戏开发工具层**
 

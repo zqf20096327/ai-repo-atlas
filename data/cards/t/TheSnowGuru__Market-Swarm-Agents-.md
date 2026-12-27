@@ -1,6 +1,6 @@
 # TheSnowGuru/Market-Swarm-Agents-
 
-⭐ 28 · Python · GPL-3.0 · 推送 2026-12-09 · [GitHub](https://github.com/TheSnowGuru/Market-Swarm-Agents-) · [官网](https://discord.gg/yBvhxZHRMH) · 个人维护
+⭐ 28 · Python · GPL-3.0 · 推送 2026-12-27 · [GitHub](https://github.com/TheSnowGuru/Market-Swarm-Agents-) · [官网](https://hodlstock.com) · 个人维护
 
 **多代理加密货币交易框架，供交易者模拟训练代理**
 

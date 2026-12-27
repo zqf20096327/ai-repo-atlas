@@ -1,6 +1,6 @@
 # Tears357/neko-workbench
 
-⭐ 137 · TypeScript · NOASSERTION · 推送 2026-12-25 · [GitHub](https://github.com/Tears357/neko-workbench) · 个人维护 · 中文 README
+⭐ 139 · TypeScript · NOASSERTION · 推送 2026-12-25 · [GitHub](https://github.com/Tears357/neko-workbench) · 个人维护 · 中文 README
 
 **给 ComfyUI 创作者的零显存 Windows 桌面工作台**
 

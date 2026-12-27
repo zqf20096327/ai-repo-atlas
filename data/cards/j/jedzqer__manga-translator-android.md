@@ -1,10 +1,10 @@
 # jedzqer/manga-translator-android
 
-⭐ 630 · Kotlin · NOASSERTION · 推送 2026-12-18 · [GitHub](https://github.com/jedzqer/manga-translator-android) · 个人维护 · 中文 README
+⭐ 636 · Kotlin · NOASSERTION · 推送 2026-12-27 · [GitHub](https://github.com/jedzqer/manga-translator-android) · 个人维护 · 中文 README
 
-**安卓端 AI 漫画翻译与阅读 App，需自备翻译 API**
+**给 Android 用户的 AI 漫画翻译与阅读器**
 
-面向 Android 的漫画翻译与阅读应用：自动检测气泡与游离文字，本地 OCR（TFLite/ONNX，GPU 失败回退 CPU）或 API OCR 配合 AI 翻译，或交由视觉模型直译，译文覆盖回原图。功能覆盖漫画库批量处理、条漫阅读、跨页上下文合并请求、悬浮窗屏幕翻译、自定义提示词与备份。需 Android 7.0+，翻译需用户自行配置 AI 服务接口；提供 APK 下载与源码构建路径（JDK 17 + Android SDK）。
+在 Android 上运行的漫画翻译与阅读应用：可一次翻译整章或合集，内置阅读器支持横向翻页、连续滚动、悬浮窗翻译其他应用画面。OCR 可本机完成（随附分割模型），翻译交由用户自配的 AI 服务处理，支持 OpenAI 兼容 Chat、OpenAI Responses 与 Gemini 接口格式。提供普通翻译、AI OCR 补充、VL 整页直译、全文速译多种方式，以及气泡调整与一键嵌字。需 Android 7.0+ ARM64 设备并自备翻译 API。
 
 ## 筛选速览
 
@@ -15,21 +15,21 @@
 | 部署形态 | `None` |  |
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |
-| 安装摩擦 | `medium` | 含编译或系统依赖之一 |
+| 安装摩擦 | `low` | 无编译、无系统依赖或容器化 |
 | 成熟度 | — | 结构信号不足 |
 
 ## 能力要点
 
-- 本地气泡/文字分割模型随仓库分发（YOLO26s-seg 训练的 TFLite FP16）
-- 三种翻译管线：标准 OCR+文字模型、VL 视觉直译、全文速译
-- 跨应用悬浮窗屏幕翻译与自定义清屏手势
-- 支持 OpenAI 兼容 Chat、Responses 与 Gemini 接口及自定义提示词
+- 支持整章/合集批量翻译与一键嵌字
+- OCR 可本机完成，翻译由用户选择的 AI 服务处理
+- 支持 OpenAI 兼容 Chat、OpenAI Responses 和 Gemini 接口
+- 悬浮窗翻译其他应用里的画面
 
 ## 适用场景
 
-- 批量翻译漫画文件夹或 CBZ/ZIP/PDF 并在应用内阅读
-- 阅读外文漫画时悬浮截屏即时翻译
-- 配置自定义提示词与文风翻译到指定语言变体
+- 翻译日文等原文的漫画后在手机上阅读
+- 把漫画译成自定义目标语言如巴西葡萄牙语
+- 用悬浮窗翻译其他应用里的漫画画面
 
 ## 场景标签
 
@@ -37,9 +37,9 @@
 
 ## 证据(README 行号)
 
-> L5: 面向 Android 的漫画翻译与阅读 App。自动检测气泡和游离文字，使用本地 OCR 或云端 OCR 配合 AI 翻译，也可直接交给视觉模型翻译，再将译文覆盖到原图上。支持漫画库批量处理、条漫阅读和跨应用悬浮窗翻译。
-> L7: **需要自备翻译 API。** 本地检测和 OCR 可在设备上运行，翻译仍需要配置 AI 服务。
-> L20: - **多种翻译方式**：本地 OCR、API OCR、低置信度 AI OCR 补充、VL 视觉直译和全文速译；支持文件夹、集合及批量翻译。
+> L5: 在 Android 上翻译和阅读漫画。可以一次翻译整章或合集，横向翻页、连续滚动看条漫，也可以用悬浮窗翻译其他应用里的画面。
+> L7: **需要 Android 7.0 及以上的 ARM64 设备（`arm64-v8a`），并自备翻译 API。** 文字识别可以在本机完成，翻译由你选择的 AI 服务处理。
+> L17: 1. 在设置 → **AI 配置** 保存供应商的接口格式、地址和密钥，添加模型。在 **设置当前翻译主 AI** 中选定主模型。支持 OpenAI 兼容 Chat、OpenAI Responses 和 Gemini。
 
 ## 星数曲线
 
@@ -55,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-18 · 置信度 high · 依据 README sha `d99ce18fd8ce` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-27 · 置信度 high · 依据 README sha `cef77cda42a4` · [字段定义](../../DATASET.md)*

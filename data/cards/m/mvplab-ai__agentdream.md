@@ -1,6 +1,6 @@
 # mvplab-ai/agentdream
 
-⭐ 47 · Python · MIT · 推送 2026-12-22 · [GitHub](https://github.com/mvplab-ai/agentdream) · [官网](https://agentdream.dev) · 个人维护
+⭐ 48 · Python · MIT · 推送 2026-12-22 · [GitHub](https://github.com/mvplab-ai/agentdream) · [官网](https://agentdream.dev) · 个人维护
 
 **为 AI agent 做睡眠期记忆整理的 CLI/库/MCP 服务**
 

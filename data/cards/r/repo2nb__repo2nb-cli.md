@@ -1,6 +1,6 @@
 # repo2nb/repo2nb-cli
 
-⭐ 18 · Python · MIT · 推送 2026-12-25 · [GitHub](https://github.com/repo2nb/repo2nb-cli) · 个人维护
+⭐ 18 · Python · MIT · 推送 2026-12-27 · [GitHub](https://github.com/repo2nb/repo2nb-cli) · 个人维护
 
 **把本地训练代码仓转成 notebook 并上传 Kaggle/Colab 运行的 CLI**
 

@@ -1,6 +1,6 @@
 # mhngu23/research-partner-agent
 
-⭐ 21 · Python · MIT · 推送 2026-12-25 · [GitHub](https://github.com/mhngu23/research-partner-agent) · 个人维护
+⭐ 22 · Python · MIT · 推送 2026-12-25 · [GitHub](https://github.com/mhngu23/research-partner-agent) · 个人维护
 
 **自托管的论文评审 AI 机器人，接入群聊协作评审**
 

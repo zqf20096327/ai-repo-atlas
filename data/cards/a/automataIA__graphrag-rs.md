@@ -1,6 +1,6 @@
 # automataIA/graphrag-rs
 
-⭐ 547 · Rust · MIT · 推送 2026-12-22 · [GitHub](https://github.com/automataIA/graphrag-rs) · [官网](https://automataia.github.io/graphrag-rs/) · 个人维护
+⭐ 548 · Rust · MIT · 推送 2026-12-22 · [GitHub](https://github.com/automataIA/graphrag-rs) · [官网](https://automataia.github.io/graphrag-rs/) · 个人维护
 
 **给开发者用的 Rust 版 GraphRAG 工具包：文档建图检索问答**
 

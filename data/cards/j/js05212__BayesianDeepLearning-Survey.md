@@ -1,6 +1,6 @@
 # js05212/BayesianDeepLearning-Survey
 
-⭐ 522 · 推送 2026-07-04 · [GitHub](https://github.com/js05212/BayesianDeepLearning-Survey) · 个人维护
+⭐ 523 · 推送 2026-07-04 · [GitHub](https://github.com/js05212/BayesianDeepLearning-Survey) · 个人维护
 
 **贝叶斯深度学习论文综述清单：按领域持续更新收录 BDL 论文**
 

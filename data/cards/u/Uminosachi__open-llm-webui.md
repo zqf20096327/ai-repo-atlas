@@ -1,6 +1,6 @@
 # Uminosachi/open-llm-webui
 
-⭐ 47 · Python · Apache-2.0 · 推送 2026-02-08 · [GitHub](https://github.com/Uminosachi/open-llm-webui) · 个人维护
+⭐ 47 · Python · Apache-2.0 · 推送 2026-12-27 · [GitHub](https://github.com/Uminosachi/open-llm-webui) · 个人维护
 
 **本地运行小型 LLM 的 Gradio Web 聊天界面**
 

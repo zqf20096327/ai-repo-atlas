@@ -1,6 +1,6 @@
 # dstackai/dstack
 
-⭐ 2,352 · Python · MPL-2.0 · 推送 2026-12-26 · [GitHub](https://github.com/dstackai/dstack) · [官网](https://dstack.ai/docs) · 组织维护
+⭐ 2,351 · Python · MPL-2.0 · 推送 2026-12-27 · [GitHub](https://github.com/dstackai/dstack) · [官网](https://dstack.ai/docs) · 组织维护
 
 **GPU 集群统一的算力编排与推理部署控制平面**
 

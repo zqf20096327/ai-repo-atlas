@@ -1,6 +1,6 @@
 # JPPhoto/reallms-gateway
 
-⭐ 5 · Python · MIT · 推送 2026-12-24 · [GitHub](https://github.com/JPPhoto/reallms-gateway) · 个人维护
+⭐ 5 · Python · MIT · 推送 2026-12-27 · [GitHub](https://github.com/JPPhoto/reallms-gateway) · 个人维护
 
 **面向开发者的多后端 LLM 网关：策略选路与连接级故障转移**
 

@@ -1,6 +1,6 @@
 # Alllynnn/lark-doppel
 
-⭐ 9 · Python · MIT · 推送 2026-12-26 · [GitHub](https://github.com/Alllynnn/lark-doppel) · 个人维护 · 中文 README
+⭐ 9 · Python · MIT · 推送 2026-12-27 · [GitHub](https://github.com/Alllynnn/lark-doppel) · 个人维护 · 中文 README
 
 **以飞书为统一入口的多 Agent 协作开源模板**
 

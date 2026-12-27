@@ -1,6 +1,6 @@
 # kingcharleslzy-ai/sentetrader
 
-⭐ 603 · Python · AGPL-3.0 · 推送 2026-12-26 · [GitHub](https://github.com/kingcharleslzy-ai/sentetrader) · [官网](https://qilinshuzhi.com/trader/download) · 组织维护 · 中文 README
+⭐ 616 · Python · AGPL-3.0 · 推送 2026-12-26 · [GitHub](https://github.com/kingcharleslzy-ai/sentetrader) · [官网](https://qilinshuzhi.com/trader/download) · 组织维护 · 中文 README
 
 **面向期货个人交易者的 AI 多智能体交易助理**
 

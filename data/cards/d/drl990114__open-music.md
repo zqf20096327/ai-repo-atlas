@@ -1,6 +1,6 @@
 # drl990114/open-music
 
-⭐ 11 · TypeScript · Apache-2.0 · 推送 2026-12-26 · [GitHub](https://github.com/drl990114/open-music) · [官网](https://www.open-music.art/) · 个人维护
+⭐ 16 · TypeScript · Apache-2.0 · 推送 2026-12-27 · [GitHub](https://github.com/drl990114/open-music) · [官网](https://www.open-music.art/) · 个人维护
 
 **本地优先多轨乐谱与吉他谱创作应用，支持 AI 作曲**
 

@@ -1,10 +1,10 @@
 # QwenAudio/Fun-ASR
 
-⭐ 1,647 · C · Apache-2.0 · 推送 2026-12-26 · [GitHub](https://github.com/QwenAudio/Fun-ASR) · [官网](https://huggingface.co/spaces/FunAudioLLM/Fun-ASR-Nano) · 组织维护 · 中文 README
+⭐ 1,648 · C · Apache-2.0 · 推送 2026-12-27 · [GitHub](https://github.com/QwenAudio/Fun-ASR) · [官网](https://huggingface.co/spaces/FunAudioLLM/Fun-ASR-Nano) · 组织维护 · 中文 README
 
-**面向开发者的高精度语音识别模型及多路径部署工具**
+**面向开发者的多语言语音识别模型库：本地/服务端转录**
 
-来自通义实验室的语音识别模型家族：Fun-ASR-Nano 支持中（含粤语及 7 大方言、26 种口音）、英、日语，MLT-Nano 覆盖 31 种语言，各 800M 参数。提供多条推理路径：FunASR 工具包（含说话人分离组合管线、token 时间戳）、原生 Hugging Face Transformers 快速上手、vLLM 高吞吐批处理与 WebSocket 流式服务、llama.cpp/GGUF 纯 CPU 包。另有远场高噪识别与音乐背景歌词识别能力；说话人标签需外接 fsmn-vad/cam++ 模型组合。
+阿里通义实验室 Fun-ASR 语音识别模型系列的使用与部署仓库：提供 Fun-ASR-Nano（中英日、7 种方言、26 种口音）与 MLT-Nano（31 种语言）两个 800M 参数检查点。支持三种部署路径——FunASR/Transformers 原生推理、vLLM 高吞吐批量与实时流式服务、llama.cpp/GGUF 无 GPU 无 Python 的 CPU 运行。输出 SRT/WebVTT/JSON 字幕与时间戳；说话人分离需另行组合 fsmn-vad 与 cam++ 模型，检查点本身不输出说话人标签。
 
 ## 筛选速览
 
@@ -20,16 +20,17 @@
 
 ## 能力要点
 
-- Fun-ASR-Nano 支持中文 7 大方言与 26 种区域口音，MLT-Nano 支持 31 种语言
-- 多条部署路径：FunASR、原生 Transformers、vLLM 批处理/流式/WebSocket、llama.cpp GGUF CPU 推理
-- 原生 token 时间戳，可导出 SRT/WebVTT/JSON 字幕
-- vLLM 离线批处理较基线提速 3-5 倍
+- Fun-ASR-Nano 支持中文 7 大方言与 26 种区域口音，MLT-Nano 覆盖 31 种语言
+- 三种部署路径：FunASR/Transformers、vLLM 批量与流式、llama.cpp/GGUF 纯 CPU
+- token 级时间戳，可导出 SRT/WebVTT/JSON
+- 音乐背景歌词识别与远场高噪场景优化
 
 ## 适用场景
 
-- 把录音/视频转成带时间戳的字幕文件
-- 会议、车载、工业现场等远场高噪环境语音转写
-- 大规模音频的离线批量转写与实时字幕流式服务
+- 把录音/视频转成多语言字幕文件
+- CPU 或边缘设备上离线转录本地音频
+- vLLM 部署批量转录与实时 WebSocket 转写服务
+- 会议、车载等远场高噪场景的语音识别
 
 ## 场景标签
 
@@ -38,8 +39,8 @@
 ## 证据(README 行号)
 
 > L5: Fun-ASR is a family of speech recognition models from Tongyi Lab. Use **Nano** for Chinese (including Cantonese), En
-> L52: |Fun-ASR-Nano (⭐ HF / Transformers · HF / FunASR)|Speech recognition supports Chinese, English, and Japanese. Chine
-> L81: - **Far-field High-noise Recognition:** Deeply optimized for far-distance sound pickup and high-noise scenarios (su
+> L54: |Fun-ASR-Nano (⭐ HF / Transformers · HF / FunASR)|Speech recognition supports Chinese, English, and Japanese. Chine
+> L132: ### Run on CPU / edge — llama.cpp / GGUF (no GPU, no Python)
 
 ## 星数曲线
 
@@ -55,4 +56,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-26 · 置信度 high · 依据 README sha `36526778c7ee` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-27 · 置信度 high · 依据 README sha `09c55b5d3cab` · [字段定义](../../DATASET.md)*

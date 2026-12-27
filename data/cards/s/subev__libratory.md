@@ -1,6 +1,6 @@
 # subev/libratory
 
-⭐ 156 · TypeScript · NOASSERTION · 推送 2026-12-26 · [GitHub](https://github.com/subev/libratory) · [官网](https://libratory.dev) · 个人维护
+⭐ 156 · TypeScript · NOASSERTION · 推送 2026-12-27 · [GitHub](https://github.com/subev/libratory) · [官网](https://libratory.dev) · 个人维护
 
 **本机运行的书籍实验室：自有 PDF 转 M4B 有声书与双语版**
 

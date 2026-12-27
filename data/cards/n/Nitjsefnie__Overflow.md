@@ -1,6 +1,6 @@
 # Nitjsefnie/Overflow
 
-⭐ 230 · TypeScript · MIT · 推送 2026-12-25 · [GitHub](https://github.com/Nitjsefnie/Overflow) · [官网](https://overflow.nitjsefni.eu) · 个人维护
+⭐ 230 · TypeScript · NOASSERTION · 推送 2026-12-27 · [GitHub](https://github.com/Nitjsefnie/Overflow) · [官网](https://overflow.nitjsefni.eu) · 个人维护
 
 **用互助记账协调开源贡献的共享账本服务**
 
@@ -11,7 +11,7 @@ Overflow 是一个开源协作的共享记账平台：仓库发起人用标签�
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-enhanced` | 去掉 AI 部分产品仍成立 |
-| 许可风险 | `permissive` | MIT |
+| 许可风险 | `permissive` | NOASSERTION |
 | 部署形态 | `None` |  |
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |

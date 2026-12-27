@@ -1,6 +1,6 @@
 # henrydaum/second-brain
 
-⭐ 706 · Python · MIT · 推送 2026-12-26 · [GitHub](https://github.com/henrydaum/second-brain) · 个人维护
+⭐ 707 · Python · MIT · 推送 2026-12-27 · [GitHub](https://github.com/henrydaum/second-brain) · 个人维护
 
 **自托管的微内核架构 AI agent 框架，插件化扩展**
 

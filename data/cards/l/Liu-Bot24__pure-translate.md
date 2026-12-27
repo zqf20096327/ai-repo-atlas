@@ -1,6 +1,6 @@
 # Liu-Bot24/pure-translate
 
-⭐ 45 · TypeScript · MIT · 推送 2026-12-26 · [GitHub](https://github.com/Liu-Bot24/pure-translate) · [官网](https://blog.liu-qi.cn/tools/) · 个人维护 · 中文 README
+⭐ 47 · TypeScript · MIT · 推送 2026-12-27 · [GitHub](https://github.com/Liu-Bot24/pure-translate) · [官网](https://blog.liu-qi.cn/tools/) · 个人维护 · 中文 README
 
 **面向网页阅读者的简洁双语浏览器翻译扩展**
 

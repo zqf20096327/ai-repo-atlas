@@ -1,6 +1,6 @@
 # MyOwnClone/nr_pong
 
-⭐ 3 · Jupyter Notebook · MIT · 推送 2026-12-26 · [GitHub](https://github.com/MyOwnClone/nr_pong) · [官网](https://myownclone.github.io/nr_pong/paper.html) · 个人维护
+⭐ 4 · Jupyter Notebook · MIT · 推送 2026-12-26 · [GitHub](https://github.com/MyOwnClone/nr_pong) · [官网](https://myownclone.github.io/nr_pong/paper.html) · 个人维护
 
 **用神经网络复刻 Pong 街机游戏的端到端研究与演示项目**
 

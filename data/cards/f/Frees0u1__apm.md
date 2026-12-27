@@ -1,6 +1,6 @@
 # Frees0u1/apm
 
-⭐ 3 · JavaScript · MIT · 推送 2026-12-26 · [GitHub](https://github.com/Frees0u1/apm) · 个人维护 · 中文 README
+⭐ 4 · JavaScript · MIT · 推送 2026-12-27 · [GitHub](https://github.com/Frees0u1/apm) · 个人维护 · 中文 README
 
 **AI 编码 agent 编排器：把 GitHub issue 推到已合并 PR**
 

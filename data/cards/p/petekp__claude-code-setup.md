@@ -1,6 +1,6 @@
 # petekp/claude-code-setup
 
-⭐ 50 · Shell · MIT · 推送 2026-12-24 · [GitHub](https://github.com/petekp/claude-code-setup) · 个人维护
+⭐ 50 · Shell · MIT · 推送 2026-12-27 · [GitHub](https://github.com/petekp/claude-code-setup) · 个人维护
 
 **可 fork 的 Claude Code/Codex 配置集：技能、钩子与同步脚本**
 

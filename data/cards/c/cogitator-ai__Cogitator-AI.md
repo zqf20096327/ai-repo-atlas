@@ -1,6 +1,6 @@
 # cogitator-ai/Cogitator-AI
 
-⭐ 45 · TypeScript · MIT · 推送 2026-12-26 · [GitHub](https://github.com/cogitator-ai/Cogitator-AI) · [官网](https://cogitator.app) · 组织维护
+⭐ 45 · TypeScript · MIT · 推送 2026-12-27 · [GitHub](https://github.com/cogitator-ai/Cogitator-AI) · [官网](https://cogitator.app) · 组织维护
 
 **自托管的 TypeScript LLM Agent 运行时框架**
 

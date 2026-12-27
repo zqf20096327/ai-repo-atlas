@@ -1,6 +1,6 @@
 # simonlin1212/vibe-astock
 
-⭐ 1,312 · TypeScript · Apache-2.0 · 推送 2026-12-26 · [GitHub](https://github.com/simonlin1212/vibe-astock) · 个人维护 · 中文 README
+⭐ 1,317 · TypeScript · Apache-2.0 · 推送 2026-12-26 · [GitHub](https://github.com/simonlin1212/vibe-astock) · 个人维护 · 中文 README
 
 **A股短线交易者的复盘与跟踪工作台：盯盘、情绪复盘与AI复盘**
 

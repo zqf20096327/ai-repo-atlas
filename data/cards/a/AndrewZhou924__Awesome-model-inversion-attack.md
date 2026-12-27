@@ -1,6 +1,6 @@
 # AndrewZhou924/Awesome-model-inversion-attack
 
-⭐ 225 · 推送 2026-08-25 · [GitHub](https://github.com/AndrewZhou924/Awesome-model-inversion-attack) · [官网](https://arxiv.org/pdf/2411.10023) · 个人维护
+⭐ 225 · 推送 2026-12-27 · [GitHub](https://github.com/AndrewZhou924/Awesome-model-inversion-attack) · [官网](https://arxiv.org/pdf/2411.10023) · 个人维护
 
 **模型反演攻击研究的跨领域论文策展清单（附综述）**
 

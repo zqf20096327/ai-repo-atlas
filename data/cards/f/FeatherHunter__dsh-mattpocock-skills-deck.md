@@ -1,6 +1,6 @@
 # FeatherHunter/dsh-mattpocock-skills-deck
 
-⭐ 488 · TypeScript · MIT · 推送 2026-12-26 · [GitHub](https://github.com/FeatherHunter/dsh-mattpocock-skills-deck) · [官网](https://featherhunter.github.io/dsh-mattpocock-skills-deck/architecture/MattSkills-architecture.html) · 个人维护 · 中文 README
+⭐ 489 · TypeScript · MIT · 推送 2026-12-26 · [GitHub](https://github.com/FeatherHunter/dsh-mattpocock-skills-deck) · [官网](https://featherhunter.github.io/dsh-mattpocock-skills-deck/architecture/MattSkills-architecture.html) · 个人维护 · 中文 README
 
 **DSH 插件：把 mattpocock/skills 变成任务面板，管理 GitHub/GitLab issue**
 

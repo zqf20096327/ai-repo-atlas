@@ -1,6 +1,6 @@
 # joenayer/computer-use-mini
 
-⭐ 8 · Rust · MIT · 推送 2026-12-26 · [GitHub](https://github.com/joenayer/computer-use-mini) · [官网](https://joenayer.github.io/computer-use-mini/) · 个人维护
+⭐ 8 · Rust · MIT · 推送 2026-12-27 · [GitHub](https://github.com/joenayer/computer-use-mini) · [官网](https://joenayer.github.io/computer-use-mini/) · 个人维护
 
 **通过一个 HTTPS MCP 链接让 AI 客户端操控本地电脑与已登录 Chrome**
 

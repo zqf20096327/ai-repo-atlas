@@ -1,6 +1,6 @@
 # openasic-org/OpenNPU
 
-⭐ 64 · Python · Apache-2.0 · 推送 2026-12-22 · [GitHub](https://github.com/openasic-org/OpenNPU) · [官网](https://openasic-org.github.io/OpenNPU/) · 组织维护 · 中文 README
+⭐ 70 · Python · Apache-2.0 · 推送 2026-12-22 · [GitHub](https://github.com/openasic-org/OpenNPU) · [官网](https://openasic-org.github.io/OpenNPU/) · 组织维护 · 中文 README
 
 **给开发者在 FPGA 上部署运行 PyTorch/ONNX 模型的开源 NPU 栈**
 

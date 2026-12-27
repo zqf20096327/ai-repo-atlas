@@ -1,6 +1,6 @@
 # shrinivask007/IT-Support-Agentic-RAG-ChatBot
 
-⭐ 5 · JavaScript · 推送 2026-12-26 · [GitHub](https://github.com/shrinivask007/IT-Support-Agentic-RAG-ChatBot) · 个人维护
+⭐ 10 · JavaScript · 推送 2026-12-26 · [GitHub](https://github.com/shrinivask007/IT-Support-Agentic-RAG-ChatBot) · 个人维护
 
 **面向企业内部 IT 支持的 RAG 问答助手，答案附引文与执行轨迹**
 

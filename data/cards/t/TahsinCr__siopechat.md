@@ -1,6 +1,6 @@
 # TahsinCr/siopechat
 
-⭐ 15 · Python · GPL-3.0 · 推送 2026-12-22 · [GitHub](https://github.com/TahsinCr/siopechat) · [官网](https://pypi.org/project/siopechat/) · 个人维护
+⭐ 15 · Python · GPL-3.0 · 推送 2026-12-27 · [GitHub](https://github.com/TahsinCr/siopechat) · [官网](https://pypi.org/project/siopechat/) · 个人维护
 
 **终端分栏工作区：键盘集中管理多 AI 网页聊天与存档**
 

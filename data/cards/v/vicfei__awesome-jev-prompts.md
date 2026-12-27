@@ -1,6 +1,6 @@
 # vicfei/awesome-jev-prompts
 
-⭐ 19 · Python · NOASSERTION · 推送 2026-12-26 · [GitHub](https://github.com/vicfei/awesome-jev-prompts) · 个人维护 · 中文 README
+⭐ 19 · Python · NOASSERTION · 推送 2026-12-27 · [GitHub](https://github.com/vicfei/awesome-jev-prompts) · 个人维护 · 中文 README
 
 **typed 决策模型的问题模式库：63 条模式与引擎选型追踪**
 

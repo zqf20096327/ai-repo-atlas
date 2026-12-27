@@ -1,6 +1,6 @@
 # striderZA/tern-wingman
 
-⭐ 4 · Rust · MIT · 推送 2026-12-26 · [GitHub](https://github.com/striderZA/tern-wingman) · 个人维护
+⭐ 4 · Rust · MIT · 推送 2026-12-27 · [GitHub](https://github.com/striderZA/tern-wingman) · 个人维护
 
 **Tern 内的 omp agent 任务看板：隔离执行、审查后再合并**
 

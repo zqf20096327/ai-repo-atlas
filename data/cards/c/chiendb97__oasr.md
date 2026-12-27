@@ -1,6 +1,6 @@
 # chiendb97/oasr
 
-⭐ 21 · Python · Apache-2.0 · 推送 2026-12-26 · [GitHub](https://github.com/chiendb97/oasr) · [官网](https://chiendb97.github.io/oasr/) · 个人维护
+⭐ 21 · Python · Apache-2.0 · 推送 2026-12-27 · [GitHub](https://github.com/chiendb97/oasr) · [官网](https://chiendb97.github.io/oasr/) · 个人维护
 
 **自托管 ASR 推理服务引擎：在 NVIDIA GPU 上运行多架构语音识别模型**
 

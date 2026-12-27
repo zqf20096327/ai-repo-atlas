@@ -1,10 +1,10 @@
 # dagucloud/dagu
 
-⭐ 4,944 · Go · GPL-3.0 · 推送 2026-12-26 · [GitHub](https://github.com/dagucloud/dagu) · [官网](https://dagu.sh) · 组织维护
+⭐ 4,959 · Go · GPL-3.0 · 推送 2026-12-27 · [GitHub](https://github.com/dagucloud/dagu) · [官网](https://dagu.sh) · 组织维护
 
-**给非编排团队的本地优先工作流引擎：YAML 声明式调度脚本**
+**自托管工作流编排器：用 YAML 把脚本变成可调度流水线**
 
-Dagu 是一个可自托管的工作流编排引擎：用声明式 YAML 把既有 shell 脚本、Docker 容器、Kubernetes Job、SSH 远程命令组织为 DAG，提供 cron 调度、重试、子 DAG 并发、运行历史、通知与 Web UI。单二进制发行，无外部数据库或消息队列，状态存本地文件，支持单机、临时 worker 与分布式 worker 三种拓扑，并提供 RBAC/SSO、密钥管理与内建 MCP server。面向运维与内部自动化场景，非以编排为主业的团队。
+面向运维与内部自动化的本地优先工作流引擎：以声明式 YAML 定义 DAG，无需改动即可编排 shell 命令、Docker 容器、Kubernetes Jobs、SSH 远程命令与 SQL/HTTP 步骤；工作流结构与业务脚本解耦，删除 YAML 脚本仍可独立运行。单一二进制内置 Web UI，状态存本地文件，无外部数据库与消息代理，支持 cron 调度、重试、人工审批步骤、运行历史、RBAC/SSO，并内置 MCP 服务器供 agent 客户端检查与控制工作流。可从单机扩展到分布式 worker。
 
 ## 筛选速览
 
@@ -20,17 +20,17 @@ Dagu 是一个可自托管的工作流编排引擎：用声明式 YAML 把既有
 
 ## 能力要点
 
-- 单二进制安装，无需外部数据库或消息队列
-- YAML 声明式定义 DAG，脚本与编排结构分离
-- 内建 MCP server 与 A2A/ACP 协议支持，供 AI agent 调用
-- 单机、临时 worker、分布式 worker 三种部署拓扑
+- 单二进制自包含：无外部 DBMS 或消息代理
+- 声明式 YAML 定义 DAG，支持 cron 调度、重试、人工任务与子 DAG 复用
+- 内置 MCP 服务器，支持从 MCP 客户端运行/调试工作流
+- 提供单机、临时 worker、分布式 worker 三种部署拓扑
 
 ## 适用场景
 
-- 把零散的定时脚本和 runbook 变成带重试、日志和 UI 的 DAG
-- 用 SSH 在内网服务器上编排自动化任务并集中查看结果
-- 在边缘或离线环境就近运行传感器轮询、备份与数据预处理
-- 让支持 MCP 的 AI agent 客户端写入、运行和调试工作流
+- 把散落的 ETL 脚本和 dbt 命令编排成带日志与重试的流水线
+- 替换难以维护的 cron 定时任务并保留运行历史
+- 通过 SSH 批量执行服务器运维命令并集中查看结果
+- 让非工程团队自助运行诊断和查询类内部流程
 
 ## 场景标签
 
@@ -39,8 +39,8 @@ Dagu 是一个可自托管的工作流编排引擎：用声明式 YAML 把既有
 ## 证据(README 行号)
 
 > L15: Dagu is a local-first workflow engine for operations and internal automation. It is open source and self-hostable: 
-> L224: ## Industry Standards for AI Agents
-> L230: |MCP|Write, run, and debug workflows from Claude Code, Codex, Cursor, ChatGPT, or any other MCP client.|
+> L229: |Standard|What you can do|
+> L231: |MCP|Write, run, and debug workflows from Claude Code, Codex, Cursor, ChatGPT, or any other MCP client.|
 
 ## 星数曲线
 
@@ -56,4 +56,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-26 · 置信度 high · 依据 README sha `1bc17f8cae82` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-27 · 置信度 high · 依据 README sha `795d54943485` · [字段定义](../../DATASET.md)*

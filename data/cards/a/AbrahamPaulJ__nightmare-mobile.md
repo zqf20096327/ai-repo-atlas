@@ -1,6 +1,6 @@
 # AbrahamPaulJ/nightmare-mobile
 
-⭐ 537 · Kotlin · NOASSERTION · 推送 2026-12-26 · [GitHub](https://github.com/AbrahamPaulJ/nightmare-mobile) · [官网](https://abrahampaulj.github.io/nightmare-mobile/) · 个人维护
+⭐ 550 · Kotlin · NOASSERTION · 推送 2026-12-27 · [GitHub](https://github.com/AbrahamPaulJ/nightmare-mobile) · [官网](https://abrahampaulj.github.io/nightmare-mobile/) · 个人维护
 
 **在手机端离线生成 AI 图像、视频和音乐的 Android 应用**
 

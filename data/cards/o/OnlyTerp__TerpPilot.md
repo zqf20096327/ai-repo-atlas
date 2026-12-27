@@ -1,6 +1,6 @@
 # OnlyTerp/TerpPilot
 
-⭐ 545 · Python · Apache-2.0 · 推送 2026-12-26 · [GitHub](https://github.com/OnlyTerp/TerpPilot) · 个人维护
+⭐ 652 · Python · Apache-2.0 · 推送 2026-12-27 · [GitHub](https://github.com/OnlyTerp/TerpPilot) · 个人维护
 
 **面向 Windows 用户的开源语音助手，用语音操控本机应用**
 

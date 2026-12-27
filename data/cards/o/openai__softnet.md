@@ -1,6 +1,6 @@
 # openai/softnet
 
-⭐ 132 · Rust · NOASSERTION · 推送 2026-12-21 · [GitHub](https://github.com/openai/softnet) · 组织维护
+⭐ 134 · Rust · NOASSERTION · 推送 2026-12-27 · [GitHub](https://github.com/openai/softnet) · 组织维护
 
 **为 Tart 虚拟机提供网络隔离与 DHCP 短缺缓解**
 

@@ -1,6 +1,6 @@
 # uditgoenka/autoresearch
 
-⭐ 7,001 · Shell · MIT · 推送 2026-12-01 · [GitHub](https://github.com/uditgoenka/autoresearch) · [官网](https://udit.co/projects/autoresearch) · 个人维护
+⭐ 7,003 · Shell · MIT · 推送 2026-12-27 · [GitHub](https://github.com/uditgoenka/autoresearch) · [官网](https://udit.co/projects/autoresearch) · 个人维护
 
 **让 Claude Code 等编码代理自主循环改进代码的技能**
 

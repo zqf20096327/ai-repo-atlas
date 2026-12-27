@@ -1,6 +1,6 @@
 # guregodevo/memdoor
 
-⭐ 461 · Go · Apache-2.0 · 推送 2026-12-26 · [GitHub](https://github.com/guregodevo/memdoor) · [官网](https://memdoor.ai) · 个人维护
+⭐ 461 · Go · Apache-2.0 · 推送 2026-12-27 · [GitHub](https://github.com/guregodevo/memdoor) · [官网](https://memdoor.ai) · 个人维护
 
 **单二进制开源编码 agent，可接本地或云端模型跑工作流**
 

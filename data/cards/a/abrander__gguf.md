@@ -1,6 +1,6 @@
 # abrander/gguf
 
-⭐ 14 · Go · MIT · 推送 2026-10-20 · [GitHub](https://github.com/abrander/gguf) · 个人维护
+⭐ 14 · Go · MIT · 推送 2026-12-27 · [GitHub](https://github.com/abrander/gguf) · 个人维护
 
 **Go 语言的 GGUF 文件读写库：解析元数据与张量字节**
 

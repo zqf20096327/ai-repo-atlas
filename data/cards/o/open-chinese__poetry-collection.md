@@ -1,6 +1,6 @@
 # open-chinese/poetry-collection
 
-⭐ 56 · Python · MIT · 推送 2026-11-22 · [GitHub](https://github.com/open-chinese/poetry-collection) · 个人维护 · 中文 README
+⭐ 57 · Python · MIT · 推送 2026-11-22 · [GitHub](https://github.com/open-chinese/poetry-collection) · 个人维护 · 中文 README
 
 **面向研究者与开发者的中文诗词数据集（约37万首）**
 

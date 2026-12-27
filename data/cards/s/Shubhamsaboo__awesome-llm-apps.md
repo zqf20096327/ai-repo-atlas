@@ -1,16 +1,16 @@
 # Shubhamsaboo/awesome-llm-apps
 
-⭐ 149,494 · Python · Apache-2.0 · 推送 2026-12-26 · [GitHub](https://github.com/Shubhamsaboo/awesome-llm-apps) · [官网](https://x.com/Saboo_Shubham_) · 个人维护
+⭐ 149,625 · Python · Apache-2.0 · 推送 2026-12-27 · [GitHub](https://github.com/Shubhamsaboo/awesome-llm-apps) · [官网](https://x.com/Saboo_Shubham_) · 个人维护
 
-**AI Agent 与 RAG 应用模板合集，供开发者克隆运行**
+**AI Agent、技能与 RAG 应用开源模板合集，供开发者克隆使用**
 
-收录 100+ 个 AI agent、agent 技能与 RAG 应用模板，按 Agent Skills、编码 Agent 插件、独立应用、入门 Agent、常驻 Agent、多 Agent 团队、语音 Agent、生成式 UI、游戏 Agent、MCP Agent 与 RAG 等类别组织。每个项目为独立目录，通过 git clone 后 pip 安装依赖并用 streamlit 运行；技能类支持 npx skills 命令安装到编码 Agent。使用 OpenAI/SerpAPI 等云服务可能产生 API 费用，部分模板支持本地模型运行。
+收录 100+ 个可直接克隆运行的 AI 应用模板，按 Agent Skills、编码 Agent 插件、独立应用、入门 Agent、常驻 Agent、多 Agent 团队、语音 Agent、生成式 UI、游戏 Agent、MCP Agent 与 RAG 等类别组织，另附 Google ADK 与 OpenAI Agents SDK 的 Python 教程。每个模板接入选定的模型服务商或本地模型，安装方式以 npx skills add 与 git clone 加 npm install 为主。仓库以 Apache-2.0 许可发布，模板每周更新。
 
 ## 筛选速览
 
 | 维度 | 判定 | 备注 |
 |---|---|---|
-| AI 角色 | `ai-knowledge` | 知识聚合/清单类 |
+| AI 角色 | `ai-ecosystem` | LLM/agent 周边工具 |
 | 许可风险 | `permissive` | Apache-2.0 |
 | 部署形态 | `library` | 以包/库形式分发 |
 | 模型依赖 | local-ok | 支持本地模型 |
@@ -27,26 +27,25 @@
 
 ## 能力要点
 
-- 100+ 个开源 AI agent/RAG 应用模板，分 10+ 类别组织
-- agent skills 可通过 npx skills 命令一键安装到编码 Agent
-- 部分 RAG 模板支持 Ollama 本地运行嵌入与生成
-- 每个独立项目给出 git clone + pip install + streamlit 运行步骤
+- 100+ 个 AI Agent / RAG 应用模板，按 11 个类别组织
+- 一条命令安装的 Agent Skills（npx skills add）
+- 支持云端模型与本地模型（Ollama、Qwen、DeepSeek）
+- 附 Google ADK 与 OpenAI Agents SDK 教程
 
 ## 适用场景
 
-- 克隆一个旅行规划或数据分析 agent 模板直接跑起来
-- 给 Claude Code/Cursor 等编码 Agent 安装新技能
-- 学习 RAG、MCP、多 Agent 协作的入门示例
+- 找现成模板学习如何构建多 Agent 系统与 RAG 应用
+- 给编码 Agent 安装技能或插件提升日常工作流
+- 用本地模型跑一套带引用校验的文档问答
 
 ## 场景标签
 
-`精选清单` `RAG` `多智能体` `编码 Agent` · 领域:Agent 开发
+`多智能体` `RAG` `文档问答` `教程课程` · 领域:Agent 开发
 
 ## 证据(README 行号)
 
-> L54: *Give your coding agent new abilities. One command to install, plain English to use. Every skill ships real code an
-> L84: *Start with a CSV or a blog post, then explore advanced AI agents that analyze earnings calls or investigate public
-> L178: *Build RAG pipelines with agentic retrieval, hybrid search, knowledge graphs, multimodal embeddings, and verifiabl
+> L3: AI agents, skills, and RAG apps built with Gemini, OpenAI GPT, Claude, and open-source models.
+> L52: ### 🧩 Agent Skills
 
 ## 星数曲线
 
@@ -62,4 +61,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-26 · 置信度 high · 依据 README sha `d905fff70a5f` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-27 · 置信度 high · 依据 README sha `eb6d405cc698` · [字段定义](../../DATASET.md)*

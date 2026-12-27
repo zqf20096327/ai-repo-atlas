@@ -1,10 +1,10 @@
 # haris-musa/excel-mcp-server
 
-⭐ 4,443 · Python · MIT · 推送 2026-12-26 · [GitHub](https://github.com/haris-musa/excel-mcp-server) · [官网](https://excelmcpserver.com) · 个人维护
+⭐ 4,444 · Python · MIT · 推送 2026-12-27 · [GitHub](https://github.com/haris-musa/excel-mcp-server) · [官网](https://excelmcpserver.com) · 个人维护
 
-**MCP 服务器：让 Claude/Cursor 等 AI 客户端创建与编辑 Excel 文件**
+**让 AI 客户端创建和编辑 Excel 文件的 MCP 服务器**
 
-基于 openpyxl 的 Model Context Protocol 服务器，向 Claude、Cursor、VS Code Copilot、Codex 等 AI 客户端暴露约 50 个 Excel 工具：读写单元格、创建图表与数据透视表、切片器、公式计算（内置 479 函数引擎，无需 Microsoft Excel）、条件格式、CSV 导入导出、VBA 读取等。大文件采用流式读取与按行解析以控制内存；支持文件夹 confinement、只读模式、本地 HTTP 与 Bearer token 认证；需 uv 运行，支持 stdio 与 Streamable HTTP 两种接入方式，跨 Windows/macOS/Linux。
+基于 openpyxl 的 Model Context Protocol 服务器，供 Claude、Cursor、VS Code Copilot、Codex 等 AI 客户端调用，以工具形式创建、读取和编辑 Excel 文件，覆盖图表（含 Excel 2016 新类型）、PivotTable、切片器、公式（内置 479 函数计算引擎）、条件格式、数据验证、VBA 读取等；无需安装 Microsoft Excel，支持 Windows/macOS/Linux。通过 uvx 运行 stdio 或 Streamable HTTP 模式，提供 Docker 部署、文件夹白名单、只读模式、Bearer token 鉴权与按区域裁剪工具以节省上下文。
 
 ## 筛选速览
 
@@ -20,16 +20,16 @@
 
 ## 能力要点
 
-- 内置公式计算引擎（479 函数），无需安装 Microsoft Excel
-- 创建数据透视表、切片器、Sparklines 与多种图表类型
-- 大文件流式读取与按行解析，内存占用有界
-- 支持文件夹 confinement、只读模式与 HTTP Bearer token 认证
+- 内置公式计算引擎（479 函数，25000+ 真实公式校验），无需 Excel 即可计算
+- 创建真实 PivotTable、切片器、时间线与多种图表类型
+- 大文件流式读取与增量解析，200,000 行工作表操作以秒计
+- --allow-dir 文件夹白名单、只读模式、原子保存与 Bearer token 鉴权
 
 ## 适用场景
 
-- 让 Claude/Cursor 直接生成带图表和公式的 Excel 报表
-- AI 客户端批量读取、分析现有工作簿数据
-- 通过远程 HTTP 部署给团队 AI 客户端共享使用
+- 让 Claude Desktop 或 Cursor 直接生成带图表和透视表的 Excel 报表
+- AI 客户端批量读写与格式化工作簿而不安装 Excel
+- 通过 HTTP 模式远程调用并配合 token 鉴权共享访问
 
 ## 场景标签
 
@@ -38,8 +38,8 @@
 ## 证据(README 行号)
 
 > L13: An open-source Model Context Protocol (MCP) server that lets
-> L14: Claude, Cursor, VS Code Copilot, Codex and other AI clients create, read and edit Excel files:
 > L15: charts, PivotTables, formulas, tables and more. It is built on `openpyxl`, needs **no Microsoft
+> L76: server with `uvx excel-mcp-server stdio`; replace `/path/to/workbooks` with the folder the
 
 ## 星数曲线
 
@@ -55,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-26 · 置信度 high · 依据 README sha `6f38e0563aa2` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-27 · 置信度 high · 依据 README sha `e78e45f14be0` · [字段定义](../../DATASET.md)*

@@ -1,6 +1,6 @@
 # longxiang-ai/TransNormal-2
 
-⭐ 17 · Python · NOASSERTION · 推送 2026-09-10 · [GitHub](https://github.com/longxiang-ai/TransNormal-2) · [官网](https://longxiang-ai.github.io/TransNormal-2/) · 组织维护 · 中文 README
+⭐ 18 · Python · NOASSERTION · 推送 2026-09-10 · [GitHub](https://github.com/longxiang-ai/TransNormal-2) · [官网](https://longxiang-ai.github.io/TransNormal-2/) · 组织维护 · 中文 README
 
 **单步单目法向估计模型：一图一次预测输出表面法向**
 

@@ -1,6 +1,6 @@
 # dokimos-dev/dokimos
 
-⭐ 66 · Java · MIT · 推送 2026-12-26 · [GitHub](https://github.com/dokimos-dev/dokimos) · [官网](https://dokimos.dev) · 组织维护
+⭐ 66 · Java · MIT · 推送 2026-12-27 · [GitHub](https://github.com/dokimos-dev/dokimos) · [官网](https://dokimos.dev) · 组织维护
 
 **给 Java/Kotlin 开发者的 LLM 与 Agent 评测框架，跑在 JUnit 和 CI 中**
 

@@ -1,6 +1,6 @@
 # komarov-brian52/helicone
 
-⭐ 371 · Rust · NOASSERTION · 推送 2026-12-24 · [GitHub](https://github.com/komarov-brian52/helicone) · [官网](https://komarov-brian52.github.io/helicone/) · 个人维护
+⭐ 436 · Rust · NOASSERTION · 推送 2026-12-24 · [GitHub](https://github.com/komarov-brian52/helicone) · [官网](https://komarov-brian52.github.io/helicone/) · 个人维护
 
 **给工程团队的 LLM 应用可观测层：请求日志与提示词追踪**
 

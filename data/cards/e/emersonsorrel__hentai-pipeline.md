@@ -1,6 +1,6 @@
 # emersonsorrel/hentai-pipeline
 
-⭐ 11 · Python · MIT · 推送 2026-09-08 · [GitHub](https://github.com/emersonsorrel/hentai-pipeline) · 个人维护
+⭐ 12 · Python · MIT · 推送 2026-09-08 · [GitHub](https://github.com/emersonsorrel/hentai-pipeline) · 个人维护
 
 **NSFW 动漫图像自动生成管线：图源抓取+视觉LLM打标+ComfyUI 出图**
 

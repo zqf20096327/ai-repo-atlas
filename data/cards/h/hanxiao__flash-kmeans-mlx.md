@@ -1,6 +1,6 @@
 # hanxiao/flash-kmeans-mlx
 
-⭐ 18 · Python · Apache-2.0 · 推送 2026-03-22 · [GitHub](https://github.com/hanxiao/flash-kmeans-mlx) · [官网](https://pypi.org/project/flash-kmeans-mlx/) · 个人维护
+⭐ 19 · Python · Apache-2.0 · 推送 2026-03-22 · [GitHub](https://github.com/hanxiao/flash-kmeans-mlx) · [官网](https://pypi.org/project/flash-kmeans-mlx/) · 个人维护
 
 **面向 Apple Silicon 的 MLX 批量 K-Means 聚类库（Metal 内核）**
 

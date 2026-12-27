@@ -1,6 +1,6 @@
 # martvaha/code-interpreter
 
-⭐ 37 · Python · 推送 2026-11-27 · [GitHub](https://github.com/martvaha/code-interpreter) · 个人维护
+⭐ 38 · Python · 推送 2026-11-27 · [GitHub](https://github.com/martvaha/code-interpreter) · 个人维护
 
 **兼容 LibreChat 规范的代码解释器服务，Docker 沙箱执行代码**
 

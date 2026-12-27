@@ -1,6 +1,6 @@
 # charent/Phi2-mini-Chinese
 
-⭐ 587 · Jupyter Notebook · Apache-2.0 · 推送 2026-11-22 · [GitHub](https://github.com/charent/Phi2-mini-Chinese) · 个人维护 · 中文 README
+⭐ 588 · Jupyter Notebook · Apache-2.0 · 推送 2026-11-22 · [GitHub](https://github.com/charent/Phi2-mini-Chinese) · 个人维护 · 中文 README
 
 **从零预训练 0.2B 中文小模型并支持 RAG 的实验项目**
 

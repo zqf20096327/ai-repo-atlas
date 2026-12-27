@@ -1,6 +1,6 @@
 # Open-Dev-Society/OpenSkydive
 
-⭐ 3 · Swift · AGPL-3.0 · 推送 2026-12-20 · [GitHub](https://github.com/Open-Dev-Society/OpenSkydive) · [官网](https://openskydive.opendevsociety.org/) · 组织维护
+⭐ 4 · Swift · AGPL-3.0 · 推送 2026-12-20 · [GitHub](https://github.com/Open-Dev-Society/OpenSkydive) · [官网](https://openskydive.opendevsociety.org/) · 组织维护
 
 **Mac 刘海区语音/文本桌面 AI 助手：本地 Whisper 转写与自然语言控制应用**
 

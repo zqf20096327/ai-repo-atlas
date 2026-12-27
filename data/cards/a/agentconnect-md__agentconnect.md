@@ -1,6 +1,6 @@
 # agentconnect-md/agentconnect
 
-⭐ 1,587 · TypeScript · Apache-2.0 · 推送 2026-12-26 · [GitHub](https://github.com/agentconnect-md/agentconnect) · [官网](https://www.agentconnect.md) · 组织维护 · 中文 README
+⭐ 1,588 · TypeScript · Apache-2.0 · 推送 2026-12-27 · [GitHub](https://github.com/agentconnect-md/agentconnect) · [官网](https://www.agentconnect.md) · 组织维护 · 中文 README
 
 **让多 AI agent 在团队 IM 与代码平台上协作的开源平台**
 

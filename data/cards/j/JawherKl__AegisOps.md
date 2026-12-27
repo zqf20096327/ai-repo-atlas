@@ -1,6 +1,6 @@
 # JawherKl/AegisOps
 
-⭐ 63 · Python · MIT · 推送 2026-12-13 · [GitHub](https://github.com/JawherKl/AegisOps) · 个人维护
+⭐ 74 · Python · MIT · 推送 2026-12-13 · [GitHub](https://github.com/JawherKl/AegisOps) · 个人维护
 
 **面向科研人员的可复现 LLM+DevOps 自动化实验平台**
 

@@ -1,6 +1,6 @@
 # yfedoseev/jailguard
 
-⭐ 13 · Rust · Apache-2.0 · 推送 2026-08-13 · [GitHub](https://github.com/yfedoseev/jailguard) · [官网](https://docs.rs/jailguard) · 个人维护
+⭐ 14 · Rust · Apache-2.0 · 推送 2026-08-13 · [GitHub](https://github.com/yfedoseev/jailguard) · [官网](https://docs.rs/jailguard) · 个人维护
 
 **纯 Rust 提示注入检测库：嵌入 1.5MB MLP 分类器，CPU 上 14ms 判定**
 

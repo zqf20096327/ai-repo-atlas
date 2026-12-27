@@ -1,6 +1,6 @@
 # hoangquan-ai/Attention-is-All-You-Need
 
-⭐ 7 · Jupyter Notebook · MIT · 推送 2026-12-25 · [GitHub](https://github.com/hoangquan-ai/Attention-is-All-You-Need) · [官网](https://arxiv.org/abs/1706.03762) · 个人维护 · 中文 README
+⭐ 7 · Jupyter Notebook · MIT · 推送 2026-12-26 · [GitHub](https://github.com/hoangquan-ai/Attention-is-All-You-Need) · [官网](https://arxiv.org/abs/1706.03762) · 个人维护 · 中文 README
 
 **从零用 PyTorch 实现 Transformer 的 10 讲教学库**
 

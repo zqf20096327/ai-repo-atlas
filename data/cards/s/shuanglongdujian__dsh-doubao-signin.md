@@ -1,6 +1,6 @@
 # shuanglongdujian/dsh-doubao-signin
 
-⭐ 20 · JavaScript · MIT · 推送 2026-12-23 · [GitHub](https://github.com/shuanglongdujian/dsh-doubao-signin) · [官网](https://github.com/shuanglongdujian/dsh-doubao-signin) · 个人维护 · 中文 README
+⭐ 20 · JavaScript · MIT · 推送 2026-12-27 · [GitHub](https://github.com/shuanglongdujian/dsh-doubao-signin) · [官网](https://github.com/shuanglongdujian/dsh-doubao-signin) · 个人维护 · 中文 README
 
 **DSH 的豆包账号插件：对话、识图、生图生视频与自动签到**
 

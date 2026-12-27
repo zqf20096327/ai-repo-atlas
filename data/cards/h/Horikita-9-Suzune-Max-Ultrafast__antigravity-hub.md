@@ -1,6 +1,6 @@
 # Horikita-9-Suzune-Max-Ultrafast/antigravity-hub
 
-⭐ 14 · JavaScript · MIT · 推送 2026-12-08 · [GitHub](https://github.com/Horikita-9-Suzune-Max-Ultrafast/antigravity-hub) · [官网](https://antigravity-hub-site.amplify.app) · 个人维护 · 中文 README
+⭐ 14 · JavaScript · MIT · 推送 2026-12-27 · [GitHub](https://github.com/Horikita-9-Suzune-Max-Ultrafast/antigravity-hub) · [官网](https://antigravity-hub-site.amplify.app) · 个人维护 · 中文 README
 
 **Google Antigravity 的零依赖 MCP 控制中心：监控上下文与治理生态**
 

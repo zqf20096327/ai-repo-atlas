@@ -1,6 +1,6 @@
 # Gloriaameng/Awesome-Agent-Harness
 
-⭐ 472 · Python · CC-BY-4.0 · 推送 2026-12-26 · [GitHub](https://github.com/Gloriaameng/Awesome-Agent-Harness) · 组织维护 · 中文 README
+⭐ 473 · Python · CC-BY-4.0 · 推送 2026-12-26 · [GitHub](https://github.com/Gloriaameng/Awesome-Agent-Harness) · 组织维护 · 中文 README
 
 **面向研究者的 LLM Agent Harness 综述：168 篇文献与 34 系统对比**
 

@@ -1,6 +1,6 @@
 # joranemla/dsh-pojia
 
-⭐ 161 · Python · NOASSERTION · 推送 2026-12-25 · [GitHub](https://github.com/joranemla/dsh-pojia) · [官网](https://joranemla.github.io/dsh-pojia/) · 个人维护 · 中文 README
+⭐ 161 · Python · NOASSERTION · 推送 2026-12-27 · [GitHub](https://github.com/joranemla/dsh-pojia) · [官网](https://joranemla.github.io/dsh-pojia/) · 个人维护 · 中文 README
 
 **给 DSH 宿主用户的越狱提示词管理与回滚 CLI**
 

@@ -1,6 +1,6 @@
 # Asynchronousx/HAIDES
 
-⭐ 4 · Python · AGPL-3.0 · 推送 2026-12-23 · [GitHub](https://github.com/Asynchronousx/HAIDES) · 个人维护
+⭐ — · [GitHub]() · 个人维护
 
 **把多个 Claude Code 会话收进一个窗口管理的桌面应用**
 
@@ -11,7 +11,7 @@ HAIDES 是一个 Linux x86_64 桌面应用，将多个编码 CLI 会话集中到
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-enhanced` | 去掉 AI 部分产品仍成立 |
-| 许可风险 | `viral` | AGPL-3.0 |
+| 许可风险 | `viral` | — |
 | 部署形态 | `desktop` | 安装包/桌面程序 |
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |

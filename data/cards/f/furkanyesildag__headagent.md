@@ -1,6 +1,6 @@
 # furkanyesildag/headagent
 
-⭐ 6 · JavaScript · MIT · 推送 2026-12-15 · [GitHub](https://github.com/furkanyesildag/headagent) · [官网](https://furkanyesildag.github.io/headagent/) · 个人维护
+⭐ 6 · JavaScript · MIT · 推送 2026-12-27 · [GitHub](https://github.com/furkanyesildag/headagent) · [官网](https://furkanyesildag.github.io/headagent/) · 个人维护
 
 **多厂商编码 agent 编排 CLI：一个 lead 调度 Claude/Codex/OpenCode 协作**
 

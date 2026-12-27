@@ -1,6 +1,6 @@
 # Irsyadmr354/Lyceum
 
-⭐ 129 · 推送 2026-12-26 · [GitHub](https://github.com/Irsyadmr354/Lyceum) · [官网](https://irsyadmr354.github.io/Lyceum/) · 个人维护
+⭐ 129 · 推送 2026-12-27 · [GitHub](https://github.com/Irsyadmr354/Lyceum) · [官网](https://irsyadmr354.github.io/Lyceum/) · 个人维护
 
 **给任意模型粘贴的 50 行系统提示词文件，减少拒答与绕弯**
 

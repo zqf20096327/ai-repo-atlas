@@ -1,6 +1,6 @@
 # ml-rust/splintr
 
-⭐ 64 · Rust · MIT · 推送 2026-12-25 · [GitHub](https://github.com/ml-rust/splintr) · [官网](https://crates.io/crates/splintr) · 组织维护
+⭐ 64 · Rust · MIT · 推送 2026-12-27 · [GitHub](https://github.com/ml-rust/splintr) · [官网](https://crates.io/crates/splintr) · 组织维护
 
 **为 LLM 应用提供 Rust 高速分词器，含 Python 绑定**
 

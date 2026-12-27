@@ -1,6 +1,6 @@
 # rl-language/rlc
 
-⭐ 63 · Ragel · Apache-2.0 · 推送 2026-12-25 · [GitHub](https://github.com/rl-language/rlc) · 个人维护
+⭐ 63 · C++ · Apache-2.0 · 推送 2026-12-27 · [GitHub](https://github.com/rl-language/rlc) · 个人维护
 
 **面向程序员描述回合制交互系统并训练 RL 智能体的编译型语言**
 

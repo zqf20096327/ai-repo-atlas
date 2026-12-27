@@ -1,6 +1,6 @@
 # gmpetrov/brigade
 
-⭐ 69 · TypeScript · MIT · 推送 2026-12-26 · [GitHub](https://github.com/gmpetrov/brigade) · [官网](https://www.brigade.lol) · 个人维护
+⭐ 69 · TypeScript · MIT · 推送 2026-12-27 · [GitHub](https://github.com/gmpetrov/brigade) · [官网](https://www.brigade.lol) · 个人维护
 
 **自托管的 AI 团队平台：用现有 Claude/ChatGPT 订阅运行 AI 队友**
 

@@ -1,6 +1,6 @@
 # bug-ops/mcp-execution
 
-⭐ 48 · Rust · Apache-2.0 · 推送 2026-12-26 · [GitHub](https://github.com/bug-ops/mcp-execution) · 组织维护
+⭐ 48 · Rust · Apache-2.0 · 推送 2026-12-27 · [GitHub](https://github.com/bug-ops/mcp-execution) · 组织维护
 
 **给 AI agent 用的 MCP 服务器到 TypeScript SDK 生成器**
 

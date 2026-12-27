@@ -1,6 +1,6 @@
 # vbgate/learn-opencode
 
-⭐ 1,779 · TypeScript · NOASSERTION · 推送 2026-12-25 · [GitHub](https://github.com/vbgate/learn-opencode) · [官网](https://learnopencode.com/) · 个人维护 · 中文 README
+⭐ 1,779 · TypeScript · NOASSERTION · 推送 2026-12-26 · [GitHub](https://github.com/vbgate/learn-opencode) · [官网](https://learnopencode.com/) · 个人维护 · 中文 README
 
 **OpenCode 中文实战教程：零基础学 AI 编程工具**
 

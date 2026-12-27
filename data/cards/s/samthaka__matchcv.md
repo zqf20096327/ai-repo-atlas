@@ -1,6 +1,6 @@
 # samthaka/matchcv
 
-⭐ 15 · TypeScript · Apache-2.0 · 推送 2026-12-23 · [GitHub](https://github.com/samthaka/matchcv) · 个人维护
+⭐ 15 · TypeScript · Apache-2.0 · 推送 2026-12-27 · [GitHub](https://github.com/samthaka/matchcv) · 个人维护
 
 **面向求职者的简历构建与职位描述匹配平台**
 

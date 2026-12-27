@@ -1,10 +1,10 @@
 # DaoyuanLi2816/can-i-finetune-this
 
-⭐ 797 · Python · MIT · 推送 2026-12-24 · [GitHub](https://github.com/DaoyuanLi2816/can-i-finetune-this) · [官网](https://daoyuanli2816.github.io/can-i-finetune-this/) · 个人维护 · 中文 README
+⭐ 797 · Python · MIT · 推送 2026-12-26 · [GitHub](https://github.com/DaoyuanLi2816/can-i-finetune-this) · [官网](https://daoyuanli2816.github.io/can-i-finetune-this/) · 个人维护
 
-**单卡 LLM 微调可行性预估工具：显存预算与可运行 LoRA 配方**
+**单卡 LLM 微调显存预估器：给出预算分解与可运行配方**
 
-面向单张 NVIDIA GPU 用户，在加载模型权重前回答能否微调的问题：输入模型、方法（LoRA/QLoRA）、显存与序列长度，输出显存分解、配置建议与可运行配方，核心估算无需 PyTorch 与权重下载；另支持本地实测并与计划比对，附带 127.0.0.1 本地交互 demo。实测校准覆盖 RTX 4080/T4/L4/A100-80GB 四块 GPU，0.5B–14B 模型，报告 MAPE 与 OOM 边界；训练路径需符合条件的 Torch 轮子与额外依赖。
+面向持有一张 NVIDIA GPU 的开发者，在加载权重前回答某模型能否在本地微调的问题。工具输出校准过的显存分量分解（权重、量化、梯度、优化器状态、激活、logits/loss）、降级建议与可运行的 LoRA/QLoRA 训练配方；核心估算不需 PyTorch 也不下载模型权重。估算校准基于 5 种 NVIDIA GPU（T4/RTX 4080/L4/A100-80GB/RTX PRO 6000 Blackwell）上 82 个实测案例，报告 MAPE 误差。通过 PyPI 安装，附带本地交互 demo。
 
 ## 筛选速览
 
@@ -20,26 +20,26 @@
 
 ## 能力要点
 
-- 显存分量分解估算，核心路径无需 PyTorch 与权重下载
-- 生成可运行的 LoRA/QLoRA 配方并保存 adapter 与重载检查
-- 四块 NVIDIA GPU 实测校准（MAPE 6.37%，14.6–79.3 GiB）
-- 本地 127.0.0.1:8765 交互式规划 demo
+- 显存分量分解与可行性判定，核心估算无需 PyTorch 与权重下载
+- 基于 5 种 GPU 架构 82 个实测案例校准（含 6 个 OOM 边界）
+- 生成可运行的 SFT/DPO/GRPO LoRA/QLoRA 配方并记录配置契约
+- 识别 fused-3D MoE QLoRA 陷阱并推荐 BF16 LoRA 降级
 
 ## 适用场景
 
-- 微调前判断我的 16G 显卡能否跑下某个模型的 QLoRA
-- 预算紧张时让工具推荐序列长度、batch size 与 LoRA rank
-- 本地实跑训练并把观测结果与估算计划做比对
+- 训练前判断我的显存能否跑下某个模型的 QLoRA
+- 在 SFT/DPO/GRPO 间比较显存开销并得到降级建议
+- 获取一份带配置记录的可运行微调配方
 
 ## 场景标签
 
-`微调` · 领域:训练与推理
+`微调` `模型量化` · 领域:训练与推理
 
 ## 证据(README 行号)
 
-> L20: `canifinetune` turns those questions into a memory breakdown, configuration
-> L57:  Model metadata, GPU memory and one shared configuration feed the estimator and recommender; installed recipes and 
-> L111: |Core|`pip install canifinetune`|Python 3.10–3.14; estimate, recommend, recipes, reports and local demo|
+> L21: `canifinetune` turns those questions into a calibrated memory breakdown,
+> L22: degradation advice, and a runnable recipe. Core estimation needs **no PyTorch
+> L67: logits/loss and overhead. Generated recipes use one Transformers/PEFT runtime,
 
 ## 星数曲线
 
@@ -55,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-24 · 置信度 high · 依据 README sha `23a15c6c1017` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-27 · 置信度 high · 依据 README sha `f62b5401022e` · [字段定义](../../DATASET.md)*

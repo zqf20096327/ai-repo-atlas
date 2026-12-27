@@ -1,6 +1,6 @@
 # albertandking/financial-data-science
 
-⭐ 14 · Jupyter Notebook · NOASSERTION · 推送 2026-06-15 · [GitHub](https://github.com/albertandking/financial-data-science) · [官网](https://albertandking.github.io/financial-data-science/) · 个人维护 · 中文 README
+⭐ 15 · Jupyter Notebook · NOASSERTION · 推送 2026-06-15 · [GitHub](https://github.com/albertandking/financial-data-science) · [官网](https://albertandking.github.io/financial-data-science/) · 个人维护 · 中文 README
 
 **面向中国本科与研究生生的金融数据科学开源教材**
 

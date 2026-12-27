@@ -1,6 +1,6 @@
 # ollama4j/ollama4j
 
-⭐ 506 · Java · MIT · 推送 2026-12-26 · [GitHub](https://github.com/ollama4j/ollama4j) · [官网](https://ollama4j.github.io/ollama4j) · 组织维护
+⭐ 506 · Java · MIT · 推送 2026-12-27 · [GitHub](https://github.com/ollama4j/ollama4j) · [官网](https://ollama4j.github.io/ollama4j) · 组织维护
 
 **Java 库：让 Java 应用接入 Ollama 服务器调用本地 LLM**
 

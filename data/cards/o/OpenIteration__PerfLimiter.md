@@ -1,6 +1,6 @@
 # OpenIteration/PerfLimiter
 
-⭐ 5 · Swift · MIT · 推送 2026-12-25 · [GitHub](https://github.com/OpenIteration/PerfLimiter) · [官网](https://openiteration.github.io/PerfLimiter/) · 个人维护
+⭐ 5 · Swift · MIT · 推送 2026-12-27 · [GitHub](https://github.com/OpenIteration/PerfLimiter) · [官网](https://openiteration.github.io/PerfLimiter/) · 个人维护
 
 **给 Apple Silicon Mac 用户的菜单栏 CPU/GPU 性能限制与监控工具**
 

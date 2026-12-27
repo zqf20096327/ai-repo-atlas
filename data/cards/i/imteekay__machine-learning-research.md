@@ -1,6 +1,6 @@
 # imteekay/machine-learning-research
 
-⭐ 462 · Jupyter Notebook · MIT · 推送 2026-12-26 · [GitHub](https://github.com/imteekay/machine-learning-research) · [官网](https://www.iamtk.co/ml-ai-learning-path) · 个人维护
+⭐ 462 · Jupyter Notebook · MIT · 推送 2026-12-27 · [GitHub](https://github.com/imteekay/machine-learning-research) · [官网](https://www.iamtk.co/ml-ai-learning-path) · 个人维护
 
 **AI/ML 学习资料聚合清单：覆盖数学、统计与深度学习**
 

@@ -1,6 +1,6 @@
 # deadsoul44/perpetual
 
-⭐ 721 · Rust · Apache-2.0 · 推送 2026-12-22 · [GitHub](https://github.com/deadsoul44/perpetual) · [官网](https://deadsoul44.github.io/perpetual/) · 个人维护
+⭐ 721 · Rust · Apache-2.0 · 推送 2026-12-27 · [GitHub](https://github.com/deadsoul44/perpetual) · [官网](https://deadsoul44.github.io/perpetual/) · 个人维护
 
 **免调参梯度提升机：单次运行即可训练，供数据科学家使用**
 

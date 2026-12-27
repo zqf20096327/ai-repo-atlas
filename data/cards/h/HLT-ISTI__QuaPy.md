@@ -1,6 +1,6 @@
 # HLT-ISTI/QuaPy
 
-⭐ 73 · Python · BSD-3-Clause · 推送 2026-12-05 · [GitHub](https://github.com/HLT-ISTI/QuaPy) · 组织维护
+⭐ 73 · Python · BSD-3-Clause · 推送 2026-12-27 · [GitHub](https://github.com/HLT-ISTI/QuaPy) · 组织维护
 
 **Python 量化估计框架：估计测试集类 prevalence**
 

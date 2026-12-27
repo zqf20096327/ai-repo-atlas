@@ -1,10 +1,10 @@
 # zj-unicom-ai/UniEmployee
 
-⭐ 1,036 · TypeScript · MIT · 推送 2026-12-26 · [GitHub](https://github.com/zj-unicom-ai/UniEmployee) · 组织维护 · 中文 README
+⭐ 1,036 · TypeScript · MIT · 推送 2026-12-27 · [GitHub](https://github.com/zj-unicom-ai/UniEmployee) · 组织维护 · 中文 README
 
-**面向企业的数字员工构建与运行平台，固化岗位经验为可审批的 AI 员工**
+**企业用大模型构建与运行可审批、可观测的数字员工平台**
 
-以 Employee→Workflow/SOP→Skill→Connector→Tool 五层能力模型编排大模型，将企业流程固化为可配置、可审批、可观测的数字员工，内置客服、数据分析、HR、经营分析等 8 个示例员工。运行时基于 deepagents/LangGraph 编译生成 agent，支持 SKILL.md 技能规程、MCP 连接器、跨会话长期记忆、超长对话压缩与 HITL 审批护栏。数据存 PostgreSQL，模型经 OpenAI 兼容协议调用，本地无 GPU 要求；维护方提供企业落地咨询渠道。
+面向企业的数字员工构建与运行平台，通过 Employee → Workflow/SOP → Skill → Connector → Tool 五层能力模型，将大模型编排为可承担客服、销售、数据分析、HR 等岗位的数字员工。关键机制包括 SKILL.md 技能规程播种、StateGraph 状态机固化流程、HITL 人工审批、跨会话长期记忆、超长对话自动压缩与全链路 Trace。后端 FastAPI + PostgreSQL，前端 Vue，另提供桌面工作区与 10 种 IM 渠道接入。
 
 ## 筛选速览
 
@@ -20,25 +20,27 @@
 
 ## 能力要点
 
-- 五层能力模型（Employee/Workflow/SOP/Skill/Connector/Tool）与页面化配置
-- HITL 审批节点、SQL AST 只读校验与工具白名单等多层护栏
-- MCP 连接器生态与 /mcp/agent 第三方客户端入站网关
-- 飞书/钉钉/企业微信/QQ/Telegram 等 10 种 IM 原生接入
+- 五层能力模型：员工配置编译为可运行 agent（create_deep_agent）
+- HITL 审批、SQL AST 只读校验、工具白名单等多层护栏
+- 跨会话长期记忆按 (user_id, employee_id) 落盘隔离
+- 10 种 IM 原生接入与 MCP 连接器/入站网关
 
 ## 适用场景
 
-- 把售前客服、客户经理等岗位流程固化为数字员工运行
-- 企业经营与保险数据分析，输出 HTML 报告看板
-- 企业内部多平台 IM 机器人统一接入并绑定员工
-- 把数字员工开放给 Claude Code、Cursor 等第三方 MCP 客户端调用
+- 把售前客服、HR、经营分析等岗位流程固化为可审批的数字员工
+- 为企业知识库搭建带来源溯源与本体管理的检索体系
+- 通过飞书/钉钉/企微等 IM 渠道部署员工机器人
+- 开放 MCP 网关让 Claude Code、Cursor 调用企业数字员工
 
 ## 场景标签
 
-`工作流自动化` `数据分析` `Agent 记忆` `聊天机器人` · 领域:Agent 开发
+`Agent 框架` `Agent 记忆` `RAG` `工作流自动化` · 领域:Agent 开发
 
 ## 证据(README 行号)
 
 > L12: UniEmployee 是一套面向企业的**数字员工构建与运行平台**：把专业员工的工作经验、业务流程和判断标准，固化为可随时上岗、可配置、可审批、可观测的 AI 数字员工。通过 **Employee → Workflow/SOP
+> L160: 编译期 `compiler.compile_agent()` 读取 catalog 中的员工配置，按需装配工具与连接器、拼接 system_prompt，最终经 `create_deep_agent()` 生成可运行 agent
+> L24: - 🔐 **HITL + 多层安全护栏**：高风险动作触发流程中途中断，等待人工批准后自动继续；敏感词、工具白名单、内置文件/命令工具裁剪、SQL 只读校验和审计日志共同限制越权执行。
 
 ## 星数曲线
 
@@ -54,4 +56,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-26 · 置信度 high · 依据 README sha `ce150ea43cda` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-27 · 置信度 mid · 依据 README sha `190daa6b962b` · [字段定义](../../DATASET.md)*

@@ -1,6 +1,6 @@
 # pungme/superagent-desktop
 
-⭐ 41 · TypeScript · MIT · 推送 2026-12-26 · [GitHub](https://github.com/pungme/superagent-desktop) · [官网](https://superagent.computer) · 组织维护
+⭐ 41 · TypeScript · MIT · 推送 2026-12-27 · [GitHub](https://github.com/pungme/superagent-desktop) · [官网](https://superagent.computer) · 组织维护
 
 **运行 Claude Code/Codex 的 Mac/Windows 多 agent 桌面客户端**
 

@@ -1,10 +1,10 @@
 # brycewang-stanford/Auto-Empirical-Research-Skills
 
-⭐ 5,698 · Stata · NOASSERTION · 推送 2026-12-25 · [GitHub](https://github.com/brycewang-stanford/Auto-Empirical-Research-Skills) · [官网](https://copaper.ai) · 组织维护 · 中文 README
+⭐ 5,706 · Stata · NOASSERTION · 推送 2026-12-27 · [GitHub](https://github.com/brycewang-stanford/Auto-Empirical-Research-Skills) · [官网](https://copaper.ai) · 组织维护 · 中文 README
 
-**面向实证社会科学研究者的 AI 智能体技能库**
+**面向实证社会科学研究的 AI 智能体技能库（79 合集、1,152 skill）**
 
-收录 79 个合集、1,152 个 skill，覆盖选题、文献综述、数据获取、识别策略、估计、稳健性检验、表格图形、写作与投稿九个研究阶段；少量自研旗舰合集加经安全审计的社区合集（上游快照形式收录并保留许可证信息）。旗舰流程配有数值基准与行为评测检验，并提供 Claude Code 插件市场、手动复制、智能体代装三种安装方式，计算后端为同团队的 Python 库 StatsPAI。README 明确检验是必要而非充分条件。
+面向实证社会科学研究的智能体技能库，收录 79 个合集、1,152 个 skill，覆盖选题、文献综述、数据获取、识别策略、估计、稳健性检验、表格图形、写作与投稿等环节。自研旗舰 skill 配数值基准与行为评测（每次运行从原始数据重算标准答案）；社区合集以快照形式收录并附来源与许可证审计。主计算后端为同团队的 StatsPAI Python 库，不依赖 Stata/R 运行环境。安装方式包括 Claude Code 插件市场、由智能体代装与手动复制。
 
 ## 筛选速览
 
@@ -13,33 +13,34 @@
 | AI 角色 | `ai-knowledge` | 知识聚合/清单类 |
 | 许可风险 | `none` | NOASSERTION |
 | 部署形态 | `library` | 以包/库形式分发 |
-| 模型依赖 | — | README 未给出锁定关系 |
+| 模型依赖 | locked-api |  |
 | 硬件要求 | — | 无带数字的原话,不猜 |
 | 安装摩擦 | `low` | 无编译、无系统依赖或容器化 |
 | 成熟度 | — | 结构信号不足 |
 
 ## 能力要点
 
-- 79 个合集、1,152 个 skill 按九个研究阶段组织
-- 19 项数值基准任务每次运行时从原始数据重新计算标准答案
-- 52 个合集完成系统性安全审计（52/52）
-- 自研因果推断引擎 StatsPAI 覆盖 DID、RD、IV、SCM、DML 等方法且不依赖 Stata/R
+- 79 个合集、1,152 个 skill，按九个研究阶段组织
+- 19 项数值基准 + 43 个行为评测场景，标准答案每次从原始数据重算
+- Paper-WorkFlow 元编排器串联九阶段为可续跑的端到端流程
+- 以 StatsPAI 为主要计算后端，覆盖 DID/RD/IV/SCM/DML 等方法
 
 ## 适用场景
 
-- 给 Claude Code 或 Codex 装上社科实证研究技能
-- 端到端跑一篇计量论文的选题到投稿流程
-- 查找某个因果推断方法或文献综述工作流的现成 skill
+- 用自然语言让智能体完成从数据清洗到投稿初稿的完整实证分析
+- 经济学/政治学论文的因果推断与稳健性检验
+- 文献综述与 PRISMA 流程的技能化执行
+- 学术写作去 AI 腔修订与数字引用保真核对
 
 ## 场景标签
 
-`模型评测` `精选清单` `科研工具` · 领域:评测与运维
+`精选清单` `科研工具` · 领域:学习与行业
 
 ## 证据(README 行号)
 
 > L28: AERS 是一个面向实证社会科学研究的 AI 智能体技能（agent skills）库，目前收录 79 个合集、共 1,152 个 skill（以 `catalog/skills.json` 为准），覆盖选题、文献综述、数据获取、
 > L30: 本库由两部分构成：其一，由 Stanford REAP × StatsPAI 团队开发的少量自研旗舰 skill，用于执行从数据清洗到投稿初稿的完整实证分析流程；其二，经过安全审计、按研究阶段组织的社区 skill 合集，均以上游
-> L182: 本库共收录 **79 个合集、1,152 个 skill**，编号 `00`–`75` 连续，全部内容均收录于本仓库，并由 `catalog/skills.json` 跟踪。
+> L193: 本库共收录 **79 个合集、1,152 个 skill**，编号 `00`–`75` 连续，全部内容均收录于本仓库，并由 `catalog/skills.json` 跟踪。
 
 ## 星数曲线
 
@@ -55,4 +56,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-26 · 置信度 high · 依据 README sha `2e5faf7d5bc3` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-27 · 置信度 high · 依据 README sha `b469fcb7e7a3` · [字段定义](../../DATASET.md)*

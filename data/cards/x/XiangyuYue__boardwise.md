@@ -1,6 +1,6 @@
 # XiangyuYue/boardwise
 
-⭐ 19 · Python · MIT · 推送 2026-12-25 · [GitHub](https://github.com/XiangyuYue/boardwise) · 个人维护 · 中文 README
+⭐ 19 · Python · MIT · 推送 2026-12-27 · [GitHub](https://github.com/XiangyuYue/boardwise) · 个人维护 · 中文 README
 
 **面向 EasyEDA Pro/KiCad 的本地 AI 助手框架，做原理图与 PCB 审查**
 

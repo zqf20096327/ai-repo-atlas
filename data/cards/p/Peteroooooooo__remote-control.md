@@ -1,10 +1,10 @@
 # Peteroooooooo/remote-control
 
-⭐ 893 · Rust · AGPL-3.0 · 推送 2026-12-26 · [GitHub](https://github.com/Peteroooooooo/remote-control) · 个人维护 · 中文 README
+⭐ 970 · Rust · AGPL-3.0 · 推送 2026-12-27 · [GitHub](https://github.com/Peteroooooooo/remote-control) · 个人维护 · 中文 README
 
-**免账号跨平台远控工具：桌面互控、终端与 AI Agent 操控**
+**免账号跨平台远程桌面与终端控制工具，内置 AI Agent 集成**
 
-基于 Rust 与 iroh 的远程控制工具，覆盖 Windows/macOS/Linux 桌面互控与 Android/iOS/HarmonyOS NEXT 主控，提供远程桌面（最高 4K 144fps）、远程终端、双向文件传输、隐私屏、虚拟屏、Xbox 手柄直通与虚拟键鼠。连接基于 QUIC + BBRv3 端到端加密，默认 P2P 直连，内置 EasyTier 组网并支持 Docker 部署自建 rc-relay 中转。免账号，提供安装包下载。AI 部分：一键安装 Skill 使 Claude Code / Codex 能远程看屏并操控桌面 UI 或跑命令；Linux 不支持 AI 图形操控。
+基于 Rust 与 iroh 的远程控制工具，覆盖 Windows/macOS/Linux 桌面互控、Android/iOS/HarmonyOS NEXT 作主控，支持 4K 144fps 视频流、双向文件传输、虚拟屏、隐私屏、Xbox 手柄直通与虚拟键鼠。连接采用 QUIC+BBRv3 端到端加密，直连不通时可启用内置 EasyTier 组网或自建 rc-relay 中转。免注册、扫码配对，Windows 单文件即用。内置 CLI 支持 AI Skill 一键安装，使 Claude Code/Codex 可远程截屏、操控界面、跑命令与传文件。大版本迭代不保证向后兼容。
 
 ## 筛选速览
 
@@ -20,27 +20,26 @@
 
 ## 能力要点
 
-- Windows/macOS/Linux 三端互控，移动端三平台可作主控
-- 原生 AI Agent 集成：Claude Code / Codex 一键装 Skill 后远程操控桌面 UI 与终端
-- QUIC+BBRv3 加密直连，内置 EasyTier 组网，支持自建 rc-relay 中转
-- 原生 CLI 覆盖截屏、窗口识别、UI 操控、远程执行与传文件
+- Windows/macOS/Linux 三端互控，移动端作主控，免账号扫码配对
+- 内置 EasyTier 组网与自建 rc-relay 中转，QUIC+BBRv3 加密
+- 一键安装 AI Skill，Claude Code/Codex 可远程看屏操控桌面
+- 原生 CLI 覆盖截屏、窗口查找、界面操控、终端与文件传输
 
 ## 适用场景
 
-- 跨平台远程办公与电脑互控，无需注册账号
-- 让 AI Agent 代为操作无命令行的图形软件
-- 公司/校园网等复杂网络下通过组网或自建中转保持连接
-- 多台 Windows 电脑的批量装机与远程运维
+- 异地控制家里或公司的 Windows/macOS/Linux 电脑
+- 用手机或平板当触控板和手柄操控电脑
+- 通过 Claude Code 让 AI 跨电脑执行命令和操作软件
+- 自建中转实现复杂网络环境下的远程连接
 
 ## 场景标签
 
-`GUI 自动化` · 领域:效率与自动化
+ · 领域:远程桌面/远程访问工具
 
 ## 证据(README 行号)
 
-> L14:  开源、免账号的跨平台远程桌面、终端与 AI Agent 控制工具
-> L34: - **原生 AI Agent 与命令行**：一键装好 Skill，让 Claude Code / Codex 直接**像人一样看屏幕操控桌面软件**（Win / macOS），或**远程跑命令、传文件**（三端桌面通用）。
-> L127: 主控端打开 **「设置 → AI 集成 → 配置 AI Skills → 安装」**，Claude Code / Codex 就能直接跨电脑干活，主要分两块：
+> L12:  开源、免账号的跨平台远程桌面、终端与 AI Agent 控制工具
+> L32: - **原生 AI Agent 与命令行**：一键安装 Skill，让 Claude Code / Codex 直接**看屏幕操控桌面软件**（Win / macOS）或**远程跑命令、传文件**（三端通用）。
 
 ## 星数曲线
 
@@ -56,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-26 · 置信度 high · 依据 README sha `f3ad93e34b60` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-27 · 置信度 high · 依据 README sha `f7618012dea6` · [字段定义](../../DATASET.md)*

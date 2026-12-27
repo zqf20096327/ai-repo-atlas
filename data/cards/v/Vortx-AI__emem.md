@@ -1,6 +1,6 @@
 # Vortx-AI/emem
 
-⭐ 92 · Rust · Apache-2.0 · 推送 2026-12-25 · [GitHub](https://github.com/Vortx-AI/emem) · [官网](https://emem.dev/) · 组织维护
+⭐ 93 · Rust · Apache-2.0 · 推送 2026-12-27 · [GitHub](https://github.com/Vortx-AI/emem) · [官网](https://emem.dev/) · 组织维护
 
 **给 AI agent 提供物理世界可验证记忆的 MCP 服务器与 API**
 

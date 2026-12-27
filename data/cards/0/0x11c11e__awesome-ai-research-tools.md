@@ -1,6 +1,6 @@
 # 0x11c11e/awesome-ai-research-tools
 
-⭐ 97 · CC0-1.0 · 推送 2026-12-23 · [GitHub](https://github.com/0x11c11e/awesome-ai-research-tools) · 个人维护
+⭐ 98 · CC0-1.0 · 推送 2026-12-23 · [GitHub](https://github.com/0x11c11e/awesome-ai-research-tools) · 个人维护
 
 **面向科研人员的 AI 科研工具策展清单**
 

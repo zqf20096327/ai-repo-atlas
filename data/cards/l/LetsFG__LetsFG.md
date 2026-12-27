@@ -1,6 +1,6 @@
 # LetsFG/LetsFG
 
-⭐ 2,351 · Python · NOASSERTION · 推送 2026-12-22 · [GitHub](https://github.com/LetsFG/LetsFG) · [官网](https://letsfg.co) · 组织维护
+⭐ 2,353 · Python · NOASSERTION · 推送 2026-12-27 · [GitHub](https://github.com/LetsFG/LetsFG) · [官网](https://letsfg.co) · 组织维护
 
 **供 AI agent 搜索并代订机票酒店的 MCP 服务与 API**
 

@@ -1,6 +1,6 @@
 # infercrane/infercrane
 
-⭐ 333 · Go · Apache-2.0 · 推送 2026-12-20 · [GitHub](https://github.com/infercrane/infercrane) · [官网](https://infercrane.com/) · 组织维护
+⭐ 333 · Go · Apache-2.0 · 推送 2026-12-27 · [GitHub](https://github.com/infercrane/infercrane) · [官网](https://infercrane.com/) · 组织维护
 
 **面向开发者的开源自托管 LLM 推理优化与验证平台**
 

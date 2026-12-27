@@ -1,6 +1,6 @@
 # wangtao94/felo
 
-⭐ 3 · Rust · NOASSERTION · 推送 2026-12-24 · [GitHub](https://github.com/wangtao94/felo) · 个人维护 · 中文 README
+⭐ 3 · Rust · NOASSERTION · 推送 2026-12-27 · [GitHub](https://github.com/wangtao94/felo) · 个人维护 · 中文 README
 
 **可嵌入的 Rust 编码 Agent 核心循环库，供集成到自有产品**
 

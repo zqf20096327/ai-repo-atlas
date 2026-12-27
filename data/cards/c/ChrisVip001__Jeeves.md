@@ -1,6 +1,6 @@
 # ChrisVip001/Jeeves
 
-⭐ 96 · Rust · MIT · 推送 2026-12-25 · [GitHub](https://github.com/ChrisVip001/Jeeves) · [官网](https://github.com/ChrisVip001/Jeeves/releases) · 个人维护 · 中文 README
+⭐ 96 · Rust · MIT · 推送 2026-12-27 · [GitHub](https://github.com/ChrisVip001/Jeeves) · [官网](https://github.com/ChrisVip001/Jeeves/releases) · 个人维护 · 中文 README
 
 **Rust 引擎驱动的本地 agent 工作台：运行、审批与验证**
 

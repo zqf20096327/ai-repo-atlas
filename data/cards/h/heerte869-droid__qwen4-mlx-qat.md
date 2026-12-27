@@ -1,6 +1,6 @@
 # heerte869-droid/qwen4-mlx-qat
 
-⭐ 4 · Python · NOASSERTION · 推送 2026-12-08 · [GitHub](https://github.com/heerte869-droid/qwen4-mlx-qat) · [官网](https://huggingface.co/Bill09219/Qwen4-35B-A3B-QAT-5.2bit-MLX) · 个人维护
+⭐ 4 · Python · NOASSERTION · 推送 2026-12-27 · [GitHub](https://github.com/heerte869-droid/qwen4-mlx-qat) · [官网](https://huggingface.co/Bill09219/Qwen4-35B-A3B-QAT-5.2bit-MLX) · 个人维护
 
 **面向 Mac 用户的 Qwen4-35B-A3B MLX 量化审计与启动工具包**
 

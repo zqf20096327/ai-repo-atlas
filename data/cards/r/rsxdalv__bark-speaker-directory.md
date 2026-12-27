@@ -1,6 +1,6 @@
 # rsxdalv/bark-speaker-directory
 
-⭐ 49 · TypeScript · MIT · 推送 2026-07-06 · [GitHub](https://github.com/rsxdalv/bark-speaker-directory) · [官网](https://rsxdalv.github.io/bark-speaker-directory/) · 个人维护
+⭐ 50 · TypeScript · MIT · 推送 2026-07-06 · [GitHub](https://github.com/rsxdalv/bark-speaker-directory) · [官网](https://rsxdalv.github.io/bark-speaker-directory/) · 个人维护
 
 **Bark TTS 语音提示词共享目录网站，含预览音频库**
 

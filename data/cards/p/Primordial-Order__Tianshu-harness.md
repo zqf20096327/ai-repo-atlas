@@ -1,6 +1,6 @@
 # Primordial-Order/Tianshu-harness
 
-⭐ 1,431 · TypeScript · Apache-2.0 · 推送 2026-12-26 · [GitHub](https://github.com/Primordial-Order/Tianshu-harness) · [官网](https://tianshuharness.com/) · 组织维护 · 中文 README
+⭐ 1,430 · TypeScript · Apache-2.0 · 推送 2026-12-26 · [GitHub](https://github.com/Primordial-Order/Tianshu-harness) · [官网](https://tianshuharness.com/) · 组织维护 · 中文 README
 
 **面向开发者的终端编程智能体运行时（CVM 监督）**
 

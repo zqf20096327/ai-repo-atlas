@@ -1,6 +1,6 @@
 # nguyenhoanrv/twinlex-pdf
 
-⭐ 5 · TypeScript · AGPL-3.0 · 推送 2026-12-26 · [GitHub](https://github.com/nguyenhoanrv/twinlex-pdf) · 个人维护
+⭐ 5 · TypeScript · AGPL-3.0 · 推送 2026-12-27 · [GitHub](https://github.com/nguyenhoanrv/twinlex-pdf) · 个人维护
 
 **供越南语读者将英日 PDF 排版保留式翻译阅读的桌面应用**
 

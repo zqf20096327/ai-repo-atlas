@@ -1,6 +1,6 @@
 # nitin33singh/shippanda
 
-⭐ 3 · TypeScript · MIT · 推送 2026-12-14 · [GitHub](https://github.com/nitin33singh/shippanda) · [官网](https://www.npmjs.com/package/shippanda) · 个人维护
+⭐ 5 · TypeScript · MIT · 推送 2026-12-26 · [GitHub](https://github.com/nitin33singh/shippanda) · [官网](https://www.npmjs.com/package/shippanda) · 个人维护
 
 **校验编码 agent 完成声明并节省 token 的质量检查工具**
 

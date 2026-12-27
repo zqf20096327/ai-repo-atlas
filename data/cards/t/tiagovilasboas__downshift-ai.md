@@ -1,6 +1,6 @@
 # tiagovilasboas/downshift-ai
 
-⭐ 11 · Go · Apache-2.0 · 推送 2026-12-26 · [GitHub](https://github.com/tiagovilasboas/downshift-ai) · [官网](https://downshift-ai.app/) · 个人维护
+⭐ 11 · Go · Apache-2.0 · 推送 2026-12-27 · [GitHub](https://github.com/tiagovilasboas/downshift-ai) · [官网](https://downshift-ai.app/) · 个人维护
 
 **为 Claude Code/Codex 等编码 agent 压缩命令输出、节省 token 的 CLI**
 

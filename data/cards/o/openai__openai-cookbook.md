@@ -1,10 +1,10 @@
 # openai/openai-cookbook
 
-⭐ 78,753 · Python · MIT · 推送 2026-12-26 · [GitHub](https://github.com/openai/openai-cookbook) · [官网](https://cookbook.openai.com) · 组织维护
+⭐ 78,778 · Python · MIT · 推送 2026-12-27 · [GitHub](https://github.com/openai/openai-cookbook) · [官网](https://cookbook.openai.com) · 组织维护
 
-**面向 OpenAI API 用户的可运行示例与指南集**
+**面向开发者的 OpenAI API 可运行示例与指南合集**
 
-OpenAI 官方 Cookbook 仓库，为 OpenAI API 提供可运行的示例与指南，覆盖客户支持路由等场景。多数示例使用 Python，其概念可迁移到其他语言。每个示例自行声明依赖与需要 API key 的实跑步骤；仓库用 uv 管理 Python 环境与运行命令，配套 Ruff 做代码检查、ty 做类型检查。另有归档区存放历史示例，标注可能使用过时的模型、API 或依赖。MIT 许可。
+OpenAI Cookbook 为使用 OpenAI API 构建的开发者提供可运行示例与指南，多数示例使用 Python，概念可迁移到其他语言。仓库根目录通过 uv 运行示例，部分示例无需 API key 即可预览请求内容；涉及真实 API 调用时需创建 API key 并设置 OPENAI_API_KEY 环境变量。每个示例自带依赖说明与实机步骤说明，另含归档的历史示例区（可能使用过时模型与依赖），代码以 MIT 许可发布。
 
 ## 筛选速览
 
@@ -26,16 +26,16 @@ OpenAI 官方 Cookbook 仓库，为 OpenAI API 提供可运行的示例与指南
 
 ## 能力要点
 
-- 可运行的 OpenAI API 示例与指南集合
-- 多数示例基于 Python，概念可应用于其他语言
-- 每个示例自带依赖文档与实跑步骤说明
-- 提供归档快照与按标题查找历史食谱的注册表
+- 提供 OpenAI API 的可运行示例与指南，多数为 Python
+- 示例自带依赖与实机步骤说明，部分无需 API key 即可预览请求
+- 提供 uv 驱动的 Python 环境与 Ruff/ty 的贡献者工作流
+- 维护归档区收录历史示例，可通过快照或标题注册表查找
 
 ## 适用场景
 
-- 需要 OpenAI API 的可运行代码示例做参考
-- 按指南搭建客户支持路由等 API 调用流程
-- 查阅归档中的历史示例与旧版 API 用法
+- 查阅如何调用 OpenAI API 各端点的示例代码
+- 按仓库根目录一键运行示例并查看请求体结构
+- 查找历史版本的示例代码或归档配方
 
 ## 场景标签
 
@@ -43,9 +43,8 @@ OpenAI 官方 Cookbook 仓库，为 OpenAI API 提供可运行的示例与指南
 
 ## 证据(README 行号)
 
-> L9: The OpenAI Cookbook offers runnable examples and guides for the OpenAI API. Most examples use Python, and you can ap
+> L9: The OpenAI Cookbook offers runnable examples and guides for developers building with the OpenAI API. Most examples u
 > L11: ## Run a Python example
-> L27: Browse the Cookbook archive for historical examples. They may use outdated models, APIs, or dependencies.
 
 ## 星数曲线
 
@@ -61,4 +60,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-26 · 置信度 high · 依据 README sha `15cd806cf58f` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-27 · 置信度 high · 依据 README sha `745da173a0f7` · [字段定义](../../DATASET.md)*

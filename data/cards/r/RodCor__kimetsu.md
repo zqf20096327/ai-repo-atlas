@@ -1,6 +1,6 @@
 # RodCor/kimetsu
 
-⭐ 17 · Rust · Apache-2.0 · 推送 2026-12-26 · [GitHub](https://github.com/RodCor/kimetsu) · 个人维护
+⭐ 17 · Rust · Apache-2.0 · 推送 2026-12-27 · [GitHub](https://github.com/RodCor/kimetsu) · 个人维护
 
 **给 Claude Code/Codex 等编码 agent 提供本地持久记忆的旁路工具**
 

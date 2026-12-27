@@ -1,6 +1,6 @@
 # Anton-Barinov/TropaTT
 
-⭐ 30 · PHP · AGPL-3.0 · 推送 2026-12-20 · [GitHub](https://github.com/Anton-Barinov/TropaTT) · [官网](https://tropatt.com) · 个人维护 · 中文 README
+⭐ 30 · PHP · AGPL-3.0 · 推送 2026-12-27 · [GitHub](https://github.com/Anton-Barinov/TropaTT) · [官网](https://tropatt.com) · 个人维护 · 中文 README
 
 **自托管 CRM/项目管理平台：为 AI agent 提供工作后端**
 

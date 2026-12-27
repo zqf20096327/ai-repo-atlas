@@ -1,6 +1,6 @@
 # mubai0122/baicodex
 
-⭐ 37 · Kotlin · AGPL-3.0 · 推送 2026-12-25 · [GitHub](https://github.com/mubai0122/baicodex) · [官网](https://agent.ai.baiccb.cn) · 个人维护 · 中文 README
+⭐ 40 · Kotlin · AGPL-3.0 · 推送 2026-12-25 · [GitHub](https://github.com/mubai0122/baicodex) · [官网](https://agent.ai.baiccb.cn) · 个人维护 · 中文 README
 
 **Android 全能 Agent：本机执行命令、操作屏幕、本地推理**
 

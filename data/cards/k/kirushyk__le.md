@@ -1,6 +1,6 @@
 # kirushyk/le
 
-⭐ 26 · C · MIT · 推送 2026-12-23 · [GitHub](https://github.com/kirushyk/le) · 个人维护
+⭐ 26 · C · MIT · 推送 2026-12-26 · [GitHub](https://github.com/kirushyk/le) · 个人维护
 
 **纯 C 编写的底层机器学习库，含 MLP/SVM 等模型**
 

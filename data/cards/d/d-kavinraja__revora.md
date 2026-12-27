@@ -1,6 +1,6 @@
 # d-kavinraja/revora
 
-⭐ 141 · Python · MIT · 推送 2026-12-26 · [GitHub](https://github.com/d-kavinraja/revora) · [官网](https://revora-pr.vercel.app/) · 个人维护
+⭐ 142 · Python · MIT · 推送 2026-12-26 · [GitHub](https://github.com/d-kavinraja/revora) · [官网](https://revora-pr.vercel.app/) · 个人维护
 
 **自托管 AI 代码审查平台：全仓库索引后审查 PR**
 

@@ -1,6 +1,6 @@
 # kn0sys/valentinus
 
-⭐ 18 · Rust · Apache-2.0 · 推送 2026-08-17 · [GitHub](https://github.com/kn0sys/valentinus) · [官网](https://docs.rs/valentinus) · 个人维护
+⭐ 19 · Rust · Apache-2.0 · 推送 2026-08-17 · [GitHub](https://github.com/kn0sys/valentinus) · [官网](https://docs.rs/valentinus) · 个人维护
 
 **嵌入 LMDB 的线程安全向量数据库，支持 ONNX 模型推理**
 

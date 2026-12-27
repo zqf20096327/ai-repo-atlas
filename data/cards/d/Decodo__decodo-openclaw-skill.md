@@ -1,6 +1,6 @@
 # Decodo/decodo-openclaw-skill
 
-⭐ 153 · Python · 推送 2026-11-25 · [GitHub](https://github.com/Decodo/decodo-openclaw-skill) · [官网](https://decodo.com) · 组织维护
+⭐ 152 · Python · 推送 2026-11-25 · [GitHub](https://github.com/Decodo/decodo-openclaw-skill) · [官网](https://decodo.com) · 组织维护
 
 **为 OpenClaw AI agent 提供网页抓取工具的技能包**
 

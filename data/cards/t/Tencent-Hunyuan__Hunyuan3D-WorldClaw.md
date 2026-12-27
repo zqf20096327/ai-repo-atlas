@@ -1,10 +1,10 @@
 # Tencent-Hunyuan/Hunyuan3D-WorldClaw
 
-⭐ 1,507 · 推送 2026-08-13 · [GitHub](https://github.com/Tencent-Hunyuan/Hunyuan3D-WorldClaw) · [官网](https://tencent-hunyuan.github.io/Hunyuan3D-WorldClaw/) · 组织维护 · 中文 README
+⭐ 1,508 · 推送 2026-12-27 · [GitHub](https://github.com/Tencent-Hunyuan/Hunyuan3D-WorldClaw) · [官网](https://tencent-hunyuan.github.io/Hunyuan3D-WorldClaw/) · 组织维护
 
-**腾讯混元的大规模 3D 开放世界智能体生成研究（论文发布）**
+**面向开发者的交互式 3D 世界生成流水线**
 
-WorldClaw 是腾讯混元团队的研究项目，主题为 Agentic 3D 开放世界生成（at scale）。当前仓库仅发布 arXiv 论文链接、项目主页、Hugging Face 论文页与引用信息，尚未提供代码、模型权重或安装运行说明。给关注 3D 生成与开放世界构建研究的人员查阅论文与跟进后续发布使用。
+腾讯混元 Hunyuan3D 团队发布的 WorldClaw 2.0 项目，README 以项目页、论文与演示链接为主体，说明其流程覆盖世界脚本、场景生成、角色动画与物理模拟。README 未提供安装命令、使用说明或依赖清单，可见内容为新闻动态、方法概述与引用条目，另有 WorldClaw 1.0 文档链接。
 
 ## 筛选速览
 
@@ -20,23 +20,24 @@ WorldClaw 是腾讯混元团队的研究项目，主题为 Agentic 3D 开放世�
 
 ## 能力要点
 
-- 研究主题为 Agentic 3D 开放世界大规模生成
-- 提供 arXiv 论文与项目主页链接
-- 由腾讯混元团队维护并给出 BibTeX 引用条目
+- 提供 arXiv 论文、项目页与演示链接
+- 流程覆盖世界脚本、场景生成、角色动画与物理模拟
+- 保留 WorldClaw 1.0 历史文档入口
 
 ## 适用场景
 
-- 查阅 3D 开放世界智能体生成的论文方法
-- 跟进该项目的后续代码与发布动态
+- 了解 WorldClaw 2.0 的方法与流水线构成
+- 查阅论文引用条目以进行学术引用
+- 访问项目页查看演示
 
 ## 场景标签
 
- · 领域:3D 生成/研究
+ · 领域:3D 内容生成
 
 ## 证据(README 行号)
 
-> L1: # WorldClaw: Agentic 3D Open-world Generation at Scale
-> L22:   title={WorldClaw: Agentic 3D Open-World Generation at Scale},
+> L2:  Agentic&nbsp;Generation&nbsp;of Interactive&nbsp;3D&nbsp;Worlds
+> L29:  WorldClaw 2.0 pipeline for world scripting, scene generation, character animation, and physical simulation
 
 ## 星数曲线
 
@@ -52,4 +53,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-10-21 · 置信度 low · 依据 README sha `e01303fbba8b` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-27 · 置信度 mid · 依据 README sha `837699f9d79b` · [字段定义](../../DATASET.md)*

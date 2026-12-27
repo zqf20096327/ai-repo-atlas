@@ -1,6 +1,6 @@
 # Zhengyuuuui/workbuddy2api
 
-⭐ 35 · Python · NOASSERTION · 推送 2026-12-23 · [GitHub](https://github.com/Zhengyuuuui/workbuddy2api) · 个人维护 · 中文 README
+⭐ 35 · Python · NOASSERTION · 推送 2026-12-27 · [GitHub](https://github.com/Zhengyuuuui/workbuddy2api) · 个人维护 · 中文 README
 
 **将 CodeBuddy/WorkBuddy 接口转为 OpenAI/Anthropic/Responses 协议的本地网关**
 

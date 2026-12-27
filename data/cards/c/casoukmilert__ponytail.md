@@ -1,6 +1,6 @@
 # casoukmilert/ponytail
 
-⭐ 314 · Python · NOASSERTION · 推送 2026-12-25 · [GitHub](https://github.com/casoukmilert/ponytail) · [官网](https://casoukmilert.github.io/ponytail/) · 个人维护
+⭐ 314 · Python · NOASSERTION · 推送 2026-12-27 · [GitHub](https://github.com/casoukmilert/ponytail) · [官网](https://casoukmilert.github.io/ponytail/) · 个人维护
 
 **让编码 Agent 精简输出的提示词与 JS 技能包**
 

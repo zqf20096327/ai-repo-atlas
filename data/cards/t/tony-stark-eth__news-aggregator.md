@@ -1,6 +1,6 @@
 # tony-stark-eth/news-aggregator
 
-⭐ 18 · PHP · MIT · 推送 2026-12-19 · [GitHub](https://github.com/tony-stark-eth/news-aggregator) · 个人维护
+⭐ 18 · PHP · MIT · 推送 2026-12-26 · [GitHub](https://github.com/tony-stark-eth/news-aggregator) · 个人维护
 
 **自托管 AI 增强 RSS/Atom 聚合阅读器，含摘要分类**
 

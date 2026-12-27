@@ -1,6 +1,6 @@
 # NeuroSkill-com/skill
 
-⭐ 111 · Rust · GPL-3.0 · 推送 2026-12-26 · [GitHub](https://github.com/NeuroSkill-com/skill) · [官网](https://neuroskill.com) · 个人维护
+⭐ 111 · Rust · GPL-3.0 · 推送 2026-12-27 · [GitHub](https://github.com/NeuroSkill-com/skill) · [官网](https://neuroskill.com) · 个人维护
 
 **本地运行的脑电/BCI 研究桌面应用：采集、可视化与建模**
 

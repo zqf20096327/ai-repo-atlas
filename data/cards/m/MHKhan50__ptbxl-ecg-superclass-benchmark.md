@@ -1,6 +1,6 @@
 # MHKhan50/ptbxl-ecg-superclass-benchmark
 
-⭐ 7 · Python · NOASSERTION · 推送 2026-12-25 · [GitHub](https://github.com/MHKhan50/ptbxl-ecg-superclass-benchmark) · 个人维护
+⭐ 9 · Python · NOASSERTION · 推送 2026-12-25 · [GitHub](https://github.com/MHKhan50/ptbxl-ecg-superclass-benchmark) · 个人维护
 
 **PTB-XL 心电五超类多标签分类的 1D CNN/ResNet 基线基准**
 

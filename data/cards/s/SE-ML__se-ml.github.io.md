@@ -1,6 +1,6 @@
 # SE-ML/se-ml.github.io
 
-⭐ 17 · Python · MIT · 推送 2026-12-22 · [GitHub](https://github.com/SE-ML/se-ml.github.io) · [官网](https://se-ml.github.io) · 组织维护
+⭐ 17 · HTML · MIT · 推送 2026-12-27 · [GitHub](https://github.com/SE-ML/se-ml.github.io) · [官网](https://se-ml.github.io) · 组织维护
 
 **机器学习软件工程知识站点：实践、模式与文章汇编**
 

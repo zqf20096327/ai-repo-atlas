@@ -1,6 +1,6 @@
 # Kymora-org/Kymora
 
-⭐ 10 · Python · MIT · 推送 2026-12-26 · [GitHub](https://github.com/Kymora-org/Kymora) · [官网](https://landing-drab-six-14.vercel.app) · 个人维护
+⭐ 10 · Python · MIT · 推送 2026-12-27 · [GitHub](https://github.com/Kymora-org/Kymora) · [官网](https://landing-drab-six-14.vercel.app) · 个人维护
 
 **面向数据科学者的 Rust 加速时序特征提取库**
 

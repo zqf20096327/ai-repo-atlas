@@ -1,10 +1,10 @@
 # BitterSecurity/Decepticon
 
-⭐ 24,298 · Python · Apache-2.0 · 推送 2026-12-26 · [GitHub](https://github.com/BitterSecurity/Decepticon) · [官网](https://decepticon.red) · 组织维护
+⭐ 25,796 · Python · Apache-2.0 · 推送 2026-12-27 · [GitHub](https://github.com/BitterSecurity/Decepticon) · [官网](https://decepticon.red) · 组织维护
 
-**给红队/安全团队的自主渗透测试 AI Agent**
+**给红队人员的自主渗透测试 AI Agent**
 
-Decepticon 是一个自主红队 Agent：读取经操作员批准的目标与 RoE（交战规则），按杀伤链阶段组织 16 个专业 agent 执行侦察、利用、提权、横向移动、C2 等攻击链。所有命令在专用 Kali Linux 沙箱（sandbox-net）内持久 tmux 会话中运行，与管理平面隔离；默认启动栈包含 LiteLLM、PostgreSQL、Neo4j、LangGraph 等服务，BloodHound CE、Sliver C2 等按需启动。以 CLI+Docker Compose 形式分发，另提供 pip SDK 与 MCP server 接入 Claude Code/Codex；桌面与移动端未发布，Rust 运行时为源码预览。README 报告 XBOW 基准 102/104 通过。
+Decepticon 是一个面向红队场景的自主 Agent，按杀伤链阶段组织 16 个专项 agent，执行侦察、利用、提权、横向移动、C2 等攻击链。所有命令在专用 Kali Linux 沙箱（sandbox-net）内经 tmux 持久会话运行，与管理层网络分离；采用 LiteLLM、PostgreSQL、Neo4j、LangGraph 组成常驻平面，专项负载按需启动。提供终端 CLI、MCP server 供 Claude Code/Codex 接入，以及 PyPI 客户端 SDK；模型经分级回退链配置。桌面应用与移动应用未发布。
 
 ## 筛选速览
 
@@ -20,17 +20,16 @@ Decepticon 是一个自主红队 Agent：读取经操作员批准的目标与 Ro
 
 ## 能力要点
 
-- 16 个按杀伤链阶段组织的专业 agent，每个目标使用独立上下文窗口
-- 所有命令在 Kali Linux 沙箱的持久 tmux 会话中运行，支持交互式工具
-- 两层网络隔离架构（管理平面 decepticon-net / 作战平面 sandbox-net）
-- 分层模型回退链，支持订阅 OAuth 与本地 Ollama
+- 16 个按杀伤链阶段组织的专项 agent，每个目标使用独立上下文窗口
+- 命令在 Kali Linux 沙箱内经 tmux 持久会话运行，支持交互式工具提示检测
+- 分级 provider 回退链：eco/max/test 三档模型配置
+- 提供 CLI、MCP server 与 pip 客户端 SDK 三种使用形式
 
 ## 适用场景
 
-- 在授权范围内让 agent 执行红队交战与攻击链
-- 把 Decepticon 作为 MCP 工具接入 Claude Code 或 Codex
-- 用 SDK 构建自己的编排器或安全产品
-- 在 CI/开发环境用 test 档低配模型做渗透流程验证
+- 在 operator 批准目标与 RoE 后执行自主红队攻击链
+- 通过 Claude Code 或 Codex 的 MCP 接入调用 Decepticon 能力
+- 基于 SDK 构建自定义编排器或研究集成
 
 ## 场景标签
 
@@ -39,8 +38,8 @@ Decepticon 是一个自主红队 Agent：读取经操作员批准的目标与 Ro
 ## 证据(README 行号)
 
 > L250: **Decepticon is a professional autonomous Red Team agent.** It executes realistic attack chains — reconnaissance, 
+> L262: **Hardened sandbox isolation.** All commands run inside a Kali Linux sandbox on a dedicated operational network (`
 > L276: 16 specialist agents organized by kill chain phase, with a fresh context window per objective — no accumulated noi
-> L292: **Tier-mapped providers**: Anthropic, OpenAI, Google Gemini, MiniMax, DeepSeek, xAI, Mistral, OpenRouter, Nvidia N
 
 ## 星数曲线
 
@@ -56,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-26 · 置信度 high · 依据 README sha `cd6653ea3a8e` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-27 · 置信度 high · 依据 README sha `d20e54ddeca0` · [字段定义](../../DATASET.md)*

@@ -1,6 +1,6 @@
 # Twigpine/openclaude
 
-⭐ 34,885 · TypeScript · NOASSERTION · 推送 2026-12-24 · [GitHub](https://github.com/Twigpine/openclaude) · [官网](https://openclaude.twigpine.com) · 个人维护
+⭐ 34,891 · TypeScript · NOASSERTION · 推送 2026-12-27 · [GitHub](https://github.com/Twigpine/openclaude) · [官网](https://openclaude.twigpine.com) · 个人维护
 
 **接多家云/本地模型的终端编码代理 CLI**
 

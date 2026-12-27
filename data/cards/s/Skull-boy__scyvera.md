@@ -1,6 +1,6 @@
 # Skull-boy/scyvera
 
-⭐ 25 · Python · MIT · 推送 2026-12-20 · [GitHub](https://github.com/Skull-boy/scyvera) · [官网](https://skull-boy.github.io/scyvera/) · 个人维护
+⭐ 25 · Python · MIT · 推送 2026-12-27 · [GitHub](https://github.com/Skull-boy/scyvera) · [官网](https://skull-boy.github.io/scyvera/) · 个人维护
 
 **AI agent 运行时治理层：声明、执行并证明 agent 权限边界**
 

@@ -1,6 +1,6 @@
 # bailuo14/StarMory
 
-⭐ 12 · Rust · GPL-3.0 · 推送 2026-12-21 · [GitHub](https://github.com/bailuo14/StarMory) · 个人维护 · 中文 README
+⭐ 13 · Rust · GPL-3.0 · 推送 2026-12-21 · [GitHub](https://github.com/bailuo14/StarMory) · 个人维护 · 中文 README
 
 **带长期记忆的 Windows 本地大模型客户端，面向角色扮演陪伴**
 

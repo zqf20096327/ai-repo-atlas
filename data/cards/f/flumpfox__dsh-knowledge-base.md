@@ -1,6 +1,6 @@
 # flumpfox/dsh-knowledge-base
 
-⭐ 3 · Python · MIT · 推送 2026-11-30 · [GitHub](https://github.com/flumpfox/dsh-knowledge-base) · 个人维护 · 中文 README
+⭐ 3 · Python · MIT · 推送 2026-12-27 · [GitHub](https://github.com/flumpfox/dsh-knowledge-base) · 个人维护 · 中文 README
 
 **为 DSH agent 从 Confluence/Jira/Obsidian/Rocket.Chat 构建本地知识库的插件**
 

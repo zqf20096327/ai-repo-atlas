@@ -1,6 +1,6 @@
 # greenfield-inc/Pane
 
-⭐ 755 · TypeScript · NOASSERTION · 推送 2026-12-26 · [GitHub](https://github.com/greenfield-inc/Pane) · [官网](https://runpane.com/) · 组织维护
+⭐ 793 · TypeScript · NOASSERTION · 推送 2026-12-27 · [GitHub](https://github.com/greenfield-inc/Pane) · [官网](https://runpane.com/) · 组织维护
 
 **为开发者在多系统上并行运行和管理多个 CLI 编码 agent**
 

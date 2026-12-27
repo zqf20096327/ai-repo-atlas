@@ -1,6 +1,6 @@
 # PLA-yi/mochi-local
 
-⭐ 23 · 推送 2026-12-21 · [GitHub](https://github.com/PLA-yi/mochi-local) · [官网](https://github.com/PLA-yi/mochi-local/releases/latest) · 个人维护 · 中文 README
+⭐ 24 · 推送 2026-12-21 · [GitHub](https://github.com/PLA-yi/mochi-local) · [官网](https://github.com/PLA-yi/mochi-local/releases/latest) · 个人维护 · 中文 README
 
 **Mac 本地 AI 自媒体创作平台：查出处、写稿、做图文和短片**
 

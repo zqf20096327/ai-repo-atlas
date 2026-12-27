@@ -1,6 +1,6 @@
 # azorng/goose.nvim
 
-⭐ 317 · Lua · Apache-2.0 · 推送 2026-12-05 · [GitHub](https://github.com/azorng/goose.nvim) · 个人维护
+⭐ 318 · Lua · Apache-2.0 · 推送 2026-12-05 · [GitHub](https://github.com/azorng/goose.nvim) · 个人维护
 
 **Neovim 用户的 goose AI agent 集成插件**
 

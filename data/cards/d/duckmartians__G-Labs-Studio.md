@@ -1,6 +1,6 @@
 # duckmartians/G-Labs-Studio
 
-⭐ 206 · 推送 2026-12-26 · [GitHub](https://github.com/duckmartians/G-Labs-Studio) · [官网](https://duckspace.net/g-labs-studio/) · 组织维护 · 中文 README
+⭐ 208 · 推送 2026-12-27 · [GitHub](https://github.com/duckmartians/G-Labs-Studio) · [官网](https://duckspace.net/g-labs-studio/) · 组织维护 · 中文 README
 
 **桌面应用：用自有账号在各 AI 平台批量生成图像与视频**
 

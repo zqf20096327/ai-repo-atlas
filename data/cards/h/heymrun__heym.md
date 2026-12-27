@@ -1,6 +1,6 @@
 # heymrun/heym
 
-⭐ 1,518 · Python · NOASSERTION · 推送 2026-12-26 · [GitHub](https://github.com/heymrun/heym) · [官网](https://heym.run) · 组织维护
+⭐ 1,544 · Python · NOASSERTION · 推送 2026-12-27 · [GitHub](https://github.com/heymrun/heym) · [官网](https://heym.run) · 组织维护
 
 **自托管 agent 系统运行时：编排、运行、观测并控制 AI 工作流**
 

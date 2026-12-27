@@ -1,6 +1,6 @@
 # open-webui/open-webui
 
-⭐ 162,175 · Svelte · NOASSERTION · 推送 2026-12-25 · [GitHub](https://github.com/open-webui/open-webui) · [官网](https://openwebui.com) · 组织维护 · 中文 README
+⭐ 162,243 · Svelte · NOASSERTION · 推送 2026-12-25 · [GitHub](https://github.com/open-webui/open-webui) · [官网](https://openwebui.com) · 组织维护 · 中文 README
 
 **自托管的多模型 AI 对话界面，支持本地与云端模型**
 

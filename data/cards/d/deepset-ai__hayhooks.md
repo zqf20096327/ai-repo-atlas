@@ -1,6 +1,6 @@
 # deepset-ai/hayhooks
 
-⭐ 159 · Python · Apache-2.0 · 推送 2026-12-11 · [GitHub](https://github.com/deepset-ai/hayhooks) · [官网](https://deepset-ai.github.io/hayhooks/) · 组织维护
+⭐ 160 · Python · Apache-2.0 · 推送 2026-12-11 · [GitHub](https://github.com/deepset-ai/hayhooks) · [官网](https://deepset-ai.github.io/hayhooks/) · 组织维护
 
 **把 Haystack 管道与 Agent 部署为 API 和 MCP 工具的服务器**
 

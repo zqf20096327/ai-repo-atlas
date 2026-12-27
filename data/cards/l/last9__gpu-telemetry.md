@@ -1,6 +1,6 @@
 # last9/gpu-telemetry
 
-⭐ 79 · Python · MIT · 推送 2026-12-21 · [GitHub](https://github.com/last9/gpu-telemetry) · [官网](https://last9.io/gpu-observability/) · 组织维护
+⭐ 79 · Python · MIT · 推送 2026-12-27 · [GitHub](https://github.com/last9/gpu-telemetry) · [官网](https://last9.io/gpu-observability/) · 组织维护
 
 **面向 GPU 集群的可观测性 agent：将硬件指标归属到具体负载**
 

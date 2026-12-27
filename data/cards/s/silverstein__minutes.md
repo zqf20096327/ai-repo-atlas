@@ -1,10 +1,10 @@
 # silverstein/minutes
 
-⭐ 1,661 · Rust · MIT · 推送 2026-12-26 · [GitHub](https://github.com/silverstein/minutes) · [官网](https://useminutes.app) · 个人维护
+⭐ 1,661 · Rust · MIT · 推送 2026-12-27 · [GitHub](https://github.com/silverstein/minutes) · [官网](https://useminutes.app) · 个人维护
 
-**本机会议录音转录工具，输出 Markdown 供 MCP 客户端查询**
+**本机转录会议与语音备忘录，供 MCP 客户端查询的本地记忆应用**
 
-本地优先的会议/通话/语音备忘录录制与转录工具，在设备上完成语音转文字，结果存为用户拥有的 Markdown 文件（~/meetings/）。提供桌面应用、60 命令的 CLI、37 工具的 MCP 服务器、Claude Code 插件（23 技能）和 TypeScript SDK 五种形态；支持实时转录面板、听写、Gemini Live 语音交互与电话语音备忘录管线。转录与说话人处理在本机运行，仅在用户授权时才把上下文发给云端助手。
+Rust 编写的本地优先会话记录应用：在本机录制并转录会议、通话、语音备忘录与口述，输出存放在 ~/meetings/ 的 Markdown+YAML 文件，供 Claude Code、Codex、Cursor 及任意 MCP 客户端通过 MCP 服务器（37 个工具）检索。转录默认本地运行（含 Parakeet 语音识别），远程批量转录与云端 AI 摘要需显式授权。提供桌面应用、60 命令的 CLI、终端驾驶舱（TUI）、Claude Code 插件（23 技能）与 TypeScript SDK。macOS 走 brew，Linux x86-64 有预构建 CLI 与源码构建。
 
 ## 筛选速览
 
@@ -20,26 +20,26 @@
 
 ## 能力要点
 
-- 设备端转录为用户拥有的 Markdown+YAML frontmatter 文件
-- MCP 服务器提供 37 个工具，任意 MCP 客户端可查询会议历史
-- 桌面应用、CLI、MCP、Claude Code 插件、SDK 多种形态
-- 敏感会议默认 restricted，音频保留本机
+- 设备端转录，输出用户自有的 Markdown+YAML 文件，兼容 Obsidian/grep
+- MCP 服务器提供 37 个工具，适配任意 MCP 客户端
+- 桌面应用 + CLI（60 命令）+ 终端 TUI + Claude Code 插件（23 技能）+ TypeScript SDK 多形态
+- 敏感会议默认 restricted，音频保留本机，云端发送需授权
 
 ## 适用场景
 
-- 把会议记录作为本地第二大脑，让 Claude Code/Cursor 检索历史
-- 在本机录制并转录通话与语音备忘录，笔记存入 Obsidian 等工具
-- 通过终端实时查看转录并让 agent 提议决策
+- 把会议记录作为本地第二大脑，让 Claude Code/Cursor 检索历史上下文
+- 在设备端转录会议与通话，音频不出本机
+- 用 minutes room 在终端里开 agent 工作房间记录实时笔记
+- 从 Granola/Otter 迁移并导入归档
 
 ## 场景标签
 
-`语音识别` `知识库管理` · 领域:知识与检索
+`知识库管理` `语音识别` · 领域:知识与检索
 
 ## 证据(README 行号)
 
 > L10: Minutes is a free, open-source conversation memory app for the AI you already use. Record and transcribe meetings, 
-> L12: Capture, transcription, and storage run locally. If you choose a cloud AI assistant or summarizer, the meeting cont
-> L154: - Transcription and speaker processing run on-device. Audio stays on your machine.
+> L12: Capture and storage run locally, and transcription is local by default. Explicitly opting in to remote batch transc
 
 ## 星数曲线
 
@@ -55,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-15 · 置信度 high · 依据 README sha `222d9852ede6` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-27 · 置信度 high · 依据 README sha `38cf9236c94c` · [字段定义](../../DATASET.md)*

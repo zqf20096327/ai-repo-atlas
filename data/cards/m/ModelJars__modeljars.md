@@ -1,6 +1,6 @@
 # ModelJars/modeljars
 
-⭐ 32 · Java · NOASSERTION · 推送 2026-12-23 · [GitHub](https://github.com/ModelJars/modeljars) · [官网](https://modeljars.org) · 组织维护
+⭐ 32 · Java · NOASSERTION · 推送 2026-12-27 · [GitHub](https://github.com/ModelJars/modeljars) · [官网](https://modeljars.org) · 组织维护
 
 **给 JVM 开发者的本地模型 marker JAR 目录与运行时**
 

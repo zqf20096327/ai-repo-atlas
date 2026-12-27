@@ -1,6 +1,6 @@
 # cyntrisec/confidential-ml-transport
 
-⭐ 11 · Rust · Apache-2.0 · 推送 2026-12-22 · [GitHub](https://github.com/cyntrisec/confidential-ml-transport) · [官网](https://cyntrisec.com/) · 个人维护
+⭐ 11 · Rust · Apache-2.0 · 推送 2026-12-27 · [GitHub](https://github.com/cyntrisec/confidential-ml-transport) · [官网](https://cyntrisec.com/) · 个人维护
 
 **为机密推理提供证明绑定加密张量传输的 Rust 库**
 

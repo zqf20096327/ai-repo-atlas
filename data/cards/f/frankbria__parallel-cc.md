@@ -1,6 +1,6 @@
 # frankbria/parallel-cc
 
-⭐ 14 · TypeScript · MIT · 推送 2026-12-22 · [GitHub](https://github.com/frankbria/parallel-cc) · 个人维护
+⭐ 14 · TypeScript · MIT · 推送 2026-12-27 · [GitHub](https://github.com/frankbria/parallel-cc) · 个人维护
 
 **协调多 Claude Code 会话并行工作的 git worktree 工具**
 

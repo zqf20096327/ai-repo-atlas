@@ -1,6 +1,6 @@
 # mherschberg/Throughstone
 
-⭐ 19 · Shell · BSD-3-Clause · 推送 2026-12-26 · [GitHub](https://github.com/mherschberg/Throughstone) · [官网](https://throughstone.org) · 个人维护
+⭐ 19 · Shell · BSD-3-Clause · 推送 2026-12-27 · [GitHub](https://github.com/mherschberg/Throughstone) · [官网](https://throughstone.org) · 个人维护
 
 **架构优先的 AI 编码智能体项目脚手架与方法论模板**
 

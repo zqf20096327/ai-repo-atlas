@@ -1,6 +1,6 @@
 # cooler333/awesome-claude-code
 
-⭐ 19 · Python · CC0-1.0 · 推送 2026-12-26 · [GitHub](https://github.com/cooler333/awesome-claude-code) · [官网](https://coolerov.com) · 个人维护
+⭐ 20 · Python · CC0-1.0 · 推送 2026-12-27 · [GitHub](https://github.com/cooler333/awesome-claude-code) · [官网](https://coolerov.com) · 个人维护
 
 **Claude Code 与 AI agent 工具的星标排行清单**
 

@@ -1,6 +1,6 @@
 # alokemajumder/Wazuh-MCP-Server
 
-⭐ 310 · Python · MIT · 推送 2026-12-25 · [GitHub](https://github.com/alokemajumder/Wazuh-MCP-Server) · [官网](https://wazuhmcp.alokemajumder.com) · 个人维护
+⭐ 311 · Python · MIT · 推送 2026-12-27 · [GitHub](https://github.com/alokemajumder/Wazuh-MCP-Server) · [官网](https://wazuhmcp.alokemajumder.com) · 个人维护
 
 **让 AI Agent 查询 Wazuh SIEM 并执行安全响应的 MCP 服务器**
 

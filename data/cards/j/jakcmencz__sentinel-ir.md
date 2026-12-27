@@ -1,6 +1,6 @@
 # jakcmencz/sentinel-ir
 
-⭐ 29 · JavaScript · Apache-2.0 · 推送 2026-12-26 · [GitHub](https://github.com/jakcmencz/sentinel-ir) · [官网](https://www.npmjs.com/package/sentinel-ir) · 个人维护
+⭐ 32 · JavaScript · Apache-2.0 · 推送 2026-12-26 · [GitHub](https://github.com/jakcmencz/sentinel-ir) · [官网](https://www.npmjs.com/package/sentinel-ir) · 个人维护
 
 **把源码转为紧凑结构化 IR 供 LLM 推理的 tree-sitter 分析库**
 

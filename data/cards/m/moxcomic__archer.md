@@ -1,6 +1,6 @@
 # moxcomic/archer
 
-⭐ 71 · HTML · 推送 2026-12-03 · [GitHub](https://github.com/moxcomic/archer) · 个人维护
+⭐ 70 · HTML · 推送 2026-12-03 · [GitHub](https://github.com/moxcomic/archer) · 个人维护
 
 **麻将 AI 开发框架（README 仅含名称与文档链接）**
 

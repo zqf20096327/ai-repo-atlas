@@ -1,6 +1,6 @@
 # supermarsx/codex-cli-linker
 
-⭐ 13 · Python · MIT · 推送 2026-12-26 · [GitHub](https://github.com/supermarsx/codex-cli-linker) · [官网](https://supermarsx.github.io/codex-cli-linker/) · 个人维护
+⭐ 13 · Python · MIT · 推送 2026-12-27 · [GitHub](https://github.com/supermarsx/codex-cli-linker) · [官网](https://supermarsx.github.io/codex-cli-linker/) · 个人维护
 
 **为 Codex CLI 生成接入 LM Studio/Ollama 等本地模型的配置文件**
 

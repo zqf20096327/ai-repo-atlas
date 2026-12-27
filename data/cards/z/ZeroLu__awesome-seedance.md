@@ -1,6 +1,6 @@
 # ZeroLu/awesome-seedance
 
-⭐ 2,949 · Shell · MIT · 推送 2026-12-26 · [GitHub](https://github.com/ZeroLu/awesome-seedance) · [官网](https://cyberbara.com/seedance2.0?utm_source=awesome-seedance) · 个人维护 · 中文 README
+⭐ 2,949 · Shell · MIT · 推送 2026-12-27 · [GitHub](https://github.com/ZeroLu/awesome-seedance) · [官网](https://cyberbara.com/seedance2.0?utm_source=awesome-seedance) · 个人维护 · 中文 README
 
 **Seedance 2.0 视频生成提示词与资源合集**
 

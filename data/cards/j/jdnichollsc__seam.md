@@ -1,6 +1,6 @@
 # jdnichollsc/seam
 
-⭐ 29 · Python · MIT · 推送 2026-12-24 · [GitHub](https://github.com/jdnichollsc/seam) · [官网](https://jdnichollsc.github.io/seam/) · 个人维护
+⭐ 29 · Python · MIT · 推送 2026-12-27 · [GitHub](https://github.com/jdnichollsc/seam) · [官网](https://jdnichollsc.github.io/seam/) · 个人维护
 
 **在本地 GPU 上用 LTX 模型生成首尾帧间 AI 视频转场**
 

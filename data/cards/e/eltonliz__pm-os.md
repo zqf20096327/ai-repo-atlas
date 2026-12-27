@@ -1,6 +1,6 @@
 # eltonliz/pm-os
 
-⭐ 5 · Python · MIT · 推送 2026-12-26 · [GitHub](https://github.com/eltonliz/pm-os) · 个人维护 · 中文 README
+⭐ 6 · HTML · MIT · 推送 2026-12-27 · [GitHub](https://github.com/eltonliz/pm-os) · [官网](https://eltonliz.github.io/pm-os/) · 个人维护 · 中文 README
 
 **给产品经理的 Spec-IR 驱动 AI 工作流插件**
 

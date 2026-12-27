@@ -1,10 +1,10 @@
 # NaufalRizqullah/opensource-clipping
 
-⭐ 677 · Python · MIT · 推送 2026-12-26 · [GitHub](https://github.com/NaufalRizqullah/opensource-clipping) · [官网](https://naufalrizqullah.github.io/opensource-clipping/) · 个人维护
+⭐ 684 · Python · MIT · 推送 2026-12-26 · [GitHub](https://github.com/NaufalRizqullah/opensource-clipping) · [官网](https://naufalrizqullah.github.io/opensource-clipping/) · 个人维护
 
-**把长视频/播客自动切成带字幕特效的短视频片段的工具**
+**把长视频/播客自动剪成 AI 高光短视频并自动上传的工具**
 
-端到端视频自动剪辑流水线：下载 YouTube 源视频后，用 Faster-Whisper 做词级转录，Gemini/NVIDIA NIM/vLLM/LiteLLM 分析转录文本挑选高光片段并生成元数据，MediaPipe 做人脸跟踪构图，Pyannote 做说话人分离支持播客分屏/切镜头，经 FFmpeg 渲染卡拉OK字幕、B-Roll、BGM 与缩略图，并可选自动上传 YouTube/Facebook。提供 Colab/Kaggle 笔记本、浏览器端 Web Studio 与 Python API 三种使用方式；Kaggle vLLM 预设标注为实验性且验证未完成。
+端到端自动剪辑管线：输入 YouTube 链接或本地 MP4，用 Faster-Whisper 做词级转写、Pyannote 做说话人分离，由 AI 提供方（Gemini 默认，可选 NVIDIA NIM/自托管 vLLM/LiteLLM）挑选高光片段，输出卡拉OK字幕、人脸追踪取景、B-roll、缩略图等成品，并支持 YouTube/Facebook 自动上传。依赖 Python 3.10+ 与 FFmpeg；推荐无本地 GPU 时经 Google Colab/Kaggle 运行，提供 Web Studio 前端、Managed Studio HTTP API 与 Python wheel 三种使用方式。
 
 ## 筛选速览
 
@@ -20,26 +20,26 @@
 
 ## 能力要点
 
-- Faster-Whisper 词级转录 + LLM 高光挑选与元数据生成
-- Pyannote 说话人分离驱动的播客分屏与镜头切换
-- MediaPipe BlazeFace 人脸跟踪自动构图
-- Web Studio 浏览器界面连接 Kaggle/Colab 后端
+- Faster-Whisper 词级转写 + Pyannote 说话人分离驱动分屏/切镜
+- AI 高光筛选与元数据生成支持 Gemini/NVIDIA NIM/vLLM/LiteLLM 多后端
+- MediaPipe BlazeFace 人脸追踪取景与词级卡拉OK ASS 字幕
+- GitHub Pages Studio 连接 Kaggle/Colab 后端的浏览器 GUI
 
 ## 适用场景
 
-- 把长视频自动切成适合短视频平台的竖屏片段
-- 给播客生成自动分屏与说话人切换的剪辑
-- 批量生成带高亮字幕和缩略图的宣传片头
+- 把长视频或播客自动切成竖屏短视频
+- 为高光片段生成多平台标题与描述并定时上传
+- 没有本地 GPU 时通过 Colab/Kaggle 跑剪辑管线
 
 ## 场景标签
 
-`图像视频处理` · 领域:感知与多模态
+`语音识别` `图像视频处理` · 领域:感知与多模态
 
 ## 证据(README 行号)
 
-> L43: |**AI Transcriber**|Word-level transcription using **Faster-Whisper** (multilingual medium)|
-> L44: |**AI Content Curator**|Analyzes video transcripts, selects highlights, and generates metadata using Google Gemini,
-> L6:  Turn long-form videos into cinematic short clips with AI-powered highlights, karaoke subtitles, and auto-thumbnails
+> L5:  Ultimate AI Auto-Clipper &amp; Teaser Generator
+> L29: |**YouTube replay heatmap**|The AI uses the moments viewers replay most to find highlights, then checks the transcr
+> L31: |**AI Content Curator**|Analyzes video transcripts, selects highlights, and generates metadata using Google Gemini,
 
 ## 星数曲线
 
@@ -55,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-26 · 置信度 high · 依据 README sha `ba7158daff51` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-27 · 置信度 high · 依据 README sha `428659cd015f` · [字段定义](../../DATASET.md)*

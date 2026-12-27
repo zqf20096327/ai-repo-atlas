@@ -1,10 +1,10 @@
 # junhoyeo/tokscale
 
-⭐ 6,098 · Rust · MIT · 推送 2026-12-26 · [GitHub](https://github.com/junhoyeo/tokscale) · [官网](https://tokscale.ai) · 个人维护
+⭐ 6,105 · Rust · MIT · 推送 2026-12-27 · [GitHub](https://github.com/junhoyeo/tokscale) · [官网](https://tokscale.ai) · 个人维护
 
-**在终端追踪多种 AI 编码 agent 的 token 用量与成本**
+**终端中追踪多个 AI 编程代理 token 用量的 CLI 工具**
 
-Tokscale 是一个 CLI 工具加可视化面板，用于追踪多个 AI 编码 agent 的 token 消耗与成本。工作方式是读取各 agent 在本地的会话数据文件（如 Claude Code 的 ~/.claude/projects/、Codex CLI 的 ~/.codex/sessions/ 等约 60 个客户端的数据位置），汇总为总量、按模型、按日、按会话、按小时的统计视图，并通过 TUI 展示 Overview/Models/Daily/Session 等页面。用户可运行 submit 命令将用量数据提交到全球排行榜并生成公开主页。支持环境变量覆盖各客户端数据目录。
+Tokscale 是一个 CLI 工具与可视化仪表盘，用于追踪多个 AI 编程代理的 token 用量与成本。它读取各代理在本地磁盘的会话数据（约 60 个客户端，包括 Claude Code、Codex CLI、Cursor、Gemini CLI、Cline 等），汇总为总览、按模型、按天、按会话、按小时的统计视图，提供 TUI 界面。用户可运行 submit 命令将用量数据提交到公开排行榜并生成个人主页。提供 npm 安装方式，支持多语言文档。
 
 ## 筛选速览
 
@@ -20,16 +20,16 @@ Tokscale 是一个 CLI 工具加可视化面板，用于追踪多个 AI 编码 a
 
 ## 能力要点
 
-- 读取约 60 个 AI 编码 agent 的本地会话数据统计 token 用量与成本
-- TUI 面板提供总量、按模型、按日、按会话、按小时等视图
-- 支持 submit 命令提交数据到全球 token 排行榜并生成公开主页
-- 各客户端数据路径支持环境变量覆盖
+- 读取约 60 个 AI 编程代理的本地会话数据并统计 token 用量与成本
+- 提供 TUI 总览、模型、按日、会话详情、按小时等多种统计视图
+- 支持提交用量数据到全球排行榜并生成公开个人主页
+- 含 3D 贡献图前端与 Wrapped 2025 年度总结视图
 
 ## 适用场景
 
-- 统计我在 Claude Code、Codex CLI 等 agent 上的 token 花费
-- 按模型和按日查看编码 agent 的用量分布
-- 把个人用量提交到排行榜生成公开主页
+- 在终端查看自己使用多个 AI 编程代理的 token 消耗和费用
+- 对比不同代理（Claude Code/Codex/Cursor 等）的用量分布
+- 提交数据到公开排行榜查看全球开发者用量排名
 
 ## 场景标签
 
@@ -54,4 +54,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-24 · 置信度 high · 依据 README sha `445853e522d5` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-27 · 置信度 high · 依据 README sha `727ec5d97f61` · [字段定义](../../DATASET.md)*

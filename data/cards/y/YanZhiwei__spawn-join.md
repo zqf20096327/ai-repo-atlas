@@ -1,6 +1,6 @@
 # YanZhiwei/spawn-join
 
-⭐ 24 · Python · NOASSERTION · 推送 2026-12-26 · [GitHub](https://github.com/YanZhiwei/spawn-join) · 个人维护 · 中文 README
+⭐ 24 · Python · NOASSERTION · 推送 2026-12-27 · [GitHub](https://github.com/YanZhiwei/spawn-join) · 个人维护 · 中文 README
 
 **面向 LLM 应用开发者的可组合 Python 基础设施 monorepo**
 

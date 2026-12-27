@@ -1,6 +1,6 @@
 # inclusive-brains/prometheus-bci
 
-⭐ 15 · Python · NOASSERTION · 推送 2026-12-21 · [GitHub](https://github.com/inclusive-brains/prometheus-bci) · 组织维护
+⭐ 16 · Python · NOASSERTION · 推送 2026-12-21 · [GitHub](https://github.com/inclusive-brains/prometheus-bci) · 组织维护
 
 **面向辅助神经科技的多模态 BCI 平台：EEG/PPG/ECG/摄像数据实时采集分析**
 

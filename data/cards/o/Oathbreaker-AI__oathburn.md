@@ -1,6 +1,6 @@
 # Oathbreaker-AI/oathburn
 
-⭐ 568 · Python · AGPL-3.0 · 推送 2026-12-26 · [GitHub](https://github.com/Oathbreaker-AI/oathburn) · [官网](https://oathbreaker.ai) · 组织维护
+⭐ 573 · Python · AGPL-3.0 · 推送 2026-12-26 · [GitHub](https://github.com/Oathbreaker-AI/oathburn) · [官网](https://oathbreaker.ai) · 组织维护
 
 **免训练去除 LLM 拒绝行为的自动消融工具**
 

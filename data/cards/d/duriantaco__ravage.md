@@ -1,6 +1,6 @@
 # duriantaco/ravage
 
-⭐ 61 · Python · Apache-2.0 · 推送 2026-12-21 · [GitHub](https://github.com/duriantaco/ravage) · 个人维护
+⭐ — · [GitHub]() · 个人维护
 
 **对授权目标的 Web 安全测试 CLI：确定性侦察+可选模型驱动攻击**
 
@@ -11,7 +11,7 @@ Ravage 是面向自有权或明确授权应用的命令行安全评估工具，�
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-enhanced` | 去掉 AI 部分产品仍成立 |
-| 许可风险 | `permissive` | Apache-2.0 |
+| 许可风险 | `permissive` | — |
 | 部署形态 | `None` |  |
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |

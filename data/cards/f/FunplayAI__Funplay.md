@@ -1,6 +1,6 @@
 # FunplayAI/Funplay
 
-⭐ 13 · TypeScript · MIT · 推送 2026-07-31 · [GitHub](https://github.com/FunplayAI/Funplay) · [官网](https://funplay.top/) · 组织维护 · 中文 README
+⭐ 14 · TypeScript · MIT · 推送 2026-07-31 · [GitHub](https://github.com/FunplayAI/Funplay) · [官网](https://funplay.top/) · 组织维护 · 中文 README
 
 **游戏开发者的 AI Agent 工作台：跨引擎生成与维护项目**
 

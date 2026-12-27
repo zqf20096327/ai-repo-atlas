@@ -1,6 +1,6 @@
 # ishandutta2007/Awesome-Image-Generation
 
-⭐ 64 · MIT · 推送 2026-11-09 · [GitHub](https://github.com/ishandutta2007/Awesome-Image-Generation) · 个人维护
+⭐ 65 · MIT · 推送 2026-11-09 · [GitHub](https://github.com/ishandutta2007/Awesome-Image-Generation) · 个人维护
 
 **面向研究者/开发者/AI 艺术家的图像生成模型与工具策展清单**
 

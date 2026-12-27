@@ -1,6 +1,6 @@
 # rolandbrake/pilang
 
-⭐ 24 · C · MIT · 推送 2026-12-26 · [GitHub](https://github.com/rolandbrake/pilang) · [官网](https://pi-lang.netlify.app/) · 个人维护
+⭐ 24 · C · MIT · 推送 2026-12-27 · [GitHub](https://github.com/rolandbrake/pilang) · [官网](https://pi-lang.netlify.app/) · 个人维护
 
 **面向数值与可视化编程的轻量级通用脚本语言**
 

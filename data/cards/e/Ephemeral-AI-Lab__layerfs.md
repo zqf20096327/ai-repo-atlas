@@ -1,10 +1,10 @@
 # Ephemeral-AI-Lab/layerfs
 
-⭐ 3,472 · Rust · MIT · 推送 2026-12-26 · [GitHub](https://github.com/Ephemeral-AI-Lab/layerfs) · [官网](https://layerfs.ai/) · 组织维护 · 中文 README
+⭐ 3,499 · Rust · MIT · 推送 2026-12-27 · [GitHub](https://github.com/Ephemeral-AI-Lab/layerfs) · [官网](https://layerfs.ai/) · 组织维护
 
 **为 agent 提供可写工作区与共享提交历史的分层文件系统**
 
-LayerFS 以 FUSE 文件系统形式为每个 agent 挂载完整的可写 Workspace，底层共享一份已提交历史；agent 并行工作，将改动以去重 checkpoint 提交，之后可分支、回退或合并。核心机制包括写时复制、内容寻址存储、冲突规则与自动检查点；支持 SQLite 单机 Store 与 PostgreSQL 共享 Store。提供 macOS/Linux 预编译二进制、源码构建、Node SDK 与 MCP server。声明尚无断电持久性保证。
+LayerFS 是一个基于 FUSE 的文件系统工具（macOS/Linux/Windows WSL2 可用）：每个 agent 挂载一个完整可写的 Workspace，运行在其上的操作以提交形式写入去重的共享 Store，支持分支、回退、合并与冲突规则，多台机器可共享同一无服务器 Store。通过 curl 脚本安装，提供 CLI 命令族、Node SDK 与 MCP server，附带三个供 coding agent 使用的技能（skills），支持 SQLite 与 PostgreSQL 两种 Store。
 
 ## 筛选速览
 
@@ -20,26 +20,26 @@ LayerFS 以 FUSE 文件系统形式为每个 agent 挂载完整的可写 Workspa
 
 ## 能力要点
 
-- 每个 agent 挂载可写 Workspace，提交去重 checkpoint 后可分支/回退/合并
-- 快照去重存储：157 个项目快照占 100 MB
-- 跨机器共享无服务器 Store，支持多 agent 并行与冲突拒绝
-- 提供 Node SDK（@layerfs/node）与 MCP server，附三个 agent skill
+- 每个 agent 一个可写 Workspace，提交为去重检查点，支持分支/回退/合并
+- 多机 agent 共享同一 Store，提交冲突按 .lww 规则拒绝
+- 三个 coding agent 技能：develop-in-layerfs / contribute-to-layerfs / maintain-layerfs
+- 提供 CLI、Node SDK（@layerfs/node）与 MCP server 接入方式
 
 ## 适用场景
 
-- 多个 coding agent 并行开发同一项目并各自提交改动
-- 为每个任务 fork 一个分支并保留评分最优结果
-- 让新环境挂载即含已安装依赖，免去重复安装
+- 让多个 coding agent 并行工作并协调提交到同一项目
+- 为每个 agent 任务 instant fork 独立分支并保留最优结果
+- 避免 agent 每次任务重复安装依赖（挂载即含依赖）
 
 ## 场景标签
 
- · 领域:AI 基础设施/文件系统
+`编码 Agent` `Agent 记忆` · 领域:Agent 开发
 
 ## 证据(README 行号)
 
 > L7:  LayerFS is the substrate under your agents. Each one mounts a complete, writable
-> L24:  fs calls go straight into the Store as Commits; each Bash call mounts a Workspace, runs, commits and unmounts
-> L33:  03 · Multiagent Coordination
+> L64: Or hand this prompt to your coding agent:
+> L80: |`develop-in-layerfs`|Works on any project inside LayerFS: imports it once, then gives each task its own Branch, bu
 
 ## 星数曲线
 
@@ -55,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-26 · 置信度 high · 依据 README sha `e4392acb1b17` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-27 · 置信度 high · 依据 README sha `86ca5a6be302` · [字段定义](../../DATASET.md)*

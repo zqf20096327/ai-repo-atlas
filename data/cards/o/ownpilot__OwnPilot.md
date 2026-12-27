@@ -1,6 +1,6 @@
 # ownpilot/OwnPilot
 
-⭐ 443 · TypeScript · MIT · 推送 2026-12-26 · [GitHub](https://github.com/ownpilot/OwnPilot) · [官网](http://ownpilot.dev/) · 个人维护 · 中文 README
+⭐ 443 · TypeScript · MIT · 推送 2026-12-27 · [GitHub](https://github.com/ownpilot/OwnPilot) · [官网](http://ownpilot.dev/) · 个人维护 · 中文 README
 
 **自托管隐私优先个人 AI 助手平台，带自主 agent 与工具编排**
 

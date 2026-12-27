@@ -1,6 +1,6 @@
 # openslop/openslop
 
-⭐ 55 · TypeScript · Apache-2.0 · 推送 2026-12-26 · [GitHub](https://github.com/openslop/openslop) · [官网](https://openslop.ai) · 组织维护 · 中文 README
+⭐ 55 · TypeScript · Apache-2.0 · 推送 2026-12-27 · [GitHub](https://github.com/openslop/openslop) · [官网](https://openslop.ai) · 组织维护 · 中文 README
 
 **给创作者的 AI 影音制作工作室：对话式生成视频/有声书/配乐**
 

@@ -1,6 +1,6 @@
 # cyanheads/repo-map
 
-⭐ 66 · Python · Apache-2.0 · 推送 2026-12-25 · [GitHub](https://github.com/cyanheads/repo-map) · [官网](https://pypi.org/project/repo-map/) · 个人维护
+⭐ 66 · Python · Apache-2.0 · 推送 2026-12-27 · [GitHub](https://github.com/cyanheads/repo-map) · [官网](https://pypi.org/project/repo-map/) · 个人维护
 
 **开发者 CLI：用 LLM 为仓库每个文件生成 Markdown 树状注释**
 

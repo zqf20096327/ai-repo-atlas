@@ -1,6 +1,6 @@
 # H20Zhang/Awesome-Agent-Benchmarks
 
-⭐ 25 · Python · 推送 2026-12-24 · [GitHub](https://github.com/H20Zhang/Awesome-Agent-Benchmarks) · [官网](https://h20zhang.github.io/Awesome-Agent-Benchmarks/) · 个人维护 · 中文 README
+⭐ 25 · Python · NOASSERTION · 推送 2026-12-27 · [GitHub](https://github.com/H20Zhang/Awesome-Agent-Benchmarks) · [官网](https://h20zhang.github.io/Awesome-Agent-Benchmarks/) · 个人维护 · 中文 README
 
 **为 agent 研究者汇总 391 个 AI agent 基准测试的清单**
 
@@ -11,7 +11,7 @@
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-knowledge` | 知识聚合/清单类 |
-| 许可风险 | `none` | — |
+| 许可风险 | `none` | NOASSERTION |
 | 部署形态 | `None` |  |
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |

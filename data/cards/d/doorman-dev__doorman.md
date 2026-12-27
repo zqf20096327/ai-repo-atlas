@@ -1,6 +1,6 @@
 # doorman-dev/doorman
 
-⭐ 249 · Rust · Apache-2.0 · 推送 2026-12-21 · [GitHub](https://github.com/doorman-dev/doorman) · [官网](https://doorman.dev) · 组织维护
+⭐ 249 · Rust · Apache-2.0 · 推送 2026-12-27 · [GitHub](https://github.com/doorman-dev/doorman) · [官网](https://doorman.dev) · 组织维护
 
 **团队 AI/API 网关：统一密钥、预算与支出管控**
 

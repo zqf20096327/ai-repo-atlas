@@ -1,6 +1,6 @@
 # Squid-Proxy-Lovers/ccp
 
-⭐ 27 · Rust · AGPL-3.0 · 推送 2026-12-26 · [GitHub](https://github.com/Squid-Proxy-Lovers/ccp) · [官网](https://ccp.dev) · 组织维护
+⭐ 27 · Rust · AGPL-3.0 · 推送 2026-12-27 · [GitHub](https://github.com/Squid-Proxy-Lovers/ccp) · [官网](https://ccp.dev) · 组织维护
 
 **为协作 AI agent 提供持久共享上下文的 Rust 客户端-服务端协议**
 

@@ -1,6 +1,6 @@
 # giscience-fsu/sperrorest
 
-⭐ 21 · R · GPL-3.0 · 推送 2026-12-22 · [GitHub](https://github.com/giscience-fsu/sperrorest) · [官网](https://giscience-fsu.github.io/sperrorest/) · 组织维护
+⭐ 21 · R · GPL-3.0 · 推送 2026-12-27 · [GitHub](https://github.com/giscience-fsu/sperrorest) · [官网](https://giscience-fsu.github.io/sperrorest/) · 组织维护
 
 **R 包：面向部署场景的空间交叉验证与模型评估**
 

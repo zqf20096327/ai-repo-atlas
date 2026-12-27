@@ -1,6 +1,6 @@
 # modelscope/DiffSynth-ComfyUI
 
-⭐ 23 · Python · Apache-2.0 · 推送 2026-12-17 · [GitHub](https://github.com/modelscope/DiffSynth-ComfyUI) · 组织维护 · 中文 README
+⭐ 23 · Python · Apache-2.0 · 推送 2026-12-27 · [GitHub](https://github.com/modelscope/DiffSynth-ComfyUI) · 组织维护 · 中文 README
 
 **在 ComfyUI 中以节点方式运行 DiffSynth-Studio 图像/视频/音频生成**
 

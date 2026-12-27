@@ -1,6 +1,6 @@
 # OatruDev/muse-hard-lessons-skills
 
-⭐ 3 · MIT · 推送 2026-12-26 · [GitHub](https://github.com/OatruDev/muse-hard-lessons-skills) · 个人维护
+⭐ 3 · MIT · 推送 2026-12-27 · [GitHub](https://github.com/OatruDev/muse-hard-lessons-skills) · 个人维护
 
 **源自真实 agent 失败案例的 Muse 技能规则集（8 个 SKILL.md）**
 

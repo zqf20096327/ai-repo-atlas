@@ -1,6 +1,6 @@
 # yyexee/dsh-go
 
-⭐ 552 · Python · NOASSERTION · 推送 2026-12-25 · [GitHub](https://github.com/yyexee/dsh-go) · [官网](https://yyexee.github.io/dsh-go/) · 个人维护
+⭐ 552 · Python · NOASSERTION · 推送 2026-12-27 · [GitHub](https://github.com/yyexee/dsh-go) · [官网](https://yyexee.github.io/dsh-go/) · 个人维护
 
 **在手机上运行并远程控制电脑端 DeepSeek Harness 的客户端**
 

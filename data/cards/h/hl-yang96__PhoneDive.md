@@ -1,6 +1,6 @@
 # hl-yang96/PhoneDive
 
-⭐ 3 · Python · MIT · 推送 2026-12-24 · [GitHub](https://github.com/hl-yang96/PhoneDive) · 个人维护 · 中文 README
+⭐ 4 · Python · MIT · 推送 2026-12-27 · [GitHub](https://github.com/hl-yang96/PhoneDive) · 个人维护 · 中文 README
 
 **从 Mac 以流式语音与视觉控制 Android 手机的 agent**
 

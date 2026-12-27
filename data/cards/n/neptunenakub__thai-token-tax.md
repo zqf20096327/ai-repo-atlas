@@ -1,6 +1,6 @@
 # neptunenakub/thai-token-tax
 
-⭐ 8 · Python · MIT · 推送 2026-11-11 · [GitHub](https://github.com/neptunenakub/thai-token-tax) · [官网](https://neptunenakub.github.io/thai-token-tax/) · 个人维护
+⭐ — · [GitHub]() · 个人维护
 
 **面向泰语用户的 LLM token 成本对比基准与计算器**
 
@@ -11,7 +11,7 @@
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-knowledge` | 知识聚合/清单类 |
-| 许可风险 | `permissive` | MIT |
+| 许可风险 | `permissive` | — |
 | 部署形态 | `library` | 以包/库形式分发 |
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |

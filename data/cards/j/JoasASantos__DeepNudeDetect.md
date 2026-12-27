@@ -1,6 +1,6 @@
 # JoasASantos/DeepNudeDetect
 
-⭐ 27 · Python · NOASSERTION · 推送 2026-01-03 · [GitHub](https://github.com/JoasASantos/DeepNudeDetect) · 个人维护
+⭐ 28 · Python · NOASSERTION · 推送 2026-01-03 · [GitHub](https://github.com/JoasASantos/DeepNudeDetect) · 个人维护
 
 **检测深度伪造/Deepnude/NSFW 图片并提供图像保护的开源系统**
 

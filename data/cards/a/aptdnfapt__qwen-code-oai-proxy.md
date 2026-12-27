@@ -1,6 +1,6 @@
 # aptdnfapt/qwen-code-oai-proxy
 
-⭐ 174 · TypeScript · 推送 2026-04-16 · [GitHub](https://github.com/aptdnfapt/qwen-code-oai-proxy) · 个人维护
+⭐ 175 · TypeScript · 推送 2026-04-16 · [GitHub](https://github.com/aptdnfapt/qwen-code-oai-proxy) · 个人维护
 
 **将 Qwen 模型转成 OpenAI 兼容 API 的本地代理服务器（已停止维护）**
 

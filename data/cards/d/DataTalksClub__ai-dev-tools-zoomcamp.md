@@ -1,6 +1,6 @@
 # DataTalksClub/ai-dev-tools-zoomcamp
 
-⭐ 1,813 · Python · 推送 2026-12-25 · [GitHub](https://github.com/DataTalksClub/ai-dev-tools-zoomcamp) · [官网](https://datatalks.club/courses/ai-dev-tools-zoomcamp) · 组织维护
+⭐ 1,812 · Python · 推送 2026-12-27 · [GitHub](https://github.com/DataTalksClub/ai-dev-tools-zoomcamp) · [官网](https://datatalks.club/courses/ai-dev-tools-zoomcamp) · 组织维护
 
 **免费实战课程：教开发者用 AI 工具进行规范化软件开发**
 

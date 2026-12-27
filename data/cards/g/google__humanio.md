@@ -1,6 +1,6 @@
 # google/humanio
 
-⭐ 20 · JavaScript · Apache-2.0 · 推送 2026-07-24 · [GitHub](https://github.com/google/humanio) · 组织维护
+⭐ 21 · JavaScript · Apache-2.0 · 推送 2026-07-24 · [GitHub](https://github.com/google/humanio) · 组织维护
 
 **用 LLM 与第一人称视觉检测情境性障碍（SIIDs）的研究项目**
 

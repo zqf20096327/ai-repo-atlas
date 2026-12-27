@@ -1,10 +1,10 @@
 # Taocrypt/MicMask
 
-⭐ 1,019 · Kotlin · GPL-3.0 · 推送 2026-12-26 · [GitHub](https://github.com/Taocrypt/MicMask) · [官网](https://micmask.taocrypt.com) · 个人维护 · 中文 README
+⭐ 1,045 · Kotlin · GPL-3.0 · 推送 2026-12-27 · [GitHub](https://github.com/Taocrypt/MicMask) · [官网](https://micmask.taocrypt.com) · 个人维护 · 中文 README
 
-**安卓无 Root 本地实时 AI 变声，输出送入其他应用麦克风**
+**安卓端本地实时 AI 变声应用，无需 Root 注入其他应用麦克风**
 
-在手机本地运行 RVC 音色转换模型的实时变声应用：借助 Shizuku 以 shell 身份注入麦克风，变声后的音频直接送入 QQ、微信、游戏等应用的录音通道，录音不上传。提供标准 0.3 秒 / 省电 0.5 秒两档延迟与自动降档，声码器可选 ORT / NEON fp16 / 骁龙 NPU，天玑平台经 LiteRT 调用 NPU。不附带音色模型，需从用户添加的仓库下载或导入 .pth + .index；无 Shizuku 时回退为扬声器外放的录播模式。通过 GitHub Releases 分发 APK，GPL-3.0。
+运行在 Android 手机上的实时变声应用：通过 Shizuku 以 shell 身份注入麦克风，把本地 RVC 推理后的变声结果直接送入 QQ、微信、游戏等应用的录音通道。基于 ONNX Runtime 在手机 CPU/NPU 上运行，录音不上传，端到端延迟约 300 ms（骁龙 8 Gen 3 标准档实测）。需 Shizuku 才能实时注入；提供普通模式回退（扬声器外放录播）。另含文件变声、GPT-SoVITS 本地文字转语音、音效包送麦等功能。不附带音色模型，需自行导入或从自添加的模型仓库下载。
 
 ## 筛选速览
 
@@ -21,16 +21,16 @@
 ## 能力要点
 
 - Shizuku 麦克风注入，无需 Root 与虚拟机
-- 本地 RVC 推理，端到端约 300 ms（骁龙 8 Gen 3 实测）
-- 声码器/HuBERT 可选 NPU 加速，一键性能测试自动选后端
-- 导入 RVC .pth + .index，兼容 w-okada 导出的 ONNX；附带 GPT-SoVITS 本地文字转语音与文件变声
+- RVC 本地实时推理，ONNX Runtime 运行于 CPU，可选用骁龙/天玑 NPU 加速
+- 导入 RVC .pth + .index 模型，兼容 w-okada 导出的 ONNX
+- 基于 GPT-SoVITS 的本地中文文字转语音
 
 ## 适用场景
 
-- 在 QQ、微信或游戏语音中实时使用变声后的音色
-- 导入自己训练或获授权的 RVC 模型在手机上使用
+- 在 QQ/微信/游戏语音中实时改变自己的音色
 - 无 Shizuku 时用普通模式做录播变声
 - 整段音频文件的高质量变声转换
+- 本地中文文字转语音
 
 ## 场景标签
 
@@ -55,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-26 · 置信度 high · 依据 README sha `2bd4f75ee6af` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-27 · 置信度 high · 依据 README sha `11a9c517e795` · [字段定义](../../DATASET.md)*

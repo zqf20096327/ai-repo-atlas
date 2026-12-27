@@ -1,6 +1,6 @@
 # chqmoon/EDock
 
-⭐ 30 · TypeScript · MIT · 推送 2026-12-24 · [GitHub](https://github.com/chqmoon/EDock) · [官网](https://hub.docker.com/r/stark324/edock) · 个人维护 · 中文 README
+⭐ 33 · TypeScript · MIT · 推送 2026-12-24 · [GitHub](https://github.com/chqmoon/EDock) · [官网](https://hub.docker.com/r/stark324/edock) · 个人维护 · 中文 README
 
 **自托管 Docker 应用商店：AI 检索验证后一键安装容器应用**
 

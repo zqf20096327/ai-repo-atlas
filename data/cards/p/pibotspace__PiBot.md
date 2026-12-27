@@ -1,10 +1,10 @@
 # pibotspace/PiBot
 
-⭐ 1,066 · TypeScript · Apache-2.0 · 推送 2026-12-25 · [GitHub](https://github.com/pibotspace/PiBot) · [官网](https://pibot.space) · 组织维护 · 中文 README
+⭐ 1,067 · TypeScript · Apache-2.0 · 推送 2026-12-27 · [GitHub](https://github.com/pibotspace/PiBot) · [官网](https://pibot.space) · 组织维护
 
-**本地优先的桌面 AI Bot 团队应用，风险操作需手机或桌面确认**
+**本机运行的 AI Bot 团队桌面应用：分派任务且高危操作需批准**
 
-Electron 桌面应用：在用户自己的电脑上运行一组命名 Bot（开发者、研究员、写手等角色），支持直聊与群聊协作、共享工作文件夹、计划执行命令与编辑文件。每个工具调用经统一策略引擎并写入审计日志，命令在沙箱运行，macOS 支持检查点回滚。模型可通过 Ollama 本地模型、OpenRouter 或自有 API key 接入，聊天与文件留在本地。提供 Android/iOS 客户端远程审批，Apache-2.0，无遥测。
+Electron 桌面应用，用户与多个具名 Bot 单聊或群聊，Bot 在指定工作目录内规划、执行命令、编辑文件并相互交接。关键机制：所有工具调用经统一策略引擎、命令在沙箱运行、改动清单可审查（macOS 支持检查点回滚）、审计日志记录；Android 端经端到端加密连接远程批准。模型可走 Ollama 本地模型、OpenRouter 或自带 API key，聊天与文件留在本地。支持 macOS 13+、Windows 10/11、64 位 Linux。
 
 ## 筛选速览
 
@@ -20,27 +20,26 @@ Electron 桌面应用：在用户自己的电脑上运行一组命名 Bot（开�
 
 ## 能力要点
 
-- 群聊协作：coordinator 规划、分发步骤并汇总结果，执行前需用户确认
-- 每个工具调用过统一策略引擎，命令沙箱运行并记录审计日志
+- Bot 群聊协作：协调者规划分工、成员执行并汇总结果
+- 每个工具调用经统一策略引擎，命令沙箱化并写审计日志
 - Claude Code、Codex、Cursor、OpenCode、Antigravity 可作为 Bot 接入
-- 本地模型经 Ollama 接入，支持自托管 relay 与 ACP 编辑器接入
+- 本地模型经 Ollama 运行，无遥测，Apache-2.0
 
 ## 适用场景
 
-- 在本地电脑上让多个 AI Bot 分工完成开发、写作、翻译任务
-- 手机远程审批电脑上 Bot 的敏感操作
-- 接入 MCP 服务器、技能与知识库扩展 Bot 能力
-- 设置定时、文件夹触发等自动化例程任务
+- 在本机上让多个 AI Bot 分工完成开发/研究/写作任务
+- 通过手机远程批准 Bot 的高危操作步骤
+- 用沙箱与审计日志约束 Bot 的命令执行与外发行为
 
 ## 场景标签
 
-`多智能体` `编码 Agent` `AI 助手` · 领域:Agent 开发
+`多智能体` `编码 Agent` `浏览器自动化` `AI 助手` · 领域:Agent 开发
 
 ## 证据(README 行号)
 
 > L28: Pi Bot is a desktop app in which a team of named Bots works on your own computer. You chat with a
-> L30: commands, edit files and hand work to each other, while every risky step waits for your approval.
-> L42: - **Bots and roles.** Create Bots with a name, a role (developer, researcher, writer, translator,
+> L56: - **Models.** Local models through Ollama, OpenRouter, your own API keys, and supported
+> L62: Pi Bot runs on macOS 13 Ventura or later, Windows 10 / 11 and 64-bit Linux. It has no telemetry,
 
 ## 星数曲线
 
@@ -56,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-21 · 置信度 high · 依据 README sha `4c171e5de0d4` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-27 · 置信度 high · 依据 README sha `6f0237455a22` · [字段定义](../../DATASET.md)*

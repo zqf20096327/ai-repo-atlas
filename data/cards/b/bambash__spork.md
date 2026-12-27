@@ -1,6 +1,6 @@
 # bambash/spork
 
-⭐ 3 · Go · MIT · 推送 2026-12-25 · [GitHub](https://github.com/bambash/spork) · [官网](https://rtxspork.com/) · 个人维护
+⭐ 3 · Go · MIT · 推送 2026-12-27 · [GitHub](https://github.com/bambash/spork) · [官网](https://rtxspork.com/) · 个人维护
 
 **在 RTX Spark/Blackwell 上运行 Basalt 引擎的本地推理服务器**
 

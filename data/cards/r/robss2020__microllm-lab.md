@@ -1,6 +1,6 @@
 # robss2020/microllm-lab
 
-⭐ 54 · JavaScript · NOASSERTION · 推送 2026-10-02 · [GitHub](https://github.com/robss2020/microllm-lab) · 个人维护
+⭐ 53 · JavaScript · NOASSERTION · 推送 2026-10-02 · [GitHub](https://github.com/robss2020/microllm-lab) · 个人维护
 
 **在浏览器 WebGPU 里运行 Q4 量化小语言模型的实验台**
 

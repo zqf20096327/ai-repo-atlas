@@ -1,6 +1,6 @@
 # LastSearch-HQ/lastsearch
 
-⭐ 20 · TypeScript · Apache-2.0 · 推送 2026-12-20 · [GitHub](https://github.com/LastSearch-HQ/lastsearch) · [官网](https://lastsearch.ai) · 个人维护
+⭐ 20 · TypeScript · Apache-2.0 · 推送 2026-12-27 · [GitHub](https://github.com/LastSearch-HQ/lastsearch) · [官网](https://lastsearch.ai) · 个人维护
 
 **为 AI agent 提供带引用与置信度的联网搜索与事实验证服务**
 

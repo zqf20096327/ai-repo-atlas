@@ -1,6 +1,6 @@
 # zxfccmm4/magpie-remote
 
-⭐ 172 · Swift · 推送 2026-12-26 · [GitHub](https://github.com/zxfccmm4/magpie-remote) · [官网](https://github.com/zxfccmm4/magpie-remote/releases/latest) · 个人维护 · 中文 README
+⭐ 176 · Swift · 推送 2026-12-26 · [GitHub](https://github.com/zxfccmm4/magpie-remote) · [官网](https://github.com/zxfccmm4/magpie-remote/releases/latest) · 个人维护 · 中文 README
 
 **为 magpie AI 网关提供的原生 iOS/iPadOS 管理客户端**
 

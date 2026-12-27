@@ -1,6 +1,6 @@
 # Paseru/sinew
 
-⭐ 68 · Rust · MIT · 推送 2026-09-24 · [GitHub](https://github.com/Paseru/sinew) · [官网](https://sinew-ide.com/) · 个人维护
+⭐ 67 · Rust · MIT · 推送 2026-09-24 · [GitHub](https://github.com/Paseru/sinew) · [官网](https://sinew-ide.com/) · 个人维护
 
 **可重塑的多供应商桌面 AI 编程 harness（Tauri/Rust/React）**
 

@@ -1,10 +1,10 @@
 # virgiliojr94/book-to-skill
 
-⭐ 40,976 · Python · MIT · 推送 2026-12-26 · [GitHub](https://github.com/virgiliojr94/book-to-skill) · 个人维护
+⭐ 41,109 · Python · MIT · 推送 2026-12-26 · [GitHub](https://github.com/virgiliojr94/book-to-skill) · 个人维护
 
-**把书籍文档转成结构化 agent skill 的转换器，供 AI agent 按需加载**
+**把书籍文档转成按需加载的 Agent 技能的转换工具**
 
-一个 Python 转换工具：将技术书籍、文档文件夹或来源集合编译为符合 Agent Skills 标准（SKILL.md）的结构化技能，含逐章文件、术语表、模式与速查表，写到跨 agent 技能目录供 Copilot CLI、Claude Code 等宿主按需加载。分两个环节：确定性 Python 抽取器（PDF/EPUB/DOCX→文本）与由宿主 agent 执行的规格驱动生成器。搜索模式经 MCP 提供方（如 libgen-mcp）按题名/ISBN/DOI 逐章转换。声明不含任何书籍内容，需用户自备文件；扫描版 PDF 需自行 OCR。
+book-to-skill 将技术书籍、文档文件夹或远程检索到的资料编译为符合 Agent Skills 标准的结构化技能：由确定性 Python 抽取器（PDF/EPUB/DOCX/MD 等 → 纯文本与元数据）加上由宿主 agent 按规范生成的技能文件（SKILL.md、按章文件、词汇表、模式清单、速查表）组成，写入跨 agent 的 ~/.agents/skills/ 目录。章节文件按需加载以控制 token 消耗。支持通过 MCP 的远程搜书（libgen-mcp），附带可选的本地 Web 界面 Book-to-Skill Studio。扫描版 PDF 需先自行 OCR；答案准确度尚未测量。
 
 ## 筛选速览
 
@@ -26,16 +26,16 @@
 
 ## 能力要点
 
-- 输出 SKILL.md + 逐章文件 + glossary/patterns/cheatsheet 的标准技能结构
-- 章节文件按需加载，未请求的主题不占用技能预算
-- 兼容 Agent Skills 标准的多宿主（Copilot CLI/Amp/Claude Code/Codex 等）
-- MCP Search & Read 支持按题名/作者/ISBN/DOI 检索并逐章转换
+- 生成符合开放 Agent Skills 标准的技能，GitHub Copilot CLI、Claude Code、Codex 等宿主读取同一 SKILL.md 格式
+- 章节文件按需加载，查询前不计入技能预算
+- 确定性 Python 抽取器按格式自动选择工具（pdftotext/docling/ebooklib 等）
+- 提供 MCP 远程搜书模式与可配置的 provider 白名单/黑名单策略
 
 ## 适用场景
 
-- 把技术书转成 skill，编码时让 agent 直接引用章节内容回答
-- 将团队内部文档/运行手册合并为一个可查询的 skill
-- 把论文集合与笔记合并为统一技能并随新材料更新
+- 把读过的技术书籍转成技能，让编码 agent 随时引用特定章节
+- 把内部文档、架构决策记录折叠成一个可查询的技能
+- 将论文集与笔记合并为统一技能并随新材料更新
 
 ## 场景标签
 
@@ -43,9 +43,9 @@
 
 ## 证据(README 行号)
 
-> L35:  Compile books and documentation into structured, on-demand agent skills.
-> L95: Two halves: a deterministic Python **extractor** (document → clean text + metadata) and a spec-driven **generator**
-> L60: Works with any host that supports the open Agent Skills standard — GitHub Copilot CLI, Amp, Claude Code, Codex, Her
+> L12:  Turn any technical book, document folder, or collection of sources into a unified agent skill — ready to study, re
+> L97: Two halves: a deterministic Python **extractor** (document → clean text + metadata) and a spec-driven **generator**
+> L62: Works with any host that supports the open Agent Skills standard — GitHub Copilot CLI, Amp, Claude Code, Codex, Her
 
 ## 星数曲线
 
@@ -61,4 +61,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-24 · 置信度 mid · 依据 README sha `b52439d7a7b2` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-27 · 置信度 mid · 依据 README sha `c3940754f09e` · [字段定义](../../DATASET.md)*

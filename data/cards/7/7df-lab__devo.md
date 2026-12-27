@@ -1,6 +1,6 @@
 # 7df-lab/devo
 
-⭐ 346 · Rust · MIT · 推送 2026-12-26 · [GitHub](https://github.com/7df-lab/devo) · [官网](https://devo.7df.ai/) · 组织维护 · 中文 README
+⭐ 345 · Rust · MIT · 推送 2026-12-27 · [GitHub](https://github.com/7df-lab/devo) · [官网](https://devo.7df.ai/) · 组织维护 · 中文 README
 
 **开源递归 agent 运行时：用持久工作区执行多步任务**
 

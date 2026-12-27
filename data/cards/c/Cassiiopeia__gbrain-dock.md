@@ -1,6 +1,6 @@
 # Cassiiopeia/gbrain-dock
 
-⭐ 3 · TypeScript · MIT · 推送 2026-12-26 · [GitHub](https://github.com/Cassiiopeia/gbrain-dock) · [官网](https://cassiiopeia.github.io/gbrain-dock/) · 个人维护
+⭐ 3 · TypeScript · MIT · 推送 2026-12-27 · [GitHub](https://github.com/Cassiiopeia/gbrain-dock) · [官网](https://cassiiopeia.github.io/gbrain-dock/) · 个人维护
 
 **一键部署本地 AI 记忆库，连接各编码工具共享记忆**
 

@@ -1,6 +1,6 @@
 # yyexee/xerj
 
-⭐ 276 · Python · NOASSERTION · 推送 2026-12-25 · [GitHub](https://github.com/yyexee/xerj) · [官网](https://yyexee.github.io/xerj/) · 个人维护
+⭐ 276 · Python · NOASSERTION · 推送 2026-12-27 · [GitHub](https://github.com/yyexee/xerj) · [官网](https://yyexee.github.io/xerj/) · 个人维护
 
 **给 agent 用的 AI 搜索引擎与 MCP 服务器，单二进制**
 

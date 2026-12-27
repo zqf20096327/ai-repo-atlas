@@ -1,6 +1,6 @@
 # Sma1lboy/rove
 
-⭐ 204 · TypeScript · MIT · 推送 2026-12-26 · [GitHub](https://github.com/Sma1lboy/rove) · [官网](https://rove.run) · 个人维护 · 中文 README
+⭐ 204 · TypeScript · MIT · 推送 2026-12-27 · [GitHub](https://github.com/Sma1lboy/rove) · [官网](https://rove.run) · 个人维护 · 中文 README
 
 **在终端中并排运行多个编码 agent 的统一工作区**
 

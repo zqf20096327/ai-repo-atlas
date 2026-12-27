@@ -1,6 +1,6 @@
 # MeqdadDev/teachable-machine-lite
 
-⭐ 10 · Python · MIT · 推送 2026-11-27 · [GitHub](https://github.com/MeqdadDev/teachable-machine-lite) · [官网](https://meqdaddev.github.io/teachable-machine-lite/) · 个人维护
+⭐ 10 · Python · MIT · 推送 2026-12-27 · [GitHub](https://github.com/MeqdadDev/teachable-machine-lite) · [官网](https://meqdaddev.github.io/teachable-machine-lite/) · 个人维护
 
 **在树莓派等边缘设备上运行 Teachable Machine 图像模型**
 

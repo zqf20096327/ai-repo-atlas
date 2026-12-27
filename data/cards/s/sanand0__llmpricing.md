@@ -1,6 +1,6 @@
 # sanand0/llmpricing
 
-⭐ 17 · Python · MIT · 推送 2026-12-20 · [GitHub](https://github.com/sanand0/llmpricing) · [官网](https://sanand0.github.io/llmpricing/) · 个人维护
+⭐ 17 · Python · MIT · 推送 2026-12-27 · [GitHub](https://github.com/sanand0/llmpricing) · [官网](https://sanand0.github.io/llmpricing/) · 个人维护
 
 **按成本与质量对比 LLM 的帕累托前沿图表**
 

@@ -1,6 +1,6 @@
 # Irven-Systems/AXIOM-AI
 
-⭐ 21 · Python · MIT · 推送 2026-12-23 · [GitHub](https://github.com/Irven-Systems/AXIOM-AI) · [官网](http://irven-systems.github.io/AXIOM-AI/) · 个人维护
+⭐ — · [GitHub]() · 个人维护
 
 **给开发者在本地检查模型/数据/硬件并做训练、推理与评估的平台**
 
@@ -11,7 +11,7 @@
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-ecosystem` | LLM/agent 周边工具 |
-| 许可风险 | `permissive` | MIT |
+| 许可风险 | `permissive` | — |
 | 部署形态 | `self-host` | docker 或自建部署 |
 | 模型依赖 | local-ok | 支持本地模型 |
 | 硬件要求 | — | 无带数字的原话,不猜 |

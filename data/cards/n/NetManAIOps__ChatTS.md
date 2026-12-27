@@ -1,6 +1,6 @@
 # NetManAIOps/ChatTS
 
-⭐ 503 · Python · MIT · 推送 2026-07-09 · [GitHub](https://github.com/NetManAIOps/ChatTS) · [官网](https://huggingface.co/spaces/xiezhe22/ChatTS) · 组织维护 · 中文 README
+⭐ 504 · Python · MIT · 推送 2026-07-09 · [GitHub](https://github.com/NetManAIOps/ChatTS) · [官网](https://huggingface.co/spaces/xiezhe22/ChatTS) · 组织维护 · 中文 README
 
 **面向时间序列理解与推理问答的多模态 LLM（8B/14B）**
 

@@ -1,6 +1,6 @@
 # mi50-lab/mistral-5-nano-mi50
 
-⭐ 4 · Python · MIT · 推送 2026-12-26 · [GitHub](https://github.com/mi50-lab/mistral-5-nano-mi50) · 个人维护
+⭐ 7 · Python · MIT · 推送 2026-12-26 · [GitHub](https://github.com/mi50-lab/mistral-5-nano-mi50) · 个人维护
 
 **在双 AMD MI50 上本地运行 Mistral 5 Nano 的引擎补丁与教程**
 

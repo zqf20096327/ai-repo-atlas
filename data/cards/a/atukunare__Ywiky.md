@@ -1,6 +1,6 @@
 # atukunare/Ywiky
 
-⭐ 20 · Python · MIT · 推送 2026-12-26 · [GitHub](https://github.com/atukunare/Ywiky) · 个人维护
+⭐ 20 · Python · MIT · 推送 2026-12-27 · [GitHub](https://github.com/atukunare/Ywiky) · 个人维护
 
 **把聊天中的链接/文本沉淀为可验证、可翻译、可检索的 wiki 知识库，供 agent 复用**
 

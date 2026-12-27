@@ -1,6 +1,6 @@
 # zhouwu97/guga-class
 
-⭐ 9 · Dart · NOASSERTION · 推送 2026-12-26 · [GitHub](https://github.com/zhouwu97/guga-class) · [官网](https://zhouwu97.github.io/guga-class/) · 个人维护 · 中文 README
+⭐ 9 · Dart · NOASSERTION · 推送 2026-12-27 · [GitHub](https://github.com/zhouwu97/guga-class) · [官网](https://zhouwu97.github.io/guga-class/) · 个人维护 · 中文 README
 
 **大学生课程表 App，完整版带自备 API Key 的 AI 学习助手**
 

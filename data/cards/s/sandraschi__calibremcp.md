@@ -1,6 +1,6 @@
 # sandraschi/calibremcp
 
-⭐ 55 · Python · MIT · 推送 2026-12-26 · [GitHub](https://github.com/sandraschi/calibremcp) · 个人维护
+⭐ 55 · Python · MIT · 推送 2026-12-27 · [GitHub](https://github.com/sandraschi/calibremcp) · 个人维护
 
 **通过 MCP 将 Calibre 电子书库接入 AI 助手进行管理**
 

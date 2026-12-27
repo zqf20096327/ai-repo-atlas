@@ -1,16 +1,16 @@
 # filtalgo/Filtmall-Shopping-Skill
 
-⭐ 1,196 · Python · Apache-2.0 · 推送 2026-12-22 · [GitHub](https://github.com/filtalgo/Filtmall-Shopping-Skill) · [官网](https://www.filtalgo.com/) · 组织维护 · 中文 README
+⭐ 1,272 · Python · Apache-2.0 · 推送 2026-12-27 · [GitHub](https://github.com/filtalgo/Filtmall-Shopping-Skill) · [官网](https://www.filtalgo.com/) · 组织维护 · 中文 README
 
-**给 AI 助手安装的筛电购物技能：比价选品与下单售后**
+**给 AI 助手装上筛电商城的找货、比价、下单购物技能**
 
-筛电官方开源的 Agent Skill 插件，安装到支持 Skill 的 AI 助手后，可在对话中调用筛电后台的购物 Agent，完成商品筛选、规格与成分核对、同款比价、加购下单、订单物流查询与售后跟进。浏览与搜索免注册免 API Key，购物车、地址、下单等写操作需单独授权并先确认，付款由用户在官方收银台完成。运行需本机 Python 3.10+，支持 npx、技能市场一键安装或离线包复制。
+筛电官方开源的 Agent Skill 插件（Python 3.10+，支持 Node 22.20+ 经 npx 安装），让支持 Skill 的 AI 助手对接筛电后台购物 Agent，在对话中完成商品筛选、规格成分核对、同款比价、购物车、下单与售后跟进。浏览与搜索免注册、免 API Key；写操作（加购、下单、售后）需会员授权并逐项确认，付款由用户在官方收银台完成，Skill 不代付。凭据保存在本地隔离目录，写接口带幂等键防重复提交。已在 Today、WorkBuddy、豆包工作、千问办公、灵光等宿主验证。
 
 ## 筛选速览
 
 | 维度 | 判定 | 备注 |
 |---|---|---|
-| AI 角色 | `ai-native` | 本体是模型或模型工具 |
+| AI 角色 | `ai-enhanced` | 去掉 AI 部分产品仍成立 |
 | 许可风险 | `permissive` | Apache-2.0 |
 | 部署形态 | `library` | 以包/库形式分发 |
 | 模型依赖 | — | README 未给出锁定关系 |
@@ -20,26 +20,26 @@
 
 ## 能力要点
 
-- 对话式选品、比价、查成分、下单与售后跟进一体化
-- 浏览/搜索/比价免注册、免 API Key，写操作前逐项确认
-- 不代付：支付跳转官方收银台，凭据保存在本地私有状态目录
-- 支持 npx 全局安装、技能市场一键安装与 GitHub Releases 离线包
+- 对话内完成选品、比价、下单与售后全流程，浏览搜索免登录免 API Key
+- 写前复述确认与确定性幂等键防重复提交，Skill 不代付不编造支付状态
+- 凭据存本地私有状态目录（0700/0600，拒绝符号链接），双 OAuth 隔离
+- 支持 WorkBuddy/SkillHub 一键安装、npx 命令行及 GitHub Release 离线包
 
 ## 适用场景
 
-- 让 AI 助手按预算和规格推荐商品并给出比价参考
-- 在对话里核对商品成分材质后再决定下单
-- 通过 AI 助手查询订单物流和提交售后申请
+- 让 AI 助手按预算和规格直接推荐商品并给出比价参考
+- 在对话里核对成分材质、比较候选商品差异后下单
+- 通过助手查询订单物流与售后处理进度
 
 ## 场景标签
 
- · 领域:电商/Agent 技能
+`Agent 框架` · 领域:Agent 开发
 
 ## 证据(README 行号)
 
 > L15: - **筛电（Filtmall）是什么**：筛电（Filtmall）是面向 **Personal Agent（个人智能体）** 的**平台级 Business Agent**，也是一家主打极致性价比的智能体电商平台。你的个人 AI
 > L16: - **`filtmall-shopping` 是什么**：筛电官方开源的购物技能插件（Agent Skill），让支持 Skill 的 AI 助手直接获得在筛电找货、核对规格成分、比价、下单与售后的能力。
-> L79: |发现与比较|按品类、预算、规格与偏好筛选商品，查看价格、库存、推荐理由与同款比价参考|
+> L121: 筛电由**筛电（北京）智能科技有限公司**打造，专注建设面向 Personal Agent 的极致性价比智能体电商平台。
 
 ## 星数曲线
 
@@ -55,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-23 · 置信度 mid · 依据 README sha `8e9566818f5a` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-27 · 置信度 high · 依据 README sha `9abc32d6fbb0` · [字段定义](../../DATASET.md)*

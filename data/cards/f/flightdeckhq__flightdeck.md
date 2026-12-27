@@ -1,6 +1,6 @@
 # flightdeckhq/flightdeck
 
-⭐ 37 · Python · Apache-2.0 · 推送 2026-12-26 · [GitHub](https://github.com/flightdeckhq/flightdeck) · [官网](https://flightdeck-hq.com) · 组织维护
+⭐ 38 · Python · Apache-2.0 · 推送 2026-12-26 · [GitHub](https://github.com/flightdeckhq/flightdeck) · [官网](https://flightdeck-hq.com) · 组织维护
 
 **自托管单二进制的 AI agent 可观测与控制面板**
 

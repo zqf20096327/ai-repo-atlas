@@ -1,6 +1,6 @@
 # Toklove/SelfEvolvingTrader
 
-⭐ 12 · Python · AGPL-3.0 · 推送 2026-12-25 · [GitHub](https://github.com/Toklove/SelfEvolvingTrader) · [官网](https://toklove.github.io/SelfEvolvingTrader/) · 个人维护
+⭐ 16 · Python · AGPL-3.0 · 推送 2026-12-25 · [GitHub](https://github.com/Toklove/SelfEvolvingTrader) · [官网](https://toklove.github.io/SelfEvolvingTrader/) · 个人维护
 
 **LLM 决策的价格行为自进化交易框架，支持币安合约执行**
 

@@ -1,0 +1,46 @@
+# oy-ai/konyok
+
+⭐ 13 · Rust · Apache-2.0 · 推送 2026-12-27 · [GitHub](https://github.com/oy-ai/konyok) · [官网](https://oy-ai.dev/) · 个人维护
+
+**为 Apple Silicon Mac 提供本地 LLM 推理的 Rust 引擎**
+
+用 Rust 编写的本地 LLM 推理引擎，仅支持 Apple Silicon Mac（macOS 15+）。提供 OpenAI 兼容服务器（chat/completions/embeddings/流式/JSON schema）、连续批处理、MTP 草稿（Metal 上默认开启）、提示缓存、LoRA 微调，并支持从 Hugging Face、Ollama 或 URL 拉取 GGUF/safetensors 模型。官方给出在 M5 Ultra 上 64 并发请求下相对 llama.cpp 1.2.0 的吞吐对比数据，同时说明小稠密模型、Vulkan、CUDA 路径与长上下文场景下仍慢于 llama.cpp，且内存占用更高。
+
+## 筛选速览
+
+| 维度 | 判定 | 备注 |
+|---|---|---|
+| AI 角色 | `ai-ecosystem` | LLM/agent 周边工具 |
+| 许可风险 | `permissive` | Apache-2.0 |
+| 部署形态 | `None` |  |
+| 模型依赖 | local-ok | 支持本地模型 |
+| 硬件要求 | — | 无带数字的原话,不猜 |
+| 安装摩擦 | `high` | 编译与系统依赖俱全 |
+| 成熟度 | `idea` | |
+
+## 能力要点
+
+- OpenAI 兼容服务器，支持 chat、completions、embeddings、流式与 JSON schema
+- 连续批处理与提示缓存，64 并发下给出 1,036 tokens/s 的实测数据
+- 从 Hugging Face、Ollama 或 URL 拉取模型，读取 GGUF 与 safetensors
+- 模型、格式与采样器以插件形式组织，新架构可从 YAML 起步
+
+## 适用场景
+
+- 在 Mac 上本地部署 OpenAI 兼容的 LLM 推理服务
+- 为编码工具接入本地模型后端
+- 单机高并发批量推理场景
+
+## 场景标签
+
+`推理引擎` `微调` · 领域:训练与推理
+
+## 证据(README 行号)
+
+> L7: A local LLM engine in Rust. Built for Macs.
+> L62: - OpenAI-compatible server with chat, completions, embeddings, streaming and JSON schema.
+> L74: - macOS on Apple silicon is the only supported platform. Vulkan, CUDA and Windows are work in progress. The builds 
+
+
+---
+*卡片 v1 · prompt 1.4 · 生成 2026-12-27 · 置信度 high · 依据 README sha `8cd2b4360b74` · [字段定义](../../DATASET.md)*

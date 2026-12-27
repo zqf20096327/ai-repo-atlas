@@ -1,6 +1,6 @@
 # Coff0xc/catchclaw
 
-⭐ 35 · Go · MIT · 推送 2026-12-26 · [GitHub](https://github.com/Coff0xc/catchclaw) · [官网](https://github.com/Coff0xc/catchclaw) · 个人维护 · 中文 README
+⭐ 35 · Go · MIT · 推送 2026-12-27 · [GitHub](https://github.com/Coff0xc/catchclaw) · [官网](https://github.com/Coff0xc/catchclaw) · 个人维护 · 中文 README
 
 **企业级 AI agent 风险工作台：审计暴露面、授权与修复有效性**
 

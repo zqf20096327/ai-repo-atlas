@@ -1,6 +1,6 @@
 # artarasov/zenmoney-mcp
 
-⭐ 22 · TypeScript · MIT · 推送 2026-09-04 · [GitHub](https://github.com/artarasov/zenmoney-mcp) · 个人维护
+⭐ 22 · TypeScript · MIT · 推送 2026-12-27 · [GitHub](https://github.com/artarasov/zenmoney-mcp) · 个人维护
 
 **ZenMoney 个人理财 MCP 服务器，供 Claude 等客户端操作账目**
 

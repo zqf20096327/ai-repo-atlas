@@ -1,6 +1,6 @@
 # bigbigbo/damiao
 
-⭐ 9 · TypeScript · MIT · 推送 2026-12-25 · [GitHub](https://github.com/bigbigbo/damiao) · 个人维护 · 中文 README
+⭐ 10 · TypeScript · MIT · 推送 2026-12-27 · [GitHub](https://github.com/bigbigbo/damiao) · 个人维护 · 中文 README
 
 **macOS 本地优先的个人 AI 助手与多编码 agent 工作台**
 

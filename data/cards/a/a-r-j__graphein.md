@@ -1,6 +1,6 @@
 # a-r-j/graphein
 
-⭐ 1,213 · Jupyter Notebook · MIT · 推送 2026-12-25 · [GitHub](https://github.com/a-r-j/graphein) · [官网](https://graphein.ai/) · 个人维护
+⭐ 1,214 · Jupyter Notebook · MIT · 推送 2026-12-25 · [GitHub](https://github.com/a-r-j/graphein) · [官网](https://graphein.ai/) · 个人维护
 
 **为研究者生成蛋白质/分子/网络图结构的 Python 库**
 

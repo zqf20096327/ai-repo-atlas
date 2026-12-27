@@ -1,6 +1,6 @@
 # DotHarness/dotcraft-unity
 
-⭐ 24 · C# · Apache-2.0 · 推送 2026-12-23 · [GitHub](https://github.com/DotHarness/dotcraft-unity) · 组织维护 · 中文 README
+⭐ 24 · C# · Apache-2.0 · 推送 2026-12-27 · [GitHub](https://github.com/DotHarness/dotcraft-unity) · 组织维护 · 中文 README
 
 **让 AI agent 操控 Unity Editor 的集成与自动化工具**
 

@@ -1,6 +1,6 @@
 # qybaihe/skyphone
 
-⭐ 1,219 · Rust · MIT · 推送 2026-12-25 · [GitHub](https://github.com/qybaihe/skyphone) · [官网](https://skyphone.dev) · 个人维护 · 中文 README
+⭐ 1,274 · Rust · MIT · 推送 2026-12-25 · [GitHub](https://github.com/qybaihe/skyphone) · [官网](https://skyphone.dev) · 个人维护 · 中文 README
 
 **用语音/文字指挥 AI 实时操控 Android 手机的 Rust CLI 与桌面应用**
 

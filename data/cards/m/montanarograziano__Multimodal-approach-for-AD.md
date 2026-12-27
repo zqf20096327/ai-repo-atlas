@@ -1,6 +1,6 @@
 # montanarograziano/Multimodal-approach-for-AD
 
-⭐ 19 · Jupyter Notebook · MIT · 推送 2026-08-25 · [GitHub](https://github.com/montanarograziano/Multimodal-approach-for-AD) · [官网](https://montanarograziano.github.io/Multimodal-approach-for-AD/) · 个人维护
+⭐ 19 · Jupyter Notebook · MIT · 推送 2026-12-26 · [GitHub](https://github.com/montanarograziano/Multimodal-approach-for-AD) · [官网](https://montanarograziano.github.io/Multimodal-approach-for-AD/) · 个人维护
 
 **阿尔茨海默病多模态（MRI+PET）3D CNN 检测代码：论文配套**
 

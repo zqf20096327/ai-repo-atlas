@@ -1,6 +1,6 @@
 # Ta0p1/ResolveLab
 
-⭐ 104 · Python · MIT · 推送 2026-12-19 · [GitHub](https://github.com/Ta0p1/ResolveLab) · 个人维护 · 中文 README
+⭐ 104 · Python · MIT · 推送 2026-12-27 · [GitHub](https://github.com/Ta0p1/ResolveLab) · 个人维护 · 中文 README
 
 **给 LLM agent 注入故障并按副作用评分的评测与后训练环境**
 

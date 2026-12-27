@@ -1,6 +1,6 @@
 # michikora/ComfyUI-Autocomplete-Plus-Plus
 
-⭐ 18 · JavaScript · MIT · 推送 2026-12-25 · [GitHub](https://github.com/michikora/ComfyUI-Autocomplete-Plus-Plus) · 个人维护 · 中文 README
+⭐ 18 · JavaScript · MIT · 推送 2026-12-27 · [GitHub](https://github.com/michikora/ComfyUI-Autocomplete-Plus-Plus) · 个人维护 · 中文 README
 
 **ComfyUI 提示词输入的自动补全与动态扩展扩展**
 

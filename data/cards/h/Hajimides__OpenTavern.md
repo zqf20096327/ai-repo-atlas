@@ -1,6 +1,6 @@
 # Hajimides/OpenTavern
 
-⭐ 13 · HTML · NOASSERTION · 推送 2026-12-10 · [GitHub](https://github.com/Hajimides/OpenTavern) · [官网](https://opentavern.pages.dev) · 个人维护 · 中文 README
+⭐ 14 · HTML · NOASSERTION · 推送 2026-12-10 · [GitHub](https://github.com/Hajimides/OpenTavern) · [官网](https://opentavern.pages.dev) · 个人维护 · 中文 README
 
 **单文件浏览器角色扮演聊天应用，兼容 SillyTavern 角色卡**
 

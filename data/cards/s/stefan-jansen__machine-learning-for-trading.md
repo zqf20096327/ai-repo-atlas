@@ -1,6 +1,6 @@
 # stefan-jansen/machine-learning-for-trading
 
-⭐ 22,736 · Jupyter Notebook · MIT · 推送 2026-12-24 · [GitHub](https://github.com/stefan-jansen/machine-learning-for-trading) · [官网](https://ml4trading.io) · 个人维护
+⭐ 22,766 · Jupyter Notebook · MIT · 推送 2026-12-24 · [GitHub](https://github.com/stefan-jansen/machine-learning-for-trading) · [官网](https://ml4trading.io) · 个人维护
 
 **《Machine Learning for Trading》第三版配套代码：27章+9个案例研究**
 

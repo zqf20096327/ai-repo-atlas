@@ -1,6 +1,6 @@
 # moose-lab/awesome-sports-ai
 
-⭐ 20 · JavaScript · CC0-1.0 · 推送 2026-08-31 · [GitHub](https://github.com/moose-lab/awesome-sports-ai) · [官网](https://sports-ai-hub.pages.dev/) · 组织维护
+⭐ 21 · JavaScript · CC0-1.0 · 推送 2026-08-31 · [GitHub](https://github.com/moose-lab/awesome-sports-ai) · [官网](https://sports-ai-hub.pages.dev/) · 组织维护
 
 **体育 AI 开源工具/数据集/模型策展清单，含可运行原型**
 

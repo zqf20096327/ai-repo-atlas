@@ -1,6 +1,6 @@
 # madhurimarawat/Developer-Resources-Hub
 
-⭐ 24 · MIT · 推送 2026-12-02 · [GitHub](https://github.com/madhurimarawat/Developer-Resources-Hub) · [官网](https://madhurimarawat.github.io/Developer-Resources-Hub/) · 个人维护
+⭐ 24 · MIT · 推送 2026-12-27 · [GitHub](https://github.com/madhurimarawat/Developer-Resources-Hub) · [官网](https://madhurimarawat.github.io/Developer-Resources-Hub/) · 个人维护
 
 **为开发者聚合求职、编程、前后端、IoT、数据库等学习资源**
 

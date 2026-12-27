@@ -1,10 +1,10 @@
 # saadkamal/opensky
 
-⭐ 8,778 · JavaScript · MIT · 推送 2026-12-26 · [GitHub](https://github.com/saadkamal/opensky) · [官网](https://saadkamal.github.io/opensky/) · 个人维护
+⭐ 9,136 · JavaScript · MIT · 推送 2026-12-27 · [GitHub](https://github.com/saadkamal/opensky) · [官网](https://saadkamal.github.io/opensky/) · 个人维护
 
-**跨平台开源桌面 AI 代理：语音/文字控制电脑操作**
+**开源桌面 AI 代理：语音/文本控制 Mac、Windows、Linux 桌面**
 
-Electron 桌面代理，覆盖 macOS/Windows/Linux，通过语音或文字指示其打开应用、定位按钮、点击、滚动与输入。提供四种 AI 接入方式：ChatGPT 账号登录、本机私有模型、自有 API key（OpenAI/Google/OpenRouter 等）、自建服务器（Ollama/vLLM 等兼容 OpenAI API 的端点）。语音识别默认本地执行；操作前对发送、购买、删除等动作弹窗确认；内置编号选控、工作流录制、多显示器与多语言界面支持。提供签名安装包，应用自更新。
+跨 macOS、Windows 与 Linux 的开源 AI 桌面代理，用户通过语音或文本指示其打开应用、指向按钮、点击、滚动与输入。接入方式包括 ChatGPT 账号登录、OpenAI/Google/OpenRouter 等多家 API key，或本地运行（内置 1.9 GB 本地模型下载，语音默认本地转写），也可连接 Ollama、LM Studio、vLLM 等自建服务器。执行发送、购买、删除等操作前需用户批准；支持编号选控、可保存的本地命令工作流。MIT 许可，提供各平台安装包与源码构建，内置自动更新。
 
 ## 筛选速览
 
@@ -20,25 +20,25 @@ Electron 桌面代理，覆盖 macOS/Windows/Linux，通过语音或文字指示
 
 ## 能力要点
 
-- 语音/文字驱动桌面操作：打开应用、定位按钮、点击、滚动、输入
-- 四种模型接入：ChatGPT 登录、本机模型、API key、自建 OpenAI 兼容服务器
-- 语音识别默认本地执行，本机模式数据不离开电脑
-- 敏感操作前确认机制，支持编号选控与工作流保存
+- 语音或文本控制桌面：打开应用、指向按钮、点击、滚动与输入
+- 四种模型接入：ChatGPT 登录、本地私有模型、API key、自建 OpenAI 兼容服务器
+- 本地语音识别默认开启，本地命中控件时可无需发送截图
+- 发送/购买/删除等敏感操作前显示具体动作并请求批准
 
 ## 适用场景
 
-- 用语音让电脑代我完成购物页面查找与点击
-- 无账号无 key 时用本地模型离线控制桌面
-- 把每日重复的页面搜索操作保存为工作流复用
+- 不动手用语音完成购物页面查找与操作
+- 无账号或 API key 也能用本地命令控制电脑
+- 需要数据不出本机的私有桌面自动化
+- 用编号标记精确点击小按钮或填写网页表单
 
 ## 场景标签
 
-`GUI 自动化` `工作流自动化` · 领域:效率与自动化
+`GUI 自动化` · 领域:效率与自动化
 
 ## 证据(README 行号)
 
 > L5: **Opensky is a free AI desktop agent for macOS, Windows and Linux.** Tell it what to do by voice or text. It can ope
-> L64: |**Use ChatGPT**|Sign in with the account you have. Requests count toward your plan. Best for most people.|
 > L67: |**Connect your own server**|Enter the address of Ollama, MonstarX Studio, LM Studio, vLLM, Azure OpenAI or anythin
 
 ## 星数曲线
@@ -55,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-26 · 置信度 high · 依据 README sha `3421fbcb512a` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-27 · 置信度 high · 依据 README sha `6c7c969e1062` · [字段定义](../../DATASET.md)*

@@ -1,6 +1,6 @@
 # uu201/character-arc
 
-⭐ 623 · JavaScript · MIT · 推送 2026-12-25 · [GitHub](https://github.com/uu201/character-arc) · 个人维护 · 中文 README
+⭐ 624 · JavaScript · MIT · 推送 2026-12-25 · [GitHub](https://github.com/uu201/character-arc) · 个人维护 · 中文 README
 
 **面向小说作者的 AI 创作桌面应用：管理设定、大纲与章节并协作改稿**
 

@@ -1,6 +1,6 @@
 # Haozhe-Xing/fun-rec-mdbook
 
-⭐ 11 · HTML · CC-BY-SA-4.0 · 推送 2026-09-03 · [GitHub](https://github.com/Haozhe-Xing/fun-rec-mdbook) · [官网](https://haozhe-xing.github.io/fun-rec-mdbook/) · 个人维护 · 中文 README
+⭐ 11 · HTML · CC-BY-SA-4.0 · 推送 2026-12-27 · [GitHub](https://github.com/Haozhe-Xing/fun-rec-mdbook) · [官网](https://haozhe-xing.github.io/fun-rec-mdbook/) · 个人维护 · 中文 README
 
 **为推荐系统/计算广告 auto research 提供可引用资料的双语知识库**
 

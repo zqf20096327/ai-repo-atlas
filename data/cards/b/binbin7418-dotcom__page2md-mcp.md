@@ -1,6 +1,6 @@
 # binbin7418-dotcom/page2md-mcp
 
-⭐ 3 · Python · MIT · 推送 2026-12-26 · [GitHub](https://github.com/binbin7418-dotcom/page2md-mcp) · 个人维护
+⭐ 3 · Python · MIT · 推送 2026-12-27 · [GitHub](https://github.com/binbin7418-dotcom/page2md-mcp) · 个人维护
 
 **将文档网页转为干净 Markdown 的 MCP 服务器，面向 RAG 流程**
 

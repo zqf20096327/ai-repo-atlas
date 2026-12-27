@@ -1,6 +1,6 @@
 # Haruhi764/SaturnCAD-Skill
 
-⭐ 586 · Python · MIT · 推送 2026-12-25 · [GitHub](https://github.com/Haruhi764/SaturnCAD-Skill) · 个人维护 · 中文 README
+⭐ 598 · Python · MIT · 推送 2026-12-25 · [GitHub](https://github.com/Haruhi764/SaturnCAD-Skill) · 个人维护 · 中文 README
 
 **给 Codex 等 AI Agent 用的二维 CAD 自动绘图与验收技能包**
 

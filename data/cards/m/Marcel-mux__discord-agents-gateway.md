@@ -1,6 +1,6 @@
 # Marcel-mux/discord-agents-gateway
 
-⭐ 3 · Python · 推送 2026-12-26 · [GitHub](https://github.com/Marcel-mux/discord-agents-gateway) · 个人维护
+⭐ 3 · Python · 推送 2026-12-27 · [GitHub](https://github.com/Marcel-mux/discord-agents-gateway) · 个人维护
 
 **通过 Discord 远程控制 Antigravity/Codex CLI 的网关**
 

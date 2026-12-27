@@ -1,6 +1,6 @@
 # itsthecsguy/loopy
 
-⭐ 76 · Rust · Apache-2.0 · 推送 2026-12-26 · [GitHub](https://github.com/itsthecsguy/loopy) · 个人维护
+⭐ 77 · Rust · Apache-2.0 · 推送 2026-12-27 · [GitHub](https://github.com/itsthecsguy/loopy) · 个人维护
 
 **本地运行 GGUF 模型的 Rust 推理引擎，支持 Metal 与 CUDA**
 

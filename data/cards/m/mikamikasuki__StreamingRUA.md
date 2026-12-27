@@ -1,6 +1,6 @@
 # mikamikasuki/StreamingRUA
 
-⭐ 71 · Python · NOASSERTION · 推送 2026-12-25 · [GitHub](https://github.com/mikamikasuki/StreamingRUA) · [官网](https://arxiv.org/abs/2612.37232) · 个人维护
+⭐ 87 · Python · NOASSERTION · 推送 2026-12-25 · [GitHub](https://github.com/mikamikasuki/StreamingRUA) · [官网](https://arxiv.org/abs/2612.37232) · 个人维护
 
 **给流式机器人 agent 的实时运动控制理论库**
 

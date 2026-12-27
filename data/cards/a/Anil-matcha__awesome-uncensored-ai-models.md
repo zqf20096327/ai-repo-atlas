@@ -1,6 +1,6 @@
 # Anil-matcha/awesome-uncensored-ai-models
 
-⭐ 25 · NOASSERTION · 推送 2026-11-24 · [GitHub](https://github.com/Anil-matcha/awesome-uncensored-ai-models) · 个人维护
+⭐ 29 · NOASSERTION · 推送 2026-11-24 · [GitHub](https://github.com/Anil-matcha/awesome-uncensored-ai-models) · 个人维护
 
 **低过滤/消融版语言、图像、视频模型的溯源索引清单**
 

@@ -1,6 +1,6 @@
 # marcin-titkin/lutcore
 
-⭐ 12 · C++ · AGPL-3.0 · 推送 2026-12-26 · [GitHub](https://github.com/marcin-titkin/lutcore) · [官网](https://lutcore.titkin.com) · 个人维护
+⭐ 14 · C++ · AGPL-3.0 · 推送 2026-12-26 · [GitHub](https://github.com/marcin-titkin/lutcore) · [官网](https://lutcore.titkin.com) · 个人维护
 
 **在 6W CPU 上运行 20B–30B 三值 MoE 模型的 C++ 推理引擎**
 

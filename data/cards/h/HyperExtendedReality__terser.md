@@ -1,6 +1,6 @@
 # HyperExtendedReality/terser
 
-⭐ 4 · Python · GPL-3.0 · 推送 2026-12-22 · [GitHub](https://github.com/HyperExtendedReality/terser) · 组织维护
+⭐ 4 · Python · GPL-3.0 · 推送 2026-12-27 · [GitHub](https://github.com/HyperExtendedReality/terser) · 组织维护
 
 **为 AI 编码代理提供无损上下文压缩与代码索引的工具**
 

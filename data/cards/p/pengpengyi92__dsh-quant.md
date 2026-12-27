@@ -1,6 +1,6 @@
 # pengpengyi92/dsh-quant
 
-⭐ 83 · TypeScript · MIT · 推送 2026-12-26 · [GitHub](https://github.com/pengpengyi92/dsh-quant) · 个人维护
+⭐ 83 · TypeScript · MIT · 推送 2026-12-27 · [GitHub](https://github.com/pengpengyi92/dsh-quant) · 个人维护
 
 **面向 AI agent 的量化研究工具插件（59 个工具，dsh 生态）**
 

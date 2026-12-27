@@ -1,6 +1,6 @@
 # omrylcn/loca
 
-⭐ 13 · Rust · AGPL-3.0 · 推送 2026-12-25 · [GitHub](https://github.com/omrylcn/loca) · [官网](https://locaroom.dev) · 个人维护
+⭐ 13 · Rust · AGPL-3.0 · 推送 2026-12-27 · [GitHub](https://github.com/omrylcn/loca) · [官网](https://locaroom.dev) · 个人维护
 
 **自托管团队房间：人与编码 agent 同桌协作**
 

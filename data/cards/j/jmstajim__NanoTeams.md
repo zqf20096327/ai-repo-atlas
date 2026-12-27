@@ -1,6 +1,6 @@
 # jmstajim/NanoTeams
 
-⭐ 37 · Swift · MIT · 推送 2026-12-14 · [GitHub](https://github.com/jmstajim/NanoTeams) · [官网](https://github.com/jmstajim/NanoTeams/releases/) · 个人维护
+⭐ 37 · Swift · MIT · 推送 2026-12-26 · [GitHub](https://github.com/jmstajim/NanoTeams) · [官网](https://github.com/jmstajim/NanoTeams/releases/) · 个人维护
 
 **macOS 本地优先的 AI 编程 Agent 与多智能体团队应用**
 

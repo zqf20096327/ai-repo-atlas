@@ -1,6 +1,6 @@
 # Oleafly/Oleafly
 
-⭐ 1,484 · TypeScript · AGPL-3.0 · 推送 2026-12-26 · [GitHub](https://github.com/Oleafly/Oleafly) · [官网](https://oleafly.com) · 组织维护
+⭐ 1,489 · TypeScript · AGPL-3.0 · 推送 2026-12-27 · [GitHub](https://github.com/Oleafly/Oleafly) · [官网](https://oleafly.com) · 组织维护
 
 **面向科研写作的开源 LaTeX/Typst/Markdown 协作编辑器与 Overleaf 替代**
 

@@ -1,6 +1,6 @@
 # tryopendata/openchart
 
-⭐ 68 · TypeScript · Apache-2.0 · 推送 2026-12-25 · [GitHub](https://github.com/tryopendata/openchart) · [官网](https://openchart.steamfield.io) · 组织维护
+⭐ 68 · TypeScript · Apache-2.0 · 推送 2026-12-26 · [GitHub](https://github.com/tryopendata/openchart) · [官网](https://openchart.steamfield.io) · 组织维护
 
 **JSON 规格驱动的出版级图表引擎，支持 LLM 生成图表**
 

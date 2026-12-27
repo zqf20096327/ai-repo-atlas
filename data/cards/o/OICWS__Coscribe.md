@@ -1,6 +1,6 @@
 # OICWS/Coscribe
 
-⭐ 114 · Python · MIT · 推送 2026-12-26 · [GitHub](https://github.com/OICWS/Coscribe) · [官网](https://oicws.github.io/Coscribe/) · 个人维护 · 中文 README
+⭐ 114 · Python · MIT · 推送 2026-12-27 · [GitHub](https://github.com/OICWS/Coscribe) · [官网](https://oicws.github.io/Coscribe/) · 个人维护 · 中文 README
 
 **面向非技术用户的本地办公 AI 助手：可靠生成、编辑与校验 Office 文档**
 

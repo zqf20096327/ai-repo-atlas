@@ -1,6 +1,6 @@
 # QuesmaOrg/awesome-ai-tokenomics
 
-⭐ 230 · Python · CC0-1.0 · 推送 2026-12-20 · [GitHub](https://github.com/QuesmaOrg/awesome-ai-tokenomics) · 组织维护
+⭐ 231 · Python · CC0-1.0 · 推送 2026-12-27 · [GitHub](https://github.com/QuesmaOrg/awesome-ai-tokenomics) · 组织维护
 
 **LLM/编码 Agent 的 token 成本监测与优化清单**
 

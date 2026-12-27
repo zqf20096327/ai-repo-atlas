@@ -1,6 +1,6 @@
 # litegraphdb/litegraph
 
-⭐ 136 · C# · 推送 2026-12-16 · [GitHub](https://github.com/litegraphdb/litegraph) · [官网](https://litegraphdb.com) · 个人维护
+⭐ 137 · C# · 推送 2026-12-16 · [GitHub](https://github.com/litegraphdb/litegraph) · [官网](https://litegraphdb.com) · 个人维护
 
 **面向 AI 应用的多模态属性图数据库：图/向量/MCP 一体**
 

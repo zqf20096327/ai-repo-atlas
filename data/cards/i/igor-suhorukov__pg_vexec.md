@@ -1,6 +1,6 @@
 # igor-suhorukov/pg_vexec
 
-⭐ 16 · C · 推送 2026-12-26 · [GitHub](https://github.com/igor-suhorukov/pg_vexec) · [官网](https://igor-suhorukov.github.io/blog/2026/10/07/vectorized-postgresql-extension/) · 个人维护
+⭐ 17 · C · 推送 2026-12-27 · [GitHub](https://github.com/igor-suhorukov/pg_vexec) · [官网](https://igor-suhorukov.github.io/blog/2026/10/07/vectorized-postgresql-extension/) · 个人维护
 
 **PostgreSQL 19 向量化查询执行扩展，加速 OLAP 分析**
 

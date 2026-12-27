@@ -1,6 +1,6 @@
 # termaxa/termaxa
 
-⭐ 33 · Rust · Apache-2.0 · 推送 2026-12-26 · [GitHub](https://github.com/termaxa/termaxa) · [官网](https://termaxa.com) · 组织维护
+⭐ 33 · Rust · Apache-2.0 · 推送 2026-12-27 · [GitHub](https://github.com/termaxa/termaxa) · [官网](https://termaxa.com) · 组织维护
 
 **拦截 AI 编码代理破坏性命令的 Rust 钩子，可备份回滚**
 

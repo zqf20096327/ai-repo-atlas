@@ -1,6 +1,6 @@
 # asimfish/awesome_loop_transformer
 
-⭐ 64 · Python · NOASSERTION · 推送 2026-12-25 · [GitHub](https://github.com/asimfish/awesome_loop_transformer) · [官网](https://asimfish.github.io/awesome_loop_transformer/) · 个人维护 · 中文 README
+⭐ 82 · Python · NOASSERTION · 推送 2026-12-25 · [GitHub](https://github.com/asimfish/awesome_loop_transformer) · [官网](https://asimfish.github.io/awesome_loop_transformer/) · 个人维护 · 中文 README
 
 **循环 transformer 研究者的论文、开源模型与指南清单**
 

@@ -1,6 +1,6 @@
 # ImMappyJ/ps-ai
 
-⭐ 10 · TypeScript · GPL-3.0 · 推送 2026-11-04 · [GitHub](https://github.com/ImMappyJ/ps-ai) · [官网](https://www.itsmygo.cn) · 个人维护 · 中文 README
+⭐ 10 · TypeScript · GPL-3.0 · 推送 2026-12-27 · [GitHub](https://github.com/ImMappyJ/ps-ai) · [官网](https://www.itsmygo.cn) · 个人维护 · 中文 README
 
 **Photoshop 插件：圈选区域调用多模型 AI 生成并回填图层**
 

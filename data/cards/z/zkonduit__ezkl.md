@@ -1,6 +1,6 @@
 # zkonduit/ezkl
 
-⭐ 1,240 · Rust · 推送 2026-12-07 · [GitHub](https://github.com/zkonduit/ezkl) · [官网](https://docs.ezkl.xyz/) · 组织维护
+⭐ 1,241 · Rust · 推送 2026-12-07 · [GitHub](https://github.com/zkonduit/ezkl) · [官网](https://docs.ezkl.xyz/) · 组织维护
 
 **面向开发者的深度学习模型 zk-SNARK 推理与证明库**
 

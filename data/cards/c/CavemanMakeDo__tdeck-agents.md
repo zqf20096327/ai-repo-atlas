@@ -1,6 +1,6 @@
 # CavemanMakeDo/tdeck-agents
 
-⭐ 3 · C++ · GPL-3.0 · 推送 2026-12-25 · [GitHub](https://github.com/CavemanMakeDo/tdeck-agents) · [官网](https://cavemanmakedo.github.io/tdeck-agents/) · 个人维护
+⭐ 3 · C++ · GPL-3.0 · 推送 2026-12-27 · [GitHub](https://github.com/CavemanMakeDo/tdeck-agents) · [官网](https://cavemanmakedo.github.io/tdeck-agents/) · 个人维护
 
 **把 LilyGO T-Deck 变成局域网内 AI Agent 口袋终端**
 

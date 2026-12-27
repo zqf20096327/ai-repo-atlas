@@ -1,6 +1,6 @@
 # Kikobeats/isolated-function
 
-⭐ 24 · JavaScript · MIT · 推送 2026-12-10 · [GitHub](https://github.com/Kikobeats/isolated-function) · [官网](https://isolated-function.js.org/) · 个人维护
+⭐ 24 · JavaScript · MIT · 推送 2026-12-27 · [GitHub](https://github.com/Kikobeats/isolated-function) · [官网](https://isolated-function.js.org/) · 个人维护
 
 **让 agent/插件/工作流在隔离 Node.js 进程中安全运行 JS**
 

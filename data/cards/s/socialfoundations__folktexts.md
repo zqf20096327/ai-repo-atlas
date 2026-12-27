@@ -1,6 +1,6 @@
 # socialfoundations/folktexts
 
-⭐ 30 · Jupyter Notebook · MIT · 推送 2026-07-07 · [GitHub](https://github.com/socialfoundations/folktexts) · [官网](https://socialfoundations.github.io/folktexts/) · 组织维护
+⭐ 30 · Jupyter Notebook · MIT · 推送 2026-12-27 · [GitHub](https://github.com/socialfoundations/folktexts) · [官网](https://socialfoundations.github.io/folktexts/) · 组织维护
 
 **基于真实调查数据的 LLM 不确定性/校准/公平性评测工具**
 

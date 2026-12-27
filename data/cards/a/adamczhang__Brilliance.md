@@ -1,6 +1,6 @@
 # adamczhang/Brilliance
 
-⭐ 118 · C++ · Apache-2.0 · 推送 2026-12-25 · [GitHub](https://github.com/adamczhang/Brilliance) · [官网](https://brilliance.azhang.me) · 组织维护
+⭐ 120 · C++ · Apache-2.0 · 推送 2026-12-27 · [GitHub](https://github.com/adamczhang/Brilliance) · [官网](https://brilliance.azhang.me) · 组织维护
 
 **AMD RDNA4 显卡的 Windows 本地 LLM 推理服务器**
 

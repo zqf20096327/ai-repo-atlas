@@ -1,6 +1,6 @@
 # daonhan/ralph
 
-⭐ 23 · TypeScript · MIT · 推送 2026-12-15 · [GitHub](https://github.com/daonhan/ralph) · [官网](https://www.npmjs.com/package/@daonhan/ralph) · 个人维护
+⭐ 23 · TypeScript · MIT · 推送 2026-12-27 · [GitHub](https://github.com/daonhan/ralph) · [官网](https://www.npmjs.com/package/@daonhan/ralph) · 个人维护
 
 **在 Docker 沙箱中循环运行 Claude Code/Codex 完成开发任务的编排 CLI**
 

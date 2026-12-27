@@ -1,6 +1,6 @@
 # huggingface/smolagents
 
-⭐ 30,993 · Python · Apache-2.0 · 推送 2026-12-24 · [GitHub](https://github.com/huggingface/smolagents) · [官网](https://huggingface.co/docs/smolagents) · 组织维护
+⭐ 31,009 · Python · Apache-2.0 · 推送 2026-12-24 · [GitHub](https://github.com/huggingface/smolagents) · [官网](https://huggingface.co/docs/smolagents) · 组织维护
 
 **让 agent 用代码思考的最简 agent 构建库**
 

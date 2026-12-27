@@ -1,6 +1,6 @@
 # nicremo/gguf-check
 
-⭐ 17 · Python · MIT · 推送 2026-12-23 · [GitHub](https://github.com/nicremo/gguf-check) · 个人维护
+⭐ 18 · Python · MIT · 推送 2026-12-23 · [GitHub](https://github.com/nicremo/gguf-check) · 个人维护
 
 **扫描本地 LLM 模型文件以发现隐藏恶意内容的只读工具**
 

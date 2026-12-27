@@ -1,6 +1,6 @@
 # Lling0000/OpenCMO
 
-⭐ 130 · Python · 推送 2026-12-25 · [GitHub](https://github.com/Lling0000/OpenCMO) · [官网](https://www.aidcmo.com/) · 个人维护 · 中文 README
+⭐ 130 · Python · 推送 2026-12-27 · [GitHub](https://github.com/Lling0000/OpenCMO) · [官网](https://www.aidcmo.com/) · 个人维护 · 中文 README
 
 **自托管多 agent AI 首席营销官：搜索可见性与增长分析工作台**
 

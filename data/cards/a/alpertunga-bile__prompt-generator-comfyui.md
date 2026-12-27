@@ -1,6 +1,6 @@
 # alpertunga-bile/prompt-generator-comfyui
 
-⭐ 119 · Python · MIT · 推送 2026-11-06 · [GitHub](https://github.com/alpertunga-bile/prompt-generator-comfyui) · 个人维护
+⭐ 120 · Python · MIT · 推送 2026-11-06 · [GitHub](https://github.com/alpertunga-bile/prompt-generator-comfyui) · 个人维护
 
 **ComfyUI 自定义节点：用文本生成模型产出绘画提示词**
 

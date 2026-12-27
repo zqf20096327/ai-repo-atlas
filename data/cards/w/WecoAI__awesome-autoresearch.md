@@ -1,6 +1,6 @@
 # WecoAI/awesome-autoresearch
 
-⭐ 1,086 · CC0-1.0 · 推送 2026-12-26 · [GitHub](https://github.com/WecoAI/awesome-autoresearch) · 组织维护
+⭐ 1,085 · CC0-1.0 · 推送 2026-12-26 · [GitHub](https://github.com/WecoAI/awesome-autoresearch) · 组织维护
 
 **AutoResearch 用例与开源实现的策展清单**
 

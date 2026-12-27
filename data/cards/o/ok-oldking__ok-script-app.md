@@ -1,6 +1,6 @@
 # ok-oldking/ok-script-app
 
-⭐ 239 · Python · 推送 2026-12-16 · [GitHub](https://github.com/ok-oldking/ok-script-app) · 个人维护 · 中文 README
+⭐ 240 · Python · 推送 2026-12-16 · [GitHub](https://github.com/ok-oldking/ok-script-app) · 个人维护 · 中文 README
 
 **Windows/模拟器游戏自动化的 Python 项目模板，带 GUI**
 

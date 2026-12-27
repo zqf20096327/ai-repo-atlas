@@ -1,10 +1,10 @@
 # openclaw/clawsweeper
 
-⭐ 2,021 · TypeScript · MIT · 推送 2026-12-26 · [GitHub](https://github.com/openclaw/clawsweeper) · [官网](https://clawsweeper.bot) · 组织维护
+⭐ 2,022 · TypeScript · MIT · 推送 2026-12-27 · [GitHub](https://github.com/openclaw/clawsweeper) · [官网](https://clawsweeper.bot) · 组织维护
 
-**为 OpenClaw 仓库审查 issue/PR 并给出关闭建议的机器人**
+**为 OpenClaw 仓库扫描 issue/PR 并提出关闭建议的 AI 审查机器人**
 
-面向 OpenClaw 系列仓库的保守型审查机器人：定时扫描开放的 issue 与 PR，事件触发时可做单项低延迟审查，为每条记录生成含决策、证据与建议评论的报告。关闭提案需通过确定性安全门控（标签、维护者身份、快照漂移、仓库规则等检查），仅对明确列出的关闭理由执行 apply。维护者可用 @clawsweeper 评论命令请求审查、重审、解释或停止；提供只读仪表盘与 triage 页面。仅服务于 OpenClaw/* 仓库，非通用工具。
+ClawSweeper 是面向 OpenClaw 系列 GitHub 仓库的保守型审查机器人：按周定时及事件驱动扫描开放的 issue 与 PR，生成含决策、证据和建议维护者评论的持久化审查记录，并将结果同步到每项一条的公开评论。关闭操作仅在命中明确规则（已在 main 实现、无法复现、重复/被取代、外部 PR 长期停滞等）且通过确定性安全门禁后执行。维护者可通过 @clawsweeper 命令请求审查、解释或停止处理；另提供 Cloudflare 上的只读仪表盘与分类页面。定位是仓库维护者与贡献者的 backlog 管理工具。
 
 ## 筛选速览
 
@@ -20,16 +20,16 @@
 
 ## 能力要点
 
-- 定时与事件驱动两种审查通道，报告含决策、证据与 GitHub 快照哈希
-- 每条目同步单个可原地编辑的公开审查评论，避免重复发布
-- 确定性安全门控与仓库配置文件限制 apply 行为
-- @clawsweeper review/re-review/explain/stop 评论命令
+- 定时与事件驱动扫描 issue/PR，输出含证据与快照哈希的持久化审查记录
+- 确定性安全门禁：仅在实现已合入、无法复现、重复等高置信场景提议关闭
+- @clawsweeper review/re-review/explain/stop 评论命令交互
+- Cloudflare Durable Object/R2 存储状态并提供只读仪表盘
 
 ## 适用场景
 
-- 每周自动审查仓库积压的 issue 与 PR 并建议可关闭项
-- 维护者通过评论命令请求单项审查或解释
-- 用咨询性标签筛选当前可修复、缺信息或需安全评审的 issue
+- 为活跃开源仓库自动分诊积压的 issue 与 PR
+- 识别已在 main 分支实现或无法复现的可关闭项
+- 通过分类标签筛选 good first issue、缺信息等条目
 
 ## 场景标签
 
@@ -38,7 +38,7 @@
 ## 证据(README 行号)
 
 > L5: ClawSweeper is the conservative review bot for OpenClaw repositories. It keeps
-> L113: ClawSweeper may propose a close only when the item is clearly one of these:
+> L57: decision. Reviews also persist a typed, proposal-only root-cause assessment with
 > L231: - review lane: scheduled and event-driven issue/PR reviews, durable reports, and
 
 ## 星数曲线
@@ -55,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-26 · 置信度 mid · 依据 README sha `866c49833771` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-27 · 置信度 mid · 依据 README sha `d3b96875a743` · [字段定义](../../DATASET.md)*

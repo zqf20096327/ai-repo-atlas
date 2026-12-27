@@ -1,6 +1,6 @@
 # hulibuld/dsh-get-it-for-free
 
-⭐ 43 · JavaScript · NOASSERTION · 推送 2026-12-26 · [GitHub](https://github.com/hulibuld/dsh-get-it-for-free) · [官网](https://www.npmjs.com/package/dsh-get-it-for-free) · 个人维护 · 中文 README
+⭐ 44 · JavaScript · NOASSERTION · 推送 2026-12-27 · [GitHub](https://github.com/hulibuld/dsh-get-it-for-free) · [官网](https://www.npmjs.com/package/dsh-get-it-for-free) · 个人维护 · 中文 README
 
 **把各厂商免费/签到型账号渠道接入 DSH 的插件**
 

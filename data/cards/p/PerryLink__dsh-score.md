@@ -1,6 +1,6 @@
 # PerryLink/dsh-score
 
-⭐ 17 · TypeScript · Apache-2.0 · 推送 2026-12-26 · [GitHub](https://github.com/PerryLink/dsh-score) · [官网](https://www.npmjs.com/package/dsh-score) · 组织维护 · 中文 README
+⭐ 18 · TypeScript · Apache-2.0 · 推送 2026-12-27 · [GitHub](https://github.com/PerryLink/dsh-score) · [官网](https://www.npmjs.com/package/dsh-score) · 组织维护 · 中文 README
 
 **为 DeepSeek Harness 插件输出带证据链接的五维质量评分卡**
 

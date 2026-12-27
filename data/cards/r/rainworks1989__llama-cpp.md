@@ -1,6 +1,6 @@
 # rainworks1989/llama-cpp
 
-⭐ 367 · Rust · NOASSERTION · 推送 2026-12-24 · [GitHub](https://github.com/rainworks1989/llama-cpp) · [官网](https://rainworks1989.github.io/llama-cpp/) · 个人维护
+⭐ 438 · Rust · NOASSERTION · 推送 2026-12-24 · [GitHub](https://github.com/rainworks1989/llama-cpp) · [官网](https://rainworks1989.github.io/llama-cpp/) · 个人维护
 
 **本地运行 LLM 的 C/C++ 推理引擎 Windows 参考页**
 

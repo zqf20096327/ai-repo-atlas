@@ -1,6 +1,6 @@
 # merlinwarage/LlamaC
 
-⭐ 21 · C · MIT · 推送 2026-12-25 · [GitHub](https://github.com/merlinwarage/LlamaC) · [官网](https://merlinw.org) · 个人维护
+⭐ 21 · C · MIT · 推送 2026-12-27 · [GitHub](https://github.com/merlinwarage/LlamaC) · [官网](https://merlinw.org) · 个人维护
 
 **Windows 本地 LLM 纯 C 聊天客户端，免安装免运行时**
 

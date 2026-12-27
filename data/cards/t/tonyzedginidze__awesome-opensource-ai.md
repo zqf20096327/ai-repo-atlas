@@ -1,6 +1,6 @@
 # tonyzedginidze/awesome-opensource-ai
 
-⭐ 5,159 · Python · CC0-1.0 · 推送 2026-12-26 · [GitHub](https://github.com/tonyzedginidze/awesome-opensource-ai) · [官网](https://awesomeosai.com) · 组织维护
+⭐ 5,165 · Python · CC0-1.0 · 推送 2026-12-27 · [GitHub](https://github.com/tonyzedginidze/awesome-opensource-ai) · [官网](https://awesomeosai.com) · 组织维护
 
 **开源 AI 项目精选清单：帮 AI 开发者找模型/库/工具/基建**
 

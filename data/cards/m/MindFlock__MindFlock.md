@@ -1,6 +1,6 @@
 # MindFlock/MindFlock
 
-⭐ 17 · Python · Apache-2.0 · 推送 2026-12-26 · [GitHub](https://github.com/MindFlock/MindFlock) · [官网](https://mindflock.ai) · 个人维护
+⭐ 17 · Python · Apache-2.0 · 推送 2026-12-27 · [GitHub](https://github.com/MindFlock/MindFlock) · [官网](https://mindflock.ai) · 个人维护
 
 **把工单队列自动变成 AI 编码 agent 会话的本地编排器**
 

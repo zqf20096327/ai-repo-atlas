@@ -1,6 +1,6 @@
 # kiycoh/silica-core
 
-⭐ 72 · Python · AGPL-3.0 · 推送 2026-12-24 · [GitHub](https://github.com/kiycoh/silica-core) · [官网](silica-agent.dev) · 个人维护
+⭐ 72 · Python · AGPL-3.0 · 推送 2026-12-27 · [GitHub](https://github.com/kiycoh/silica-core) · [官网](silica-agent.dev) · 个人维护
 
 **面向编码 agent 的本地证据检索引擎：文件/搜索/读取经 MCP 交付**
 

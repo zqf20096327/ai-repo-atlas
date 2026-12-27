@@ -1,6 +1,6 @@
 # ara-mkr/BetterClaude
 
-⭐ 12 · CSS · MIT · 推送 2026-10-04 · [GitHub](https://github.com/ara-mkr/BetterClaude) · 个人维护
+⭐ 13 · CSS · MIT · 推送 2026-10-04 · [GitHub](https://github.com/ara-mkr/BetterClaude) · 个人维护
 
 **给 Claude 桌面用户的增强套件：主题、插件与 Code 工作台**
 

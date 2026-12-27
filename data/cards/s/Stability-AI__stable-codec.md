@@ -1,6 +1,6 @@
 # Stability-AI/stable-codec
 
-⭐ 448 · Python · MIT · 推送 2026-07-17 · [GitHub](https://github.com/Stability-AI/stable-codec) · [官网](https://stability-ai.github.io/stable-codec-demo/) · 组织维护
+⭐ 449 · Python · MIT · 推送 2026-07-17 · [GitHub](https://github.com/Stability-AI/stable-codec) · [官网](https://stability-ai.github.io/stable-codec-demo/) · 组织维护
 
 **低码率高音质语音编解码 Transformer 模型的训练与推理代码库**
 

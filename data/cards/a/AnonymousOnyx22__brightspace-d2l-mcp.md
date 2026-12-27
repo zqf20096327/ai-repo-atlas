@@ -1,6 +1,6 @@
 # AnonymousOnyx22/brightspace-d2l-mcp
 
-⭐ 10 · TypeScript · NOASSERTION · 推送 2026-12-21 · [GitHub](https://github.com/AnonymousOnyx22/brightspace-d2l-mcp) · [官网](https://brightspacemcp.com) · 个人维护
+⭐ 10 · TypeScript · NOASSERTION · 推送 2026-12-26 · [GitHub](https://github.com/AnonymousOnyx22/brightspace-d2l-mcp) · [官网](https://brightspacemcp.com) · 个人维护
 
 **让学生通过 AI 助手查询 Brightspace 作业、成绩与课程的 MCP 服务器**
 

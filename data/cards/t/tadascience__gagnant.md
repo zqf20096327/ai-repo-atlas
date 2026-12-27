@@ -1,6 +1,6 @@
 # tadascience/gagnant
 
-⭐ 11 · R · NOASSERTION · 推送 2026-12-23 · [GitHub](https://github.com/tadascience/gagnant) · [官网](https://tada.science/gagnant/) · 组织维护
+⭐ 11 · R · NOASSERTION · 推送 2026-12-27 · [GitHub](https://github.com/tadascience/gagnant) · [官网](https://tada.science/gagnant/) · 组织维护
 
 **Mistral AI API 的非官方 R 客户端：OCR、对话、转录等**
 

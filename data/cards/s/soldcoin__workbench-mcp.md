@@ -1,6 +1,6 @@
 # soldcoin/workbench-mcp
 
-⭐ 3 · JavaScript · MIT · 推送 2026-12-26 · [GitHub](https://github.com/soldcoin/workbench-mcp) · 个人维护
+⭐ 3 · JavaScript · MIT · 推送 2026-12-27 · [GitHub](https://github.com/soldcoin/workbench-mcp) · 个人维护
 
 **多工作区 MCP 服务器：让 AI 客户端经安全边界操作 Git/GitHub/Shell**
 

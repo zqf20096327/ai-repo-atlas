@@ -1,6 +1,6 @@
 # Aketirani/audio-mnist
 
-⭐ 12 · Python · 推送 2026-12-25 · [GitHub](https://github.com/Aketirani/audio-mnist) · 个人维护
+⭐ 12 · Python · 推送 2026-12-27 · [GitHub](https://github.com/Aketirani/audio-mnist) · 个人维护
 
 **从音频特征识别说话人性别的机器学习项目**
 

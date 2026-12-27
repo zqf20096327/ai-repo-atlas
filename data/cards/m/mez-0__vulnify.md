@@ -1,6 +1,6 @@
 # mez-0/vulnify
 
-⭐ 41 · Python · MIT · 推送 2026-12-20 · [GitHub](https://github.com/mez-0/vulnify) · 个人维护
+⭐ 41 · Python · MIT · 推送 2026-12-27 · [GitHub](https://github.com/mez-0/vulnify) · 个人维护
 
 **给安全从业者的 CVE 数据管道：聚合成 SQLite 并经 MCP 提供给 AI agent 查询**
 

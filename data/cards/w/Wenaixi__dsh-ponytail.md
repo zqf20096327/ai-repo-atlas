@@ -1,6 +1,6 @@
 # Wenaixi/dsh-ponytail
 
-⭐ 75 · JavaScript · MIT · 推送 2026-12-26 · [GitHub](https://github.com/Wenaixi/dsh-ponytail) · [官网](https://www.npmjs.com/package/@wenaixi/dsh-ponytail) · 个人维护 · 中文 README
+⭐ 76 · JavaScript · MIT · 推送 2026-12-26 · [GitHub](https://github.com/Wenaixi/dsh-ponytail) · [官网](https://www.npmjs.com/package/@wenaixi/dsh-ponytail) · 个人维护 · 中文 README
 
 **面向 DeepSeek Harness 用户的代码精简理念技能插件（6 技能）**
 

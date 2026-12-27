@@ -1,6 +1,6 @@
 # sneezeparty/soupy
 
-⭐ 39 · Python · 推送 2026-11-12 · [GitHub](https://github.com/sneezeparty/soupy) · 个人维护
+⭐ 39 · Python · 推送 2026-12-27 · [GitHub](https://github.com/sneezeparty/soupy) · 个人维护
 
 **全本地 Discord 机器人：对话、RAG 记忆、自主发帖与图像生成**
 

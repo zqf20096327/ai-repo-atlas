@@ -1,6 +1,6 @@
 # hummat/paperpipe
 
-⭐ 39 · Python · MIT · 推送 2026-12-21 · [GitHub](https://github.com/hummat/paperpipe) · [官网](https://hummat.github.io/paperpipe/) · 个人维护
+⭐ 40 · Python · MIT · 推送 2026-12-21 · [GitHub](https://github.com/hummat/paperpipe) · [官网](https://hummat.github.io/paperpipe/) · 个人维护
 
 **为编码 Agent 提供论文公式与上下文的本地文献数据库**
 

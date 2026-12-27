@@ -1,6 +1,6 @@
 # RED-MLab/pista-local-ai
 
-⭐ 10 · Rust · MIT · 推送 2026-12-26 · [GitHub](https://github.com/RED-MLab/pista-local-ai) · 组织维护
+⭐ 10 · Rust · MIT · 推送 2026-12-27 · [GitHub](https://github.com/RED-MLab/pista-local-ai) · 组织维护
 
 **Windows/Linux 本地 AI 模型桌面聊天应用，离线私密**
 

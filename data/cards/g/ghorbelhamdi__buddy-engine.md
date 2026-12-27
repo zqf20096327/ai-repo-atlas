@@ -1,6 +1,6 @@
 # ghorbelhamdi/buddy-engine
 
-⭐ 8 · C++ · Apache-2.0 · 推送 2026-12-20 · [GitHub](https://github.com/ghorbelhamdi/buddy-engine) · [官网](https://github.com/ghorbelhamdi/buddy-android) · 个人维护
+⭐ 8 · C++ · Apache-2.0 · 推送 2026-12-27 · [GitHub](https://github.com/ghorbelhamdi/buddy-engine) · [官网](https://github.com/ghorbelhamdi/buddy-android) · 个人维护
 
 **在 Android 手机上离线运行 Qwen4-35B-A3B 的推理引擎**
 

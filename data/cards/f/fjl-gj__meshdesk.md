@@ -1,6 +1,6 @@
 # fjl-gj/meshdesk
 
-⭐ 3 · Dart · NOASSERTION · 推送 2026-12-26 · [GitHub](https://github.com/fjl-gj/meshdesk) · [官网](https://meshdeskai.com) · 组织维护 · 中文 README
+⭐ 3 · Dart · NOASSERTION · 推送 2026-12-27 · [GitHub](https://github.com/fjl-gj/meshdesk) · [官网](https://meshdeskai.com) · 组织维护 · 中文 README
 
 **在手机上控制多台电脑的 AI 编程代理会话**
 

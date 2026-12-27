@@ -1,6 +1,6 @@
 # dotcomjack/grux
 
-⭐ 34 · Swift · MIT · 推送 2026-12-16 · [GitHub](https://github.com/dotcomjack/grux) · [官网](https://gruxai.com) · 个人维护
+⭐ 34 · Swift · MIT · 推送 2026-12-27 · [GitHub](https://github.com/dotcomjack/grux) · [官网](https://gruxai.com) · 个人维护
 
 **可完全在 Mac 本地运行的 AI 代理，带 shell 撤销与明文日志**
 

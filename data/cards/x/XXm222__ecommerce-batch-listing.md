@@ -1,6 +1,6 @@
 # XXm222/ecommerce-batch-listing
 
-⭐ 53 · TypeScript · Apache-2.0 · 推送 2026-12-26 · [GitHub](https://github.com/XXm222/ecommerce-batch-listing) · 个人维护 · 中文 README
+⭐ 55 · TypeScript · Apache-2.0 · 推送 2026-12-27 · [GitHub](https://github.com/XXm222/ecommerce-batch-listing) · 个人维护 · 中文 README
 
 **给电商卖家在本地批量整理商品资料并按店保存草稿的桌面工作台**
 

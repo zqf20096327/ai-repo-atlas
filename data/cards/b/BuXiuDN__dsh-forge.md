@@ -1,6 +1,6 @@
 # BuXiuDN/dsh-forge
 
-⭐ 3 · JavaScript · MIT · 推送 2026-12-14 · [GitHub](https://github.com/BuXiuDN/dsh-forge) · 个人维护 · 中文 README
+⭐ 3 · JavaScript · MIT · 推送 2026-12-27 · [GitHub](https://github.com/BuXiuDN/dsh-forge) · 个人维护 · 中文 README
 
 **DSH 插件：把需求拆成阶段计划并由子代理执行**
 

@@ -1,6 +1,6 @@
 # zidniryi/lembar
 
-⭐ 19 · TypeScript · MIT · 推送 2026-12-26 · [GitHub](https://github.com/zidniryi/lembar) · [官网](https://zidniryi.my.id/lembar) · 个人维护
+⭐ 22 · TypeScript · MIT · 推送 2026-12-26 · [GitHub](https://github.com/zidniryi/lembar) · [官网](https://zidniryi.my.id/lembar) · 个人维护
 
 **本地优先的 Markdown 笔记编辑器，支持 wiki 链接、图谱与 MCP 供 AI 只读访问**
 

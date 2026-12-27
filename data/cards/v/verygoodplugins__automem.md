@@ -1,6 +1,6 @@
 # verygoodplugins/automem
 
-⭐ 838 · Python · MIT · 推送 2026-12-26 · [GitHub](https://github.com/verygoodplugins/automem) · [官网](https://automem.ai/) · 组织维护
+⭐ 838 · Python · MIT · 推送 2026-12-27 · [GitHub](https://github.com/verygoodplugins/automem) · [官网](https://automem.ai/) · 组织维护
 
 **为 AI 助手提供跨会话长期记忆的图+向量存储服务**
 

@@ -1,6 +1,6 @@
 # youichi-uda/blender-mcp-pro
 
-⭐ 35 · Python · 推送 2026-12-24 · [GitHub](https://github.com/youichi-uda/blender-mcp-pro) · [官网](https://blender-mcp-pro.abyo.net) · 个人维护
+⭐ 36 · Python · 推送 2026-12-24 · [GitHub](https://github.com/youichi-uda/blender-mcp-pro) · [官网](https://blender-mcp-pro.abyo.net) · 个人维护
 
 **付费 MCP 服务器：让 AI 助手用自然语言控制 Blender**
 

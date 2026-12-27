@@ -1,6 +1,6 @@
 # ersingvn/ludra
 
-⭐ 25 · TypeScript · MIT · 推送 2026-12-19 · [GitHub](https://github.com/ersingvn/ludra) · 个人维护
+⭐ 26 · TypeScript · MIT · 推送 2026-12-19 · [GitHub](https://github.com/ersingvn/ludra) · 个人维护
 
 **面向 AI agent 的游戏引擎：游戏即 JSON，可无头自测**
 

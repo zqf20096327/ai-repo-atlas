@@ -1,6 +1,6 @@
 # mingzi206-gh/AetherHub
 
-⭐ 152 · Python · NOASSERTION · 推送 2026-12-26 · [GitHub](https://github.com/mingzi206-gh/AetherHub) · [官网](https://github.com/mingzi206-gh/AetherHub/releases) · 个人维护 · 中文 README
+⭐ 164 · Python · NOASSERTION · 推送 2026-12-27 · [GitHub](https://github.com/mingzi206-gh/AetherHub) · [官网](https://github.com/mingzi206-gh/AetherHub/releases) · 个人维护 · 中文 README
 
 **多引擎模型部署与 OpenAI/Anthropic 统一网关的自托管编排器**
 

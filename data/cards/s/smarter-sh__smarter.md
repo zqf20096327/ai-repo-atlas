@@ -1,6 +1,6 @@
 # smarter-sh/smarter
 
-⭐ 18 · Python · AGPL-3.0 · 推送 2026-12-26 · [GitHub](https://github.com/smarter-sh/smarter) · [官网](https://smarter.sh/) · 组织维护
+⭐ 18 · Python · AGPL-3.0 · 推送 2026-12-27 · [GitHub](https://github.com/smarter-sh/smarter) · [官网](https://smarter.sh/) · 组织维护
 
 **企业自托管 AI 平台：代理网关+YAML 声明式管理 LLM 应用**
 

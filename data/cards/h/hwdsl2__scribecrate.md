@@ -1,6 +1,6 @@
 # hwdsl2/scribecrate
 
-⭐ 129 · Python · NOASSERTION · 推送 2026-12-13 · [GitHub](https://github.com/hwdsl2/scribecrate) · [官网](https://scribecrate.com) · 组织维护 · 中文 README
+⭐ 130 · Python · NOASSERTION · 推送 2026-12-13 · [GitHub](https://github.com/hwdsl2/scribecrate) · [官网](https://scribecrate.com) · 组织维护 · 中文 README
 
 **自托管 Whisper 语音转写 API 服务器（Docker 部署）**
 

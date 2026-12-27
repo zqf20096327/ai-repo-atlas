@@ -1,6 +1,6 @@
 # bropines/glossa
 
-⭐ 19 · Rust · Apache-2.0 · 推送 2026-12-22 · [GitHub](https://github.com/bropines/glossa) · [官网](https://github.com/bropines/glossa/releases) · 个人维护
+⭐ 20 · Rust · Apache-2.0 · 推送 2026-12-26 · [GitHub](https://github.com/bropines/glossa) · [官网](https://github.com/bropines/glossa/releases) · 个人维护
 
 **划词即译的桌面翻译工具，支持 OCR、词典与 AI 翻译接口**
 

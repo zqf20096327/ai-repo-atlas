@@ -1,6 +1,6 @@
 # botminter/botminter
 
-⭐ 18 · Rust · Apache-2.0 · 推送 2026-06-19 · [GitHub](https://github.com/botminter/botminter) · [官网](https://www.botminter.ai) · 个人维护
+⭐ 19 · Rust · Apache-2.0 · 推送 2026-06-19 · [GitHub](https://github.com/botminter/botminter) · [官网](https://www.botminter.ai) · 个人维护
 
 **管理多编码 agent 团队的 CLI：统一约定、知识与约束**
 

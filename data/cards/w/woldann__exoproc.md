@@ -1,6 +1,6 @@
 # woldann/exoproc
 
-⭐ 104 · TypeScript · MIT · 推送 2026-12-25 · [GitHub](https://github.com/woldann/exoproc) · 个人维护
+⭐ 104 · TypeScript · MIT · 推送 2026-12-27 · [GitHub](https://github.com/woldann/exoproc) · 个人维护
 
 **将 AI agent 接入 Windows x64 进程做内存与逆向分析的 MCP 工具箱**
 

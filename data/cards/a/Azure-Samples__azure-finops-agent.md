@@ -1,6 +1,6 @@
 # Azure-Samples/azure-finops-agent
 
-⭐ 48 · C# · MIT · 推送 2026-12-26 · [GitHub](https://github.com/Azure-Samples/azure-finops-agent) · [官网](https://azure-finops-agent.com/) · 组织维护
+⭐ 48 · C# · MIT · 推送 2026-12-27 · [GitHub](https://github.com/Azure-Samples/azure-finops-agent) · [官网](https://azure-finops-agent.com/) · 组织维护
 
 **连接 Azure 租户的对话式 FinOps 智能体：成本治理与节省建议**
 

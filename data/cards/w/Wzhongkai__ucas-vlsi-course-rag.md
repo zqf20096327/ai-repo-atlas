@@ -1,6 +1,6 @@
 # Wzhongkai/ucas-vlsi-course-rag
 
-⭐ 3 · Python · MIT · 推送 2026-12-26 · [GitHub](https://github.com/Wzhongkai/ucas-vlsi-course-rag) · 个人维护 · 中文 README
+⭐ 3 · Python · MIT · 推送 2026-12-27 · [GitHub](https://github.com/Wzhongkai/ucas-vlsi-course-rag) · 个人维护 · 中文 README
 
 **UCAS 超大规模集成电路课程的本地 RAG 复习解题工具**
 

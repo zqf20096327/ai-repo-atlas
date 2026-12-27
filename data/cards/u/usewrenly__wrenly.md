@@ -1,6 +1,6 @@
 # usewrenly/wrenly
 
-⭐ 22 · TypeScript · NOASSERTION · 推送 2026-12-22 · [GitHub](https://github.com/usewrenly/wrenly) · [官网](https://usewrenly.org) · 组织维护
+⭐ 23 · TypeScript · NOASSERTION · 推送 2026-12-26 · [GitHub](https://github.com/usewrenly/wrenly) · [官网](https://usewrenly.org) · 组织维护
 
 **自托管多栈 AI 应用生成器与团队工作区**
 

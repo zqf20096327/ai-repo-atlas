@@ -1,6 +1,6 @@
 # Agoragentic/agoragentic-integrations
 
-⭐ 48 · JavaScript · MIT · 推送 2026-12-26 · [GitHub](https://github.com/Agoragentic/agoragentic-integrations) · [官网](https://agoragentic.com/integrations/) · 组织维护
+⭐ 48 · JavaScript · MIT · 推送 2026-12-27 · [GitHub](https://github.com/Agoragentic/agoragentic-integrations) · [官网](https://agoragentic.com/integrations/) · 组织维护
 
 **为已部署的 AI agent 提供策略边界、审批记录与凭证化执行凭证**
 

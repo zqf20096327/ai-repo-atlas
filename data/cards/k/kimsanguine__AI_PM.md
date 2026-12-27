@@ -1,6 +1,6 @@
 # kimsanguine/AI_PM
 
-⭐ 59 · Python · NOASSERTION · 推送 2026-11-25 · [GitHub](https://github.com/kimsanguine/AI_PM) · 个人维护
+⭐ 59 · Python · NOASSERTION · 推送 2026-12-27 · [GitHub](https://github.com/kimsanguine/AI_PM) · 个人维护
 
 **面向 PM 的 Claude Code 实战教程：重构产品经理工作流**
 

@@ -1,6 +1,6 @@
 # d-wwei/learn-anything
 
-⭐ 12 · MIT · 推送 2026-05-15 · [GitHub](https://github.com/d-wwei/learn-anything) · 个人维护 · 中文 README
+⭐ 13 · MIT · 推送 2026-05-15 · [GitHub](https://github.com/d-wwei/learn-anything) · 个人维护 · 中文 README
 
 **通用 AI 学习 skill：把任意内容变成自适应学习系统**
 

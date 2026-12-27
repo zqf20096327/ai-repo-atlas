@@ -1,6 +1,6 @@
 # amitshekhariitbhu/llm-inference-engineering
 
-⭐ 582 · Markdown · Apache-2.0 · 推送 2026-12-26 · [GitHub](https://github.com/amitshekhariitbhu/llm-inference-engineering) · [官网](https://outcomeschool.com/program/ai-and-machine-learning) · 个人维护
+⭐ 582 · Markdown · Apache-2.0 · 推送 2026-12-27 · [GitHub](https://github.com/amitshekhariitbhu/llm-inference-engineering) · [官网](https://outcomeschool.com/program/ai-and-machine-learning) · 个人维护
 
 **分步学习 LLM 推理工程的博客/视频系列清单**
 

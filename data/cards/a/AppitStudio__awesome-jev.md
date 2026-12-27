@@ -1,6 +1,6 @@
 # AppitStudio/awesome-jev
 
-⭐ 120 · Python · NOASSERTION · 推送 2026-12-26 · [GitHub](https://github.com/AppitStudio/awesome-jev) · 组织维护
+⭐ 120 · Python · NOASSERTION · 推送 2026-12-27 · [GitHub](https://github.com/AppitStudio/awesome-jev) · 组织维护
 
 **面向开发者的 Jev 类型化决策模型资源与示例目录**
 

@@ -1,6 +1,6 @@
 # EricFeng9/whoami
 
-⭐ 13 · NOASSERTION · 推送 2026-12-26 · [GitHub](https://github.com/EricFeng9/whoami) · 个人维护 · 中文 README
+⭐ 13 · Python · NOASSERTION · 推送 2026-12-27 · [GitHub](https://github.com/EricFeng9/whoami) · 个人维护 · 中文 README
 
 **跨 AI Agent 共用个人上下文的 Markdown 记忆框架**
 

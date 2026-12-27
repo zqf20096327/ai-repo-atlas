@@ -1,6 +1,6 @@
 # study8677/Agent_View_Controller-AVC
 
-⭐ 70 · JavaScript · Apache-2.0 · 推送 2026-12-25 · [GitHub](https://github.com/study8677/Agent_View_Controller-AVC) · [官网](https://github.com/study8677/Agent_View_Controller-AVC/releases/latest) · 个人维护 · 中文 README
+⭐ 70 · JavaScript · Apache-2.0 · 推送 2026-12-27 · [GitHub](https://github.com/study8677/Agent_View_Controller-AVC) · [官网](https://github.com/study8677/Agent_View_Controller-AVC/releases/latest) · 个人维护 · 中文 README
 
 **为 CLI 编码 agent 提供计划的可视化人工审阅层**
 

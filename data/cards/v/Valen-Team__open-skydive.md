@@ -1,10 +1,10 @@
 # Valen-Team/open-skydive
 
-⭐ 778 · JavaScript · Apache-2.0 · 推送 2026-12-26 · [GitHub](https://github.com/Valen-Team/open-skydive) · [官网](https://valen-team.github.io/open-skydive/) · 组织维护 · 中文 README
+⭐ 803 · JavaScript · Apache-2.0 · 推送 2026-12-27 · [GitHub](https://github.com/Valen-Team/open-skydive) · [官网](https://valen-team.github.io/open-skydive/) · 组织维护 · 中文 README
 
-**开源跨平台桌面 AI 助手：语音/文字操控并审批每一步点击**
+**语音/文字操控桌面的开源 AI 助手，本地 ASR+OCR+点击确认**
 
-基于 Electron 的桌面 AI 助手，按口述或键入指令在跨应用场景中查找信息、点击按钮、填写表单。支持本地离线语音识别（英文/普通话及多语言扩展包）、本地 OCR/视觉模型与逐步点击审批（Esc 随时接管）。视觉模型可选本地运行（Ollama/LM Studio）或云端（Codex/ChatGPT 登录、API key、Gemini Live、OpenAI Realtime、Qwen Live）。提供 DMG/PKG/EXE/DEB 安装包、脚本安装器与 Homebrew，亦可从源码运行。
+基于 Electron 的跨平台桌面 AI 助手，支持用语音或文字指示其跨应用操作：内置 134 MB 离线中英文流式识别包、本地 OCR 与 1–48 控制编号网格定位，蓝色虚拟指针预览目标后按 Ask every time/Smart/Turbo 三档审批执行，支付、删除、发布等操作强制确认。可选 Dual 模式由 Valen-Decision 4B 独立复核意图与坐标。支持排除敏感应用黑屏遮蔽、本地文档工具（Excel/Word/PDF 等）只读原件另存副本。提供 DMG/EXE/DEB 安装包及在线试用，无需 API key 即可体验本地功能。
 
 ## 筛选速览
 
@@ -20,26 +20,27 @@
 
 ## 能力要点
 
-- 本地离线语音识别与本地视觉模型运行（Ollama/LM Studio）
-- 逐步点击审批机制，Esc 一次中断、两秒内两次退出桌面控制
-- 跨平台安装包（macOS/Windows/Linux）与 shell/PowerShell 脚本安装器
-- 通过零依赖 stdio MCP 服务器连接 Claude Code/Codex/Cursor/OpenCode
+- 内置离线中英文语音识别与本地 OCR，无 API key 可用
+- 三种审批档位与安全底线：支付/删除/终端命令始终需确认
+- Dual 模式下 Valen-Decision 4B 独立复核点击坐标与意图
+- 按应用黑屏遮蔽与隔离 Python venv 的非破坏式文档编辑
 
 ## 适用场景
 
-- 用语音或文字让助手在多个应用间复制信息并填表
-- 供应商报价比对并自动填写决策表单（每步人工审批）
-- 无 API key 场景下用本地命令与练习画布离线体验
+- 跨应用比价并自动填写表单保存草稿
+- 让 AI 高亮演示陌生软件的下一步操作（Guide only）
+- 本地编辑 Excel/Word/PDF 并预览差异后另存副本
+- 从邮件提取会议时间生成日历草稿
 
 ## 场景标签
 
-`GUI 自动化` `AI 助手` `语音识别` · 领域:效率与自动化
+`GUI 自动化` `AI 助手` · 领域:效率与自动化
 
 ## 证据(README 行号)
 
-> L5:  Open Skydive is an open-source AI desktop assistant that follows spoken or typed instructions to find information, 
-> L16: - **Manual control** — Approve each step or press **Esc** to stop.
-> L112: - **Hosted vision.** Sign in with ChatGPT through Codex or use a provider API key. Your provider can receive selec
+> L3:  Open-source AI desktop assistant · macOS, Windows &amp; Linux
+> L73: Bundles a `134 MB` Apache-2.0 Mandarin/English streaming recognizer (plus optional `838 MB` Qwen3-ASR 0.6B and `198
+> L79: A click-through blue pointer previews targets before touching your cursor. Choose **Ask every time**, **Smart** (ru
 
 ## 星数曲线
 
@@ -55,4 +56,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-26 · 置信度 high · 依据 README sha `fa5da9e517f1` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-27 · 置信度 mid · 依据 README sha `d01d6b0c2dfd` · [字段定义](../../DATASET.md)*

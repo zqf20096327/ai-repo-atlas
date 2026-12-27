@@ -1,6 +1,6 @@
 # Ipsedo/LiquidNetworks
 
-⭐ 30 · Python · MIT · 推送 2026-12-13 · [GitHub](https://github.com/Ipsedo/LiquidNetworks) · 个人维护
+⭐ 30 · Python · MIT · 推送 2026-12-27 · [GitHub](https://github.com/Ipsedo/LiquidNetworks) · 个人维护
 
 **Liquid Time-Constant 网络的 PyTorch 实现，供时序建模**
 

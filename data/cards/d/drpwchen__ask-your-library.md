@@ -1,6 +1,6 @@
 # drpwchen/ask-your-library
 
-⭐ 10 · Python · MIT · 推送 2026-12-23 · [GitHub](https://github.com/drpwchen/ask-your-library) · [官网](https://drpwchen.com/posts/obsidian-vault-search/) · 个人维护 · 中文 README
+⭐ 10 · Python · MIT · 推送 2026-12-27 · [GitHub](https://github.com/drpwchen/ask-your-library) · [官网](https://drpwchen.com/posts/obsidian-vault-search/) · 个人维护 · 中文 README
 
 **本地优先的个人笔记库语义搜索，回答附页码引用**
 

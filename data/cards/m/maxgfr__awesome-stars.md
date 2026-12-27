@@ -1,6 +1,6 @@
 # maxgfr/awesome-stars
 
-⭐ 23 · JavaScript · MIT · 推送 2026-12-25 · [GitHub](https://github.com/maxgfr/awesome-stars) · [官网](https://awesome-stars.maxgfr.fr/) · 个人维护
+⭐ 23 · JavaScript · MIT · 推送 2026-12-26 · [GitHub](https://github.com/maxgfr/awesome-stars) · [官网](https://awesome-stars.maxgfr.fr/) · 个人维护
 
 **每日自动重建、按 AI 分类可搜索的 GitHub 星标清单**
 

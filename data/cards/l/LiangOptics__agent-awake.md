@@ -1,6 +1,6 @@
 # LiangOptics/agent-awake
 
-⭐ 5 · Rust · NOASSERTION · 推送 2026-12-25 · [GitHub](https://github.com/LiangOptics/agent-awake) · 个人维护 · 中文 README
+⭐ 5 · Rust · NOASSERTION · 推送 2026-12-27 · [GitHub](https://github.com/LiangOptics/agent-awake) · 个人维护 · 中文 README
 
 **AI agent 运行时防止 Windows 误休眠的工具**
 

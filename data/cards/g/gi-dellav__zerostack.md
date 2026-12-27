@@ -1,6 +1,6 @@
 # gi-dellav/zerostack
 
-⭐ 1,810 · Rust · GPL-3.0 · 推送 2026-12-26 · [GitHub](https://github.com/gi-dellav/zerostack) · [官网](https://gi-dellav.github.io/zerostack/) · 个人维护
+⭐ 1,811 · Rust · GPL-3.0 · 推送 2026-12-26 · [GitHub](https://github.com/gi-dellav/zerostack) · [官网](https://gi-dellav.github.io/zerostack/) · 个人维护
 
 **开发者用的 Rust 轻量终端编程 agent**
 

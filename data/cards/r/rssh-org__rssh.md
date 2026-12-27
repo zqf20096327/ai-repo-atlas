@@ -1,6 +1,6 @@
 # rssh-org/rssh
 
-⭐ 544 · Rust · MIT · 推送 2026-12-25 · [GitHub](https://github.com/rssh-org/rssh) · [官网](https://rssh.ofcoder.com/) · 组织维护 · 中文 README
+⭐ 545 · Rust · MIT · 推送 2026-12-25 · [GitHub](https://github.com/rssh-org/rssh) · [官网](https://rssh.ofcoder.com/) · 组织维护 · 中文 README
 
 **跨平台 SSH 客户端：为开发者提供 AI 命令辅助与终端管理**
 

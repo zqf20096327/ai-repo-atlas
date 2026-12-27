@@ -1,6 +1,6 @@
 # billpwchan/zhiyin
 
-⭐ 15 · Python · MIT · 推送 2026-12-26 · [GitHub](https://github.com/billpwchan/zhiyin) · [官网](https://zhiyin.billpwchan.art/?ref=github) · 个人维护 · 中文 README
+⭐ 15 · Python · MIT · 推送 2026-12-27 · [GitHub](https://github.com/billpwchan/zhiyin) · [官网](https://zhiyin.billpwchan.art/?ref=github) · 个人维护 · 中文 README
 
 **从你的音乐喜欢列表生成每周电台，Claude 选歌并说明理由**
 

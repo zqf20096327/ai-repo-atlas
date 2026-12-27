@@ -1,6 +1,6 @@
 # openvort/openvort
 
-⭐ 395 · Python · AGPL-3.0 · 推送 2026-12-25 · [GitHub](https://github.com/openvort/openvort) · [官网](https://openvort.com) · 组织维护 · 中文 README
+⭐ 396 · Python · AGPL-3.0 · 推送 2026-12-25 · [GitHub](https://github.com/openvort/openvort) · [官网](https://openvort.com) · 组织维护 · 中文 README
 
 **企业在 IM 中创建与真人协作的 AI 员工**
 

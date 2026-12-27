@@ -1,6 +1,6 @@
 # memrohq/memro
 
-⭐ 36 · Go · NOASSERTION · 推送 2026-12-26 · [GitHub](https://github.com/memrohq/memro) · [官网](https://memro.co) · 组织维护
+⭐ 36 · Go · NOASSERTION · 推送 2026-12-27 · [GitHub](https://github.com/memrohq/memro) · [官网](https://memro.co) · 组织维护
 
 **多编码 agent 的共享长期记忆与协调层：跨工具跨机器**
 

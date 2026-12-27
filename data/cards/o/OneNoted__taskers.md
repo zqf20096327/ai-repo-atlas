@@ -1,6 +1,6 @@
 # OneNoted/taskers
 
-⭐ 19 · Rust · MIT · 推送 2026-06-21 · [GitHub](https://github.com/OneNoted/taskers) · 个人维护
+⭐ 19 · Rust · MIT · 推送 2026-12-27 · [GitHub](https://github.com/OneNoted/taskers) · 个人维护
 
 **面向大量 agent 终端作业的 Linux 工作区应用**
 

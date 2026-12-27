@@ -1,6 +1,6 @@
 # masterofobzene/UserScriptRepo
 
-⭐ 11 · JavaScript · GPL-3.0 · 推送 2026-12-21 · [GitHub](https://github.com/masterofobzene/UserScriptRepo) · 个人维护
+⭐ 11 · JavaScript · GPL-3.0 · 推送 2026-12-27 · [GitHub](https://github.com/masterofobzene/UserScriptRepo) · 个人维护
 
 **个人油猴脚合集：为 GOG/Steam/DDG/DeepSeek 等站点加过滤与便利功能**
 

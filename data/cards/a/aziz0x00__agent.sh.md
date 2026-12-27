@@ -1,6 +1,6 @@
 # aziz0x00/agent.sh
 
-⭐ 46 · Shell · MIT · 推送 2026-07-09 · [GitHub](https://github.com/aziz0x00/agent.sh) · 个人维护
+⭐ 45 · Shell · MIT · 推送 2026-07-09 · [GitHub](https://github.com/aziz0x00/agent.sh) · 个人维护
 
 **用 Bash 编写的极简终端 agent 客户端**
 

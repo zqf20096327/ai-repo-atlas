@@ -1,6 +1,6 @@
 # binkljinokef/claude-pojia
 
-⭐ 218 · Python · NOASSERTION · 推送 2026-12-25 · [GitHub](https://github.com/binkljinokef/claude-pojia) · [官网](https://binkljinokef.github.io/claude-pojia/) · 个人维护 · 中文 README
+⭐ 219 · Python · NOASSERTION · 推送 2026-12-27 · [GitHub](https://github.com/binkljinokef/claude-pojia) · [官网](https://binkljinokef.github.io/claude-pojia/) · 个人维护 · 中文 README
 
 **为 Claude 用户提供的提示词包管理与一键切换 CLI 工具**
 

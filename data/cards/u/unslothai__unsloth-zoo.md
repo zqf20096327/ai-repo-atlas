@@ -1,6 +1,6 @@
 # unslothai/unsloth-zoo
 
-⭐ 380 · Python · LGPL-3.0 · 推送 2026-12-26 · [GitHub](https://github.com/unslothai/unsloth-zoo) · [官网](https://unsloth.ai/) · 组织维护
+⭐ 380 · Python · LGPL-3.0 · 推送 2026-12-27 · [GitHub](https://github.com/unslothai/unsloth-zoo) · [官网](https://unsloth.ai/) · 组织维护
 
 **Unsloth 微调库的工具函数集合**
 

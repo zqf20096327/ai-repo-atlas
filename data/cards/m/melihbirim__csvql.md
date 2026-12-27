@@ -1,6 +1,6 @@
 # melihbirim/csvql
 
-⭐ 33 · Zig · MIT · 推送 2026-12-26 · [GitHub](https://github.com/melihbirim/csvql) · [官网](https://melihbirim.github.io/csvql/) · 个人维护
+⭐ 33 · Zig · MIT · 推送 2026-12-27 · [GitHub](https://github.com/melihbirim/csvql) · [官网](https://melihbirim.github.io/csvql/) · 个人维护
 
 **给开发者和 AI agent 的 CSV 就地 SQL 查询单二进制工具**
 

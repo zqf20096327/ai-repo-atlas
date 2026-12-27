@@ -1,6 +1,6 @@
 # dalroot/agentic-seo
 
-⭐ 30 · Python · MIT · 推送 2026-12-20 · [GitHub](https://github.com/dalroot/agentic-seo) · [官网](https://dalroot.github.io/agentic-seo/) · 个人维护
+⭐ 31 · Python · MIT · 推送 2026-12-20 · [GitHub](https://github.com/dalroot/agentic-seo) · [官网](https://dalroot.github.io/agentic-seo/) · 个人维护
 
 **AI 编码助手的 SEO 技能包：确定性审计网站 SEO 与 GEO**
 

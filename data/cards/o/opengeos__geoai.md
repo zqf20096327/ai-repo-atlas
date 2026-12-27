@@ -1,6 +1,6 @@
 # opengeos/geoai
 
-⭐ 3,568 · Python · MIT · 推送 2026-12-26 · [GitHub](https://github.com/opengeos/geoai) · [官网](https://opengeoai.org) · 个人维护
+⭐ 3,569 · Python · MIT · 推送 2026-12-27 · [GitHub](https://github.com/opengeos/geoai) · [官网](https://opengeoai.org) · 个人维护
 
 **面向地理空间研究者的 AI 遥感分析 Python 包**
 

@@ -1,6 +1,6 @@
 # KalarisLabs/research-agent-skills
 
-⭐ 337 · Python · MIT · 推送 2026-12-26 · [GitHub](https://github.com/KalarisLabs/research-agent-skills) · [官网](skills.kalarislabs.com) · 组织维护
+⭐ 340 · Python · MIT · 推送 2026-12-27 · [GitHub](https://github.com/KalarisLabs/research-agent-skills) · [官网](https://skills.kalarislabs.com) · 组织维护
 
 **给科研 AI agent 用的 250 个学术研究技能库**
 

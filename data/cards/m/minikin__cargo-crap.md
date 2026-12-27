@@ -1,6 +1,6 @@
 # minikin/cargo-crap
 
-⭐ 446 · Rust · MIT · 推送 2026-12-26 · [GitHub](https://github.com/minikin/cargo-crap) · [官网](https://crates.io/crates/cargo-crap) · 个人维护
+⭐ 446 · Rust · MIT · 推送 2026-12-27 · [GitHub](https://github.com/minikin/cargo-crap) · [官网](https://crates.io/crates/cargo-crap) · 个人维护
 
 **为 Rust/TS/JS 代码计算 CRAP 分数并拦截未测复杂函数**
 

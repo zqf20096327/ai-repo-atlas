@@ -1,6 +1,6 @@
 # spences10/nopeek
 
-⭐ 20 · TypeScript · MIT · 推送 2026-12-26 · [GitHub](https://github.com/spences10/nopeek) · 个人维护
+⭐ 20 · TypeScript · MIT · 推送 2026-12-27 · [GitHub](https://github.com/spences10/nopeek) · 个人维护
 
 **让 LLM 编码会话按需读取密钥的 CLI，减少意外泄露**
 

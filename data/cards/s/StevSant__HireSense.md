@@ -1,6 +1,6 @@
 # StevSant/HireSense
 
-⭐ 18 · Python · MIT · 推送 2026-12-26 · [GitHub](https://github.com/StevSant/HireSense) · [官网](https://hiresense-demo.vercel.app) · 个人维护
+⭐ 18 · Python · MIT · 推送 2026-12-27 · [GitHub](https://github.com/StevSant/HireSense) · [官网](https://hiresense-demo.vercel.app) · 个人维护
 
 **自托管 AI 求职助手：抓取职位、语义排序并管理全流程**
 

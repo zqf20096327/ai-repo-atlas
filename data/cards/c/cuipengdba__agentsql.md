@@ -1,6 +1,6 @@
 # cuipengdba/agentsql
 
-⭐ 30 · Go · Apache-2.0 · 推送 2026-12-24 · [GitHub](https://github.com/cuipengdba/agentsql) · [官网](https://agentsql.cn) · 个人维护 · 中文 README
+⭐ 30 · Go · Apache-2.0 · 推送 2026-12-27 · [GitHub](https://github.com/cuipengdba/agentsql) · [官网](https://agentsql.cn) · 个人维护 · 中文 README
 
 **自托管 AI 数据问答与 MCP 安全网关，带权限、脱敏与审计**
 

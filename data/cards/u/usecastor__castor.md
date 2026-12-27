@@ -1,6 +1,6 @@
 # usecastor/castor
 
-⭐ 19 · Rust · AGPL-3.0 · 推送 2026-12-25 · [GitHub](https://github.com/usecastor/castor) · [官网](https://usecastor.dev) · 个人维护
+⭐ 19 · Rust · AGPL-3.0 · 推送 2026-12-27 · [GitHub](https://github.com/usecastor/castor) · [官网](https://usecastor.dev) · 个人维护
 
 **给云编码 Agent 提供本地沙箱执行的 Rust MCP 基础设施**
 

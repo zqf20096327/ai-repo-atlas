@@ -1,6 +1,6 @@
 # microsoft/Olive
 
-⭐ 70 · Python · MIT · 推送 2026-12-20 · [GitHub](https://github.com/microsoft/Olive) · [官网](https://microsoft.github.io/Olive/) · 组织维护
+⭐ 92 · Python · MIT · 推送 2026-12-20 · [GitHub](https://github.com/microsoft/Olive) · [官网](https://microsoft.github.io/Olive/) · 组织维护
 
 **微软的 ONNX Runtime 模型优化工具：微调/量化/压缩模型**
 

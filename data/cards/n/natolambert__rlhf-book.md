@@ -1,10 +1,10 @@
 # natolambert/rlhf-book
 
-⭐ 2,630 · Python · NOASSERTION · 推送 2026-12-26 · [GitHub](https://github.com/natolambert/rlhf-book) · [官网](https://rlhfbook.com/) · 个人维护 · 中文 README
+⭐ 2,631 · Python · NOASSERTION · 推送 2026-12-27 · [GitHub](https://github.com/natolambert/rlhf-book) · [官网](https://rlhfbook.com/) · 个人维护
 
-**开源 RLHF 教科书：系统讲解 LLM 后训练与人类反馈对齐**
+**RLHF 与后训练的开源教科书，供学习者阅读**
 
-Nathan Lambert 编写的 Reinforcement Learning from Human Feedback 开源书籍，覆盖后训练语言模型的基础知识与广泛介绍。仓库含书籍 Markdown 源码（可用 make 构建 HTML/PDF）、RLHF 算法参考实现代码库（SFT、PPO/GRPO/RLOO、奖励模型、DPO、拒绝采样、SDPO 等）与可复用图表源文件。有 arXiv 版与 Manning 纸质版，社区维护非官方中文翻译。章节以 CC-BY-NC-SA-4.0 许可，另附 AI 使用政策说明写作流程。
+RLHF（人类反馈强化学习）主题的开源图书仓库，同时是语言模型后训练的入门教材，作者 Nathan Lambert 将其在开源模型一线工作的经验整理成书。仓库包含 Markdown 格式的书稿源文件（可用 make 构建 HTML/PDF）、RLHF 算法参考实现代码库（SFT、PPO/GRPO、奖励模型、DPO、拒绝采样、on-policy 蒸馏）、可复用的图表源文件，以及 arXiv 与 Manning 版的引用条目。限制：章节采用 CC-BY-NC-SA-4.0 许可，非商业许可。
 
 ## 筛选速览
 
@@ -20,24 +20,25 @@ Nathan Lambert 编写的 Reinforcement Learning from Human Feedback 开源书籍
 
 ## 能力要点
 
-- 覆盖 SFT、策略梯度（PPO/REINFORCE/GRPO/RLOO）、奖励模型、DPO、拒绝采样等参考实现
-- 书籍源码可用 make 构建 HTML 与 PDF（PDF 需 LaTeX）
-- diagrams 目录提供可复用于演示与博客的图表源文件
-- 存在 arXiv 版本与 Manning 纸质版，社区维护中文翻译
+- 书稿源文件以 Markdown 提供，可本地构建 HTML 与 PDF（PDF 需 LaTeX）
+- code/ 目录提供 RLHF 算法参考实现（SFT/PPO/GRPO/RM/DPO/蒸馏等）
+- diagrams/ 目录图表源文件可复用于演示文稿与博客
+- 提供 arXiv 与 Manning 两种版本的 BibTeX 引用
 
 ## 适用场景
 
-- 系统学习 RLHF 与 LLM 后训练方法
-- 获取主流对齐算法的参考实现代码
-- 复用书中图表用于演讲或学习材料
+- 系统学习 RLHF 与语言模型后训练的基础方法
+- 查阅 RLHF 算法的参考实现代码
+- 在自己的教学材料或博客中复用书中图表
 
 ## 场景标签
 
-`强化学习` `教程课程` · 领域:学习与行业
+`教程课程` · 领域:学习与行业
 
 ## 证据(README 行号)
 
 > L3: A comprehensive guide to Reinforcement Learning from Human Feedback (and a broad introduction to post-training langu
+> L30: │   ├── chapters/           # Markdown source (01-introduction.md, etc.)
 > L36: Reference implementations for RLHF algorithms in `code/`:
 
 ## 星数曲线
@@ -54,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-10-21 · 置信度 high · 依据 README sha `f9f8d4ce557f` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-27 · 置信度 high · 依据 README sha `143b5b43323a` · [字段定义](../../DATASET.md)*

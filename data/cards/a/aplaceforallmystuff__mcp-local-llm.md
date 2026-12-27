@@ -1,6 +1,6 @@
 # aplaceforallmystuff/mcp-local-llm
 
-⭐ 15 · TypeScript · MIT · 推送 2026-09-22 · [GitHub](https://github.com/aplaceforallmystuff/mcp-local-llm) · 个人维护
+⭐ 16 · TypeScript · MIT · 推送 2026-09-22 · [GitHub](https://github.com/aplaceforallmystuff/mcp-local-llm) · 个人维护
 
 **让 Claude Code 把机械性任务委托给本地 LLM 的 MCP server**
 

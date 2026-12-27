@@ -1,6 +1,6 @@
 # AhmadHassan-BTed/MyAgentIsSchizophrenic
 
-⭐ 1,386 · Python · MIT · 推送 2026-12-18 · [GitHub](https://github.com/AhmadHassan-BTed/MyAgentIsSchizophrenic) · 个人维护
+⭐ 1,385 · Python · MIT · 推送 2026-12-18 · [GitHub](https://github.com/AhmadHassan-BTed/MyAgentIsSchizophrenic) · 个人维护
 
 **给遗忘规则、幻觉、谎报测试的 agent 做行为矫正的 Claude Code 技能**
 

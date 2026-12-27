@@ -1,6 +1,6 @@
 # VikramxD/Video-Upscaling-Suite
 
-⭐ 13 · Python · MIT · 推送 2026-12-25 · [GitHub](https://github.com/VikramxD/Video-Upscaling-Suite) · 个人维护
+⭐ 13 · Python · MIT · 推送 2026-12-27 · [GitHub](https://github.com/VikramxD/Video-Upscaling-Suite) · 个人维护
 
 **ComfyUI 节点与 Modal API 形式的视频超分与后期处理套件**
 

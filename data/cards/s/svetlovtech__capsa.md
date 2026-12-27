@@ -1,6 +1,6 @@
 # svetlovtech/capsa
 
-⭐ 49 · Go · Apache-2.0 · 推送 2026-12-26 · [GitHub](https://github.com/svetlovtech/capsa) · [官网](https://svetlovtech.github.io/capsa/) · 组织维护
+⭐ 49 · Go · Apache-2.0 · 推送 2026-12-27 · [GitHub](https://github.com/svetlovtech/capsa) · [官网](https://svetlovtech.github.io/capsa/) · 组织维护
 
 **自托管的 AI agent 个人记忆与知识库，经 MCP 供 agent 检索读写**
 

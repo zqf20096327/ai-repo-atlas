@@ -1,6 +1,6 @@
 # ClaireMoonlit/codex-nvidia-proxy
 
-⭐ 30 · JavaScript · MIT · 推送 2026-12-10 · [GitHub](https://github.com/ClaireMoonlit/codex-nvidia-proxy) · 个人维护 · 中文 README
+⭐ 31 · JavaScript · MIT · 推送 2026-12-10 · [GitHub](https://github.com/ClaireMoonlit/codex-nvidia-proxy) · 个人维护 · 中文 README
 
 **让 Codex CLI/桌面版接入 NVIDIA NIM 免费模型的本地协议转换代理**
 

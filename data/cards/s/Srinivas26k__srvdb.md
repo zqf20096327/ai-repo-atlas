@@ -1,6 +1,6 @@
 # Srinivas26k/srvdb
 
-⭐ 19 · Rust · Apache-2.0 · 推送 2026-12-20 · [GitHub](https://github.com/Srinivas26k/srvdb) · [官网](https://srinivas26k.github.io/srvdb/) · 个人维护
+⭐ 19 · Rust · Apache-2.0 · 推送 2026-12-27 · [GitHub](https://github.com/Srinivas26k/srvdb) · [官网](https://srinivas26k.github.io/srvdb/) · 个人维护
 
 **给本地 AI 应用用的嵌入式向量数据库（Python/Rust）**
 

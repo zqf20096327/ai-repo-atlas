@@ -1,6 +1,6 @@
 # casoukmilert/codex-pojia
 
-⭐ 225 · Python · NOASSERTION · 推送 2026-12-25 · [GitHub](https://github.com/casoukmilert/codex-pojia) · [官网](https://casoukmilert.github.io/codex-pojia/) · 个人维护 · 中文 README
+⭐ 227 · Python · NOASSERTION · 推送 2026-12-27 · [GitHub](https://github.com/casoukmilert/codex-pojia) · [官网](https://casoukmilert.github.io/codex-pojia/) · 个人维护 · 中文 README
 
 **为 Codex CLI 用户提供破甲提示词与 skill 预设的管理工具**
 

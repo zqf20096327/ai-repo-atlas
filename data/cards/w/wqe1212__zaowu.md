@@ -1,6 +1,6 @@
 # wqe1212/zaowu
 
-⭐ 3 · JavaScript · Apache-2.0 · 推送 2026-12-25 · [GitHub](https://github.com/wqe1212/zaowu) · 个人维护 · 中文 README
+⭐ — · [GitHub]() · 个人维护 · 中文 README
 
 **给创作者的本地桌面多智能体工作流工作室，明文 SOP 驱动图文视频生产**
 
@@ -11,7 +11,7 @@
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-native` | 本体是模型或模型工具 |
-| 许可风险 | `permissive` | Apache-2.0 |
+| 许可风险 | `permissive` | — |
 | 部署形态 | `self-host` | docker 或自建部署 |
 | 模型依赖 | local-ok | 支持本地模型 |
 | 硬件要求 | — | 无带数字的原话,不猜 |

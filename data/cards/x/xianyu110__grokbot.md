@@ -1,6 +1,6 @@
 # xianyu110/grokbot
 
-⭐ 119 · 推送 2026-12-26 · [GitHub](https://github.com/xianyu110/grokbot) · [官网](https://grokbotai.asia) · 个人维护 · 中文 README
+⭐ 119 · Python · 推送 2026-12-27 · [GitHub](https://github.com/xianyu110/grokbot) · [官网](https://grokbotai.asia) · 个人维护 · 中文 README
 
 **Grok Bot 云端 AI Agent 产品的中文图文使用教程**
 

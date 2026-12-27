@@ -1,16 +1,16 @@
 # pardnchiu/Agenvoy
 
-⭐ 762 · Go · AGPL-3.0 · 推送 2026-12-26 · [GitHub](https://github.com/pardnchiu/Agenvoy) · [官网](https://agenvoy.com/) · 个人维护 · 中文 README
+⭐ 769 · Go · AGPL-3.0 · 推送 2026-12-27 · [GitHub](https://github.com/pardnchiu/Agenvoy) · [官网](https://agenvoy.com/) · 个人维护 · 中文 README
 
-**本地运行的 AI agent 工作流自动化工具（Go 单二进制）**
+**Go 单二进制本地 AI agent，自动化工作流并经 MCP 共享工具**
 
-以单个 Go 二进制常驻本机运行的 AI agent：将对话拆解为步骤并调用工具交付结果，内存、调度、工具与凭据均存于本地（SQLite/OS keychain）。关键机制包括：无合适工具时自动调用无密钥公共 API 或生成并沙箱测试脚本工具；通过内置 MCP server 与 Claude Code、Codex 等 agent 共享工具库；一句话创建 cron 调度并推送结果。命令默认在 macOS sandbox-exec / Linux bwrap 沙箱内运行；Windows 经 WSL、Android 经内置 Terminal 或 Termux+Ubuntu 运行。
+以单个 Go 二进制运行于本机的 AI agent harness：将对话拆解为步骤、调用工具并交付结果，数据存于本地 SQLite，密钥存于系统钥匙串，命令默认沙箱执行。核心机制包括：无现成工具时自动查找/编写脚本工具并沙箱测试后复用、内置 MCP server 将工具库共享给 Claude Code 与 Codex 等客户端、单句创建 cron 定时任务并推送结果（Telegram/Discord）、三层记忆（上下文/向量检索/SQLite 归档）。WebUI 与 TUI 声明由 AI 辅助构建。
 
 ## 筛选速览
 
 | 维度 | 判定 | 备注 |
 |---|---|---|
-| AI 角色 | `ai-native` | 本体是模型或模型工具 |
+| AI 角色 | `ai-ecosystem` | LLM/agent 周边工具 |
 | 许可风险 | `dual` | AGPL-3.0 |
 | 部署形态 | `None` |  |
 | 模型依赖 | local-ok | 支持本地模型 |
@@ -20,17 +20,17 @@
 
 ## 能力要点
 
-- 自动生成脚本工具并在沙箱测试，供多个 agent 经 MCP server 复用
-- 一句话创建一次性/cron 调度任务，结果可推送 Telegram/Discord
-- 三层记忆：上下文窗口、语义向量检索与 SQLite 全文归档
-- 命令默认在 OS 原生沙箱内执行，网络默认关闭
+- 自动工具生成：调用无密钥公共 API 或沙箱内编写并测试脚本工具
+- 内置 MCP server，向 Claude Code、Codex 等共享同一工具库
+- 定时任务（one-shot/cron）由单句创建并推送结果
+- 单 Go 二进制，本地 daemon 经 Telegram/Discord 对外连接不开入站端口
 
 ## 适用场景
 
-- 一句话把重复性工作变成定时任务并推送结果
-- 让 Claude Code、Codex 与本工具共享同一套沙箱化工具库
-- 接入 Ollama/LM Studio 实现提示词不出本机的私有运行
-- 基于本地文件做检索问答（RAG）
+- 用一句话把定时汇报任务（如每日股价推送）变成自动化
+- 让多个 AI agent 共享同一套沙箱工具库
+- 对本机文件做检索问答（RAG）
+- 通过 Telegram/Discord 远程私有访问本机 agent
 
 ## 场景标签
 
@@ -38,8 +38,9 @@
 
 ## 证据(README 行号)
 
-> L5:  Run Agenvoy around the clock as a single Go binary. It stores memory, schedules, tools and credentials on your mach
-> L121: - **Connects models and external services freely** — Route models by task and configure image generation, STT, TTS
+> L3:  Agenvoy — a local AI agent for workflow automation
+> L109: Agenvoy is a Taiwan-developed AI Agent Harness by Pardn Chiu, built to turn conversation into completed work on yo
+> L226: ## Everything in one Go binary
 
 ## 星数曲线
 
@@ -55,4 +56,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-26 · 置信度 high · 依据 README sha `17473e409ef3` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-27 · 置信度 high · 依据 README sha `29ac98d6a56b` · [字段定义](../../DATASET.md)*

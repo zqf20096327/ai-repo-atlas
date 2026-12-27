@@ -1,6 +1,6 @@
 # SAXEM1997/dsh-boost
 
-⭐ 3 · TypeScript · Apache-2.0 · 推送 2026-12-12 · [GitHub](https://github.com/SAXEM1997/dsh-boost) · 个人维护 · 中文 README
+⭐ 3 · TypeScript · Apache-2.0 · 推送 2026-12-26 · [GitHub](https://github.com/SAXEM1997/dsh-boost) · 个人维护 · 中文 README
 
 **DSH 插件：压缩工具回执历史以降低 token 消耗**
 

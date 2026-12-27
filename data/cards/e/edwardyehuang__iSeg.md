@@ -1,6 +1,6 @@
 # edwardyehuang/iSeg
 
-⭐ 18 · Python · MIT · 推送 2026-12-13 · [GitHub](https://github.com/edwardyehuang/iSeg) · 个人维护
+⭐ 18 · Python · MIT · 推送 2026-12-27 · [GitHub](https://github.com/edwardyehuang/iSeg) · 个人维护
 
 **基于 Keras 3 + JAX 的语义分割模型库**
 

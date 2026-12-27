@@ -1,6 +1,6 @@
 # rclement/datasette-ml
 
-⭐ 18 · Python · Apache-2.0 · 推送 2026-11-20 · [GitHub](https://github.com/rclement/datasette-ml) · 个人维护
+⭐ 18 · Python · Apache-2.0 · 推送 2026-12-27 · [GitHub](https://github.com/rclement/datasette-ml) · 个人维护
 
 **Datasette 插件：用 SQL 函数训练/评估/预测机器学习模型**
 

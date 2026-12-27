@@ -1,6 +1,6 @@
 # spranab/brainstorm-mcp
 
-⭐ 76 · TypeScript · MIT · 推送 2026-12-23 · [GitHub](https://github.com/spranab/brainstorm-mcp) · [官网](https://www.npmjs.com/package/brainstorm-mcp) · 个人维护
+⭐ 76 · TypeScript · MIT · 推送 2026-12-27 · [GitHub](https://github.com/spranab/brainstorm-mcp) · [官网](https://www.npmjs.com/package/brainstorm-mcp) · 个人维护
 
 **让多个 LLM 多轮互相辩论并给出结构化结论的 MCP 服务器**
 

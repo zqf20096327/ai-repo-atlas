@@ -1,6 +1,6 @@
 # inhabitants/sint-models
 
-⭐ 6 · Python · NOASSERTION · 推送 2026-12-23 · [GitHub](https://github.com/inhabitants/sint-models) · [官网](https://huggingface.co/Sapiensinteticos) · 组织维护
+⭐ 7 · Python · NOASSERTION · 推送 2026-12-23 · [GitHub](https://github.com/inhabitants/sint-models) · [官网](https://huggingface.co/Sapiensinteticos) · 组织维护
 
 **面向 ComfyUI 用户的开源 LoRA/模型目录，一键下载安装**
 

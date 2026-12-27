@@ -1,6 +1,6 @@
 # sinedied/mini-scraper
 
-⭐ 57 · TypeScript · MIT · 推送 2026-07-31 · [GitHub](https://github.com/sinedied/mini-scraper) · 个人维护
+⭐ 58 · TypeScript · MIT · 推送 2026-07-31 · [GitHub](https://github.com/sinedied/mini-scraper) · 个人维护
 
 **给掌机模拟器 ROM 抓取盒绘封面的 CLI 工具，可选 AI 匹配**
 

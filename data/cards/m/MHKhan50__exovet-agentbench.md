@@ -1,6 +1,6 @@
 # MHKhan50/exovet-agentbench
 
-⭐ 7 · Python · MIT · 推送 2026-12-20 · [GitHub](https://github.com/MHKhan50/exovet-agentbench) · 个人维护
+⭐ 9 · Python · MIT · 推送 2026-12-20 · [GitHub](https://github.com/MHKhan50/exovet-agentbench) · 个人维护
 
 **面向科研的开普勒候选星代理式证据获取基准**
 

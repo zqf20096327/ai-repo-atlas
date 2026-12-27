@@ -1,6 +1,6 @@
 # TomorrowlandD/InterviewReplay
 
-⭐ 6 · Java · MIT · 推送 2026-12-26 · [GitHub](https://github.com/TomorrowlandD/InterviewReplay) · [官网](https://tomorrowlandd.github.io/demos/interview-replay/#/) · 个人维护 · 中文 README
+⭐ 6 · Java · MIT · 推送 2026-12-27 · [GitHub](https://github.com/TomorrowlandD/InterviewReplay) · [官网](https://tomorrowlandd.github.io/demos/interview-replay/#/) · 个人维护 · 中文 README
 
 **面向求职/推免面试的录音转写与结构化复盘平台**
 

@@ -1,6 +1,6 @@
 # HarleyCoops/Math-To-Manim
 
-⭐ 3,433 · Python · MIT · 推送 2026-12-26 · [GitHub](https://github.com/HarleyCoops/Math-To-Manim) · 个人维护
+⭐ 3,461 · Python · MIT · 推送 2026-12-27 · [GitHub](https://github.com/HarleyCoops/Math-To-Manim) · 个人维护
 
 **用 LLM 将数学论文与研究问题生成 3D 数学动画的流水线**
 

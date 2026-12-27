@@ -1,6 +1,6 @@
 # vicotrbb/cubebot
 
-⭐ 175 · Rust · Apache-2.0 · 推送 2026-12-23 · [GitHub](https://github.com/vicotrbb/cubebot) · [官网](https://cubebot.io) · 个人维护
+⭐ 175 · Rust · Apache-2.0 · 推送 2026-12-27 · [GitHub](https://github.com/vicotrbb/cubebot) · [官网](https://cubebot.io) · 个人维护
 
 **自托管持久化 AI Agent 团队平台：每个 Agent 带记忆与专属电脑**
 

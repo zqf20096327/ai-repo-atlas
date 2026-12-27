@@ -1,6 +1,6 @@
 # wwakabobik/leonardo_api
 
-⭐ 30 · Python · MIT · 推送 2026-12-21 · [GitHub](https://github.com/wwakabobik/leonardo_api) · [官网](https://pypi.org/project/leonardo-api/) · 个人维护
+⭐ 30 · Python · MIT · 推送 2026-12-27 · [GitHub](https://github.com/wwakabobik/leonardo_api) · [官网](https://pypi.org/project/leonardo-api/) · 个人维护
 
 **Leonardo.ai 图像生成 API 的 Python 客户端库**
 

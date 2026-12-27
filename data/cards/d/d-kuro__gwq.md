@@ -1,6 +1,6 @@
 # d-kuro/gwq
 
-⭐ 486 · Go · Apache-2.0 · 推送 2026-12-24 · [GitHub](https://github.com/d-kuro/gwq) · 个人维护
+⭐ 486 · Go · Apache-2.0 · 推送 2026-12-27 · [GitHub](https://github.com/d-kuro/gwq) · 个人维护
 
 **面向并行 AI 编码工作流的 Git worktree 管理 CLI**
 

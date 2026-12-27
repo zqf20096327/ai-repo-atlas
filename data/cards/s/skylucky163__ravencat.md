@@ -1,6 +1,6 @@
 # skylucky163/ravencat
 
-⭐ 19 · TypeScript · MIT · 推送 2026-12-15 · [GitHub](https://github.com/skylucky163/ravencat) · 个人维护 · 中文 README
+⭐ 19 · TypeScript · MIT · 推送 2026-12-27 · [GitHub](https://github.com/skylucky163/ravencat) · 个人维护 · 中文 README
 
 **开源 Android 多模型 AI 聊天客户端：单人及群聊对话**
 

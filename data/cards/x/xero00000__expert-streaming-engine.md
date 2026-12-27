@@ -1,6 +1,6 @@
 # xero00000/expert-streaming-engine
 
-⭐ 36 · C++ · MIT · 推送 2026-12-26 · [GitHub](https://github.com/xero00000/expert-streaming-engine) · [官网](https://github.com/xero00000/expert-streaming-engine/releases/latest) · 个人维护
+⭐ 37 · C++ · MIT · 推送 2026-12-27 · [GitHub](https://github.com/xero00000/expert-streaming-engine) · [官网](https://github.com/xero00000/expert-streaming-engine/releases/latest) · 个人维护
 
 **让已有 PC 本地运行更大 MoE 模型的推理引擎与桌面应用**
 

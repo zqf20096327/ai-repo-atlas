@@ -1,6 +1,6 @@
 # garfystyle/justmc-mcp
 
-⭐ 3 · JavaScript · 推送 2026-12-03 · [GitHub](https://github.com/garfystyle/justmc-mcp) · 个人维护
+⭐ — · [GitHub]() · 个人维护
 
 **给 AI 编程代理接 JustMC Creative+ 的 MCP 服务器**
 

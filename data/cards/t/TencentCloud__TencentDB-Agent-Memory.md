@@ -1,6 +1,6 @@
 # TencentCloud/TencentDB-Agent-Memory
 
-⭐ 31,694 · TypeScript · NOASSERTION · 推送 2026-12-26 · [GitHub](https://github.com/TencentCloud/TencentDB-Agent-Memory) · [官网](https://tencentdb-agent-memory.com/) · 组织维护 · 中文 README
+⭐ 31,702 · TypeScript · NOASSERTION · 推送 2026-12-27 · [GitHub](https://github.com/TencentCloud/TencentDB-Agent-Memory) · [官网](https://tencentdb-agent-memory.com/) · 组织维护 · 中文 README
 
 **为 AI Agent 团队提供可治理、可共享记忆资产的记忆中枢**
 

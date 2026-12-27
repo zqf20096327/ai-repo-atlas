@@ -1,6 +1,6 @@
 # ShaungBhone/ricapilo
 
-⭐ 16 · TypeScript · MIT · 推送 2026-10-29 · [GitHub](https://github.com/ShaungBhone/ricapilo) · 个人维护
+⭐ 17 · TypeScript · MIT · 推送 2026-10-29 · [GitHub](https://github.com/ShaungBhone/ricapilo) · 个人维护
 
 **开源缅语 AI 视频解说工作台：找片、写解说、配音配字幕、导出 MP4**
 

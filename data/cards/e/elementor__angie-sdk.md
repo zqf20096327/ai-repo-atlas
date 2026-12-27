@@ -1,6 +1,6 @@
 # elementor/angie-sdk
 
-⭐ 28 · TypeScript · 推送 2026-12-21 · [GitHub](https://github.com/elementor/angie-sdk) · [官网](https://elementor.github.io/angie-sdk/demo/) · 组织维护
+⭐ 28 · TypeScript · 推送 2026-12-27 · [GitHub](https://github.com/elementor/angie-sdk) · [官网](https://elementor.github.io/angie-sdk/demo/) · 组织维护
 
 **WordPress 插件开发者接入 Angie AI 助手的 MCP SDK**
 

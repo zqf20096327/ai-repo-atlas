@@ -1,6 +1,6 @@
 # LiuJunheng/DeepSeekHarnessGreen
 
-⭐ 44 · JavaScript · Apache-2.0 · 推送 2026-12-25 · [GitHub](https://github.com/LiuJunheng/DeepSeekHarnessGreen) · [官网](https://dsh-green.website/) · 个人维护 · 中文 README
+⭐ 44 · JavaScript · Apache-2.0 · 推送 2026-12-27 · [GitHub](https://github.com/LiuJunheng/DeepSeekHarnessGreen) · [官网](https://dsh-green.website/) · 个人维护 · 中文 README
 
 **给 DeepSeek Harness(dsh) 的一键绿色启动器，免装环境即开即用**
 

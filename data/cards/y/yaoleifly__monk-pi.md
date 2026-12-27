@@ -1,6 +1,6 @@
 # yaoleifly/monk-pi
 
-⭐ 12 · TypeScript · 推送 2026-11-28 · [GitHub](https://github.com/yaoleifly/monk-pi) · 个人维护 · 中文 README
+⭐ 11 · TypeScript · 推送 2026-11-28 · [GitHub](https://github.com/yaoleifly/monk-pi) · 个人维护 · 中文 README
 
 **零配置接入 Monk API 运行 Pi 终端编码代理的工具**
 

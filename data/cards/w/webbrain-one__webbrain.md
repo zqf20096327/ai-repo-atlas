@@ -1,6 +1,6 @@
 # webbrain-one/webbrain
 
-⭐ 1,950 · HTML · NOASSERTION · 推送 2026-12-26 · [GitHub](https://github.com/webbrain-one/webbrain) · [官网](https://webbrain.one) · 组织维护 · 中文 README
+⭐ 1,956 · HTML · NOASSERTION · 推送 2026-12-27 · [GitHub](https://github.com/webbrain-one/webbrain) · [官网](https://webbrain.one) · 组织维护 · 中文 README
 
 **浏览器侧栏 AI agent 扩展：读页、自动化操作与多步任务**
 

@@ -1,6 +1,6 @@
 # Daaboulex/lmstudio-nix
 
-⭐ 13 · Nix · NOASSERTION · 推送 2026-12-25 · [GitHub](https://github.com/Daaboulex/lmstudio-nix) · 个人维护
+⭐ 13 · Nix · NOASSERTION · 推送 2026-12-27 · [GitHub](https://github.com/Daaboulex/lmstudio-nix) · 个人维护
 
 **为 NixOS 打包 LM Studio：本地 LLM 推理的桌面应用与无头服务器**
 

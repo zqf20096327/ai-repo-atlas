@@ -1,6 +1,6 @@
 # AaronWong1999/hermesclaw
 
-⭐ 773 · Python · MIT · 推送 2026-10-20 · [GitHub](https://github.com/AaronWong1999/hermesclaw) · 个人维护 · 中文 README
+⭐ 774 · Python · MIT · 推送 2026-10-20 · [GitHub](https://github.com/AaronWong1999/hermesclaw) · 个人维护 · 中文 README
 
 **让三个 AI Agent 共用同一微信账号的转发代理**
 

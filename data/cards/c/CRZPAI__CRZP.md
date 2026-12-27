@@ -1,6 +1,6 @@
 # CRZPAI/CRZP
 
-⭐ 11 · TypeScript · MIT · 推送 2026-09-14 · [GitHub](https://github.com/CRZPAI/CRZP) · [官网](https://crzp.vercel.app/) · 个人维护
+⭐ 10 · TypeScript · MIT · 推送 2026-09-14 · [GitHub](https://github.com/CRZPAI/CRZP) · [官网](https://crzp.vercel.app/) · 个人维护
 
 **为分析师提供任意城市/国家的实时地缘政治风险评分平台**
 

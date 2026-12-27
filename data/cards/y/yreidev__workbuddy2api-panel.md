@@ -1,6 +1,6 @@
 # yreidev/workbuddy2api-panel
 
-⭐ 392 · Go · AGPL-3.0 · 推送 2026-12-26 · [GitHub](https://github.com/yreidev/workbuddy2api-panel) · 个人维护 · 中文 README
+⭐ 402 · Go · AGPL-3.0 · 推送 2026-12-27 · [GitHub](https://github.com/yreidev/workbuddy2api-panel) · 个人维护 · 中文 README
 
 **自托管网关：把 WorkBuddy 账号变成 OpenAI/Anthropic 兼容 API**
 

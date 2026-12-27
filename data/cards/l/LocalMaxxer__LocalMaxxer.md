@@ -1,6 +1,6 @@
 # LocalMaxxer/LocalMaxxer
 
-⭐ 279 · Rust · MIT · 推送 2026-12-26 · [GitHub](https://github.com/LocalMaxxer/LocalMaxxer) · [官网](https://LocalMaxxer.org) · 组织维护
+⭐ 419 · Rust · MIT · 推送 2026-12-26 · [GitHub](https://github.com/LocalMaxxer/LocalMaxxer) · [官网](https://LocalMaxxer.org) · 组织维护
 
 **在 8GB GPU 上离线快速运行大 MoE 模型的本地引擎**
 

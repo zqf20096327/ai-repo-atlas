@@ -1,6 +1,6 @@
 # bpawnzZ/lemonwrench
 
-⭐ 21 · Python · MIT · 推送 2026-10-29 · [GitHub](https://github.com/bpawnzZ/lemonwrench) · 个人维护
+⭐ 20 · Python · MIT · 推送 2026-10-29 · [GitHub](https://github.com/bpawnzZ/lemonwrench) · 个人维护
 
 **面向 AI 编码 Agent 的汽修手册查询技能：输出工序、扭矩表与图注**
 

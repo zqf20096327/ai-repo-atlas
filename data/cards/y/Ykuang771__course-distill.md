@@ -1,6 +1,6 @@
 # Ykuang771/course-distill
 
-⭐ 4 · Python · 推送 2026-12-26 · [GitHub](https://github.com/Ykuang771/course-distill) · 个人维护 · 中文 README
+⭐ 5 · Python · 推送 2026-12-27 · [GitHub](https://github.com/Ykuang771/course-distill) · 个人维护 · 中文 README
 
 **给大学生：把课程录播/PPT 提取蒸馏成考纲复习材料**
 

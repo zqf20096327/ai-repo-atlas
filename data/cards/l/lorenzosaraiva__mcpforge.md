@@ -1,6 +1,6 @@
 # lorenzosaraiva/mcpforge
 
-⭐ 18 · TypeScript · 推送 2026-12-20 · [GitHub](https://github.com/lorenzosaraiva/mcpforge) · 个人维护
+⭐ 18 · TypeScript · 推送 2026-12-27 · [GitHub](https://github.com/lorenzosaraiva/mcpforge) · 个人维护
 
 **从 OpenAPI 或文档页生成 MCP 服务器的 Node.js CLI 工具**
 

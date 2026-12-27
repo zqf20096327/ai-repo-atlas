@@ -1,6 +1,6 @@
 # Wenz0101/JS2
 
-⭐ 3 · Python · 推送 2026-12-10 · [GitHub](https://github.com/Wenz0101/JS2) · [官网](https://wenz0101.github.io/JS2/) · 个人维护
+⭐ — · [GitHub]() · 个人维护
 
 **面向 agent LLM 推理的调度代理：联合调度与自适应投机解码**
 

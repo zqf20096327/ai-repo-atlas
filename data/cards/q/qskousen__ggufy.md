@@ -1,6 +1,6 @@
 # qskousen/ggufy
 
-⭐ 113 · Zig · MIT · 推送 2026-11-25 · [GitHub](https://github.com/qskousen/ggufy) · 个人维护
+⭐ 114 · Zig · MIT · 推送 2026-11-25 · [GitHub](https://github.com/qskousen/ggufy) · 个人维护
 
 **为扩散模型与 LLM 提供安全张量/GGUF 格式转换的 CLI/GUI 工具**
 

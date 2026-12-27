@@ -1,6 +1,6 @@
 # iblai/base
 
-⭐ 218 · Rust · MIT · 推送 2026-12-26 · [GitHub](https://github.com/iblai/base) · [官网](https://ibl.ai/join) · 组织维护
+⭐ 218 · Rust · MIT · 推送 2026-12-27 · [GitHub](https://github.com/iblai/base) · [官网](https://ibl.ai/join) · 组织维护
 
 **开发者工具包：用 AI 编码代理在 ibl.ai 平台上搭建 AI 应用**
 

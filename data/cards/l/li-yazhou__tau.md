@@ -1,6 +1,6 @@
 # li-yazhou/tau
 
-⭐ 4 · TypeScript · MIT · 推送 2026-12-26 · [GitHub](https://github.com/li-yazhou/tau) · 个人维护 · 中文 README
+⭐ 4 · TypeScript · MIT · 推送 2026-12-27 · [GitHub](https://github.com/li-yazhou/tau) · 个人维护 · 中文 README
 
 **极简可改造的个人 Agent Harness：理解 agent 内部机制并运行真实实验**
 

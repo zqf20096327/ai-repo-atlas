@@ -1,6 +1,6 @@
 # Bo1202/Aivy-OS
 
-⭐ 123 · NOASSERTION · 推送 2026-12-17 · [GitHub](https://github.com/Bo1202/Aivy-OS) · 个人维护 · 中文 README
+⭐ 126 · NOASSERTION · 推送 2026-12-17 · [GitHub](https://github.com/Bo1202/Aivy-OS) · 个人维护 · 中文 README
 
 **Windows 桌面 AI 伙伴：本地记忆+动手执行**
 

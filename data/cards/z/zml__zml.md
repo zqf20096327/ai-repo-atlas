@@ -1,6 +1,6 @@
 # zml/zml
 
-⭐ 4,558 · Zig · Apache-2.0 · 推送 2026-12-25 · [GitHub](https://github.com/zml/zml) · [官网](https://zml.ai) · 组织维护
+⭐ 4,559 · Zig · Apache-2.0 · 推送 2026-12-25 · [GitHub](https://github.com/zml/zml) · [官网](https://zml.ai) · 组织维护
 
 **面向多硬件加速器的生产级 AI 推理栈**
 

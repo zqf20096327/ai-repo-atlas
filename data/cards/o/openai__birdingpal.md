@@ -1,6 +1,6 @@
 # openai/birdingpal
 
-⭐ 75 · Kotlin · MIT · 推送 2026-07-09 · [GitHub](https://github.com/openai/birdingpal) · 组织维护
+⭐ 74 · Kotlin · MIT · 推送 2026-07-09 · [GitHub](https://github.com/openai/birdingpal) · 组织维护
 
 **毛绒鸟类观察伴侣：ChatGPT 语音交互辅助识鸟与记录**
 

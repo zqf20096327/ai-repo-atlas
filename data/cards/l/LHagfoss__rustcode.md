@@ -1,6 +1,6 @@
 # LHagfoss/rustcode
 
-⭐ 21 · Rust · Apache-2.0 · 推送 2026-12-26 · [GitHub](https://github.com/LHagfoss/rustcode) · [官网](https://rustcode.download) · 个人维护
+⭐ 21 · Rust · Apache-2.0 · 推送 2026-12-27 · [GitHub](https://github.com/LHagfoss/rustcode) · [官网](https://rustcode.download) · 个人维护
 
 **统一运行多种编码 agent 的开发环境（ADE）**
 

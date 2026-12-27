@@ -1,6 +1,6 @@
 # aannoo/hcom
 
-⭐ 743 · Rust · MIT · 推送 2026-12-26 · [GitHub](https://github.com/aannoo/hcom) · [官网](https://pypi.org/project/hcom/) · 个人维护
+⭐ — · [GitHub]() · 个人维护
 
 **给多终端 AI 编码代理提供互相通信、监视与派生的协调工具**
 
@@ -11,7 +11,7 @@ hcom 通过 hooks 将各 AI CLI 代理的活动记录到本地 SQLite 数据库�
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-ecosystem` | LLM/agent 周边工具 |
-| 许可风险 | `permissive` | MIT |
+| 许可风险 | `permissive` | — |
 | 部署形态 | `None` |  |
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |

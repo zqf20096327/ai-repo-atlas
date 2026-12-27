@@ -1,6 +1,6 @@
 # homebrew-fat-ice/hfut-llm-bridge
 
-⭐ 4 · Go · MIT · 推送 2026-12-24 · [GitHub](https://github.com/homebrew-fat-ice/hfut-llm-bridge) · 个人维护 · 中文 README
+⭐ 5 · Go · MIT · 推送 2026-12-24 · [GitHub](https://github.com/homebrew-fat-ice/hfut-llm-bridge) · 个人维护 · 中文 README
 
 **为合工大师生将校内大模型平台桥接为本地 OpenAI 兼容 API**
 

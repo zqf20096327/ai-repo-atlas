@@ -1,6 +1,6 @@
 # MasihMoafi/rag-mcp
 
-⭐ 10 · Jupyter Notebook · MIT · 推送 2026-12-14 · [GitHub](https://github.com/MasihMoafi/rag-mcp) · [官网](https://masihmoafi.com/projects/rag-mcp) · 个人维护
+⭐ 10 · Jupyter Notebook · MIT · 推送 2026-12-27 · [GitHub](https://github.com/MasihMoafi/rag-mcp) · [官网](https://masihmoafi.com/projects/rag-mcp) · 个人维护
 
 **给编码 agent 提供本地文件检索与问答的 MCP 服务器**
 

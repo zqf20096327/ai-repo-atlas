@@ -1,6 +1,6 @@
 # ondata/normattiva_2_md
 
-⭐ 25 · Python · MIT · 推送 2026-10-29 · [GitHub](https://github.com/ondata/normattiva_2_md) · [官网](https://ondata.github.io/normattiva_2_md/) · 组织维护
+⭐ 25 · Python · MIT · 推送 2026-12-27 · [GitHub](https://github.com/ondata/normattiva_2_md) · [官网](https://ondata.github.io/normattiva_2_md/) · 组织维护
 
 **将意大利法律文本转换为 LLM 可用的 Markdown 的命令行工具**
 

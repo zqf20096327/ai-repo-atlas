@@ -1,6 +1,6 @@
 # pavlin-policar/openTSNE
 
-⭐ 1,629 · Python · BSD-3-Clause · 推送 2026-12-24 · [GitHub](https://github.com/pavlin-policar/openTSNE) · [官网](https://opentsne.rtfd.io) · 个人维护
+⭐ 1,633 · Python · BSD-3-Clause · 推送 2026-12-24 · [GitHub](https://github.com/pavlin-policar/openTSNE) · [官网](https://opentsne.rtfd.io) · 个人维护
 
 **为高维数据可视化提供模块化并行 t-SNE 降维的 Python 库**
 

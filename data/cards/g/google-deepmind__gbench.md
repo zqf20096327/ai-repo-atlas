@@ -1,6 +1,6 @@
 # google-deepmind/gbench
 
-⭐ 360 · Python · Apache-2.0 · 推送 2026-12-26 · [GitHub](https://github.com/google-deepmind/gbench) · [官网](https://google-deepmind.github.io/gbench/) · 组织维护
+⭐ 361 · Python · Apache-2.0 · 推送 2026-12-27 · [GitHub](https://github.com/google-deepmind/gbench) · [官网](https://google-deepmind.github.io/gbench/) · 组织维护
 
 **面向 Gemma 及开源权重 LLM/VLM 的性能与能力基准测试工具**
 

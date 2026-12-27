@@ -1,6 +1,6 @@
 # anonde-io/anonde
 
-⭐ 21 · Go · Apache-2.0 · 推送 2026-12-14 · [GitHub](https://github.com/anonde-io/anonde) · [官网](https://anonde.io) · 组织维护
+⭐ 21 · Go · Apache-2.0 · 推送 2026-12-27 · [GitHub](https://github.com/anonde-io/anonde) · [官网](https://anonde.io) · 组织维护
 
 **本地优先的 PII 匿名化/还原工具包，供 LLM 前置脱敏**
 

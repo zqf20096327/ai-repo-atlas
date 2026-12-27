@@ -1,6 +1,6 @@
 # Natooz/MidiTok
 
-⭐ 914 · Python · MIT · 推送 2026-12-17 · [GitHub](https://github.com/Natooz/MidiTok) · [官网](https://miditok.readthedocs.io/) · 个人维护
+⭐ 915 · Python · MIT · 推送 2026-12-26 · [GitHub](https://github.com/Natooz/MidiTok) · [官网](https://miditok.readthedocs.io/) · 个人维护
 
 **面向深度学习的 MIDI/符号音乐分词 Python 库**
 

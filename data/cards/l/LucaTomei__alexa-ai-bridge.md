@@ -1,6 +1,6 @@
 # LucaTomei/alexa-ai-bridge
 
-⭐ 3 · Python · MIT · 推送 2026-12-02 · [GitHub](https://github.com/LucaTomei/alexa-ai-bridge) · 个人维护
+⭐ 4 · Python · MIT · 推送 2026-12-27 · [GitHub](https://github.com/LucaTomei/alexa-ai-bridge) · 个人维护
 
 **让 Echo 音箱接入任意大模型对话与家居控制的桥接服务**
 

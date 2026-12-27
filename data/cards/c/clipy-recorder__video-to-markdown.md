@@ -1,6 +1,6 @@
 # clipy-recorder/video-to-markdown
 
-⭐ 1,023 · Shell · Apache-2.0 · 推送 2026-12-25 · [GitHub](https://github.com/clipy-recorder/video-to-markdown) · [官网](https://clipy.online/youtube-to-agent-context) · 组织维护
+⭐ 1,024 · Shell · Apache-2.0 · 推送 2026-12-25 · [GitHub](https://github.com/clipy-recorder/video-to-markdown) · [官网](https://clipy.online/youtube-to-agent-context) · 组织维护
 
 **把视频转成带时间戳转录的 Markdown 供 AI agent 读取**
 

@@ -1,6 +1,6 @@
 # 398894496-arch/KRouter
 
-⭐ 81 · Python · MIT · 推送 2026-12-26 · [GitHub](https://github.com/398894496-arch/KRouter) · [官网](https://398894496-arch.github.io/KRouter/) · 个人维护 · 中文 README
+⭐ 81 · Python · MIT · 推送 2026-12-27 · [GitHub](https://github.com/398894496-arch/KRouter) · [官网](https://398894496-arch.github.io/KRouter/) · 个人维护 · 中文 README
 
 **为编码 agent 提供本地 Markdown 记忆与 MCP 服务器**
 

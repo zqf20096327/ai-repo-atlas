@@ -1,6 +1,6 @@
 # RizwanMunawar/trajectory-forcast
 
-⭐ 27 · Python · AGPL-3.0 · 推送 2026-12-11 · [GitHub](https://github.com/RizwanMunawar/trajectory-forcast) · [官网](https://rizwanai.com) · 个人维护
+⭐ 27 · Python · AGPL-3.0 · 推送 2026-12-27 · [GitHub](https://github.com/RizwanMunawar/trajectory-forcast) · [官网](https://rizwanai.com) · 个人维护
 
 **实时视频目标跟踪与轨迹预测：YOLO+卡尔曼滤波**
 

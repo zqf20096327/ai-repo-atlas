@@ -1,6 +1,6 @@
 # cuolm/pi-sbx-llamacpp
 
-⭐ 40 · MIT · 推送 2026-06-16 · [GitHub](https://github.com/cuolm/pi-sbx-llamacpp) · 个人维护
+⭐ 41 · MIT · 推送 2026-06-16 · [GitHub](https://github.com/cuolm/pi-sbx-llamacpp) · 个人维护
 
 **在 Docker sbx 沙箱中运行 Pi 编程 agent 的配置指南**
 

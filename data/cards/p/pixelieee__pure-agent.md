@@ -1,6 +1,6 @@
 # pixelieee/pure-agent
 
-⭐ 3 · JavaScript · MIT · 推送 2026-12-26 · [GitHub](https://github.com/pixelieee/pure-agent) · [官网](https://pure-agent.dev) · 个人维护 · 中文 README
+⭐ 3 · JavaScript · MIT · 推送 2026-12-27 · [GitHub](https://github.com/pixelieee/pure-agent) · [官网](https://pure-agent.dev) · 个人维护 · 中文 README
 
 **极简提示词的终端编程 agent，由模型自身能力驱动**
 

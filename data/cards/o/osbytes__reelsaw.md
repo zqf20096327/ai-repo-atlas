@@ -1,6 +1,6 @@
 # osbytes/reelsaw
 
-⭐ 36 · TypeScript · AGPL-3.0 · 推送 2026-12-26 · [GitHub](https://github.com/osbytes/reelsaw) · [官网](https://reelsaw.com/) · 组织维护
+⭐ 36 · TypeScript · AGPL-3.0 · 推送 2026-12-27 · [GitHub](https://github.com/osbytes/reelsaw) · [官网](https://reelsaw.com/) · 组织维护
 
 **自托管的 AI 视频剪辑工具：长视频转竖屏短片**
 

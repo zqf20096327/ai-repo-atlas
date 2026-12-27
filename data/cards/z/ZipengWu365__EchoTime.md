@@ -1,6 +1,6 @@
 # ZipengWu365/EchoTime
 
-⭐ 23 · HTML · MIT · 推送 2026-12-25 · [GitHub](https://github.com/ZipengWu365/EchoTime) · [官网](https://zipengwu365.github.io/EchoTime/) · 个人维护 · 中文 README
+⭐ 23 · HTML · MIT · 推送 2026-12-27 · [GitHub](https://github.com/ZipengWu365/EchoTime) · [官网](https://zipengwu365.github.io/EchoTime/) · 个人维护 · 中文 README
 
 **时间序列可解释相似性比较库，输出人类可读与 agent 可用报告**
 

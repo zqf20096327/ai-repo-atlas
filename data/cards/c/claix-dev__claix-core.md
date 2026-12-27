@@ -1,6 +1,6 @@
 # claix-dev/claix-core
 
-⭐ 8 · TypeScript · Apache-2.0 · 推送 2026-12-25 · [GitHub](https://github.com/claix-dev/claix-core) · [官网](https://www.claix.dev/) · 组织维护
+⭐ 9 · TypeScript · Apache-2.0 · 推送 2026-12-26 · [GitHub](https://github.com/claix-dev/claix-core) · [官网](https://www.claix.dev/) · 组织维护
 
 **为 AI Agent 提供带回滚与范围化读取的 SQL 防火墙**
 

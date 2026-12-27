@@ -1,10 +1,10 @@
 # intuitem/ciso-assistant-community
 
-⭐ 4,822 · Python · NOASSERTION · 推送 2026-12-26 · [GitHub](https://github.com/intuitem/ciso-assistant-community) · [官网](https://intuitem.com) · 组织维护
+⭐ 4,824 · Python · NOASSERTION · 推送 2026-12-27 · [GitHub](https://github.com/intuitem/ciso-assistant-community) · [官网](https://intuitem.com) · 组织维护
 
-**面向安全与合规团队的一站式 GRC 管理平台**
+**给安全合规团队的一站式 GRC 风险与合规管理平台**
 
-覆盖风险管理、合规审计、第三方风险、业务影响分析、隐私与报告的 GRC 平台，内置 200+ 全球框架（ISO 27001、NIST CSF、SOC 2、PCI DSS、DORA、GDPR 等）并支持自动控制映射与自定义框架。采用 API-first 设计，提供 REST API、CLI、Kafka、Webhook 等集成通道，内含风险评估与整改跟踪工作流。通过 Docker Compose 或云端试用运行，支持 Kubernetes Helm 部署与 28 种语言。
+面向 CISO 与安全团队的 GRC（治理/风险/合规）平台，覆盖风险管理、AppSec、审计、第三方风险、BIA、隐私与报告。内置 200+ 全球合规框架（ISO 27001、NIST CSF、SOC 2、DORA、GDPR 等）并支持自动控制映射；采用 API-first 设计，合规与安全控制解耦以支持复用，提供风险评估与整改跟踪工作流。通过 Docker Compose 预构建镜像部署，main 分支不建议直接用于生产。
 
 ## 筛选速览
 
@@ -21,16 +21,16 @@
 ## 能力要点
 
 - 内置 200+ 合规框架与自动控制映射
-- EBIOS RM 模块、威胁建模与网络风险量化
-- REST API、CLI、Kafka、Webhook 多通道集成
-- RBAC、SSO（SAML/OIDC）、MFA 等访问控制机制
+- API-first 设计，提供 REST API、CLI、Kafka 集成
+- 内置风险评估、EBIOS RM 模块与整改跟踪工作流
+- 支持 RBAC、SSO（SAML/OIDC）、MFA，提供 28 种语言
 
 ## 适用场景
 
-- 统一管理 ISO 27001、SOC 2 等多个合规审计项目
-- 对供应商做第三方风险评估与合同管理
-- 建立风险登记册并跟踪整改行动计划
-- 满足 DORA、GDPR 等法规的报告要求
+- 按 ISO 27001、NIST CSF 等框架做合规评估与审计管理
+- 集中管理风险评估、风险登记册与整改计划
+- 管理第三方风险与供应商合同安全评估
+- 生成面向管理层的合规报告与仪表盘
 
 ## 场景标签
 
@@ -38,7 +38,8 @@
 
 ## 证据(README 行号)
 
-> L159: - MCP support
+> L25: CISO Assistant offers a fresh perspective on Cybersecurity Management and **GRC** (Governance, Risk, and Compliance
+> L97: - 200+ frameworks included
 > L160: - AI assistant with RAG
 
 ## 星数曲线
@@ -55,4 +56,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-26 · 置信度 mid · 依据 README sha `0b0e3b171df4` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-27 · 置信度 mid · 依据 README sha `23df0a978077` · [字段定义](../../DATASET.md)*

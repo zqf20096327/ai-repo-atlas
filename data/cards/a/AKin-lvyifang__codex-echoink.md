@@ -1,6 +1,6 @@
 # AKin-lvyifang/codex-echoink
 
-⭐ 55 · TypeScript · NOASSERTION · 推送 2026-12-25 · [GitHub](https://github.com/AKin-lvyifang/codex-echoink) · [官网](https://echoink.cn) · 组织维护 · 中文 README
+⭐ 56 · TypeScript · NOASSERTION · 推送 2026-12-25 · [GitHub](https://github.com/AKin-lvyifang/codex-echoink) · [官网](https://echoink.cn) · 组织维护 · 中文 README
 
 **Obsidian 笔记 AI 代理插件：对话笔记、组织知识、可编辑长期记忆**
 

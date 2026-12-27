@@ -1,6 +1,6 @@
 # datascienceworld-kan/vinagent
 
-⭐ 81 · Jupyter Notebook · MIT · 推送 2026-12-20 · [GitHub](https://github.com/datascienceworld-kan/vinagent) · [官网](https://datascienceworld-kan.github.io/vinagent) · 个人维护
+⭐ 82 · Jupyter Notebook · MIT · 推送 2026-12-20 · [GitHub](https://github.com/datascienceworld-kan/vinagent) · [官网](https://datascienceworld-kan.github.io/vinagent) · 个人维护
 
 **构建智能 Agent 助手的 Python 库：工具注册、记忆与可观测性**
 

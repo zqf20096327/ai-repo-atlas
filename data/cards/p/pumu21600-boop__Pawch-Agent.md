@@ -1,6 +1,6 @@
 # pumu21600-boop/Pawch-Agent
 
-⭐ 14 · Rust · MIT · 推送 2026-12-26 · [GitHub](https://github.com/pumu21600-boop/Pawch-Agent) · [官网](https://pawchagent.top) · 个人维护 · 中文 README
+⭐ 15 · Rust · MIT · 推送 2026-12-27 · [GitHub](https://github.com/pumu21600-boop/Pawch-Agent) · [官网](https://pawchagent.top) · 个人维护 · 中文 README
 
 **Windows 本机桌面 AI Agent：自定义模型接入、数据本地留存**
 

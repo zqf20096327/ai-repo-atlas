@@ -1,6 +1,6 @@
 # c362305404-dot/wechat-group-ai
 
-⭐ 7 · Python · MIT · 推送 2026-12-26 · [GitHub](https://github.com/c362305404-dot/wechat-group-ai) · 个人维护 · 中文 README
+⭐ 8 · Python · MIT · 推送 2026-12-26 · [GitHub](https://github.com/c362305404-dot/wechat-group-ai) · 个人维护 · 中文 README
 
 **给 Windows 微信群用户：后台只读监听群消息并生成台账的本地 AI 助手**
 

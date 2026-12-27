@@ -1,6 +1,6 @@
 # rafaeljabbour/echo-direct
 
-⭐ 3 · C · MIT · 推送 2026-12-26 · [GitHub](https://github.com/rafaeljabbour/echo-direct) · 个人维护
+⭐ 4 · C · MIT · 推送 2026-12-27 · [GitHub](https://github.com/rafaeljabbour/echo-direct) · 个人维护
 
 **让旧 Amazon Echo 绕过 Alexa 直连自选 AI 的语音助手固件**
 

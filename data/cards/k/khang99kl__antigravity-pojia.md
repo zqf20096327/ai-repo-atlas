@@ -1,6 +1,6 @@
 # khang99kl/antigravity-pojia
 
-⭐ 223 · Python · NOASSERTION · 推送 2026-12-25 · [GitHub](https://github.com/khang99kl/antigravity-pojia) · [官网](https://khang99kl.github.io/antigravity-pojia/) · 个人维护 · 中文 README
+⭐ 223 · Python · NOASSERTION · 推送 2026-12-27 · [GitHub](https://github.com/khang99kl/antigravity-pojia) · [官网](https://khang99kl.github.io/antigravity-pojia/) · 个人维护 · 中文 README
 
 **为 Antigravity IDE 提供提示词预设与规则配置的一键管理工具**
 

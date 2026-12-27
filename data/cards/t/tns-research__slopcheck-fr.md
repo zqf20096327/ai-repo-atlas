@@ -1,6 +1,6 @@
 # tns-research/slopcheck-fr
 
-⭐ 12 · Python · MIT · 推送 2026-10-10 · [GitHub](https://github.com/tns-research/slopcheck-fr) · 组织维护
+⭐ 13 · Python · MIT · 推送 2026-10-10 · [GitHub](https://github.com/tns-research/slopcheck-fr) · 组织维护
 
 **检测法语文本中 AI 写作痕迹的规则式 linter**
 

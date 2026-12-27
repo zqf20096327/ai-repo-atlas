@@ -1,6 +1,6 @@
 # labomics/midas
 
-⭐ 76 · Python · MIT · 推送 2026-05-10 · [GitHub](https://github.com/labomics/midas) · 组织维护
+⭐ 76 · Python · MIT · 推送 2026-12-27 · [GitHub](https://github.com/labomics/midas) · 组织维护
 
 **单细胞镶嵌多模态数据整合与填补的 PyTorch 模型**
 

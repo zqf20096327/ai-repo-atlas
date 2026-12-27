@@ -1,6 +1,6 @@
 # goldener-data/goldener
 
-⭐ 22 · Python · Apache-2.0 · 推送 2026-12-23 · [GitHub](https://github.com/goldener-data/goldener) · [官网](https://www.goldener.ai/) · 组织维护
+⭐ 22 · Python · Apache-2.0 · 推送 2026-12-27 · [GitHub](https://github.com/goldener-data/goldener) · [官网](https://www.goldener.ai/) · 组织维护
 
 **面向 AI 全生命周期的数据中心编排 Python 库**
 

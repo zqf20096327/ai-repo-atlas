@@ -1,6 +1,6 @@
 # google-deepmind/formal-conjectures
 
-⭐ 1,575 · Lean · Apache-2.0 · 推送 2026-12-26 · [GitHub](https://github.com/google-deepmind/formal-conjectures) · [官网](https://google-deepmind.github.io/formal-conjectures/) · 组织维护
+⭐ 1,580 · Lean · Apache-2.0 · 推送 2026-12-27 · [GitHub](https://github.com/google-deepmind/formal-conjectures) · [官网](https://google-deepmind.github.io/formal-conjectures/) · 组织维护
 
 **为形式化数学社区提供 Lean 4 猜想形式化陈述集合**
 

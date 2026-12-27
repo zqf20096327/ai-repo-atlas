@@ -1,6 +1,6 @@
 # kotoba-lang/kotoba-lang
 
-⭐ 10 · Python · Apache-2.0 · 推送 2026-12-25 · [GitHub](https://github.com/kotoba-lang/kotoba-lang) · [官网](https://kotoba-lang.org) · 组织维护
+⭐ 10 · Python · Apache-2.0 · 推送 2026-12-27 · [GitHub](https://github.com/kotoba-lang/kotoba-lang) · [官网](https://kotoba-lang.org) · 组织维护
 
 **面向 AI agent 的安全优先 Lisp 语言与编译栈**
 

@@ -1,6 +1,6 @@
 # FuRongJun-1999/dsh-memory
 
-⭐ 815 · MIT · 推送 2026-12-26 · [GitHub](https://github.com/FuRongJun-1999/dsh-memory) · [官网](https://github.com/FuRongJun-1999/dsh-memory/blob/portal/INSTALL.md) · 个人维护 · 中文 README
+⭐ 819 · MIT · 推送 2026-12-27 · [GitHub](https://github.com/FuRongJun-1999/dsh-memory) · [官网](https://github.com/FuRongJun-1999/dsh-memory/blob/portal/INSTALL.md) · 个人维护 · 中文 README
 
 **给 AI Agent 提供本地可追溯长期记忆的 MCP 记忆库**
 

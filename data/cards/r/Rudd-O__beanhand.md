@@ -1,6 +1,6 @@
 # Rudd-O/beanhand
 
-⭐ 11 · Python · GPL-3.0 · 推送 2026-10-23 · [GitHub](https://github.com/Rudd-O/beanhand) · 个人维护
+⭐ 12 · Python · GPL-3.0 · 推送 2026-10-23 · [GitHub](https://github.com/Rudd-O/beanhand) · 个人维护
 
 **面向 Beancount 记账用户的收据处理 CLI，用 LLM 自动录入与整理交易**
 

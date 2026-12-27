@@ -1,6 +1,6 @@
 # jasonacox/TinyLLM
 
-⭐ 358 · JavaScript · MIT · 推送 2026-12-26 · [GitHub](https://github.com/jasonacox/TinyLLM) · 个人维护
+⭐ 358 · JavaScript · MIT · 推送 2026-12-27 · [GitHub](https://github.com/jasonacox/TinyLLM) · 个人维护
 
 **在消费级硬件上搭建本地 LLM 与聊天机器人网页界面**
 

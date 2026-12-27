@@ -1,6 +1,6 @@
 # MrErov/poseidon-agent
 
-⭐ 3 · Python · MIT · 推送 2026-12-26 · [GitHub](https://github.com/MrErov/poseidon-agent) · [官网](https://poseidon-agent.apposters.com/) · 个人维护
+⭐ 3 · Python · MIT · 推送 2026-12-27 · [GitHub](https://github.com/MrErov/poseidon-agent) · [官网](https://poseidon-agent.apposters.com/) · 个人维护
 
 **本地 CLI 元框架：给编码 Agent 加六阶段流程与审计门**
 

@@ -1,6 +1,6 @@
 # mantou132/AgentDeck
 
-⭐ 17 · TypeScript · MIT · 推送 2026-12-25 · [GitHub](https://github.com/mantou132/AgentDeck) · [官网](https://agentdeck.xianqiao.wang) · 个人维护 · 中文 README
+⭐ 17 · TypeScript · MIT · 推送 2026-12-27 · [GitHub](https://github.com/mantou132/AgentDeck) · [官网](https://agentdeck.xianqiao.wang) · 个人维护 · 中文 README
 
 **手机远程控制电脑上编码 Agent 的端到端加密客户端**
 

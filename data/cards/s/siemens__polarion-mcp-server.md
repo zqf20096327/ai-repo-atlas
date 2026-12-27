@@ -1,6 +1,6 @@
 # siemens/polarion-mcp-server
 
-⭐ 7 · MIT · 推送 2026-12-15 · [GitHub](https://github.com/siemens/polarion-mcp-server) · [官网](https://docs.sw.siemens.com/en-US/doc/230235217/PL20260609990343258.polarion_help_sc.vhb0395745403420/ect6483442721433) · 组织维护
+⭐ 8 · MIT · 推送 2026-12-15 · [GitHub](https://github.com/siemens/polarion-mcp-server) · [官网](https://docs.sw.siemens.com/en-US/doc/230235217/PL20260609990343258.polarion_help_sc.vhb0395745403420/ect6483442721433) · 组织维护
 
 **Siemens Polarion ALM 官方 MCP 服务器：让 AI 助手安全访问 ALM 数据**
 

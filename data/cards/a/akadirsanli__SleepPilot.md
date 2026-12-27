@@ -1,6 +1,6 @@
 # akadirsanli/SleepPilot
 
-⭐ 4 · JavaScript · MIT · 推送 2026-11-22 · [GitHub](https://github.com/akadirsanli/SleepPilot) · 个人维护
+⭐ 4 · JavaScript · MIT · 推送 2026-12-27 · [GitHub](https://github.com/akadirsanli/SleepPilot) · 个人维护
 
 **夜间自主运行编码 agent 的本地监督器，以检查通过为准**
 

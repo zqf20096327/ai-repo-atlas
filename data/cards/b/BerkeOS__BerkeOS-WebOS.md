@@ -1,6 +1,6 @@
 # BerkeOS/BerkeOS-WebOS
 
-⭐ 4 · JavaScript · MIT · 推送 2026-12-21 · [GitHub](https://github.com/BerkeOS/BerkeOS-WebOS) · [官网](https://berkeos.github.io/BerkeOS-WebOS/) · 个人维护 · 中文 README
+⭐ 4 · JavaScript · MIT · 推送 2026-12-27 · [GitHub](https://github.com/BerkeOS/BerkeOS-WebOS) · [官网](https://berkeos.github.io/BerkeOS-WebOS/) · 个人维护 · 中文 README
 
 **浏览器里的桌面操作系统，内置 BerkeAI 助手与 BYOM 本地模型**
 

@@ -1,6 +1,6 @@
 # sandpies/ComfyUI-Hand-Tie-Clips
 
-⭐ 19 · Python · MIT · 推送 2026-12-23 · [GitHub](https://github.com/sandpies/ComfyUI-Hand-Tie-Clips) · 个人维护 · 中文 README
+⭐ 19 · Python · MIT · 推送 2026-12-27 · [GitHub](https://github.com/sandpies/ComfyUI-Hand-Tie-Clips) · 个人维护 · 中文 README
 
 **ComfyUI 节点包：将 MiniMax H3 生成链式串成连续视频**
 

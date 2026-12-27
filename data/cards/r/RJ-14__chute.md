@@ -1,6 +1,6 @@
 # RJ-14/chute
 
-⭐ 4 · TypeScript · MIT · 推送 2026-12-26 · [GitHub](https://github.com/RJ-14/chute) · [官网](https://chute.omnisyncfi.nl) · 个人维护
+⭐ 5 · TypeScript · MIT · 推送 2026-12-27 · [GitHub](https://github.com/RJ-14/chute) · [官网](https://chute.omnisyncfi.nl) · 个人维护
 
 **跨平台实时 AI 电脑操作助手：语音/文字控制桌面任务**
 

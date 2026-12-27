@@ -1,10 +1,10 @@
 # drumih/turbo-fieldfare
 
-⭐ 7,515 · Swift · Apache-2.0 · 推送 2026-11-24 · [GitHub](https://github.com/drumih/turbo-fieldfare) · 个人维护
+⭐ 7,514 · Swift · Apache-2.0 · 推送 2026-12-27 · [GitHub](https://github.com/drumih/turbo-fieldfare) · 个人维护
 
-**让 8GB M 系列 MacBook 在约 2GB 内存运行 Gemma 4 26B 的本地推理运行时**
+**让 8GB 内存 Apple Silicon Mac 运行 Gemma 4 26B 推理的 Swift+Metal 运行时**
 
-用 Swift + Metal 编写的针对 Gemma 4 26B-A4B 的本地推理运行时：常驻约 1.35GB 共享核心与 FP16 KV cache，按 token 从 SSD 流式读取所需专家权重，从而在 8GB 内存的 Apple Silicon Mac 上运行 14.3GB 模型。提供 Swift 库、Mac 应用、CLI、OpenAI 兼容回环服务器和流式安装器五种产物；模型通过 Hugging Face 范围请求流式下载并重打包为 .gturbo 目录，含哈希校验。可选视觉包在 M2 及以上机型支持图片输入；不支持音视频。
+TurboFieldfare 是针对 Gemma 4 26B-A4B 的专用推理运行时，包含 Swift 库、Metal 内核、流式安装器、CLI、原生 Mac 应用与回环 OpenAI 兼容服务器。机制上不整载 14.3 GB 模型，而是常驻 1.35 GB 共享核心与 FP16 KV cache，按 token 从 SSD 流式读取所需专家，使权重占用约 2 GB。仅支持 arm64 与 macOS 26/Metal 4；文本推理 M1 可用，图像视觉塔需 M2 及以上；应用与 CLI 不执行工具，仅服务器返回工具调用供客户端执行。
 
 ## 筛选速览
 
@@ -20,26 +20,26 @@
 
 ## 能力要点
 
-- 专家权重按需从 SSD 流式读取，权重+4K KV cache 常驻约 2GB 内存
-- 流式安装器从 Hugging Face 按字节范围下载并重打包，不落地完整 checkpoint
-- 同一 .gturbo 目录支持 Mac 应用、CLI 与回环 OpenAI 兼容服务器
-- 可选视觉包（约 1.1GB）为应用/CLI/服务器增加图片输入
+- 专家按 token 从 SSD 流式加载，权重常驻约 2 GB 内存
+- 流式安装器按字节范围下载并直接重打包，不落地完整检查点
+- 附带 OpenAI 兼容 Chat Completions 回环服务器（127.0.0.1:8080/v1）
+- 可选视觉塔组件包（约 1.1 GB）支持图像输入
 
 ## 适用场景
 
-- 在 8GB 内存 MacBook 上本地运行 Gemma 4 26B-A4B 做指令对话
-- 通过回环 OpenAI 兼容接口把本地模型接入现有客户端
-- 用 CLI 做可配置采样参数的命令行文本生成
+- 在小内存 MacBook 上本地运行 Gemma 4 26B 指令模型
+- 通过本地 OpenAI 兼容接口为客户端提供推理服务
+- 离线生成文本并上传图片做视觉问答
 
 ## 场景标签
 
-`推理引擎` · 领域:训练与推理
+`推理引擎` `模型量化` `多模态` · 领域:感知与多模态
 
 ## 证据(README 行号)
 
-> L25: TurboFieldfare runs the instruction-tuned
-> L77: TurboFieldfare provides a native Mac app, a command-line interface, and an
-> L85: |`TurboFieldfare`|Swift library containing the runtime and Metal kernels|
+> L27: without loading the entire 14.3 GB model into memory. It keeps the shared
+> L32: The runtime, streaming installer, CLI, and native Mac app are written in Swift
+> L89: |`TurboFieldfareServer`|Loopback OpenAI-compatible Chat Completions server|
 
 ## 星数曲线
 
@@ -55,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-11-22 · 置信度 high · 依据 README sha `adf22b9bdc1c` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-27 · 置信度 high · 依据 README sha `5d8e05edb6cb` · [字段定义](../../DATASET.md)*

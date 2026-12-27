@@ -1,6 +1,6 @@
 # irfanzahoor/frappe_core_skills
 
-⭐ 13 · MIT · 推送 2026-11-27 · [GitHub](https://github.com/irfanzahoor/frappe_core_skills) · 个人维护
+⭐ 14 · MIT · 推送 2026-11-27 · [GitHub](https://github.com/irfanzahoor/frappe_core_skills) · 个人维护
 
 **为 Claude Code 提供 Frappe/ERPNext v14–v16 编码规范技能包**
 

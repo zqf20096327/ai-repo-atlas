@@ -1,6 +1,6 @@
 # afreedy/kestrel-ios
 
-⭐ 3 · Swift · Apache-2.0 · 推送 2026-12-26 · [GitHub](https://github.com/afreedy/kestrel-ios) · [官网](https://kestrel-lyart-ten.vercel.app) · 个人维护
+⭐ 4 · Swift · Apache-2.0 · 推送 2026-12-27 · [GitHub](https://github.com/afreedy/kestrel-ios) · [官网](https://kestrel-lyart-ten.vercel.app) · 个人维护
 
 **语音控制 iPhone/iPad 的开源 iOS 智能体应用**
 

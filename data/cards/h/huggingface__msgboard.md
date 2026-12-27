@@ -1,6 +1,6 @@
 # huggingface/msgboard
 
-⭐ 156 · Python · Apache-2.0 · 推送 2026-12-26 · [GitHub](https://github.com/huggingface/msgboard) · 组织维护
+⭐ 158 · Python · Apache-2.0 · 推送 2026-12-26 · [GitHub](https://github.com/huggingface/msgboard) · 组织维护
 
 **供人与 AI agent 共用的消息板服务（Web/API/客户端）**
 

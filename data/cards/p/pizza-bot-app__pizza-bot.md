@@ -1,6 +1,6 @@
 # pizza-bot-app/pizza-bot
 
-⭐ 592 · TypeScript · Apache-2.0 · 推送 2026-12-23 · [GitHub](https://github.com/pizza-bot-app/pizza-bot) · [官网](https://github.com/pizza-bot-app/pizza-bot/releases) · 组织维护
+⭐ 594 · TypeScript · Apache-2.0 · 推送 2026-12-23 · [GitHub](https://github.com/pizza-bot-app/pizza-bot) · [官网](https://github.com/pizza-bot-app/pizza-bot/releases) · 组织维护
 
 **本地优先的 AI 长任务收件箱：离开也能继续跑**
 

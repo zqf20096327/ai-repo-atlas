@@ -1,6 +1,6 @@
 # tjamescouch/sel
 
-⭐ 9 · Python · MIT · 推送 2026-12-25 · [GitHub](https://github.com/tjamescouch/sel) · 个人维护
+⭐ 10 · Python · MIT · 推送 2026-12-25 · [GitHub](https://github.com/tjamescouch/sel) · 个人维护
 
 **让开发者以数学写法表达优化与机器学习程序的 DSL**
 

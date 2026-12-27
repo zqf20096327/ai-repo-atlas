@@ -1,6 +1,6 @@
 # bigsk1/supa-crawl-chat
 
-⭐ 31 · Python · MIT · 推送 2026-12-25 · [GitHub](https://github.com/bigsk1/supa-crawl-chat) · [官网](https://github.com/bigsk1/supa-crawl-chat/wiki/Supa-%E2%80%90-Crawl-%E2%80%90-Chat-Wiki) · 个人维护
+⭐ 31 · Python · MIT · 推送 2026-12-27 · [GitHub](https://github.com/bigsk1/supa-crawl-chat) · [官网](https://github.com/bigsk1/supa-crawl-chat/wiki/Supa-%E2%80%90-Crawl-%E2%80%90-Chat-Wiki) · 个人维护
 
 **给开发者的网页爬取+向量搜索+RAG 对话一体化方案**
 

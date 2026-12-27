@@ -1,6 +1,6 @@
 # ptduy14/movie-web
 
-⭐ 24 · TypeScript · MIT · 推送 2026-12-26 · [GitHub](https://github.com/ptduy14/movie-web) · [官网](https://movie-web-seven-beta.vercel.app) · 个人维护
+⭐ 24 · TypeScript · MIT · 推送 2026-12-27 · [GitHub](https://github.com/ptduy14/movie-web) · [官网](https://movie-web-seven-beta.vercel.app) · 个人维护
 
 **面向观众的电影流媒体站，AI 自动补全缺失的影片简介翻译**
 

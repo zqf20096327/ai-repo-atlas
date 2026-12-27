@@ -1,6 +1,6 @@
 # huecoder/MD3-Agent
 
-⭐ 62 · Kotlin · GPL-3.0 · 推送 2026-12-26 · [GitHub](https://github.com/huecoder/MD3-Agent) · 个人维护
+⭐ 64 · Kotlin · GPL-3.0 · 推送 2026-12-27 · [GitHub](https://github.com/huecoder/MD3-Agent) · 个人维护
 
 **开源 Android AI 助手：让模型直接操作手机**
 

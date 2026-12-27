@@ -1,6 +1,6 @@
 # z19910928-afk/MoyuAINovelCreation
 
-⭐ 15 · Python · MIT · 推送 2026-12-26 · [GitHub](https://github.com/z19910928-afk/MoyuAINovelCreation) · [官网](https://github.com/z19910928-afk/ai-creation/releases/latest) · 个人维护 · 中文 README
+⭐ 15 · Python · MIT · 推送 2026-12-27 · [GitHub](https://github.com/z19910928-afk/MoyuAINovelCreation) · [官网](https://github.com/z19910928-afk/ai-creation/releases/latest) · 个人维护 · 中文 README
 
 **网文作者的本地优先 AI 长篇小说创作桌面台**
 

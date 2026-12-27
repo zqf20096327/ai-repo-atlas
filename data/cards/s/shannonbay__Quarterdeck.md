@@ -1,6 +1,6 @@
 # shannonbay/Quarterdeck
 
-⭐ 47 · TypeScript · Apache-2.0 · 推送 2026-12-04 · [GitHub](https://github.com/shannonbay/Quarterdeck) · 个人维护
+⭐ 46 · TypeScript · Apache-2.0 · 推送 2026-12-04 · [GitHub](https://github.com/shannonbay/Quarterdeck) · 个人维护
 
 **把 Claude Code 变成按计划后台运行的个人助理插件**
 

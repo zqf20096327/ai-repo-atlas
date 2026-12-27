@@ -1,10 +1,10 @@
 # bethington/ghidra-mcp
 
-⭐ 6,575 · Java · Apache-2.0 · 推送 2026-12-26 · [GitHub](https://github.com/bethington/ghidra-mcp) · 个人维护
+⭐ 6,586 · Java · Apache-2.0 · 推送 2026-12-27 · [GitHub](https://github.com/bethington/ghidra-mcp) · 个人维护
 
-**为逆向工程师提供接入 AI 客户端的 Ghidra MCP 服务器（229 个工具）**
+**面向逆向工程师的 Ghidra MCP 服务器，让 AI 客户端操控 Ghidra 分析二进制**
 
-以 MCP 服务器形式桥接 Ghidra 逆向工程与 AI 客户端：由 Ghidra 扩展（GUI 内 HTTP 服务）加 Python 桥接器两部分组成，暴露 229 个 MCP 工具，覆盖反编译、调用图、P-code 仿真、调试器集成、重命名/类型/注释写入、批量操作与跨二进制文档传播。支持 GUI 与 headless 两种运行方式、命名约定强制（自动修正/警告/拒绝三级）、Ghidra Server 协作集成，可 Docker 部署用于 CI/CD。需要 Ghidra 12.2、Java 25 与 uv；桥接器为当前唯一的 MCP 接入形态，原生服务器尚未发布。
+将 Ghidra 逆向工程能力通过 MCP 暴露给 AI 客户端的服务器：Ghidra 扩展在 GUI 内提供 HTTP 服务，Python bridge 作为 AI 客户端连接的 MCP 服务器，共 229 个工具，覆盖反编译、调用图、P-code 仿真、调试器集成、批量重命名/注释/类型创建与脚本执行。工具层内置命名与类型规范强制（auto-fix/warn/reject 三级），支持无 GUI 的 headless 模式、Docker 部署与 Ghidra Server 协作。前置依赖 Ghidra 12.2、Java 25 与 uv，扩展仅能加载对应构建版本。
 
 ## 筛选速览
 
@@ -20,27 +20,25 @@
 
 ## 能力要点
 
-- 229 个 MCP 工具，含读操作与重命名、类型、注释等写操作
-- P-code 仿真与 16 个 /debugger/* 实时调试器端点（GUI 插件）
-- 工具层命名约定强制：Auto-fix / Warn / Reject 三级
-- SHA-256 函数哈希匹配实现跨二进制版本文档传播
+- 229 个 MCP 工具，含写操作、P-code 仿真与实时调试器集成
+- 工具层强制命名/类型/文档规范（auto-fix/warn/reject 三级）
+- headless 模式与 Docker 部署，支持 CI/CD 流水线
+- 基于 SHA-256 函数哈希在二进制版本间传播文档
 
 ## 适用场景
 
-- 让 AI 客户端直接读取和标注 Ghidra 中打开的二进制
-- 批量整理大型逆向工程的命名、类型与注释规范
-- headless/Docker 环境下对二进制做自动化批量分析
-- 多用户通过 Ghidra Server 共享并版本管理逆向工程成果
+- 让 AI 客户端对二进制执行反编译、函数文档化与批量改名
+- headless/Docker 环境下批量自动化分析二进制
+- 连接共享 Ghidra Server 进行多用户协作逆向
 
 ## 场景标签
 
-`网络安全` `AI 助手` `代码审查` · 领域:编码与开发
+`网络安全` · 领域:学习与行业
 
 ## 证据(README 行号)
 
-> L25: A production-ready Model Context Protocol (MCP) server that bridges Ghidra's powerful reverse engineering capabilit
-> L33: > **You need both.** The extension serves HTTP from inside Ghidra; the bridge is
-> L87: - **229 MCP tools** — 3x more than any competing implementation. Not just read operations — full write access for r
+> L26: A production-ready Model Context Protocol (MCP) server that bridges Ghidra's powerful reverse engineering capabilit
+> L118: - **Full MCP Compatibility** — Complete implementation of Model Context Protocol
 
 ## 星数曲线
 
@@ -56,4 +54,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-24 · 置信度 mid · 依据 README sha `b848544da71c` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-27 · 置信度 mid · 依据 README sha `98a08cd55b20` · [字段定义](../../DATASET.md)*

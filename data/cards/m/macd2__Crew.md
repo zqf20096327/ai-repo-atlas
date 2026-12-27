@@ -1,6 +1,6 @@
 # macd2/Crew
 
-⭐ 27 · Python · Apache-2.0 · 推送 2026-12-15 · [GitHub](https://github.com/macd2/Crew) · [官网](https://crew.forgecoreai.com) · 组织维护
+⭐ 27 · Python · Apache-2.0 · 推送 2026-12-27 · [GitHub](https://github.com/macd2/Crew) · [官网](https://crew.forgecoreai.com) · 组织维护
 
 **Hermes Agent 插件：一条消息生成带证明验收的看板任务**
 

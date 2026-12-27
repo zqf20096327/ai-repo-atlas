@@ -1,6 +1,6 @@
 # Panchovix/stable-diffusion-webui-reForge
 
-⭐ 1,051 · Python · AGPL-3.0 · 推送 2026-12-26 · [GitHub](https://github.com/Panchovix/stable-diffusion-webui-reForge) · 个人维护
+⭐ 1,051 · Python · AGPL-3.0 · 推送 2026-12-27 · [GitHub](https://github.com/Panchovix/stable-diffusion-webui-reForge) · 个人维护
 
 **基于 ComfyUI 后端与 Gradio 的扩散模型多模态生成 WebUI**
 

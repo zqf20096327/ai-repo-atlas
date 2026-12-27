@@ -1,6 +1,6 @@
 # danger-dream/Parrot
 
-⭐ 25 · Python · MIT · 推送 2026-12-17 · [GitHub](https://github.com/danger-dream/Parrot) · 个人维护 · 中文 README
+⭐ 26 · Python · MIT · 推送 2026-12-17 · [GitHub](https://github.com/danger-dream/Parrot) · 个人维护 · 中文 README
 
 **面向开发者的多家族 AI API 中转网关，TG Bot 图形化管理**
 

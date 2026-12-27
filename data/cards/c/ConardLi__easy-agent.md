@@ -1,6 +1,6 @@
 # ConardLi/easy-agent
 
-⭐ 1,032 · TypeScript · MIT · 推送 2026-12-26 · [GitHub](https://github.com/ConardLi/easy-agent) · 个人维护 · 中文 README
+⭐ 1,032 · TypeScript · MIT · 推送 2026-12-27 · [GitHub](https://github.com/ConardLi/easy-agent) · 个人维护 · 中文 README
 
 **面向开发者的终端 coding agent：在权限与沙箱约束下读写代码**
 

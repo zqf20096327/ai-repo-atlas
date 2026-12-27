@@ -1,6 +1,6 @@
 # AgriciDaniel/banana-claude
 
-⭐ 1,345 · Python · MIT · 推送 2026-12-25 · [GitHub](https://github.com/AgriciDaniel/banana-claude) · [官网](skool.com/ai-marketing-hub-pro) · 个人维护
+⭐ 1,347 · Python · MIT · 推送 2026-12-25 · [GitHub](https://github.com/AgriciDaniel/banana-claude) · [官网](skool.com/ai-marketing-hub-pro) · 个人维护
 
 **Claude Code 插件：以 Gemini 生成与编辑图像**
 

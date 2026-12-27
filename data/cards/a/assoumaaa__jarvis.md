@@ -1,6 +1,6 @@
 # assoumaaa/jarvis
 
-⭐ 3 · Python · MIT · 推送 2026-12-22 · [GitHub](https://github.com/assoumaaa/jarvis) · 个人维护
+⭐ 3 · Python · MIT · 推送 2026-12-27 · [GitHub](https://github.com/assoumaaa/jarvis) · 个人维护
 
 **Mac 上的开源语音助手：喊 Hey Jarvis 控制定时、音乐与智能家居**
 

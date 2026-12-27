@@ -1,6 +1,6 @@
 # dinglebear-ai/unraid
 
-⭐ 158 · Python · MIT · 推送 2026-12-22 · [GitHub](https://github.com/dinglebear-ai/unraid) · 组织维护
+⭐ 159 · Python · MIT · 推送 2026-12-27 · [GitHub](https://github.com/dinglebear-ai/unraid) · 组织维护
 
 **通过 MCP 工具查询与管理 Unraid 服务器的工具集**
 

@@ -1,6 +1,6 @@
 # ortus-boxlang/bx-ai
 
-⭐ 21 · Java · Apache-2.0 · 推送 2026-12-26 · [GitHub](https://github.com/ortus-boxlang/bx-ai) · [官网](https://www.boxlang.io) · 组织维护
+⭐ 21 · Java · Apache-2.0 · 推送 2026-12-27 · [GitHub](https://github.com/ortus-boxlang/bx-ai) · [官网](https://www.boxlang.io) · 组织维护
 
 **BoxLang 官方 AI 模块：统一 API 编排多模型 Agent 与 RAG**
 

@@ -1,6 +1,6 @@
 # itayinbarr/little-coder
 
-⭐ 2,783 · TypeScript · Apache-2.0 · 推送 2026-12-26 · [GitHub](https://github.com/itayinbarr/little-coder) · [官网](https://itayinbarr.github.io/little-coder/) · 个人维护
+⭐ 2,788 · TypeScript · Apache-2.0 · 推送 2026-12-26 · [GitHub](https://github.com/itayinbarr/little-coder) · [官网](https://itayinbarr.github.io/little-coder/) · 个人维护
 
 **为本地小模型调优的终端编码 Agent**
 

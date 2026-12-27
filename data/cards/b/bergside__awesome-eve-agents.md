@@ -1,6 +1,6 @@
 # bergside/awesome-eve-agents
 
-⭐ 36 · JavaScript · MIT · 推送 2026-07-17 · [GitHub](https://github.com/bergside/awesome-eve-agents) · [官网](https://www.eveagents.dev/) · 组织维护
+⭐ 37 · JavaScript · MIT · 推送 2026-07-17 · [GitHub](https://github.com/bergside/awesome-eve-agents) · [官网](https://www.eveagents.dev/) · 组织维护
 
 **面向 Eve 框架的开源 agent 策展清单（21 个，18 类职能）**
 

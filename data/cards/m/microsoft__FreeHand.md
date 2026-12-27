@@ -1,6 +1,6 @@
 # microsoft/FreeHand
 
-⭐ 14,791 · Python · MIT · 推送 2026-12-26 · [GitHub](https://github.com/microsoft/FreeHand) · [官网](https://microsoft.github.io/FreeHand/) · 组织维护 · 中文 README
+⭐ 14,870 · Python · MIT · 推送 2026-12-27 · [GitHub](https://github.com/microsoft/FreeHand) · [官网](https://microsoft.github.io/FreeHand/) · 组织维护 · 中文 README
 
 **极简 agent harness CLI：把决策交给前沿模型本身**
 

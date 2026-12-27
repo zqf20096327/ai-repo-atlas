@@ -1,6 +1,6 @@
 # SuperGODOG/ai-agent-interview-240
 
-⭐ 96 · Python · MIT · 推送 2026-11-01 · [GitHub](https://github.com/SuperGODOG/ai-agent-interview-240) · 个人维护 · 中文 README
+⭐ 97 · Python · MIT · 推送 2026-11-01 · [GitHub](https://github.com/SuperGODOG/ai-agent-interview-240) · 个人维护 · 中文 README
 
 **AI Agent 求职者的面试题库：729 道真题+八股+模拟面试**
 

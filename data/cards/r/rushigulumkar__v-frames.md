@@ -1,6 +1,6 @@
 # rushigulumkar/v-frames
 
-⭐ 6 · Rust · MIT · 推送 2026-12-26 · [GitHub](https://github.com/rushigulumkar/v-frames) · [官网](https://rushigulumkar.pages.dev/work/v-frames/) · 个人维护
+⭐ 7 · Rust · MIT · 推送 2026-12-27 · [GitHub](https://github.com/rushigulumkar/v-frames) · [官网](https://rushigulumkar.pages.dev/work/v-frames/) · 个人维护
 
 **给视频创作者用自然语言驱动本地时间线剪辑的开源 AI 视频编辑器**
 

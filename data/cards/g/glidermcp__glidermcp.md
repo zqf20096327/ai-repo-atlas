@@ -1,6 +1,6 @@
 # glidermcp/glidermcp
 
-⭐ 19 · MIT · 推送 2026-12-25 · [GitHub](https://github.com/glidermcp/glidermcp) · [官网](https://glidermcp.com) · 组织维护
+⭐ 19 · MIT · 推送 2026-12-27 · [GitHub](https://github.com/glidermcp/glidermcp) · [官网](https://glidermcp.com) · 组织维护
 
 **为编程 agent 提供 C#/.NET 等代码分析工具的 MCP 服务器集**
 

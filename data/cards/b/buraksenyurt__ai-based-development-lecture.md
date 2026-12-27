@@ -1,6 +1,6 @@
 # buraksenyurt/ai-based-development-lecture
 
-⭐ 35 · C# · MIT · 推送 2026-12-26 · [GitHub](https://github.com/buraksenyurt/ai-based-development-lecture) · 个人维护
+⭐ 35 · C# · MIT · 推送 2026-12-27 · [GitHub](https://github.com/buraksenyurt/ai-based-development-lecture) · 个人维护
 
 **面向本科生的 AI 辅助软件开发课程讲义与示例代码库**
 

@@ -1,6 +1,6 @@
 # stuinfla/ruvnet-brain
 
-⭐ 92 · JavaScript · NOASSERTION · 推送 2026-12-26 · [GitHub](https://github.com/stuinfla/ruvnet-brain) · [官网](https://isovision.ai/ruvnet-brain/) · 个人维护
+⭐ 92 · JavaScript · NOASSERTION · 推送 2026-12-27 · [GitHub](https://github.com/stuinfla/ruvnet-brain) · [官网](https://isovision.ai/ruvnet-brain/) · 个人维护
 
 **为 Claude Code/Codex 用户提供源码溯源的 RuvNet 技术栈知识库**
 

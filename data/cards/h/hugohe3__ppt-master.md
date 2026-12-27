@@ -1,10 +1,10 @@
 # hugohe3/ppt-master
 
-⭐ 87,029 · Python · MIT · 推送 2026-12-26 · [GitHub](https://github.com/hugohe3/ppt-master) · [官网](https://hugohe3.github.io/ppt-master-examples/) · 个人维护 · 中文 README
+⭐ 87,217 · Python · MIT · 推送 2026-12-27 · [GitHub](https://github.com/hugohe3/ppt-master) · [官网](https://hugohe3.github.io/ppt-master-examples/) · 个人维护 · 中文 README
 
-**给需要做 PPT 的用户：AI 从文档生成原生可编辑 PowerPoint**
+**让开发者在本地把文档或主题生成为可编辑原生 PPTX 的工作流**
 
-以本地工作流（skill）形式运行于任何具备 agent 能力的 AI 工具中：输入主题或 PDF/DOCX/网页等源文件，本地 Python 幻灯片引擎分析素材、逐页生成并渲染校验，导出可在 PowerPoint 中继续编辑的原生 .pptx（主题母版、原生形状、数据图表/表格、OMML 公式、OOXML 动画）。支持按 1–N 个参考 .pptx 匹配风格、向现有 .pptx 填充新内容、依据演讲者备注生成旁白。默认一键生成（Quick Mode），可选约束确认（Guided Mode）。需自装 Python 3.10–3.14，成本为模型调用费用。
+一个在支持 agent 的 AI 工具内运行的本地工作流（skill）：将主题或源文件（PDF/DOCX/网页）经 AI 分析、逐页 SVG 排版、本地 Python 文本测量与图表/表格生成、渲染校验后导出为原生可编辑的 .pptx。支持自定义 .pptx 模板匹配、参考稿风格匹配、为已有幻灯片添加原生动画与旁白。数据本地处理，模型与 agent 工具由用户自选。需要 Python 3.10–3.14 环境。
 
 ## 筛选速览
 
@@ -26,21 +26,20 @@
 
 ## 能力要点
 
-- 生成原生可编辑 PPTX：形状手柄、母版布局、数据图表与 OMML 公式
-- 本地 Python 引擎含 39 种数据图表/信息图/地图生成器与草稿渲染校验
-- 支持自有 .pptx 模板匹配、旧稿填充与转场/动画/旁白添加
-- 数据与流水线本地运行，可自带任意 agent 工具与模型
+- 生成原生可编辑 PPTX：主题/母版、原生形状、数据图表表格、OMML 公式、OOXML 动画
+- 单次直出（Quick Mode）或先确认约束（Guided Mode）两种工作模式
+- 支持 1–N 个参考 .pptx 的风格/布局匹配与模板填充
+- 本地运行：除模型调用外流水线在本机执行
 
 ## 适用场景
 
-- 从 PDF 或 DOCX 研究报告直接生成可继续编辑的演示文稿
-- 按已有 .pptx 模板风格产出新幻灯片而不混入旧内容
-- 为已完成的幻灯片批量添加转场、动画和旁白
-- 在本地环境下生成含 Excel 数据图表的汇报 PPT
+- 把 PDF/DOCX 文档快速转成可继续编辑的 PPT
+- 用已有 .pptx 模板生成风格一致的新演示文稿
+- 给成品幻灯片补充原生转场、动画和旁白
 
 ## 场景标签
 
- · 领域:办公自动化/演示文稿生成
+ · 领域:办公/演示文稿生成
 
 ## 证据(README 行号)
 
@@ -62,4 +61,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-26 · 置信度 mid · 依据 README sha `baa66c0ad464` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-27 · 置信度 mid · 依据 README sha `16d2fb007625` · [字段定义](../../DATASET.md)*

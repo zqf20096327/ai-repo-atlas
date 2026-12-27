@@ -1,6 +1,6 @@
 # GrafeoDB/grafeo-memory
 
-⭐ 13 · Python · NOASSERTION · 推送 2026-12-26 · [GitHub](https://github.com/GrafeoDB/grafeo-memory) · [官网](http://grafeo.dev/ecosystem/grafeo-memory) · 组织维护
+⭐ 13 · Python · NOASSERTION · 推送 2026-12-27 · [GitHub](https://github.com/GrafeoDB/grafeo-memory) · [官网](http://grafeo.dev/ecosystem/grafeo-memory) · 组织维护
 
 **给 AI agent 提供单文件长期记忆的 Python 库**
 

@@ -1,6 +1,6 @@
 # openfabric-systems/simllm
 
-⭐ 53 · Python · Apache-2.0 · 推送 2026-12-16 · [GitHub](https://github.com/openfabric-systems/simllm) · [官网](https://openfabric-simllm-codex.yifenwan.chatgpt.site) · 组织维护
+⭐ 53 · Python · Apache-2.0 · 推送 2026-12-27 · [GitHub](https://github.com/openfabric-systems/simllm) · [官网](https://openfabric-simllm-codex.yifenwan.chatgpt.site) · 组织维护
 
 **在购入硬件前预测大规模 LLM 服务部署性能的网络级模拟器**
 

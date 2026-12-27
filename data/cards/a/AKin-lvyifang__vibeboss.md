@@ -1,6 +1,6 @@
 # AKin-lvyifang/vibeboss
 
-⭐ 70 · TypeScript · MIT · 推送 2026-12-26 · [GitHub](https://github.com/AKin-lvyifang/vibeboss) · [官网](https://vibeboss.io) · 个人维护 · 中文 README
+⭐ 76 · TypeScript · MIT · 推送 2026-12-27 · [GitHub](https://github.com/AKin-lvyifang/vibeboss) · [官网](https://vibeboss.io) · 个人维护 · 中文 README
 
 **个人办公的多智能体工作台：主控调度多家 AI 干完活**
 

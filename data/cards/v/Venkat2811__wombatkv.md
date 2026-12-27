@@ -1,6 +1,6 @@
 # Venkat2811/wombatkv
 
-⭐ 20 · Rust · Apache-2.0 · 推送 2026-08-10 · [GitHub](https://github.com/Venkat2811/wombatkv) · [官网](https://docs.rs/wombatkv-node) · 个人维护
+⭐ 21 · Rust · Apache-2.0 · 推送 2026-08-10 · [GitHub](https://github.com/Venkat2811/wombatkv) · [官网](https://docs.rs/wombatkv-node) · 个人维护
 
 **面向 LLM 推理的对象存储原生 KV cache 系统**
 

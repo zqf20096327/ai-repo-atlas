@@ -1,6 +1,6 @@
 # asksurf-ai/surf-skills
 
-⭐ 77 · 推送 2026-12-18 · [GitHub](https://github.com/asksurf-ai/surf-skills) · [官网](https://skills.sh/asksurf-ai/surf-skills/surf) · 组织维护
+⭐ 76 · 推送 2026-12-18 · [GitHub](https://github.com/asksurf-ai/surf-skills) · [官网](https://skills.sh/asksurf-ai/surf-skills/surf) · 组织维护
 
 **给 AI agent 接入加密货币数据的技能包（83+ 端点）**
 

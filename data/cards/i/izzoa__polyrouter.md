@@ -1,6 +1,6 @@
 # izzoa/polyrouter
 
-⭐ 26 · TypeScript · AGPL-3.0 · 推送 2026-12-22 · [GitHub](https://github.com/izzoa/polyrouter) · [官网](https://polyrouter.app) · 组织维护
+⭐ 26 · TypeScript · AGPL-3.0 · 推送 2026-12-27 · [GitHub](https://github.com/izzoa/polyrouter) · [官网](https://polyrouter.app) · 组织维护
 
 **给 agent 开发者的自托管 LLM 路由网关：统一端点、预算与降级**
 

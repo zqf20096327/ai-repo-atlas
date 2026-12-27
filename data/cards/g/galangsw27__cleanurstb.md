@@ -1,6 +1,6 @@
 # galangsw27/cleanurstb
 
-⭐ 8 · Python · MIT · 推送 2026-12-26 · [GitHub](https://github.com/galangsw27/cleanurstb) · 个人维护
+⭐ 12 · Python · MIT · 推送 2026-12-26 · [GitHub](https://github.com/galangsw27/cleanurstb) · 个人维护
 
 **无 root 解锁运营商 Android TV 机顶盒开发者选项与 ADB 的 CLI**
 

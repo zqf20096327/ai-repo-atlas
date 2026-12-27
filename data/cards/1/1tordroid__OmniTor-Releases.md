@@ -1,6 +1,6 @@
 # 1tordroid/OmniTor-Releases
 
-⭐ 4 · NOASSERTION · 推送 2026-12-22 · [GitHub](https://github.com/1tordroid/OmniTor-Releases) · [官网](https://omnitor.tordroid.com/) · 个人维护
+⭐ 4 · NOASSERTION · 推送 2026-12-27 · [GitHub](https://github.com/1tordroid/OmniTor-Releases) · [官网](https://omnitor.tordroid.com/) · 个人维护
 
 **安卓上的 AI 网关应用：聚合 390+ AI 并带执行助理**
 

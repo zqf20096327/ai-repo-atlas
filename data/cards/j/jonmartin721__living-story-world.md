@@ -1,6 +1,6 @@
 # jonmartin721/living-story-world
 
-⭐ 13 · Python · MIT · 推送 2026-12-26 · [GitHub](https://github.com/jonmartin721/living-story-world) · 个人维护
+⭐ 13 · Python · MIT · 推送 2026-12-27 · [GitHub](https://github.com/jonmartin721/living-story-world) · 个人维护
 
 **生成带插图的互动式连载故事的 AI 叙事引擎，供个人用户使用**
 

@@ -1,16 +1,16 @@
 # ttlequals0/MinusPod
 
-⭐ 651 · Python · MIT · 推送 2026-12-26 · [GitHub](https://github.com/ttlequals0/MinusPod) · [官网](https://minuspod.app) · 个人维护
+⭐ 652 · Python · MIT · 推送 2026-12-27 · [GitHub](https://github.com/ttlequals0/MinusPod) · [官网](https://minuspod.app) · 个人维护
 
-**自托管播客/YouTube 广告自动移除服务器**
+**自托管播客/YouTube 服务：播放前用 LLM 检测并切除广告**
 
-自托管服务：添加 RSS、YouTube 频道/播放列表/视频后，转写音频并由 LLM 检测广告片段，经验证与边界复查后由 FFmpeg 剪切，重新生成 RSS 供播客应用订阅。本地转写用 faster-whisper 或 Parakeet，也可用远程 API；广告检测支持 Anthropic、OpenRouter、Ollama 或任意 OpenAI 兼容端点，可配置 failover。提供 Docker 镜像（CPU/GPU）与 Apple silicon Mac 应用，含 Web UI、REST API、模式学习与 AdSieve 模式分享（Beta）。仅限个人使用。
+自托管媒体服务器：订阅 RSS 播客或 YouTube 频道/播放列表后，先转写音频、由 LLM 标记广告片段并用校验与边界复查确认，再由 FFmpeg 切除，重新生成 RSS 供播客客户端订阅。播客转写可用本地 faster-whisper/Parakeet 或远程 API；广告检测接 Anthropic、OpenRouter、Ollama 或任意 OpenAI 兼容端点。YouTube 路径用 yt-dlp 下载音频并按 SponsorBlock 标记切除，LLM 为可选。无 LLM 也可运行（有限制）；提供 Docker 镜像与 Apple Silicon Mac 应用。
 
 ## 筛选速览
 
 | 维度 | 判定 | 备注 |
 |---|---|---|
-| AI 角色 | `ai-native` | 本体是模型或模型工具 |
+| AI 角色 | `ai-enhanced` | 去掉 AI 部分产品仍成立 |
 | 许可风险 | `permissive` | MIT |
 | 部署形态 | `desktop` | 安装包/桌面程序 |
 | 模型依赖 | local-ok | 支持本地模型 |
@@ -20,26 +20,26 @@
 
 ## 能力要点
 
-- LLM 检测广告 + 验证复查与边界复核流水线，不确定剪切进入人工审核队列
-- 本地转写支持 faster-whisper/Parakeet，远程支持 whisper.cpp/Groq/OpenAI/OpenVINO
-- LLM 提供方可配置 failover，支持任意 OpenAI 兼容端点
-- 按播客/网络/全局作用域学习广告模式，可通过 AdSieve 分享
+- LLM 检测广告并带校验复查与边界复查，不确定切点进入人工审核队列
+- 本地转写（faster-whisper/Parakeet）或远程 API（whisper.cpp/Groq/OpenAI/OpenVINO）
+- 按播客/网络/全局作用域学习广告模式，并可通过 AdSieve（Beta）共享
+- 按 feed 重新生成 RSS、响度均衡、OPML 导入导出与 REST API
 
 ## 适用场景
 
-- 自建服务器上自动剪掉播客节目中的广告
-- 把 YouTube 频道或播放列表转成去广告的播客订阅源
-- 用播客 App 订阅经处理的 RSS 源收听
+- 在自己服务器上订阅播客，收听前自动去除广告
+- 把 YouTube 频道或播放列表转成无广告的播客 feed
+- 在多个播客客户端间同步收听进度与待播列表
 
 ## 场景标签
 
- · 领域:媒体处理/播客工具
+ · 领域:播客/媒体工具
 
 ## 证据(README 行号)
 
 > L3: MinusPod removes ads from podcasts and YouTube videos on your own server. Add an RSS feed, YouTube channel, playlist
 > L5: For podcasts, transcribe locally with faster-whisper or Parakeet, or use a remote API. Choose Claude, Ollama, OpenRo
-> L50: The transcriber turns the episode into text, an LLM marks the ad segments, FFmpeg cuts them, and Flask serves the m
+> L41: - Cut community SponsorBlock marks, with the LLM as an optional addition.
 
 ## 星数曲线
 
@@ -55,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-26 · 置信度 high · 依据 README sha `1ae173b57d0d` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-27 · 置信度 high · 依据 README sha `d83ec40ddf01` · [字段定义](../../DATASET.md)*

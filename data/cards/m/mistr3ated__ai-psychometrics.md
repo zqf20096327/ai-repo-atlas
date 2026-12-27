@@ -1,6 +1,6 @@
 # mistr3ated/ai-psychometrics
 
-⭐ 24 · HTML · MIT · 推送 2026-12-24 · [GitHub](https://github.com/mistr3ated/ai-psychometrics) · [官网](https://psychometrics.ai) · 个人维护
+⭐ 24 · HTML · MIT · 推送 2026-12-27 · [GitHub](https://github.com/mistr3ated/ai-psychometrics) · [官网](https://psychometrics.ai) · 个人维护
 
 **为心理学家提供 LLM 心理测量应用的教学书配套代码库**
 

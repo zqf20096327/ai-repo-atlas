@@ -1,10 +1,10 @@
 # wkylin/pro-react-admin
 
-⭐ 949 · TypeScript · MIT · 推送 2026-12-26 · [GitHub](https://github.com/wkylin/pro-react-admin) · [官网](https://pro-react-admin.vercel.app/) · 个人维护 · 中文 README
+⭐ 949 · TypeScript · MIT · 推送 2026-12-27 · [GitHub](https://github.com/wkylin/pro-react-admin) · [官网](https://pro-react-admin.vercel.app/) · 个人维护 · 中文 README
 
-**企业 React 后台底座：多团队装配 + 租户权限审计**
+**可插拔的企业 React 后台底座，含租户权限与审计**
 
-同一份源码可切换 Vite 8 或 Webpack 5 构建的企业中后台底座，通过 project-registry 与模块契约 v2 装配入口、路由与资源，支持 Module Federation 多团队独立发布再由门户组装。内置租户隔离会话、双人审批的权限变更、写入与审计同事务的 API（SQLite 或 Vercel API + Neon PostgreSQL）。含 19 项质量门禁、108 个根脚本、185 个测试文件；技术底座助手页面需将模型密钥置于 API 进程。
+面向企业前端团队的单仓库底座：同一份源码支持 Vite 8 / Webpack 5 双构建，通过模块契约 v2、project-registry 和 route-policy 装配业务模块，支持 Module Federation 微前端门户组装。提供租户会话绑定、双人审批的权限变更、同事务写入与审计、SCIM/OIDC 接口位。数据侧支持本地 SQLite 演示或 Vercel API + Neon PostgreSQL。内置技术底座助手页面，模型密钥只放在 API 进程。要求 Node.js >=22.22.2 与 pnpm >=11，MIT 许可。
 
 ## 筛选速览
 
@@ -20,25 +20,26 @@
 
 ## 能力要点
 
-- BUILD_TOOL=webpack 一键在 Vite 8 / Webpack 5 间切换
-- 模块契约 v2 + route-policy 管理路由、资源与权限装配
-- 租户会话绑定、权限变更双人审批、写入与审计同事务
-- pnpm run project:create 从空白工程复用登录、组织与审计
+- 同一份源码经 BUILD_TOOL 切换 Vite 8 / Webpack 5 构建
+- 21 个 workspace 项目与 Module Federation 微前端门户
+- 租户会话绑定、双人审批权限变更与同事务审计
+- pnpm run project:create 从预设生成企业入口
 
 ## 适用场景
 
-- 多团队各自发布子应用、门户统一组装的中后台
-- 需要租户隔离与服务端授权的企业控制面
-- 基于 preset enterprise 快速生成新业务工程
+- 为企业后台项目搭建带权限与审计的起步底座
+- 多团队独立发布模块、由门户 Shell 组装
+- 生成中英双语的企业级管理界面工程
 
 ## 场景标签
 
- · 领域:Web 开发/企业前端工程
+ · 领域:前端工程/企业应用
 
 ## 证据(README 行号)
 
 > L5: **可插拔的企业 React 后台底座。** 同一份源码可选 Vite 或 Webpack；业务按模块契约装配；企业数据由独立 API 做租户隔离、服务端授权和事务审计。
-> L35: 技术底座助手在 `admin` 真实模式和 `showcase` 中都有页面。模型密钥只放在 API 进程，不进入 `REACT_APP_*`。
+> L36: |交付|21 个 workspace 项目。应用默认 Vite 8，`BUILD_TOOL=webpack` 切到 Webpack 5。`ci:quality` 串联 19 项检查，含导入边界、路由契约和助手知识包。|
+> L52: 技术底座助手在 `admin` 真实模式和 `showcase` 中都有页面。模型密钥只放在 API 进程，不进入 `REACT_APP_*`。
 
 ## 星数曲线
 
@@ -54,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-26 · 置信度 mid · 依据 README sha `079e87488554` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-27 · 置信度 high · 依据 README sha `2a0102c1ec4f` · [字段定义](../../DATASET.md)*

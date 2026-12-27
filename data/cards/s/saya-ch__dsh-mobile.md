@@ -1,10 +1,10 @@
 # saya-ch/dsh-mobile
 
-⭐ 1,168 · TypeScript · Apache-2.0 · 推送 2026-12-26 · [GitHub](https://github.com/saya-ch/dsh-mobile) · [官网](https://dsh-mobile.saya.work/) · 个人维护 · 中文 README
+⭐ 1,174 · TypeScript · Apache-2.0 · 推送 2026-12-27 · [GitHub](https://github.com/saya-ch/dsh-mobile) · [官网](https://dsh-mobile.saya.work/) · 个人维护 · 中文 README
 
-**手机远程使用电脑 DeepSeek Harness 的插件与 App**
+**让手机远程使用电脑端 DeepSeek Harness 的插件与 Android App**
 
-DSH Mobile 是 DeepSeek Harness 的社区插件，配套 Android App 与 Windows 客户端（alpha 预览），让手机浏览器或 App 通过局域网或远程通道连接电脑，继续使用电脑端的会话、工作区、消息和工具。支持 Tailscale Funnel、cpolar、cloudflared、自建 FRP、自有反向代理与 iroh 六种远程通道，以及 iPhone/iPad 主屏幕 Web App 与网页推送。安全上采用独立 HTTPS 与设备配对、私有 CA、凭据存 Keystore；插件不修改 DeepSeek Harness 源码。Windows 客户端以预发布形式单独发布。
+DeepSeek Harness 的社区插件，使手机浏览器或 Android App 通过局域网或多种远程通道（Tailscale Funnel、cpolar、cloudflared、自建 FRP、自有反向代理、iroh）连接电脑上的 DSH，同步使用会话、工作区、消息和工具。提供扫码/密钥设备配对、独立 HTTPS、私有 CA 与凭据 Keystore 存储，支持 iPhone/iPad PWA 网页推送与 `/mobile` 对话定制。正式支持 Android 10+，另有 alpha 预览 Windows 客户端；插件不修改 DeepSeek Harness 源码。
 
 ## 筛选速览
 
@@ -20,21 +20,20 @@ DSH Mobile 是 DeepSeek Harness 的社区插件，配套 Android App 与 Windows
 
 ## 能力要点
 
-- 局域网与 6 种远程通道：Tailscale、cpolar、cloudflared、FRP、反向代理、iroh 加密直连
-- iPhone/iPad 主屏幕 Web App（PWA）网页推送，页面关闭或锁屏后可接收
-- 扫码/链接/密钥一次配对，多设备管理、一键诊断与脱敏报告
-- 在 DSH 对话中用 /mobile <需求> 定制手机端
+- 六种远程通道与局域网接入，含无需域名和公网端口的 iroh 加密直连
+- 扫码/链接/密钥设备配对，电脑端可分别启停与撤销授权
+- iPhone/iPad PWA 网页推送（iOS 18.4+ 主屏幕 Web App）
+- DSH 对话内 `/mobile <需求>` 定制手机端界面
 
 ## 适用场景
 
-- 离开电脑时用手机继续 DSH 上的会话与任务
-- 多台电脑统一在 App 设备列表中管理配对
-- iPhone 无原生 App 时用 PWA 接收任务提醒
-- 排查远程连接不通时生成诊断报告
+- 离开电脑后用手机继续查看和操作电脑上的 DSH 会话
+- 同一 Wi-Fi 下手机触屏使用电脑端工作区与工具
+- 给已配对手机配置任务完成与待输入提醒
 
 ## 场景标签
 
-`编码 Agent` · 领域:编码与开发
+ · 领域:开发工具/远程访问
 
 ## 证据(README 行号)
 
@@ -55,4 +54,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-26 · 置信度 high · 依据 README sha `3a75d0011f07` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-27 · 置信度 high · 依据 README sha `e497f4470bd7` · [字段定义](../../DATASET.md)*

@@ -1,6 +1,6 @@
 # thalismind/comfyui-pixel-art-nodes
 
-⭐ 25 · Python · Apache-2.0 · 推送 2026-12-25 · [GitHub](https://github.com/thalismind/comfyui-pixel-art-nodes) · [官网](https://huggingface.co/ThalisAI/solstice-80m-pixel-art) · 个人维护
+⭐ 26 · Python · Apache-2.0 · 推送 2026-12-27 · [GitHub](https://github.com/thalismind/comfyui-pixel-art-nodes) · [官网](https://huggingface.co/ThalisAI/solstice-80m-pixel-art) · 个人维护
 
 **为 ComfyUI 生成 32px 像素画精灵的节点包**
 

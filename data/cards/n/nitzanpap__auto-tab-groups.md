@@ -1,6 +1,6 @@
 # nitzanpap/auto-tab-groups
 
-⭐ 67 · TypeScript · GPL-3.0 · 推送 2026-12-26 · [GitHub](https://github.com/nitzanpap/auto-tab-groups) · [官网](https://addons.mozilla.org/en-US/firefox/addon/auto-tab-groups/) · 个人维护
+⭐ 67 · TypeScript · GPL-3.0 · 推送 2026-12-27 · [GitHub](https://github.com/nitzanpap/auto-tab-groups) · [官网](https://addons.mozilla.org/en-US/firefox/addon/auto-tab-groups/) · 个人维护
 
 **按域名与自定义规则自动分组浏览器标签页的扩展**
 

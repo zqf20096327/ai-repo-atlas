@@ -1,6 +1,6 @@
 # pizzafeastbuddies/tritobol-token_optimizer-
 
-⭐ 3 · Python · MIT · 推送 2026-11-30 · [GitHub](https://github.com/pizzafeastbuddies/tritobol-token_optimizer-) · [官网](https://github.com/pizzafeastbuddies/tritobol-token_optimizer-) · 个人维护
+⭐ — · [GitHub]() · 个人维护
 
 **本地 prompt 优化 CLI：去重复、计 token、保最新上下文**
 
@@ -11,7 +11,7 @@ Tritobol 是一个本地优先的 Python prompt 预处理工具，提供 CLI、�
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-ecosystem` | LLM/agent 周边工具 |
-| 许可风险 | `permissive` | MIT |
+| 许可风险 | `permissive` | — |
 | 部署形态 | `library` | 以包/库形式分发 |
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |

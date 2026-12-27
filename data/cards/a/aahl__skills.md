@@ -1,6 +1,6 @@
 # aahl/skills
 
-⭐ 165 · Python · MIT · 推送 2026-12-26 · [GitHub](https://github.com/aahl/skills) · [官网](https://skills.sh/aahl/skills) · 个人维护 · 中文 README
+⭐ 166 · Python · MIT · 推送 2026-12-26 · [GitHub](https://github.com/aahl/skills) · [官网](https://skills.sh/aahl/skills) · 个人维护 · 中文 README
 
 **面向智能体的多场景技能集合（智能家居/TTS/搜索/比价等）**
 

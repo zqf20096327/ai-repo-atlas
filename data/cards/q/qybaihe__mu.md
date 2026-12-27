@@ -1,6 +1,6 @@
 # qybaihe/mu
 
-⭐ 634 · TypeScript · MIT · 推送 2026-12-24 · [GitHub](https://github.com/qybaihe/mu) · [官网](https://usemu.dev) · 个人维护 · 中文 README
+⭐ 635 · TypeScript · MIT · 推送 2026-12-24 · [GitHub](https://github.com/qybaihe/mu) · [官网](https://usemu.dev) · 个人维护 · 中文 README
 
 **给编码 agent 的判定内核：小模型接管 yes/no 决策**
 

@@ -1,10 +1,10 @@
 # frankbria/ralph-claude-code
 
-⭐ 9,751 · Shell · MIT · 推送 2026-12-19 · [GitHub](https://github.com/frankbria/ralph-claude-code) · 个人维护
+⭐ 9,751 · Shell · MIT · 推送 2026-12-27 · [GitHub](https://github.com/frankbria/ralph-claude-code) · 个人维护
 
-**为 Claude Code 提供自主开发循环：带退出检测与限流**
+**给 Claude Code 加自动循环：迭代开发直到任务完成并智能退出**
 
-基于 Geoffrey Huntley 技术的 Claude Code 自主开发循环实现：让 Claude Code 持续迭代改进项目直至完成，内置双重退出条件（完成指标+显式 EXIT_SIGNAL）、每小时限流（可配置）、熔断器、会话续接、日志轮转、git 备份回滚等安全机制。以 bash 脚本形式安装为全局命令，提供安装、设置、导入、监控等一组 CLI 工具，并支持 Docker/E2B 沙箱执行。v1.x 起转向 Claude Code 原生 /goal 的伴随插件，classic 版仅维护修复。
+实现 Geoffrey Huntley 提出的 Ralph 技术，围绕 Claude Code 构建自主开发循环：读取 PROMPT.md 中的项目需求，反复运行 Claude Code 迭代改进项目，通过双条件退出门（至少两次完成指示加当前轮显式 EXIT_SIGNAL）防止过早或无限退出。内置每小时 API 限流、熔断器、会话续接、git 备份分支、Docker/E2B 沙箱执行与 tmux 实时监控。通过 install.sh 全局安装，一次安装多项目复用。v1.0 后转向 Claude Code 原生 /goal 的伴生插件。
 
 ## 筛选速览
 
@@ -13,33 +13,33 @@
 | AI 角色 | `ai-ecosystem` | LLM/agent 周边工具 |
 | 许可风险 | `permissive` | MIT |
 | 部署形态 | `self-host` | docker 或自建部署 |
-| 模型依赖 | locked-api |  |
+| 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |
 | 安装摩擦 | `low` | 无编译、无系统依赖或容器化 |
 | 成熟度 | — | 结构信号不足 |
 
 ## 能力要点
 
-- 双重退出门：同时要求完成指标与显式 EXIT_SIGNAL 才退出循环
-- 限流与熔断：100 次调用/小时、三层 API 限制检测、5 小时限额处理
-- 支持 GitHub Issue / PRD / beads 任务导入与实时监控面板
-- Docker 与 E2B 云沙箱隔离执行 Claude Code
+- 双条件退出门：完成指示与显式 EXIT_SIGNAL 同时满足才退出
+- 限流与熔断器：100 次/小时可配置，防止 API 过度使用与失控循环
+- Docker 与 E2B 云沙箱执行，支持资源限制与凭证交接
+- PRD 与 GitHub issue 导入、git 备份分支与回滚
 
 ## 适用场景
 
-- 让 Claude Code 夜间无人值守地按任务清单持续迭代项目
-- 给自主循环加防呆：限流、熔断、卡死检测防止跑飞
-- 从 GitHub Issues 批量导入任务驱动开发循环
+- 让 Claude Code 无人值守地持续迭代直到完成一组开发任务
+- 为长期重构或修复计划设置安全的自动循环与退出条件
+- 导入 GitHub issue 或 PRD 文档驱动自动开发流程
 
 ## 场景标签
 
-`编码 Agent` · 领域:编码与开发
+`编码 Agent` `工作流自动化` · 领域:效率与自动化
 
 ## 证据(README 行号)
 
-> L12: > **Autonomous AI development loop with intelligent exit detection and rate limiting**
-> L20: Ralph is an implementation of the Geoffrey Huntley's technique for Claude Code that enables continuous autonomous d
-> L148: - **Autonomous Development Loop** - Continuously executes Claude Code with your project requirements
+> L19: Ralph is an implementation of the Geoffrey Huntley's technique for Claude Code that enables continuous autonomous d
+> L65: - Autonomous Development Loop: Continuously executes Claude Code with your project requirements
+> L84: - Docker Sandbox Execution: Run Claude Code in an isolated container with `--sandbox docker` (resource limits, netw
 
 ## 星数曲线
 
@@ -55,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-04 · 置信度 mid · 依据 README sha `e6982550bb72` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-27 · 置信度 mid · 依据 README sha `a68c3e465066` · [字段定义](../../DATASET.md)*

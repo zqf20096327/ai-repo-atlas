@@ -1,6 +1,6 @@
 # DevOnBike/Overfit
 
-⭐ 16 · C# · NOASSERTION · 推送 2026-11-09 · [GitHub](https://github.com/DevOnBike/Overfit) · [官网](https://overfit-ml.com) · 个人维护
+⭐ 16 · C# · NOASSERTION · 推送 2026-12-26 · [GitHub](https://github.com/DevOnBike/Overfit) · [官网](https://overfit-ml.com) · 个人维护
 
 **.NET 进程内 LLM 运行时：本地加载、微调与服务化，无需 Python/GPU/云**
 

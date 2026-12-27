@@ -1,6 +1,6 @@
 # ZJTM-Studio/dshgo-CNminecraft-add-on-Development
 
-⭐ 4 · JavaScript · MIT · 推送 2026-11-11 · [GitHub](https://github.com/ZJTM-Studio/dshgo-CNminecraft-add-on-Development) · 组织维护 · 中文 README
+⭐ — · [GitHub]() · 组织维护 · 中文 README
 
 **网易 MC 模组开发的 DSH Agent 预设包：产出可导入 MCStudio 的模组包**
 
@@ -11,7 +11,7 @@
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-ecosystem` | LLM/agent 周边工具 |
-| 许可风险 | `permissive` | MIT |
+| 许可风险 | `permissive` | — |
 | 部署形态 | `None` |  |
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |

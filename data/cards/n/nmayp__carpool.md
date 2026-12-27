@@ -1,6 +1,6 @@
 # nmayp/carpool
 
-⭐ 8 · Python · MIT · 推送 2026-12-26 · [GitHub](https://github.com/nmayp/carpool) · [官网](https://nmayp.vercel.app/docs) · 个人维护
+⭐ — · [GitHub]() · 个人维护
 
 **降低 LLM 调用成本的分组调用与校验工具，面向 Claude Code 用户**
 
@@ -11,7 +11,7 @@ Carpool 以 Claude Code 插件、CLI 与 Python/MCP 工具形式提供：将可�
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-ecosystem` | LLM/agent 周边工具 |
-| 许可风险 | `permissive` | MIT |
+| 许可风险 | `permissive` | — |
 | 部署形态 | `library` | 以包/库形式分发 |
 | 模型依赖 | local-ok | 支持本地模型 |
 | 硬件要求 | — | 无带数字的原话,不猜 |

@@ -1,10 +1,10 @@
 # cardmagic/classifier
 
-⭐ 749 · Ruby · NOASSERTION · 推送 2026-12-26 · [GitHub](https://github.com/cardmagic/classifier) · [官网](https://rubyclassifier.com) · 组织维护
+⭐ 750 · Ruby · NOASSERTION · 推送 2026-12-27 · [GitHub](https://github.com/cardmagic/classifier) · [官网](https://rubyclassifier.com) · 个人维护
 
-**Ruby 文本分类库：五种算法、CLI 与预训练模型**
+**Ruby 开发者的文本分类库：五算法加 CLI 与预训练模型**
 
-Ruby 生态的文本分类库，提供 Naive Bayes、LSI、kNN、Logistic Regression 四种分类器与 TF-IDF 向量化，附带 classifier 和 keywords 两个命令行工具及预训练模型注册表（如短信垃圾过滤）。LSI 使用自带 C 扩展加速并支持增量训练；训练支持流式处理多 GB 语料；模型可持久化到文件、内存或通过 Rails generator 存入数据库（生成器仅在 SQLite 上测试）。可通过 Homebrew 安装 CLI，无需 Ruby 项目。
+以 Ruby gem 形式提供的文本分类库，实现 Naive Bayes、LSI、k-NN、Logistic Regression 四种分类器与 TF-IDF 向量化，LSI 使用内置原生 C 扩展并在不可用时回退纯 Ruby。提供 `classifier` 与 `keywords` 两个命令行工具，可加载预训练模型（如短信垃圾过滤）或从文件训练；支持流式训练、可插拔持久化（文件/内存/Rails 数据库）、n-gram 与中日文分词器、基于 Ractor 的批量分类。Rails 集成生成器仅测试于 SQLite，无行级锁。
 
 ## 筛选速览
 
@@ -16,30 +16,31 @@ Ruby 生态的文本分类库，提供 Naive Bayes、LSI、kNN、Logistic Regres
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |
 | 安装摩擦 | `low` | 无编译、无系统依赖或容器化 |
-| 成熟度 | — | 结构信号不足 |
+| 成熟度 | `idea` | |
 
 ## 能力要点
 
-- 四种分类器加 TF-IDF 向量化，含 classifier 与 keywords 两个 CLI
-- LSI 增量训练（Brand 算法，无需全量重建）与自带 C 扩展加速
-- 流式训练支持多 GB 数据集，持久化后端可插拔（文件/内存/Rails/自定义）
-- 提供 Claude Code 插件（skill 自动调用与斜杠命令）
+- 四种分类器加 TF-IDF 向量化，单 gem 安装
+- classifier/keywords 两个 CLI，含预训练模型直接分类
+- 流式训练支持多 GB 数据集；持久化后端可插拔（file/memory/自定义）
+- LSI 增量添加文档无需全量重建；批量分类可跨 Ractor 并行
 
 ## 适用场景
 
-- 用预训练模型直接检测短信垃圾信息
-- 训练自定义正负样本模型给评论/文本分类
-- 用 keywords 命令对语料做 TF-IDF 关键词打分
-- 在 Rails 应用中把训练好的模型存数据库共享使用
+- 在 Ruby/Rails 应用中做垃圾信息或情感分类
+- 命令行直接调用预训练模型分类文本
+- 用 TF-IDF 从语料中提取关键词权重
+- 对大语料文件做流式训练
 
 ## 场景标签
 
- · 领域:自然语言处理/文本分类
+ · 领域:机器学习/文本分类
 
 ## 证据(README 行号)
 
-> L7: Text classification in Ruby. Five algorithms, native performance, streaming support.
-> L168: lsi.classify("My puppy barks")  # => "dog"
+> L9: Text classification in Ruby. Five algorithms, native performance, streaming support.
+> L44: classifier -r sms-spam-filter "You won a free iPhone"
+> L326: This one. `classifier` supports Naive Bayes, LSI, k-Nearest Neighbors, Logistic
 
 ## 星数曲线
 
@@ -55,4 +56,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-26 · 置信度 high · 依据 README sha `69b7a68c4256` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-27 · 置信度 high · 依据 README sha `80186277c6f3` · [字段定义](../../DATASET.md)*

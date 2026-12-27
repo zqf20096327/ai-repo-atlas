@@ -1,6 +1,6 @@
 # anstapnever/astra-animation-styles
 
-⭐ 25 · MIT · 推送 2026-12-16 · [GitHub](https://github.com/anstapnever/astra-animation-styles) · 个人维护
+⭐ 26 · MIT · 推送 2026-12-16 · [GitHub](https://github.com/anstapnever/astra-animation-styles) · 个人维护
 
 **为 GPT-6.3 Astra 用户提供的 12 种动画风格提示词集合**
 

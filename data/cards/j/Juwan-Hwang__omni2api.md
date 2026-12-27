@@ -1,6 +1,6 @@
 # Juwan-Hwang/omni2api
 
-⭐ 59 · Rust · MIT · 推送 2026-11-03 · [GitHub](https://github.com/Juwan-Hwang/omni2api) · [官网](juwanh.com/lab/omni2api) · 个人维护
+⭐ 60 · Rust · MIT · 推送 2026-11-03 · [GitHub](https://github.com/Juwan-Hwang/omni2api) · [官网](juwanh.com/lab/omni2api) · 个人维护
 
 **把任意终端里的 agent 或人变成 OpenAI 兼容 API**
 

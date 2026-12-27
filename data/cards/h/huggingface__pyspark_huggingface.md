@@ -1,6 +1,6 @@
 # huggingface/pyspark_huggingface
 
-⭐ 27 · Python · Apache-2.0 · 推送 2026-09-24 · [GitHub](https://github.com/huggingface/pyspark_huggingface) · 组织维护
+⭐ 28 · Python · Apache-2.0 · 推送 2026-09-24 · [GitHub](https://github.com/huggingface/pyspark_huggingface) · 组织维护
 
 **Spark 数据源插件：把 Hugging Face 数据集读写为 Spark DataFrame**
 

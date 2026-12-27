@@ -1,10 +1,10 @@
 # RyanAlberts/best-of-Agent-Harnesses
 
-⭐ 1,835 · Python · CC-BY-SA-4.0 · 推送 2026-12-23 · [GitHub](https://github.com/RyanAlberts/best-of-Agent-Harnesses) · [官网](https://ryanalberts.github.io/best-of-Agent-Harnesses/) · 个人维护
+⭐ 1,843 · Python · CC-BY-SA-4.0 · 推送 2026-12-27 · [GitHub](https://github.com/RyanAlberts/best-of-Agent-Harnesses) · [官网](https://ryanalberts.github.io/best-of-Agent-Harnesses/) · 个人维护
 
-**面向开发者的 AI agent harness 排名清单与选型资源库**
+**AI agent harness 策展清单：按周重评分 187 个项目**
 
-以清单形式收录 187 个 agent harness 与编排框架，按与 harness 关注点（环境、编排、生命周期、护栏）的相关度及 star/活跃度每周重新评分。附 AGENTS.md 模板、分步 Playbook、10 个可安装的技能脚本（检测 agent 可达文件、护栏有效性、token 花费等），并提供 MCP 服务器（recommend/pick_harness）与 llms.txt/JSON 使 agent 可查询选型。选型数据同步生成可筛选的静态站点。
+收录 187 个 AI agent harness、编排框架与 harness 技术的策展清单，按与 harness 关注点（环境、编排、生命周期、护栏）的相关性及 stars/活跃度排序，每周重评分。除清单外提供：可搜索站点（按能力、自主性、故障恢复过滤）、模板与分步 playbook、10 个可安装技能（检查 agent 的可达范围、声明真实性、token 开销），以及 MCP server（recommend/pick_harness 工具）供 agent 查询并按模型与任务选 harness。
 
 ## 筛选速览
 
@@ -20,17 +20,16 @@
 
 ## 能力要点
 
-- 收录 187 个 agent harness，每周重新评分
-- MCP 服务器支持 agent 调用 recommend/pick_harness 选型
-- 10 个可安装技能：护栏检测、可达性探测、token 花费报告
-- 提供 AGENTS.md 模板、Playbook 与按场景的读者索引
+- 187 个 harness 项目按相关性与 stars/activity 排序，每周重评分
+- MCP server 提供 recommend/pick_harness，供 agent 按模型与任务选取 harness
+- 10 个可安装技能：护栏测试、测试通过声明核验、token 花费报告等
+- 提供 llms.txt 与 JSON 数据及按用例检索的 reader's index
 
 ## 适用场景
 
-- 为自己的模型和任务挑选匹配的 agent harness
-- 检查 Claude Code/Codex 等编码 agent 的护栏与权限配置
-- 分析编码 agent 会话的 token 花费与行为变化
-- 让 agent 通过 MCP 自动推荐 harness
+- 为新模型或新任务挑选匹配的 agent harness
+- 搭建并配置 coding agent（AGENTS.md 模板、权限设置）
+- 审计自己的 agent 设置：护栏有效性、可达文件、token 开销
 
 ## 场景标签
 
@@ -56,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-24 · 置信度 mid · 依据 README sha `b75354b056d4` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-27 · 置信度 mid · 依据 README sha `cbe5bed15bf2` · [字段定义](../../DATASET.md)*

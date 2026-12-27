@@ -1,6 +1,6 @@
 # PaddlePaddle/PaddleSlim
 
-⭐ 1,612 · Python · Apache-2.0 · 推送 2026-01-04 · [GitHub](https://github.com/PaddlePaddle/PaddleSlim) · [官网](https://paddleslim.readthedocs.io/zh_CN/latest/) · 组织维护 · 中文 README
+⭐ 1,613 · Python · Apache-2.0 · 推送 2026-01-04 · [GitHub](https://github.com/PaddlePaddle/PaddleSlim) · [官网](https://paddleslim.readthedocs.io/zh_CN/latest/) · 组织维护 · 中文 README
 
 **面向开发者的深度学习模型压缩工具库（量化/蒸馏/剪枝/NAS）**
 

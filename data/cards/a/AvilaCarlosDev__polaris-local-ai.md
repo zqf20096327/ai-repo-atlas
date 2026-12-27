@@ -1,6 +1,6 @@
 # AvilaCarlosDev/polaris-local-ai
 
-⭐ 10 · Python · NOASSERTION · 推送 2026-12-24 · [GitHub](https://github.com/AvilaCarlosDev/polaris-local-ai) · [官网](https://avilacarlosdev.com/#proyectos) · 个人维护
+⭐ 11 · Python · NOASSERTION · 推送 2026-12-24 · [GitHub](https://github.com/AvilaCarlosDev/polaris-local-ai) · [官网](https://avilacarlosdev.com/#proyectos) · 个人维护
 
 **面向 AMD RX 580 8GB 的本地 AI 全栈部署套件**
 

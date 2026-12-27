@@ -1,6 +1,6 @@
 # jame-ri/cst2026-skill-mcp
 
-⭐ 14 · HTML · 推送 2026-09-07 · [GitHub](https://github.com/jame-ri/cst2026-skill-mcp) · 个人维护 · 中文 README
+⭐ 15 · HTML · 推送 2026-09-07 · [GitHub](https://github.com/jame-ri/cst2026-skill-mcp) · 个人维护 · 中文 README
 
 **面向 AI agent 的 CST Studio Suite 电磁仿真自动化知识与工具库**
 

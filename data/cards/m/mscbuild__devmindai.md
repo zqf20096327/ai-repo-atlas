@@ -1,6 +1,6 @@
 # mscbuild/devmindai
 
-⭐ 3 · TypeScript · MIT · 推送 2026-12-25 · [GitHub](https://github.com/mscbuild/devmindai) · [官网](https://github.com/mscbuild/devmindai) · 个人维护
+⭐ 3 · TypeScript · MIT · 推送 2026-12-26 · [GitHub](https://github.com/mscbuild/devmindai) · [官网](https://github.com/mscbuild/devmindai) · 个人维护
 
 **开发者的 AI 代码分析工作台：理解代码、生成文档与测试建议**
 

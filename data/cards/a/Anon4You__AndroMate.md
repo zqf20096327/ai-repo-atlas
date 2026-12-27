@@ -1,6 +1,6 @@
 # Anon4You/AndroMate
 
-⭐ 36 · Python · MIT · 推送 2026-12-22 · [GitHub](https://github.com/Anon4You/AndroMate) · 个人维护
+⭐ 37 · Python · MIT · 推送 2026-12-22 · [GitHub](https://github.com/Anon4You/AndroMate) · 个人维护
 
 **Android/Termux 语音控制 AI 助手，可对话并操控手机**
 

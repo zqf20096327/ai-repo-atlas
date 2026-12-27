@@ -1,10 +1,10 @@
 # WSL043/dsh-codex-subscription
 
-⭐ 661 · JavaScript · NOASSERTION · 推送 2026-12-26 · [GitHub](https://github.com/WSL043/dsh-codex-subscription) · [官网](https://www.npmjs.com/package/dsh-codex-subscription) · 个人维护 · 中文 README
+⭐ 663 · JavaScript · NOASSERTION · 推送 2026-12-27 · [GitHub](https://github.com/WSL043/dsh-codex-subscription) · [官网](https://www.npmjs.com/package/dsh-codex-subscription) · 个人维护 · 中文 README
 
-**DSH 插件：用 ChatGPT 订阅接入 Codex 模型与出图**
+**在 DSH 中使用 ChatGPT Plus/Pro 订阅额度与 Codex 模型的插件**
 
-DeepSeek Harness（DSH）的插件，通过 ChatGPT Plus/Pro 订阅登录，在 DSH 中使用 Codex 模型聊天、联网搜索、生成与编辑图片、查看订阅额度，无需 OpenAI API Key。核心机制：浏览器登录订阅账号、读取账号模型目录、管理多账号与额度提醒。支持 ChatGPT 手机 App 配对远程控制（Beta，默认关闭）、草图画板、语音对话、Skydive 桌面操作等扩展功能。通过 DSH 插件页面或 dsh 命令安装，需持有 Codex 访问权限的 ChatGPT 账户。作者声明近期降低维护频率。
+DeepSeek Harness（DSH）的插件，通过 ChatGPT 浏览器登录把 Codex 订阅接入 DSH，无需 OpenAI API Key。提供模型选择与推理档位、订阅联网搜索、图片生成与编辑、草图画板、额度查询与提醒、多账号管理与故障自动切号，以及经 ChatGPT 手机 App 远程控制电脑端 DSH 的 Beta 功能。以 npm 包发布，经 DSH 插件页或 dsh CLI 安装；依赖拥有 Codex 访问权限的 ChatGPT 账号，功能可用性以账号实际返回为准。
 
 ## 筛选速览
 
@@ -20,27 +20,25 @@ DeepSeek Harness（DSH）的插件，通过 ChatGPT Plus/Pro 订阅登录，在 
 
 ## 能力要点
 
-- 订阅登录后在 DSH 中使用 Codex 模型与联网搜索，无需 API Key
-- 多账号管理与额度详情、用量统计、续航预测与阈值提醒
-- 订阅生图、参考图编辑与草图画板（支持 Agent 绘图）
-- ChatGPT 手机 App 配对远程控制 DSH（Beta）
+- 用 ChatGPT 订阅登录即可调用 Codex 模型，无需 API Key
+- 订阅额度查询、输入框额度显示、提醒与重置卡使用
+- 图片生成、参考图编辑与可编辑草图画板（Agent 绘图）
+- ChatGPT 手机 App 配对远程控制电脑端 DSH（Beta）
 
 ## 适用场景
 
-- 已有 ChatGPT Plus/Pro 订阅，想在 DSH 中使用 GPT-6 等 Codex 模型
-- 需要查看和管理多个 ChatGPT 账号的订阅额度与用量
-- 通过手机 App 远程操作电脑上运行的 DSH 会话
+- 已有 ChatGPT Plus/Pro 订阅，想在 DSH 里直接用 Codex 模型
+- 管理多个 ChatGPT 账号的额度并自动切换
+- 在手机上通过 ChatGPT App 操作电脑上运行的 DSH 会话
 
 ## 场景标签
 
-`图像生成` `模型网关` · 领域:Agent 开发
+`模型网关` `图像生成` · 领域:Agent 开发
 
 ## 证据(README 行号)
 
-> L7: **把 ChatGPT / Codex 订阅直接接入 DeepSeek Harness**
 > L9: 用 ChatGPT Plus / Pro 订阅登录，即可在 DSH 中使用 GPT-6 等 Codex 模型、查额度、联网搜索和生图。无需 OpenAI API Key，也不依赖 Codex CLI。
-> L61: 1. 打开 DSH 的 **插件 → 添加插件**。
-> L78: dsh plugin --profile web add dsh-codex-subscription@3.6.5
+> L46: 请使用官方 DSH 的兼容版本。插件发布前会验证 DSH 在 npm 上的 `latest` 和 `next` 渠道。可安装的 DSH 版本范围见插件清单中的 `engines.dsh`。
 
 ## 星数曲线
 
@@ -56,4 +54,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-26 · 置信度 high · 依据 README sha `32e6ad311fbf` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-27 · 置信度 high · 依据 README sha `f50540ed6998` · [字段定义](../../DATASET.md)*

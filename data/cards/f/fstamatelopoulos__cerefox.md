@@ -1,6 +1,6 @@
 # fstamatelopoulos/cerefox
 
-⭐ 20 · TypeScript · Apache-2.0 · 推送 2026-12-21 · [GitHub](https://github.com/fstamatelopoulos/cerefox) · [官网](https://cerefox.org/) · 个人维护
+⭐ 20 · TypeScript · Apache-2.0 · 推送 2026-12-27 · [GitHub](https://github.com/fstamatelopoulos/cerefox) · [官网](https://cerefox.org/) · 个人维护
 
 **为多个 AI agent 提供可共享读写与检索的持久记忆库**
 

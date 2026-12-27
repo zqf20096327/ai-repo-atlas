@@ -1,6 +1,6 @@
 # modelgo/dsh-modelgo-provider
 
-⭐ 1,212 · JavaScript · MIT · 推送 2026-12-26 · [GitHub](https://github.com/modelgo/dsh-modelgo-provider) · [官网](https://modelgo.ai/?utm_source=dsh-market&utm_medium=sponsorship&utm_content=market_first_plugin&campaign_id=dsh-market&ad_group_id=market_first_plugin) · 组织维护 · 中文 README
+⭐ 1,340 · JavaScript · MIT · 推送 2026-12-26 · [GitHub](https://github.com/modelgo/dsh-modelgo-provider) · [官网](https://modelgo.ai/?utm_source=dsh-market&utm_medium=sponsorship&utm_content=market_first_plugin&campaign_id=dsh-market&ad_group_id=market_first_plugin) · 组织维护 · 中文 README
 
 **给 DSH 用户一个 Key 接入 ModelGo 多模型的插件**
 

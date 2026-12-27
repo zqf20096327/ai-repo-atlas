@@ -1,6 +1,6 @@
 # Mr-Skeleton-Max/Folio
 
-⭐ 3 · Python · Apache-2.0 · 推送 2026-12-25 · [GitHub](https://github.com/Mr-Skeleton-Max/Folio) · [官网](https://doi.org/10.5281/zenodo.25587950) · 个人维护
+⭐ 5 · Python · Apache-2.0 · 推送 2026-12-25 · [GitHub](https://github.com/Mr-Skeleton-Max/Folio) · [官网](https://doi.org/10.5281/zenodo.25587950) · 个人维护
 
 **用 SSD 存 KV 的稀疏注意力实现，支持超长上下文训练推理**
 

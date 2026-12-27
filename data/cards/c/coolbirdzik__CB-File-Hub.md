@@ -1,6 +1,6 @@
 # coolbirdzik/CB-File-Hub
 
-⭐ 23 · Dart · 推送 2026-12-26 · [GitHub](https://github.com/coolbirdzik/CB-File-Hub) · 个人维护
+⭐ 23 · Dart · 推送 2026-12-27 · [GitHub](https://github.com/coolbirdzik/CB-File-Hub) · 个人维护
 
 **跨平台一体化文件管理器：搜索标签、媒体管理、SSH/SMB 访问与本地视频实时翻译**
 

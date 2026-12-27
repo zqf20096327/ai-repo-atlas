@@ -1,6 +1,6 @@
 # Jesse0502/CopperOS
 
-⭐ 10 · TypeScript · MIT · 推送 2026-11-13 · [GitHub](https://github.com/Jesse0502/CopperOS) · [官网](https://copper.jassydev.com) · 个人维护
+⭐ 10 · TypeScript · MIT · 推送 2026-12-27 · [GitHub](https://github.com/Jesse0502/CopperOS) · [官网](https://copper.jassydev.com) · 个人维护
 
 **给 Chrome 用户的 agentic 浏览器助手：代你读取、点击、填写网页**
 

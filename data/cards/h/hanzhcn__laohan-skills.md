@@ -1,6 +1,6 @@
 # hanzhcn/laohan-skills
 
-⭐ 20 · JavaScript · MIT · 推送 2026-12-25 · [GitHub](https://github.com/hanzhcn/laohan-skills) · [官网](https://github.com/hanzhcn/laohan-skills/releases) · 个人维护 · 中文 README
+⭐ 20 · JavaScript · MIT · 推送 2026-12-27 · [GitHub](https://github.com/hanzhcn/laohan-skills) · [官网](https://github.com/hanzhcn/laohan-skills/releases) · 个人维护 · 中文 README
 
 **面向内容创作者的 Agent 技能包：选题到成片全流程**
 

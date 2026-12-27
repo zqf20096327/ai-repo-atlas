@@ -1,6 +1,6 @@
 # chinkan/RustFox
 
-⭐ 18 · Rust · MIT · 推送 2026-12-25 · [GitHub](https://github.com/chinkan/RustFox) · 个人维护
+⭐ 18 · Rust · MIT · 推送 2026-12-27 · [GitHub](https://github.com/chinkan/RustFox) · 个人维护
 
 **给个人用户的本地优先 Telegram AI 助手代理**
 

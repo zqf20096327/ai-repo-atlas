@@ -1,6 +1,6 @@
 # MeiXu6693/dsh-deck
 
-⭐ 3 · Kotlin · AGPL-3.0 · 推送 2026-12-26 · [GitHub](https://github.com/MeiXu6693/dsh-deck) · 个人维护 · 中文 README
+⭐ 4 · Kotlin · AGPL-3.0 · 推送 2026-12-27 · [GitHub](https://github.com/MeiXu6693/dsh-deck) · 个人维护 · 中文 README
 
 **在 Android 手机沙箱中运行 DeepSeek agent 并操控应用的宿主**
 

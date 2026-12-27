@@ -1,6 +1,6 @@
 # aizuda/apipig
 
-⭐ 26 · Vue · AGPL-3.0 · 推送 2026-09-12 · [GitHub](https://github.com/aizuda/apipig) · [官网](https://apipig.aizuda.com/) · 组织维护 · 中文 README
+⭐ 26 · Go · AGPL-3.0 · 推送 2026-12-27 · [GitHub](https://github.com/aizuda/apipig) · [官网](https://apipig.aizuda.com/) · 组织维护 · 中文 README
 
 **面向企业的免费 AI 网关：多模型统一接入与调用治理**
 

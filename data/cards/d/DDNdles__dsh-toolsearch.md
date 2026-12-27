@@ -1,6 +1,6 @@
 # DDNdles/dsh-toolsearch
 
-⭐ 3 · TypeScript · Apache-2.0 · 推送 2026-12-21 · [GitHub](https://github.com/DDNdles/dsh-toolsearch) · 组织维护 · 中文 README
+⭐ 3 · TypeScript · Apache-2.0 · 推送 2026-12-27 · [GitHub](https://github.com/DDNdles/dsh-toolsearch) · 组织维护 · 中文 README
 
 **DeepSeek Harness 的按需工具搜索插件，降低上下文 Token 占用**
 

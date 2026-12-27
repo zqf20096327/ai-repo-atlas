@@ -1,10 +1,10 @@
 # nickjvandyke/opencode.nvim
 
-⭐ 3,955 · Lua · MIT · 推送 2026-12-23 · [GitHub](https://github.com/nickjvandyke/opencode.nvim) · 个人维护
+⭐ 3,955 · Lua · MIT · 推送 2026-12-27 · [GitHub](https://github.com/nickjvandyke/opencode.nvim) · 个人维护
 
-**Neovim 插件：在编辑器中向 OpenCode 发送位置并回收编辑**
+**Neovim 插件：在编辑器中向 OpenCode 发送上下文并回读编辑**
 
-桥接 Neovim 与 OpenCode 的插件：通过 mention 操作把 Neovim 中的文件/行位置发送到 OpenCode 提示词，OpenCode 编辑文件后未修改缓冲区自动重载，可审阅的编辑以 quickfix 列表呈现（每 hunk 一条，支持 :colder/:cnewer 浏览历史轮次）；还提供 statusline 连接/会话状态接口，并将 OpenCode 的 Server-Sent-Events 转发为 Neovim autocmd。定位为补充 OpenCode TUI 而非在编辑器内复制其输入/命令/diff 视图。要求 Neovim 0.12+、opencode v2+ 与 curl。
+连接 Neovim 与 OpenCode TUI 的桥接插件：通过 operator/按键将当前文件或行区间以 mention 形式送入 OpenCode 提示词，OpenCode 完成编辑后未修改缓冲区自动重载，编辑 hunk 汇入 quickfix 列表供跳转与 diff 审查；支持按 turn 浏览历史 quickfix、statusline 显示连接与会话状态、将 OpenCode 的 SSE 事件转发为 autocmd。定位为补充而非复制 OpenCode 的输入与 diff 界面。要求 Neovim 0.12+、opencode v2+ 和 curl。
 
 ## 筛选速览
 
@@ -20,17 +20,16 @@
 
 ## 能力要点
 
-- g o {motion} 等 keymap 将文件/行范围 mention 到 OpenCode 提示词
-- OpenCode 编辑后未修改缓冲区自动重载（依赖 autoread）
-- 每轮编辑生成 quickfix 列表并支持历史轮次导航
-- OpenCode SSE 事件转发为 OpencodeEvent autocmd，可按事件类型过滤
+- operator/mention 将文件与行区间从 Neovim 送入 OpenCode 提示词
+- 编辑结果以 quickfix hunk 呈现，支持按 turn 浏览历史
+- OpenCode SSE 事件转发为 OpencodeEvent autocmd
+- statusline 返回连接与会话状态
 
 ## 适用场景
 
-- 在 Neovim 中精确定位代码位置交给 OpenCode agent 处理
-- 用 quickfix 与自带 diff 插件审阅 OpenCode 的编辑
-- 在 statusline 展示 OpenCode 连接与会话状态
-- 基于 autocmd 编写自定义的事件响应脚本
+- 在 Neovim 中标记代码位置让 OpenCode agent 编辑
+- 用 quickfix 和自家 diff 插件逐 hunk 审查 agent 修改
+- 基于 OpenCode 事件在编辑器内自定义自动化
 
 ## 场景标签
 
@@ -55,4 +54,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-24 · 置信度 high · 依据 README sha `9cf1155e3cb8` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-27 · 置信度 high · 依据 README sha `fdad28f3c1b7` · [字段定义](../../DATASET.md)*

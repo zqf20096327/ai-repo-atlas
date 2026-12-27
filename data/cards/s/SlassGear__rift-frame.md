@@ -1,6 +1,6 @@
 # SlassGear/rift-frame
 
-⭐ 117 · Python · NOASSERTION · 推送 2026-12-26 · [GitHub](https://github.com/SlassGear/rift-frame) · [官网](https://slassgear.com) · 个人维护 · 中文 README
+⭐ 121 · Python · NOASSERTION · 推送 2026-12-27 · [GitHub](https://github.com/SlassGear/rift-frame) · [官网](https://slassgear.com) · 个人维护 · 中文 README
 
 **给独立游戏开发者的离线像素角色动画生成工坊**
 

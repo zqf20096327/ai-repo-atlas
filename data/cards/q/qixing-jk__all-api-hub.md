@@ -1,10 +1,10 @@
 # qixing-jk/all-api-hub
 
-⭐ 5,537 · TypeScript · AGPL-3.0 · 推送 2026-12-26 · [GitHub](https://github.com/qixing-jk/all-api-hub) · [官网](https://all-api-hub.qixing1217.top/) · 个人维护 · 中文 README
+⭐ 5,542 · TypeScript · AGPL-3.0 · 推送 2026-12-27 · [GitHub](https://github.com/qixing-jk/all-api-hub) · [官网](https://all-api-hub.qixing1217.top/) · 个人维护 · 中文 README
 
-**AI 中转站多账号一站式管理浏览器扩展**
+**AI 中转站多账号管理浏览器扩展：余额、签到、密钥一站式**
 
-面向使用 New API 兼容中转站的用户，以浏览器扩展（Chrome/Edge/Firefox 商店）形式提供账号资产管理：统一查看各站余额、用量与状态，跨站模型价格对比，定时自动签到，API 密钥集中创建/编辑并一键导出到 CC Switch、Cherry Studio、Claude Code Router 等客户端；支持可用性检测、工具调用/结构化输出等模型能力测试，以及对 OmniRoute、CLIProxyAPI、New API 等自托管网关的渠道管理与模型同步/重定向。数据默认本地存储，可通过 WebDAV 或 GitHub Secret Gist 加密同步。
+面向 New API 兼容中转站用户的浏览器扩展（Chrome/Edge/Firefox 商店上架），提供多账号余额/用量看板、跨站模型价格对比、多站自动签到、API 密钥的搜索/创建/编辑与一键导出到 CC Switch、Cherry Studio、Claude Code Router 等客户端；支持 API 连通性与密钥有效性检测、模型能力测试（工具调用、结构化输出、图像视频生成）以及 OmniRoute、CLIProxyAPI、New API 等自建网关的渠道与模型同步管理。数据默认本地存储，可经 WebDAV 或 GitHub Gist 加密云同步。
 
 ## 筛选速览
 
@@ -20,17 +20,17 @@
 
 ## 能力要点
 
-- 多站点余额/用量统一看板与成本、token 用量分解分析
-- 多站自动签到与跨站模型价格对比
-- 密钥一键导出到 CC Switch、Cherry Studio、Claude Code Router 等工具
-- 自托管 AI 网关的渠道创建、迁移与模型同步/重定向
+- 统一看板查看多站余额、用量与账号状态
+- 多站自动签到（定时或一键），附结果通知
+- 跨站同模型价格对比与用量成本估算
+- 自建 AI 网关的渠道创建、迁移与模型同步/重定向
 
 ## 适用场景
 
 - 同时持有多个中转站账号时统一查看余额与用量
-- 自动完成各站每日签到领取奖励
-- 对比同一模型在不同站点的人民币价格以选择费率
-- 把密钥快速配置到本地 AI 客户端而无需手动复制
+- 定时自动领取多站每日签到奖励
+- 配置客户端前批量测试 API 可用性与模型能力
+- 管理自建 New API/CLIProxyAPI 网关的渠道与模型列表
 
 ## 场景标签
 
@@ -39,7 +39,7 @@
 ## 证据(README 行号)
 
 > L5: **One-stop management for New API-compatible relay accounts: balances, usage, model prices, check-ins, API credentia
-> L69: - **One-Click Client Export**: Export API settings to CC Switch, Cherry Studio, Claude Code Router, and other suppo
+> L50: **All API Hub is your AI asset manager**: add your site URLs and let the extension handle the rest.
 > L84: - **Manage Popular AI Gateways in One Place**: Manage channels and providers for gateways such as OmniRoute, CLIPro
 
 ## 星数曲线
@@ -56,4 +56,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-26 · 置信度 high · 依据 README sha `31890e643a5b` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-27 · 置信度 high · 依据 README sha `6f3ead5ed8b6` · [字段定义](../../DATASET.md)*

@@ -1,10 +1,10 @@
 # uzairansaruzi/hermex
 
-⭐ 2,345 · Swift · MIT · 推送 2026-12-26 · [GitHub](https://github.com/uzairansaruzi/hermex) · [官网](https://hermexapp.com/) · 个人维护
+⭐ 2,349 · Swift · MIT · 推送 2026-12-26 · [GitHub](https://github.com/uzairansaruzi/hermex) · [官网](https://hermexapp.com/) · 个人维护
 
-**自托管 Hermes agent 的原生 iOS/iPadOS 客户端**
+**自托管 Hermes agent 的 iPhone/iPad 原生客户端**
 
-Hermex 是用 SwiftUI 编写的 iPhone/iPad 应用，连接用户自行运行的 Hermes Agent 主机：可流式查看对话与工具调用、中途引导或停止运行、回答审批问题、查看 agent 修改的 Git diff，并管理会话、Bots 群聊、定时任务、看板、技能与记忆。App 本身免费无订阅无追踪，仅是客户端，不内置服务器；agent 与模型调用均在用户自己的服务器上。推送依赖可自托管的开源 relay 插件。支持 App Store 安装或 Xcode 源码构建。
+Hermex 是一个 SwiftUI 原生 iOS/iPadOS 应用（18+），仅作为客户端连接用户自行运行的 Hermes Agent 服务器：在手机上启动和引导会话、跟随流式输出、回答 agent 提问并审查其改动。功能覆盖聊天、语音、会话管理、bots 群聊、文件与 Git 操作、定时任务与看板、技能/记忆开关、推送通知与 Live Activities、多服务器切换。应用免费无订阅，不含服务器端组件；推送通知经可自托管的开源 relay 中转。
 
 ## 筛选速览
 
@@ -20,16 +20,16 @@ Hermex 是用 SwiftUI 编写的 iPhone/iPad 应用，连接用户自行运行的
 
 ## 能力要点
 
-- 流式对话：查看思考过程与工具调用，可引导/停止运行
-- 直接查看 agent 修改的 Git diff 并 stage/commit/push/切分支
-- 支持多服务器切换、定时 Tasks、Kanban、技能与记忆编辑
-- 推送通知走可自托管的开源 relay，relay 不接触消息文本
+- 原生 SwiftUI 应用，非 Web 封装，支持 iOS/iPadOS 18+
+- 连接自托管 Hermes 服务器，数据保留在用户自己的机器上
+- 支持会话流式引导、Git 暂存/提交/推送/切分支、定时任务与看板
+- 多服务器管理与可自托管的推送 relay
 
 ## 适用场景
 
-- 在手机上远程引导和监控自托管 agent 的编码任务
-- 出门时接收 agent 回复完成的推送并继续对话
-- 在 iPhone 上管理多个 Hermes 服务器与 Bots 会话
+- 在手机上远程操控自己电脑上运行的 Hermes agent
+- 移动端查看并提交 agent 的代码改动（Git diff 审查）
+- 多台服务器之间切换管理多个 agent 实例
 
 ## 场景标签
 
@@ -54,4 +54,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-27 · 置信度 high · 依据 README sha `092c1688954d` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-27 · 置信度 high · 依据 README sha `587156283d74` · [字段定义](../../DATASET.md)*

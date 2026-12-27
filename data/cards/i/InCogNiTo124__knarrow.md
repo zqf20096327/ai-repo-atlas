@@ -1,6 +1,6 @@
 # InCogNiTo124/knarrow
 
-⭐ 19 · Python · Apache-2.0 · 推送 2026-11-26 · [GitHub](https://github.com/InCogNiTo124/knarrow) · [官网](https://knarrow.readthedocs.io/en/latest/) · 个人维护
+⭐ 19 · Python · Apache-2.0 · 推送 2026-12-27 · [GitHub](https://github.com/InCogNiTo124/knarrow) · [官网](https://knarrow.readthedocs.io/en/latest/) · 个人维护
 
 **检测数据序列拐点(knee point)的 Python 库，含 CLI**
 

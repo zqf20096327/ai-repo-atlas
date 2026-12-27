@@ -1,6 +1,6 @@
 # gladia-research-group/perseus
 
-⭐ 44 · Rust · NOASSERTION · 推送 2026-12-25 · [GitHub](https://github.com/gladia-research-group/perseus) · [官网](https://arxiv.org/pdf/2611.04488) · 组织维护
+⭐ 44 · Rust · NOASSERTION · 推送 2026-12-27 · [GitHub](https://github.com/gladia-research-group/perseus) · [官网](https://arxiv.org/pdf/2611.04488) · 组织维护
 
 **面向隐私场景的全同态加密模型推理框架，支持单/多 GPU**
 

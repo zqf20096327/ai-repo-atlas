@@ -1,6 +1,6 @@
 # opensandbox-group/OpenSandbox
 
-⭐ 18,633 · Go · Apache-2.0 · 推送 2026-12-26 · [GitHub](https://github.com/opensandbox-group/OpenSandbox) · [官网](https://open-sandbox.ai) · 组织维护 · 中文 README
+⭐ 18,645 · Go · Apache-2.0 · 推送 2026-12-27 · [GitHub](https://github.com/opensandbox-group/OpenSandbox) · [官网](https://open-sandbox.ai) · 组织维护 · 中文 README
 
 **在自有基础设施上给 AI agent 提供隔离沙箱运行时**
 

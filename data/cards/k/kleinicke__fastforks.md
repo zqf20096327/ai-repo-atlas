@@ -1,6 +1,6 @@
 # kleinicke/fastforks
 
-⭐ 91 · Python · Apache-2.0 · 推送 2026-12-24 · [GitHub](https://github.com/kleinicke/fastforks) · [官网](https://fastforks.dev) · 个人维护
+⭐ 93 · Python · Apache-2.0 · 推送 2026-12-27 · [GitHub](https://github.com/kleinicke/fastforks) · [官网](https://fastforks.dev) · 个人维护
 
 **为开发者提供统一 API 加速运行的视觉模型推理库**
 

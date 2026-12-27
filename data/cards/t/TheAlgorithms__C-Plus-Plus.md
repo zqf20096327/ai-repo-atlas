@@ -1,10 +1,10 @@
 # TheAlgorithms/C-Plus-Plus
 
-⭐ 35,000 · C++ · MIT · 推送 2026-12-26 · [GitHub](https://github.com/TheAlgorithms/C-Plus-Plus) · [官网](https://thealgorithms.github.io/C-Plus-Plus)
+⭐ 35,004 · C++ · MIT · 推送 2026-12-27 · [GitHub](https://github.com/TheAlgorithms/C-Plus-Plus) · [官网](https://thealgorithms.github.io/C-Plus-Plus) · 组织维护
 
-**面向教学的多领域 C++ 算法实现集合**
+**C++ 实现的教学用算法合集仓库**
 
-The Algorithms 社区维护的 C++ 算法实现集合，覆盖计算机科学、数学与统计、数据科学、机器学习、工程等主题，MIT 许可证开源。每个源码文件独立、仅使用 STL、无需外部库，遵循 C++17 标准，每次提交在 Windows/macOS/Ubuntu 三系统上用 MSVC/AppleClang/GNU 编译测试。文档由源码自动生成，提供程序执行说明、流程图示与 STL 函数链接。定位为教育者与学生的学习资源，同一目标可能提供多种算法策略的实现。
+The Algorithms 社区维护的开源算法合集：用 C++ 实现计算机科学、数学与统计、数据科学、机器学习、物理等领域的多种算法，面向教育者和学习者。每份实现原子化、依赖 STL、无需外部库即可编译运行，附详细文档与自检；每次提交在 Windows/macOS/Ubuntu 三平台用 MSVC、AppleClang、GNU 编译测试。代码遵循 C++17 标准，采用 MIT 许可，文档采用 CC BY-SA 4.0。
 
 ## 筛选速览
 
@@ -26,16 +26,16 @@ The Algorithms 社区维护的 C++ 算法实现集合，覆盖计算机科学、
 
 ## 能力要点
 
-- 仅依赖 STL、无需外部库即可编译运行的原子化实现
-- 每次提交在三大操作系统上以三种编译器编译测试
-- 文档由源码生成，含执行说明与程序流程图
-- 遵循 C++17 标准，可移植到 ESP32、ARM Cortex 等嵌入式平台
+- 同一目标可含多种算法策略与优化的实现
+- 原子化实现仅用 STL，无需外部库即可编译
+- 每次提交在三平台用三种编译器测试
+- Doxygen 生成的在线文档含程序流程图解
 
 ## 适用场景
 
-- 学习算法原理并阅读带注释的 C++ 实现
-- 教师在课程中作为教学素材与参考实现
-- 面试准备时练习算法与数据结构
+- 准备面试或竞赛时学习算法的 C++ 实现
+- 教学中对比同一问题的不同算法策略
+- 将模块化算法函数复用到其他 C++ 应用
 
 ## 场景标签
 
@@ -43,9 +43,8 @@ The Algorithms 社区维护的 C++ 算法实现集合，覆盖计算机科学、
 
 ## 证据(README 行号)
 
-> L15: This repository is a collection of open-source implementation of a variety of algorithms implemented in C++ and lic
+> L15: This repository is a collection of open-source implementations of a variety of algorithms implemented in C++ and li
 > L21: - Each source code is atomic using STL classes and _no external libraries_ are required for their compilation and e
-> L22: - Source codes are compiled and tested for every commit on the latest versions of three major operating systems viz
 
 ## 星数曲线
 
@@ -61,4 +60,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-10-18 · 置信度 high · 依据 README sha `88b1a775df83` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-27 · 置信度 high · 依据 README sha `01a961a23203` · [字段定义](../../DATASET.md)*

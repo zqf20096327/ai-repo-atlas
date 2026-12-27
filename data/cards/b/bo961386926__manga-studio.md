@@ -1,6 +1,6 @@
 # bo961386926/manga-studio
 
-⭐ 29 · TypeScript · MIT · 推送 2026-11-07 · [GitHub](https://github.com/bo961386926/manga-studio) · 个人维护 · 中文 README
+⭐ 30 · TypeScript · MIT · 推送 2026-11-07 · [GitHub](https://github.com/bo961386926/manga-studio) · 个人维护 · 中文 README
 
 **面向短剧/漫剧创作者的 AI 关键帧驱动视频生成工作台**
 

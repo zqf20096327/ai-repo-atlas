@@ -1,6 +1,6 @@
 # AI-WorkDeck/aiworkdeck
 
-⭐ 206 · JavaScript · AGPL-3.0 · 推送 2026-12-26 · [GitHub](https://github.com/AI-WorkDeck/aiworkdeck) · [官网](https://workdeck.ai) · 组织维护 · 中文 README
+⭐ 207 · JavaScript · AGPL-3.0 · 推送 2026-12-27 · [GitHub](https://github.com/AI-WorkDeck/aiworkdeck) · [官网](https://workdeck.ai) · 组织维护 · 中文 README
 
 **面向律师的 AI 文档工作台：AI 修订以 Word 修订模式落地**
 

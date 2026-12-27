@@ -1,6 +1,6 @@
 # dkackman/diffusers-workflow
 
-⭐ 22 · Python · Apache-2.0 · 推送 2026-12-26 · [GitHub](https://github.com/dkackman/diffusers-workflow) · 个人维护
+⭐ 23 · Python · Apache-2.0 · 推送 2026-12-27 · [GitHub](https://github.com/dkackman/diffusers-workflow) · 个人维护
 
 **让 AI agent 驱动本地 GPU 跑 Diffusers 的 MCP 工作流服务**
 

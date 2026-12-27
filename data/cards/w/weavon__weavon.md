@@ -1,10 +1,10 @@
 # weavon/weavon
 
-⭐ 1,428 · Rust · Apache-2.0 · 推送 2026-12-26 · [GitHub](https://github.com/weavon/weavon) · [官网](https://weavon.org) · 组织维护
+⭐ 1,434 · Rust · Apache-2.0 · 推送 2026-12-27 · [GitHub](https://github.com/weavon/weavon) · [官网](https://weavon.org) · 组织维护
 
-**面向文档转换用户的 Pandoc 替代品，Rust 单二进制实现**
+**为文档转换用户提供 Pandoc 3.15 的单文件 Rust 替代实现**
 
-以 Rust 编写的单二进制文档转换与发布工具，作为 Pandoc 3.15 的 drop-in 替代品运行：声称通过全部 67,395 项 Pandoc 一致性测试，提供 56 种输入与 83 种输出格式（原生模式 67/86），内置无需 TeX 的 PDF 引擎。原生模式额外提供 Lua 5.4 过滤器、RAG 分块、语义 diff、引用处理、MCP/HTTP 服务器、沙箱化 WebAssembly 过滤器等，并提供文档注入检查（weavon check --checks injection）。预编译二进制约 11.36 MB，支持多平台目标与 SHA-256 校验。
+用 Rust 编写的单二进制文档转换与发布工具，以 drop-in 方式替代 Pandoc 3.15：通过 conformance 测试 67,395/67,395，可经 `pandoc` 链接或 `--compat=pandoc` 进入兼容模式；以 `weavon` 名义运行时启用内置 PDF 引擎（无需 TeX）、RAG 分块、语义 diff、文档 lint、MCP/HTTP 服务器、Lua 5.4 与沙箱 WASM 过滤器等原生功能。原生模式读取 67 种、写出 86 种格式。提供 install.sh、brew、scoop、deb/rpm、cargo、Docker 镜像等多种安装途径；GNU 版本要求 GLIBC_2.35。
 
 ## 筛选速览
 
@@ -20,27 +20,27 @@
 
 ## 能力要点
 
-- 单一 11.36 MB Rust 二进制，可作 pandoc 命令直接运行
-- 56 输入/83 输出格式转换，内置无需 TeX 的 PDF 引擎
-- RAG 分块、语义 diff、MCP 与 HTTP 服务器等原生功能
-- MIT 或 Apache-2.0 双许可
+- 单文件 11.33 MB 二进制，替代 Pandoc 3.15 并通过其全部一致性测试
+- 读取 67 种、写出 86 种格式，内置无需 TeX 的 PDF 引擎
+- RAG 分块、语义 diff、文档 lint、MCP/HTTP 服务器等原生模式功能
+- 支持 Lua 5.4 过滤器与沙箱 WebAssembly 过滤器
 
 ## 适用场景
 
-- 在脚本与 CI 中用同一命令替换 Pandoc 转换 Markdown/Word/HTML/LaTeX
-- 无需安装 TeX 即可将 Markdown 生成 PDF
-- 将文档切分为 RAG 用的文本块
-- 扫描文档中面向 AI 模型的隐藏指令
+- 替代现有 Pandoc 工作流，转换 Markdown/Word/HTML/LaTeX/PDF
+- 不安装 TeX 的环境下生成 PDF
+- 为 RAG 管道对文档做分块
+- 在 CI 中以容器方式批量转换文档
 
 ## 场景标签
 
-`RAG` `文档解析` · 领域:知识与检索
+`文档解析` · 领域:知识与检索
 
 ## 证据(README 行号)
 
 > L20: Weavon is a fast, single-binary document converter and publishing tool written
-> L29: as `weavon` to unlock native features like a built-in PDF engine with no TeX,
 > L30: HTML books, RAG chunking, semantic diff and Word redlines, redaction, mail
+> L32: filters, and sandboxed WebAssembly filters. Weavon is an independent project
 
 ## 星数曲线
 
@@ -56,4 +56,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-26 · 置信度 mid · 依据 README sha `ce12ff74930b` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-27 · 置信度 mid · 依据 README sha `a3216b7bfec9` · [字段定义](../../DATASET.md)*

@@ -1,6 +1,6 @@
 # TapanKumarBarik/Backend-roadmap
 
-⭐ 11 · JavaScript · NOASSERTION · 推送 2026-12-25 · [GitHub](https://github.com/TapanKumarBarik/Backend-roadmap) · [官网](https://backendroadmap.com) · 个人维护
+⭐ 11 · JavaScript · NOASSERTION · 推送 2026-12-27 · [GitHub](https://github.com/TapanKumarBarik/Backend-roadmap) · [官网](https://backendroadmap.com) · 个人维护
 
 **面向工程师的后端/系统设计/GenAI 免费课程站**
 

@@ -1,6 +1,6 @@
 # zTgx/solagent
 
-⭐ 49 · Rust · Apache-2.0 · 推送 2026-05-26 · [GitHub](https://github.com/zTgx/solagent) · 个人维护
+⭐ 48 · Rust · Apache-2.0 · 推送 2026-05-26 · [GitHub](https://github.com/zTgx/solagent) · 个人维护
 
 **面向 Solana 的 Rust AI agent 工具库，链上操作封装**
 

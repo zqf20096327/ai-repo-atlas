@@ -1,10 +1,10 @@
 # felladrin/awesome-ai-web-search
 
-⭐ 1,563 · HTML · CC0-1.0 · 推送 2026-12-19 · [GitHub](https://github.com/felladrin/awesome-ai-web-search) · [官网](https://hf.co/spaces/felladrin/awesome-ai-web-search) · 个人维护
+⭐ 1,563 · HTML · CC0-1.0 · 推送 2026-12-27 · [GitHub](https://github.com/felladrin/awesome-ai-web-search) · [官网](https://hf.co/spaces/felladrin/awesome-ai-web-search) · 个人维护
 
-**AI 网页搜索软件策展清单：开源/闭源/Agent 搜索 API 三张表**
+**AI 网页搜索软件策展清单：收录开源与闭源产品及 Agent 搜索 API**
 
-以时间线形式整理 LLM 与网页搜索结合的软件清单，按三个板块组织：开源软件（含预览链接）、闭源产品、以及可接入自有 AI Agent 的网页搜索 API/元搜索工具。每类用途覆盖 LLM 摘要问答、function calling 联网聊天、Agent 生成研究报告三种场景。清单仅提供条目与链接，不包含安装步骤与配置说明，领域限定于通用网页搜索，领域专用搜索 API 明确排除在外。
+以时间线形式组织的 AI 网页搜索软件清单，聚焦 LLM 与网页搜索的结合。分三个板块：开源软件（含 Khoj、Open WebUI、Perplexica、Morphic 等，附 Demo/截图/视频预览链接）、闭源产品（Perplexity、Gemini 等）、以及供 Agent 接入的网页搜索 API（SERP API、元搜索、抓取+搜索等类型）。清单托管于 Hugging Face Spaces。仅提供条目列表与分类，不含安装或运行说明。
 
 ## 筛选速览
 
@@ -20,15 +20,16 @@
 
 ## 能力要点
 
-- 开源板块按初始提交时间线排列并附 Demo/截图/主页链接
-- 划分开源、闭源、Agent 可接入的搜索 API 三个板块
-- 覆盖三种使用场景：LLM 摘要问答、联网聊天、Agent 研究报告生成
+- 按时间线整理开源与闭源 AI 网页搜索软件
+- 收录可接入 Agent 的网页搜索 API 并注明类型（SERP/元搜索/抓取）
+- 开源条目附 Demo、截图或视频预览链接
+- 聚焦 LLM 摘要问答、函数调用搜索、Agent 深度研究三类用例
 
 ## 适用场景
 
-- 为搭建自己的 AI 搜索应用挑选参考项目
-- 为 AI Agent 挑选可接入的网页搜索 API
-- 了解 LLM 联网搜索软件的发展脉络
+- 为搭建 AI 搜索应用选型时浏览可用的开源方案
+- 为自建 Agent 寻找可接入的网页搜索 API
+- 了解 AI 网页搜索产品的发展脉络
 
 ## 场景标签
 
@@ -54,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-21 · 置信度 high · 依据 README sha `a69377bfe294` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-27 · 置信度 high · 依据 README sha `2400cfc88a95` · [字段定义](../../DATASET.md)*

@@ -1,6 +1,6 @@
 # bigfish1913/pi-rust
 
-⭐ 456 · Rust · MIT · 推送 2026-12-26 · [GitHub](https://github.com/bigfish1913/pi-rust) · [官网](https://rpi.bigfisharc.cn/) · 个人维护 · 中文 README
+⭐ 460 · Rust · MIT · 推送 2026-12-27 · [GitHub](https://github.com/bigfish1913/pi-rust) · [官网](https://rpi.bigfisharc.cn/) · 个人维护 · 中文 README
 
 **面向开发者的 Rust 编码 Agent 运行时与终端 CLI**
 

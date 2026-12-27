@@ -1,6 +1,6 @@
 # LeoMusk/wechat-rpa-bot-skill
 
-⭐ 122 · 推送 2026-12-23 · [GitHub](https://github.com/LeoMusk/wechat-rpa-bot-skill) · [官网](https://yobot.yokoagi.com) · 组织维护 · 中文 README
+⭐ 123 · 推送 2026-12-23 · [GitHub](https://github.com/LeoMusk/wechat-rpa-bot-skill) · [官网](https://yobot.yokoagi.com) · 组织维护 · 中文 README
 
 **给 AI Agent 提供本地受控微信操作的 MCP/RPA 技能**
 

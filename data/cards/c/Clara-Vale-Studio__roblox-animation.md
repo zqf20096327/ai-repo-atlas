@@ -1,6 +1,6 @@
 # Clara-Vale-Studio/roblox-animation
 
-⭐ 18 · TypeScript · Apache-2.0 · 推送 2026-12-24 · [GitHub](https://github.com/Clara-Vale-Studio/roblox-animation) · [官网](https://claravale.studio/skills/roblox-animation) · 组织维护
+⭐ 19 · TypeScript · Apache-2.0 · 推送 2026-12-24 · [GitHub](https://github.com/Clara-Vale-Studio/roblox-animation) · [官网](https://claravale.studio/skills/roblox-animation) · 组织维护
 
 **指导 AI Agent 用代码生成 Roblox 风格竖版 3D 短片的技能**
 

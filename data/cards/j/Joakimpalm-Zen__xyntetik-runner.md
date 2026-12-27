@@ -1,6 +1,6 @@
 # Joakimpalm-Zen/xyntetik-runner
 
-⭐ 35 · C · Apache-2.0 · 推送 2026-12-26 · [GitHub](https://github.com/Joakimpalm-Zen/xyntetik-runner) · [官网](https://xyntetik.com) · 个人维护
+⭐ 34 · C · Apache-2.0 · 推送 2026-12-27 · [GitHub](https://github.com/Joakimpalm-Zen/xyntetik-runner) · [官网](https://xyntetik.com) · 个人维护
 
 **单二进制 C 语言本地 GGUF 推理引擎，提供可验证的推理、量化与 LoRA 训练**
 

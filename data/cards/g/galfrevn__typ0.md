@@ -1,6 +1,6 @@
 # galfrevn/typ0
 
-⭐ 51 · C · Apache-2.0 · 推送 2026-12-26 · [GitHub](https://github.com/galfrevn/typ0) · [官网](https://typ0.sh) · 个人维护
+⭐ 54 · C · Apache-2.0 · 推送 2026-12-27 · [GitHub](https://github.com/galfrevn/typ0) · [官网](https://typ0.sh) · 个人维护
 
 **面向开发者的 300 KB 级终端编码 agent**
 

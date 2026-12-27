@@ -1,6 +1,6 @@
 # Pi-in-Go/PiG
 
-⭐ 997 · Go · MIT · 推送 2026-12-26 · [GitHub](https://github.com/Pi-in-Go/PiG) · [官网](https://pi-in-go.dev) · 个人维护
+⭐ 996 · Go · MIT · 推送 2026-12-27 · [GitHub](https://github.com/Pi-in-Go/PiG) · [官网](https://pi-in-go.dev) · 个人维护
 
 **给开发者的终端编码 agent Pi 的 Go 原生二进制移植**
 

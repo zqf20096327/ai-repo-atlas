@@ -1,6 +1,6 @@
 # artyomsv/quil
 
-⭐ 35 · Go · Apache-2.0 · 推送 2026-12-25 · [GitHub](https://github.com/artyomsv/quil) · [官网](https://quil.cc/) · 个人维护
+⭐ 35 · Go · Apache-2.0 · 推送 2026-12-27 · [GitHub](https://github.com/artyomsv/quil) · [官网](https://quil.cc/) · 个人维护
 
 **面向 AI 开发者的终端复用器：重启后恢复工作区与 AI 会话**
 

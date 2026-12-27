@@ -1,6 +1,6 @@
 # i-need-token/orchbee
 
-⭐ 65 · Rust · MIT · 推送 2026-12-25 · [GitHub](https://github.com/i-need-token/orchbee) · [官网](https://orchbee.com) · 个人维护 · 中文 README
+⭐ 65 · Rust · MIT · 推送 2026-12-27 · [GitHub](https://github.com/i-need-token/orchbee) · [官网](https://orchbee.com) · 个人维护 · 中文 README
 
 **在单一空间编排多个 AI 编码 agent 的终端多路复用器**
 

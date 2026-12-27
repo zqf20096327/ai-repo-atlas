@@ -1,6 +1,6 @@
 # 51bodila/all-uncensored-ai
 
-⭐ 8,777 · Python · MIT · 推送 2026-12-26 · [GitHub](https://github.com/51bodila/all-uncensored-ai) · [官网](https://0xcodila.com/uncensored-ai/) · 个人维护
+⭐ 8,849 · Python · MIT · 推送 2026-12-26 · [GitHub](https://github.com/51bodila/all-uncensored-ai) · [官网](https://0xcodila.com/uncensored-ai/) · 个人维护
 
 **一条命令检测硬件并装好本地无审查模型的 CLI 安装调优工具**
 

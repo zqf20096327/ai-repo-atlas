@@ -1,6 +1,6 @@
 # landedjobs/ai-engineer-resume-examples
 
-⭐ 8 · TeX · MIT · 推送 2026-11-26 · [GitHub](https://github.com/landedjobs/ai-engineer-resume-examples) · [官网](https://www.landed.jobs/?utm_source=github&utm_medium=referral&utm_campaign=github-ai-engineer-resume-examples&utm_content=repo-about) · 组织维护
+⭐ 9 · TeX · MIT · 推送 2026-11-26 · [GitHub](https://github.com/landedjobs/ai-engineer-resume-examples) · [官网](https://www.landed.jobs/?utm_source=github&utm_medium=referral&utm_campaign=github-ai-engineer-resume-examples&utm_content=repo-about) · 组织维护
 
 **AI 工程师简历示例集：按级别给出模板与要点写法**
 

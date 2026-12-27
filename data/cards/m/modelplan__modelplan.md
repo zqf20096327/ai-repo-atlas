@@ -1,6 +1,6 @@
 # modelplan/modelplan
 
-⭐ 42 · Swift · MIT · 推送 2026-12-26 · [GitHub](https://github.com/modelplan/modelplan) · [官网](https://modelplan.ai) · 组织维护 · 中文 README
+⭐ 45 · Swift · MIT · 推送 2026-12-27 · [GitHub](https://github.com/modelplan/modelplan) · [官网](https://modelplan.ai) · 组织维护 · 中文 README
 
 **macOS 菜单栏 AI 编码配额仪表盘：查看余量、重置与模型档位建议**
 

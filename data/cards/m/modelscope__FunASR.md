@@ -1,10 +1,10 @@
 # modelscope/FunASR
 
-⭐ 21,471 · Python · MIT · 推送 2026-12-26 · [GitHub](https://github.com/modelscope/FunASR) · [官网](https://www.funasr.com/) · 组织维护 · 中文 README
+⭐ 21,483 · Python · MIT · 推送 2026-12-27 · [GitHub](https://github.com/modelscope/FunASR) · [官网](https://www.funasr.com/) · 组织维护 · 中文 README
 
-**面向开发者的开源语音识别工具包，覆盖训练、推理与流式部署**
+**语音识别工具包：训练、推理、流式 ASR 与 OpenAI 兼容服务**
 
-FunASR 是一个语音识别工具包，支持离线、流式与边缘部署，任务覆盖 ASR、VAD、标点、说话人分离、情感与音频事件识别。采用「任务/检查点/运行时分离」的架构：通过 AutoModel 加载 Model Zoo 中的检查点（如 SenseVoiceSmall、Paraformer、Fun-ASR-Nano），并可经 vLLM 批量加速、GGUF 单二进制运行、Docker 流式服务或 OpenAI 兼容 API/MCP Server 对外提供。工具包为 MIT 许可，模型检查点许可各自独立。
+覆盖离线、流式与边缘部署的开源语音识别工具包，提供 VAD、标点、说话人分离、情感与音频事件模型的 pipeline。模型、checkpoint 与运行时可分离选择：Python AutoModel、vLLM 批量推理、llama.cpp/GGUF 单二进制 CPU 路径、WebSocket 实时转写与 OpenAI 兼容/MCP 服务。模型许可与工具包 MIT 许可分离；不同 checkpoint 语言覆盖各异，需自行在目标音频与硬件上测试。
 
 ## 筛选速览
 
@@ -12,10 +12,10 @@ FunASR 是一个语音识别工具包，支持离线、流式与边缘部署，�
 |---|---|---|
 | AI 角色 | `ai-native` | 本体是模型或模型工具 |
 | 许可风险 | `permissive` | MIT |
-| 部署形态 | `self-host` | docker 或自建部署 |
+| 部署形态 | `desktop` | 安装包/桌面程序 |
 | 模型依赖 | local-ok | 支持本地模型 |
-| 硬件要求 | — | 无带数字的原话,不猜 |
-| 安装摩擦 | `low` | 无编译、无系统依赖或容器化 |
+| 硬件要求 | `cpu-ok` | |
+| 安装摩擦 | `medium` | 含编译或系统依赖之一 |
 | 成熟度 | — | 结构信号不足 |
 
 ## 动量与使用信号
@@ -27,27 +27,26 @@ FunASR 是一个语音识别工具包，支持离线、流式与边缘部署，�
 
 ## 能力要点
 
-- Python AutoModel 一条管线组合 VAD+ASR+标点+说话人聚类
-- vLLM 批量加速与 llama.cpp/GGUF 无 Python 边缘运行时
-- OpenAI 兼容 API、MCP Server 及 Docker 流式服务多种部署形态
-- Model Zoo 覆盖中/英/日等及 31 语种检查点与情感/事件模型
+- 提供 ASR/VAD/标点/说话人分离等 pipeline 与训练支持
+- OpenAI 兼容 API 服务与 MCP Server 部署方式
+- llama.cpp/GGUF 路径支持 CPU 与边缘设备单二进制运行
+- Model Zoo 含多语言 ASR、情感识别、音频事件等模型
 
 ## 适用场景
 
-- 把中文/多语种录音批量转写成带时间戳的文本
-- 部署流式实时转写服务供业务调用
-- 在 CPU/边缘设备上以单二进制离线跑语音识别
-- 为 Claude/Cursor 等 agent 提供 MCP 语音识别工具
+- 把录音或视频批量转写成文字并生成 SRT 字幕
+- 部署本地流式实时转写 WebSocket 服务
+- 在无 GPU 的边缘设备上运行语音识别
+- 为语音 Agent 提供转写后端
 
 ## 场景标签
 
-`语音识别` `推理引擎` · 领域:感知与多模态
+`语音识别` `模型训练` · 领域:感知与多模态
 
 ## 证据(README 行号)
 
 > L5:  Open-source speech recognition toolkit for offline, streaming and edge deployment.
-> L118: FunASR is a toolkit: choose the task, checkpoint, and runtime separately.
-> L124: |File transcription with emotion/event tags|SenseVoiceSmall|Python `AutoModel`, CPU or GPU|Five-language checkpoin
+> L122: FunASR is a toolkit: choose the task, checkpoint, and runtime separately.
 
 ## 星数曲线
 
@@ -63,4 +62,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-26 · 置信度 high · 依据 README sha `77c7a17b1c4d` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-27 · 置信度 high · 依据 README sha `a10afe05f2e3` · [字段定义](../../DATASET.md)*

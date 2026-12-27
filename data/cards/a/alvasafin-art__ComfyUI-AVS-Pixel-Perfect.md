@@ -1,6 +1,6 @@
 # alvasafin-art/ComfyUI-AVS-Pixel-Perfect
 
-⭐ 14 · Python · NOASSERTION · 推送 2026-12-22 · [GitHub](https://github.com/alvasafin-art/ComfyUI-AVS-Pixel-Perfect) · 个人维护
+⭐ 15 · Python · NOASSERTION · 推送 2026-12-22 · [GitHub](https://github.com/alvasafin-art/ComfyUI-AVS-Pixel-Perfect) · 个人维护
 
 **ComfyUI 节点：AI 局部编辑时保留原图像素，免画遮罩**
 

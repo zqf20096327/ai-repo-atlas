@@ -1,6 +1,6 @@
 # bradsec/ComfyUI_ResolutionSelectorPlus
 
-⭐ 24 · Python · MIT · 推送 2026-11-08 · [GitHub](https://github.com/bradsec/ComfyUI_ResolutionSelectorPlus) · 个人维护
+⭐ 24 · Python · MIT · 推送 2026-12-27 · [GitHub](https://github.com/bradsec/ComfyUI_ResolutionSelectorPlus) · 个人维护
 
 **给 ComfyUI 用户提供分辨率与空 latent 选择的自定义节点**
 

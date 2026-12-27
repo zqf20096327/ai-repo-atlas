@@ -1,6 +1,6 @@
 # BerryUIKI/Omera
 
-⭐ 103 · Rust · Apache-2.0 · 推送 2026-12-25 · [GitHub](https://github.com/BerryUIKI/Omera) · [官网](https://omera.berryuiki.com) · 个人维护 · 中文 README
+⭐ 103 · Rust · Apache-2.0 · 推送 2026-12-27 · [GitHub](https://github.com/BerryUIKI/Omera) · [官网](https://omera.berryuiki.com) · 个人维护 · 中文 README
 
 **本地 AI 生图资产管理与提示词工作室，索引十万级图片**
 

@@ -1,10 +1,10 @@
 # tianma-if/edgeever
 
-⭐ 4,684 · TypeScript · AGPL-3.0 · 推送 2026-12-26 · [GitHub](https://github.com/tianma-if/edgeever) · [官网](https://edgeever.org) · 个人维护 · 中文 README
+⭐ 4,711 · TypeScript · AGPL-3.0 · 推送 2026-12-27 · [GitHub](https://github.com/tianma-if/edgeever) · [官网](https://edgeever.org) · 个人维护 · 中文 README
 
-**AI 原生个人知识库笔记应用，可自托管**
+**个人知识库笔记应用：自托管云同步 + AI 生成图表/表格**
 
-开源笔记与知识库工作区，保留三栏工作流（目录树·笔记列表·编辑器），支持富文本/Markdown 双模式编辑、多维表格、Excalidraw 白板、思维导图与 Mermaid 图表。提供全平台客户端与浏览器剪藏扩展，内置 AI Agent 与 MCP 接入供跨设备读写笔记。可在 Cloudflare 免费额度内以 Serverless 方式部署，也可通过 Docker 在 VPS/NAS 运行；Cloud 版尚未上线。
+开源三栏式笔记与知识库工作区，支持树形目录、富文本/Markdown 编辑、多维表格（6 种视图）、Excalidraw 白板、思维导图与 Mermaid 图表。可在 Cloudflare 免费额度内无服务器部署，也可用 Docker 自托管于 VPS/NAS。AI 部分：通过 MCP/ACP 让跨设备 Agent 读写笔记，对话式生成思维导图、Mermaid 图表与信息图/海报，提示词生成多维表格。提供 macOS/Windows/Linux/Android/iOS 客户端与浏览器剪藏扩展，支持从 Evernote/Obsidian/Notion 等迁移。
 
 ## 筛选速览
 
@@ -20,17 +20,17 @@
 
 ## 能力要点
 
-- 可在 Cloudflare 免费额度内 Serverless 部署，或用 Docker 自托管
-- 原生多维表格：6 种视图、公式、自动化规则、CSV/XLSX 导入导出
-- AI 对话生成思维导图、Mermaid 图表与信息图/海报
-- Web Clipper 支持 20+ 平台的结构化剪藏
+- Cloudflare 免费额度无服务器部署或 Docker 自托管
+- 全平台客户端 + Chrome/Edge/Firefox 剪藏扩展（20+ 平台结构化解析）
+- 对话式 AI 生成思维导图、Mermaid 图表、信息图与海报
+- MCP/ACP 开放协议供 AI Agent 读写笔记
 
 ## 适用场景
 
-- 自托管个人知识库并多设备同步
-- 把微信文章、网页内容一键剪藏进笔记
-- 用对话生成思维导图与流程图整理思路
-- 从 Evernote/Obsidian/Notion 等迁移笔记
+- 自托管一个多设备即时同步的个人知识库
+- 从 Evernote/Obsidian/Notion 一键迁移笔记与附件
+- 用浏览器剪藏收集微信/知乎/B站等内容到笔记
+- 对话生成思维导图、架构图与信息图海报
 
 ## 场景标签
 
@@ -56,4 +56,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-26 · 置信度 mid · 依据 README sha `f9cefee65cc2` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-27 · 置信度 mid · 依据 README sha `3cc2784d1759` · [字段定义](../../DATASET.md)*

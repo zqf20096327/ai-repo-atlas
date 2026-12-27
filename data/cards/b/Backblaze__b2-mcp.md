@@ -1,6 +1,6 @@
 # Backblaze/b2-mcp
 
-⭐ 52 · TypeScript · MIT · 推送 2026-12-23 · [GitHub](https://github.com/Backblaze/b2-mcp) · [官网](https://backblaze-labs.github.io/b2-mcp/) · 组织维护
+⭐ 52 · TypeScript · MIT · 推送 2026-12-27 · [GitHub](https://github.com/Backblaze/b2-mcp) · [官网](https://backblaze-labs.github.io/b2-mcp/) · 组织维护
 
 **让 MCP 客户端通过 40 个工具安全操作 Backblaze B2 存储**
 

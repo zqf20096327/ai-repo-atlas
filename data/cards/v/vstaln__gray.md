@@ -1,6 +1,6 @@
 # vstaln/gray
 
-⭐ 32 · Rust · MIT · 推送 2026-12-26 · [GitHub](https://github.com/vstaln/gray) · [官网](https://gray.alignment.id) · 个人维护
+⭐ 32 · Rust · MIT · 推送 2026-12-27 · [GitHub](https://github.com/vstaln/gray) · [官网](https://gray.alignment.id) · 个人维护
 
 **终端编码 Agent：单 Rust 二进制，自选模型**
 

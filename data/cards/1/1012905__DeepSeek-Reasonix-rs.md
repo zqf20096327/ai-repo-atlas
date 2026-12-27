@@ -1,6 +1,6 @@
 # 1012905/DeepSeek-Reasonix-rs
 
-⭐ 18 · Rust · GPL-3.0 · 推送 2026-12-26 · [GitHub](https://github.com/1012905/DeepSeek-Reasonix-rs) · [官网](https://1012905.github.io/DeepSeek-Reasonix-rs/) · 个人维护 · 中文 README
+⭐ 18 · Rust · GPL-3.0 · 推送 2026-12-27 · [GitHub](https://github.com/1012905/DeepSeek-Reasonix-rs) · [官网](https://1012905.github.io/DeepSeek-Reasonix-rs/) · 个人维护 · 中文 README
 
 **开源 AI 编程 agent：读项目、改文件、跑命令与测试**
 

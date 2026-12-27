@@ -1,6 +1,6 @@
 # kOlapsis/palier
 
-⭐ 27 · Go · Apache-2.0 · 推送 2026-12-21 · [GitHub](https://github.com/kOlapsis/palier) · [官网](https://kolapsis.github.io/palier/) · 个人维护
+⭐ 29 · Go · Apache-2.0 · 推送 2026-12-21 · [GitHub](https://github.com/kOlapsis/palier) · [官网](https://kolapsis.github.io/palier/) · 个人维护
 
 **AI 规划升级路径的 Docker Compose 自动更新工具**
 

@@ -1,6 +1,6 @@
 # doITmagic/rag-code-mcp
 
-⭐ 56 · Go · MIT · 推送 2026-12-26 · [GitHub](https://github.com/doITmagic/rag-code-mcp) · [官网](https://doitmagic.github.io/rag-code-mcp/) · 个人维护
+⭐ 56 · Go · MIT · 推送 2026-12-27 · [GitHub](https://github.com/doITmagic/rag-code-mcp) · [官网](https://doitmagic.github.io/rag-code-mcp/) · 个人维护
 
 **本地化 MCP 服务器：为 AI 编码助手提供代码语义导航**
 

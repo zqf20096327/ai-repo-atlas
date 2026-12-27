@@ -1,6 +1,6 @@
 # 27painter/dsh-sw-cad
 
-⭐ 33 · Python · MIT · 推送 2026-12-26 · [GitHub](https://github.com/27painter/dsh-sw-cad) · 个人维护 · 中文 README
+⭐ 34 · Python · MIT · 推送 2026-12-26 · [GitHub](https://github.com/27painter/dsh-sw-cad) · 个人维护 · 中文 README
 
 **让 AI Agent 驱动 AutoCAD/SolidWorks 并核验交付的 MCP 插件**
 

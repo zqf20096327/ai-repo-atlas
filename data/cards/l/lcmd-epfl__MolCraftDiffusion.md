@@ -1,6 +1,6 @@
 # lcmd-epfl/MolCraftDiffusion
 
-⭐ 21 · Python · MIT · 推送 2026-11-30 · [GitHub](https://github.com/lcmd-epfl/MolCraftDiffusion) · [官网](https://pregHosh.github.io/MolCraftDiffusion/) · 组织维护
+⭐ 22 · Python · MIT · 推送 2026-11-30 · [GitHub](https://github.com/lcmd-epfl/MolCraftDiffusion) · [官网](https://pregHosh.github.io/MolCraftDiffusion/) · 组织维护
 
 **3D 分子生成与性质预测的统一计算化学框架**
 

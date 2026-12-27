@@ -1,6 +1,6 @@
 # suyoumo/ClawProBench
 
-⭐ 831 · Rust · Apache-2.0 · 推送 2026-08-25 · [GitHub](https://github.com/suyoumo/ClawProBench) · [官网](https://suyoumo.github.io/bench/) · 个人维护 · 中文 README
+⭐ 832 · Rust · Apache-2.0 · 推送 2026-08-25 · [GitHub](https://github.com/suyoumo/ClawProBench) · [官网](https://suyoumo.github.io/bench/) · 个人维护 · 中文 README
 
 **评测 OpenClaw 运行时中 LLM agent 能力的基准工具**
 

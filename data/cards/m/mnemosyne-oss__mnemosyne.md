@@ -1,10 +1,10 @@
 # mnemosyne-oss/mnemosyne
 
-⭐ 3,868 · Python · MIT · 推送 2026-12-26 · [GitHub](https://github.com/mnemosyne-oss/mnemosyne) · [官网](https://mnemosyne.site) · 组织维护
+⭐ 3,872 · Python · MIT · 推送 2026-12-27 · [GitHub](https://github.com/mnemosyne-oss/mnemosyne) · [官网](https://mnemosyne.site) · 组织维护
 
-**给 AI Agent 提供本地 SQLite 记忆层，一个 pip 依赖零云服务**
+**给 AI Agent 提供本地 SQLite 记忆层的 Python 库**
 
-以 Python 库与 MCP 服务器形式提供的 Agent 记忆层：数据存于单个 SQLite 文件，支持工作记忆、情景记忆（sqlite-vec + FTS5 混合检索）与时间知识图谱三层架构，混合评分为 50% 向量相似度 + 30% FTS5 + 20% 重要度。嵌入向量经 MIB 二值化为 48 字节，无需外部向量数据库。提供 Python SDK、CLI（含 MCP stdio/SSE 服务器）与诊断/修复命令，并支持桌面与 VPS 间的可选双向同步及客户端加密。基准数据基于 v3.0.0 测量，作者声明部分数字已撤回待复测。
+面向 Agent 框架的通用记忆层：以单个 SQLite 文件为存储，通过 MCP 服务器、Python SDK 或平台原生接入，为 Hermes、Claude Code、Cursor、OpenWebUI 等 8+ 目标提供 remember/recall 记忆读写。架构包含工作记忆、情景记忆（sqlite-vec+FTS5 混合检索）与三元组时序知识图，混合打分（向量 50%+FTS 30%+重要性 20%），二值向量压缩 384 维嵌入至 48 字节。可选端到端加密的双向同步；基准数字为 v3.0.0 时点结果，LongMemEval 结果已撤回待重跑。
 
 ## 筛选速览
 
@@ -20,17 +20,16 @@
 
 ## 能力要点
 
-- BEAM 三层记忆架构：工作记忆/情景记忆/时间知识图谱
-- MCP 服务器（stdio/SSE）与 Python SDK 两种接入方式
-- 二值向量压缩 384 维 float32 至 48 字节，Hamming 距离完全在 SQLite 内计算
-- 可选同步与 Fernet/PyNaCl 客户端加密
+- MCP 服务器（stdio/SSE）+ Python SDK 双接入方式
+- 三层记忆架构：工作记忆、情景记忆、时序知识图 TripleStore
+- sqlite-vec+FTS5 混合检索，二值向量 32x 压缩，无外部向量库
+- 同步支持 Fernet/PyNaCl 客户端加密，仅元数据上送
 
 ## 适用场景
 
-- 为 Claude Code/Cursor 等客户端配置持久记忆
-- 在自己的 Python Agent 中直接调用 remember/recall
-- 本地优先场景下避免记忆数据上传云端
-- 多设备间同步加密的 Agent 记忆
+- 为自定义 Python Agent 添加长期记忆存储与召回
+- 通过 MCP 给 Cursor/Claude Code 等客户端挂载记忆工具
+- 本地离线环境保存用户偏好并跨设备加密同步
 
 ## 场景标签
 
@@ -39,8 +38,7 @@
 ## 证据(README 行号)
 
 > L18: **Mnemosyne** is a universal, Hermes-first memory layer that works with any agent framework (Claude Code, Cursor, C
-> L34: |**Any MCP client**|MCP (stdio/SSE)|One config line|
-> L169: **BEAM** (Bilevel Episodic-Associative Memory):
+> L35: |**Any Python agent**|Direct SDK|`import mnemosyne`|
 
 ## 星数曲线
 
@@ -56,4 +54,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-11 · 置信度 high · 依据 README sha `8c98da360ef1` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-27 · 置信度 high · 依据 README sha `872a836d28c3` · [字段定义](../../DATASET.md)*

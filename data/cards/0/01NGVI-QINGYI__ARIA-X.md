@@ -1,6 +1,6 @@
 # 01NGVI-QINGYI/ARIA-X
 
-⭐ 145 · Python · AGPL-3.0 · 推送 2026-12-26 · [GitHub](https://github.com/01NGVI-QINGYI/ARIA-X) · [官网](https://01ngvi-qingyi.github.io/ARIA-X/) · 个人维护 · 中文 README
+⭐ 145 · Python · AGPL-3.0 · 推送 2026-12-27 · [GitHub](https://github.com/01NGVI-QINGYI/ARIA-X) · [官网](https://01ngvi-qingyi.github.io/ARIA-X/) · 个人维护 · 中文 README
 
 **本地优先的自主安全研究与渗透测试代理引擎**
 

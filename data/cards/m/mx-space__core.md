@@ -1,6 +1,6 @@
 # mx-space/core
 
-⭐ 572 · TypeScript · MIT · 推送 2026-12-26 · [GitHub](https://github.com/mx-space/core) · 个人维护 · 中文 README
+⭐ 572 · TypeScript · MIT · 推送 2026-12-27 · [GitHub](https://github.com/mx-space/core) · 个人维护 · 中文 README
 
 **个人博客与创作者网站的 AI 无头 CMS 服务器**
 

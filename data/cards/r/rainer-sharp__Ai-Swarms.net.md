@@ -1,6 +1,6 @@
 # rainer-sharp/Ai-Swarms.net
 
-⭐ 17 · Go · AGPL-3.0 · 推送 2026-12-25 · [GitHub](https://github.com/rainer-sharp/Ai-Swarms.net) · 个人维护
+⭐ 19 · Go · AGPL-3.0 · 推送 2026-12-27 · [GitHub](https://github.com/rainer-sharp/Ai-Swarms.net) · [官网](https://www.sestig.de/projekte.html) · 个人维护
 
 **跨设备 P2P 组网本地 LLM，提供 OpenAI 兼容端点**
 

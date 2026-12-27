@@ -1,6 +1,6 @@
 # MHKhan50/rag-evidence-grounding-eval
 
-⭐ 6 · Python · NOASSERTION · 推送 2026-12-25 · [GitHub](https://github.com/MHKhan50/rag-evidence-grounding-eval) · 个人维护
+⭐ 8 · Python · NOASSERTION · 推送 2026-12-25 · [GitHub](https://github.com/MHKhan50/rag-evidence-grounding-eval) · 个人维护
 
 **评测本地小模型 RAG 回答的引用是否真正支持答案**
 

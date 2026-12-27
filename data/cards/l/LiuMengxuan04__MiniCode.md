@@ -1,6 +1,6 @@
 # LiuMengxuan04/MiniCode
 
-⭐ 1,193 · TypeScript · NOASSERTION · 推送 2026-12-20 · [GitHub](https://github.com/LiuMengxuan04/MiniCode) · [官网](https://liumengxuan04.github.io/MiniCode/) · 组织维护 · 中文 README
+⭐ 1,194 · TypeScript · NOASSERTION · 推送 2026-12-20 · [GitHub](https://github.com/LiuMengxuan04/MiniCode) · [官网](https://liumengxuan04.github.io/MiniCode/) · 组织维护 · 中文 README
 
 **轻量终端编码助手，提供 Claude Code 式 agent 工作流**
 

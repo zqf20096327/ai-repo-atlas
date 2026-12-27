@@ -1,6 +1,6 @@
 # getzipzi/zipzi-2d
 
-⭐ 296 · Rust · GPL-3.0 · 推送 2026-12-25 · [GitHub](https://github.com/getzipzi/zipzi-2d) · [官网](https://zipzi2d.com) · 个人维护 · 中文 README
+⭐ 302 · Rust · GPL-3.0 · 推送 2026-12-25 · [GitHub](https://github.com/getzipzi/zipzi-2d) · [官网](https://zipzi2d.com) · 个人维护 · 中文 README
 
 **供 AI agent 与人协作编辑 2D 建模动画的开源桌面工具**
 

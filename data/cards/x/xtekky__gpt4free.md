@@ -1,10 +1,10 @@
 # xtekky/gpt4free
 
-⭐ 67,263 · Python · GPL-3.0 · 推送 2026-12-26 · [GitHub](https://github.com/xtekky/gpt4free) · [官网](https://t.me/g4f_channel) · 组织维护
+⭐ 67,272 · Python · GPL-3.0 · 推送 2026-12-27 · [GitHub](https://github.com/xtekky/gpt4free) · [官网](https://t.me/g4f_channel) · 组织维护
 
-**为开发者聚合多提供商 LLM 接入的客户端与 OpenAI 兼容 API**
+**聚合多提供商的 LLM 客户端/API，供开发者统一接入模型**
 
-GPT4Free (g4f) 是社区驱动的项目，聚合多个可访问的提供商与接口，提供多提供商适配器、本地 Web GUI、FastAPI 实现的 OpenAI 兼容推理 API、Python/JavaScript 客户端库，以及图像/音频/视频生成工具。安装方式包括 Docker（full/slim 镜像）、pip（含可选 extras 分组）与源码；部分提供商适配器需要 Chrome/Chromium 浏览器自动化。另含 CLI 命令助手（默认使用 GPT4All GGUF 本地模型栈）、MCP 服务器（stdio/HTTP 模式，提供 web_search、web_scrape、image_generation 等工具）与沙箱桌面镜像。
+社区维护的多提供商聚合项目：提供 Python 客户端库、可选本地 Web GUI、基于 FastAPI 的 OpenAI 兼容推理 API、浏览器 JS 客户端与 Docker 镜像（full/slim）。附带 g4f CLI 的本地命令生成与多步 agent 模式（默认使用 GPT4All GGUF 本地模型栈，可选 Ollama/LlamaCpp 等提供商），并内置 MCP 服务器（stdio/HTTP 模式）供 Claude 等 AI 助手调用网页搜索、抓取与图像生成工具。部分提供商适配依赖 Chrome/Chromium 浏览器自动化。
 
 ## 筛选速览
 
@@ -27,27 +27,27 @@ GPT4Free (g4f) 是社区驱动的项目，聚合多个可访问的提供商与�
 
 ## 能力要点
 
-- 多提供商适配器 + OpenAI 兼容 FastAPI 推理 API
-- Python/JS 客户端、本地 Web GUI、full/slim Docker 镜像
-- 内置 MCP 服务器（stdio/HTTP），供 Claude 等助手调用搜索/抓取/图像生成
-- CLI 命令助手默认使用本地 GPT4All GGUF 模型栈（Llama 3.2 3B）
+- OpenAI 兼容 REST API 与 Python/JS 客户端
+- Docker full/slim 镜像及沙箱桌面镜像（TigerVNC+noVNC）
+- g4f cmd/agent 本地命令生成与多步规划执行
+- 内置 MCP 服务器（web_search/web_scrape/image_generation）
 
 ## 适用场景
 
-- 在本地搭建 OpenAI 兼容 API 供自有程序调用多提供商模型
-- 用本地 GUI 或客户端库直接发起文本与图像生成
-- 通过 MCP 服务器给桌面 AI 助手接入网页搜索与抓取能力
-- 在沙箱桌面环境中运行 100+ 预装 AI 工具
+- 通过统一 API 接入多个语言模型与媒体生成模型
+- 本地部署 Web GUI 聊天界面
+- 让 Claude 等 AI 助手通过 MCP 调用搜索与图像生成
+- 用自然语言生成并执行本地 shell 命令
 
 ## 场景标签
 
-`聊天机器人` `模型网关` `图像生成` · 领域:Agent 开发
+`模型网关` `聊天机器人` `图像生成` · 领域:Agent 开发
 
 ## 证据(README 行号)
 
 > L17: GPT4Free (g4f) is a community-driven project that aggregates multiple accessible providers and interfaces to make w
 > L27: - FastAPI-based OpenAI-compatible API (Inference API).
-> L30: - Multi-provider adapters (LLMs, media providers, local inference backends).
+> L230: g4f cmd --provider Ollama "list the 5 largest files here"
 
 ## 星数曲线
 
@@ -63,4 +63,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-26 · 置信度 high · 依据 README sha `99735aaea5a7` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-27 · 置信度 high · 依据 README sha `58fcd605f6a7` · [字段定义](../../DATASET.md)*

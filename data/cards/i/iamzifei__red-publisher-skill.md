@@ -1,6 +1,6 @@
 # iamzifei/red-publisher-skill
 
-⭐ 12 · Python · MIT · 推送 2026-08-12 · [GitHub](https://github.com/iamzifei/red-publisher-skill) · 个人维护 · 中文 README
+⭐ 13 · Python · MIT · 推送 2026-08-12 · [GitHub](https://github.com/iamzifei/red-publisher-skill) · 个人维护 · 中文 README
 
 **让 Claude Code 一键发布图片笔记到小红书的技能（CDP 连接浏览器）**
 

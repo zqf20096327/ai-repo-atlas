@@ -1,6 +1,6 @@
 # YDHCUI/manjusaka
 
-⭐ 909 · Rust · 推送 2026-11-23 · [GitHub](https://github.com/YDHCUI/manjusaka) · 个人维护 · 中文 README
+⭐ 910 · Rust · 推送 2026-11-23 · [GitHub](https://github.com/YDHCUI/manjusaka) · 个人维护 · 中文 README
 
 **红队/运维人员用的 AI 决策与执行分离的远程主机管理平台**
 

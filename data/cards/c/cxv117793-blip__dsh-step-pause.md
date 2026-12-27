@@ -1,6 +1,6 @@
 # cxv117793-blip/dsh-step-pause
 
-⭐ 10 · JavaScript · MIT · 推送 2026-12-15 · [GitHub](https://github.com/cxv117793-blip/dsh-step-pause) · [官网](https://github.com/cxv117793-blip/dsh-step-pause/releases/latest) · 个人维护 · 中文 README
+⭐ 10 · JavaScript · MIT · 推送 2026-12-27 · [GitHub](https://github.com/cxv117793-blip/dsh-step-pause) · [官网](https://github.com/cxv117793-blip/dsh-step-pause/releases/latest) · 个人维护 · 中文 README
 
 **给 DSH 用户的长任务分步进度汇报插件**
 

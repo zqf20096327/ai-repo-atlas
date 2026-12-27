@@ -1,6 +1,6 @@
 # dosco/deeporg
 
-⭐ 3,267 · Go · Apache-2.0 · 推送 2026-12-26 · [GitHub](https://github.com/dosco/deeporg) · [官网](https://deeporg.io) · 组织维护
+⭐ 3,267 · Go · Apache-2.0 · 推送 2026-12-27 · [GitHub](https://github.com/dosco/deeporg) · [官网](https://deeporg.io) · 组织维护
 
 **让企业员工用自然语言查询和操作内部数据库/API/文件/代码的 AI agent**
 

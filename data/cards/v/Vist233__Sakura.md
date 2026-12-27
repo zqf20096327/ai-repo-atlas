@@ -1,6 +1,6 @@
 # Vist233/Sakura
 
-⭐ 23 · TypeScript · MIT · 推送 2026-12-25 · [GitHub](https://github.com/Vist233/Sakura) · [官网](https://sakura.zhangyvjing.com) · 个人维护 · 中文 README
+⭐ 23 · TypeScript · MIT · 推送 2026-12-27 · [GitHub](https://github.com/Vist233/Sakura) · [官网](https://sakura.zhangyvjing.com) · 个人维护 · 中文 README
 
 **给开发者的可嵌入 TypeScript 编码 agent 框架**
 

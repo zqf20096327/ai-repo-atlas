@@ -1,6 +1,6 @@
 # xiao9982020/poji-launcher
 
-⭐ 4 · Python · MIT · 推送 2026-12-23 · [GitHub](https://github.com/xiao9982020/poji-launcher) · 个人维护 · 中文 README
+⭐ 4 · Python · MIT · 推送 2026-12-27 · [GitHub](https://github.com/xiao9982020/poji-launcher) · 个人维护 · 中文 README
 
 **本地优先的 AI 角色对话工作室：双角色同屏与积木自动化**
 

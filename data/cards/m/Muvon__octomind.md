@@ -1,10 +1,10 @@
 # Muvon/octomind
 
-⭐ 681 · Rust · Apache-2.0 · 推送 2026-12-26 · [GitHub](https://github.com/Muvon/octomind) · [官网](https://octomind.run) · 个人维护
+⭐ 682 · Rust · Apache-2.0 · 推送 2026-12-27 · [GitHub](https://github.com/Muvon/octomind) · [官网](https://octomind.run) · 个人维护
 
-**开源终端 AI 编码代理运行时：单二进制、任意模型、MCP 原生**
+**终端/CI/守护进程可跑的开源编码 agent 运行时，支持任意模型**
 
-以单个二进制发布的编码代理：读取与编辑代码、执行命令、搜索仓库，可在终端、CI 或守护进程方式运行。核心机制包括基于 TOML 文件的 guardrails 规则替代逐次工具调用审批、会话压缩与 recall 工具回取原文、SKILL.md 技能按需启动 MCP 服务器、从 tap 拉取打包 agent。模型来源支持 Octomind hub 或自备 API key，可按角色选模型并设置每请求/每会话花费上限。默认安装附带闭源免费插件 Besydr，可通过配置关闭。
+Octomind 是以单一二进制分发的开源编码 agent 及其运行时（Apache 2.0），在终端、CI 或守护进程中运行，可读取与编辑代码、执行命令、搜索仓库。核心机制：以 .agents/guardrails.toml 文件规则替代逐次工具审批，使无人值守运行可行；通过 SKILL.md 技能文件夹按需启动 MCP 服务器；长会话用压缩+recall 工具保持提示缓存有效；默认下载闭源免费插件 Besydr 负责规划、校验与经验学习，一行配置可关闭。支持按角色选择模型并设请求/会话花费上限。
 
 ## 筛选速览
 
@@ -20,16 +20,16 @@
 
 ## 能力要点
 
-- TOML guardrails 规则替代审批提示，支持无人值守的 CI/守护进程运行
-- MCP 原生工具体系，技能目录按需启动自己的 MCP 服务器
-- 会话压缩保留档案原文，recall 工具可逐字回取任意片段
-- 支持 Octomind hub、云厂商与本地模型服务器三种模型来源
+- TOML 规则守卫（guards/hooks/validators）支持 CI、守护进程等无人值守场景
+- MCP 原生工具与 SKILL.md 技能按需启动 MCP 服务器
+- 会话压缩保留原文归档，recall 工具可逐字取回并维持提示缓存
+- 支持 Octomind hub、自有 API key 或本地模型服务器三种模型来源
 
 ## 适用场景
 
-- 在 CI 流水线中无人值守运行自动化修复任务
-- 在终端用自选模型（含本地 Ollama 服务器）进行代码修改
-- 通过 tap 发布团队私有 agent 变体（如 acme:reviewer）
+- 在 CI 或定时任务中运行无人监督的代码修改 agent
+- 用自己的模型 key 或本地模型服务跑编码 agent
+- 为团队打包发布私有 agent 角色（如 reviewer）到私有 tap
 
 ## 场景标签
 
@@ -55,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-27 · 置信度 high · 依据 README sha `df8474fbcf6b` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-27 · 置信度 mid · 依据 README sha `8904b4b55da0` · [字段定义](../../DATASET.md)*

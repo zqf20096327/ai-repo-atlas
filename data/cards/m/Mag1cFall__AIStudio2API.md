@@ -1,6 +1,6 @@
 # Mag1cFall/AIStudio2API
 
-⭐ 1,593 · Go · MIT · 推送 2026-12-26 · [GitHub](https://github.com/Mag1cFall/AIStudio2API) · 个人维护 · 中文 README
+⭐ 1,602 · Go · MIT · 推送 2026-12-26 · [GitHub](https://github.com/Mag1cFall/AIStudio2API) · 个人维护 · 中文 README
 
 **把 Google AI Studio 网页协议反代成多协议兼容 API 的代理服务**
 

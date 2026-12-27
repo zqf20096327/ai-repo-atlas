@@ -1,6 +1,6 @@
 # PerryLink/dsh-claude-move
 
-⭐ 37 · JavaScript · Apache-2.0 · 推送 2026-12-26 · [GitHub](https://github.com/PerryLink/dsh-claude-move) · [官网](https://www.npmjs.com/package/dsh-claude-move) · 组织维护 · 中文 README
+⭐ 38 · JavaScript · Apache-2.0 · 推送 2026-12-27 · [GitHub](https://github.com/PerryLink/dsh-claude-move) · [官网](https://www.npmjs.com/package/dsh-claude-move) · 组织维护 · 中文 README
 
 **DSH 迁移插件：将四家代理的历史会话导入为可续聊会话**
 

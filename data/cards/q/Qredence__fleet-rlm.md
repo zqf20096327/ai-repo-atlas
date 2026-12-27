@@ -1,6 +1,6 @@
 # Qredence/fleet-rlm
 
-⭐ 55 · Python · MIT · 推送 2026-12-26 · [GitHub](https://github.com/Qredence/fleet-rlm) · [官网](https://docs.qredence.ai/fleet-rlm/overview) · 组织维护
+⭐ 55 · Python · MIT · 推送 2026-12-27 · [GitHub](https://github.com/Qredence/fleet-rlm) · [官网](https://docs.qredence.ai/fleet-rlm/overview) · 组织维护
 
 **在沙箱中对文件运行递归语言模型的 Agent 工作区**
 

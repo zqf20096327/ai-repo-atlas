@@ -1,6 +1,6 @@
 # yoloshii/ClawMem
 
-⭐ 215 · TypeScript · MIT · 推送 2026-12-24 · [GitHub](https://github.com/yoloshii/ClawMem) · 个人维护
+⭐ 216 · TypeScript · MIT · 推送 2026-12-24 · [GitHub](https://github.com/yoloshii/ClawMem) · 个人维护
 
 **AI Agent 的本地设备记忆层：检索、钩子与 MCP 服务器**
 

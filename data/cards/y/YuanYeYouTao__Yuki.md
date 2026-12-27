@@ -1,6 +1,6 @@
 # YuanYeYouTao/Yuki
 
-⭐ 30 · Python · NOASSERTION · 推送 2026-12-26 · [GitHub](https://github.com/YuanYeYouTao/Yuki) · 个人维护 · 中文 README
+⭐ 30 · Python · NOASSERTION · 推送 2026-12-27 · [GitHub](https://github.com/YuanYeYouTao/Yuki) · 个人维护 · 中文 README
 
 **自部署的跨平台社交 AI agent：持久身份、长期记忆、可派活**
 

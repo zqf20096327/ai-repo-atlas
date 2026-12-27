@@ -1,6 +1,6 @@
 # CopilotKit/CopilotKit
 
-⭐ 39,414 · TypeScript · MIT · 推送 2026-12-26 · [GitHub](https://github.com/CopilotKit/CopilotKit) · [官网](https://docs.copilotkit.ai) · 组织维护
+⭐ 39,424 · TypeScript · MIT · 推送 2026-12-26 · [GitHub](https://github.com/CopilotKit/CopilotKit) · [官网](https://docs.copilotkit.ai) · 组织维护
 
 **为开发者把已有 AI agent 接入前端界面的 React 等组件栈**
 

@@ -1,6 +1,6 @@
 # yoel3imari/modelsift
 
-⭐ 12 · TypeScript · GPL-3.0 · 推送 2026-12-06 · [GitHub](https://github.com/yoel3imari/modelsift) · 个人维护
+⭐ 12 · TypeScript · GPL-3.0 · 推送 2026-12-27 · [GitHub](https://github.com/yoel3imari/modelsift) · 个人维护
 
 **本地开源权重 LLM 选型与运行桌面工具：先算显存再下载**
 

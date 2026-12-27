@@ -1,6 +1,6 @@
 # Kernel-Hunter/vesper
 
-⭐ — · [GitHub]() · 个人维护 · 中文 README
+⭐ 13 · Python · MIT · 推送 2026-12-25 · [GitHub](https://github.com/Kernel-Hunter/vesper) · 个人维护 · 中文 README
 
 **终端与桌面的 AI 编码代理：计划、改码、自检、可撤销**
 
@@ -11,7 +11,7 @@ Vesper 是运行在终端（附带 Electron 桌面应用）的 AI 编码代理�
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-native` | 本体是模型或模型工具 |
-| 许可风险 | `permissive` | — |
+| 许可风险 | `permissive` | MIT |
 | 部署形态 | `desktop` | 安装包/桌面程序 |
 | 模型依赖 | local-ok | 支持本地模型 |
 | 硬件要求 | — | 无带数字的原话,不猜 |

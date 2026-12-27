@@ -1,6 +1,6 @@
 # haschka/nuclear-agent
 
-⭐ 3 · C · MIT · 推送 2026-12-20 · [GitHub](https://github.com/haschka/nuclear-agent) · 个人维护
+⭐ 4 · C · MIT · 推送 2026-12-20 · [GitHub](https://github.com/haschka/nuclear-agent) · 个人维护
 
 **为自托管模型服务的 C 语言终端编码 agent，多端点协同**
 

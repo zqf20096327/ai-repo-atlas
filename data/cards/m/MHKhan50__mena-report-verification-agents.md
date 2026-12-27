@@ -1,6 +1,6 @@
 # MHKhan50/mena-report-verification-agents
 
-⭐ 6 · Python · NOASSERTION · 推送 2026-12-25 · [GitHub](https://github.com/MHKhan50/mena-report-verification-agents) · 个人维护
+⭐ 8 · Python · NOASSERTION · 推送 2026-12-25 · [GitHub](https://github.com/MHKhan50/mena-report-verification-agents) · 个人维护
 
 **面向分析师与记者的多源报道佐证对比工具**
 

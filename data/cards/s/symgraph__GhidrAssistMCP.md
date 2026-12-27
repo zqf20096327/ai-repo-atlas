@@ -1,6 +1,6 @@
 # symgraph/GhidrAssistMCP
 
-⭐ 831 · Java · MIT · 推送 2026-12-26 · [GitHub](https://github.com/symgraph/GhidrAssistMCP) · 个人维护
+⭐ 832 · Java · MIT · 推送 2026-12-26 · [GitHub](https://github.com/symgraph/GhidrAssistMCP) · 个人维护
 
 **为 Ghidra 提供 MCP 服务器的扩展，供 AI 助手调用逆向工程能力**
 

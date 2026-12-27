@@ -1,6 +1,6 @@
 # ankimcp/anki-mcp-server-addon
 
-⭐ 119 · Python · NOASSERTION · 推送 2026-12-24 · [GitHub](https://github.com/ankimcp/anki-mcp-server-addon) · [官网](https://ankimcp.ai) · 组织维护
+⭐ 120 · Python · NOASSERTION · 推送 2026-12-24 · [GitHub](https://github.com/ankimcp/anki-mcp-server-addon) · [官网](https://ankimcp.ai) · 组织维护
 
 **在 Anki 内运行 MCP 服务器的插件，让 AI 助手读写卡片库**
 

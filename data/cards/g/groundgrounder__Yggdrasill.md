@@ -1,6 +1,6 @@
 # groundgrounder/Yggdrasill
 
-⭐ 12 · JavaScript · AGPL-3.0 · 推送 2026-12-26 · [GitHub](https://github.com/groundgrounder/Yggdrasill) · [官网](https://groundgrounder.github.io/Yggdrasill/) · 个人维护 · 中文 README
+⭐ 15 · JavaScript · AGPL-3.0 · 推送 2026-12-27 · [GitHub](https://github.com/groundgrounder/Yggdrasill) · [官网](https://groundgrounder.github.io/Yggdrasill/) · 个人维护 · 中文 README
 
 **给写作者与扮演者的纯文本世界书 AI 写作扮演工作台**
 

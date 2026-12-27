@@ -1,6 +1,6 @@
 # tgxy2026/youth-fantasy-engine
 
-⭐ 16 · TypeScript · MIT · 推送 2026-12-26 · [GitHub](https://github.com/tgxy2026/youth-fantasy-engine) · [官网](https://youth-fantasy-engine.online) · 个人维护 · 中文 README
+⭐ 16 · TypeScript · MIT · 推送 2026-12-27 · [GitHub](https://github.com/tgxy2026/youth-fantasy-engine) · [官网](https://youth-fantasy-engine.online) · 个人维护 · 中文 README
 
 **面向网文作者的长篇小说结构化创作工作台，含 AI 辅助功能**
 

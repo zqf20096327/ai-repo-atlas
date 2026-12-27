@@ -1,10 +1,10 @@
 # jlcodes99/cockpit-tools
 
-⭐ 22,780 · Rust · 推送 2026-12-25 · [GitHub](https://github.com/jlcodes99/cockpit-tools) · [官网](https://github.com/jlcodes99/cockpit-tools#readme) · 个人维护 · 中文 README
+⭐ 22,837 · Rust · 推送 2026-12-27 · [GitHub](https://github.com/jlcodes99/cockpit-tools) · [官网](https://github.com/jlcodes99/cockpit-tools#readme) · 个人维护 · 中文 README
 
-**多款 AI IDE/CLI 的多账号管理与切换工具**
+**AI IDE 多账号管理工具：切号、配额监控与多开**
 
-面向同时使用多款 AI 编程工具的用户，统一管理 20 个左右受支持平台（Antigravity、Codex、GitHub Copilot、Windsurf、Kiro、Cursor、Grok CLI、CodeBuddy、Qoder、Trae、Zed 等）的账号：一键切换、配额监控、定时唤醒、应用多开与实例生命周期控制，并提供 18 种界面语言与 macOS/Windows/Linux 支持。Codex 部分额外包含本地 API 服务（Rust 引擎）、账号池轮转、ChatGPT 官方授权绑定与语音转写反代等网关能力。安装方式在 README 后半部分给出（安装包/brew 等）。
+桌面端账号管理工具，覆盖 Antigravity、Codex、GitHub Copilot、Windsurf、Kiro、Cursor、Grok CLI、CodeBuddy（含 CN）、Qoder、Trae、Zed 等 20 个左右的 AI IDE/CLI 客户端。功能包括 OAuth/Token/JSON 导入账号、一键切号、按平台展示配额与套餐类型、定时唤醒任务、应用多实例并行运行与实例目录隔离。Codex 部分附带本地 API 服务（Rust 引擎），支持 Responses、Chat Completions、Claude、Gemini、Ollama 协议兼容与账号池轮转。支持 macOS/Windows/Linux 与 18 种界面语言。
 
 ## 筛选速览
 
@@ -26,26 +26,25 @@
 
 ## 能力要点
 
-- 支持约 20 个 AI IDE/CLI 平台的账号导入、切号注入与配额监控
-- 各平台应用多开：独立用户目录、参数隔离、并行项目与批量启停
-- Codex API 服务基于 Rust 引擎，兼容 Responses、Chat Completions、Claude、Gemini、Ollama 协议
-- 界面支持 18 种语言，覆盖 macOS、Windows、Linux
+- 覆盖约 20 个 AI IDE/CLI 的账号导入、切号与批量管理
+- 各平台配额监控、套餐识别与重置时间展示
+- 应用多开：独立账号、独立目录与启动参数隔离
+- Codex 本地 API 服务支持多协议兼容与账号池
 
 ## 适用场景
 
-- 同时持有多个 AI IDE 账号并需要在账号间快速切换
-- 并行运行多个 AI IDE 实例处理不同项目
-- 监控各账号的配额消耗、重置时间与套餐类型
+- 同时使用多个 AI IDE 订阅账号并快速切换
+- 监控各平台配额剩余量与重置时间
+- 为不同项目并行运行多个绑定不同账号的 IDE 实例
 
 ## 场景标签
 
- · 领域:开发者工具/AI IDE 辅助工具
+`模型网关` · 领域:Agent 开发
 
 ## 证据(README 行号)
 
 > L10: 一款**通用的 AI IDE 账号管理工具**，目前支持 **Antigravity IDE**、**Codex**、**GitHub Copilot**、**Windsurf**、**Kiro**、**Cursor**、**Gr
 > L94: - **API 服务**：统一由宿主内的 Rust 引擎运行，支持 Responses HTTP/SSE/WebSocket、上下文压缩及 Chat Completions、Claude、Gemini、Ollama 协议兼容。旧 
-> L179: ### 8. Grok CLI 账号管理
 
 ## 星数曲线
 
@@ -61,4 +60,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-26 · 置信度 mid · 依据 README sha `088a482b6635` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-27 · 置信度 low · 依据 README sha `4a4f2055ab90` · [字段定义](../../DATASET.md)*

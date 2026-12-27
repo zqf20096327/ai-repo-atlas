@@ -1,6 +1,6 @@
 # itsthecsguy/makase
 
-⭐ 44 · Rust · MIT · 推送 2026-12-26 · [GitHub](https://github.com/itsthecsguy/makase) · [官网](https://huggingface.co/thecsguy/makase-GGUF) · 个人维护
+⭐ 44 · Rust · MIT · 推送 2026-12-27 · [GitHub](https://github.com/itsthecsguy/makase) · [官网](https://huggingface.co/thecsguy/makase-GGUF) · 个人维护
 
 **给 Omarchy 用户：输入自然语言即可安全更改桌面设置**
 

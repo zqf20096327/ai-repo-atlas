@@ -1,6 +1,6 @@
 # augustwester/searchthearxiv
 
-⭐ 179 · Python · GPL-3.0 · 推送 2026-05-17 · [GitHub](https://github.com/augustwester/searchthearxiv) · [官网](https://searchthearxiv.com) · 个人维护
+⭐ 177 · Python · GPL-3.0 · 推送 2026-05-17 · [GitHub](https://github.com/augustwester/searchthearxiv) · [官网](https://searchthearxiv.com) · 个人维护
 
 **面向 arXiv 逾 50 万篇 ML 论文的语义搜索引擎源码**
 

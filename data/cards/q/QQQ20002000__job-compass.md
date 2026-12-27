@@ -1,6 +1,6 @@
 # QQQ20002000/job-compass
 
-⭐ 32 · Python · MIT · 推送 2026-12-26 · [GitHub](https://github.com/QQQ20002000/job-compass) · 个人维护 · 中文 README
+⭐ 39 · Python · MIT · 推送 2026-12-26 · [GitHub](https://github.com/QQQ20002000/job-compass) · 个人维护 · 中文 README
 
 **求职者的 AI 智能体工作区：每日岗位筛选打分与简历润色日报**
 

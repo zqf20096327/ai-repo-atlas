@@ -1,6 +1,6 @@
 # BBC-Esq/VectorDB-Plugin
 
-⭐ 371 · Python · 推送 2026-11-22 · [GitHub](https://github.com/BBC-Esq/VectorDB-Plugin) · [官网](https://www.youtube.com/@AI_For_Lawyers) · 个人维护
+⭐ 371 · Python · 推送 2026-12-27 · [GitHub](https://github.com/BBC-Esq/VectorDB-Plugin) · [官网](https://www.youtube.com/@AI_For_Lawyers) · 个人维护
 
 **Windows 本地 RAG 问答程序：对文档/音视频建向量库并作答**
 

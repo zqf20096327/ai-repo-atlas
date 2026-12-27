@@ -1,6 +1,6 @@
 # sfrangulov/minirag-mcp
 
-⭐ 58 · Python · MIT · 推送 2026-12-20 · [GitHub](https://github.com/sfrangulov/minirag-mcp) · 个人维护
+⭐ 57 · Python · MIT · 推送 2026-12-20 · [GitHub](https://github.com/sfrangulov/minirag-mcp) · 个人维护
 
 **本地运行的 RAG MCP 服务器：为文档文件夹提供混合检索**
 

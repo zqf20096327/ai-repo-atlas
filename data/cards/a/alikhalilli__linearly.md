@@ -1,6 +1,6 @@
 # alikhalilli/linearly
 
-⭐ 35 · MDX · NOASSERTION · 推送 2026-08-02 · [GitHub](https://github.com/alikhalilli/linearly) · [官网](https://linearly.space) · 个人维护
+⭐ 36 · MDX · NOASSERTION · 推送 2026-08-02 · [GitHub](https://github.com/alikhalilli/linearly) · [官网](https://linearly.space) · 个人维护
 
 **面向 AI 开发者的可视化线性代数免费课程，配套 MIT 18.06**
 

@@ -1,6 +1,6 @@
 # snapmeasureai/website
 
-⭐ 22 · HTML · 推送 2026-12-23 · [GitHub](https://github.com/snapmeasureai/website) · [官网](https://snapmeasureai.com/) · 组织维护
+⭐ 22 · HTML · 推送 2026-12-27 · [GitHub](https://github.com/snapmeasureai/website) · [官网](https://snapmeasureai.com/) · 组织维护
 
 **两张照片生成 100+ 人体尺寸与 3D 模型的商业 API**
 

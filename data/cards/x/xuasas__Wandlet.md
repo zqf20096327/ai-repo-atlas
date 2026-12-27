@@ -1,6 +1,6 @@
 # xuasas/Wandlet
 
-⭐ 3 · Rust · MIT · 推送 2026-12-15 · [GitHub](https://github.com/xuasas/Wandlet) · 个人维护 · 中文 README
+⭐ 3 · Rust · MIT · 推送 2026-12-27 · [GitHub](https://github.com/xuasas/Wandlet) · 个人维护 · 中文 README
 
 **给 Windows 用户的任意输入框提示词优化器**
 

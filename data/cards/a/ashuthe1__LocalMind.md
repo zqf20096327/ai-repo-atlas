@@ -1,6 +1,6 @@
 # ashuthe1/LocalMind
 
-⭐ 19 · JavaScript · MIT · 推送 2026-10-24 · [GitHub](https://github.com/ashuthe1/LocalMind) · 个人维护
+⭐ 20 · JavaScript · MIT · 推送 2026-10-24 · [GitHub](https://github.com/ashuthe1/LocalMind) · 个人维护
 
 **自托管的多 LLM 私密聊天界面，对话数据本地存储**
 

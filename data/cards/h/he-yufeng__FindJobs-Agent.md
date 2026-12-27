@@ -1,6 +1,6 @@
 # he-yufeng/FindJobs-Agent
 
-⭐ 252 · Python · MIT · 推送 2026-12-25 · [GitHub](https://github.com/he-yufeng/FindJobs-Agent) · 个人维护 · 中文 README
+⭐ 253 · Python · MIT · 推送 2026-12-27 · [GitHub](https://github.com/he-yufeng/FindJobs-Agent) · 个人维护 · 中文 README
 
 **面向求职者的 LLM 求职助手：爬岗位、析技能、AI 模拟面试**
 

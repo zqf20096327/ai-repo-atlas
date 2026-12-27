@@ -1,6 +1,6 @@
 # huggingface/search-and-learn
 
-⭐ 1,134 · Python · Apache-2.0 · 推送 2026-09-23 · [GitHub](https://github.com/huggingface/search-and-learn) · 组织维护
+⭐ 1,135 · Python · Apache-2.0 · 推送 2026-09-23 · [GitHub](https://github.com/huggingface/search-and-learn) · 组织维护
 
 **开源 LLM 推理时算力扩展（test-time compute）方法配方集**
 

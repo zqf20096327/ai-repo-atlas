@@ -1,6 +1,6 @@
 # WassimTenachi/PhySO
 
-⭐ 1,980 · Python · MIT · 推送 2026-02-21 · [GitHub](https://github.com/WassimTenachi/PhySO) · [官网](https://physo.readthedocs.io/) · 个人维护
+⭐ 1,979 · Python · MIT · 推送 2026-02-21 · [GitHub](https://github.com/WassimTenachi/PhySO) · [官网](https://physo.readthedocs.io/) · 个人维护
 
 **物理符号优化库：用深度强化学习从数据推断解析物理定律**
 

@@ -1,10 +1,10 @@
 # icodehq/icode-dive
 
-⭐ 611 · Go · Apache-2.0 · 推送 2026-12-26 · [GitHub](https://github.com/icodehq/icode-dive) · [官网](https://icodehq.github.io/icode-dive/) · 组织维护
+⭐ 615 · Go · Apache-2.0 · 推送 2026-12-27 · [GitHub](https://github.com/icodehq/icode-dive) · [官网](https://icodehq.github.io/icode-dive/) · 组织维护 · 中文 README
 
-**语音优先的桌面 computer-use 框架，向编码代理转交确认过的提示**
+**语音优先的桌面 computer-use 工具，向编码 agent 交接任务**
 
-iCode Dive 是开源的语音优先 computer-use harness：按住说话后由 STT 转写，回合制规划模型观察活动窗口并调用工具，每个动作先过本地策略与审批（Confirm Pill、dry-run/自动/审查三种模式），再用 TTS 语音回复，并把确认过的提示与截图以结构化无头会话交给编码代理。运行时逻辑位于 Go sidecar（JSON-RPC 2.0），Electron 仅为薄壳；本地 JSONL 日志可回放，无遥测、无账号。语音路径默认 MiniMax 预设，DeepSeek 预设为实验性，另有 Qwen-Omni-Realtime/Gemini Live 可选实时路径。
+开源的 OpenAI Skydive 替代品：语音优先的 computer-use harness。用户说出目标后，它转录语音、运行轮转式规划循环、观察活动窗口并调用工具，每个动作经策略检查与语音/悬浮确认后执行，通过 TTS 播报结果。支持向 Claude Code、Codex、Gemini CLI 等 12 个编码 agent 交接结构化会话。运行时逻辑在 Go sidecar 中，Electron 为薄壳，无遥测。安装方式为下载平台安装包或源码构建。
 
 ## 筛选速览
 
@@ -20,26 +20,25 @@ iCode Dive 是开源的语音优先 computer-use harness：按住说话后由 ST
 
 ## 能力要点
 
-- 回合制规划模型 + STT/TTS 语音前端的 computer-use 执行核
-- 策略外置于模型：审批 Confirm Pill、动作/速率限制、循环守卫
-- 本地 JSONL 审计日志与仅渲染端回放
-- 一个 Orb 统一对接 12 个编码代理的结构化交接
+- 语音输入→规划→策略检查→语音确认→TTS 播报的桌面操作循环
+- 动作审批与本地 JSONL 审计日志，回放不执行动作
+- 两套语音模式：Agent（轮转式规划）与 Realtime（连续会话）
+- Go sidecar 承载运行逻辑，Electron 为一次性外壳
 
 ## 适用场景
 
-- 用语音控制桌面并逐步审批副作用操作
-- 看到报错窗口后说一句，把带截图的提示交给编码代理修复
-- 需要本地审计日志与回放的自动化操作记录
+- 用语音控制桌面并让编码 agent 修复屏幕上的错误
+- 需要对桌面自动化动作做审批与审计的场景
+- 向多个编码 agent 统一交接带截图上下文的任务
 
 ## 场景标签
 
-`语音 Agent` `GUI 自动化` · 领域:效率与自动化
+`GUI 自动化` `语音 Agent` `AI 助手` · 领域:效率与自动化
 
 ## 证据(README 行号)
 
 > L8:  iCode Dive is an open-source alternative to OpenAI Skydive: a voice-first computer-use harness that transcribes you
-> L42: 2. **Connect a provider.** On first launch, Onboarding asks you to choose a voice mode and connect its model. **Age
-> L99: **Say it. Dive does it.** iCode Dive is an open-source, voice-first computer-use harness: a floating Orb, a transie
+> L101: **Say it. Dive does it.** iCode Dive is an open-source, voice-first computer-use harness: a floating Orb, a transi
 
 ## 星数曲线
 
@@ -55,4 +54,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-27 · 置信度 high · 依据 README sha `517afba76be5` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-27 · 置信度 high · 依据 README sha `9e654a85f1f0` · [字段定义](../../DATASET.md)*

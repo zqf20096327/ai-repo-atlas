@@ -1,6 +1,6 @@
 # williamslml/gtm-auto-event-tracking
 
-⭐ 4 · JavaScript · MIT · 推送 2026-12-26 · [GitHub](https://github.com/williamslml/gtm-auto-event-tracking) · 个人维护
+⭐ 4 · TypeScript · MIT · 推送 2026-12-27 · [GitHub](https://github.com/williamslml/gtm-auto-event-tracking) · 个人维护
 
 **自托管的 GA4 事件自动追踪工具：AI 观察网站并提议事件**
 

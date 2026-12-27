@@ -1,6 +1,6 @@
 # sao-coding/sightline
 
-⭐ 20 · Rust · AGPL-3.0 · 推送 2026-12-21 · [GitHub](https://github.com/sao-coding/sightline) · 组织维护
+⭐ 20 · Rust · AGPL-3.0 · 推送 2026-12-27 · [GitHub](https://github.com/sao-coding/sightline) · 组织维护
 
 **给 Windows 上 AI 编码代理提供窗口截图与坐标映射的 CLI**
 

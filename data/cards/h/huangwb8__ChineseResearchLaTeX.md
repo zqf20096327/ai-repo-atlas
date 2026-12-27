@@ -1,6 +1,6 @@
 # huangwb8/ChineseResearchLaTeX
 
-⭐ 3,179 · Python · MIT · 推送 2026-12-26 · [GitHub](https://github.com/huangwb8/ChineseResearchLaTeX) · 个人维护 · 中文 README
+⭐ 3,181 · Python · MIT · 推送 2026-12-26 · [GitHub](https://github.com/huangwb8/ChineseResearchLaTeX) · 个人维护 · 中文 README
 
 **面向中国科研者的 LaTeX 模板集与 AI 技能体系**
 

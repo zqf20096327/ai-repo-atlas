@@ -1,6 +1,6 @@
 # jxoesneon/mempalace-rs
 
-⭐ 39 · HTML · MIT · 推送 2026-11-01 · [GitHub](https://github.com/jxoesneon/mempalace-rs) · [官网](https://crates.io/crates/mempalace-rs) · 个人维护
+⭐ 39 · HTML · MIT · 推送 2026-12-27 · [GitHub](https://github.com/jxoesneon/mempalace-rs) · [官网](https://crates.io/crates/mempalace-rs) · 个人维护
 
 **Rust 编写的本地离线 AI 记忆系统，为 agent 提供长期记忆**
 

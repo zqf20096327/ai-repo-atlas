@@ -1,6 +1,6 @@
 # williamjinq/cetus
 
-⭐ 151 · TypeScript · MIT · 推送 2026-12-23 · [GitHub](https://github.com/williamjinq/cetus) · [官网](https://cetus.run) · 个人维护 · 中文 README
+⭐ 153 · TypeScript · MIT · 推送 2026-12-27 · [GitHub](https://github.com/williamjinq/cetus) · [官网](https://cetus.run) · 个人维护 · 中文 README
 
 **macOS 桌面客户端：统一管理与审批多个 coding agent 的工作**
 

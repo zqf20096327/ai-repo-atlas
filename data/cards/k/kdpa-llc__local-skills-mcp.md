@@ -1,6 +1,6 @@
 # kdpa-llc/local-skills-mcp
 
-⭐ 43 · TypeScript · MIT · 推送 2026-12-02 · [GitHub](https://github.com/kdpa-llc/local-skills-mcp) · 组织维护
+⭐ 43 · TypeScript · MIT · 推送 2026-12-27 · [GitHub](https://github.com/kdpa-llc/local-skills-mcp) · 组织维护
 
 **让任意 MCP 客户端加载本地技能文件的服务器**
 

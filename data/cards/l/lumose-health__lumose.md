@@ -1,6 +1,6 @@
 # lumose-health/lumose
 
-⭐ 147 · Python · GPL-3.0 · 推送 2026-12-26 · [GitHub](https://github.com/lumose-health/lumose) · [官网](https://lumose.org) · 个人维护
+⭐ 147 · Python · GPL-3.0 · 推送 2026-12-27 · [GitHub](https://github.com/lumose-health/lumose) · [官网](https://lumose.org) · 个人维护
 
 **为糖尿病患者提供 AI 分析的自托管糖尿病管理平台**
 

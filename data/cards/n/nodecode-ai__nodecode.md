@@ -1,6 +1,6 @@
 # nodecode-ai/nodecode
 
-⭐ 340 · Common Lisp · MIT · 推送 2026-12-25 · [GitHub](https://github.com/nodecode-ai/nodecode) · [官网](https://nodecode.ai) · 组织维护
+⭐ 341 · Common Lisp · MIT · 推送 2026-12-27 · [GitHub](https://github.com/nodecode-ai/nodecode) · [官网](https://nodecode.ai) · 组织维护
 
 **Lisp 编程环境中的自改写编码 agent，运行于 SBCL 单进程**
 

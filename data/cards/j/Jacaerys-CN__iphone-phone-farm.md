@@ -1,6 +1,6 @@
 # Jacaerys-CN/iphone-phone-farm
 
-⭐ 3 · 推送 2026-12-04 · [GitHub](https://github.com/Jacaerys-CN/iphone-phone-farm) · 组织维护 · 中文 README
+⭐ 4 · 推送 2026-12-04 · [GitHub](https://github.com/Jacaerys-CN/iphone-phone-farm) · 组织维护 · 中文 README
 
 **自托管 200+ 台 iPhone/Android 真机农场与免越狱 iOS 自动化系统**
 

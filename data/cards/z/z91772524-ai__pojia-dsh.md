@@ -1,6 +1,6 @@
 # z91772524-ai/pojia-dsh
 
-⭐ 24 · Python · MIT · 推送 2026-11-24 · [GitHub](https://github.com/z91772524-ai/pojia-dsh) · 个人维护 · 中文 README
+⭐ 25 · Python · MIT · 推送 2026-11-24 · [GitHub](https://github.com/z91772524-ai/pojia-dsh) · 个人维护 · 中文 README
 
 **给 DSH（DeepSeek Harness）客户端注入人格预设的 Windows 工具**
 

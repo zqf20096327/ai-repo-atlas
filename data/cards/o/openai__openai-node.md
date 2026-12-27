@@ -1,6 +1,6 @@
 # openai/openai-node
 
-⭐ 11,337 · TypeScript · Apache-2.0 · 推送 2026-12-26 · [GitHub](https://github.com/openai/openai-node) · [官网](https://www.npmjs.com/package/openai) · 组织维护
+⭐ 11,340 · TypeScript · Apache-2.0 · 推送 2026-12-26 · [GitHub](https://github.com/openai/openai-node) · [官网](https://www.npmjs.com/package/openai) · 组织维护
 
 **OpenAI API 的官方 TypeScript/JavaScript SDK**
 

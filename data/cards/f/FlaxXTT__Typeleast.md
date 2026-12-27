@@ -1,6 +1,6 @@
 # FlaxXTT/Typeleast
 
-⭐ 126 · Swift · GPL-3.0 · 推送 2026-12-23 · [GitHub](https://github.com/FlaxXTT/Typeleast) · [官网](https://typeleast.promptking.workers.dev) · 个人维护 · 中文 README
+⭐ 127 · Swift · GPL-3.0 · 推送 2026-12-27 · [GitHub](https://github.com/FlaxXTT/Typeleast) · [官网](https://typeleast.promptking.workers.dev) · 个人维护 · 中文 README
 
 **按快捷键语音输入、本机识别并写入光标处的桌面听写工具**
 

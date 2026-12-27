@@ -1,6 +1,6 @@
 # kanokobo/ckksml
 
-⭐ 15 · Python · BSD-3-Clause · 推送 2026-12-26 · [GitHub](https://github.com/kanokobo/ckksml) · [官网](https://ckksml.org) · 个人维护
+⭐ — · [GitHub]() · 个人维护
 
 **对 scikit-learn/XGBoost/PyTorch 模型做 CKKS 加密推理的 Python 库**
 
@@ -11,7 +11,7 @@ ckksml 让已训练的机器学习模型在加密数据上做预测：客户端�
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-native` | 本体是模型或模型工具 |
-| 许可风险 | `permissive` | BSD-3-Clause |
+| 许可风险 | `permissive` | — |
 | 部署形态 | `self-host` | docker 或自建部署 |
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |

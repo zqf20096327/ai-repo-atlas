@@ -1,6 +1,6 @@
 # jens-duttke/agent-monitor-for-claude
 
-⭐ 25 · Python · MIT · 推送 2026-12-22 · [GitHub](https://github.com/jens-duttke/agent-monitor-for-claude) · 个人维护 · 中文 README
+⭐ 25 · Python · MIT · 推送 2026-12-27 · [GitHub](https://github.com/jens-duttke/agent-monitor-for-claude) · 个人维护 · 中文 README
 
 **本地桌面监控窗口：实时查看 Claude Code 智能体状态与成本**
 

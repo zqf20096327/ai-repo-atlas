@@ -1,6 +1,6 @@
 # LocalKinAI/kincode
 
-⭐ 10 · Go · MIT · 推送 2026-09-17 · [GitHub](https://github.com/LocalKinAI/kincode) · 组织维护
+⭐ 11 · Go · MIT · 推送 2026-09-17 · [GitHub](https://github.com/LocalKinAI/kincode) · 组织维护
 
 **Go 编写的终端 AI 编码助手：单二进制、零依赖**
 

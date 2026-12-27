@@ -1,6 +1,6 @@
 # turantekin/Parrot
 
-⭐ 141 · Swift · GPL-3.0 · 推送 2026-12-26 · [GitHub](https://github.com/turantekin/Parrot) · [官网](https://openparrot.app) · 个人维护
+⭐ 142 · Swift · GPL-3.0 · 推送 2026-12-26 · [GitHub](https://github.com/turantekin/Parrot) · [官网](https://openparrot.app) · 个人维护
 
 **Mac 会议录音器：通话中实时 AI 助手与本地转录**
 

@@ -1,6 +1,6 @@
 # eulercodes/Flatee
 
-⭐ 5 · Python · MIT · 推送 2026-12-20 · [GitHub](https://github.com/eulercodes/Flatee) · [官网](https://eulercodes.github.io/Flatee/) · 个人维护
+⭐ 6 · Python · MIT · 推送 2026-12-20 · [GitHub](https://github.com/eulercodes/Flatee) · [官网](https://eulercodes.github.io/Flatee/) · 个人维护
 
 **把 3D 曲面展平为 3/4 边服装裁片的 Python 工具**
 

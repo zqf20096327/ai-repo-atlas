@@ -1,10 +1,10 @@
 # Shpigford/nurb
 
-⭐ 742 · Python · NOASSERTION · 推送 2026-12-25 · [GitHub](https://github.com/Shpigford/nurb) · [官网](https://nurb.app) · 组织维护
+⭐ 742 · Python · NOASSERTION · 推送 2026-12-27 · [GitHub](https://github.com/Shpigford/nurb) · [官网](https://nurb.app) · 组织维护
 
-**用自然语言生成可制造设计并适配自有工具的桌面 CAD 应用**
+**为创客把自然语言描述变成可用工具加工的设计文件**
 
-nurb 是面向 3D 打印等自制场景的桌面应用：用户用文字描述想要制作的物件（可附照片、PDF 或 3D 扫描），由接入的外部 AI（ChatGPT、Claude、Antigravity、Cursor、Grok）生成设计，每个部件以小程序形式在本地运行构建，再按用户拥有的工具（锯、3D 打印机、激光切割机、Cricut、CNC 等）输出切割清单 PDF、3MF、SVG、DXF 等文件与组装步骤。桌面端免费，Mac/Windows/Linux（后两者 beta），另有 iOS 配套；设计需联网，本地不留账号。Windows/Linux 上部件程序的沙箱限制尚未实现，README 提醒只打开可信来源的部件。
+一款桌面应用（Mac/Windows/Linux/iOS），用户用文字或照片、PDF、3D 扫描描述想做的物品，AI 生成设计并按用户拥有的工具（锯、3D 打印机、激光切割机、Cricut、CNC、切割服务）输出对应文件：切割清单 PDF、3MF、SVG、DXF 及组装步骤。每个部件由 AI 写成小程序在本地构建运行，部件留在本地、无账号；设计需联网，AI 使用用户已有的 ChatGPT/Claude/Grok 等账号。许可为 FSL-1.1-MIT，两年后转 MIT。
 
 ## 筛选速览
 
@@ -13,27 +13,27 @@ nurb 是面向 3D 打印等自制场景的桌面应用：用户用文字描述�
 | AI 角色 | `ai-native` | 本体是模型或模型工具 |
 | 许可风险 | `none` | NOASSERTION |
 | 部署形态 | `None` |  |
-| 模型依赖 | — | README 未给出锁定关系 |
+| 模型依赖 | locked-api |  |
 | 硬件要求 | — | 无带数字的原话,不猜 |
 | 安装摩擦 | `low` | 无编译、无系统依赖或容器化 |
 | 成熟度 | — | 结构信号不足 |
 
 ## 能力要点
 
-- 按用户拥有的工具输出对应格式：锯切清单 PDF、3D 打印机 3MF（内置 125 种打印机排版）、激光/CNC/Cricut SVG、切割服务 DXF
-- AI 由用户已有账号接入：ChatGPT、Claude、Antigravity、Cursor、Grok，免费 ChatGPT 账号即可
-- 每个部件以小程序在本地构建，Mac 上限制为只能访问自身项目、nurb 与系统字体/系统文件
-- 支持文字、照片、PDF、3D 扫描作为输入，尺寸缺失时由 AI 询问，保留每个版本
+- 按用户拥有的工具生成对应文件：切割清单 PDF、3MF、SVG、DXF
+- 支持输入照片、PDF 与 3D 扫描，尺寸缺失时 AI 主动询问
+- 内置 125 种打印机型号的打印床排版
+- 部件以本地小程序形式构建，Mac 上有沙箱限制
 
 ## 适用场景
 
-- 只有圆锯和电钻时生成胶合板长凳的切割清单
-- 为厨房香草架生成 14 件纯打印部件
-- 把台灯设计拆分为激光切割臂、3D 打印灯罩与外协钢盘
+- 只有圆锯和电钻时按切割清单做一件家具
+- 用激光切割机和 3D 打印机分工制作一盏台灯
+- 用 3D 打印机打印墙面种植器等家居件
 
 ## 场景标签
 
-`代码生成` · 领域:编码与开发
+ · 领域:创客/CAD 工具
 
 ## 证据(README 行号)
 
@@ -54,4 +54,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-24 · 置信度 high · 依据 README sha `502d5fd85872` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-27 · 置信度 high · 依据 README sha `6e981ab2d831` · [字段定义](../../DATASET.md)*

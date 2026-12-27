@@ -1,6 +1,6 @@
 # cahya-wirawan/rwkv-tokenizer
 
-⭐ 55 · Jupyter Notebook · Apache-2.0 · 推送 2026-07-26 · [GitHub](https://github.com/cahya-wirawan/rwkv-tokenizer) · [官网](https://github.com/cahya-wirawan/rwkv-tokenizer) · 个人维护
+⭐ 56 · Jupyter Notebook · Apache-2.0 · 推送 2026-07-26 · [GitHub](https://github.com/cahya-wirawan/rwkv-tokenizer) · [官网](https://github.com/cahya-wirawan/rwkv-tokenizer) · 个人维护
 
 **Rust 实现的 RWKV World 分词器，含 Python/WASM 绑定**
 

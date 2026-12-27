@@ -1,6 +1,6 @@
 # ValerioSpagnoli/Monocular-Visual-Inertial-MSCKF
 
-⭐ 21 · Python · GPL-3.0 · 推送 2026-11-22 · [GitHub](https://github.com/ValerioSpagnoli/Monocular-Visual-Inertial-MSCKF) · 个人维护
+⭐ 22 · Python · GPL-3.0 · 推送 2026-11-22 · [GitHub](https://github.com/ValerioSpagnoli/Monocular-Visual-Inertial-MSCKF) · 个人维护
 
 **单目视觉-惯性里程计 MSCKF 实现，实时位姿估计**
 

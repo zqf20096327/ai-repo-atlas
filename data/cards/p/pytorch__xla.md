@@ -1,6 +1,6 @@
 # pytorch/xla
 
-⭐ 2,812 · C++ · NOASSERTION · 推送 2026-10-20 · [GitHub](https://github.com/pytorch/xla) · [官网](https://pytorch.org/xla) · 组织维护
+⭐ 2,811 · C++ · NOASSERTION · 推送 2026-10-20 · [GitHub](https://github.com/pytorch/xla) · [官网](https://pytorch.org/xla) · 组织维护
 
 **让 PyTorch 在 XLA 设备（Google TPU）上运行的 Python 包**
 

@@ -1,6 +1,6 @@
 # xiaoran7/Osmat
 
-⭐ 4 · TypeScript · MIT · 推送 2026-12-26 · [GitHub](https://github.com/xiaoran7/Osmat) · 个人维护 · 中文 README
+⭐ 4 · TypeScript · MIT · 推送 2026-12-27 · [GitHub](https://github.com/xiaoran7/Osmat) · 个人维护 · 中文 README
 
 **在自有安卓/Windows/Web 设备上自托管运行的 AI agent 工作区**
 

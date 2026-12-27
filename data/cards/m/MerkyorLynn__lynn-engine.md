@@ -1,6 +1,6 @@
 # MerkyorLynn/lynn-engine
 
-⭐ 30 · Python · 推送 2026-06-08 · [GitHub](https://github.com/MerkyorLynn/lynn-engine) · 个人维护 · 中文 README
+⭐ 32 · Python · 推送 2026-06-08 · [GitHub](https://github.com/MerkyorLynn/lynn-engine) · 个人维护 · 中文 README
 
 **面向 NVIDIA Blackwell 的自研 LLM 推理引擎（已收口归档）**
 

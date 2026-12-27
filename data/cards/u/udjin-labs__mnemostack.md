@@ -1,6 +1,6 @@
 # udjin-labs/mnemostack
 
-⭐ 12 · Python · Apache-2.0 · 推送 2026-12-13 · [GitHub](https://github.com/udjin-labs/mnemostack) · 个人维护
+⭐ 12 · Python · Apache-2.0 · 推送 2026-12-27 · [GitHub](https://github.com/udjin-labs/mnemostack) · 个人维护
 
 **为 AI agent 提供持久化混合记忆与检索后端**
 

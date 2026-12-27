@@ -1,6 +1,6 @@
 # TseringYuu/potto
 
-⭐ 13 · Rust · MIT · 推送 2026-12-26 · [GitHub](https://github.com/TseringYuu/potto) · [官网](https://potto.aiware.store) · 个人维护
+⭐ 13 · Rust · MIT · 推送 2026-12-27 · [GitHub](https://github.com/TseringYuu/potto) · [官网](https://potto.aiware.store) · 个人维护
 
 **无 Node 依赖的跨平台应用构建器与运行时，面向 AI 代理工作流**
 

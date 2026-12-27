@@ -1,6 +1,6 @@
 # Limbo0x01/osm
 
-⭐ 138 · Go · MIT · 推送 2026-12-26 · [GitHub](https://github.com/Limbo0x01/osm) · 个人维护
+⭐ 149 · Go · MIT · 推送 2026-12-27 · [GitHub](https://github.com/Limbo0x01/osm) · 个人维护
 
 **终端里的开源漏洞赏金 AI agent：侦察、挖洞、取证**
 

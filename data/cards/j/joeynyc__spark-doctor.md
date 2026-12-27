@@ -1,6 +1,6 @@
 # joeynyc/spark-doctor
 
-⭐ 166 · Python · MIT · 推送 2026-12-26 · [GitHub](https://github.com/joeynyc/spark-doctor) · 个人维护
+⭐ 168 · Python · MIT · 推送 2026-12-26 · [GitHub](https://github.com/joeynyc/spark-doctor) · 个人维护
 
 **DGX Spark 本地诊断 CLI：定位 GPU/内存/Docker/推理后端问题**
 

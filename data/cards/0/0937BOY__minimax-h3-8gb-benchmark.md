@@ -1,6 +1,6 @@
 # 0937BOY/minimax-h3-8gb-benchmark
 
-⭐ 10 · Python · NOASSERTION · 推送 2026-11-11 · [GitHub](https://github.com/0937BOY/minimax-h3-8gb-benchmark) · 个人维护 · 中文 README
+⭐ 11 · Python · NOASSERTION · 推送 2026-11-11 · [GitHub](https://github.com/0937BOY/minimax-h3-8gb-benchmark) · 个人维护 · 中文 README
 
 **8GB 显存跑 MiniMax-H3 视频生成的基准测试报告与工作流**
 

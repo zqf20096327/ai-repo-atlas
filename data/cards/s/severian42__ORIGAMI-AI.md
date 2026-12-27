@@ -1,6 +1,6 @@
 # severian42/ORIGAMI-AI
 
-⭐ 3 · Python · MIT · 推送 2026-12-25 · [GitHub](https://github.com/severian42/ORIGAMI-AI) · [官网](https://pypi.org/project/origami-local/) · 个人维护
+⭐ 3 · Python · MIT · 推送 2026-12-27 · [GitHub](https://github.com/severian42/ORIGAMI-AI) · [官网](https://pypi.org/project/origami-local/) · 个人维护
 
 **本地 LLM 自训练工具：用已验证答案训练可回滚的 LoRA 适配器**
 

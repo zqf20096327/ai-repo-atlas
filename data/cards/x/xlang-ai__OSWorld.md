@@ -1,10 +1,10 @@
 # xlang-ai/OSWorld
 
-⭐ 3,339 · Python · Apache-2.0 · 推送 2026-12-22 · [GitHub](https://github.com/xlang-ai/OSWorld) · [官网](https://os-world.github.io) · 组织维护
+⭐ 3,341 · Python · Apache-2.0 · 推送 2026-12-27 · [GitHub](https://github.com/xlang-ai/OSWorld) · [官网](https://os-world.github.io) · 组织维护
 
-**多模态计算机操控 Agent 的基准测试环境**
+**为多模态 agent 提供真实计算机环境中的任务评测基准**
 
-OSWorld 提供一个用于评估多模态 Agent 在真实计算机环境中执行开放式任务的基准：以 Ubuntu/Windows 虚拟机作为被测桌面环境，Agent 通过截图、无障碍树等读取状态并以 PyAutoGUI 等方式执行动作，框架负责任务初始化、执行与结果核验。支持多种运行后端：VMware/VirtualBox、Docker（含 QEMU 容器）、Modal、Daytona、AWS 并行评估。以 Python 包 desktop-env 发布，附任务文件缓存预下载机制与按后端划分的安装指南。
+OSWorld 是一个面向多模态 agent 的基准与评测环境：在真实操作系统桌面（Ubuntu/Windows 虚拟机）中执行开放式任务，通过截图、右键操作、accessibility tree 等方式与 agent 交互并检查结果。环境以 Python 包 desktop-env 提供，Python ≥ 3.10。宿主平台支持 VMware/VirtualBox、Docker（QEMU 容器，建议 KVM）、Modal、Daytona、E2B 沙箱与 AWS 并行评测；Apple silicon 需 VMware Fusion 与 ARM Ubuntu guest，Windows 镜像仅 x86-64。提供任务文件缓存预下载机制。
 
 ## 筛选速览
 
@@ -20,26 +20,26 @@ OSWorld 提供一个用于评估多模态 Agent 在真实计算机环境中执�
 
 ## 能力要点
 
-- 提供 369 类真实计算机环境任务的多模态 Agent 基准（NeurIPS 2024）
-- 支持 VMware/VirtualBox、Docker、Modal、Daytona、AWS 多种运行后端
-- 提供 pip 包 desktop-env 与任务文件缓存预下载
-- AWS Host-Client 架构支持大规模并行评估
+- 在真实 OS 虚拟机中运行开放式任务并验证完成情况
+- 多运行时：VMware/VirtualBox、Docker(KVM)、Modal、Daytona、E2B、AWS 并行评测
+- 任务文件缓存可按 guest OS 预下载
+- 提供 paper、文档、数据与 Data Viewer
 
 ## 适用场景
 
-- 评测我的 GUI/多模态 Agent 在真实桌面任务上的完成率
-- 在 AWS 上并行跑大规模基准评估
-- 为计算机操控 Agent 研究复现论文结果
+- 评测我的多模态 agent 在真实桌面环境中的任务完成率
+- 在 AWS 上并行化加速大规模评测
+- 无图形界面的服务器上用 Docker 运行环境
 
 ## 场景标签
 
-`模型评测` · 领域:评测与运维
+`模型评测` `多模态` · 领域:评测与运维
 
 ## 证据(README 行号)
 
+> L29: - 2025-07-28: Introducing **OSWorld-Verified**! We have made major updates, fixed several issues reported by the co
 > L51: 1. First, clone this repository and `cd` into it. Then, install the dependencies listed in `requirements.txt`. It i
 > L100: Add the following arguments when initializing `DesktopEnv`:
-> L110: Modal runs OSWorld with VM Sandboxes. Install the SDK, get started and authenticate with `modal setup`, follow the
 
 ## 星数曲线
 
@@ -55,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-23 · 置信度 high · 依据 README sha `9af558dc72f6` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-27 · 置信度 high · 依据 README sha `df6f98c905b5` · [字段定义](../../DATASET.md)*

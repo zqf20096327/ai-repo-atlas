@@ -1,6 +1,6 @@
 # SentryPeer/SentryPeer
 
-⭐ 214 · C · NOASSERTION · 推送 2026-12-25 · [GitHub](https://github.com/SentryPeer/SentryPeer) · [官网](https://sentrypeer.org) · 个人维护
+⭐ 214 · C · NOASSERTION · 推送 2026-12-27 · [GitHub](https://github.com/SentryPeer/SentryPeer) · [官网](https://sentrypeer.org) · 个人维护
 
 **SIP 蜜罐欺诈检测工具：收集恶意 IP 与号码并 P2P 共享**
 

@@ -1,10 +1,10 @@
 # janosh/diagrams
 
-⭐ 724 · Typst · MIT · 推送 2026-12-25 · [GitHub](https://github.com/janosh/diagrams) · [官网](https://janosh.github.io/diagrams) · 个人维护
+⭐ 722 · Typst · MIT · 推送 2026-12-27 · [GitHub](https://github.com/janosh/diagrams) · [官网](https://janosh.github.io/diagrams) · 个人维护
 
-**科研人员的物理/化学/机器学习概念图集合**
+**物理/化学/机器学习概念的科学图表集合（139 幅 TikZ/CeTZ 源码）**
 
-收录 138 个科学概念示意图，覆盖物理、化学与机器学习主题（如 2D 卷积、自编码器、Bloch 球、DNA 双螺旋等），以 TikZ（LaTeX）与 CeTZ（Typst）源文件形式提供。配套网站 janosh.github.io/diagrams 支持搜索、排序、在 Overleaf 中打开及下载 PDF/SVG/PNG。社区可通过提交 .tex/.typ 文件及元数据 .yml 的 PR 参与贡献，并需在 citation.cff 中登记作者信息。
+收录 139 幅用 TikZ/LaTeX 与 CeTZ/Typst 编写的科学示意图，覆盖物理、化学与机器学习概念（如 2D 卷积、自编码器、Bloch 球、DNA 双螺旋等），每条目附元数据与引用信息。配套网站支持搜索、排序、在 Overleaf 打开及下载 PDF/SVG/PNG 格式图形。接受通过 PR 提交 `.tex`/`.typ` 源文件与对应 `.yml` 元数据文件，并要求贡献者登记到 `citation.cff`。
 
 ## 筛选速览
 
@@ -20,20 +20,19 @@
 
 ## 能力要点
 
-- 138 个图表，含 72 个 LaTeX/TikZ 与 138 个 Typst/CeTZ 版本
-- 网站支持搜索、排序、Overleaf 打开与 PDF/SVG/PNG 下载
-- 图表条目附创作者、原始来源与参考文献链接
-- 接受社区 PR 提交新图表
+- 139 幅图表同时提供 LaTeX(TikZ) 与 Typst(CeTZ) 源码
+- 配套网站支持搜索、排序、Overleaf 打开与 PDF/SVG/PNG 下载
+- 图表附引用/创作者/原始来源元数据并维护 citation.cff
 
 ## 适用场景
 
-- 为论文或课件查找物理/ML 概念示意图源码
-- 在 Overleaf 中复用 TikZ 图表
-- 按参考文献追溯图表出处
+- 为论文或报告查找可修改源码的科学示意图
+- 教学课件中复用物理/化学/ML 概念图
+- 为图表集合提交自己的 TikZ/CeTZ 作品
 
 ## 场景标签
 
-`科研工具` · 领域:学习与行业
+`精选清单` · 领域:学习与行业
 
 ## 证据(README 行号)
 
@@ -55,4 +54,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-26 · 置信度 high · 依据 README sha `2670e1c3aca7` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-27 · 置信度 high · 依据 README sha `a99087a32d12` · [字段定义](../../DATASET.md)*

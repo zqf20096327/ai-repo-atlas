@@ -1,6 +1,6 @@
 # xcoding1024/behavior3lua
 
-⭐ 144 · Lua · MIT · 推送 2026-08-20 · [GitHub](https://github.com/xcoding1024/behavior3lua) · 个人维护 · 中文 README
+⭐ 145 · Lua · MIT · 推送 2026-08-20 · [GitHub](https://github.com/xcoding1024/behavior3lua) · 个人维护 · 中文 README
 
 **面向游戏策划的 Lua 行为树框架**
 

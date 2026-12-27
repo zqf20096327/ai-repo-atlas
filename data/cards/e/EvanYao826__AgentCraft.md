@@ -1,6 +1,6 @@
 # EvanYao826/AgentCraft
 
-⭐ 38 · Python · Apache-2.0 · 推送 2026-05-20 · [GitHub](https://github.com/EvanYao826/AgentCraft) · 个人维护 · 中文 README
+⭐ 37 · Python · Apache-2.0 · 推送 2026-05-20 · [GitHub](https://github.com/EvanYao826/AgentCraft) · 个人维护 · 中文 README
 
 **多 Agent 协作 RAG 知识库全栈系统，兼作 Agent 架构学习项目**
 

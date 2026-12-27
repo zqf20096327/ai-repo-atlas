@@ -1,6 +1,6 @@
 # generalbots/generalbots
 
-⭐ 109 · Rust · MIT · 推送 2026-12-26 · [GitHub](https://github.com/generalbots/generalbots) · [官网](https://generalbots.org) · 组织维护 · 中文 README
+⭐ 109 · Rust · MIT · 推送 2026-12-27 · [GitHub](https://github.com/generalbots/generalbots) · [官网](https://generalbots.org) · 组织维护 · 中文 README
 
 **自托管多智能体平台：为团队编排 LLM 工作流与 80 个套件应用**
 

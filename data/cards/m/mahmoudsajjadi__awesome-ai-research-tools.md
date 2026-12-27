@@ -1,6 +1,6 @@
 # mahmoudsajjadi/awesome-ai-research-tools
 
-⭐ 10 · MIT · 推送 2026-12-25 · [GitHub](https://github.com/mahmoudsajjadi/awesome-ai-research-tools) · [官网](https://mahmoudsajjadi.github.io/awesome-ai-research-tools/) · 个人维护
+⭐ 10 · MIT · 推送 2026-12-27 · [GitHub](https://github.com/mahmoudsajjadi/awesome-ai-research-tools) · [官网](https://mahmoudsajjadi.github.io/awesome-ai-research-tools/) · 个人维护
 
 **科研人员的 AI 科研工具策展清单：文献、写作、复现**
 

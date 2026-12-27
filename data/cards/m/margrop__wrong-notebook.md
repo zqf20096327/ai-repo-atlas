@@ -1,6 +1,6 @@
 # margrop/wrong-notebook
 
-⭐ 1,092 · TypeScript · MIT · 推送 2026-12-26 · [GitHub](https://github.com/margrop/wrong-notebook) · [官网](https://www.ponynote.com) · 个人维护 · 中文 README
+⭐ 1,104 · TypeScript · MIT · 推送 2026-12-26 · [GitHub](https://github.com/margrop/wrong-notebook) · [官网](https://www.ponynote.com) · 个人维护 · 中文 README
 
 **给家长的错题本：拍照识题讲解、复习与组卷打印，可自托管**
 

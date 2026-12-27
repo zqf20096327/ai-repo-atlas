@@ -1,6 +1,6 @@
 # beautifulrem/forge-neo-remi
 
-⭐ 4,888 · Python · AGPL-3.0 · 推送 2026-12-24 · [GitHub](https://github.com/beautifulrem/forge-neo-remi) · 个人维护 · 中文 README
+⭐ 4,887 · Python · AGPL-3.0 · 推送 2026-12-24 · [GitHub](https://github.com/beautifulrem/forge-neo-remi) · 个人维护 · 中文 README
 
 **基于 Forge Neo 的 React 界面 AI 图像生成工作台**
 

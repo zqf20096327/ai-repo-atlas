@@ -1,6 +1,6 @@
 # designeraashish/orbui
 
-⭐ 3 · TypeScript · MIT · 推送 2026-12-21 · [GitHub](https://github.com/designeraashish/orbui) · [官网](https://orbui.dev) · 个人维护
+⭐ 4 · TypeScript · MIT · 推送 2026-12-21 · [GitHub](https://github.com/designeraashish/orbui) · [官网](https://orbui.dev) · 个人维护
 
 **面向 AI 界面的 25 个免费动画 React 组件库**
 

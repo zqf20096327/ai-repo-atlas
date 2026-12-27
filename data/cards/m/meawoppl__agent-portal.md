@@ -1,6 +1,6 @@
 # meawoppl/agent-portal
 
-⭐ 21 · Rust · 推送 2026-12-25 · [GitHub](https://github.com/meawoppl/agent-portal) · [官网](https://txcl.io) · 个人维护
+⭐ 21 · Rust · 推送 2026-12-26 · [GitHub](https://github.com/meawoppl/agent-portal) · [官网](https://txcl.io) · 个人维护
 
 **在自有电脑上运行编程 agent 并从任意浏览器接管会话的门户**
 

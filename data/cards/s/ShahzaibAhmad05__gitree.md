@@ -1,6 +1,6 @@
 # ShahzaibAhmad05/gitree
 
-⭐ 27 · Python · MIT · 推送 2026-02-15 · [GitHub](https://github.com/ShahzaibAhmad05/gitree) · [官网](https://pypi.org/project/gitree) · 个人维护
+⭐ 28 · Python · MIT · 推送 2026-02-15 · [GitHub](https://github.com/ShahzaibAhmad05/gitree) · [官网](https://pypi.org/project/gitree) · 个人维护
 
 **开发者的 ls 升级版：查看目录结构并复制代码作为 LLM 上下文**
 

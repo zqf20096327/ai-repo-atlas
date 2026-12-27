@@ -1,6 +1,6 @@
 # Noah4ever/ai-chat-speed-booster
 
-⭐ 104 · TypeScript · MIT · 推送 2026-05-20 · [GitHub](https://github.com/Noah4ever/ai-chat-speed-booster) · [官网](https://projects.thiering.org/ai-chat-speed-booster/) · 个人维护
+⭐ 103 · TypeScript · MIT · 推送 2026-05-20 · [GitHub](https://github.com/Noah4ever/ai-chat-speed-booster) · [官网](https://projects.thiering.org/ai-chat-speed-booster/) · 个人维护
 
 **浏览器扩展：让长 AI 对话只加载最近消息以保持流畅**
 

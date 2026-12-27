@@ -1,6 +1,6 @@
 # dodopayments/context-chat
 
-⭐ 12 · TypeScript · Apache-2.0 · 推送 2026-12-01 · [GitHub](https://github.com/dodopayments/context-chat) · [官网](https://contextmcp.ai) · 组织维护
+⭐ 13 · TypeScript · Apache-2.0 · 推送 2026-12-01 · [GitHub](https://github.com/dodopayments/context-chat) · [官网](https://contextmcp.ai) · 组织维护
 
 **可嵌入文档站的自托管 AI 问答组件，带引用与防滥用**
 

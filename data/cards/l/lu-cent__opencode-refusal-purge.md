@@ -1,6 +1,6 @@
 # lu-cent/opencode-refusal-purge
 
-⭐ 6 · TypeScript · MIT · 推送 2026-12-26 · [GitHub](https://github.com/lu-cent/opencode-refusal-purge) · 个人维护 · 中文 README
+⭐ 7 · TypeScript · MIT · 推送 2026-12-26 · [GitHub](https://github.com/lu-cent/opencode-refusal-purge) · 个人维护 · 中文 README
 
 **OpenCode V2 插件：清洗拒绝话术并注入工作契约**
 

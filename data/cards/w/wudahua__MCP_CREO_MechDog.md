@@ -1,6 +1,6 @@
 # wudahua/MCP_CREO_MechDog
 
-⭐ 96 · C · MIT · 推送 2026-12-26 · [GitHub](https://github.com/wudahua/MCP_CREO_MechDog) · 组织维护 · 中文 README
+⭐ 99 · C · MIT · 推送 2026-12-27 · [GitHub](https://github.com/wudahua/MCP_CREO_MechDog) · 组织维护 · 中文 README
 
 **给机械工程师的 MCP 服务：让 AI 客户端直接在 Creo 里参数化建模**
 

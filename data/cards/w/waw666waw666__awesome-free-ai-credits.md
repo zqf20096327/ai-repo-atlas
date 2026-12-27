@@ -1,6 +1,6 @@
 # waw666waw666/awesome-free-ai-credits
 
-⭐ 27 · Apache-2.0 · 推送 2026-12-11 · [GitHub](https://github.com/waw666waw666/awesome-free-ai-credits) · 个人维护 · 中文 README
+⭐ 28 · Apache-2.0 · 推送 2026-12-11 · [GitHub](https://github.com/waw666waw666/awesome-free-ai-credits) · 个人维护 · 中文 README
 
 **给开发者与 AI 应用配搜索等免费 API 额度的实测清单**
 

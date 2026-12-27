@@ -1,6 +1,6 @@
 # butttons/dora
 
-⭐ 111 · MIT · 推送 2026-12-26 · [GitHub](https://github.com/butttons/dora) · [官网](https://dora-cli.dev) · 个人维护
+⭐ 112 · MIT · 推送 2026-12-26 · [GitHub](https://github.com/butttons/dora) · [官网](https://dora-cli.dev) · 个人维护
 
 **帮 AI 编码代理导航代码库的图查询 CLI，替代 grep/find**
 

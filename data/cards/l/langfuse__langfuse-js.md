@@ -1,6 +1,6 @@
 # langfuse/langfuse-js
 
-⭐ 186 · TypeScript · MIT · 推送 2026-12-25 · [GitHub](https://github.com/langfuse/langfuse-js) · [官网](https://langfuse.com/docs/observability/sdk/overview) · 组织维护
+⭐ 186 · TypeScript · MIT · 推送 2026-12-27 · [GitHub](https://github.com/langfuse/langfuse-js) · [官网](https://langfuse.com/docs/observability/sdk/overview) · 组织维护
 
 **Langfuse 官方 JS/TS SDK 单仓库：接入 LLM 可观测平台**
 

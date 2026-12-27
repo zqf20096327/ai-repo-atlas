@@ -1,6 +1,6 @@
 # ldbumble/taskuary
 
-⭐ 160 · Python · MIT · 推送 2026-12-26 · [GitHub](https://github.com/ldbumble/taskuary) · [官网](https://taskuary.com) · 组织维护 · 中文 README
+⭐ 160 · Python · MIT · 推送 2026-12-27 · [GitHub](https://github.com/ldbumble/taskuary) · [官网](https://taskuary.com) · 组织维护 · 中文 README
 
 **把邮件/聊天/工单合并为任务列表并由 AI 代理代办、人工审批的工具**
 

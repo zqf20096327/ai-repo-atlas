@@ -1,6 +1,6 @@
 # j5tv9nfzhn-hue/artex-armament
 
-⭐ 10 · Python · AGPL-3.0 · 推送 2026-12-25 · [GitHub](https://github.com/j5tv9nfzhn-hue/artex-armament) · 个人维护 · 中文 README
+⭐ 10 · PLpgSQL · AGPL-3.0 · 推送 2026-12-27 · [GitHub](https://github.com/j5tv9nfzhn-hue/artex-armament) · 个人维护 · 中文 README
 
 **给 ARTEX agent 加装的红队渗透技能武装包**
 

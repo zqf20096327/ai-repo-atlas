@@ -1,6 +1,6 @@
 # doomL/langchain-langgraph-tutorial
 
-⭐ 112 · Jupyter Notebook · 推送 2026-11-20 · [GitHub](https://github.com/doomL/langchain-langgraph-tutorial) · 个人维护
+⭐ 114 · Jupyter Notebook · 推送 2026-11-20 · [GitHub](https://github.com/doomL/langchain-langgraph-tutorial) · 个人维护
 
 **LangChain/LangGraph/LangSmith 中文外的28篇上手教程集，配 Groq 模型**
 

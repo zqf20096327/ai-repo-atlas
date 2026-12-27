@@ -1,6 +1,6 @@
 # echoVic/risso
 
-⭐ 493 · Rust · MIT · 推送 2026-12-24 · [GitHub](https://github.com/echoVic/risso) · [官网](https://rissoagent.dev/) · 组织维护
+⭐ 493 · Rust · MIT · 推送 2026-12-27 · [GitHub](https://github.com/echoVic/risso) · [官网](https://rissoagent.dev/) · 组织维护
 
 **面向终端开发者的 DeepSeek 原生终端编码 Agent**
 

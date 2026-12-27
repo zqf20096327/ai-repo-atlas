@@ -1,6 +1,6 @@
 # modelscope/AgentJet
 
-⭐ 247 · Python · Apache-2.0 · 推送 2026-08-25 · [GitHub](https://github.com/modelscope/AgentJet) · [官网](https://modelscope.github.io/AgentJet/) · 组织维护 · 中文 README
+⭐ 248 · Python · Apache-2.0 · 推送 2026-08-25 · [GitHub](https://github.com/modelscope/AgentJet) · [官网](https://modelscope.github.io/AgentJet/) · 组织维护 · 中文 README
 
 **面向 LLM agent 的强化学习微调训练框架，支持分布式 Swarm 训练**
 

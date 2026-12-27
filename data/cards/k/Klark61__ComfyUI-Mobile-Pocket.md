@@ -1,6 +1,6 @@
 # Klark61/ComfyUI-Mobile-Pocket
 
-⭐ 16 · JavaScript · MIT · 推送 2026-10-24 · [GitHub](https://github.com/Klark61/ComfyUI-Mobile-Pocket) · 个人维护
+⭐ 17 · JavaScript · MIT · 推送 2026-10-24 · [GitHub](https://github.com/Klark61/ComfyUI-Mobile-Pocket) · 个人维护
 
 **手机上使用 ComfyUI 的移动端界面（Android/iOS）**
 

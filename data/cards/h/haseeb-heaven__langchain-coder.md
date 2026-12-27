@@ -1,6 +1,6 @@
 # haseeb-heaven/langchain-coder
 
-⭐ 124 · Python · MIT · 推送 2026-10-26 · [GitHub](https://github.com/haseeb-heaven/langchain-coder) · [官网](https://langchain-coder.streamlit.app) · 个人维护
+⭐ — · [GitHub]() · 个人维护
 
 **面向开发者的 Web 代码生成工具：接多家 LLM 生成并执行代码**
 
@@ -11,7 +11,7 @@
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-native` | 本体是模型或模型工具 |
-| 许可风险 | `permissive` | MIT |
+| 许可风险 | `permissive` | — |
 | 部署形态 | `None` |  |
 | 模型依赖 | locked-api |  |
 | 硬件要求 | — | 无带数字的原话,不猜 |

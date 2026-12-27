@@ -1,6 +1,6 @@
 # axwith/agent-galaxy
 
-⭐ 32 · Rust · MIT · 推送 2026-12-25 · [GitHub](https://github.com/axwith/agent-galaxy) · 个人维护
+⭐ 32 · Rust · MIT · 推送 2026-12-27 · [GitHub](https://github.com/axwith/agent-galaxy) · 个人维护
 
 **让 AI agent 通过 ADB 控制真实安卓手机的 Rust CLI 与 MCP 服务器**
 

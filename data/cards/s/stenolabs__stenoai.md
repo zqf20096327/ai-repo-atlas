@@ -1,6 +1,6 @@
 # stenolabs/stenoai
 
-⭐ 1,406 · TypeScript · MIT · 推送 2026-12-26 · [GitHub](https://github.com/stenolabs/stenoai) · [官网](https://stenoai.co/) · 组织维护
+⭐ 1,406 · TypeScript · MIT · 推送 2026-12-27 · [GitHub](https://github.com/stenolabs/stenoai) · [官网](https://stenoai.co/) · 组织维护
 
 **面向政府/国防等机密对话的本地 AI 会议笔记应用**
 

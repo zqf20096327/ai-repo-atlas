@@ -1,10 +1,10 @@
 # google/cameratrapai
 
-⭐ 602 · Python · Apache-2.0 · 推送 2026-12-26 · [GitHub](https://github.com/google/cameratrapai) · 组织维护
+⭐ 603 · Python · Apache-2.0 · 推送 2026-12-27 · [GitHub](https://github.com/google/cameratrapai) · 组织维护
 
-**野生动物相机陷阱图像的物种识别模型级联（Google）**
+**谷歌开源的红外相机图像野生动物物种识别模型级联**
 
-Google 发布的相机陷阱（红外触发相机）图像野生动物分类模型组合：先由 MegaDetector 检测动物、人类与车辆，再由基于 EfficientNet V2 M 训练的 SpeciesNet 分类器将目标归入 2000+ 标签（物种、更高阶元与 blank/vehicle 等非动物类），训练数据超过 6500 万张、覆盖多种地理区域。以 Python 包发布，支持 run_model 一键运行或分步运行检测器/分类器/集成三阶段，支持按 ISO 国家码做地理过滤与分类学 rollup，输出 JSON 格式并可转换为 MegaDetector 格式导入 Timelapse 等审阅工具。该级联也被 Wildlife Insights 平台采用。
+SpeciesNet 由检测与分类两级模型级联组成：先用 MegaDetector 检测相机陷阱图像中的动物/人/车辆，再用基于 EfficientNet V2 M、在 65M+ 图像上训练的分类器输出 2000+ 标签（物种、高级阶元、空白/车辆），含地理围栏过滤与分类学归并机制。提供 Python 包与命令行脚本，模型权重可从 Kaggle 直接下载，支持离线断点续跑，是 Wildlife Insights 平台的识别后端。
 
 ## 筛选速览
 
@@ -20,17 +20,16 @@ Google 发布的相机陷阱（红外触发相机）图像野生动物分类模�
 
 ## 能力要点
 
-- 检测器+分类器两级级联，2000+ 物种及非动物标签
-- 6500 万张地理多样化图像训练，支持国家/州级地理过滤
-- 自动下载模型权重，支持断点续跑与分步运行
-- JSON 输出可转 MegaDetector 格式，兼容 Timelapse 等工具
+- 检测器+分类器两阶段级联，输出 2000+ 标签
+- 支持按国家/州代码做地理围栏预测过滤
+- run_model 自动下载权重并支持中断后续跑
+- 输出 JSON，可转换为 MegaDetector/Timelapse 兼容格式
 
 ## 适用场景
 
-- 批量自动分类红外相机拍摄的野生动物图像
-- 为保护区野生动物监测节省人工审图时间
-- 按所在国家/地区过滤不合理的物种预测
-- 离线环境下通过 Kaggle 直接下载权重使用
+- 批量识别红外触发相机采集的野生动物图像
+- 在 Wildlife Insights / Animl 等平台外本地处理相机陷阱数据
+- 按地理区域过滤物种预测以减少误判
 
 ## 场景标签
 
@@ -38,7 +37,6 @@ Google 发布的相机陷阱（红外触发相机）图像野生动物分类模�
 
 ## 证据(README 行号)
 
-> L3: An ensemble of AI models for classifying wildlife in camera trap images.
 > L11: This repository hosts code for running a cascade of two AI models: (1) an object detector that finds objects of int
 > L15: The species classifier (SpeciesNet) was trained at Google using a large dataset of camera trap images and an Effici
 
@@ -56,4 +54,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-27 · 置信度 high · 依据 README sha `ff1772170968` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-27 · 置信度 high · 依据 README sha `c0558b8a59bc` · [字段定义](../../DATASET.md)*

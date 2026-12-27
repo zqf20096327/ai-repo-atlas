@@ -1,6 +1,6 @@
 # kouhxp/fftext
 
-⭐ 26 · Python · Apache-2.0 · 推送 2026-06-15 · [GitHub](https://github.com/kouhxp/fftext) · 个人维护
+⭐ 27 · Python · Apache-2.0 · 推送 2026-06-15 · [GitHub](https://github.com/kouhxp/fftext) · 个人维护
 
 **CPU 本地跑小模型，一句话总结/解释/事实核查/翻译任意文本**
 

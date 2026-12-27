@@ -1,6 +1,6 @@
 # evilstar2016/skill-doctor
 
-⭐ 16 · TypeScript · MIT · 推送 2026-12-25 · [GitHub](https://github.com/evilstar2016/skill-doctor) · [官网](https://www.npmjs.com/package/@evilstar2025/skill-doctor) · 个人维护 · 中文 README
+⭐ 16 · TypeScript · MIT · 推送 2026-12-27 · [GitHub](https://github.com/evilstar2016/skill-doctor) · [官网](https://www.npmjs.com/package/@evilstar2025/skill-doctor) · 个人维护 · 中文 README
 
 **本地 CLI 工具：审计 AI agent 技能的冲突、重复与上下文成本**
 

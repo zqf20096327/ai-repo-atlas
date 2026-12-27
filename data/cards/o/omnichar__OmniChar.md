@@ -1,6 +1,6 @@
 # omnichar/OmniChar
 
-⭐ 637 · Python · GPL-3.0 · 推送 2026-12-26 · [GitHub](https://github.com/omnichar/OmniChar) · [官网](https://www.omnichar.org) · 个人维护
+⭐ 640 · Python · GPL-3.0 · 推送 2026-12-27 · [GitHub](https://github.com/omnichar/OmniChar) · [官网](https://www.omnichar.org) · 个人维护
 
 **给图像/视频创作者的角色一致性 LoRA 训练与生成工作台**
 

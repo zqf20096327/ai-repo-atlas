@@ -1,6 +1,6 @@
 # zhaopeizhao41-ops/optiforge
 
-⭐ 10 · Python · MIT · 推送 2026-12-23 · [GitHub](https://github.com/zhaopeizhao41-ops/optiforge) · 个人维护 · 中文 README
+⭐ 11 · Python · MIT · 推送 2026-12-23 · [GitHub](https://github.com/zhaopeizhao41-ops/optiforge) · 个人维护 · 中文 README
 
 **光学工程师的 AI 原生光学设计工作室与 Zemax MCP 工具服务器**
 

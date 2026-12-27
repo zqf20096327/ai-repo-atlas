@@ -1,10 +1,10 @@
 # shanliuling/dsh-image-gen
 
-⭐ 2,234 · TypeScript · Apache-2.0 · 推送 2026-12-26 · [GitHub](https://github.com/shanliuling/dsh-image-gen) · [官网](https://github.com/shanliuling/dsh-image-gen#readme) · 个人维护 · 中文 README
+⭐ 2,239 · TypeScript · Apache-2.0 · 推送 2026-12-27 · [GitHub](https://github.com/shanliuling/dsh-image-gen) · [官网](https://github.com/shanliuling/dsh-image-gen#readme) · 个人维护 · 中文 README
 
-**DeepSeek Harness 对话内生图插件：批量生成、草图编辑、多模型对比**
+**把 DeepSeek Harness 变成对话内图像/视频生成工作台的插件**
 
-dsh-image-gen 是 DeepSeek Harness 的图像生成插件，让对话中的 Agent 具备文生图、图生图、局部编辑与批量出图能力。核心机制包括：Agent 自动规划并逐张执行批量生成（单次最多 10 张，失败自动重跑）、读取画布选区实现圈选改图与草图转成图、从内置 500+ Prompt 灵感库检索并套用风格模板、并发调用多个 Provider 做横向对比。支持 Gemini、OpenAI、Seedream、DashScope、Grok Imagine、GLM-Image 及本地 ComfyUI，订阅账号登录可免 API Key。无限画布基于 tldraw，HTTPS 域名部署需配置 License Key；运行需 DeepSeek Harness 与 Node.js 指定版本。
+DeepSeek Harness 的 DSH 插件，在对话内提供图像与视频生成：一句话批量生成组图、圈选局部重绘、无限画布分镜编排短片并导出 MP4，内置 1500+ 提示词配方、图库与多模型同屏对比工作台。支持订阅账号免 API Key 登录或填 Key 接入，可由 Agent 读取接口文档自动生成新中转配置并实测连通。安装依赖 Node.js 22.19+/24，以 pnpm 命令装进 DeepSeek Harness 项目。
 
 ## 筛选速览
 
@@ -20,27 +20,27 @@ dsh-image-gen 是 DeepSeek Harness 的图像生成插件，让对话中的 Agent
 
 ## 能力要点
 
-- 对话批量生图：Agent 规划一组 Prompt，单次最多 10 张，失败单张自动重跑
-- AI 画布：读取草图与圈选区域做局部重绘，擦除区外像素与原图逐字节一致
-- 内置 500+ Prompt 灵感库与角色制作面板，Agent 自动检索套用
-- 支持 10 类 Provider 与本地 ComfyUI 多工作流，订阅账号免 Key 生图
+- 对话内批量生图（单条消息最多 10 张）与文生/图生视频
+- 无限画布分镜编排：铺分镜、波次出片、Agent 审片、导出 MP4
+- 11 路图像 + 6 路视频引擎接入，含免 Key 订阅登录与本地 ComfyUI
+- 内置 1500+ 灵感配方与角色卡、图库按工作区隔离
 
 ## 适用场景
 
-- 给文章或笔记一次性配一整套统一风格的插图
-- 在画布上圈出图片局部，用对话完成修改与迭代
-- 用本地 ComfyUI 工作流在对话里跑私有化绘图
-- 同一 Prompt 并发调用多个模型对比出图效果
+- 在对话里一句话批量生成风格统一的配图
+- 圈选草图局部重绘、GIF 逐帧精修
+- 画布上编排多镜头短片并一键导出
+- 同一提示词并发跑多个模型对比择优
 
 ## 场景标签
 
-`图像生成` · 领域:内容生成
+`图像生成` `视频生成` · 领域:内容生成
 
 ## 证据(README 行号)
 
-> L36: `dsh-image-gen` 是 DeepSeek Harness 的原生图像创作插件。它不是在对话框里塞一个生图按钮，而是让 **Agent 本身学会画图**：它能一次规划并生成一整组图，能看懂你在画布上的涂鸦和圈选，能自己去
-> L40: 支持：Gemini · OpenAI / Compatible · Seedream · DashScope · Grok Imagine · GLM-Image · 本地 ComfyUI
-> L96: 环境要求：DeepSeek Harness 稳定版本，Node.js `^22.19.0` 或 `>= 24.0.0`。
+> L1: dsh-image-gen：把 DeepSeek Harness 变成全能 AI 视觉创作工作台
+> L22: pnpm dsh plugin --profile web add dsh-image-gen@latest
+> L46: - 🖼️ **对话即画室，图、动图、视频直接出**：一句话批量生成最多 **10 张**风格统一组图（单张失败不拖累整组），也能直接在对话里文生 / 图生视频与分镜规划；内置 **1500+ 灵感配方与角色制作**，还有 **St
 
 ## 星数曲线
 
@@ -56,4 +56,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-26 · 置信度 high · 依据 README sha `0285f391981d` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-27 · 置信度 high · 依据 README sha `09334405c00a` · [字段定义](../../DATASET.md)*

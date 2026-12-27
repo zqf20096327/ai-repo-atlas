@@ -1,6 +1,6 @@
 # google/budoux
 
-⭐ 1,827 · Python · Apache-2.0 · 推送 2026-12-25 · [GitHub](https://github.com/google/budoux) · [官网](https://google.github.io/budoux/) · 个人维护
+⭐ 1,827 · Python · Apache-2.0 · 推送 2026-12-27 · [GitHub](https://github.com/google/budoux) · [官网](https://google.github.io/budoux/) · 个人维护
 
 **为网页排版提供小型 ML 日文/中文/泰语断句的库**
 

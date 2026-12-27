@@ -1,10 +1,10 @@
 # vllm-project/vllm-ascend
 
-⭐ 3,596 · Python · Apache-2.0 · 推送 2026-12-26 · [GitHub](https://github.com/vllm-project/vllm-ascend) · [官网](https://docs.vllm.ai/projects/ascend) · 组织维护 · 中文 README
+⭐ 3,597 · Python · Apache-2.0 · 推送 2026-12-27 · [GitHub](https://github.com/vllm-project/vllm-ascend) · [官网](https://docs.vllm.ai/projects/ascend) · 组织维护 · 中文 README
 
-**让 vLLM 在华为昇腾 NPU 上运行的社区硬件插件**
+**在华为昇腾 NPU 上运行 vLLM 的社区硬件插件**
 
-vllm-ascend 是 vLLM 社区官方仓库下维护的硬件插件，遵循 Hardware Pluggable RFC 提供可插拔硬件接口，将昇腾 NPU 与 vLLM 的集成解耦。通过该插件，Transformer、MoE、Embedding 及多模态 LLM 可在昇腾 NPU 上运行。运行要求 Linux、Python 3.12、CANN、TorchNPU 与对应版本的 vLLM，支持 Atlas 800I A2/A3、Atlas 300I Duo 等硬件；版本与 vLLM 主版本对应发布，社区维护 main 与 releases 分支并提供每周例会。
+vLLM Ascend 是由社区维护的 vLLM 硬件插件，遵循 vLLM 的 Hardware Pluggable RFC，通过硬件可插拔接口解耦昇腾 NPU 与 vLLM 的集成。用户安装本插件并搭配对应版本的 vLLM、CANN、TorchNPU 后，可在 Atlas 系列 NPU 上运行 Transformer、MoE、Embedding 及多模态等开源模型。README 提供版本发布记录、支持矩阵链接、分支维护策略与每周例会信息；快速开始指向官方 QuickStart/Installation 文档。
 
 ## 筛选速览
 
@@ -20,16 +20,16 @@ vllm-ascend 是 vLLM 社区官方仓库下维护的硬件插件，遵循 Hardwar
 
 ## 能力要点
 
-- 实现 vLLM Hardware Pluggable RFC 的可插拔硬件接口
-- 支持 Transformer、MoE、Embedding、多模态 LLM 在昇腾 NPU 运行
-- 与 vLLM 主版本对应的发布与分支维护策略
-- 提供 DeepWiki 知识库与博客记录工程实践
+- 实现 vLLM Hardware Pluggable 接口，解耦昇腾 NPU 集成
+- 支持 Transformer、MoE、Embedding、多模态 LLM 在昇腾 NPU 上运行
+- 提供 main 与 releases/vX.Y.Z 分支并配套 Ascend CI 质量监控
+- 附 DeepWiki 知识库与 Blog 工程实践文章
 
 ## 适用场景
 
-- 在华为昇腾 NPU 上部署和推理大模型
-- 在昇腾环境运行 vLLM 的模型服务
-- 参与 vLLM 昇腾后端适配的二次开发
+- 在华为 Atlas 800I/950 系列等昇腾硬件上部署 vLLM 推理服务
+- 在昇腾 NPU 上运行 MoE 与多模态等开源大模型
+- 参与 vLLM 昇腾后端的开发与二次开发
 
 ## 场景标签
 
@@ -54,4 +54,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-23 · 置信度 high · 依据 README sha `51c8a8e9ca63` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-27 · 置信度 high · 依据 README sha `13930c8b7d6d` · [字段定义](../../DATASET.md)*

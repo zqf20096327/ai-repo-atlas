@@ -1,6 +1,6 @@
 # SachekDenis/SpinorMind
 
-⭐ 38 · C++ · MIT · 推送 2026-12-26 · [GitHub](https://github.com/SachekDenis/SpinorMind) · 个人维护
+⭐ 43 · C++ · MIT · 推送 2026-12-26 · [GitHub](https://github.com/SachekDenis/SpinorMind) · 个人维护
 
 **本地 LLM 推理引擎：以物理机制降低 35B MoE 长上下文内存占用**
 

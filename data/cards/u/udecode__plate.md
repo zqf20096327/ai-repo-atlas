@@ -1,10 +1,10 @@
 # udecode/plate
 
-⭐ 16,748 · TypeScript · NOASSERTION · 推送 2026-12-26 · [GitHub](https://github.com/udecode/plate) · [官网](https://platejs.org) · 组织维护 · 中文 README
+⭐ 16,749 · TypeScript · NOASSERTION · 推送 2026-12-27 · [GitHub](https://github.com/udecode/plate) · [官网](https://platejs.org) · 组织维护 · 中文 README
 
-**面向 React 开发者的富文本编辑器框架，含 AI 插件**
+**为 React/前端开发者提供含 AI 与协作功能的富文本编辑器 SDK**
 
-Plate 是基于 Slate 的 React 富文本编辑器框架，主题标签覆盖 wysiwyg、shadcn/ui、TypeScript 与 MCP。开发者通过 shadcn CLI 从模板创建项目，或使用编辑器 starters：包括带 AI 能力的 @plate/editor-ai starter，以及纯 MIT 的基础编辑器 starters。新功能发布于 platejs@beta（beta.platejs.org），platejs@latest 为 v53 稳定线，仅接受安全修复与依赖更新。另有付费的 Plate Space, Paper & Agent (Pro) 方案提供后端。仓库提供中文文档与 Discord 中文频道。
+基于 TypeScript 的文档编辑器 SDK，以零依赖的 platejs 核心包加子路径模块组织：headless 插件核心、React 19 与原生 DOM 渲染、分页排版、修订与评论、本地优先离线同步（IndexedDB/OPFS/SQLite oplog）、Markdown/HTML/DOCX 编解码，以及 platejs/ai 提供选区上下文、草稿提案、流式编辑与编辑器 agent 工具。通过 shadcn CLI 将可复制 UI 组件加入应用。安装用 npm，模板项目用 shadcn create 生成；Pro/Business 版提供额外商业起步套件。
 
 ## 筛选速览
 
@@ -25,25 +25,25 @@ Plate 是基于 Slate 的 React 富文本编辑器框架，主题标签覆盖 wy
 
 ## 能力要点
 
-- 基于 Slate 的 React 富文本编辑器框架，兼容 shadcn/ui
-- 提供 AI 编辑器 starter（@plate/editor-ai）与 MCP 相关能力
-- 双版本线：platejs@beta 承载新功能，platejs@latest (v53) 仅安全修复
-- 提供中文文档、中文贡献指南与 Discord 中文频道
+- platejs/ai 提供选区上下文、草稿提案、流式编辑与 agent 工具
+- 零根依赖的 headless 插件核心，支持浏览器/React/服务端/edge 运行时
+- 本地优先离线同步（IndexedDB/OPFS/SQLite）与实时多人协作
+- Markdown/HTML/DOCX 双向转换与分页排版
 
 ## 适用场景
 
-- 在 React 项目中搭建所见即所得富文本编辑器
-- 基于 AI 编辑器 starter 构建带 AI 功能的编辑应用
-- 用 shadcn CLI 从模板快速创建编辑器项目
+- 在 React 应用中嵌入带 AI 写作辅助的富文本编辑器
+- 构建需要多人协作与修订评论的文档产品
+- 在浏览器离线场景下同步与编辑文档
 
 ## 场景标签
 
- · 领域:前端开发工具/编辑器组件
+`AI 写作` · 领域:内容生成
 
 ## 证据(README 行号)
 
-> L18: |AI editor starter (`@plate/editor-ai`)|✅|✅|✅||
-> L29: `platejs@latest` is v53, built from the `main` branch. `main` takes only security fixes, dependency updates and pul
+> L3:  The document editor SDK with collaboration, AI, and shadcn/ui.
+> L24: - **AI workflows:** Selection context, draft proposals, streaming edits, and editor agent tools in `platejs/ai`.
 
 ## 星数曲线
 
@@ -59,4 +59,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-20 · 置信度 high · 依据 README sha `4fe7cb07a233` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-27 · 置信度 high · 依据 README sha `085cb8f18d27` · [字段定义](../../DATASET.md)*

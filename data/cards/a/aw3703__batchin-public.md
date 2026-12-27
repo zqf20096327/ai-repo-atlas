@@ -1,6 +1,6 @@
 # aw3703/batchin-public
 
-⭐ 73 · Python · Apache-2.0 · 推送 2026-12-23 · [GitHub](https://github.com/aw3703/batchin-public) · [官网](https://batchin.tech) · 个人维护
+⭐ 73 · Python · Apache-2.0 · 推送 2026-12-26 · [GitHub](https://github.com/aw3703/batchin-public) · [官网](https://batchin.tech) · 个人维护
 
 **面向开源模型调用方的 OpenAI/Anthropic 兼容 API 网关**
 

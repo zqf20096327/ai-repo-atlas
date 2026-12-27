@@ -1,6 +1,6 @@
 # jhuus/HawkEars
 
-⭐ 18 · Python · MIT · 推送 2026-12-25 · [GitHub](https://github.com/jhuus/HawkEars) · 组织维护
+⭐ 18 · Python · MIT · 推送 2026-12-27 · [GitHub](https://github.com/jhuus/HawkEars) · 组织维护
 
 **从音频录音中检测并识别鸟类等动物声音的分析工具**
 

@@ -1,6 +1,6 @@
 # iTroy0/Keyhole
 
-⭐ 42 · Rust · Apache-2.0 · 推送 2026-12-26 · [GitHub](https://github.com/iTroy0/Keyhole) · 个人维护
+⭐ 50 · Rust · Apache-2.0 · 推送 2026-12-27 · [GitHub](https://github.com/iTroy0/Keyhole) · 个人维护
 
 **在显卡显存放不下的本地 MoE 模型上做快速推理的引擎与应用**
 

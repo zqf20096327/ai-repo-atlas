@@ -1,6 +1,6 @@
 # samosa-ai-com/Gotcha
 
-⭐ 34 · Kotlin · NOASSERTION · 推送 2026-12-20 · [GitHub](https://github.com/samosa-ai-com/Gotcha) · [官网](https://samosa-ai.com/gotcha) · 组织维护
+⭐ 34 · Kotlin · NOASSERTION · 推送 2026-12-27 · [GitHub](https://github.com/samosa-ai-com/Gotcha) · [官网](https://samosa-ai.com/gotcha) · 组织维护
 
 **Android 全离端 AI 副驾驶：自然语言转为真实设备操作**
 

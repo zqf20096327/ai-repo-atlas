@@ -1,6 +1,6 @@
 # EzkielynaGroup/prompt-umkm-indonesia
 
-⭐ 6 · Python · CC-BY-4.0 · 推送 2026-12-12 · [GitHub](https://github.com/EzkielynaGroup/prompt-umkm-indonesia) · [官网](https://ezkielyna.com/open-source) · 个人维护
+⭐ — · [GitHub]() · 个人维护
 
 **面向印尼小企业与开发者的45条印尼语即用 AI 提示词合集**
 
@@ -11,7 +11,7 @@
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-knowledge` | 知识聚合/清单类 |
-| 许可风险 | `viral` | CC-BY-4.0 |
+| 许可风险 | `viral` | — |
 | 部署形态 | `None` |  |
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |

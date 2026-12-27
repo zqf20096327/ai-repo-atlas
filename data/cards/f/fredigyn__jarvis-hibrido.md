@@ -1,6 +1,6 @@
 # fredigyn/jarvis-hibrido
 
-⭐ 3 · HTML · MIT · 推送 2026-12-26 · [GitHub](https://github.com/fredigyn/jarvis-hibrido) · [官网](https://www.youtube.com/watch?v=SsvOAn8pQsQ) · 个人维护
+⭐ 3 · JavaScript · MIT · 推送 2026-12-27 · [GitHub](https://github.com/fredigyn/jarvis-hibrido) · [官网](https://www.youtube.com/watch?v=SsvOAn8pQsQ) · 个人维护
 
 **Windows 免费语音助手：浮动头像对话并操作电脑**
 

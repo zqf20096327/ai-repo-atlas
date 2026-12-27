@@ -1,6 +1,6 @@
 # mowangniu340-eng/guanxing-agent
 
-⭐ 7 · TypeScript · NOASSERTION · 推送 2026-12-25 · [GitHub](https://github.com/mowangniu340-eng/guanxing-agent) · [官网](https://guanxing.damengmeng.us.ci) · 个人维护 · 中文 README
+⭐ 8 · TypeScript · NOASSERTION · 推送 2026-12-27 · [GitHub](https://github.com/mowangniu340-eng/guanxing-agent) · [官网](https://guanxing.damengmeng.us.ci) · 个人维护 · 中文 README
 
 **紫微斗数 AI 命理 Agent：确定性排盘+知识图谱溯源解读**
 

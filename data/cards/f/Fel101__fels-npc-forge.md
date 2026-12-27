@@ -1,6 +1,6 @@
 # Fel101/fels-npc-forge
 
-⭐ 4 · Python · MIT · 推送 2026-12-25 · [GitHub](https://github.com/Fel101/fels-npc-forge) · [官网](https://fel101.github.io/#npc-forge) · 个人维护
+⭐ 4 · Python · MIT · 推送 2026-12-27 · [GitHub](https://github.com/Fel101/fels-npc-forge) · [官网](https://fel101.github.io/#npc-forge) · 个人维护
 
 **本地游戏 NPC 角色生成器：从一句话到立绘、行走图、3D 模型与语音**
 

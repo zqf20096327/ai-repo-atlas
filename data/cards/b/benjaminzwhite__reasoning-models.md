@@ -1,6 +1,6 @@
 # benjaminzwhite/reasoning-models
 
-⭐ 30 · 推送 2026-12-25 · [GitHub](https://github.com/benjaminzwhite/reasoning-models) · 个人维护
+⭐ 30 · 推送 2026-12-26 · [GitHub](https://github.com/benjaminzwhite/reasoning-models) · 个人维护
 
 **推理模型论文阅读清单：整理 RL 训练与测试时扩展文献**
 

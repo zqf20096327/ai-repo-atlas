@@ -1,6 +1,6 @@
 # Anil-matcha/awesome-uncensored-llms
 
-⭐ 22 · NOASSERTION · 推送 2026-11-24 · [GitHub](https://github.com/Anil-matcha/awesome-uncensored-llms) · 个人维护
+⭐ 23 · NOASSERTION · 推送 2026-11-24 · [GitHub](https://github.com/Anil-matcha/awesome-uncensored-llms) · 个人维护
 
 **低拒答/去审查 LLM 模型的溯源编目清单**
 

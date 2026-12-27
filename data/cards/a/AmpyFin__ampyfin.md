@@ -1,6 +1,6 @@
 # AmpyFin/ampyfin
 
-⭐ 429 · Python · MIT · 推送 2026-08-06 · [GitHub](https://github.com/AmpyFin/ampyfin) · 组织维护
+⭐ 430 · Python · MIT · 推送 2026-08-06 · [GitHub](https://github.com/AmpyFin/ampyfin) · 组织维护
 
 **面向 NASDAQ-100 的集成学习量化交易系统：训练、回测到实盘**
 

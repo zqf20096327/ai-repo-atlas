@@ -1,10 +1,10 @@
 # Javis603/token-monitor
 
-⭐ 4,996 · JavaScript · MIT · 推送 2026-12-26 · [GitHub](https://github.com/Javis603/token-monitor) · [官网](http://javis-ai.com/token-monitor/) · 个人维护 · 中文 README
+⭐ 5,030 · JavaScript · MIT · 推送 2026-12-27 · [GitHub](https://github.com/Javis603/token-monitor) · [官网](http://javis-ai.com/token-monitor/) · 个人维护 · 中文 README
 
-**跨设备同步的 AI 编码工具 token 用量与额度监控桌面应用**
+**跟踪 59+ AI 编程工具 token 用量、费用与限额的多设备桌面应用**
 
-读取本机 59+ 种 AI 编码工具的本地日志与数据库（如 ~/.claude/projects/、~/.codex/），汇总 token 用量、成本、AI Tool Limits 与会话明细，按工具/设备/模型/会话/项目拆分展示。单设备本地运行无需服务器；多设备通过 hub（内置、Node CLI 或 Cloudflare Worker）以 Server-Sent Events 同步。提供菜单栏、刘海面板、屏幕边缘浮条、macOS 原生小组件等界面形式，并带 CLI 与实验性插件 API。以 MIT 许可发布，通过 Homebrew Cask 或 GitHub Releases 安装。
+本地优先的桌面应用，读取本机上各 AI 编程工具的本地日志与会话文件，实时汇总 token 用量、费用、限额与 session 明细，并可通过 hub（自托管 Worker/Node CLI/iCloud）在多设备间近实时同步。数据呈现为主窗口、MacBook 刘海面板、菜单栏、屏幕边缘停靠条、悬浮气泡与 macOS 原生小组件等多种形态，支持按工具、模型、项目、设备、会话拆分统计、缓存命中明细、多币种费用、CSV/JSON 导出与插件扩展。提供 macOS/Windows/Linux 安装包及 npm CLI。
 
 ## 筛选速览
 
@@ -20,27 +20,26 @@
 
 ## 能力要点
 
-- 读取 59+ 种 AI 编码工具的本地日志，无需登录采集数据
-- hub + SSE 实现多设备近实时用量同步，支持自托管后端
-- 提供 headless agent，可上报服务器/SSH/WSL 环境的用量
-- 支持多账户额度检测、Codex 账户一键切换与 14 天额度历史
+- 覆盖 59+ AI 编程工具的用量、限额与会话明细读取
+- 多设备实时同步：自托管 hub、Node CLI hub 或 Cloudflare Worker
+- 多种呈现形态：刘海面板、Edge Dock、菜单栏、悬浮气泡、原生小组件
+- 本地优先、隐私声明：提示词与源码不上传，支持 CSV/JSON 导出
 
 ## 适用场景
 
-- 在多台电脑上同步查看各家 AI 编码工具的 token 消耗和额度
-- 按项目或模型统计 AI 编码成本并导出 CSV/JSON
-- 在菜单栏或刘海实时盯紧各账户配额剩余和重置时间
-- 保留被工具清理掉的旧会话用量历史做长期趋势分析
+- 在多台机器上统一查看各 AI 编程工具的 token 消耗与费用
+- 监控多个账号的额度窗口与重置时间
+- 按项目、模型或会话统计和归档用量历史
 
 ## 场景标签
 
-`LLM 可观测性` · 领域:评测与运维
+ · 领域:开发者工具/用量监控
 
 ## 证据(README 行号)
 
 > L21: A desktop app that shows live token usage and AI Tool Limits across 59+ AI coding tools — Claude Code, Codex, Curso
-> L176: - **Self-hosted sync backend** — in-widget hub, Node CLI hub, or Cloudflare Worker
-> L208: |Claude|Claude|`~/.claude/projects/`, `~/.claude/transcripts/`|✅|✅|✅|
+> L130: Most usage monitors are useful on the machine they run on. Token Monitor is built for multi-device work: each devi
+> L178: - **Self-hosted sync backend** — in-widget hub, Node CLI hub, or Cloudflare Worker
 
 ## 星数曲线
 
@@ -56,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-26 · 置信度 high · 依据 README sha `8136fa2c3b06` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-27 · 置信度 high · 依据 README sha `fb7861611c81` · [字段定义](../../DATASET.md)*

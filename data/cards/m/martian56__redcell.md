@@ -1,6 +1,6 @@
 # martian56/redcell
 
-⭐ 540 · Python · MIT · 推送 2026-12-26 · [GitHub](https://github.com/martian56/redcell) · 个人维护
+⭐ 545 · Python · MIT · 推送 2026-12-27 · [GitHub](https://github.com/martian56/redcell) · 个人维护
 
 **给授权安全测试者：LLM agent 团队在 Kali 容器中端到端执行渗透测试并出报告**
 

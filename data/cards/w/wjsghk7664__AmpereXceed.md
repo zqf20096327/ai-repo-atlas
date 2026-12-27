@@ -1,6 +1,6 @@
 # wjsghk7664/AmpereXceed
 
-⭐ 18 · Cuda · MIT · 推送 2026-12-26 · [GitHub](https://github.com/wjsghk7664/AmpereXceed) · [官网](https://wjsghk7664.github.io/CUDAXceed/) · 个人维护
+⭐ 18 · Cuda · MIT · 推送 2026-12-27 · [GitHub](https://github.com/wjsghk7664/AmpereXceed) · [官网](https://wjsghk7664.github.io/CUDAXceed/) · 个人维护
 
 **面向 NVIDIA Ampere GPU 的 C++/CUDA LLM 推理引擎**
 

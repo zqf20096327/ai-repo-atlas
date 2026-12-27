@@ -1,6 +1,6 @@
 # LumenJSN/Aris
 
-⭐ 127 · Swift · Apache-2.0 · 推送 2026-12-25 · [GitHub](https://github.com/LumenJSN/Aris) · [官网](https://arismac.app) · 个人维护
+⭐ 128 · Swift · Apache-2.0 · 推送 2026-12-25 · [GitHub](https://github.com/LumenJSN/Aris) · [官网](https://arismac.app) · 个人维护
 
 **驻留 MacBook 刘海区的免费 AI 桌面 agent，语音/文字操控应用**
 

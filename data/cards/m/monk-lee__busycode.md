@@ -1,6 +1,6 @@
 # monk-lee/busycode
 
-⭐ 16 · TypeScript · MIT · 推送 2026-09-01 · [GitHub](https://github.com/monk-lee/busycode) · [官网](https://busycode.monklabs.dev/) · 个人维护
+⭐ 16 · TypeScript · MIT · 推送 2026-12-27 · [GitHub](https://github.com/monk-lee/busycode) · [官网](https://busycode.monklabs.dev/) · 个人维护
 
 **让屏幕看起来像 AI 编码代理在工作的终端模拟器**
 

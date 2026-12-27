@@ -1,6 +1,6 @@
 # orailnoor/orchard
 
-⭐ 15 · Swift · MIT · 推送 2026-11-28 · [GitHub](https://github.com/orailnoor/orchard) · 个人维护
+⭐ 15 · Swift · MIT · 推送 2026-12-27 · [GitHub](https://github.com/orailnoor/orchard) · 个人维护
 
 **把一个 LLM 跨 Mac/iPhone/iPad 组成单系统运行**
 

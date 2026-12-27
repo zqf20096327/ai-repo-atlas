@@ -1,6 +1,6 @@
 # MHKhan50/fracatlas-fracture-benchmark
 
-⭐ 7 · Python · MIT · 推送 2026-12-20 · [GitHub](https://github.com/MHKhan50/fracatlas-fracture-benchmark) · 个人维护
+⭐ 9 · Python · MIT · 推送 2026-12-20 · [GitHub](https://github.com/MHKhan50/fracatlas-fracture-benchmark) · 个人维护
 
 **面向研究者的 FracAtlas X 光骨折分类与定位基准**
 

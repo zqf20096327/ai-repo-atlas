@@ -1,6 +1,6 @@
 # neokrasav4ik/aibrush
 
-⭐ 189 · Python · AGPL-3.0 · 推送 2026-12-20 · [GitHub](https://github.com/neokrasav4ik/aibrush) · 个人维护 · 中文 README
+⭐ 190 · Python · AGPL-3.0 · 推送 2026-12-20 · [GitHub](https://github.com/neokrasav4ik/aibrush) · 个人维护 · 中文 README
 
 **供 AI 模型用 Python 逐笔作画的油画引擎**
 

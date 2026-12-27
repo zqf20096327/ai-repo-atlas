@@ -1,6 +1,6 @@
 # Dekasiy/SillyTavern-LoreCacheFix
 
-⭐ 4 · JavaScript · MIT · 推送 2026-12-20 · [GitHub](https://github.com/Dekasiy/SillyTavern-LoreCacheFix) · 个人维护
+⭐ 5 · JavaScript · MIT · 推送 2026-12-20 · [GitHub](https://github.com/Dekasiy/SillyTavern-LoreCacheFix) · 个人维护
 
 **SillyTavern 扩展：稳定 lorebook 顺序以复用本地模型提示缓存**
 

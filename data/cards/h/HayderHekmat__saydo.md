@@ -1,6 +1,6 @@
 # HayderHekmat/saydo
 
-⭐ 5 · Rust · Apache-2.0 · 推送 2026-12-26 · [GitHub](https://github.com/HayderHekmat/saydo) · [官网](https://hayderhekmat.github.io/saydo/) · 个人维护
+⭐ 5 · Rust · Apache-2.0 · 推送 2026-12-27 · [GitHub](https://github.com/HayderHekmat/saydo) · [官网](https://hayderhekmat.github.io/saydo/) · 个人维护
 
 **本地 Rust 单二进制 AI agent 团队编排器，带审批与审计**
 

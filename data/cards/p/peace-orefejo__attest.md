@@ -1,6 +1,6 @@
 # peace-orefejo/attest
 
-⭐ 20 · Python · Apache-2.0 · 推送 2026-12-06 · [GitHub](https://github.com/peace-orefejo/attest) · [官网](https://pypi.org/project/agent-attest/) · 个人维护
+⭐ 20 · Python · Apache-2.0 · 推送 2026-12-27 · [GitHub](https://github.com/peace-orefejo/attest) · [官网](https://pypi.org/project/agent-attest/) · 个人维护
 
 **给 AI Agent 评测库：逐条核验回答是否有工具证据支撑**
 

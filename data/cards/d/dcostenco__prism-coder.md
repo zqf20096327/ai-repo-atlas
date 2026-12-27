@@ -1,6 +1,6 @@
 # dcostenco/prism-coder
 
-⭐ 156 · TypeScript · Apache-2.0 · 推送 2026-12-25 · [GitHub](https://github.com/dcostenco/prism-coder) · [官网](https://synalux.ai/prism-mcp) · 组织维护
+⭐ 156 · TypeScript · Apache-2.0 · 推送 2026-12-27 · [GitHub](https://github.com/dcostenco/prism-coder) · [官网](https://synalux.ai/prism-mcp) · 组织维护
 
 **给 AI 编码 agent 提供跨会话持久记忆的本地优先 MCP 服务器**
 

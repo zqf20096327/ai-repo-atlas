@@ -1,6 +1,6 @@
 # lucidrains/ema-pytorch
 
-⭐ 661 · Python · MIT · 推送 2026-12-25 · [GitHub](https://github.com/lucidrains/ema-pytorch) · 个人维护
+⭐ 662 · Python · MIT · 推送 2026-12-25 · [GitHub](https://github.com/lucidrains/ema-pytorch) · 个人维护
 
 **PyTorch 模型指数移动平均（EMA）追踪库**
 

@@ -1,6 +1,6 @@
 # databendlabs/databend
 
-⭐ 9,541 · Rust · Apache-2.0 · 推送 2026-12-26 · [GitHub](https://github.com/databendlabs/databend) · [官网](https://docs.databend.com) · 组织维护
+⭐ 9,543 · Rust · Apache-2.0 · 推送 2026-12-27 · [GitHub](https://github.com/databendlabs/databend) · [官网](https://docs.databend.com) · 组织维护
 
 **面向 AI Agent 与 BI 的云原生湖仓，统一分析、搜索与 AI**
 

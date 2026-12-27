@@ -1,6 +1,6 @@
 # Jgracier/ClikCode
 
-⭐ 10 · TypeScript · MIT · 推送 2026-12-25 · [GitHub](https://github.com/Jgracier/ClikCode) · [官网](https://github.com/Jgracier/ClikCode) · 个人维护
+⭐ 10 · TypeScript · MIT · 推送 2026-12-26 · [GitHub](https://github.com/Jgracier/ClikCode) · [官网](https://github.com/Jgracier/ClikCode) · 个人维护
 
 **为开发者在终端/VS Code 中统一管理多个 AI 编码工具的 harness**
 

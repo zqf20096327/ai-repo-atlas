@@ -1,6 +1,6 @@
 # fischerf/aar
 
-⭐ 41 · Python · Apache-2.0 · 推送 2026-12-23 · [GitHub](https://github.com/fischerf/aar) · [官网](https://fischerf.github.io/aar/) · 个人维护
+⭐ 41 · Python · Apache-2.0 · 推送 2026-12-26 · [GitHub](https://github.com/fischerf/aar) · [官网](https://fischerf.github.io/aar/) · 个人维护
 
 **面向开发者的可插拔编码 Agent 框架，支持多模型接入与沙箱执行**
 

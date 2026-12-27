@@ -1,6 +1,6 @@
 # stlin256/DSH-Harmony
 
-⭐ 29 · TypeScript · AGPL-3.0 · 推送 2026-12-17 · [GitHub](https://github.com/stlin256/DSH-Harmony) · [官网](https://stlin256.github.io/DSH-Harmony/) · 个人维护 · 中文 README
+⭐ 29 · TypeScript · AGPL-3.0 · 推送 2026-12-27 · [GitHub](https://github.com/stlin256/DSH-Harmony) · 个人维护 · 中文 README
 
 **给鸿蒙用户提供 DeepSeek Harness 的原生移动客户端**
 

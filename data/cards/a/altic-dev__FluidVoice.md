@@ -1,10 +1,10 @@
 # altic-dev/FluidVoice
 
-⭐ 13,820 · Swift · GPL-3.0 · 推送 2026-12-26 · [GitHub](https://github.com/altic-dev/FluidVoice) · [官网](https://www.fluidvoice.com) · 组织维护
+⭐ 13,840 · Swift · GPL-3.0 · 推送 2026-12-27 · [GitHub](https://github.com/altic-dev/FluidVoice) · [官网](https://www.fluidvoice.com) · 组织维护
 
-**macOS 本地语音听写应用：设备端转录与本地文本清理**
+**macOS 离线语音输入应用：本地转写+AI 润色**
 
-开源（GPLv3）的 macOS 听写应用，将语音在本地转为文本并可选做本地 AI 清理（去口头语、格式化列表、按应用应用写作风格），另提供 FluidMeet 会议记录、Command Mode 语音控制、Edit Mode 改写等功能。转录模型包括 Fluid Speech Pro/Mini/Pico 及 Nemotron、Parakeet、Qwen3 ASR、Whisper 等，多数要求 Apple Silicon；Intel Mac 可用 Whisper 与 Apple Speech。首次下载模型后可离线运行，也可接入用户自选的云 AI 提供商。iPhone/Windows/Linux/Android 有不同阶段的 beta。
+macOS 语音转文字应用（GPLv3，macOS 15+），在任何 App 中按全局热键进行语音输入，全程离线运行：内置 Fluid Speech、Parakeet、Qwen3 ASR、Whisper 等本地语音模型负责识别，Fluid 1.1 本地模型可选执行去除填充词、列表格式化、按 App 应用写作风格的文本清理；另提供免机器人的本地会议转写（说话人标注、摘要、导出）与 fluidvoice CLI 供编码代理读取会议记录。可选接入 OpenAI/Groq 等云端 API。Intel Mac 仅支持 Whisper 与 Apple Speech。
 
 ## 筛选速览
 
@@ -12,8 +12,8 @@
 |---|---|---|
 | AI 角色 | `ai-native` | 本体是模型或模型工具 |
 | 许可风险 | `viral` | GPL-3.0 |
-| 部署形态 | `None` |  |
-| 模型依赖 | — | README 未给出锁定关系 |
+| 部署形态 | `desktop` | 安装包/桌面程序 |
+| 模型依赖 | locked-api |  |
 | 硬件要求 | — | 无带数字的原话,不猜 |
 | 安装摩擦 | `medium` | 含编译或系统依赖之一 |
 | 成熟度 | — | 结构信号不足 |
@@ -24,16 +24,16 @@
 
 ## 能力要点
 
-- 本地两步流程：Fluid Speech 转录 + Fluid 1.1 本地文本清理，无需云账号或 API key
-- 支持多种本地语音模型（Fluid Speech、Nemotron、Parakeet、Qwen3 ASR、Whisper 等）
-- FluidMeet 会议本地录制、转录、说话人标注，并可导出 Markdown/文本/JSON
-- 提供 fluidvoice CLI，供 Claude Code 等本地工具读取会议转录
+- 100% 本地语音转文字，支持 Fluid Speech/Parakeet/Qwen3 ASR/Whisper 等 8 类模型
+- 本地 Fluid Intelligence 模型做文本清理，无需 API key
+- FluidMeet 本地会议转写：说话人标注、摘要、Markdown/JSON 导出
+- 语音命令模式控制 Mac，及供 Claude Code 等读取的本地 CLI/API
 
 ## 适用场景
 
-- 在不联网的情况下把语音口述转为格式化文本并插入任意应用
-- 本地录制并转录会议，按说话人生成带时间戳的记录
-- 用语音控制 Mac 启动应用、运行快捷指令等系统操作
+- 在任何 Mac 应用中用语音输入并自动润色文字
+- 离线录制并转写会议，生成带说话人的摘要
+- 为编码代理提供本地会议记录查询接口
 
 ## 场景标签
 
@@ -41,9 +41,8 @@
 
 ## 证据(README 行号)
 
-> L12: **Free, private dictation that runs on your device.** Speak into the apps you already use, clean up your words loca
-> L70: Two separate steps, both available locally:
-> L72: 1. **Fluid Speech** turns your audio into text. Choose Pro for accuracy, Mini for a smaller download, or Pico for t
+> L12: **Free, open-source, offline voice-to-text dictation and local meeting transcription for macOS.** Dictate into any 
+> L50: - **100% Local Speech-to-Text** — Run Fluid Speech, Nemotron Speech 3.5, Parakeet, Qwen3 ASR, Cohere Transcribe, Ap
 
 ## 星数曲线
 
@@ -59,4 +58,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-22 · 置信度 high · 依据 README sha `26aab6ef7437` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-27 · 置信度 high · 依据 README sha `082ac60a5176` · [字段定义](../../DATASET.md)*

@@ -1,6 +1,6 @@
 # SeekStorm/SeekStorm
 
-⭐ 1,947 · Rust · Apache-2.0 · 推送 2026-12-23 · [GitHub](https://github.com/SeekStorm/SeekStorm) · [官网](https://seekstorm.com) · 个人维护
+⭐ 1,946 · Rust · Apache-2.0 · 推送 2026-12-27 · [GitHub](https://github.com/SeekStorm/SeekStorm) · [官网](https://seekstorm.com) · 个人维护
 
 **Rust 混合搜索引擎：词法+向量检索的库/多租户服务器**
 

@@ -1,6 +1,6 @@
 # QubridAI-Inc/qubrid-cookbook
 
-⭐ 10 · Python · MIT · 推送 2026-12-26 · [GitHub](https://github.com/QubridAI-Inc/qubrid-cookbook) · [官网](https://www.qubrid.com/docs) · 组织维护
+⭐ 10 · Python · MIT · 推送 2026-12-27 · [GitHub](https://github.com/QubridAI-Inc/qubrid-cookbook) · [官网](https://www.qubrid.com/docs) · 组织维护
 
 **面向开发者的 OpenAI 兼容 API 调用示例集，附每日模型价格**
 

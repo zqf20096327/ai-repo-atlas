@@ -1,6 +1,6 @@
 # camthink-ai/NeoMind
 
-⭐ 71 · Rust · Apache-2.0 · 推送 2026-12-25 · [GitHub](https://github.com/camthink-ai/NeoMind) · [官网](https://www.camthink.ai/product/neomind/) · 组织维护 · 中文 README
+⭐ 72 · Rust · Apache-2.0 · 推送 2026-12-25 · [GitHub](https://github.com/camthink-ai/NeoMind) · [官网](https://www.camthink.ai/product/neomind/) · 组织维护 · 中文 README
 
 **在自有边缘硬件上离线运行 AI Agent 的 IoT 平台**
 

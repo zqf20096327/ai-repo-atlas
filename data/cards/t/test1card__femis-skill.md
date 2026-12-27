@@ -1,6 +1,6 @@
 # test1card/femis-skill
 
-⭐ 37 · Python · Apache-2.0 · 推送 2026-12-26 · [GitHub](https://github.com/test1card/femis-skill) · [官网](https://github.com/test1card/femis-skill) · 个人维护
+⭐ 39 · Python · Apache-2.0 · 推送 2026-12-27 · [GitHub](https://github.com/test1card/femis-skill) · [官网](https://github.com/test1card/femis-skill) · 个人维护
 
 **面向工程师与 AI agent 的 FEM/CAE 治理 playbook 技能包**
 

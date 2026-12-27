@@ -1,6 +1,6 @@
 # jaylfc/taosmd
 
-⭐ 89 · Python · AGPL-3.0 · 推送 2026-12-26 · [GitHub](https://github.com/jaylfc/taosmd) · 个人维护
+⭐ 90 · Python · AGPL-3.0 · 推送 2026-12-26 · [GitHub](https://github.com/jaylfc/taosmd) · 个人维护
 
 **本地离线运行的 AI agent 长期记忆系统（8GB RAM 即可）**
 

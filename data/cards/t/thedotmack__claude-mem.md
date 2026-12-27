@@ -1,10 +1,10 @@
 # thedotmack/claude-mem
 
-⭐ 124,224 · TypeScript · Apache-2.0 · 推送 2026-12-26 · [GitHub](https://github.com/thedotmack/claude-mem) · [官网](https://claude-mem.ai) · 个人维护 · 中文 README
+⭐ 124,314 · TypeScript · Apache-2.0 · 推送 2026-12-27 · [GitHub](https://github.com/thedotmack/claude-mem) · [官网](https://claude-mem.ai) · 个人维护
 
-**为编码 Agent 提供跨会话持久记忆的插件**
+**为编程 agent 提供跨会话持久记忆的插件/服务**
 
-Claude-Mem 在用户运行编码 Agent 时由一个伴生 agent 记录会话中的操作，将观察结果压缩后存入本地 ~/.claude-mem，并在后续会话开始时注入相关上下文索引、按需拉取细节。支持 Claude Code、Codex、Cursor、OpenCode、OpenClaw 等 13+ 个 agent 宿主；Copilot CLI、Goose、Roo Code、Warp、Zed、Amp 仅提供记忆搜索、不记录会话。通过 npx 安装器或 Claude Code 插件市场接入，本地 worker 运行，另提供 cmem.ai 托管 MCP 端点与 30 天云同步试用。
+在用户使用的编码 agent 旁边运行一个记录型 agent：会话期间持续记录观察，用 AI 压缩后存入本地 ~/.claude-mem，下次会话注入相关上下文。支持通过 npx 安装器同时接入 13+ 个 agent（Claude Code、Codex、OpenCode 等），另提供本地 stdio 与 cmem.ai 托管的 MCP 服务供任意 MCP 客户端接入；部分客户端仅支持记忆搜索、不记录会话。云同步为 30 天试用后 $12/月的付费功能，遥测与自动更新可用环境变量关闭。
 
 ## 筛选速览
 
@@ -27,16 +27,16 @@ Claude-Mem 在用户运行编码 Agent 时由一个伴生 agent 记录会话中�
 
 ## 能力要点
 
-- 伴生 agent 记录会话并压缩为观察记录，注入后续会话
-- 通过 npx claude-mem install 自动发现并配置本机多个 agent
-- 提供本地 stdio 与 cmem.ai 托管两种 MCP 服务器接入方式
-- OpenClaw Lite 插件为零依赖实现，附评测数据
+- 旁路记录 agent 捕获会话并 AI 压缩，下次会话注入上下文索引
+- 一个 npx 安装器发现并接入机器上多个 agent（Claude Code/Codex/OpenCode 等 13+）
+- 提供本地 stdio MCP 服务器与 cmem.ai 托管 MCP 端点两种接入方式
+- 数据默认存本地 ~/.claude-mem，云同步与遥测均为可选
 
 ## 适用场景
 
-- 让编码 Agent 在新会话保留上次的修复与决策记录
-- 在多个 agent 宿主之间共享同一份记忆
-- 通过 MCP 客户端接入本地或托管记忆服务
+- 让 Claude Code 等编程 agent 在新会话延续之前会话的工作记忆
+- 通过 MCP 在任意客户端共享同一份 agent 记忆
+- 多设备间同步 agent 记忆（云同步）
 
 ## 场景标签
 
@@ -44,7 +44,7 @@ Claude-Mem 在用户运行编码 Agent 时由一个伴生 agent 记录会话中�
 
 ## 证据(README 行号)
 
-> L103:  Every new session, your agent starts from zero. It re-reads the same files, re-asks the same questions, and walks
+> L46:  Your coding agent forgets everything between sessions. Claude-Mem remembers for it.
 > L105:  Claude-Mem runs a second agent beside it that takes notes while it works. The next session starts with a short in
 > L215: Coming from another agent, workflow tool, or SDK? Every integration below talks to the same Claude-Mem memory — ei
 
@@ -62,4 +62,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-26 · 置信度 high · 依据 README sha `cfade344c5d1` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-27 · 置信度 high · 依据 README sha `6153d1fa8d53` · [字段定义](../../DATASET.md)*

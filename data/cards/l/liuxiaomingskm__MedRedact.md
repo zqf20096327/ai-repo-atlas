@@ -1,6 +1,6 @@
 # liuxiaomingskm/MedRedact
 
-⭐ 243 · JavaScript · MIT · 推送 2026-11-22 · [GitHub](https://github.com/liuxiaomingskm/MedRedact) · 个人维护
+⭐ 242 · JavaScript · MIT · 推送 2026-11-22 · [GitHub](https://github.com/liuxiaomingskm/MedRedact) · 个人维护
 
 **给临床笔记在浏览器内做 HIPAA Safe Harbor 脱敏再一键还原**
 

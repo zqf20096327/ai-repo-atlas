@@ -1,6 +1,6 @@
 # modelscope/ms-swift
 
-⭐ 16,371 · Python · Apache-2.0 · 推送 2026-12-26 · [GitHub](https://github.com/modelscope/ms-swift) · [官网](https://modelscope.github.io/ms-swift-space/en/) · 组织维护 · 中文 README
+⭐ 16,375 · Python · Apache-2.0 · 推送 2026-12-27 · [GitHub](https://github.com/modelscope/ms-swift) · [官网](https://modelscope.github.io/ms-swift-space/en/) · 组织维护 · 中文 README
 
 **ModelScope 的 LLM 训练框架：微调与后训练千余种模型**
 

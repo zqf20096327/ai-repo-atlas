@@ -1,10 +1,10 @@
 # kaushikb11/awesome-llm-agents
 
-⭐ 1,642 · Python · CC0-1.0 · 推送 2026-12-20 · [GitHub](https://github.com/kaushikb11/awesome-llm-agents) · 个人维护
+⭐ 1,643 · Python · CC0-1.0 · 推送 2026-12-27 · [GitHub](https://github.com/kaushikb11/awesome-llm-agents) · 个人维护
 
-**为构建 LLM agents 的开发者整理的开源框架清单**
+**LLM agent 框架与工具的策展清单，每周刷新指标**
 
-按类别组织的开源 LLM agent 框架、运行时与工具清单，条目存于 data/frameworks/ 并由其生成 README，指标每周刷新。收录核心框架、多智能体编排、CLI agent 工具、低代码构建器、检索与数据、记忆与上下文、基础设施、安全评测、领域专用及研究类项目，并为每条列出 Stars、语言、许可与更新时间；另设 Inactive 分区标注已归档或长期未更新的项目。清单以 CC0 1.0 发布，收录通过 CONTRIBUTING.md 提交。
+面向构建 LLM agents 的开发者收录开源框架、运行时与工具，按核心框架、多智能体编排、CLI agent harness、低代码构建器、检索与数据、记忆、基础设施、安全评测、领域 agent、研究实验等分类组织，每条含 Stars、语言、许可证与更新时间。指标每周刷新，条目数据存于 data/frameworks/，README 由其生成，收录建议走 CONTRIBUTING.md。另有 Inactive 区保留已归档项目供查阅。
 
 ## 筛选速览
 
@@ -20,16 +20,16 @@
 
 ## 能力要点
 
-- 按 10 个类别组织条目，每条附 Stars/语言/许可/更新时间
-- 指标每周刷新，README 由 data/frameworks/ 数据生成
-- Inactive 分区标注归档或 12 个月以上未更新的项目
-- 以 CC0 1.0 许可发布
+- 按 10+ 主题分类收录 agent 框架与工具
+- 每条目含 Stars/语言/许可证/更新时间，指标每周刷新
+- 标注 archived 与长期无更新的 Inactive 区
+- README 由 data/frameworks/ 数据文件生成，支持社区提交
 
 ## 适用场景
 
-- 选型时查找构建 LLM agent 应用的开源框架
-- 了解各 agent 框架的许可、语言与维护活跃状态
-- 按记忆、安全评测、多智能体编排等子领域浏览生态项目
+- 为 LLM agent 项目选型框架时对比各条目的活跃度与许可证
+- 查找特定类别工具（记忆、评测、编排）的开源选项
+- 了解某框架是否已归档或停止维护
 
 ## 场景标签
 
@@ -38,6 +38,7 @@
 ## 证据(README 行号)
 
 > L3: A curated list of open-source frameworks, runtimes and tooling for building LLM
+> L6: To suggest a project, see CONTRIBUTING.md — entries live in
 > L13: |Project|Stars|Language|License|Updated|Description|
 
 ## 星数曲线
@@ -54,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-21 · 置信度 high · 依据 README sha `266dd6dbe291` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-27 · 置信度 high · 依据 README sha `54e1a190293f` · [字段定义](../../DATASET.md)*

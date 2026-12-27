@@ -1,6 +1,6 @@
 # patrick-tssn/Awesome-Colorful-LLM
 
-⭐ 132 · MIT · 推送 2026-12-05 · [GitHub](https://github.com/patrick-tssn/Awesome-Colorful-LLM) · 个人维护
+⭐ 132 · MIT · 推送 2026-12-26 · [GitHub](https://github.com/patrick-tssn/Awesome-Colorful-LLM) · 个人维护
 
 **面向研究者的 LLM 多模态研究论文与资源策展清单**
 

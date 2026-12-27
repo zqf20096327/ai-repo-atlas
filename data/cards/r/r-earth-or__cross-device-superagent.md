@@ -1,6 +1,6 @@
 # r-earth-or/cross-device-superagent
 
-⭐ 5 · TypeScript · Apache-2.0 · 推送 2026-12-25 · [GitHub](https://github.com/r-earth-or/cross-device-superagent) · 个人维护 · 中文 README
+⭐ 5 · TypeScript · Apache-2.0 · 推送 2026-12-27 · [GitHub](https://github.com/r-earth-or/cross-device-superagent) · 个人维护 · 中文 README
 
 **自托管中心：一句话跨设备调度 Claude Code 与 Codex 会话**
 

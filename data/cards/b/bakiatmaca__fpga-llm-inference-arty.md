@@ -1,6 +1,6 @@
 # bakiatmaca/fpga-llm-inference-arty
 
-⭐ 32 · VHDL · MIT · 推送 2026-12-22 · [GitHub](https://github.com/bakiatmaca/fpga-llm-inference-arty) · 个人维护
+⭐ 33 · VHDL · MIT · 推送 2026-12-22 · [GitHub](https://github.com/bakiatmaca/fpga-llm-inference-arty) · 个人维护
 
 **在无硬核 CPU 的 FPGA 上运行 LLM 推理的运行时**
 

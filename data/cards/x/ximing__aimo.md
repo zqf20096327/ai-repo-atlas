@@ -1,6 +1,6 @@
 # ximing/aimo
 
-⭐ 25 · TypeScript · NOASSERTION · 推送 2026-12-26 · [GitHub](https://github.com/ximing/aimo) · [官网](https://aimo.plus) · 个人维护 · 中文 README
+⭐ 25 · TypeScript · NOASSERTION · 推送 2026-12-27 · [GitHub](https://github.com/ximing/aimo) · [官网](https://aimo.plus) · 个人维护 · 中文 README
 
 **自托管的 AI-first 卡片笔记，检索/关联/复习交给 AI**
 

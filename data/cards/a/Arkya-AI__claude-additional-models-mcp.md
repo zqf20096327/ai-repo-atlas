@@ -1,6 +1,6 @@
 # Arkya-AI/claude-additional-models-mcp
 
-⭐ 47 · JavaScript · MIT · 推送 2026-02-15 · [GitHub](https://github.com/Arkya-AI/claude-additional-models-mcp) · [官网](https://arkya.ai/) · 组织维护
+⭐ 48 · JavaScript · MIT · 推送 2026-02-15 · [GitHub](https://github.com/Arkya-AI/claude-additional-models-mcp) · [官网](https://arkya.ai/) · 组织维护
 
 **让 Claude Desktop 通过 MCP 调用 Gemini/GLM-5 的委托服务器**
 

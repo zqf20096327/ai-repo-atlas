@@ -1,6 +1,6 @@
 # VaibhavGovindwar/ai_nutrition_analysis
 
-⭐ 3 · HTML · MIT · 推送 2026-11-26 · [GitHub](https://github.com/VaibhavGovindwar/ai_nutrition_analysis) · [官网](https://ainutritionanalysis.vercel.app) · 个人维护
+⭐ 4 · HTML · MIT · 推送 2026-11-26 · [GitHub](https://github.com/VaibhavGovindwar/ai_nutrition_analysis) · [官网](https://ainutritionanalysis.vercel.app) · 个人维护
 
 **上传食物照片估算营养成分的 Flask 多模态 AI 应用**
 

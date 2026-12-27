@@ -1,6 +1,6 @@
 # KrisWuli006/k-graph-saas
 
-⭐ 946 · Python · MIT · 推送 2026-12-26 · [GitHub](https://github.com/KrisWuli006/k-graph-saas) · 个人维护 · 中文 README
+⭐ 948 · Python · MIT · 推送 2026-12-26 · [GitHub](https://github.com/KrisWuli006/k-graph-saas) · 个人维护 · 中文 README
 
 **面向企业的 GraphRAG 知识库与知识图谱平台，支持私有化部署**
 

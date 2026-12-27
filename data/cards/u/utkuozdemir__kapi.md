@@ -1,6 +1,6 @@
 # utkuozdemir/kapi
 
-⭐ 5 · Go · MIT · 推送 2026-12-26 · [GitHub](https://github.com/utkuozdemir/kapi) · [官网](https://utkuozdemir.org/kapi) · 个人维护
+⭐ 5 · Go · MIT · 推送 2026-12-27 · [GitHub](https://github.com/utkuozdemir/kapi) · [官网](https://utkuozdemir.org/kapi) · 个人维护
 
 **为共享本地 LLM 服务器提供多用户网关与排队管理**
 

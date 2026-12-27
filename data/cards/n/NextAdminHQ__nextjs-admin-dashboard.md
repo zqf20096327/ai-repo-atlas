@@ -1,6 +1,6 @@
 # NextAdminHQ/nextjs-admin-dashboard
 
-⭐ 615 · TypeScript · 推送 2026-12-23 · [GitHub](https://github.com/NextAdminHQ/nextjs-admin-dashboard) · [官网](https://nextadmin.co) · 组织维护
+⭐ 614 · TypeScript · 推送 2026-12-23 · [GitHub](https://github.com/NextAdminHQ/nextjs-admin-dashboard) · [官网](https://nextadmin.co) · 组织维护
 
 **为开发者提供带 AI agent 协作规范的 Next.js 后台仪表盘模板**
 

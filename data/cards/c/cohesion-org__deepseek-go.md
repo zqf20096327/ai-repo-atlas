@@ -1,6 +1,6 @@
 # cohesion-org/deepseek-go
 
-⭐ 361 · Go · MIT · 推送 2026-12-23 · [GitHub](https://github.com/cohesion-org/deepseek-go) · 组织维护
+⭐ 363 · Go · MIT · 推送 2026-12-23 · [GitHub](https://github.com/cohesion-org/deepseek-go) · 组织维护
 
 **Go 开发者接入 DeepSeek API 的类型安全 SDK**
 

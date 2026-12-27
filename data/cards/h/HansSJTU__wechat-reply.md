@@ -1,6 +1,6 @@
 # HansSJTU/wechat-reply
 
-⭐ 23 · Python · GPL-3.0 · 推送 2026-12-26 · [GitHub](https://github.com/HansSJTU/wechat-reply) · [官网](https://hanssjtu.github.io/wechat-reply/) · 个人维护 · 中文 README
+⭐ 25 · Python · GPL-3.0 · 推送 2026-12-27 · [GitHub](https://github.com/HansSJTU/wechat-reply) · [官网](https://hanssjtu.github.io/wechat-reply/) · 个人维护 · 中文 README
 
 **自托管微信 AI 助手：懂语音图文视频、按会话管理回复**
 

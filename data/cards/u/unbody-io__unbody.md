@@ -1,6 +1,6 @@
 # unbody-io/unbody
 
-⭐ 524 · TypeScript · Apache-2.0 · 推送 2026-04-14 · [GitHub](https://github.com/unbody-io/unbody) · [官网](https://unbody.io) · 组织维护
+⭐ 525 · TypeScript · Apache-2.0 · 推送 2026-04-14 · [GitHub](https://github.com/unbody-io/unbody) · [官网](https://unbody.io) · 组织维护
 
 **构建 AI 原生软件的模块化开源后端（已归档，未维护）**
 

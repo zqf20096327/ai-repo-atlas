@@ -1,6 +1,6 @@
 # CapriChooms/CapriCore
 
-⭐ 501 · JavaScript · GPL-3.0 · 推送 2026-12-26 · [GitHub](https://github.com/CapriChooms/CapriCore) · [官网](https://capri-core.com/) · 组织维护
+⭐ 508 · JavaScript · GPL-3.0 · 推送 2026-12-27 · [GitHub](https://github.com/CapriChooms/CapriCore) · [官网](https://capri-core.com/) · 组织维护
 
 **桌面 AI 伴侣应用：语音对话、记忆笔记与本地/云模型接入**
 

@@ -1,6 +1,6 @@
 # AdilShamim8/AI-Engineering
 
-⭐ 30 · HTML · MIT · 推送 2026-12-25 · [GitHub](https://github.com/AdilShamim8/AI-Engineering) · [官网](https://adilshamim8.github.io/AI-Engineering/) · 个人维护
+⭐ 31 · HTML · MIT · 推送 2026-12-25 · [GitHub](https://github.com/AdilShamim8/AI-Engineering) · [官网](https://adilshamim8.github.io/AI-Engineering/) · 个人维护
 
 **AI 工程师自学教程库：课程、路线图与面试题**
 

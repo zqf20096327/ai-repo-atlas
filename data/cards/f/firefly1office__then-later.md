@@ -1,6 +1,6 @@
 # firefly1office/then-later
 
-⭐ 8 · JavaScript · MIT · 推送 2026-12-26 · [GitHub](https://github.com/firefly1office/then-later) · [官网](https://www.npmjs.com/package/then-later) · 个人维护 · 中文 README
+⭐ 8 · JavaScript · MIT · 推送 2026-12-27 · [GitHub](https://github.com/firefly1office/then-later) · [官网](https://www.npmjs.com/package/then-later) · 个人维护 · 中文 README
 
 **给 AI 伴侣与长期运行 Agent 提供本机自传体记忆库**
 

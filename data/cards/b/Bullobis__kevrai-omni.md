@@ -1,6 +1,6 @@
 # Bullobis/kevrai-omni
 
-⭐ 19 · Python · NOASSERTION · 推送 2026-12-24 · [GitHub](https://github.com/Bullobis/kevrai-omni) · 个人维护 · 中文 README
+⭐ 19 · Python · NOASSERTION · 推送 2026-12-27 · [GitHub](https://github.com/Bullobis/kevrai-omni) · 个人维护 · 中文 README
 
 **给普通用户的一键本地 AI 工作站：下载模型并本地生成文本/图像/视频/语音**
 

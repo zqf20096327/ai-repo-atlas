@@ -1,10 +1,10 @@
 # TNT-Likely/BeeCount
 
-⭐ 3,150 · Dart · NOASSERTION · 推送 2026-12-26 · [GitHub](https://github.com/TNT-Likely/BeeCount) · [官网](https://count.beejz.com) · 个人维护 · 中文 README
+⭐ 3,160 · Dart · NOASSERTION · 推送 2026-12-27 · [GitHub](https://github.com/TNT-Likely/BeeCount) · [官网](https://count.beejz.com) · 个人维护 · 中文 README
 
-**本地优先的跨端开源记账应用，含 AI 记账与自建云同步**
+**本地优先的个人记账 App，支持 AI 记账与多方案云同步**
 
-基于 Flutter 的个人记账应用，覆盖 Android/iOS/Web 三端，提供多账本、二级分类、预算提醒、周期记账、图表报表与 CSV/YAML 导入导出。AI 部分支持手机本地运行多模态模型（Qwen3.5 2B + SenseVoice Small）实现票据识图、语音转文字与对话记账，无需 API Key；也可接入云端模型。同步提供 BeeCount Cloud 自建、iCloud、Supabase、WebDAV、S3 五种方案，云服务端以 Docker 部署并含 Web 管理端与共享账本。采用 BSL 许可证，个人使用免费、商业使用需授权。
+基于 Flutter 的跨平台记账应用，覆盖 iOS/Android/Web，账本默认存于本地，断网可记账。功能包括多账本、多账户、预算、周期记账、账单导入导出与桌面小组件（8 类、14 规格）。AI 部分提供对话记账、票据图片识别与语音记账，识别结果需核对后再入账，另有 iOS 快捷指令截屏入账。同步可选 BeeCount Cloud（Docker 自建）、iCloud、WebDAV、S3 或 Supabase。采用 BSL 许可证，个人使用免费，商业使用需付费授权。
 
 ## 筛选速览
 
@@ -20,27 +20,27 @@
 
 ## 能力要点
 
-- 本机离线 AI：本地运行 Qwen3.5 2B 与 SenseVoice Small，零 API Key、数据不出设备
-- 五种同步方案（BeeCount Cloud/iCloud/Supabase/WebDAV/S3），云服务端 Docker 一键部署
-- 票据识图、语音记账、截图自动记账（Android 无障碍/iOS 快捷指令）
-- MCP 支持：通过任意 MCP 客户端用 LLM 查询与管理账本
+- 本地优先存储，可随时导出 CSV 备份
+- 离线 AI 记账：对话、票据识别与语音记账，结果先核对再入账
+- 五种同步方案：Docker 自建云、iCloud、WebDAV、S3、Supabase
+- 8 类内容、14 种规格的桌面小组件
 
 ## 适用场景
 
-- 在手机上离线记账并拍照识别票据自动入账
-- 自建云服务器实现多设备同步与家人共享账本
-- 从支付宝/微信导出 CSV 账单导入管理
-- 用对话式 AI 助手记录口语化的收支流水
+- 日常记一笔、管理预算与多账本
+- 拍票据让 AI 识别自动入账
+- 多设备或多人共享账本的自建同步
+- iOS 快捷指令截屏后台识别入账
 
 ## 场景标签
 
- · 领域:个人财务/记账工具
+`聊天机器人` · 领域:对话与助手
 
 ## 证据(README 行号)
 
-> L117: 一款轻量、开源、隐私可控的**个人财务管理**和**支出追踪**应用。
-> L129: - **本机离线 AI（特色）** — 手机端直接运行本地多模态模型（Qwen3.5 2B 文本/视觉 + SenseVoice Small 语音转文字），无需 API Key、零额外费用、账单与票据不出设备，也支持按文本 / 
-> L135: - **MCP 支持** — 搭配 BeeCount Cloud，支持在任意 MCP 客户端中用 LLM 查询与管理账本
+> L98: - **本地优先**。账本默认保存在设备上，断网也能记账。
+> L100: - **离线 AI 记账**。支持对话、票据识别和语音记账，识别结果可先核对再入账。
+> L104: 云同步按需开启。BeeCount Cloud 支持 Docker 自建，提供 App 与 Web 实时同步、共享账本和加密备份。
 
 ## 星数曲线
 
@@ -56,4 +56,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-24 · 置信度 high · 依据 README sha `2046dd9ea568` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-27 · 置信度 mid · 依据 README sha `054cb1724a2a` · [字段定义](../../DATASET.md)*

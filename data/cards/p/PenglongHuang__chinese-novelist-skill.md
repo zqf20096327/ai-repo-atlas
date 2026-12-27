@@ -1,6 +1,6 @@
 # PenglongHuang/chinese-novelist-skill
 
-⭐ 6,755 · JavaScript · MIT · 推送 2026-12-26 · [GitHub](https://github.com/PenglongHuang/chinese-novelist-skill) · 个人维护 · 中文 README
+⭐ 6,777 · JavaScript · MIT · 推送 2026-12-27 · [GitHub](https://github.com/PenglongHuang/chinese-novelist-skill) · 个人维护 · 中文 README
 
 **AI 写长篇中文小说的 agent 技能：三层问答+续写+校验**
 

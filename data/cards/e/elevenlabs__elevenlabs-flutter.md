@@ -1,6 +1,6 @@
 # elevenlabs/elevenlabs-flutter
 
-⭐ 42 · Dart · MIT · 推送 2026-12-05 · [GitHub](https://github.com/elevenlabs/elevenlabs-flutter) · [官网](https://elevenlabs.io) · 组织维护
+⭐ 42 · Dart · MIT · 推送 2026-12-27 · [GitHub](https://github.com/elevenlabs/elevenlabs-flutter) · [官网](https://elevenlabs.io) · 组织维护
 
 **给 Flutter 开发者接入 ElevenAgents 语音对话会话的官方 SDK**
 

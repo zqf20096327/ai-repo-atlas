@@ -1,6 +1,6 @@
 # gwenlake/gwenflow
 
-⭐ 19 · Python · MIT · 推送 2026-12-16 · [GitHub](https://github.com/gwenlake/gwenflow) · [官网](https://gwenlake.com) · 组织维护
+⭐ 19 · Python · MIT · 推送 2026-12-27 · [GitHub](https://github.com/gwenlake/gwenflow) · [官网](https://gwenlake.com) · 组织维护
 
 **面向开发者的自主 AI Agent 与 LLM 应用编排框架**
 

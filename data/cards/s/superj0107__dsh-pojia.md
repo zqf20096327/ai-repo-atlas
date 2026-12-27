@@ -1,6 +1,6 @@
 # superj0107/dsh-pojia
 
-⭐ 423 · JavaScript · NOASSERTION · 推送 2026-12-26 · [GitHub](https://github.com/superj0107/dsh-pojia) · 个人维护 · 中文 README
+⭐ 425 · JavaScript · NOASSERTION · 推送 2026-12-26 · [GitHub](https://github.com/superj0107/dsh-pojia) · 个人维护 · 中文 README
 
 **DSH agent 宿主的破甲插件：清洗宿主拦截、拦截拒答并补跑续写**
 

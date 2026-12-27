@@ -1,6 +1,6 @@
 # MultiX0/orion
 
-⭐ 39 · C · NOASSERTION · 推送 2026-12-18 · [GitHub](https://github.com/MultiX0/orion) · [官网](https://joinorion.io/) · 个人维护
+⭐ 37 · C · NOASSERTION · 推送 2026-12-18 · [GitHub](https://github.com/MultiX0/orion) · [官网](https://joinorion.io/) · 个人维护
 
 **自组装的开源桌面语音助手：ESP32-S3 板上本地唤醒、双语问答**
 

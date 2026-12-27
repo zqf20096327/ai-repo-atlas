@@ -1,10 +1,10 @@
 # imsai-sh/fish-pocket
 
-⭐ 601 · Swift · NOASSERTION · 推送 2026-12-26 · [GitHub](https://github.com/imsai-sh/fish-pocket) · [官网](https://apps.apple.com/cn/app/fish-pocket/id6830703602) · 个人维护 · 中文 README
+⭐ 605 · Swift · NOASSERTION · 推送 2026-12-27 · [GitHub](https://github.com/imsai-sh/fish-pocket) · [官网](https://apps.apple.com/cn/app/fish-pocket/id6830703602) · 个人维护 · 中文 README
 
-**在 iPhone/iPad 本机运行 DeepSeek Harness 的开源 iOS 客户端**
+**在 iPhone/iPad 本机运行 DeepSeek Harness 智能体引擎的 iOS App**
 
-把 DSH（DeepSeek Harness）Agent 引擎以原生方式嵌入 iOS App：因 iOS 禁止子进程，通过 nodejs-mobile、官方 iOS 版 Python 3.15、静态链接 libgit2 与源码编译的 FFmpeg 以线程形式提供运行时，引擎文件未改动。界面全部用 SwiftUI 重写，功能对齐 DSH 官方 Web UI（对话、工具调用、审批、插件、子智能体等），并提供本机能力调用、iCTRL 操控手机、Mini Apps、Bot 模式与远程管理电脑上 Codex/Claude Code/DSH 会话。App Store/TestFlight 分发，也可按 README 自行编译；模型调用需联网并用 DeepSeek 账号或 API Key。
+开源 iOS App，把 DSH（DeepSeek Harness）Agent 引擎以原生方式嵌入 App，在 iPhone 和 iPad 本机运行，无需连接电脑或服务器，界面用 SwiftUI 重写。功能对齐 DSH 官方 Web UI（对话、工具调用、审批、子智能体、插件等），并增加本机能力桥接（日历/提醒/健康/照片/地图）、通过 iCTRL 操控其他 App、生成可放主屏幕的 Mini Apps、常驻 Bot 团队、经 Agents Anywhere 远程管理电脑上的 Codex/Claude Code/DSH 会话。模型调用需联网，用 DeepSeek 账号或 API Key，默认 DeepSeek 也可配置其他服务商。
 
 ## 筛选速览
 
@@ -20,17 +20,17 @@
 
 ## 能力要点
 
-- Node 24、Python 3.15、libgit2、FFmpeg 以原生代码嵌入 App，引擎跑在手机本机
-- 智能体可调用日历、提醒、健康、照片等 iOS 本机能力，并经 iCTRL 操控其他 App
-- 对话式生成 Mini Apps，可添加到主屏幕与小组件
-- 远程管理电脑/服务器上的 Codex、Claude Code 与 DSH 会话
+- Node 24、Python 3.15、libgit2、FFmpeg 以原生框架嵌入 App，引擎文件未改
+- 智能体可直接调用 iOS 系统能力：日历、提醒事项、健康、照片、地图等
+- 支持灵动岛/锁屏 Live Activity、小组件、Siri/快捷指令、Apple Watch 审批
+- 内置浏览器可被智能体直接操作：点按、输入、截图、带登录态请求
 
 ## 适用场景
 
-- 出门在外用手机跑代码 Agent 会话并回应审批
-- 让智能体直接读写日历、提醒事项和健康数据
-- 在手表上查看任务进度并批准危险操作
-- 远程盯守家里电脑上跑着的 Codex/Claude Code 会话
+- 在手机上直接跑编码智能体任务，不开电脑
+- 让智能体读写系统日历、提醒和健康数据
+- 让智能体替我操作其他 App 并回看操作录像
+- 在手机上跟进电脑里 Codex、Claude Code 会话的进度和审批
 
 ## 场景标签
 
@@ -38,9 +38,9 @@
 
 ## 证据(README 行号)
 
-> L5:  在 iPhone 和 iPad 上本机运行 DSH（DeepSeek Harness），界面完全原生
-> L60: - **功能对齐官方 Web UI：** 对话、工具调用、文件编辑、搜索、计划模式、审批、子智能体、智能体团队协作、定时任务和插件，DSH 官方 Web UI 能做的这里都能做。新会话选「创造模式」，还能让智能体替你写插件。
 > L186: Fish Pocket 是一款开源的 iOS App，把 DeepSeek Harness（简称 DSH）的整个 Agent 引擎装进 iPhone 和 iPad，在本机运行。不用连电脑，也不用连服务器，界面用 SwiftUI 
+> L60: - **功能对齐官方 Web UI：** 对话、工具调用、文件编辑、搜索、计划模式、审批、子智能体、智能体团队协作、定时任务和插件，DSH 官方 Web UI 能做的这里都能做。新会话选「创造模式」，还能让智能体替你写插件。
+> L73: 模型调用仍然需要联网，用 DeepSeek 账号或 API Key 都可以。都没有的话，可以登录 Fish Pocket 账号，用 App 内购买的额度对话，按用量扣积分，买了不会过期（仅 App Store 和 TestFlig
 
 ## 星数曲线
 
@@ -56,4 +56,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-18 · 置信度 mid · 依据 README sha `f4faef14aecf` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-27 · 置信度 mid · 依据 README sha `acb2c61191d3` · [字段定义](../../DATASET.md)*

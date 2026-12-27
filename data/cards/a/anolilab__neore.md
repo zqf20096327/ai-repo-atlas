@@ -1,6 +1,6 @@
 # anolilab/neore
 
-⭐ 15 · TypeScript · NOASSERTION · 推送 2026-12-26 · [GitHub](https://github.com/anolilab/neore) · 个人维护
+⭐ 15 · TypeScript · NOASSERTION · 推送 2026-12-27 · [GitHub](https://github.com/anolilab/neore) · 个人维护
 
 **多模型 AI 聊天应用：网页端+浏览器扩展，自托管部署**
 

@@ -1,6 +1,6 @@
 # YgLK/ocular-disease-classification
 
-⭐ 10 · Jupyter Notebook · 推送 2025-12-31 · [GitHub](https://github.com/YgLK/ocular-disease-classification) · 个人维护
+⭐ — · [GitHub]() · 个人维护
 
 **基于眼底图像与 CNN 的眼病多分类笔记本项目**
 

@@ -1,6 +1,6 @@
 # lodge-data/lodge
 
-⭐ 7 · Python · Apache-2.0 · 推送 2026-12-26 · [GitHub](https://github.com/lodge-data/lodge) · [官网](https://lodgelabs.ai) · 组织维护
+⭐ 16 · Python · Apache-2.0 · 推送 2026-12-27 · [GitHub](https://github.com/lodge-data/lodge) · [官网](https://lodgelabs.ai) · 组织维护
 
 **把公司数据建模为本体的开源业务基础设施，供员工与 AI agent 安全构建**
 

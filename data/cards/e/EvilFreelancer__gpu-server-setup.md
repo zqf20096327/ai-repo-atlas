@@ -1,6 +1,6 @@
 # EvilFreelancer/gpu-server-setup
 
-⭐ 16 · Python · MIT · 推送 2026-11-01 · [GitHub](https://github.com/EvilFreelancer/gpu-server-setup) · [官网](https://github.com/EvilFreelancer/rpa-skills) · 个人维护 · 中文 README
+⭐ 17 · Python · MIT · 推送 2026-11-01 · [GitHub](https://github.com/EvilFreelancer/gpu-server-setup) · [官网](https://github.com/EvilFreelancer/rpa-skills) · 个人维护 · 中文 README
 
 **为 agent 提供的 NVIDIA/Intel GPU Linux 服务器部署技能**
 

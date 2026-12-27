@@ -1,6 +1,6 @@
 # croma-labs/ventanilla
 
-⭐ 33 · TypeScript · MIT · 推送 2026-12-21 · [GitHub](https://github.com/croma-labs/ventanilla) · [官网](https://gov.usecroma.com) · 组织维护
+⭐ 34 · TypeScript · MIT · 推送 2026-12-26 · [GitHub](https://github.com/croma-labs/ventanilla) · [官网](https://gov.usecroma.com) · 组织维护
 
 **面向哥伦比亚等国用户：从官方来源回答政府服务问题**
 

@@ -1,10 +1,10 @@
 # CoplayDev/unity-mcp
 
-⭐ 17,030 · C# · MIT · 推送 2026-12-24 · [GitHub](https://github.com/CoplayDev/unity-mcp) · [官网](https://coplaydev.github.io/unity-mcp/) · 组织维护 · 中文 README
+⭐ 17,066 · C# · MIT · 推送 2026-12-27 · [GitHub](https://github.com/CoplayDev/unity-mcp) · [官网](https://coplaydev.github.io/unity-mcp/) · 组织维护
 
-**Unity 编辑器的 MCP 桥：让 AI 助手操作资产、场景与脚本**
+**为游戏开发者提供的 Unity 编辑器 MCP 桥：让 AI 助手操控编辑器**
 
-通过 Model Context Protocol 将 Unity 编辑器接入各类 MCP 客户端，提供 50 个工具入口，支持自然语言创建场景与 GameObject、编辑 C# 脚本、管理资产、运行测试、性能分析与构建。安装方式为 Unity Package Manager 添加 git URL 或经 OpenUPM，要求 Unity 2021.3 LTS 至 6.x 及 Python 3.10+（经 uv）。支持多 Unity 实例路由、工具分组、Roslyn 脚本校验与带鉴权的远程服务器。MIT 许可，由 Aura 赞助维护，与 Unity Technologies 无隶属关系。
+通过 Model Context Protocol 把 AI 助手（MCP 客户端）接入 Unity Editor 的桥接工具：提供 50 个 MCP 工具入口，覆盖场景与 GameObject 创建、C# 脚本编辑、资产管理、运行测试、性能分析到构建等操作，支持从任意 MCP 客户端以自然语言驱动 Unity。要求 Unity 2021.3 LTS 至 6.x 与 Python 3.10+（经 uv），MIT 许可，支持多 Unity 实例路由、工具分组与远程服务器鉴权。
 
 ## 筛选速览
 
@@ -27,16 +27,16 @@
 
 ## 能力要点
 
-- 50 个 MCP 工具入口，任意 MCP 客户端可用
-- 支持多 Unity 实例路由与工具分组（vfx/animation/ui/testing 等）
-- 提供 Roslyn 脚本校验与带鉴权的远程服务器部署
-- MIT 许可，另提供面向开发者的自动测试工具 Autopilot
+- 50 个 MCP 工具入口，覆盖场景/脚本/资产/测试/构建
+- 支持任意 MCP 客户端接入，含自动检测配置流程
+- 多 Unity 实例路由与工具分组（vfx/animation/ui/testing 等）
+- MIT 许可，提供 v10 迁移与 Roslyn 脚本校验说明
 
 ## 适用场景
 
-- 用自然语言在 Unity 中创建场景与 GameObject
-- 让 AI 助手批量管理资产、编辑 C# 脚本并运行测试
-- 自动化游戏开发中的构建与性能分析流程
+- 在 Claude Desktop/Cursor 里用自然语言搭建 Unity 场景
+- 让 AI 助手批量管理 Unity 资产和编辑 C# 脚本
+- 自动化运行测试、性能分析与构建流程
 
 ## 场景标签
 
@@ -46,6 +46,7 @@
 
 > L8:  Create your Unity apps with LLMs. MCP for Unity bridges AI assistants — Claude, Codex, VS Code, local LLMs, and mor
 > L24: Control the Unity Editor in natural language from any MCP client — create scenes & GameObjects, edit C# scripts, ma
+> L30: **Requirements:** Unity **2021.3 LTS → 6.x** · Python **3.10+** (via `uv`). Works with **any MCP client** — Claude 
 
 ## 星数曲线
 
@@ -61,4 +62,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-11-22 · 置信度 high · 依据 README sha `bacc9432bb70` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-27 · 置信度 high · 依据 README sha `0cca7ac38a7a` · [字段定义](../../DATASET.md)*

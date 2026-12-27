@@ -1,6 +1,6 @@
 # anstapnever/snow-globe
 
-⭐ 3 · Python · MIT · 推送 2026-12-22 · [GitHub](https://github.com/anstapnever/snow-globe) · 个人维护
+⭐ 4 · Python · MIT · 推送 2026-12-22 · [GitHub](https://github.com/anstapnever/snow-globe) · 个人维护
 
 **用代码生成的 30 秒动画短片及其完整提示词**
 

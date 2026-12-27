@@ -1,6 +1,6 @@
 # jgyasu/skscout
 
-⭐ 7 · Python · BSD-3-Clause · 推送 2026-12-26 · [GitHub](https://github.com/jgyasu/skscout) · [官网](https://skscout.readthedocs.io) · 个人维护
+⭐ 12 · Python · BSD-3-Clause · 推送 2026-12-26 · [GitHub](https://github.com/jgyasu/skscout) · [官网](https://skscout.readthedocs.io) · 个人维护
 
 **面向 scikit-learn 用户的 LLM 驱动模型搜索工具**
 

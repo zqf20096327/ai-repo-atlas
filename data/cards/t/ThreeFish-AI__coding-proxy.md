@@ -1,6 +1,6 @@
 # ThreeFish-AI/coding-proxy
 
-⭐ 20 · Python · Apache-2.0 · 推送 2026-12-22 · [GitHub](https://github.com/ThreeFish-AI/coding-proxy) · [官网](https://threefish-ai.github.io/) · 组织维护 · 中文 README
+⭐ 20 · Python · Apache-2.0 · 推送 2026-12-27 · [GitHub](https://github.com/ThreeFish-AI/coding-proxy) · [官网](https://threefish-ai.github.io/) · 组织维护 · 中文 README
 
 **为 Claude Code 等编程代理提供多厂商链式故障转移的透明代理**
 

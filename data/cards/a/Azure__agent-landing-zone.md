@@ -1,6 +1,6 @@
 # Azure/agent-landing-zone
 
-⭐ 1,205 · Python · MIT · 推送 2026-12-26 · [GitHub](https://github.com/Azure/agent-landing-zone) · [官网](https://aka.ms/agentlz) · 组织维护
+⭐ 1,205 · Python · MIT · 推送 2026-12-27 · [GitHub](https://github.com/Azure/agent-landing-zone) · [官网](https://aka.ms/agentlz) · 组织维护
 
 **在 Azure 上部署 AI 代理应用的安全企业级落地架构**
 

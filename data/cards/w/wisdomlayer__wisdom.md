@@ -1,6 +1,6 @@
 # wisdomlayer/wisdom
 
-⭐ 36 · TypeScript · Apache-2.0 · 推送 2026-12-25 · [GitHub](https://github.com/wisdomlayer/wisdom) · [官网](https://wisdom.oqura.xyz) · 组织维护
+⭐ 36 · TypeScript · Apache-2.0 · 推送 2026-12-25 · [GitHub](https://github.com/wisdomlayer/wisdom) · [官网](https://wisdomlayer.github.io/wisdom-docs/) · 组织维护
 
 **为编码 agent 的会话建立本地记录并链接到文件变更**
 

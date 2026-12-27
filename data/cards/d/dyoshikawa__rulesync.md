@@ -1,10 +1,10 @@
 # dyoshikawa/rulesync
 
-⭐ 1,775 · TypeScript · MIT · 推送 2026-12-26 · [GitHub](https://github.com/dyoshikawa/rulesync) · [官网](http://rulesync.dyoshikawa.com/) · 个人维护
+⭐ 1,776 · TypeScript · MIT · 推送 2026-12-27 · [GitHub](https://github.com/dyoshikawa/rulesync) · [官网](http://rulesync.dyoshikawa.com/) · 个人维护
 
-**为多种 AI 编码工具统一生成配置文件的 Node.js CLI**
+**为多款 AI 编程工具统一生成规则/MCP/技能配置的 CLI**
 
-从统一的 .rulesync/ 规则文件出发，为 60 余种 AI 编码工具（Claude Code、Cursor、Copilot、Codex CLI 等）自动生成各自的配置文件，覆盖 rules、commands、MCP、subagents、skills、hooks、permissions 等特性，并支持从既有配置导入、工具间直接转换（convert）。提供 npm、Homebrew、单二进制三种安装方式，npm 包需 Node.js 22.22.2+。
+Node.js CLI，从统一的 .rulesync 规则文件自动生成各类 AI 开发工具的配置文件，覆盖 rules、ignore、MCP、commands、subagents、skills、hooks、permissions 等特性；支持从既有配置（CLAUDE.md、.cursorrules 等）导入、一次性跨工具转换（convert），以及项目/全局/模拟三种模式。npm 包需 Node.js 22.x/24.x/26.x 指定版本，另有 Homebrew 与免 Node.js 的单二进制安装途径。
 
 ## 筛选速览
 
@@ -13,27 +13,27 @@
 | AI 角色 | `ai-ecosystem` | LLM/agent 周边工具 |
 | 许可风险 | `permissive` | MIT |
 | 部署形态 | `library` | 以包/库形式分发 |
-| 模型依赖 | — | README 未给出锁定关系 |
+| 模型依赖 | locked-api |  |
 | 硬件要求 | — | 无带数字的原话,不猜 |
 | 安装摩擦 | `low` | 无编译、无系统依赖或容器化 |
 | 成熟度 | — | 结构信号不足 |
 
 ## 能力要点
 
-- 统一 .rulesync/ 作为单一事实来源，自动生成各工具配置
-- 支持 rules/mcp/commands/subagents/skills/hooks/permissions 等特性矩阵
-- import 导入既有配置，convert 一键跨工具转换
-- 提供 npm / Homebrew / 单二进制安装
+- 从统一源文件为 80+ AI 编程工具生成配置（rules/mcp/skills/hooks 等）
+- rulesync import 从既有配置导入到 .rulesync/ 目录
+- rulesync convert 无中间目录直接跨工具转换配置
+- 支持 AGENTS.md 等开放标准，npm/Homebrew/单二进制三种安装方式
 
 ## 适用场景
 
-- 团队同时使用多个 AI 编码工具时统一维护一套规则
-- 把 Cursor 规则迁移到 Copilot 和 Claude Code
-- 从既有配置文件导入并纳入统一管理
+- 团队在多个 AI 编程工具间共享同一份规则配置
+- 将 Cursor 规则一键转换为 Copilot 与 Claude Code 格式
+- 把现有 CLAUDE.md/.cursorrules 导入为统一规则源
 
 ## 场景标签
 
- · 领域:开发者工具/AI 编码生态
+`提示工程` · 领域:Agent 开发
 
 ## 证据(README 行号)
 
@@ -54,4 +54,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-26 · 置信度 high · 依据 README sha `cf2090f11d3b` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-27 · 置信度 high · 依据 README sha `fa86d70512f4` · [字段定义](../../DATASET.md)*

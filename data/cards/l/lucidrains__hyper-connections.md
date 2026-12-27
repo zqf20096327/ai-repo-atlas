@@ -1,6 +1,6 @@
 # lucidrains/hyper-connections
 
-⭐ 188 · Python · MIT · 推送 2026-05-13 · [GitHub](https://github.com/lucidrains/hyper-connections) · 个人维护
+⭐ 187 · Python · MIT · 推送 2026-05-13 · [GitHub](https://github.com/lucidrains/hyper-connections) · 个人维护
 
 **把 Hyper-Connections 论文的多残差流实现为易用 PyTorch 库**
 

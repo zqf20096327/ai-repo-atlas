@@ -1,6 +1,6 @@
 # HELPMEEADICE/BANDORI-PET-REV
 
-⭐ 559 · Python · GPL-3.0 · 推送 2026-12-26 · [GitHub](https://github.com/HELPMEEADICE/BANDORI-PET-REV) · 个人维护 · 中文 README
+⭐ 559 · Python · GPL-3.0 · 推送 2026-12-27 · [GitHub](https://github.com/HELPMEEADICE/BANDORI-PET-REV) · 个人维护 · 中文 README
 
 **BanG Dream! 角色的 Live2D 桌面宠物，带 LLM 角色扮演对话**
 

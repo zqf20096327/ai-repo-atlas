@@ -1,6 +1,6 @@
 # Xccx11/tongpin-companion
 
-⭐ 3 · PowerShell · AGPL-3.0 · 推送 2026-11-11 · [GitHub](https://github.com/Xccx11/tongpin-companion) · 个人维护 · 中文 README
+⭐ — · [GitHub]() · 个人维护 · 中文 README
 
 **本地优先的 Android AI 伴侣 App：聊天、主动联系与场景照片**
 
@@ -11,7 +11,7 @@ Android 平台（Kotlin + Jetpack Compose）的 AI 伴侣客户端：角色具�
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-native` | 本体是模型或模型工具 |
-| 许可风险 | `viral` | AGPL-3.0 |
+| 许可风险 | `viral` | — |
 | 部署形态 | `None` |  |
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |

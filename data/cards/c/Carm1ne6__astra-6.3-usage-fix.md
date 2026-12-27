@@ -1,6 +1,6 @@
 # Carm1ne6/astra-6.3-usage-fix
 
-⭐ 9 · Python · MIT · 推送 2026-12-18 · [GitHub](https://github.com/Carm1ne6/astra-6.3-usage-fix) · 个人维护
+⭐ 11 · Python · MIT · 推送 2026-12-18 · [GitHub](https://github.com/Carm1ne6/astra-6.3-usage-fix) · 个人维护
 
 **给 Codex 用户的用量报告与 10 个省额度技能包**
 

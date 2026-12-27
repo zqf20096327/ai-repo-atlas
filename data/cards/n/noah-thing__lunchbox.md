@@ -1,6 +1,6 @@
 # noah-thing/lunchbox
 
-⭐ 27 · TypeScript · 推送 2026-11-27 · [GitHub](https://github.com/noah-thing/lunchbox) · [官网](https://mylunchbox.dev) · 个人维护
+⭐ 28 · TypeScript · 推送 2026-11-27 · [GitHub](https://github.com/noah-thing/lunchbox) · [官网](https://mylunchbox.dev) · 个人维护
 
 **桌面共享 agent 房间：多厂商 CLI agent 协作同一任务**
 

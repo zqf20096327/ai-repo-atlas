@@ -1,6 +1,6 @@
 # mapledust0/AI-Stock-Nowcasting
 
-⭐ 45 · HTML · MIT · 推送 2026-11-21 · [GitHub](https://github.com/mapledust0/AI-Stock-Nowcasting) · 个人维护
+⭐ 45 · HTML · MIT · 推送 2026-12-27 · [GitHub](https://github.com/mapledust0/AI-Stock-Nowcasting) · 个人维护
 
 **北大光华的实时股票截面预测研究项目与论文**
 

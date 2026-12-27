@@ -1,6 +1,6 @@
 # meshery-extensions/digitalocean-academy
 
-⭐ 34 · Makefile · Apache-2.0 · 推送 2026-12-13 · [GitHub](https://github.com/meshery-extensions/digitalocean-academy) · 组织维护
+⭐ 34 · Makefile · Apache-2.0 · 推送 2026-12-26 · [GitHub](https://github.com/meshery-extensions/digitalocean-academy) · 组织维护
 
 **DigitalOcean 上用 Meshery 管理 AI 服务的教学内容库与认证学院**
 

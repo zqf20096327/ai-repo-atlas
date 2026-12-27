@@ -1,6 +1,6 @@
 # Socialpranker/deepdive
 
-⭐ 251 · Python · MIT · 推送 2026-12-24 · [GitHub](https://github.com/Socialpranker/deepdive) · [官网](https://socialpranker.github.io/deepdive/) · 个人维护
+⭐ 251 · Python · MIT · 推送 2026-12-27 · [GitHub](https://github.com/Socialpranker/deepdive) · [官网](https://socialpranker.github.io/deepdive/) · 个人维护
 
 **为 Claude Code 提供带引用溯源的结构化研究报告流程**
 

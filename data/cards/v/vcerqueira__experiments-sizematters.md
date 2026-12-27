@@ -1,6 +1,6 @@
 # vcerqueira/experiments-sizematters
 
-⭐ 41 · R · 推送 2025-12-31 · [GitHub](https://github.com/vcerqueira/experiments-sizematters) · 个人维护
+⭐ — · [GitHub]() · 个人维护
 
 **复现论文实验：ML 与统计方法的时间序列预测对比**
 

@@ -1,6 +1,6 @@
 # MHKhan50/microgrid-resilience-agents
 
-⭐ 6 · Python · NOASSERTION · 推送 2026-12-25 · [GitHub](https://github.com/MHKhan50/microgrid-resilience-agents) · 个人维护
+⭐ 8 · Python · NOASSERTION · 推送 2026-12-25 · [GitHub](https://github.com/MHKhan50/microgrid-resilience-agents) · 个人维护
 
 **社区微电网韧性决策支持的多 agent 研究原型**
 

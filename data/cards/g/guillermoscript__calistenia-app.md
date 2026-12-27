@@ -1,6 +1,6 @@
 # guillermoscript/calistenia-app
 
-⭐ 24 · TypeScript · MIT · 推送 2026-12-26 · [GitHub](https://github.com/guillermoscript/calistenia-app) · [官网](https://gym.guille.tech) · 个人维护
+⭐ 25 · TypeScript · MIT · 推送 2026-12-26 · [GitHub](https://github.com/guillermoscript/calistenia-app) · [官网](https://gym.guille.tech) · 个人维护
 
 **自托管 AI 教练健身应用：训练、营养与进度一站式记录**
 

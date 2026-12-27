@@ -1,10 +1,10 @@
 # wecode-ai/Wegent
 
-⭐ 913 · Rust · Apache-2.0 · 推送 2026-12-26 · [GitHub](https://github.com/wecode-ai/Wegent) · [官网](https://wecode-ai.github.io/wegent-docs) · 组织维护 · 中文 README
+⭐ 914 · Rust · Apache-2.0 · 推送 2026-12-27 · [GitHub](https://github.com/wecode-ai/Wegent) · [官网](https://wecode-ai.github.io/wegent-docs) · 组织维护 · 中文 README
 
-**个人与团队的开源自托管 AI 工作台：写代码、协作与自动化**
+**可自托管的 AI 工作区：让个人与团队用 AI 执行编码任务**
 
-提供桌面端与可自托管的 Web/Backend：AI 工作台支持让 AI 编辑文件、运行测试并逐行审查 diff；支持多模型并行问答对比、内置浏览器让 AI 操作网页、在对话中构建并发布应用；个人助手具备偏好记忆与日程/收件箱跟进，助手可组成有角色的团队协作；支持定时任务、插件与技能市场、Issue 分派给 Agent、共享项目看板与跨设备接续。本地使用无需登录后端；团队可自托管 Web 与 Backend 管理成员、模型、知识库与执行设备。
+Wegent 提供桌面端 WeWork 工作区，用户在任务界面选择工作区、运行时与模型，AI 通过工具读取/编辑项目文件并执行命令，用户在同一会话中审阅 diff 并要求修改。支持将会话分享为 issue 引入队友、个人助理与项目 agent，助理可分派与跟进任务，并可连接钉钉、邮件、GitHub。支持远程访问、定时任务、监督模型、CI 失败续跑。提供 macOS/Windows/Linux 安装包与自托管团队协作方式。
 
 ## 筛选速览
 
@@ -20,27 +20,27 @@
 
 ## 能力要点
 
-- AI 工作台：编辑文件、运行测试、逐行审查 diff
-- 多模型并行回答对比与跟进
-- 内置浏览器，AI 可导航网页并按选中元素修改
-- 助手团队协作：按角色分工，由 lead 汇总
+- AI 任务执行：编辑文件、运行命令、审阅 diff 并迭代修改
+- 最多四个模型并排对比同一提示与附件，各自独立跟进
+- 个人助理与助理团队：分派 issue、跨队友委派、工作日报
+- 远程访问、定时任务、监督模型与 GitHub PR/CI 失败续跑
 
 ## 适用场景
 
-- 让 AI 在本地项目中完成分析、修改并验证结果
-- 把聊天中的工作分享为 Issue 指派给队友或 Agent
-- 团队自托管，统一管理成员、模型与知识库
-- 设置晨报、周报等定时自动化任务
+- 让 AI 在本地项目中修改代码并逐条审阅改动
+- 把会话分享为 issue，让队友与各自助理协作推进
+- 通过手机远程跟进电脑上运行中的任务
+- 为团队定义项目 agent 处理代码评审等固定职责
 
 ## 场景标签
 
-`编码 Agent` `AI 助手` `聊天机器人` `工作流自动化` · 领域:效率与自动化
+`编码 Agent` `代码审查` `AI 助手` · 领域:编码与开发
 
 ## 证据(README 行号)
 
-> L3: **An open-source AI workspace for individuals and teams.**
-> L14: Use AI to write code, work with documents, and browse the web. Create personal assistants or work on projects with 
-> L123: Wegent Web provides browser-based project collaboration, remote agents, knowledge, automation, and administration.
+> L7: **Wegent is an open-source, self-hostable AI workspace.** In My Tasks on **WeWork** desktop, ask AI to edit files an
+> L19: - **AI task execution (WeWork Harness)** — In **My Tasks**, choose a workspace, runtime and model. AI uses tools to
+> L143: 1. Download WeWork (Wegent Desktop). Choose the full installer starting with `WeWork_` for macOS, Windows, or Linu
 
 ## 星数曲线
 
@@ -56,4 +56,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-21 · 置信度 mid · 依据 README sha `1c4c67b0a3ce` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-27 · 置信度 low · 依据 README sha `1594062ca092` · [字段定义](../../DATASET.md)*

@@ -1,6 +1,6 @@
 # licyk/term-sd
 
-⭐ 28 · Shell · GPL-3.0 · 推送 2026-05-25 · [GitHub](https://github.com/licyk/term-sd) · 个人维护 · 中文 README
+⭐ 29 · Shell · GPL-3.0 · 推送 2026-05-25 · [GitHub](https://github.com/licyk/term-sd) · 个人维护 · 中文 README
 
 **基于 Dialog 的 AI 绘图软件安装与管理器（Bash 脚本）**
 

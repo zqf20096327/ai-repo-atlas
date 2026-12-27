@@ -1,6 +1,6 @@
 # Davidix07TV/Nest-Music
 
-⭐ 17 · Kotlin · GPL-3.0 · 推送 2026-12-22 · [GitHub](https://github.com/Davidix07TV/Nest-Music) · [官网](https://davidix07tv.github.io/Nest-Music/) · 个人维护
+⭐ 17 · Kotlin · GPL-3.0 · 推送 2026-12-27 · [GitHub](https://github.com/Davidix07TV/Nest-Music) · [官网](https://davidix07tv.github.io/Nest-Music/) · 个人维护
 
 **基于 YouTube Music 的 Android/桌面端音乐播放器**
 

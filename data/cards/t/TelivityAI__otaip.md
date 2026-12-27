@@ -1,6 +1,6 @@
 # TelivityAI/otaip
 
-⭐ 50 · TypeScript · Apache-2.0 · 推送 2026-12-24 · [GitHub](https://github.com/TelivityAI/otaip) · [官网](https://telivity.app) · 组织维护
+⭐ 50 · TypeScript · Apache-2.0 · 推送 2026-12-27 · [GitHub](https://github.com/TelivityAI/otaip) · [官网](https://telivity.app) · 组织维护
 
 **面向旅游业的 AI agent 编排平台：覆盖机票酒店全预订生命周期**
 

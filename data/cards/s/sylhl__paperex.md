@@ -1,6 +1,6 @@
 # sylhl/paperex
 
-⭐ 6 · Python · AGPL-3.0 · 推送 2026-11-15 · [GitHub](https://github.com/sylhl/paperex) · 个人维护 · 中文 README
+⭐ — · [GitHub]() · 个人维护 · 中文 README
 
 **给论文阅读者：把英文 PDF 原位翻译成可对照阅读的中文 PDF**
 
@@ -11,7 +11,7 @@
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-native` | 本体是模型或模型工具 |
-| 许可风险 | `viral` | AGPL-3.0 |
+| 许可风险 | `viral` | — |
 | 部署形态 | `desktop` | 安装包/桌面程序 |
 | 模型依赖 | local-ok | 支持本地模型 |
 | 硬件要求 | — | 无带数字的原话,不猜 |

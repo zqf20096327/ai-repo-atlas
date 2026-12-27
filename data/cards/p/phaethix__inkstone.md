@@ -1,6 +1,6 @@
 # phaethix/inkstone
 
-⭐ 19 · Python · MIT · 推送 2026-12-26 · [GitHub](https://github.com/phaethix/inkstone) · [官网](https://phaethix.github.io/inkstone/) · 个人维护
+⭐ 19 · Python · MIT · 推送 2026-12-27 · [GitHub](https://github.com/phaethix/inkstone) · [官网](https://phaethix.github.io/inkstone/) · 个人维护
 
 **小说转漫画的垂直 Agent：模型主导、预算受限、可断点续跑的生产流水线**
 

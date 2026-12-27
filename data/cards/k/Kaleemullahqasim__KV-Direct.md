@@ -1,6 +1,6 @@
 # Kaleemullahqasim/KV-Direct
 
-⭐ 11 · MIT · 推送 2026-08-12 · [GitHub](https://github.com/Kaleemullahqasim/KV-Direct) · [官网](https://kaleemullahqasim.github.io) · 组织维护 · 中文 README
+⭐ 12 · MIT · 推送 2026-08-12 · [GitHub](https://github.com/Kaleemullahqasim/KV-Direct) · [官网](https://kaleemullahqasim.github.io) · 组织维护 · 中文 README
 
 **用残差流检查点替代 KV 缓存的有界内存推理研究论文**
 

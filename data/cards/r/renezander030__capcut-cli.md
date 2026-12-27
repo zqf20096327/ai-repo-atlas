@@ -1,10 +1,10 @@
 # renezander030/capcut-cli
 
-⭐ 1,432 · JavaScript · MIT · 推送 2026-12-25 · [GitHub](https://github.com/renezander030/capcut-cli) · [官网](https://renezander.com/projects/capcut-cli) · 个人维护
+⭐ 1,435 · JavaScript · MIT · 推送 2026-12-27 · [GitHub](https://github.com/renezander030/capcut-cli) · [官网](https://renezander.com/projects/capcut-cli) · 个人维护
 
-**供编辑与 LLM agent 驱动的剪映/CapCut 草稿命令行工具**
+**给剪辑者和 LLM agent 的 CapCut/剪映草稿编辑 CLI**
 
-直接读写本地 CapCut/剪映草稿文件（draft_content.json 等）的独立 CLI，零依赖、无服务器、无需上传或 API：支持检查、创建、字幕（SRT/VTT）、配音、翻译、模板、速度音量转场等编辑，以及长视频切条成短视频。提供 CLI、类型化 JS 库、stdin JSONL 队列（对接 n8n/Make/Coze）与实验性 Wasm 只读 MCP 工具四种用法，并可将 capcut-edit 技能安装到 Claude Code/Codex/Cursor 等代理。需 Node ≥18；caption/render/translate 依赖可选的 Whisper/FFmpeg/Anthropic key。非 ByteDance 官方项目。
+独立非官方的命令行工具，直接读写本地 CapCut/剪映草稿（draft_content.json 等），无上传、API、MCP 服务器或常驻进程；输出仍是可编辑轨道的项目而非成品导出。提供 CLI、零依赖 TypeScript 库、JSONL 队列 runner（对接 n8n/Make/Coze）与实验性只读 Wasm 沙箱四种用法；可一条命令将 capcut-edit 技能装入 Claude Code/Codex/Cursor 等 agent。命令覆盖字幕（SRT/VTT 导入导出、TTS 配音、翻译）、剪辑/动画、模板、特效与长视频切短视频。渲染为低清 ffmpeg 代理预览，最终导出仍在 CapCut/剪映内人工完成；caption --cloud 会将音频上传至字节跳动。需 Node ≥ 18，0.17.x 及以下版本存在已公告的安全问题。
 
 ## 筛选速览
 
@@ -20,26 +20,27 @@
 
 ## 能力要点
 
-- JSON in/JSON out 直接读写本地草稿存储，输出仍可在 CapCut/剪映中编辑
-- 一条命令把 capcut-edit 技能装进 Claude Code、Codex、Cursor 等代理
-- capcut serve 以 JSONL 队列方式供 n8n/Make/Coze 调用
-- 实验性 Wasm 组件提供零权限的只读 inspect/diff/lint 工具
+- 直接读写本地草稿存储：JSON 进 JSON 出，无 API/服务器/上传
+- 一条命令将 capcut-edit 技能安装进 Claude Code/Codex/Cursor 等多种 agent
+- CLI、零依赖库、JSONL 队列 runner、只读 Wasm 沙箱四种使用方式
+- 字幕/配音/翻译、模板、特效、长视频切短视频等命令集
 
 ## 适用场景
 
-- 让 AI 代理生成或修改剪映/CapCut 草稿，再由人工审核渲染
-- 把原始录屏切条并加字幕成短视频
-- 批量为草稿导入/导出字幕、配音与多语言翻译版本
+- 让 LLM agent 批量生成字幕并剪辑长视频为短视频
+- 在终端创建可在 CapCut/剪映中继续编辑的草稿
+- 通过 n8n/Coze 等 workflow 用 JSONL 任务流自动化剪辑
+- 让 AI 以最小权限只读审查草稿内容与变更
 
 ## 场景标签
 
-`图像视频处理` · 领域:感知与多模态
+`语音合成` `图像视频处理` · 领域:内容生成
 
 ## 证据(README 行号)
 
+> L13: **Create and edit real CapCut / JianYing projects from the terminal — or any LLM agent.**
+> L15: Open the result in CapCut with every track still editable. capcut-cli works directly on the local draft store: JSON
 > L96: **An independent CLI for CapCut / JianYing that any LLM agent can drive — zero dependencies, no server, both namesp
-> L98: JSON in, JSON out: every command reads and writes the local draft store directly, with no MCP server or HTTP daemon
-> L109: One command installs the `capcut-edit` skill into Claude Code, Codex, Cursor, OpenCode and the other agents the `s
 
 ## 星数曲线
 
@@ -55,4 +56,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-26 · 置信度 high · 依据 README sha `458e8a2cb412` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-27 · 置信度 high · 依据 README sha `dd6b6d1c379f` · [字段定义](../../DATASET.md)*

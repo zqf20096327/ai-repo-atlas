@@ -1,6 +1,6 @@
 # microsoft/m365-copilot-eval
 
-⭐ 20 · Python · NOASSERTION · 推送 2026-12-16 · [GitHub](https://github.com/microsoft/m365-copilot-eval) · 组织维护
+⭐ 21 · Python · NOASSERTION · 推送 2026-12-16 · [GitHub](https://github.com/microsoft/m365-copilot-eval) · 组织维护
 
 **评测 M365 Copilot agent 与插件的 CLI 工具**
 

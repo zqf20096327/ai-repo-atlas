@@ -1,6 +1,6 @@
 # labsdigital95/cherry-audio-voltage-modular-ignite
 
-⭐ 379 · Rust · NOASSERTION · 推送 2026-12-24 · [GitHub](https://github.com/labsdigital95/cherry-audio-voltage-modular-ignite) · [官网](https://labsdigital95.github.io/cherry-audio-voltage-modular-ignite/) · 个人维护
+⭐ 438 · Rust · NOASSERTION · 推送 2026-12-24 · [GitHub](https://github.com/labsdigital95/cherry-audio-voltage-modular-ignite) · [官网](https://labsdigital95.github.io/cherry-audio-voltage-modular-ignite/) · 个人维护
 
 **面向模块合成器新手的 Windows 虚拟模块合成机架参考页**
 

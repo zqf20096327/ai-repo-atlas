@@ -1,6 +1,6 @@
 # bobmatnyc/trusty-tools
 
-⭐ 24 · Rust · MIT · 推送 2026-12-26 · [GitHub](https://github.com/bobmatnyc/trusty-tools) · [官网](https://trustytools.dev) · 个人维护
+⭐ 24 · Rust · MIT · 推送 2026-12-27 · [GitHub](https://github.com/bobmatnyc/trusty-tools) · [官网](https://trustytools.dev) · 个人维护
 
 **给 AI 开发者的多智能体工具套件：代码搜索/记忆/审查/编排**
 

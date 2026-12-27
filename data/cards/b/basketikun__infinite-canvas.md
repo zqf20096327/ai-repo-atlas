@@ -1,6 +1,6 @@
 # basketikun/infinite-canvas
 
-⭐ 11,482 · TypeScript · MIT · 推送 2026-12-25 · [GitHub](https://github.com/basketikun/infinite-canvas) · [官网](https://canvas.best) · 个人维护 · 中文 README
+⭐ 11,506 · TypeScript · MIT · 推送 2026-12-25 · [GitHub](https://github.com/basketikun/infinite-canvas) · [官网](https://canvas.best) · 个人维护 · 中文 README
 
 **AI 图片创作的开源无限画布工作台：生图、改图、视频生成与节点编排一体**
 

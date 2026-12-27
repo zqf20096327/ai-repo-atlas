@@ -1,6 +1,6 @@
 # anthropics/headvis
 
-⭐ 46 · Svelte · Apache-2.0 · 推送 2026-05-04 · [GitHub](https://github.com/anthropics/headvis) · 组织维护
+⭐ 45 · Svelte · Apache-2.0 · 推送 2026-05-04 · [GitHub](https://github.com/anthropics/headvis) · 组织维护
 
 **Transformer 注意力头可视化工具，面向可解释性研究者**
 

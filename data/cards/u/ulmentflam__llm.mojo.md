@@ -1,6 +1,6 @@
 # ulmentflam/llm.mojo
 
-⭐ 34 · Mojo · NOASSERTION · 推送 2026-12-24 · [GitHub](https://github.com/ulmentflam/llm.mojo) · 个人维护
+⭐ 34 · Mojo · NOASSERTION · 推送 2026-12-27 · [GitHub](https://github.com/ulmentflam/llm.mojo) · 个人维护
 
 **纯 Mojo 手写 GPU 内核的 GPT-2 训练器**
 

@@ -1,6 +1,6 @@
 # getumbrel/murmur
 
-⭐ 189 · TypeScript · MIT · 推送 2026-12-26 · [GitHub](https://github.com/getumbrel/murmur) · [官网](https://umbrel.com/murmur) · 组织维护
+⭐ 199 · TypeScript · MIT · 推送 2026-12-27 · [GitHub](https://github.com/getumbrel/murmur) · [官网](https://umbrel.com/murmur) · 组织维护
 
 **在自有硬件上与个人 AI agent 对话的多端客户端**
 

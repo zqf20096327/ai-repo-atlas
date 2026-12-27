@@ -1,6 +1,6 @@
 # thom-heinrich/piratecontextprotocol
 
-⭐ 1,050 · Python · MIT · 推送 2026-12-24 · [GitHub](https://github.com/thom-heinrich/piratecontextprotocol) · [官网](https://pcp.cx/) · 个人维护
+⭐ 1,161 · Python · MIT · 推送 2026-12-24 · [GitHub](https://github.com/thom-heinrich/piratecontextprotocol) · [官网](https://pcp.cx/) · 个人维护
 
 **让用户用 HTTPS 链接向 AI agent 分享应用访问的开放协议**
 

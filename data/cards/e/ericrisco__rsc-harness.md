@@ -1,6 +1,6 @@
 # ericrisco/rsc-harness
 
-⭐ 752 · JavaScript · MIT · 推送 2026-12-25 · [GitHub](https://github.com/ericrisco/rsc-harness) · [官网](https://ericrisco.github.io/rsc-harness/) · 个人维护
+⭐ 753 · JavaScript · MIT · 推送 2026-12-25 · [GitHub](https://github.com/ericrisco/rsc-harness) · [官网](https://ericrisco.github.io/rsc-harness/) · 个人维护
 
 **为编程 agent 搭建项目知识、技能与规则运行框架的 CLI**
 

@@ -1,6 +1,6 @@
 # sugarme/tokenizer
 
-⭐ 341 · Go · Apache-2.0 · 推送 2026-05-26 · [GitHub](https://github.com/sugarme/tokenizer) · 个人维护
+⭐ 342 · Go · Apache-2.0 · 推送 2026-05-26 · [GitHub](https://github.com/sugarme/tokenizer) · 个人维护
 
 **Go 语言 NLP 分词库：加载/训练 Word、WordPiece、BPE 模型**
 

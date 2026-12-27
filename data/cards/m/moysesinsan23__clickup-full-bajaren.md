@@ -1,6 +1,6 @@
 # moysesinsan23/clickup-full-bajaren
 
-⭐ 132 · HTML · 推送 2026-12-26 · [GitHub](https://github.com/moysesinsan23/clickup-full-bajaren) · 个人维护
+⭐ 132 · HTML · 推送 2026-12-27 · [GitHub](https://github.com/moysesinsan23/clickup-full-bajaren) · 个人维护
 
 **通过本地 MCP 服务器让 AI 助手调用 ClickUp API**
 

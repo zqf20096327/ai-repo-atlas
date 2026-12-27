@@ -1,6 +1,6 @@
 # Synapsr/Pelli-Instant
 
-⭐ 38 · TypeScript · MIT · 推送 2026-12-22 · [GitHub](https://github.com/Synapsr/Pelli-Instant) · [官网](https://instant.pelli.io) · 组织维护
+⭐ 39 · TypeScript · MIT · 推送 2026-12-22 · [GitHub](https://github.com/Synapsr/Pelli-Instant) · [官网](https://instant.pelli.io) · 组织维护
 
 **给摄影师的本地 AI 选片工具：自动筛糊片闭眼并导出 Lightroom 评分**
 

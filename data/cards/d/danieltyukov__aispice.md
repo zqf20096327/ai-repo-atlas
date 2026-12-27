@@ -1,6 +1,6 @@
 # danieltyukov/aispice
 
-⭐ 12 · Rust · MIT · 推送 2026-12-20 · [GitHub](https://github.com/danieltyukov/aispice) · [官网](https://danieltyukov.github.io/aispice/) · 个人维护
+⭐ 13 · Rust · MIT · 推送 2026-12-27 · [GitHub](https://github.com/danieltyukov/aispice) · [官网](https://danieltyukov.github.io/aispice/) · 个人维护
 
 **模拟混合信号电路 AI agent：改图、仿真、调参到通过规格**
 

@@ -1,6 +1,6 @@
 # HughPython/free-llm-api-cn
 
-⭐ 16 · 推送 2026-10-06 · [GitHub](https://github.com/HughPython/free-llm-api-cn) · 个人维护 · 中文 README
+⭐ 17 · 推送 2026-10-06 · [GitHub](https://github.com/HughPython/free-llm-api-cn) · 个人维护 · 中文 README
 
 **可直连的免费大模型 API 站点清单与接入指南**
 

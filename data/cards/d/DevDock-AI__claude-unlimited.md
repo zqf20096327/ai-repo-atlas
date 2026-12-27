@@ -1,6 +1,6 @@
 # DevDock-AI/claude-unlimited
 
-⭐ 428 · Python · MIT · 推送 2026-12-24 · [GitHub](https://github.com/DevDock-AI/claude-unlimited) · [官网](https://github.com/DevDock-AI/claude-unlimited#readme) · 组织维护
+⭐ 432 · Python · MIT · 推送 2026-12-24 · [GitHub](https://github.com/DevDock-AI/claude-unlimited) · [官网](https://github.com/DevDock-AI/claude-unlimited#readme) · 组织维护
 
 **在 Claude Code 内轮换多个订阅与 API key 的本地代理仪表盘**
 

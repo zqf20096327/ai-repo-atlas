@@ -1,6 +1,6 @@
 # synchopate/llama-modchip
 
-⭐ 1,503 · Python · Apache-2.0 · 推送 2026-12-24 · [GitHub](https://github.com/synchopate/llama-modchip) · [官网](https://synchopate.github.io/) · 组织维护
+⭐ 1,502 · Python · Apache-2.0 · 推送 2026-12-24 · [GitHub](https://github.com/synchopate/llama-modchip) · [官网](https://synchopate.github.io/) · 组织维护
 
 **在无 GPU 的 CPU/混合设备上运行 3B-763B MoE 大模型**
 

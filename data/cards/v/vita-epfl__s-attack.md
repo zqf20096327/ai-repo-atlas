@@ -1,6 +1,6 @@
 # vita-epfl/s-attack
 
-⭐ 124 · Python · AGPL-3.0 · 推送 2025-12-31 · [GitHub](https://github.com/vita-epfl/s-attack) · 组织维护
+⭐ — · [GitHub]() · 组织维护
 
 **轨迹预测模型的评测与鲁棒性研究代码库（三篇论文官方实现）**
 
@@ -11,7 +11,7 @@
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-native` | 本体是模型或模型工具 |
-| 许可风险 | `viral` | AGPL-3.0 |
+| 许可风险 | `viral` | — |
 | 部署形态 | `None` |  |
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |

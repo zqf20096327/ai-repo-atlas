@@ -1,6 +1,6 @@
 # shawnshekari/strixite
 
-⭐ 131 · C++ · AGPL-3.0 · 推送 2026-12-23 · [GitHub](https://github.com/shawnshekari/strixite) · [官网](https://huggingface.co/wemoh/Qwen3.8-Flash-Next-strixw) · 个人维护
+⭐ 133 · C++ · AGPL-3.0 · 推送 2026-12-23 · [GitHub](https://github.com/shawnshekari/strixite) · [官网](https://huggingface.co/wemoh/Qwen3.8-Flash-Next-strixw) · 个人维护
 
 **在 AMD Strix Halo 上本地运行 Qwen 模型的自研推理引擎**
 

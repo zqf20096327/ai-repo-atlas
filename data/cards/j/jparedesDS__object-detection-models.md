@@ -1,6 +1,6 @@
 # jparedesDS/object-detection-models
 
-⭐ 10 · Jupyter Notebook · MIT · 推送 2026-11-30 · [GitHub](https://github.com/jparedesDS/object-detection-models) · [官网](https://huggingface.co/jparedesDS) · 个人维护 · 中文 README
+⭐ 11 · Jupyter Notebook · MIT · 推送 2026-11-30 · [GitHub](https://github.com/jparedesDS/object-detection-models) · [官网](https://huggingface.co/jparedesDS) · 个人维护 · 中文 README
 
 **14 个 YOLO 检测模型库：面向工业检测与电竞实时视觉**
 

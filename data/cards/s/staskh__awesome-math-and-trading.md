@@ -1,6 +1,6 @@
 # staskh/awesome-math-and-trading
 
-⭐ 23 · MIT · 推送 2026-10-22 · [GitHub](https://github.com/staskh/awesome-math-and-trading) · 个人维护
+⭐ 24 · MIT · 推送 2026-10-22 · [GitHub](https://github.com/staskh/awesome-math-and-trading) · 个人维护
 
 **面向量化交易者的数学、概率与 ML 资源策展清单**
 

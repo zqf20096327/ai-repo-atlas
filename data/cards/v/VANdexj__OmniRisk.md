@@ -1,6 +1,6 @@
 # VANdexj/OmniRisk
 
-⭐ 73 · C++ · NOASSERTION · 推送 2026-11-16 · [GitHub](https://github.com/VANdexj/OmniRisk) · [官网](https://arxiv.org/abs/2609.18191) · 组织维护
+⭐ 74 · C++ · NOASSERTION · 推送 2026-11-16 · [GitHub](https://github.com/VANdexj/OmniRisk) · [官网](https://arxiv.org/abs/2609.18191) · 组织维护
 
 **四旋翼动态避障的轨迹风险评估模型：一次前向为全部机动打分**
 

@@ -1,6 +1,6 @@
 # Yaki-Mikan/alslime
 
-⭐ 12 · TypeScript · NOASSERTION · 推送 2026-11-01 · [GitHub](https://github.com/Yaki-Mikan/alslime) · [官网](https://github.com/Yaki-Mikan/alslime/blob/main/docs/manual/index.md) · 个人维护
+⭐ 12 · TypeScript · NOASSERTION · 推送 2026-12-27 · [GitHub](https://github.com/Yaki-Mikan/alslime) · [官网](https://github.com/Yaki-Mikan/alslime/blob/main/docs/manual/index.md) · 个人维护
 
 **本地运行的 AI 角色扮演前端：接入 Gemini CLI / Claude Code / Antigravity 与自设角色对话**
 

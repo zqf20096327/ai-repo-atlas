@@ -1,6 +1,6 @@
 # mrmps/classifier-dev
 
-⭐ 445 · TypeScript · MIT · 推送 2026-12-26 · [GitHub](https://github.com/mrmps/classifier-dev) · [官网](https://classifier.dev) · 个人维护
+⭐ 445 · TypeScript · MIT · 推送 2026-12-27 · [GitHub](https://github.com/mrmps/classifier-dev) · [官网](https://classifier.dev) · 个人维护
 
 **零样本文本分类 HTTP API：无需密钥即可获取标签与置信度**
 

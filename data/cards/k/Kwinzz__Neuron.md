@@ -1,6 +1,6 @@
 # Kwinzz/Neuron
 
-⭐ 5 · Rust · MIT · 推送 2026-12-25 · [GitHub](https://github.com/Kwinzz/Neuron) · [官网](https://github.com/Kwinzz/Neuron/releases/latest) · 个人维护
+⭐ 5 · Rust · MIT · 推送 2026-12-27 · [GitHub](https://github.com/Kwinzz/Neuron) · [官网](https://github.com/Kwinzz/Neuron/releases/latest) · 个人维护
 
 **给 AI coding agent 用户的桌面控制台：并行管理多个命令行代理**
 

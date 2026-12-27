@@ -1,6 +1,6 @@
 # google/tunix
 
-⭐ 2,562 · Python · Apache-2.0 · 推送 2026-12-26 · [GitHub](https://github.com/google/tunix) · 组织维护
+⭐ 2,565 · Python · Apache-2.0 · 推送 2026-12-27 · [GitHub](https://github.com/google/tunix) · 组织维护
 
 **基于 JAX/TPU 的轻量 LLM 后训练库：SFT/RL/Agentic RL**
 

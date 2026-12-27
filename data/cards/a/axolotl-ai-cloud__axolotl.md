@@ -1,6 +1,6 @@
 # axolotl-ai-cloud/axolotl
 
-⭐ 12,826 · Python · Apache-2.0 · 推送 2026-12-25 · [GitHub](https://github.com/axolotl-ai-cloud/axolotl) · [官网](https://docs.axolotl.ai) · 组织维护
+⭐ 12,827 · Python · Apache-2.0 · 推送 2026-12-25 · [GitHub](https://github.com/axolotl-ai-cloud/axolotl) · [官网](https://docs.axolotl.ai) · 组织维护
 
 **给开发者的开源 LLM 微调与后训练框架**
 

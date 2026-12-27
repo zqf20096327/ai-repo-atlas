@@ -1,6 +1,6 @@
 # comfy-addons/comfyui-sdk
 
-⭐ 269 · TypeScript · MIT · 推送 2026-04-09 · [GitHub](https://github.com/comfy-addons/comfyui-sdk) · 个人维护
+⭐ 268 · TypeScript · MIT · 推送 2026-04-09 · [GitHub](https://github.com/comfy-addons/comfyui-sdk) · 个人维护
 
 **面向开发者的 ComfyUI API TypeScript SDK 与工作流 CLI**
 

@@ -1,6 +1,6 @@
 # Aseiel/VideoHighlighter
 
-⭐ 562 · Python · AGPL-3.0 · 推送 2026-12-23 · [GitHub](https://github.com/Aseiel/VideoHighlighter) · 组织维护 · 中文 README
+⭐ 566 · Python · AGPL-3.0 · 推送 2026-12-23 · [GitHub](https://github.com/Aseiel/VideoHighlighter) · 组织维护 · 中文 README
 
 **本地离线 AI 视频分析桌面应用：找亮点、检测与字幕**
 

@@ -1,6 +1,6 @@
 # chenxiachan/thoughtdag
 
-⭐ 869 · TypeScript · MIT · 推送 2026-12-25 · [GitHub](https://github.com/chenxiachan/thoughtdag) · [官网](https://chenxiachan.github.io/thoughtdag/) · 个人维护 · 中文 README
+⭐ 873 · TypeScript · MIT · 推送 2026-12-25 · [GitHub](https://github.com/chenxiachan/thoughtdag) · [官网](https://chenxiachan.github.io/thoughtdag/) · 个人维护 · 中文 README
 
 **把 LLM 对话长成可编辑思维图谱的无限画布**
 

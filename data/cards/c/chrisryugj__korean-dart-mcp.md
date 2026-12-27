@@ -1,6 +1,6 @@
 # chrisryugj/korean-dart-mcp
 
-⭐ 135 · TypeScript · MIT · 推送 2026-12-26 · [GitHub](https://github.com/chrisryugj/korean-dart-mcp) · [官网](https://www.npmjs.com/package/korean-dart-mcp) · 个人维护
+⭐ 135 · TypeScript · MIT · 推送 2026-12-27 · [GitHub](https://github.com/chrisryugj/korean-dart-mcp) · [官网](https://www.npmjs.com/package/korean-dart-mcp) · 个人维护
 
 **韩国 DART 公示数据的 MCP 服务器：让 AI 助手查询公示、财务、股权与 XBRL**
 

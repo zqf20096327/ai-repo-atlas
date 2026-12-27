@@ -1,6 +1,6 @@
 # AungPyaeSoneUCS/OpenCV
 
-⭐ 3 · Python · 推送 2026-12-11 · [GitHub](https://github.com/AungPyaeSoneUCS/OpenCV) · [官网](https://github.com/AungPyaeSoneUCS/OpenCV) · 个人维护
+⭐ 6 · Python · 推送 2026-12-11 · [GitHub](https://github.com/AungPyaeSoneUCS/OpenCV) · [官网](https://github.com/AungPyaeSoneUCS/OpenCV) · 个人维护
 
 **缅甸历史手稿图像修复与文字分割的 CV 项目**
 

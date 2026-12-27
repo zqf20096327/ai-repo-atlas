@@ -1,6 +1,6 @@
 # pirateface/pirateface_cli
 
-⭐ 225 · Python · MIT · 推送 2026-12-26 · [GitHub](https://github.com/pirateface/pirateface_cli) · [官网](https://pirateface.co) · 组织维护
+⭐ 228 · Python · MIT · 推送 2026-12-27 · [GitHub](https://github.com/pirateface/pirateface_cli) · [官网](https://pirateface.co) · 组织维护
 
 **用 BitTorrent P2P 下载/做种 HF 模型的 CLI**
 

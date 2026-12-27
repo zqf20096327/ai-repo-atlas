@@ -1,6 +1,6 @@
 # 121forget/RustyText
 
-⭐ 5 · Rust · GPL-3.0 · 推送 2026-12-26 · [GitHub](https://github.com/121forget/RustyText) · 个人维护 · 中文 README
+⭐ 7 · Rust · GPL-3.0 · 推送 2026-12-27 · [GitHub](https://github.com/121forget/RustyText) · 个人维护 · 中文 README
 
 **Windows 原生划词工具栏：划选文字即翻译、搜索、处理与 AI 问答**
 

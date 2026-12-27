@@ -1,10 +1,10 @@
 # seeARMS/keystone
 
-⭐ 1,742 · Python · Apache-2.0 · 推送 2026-12-26 · [GitHub](https://github.com/seeARMS/keystone) · [官网](https://keystone.armstr.ng) · 个人维护
+⭐ 1,747 · Python · Apache-2.0 · 推送 2026-12-27 · [GitHub](https://github.com/seeARMS/keystone) · [官网](https://keystone.armstr.ng) · 个人维护
 
-**为 UniFi Protect 提供虚拟 AI Key/AI Port 的本地模型软件**
+**为 UniFi Protect 提供本地 AI 检测与搜索的开源虚拟 AI Key**
 
-以软件形式替代 Ubiquiti AI Key/AI Port 硬件，接入 UniFi Protect 后提供自然语言与照片搜索、事件描述生成、人脸与车牌识别、第三方 ONVIF 摄像头智能检测、语音转写等功能。搜索默认在 CPU 本地运行；事件描述需要视觉模型（Ollama 或 API）。支持 Home Assistant OS、Docker Compose、Proxmox、Debian/Ubuntu、Unraid、macOS 多种安装方式，Apache 2.0 许可，声明与 Ubiquiti 无隶属关系。
+面向 UniFi Protect 用户的本地视觉 AI 服务：在自有计算机上运行，模拟 Ubiquiti AI Key/AI Port 硬件接入 Protect。功能包括 Protect 内原生搜索栏的自然语言与图片搜索、事件文字描述、G4/G5 及第三方 ONVIF 摄像头的人脸与车牌识别、语音转写，以及为第三方摄像头提供智能检测。通过 Docker Compose、Home Assistant OS 应用、Homebrew 等多种方式安装。支持 Ollama 视觉模型或 API 提供事件描述；Apache 2.0 许可，不依赖云订阅。
 
 ## 筛选速览
 
@@ -20,26 +20,24 @@
 
 ## 能力要点
 
-- 以虚拟设备形式被 UniFi Protect 采用，无需修改数据库或固件
-- 本地自然语言与照片搜索，默认 CPU 运行无需额外配置
-- 第三方 ONVIF 摄像头（Reolink/Amcrest/Scrypted Nest）最多 10 路 HD 智能检测
-- 可选 webhooks 与 MQTT 集成 Home Assistant 或 ntfy
+- 自然语言与参考照片搜索，CPU 上本地运行无需额外设置
+- 事件描述、人脸与车牌识别、语音转写等可选功能
+- 第三方 ONVIF 摄像头通过虚拟 AI Port 获得智能检测
+- 检测描述自动映射到 Protect 内置标签并支持 MQTT/Webhook
 
 ## 适用场景
 
-- 在不购买 AI Key/AI Port 的情况下为 UniFi Protect 开启 AI 功能
-- 让 Reolink 等第三方摄像头接入 Protect 的智能检测
-- 本地人脸与车牌识别并归入 Faces/Known Vehicles
-- 把摄像头事件描述推送至 Home Assistant 自动化
+- 在 Protect 中用英文句子搜索摄像头录像
+- 为 Reolink 等第三方摄像头补齐智能检测能力
+- 本地识别人脸与车牌并归入 Protect 数据库
 
 ## 场景标签
 
-`语义搜索` `人脸识别` `语音识别` `目标检测` · 领域:知识与检索
+`语义搜索` `语音识别` `人脸识别` · 领域:知识与检索
 
 ## 证据(README 行号)
 
 > L12: UniFi Protect's best AI features — plain-English search, detailed event descriptions, face and license plate recogn
-> L26: - **Plain-English & photo search (Find Anything)** — *on by default*
 > L29: - **Event descriptions** — *needs a vision model (Ollama or API)*
 
 ## 星数曲线
@@ -56,4 +54,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-11 · 置信度 high · 依据 README sha `7890aab3a5a1` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-27 · 置信度 high · 依据 README sha `d6b9c5086091` · [字段定义](../../DATASET.md)*

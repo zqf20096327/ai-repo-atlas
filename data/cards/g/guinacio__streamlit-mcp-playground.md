@@ -1,6 +1,6 @@
 # guinacio/streamlit-mcp-playground
 
-⭐ 50 · Python · MIT · 推送 2026-12-26 · [GitHub](https://github.com/guinacio/streamlit-mcp-playground) · 个人维护
+⭐ 50 · Python · MIT · 推送 2026-12-27 · [GitHub](https://github.com/guinacio/streamlit-mcp-playground) · 个人维护
 
 **本地试运行 MCP 服务器的桌面应用：跑工具、看模型调用全程**
 

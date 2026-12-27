@@ -1,6 +1,6 @@
 # mikrotik-mcp/mikrotik-mcp
 
-⭐ 50 · TypeScript · MIT · 推送 2026-12-26 · [GitHub](https://github.com/mikrotik-mcp/mikrotik-mcp) · [官网](https://mikrotik-mcp.usestrict.dev) · 个人维护
+⭐ 52 · TypeScript · MIT · 推送 2026-12-27 · [GitHub](https://github.com/mikrotik-mcp/mikrotik-mcp) · [官网](https://mikrotik-mcp.usestrict.dev) · 个人维护
 
 **把 Claude/Codex 等 MCP 客户端接入 MikroTik 路由器的管理服务器**
 

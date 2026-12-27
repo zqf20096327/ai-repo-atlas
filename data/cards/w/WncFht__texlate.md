@@ -1,6 +1,6 @@
 # WncFht/texlate
 
-⭐ 13 · Python · NOASSERTION · 推送 2026-12-05 · [GitHub](https://github.com/WncFht/texlate) · 个人维护 · 中文 README
+⭐ 14 · Python · NOASSERTION · 推送 2026-12-27 · [GitHub](https://github.com/WncFht/texlate) · 个人维护 · 中文 README
 
 **科研人员：将 arXiv 论文译成段落级双语中文 PDF**
 

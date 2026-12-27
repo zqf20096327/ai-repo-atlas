@@ -1,6 +1,6 @@
 # ginlix-ai/LangAlpha
 
-⭐ 2,447 · Python · Apache-2.0 · 推送 2026-12-26 · [GitHub](https://github.com/ginlix-ai/LangAlpha) · [官网](https://langalpha.ai) · 组织维护 · 中文 README
+⭐ 2,450 · Python · Apache-2.0 · 推送 2026-12-27 · [GitHub](https://github.com/ginlix-ai/LangAlpha) · [官网](https://langalpha.ai) · 组织维护 · 中文 README
 
 **面向投资交易的 AI agent 框架：研究、建模到下单**
 

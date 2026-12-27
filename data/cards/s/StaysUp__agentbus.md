@@ -1,10 +1,10 @@
 # StaysUp/agentbus
 
-⭐ 795 · Go · NOASSERTION · 推送 2026-12-26 · [GitHub](https://github.com/StaysUp/agentbus) · [官网](https://agentbus.art) · 组织维护
+⭐ 795 · Go · NOASSERTION · 推送 2026-12-27 · [GitHub](https://github.com/StaysUp/agentbus) · [官网](https://agentbus.art) · 组织维护
 
-**跨厂商编码代理中间件：一个网关记录所有模型调用与成本**
+**为多厂商编码 agent 提供统一网关：记录每次模型调用与成本**
 
-以 Go 编写的本地网关，运行用户已有的编码代理（Claude Code、Codex、Antigravity、OpenCode 或任何 OpenRouter 模型），位于代理与模型厂商之间，记录每一步及每次模型调用的输入输出与成本。支持跨厂商代理互相提问、协作与校验；每个代理有 Direct/Copy 两种模式，Copy 模式下代码改动需经 Review/Apply 确认。需 macOS 或 Linux，Windows 暂不支持，依赖用户已安装的 claude/codex/agy/opencode 工具及其各自登录。
+AgentBus 运行用户已有的编码 agent（Claude Code、Codex、Antigravity、OpenCode 或任何 OpenRouter 模型），位于它们与模型厂商之间，记录每一步模型调用的内容与成本。支持多个 agent 在同一会话中互相提问、派任务、检查工作，并实时展示调用关系图。提供 Copy 工作模式：agent 只能改动自己的副本，代码变更须经 Review 与 Apply 流程写入。本地运行，会话、调用记录与密钥保存在本机数据目录。支持 curl 安装脚本、Homebrew 与 go install 源码安装，暂不支持 Windows。
 
 ## 筛选速览
 
@@ -20,16 +20,17 @@
 
 ## 能力要点
 
-- 跨厂商代理互相提问、协作与检查工作，回答回到同一会话
-- 记录每次模型调用的完整内容与成本，带实时调用关系图
-- Copy 模式在独立副本中运行代理，代码经 Review/Apply 才落地
-- API 以 OpenAPI 3.1 自描述，代理可将全部功能作为工具调用
+- 记录每次模型调用的完整内容与成本，并提供调用关系图
+- 跨厂商 agent 互操作：Claude 可向 Codex 或任意 agent 提问、派任务、请求复核
+- Copy 模式：agent 只改自己的副本，代码变更经 Review/Discard/Apply 流程
+- 数据与密钥全部保存在本地；提供 MCP 工具服务器供外部助手接入
 
 ## 适用场景
 
-- 集中查看多个编码代理的每次模型调用与花费
-- 让 Claude 与 Codex 等不同厂商代理协作完成同一任务
-- 在代理改动落地前审查并应用或丢弃变更
+- 统一管理多个厂商的编码 agent 并追踪模型调用成本
+- 让 Claude 与 Codex 在同一会话中协作与互相检查代码
+- 限制 agent 直接改动代码，通过审查流程控制变更落地
+- 在多台机器上运行 agent 并统一记录
 
 ## 场景标签
 
@@ -39,6 +40,7 @@
 
 > L17: AgentBus runs the coding agents you already have: Claude Code, Codex, Antigravity, OpenCode or any
 > L18: OpenRouter model. It sits between them and the model vendors, and it records every step.
+> L25: - **You see every model call** and what it cost: exactly what each model was sent, piece by piece,
 
 ## 星数曲线
 
@@ -54,4 +56,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-26 · 置信度 high · 依据 README sha `10411c418661` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-27 · 置信度 high · 依据 README sha `a95efa4dd9ba` · [字段定义](../../DATASET.md)*

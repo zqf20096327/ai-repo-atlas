@@ -1,6 +1,6 @@
 # oktin-labs/oktin
 
-⭐ 63 · Rust · NOASSERTION · 推送 2026-12-26 · [GitHub](https://github.com/oktin-labs/oktin) · [官网](https://oktin-labs.github.io/) · 组织维护
+⭐ 89 · Rust · NOASSERTION · 推送 2026-12-27 · [GitHub](https://github.com/oktin-labs/oktin) · [官网](https://oktin-labs.github.io/) · 组织维护
 
 **本地无头 LLM 推理引擎：直接读取 SafeTensors 生成文本**
 

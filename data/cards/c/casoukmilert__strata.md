@@ -1,6 +1,6 @@
 # casoukmilert/strata
 
-⭐ 373 · Python · NOASSERTION · 推送 2026-12-25 · [GitHub](https://github.com/casoukmilert/strata) · [官网](https://casoukmilert.github.io/strata/) · 个人维护
+⭐ 375 · Python · NOASSERTION · 推送 2026-12-27 · [GitHub](https://github.com/casoukmilert/strata) · [官网](https://casoukmilert.github.io/strata/) · 个人维护
 
 **在消费级硬件上一键运行大模型推理的本地运行时**
 

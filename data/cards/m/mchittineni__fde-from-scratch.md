@@ -1,6 +1,6 @@
 # mchittineni/fde-from-scratch
 
-⭐ 13 · JavaScript · MIT · 推送 2026-12-26 · [GitHub](https://github.com/mchittineni/fde-from-scratch) · [官网](https://mchittineni.github.io/fde-from-scratch/) · 个人维护
+⭐ 13 · JavaScript · MIT · 推送 2026-12-27 · [GitHub](https://github.com/mchittineni/fde-from-scratch) · [官网](https://mchittineni.github.io/fde-from-scratch/) · 个人维护
 
 **面向 Forward Deployed Engineer 求职者的免费开源学习指南**
 

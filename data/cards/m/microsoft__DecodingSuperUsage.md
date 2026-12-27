@@ -1,6 +1,6 @@
 # microsoft/DecodingSuperUsage
 
-⭐ 48 · MIT · 推送 2026-10-20 · [GitHub](https://github.com/microsoft/DecodingSuperUsage) · 组织维护
+⭐ 49 · MIT · 推送 2026-10-20 · [GitHub](https://github.com/microsoft/DecodingSuperUsage) · 组织维护
 
 **分析 Microsoft 365 Copilot 超级用户行为模式的 Power BI 模板工具包**
 

@@ -1,10 +1,10 @@
 # electricsheephq/lcm-x
 
-⭐ 924 · Python · MIT · 推送 2026-12-26 · [GitHub](https://github.com/electricsheephq/lcm-x) · [官网](https://losslesscontext.com/) · 组织维护
+⭐ 923 · Python · MIT · 推送 2026-12-27 · [GitHub](https://github.com/electricsheephq/lcm-x) · [官网](https://losslesscontext.com/) · 个人维护
 
-**为 Hermes Agent 提供本地无损记忆的上下文引擎插件**
+**给 Hermes Agent 提供本地无损记忆的上下文引擎插件**
 
-以 Hermes 插件形式安装的 SQLite 上下文引擎：将每轮原始消息持久化到本地存储，把旧上下文压缩为层级摘要 DAG，并保留受保护的新消息尾段；为 agent 提供 lcm_grep/lcm_recall 等 13-16 个检索工具，可在压缩后按来源谱系回查原文。默认本地运行无需 API key；云嵌入、Voyage 重排、语义检索为可选配置。要求 Hermes >= 1.0.3，v0.24.0 起插件更名，对旧安装是破坏性变更。
+以 Hermes 插件形式安装的上下文引擎，用本地 SQLite 存储（带 FTS）保留每一轮原始消息，替代一次性压缩：旧上下文压成深度感知的摘要节点并归入层级 DAG，活动提示保持有界，agent 通过一组 lcm_* 工具检索、下钻、展开被压缩内容。支持敏感信息脱敏、会话忽略规则、超大载荷外置与备份式修复；本地默认路径无需 API key，云端 embedding/rerank 为可选项。需要 Hermes >= 1.0.3。
 
 ## 筛选速览
 
@@ -20,16 +20,16 @@
 
 ## 能力要点
 
-- SQLite + FTS 本地存储保存原始消息，压缩后仍可分页恢复
-- 层级摘要 DAG 组装活跃上下文，保留来源谱系
-- 13-16 个 agent 检索工具（lcm_grep/lcm_recall/lcm_status 等）
-- 敏感信息脱敏、会话忽略模式等控制项默认关闭
+- SQLite 本地消息存储 + 层级摘要 DAG，原始消息可分页恢复
+- 16 个声明的 agent 工具（lcm_grep/lcm_recall/lcm_expand 等，默认运行时暴露 13 个）
+- 本地 FastEmbed 语义检索，可选 Voyage、OpenAI 兼容或 Ollama 后端
+- 敏感模式脱敏、会话 glob 控制、/lcm 诊断与备份优先修复
 
 ## 适用场景
 
-- Hermes Agent 长会话中找回被压缩掉的早期细节
-- 本地保留完整对话历史且不依赖云端
-- 为 Claude Code 会话配套使用对应的 LCM-X 版本
+- 长会话 agent 需要回溯早期被压缩掉的原始对话细节
+- 本地保存 Hermes 会话记忆且不依赖云端 API key
+- 控制超大工具输出挤占上下文预算的场景
 
 ## 场景标签
 
@@ -37,9 +37,9 @@
 
 ## 证据(README 行号)
 
-> L3: Lossless memory for Hermes Agent: every turn kept in a local store, not compacted away, and searchable by your agent
 > L16: hermes plugins install hermes-lcm-x --enable
 > L84: LCM-X replaces one-shot active-context compression with a SQLite-backed,
+> L130: 5. **Provides recall tools** so agents can search, inspect, and expand compacted
 
 ## 星数曲线
 
@@ -55,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-27 · 置信度 mid · 依据 README sha `c7a9c44c5602` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-27 · 置信度 mid · 依据 README sha `78b951cbb84b` · [字段定义](../../DATASET.md)*

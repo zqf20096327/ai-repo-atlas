@@ -1,6 +1,6 @@
 # martenlienen/torchode
 
-⭐ 290 · Python · MIT · 推送 2026-11-17 · [GitHub](https://github.com/martenlienen/torchode) · [官网](https://torchode.readthedocs.io) · 个人维护
+⭐ 290 · Python · MIT · 推送 2026-12-27 · [GitHub](https://github.com/martenlienen/torchode) · [官网](https://torchode.readthedocs.io) · 个人维护
 
 **为 PyTorch 提供批内并行的 ODE 求解器库**
 

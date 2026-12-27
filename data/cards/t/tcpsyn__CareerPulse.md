@@ -1,6 +1,6 @@
 # tcpsyn/CareerPulse
 
-⭐ 23 · JavaScript · NOASSERTION · 推送 2026-04-15 · [GitHub](https://github.com/tcpsyn/CareerPulse) · 个人维护
+⭐ 24 · JavaScript · NOASSERTION · 推送 2026-04-15 · [GitHub](https://github.com/tcpsyn/CareerPulse) · 个人维护
 
 **自托管求职平台：抓取14个招聘源并用AI评分、生成简历与自动填表**
 

@@ -1,6 +1,6 @@
 # archid21/rightsize
 
-⭐ 58 · TypeScript · MIT · 推送 2026-12-22 · [GitHub](https://github.com/archid21/rightsize) · [官网](https://aivalue.blog/rightsize) · 个人维护
+⭐ 57 · TypeScript · MIT · 推送 2026-12-22 · [GitHub](https://github.com/archid21/rightsize) · [官网](https://aivalue.blog/rightsize) · 个人维护
 
 **Claude Code 插件：按提示词自动选模型与投入档位以控制成本**
 

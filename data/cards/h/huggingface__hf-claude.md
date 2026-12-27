@@ -1,6 +1,6 @@
 # huggingface/hf-claude
 
-⭐ 26 · Shell · 推送 2026-08-13 · [GitHub](https://github.com/huggingface/hf-claude) · 组织维护
+⭐ 27 · Shell · 推送 2026-08-13 · [GitHub](https://github.com/huggingface/hf-claude) · 组织维护
 
 **hf CLI 扩展：通过 HF Inference Providers 启动 Claude Code**
 

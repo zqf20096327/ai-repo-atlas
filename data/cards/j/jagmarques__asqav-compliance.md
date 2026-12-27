@@ -1,6 +1,6 @@
 # jagmarques/asqav-compliance
 
-⭐ 10 · TypeScript · NOASSERTION · 推送 2026-12-12 · [GitHub](https://github.com/jagmarques/asqav-compliance) · [官网](https://asqav.com) · 个人维护
+⭐ 10 · TypeScript · NOASSERTION · 推送 2026-12-27 · [GitHub](https://github.com/jagmarques/asqav-compliance) · [官网](https://asqav.com) · 个人维护
 
 **扫描 AI agent 代码治理缺口的 CI/CD 合规 GitHub Action**
 

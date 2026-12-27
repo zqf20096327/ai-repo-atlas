@@ -1,6 +1,6 @@
 # neha23jk/EKAM_
 
-⭐ 16 · 推送 2026-06-17 · [GitHub](https://github.com/neha23jk/EKAM_) · [官网](https://ekam-kohl.vercel.app/) · 个人维护
+⭐ 17 · 推送 2026-06-17 · [GitHub](https://github.com/neha23jk/EKAM_) · [官网](https://ekam-kohl.vercel.app/) · 个人维护
 
 **面向组织者的 AI 赛事运营系统：自然语言生成蓝图并端到端执行**
 

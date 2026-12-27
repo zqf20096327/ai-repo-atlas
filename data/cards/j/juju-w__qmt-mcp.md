@@ -1,6 +1,6 @@
 # juju-w/qmt-mcp
 
-⭐ 12 · Python · NOASSERTION · 推送 2026-12-16 · [GitHub](https://github.com/juju-w/qmt-mcp) · 个人维护 · 中文 README
+⭐ 13 · Python · NOASSERTION · 推送 2026-12-16 · [GitHub](https://github.com/juju-w/qmt-mcp) · 个人维护 · 中文 README
 
 **把 QMT 行情/账户变成 MCP 服务，供 AI Agent 调用**
 

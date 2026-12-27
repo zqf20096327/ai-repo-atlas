@@ -1,6 +1,6 @@
 # LZD88/CareerFlow-AI-Platform
 
-⭐ 3 · Java · 推送 2026-11-11 · [GitHub](https://github.com/LZD88/CareerFlow-AI-Platform) · 个人维护 · 中文 README
+⭐ — · [GitHub]() · 个人维护 · 中文 README
 
 **面向职业培训机构的报名收款与 AI 面试辅导业务平台**
 

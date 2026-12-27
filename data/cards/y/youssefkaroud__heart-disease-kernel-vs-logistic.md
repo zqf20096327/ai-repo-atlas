@@ -1,6 +1,6 @@
 # youssefkaroud/heart-disease-kernel-vs-logistic
 
-⭐ 3 · Jupyter Notebook · MIT · 推送 2026-12-09 · [GitHub](https://github.com/youssefkaroud/heart-disease-kernel-vs-logistic) · 组织维护
+⭐ 5 · Jupyter Notebook · MIT · 推送 2026-12-09 · [GitHub](https://github.com/youssefkaroud/heart-disease-kernel-vs-logistic) · 组织维护
 
 **心脏病数据上核方法与逻辑回归的对比研究笔记本**
 

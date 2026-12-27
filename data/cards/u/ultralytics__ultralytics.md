@@ -1,10 +1,10 @@
 # ultralytics/ultralytics
 
-⭐ 64,556 · Python · AGPL-3.0 · 推送 2026-12-26 · [GitHub](https://github.com/ultralytics/ultralytics) · [官网](https://platform.ultralytics.com) · 组织维护
+⭐ 64,571 · Python · AGPL-3.0 · 推送 2026-12-27 · [GitHub](https://github.com/ultralytics/ultralytics) · [官网](https://platform.ultralytics.com) · 组织维护
 
-**YOLO 系列视觉模型库：检测/分割/姿态/跟踪一站式训练与推理**
+**面向开发者的 YOLO 系列视觉模型库，覆盖检测、分割、姿态等任务**
 
-Ultralytics 的 YOLO 模型 Python 包，支持目标检测、实例/语义分割、深度估计、图像分类、姿态估计、旋转框检测与视频目标跟踪等任务，各任务模型分别在 COCO、Cityscapes、ImageNet、DOTAv1 等数据集上预训练，首次使用自动下载权重。提供 CLI（yolo 命令）与 Python API 两种使用方式，覆盖训练、验证、预测与部署。安装要求 Python>=3.8 与 PyTorch>=1.8，另提供 Conda、Docker 与源码安装方式；商业使用需申请企业许可。
+Ultralytics 维护的 YOLO 模型库，提供目标检测、实例/语义分割、深度估计、图像分类、姿态估计、目标跟踪与旋转框检测任务，模型在 COCO、Cityscapes、ImageNet、DOTAv1 等数据集上预训练，首次使用自动下载权重。通过 pip 安装，提供 CLI（yolo 命令）与 Python API 两种调用方式，支持训练、验证、预测与部署，另有 Conda、Docker 与 Git 源码安装途径；商业使用需申请企业许可。
 
 ## 筛选速览
 
@@ -26,17 +26,17 @@ Ultralytics 的 YOLO 模型 Python 包，支持目标检测、实例/语义分�
 
 ## 能力要点
 
-- 一个包覆盖 7 类视觉任务（检测/分割/深度/分类/姿态/OBB/跟踪）
-- CLI 与 Python API 两种调用方式，预训练权重自动下载
-- 各任务均有 n/s/m/l/x 五档模型及公开基准数据
-- 支持 Conda/Docker/Git 源码等多种安装途径
+- 覆盖检测、分割、深度、分类、姿态、OBB 等多任务的预训练模型（YOLOv3 至 YOLO26）
+- CLI 与 Python API 两种调用方式，配置参数一致
+- 跟踪模式兼容 Detection/Segmentation/Pose/OBB 模型
+- 提供 Colab/Kaggle/Binder 在线环境入口
 
 ## 适用场景
 
-- 在图像和视频上做目标检测、分割与目标跟踪
-- 训练自定义数据集的检测或姿态估计模型
-- 部署轻量级检测模型到边缘设备
-- 做旋转框检测（遥感等 DOTA 类任务）
+- 在图像或视频上运行目标检测与实例分割
+- 在自己的数据集上训练并验证 YOLO 模型
+- 行人姿态估计与视频帧间目标跟踪
+- 遥感图像旋转框检测（DOTAv1 预训练）
 
 ## 场景标签
 
@@ -45,8 +45,8 @@ Ultralytics 的 YOLO 模型 Python 包，支持目标检测、实例/语义分�
 ## 证据(README 行号)
 
 > L19: Ultralytics creates cutting-edge, state-of-the-art (SOTA) YOLO models built on years of foundational research in co
-> L91: Ultralytics supports a wide range of YOLO models, from early versions like YOLOv3 to the latest YOLO26. The tables 
 > L65: You can use Ultralytics YOLO directly from the Command Line Interface (CLI) with the `yolo` command:
+> L91: Ultralytics supports a wide range of YOLO models, from early versions like YOLOv3 to the latest YOLO26. The tables 
 
 ## 星数曲线
 
@@ -62,4 +62,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-24 · 置信度 high · 依据 README sha `99500c1919bd` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-27 · 置信度 mid · 依据 README sha `7675bdc9abf4` · [字段定义](../../DATASET.md)*

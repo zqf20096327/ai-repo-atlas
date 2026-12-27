@@ -1,6 +1,6 @@
 # 852wa/ComfyUI-ColorshiftColor
 
-⭐ 56 · Python · MIT · 推送 2026-12-24 · [GitHub](https://github.com/852wa/ComfyUI-ColorshiftColor) · 个人维护
+⭐ 57 · Python · MIT · 推送 2026-12-24 · [GitHub](https://github.com/852wa/ComfyUI-ColorshiftColor) · 个人维护
 
 **ComfyUI 调色板换色自定义节点：按调色板减色与替换图像颜色**
 

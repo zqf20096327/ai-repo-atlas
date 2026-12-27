@@ -1,6 +1,6 @@
 # manifatura/manifatura
 
-⭐ 3 · Rust · MIT · 推送 2026-12-26 · [GitHub](https://github.com/manifatura/manifatura) · [官网](https://manifatura.dev) · 组织维护
+⭐ 5 · Rust · MIT · 推送 2026-12-26 · [GitHub](https://github.com/manifatura/manifatura) · [官网](https://manifatura.dev) · 组织维护
 
 **Rust 库：在自己的程序中构建 agent 循环**
 

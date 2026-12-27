@@ -1,6 +1,6 @@
 # FurkanGozukara/Stable-Diffusion
 
-⭐ 2,801 · Jupyter Notebook · NOASSERTION · 推送 2026-12-26 · [GitHub](https://github.com/FurkanGozukara/Stable-Diffusion) · [官网](https://www.youtube.com/SECourses) · 个人维护
+⭐ 2,800 · Jupyter Notebook · NOASSERTION · 推送 2026-12-26 · [GitHub](https://github.com/FurkanGozukara/Stable-Diffusion) · [官网](https://www.youtube.com/SECourses) · 个人维护
 
 **生成式 AI 图像/视频教程集合：面向学习者的教学与指南**
 

@@ -1,6 +1,6 @@
 # rayyume/RayNews-Reader
 
-⭐ 23 · Python · 推送 2026-12-26 · [GitHub](https://github.com/rayyume/RayNews-Reader) · [官网](https://news.rayyu.me/) · 个人维护 · 中文 README
+⭐ 24 · Python · 推送 2026-12-27 · [GitHub](https://github.com/rayyume/RayNews-Reader) · [官网](https://news.rayyu.me/) · 个人维护 · 中文 README
 
 **自托管新闻聚合阅读器：把 TG 频道变成带 AI 摘要翻译的个人新闻站**
 

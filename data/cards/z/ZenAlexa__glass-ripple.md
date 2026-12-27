@@ -1,6 +1,6 @@
 # ZenAlexa/glass-ripple
 
-⭐ 13 · TypeScript · MIT · 推送 2026-07-28 · [GitHub](https://github.com/ZenAlexa/glass-ripple) · [官网](https://zenalexa.github.io/glass-ripple/) · 个人维护
+⭐ 14 · TypeScript · MIT · 推送 2026-07-28 · [GitHub](https://github.com/ZenAlexa/glass-ripple) · [官网](https://zenalexa.github.io/glass-ripple/) · 个人维护
 
 **面向 AI 产品落地页的 GPU 波纹 Hero 视觉效果库**
 

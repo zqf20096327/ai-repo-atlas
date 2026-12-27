@@ -1,10 +1,10 @@
 # youichi-uda/godot-mcp-pro
 
-⭐ 662 · GDScript · NOASSERTION · 推送 2026-12-24 · [GitHub](https://github.com/youichi-uda/godot-mcp-pro) · [官网](https://godot-mcp.abyo.net/) · 个人维护
+⭐ 662 · GDScript · NOASSERTION · 推送 2026-12-27 · [GitHub](https://github.com/youichi-uda/godot-mcp-pro) · [官网](https://godot-mcp.abyo.net/) · 个人维护
 
-**让 AI 助手在 Godot 4 编辑器中建场景、写脚本并试玩游戏的 MCP 服务器**
+**让 AI 助手在 Godot 4 编辑器内建场景、写脚本、跑游戏试玩**
 
-面向 Godot 4.4+ 的 MCP 服务器与编辑器插件：AI 客户端经 stdio 或本地 HTTP 连接服务器，插件与打开的编辑器通信，提供 63 个工具覆盖场景/节点/脚本/资源/瓦片地图/动画的读写，以及运行游戏、模拟键鼠输入、读取报错与截图。带 History 标签的检查点机制可回滚 AI 修改，`setup.cmd doctor` 可无 AI 诊断连接问题。另有 $15 一次性付费完整版（209 个工具），增加 bug 重放、测试与项目分析。
+面向 Godot 4.4+ 的 MCP 服务器与编辑器插件：AI 客户端经 stdio 或本地 HTTP 连接服务器，插件再连到已打开的编辑器，提供 63 个工具覆盖场景、节点、脚本（GDScript/C#）、资源、tilemap、动画、运行中游戏与模拟输入；编辑器面板提供 History 检查点可逐文件回退 AI 改动。Windows 包内置 Node.js，macOS/Linux 安装脚本可下载；提供 setup.cmd/doctor/repair/undo 子命令做诊断与修复。免费版即本仓库，另有 209 工具的一次性付费完整版（bug 重放、测试、项目分析等）。
 
 ## 筛选速览
 
@@ -20,16 +20,16 @@
 
 ## 能力要点
 
-- 63 个 MCP 工具覆盖场景、脚本、输入模拟、报错读取与截图
-- History 标签逐行记录工具改动并支持选择性回滚
-- Windows 包内置 Node.js，无需 Python/uv/npm install
-- 同一插件供 Free 与付费完整版（209 工具）共用
+- 63 个 MCP 工具覆盖场景/脚本/运行游戏/模拟输入/截图/错误读取
+- 编辑器内 History 检查点回退 AI 改动（存于 .godot_mcp/，Git 忽略）
+- check_connection 与 setup.cmd doctor 无 AI 也可诊断连接问题
+- 本地运行、无账号无遥测，支持十余种 MCP 客户端
 
 ## 适用场景
 
-- 让 Claude Code/Cursor 等 AI 客户端在 Godot 工程里建场景写脚本
-- AI 自动试玩游戏并修复运行报错
-- 多人/多项目时按环境变量隔离编辑器连接
+- 让 Claude Code/Cursor 等客户端直接操作 Godot 编辑器搭关卡、写脚本
+- AI 自动运行游戏、读报错并修复
+- 回退或审计 AI 对场景/脚本/项目设置做出的修改
 
 ## 场景标签
 
@@ -55,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-26 · 置信度 high · 依据 README sha `3c34dca6b498` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-27 · 置信度 mid · 依据 README sha `1f33f78e5b96` · [字段定义](../../DATASET.md)*

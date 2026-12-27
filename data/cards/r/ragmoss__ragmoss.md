@@ -1,6 +1,6 @@
 # ragmoss/ragmoss
 
-⭐ 3 · Python · Apache-2.0 · 推送 2026-12-24 · [GitHub](https://github.com/ragmoss/ragmoss) · [官网](https://ragmoss.github.io/ragmoss/) · 个人维护
+⭐ 3 · Python · Apache-2.0 · 推送 2026-12-27 · [GitHub](https://github.com/ragmoss/ragmoss) · [官网](https://ragmoss.github.io/ragmoss/) · 个人维护
 
 **自托管 RAG MCP 服务：供本地 AI agent 存取与检索知识**
 

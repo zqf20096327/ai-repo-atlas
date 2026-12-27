@@ -1,6 +1,6 @@
 # openai/openai-live-esp32
 
-⭐ 801 · C · Apache-2.0 · 推送 2026-12-26 · [GitHub](https://github.com/openai/openai-live-esp32) · 组织维护
+⭐ 1,096 · C · Apache-2.0 · 推送 2026-12-27 · [GitHub](https://github.com/openai/openai-live-esp32) · 组织维护
 
 **为 ESP32-S3 开发者提供的 OpenAI Live API 语音助手 SDK**
 

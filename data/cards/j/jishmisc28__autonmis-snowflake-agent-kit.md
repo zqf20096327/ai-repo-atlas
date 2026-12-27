@@ -1,6 +1,6 @@
 # jishmisc28/autonmis-snowflake-agent-kit
 
-⭐ 5 · Python · Apache-2.0 · 推送 2026-11-16 · [GitHub](https://github.com/jishmisc28/autonmis-snowflake-agent-kit) · 个人维护
+⭐ 5 · Python · Apache-2.0 · 推送 2026-12-27 · [GitHub](https://github.com/jishmisc28/autonmis-snowflake-agent-kit) · 个人维护
 
 **为自主 AI agent 提供 Snowflake 连接池与前缀缓存稳定化**
 

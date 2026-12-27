@@ -1,6 +1,6 @@
 # vitali84/pdf-to-csv-table-extactor
 
-⭐ 152 · Python · MIT · 推送 2026-12-25 · [GitHub](https://github.com/vitali84/pdf-to-csv-table-extactor) · [官网](https://tablecsv.com) · 个人维护
+⭐ 152 · Python · MIT · 推送 2026-12-26 · [GitHub](https://github.com/vitali84/pdf-to-csv-table-extactor) · [官网](https://tablecsv.com) · 个人维护
 
 **本地运行的 PDF/图像表格提取库：输出 CSV/JSON/Markdown**
 

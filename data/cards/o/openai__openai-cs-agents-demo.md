@@ -1,6 +1,6 @@
 # openai/openai-cs-agents-demo
 
-⭐ 6,646 · Python · MIT · 推送 2026-12-26 · [GitHub](https://github.com/openai/openai-cs-agents-demo) · 组织维护
+⭐ 6,645 · Python · MIT · 推送 2026-12-27 · [GitHub](https://github.com/openai/openai-cs-agents-demo) · 组织维护
 
 **基于 OpenAI Agents SDK 的客服多智能体演示应用**
 

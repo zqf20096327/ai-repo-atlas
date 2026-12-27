@@ -1,6 +1,6 @@
 # webshark/siftlater
 
-⭐ 11 · TypeScript · AGPL-3.0 · 推送 2026-12-22 · [GitHub](https://github.com/webshark/siftlater) · [官网](https://siftlater.com) · 个人维护
+⭐ 12 · TypeScript · AGPL-3.0 · 推送 2026-12-22 · [GitHub](https://github.com/webshark/siftlater) · [官网](https://siftlater.com) · 个人维护
 
 **自托管的稍后读收件箱：Telegram 投递，AI 总结并按主题归档**
 

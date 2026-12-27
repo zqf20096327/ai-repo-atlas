@@ -1,6 +1,6 @@
 # chaibuilder/core
 
-⭐ 499 · TypeScript · BSD-3-Clause · 推送 2026-12-25 · [GitHub](https://github.com/chaibuilder/core) · [官网](https://chaibuilder.com) · 组织维护
+⭐ 499 · TypeScript · BSD-3-Clause · 推送 2026-12-27 · [GitHub](https://github.com/chaibuilder/core) · [官网](https://chaibuilder.com) · 组织维护
 
 **给 Next.js 开发者的开源可视化建站工具，含 AI 辅助编辑**
 

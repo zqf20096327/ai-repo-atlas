@@ -1,6 +1,6 @@
 # 1picassoai/orochi
 
-⭐ 26 · C++ · NOASSERTION · 推送 2026-12-26 · [GitHub](https://github.com/1picassoai/orochi) · [官网](https://orochi.juvina.ai) · 个人维护 · 中文 README
+⭐ 29 · C++ · NOASSERTION · 推送 2026-12-26 · [GitHub](https://github.com/1picassoai/orochi) · [官网](https://orochi.juvina.ai) · 个人维护 · 中文 README
 
 **消费级 8-16 GB GPU 上运行 30B/35B LLM 的 C++17 Vulkan 推理引擎**
 

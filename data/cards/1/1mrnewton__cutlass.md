@@ -1,6 +1,6 @@
 # 1mrnewton/cutlass
 
-⭐ 131 · Rust · Apache-2.0 · 推送 2026-12-26 · [GitHub](https://github.com/1mrnewton/cutlass) · [官网](https://cutlass.sh) · 个人维护
+⭐ 139 · Rust · Apache-2.0 · 推送 2026-12-27 · [GitHub](https://github.com/1mrnewton/cutlass) · [官网](https://cutlass.sh) · 个人维护
 
 **开源跨平台视频剪辑器，内置可对话的编辑助手与 MCP 服务**
 

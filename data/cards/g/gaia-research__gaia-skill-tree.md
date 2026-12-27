@@ -1,6 +1,6 @@
 # gaia-research/gaia-skill-tree
 
-⭐ 23 · Python · NOASSERTION · 推送 2026-12-26 · [GitHub](https://github.com/gaia-research/gaia-skill-tree) · [官网](https://gaiaskilltree.com/) · 个人维护
+⭐ 23 · Python · NOASSERTION · 推送 2026-12-27 · [GitHub](https://github.com/gaia-research/gaia-skill-tree) · [官网](https://gaiaskilltree.com/) · 个人维护
 
 **AI agent 技能的开放登记册：验证、评级并按树状图归档技能**
 

@@ -1,6 +1,6 @@
 # pepuscz/strix-halo-llm
 
-⭐ 42 · Python · MIT · 推送 2026-12-26 · [GitHub](https://github.com/pepuscz/strix-halo-llm) · 个人维护
+⭐ 42 · Python · MIT · 推送 2026-12-27 · [GitHub](https://github.com/pepuscz/strix-halo-llm) · 个人维护
 
 **为 Strix Halo 硬件提供六个大模型的 Ansible 部署配方与实测数据**
 

@@ -1,6 +1,6 @@
 # kizuna-ai-lab/sokuji
 
-⭐ 1,608 · TypeScript · AGPL-3.0 · 推送 2026-12-26 · [GitHub](https://github.com/kizuna-ai-lab/sokuji) · [官网](https://sokuji.kizuna.ai) · 组织维护 · 中文 README
+⭐ 1,609 · TypeScript · AGPL-3.0 · 推送 2026-12-26 · [GitHub](https://github.com/kizuna-ai-lab/sokuji) · [官网](https://sokuji.kizuna.ai) · 组织维护 · 中文 README
 
 **双语会议实时双向语音翻译应用：桌面端与浏览器扩展**
 

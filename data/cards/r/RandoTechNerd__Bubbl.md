@@ -1,6 +1,6 @@
 # RandoTechNerd/Bubbl
 
-⭐ 4 · Python · GPL-3.0 · 推送 2026-12-26 · [GitHub](https://github.com/RandoTechNerd/Bubbl) · [官网](https://bubbl.my) · 个人维护
+⭐ 4 · Python · GPL-3.0 · 推送 2026-12-27 · [GitHub](https://github.com/RandoTechNerd/Bubbl) · [官网](https://bubbl.my) · 个人维护
 
 **Windows 语音操控工具：说出指令，气泡透镜预览后替你点击**
 

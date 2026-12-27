@@ -1,6 +1,6 @@
 # robert-mcdermott/astrum
 
-⭐ 3 · Rust · Apache-2.0 · 推送 2026-12-22 · [GitHub](https://github.com/robert-mcdermott/astrum) · [官网](https://robert-mcdermott.github.io/astrum/) · 个人维护
+⭐ — · [GitHub]() · 个人维护
 
 **持久化终端（标签/分屏/鼠标），内置可操作 shell 的 AI agent**
 
@@ -11,7 +11,7 @@
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-enhanced` | 去掉 AI 部分产品仍成立 |
-| 许可风险 | `permissive` | Apache-2.0 |
+| 许可风险 | `permissive` | — |
 | 部署形态 | `desktop` | 安装包/桌面程序 |
 | 模型依赖 | local-ok | 支持本地模型 |
 | 硬件要求 | — | 无带数字的原话,不猜 |

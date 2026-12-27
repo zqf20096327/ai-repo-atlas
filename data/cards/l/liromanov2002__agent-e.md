@@ -1,6 +1,6 @@
 # liromanov2002/agent-e
 
-⭐ 367 · Rust · NOASSERTION · 推送 2026-12-24 · [GitHub](https://github.com/liromanov2002/agent-e) · [官网](https://liromanov2002.github.io/agent-e/) · 个人维护
+⭐ 436 · Rust · NOASSERTION · 推送 2026-12-24 · [GitHub](https://github.com/liromanov2002/agent-e) · [官网](https://liromanov2002.github.io/agent-e/) · 个人维护
 
 **Windows 桌面自动化工具：任务调度、脚本工作流与应用控制**
 

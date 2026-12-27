@@ -1,6 +1,6 @@
 # ryanduguid/DrDebits
 
-⭐ 14 · Rust · Apache-2.0 · 推送 2026-12-26 · [GitHub](https://github.com/ryanduguid/DrDebits) · [官网](https://duguid.com.au/tools/refusals/#drdebits) · 个人维护
+⭐ 14 · Rust · Apache-2.0 · 推送 2026-12-27 · [GitHub](https://github.com/ryanduguid/DrDebits) · [官网](https://duguid.com.au/tools/refusals/#drdebits) · 个人维护
 
 **面向澳洲税务从业者的 LLM 护栏与合规检查工具**
 

@@ -1,6 +1,6 @@
 # crp4222/PrivAiTe
 
-⭐ 88 · Python · BSD-3-Clause · 推送 2026-12-22 · [GitHub](https://github.com/crp4222/PrivAiTe) · [官网](https://crp4222.github.io/PrivAiTe/) · 个人维护
+⭐ 89 · Python · BSD-3-Clause · 推送 2026-12-22 · [GitHub](https://github.com/crp4222/PrivAiTe) · [官网](https://crp4222.github.io/PrivAiTe/) · 个人维护
 
 **本地脱敏代理：在请求发往 LLM 前清除 PII 与密钥**
 

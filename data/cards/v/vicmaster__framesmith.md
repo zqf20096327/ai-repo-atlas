@@ -1,6 +1,6 @@
 # vicmaster/framesmith
 
-⭐ 19 · TypeScript · MIT · 推送 2026-12-20 · [GitHub](https://github.com/vicmaster/framesmith) · [官网](https://framesmith.dev) · 个人维护
+⭐ 19 · TypeScript · MIT · 推送 2026-12-27 · [GitHub](https://github.com/vicmaster/framesmith) · [官网](https://framesmith.dev) · 个人维护
 
 **MCP 服务器：让 AI 编码代理先产出可审阅的 UI 设计再写代码**
 

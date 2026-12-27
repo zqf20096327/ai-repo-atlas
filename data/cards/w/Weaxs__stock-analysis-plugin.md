@@ -1,6 +1,6 @@
 # Weaxs/stock-analysis-plugin
 
-⭐ 125 · Python · MIT · 推送 2026-12-26 · [GitHub](https://github.com/Weaxs/stock-analysis-plugin) · [官网](https://www.npmjs.com/package/stock-analysis-plugin) · 个人维护 · 中文 README
+⭐ 125 · Python · MIT · 推送 2026-12-27 · [GitHub](https://github.com/Weaxs/stock-analysis-plugin) · [官网](https://www.npmjs.com/package/stock-analysis-plugin) · 个人维护 · 中文 README
 
 **面向 AI Agent 的股票研究工具包，覆盖六个市场**
 

@@ -1,6 +1,6 @@
 # MCG-NJU/HATReID-MOT
 
-⭐ 41 · Python · Apache-2.0 · 推送 2026-07-23 · [GitHub](https://github.com/MCG-NJU/HATReID-MOT) · [官网](https://arxiv.org/abs/2503.12562) · 组织维护
+⭐ 40 · Python · Apache-2.0 · 推送 2026-07-23 · [GitHub](https://github.com/MCG-NJU/HATReID-MOT) · [官网](https://arxiv.org/abs/2503.12562) · 组织维护
 
 **利用历史信息变换 ReID 特征的多目标跟踪算法官方实现**
 

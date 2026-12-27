@@ -1,6 +1,6 @@
 # openpol-world/openpol
 
-⭐ 4 · JavaScript · AGPL-3.0 · 推送 2026-12-26 · [GitHub](https://github.com/openpol-world/openpol) · [官网](https://openpol-world.github.io/openpol/) · 组织维护
+⭐ 7 · JavaScript · AGPL-3.0 · 推送 2026-12-27 · [GitHub](https://github.com/openpol-world/openpol) · [官网](https://openpol-world.github.io/openpol/) · 组织维护
 
 **面向网络攻击受害者的社区共治 AI 项目（原型阶段）**
 

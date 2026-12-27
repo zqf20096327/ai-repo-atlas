@@ -1,6 +1,6 @@
 # hbofz/NeSLE
 
-⭐ 36 · Python · MIT · 推送 2026-11-11 · [GitHub](https://github.com/hbofz/NeSLE) · [官网](https://github.com/hbofz/NeSLE/tree/main/docs) · 个人维护
+⭐ 37 · Python · MIT · 推送 2026-11-11 · [GitHub](https://github.com/hbofz/NeSLE) · [官网](https://github.com/hbofz/NeSLE/tree/main/docs) · 个人维护
 
 **把 NES 模拟器跑进 CUDA 内核，为 RL 训练提供 GPU 并行环境**
 

@@ -1,6 +1,6 @@
 # chandshy/mailpouch
 
-⭐ 20 · TypeScript · MIT · 推送 2026-12-23 · [GitHub](https://github.com/chandshy/mailpouch) · [官网](https://www.npmjs.com/package/mailpouch) · 个人维护
+⭐ 20 · TypeScript · MIT · 推送 2026-12-26 · [GitHub](https://github.com/chandshy/mailpouch) · [官网](https://www.npmjs.com/package/mailpouch) · 个人维护
 
 **本地 MCP server：让 AI agent 权限受控地访问 Proton Mail 与 IMAP 邮箱**
 

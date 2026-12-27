@@ -1,6 +1,6 @@
 # vok-sh/vok
 
-⭐ 41 · TypeScript · Apache-2.0 · 推送 2026-12-26 · [GitHub](https://github.com/vok-sh/vok) · [官网](https://vok.sh) · 组织维护
+⭐ 41 · TypeScript · Apache-2.0 · 推送 2026-12-27 · [GitHub](https://github.com/vok-sh/vok) · [官网](https://vok.sh) · 组织维护
 
 **给开发者的零 Python 本地 LLM/多模态推理引擎与自托管编译器**
 

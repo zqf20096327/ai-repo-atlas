@@ -1,6 +1,6 @@
 # MahdiyarGHD/GheychiApp
 
-⭐ 131 · C# · GPL-3.0 · 推送 2026-12-25 · [GitHub](https://github.com/MahdiyarGHD/GheychiApp) · 个人维护
+⭐ 132 · C# · GPL-3.0 · 推送 2026-12-27 · [GitHub](https://github.com/MahdiyarGHD/GheychiApp) · 个人维护
 
 **隐私优先 Android 短信应用，本地 AI 识别骚扰短信**
 

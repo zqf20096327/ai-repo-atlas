@@ -1,6 +1,6 @@
 # DreamSoul-AI/RPipe
 
-⭐ 25 · Python · MIT · 推送 2026-12-25 · [GitHub](https://github.com/DreamSoul-AI/RPipe) · 个人维护 · 中文 README
+⭐ 25 · Python · MIT · 推送 2026-12-27 · [GitHub](https://github.com/DreamSoul-AI/RPipe) · 个人维护 · 中文 README
 
 **给科研人员的可复制修改实验流水线代码起点**
 

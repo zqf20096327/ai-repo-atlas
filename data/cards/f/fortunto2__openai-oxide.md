@@ -1,6 +1,6 @@
 # fortunto2/openai-oxide
 
-⭐ 32 · Rust · MIT · 推送 2026-12-24 · [GitHub](https://github.com/fortunto2/openai-oxide) · [官网](https://fortunto2.github.io/openai-oxide/) · 个人维护
+⭐ 32 · Rust · MIT · 推送 2026-12-27 · [GitHub](https://github.com/fortunto2/openai-oxide) · [官网](https://fortunto2.github.io/openai-oxide/) · 个人维护
 
 **给 Rust/Node/Python 开发者的 OpenAI API 客户端 SDK**
 

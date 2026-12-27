@@ -1,6 +1,6 @@
 # JouleDown/BimDown
 
-⭐ 21 · TypeScript · MIT · 推送 2026-12-26 · [GitHub](https://github.com/JouleDown/BimDown) · [官网](https://bim.jouledown.com) · 组织维护 · 中文 README
+⭐ 21 · TypeScript · MIT · 推送 2026-12-27 · [GitHub](https://github.com/JouleDown/BimDown) · [官网](https://bim.jouledown.com) · 组织维护 · 中文 README
 
 **供建筑师与 AI agent 使用的纯文本 BIM 开放格式**
 

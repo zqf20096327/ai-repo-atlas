@@ -1,6 +1,6 @@
 # shuishuipingan/trae2api-hub
 
-⭐ 149 · Python · MIT · 推送 2026-12-25 · [GitHub](https://github.com/shuishuipingan/trae2api-hub) · [官网](https://trae2api-hub-eybpg15659n.qoder.zone/) · 个人维护 · 中文 README
+⭐ 150 · Python · MIT · 推送 2026-12-25 · [GitHub](https://github.com/shuishuipingan/trae2api-hub) · [官网](https://trae2api-hub-eybpg15659n.qoder.zone/) · 个人维护 · 中文 README
 
 **把 Trae 双区多账号模型服务封装为 OpenAI 兼容 API 的网关**
 

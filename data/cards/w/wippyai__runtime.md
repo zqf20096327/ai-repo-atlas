@@ -1,6 +1,6 @@
 # wippyai/runtime
 
-⭐ 19 · Go · MPL-2.0 · 推送 2026-12-26 · [GitHub](https://github.com/wippyai/runtime) · [官网](https://wippy.ai/) · 组织维护
+⭐ 19 · Go · MPL-2.0 · 推送 2026-12-27 · [GitHub](https://github.com/wippyai/runtime) · [官网](https://wippy.ai/) · 组织维护
 
 **开源 AI 代理与应用运行时：以 Lua 和 WASM actor 构建应用**
 

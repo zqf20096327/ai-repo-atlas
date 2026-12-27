@@ -1,6 +1,6 @@
 # Ted0321/kotetsu-work-ai-skills
 
-⭐ 56 · HTML · MIT · 推送 2026-08-16 · [GitHub](https://github.com/Ted0321/kotetsu-work-ai-skills) · [官网](https://x.com/kotetsu_0321) · 个人维护 · 中文 README
+⭐ 56 · HTML · MIT · 推送 2026-12-27 · [GitHub](https://github.com/Ted0321/kotetsu-work-ai-skills) · [官网](https://x.com/kotetsu_0321) · 个人维护 · 中文 README
 
 **面向工作场景的 AI 技能（SKILL.md）配布仓库，7 个技能**
 

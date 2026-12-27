@@ -1,6 +1,6 @@
 # AdgaiWalker/gefei-agent
 
-⭐ 10 · Python · NOASSERTION · 推送 2026-12-07 · [GitHub](https://github.com/AdgaiWalker/gefei-agent) · 个人维护 · 中文 README
+⭐ 11 · Python · NOASSERTION · 推送 2026-12-07 · [GitHub](https://github.com/AdgaiWalker/gefei-agent) · 个人维护 · 中文 README
 
 **把哥流出海 SEO/GEO 方法论蒸馏成 AI Agent 可用的技能包**
 

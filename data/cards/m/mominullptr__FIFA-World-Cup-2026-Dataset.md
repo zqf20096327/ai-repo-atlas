@@ -1,6 +1,6 @@
 # mominullptr/FIFA-World-Cup-2026-Dataset
 
-⭐ 75 · Python · CC0-1.0 · 推送 2026-12-17 · [GitHub](https://github.com/mominullptr/FIFA-World-Cup-2026-Dataset) · [官网](https://mominullptr.github.io/FIFA-World-Cup-2026-Dataset/) · 个人维护
+⭐ 76 · Python · CC0-1.0 · 推送 2026-12-17 · [GitHub](https://github.com/mominullptr/FIFA-World-Cup-2026-Dataset) · [官网](https://mominullptr.github.io/FIFA-World-Cup-2026-Dataset/) · 个人维护
 
 **2026 世界杯全量关系型数据集：供分析与建模使用**
 

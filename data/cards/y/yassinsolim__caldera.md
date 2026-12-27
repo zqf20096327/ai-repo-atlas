@@ -1,6 +1,6 @@
 # yassinsolim/caldera
 
-⭐ 77 · C++ · MIT · 推送 2026-12-26 · [GitHub](https://github.com/yassinsolim/caldera) · 个人维护
+⭐ 114 · C++ · MIT · 推送 2026-12-27 · [GitHub](https://github.com/yassinsolim/caldera) · 个人维护
 
 **面向 AMD Radeon GPU 的本地 LLM 推理引擎与服务器**
 

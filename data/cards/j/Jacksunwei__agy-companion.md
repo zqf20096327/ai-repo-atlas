@@ -1,6 +1,6 @@
 # Jacksunwei/agy-companion
 
-⭐ 71 · Rust · Apache-2.0 · 推送 2026-12-26 · [GitHub](https://github.com/Jacksunwei/agy-companion) · [官网](https://jacksunwei.github.io/agy-companion/) · 个人维护 · 中文 README
+⭐ 77 · Rust · Apache-2.0 · 推送 2026-12-27 · [GitHub](https://github.com/Jacksunwei/agy-companion) · [官网](https://jacksunwei.github.io/agy-companion/) · 个人维护 · 中文 README
 
 **为 Google Antigravity 模型选择器接入第三方 AI 订阅与密钥**
 

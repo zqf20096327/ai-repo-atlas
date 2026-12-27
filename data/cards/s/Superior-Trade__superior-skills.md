@@ -1,6 +1,6 @@
 # Superior-Trade/superior-skills
 
-⭐ 231 · JavaScript · MIT · 推送 2026-09-10 · [GitHub](https://github.com/Superior-Trade/superior-skills) · 组织维护
+⭐ 232 · JavaScript · MIT · 推送 2026-09-10 · [GitHub](https://github.com/Superior-Trade/superior-skills) · 组织维护
 
 **面向交易 agent 的技能与工具模式包：Hyperliquid 回测部署**
 

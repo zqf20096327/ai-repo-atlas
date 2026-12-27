@@ -1,6 +1,6 @@
 # kishormorol/cli-faq-shortcuts
 
-⭐ 137 · Python · Apache-2.0 · 推送 2026-12-25 · [GitHub](https://github.com/kishormorol/cli-faq-shortcuts) · [官网](https://kishormorol.github.io/cli-faq-shortcuts/) · 个人维护
+⭐ 136 · Python · Apache-2.0 · 推送 2026-12-25 · [GitHub](https://github.com/kishormorol/cli-faq-shortcuts) · [官网](https://kishormorol.github.io/cli-faq-shortcuts/) · 个人维护
 
 **把重复的编码 agent 提问提取为可复用斜杠命令**
 

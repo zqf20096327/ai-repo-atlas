@@ -1,6 +1,6 @@
 # AmChuri/codesculpt
 
-⭐ 4 · Rust · GPL-3.0 · 推送 2026-12-25 · [GitHub](https://github.com/AmChuri/codesculpt) · [官网](https://amchuri.github.io/codesculpt/) · 个人维护
+⭐ 4 · Rust · GPL-3.0 · 推送 2026-12-27 · [GitHub](https://github.com/AmChuri/codesculpt) · [官网](https://amchuri.github.io/codesculpt/) · 个人维护
 
 **面向 LLM agent 与创客的代码式 3D 建模 CLI 与 MCP 服务器**
 

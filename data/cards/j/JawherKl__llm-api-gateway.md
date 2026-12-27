@@ -1,6 +1,6 @@
 # JawherKl/llm-api-gateway
 
-⭐ 79 · Go · 推送 2026-12-25 · [GitHub](https://github.com/JawherKl/llm-api-gateway) · [官网](https://medium.com/@jawherkl/unified-llm-api-gateway-one-api-to-rule-them-all-f9c585d20923) · 个人维护
+⭐ 90 · Go · 推送 2026-12-25 · [GitHub](https://github.com/JawherKl/llm-api-gateway) · [官网](https://medium.com/@jawherkl/unified-llm-api-gateway-one-api-to-rule-them-all-f9c585d20923) · 个人维护
 
 **统一网关：一个 API 接入多家 LLM，带缓存限流监控**
 

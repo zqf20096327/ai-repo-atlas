@@ -1,6 +1,6 @@
 # Devanik21/ISRO_Mining_Site_FINAL_APP
 
-⭐ 27 · Jupyter Notebook · MIT · 推送 2026-04-18 · [GitHub](https://github.com/Devanik21/ISRO_Mining_Site_FINAL_APP) · 个人维护
+⭐ 28 · Jupyter Notebook · MIT · 推送 2026-04-18 · [GitHub](https://github.com/Devanik21/ISRO_Mining_Site_FINAL_APP) · 个人维护
 
 **面向太空采矿选址的 ML 分析 Streamlit 应用**
 

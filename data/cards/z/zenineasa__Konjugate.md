@@ -1,6 +1,6 @@
 # zenineasa/Konjugate
 
-⭐ 51 · JavaScript · MPL-2.0 · 推送 2026-12-26 · [GitHub](https://github.com/zenineasa/Konjugate) · [官网](https://konjugate.com) · 个人维护
+⭐ 51 · JavaScript · MPL-2.0 · 推送 2026-12-27 · [GitHub](https://github.com/zenineasa/Konjugate) · [官网](https://konjugate.com) · 个人维护
 
 **工程师/科研者用图+LaTeX 方程建模并仿真动力系统**
 

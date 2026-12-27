@@ -1,6 +1,6 @@
 # gitmotion/ntfy-me-mcp
 
-⭐ 79 · TypeScript · GPL-3.0 · 推送 2026-12-23 · [GitHub](https://github.com/gitmotion/ntfy-me-mcp) · [官网](https://npmjs.com/package/ntfy-me-mcp) · 个人维护
+⭐ 80 · TypeScript · GPL-3.0 · 推送 2026-12-23 · [GitHub](https://github.com/gitmotion/ntfy-me-mcp) · [官网](https://npmjs.com/package/ntfy-me-mcp) · 个人维护
 
 **让 AI agent 通过 ntfy 收发实时通知的 MCP 服务器**
 

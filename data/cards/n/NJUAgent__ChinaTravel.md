@@ -1,6 +1,6 @@
 # NJUAgent/ChinaTravel
 
-⭐ 142 · Python · MIT · 推送 2026-12-25 · [GitHub](https://github.com/NJUAgent/ChinaTravel) · [官网](https://sh-jj.github.io/ChinaTravel/index.html) · 组织维护 · 中文 README
+⭐ 143 · Python · MIT · 推送 2026-12-27 · [GitHub](https://github.com/NJUAgent/ChinaTravel) · [官网](https://sh-jj.github.io/ChinaTravel/index.html) · 组织维护 · 中文 README
 
 **面向语言代理的中国旅行规划真实场景基准评测**
 

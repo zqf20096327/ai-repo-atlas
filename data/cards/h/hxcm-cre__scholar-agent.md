@@ -1,6 +1,6 @@
 # hxcm-cre/scholar-agent
 
-⭐ 41 · Python · GPL-3.0 · 推送 2026-05-02 · [GitHub](https://github.com/hxcm-cre/scholar-agent) · [官网](https://scholar-agent-three.vercel.app) · 个人维护 · 中文 README
+⭐ 42 · Python · GPL-3.0 · 推送 2026-05-02 · [GitHub](https://github.com/hxcm-cre/scholar-agent) · [官网](https://scholar-agent-three.vercel.app) · 个人维护 · 中文 README
 
 **对话式 AI 学术研究助手：检索、阅读与分析论文**
 

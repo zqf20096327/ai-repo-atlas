@@ -1,6 +1,6 @@
 # pinellolab/chorus
 
-⭐ 72 · Python · MIT · 推送 2026-11-16 · [GitHub](https://github.com/pinellolab/chorus) · 组织维护
+⭐ 73 · Python · MIT · 推送 2026-11-16 · [GitHub](https://github.com/pinellolab/chorus) · 组织维护
 
 **基因组深度学习模型统一接口：自然语言或 Python 做变异效应预测**
 

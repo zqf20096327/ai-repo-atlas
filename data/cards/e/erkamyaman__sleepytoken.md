@@ -1,10 +1,10 @@
 # erkamyaman/sleepytoken
 
-⭐ 2,799 · Rust · MIT · 推送 2026-12-26 · [GitHub](https://github.com/erkamyaman/sleepytoken) · 个人维护
+⭐ 2,859 · Rust · MIT · 推送 2026-12-27 · [GitHub](https://github.com/erkamyaman/sleepytoken) · 个人维护
 
-**夜间调度已有编码 agent 消耗剩余额度的 CLI**
+**夜间调度已装编码代理，用剩余额度把笔记想法做成项目**
 
-Rust 编写的 CLI 工具，在用户睡眠时段运行其已安装的编码 agent（Claude Code、Codex、Gemini CLI 等），把订阅窗口内未用完的额度转为实际工作：读取 agent 会话、Markdown/Org 笔记、TODO 注释与 GitHub issues 等想法来源，排序后由 agent 生成 SPEC 并并行构建，额度耗尽的任务在窗口重置后继续。每个任务为独立 git 仓库并逐次 checkpoint，清晨生成 REPORT.md。默认不发送任何内容，敏感信息在交给 picking agent 前替换为占位符。
+sleepytoken 是一个 CLI 编排器：夜间读取用户的代理会话、Markdown/Org/Bear/Apple Notes、TODO 注释、GitHub issues 等来源，对想法排序后由代理生成 SPEC.md，并让 PATH 上已有的编码代理（Claude Code、Codex、Gemini CLI、Grok CLI、Cursor、Copilot CLI 等）并行执行任务。它能从各代理读取用量窗口与重置时间，限额后等待重置并从 NOTES.md 接续任务，输出晨间报告与事件回放。任务在本地 git 仓库中逐次提交，修主仓库的工作在本地分支 worktree 上进行且不推送。它不自带模型，仅调度用户已登录的代理。
 
 ## 筛选速览
 
@@ -13,23 +13,23 @@ Rust 编写的 CLI 工具，在用户睡眠时段运行其已安装的编码 age
 | AI 角色 | `ai-ecosystem` | LLM/agent 周边工具 |
 | 许可风险 | `permissive` | MIT |
 | 部署形态 | `library` | 以包/库形式分发 |
-| 模型依赖 | locked-api |  |
+| 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |
 | 安装摩擦 | `medium` | 含编译或系统依赖之一 |
 | 成熟度 | — | 结构信号不足 |
 
 ## 能力要点
 
-- 读取 7 类想法来源（agent 会话、笔记、issues 等）并按重复度与时间排序
-- 并行调度多个 agent，额度用尽自动挂起、窗口重置后接续
-- 任务落盘为独立 git 仓库，每次运行一个 checkpoint commit
-- 敏感信息（密钥/密码/邮箱）在发送前替换为 [redacted]
+- 读取会话/笔记/issues 等多来源并按频次排序想法
+- 从各代理读取用量窗口与重置时间并据此排程
+- 代理到限额后任务回队列，窗口重置后接续
+- serve 命令提供仅本机监听的实时夜间运行页面
 
 ## 适用场景
 
-- 睡觉前启动，把订阅剩余额度用来完成笔记里搁置的想法
-- 给 agent 指定具体任务（研究、发布素材、仓库修复）跑一整夜
-- 清晨查看报告并决定保留、续做或丢弃每个产出分支
+- 睡眠时段用订阅剩余额度完成积压的想法和任务
+- 把 Obsidian/TODO 注释里一直没动手的点子自动实现
+- 让多个编码代理夜间并行处理仓库里的小修复
 
 ## 场景标签
 
@@ -37,8 +37,8 @@ Rust 编写的 CLI 工具，在用户睡眠时段运行其已安装的编码 age
 
 ## 证据(README 行号)
 
-> L100: Every agent installed on your `PATH` takes part. Each one runs headless, in the task's folder:
-> L111: |OpenCode, Qwen Code, Droid, Amp, Goose, Crush, Aider|their headless modes (Qwen `--yolo`, Droid `--auto medium`, 
+> L37: resets is gone. sleepytoken turns that leftover into work: projects you mentioned and never started,
+> L114: Where a budget is readable, sleepytoken plans with it: an agent already at its limit waits for its
 
 ## 星数曲线
 
@@ -54,4 +54,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-26 · 置信度 high · 依据 README sha `a4eafa43e465` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-27 · 置信度 high · 依据 README sha `5f0098df3331` · [字段定义](../../DATASET.md)*

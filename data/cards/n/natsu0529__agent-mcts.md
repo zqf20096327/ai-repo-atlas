@@ -1,6 +1,6 @@
 # natsu0529/agent-mcts
 
-⭐ 19 · Python · MIT · 推送 2026-12-20 · [GitHub](https://github.com/natsu0529/agent-mcts) · [官网](https://pypi.org/project/agent-mcts/) · 个人维护
+⭐ 20 · Python · MIT · 推送 2026-12-27 · [GitHub](https://github.com/natsu0529/agent-mcts) · [官网](https://pypi.org/project/agent-mcts/) · 个人维护
 
 **本地 GPU 上用 MCTS 多次运行编程模型并按测试选优的工具**
 

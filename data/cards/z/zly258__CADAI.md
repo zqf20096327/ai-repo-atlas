@@ -1,6 +1,6 @@
 # zly258/CADAI
 
-⭐ 3 · C# · GPL-3.0 · 推送 2026-12-26 · [GitHub](https://github.com/zly258/CADAI) · 个人维护 · 中文 README
+⭐ 3 · C# · GPL-3.0 · 推送 2026-12-27 · [GitHub](https://github.com/zly258/CADAI) · 个人维护 · 中文 README
 
 **嵌入 AutoCAD 的 AI 对话助手，用自然语言改图与查图**
 

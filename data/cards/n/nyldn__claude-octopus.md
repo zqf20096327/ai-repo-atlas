@@ -1,10 +1,10 @@
 # nyldn/claude-octopus
 
-⭐ 4,617 · Shell · MIT · 推送 2026-12-26 · [GitHub](https://github.com/nyldn/claude-octopus) · [官网](https://reddit.com/r/ClaudeOctopus/) · 个人维护
+⭐ 4,619 · Shell · MIT · 推送 2026-12-27 · [GitHub](https://github.com/nyldn/claude-octopus) · [官网](https://reddit.com/r/ClaudeOctopus/) · 个人维护
 
-**多模型共识审查插件：让多个 AI 交叉校验同一任务再交付**
+**多模型共识门插件：给开发者的代码审查/交付加多 LLM 交叉验证**
 
-Claude Code 插件及跨宿主 CLI 工具，将同一研究、设计或编码任务分发给多个独立模型家族（Claude、Codex、Antigravity 等），收集带归因的结论并施加 75% 共识门控，在合并/交付前暴露模型间分歧。提供 49 条命令、64 项技能、31 种角色，覆盖多模型代码评审、PR 门控（GitHub Actions）、多模型议事面板与四阶段工作流。要求 Claude Code v2.1.346+ 或 Node 20+ 环境，支持 Linux/macOS/原生 Windows，也可作为独立 MCP Server 运行。
+Claude Code 插件与跨宿主 CLI：将同一任务分发到多个模型家族（内置 Claude Code 宿主 + 12 个外部 provider 集成），收集带归因的判定并以 75% 共识门决定是否通过，覆盖代码审查、PR 门禁、多模型议事会、四阶段 Double Diamond 生命周期等 49 条命令、64 项技能。默认休眠，仅手动 /octo:* 调用；支持 budget/standard/premium 成本模式与花费上限。要求 Claude Code v2.1.346+、Node 20+ 与 Git。
 
 ## 筛选速览
 
@@ -20,17 +20,17 @@ Claude Code 插件及跨宿主 CLI 工具，将同一研究、设计或编码任
 
 ## 能力要点
 
-- 12 个外部 provider 集成 + 内置 Claude Code 宿主，3+ 模型家族共识门控
-- GitHub Actions PR 共识门控，合并前要求多家族模型一致
-- /octo:council 多模型角色议事面板（法定人数、否决门、预算上限）
-- 四阶段 Double Diamond 生命周期工作流与成本/升级控制
+- 3+ 模型家族并行派发与 75% 共识门，分歧直接呈现在报告中
+- fail-closed 归因：记录每个 provider 的贡献/降级/超时（octopus agent-summary）
+- GitHub Actions PR 共识门 Action，可设通过阈值
+- 31 个专家 persona、49 命令、64 技能，支持 hook-free 清单
 
 ## 适用场景
 
-- 在代码合并前用多个模型交叉审查 PR，暴露单模型遗漏的问题
-- 组织 3/5/7 席位的多模型面板对架构决策进行对抗式论证
-- 对 OWASP 漏洞做多模型安全审计
-- 本地接入 Ollama 免费运行多模型工作流
+- 合并前让多个模型家族交叉审查 PR 并要求共识通过
+- 用多模型议事会做架构决策与技术选型
+- 按 Double Diamond 四阶段流程跑带共识门的完整开发任务
+- 对代码做多模型 OWASP 安全审计
 
 ## 场景标签
 
@@ -56,4 +56,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-26 · 置信度 high · 依据 README sha `8dc1faad34dd` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-27 · 置信度 high · 依据 README sha `9dc9cf2d2df7` · [字段定义](../../DATASET.md)*

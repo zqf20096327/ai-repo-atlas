@@ -1,6 +1,6 @@
 # baobao1044/VMem
 
-⭐ 5 · Rust · NOASSERTION · 推送 2026-12-25 · [GitHub](https://github.com/baobao1044/VMem) · 个人维护
+⭐ 5 · Rust · NOASSERTION · 推送 2026-12-27 · [GitHub](https://github.com/baobao1044/VMem) · 个人维护
 
 **为 LLM 推理提供压缩内存/双 GPU VRAM/SSD 分层虚拟内存的 Rust 库**
 

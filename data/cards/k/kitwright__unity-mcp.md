@@ -1,6 +1,6 @@
 # kitwright/unity-mcp
 
-⭐ 44 · C# · MIT · 推送 2026-12-26 · [GitHub](https://github.com/kitwright/unity-mcp) · [官网](https://kitwright.dev/) · 个人维护
+⭐ 45 · C# · MIT · 推送 2026-12-27 · [GitHub](https://github.com/kitwright/unity-mcp) · [官网](https://kitwright.dev/) · 个人维护
 
 **让 AI 客户端通过 MCP 操作 Unity 编辑器的服务器**
 

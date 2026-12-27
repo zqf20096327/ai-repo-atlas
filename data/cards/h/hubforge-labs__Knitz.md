@@ -1,6 +1,6 @@
 # hubforge-labs/Knitz
 
-⭐ 6 · JavaScript · GPL-3.0 · 推送 2026-12-26 · [GitHub](https://github.com/hubforge-labs/Knitz) · [官网](hubforge.tech) · 个人维护
+⭐ 6 · JavaScript · GPL-3.0 · 推送 2026-12-27 · [GitHub](https://github.com/hubforge-labs/Knitz) · [官网](hubforge.tech) · 个人维护
 
 **多账号工作区桌面应用：聚合管理多家 AI 网页版账号**
 

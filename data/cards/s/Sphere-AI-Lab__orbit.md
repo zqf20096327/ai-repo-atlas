@@ -1,6 +1,6 @@
 # Sphere-AI-Lab/orbit
 
-⭐ 155 · Python · Apache-2.0 · 推送 2026-09-10 · [GitHub](https://github.com/Sphere-AI-Lab/orbit) · [官网](https://spherelab.ai/orbit/) · 组织维护
+⭐ 156 · Python · Apache-2.0 · 推送 2026-09-10 · [GitHub](https://github.com/Sphere-AI-Lab/orbit) · [官网](https://spherelab.ai/orbit/) · 组织维护
 
 **面向万亿参数 LLM 的单节点低精度 RL 后训练框架**
 

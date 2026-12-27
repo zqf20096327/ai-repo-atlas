@@ -1,6 +1,6 @@
 # athasdev/athas
 
-⭐ 3,375 · Rust · AGPL-3.0 · 推送 2026-12-25 · [GitHub](https://github.com/athasdev/athas) · [官网](https://athas.dev) · 组织维护
+⭐ 3,377 · Rust · AGPL-3.0 · 推送 2026-12-27 · [GitHub](https://github.com/athasdev/athas) · [官网](https://athas.dev) · 组织维护
 
 **面向 AI agent 的跨平台工作区：编辑器+agent 接入+Git 审查**
 

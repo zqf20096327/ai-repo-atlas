@@ -1,10 +1,10 @@
 # sgl-project/sglang-omni
 
-⭐ 2,466 · Python · Apache-2.0 · 推送 2026-12-26 · [GitHub](https://github.com/sgl-project/sglang-omni) · [官网](https://sgl-project.github.io/sglang-omni/) · 组织维护 · 中文 README
+⭐ 2,481 · Python · Apache-2.0 · 推送 2026-12-27 · [GitHub](https://github.com/sgl-project/sglang-omni) · [官网](https://sgl-project.github.io/sglang-omni/) · 组织维护
 
-**面向语音/多模态/全双工模型的分布式推理服务运行时**
+**多阶段推理运行时，服务全模态、语音与 TTS 模型**
 
-SGLang-Omni 是一个多阶段模型服务运行时，针对 omni、语音与 TTS 模型的多阶段解码设计：管线拓扑、阶段生命周期、阶段间传输（共享内存/NCCL/NIXL/Mooncake）、模型家族集成层与 OpenAI 兼容服务面，并在适用场景与 SGLang 组合完成自回归调度。服务能力覆盖多模态对话、全双工会话、级联语音助手、TTS/音乐生成、ASR 转写、说话人分离与语音翻译。后端支持 NVIDIA CUDA（默认）、Intel GPU 与实验性 Apple Silicon。
+SGLang-Omni 是面向全模态、语音与 TTS 模型的多阶段服务运行时：将生成过程拆分为预处理、编码器、自回归引擎、talker、解码器、vocoder 等阶段，由运行时管理流水线拓扑、阶段生命周期、阶段间数据传输与 OpenAI 兼容 API，并与 SGLang 组合完成自回归调度与模型执行。支持全双工对话、级联语音助手、语音生成、转写、说话人分离、语音翻译、音乐与图像视频生成等模型。面向部署与推理系统的开发者。
 
 ## 筛选速览
 
@@ -20,27 +20,26 @@ SGLang-Omni 是一个多阶段模型服务运行时，针对 omni、语音与 TT
 
 ## 能力要点
 
-- 多阶段运行时：预处理、编码器、自回归引擎、talker、解码器、vocoder 等阶段协同调度
-- OpenAI 兼容端点：多模态对话、语音生成、流式语音、转写、realtime 全双工
-- 控制面/数据面分离的传输感知执行（共享内存、NCCL、NIXL、Mooncake）
-- TTS as a tool 支持用户打断并返回 heard_prefix
+- 多阶段运行时：以协调阶段建模生成过程（编码器/自回归引擎/vocoder 等）
+- OpenAI 兼容端点覆盖多模态聊天、语音生成、流式语音与转写
+- 阶段间数据面支持 shared-memory、NCCL、NIXL、Mooncake 传输后端
+- 支持 NVIDIA CUDA（默认）、Intel XPU 与 Apple Silicon（实验性）后端
 
 ## 适用场景
 
-- 部署语音对话助手并支持打断与轮次管理
-- 批量或流式提供 TTS 与音乐生成服务
-- 提供 ASR 转写与说话人分离 API
-- 在 Intel Arc GPU 上端到端服务语音与 omni 模型
+- 为语音助手部署 ASR→LLM→TTS 级联流式服务
+- 通过 /v1/audio/speech 提供多款 TTS 模型的语音生成 API
+- 部署全双工实时语音对话服务（/v1/realtime）
+- 提供音频转写与说话人分离服务
 
 ## 场景标签
 
-`语音合成` `语音识别` `多模态` `推理引擎` · 领域:内容生成
+`推理引擎` `语音 Agent` `语音合成` `语音识别` · 领域:对话与助手
 
 ## 证据(README 行号)
 
 > L41: SGLang-Omni is a multi-stage serving runtime for omni, speech, and TTS models. Its design target is multi-stage dec
 > L46: - **API surface**: OpenAI-compatible endpoints expose multimodal chat, speech generation, batch speech, streaming s
-> L63: |Backend|Status|Notes|
 
 ## 星数曲线
 
@@ -56,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-24 · 置信度 high · 依据 README sha `1732f5e868a3` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-27 · 置信度 high · 依据 README sha `84bb1c3563b3` · [字段定义](../../DATASET.md)*

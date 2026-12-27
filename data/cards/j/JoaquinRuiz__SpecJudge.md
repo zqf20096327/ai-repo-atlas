@@ -1,6 +1,6 @@
 # JoaquinRuiz/SpecJudge
 
-⭐ 61 · Python · MIT · 推送 2026-12-26 · [GitHub](https://github.com/JoaquinRuiz/SpecJudge) · [官网](https://joaquinruiz.github.io/SpecJudge/) · 个人维护
+⭐ 61 · Python · MIT · 推送 2026-12-27 · [GitHub](https://github.com/JoaquinRuiz/SpecJudge) · [官网](https://joaquinruiz.github.io/SpecJudge/) · 个人维护
 
 **读取 SDD 规格文档，本地推荐匹配且最省的 AI 模型**
 

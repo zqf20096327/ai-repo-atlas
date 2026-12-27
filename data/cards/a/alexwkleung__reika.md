@@ -1,6 +1,6 @@
 # alexwkleung/reika
 
-⭐ 18 · TypeScript · Apache-2.0 · 推送 2026-12-26 · [GitHub](https://github.com/alexwkleung/reika) · [官网](https://reikacode.com) · 个人维护
+⭐ 18 · TypeScript · Apache-2.0 · 推送 2026-12-27 · [GitHub](https://github.com/alexwkleung/reika) · [官网](https://reikacode.com) · 个人维护
 
 **面向本地小模型的编码 agent CLI**
 

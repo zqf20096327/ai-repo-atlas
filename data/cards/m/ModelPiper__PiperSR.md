@@ -1,6 +1,6 @@
 # ModelPiper/PiperSR
 
-⭐ 12 · Python · AGPL-3.0 · 推送 2026-10-21 · [GitHub](https://github.com/ModelPiper/PiperSR) · [官网](https://modelpiper.com) · 个人维护
+⭐ 13 · Python · AGPL-3.0 · 推送 2026-10-21 · [GitHub](https://github.com/ModelPiper/PiperSR) · [官网](https://modelpiper.com) · 个人维护
 
 **面向 Apple Neural Engine 的 2x 实时图像超分模型**
 

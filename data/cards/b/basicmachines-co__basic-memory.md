@@ -1,10 +1,10 @@
 # basicmachines-co/basic-memory
 
-⭐ 5,102 · Python · AGPL-3.0 · 推送 2026-12-25 · [GitHub](https://github.com/basicmachines-co/basic-memory) · [官网](https://basicmemory.com) · 组织维护
+⭐ 5,121 · Python · AGPL-3.0 · 推送 2026-12-27 · [GitHub](https://github.com/basicmachines-co/basic-memory) · [官网](https://basicmemory.com) · 组织维护
 
-**给 AI 客户端提供本地 Markdown 知识记忆的 MCP 服务器**
+**给 AI 客户端提供持久记忆的 Markdown 知识图谱 MCP 服务器**
 
-以本地 Markdown 文件为存储的知识记忆服务，通过 MCP 协议接入 Claude、Codex、Cursor、ChatGPT 等 AI 客户端，让 AI 与人读写、搜索同一批笔记；Observations 与 wikilinks 构成知识图谱，支持语义搜索与可选的 cross-encoder 重排，并提供渐进式工具发现（按只读/破坏性/幂等标注工具行为）。本地版为 AGPL-3.0 开源，经 uv 安装、Python 3.12+ 运行；另提供付费托管云版（$19/mo 起）支持跨设备同步与备份。
+Basic Memory 以本地 Markdown 文件为存储，为 Claude、Codex、Cursor 等支持 MCP 的 AI 客户端提供可读写的知识图谱：观察与 wikilink 组成上下文，支持语义搜索与可选 cross-encoder 重排。AI 与人对同一批文件双向同步，亦兼容 Obsidian 直接读写。本地版 AGPL-3.0 免费、数据留在磁盘；另有付费云服务提供跨设备同步、快照备份，并通过 rclone 与本地双向同步。提供 Claude Code 插件、共享 skills 及 Hermes、OpenClaw、Pydantic AI 集成包。
 
 ## 筛选速览
 
@@ -20,16 +20,17 @@
 
 ## 能力要点
 
-- AI 与人类读写同一批本地 Markdown 文件，双向同步
-- Observations 与 wikilinks 构成知识图谱上下文
-- 语义搜索，可选 cross-encoder 重排
-- MCP 原生：支持 Claude Desktop/Code、Codex、Cursor、VS Code、ChatGPT 等客户端
+- 以 Markdown 文件为存储的本地优先知识图谱，AI 与人类读写同一批文件
+- MCP 服务器接入 Claude Desktop/Code、Codex、Cursor、VS Code、ChatGPT 等客户端
+- 语义搜索带可选 cross-encoder 重排；支持 Postgres+Milvus 部署存向量
+- 官方提供 Claude Code 插件、SKILL.md 技能包与 Hermes/OpenClaw/Pydantic AI 集成
 
 ## 适用场景
 
-- 让 AI 助手跨会话记住项目上下文，不必重复说明
-- 用 Obsidian 与 AI 共同维护同一套 Markdown 笔记库
-- 团队共享一个知识库供成员及其 AI 助手读写
+- 让 AI 助手跨会话记住项目背景，不用重复解释
+- 在 Obsidian 与 AI 之间共享同一份笔记库
+- 离线/隔离环境下本地管理 AI 对话知识
+- 团队通过云工作区共享一个知识库供人与 agent 协作
 
 ## 场景标签
 
@@ -39,7 +40,7 @@
 
 > L29: lives as Markdown files that both you and your AI can read, write, and
 > L37: - **MCP-native.** Works with every major AI client and IDE.
-> L197: This repository is also the canonical home for Basic Memory's host-native
+> L69: uv tool install basic-memory
 
 ## 星数曲线
 
@@ -55,4 +56,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-18 · 置信度 mid · 依据 README sha `6942cc78190c` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-27 · 置信度 high · 依据 README sha `c45b731132ce` · [字段定义](../../DATASET.md)*

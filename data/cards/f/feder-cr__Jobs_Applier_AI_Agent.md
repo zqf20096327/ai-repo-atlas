@@ -1,35 +1,35 @@
 # feder-cr/Jobs_Applier_AI_Agent
 
-⭐ 32,952 · Python · MIT · 推送 2026-12-22 · [GitHub](https://github.com/feder-cr/Jobs_Applier_AI_Agent) · 组织维护
+⭐ 32,957 · TypeScript · MIT · 推送 2026-12-27 · [GitHub](https://github.com/feder-cr/Jobs_Applier_AI_Agent) · [官网](https://aihawk.app) · 组织维护
 
-**给求职者的自动搜索与代投简历机器人**
+**求职申请机器人：匹配简历职位并自动填写申请表**
 
-AIHawk 是一个求职申请自动化工具：读取用户简历生成检索条件，从 38 个公开来源搜索近 30 天职位并每五小时重建索引，本地对每条职位与简历匹配度打 1-5 分；用户确认后，工具检查职位是否仍开放，再用 Firefox 自动填写公司官网表单、附加简历并提交，保存每次申请的页面回复与截图。安装需 OrcaRouter key 按量付费调用 AI；macOS 目前只能搜索打分，不能发送申请。
+AIHawk 提供 website、终端应用、MCP server 三种入口，共享同一账号：读取 PDF 简历提取联系方式与职位，检索近 30 天职位并按 1-5 分评分，随后在公司官网表单中填写答案，用户逐条审阅后手动发送；可对一批职位关闭审阅。自有 AI（ChatGPT/Claude 计划）为可选项，用于评分、简历适配与答案草拟；无 AI 时搜索与填表功能照常运行。查找与发送由外部服务 API 完成，仓库本身为 MIT 开源的终端与网站代码；前 25 份申请免费，之后按份计费。
 
 ## 筛选速览
 
 | 维度 | 判定 | 备注 |
 |---|---|---|
-| AI 角色 | `ai-native` | 本体是模型或模型工具 |
+| AI 角色 | `ai-enhanced` | 去掉 AI 部分产品仍成立 |
 | 许可风险 | `permissive` | MIT |
 | 部署形态 | `None` |  |
-| 模型依赖 | — | README 未给出锁定关系 |
+| 模型依赖 | locked-api |  |
 | 硬件要求 | — | 无带数字的原话,不猜 |
 | 安装摩擦 | `low` | 无编译、无系统依赖或容器化 |
 | 成熟度 | — | 结构信号不足 |
 
 ## 能力要点
 
-- 从 38 个公开来源搜索近 30 天职位，本地每五小时重建索引
-- 按简历对职位做 1-5 分匹配评分
-- Firefox 自动填写公司表单、附加简历并提交
-- 保存每次申请的页面回复与截图记录
+- website/终端/MCP server 三入口共享账号与状态
+- 读取 PDF 简历、检索 30 天内职位并 AI 评分（1-5 分）
+- 在公司官网表单填写答案，提交前需用户审阅或批量授权
+- 提供 aihawk CLI（--json 输出）与 Claude/ChatGPT/Codex/Cursor 的 MCP 接入命令
 
 ## 适用场景
 
-- 让工具通宵自动搜索并投递匹配职位的申请
-- 用评分筛选与自己简历契合的职位
-- 自动追踪每份申请的提交结果与页面回复
+- 按职位与地点批量检索并预填求职申请表
+- 用自有 ChatGPT/Claude 计划给职位打分并生成表单答案
+- 在 Cursor/Claude Code 等编程工具里通过 MCP 直接调用求职流程
 
 ## 场景标签
 
@@ -37,9 +37,8 @@ AIHawk 是一个求职申请自动化工具：读取用户简历生成检索条�
 
 ## 证据(README 行号)
 
-> L3:  An AI job application bot: automated job search, then it auto-applies to the jobs that match your resume, while you
-> L25: |**3. Scores**|Asks of every posting, against your resume, one question: is it in line with you? How sure the answe
-> L27: |**5. Applies**|First a quick check that the posting is still open, on the sites where that can be told without a b
+> L41: |**3. Scores**|With an AI of your own, says how well each job fits your resume, from 1 to 5. Without one, everythin
+> L109: Finding jobs and applying need no AI of your own. One of yours adds three things: it scores jobs against your resu
 
 ## 星数曲线
 
@@ -55,4 +54,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-04 · 置信度 high · 依据 README sha `824b57e87f99` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-27 · 置信度 high · 依据 README sha `bd0f1eaebd4d` · [字段定义](../../DATASET.md)*

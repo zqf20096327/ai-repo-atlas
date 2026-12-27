@@ -1,6 +1,6 @@
 # sernote/kv-handbook
 
-⭐ 20 · TypeScript · MIT · 推送 2026-12-25 · [GitHub](https://github.com/sernote/kv-handbook) · [官网](https://kvhandbook.tech) · 个人维护
+⭐ 21 · TypeScript · MIT · 推送 2026-12-25 · [GitHub](https://github.com/sernote/kv-handbook) · [官网](https://kvhandbook.tech) · 个人维护
 
 **面向工程师的 LLM 前缀与 KV 缓存交互式手册**
 

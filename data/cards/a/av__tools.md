@@ -1,6 +1,6 @@
 # av/tools
 
-⭐ 13 · Shell · MIT · 推送 2026-05-27 · [GitHub](https://github.com/av/tools) · 个人维护
+⭐ 14 · Shell · MIT · 推送 2026-05-27 · [GitHub](https://github.com/av/tools) · 个人维护
 
 **供 LLM agent 运行 MCP/OpenAPI/UVX/NPX 工具的 Docker 镜像**
 

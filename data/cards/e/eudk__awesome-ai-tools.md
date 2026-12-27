@@ -1,10 +1,10 @@
 # eudk/awesome-ai-tools
 
-⭐ 630 · CC0-1.0 · 推送 2026-12-24 · [GitHub](https://github.com/eudk/awesome-ai-tools) · [官网](http://eudk.dev/awesome-ai-tools/) · 组织维护
+⭐ 631 · CC0-1.0 · 推送 2026-12-26 · [GitHub](https://github.com/eudk/awesome-ai-tools) · [官网](http://eudk.dev/awesome-ai-tools/) · 组织维护
 
-**面向AI学习与选型者的800+工具/模型/学习资源清单**
+**面向 AI 使用者的 800+ 工具与学习资源分类目录**
 
-自2023年起由社区维护的AI资源目录，收录800+条目，按19个类别组织：聊天助手、编程工具、Agent、模型API、本地与开源AI、图像/视频/音频生成、基础设施与学习资料等。每条目为一行链接加描述，按字母排序，声明无付费收录、无推广跟踪码。另设各厂商当前模型一览、基准榜单指引与已停服产品记录（AI Graveyard）。
+自 2023 年起由社区维护的 AI 工具清单：按 19 个类别收录 800 余条工具、模型与学习资源，覆盖聊天助手、编码代理、图像/视频/音频生成、本地与开源 AI、模型 API 及基础设施等。每条目为一行链接加纯描述，按字母排序、不排名、无付费收录与推广追踪码。README 同时列出各主要提供商的当前模型清单，并将已关闭或被收购的产品记录在 AI Graveyard 部分。
 
 ## 筛选速览
 
@@ -20,16 +20,16 @@
 
 ## 能力要点
 
-- 800+条目按19个类别组织，含助手、编程、Agent、本地AI、多媒体生成等
-- 按厂商（OpenAI/Anthropic/Google/Meta/DeepSeek/Qwen等）汇总当前模型清单
-- 声明无付费收录、无referral/跟踪链接，条目按字母序排列
-- 记录已停服或被收购产品的 AI Graveyard 章节
+- 800+ 条目按 19 个类别组织，每条为一行链接加描述
+- 按提供商整理各主要模型家族的当前列表
+- 收录条目不排名、无付费收录与推广追踪码
+- AI Graveyard 记录已关闭或被收购的产品
 
 ## 适用场景
 
-- 想系统了解某个AI领域有哪些常用工具
-- 对比各厂商当前提供的模型与开放权重版本
-- 寻找本地/开源运行模型与学习入门资料
+- 为项目选型时按类别查找 AI 工具与模型资源
+- 查找各提供商当前可用的模型清单
+- 寻找 AI 领域的入门学习材料
 
 ## 场景标签
 
@@ -39,7 +39,6 @@
 
 > L5: > A curated, community-maintained directory of 800+ AI tools, models and learning resources in 19 categories.
 > L7: This list has been maintained since 2023. It covers assistants, coding tools, agents, model APIs, local and open-sou
-> L9: Every entry is one line: a link to the official site and a plain description of what the tool does. Entries are sort
 
 ## 星数曲线
 
@@ -55,4 +54,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-25 · 置信度 high · 依据 README sha `f112877074b7` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-27 · 置信度 high · 依据 README sha `9ba70b7e49a2` · [字段定义](../../DATASET.md)*

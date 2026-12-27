@@ -1,6 +1,6 @@
 # RIVER233/WarpBeam
 
-⭐ 3 · Python · Apache-2.0 · 推送 2026-12-23 · [GitHub](https://github.com/RIVER233/WarpBeam) · 个人维护 · 中文 README
+⭐ 3 · Python · Apache-2.0 · 推送 2026-12-27 · [GitHub](https://github.com/RIVER233/WarpBeam) · 个人维护 · 中文 README
 
 **本地 SQLite 证据数据库：让 AI 引用可溯源到版本化原文**
 

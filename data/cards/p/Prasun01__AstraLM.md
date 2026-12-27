@@ -1,6 +1,6 @@
 # Prasun01/AstraLM
 
-⭐ 16 · C++ · MIT · 推送 2026-08-29 · [GitHub](https://github.com/Prasun01/AstraLM) · [官网](https://astralm.vercel.app/) · 个人维护
+⭐ 17 · C++ · MIT · 推送 2026-08-29 · [GitHub](https://github.com/Prasun01/AstraLM) · [官网](https://astralm.vercel.app/) · 个人维护
 
 **Android 端本地优先的 AI 聊天客户端，可选接入云端模型**
 

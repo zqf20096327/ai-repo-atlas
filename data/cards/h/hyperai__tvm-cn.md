@@ -1,6 +1,6 @@
 # hyperai/tvm-cn
 
-⭐ 3,952 · TypeScript · Apache-2.0 · 推送 2026-05-20 · [GitHub](https://github.com/hyperai/tvm-cn) · [官网](https://tvm.hyper.ai) · 组织维护 · 中文 README
+⭐ 3,953 · TypeScript · Apache-2.0 · 推送 2026-05-20 · [GitHub](https://github.com/hyperai/tvm-cn) · [官网](https://tvm.hyper.ai) · 组织维护 · 中文 README
 
 **Apache TVM 官方文档的中文翻译项目**
 

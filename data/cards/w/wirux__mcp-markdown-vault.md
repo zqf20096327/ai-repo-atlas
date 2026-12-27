@@ -1,6 +1,6 @@
 # wirux/mcp-markdown-vault
 
-⭐ 12 · TypeScript · MIT · 推送 2026-10-03 · [GitHub](https://github.com/wirux/mcp-markdown-vault) · [官网](https://www.npmjs.com/package/@wirux/mcp-markdown-vault) · 个人维护
+⭐ 12 · TypeScript · MIT · 推送 2026-12-27 · [GitHub](https://github.com/wirux/mcp-markdown-vault) · [官网](https://www.npmjs.com/package/@wirux/mcp-markdown-vault) · 个人维护
 
 **面向 Markdown 笔记库的无头语义 MCP 服务器，供 AI 客户端读写检索**
 

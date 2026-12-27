@@ -1,6 +1,6 @@
 # chr15m/runprompt
 
-⭐ 444 · Python · MIT · 推送 2026-09-07 · [GitHub](https://github.com/chr15m/runprompt) · 个人维护
+⭐ 445 · Python · MIT · 推送 2026-09-07 · [GitHub](https://github.com/chr15m/runprompt) · 个人维护
 
 **在 shell 中运行 .prompt 文件获得 LLM 结构化响应的单文件 Python 脚本**
 

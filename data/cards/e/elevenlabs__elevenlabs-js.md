@@ -1,6 +1,6 @@
 # elevenlabs/elevenlabs-js
 
-⭐ 457 · TypeScript · MIT · 推送 2026-12-23 · [GitHub](https://github.com/elevenlabs/elevenlabs-js) · [官网](https://elevenlabs.io) · 组织维护
+⭐ 458 · TypeScript · MIT · 推送 2026-12-23 · [GitHub](https://github.com/elevenlabs/elevenlabs-js) · [官网](https://elevenlabs.io) · 组织维护
 
 **面向 Node.js 开发者的 ElevenLabs 官方 SDK：语音合成与语音 Agent 接入**
 

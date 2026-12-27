@@ -1,6 +1,6 @@
 # olimorris/agentsdk.nvim
 
-⭐ 17 · Lua · MIT · 推送 2026-12-25 · [GitHub](https://github.com/olimorris/agentsdk.nvim) · [官网](https://agentsdk.olimorris.dev) · 个人维护
+⭐ 18 · Lua · MIT · 推送 2026-12-25 · [GitHub](https://github.com/olimorris/agentsdk.nvim) · [官网](https://agentsdk.olimorris.dev) · 个人维护
 
 **给 Neovim 插件开发者连接 LLM 与 agent 的 SDK**
 

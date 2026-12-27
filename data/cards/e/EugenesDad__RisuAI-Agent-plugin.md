@@ -1,6 +1,6 @@
 # EugenesDad/RisuAI-Agent-plugin
 
-⭐ 20 · GPL-3.0 · 推送 2026-12-14 · [GitHub](https://github.com/EugenesDad/RisuAI-Agent-plugin) · 个人维护 · 中文 README
+⭐ 21 · GPL-3.0 · 推送 2026-12-14 · [GitHub](https://github.com/EugenesDad/RisuAI-Agent-plugin) · 个人维护 · 中文 README
 
 **为 RisuAI 提供上下文组织与长期记忆管理的插件**
 

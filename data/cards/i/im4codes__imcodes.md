@@ -1,10 +1,10 @@
 # im4codes/imcodes
 
-⭐ 907 · TypeScript · NOASSERTION · 推送 2026-12-26 · [GitHub](https://github.com/im4codes/imcodes) · [官网](https://im.codes) · 个人维护 · 中文 README
+⭐ 907 · TypeScript · NOASSERTION · 推送 2026-12-27 · [GitHub](https://github.com/im4codes/imcodes) · [官网](https://im.codes) · 个人维护 · 中文 README
 
-**自托管 AI Agent IM 工作台：多机调度与审计多个编码代理**
+**自托管 AI Agent IM 工作台：多机多模型统一调度与远程操控**
 
-自托管的 AI Agent 即时通讯工作台，面向同时在多台机器上运行 5–10 个并行项目的开发者。核心机制：主窗口分解任务并派生共享记忆的子窗口；跨厂商 Executor×Auditor 审计循环输出 PASS/REWORK 判定；跨服务器 7 天配额自动均衡；pgvector 结构化记忆跨机器同步；手机端派发任务并按需开启 4K 远程桌面。个人 source-available 项目，无 SLA，官方建议自托管。
+IM.codes 是一个自托管、源码可用、个人使用免费的 AI Agent 即时消息工作台，面向在多台机器上并行运行 5–10 个项目的开发者。通过原生 SDK 与 ACP 协议接入 18+ AI 引擎（Claude Code、Codex、Qwen、Copilot 等），提供主窗口/子窗口的任务分解与并行执行、跨供应商 Executor×Auditor 审查循环、7 天额度自动均衡与故障转移、基于 pgvector 的跨机共享记忆，以及手机端指挥中心、4K 远程桌面与 Remote Computer Use 自动化。目标设备通过 Rust 边缘二进制注册为受控节点，无需公网 IP 或端口转发。
 
 ## 筛选速览
 
@@ -13,34 +13,33 @@
 | AI 角色 | `ai-ecosystem` | LLM/agent 周边工具 |
 | 许可风险 | `none` | NOASSERTION |
 | 部署形态 | `desktop` | 安装包/桌面程序 |
-| 模型依赖 | locked-api |  |
+| 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |
 | 安装摩擦 | `low` | 无编译、无系统依赖或容器化 |
 | 成熟度 | — | 结构信号不足 |
 
 ## 能力要点
 
-- SDK-native 接入 18+ 提供方（Claude Code、Codex、Grok、DeepSeek、Qwen 等）
-- 跨厂商 Executor×Auditor 配对审计与共享资源锁
-- 7 天配额跨服务器/多 OS 用户自动均衡与执行池 failover
-- Rust 边缘二进制实现 NAT 穿透远程控制与桌面自动化
+- 原生 SDK/ACP 接入 18+ AI 引擎，一键切换供应商
+- 7 天额度跨服务器/账户自动均衡与执行池 failover
+- 跨供应商 Executor×Auditor 审查循环（git worktree 隔离）
+- 手机端完整功能对等，含 4K 远程桌面与 Apple Watch 支持
 
 ## 适用场景
 
-- 同时管理多个仓库和编码代理，避免终端/聊天窗口混乱
-- 多账号配额不均时自动把任务路由到低用量主机
-- 出差时用手机派发任务、审批决策并远程操作桌面
-- 让一个厂商的模型审计另一个厂商的产出
+- 在多台机器上并行管理多个编码/运维项目的 AI 会话
+- 多账户额度不均时自动分配任务到低用量主机
+- 离开工位后用手机派发任务、审批并远程操作电脑
+- 跨供应商交叉审查以发现代码中的 P0 缺陷
 
 ## 场景标签
 
-`多智能体` `编码 Agent` · 领域:Agent 开发
+`多智能体` `GUI 自动化` `编码 Agent` · 领域:Agent 开发
 
 ## 证据(README 行号)
 
-> L11: IM.codes is a **self-hosted, source-available, completely free for personal use** **AI Agent IM** workbench built a
-> L40: **Solution:** State your goal once in chat — your **Main Window (Brain)** reads context, decomposes tasks, and spaw
-> L104: > **Self-hosting is strongly recommended.** The shared instance at `app.im.codes` is for testing only — it comes w
+> L13: IM.codes is a **self-hosted, source-available, completely free for personal use** **AI Agent IM** workbench built a
+> L41: ### 1. Running 5–10 parallel projects turns into 30 chaotic terminal and chat windows
 
 ## 星数曲线
 
@@ -56,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-26 · 置信度 mid · 依据 README sha `5644d1401d37` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-27 · 置信度 mid · 依据 README sha `cdd9dda70816` · [字段定义](../../DATASET.md)*

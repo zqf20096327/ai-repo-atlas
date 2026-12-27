@@ -1,6 +1,6 @@
 # nickna/Conduit
 
-⭐ 15 · C# · MIT · 推送 2026-12-26 · [GitHub](https://github.com/nickna/Conduit) · 个人维护
+⭐ 15 · C# · MIT · 推送 2026-12-27 · [GitHub](https://github.com/nickna/Conduit) · 个人维护
 
 **多 LLM 供应商统一网关：OpenAI 兼容 API 与计费路由**
 

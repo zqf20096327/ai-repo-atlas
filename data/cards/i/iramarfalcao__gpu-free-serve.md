@@ -1,6 +1,6 @@
 # iramarfalcao/gpu-free-serve
 
-⭐ 10 · Python · MIT · 推送 2026-12-08 · [GitHub](https://github.com/iramarfalcao/gpu-free-serve) · 个人维护
+⭐ 11 · Python · MIT · 推送 2026-12-08 · [GitHub](https://github.com/iramarfalcao/gpu-free-serve) · 个人维护
 
 **在免费 Colab/Kaggle GPU 上运行开源 LLM，本地经 OpenAI 兼容端点调用**
 

@@ -1,6 +1,6 @@
 # Root0ne/Malspark
 
-⭐ 83 · Python · AGPL-3.0 · 推送 2026-12-26 · [GitHub](https://github.com/Root0ne/Malspark) · [官网](https://malspark.com) · 个人维护
+⭐ 83 · Python · AGPL-3.0 · 推送 2026-12-27 · [GitHub](https://github.com/Root0ne/Malspark) · [官网](https://malspark.com) · 个人维护
 
 **自托管多智能体恶意软件分析平台：上传样本自动出带证据的报告**
 

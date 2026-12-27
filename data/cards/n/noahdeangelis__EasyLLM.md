@@ -1,6 +1,6 @@
 # noahdeangelis/EasyLLM
 
-⭐ 5 · Python · MIT · 推送 2026-12-13 · [GitHub](https://github.com/noahdeangelis/EasyLLM) · 个人维护
+⭐ 5 · Python · MIT · 推送 2026-12-27 · [GitHub](https://github.com/noahdeangelis/EasyLLM) · 个人维护
 
 **用 3 个 YAML 文件从零预训练 LLM 的框架**
 

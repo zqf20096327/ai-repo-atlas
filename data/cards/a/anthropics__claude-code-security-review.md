@@ -1,6 +1,6 @@
 # anthropics/claude-code-security-review
 
-⭐ 7,494 · Python · MIT · 推送 2026-12-22 · [GitHub](https://github.com/anthropics/claude-code-security-review) · 组织维护
+⭐ 7,513 · Python · MIT · 推送 2026-12-22 · [GitHub](https://github.com/anthropics/claude-code-security-review) · 组织维护
 
 **用 Claude 分析 PR 代码变更安全漏洞的 GitHub Action**
 

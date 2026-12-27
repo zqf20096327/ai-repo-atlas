@@ -1,6 +1,6 @@
 # mingjie256/ios-dsh-go-unrestricted
 
-⭐ 3 · MIT · 推送 2026-12-15 · [GitHub](https://github.com/mingjie256/ios-dsh-go-unrestricted) · 个人维护 · 中文 README
+⭐ 4 · MIT · 推送 2026-12-15 · [GitHub](https://github.com/mingjie256/ios-dsh-go-unrestricted) · 个人维护 · 中文 README
 
 **给 AI Agent 用的 skill：教其给 iPhone/iPad 的 DSH Go 配无限制模式**
 

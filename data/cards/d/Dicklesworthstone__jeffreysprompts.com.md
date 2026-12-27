@@ -1,6 +1,6 @@
 # Dicklesworthstone/jeffreysprompts.com
 
-⭐ 120 · TypeScript · NOASSERTION · 推送 2026-12-26 · [GitHub](https://github.com/Dicklesworthstone/jeffreysprompts.com) · [官网](https://jeffreyspromptscom.vercel.app) · 个人维护
+⭐ 120 · TypeScript · NOASSERTION · 推送 2026-12-26 · [GitHub](https://github.com/Dicklesworthstone/jeffreysprompts.com) · [官网](https://jeffreysprompts.com) · 个人维护
 
 **为 agentic coding 用户提供策展提示词的浏览、复制与技能导出平台**
 

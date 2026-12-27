@@ -1,6 +1,6 @@
 # hassancs91/VidTSX-STUDIO
 
-⭐ 22 · TypeScript · NOASSERTION · 推送 2026-12-19 · [GitHub](https://github.com/hassancs91/VidTSX-STUDIO) · [官网](https://vidtsx.com) · 个人维护
+⭐ 23 · TypeScript · NOASSERTION · 推送 2026-12-19 · [GitHub](https://github.com/hassancs91/VidTSX-STUDIO) · [官网](https://vidtsx.com) · 个人维护
 
 **Windows 本地优先 AI 视频工作室：AI 助手剪辑口播视频并生成动效**
 

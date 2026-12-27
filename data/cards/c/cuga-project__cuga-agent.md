@@ -1,6 +1,6 @@
 # cuga-project/cuga-agent
 
-⭐ 1,222 · Python · Apache-2.0 · 推送 2026-12-24 · [GitHub](https://github.com/cuga-project/cuga-agent) · [官网](https://cuga.dev) · 组织维护 · 中文 README
+⭐ 1,222 · Python · Apache-2.0 · 推送 2026-12-27 · [GitHub](https://github.com/cuga-project/cuga-agent) · [官网](https://cuga.dev) · 组织维护 · 中文 README
 
 **企业级通用 agent 编排框架：把业务请求转化为应用/API 操作**
 

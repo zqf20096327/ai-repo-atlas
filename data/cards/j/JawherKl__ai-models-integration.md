@@ -1,6 +1,6 @@
 # JawherKl/ai-models-integration
 
-⭐ 114 · JavaScript · 推送 2026-12-21 · [GitHub](https://github.com/JawherKl/ai-models-integration) · [官网](https://ai-models-integration.onrender.com) · 个人维护
+⭐ 125 · JavaScript · 推送 2026-12-21 · [GitHub](https://github.com/JawherKl/ai-models-integration) · [官网](https://ai-models-integration.onrender.com) · 个人维护
 
 **开发者统一多 AI 模型 API 的 Node.js 后端网关**
 

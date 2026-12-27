@@ -1,6 +1,6 @@
 # RoDesignerAI/roblox-skills
 
-⭐ 49 · Luau · MIT · 推送 2026-12-26 · [GitHub](https://github.com/RoDesignerAI/roblox-skills) · [官网](https://rodesigner.com/?utm_source=roblox-skills&utm_medium=readme&utm_campaign=github) · 组织维护
+⭐ 52 · Luau · MIT · 推送 2026-12-26 · [GitHub](https://github.com/RoDesignerAI/roblox-skills) · [官网](https://rodesigner.com/?utm_source=roblox-skills&utm_medium=readme&utm_campaign=github) · 组织维护
 
 **给 Roblox 游戏开发者的一套 27 个 AI agent 技能包**
 

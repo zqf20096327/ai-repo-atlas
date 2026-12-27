@@ -1,6 +1,6 @@
 # zhimaAi/chatwiki
 
-⭐ 2,135 · Vue · NOASSERTION · 推送 2026-12-25 · [GitHub](https://github.com/zhimaAi/chatwiki) · [官网](https://chatwiki.ai) · 组织维护 · 中文 README
+⭐ 2,136 · Vue · NOASSERTION · 推送 2026-12-25 · [GitHub](https://github.com/zhimaAi/chatwiki) · [官网](https://chatwiki.ai) · 组织维护 · 中文 README
 
 **面向客服团队的开源 AI 客服机器人与知识库平台**
 

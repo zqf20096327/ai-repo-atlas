@@ -1,6 +1,6 @@
 # lingxukunxinkong/MomoTalk-AI
 
-⭐ 11 · HTML · GPL-3.0 · 推送 2026-08-20 · [GitHub](https://github.com/lingxukunxinkong/MomoTalk-AI) · [官网](https://momotalk.starsky.icu) · 个人维护 · 中文 README
+⭐ 12 · HTML · GPL-3.0 · 推送 2026-08-20 · [GitHub](https://github.com/lingxukunxinkong/MomoTalk-AI) · [官网](https://momotalk.starsky.icu) · 个人维护 · 中文 README
 
 **蔚蓝档案主题的多角色 AI 聊天 Web 应用，开箱即用**
 

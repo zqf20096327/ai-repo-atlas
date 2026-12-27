@@ -1,6 +1,6 @@
 # georgekhananaev/spark-clean
 
-⭐ 53 · Swift · NOASSERTION · 推送 2026-11-08 · [GitHub](https://github.com/georgekhananaev/spark-clean) · [官网](https://github.com/georgekhananaev/spark-clean/releases) · 个人维护
+⭐ 53 · Swift · NOASSERTION · 推送 2026-12-27 · [GitHub](https://github.com/georgekhananaev/spark-clean) · [官网](https://github.com/georgekhananaev/spark-clean/releases) · 个人维护
 
 **面向开发者的 macOS 磁盘清理与存储分析应用**
 

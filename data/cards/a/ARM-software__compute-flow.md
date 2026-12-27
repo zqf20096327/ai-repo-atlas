@@ -1,6 +1,6 @@
 # ARM-software/compute-flow
 
-⭐ 18 · C++ · Apache-2.0 · 推送 2026-11-25 · [GitHub](https://github.com/ARM-software/compute-flow) · 组织维护
+⭐ 19 · C++ · Apache-2.0 · 推送 2026-11-25 · [GitHub](https://github.com/ARM-software/compute-flow) · 组织维护
 
 **Arm 边缘设备端 AI 应用的 SDK：跨运行时的可复用积木式构建**
 

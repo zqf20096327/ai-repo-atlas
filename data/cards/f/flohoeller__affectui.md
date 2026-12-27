@@ -1,10 +1,10 @@
 # flohoeller/affectui
 
-⭐ 2,535 · TypeScript · MIT · 推送 2026-12-26 · [GitHub](https://github.com/flohoeller/affectui) · [官网](https://www.affectui.com) · 个人维护
+⭐ 2,786 · TypeScript · MIT · 推送 2026-12-27 · [GitHub](https://github.com/flohoeller/affectui) · [官网](https://www.affectui.com) · 组织维护
 
-**为开发者提供渲染 AI agent 运行状态与审批流程的 React 组件库**
+**为开发者提供展示 agent 运行状态的 React 组件库**
 
-affectUI 是面向 AI agent 应用的 React 组件库：提供 agent 树、工具调用卡片、trace 时间线、handoff、审批收件箱、context 窗口可视化等 agent 专属组件，同时包含按钮、表单等通用 UI 组件。每个组件为单个 .tsx 文件、样式内联，无 Tailwind 或动画库依赖，通过 shadcn CLI 注册表安装，或经 MCP server 供 Claude Code、Cursor 等编码助手添加。基于 React 19，MIT 许可，另有付费 Pro 组件不在本仓库内。
+affectUI 是面向 AI agent 的 React 组件库，覆盖 agent 树、工具调用、执行轨迹、handoff、审批与上下文窗口等展示场景，也含通用 UI 组件（按钮、卡片、表单等）。每个组件是单个 .tsx 文件、样式内联，不依赖 Tailwind 或动画库。通过 shadcn CLI 安装，或经 MCP server 由 Claude Code、Cursor、Codex 等编程助手检索添加。仓库提供 75 个免费组件，另有 Pro 付费部分不在本仓库内。要求 React 19。
 
 ## 筛选速览
 
@@ -20,26 +20,26 @@ affectUI 是面向 AI agent 应用的 React 组件库：提供 agent 树、工�
 
 ## 能力要点
 
-- agent 专属组件：Agent Tree、Tool Call Card、Trace Waterfall、Decision Inbox、Context Map 等
+- agent 专属组件：agent 树、工具调用卡、轨迹瀑布图、审批收件箱等实时状态组件
 - 每个组件为单个 .tsx 文件，样式内联，无需 Tailwind/CSS 配置
-- 提供 MCP server 与 llms.txt，供编码助手检索并安装组件
-- 内置暗色模式、无障碍支持、容器查询响应式与 prefers-reduced-motion 支持
+- 提供 MCP server 与 llms.txt，供编程助手检索并安装组件
+- 内置暗色模式、可访问性与 prefers-reduced-motion 支持
 
 ## 适用场景
 
-- 为 agent 应用构建任务进度、运行状态与审批界面
-- 在 agent 界面中展示每次 LLM/工具调用的耗时与成本
-- 通过 human-in-the-loop 流程让用户在执行前审核 agent 提议的操作
+- 为 agent 产品构建任务进度、决策与审批界面
+- 展示多 agent 编排树与每步成本、耗时轨迹
+- 通过 MCP 让 Claude Code/Cursor 自动查找并添加组件
 
 ## 场景标签
 
- · 领域:前端开发/agent 应用 UI
+ · 领域:AI agent 开发工具/前端组件
 
 ## 证据(README 行号)
 
 > L23: **UI for AI agents.** affectUI is a library of React components for what agents do – runs, tool calls, traces, hand
 > L101: affectUI is the presentation layer of an AI product. Your application supplies runtime data, connects tools and en
-> L92: - **Agent-ready.** An MCP server and `llms.txt` let Claude Code, Cursor, Codex or v0 find and add items for you.
+> L91: - **Made for agents.** Components for what agents actually do: trees of sub-agents, tool calls, traces with cost pe
 
 ## 星数曲线
 
@@ -55,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-27 · 置信度 high · 依据 README sha `aea5a5ad2ebc` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-27 · 置信度 high · 依据 README sha `f5a410b15413` · [字段定义](../../DATASET.md)*

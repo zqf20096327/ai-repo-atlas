@@ -1,6 +1,6 @@
 # vitornegromonte/bee-judgy
 
-⭐ 6 · Python · 推送 2026-12-18 · [GitHub](https://github.com/vitornegromonte/bee-judgy) · 个人维护
+⭐ 6 · Python · 推送 2026-12-27 · [GitHub](https://github.com/vitornegromonte/bee-judgy) · 个人维护
 
 **面向选拔流程的配置驱动 LLM 评审流水线**
 

@@ -1,6 +1,6 @@
 # maheshvaikri-code/snapllm
 
-⭐ 44 · C++ · NOASSERTION · 推送 2026-12-26 · [GitHub](https://github.com/maheshvaikri-code/snapllm) · 个人维护
+⭐ 44 · C++ · NOASSERTION · 推送 2026-12-27 · [GitHub](https://github.com/maheshvaikri-code/snapllm) · 个人维护
 
 **本地多模型 LLM 推理服务：常驻多模型免重载切换**
 

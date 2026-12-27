@@ -1,6 +1,6 @@
 # 1038lab/ComfyUI-QwenVL
 
-⭐ 948 · Python · GPL-3.0 · 推送 2026-12-25 · [GitHub](https://github.com/1038lab/ComfyUI-QwenVL) · 组织维护 · 中文 README
+⭐ 950 · Python · GPL-3.0 · 推送 2026-12-25 · [GitHub](https://github.com/1038lab/ComfyUI-QwenVL) · 组织维护 · 中文 README
 
 **ComfyUI 节点：接入 Qwen-VL 系列做多模态生成与分析**
 

@@ -1,6 +1,6 @@
 # jrush-vj/ada-rust-8g
 
-⭐ 4 · Rust · NOASSERTION · 推送 2026-12-24 · [GitHub](https://github.com/jrush-vj/ada-rust-8g) · 个人维护
+⭐ 4 · Rust · NOASSERTION · 推送 2026-12-27 · [GitHub](https://github.com/jrush-vj/ada-rust-8g) · 个人维护
 
 **面向 8GB 显存笔记本 GPU 的 Rust+CUDA Qwen4 本地推理引擎**
 

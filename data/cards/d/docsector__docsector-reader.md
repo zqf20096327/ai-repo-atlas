@@ -1,6 +1,6 @@
 # docsector/docsector-reader
 
-⭐ 21 · JavaScript · MIT · 推送 2026-12-24 · [GitHub](https://github.com/docsector/docsector-reader) · [官网](https://docsector.com) · 个人维护
+⭐ 21 · JavaScript · MIT · 推送 2026-12-27 · [GitHub](https://github.com/docsector/docsector-reader) · [官网](https://docsector.com) · 个人维护
 
 **面向文档站的 Markdown 渲染引擎，带 AI 友好特性**
 

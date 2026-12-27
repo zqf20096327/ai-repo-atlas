@@ -1,6 +1,6 @@
 # skylight0331/RisuPost
 
-⭐ 5 · TypeScript · GPL-3.0 · 推送 2026-12-26 · [GitHub](https://github.com/skylight0331/RisuPost) · [官网](https://github.com/skylight0331/RisuPost/releases/latest) · 个人维护
+⭐ 5 · TypeScript · GPL-3.0 · 推送 2026-12-27 · [GitHub](https://github.com/skylight0331/RisuPost) · [官网](https://github.com/skylight0331/RisuPost/releases/latest) · 个人维护
 
 **PC와 폰에서 대화를 이어 가는 AI 채팅·롤플레이 앱**
 

@@ -1,6 +1,6 @@
 # pgg3/delta-softmax
 
-⭐ 8 · Python · NOASSERTION · 推送 2026-12-23 · [GitHub](https://github.com/pgg3/delta-softmax) · [官网](https://papers.guo-ping.com/delta-softmax/) · 个人维护 · 中文 README
+⭐ 8 · Python · NOASSERTION · 推送 2026-12-27 · [GitHub](https://github.com/pgg3/delta-softmax) · [官网](https://papers.guo-ping.com/delta-softmax/) · 个人维护 · 中文 README
 
 **面向研究者的 Delta-Softmax 注意力机制实现：键选择性擦除与常数内存 KV 扩展**
 

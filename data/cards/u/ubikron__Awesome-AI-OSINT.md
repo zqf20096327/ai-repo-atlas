@@ -1,6 +1,6 @@
 # ubikron/Awesome-AI-OSINT
 
-⭐ 825 · 推送 2026-12-24 · [GitHub](https://github.com/ubikron/Awesome-AI-OSINT) · 组织维护
+⭐ 824 · 推送 2026-12-24 · [GitHub](https://github.com/ubikron/Awesome-AI-OSINT) · 组织维护
 
 **OSINT 调查者使用 AI 的文章、视频与工具清单**
 

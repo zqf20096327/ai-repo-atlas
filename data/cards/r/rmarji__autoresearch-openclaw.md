@@ -1,6 +1,6 @@
 # rmarji/autoresearch-openclaw
 
-⭐ 28 · JavaScript · MIT · 推送 2026-04-01 · [GitHub](https://github.com/rmarji/autoresearch-openclaw) · [官网](https://www.npmjs.com/package/autoresearch-openclaw) · 个人维护
+⭐ 29 · JavaScript · MIT · 推送 2026-04-01 · [GitHub](https://github.com/rmarji/autoresearch-openclaw) · [官网](https://www.npmjs.com/package/autoresearch-openclaw) · 个人维护
 
 **用 AI agent 迭代优化带评分指标的文本文件的 CLI 工具**
 

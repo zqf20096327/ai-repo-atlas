@@ -1,6 +1,6 @@
 # PicadoLabs/build-with-ai
 
-⭐ 14 · JavaScript · Apache-2.0 · 推送 2026-12-26 · [GitHub](https://github.com/PicadoLabs/build-with-ai) · [官网](https://picadolabs.me) · 组织维护
+⭐ 14 · JavaScript · Apache-2.0 · 推送 2026-12-27 · [GitHub](https://github.com/PicadoLabs/build-with-ai) · [官网](https://picadolabs.me) · 组织维护
 
 **分阶段引导 AI 构建软件项目的 CLI 与 MCP 服务器**
 

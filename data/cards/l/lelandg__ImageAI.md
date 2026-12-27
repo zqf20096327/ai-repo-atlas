@@ -1,6 +1,6 @@
 # lelandg/ImageAI
 
-⭐ 19 · Python · MIT · 推送 2026-12-22 · [GitHub](https://github.com/lelandg/ImageAI) · 个人维护
+⭐ 19 · Python · MIT · 推送 2026-12-27 · [GitHub](https://github.com/lelandg/ImageAI) · 个人维护
 
 **给创作者的多服务商 AI 图像/视频生成桌面应用与 CLI**
 

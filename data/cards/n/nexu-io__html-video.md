@@ -1,6 +1,6 @@
 # nexu-io/html-video
 
-⭐ 5,072 · HTML · Apache-2.0 · 推送 2026-12-23 · [GitHub](https://github.com/nexu-io/html-video) · [官网](https://open-design.ai/html-video) · 组织维护 · 中文 README
+⭐ 5,078 · HTML · Apache-2.0 · 推送 2026-12-23 · [GitHub](https://github.com/nexu-io/html-video) · [官网](https://open-design.ai/html-video) · 组织维护 · 中文 README
 
 **让编码 agent 把 HTML/CSS/数据在本地渲染成 MP4 视频的工具**
 

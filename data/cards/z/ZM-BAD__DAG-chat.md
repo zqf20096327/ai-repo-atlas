@@ -1,6 +1,6 @@
 # ZM-BAD/DAG-chat
 
-⭐ 76 · TypeScript · MIT · 推送 2026-12-24 · [GitHub](https://github.com/ZM-BAD/DAG-chat) · 个人维护 · 中文 README
+⭐ 76 · TypeScript · MIT · 推送 2026-12-27 · [GitHub](https://github.com/ZM-BAD/DAG-chat) · 个人维护 · 中文 README
 
 **以 DAG 图结构组织分支与合并对话的 LLM 聊天应用**
 

@@ -1,6 +1,6 @@
 # zsyu9779/dsh-desktop
 
-⭐ 13 · Go · MIT · 推送 2026-11-09 · [GitHub](https://github.com/zsyu9779/dsh-desktop) · [官网](https://zsyu9779.github.io/dsh-desktop/) · 个人维护 · 中文 README
+⭐ 13 · Go · MIT · 推送 2026-12-27 · [GitHub](https://github.com/zsyu9779/dsh-desktop) · [官网](https://zsyu9779.github.io/dsh-desktop/) · 个人维护 · 中文 README
 
 **DeepSeek Harness 的非官方跨平台桌面壳（Wails）**
 

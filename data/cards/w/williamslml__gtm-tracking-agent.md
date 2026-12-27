@@ -1,6 +1,6 @@
 # williamslml/gtm-tracking-agent
 
-⭐ 4 · TypeScript · MIT · 推送 2026-12-26 · [GitHub](https://github.com/williamslml/gtm-tracking-agent) · 个人维护
+⭐ — · [GitHub]() · 个人维护
 
 **聊天即建 GTM/GA4 埋点的 Windows 桌面应用，人工审批发布**
 
@@ -11,7 +11,7 @@
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-native` | 本体是模型或模型工具 |
-| 许可风险 | `permissive` | MIT |
+| 许可风险 | `permissive` | — |
 | 部署形态 | `library` | 以包/库形式分发 |
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |

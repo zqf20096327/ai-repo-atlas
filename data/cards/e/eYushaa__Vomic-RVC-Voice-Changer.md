@@ -1,6 +1,6 @@
 # eYushaa/Vomic-RVC-Voice-Changer
 
-⭐ 3 · Rust · MIT · 推送 2026-12-26 · [GitHub](https://github.com/eYushaa/Vomic-RVC-Voice-Changer) · [官网](https://vomic-rvc.github.io/) · 个人维护 · 中文 README
+⭐ 5 · Rust · MIT · 推送 2026-12-27 · [GitHub](https://github.com/eYushaa/Vomic-RVC-Voice-Changer) · [官网](https://vomic-rvc.github.io/) · 个人维护 · 中文 README
 
 **Windows 实时 AI 变声器：加载 RVC 模型低延迟变声**
 

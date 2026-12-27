@@ -1,10 +1,10 @@
 # Dsadd4/AgentFigureGallery
 
-⭐ 511 · Python · MIT · 推送 2026-12-26 · [GitHub](https://github.com/Dsadd4/AgentFigureGallery) · [官网](https://dsadd4.github.io/AgentFigureGallery/) · 个人维护
+⭐ 621 · Python · MIT · 推送 2026-12-27 · [GitHub](https://github.com/Dsadd4/AgentFigureGallery) · [官网](https://dsadd4.github.io/AgentFigureGallery/) · 个人维护 · 中文 README
 
-**为编码 agent 提供科研绘图参考图库与自进化审美记忆**
+**为编程 agent 提供科研绘图参考库与个人审美记忆**
 
-面向 Claude Code、Codex、Cursor 等编码 agent 的科研绘图技能工具：内置 16,341 张以 Nature 系期刊为主的参考图，提供浏览器端图库浏览、视觉过滤与点赞/拒绝交互；通过在线学习更新来源、facet 与视觉签名权重，自动蒸馏 LIVING_STYLE_GUIDE.md 与反模式清单存于 ~/.agentfiguregallery/，并以 skill 形式安装给各编码 agent，使其绘图代码随用户偏好迭代。MIT 许可，Python 3.10+，提供一键安装脚本与手动安装。
+以 agent skill 形式交付的科研绘图参考资源库：聚合 16,341 张以 Nature 系期刊为主的图像参考与开源绘图代码，供 Claude Code、Codex、Cursor 等编程 agent 在生成出版级图表前查询。通过浏览器画廊中的 Like/Reject 标签做在线学习，更新 ~/.agentfiguregallery/ 下的偏好权重与自动蒸馏的 LIVING_STYLE_GUIDE.md，绘图后可用 inspect 审图、用 feedback 回填 approve/revive 判定形成迭代闭环。MIT 许可，需 Python 3.10+，完整 16k 参考包需另行下载并支持国内镜像回退。
 
 ## 筛选速览
 
@@ -20,26 +20,26 @@
 
 ## 能力要点
 
-- 16,341 张 Nature 风格参考图按图型分类，支持 facet 与视觉过滤
-- 点赞/拒绝反馈驱动在线学习，生成并迭代 LIVING_STYLE_GUIDE.md
-- install-skill 一键为检测到的多个编码 agent 安装 skill 包装器
-- 个人偏好记忆存于 ~/.agentfiguregallery/，不随 git pull 覆盖
+- 16,341 条 Nature 风格图像参考与开源绘图代码
+- Like/Reject 反馈驱动的在线学习与 LIVING_STYLE_GUIDE.md 自动蒸馏
+- agentfiguregallery inspect 对渲染图做分区检查（FIX/WARN 报告）
+- 一条命令为 7 种检测到的编程 agent 自动安装 skill
 
 ## 适用场景
 
-- 让 Claude Code/Codex 等绘图时遵循我积累的审美偏好
-- 在浏览器图库中筛选、标注科研图表参考
-- 审阅生成的图表并回传 approve/rev verdict 使风格持续进化
+- 让编程 agent 生成的科研图表贴合我个人审美偏好
+- 按图表类型浏览和筛选 Nature 风格参考图寻找版式灵感
+- 实验室共享一套统一风格的绘图偏好配置
 
 ## 场景标签
 
-`编码 Agent` `科研工具` · 领域:编码与开发
+`科研工具` `Agent 记忆` · 领域:Agent 开发
 
 ## 证据(README 行号)
 
 > L13: **Self-evolving visual taste memory for scientific plotting agents.**
-> L41: One command clones/updates AgentFigureGallery, creates `.venv`, and auto-installs the skill for every coding agent 
-> L187: Maintained by **Yifan Li (Dsadd4)** · MIT License.
+> L51: 1. Query & Visual Filter   ──▶  Facet + balanced visual filtering over 16,341 public references
+> L14: AgentFigureGallery brings together **16,341 visual figure references** primarily from *Nature* and its sister journ
 
 ## 星数曲线
 
@@ -55,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-26 · 置信度 high · 依据 README sha `280272abf3ec` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-27 · 置信度 high · 依据 README sha `a38c245d48e9` · [字段定义](../../DATASET.md)*

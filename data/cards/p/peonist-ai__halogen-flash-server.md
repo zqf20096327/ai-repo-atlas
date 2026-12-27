@@ -1,6 +1,6 @@
 # peonist-ai/halogen-flash-server
 
-⭐ 1,689 · Shell · NOASSERTION · 推送 2026-12-26 · [GitHub](https://github.com/peonist-ai/halogen-flash-server) · [官网](https://peonist.ai/halogen/) · 组织维护
+⭐ 1,692 · Shell · NOASSERTION · 推送 2026-12-26 · [GitHub](https://github.com/peonist-ai/halogen-flash-server) · [官网](https://peonist.ai/halogen/) · 组织维护
 
 **面向 agent 的 AMD Strix Halo 单机本地 LLM 推理服务器**
 

@@ -1,6 +1,6 @@
 # latarq527-gif/pdf-to-visuals
 
-⭐ 3 · HTML · MIT · 推送 2026-12-26 · [GitHub](https://github.com/latarq527-gif/pdf-to-visuals) · 个人维护
+⭐ 3 · HTML · MIT · 推送 2026-12-27 · [GitHub](https://github.com/latarq527-gif/pdf-to-visuals) · 个人维护
 
 **浏览器内 PDF/DOCX/PPTX 转摘要、思维导图、信息图等 10+ 输出**
 

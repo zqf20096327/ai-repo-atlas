@@ -1,6 +1,6 @@
 # kkkano/FinSight
 
-⭐ 66 · Python · MIT · 推送 2026-12-26 · [GitHub](https://github.com/kkkano/FinSight) · 个人维护 · 中文 README
+⭐ 66 · Python · MIT · 推送 2026-12-27 · [GitHub](https://github.com/kkkano/FinSight) · 个人维护 · 中文 README
 
 **给投资者的证据可溯源 AI 财报与市场研究平台**
 

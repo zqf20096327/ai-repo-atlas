@@ -1,6 +1,6 @@
 # akasecurity/ai-tc
 
-⭐ 17 · TypeScript · Apache-2.0 · 推送 2026-12-25 · [GitHub](https://github.com/akasecurity/ai-tc) · [官网](https://akasecurity.github.io) · 组织维护
+⭐ 17 · TypeScript · Apache-2.0 · 推送 2026-12-27 · [GitHub](https://github.com/akasecurity/ai-tc) · [官网](https://akasecurity.github.io) · 组织维护
 
 **为 agent 会话做本地安全扫描的 guardrails 插件与 CLI**
 

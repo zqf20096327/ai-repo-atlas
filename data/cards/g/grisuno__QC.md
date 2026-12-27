@@ -1,6 +1,6 @@
 # grisuno/QC
 
-⭐ 14 · HTML · NOASSERTION · 推送 2026-12-20 · [GitHub](https://github.com/grisuno/QC) · [官网](https://doi.org/10.5281/zenodo.18407920) · 个人维护
+⭐ 14 · HTML · NOASSERTION · 推送 2026-12-27 · [GitHub](https://github.com/grisuno/QC) · [官网](https://doi.org/10.5281/zenodo.18407920) · 个人维护
 
 **经典硬件上的量子计算模拟器，含教育 TUI 与 GPU 可视化**
 

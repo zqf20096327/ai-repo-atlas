@@ -1,6 +1,6 @@
 # doccano/doccano
 
-⭐ 10,835 · Python · MIT · 推送 2026-12-26 · [GitHub](https://github.com/doccano/doccano) · 组织维护
+⭐ 10,835 · Python · MIT · 推送 2026-12-27 · [GitHub](https://github.com/doccano/doccano) · 组织维护
 
 **面向机器学习从业者的开源文本标注工具**
 

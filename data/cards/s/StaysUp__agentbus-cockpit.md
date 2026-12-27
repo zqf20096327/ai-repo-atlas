@@ -1,6 +1,6 @@
 # StaysUp/agentbus-cockpit
 
-⭐ 39 · TypeScript · NOASSERTION · 推送 2026-12-26 · [GitHub](https://github.com/StaysUp/agentbus-cockpit) · [官网](https://agentbus.art) · 组织维护
+⭐ 40 · TypeScript · NOASSERTION · 推送 2026-12-27 · [GitHub](https://github.com/StaysUp/agentbus-cockpit) · [官网](https://agentbus.art) · 组织维护
 
 **自托管浏览器驾驶舱：查看 Agent 会话、每轮模型调用与费用**
 

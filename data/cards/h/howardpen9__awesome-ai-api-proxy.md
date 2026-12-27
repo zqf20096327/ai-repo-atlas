@@ -1,6 +1,6 @@
 # howardpen9/awesome-ai-api-proxy
 
-⭐ 153 · Python · NOASSERTION · 推送 2026-12-20 · [GitHub](https://github.com/howardpen9/awesome-ai-api-proxy) · 个人维护 · 中文 README
+⭐ 152 · Python · NOASSERTION · 推送 2026-12-27 · [GitHub](https://github.com/howardpen9/awesome-ai-api-proxy) · 个人维护 · 中文 README
 
 **面向中国等地开发者的 AI API 中转站与 LLM 网关清单**
 

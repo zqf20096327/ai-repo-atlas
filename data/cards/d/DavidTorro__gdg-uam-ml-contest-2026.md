@@ -1,6 +1,6 @@
 # DavidTorro/gdg-uam-ml-contest-2026
 
-⭐ 7 · Python · MIT · 推送 2026-11-12 · [GitHub](https://github.com/DavidTorro/gdg-uam-ml-contest-2026) · [官网](https://gdg-ml.davidtorro.com) · 个人维护 · 中文 README
+⭐ — · [GitHub]() · 个人维护 · 中文 README
 
 **ML 竞赛提交项目：CPU 推理的 8 类多通道时序 1D CNN 分类**
 
@@ -11,7 +11,7 @@ GDG UAM ML Contest 2026 的个人参赛提交：将四通道 256 步长时间序
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-native` | 本体是模型或模型工具 |
-| 许可风险 | `permissive` | MIT |
+| 许可风险 | `permissive` | — |
 | 部署形态 | `desktop` | 安装包/桌面程序 |
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |

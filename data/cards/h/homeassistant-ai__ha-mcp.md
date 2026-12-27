@@ -1,10 +1,10 @@
 # homeassistant-ai/ha-mcp
 
-⭐ 8,590 · Python · MIT · 推送 2026-12-26 · [GitHub](https://github.com/homeassistant-ai/ha-mcp) · [官网](https://homeassistant-ai.github.io/ha-mcp/) · 组织维护
+⭐ 8,614 · Python · MIT · 推送 2026-12-27 · [GitHub](https://github.com/homeassistant-ai/ha-mcp) · [官网](https://homeassistant-ai.github.io/ha-mcp/) · 组织维护
 
-**让 Claude/ChatGPT 等 AI 助手配置和自动化 Home Assistant 的 MCP 服务器**
+**让 Claude、ChatGPT 等 AI 助手配置和管理 Home Assistant 的 MCP 服务器**
 
-HA-MCP 是一个 Home Assistant 的 MCP 服务器，提供 85 个工具，供 Claude Desktop、ChatGPT 等 MCP 客户端通过自然语言配置与自动化 Home Assistant（创建自动化、编辑仪表盘、调试执行轨迹）。推荐安装方式为 Home Assistant 内置 Marketplace 中的集成（in-process 运行），另支持 add-on 应用、Docker、PyPI/uvx 等独立服务器方式；要求 Home Assistant Core 2026.12.1 或更新；本地 stdio 方式已标记 deprecated；同一实例只支持运行一个服务器。
+在 Home Assistant 内运行 85 个工具的 MCP 服务器，AI 助手经 MCP 协议调用这些工具来创建自动化、修改仪表盘、调试故障、管理脚本与设备。推荐以集成方式从 Marketplace 安装，也提供 add-on、Docker、PyPI/uvx 等运行方式；支持本地网络与经 Nabu Casa 的远程接入，提供 Read Only Mode、按工具审批、自动备份与独立专用账户等安全设置。要求 Home Assistant 2026.12.1 及以上版本和管理员账户。
 
 ## 筛选速览
 
@@ -12,7 +12,7 @@ HA-MCP 是一个 Home Assistant 的 MCP 服务器，提供 85 个工具，供 Cl
 |---|---|---|
 | AI 角色 | `ai-ecosystem` | LLM/agent 周边工具 |
 | 许可风险 | `permissive` | MIT |
-| 部署形态 | `library` | 以包/库形式分发 |
+| 部署形态 | `desktop` | 安装包/桌面程序 |
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |
 | 安装摩擦 | `low` | 无编译、无系统依赖或容器化 |
@@ -20,27 +20,25 @@ HA-MCP 是一个 Home Assistant 的 MCP 服务器，提供 85 个工具，供 Cl
 
 ## 能力要点
 
-- 提供 85 个 MCP 工具，供 AI 客户端操作 Home Assistant
-- 推荐通过 Home Assistant 内置 Marketplace 安装集成，in-process 运行，支持所有安装类型
-- 支持 Docker、PyPI/uvx 独立服务器与 add-on 等多种部署方式
-- 提供远程访问（Nabu Casa webhook、OpenAI Tunnel）与 OIDC 认证选项
+- 85 个工具覆盖搜索、控制、自动化、监控、备份与系统管理
+- 经 MCP 协议对接任何支持该协议的 AI 应用
+- 支持集成、add-on、Docker、PyPI/uvx 多种安装运行方式
+- 提供 Read Only Mode、工具审批与自动编辑备份
 
 ## 适用场景
 
-- 用自然语言让 Claude 创建和管理 Home Assistant 自动化
-- 通过对话更新 Lovelace 仪表盘卡片
+- 用自然语言让 AI 助手创建和修改家庭自动化
 - 让 AI 分析自动化执行轨迹并排查故障
-- 在防火墙环境下通过隧道连接 ChatGPT 连接器
+- 通过对话批量控制设备和管理仪表盘
 
 ## 场景标签
 
- · 领域:智能家居/自动化
+ · 领域:智能家居/自动化工具
 
 ## 证据(README 行号)
 
-> L5:  # HA-MCP — Manage Home Assistant with AI
-> L18:  Configure and automate Home Assistant with Claude, ChatGPT, and other AI assistants.
-> L125: Just talk to Claude naturally. Here are some real examples:
+> L16:  HA-MCP connects your AI assistant to Home Assistant.
+> L45: You keep using the AI app you already know. HA-MCP gives it the tools to work with your Home Assistant. The two tal
 
 ## 星数曲线
 
@@ -56,4 +54,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-26 · 置信度 high · 依据 README sha `7cab2547d100` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-27 · 置信度 high · 依据 README sha `9432dfd187dc` · [字段定义](../../DATASET.md)*

@@ -1,6 +1,6 @@
 # landrix/mormot2-ai
 
-⭐ 14 · Pascal · NOASSERTION · 推送 2026-12-26 · [GitHub](https://github.com/landrix/mormot2-ai) · 个人维护
+⭐ — · [GitHub]() · 个人维护
 
 **为 FPC/Delphi 开发者提供 MCP 服务、LLM 客户端、向量检索与 RAG 的 mORMot2 扩展库**
 
@@ -11,7 +11,7 @@
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-ecosystem` | LLM/agent 周边工具 |
-| 许可风险 | `none` | NOASSERTION |
+| 许可风险 | `none` | — |
 | 部署形态 | `None` |  |
 | 模型依赖 | local-ok | 支持本地模型 |
 | 硬件要求 | — | 无带数字的原话,不猜 |

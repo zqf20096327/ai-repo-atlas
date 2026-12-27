@@ -1,6 +1,6 @@
 # leenkcool/humanasllm
 
-⭐ 29 · JavaScript · MIT · 推送 2026-10-30 · [GitHub](https://github.com/leenkcool/humanasllm) · [官网](https://humanasllm.anytd.com/landing/) · 个人维护 · 中文 README
+⭐ 30 · JavaScript · MIT · 推送 2026-10-30 · [GitHub](https://github.com/leenkcool/humanasllm) · [官网](https://humanasllm.anytd.com/landing/) · 个人维护 · 中文 README
 
 **OpenAI 兼容网关：把人工工程师作为 human-llm 路由接入 Agent**
 

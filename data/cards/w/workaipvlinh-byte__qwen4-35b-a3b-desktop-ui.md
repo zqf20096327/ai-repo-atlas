@@ -1,6 +1,6 @@
 # workaipvlinh-byte/qwen4-35b-a3b-desktop-ui
 
-⭐ 32 · Python · MIT · 推送 2026-12-11 · [GitHub](https://github.com/workaipvlinh-byte/qwen4-35b-a3b-desktop-ui) · 个人维护
+⭐ 31 · Python · MIT · 推送 2026-12-11 · [GitHub](https://github.com/workaipvlinh-byte/qwen4-35b-a3b-desktop-ui) · 个人维护
 
 **Windows 桌面界面：本地运行 Qwen4-35B-A3B 并带记忆与文件处理**
 

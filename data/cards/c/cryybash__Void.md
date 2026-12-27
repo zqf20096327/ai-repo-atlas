@@ -1,6 +1,6 @@
 # cryybash/Void
 
-⭐ 43 · Nim · Apache-2.0 · 推送 2026-12-02 · [GitHub](https://github.com/cryybash/Void) · 个人维护
+⭐ 43 · Nim · Apache-2.0 · 推送 2026-12-27 · [GitHub](https://github.com/cryybash/Void) · 个人维护
 
 **终端 Vim 风格文本编辑器，内置可逐条审批的本地编程 agent**
 

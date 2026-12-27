@@ -1,6 +1,6 @@
 # lovetimo0421/yumina-oss
 
-⭐ 59 · TypeScript · AGPL-3.0 · 推送 2026-12-21 · [GitHub](https://github.com/lovetimo0421/yumina-oss) · 个人维护
+⭐ 61 · TypeScript · AGPL-3.0 · 推送 2026-12-21 · [GitHub](https://github.com/lovetimo0421/yumina-oss) · 个人维护
 
 **AI 原生互动小说引擎：让模型驱动剧情、状态与视听**
 

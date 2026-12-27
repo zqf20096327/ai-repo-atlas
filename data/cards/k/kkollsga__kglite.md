@@ -1,6 +1,6 @@
 # kkollsga/kglite
 
-⭐ 81 · Rust · Apache-2.0 · 推送 2026-12-14 · [GitHub](https://github.com/kkollsga/kglite) · 个人维护
+⭐ 82 · Rust · Apache-2.0 · 推送 2026-12-14 · [GitHub](https://github.com/kkollsga/kglite) · 个人维护
 
 **面向 LLM agent 的嵌入式 Cypher 知识图谱库**
 

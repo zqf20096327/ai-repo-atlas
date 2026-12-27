@@ -1,6 +1,6 @@
 # Rullst/Rullst
 
-⭐ 23 · Rust · MIT · 推送 2026-12-26 · [GitHub](https://github.com/Rullst/Rullst) · [官网](https://rullst.win) · 个人维护
+⭐ 23 · Rust · MIT · 推送 2026-12-27 · [GitHub](https://github.com/Rullst/Rullst) · [官网](https://rullst.win) · 个人维护
 
 **为人类与 AI 编码设计的 Rust 全栈 Web 框架**
 

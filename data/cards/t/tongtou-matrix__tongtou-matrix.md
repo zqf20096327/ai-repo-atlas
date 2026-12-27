@@ -1,6 +1,6 @@
 # tongtou-matrix/tongtou-matrix
 
-⭐ 3 · Go · NOASSERTION · 推送 2026-12-22 · [GitHub](https://github.com/tongtou-matrix/tongtou-matrix) · [官网](https://tongtoumatrix.com) · 组织维护 · 中文 README
+⭐ 3 · Go · NOASSERTION · 推送 2026-12-27 · [GitHub](https://github.com/tongtou-matrix/tongtou-matrix) · [官网](https://tongtoumatrix.com) · 组织维护 · 中文 README
 
 **本地三栏多模型 AI 编码工作台，支持跨厂商盲审与证据封存**
 

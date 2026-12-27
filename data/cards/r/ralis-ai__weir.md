@@ -1,6 +1,6 @@
 # ralis-ai/weir
 
-⭐ 17 · Python · Apache-2.0 · 推送 2026-12-26 · [GitHub](https://github.com/ralis-ai/weir) · 组织维护
+⭐ 17 · Python · Apache-2.0 · 推送 2026-12-27 · [GitHub](https://github.com/ralis-ai/weir) · 组织维护
 
 **检测 AI agent 与 Claude Code 会话是否泄露 API 密钥的安全工具**
 

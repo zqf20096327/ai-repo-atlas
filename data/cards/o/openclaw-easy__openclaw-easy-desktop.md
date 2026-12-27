@@ -1,6 +1,6 @@
 # openclaw-easy/openclaw-easy-desktop
 
-⭐ 30 · TypeScript · Apache-2.0 · 推送 2026-12-21 · [GitHub](https://github.com/openclaw-easy/openclaw-easy-desktop) · [官网](https://openclaw-easy.com) · 组织维护 · 中文 README
+⭐ 32 · TypeScript · Apache-2.0 · 推送 2026-12-26 · [GitHub](https://github.com/openclaw-easy/openclaw-easy-desktop) · [官网](https://openclaw-easy.com) · 组织维护 · 中文 README
 
 **面向普通用户的 AI 助手桌面应用，免终端接入消息平台**
 

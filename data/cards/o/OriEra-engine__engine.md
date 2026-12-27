@@ -1,6 +1,6 @@
 # OriEra-engine/engine
 
-⭐ 36 · Rust · Apache-2.0 · 推送 2026-12-12 · [GitHub](https://github.com/OriEra-engine/engine) · [官网](https://oriera-engine.github.io/engine/) · 组织维护 · 中文 README
+⭐ 36 · Rust · Apache-2.0 · 推送 2026-12-27 · [GitHub](https://github.com/OriEra-engine/engine) · [官网](https://oriera-engine.github.io/engine/) · 组织维护 · 中文 README
 
 **AI 原生开放数字世界运行时引擎：自然语言创作与具身训练场**
 

@@ -1,6 +1,6 @@
 # kyegomez/SwitchTransformers
 
-⭐ 150 · Python · MIT · 推送 2026-10-26 · [GitHub](https://github.com/kyegomez/SwitchTransformers) · [官网](https://discord.gg/GYbXvDGevY) · 个人维护
+⭐ 149 · Python · MIT · 推送 2026-10-26 · [GitHub](https://github.com/kyegomez/SwitchTransformers) · [官网](https://discord.gg/GYbXvDGevY) · 个人维护
 
 **PyTorch 实现的 Switch Transformers（MoE 稀疏模型）**
 

@@ -1,6 +1,6 @@
 # upstash/context7
 
-⭐ 66,984 · TypeScript · MIT · 推送 2026-12-25 · [GitHub](https://github.com/upstash/context7) · [官网](https://context7.com) · 组织维护
+⭐ 67,021 · TypeScript · MIT · 推送 2026-12-25 · [GitHub](https://github.com/upstash/context7) · [官网](https://context7.com) · 组织维护
 
 **为编码 Agent 提供最新版本库文档的 MCP 服务与 CLI**
 

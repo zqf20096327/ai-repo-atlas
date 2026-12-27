@@ -1,10 +1,10 @@
 # myccarl/ai-shortVideo-pipeline
 
-⭐ 852 · Python · MIT · 推送 2026-12-25 · [GitHub](https://github.com/myccarl/ai-shortVideo-pipeline) · [官网](https://myccarl.github.io/ai-shortVideo-pipeline/) · 个人维护 · 中文 README
+⭐ 853 · Python · MIT · 推送 2026-12-27 · [GitHub](https://github.com/myccarl/ai-shortVideo-pipeline) · [官网](https://myccarl.github.io/ai-shortVideo-pipeline/) · 个人维护 · 中文 README
 
-**自托管 AI 短视频生成流水线：一个选题产出成片**
+**自托管 AI 短视频工厂：一个想法进，成片出**
 
-自托管的短视频生产系统：输入选题或产品照片，经七层流水线（选题→创意→视觉→音频→后期→分发→优化）生成含旁白、字幕、音乐的成片。画布统一管理主角、场景、道具并与镜头关联，支持逐镜头重拍、480p 草稿转 1080p 成片。生成前给出成本估算，按片段计费，支持每视频预算与月度限额、多客户工作区隔离。技术栈为 FastAPI + Spring Boot 网关 + Vue 3 前端，依赖 Kling、DeepSeek 等外部模型 API，MIT 许可。
+自托管的全流程 AI 短视频生成系统：从主题出发经脚本、分镜、逐镜生成、配音字幕到成片，共七层流水线架构（主题/创意/视觉/音频/后期/分发/优化）。画布上将主角、场景、道具关联到每个镜头，支持局部重拍与 480p 草稿→1080p 成片。通过配置接入 Kling、Seedance、Atlas Cloud 等图像/视频后端，Java 网关聚合 DeepSeek/Qwen/GLM 并带故障转移与熔断；按条目计费、预算与月度限额，支持多客户工作区隔离。依赖 Docker 部署。
 
 ## 筛选速览
 
@@ -20,26 +20,27 @@
 
 ## 能力要点
 
-- 画布式资产管理：主角/场景/道具复用，改一处仅标记相关镜头重拍
-- 多模型故障转移与熔断：Java 网关按序回退视频后端
-- CLIP 文图一致性门控与音画同步四级自动补救
-- 逐片段计费追踪、预算与月度限额
+- 24 种效果模板（运镜、转场、产品镜头），单图或双图输入
+- 画布资产管理：主角/场景/道具跨镜头复用，变更只标记受影响镜头
+- 多模型故障转移与熔断：Resilience4j 保护，失败后端自动轮换
+- CLIP 文图一致性门控与音画同步四级自动修复
 
 ## 适用场景
 
-- 从选题自动产出带旁白字幕的短视频
-- 把产品照片做成 9:16 带价格卡的带货视频
-- 多客户环境下隔离数据并分别限额地批量生产视频
+- 把商品照片和卖点做成 9:16 带货视频
+- 保持同一角色形象拍摄系列短视频
+- 按客户隔离工作区并设置月度生成预算
+- 本地零成本体验完整流程（WEB_FAKE_PIPELINE=1）
 
 ## 场景标签
 
-`视频生成` `LLM 可观测性` · 领域:评测与运维
+`视频生成` · 领域:内容生成
 
 ## 证据(README 行号)
 
-> L3:  An open-source AI short-video factory: one topic in, a publish-ready video out
-> L133: - **Seven-layer pipeline architecture**: Topic (L1) → Creative (L2) → Visual (L3) → Audio (L4) → Post-production (
-> L20:  Click to play. Made end to end by the pipeline: Kling Image 4.0 keyframes, Kling 4.0 Flash video, AI voiceover, mu
+> L3:  Animate a photo or turn a single idea into a finished film.
+> L163: - **Seven-layer pipeline architecture**: Topic (L1) → Creative (L2) → Visual (L3) → Audio (L4) → Post-production (
+> L69: |🏢 **Multi-customer** Username/password sign-in, one workspace per customer, isolated data and separate limits.|🔌 *
 
 ## 星数曲线
 
@@ -55,4 +56,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-26 · 置信度 mid · 依据 README sha `39fb794d7257` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-27 · 置信度 mid · 依据 README sha `93dd5e07b792` · [字段定义](../../DATASET.md)*

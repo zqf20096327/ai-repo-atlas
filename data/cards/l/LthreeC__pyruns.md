@@ -1,6 +1,6 @@
 # LthreeC/pyruns
 
-⭐ 40 · Python · MIT · 推送 2026-12-14 · [GitHub](https://github.com/LthreeC/pyruns) · [官网](https://lthreec.github.io/pyruns/) · 个人维护 · 中文 README
+⭐ 41 · Python · MIT · 推送 2026-12-27 · [GitHub](https://github.com/LthreeC/pyruns) · [官网](https://lthreec.github.io/pyruns/) · 个人维护 · 中文 README
 
 **给 ML 研究者的批量实验 CLI：排队跑任务并追踪结果**
 

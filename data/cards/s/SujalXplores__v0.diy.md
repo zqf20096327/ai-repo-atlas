@@ -1,6 +1,6 @@
 # SujalXplores/v0.diy
 
-⭐ 172 · TypeScript · MIT · 推送 2026-12-26 · [GitHub](https://github.com/SujalXplores/v0.diy) · [官网](https://v0-diy.vercel.app) · 个人维护
+⭐ 172 · TypeScript · MIT · 推送 2026-12-27 · [GitHub](https://github.com/SujalXplores/v0.diy) · [官网](https://v0-diy.vercel.app) · 个人维护
 
 **自托管的开源 v0 工作区，AI 生成 React 应用**
 

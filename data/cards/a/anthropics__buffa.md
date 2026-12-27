@@ -1,6 +1,6 @@
 # anthropics/buffa
 
-⭐ 994 · Rust · Apache-2.0 · 推送 2026-12-26 · [GitHub](https://github.com/anthropics/buffa) · 组织维护
+⭐ 997 · Rust · Apache-2.0 · 推送 2026-12-27 · [GitHub](https://github.com/anthropics/buffa) · 组织维护
 
 **Rust 的 protobuf 实现：支持 editions、JSON 序列化与零拷贝视图**
 

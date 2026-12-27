@@ -1,6 +1,6 @@
 # skywain/trip-planner-skill
 
-⭐ 57 · Python · MIT · 推送 2026-12-24 · [GitHub](https://github.com/skywain/trip-planner-skill) · 个人维护 · 中文 README
+⭐ 58 · Python · MIT · 推送 2026-12-24 · [GitHub](https://github.com/skywain/trip-planner-skill) · 个人维护 · 中文 README
 
 **给 coding agent 加载的旅行规划技能：产出可预订的逐小时行程页**
 

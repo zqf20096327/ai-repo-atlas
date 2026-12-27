@@ -1,6 +1,6 @@
 # Yahiaashry/ComputerDive
 
-⭐ 3 · Rust · MIT · 推送 2026-12-26 · [GitHub](https://github.com/Yahiaashry/ComputerDive) · 个人维护
+⭐ 4 · Rust · MIT · 推送 2026-12-26 · [GitHub](https://github.com/Yahiaashry/ComputerDive) · 个人维护
 
 **让 AI agent 通过 MCP 控制桌面 OS 的 Rust 引擎**
 

@@ -1,22 +1,22 @@
 # danielmiessler/Fabric
 
-⭐ 45,027 · Go · MIT · 推送 2026-12-26 · [GitHub](https://github.com/danielmiessler/Fabric) · [官网](https://danielmiessler.com/p/fabric-origin-story) · 个人维护
+⭐ 45,033 · Go · MIT · 推送 2026-12-27 · [GitHub](https://github.com/danielmiessler/Fabric) · [官网](https://danielmiessler.com/p/fabric-origin-story) · 个人维护
 
-**组织众包 AI 提示词的命令行框架，让用户随处应用 AI**
+**为命令行用户组织和复用 AI 提示词（Patterns）的开源框架**
 
-开源的 AI 增强框架，将提示词（Patterns）按真实任务组织为可复用单元，提供 CLI、REST API、Web App 等多种接口。内置覆盖摘要 YouTube/播客、写作、论文总结、代码解释等生活与工作场景的模式集合，支持顺序模式组合的 Workflow、多语言界面与 12 种独立网页搜索标志。通过多种 AI 提供商后端调用模型，安装途径含一键脚本、二进制包、Homebrew/Winget/Scoop/AUR、Go 源码与 Docker 镜像。
+Fabric 以提示词（Patterns）为基本单元，按真实任务组织众包提示词集合，用户可在自己惯用的工具中调用，也可通过 Fabric 自带的命令行界面直接使用。核心机制包括：多供应商接入（README 更新日志列出 71+ 个 provider）、REST API 服务器、模式工作流（YAML/JSON 链式组合）、网页搜索标志、YouTube 转录、语音转文字，以及 10 种语言的界面本地化。安装提供一键脚本、预编译二进制、Homebrew/AUR/Winget/Scoop 包管理器、Go 源码安装和 Docker 镜像。定位是解决 AI 功能集成进个人工作流的问题（README 自述 'integration problem'）。
 
 ## 筛选速览
 
 | 维度 | 判定 | 备注 |
 |---|---|---|
-| AI 角色 | `ai-native` | 本体是模型或模型工具 |
+| AI 角色 | `ai-ecosystem` | LLM/agent 周边工具 |
 | 许可风险 | `permissive` | MIT |
 | 部署形态 | `self-host` | docker 或自建部署 |
 | 模型依赖 | local-ok | 支持本地模型 |
 | 硬件要求 | — | 无带数字的原话,不猜 |
 | 安装摩擦 | `low` | 无编译、无系统依赖或容器化 |
-| 成熟度 | — | 结构信号不足 |
+| 成熟度 | `idea` | |
 
 ## 动量与使用信号
 
@@ -27,27 +27,27 @@
 
 ## 能力要点
 
-- 按真实任务组织的众包提示词集合（Patterns），可在 CLI/API/Web App 中使用
-- 支持大量 AI 提供商后端，含 Claude Code、llama.cpp、Apple Foundation Models 等本地通道
-- --workflow 支持多模式顺序组合，前一步输出作为下一步输入
-- 提供 Swagger/OpenAPI 的 REST API 与 Docker 镜像（Docker Hub/GHCR）
+- 按任务组织的众包提示词（Patterns）集合，支持自定义 Pattern
+- 接入大量 AI 供应商与本地运行时（llama.cpp、Ollama、Apple Foundation Models 等）
+- REST API 服务器与 Swagger 文档、工作流链式组合、代码块提取
+- 多语言本地化（含中文）与 ARM 平台二进制
 
 ## 适用场景
 
-- 在命令行中对 YouTube 视频或长文做摘要提取
-- 按自己的文风生成文章或社交媒体帖子
-- 用流水线方式串联多个提示词模式处理内容
-- 通过 REST API 把提示词模式集成到自己的工具链
+- 在终端里用统一的 CLI 调用不同 AI 供应商执行总结、写作、评分等任务
+- 收集和管理自己常用的高质量提示词并在多个工具间复用
+- 提取 YouTube 视频与播客的重点内容
+- 把长文档、论文转成摘要或可读说明
 
 ## 场景标签
 
-`提示工程` `AI 写作` · 领域:Agent 开发
+`提示工程` `AI 助手` · 领域:Agent 开发
 
 ## 证据(README 行号)
 
 > L22:  <code>fabric</code> is an open-source framework for augmenting humans using AI.
+> L50: **Fabric was created to address this by creating and organizing the fundamental units of AI—the prompts themselves!
 > L52: Fabric organizes prompts by real-world task, allowing people to create, collect, and organize their most important 
-> L69: - v1.4.668 (Dec 26, 2026) — **Many More AI Providers**: Since April, the README's provider list has grown by 71 pro
 
 ## 星数曲线
 
@@ -63,4 +63,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-26 · 置信度 high · 依据 README sha `70ac0b01e515` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-27 · 置信度 mid · 依据 README sha `c90d63113a13` · [字段定义](../../DATASET.md)*

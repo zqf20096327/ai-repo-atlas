@@ -1,6 +1,6 @@
 # Morrowmake/fitq
 
-⭐ 220 · Python · Apache-2.0 · 推送 2026-12-26 · [GitHub](https://github.com/Morrowmake/fitq) · 个人维护
+⭐ 234 · Python · Apache-2.0 · 推送 2026-12-26 · [GitHub](https://github.com/Morrowmake/fitq) · 个人维护
 
 **面向开发者的开放权重压缩格式与 GPU 量化工具**
 

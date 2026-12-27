@@ -1,6 +1,6 @@
 # inclusionAI/AReno
 
-⭐ 501 · Python · Apache-2.0 · 推送 2026-12-25 · [GitHub](https://github.com/inclusionAI/AReno) · 组织维护 · 中文 README
+⭐ 501 · Python · Apache-2.0 · 推送 2026-12-27 · [GitHub](https://github.com/inclusionAI/AReno) · 组织维护 · 中文 README
 
 **单节点本地运行 LLM RL 后训练的工具包**
 

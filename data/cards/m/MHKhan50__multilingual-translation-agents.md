@@ -1,6 +1,6 @@
 # MHKhan50/multilingual-translation-agents
 
-⭐ 6 · Python · NOASSERTION · 推送 2026-12-20 · [GitHub](https://github.com/MHKhan50/multilingual-translation-agents) · 个人维护
+⭐ 8 · Python · NOASSERTION · 推送 2026-12-20 · [GitHub](https://github.com/MHKhan50/multilingual-translation-agents) · 个人维护
 
 **本地多智能体翻译与语言学习工作台，支持乌尔都语**
 

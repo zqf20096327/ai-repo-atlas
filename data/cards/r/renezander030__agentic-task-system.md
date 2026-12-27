@@ -1,6 +1,6 @@
 # renezander030/agentic-task-system
 
-⭐ 19 · JavaScript · MIT · 推送 2026-12-23 · [GitHub](https://github.com/renezander030/agentic-task-system) · [官网](https://www.npmjs.com/package/@reneza/ats-cli) · 个人维护
+⭐ 19 · JavaScript · MIT · 推送 2026-12-27 · [GitHub](https://github.com/renezander030/agentic-task-system) · [官网](https://www.npmjs.com/package/@reneza/ats-cli) · 个人维护
 
 **把任务系统变成 agent 上下文层的 MCP 服务与 CLI**
 

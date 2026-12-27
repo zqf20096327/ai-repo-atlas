@@ -1,6 +1,6 @@
 # dynaroars/dig
 
-⭐ 61 · Python · MIT · 推送 2026-12-06 · [GitHub](https://github.com/dynaroars/dig) · [官网](https://dig.roars.dev/) · 组织维护
+⭐ 61 · Python · MIT · 推送 2026-12-27 · [GitHub](https://github.com/dynaroars/dig) · [官网](https://dig.roars.dev/) · 组织维护
 
 **面向程序验证研究者的数值不变式自动推断工具**
 

@@ -1,6 +1,6 @@
 # NeverSight/NeverD
 
-⭐ 574 · C++ · NOASSERTION · 推送 2026-12-26 · [GitHub](https://github.com/NeverSight/NeverD) · 个人维护 · 中文 README
+⭐ 577 · C++ · NOASSERTION · 推送 2026-12-27 · [GitHub](https://github.com/NeverSight/NeverD) · 个人维护 · 中文 README
 
 **基于 LLVM 的二进制分析与反编译引擎，面向 AI 集成**
 

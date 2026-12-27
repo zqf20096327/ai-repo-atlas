@@ -1,6 +1,6 @@
 # wzxsdf/DeepRAG
 
-⭐ 116 · Python · MIT · 推送 2026-12-25 · [GitHub](https://github.com/wzxsdf/DeepRAG) · 个人维护 · 中文 README
+⭐ 116 · Python · MIT · 推送 2026-12-26 · [GitHub](https://github.com/wzxsdf/DeepRAG) · 个人维护 · 中文 README
 
 **可自托管的 CRAG 知识库问答系统，回答带引用且可复现评测**
 
