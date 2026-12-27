@@ -2,9 +2,9 @@
 
 ⭐ 17 · Go · Apache-2.0 · 推送 2026-12-09 · [GitHub](https://github.com/huggingface/hf-csi-driver) · 组织维护
 
-**将 HF Hub 仓库/存储桶以 FUSE 卷挂载进 K8s Pod 的 CSI 驱动**
+**在 Kubernetes Pod 中挂载 Hugging Face 仓库/桶为 FUSE 卷的 CSI 驱动**
 
-面向 Kubernetes 用户的 CSI 驱动：把 Hugging Face 存储桶与模型/数据集仓库封装为 hf-mount（Rust FUSE 文件系统）并经 CSI 接口挂载为 Pod 卷。机制包括专用 mount Pod（驱动重启后存活）、以 HFMount CRD 为状态源的自愈重建、HF token 经 Secret 传递并热刷新、孤儿 FUSE 连接周期清理。要求 K8s 1.26+、节点 FUSE 支持、容器以 privileged 运行、DaemonSet 需 hostPID。提供 Helm 与裸清单两种安装方式。
+面向 Kubernetes 集群管理员的存储驱动：将 hf-mount（Rust FUSE 文件系统）封装为 CSI 接口，使 Pod 可直接以文件系统形式读取 Hugging Face 的 bucket 与模型/数据集仓库。支持静态 PV/PVC 供给与内联临时卷，通过 Secret 传递 HF token 并可热刷新；提供 HFMount CRD 记录挂载状态、挂载 Pod 崩溃自愈、卡死卷与孤儿 FUSE 连接的周期性清扫，并输出 Prometheus 格式缓存指标。要求节点具备 FUSE、容器以 privileged 运行。
 
 ## 筛选速览
 
@@ -20,20 +20,20 @@
 
 ## 能力要点
 
-- 每个 FUSE 挂载运行在独立 Pod 中，驱动重启后仍存活
-- HFMount CRD 作为状态源，mount Pod 崩溃后自动重建
-- HF token 经 Kubernetes Secret 传递并通过 requiresRepublish 热刷新
-- 孤儿 FUSE 连接周期性扫描清理，避免卡住节点级 sync/umount
+- 将 HF bucket/repo 挂载为 Pod 内 FUSE 卷，支持读写桶与只读仓库
+- HFMount CRD 记录挂载状态，挂载 Pod 崩溃后自动重建
+- 卡死卷修复器与孤儿 FUSE 连接清扫，避免 Pod 卡在 Terminating
+- Prometheus 格式缓存命中/未命中指标，可经 PodMonitor 抓取
 
 ## 适用场景
 
-- 在 Kubernetes 中把 HF 模型/数据集仓库直接挂载为 Pod 内卷
-- 训练或推理作业直接读取 Hub 上的模型文件而无需预下载
-- 通过读写卷将训练产物写入 HF 存储桶
+- 在训练或推理 Pod 中直接读取 HF 上的模型与数据集文件
+- 把 HF bucket 作为可写存储挂载进集群工作负载
+- 为离线/缓存场景配置本地缓存目录与容量上限
 
 ## 场景标签
 
-`MLOps` · 领域:训练与推理
+ · 领域:云原生/存储基础设施
 
 ## 证据(README 行号)
 
@@ -54,4 +54,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-10-30 · 置信度 high · 依据 README sha `3a78a98fd493` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-27 · 置信度 high · 依据 README sha `f54bee77067a` · [字段定义](../../DATASET.md)*

@@ -2,15 +2,15 @@
 
 ⭐ 21 · Python · MIT · 推送 2026-12-25 · [GitHub](https://github.com/skkut/ComfyUI-skkut-utils) · 个人维护
 
-**ComfyUI 实用节点合集：样式选择、深色模式、任务计时等**
+**ComfyUI 实用节点合集：样式选择、深色模式与图片保存**
 
-将多个小型 ComfyUI 自定义节点收进单仓库，一次安装全部可用。包含自动深色模式（跟随 OS 主题）、任务执行计时浮窗、带工作流元数据的压缩 WebP 保存、多来源图片加载、分辨率/长宽比计算器、可空输入的缩放节点、随工作流持久化的文本预览，以及覆盖 2000+ 风格库的可视化风格选择器。支持浏览器版与 ComfyUI Desktop（Windows/macOS/Linux），MIT 许可，无需构建步骤。
+面向 ComfyUI 用户的单仓库自定义节点合集，将多个小工具合并为一次安装：2000+ 样式的可视化提示词选择器、跟随操作系统明暗设置的自动深色模式、任务执行计时器、嵌入 workflow 元数据的压缩 WebP 保存（拖回图片可恢复工作流）、本地图片加载预览、分辨率计算器与可选输入的缩放节点。通过 git clone 或 ComfyUI Manager 安装，无构建步骤，除 Weppy 节点外默认零配置。原 Save Compressed Weppy 节点已标记弃用。
 
 ## 筛选速览
 
 | 维度 | 判定 | 备注 |
 |---|---|---|
-| AI 角色 | `ai-enhanced` | 去掉 AI 部分产品仍成立 |
+| AI 角色 | `ai-ecosystem` | LLM/agent 周边工具 |
 | 许可风险 | `permissive` | MIT |
 | 部署形态 | `library` | 以包/库形式分发 |
 | 模型依赖 | — | README 未给出锁定关系 |
@@ -20,17 +20,17 @@
 
 ## 能力要点
 
-- 2000+ 风格的可视化 Style Selector，支持多选、批量与自定义风格
-- 保存压缩 WebP 并嵌入 prompt/workflow 元数据，拖回图片可恢复工作流
-- Auto Dark Mode 自动跟随操作系统明暗主题
-- 提供 20 组长宽比预设与兆像素目标的分辨率计算节点
+- 2000+ 内置样式的可搜索提示词选择器，支持多选与按样式批量运行
+- WebP 保存时嵌入 prompt/workflow 元数据，拖回图片可恢复工作流
+- 自动深色模式与任务计时器在 Settings 专区分区开关
+- git clone 或 Comfy Registry 一键安装，无构建步骤
 
 ## 适用场景
 
-- 为 ComfyUI 工作流快速挑选并组合提示词风格
-- 保存生成图片时同时保留可恢复的工作流信息
-- 让 ComfyUI 界面主题随系统自动切换
-- 按目标兆像素精确设定 Empty Latent Image 尺寸
+- 为提示词快速挑选并组合 2000+ 风格样式
+- 保存生成的图片且保留可恢复的工作流元数据
+- 让 ComfyUI 界面主题自动跟随系统明暗模式
+- 按宽高比预设和目标百万像素计算生成分辨率
 
 ## 场景标签
 
@@ -55,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-25 · 置信度 mid · 依据 README sha `0be151607b64` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-27 · 置信度 mid · 依据 README sha `dab4af16c77b` · [字段定义](../../DATASET.md)*

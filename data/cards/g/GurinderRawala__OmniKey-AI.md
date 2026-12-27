@@ -2,9 +2,9 @@
 
 ⭐ 17 · TypeScript · MIT · 推送 2026-12-21 · [GitHub](https://github.com/GurinderRawala/OmniKey-AI) · [官网](https://getomnikey.com) · 个人维护
 
-**选中文本快捷键触发 AI 改写的桌面效率工具（macOS/Windows）**
+**给 macOS/Windows 用户的快捷键全局 AI 改写与 Agent 工具**
 
-面向 macOS（菜单栏）与 Windows（系统托盘）的桌面应用加 CLI：在任意应用中选中文本后按快捷键，调用 LLM 原地改写，覆盖提示词增强（⌘E）、语法清理（⌘G）与自定义任务（⌘T）。可配置 OpenAI、Anthropic、Google Gemini 或 OpenAI 兼容开源模型作为后端，支持 Web 搜索、认证浏览器会话、MCP 服务器接入与 Telegram 远程控制；@omniAgent 前缀可交给可执行 shell 命令、读取浏览器标签页的自主 agent。CLI 经 Homebrew 或 npm 安装，桌面应用需另行下载，MIT 许可。
+一款 MIT 许可的桌面 AI 工具，支持在任意应用中选中文本后按快捷键完成改写：提示词增强（⌘E）、语法修正（⌘G）、自定义任务（⌘T）。由常驻 daemon、CLI（omnikey-cli）与桌面客户端（macOS 菜单栏 / Windows 系统托盘）组成，通过 @omniAgent 前缀把任务交给自主 Agent，可执行 shell 命令、读取浏览器标签页、搜索网页、调用已注册的 MCP 服务器。另支持 Telegram 远程任务、定时任务与关键词触发的 Skills。安装需 Node.js 22+，文档主体位于 getomnikey.com。
 
 ## 筛选速览
 
@@ -20,25 +20,27 @@
 
 ## 能力要点
 
-- 任意应用内选中文本快捷键触发 AI 原地改写
-- 多 LLM 后端：OpenAI/Anthropic/Gemini/OpenAI 兼容开源模型
-- @omniAgent 自主 agent：shell 命令、读取已登录浏览器标签页、MCP 工具
-- Telegram 远程运行任务与定时任务调度
+- 任意应用内快捷键改写选中文本（增强/语法/自定义任务）
+- @omniAgent 自主 Agent：shell 命令、浏览器会话、网页搜索、MCP 服务器
+- 多 LLM 提供商切换，兼容 OpenAI-compatible 开源模型
+- Telegram 集成远程运行任务与定时作业
 
 ## 适用场景
 
-- 写作时随手修正语法或增强提示词，无需切换窗口
-- 把常用文本处理流程存为自定义任务一键执行
-- 通过 Telegram 在其他设备上发起并跟踪 AI 任务
+- 在任意应用里一键润色邮件或文档语法
+- 把选中的简单描述增强成结构化 prompt
+- 让 Agent 结合浏览器登录页与 MCP 工具完成自动化任务
+- 通过 Telegram 远程下发和跟踪 Agent 任务
 
 ## 场景标签
 
-`AI 写作` `提示工程` · 领域:Agent 开发
+`提示工程` `AI 写作` `浏览器自动化` · 领域:Agent 开发
 
 ## 证据(README 行号)
 
 > L5:  Select text anywhere. Press a shortcut. AI rewrites it in place.
-> L59: - **Multiple LLM providers** — switch between OpenAI, Anthropic, Google Gemini, and OpenAI-compatible open models d
+> L84: - **Multiple LLM providers** — switch between OpenAI, Anthropic, Google Gemini, and OpenAI-compatible open models d
+> L110: Select text starting with `@omniAgent` and press `⌘T` / `Ctrl+T` to hand off the task to the autonomous agent. It 
 
 ## 星数曲线
 
@@ -54,4 +56,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-10-31 · 置信度 high · 依据 README sha `bd0627d264b3` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-27 · 置信度 high · 依据 README sha `1759ea7efc6c` · [字段定义](../../DATASET.md)*

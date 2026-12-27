@@ -1,10 +1,10 @@
 # aetna000/atmem
 
-⭐ 27 · Python · Apache-2.0 · 推送 2026-12-26 · [GitHub](https://github.com/aetna000/atmem) · [官网](https://atmem.ai) · 组织维护
+⭐ 27 · Python · Apache-2.0 · 推送 2026-12-26 · [GitHub](https://github.com/aetna000/atmem) · [官网](https://atmem.ai) · 个人维护
 
-**为多个 AI 编码 agent 提供带治理的共享记忆层**
+**给多 AI 编码代理提供共享记忆与治理控制的工具**
 
-AtMem 是一个本地加密的共享 agent 记忆系统：为 Claude Code、Codex、Gemini CLI、Copilot、Cursor 等编码 agent 提供统一记忆库，内置基于本地模型的语义检索，无需 API key。每个 agent 有独立密钥与访问规则，每次读取生成签名的 Context Receipt；通过 incident 命令可追溯并冻结被污染的记忆，用 hold 而非删除的方式恢复。提供 MCP 服务器、CLI 与 Python API，记忆存于本地 SQLite（SQLCipher 加密），团队场景可启用 Postgres/pgvector/Qdrant 后端与 atmem.ai 账户同步。
+AtMem 为 Claude Code、Codex、Gemini CLI、Copilot 等编码代理提供单一共享记忆层：本地加密存储（SQLCipher/SQLite），内置 nomic-embed-text 本地嵌入模型做语义检索，无需 API key。关键机制包括每个代理独立密钥与访问规则、每次读取签署 Context Receipt、中毒记忆的一次命令召回冻结（incident hold/freeze）以及会话历史搜索。通过 MCP 服务器、CLI 与兼容 Mem0 的 Python API 提供。Windows 提供安装包，也可 pip 安装。
 
 ## 筛选速览
 
@@ -20,17 +20,17 @@ AtMem 是一个本地加密的共享 agent 记忆系统：为 Claude Code、Code
 
 ## 能力要点
 
-- 内置本地 nomic-embed-text 模型做语义检索，无需 API key，数据不出本机
-- Context Receipt 记录每次读取，可一键追溯被污染记忆扩散到的所有会话
-- 每 agent 独立密钥、作用域与访问规则，治理命令管理权限
-- 提供 MCP 服务器、CLI、Python API 三种接入方式，兼容 Mem0 调用接口
+- 每个代理独立密钥、访问规则与签名 Context Receipt
+- 中毒记忆一键查找、冻结与恢复（incident/release）
+- 本地 nomic-embed-text 模型做语义检索，无需 API key
+- MCP 服务器 + CLI + Mem0 兼容 Python API
 
 ## 适用场景
 
-- 多个编码 agent（Claude Code/Codex/Cursor 等）共享项目知识，避免重复说明
-- 发现错误记忆进入共享库后，追溯影响范围并冻结清理
-- 审计各 agent 曾被展示过哪些记忆内容
-- 在不联网、无 API key 的环境下为 agent 提供语义记忆检索
+- 多个编码代理共享同一项目记忆，避免重复解释项目背景
+- 发现错误记忆后一键从所有代理中隔离并冻结
+- 审计每个代理读取过哪些记忆
+- 搜索并查询各代理的历史会话记录
 
 ## 场景标签
 
@@ -38,9 +38,9 @@ AtMem 是一个本地加密的共享 agent 记忆系统：为 Claude Code、Code
 
 ## 证据(README 行号)
 
-> L5:  Shared AI memory with governance
-> L7:  AtMem gives Claude Code, Codex, Gemini CLI, Copilot, Cursor and your own agents one memory: better recall than Mem0
-> L222: - **Your agents' tools.** An MCP server (`atmem mcp`), the CLI, a Python API
+> L7:  AtMem gives Claude Code, Codex, Gemini CLI, Copilot and your own agents one memory: better recall than Mem0 out of 
+> L38: |**1. Better recall**|Gives agents the memories they need to act, not just to answer. Learned semantic search is bu
+> L221: - **Your agents' tools.** An MCP server (`atmem mcp`), the CLI, a Python API
 
 ## 星数曲线
 
@@ -56,4 +56,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-26 · 置信度 high · 依据 README sha `31b52283dea9` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-27 · 置信度 high · 依据 README sha `8824691a0c38` · [字段定义](../../DATASET.md)*

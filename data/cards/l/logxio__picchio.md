@@ -2,9 +2,9 @@
 
 ⭐ 17 · Python · MIT · 推送 2026-11-19 · [GitHub](https://github.com/logxio/picchio) · [官网](https://logxio.github.io/picchio/) · 个人维护
 
-**本地 LLM 推理层放置诊断工具：一次运行给出 GPU/CPU 分层与速度证据**
+**给本地 LLM 用户的 GPU 放置诊断工具：检测模型是否溢出到 CPU**
 
-面向本地 LLM 用户的诊断工具：对 llama.cpp、Ollama 或运行中的 llama-server 发起运行，读取引擎的每层放置信息，同时采样 macOS/NVML/amdgpu 的 GPU 活动、显存、功耗，输出分离的 prefill/decode 速度、每 token 能耗，并给出 HEALTHY/CPU FALLBACK/PARTIAL OFFLOAD 判定。提供 plan 模式在下载前从文件头判断模型是否放得下，guard 模式监控运行中进程是否离开 GPU。单文件下载、仅用 Python 3.9+ 标准库；GPU 采样为整卡读数而非按进程归因，原始文件不含独立机器指纹。
+读取 llama.cpp/Ollama 等引擎的层放置日志，并与操作系统级 GPU 遥测（Metal、NVML、amdgpu sysfs）时间对齐，单次运行输出 GPU 放置、prefill/decode 速率、内存增量、功耗及 HEALTHY/SILENT CPU FALLBACK 等判定结论。单文件 Python 实现，仅依赖标准库，支持 macOS/Linux/Windows 的 Python 3.9+。附带 guard 监视、plan 内存预检、compare 对比、bug 报告生成等子命令，并收录多台机器的可复算诊断回执。
 
 ## 筛选速览
 
@@ -20,26 +20,25 @@
 
 ## 能力要点
 
-- 引擎层放置 + OS 侧 GPU 采样双证据，输出 HEALTHY/CPU FALLBACK/PARTIAL OFFLOAD 判定
-- plan 模式在下载前从 GGUF 文件头与 registry manifest 判断模型是否装得下
-- guard 模式监控自有命令、已加载模型或服务器，偏离 GPU 时报告
-- 生成可直接粘贴到 Ollama/llama.cpp Issue 的完整报告；--json 机器可读输出
+- 引擎放置日志与 OS GPU 遥测双证据源对齐，输出诊断判定
+- guard 子命令监视运行中的进程/服务器的 GPU 驱逐
+- plan 子命令在下载前从远程 header 检查内存适配
+- 回执可从原始日志离线复算（无需 GPU 或模型下载）
 
 ## 适用场景
 
-- 我发现本地模型速度不对，想知道它实际跑在 GPU 还是 CPU
-- 下载大模型前先确认这台机器的显存/内存装不装得下
-- 复现两次运行差异时定位第一个变化的设置并生成 Issue 报告
+- 诊断本地推理 tok/s 偏低是硬件限制还是 CPU 溢出
+- 下载大模型前检查其在目标上下文长度下的内存适配
+- 为 llama.cpp/Ollama 生成可直接粘贴的 GitHub Issue 报告
 
 ## 场景标签
 
-`LLM 可观测性` · 领域:评测与运维
+ · 领域:LLM 推理诊断/基准
 
 ## 证据(README 行号)
 
-> L11:  An inference placement receipt joins the engine's layer placement, the system's GPU readings and the run's separat
-> L123: - llama.cpp: per-layer placement, applied sampling settings and timing
-> L124: - Ollama: CPU/GPU weight split and timing
+> L9: A local LLM server can return `200 OK`, stream tokens, and log `33/33 layers on GPU` while the GPU sits at `0%` util
+> L11: **Picchio** pairs engine placement logs (`llama.cpp`, `Ollama`) with time-aligned OS GPU telemetry (`Metal`, `NVML`
 
 ## 星数曲线
 
@@ -55,4 +54,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-10-29 · 置信度 high · 依据 README sha `2035bfac96a8` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-27 · 置信度 high · 依据 README sha `bd060f9fff50` · [字段定义](../../DATASET.md)*

@@ -2,9 +2,9 @@
 
 ⭐ 18 · Python · MIT · 推送 2026-11-18 · [GitHub](https://github.com/Moloch-AI/llm-api-benchmark) · [官网](https://molochai.dev/?utm_source=github&utm_medium=oss&utm_campaign=llm-api-benchmark) · 组织维护
 
-**测量 OpenAI 兼容 LLM API 延迟与成本的开发者基准工具**
+**开发者用的 OpenAI 兼容 LLM API 延迟/吞吐/成本基准测试工具**
 
-从客户端视角测量 OpenAI 兼容端点的 TTFT、TTFC、端到端延迟、输出 tok/s、分类错误率与成本；带版本化数据集 core-v1、请求/预算上限、dry-run 与确认机制，失败按 http_429/timeout 等类型记录，比较给出中位数差与 95% bootstrap 区间。密钥仅从环境变量读取并脱敏。以 pipx/pip 从 GitHub 安装，尚未发布到 PyPI。
+从客户端侧测量 OpenAI 兼容端点的性能工具：报告 TTFT、TTFC、端到端延迟、输出 tokens/s、按类型的错误率、用户自填价格的成本，以及工具调用的结构合规性。附 22 项一致性测试套件，识别被接受但被静默忽略的参数；带版本化数据集（core-v1/tools-v1）、预算与请求上限控制、95% bootstrap 区间的端点比较，输出 JSON/CSV/Markdown/离线 HTML 报告。密钥仅从环境变量读取并脱敏。目前未发布 PyPI，需从 GitHub 安装，要求 Python 3.11+。
 
 ## 筛选速览
 
@@ -16,21 +16,21 @@
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |
 | 安装摩擦 | `low` | 无编译、无系统依赖或容器化 |
-| 成熟度 | — | 结构信号不足 |
+| 成熟度 | `idea` | |
 
 ## 能力要点
 
-- 流式 TTFT/TTFC 分开测量，避免推理模型被误读
-- 端点级分类型错误率（429/503/timeout/stream_error）
-- 运行有界：请求上限、USD 预算、--dry-run、并发默认 1 最高 8
-- 输出 JSON/CSV/Markdown/自包含 HTML 报告，支持 bootstrap 区间比较
+- 流式与非流式分别测量 TTFT 与 TTFC，区分推理模型
+- 22 项一致性测试识别被静默忽略的 OpenAI 参数，输出 JUnit XML 可作 CI 门禁
+- 版本化数据集（core-v1 八个负载、tools-v1 四个工具调用负载）与固定种子
+- 请求上限、可选美元预算、dry-run 与大运行确认的运行前约束
 
 ## 适用场景
 
-- 上线前比较多个 LLM 端点的延迟与吞吐
-- 按自己填写的单价核算各端点成本
-- 排查端点错误类型与限流行为
-- 在无网络无 key 的合成 demo 里熟悉报告格式
+- 上线前比较多个 LLM 端点的延迟、吞吐与错误率分布
+- 检测自建或网关端点对 OpenAI 参数的真实支持情况
+- 在 CI 中作为一致性测试门禁
+- 离线跑合成 demo 了解报告格式（无需 key 与网络）
 
 ## 场景标签
 
@@ -38,9 +38,9 @@
 
 ## 证据(README 行号)
 
-> L10: `llm-bench` measures what your application would experience when it calls an LLM API. It reports
-> L16: It works with any endpoint that speaks the OpenAI Chat Completions format: hosted APIs, gateways,
-> L17: and local servers. It is a measurement tool for comparing endpoints from the client's side. It is
+> L19: and local servers. It is a measurement tool for comparing endpoints from the client's side. It is
+> L54: - **Conformance suite.** `llm-bench conformance` runs 22 tests (21 small requests) for model
+> L213: Other providers work through `openai-compatible` with their own `base_url`. The maintainers have
 
 ## 星数曲线
 
@@ -56,4 +56,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-11-18 · 置信度 high · 依据 README sha `8c6fce4887aa` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-27 · 置信度 mid · 依据 README sha `79d87b8b90ef` · [字段定义](../../DATASET.md)*

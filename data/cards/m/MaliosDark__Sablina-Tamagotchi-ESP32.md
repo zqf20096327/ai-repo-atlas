@@ -2,9 +2,9 @@
 
 ⭐ 30 · C · GPL-2.0 · 推送 2026-12-26 · [GitHub](https://github.com/MaliosDark/Sablina-Tamagotchi-ESP32) · [官网](https://sablina.opensable.com) · 个人维护
 
-**ESP32-S3 电子宠物兼 WiFi 安全审计工具，含浏览器模拟器**
+**ESP32-S3 虚拟宠物固件，兼作 WiFi 安全审计工具**
 
-基于 ESP32-S3 的双用途设备固件：完整 Tamagotchi 养成玩法，叠加受 Pwnagotchi 启发的 WiFi 审计功能（扫描、混杂模式监听、deauth、WPA 握手捕获、PMKID 提取，导出 hc22000 格式供 hashcat 离线破解）。IDF 变体在设备端运行自训练的 3M 参数 LLM 与 ReAct agent 循环（9 个工具），BLE 支持设备间社交记忆与好感度系统，Telegram 机器人通过 OpenAI 兼容端点远程控制与聊天。提供三个固件变体及全功能浏览器模拟器。README 强调仅限授权渗透测试与教育用途。
+基于 ESP32-S3 的开源固件项目，将电子宠物与 WiFi 审计功能结合。通过原生混杂模式实现被动 802.11 监控、WPA 握手捕获和 PMKID 提取；提供三种固件变体（Arduino、带板载 0.8M 参数 LLM 的 ESP-IDF，以及全功能浏览器模拟器）。设备间的社交记忆通过 BLE 同步，远程控制通过支持 OpenAI 兼容 API 的 Telegram bot 进行。根据自身法律声明，仅限授权渗透测试使用。
 
 ## 筛选速览
 
@@ -20,17 +20,17 @@
 
 ## 能力要点
 
-- WiFi 审计：扫描/监听/DEAUTH/握手捕获/PMKID 五种模式，导出 hc22000 格式
-- 设备端 3M LLM 推理（llama2.c 移植）驱动的 ReAct agent 循环，无云依赖
-- BLE 设备间交互：自动打招呼、送礼、好感度等级与 NVS 持久化社交记忆
-- Telegram 机器人远程控制 + AI WiFi Advisor（2 分钟限速）
+- 使用 esp_wifi_80211_tx() 和 EAPOL 解析进行 WiFi 审计：扫描、监听、去认证、握手、PMKID 模式
+- 板载 0.8M 参数 LLM（llama2.c 移植版）在 ESP32-S3 上运行，无需云端，提供 ReAct 风格的代理循环
+- 通过 BLE 与附近设备进行配对检测、聊天泡泡和好感度系统
+- 具有完整功能对等性的浏览器模拟器，包含 WiFi 审计模拟
 
 ## 适用场景
 
-- 在授权网络下进行 802.11 安全审计与握手捕获
-- 养成像素宠物并让其自动执行 WiFi 扫描任务
-- 两台设备靠近时通过 BLE 自动社交互动
-- 不烧录硬件时在浏览器模拟器中体验全部功能
+- 在您拥有或获得书面授权的网络上测试 WPA/WPA2 安全性
+- 将捕获的握手/PMKID 数据以 hc22000 格式导出，供 hashcat 使用
+- 运行虚拟宠物，具备基于 BLE 的设备对设备社交系统
+- 通过 Telegram bot 的内联键盘和 AI WiFi 顾问远程控制宠物
 
 ## 场景标签
 
@@ -38,9 +38,9 @@
 
 ## 证据(README 行号)
 
+> L3: ### A pocket-sized WiFi security auditor disguised as a virtual pet, powered by ESP32-S3
 > L75: Sablina is a dual-purpose ESP32-S3 device: a fully-featured virtual pet **and** a WiFi security auditing tool inspi
 > L195: The ESP-IDF branch (`SablinaTamagotchi_2.0_idf/`) runs a full **Observe → Think → Decide → Act** agent loop entire
-> L295: Control and chat with Sablina remotely from your phone using **Telegram inline keyboards**,no slash commands neede
 
 ## 星数曲线
 
@@ -56,4 +56,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-26 · 置信度 mid · 依据 README sha `0f5501406e47` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-27 · 置信度 mid · 依据 README sha `ec352e862e10` · [字段定义](../../DATASET.md)*

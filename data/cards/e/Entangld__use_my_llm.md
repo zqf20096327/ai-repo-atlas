@@ -2,9 +2,9 @@
 
 ⭐ 17 · TypeScript · Apache-2.0 · 推送 2026-12-24 · [GitHub](https://github.com/Entangld/use_my_llm) · [官网](https://www.usemyllm.dev) · 组织维护
 
-**让用户自带模型接入 AI 应用的网关服务**
+**让用户为自己的 AI 应用接入自有模型端点的网关**
 
-Use My LLM 在第三方应用与用户自选模型之间提供网关：用户配置专属 endpoint 与 API key，应用通过该端点调用模型；端点按用户设定的使用条款筛查请求，违约时阻断并吊销 key，请求全程留日志，用户可随时通过管理界面吊销访问。仓库含 endpoint（Next.js + PostgreSQL + Better Auth 的网关与管理台）与文档站两个可独立部署的应用，分别给出部署指南，支持以独立根目录部署到 Vercel。
+Use My LLM 在第三方应用与用户自选模型之间提供一层网关：用户向应用提供专属端点与 API key，应用经该端点调用模型；端点按用户设定的使用条款筛查请求，违规时阻断并吊销 key，正常请求转发到执行模型并返回响应。所有请求留有日志供用户审查，可通过管理界面随时吊销访问。仓库含 endpoint 与 docs 两个可独立部署的 Next.js 应用，端点侧需 PostgreSQL，管理员账号在部署时配置。
 
 ## 筛选速览
 
@@ -20,16 +20,16 @@ Use My LLM 在第三方应用与用户自选模型之间提供网关：用户配
 
 ## 能力要点
 
-- 用户自带模型端点（托管或本地）接入第三方 AI 应用
-- 请求按用户使用条款筛查，违约自动吊销 API key
-- 管理控制台查看请求日志并可随时吊销访问
-- endpoint 与文档站为两个独立可部署的 Next.js 应用
+- BYOM 网关：应用提供界面，用户自带模型端点与 key
+- 按用户使用条款筛查请求，违规自动吊销 API key
+- 请求日志与管理界面，可随时吊销访问
+- endpoint 与 docs 两个独立部署的 Next.js 应用
 
 ## 适用场景
 
-- 开发者让用户自行承担模型调用成本，应用本身免费提供
-- 处理敏感数据的用户指定模型请求的处理位置
-- 自托管本地模型并在使用 AI 应用时保持控制权
+- 开发者交付 AI 应用时让用户自担模型成本
+- 处理敏感资料的用户指定请求只发往自选的本地模型
+- 个人部署网关管理第三方应用对自有所属模型的调用
 
 ## 场景标签
 
@@ -38,7 +38,8 @@ Use My LLM 在第三方应用与用户自选模型之间提供网关：用户配
 ## 证据(README 行号)
 
 > L17: Use My LLM provides a gateway between third-party applications and the user's chosen models:
-> L40: ├── endpoint/                 # Model gateway and private admin console
+> L26: 1. **Share access.** The user provides the application with a dedicated endpoint and API key.
+> L45: The endpoint uses TypeScript, Tailwind CSS, DaisyUI, React Icons, Better Auth, and PostgreSQL. Its admin account is
 
 ## 星数曲线
 
@@ -54,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-18 · 置信度 high · 依据 README sha `66ee84e4822c` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-27 · 置信度 high · 依据 README sha `281601a5a356` · [字段定义](../../DATASET.md)*

@@ -2,9 +2,9 @@
 
 ⭐ 17 · Python · MIT · 推送 2026-12-15 · [GitHub](https://github.com/GodModeAI2025/kimi-k3-in-c-macos) · 个人维护
 
-**把 kimi-k3-in-c 推理引擎移植到 macOS（Apple Silicon）的补丁与安装器**
+**kimi-k3-in-c 的 macOS 移植包：补丁、安装器与离线校验**
 
-对 FareedKhan-dev/kimi-k3-in-c 的 macOS 移植包：提供上下文校验的补丁脚本 apply_macos_port.py、从指定 upstream commit 克隆并构建的 install-macos.sh，以及离线校验套件 validate.sh。技术改动包括 arm64 NEON 内建函数替换 AVX2、F_NOCACHE 替代 O_DIRECT、Mach VM 内存探测、可选 OpenMP（Homebrew libomp）等。不含模型权重（checkpoint 约 1.56 TB），下载由用户自理。目标平台为 Apple Silicon，README 说明上游已于 2026 年 8 月合并部分 macOS 支持，本包与其存在部分重叠。
+将 FareedKhan-dev/kimi-k3-in-c 移植到 Apple Silicon 的补丁与安装器集合：上下文校验的补丁脚本按固定上游 commit 应用并逐行比对，install-macos.sh 克隆上游、移植、构建并测试，提供 BF16/MXFP4 点积的 NEON 原生路径与离线校验套件 validate.sh。不含模型权重（checkpoint 约 1.56 TB、打包 trunk 约 109 GB，需用户自行下载）；README 明确上游已于 2026 年 8 月合并自有 macOS 支持，并说明未在真实 Apple 硬件上测量。定位为私人的研究性与教学性项目。
 
 ## 筛选速览
 
@@ -20,16 +20,16 @@
 
 ## 能力要点
 
-- 上下文校验补丁：任何源码偏差即中止，幂等可重复应用
-- Apple Silicon 原生 NEON 路径用于 BF16/MXFP4 点积内核
+- 上下文校验补丁：逐处精确匹配，偏差即中止，可重复应用
 - install-macos.sh 一键克隆指定 commit、移植、构建并测试
-- 离线校验套件 validate.sh 检查变换幂等性与 NEON 路径
+- Apple Silicon 上 BF16/MXFP4 点积的 NEON 原生实现
+- 离线校验套件与可复现的本地 release 归档构建
 
 ## 适用场景
 
-- 在 Apple Silicon Mac 上从本地磁盘流式运行 Kimi K3 权重
-- 将已有的 kimi-k3-in-c checkout 移植到 macOS 并本地构建
-- 离线验证移植补丁与上游的差异
+- 在 Apple Silicon Mac 上从本地磁盘流式运行 Kimi K3 推理
+- 研究该 C 推理引擎在 Darwin 上的移植改动细节
+- 离线校验补丁与构建产物的完整性
 
 ## 场景标签
 
@@ -55,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-11-18 · 置信度 high · 依据 README sha `379b57866cd5` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-27 · 置信度 mid · 依据 README sha `a57cd6863628` · [字段定义](../../DATASET.md)*

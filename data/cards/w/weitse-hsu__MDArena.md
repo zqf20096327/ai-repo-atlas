@@ -2,38 +2,38 @@
 
 ⭐ 17 · Python · NOASSERTION · 推送 2026-12-01 · [GitHub](https://github.com/weitse-hsu/MDArena) · [官网](https://github.com/weitse-hsu/MDArena) · 组织维护
 
-**评估 AI agent 在分子动力学工作流上表现的基准（50 任务）**
+**评估 AI agent 分子动力学工作流的开放基准（50 任务）**
 
-面向编码 agent 的开放评测基准：50 个任务取自真实计算化学研究项目，每个任务含输入文件（蛋白质结构/轨迹等）、书面指令和自动验证器，任务在 Docker 容器中运行，由 Harbor CLI 启动容器、下发指令并评分（通过/失败或部分得分）。任务覆盖经典 MD、伞形采样、自由能计算等，涉及 GROMACS、AMBER、OpenMM 等工具。默认验证器使用 Claude 模型，需 Anthropic 凭证；附论文（arXiv:2608.02642）。主要贡献者来自牛津大学。
+MDArena 是一个用于评测 AI agent 在分子动力学（MD）工作流上表现的开放基准，包含源自真实计算化学研究项目的 50 个多步任务。每个任务捆绑输入文件、书面说明与自动验证器，任务在 Docker 容器中通过 Harbor CLI 运行并产出 pass/fail 或部分得分。覆盖蛋白质、膜、配体等体系与经典 MD、伞形采样、自由能计算等协议，支持 GROMACS、AMBER、OpenMM、PLUMED 等工具。仓库提供防作弊的网络阻断脚本与提交核验脚本，并嵌入禁止训练使用的 canary 标记。配套 arXiv 预印本。
 
 ## 筛选速览
 
 | 维度 | 判定 | 备注 |
 |---|---|---|
-| AI 角色 | `ai-ecosystem` | LLM/agent 周边工具 |
+| AI 角色 | `ai-knowledge` | 知识聚合/清单类 |
 | 许可风险 | `permissive` | NOASSERTION |
 | 部署形态 | `self-host` | docker 或自建部署 |
-| 模型依赖 | — | README 未给出锁定关系 |
+| 模型依赖 | locked-api |  |
 | 硬件要求 | — | 无带数字的原话,不猜 |
 | 安装摩擦 | `low` | 无编译、无系统依赖或容器化 |
 | 成熟度 | — | 结构信号不足 |
 
 ## 能力要点
 
-- 50 个多步骤任务取自真实计算化学研究项目
-- 每个任务附自动验证器，输出 pass/fail 或部分得分
-- 由 Harbor CLI 在 Docker 容器中驱动，支持批量运行
-- 提供轨迹扫描脚本与提交校验脚本用于结果核验
+- 50 个源自真实计算化学项目的多步 MD 任务，附自动验证器评分
+- 任务在 Docker 容器中经 Harbor CLI 驱动，支持批处理配置
+- 提供 GitHub 访问阻断与轨迹扫描脚本以防止查答案
+- 嵌入 canary GUID 标记，请求排除出 LLM 训练语料
 
 ## 适用场景
 
-- 评测编码 agent 在分子动力学多步工作流上的能力
-- 科研团队发布可核验的 agent 评测结果
-- 为计算化学研究贡献新评测任务
+- 评测不同 coding agent 完成分子动力学工作流的能力
+- 贡献自己研究中的 MD 问题作为新任务
+- 报告前核验 agent 运行轨迹是否访问了任务答案
 
 ## 场景标签
 
-`模型评测` · 领域:评测与运维
+`模型评测` `编码 Agent` · 领域:编码与开发
 
 ## 证据(README 行号)
 
@@ -54,4 +54,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-10-31 · 置信度 mid · 依据 README sha `6a329c8ae7e4` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-27 · 置信度 mid · 依据 README sha `5391650e4e5c` · [字段定义](../../DATASET.md)*

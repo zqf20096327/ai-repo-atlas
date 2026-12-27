@@ -1,10 +1,10 @@
 # xinvxueyuan/NovelAI-Image-MCP
 
-⭐ 16 · Python · MIT · 推送 2026-12-25 · [GitHub](https://github.com/xinvxueyuan/NovelAI-Image-MCP) · [官网](https://xinvxueyuan.github.io/NovelAI-Image-MCP/) · 个人维护 · 中文 README
+⭐ 16 · Python · MIT · 推送 2026-12-25 · [GitHub](https://github.com/xinvxueyuan/NovelAI-Image-MCP) · [官网](https://xinvxueyuan.github.io/NovelAI-Image-MCP/) · 个人维护
 
-**将 NovelAI 图像生成以 MCP 工具形式接入 AI agent 的服务器**
+**把 NovelAI 图像生成接入 AI agent 的 MCP 服务器**
 
-基于 FastMCP 4 与 MCP SDK v2 的服务器，把 NovelAI 图像 API（txt2img/img2img/inpaint、4× 放大、Director 工具、ControlNet 标注、tag 建议等）封装为 11 个 MCP 工具，供 Claude Desktop、Cline 等支持 MCP 的 agent 调用；另有 6 个子命令的同步 CLI 和 3 个 skills.sh 技能包。支持 stdio/HTTP 两种传输，HTTP 可用 bearer token 保护并提供按路由的输出目录与 JSONL 审计日志（不记录明文提示词与凭据）。通过 pip/uvx 安装，也可 Docker 部署。
+基于 FastMCP 4 的 MCP 服务器，将 NovelAI 图像生成 API 暴露给 Claude Desktop、Cline 等 MCP host；同时提供 typer CLI 与三个 skills.sh 技能包。覆盖 txt2img/img2img/inpaint、4× upscale、Director 工具、ControlNet 标注、tag 建议与账号订阅查询，共 11 个 MCP 工具。支持 stdio 与 HTTP 两种传输，默认启用按路由输出目录与 JSONL 审计日志；图像生成需要 NovelAI 账号的 API token，消耗 Anlas。
 
 ## 筛选速览
 
@@ -20,16 +20,16 @@
 
 ## 能力要点
 
-- 11 个 MCP 工具覆盖 NovelAI 图像 API（生成/放大/标注/账户等）
-- stdio + HTTP 双传输，HTTP 支持 bearer token 与路由级审计日志
-- 同步 CLI 六个子命令，可在 MCP 宿主外的脚本/CI 中使用
-- 3 个 skills.sh 技能包经 npx skills add 一键安装
+- 11 个 MCP 工具覆盖 NovelAI 图像 API（txt2img/img2img/inpaint/upscale/Director/ControlNet 标注等）
+- stdio + HTTP 双传输，HTTP 可选 bearer token 鉴权
+- 默认启用路由输出目录与 append-only JSONL 审计日志，凭据不落盘
+- 双返回：base64 图像块给 agent 查看，同时保存 PNG 到磁盘
 
 ## 适用场景
 
-- 让 Claude Desktop/Cline 等 agent 直接生成与编辑 NovelAI 图像
-- 在脚本或 CI 中用 CLI 批量调用 NovelAI 生成
-- 自部署 HTTP 端点供多个远程 agent 客户端共用
+- 让 Claude Desktop / Cline 等 agent 对话式生成与编辑图像
+- 在 shell 脚本或 CI 中用 CLI 批量生成图片
+- 为 agent 安装技能包以自动选择 CLI/MCP 工具调用方式
 
 ## 场景标签
 
@@ -39,6 +39,7 @@
 
 > L20: An [MCP (Model Context Protocol)][mcp] server that exposes **NovelAI image
 > L25: Built on FastMCP 4 (the fastmcp framework over the MCP SDK v2 `mcp>=2.3.0`),
+> L57: - **11 MCP tools** covering the full NovelAI image API surface.
 
 ## 星数曲线
 
@@ -54,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-10-31 · 置信度 high · 依据 README sha `9a64c6c1c42d` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-27 · 置信度 mid · 依据 README sha `ef2675756b77` · [字段定义](../../DATASET.md)*

@@ -1,10 +1,10 @@
 # mint-lab/dl_tutorial
 
-⭐ 17 · 推送 2026-11-26 · [GitHub](https://github.com/mint-lab/dl_tutorial) · 组织维护
+⭐ 17 · 推送 2026-11-26 · [GitHub](https://github.com/mint-lab/dl_tutorial) · 个人维护
 
-**面向本科生的机器学习与深度学习入门教程（幻灯片+示例代码）**
+**面向本科生的机器学习与深度学习教学教程**
 
-SEOULTECH 教学用 ML/DL 教程仓库，含讲义幻灯片与配套示例代码。ML 部分基于 scikit-learn，覆盖分类、回归、聚类与乳腺癌分类实验；DL 部分基于 PyTorch，覆盖张量操作、自动微分、梯度下降、神经网络、CNN（MNIST）、RNN（Name2Lang）及 YOLO 目标检测实验。示例按幻灯片顺序排列，含骨架代码供练习改进结构与超参数。通过 git clone 或 ZIP 下载获取，先修内容在另一仓库 Programming Meets Mathematics。
+为本科教学编写的机器学习与深度学习教程，含讲义幻灯片与配套示例代码：机器学习部分使用 scikit-learn 覆盖分类（SVM、决策树、朴素贝叶斯）、回归、聚类与交叉验证；深度学习部分使用 PyTorch 覆盖张量操作、自动微分、神经网络、CNN（MNIST）、RNN 与 Transformer（含 Hugging Face 预训练 mBART）。每节附 Lab 实验（乳腺癌分类、YOLO 目标检测等）与骨架代码，练习目标是让学生自行调整架构与超参数。通过 git clone 获取代码与幻灯片。
 
 ## 筛选速览
 
@@ -20,16 +20,16 @@ SEOULTECH 教学用 ML/DL 教程仓库，含讲义幻灯片与配套示例代码
 
 ## 能力要点
 
-- ML 与 DL 两套讲义幻灯片，配套按序排列的示例代码
-- scikit-learn 覆盖分类/回归/聚类/交叉验证实验
-- PyTorch 覆盖自动微分、梯度下降、CNN、RNN 与 YOLO 检测实验
-- 示例提供骨架代码，练习目标为改进结构与超参数
+- scikit-learn 机器学习示例：分类/回归/聚类与交叉验证实验
+- PyTorch 深度学习示例：从张量与梯度下降到 CNN/RNN/Transformer
+- 含 Hugging Face Transformers 预训练 mBART 的机器翻译示例
+- 每节配幻灯片与骨架代码 Lab（乳腺癌分类、YOLO 检测）
 
 ## 适用场景
 
-- 初学者跟随幻灯片与代码动手学习 ML/DL 基础
-- 课程实验中基于骨架代码调参改进模型
-- 查找 scikit-learn 与 PyTorch 的入门级示例实现
+- 跟学 scikit-learn 与 PyTorch 的入门实践
+- 作为课程讲义与实验骨架代码使用
+- 动手练习调参以改进示例模型性能
 
 ## 场景标签
 
@@ -37,9 +37,8 @@ SEOULTECH 教学用 ML/DL 教程仓库，含讲义幻灯片与配套示例代码
 
 ## 证据(README 行号)
 
+> L1: ## Machine Learning and Deep Learning Tutorial
 > L2: _Machine Learning and Deep learning Tutorial_ (shortly _ML/DL Tutorial_) has been initiated to teach undergraduate s
-> L11: * Machine Learning with scikit-learn
-> L12: * Deep Learning with PyTorch
 
 ## 星数曲线
 
@@ -55,4 +54,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-10-29 · 置信度 high · 依据 README sha `c15be9b2f2c0` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-27 · 置信度 high · 依据 README sha `1720696b6bdb` · [字段定义](../../DATASET.md)*

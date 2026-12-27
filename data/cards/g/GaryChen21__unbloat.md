@@ -2,9 +2,9 @@
 
 ⭐ 18 · Python · MIT · 推送 2026-12-25 · [GitHub](https://github.com/GaryChen21/unbloat) · 个人维护
 
-**给 AI 编码 agent 的上下文压缩工具：无损折叠工具输出以减少输入 token**
+**给 AI 编码 agent 压缩上下文的工具：无损折叠加按行取回**
 
-Unbloat 以 Agent Skill、MCP server、透明折叠代理与 CLI 四种形态提供：将体积庞大的工具输出（日志、测试报告、diff、JSON）折叠成带行号锚点的摘要存入本地 vault，按需 unfold 精确恢复原文（SHA-256 一致），并内置 5 分钟 prompt cache 感知的 API 反向代理与 stdio MCP 代理。零必需依赖，Python 3.10+，经第三方审计修复多项问题。适用于使用 Claude Code、Cursor 等 agent 的开发者。
+定位为 AI 编码 agent 的"上下文防火墙"：将日志、文件和工具输出折叠成带行索引的摘要，原始内容保存在本地 vault 中，模型可通过 unfold/search 按行号取回原文；在压缩前先计算 5 分钟 prompt cache 的盈亏平衡点。提供多种接入面：Agent Skill（SKILL.md）、MCP server、stdio 代理、模型 API 的 HTTP 代理、CLI 及工具 hooks。自称零必需依赖，需 Python 3.10+。README 亦给出不适用场景：小于约 1k token 的输入、表格聚合类任务。
 
 ## 筛选速览
 
@@ -20,16 +20,16 @@ Unbloat 以 Agent Skill、MCP server、透明折叠代理与 CLI 四种形态提
 
 ## 能力要点
 
-- 无损折叠：100% 声明推理/精度持平，unbloat restore 可恢复字节一致的原文
-- MCP 透明代理可置于任意 stdio MCP 服务器前，折叠超阈值的 tools/call 响应
-- cache-safe 反向代理区分缓存热/冷期，仅折叠新尾部工具结果
-- 离线会话审计器扫描本地 JSONL 记录，定位 bloat bombs 与可节省 token
+- 无损折叠：字节精确 UTF-8，摘要为行索引而非总结，可逐行取回原文
+- 压缩前计算 prompt cache 盈亏平衡点（checkpoint 命令）
+- 多种接入面：Agent Skill、MCP server、stdio 代理、HTTP 代理、CLI、hooks
+- README 称不基于模型名或 provider 分支，适配任何 MCP-capable agent
 
 ## 适用场景
 
-- 编码 agent 会话中压缩测试/构建/日志输出以降低 token 成本
-- 为任意 MCP 服务器输出统一加折叠层而不改动 host
-- 离线审计 Claude Code 会话记录找出重放开销来源
+- 多轮 agent 会话中降低累计输入 token 开销
+- 需要在压缩后仍能逐行取回原始日志/代码的场景
+- 为支持 MCP 或 skills 的 agent 配置上下文压缩
 
 ## 场景标签
 
@@ -37,8 +37,9 @@ Unbloat 以 Agent Skill、MCP server、透明折叠代理与 CLI 四种形态提
 
 ## 证据(README 行号)
 
-> L12: **Unbloat** is a **zero-touch context firewall** and universal Agent Skill (`SKILL.md`), Model Context Protocol (`M
-> L112: - **Transparent MCP Folding Proxy (`unbloat proxy -- <cmd>`):** Sits in front of *any* stdio MCP server (GitHub, S
+> L5: Unbloat is a context firewall for AI coding agents. It folds bulky logs, files and tool output
+> L11: dependencies.** Works as an Agent Skill (`SKILL.md`), an MCP server, a transparent stdio proxy
+> L21: Works with any MCP-capable agent and any OpenAI- or Anthropic-compatible endpoint. Setups in
 
 ## 星数曲线
 
@@ -54,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-19 · 置信度 mid · 依据 README sha `f20411813723` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-27 · 置信度 high · 依据 README sha `8919096ea574` · [字段定义](../../DATASET.md)*

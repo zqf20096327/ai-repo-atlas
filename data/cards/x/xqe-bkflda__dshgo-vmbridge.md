@@ -2,9 +2,9 @@
 
 ⭐ 17 · JavaScript · MIT · 推送 2026-12-24 · [GitHub](https://github.com/xqe-bkflda/dshgo-vmbridge) · [官网](https://github.com/xqe-bkflda/dshgo-vmbridge#readme) · 个人维护 · 中文 README
 
-**DSH 手机插件：让 AI 通过 adb 操控 AndVM 安卓虚拟机**
+**DSH Go 插件：让 AI 通过 adb 操控 AndVM 里的 Android 虚拟机**
 
-DSH Go 手机 App 的本地插件，运行在 DSH 的 proot Ubuntu 环境中，通过 adb 驱动 AndVM（基于 Android AVF 的免 root 虚拟机）里的 Android 12，并提供 22 个 vm_* 工具供 AI 直接调用，覆盖屏幕观察（vm_screen/vm_screenshot）、触控与键盘操作（vm_tap/vm_text 等）、App 安装管理、root shell 与文件推拉。因虚拟机 gralloc mapper 缺失导致 screencap 不可用，截图依赖随附的 Shot.apk（AccessibilityService takeScreenshot，API 30+）。仅支持 AndVM，端口每次重启虚拟机会变。
+dshgo-vmbridge 是 DSH Go 的手机端本地插件，运行在 DSH 的 proot Ubuntu 中，通过 adb 驱动 AndVM 里的 Android 12 虚拟机，把屏幕读取、点击滑动、文本输入、应用管理、root shell、文件推拉、截图等能力注册为 27 个 vm_* 工具供 AI 模型调用。支持多实例注册与 4 个批量并发工具，截图依赖自带的 Shot.apk（无障碍 takeScreenshot 方案）。前提是手机上已装 AndVM 与 Magisk，插件本身不提供虚拟机。
 
 ## 筛选速览
 
@@ -20,16 +20,17 @@ DSH Go 手机 App 的本地插件，运行在 DSH 的 proot Ubuntu 环境中，�
 
 ## 能力要点
 
-- 22 个 vm_* 工具覆盖观察、触控、按键、App 管理与 root shell
-- 操作后自动重读屏幕，返回更新后的元素列表
-- 附 17KB Shot.apk，用无障碍 takeScreenshot 绕过虚拟机中 screencap 不可用的问题
-- 支持自动扫描 32768–60999 端口连接 adb
+- 27 个 vm_* 工具：看屏幕、点/滑/输入、装卸 APK、root shell、文件推拉、截图
+- 多实例与批量工具：注册多台 AndVM，一条命令并发操作全部
+- 通过 Shot.apk 的无障碍 takeScreenshot 绕过 AndVM gralloc 缺陷实现截图
+- 操作类工具执行完自动重读屏幕，返回新 screen
 
 ## 适用场景
 
-- 让 AI 代为查看和操作手机上的安卓虚拟机界面
-- AI 自动化安装、启动、卸载虚拟机里的应用
-- 通过自然语言指令完成虚拟机内的截图与文件传输
+- 让 AI 帮我操作手机里的某个 App
+- 批量在多台虚拟机里做同一件事
+- 自动化重复点击
+- 跑需要 root 的调试命令
 
 ## 场景标签
 
@@ -37,9 +38,9 @@ DSH Go 手机 App 的本地插件，运行在 DSH 的 proot Ubuntu 环境中，�
 
 ## 证据(README 行号)
 
-> L17: **DSH 手机端插件** · 让 AI 直接操控 **AndVM** 里的 Android 虚拟机：看屏幕、点按钮、敲键盘、跑 root shell、装 APK、截图。
-> L22: 插件跑在 DSH 的 proot 环境里，通过 `adb` 驱动那台虚拟机，把这些能力注册成 AI 可以直接调用的工具。
-> L99: ## 工具清单（22 个）
+> L20: > 手机本身没 root —— 靠 AndVM 开一台带 Magisk root 的 Android 12，插件跑在 DSH 的 proot Ubuntu 里，用 `adb` 驱动它，把能力注册成 AI 能直接调用的工具。
+> L30: AI 模型通过 `vm_*` 工具发指令，插件在 DSH 的 proot Ubuntu 里用 `adb` 把指令送到 AndVM 里的 Android 12。于是 AI 能自己看界面、点按钮、打字、装应用、跑 root 命令、截图
+> L156: ## 工具清单（27 个）
 
 ## 星数曲线
 
@@ -55,4 +56,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-03 · 置信度 high · 依据 README sha `521abc493765` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-27 · 置信度 mid · 依据 README sha `c5eaa8bcecc4` · [字段定义](../../DATASET.md)*

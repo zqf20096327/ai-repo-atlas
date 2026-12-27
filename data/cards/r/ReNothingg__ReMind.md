@@ -2,9 +2,9 @@
 
 ⭐ 17 · Python · NOASSERTION · 推送 2026-11-25 · [GitHub](https://github.com/ReNothingg/ReMind) · [官网](https://chat.synvexai.com) · 个人维护
 
-**自托管的流式 AI 聊天工作台（React+Flask 全栈应用）**
+**面向终端用户的 AI 聊天平台：流式对话、多模态与工具执行**
 
-面向终端用户的 AI 聊天应用：React 19/Vite 前端加 Flask 后端，提供 SSE 流式对话、会话历史与只读分享链接、访客/注册双模式（Google OAuth、Telegram Login）、Telegram 机器人同步通道。内置聊天工具运行时（33 个工具函数：文件读写、CSV/JSON 分析、Web 检索、GitHub 读取、Canvas 编辑），带调用轮次与文件大小限制，Python 在隔离 runner 中执行。附翻译、Google Translate TTS 语音合成端点，以及数据导出/删除的隐私流程。通过 AI provider adapter 接入模型，需配置 AI_PROVIDER_API_KEY；本地冒烟测试可用内置 echo/demo_image。提供 Docker Compose 的开发与生产配置（Nginx+PostgreSQL+Redis+Celery）。
+以产品化底座形式组织的 AI 应用：React/Vite 前端加 Flask 后端，提供 SSE 流式聊天、会话管理与只读分享链接、Google OAuth 与 Telegram OIDC 登录、文件上传、翻译与语音合成端点，以及数据导出/删除等隐私流程。AI 部分通过 provider 适配器接入，内置 echo 与 demo_image 供本地冒烟测试；聊天工具运行时支持文件读写、Canvas 点编辑、网页检索、CSV 表格分析与 GitHub 读取，限 16 轮工具、每轮 4 次调用。Telegram 机器人作为同步渠道。部署走 Docker Compose（Nginx/PostgreSQL/Redis/Celery）。
 
 ## 筛选速览
 
@@ -20,20 +20,20 @@
 
 ## 能力要点
 
-- SSE 流式聊天、会话历史与只读分享链接
-- 33 个内置聊天工具（文件、CSV/JSON、Web 检索、Canvas 编辑、隔离 Python runner）
-- 访客/注册双模式，Google OAuth 与 Telegram Login OIDC，Telegram 机器人同步通道
-- Docker Compose 开发与生产配置（Nginx/PostgreSQL/Redis/Celery），含 metrics 与健康检查
+- SSE 流式聊天与会话管理，支持 guest/auth 双模式与只读分享链接
+- 聊天工具运行时：文件分页读取、Canvas 点编辑、网页研究、CSV 分析、GitHub 限定路径读取
+- 工具执行限额：16 轮、每轮 4 次调用、32 次操作、180 秒后不再启动新工具
+- Google OAuth/Telegram OIDC 登录，隐私端点支持数据导出与删除
 
 ## 适用场景
 
-- 自托管一个带账号体系和分享功能的 AI 聊天服务
-- 通过对话让 AI 分析文件、表格并做 Web 检索
-- 在 Telegram 中同步使用同一聊天工作台
+- 自托管一个带会话历史和分享链接的 AI 聊天工作台
+- 通过 Telegram 机器人使用同步的聊天通道
+- 让聊天中的工具完成文件比对、表格聚合与网页检索任务
 
 ## 场景标签
 
-`聊天机器人` `AI 助手` · 领域:对话与助手
+`聊天机器人` · 领域:对话与助手
 
 ## 证据(README 行号)
 
@@ -54,4 +54,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-10-30 · 置信度 mid · 依据 README sha `e5d956a50484` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-27 · 置信度 high · 依据 README sha `10acca8713dc` · [字段定义](../../DATASET.md)*

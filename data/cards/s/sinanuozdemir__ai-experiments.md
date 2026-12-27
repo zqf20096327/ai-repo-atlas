@@ -2,9 +2,9 @@
 
 ⭐ 16 · Jupyter Notebook · 推送 2026-12-15 · [GitHub](https://github.com/sinanuozdemir/ai-experiments) · 个人维护
 
-**个人 AI/ML 实验合集：可复现的探索型 notebook 仓库**
+**作者个人 AI/ML 实验的合集仓库，以可复现 notebook 呈现**
 
-作者个人维护的 AI/ML 实验集，每个实验是一个可运行的 notebook，记录问题、路径与结果，供他人复现或查看。实验主题包括视觉问答中推理强度对准确率的影响、小型微调开源模型作为校准决策分类器、LangChain 中间件形式的难度路由器（按任务难度分配便宜/强模型以降低成本），以及 Muse 开放模型与 DeepSeek 的对比实验。通过 .env 文件读取 API 密钥，FIREWORKS_API_KEY 几乎总是必需。
+收集作者在 AI/ML 上的随机实验，每个实验以可运行的 notebook 形式提供，附带研究问题、路径与结果，供他人复现或查看。设置方式为复制 .env 示例并填写 API key，通过 pip 安装依赖，其中 Fireworks 的 API key 几乎每个实验都需要。实验主题覆盖推理强度与准确率、小模型微调作决策分类器、难度路由中间件、CAD 图纸符号识别、工程图转 JSON、编码 agent 的对话压缩、浏览器操作 RL、文本转 SQL 等。
 
 ## 筛选速览
 
@@ -20,24 +20,24 @@
 
 ## 能力要点
 
-- 每个实验为可运行 notebook，可复现结果
-- 涵盖推理强度、微调决策分类器、难度路由、开放模型对比等主题
-- API 密钥统一由仓库根目录 .env 文件读取
+- 每个实验以可运行 notebook 形式提供，含问题、路径与结果
+- 实验覆盖推理强度、微调、路由、视觉抽取、RL 等方向
+- 统一 .env 配置 API key，通过 pip 安装依赖
 
 ## 适用场景
 
-- 查看他人 AI 实验的提问、方法与结果
-- 复现推理强度、难度路由等 LLM 实验
-- 参考 notebook 形式的实验组织方式
+- 复现作者的 AI 实验并查看结果路径
+- 参考难度路由、effort 减少等实验设计思路
+- 了解小模型微调与前沿模型在图纸抽取上的对比设置
 
 ## 场景标签
 
-`教程课程` · 领域:学习与行业
+`微调` `教程课程` · 领域:学习与行业
 
 ## 证据(README 行号)
 
 > L3: A single place for the random (brilliant) ideas that come to me on AI/ML stuff. The goal is for each one to be a run
-> L18: |Experiment name|Question it answers|Experiment folder|
+> L16: ## Experiments
 
 ## 星数曲线
 
@@ -53,4 +53,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-11-01 · 置信度 low · 依据 README sha `01cbbe9de3dc` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-27 · 置信度 high · 依据 README sha `ed25ee8b549a` · [字段定义](../../DATASET.md)*

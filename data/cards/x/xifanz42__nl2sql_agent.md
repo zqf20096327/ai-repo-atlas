@@ -2,9 +2,9 @@
 
 ⭐ 17 · Python · MIT · 推送 2026-12-03 · [GitHub](https://github.com/xifanz42/nl2sql_agent) · 个人维护 · 中文 README
 
-**自然语言查询 PostgreSQL 的轻量智能体，输出 SQL 并执行分析**
+**面向 PostgreSQL 的自然语言转 SQL 查询 Agent，自托管使用**
 
-面向需要频繁查库但不熟悉 SQL 的用户：基于 SiliconFlow 驱动的 LLM，通过多轮对话将自然语言转为 SQL 查询语句，连接 PostgreSQL 执行查询并做数据分析，返回自然语言结果；核心代码文件中附有 TensorFlow 驱动 LLM 的样本代码。支持 CSV/TXT/Markdown 文档上传解析，用 Faiss 做语义检索与向量召回。提供交互式命令行界面，经 pip 安装依赖、配置 .env 数据库参数后以 Streamlit 运行。
+面向 PostgreSQL 的自托管查询工具：用户以中英文提问，系统经 RAG 检索领域文档后生成单条只读 SQL，经 sqlglot 校验后在只读事务中执行，并返回结果表与自然语言分析，支持多轮会话澄清。提供 FastAPI 后端、React/TypeScript Web UI 与命令行入口，支持上传 28 种扩展名文档作为知识库。无登录/多租户/权限系统，需部署在 SSO 或反向代理之后；目前假设单 worker 运行。
 
 ## 筛选速览
 
@@ -20,25 +20,25 @@
 
 ## 能力要点
 
-- 多轮对话完善查询目标并生成 SQL、执行查询
-- 基于 SiliconFlow 驱动 LLM，附 TensorFlow 驱动样本代码
-- Faiss 实现语义搜索与向量召回
-- 支持 CSV/TXT/Markdown 文档上传、存储与解析
+- 自然语言→RAG 检索→SQL 生成→只读执行→结果分析的完整链路
+- 仅允许单条只读查询，sqlglot 校验并设只读事务与超时
+- 支持 28 种扩展名文档上传构建 RAG 知识库
+- 每请求输出 token 用量与成本预估，会话支持 Redis/SQLite fallback
 
 ## 适用场景
 
-- 不写 SQL 直接用自然语言查询 PostgreSQL 数据
-- 多轮对话逐步明确查询意图
-- 上传业务文档辅助查询与数据分析
+- 让业务人员用中文或英文直接查询 PostgreSQL 数据库
+- 上传内部文档后让系统结合领域知识生成更准确的 SQL
+- 内网自托管环境下做数据问答与分析
 
 ## 场景标签
 
-`数据分析` · 领域:效率与自动化
+`数据分析` `RAG` · 领域:效率与自动化
 
 ## 证据(README 行号)
 
-> L7: `NL2SQL_AGENT`是一个轻量级的自然语言到 SQL (NL2SQL) 智能体，旨在帮助用户通过自然语言查询 PostgreSQL 数据库。该智能体结合了文档处理、向量检索、LLM 和数据库交互，为用户提供高效、便捷的数据库
-> L15: 1. **自然语言到 SQL 的转换**：用户可以通过自然语言描述来查询数据库，工具会自动生成相应的 SQL 查询语句。
+> L12: 面向 PostgreSQL 的自然语言查询 Agent：用中文或英文提问，系统检索领域文档、生成一条只读 SQL、执行并返回结果与分析。提供 FastAPI + React/TypeScript Web UI，以及命令行入口。
+> L20: |自然语言查询|中文 / 英文问题 → RAG 检索 → SQL 生成 → 只读执行 → 结果分析|
 
 ## 星数曲线
 
@@ -54,4 +54,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-10-30 · 置信度 mid · 依据 README sha `032f8e5c7eca` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-27 · 置信度 high · 依据 README sha `48aa9c4613d6` · [字段定义](../../DATASET.md)*

@@ -2,9 +2,9 @@
 
 ⭐ 17 · TypeScript · MIT · 推送 2026-12-25 · [GitHub](https://github.com/rodnye/codepicker) · [官网](http://rodny.is-a.dev/codepicker/) · 个人维护
 
-**把代码库转 Markdown 供 LLM 使用、并逆向写回的 CLI**
+**命令行工具：把代码与 LLM 往返于 Markdown**
 
-Node.js 命令行工具 codepicker，双向转换代码与 Markdown：pick 命令按 glob 模式提取代码片段为结构化 Markdown（可复制到剪贴板、限制行数、显示行号、读取远程仓库），apply 命令将 LLM 回复中的 codepick 格式代码块写回文件，忽略代码块外的解释文本。面向在真实项目上与 LLM 协作的开发者，也可用作代码备份/恢复工具。通过 npm 全局安装，遵循 .gitignore 规则，二进制文件以元数据替代。
+双向 CLI：`pick` 按 glob 模式把代码库切片转为结构化 Markdown（可复制到剪贴板），`apply` 把 LLM 回复的 Markdown 中的代码块写回文件，使用 codepick 格式打包整文件内容而非 diff。面向在既有代码库中与 LLM 聊天协作的开发者。关键机制：噪声容忍解析（忽略解释文本只取代码）、`-D` 附加格式说明引导模型、`.gitignore` 感知、二进制文件以元数据替代、支持从远程仓库读取代码、`@codepicker-shell` 块可在确认后执行删除/移动等命令。通过 npm 全局安装。
 
 ## 筛选速览
 
@@ -20,26 +20,26 @@ Node.js 命令行工具 codepicker，双向转换代码与 Markdown：pick 命�
 
 ## 能力要点
 
-- pick/apply 双向转换：代码 → Markdown → 代码
-- -D 附加 codepick 格式规范文档，引导模型按格式回复
-- 支持从远程仓库读取代码（--remote/--remote-branch）
-- apply 容错解析：仅提取代码块，丢弃解释文本
+- 双向工作流：pick 提取上下文、apply 把 Markdown 写回文件
+- codepick 格式打包整文件内容，apply 忽略代码块外的解释文本
+- 支持远程仓库读取（指定 commit/branch/tag）与 Markdown 备份/恢复
+- -D 标志附加完整格式规范，引导模型按格式回复
 
 ## 适用场景
 
-- 把项目局部代码一次性粘贴给 ChatGPT 等 LLM 请求修改
-- 将 LLM 回复的完整文件内容写回本地项目
+- 把项目上下文一次性粘贴给 LLM 修改代码，再应用其回复
 - 用 Markdown 文件做代码快照备份与恢复
+- 从远程仓库提取代码片段供 LLM 分析
 
 ## 场景标签
 
- · 领域:开发者工具/LLM 工作流
+`提示工程` · 领域:Agent 开发
 
 ## 证据(README 行号)
 
 > L19: `codepicker` is a **bidirectional CLI** that turns your codebase into structured Markdown—and back again!
 > L21: It’s designed to make working with LLMs on real projects **fast and predictable**. Instead of juggling files manual
-> L111: ### 2. Ask your LLM
+> L40: To apply the copied LLM response, a format called codepick is used. This is perfectly parsed, and —unlike diffs or 
 
 ## 星数曲线
 
@@ -55,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-11-02 · 置信度 high · 依据 README sha `07de0ae846c7` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-27 · 置信度 high · 依据 README sha `ad6d2662f0df` · [字段定义](../../DATASET.md)*

@@ -2,9 +2,9 @@
 
 ⭐ 18 · TypeScript · MIT · 推送 2026-12-01 · [GitHub](https://github.com/Jcorderop02/packet-tracer-mcp) · 个人维护
 
-**控制 Cisco Packet Tracer 9 的 MCP 服务器，供 Claude 等 AI 客户端搭建网络拓扑**
+**让 LLM 客户端通过 MCP 控制 Cisco Packet Tracer 9 的服务器**
 
-用 TypeScript/Bun 编写的 Model Context Protocol 服务器，通过自带的 .pts 扩展与本地 HTTP 桥接调用 Packet Tracer 9 的原生 IPC API，向 MCP 客户端暴露 57 个工具：设备增删、链路创建、CLI 执行、VLAN/BGP/OSPF/NAT/VoIP/IPv6/无线等配方编排、快照持久化与截图。采用 canvas-first 设计：无内存计划对象，配方执行前重读画布快照以保证幂等。需 Packet Tracer 9.0 与 Bun >=1.2，版本 0.1.0，作者自述为实验性项目、不建议生产使用；.pkz 格式在 PT 9.0.0.0810 下不工作，wifi_lan 配方存在功能限制。
+用 TypeScript 编写、运行于 Bun 的 MCP 服务器，通过挂在 Packet Tracer 编辑器上的 .pts 扩展与本地 HTTP bridge，调用 PT 9 的原生 IPC API，从外部创建拓扑、配置路由器、运行模拟。提供 84 个 MCP 工具，覆盖设备/链路编辑、canvas 快照、.pkt 保存读取、CLI 执行、BGP/OSPF/VLAN/IPv6/VoIP/无线等配方与诊断。要求 PT 9.0 与 Bun>=1.2，项目自述为实验性，集成在 macOS 9.0.1.0858 上验证。
 
 ## 筛选速览
 
@@ -20,26 +20,26 @@
 
 ## 能力要点
 
-- 57 个 MCP 工具覆盖设备编辑、CLI、模拟操作、快照持久化等域
-- canvas-first 设计：配方执行前重读画布快照，操作幂等
-- 通过本地 HTTP 桥接与 .pts 扩展调用 PT 9 原生 IPC API，绕过 .pta 签名限制
-- pt_generate_configs 可离线生成 IOS CLI 配置用于文档或真实硬件
+- 84 个 MCP 工具，分组覆盖桥接诊断、canvas 编辑、快照与模拟操作
+- 通过自有 .pts 扩展与本地 HTTP bridge 调用 PT 9 原生 IPC API
+- 支持 streamable-HTTP（:39001）与 stdio 两种 MCP 接入方式
+- 内置拓扑配方（chain/star 等）与 dry-run 预估、canvas 修复工具
 
 ## 适用场景
 
-- 用 Claude Code 等 MCP 客户端自动搭建并验证 Cisco 网络实验拓扑
-- CCNA/CCNP 学习与教学中自动生成路由、VLAN、NAT 等实验环境
-- 对运行中的 Packet Tracer 画布做读取、巡检与快照比对
+- 用自然语言让 MCP 客户端搭建并验证 CCNA/CCNP 练习拓扑
+- 批量生成 IOS CLI 配置用于教学文档或在真实硬件复现实验
+- 对 .pkt 工程做快照对比、修复与版本化存档
 
 ## 场景标签
 
- · 领域:网络仿真/AI 工具生态
+ · 领域:网络工具/AI 基础设施
 
 ## 证据(README 行号)
 
 > L18: Servidor Model Context Protocol para controlar **Cisco Packet Tracer 9.0**
-> L20: bridge HTTP local y desde ahí el servidor MCP llama a la API IPC nativa
-> L21: de PT para crear topologías, configurar routers, lanzar simulaciones, etc.
+> L14: MCP tools
+> L265: `packet-tracer-mcp` expone **84 herramientas MCP** agrupadas por dominio.
 
 ## 星数曲线
 
@@ -55,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-10-31 · 置信度 high · 依据 README sha `4b1f3545d781` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-27 · 置信度 high · 依据 README sha `22afc979ff96` · [字段定义](../../DATASET.md)*

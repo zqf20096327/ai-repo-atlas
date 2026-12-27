@@ -2,9 +2,9 @@
 
 ⭐ 17 · Go · Apache-2.0 · 推送 2026-12-23 · [GitHub](https://github.com/NVIDIA/ccluster) · 组织维护
 
-**AI 团队管理多云 GPU 集群与模型生命周期的 Kubernetes 平台**
+**给 AI 团队的 Kubernetes 原生多云 GPU 集群管理平台**
 
-NVIDIA 开源的 Kubernetes 原生平台，为 AI 团队提供单一控制平面管理跨云/本地的 GPU 集群：注册基础设施集群、按序部署 Helm chart 目录，覆盖推理、微调、批处理与训练负载。采用控制面/基础设施面双 operator 架构，按团队命名空间隔离凭据与部署，通过 bin-packing、自动伸缩与负载感知调度提高加速器利用率。声明处于早期阶段，当前可用部分为控制面 operator 与 chart 目录；提供 Helm chart、CLI、Go/Python SDK。
+CCluster 提供单一控制平面管理分布在多云或本地的 GPU 集群：在 control-plane 集群安装 operator，注册各 infra-plane 集群后，按顺序在目标集群部署目录中的 Helm chart（GPU Operator、cert-manager、Istio、KEDA 等）及推理、训练、批处理负载，并集中汇报健康状态。按团队 namespace 隔离凭据与部署。README 声明项目处于早期，当前实现为控制平面与 chart 目录，更多能力属规划中的愿景，接口可能快速变更。
 
 ## 筛选速览
 
@@ -20,16 +20,17 @@ NVIDIA 开源的 Kubernetes 原生平台，为 AI 团队提供单一控制平面
 
 ## 能力要点
 
-- 控制面 operator 统一编排多集群的部署与状态收集
-- Helm chart 目录含 GPU Operator、cert-manager、Istio、KEDA 等组件
-- 按团队命名空间隔离凭据与部署，组件最小权限运行
-- 提供 Helm chart、CLI（Linux/macOS, amd64/arm64）、Go 与 Python SDK
+- 控制平面统一注册并编排多个多云/本地 Kubernetes 集群
+- 以 GitOps 方式按健康检查顺序部署 Helm chart 目录
+- GPU 利用率机制：bin-packing、自动伸缩与负载感知调度（愿景描述）
+- 提供 CLI、Go SDK（pkg/cclclient）与 Python SDK（ccluster-py）
 
 ## 适用场景
 
-- 统一管理分布在不同云上的 GPU 集群与工作负载
-- 通过 GitOps 声明式部署推理与训练服务
-- 用 Python SDK 快速部署一个 LLM 推理端点
+- 把分散在 AWS/GCP/Azure 等云的 GPU 集群纳入统一控制平面管理
+- 在多个集群上部署并伸缩推理服务
+- 按团队隔离共享一套 GPU 基础设施
+- 以 GitOps 流程管理 AI 负载的部署与升级
 
 ## 场景标签
 
@@ -37,9 +38,9 @@ NVIDIA 开源的 Kubernetes 原生平台，为 AI 团队提供单一控制平面
 
 ## 证据(README 行号)
 
-> L6: **An efficiency-focused, Kubernetes-native platform for managing the end-to-end AI lifecycle across distributed, mul
+> L8: CCluster aims to give AI teams a single control plane for their GPU fleet — provisioning clusters, deploying and sca
+> L10: > **Project status: early.** What exists today is the first working slice: a control plane
 > L22: - **Kubernetes-native.** Everything is expressed as Kubernetes resources and reconciled declaratively (GitOps), so 
-> L44: - **The catalog** holds the Helm charts that bring up a functional infra plane for AI
 
 ## 星数曲线
 
@@ -55,4 +56,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-11-19 · 置信度 high · 依据 README sha `2ed8462a5c37` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-27 · 置信度 high · 依据 README sha `312c4c049be8` · [字段定义](../../DATASET.md)*

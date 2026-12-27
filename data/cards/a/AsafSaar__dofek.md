@@ -2,9 +2,9 @@
 
 ⭐ 17 · Rust · MIT · 推送 2026-12-26 · [GitHub](https://github.com/AsafSaar/dofek) · [官网](https://dofek.dev) · 个人维护
 
-**面向本地 AI 负载的跨平台系统监视器（TUI+GUI）**
+**面向本地运行 LLM 开发者的 Windows/Linux/macOS 系统监视器**
 
-用 Rust 编写的系统监视器，同一代码库提供 Ratatui 终端界面与 Tauri 桌面 GUI，覆盖 Windows、Linux 与 Apple Silicon macOS。功能包括 CPU/GPU/内存/网络的蜡烛图与面积图、多 GPU 指标（NVML 读取每进程 VRAM）、进程管理与筛选、快照导出。AI 相关部分：按进程识别推理/加载/空闲状态并打 AI/DEV/WATCH 分类标签，提供 dofek-ollama、dofek-docker、dofek-net-ping 插件。TUI 需 truecolor 终端；macOS 的 GPU/温度面板尚未实现；Intel Mac 不支持。
+同一代码库提供 TUI 与 Tauri GUI 两种界面的系统监视器，展示 CPU/GPU/VRAM/内存/网络/温度指标，支持蜡烛图与面积图、多 GPU 指标、进程搜索与批量结束、快照导出与 TOML 配置。针对本地运行 LLM 的场景提供 AI 进程分类徽章（推理/加载/空闲）与 VRAM 每进程统计，另附 ollama/docker/net-ping 插件。Windows/Linux/macOS 提供预编译安装包，macOS 仅支持 Apple Silicon，二进制未签名。
 
 ## 筛选速览
 
@@ -20,26 +20,26 @@
 
 ## 能力要点
 
-- 同一代码库提供 TUI 与 Tauri GUI 双界面
-- AI 负载检测：每进程 VRAM、推理/加载/空闲徽标、自动分类
-- 多 GPU 支持与每设备指标叠加图表
-- dofek-ollama 等插件与单二进制发布（TUI 无运行时依赖）
+- TUI 与 Tauri GUI 双界面，单一二进制无运行时依赖
+- AI 工作负载检测：每进程 VRAM 与推理/加载/空闲徽章
+- 多 GPU 每设备指标，NVML 读取 NVIDIA GPU 数据
+- TOML 配置、快照导出与 ollama/docker 等插件
 
 ## 适用场景
 
-- 本地跑 ollama 时监视 VRAM 占用与模型加载状态
-- 开发中查看 CPU/GPU 方差与进程资源消耗
-- 按 AI/DEV/WATCH 分类筛选并批量管理进程
+- 本地运行 ollama 时监控模型加载与 VRAM 占用
+- 开发训练任务时按 CPU/GPU 波动排查负载
+- 按 AI/DEV/WATCH 分类管理并批量结束进程
 
 ## 场景标签
 
- · 领域:系统工具/监控
+ · 领域:系统监控/开发工具
 
 ## 证据(README 行号)
 
-> L22: Most system monitors were designed before LLMs ran locally. They treat GPU as an afterthought and VRAM as a footnot
+> L3: **GUI and Terminal-native, AI-aware system monitor for Windows, Linux, and macOS.**
 > L103: - **AI workload detection** — VRAM per-process, inference/loading/idle badges, auto-classification
-> L105: - **Process watchlist with categories** — AI (●), DEV (■), WATCH (★) with color-coded rows and filter tabs
+> L22: Most system monitors were designed before LLMs ran locally. They treat GPU as an afterthought and VRAM as a footnot
 
 ## 星数曲线
 
@@ -55,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-10-29 · 置信度 high · 依据 README sha `06e2cde25dd4` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-27 · 置信度 high · 依据 README sha `b6ff169aac4c` · [字段定义](../../DATASET.md)*

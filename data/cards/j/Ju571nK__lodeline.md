@@ -2,9 +2,9 @@
 
 ⭐ 17 · Rust · Apache-2.0 · 推送 2026-12-22 · [GitHub](https://github.com/Ju571nK/lodeline) · [官网](https://lodeline.dev) · 个人维护
 
-**扫描 AI 编程 agent 配置并评分暴露风险的安全工具**
+**扫描 AI 编码代理配置并评分安全暴露面的本地工具**
 
-用 Rust 编写的本地配置扫描器，读取 Claude Code、Codex、Cursor、Gemini CLI、Antigravity、Continue.dev、Claude Desktop 等编码 agent 的 sandbox、hooks、MCP、权限与指令文件配置，检测无沙箱、通配 hooks、本地命令 MCP、空 deny 列表、提示注入等问题并输出评分。默认只测量不拦截，拦截为可选。可选 fleet 模式通过 mTLS 汇聚多机事件至中央服务器，供 SIEM 接入与策略下发。作者声明处于 alpha 阶段、单人维护。
+读取 Claude Code、Codex、Cursor、Gemini CLI 等编码代理的配置文件，对 sandbox、hooks、权限、MCP 服务器设置等安全面进行评估并打分（CRITICAL 至 low），检测无沙箱、宽匹配 hook、本地命令 MCP 服务器、空 deny 列表、指令文件中的提示注入等问题。默认只测量不阻断，支持 --fail-on 阈值接入 CI；可选 fleet 模式通过 mTLS 将多机 posture 事件汇总到中央服务器并可输入 SIEM。Rust 编写，Apache-2.0，单人维护，当前为 alpha。
 
 ## 筛选速览
 
@@ -20,16 +20,16 @@
 
 ## 能力要点
 
-- 读取 7 种编码 agent 的配置并输出暴露评分
-- 检测规则覆盖 sandbox/hooks/MCP/权限 deny 列表/提示注入
-- 可选 fleet 模式：mTLS 事件上报、SIEM 接入、签名策略下发
-- lodeline-mcp 让 agent 通过 MCP 读取自身风险评分
+- 单命令扫描并评分代理配置安全面（权限、hooks、sandbox、MCP）
+- 检测 8 类以上具体误配置项（如 broad_matcher、mcp_server_local_command）
+- daemon 监听配置变更并重新评分，每 24 小时复评
+- lodeline-mcp 以 MCP 暴露只读评分，供 AI 客户端读取自身 posture
 
 ## 适用场景
 
-- 在 agent 运行前检查本机编码 agent 配置的暴露面
-- 多机无人值守跑编码 agent 时汇总各主机风险态势
-- 把 agent 配置风险事件接入 SIEM 做监控
+- 在 CI 中用 --fail-on 阈值拦截高风险代理配置合入
+- 多台机器运行编码代理时汇总查看各主机风险
+- 审计克隆仓库中 .claude/settings.json 的命令与插件配置
 
 ## 场景标签
 
@@ -38,8 +38,7 @@
 ## 证据(README 行号)
 
 > L3: **A config scanner for AI coding agents.** Claude Code, Codex, and Cursor can run
-> L49: Across the agents you actually run: **Claude Code, Codex, Cursor, Gemini CLI, Antigravity, Continue.dev, Claude Des
-> L91: `lodeline-mcp` exposes the score over plain MCP, so an AI client can read its own
+> L131: Lodeline is **alpha**, built and maintained by one person. It **measures posture and
 
 ## 星数曲线
 
@@ -55,4 +54,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-10-31 · 置信度 high · 依据 README sha `88ba212513df` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-27 · 置信度 high · 依据 README sha `65dbd03aae9d` · [字段定义](../../DATASET.md)*

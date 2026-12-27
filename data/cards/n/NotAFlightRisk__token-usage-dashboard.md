@@ -2,9 +2,9 @@
 
 ⭐ 17 · TypeScript · MIT · 推送 2026-12-26 · [GitHub](https://github.com/NotAFlightRisk/token-usage-dashboard) · [官网](https://www.npmjs.com/package/token-usage-dashboard) · 个人维护
 
-**为 Claude Code/Codex/OpenCode 用户可视化本地 token 用量与成本**
+**本地读取 AI 编程工具会话记录，展示 token 用量与成本**
 
-读取本地 Claude Code、Codex 与 OpenCode 的会话记录，生成展示历史 token 用量的 Web 仪表盘：包含年度日历热力图、按工具/模型分层的每日总量、fresh input/output/缓存读写拆分、项目与模型归属，以及 Anthropic 和 OpenAI 的 5 小时/7 天窗口。数据在本地处理，统计缓存进 SQLite，成本按公开 API 费率估算。通过 npx 运行，默认监听 localhost:4747，支持 Docker、systemd 服务与源码构建部署。
+读取本地 Claude Code、Codex、OpenCode 的会话转录文件，解析历史 token 用量并生成本地仪表盘：年度日历热力图、按工具/模型分组的每日总量、输入/输出/缓存的拆分、项目与提供商归属、订阅 5 小时与 7 天窗口等。统计缓存于本地 SQLite，成本按公开 API 费率估算，可在设置中覆盖价格。全部处理在本机完成；通过 npx、Docker、systemd 服务或源码运行。
 
 ## 筛选速览
 
@@ -20,20 +20,20 @@
 
 ## 能力要点
 
-- 读取本地 Claude Code/Codex/OpenCode 转录文件，全程本地处理
-- SQLite 缓存保留完整历史，即使原工具已裁剪旧转录
-- 展示 fresh/output/缓存读写 token 拆分与按公开费率的成本估算
-- 新增数据源只需在 src/lib/server/sources/ 添加一个文件
+- 读取 Claude Code / Codex / OpenCode 三种本地转录并聚合历史用量
+- 用量缓存进本地 SQLite，转录被清理后历史仍保留
+- 年度日历热力图与按工具/模型/项目维度的用量拆分
+- 支持 npx、Docker、systemd 服务与源码四种运行方式
 
 ## 适用场景
 
-- 查看自己各 AI 编码工具的历史 token 消耗分布
-- 追踪 Anthropic/OpenAI 订阅的 5 小时与 7 天用量窗口
-- 在原工具清理旧转录后仍保留完整用量历史
+- 查看自己在 Claude Code / Codex 上各项目、各模型的 token 花费分布
+- 转录被工具清理后仍想保留完整历史用量记录
+- 自托管长期跟踪订阅额度窗口的使用情况
 
 ## 场景标签
 
-`LLM 可观测性` · 领域:评测与运维
+`LLM 可观测性` `数据分析` · 领域:效率与自动化
 
 ## 证据(README 行号)
 
@@ -54,4 +54,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-11-18 · 置信度 high · 依据 README sha `3d00c8c526b5` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-27 · 置信度 mid · 依据 README sha `beecbda78b85` · [字段定义](../../DATASET.md)*

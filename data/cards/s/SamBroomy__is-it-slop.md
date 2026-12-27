@@ -2,9 +2,9 @@
 
 ⭐ 18 · Rust · MIT · 推送 2026-12-24 · [GitHub](https://github.com/SamBroomy/is-it-slop) · 个人维护
 
-**检测文本是否为 AI 生成的轻量分类器（Rust 二进制+多语言绑定）**
+**检测 AI 生成文本的 Rust/Python 文本分类器**
 
-基于 TF-IDF 与 token n-gram（tiktoken o200k_base BPE，2-4 gram）特征、线性模型堆叠集成（SGD/逻辑回归/Linear SVC/朴素贝叶斯+元学习器）的 AI 文本检测器，导出为 ONNX 由 Rust 运行时推理。单个约 60MB 二进制内嵌模型产物，无需 GPU、无 Python 运行时；长文档按 150 token 重叠分块加权聚合。在 25+ 数据集约 687K 样本上训练，留出集准确率 95.6%。提供 CLI、Python/Rust 库与 Android AAR 四种接口，跨 macOS/Linux/Windows 平台。
+is-it-slop 是一个检测 AI 生成文本的文本分类器，基于 BPE 分词上的小型卷积网络（ConvLexV2，约 8.7 MB），用 Rust 的 Burn 框架原生运行，无需 Python 运行时与 GPU，GPU 加速为可选。文档被切成 256-token 块，输出校准后的 Human/AI/Mixed/Uncertain 四方判定、各状态 token 占比及对应文本片段。提供 CLI、Rust、Python、Node.js/WASM、Kotlin/JVM/Android 与 C99 多种接口，支持脚本友好的 json/jsonl/tsv 等输出格式与 coding-agent 场景的 agent 输出。短文本（<64 token）判定可信度下降并在输出中警告。
 
 ## 筛选速览
 
@@ -12,33 +12,34 @@
 |---|---|---|
 | AI 角色 | `ai-native` | 本体是模型或模型工具 |
 | 许可风险 | `permissive` | MIT |
-| 部署形态 | `library` | 以包/库形式分发 |
+| 部署形态 | `desktop` | 安装包/桌面程序 |
 | 模型依赖 | — | README 未给出锁定关系 |
-| 硬件要求 | — | 无带数字的原话,不猜 |
+| 硬件要求 | `cpu-ok` | |
 | 安装摩擦 | `medium` | 含编译或系统依赖之一 |
 | 成熟度 | — | 结构信号不足 |
 
 ## 能力要点
 
-- TF-IDF + 4 分类器堆叠集成，ONNX 导出，Rust 多线程推理
-- 150 token 重叠分块处理长文档，加权聚合预测
-- 单个约 60MB 二进制内嵌模型，无需 GPU 与 Python 运行时
-- CLI / Python / Rust / Android AAR 多种接口
+- 单一约 18 MB Rust 二进制内嵌模型，构建与运行时不下载任何内容
+- 可选 GPU 后端：CUDA、ROCm、Metal、wgpu、Vulkan，失败时自动回退 CPU
+- 四种判定（Human/AI/Mixed/Uncertain）与 3-state token 片段标注
+- CLI、Python、Rust、Node/WASM、Kotlin/Android、C99 多语言接口
 
 ## 适用场景
 
-- 判断读到的文章是否疑似 AI 生成
-- 在应用中集成 AI 文本检测（Python/Rust/Android）
-- 对长文档做整体 AI 概率评估
+- 检查一篇文章是否为 AI 生成
+- 批量给文档打 Human/AI 标签并导出 jsonl/tsv
+- 在 coding-agent 工作流中自动读取检测结果
 
 ## 场景标签
 
- · 领域:文本分类/NLP 工具
+ · 领域:机器学习/文本检测
 
 ## 证据(README 行号)
 
-> L13: `is-it-slop` is a small, fast, and accurate text classifier that detects AI-generated text. Using classic ML - TF-I
-> L24: - **Accurate**: 95.6% accuracy on holdout test set (F1 0.958, MCC 0.912)
+> L15: `is-it-slop` is a small, fast, and accurate text classifier that detects AI-generated text. A small convolutional n
+> L17: **No transformers, no Python runtime, and no GPU required. Just a single ~18 MB Rust binary with embedded model art
+> L29: - **Long documents and mixed text**: reads every 256-token chunk, and reports the share of tokens that look AI, hum
 
 ## 星数曲线
 
@@ -54,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-10-30 · 置信度 high · 依据 README sha `824fbd087ae3` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-27 · 置信度 high · 依据 README sha `4dbc4b6447a8` · [字段定义](../../DATASET.md)*

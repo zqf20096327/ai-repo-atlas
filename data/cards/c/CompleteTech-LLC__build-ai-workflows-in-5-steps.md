@@ -2,9 +2,9 @@
 
 ⭐ 17 · Python · MIT · 推送 2026-12-03 · [GitHub](https://github.com/CompleteTech-LLC/build-ai-workflows-in-5-steps) · 组织维护
 
-**教学笔记本：5 步法将目标图+源文档变成可执行 AI 工作流**
+**Jupyter 教程：五步把目标图与源文档转化为可执行 AI 工作流**
 
-CompleteTech LLC 发布的 Jupyter 教学课程（29 个 cell），演示一套五步 AI 工作流设计方法：上下文启动、任务分解、Mermaid 可视化工作流设计、工作流固化（转化为可执行 Python 以跳过后续 AI 调用）。内置示例为从杂乱的合成餐厅财务 PDF 推断出目标仪表盘的转换流程，支持替换用户自己的目标图与源文档。支持 Anthropic/OpenAI/Google 三家 API，自动检测可用密钥，面向零基础到有经验开发者。课程明确不含 prompt 缓存、流式、多 agent 编排与评测。
+一个 provider-agnostic 的教学笔记本，演示可复用的 AI 工作流设计方法：上下文分阶段注入、任务分解、以 Mermaid 渲染工作流、再把工作流结晶为可复用 Python 代码。内置示例以合成餐厅财务 PDF 为源文档、目标评分卡图片为终态，让 AI 推断二者之间的转换工作流。面向零基础到有经验的开发者，需 Python 3.10+ 及 Anthropic/OpenAI/Google 任一 API key，可在 VS Code、JupyterLab 或 Colab 运行。明确不涉及 prompt 缓存、流式、多智能体与评测。
 
 ## 筛选速览
 
@@ -20,25 +20,25 @@ CompleteTech LLC 发布的 Jupyter 教学课程（29 个 cell），演示一套�
 
 ## 能力要点
 
-- 五步法：上下文启动、任务分解、Mermaid 工作流、固化为可执行 Python
-- provider 无关：自动检测 Anthropic/OpenAI/Google 密钥，任选其一
-- 可替换自己的目标图与源文档，工作流整体重定向
-- 教程明确列出不在范围内的话题（缓存、流式、多 agent、评测）
+- 单一 notebook（29 cells）覆盖五步方法教学
+- 工作流结晶为可执行 Python，后续运行可跳过 AI 调用
+- 支持 Anthropic/OpenAI/Google 任一 provider 的 API key
+- 面向零基础开发者的折叠式适配单元与原理侧栏
 
 ## 适用场景
 
-- 零基础学习从目标图+源文档设计 AI 工作流
-- 把杂乱 PDF 转换为可复用的确定性 Python 流程
-- 练习可迁移的 prompt 工程模式
+- 学习 AI 工作流设计与提示模式
+- 把目标图加源文档的流程转为可复用数据流水线
+- 为自有文档重定向内置工作流示例
 
 ## 场景标签
 
-`教程课程` `提示工程` · 领域:Agent 开发
+`教程课程` · 领域:学习与行业
 
 ## 证据(README 行号)
 
-> L26: This repository is a teaching notebook about a repeatable AI workflow design method, not a restaurant-finance produ
-> L28: Watch an AI read the goal image, then the source document, then decompose the transformation into a workflow, rende
+> L8: Type Tutorial
+> L11: **Provider-agnostic Jupyter lesson on context priming, task decomposition and workflow crystallization, from goal i
 
 ## 星数曲线
 
@@ -54,4 +54,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-10-30 · 置信度 high · 依据 README sha `144dc5b0ca04` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-27 · 置信度 high · 依据 README sha `9781eb1e0022` · [字段定义](../../DATASET.md)*

@@ -2,38 +2,38 @@
 
 ⭐ 34 · Python · MIT · 推送 2026-12-25 · [GitHub](https://github.com/microsoft/Employee-Self-Service-Agent-Developer-Kit) · 组织维护
 
-**定制 Microsoft ESS 员工自助 agent 的开发者工具包**
+**为微软 ESS 智能体定制提供示例与工具的套件**
 
-基于 Microsoft Copilot Studio 的员工自助（ESS）agent 的方案、示例与工具 monorepo：在 VS Code 中通过 GitHub Copilot Chat 运行 /setup、/planner 等技能，将员工场景转化为落地计划（系统连接、任务依赖、角色与负责人），并协调定制 agent。定位为示例/学习工具而非受支持的 Microsoft 产品。安装脚本一键装齐 VS Code、Python 3.12、Git、gh CLI、.NET 运行时等依赖；编辑器内定制体验需要 GitHub Copilot 订阅。ess-flightcheck 部分为计划中未交付。
+基于 Microsoft Copilot Studio 的 Employee Self-Service (ESS) agent 开发者套件，以 monorepo 形式提供解决方案、示例与工具。一条命令安装本地工具链（VS Code、Python 3.12、Git、GitHub CLI、.NET、PAC、Copilot 扩展、pip 依赖）并打开 ess-maker-skills；通过 Copilot Chat 的 /setup、/planner 等命令规划 ESS 上线、协调负责人并定制 agent。README 声明仓库仅作示例与学习工具，非受支持的微软产品。Windows/macOS 提供脚本安装，无需管理员权限；编辑器内制作体验需 GitHub Copilot 订阅。
 
 ## 筛选速览
 
 | 维度 | 判定 | 备注 |
 |---|---|---|
-| AI 角色 | `ai-ecosystem` | LLM/agent 周边工具 |
+| AI 角色 | `ai-enhanced` | 去掉 AI 部分产品仍成立 |
 | 许可风险 | `permissive` | MIT |
 | 部署形态 | `None` |  |
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |
 | 安装摩擦 | `low` | 无编译、无系统依赖或容器化 |
-| 成熟度 | — | 结构信号不足 |
+| 成熟度 | `idea` | |
 
 ## 能力要点
 
-- 一条命令安装全部开发环境（Windows PowerShell / macOS bash 脚本）
-- /planner 在 agent 环境存在前即可生成 rollout 计划，草稿本地保存
-- /roles 进行 rollout 角色登记（不授予 Entra/Power Platform 权限）
-- 提供 VS Code 火箭图标的图形化引导视图与 Copilot Chat 命令两种使用方式
+- 一条命令安装本地工具链并打开 ess-maker-skills
+- Copilot Chat 中以 /setup、/planner 命令规划上线与定制 agent
+- 计划草案本地保存，支持角色确认与共享激活
+- README 声明为示例/学习工具，非受支持的微软产品
 
 ## 适用场景
 
-- 规划企业 ESS agent 的分阶段上线方案与职责分工
-- 在 VS Code 中用 Copilot 定制员工自助 agent
-- 校验 ESS 部署的许可、身份与集成配置就绪状态
+- 为员工自助服务场景生成依赖排序的上线计划
+- 在 VS Code 中定制 Microsoft ESS agent
+- 校验 ESS 部署的就绪状态（flightcheck）
 
 ## 场景标签
 
-`Agent 框架` · 领域:Agent 开发
+`Agent 框架` `AI 助手` `教程课程` · 领域:Agent 开发
 
 ## 证据(README 行号)
 
@@ -54,4 +54,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-08 · 置信度 mid · 依据 README sha `65e60c78b260` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-27 · 置信度 high · 依据 README sha `9cdd32beaeb4` · [字段定义](../../DATASET.md)*

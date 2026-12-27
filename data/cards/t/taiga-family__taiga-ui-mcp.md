@@ -2,9 +2,9 @@
 
 ⭐ 17 · TypeScript · Apache-2.0 · 推送 2026-12-24 · [GitHub](https://github.com/taiga-family/taiga-ui-mcp) · [官网](https://www.npmjs.com/package/@taiga-ui/mcp) · 组织维护
 
-**为 AI 助手提供 Taiga UI 组件文档检索的 MCP 服务器**
+**为 AI 助手提供 Taiga UI 文档检索与代码示例的 MCP 服务器**
 
-Taiga UI 家族维护的 Model Context Protocol 服务器，面向使用 Taiga UI（Angular 组件库）的开发者与 AI 编码助手。提供四个 MCP 工具：get_overview 返回导入映射与常见错误等结构化文档头、get_list_components 按模糊过滤列出组件、get_component_example 取回完整组件文档与代码示例、get_migration_guide 提供版本迁移指南。通过 npx @taiga-ui/mcp init 交互式或一行命令写入 VS Code、Cursor、Claude Desktop 等客户端配置，可选 v5/v4 文档版本，无需本地 Angular 安装。
+面向使用 Taiga UI 组件库的开发者的 MCP 服务器：将文档加载到上下文中，提供四个工具——get_overview（导入映射、常见错误清单）、get_list_components（模糊检索组件）、get_component_example（完整代码示例）、get_migration_guide（版本迁移指南）。支持 stdio 与 Streamable HTTP 两种传输模式，init 命令可向 Claude/Cursor/VS Code/Windsurf 等客户端写入配置，HTTP 模式提供健康探针并以非 root 用户运行于 Docker。要求 Node.js 20.10+ 与任一 MCP 客户端。
 
 ## 筛选速览
 
@@ -12,7 +12,7 @@ Taiga UI 家族维护的 Model Context Protocol 服务器，面向使用 Taiga U
 |---|---|---|
 | AI 角色 | `ai-ecosystem` | LLM/agent 周边工具 |
 | 许可风险 | `permissive` | Apache-2.0 |
-| 部署形态 | `library` | 以包/库形式分发 |
+| 部署形态 | `self-host` | docker 或自建部署 |
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |
 | 安装摩擦 | `low` | 无编译、无系统依赖或容器化 |
@@ -20,24 +20,26 @@ Taiga UI 家族维护的 Model Context Protocol 服务器，面向使用 Taiga U
 
 ## 能力要点
 
-- 四个 MCP 工具覆盖概览、组件发现、示例获取与迁移指南
-- 支持 v5 与 v4 文档版本选择，无需本地 Angular 安装
-- npx init/remove 命令自动写入或移除多种 MCP 客户端配置
+- 四个 MCP 工具覆盖文档概览、组件检索、代码示例与迁移指南
+- init/remove 命令管理 6 种客户端的本地配置写入与删除
+- 支持 stdio 与 Streamable HTTP 传输，含 /health、/ready 探针
+- 文档版本可在 v5 与 v4 之间切换，支持自定义 SOURCE_URL
 
 ## 适用场景
 
-- 在 AI 编码助手中检索 Taiga UI 组件文档与 Angular 示例
-- 生成使用 Taiga UI 的 Angular 代码时获取正确导入映射与常见错误提示
-- 查询 Taiga UI 大版本间的迁移指南
+- 在 IDE 中让 AI 助手按 Taiga UI 文档生成组件代码
+- 查询 Taiga UI 大版本升级的迁移步骤与常见问题
+- 远程部署文档服务供多个 AI 客户端接入
 
 ## 场景标签
 
- · 领域:前端开发工具/AI 接入
+`RAG` · 领域:知识与检索
 
 ## 证据(README 行号)
 
 > L8: A Model Context Protocol (MCP) server that provides AI assistants with comprehensive access to
 > L15: - **Four MCP tools**. Get structured overview with `get_overview`, discover with `get_list_components`, fetch examp
+> L82: The server can run as a stateless Streamable HTTP endpoint — useful for remote clients and AI Tools Hub registratio
 
 ## 星数曲线
 
@@ -53,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-10-30 · 置信度 high · 依据 README sha `39dca859f994` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-27 · 置信度 high · 依据 README sha `f16612784203` · [字段定义](../../DATASET.md)*

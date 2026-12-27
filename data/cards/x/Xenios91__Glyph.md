@@ -2,17 +2,17 @@
 
 ⭐ 18 · Python · NOASSERTION · 推送 2026-12-21 · [GitHub](https://github.com/Xenios91/Glyph) · 个人维护
 
-**跨架构二进制函数指纹识别与危险函数扫描平台**
+**面向安全研究者的跨架构 ELF 二进制分析工具**
 
-面向安全研究者的 ELF（32/64 位）二进制分析 Web 平台：通过 Ghidra/PyGhidra 反编译，用 scikit-learn 分类器与 NLP 技术做跨体系结构的函数指纹识别；另提供基于 CWE 目录的危险函数扫描（可选经 OpenAI 兼容端点做 LLM 辅助分析并给出 VULNERABLE/NOT_VULNERABLE 判定）、二进制相似度、代码复用检测、调用图可视化与二进制库管理，经 Web UI 与带 JWT/API key 认证的 REST API 交付。需 Python 3.11+、Ghidra 12.0+，以源码方式克隆安装后用 uvicorn 运行。曾入选 Black Hat Arsenal 2022/2023 与 Defcon Demo Labs。
+Glyph 用 Ghidra 反编译 32/64 位 ELF 二进制，并用机器学习与 NLP 技术做跨架构函数指纹识别。功能包括基于 scikit-learn 的模型训练与函数分类预测、按 CWE 目录的危险函数扫描（可选 LLM 辅助分析、输出结构化 VERDICT）、二进制相似度比较、代码复用检测、调用图可视化与二进制库管理。通过 Web UI 与 JWT/API key 认证的 REST API 提供服务，长任务后台执行。运行需 Python 3.11+ 与 Ghidra 12.0+，从源码安装。
 
 ## 筛选速览
 
 | 维度 | 判定 | 备注 |
 |---|---|---|
-| AI 角色 | `ai-enhanced` | 去掉 AI 部分产品仍成立 |
+| AI 角色 | `ai-native` | 本体是模型或模型工具 |
 | 许可风险 | `none` | NOASSERTION |
-| 部署形态 | `library` | 以包/库形式分发 |
+| 部署形态 | `self-host` | docker 或自建部署 |
 | 模型依赖 | local-ok | 支持本地模型 |
 | 硬件要求 | — | 无带数字的原话,不猜 |
 | 安装摩擦 | `low` | 无编译、无系统依赖或容器化 |
@@ -20,16 +20,17 @@
 
 ## 能力要点
 
-- 跨体系结构函数指纹识别（scikit-learn 训练与预测）
-- 危险函数扫描基于 CWE 目录，可选 LLM 辅助分析输出结构化判定
-- 二进制相似度计算与代码复用检测
-- Web UI 与 JWT/API key 认证的 REST API，后台任务执行长耗时分析
+- 跨架构函数指纹识别（ML/NLP，scikit-learn 分类器）
+- 危险函数扫描与基于调用图的污点分析，可选 LLM 辅助判定
+- 二进制相似度评分与代码复用检测
+- Web UI + REST API（JWT/API key），LLM API key 静态加密存储
 
 ## 适用场景
 
-- 识别 IoT 固件中跨架构复用的恶意或脆弱函数
-- 扫描二进制中的危险 API 使用并获取 LLM 风险评估
-- 通过相似度计算发现恶意软件家族或重打包样本
+- 对 IoT 设固件做跨架构函数识别与逆向分析
+- 扫描二进制中的危险 API 用法并评估可利用性
+- 比对多个样本发现恶意软件家族与重打包样本
+- 通过调用图可视化理解函数间关系
 
 ## 场景标签
 
@@ -38,8 +39,7 @@
 ## 证据(README 行号)
 
 > L5: Glyph decompiles 32- and 64-bit ELF binaries with Ghidra and applies machine learning and natural language processin
-> L8: - **Dangerous function scanning** — detect risky API usage against a curated CWE catalog with severity ratings, plus
-> L21: - LLM-assisted analysis of dangerous function findings via any OpenAI-compatible chat completions endpoint (OpenAI,
+> L7: - **Model training & prediction** — train scikit-learn classifiers on known binaries, then use them to identify and 
 
 ## 星数曲线
 
@@ -55,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-10-29 · 置信度 high · 依据 README sha `51a6511d1826` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-27 · 置信度 mid · 依据 README sha `0980c97c206e` · [字段定义](../../DATASET.md)*

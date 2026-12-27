@@ -2,9 +2,9 @@
 
 ⭐ 17 · Python · Apache-2.0 · 推送 2026-12-20 · [GitHub](https://github.com/crit-labs/crit-hub) · [官网](https://crit-hub.dev) · 组织维护
 
-**按 GPU 与模型组织的定制推理引擎注册表，供查找现成引擎**
+**定制推理引擎的注册表：按 GPU 和模型查找现成引擎**
 
-crit-labs 维护的推理引擎注册表：按目标 GPU 和模型组织条目，每个引擎位于 engines/<owner>/<engine>/，由 card.yaml 生成 README，固定源码 commit、Hugging Face checkpoint（SHA-256）并统一给出六个统计指标（decode、prefill、TTFT、困惑度、KL 散度、上下文）。自带证据、已知限制与贡献者仓库链接；crit 构建的引擎密封源码存放于 crit-engines，外部引擎标记为未审第三方代码。定位是注册表而非排行榜，同一 GPU 和模型可并存多个设计。用户可直接浏览或让 coding agent 按提示词检索并构建运行引擎。
+crit-hub 是一个推理引擎注册表，收录来自个人仓库、fork 与论坛帖的定制推理引擎，按 GPU 与目标模型组织，每个引擎存放在 engines/<owner>/<engine>/ 下，由 card.yaml 渲染 README，固定源码提交与确切 checkpoint，并以统一的六项指标（decode、prefill、首 token 时间、perplexity、KL 散度、上下文）开头，注明证据、已知限制与贡献者仓库。面向需要为特定硬件与 LLM 寻找推理引擎的开发者，也可供 agent 通过 card.yaml 读取。
 
 ## 筛选速览
 
@@ -20,25 +20,25 @@ crit-labs 维护的推理引擎注册表：按目标 GPU 和模型组织条目�
 
 ## 能力要点
 
-- 条目按 GPU 与模型组织，card.yaml 供 agent 读取
-- 统一六项统计指标并固定源码 commit 与 checkpoint SHA-256
-- 区分 crit 密封源码引擎与未审第三方引擎
-- 定位为注册表而非排行榜，多设计可并存
+- 按 GPU 和模型组织的推理引擎注册表，每引擎一张 card.yaml
+- 统一六项指标（decode/prefill/TTFT/perplexity/KL/上下文）与证据声明
+- 每个引擎固定源码 commit 与 SHA-256 checkpoint，标注 crit 构建或第三方未审核
+- card.yaml 以机器可读形式提供，可交给 coding agent 使用
 
 ## 适用场景
 
-- 在搭建前查找适配我这块 GPU 和目标模型的现成推理引擎
-- 基于一个可运行的引擎改-port 到其他 GPU 或相关模型
-- 为 coding agent 提供可机器读取的引擎元数据进行检索构建
+- 为自己的 GPU 与目标模型查找是否已有现成推理引擎
+- 以现有引擎为起点移植到其他 GPU 或适配相近模型
+- 让 coding agent 按提示词自动查找、构建并运行匹配的引擎
 
 ## 场景标签
 
- · 领域:LLM 基础设施/推理引擎注册表
+`推理引擎` · 领域:训练与推理
 
 ## 证据(README 行号)
 
 > L14: **`crit-hub` is a registry of bespoke inference engines, organized by GPU and model,
-> L18: > there is no Hugging Face for inference engines. crit-hub collects them in one place: each
+> L29: > It is a registry, not a scoreboard: several designs can sit side by side for the same GPU
 
 ## 星数曲线
 
@@ -54,4 +54,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-11-18 · 置信度 high · 依据 README sha `e390530abede` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-27 · 置信度 high · 依据 README sha `1107c73c6bae` · [字段定义](../../DATASET.md)*

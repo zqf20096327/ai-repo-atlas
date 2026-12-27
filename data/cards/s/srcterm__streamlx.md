@@ -2,9 +2,9 @@
 
 ⭐ 17 · Python · MIT · 推送 2026-12-25 · [GitHub](https://github.com/srcterm/streamlx) · 个人维护
 
-**在 Apple Silicon 上用 SSD 流式读取运行超大 MoE 模型的推理引擎**
+**Apple Silicon 上 MoE 模型的 SSD 流式推理引擎**
 
-基于 MLX 的 MoE 模型 SSD 流式推理引擎：稠密部分留在内存、路由专家按需从 SSD 读取，向编码 agent 提供超出内存容量的模型检查点服务。机制包括流水线化专家预取、查找式草稿、读取与计算重叠、SSD 上的 prompt 缓存、默认内存上限。输出与原模型逐 token 一致。限制：仅限 Apple Silicon 与 macOS 14+、单请求运行、仅本地检查点目录、流水线解码仅覆盖贪心请求。
+面向 Apple Silicon 的本地推理引擎：将 MoE 检查点的稠密部分留在内存、路由专家按需从 SSD 读取，以提供大于内存的模型服务。默认启动 OpenAI 兼容服务器供编码代理或任意客户端调用，输出与原模型逐 token 一致（validate 命令可校验）。关键机制包括流水线专家预取、查找式草稿、按 rank 驱逐、SSD 提示缓存与内存池限额。限制：macOS 14+、Python 3.11+、一次一个请求、仅本地检查点目录。
 
 ## 筛选速览
 
@@ -20,16 +20,16 @@
 
 ## 能力要点
 
-- 检查点大于内存：343 GB 模型可在 32 GB MacBook 上运行
-- 提供 OpenAI 兼容服务器（localhost:8080/v1）供编码 agent 或客户端接入
-- 查找式草稿：从对话中已有文本草拟并单步校验 token
-- 提供 Python API 与 generate/validate 子命令
+- 专家层驻留 SSD、按需读取，可服务数倍于内存的 MoE 检查点
+- OpenAI 兼容服务器与 Python API 两种使用方式
+- 流水线专家预取与查找草稿；贪心输出不变
+- streamlx validate 验证输出与原模型逐 token 一致
 
 ## 适用场景
 
-- 在内存不足的 MacBook 上为编码 agent 提供大 MoE 模型服务
-- 本地推理超出内存容量的 DeepSeek/Qwen MoE 检查点
-- 测量不同模型在 SSD 流式下的速度与内存数据
+- 在 MacBook 上运行超出内存容量的 MoE 模型给编码代理使用
+- 以 OpenAI 兼容接口向本地客户端提供模型服务
+- 在受限内存下控制 GPU 工作集并复用跨轮提示缓存
 
 ## 场景标签
 
@@ -37,9 +37,8 @@
 
 ## 证据(README 行号)
 
-> L15: That is an OpenAI-compatible server on `http://localhost:8080/v1` for a coding agent or any client. The model is a 
-> L28: - **Stock models and checkpoints.** Only the expert layer is swapped; checkpoints are read in place and the server 
-> L103: - Apple Silicon with macOS 14 or later (MLX's requirement), one request at a time, local checkpoint directories.
+> L3: **A lightweight SSD-streaming engine for mixture-of-experts models on Apple Silicon.** It serves MoE checkpoints sev
+> L13: That is an OpenAI-compatible server on `http://localhost:8080/v1` for a coding agent or any client. The model is a 
 
 ## 星数曲线
 
@@ -55,4 +54,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-11-26 · 置信度 high · 依据 README sha `b833677ea530` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-27 · 置信度 high · 依据 README sha `50669390654f` · [字段定义](../../DATASET.md)*

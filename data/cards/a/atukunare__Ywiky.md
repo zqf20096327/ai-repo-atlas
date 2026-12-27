@@ -2,9 +2,9 @@
 
 ⭐ 20 · Python · MIT · 推送 2026-12-26 · [GitHub](https://github.com/atukunare/Ywiky) · 个人维护
 
-**把聊天中粘贴的文本/链接存为可检索 wiki 的 agent 技能**
+**把聊天中的链接/文本沉淀为可验证、可翻译、可检索的 wiki 知识库，供 agent 复用**
 
-一个以 SKILL.md 为载体的 agent 技能：当用户在聊天中粘贴链接或文本时，按“验证（HTTP 状态/重定向、区分广告）→ 分类 → 翻译/摘要 → 保存为精炼笔记 → 时效项入本地提醒队列”的流程执行，把内容沉淀为 Markdown wiki 知识库供 agent 做 RAG 检索。零外部依赖，仅需 curl 与 Python 标准库，适用于 Claude Code、Codex、Cursor、Hermes 等 agent；另提供可选的 Slack/Discord/Telegram/ntfy 通知与 Grok Bot 社区模板。
+以 Agent Skills 形式发布的知识管理技能：用户在聊天中粘贴链接并说 save，agent 按 SKILL.md 流程验证链接（HTTP 状态/重定向）、分离广告、翻译摘要为目标语言后写入本地 Markdown wiki，时效性条目进入本地提醒队列。零第三方依赖，仅需 curl 与 Python 标准库；提供三种执行模式适配无 shell、仅 URL 抓取、完整 CLI 三类 agent，并支持定时 cron 将 inbox 合并进主题文件供 RAG 检索。
 
 ## 筛选速览
 
@@ -20,16 +20,16 @@
 
 ## 能力要点
 
-- 链接验证、广告过滤、翻译摘要后保存为 wiki 笔记的固定流程
-- 零外部依赖：curl + Python 标准库，无需 pip/npm 安装
-- wiki 作为 RAG 知识通道：pattern 搜索与 knowledge-base-map 快速映射
-- 时效性条目本地提醒队列，可扩展 Slack/Discord/Telegram/ntfy
+- 链接到达即验证（HTTP 状态、重定向）并过滤广告内容
+- 内容翻译/摘要为蒸馏笔记存入结构化 Markdown wiki
+- 本地优先提醒队列，可选接入 Slack/Discord/Telegram/ntfy
+- 三种执行模式适配无 shell / 仅 URL / 完整 CLI 的 agent
 
 ## 适用场景
 
-- 让编码 agent 记住我贴进聊天的链接与资料
-- 团队把零散资料沉淀为可检索的知识库
-- 对带截止日期/风险类条目获得本地提醒
+- 把聊天里随手粘贴的链接自动存档成个人知识库
+- 让多个 agent 通过 wiki 目录与检索共享知识（RAG）
+- 对安全通告、到期事项等时效内容获得本地提醒
 
 ## 场景标签
 
@@ -37,9 +37,9 @@
 
 ## 证据(README 行号)
 
-> L9: > **Ywiky** turns chat-pasted text and links into a **verified, translated, searchable** wiki knowledge base — a per
-> L19: OpenHuman and other big harnesses build entire apps to solve this. This skill solves the *essential* part in ~50KB:
-> L100: ### RAG (agents using the wiki as a knowledge channel)
+> L5: Paste a link into chat, say "save this" — Ywiky verifies it, filters ads, summarizes it in your language, and files 
+> L95: ### RAG (agents using the wiki as a knowledge channel)
+> L101: ## Execution modes — 3 tiers, chosen by access
 
 ## 星数曲线
 
@@ -55,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-18 · 置信度 mid · 依据 README sha `2ed9bb44c36b` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-27 · 置信度 mid · 依据 README sha `a59c646426b6` · [字段定义](../../DATASET.md)*

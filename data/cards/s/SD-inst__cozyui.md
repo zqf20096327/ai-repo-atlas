@@ -1,35 +1,35 @@
 # SD-inst/cozyui
 
-⭐ 18 · TypeScript · MIT · 推送 2026-12-26 · [GitHub](https://github.com/SD-inst/cozyui) · 个人维护
+⭐ 18 · TypeScript · MIT · 推送 2026-12-26 · [GitHub](https://github.com/SD-inst/cozyui) · 个人维护 · 中文 README
 
-**ComfyUI 的前端界面：更简便地生成 AI 图像/视频/音频**
+**为 ComfyUI 提供图像/视频/音频生成的易用前端**
 
-基于 TypeScript/React/MaterialUI 的 ComfyUI 替代前端，界面设计参考 AUTOMATIC1111 Web UI 并支持移动端。支持 T2I/T2V/I2V/V2V、文本转音频、TTS、音乐生成等多种模型（Hunyuan、Wan 2.1、LTX、MiniMax H3、Flux、Qwen Image、SD 等），附 LLM 提示词助手（OpenAI 兼容 API）、历史/预设/会话的浏览器本地存储（IndexedDB）、LoRA 权重合并、VRAM 优化（TeaCache/MultiGPU）。构建需 Yarn 4 并连接运行中的 ComfyUI，提供 NVIDIA-only Docker Compose 方案。明确非目标：不做 ComfyUI 替代品、无插件系统。
+基于 TypeScript/React/MUI 构建的 ComfyUI 前端界面，参考 AUTOMATIC1111 Web UI 设计并适配移动端。支持文生视频、图生视频、文生图、图生图、后期放大、视频插帧/拼接、文生音频、TTS 与音乐生成等多种模式，覆盖 Hunyuan、Wan、LTX、Flux、SD、Qwen Image 等模型。通过配置指向 ComfyUI API 地址工作（需开启 CORS 头），历史记录、预设与会话保存在浏览器 IndexedDB 中；Docker 方式同时部署 ComfyUI 与 CozyUI。不含插件系统，作者按自身服务需求扩展。
 
 ## 筛选速览
 
 | 维度 | 判定 | 备注 |
 |---|---|---|
-| AI 角色 | `ai-ecosystem` | LLM/agent 周边工具 |
+| AI 角色 | `ai-native` | 本体是模型或模型工具 |
 | 许可风险 | `permissive` | MIT |
 | 部署形态 | `self-host` | docker 或自建部署 |
-| 模型依赖 | — | README 未给出锁定关系 |
+| 模型依赖 | local-ok | 支持本地模型 |
 | 硬件要求 | — | 无带数字的原话,不猜 |
 | 安装摩擦 | `low` | 无编译、无系统依赖或容器化 |
 | 成熟度 | — | 结构信号不足 |
 
 ## 能力要点
 
-- 支持 T2I/T2V/I2V/V2V/T2A/TTS/音乐等多类生成模式与众多模型
-- LLM 提示词助手：OpenAI 兼容 API、视觉输入、会话持久化
-- 历史/预设/会话存储于浏览器 IndexedDB，支持导入导出
-- Docker Compose 一键部署 ComfyUI+CozyUI（NVIDIA）
+- 覆盖 T2V/I2V/T2I/I2I/T2A/TTS/音乐等多类生成模式及多种模型
+- 浏览器本地历史、预设与会话管理（IndexedDB），支持导入导出与对比
+- 可选 OpenAI 兼容 LLM 提示词助手，带视觉与音频输入
+- Docker 一键部署 ComfyUI+CozyUI（NVIDIA）
 
 ## 适用场景
 
-- 想要比 ComfyUI 原生界面更简便的生成界面
-- 在手机或平板上进行文生图/文生视频操作
-- 管理生成历史、对比两次生成结果的差异
+- 在浏览器（含手机）中通过 ComfyUI 生成图像、视频与音频
+- 管理本地生成历史并对比不同参数的结果
+- 用参考图/音素材制作可复用的风格或角色参考并套用到生成任务
 
 ## 场景标签
 
@@ -38,7 +38,8 @@
 ## 证据(README 行号)
 
 > L3: This is a yet another frontend for ComfyUI to make it actually not so painful to use. It's designed after AUTOMATIC1
-> L114: - ComfyUI replacement
+> L47:  - T2A (Text-to-Audio)
+> L127: Make sure you have Yarn 4 installed (not classic). Change `conf/config.json`, find the `api` parameter at the very
 
 ## 星数曲线
 
@@ -54,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-10-30 · 置信度 high · 依据 README sha `97e1925f948a` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-27 · 置信度 high · 依据 README sha `aea0892c5284` · [字段定义](../../DATASET.md)*

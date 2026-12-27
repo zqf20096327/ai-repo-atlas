@@ -2,9 +2,9 @@
 
 ⭐ 17 · Python · MIT · 推送 2026-12-13 · [GitHub](https://github.com/JayRHa/agent-skills) · 个人维护
 
-**面向编码 agent 的技能合集：74 个 SKILL.md 即插即用包**
+**面向编码 agent 的 75 个技能文件夹合集库**
 
-社区维护的 Agent Skills 集合，共 74 个技能、10 个类别、460 个文件。每个技能是含 SKILL.md（指令+使用时机）及参考、可运行脚本、示例与模板的自包含文件夹，覆盖代码审查、Terraform、威胁建模、SQL 优化、技术写作、OKR 等场景。兼容 Claude Code、Claude 应用、Codex、Gemini CLI、Cursor 等 agent，按描述自动发现、用到时才加载。通过 git clone 后复制技能目录安装。
+以开源标准组织的 Agent Skills 收藏，共 75 个技能、10 个类别、461 个文件。每个技能是仓库根目录下的独立文件夹，含 SKILL.md（说明与适用时机）以及参考文档、可运行脚本、示例和模板。兼容的 agent（Claude Code、Claude 应用、Codex、Gemini CLI、Cursor 等）按描述自动发现技能、仅在使用时加载完整内容。覆盖工程、云与 DevOps、数据与 ML、写作沟通等类别，提供 git clone 安装与目录生成脚本。
 
 ## 筛选速览
 
@@ -20,25 +20,26 @@
 
 ## 能力要点
 
-- 74 个技能按 10 个类别组织，自包含文件夹形式
-- 兼容 Claude Code、Codex、Gemini CLI、Cursor 等 agent 自动发现加载
-- 每个技能含指令、参考、可运行脚本、示例与模板
+- 75 个技能按工程/DevOps/数据与 ML/写作等 10 类组织
+- 每个技能为含 SKILL.md、脚本、示例与模板的自包含文件夹
+- 兼容 Claude Code、Codex、Gemini CLI、Cursor 等多种 agent 的自动发现机制
+- 提供 Copilot 相关工具包（15 个技能）与 Prompt Optimizer 目录
 
 ## 适用场景
 
-- 为编码 agent 增加代码审查、单元测试编写等工程能力
-- 为 agent 配置 DevOps、数据处理、写作等场景技能
-- 浏览目录挑选技能复制到自己的 .claude/skills/ 目录
+- 给 Claude Code 添加代码审查、单元测试编写等技能
+- 复用技能文件夹到自己的 .claude/skills/ 目录
+- 为 agent 查找 RAG 管道设计、提示工程等现成技能
 
 ## 场景标签
 
-`精选清单` `提示工程` · 领域:Agent 开发
+`提示工程` `代码审查` `RAG` `精选清单` · 领域:Agent 开发
 
 ## 证据(README 行号)
 
-> L16: A collection of Agent Skills with instructions, scripts, references and examples for coding agents.
-> L20: `74 Skills` · `10 Categories` · `460 Files` · `Open Standard` · `Community Maintained`
-> L22: This repository is a growing library of Agent Skills. Each skill is a self-contained folder with a `SKILL.md` (inst
+> L10: # Agent Skills
+> L22: `75 Skills` · `10 Categories` · `461 Files` · `Open Standard` · `Community Maintained`
+> L24: This repository is a growing library of Agent Skills. Each skill is a self-contained folder with a `SKILL.md` (inst
 
 ## 星数曲线
 
@@ -54,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-11-01 · 置信度 mid · 依据 README sha `a5fbce05aa55` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-27 · 置信度 mid · 依据 README sha `a9210032f934` · [字段定义](../../DATASET.md)*

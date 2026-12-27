@@ -1,10 +1,10 @@
 # anak1n-twelf/rune-signal
 
-⭐ 17 · JavaScript · MIT · 推送 2026-12-26 · [GitHub](https://github.com/anak1n-twelf/rune-signal) · 个人维护
+⭐ 17 · JavaScript · MIT · 推送 2026-12-26 · [GitHub](https://github.com/anak1n-twelf/rune-signal) · 个人维护 · 中文 README
 
-**OpenCode Rune 插件：在首页与新会话页展示用量、节奏与点阵动效**
+**OpenCode Rune 插件：会话活动与用量一览及动态点阵背景**
 
-Signal 是 OpenCode Rune 宿主应用的插件，在 Home 会话列表上方与新会话输入框下方两个槽位渲染信息块：当日 token、会话数、花费、连续天数、14 天活动条、22 种可选组件与 3 种主题，外加每帧重绘的点阵背景动效。数据全部来自应用已有的会话与模型记录及本地 OpenCode 服务器，不存储新数据、不联网。以文件夹拷贝方式安装，要求 Windows 或 Linux、Rune 1.13+。
+面向 OpenCode Rune 的 GUI 插件，在 Home 与 New session 两个屏幕插槽渲染信息块与动态点阵字段：展示当日 tokens/会话数/花费、14 天活动条、连续天数、22 种可自选小组件与多种主题。数据仅读取所在 OpenCode 服务器已有的会话与模型信息（合同 1.22），不新增存储、不经自有服务器。安装依赖 OpenCode Rune 1.22+，仅支持 Windows 与 Linux，无构建步骤，可选 zip 手动安装。
 
 ## 筛选速览
 
@@ -20,26 +20,26 @@ Signal 是 OpenCode Rune 宿主应用的插件，在 Home 会话列表上方与�
 
 ## 能力要点
 
-- home.main 与 new-session.composer.after 两个屏幕槽位，不新增标签页
-- 22 种组件、6 个槽位、3 种主题（Ink/Aurora/Lava lamp）
-- 16 种点阵背景动效，会话思考时加速、系统要求减少动效时冻结
-- 仅使用官方 API，无网络请求，配置存于 Rune 插件商店
+- 两个屏幕插槽（home.main / new-session.composer.after），不新增标签页
+- 22 种小组件与 6 个插槽，含 tokens、花费、时段节奏、Go 限额等
+- 十余种动画背景字段，会话运行时加快、支持 reduced-motion 冻结
+- 仅读取 OpenCode 服务器已有数据，无自有服务器与新存储
 
 ## 适用场景
 
-- 在 Rune 首页一屏查看当日 token 消耗、会话数与花费
-- 通过 14 天活动条观察自己的使用节奏与活跃时段
-- 为新会话页添加跟随会话状态的装饰性背景动效
+- 在 OpenCode Home 屏一眼查看当日 token 用量与花费
+- 为新建会话界面添加随会话活动变化的动态背景
+- 追踪 14 天使用节奏与连续使用天数
 
 ## 场景标签
 
- · 领域:开发者工具/插件
+ · 领域:开发工具/IDE插件
 
 ## 证据(README 行号)
 
 > L16: Signal is a quiet layer over the two screens you open most. It reads the sessions and models the app already
-> L21: - **Two slots.** `home.main` and `new-session.composer.after`; the rest of the shell is untouched.
-> L24: - **Official APIs only.** Sessions, Models, Server (local only), `Images.CreateSurface` and the plugin Store (contr
+> L22: - **No new stored data.** Counts and costs come from the sessions and models the app already has, and the Go limits
+> L97: Requires **OpenCode Rune 1.22 or newer** (contract `1.22`) on **Windows or Linux**. With `#main`, OpenCode Desktop
 
 ## 星数曲线
 
@@ -55,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-06 · 置信度 high · 依据 README sha `4dddb283e54f` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-27 · 置信度 high · 依据 README sha `f362f598e95c` · [字段定义](../../DATASET.md)*

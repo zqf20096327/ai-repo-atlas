@@ -2,9 +2,9 @@
 
 ⭐ 17 · Python · 推送 2026-12-26 · [GitHub](https://github.com/ylzz1997/crabcode) · 个人维护 · 中文 README
 
-**终端 AI 编程助手：兼容 Claude Code Agent/Skills 的 Python 实现**
+**终端里的 Python AI 编码助手，前后端分离，兼容 Claude Code**
 
-用 Python 重写的终端 AI coding assistant，前后端分离架构：crabcode-core 引擎处理 API 调用、工具执行、会话管理与 MCP 集成，crabcode-cli 提供 rich/prompt_toolkit 交互 REPL。可选组件包括 USearch 向量索引的语义代码搜索、多协议（HTTP/gRPC/WebSocket/SSE）网关服务。功能含会话 fork/恢复、持久化目标与 token 预算、后台任务与定时任务、多 agent 团队协作、文件快照 checkpoint 回滚，以及 Queue/Steer 两种运行中追问模式。支持多 API 提供商。
+终端 AI 编码助手，采用前后端分离架构：crabcode-core 引擎负责 API 调用、工具执行、提示词构建、会话管理与 MCP 集成，暴露纯异步事件流接口；crabcode-cli 提供基于 rich + prompt_toolkit 的交互式 REPL。可选组件包括语义代码检索（USearch 向量索引）与多协议网关（REST/SSE/WebSocket/gRPC），可将核心引擎作为网络服务供 VSCode 扩展、Web UI 等客户端接入。提供会话分叉、持久目标、队列/转向式追问、检查点回滚、子代理与团队协作、定时任务等机制，通过 pip 安装，需配置 API key。
 
 ## 筛选速览
 
@@ -13,34 +13,33 @@
 | AI 角色 | `ai-native` | 本体是模型或模型工具 |
 | 许可风险 | `none` | — |
 | 部署形态 | `library` | 以包/库形式分发 |
-| 模型依赖 | local-ok | 支持本地模型 |
+| 模型依赖 | locked-api |  |
 | 硬件要求 | — | 无带数字的原话,不猜 |
 | 安装摩擦 | `low` | 无编译、无系统依赖或容器化 |
 | 成熟度 | — | 结构信号不足 |
 
 ## 能力要点
 
-- crabcode-core/cli/search/gateway 四模块前后端分离架构
-- 多协议网关（REST/SSE/WebSocket/gRPC）支持 VSCode 扩展与 Web UI 集成
-- 会话 fork、搜索、导出与快照 checkpoint 回滚
-- 多 agent 团队任务板与跨团队消息机制
-- 运行中追问支持 Queue（FIFO）与 Steer（安全边界插入）两种模式
+- core/cli/search/gateway 四模块分离，core 暴露纯异步事件流接口
+- 可选网关以 HTTP/gRPC/WebSocket 暴露服务，支持 password/publickey/mixed 认证
+- 队列与转向两种追问模式、/goal 持久目标、/fork 会话分叉
+- 快照检查点回滚、子代理与多代理团队协作、cron/间隔定时任务
 
 ## 适用场景
 
-- 在终端中用自然语言驱动 AI 修改与理解代码库
-- 通过网关将 coding agent 作为网络服务接入 VSCode 扩展或 Web UI
-- 跨会话维护可度量的目标并跟踪 token 预算
+- 在终端里通过对话让 AI 代理读写代码并执行工具
+- 将编码代理作为后端服务接入 VSCode 扩展或 Web UI
+- 长任务中用持久目标、计划与检查点管理多轮会话
+- 用语义检索在大型代码库中做自然语言代码查找
 
 ## 场景标签
 
-`编码 Agent` `多智能体` · 领域:Agent 开发
+`编码 Agent` `Agent 框架` `语义搜索` · 领域:Agent 开发
 
 ## 证据(README 行号)
 
-> L5: AI coding assistant in the terminal — a Python reimplementation with a clean, frontend-backend separated architectur
-> L11: - **crabcode-core**: The engine. Handles API calls, tool execution, prompt construction, session management, and MC
-> L113: CrabCode can run as a multi-protocol network service, enabling integration with VSCode extensions, web UIs, and ot
+> L7: AI coding assistant in the terminal — a Python reimplementation with a clean, frontend-backend separated architectur
+> L13: - **crabcode-core**: The engine. Handles API calls, tool execution, prompt construction, session management, and MC
 
 ## 星数曲线
 
@@ -56,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-10-29 · 置信度 high · 依据 README sha `5684a869f6cd` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-27 · 置信度 high · 依据 README sha `7e879d096d48` · [字段定义](../../DATASET.md)*

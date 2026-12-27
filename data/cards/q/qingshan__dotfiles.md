@@ -2,9 +2,9 @@
 
 ⭐ 16 · Shell · MIT · 推送 2026-12-22 · [GitHub](https://github.com/qingshan/dotfiles) · 个人维护
 
-**macOS/Linux 开发环境 dotfiles：终端、Shell、编辑器与 AI CLI 配置**
+**macOS/Linux 开发环境 dotfiles 配置仓库，含 AI CLI 工具安装**
 
-个人开发环境配置仓库，通过 make 一键安装 vim、fish、tmux、herdr 等配置，覆盖 macOS 与 Linux 桌面、开发环境、服务器与容器场景。语言工具链含 Rust/Python/Java/Node/Go，桌面统一在 macOS 与 Omarchy 间使用相同快捷键。AI 部分：make ai 命令安装 Claude Code、GitHub Copilot、OpenAI Codex 等 AI CLI 工具，herdr 集成在 ghostty 中作为 AI agent 终端；去掉 AI 部分其余配置仍完整可用。
+作者个人 dotfiles 仓库，通过 git clone 加 make 命令在 macOS 和 Linux 上部署开发环境。覆盖桌面（macOS、Omarchy/Hyprland）、多语言开发环境（Rust/Python/Java/Node/Go，经 mise/uv 管理）、三种 shell（bash/zsh/fish）、终端（alacritty/rex/tmux）、SSH、容器工具与笔记工具（zk/Obsidian）。AI 部分为 `make ai` 安装 Claude Code、GitHub Copilot、OpenAI Codex、Grok Build、Muse Code 五个 CLI 工具，rex 作为 AI agent 终端使用。Linux 下可用 Docker 构建 Debian 镜像测试。
 
 ## 筛选速览
 
@@ -13,32 +13,33 @@
 | AI 角色 | `ai-enhanced` | 去掉 AI 部分产品仍成立 |
 | 许可风险 | `permissive` | MIT |
 | 部署形态 | `None` |  |
-| 模型依赖 | locked-api |  |
+| 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |
 | 安装摩擦 | `low` | 无编译、无系统依赖或容器化 |
 | 成熟度 | — | 结构信号不足 |
 
 ## 能力要点
 
-- make / make desktop / make ai 分层安装，覆盖桌面到容器场景
-- herdr 集成 ghostty 作为 AI agent 终端
-- fish 集成 starship/fzf/zoxide 等 CLI 工具链
-- 支持 Docker / Apple Container 环境下测试
+- 一条 make 命令部署 macOS/Linux 开发环境
+- make ai 安装五个 AI 编码 CLI 工具
+- rex 终端可作 AI agent 终端与快速终端
+- 支持服务器/VM/容器等多种用途场景
 
 ## 适用场景
 
-- 快速在新机器上复现统一开发环境
-- macOS 与 Linux 桌面间保持一致快捷键与工具链
-- 安装并配置常用 AI CLI 编码工具
+- 在新的 macOS 或 Linux 机器上快速搭建个人开发环境
+- 统一配置 fish/zsh/tmux/alacritty 等终端工具链
+- 一键安装常用的 AI 编码 CLI 工具
+- 在 Docker 容器中验证 dotfiles 配置
 
 ## 场景标签
 
- · 领域:开发者工具/系统配置
+ · 领域:开发工具/环境配置
 
 ## 证据(README 行号)
 
 > L21: For AI CLI tools, run:
-> L123: - Claude Code
+> L110: - rex works as AI agent terminal.
 
 ## 星数曲线
 
@@ -54,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-10-30 · 置信度 high · 依据 README sha `818feafc06df` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-27 · 置信度 high · 依据 README sha `a182d0903cbb` · [字段定义](../../DATASET.md)*

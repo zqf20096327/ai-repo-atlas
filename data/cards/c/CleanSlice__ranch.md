@@ -2,9 +2,9 @@
 
 ⭐ 17 · TypeScript · Apache-2.0 · 推送 2026-12-24 · [GitHub](https://github.com/CleanSlice/ranch) · [官网](https://ranch.cleanslice.org) · 组织维护
 
-**在自有 Kubernetes 上部署并管控产品 AI agent 的自托管平台**
+**自托管 Kubernetes 平台：为产品部署并管控 AI agent**
 
-将 agent 以 pod 形式运行在 Kubernetes 上：用模板描述 agent、按需启动多个实例，从同一控制台对话与查看其步骤与来源。管理面板管理 LLM key、技能、MCP 服务器、知识库、评测与用量计费；支持 A2A 代理委托、script 标签嵌入网站、Telegram bot 与 HTTP 端点接入。API 基于 NestJS/Prisma 与 PostgreSQL，用 Argo Workflows 启动 pod，文件与密钥存于 S3 兼容存储；知识栈包含 Ollama 与 LightRAG。面向想把 agent 放进自己产品、自有服务器与密钥的产品团队、运维与开发者。
+将 AI agent 以 pod 形式运行在用户自己的 Kubernetes 集群上：以模板描述 agent、按需启动多个实例，每个 agent 持有各自的工具、文件、密钥与知识库。提供面向使用者的聊天控制台、面向运维的管理面板（LLM 密钥、MCP 服务器、评估、用量与成本），并支持 A2A 互连、Telegram/HTTP/脚本标签等外部接入。技术栈为 NestJS API + Nuxt 前端，经 Argo Workflows 启动 agent pod，数据存 PostgreSQL，文件存 S3 兼容存储。
 
 ## 筛选速览
 
@@ -20,26 +20,26 @@
 
 ## 能力要点
 
-- Agent 以 Kubernetes pod 运行，可启停、设 CPU/内存配额并查看实时状态
-- A2A 协议让 agent 之间委托提问，聊天中展示被询问的 peer 及原因
-- 面向产品的接入方式：script 标签、Telegram bot、HTTP 同步端点与分享链接
-- 内置 Rancher agent，通过对话为其创建其他 agent
+- agent 以 Kubernetes pod 运行，可单独设置 CPU/内存并查看实时状态
+- 管理面板集中管理 LLM 密钥、技能、MCP 服务器、评估与成本计量
+- A2A 协议连接 peer agent，实现跨 agent 问题委派
+- 提供 Chrome 扩展，将浏览器登录会话交给 agent 使用
 
 ## 适用场景
 
-- 在自有服务器上为产品接入客服或问答 agent
-- 运维统一查看每个 agent 的行为、用量与成本
-- 通过 HTTP API 或嵌入式聊天组件把 agent 集成到自有站点
+- 在自有服务器上为产品嵌入 AI agent 聊天能力
+- 统一查看每个 agent 的行为、成本与访问权限
+- 通过公开链接分享单个 agent 对话
 
 ## 场景标签
 
-`聊天机器人` `RAG` `模型评测` · 领域:对话与助手
+`聊天机器人` `Agent 框架` · 领域:Agent 开发
 
 ## 证据(README 行号)
 
 > L7: Ranch runs AI agents as pods on Kubernetes. You describe an agent once as a template, start as many as you need, and
-> L35: - **Agents as pods.** Start, stop and restart them, set CPU and memory per agent, watch their status live.
 > L37: - **An admin panel for operators.** LLM keys, skills, MCP servers, knowledge bases, evaluations, usage and cost per
+> L160: The API is the only thing people and other systems talk to. It keeps agents, templates and chats in PostgreSQL, as
 
 ## 星数曲线
 
@@ -55,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-22 · 置信度 high · 依据 README sha `9af949680bf6` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-27 · 置信度 high · 依据 README sha `5d8177ef9c85` · [字段定义](../../DATASET.md)*

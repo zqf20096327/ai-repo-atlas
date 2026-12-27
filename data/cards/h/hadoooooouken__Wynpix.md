@@ -1,10 +1,10 @@
 # hadoooooouken/Wynpix
 
-⭐ 17 · C++ · GPL-3.0 · 推送 2026-12-24 · [GitHub](https://github.com/hadoooooouken/Wynpix) · [官网](https://github.com/hadoooooouken/wynpix/releases/latest) · 个人维护 · 中文 README
+⭐ 17 · C++ · GPL-3.0 · 推送 2026-12-24 · [GitHub](https://github.com/hadoooooouken/Wynpix) · [官网](https://github.com/hadoooooouken/wynpix/releases/latest) · 个人维护
 
-**Windows 用户的快速 GPU 加速图片查看器，含实时 AI 放大**
+**Windows GPU 加速图像查看器，含 AI 放大**
 
-面向 Windows 的 C++/Qt 图片查看器，主打速度与现代格式：所有查看器缩放滤镜运行于 GPU（Qt Quick，Direct3D 11/12/Vulkan），原生支持 AVIF、JXL、HEIC、PSD、相机 RAW、EXR 等格式。集成 upscayl-ncnn（NCNN/Vulkan 与 RealESRGAN）实现实时 AI 放大，仅放大可见视口以节省 VRAM，支持在 models/ 目录添加自定义模型；另提供 HDR 色调映射、360° 全景视图、批量转换器、Explorer 缩略图扩展、ComfyUI 工作流参数解析与 9 种语言界面。通过发布版二进制下载安装，另提供面向旧机型的 SSE2 构建。
+面向 Windows 的图像查看器与资源管理器缩略图扩展：GPU 渲染多种缩放滤镜（MKS2021/FidelityFX CAS 等）、实时色彩调整、HDR 色调映射、360° 全景查看、多线程批量转换，原生支持 AVIF/JXL/HEIC/PSD/RAW/EXR 等格式。AI 部分为集成 upscayl-ncnn（NCNN/Vulkan 与 RealESRGAN）的实时放大，仅放大可见视口以节省显存，支持放入 models/ 目录的自定义模型。提供二进制下载安装。
 
 ## 筛选速览
 
@@ -20,17 +20,17 @@
 
 ## 能力要点
 
-- 实时 AI 放大（upscayl-ncnn，NCNN/Vulkan & RealESRGAN），支持自定义模型
-- 原生支持 AVIF、JXL、HEIC、PSD、RAW、EXR 等现代格式
-- Windows Explorer 64 位缩略图 shell 扩展
-- 批量转换器、HDR 色调映射与 360° 全景视图
+- 集成 upscayl-ncnn（NCNN/Vulkan & RealESRGAN）实时 AI 放大，仅处理可见视口
+- 原生支持 AVIF/HEIC/JXL/PSD/RAW/EXR 等现代格式，附 Explorer 缩略图扩展
+- 解析 ComfyUI PNG 的 KSampler 生成参数并以结构化视图展示
+- HDR 色调映射（ACES/Hable 等）与 360° 球面全景查看
 
 ## 适用场景
 
-- 在 Windows 上查看 AVIF/HEIC/RAW 等系统不支持的图片格式
-- 实时 AI 放大图片细节
-- 查看 ComfyUI 生成图片的模型、采样器、提示词等参数
-- 批量转换、缩放或 AI 放大多张图片
+- 浏览查看 AVIF/JXL/RAW 等格式的图片
+- 批量转换、缩放和 AI 放大图片
+- 查看 ComfyUI 生成图片的完整生成参数
+- 在 Windows 资源管理器中预览不被原生支持的格式
 
 ## 场景标签
 
@@ -40,7 +40,7 @@
 
 > L13:  A fast, Windows-optimized image viewer built for speed, visual fidelity, and modern formats.
 > L27: * **Real-Time AI Upscaling (Upscayl)**: Real-time AI image upscaling powered by **upscayl-ncnn (NCNN/Vulkan & RealE
-> L39: * **Windows Explorer Thumbnail Extension**: 64-bit shell extension (`wynpixshellex.dll`, `IThumbnailProvider`) prov
+> L203: Wynpix integrates **upscayl-ncnn** (NCNN/Vulkan & RealESRGAN) for real-time AI image upscaling:
 
 ## 星数曲线
 
@@ -56,4 +56,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-11-18 · 置信度 high · 依据 README sha `556e0e7ab722` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-27 · 置信度 high · 依据 README sha `fad45bfa93d4` · [字段定义](../../DATASET.md)*

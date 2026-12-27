@@ -2,9 +2,9 @@
 
 ⭐ 17 · TypeScript · MIT · 推送 2026-12-23 · [GitHub](https://github.com/ruloCode/hermes-os) · 个人维护
 
-**本地优先的个人 AI 操作系统：语音、Agent 执行与会议助手**
+**西语界面的本地优先个人 AI 操作系统，基于 Claude Agent SDK**
 
-面向个人用户的本地优先 AI 操作系统（西班牙语 UI/文档，代码英文）：基于 Claude Agent SDK 在本机运行执行型 Agent，通过 Claude Code 订阅 OAuth 登录而非 API key；提供实时语音（ElevenLabs WebRTC）、pgvector/Supabase 持久记忆、直播会议转写与 Copilot、Linear 任务、内容制作流水线、MediaPipe 手势控制，以及 3D『Agent 办公室』可视化视图。需 Node 22+/pnpm 10+、Supabase 项目；系统级功能（手势、灯光等）仅 macOS，其他系统自动停用。以 monorepo 源码方式安装，MIT 许可，作者声明为个人项目。
+本地运行的个人 AI 操作系统：浏览器 dashboard（端口 31415）+ 本地 agent 服务（Hono，端口 8650）。执行 agent 通过 Claude Agent SDK 调用 Claude Code CLI，凭据来自用户的 Claude 订阅登录而非 API key。功能包括实时语音（ElevenLabs）、pgvector 统一知识检索、会议转录与直播 copilot、Linear 任务执行、内容生产 pipeline，以及 macOS 手势/灯光等系统控制。要求 macOS（推荐）、Node 22+、pnpm 10+、已登录的 Claude Code 和一个 Supabase 项目；语音、会议、Linear 等为可选集成，缺 key 时对应面板降级关闭。
 
 ## 筛选速览
 
@@ -20,26 +20,27 @@
 
 ## 能力要点
 
-- Claude Agent SDK 执行 Agent，使用 Claude Code 订阅 OAuth 登录（无需 API key）
-- 3D Agent 办公室：展示 loop 轨迹、tools 权限与完整 system prompt
-- 实时会议转写（说话人分离）+ 约 2 秒响应 Copilot，产出推送 Linear
-- pgvector 统一知识检索：记忆、会议、执行记录与 Obsidian vault
+- 经 Claude Agent SDK 运行本地执行 agent，使用 Claude Code 订阅登录、无需 API key
+- pgvector 统一检索记忆、会议、执行记录、对话与 Obsidian vault
+- 实时语音（ElevenLabs WebRTC）与英语学习陪练 agent
+- 3D「Oficina」界面可视化每个 agent 会话的完整执行轨迹
 
 ## 适用场景
 
-- 用语音与本机运行的 Agent 对话并让其执行任务
-- 整理会议要点并自动生成 Linear 任务
-- 个人知识（笔记、记忆、对话）统一检索与持久记忆
+- 在本地跑一个订阅制执行 agent 管理任务与日程
+- 会议实时转录并自动生成摘要与 Linear 行动项
+- 把 Obsidian vault 与对话记忆合并成可检索知识库
+- 按阶段 pipeline 制作内容并生成提词与剪辑
 
 ## 场景标签
 
-`AI 助手` `语音 Agent` `知识库管理` `语音识别` · 领域:对话与助手
+`AI 助手` `语音 Agent` `知识库管理` · 领域:对话与助手
 
 ## 证据(README 行号)
 
 > L10: Sistema operativo de IA personal, **local-first** y en español: un dashboard estilo "AGENTIC OS" con voz en tiempo 
-> L50: Hermes → @anthropic-ai/claude-agent-sdk → query() → spawnea el CLI `claude`
-> L120: - **Voz en tiempo real** (ElevenLabs): client tools en el browser → agente local, sin túnel. Segundo agente "tutor
+> L139: Hermes → @anthropic-ai/claude-agent-sdk → query() → spawnea el CLI `claude`
+> L212: - **Reuniones**: ingest de grabaciones (resumen + accionables → Linear) y **junta EN VIVO** con transcripción diar
 
 ## 星数曲线
 
@@ -55,4 +56,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-10-30 · 置信度 mid · 依据 README sha `1fa525d84aec` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-27 · 置信度 mid · 依据 README sha `59bf6f290eab` · [字段定义](../../DATASET.md)*

@@ -2,17 +2,17 @@
 
 ⭐ 18 · Python · NOASSERTION · 推送 2026-11-18 · [GitHub](https://github.com/Hsuant/TaiChu) · [官网](https://blog.devnest.top) · 个人维护 · 中文 README
 
-**从零训练 Decoder-Only Transformer 与 BPE 分词器的全流程工程**
+**从Tokenizer到预训练的小语言模型全流程训练工程**
 
-面向学习与构建场景的 LLM 训练工程：不依赖预训练模型，从零实现 BPE 分词器训练、Decoder-Only Transformer（MHA/GQA、RoPE、SwiGLU、RMSNorm、可选 MoE）、预训练与分布式训练（DDP、混合精度、梯度累积），模型规模 50M~1B+ 通过 YAML 配置切换。基于 HuggingFace tokenizers/datasets，提供单元测试与 SwanLab 训练监控（可选）。Agent 扩展（Tool Use/ReAct）处于规划阶段，SFT 进行中。许可证 CC BY-NC 4.0 禁止商用。
+TaiChu（太初）是一个开源小语言模型工程项目，面向研究、教学与工程验证，不封装现成大模型 API，将 Byte-level BPE Tokenizer、Decoder-only Transformer、数据清洗去重、Parquet 存储、预训练、检查点恢复、评估与推理逐一拆开实现。提供 80M/150M/190M 三档 Dense 配置，当前完成 80M 一次公开预训练实验与可恢复的 SFT 训练路径，尚无经过验证的 SFT 公开权重，DPO、RLHF 与 Agent 训练未实现，亦无下游 Benchmark 结果。从源码克隆安装，需 Python 3.10+ 与 PyTorch。
 
 ## 筛选速览
 
 | 维度 | 判定 | 备注 |
 |---|---|---|
-| AI 角色 | `ai-ecosystem` | LLM/agent 周边工具 |
+| AI 角色 | `ai-native` | 本体是模型或模型工具 |
 | 许可风险 | `none` | NOASSERTION |
-| 部署形态 | `library` | 以包/库形式分发 |
+| 部署形态 | `None` |  |
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |
 | 安装摩擦 | `medium` | 含编译或系统依赖之一 |
@@ -20,26 +20,26 @@
 
 ## 能力要点
 
-- 从零实现 BPE 分词器训练与词汇表构建
-- Decoder-Only 架构：MHA/GQA、RoPE、SwiGLU、RMSNorm、可选 MoE
-- 预训练支持 DDP 分布式、混合精度、梯度累积、Checkpoint 管理
-- 50M~1B+ 模型规模经 YAML 配置切换
+- Byte-level BPE Tokenizer：NFC、数字拆分、Chat Template、Hugging Face 兼容导出
+- 完整可恢复训练状态：模型、优化器、调度器、Scaler、RNG 与数据位置一并保存
+- 数据管线：文档级清洗、精确/MinHash-LSH 近重复去重、Parquet 分片流式读取
+- 推理入口含续写探针、终端 Chat 与 KV Cache 流式生成
 
 ## 适用场景
 
-- 我想亲手从零训练自己的小规模 LLM 并理解每个组件
-- 学习 BPE 分词器训练与 Decoder-Only Transformer 实现
-- 在多卡环境跑通预训练全流程并可视化训练过程
+- 从零动手实现并理解大语言模型训练的每一段链路
+- 在单机环境跑通小规模预训练与 SFT 实验
+- 基于可检查、可复现的训练工程基线做研究扩展
 
 ## 场景标签
 
-`模型训练` `教程课程` · 领域:学习与行业
+`模型训练` · 领域:训练与推理
 
 ## 证据(README 行号)
 
-> L3: > **从零实现 Decoder-Only Transformer，构建专属于自己的 LLM**
-> L21: - **模型怎么训？** —— 从数据加载到分布式训练全链路打通
-> L87: python -m trainer.train_pretrain --model_config configs/TaiChu_LLM.yaml --pretrain_config configs/train_pretrain_co
+> L5: **从 Tokenizer 到预训练评估，构建一套可读、可运行、可审计的小语言模型工程。**
+> L35: TaiChu（太初）是一个面向研究、教学和工程验证的开源小语言模型项目。它关注的
+> L7: 不封装现成大模型 API，而是把 Byte-level BPE、Decoder-only Transformer、统一数据、
 
 ## 星数曲线
 
@@ -55,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-10-30 · 置信度 mid · 依据 README sha `1fd7314c484b` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-27 · 置信度 mid · 依据 README sha `579500af5453` · [字段定义](../../DATASET.md)*

@@ -2,9 +2,9 @@
 
 ⭐ 18 · Python · MIT · 推送 2026-11-16 · [GitHub](https://github.com/Speech-Synthesis/AAA_Baselines) · 组织维护
 
-**多层声纹认证系统：深伪检测+说话人验证+短语核验**
+**多层语音生物识别认证系统，含深度伪造检测与说话人验证**
 
-面向语音身份认证场景的研究项目，采用 FastAPI + React 18 + PostgreSQL 架构，音频需依次通过四层安全检查：基于 Wav2Vec2 的深伪检测（ASVspoof 2019 LA 训练）、基于 Whisper 的挑战短语 ASR 核验（Levenshtein 相似度）、基于 ECAPA-TDNN 的说话人验证（192 维嵌入余弦相似度）、以及 HMAC-SHA256 单次令牌与 EMA 声纹自适应更新。提供 REST API（注册/注册声纹/挑战/验证）、Docker 部署与 Swagger 文档；总端到端延迟约 1.1 秒，首次请求有 8-12 秒模型加载冷启动。
+基于 FastAPI + React + PostgreSQL 的语音认证研究项目：音频并行经过深度伪造检测（Wav2Vec2）、ASR 短语匹配（Whisper）与说话人验证（ECAPA-TDNN），再由 PolicyEngine 输出 APPROVE/DENY/STEP_UP/REVIEW/UNAVAILABLE 五种决策。声纹以 EMA 机制随注册更新，AES-256-GCM 加密存储，支持多租户 RLS 隔离与 GDPR 同意管理。附带银行与呼叫中心两个宿主演示应用，提供测试套件与多平台部署指南。
 
 ## 筛选速览
 
@@ -20,16 +20,16 @@
 
 ## 能力要点
 
-- 四层串联验证：深伪检测、短语 ASR 核验、说话人验证、挑战-响应令牌
-- ECAPA-TDNN 192 维声纹嵌入与 EMA 声纹演化更新
-- 单次 HMAC 令牌（90 秒 TTL）防重放攻击
-- Docker 多阶段构建部署，生产用 PostgreSQL、开发用 SQLite
+- 深度伪造检测、ASR 短语验证、说话人验证的多层并行管线
+- 五结果 PolicyEngine 决策与 10 项 vishing 风险指标
+- EMA 自适应声纹演进与 AES-256-GCM 静态加密
+- 多租户 RLS 隔离与完整审计日志
 
 ## 适用场景
 
-- 对语音克隆与 AI 深伪攻击有防护需求的声纹登录系统
-- 需要挑战短语防重放的语音身份验证
-- 研究多层语音认证流水线的基线实现
+- 为高价值交易接入语音认证与伪造检测
+- 呼叫中心实时分析通话转写的欺诈风险
+- 研究多因素语音生物识别认证管线
 
 ## 场景标签
 
@@ -37,9 +37,9 @@
 
 ## 证据(README 行号)
 
-> L36: |L2 Model|Wav2Vec2 (HuggingFace)|Deepfake detection|
-> L37: |ASR Model|Whisper (OpenAI)|Speech-to-text|
-> L103: |Model|`speechbrain/spkrec-ecapa-voxceleb`|
+> L12: A production-ready voice authentication system combining multiple security layers: deepfake detection (AD), phrase 
+> L46: |L1 Model|ECAPA-TDNN (SpeechBrain)|192-dim speaker embeddings|
+> L47: |L2 Model|Wav2Vec2 (HuggingFace)|Deepfake detection|
 
 ## 星数曲线
 
@@ -55,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-10-28 · 置信度 high · 依据 README sha `30c3700952e9` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-27 · 置信度 high · 依据 README sha `8fe17aa78e6d` · [字段定义](../../DATASET.md)*

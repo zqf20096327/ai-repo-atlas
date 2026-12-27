@@ -2,9 +2,9 @@
 
 ⭐ 17 · MIT · 推送 2026-12-26 · [GitHub](https://github.com/cookllm/AI-PhD-Internships-2027) · [官网](https://cookllm.com/en/jobs/board?utm_source=github&utm_medium=readme&utm_campaign=phd-internships&utm_content=about) · 个人维护
 
-**面向 PhD 求职者的 2027 AI/ML 研究实习岗位清单**
+**面向博士生的 AI/ML 研究实习岗位清单（2027 夏季及非周期批次）**
 
-按公司招聘页面每日更新的实习岗位列表：收录要求或偏好 PhD 的 AI/ML 研究类实习（research scientist、applied scientist、research engineer），覆盖 2027 夏季与 off-cycle 期限，按 LLM/NLP 等类别组织，附直接申请链接与更新时间，标注 "PhD or MS" 例外。另提供基于简历匹配的每日邮件推送服务（jobs membership）。本次可见内容含 327 个岗位、105 家公司。
+一份每日更新的 AI/ML 研究类实习岗位聚合清单，收录要求或偏好 PhD 的研究科学家、应用科学家、研究工程师岗位，覆盖 Summer 2027 与 off-cycle 两种入职批次，数据来自公司招聘官网，附直接申请链接。清单按 LLM/NLP 等研究方向分类组织，标注岗位地点、更新天数与是否接受 MS。README 顶部注明当前收录 603 个在招岗位、178 家公司，并指向配套网页端按研究方向与签证赞助过滤。
 
 ## 筛选速览
 
@@ -20,16 +20,16 @@
 
 ## 能力要点
 
-- 327 个开放实习岗位、105 家公司，每日从公司招聘页面更新
-- 按 LLM and NLP 等类别组织，标注 "PhD or MS" 可申请项
-- 每条岗位附直接申请链接与发布天数
-- 提供基于简历匹配的每日邮件推送（付费 membership）
+- 收录 603 个在招实习岗位、178 家公司，每日更新
+- 按研究方向分类（如 LLM and NLP 等章节）
+- 每条岗位注明地点、PhD or MS 门槛与发布天数
+- 提供来自公司官网的直接申请链接
 
 ## 适用场景
 
-- PhD 学生查找 2027 夏季及 off-cycle 的 AI 研究实习
-- 按 LLM/NLP 等方向筛选目标公司的实习岗位
-- 通过直接链接快速投递并跟踪岗位发布时间
+- 查找要求或偏好 PhD 的 AI/ML 2027 夏季实习
+- 浏览 LLM、RL、机器人等方向的近期新增研究岗位
+- 按公司筛选可直接投递的研究实习职位
 
 ## 场景标签
 
@@ -38,8 +38,7 @@
 ## 证据(README 行号)
 
 > L3: AI and machine learning research internships (research scientist, applied scientist, research engineer) that require
-> L109: ## Internships from company career pages
-> L111: ### LLM and NLP
+> L82: ## Internships from company career pages
 
 ## 星数曲线
 
@@ -55,4 +54,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-11-22 · 置信度 high · 依据 README sha `9fe111bac7f1` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-27 · 置信度 high · 依据 README sha `e2bc066ae8c1` · [字段定义](../../DATASET.md)*

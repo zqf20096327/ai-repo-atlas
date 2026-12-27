@@ -2,9 +2,9 @@
 
 ⭐ 18 · Python · MIT · 推送 2026-12-21 · [GitHub](https://github.com/RoBiN19666/midipult) · 个人维护
 
-**为已 root 的雅 station Midi 提供本地 Web 控制面板**
+**为已 root 的 Яндекс Станция Миди 提供本地 Web 控制面板**
 
-运行在雅 station Midi 音箱本机上的本地 Web 面板（lighttpd 8055 端口 + Python CGI），控制显示屏、24 LED 环、播放器/收音机、语音命令、VPN、蓝牙、定时场景、备份与系统诊断。AI 部分：通过 OpenAI/OpenRouter/DeepSeek 或自建 OpenAI 兼容服务器接入 LLM，支持多配置文件、聊天历史、system prompt 与语音朗读。要求 root + Entware，仅在特定固件版本上验证过；安装器可自动通过 opkg 安装 python3、lighttpd 等依赖。
+运行在已 root 的 Яндекс Станция Миди 智能音箱本机上的本地 Web 面板，基于 lighttpd + Python CGI，前端为单个 index.html（纯 HTML/CSS/JS）。功能涵盖显示器与 LED 环动画编辑、播放器与多家音乐服务（Яндекс Музыка、Сбер Звук、YouTube Music、SoundCloud）、闹钟、定时场景、语音指令、VPN、备份与诊断。面板询问 /cgi-bin/caps.py 按硬件能力隐藏不支持的功能；兼容 Станция 2（部分功能）。提供 Windows 与 Android 客户端。项目由作者与 LLM agent 协作编写。
 
 ## 筛选速览
 
@@ -13,33 +13,33 @@
 | AI 角色 | `ai-enhanced` | 去掉 AI 部分产品仍成立 |
 | 许可风险 | `permissive` | MIT |
 | 部署形态 | `None` |  |
-| 模型依赖 | locked-api |  |
+| 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |
-| 安装摩擦 | `low` | 无编译、无系统依赖或容器化 |
+| 安装摩擦 | `medium` | 含编译或系统依赖之一 |
 | 成熟度 | — | 结构信号不足 |
 
 ## 能力要点
 
-- 通过 OpenAI/OpenRouter/DeepSeek API 的 LLM 聊天，支持多配置文件与语音输出
-- 通过 Alice 语音命令激活/停用 LLM 配置文件
-- LED 环控制、定时场景、sing-box VPN、备份与固件内更新
-- 纯 HTML/CSS/JS 界面，无外部 CDN，轻量级 state-daemon
+- 本地运行：lighttpd 端口 8055 + Python CGI，界面为无框架的单页 HTML
+- 按 device-tree/caps.py 检测硬件能力并隐藏不支持的功能卡片
+- 多音乐源集成：Яндекс Музыка QR 登录、Сбер Звук、YouTube Music、SoundCloud、Spotify（实验性）
+- 显示器 7 段编辑器、24 LED 环动画编辑器与 3D 设备模型预览
 
 ## 适用场景
 
-- 无需使用云服务即可控制 root 后的雅 station Midi
-- 通过 Alice 语音命令或面板向 LLM 提问
-- 配置 LED 环、显示屏和定时场景
-- 通过 VPN 订阅和 IPv6 开关管理音箱的网络
+- 控制已 root 音箱的显示、LED 环与音量
+- 在音箱上播放多来源音乐并管理队列与歌词
+- 设置闹钟与定时场景
 
 ## 场景标签
 
-`聊天机器人` · 领域:对话与助手
+ · 领域:硬件/智能家居控制面板
 
 ## 证据(README 行号)
 
 > L13: Локальная веб-панель для рутованной **Яндекс Станции Миди**: дисплей, LED-кольцо,
-> L88: ### Нейросеть
+> L22: Работает на самой колонке: `lighttpd` на порту **8055** + CGI на Python.
+> L46: |Станция 2 (YNDX-00051, Amlogic AXG)|`yandex,station-midi`|сеть, LLM, VPN, свои звуки, громкость, сценарии без коль
 
 ## 星数曲线
 
@@ -55,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-11-18 · 置信度 high · 依据 README sha `6428d52f845c` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-27 · 置信度 high · 依据 README sha `ac1c820d621d` · [字段定义](../../DATASET.md)*

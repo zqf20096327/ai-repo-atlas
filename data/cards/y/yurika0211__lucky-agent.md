@@ -2,9 +2,9 @@
 
 ⭐ 17 · Go · MIT · 推送 2026-12-26 · [GitHub](https://github.com/yurika0211/lucky-agent) · [官网](https://yurika0211.github.io/lucky-agent/) · 个人维护 · 中文 README
 
-**Go 实现的 Agent 框架：长任务规划、长期记忆与多渠道运行时**
+**Go 语言的 Agent 框架：长任务规划与记忆基础设施**
 
-LuckyAgent 是一套 Go 编写的 Agent 基础设施：CLI、HTTP API 和消息网关共享同一 Agent 核心，模块拆分为 agent 核心、luckyagent-app（CLI/API/SDK/评测）与 runtime。提供会话存储与生命周期保护、基于 Obsidian 兼容 Markdown vault 的长期记忆、RAG 知识库（含 Graph RAG）、工具/技能/MCP/OpenCLI 支持、插件 marketplace、多 Agent 协作与委派，以及长任务上下文管理（有界历史投影、执行账本）。凭据独立存储并通过临时工具按需注入，明文不进入模型上下文。面向需要嵌入或自部署 Agent 的开发者，以 Go 库 SDK、源码、Docker Compose 与发布包形式提供。
+以 Go 模块组织、在同一进程内组装模型、会话、记忆、RAG 与应用入口的 Agent 框架，提供 CLI、HTTP API、Embed SDK 和消息网关四类入口。核心机制包括 Obsidian 兼容 Markdown vault 的长期记忆、运行时检索的 RAG 知识库、长任务的有界历史投影与执行账本、sandbox 模式授权与凭据掩码注入。部署需 Go 1.25+ 和一个模型服务 API 凭证，支持源码运行与 Docker Compose（开发/生产两套）部署。
 
 ## 筛选速览
 
@@ -20,28 +20,27 @@ LuckyAgent 是一套 Go 编写的 Agent 基础设施：CLI、HTTP API 和消息�
 
 ## 能力要点
 
-- CLI、HTTP API 与消息网关共享统一 Agent 运行时
-- Obsidian 兼容 Markdown vault 长期记忆与 RAG/Graph RAG 检索
-- 支持 Telegram、QQ、飞书、微信、NapCat 等消息网关入口
-- 凭据独立存储，经 TTL 临时工具按会话注入，明文不进模型上下文
-- 进程内 Embed SDK，可作为 Go library 嵌入宿主程序
+- 长期记忆采用 Obsidian-compatible Markdown vault，保存画像、事实、规则与会话轨迹
+- 多平台消息入口：Telegram、QQ、NapCat、飞书、微信网关
+- SDK 进程内嵌入，稳定面覆盖 Chat/Sessions/Memory/RAG/Tools/Skills
+- 凭据 TTY 隐藏输入，模型调用凭据时弹出掩码表单，明文不进入模型上下文
 
 ## 适用场景
 
-- 自部署一个带长期记忆和知识库检索的个人 Agent
-- 通过 Telegram/QQ/微信等消息渠道运行机器人
-- 以 Go SDK 形式把 Agent 能力嵌入自己的应用
-- 构建需要多 Agent 协作与委派的长任务工作流
+- 搭建接入多消息平台的机器人 Agent
+- 为本地项目文档搭建可检索的知识库问答
+- 通过 HTTP API 为团队提供 Agent 服务
+- 将 Agent 能力以 Go library 形式嵌入宿主应用
 
 ## 场景标签
 
-`Agent 框架` `Agent 记忆` `多智能体` `RAG` · 领域:Agent 开发
+`Agent 框架` `Agent 记忆` `RAG` · 领域:Agent 开发
 
 ## 证据(README 行号)
 
 > L5: LuckyAgent 主仓库维护公开的 Agent 核心库，并保留构建完整 `lh` 程序的薄入口。模型、会话、记忆、RAG 和应用入口来自独立 Go 模块，在同一个进程内组装运行。
 > L7: 它不是只提供一个聊天窗口，而是提供一套可以观察、配置和持续运行的 Agent 基础设施。
-> L50: - **统一运行时**：CLI、HTTP API 和消息网关共享同一个 Agent 核心。
+> L46: 说明见 luckyagent-app/sdk/README.md。稳定面（v0）：`New` / `Chat*`（含多模态 Input） / Sessions（含 Compact） / Memory / RAG / Tools /
 
 ## 星数曲线
 
@@ -57,4 +56,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-10-29 · 置信度 high · 依据 README sha `1ac6ecfc7bc2` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-27 · 置信度 high · 依据 README sha `3318f26de30d` · [字段定义](../../DATASET.md)*

@@ -2,9 +2,9 @@
 
 ⭐ 16 · Python · MIT · 推送 2026-11-18 · [GitHub](https://github.com/ratherlegit/environmental-impact-tracker) · 个人维护
 
-**Claude Code 技能：将 token 用量换算为能耗与水耗并出报告**
+**统计 Claude Code 用量并折算能耗/水耗的技能**
 
-一个 Claude Code skill，通过 Stop hook 在每次响应后记录 token 计数，按各模型的固定开销+边际费率模型换算为能耗（Wh）与水耗（mL），写入共享日志，可生成周/月/季/年报告、逐响应展示与历史回填（从 Claude Code 会话转录重建）。费率来自公开基准与定价信号的估算，非 Anthropic 官方数据。安装为复制文件到 skills 目录，需 Python 3；自动追踪依赖 Claude Code 的 hooks 与会话转录。
+以 Claude Code 技能形式分发：通过 Stop 钩子在每次响应后台记录 token 数，按内置能耗模型（每查询固定开销+每 token 边际费率+长上下文低费率档）换算为瓦时与毫升水耗，并生成周/月/季/年报告、按项目分解、趋势图与可分享 HTML 卡片，附充电次数等类比。安装为复制文件到技能目录，需 Python 3，首次使用需配置模式、钩子、回填历史与 CLAUDE.md 规则。数值为基于公开文献的估算而非官方数据。
 
 ## 筛选速览
 
@@ -20,16 +20,16 @@
 
 ## 能力要点
 
-- Stop hook 后台记录每次响应（含子代理）的 token 并换算能耗/水耗
-- 周/月/季/年报告，含环比、按项目分解与趋势图
-- 从 Claude Code 会话转录回填历史用量
-- 固定开销+边际费率的能耗模型，区分长上下文档位
+- Stop 钩子自动记录每次响应（含 subagent），不依赖模型主动记录
+- 固定开销+边际费率+长上下文分档的能耗模型，含计算示例
+- 终端报告与自包含 HTML 可分享卡片，支持 --anonymize 匿名化
+- 从 Claude Code 会话记录回填历史用量
 
 ## 适用场景
 
-- 我想知道自己每周用 Claude 消耗了多少能源和水
-- 对比不同项目或模型的能耗开销
-- 在大型响应后即时看到本轮影响数据
+- 跟踪自己在 Claude Code 上的能耗与水耗
+- 按项目统计 AI 使用环境影响并生成周期报告
+- 导出可截图分享的环境影响卡片
 
 ## 场景标签
 
@@ -38,6 +38,7 @@
 ## 证据(README 行号)
 
 > L5: A Claude Code skill that calculates and displays the environmental footprint of your AI interactions, translating ab
+> L141: Claude Code writes the token counts for every response into its session transcripts. `scripts/impact_hook.py` runs
 > L16: - **Tracks everything**: a Stop hook logs every response, subagents included, so nothing depends on Claude remember
 
 ## 星数曲线
@@ -54,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-10-30 · 置信度 high · 依据 README sha `4d9dca92a2de` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-27 · 置信度 high · 依据 README sha `15771997a316` · [字段定义](../../DATASET.md)*

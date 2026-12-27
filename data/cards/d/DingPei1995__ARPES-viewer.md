@@ -1,10 +1,10 @@
 # DingPei1995/ARPES-viewer
 
-⭐ 18 · Python · NOASSERTION · 推送 2026-12-18 · [GitHub](https://github.com/DingPei1995/ARPES-viewer) · 个人维护 · 中文 README
+⭐ 18 · Python · NOASSERTION · 推送 2026-12-18 · [GitHub](https://github.com/DingPei1995/ARPES-viewer) · 个人维护
 
-**ARPES 实验数据到出版级图像的 PyQt 分析工具，可由 AI agent 驱动**
+**ARPES 实验数据分析程序：从同步辐射原始文件到论文图**
 
-Python/PyQt5 编写的 ARPES（角分辨光电子能谱）数据分析程序：浏览 beamtime 测量数据、动量转换、Fermi 边与 MDC/EDC 拟合、布里渊区叠加、紧束缚拟合及与 DFT/Wannier 计算对比，最终排版为出版图像。读取 12+ 同步辐射线站格式。每个分析步骤均以纯 Python 暴露，内置 AI assistant 面板生成提示词供 Claude 桌面版/Claude Code/任意文件读写 agent 驱动，也可经 MCP（arpes-viewer-mcp）调用约 50 个文档化操作；数据留在本地，agent 每步可见、可暂停接管。仅限非商业用途。
+Python/PyQt5 桌面程序，覆盖 ARPES（角分辨光电子能谱）数据流程：浏览 beamtime 测量、动量/k_z 转换与布里渊区叠加、Fermi 边与 MDC/EDC 拟合、自能/曲率/二色等分析、与 Wien2k/VASP/Quantum ESPRESSO/Wannier90 等计算能带对比，以及仿手稿排版的图片导出。读取 12+ 条同步辐射线站格式；每步有自动保存与崩溃恢复。面向同步辐射用户与凝聚态实验研究者；内置 AI assistant 面板生成提示词供 Claude 桌面版/Claude Code 等代理驱动程序，也可经 MCP 桥接。非商业用途许可。
 
 ## 筛选速览
 
@@ -20,27 +20,27 @@ Python/PyQt5 编写的 ARPES（角分辨光电子能谱）数据分析程序：�
 
 ## 能力要点
 
-- 读取 12+ 同步辐射线站格式（SOLEIL/ALS/ALBA/Diamond/MAX IV 等）
-- AI assistant 面板生成提示词，agent 逐步驱动且可随时暂停
-- MCP 通道以约 50 个文档化 API 低 token 成本调用
-- 与 Wien2k/VASP/Quantum ESPRESSO/Wannier90/FPLO 计算能带对比
+- 读取 SOLEIL/ALS/ALBA/Diamond/MAX IV 等 12+ 条线站文件格式
+- 动量转换、Fermi 边与 MDC/EDC 拟合、紧束缚拟合及 DFT/Wannier 对比
+- AI assistant 面板生成提示词，Claude 等代理可逐步驱动程序并可暂停接管
+- figure composer 按手稿排版导出 PNG/PDF/SVG，派生数据自动保存
 
 ## 适用场景
 
-- 从线站原始文件到投稿图像的完整 ARPES 分析流程
-- 让 AI agent 按自然语言指令批量处理 kz 图谱并生成报告
-- 拟合 Fermi 边并计算自能
-- 实验数据与紧束缚/DFT 计算能带的对比可视化
+- 把线站原始 ARPES 文件处理成可发表的能带图
+- 实验谱与第一性原理计算能带做定量对比
+- 让 AI 代理按提示词逐步完成 kz 图对齐、动量转换与作图
+- 用合成演示数据学习 ARPES 分析流程
 
 ## 场景标签
 
-`数据分析` · 领域:效率与自动化
+ · 领域:科研工具/凝聚态物理实验数据分析
 
 ## 证据(README 行号)
 
-> L12: A Python/PyQt5 program for ARPES data: browse the measurements of a
-> L132: and every step is plain Python that a script -- or an **AI agent** -- can
-> L172: - **Other routes**: an MCP app (`arpes-viewer-mcp`; with the program
+> L14: A Python/PyQt5 program for ARPES data: browse the measurements of a
+> L157: ## An AI agent can drive it
+> L174: - **Other routes**: an MCP app (`arpes-viewer-mcp`; with the program
 
 ## 星数曲线
 
@@ -56,4 +56,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-11-18 · 置信度 high · 依据 README sha `fcaf469de7c9` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-27 · 置信度 high · 依据 README sha `ad4036c6f87b` · [字段定义](../../DATASET.md)*

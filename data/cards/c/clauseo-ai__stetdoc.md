@@ -2,9 +2,9 @@
 
 ⭐ 17 · Rust · Apache-2.0 · 推送 2026-11-30 · [GitHub](https://github.com/clauseo-ai/stetdoc) · [官网](https://stetdoc.clauseo.chat) · 组织维护
 
-**让 AI agent 以修订模式编辑 Word .docx 的 CLI/MCP 工具**
+**让 AI agent 以 Word 修订模式编辑 .docx 的 CLI/MCP 工具**
 
-stetdoc 提供 CLI、MCP 服务器与库三种形态，供 AI agent 编辑 Word 文档：每次修改以 tracked change 落盘并标注作者署名。写入前按 OOXML schema 与 Word 规则校验，批量编辑要么全部应用要么整体拒绝；对多匹配、缺文本、段落已变更的情况拒绝写入并逐条列出。支持按条款编号定位、字节级往返保真、unpack/pack 工作副本流程，并通过 stetdoc init 为多种 agent 安装技能。安装渠道覆盖 Homebrew、npm、uv、pipx 与安装脚本。
+面向法律文书场景的工具：AI agent 通过其 CLI、MCP 服务器或库接口编辑 Word .docx，所有修改以真实修订记录写入并标注 agent 名称，未触及内容保持逐字节不变。机制包括：写盘前按 schema 与 Word 规则校验、条款编号计算与检索、多命中时拒绝执行并全部列出、工作副本以带引用的可读文本形式呈现。提供 Rust 库 stetdoc-core 与 npm 包 @clauseo/stetdoc 供二次开发。
 
 ## 筛选速览
 
@@ -16,31 +16,30 @@ stetdoc 提供 CLI、MCP 服务器与库三种形态，供 AI agent 编辑 Word 
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |
 | 安装摩擦 | `low` | 无编译、无系统依赖或容器化 |
-| 成熟度 | `idea` | |
+| 成熟度 | — | 结构信号不足 |
 
 ## 能力要点
 
-- 每次编辑以 Word tracked change 落盘并记录作者署名
-- 写入前 schema 校验，批量编辑全量应用或全量拒绝
-- 字节级往返保真：未编辑时输出与输入逐字节一致
-- 通过 stetdoc init 为 Claude Code、Codex、Cursor 等十余种 agent 安装技能，并提供 MCP 服务器
+- 编辑以真实 Word 修订落盘，未改动内容逐字节保留
+- 写盘前 schema 校验，批次编辑全成功或全不生效
+- 条款编号（如 11.1）计算、检索与真实交叉引用写入
+- 支持 CLI、MCP 服务器、Rust 库与 npm 包四种形态
 
 ## 适用场景
 
-- 让 AI agent 修改合同等 Word 文档且保留可审阅的修订记录
-- 律师按条款编号（如 11.1）定位并替换文本
-- 将 docx 编辑能力以 MCP 形式接入支持工具调用的 agent
-- 以 Rust crate 或 npm 包把 docx 编辑引擎嵌入自有产品
+- 让 Claude Code 等 agent 直接编辑合同 .docx 并保留修订痕迹
+- 批量替换合同条款且拒绝歧义匹配
+- 法律团队需要 Word 文件可被他人正常打开审阅的 agent 工作流
 
 ## 场景标签
 
- · 领域:办公文档处理/legaltech
+ · 领域:办公文档工具/法律科技
 
 ## 证据(README 行号)
 
 > L3: stetdoc is how AI agents work in Word. Every change your agent makes lands in Word as a tracked change with its name
-> L129: Agents that take tools instead of a shell get the same commands over the Model Context Protocol from `stetdoc mcp`
-> L118: `stetdoc init` installs the skill for the agents you pick, or for the ones it detects. It knows Claude Code, Codex
+> L133: Agents that take tools instead of a shell get the same commands over the Model Context Protocol from `stetdoc mcp`
+> L189: The engine is a Rust library, `stetdoc-core`, built around one handle:
 
 ## 星数曲线
 
@@ -56,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-11-18 · 置信度 high · 依据 README sha `6c91a2f6f718` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-27 · 置信度 high · 依据 README sha `91bb8b3963ff` · [字段定义](../../DATASET.md)*

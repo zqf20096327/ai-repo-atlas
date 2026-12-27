@@ -1,10 +1,10 @@
 # uhub/awesome-agent-skills
 
-⭐ 16 · 推送 2026-12-16 · [GitHub](https://github.com/uhub/awesome-agent-skills) · 个人维护 · 中文 README
+⭐ 16 · 推送 2026-12-16 · [GitHub](https://github.com/uhub/awesome-agent-skills) · 组织维护 · 中文 README
 
-**Agent Skills 生态的精选资源清单，供开发者检索框架与技能**
+**Agent Skills 框架、库与软件的策展清单**
 
-按主题分类组织的 Agent Skills 精选清单（awesome list），目录覆盖学习参考、语言与工具链、Web、数据与存储、机器学习与 AI、AI Agents 等十余类，条目为指向第三方仓库的链接加一句话说明。收录对象包括各语言的 agent skills 集合、Claude Code/OpenCode 等工具的教程与中文翻译项目、以及多个同主题的 awesome 列表与论文清单。清单本身不含可安装产物，价值在于检索与导航第三方技能资源。
+按 awesome-list 形式组织的 Agent Skills 生态资源目录，收录教程书籍、技能集合、语言与工具链、Web、数据、AI Agent、安全等十余个分类下的仓库条目，每条附一句话描述。内容覆盖 Claude Code、Cursor、Codex 等编码工具的技能包、中文翻译教程、学科领域技能合集与学术论文清单。本身不提供可运行软件，条目均指向第三方仓库。
 
 ## 筛选速览
 
@@ -20,15 +20,16 @@
 
 ## 能力要点
 
-- 按十余个主题类别组织的 Agent Skills 资源目录
-- 收录教程、技能集合、同主题 awesome 列表与论文清单
-- 含多个面向中文用户的技能教程与排行榜项目条目
+- 按十余个主题分类组织条目：学习参考、语言工具链、Web、AI Agents、安全等
+- 收录多个中文教程与翻译项目（agent-skills-with-anthropic、everything-claude-code-zh 等）
+- 包含技能安全、学术论文等专题子清单
+- 条目覆盖 Claude Code / Cursor / Codex / Gemini CLI 等多种编码 agent 的技能资源
 
 ## 适用场景
 
-- 为 Claude Code、Cursor 等 agent 工具查找现成技能
-- 了解 Agent Skills 生态有哪些框架与资源
-- 查找某个语言或框架（Vue/Spring/WordPress 等）的技能集合
+- 查找适用于自己编码 agent 的领域技能包
+- 了解 Agent Skills 生态的资源分布与教程入口
+- 为特定框架（Vue、Laravel、Spring Boot 等）寻找官方技能集合
 
 ## 场景标签
 
@@ -36,8 +37,8 @@
 
 ## 证据(README 行号)
 
+> L1: # awesome-agent-skills
 > L3: A curated list of awesome Agent Skills frameworks, libraries and software.
-> L21: * AI Agents
 
 ## 星数曲线
 
@@ -53,4 +54,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-11-21 · 置信度 mid · 依据 README sha `fb513eba3a66` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-27 · 置信度 mid · 依据 README sha `970db27e9aa0` · [字段定义](../../DATASET.md)*

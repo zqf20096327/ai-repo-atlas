@@ -2,9 +2,9 @@
 
 ⭐ 17 · Python · Apache-2.0 · 推送 2026-12-24 · [GitHub](https://github.com/NitinReddy-A/Rampart) · [官网](https://rampart.dpdns.org) · 个人维护
 
-**面向开发者的自托管 AppSec 代理：只报告可复现证明的 Web/API 漏洞**
+**自托管 AppSec 代理：证明并可复现 Web/API 漏洞**
 
-开源、自托管的应用安全测试工具，扫描 Web 应用、API 与 LLM 端点的 IDOR/BOLA、SQL 注入、XSS、SSRF 等漏洞类别。核心机制是证据优先：每个候选发现须经独立确定性 oracle（探针+阴性对照+两次复现）复证才标记为 confirmed，无法复现的列为 Dropped。安全管线为 allowlist→scope→risk→policy→audit，每个请求过统一准入点，需有效 YAML scope 授权合约才会运行，默认无 LLM、纯标准库 Python、离线可用，LLM（Claude Code/OpenAI 兼容/Ollama）为可选增强。提供 CLI、Python SDK、MCP server 与 GitHub Action 接入方式，报告含 CWE/CVSS 4.0 与 8 个合规框架映射。
+面向 Web 应用、API 与 LLM 端点的开源安全测试代理，以证据为先：候选命中须由独立确定性 oracle（负控制+两次复现）证实后才成为 finding，无法证实的候选被列出并丢弃。流程由 scope 契约→范围→风险→策略→审计的准入管线约束，每条请求经过单一准入检查点并写入防篡改审计日志。零运行时依赖（纯标准库 Python），默认无需 LLM、可离线确定性运行，可选接入 Claude Code/OpenAI 兼容端点/Ollama 作为推理建议；提供 CLI、Python SDK、MCP server 与 GitHub Action 入口，findings 映射 8 个合规框架。仅限授权测试，无有效 scope 契约不会发送请求。
 
 ## 筛选速览
 
@@ -20,17 +20,17 @@
 
 ## 能力要点
 
-- 独立确定性 oracle 复证（探针+阴性对照+两次复现）后才确认发现
-- allowlist→scope→risk→policy→audit 安全管线，每个请求过统一准入点，须有效 scope 授权合约
-- 默认无 LLM、零运行时依赖（纯标准库 Python），离线确定性运行
-- 覆盖 Web/API、gRPC、IaC、SCA、OWASP LLM Top 10 部分风险类别的检测，报告映射 CWE/CVSS 4.0 与 8 个合规框架
+- 独立 oracle 验证：probe+负控制+两次复现才确认 finding，未证实候选列出并丢弃
+- 每请求单一准入检查点：scope、resolved-IP 白名单、风险层级、预算、审计，fail-closed
+- 默认零 LLM、零运行时依赖、离线确定性运行；可选 LLM 推理（Claude Code/OpenAI 兼容/Ollama）
+- 覆盖 15 类 oracle 验证的运行时检查及 LLM 应用、IaC、SCA、gRPC 等区域
 
 ## 适用场景
 
-- 在 CI 中作为安全门禁，只报告可复现证明的漏洞
-- 渗透测试前自动化执行重复性检查并留存审计日志
-- 为 SOC 2/ISO 27001/PCI DSS 等审计准备控制证据
-- 对 LLM 端点执行 OWASP LLM Top 10 相关探测（提示注入、敏感信息泄漏等）
+- 在 CI 中作为安全门禁，只报告可复现的漏洞
+- AppSec 团队获取带复现请求与合规映射的证据报告
+- 渗透测试中自动化并审计重复性检查
+- 对 LLM 应用做 OWASP LLM Top 10 探测
 
 ## 场景标签
 
@@ -38,9 +38,9 @@
 
 ## 证据(README 行号)
 
-> L7: The open-source, self-hosted security agent for web apps, APIs, and LLM endpoints.
 > L45: Runs on your machine or in your CI · **zero runtime dependencies** (pure standard-library Python) · **no LLM requir
-> L90: |Optional LLM reasoning (Claude Code, OpenAI-compatible, Ollama)|✗|✓|**✓**|
+> L116: |**3**|**Hypothesize**|For every endpoint and parameter it proposes the attack classes that could apply. Determini
+> L184: |**LLM apps**|OWASP LLM Top 10 probes for 4 of the risk categories: LLM01 prompt injection + jailbreak, LLM05 impr
 
 ## 星数曲线
 
@@ -56,4 +56,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-10-30 · 置信度 high · 依据 README sha `b374f77fba57` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-27 · 置信度 high · 依据 README sha `cee1a470a700` · [字段定义](../../DATASET.md)*

@@ -2,15 +2,15 @@
 
 ⭐ 17 · Python · MIT · 推送 2026-12-04 · [GitHub](https://github.com/jialanhu0915/silver-novel-skills) · 个人维护 · 中文 README
 
-**AI 小说写作技能集：男频/女频双系统创作与质量评测**
+**面向网文作者的男频/女频 AI 小说写作技能系统**
 
-面向小说创作者的 AI 写作技能库，以 SKILL.md 为主入口，分男频/女频两套系统组织。男频覆盖玄幻、仙侠、都市等 13 类题材，女频覆盖言情、耽美、百合等 8 类。提供 WorldBuilder、CharacterCraft、PlotArchitect 三个框架构建 Agent 用于世界观、角色与情节设计，另有 12 个通用评测 Agent 与女频/男频专项评测 Agent（如男性角色独立性、感情线质量、宇宙恐怖专项）做多维度质量检查。使用方式为阅读 guide.md 后按流程调用各 Agent，MIT 许可证。
+以 SKILL.md 技能文件组织的 AI 小说写作系统，覆盖 21 个题材（男频 13、女频 8），由 WorldBuilder/CharacterCraft/PlotArchitect 三个框架 Agent 构建小说框架，配 13 个通用评测 Agent 及男频/女频专项评测 Agent 做多维度质量检查。README 附实测记录：量化指标含字数、对话占比、动作密度，并声明仅测试过单一模型、样本小且非盲评审。使用方式为阅读 guide.md 后按流程调用 Agent，MIT 许可。
 
 ## 筛选速览
 
 | 维度 | 判定 | 备注 |
 |---|---|---|
-| AI 角色 | `ai-knowledge` | 知识聚合/清单类 |
+| AI 角色 | `ai-native` | 本体是模型或模型工具 |
 | 许可风险 | `permissive` | MIT |
 | 部署形态 | `None` |  |
 | 模型依赖 | — | README 未给出锁定关系 |
@@ -20,25 +20,26 @@
 
 ## 能力要点
 
-- 男频/女频双系统，分别覆盖 13 类与 8 类题材
-- WorldBuilder/CharacterCraft/PlotArchitect 三个框架构建 Agent
-- 12 个通用评测 Agent 加男女频专项评测维度
-- 金手指、反派智慧、爽点节奏、伏笔系统等设计理念
+- 男频/女频双系统，覆盖 21 个题材
+- 3 个框架构建 Agent（世界观/角色/情节）
+- 13 个通用评测 Agent + 男频/女频专项评测 Agent
+- 附带实测记录与量化指标（字数、对话占比、动作密度等）
 
 ## 适用场景
 
-- 用 AI agent 流程化构建小说世界观、角色与情节框架
-- 创作后用多维度评测 Agent 检查逻辑一致性、节奏与伏笔
-- 分别按男频或女频题材规范进行创作
+- 按男频或女频题材流程构建小说框架
+- 对写好的章节做多维度质量评测
+- 参考已达成/未验证清单评估适用范围
 
 ## 场景标签
 
-`AI 写作` `多智能体` · 领域:Agent 开发
+`AI 写作` `多智能体` `提示工程` · 领域:Agent 开发
 
 ## 证据(README 行号)
 
-> L72: ├── SKILL.md              # 主入口
-> L82: 1. 阅读 male/guide.md
+> L6: AI 小说写作系统，支持男频/女频全类型创作，提供完整的小说框架构建、角色塑造、情节设计和多维度质量评测能力。
+> L117: 2. 按流程使用 Framework Agents 构建小说框架
+> L118: 3. 使用通用 + 男频专项 Review Agents 进行质量评测
 
 ## 星数曲线
 
@@ -54,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-10-30 · 置信度 mid · 依据 README sha `fcffa65067b0` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-27 · 置信度 high · 依据 README sha `0cf372b26eb6` · [字段定义](../../DATASET.md)*

@@ -2,15 +2,15 @@
 
 ⭐ 17 · Python · MIT · 推送 2026-12-25 · [GitHub](https://github.com/thuemah/heating_analytics) · 个人维护
 
-**Home Assistant 集成：机器学习预测供暖能耗并检测浪费**
+**为 Home Assistant 学习家庭热特性并预测采暖能耗的集成**
 
-面向 Home Assistant 用户的自定义集成（经 HACS 安装）。它学习住宅室外温度、风力、日照与供暖/制冷能耗之间的关系，逐小时预测当前天气下应有的能耗并与实际值对比，输出偏差告警（如开窗散热）、辅助热源（壁炉/取暖器）节能量估算、逐区效率追踪与最长 7 天的能耗预报。定位为前馈诊断引擎，不直接写设定值或控制设备，输出供 HA 自动化、EMHASS、Node-RED 等外部逻辑使用。模型需 7-14 天多样天气数据完成校准；要求能耗表为稳定的累计 kWh 计数器，并需配置天气实体。支持 CSV 历史数据导入加速训练，提供 Track A/B/C 三种学习模式（含配合 heatpump_mpc MPC 负荷转移的热力学基线模式）。
+一个 Home Assistant 自定义集成，持续学习室外条件（温度、风速、日照）与采暖/制冷能耗的关系，据此预测期望能耗并与实际用量对比，提示偏差（如开窗散热）。提供三种学习模式（逐小时 Track A、每日 Track B、MPC 合成基线 Track C）、多区域跟踪、CSV 历史导入、校准服务与 Plotly 仪表盘模板。它是前馈引擎，只产出诊断与预测，不直接控制采暖设备；模型需 7-14 天数据完成校准。
 
 ## 筛选速览
 
 | 维度 | 判定 | 备注 |
 |---|---|---|
-| AI 角色 | `ai-native` | 本体是模型或模型工具 |
+| AI 角色 | `ai-enhanced` | 去掉 AI 部分产品仍成立 |
 | 许可风险 | `permissive` | MIT |
 | 部署形态 | `None` |  |
 | 模型依赖 | — | README 未给出锁定关系 |
@@ -20,27 +20,26 @@
 
 ## 能力要点
 
-- 逐小时学习住宅热工特性并预测应有能耗，偏差告警
-- 从壁炉/取暖器等辅助热源中分离节能量
-- 多区域（逐房间/逐供暖单元）效率追踪与基线
-- 前馈设计：只产诊断与预测，不直接控制设备
-- CSV 历史数据导入可即时完成训练
+- 基于天气预报预测期望能耗并实时对比实际用量
+- 三种学习模式：逐小时学习、每日学习、MPC 合成基线
+- 隔离壁炉等辅助热源的真实节能贡献
+- CSV 历史数据导入可即时完成模型训练
 
 ## 适用场景
 
-- 发现开窗散热等供暖能耗异常并收到告警
-- 量化壁炉或电暖器带来的实际节能量
-- 基于天气预报查看未来 7 天的供暖能耗预测
-- 配合热泵 MPC 控制器追踪真实效率（Track C）
+- 检测开窗导致的采暖能耗浪费
+- 量化壁炉或空间加热器的实际节能量
+- 获取逐小时及 7 天的能耗预测仪表盘
+- 多区域分别跟踪房间采暖效率
 
 ## 场景标签
 
- · 领域:智能家居/能源监测
+`数据分析` · 领域:效率与自动化
 
 ## 证据(README 行号)
 
-> L26: The integration continuously learns the relationship between outdoor conditions (temperature, wind, sun) and your h
-> L160: - **Automatic Learning (Track A):** No manual calibration needed—the system learns your home's thermal characteris
+> L11: Your heating and cooling systems consume energy every day, but how do you know if they are working efficiently? Thi
+> L163: - **Thermodynamic Baseline Engine (Track C):** For systems with Model Predictive Control (MPC) load-shifting via `
 
 ## 星数曲线
 
@@ -56,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-10-30 · 置信度 high · 依据 README sha `8f95780375df` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-27 · 置信度 high · 依据 README sha `16f64d1f7742` · [字段定义](../../DATASET.md)*

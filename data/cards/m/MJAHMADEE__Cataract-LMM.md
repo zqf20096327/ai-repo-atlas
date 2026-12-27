@@ -1,10 +1,10 @@
 # MJAHMADEE/Cataract-LMM
 
-⭐ 18 · Jupyter Notebook · NOASSERTION · 推送 2026-10-31 · [GitHub](https://github.com/MJAHMADEE/Cataract-LMM) · [官网](https://mjahmadee.github.io/Cataract-LMM/) · 个人维护
+⭐ 18 · Jupyter Notebook · NOASSERTION · 推送 2026-10-31 · [GitHub](https://github.com/MJAHMADEE/Cataract-LMM) · [官网](https://mjahmadee.github.io/Cataract-LMM/) · 组织维护
 
-**白内障手术视频多任务分析框架：分割/阶段识别/技能评估**
+**白内障手术视频分析框架：分割、分期识别与技能评估**
 
-面向手术视频分析的深度学习框架，基于 PyTorch 提供四类任务：手术器械实例分割（YOLOv8/11、Mask R-CNN、SAM/SAM2）、11 阶段手术流程识别（MViT、Swin-T、TeCNO 等）、手术技能评估（TimeSformer、R3D-18 等）及 GPU 加速视频处理。配套公开数据集 Cataract-LMM（Hugging Face），方法发表于 Nature Scientific Data。安装支持 Poetry、Conda、Docker 三种方式，依赖 Python 3.8+、CUDA 11.8+（GPU 加速）与 FFmpeg。代码与数据集均以 CC BY-NC-ND 4.0 发布，禁止商用与衍生分发。
+基于 PyTorch 的手术视频深度学习框架，覆盖四类任务：手术器械实例分割（YOLO v8/11、Mask R-CNN、SAM/SAM2）、11 阶段手术流程识别（Video Transformer、TeCNO 等）、手术技能评估（TimeSformer 等多模态模型）与 GPU 加速视频处理。提供 Model Zoo 基线指标、YAML 配置、Poetry/Conda/Docker 三种部署方式，配套 Hugging Face 上的 CC BY-NC-ND 数据集；代码与数据集均禁止商业用途。
 
 ## 筛选速览
 
@@ -20,26 +20,25 @@
 
 ## 能力要点
 
-- 四任务统一框架：器械分割、阶段识别、技能评估、视频处理
-- 模型库给出各任务多模型性能指标（如 YOLOv11 分割 mAP 73.9%，MViT-B 阶段识别准确率 85.7%）
-- 配套 Cataract-LMM 公开数据集（Hugging Face），方法发表于 Nature Scientific Data
-- 提供 Poetry/Conda/Docker 三种安装方式与 YAML 配置
+- 四类任务统一框架：实例分割、分期识别、技能评估、视频处理
+- Model Zoo 给出各模型 mAP/准确率等基线指标
+- 支持 Poetry、Conda、Docker（GPU 直通）三种安装部署方式
+- 附 Hugging Face 开放数据集与 Nature Scientific Data 论文
 
 ## 适用场景
 
-- 研究者在白内障手术视频上训练/评测器械分割模型
-- 手术流程阶段自动识别与技能客观评估
-- 基于公开数据集复现论文基线或开展医学 AI 研究
+- 对白内障手术视频做器械分割与手术阶段识别
+- 训练与对比手术技能评估模型基线
+- 搭建多中心手术视频处理流水线
 
 ## 场景标签
 
-`图像视频处理` `目标检测` `科研工具` · 领域:学习与行业
+`图像视频处理` `目标检测` · 领域:感知与多模态
 
 ## 证据(README 行号)
 
+> L22: **A comprehensive, production-ready framework for multi-task deep learning in surgical video analysis, featuring in
 > L30: - **Surgical Instance Segmentation** using YOLO, Mask R-CNN, and SAM architectures
-> L31: - **Surgical Phase Recognition** with Video Transformers, 3D CNNs, and temporal models
-> L32: - **Surgical Skill Assessment** through multi-modal analysis and performance metrics
 
 ## 星数曲线
 
@@ -55,4 +54,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-10-30 · 置信度 high · 依据 README sha `290789b322a7` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-27 · 置信度 high · 依据 README sha `b09aa0ed4bf5` · [字段定义](../../DATASET.md)*

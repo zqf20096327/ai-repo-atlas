@@ -2,9 +2,9 @@
 
 ⭐ 17 · Python · Apache-2.0 · 推送 2026-11-30 · [GitHub](https://github.com/wontopos/glasshouse) · 组织维护
 
-**公开可复核的 AI 记忆基准结果发布处（规则+逐题记录）**
+**公开提交与核验 AI 记忆基准测试结果的仓库**
 
-由 Wontopos 托管的 AI memory 基准结果发布库：制定 11 条规则（逐题记录公开、reader/judge/prompts 由版本固定、三次运行为结果五次为认证、提交须可复现等），收录公司公开声明数字的 claims register 与提交物 manifest schema。v0.1 基准为草稿未发布，submissions 目前为空，claims register 中的数字均非本库产出也未验证。全部内容以 Apache 2.0 提供，Wontopos 声明与参赛者存在利益冲突并写出限制条款。面向 memory 系统厂商与研究者。
+一个发布 AI 记忆基准结果的公开场所：以逐题记录为核心证据，任何人可据其复算汇总数字。仓库定义了 11 条治理规则，包括评测判分器与提示词由版本固定、提交需附带运行与 harness、公开投票决定版本演进等。Wontopos 承担托管角色并声明了利益冲突约束，全部内容为 Apache 2.0 许可。当前 v0.1 为草稿未发布，submissions 目录为空，companies 目录仅登记已有的公开声明数字且未经本仓库验证。
 
 ## 筛选速览
 
@@ -20,16 +20,16 @@
 
 ## 能力要点
 
-- 11 条提交与认证规则（reader/judge/prompts 由版本固定）
-- 逐题记录公开，任何人可重算聚合分数
-- claims register 收录各公司已公开的声明数字并标注可验证性
-- Wontopos 声明利益冲突限制：不自行合并提交、与他人同流程验证
+- 提交须附带逐题记录，供任何人复算汇总数字
+- 判分器与提示词由基准版本固定，reader（答题模型）由提交者选择并标注
+- 通过公开投票机制决定下一版本的规则变更
+- 全部内容 Apache 2.0，可整体迁出独立运行
 
 ## 适用场景
 
-- 作为 memory 系统厂商提交可复现的基准结果
-- 核对各家 AI memory 产品公开数字的 reader/judge 与运行次数
-- 了解社区对可复现基准规则的设计讨论
+- 提交 AI 记忆系统的基准测试结果供社区核验
+- 查阅 LoCoMo/LongMemEval/BEAM 等基准上各家公开声明数字
+- 参与基准规则与判分标准的公开讨论与投票
 
 ## 场景标签
 
@@ -37,9 +37,9 @@
 
 ## 证据(README 行号)
 
+> L3: A place to put memory benchmark results where anyone can check them.
 > L16: 1. **Publish the per-question record.** Anyone can recompute the number from it. The
-> L24: 5. **A submission carries its runs, its harness, and which version's reader, judge
-> L72: `companies/` holds numbers that are already public. **None of them were produced
+> L62:  glasshouse-v0.1/ the benchmark. One directory per version, kept.
 
 ## 星数曲线
 
@@ -55,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-10-30 · 置信度 high · 依据 README sha `bea4a75f8768` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-27 · 置信度 high · 依据 README sha `fa50a27f98de` · [字段定义](../../DATASET.md)*

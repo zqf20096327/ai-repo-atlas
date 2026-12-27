@@ -2,9 +2,9 @@
 
 ⭐ 17 · Go · MIT · 推送 2026-12-22 · [GitHub](https://github.com/nebius/gosdk) · [官网](https://nebius.com) · 组织维护
 
-**Nebius AI Cloud 的 Go 客户端 SDK：管理云资源与鉴权**
+**Go 开发者访问 Nebius 云服务的 gRPC 客户端库**
 
-Nebius AI Cloud 官方 Go SDK，基于 gRPC 封装 nebius.com 全部 API，供开发者在 Go 项目中管理云资源、鉴权与服务通信。提供 IAM Token 与服务账号（JWT 换取并后台刷新 token）两种鉴权方式，支持 Create/Get/Update/List/Filter/Delete 等资源操作，变更加 Operation 对象并用 Wait 轮询完成。最低要求 Go 1.24，通过 go get 安装，MIT 许可。IAM Token 需手动刷新，官方推荐服务账号方式用于生产环境。
+面向 Nebius AI Cloud 的 Go 语言 SDK，基于 gRPC 构建，覆盖 Nebius API 仓库中定义的全部 API。提供 SDK 初始化、凭证授权（IAM Token 与服务账号两种方式，后者自动生成 JWT 并后台刷新 token）、资源的 Get/List/Create/Update/Delete 操作，异步操作通过 Wait 方法轮询至完成，List 支持分页与 Filter 迭代。要求 Go 1.24 及以上，MIT 许可。
 
 ## 筛选速览
 
@@ -20,20 +20,18 @@ Nebius AI Cloud 官方 Go SDK，基于 gRPC 封装 nebius.com 全部 API，供�
 
 ## 能力要点
 
-- 基于 gRPC 支持 Nebius API 仓库定义的全部 API
-- 服务账号鉴权：JWT 换取 IAM token 并后台自动刷新
-- 资源 CRUD 操作配合 Operation 的 Wait 轮询机制
-- Filter 方法跨分页迭代资源列表
+- 基于 gRPC 覆盖 Nebius API 仓库全部 API
+- IAM Token 与服务账号两种授权方式，后者自动刷新 token
+- 异步操作 Wait 轮询机制，List 分页与 Filter 单循环迭代
 
 ## 适用场景
 
-- 在 Go 服务中以服务账号身份自动化管理 Nebius 云资源
-- 通过 SDK 编写资源创建、查询与删除的工具脚本
-- 服务端集成需要自动刷新凭证的生产场景
+- 在 Go 程序中以代码方式管理 Nebius 云上的计算实例等资源
+- 服务端到服务端的生产环境云资源自动化调用
 
 ## 场景标签
 
- · 领域:云基础设施/AI 云服务
+ · 领域:云计算/开发者工具
 
 ## 证据(README 行号)
 
@@ -54,4 +52,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-10-30 · 置信度 high · 依据 README sha `a4b7fc44cdb6` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-27 · 置信度 high · 依据 README sha `d61f22968259` · [字段定义](../../DATASET.md)*

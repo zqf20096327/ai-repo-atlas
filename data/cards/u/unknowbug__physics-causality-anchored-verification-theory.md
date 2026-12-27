@@ -1,10 +1,10 @@
 # unknowbug/physics-causality-anchored-verification-theory
 
-⭐ 16 · Python · NOASSERTION · 推送 2026-12-20 · [GitHub](https://github.com/unknowbug/physics-causality-anchored-verification-theory) · 组织维护 · 中文 README
+⭐ 16 · Python · NOASSERTION · 推送 2026-12-20 · [GitHub](https://github.com/unknowbug/physics-causality-anchored-verification-theory) · 个人维护 · 中文 README
 
-**以中文符号系统为常量的形式化范畴推导方法论（PCAVT）**
+**以中文符号系统为常量集的形式化范畴推导理论文本集**
 
-一套名为“唯物实践论/PCAVT”的形式化推导系统：将整个中文符号系统声明为 B1 常量集后进行范畴推导，产出三律结构条件、A-B-C 六子集框架、A2-A1 差值分析及对西哲与社会理论的范畴错位诊断。仓库提供中文系统提示词（v7）、基石声明、案例与第五版论著，并附一次全文英文翻译尝试的接口草稿；README 声明等价英文翻译在结构上不可能，建议英文读者将中文系统提示词交给可读中文的 LLM 进行分析。采用 CC BY-SA 4.0 许可。
+PCAVT（唯物实践论）仓库以 Markdown 文档形式发布一套形式化范畴推导体系，核心输出包括三律、A-B-C 六子集框架、差值分析及对西哲/经济学/社会理论的范畴错位诊断。仓库按 PUBLICATION.md 规则管理版本（正典为第六版，文件带版本锚与 SHA-256 校验），目录与源库同构。README 用大量篇幅论证等价英文翻译在结构上不可能，并给出 AI 辅助访问路径：将中文正典交给能读中文的大语言模型，以英文提问并要求标注引用章节。无代码实现与安装步骤。
 
 ## 筛选速览
 
@@ -20,25 +20,25 @@
 
 ## 能力要点
 
-- 三律与 A-B-C 六子集框架的形式化范畴推导
-- A2 - A1 差值分析用于测量文明生命体征
-- 提供 LLM 系统提示词（v7）作为 AI 辅助分析入口
-- 含等价翻译不可能性的形式化声明与一次英文接口译本记录
+- 三律、A-B-C 六子集框架与差值分析的理论输出
+- 文件带版本锚（源库路径/末改日期/SHA-256 前 12 位）可自行校验
+- 证明等价英文翻译不可能，提供接口译本与翻译方法
+- 给出 LLM 辅助的英文读者访问路径
 
 ## 适用场景
 
-- 用系统提示词让 LLM 以该框架分析具体问题
-- 查阅对西哲、经济学与社会理论的范畴错位诊断案例
-- 研究携带 A 层残余的符号系统与翻译不可能性论证
+- 阅读该理论的中文正典与推导链案例
+- 英文读者借助大语言模型以中文正典分析自身问题
+- 按 PUBLICATION.md 的版本锚规则核验文件一致性
 
 ## 场景标签
 
- · 领域:哲学/方法论
+ · 领域:哲学/方法论理论文档
 
 ## 证据(README 行号)
 
-> L30: 1. **中文读者从系统提示词入手** → `core/唯物实践论_SYSTEM_PROMPT_v7.md`
-> L118: > **Give the Chinese system prompt (`core/唯物实践论_SYSTEM_PROMPT_v7.md`) to a capable large language model (LLM) that
+> L12: **唯物实践论** 是一套以携带性自然语言（中文）为符号库的形式化范畴推导系统。
+> L125: > **Give the canonical V6 text (`core/唯物实践论：纪律与公理 第六版.md`) to a capable LLM that reads Chinese, describe your prob
 
 ## 星数曲线
 
@@ -54,4 +54,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-10-31 · 置信度 mid · 依据 README sha `0e1bc8c5b604` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-27 · 置信度 mid · 依据 README sha `a5f93f9f4e49` · [字段定义](../../DATASET.md)*

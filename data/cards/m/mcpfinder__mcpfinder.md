@@ -1,10 +1,10 @@
 # mcpfinder/mcpfinder
 
-⭐ 17 · JavaScript · AGPL-3.0 · 推送 2026-12-10 · [GitHub](https://github.com/mcpfinder/mcpfinder) · [官网](https://mcpfinder.dev) · 组织维护
+⭐ 17 · JavaScript · AGPL-3.0 · 推送 2026-12-10 · [GitHub](https://github.com/mcpfinder/mcpfinder) · [官网](https://mcpfinder.dev) · 个人维护
 
-**帮 AI agent 发现、评估并安装其他 MCP server 的 MCP server**
+**供 AI 助手搜索、评估并安装其他 MCP 服务器的 MCP 服务器**
 
-以 MCP server 形式运行的发现层：聚合 Official MCP Registry 与 Glama 两个来源，提供 search_mcp_servers / get_server_details / get_install_config / browse_categories 四个工具，供 Claude Desktop、Cursor、Claude Code、Cline/Roo Code、Windsurf 等 AI 客户端查找缺失能力、查看信任信号与告警标记，并生成目标客户端的 JSON 配置片段。通过 npx @mcpfinder/server 以 stdio 方式运行；首次启动可从预构建 SQLite 快照引导（gzip/brotli 双压缩、内容寻址校验），快照每日检查更新。Smithery 来源已因 API 停服计划被移除。
+MCPfinder 是一层面向 agent 的 MCP 服务器发现层，聚合 Official MCP Registry 与 Glama 两个数据源（Smithery 因停服已移除）。安装后 AI 客户端可调用 search_mcp_servers、get_server_details、get_install_config、browse_categories 四个工具：按关键词检索、查看信任信号与警告标记、生成针对 Claude Desktop/Cursor/Claude Code/Cline/Windsurf 等客户端格式的配置片段。首次运行从预构建 SQLite 快照引导，避免等待实时同步；检索排序含文本相关性、名称匹配加权与官方注册表存在性。本地经 npx stdio 运行，另提供 Streamable HTTP 托管端点。
 
 ## 筛选速览
 
@@ -20,26 +20,25 @@
 
 ## 能力要点
 
-- 聚合 Official MCP Registry 与 Glama，跨注册表去重合并
-- 四工具面：搜索、详情、安装配置生成、分类浏览
-- 信任信号与告警标记（stale 项目、缺失仓库 URL、单来源等）
-- SQLite 快照引导：内容寻址、gzip/brotli 双压缩、每日增量检查
+- 四个工具面：搜索、详情、安装配置生成、分类浏览
+- 聚合 Official MCP Registry 与 Glama，跨注册表去重
+- 为 Claude Desktop、Cursor、Claude Code、Cline、Windsurf 生成对应格式的配置片段
+- 首次运行可从预构建 SQLite 快照引导，支持不可变快照文件切换
 
 ## 适用场景
 
-- 让 AI 助手在缺能力时自行搜索并安装合适的 MCP server
-- 推荐 MCP server 前核验其元数据、所需密钥与告警信息
-- 为不同 AI 客户端生成对应的 MCP 配置片段
+- AI 助手缺少某能力时代为查找并安装对应 MCP 服务器
+- 为不同 MCP 客户端生成可直接粘贴的连接配置
+- 安装前查看服务器的警告标记与所需凭据
 
 ## 场景标签
 
- · 领域:AI 基础设施/MCP 生态
+ · 领域:AI 生态/MCP 基础设施
 
 ## 证据(README 行号)
 
-> L3: > The MCP server that helps AI agents discover, evaluate, and install other MCP servers.
-> L5: MCPfinder is an AI-first discovery layer over the Official MCP Registry and Glama. Install it once, and your assista
-> L100: |Tool|Purpose|When to call|
+> L5: > The MCP server that helps AI agents discover, evaluate, and install other MCP servers.
+> L9: MCPfinder is an AI-first discovery layer over the Official MCP Registry and Glama. Install it once, and your assista
 
 ## 星数曲线
 
@@ -55,4 +54,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-10-31 · 置信度 high · 依据 README sha `eeaf4b0e0e12` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-27 · 置信度 high · 依据 README sha `bdac0d06a5c2` · [字段定义](../../DATASET.md)*

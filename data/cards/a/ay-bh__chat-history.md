@@ -2,9 +2,9 @@
 
 ⭐ 17 · Rust · MIT · 推送 2026-12-22 · [GitHub](https://github.com/ay-bh/chat-history) · [官网](https://crates.io/crates/chat-history) · 个人维护
 
-**供 AI agent 检索 Claude Code/Codex/Cursor 对话历史的 CLI**
+**CLI + agent skill：搜索/查看/导出 Claude Code 等 AI 编码工具的本地会话历史**
 
-Rust 编写的 CLI 工具，读取本机的 Claude Code、OpenAI Codex 与 Cursor 会话记录文件（jsonl/SQLite），提供会话列表、BM25 索引搜索、inspect/view/export/resume 等命令，并支持 JSON 与 compact 输出供 agent 解析。主要用法通过随附安装的 agent 技能（SKILL.md）调用，首次运行自动写入 ~/.claude/skills 与 ~/.agents/skills。沙箱环境下自动回退到可写临时目录缓存。经 cargo install 安装，评分逻辑移植自 claude-historian-mcp 等项目。
+一个 Rust 编写的命令行工具（`ch`），读取本地存储的 AI 编码会话记录，支持列出、全文搜索、按角色/关键词查看、inspect 摘要、导出 JSON，以及 resume 重开会话。数据源覆盖 Claude Code、Codex、Cursor（CLI 与 IDE）、Grok Build desktop。附带可安装的 `history` skill，供编码 Agent 调用查询早期工作。通过 Cargo 安装，可从源码构建；搜索索引缓存在本地目录，提供缓存目录/禁用缓存的环境变量。
 
 ## 筛选速览
 
@@ -20,17 +20,16 @@ Rust 编写的 CLI 工具，读取本机的 Claude Code、OpenAI Codex 与 Curso
 
 ## 能力要点
 
-- 聚合 Claude Code / Codex / Cursor / Cursor IDE 四类本地会话数据源
-- BM25 索引搜索，支持 --json / --compact 机器可读输出
-- 首跑自动安装 SKILL.md agent 技能并支持自定义技能名
-- 沙箱环境自动回退临时缓存目录，无需重启即生效
+- 跨 4 类工具（Claude Code/Codex/Cursor/Grok Build desktop）统一搜索本地会话
+- 捆绑 `history` skill，安装到 Claude Code/Codex/Cursor 的技能目录供 Agent 调用
+- 按日期范围、项目路径、Git 分支过滤，支持 `--json` 供脚本使用
+- resume 命令可在 Claude Code 或 Codex 中重开历史会话
 
 ## 适用场景
 
-- 让 Claude Code / Codex / Cursor agent 查询我之前讨论过的内容
-- 按日期/来源/项目过滤并检索历史会话
-- 导出或恢复（resume）指定会话
-- 回顾近期项目工作摘要（inspect 输出时长、token、关键决策）
+- 让编码 Agent 查找并总结之前项目会话做过什么
+- 在终端按关键词搜索历史对话中的报错或决策记录
+- 导出会话为 JSON 做归档或脚本处理
 
 ## 场景标签
 
@@ -38,8 +37,9 @@ Rust 编写的 CLI 工具，读取本机的 Claude Code、OpenAI Codex 与 Curso
 
 ## 证据(README 行号)
 
-> L3: CLI for **agents** to search, inspect, and export **Claude Code**, **OpenAI Codex**, and **Cursor** conversation his
-> L5: Most usage is via an agent skill (`SKILL.md`) that tells Claude Code / Codex / Cursor when and how to call this tool
+> L3: Search local conversations from Claude Code, OpenAI Codex, Cursor and Grok Build desktop. Run `ch` in your terminal 
+> L9: Install the CLI and the bundled `history` skill. If you already have `ch`, run only `ch install-skill`.
+> L20: |Claude Code|`/history`|`~/.claude/skills/history/SKILL.md`|
 
 ## 星数曲线
 
@@ -55,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-10-31 · 置信度 high · 依据 README sha `6f1332da6cc2` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-27 · 置信度 high · 依据 README sha `e698b6cb413c` · [字段定义](../../DATASET.md)*

@@ -2,9 +2,9 @@
 
 ⭐ 16 · Shell · MIT · 推送 2026-12-23 · [GitHub](https://github.com/transparent-pegasus/herdrpowers) · 个人维护
 
-**在 herdr 面板中运行 AI 编码代理的开发框架与技能包**
+**为 herdr 多面板 AI 编码 agent 提供协作工作流的插件**
 
-面向运行于 herdr 终端复用器内 AI 编码代理的开发框架：把源自 obra/superpowers 的开发方法论（头脑风暴、计划、TDD、调试、评审）重构为面板驱动派发——任务交给空闲的同级 agent 面板执行而非进程内子代理，通过 composer 提交脚本与文件传递结果，git worktree 隔离工作区，测试归属由 test-authoring 配置决定。含 16 个技能与 7 个命令工作流，支持 Claude Code、Codex、Cursor、OpenCode 插件安装，角色与派发默认值在目标仓库的 config.yaml 中配置。脱离 herdr 时降级为内联执行并在报告中注明。
+改编自 obra/superpowers 的开发工作流插件，运行于 herdr 终端环境：由编排者（orchestrator）将规划、实现、测试、评审任务自动委派到各 agent 面板。核心机制包括任务委派到空闲面板或新子 agent、测试作者与实现者角色分离、基于 `.herdrpowers/config.yaml` 的路由与 profile 配置，以及通过 worktree 支持并行执行。提供 full_cycle/quick/plan/execute 等命令工作流。要求 herdr 支持 `--skill`；规划、TDD 等技能也可在 herdr 之外使用。以 MIT 许可发布。
 
 ## 筛选速览
 
@@ -20,16 +20,16 @@
 
 ## 能力要点
 
-- 任务派发给空闲同级 agent 面板而非进程内子代理
-- 16 个技能 + 7 个命令工作流（init/plan/execute/full_cycle 等）
-- test-authoring 配置决定测试由独立面板或实现者撰写
-- 支持 Claude Code/Codex/Cursor/OpenCode 插件市场安装
+- 编排者向 agent 面板自动委派任务
+- 测试作者与实现者角色分离可配置
+- execute_parallel 在独立 worktree 中并行执行
+- 支持 Claude Code、Codex、Cursor、OpenCode、Antigravity 五种安装方式
 
 ## 适用场景
 
-- 在 herdr 中编排多个 agent CLI 面板并行完成开发任务
-- 用结构化工作流（计划→实现→测试→五重评审）驱动编码代理
-- 让不同厂商的 agent CLI 在同一开发周期中分工协作
+- 在多个 agent 面板间协调规划与实现工作流
+- 让实现与测试由不同 agent 角色分别承担
+- 在多个 worktree 中并行推进独立任务轨道
 
 ## 场景标签
 
@@ -37,8 +37,9 @@
 
 ## 证据(README 行号)
 
-> L3: **herdrpowers** is a development framework for AI coding agents running inside herdr. It layers structured skills an
-> L142: Superpowers is skill-triggered and subagent-driven: skills fire on their own as the conversation goes, and `subage
+> L3: Development workflows for AI coding agents in herdr,
+> L6: Coordinates planning, implementation, testing, and review across agent panes.
+> L144: Pane delegation requires herdr with `herdr --skill` support and available agent panes.
 
 ## 星数曲线
 
@@ -54,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-10-31 · 置信度 high · 依据 README sha `5736d1def9ec` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-27 · 置信度 high · 依据 README sha `e91a141360cb` · [字段定义](../../DATASET.md)*

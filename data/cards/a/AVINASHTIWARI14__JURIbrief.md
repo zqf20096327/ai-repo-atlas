@@ -2,9 +2,9 @@
 
 ⭐ 17 · JavaScript · 推送 2026-10-28 · [GitHub](https://github.com/AVINASHTIWARI14/JURIbrief) · [官网](https://legal-ease-ai-sand.vercel.app) · 个人维护
 
-**面向消费者的法律文档 AI 助手：摘要、风险识别与问答**
+**面向需要读法律文件的人，用 AI 生成摘要、风险提示与问答**
 
-React + Node.js 的 Web 应用，用户上传 PDF/DOCX/TXT 法律文档或粘贴文本，通过 Google Gemini API 生成摘要，识别风险条款、义务与关键期限，支持就文档内容追问、对比两个版本差异、按管辖区从自然语言描述起草文档，并可将分析内容翻译为多语言。提供邮箱/Google 登录与管理员面板。自部署需 Node.js、Supabase、PostgreSQL 与 Gemini API key，本地运行需分别启动前后端并应用 schema.sql。README 声明仅为信息工具、不构成法律意见。
+一个法律文档 AI 助手 Web 应用：上传 PDF/DOCX/TXT 或粘贴文本后，调用 Google Gemini API 生成摘要、标出潜在风险与义务条款、提取关键日期与期限；支持就文档内容追问的聊天、两个版本文档的对比、按自然语言描述与所选司法辖区起草文档，以及分析内容的多语言翻译。前后端分离（React + Node/Express + PostgreSQL/Supabase），带用户认证与管理后台。README 明确声明其输出仅供参考，不能替代执业律师意见。仓库当前未附许可文件，权利保留于所有者。
 
 ## 筛选速览
 
@@ -20,24 +20,25 @@ React + Node.js 的 Web 应用，用户上传 PDF/DOCX/TXT 法律文档或粘贴
 
 ## 能力要点
 
-- PDF/DOCX/TXT 文档分析与风险条款、期限识别
-- 文档两版本对比与新增风险审查
-- 按管辖区从自然语言描述起草法律文档
-- 多语言翻译与 AI 法律问答
+- 文档分析支持 PDF、DOCX、TXT，AI 生成摘要并标出风险、义务与不利条款
+- 提取关键条款、日期、通知期与截止期限
+- 文档版本对比与新增风险审阅；按自然语言描述起草法律文档
+- 面向文档与法律概念的 AI 追问聊天，及分析内容多语言翻译
 
 ## 适用场景
 
-- 签署前快速了解合同要点与潜在风险
-- 对比合同修订版的改动与新增风险
-- 就法律概念或已分析文档继续提问
+- 签署合同前快速了解条款风险与关键期限
+- 对比两份合同版本找出变更和新增风险点
+- 用日常语言描述需求起草一份法律文档初稿
 
 ## 场景标签
 
-`文档问答` `AI 写作` · 领域:内容生成
+`AI 助手` `文档问答` `AI 写作` · 领域:对话与助手
 
 ## 证据(README 行号)
 
 > L3: JURIbrief helps make complex legal documents easier to understand. Upload a document or paste its text to receive an
+> L20: |**Risk Detection**|Highlight potentially critical and moderate risks, obligations, and unfavorable clauses.|
 > L84: |AI|Google Gemini API|
 
 ## 星数曲线
@@ -54,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-10-29 · 置信度 high · 依据 README sha `fc45d3e67682` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-27 · 置信度 high · 依据 README sha `0b22a988983e` · [字段定义](../../DATASET.md)*

@@ -2,9 +2,9 @@
 
 ⭐ 18 · Python · MIT · 推送 2026-12-25 · [GitHub](https://github.com/eric861129/Workflow-skill-router) · [官网](https://huangchiyu.com/Workflow-skill-router/) · 个人维护 · 中文 README
 
-**给 Claude Code/Codex 按 phase 路由 Skill 的工作流插件**
+**为 Claude Code 和 Codex 定义可复用工作流路由的插件**
 
-面向 Claude Code 与 Codex 的开源插件，在 agent 开始工作前按配置的 Skill Tree（Profile）为当前 phase 选择主导 Skill 并仅加载该 phase 所需支持，路由计划可检视。本地运行时用确定性规则做工作分类与 Profile 匹配，区分 planned 与 actual Skill 使用，带显式 Skill Lock 与同意状态机。安装提供 Plugin+MCP 与 standalone Skill（无 MCP 运行时、无法持久化同意状态）两种模式，评测为单次探索性对比、未经同行评审。
+面向 Claude Code 与 Codex 的开源插件：用户以配置文件（Skill Tree / Routing Profile）定义各阶段应由哪个 Skill 主导，路由器在任务开始前选择主 Skill 并只附加该阶段所需支持，展示计划、征求同意、记录计划与实际使用。本地运行时使用确定性规则做工作分类与配置匹配，不调用模型。提供 Plugin+MCP 与纯 Skill 两种安装模式，含安装验证命令与基准脚本。作者自己说明单一运行、探索性结果，未证明代码质量提升。
 
 ## 筛选速览
 
@@ -20,16 +20,16 @@
 
 ## 能力要点
 
-- 每个 phase 一个主导 Skill，仅加载该 phase 所需支持
-- 工作流存为个人/工作区 Profile（JSON Skill Tree），Claude Code 与 Codex 共享
-- Runtime Capability Discovery 区分已安装/可用/已授权五类事实
-- Skill Lock：用户点名 Skill 后额外支持需先经同意
+- 以配置定义工作流，路由计划与实际 Skill 使用可对照检查
+- 本地确定性规则路由，不安装 Skill、不选模型、不授部署权限
+- Runtime Capability Discovery 区分已安装与实际可用能力
+- 默认仅暴露 7 个 MCP 工具以减少 token 占用
 
 ## 适用场景
 
-- 多个 Skill 重叠、每次都要说明用哪个的 agent 工作流
-- 按规划-实现-验证分阶段推进并各设完成检查
-- 跨项目恢复带依赖关系的工作图
+- 团队多个 Skill 重叠时统一规定各阶段主导 Skill
+- 按规划-实现-验证阶段做分别的路由与完成检查
+- 跨项目恢复带依赖关系的中断工作
 
 ## 场景标签
 
@@ -39,7 +39,6 @@
 
 > L15: Workflow Skill Router is an open-source Plugin for Claude Code and Codex. Before your agent starts work, it picks t
 > L89: The local runtime uses deterministic rules for work classification and profile matching. It does not install or act
-> L143: `plan_work` combines **deterministic automatic classification** for the work envelope with an **optional determini
 
 ## 星数曲线
 
@@ -55,4 +54,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-21 · 置信度 high · 依据 README sha `ce0d647cc13d` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-27 · 置信度 high · 依据 README sha `fc60d113205d` · [字段定义](../../DATASET.md)*

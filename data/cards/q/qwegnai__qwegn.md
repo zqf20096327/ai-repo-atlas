@@ -2,9 +2,9 @@
 
 ⭐ 17 · Swift · Apache-2.0 · 推送 2026-12-26 · [GitHub](https://github.com/qwegnai/qwegn) · [官网](https://qwegn.app) · 个人维护
 
-**Apple Silicon 本地 LLM/VLM 推理引擎，Swift+Metal 实现**
+**Apple Silicon 原生本地 LLM/VLM 推理引擎与量化工具包**
 
-以 Swift 6.2 与 Metal 4 从零实现的 LLM/VLM 推理引擎，运行时不依赖 MLX、llama.cpp 或 PyTorch。提供 qwg 命令行工具完成模型拉取、量化与运行，支持混合、循环与 MoE 架构，带推理 speculation、原生 Metal ViT、多种量化格式、最高 1M token 上下文与统一内存常驻或 NVMe 流式加载。需 macOS 26.2+ 与 M 系列芯片，构建需 Xcode 与 Python；提供 .pkg 安装包与菜单栏控制面板。
+以 Swift 6.2 与 Metal 4 从零实现、无外部 C/Python 推理运行时的 Apple Silicon 推理引擎，提供本地聊天、OpenAI/Anthropic/Ollama 兼容 API、1M token 上下文、MoE 专家流式加载、FP16 Metal ViT 视觉/视频输入，并内置 Go 编写的编码 agent、本地 MCP 服务器与 5 个 agent 技能。通过 Homebrew cask、dmg/pkg 安装包或源码构建分发，模型从 Hugging Face 拉取。仅在 macOS 26.2+ 的 Apple Silicon Mac 上运行。
 
 ## 筛选速览
 
@@ -13,33 +13,34 @@
 | AI 角色 | `ai-ecosystem` | LLM/agent 周边工具 |
 | 许可风险 | `permissive` | Apache-2.0 |
 | 部署形态 | `desktop` | 安装包/桌面程序 |
-| 模型依赖 | — | README 未给出锁定关系 |
+| 模型依赖 | local-ok | 支持本地模型 |
 | 硬件要求 | — | 无带数字的原话,不猜 |
 | 安装摩擦 | `low` | 无编译、无系统依赖或容器化 |
 | 成熟度 | — | 结构信号不足 |
 
 ## 能力要点
 
-- Swift+Metal 从零实现的推理引擎，运行时不依赖 MLX/llama.cpp/PyTorch
-- qwg CLI 支持模型 pull/quantize/run，官方量化模型包托管于 huggingface.co/qwegnai
-- 支持最高 1M token 上下文与统一内存常驻或 NVMe 流式加载
-- 提供 QWMemoryPack 仓库离线索引与缓存机制
+- 零外部 C/Python 运行时的 Swift+Metal 推理引擎与量化工具包
+- OpenAI/Anthropic/Ollama 兼容本地 API 服务器与离线 /ui 工作台
+- 内置编码 agent（4 种审批模式、7 种预设、Seatbelt 沙箱）
+- 本地 MCP 服务器与 skills 套件，供 Claude Code/Codex/Cursor 等客户端接入
 
 ## 适用场景
 
-- 在 Mac 上本地运行大模型与视觉语言模型
-- 为模型选择合适的量化格式并检查显存/内存预算
-- 对代码仓库离线索引以加速长上下文编码任务
+- 在 Mac 上本地运行聊天与代码模型，无需云端 API
+- 为编码 agent 提供低延迟的本地推理与 MCP 工具
+- 将 MLX/safetensors 检查点直接接入本地服务器
+- 在 16–32 GB 内存 Mac 上流式运行大型 MoE 模型
 
 ## 场景标签
 
-`推理引擎` `模型量化` · 领域:训练与推理
+`编码 Agent` `多模态` `推理引擎` `模型量化` · 领域:编码与开发
 
 ## 证据(README 行号)
 
-> L11: **Qwegn** (`qwg`) is a from-scratch LLM/VLM inference engine for Apple Silicon,
-> L12: written in Swift 6.2 and Metal 4 — no MLX, no llama.cpp, no PyTorch at runtime.
-> L57: - **Model-agnostic runtime** — hybrid, looped and MoE architectures driven by the model descriptor (`QWModelDescrip
+> L14: **Qwegn** (`qwg` + `Qwegn.app`) is a native Apple Silicon inference engine and quantization toolkit built from scra
+> L117: Qwegn ships a local MCP server (`POST /mcp` and `qwg mcp`) plus a standard `skills/` suite so **Claude Code**, **C
+> L79: ```bash
 
 ## 星数曲线
 
@@ -55,4 +56,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-11-21 · 置信度 high · 依据 README sha `6354a670a592` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-27 · 置信度 high · 依据 README sha `e21caa99aedb` · [字段定义](../../DATASET.md)*

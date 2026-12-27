@@ -2,9 +2,9 @@
 
 ⭐ 17 · TypeScript · MIT · 推送 2026-12-20 · [GitHub](https://github.com/Geekhyt/dsh-genui-a2ui) · [官网](https://www.npmjs.com/package/dsh-genui-a2ui) · 个人维护 · 中文 README
 
-**为 DeepSeek Harness 提供 AI 生成交互式界面回复的插件**
+**DeepSeek Harness 的 A2UI 生成式界面插件：对话内渲染交互组件与图表**
 
-将 Google 开源的 A2UI（Agent to User Interface）1.0 标准接入 DeepSeek Harness 的 DSH 插件：简单问题仍以文字回复，遇到数据对比、测算推演、代码审阅等场景时，模型输出结构化 JSON 声明，由插件流式渲染为可点击、可拖动的原生交互界面。内置 57 种原生组件、19 类动态图表、服务拓扑、ProTable 与 Mermaid 架构图，支持图表与表格本地交叉筛选、导出 PNG/CSV。以 DSH 插件形式安装，也可从源码构建。
+基于 Google A2UI 1.0 标准实现的 DeepSeek Harness 插件：AI 在对话中输出结构化 JSON，由宿主原生渲染 64 种交互组件、26 类 ECharts 图表、Mermaid 流程图，支持流式边生成边上屏、本地 0ms 交叉筛选与高危操作审批确认卡。64 个组件拆分为四个按域加载的 Skill 以降低 Prompt Token 消耗；可通过插件页面一键安装、dsh 命令行安装或源码构建，依赖 DSH >= 0.2.0，MIT 许可。
 
 ## 筛选速览
 
@@ -20,26 +20,25 @@
 
 ## 能力要点
 
-- 基于 Google A2UI 1.0 规范，模型只输出结构化 JSON，不注入外部 HTML
-- 内置 57 种原生组件与 19 类动态图表，按 a2ui/analytics/devops/forms 四个域 Skill 按需加载
-- 图表与表格本地 0 ms 双向交叉筛选，支持导出 2× PNG 与 CSV
-- 支持流式渲染、深浅色主题自适应与关键操作确认卡片
+- 对话内流式渲染 64 种组件、26 类图表与 Mermaid 图
+- 图表与表格本地 0ms 双向交叉筛选，支持 PNG/CSV 导出
+- 高危操作弹出审批确认卡，确认后任务才继续
+- 组件按 a2ui/a2ui-analytics/a2ui-devops/a2ui-forms 四个域按需加载
 
 ## 适用场景
 
-- 在对话中直接生成业务看板与多维图表而非纯文字描述
-- AI 生成测算沙盘或选型工作台，本地拖动滑块即时重算结果
-- 代码差异核对、配置变更审批等关键操作前的交互确认
-- 绘制微服务拓扑、调用链瀑布与 Mermaid 架构图并联动源码
+- 让 AI 助手在对话中生成可交互的业务看板与测算器
+- 执行高危配置变更前先在界面中核对差异并确认
+- 在对话中查看微服务拓扑、调用链瀑布与日志定位
 
 ## 场景标签
 
-`数据分析` · 领域:效率与自动化
+`AI 助手` `数据分析` · 领域:效率与自动化
 
 ## 证据(README 行号)
 
 > L9: `dsh-genui-a2ui` 将 Google 开源的 A2UI（Agent to User Interface）标准带入 DeepSeek Harness。简单问题依然用文字快回；遇到数据对比、测算推演、代码审阅或复杂流程时，
-> L152: - **按域按需加载 Skill，省 Token 更高准**：将 57 个组件无损拆分为 `a2ui` / `a2ui-analytics` / `a2ui-devops` / `a2ui-forms` 四个轻量域 Skill，
+> L181: - **官方接口实现，原生 + PTC 双模式按需加载**：基于官方插件接口构建，无任何宿主魔改，原生支持 DeepSeek Harness 标准工具调用与 PTC（`run_code`）双模式；首屏核心包约 22.7 KB（g
 
 ## 星数曲线
 
@@ -55,4 +54,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-11-22 · 置信度 high · 依据 README sha `7fffdbcfd289` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-27 · 置信度 high · 依据 README sha `159b02352aad` · [字段定义](../../DATASET.md)*

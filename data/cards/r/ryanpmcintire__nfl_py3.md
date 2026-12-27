@@ -2,9 +2,9 @@
 
 ⭐ 17 · Python · MIT · 推送 2026-12-26 · [GitHub](https://github.com/ryanpmcintire/nfl_py3) · 个人维护
 
-**预测 NFL 让分盘（ATS）胜负的可复现机器学习研究管线**
+**NFL 让分盘覆盖预测的机器学习研究流水线**
 
-面向 NFL 让分预测的 Python 研究与预测管线：读取 nflverse 维护数据集（而非爬取 HTML），所有特征仅使用开球前可得信息，通过嵌套时间顺序 walk-forward 测试评估模型（Ridge 回归、市场残差特征），输出每周预测卡与校准概率。要求 Python 3.12，使用 uv 管理依赖，通过 nfl-ats CLI 执行 ingest、回测、预测与发布流程；数据与模型产物不入 Git，README 标注模块由命令自动再生成，禁止手工编辑。
+以 nflverse 数据集为输入、预测 NFL 让分盘哪一侧覆盖的可复现研究与预测流水线：特征仅使用开赛前可得信息，按时序嵌套走前向验证评估模型，每周通过 nfl-ats CLI 一条命令完成数据摄取、特征构建、回测、预测与发布预测卡。内置 fail-closed 预测安全契约，不一致即中止发布；提供 GitHub Pages 看板与只读容器部署。需要 Python 3.12 与 uv 管理，模型准确率自述接近 50% 抛硬币基线，项目目标即对该基线的强制选择准确率。
 
 ## 筛选速览
 
@@ -20,25 +20,26 @@
 
 ## 能力要点
 
-- 全部特征严格由开球前可得信息构建
-- 嵌套时间顺序 walk-forward 评估，模型只能用预测周之前的比赛训练
-- 一次命令完成 ingest、特征构建、回测、预测与卡片发布的每周流水线
-- 发布前经独立的 fail-closed prediction_safety 契约校验
+- 每周流水线一条命令完成摄取、回测、预测与发布
+- 特征严格限定开赛前信息，按时序走前向验证
+- fail-closed 预测安全契约：不一致即中止发布
+- 可选接入 The Odds API 获取实时赔率
 
 ## 适用场景
 
-- 每周生成 NFL 让分盘的强制选择预测卡
-- 对体育市场预测模型做时间顺序回测研究
-- 为竞猜池（pool）提供按置信度排序的全场选择
+- 每周生成 NFL 让分覆盖预测并发布预测卡
+- 对体育盘口预测模型做可复现回测
+- 为预测池生成逐场强制选择名单
 
 ## 场景标签
 
-`金融量化` · 领域:学习与行业
+ · 领域:体育分析/机器学习预测
 
 ## 证据(README 行号)
 
 > L3: NFL ATS is a reproducible research and prediction pipeline for estimating which
 > L7: and evaluates model choices with nested chronological walk-forward tests.
+> L110: The project requires Python 3.12 and uses
 
 ## 星数曲线
 
@@ -54,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-10-30 · 置信度 high · 依据 README sha `083ded73d12e` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-27 · 置信度 high · 依据 README sha `7d7c2bfe12b9` · [字段定义](../../DATASET.md)*

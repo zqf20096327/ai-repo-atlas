@@ -2,9 +2,9 @@
 
 ⭐ 16 · Python · NOASSERTION · 推送 2026-12-21 · [GitHub](https://github.com/orkunkinay/openai_cost_calculator) · [官网](https://orkunkinay.github.io/openai_cost_calculator/) · 个人维护
 
-**计算 13 家 LLM API 调用精确美元成本的 Python 库**
+**为 LLM API 调用计算精确美元成本的 Python 库**
 
-面向开发者的 LLM API 计费核算库：按 13 家计费服务商（OpenAI、Anthropic、Gemini、Vertex、Azure、Bedrock、OpenRouter、DeepSeek、Together、Groq、Fireworks、DeepInfra、Mistral）计算每次调用的美元成本，价格目录内置于包内、离线可用且结果确定。库内部解析模型 id 格式、缓存读写 TTL、长上下文分档、batch/flex/priority 层级、区域端点加价、峰谷时段与调价日期等计费差异；价格数据由每周 GitHub Actions 任务从各官方定价源自动同步并经安全校验。提供 compare_costs 跨商比价、estimate_response_cost 直接读多种响应格式、CLI 与 CostTracker 等集成。限制：不建模议价折扣、非按 token 计费项与部分区域定价。
+面向调用 LLM API 的开发者，对 13 个计费提供商的 API 用量进行可审计的美元成本计算。价格目录随包分发，计算不做网络调用、结果确定、可离线运行；提供商特有的计费细节（缓存读写 TTL、长上下文阶梯、batch/flex/priority 服务档、区域端点、分时段定价、多模态 token、模型 ID 格式）由库内部解析。价格通过每周 GitHub Actions 任务从官方定价源同步校验；每个 Cost 记录 source_url 与 verified_at，未验证价格不做静默回退。另提供 CLI 与遵循 Agent Skills 标准的 occ skill。
 
 ## 筛选速览
 
@@ -20,26 +20,27 @@
 
 ## 能力要点
 
-- 覆盖 13 家计费服务商的精确成本计算，价格目录内置于包、离线可用
-- 解析缓存读写、长上下文分档、服务层级、区域、峰谷时段等计费差异
-- compare_costs 跨服务商比价，estimate_response_cost 读多种 wire 格式
-- 每周自动化价格同步管道，仅应用通过安全校验的变更
+- 覆盖 13 个计费提供商，价格自动取自官方定价 API 或文档
+- 价格目录内置于包中，无网络调用，结果确定且可离线运行
+- 支持缓存读写、长上下文阶梯、服务档、区域、时段等计费条件
+- 每个 Cost 携带 source_url 与 verified_at，未验证费率不回退
 
 ## 适用场景
 
-- 核算我的应用在多家 LLM 提供商上的 API 花费
-- 同一模型在不同托管商处比价后选型
-- 离线、确定性地在账单审计中复算每笔调用成本
+- 为应用中每次 LLM API 调用记录精确成本
+- 比较同一请求在不同计费提供商下的费用
+- 给编码 agent 设置预算并在达到阈值时告警
+- 审计企业账户下与目录价不同的协商费率
 
 ## 场景标签
 
- · 领域:LLM 基础设施/成本管理
+ · 领域:LLM 基础设施/成本核算
 
 ## 证据(README 行号)
 
 > L6: **Exact, auditable USD cost calculation for LLM API usage across 13 billing providers** —
-> L31: The pricing catalog ships inside the package: the provider-agnostic API makes **no network
-> L118: `estimate_response_cost` reads usage from any supported wire format — OpenAI Chat
+> L20: Application code names a provider and a model. Everything provider-specific — model id
+> L22: long-context thresholds, peak hours, scheduled price changes — is resolved by the library.
 
 ## 星数曲线
 
@@ -55,4 +56,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-10-30 · 置信度 high · 依据 README sha `38496d4bb957` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-27 · 置信度 high · 依据 README sha `9d8840fb835e` · [字段定义](../../DATASET.md)*

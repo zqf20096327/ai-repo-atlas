@@ -2,9 +2,9 @@
 
 ⭐ 16 · TypeScript · MIT · 推送 2026-12-19 · [GitHub](https://github.com/yuukidach/wayper) · [官网](https://yuukidach.github.io/wayper/) · 个人维护 · 中文 README
 
-**桌面壁纸管理器：自动下载/轮换 Wallhaven 壁纸，可被 AI 助手控制**
+**Wallhaven 壁纸管理器：自动下载、轮换并学习偏好过滤**
 
-面向桌面用户的 Wallhaven 壁纸客户端：自动下载、轮换与管理壁纸，提供键盘驱动的 GUI、CLI 与 MCP server 三种入口。偏好学习基于本地元数据（标签/颜色/类别，不读取像素），通过 FastEmbed + bge-small 语义向量与 KNN 检索、全局分类头和校准边界过滤下载，Keep/Dislike 显式反馈作为训练标签。内置 MCP server 使 Codex/Claude 可执行换壁纸、收藏、封禁等 15 种工具。支持 Windows/macOS/Linux，自动登录与开机自启。
+面向 Wallhaven 用户的桌面壁纸管理器，提供 GUI（Electron 托盘应用）与 CLI，同一可执行文件支持两者。核心机制：从 Wallhaven 按查询自动下载并按排除标签做服务端与本地过滤；本地训练的偏好模型仅读取元数据（标签/颜色/类别/purity），不读取像素，用 KNN 与全局 sparse+dense 头混合决策，将疑似不需要的下载放入可恢复的 Auto-held 队列；用户通过 Review 视图的 Keep/Dislike 提供训练标签。支持 Hyprland/Sway 多显示器自动方向匹配与收藏/屏蔽/历史管理。
 
 ## 筛选速览
 
@@ -20,26 +20,26 @@
 
 ## 能力要点
 
-- 内置 MCP server，Codex/Claude 可自然语言控制壁纸（15 个工具）
-- 基于本地元数据的偏好学习模型（FastEmbed + KNN + 校准分类头），不读取图像像素
-- GUI 全键盘操作，含 Review 视图教学与自动暂存队列
-- 同步 Wallhaven 收藏与标签黑名单，横竖屏自动匹配
+- 本地偏好模型仅用 Wallhaven 元数据训练，FastEmbed 语义路径+KNN 检索
+- 排除标签同步 Wallhaven 云端黑名单做服务端过滤，减少无效下载
+- 键盘驱动的 GUI 与 CLI `--json` 机器可读输出
+- 安装包即 CLI：wayper next/status 等命令无需显示服务器即可运行
 
 ## 适用场景
 
-- 自动下载并轮换符合个人偏好的 Wallhaven 壁纸
-- 通过对话让 AI 助手切换、收藏或封禁壁纸
-- 对自动下载结果做 Keep/Dislike 反馈训练过滤模型
+- 让壁纸按我的 Keep/Dislike 反馈自动学习过滤偏好
+- 在 Hyprland/Sway 多显示器下按屏幕方向自动匹配壁纸
+- 通过快捷键或 CLI 快速切换、收藏、屏蔽壁纸
 
 ## 场景标签
 
- · 领域:桌面工具/壁纸管理
+`推荐系统` · 领域:学习与行业
 
 ## 证据(README 行号)
 
-> L18: Most wallpaper tools stop at "set image on desktop." wayper is a full **Wallhaven client** that auto-downloads, cur
-> L23: - **AI-native (MCP)** — built-in MCP server. Tell Codex or Claude *"switch to something with mountains"* or *"favor
-> L149: `wayper model train` learns from local Wallhaven metadata only: normalized tags and
+> L4:  The wallpaper manager that learns what you like.
+> L152: `wayper model train` learns from local Wallhaven metadata only: normalized tags and
+> L178: Open the dedicated **Review** view to teach the model. Choose `Rules`, `Model`, or
 
 ## 星数曲线
 
@@ -55,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-10-31 · 置信度 mid · 依据 README sha `dbacc0ad0fd4` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-27 · 置信度 high · 依据 README sha `56fbed78589c` · [字段定义](../../DATASET.md)*

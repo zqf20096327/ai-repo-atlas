@@ -2,9 +2,9 @@
 
 ⭐ 18 · Python · NOASSERTION · 推送 2026-12-26 · [GitHub](https://github.com/burlakovmb/NOWA-Bio-Inspired-AI) · 个人维护 · 中文 README
 
-**无反向传播的认知架构 agent：睡眠、情感与基因组继承**
+**无反向传播的认知架构 Agent 仿真：睡眠、情感与基因组继承**
 
-NOWA 是一个自治 agent 的软件模型与认知架构实现：清醒期写入易变记忆层、选择动作，睡眠期固化为稳定记忆；学习基于局部奖励预测误差，无全局损失与反向传播；8 维情感向量影响行为，模块系数编码在可遗传的基因组中，并可通过表观基因组传给后代。同一核心部署在四个实验平台：龙猫群落的生态仿真、单只电子宠物、虚拟组织采购沙箱、与已发表词汇情感规范的对照。核心仅用 Python 标准库，无语言模型参与。许可为 PolyForm Strict，商用需另行授权。
+NOWA 是一个自主 Agent 的软件认知架构模型：清醒期仅写入有界的易变记忆层，慢速记忆（价值、习惯、皮层、慢速情感）只在 Agent.sleep() 中固化；学习基于局部奖励预测误差，无反向传播与全局损失，由神经调质缩放可塑性。模块系数编码在可遗传的基因组中，并实现有界的表观基因组（拉马克式获得性知识传递）选项。核心仅用 Python 标准库，无语言模型参与，附带龙猫群体、电子宠物、虚拟公司与词汇情感基准四个实验平台。许可证为 PolyForm Strict，非开源，商用需另行授权。
 
 ## 筛选速览
 
@@ -20,17 +20,17 @@ NOWA 是一个自治 agent 的软件模型与认知架构实现：清醒期写�
 
 ## 能力要点
 
-- 清醒/睡眠双相记忆：稳定记忆仅在 Agent.sleep() 中固化
+- 清醒/睡眠分离：慢速记忆仅在 Agent.sleep() 中固化
 - 局部奖励预测误差学习，无反向传播与全局损失
-- 基因组继承模块系数，表观基因组快照传递给后代
-- 同一核心在群落、宠物、虚拟组织、词汇规范对照四种载体上运行
+- 基因组与表观基因组经 AgentFactory.spawn 遗传给后代
+- 认知核心仅依赖 Python 标准库，无语言模型参与
 
 ## 适用场景
 
-- 观察多智能体群落中世代更替与社会结构的自组织涌现
-- 在采购沙箱中让 agent 在受控环境形成策略再迁移到实际工具
-- 长期观察单只带情感与习惯的虚拟生物行为
-- 将同一认知核心部署到物理机器人载体的方案参考
+- 运行群体仿真观察社会关系与资源分布的涌现结构
+- 在外部服务器工具上搭建带准入确认的采购/运营 Agent 岗位
+- 把同一认知核心接入机器人等物理载体的行为决策
+- 将情感反应与已发表词汇情感规范做对照检验
 
 ## 场景标签
 
@@ -38,9 +38,9 @@ NOWA 是一个自治 agent 的软件模型与认知架构实现：清醒期写�
 
 ## 证据(README 行号)
 
-> L3: **An AI agent that sleeps, feels, and inherits a genome — and learns without backprop.**
-> L105: NOWA is a software model of an agent that lives through time. While awake it records what happened and chooses an 
-> L107: The subject is a long-lived agent in a changing environment: which traces survive consolidation, how memory, affec
+> L5: **An AI agent that sleeps, feels, and inherits a genome — and learns without backprop.**
+> L105: A cognitive architecture for an autonomous agent, with separate waking and sleep phases, a canonical eight-dimensi
+> L111: The subject is a long-lived agent in a changing environment: which traces survive consolidation, how memory, affec
 
 ## 星数曲线
 
@@ -56,4 +56,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-11-18 · 置信度 mid · 依据 README sha `1f1c0f0cebe9` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-27 · 置信度 mid · 依据 README sha `b86e9769caad` · [字段定义](../../DATASET.md)*

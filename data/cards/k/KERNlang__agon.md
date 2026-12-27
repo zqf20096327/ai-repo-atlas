@@ -2,9 +2,9 @@
 
 ⭐ 17 · TypeScript · MIT · 推送 2026-12-22 · [GitHub](https://github.com/KERNlang/agon) · [官网](https://kernlang.com/agon) · 个人维护
 
-**多 AI 引擎竞争协作编排 CLI：竞速写码、合议决策**
+**多 AI 编码引擎竞争协作的终端编排 CLI**
 
-面向开发者的终端多 AI 引擎编排工具（npm 全局安装，TypeScript ESM）。同一任务分发给多个 AI 编码引擎（如 Claude Code、Codex 等 CLI），在隔离的 git worktree 中并行实现，最优方案自动合并回主分支；编排层 Cesar 基于每引擎的 Glicko-2 评分按任务类别路由。另提供协作模式：brainstorm、synthesis、tribunal、council、review 共识、mutation 测试、research（免 API key 带引用核验）等二十余种。要求 Node.js >= 22 与 git 仓库，至少一个受支持的 AI CLI；Python 3.10+ 为可选（语义功能回退到子串/正则路径）。
+TypeScript 编写的终端 REPL，将任务分发给多个 AI 编码引擎：竞争模式下同一任务在隔离 git worktree 中并行实现，胜出补丁自动合入当前分支；协作模式提供 brainstorm、synthesis、tribunal、council 等多引擎讨论形态。内置 Glicko-2 评分系统（Cesar）跟踪各引擎历史表现，并按任务类型将后续任务路由给评分最高的引擎。需要 Node.js 22+、git 仓库及至少一个受支持的 AI CLI 或 API key；可选 Python 3.10+ 解锁语义功能。
 
 ## 筛选速览
 
@@ -13,23 +13,24 @@
 | AI 角色 | `ai-ecosystem` | LLM/agent 周边工具 |
 | 许可风险 | `permissive` | MIT |
 | 部署形态 | `library` | 以包/库形式分发 |
-| 模型依赖 | locked-api |  |
+| 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |
-| 安装摩擦 | `medium` | 含编译或系统依赖之一 |
+| 安装摩擦 | `high` | 编译与系统依赖俱全 |
 | 成熟度 | — | 结构信号不足 |
 
 ## 能力要点
 
-- 多引擎在同一任务上竞争，隔离 git worktree，胜出方案自动应用
-- Cesar 基于 Glicko-2 评分按任务类别动态路由引擎
-- 20+ 模式：brainstorm/synthesis/tribunal/council/review/mutate/research 等
-- research 模式免 API key，自动发现来源并核验每条引用
+- 同一任务在隔离 git worktree 中多引擎竞速，胜者自动应用
+- Glicko-2 评分持续追踪引擎表现并驱动任务路由
+- brainstorm/tribunal/council 等多引擎讨论与共识模式
+- forge/speculate/synthesis 等不同胜者挑选机制
 
 ## 适用场景
 
-- 让多个 AI 编码引擎竞争实现同一任务并自动采纳最优方案
-- 重大架构决策前召集多引擎辩论或圆桌评审
-- 长任务队列无人值守执行（build→witness→gate→review→commit）
+- 让多个 AI 引擎竞争实现同一功能，择优合入
+- 架构决策前组织多引擎辩论并形成共识
+- 对 AI 写的代码做多引擎审查与缺陷检测
+- 长时间无人值守地驱动任务队列到完成
 
 ## 场景标签
 
@@ -37,8 +38,9 @@
 
 ## 证据(README 行号)
 
+> L10: **The multi-AI orchestration CLI — engines compete to build, collaborate to think.**
 > L12: Agon AI puts the world's best AI engines on your software engineering problems two ways. They **compete** on implem
-> L30: Routing these tasks efficiently is **Cesar**, Agon's intelligent orchestration brain. Cesar monitors every interact
+> L38: - At least one supported AI CLI installed globally (e.g., Claude Code, Codex, Antigravity) or an API key for API-ba
 
 ## 星数曲线
 
@@ -54,4 +56,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-10-30 · 置信度 mid · 依据 README sha `981357a47063` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-27 · 置信度 mid · 依据 README sha `6235d5665025` · [字段定义](../../DATASET.md)*

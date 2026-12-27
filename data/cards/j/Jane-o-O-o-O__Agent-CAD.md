@@ -2,9 +2,9 @@
 
 ⭐ 17 · Python · MIT · 推送 2026-12-12 · [GitHub](https://github.com/Jane-o-O-o-O/Agent-CAD) · 个人维护 · 中文 README
 
-**把机械设计需求转成参数化3D实体与可编辑2D工程图的 AI CAD agent**
+**把自然语言与设计文档转为参数化 3D 模型与 2D 工程图的 CAD agent**
 
-开源 AI CAD 应用：将机械设计需求转为参数化 3D 实体与可编辑 2D 图纸，基于 build123d/OpenCascade 做精确 B-Rep 建模，输出 STEP/STL/GLB/DXF/SVG/IR/replay Python 等七类工件并绑定同一版本。支持自然语言生成、对话式参数编辑、几何校验（STEP 回读）、装配与 BOM。提供独立 CAD 工作台与含 AgentScope 的完整应用两种运行模式；默认 strict worker 要求 Linux（Landlock ABI≥3、libseccomp2）。明确 DXF/SVG 不含通用 GD&T 与剖视图自动化，不支持原生 DWG。
+开源 AI CAD 应用：将机械设计需求转为参数化 B-Rep 实体与可编辑 2D 图纸，几何内核基于 build123d 0.11.1/OpenCascade，每次发布生成 STEP/STL/GLB/DXF/SVG/CAD IR/Python 七类同版本工件并提供 BOM。支持对话式参数编辑、几何校验与不可变修订历史；明确提示词可离线解析无需模型 key，更宽泛的自然语言需配置 OpenAI 兼容端点。默认 strict worker 仅支持 Linux（Landlock ABI≥3），中文界面名 CAD大王。
 
 ## 筛选速览
 
@@ -20,26 +20,27 @@
 
 ## 能力要点
 
-- 自然语言到 CAD IR 再到实体的生成流程，显式 IR 与支持的离线提示词无需模型 key
-- 对话式原子补丁编辑，被拒绝的编辑保留最近有效版本
-- 每次版本发布七类核心工件（STEP/STL/GLB/DXF/SVG/IR/Python）
-- 浏览器 3D/2D 工作台与 SSE 进度、认证 API
+- 自然语言/离线中文提示词生成参数化 CAD IR 与实体几何
+- 每次修订发布 STEP/STL/GLB/DF/SVG/IR/Python 七类工件与 BOM
+- 几何校验（拓扑、尺寸、体积、STEP 回读）与不可变修订历史
+- 对话式原子补丁编辑，拒绝的编辑保留最后有效修订
 
 ## 适用场景
 
-- 用中文提示词生成安装板、支架、法兰等参数化机械零件
-- 对话式修改孔径、孔位等特征并保留历史版本
-- 导出 DXF 工程图纸与 STEP/BOM 用于交换与下游处理
+- 输入中文尺寸描述直接生成安装板、轴套等机械零件
+- 对话式改参数并回滚到历史有效版本
+- 导出 DXF/SVG 工程图供 CAD 软件交换使用
+- 从装配体定义生成 BOM 清单
 
 ## 场景标签
 
- · 领域:工业设计/CAD 工具
+ · 领域:工业设计/CAD
 
 ## 证据(README 行号)
 
 > L14: Agent-CAD is an open-source AI CAD application that turns mechanical design requirements into parametric 3D solids 
-> L16: Agent-CAD combines text-to-CAD generation, conversational feature edits, a browser-based 3D/2D workbench, and trace
-> L45: |Natural-language CAD generation|Converts supported explicit prompts or model-planned requirements into typed CAD I
+> L100: The workbench publishes a new revision after rebuilding and validation. Previous STEP files remain available in hi
+> L111: The default `strict` CAD worker requires **Linux with Landlock ABI >= 3 and libseccomp2**. Unsupported hosts rejec
 
 ## 星数曲线
 
@@ -55,4 +56,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-11-18 · 置信度 high · 依据 README sha `b39aae736302` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-27 · 置信度 high · 依据 README sha `8e5c5d6a9cbf` · [字段定义](../../DATASET.md)*

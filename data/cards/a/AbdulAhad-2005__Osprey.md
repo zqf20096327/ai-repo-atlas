@@ -2,15 +2,15 @@
 
 ⭐ 17 · Python · NOASSERTION · 推送 2026-12-23 · [GitHub](https://github.com/AbdulAhad-2005/Osprey) · 个人维护
 
-**带可选 LLM 层的 AI 渗透测试平台（侦察/漏洞/利用）**
+**面向授权渗透测试者的 AI 编排攻击面侦察与漏洞利用平台**
 
-面向授权渗透测试的编排平台：以确定性侦察/漏洞循环为基线，提供可选 LLM 判断层（经 LiteLLM 接入任意模型）。组件含 FastAPI 后端、ReAct agent 循环、交互式 CLI、Next.js Operator Console 与 MCP 网关（可被 Claude、Cursor 等 MCP 客户端驱动）。工具通过 docker exec 到 Kali 工具容器或宿主 PATH 执行；支持全 Docker、精简 Docker、纯本地（SQLite）三种路径。仅限授权目标使用，AGPL v3。
+以确定性侦察/漏洞循环为基线、可选 LLM 层做判断的渗透测试框架，包含 FastAPI 后端控制面、ReAct agent 循环、交互式 CLI、Next.js Operator Console 与 MCP 网关（供 Claude、ChatGPT、Cursor 等 MCP 客户端驱动）。工具通过 docker exec 在 Kali 容器内执行或在宿主机 PATH 上运行，支持 Full Docker / Lean Docker / Fully Local 三种部署路径，LLM 通过 LiteLLM 接任意 provider。仅限授权目标使用，许可证为 AGPL v3。
 
 ## 筛选速览
 
 | 维度 | 判定 | 备注 |
 |---|---|---|
-| AI 角色 | `ai-enhanced` | 去掉 AI 部分产品仍成立 |
+| AI 角色 | `ai-native` | 本体是模型或模型工具 |
 | 许可风险 | `none` | NOASSERTION |
 | 部署形态 | `desktop` | 安装包/桌面程序 |
 | 模型依赖 | local-ok | 支持本地模型 |
@@ -20,16 +20,16 @@
 
 ## 能力要点
 
-- 确定性 recon/vuln 循环为基线，LLM 层可选（engine 模式可无 LLM 运行）
-- MCP 网关使任意 MCP 客户端可直接驱动平台
-- 三种部署路径：全 Docker（90+ 工具 Kali 镜像）/精简 Docker/纯本地
-- CLI 命令集与 Next.js Operator Console（攻击面图、报告导出）
+- 三种部署路径：Full Docker（90+ 工具 Kali 镜像）、Lean Docker、Fully Local（SQLite）
+- MCP 网关使任何 MCP 客户端可直接驱动平台
+- 引擎模式可在无 LLM 情况下以确定性循环运行扫描
+- Next.js 控制台提供攻击面图、findings 表与 Markdown/PDF 报告导出
 
 ## 适用场景
 
-- 在授权目标上做侦察、漏洞分拣与利用编排
-- 通过 Claude/Cursor 等 MCP 客户端驱动渗透流程
-- 以无 LLM 的 engine 模式跑纯扫描器流程
+- 对自有或授权目标做侦察与漏洞分诊
+- 通过 MCP 客户端在渗透流程中调用平台工具
+- 无需 LLM 配置的纯确定性扫描模式
 
 ## 场景标签
 
@@ -37,9 +37,8 @@
 
 ## 证据(README 行号)
 
-> L6: Deterministic recon/vuln loop as the baseline, an optional LLM layer for judgment —
-> L224: > **Engine mode (`/scan <target> --engine`)** runs scanners with no LLM, so the
-> L246: sense → decide → execute → evaluate → replan lifecycle with or without a
+> L5: **An evidence-driven AI penetration-testing harness.**
+> L53: - `platform-mcp/` — an MCP gateway so any MCP-capable AI client (Claude, ChatGPT, OpenCode, Cursor, …) can drive Os
 
 ## 星数曲线
 
@@ -55,4 +54,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-10-30 · 置信度 high · 依据 README sha `fe22189bae7f` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-27 · 置信度 high · 依据 README sha `19e32a2a6abc` · [字段定义](../../DATASET.md)*

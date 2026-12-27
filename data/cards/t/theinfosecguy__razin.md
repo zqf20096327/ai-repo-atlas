@@ -2,9 +2,9 @@
 
 ⭐ 17 · Python · MIT · 推送 2026-12-25 · [GitHub](https://github.com/theinfosecguy/razin) · [官网](https://theinfosecguy.github.io/razin/) · 个人维护
 
-**SKILL.md 智能体技能的本地静态安全扫描器**
+**对 SKILL.md agent 技能做静态安全扫描的本地 CLI**
 
-面向使用 SKILL.md 定义 LLM agent 技能的开发者，提供仅静态分析（不执行代码）的本地扫描器，输出确定性安全发现。支持可选的沙箱工件工作流：封装需审批的计划并模拟验证，同样不运行技能代码。通过 Homebrew tap 或 PyPI 安装，提供 scan、validate-config 等 CLI 命令，可按严重级别或评分设置 CI 门禁，导出 JSON/CSV/SARIF 格式报告。限制：仅做静态分析，沙箱流程为模拟验证而非真实执行。
+Razin 是一个本地运行的静态分析扫描器，读取 SKILL.md 格式定义的 LLM agent 技能，不执行技能代码，输出确定性的安全发现结果；提供可选的沙箱工件流程，封存经审批的计划并模拟验证。安装方式为 Homebrew tap 或 PyPI，CLI 支持 scan 与 validate-config 命令，可按高严重级别设置 CI 门禁失败，输出 JSON/CSV/SARIF 报告。要求 Python 3.12+，文档另有独立站点。
 
 ## 筛选速览
 
@@ -20,16 +20,16 @@
 
 ## 能力要点
 
-- 仅静态分析，不执行技能代码，输出确定性发现
-- 可选沙箱工件工作流：封装审批计划并模拟验证
-- CI 门禁：按 high 严重级别或评分阈值失败
-- JSON/CSV/SARIF 多种报告输出格式
+- 仅静态分析不执行技能代码，输出确定性发现
+- JSON/CSV/SARIF 多格式报告导出
+- --fail-on 门禁支持 CI 集成
+- 可选沙箱工件流程：封存审批计划并模拟验证
 
 ## 适用场景
 
-- 在 CI 中拦截含高危发现的 agent 技能
-- 审计 SKILL.md 技能文件的安全问题
-- 生成 SARIF 报告接入代码扫描平台
+- 在 CI 流水线中对 agent 技能做安全门禁扫描
+- 安装第三方 SKILL.md 技能前本地审查其安全风险
+- 团队内统一技能安全检查配置并校验
 
 ## 场景标签
 
@@ -55,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-10-30 · 置信度 high · 依据 README sha `dd362d18a3c3` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-27 · 置信度 high · 依据 README sha `d64abfa7979c` · [字段定义](../../DATASET.md)*

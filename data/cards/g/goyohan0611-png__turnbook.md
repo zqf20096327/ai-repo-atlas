@@ -1,10 +1,10 @@
 # goyohan0611-png/turnbook
 
-⭐ 17 · Python · Apache-2.0 · 推送 2026-12-16 · [GitHub](https://github.com/goyohan0611-png/turnbook) · 个人维护 · 中文 README
+⭐ 17 · Python · Apache-2.0 · 推送 2026-12-16 · [GitHub](https://github.com/goyohan0611-png/turnbook) · 个人维护
 
-**本地长期记忆层：让多个 AI 编码代理共享逐字对话记忆**
+**把编码 AI 对话与项目记录本地收集并带出处检索的工具**
 
-面向 Claude Code、Codex、Cursor、Copilot CLI、Gemini CLI 等编码代理的本地长期记忆服务：逐字保存每一轮对话到单个 SQLite 文件，保存时不调用 LLM、零 token 消耗；回答前通过本地检索（词搜索＋本地 EmbeddingGemma 嵌入＋时间）把相关轮次注入消息，经 MCP 提供工具。数据留在本机，无账号无云端，支持跨机共享、文档导入、导出导入与团队共享。LongMemEval 得分 91.8%。
+个人研究/作品集项目：后台收集器读取受支持的编码工具（如 Claude Code）的本地对话记录，写入带时间与项目范围的 SQLite；检索用关键词加 EmbeddingGemma Q4 语义混合搜索，可选安装的'사서'（librarian）用 PyTorch 微调的多语 MiniLM 交叉编码器以 INT8 ONNX 在 CPU 上重排。检索结果通过 MCP 以 brain_context 附时间与出处传给 AI，brain_recall 可回看原始对话。README 记录了检索漏检追踪、嵌入模型对比（LoCoMo 582 题）、重排模型训练与 LongMemEval_S 500 题回答评估。
 
 ## 筛选速览
 
@@ -13,33 +13,33 @@
 | AI 角色 | `ai-ecosystem` | LLM/agent 周边工具 |
 | 许可风险 | `permissive` | Apache-2.0 |
 | 部署形态 | `library` | 以包/库形式分发 |
-| 模型依赖 | — | README 未给出锁定关系 |
+| 模型依赖 | locked-api |  |
 | 硬件要求 | — | 无带数字的原话,不猜 |
 | 安装摩擦 | `low` | 无编译、无系统依赖或容器化 |
 | 成熟度 | `idea` | |
 
 ## 能力要点
 
-- 逐字保存对话，写入时不调用 LLM，零保存 token
-- 单个 SQLite 文件存储，本地搜索（词＋嵌入＋时间＋学习重排序）
-- Claude Code/Codex/Cursor/Copilot CLI/Gemini CLI/OpenCode 等共用同一记忆
-- 支持文档检索、跨 PC 加密共享、导出/导入、团队共享项目记忆
+- 关键词 + EmbeddingGemma Q4 语义混合检索，本地 SQLite 存储
+- 可选 MiniLM INT8 交叉编码器 CPU 重排（资源限制 300MB，超时回退原排序）
+- 通过 MCP 提供 brain_context（带出处）与 brain_recall（原始对话回看）
+- README 附 LoCoMo/LongMemEval 评估数据与本地复现脚本
 
 ## 适用场景
 
-- 在不同 AI 编码代理间共享历史决策与上下文
-- 新会话中让代理回忆昨天/上周的决定与改动
-- 把项目 Markdown 文档与对话一起检索
-- 团队共享项目决策记录而不共享个人记忆
+- 找回以前和编码 AI 讨论过的决策原因与上下文
+- 把过去对话中带出处的片段提供给当前 AI 会话
+- 本地复现其嵌入模型与重排模型的评估实验
 
 ## 场景标签
 
-`Agent 记忆` · 领域:Agent 开发
+`Agent 记忆` `语义搜索` `RAG` `微调` · 领域:Agent 开发
 
 ## 证据(README 行号)
 
-> L7: **No AI summaries: every conversation is kept word for word, so nothing is lost or made up on the way in, and saving
-> L93: - **Free to save, on your PC.** Every turn is stored word for word in one SQLite file: no model
+> L19: 1. 백그라운드 수집기가 지원하는 코딩 도구의 로컬 대화 기록에서 새 메시지를 읽고, 시간과 프로젝트 범위를 붙여 SQLite에 기록한다.
+> L22: 4. `brain_context`는 발췌에 시각과 출처를 붙여 MCP로 AI에 넘긴다. `brain_recall`로 원래 대화와 주변 메시지를 다시 열 수 있다.
+> L5: 코딩 AI를 쓰면서 프로젝트나 대화를 옮길 때마다 같은 작업 규칙을 설명하고, 지난 결정의 이유를 찾으려고 예전 대화를 뒤지는 일이 반복됐다. 턴북은 그 기록을 내 컴퓨터에 모으고, 다음 대화에서 필요한 부분
 
 ## 星数曲线
 
@@ -55,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-10-31 · 置信度 high · 依据 README sha `82b0b80d0eee` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-27 · 置信度 high · 依据 README sha `6aa15a907a2e` · [字段定义](../../DATASET.md)*

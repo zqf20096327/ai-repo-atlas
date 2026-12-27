@@ -2,9 +2,9 @@
 
 ⭐ 17 · Shell · MIT · 推送 2026-12-24 · [GitHub](https://github.com/26zl/fedora-kde-setup) · 个人维护
 
-**Fedora 45 KDE 装机后自动配置脚本集：按硬件适配游戏与桌面环境**
+**Fedora 45 KDE 硬件自适应的装后配置脚本集**
 
-面向 Fedora 45 KDE Plasma 6 Wayland 的装机后配置仓库：通过硬件检测脚本（hw.sh）区分 NVIDIA/AMD/Intel GPU 与台式/笔记本，自动安装驱动、性能调优（tuned/scx）、KDE 终端美化、Snapper 快照、模拟器、安全加固等，另有可选的本地 LLM（Ollama）、Windows 11 虚拟机与大模型开发环境脚本。脚本自行调用 sudo 且拒绝以 root 运行，仅支持 x86_64 的 Fedora 45，原子变体（Kinoite）不支持；恢复点要求默认 Btrfs 布局，其他布局需确认或中止。
+面向 Fedora 45 KDE Plasma 6 (Wayland) 的装后安装指南与自动化脚本：检测 NVIDIA/AMD/Intel GPU 与台式机/笔记本形态并适配驱动、低延迟游戏调优、KDE 美化、安全加固、休眠与音频修复、Snapper 快照、模拟器与可选的 Windows 11 虚拟机；其中 LLM 部分是可选项——通过 ollama-setup.sh 安装 Ollama、模型与 Chatbox，或用 strata-setup.sh 部署更大的 Coder 模型（需 Turing 及更新 NVIDIA 卡与约 86 GB 磁盘）。仅支持 x86_64 与默认 Btrfs 布局，原子变体不受支持。
 
 ## 筛选速览
 
@@ -13,33 +13,32 @@
 | AI 角色 | `ai-enhanced` | 去掉 AI 部分产品仍成立 |
 | 许可风险 | `permissive` | MIT |
 | 部署形态 | `desktop` | 安装包/桌面程序 |
-| 模型依赖 | — | README 未给出锁定关系 |
-| 硬件要求 | — | 无带数字的原话,不猜 |
+| 模型依赖 | local-ok | 支持本地模型 |
+| 硬件要求 | `gpu-24g` | |
 | 安装摩擦 | `high` | 编译与系统依赖俱全 |
-| 成熟度 | `idea` | |
+| 成熟度 | — | 结构信号不足 |
 
 ## 能力要点
 
-- 硬件检测自动适配 NVIDIA（含 580xx 旧卡分支）/AMD/Intel 与台式/笔记本路径
-- 可选脚本安装本地 Ollama 与模型、Windows 11 虚拟机、CUDA 开发环境
-- 预装恢复点依赖 Btrfs 根与同文件系统 /home，非默认布局需确认
-- 含 suspend VRAM 检查、外接显示器恢复等系统服务修复
+- 按 GPU 品牌/代际与台式/笔记本形态自动适配配置
+- 可选本地 LLM：ollama-setup.sh 一键装 Ollama+模型+Chatbox
+- 低延迟游戏调优与 Secure Boot 下 NVIDIA 模块 MOK 注册流程
+- 580xx 老卡分支处理与显存挂起容量检查
 
 ## 适用场景
 
-- 新装 Fedora 45 KDE 后一键完成驱动、游戏性能与美化配置
-- NVIDIA + AMD 混合显卡笔记本/台式机的差异化设置
-- 双系统机器配置 GRUB 记忆上次启动项
-- 在游戏机上额外部署本地 LLM 或 Windows 虚拟机
+- 装完 Fedora 45 KDE 后一键完成驱动、编解码与游戏调优
+- 在 NVIDIA 卡上本地跑 LLM 与聊天界面
+- 台式机/笔记本双系统环境下配置 GRUB 与快照回滚
 
 ## 场景标签
 
- · 领域:操作系统配置/Linux 桌面
+ · 领域:操作系统/桌面环境配置
 
 ## 证据(README 行号)
 
 > L12: Post-installation guide, config files, and scripts for Fedora 45 KDE Plasma 6 on Wayland. Focused on low-latency ga
-> L38: The scripts detect the hardware and adapt to it, so the same repo sets up a gaming desktop or a laptop, with an NVI
+> L31: |`strata-setup.sh`|An NVIDIA card, Turing or newer (tested with 12 GB of VRAM). About 86 GB for the model files on 
 > L32: |`ollama-setup.sh`|An NVIDIA card and about 12 GB of disk: Ollama 2.5 GB, the model 8.7 GB, the Chatbox app 0.2 GB.
 
 ## 星数曲线
@@ -56,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-11-18 · 置信度 high · 依据 README sha `53d3128d0591` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-27 · 置信度 high · 依据 README sha `74bfa776d25e` · [字段定义](../../DATASET.md)*

@@ -2,9 +2,9 @@
 
 ⭐ 16 · Python · 推送 2026-12-24 · [GitHub](https://github.com/stanislavkozlovski/dclaude) · 个人维护
 
-**在 Docker 容器内全权限运行 Claude Code / Codex 的封装器**
+**在 Docker 容器中全自主权限运行 Claude Code 与 Codex 的封装器**
 
-由两个薄 Docker 封装脚本 dclaude 与 dcodex 组成：在目标仓库目录下运行时，将 Claude Code 或 OpenAI Codex CLI 启动到 Docker 容器内并 bind-mount 当前仓库，容器内改动实时反映到宿主机。面向希望给编码 agent 完全自主权限同时限制影响半径的开发者：可配置只读挂载目录（如 ~/Desktop）、路径与宿主机一致、认证与缓存跨运行持久化、SSH agent 转发按需启用且不复制私钥。容器预装 Python 与 Node，首次运行自动构建镜像（约 60 秒），并附带 macOS Docker 磁盘空间诊断与镜像保留策略。
+提供两个 Docker 封装脚本：dclaude 包装 Claude Code，dcodex 包装 OpenAI Codex，在容器中运行编码 CLI 并将当前仓库 bind-mount 进容器，改动实时反映到宿主目录，解决逐条命令人工审批打断流程的问题。支持只读挂载配置（如 ~/Desktop）、路径无缝映射、认证与缓存跨运行持久化、SSH agent 转发（--ssh）、镜像保留与磁盘清理（--space）。默认不挂载 docker.sock、不复制私钥。适用于受信任仓库；容器预装 Python 与 Node，其他语言需自行扩展。
 
 ## 筛选速览
 
@@ -20,21 +20,20 @@
 
 ## 能力要点
 
-- dclaude/dcodex 两条封装命令，容器内改动实时同步宿主机仓库
-- 可配置只读挂载目录，容器无法写入
-- 认证与缓存挂载自宿主机，跨运行持久化
-- 默认不挂载 docker.sock、不提权、不复制 SSH 私钥；附带 Docker 磁盘空间管理与镜像保留策略
+- 仓库目录 bind-mount 进容器，改动实时同步宿主
+- 只读挂载配置与 SSH agent 转发（不复制私钥）
+- 认证/缓存持久化，路径无缝映射
+- --space 镜像保留策略管理 Docker 磁盘占用
 
 ## 适用场景
 
-- 让 Claude Code / Codex 在沙箱内全自主执行长命令链而无需逐条审批
-- 限制编码 agent 的文件访问范围，降低全权限运行的安全风险
-- 在容器内使用与宿主机一致的绝对路径引用文件
-- macOS 上诊断并清理频繁构建累积的 Docker 镜像与缓存
+- 在隔离容器中免审批自主运行编码 agent
+- 限制 agent 对宿主文件系统的写入范围
+- 在容器内通过 SSH 进行 git push
 
 ## 场景标签
 
- · 领域:开发工具/AI agent 运行环境
+`编码 Agent` · 领域:编码与开发
 
 ## 证据(README 行号)
 
@@ -56,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-10-30 · 置信度 high · 依据 README sha `5c7d6cec9686` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-27 · 置信度 high · 依据 README sha `1b253565814f` · [字段定义](../../DATASET.md)*

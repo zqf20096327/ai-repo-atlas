@@ -2,44 +2,44 @@
 
 ⭐ 17 · Jupyter Notebook · MIT · 推送 2026-12-25 · [GitHub](https://github.com/kayas881/comfyui-kaggle) · 个人维护
 
-**在 Kaggle 免费 GPU 上运行 ComfyUI 工作流的 notebook 模板**
+**在 Kaggle 免费 T4 GPU 上运行 ComfyUI 的笔记本**
 
-供 Kaggle 平台使用的 notebook：自动安装 ComfyUI 及 Manager，将 models/input/output 目录软链接到 /tmp 以利用约 73GB 磁盘空间，通过 Pinggy 隧道生成公开 URL 供浏览器访问界面。默认预配置 Wan 2.1 模型示例，用户可修改 Cell 4 的下载列表替换为任意工作流所需模型（SD1.5/SDXL/Flux 等），模型从 Hugging Face 直链下载。限制：T4 15GB 显存、Kaggle 会话约 9 小时、Pinggy 免费层 URL 每次重启变更。
+一个 Kaggle 笔记本，在平台的免费双 T4 GPU 上安装并运行 ComfyUI：用户从官方工作流列表中选择（文生图、图像编辑、带音频的文生视频等），笔记本自动下载所需模型并通过带密钥的私有链接打开 ComfyUI 界面。额外机制包括把第二块 GPU 用于文本编码器、可选 INT8 attention、内置 ComfyUI Manager、支持自定义工作流与节点包、RUN 模式在后台批量执行 API 格式工作流。结果存于 /kaggle/working/output，会话结束需自行下载。受 Kaggle 每周 30 GPU 小时等配额限制。
 
 ## 筛选速览
 
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-ecosystem` | LLM/agent 周边工具 |
-| 许可风险 | `none` | MIT |
+| 许可风险 | `permissive` | MIT |
 | 部署形态 | `None` |  |
 | 模型依赖 | — | README 未给出锁定关系 |
-| 硬件要求 | `gpu-8g` | |
+| 硬件要求 | — | 无带数字的原话,不猜 |
 | 安装摩擦 | `low` | 无编译、无系统依赖或容器化 |
-| 成熟度 | — | 结构信号不足 |
+| 成熟度 | `idea` | |
 
 ## 能力要点
 
-- 在 Kaggle T4 GPU 上安装 ComfyUI 与 Manager
-- models/input/output 软链接到 /tmp，支持 30GB+ 大模型
-- Pinggy 隧道提供公开访问 URL，无需账号
-- 通过修改 Cell 4 下载列表适配任意工作流模型
+- 按名称加载 ComfyUI 官方工作流并自动下载缺失模型
+- 第二块 GPU 承载文本编码器，避免模型反复换入换出
+- 带密钥的访问链接，防止他人使用你的会话
+- RUN 模式后台依次执行 API 导出的工作流，支持 Save & Run All
 
 ## 适用场景
 
-- 无本地 GPU 时在 Kaggle 上运行 ComfyUI 工作流
-- 临时试用大尺寸模型（30GB+）的图像生成工作流
-- 通过浏览器 URL 远程访问 Kaggle 上的 ComfyUI
+- 无本地 GPU 时在 Kaggle 免费额度上跑 ComfyUI 生图
+- 尝试多种官方图像/视频工作流而不用手动下载模型
+- 关闭浏览器后让笔记本在后台批量出图
 
 ## 场景标签
 
-`图像生成` · 领域:内容生成
+`图像生成` `视频生成` · 领域:内容生成
 
 ## 证据(README 行号)
 
-> L3: Run **any** ComfyUI workflow on Kaggle's free GPU (Tesla T4 with 15GB VRAM) using this notebook!
-> L16: - ✅ Full ComfyUI installation with Manager
-> L23: ### Default Setup (Wan 2.1 Chrono Edit)
+> L5: This notebook runs ComfyUI on Kaggle's two free T4 GPUs. You name one of ComfyUI's official workflows, and the noteb
+> L62: `RUN` takes workflow files saved with *Export (API)* in ComfyUI. The notebook runs them one after the other, shows 
+> L66: - **A key in the link.** ComfyUI has no login. Without the key, anyone who finds the address could use your session
 
 ## 星数曲线
 
@@ -55,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-11-02 · 置信度 high · 依据 README sha `4fd0bbcb0a22` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-27 · 置信度 high · 依据 README sha `de4724603bd9` · [字段定义](../../DATASET.md)*

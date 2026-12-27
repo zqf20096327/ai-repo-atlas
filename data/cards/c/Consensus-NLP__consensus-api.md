@@ -2,9 +2,9 @@
 
 ⭐ 18 · MIT · 推送 2026-12-15 · [GitHub](https://github.com/Consensus-NLP/consensus-api) · [官网](https://docs.consensus.app/api-get-started) · 组织维护
 
-**Consensus 学术搜索的 REST API：检索 2.2 亿+ 篇同行评审论文**
+**为 RAG/AI 代理提供 4 亿+学术论文语义搜索的 REST API**
 
-Consensus 官方 API 仓库，提供对 2.2 亿+ 篇同行评审论文语料库的单端点搜索：一次调用返回按相关性排序的论文，附带引用数、研究元数据（研究类型、样本量、人群类型等）、期刊质量信号（SJR 分位）与全文摘录。支持按年份、研究设计、方法学严谨性、医学模式等过滤。自助获取 API key，付费计划含 API 用量；另提供 MCP 服务器供 Claude、ChatGPT、Cursor 等 AI 助手远程调用。旧端点 /v1/quick_search 已声明废弃，2027-02-07 移除。
+Consensus 提供的 REST API，对 4 亿+学术文章（含全部 PubMed）做语义搜索，单次调用返回相关性排序的论文及 DOI、引用数、研究类型、样本量、期刊分区与要点摘要；另提供 Threads 端点由研究代理返回带引用的书面答案。面向构建 RAG、AI 代理与文献综述工具的开发者。通过 API key 鉴权，免费账户可用，付费计划解锁全文摘录与更高配额；/v1beta 引用端点为 beta，/v1/quick_search 将于 2027-02-07 移除。
 
 ## 筛选速览
 
@@ -20,26 +20,27 @@ Consensus 官方 API 仓库，提供对 2.2 亿+ 篇同行评审论文语料库�
 
 ## 能力要点
 
-- 220M+ 同行评审论文语料的相关性排序搜索
-- 结果含引用数、研究元数据、SJR 期刊质量信号与通俗要点
-- 可选语义相关性评分与全文摘录（付费计划）
-- 提供 MCP 服务器供 AI 助手客户端接入
+- 单次调用返回相关性排序论文与 DOI、引用数、研究类型、样本量、SJR 分区等证据信号
+- Threads API 由研究代理执行多步检索并返回带引用的书面答案
+- 支持 19 种研究设计、期刊质量、医学模式等多维过滤器
+- 提供 MCP 服务器供 Claude、ChatGPT、Cursor 等 MCP 客户端远程接入
 
 ## 适用场景
 
-- 构建以可引用同行评审文献为依据的 LLM/RAG 应用
-- 文献发现与系统性综述工具开发
-- 为临床与政策团队构建证据面板
+- 为 RAG 流水线检索可引用的同行评审论文与全文片段
+- 给 AI 代理配备文献搜索工具或委托整个研究任务
+- 构建文献综述与系统性综述的筛选与监测工具
+- 核查草稿中的论断是否被所引论文支持
 
 ## 场景标签
 
-`语义搜索` `科研工具` · 领域:知识与检索
+`RAG` `语义搜索` `科研工具` · 领域:知识与检索
 
 ## 证据(README 行号)
 
-> L10: The Consensus API is a REST API for searching academic literature: one call returns relevance-ranked, peer-reviewed
-> L87: - LLM and RAG applications grounded in citable, peer-reviewed sources
-> L94: Looking to use Consensus inside an AI assistant instead of your own code? The Consensus MCP server gives Claude, Ch
+> L10: The Consensus API is a REST API for semantic search over **400M+ scholarly articles, including 350M peer-reviewed p
+> L12: Use it to ground LLM answers, RAG pipelines and AI agents in real, citable research, or to build literature review,
+> L115: - **RAG and LLM grounding.** Retrieve peer-reviewed papers and full-text passages to ground a chatbot or assistant
 
 ## 星数曲线
 
@@ -55,4 +56,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-10-29 · 置信度 high · 依据 README sha `f3cb4a1efe26` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-27 · 置信度 high · 依据 README sha `43b11e813b9c` · [字段定义](../../DATASET.md)*

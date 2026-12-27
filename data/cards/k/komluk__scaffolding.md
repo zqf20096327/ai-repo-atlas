@@ -2,9 +2,9 @@
 
 ⭐ 17 · JavaScript · MIT · 推送 2026-12-11 · [GitHub](https://github.com/komluk/scaffolding) · 个人维护
 
-**Claude Code 的纯 markdown 多 agent 编排插件：13 agent+技能+守卫钩子**
+**给 Claude Code 用户的 spec 驱动多 Agent 编排插件**
 
-面向 Claude Code 用户的插件，以纯 markdown 文件形式提供多 agent 编排：13 个专职 agent（analyst/architect/developer/reviewer 等）、39 个技能、20 个命令与 18+ 个安全/生命周期钩子，支持 spec 驱动工作流、按阶段指定模型层级（sonnet/opus/haiku）与文件式三层 agent 记忆；全部运行在 Claude Code 自带运行时上，无需后端与数据库。跨设备语义记忆为可选，需自建 mem0 后端，缺失时优雅降级。通过 /plugin 命令安装，依赖 git 与 Claude Code CLI。
+以纯 markdown 形式分发的 Claude Code 插件：提供 13 个专职 agent（分析师/架构师/开发者/审查者/调试者等）、39 个可复用技能、21 条命令与 20 个守卫 hook，按阶段声明模型层级（opus/sonnet/haiku），并支持 OpenSpec 风格的规格驱动工作流与 agent 间点对点通信。无需后端、数据库或常驻进程，全部编排逻辑运行在 Claude Code 内置环境；可选的跨设备语义记忆后端（mem0+pgvector+Ollama）默认关闭，缺失时优雅降级。安装需 Claude Code CLI、git 与 node>=22。
 
 ## 筛选速览
 
@@ -13,33 +13,33 @@
 | AI 角色 | `ai-ecosystem` | LLM/agent 周边工具 |
 | 许可风险 | `permissive` | MIT |
 | 部署形态 | `self-host` | docker 或自建部署 |
-| 模型依赖 | locked-api |  |
+| 模型依赖 | local-ok | 支持本地模型 |
 | 硬件要求 | — | 无带数字的原话,不猜 |
 | 安装摩擦 | `low` | 无编译、无系统依赖或容器化 |
 | 成熟度 | — | 结构信号不足 |
 
 ## 能力要点
 
-- 13 个专职 agent + 并行多 agent 协调与 peer-to-peer 通信
-- 18+ 安全/生命周期钩子：拦截破坏性命令、禁用越权子 agent
-- 按阶段模型层级：analyst/architect/reviewer 可声明 opus + effort: high
-- 文件式三层 agent 记忆协议，可选 mem0 后端实现跨设备语义记忆
+- 13 个专职 agent 与 35+ 技能、21 条命令、20 个 hook 的纯 markdown 编排配置
+- 分阶段模型层级声明与跨模型审查（reviewer 用更高层级模型）
+- 3 层文件式 agent 记忆协议（共享/agent/会话），可选向量语义记忆
+- 18 个安全与生命周期 hook，默认不改变既有行为，全部开关 opt-in
 
 ## 适用场景
 
-- 在 Claude Code 中以 spec 驱动方式分解并执行软件工程任务
-- 团队仓库通过提交的 CLAUDE.md 让编排协议随代码分发
-- 让不同阶段使用不同模型层级并做跨模型代码审查
+- 在 Claude Code 中以规格驱动方式拆分分析、架构、开发、审查等工程任务
+- 通过并行多 agent 分发工作并用守卫 hook 拦截危险命令
+- 跨设备持久化并召回 agent 洞察（启用自托管语义记忆后端）
 
 ## 场景标签
 
-`多智能体` `编码 Agent` `Agent 记忆` · 领域:Agent 开发
+`编码 Agent` `多智能体` `Agent 记忆` · 领域:Agent 开发
 
 ## 证据(README 行号)
 
-> L5: Spec-driven multi-agent orchestration for Claude Code — pure markdown, zero backend,
 > L11: `claude-scaffolding` is a portable, markdown-only Claude Code configuration. It
-> L12: provides multi-agent orchestration, a library of reusable skills, guardrail
+> L22: **Multi-agent orchestration purpose-built for software engineering.**
+> L50:  its report. The plugin emits only literal `sonnet`/`opus`/`haiku`; backend
 
 ## 星数曲线
 
@@ -55,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-10-30 · 置信度 mid · 依据 README sha `72b2d4dffd54` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-27 · 置信度 mid · 依据 README sha `e6d88838ae7a` · [字段定义](../../DATASET.md)*

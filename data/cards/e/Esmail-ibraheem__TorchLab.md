@@ -2,9 +2,9 @@
 
 ⭐ 18 · Python · MIT · 推送 2026-11-05 · [GitHub](https://github.com/Esmail-ibraheem/TorchLab) · 个人维护
 
-**个人深度学习实验室：从理论到 PyTorch 论文复现到自建框架**
+**从数学原理到论文复现的深度学习实践学习库**
 
-个人维护的开源机器学习/深度学习学习与研究仓库，按六个阶段组织：用 NumPy 实现经典 ML 算法、推导深度学习数学理论、学习 PyTorch 内部机制、用 PyTorch 复现研究论文（含 Transformer 实现）、从零构建 PyTorch 风格的教学框架（已完成前向模式自动微分组件）、在自建框架上复现架构并与 PyTorch 对比。仓库声明为进行中：多数阶段仅有教学大纲或路线图，论文目录中的条目为候选而非已完成复现，自建框架明确不替代生产级 PyTorch。通过 git clone 获取，各包安装运行方式不一。
+个人开源的机器学习与深度学习实验室，按六个递进阶段组织：NumPy 实现经典 ML、推导神经网络数学、学习 PyTorch 内部机制、用 PyTorch 复现研究论文、从零构建迷你框架 TinyTorch（前向自动微分已完成）、再在新框架上重实现架构。主体为教学大纲、论文目录、代码与 notebook；处于进行中状态，多数阶段仅有大纲，各包安装细节需查阅各自文档。
 
 ## 筛选速览
 
@@ -20,16 +20,16 @@
 
 ## 能力要点
 
-- 六阶段路径：经典 ML → 理论 → PyTorch → 论文复现 → 自建框架 → 框架上复现
-- 已实现前向模式自动微分（双数与切线传播）组件
-- 维护研究论文阅读与实现目录（含 Hinton 等出版物）
-- 提供 Transformer 论文实现包及翻译示例
+- 六阶段学习路径：理论推导→PyTorch 实现→自建框架
+- 研究论文复现目录，覆盖视觉、Transformer、生成模型、语音、强化学习
+- 已实现基于对偶数的前向自动微分组件
+- 规划 PPO/DPO 微调的 RLHF 包
 
 ## 适用场景
 
-- 系统学习深度学习理论与 PyTorch 内部机制
-- 阅读并复现研究论文的 PyTorch 实现
-- 学习如何从零构建自动微分与张量框架
+- 系统学习机器学习与深度学习的数学原理并动手实现
+- 查找并复现经典论文的 PyTorch 实现
+- 通过自建迷你框架理解自动微分与框架内部机制
 
 ## 场景标签
 
@@ -37,9 +37,9 @@
 
 ## 证据(README 行号)
 
-> L29: 4. **Research implementations:** Read and reproduce influential deep learning papers using PyTorch.
-> L30: 5. **Torch from scratch:** Build a minimal deep learning framework, from automatic differentiation to neural networ
-> L109: ## 04 · Research Papers in PyTorch
+> L20: **TorchLab** is my personal, open-source laboratory for understanding machine learning and deep learning by impleme
+> L51: |04 · Papers in PyTorch|Paper explanations, implementations, experiments, and a research catalog|Active|
+> L163: This is an educational framework under development, not a replacement for production PyTorch.
 
 ## 星数曲线
 
@@ -55,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-10-29 · 置信度 high · 依据 README sha `b1d44cd94654` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-27 · 置信度 high · 依据 README sha `26342d05b7a1` · [字段定义](../../DATASET.md)*

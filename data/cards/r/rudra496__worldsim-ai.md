@@ -2,9 +2,9 @@
 
 ⭐ 17 · Python · MIT · 推送 2026-12-11 · [GitHub](https://github.com/rudra496/worldsim-ai) · [官网](https://rudra496.github.io/worldsim-ai/) · 个人维护
 
-**AI 驱动的数字孪生仿真平台：建模预测优化现实系统**
+**AI 驱动的世界/系统仿真平台：建模、预测并优化真实系统**
 
-开源（MIT）的智能体仿真与数字孪生平台，面向智慧城市、工厂、电网、物流等系统的建模、预测与优化。提供 4 类智能体（车辆/人/机器/能源单元）、2D 网格与图世界、8 种场景区类型；AI 部分含 PyTorch LSTM 时间序列预测（无 PyTorch 时回退 NumPy）、自编码器异常检测、线性规划资源优化、Gymnasium 兼容强化学习环境及 Planner/Predictor/Optimizer 多智能体协调。支持 Three.js 3D 可视化、MQTT/文件/REST 数据接入、gRPC 多节点分布式、GIS 集成与插件系统。Docker 一键启动，Python 3.10+，FastAPI 后端 + React 前端。
+基于 Python + FastAPI + React 的 agent 仿真平台，对智慧城市、工厂、电网、物流等系统建模。核心机制：4 类 agent（车辆/人/机器/能源单元）在 2D 网格与图世界运行，PyTorch LSTM 做时序预测（无 PyTorch 时回退 NumPy），自编码器做异常检测，PPO/Q-learning 强化学习，仿真-预测-优化-修正的自适应闭环；支持 MQTT/文件/REST 实时数据接入、多节点分布式仿真、数字孪生同步（live/replay/hybrid）与 Three.js 3D 可视化。提供 Docker 一键启动、CLI 工具与 8 个内置演示场景。
 
 ## 筛选速览
 
@@ -16,20 +16,21 @@
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |
 | 安装摩擦 | `low` | 无编译、无系统依赖或容器化 |
-| 成熟度 | — | 结构信号不足 |
+| 成熟度 | `idea` | |
 
 ## 能力要点
 
-- PyTorch LSTM 时间序列预测与自编码器异常检测
-- Gymnasium 兼容 RL 环境与 PPO/Q-learning 智能体
-- 8 个内置场景（智慧城市交通、工厂、电网、供应链等）
-- 数字孪生三模式（live/replay/hybrid）+ GIS + 插件市场
+- 4 类 agent 的多智能体仿真，8 种区域类型与资源管理
+- LSTM 时序预测 + 自编码器异常检测（PyTorch 可选，NumPy 回退）
+- Gymnasium 兼容 RL 环境与自适应反馈闭环
+- Three.js 交互式 3D 可视化与 REST/WebSocket API
 
 ## 适用场景
 
-- 对城市交通或工厂产线做仿真与资源优化实验
-- 接入 IoT 传感器数据构建实时数字孪生
-- 在确定性模式下做可复现的仿真研究并导出结果
+- 模拟智慧城市交通、工厂产线或能源调度的运行
+- 为研究做可复现实验（固定种子、状态快照、多格式导出）
+- 接入 IoT 传感器数据构建数字孪生镜像
+- 游戏与创意叙事中的动态世界生成探索
 
 ## 场景标签
 
@@ -37,7 +38,7 @@
 
 ## 证据(README 行号)
 
-> L9: **AI-Powered Digital Twin Simulation Platform**
+> L11:  Model, predict, and optimize real-world systems — smart cities, factories, energy grids, logistics networks, and m
 > L72: - **PyTorch LSTM predictor** — deep time-series forecasting (NumPy fallback when PyTorch unavailable)
 > L76: - **Reinforcement learning** — Gymnasium-compatible environment with PPO/Q-learning agents
 
@@ -55,4 +56,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-10-31 · 置信度 high · 依据 README sha `a4268b1318aa` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-27 · 置信度 mid · 依据 README sha `d6978c296626` · [字段定义](../../DATASET.md)*

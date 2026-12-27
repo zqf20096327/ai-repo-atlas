@@ -2,9 +2,9 @@
 
 ⭐ 17 · JavaScript · MIT · 推送 2026-12-21 · [GitHub](https://github.com/EPFLiGHT/LiGHT-Conferences-Calendar) · [官网](https://conferences.light-laboratory.org/) · 组织维护
 
-**全球健康领域学术会议截止日期追踪日历与 Slack 提醒机器人**
+**全球健康/人道/AI 会议与截稿日历：倒计时、ICS 导出、Slack 提醒**
 
-面向全球健康与人道响应研究的会议日历网站：以 YAML 静态文件存储会议数据（无数据库），提供时区感知的截止日期倒计时、搜索过滤、ICS 导出至 Google/Apple/Outlook 日历、演讲者页面，以及带每日摘要和 DM 提醒（截止前 30/7/3 天）的 Slack 机器人。数据保鲜由两个每月 GitHub Actions 完成：从 OpenReview API 同步，以及抓取会议官网页面并用 OpenAI 模型抽取截止日期（要求附带原文引句并校验）；另有 Action 自动发现瑞士境内新会议。技术栈为 Next.js 16 静态导出，Slack 路由部署于 Vercel，状态存 Upstash Redis。由 EPFL LiGHT Lab 成员构建。
+面向全球健康与人道响应领域的会议事件追踪站点，收录学术会议、行业峰会与 workshop，提供时区感知倒计时、日历视图、搜索过滤、ICS 导出与 Slack 机器人提醒（截止前 30/7/3 天 DM）。无数据库，数据以 YAML 编写并静态部署，浏览器端解析；两个每月 GitHub Action 分别经 OpenReview API 与 LLM 抓取（OpenAI 模型抽取日期，须附原文引句并在 PR 中校验）更新截止日期，第三个 Action 发现新事件；同步只通过人工合并的 PR 写入。
 
 ## 筛选速览
 
@@ -20,16 +20,16 @@
 
 ## 能力要点
 
-- 无数据库架构：会议数据以 YAML 静态文件发布，浏览器端解析
-- Slack 机器人提供斜杠命令、每日摘要与截止前 30/7/3 天 DM 提醒
-- OpenReview API 月度同步与 LLM 抽取官网截止日期（引句核验后开 PR）
-- ICS 导出单个会议或整份日历
+- YAML 数据 + 静态部署，无数据库，CI 校验 schema
+- OpenReview API 月度自动同步 13 个 ML/健康会议截止日期
+- LLM 抓取会议网站日期，每个日期须附原文引句校验
+- Slack bot 支持每日摘要、slash 命令与 DM 提醒
 
 ## 适用场景
 
-- 追踪相关学术会议的投稿截止日期与时间
-- 把会议日历导入我自己的日历应用
-- 在 Slack 频道接收截止日期每日摘要和提醒
+- 追踪 NeurIPS/CVPR 等会议的投稿截止日期
+- 在 Slack 中接收截止日期倒计时提醒
+- 查找全球健康与人道领域的峰会与活动
 
 ## 场景标签
 
@@ -38,7 +38,8 @@
 ## 证据(README 行号)
 
 > L3: **Discover conferences and events relevant to global health and humanitarian response. Track opportunities, key date
-> L21: - **Deadline index.** Every tracked venue with a live countdown, in your own timezone. Search by name or keyword, f
+> L137: Most health conferences are not on OpenReview, so a second monthly Action (`pnpm sync:llm`) fetches each
+> L138: venue's important-dates page and asks an OpenAI model to pull out the deadlines, registration and
 
 ## 星数曲线
 
@@ -54,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-10-30 · 置信度 high · 依据 README sha `e4eff70ff3c5` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-27 · 置信度 high · 依据 README sha `d5757f507173` · [字段定义](../../DATASET.md)*

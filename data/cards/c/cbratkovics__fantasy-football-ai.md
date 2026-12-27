@@ -2,9 +2,9 @@
 
 ⭐ 17 · Python · MIT · 推送 2026-12-22 · [GitHub](https://github.com/cbratkovics/fantasy-football-ai) · [官网](https://fantasy-football-ai.vercel.app) · 个人维护
 
-**面向NFL梦幻橄榄球玩家的每周得分预测与决策工具**
+**给梦幻橄榄球玩家输出每周 NFL 球员得分预测的 ML 流水线**
 
-基于 nflverse 数据的每周 NFL 梦幻橄榄球得分预测流水线：按 QB/RB/WR/TE 位置训练随机森林模型（XGBoost 为挑战者），使用 65 个严格滞后的 as-of 特征并做泄漏测试，在 2024 冻结测试季与 2025 样本外赛季上对照因果基线评估；GMM 生成选秀分层。GitHub Actions 每周二拉数、跑数据契约与 PSI 漂移检测后自动决定发布/保持/晋升。提供 FastAPI（Hugging Face Docker Space）与 Next.js 前端，含 Decision Lab 决策记录回放功能。明确声明全流程无 LLM 参与。
+从 nflverse 数据生成 QB/RB/WR/TE 每周梦幻得分预测：每个位置一个随机森林模型加 XGBoost 挑战者，65 个严格滞后特征并带泄漏测试，在 2024/2025 两个赛季上与因果滚动均值基线做时间验证；每次评估输出带输入哈希与提交记录的 JSON 工件。GitHub Actions 每周自动重新评分并自主决定发布/暂缓/晋升。服务端为 Hugging Face 上的 FastAPI（Docker 镜像），前端为 Vercel 上的 Next.js，含 Decision Lab 决策记录与回放功能。
 
 ## 筛选速览
 
@@ -20,25 +20,26 @@
 
 ## 能力要点
 
-- 按位置训练随机森林模型，65 个严格滞后特征并有泄漏测试
-- 每周 GitHub Actions 作业：数据契约→PSI 漂移→评分→影子评估→发布/保持/晋升
-- 评估结果以带输入哈希与提交号的 JSON 工件为准，API 原样提供
-- dbt Core + dbt-duckdb/MotherDuck 构建奖章层数据仓库（26 模型、97 测试）
+- 每周自动评分流水线：数据契约→PSI 漂移→评分→影子评估→发布/暂缓/晋升
+- 65 个滞后特征的 as-of 特征模块，附带真实数据上的泄漏测试
+- 滚动起点折叠评估，全部结果以带哈希的 JSON 工件形式发布
+- Decision Lab 提供 start/sit 决策对比、假设调整与可回放凭证
 
 ## 适用场景
 
-- 每周获取 NFL 球员梦幻得分预测做首发/替补决策
-- 在 Decision Lab 中对比候选球员并导出可回放校验的决策凭证
-- 参考其时间序列验证与工件化评估方法做 MLOps 实践
+- 每周获取 QB/RB/WR/TE 的梦幻得分投影作为阵容决策参考
+- 在 Decision Lab 中对比多个候选球员并记录决策复盘
+- 参考其时序验证与无泄漏评估方法构建体育预测流水线
 
 ## 场景标签
 
-`MLOps` `数据分析` · 领域:效率与自动化
+`MLOps` · 领域:训练与推理
 
 ## 证据(README 行号)
 
 > L34: Weekly NFL fantasy-point projections for QB / RB / WR / TE, built so that **every number can be
-> L45:  One as-of feature module (65 lagged features) · RandomForest champion, XGBoost challenger, per position · residual
+> L37: that cannot see the future, and a GitHub Actions job that re-scores each week and decides on its
+> L47:  Weekly job: data contracts → drift (PSI) → score → shadow-evaluate → publish / hold / promote · stateless FastAPI 
 
 ## 星数曲线
 
@@ -54,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-10-30 · 置信度 high · 依据 README sha `ca272b490c46` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-27 · 置信度 high · 依据 README sha `b0629c4f9fca` · [字段定义](../../DATASET.md)*

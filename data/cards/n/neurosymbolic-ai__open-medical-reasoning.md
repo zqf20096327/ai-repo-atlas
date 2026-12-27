@@ -2,9 +2,9 @@
 
 ⭐ 17 · NOASSERTION · 推送 2026-12-26 · [GitHub](https://github.com/neurosymbolic-ai/open-medical-reasoning) · [官网](https://ypipe.com/reasoning/open-medical-reasoning/) · 组织维护
 
-**面向科研的确定性神经符号医学知识模块集合，可本地运行**
+**面向临床研究者的确定性神经符号医学知识模块库**
 
-收录 14 个以 .knowledgemodule/.rules/.triples 格式表达的神经符号临床知识模块，将临床研究与指南符号化为可机读的规则、实验室区间、评分公式与 RDF/SKOS 本体，并附 PMID/DOI 溯源。模块设计为在 YPipe 平台上以 0.8B–32B 本地模型配合确定性规则离线执行，也可通过 MCP 服务器接入 Claude、ChatGPT、Cursor 等 agent 查询模块参数。声明仅供研究与教育用途，非医疗建议。
+该仓库收录 186 个从临床研究与指南符号化而来的 KnowledgeModules，以 .knowledgemodule/.rules/.triples 格式提供确定性符号规则、半开区间实验室参考范围、精确评分公式与 RDF/SKOS 本体，并附带逐字来源引用（PMID/DOI）。运行需下载安装 YPipe 平台（macOS/Windows/Linux），在本地 CPU/NPU 离线执行 0.8B–32B 模型与符号规则；另通过 MCP Server 供 Claude、ChatGPT、Cursor 等 AI 助手接入。声明仅限研究与教育用途，不构成医疗建议。
 
 ## 筛选速览
 
@@ -20,16 +20,16 @@
 
 ## 能力要点
 
-- 14 个临床知识模块，含规则、半开区间、评分公式与 RDF/SKOS 本体
-- 规则附逐字来源引文，直接链接 PMID/DOI
-- 支持 100% 本地离线执行（CPU/NPU，0.8B–32B 模型）
-- 提供 MCP 服务器供 AI agent 检索与执行模块
+- 186 个带 CC-BY-4.0 许可的临床知识模块，附 DOI/PMID 逐字溯源
+- 确定性符号规则与精确公式执行，支持 100% 本地离线运行
+- 提供 MCP Server 与 ypipe_inspect_module / ypipe_evaluate 接口
+- RDF/SKOS 本体与 .ypipe 模块文件格式
 
 ## 适用场景
 
-- 在本地离线环境复现临床研究中的阈值与公式推理
-- 让 AI 编码代理通过 MCP 查询临床阈值与参数而非凭记忆作答
-- 为医疗 AI 研究提供可验证的符号化规则与本体数据
+- 在本地复现临床研究中的阈值与公式计算
+- 让 AI 助手通过 MCP 查询临床参数的精确区间与出处
+- 在数据不出本地的约束下做临床知识推理研究
 
 ## 场景标签
 
@@ -37,9 +37,8 @@
 
 ## 证据(README 行号)
 
-> L32: ## Modules (14)
-> L34: |Study|Areas & Keywords|License|Links|
 > L5: Declarative, machine-verifiable **deterministic neuro-symbolic AI** clinical KnowledgeModules (`.knowledgemodule.ypi
+> L32: ## Modules (186)
 
 ## 星数曲线
 
@@ -55,4 +54,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-17 · 置信度 high · 依据 README sha `334cf819ff6b` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-27 · 置信度 high · 依据 README sha `ec36f77b8545` · [字段定义](../../DATASET.md)*

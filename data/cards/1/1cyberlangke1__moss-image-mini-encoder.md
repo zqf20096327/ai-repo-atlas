@@ -2,9 +2,9 @@
 
 ⭐ 17 · Python · Apache-2.0 · 推送 2026-12-20 · [GitHub](https://github.com/1cyberlangke1/moss-image-mini-encoder) · 个人维护 · 中文 README
 
-**用小型 Qwen3.5 替换 MOSS-Image 9B 文本编码器的投影方案**
+**为 MOSS-Image 提供小参数量 Qwen3.5 文本编码器替换方案**
 
-为 MOSS-Image 文生图模型提供轻量化文本编码器替代方案：用 0.8B/2B/4B 的 Qwen3.5 学生模型加一层逐 token 线性投影适配器，将隐藏状态映射到 4096 维输入 DiT；语言模型推理时冻结仅作特征提取。提供 bf16/int8/w4a8 三种量化的多档规格、Ridge 闭式解训练流程、Hugging Face 权重发布，以及 ComfyUI 自定义节点（MossCLIPLoader）。仅适用于 MOSS-Image 的 4096 维条件输入，跨尺寸混用会报维度错误。
+该项目将 MOSS-Image 默认的 9B 文本编码器替换为 0.8B/2B/4B 的 Qwen3.5，通过 6 层特征抽头与 Ridge 闭式解训练线性投影适配器，将隐藏状态映射到 4096 维输入 DiT，提供 bf16/int8/w4a8 多档量化。README 给出各档显存估算与基准对比数据，并说明小模型在专名识别、画面文字渲染上与 9B 存在差距。以 ComfyUI 自定义节点（MossCLIPLoader）形式接入工作流，代码与适配器权重按 Apache 2.0 发布。
 
 ## 筛选速览
 
@@ -20,16 +20,16 @@
 
 ## 能力要点
 
-- 0.8B/2B/4B 三档学生模型与 bf16/int8/w4a8 量化规格，最小档显存约 1.02 GB
-- 逐 token 线性投影适配器（Ridge 闭式解），语言模型推理时全程冻结
-- 提供 ComfyUI 自定义节点 MossCLIPLoader，CLIP 输出接口与官方标准兼容
-- 附 10 条提示词 × 8 档的出图效果、余弦对齐与耗时评测数据
+- 0.8B/2B/4B 三档学生模型配合 6 层特征抽头的线性投影适配器
+- bf16/int8/w4a8 量化版本，最小档显存估算约 1.02 GB
+- 提供 MossCLIPLoader ComfyUI 节点，接口兼容官方 CLIPLoader
+- 包含 10 条提示词 × 多档位的基准评测文档
 
 ## 适用场景
 
-- 在消费级显卡上降低 MOSS-Image 文本编码器的显存开销
-- 在 ComfyUI 工作流中按显存预算选择不同量化档位出图
-- 基于相同词表的 Qwen3.5 系列做特征对齐实验
+- 消费级显卡上运行 MOSS-Image 时降低文本编码器显存占用
+- 在 ComfyUI 工作流中加载小尺寸 Qwen3.5 编码器
+- 按显存预算在 0.8B/2B/4B 档位间选择合适的量化版本
 
 ## 场景标签
 
@@ -37,8 +37,8 @@
 
 ## 证据(README 行号)
 
-> L5: MOSS-Image 官方默认的 9B 文本编码器体积较大，在消费级显卡上运行时显存压力明显。本项目使用较小尺寸的 **Qwen3.5 (0.8B / 2B / 4B)** 替换原生 9B 文本编码器，通过一层轻量的逐 token 
-> L67: ## 在 ComfyUI 中使用
+> L5: MOSS-Image 官方默认的 9B 文本编码器体积较大，在消费级显卡上运行时显存压力明显。本项目使用较小尺寸的 **Qwen3.5 (0.8B / 2B / 4B)** 替换原生 9B 文本编码器，通过线性投影或 LoRA 微调
+> L87: 把整个仓库放进 `ComfyUI/custom_nodes/` 下，重启 ComfyUI 即可：
 
 ## 星数曲线
 
@@ -54,4 +54,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-11-18 · 置信度 high · 依据 README sha `8c36c2fb2f67` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-27 · 置信度 high · 依据 README sha `d7c5a2fd6717` · [字段定义](../../DATASET.md)*

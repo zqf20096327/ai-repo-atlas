@@ -1,10 +1,10 @@
 # PerryLink/dsh-score
 
-⭐ 17 · TypeScript · Apache-2.0 · 推送 2026-12-26 · [GitHub](https://github.com/PerryLink/dsh-score) · [官网](https://www.npmjs.com/package/dsh-score) · 个人维护 · 中文 README
+⭐ 17 · TypeScript · Apache-2.0 · 推送 2026-12-26 · [GitHub](https://github.com/PerryLink/dsh-score) · [官网](https://www.npmjs.com/package/dsh-score) · 组织维护 · 中文 README
 
-**为 DeepSeek Harness 插件做多维质量评分的 DSH 插件**
+**为 DeepSeek Harness 插件输出带证据链接的五维质量评分卡**
 
-DeepSeek Harness 平台的插件，面向 DSH 插件生态做质量评分：对 GitHub 仓库或 npm 包按五个维度（安装成功、维护活跃、文档完整、安全扫描、协议合规）加权打分，输出风险卡、排行榜与可嵌入徽章。证据来自 gh/npm CLI 探测，无证据的维度记为 no-evidence（0 分且不计入加权），不编造数字；安装成功维度消费 dsh-test-drive 的结果。运行需 gh（已认证）与 npm CLI 在 PATH 上，不执行目标代码。通过 dsh plugin 命令或 npm 渠道安装。
+面向 DeepSeek Harness 的本地五维质量评分器：输入 GitHub 仓库或 npm 包名，仅通过只读 gh api、npm view 与可选 test_drive 域采证，对安装成功率、维护、文档、安全、合规五个维度加权计分（默认权重 25/20/20/20/15），输出带时间戳与来源链接的结构化评分卡及 JSON/Markdown 排行榜；证据缺失维度记 no-evidence 并剔出加权分母。提供模型工具、斜杠命令、后台批量任务与徽章生成四种入口，评分卡可持久化到 storage 域（缺省时降级为内存返回）。
 
 ## 筛选速览
 
@@ -20,26 +20,26 @@ DeepSeek Harness 平台的插件，面向 DSH 插件生态做质量评分：对 
 
 ## 能力要点
 
-- 五维加权评分（默认 install 25 / maintenance 20 / documentation 20 / security 20 / compliance 15）
-- 每个维度记录审计链接（source/detail/observedAt），无证据即 no-evidence 而非编造分数
-- score/score_report/score_badge 工具与 /score 批量后台任务，产出排行榜快照（JSON+Markdown）
-- 生成可嵌入 README 的 shields.io 徽章与五维 JSON（schema: dsh-score/v1）
+- 五维加权评分，每条证据含 source、脱敏 detail 与 observedAt，可追溯
+- 无证据维度记 no-evidence（0 分且不计入加权分母），不做估算
+- 批量评分生成 JSON 与 Markdown 排行榜快照（lb_...）
+- score_badge 生成 shields.io 徽章与五维 JSON
 
 ## 适用场景
 
-- 安装 DSH 插件前评估其质量与风险等级（A–F）
-- 批量给候选插件打分并生成排行榜对比
-- 在插件 README 中嵌入质量徽章
+- 发布前为 DeepSeek Harness 插件生成可追溯的质量评分卡
+- 批量给多个仓库/npm 包打分并产出排行榜
+- 为项目 README 嵌入评分徽章
 
 ## 场景标签
 
- · 领域:AI agent 插件生态/评测
+ · 领域:开发者工具/软件质量评估
 
 ## 证据(README 行号)
 
-> L7: **Multi-dimensional quality scoring for DeepSeek Harness plugins.**
-> L44: Multi-dimensional quality scoring for DeepSeek Harness plugins.
-> L68: - `score` tool — one target through the five-dimension pipeline; returns the structured risk card, or `{ kind: 'bac
+> L17: `dsh-score` 是面向 DeepSeek Harness 的本地五维质量评分器：输入任意 GitHub 仓库或 npm 包名，仅通过只读 `gh api`、`npm view` 与可选 `test_drive` 域采证，输
+> L21: 1. 在 DeepSeek Harness 中安装 `dsh-score`：
+> L59: |`score`|模型工具|对单个 GitHub 仓库或 npm 包执行五维评分；支持 `refresh: true` 与 `background: true`|
 
 ## 星数曲线
 
@@ -55,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-10-31 · 置信度 high · 依据 README sha `53807db951f9` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-27 · 置信度 mid · 依据 README sha `c4af5081573e` · [字段定义](../../DATASET.md)*

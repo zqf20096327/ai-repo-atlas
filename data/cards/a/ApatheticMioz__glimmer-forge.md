@@ -2,9 +2,9 @@
 
 ⭐ 17 · Rust · MIT · 推送 2026-12-26 · [GitHub](https://github.com/ApatheticMioz/glimmer-forge) · 个人维护
 
-**在 RTX 3090 上本地运行 Muse Glimmer 1.5 30B 的 Rust+CUDA 推理引擎**
+**在单张 RTX 3090 上运行 Muse Glimmer 1.5 30B 的本地推理引擎**
 
-单二进制推理引擎，针对 Meta Muse Glimmer 1.5 30B 与单张 24 GB RTX 3090（sm_86）定制，不依赖 llama.cpp/Python/PyTorch 运行时。提供三套 GGUF 配置：1M Q4_K、2M MixedIq、Abliterated+LoRA，内置 DFlash-2 投机解码、16-token Radix KV 缓存、按需 ViT-G/14 视觉、运行时多 LoRA 加载，对外暴露 OpenAI 与 Anthropic 流式 HTTP API。提供 Windows 预编译二进制与源码构建路径，README 明确 Windows 11 + CUDA 13.1 已验证，原生 Linux GPU 服务未测量。
+以 Rust + CUDA 编写的单二进制推理引擎，加载 GGUF 权重，针对 Muse Glimmer 1.5 30B 模型在单张 RTX 3090（sm_86）上提供 1M/2M 统一 KV 池、运行时多 LoRA、ViT-G/14 视觉输入与 DFlash-2 投机解码。对外提供 OpenAI 与 Anthropic 格式的 HTTP/SSE 接口，并附带 bench、spec-bench、selftest 等 CLI 子命令。README 含大量在固定硬件条件下的吞吐、TTFT 与内存对比基准表，Windows 提供经 attestation 签名的预编译发行包。
 
 ## 筛选速览
 
@@ -16,20 +16,20 @@
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |
 | 安装摩擦 | `high` | 编译与系统依赖俱全 |
-| 成熟度 | — | 结构信号不足 |
+| 成熟度 | `idea` | |
 
 ## 能力要点
 
-- 单二进制推理引擎，零 llama.cpp/Python/PyTorch 运行时依赖
-- 三种 GGUF 配置：1M Q4_K、2M MixedIq、Abliterated+运行时多 LoRA
-- 同时提供 OpenAI /v1/chat/completions 与 Anthropic /v1/messages 流式 API
-- DFlash-2 投机解码、Radix KV 缓存、按需 ViT-G/14 视觉编码器
+- 加载标准 GGUF 权重，支持 1M/2M 统一 KV 池与运行时多 LoRA 适配器
+- 提供 OpenAI /v1/chat/completions 与 Anthropic /v1/messages 两种 HTTP/SSE 接口
+- 内置 bench、spec-bench、selftest、vision-test 等 CLI 子命令与 CPU-vs-GPU 校验
+- 预编译 Windows 发行包带 SHA256 校验与 GitHub build-provenance attestation
 
 ## 适用场景
 
-- 在单张 RTX 3090 上本地部署 Muse Glimmer 1.5 30B 的 HTTP 服务
-- 为兼容 OpenAI/Anthropic API 的 agent 框架提供本地推理后端
-- 运行 1M/2M 长上下文推理与基准测试
+- 在单张 RTX 3090 上本地部署 Muse Glimmer 1.5 30B 并通过 OpenAI 兼容接口调用
+- 需要超长上下文（最高 2M token）的推理服务场景
+- 本地运行带图像输入与工具调用的 agent 服务
 
 ## 场景标签
 
@@ -37,8 +37,9 @@
 
 ## 证据(README 行号)
 
-> L21: Glimmer Forge is a single-binary inference engine for **Meta Muse Glimmer 1.5 30B** with zero `llama.cpp`, Python, 
-> L25: - **Supported hardware:** verified on **Windows 11 + RTX 3090 24 GB (`sm_86`) + CUDA 13.1**. WSL Ubuntu builds and 
+> L19: Glimmer Forge is the #1 best all-around and most resource-efficient engine for Meta Muse Glimmer 1.5 30B on a singl
+> L154: |POST /v1/chat/completions|OpenAI chat completions (SSE or non-streaming, tools, base64 images, logprobs, reasonin
+> L147: `glimmer-forge serve` binds 127.0.0.1:18020 by default with a 64 MiB request body limit.
 
 ## 星数曲线
 
@@ -54,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-26 · 置信度 high · 依据 README sha `b87d34ca2edf` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-27 · 置信度 high · 依据 README sha `a49c8a8a7344` · [字段定义](../../DATASET.md)*

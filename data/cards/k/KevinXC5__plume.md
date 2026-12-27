@@ -2,9 +2,9 @@
 
 ⭐ 18 · Go · GPL-3.0 · 推送 2026-12-26 · [GitHub](https://github.com/KevinXC5/plume) · [官网](https://kevinxc5.github.io/plume-site/) · 个人维护 · 中文 README
 
-**给需要多邮箱管理的用户一款轻量原生桌面邮件客户端**
+**面向个人用户的纯 Go 原生桌面邮件客户端，内置 AI 摘要**
 
-基于 Go 与 MyGo 构建、零 CGO 编译的原生桌面邮件客户端，支持 macOS 与 Windows。核心机制包括：IMAP/SMTP 多账号收发与统一收件箱、IMAP IDLE 实时推送与桌面常驻通知、SQLite（WAL+FTS5）本地缓存与全文检索、AES-256-GCM 加密存储授权码、Ed25519 验签增量更新。AI 部分内置多家模型供应商与本地模型的邮件摘要与回复建议生成。安装包体积小，从官网下载或源码构建（Go 1.27+）。
+基于 Go 与 MyGo、零 CGO 构建的 macOS/Windows 原生邮件客户端。核心机制包括 IMAP/SMTP 多账号统一管理（Gmail、Outlook OAuth2 PKCE、QQ、163 等及任意 IMAP/SMTP）、IMAP IDLE 实时推送与降级长连接、SQLite（WAL+FTS5）本地缓存与全文检索、AES-256-GCM 本地加密与 Ed25519 验签增量更新。AI 部分：内置多家模型 API 的摘要与快捷回复、验证码本地离线识别、可选默认关闭的本地 CLI 供 AI 自动化整理邮件（三档权限，不开放发信与删除）。安装包约 7.6-8.2 MB。
 
 ## 筛选速览
 
@@ -20,25 +20,26 @@
 
 ## 能力要点
 
-- 支持 Gmail、QQ、163、iCloud 及自定义 IMAP/SMTP 邮箱的多账号统一收发
-- 内置 DeepSeek、OpenAI、通义千问、Ollama 等模型接口生成邮件摘要与回复建议
-- 纯 Go 零 CGO 原生渲染，虚拟滚动与静置零 CPU 占用
-- IMAP IDLE 实时推送与 FTS5 本地全文检索
+- 多账号统一管理，支持 OAuth2 PKCE 与任意 IMAP/SMTP 邮箱
+- 内置 DeepSeek、OpenAI、智谱、Ollama 等模型接入，生成邮件摘要与快捷回复
+- 本地 FTS5 全文检索、验证码离线识别与一键复制
+- 本地 CLI 分级权限（默认关闭，永不开放发信与永久删除）
 
 ## 适用场景
 
-- 在同一客户端统一管理个人与工作多个邮箱
-- 用本地或云端模型对邮件做摘要和生成回复建议
-- 在不支持 Electron 的低内存设备上收发邮件
+- 在同一客户端统一收发管理多个个人/工作邮箱
+- 用 AI 生成邮件摘要与回复建议
+- 批量清理邮箱空间并保留重要邮件
+- 通过命令行让 AI 代理整理邮件目录与规则
 
 ## 场景标签
 
- · 领域:效率/邮件工具
+ · 领域:桌面工具/邮件客户端
 
 ## 证据(README 行号)
 
 > L7: 基于 Go 与 MyGo 构建的原生桌面邮件客户端，支持 macOS 与 Windows。
-> L60: - **AI 助手**：内置 DeepSeek、OpenAI、通义千问、智谱 GLM、硅基流动、Moonshot Kimi、OpenRouter、Ollama 本地模型及自定义 OpenAI 兼容接口；设置页分为「模型供应商」与「
+> L93: - **广泛模型接入**：内置 DeepSeek、OpenAI、通义千问、智谱 GLM、硅基流动、Moonshot Kimi、OpenRouter、Ollama 本地模型及自定义 OpenAI 兼容接口。
 
 ## 星数曲线
 
@@ -54,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-12 · 置信度 high · 依据 README sha `c6c4e47b912b` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-27 · 置信度 high · 依据 README sha `e89b38f2a697` · [字段定义](../../DATASET.md)*

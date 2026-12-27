@@ -2,17 +2,17 @@
 
 ⭐ 18 · Python · NOASSERTION · 推送 2026-12-10 · [GitHub](https://github.com/DeVenLucaz/llamdrop) · [官网](https://devenlucaz.github.io/DevLuz/llamdrop/) · 个人维护
 
-**让低端 Android/Linux 设备一键运行本地 LLM 的工具**
+**面向低端设备的一键运行本地 AI 模型工具**
 
-面向低端或预算硬件用户的本地 AI 运行工具：自动读取设备 CPU/RAM/GPU/平台，按 5 档分级（Micro 到 High）选择后端（Termux pkg/Vulkan/CPU），从验证模型目录或 HuggingFace 下载匹配 RAM 的 GGUF 量化版本并运行。提供聊天界面（上下文裁剪、会话保存、文件上下文、导出）、RAM/电池监控、Doctor 自修复与自更新。支持 Android(Termux)/Linux/树莓派等 ARM64 设备；v0.10.0 起放弃 macOS/Windows，不支持 iOS。
+在 Android（Termux）、Linux、树莓派等受限硬件上运行本地 GGUF 模型的 TUI 工具。自动读取芯片、RAM/swap/zram、GPU 等硬件信息并分 5 档分类，按档位过滤模型、自动选择量化等级与推理后端（llama.cpp 各构建或 Ollama），下载后本地推理。提供 26 个精选开放权重模型目录、HuggingFace 实时搜索、下载断点续传、RAM 感知的上下文裁剪、doctor 自诊断修复。核心运行时仅用 Python 3.10+ 标准库。macOS 与原生 Windows 已在 v0.10.0 移除支持。
 
 ## 筛选速览
 
 | 维度 | 判定 | 备注 |
 |---|---|---|
-| AI 角色 | `ai-native` | 本体是模型或模型工具 |
+| AI 角色 | `ai-ecosystem` | LLM/agent 周边工具 |
 | 许可风险 | `none` | NOASSERTION |
-| 部署形态 | `None` |  |
+| 部署形态 | `self-host` | docker 或自建部署 |
 | 模型依赖 | local-ok | 支持本地模型 |
 | 硬件要求 | — | 无带数字的原话,不猜 |
 | 安装摩擦 | `low` | 无编译、无系统依赖或容器化 |
@@ -24,26 +24,25 @@
 
 ## 能力要点
 
-- 硬件自动检测与 5 档分级，自动选择后端与量化（Q4/Q2/Q5/IQ）
-- 验证模型目录按 RAM 分层（<1GB 到 12-24GB，含 SmolLM2/Qwen3/DeepSeek R1 等）
-- HuggingFace 实时搜索与 GGUF 全盘扫描、断点续传与 SHA-256 校验
-- Doctor 自修复、引擎独立更新、自更新与多语言 TUI
+- 自动硬件探测与 5 档分类（Micro 至 High），按档位过滤模型并自动选量化
+- 后端自动选择：llama.cpp 的 CUDA/ROCm/Vulkan/IPEX-LLM/CPU 构建或本地 Ollama
+- 26 个精选开放权重模型目录 + HuggingFace 实时搜索与直链下载
+- doctor 自诊断与 [F] 自动修复，RAM 条与电池监控
 
 ## 适用场景
 
-- 在旧安卓手机（Termux）上无 PC 运行本地 LLM 聊天
-- 树莓派/单板机/旧笔记本上按硬件规格自动选模型
-- 低预算、无订阅场景下离线体验开源模型
+- 在 Android 手机上通过 Termux 无 PC 运行本地 AI 模型
+- 给旧笔记本或树莓派配置本地 AI 工作流
+- 按 RAM 自动挑选能跑得动的量化模型并下载
 
 ## 场景标签
 
-`推理引擎` `聊天机器人` · 领域:对话与助手
+`推理引擎` · 领域:训练与推理
 
 ## 证据(README 行号)
 
-> L13: llamdrop is a **free, open-source** tool that lets anyone run a local AI model on whatever device they own — an And
-> L73: - 🤖 **Ollama backend** — auto-detected on Linux/desktop, hardware-aware auto-tuning
-> L74: - 💬 **Stable chat** — automatic context trimming prevents out-of-memory crashes. First exchange always preserved.
+> L15: It **reads your hardware automatically**, detects your exact chip, RAM, swap/zram, GPU, and platform, then filters 
+> L59: - 🧠 **Backend auto-selection** — picks the right backend for each platform/GPU (`llama-cpp` Termux pkg on Android, 
 
 ## 星数曲线
 
@@ -59,4 +58,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-10-18 · 置信度 high · 依据 README sha `0c8f458451dd` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-27 · 置信度 high · 依据 README sha `a0aa77afcb07` · [字段定义](../../DATASET.md)*

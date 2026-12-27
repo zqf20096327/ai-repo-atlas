@@ -2,15 +2,15 @@
 
 ⭐ 31 · TypeScript · 推送 2026-12-26 · [GitHub](https://github.com/Berchez/SteamReveal) · [官网](https://steam-reveal.vercel.app) · 个人维护
 
-**分析 Steam 玩家公开数据，推断其可能位置与密友圈，并给出 CS 作弊概率**
+**Steam 玩家 OSINT 工具：推断位置、好友网络与 CS 作弊概率**
 
-基于 Next.js/TypeScript 的 OSINT 工具，面向 Steam 社区用户：通过好友间公开位置数据的三角化推断目标玩家最可能的位置，按共同好友权重绘制前 20 名密友图谱；针对 Counter-Strike 玩家，Flask 后端的机器学习模型结合评论情感、好友封禁接近度、账号年龄/投入与游戏统计估算作弊概率，Faceit/GamersClub 封禁会直接提升该概率。数据来源为 SteamAPI 与公开资料抓取，支持英/葡/俄/德/西五种语言。README 未给出安装运行命令，仅提供在线访问链接。
+基于 Next.js 和 TypeScript 构建的 OSINT 工具，面向 Steam 社区用户。输入 Steam URL/ID 后抓取好友与公开资料，通过互友密度做地理三角定位，按互连权重映射前 20 个 Close Friends 社交图。对 CS 玩家调用 Flask 机器学习后端，综合评论情感、好友封禁接近度、账号投入与游戏数据估计作弊概率，并用 FACEIT/GamersClub 封禁调整。支持 CS2 大厅批量扫描、可分享判定卡片、Steam OpenID 登录的追踪告警及 8 种语言界面。
 
 ## 筛选速览
 
 | 维度 | 判定 | 备注 |
 |---|---|---|
-| AI 角色 | `ai-enhanced` | 去掉 AI 部分产品仍成立 |
+| AI 角色 | `ai-native` | 本体是模型或模型工具 |
 | 许可风险 | `none` | — |
 | 部署形态 | `None` |  |
 | 模型依赖 | — | README 未给出锁定关系 |
@@ -20,26 +20,27 @@
 
 ## 能力要点
 
-- 基于密友公开位置三角化推断玩家可能位置
-- 按共同连接权重生成前 20 名密友社交图谱
-- 机器学习模型估算 CS 玩家作弊概率（评论情感、封禁史、账号年龄与游戏统计）
-- 支持英/葡/俄/德/西多语言界面
+- 互友密度地理三角定位与加权社交图分析（前 20 Close Friends）
+- 机器学习模型综合评论情感、封禁历史与游戏数据估算 CS 作弊概率
+- CS2 控制台 status 输出批量解析，最多 10 个账号并排比对
+- Steam OpenID 登录后可追踪谁查看了自己的资料及后续封禁告警
 
 ## 适用场景
 
-- 查询 Steam 玩家可能所在地区与其密友圈
-- 对 CS 玩家生成作弊概率报告辅助判断
-- 玩家自行调整隐私设置前了解公开信息暴露程度
+- 查询陌生 Steam 玩家的可能所在地区
+- 分析自己的好友网络找出联系最紧密的好友
+- CS 对局中批量比对多个玩家的封禁状态与作弊概率
+- 查看自己被谁搜索并跟踪被分析账号的后续封禁
 
 ## 场景标签
 
-`网络安全` · 领域:学习与行业
+`网络安全` `网页抓取` · 领域:效率与自动化
 
 ## 证据(README 行号)
 
-> L23: - **Geographic Triangulation (General Steam):** Discovers any player's most likely location by analyzing the public
+> L9: Counter-Strike (CS) players, it also offers a specialized **Cheater Probability** analysis.
 > L25: - **AI Cheater Probability (CS Exclusive):** Calculates the likelihood of a user being a cheater using a machine le
-> L39: - **AI/ML Backend:** Integration with a Flask-based prediction model for CS cheater probability.
+> L50: 4. **AI Prediction (for CS):** A set of features (ban history, comment sentiment, account age/value) is sent to a m
 
 ## 星数曲线
 
@@ -55,4 +56,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-10-26 · 置信度 high · 依据 README sha `694019cfce61` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-27 · 置信度 high · 依据 README sha `83fa57e3a137` · [字段定义](../../DATASET.md)*

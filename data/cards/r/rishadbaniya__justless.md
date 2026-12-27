@@ -2,9 +2,9 @@
 
 ⭐ 16 · Rust · Apache-2.0 · 推送 2026-12-26 · [GitHub](https://github.com/rishadbaniya/justless) · 个人维护
 
-**为编码 agent 压缩工具输出与代码上下文的本地 CLI**
+**为编码 Agent 压缩命令输出与构建本地代码图的 Rust CLI**
 
-位于编码 agent 与其工具之间的本地二进制：通过 hooks、MCP 或 CLI 接入，将命令输出转为分组报告，用本地代码图回答符号定义/调用问题，提供大纲式读取与按符号精确回读。每个字节以 SHA-256 归档于 .justless/，可用 log/expand 按行号精确重放。100% 本地运行、无网络调用、无 LLM 依赖。安装脚本用 Cargo 从源码构建，需 Rust 1.91+ 和 C 编译器。
+单个本地 Rust 二进制，为编码 Agent 提供上下文层：压缩命令输出（cargo test 380 行压至 9 行）、26 语言代码图谱与文件大纲、精确回放归档原文（.justless/runs/）。通过 hooks、MCP 或 CLI 接入多个编码 Agent，含受影响测试选择、PR 影响面审查、密钥脱敏、API 代理与前缀漂移检测。构建需 Rust 1.91+ 与 C 编译器；100% 本地运行，无网络调用与遥测，Apache-2.0 许可。
 
 ## 筛选速览
 
@@ -20,16 +20,16 @@
 
 ## 能力要点
 
-- 命令输出压缩为分组报告，原始输出归档并可按行精确重放
-- 本地代码图支持 query/path/pack/lookup/affected 一调用回答
-- 26 种语言的大纲与符号级 expand/edit
-- 密钥脱敏与仅运行受影响测试
+- 命令输出压缩与自定义过滤器，每次截断可回链到归档精确行
+- 26 语言代码图谱、离线交互式 HTML 图可视化与 AST 安全重构
+- test --affected 覆盖 18 个测试运行器，可区分新增与既有失败
+- 内置密钥脱敏，密钥进入模型上下文前完成掩码
 
 ## 适用场景
 
-- 减少编码 agent 会话中的上下文 token 消耗
-- 让 agent 不读整个大文件即可回答'X 在哪定义、谁调用'
-- 在 Claude Code/Codex/Cursor 等 agent 中通过 hooks 接入
+- 减少编码 Agent 读取工具输出的 token 消耗
+- 离线浏览仓库代码图谱与依赖影响面
+- 在长会话中保留可回放的精确命令输出归档
 
 ## 场景标签
 
@@ -37,9 +37,9 @@
 
 ## 证据(README 行号)
 
-> L12: **justless** sits between your coding agent and its tools. It turns command output into compact reports, answers co
-> L63: Token-saving tools each take one slice of the context window. RTK compresses command output, graphify answers code 
-> L156:  Your agent reaches Justless through hooks, MCP or the CLI. Justless turns commands, code lookups and old tool res
+> L5:  One local Rust binary for your coding agent's entire context layer. Exact originals on demand.
+> L28: Instead of gluing together separate shell wrappers, repo-map tools, AST servers, test selectors, proxies, and secre
+> L38: |**Cache-safe API proxy & recall**|**Headroom**, **context-mode**|`wrap claude\|codex\|gemini`, `proxy --compact-li
 
 ## 星数曲线
 
@@ -55,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-11-21 · 置信度 high · 依据 README sha `1e0b1316d238` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-27 · 置信度 high · 依据 README sha `73c4fec15785` · [字段定义](../../DATASET.md)*

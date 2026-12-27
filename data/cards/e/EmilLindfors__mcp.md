@@ -2,44 +2,43 @@
 
 ⭐ 18 · Rust · MIT · 推送 2026-12-25 · [GitHub](https://github.com/EmilLindfors/mcp) · [官网](https://crates.io/crates/mcp_rs) · 个人维护
 
-**面向微控制器的 Rust MCP 协议实现栈**
+**给 Rust/嵌入式设备编写 MCP 协议程序的最小 crate 集**
 
-用 Rust 编写的 MCP（Model Context Protocol）实现栈，面向 `no_std`、无堆内存的嵌入式环境，目标硬件为 ESP32、RP2040 等微控制器及 Raspberry Pi 网关等小型主机。采用 sans-IO 设计，将协议协商与确认 UI 留在宿主端。由多个 crate 组成：设备侧工具描述与守卫（租约、幂等、限流）、stdio 宿主服务、串口二进制绑定、串口设备转 MCP 服务器网关、RGB 灯测试设备与 ESP32-C6 固件示例。包含模拟器与 SDK 兼容性测试工具。
+一组 Rust crate，用于在微控制器和计算机上实现 MCP（Model Context Protocol）服务端与设备工具：核心库支持 no_std、无堆、sans-IO，设备可通过 WiFi 或串口直连提供 MCP 服务。包含设备语义层（工具描述符、租约、幂等、确认门控）、串口绑定、网关、事件唤醒 agent，以及 RGB 灯、pH 计、摄像头、热泵等示例设备与 ESP32-C6/RP2350 固件。协议版本支持 2026-07-28 与旧客户端 initialize。固件尚未在真实硬件上运行验证。
 
 ## 筛选速览
 
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-ecosystem` | LLM/agent 周边工具 |
-| 许可风险 | `none` | MIT |
-| 部署形态 | `None` |  |
+| 许可风险 | `permissive` | MIT |
+| 部署形态 | `library` | 以包/库形式分发 |
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |
 | 安装摩擦 | `low` | 无编译、无系统依赖或容器化 |
-| 成熟度 | — | 结构信号不足 |
+| 成熟度 | `idea` | |
 
 ## 能力要点
 
-- no_std、无堆、sans-IO 设计，面向微控制器
-- 设备侧守卫机制：租约、幂等性、限流、确认
-- 串口绑定采用 DCP v0.3 帧格式（COBS + CRC + CBOR），设备端无需 JSON 解析器
-- 提供 RGB 灯模拟器与 rmcp SDK 兼容性测试工具
+- no_std、无堆、sans-IO 的 MCP 服务端，微控制器可直接提供服务
+- 设备扩展提供状态资源、验证（pending→verified/mismatch）与确认门控
+- DCP v0.3 串口绑定与 mcp-gateway 将串口设备暴露为 MCP 服务
+- 与官方 Rust SDK（rmcp）的兼容性测试套件
 
 ## 适用场景
 
-- 为 ESP32 等 MCU 设备接入 MCP 协议
-- 通过网关将串口连接的物理设备暴露为 MCP 服务器
-- 验证工具调用后物理状态是否真正改变
+- 让微控制器/传感器以 MCP 工具形式暴露给 AI 客户端
+- 通过串口或 HTTP 将物理设备接入 Claude 等客户端
+- 为设备工具实现租约、幂等与危险操作确认等保护机制
 
 ## 场景标签
 
- · 领域:LLM 基础设施/嵌入式开发
+ · 领域:开发者工具/AI 协议基础设施
 
 ## 证据(README 行号)
 
-> L3: A minimal Rust MCP stack for devices: `no_std`, no heap, sans-IO. It's meant
-> L31: |`mcp-device`|Physical-world semantics for MCP tools: static tool descriptors, strict validation, a device-side gua
-> L33: |`mcp-host`|Serves any `Device` over MCP stdio. Dual-era: 2026-07-28 (stateless, `server/discover`, confirmation vi
+> L3: A minimal Rust MCP stack for devices: `no_std`, no heap, sans-IO. A
+> L38: |`mcp_rs`|The MCP server, for microcontrollers and computers: `no_std`, no heap, no `unsafe`. Serves any `Device` o
 
 ## 星数曲线
 
@@ -55,4 +54,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-22 · 置信度 high · 依据 README sha `8b0955f5deab` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-27 · 置信度 high · 依据 README sha `84d3b874668d` · [字段定义](../../DATASET.md)*

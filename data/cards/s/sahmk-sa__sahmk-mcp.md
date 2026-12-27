@@ -2,9 +2,9 @@
 
 ⭐ 16 · Python · MIT · 推送 2026-12-11 · [GitHub](https://github.com/sahmk-sa/sahmk-mcp) · [官网](https://sahmk.sa/developers) · 组织维护
 
-**让 AI agent 查询沙特股市数据的 MCP 服务器**
+**为 Claude/Cursor 等 AI 代理提供沙特股市数据与投资组合的 MCP 服务器**
 
-SAHMK 官方发布的 Model Context Protocol 服务器，把沙特市场（TASI/NOMU）行情数据以工具形式暴露给 Cursor、Claude Desktop 等 AI 客户端：提供个股/批量报价、公司目录、市场摘要与涨跌榜、板块表现、财报、比率对比、分红、盘口深度、逐笔成交与历史 OHLCV 共 15 个工具。标识符解析由后端 SDK 完成，支持阿拉伯语/英语名称。需 SAHMK_API_KEY，部分工具按订阅计划（Starter/Pro）与权限门控。pip 安装，MIT 许可。
+SAHMK 官方的 MCP 服务器，向 Claude、Cursor 等 AI 代理提供沙特市场实时数据（TASI 与 Nomu）、公司基本面、财务报表、分红、盘口深度与逐笔成交，以及用户的 SAHMK 投资组合读写操作（创建、记账、冲正、持仓对账），共暴露 24 个工具。提供两种接入方式：SAHMK 托管的远程服务器（OAuth 登录）或本地 pip 安装的命令行（需配置 SAHMK_API_KEY 环境变量）。多数高级工具受订阅计划（Starter/Pro）或权限门控限制。
 
 ## 筛选速览
 
@@ -20,16 +20,17 @@ SAHMK 官方发布的 Model Context Protocol 服务器，把沙特市场（TASI/
 
 ## 能力要点
 
-- 15 个工具覆盖报价、财报、盘口深度、逐笔成交与历史数据
-- 标识符支持数字代码、阿拉伯语/英语公司名与别名，歧义返回候选
-- 提供 Claude Desktop 与 Cursor 的 MCP 配置示例及直接 CLI 运行方式
-- 部分工具按订阅计划门控（Starter/Pro），错误透传底层 API
+- 24 个 MCP 工具覆盖行情、基本面、财务比率、分红、盘口深度与逐笔成交
+- 投资组合工具支持创建、交易录入、冲正与按目标持仓对账（含 dry-run 机制）
+- 提供托管远程服务器（OAuth）与本地 pip 包两种接入方式
+- 标识符解析由 SAHMK API 完成，支持数字代码、阿拉伯语/英语公司名与别名
 
 ## 适用场景
 
-- 在 Cursor 或 Claude Desktop 里用自然语言查询沙特股价和市场摘要
-- 让 AI 助手对比多只沙特股票的指标与板块表现
-- 通过 companies_list 先发现股票代码再查财报和历史行情
+- 在 Claude Desktop 或 Cursor 中用自然语言查询沙特股市行情与公司财务
+- 通过 AI 助手读取和管理自己的 SAHMK 投资组合与交易记录
+- 用 AI 代理对比多只股票的归一化财务指标
+- 查询股票历史 OHLCV 与近期成交明细
 
 ## 场景标签
 
@@ -37,9 +38,8 @@ SAHMK 官方发布的 Model Context Protocol 服务器，把沙特市场（TASI/
 
 ## 证据(README 行号)
 
-> L7: Official SAHMK MCP server for SAHMK — use Saudi market data inside AI agents such as Cursor and Claude Desktop.
-> L9: This MCP exposes a curated set of Sahmk tools for AI agents, so assistants can query the Saudi market in natural lan
-> L40: - Use **MCP** for interactive agent workflows in tools like Cursor and Claude Desktop.
+> L7: Official SAHMK MCP server. It gives AI agents such as Claude and Cursor live Saudi market data (TASI and Nomu), fund
+> L18: Both expose the same 24 tools over the same data, and your plan decides what each tool returns either way. To use t
 
 ## 星数曲线
 
@@ -55,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-10-31 · 置信度 high · 依据 README sha `ae49aeef14c2` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-27 · 置信度 high · 依据 README sha `5275bd4ee836` · [字段定义](../../DATASET.md)*

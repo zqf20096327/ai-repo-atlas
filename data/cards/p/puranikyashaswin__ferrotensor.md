@@ -2,9 +2,9 @@
 
 ⭐ 18 · Rust · Apache-2.0 · 推送 2026-12-26 · [GitHub](https://github.com/puranikyashaswin/ferrotensor) · [官网](https://ferrotensor.dev) · 个人维护
 
-**在自有 GPU 上预训练/微调/运行语言模型的 Rust CLI 与张量框架**
+**在本地 GPU 上预训练、LoRA 微调并运行语言模型的 Rust CLI**
 
-单个 Rust 二进制（ferrotensor-cli），提供从 GPU 检查、显存规划、随机权重预训练、LoRA 微调、聊天、适配器合并到导出 GGUF 的完整命令路径；内核用 WGSL 编写，经 wgpu 运行于 Vulkan/Metal/DX12。运行时无 Python，`cargo build` 即工具链。梯度在 CI 中与 PyTorch autograd 校验；README 注明编译版 PyTorch 仍更快、显存更高，AMD 仅过 info --check，Intel 未实测。另提供 pip 安装的 Python 绑定。
+Ferrotensor 是一个以单一 CLI 分发的 Rust 深度学习框架：内核用 WGSL 编写、经 wgpu 运行在 Vulkan/Metal/DX12 后端上，运行时无 Python 依赖。命令链覆盖 GPU 检查（info --check）、按显存规划训练配置（plan）、LoRA 微调、pretrain、chat、adapter 合并以及导出 GGUF v3 供 llama.cpp 与 Ollama 加载，还提供 OpenAI 兼容的本地推理服务。梯度与 PyTorch autograd 在 CI 中做数值对齐校验；文档如实标注编译版 PyTorch 与 MLX-LM 在部分指标上更快、AMD/Intel 真机尚未测试。需 Rust 1.88+，Apple silicon 可取预编译二进制。
 
 ## 筛选速览
 
@@ -20,17 +20,17 @@
 
 ## 能力要点
 
-- plan 命令按 GPU 显存自动选择 batch、序列长度与 checkpointing
-- export-gguf 生成 GGUF v3 文件供 llama.cpp/Ollama 加载
-- serve 提供 127.0.0.1 的 OpenAI chat completions API（无鉴权）
-- 梯度与 PyTorch autograd 在每个 PR 的 CI 中校验（差值 <1e-6）
+- WGSL 内核经 wgpu 运行于 Vulkan、Metal、DX12 后端，运行时无 Python
+- plan 子命令按本机 GPU 显存选择 batch size、序列长度与 checkpointing
+- 导出 GGUF v3 文件供 llama.cpp 与 Ollama 加载
+- CI 中梯度与 PyTorch autograd 对齐至 1e-6 内
 
 ## 适用场景
 
-- 在消费级 GPU/Apple silicon 上对小型 Llama 风格模型做 LoRA 微调
-- 将微调后模型合并并导出 GGUF 供 Ollama 本地运行
-- 从随机权重预训练小型模型用于学习实验
-- 通过本地 OpenAI 兼容接口把模型接入编辑器或 agent
+- 在自有消费级 GPU 上对小型 Llama 风格模型做 LoRA 微调
+- 把微调后的模型合并导出为 GGUF 并导入 Ollama 运行
+- 在 Apple silicon 芯片的 Mac 上进行本地模型训练与推理
+- 通过本地 OpenAI 兼容 API 向编辑器或 agent 提供模型服务
 
 ## 场景标签
 
@@ -39,9 +39,8 @@
 ## 证据(README 行号)
 
 > L13: Ferrotensor is one binary that takes a language model from a GPU check to a
-> L14: model that runs in Ollama. `cargo install ferrotensor-cli` gives you one
-> L20: Python at runtime: `cargo build` is the whole toolchain.
-> L68: The `ferrotensor` command (crate `ferrotensor-cli`) takes a small
+> L15: command path: pretrain from random weights, fine-tune with LoRA on a plan that
+> L17: file for llama.cpp and Ollama. The kernels are written in WGSL and run through
 
 ## 星数曲线
 
@@ -57,4 +56,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-21 · 置信度 high · 依据 README sha `5a4dd3dfe76d` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-27 · 置信度 high · 依据 README sha `6228c1281756` · [字段定义](../../DATASET.md)*

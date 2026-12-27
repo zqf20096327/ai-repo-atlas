@@ -2,9 +2,9 @@
 
 ⭐ 17 · Python · Apache-2.0 · 推送 2026-12-22 · [GitHub](https://github.com/modelscope/modelscope_hub) · 组织维护 · 中文 README
 
-**ModelScope Hub 官方 Python SDK 与 CLI，管理模型/数据集等 AI 资产**
+**连接 ModelScope Hub 的官方 Python SDK 与 CLI，管理模型数据集**
 
-ModelScope 官方的 Python 客户端：通过单一 HubApi 类或 ms-hub 命令行访问 ModelScope Hub 上的模型、数据集、Studio spaces、技能与 MCP 服务器，覆盖下载、上传、部署、密钥管理与缓存检查。下载路径支持 HTTP Range 断点续传、并行分片、重试与 SHA256 校验。面向在 ModelScope 生态中获取和管理 AI 资产的开发者，需 Python 3.10+，依赖仅 requests/tqdm/filelock/urllib3。
+ModelScope Hub 的官方 Python 客户端，通过统一 HubApi 类与 ms-hub CLI 对模型、数据集、Studio 空间、技能与 MCP 服务器进行下载、上传与管理。下载侧提供断点续传、并行分块、重试退避、SHA256 校验与多进程文件锁；v0.7.0 起支持将 huggingface_hub 调用重定向到 ModelScope，并支持从 ModelScope 加载优化 kernels。以 PyPI 包分发，要求 Python 3.10+。
 
 ## 筛选速览
 
@@ -20,25 +20,26 @@ ModelScope 官方的 Python 客户端：通过单一 HubApi 类或 ms-hub 命令
 
 ## 能力要点
 
-- 统一仓库接口覆盖模型、数据集、Studio、技能与 MCP 服务器
-- 下载支持断点续传、并行分片、重试退避与 SHA256 校验
-- 提供四个等价命令行入口（modelscope/ms/modelscope-hub/ms-hub）
-- download_repo_report 返回 COMPLETE/PARTIAL 迁移报告，可跳过单文件失败
+- 统一接口管理模型、数据集、Studio、技能与 MCP 服务器
+- 下载支持 HTTP Range 断点续传、并行分块与 SHA256 完整性校验
+- hf extra 可将 huggingface_hub 调用重定向到 ModelScope
+- 全生命周期 CLI：下载、上传、部署、密钥管理与缓存检查
 
 ## 适用场景
 
-- 从 ModelScope Hub 下载模型和数据集到本地
-- 用脚本或 CLI 上传、管理自己的模型仓库
-- 在数据迁移任务中获得容错的批量下载报告
+- 从命令行批量下载 ModelScope 上的模型与数据集快照
+- 向 ModelScope Hub 上传和管理模型仓库
+- 将现有 huggingface_hub 调用重定向到 ModelScope 端点
 
 ## 场景标签
 
- · 领域:AI 资产管理/模型仓库客户端
+ · 领域:AI 开发工具/模型托管平台客户端
 
 ## 证据(README 行号)
 
 > L1: The official Python SDK & CLI for ModelScope Hub — download, upload, and manage AI assets from one unified interface
 > L14: `modelscope-hub` connects your code to the ModelScope ecosystem — models, datasets, Studio spaces, skills, and MCP 
+> L20: - **Deep ecosystem integration** — seamless access to 100K+ models and datasets on ModelScope Hub; works with the `
 
 ## 星数曲线
 
@@ -54,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-10-30 · 置信度 high · 依据 README sha `2c4f21ff9b2c` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-27 · 置信度 high · 依据 README sha `81754efa5205` · [字段定义](../../DATASET.md)*

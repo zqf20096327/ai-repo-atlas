@@ -2,9 +2,9 @@
 
 ⭐ 17 · Go · 推送 2026-12-05 · [GitHub](https://github.com/Aaron-gx/ChinaCPA) · 个人维护 · 中文 README
 
-**纳管六大国产 AI 平台账号的反代网关：签到攒积分并统一 OpenAI 接口调用**
+**纳管六大国产 AI 平台账号的多协议反代网关**
 
-以单二进制 Go 程序运行的反代网关，将 WorkBuddy、Qwen、Trae、Qoder、千问办公、豆包六个平台的账号凭证通过 OAuth/扫码/PAT/Cookie 方式纳管，提供每日自动签到、额度刷新与用量费用统计。对外暴露 OpenAI/Responses/Anthropic 三种协议端点，支持面板自定义发布模型、多渠道路由、失败转移与多账号轮询。仅限个人学习研究用途；上游平台接口逆向实现，风控收紧时通道可能失效。
+以 Go 单二进制运行的国产大模型平台账号聚合网关：纳管 WorkBuddy/Trae/豆包/Qoder/千问办公/Qwen 六个平台，支持 OAuth/PKCE/扫码/Cookie/PAT 等接入方式，自动签到、额度刷新与计费统计。对外暴露 OpenAI Chat/Responses 与 Anthropic Messages 三协议端点，供 OpenAI SDK、Codex CLI、Claude Code 等客户端接入；支持模型发布、多渠道路由、故障转移与请求审计。README 声明仅供个人学习研究使用。
 
 ## 筛选速览
 
@@ -15,21 +15,22 @@
 | 部署形态 | `desktop` | 安装包/桌面程序 |
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |
-| 安装摩擦 | `medium` | 含编译或系统依赖之一 |
+| 安装摩擦 | `low` | 无编译、无系统依赖或容器化 |
 | 成熟度 | — | 结构信号不足 |
 
 ## 能力要点
 
-- OAuth/扫码/PAT/refreshToken/Cookie 多方式纳管六大国产 AI 平台
-- 自动签到、每 10 分钟额度刷新与费用估算仪表板
-- OpenAI/Responses/Anthropic 三协议兼容网关，含 SSE 流式
-- 发布模型多渠道路由 + 失败转移 + 多账号轮询，纯 Go 标准库零依赖
+- 兼容 OpenAI Chat/Responses 与 Anthropic Messages 三协议的统一网关
+- 六大平台每日自动签到与配额刷新（SSE 实时推送）
+- 模型多渠道路由：优先级故障转移与加权轮询
+- 基于 bbolt 的请求级审计与人民币折算计费估算
 
 ## 适用场景
 
-- 把各平台免费额度聚合成一个 OpenAI 兼容接口供本地工具调用
-- 给 Codex CLI / Claude Code 配置国产上游模型
-- 集中查看多账号积分、额度与每日 token 消耗
+- 把多个国产 AI 平台账号聚合成一个 OpenAI 兼容端点
+- 让 Codex CLI / Claude Code / Cursor 接入国产模型额度
+- 集中查看各平台积分额度与用量成本
+- 多账号轮询与故障转移保障可用性
 
 ## 场景标签
 
@@ -37,8 +38,8 @@
 
 ## 证据(README 行号)
 
-> L36: - **OpenAI 兼容网关**：`/v1/models` + `/v1/chat/completions`（SSE 流式），多账号自动轮询 + 失败转移 + 限流冷却；上游凭证失效自动标记「需重新登录」并停止调度，重新导入即恢
-> L39: - **单二进制**：纯 Go 标准库，零第三方依赖，下载即用
+> L7: > 一站式纳管多家国产 AI 平台账号，自动签到攒积分、自动刷新额度、自动统计计费，一个统一网关同时兼容 **OpenAI Chat / OpenAI Responses (Codex) / Anthropic Messages (
+> L23:  - 原生支持 `POST /v1/chat/completions`（OpenAI SDK）、`POST /v1/responses`（Codex CLI）与 `POST /v1/messages`（Claude Code）；
 
 ## 星数曲线
 
@@ -54,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-11-20 · 置信度 high · 依据 README sha `942294befdaa` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-27 · 置信度 high · 依据 README sha `d04e80387b9c` · [字段定义](../../DATASET.md)*

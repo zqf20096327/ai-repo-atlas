@@ -2,15 +2,15 @@
 
 ⭐ 16 · TypeScript · MIT · 推送 2026-12-24 · [GitHub](https://github.com/shellhaki/hstack) · [官网](https://hstack.shellhaki.dev) · 个人维护
 
-**让小模型写代码、前沿模型指挥的 agent 技能集**
+**为编码 agent 提供高级工程师流程习惯的技能集**
 
-hstack 是一组 agent 技能与 CLI 工具，将前沿模型用作高级工程师角色（撰写 intake、审批计划、在检查点下达简短指令、最终审查），小模型负责写规格、计划、测试和代码并自带独立审查者。事件驱动脚本在前沿模型等待时不消耗 token；lead 在独立 git worktree 中工作，经批准后才合并补丁。模型排序基于公开基准数据重排。当前仅支持 Muse Code harness，其他 agent 在路线图中。
+hstack 是一组面向 Claude Code、Muse Code、Codex、Hermes Agent 的 agent skills，把固定工作循环（理解、探索、计划、测试先行、构建、验证）、按任务路由的领域指南（UI/安全/数据/语言）和生产事故陷阱表编码为模型可加载的技能。提供 solo 模式（当前模型直接加载指南）与可选 team 模式（前沿模型定向更便宜的 worker，含 brief、计划审批、评审与至多一轮修正），另附 swarm 并行变体与隐藏测试评测集。通过 shell 脚本或 go install 安装 CLI 后链接到各宿主的技能目录。
 
 ## 筛选速览
 
 | 维度 | 判定 | 备注 |
 |---|---|---|
-| AI 角色 | `ai-ecosystem` | LLM/agent 周边工具 |
+| AI 角色 | `ai-knowledge` | 知识聚合/清单类 |
 | 许可风险 | `permissive` | MIT |
 | 部署形态 | `library` | 以包/库形式分发 |
 | 模型依赖 | — | README 未给出锁定关系 |
@@ -20,26 +20,26 @@ hstack 是一组 agent 技能与 CLI 工具，将前沿模型用作高级工程�
 
 ## 能力要点
 
-- 前沿模型与小模型分工：intake/审批 vs 规格/计划/测试/编码
-- 事件驱动唤醒，等待检查点不消耗 token
-- lead 在独立 git worktree 工作，批准后才应用补丁
-- hstack-practice 技能向小模型注入工程实践（测试先行、状态表、安全基础）
+- 固定工作循环与按触发条件路由的领域指南
+- trap 表：以单行规则编码生产级常见错误
+- 可选 /hstack-team 编排：前沿模型定向廉价 worker
+- 带隐藏测试的评测集，失败项转化为指南规则
 
 ## 适用场景
 
-- 降低 agent 编码任务的 token 成本
-- 让前沿模型把工程实现委派给小模型团队
-- 需要检查点人工/模型审批的代码生成流程
+- 让小参数模型按工程流程完成编码任务
+- 用前沿模型定向廉价 worker 降低 token 开销
+- 为模型加载 Go/TypeScript/Python 领域指南
+- 从代码库编译可复用的工具技能（hstack-learn）
 
 ## 场景标签
 
-`编码 Agent` `代码生成` `代码审查` `Agent 框架` · 领域:Agent 开发
+`编码 Agent` `多智能体` · 领域:Agent 开发
 
 ## 证据(README 行号)
 
-> L5: hstack is a collection of agent skills that turns a frontier model into a senior engineer and a small, cheap model i
-> L11: > Status: early. hstack currently runs on **Muse Code**: Muse Wonder as the frontier and Muse Spark as the small mo
-> L58: 1. **Agent:** Muse Code for now. Claude Code, Cursor and OpenCode come later.
+> L5: hstack is a collection of agent skills for **Claude Code**, **Muse Code**, **Codex** and **Hermes Agent** that give 
+> L17: Models fail at real engineering tasks less from missing knowledge than from missing process: coding before explorin
 
 ## 星数曲线
 
@@ -55,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-11-21 · 置信度 high · 依据 README sha `0134d664136d` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-27 · 置信度 mid · 依据 README sha `11b72242b90f` · [字段定义](../../DATASET.md)*

@@ -2,9 +2,9 @@
 
 ⭐ 17 · Python · MIT · 推送 2026-12-23 · [GitHub](https://github.com/synapticore-io/marimo-flow) · 组织维护
 
-**面向物理信息 ML 的多智能体科学计算平台，编排 PINA 工作流**
+**面向科研/开发者的 PDE 物理信息神经网络多智能体编排平台**
 
-以 pydantic-ai/pydantic-graph 构建的反应式多智能体团队，端到端编排 PINA 物理信息神经网络工作流：用自然语言描述 PDE，智能体组合 Problem、设计网络、接线求解器并训练验证；全程通过 MLflow 记录追踪，并写入 DuckDB 16 表溯源库。提供 marimo 聊天 UI、CLI 及 A2A/AG-UI ASGI 服务器三种交互通道；LLM 供应商无关，默认指向 Ollama Cloud。也保留经典 marimo_flow.core API 供手动驱动 PINA；Docker 支持 CPU/CUDA/Intel XPU 三种镜像。限制：组合式 PDE 依赖 sympy 可表达范围。
+marimo-flow 以 pydantic-ai/pydantic-graph 构建的 9 节点多智能体团队为核心，将自然语言描述的 PDE 端到端转换为 PINA 物理信息神经网络工作流：组合 Problem、设计网络、求解、训练并验证，全程经 MLflow 追踪、DuckDB 血缘存储记录。同时保留经典 core API 手动驱动 PINA。提供三种交互入口（marimo 笔记本聊天、A2A/AG-UI ASGI 服务器）与 CLI，模型配置经 config.yaml 按角色解析，支持 CPU/CUDA/Intel XPU 三种 Docker 镜像。
 
 ## 筛选速览
 
@@ -20,25 +20,25 @@
 
 ## 能力要点
 
-- 9 节点 pydantic-graph 状态机编排多智能体 PINA 工作流
-- MLflow 追踪 + DuckDB 16 表溯源库记录每次运行与交接
-- 组合优先的 PDE 构建（EquationSpec/SubdomainSpec/ConditionSpec，无硬编码 PDE 工厂）
-- marimo 聊天 UI、CLI、A2A 与 AG-UI 服务器三种交互通道
+- 9 节点 pydantic-graph 多智能体团队驱动 PINA 端到端工作流
+- 组合优先的 PDE 编译：运行时从 EquationSpec/SubdomainSpec/ConditionSpec 生成 pina.Problem
+- MLflow 追踪 + DuckDB 16 表血缘存储，支持 A2A 与 AG-UI 协议服务器
+- CPU/CUDA/Intel XPU 三种 GHCR Docker 镜像与对应 compose 文件
 
 ## 适用场景
 
-- 用自然语言描述 PDE 并让智能体团队完成建模、训练与验证
-- 科学计算实验全程记录在 MLflow 并可查 DuckDB 溯源
-- 在 CPU/CUDA/Intel XPU 的 Docker 环境中运行物理信息神经网络实验
+- 用自然语言求解 Poisson/Burgers/Navier-Stokes 等 PDE 并训练 PINN 代理模型
+- 对已训练的 PINN 代理模型运行滚动时域 MPC 控制
+- 在 marimo 反应式笔记本中做 PDE 实验并追踪实验血缘
 
 ## 场景标签
 
-`多智能体` `MLOps` · 领域:Agent 开发
+`多智能体` `科研工具` · 领域:Agent 开发
 
 ## 证据(README 行号)
 
-> L19: **An agentic scientific-computing platform for physics-informed ML.**
 > L20: A reactive multi-agent team orchestrates PINA / PINN workflows
+> L53: |**Agent runtime**|`pydantic-ai` + `pydantic-graph`|multi-agent orchestration, typed handoffs, 9-node state machine
 > L35: Natural language goes in; a `pydantic-ai` multi-agent team turns it into
 
 ## 星数曲线
@@ -55,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-10-30 · 置信度 high · 依据 README sha `0dd671e67f53` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-27 · 置信度 high · 依据 README sha `af8889dd2234` · [字段定义](../../DATASET.md)*

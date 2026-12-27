@@ -2,9 +2,9 @@
 
 ⭐ 18 · Python · Apache-2.0 · 推送 2026-12-24 · [GitHub](https://github.com/annatchijova/vigia-intent-analysis) · [官网](https://annatchijova.github.io/vigia/vigia.html) · 个人维护
 
-**面向 DFIR 的溯因推理与意图分析引擎：判定证据解释背后的获益方**
+**面向 DFIR 取证调查者的 AI 辅助意图与证据分析环境**
 
-服务于 SIFT 工作站的确定性推理引擎（Python，超过 10 万行生产代码），从证据中量化'证据说了什么'与'证据应当说什么'之间的断裂，产出加密密封的裁决（0/1/2/3 退出码，含 ABSTAIN），识别伪造证据与栽赃。核心评分管线不使用 LLM、零浮点（Fraction 算术）、4 个哈希 + HMAC 链；LLM 仅在裁决密封后生成叙述。提供 5 种部署模式：纯 Python、Claude Code+MCP（22 个取证工具）、Ollama 本地 LLM、批量 agent、OpenWebUI 实验模式。附带离线 Web 面板、617 个密封取证包与 4 语言学术文档。
+定位为取证调查的全程伴随工具，面向专家证人、网络安全从业者与 DFIR 调查人员：agent 提出假设、驱动工具调用、叙述发现，并通过 Kassandra Protocol（基于 HMAC-SHA256 会话 nonce 的语义金丝雀）防御提示注入，用 Hallucination Guard 对照确定性引擎输出的授权事实集核验并删改 LLM 叙述。信号不足时输出 ABSTAIN 而非猜测。仓库处于重写早期阶段，部分能力是方向而非已交付；提供 MCP（22 个取证工具）与 FastAPI 封装两种接入方式。
 
 ## 筛选速览
 
@@ -12,24 +12,25 @@
 |---|---|---|
 | AI 角色 | `ai-native` | 本体是模型或模型工具 |
 | 许可风险 | `permissive` | Apache-2.0 |
-| 部署形态 | `library` | 以包/库形式分发 |
-| 模型依赖 | local-ok | 支持本地模型 |
+| 部署形态 | `None` |  |
+| 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |
 | 安装摩擦 | `low` | 无编译、无系统依赖或容器化 |
 | 成熟度 | `idea` | |
 
 ## 能力要点
 
-- 裁决先密封、LLM 仅事后叙述的确定性评分管线（vigia_scorer.py）
-- Fraction 精确算术 + 4 哈希 + HMAC 链的密封 ForensicBundle，可脱离本代码验证
-- Mode 1 纯 Python 零 token 离线运行，平均 < 50ms
-- 检测语料 158/162 (97.5%) 标签盲测，已知失败模式公开记录（KNOWN_LIMITATIONS.md）
+- Kassandra Protocol：SHA-256 证据哈希加秘密盐派生语义金丝雀，检测数据→指令边界越界
+- Hallucination Guard：以 Decimal/Fraction 对照 AuthorizedFact 集，删除无依据的 LLM 断言
+- 确定性核心可独立复现：按用例密封 bundle，提供四个取证哈希的逐位验证脚本
+- MCP 接入（22 个取证工具）与 FastAPI 封装；Cronos MCP 以 SHA-256 哈希链记录 agent 轨迹
 
 ## 适用场景
 
-- 取证分析师判定攻击叙述是否被伪造或栽赃
-- 需要可复现、面向 Daubert 可采性的密封裁决
-- 完全离线环境（无网络、零 token）下运行意图分析
+- 对磁盘镜像与案件证据做语义、认识论与意图分析
+- 为出庭专家证人生成可审计、可复现的取证分析记录
+- 防御证据中植入的提示注入对分析 agent 的操纵
+- 追踪 agent 调查路径中提出又放弃的假设与工具调用序列
 
 ## 场景标签
 
@@ -37,9 +38,9 @@
 
 ## 证据(README 行号)
 
-> L11: **VIGÍA is not a detector. It is a deterministic inference engine that quantifies
-> L25: |LLM makes the verdict|LLM narrates *after* the verdict is sealed|
-> L89: The LLM never touches the scoring pipeline. It receives a sealed, cryptographically
+> L43: An AI-assisted forensic *investigation companion*, end to end — for expert
+> L47: design, the new VIGÍA puts it to work across the investigation itself:
+> L111: - **Python-only agent, 0 LLM calls (Domain B)** — **158/162 (97.5%)**
 
 ## 星数曲线
 
@@ -55,4 +56,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-10-29 · 置信度 mid · 依据 README sha `23e5f8fef2ec` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-27 · 置信度 high · 依据 README sha `0e5941795bb4` · [字段定义](../../DATASET.md)*

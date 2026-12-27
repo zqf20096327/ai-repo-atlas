@@ -2,9 +2,9 @@
 
 ⭐ 18 · Python · NOASSERTION · 推送 2026-12-25 · [GitHub](https://github.com/Latet-AI/latet) · [官网](https://latet.ai) · 组织维护
 
-**本地隐私防火墙：AI agent 请求出站前掩码敏感数据**
+**给 AI Agent 用的本地隐私防火墙：出站脱敏、回填真实值**
 
-部署在 agent 与云端模型之间的本地代理：请求离开本机前检测并替换密钥与个人数据为同形假值，回答返回时本地还原真值。覆盖提示词、文件、命令输出、数据库查询、截图等输入面；可选本地语言模型审查器（经 llama.cpp/Ollama/LM Studio 运行）与人工审批面板处理无固定格式的敏感信息。支持 Claude Code 插件模式与 OpenAI 兼容网关模式，接入 Codex、OpenCode、Gemini CLI 等多种 agent；另提供 HTTP API、Python SDK 与 n8n 节点。全程在本机运行，无云服务与遥测。
+Latet 作为代理运行在 AI Agent 与云端模型之间：请求离开本机前，将密钥、个人信息替换为同形状的确定性假值，响应返回后在本地还原真实值。检测覆盖密钥、邮箱、IBAN、证件号等，另提供可选本地审查模型（llama.cpp/Ollama/LM Studio）识别无固定格式的敏感文本，以及人工审批的 Live Reviewer。支持 Claude Code、Codex、Gemini CLI、OpenCode 及 OpenAI 兼容 Agent；全部本地运行，无遥测。企业版增加锁定规则、单点登录与审计报告。
 
 ## 筛选速览
 
@@ -20,26 +20,26 @@
 
 ## 能力要点
 
-- 确定性同形假值替换与本地还原，跨会话一致
-- 本地 LLM 审查器捕获无模式敏感信息，配合 Live Reviewer 人工审批
-- Claude Code 插件模式与 OpenAI 兼容网关模式覆盖多种 agent 与 SDK
-- latet.yaml 按项目自定义识别规则且只能加强保护
+- 同形状确定性假值替换，本地还原真实值
+- 可选本地审查模型识别散文中的敏感信息
+- 支持 Claude Code/Codex/Gemini CLI/OpenCode 及 OpenAI 兼容 Agent
+- 本地仪表盘展示每条请求的发送与脱敏详情
 
 ## 适用场景
 
-- 让 Claude Code/Codex 等编码 agent 处理客户数据时避免明文上传
-- 企业经 Bedrock/Vertex/Azure 网关使用模型前做脱敏
-- 对无人值守的自主 agent 输出内容做出境前审批
+- 让 Agent 处理含客户数据或凭证的代码而不泄露真实值
+- 团队在服务器部署统一为 CI 与多个 Agent 脱敏
+- 通过仪表盘审计 Agent 实际外发了什么
 
 ## 场景标签
 
-`网络安全` · 领域:学习与行业
+`编码 Agent` `网络安全` · 领域:编码与开发
 
 ## 证据(README 行号)
 
-> L10: Latet stands between the agent and the model. It masks secrets and personal data before a request
-> L173: |Hermes Agent, OpenClaw, Goose, OpenHands, and any agent that takes an OpenAI-compatible base URL|Gateway: its bas
-> L174: |Scripts and SDKs: the OpenAI, Anthropic and Google GenAI SDKs, LangChain, LangGraph, AutoGen, CrewAI, Aider, etc.
+> L5: Latet stands between your AI agent and the cloud model. Before a request leaves your machine, it
+> L91:  any agent that takes an OpenAI-compatible base URL. At work, Latet goes in front of your company's
+> L97: - **Nothing goes to a Latet cloud.** Everything runs on your machine: there is no Latet cloud
 
 ## 星数曲线
 
@@ -55,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-10-31 · 置信度 high · 依据 README sha `21a5ea03d1ad` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-27 · 置信度 mid · 依据 README sha `cf46728d7b42` · [字段定义](../../DATASET.md)*

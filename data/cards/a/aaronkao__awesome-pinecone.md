@@ -2,9 +2,9 @@
 
 ⭐ 17 · Apache-2.0 · 推送 2026-12-01 · [GitHub](https://github.com/aaronkao/awesome-pinecone) · 个人维护
 
-**Pinecone 资源策展清单：SDK、工具与应用聚合**
+**面向开发者与数据团队的 Pinecone 资源策展清单**
 
-一个 awesome-list 形式的 Pinecone 资源目录，收录官方文档、文章、视频、播客、研究论文，以及基于 Pinecone 的库、工具与应用。工具按管理、部署、开发（含 MCP 服务器）、数据流、低代码等类别组织；库部分列出 Python/NodeJS/Java/Golang/.NET/Rust 六种官方 SDK。面向需要查找向量数据库相关资源与 RAG 集成方案的开发者。仅为链接清单，不提供可运行的软件本体。
+收录 Pinecone 相关资源、库、工具与应用的 awesome 类清单，按文档、文章、视频、播客、研究论文、SDK、工具（管理/基准/部署/开发/MCP/低代码/迁移）、应用示例等类别组织，并接受社区贡献。内容覆盖 Python/NodeJS/Java/Golang 等 SDK、Terraform 部署、MCP 服务器、Claude Code/Cursor 等 coding agent 插件，以及 RAG 应用参考架构。本身不提供软件功能，属资料汇编。
 
 ## 筛选速览
 
@@ -20,15 +20,16 @@
 
 ## 能力要点
 
-- 覆盖文档、文章、视频、播客、研究论文六类资源
-- 列出 6 种语言的官方 SDK（Python/Node/Java/Go/.NET/Rust）
-- 收录 MCP 服务器、Kafka 数据流、低代码集成等工具条目
+- 按资源类型分类组织的 Pinecone 资源索引
+- 收录官方与社区 SDK（Python/NodeJS/Java/Golang/Rust 等）
+- 包含研究论文、MCP 服务器与 coding agent 插件条目
+- 接受社区贡献（PR 改进清单）
 
 ## 适用场景
 
-- 查找 Pinecone SDK 与 CLI 等官方工具入口
-- 为 RAG 应用寻找向量数据库集成方案与示例
-- 了解 Pinecone 生态的社区工具与应用案例
+- 查找 Pinecone 的 SDK、教程与示例代码入口
+- 为 RAG 项目挑选向量数据库配套工具
+- 了解 Pinecone 生态中的部署与迁移工具
 
 ## 场景标签
 
@@ -38,6 +39,7 @@
 
 > L1: # Awesome Pinecone
 > L2: > A curated list of awesome Pinecone resources, libraries, tools and applications
+> L69: ## Libraries
 
 ## 星数曲线
 
@@ -53,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-10-31 · 置信度 mid · 依据 README sha `0abd3d8900a3` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-27 · 置信度 mid · 依据 README sha `7a4e4b7c369e` · [字段定义](../../DATASET.md)*

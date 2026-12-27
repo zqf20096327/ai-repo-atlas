@@ -2,9 +2,9 @@
 
 ⭐ 17 · TypeScript · MIT · 推送 2026-12-22 · [GitHub](https://github.com/basiclines/rampa-studio) · [官网](https://rampa.design) · 个人维护
 
-**面向 AI agent 与设计者的 OKLCH 色板生成工具箱**
+**基于 OKLCH 的调色板生成工具，供 AI 编码助手与人类使用**
 
-基于 OKLCH 色彩空间生成感知均匀色板的工具集，同一色彩引擎贯穿三种形态：CLI（可全局安装或下载二进制）、JavaScript SDK（npm 包及浏览器 CDN bundle）与网页编辑器 rampa.studio。配置以色板级别参数进行：亮度/饱和度/色相的起止区间、11 种分布尺度、7 类色彩和声、16 种混合模式的着色系统，并提供 APCA 对比度 lint。另含面向 AI 编码助手的 7 个 Agent Skills，可经 npx skills 安装。许可对个人与开发者免费，商用集成需另行授权。
+以 OKLCH 色彩空间为核心引擎的调色板生成器，提供三种形态：CLI（npx/brew/二进制分发）、JavaScript SDK（链式 API，与 CLI 标志一一对应）、Web 应用（rampa.studio）。通过配置明度/饱和度/色相的范围、11 种分布曲线、7 类色彩和谐与 16 种混合模式，在系统层面整组生成色阶；内置 APCA/WCAG 对比度 lint 工具。另附带 7 个面向 AI 编码助手的 Agent Skills，可用 npx skills 命令安装，使 agent 能调用该工具生成主题、状态色、数据可视化配色等。
 
 ## 筛选速览
 
@@ -20,27 +20,27 @@
 
 ## 能力要点
 
-- OKLCH 色彩空间生成感知均匀色板，CLI/SDK/Web 共享同一引擎
-- 11 种分布尺度与 7 类色彩和声、16 种混合模式着色
-- APCA 对比度分析与 WCAG 前景/背景 lint
-- 7 个可安装到 AI 编码助手的 Agent Skills
+- 基于 OKLCH 色彩空间的感知均匀色阶生成
+- CLI / JavaScript SDK / Web 应用共享同一色彩引擎
+- 11 种分布曲线与 7 类色彩和谐、16 种混合模式
+- 7 个 Agent Skills 供 AI 编码助手安装使用
 
 ## 适用场景
 
-- 从品牌主色生成主题色板与状态色（成功/警告/危险）
-- 为图表选择可区分的数据可视化配色
-- 在脚本或 CI/CD 中以命令行生成并导出 CSS 变量
-- 让 AI 编码助手通过技能自动完成配色任务
+- 为设计系统批量生成明度/饱和度可控的色阶
+- 生成符合 WCAG 对比度的前景/背景色对
+- 从品牌色扩展出完整多色相主题
+- 让 AI 编码助手按技能规范生成图表或状态配色
 
 ## 场景标签
 
- · 领域:设计/前端工具
+ · 领域:开发者工具/设计与前端
 
 ## 证据(README 行号)
 
-> L3: Generate mathematically accurate, accessible color palettes from a base color using the OKLCH color space. Available
-> L146: ## 🤖 Agent Skills
-> L153: npx skills add basiclines/rampa-studio
+> L5: Generate mathematically accurate, accessible color palettes from a base color using the OKLCH color space. Available
+> L150: Rampa includes skills for AI coding assistants. Skills teach agents how to generate color palettes for common desi
+> L269: **Free for individuals and developers.** Commercial integration requires a license.
 
 ## 星数曲线
 
@@ -56,4 +56,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-10-30 · 置信度 high · 依据 README sha `f046da33d25a` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-27 · 置信度 high · 依据 README sha `db8459cfce6e` · [字段定义](../../DATASET.md)*

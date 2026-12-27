@@ -2,9 +2,9 @@
 
 ⭐ 17 · TypeScript · MIT · 推送 2026-12-24 · [GitHub](https://github.com/schalkneethling/skills-autoresearch-flue) · 个人维护
 
-**基于 Flue 的 agent 技能自动研究评测框架（alpha）**
+**基于 Flue 的 agent skill 自动研究与评测工具**
 
-构建于 Flue 之上的技能自动研究 harness：将种子技能在项目 fixture 上评测，交由研究员模型改进，再对候选技能重跑评测。模型评测路径分三个角色：Researcher（claude-sonnet-4-6）改进技能、Producer（claude-haiku-4-5）运行技能产出评测文件、Judge（claude-sonnet-4-6）仅对产出打分，以避免自我评分。支持无凭据的确定性报告路径（--response-file）、append-only 运行日志与 smoke/research/determinize 命令，自带 release-notes alpha fixture。项目自述为 alpha 阶段。
+构建于 Flue 之上的 alpha 阶段 skill 自动研究工具：对种子 skill 按项目 fixture 运行评测，由研究模型改进 skill，再对候选 skill 复跑评测。流程拆分为 Researcher/Producer/Judge 三个阶段并分配不同模型，避免 Producer 自评。提供 baseline/smoke/research/evaluate/calibrate/determinize 等 CLI 命令，输出运行日志、评测分数与确定性改进建议。凭据通过 Varlock 与 1Password 加载；仅提供一个 alpha fixture。
 
 ## 筛选速览
 
@@ -13,23 +13,23 @@
 | AI 角色 | `ai-ecosystem` | LLM/agent 周边工具 |
 | 许可风险 | `permissive` | MIT |
 | 部署形态 | `None` |  |
-| 模型依赖 | locked-api |  |
+| 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |
 | 安装摩擦 | `low` | 无编译、无系统依赖或容器化 |
 | 成熟度 | `idea` | |
 
 ## 能力要点
 
-- Researcher/Producer/Judge 三角色分离，按职责分配不同大小的模型
-- determinize report 支持凭据无关的确定性运行（--response-file）
-- append-only 运行日志记录事件、结果与错误
-- 自带 release-notes-alpha fixture（种子技能、评测用例、基线工作区）
+- 三阶段评测流水线：Researcher 改进、Producer 执行、Judge 打分
+- calibrate 命令测量同 run 分数波动并建议 noise_margin
+- determinize 输出只读的确定性资产建议报告
+- 凭据经 Varlock 与 1Password 加载，支持无凭据的确定性复现运行
 
 ## 适用场景
 
-- 对自有 agent 技能跑自动化评测与迭代改进
-- 在固定 fixture 上对比候选技能与基线的表现
-- 以确定性回放方式检查研究报告
+- 自动化迭代改进自己的 agent skill
+- 对同一 skill 的多次评测结果做噪声校准
+- 分析评测输出中可确定化的部分并生成报告
 
 ## 场景标签
 
@@ -37,9 +37,8 @@
 
 ## 证据(README 行号)
 
-> L3: An alpha skills autoresearch harness built on Flue.
 > L5: The harness evaluates a seed skill against project fixtures, asks a researcher model to improve the skill, then reru
-> L19: 1. **Researcher** (`claude-sonnet-4-6`): improves the candidate skill.
+> L48: The `baseline`, `calibrate`, `evaluate`, `smoke`, `research`, and `determinize` commands derive normal payload fiel
 
 ## 星数曲线
 
@@ -55,4 +54,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-10-30 · 置信度 high · 依据 README sha `b6312ad86927` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-27 · 置信度 mid · 依据 README sha `a370acc89c5a` · [字段定义](../../DATASET.md)*

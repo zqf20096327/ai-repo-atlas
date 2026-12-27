@@ -2,9 +2,9 @@
 
 ⭐ 17 · Apache-2.0 · 推送 2026-12-11 · [GitHub](https://github.com/dapr/proposals) · [官网](https://docs.dapr.io/contributing) · 组织维护
 
-**Dapr 新功能设计提案库：社区评审式的设计文档存档**
+**Dapr 新特性设计提案仓库：社区公开评审的功能设计文档**
 
-存储 Dapr 新特性（新构建块与 API）的设计提案，覆盖工作流、调度器、发布订阅、Actor、LLM Conversation API 与 MCP 服务器等方向。提案按 `YYYYMMDD-FLAGS-description.md` 命名，通过 PR 提交并由相应仓库维护者多数投票（>50%）决定是否接受合并；文档定义了 Alpha/Beta/Stable 三阶段功能生命周期要求与 RFC 2119 关键词语义。面向 Dapr 社区贡献者与维护者，用于设计讨论、历史记录与流程一致性。
+Dapr（便携式事件驱动运行时）的提案仓库，收录新 building block、API 变更、workflow 持久执行机制等重大功能的设计文档。按领域分为 workflow/scheduler/actors、building blocks 与 API、运行时与安全、SDK/CLI 等索引；提案按 YYYYMMDD-FLAGS 格式命名，经社区 PR 评审、维护者多数投票后接受，并配有 Alpha/Beta/Stable 特性生命周期定义与 RFC 2119 关键词约定。
 
 ## 筛选速览
 
@@ -20,25 +20,26 @@
 
 ## 能力要点
 
-- 提案按日期+标志位（B/C/I/P/R/S）命名，PR 评审后维护者多数投票接受
-- 定义 Alpha/Beta/Stable 功能生命周期阶段要求
-- 提供提案模板与撰写指南（templates/、guides/）
-- 接受后需在 dapr/dapr 创建 issue 跟踪实现并指定发布版本
+- 按领域分组的提案索引（workflow、building blocks、运行时、SDK/CLI）
+- 标准化提案命名格式 YYYYMMDD-FLAGS-description.md
+- 社区 PR 评审 + 相关仓库维护者多数投票的接受流程
+- 定义 Alpha/Beta/Stable 特性生命周期与 RFC 2119 关键词语言
 
 ## 适用场景
 
-- 为 Dapr 提交新构建块或 API 变更的设计提案
-- 查阅 Dapr 历史设计决策与功能演进记录
-- 了解提案评审与功能生命周期的流程规则
+- 为 Dapr 提交新 building block 或 API 变更的设计提案
+- 查阅某项 Dapr 功能（如 MCP Server 集成、Conversation API）的设计决策历史
+- 了解 Dapr 功能从 Alpha 到 Stable 的演进规则
 
 ## 场景标签
 
- · 领域:云原生/分布式系统设计文档
+ · 领域:云原生/分布式系统 基础设施
 
 ## 证据(README 行号)
 
-> L5: This repository stores proposals and designs for new features in Dapr (i.e not bug fixes or minor changes) with the 
-> L11: * New Dapr building blocks
+> L7: This repository stores proposals and designs for new features in Dapr (i.e not bug fixes or minor changes) with the 
+> L17: ## Proposal index
+> L101: * Proposal will be reviewed by the community and the author(s) of the proposal
 
 ## 星数曲线
 
@@ -54,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-10-29 · 置信度 mid · 依据 README sha `e68cab7aff31` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-27 · 置信度 high · 依据 README sha `e9075e517476` · [字段定义](../../DATASET.md)*

@@ -2,9 +2,9 @@
 
 ⭐ 18 · Python · Apache-2.0 · 推送 2026-12-26 · [GitHub](https://github.com/Surya-Hariharan/Velune-CLI) · [官网](https://velune-cli.vercel.app/) · 个人维护
 
-**本地优先的终端 AI 编程助手：多智能体协作改代码**
+**终端里的本地优先 AI 编码 agent，支持本地与云端模型**
 
-开源的命令行 AI 编程助手，面向在终端中开发、重构与自动化操作代码库的开发者。采用多智能体议会机制（Planner/Coder/Reviewer/Challenger/Synthesizer 等，最多九席），配合五级项目记忆与三级执行模式（Manual 默认，所有改动以 diff 形式需用户批准，可 /rewind 撤销）。支持 18 个模型提供方（4 本地、14 云端）、MCP 客户端与服务端、Docker 等可选集成。自我声明 beta 状态，命令执行为进程管理而非 OS 级沙箱（Docker 沙箱可选），无分析遥测。提供安装脚本与 pipx/uv 安装，测试覆盖 Windows/macOS/Linux。
+开源 CLI 工具，读取项目代码、回答问题、编辑文件并运行命令，用户逐项审批变更 diff 并可回退。支持 19 个模型适配器（5 本地 14 云端），默认用本地模型时代码不出机器，不收集分析数据。内置五种 agent（Explorer/Implementer/Tester/Reviewer/Planner）组成的多 agent 团队机制，按 coding/planning/review/research 四类技能调度；支持 MCP 客户端与服务端、Docker/数据库/HTTP API 集成、项目记忆与 VELUNE.md 指令文件。提供 Manual/Plan/Auto 三种权限模式，当前为 beta，命令在本机非沙箱运行。
 
 ## 筛选速览
 
@@ -20,25 +20,27 @@
 
 ## 能力要点
 
-- 多智能体议会机制，最多九席（含 Challenger 质询角色）
-- 18 个模型提供方：4 本地（含 Ollama）+ 14 云端
-- 五级项目记忆与三级执行模式，默认手动批准每个 diff，支持 /rewind 撤销
-- MCP 客户端与服务端，支持插件、钩子与自定义斜杠命令（56 个内置命令）
+- 19 个 provider 适配器（5 本地 14 云端），含 Ollama 本地模型
+- diff 审批 + /rewind 回退，Manual 模式默认
+- 多 agent 团队机制（4 种 council 技能、6 种权限档案）
+- MCP 客户端与服务端，无分析数据收集
 
 ## 适用场景
 
-- 在终端里让多个 AI 角色协作完成代码重构或新功能
-- 本地运行模型处理代码任务，代码与数据不出本机
-- 通过 MCP 与外部工具、数据库（PostgreSQL/MySQL 等）集成自动化工作流
+- 在终端用自然语言让 AI 修改代码并逐 diff 审批
+- 用本地模型处理不想外发的代码库
+- 让多 agent 团队做代码评审或规划
+- 通过 MCP 接入 Docker、数据库等开发工具
 
 ## 场景标签
 
-`编码 Agent` `多智能体` · 领域:Agent 开发
+`多智能体` `代码审查` `编码 Agent` · 领域:Agent 开发
 
 ## 证据(README 行号)
 
 > L7:  An open-source, local-first AI engineer for your terminal.
-> L60: Velune CLI at the centre, connecting to 18 model providers (4 local and 14 cloud), to opt-in application integratio
+> L99: - 🧠 **A team when you want one.** `velune run` picks a skill (coding, planning, review or research) and up to five 
+> L120: Velune CLI at the centre, connecting to 19 model providers (5 local and 14 cloud), to opt-in application integrati
 
 ## 星数曲线
 
@@ -54,4 +56,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-11-18 · 置信度 high · 依据 README sha `d1738ef91e9a` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-27 · 置信度 mid · 依据 README sha `1e883456bdd1` · [字段定义](../../DATASET.md)*

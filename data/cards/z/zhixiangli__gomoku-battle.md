@@ -1,10 +1,10 @@
 # zhixiangli/gomoku-battle
 
-⭐ 22 · Java · Apache-2.0 · 推送 2026-12-26 · [GitHub](https://github.com/zhixiangli/gomoku-battle) · 个人维护 · 中文 README
+⭐ 22 · Java · Apache-2.0 · 推送 2026-12-26 · [GitHub](https://github.com/zhixiangli/gomoku-battle) · 个人维护
 
-**跨语言五子棋 AI 对战平台：接入自定义 agent 比赛并算 Elo**
+**跨语言五子棋 AI 对战平台：接入任意语言 bot 参赛**
 
-以 Java/Python 实现的五子棋（15×15 自由规则）对战平台：内置 Alpha-Beta 搜索 agent 与 AlphaZero（MCTS+神经网络，经子模块与 Python 适配器接入），并通过行式 stdio NDJSON 协议以子进程方式接入任意语言编写的自定义 agent。提供 JavaFX 桌面看板、无头锦标赛模式（批量对局、Elo 计分板、JSONL 对局记录）、协议合规校验脚本，以及 random/greedy/LLM 三个示例 bot。需 Java 25 编译构建；AlphaZero 为可选组件。
+以 JavaFX 桌面界面与无头 Elo 锦标赛 CLI 两种形式运行 15×15 自由规则五子棋对局：任何语言的 bot 通过 stdio NDJSON 协议接入，内置 Java Alpha-Beta 搜索、zhixiangli/alphazero-board-games 的 AlphaZero 适配器（含预训练 15×15 权重）、OpenAI 兼容 BYOK LLM 模板 bot、协议校验脚本与静态浏览器回放查看器。规则限制为自由规则（无禁手、无 Swap2），锦标赛 CLI 仅支持两方对决。
 
 ## 筛选速览
 
@@ -20,25 +20,27 @@
 
 ## 能力要点
 
-- stdio NDJSON 协议接入任意语言的 agent，支持子进程懒启动、超时与失败判定
-- 无头锦标赛模式批量对局并输出 Markdown Elo 计分板与 JSONL 记录
-- 内置 Alpha-Beta（深度 7）与 AlphaZero 两类参考 agent，含预检脚本
-- 提供 verify_agent.py 协议校验与三个 Python 标准库示例 bot
+- 任意语言 bot 经 stdio NDJSON 协议接入（附约 33 行 Python 示例 bot）
+- 内置 Alpha-Beta 搜索引擎与 AlphaZero 适配器（预训练 15×15 checkpoint）
+- 无头锦标赛 CLI 输出 Elo 计分（初始 1500、K=32）与 JSONL/SGF 对局日志
+- 协议校验脚本 verify_agent.py 与无依赖静态浏览器回放查看器
 
 ## 适用场景
 
-- 给自写的五子棋 AI 接入对战平台并校验协议
-- 批量跑两个 AI 的对局并统计 Elo
-- 在桌面看板里人机或 AI 对 AI 下棋
+- 让不同语言实现的五子棋 AI 在同一规则裁判下对战
+- 批量跑 Alpha-Beta 与 AlphaZero 的对局并统计 Elo 分数
+- 用 LLM bot 模板尝试接入自有 API key 的模型下棋
+- 回看 JSONL 对局记录复盘每步走子
 
 ## 场景标签
 
-`模型评测` `强化学习` · 领域:评测与运维
+ · 领域:游戏/游戏 AI
 
 ## 证据(README 行号)
 
-> L10: Gomoku Battle is an Apache-2.0 Java and Python Gomoku (five-in-a-row) AI arena that runs human players, built-in Al
-> L141: ## AI Agent Protocol (stdio NDJSON)
+> L10: Gomoku Battle is a cross-platform (Linux, macOS, Windows), Apache-2.0 Gomoku (15×15 freestyle, 5 or more in a row) 
+> L19: |**`gomoku-battle`** (this repo)|Apache-2.0|Linux, macOS, Windows (Java 25 + JavaFX 25; optional Python 3.12 via `u
+> L132: |`gomoku-battle-console`|Match runner (`ConsoleMaster`), headless tournament CLI (`ConsoleBootstrap`), Elo scorebo
 
 ## 星数曲线
 
@@ -54,4 +56,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-26 · 置信度 high · 依据 README sha `5857c1a9a3f7` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-27 · 置信度 high · 依据 README sha `20014fd65a8b` · [字段定义](../../DATASET.md)*

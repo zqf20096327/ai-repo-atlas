@@ -2,9 +2,9 @@
 
 ⭐ 17 · Java · NOASSERTION · 推送 2026-12-24 · [GitHub](https://github.com/Ratila1/JGuardrails) · 个人维护
 
-**Java LLM 应用的可编程护栏库：输入/输出校验、PII 掩码、越狱检测**
+**为 Java LLM 应用加输入输出校验、PII 掩码与越狱检测**
 
-面向 Java 17+ 开发者的框架无关 LLM 安全护栏工具包，以 InputRail/OutputRail 流水线形式在请求到达模型前与响应到达用户前执行校验，每个 rail 返回 PASS/BLOCK/MODIFY。内置检测器包括越狱/提示注入检测（regex + Aho-Corasick 混合引擎，本地运行无 API 调用）、PII 掩码（输入与输出两侧）、毒性检测、话题过滤、长度与 JSON 校验，覆盖 EN/RU/DE 等 13 种语言，支持 YAML 配置与自定义模式引擎。自身不调用 LLM。检测为模式匹配、无语义理解，混淆文本可能漏检。通过 JitPack/Maven/Gradle 或源码构建安装。
+面向 Java 开发者的 guardrails 库：以可组合的 rail 管道在 LLM 调用前后处理输入与输出，提供越狱/提示注入检测、PII 与密钥掩码、毒性检查、主题与长度过滤、JSON Schema 校验，每条 rail 输出 PASS/BLOCK/MODIFY 决策并可记录审计日志与指标。支持 Spring AI 与 LangChain4j 适配器，YAML 声明式策略，可选基于 Ollama 的本地 LLM 评审（默认关闭）。检测基于正则/关键词/校验和而非 ML 分类器，流式场景仅支持阻塞式。
 
 ## 筛选速览
 
@@ -13,24 +13,23 @@
 | AI 角色 | `ai-ecosystem` | LLM/agent 周边工具 |
 | 许可风险 | `none` | NOASSERTION |
 | 部署形态 | `None` |  |
-| 模型依赖 | — | README 未给出锁定关系 |
+| 模型依赖 | local-ok | 支持本地模型 |
 | 硬件要求 | — | 无带数字的原话,不猜 |
 | 安装摩擦 | `medium` | 含编译或系统依赖之一 |
-| 成熟度 | — | 结构信号不足 |
+| 成熟度 | `idea` | |
 
 ## 能力要点
 
-- InputRail/OutputRail 流水线，每个 rail 返回 PASS/BLOCK/MODIFY，流水线本身不调用 LLM
-- 越狱/提示注入检测采用 regex + Aho-Corasick 混合引擎，本地运行无需 API 调用
-- 内置 PII 掩码、毒性检测、话题过滤、长度与 JSON schema 校验，含审计日志
-- 支持 YAML 配置流水线与自定义匹配引擎，13 种语言检测覆盖
+- rail 管道机制：PASS/BLOCK/MODIFY 三类决策，管道本身不调用 LLM
+- PII 掩码支持 HMAC-SHA256 哈希与可选 TTL 有界可逆脱敏（PiiVault）
+- Spring AI 1.x 与 LangChain4j 1.x 官方适配器，流式 fail-closed
+- 内置 1,350 条良性负样本语料与 CI 强制的 FPR 回归门槛
 
 ## 适用场景
 
-- 在 Java LLM 应用中拦截提示注入与越狱尝试
-- 用户输入发送给模型前掩码邮箱、电话、信用卡等 PII
-- 阻止模型返回的毒性响应到达用户
-- 通过 YAML 热配置护栏规则并留存审计记录
+- 在 Java 后端服务中拦截越狱请求与不安全输出
+- 发送给 LLM 前对用户输入中的邮箱/电话/卡号做 PII 掩码
+- 为多租户 LLM 应用配置声明式策略与审计日志
 
 ## 场景标签
 
@@ -38,9 +37,9 @@
 
 ## 证据(README 行号)
 
-> L16: JGuardrails is a framework-agnostic toolkit that adds programmable safety rails to any Java LLM application. Works 
-> L52: User Input → [InputRail 1] → [InputRail 2] → ... → Your LLM
-> L65: **Important:** the pipeline does **not** call the LLM itself. Your code calls the LLM — the pipeline only processes
+> L18: JGuardrails is a framework-agnostic toolkit that adds programmable safety rails to any Java LLM application. Works 
+> L71: The pipeline never calls the LLM itself. Your code calls the LLM — JGuardrails processes input and output around it
+> L95: Spring Boot auto-configuration is available from `jguardrails-spring-ai`; LangChain4j 1.x wrappers are available fr
 
 ## 星数曲线
 
@@ -56,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-10-30 · 置信度 high · 依据 README sha `193f8e19a9ea` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-27 · 置信度 high · 依据 README sha `4c74c61cb63a` · [字段定义](../../DATASET.md)*

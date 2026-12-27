@@ -1,10 +1,10 @@
 # NoHarry/kmp-agent-runtime
 
-⭐ 17 · Kotlin · MIT · 推送 2026-12-21 · [GitHub](https://github.com/NoHarry/kmp-agent-runtime) · 个人维护
+⭐ 17 · Kotlin · MIT · 推送 2026-12-21 · [GitHub](https://github.com/NoHarry/kmp-agent-runtime) · 个人维护 · 中文 README
 
-**面向 Android 与 JVM 的可嵌入 agent 运行时**
+**嵌入 Android/JVM/iOS 应用的 Kotlin agent 运行时**
 
-以 Kotlin 编写的可嵌入 agent harness，在宿主应用进程内运行完整 agent 循环：提供沙箱化虚拟文件工作区、本地函数工具与远程 MCP 服务器工具、按需加载的技能、子 agent 委托、工具调用前后的钩子与策略引擎，以及基于 SQLite 的持久会话。模型由调用方自备，核心支持 OpenAI 与 Anthropic 兼容协议。通过 Maven Central 分发多个模块，含可选的 A2A、ACP、沙箱 JS 执行与无障碍屏幕操作模块；app server 部分整体标注为实验性。
+以 Kotlin Multiplatform 库形式发布的可嵌入 agent harness，在应用进程内运行协程原生的 agent loop：提供 .flog 持久会话存储（无 SQLite）、沙箱虚拟工作区、MCP 工具接入、skills、subagents 与 Swarm 协调、审批策略、上下文压缩与流式模型适配器。分 4 个 Maven Central 模块发布，支持 BYO model 的 9 种线协议与 40+ 厂商定义。要求 Kotlin 2.4+、JDK 17、Android minSdk 26；1.0.0 版本当前为 SNAPSHOT，需本地发布或 includeBuild 消费。
 
 ## 筛选速览
 
@@ -16,31 +16,30 @@
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |
 | 安装摩擦 | `medium` | 含编译或系统依赖之一 |
-| 成熟度 | `idea` | |
+| 成熟度 | — | 结构信号不足 |
 
 ## 能力要点
 
-- 在设备端运行完整 agent 循环，支持流式、思考、提示缓存与重试/预算/对话压缩
-- 沙箱化虚拟文件系统：仅挂载的目录可被 agent 访问
-- 内置 MCP 客户端（Streamable HTTP）、技能按需加载与子 agent 委托
-- 可选模块覆盖 A2A 0.3/1.0 客户端、ACP 服务、沙箱 JavaScript 与无障碍屏幕操作
+- 协程原生 agent loop 与 .flog 崩溃可恢复会话存储（零 SQLite、零 cinterop）
+- 9 种模型线协议适配（OpenAI/Anthropic/Google/Vertex/Azure/Codex/Bedrock 等）与 40+ 内置厂商定义
+- MCP 工具、subagents/Swarm、审批策略与上下文溢出自动压缩重试
+- 16 个 Maven Central 构件，覆盖 JVM/Android/iOS 目标
 
 ## 适用场景
 
-- 在 Android 应用内嵌一个带工具调用与持久会话的 agent
-- 让 agent 通过 MCP 服务器与本地 Kotlin 函数工具协作完成任务
-- 通过 A2A 将本地 agent 暴露为端点或委托任务给远程 agent
-- 在 JVM 服务端或桌面工具中构建带钩子与策略控制的 agent
+- 在 Android 应用内嵌入端侧 agent 运行时并接入自有模型
+- 为 JVM 服务构建带 MCP 工具与审批策略的 agent 循环
+- 基于 thin-client JSON-RPC 协议开发远程/终端 UI 客户端
 
 ## 场景标签
 
-`Agent 框架` · 领域:Agent 开发
+`Agent 框架` `多智能体` · 领域:Agent 开发
 
 ## 证据(README 行号)
 
-> L11: **An embeddable agent runtime (an agent harness) for Android and the JVM.** It runs a full agent loop inside your
-> L22: - **Tools.** Plain Kotlin functions (`functionTools`), any `ToolProvider`, and remote MCP servers over Streamable H
-> L88: |`agent-runtime`|The runtime and host facade (plain JVM): `AgentRuntimeBuilder`, OpenAI- and Anthropic-compatible m
+> L11: **An embeddable Kotlin Multiplatform agent runtime (agent harness) for JVM, Android, and iOS.** It runs a full
+> L13: cinterops, a sandboxed virtual workspace, first-party and remote MCP tools, skills, subagents and swarms, approval
+> L23: - **Ring-2 capability kit, model adapters & App Server (`:agent-kit`).** 9 wire protocols (OpenAI Chat & Responses,
 
 ## 星数曲线
 
@@ -56,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-19 · 置信度 high · 依据 README sha `43fbd0c3243d` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-27 · 置信度 high · 依据 README sha `450a573fea5b` · [字段定义](../../DATASET.md)*

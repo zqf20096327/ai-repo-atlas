@@ -2,9 +2,9 @@
 
 ⭐ 16 · TypeScript · NOASSERTION · 推送 2026-12-15 · [GitHub](https://github.com/tianma-if/zhaoming) · [官网](https://zhaoming.app) · 个人维护 · 中文 README
 
-**面向命理爱好者的 AI 排盘与流式解盘工作台**
+**开源 AI 命理工作台：排盘计算加 LLM 流式解读**
 
-基于 Next.js + React 的命理排盘与分析 Web 应用，覆盖八字、紫微斗数、奇门遁甲/太乙/六壬三式、六爻、梅花易数、称骨等门类，各门类均接入大模型流式解盘。技术栈包含 Better Auth 鉴权、Neon Postgres 数据库与 Vercel AI SDK，模型通过 OpenAI-compatible Provider 接入。本地使用 Bun 管理依赖，需配置数据库、鉴权与大模型环境变量，支持 Vercel 部署。
+以 Web 工作台形式提供中国传统命理的排盘与解读：支持八字（真太阳时、大运、十神、神煞）、紫微斗数 4×4 空心环宫盘、奇门遁甲/太乙神数/大六壬、六爻、梅花易数与称骨，每个系统均配实时 AI 流式解读。技术栈为 Next.js + React + TypeScript + Bun，使用 lunar-typescript 与 iztro 排盘，经 Vercel AI SDK 接入 OpenAI 兼容 Provider（默认 OpenRouter）。部署需配置数据库（Neon Postgres）、Better Auth 与 LLM 密钥，属需自行搭建的 SaaS 项目。
 
 ## 筛选速览
 
@@ -13,32 +13,33 @@
 | AI 角色 | `ai-native` | 本体是模型或模型工具 |
 | 许可风险 | `none` | NOASSERTION |
 | 部署形态 | `None` |  |
-| 模型依赖 | locked-api |  |
+| 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |
 | 安装摩擦 | `low` | 无编译、无系统依赖或容器化 |
 | 成熟度 | — | 结构信号不足 |
 
 ## 能力要点
 
-- 七种命理门类的排盘与测算
-- 各门类接入 AI 流式解盘（Streaming）
-- 紫微斗数支持 4x4 中空环形星盘绘制
-- 通过 OpenAI-compatible Provider 默认接入 OpenRouter
+- 六大命理系统排盘，全部配实时 AI 流式解读
+- 八字含真太阳时校正、大运、十神、神煞、五行分析
+- 排盘引擎使用 lunar-typescript 与 iztro
+- 通过 Vercel AI SDK 接入 OpenAI 兼容 Provider
 
 ## 适用场景
 
-- 排八字、紫微等命盘并获得 AI 解盘
-- 在本地部署一个无广告的命理工作台
-- 查询称骨斤两或起卦装卦
+- 自己部署一个无广告的八字/紫微排盘网站
+- 输入生辰后获得排盘与 AI 流式命理解读
+- 用六爻或梅花易数起卦并查看体用分析
 
 ## 场景标签
 
- · 领域:传统文化/AI 应用
+ · 领域:传统文化/娱乐应用
 
 ## 证据(README 行号)
 
-> L14: 项目核心提供以下数术门类的排盘与测算，且均已接入 AI 智能流式解盘（Streaming）：
-> L40: - `OpenAI-compatible Provider`（当前默认用于接 `OpenRouter`）
+> L11: `Zhaoming` is a **fully open-source, ad-free** modern AI workbench for traditional Chinese metaphysics charting and
+> L19: Charting and calculation across six traditional systems, all paired with real-time AI streaming interpretations:
+> L67: - **AI**: `Vercel AI SDK 6` · `OpenAI-compatible Provider` (configured for `OpenRouter` by default)
 
 ## 星数曲线
 
@@ -54,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-11-18 · 置信度 high · 依据 README sha `b181deaba7d4` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-27 · 置信度 high · 依据 README sha `ca1215ddcdf1` · [字段定义](../../DATASET.md)*

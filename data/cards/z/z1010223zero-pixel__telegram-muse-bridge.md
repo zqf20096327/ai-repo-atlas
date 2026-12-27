@@ -2,9 +2,9 @@
 
 ⭐ 16 · Python · MIT · 推送 2026-12-23 · [GitHub](https://github.com/z1010223zero-pixel/telegram-muse-bridge) · 个人维护 · 中文 README
 
-**把 Meta Muse AI agent 接入 Telegram 的自托管桥接架构与脚本集**
+**自托管 Telegram/WeChat 网关，远程控制 Meta Muse AI 助手**
 
-提供一套可复用的架构、连接器、hook 模板与辅助脚本，让用户用自己创建的 Telegram bot 连接 Meta Muse AI agent；通过长轮询（getUpdates）替代 webhook 与公网服务器，配合 flock 队列保证并发安全，warm-wait 保持会话热态降低后续回复延迟，群聊中以零 token 预过滤未被 @ 的消息。部署方式是在 Muse 内发送指令让 agent 读取 AGENTS.md 自动配置，用户仅需在 @BotFather 建 bot 并填入 token。限制为每个 bot token 只能运行一个轮询实例。
+基于官方 Meta Muse Gadget SDK 构建的桥接网关，让用户通过 Telegram 与 WeChat（iLink）通道访问 Meta Muse AI 助手。提供两种部署模式：VM 内零服务器桥接与 VPS 24/7 多账户网关；核心机制包括按需唤醒/自动休眠云 VM、SQLite WAL 持久化投递账本、原生审批卡片、/screen 与 /watch 云浏览器截图预览、零公网端口长轮询。Mode 2 为纯 Python 标准库实现，无 pip 依赖；WeChat 组件需单独安装依赖。
 
 ## 筛选速览
 
@@ -12,7 +12,7 @@
 |---|---|---|
 | AI 角色 | `ai-ecosystem` | LLM/agent 周边工具 |
 | 许可风险 | `permissive` | MIT |
-| 部署形态 | `None` |  |
+| 部署形态 | `self-host` | docker 或自建部署 |
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |
 | 安装摩擦 | `low` | 无编译、无系统依赖或容器化 |
@@ -20,26 +20,26 @@
 
 ## 能力要点
 
-- 零服务器长轮询，空轮询不唤醒 LLM、零 token 消耗
-- warm-wait 热待（180s 空闲/600s 总预算）消除后续追问冷启动
-- 多 bot 群聊零 token 预过滤 + ambient 上下文缓冲与跨 bot 交接
-- notify.py 主动推送、metrics.py 端到端 P50/P95 延迟遥测与多模态媒体摄取
+- Telegram + WeChat 双通道，零 webhook、零公网端口长轮询
+- 按需唤醒休眠云 VM，空闲自动断开，零空闲连接成本
+- SQLite WAL 持久化账本与跨进程 wake/sleep 租约，支持 kill -9 后恢复
+- 原生审批卡片与 /screen、/watch 云浏览器截图/实时预览
 
 ## 适用场景
 
-- 让自己的 Meta Muse agent 在 Telegram 中主动回复消息与推送任务结果
-- 在多 bot 群聊中只响应被 @ 的消息并携带上下文交接
-- 在 Telegram 内完成工作流审批（同意/拒绝按钮）
-- 将对话片段归档同步到 Notion、Obsidian 或自定义 webhook
+- 通过 Telegram/WeChat 随时远程指挥自己的 Meta Muse AI 助手
+- 在 VPS 上以单网关托管多个 Muse 账户并保持 24/7 在线
+- 在 Telegram 上审批 Muse 的敏感操作并查看云浏览器画面
+- 避免 Muse 云 VM 空闲时段产生连接与费用
 
 ## 场景标签
 
-`聊天机器人` · 领域:对话与助手
+`AI 助手` `聊天机器人` · 领域:对话与助手
 
 ## 证据(README 行号)
 
-> L12: > This repository shares a **reusable architecture, connector, hook templates, and helper scripts** for bridging Me
-> L37: - **Zero-server long polling**: Polls Telegram via `getUpdates --timeout 25` on a 5-second hook interval. Empty pol
+> L15: > **Control your Meta Muse AI assistant from Telegram and WeChat with zero public ports, zero webhooks, and zero id
+> L23: - **Mode 2 — 24/7 VPS Multi-Account Gateway (Recommended)**: A lightweight, stdlib-only Python daemon keeps your Te
 
 ## 星数曲线
 
@@ -55,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-04 · 置信度 high · 依据 README sha `42702cd298ab` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-27 · 置信度 high · 依据 README sha `a4cab9dbeaef` · [字段定义](../../DATASET.md)*

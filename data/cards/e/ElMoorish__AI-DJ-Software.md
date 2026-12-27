@@ -2,9 +2,9 @@
 
 ⭐ 17 · TypeScript · Apache-2.0 · 推送 2026-12-10 · [GitHub](https://github.com/ElMoorish/AI-DJ-Software) · [官网](https://www.moorish.dev) · 个人维护
 
-**本地离线运行的 AI 桌面 DJ 应用：自动混音与子流派分类**
+**面向 DJ 的离线桌面 AI 混音应用：分析曲库并生成整套混音**
 
-基于 Electron/React 的开源桌面 DJ 应用，AI 推理全部本地完成：用 Audio Spectrogram Transformer 做层级子流派分类（巴西 Funk、Phonk、House/Techno 共 14+ 细类），CLAP 512 维嵌入支持文本语义音频搜索，前瞻树搜索结合 Camelot 调性和 BPM 生成混音序列，FFmpeg 渲染带 EQ/回声转场的无缝 MP3。需手动从 Hugging Face 下载 ONNX 模型，附自有抓取与训练脚本。
+基于 Electron/React/PyTorch 的 Windows 桌面 DJ 应用。分析阶段读取每首曲目的节拍网格、调性、能量、歌曲结构并放置 8 个热标；选曲编排按 Camelot 调性和谐、BPM 步进与能量弧线打分组套；渲染时用 Rubber Band 拉伸、Demucs 做人声分离实现不撞人声的过渡，输出 WAV/MP3/FLAC 与 cue 表。也可双甲板 Auto Mix 现场播放。安装包内置 Python 分析引擎、FFmpeg 与 Demucs 模型，无需 GPU；从源码构建需 Node.js 20 与 Python 3.11。
 
 ## 筛选速览
 
@@ -12,7 +12,7 @@
 |---|---|---|
 | AI 角色 | `ai-native` | 本体是模型或模型工具 |
 | 许可风险 | `permissive` | Apache-2.0 |
-| 部署形态 | `library` | 以包/库形式分发 |
+| 部署形态 | `desktop` | 安装包/桌面程序 |
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |
 | 安装摩擦 | `medium` | 含编译或系统依赖之一 |
@@ -20,26 +20,26 @@
 
 ## 能力要点
 
-- AST 宏观模型路由到多个自定义子流派专用模型
-- CLAP 嵌入的文本语义音频搜索
-- Camelot 调性+BPM+能量弧的混音序列前瞻树搜索
-- 全部音频分析与推理本地离线运行
+- 每曲自动分析节拍网格、Camelot 调性、能量与 8 个热标
+- Demucs 人声分离驱动的人声安全过渡（auto/vocal swap/EQ/echo 模式）
+- 可导出 Serato Markers2 标签与 Rekordbox XML/M3U/CSV
+- 100% 本地运行，音频不上传
 
 ## 适用场景
 
-- 让 DJ 应用自动按和声与 BPM 生成连续混音
-- 对本地音乐库做细粒度子流派分类
-- 用文字描述搜索本地曲库（如 dark driving bass）
+- 从本地曲库按流派、时长、BPM 范围自动生成并渲染整段 DJ 混音
+- 现场双甲板 Auto Mix 播放
+- 把 BPM/调性/热标写入标签后导入其他 DJ 软件
 
 ## 场景标签
 
-`语义搜索` · 领域:知识与检索
+ · 领域:音频/音乐工具
 
 ## 证据(README 行号)
 
-> L13: **AI DJ** brings sophisticated machine learning to automated playlist generation and micro-genre classification. Un
-> L32: ### 🧠 Hierarchical Genre Classification (AST)
-> L47: ### 🔍 Semantic Audio Search
+> L5: **A desktop DJ app that analyses your music library, builds sets, and renders finished DJ mixes on your own computer
+> L18: AI DJ reads the beat grid, key, energy and structure of every track in your library, places hot cues where a DJ wou
+> L20: Everything runs locally. Analysis, vocal separation and rendering happen on your machine, and no audio is uploaded 
 
 ## 星数曲线
 
@@ -55,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-10-31 · 置信度 high · 依据 README sha `06ea2ddf6da8` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-27 · 置信度 low · 依据 README sha `0415b0650c72` · [字段定义](../../DATASET.md)*

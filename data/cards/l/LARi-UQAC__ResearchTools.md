@@ -2,9 +2,9 @@
 
 ⭐ 17 · Python · NOASSERTION · 推送 2026-12-23 · [GitHub](https://github.com/LARi-UQAC/ResearchTools) · [官网](https://lari-uqac.github.io/ResearchTools/) · 组织维护
 
-**面向研究者的 AI 辅助工具箱：审计论文/论文/代码/PCB/CAD 设计**
+**面向研究者与研究生的工作审计 AI 工具箱**
 
-为教授与研究生提供的 AI 辅助工具集，构建于 Claude Code 的 commands/agents/skills 之上，并镜像到 Copilot、OpenCode、Continue、Aider、Codex 等 7 类 Harness。功能分三块：学术写作审计（文献综述、论文与学位论文审计、BibTeX 清理、Scopus 校验、pdf2md 转换）、代码/PCB/3D CAD 设计审查、以及由本地模型承担常规生成的开发回路（local-writer/local-coder）。配有 rt-observe 实时仪表盘、Obsidian 与 graphify 双记忆、git 隐私守卫（25 个技能、R0-R38 规则、多组 hooks）。仅支持 Windows，以 PowerShell 脚本安装，许可证为 PolyForm Noncommercial 1.0.0（非商业）。作者声明工具不用于正式专业评估，决策权保留给人。
+为研究者-教授与研究生构建的 AI 辅助工具箱：文献综述、论文与学位论文审计、BibTeX 清理、审稿回复、投稿包；代码/PCB/3D CAD 设计审查；以及由本地模型承担重度生成的开发循环。结构上由命令驱动 agent、agent 调用技能（33 个），配 Obsidian vault 与 graphify 代码图两种记忆，通过 rt-observe 仪表盘监视会话。核心形态是以 `.claude/` 为单一来源、镜像到 Claude Code/Copilot/OpenCode/Continue/Aider/Codex 等多个 harness 的技能集；README 明确声明不得用其替代人工判断或做正式评估。
 
 ## 筛选速览
 
@@ -13,33 +13,34 @@
 | AI 角色 | `ai-native` | 本体是模型或模型工具 |
 | 许可风险 | `none` | NOASSERTION |
 | 部署形态 | `None` |  |
-| 模型依赖 | locked-api |  |
+| 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |
 | 安装摩擦 | `low` | 无编译、无系统依赖或容器化 |
 | 成熟度 | — | 结构信号不足 |
 
 ## 能力要点
 
-- 基于 Claude Code agents/skills/commands，镜像到 GitHub Copilot/OpenCode/Continue/Aider/Codex 等 7 类 Harness
-- 论文/学位论文审计、引用贡献核验（extract-contributions）、Scopus 校验与 BibTeX 清理
-- local-writer/local-coder 将常规生成交给本地模型，opt-local-vram-llm 按显卡调优上下文窗口
-- rt-observe 仪表盘实时观测会话，配合 Obsidian vault 与 graphify 代码图双记忆
+- 33 个技能覆盖论文审计、引用核验、pdf2md 转换、工程标准检索等
+- local-writer/local-coder 将生成任务推到本地模型以节省云端 token
+- 双记忆架构：Obsidian vault + graphify 代码图，仅经由 local-writer agent 访问
+- 以 .claude/ 为规范源镜像到 6+ 个 harness（Claude Code、Copilot、OpenCode、Continue、Aider、Codex）
 
 ## 适用场景
 
-- 投稿或答辩前对论文/学位论文做结构与引用审计
-- 把常规写作与代码生成转到本地模型以减少云端开销
-- 审查代码、PCB 与 3D CAD 设计并观察 agent 工作过程
+- 在审稿人或答辩委员会之前对论文/学位论文做自查审计
+- 用本地模型离线批改本科实验报告 PDF
+- 按 ScholarEval 量表对稿件打分并核验引用是否与原文贡献一致
+- 管理本地 LLM 的上下文窗口与显存适配（opt-local-vram-llm）
 
 ## 场景标签
 
-`科研工具` `代码审查` `代码生成` `AI 写作` · 领域:编码与开发
+`编码 Agent` `科研工具` · 领域:编码与开发
 
 ## 证据(README 行号)
 
 > L23: ResearchTools is an AI-assisted toolbox for researcher-professors and graduate students. It finds and fixes what's 
-> L27: - Code, PCB, and 3D CAD design review, with a dashboard to watch the agents work, and log them.
-> L48: |Burn cloud tokens on routine docstrings and refactors|`local-writer` / `local-coder` push that generation to a loc
+> L45: |Catch a missing reference or a broken hypothesis flow after the reviewer does|An auditor scores the manuscript fir
+> L51: |Grade undergraduate lab reports without sending them to a cloud model|`/work-ugs-audit` grades a folder of PDF rep
 
 ## 星数曲线
 
@@ -55,4 +56,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-10-31 · 置信度 high · 依据 README sha `133ae4e55852` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-27 · 置信度 high · 依据 README sha `0af4250e6eb5` · [字段定义](../../DATASET.md)*

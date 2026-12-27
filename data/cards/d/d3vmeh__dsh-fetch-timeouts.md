@@ -2,9 +2,9 @@
 
 ⭐ 17 · JavaScript · MIT · 推送 2026-12-25 · [GitHub](https://github.com/d3vmeh/dsh-fetch-timeouts) · 个人维护
 
-**DeepSeek Harness 插件：提高 Node HTTP 超时避免慢速本地模型被切断**
+**DeepSeek Harness 插件：调高 Node HTTP 超时，本地慢模型不被 5 分钟掐断**
 
-面向 DeepSeek Harness（dsh）的插件，通过包裹 Node 全局 fetch dispatcher 进程级提升 headers/body 超时（默认 30 分钟），解决 Ollama、LM Studio 等本地模型长时间无响应时在 300 秒被 undici 切断的问题。通过 dsh plugin 命令安装，可在 cordis.patch.yml 中自定义超时毫秒数；作用于所有使用全局 dispatcher 的请求（模型调用、web 搜索、HTTP MCP、云端 provider），卸载时恢复原 dispatcher。作者自称属权宜方案，待 dsh 原生暴露这些超时后即无必要。
+面向 DeepSeek Harness（dsh）的插件，进程级调高 Node fetch（undici）的 headers/body 两项 300 秒默认超时，默认提升到 30 分钟，可通过 cordis.patch.yml 配置。插件本身不修改用户文件，并在 stderr 打印各 llm-pi-ai 路由仍存在的 dsh 内置 5 分钟 streamIdleTimeoutMs 限制及对应的一行修复配置。需 Node 22.19+，支持 desktop/web/headless 多 profile 安装。
 
 ## 筛选速览
 
@@ -16,29 +16,29 @@
 | 模型依赖 | local-ok | 支持本地模型 |
 | 硬件要求 | — | 无带数字的原话,不猜 |
 | 安装摩擦 | `low` | 无编译、无系统依赖或容器化 |
-| 成熟度 | `idea` | |
+| 成熟度 | — | 结构信号不足 |
 
 ## 能力要点
 
-- 进程级提升 Node fetch 的 headers/body 超时，默认 30 分钟
-- 通过包裹全局 dispatcher 实现，保留既有路由与 dsh 0.2 代理规则
-- 可在 cordis.patch.yml 中按毫秒自定义超时（0 为禁用）
-- 卸载插件可恢复被包裹的原 dispatcher
+- 进程级调高 Node fetch 的 headersTimeoutMs/bodyTimeoutMs，默认 30 分钟
+- 打印仍受 dsh streamIdleTimeoutMs 限制的路由及对应配置行
+- 保留已有 dispatcher 路由，兼容 dsh 的 HTTP_PROXY 代理设置
+- 支持 desktop 插件页或 dsh plugin 命令安装，配置文件可调超时
 
 ## 适用场景
 
-- 本地 Ollama 生成大型工具调用时避免 5 分钟被切断
-- 配合 LM Studio 等不发送 keepalive 的后端使用
-- 单用户机器上运行 dsh web 长时间推理任务
+- 用 Ollama 或 LM Studio 本地跑模型时避免 5 分钟超时中断
+- 模型生成大段工具调用（如整文件写入）时保持长连接
+- 排查 dsh 中不同来源的超时报错并按类型修复
 
 ## 场景标签
 
- · 领域:LLM 基础设施/推理接入工具
+`编码 Agent` · 领域:编码与开发
 
 ## 证据(README 行号)
 
 > L3: Raises Node's HTTP timeouts for the whole DeepSeek Harness process, so a slow local model is not cut off after 5 min
-> L9: Servers that stay silent that long include Ollama and LM Studio while a model thinks or generates a large tool call 
+> L42: Node's built-in `fetch`, which dsh's model adapters use, gives up when a server sends no response headers for 300 s
 
 ## 星数曲线
 
@@ -54,4 +54,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-11-18 · 置信度 high · 依据 README sha `307875d35e09` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-27 · 置信度 high · 依据 README sha `e58fb8741aa2` · [字段定义](../../DATASET.md)*

@@ -2,9 +2,9 @@
 
 ⭐ 16 · TypeScript · MIT · 推送 2026-12-23 · [GitHub](https://github.com/ollama/ollama-claude-code) · 组织维护
 
-**让 Claude Code 使用 Ollama 本地/云端模型的插件**
+**让 Claude Code 接入并使用 Ollama 模型的插件**
 
-Ollama 官方发布的 Claude Code 插件，通过 claude plugin marketplace 安装后，可在终端和 Claude Desktop 中将 Ollama 的本地或云端模型接入 Claude Code。提供三种模式：Subagents（默认，主对话用 Claude、子代理用 Ollama）、Full（全部用 Ollama）、Off（全部用 Claude），通过斜杠命令切换并按名称选模型，默认使用 Ollama Cloud 上的 Inkling 2 Small 与 Kimi K3.1 Pro。要求 Claude Code v2.1.326 及以上、Claude 账户和 Ollama 服务器；另含企业托管安装审批配置与开发调试说明。
+Ollama 官方发布的 Claude Code 插件，在终端与 Claude Desktop 中通过 Claude Code 使用 Ollama 本地或云端模型。提供 /ollama 命令族切换三种模式：Subagents（默认，主对话用 Claude、子代理用 Ollama）、Full（两者均用 Ollama）、Off。内置模型浏览选择器，桌面端最多列出 64 个模型；每个会话记忆模式、模型与 Ollama 地址。需要 Claude Code v2.1.337 及以上版本和 Claude 账户；组织托管安装需管理员在托管设置中批准。
 
 ## 筛选速览
 
@@ -20,26 +20,26 @@ Ollama 官方发布的 Claude Code 插件，通过 claude plugin marketplace 安
 
 ## 能力要点
 
-- Subagents/Full/Off 三种模式切换 Chat 与 Subagents 的模型来源
-- /ollama model MODEL 按名称选择本地或云端模型
-- 支持企业 cc-plugin-sec-default 托管安装审批配置
-- 提供 claude --debug-file 请求失败调试日志
+- /ollama 命令在 Subagents/Full/Off 三种模式间切换
+- 内置本地与云端模型选择器，桌面端最多列出 64 个模型
+- 每个会话记忆模式、模型、effort 与 Ollama 地址
+- 提供 claude plugin install/uninstall 一条命令安装与卸载
 
 ## 适用场景
 
-- 在 Claude Code 终端里把子代理任务交给 Ollama 模型运行
-- 整个对话切换为本地 Ollama 模型驱动
-- Claude Desktop 与终端同时通过 Ollama 使用模型
+- 在 Claude Code 里用本地 Ollama 模型驱动子代理任务
+- 整个对话完全切换到 Ollama 托管的模型
+- 组织环境下通过托管设置统一启用该插件
 
 ## 场景标签
 
-`编码 Agent` · 领域:编码与开发
+`编码 Agent` `模型网关` · 领域:Agent 开发
 
 ## 证据(README 行号)
 
 > L3: Ollama models in Claude Code, in the terminal and Claude Desktop.
-> L17: In Claude Code, run `/ollama model` to choose a local or cloud model, then `/ollama full` to use it for the whole c
-> L27: By default, **Subagents** uses Inkling 2 Small and **Full** uses Kimi K3.1 Pro. Both run on Ollama Cloud. Once you 
+> L9: You need Claude Code v2.1.337 or later, a Claude account, and a local or remote Ollama server.
+> L25: |**Subagents** (default)|`/ollama subagent`|Claude|Ollama|
 
 ## 星数曲线
 
@@ -55,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-20 · 置信度 high · 依据 README sha `fa274fda7f56` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-27 · 置信度 high · 依据 README sha `177ddeb6678a` · [字段定义](../../DATASET.md)*

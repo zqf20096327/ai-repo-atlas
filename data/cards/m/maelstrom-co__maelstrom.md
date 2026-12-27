@@ -2,9 +2,9 @@
 
 ⭐ 17 · TypeScript · MIT · 推送 2026-12-25 · [GitHub](https://github.com/maelstrom-co/maelstrom) · [官网](https://maelstrom-ai.co) · 组织维护
 
-**AI 编排 UI 框架：让模型实时编排你预构建的组件**
+**意图驱动应用的 React 框架：语音/文本意图编排 UI 组件**
 
-开源 TypeScript/React 库：开发者将组件封装为 Vessels（带离散变体与尺寸提示的类型化状态机），LLM 引擎根据用户意图在空间布局面（tiling 分割树或整数网格模式）上编排、缩放、切换组件并调用其声明的动作，但不生成组件内容。引擎不持有布局状态，按请求返回布局与动作；对话历史与语音均为可选。由 maelstrom_co 团队维护，MIT 许可，提供 React starter 与 BYOK 在线演示。
+Maelstrom 是用于构建意图驱动应用的开源框架：用户通过语音或文本表达意图，模型在开发者预定义的组件（Vessel，含 Variants、Actions、尺寸约束的类型化状态机）之上选择、排布与调用，而非生成界面内容。引擎为无状态 LLM 决策核心，返回布局树与动作；客户端按序应用并通过尺寸观察者闭环。提供 React 绑定、框架无关 client、可选 DevTools 与语音模块（需单独配置）。MIT 许可，提供 React starter 与 BYOK 在线 demo。
 
 ## 筛选速览
 
@@ -20,25 +20,26 @@
 
 ## 能力要点
 
-- Vessel 类型化状态机组件 + 模型仅编排不发明内容
-- tiling 分割树与整数网格两种离散布局模式
-- 引擎无状态，protocol 包用 zod schema 校验运行时消息
-- 语音输入可选（独立发布），意图来源不限形式
+- 模型只在预定义 Vessel 间选择/排布/调用，不生成组件内容
+- 默认 tiling 模式（H/V 分裂树）与 grid 模式（整数网格）两种离散布局
+- 引擎无状态，zod schema 在运行时校验消息契约
+- 语音为可选模块，与 UI 规划边界分离
 
 ## 适用场景
 
-- 构建由模型按用户意图实时调整布局的应用界面
-- 在现有 React 应用中接入 AI 编排的组件布局层
-- 让语音/文本意图直接驱动界面组件的展示与操作
+- 用语音或自然语言驱动应用界面布局与操作
+- 在既有 React 应用中接入意图驱动的组件编排
+- 让模型在开发者约束内组合真实业务组件完成任务
 
 ## 场景标签
 
-`Agent 框架` · 领域:Agent 开发
+ · 领域:前端开发框架/生成式 UI
 
 ## 证据(README 行号)
 
-> L13: Maelstrom is an open-source library for **AI-orchestrated UI**. You author your
+> L9: **Maelstrom is an open-source framework for building intent-driven apps.**
 > L171: Maelstrom's specific focus is **AI-directed spatial layout over your pre-built,
+> L185: |`@maelstrom-co/engine`|The LLM decision core, built on TanStack AI|
 
 ## 星数曲线
 
@@ -54,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-11-02 · 置信度 high · 依据 README sha `1aab974c6b2e` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-27 · 置信度 high · 依据 README sha `0150c8d0ce06` · [字段定义](../../DATASET.md)*

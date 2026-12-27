@@ -2,9 +2,9 @@
 
 ⭐ 17 · Python · Apache-2.0 · 推送 2026-12-21 · [GitHub](https://github.com/Haruko386/ApDepth) · [官网](https://haruko386.github.io/research/) · 个人维护
 
-**基于扩散模型的单目深度估计框架，确定性单步推理**
+**基于扩散模型的单目深度估计研究与推理代码库**
 
-ApDepth 是基于 Marigold（Stable Diffusion）的单目深度估计框架，将随机多步生成改为确定性单步感知，在 Hypersim 与 Virtual KITTI 合成数据上微调，训练时利用 Depth-Anything-V2 ViT-G 生成深度先验。训练流程为阶段一特征对齐（独立仓库）、阶段二主训练（含 FFT 损失精修）与可选的 VKITTI 远景后训练。本仓库提供阶段二训练、推理与评测代码；提供 Docker 环境，推理在 Ubuntu 22.04 + CUDA 11.8 + RTX 4090 上测试，支持 Apple Silicon MPS 加速与 fp16。
+ApDepth 是一个单目深度估计模型实现，将冻结的 Depth Anything V2 先验与微调的扩散 U-Net 结合，以确定性单步方式生成深度图，不进行迭代去重采样。仓库基于 Marigold 构建，提供 Stage 2 训练、推理与评测代码：git clone 后通过 conda 或 Docker 部署，支持 fp16、分辨率/集成次数等推理参数与 Apple Silicon MPS，评测需下载 NYU 等数据集，训练提供 SDWT+FFT 等三种配方及配置文件。
 
 ## 筛选速览
 
@@ -20,25 +20,26 @@ ApDepth 是基于 Marigold（Stable Diffusion）的单目深度估计框架，�
 
 ## 能力要点
 
-- 确定性单步扩散推理，替代 Marigold 的多步生成
-- 两阶段训练策略：MSE 基础训练 + FFT 边缘结构学习
-- 可选 VKITTI 远景深度后训练（6000 步独立流程）
-- 提供 Docker 镜像与多数据集评测脚本
+- 冻结 Depth Anything V2 先验 + 微调扩散 U-Net 的单步确定性深度估计
+- 提供 Docker 环境（预装 PyTorch/CUDA）与 conda 两种部署方式
+- 支持 fp16、ensemble_size、processing_res 等推理参数与 MPS 加速
+- 保留三种训练配方（SDWT+FFT / SDWT / legacy FFT）与消融配置
 
 ## 适用场景
 
-- 对单张 RGB 图像生成深度预测图
-- 在 NYU 等公开基准上复现论文评测结果
-- 基于合成数据微调自己的深度估计模型
+- 对单张图像生成深度图
+- 在 NYU 等基准数据集上运行评测脚本复现论文结果
+- 基于 SD2.1 与 DA2 先验开展深度估计训练实验
 
 ## 场景标签
 
-`微调` `图像视频处理` · 领域:感知与多模态
+`模型评测` `微调` · 领域:评测与运维
 
 ## 证据(README 行号)
 
-> L12: > We present **ApDepth**, a deterministic single-step diffusion framework for monocular depth estimation. Built upo
-> L113: python run.py \
+> L13: We present **ApDepth**, a deterministic, single-step
+> L110: ## 🖼️ Inference on images
+> L149: ## 🔬 Evaluation
 
 ## 星数曲线
 
@@ -54,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-10-30 · 置信度 mid · 依据 README sha `e5130c91bfe4` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-27 · 置信度 high · 依据 README sha `fa851d7e2ecc` · [字段定义](../../DATASET.md)*

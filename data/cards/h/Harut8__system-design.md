@@ -2,9 +2,9 @@
 
 ⭐ 17 · Python · CC-BY-SA-4.0 · 推送 2026-12-26 · [GitHub](https://github.com/Harut8/system-design) · [官网](https://harut8.github.io/system-design/) · 个人维护
 
-**面向工程师的系统设计学习笔记集（240+ 章节）**
+**从底层机制讲解系统设计的在线学习笔记集**
 
-以纯 Markdown 编写的系统设计学习笔记站点，覆盖分布式系统、数据库、Kubernetes、SRE 可观测性、GPU/LLM 基础设施、RAG、身份认证与 Python 内部机制共 9 条学习路线。每条路线附 LABS.md 动手实验：先预测结果再用 Docker 在笔记本上测量，章节末附间隔重复复习题；另有 21 个带完整解答的设计题和四档规模（10k→10m）的参考实现。站点用 MkDocs 构建，内容以 CC BY-SA 4.0 发布、代码以 MIT 许可。
+一套覆盖 10 个方向、250+ 章节的系统设计学习笔记：内容基于论文、源码与 RFC 等一手资料编写，涉及存储引擎、Kubernetes、SRE 可观测性、GPU/LLM 基础设施、RAG、认证授权等。每个方向附 LABS.md 实验，读者先预测结果、用 Docker 在本地测量、再人为破坏验证；另含 42 道设计题及四档规模的参考实现，每节末尾有间隔重复练习题。面向准备系统设计面试、深入理解数据库/分布式/GPU 基础设施的工程师。以 Markdown 仓库与 MkDocs 站点形式提供。
 
 ## 筛选速览
 
@@ -20,17 +20,17 @@
 
 ## 能力要点
 
-- 240+ 章节覆盖 9 条路线，内容源自论文、源码与 RFC
-- 每条路线配 LABS.md 动手实验，本地用 Docker 运行
-- 21 个设计问题含完整解答与四档规模参考实现
-- MkDocs 构建可搜索站点，push 到 main 自动发布
+- 250+ 章节、10 个方向，源自论文/源码/RFC
+- 每章配实验：预测-测量-破坏三步式任务
+- 42 道设计题含四档规模参考实现（10k→10m）
+- 每节末附间隔重复练习题
 
 ## 适用场景
 
 - 准备系统设计面试
-- 深入学习数据库与 Kubernetes 内部机制
-- 搭建可靠的 RAG 或管理 GPU/LLM 推理基础设施
-- 掌握认证授权（含 AI agent 与 MCP）设计
+- 深入理解数据库、Kubernetes、GPU 基础设施机制
+- 按 LABS.md 在本地 Docker 中动手实验
+- 构建可上生产的 RAG 或身份认证体系
 
 ## 场景标签
 
@@ -38,9 +38,8 @@
 
 ## 证据(README 行号)
 
-> L1: # System Design Notes
-> L20: - **240+ chapters across 9 tracks**, from CPU caches to RAG evaluation, written from primary sources (papers, sourc
-> L34: |**Build RAG that holds up in production**|RAG mental models → Chunking → Hybrid retrieval → Evaluation|
+> L20: - **250+ chapters across 10 tracks**, from CPU caches to RAG evaluation, written from primary sources (papers, sour
+> L21: - **Labs for every track**: predict a number, measure it on your laptop with Docker, then break something on purpos
 
 ## 星数曲线
 
@@ -56,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-12 · 置信度 high · 依据 README sha `1d2fc7eafc4d` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-27 · 置信度 high · 依据 README sha `2faac08ebb20` · [字段定义](../../DATASET.md)*

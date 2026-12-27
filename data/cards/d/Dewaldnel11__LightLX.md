@@ -2,9 +2,9 @@
 
 ⭐ 17 · Python · MIT · 推送 2026-12-12 · [GitHub](https://github.com/Dewaldnel11/LightLX) · 个人维护
 
-**Apple Silicon 上从磁盘流式运行超出内存的模型的 MLX 运行时**
+**在 Apple Silicon 上从磁盘流式运行超内存 Hugging Face 模型**
 
-基于 MLX/mlx-lm 构建的本地模型运行时：对放得进内存的模型全量驻留 GPU 全速运行；对放不进内存的模型按层流式读取原始 BF16 safetensors 权重，MoE 模型仅读取每 token 路由到的 top-k 专家，密集与 MoE 架构均支持，并复用 mlx-lm 前向使输出与原生逐位一致。内置针对 753B GLM-5.2 的专用流式引擎。流式模式速度受磁盘带宽限制，约每 token 数十秒。另带编码 agent（文件/Shell/MCP/子代理/记忆），可连接 Ollama、LM Studio、vLLM、llama.cpp 等 OpenAI 兼容服务。
+基于 MLX 的本地推理工具：按模型大小与架构自动选择三种模式——装得进内存的整载 GPU 推理、逐层流式读取的 dense/MoE 通用流式引擎，以及针对 753B GLM-5.2 的专属 MoE 流式引擎。核心机制是按需用 os.pread 直读 safetensors 分片，MoE 每 token 仅加载路由选中的 top-k 专家，常驻骨架（嵌入/路由/共享专家）钉在内存以免重复流式读取。附带代码 Agent：文件读写、shell、MCP、子代理、技能与记忆。仅支持 Apple Silicon，Python 3.10+，流式速度受磁盘带宽约束。
 
 ## 筛选速览
 
@@ -20,16 +20,16 @@
 
 ## 能力要点
 
-- 驻留/流式两种模式按模型大小自动选择
-- MoE 模型仅读取每 token 的 top-k 活跃专家，减少 I/O
-- 复用 mlx-lm 前向，流式输出与原生逐位一致
-- 内置编码 agent：文件、Shell、MCP、子代理、跨项目记忆
+- 从磁盘逐层流式读取权重，运行装不进 RAM 的 dense 与 MoE 模型
+- MoE 每 token 仅读取路由激活的 top-k 专家，减少 I/O
+- 内置 Agent：文件操作、bash、web 搜索、MCP 工具、子代理与计划-审批流程
+- 复用 mlx-lm 上游前向计算，流式输出与原生位级一致
 
 ## 适用场景
 
-- 在内存不足的 Mac 上运行全精度超大模型（如 753B GLM-5.2）
-- 本地 MLX 模型聊天与流式推理
-- 连接本地 Ollama/LM Studio 运行编码 agent 工作流
+- 在 Mac 上以全精度运行超出内存容量的模型
+- 本地对话与代码 Agent 场景下使用多种后端（MLX/Ollama/LM Studio/OpenAI 兼容服务）
+- 利用 MoE 稀疏性降低磁盘读取量以流式推理大模型
 
 ## 场景标签
 
@@ -38,8 +38,8 @@
 ## 证据(README 行号)
 
 > L17: **Run models too big for your RAM on Apple Silicon — any Hugging Face model that
-> L39: pip install -e .          # once; then `lightlx` works from any directory
-> L252: How it works: LightLX builds the model via mlx-lm (MLX is lazy, so instantiating a
+> L26: - **Generic streaming** — any mlx-lm-supported model **too big for RAM**, now **dense
+> L21: Three modes, auto-selected by size then architecture:
 
 ## 星数曲线
 
@@ -55,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-10-29 · 置信度 high · 依据 README sha `455e5131cc24` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-27 · 置信度 high · 依据 README sha `79c153ebef46` · [字段定义](../../DATASET.md)*

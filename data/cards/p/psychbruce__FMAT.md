@@ -2,9 +2,9 @@
 
 ⭐ 16 · R · GPL-3.0 · 推送 2026-12-15 · [GitHub](https://github.com/psychbruce/FMAT) · [官网](https://psychbruce.github.io/FMAT/) · 个人维护 · 中文 README
 
-**基于 BERT 掩码填空测量自然语言中概念联系的社会计算方法**
+**用 BERT 掩码填空测量概念联系的社会计算 R 方法包**
 
-R 语言包形式的掩码填空联系测验（FMAT）：通过 BERT 模型对查询语句做掩码填空概率估计，将态度、偏见、刻板印象、社会规范、文化价值观等测量为命题式语义表征。流程为下载 BERT 模型（Hugging Face）、设计查询（FMAT_query）、运行估计（FMAT_run）。需配套 Python 环境与 transformers/huggingface-hub/torch 三个包，默认 CPU 运行、可选用 NVIDIA GPU 加速；已验证 12 个英文模型及 32 英文/32 中文模型列表。
+FMAT 是基于概率的社交计算方法与 R 包，通过 BERT 系列掩码语言模型的填空概率，将态度、偏见、刻板印象、社会规范等概念关联测度为命题式语义表示，方法论文发表于 JPSP。工作流为三步：下载 BERT 模型、设计查询、运行得到概率估计；提供模型信息查询、掩码 token 自动适配、GPU 加速等机制。需 R 环境配合 Python（transformers/huggingface-hub/torch），默认 CPU 运行，NVIDIA GPU 可选加速。
 
 ## 筛选速览
 
@@ -20,16 +20,16 @@ R 语言包形式的掩码填空联系测验（FMAT）：通过 BERT 模型对�
 
 ## 能力要点
 
-- BERT 掩码填空概率估计测量概念联系（JPSP 2024 方法学论文）
-- 覆盖 12 个经典英文模型与 32 英文/32 中文模型列表
-- 自动适配不同 mask token 与特殊前缀字符（[MASK]/<mask>/Ġ/▁）
-- 默认 CPU 运行，可选 NVIDIA GPU（CUDA）加速
+- 通过 BERT 掩码填空概率测度概念关联与偏见
+- 自动适配不同 BERT 变体的掩码 token 与全词匹配
+- 提供 12 个经典英文模型及 32 英文+32 中文模型清单
+- 支持 NVIDIA GPU 加速（FMAT_run 可指定 GPU 设备）
 
 ## 适用场景
 
-- 社会心理学研究中测量语言中的刻板印象与偏见
-- 跨文化比较自然语言中的概念联系
-- 利用预训练 BERT 模型做命题式语义测量
+- 测量自然语言中的态度、刻板印象与社会规范
+- 跨英文/中文语料对比文化群体偏见研究
+- 心理学与社会科学的计算文本分析
 
 ## 场景标签
 
@@ -38,8 +38,8 @@ R 语言包形式的掩码填空联系测验（FMAT）：通过 BERT 模型对�
 ## 证据(README 行号)
 
 > L5: The *Fill-Mask Association Test* (FMAT) is an integrative, probability-based social computing method using [BERT Mod
-> L37: Besides the R package `FMAT`, you also need to have a Python environment and install three Python packages (`transf
-> L131: Use `FMAT_run()` to get raw data (probability estimates) for further analysis.
+> L119: Use `set_cache_folder()` to change the default HuggingFace cache directory from "%USERPROFILE%/.cache/huggingface/
+> L133: Use `FMAT_run()` to get raw data (probability estimates) for further analysis.
 
 ## 星数曲线
 
@@ -55,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-10-30 · 置信度 mid · 依据 README sha `0cf285c7e149` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-27 · 置信度 high · 依据 README sha `2c4a92dc20ab` · [字段定义](../../DATASET.md)*

@@ -2,9 +2,9 @@
 
 ⭐ 17 · TypeScript · Apache-2.0 · 推送 2026-12-24 · [GitHub](https://github.com/anshuman-pandey/open-granola) · [官网](https://github.com/anshuman-pandey/open-granola) · 个人维护
 
-**本地优先的开源会议笔记桌面应用：本地 Whisper 转写加可选拆要模型**
+**本地会议笔记本：Whisper 转写 + 可选本地/云端模型生成纪要**
 
-基于 Tauri/React/Rust 的桌面会议笔记本（开发预览版）：录制麦克风音频，用本地 whisper.cpp 转写生成带时间戳的逐字稿，再由内置本地 Qwen、LM Studio、OpenAI API、Claude API、OpenAI 兼容端点或 ChatGPT 登录生成笔记、行动项与承诺；会议库存于本地 SQLite，支持失败后重试摘要、关键词搜索与 Markdown 导出。限制：系统音频采集未实现，本地 Whisper 为录制必需且模型需手动安装，无预编译安装包承诺，面向需要本地优先隐私方案的用户。
+以 Tauri + React + Rust 构建的桌面会议笔记本（Apache-2.0），目前为开发预览版。流程为麦克风录音→本地 whisper.cpp 转写→选定模型生成纪要，转写文本在摘要前先落库，摘要失败可重试；会议库存于本地 SQLite，支持关键词搜索、检索问答、行动项、JSON 导入与 Markdown 导出。摘要路线内置本地 Qwen，也支持 LM Studio、OpenAI API、Claude API、自定义 OpenAI 兼容端点与实验性 ChatGPT 登录。限制：模型需手动安装，无打包安装器承诺，说话人识别、向量搜索、日历集成未实现。
 
 ## 筛选速览
 
@@ -20,25 +20,26 @@
 
 ## 能力要点
 
-- 本地 whisper.cpp 麦克风转写与实时逐字稿
-- 多种摘要通道：内置本地 Qwen、LM Studio、OpenAI/Claude API、OpenAI 兼容端点（如本地 Ollama）
-- 转写先于摘要保存，失败可重试而不需重新录制
-- 本地 SQLite 会议库：关键词搜索、行动项、Markdown 导出与保留控制
+- 本地 whisper.cpp 转写，转写先于摘要保存，失败可重试
+- 多条摘要路线：内置 Qwen / LM Studio / OpenAI / Claude / OpenAI 兼容端点 / ChatGPT 登录
+- 本地库含关键词搜索、检索问答、行动项与 Markdown/JSON 导出
+- 密钥存于 OS 凭证存储，无遥测与云同步
 
 ## 适用场景
 
-- 开会时录制麦克风并生成带行动项的会议笔记
-- 在本地模型上完成转写与摘要，避免会议内容上传云端
-- 会后检索本地会议库并复盘笔记生成所用的模型与状态
+- 会议录音并离线生成可检索的纪要与行动项
+- 对隐私敏感场景用本地模型完成转写与摘要
+- 将会议纪要导出为 Markdown 接入个人笔记流程
 
 ## 场景标签
 
-`语音识别` `知识库管理` · 领域:知识与检索
+`知识库管理` `语音识别` `文档问答` · 领域:知识与检索
 
 ## 证据(README 行号)
 
 > L16: **Development preview.** Open Granola records your microphone, transcribes with local Whisper, and turns the transc
 > L22: - **Microphone transcription:** local `whisper.cpp`, timestamped transcript segments and a visible live transcript.
+> L34: Transcription and summarization perform different jobs. **Local Whisper is currently required for recording with ev
 
 ## 星数曲线
 
@@ -54,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-10-29 · 置信度 high · 依据 README sha `e10aa892c55a` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-27 · 置信度 high · 依据 README sha `7e6f143cd27d` · [字段定义](../../DATASET.md)*

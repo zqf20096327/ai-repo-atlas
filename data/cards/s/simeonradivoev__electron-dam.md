@@ -2,9 +2,9 @@
 
 ⭐ 17 · TypeScript · 推送 2026-12-20 · [GitHub](https://github.com/simeonradivoev/electron-dam) · 个人维护
 
-**面向游戏素材包的桌面数字资产管理器，带语义搜索**
+**游戏资源的数字资产管理器：语义检索、音频听感搜索与本地 AI 打标**
 
-基于 Electron + React + TypeScript 构建的本地数字资产管理（DAM）应用：以 bundle 为单位管理来自素材包的 3D 模型、音频、图片、视频与文本文本文件，提供多格式 3D 预览、音频可视化试听、HTML5 视频播放、标签、统计排序与导出。AI 相关功能为可选的 Ollama 元数据获取与生成，以及语义搜索。数据依赖文件系统与人类可读 JSON 数据库，便于迁移与外部存储。支持从 Humble Bundle 导入 bundle。
+基于 Electron/React/TypeScript 的游戏资产管理桌面应用：以 bundle 为单位从 Humble Bundle、itch.io、Fab、Unity Asset Store 导入资源，支持多格式 3D 模型预览、音频可视化播放、标签管理、压缩包内资源检索与重复文件/包清理。AI 相关功能为可选：通过 Ollama 本地生成元数据与标签，或使用内置模型；CLAP 模型实现按声音内容搜索；内置本地 MCP 服务器（默认关闭、只读）让 Claude Code 等 agent 检索资产库。数据以可读文件存储，便于备份与工具迁移。
 
 ## 筛选速览
 
@@ -20,16 +20,17 @@
 
 ## 能力要点
 
-- 多格式 3D 模型预览（obj/fbx/gltf/stl）与音频可视化试听
-- Ollama 支持的元数据获取与生成
-- 语义搜索与高级过滤
-- 数据存储于文件系统与人类可读 JSON 数据库
+- 本地 MCP 服务器提供 9 类工具供 AI agent 检索与管理集合
+- 下载 CLAP 模型（约 410 MB）实现按声音内容搜索与相似音查找
+- Ollama 可选的本地元数据生成，或使用内置模型无 AI 运行
+- 内容级重复文件/包/近似音检测，移入回收站并写报告
 
 ## 适用场景
 
-- 集中浏览与管理游戏素材包积累的大量素材
-- 不导入游戏引擎即可快速预览 3D 模型与试听音频
-- 通过语义搜索发现符合需求的素材
+- 不进游戏引擎即可浏览、检索、导出囤积的素材包
+- 按语义或声音内容快速找到想要的音效资产
+- 扫描并清理重复下载的素材包和重复文件
+- 让 AI agent 通过 MCP 帮忙整理和挑选资产集合
 
 ## 场景标签
 
@@ -37,9 +38,9 @@
 
 ## 证据(README 行号)
 
-> L16: * Easy Metadata Fetching with Ollama support
-> L19: * Metadata Generation/Extraction with Ollama support
-> L20: * Advanced searching and filtering including Semantic Search
+> L4: A bundle based digital asset manager built on top of electron using React and typescript.
+> L33: * Local MCP server so AI agents can find assets
+> L19: * Easy Metadata Fetching with Ollama support
 
 ## 星数曲线
 
@@ -55,4 +56,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-10-29 · 置信度 mid · 依据 README sha `8a44a7a6f859` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-27 · 置信度 high · 依据 README sha `b65ce229976f` · [字段定义](../../DATASET.md)*

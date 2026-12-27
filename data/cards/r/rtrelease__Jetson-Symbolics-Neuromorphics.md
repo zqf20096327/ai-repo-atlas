@@ -2,9 +2,9 @@
 
 ⭐ 16 · 推送 2026-12-23 · [GitHub](https://github.com/rtrelease/Jetson-Symbolics-Neuromorphics) · 个人维护
 
-**面向 Jetson 边缘实验室的神经符号/神经形态 AI 实验笔记合集（60+ 篇）**
+**Jetson 边缘实验室的符号 AI 与神经形态建模实验笔记集**
 
-由个人维护的 AI Lab Notes 系列文章清单，围绕 NVIDIA Jetson AGX Orin、DGX Spark 等边缘计算硬件，记录符号 AI 编程（CLIPS/CLIPSPY、GraalVM/grCUDA）、神经形态建模（Nengo、Neuron、细胞神经网络）、本体与神经符号融合（Owlready2、MONAI）、微控制器物理计算等主题的实验与综述。条目多为研究评论、软件安装指南与文献汇编，包括 Ollama 运行开源 LLM、DGX Spark 与 AGX Thor 用户指南等。内容面向边缘研究实验室场景，属于知识聚合型仓库，非可直接安装的软件产品。
+面向使用 Nvidia Jetson、DGX Spark 与 GPU 系统的边缘研究实验室，提供一系列 AI 实验笔记与软件构建指引：将 CLIPS 符号编程（含 GraalVM/grCUDA 加速）接入深度神经网络开发环境，覆盖神经形态建模、本体集成、微控制器电路建模、医学影像（MONAI）与本地 LLM 运行等内容。形式为编号条目的实验记录集合，附截图与开源软件链接，无统一安装包。
 
 ## 筛选速览
 
@@ -13,31 +13,34 @@
 | AI 角色 | `ai-knowledge` | 知识聚合/清单类 |
 | 许可风险 | `none` | — |
 | 部署形态 | `None` |  |
-| 模型依赖 | — | README 未给出锁定关系 |
+| 模型依赖 | local-ok | 支持本地模型 |
 | 硬件要求 | — | 无带数字的原话,不猜 |
 | 安装摩擦 | `low` | 无编译、无系统依赖或容器化 |
 | 成熟度 | — | 结构信号不足 |
 
 ## 能力要点
 
-- 覆盖符号 AI（CLIPS/GraalVM）、神经形态建模（Nengo/Neuron）与神经符号融合的 60+ 篇实验笔记
-- 面向 Jetson AGX Orin、DGX Spark、AGX Thor 等边缘硬件的软件安装与使用记录
-- 涉及微控制器模拟电路建模、物理计算与数据采集等混合计算主题
+- CLIPS 符号 AI 编程的 Jetson/AGX Orin 构建与 GraalVM 二进制更新
+- Ollama 在 AGX Orin 上运行开源权重 LLM 并用于计算解剖任务
+- MONAI 影像、ACT-R、Nengo、Owlready2 等工具的集成笔记
+- Arduino/Circuit Python 微控制器与模拟神经形态硬件控制
 
 ## 适用场景
 
-- 查阅在 Jetson 上搭建符号 AI 与神经符号软件栈的步骤记录
-- 了解边缘实验室的神经形态与混合计算建模方法与工具
-- 参考 DGX Spark、AGX Thor 等硬件上的 LLM 与 AI 实验笔记
+- 在 Jetson 边缘设备上搭建神经符号 AI 实验环境
+- 为高中 AI/CV 与机器人教学配置低成本实验工作站
+- 结合本体与深度网络做脑部 MRI 神经解剖结构识别实验
+- 在边缘设备本地运行开源 LLM 并做能力对比
 
 ## 场景标签
 
-`科研工具` `教程课程` · 领域:学习与行业
+`教程课程` · 领域:学习与行业
 
 ## 证据(README 行号)
 
-> L2: ### Integrating Symbolic AI Programming and Neuromorphic Modeling for Edge Research Laboratories with NVIDIA Jetson,
-> L7:  - **Why Use *”Robot Brains”*?** **Historical Reflections on the** *Science* **of Artificial Intelligence and Global
+> L9:  1. Adding symbolic AI programming to Jetson deep neural network development systems
+> L26:  18. **Updates 2025** - Latest Jetson CLIPS binaries - - - GraalVM for Linux aarch64
+> L45:  37. **Ollama Server** runs most available open weights LLMs on AGX Orin - Comparing models' operational capabiliti
 
 ## 星数曲线
 
@@ -53,4 +56,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-10-30 · 置信度 high · 依据 README sha `d41d500328b8` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-27 · 置信度 mid · 依据 README sha `a64d6ca58748` · [字段定义](../../DATASET.md)*

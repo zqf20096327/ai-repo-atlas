@@ -2,9 +2,9 @@
 
 ⭐ 18 · Python · Apache-2.0 · 推送 2026-12-23 · [GitHub](https://github.com/calico/baskerville) · 组织维护
 
-**从 DNA 序列预测基因调控活性的预训练深度学习模型库**
+**从 DNA 序列预测调控活性的 PyTorch 模型库**
 
-Calico 维护的 PyTorch 模型工具库，提供 Cerberus 及其前身 Borzoi、Borzoi Prime 的预训练权重与训练/归因/评测脚本。模型读取 DNA 序列，预测染色质可及性、基因表达等功能基因组学 track。Cerberus 用双向状态空间（Hydra）模块替换 Borzoi 的 transformer，读取 786 kb 序列，在 32 bp 分辨率下预测人 8,361 条与鼠 3,102 条 track。Cerberus 需 NVIDIA GPU，Borzoi 系列可 CPU 运行；基因与 SNP 打分需 PATH 中的 bedtools。支持本地、GCP Batch、Slurm 后端（Slurm 依赖不公开）。
+Calico 维护的深度学习模型库，提供 Cerberus 及前代 Borzoi、Borzoi Prime 的预训练权重与 PyTorch 工具，从 DNA 序列预测调控活性（染色质可及性、基因表达等）。Cerberus 用双向状态空间（Hydra）块替换 transformer，读取 786 kb 序列，以 32 bp 分辨率预测 8,361 条人类与 3,102 条小鼠功能基因组轨道。支持训练、归因分析、SNP 评分，脚本可本地运行或提交到 GCP Batch/Slurm。旧的 TensorFlow 版本已迁移至独立仓库 baskerville-tf。
 
 ## 筛选速览
 
@@ -20,24 +20,25 @@ Calico 维护的 PyTorch 模型工具库，提供 Cerberus 及其前身 Borzoi�
 
 ## 能力要点
 
-- Cerberus 以双向状态空间（Hydra）模块预测 8,361 人/3,102 鼠功能基因组学 track
-- 提供 786 kb 序列输入、32 bp 分辨率输出，涵盖 RNA-seq/CAGE/DNase/ATAC/ChIP/CLIP 等
-- 含训练、迁移学习、蒸馏、ISM、SNP 分析与梯度归因脚本
-- 预训练权重托管于公开 GCS 桶，经 releases/ 分发
+- Cerberus 模型读取 786 kb 序列，预测 8,361/3,102 条人/鼠轨道
+- 提供三个模型家族的预训练权重（GCS 公共桶分发）
+- 支持训练、梯度归因、ISM、SNP 分析全套流程
+- 训练与评分脚本支持本地、GCP Batch、Slurm 后端
 
 ## 适用场景
 
-- 从 DNA 序列预测基因调控活性用于基因组学研究
-- 对 SNP 做计算诱变与打分分析
-- 在自有数据上做迁移学习或蒸馏训练序列模型
+- 从 DNA 序列预测染色质可及性与基因表达轨道
+- 对基因组变异做 SNP 评分与功能影响分析
+- 进行序列归因与体外突变扫描（ISM）实验
+- 基于预训练权重做迁移学习与集成蒸馏
 
 ## 场景标签
 
-`科研工具` · 领域:学习与行业
+`模型训练` · 领域:训练与推理
 
 ## 证据(README 行号)
 
-> L3: Pretrained models and PyTorch tools for **Cerberus**, along with its predecessors
+> L4: Borzoi and Borzoi Prime. These deep neural networks predict regulatory activity
 > L5: (e.g. chromatin accessibility and gene expression) from DNA sequence.
 > L8: blocks. It reads 786 kb of sequence and predicts 8,361 human and 3,102 mouse
 
@@ -55,4 +56,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-10-31 · 置信度 mid · 依据 README sha `ed513dfedbd2` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-27 · 置信度 mid · 依据 README sha `7e53683fdfe4` · [字段定义](../../DATASET.md)*

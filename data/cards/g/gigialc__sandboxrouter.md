@@ -2,9 +2,9 @@
 
 ⭐ 17 · TypeScript · MIT · 推送 2026-12-24 · [GitHub](https://github.com/gigialc/sandboxrouter) · [官网](https://www.sandboxrouter.ai) · 个人维护
 
-**为 AI agent 统一接入 30+ 代码沙箱供应商的路由器**
+**统一 API 路由 37 个 AI 沙箱服务商，按价格/速度自动选择与回退**
 
-一个开源路由层，为 AI agent 提供运行模型生成代码的一次性沙箱：用同一套 API（create、流式 exec、文件、清理）接入 30+ 个沙箱供应商及本地 Docker，按价格、启动速度或能力选择供应商，并在供应商宕机或限流时自动回退到下一个。路由基于自测的真实账单价与启动计时，提供 maxHourlyUsd 价格上限与 quote() 报价；本地账本记录已启动沙箱，sandboxrouter gc 可清理崩溃脚本遗留。提供 TypeScript、Python、HTTP API 与 CLI。
+开源路由 SDK：为 AI agent 提供可运行代码的一次性沙箱，统一封装 37 个托管服务商与本地 Docker。通过 create/streamed exec/文件/清理等同一接口屏蔽各家 SDK 差异，按价格上限（maxHourlyUsd/quote()）、启动速度或指定列表选择服务商，失败或限流时自动回退到下一个；每次尝试记录在 sbx.attempts，sbx.native 可透传服务商原生功能。提供 TypeScript、Python、HTTP API 与 CLI（sandboxrouter gc 清理遗留沙箱）。需 Node 20+ 与所用服务商的 API key。
 
 ## 筛选速览
 
@@ -20,25 +20,24 @@
 
 ## 能力要点
 
-- 一套 API 接入 30+ 沙箱供应商及本地 Docker
-- 按实测价格/速度路由，宕机或限流自动回退
-- sbx.native 保留供应商自有 SDK 功能（如快照、卷）
-- 提供 TypeScript/Python/HTTP/CLI 及本地沙箱清理工具
+- 统一接口接入 37 个托管沙箱服务商与本地 Docker
+- 按价格（含 quote() 报价）、速度或指定列表路由，失败自动回退
+- 附各服务商实测价格表与真实账户检查结果
+- 本地沙箱台账与 sandboxrouter gc 清理崩溃残留
 
 ## 适用场景
 
-- 为 AI agent 选择最低价或最快的代码执行沙箱
-- 在多个沙箱供应商之间做故障回退与限流兜底
-- 用本地 Docker 免费跑 agent 代码执行
-- 清理崩溃脚本遗留的沙箱实例
+- 给 AI agent 的代码执行环节接入多家沙箱服务商并自动切换
+- 按成本上限选择最便宜的沙箱并预估运行费用
+- 用本地 Docker 免费运行 agent 代码沙箱
 
 ## 场景标签
 
- · 领域:AI agent 基础设施/沙箱编排
+`模型网关` · 领域:Agent 开发
 
 ## 证据(README 行号)
 
-> L3: **One API for every sandbox.** A free, open-source router for the places an AI agent can run code: Agent37, Alibaba 
+> L3: **One API for every sandbox.** A free, open-source router for the places an AI agent can run code: 37 hosted provide
 > L29: AI agents need a disposable computer to run code a model wrote: install packages, run tests, do an RL rollout. Doze
 > L37: - **TypeScript, Python, HTTP and a CLI.** Plus desktops and phones for computer-use models.
 
@@ -56,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-11-28 · 置信度 high · 依据 README sha `9b45487e7e82` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-27 · 置信度 high · 依据 README sha `02645c02053f` · [字段定义](../../DATASET.md)*

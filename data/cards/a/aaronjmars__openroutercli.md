@@ -2,9 +2,9 @@
 
 ⭐ 17 · JavaScript · MIT · 推送 2026-12-21 · [GitHub](https://github.com/aaronjmars/openroutercli) · [官网](https://www.npmjs.com/package/@aaronjmars/openroutercli) · 个人维护
 
-**覆盖全部 OpenRouter 端点的非官方 CLI，面向人类与 LLM agent**
+**面向人类与 LLM agent 的 OpenRouter 全端点命令行客户端**
 
-Node.js 20+ 编写的 OpenRouter API 命令行客户端，零 npm 依赖，将 OpenRouter 全部端点映射为 CLI 命令：浏览器 OAuth(PKCE) 登录、流式聊天、消息/补全/嵌入/重排/语音/视频/转录、批处理、模型发现与端点对比、账单与活动审计、密钥/护栏/工作区管理，以及 request 逃生通道访问任意未来端点。用户密钥与管理密钥分槽自动路由；TTY 流式输出、管道时切换 JSON，稳定退出码便于脚本分支。支持 npm/npx 安装或源码 npm link。
+非官方的 OpenRouter API CLI，基于 Node.js 22+，零 npm 依赖。覆盖 OpenAPI 规范中全部端点：聊天补全、嵌入、重排、语音、转录、视频、图像生成、批处理、模型发现、基准数据、账户与分析管理。浏览器 OAuth (PKCE) 登录，区分用户密钥与管理密钥并按命令自动路由；TTY 中流式输出，管道或 --json 时输出机器可读 JSON，含稳定退出码，面向脚本与 agent 集成设计。
 
 ## 筛选速览
 
@@ -16,21 +16,21 @@ Node.js 20+ 编写的 OpenRouter API 命令行客户端，零 npm 依赖，将 O
 | 模型依赖 | locked-api |  |
 | 硬件要求 | — | 无带数字的原话,不猜 |
 | 安装摩擦 | `low` | 无编译、无系统依赖或容器化 |
-| 成熟度 | — | 结构信号不足 |
+| 成熟度 | `idea` | |
 
 ## 能力要点
 
-- OpenAPI spec 中每个 OpenRouter 端点均有对应命令，另有 request 原始请求逃生通道
-- OAuth(PKCE) 浏览器登录，用户/管理密钥双槽分存并按命令自动选择
-- 每条命令支持 --json 与稳定退出码，供脚本与 agent 管道消费
-- 零 npm 依赖，纯 Node 20+ 内置 fetch/parseArgs/crypto
+- 覆盖 OpenRouter 全部 API 端点，含 raw request 逃生口
+- OAuth PKCE 浏览器登录，用户密钥/管理密钥双槽自动路由
+- 每条命令支持 --json，稳定退出码，面向 agent 与脚本集成
+- 提供 SKILL.md 供 Claude Code / Cursor 等 agent 使用
 
 ## 适用场景
 
-- 在 shell 中直接向任意模型发一次性提示词或对比多个模型
-- 脚本/agent 通过 --json | jq 稳定解析输出并按退出码分支
-- 查询余额、逐密钥支出与逐请求元数据做成本监控和审计
-- 在 onboarding 流程中批量创建/轮换/禁用 per-customer 密钥
+- 在 shell 中直接发一次性提示词并解析 JSON 输出
+- 为 agent/脚本接入 OpenRouter 推理与模型发现
+- 对比不同模型并选择价格/吞吐最优的 provider 变体
+- 监控余额与用量、为客户开卡管理密钥
 
 ## 场景标签
 
@@ -55,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-10-31 · 置信度 high · 依据 README sha `4896fdf107ab` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-27 · 置信度 high · 依据 README sha `7aa234d5bd78` · [字段定义](../../DATASET.md)*

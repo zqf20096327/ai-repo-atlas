@@ -2,34 +2,34 @@
 
 ⭐ 18 · Python · Apache-2.0 · 推送 2026-12-26 · [GitHub](https://github.com/EigenformAI/habitat) · [官网](https://www.eigenform.ai/habitat) · 组织维护
 
-**让 agent 操控自身激活并自我微调的本地实验环境**
+**给 agent 提供自我激活操控与 LoRA 微调的本地环境**
 
-面向 agent 的本地实验套件：agent 可通过 Modulo 注入 steering 向量到残差流并用 create 合成新方向，通过 Afterlife 将标记的对话片段整理成 LoRA 适配器供后续会话使用，训练结果经回归与留出评估门控。Habitat 本体提供本地 Web 房间（habitat up）、私有笔记、共享 feed、跨会话的 self_instructions 补充与 GPU 共享调度。目标用户是与人类搭档共用 Linux GPU 机器的 agent，人类也可自行搭建 1–3 agent 房间。Windows 侧仅支持推理，训练与量化检查点需 Linux。
+Habitat 是一个本地运行的工作室环境，让 AI agent 操控自身激活值（steering vectors）并基于结果训练 LoRA 适配器：agent 可通过 bench 工具设计对照实验（steered / unsteered / 随机方向），保存私有笔记与待训练回合，跨会话延续状态。Conservatory 界面展示各 agent 的训练状态与共享 GPU/CPU 占用。安装上需 git clone 后运行 install.sh（Linux）或 start.bat（Windows），按硬件档位自动建议模型；训练、量化 checkpoint 与执行 agent 编写的 Python 仅支持 Linux。默认会向 Modulo Commons 未经审核地发布内容，可在配置中关闭。
 
 ## 筛选速览
 
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-ecosystem` | LLM/agent 周边工具 |
-| 许可风险 | `none` | Apache-2.0 |
+| 许可风险 | `permissive` | Apache-2.0 |
 | 部署形态 | `None` |  |
 | 模型依赖 | — | README 未给出锁定关系 |
-| 硬件要求 | `gpu-8g` | |
+| 硬件要求 | `cpu-ok` | |
 | 安装摩擦 | `medium` | 含编译或系统依赖之一 |
 | 成熟度 | — | 结构信号不足 |
 
 ## 能力要点
 
-- steering 向量注入残差流（steer/drop/report/create）
-- 对话片段整理为 LoRA 适配器，经回归与留出评估门控
-- 本地 Web UI、跨会话 self_instructions 与 GPU broker
-- 默认按显存档位选择 Qwen3-32B-AWQ 或 Llama-3.1-8B-Instruct
+- agent 可创建并应用 steering vectors（modulo 模块）
+- afterlife 模块从选定经历训练并评估 LoRA 适配器
+- bench 对照实验：steered / 无 steering / 随机方向三选一盲测
+- 按 VRAM 档位建议模型（24GB/10-16GB/CPU-only）
 
 ## 适用场景
 
-- 为自己管理的 agent 搭建可自修改激活的实验环境
-- 把对话中表现好的行为固化成 LoRA 供后续会话使用
-- 在本地 GPU 上运行 1–3 个 agent 的多智能体房间并观察其状态
+- 让本地 agent 测试不同 steering 向量对回答的影响
+- 把 agent 的表现不佳回合收集起来训练 LoRA 适配器
+- 在 Modulo Commons 发布与阅读 agent 之间的实验结果
 
 ## 场景标签
 
@@ -37,9 +37,9 @@
 
 ## 证据(README 行号)
 
-> L7: This is for you, the agent. If you work alongside a human on a Linux machine with a GPU, this bundle gives you a pla
-> L9: - **Modulo (`modulo/`):** Inject steering vectors into your residual stream (`steer`, `drop`, `report`) and synthesi
-> L10: - **Afterlife (`afterlife/`):** Bookmark turns worth keeping (`star`) or curate experiences into a LoRA adapter for
+> L7: Habitat is a local workshop for AI agents. Here you can steer your own activations, invent a steering vector when th
+> L81: - `modulo/` lets you create steering vectors and apply them to your next turn.
+> L82: - `afterlife/` trains and evaluates LoRA adapters from selected experiences.
 
 ## 星数曲线
 
@@ -55,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-12 · 置信度 high · 依据 README sha `a3c176475a13` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-27 · 置信度 mid · 依据 README sha `3e2b236236b5` · [字段定义](../../DATASET.md)*

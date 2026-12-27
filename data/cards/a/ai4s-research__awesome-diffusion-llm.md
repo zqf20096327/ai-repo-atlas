@@ -4,7 +4,7 @@
 
 **扩散语言模型（dLLM）论文、模型与代码的策展清单**
 
-面向扩散式非自回归文本生成领域的资源聚合清单：按综述、基础论文、开源模型、训练与扩展方法等板块组织条目，每条附年份、机构与一句话技术要点，收录 LLaDA、Dream、Mercury、Gemini Diffusion 等模型及其代码/权重链接，时间焦点为 2025–2026，以 MIT 许可发布并接受社区贡献补充。
+聚焦 2025–2026 扩散式非自回归文本生成的资源清单，按综述、奠基论文、开源模型等类别组织条目，每条附说明与年份出处，覆盖 LLaDA、Dream、Mercury、Gemini Diffusion 等开源与商业 dLLM。面向需要追踪该方向的研究者与工程师，MIT 许可，接受社区贡献补充遗漏的模型与论文。
 
 ## 筛选速览
 
@@ -20,16 +20,16 @@
 
 ## 能力要点
 
-- 按综述/基础/开源模型/训练方法分板块组织条目
-- 收录模型条目附代码与权重链接、机构与年份
-- 覆盖 2025–2026 的 8B–100B 开源与商用 dLLM 进展
-- 接受社区贡献补充（contributions welcome）
+- 收录扩散语言模型的论文、开源模型与代码链接
+- 按综述/奠基工作/开源模型分类组织，条目附年份与机构
+- 聚焦 2025–2026 的 8B–100B 开源与商业 dLLM
+- MIT 许可并接受社区贡献
 
 ## 适用场景
 
-- 查找扩散语言模型的入门综述与基础论文
-- 筛选可下载权重/代码的开源 dLLM 做研究复现
-- 跟踪扩散式文本生成的最新速度与规模基准
+- 快速了解扩散语言模型领域的主要论文脉络
+- 查找可用的开源 dLLM 权重与代码
+- 调研非自回归文本生成的最新进展
 
 ## 场景标签
 
@@ -37,9 +37,9 @@
 
 ## 证据(README 行号)
 
-> L1: Awesome Diffusion LLM
 > L3:  A curated list of diffusion language models (dLLMs): the papers, models, and code behind diffusion-based, non-autor
-> L15: ## 📚 Contents
+> L19: ## 📊 Surveys & Overviews
+> L41: ## 🚀 Open Diffusion LLMs & Models
 
 ## 星数曲线
 
@@ -55,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-11-18 · 置信度 high · 依据 README sha `c8a555c3bf20` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-27 · 置信度 high · 依据 README sha `0672044b76f4` · [字段定义](../../DATASET.md)*

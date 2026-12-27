@@ -2,9 +2,9 @@
 
 ⭐ 17 · Python · MIT · 推送 2026-11-24 · [GitHub](https://github.com/Anil-matcha/awesome-uncensored-coding-models) · [官网](https://muapi.ai/abliterated-llm-api) · 个人维护
 
-**给开发者的低拒答编码模型目录与评测脚手架**
+**面向编码者的 Muapi 托管去限制模型清单与评测任务集**
 
-收录被社区标注为 uncensored/abliterated/derestricted/low-refusal 的编程语言模型目录，记录 Muapi 托管的确切模型 ID、工具调用/思维/视觉元数据及访问文档，并给出与 Codex CLI、Claude Code、OpenCode 的端点配置表。附带 tasks.jsonl 提示集与纯标准库 Python 评测 runner，用于按统一任务比较模型输出与拒答行为；仓库尚未发布任何模型评测结果。README 明确说明标签非标准化属性，需自行评估。
+收录 Muapi 托管、被社区标注为 uncensored/abliterated/derestricted 的编码模型 ID，记录 tool calling、Thinking、Vision 元数据与访问方式，并给出与 Codex CLI、Claude Code、OpenCode 对接的端点与协议。附带 tasks.jsonl 提示集与标准库实现的 API 评测 runner（未发布结果），以及评测记分规范。README 明确说明标签非标准化属性，模型未经实测排名，每次调用为计费 API 请求。
 
 ## 筛选速览
 
@@ -20,26 +20,25 @@
 
 ## 能力要点
 
-- Muapi 托管的 9 个低拒答编码模型 ID 及能力元数据（工具调用/Thinking/Vision）
-- 覆盖 bug 修复、测试、重构、SQL 等类别的 benchmark/tasks.jsonl 提示集与评测评分标准
-- Codex CLI、Claude Code、OpenCode 三种编码代理的 Muapi 端点配置表
-- 纯 Python 标准库 runner，按多次运行记录评分、原始输出与延迟
+- 9 个 Muapi 托管模型 ID 及工具调用/Thinking/Vision 元数据表
+- Codex CLI、Claude Code、OpenCode 的对接端点与协议说明
+- 覆盖 bug 修复、测试、重构、SQL 等的 tasks.jsonl 提示集与评测 runner（仅标准库）
+- 可复用的编码任务简报模板与记分规范（SCORING.md）
 
 ## 适用场景
 
-- 在接入编码代理前，比较候选模型对同一任务的输出与拒答行为
-- 按统一任务简报对多个托管端点做可复现的编码能力对比
-- 为代理工作流筛选声明支持工具调用或视觉输入的模型
+- 为编码 agent 挑选可接入的托管模型并验证端点
+- 用固定任务集对比多个模型在编码任务上的表现与拒绝行为
+- 接入前核实模型的 vision/tool calling 是否端到端可用
 
 ## 场景标签
 
-`模型评测` · 领域:评测与运维
+`模型评测` `精选清单` · 领域:评测与运维
 
 ## 证据(README 行号)
 
 > L5: A curated directory of language models people use or evaluate for programming, software maintenance, and coding-agen
-> L121: This repository contains a small prompt set and a runner for comparing individual model responses. **No model resu
-> L131: The runner requires Python 3.10+, a Muapi API key, and available credits. It uses only the Python standard library
+> L125: This repository contains a small prompt set and a runner for comparing individual model responses. **No model resu
 
 ## 星数曲线
 
@@ -55,4 +54,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-11-18 · 置信度 high · 依据 README sha `c68ddc44ad50` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-27 · 置信度 high · 依据 README sha `56b0d0ddf8da` · [字段定义](../../DATASET.md)*

@@ -2,9 +2,9 @@
 
 ⭐ 17 · Python · MIT · 推送 2026-12-12 · [GitHub](https://github.com/arvindand/agent-skills) · [官网](https://arvindand.hashnode.dev/why-i-reach-for-skills-before-mcp) · 个人维护
 
-**面向 AI 编程助手的可移植技能包：文档查询、GitHub 操作等**
+**为 AI 编码助手提供可复用的 Agent 技能集合**
 
-为 Claude Code、GitHub Copilot、OpenCode、Cursor 等 AI 编程助手提供的技能（SKILL.md）集合，含 5 个技能：context7 库文档查询、github-navigator 的 gh CLI 操作、maven-tools 的 JVM 依赖情报（经 MCP server）、skill-crafting 技能创建与校验、ui-ux-design 界面设计。技能按渐进增强设计：规范字段跨平台可用，Claude Code 专属扩展（context forking、hooks）仅在 Claude Code 中生效。安装方式为 Claude Code 插件市场或复制到技能目录。
+面向 AI 编码助手的可移植技能集合，主要开发与测试目标是 Claude Code（使用其 hooks 与 context forking 特性），核心功能兼容 GitHub Copilot、OpenCode、Cursor 等 Agent Skills 兼容工具。包含 6 个技能：context7 文档查询、github-navigator（经 gh CLI 操作 GitHub）、maven-tools（JVM 依赖智能与 CVE/许可合规扫描）、release-review、skill-crafting 与 ui-ux-design，另提供 4 种 Claude 输出风格。技能按相关性自动激活，捆绑 Python 脚本仅用标准库，CI 在 Python 3.10/3.14 上验证。其他客户端的运行时兼容性未经验证，需手动行为检查。
 
 ## 筛选速览
 
@@ -20,26 +20,26 @@
 
 ## 能力要点
 
-- 5 个技能：文档查询、GitHub 操作、JVM 依赖情报、技能创建、UI/UX 设计
-- 渐进增强设计：规范字段跨平台，Claude Code 扩展按需生效
-- 技能按提示自动激活，无需手动调用
-- 含 Skills 与 MCP 取舍的设计说明及混合模式示例
+- 6 个技能：依赖智能、GitHub 操作、文档查询、发布审查、技能制作、UI/UX 设计
+- 支持 Claude Code 插件安装与复制到 skills 目录两种方式
+- 技能按提示词相关性自动激活，无需手动调用
+- README 中论述 Skills 与 MCP 的取舍及混合模式（如 maven-tools）
 
 ## 适用场景
 
-- 让 AI 编程助手在编码时获取最新库文档
-- 通过对话执行 GitHub 操作与代码库分析
-- JVM 项目的版本升级规划与 CVE 扫描
-- 创建和校验自己的 agent 技能
+- 让 AI 助手在编码时自动查询最新的库文档
+- 在 Claude Code 中通过技能完成 GitHub 操作与 PR 发布审查
+- 为 JVM 项目做依赖版本检查、CVE 扫描与许可合规
+- 创建、修复或校验自定义 agent 技能
 
 ## 场景标签
 
-`Agent 框架` · 领域:Agent 开发
+`提示工程` `编码 Agent` · 领域:Agent 开发
 
 ## 证据(README 行号)
 
 > L3: Portable skills for AI coding assistants. Primarily tested with Claude Code and leverages Claude Code-specific featu
-> L31: Works with Claude Code, GitHub Copilot, OpenCode, Cursor, and VS Code with Copilot.
+> L38: |github-navigator|GitHub operations via gh CLI with deep analysis mode|All GitHub operations + codebase analysis vi
 
 ## 星数曲线
 
@@ -55,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-10-29 · 置信度 high · 依据 README sha `0333c40ed6fd` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-27 · 置信度 high · 依据 README sha `ff6ee26f6873` · [字段定义](../../DATASET.md)*

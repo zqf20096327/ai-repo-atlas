@@ -2,16 +2,16 @@
 
 ⭐ 18 · Emacs Lisp · GPL-3.0 · 推送 2026-12-24 · [GitHub](https://github.com/benthamite/codex) · [官网](https://stafforini.com/notes/codex/) · 个人维护
 
-**在 Emacs 内运行 OpenAI Codex CLI 的集成包**
+**在 Emacs 中集成 OpenAI Codex CLI 的扩展包**
 
-Emacs Lisp 包，封装 OpenAI Codex CLI 的编辑器内界面：通过 eat 终端（默认）、app-server 原生渲染或可选 vterm 运行 Codex，支持会话管理（启动/恢复/fork/多实例）、发送提示词与文件/行/区域/图片上下文、TUI 键序列交互、窗口缓冲管理、钩子通知与 transient 菜单，可运行时切换模型、推理力度、沙箱模式等。架构仿照 claude-code.el。要求 Emacs 28.1+，Codex CLI 须在 PATH 中，提供 package-vc/Elpaca/straight.el 三种安装方式。
+codex.el 为 Emacs 用户提供 Codex CLI 的编辑器内集成：在编辑器内启动、恢复、分叉会话，发送带文件/行号上下文的提示、区域/缓冲区内容、文件路径、图片与错误点请求，并可管理多个命名实例。默认经 eat 终端后端运行 Codex TUI，亦支持 app-server 原生渲染与可选 vterm 后端；通过 hooks 接收生命周期事件并在等待输入时发桌面通知，可在线切换模型、推理力度、沙箱模式等配置。要求 Emacs 28.1+ 及已安装的 Codex CLI。
 
 ## 筛选速览
 
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-ecosystem` | LLM/agent 周边工具 |
-| 许可风险 | `none` | GPL-3.0 |
+| 许可风险 | `viral` | GPL-3.0 |
 | 部署形态 | `None` |  |
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |
@@ -20,16 +20,16 @@ Emacs Lisp 包，封装 OpenAI Codex CLI 的编辑器内界面：通过 eat 终�
 
 ## 能力要点
 
-- 会话管理：启动、恢复、fork、多命名实例运行与批量终止
-- 发送自由提示词及文件/行上下文、活动区域、整个缓冲区、图片与 error-at-point 请求
-- 三种终端后端：eat 默认、app-server 原生渲染、可选 vterm
-- 运行时切换模型、推理力度、沙箱模式、审批策略与 profile
+- 会话管理：启动/恢复/分叉，多命名实例单独或批量终止
+- 发送自由提示、文件/行上下文、区域或整个缓冲区、图片与 error-at-point 请求
+- 自动配置 Codex CLI hooks，接收生命周期事件并桌面通知
+- transient 菜单在线切换模型、推理力度、沙箱与审批策略
 
 ## 适用场景
 
-- 在 Emacs 中直接使用 Codex CLI 编码，无需切换终端
-- 跨项目并行管理多个 Codex 会话
-- 将选中代码区域或报错直接发给 Codex 处理
+- 在 Emacs 内不切窗口地与 Codex CLI 协作编码
+- 同时在多个项目中运行并管理多个 Codex 会话
+- 把当前缓冲区、选中区域或报错点作为上下文发给 Codex
 
 ## 场景标签
 
@@ -39,6 +39,7 @@ Emacs Lisp 包，封装 OpenAI Codex CLI 的编辑器内界面：通过 eat 终�
 
 > L3: `codex.el` provides an Emacs interface to the OpenAI Codex CLI, running Codex through the native app-server renderer
 > L5: The package uses eat by default, can render natively through `app-server`, and can use vterm if you install it separ
+> L49: - The Codex CLI must be installed and available in your `PATH`.
 
 ## 星数曲线
 
@@ -54,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-10-31 · 置信度 high · 依据 README sha `1ea66d2f1803` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-27 · 置信度 high · 依据 README sha `a7950598ccbc` · [字段定义](../../DATASET.md)*

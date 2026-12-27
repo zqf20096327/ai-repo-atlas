@@ -1,10 +1,10 @@
 # stdlogits/drowse
 
-⭐ 17 · Python · AGPL-3.0 · 推送 2026-12-22 · [GitHub](https://github.com/stdlogits/drowse) · [官网](https://drowse.ai) · 组织维护
+⭐ 17 · Python · AGPL-3.0 · 推送 2026-12-22 · [GitHub](https://github.com/stdlogits/drowse) · [官网](https://drowse.ai) · 个人维护
 
-**LLM 机制可解释性工作台：激活转向、概念探针与监控**
+**LLM 机制可解释性研究工作台：激活转向与内部状态监控**
 
-面向大语言模型机制可解释性的本地工作台，提供 WebUI 仪表盘、Python API 与 HTTP 服务器。通过基线提示提取隐状态并拟合概念流形/子空间，默认附带 17 对概念探针，支持激活转向表达式（可限定 token 阶段、探针门控）、token 级检查（几何/logits/SAE/J-lens）、SAE 训练或加载 SAELens 发布。服务器暴露 OpenAI 与 Ollama 兼容 API 及原生 API。需 Python 3.11+ 与 PyTorch，交互使用建议 CUDA 或 Apple Silicon MPS；定位为可信本机/实验室网络环境，非多租户推理服务。
+面向 HuggingFace transformers 的本地可解释性工作台：提供本地仪表盘、Python API 及兼容 OpenAI 与 Ollama 的服务端。核心机制包括从模型隐藏状态拟合概念流形/子空间、17 个内置概念探针、基于芯片的激活转向、Jacobian lens 双视角读取（R-lens/S-lens）以及逐 token 的内部监控。统一转向表达式可在 Python、YAML、OpenAI、Ollama 与原生 API 间复用。PyPI 分发名为 drowse.ai，支持 CUDA 可选加速，另提供 WebGPU 浏览器版。
 
 ## 筛选速览
 
@@ -20,16 +20,16 @@
 
 ## 能力要点
 
-- 概念以流形/子空间形式提取，默认附带 17 对概念探针
-- 统一转向表达式可用于 WebUI、Python、YAML、OpenAI/Ollama API
-- 服务器同时暴露 OpenAI 兼容、Ollama 兼容与原生三类 API
-- 支持 SAE 训练/加载与 Jacobian lens 拟合
+- 17 个内置概念探针（14 个双极轴 + 3 个单极概念），首次启动自动拟合
+- 统一转向表达式格式，跨 Python/YAML/OpenAI/Ollama/原生 API 复用
+- Jacobian lens：R-lens 读模型将说什么，S-lens 读它已读到什么，按深度加权
+- 概念以流形或子空间形式提取，支持 LEACE 消融与 Mahalanobis 度量拟合
 
 ## 适用场景
 
-- 研究 LLM 内部表示并对特定概念做激活转向
-- 在对话界面中逐 token 查看探针分数与 logprob
-- 通过 OpenAI/Ollama 兼容接口做带转向参数的本地推理
+- 研究 LLM 内部表示并按概念（如 deceptive、formal）转向模型输出
+- 逐 token 检查神经元、注意力头与探针读数定位模型行为来源
+- 通过兼容 OpenAI/Ollama 的接口将可解释性能力接入现有工作流
 
 ## 场景标签
 
@@ -38,8 +38,8 @@
 ## 证据(README 行号)
 
 > L7: Drowse is a local workbench for mechanistic interpretability on large language
-> L8: models.
 > L10: It comes with a local dashboard, along with a Python API, and a server compatible
+> L120: Drowse comes with 17 concepts that are attached as probes by default: 14
 
 ## 星数曲线
 
@@ -55,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-10-31 · 置信度 high · 依据 README sha `e42de0659087` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-27 · 置信度 high · 依据 README sha `1168863e8667` · [字段定义](../../DATASET.md)*

@@ -2,9 +2,9 @@
 
 ⭐ 17 · TypeScript · NOASSERTION · 推送 2026-12-26 · [GitHub](https://github.com/shreyashpatel5506/githubanalyzer) · [官网](https://gitprofileai.vercel.app) · 个人维护
 
-**AI 驱动的 GitHub 仓库分析器：代码异味与风险检测**
+**AI 驱动的 GitHub 仓库分析器：检测代码风险与架构热点**
 
-ClarityCode 是基于 Next.js 的 Web 应用，通过 GitHub API 扫描仓库，分析代码架构、语言与依赖，结合多个 AI 模型（Groq、OpenAI、Gemini）级联生成代码异味、依赖风险、安全问题和架构热点的洞察。后端使用 Supabase PostgreSQL 与 Edge Functions，包含本地计费逻辑与 PayPal 订阅激活。README 明确警示仓库中提交了环境变量和 API key，需轮换泄露密钥并清理历史。
+ClarityCode 对 GitHub 仓库进行静态分析与 AI 模型综合评估，输出代码坏味道、依赖风险、安全问题与架构热点，并提供项目健康评分。技术栈为 Next.js/React 前端加 Supabase PostgreSQL 后端；AI 部分支持在 Groq、OpenAI、Gemini 之间级联回退。内置本地用量计量（扫描次数、深度扫描配额）与 PayPal 订阅支付。README 还提示仓库历史中曾提交过 API 密钥，需自行轮换处理。
 
 ## 筛选速览
 
@@ -20,20 +20,20 @@ ClarityCode 是基于 Next.js 的 Web 应用，通过 GitHub API 扫描仓库，
 
 ## 能力要点
 
-- 仓库扫描引擎：分析代码架构、语言与依赖
-- Groq/OpenAI/Gemini 多模型级联路由 fallback
-- PayPal 订阅激活与本地用量计费
-- 基于 Next.js + Supabase 的全栈实现
+- 通过 GitHub API 分析仓库架构、语言与依赖
+- Groq/OpenAI/Gemini 多模型级联回退路由
+- 本地用量计量（扫描、PR 创建、深度扫描配额）
+- PayPal 订阅支付支持
 
 ## 适用场景
 
-- 我想快速了解一个 GitHub 仓库的代码质量与风险点
-- 分析仓库的技术栈构成与依赖风险
-- 以订阅形式提供仓库扫描服务
+- 评估开源仓库的技术栈与架构质量
+- 检查仓库的依赖风险与安全问题
+- 为 GitHub 主页项目生成健康度分析报告
 
 ## 场景标签
 
-`代码审查` `网络安全` · 领域:编码与开发
+`代码审查` · 领域:编码与开发
 
 ## 证据(README 行号)
 
@@ -54,4 +54,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-10-30 · 置信度 high · 依据 README sha `14adf3d83997` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-27 · 置信度 high · 依据 README sha `dc43e4473e51` · [字段定义](../../DATASET.md)*

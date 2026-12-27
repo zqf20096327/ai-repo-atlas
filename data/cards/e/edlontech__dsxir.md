@@ -1,10 +1,10 @@
 # edlontech/dsxir
 
-⭐ 17 · Elixir · MIT · 推送 2026-12-10 · [GitHub](https://github.com/edlontech/dsxir) · 个人维护
+⭐ 17 · Elixir · MIT · 推送 2026-12-10 · [GitHub](https://github.com/edlontech/dsxir) · 组织维护
 
-**给 Elixir 开发者的声明式 LM 编程框架（DSPy 移植）**
+**Elixir 版 DSPy：声明式 LM 编程与提示优化框架**
 
-DSPy 的 Elixir 移植版，提供类型化签名（Signature）、可组合模块、prompt-as-data 优化器（LabeledFewShot、BootstrapFewShot、MIPROv2、COPRO、SIMBA 等）以及 BEAM 原生并发。LM 通过 Dsxir.configure 在启动时配置，凭证经由 Dsxir.context/2 按请求注入以支持多租户；提供 BestOfN、Refine、Ensemble 等推理时包装器、遥测与成本统计，并以 Livebook 教程（如邮件信息抽取）展示编译 few-shot 流程。以 Hex 依赖形式分发。
+DSPy 的 Elixir 移植，提供类型化签名（typed signatures）、可组合模块、prompt-as-data 优化与 BEAM 原生并发。开发者通过 Dsxir.configure 配置 LM 与适配器，声明签名组成程序后运行；凭证经 context 按请求传递以支持多租户。内置 BestOfN、Refine 等推理时包装器，以及 BootstrapFewShot、MIPROv2、SIMBA 等多种优化器，另提供 LM 磁盘缓存、遥测与 Livebook 教程。
 
 ## 筛选速览
 
@@ -16,19 +16,19 @@ DSPy 的 Elixir 移植版，提供类型化签名（Signature）、可组合模�
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |
 | 安装摩擦 | `low` | 无编译、无系统依赖或容器化 |
-| 成熟度 | — | 结构信号不足 |
+| 成熟度 | `idea` | |
 
 ## 能力要点
 
 - 类型化签名与可组合模块的声明式 LM 编程
-- 多种 prompt 优化器（BootstrapFewShot、MIPROv2、SIMBA 等）
-- 推理时包装器 BestOfN/Refine/Ensemble/MultiChainComparison
-- 多租户按请求凭证与遥测成本统计
+- 多种优化器：BootstrapFewShot、MIPROv2、COPRO、SIMBA 等
+- BestOfN/Refine/Ensemble 等推理时 reward-sampling 包装器
+- 按请求凭证的多租户支持与可选 LM 磁盘缓存
 
 ## 适用场景
 
-- 在 Elixir/BEAM 项目中构建声明式 LM 程序
-- 用优化器对 few-shot 提示做编译调优
+- 在 Elixir/BEAM 项目中构建声明式 LLM 程序
+- 用少样本优化器编译改进提示
 - 多租户服务中按请求隔离 LM 凭证与上下文
 
 ## 场景标签
@@ -38,7 +38,8 @@ DSPy 的 Elixir 移植版，提供类型化签名（Signature）、可组合模�
 ## 证据(README 行号)
 
 > L3: Elixir port of DSPy. Declarative LM programming with typed signatures,
-> L42: - Signatures and Modules — typed
+> L46: - Optimizers — `LabeledFewShot`,
+> L51: - Multi-tenant — per-request credentials,
 
 ## 星数曲线
 
@@ -54,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-08 · 置信度 high · 依据 README sha `2c60a6cda91e` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-27 · 置信度 high · 依据 README sha `5ff5940b502c` · [字段定义](../../DATASET.md)*

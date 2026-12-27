@@ -2,9 +2,9 @@
 
 ⭐ 17 · Java · GPL-3.0 · 推送 2026-12-22 · [GitHub](https://github.com/ikokkari/AI) · 个人维护
 
-**大学 AI 课程的教学材料集：讲义、阅读与 Prolog/Java/Python 代码**
+**多伦多城市大学 CCPS 721 人工智能课程资料库**
 
-Ryerson University（Chang School）CCPS 721 Artificial Intelligence I 课程资料仓库，作者 Ilkka Kokkarinen。内容包含课程讲义、补充阅读材料，以及作者用 Prolog、Java 和 Python 编写的课程代码。全部材料以 GNU GPL v3 许可发布，面向计算机科学的学生与教师，欢迎下载、使用、改编和在各自课程中分发。README 未给出安装运行命令。
+由 Ilkka Kokkarinen 为多伦多城市大学 Chang School 继续教育课程 CCPS 721 Artificial Intelligence I 提供的教学资料仓库，包含课程笔记、延伸阅读材料，以及作者编写的 Prolog、Java 和 Python 代码。资料以 GNU GPL V3 许可发布，允许计算机科学师生下载、使用、改编并分发到自己的课程中；第三方图片不在该许可覆盖范围内。
 
 ## 筛选速览
 
@@ -20,14 +20,15 @@ Ryerson University（Chang School）CCPS 721 Artificial Intelligence I 课程资
 
 ## 能力要点
 
-- 课程讲义与补充阅读材料
-- Prolog、Java、Python 三种语言的课程代码
-- GNU GPL v3 许可，允许教学场景改编与分发
+- 包含课程笔记与延伸阅读材料
+- 提供 Prolog、Java、Python 三种语言的教学代码
+- 以 GNU GPL V3 许可向师生开放使用与改编
 
 ## 适用场景
 
-- 高校教师用这些材料搭建自己的 AI 导论课程
-- 学生自学经典人工智能课程内容并运行配套代码
+- 自学人工智能课程内容
+- 教师将资料改编到自己的课程中
+- 阅读配套的 Prolog/Java/Python 教学代码
 
 ## 场景标签
 
@@ -35,8 +36,8 @@ Ryerson University（Chang School）CCPS 721 Artificial Intelligence I 课程资
 
 ## 证据(README 行号)
 
-> L3: Materials for the course **CCPS 721 Artificial Intelligence I**, as taught by Ilkka Kokkarinen for Chang School of C
-> L5: The notes, extra reading material and the Prolog, Java and Python code by Ilkka Kokkarinen are released under GNU Ge
+> L3: Materials for the course **CCPS 721 Artificial Intelligence I**, as taught by Ilkka Kokkarinen for the Chang School 
+> L5: The notes, extra reading material, and the Prolog, Java, and Python code by Ilkka Kokkarinen are released under the 
 
 ## 星数曲线
 
@@ -52,4 +53,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-10-30 · 置信度 high · 依据 README sha `c952ddf525dd` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-27 · 置信度 high · 依据 README sha `80c8aa97b981` · [字段定义](../../DATASET.md)*

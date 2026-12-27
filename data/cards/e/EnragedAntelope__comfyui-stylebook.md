@@ -2,9 +2,9 @@
 
 ⭐ 17 · Python · MIT · 推送 2026-12-23 · [GitHub](https://github.com/EnragedAntelope/comfyui-stylebook) · [官网](https://enragedantelope.github.io/comfyui-stylebook/docs/gallery/) · 个人维护
 
-**ComfyUI 风格/艺术家/修饰词提示词节点包，含预览图库**
+**给 ComfyUI 用户的 800+ 风格提示词条目库，带渲染预览**
 
-ComfyUI 自定义节点包，提供 700+ 视觉风格（每个含描述、关键词、负向提示与渲染预览图）、1050+ 艺术家（各带文字描述符）与 140+ 修饰词（光照/色彩/年代/服装/质感/情绪）。提供 Style、Artist、Modifier、Blend、Sheet 五个节点，输出正向与负向提示词接入 CLIPTextEncode。支持 Pick/Random/Cycle 模式、浏览器内图库浏览、tag 过滤与别名搜索，通过 ComfyUI Manager 或 git clone 安装。离线运行，无依赖、无网络调用、无 API key。
+以 ComfyUI 自定义节点形式提供的风格参考库：提供 Style/Artist/Modifier/Blend/Sheet 五个节点，内置 800+ 视觉风格（含描述、关键词、负向提示与预览图）、1200+ 艺术家书面描述符与 140+ 修饰词。节点支持 Pick/Random/Cycle 三种模式、标签过滤搜索、种子可复现的随机抽样与画廊式选择界面。零依赖、无网络调用、无 API key，通过 ComfyUI Manager 或 git clone 安装。
 
 ## 筛选速览
 
@@ -20,16 +20,16 @@ ComfyUI 自定义节点包，提供 700+ 视觉风格（每个含描述、关键
 
 ## 能力要点
 
-- 700+ 风格各带渲染预览图、关键词与手写负向提示
-- 1050+ 艺术家各带文字描述符，模型不识名字时可用 Descriptor only 模式
-- 五个节点：Style/Artist/Modifier/Blend/Sheet，支持 Pick/Random/Cycle 与种子可复现随机
-- 浏览器内图库支持 New in x.y.z 标签、A-Z/最新排序与过滤
+- 五个节点：Style、Artist（可叠至五个）、Modifier、Blend、Sheet 批量渲染
+- 每条风格附描述、关键词、负向提示与渲染预览图
+- 种子独立计分的 Random 机制，跨版本更新保持可复现
+- 离线运行：无依赖、无下载、无网络调用、无 API key
 
 ## 适用场景
 
-- 生成图像前先在图库预览并选定风格再提交渲染
-- 用 Sheet 节点一次把同一主体扫过多个风格出对比图
-- 叠加艺术家与光照/年代修饰词精细控制出图方向
+- 为 ComfyUI 图像生成挑选并试看风格，再写入工作流
+- 同一主题批量套用多种风格生成对比图（Sheet）
+- 在不认识艺术家名字时用描述符获得相近效果
 
 ## 场景标签
 
@@ -37,8 +37,9 @@ ComfyUI 自定义节点包，提供 700+ 视觉风格（每个含描述、关键
 
 ## 证据(README 行号)
 
-> L3: **700+ visual styles for ComfyUI, every one with a rendered preview you can
-> L38: ```bash
+> L34: ## Install
+> L43: Restart ComfyUI. The nodes are under `conditioning/stylebook`.
+> L94: |Node|What it does|
 
 ## 星数曲线
 
@@ -54,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-11-01 · 置信度 high · 依据 README sha `4e5fde41db48` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-27 · 置信度 high · 依据 README sha `05901e521a44` · [字段定义](../../DATASET.md)*

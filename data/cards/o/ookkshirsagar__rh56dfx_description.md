@@ -2,15 +2,15 @@
 
 ⭐ 17 · Python · MIT · 推送 2026-11-11 · [GitHub](https://github.com/ookkshirsagar/rh56dfx_description) · 个人维护
 
-**Inspire RH56DFX 六自由度灵巧手的 ROS 2 URDF 描述包**
+**为 RH56DFX 六自由度灵巧手提供 ROS 2 URDF 模型描述包**
 
-为 Inspire Robotics RH56DFX 6 自由度灵巧手提供 ROS 2 URDF/xacro 模型与 ros2_control 配置，含左右手两种变体、完整 mesh 几何与关节限位。结构上含 4 指（各 2 连杆）、拇指（4 连杆）、腕部 2 关节，8 个独立控制关节加 11 个 mimic 关节实现单指令多连杆弯曲。支持 RViz 可视化（带关节滑块 GUI）、通过 xacro 宏嵌入更大机器人 URDF、JointTrajectoryController 控制。依赖 ROS 2 Jazzy（Ubuntu 24.04），经 git clone 到工作空间安装。
+面向 ROS 2 Jazzy 的 Inspire Robotics RH56DFX 灵巧手 URDF/xacro 描述包，由开发者独立编写（硬件由 Inspire Robotics 制造）。提供左右手两个变体的 mesh 几何、关节限位、mimic 关节（单驱动器带动多联动指节）、RViz 可视化配置、xacro 宏以便嵌入其他机器人 URDF，并附带 ros2_control JointTrajectoryController 配置。仅 8 个关节需独立控制，其余由 mimic 关节自动驱动。依赖需通过 apt 安装 ROS 2 相关包。
 
 ## 筛选速览
 
 | 维度 | 判定 | 备注 |
 |---|---|---|
-| AI 角色 | `ai-ecosystem` | LLM/agent 周边工具 |
+| AI 角色 | `ai-enhanced` | 去掉 AI 部分产品仍成立 |
 | 许可风险 | `permissive` | MIT |
 | 部署形态 | `None` |  |
 | 模型依赖 | — | README 未给出锁定关系 |
@@ -20,25 +20,26 @@
 
 ## 能力要点
 
-- 左右手变体 xacro 宏，可嵌入任意机器人 URDF
-- 8 个独立控制关节 + mimic 关节实现单驱动多连杆弯曲
-- 附 RViz 可视化 launch 与预存配置，支持前缀与 world 链接选项
-- 提供 ros2_control 控制器配置与 4 篇教程
+- 支持左右手两个变体与完整 mesh 几何
+- xacro 宏可将灵巧手嵌入任意机器人/机械臂 URDF
+- 预置 ros2_control 控制器配置与 RViz 可视化配置
+- mimic 关节使 8 个独立控制关节驱动全部 14 个关节
 
 ## 适用场景
 
-- 在 RViz 中检查灵巧手模型与关节运动范围
-- 把 RH56DFX 手通过 xacro 宏接到自己的机械臂/人形机器人上
-- 用 ros2_control 做仿真与控制集成
+- 在 RViz 中可视化并手动调试灵巧手关节
+- 将灵巧手集成到人形机器人或机械臂的 URDF 中
+- 为抓取规划与仿真提供机器人模型描述
 
 ## 场景标签
 
- · 领域:机器人/硬件描述
+ · 领域:机器人/仿真建模
 
 ## 证据(README 行号)
 
-> L3: A ROS 2 URDF/xacro description package for the **Inspire Robotics RH56DFX** 6-DOF dexterous robotic hand. Supports b
-> L20: - Control it with ros2_control JointTrajectoryController
+> L11: A ROS 2 URDF/xacro description package for the **Inspire Robotics RH56DFX** 6-DOF dexterous robotic hand. Supports 
+> L31: - Control it with ros2_control JointTrajectoryController
+> L50: |ros2_control|—|
 
 ## 星数曲线
 
@@ -54,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-10-30 · 置信度 low · 依据 README sha `1a3fa3240b71` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-27 · 置信度 mid · 依据 README sha `f38862321acc` · [字段定义](../../DATASET.md)*

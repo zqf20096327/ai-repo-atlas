@@ -2,9 +2,9 @@
 
 ⭐ 17 · Python · Apache-2.0 · 推送 2026-12-26 · [GitHub](https://github.com/charoiteai/Charoite_audio) · [官网](https://github.com/charoiteai/Charoite_audio/releases/latest) · 组织维护 · 中文 README
 
-**macOS 全本地 AI 会议助手：转写+说话人分离+自更新知识图谱**
+**Mac 本地会议助手：转录、说话人分离并自更新知识图谱**
 
-运行在 Apple Silicon Mac 上的本地优先会议助手：通过麦克风与系统音频采集（无机器人入会），本地完成语音转写（GigaAM/SenseVoice/Parakeet/Whisper）、实时说话人分离、会议中即时问答；会后生成 Obsidian 知识图谱，把人物、系统、决策与跨会议主题（Cores）建成节点，并夜间生成主题档案。LLM 通过 Ollama 本地运行，云端层（Claude CLI、OpenAI 兼容网关）默认全部关闭。提供签名公证的 macOS 应用（内置 Python 运行时）或源码安装两种方式。
+运行于 Apple Silicon Mac 的会议助手：通过麦克风与系统音频（无 bot 入会）实时转录（GigaAM/Parakeet/SenseVoice/Whisper）、做说话人分离并实时标注，支持会中问答与提示；会后生成分层输出（Summary/Minutes/Debrief/Transcript），并以 Markdown 节点与本地 SQLite 索引构建跨会议知识图谱，兼容 Obsidian 浏览。默认全部本地运行（Ollama + ONNX），五个云端权限开关默认关闭；提供 DMG 安装包与源码运行两种方式，并提供 MCP server 暴露会议与记忆只读工具。
 
 ## 筛选速览
 
@@ -20,26 +20,25 @@
 
 ## 能力要点
 
-- 实时说话人分离（会中标签+会后离线重处理）
-- 跨会议自更新知识图谱与主题档案（dossier）
-- 分层输出：一分钟摘要→纪要→Debrief→完整转写
-- 云端能力分六个开关，默认全部关闭，数据不出本机
+- 默认 100% 本地：转录、分离、LLM 摘要均在机器上完成，无遥测与账号
+- 实时说话人标签 + 会后离线重分段的逐说话人段落
+- 跨会议知识图谱：Markdown 节点 + 可重建的本地 SQLite 索引，兼容 Obsidian
+- 内置 MCP server 暴露实时会议状态与只读记忆检索工具
 
 ## 适用场景
 
-- 会议中实时看转写并获得即时回答与提示
-- 会后自动生成带溯源的知识图谱与跨会议主题档案
-- 在 Mac 上全程离线处理会议音频，保护隐私
-- 向本地带图谱记忆的聊天查询历史会议决策
+- 本地记录会议并按说话人生成逐字稿与纪要
+- 把历次会议的人物、决策、议题沉淀成可检索知识图谱
+- 对隐私敏感、不希望会议音频上云的团队沟通
 
 ## 场景标签
 
-`AI 助手` `语音识别` `知识图谱` · 领域:对话与助手
+`知识库管理` `知识图谱` `语音识别` · 领域:知识与检索
 
 ## 证据(README 行号)
 
-> L5: **Fully local AI meeting assistant with speaker diarization and a self-updating knowledge graph. Nothing ever leaves
-> L7: Charoite listens to your meetings (microphone + system audio, no bots joining calls), transcribes them locally, tell
+> L5: **Local-first AI meeting assistant with speaker diarization and a self-updating knowledge graph. Meeting processing 
+> L24: - **100% local by default.** Audio, transcription (streaming Silero VAD + GigaAM v4 int8 for Russian), diarization,
 
 ## 星数曲线
 
@@ -55,4 +54,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-10-30 · 置信度 high · 依据 README sha `3bb431f48058` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-27 · 置信度 high · 依据 README sha `232dc2afada0` · [字段定义](../../DATASET.md)*

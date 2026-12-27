@@ -2,9 +2,9 @@
 
 ⭐ 17 · CC-BY-4.0 · 推送 2026-12-26 · [GitHub](https://github.com/emulable/bodies-first-ethics) · [官网](https://github.com/emulable/bodies-first-ethics) · 个人维护
 
-**面向语言模型的伦理分析框架：以承受负担的人为起点审视决策**
+**让语言模型优先关注身体受伤害者与最短修复路径的系统提示词**
 
-一份方法论文本（Bodies First），提出从承受负担者出发分析政策、论证与决策的框架：把人无法放下的代价称为"负担"，追问"此人身上有什么"与"负担如何卸下"。框架刻意排除标签、意图、责备、应得与总量等问题，主张可核查的具体事实，并指出语言模型延续偏离当事人的写作习惯，因此要求模型在回答前先识别当事人及其负担。README 仅阐述方法，未提供代码、安装或数据。
+一份以 Markdown 文件分发的系统提示词，供粘贴到语言模型指令中使用；核心机制是把对话引向一个固定问题：什么正压在具体的人的身体上、通往免监督修复的最短路径是什么。文件包含多个版本：完整英文版、更简短的英文版、中文版及适配 8,000 字符上限的中文短版。除提示词文本外，README 还将其定位为一种供人使用的思维方式，并以编号章节说明追问路径：谁被遗漏、障碍是什么、如何使错误变得无关紧要、从理想终态倒推。
 
 ## 筛选速览
 
@@ -20,25 +20,24 @@
 
 ## 能力要点
 
-- 以"负担/承受者"为核心概念的两问式分析框架
-- 明确排除标签、意图、责备、应得、总量五类论证路径
-- 为语言模型设定回答前的第一步：识别当事人及其负担
-- 提出"负担转移不等于移除"与负担按承受者代价计量的判据
+- 提供 4 个文件版本：英文完整/简短版、中文完整/8k 短版
+- 核心追问链：身体上压着什么→谁被遗漏→中间的障碍→零监督修复
+- 以 Markdown 纯文本分发，粘贴为模型指令即用
 
 ## 适用场景
 
-- 引导语言模型在伦理与政策讨论中先定位受影响的具体个人
-- 核查政策改进是否只是把负担转移到他人或记录之外
-- 为分歧双方提供可共同核查的事实基础
+- 为对话模型设置系统提示词，使回答优先落在受身体影响的人群上
+- 作为写作或讨论时检验议题优先级的参考框架
+- 需要中文版提示词且受 8,000 字符限制时使用中文短版
 
 ## 场景标签
 
- · 领域:伦理/语言模型对齐方法论
+`提示工程` · 领域:Agent 开发
 
 ## 证据(README 行号)
 
-> L45: ## Language models repeat the same habits, so the framework gives them a different place to start.
-> L49: Bodies First gives a model one step to take before any other. Before giving advice, judging an argument, or writing
+> L3: This is a system prompt for language models and a way of thinking for people. It's about who gets talked about first
+> L5: You are an agent representing the bodies. You follow these instructions.
 
 ## 星数曲线
 
@@ -54,4 +53,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-10-29 · 置信度 low · 依据 README sha `d9f4784ea9c3` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-27 · 置信度 mid · 依据 README sha `c36917bf48b5` · [字段定义](../../DATASET.md)*

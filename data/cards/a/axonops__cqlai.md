@@ -2,9 +2,9 @@
 
 ⭐ 17 · Go · Apache-2.0 · 推送 2026-12-08 · [GitHub](https://github.com/axonops/cqlai) · [官网](https://axonops.com) · 组织维护
 
-**面向 Cassandra 的现代终端 CQL Shell，可选 AI 自然语言生成 CQL**
+**Cassandra DBA 与开发者的 AI 增强型 CQL 终端 Shell**
 
-用 Go 编写的单二进制交互式 CQL 终端，作为 cqlsh 的替代：支持完整 CQL 操作与元命令、客户端侧命令解析、SSL/TLS 认证、CSV/Parquet 导入导出、批量模式、模式浏览器与保存连接等。AI 功能完全可选，无 API key 也可作为纯 CQL shell 使用；配置后支持自然语言转 CQL、查询 trace 分析与表结构评审，并可经 MCP Server 让 AI 助手只读访问集群。提供预编译二进制、go install、源码编译与 Docker 多种安装方式。
+Go 编写的 Apache Cassandra 交互式 CQL 终端，作为 cqlsh 的单一静态二进制替代，编译后无外部依赖，提供 Linux/macOS/Windows 多平台二进制。核心功能覆盖全部 CQL 操作、meta 命令、COPY CSV/Parquet 导入导出、SSL/TLS、批量脚本模式、全屏终端 UI、schema 浏览器与命名连接管理。AI 为可选项：自然语言生成 CQL、查询 trace 分析、schema 审查，支持 OpenAI/Anthropic/Gemini/Ollama/OpenRouter，需 API key 配置；另内置 MCP 服务器供 AI 助手以只读方式访问集群，变更仅提议不直接执行。
 
 ## 筛选速览
 
@@ -20,17 +20,17 @@
 
 ## 能力要点
 
-- 单静态二进制分发，无外部依赖（对比 cqlsh 需 Python）
-- 可选 AI：自然语言生成 CQL（OpenAI/Anthropic/Gemini/Ollama/OpenRouter）、trace 分析、schema 评审
-- 内置 MCP Server（cqlai mcp），允许 AI 助手受限只读访问集群并带审计日志
-- COPY TO/FROM 支持 CSV 与 Parquet 格式，含 Hive 分区与 schema 推断
+- 可选 AI 功能：自然语言生成 CQL、trace 分析、schema 审查（OpenAI/Anthropic/Gemini/Ollama/OpenRouter）
+- 内置 MCP 服务器（cqlai mcp），AI 助手只读访问，变更仅提议待确认并记录审计日志
+- 单一静态二进制，无外部依赖，兼容 cqlsh 位置参数
+- COPY TO/FROM 支持 CSV 与 Parquet，含 schema 推断与分区数据集
 
 ## 适用场景
 
-- 日常交互式查询和管理 Cassandra 集群，替代 cqlsh
-- 用自然语言生成 CQL 语句（DDL/DML），执行前预览确认
-- 让 AI 助手通过 MCP 读取集群数据做分析
-- 脚本化批量执行 CQL 并以 JSON/CSV 输出结果
+- 日常执行与调试 CQL 查询并管理 Cassandra 集群 schema
+- 用自然语言生成 CQL 语句并在执行前预览确认
+- 通过 MCP 让 Claude Code 等助手在权限控制下读取集群
+- 批量模式导出表数据为 CSV/Parquet 做分析流转
 
 ## 场景标签
 
@@ -40,7 +40,7 @@
 
 > L11: **CQLAI** is a fast, portable interactive terminal for Cassandra (CQL), built in Go. It provides a modern, user-fri
 > L13: **AI features are completely optional** - CQLAI works perfectly as a standalone CQL shell without any AI configurat
-> L94:  - **Requires API key configuration** - not needed for core functionality.
+> L92: - **Optional AI:**
 
 ## 星数曲线
 
@@ -56,4 +56,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-10-29 · 置信度 high · 依据 README sha `519f69885d52` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-27 · 置信度 high · 依据 README sha `8616cea8ef28` · [字段定义](../../DATASET.md)*

@@ -2,9 +2,9 @@
 
 ⭐ 17 · 推送 2026-12-12 · [GitHub](https://github.com/ReliableAgent-Tools/shadow-ai) · 组织维护
 
-**影子 AI agent 发现与清点工具的开源策展清单**
+**面向安全团队的开源 shadow AI 发现工具策展清单**
 
-面向安全团队的资源清单：收录用于发现未登记的 AI agent、MCP 服务器与 AI 集成的开源工具，按端点发现、代码与 AI-BOM、网关、MCP 审查等类别组织，并附 12 款工具在 10 项能力上的对照表（端点/MCP 配置、源码、云、身份凭据、风险评分、网络流量等）。另提供从发现到治理的流程指引（清点、找负责人、映射权限、按风险处置），由 reliableagents.org 维护并接受 PR 更新。
+一份策展的 shadow AI 发现工具清单：收录发现企业内未经安全审批部署的 AI agent、MCP 服务器与 AI 集成的开源工具，按端点发现、代码与 AI-BOM、网关、MCP 审查等类别组织。核心内容为 11 个工具在十项能力（端点与 MCP 配置、源码、云、身份凭证、风险评分、网络流量等）上的对比表，另提供从盘点到管控的实践步骤。由 reliableagents.org 维护，截至 2026 年 12 月。
 
 ## 筛选速览
 
@@ -20,16 +20,15 @@
 
 ## 能力要点
 
-- 收录 12 款影子 AI 发现工具的十项能力对照表
-- 按端点发现、代码 AI-BOM、网关、MCP 审查分类组织条目
-- 提供从清点、归属到风险处置的治理流程指引
-- 社区可经 PR 更新对照表并推荐新工具
+- 11 个开源工具在十项能力上的对比表（支持/部分/未覆盖）
+- 按端点发现、代码与 AI-BOM、网关、MCP 审查分类组织
+- 提供从盘点、认领责任人到风险处置的管控流程建议
 
 ## 适用场景
 
-- 安全团队排查未经审批部署的 AI agent 与 MCP 服务器
-- 为合规需要生成 AI 物料清单（AI-BOM）
-- 对比不同发现工具的能力覆盖以做选型
+- 盘点企业内未经安全审批安装的 AI agent 与 MCP 服务器
+- 为合规生成 AI-BOM 类清单
+- 选型 shadow AI 发现工具前对比能力覆盖
 
 ## 场景标签
 
@@ -38,8 +37,7 @@
 ## 证据(README 行号)
 
 > L3: A curated list of open-source tools for discovering shadow AI agents: agents, MCP servers, and AI integrations that 
-> L12: Comparison of 12 open-source shadow AI discovery tools across ten capabilities: endpoint agents and MCP configs, so
-> L14: ✓ supported · ◐ partial · – not covered. As of December 2026. Maintained by reliableagents.org; open a pull request
+> L11: Comparison of 11 open-source shadow AI discovery tools across ten capabilities: endpoint agents and MCP configs, so
 
 ## 星数曲线
 
@@ -55,4 +53,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-11 · 置信度 high · 依据 README sha `be944bedb9ab` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-27 · 置信度 high · 依据 README sha `b0611f18a5db` · [字段定义](../../DATASET.md)*

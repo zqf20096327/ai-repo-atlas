@@ -2,9 +2,9 @@
 
 ⭐ 18 · TypeScript · MIT · 推送 2026-12-25 · [GitHub](https://github.com/ai-action/setup-ollama) · [官网](https://github.com/marketplace/actions/setup-ollama) · 组织维护
 
-**在 GitHub Actions 中安装 Ollama CLI 的 Action**
+**在 GitHub Actions 工作流中安装 Ollama CLI 的 Action**
 
-TypeScript 编写的 GitHub Action，用于在 CI 工作流中安装 Ollama CLI，使工作流可直接执行 ollama run 等命令运行模型或提示词。支持指定 CLI 版本（默认 0.40.12）与命令名，可配合 actions/cache 缓存 ~/.ollama 目录加速 CI。文档说明 Linux 自托管 runner 需安装 zstd（或改用 0.14.0 以下版本）。MIT 许可，当前版本 v2。
+一个 GitHub Actions 组件，用于在工作流运行环境中安装 Ollama CLI，使 CI 中可直接执行 ollama 命令（如运行模型提示）。提供 version 与 name 两个输入项，默认版本为 0.40.26。README 给出缓存模型目录以加速 CI 的配置示例，并说明自托管 Linux runner 缺少 zstd 时的故障排查方法。以 uses: ai-action/setup-ollama@v2 方式引用，MIT 许可。
 
 ## 筛选速览
 
@@ -20,25 +20,25 @@ TypeScript 编写的 GitHub Action，用于在 CI 工作流中安装 Ollama CLI�
 
 ## 能力要点
 
-- 在工作流中以 uses: ai-action/setup-ollama@v2 一行安装 Ollama CLI
-- 可指定 CLI 版本（默认 0.40.12）与命令名
-- 配合 actions/cache 缓存模型目录加速 CI
-- 处理自托管 runner 的 zstd 依赖问题并给出方案
+- 通过 uses: ai-action/setup-ollama@v2 在工作流中安装 Ollama CLI
+- 支持 version 输入指定 CLI 版本，默认 0.40.26
+- 提供模型目录缓存示例（配合 actions/cache）
+- 包含自托管 runner 缺 zstd 的 FAQ 处理方案
 
 ## 适用场景
 
-- 在 CI 中运行本地模型推理或提示词测试
-- 为 LLM 相关项目提供可复现的 Ollama 环境
-- 在自托管 runner 上自动安装指定版本 Ollama
+- 在 CI 流水线中运行本地模型的推理提示
+- 自动化测试涉及 Ollama CLI 的工作流
+- 缓存模型以缩短 CI 运行时间
 
 ## 场景标签
 
- · 领域:开发者工具/CI
+ · 领域:CI/CD / LLM 基础设施
 
 ## 证据(README 行号)
 
 > L9: 🦙 Set up GitHub Actions workflow with Ollama.
-> L31: - run: ollama run gemma4 "What's a large language model?"
+> L25: - uses: ai-action/setup-ollama@v2
 
 ## 星数曲线
 
@@ -54,4 +54,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-10-29 · 置信度 high · 依据 README sha `8c1419960bd8` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-27 · 置信度 high · 依据 README sha `8256bb1a2a31` · [字段定义](../../DATASET.md)*

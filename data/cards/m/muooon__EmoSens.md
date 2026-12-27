@@ -2,43 +2,43 @@
 
 ⭐ 22 · Python · Apache-2.0 · 推送 2026-12-26 · [GitHub](https://github.com/muooon/EmoSens) · 个人维护
 
-**情绪机制驱动的深度学习优化器与 LR 调度器**
+**基于损失值判断训练状态的自适应学习率调度器**
 
-emoPulse 是从 EmoSens 优化器家族中抽离的独立动态调度模块，依据 loss 值判断训练状态并自动控制学习率；机制上采用两级阻尼（如 dNR 微调与 c-est 尺度调整），并包含 SNR 下降检测后自动切换反余弦衰减、以及 loss 收敛检测的离群值过滤阻尼。README 声明 EmoSens 家族已由 QPOLA 优化器接续，仓库以 Apache-2.0 许可发布，并提供引用说明。
+emoPulse 是 EmoSens 系列优化器中抽离出的独立调度模块，根据 loss 值判断训练状态并自动控制学习率：S/N 比下降时自动衰减到反向余弦退火，通过离群值过滤阻尼稳定收敛检测，支持标准 LRScheduler 兼容与按层学习率设置（per-param_group base LR 与 min/max 边界）。v5.0 重写代码库。README 注明 EmoSens 系列优化器已由 QPOLA 接续，并附引用说明。采用 Apache License 2.0。
 
 ## 筛选速览
 
 | 维度 | 判定 | 备注 |
 |---|---|---|
-| AI 角色 | `ai-native` | 本体是模型或模型工具 |
+| AI 角色 | `ai-ecosystem` | LLM/agent 周边工具 |
 | 许可风险 | `permissive` | Apache-2.0 |
 | 部署形态 | `None` |  |
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |
 | 安装摩擦 | `low` | 无编译、无系统依赖或容器化 |
-| 成熟度 | `idea` | |
+| 成熟度 | — | 结构信号不足 |
 
 ## 能力要点
 
-- 基于 loss 值判断训练状态并自动控制学习率
-- SNR 下降时自动切换反余弦衰减（cooldw: 0.0 时启用）
-- loss 收敛检测含离群值过滤阻尼机制
-- 多 EMA 差异化经 tanh 非线性标量化的情绪机制设计
+- 从 loss 值自动判断收敛时机并触发反向余弦退火衰减
+- 兼容标准 LRScheduler 与 per-param_group 学习率边界
+- 离群值过滤阻尼机制提升基于 loss 的收敛检测可靠性
+- 可从用户自定义因子计算自动衰减步长
 
 ## 适用场景
 
-- 深度学习训练中替代固定学习率调度策略
-- 微调场景下做学习率的自动阻尼控制
-- 希望依据 loss 状态自动衰减学习率的训练流程
+- 训练中自动调整学习率衰减时机而无需手动调参
+- 收敛检测辅助防止过拟合
+- 微调场景下的自动衰减控制
 
 ## 场景标签
 
- · 领域:机器学习/优化算法
+`微调` · 领域:训练与推理
 
 ## 证据(README 行号)
 
-> L13: emoPulse is a dynamic scheduler; it judges the training state from the loss value, because loss is the main driver 
-> L59: emo-based is an “emotion-driven” approach not found in existing optimizers. By building each sensor around an “emot
+> L15: emoPulse is a dynamic scheduler; it judges the training state from the loss value, because loss is the main driver 
+> L16: emoPulse (automatic LR control) isolates the control part of the EmoSens-family optimizer into a standalone module.
 
 ## 星数曲线
 
@@ -54,4 +54,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-21 · 置信度 mid · 依据 README sha `6d9ac2a4b413` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-27 · 置信度 mid · 依据 README sha `aa6f081cc74e` · [字段定义](../../DATASET.md)*

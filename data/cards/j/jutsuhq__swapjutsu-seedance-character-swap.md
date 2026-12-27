@@ -2,9 +2,9 @@
 
 ⭐ 17 · Swift · MIT · 推送 2026-11-23 · [GitHub](https://github.com/jutsuhq/swapjutsu-seedance-character-swap) · [官网](https://jutsustudio.com/swapjutsu/) · 组织维护
 
-**Mac 上的视频角色替换应用：本地预处理，云端或自有 GPU 渲染**
+**Mac 上的开源视频角色替换应用：本地分析+云端渲染，无水印**
 
-运行于 macOS 15+ Apple Silicon 的原生 Swift 应用，用于将视频中的人物替换为图片中的角色。流程分两段：镜头切分、人物掩码、EdgeTAM 跟踪、深度估计（Depth Anything V2）与本地 Qwen3-VL 提示词生成在 Mac 上离线完成；渲染经 Comfy 的 API 调用 Seedance 2.5（按 credits 计费）或用户自有 ComfyUI 上的 Wan 2.2 Animate（免费）。内置带每日预算限制的 MCP 服务器，可由 MCP 客户端代为执行准备与渲染。输入限制为 4–30 秒片段。
+Swift 编写的 macOS 原生应用，输入 4–30 秒视频片段与每人一张图片，替换视频中的人物并保持动作与口型。分析阶段在 Mac 本地完成：Vision 人物分割、EdgeTAM（Core ML）跨镜头跟踪、Depth Anything V2 深度估计、本地 MLX 视觉模型（Qwen3-VL 8B 等）自动撰写提示词；渲染走 Seedance 2.5（Comfy 积分计费）或自有 ComfyUI 上的 Wan 2.2 Animate。内置 MCP 服务器供 Claude Code 等 agent 按每日预算调用。仅支持 macOS 15+ Apple Silicon，渲染需 Comfy 账户或自有 ComfyUI。
 
 ## 筛选速览
 
@@ -20,16 +20,16 @@
 
 ## 能力要点
 
-- 预处理全程在 Mac 离线运行（Vision/Core ML/MLX），渲染阶段才出云
-- 双渲染路径：Comfy 云端 Seedance 2.5 或自有 ComfyUI 上免费的 Wan 2.2 Animate
-- 内置 MCP 服务器，支持 MCP 客户端自动执行准备与渲染，带每日预算与权限限制
-- 可选本地提示词模型（Qwen3-VL 8B 等 5 个 MLX 4-bit 转换版本，16 GB 内存）
+- 本地完成分割、跟踪、深度与提示词生成，仅渲染上云
+- 渲染路由可选 Comfy 积分的 Seedance 2.5 或自有 GPU 上的 Wan 2.2 Animate
+- 内置 MCP 服务器，带每日预算与权限限制的 agent 控制
+- 模型经 SHA-256 校验下载，无账户无遥测
 
 ## 适用场景
 
-- 将视频中的舞者/人物替换为指定图片角色并保持动作一致
-- 在自有 ComfyUI + GPU 上零成本完成角色替换渲染
-- 通过 Claude Code 等 MCP 客户端以代理方式批量准备和渲染视频
+- 替换短视频中的人物并保持原动作与口型
+- 用自有 GPU 的 ComfyUI 免费渲染角色替换视频
+- 通过 Claude Code 等 agent 批量驱动视频角色替换
 
 ## 场景标签
 
@@ -38,9 +38,8 @@
 ## 证据(README 行号)
 
 > L5: **Swapjutsu is a free, open-source app to swap a character in a video on Mac, with no watermark.** It runs on
-> L29: |Models|Render: Seedance 2.5, Wan 3.0 (clips up to 15 s), or Wan 2.2 Animate on your ComfyUI. On the Mac: EdgeTAM i
-> L93: |1|Shots|Mac|Cuts found from feature-print and colour-histogram jumps|02|
-> L129: The app ships an MCP server, so Claude Code or any MCP client can prepare and render for you:
+> L96: ||Step|On|What happens|Details|
+> L134: The app ships an MCP server, so Claude Code or any MCP client can prepare and render for you:
 
 ## 星数曲线
 
@@ -56,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-11-18 · 置信度 high · 依据 README sha `2717c5d0ceb8` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-27 · 置信度 high · 依据 README sha `ef96b91afb42` · [字段定义](../../DATASET.md)*

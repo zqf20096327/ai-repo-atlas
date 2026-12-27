@@ -1,16 +1,16 @@
 # alexwkleung/reika
 
-⭐ 18 · TypeScript · Apache-2.0 · 推送 2026-12-26 · [GitHub](https://github.com/alexwkleung/reika) · [官网](https://reikacode.com) · 个人维护 · 中文 README
+⭐ 18 · TypeScript · Apache-2.0 · 推送 2026-12-26 · [GitHub](https://github.com/alexwkleung/reika) · [官网](https://reikacode.com) · 个人维护
 
-**面向小型本地模型的编码 agent CLI（优先本地运行时）**
+**面向本地小模型的编码 agent CLI**
 
-Reika 是一个终端编码 agent CLI，面向本地与托管模型，设计上优先适配 8B–35B 的小型本地模型（Q2–Q4 量化、16–32k 上下文）。核心机制包括：append-only 请求保住 prompt cache、旧工具输出折叠为摘要、循环/螺旋检测与升级干预、编辑前强制读取、TypeScript 基线类型检查、macOS 上的内核沙箱执行 shell 命令。通过 OpenAI 兼容端点连接 llama.cpp、MLX、vLLM 或云 API；支持 MCP 扩展、无遥测。项目 pre-1.0，命令与配置可能变化；macOS 为主平台，Linux 无 shell 沙箱，Windows 仅可能在 WSL2 下运行。
+Reika 是一个可在终端运行的编码 agent CLI，通过 OpenAI 兼容端点连接本地或托管模型（重点适配 8B–35B、Q2–Q4 量化的本地小模型）。核心机制包括：旧工具输出折叠为单行摘要的上下文管理、重复读取与推理失控的循环打断、对模型编辑的类型检查与计划进度跟踪，以及 agent/plan/grind/minimal/chat 等 7 种模式切换。安全方面默认对危险命令弹窗确认，macOS 上以内核沙箱运行 shell 命令，无遥测。README 说明其处于 pre-1.0 阶段，命令与行为可能在版本间变化。
 
 ## 筛选速览
 
 | 维度 | 判定 | 备注 |
 |---|---|---|
-| AI 角色 | `ai-ecosystem` | LLM/agent 周边工具 |
+| AI 角色 | `ai-native` | 本体是模型或模型工具 |
 | 许可风险 | `permissive` | Apache-2.0 |
 | 部署形态 | `library` | 以包/库形式分发 |
 | 模型依赖 | local-ok | 支持本地模型 |
@@ -20,16 +20,16 @@ Reika 是一个终端编码 agent CLI，面向本地与托管模型，设计上�
 
 ## 能力要点
 
-- 面向小型本地模型的上下文管理：折叠摘要、append-only、自写 findings note
-- 循环/螺旋检测与升级干预（nudge→pinned ledger→tool withdrawal→honest stop）
-- macOS 内核沙箱：模型选择的 shell 命令写限项目目录、禁网络
-- 7 种模式（agent/plan/vibe/grind/chat 等）与 Stdio MCP 扩展
+- 面向 8B–35B 本地量化模型的上下文管理与循环打断机制
+- 7 种模式（agent/plan/minimal/vibe/grind/chat/shell）按 Shift+Tab 或斜杠命令切换
+- 危险命令默认确认，macOS 内核沙箱限制 shell 写入与网络
+- 支持 stdio MCP 服务器扩展工具，Markdown 技能转为斜杠命令
 
 ## 适用场景
 
-- 在本地小型模型上跑多文件编码任务，控制上下文消耗
-- 配合 llama.cpp/vLLM 本地服务端做离线编码辅助
-- 用只读 plan 模式先产出编号计划再执行实现
+- 在本地 GPU 上用小模型完成多文件代码修改任务
+- 对代码改动做类型检查与计划进度跟踪的 agent 会话
+- 无遥测环境下让模型编辑只在本机沙箱内执行 shell 命令
 
 ## 场景标签
 
@@ -39,7 +39,6 @@ Reika 是一个终端编码 agent CLI，面向本地与托管模型，设计上�
 
 > L3:  A coding agent CLI for local and hosted models,
 > L16: Reika is a coding agent CLI for local and hosted models. It was designed around small local models first (8B–35B, o
-> L46: - An OpenAI-compatible model server: llama.cpp, MLX, vLLM, or a cloud API.
 
 ## 星数曲线
 
@@ -55,4 +54,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-11-01 · 置信度 high · 依据 README sha `d96c8d596de3` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-27 · 置信度 high · 依据 README sha `7acf6dd8426d` · [字段定义](../../DATASET.md)*

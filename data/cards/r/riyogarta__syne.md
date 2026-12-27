@@ -1,10 +1,10 @@
 # riyogarta/syne
 
-⭐ 16 · Python · NOASSERTION · 推送 2026-12-24 · [GitHub](https://github.com/riyogarta/syne) · 个人维护
+⭐ 16 · Python · NOASSERTION · 推送 2026-12-24 · [GitHub](https://github.com/riyogarta/syne) · 个人维护 · 中文 README
 
-**自托管的个人 AI Telegram 助手：长期记忆存在你自己的服务器上**
+**自托管个人 AI 助手：长期记忆存储在自己的服务器上**
 
-一个自托管的 Telegram 机器人：与用户对话并跨天/周/重启地记住信息。记忆系统由 pgvector 语义检索、实体知识图谱和衰减引擎组成——明确要求记住的事实永久保存，自动捕获的随使用衰减。写入前由本地 Ollama 小模型（qwen3:0.6b，$0 成本）评估是否值得存储。聊天模型接入 Anthropic/Google/OpenAI/Together 等 API 或订阅 OAuth。运行时配置全部存于 PostgreSQL，通过对话修改而非配置文件。需要 Docker 运行 PostgreSQL+pgvector，2GB 内存起步。可选扩展包括文档读写、图像生成、语音、子代理等。
+运行在自有服务器上的自托管 AI agent，通过 Telegram、WhatsApp、Discord 或 CLI 交互，各渠道共享同一份记忆，全部数据存于用户自己的 PostgreSQL。核心机制：不做对话摘要压缩，采用 pgvector 余弦相似度 + BM25 混合检索与知识图谱遍历召回历史内容；记忆仅在用户明确要求时写入并去重。限制：需 Linux/WSL2 服务器，最低 2 vCPU/2GB RAM，Docker 必需，聊天模型需用户自备 API key 或账号登录。
 
 ## 筛选速览
 
@@ -12,7 +12,7 @@
 |---|---|---|
 | AI 角色 | `ai-native` | 本体是模型或模型工具 |
 | 许可风险 | `none` | NOASSERTION |
-| 部署形态 | `None` |  |
+| 部署形态 | `self-host` | docker 或自建部署 |
 | 模型依赖 | local-ok | 支持本地模型 |
 | 硬件要求 | — | 无带数字的原话,不猜 |
 | 安装摩擦 | `low` | 无编译、无系统依赖或容器化 |
@@ -20,26 +20,26 @@
 
 ## 能力要点
 
-- 显式事实永久保存，自动捕获记忆随使用衰减并可驱逐
-- 三层写入过滤：规则→本地 Ollama 评估器→相似度去重
-- pgvector HNSW 语义检索 + 实体关系知识图谱双通道召回
-- 配置全部存于 PostgreSQL，通过对话修改，无配置文件
+- 无摘要压缩的长期记忆：混合检索（pgvector+BM25 倒数排名融合）+ 知识图谱 1-2 跳关系遍历
+- 记忆仅在用户明确指令时写入，相似度去重、不覆盖
+- 多级权限（owner/family/public）按工具的八进制控制，破坏性操作需 consent gate
+- 运行时配置存于 PostgreSQL 表，通过对话修改，无配置文件
 
 ## 适用场景
 
-- 在 Telegram 上养一个记住个人长期信息的 AI 助手
-- 把记忆数据完整保存在自己的服务器与数据库里
-- 用对话方式修改 AI 的身份、规则与行为配置
+- 在自有服务器上部署一个跨渠道共享记忆的个人 AI 助手
+- 把经文、规章、产品文档等语料加载为记忆来源，要求回答带引用核查
+- 通过 Telegram 命令管理数据库备份、模型配置等运维操作
 
 ## 场景标签
 
-`Agent 记忆` `AI 助手` · 领域:Agent 开发
+`AI 助手` `Agent 记忆` `知识图谱` · 领域:Agent 开发
 
 ## 证据(README 行号)
 
-> L5: Self-hosted personal AI on Telegram. Runs on your own server, stores everything in your own PostgreSQL. Explicit fac
-> L11: A Telegram bot you self-host. You chat with it. It remembers what you tell it to remember, across days, weeks, rest
-> L13: - **Persistent long-term memory** — semantic search via pgvector + a small knowledge graph for entity-relation quer
+> L5: Syne runs on your own server and talks to you on Telegram, WhatsApp, Discord, or the terminal (`syne cli`), all shar
+> L11: - **Long memory without compaction.** Most agents summarize old conversation once the context window fills up, and 
+> L20: - **Persistent long-term memory**: hybrid search (pgvector + BM25) plus a knowledge graph for entity-relation queri
 
 ## 星数曲线
 
@@ -55,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-10-30 · 置信度 high · 依据 README sha `299d461a630a` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-27 · 置信度 mid · 依据 README sha `f77d6b1a84fd` · [字段定义](../../DATASET.md)*

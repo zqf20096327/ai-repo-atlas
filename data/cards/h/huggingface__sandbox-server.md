@@ -2,9 +2,9 @@
 
 ⭐ 17 · Rust · Apache-2.0 · 推送 2026-12-22 · [GitHub](https://github.com/huggingface/sandbox-server) · 组织维护
 
-**Hugging Face Jobs 沙箱内运行的静态代理服务器：命令执行、文件传输、端口转发**
+**为 hf sandbox 提供沙箱内命令执行、文件传输与端口转发的服务端**
 
-以约 671KB 的 x86_64 musl 静态二进制运行于任意含 /bin/sh 的 Docker 镜像内，作为 hf sandbox / huggingface_hub.Sandbox 客户端的沙箱端组件，经 Jobs 代理通信。提供专用模式（一作业一沙箱，完整 VM 隔离）与宿主模式（单作业承载多沙箱，每沙箱独立 uid、私有 home 与 Landlock LSM 规则集，毫秒级创建）。功能含命令执行与 NDJSON 流式输出、后台进程管理、文件读写 API、keepalive 与空闲看门狗。认证采用 SBX_TOKEN 与每沙箱 256 位能力令牌；宿主模式有已知隔离缺口（无聚合资源配额、共享出站 TCP 等），Rust 编写，需 cargo 构建。
+Hugging Face Jobs 之上构建的沙箱服务端，以单个约 671KB 的静态二进制（x86_64 musl、零运行时依赖）形式分发，注入到任意含 /bin/sh 的 Docker 镜像中运行。同一二进制支持两种模式：Dedicated 模式下一个 job 即一个沙箱，用于 GPU 与不可信负载；Host 模式在一个 VM 内用 uid 隔离加 Landlock LSM 规则集承载多个轻量沙箱。提供命令执行（NDJSON 流式输出）、后台进程管理、文件 API、网络策略（seccomp + Landlock + connect supervisor）与空闲自动退出。客户端为 huggingface_hub.Sandbox。
 
 ## 筛选速览
 
@@ -16,29 +16,31 @@
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |
 | 安装摩擦 | `low` | 无编译、无系统依赖或容器化 |
-| 成熟度 | `idea` | |
+| 成熟度 | — | 结构信号不足 |
 
 ## 能力要点
 
-- 单静态二进制（约 671KB，musl，零运行时依赖）
-- 专用/宿主双模式：宿主模式以 uid + Landlock 实现单 VM 内多沙箱隔离
-- 命令执行 NDJSON 流式输出、文件分段并行传输、端口代理
-- 空闲看门狗自动退出以停止计费
+- 单一静态二进制，零运行时依赖，可在任意含 /bin/sh 的 Docker 镜像中运行
+- 双模式：Dedicated 全隔离模式与 Host 模式（单 VM 承载多个 Landlock 隔离沙箱）
+- 命令执行带 NDJSON 流式输出，支持后台进程的启动、列举与进程组终止
+- 网络策略：无网络或白名单，由 seccomp、Landlock 与 connect supervisor 分层强制
 
 ## 适用场景
 
-- 为 AI agent 或不可信代码提供隔离的云上命令执行环境
-- 在一个作业内运行多个轻量隔离沙箱（SandboxPool）
-- 通过 HTTP API 在沙箱中执行命令、传文件、转发端口
+- 为 AI agent 提供隔离的云端代码执行环境
+- 在单个 VM 上以低成本并行运行大量隔离的 CPU 沙箱
+- 在不可信负载下按白名单限制出站网络访问
+- GPU 任务与文件读写的沙箱化执行
 
 ## 场景标签
 
- · 领域:云基础设施/代码沙箱
+ · 领域:开发运维/沙箱基础设施
 
 ## 证据(README 行号)
 
 > L3: The in-sandbox agent powering `hf sandbox` / `huggingface_hub.Sandbox` — isolated cloud
 > L6: A single static binary (~671KB, x86_64 musl, zero runtime dependencies) that runs in **any**
+> L15: - **Dedicated mode** — one job *is* one sandbox. Operations hit `/v1/exec`, `/v1/processes`,
 
 ## 星数曲线
 
@@ -54,4 +56,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-10-31 · 置信度 mid · 依据 README sha `6ebdd62edca6` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-27 · 置信度 low · 依据 README sha `7577390e00be` · [字段定义](../../DATASET.md)*

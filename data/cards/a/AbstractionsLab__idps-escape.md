@@ -2,9 +2,9 @@
 
 ⭐ 17 · Python · AGPL-3.0 · 推送 2026-11-30 · [GitHub](https://github.com/AbstractionsLab/idps-escape) · [官网](https://abstractionslab.github.io/idps-escape/website/product-presentation.html) · 组织维护
 
-**面向 SOC 的入侵检测防护系统：ML 异常检测加自动化响应**
+**面向中小企业与SOC的ML驱动入侵检测与自动化响应系统**
 
-CyFORT 子项目，基于 MAPE-K 架构的 SOAR 系统，面向 SME、CERT/CSIRT、SOC 管理员与安全工程师。核心组件 RADAR 在 Wazuh 之上叠加混合检测（签名式 Wazuh/Suricata + RRCF 随机森林流式异常检测）与分级自动响应（主机隔离、网络规则、告警升级、事件工单创建），通过浏览器 GUI 完成全栈部署与管理；SONAR 提供基于 MTAD-GAT 深度学习的多变量时间序列异常检测，支持实时/批式/历史模式。提供 Docker 构建脚本与 poetry 安装。限制：SONAR 处于 TRL 6，生产部署前需自行安全评估。
+CyFORT 子项目，实现基于 MAPE-K 的安全编排自动化响应（SOAR）：RADAR 提供浏览器 GUI，端到端部署 Wazuh 管理器/代理并组合签名检测（Wazuh/Suricata）与随机截断森林流式异常检测，按风险分级触发封禁 IP、锁定账户等自动响应；SONAR 提供 SIEM 导向的多变量时间序列异常检测，默认图注意力深度模型（MTAD-GAT 路线），支持可插拔检测器与标注数据评估（precision/recall/F1）。异常以 Wazuh 规则 100500–100519 产生告警。ADBox 为遗留研究框架，声明仅用于研究延续。部署前需进行安全评估，SONAR 处于 TRL 6 以内。
 
 ## 筛选速览
 
@@ -20,16 +20,16 @@ CyFORT 子项目，基于 MAPE-K 架构的 SOAR 系统，面向 SME、CERT/CSIRT
 
 ## 能力要点
 
-- RADAR 混合检测 + 分级风险自动响应，浏览器 GUI 全栈部署管理
-- SONAR 基于 MTAD-GAT 的多变量时间序列异常检测（实时/批式/历史）
-- 与 Wazuh、OpenSearch、MISP、Flowintel、Suricata 集成
-- SONAR 提供 debug 模式，无需基础设施即可离线跑通训练-检测-报告流程
+- RADAR：签名+ML 混合检测、风险分级自动化响应（封 IP/锁账户/停服务）与全 GUI 部署管理
+- SONAR：可插拔多变量检测器（mv/pca/ewma），在标注数据上报告 F1、检测延迟与每日误报
+- 异常输出转化为 Wazuh 告警（规则 100500–100519），支持实时/批量/历史三种模式
+- Docker 脚本构建镜像，Poetry 管理依赖，debug 模式离线跑通训练→检测→报告
 
 ## 适用场景
 
-- SOC 团队部署带 ML 异常检测的入侵检测与自动响应系统
-- 在 Wazuh 之上增加风险感知的自动处置（隔离主机、升级告警、建事件工单）
-- 离线快速评估 SONAR 异常检测工作流
+- 为 Wazuh 环境增加机器学习异常检测与自动响应
+- SOC/CERT 部署场景化的威胁检测与事件工单创建
+- 在标注数据上评估和校准异常检测模型阈值
 
 ## 场景标签
 
@@ -37,8 +37,9 @@ CyFORT 子项目，基于 MAPE-K 架构的 SOAR 系统，面向 SME、CERT/CSIRT
 
 ## 证据(README 行号)
 
+> L3: IDPS-ESCAPE (Intrusion Detection and Prevention System - Enhanced Security through a Cooperative Anomaly Prediction 
 > L15: We adopt a **hybrid detection approach** for defense-in-depth against known and emerging threats, combining signatu
-> L46: - **Multivariate time series AD engine**: modular and optimized multivariate time-series detection based on MTAD-GA
+> L46: - **Multivariate time-series AD with pluggable detectors**: `mvad` (default), a graph-attention deep model in the l
 
 ## 星数曲线
 
@@ -54,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-10-30 · 置信度 high · 依据 README sha `74ad73475949` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-27 · 置信度 high · 依据 README sha `47a94404fd8d` · [字段定义](../../DATASET.md)*

@@ -1,10 +1,10 @@
 # crftwr/keyhac
 
-⭐ 18 · Python · MIT · 推送 2026-12-22 · [GitHub](https://github.com/crftwr/keyhac) · [官网](https://crftwr.github.io/keyhac/) · 组织维护
+⭐ 18 · Python · MIT · 推送 2026-12-22 · [GitHub](https://github.com/crftwr/keyhac) · [官网](https://crftwr.github.io/keyhac/) · 个人维护
 
-**Python 脚本化键盘自定义工具：改键并可由 AI 代写自动化**
+**给 Windows/macOS 用户提供 Python 脚本化的键盘定制与自动化**
 
-面向 Windows/macOS 的键盘自定义工具：安装系统级键盘钩子，通过 ~/.keyhac/config.py 一个 Python 文件实现改键、按键绑定 Python 函数、按应用/焦点路径区分按键表、用户自定义修饰键、剪贴板历史、窗口控制与键盘宏。AI 集成为可选功能：连接 Claude Desktop 或任意 MCP 客户端到本地端点，AI 可读取无障碍树、编写并测试 Action，之后 Action 纯 Python 离线运行。端点默认关闭，仅监听 loopback，令牌保护，一小时后自动关闭。
+通过系统级键盘钩子，让用户用一个 config.py 完成按键重映射、按键绑定 Python 函数、驱动窗口/应用/剪贴板等操作，同一配置在两个平台通用。可选接入 MCP 客户端（如 Claude Desktop），由 AI 读取辅助功能树、编写并调试自动化 Action；生成的动作离线以普通 Python 运行，不依赖模型。AI 集成默认关闭，端点仅监听 loopback、带 token 且一小时后自动关闭。提供安装包、Homebrew、winget 与源码运行方式。
 
 ## 筛选速览
 
@@ -20,16 +20,16 @@
 
 ## 能力要点
 
-- 单个 config.py 在 Windows/macOS 通用运行
-- AI 助手经 MCP 端点读取无障碍树并生成、调试 Action，运行时无 AI 参与
-- AI 端点默认关闭，仅监听 loopback 并有启动时令牌保护
-- 按应用名/窗口标题/无障碍焦点路径精细区分按键表
+- 系统级键盘钩子，config.py 一份配置跨 Windows/macOS 运行
+- 按应用/窗口标题/AX 与 UI Automation 焦点路径匹配按键表
+- MCP 端点让 AI 客户端读取辅助功能树并生成、调试 Action，运行期无需 AI
+- 剪贴板持久历史、键盘宏、窗口控制与用户自定义修饰键
 
 ## 适用场景
 
-- 跨平台统一改键并把按键绑定到 Python 函数
-- 让 AI 助手针对无 API 的应用编写键盘自动化脚本
-- 管理剪贴板历史、窗口平铺与多键序列操作
+- 把常用操作绑定到按键，驱动没有 API 的桌面应用
+- 录制回放键盘宏、管理剪贴板历史
+- 让 AI 代写自动化脚本，之后离线按键触发
 
 ## 场景标签
 
@@ -37,8 +37,8 @@
 
 ## 证据(README 行号)
 
-> L12: It can also write the harder scripts for you. Connect an AI assistant and it reads the
-> L58: Keyhac can be driven by an AI assistant while you *write* your automation, and by
+> L5: Python-scriptable keyboard customization for **Windows and macOS**.
+> L53: - **AI-authored actions**: let an AI assistant read the screen and write the automation
 > L75: From then on it runs in milliseconds, offline, with no tokens and no model — the AI was
 
 ## 星数曲线
@@ -55,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-11-01 · 置信度 high · 依据 README sha `f8fdf99cb5bf` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-27 · 置信度 mid · 依据 README sha `5f9210abd1d7` · [字段定义](../../DATASET.md)*

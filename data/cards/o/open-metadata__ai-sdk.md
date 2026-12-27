@@ -2,9 +2,9 @@
 
 ⭐ 17 · Python · NOASSERTION · 推送 2026-12-17 · [GitHub](https://github.com/open-metadata/ai-sdk) · 组织维护
 
-**给数据团队的 SDK：把 OpenMetadata/Collate 元数据接入 AI agent**
+**为数据团队提供通过 MCP 工具与 Collate AI 助手访问元数据的 SDK**
 
-OpenMetadata 官方多语言 SDK（Python/TypeScript/Java/CLI/n8n 节点），通过两条路径访问 OpenMetadata 与 Collate：一是 MCP 工具，向任意 LLM 暴露语义搜索、血缘遍历、术语与分类读写及元数据变更能力，并提供 LangChain 与 OpenAI function calling 适配器；二是调用 Collate AI Studio 中预构建 agent（支持流式、多轮、异步）。另含 Context Memories 混合检索与 evals 命令，以 CSV/JSON 定义用例并判定 AI Chat 回答与 SQL 的正确性。需连接 OpenMetadata/Collate 服务使用。
+OpenMetadata 与 Collate 的 AI SDK，提供两条路径：将元数据平台暴露为 MCP 工具（语义搜索、血缘遍历、词汇表与 PII 分类读写、元数据变更），供任意 LLM 构建 AI 应用；以及调用 Collate AI Studio 预构建的智能体（支持流式、多轮对话、异步）。提供 Python/TypeScript/Java/CLI/n8n 五种形态，TypeScript 零运行时依赖，兼容 Node.js 18+、浏览器、Deno、Bun。附带 Context Memories 混合检索与 AI Chat 评测（CSV/JSON 用例、exact/LLM 评分、报告对比）。需连接 OpenMetadata/Collate 2.1 服务端。
 
 ## 筛选速览
 
@@ -20,26 +20,27 @@ OpenMetadata 官方多语言 SDK（Python/TypeScript/Java/CLI/n8n 节点），�
 
 ## 能力要点
 
-- MCP 工具暴露语义搜索、血缘遍历、术语/PII 分类读写
-- LangChain 与 OpenAI function calling 框架适配器（含 include/exclude 过滤）
-- Context Memories 混合检索（向量相似度+关键词排序）
-- evals 用例定义与 exact/LLM 两种判定模式，可对比上下文变更前后结果
+- MCP 工具：语义搜索、血缘遍历、词汇表/PII 分类读写、元数据变更
+- Python/TypeScript/Java/CLI/n8n 五种 SDK 形态，TypeScript 零运行时依赖
+- Context Memories 知识存储与向量+关键词混合检索
+- evals 工作流：CSV/JSON 定义用例，exact 或 LLM 评分并对比运行结果
 
 ## 适用场景
 
-- 用任意 LLM 构建基于数据目录语义的检索与治理应用
-- 调用 Collate AI Studio 预构建 agent 做数据问答
-- 在 CI 中评测 AI Chat 回答与 SQL 的正确性并追踪上下文变更影响
+- 让 LLM agent 通过 MCP 工具查询和管理数据平台元数据
+- 用 CLI 评测 Collate AI Chat 对业务问题的回答质量
+- 在 CI 中运行 schema 变更的影响分析
+- 通过 n8n 自动分析数据质量故障并推送 Slack
 
 ## 场景标签
 
-`Agent 框架` `语义搜索` `模型评测` · 领域:Agent 开发
+`Agent 框架` `模型评测` `语义搜索` · 领域:Agent 开发
 
 ## 证据(README 行号)
 
 > L3: Bring AI to your metadata. The OpenMetadata AI SDK gives you programmatic access OpenMetadata and Collate through tw
 > L17: OpenMetadata exposes an MCP server at `/mcp` that turns your data management platform into a set of tools any LLM c
-> L23: - **Framework adapters** — First-class integration with LangChain and OpenAI function calling. Convert MCP tools wi
+> L34: With Collate, you get access to **AI Studio** — a platform for creating and managing AI agents that are purpose-bui
 
 ## 星数曲线
 
@@ -55,4 +56,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-10-30 · 置信度 high · 依据 README sha `2b7de5c20d64` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-27 · 置信度 high · 依据 README sha `c186786559d0` · [字段定义](../../DATASET.md)*

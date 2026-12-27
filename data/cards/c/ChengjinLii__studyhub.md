@@ -1,10 +1,10 @@
 # ChengjinLii/studyhub
 
-⭐ 18 · Python · MIT · 推送 2026-12-15 · [GitHub](https://github.com/ChengjinLii/studyhub) · [官网](https://study-hub.cn) · 组织维护 · 中文 README
+⭐ 18 · Python · MIT · 推送 2026-12-15 · [GitHub](https://github.com/ChengjinLii/studyhub) · [官网](https://study-hub.cn) · 个人维护 · 中文 README
 
-**高校知识共享与校园互助平台，附带 RAG Agent 与 AI 内容审核**
+**面向高校学生的资源共享、互助与 AI 问答平台**
 
-面向高校学生的知识共享平台，功能覆盖课程资料共享、学习经验沉淀、求购协作与校园集市。AI 部分：StudyHub Agent 提供本地知识库、RAG（BM25+向量召回+RRF+Rerank）与多步工具 Agent；Review-Jev 用 Qwen3Guard-Gen-0.6B 与 ShieldGemma 2-4B 双路模型做文字与图片投稿审核，含人工复核分支。后端 FastAPI，前端 Next.js，支持 Docker Compose 部署与 PWA 安装，MIT 许可（Review-Jev 为 Apache-2.0）。
+基于 FastAPI + Next.js 的校园知识共享与互助平台，覆盖资料共享、经验分享、求购协作与校园集市四类场景，提供 RESTful API 与 PWA 移动端安装。AI 部分包含两个组件：Agent 提供文档知识库、RAG 与多步工具调用（借鉴 WeKnora 设计，支持 PDF/OCR 解析、Parent-Child 分层索引、BM25/向量/RRF/Rerank 检索与引用核查）；Review-Jev 采用 Qwen3Guard 与 ShieldGemma 双路架构做文字与图片内容审核，结合规则融合与人工复核。生产用 MySQL/OSS/Redis，本地可用 SQLite，提供 Docker 开发环境与脚本。
 
 ## 筛选速览
 
@@ -20,27 +20,27 @@
 
 ## 能力要点
 
-- 资料共享/经验分享/求购协作/校园集市四类场景
-- Agent：PDF/OCR 解析、Parent-Child 分层索引、RAG 与多步工具调用、引用核查
-- Review-Jev：双模型内容审核，含置信度门槛与人工复核
-- Docker Compose 部署与 PWA 移动端安装
+- 独立 Agent 组件：文档解析、分层索引、RAG 与多步工具调用、引用核查
+- Review-Jev 内容审核：Qwen3Guard-Gen-0.6B 与 ShieldGemma 2-4B 双路分流，输出可解释结果
+- PWA 手机端安装，Service Worker 缓存版本化资源
+- 提供 RESTful API 与 MCP 接口说明，生产/预览/本地多套部署脚本
 
 ## 适用场景
 
-- 上传和获取课程资料、复习提纲与学习笔记
-- 发布求购需求或校内二手交易信息
-- 通过内置 Agent 基于本地文档进行问答
-- 对文字与图片投稿进行内容审核
+- 高校学生上传、浏览和获取课程资料与学习笔记
+- 在平台内进行二手交易与资源求购互助
+- 为校园文档搭建带引用核查的知识库问答
+- 对用户投稿的文字与图片进行自动化内容审核
 
 ## 场景标签
 
-`知识库管理` `RAG` · 领域:知识与检索
+`文档问答` `RAG` `文档解析` · 领域:知识与检索
 
 ## 证据(README 行号)
 
 > L20: StudyHub 连接学习资料、经验分享与校园互助，围绕高校学生的学习和生活需求，提供资源共享、求购协作与校园集市服务。
-> L38: |资料共享|上传、浏览与获取课程资料、复习提纲和学习笔记|
-> L155: **独立运行的文档知识库、RAG 与 Agent。**
+> L153: ## StudyHub Agent
+> L171: ## StudyHub Review-Jev
 
 ## 星数曲线
 
@@ -56,4 +56,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-10-29 · 置信度 high · 依据 README sha `92b41974bf53` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-27 · 置信度 high · 依据 README sha `3afebf8d1ed5` · [字段定义](../../DATASET.md)*

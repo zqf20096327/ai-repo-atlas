@@ -2,9 +2,9 @@
 
 ⭐ 16 · Python · NOASSERTION · 推送 2026-12-16 · [GitHub](https://github.com/salahasfan02/Jarvis--private-local-AI-assistant) · [官网](https://buymeacoffee.com/salahasfan) · 个人维护
 
-**macOS 本地 AI 助手：语音、视觉与自动化，全部本地运行**
+**macOS 本地私有 AI 助手：语音、视觉与系统自动化**
 
-面向 Mac 用户的本地 AI 助手应用：通过 Ollama 跑本地 LLM，支持唤醒词 + 离线 Whisper 语音识别、Kokoro TTS 语音回复、Apple Vision OCR 读屏、摄像头视觉、浏览器/App 自动化、智能灯控制、日程邮件 FaceTime 操作，以及文档 RAG、联网研究（带编号引用）与可组合的 agent/团队画布。所有数据不上传，无 API key。安装为 git clone 后运行 start.sh 自动装依赖，浏览器访问 localhost:5173；许可为非商用。
+面向 macOS 的本地 AI 助手，通过 Ollama 运行本地 LLM，全部计算在用户机器上完成，无需云服务或 API key。功能覆盖语音（离线 Whisper 识别、Kokoro TTS 合成）、视觉（Apple Vision OCR 读屏、摄像头）、Mac 自动化（Accessibility 控制应用、浏览器代理、智能家居、邮件/日历/FaceTime）、长期记忆与文档 RAG、可编排的 agent 团队画布，以及 Telegram 远程访问。启动脚本自动安装依赖，仅支持非商业用途。
 
 ## 筛选速览
 
@@ -20,26 +20,27 @@
 
 ## 能力要点
 
-- Ollama 本地模型驱动的语音（Whisper/Kokoro TTS）、视觉（OCR/摄像头）与 Mac 自动化
-- 可画布编排的 agent 与团队，支持团队嵌套导入
-- 文档 RAG（PDF/Word/Excel）与带编号引用的联网研究
-- Telegram 远程下发任务并回传文件
+- 通过 Ollama 运行本地模型，无云服务、无 API key
+- 离线 Whisper 语音识别与 Kokoro TTS 神经语音
+- 基于 macOS Accessibility 的应用控制与浏览器代理
+- 画布式 agent 团队编排与长期记忆、文档 RAG
 
 ## 适用场景
 
-- 用语音让 Mac 上的 AI 代我控制 App、查资料、管理日程邮件
-- 本地离线处理对话与文件，数据不出机器
-- 手机上通过 Telegram 远程指挥 Mac 完成任务
+- 在 Mac 上用语音对话完成日常事务且数据不出本机
+- 让 AI 代替操作应用、浏览器和智能家居设备
+- 把文件和回答通过 Telegram 发到手机
+- 搭建定时执行研究或写作任务的 agent 团队
 
 ## 场景标签
 
-`AI 助手` `语音 Agent` `GUI 自动化` · 领域:效率与自动化
+`AI 助手` `语音 Agent` `RAG` · 领域:对话与助手
 
 ## 证据(README 行号)
 
 > L7: Jarvis turns your MacBook into the AI assistant from the movies: talk to it, let it see your screen and camera, cont
 > L26: - **🔒 Totally private** — runs on local models via Ollama. No accounts, no API keys, no telemetry. Your conversatio
-> L27: - **🎙️ Voice-first** — say *"Jarvis…"* and it wakes up (with a chime), listens with **offline Whisper**, and replie
+> L124: - **Auto-routing agents** (research, coding, media, vision…)
 
 ## 星数曲线
 
@@ -55,4 +56,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-10-31 · 置信度 mid · 依据 README sha `b8a89de52ab1` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-27 · 置信度 mid · 依据 README sha `51a8d976bc8f` · [字段定义](../../DATASET.md)*

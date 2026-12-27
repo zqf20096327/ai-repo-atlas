@@ -2,9 +2,9 @@
 
 ⭐ 17 · JavaScript · AGPL-3.0 · 推送 2026-12-26 · [GitHub](https://github.com/Balanov/baiagent-director) · [官网](https://baiagent.ru/free/) · 个人维护
 
-**本地优先的 AI 商业顾问：调研带证据、生成可验证试点方案**
+**本地优先的 AI 商业顾问：把公司网站变成有出处的研究与试点计划**
 
-面向企业用户的 AI 商业顾问应用：输入公司网站后自动研究产品、价格、竞品与市场信号并附来源地址，区分事实与假设，输出因果假设链与含度量指标、预算公式和停止标准的试点计划。Windows 桌面版基于 Electron，支持本地文档（TXT/PDF/DOCX 等）对话，通过已有 Ollama 使用 Qwen 或下载 Qwen3-4B 本地模型（约 2.4GB，建议 8GB RAM）。明确声明自身是顾问而非自主执行者，不做 CRM 操作；代码采用 AGPL-3.0。
+面向企业的桌面顾问应用：输入公司网站后，研究其产品、价格、竞品、评论与市场信号并保留来源地址，将观察证据与假设/建议分离，生成包含负责人、时间、预算逻辑、可度量指标与停止条件的试点计划。Windows 应用支持本地 TXT/Markdown/CSV/JSON/PDF/DOCX 文档，使用已有本地 Ollama 安装或可下载的 Qwen3-4B 模型，无需云端 API key；需联网做市场研究。界面支持六种语言（含 RTL）。安装包未经 Authenticode 签名。
 
 ## 筛选速览
 
@@ -20,25 +20,26 @@
 
 ## 能力要点
 
-- 基于公司网站的自动化调研，结果附带来源地址
-- 因果假设链：观察→机制→行动→验证方式
-- 试点方案含度量、预算公式与停止标准
-- 本地运行 Qwen（经 Ollama 或下载 Qwen3-4B），无需云端 API key
+- 从公司网站出发的研究流程，证据与假设分离并保留来源地址
+- 试点计划含负责人、时间、预算、度量指标与停止条件
+- 本地运行：Ollama 或可下载 Qwen3-4B（约 2.4 GB），无云端 key
+- 六种界面语言（俄/英/西/中/印地/阿拉伯，含 RTL）
 
 ## 适用场景
 
-- 我想让 AI 帮我调研公司业务并给出可验证的改进方案
-- 在本地离线用 Qwen 模型与自己的文档对话
-- 制定带指标和边界的业务试点计划
+- 为公司网站生成有出处的研究与可衡量的试点方案
+- 断网时基于已保存资料与本地文档继续对话分析
+- 替代销售话术页，给出可自行实施的路径说明
 
 ## 场景标签
 
-`文档问答` `网页抓取` · 领域:效率与自动化
+`文档问答` `科研工具` · 领域:知识与检索
 
 ## 证据(README 行号)
 
-> L5: Укажите сайт компании. Советник исследует открытые страницы и внешние упоминания, отделяет факты от гипотез, показыв
-> L24: - Qwen через существующую локальную Ollama или загружаемая модель Qwen3-4B — без обязательного облачного API-ключа.
+> L2:  A free AI advisor that turns a company website, market evidence and local business documents into sourced hypothese
+> L5: BAIagent first investigates what the company sells, customer feedback, competitors and market signals. It then helps
+> L29: - Uses an existing local Ollama installation or the downloadable Qwen3-4B model.
 
 ## 星数曲线
 
@@ -54,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-10-31 · 置信度 high · 依据 README sha `e9466392073c` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-27 · 置信度 high · 依据 README sha `711498e32758` · [字段定义](../../DATASET.md)*

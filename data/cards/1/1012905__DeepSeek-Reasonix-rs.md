@@ -2,35 +2,34 @@
 
 ⭐ 18 · Rust · GPL-3.0 · 推送 2026-12-26 · [GitHub](https://github.com/1012905/DeepSeek-Reasonix-rs) · [官网](https://1012905.github.io/DeepSeek-Reasonix-rs/) · 个人维护 · 中文 README
 
-**本地运行的 AI 编码代理，提供桌面、CLI、网页与编辑器四种入口**
+**开源 AI 编程 agent：读项目、改文件、跑命令与测试**
 
-以 Go 编写核心、Rust+Vue+Tauri 作为桌面外壳的开源 AI 编码助手，是上游 Reasonix 的重写延续。程序本地运行，模型由用户自行配置（内置 DeepSeek 预设，任何 OpenAI 兼容端点一条配置即可接入）。它读取项目代码、编辑文件、运行命令与测试，支持权限分级、计划模式与按会话轮次回滚被编辑文件的变更。同一引擎提供桌面应用 Studio、终端 TUI、本机网页界面与 VS Code/ACP 编辑器接入四种使用方式；通过 MCP 与 Extension Protocol 支持插件。上游 1.x 经 npm/Homebrew 分发，2.x 目前以 release 归档与源码构建提供。
+用 Rust + Vue + Tauri 重写的 Reasonix，是一个本地运行的 AI 编程助手：用户用自然语言描述任务，程序读取代码、编辑文件并运行命令与测试，每步可按权限级别询问或自主执行，被编辑的文件可按会话轮次回滚（不覆盖 git 历史）。模型由用户自配：内置 DeepSeek 预设，任意 OpenAI 兼容端点填一个配置项即可，模型费用直接付给提供商。提供桌面应用（Studio）、终端/TUI、浏览器界面和 ACP 主机四种使用方式；插件经 MCP 与 Extension Protocol v2 扩展，也可作为 DeepSeek Harness 的子 agent。
 
 ## 筛选速览
 
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-native` | 本体是模型或模型工具 |
-| 许可风险 | `permissive` | GPL-3.0 |
+| 许可风险 | `viral` | GPL-3.0 |
 | 部署形态 | `desktop` | 安装包/桌面程序 |
 | 模型依赖 | locked-api |  |
 | 硬件要求 | — | 无带数字的原话,不猜 |
 | 安装摩擦 | `low` | 无编译、无系统依赖或容器化 |
-| 成熟度 | — | 结构信号不足 |
+| 成熟度 | `idea` | |
 
 ## 能力要点
 
-- 读取代码、编辑文件、运行命令与测试，带权限分级与 plan 模式
-- 按会话轮次回滚其编辑工具改动的文件
-- DeepSeek 内置预设，OpenAI 兼容端点为一条配置项
-- MCP 服务器与 Extension Protocol 插件扩展工具与 UI
+- 桌面/终端/浏览器/ACP 四种形态共用同一本地引擎
+- 逐调用权限级别与计划模式，禁止规则始终生效
+- 文件级回滚：编辑前自动保存，不触及 git 历史
+- DeepSeek 预设 + OpenAI 兼容端点配置接入，MCP 插件扩展
 
 ## 适用场景
 
-- 在终端里用自然语言描述任务让代理改代码、跑测试
-- 在 VS Code 或支持 ACP 的编辑器中接入本地编码代理
-- 在脚本中通过 reasonix run 执行编码任务
-- 自托管网页界面在本机浏览器中使用
+- 让 agent 在项目里按计划模式执行重构并逐步确认
+- 通过 ACP 把 Reasonix 接入编辑器或 DeepSeek Harness 作为子 agent
+- 需要本地运行、自带模型的编码助手以直接向模型提供商付费
 
 ## 场景标签
 
@@ -38,9 +37,9 @@
 
 ## 证据(README 行号)
 
-> L19:  An open-source coding agent for your terminal, desktop, browser and editor.
-> L25: Reasonix is an open-source AI coding assistant. The program runs on your computer; the AI model is a service you co
-> L31: - **Read, edit, run.** It reads code, edits files and runs tests and commands, all inside your project folder.
+> L18:  Open source · GPLv3 · runs on your computer, model
+> L32: Reasonix is an open-source AI coding assistant. The program runs on your computer; the AI model is a service you co
+> L107: - **Multi-model & composable.** DeepSeek ships as a preset; any
 
 ## 星数曲线
 
@@ -56,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-11-20 · 置信度 high · 依据 README sha `8f3a8071ccb1` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-27 · 置信度 mid · 依据 README sha `7ce149ac1c3c` · [字段定义](../../DATASET.md)*

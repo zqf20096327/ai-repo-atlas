@@ -2,9 +2,9 @@
 
 ⭐ 18 · Python · MIT · 推送 2026-12-25 · [GitHub](https://github.com/Skismail57/UPI_Fraud_Detection_Using_Machine_Learning) · 个人维护
 
-**面向 UPI 支付网络的机器学习欺诈交易检测系统**
+**面向 UPI 支付的实时欺诈风险评分与分析师控制台**
 
-用机器学习与深度学习检测 UPI 支付网络中欺诈交易的系统：实时交易监控、多模型集成检测（scikit-learn/XGBoost/LightGBM、PyTorch 与图神经网络）、可解释 AI 标记原因、交互式仪表盘可视化，并通过 FastAPI 提供 API 层便于接入支付系统。架构包含数据接入、特征工程、模型集成、决策引擎、API 与仪表盘六层，支持 Docker/Kubernetes 部署与 Prometheus/Grafana 监控集成。以 Python 源码仓库形式提供，克隆后 pip 安装依赖运行。
+实时风险引擎：在每笔 UPI 支付完成前生成 0–100 风险分并映射为放行/警告/二次验证/冻结/拦截五级动作，且生成可读的决策理由。检测层组合监督模型（LightGBM/逻辑回归）、无监督异常检测（Isolation Forest）、网络图信号与规则层，用 SHAP 解释单笔交易。含分析师控制台（Next.js）与 FastAPI 后端，提供案例管理、漂移监控、欺诈场景生成器。训练与演示均基于合成数据，README 明确列出该限制。
 
 ## 筛选速览
 
@@ -12,7 +12,7 @@
 |---|---|---|
 | AI 角色 | `ai-native` | 本体是模型或模型工具 |
 | 许可风险 | `permissive` | MIT |
-| 部署形态 | `library` | 以包/库形式分发 |
+| 部署形态 | `self-host` | docker 或自建部署 |
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |
 | 安装摩擦 | `low` | 无编译、无系统依赖或容器化 |
@@ -20,16 +20,16 @@
 
 ## 能力要点
 
-- 多模型集成检测（XGBoost/LightGBM/PyTorch/图神经网络）
-- 实时交易监控与欺诈模式仪表盘可视化
-- FastAPI 接口便于与支付系统集成
-- 可解释 AI 输出交易被标记的原因
+- LightGBM/异常检测/图信号/规则层四路加权合成风险分（0.60/0.15/0.15/0.10）
+- SHAP TreeExplainer 生成逐笔交易解释
+- 保留未见欺诈类型（qr_scam）做 held-out 召回评测
+- 支持 SQLite 默认存储，经环境变量切换 Kafka/PostgreSQL
 
 ## 适用场景
 
-- 支付平台对 UPI 交易做实时欺诈识别
-- 分析欺诈模式与系统检测表现
-- 通过 API 将欺诈判定嵌入现有支付流程
+- 在合成/模拟流上学习实时支付风控系统设计
+- 分析可疑交易并在控制台管理告警与案例
+- 演练 SIM-swap、 QR 诈骗、骡马账户等欺诈场景
 
 ## 场景标签
 
@@ -37,8 +37,9 @@
 
 ## 证据(README 行号)
 
-> L5: A comprehensive machine learning-based system for detecting fraudulent transactions in UPI (Unified Payments Interfa
-> L14: - **Multi-model Ensemble Detection**: Combines multiple ML models for higher accuracy
+> L5: **A real-time risk engine that scores every UPI payment *before the money moves*, then approves, warns, steps up, ho
+> L18: 2. combines a **supervised model**, an **unsupervised anomaly detector**, **network/graph** signals and a **transpa
+> L47: - **Real-time risk scoring** — a 0–100 score and an action for every payment.
 
 ## 星数曲线
 
@@ -54,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-10-29 · 置信度 mid · 依据 README sha `72c0eaa678a6` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-27 · 置信度 high · 依据 README sha `59bbf7046651` · [字段定义](../../DATASET.md)*

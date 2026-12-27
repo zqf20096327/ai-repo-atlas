@@ -2,9 +2,9 @@
 
 ⭐ 17 · Python · MIT · 推送 2026-12-21 · [GitHub](https://github.com/dithiothreitol/jdg-ksiegowy) · 个人维护
 
-**面向波兰个体户（JDG）的开源 AI 记账助手**
+**波兰个体经营者的自托管 AI 会计助手：开票、KSeF、JPK、ZUS**
 
-自托管的聊天式记账助手，覆盖波兰个体户月度流程：开具 FA(3) 发票并提交 KSeF 2.0、费用登记与 OCR 识别（本地 Pixtral 12B，Claude Haiku 4.5 兜底）、生成 JPK_V7M/JPK_EWP/ZUS DRA/PIT-28 并通过 MF Gateway REST 提交、银行 CSV 对账、税款计算器与截止日期面板。通过 OpenClaw 网关接入 WhatsApp/Telegram/Slack，模型可换（默认 Ollama 本地运行）。LLM 只做意图识别与文档理解，税务计算全部由 Decimal 确定性 Python 完成；180 个 pytest 测试通过，KSeF/MF Gateway 沙箱已端到端验证。cron 提醒与推送告警尚未接线。
+面向波兰个体经营（JDG）的自托管会计助手，覆盖发票生成与 KSeF 2.0 提交、费用登记与 OCR、JPK_V7M/JPK_EWP 生成与税务总局网关提交、ZUS 缴费与 PIT-28。通过 OpenClaw 网关接入 WhatsApp/Telegram/Slack 对话，本地默认使用 Ollama（qwen3.5、pixtral:12b），可选 Claude API 回退。所有税务计算用 Decimal 确定性代码完成，LLM 仅负责意图识别与文档字段抽取；不可逆操作采用两阶段人工确认。部分功能（cron 提醒、推送告警）仅有文档未接线。
 
 ## 筛选速览
 
@@ -12,35 +12,34 @@
 |---|---|---|
 | AI 角色 | `ai-native` | 本体是模型或模型工具 |
 | 许可风险 | `permissive` | MIT |
-| 部署形态 | `library` | 以包/库形式分发 |
+| 部署形态 | `None` |  |
 | 模型依赖 | local-ok | 支持本地模型 |
 | 硬件要求 | — | 无带数字的原话,不猜 |
 | 安装摩擦 | `low` | 无编译、无系统依赖或容器化 |
-| 成熟度 | `idea` | |
+| 成熟度 | — | 结构信号不足 |
 
 ## 能力要点
 
-- FA(3) 发票生成与 KSeF 2.0 在线会话提交（含 UPO 回执）
-- JPK_V7M/EWP、ZUS DRA、PIT-28 生成与 MF Gateway REST 直投
-- LLM 仅做意图识别与 OCR，税务数字全部 Decimal 确定性计算
-- OCR 用本地 Pixtral 12B（CPU 可跑），Claude Haiku 4.5 作兜底
+- 发票生成 FA(3) XML 并支持 KSeF 在线会话提交与 UPO 获取（TEST 沙箱验证）
+- 本地视觉模型 OCR 采购发票，配合 NIP 校验等确定性检查拦截错误读取
+- 34 个工具的 MCP 服务器，同一插件可在 OpenClaw/Claude Code/Codex 使用
+- 不可逆命令两阶段确认，模型无法代替用户批准
 
 ## 适用场景
 
-- 在 Telegram/WhatsApp 里用波兰语开票并自动提交 KSeF
-- 自托管替代付费记账 SaaS，数据留在自己服务器
-- 扫描采购发票 PDF 自动入费用登记并抵扣进项 VAT
-- 按月生成并提交 JPK_V7M、ZUS DRA 等申报文件
+- 用自然语言开具发票并上传 KSeF
+- 扫描采购发票自动入账并抵扣进项 VAT
+- 按月计算 ryczalt、ZUS 与 VAT 并生成 JPK 申报文件
 
 ## 场景标签
 
-`聊天机器人` `OCR` · 领域:对话与助手
+`OCR` · 领域:感知与多模态
 
 ## 证据(README 行号)
 
+> L3:  Open-source AI accounting assistant for Polish sole proprietorships (JDG)
 > L37: **JDG Ksiegowy replaces the core of that workflow** &mdash; self-hosted, AI-first, chat-native, on Ollama (free) or
-> L62: - **OCR faktur zakupu** &mdash; multimodal Pixtral 12B lokalnie (CPU inference) + Claude Haiku 4.5 fallback
-> L197: Two-tier architecture:
+> L231: JDG Ksiegowy is **model-agnostic**. The AI handles natural-language intent and document understanding; all tax mat
 
 ## 星数曲线
 
@@ -56,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-11-02 · 置信度 high · 依据 README sha `79b9303f559c` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-27 · 置信度 high · 依据 README sha `6f9298040bec` · [字段定义](../../DATASET.md)*

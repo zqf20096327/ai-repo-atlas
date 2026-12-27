@@ -2,9 +2,9 @@
 
 ⭐ 17 · Python · MIT · 推送 2026-12-21 · [GitHub](https://github.com/tinqiao-oss/clawtouch-mcp) · [官网](https://clawtouch.cn) · 组织维护 · 中文 README
 
-**把 USB HID 键鼠开发板暴露为 MCP 工具的 Python 服务器**
+**给 AI agent 提供真实键鼠控制的 MCP 服务器**
 
-一个通过 stdio JSON-RPC 说 Model Context Protocol 的独立 Python 进程，向任意 MCP 兼容客户端（Claude Desktop、Cursor、Cline 等）暴露 16 个工具（hid.click/type/scroll、按键组合、可选 hid.screenshot 等）。底层经 USB-CDC 串口与运行 ClawTouch 固件的 Raspberry Pi Pico 2 通信，由开发板向目标系统发出真实 USB HID 报文，目标机输入侧无需驱动或代理进程。内置坐标钳制、4096 字符输入上限、限速等防护，hid.type 仅支持 ASCII 文本，截图默认关闭。需要配套 Pico 2 硬件。
+运行在目标计算机上的 MCP 服务器，将接入的 USB-HID 硬件板（Raspberry Pi Pico 2 或 ESP32-S3）的鼠标键盘操作封装为 MCP 工具，任意 MCP 客户端（Claude Desktop、Cursor、Cline 等）通过 stdio JSON-RPC 调用后，经 USB 串口转发到板卡，由板卡发出标准 USB HID 报告。默认 17 个工具，`--allow-screenshot` 后 19 个。本地运行，无账号、无 API key、无网络调用；不含 LLM 与 agent loop。支持 `--mock` 无板模式，中文输入依赖剪贴板粘贴（Windows）。
 
 ## 筛选速览
 
@@ -20,17 +20,16 @@
 
 ## 能力要点
 
-- 把 MCP 工具调用转发为真实 USB HID 报文（经 Raspberry Pi Pico 2）
-- 16 个工具：14 个 HID + 2 个设备工具，截图需显式 --allow-screenshot 开启
-- 目标机输入侧无需驱动或输入代理，Pico 被识别为标准 USB HID 设备
-- 运行时安全限制：坐标钳制、4096 字符上限、限速（默认 20 ops/秒）
+- 将真实 USB 键鼠输入封装为 17-19 个 MCP 工具（hid.click/hid.type 等）
+- 本地运行：无账号、无 API key、服务器不做网络调用
+- 系统识别为物理鼠标键盘，无需输入驱动
+- 提供 --mock 模式与 hid.release_all 紧急释放、批量调用
 
 ## 适用场景
 
-- 让 AI agent 操作无法安装输入驱动的自助终端或受限机器
-- 验证软件对外部真实 HID 输入的兼容性
-- 构建 agent 驱动测试机的自动化测试台架
-- 辅助用户通过 agent 以 HID 命令操作自己的电脑
+- 让 agent 控制信息亭或锁定机器上的真实键鼠
+- 无障碍辅助操作电脑
+- 兼容性测试与测试机台的自动化输入
 
 ## 场景标签
 
@@ -38,9 +37,8 @@
 
 ## 证据(README 行号)
 
-> L22: A standalone Python process that speaks **Model Context Protocol** (MCP) over
-> L24: `hid.scroll`, key combos, `hid.screenshot` — to whatever AI agent you already
-> L27: turnkey ClawTouch box) and translates each tool call into a real USB HID report.
+> L18: `clawtouch-mcp` runs on the computer you want to control and offers mouse and
+> L26: - **Just the hands.** No LLM and no agent loop. Your agent reads the screen and
 
 ## 星数曲线
 
@@ -56,4 +54,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-10-31 · 置信度 high · 依据 README sha `434d26131565` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-27 · 置信度 high · 依据 README sha `6ba950bf87a1` · [字段定义](../../DATASET.md)*

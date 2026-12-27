@@ -2,9 +2,9 @@
 
 ⭐ 18 · Python · MIT · 推送 2026-12-25 · [GitHub](https://github.com/AryamanSi17/synthetic-consumer-research) · [官网](https://synthetic.aryaman.club) · 个人维护
 
-**面向产品人的 LLM 合成消费者调研 Agent Skill（SSR 评分）**
+**让 Agent 用 LLM 人设模拟消费者问卷并给出 SSR 购买意愿评分**
 
-以 SKILL.md 形式分发的 Agent Skill，可在 Claude Code、Codex、Cursor、Antigravity、Gemini CLI 及终端中运行合成消费者调研：生成带人口属性的 persona，逐个采集自由文本回答，再用 Semantic Similarity Rating（arXiv 2510.08338）把回答映射为 1–5 购买意愿概率分布，输出均分、top-2-box、分组结果与报告。嵌入可用 OpenAI text-embedding-3-small 或本地 sentence-transformers；README 提醒验证范围窄、仅作初筛。
+一个以 SKILL.md 形式分发的 Agent Skill，配合 Python 脚本（simulate.py/ssr.py/compare.py/interview.py）运行：为产品概念生成带人口属性的合成消费者人设，逐人调用 LLM 收集自由文本回答，再通过 Semantic Similarity Rating（对回答与各评级参考句做余弦相似度并归一化）输出 1-5 购买意愿分布、top-2-box 占比与分组报告。安装到 Claude Code、Codex、Cursor、Google Antigravity、Gemini CLI 等 skills 文件夹，也可在终端独立运行；另有托管网页版。方法来自 arXiv 2510.08338 论文。
 
 ## 筛选速览
 
@@ -20,16 +20,17 @@
 
 ## 能力要点
 
-- SSR 评分：自由文本→嵌入→与参考句余弦相似度→1–5 概率分布
-- 每个 persona 独立 LLM 调用，避免回答互相复制
-- 可选脚本支持多方案对比与把反对意见转为访谈问题
-- 支持 --human 参数与真实调研结果对齐校验
+- SSR 评分：余弦相似度映射到 1-5 评级概率分布，并平均六组参考句
+- 每个 persona 独立 LLM 调用，支持 --dry-run 估算规模、失败重试与假模型演示
+- 可选扩展：文案措辞对比（compare.py）与把反对意见转成访谈问题（interview.py）
+- 嵌入后端可选 OpenAI text-embedding-3-small 或本地 sentence-transformers（BAAI/bge-small-en-v1.5）
 
 ## 适用场景
 
-- 在投入真实调研前测试产品概念与定价
-- 对比落地页文案或两个产品版本哪个更能打动消费者
-- 把合成调研中的强反对意见整理成真实用户访谈问题
+- 产品概念测试：花钱做真实调研前先在 100 个合成消费者上验证想法
+- 定价与文案检查：比较不同措辞或版本的购买意愿差异
+- 广告/落地页文案的效果预估
+- 将模拟回答中的主要反对意见转成真实客户访谈提纲
 
 ## 场景标签
 
@@ -38,8 +39,8 @@
 ## 证据(README 行号)
 
 > L5: **Test a product idea on 100 simulated customers in a few minutes.** This is an open Agent Skill (`SKILL.md`) that w
-> L35: 3. **Scores every answer with SSR.** Each answer becomes a probability for each rating from 1 to 5, not a single gu
-> L55: SSR lets the model answer like a person ("I like it, but $29 is a lot for me right now"). It then measures how clos
+> L49: 1. **Creates synthetic consumers:** personas with realistic ages, incomes, jobs and locations for your target marke
+> L51: 3. **Scores every answer with SSR.** Each answer becomes a probability for each rating from 1 to 5, not a single gu
 
 ## 星数曲线
 
@@ -55,4 +56,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-11-24 · 置信度 mid · 依据 README sha `0bea6a3f2278` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-27 · 置信度 mid · 依据 README sha `fd308c43689a` · [字段定义](../../DATASET.md)*

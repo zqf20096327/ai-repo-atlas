@@ -2,9 +2,9 @@
 
 ⭐ 17 · JavaScript · 推送 2026-12-26 · [GitHub](https://github.com/nay-cat/ChromeChat) · [官网](https://nay-cat.github.io/ChromeChat/) · 个人维护
 
-**浏览器内离线聊天 PWA：调用 Chrome 内置 Gemini Nano，无需服务器或 API key**
+**在 Chrome 内本地运行 Gemini Nano 的离线 PWA 聊天应用**
 
-以 PWA 形式运行的聊天应用，通过 Chrome 的 Prompt API 调用浏览器内置的 Gemini Nano 模型（Edge 下自动适配其内置 Phi-4），首次联网下载约 4GB 模型后可完全离线使用。数据全部存于本地：LocalStorage 保存聊天记录（上限 5MB，满时自动删除最旧记录），IndexedDB 存储文件附件，支持图片/PDF/文本附件、聊天导入导出、Markdown 渲染与系统提示词自定义。要求 Chrome 148+ 并手动开启实验性 flag。
+基于 Chrome 内置模型与 Prompt API 的网页聊天应用，无需服务器与 API key，下载约 4 GB 模型后可完全离线运行。支持附加图片、PDF、文本与代码（每条消息最多 5 个文件），聊天可导出为 .crchat 并重新导入，设置可修改名称、系统提示词与采样创造性（samplingMode）。站点注册于 Google 与 Microsoft 的 origin trials，用于试用 Prompt API 新特性。数据保留在浏览器本地存储，空间不足时删除最旧聊天；不支持手机端。
 
 ## 筛选速览
 
@@ -14,22 +14,22 @@
 | 许可风险 | `none` | — |
 | 部署形态 | `None` |  |
 | 模型依赖 | — | README 未给出锁定关系 |
-| 硬件要求 | — | 无带数字的原话,不猜 |
+| 硬件要求 | `gpu-8g` | |
 | 安装摩擦 | `low` | 无编译、无系统依赖或容器化 |
 | 成熟度 | — | 结构信号不足 |
 
 ## 能力要点
 
-- 通过 Chrome Prompt API 使用内置 Gemini Nano，Edge 下自动适配 Phi-4
-- 模型下载后完全离线运行，无服务器、无 API key
-- 聊天记录与附件均存本地（LocalStorage/IndexedDB），附件可打包进 .crchat 导出文件
-- 支持文件附件、Markdown 语法高亮、自定义系统提示词
+- 浏览器内置模型本地推理，无需服务器与 API key，离线可用
+- 每条消息可附加最多 5 个文件（图片/PDF/文本/代码）
+- 聊天导出/导入为 .crchat 格式
+- 通过 origin trials 试用 Prompt API 新特性（samplingMode 等）
 
 ## 适用场景
 
-- 在没有网络的设备上使用本地模型聊天
-- 不希望聊天数据上传服务器的本地对话
-- 在浏览器中体验 Chrome 内置 AI 模型的能力
+- 不想把对话数据发到在线服务器的本地聊天
+- 在无网络环境下与浏览器内置模型对话
+- 试用 Chrome/Edge Prompt API 的最新能力
 
 ## 场景标签
 
@@ -37,8 +37,8 @@
 
 ## 证据(README 行号)
 
-> L3: Offline PWA chat powered by Chrome's built-in Gemini Nano (Prompt API) and Microsoft Edge's Phi-4. No server, no API
-> L17: - Runs fully **offline** after the model is downloaded (~4 GB, one-time)
+> L3: Chat with the AI model that comes inside your browser. No server, no API key, and it works offline.
+> L21: - **Chrome 148** or newer, with Gemini Nano. Nothing to enable. Needs 22 GB free, and more than 4 GB of VRAM or 16 
 
 ## 星数曲线
 
@@ -54,4 +54,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-10-30 · 置信度 high · 依据 README sha `fcbab5846c8e` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-27 · 置信度 high · 依据 README sha `f7240b0533f0` · [字段定义](../../DATASET.md)*

@@ -1,10 +1,10 @@
 # zhao62/Adaptively-Parametric-ReLU
 
-⭐ 16 · Python · 推送 2026-12-08 · [GitHub](https://github.com/zhao62/Adaptively-Parametric-ReLU) · [官网](https://zhao62.github.io/Adaptively-Parametric-ReLU/) · 个人维护 · 中文 README
+⭐ 16 · Python · 推送 2026-12-08 · [GitHub](https://github.com/zhao62/Adaptively-Parametric-ReLU) · [官网](https://zhao62.github.io/Adaptively-Parametric-ReLU/) · 组织维护 · 中文 README
 
-** ResNet-APReLU 故障诊断论文的官方代码与免费全文**
+**故障诊断论文 ResNet-APReLU 的官方实现：给研究者复现**
 
-IEEE TIE 2021 论文的官方实现仓库：APReLU 是一种动态激活函数，通过正负双分支全局平均池化与子网络估计样本级、通道级负斜率，替换残差块中的标准 ReLU。提供两个脚本：Keras/TensorFlow 版在 CIFAR-10 上做图像分类，TFLearn 版对应振动信号故障诊断。README 附作者手稿免费 PDF、方法图解、PHM 2009 数据集实验要点与引用信息；未给出安装与运行步骤。
+论文《Deep Residual Networks with Adaptively Parametric Rectifier Linear Units for Fault Diagnosis》（IEEE TIE 2021）的官方代码与作者手稿。提供 APReLU 动态激活函数模块：对每个输入样本经双分支上下文提取与子网络估计逐通道负斜率，直接替换残差块中的标准 ReLU。附 CIFAR-10 图像分类与 TFLearn 两个脚本实现，面向 PHM/故障诊断研究者。README 未给出安装与运行说明，仅提供 PDF 下载、方法图示、关键结论、引用条目与联系方式。
 
 ## 筛选速览
 
@@ -20,26 +20,25 @@ IEEE TIE 2021 论文的官方实现仓库：APReLU 是一种动态激活函数�
 
 ## 能力要点
 
-- APReLU 按输入样本自适应学习通道级负斜率（α∈(0,1)）
-- 提供 Keras（CIFAR-10）与 TFLearn 两个实现脚本
-- drop-in 替换残差块中的标准 ReLU，保持张量维度不变
-- 附作者手稿免费 PDF 与 BibTeX 引用信息
+- APReLU 逐通道自适应负斜率的 Keras/TFLearn 实现
+- Drop-in 模块可直接替换残差块内标准 ReLU
+- 提供论文免费作者手稿 PDF 与引用 BibTeX
 
 ## 适用场景
 
-- 变转速变载荷下的振动信号故障诊断研究
-- 在图像分类/时序任务中实验自适应激活函数
-- 复现论文实验或作为 PHM 研究的代码参考
+- 复现变转速变载荷下振动信号故障诊断实验
+- 在自己的残差网络中接入 APReLU 激活模块
+- 在 CIFAR-10 上验证 APReLU 用于图像分类
 
 ## 场景标签
 
- · 领域:工业智能/PHM 故障诊断
+`科研工具` · 领域:学习与行业
 
 ## 证据(README 行号)
 
-> L20: The **Adaptively Parametric ReLU (APReLU)** is a dynamic activation function that performs signal-dependent nonline
-> L22: * `ResNet_APReLU_Keras_Cifar10.py`: TensorFlow / Keras implementation of ResNet-APReLU applied to image classificat
-> L31: In deep learning-based **Prognostics and Health Management (PHM)**, vibration signals collected under the same heal
+> L19: ## 💻 Code Implementation
+> L23: * `ResNet_APReLU_Keras_Cifar10.py`: TensorFlow / Keras implementation of ResNet-APReLU applied to image classificat
+> L45: 2. **Input-Dependent Slope Estimation (`α`):** The concatenated descriptors pass through an embedded sub-network (`
 
 ## 星数曲线
 
@@ -55,4 +54,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-11-29 · 置信度 high · 依据 README sha `5c23cbb125fa` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-27 · 置信度 high · 依据 README sha `7506f0f1c2de` · [字段定义](../../DATASET.md)*

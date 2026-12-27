@@ -2,9 +2,9 @@
 
 ⭐ 17 · TypeScript · AGPL-3.0 · 推送 2026-12-26 · [GitHub](https://github.com/Renanuya/buymeatokens-oss) · [官网](https://buymeatokens.com) · 个人维护
 
-**让开源开发者接受 AI token 赞助的自建筹资页面**
+**面向开发者的开源赞助页面：读者为项目的 AI 工具开销出资**
 
-面向开源开发者的赞助平台：创作者用 GitHub 登录认领个人页面，支持者购买"token 捆绑包"，款项直接进入创作者自己的 Stripe、PayPal 或 Base 链上的 USDC 钱包，平台不经手资金也不抽成。关键机制包括 AES-256-GCM 加密存储的受限 Stripe 密钥、PayPal IPN 验证、链上 Transfer 日志核验、README SVG 徽章。可选 AI 功能基于 Gemini 或 Groq 免费额度从 README 草拟项目描述，设每日上限。要求 Node.js 26 与 Docker 运行本地 Postgres。
+开源的赞助支持页（Buy Me a Coffee/Ko-fi 类）：开发者用 GitHub 登录认领个人页面，绑定自己的 Stripe 或 PayPal 账户，赞助金额以 AI token 计价（1M token = $1），但实际到账为资金。平台不经手款项、抽成 0%，支付服务商费用自理；USDC on Base 通道内置但当前未启用。技术栈为 Next.js，本地运行需 Node.js 26 与 Docker，支持通过 README 徽章引流到赞助页。
 
 ## 筛选速览
 
@@ -16,29 +16,29 @@
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |
 | 安装摩擦 | `low` | 无编译、无系统依赖或容器化 |
-| 成熟度 | `idea` | |
+| 成熟度 | — | 结构信号不足 |
 
 ## 能力要点
 
-- 支付直达创作者自己的 Stripe/PayPal/USDC 钱包，平台不抽成
-- Stripe 受限密钥 AES-256-GCM 加密存储，无需 webhooks
-- 三种支付通道：Stripe、PayPal IPN、Base 链上 USDC（实验性）
-- 可选 AI 描述草拟（Gemini/Groq 免费额度，按创作者与每日限额）
+- GitHub 登录认领 buymeatokens.com/<username> 个人赞助页
+- 绑定开发者自有 Stripe/PayPal 账户，平台 0% 抽成、不经手资金
+- 金额以 AI token 计价（1M for $1）
+- README 徽章可嵌入项目引流
 
 ## 适用场景
 
-- 为开源项目接受社区对 AI 用量的赞助
-- 在项目 README 挂徽章展示筹集进度
-- 自托管一个不抽成的赞助页面平台
+- 为项目背后的 AI 工具开销开设赞助页面
+- 在项目 README 中嵌入徽章引导读者赞助
+- 通过自有支付账户直接接收赞助款项
 
 ## 场景标签
 
-`AI 写作` · 领域:内容生成
+ · 领域:开发者工具/赞助与变现
 
 ## 证据(README 行号)
 
-> L7: Open source developers get a page where supporters fund the AI tokens behind their projects.
-> L29: |**Write with AI**|Optional: drafts the project description from the repository's README (Gemini or Groq free tiers
+> L5: An open-source support page where people help pay for the AI tools behind a developer's project.
+> L18: counted in AI tokens, 1M for $1. What arrives is money, not credits at an AI provider.
 
 ## 星数曲线
 
@@ -54,4 +54,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-11-27 · 置信度 high · 依据 README sha `8200b62e4502` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-27 · 置信度 high · 依据 README sha `13fb93ee34a0` · [字段定义](../../DATASET.md)*

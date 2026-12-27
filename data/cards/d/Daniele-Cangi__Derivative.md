@@ -2,9 +2,9 @@
 
 ⭐ 18 · Python · MIT · 推送 2026-12-15 · [GitHub](https://github.com/Daniele-Cangi/Derivative) · 个人维护
 
-**从自然语言需求生成 Python 软件并独立验证后打包的工具**
+**从自然语言需求生成 Python 软件并经独立验证后才打包的开发工具**
 
-Derivative（底层推理基座）与 Forge（软件构建流水线）两层组成：输入自然语言需求，编译为结构化契约，生成 Python 实现（CLI/REST/数据管道/库），在无网络、只读根文件系统的 Docker 沙箱中执行，经独立校验（语法/运行、契约、对抗检查）后才打包；未通过则 fail-closed 为 validation_failed，约束矛盾时输出不可行性证明证书。面向开发者，需 Python 3.11 与 Docker，支持确定性模式（无 API key）与 OpenAI 混合模式。当前明确不覆盖已有仓库编辑、其他语言与前端。README 附带冻结盲测基准记录（V11 外部验证 0/6）。
+Derivative 是由 Forge 管道驱动的软件生成系统：将自然语言需求编译为结构化契约与类型化义务，生成 Python 候选实现，在无网络、只读根文件系统的 Docker 沙箱中独立执行验证，验证通过（verified）才允许打包，失败则标记 validation_failed，约束矛盾时输出不可行性证明。支持 CLI、REST 服务、数据管道与库四类产物，提供 OpenAI 模型回退的确定性能力配置，运行结果分为三种构建结局并记录类型化证据。限制：不支持既有仓库编辑、其他语言、前端生成与任意软件的形式化验证。
 
 ## 筛选速览
 
@@ -16,20 +16,20 @@ Derivative（底层推理基座）与 Forge（软件构建流水线）两层组�
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |
 | 安装摩擦 | `low` | 无编译、无系统依赖或容器化 |
-| 成熟度 | — | 结构信号不足 |
+| 成熟度 | `idea` | |
 
 ## 能力要点
 
-- 需求→契约→实现→沙箱执行→独立验证→打包的 fail-closed 流水线
-- verified/validation_failed/infeasible_proven 三种构建终态
-- 12 种可选能力安装配置（SymPy/Z3/pgmpy/Qiskit 等推理运行时）
-- 每次运行输出类型化证据工件（build_spec、验证结果、修复计数）
+- 需求→契约→生成→沙箱验证→打包的流水线，生成代码不能自我认证正确性
+- 三种明确构建结局：verified / validation_failed / infeasible_proven（附证据证书）
+- 沙箱隔离验证：无网络、只读根文件系统、资源限制、环境白名单
+- 按能力分档安装：SymPy、Z3、NetworkX、pgmpy、DoWhy、Qiskit 等运行时按需加载
 
 ## 适用场景
 
-- 从自然语言描述生成带测试的 Python CLI 或 REST 服务
-- 要求生成代码在隔离沙箱中通过独立验证后再交付
-- 获得约束矛盾时的不可行性证明证书而非勉强实现
+- 把自然语言需求转成带测试的 Python CLI 或 REST 服务
+- 要求生成代码必须通过独立验证后才可交付的工程流程
+- 约束矛盾的需求自动产出不可行性证明
 
 ## 场景标签
 
@@ -38,7 +38,7 @@ Derivative（底层推理基座）与 Forge（软件构建流水线）两层组�
 ## 证据(README 行号)
 
 > L15: Give Derivative a natural-language software requirement. **Forge** turns it into a structured contract, builds a Py
-> L34: Forge does not simply generate a plausible implementation and return it. The candidate must satisfy executable requ
+> L143: - Greenfield Python CLI, REST service, data pipeline, and library artifacts.
 > L54: **Derivative** is the broader computational reasoning substrate behind this process. **Forge** is the software-buil
 
 ## 星数曲线
@@ -55,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-10-30 · 置信度 high · 依据 README sha `5d7a09c42b87` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-27 · 置信度 high · 依据 README sha `ec6defb037e2` · [字段定义](../../DATASET.md)*

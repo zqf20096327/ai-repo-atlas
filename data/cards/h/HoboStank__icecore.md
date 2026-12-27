@@ -2,15 +2,15 @@
 
 ⭐ 17 · Python · MIT · 推送 2026-12-18 · [GitHub](https://github.com/HoboStank/icecore) · 个人维护
 
-**本地查看 GGUF 模型文件内部的逐层可视化工具**
+**在本地 PC 上可视化运行中的 LLM 内部结构的教学工具**
 
-在本地电脑上打开 GGUF 模型文件并可视化其内部结构：逐层展示张量表、单个神经元的真实权重、文件字节级解码，并可跟随一个词穿过模型、查看路由器实际选中的专家（Live 模式）。内置 llama.cpp 引擎运行对话，并用官方 fit 计算器判断模型是否装得进显存。全部数据仅来自本机文件或实测，无法获取的数值直接标注 unavailable。Windows/Linux 通过 Releases 启动脚本运行，Mac 尚未支持；实测样本仅两台 PC。
+icecore 在用户自己的 PC 上加载 GGUF 模型文件（llama.cpp/Ollama/LM Studio 所用格式），以"十二层楼"的形式逐层展示模型内部：每层的真实数值、单个神经元的权重、一个词在模型中的传播路径、字节级存储解码、LoRA 适配器对比等。通过启动脚本安装，首_run 下载 uv、helper 与官方 llama.cpp 构建（CUDA/Vulkan/CPU 自适应并回退），仅监听 127.0.0.1，不发送任何数据。提供 Windows 与 Linux 版本，Mac 后续支持；目前仅在少数 PC 上完成测试。
 
 ## 筛选速览
 
 | 维度 | 判定 | 备注 |
 |---|---|---|
-| AI 角色 | `ai-ecosystem` | LLM/agent 周边工具 |
+| AI 角色 | `ai-native` | 本体是模型或模型工具 |
 | 许可风险 | `permissive` | MIT |
 | 部署形态 | `None` |  |
 | 模型依赖 | local-ok | 支持本地模型 |
@@ -20,27 +20,27 @@
 
 ## 能力要点
 
-- Live 模式点亮模型生成时路由器实际选中的 MoE 专家
-- 字节级展示 GGUF 文件存储与数值舍入步骤
-- 首运行下载的三个组件均经 sha256 指纹校验，运行全程离线、仅监听 127.0.0.1
-- 比较 LoRA 微调模型与原始基座模型的逐表差异
+- 从模型文件读取真实数值展示每层与单个神经元的权重，缺失数据显示为不可用而非猜测
+- 内置 llama.cpp 运行时，支持 CUDA/Vulkan/CPU 后端自动选择与回退
+- Live 模式实时展示 MoE 路由器每词选择的专家
+- 模型超出显存时可自动分摊到内存，并提供禁用内存映射的开关
 
 ## 适用场景
 
-- 教学场景中理解 Transformer 层结构与 MoE 路由机制
-- 在本地检查自己下载的 GGUF 模型文件的参数表与权重
-- 对比微调前后的模型差异
-- 评估某个模型文件能否装进本机显卡显存
+- 在本地学习 LLM 推理的逐层过程与数值表示
+- 检查自己 GGUF 模型文件的内部结构与量化细节
+- 对比微调后的模型与原始模型的差异
+- 在本地运行模型并观察 MoE 专家路由的实际选择
 
 ## 场景标签
 
-`教程课程` · 领域:学习与行业
+`推理引擎` · 领域:训练与推理
 
 ## 证据(README 行号)
 
-> L13: It works with GGUF files: the format used by llama.cpp, Ollama and LM Studio. Llama, Qwen 2 / 2.5 / 3 (and the Qwen
-> L37: - the official llama.cpp build for your graphics card: NVIDIA (CUDA), other cards through Vulkan, or the CPU if the
-> L98: |Start|your machine (measured) and the models on it, and whether each fits, from llama.cpp's own fit calculator|
+> L1: icecore: see inside any AI model while it runs, and fit it to your GPU
+> L7: See inside an AI model file on your own PC: every layer, every table, down to one neuron's weights. Follow one word
+> L133: |Explore|the whole model, then a layer, a part, an expert, and one neuron's real weights; with Live on, the parts 
 
 ## 星数曲线
 
@@ -56,4 +56,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-08 · 置信度 high · 依据 README sha `cdf3238957fc` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-27 · 置信度 high · 依据 README sha `d1cb84e9bdf3` · [字段定义](../../DATASET.md)*

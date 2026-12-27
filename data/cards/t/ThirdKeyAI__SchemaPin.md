@@ -1,10 +1,10 @@
 # ThirdKeyAI/SchemaPin
 
-⭐ 17 · Python · MIT · 推送 2026-12-23 · [GitHub](https://github.com/ThirdKeyAI/SchemaPin) · [官网](https://schemapin.org) · 组织维护
+⭐ 17 · Python · MIT · 推送 2026-12-23 · [GitHub](https://github.com/ThirdKeyAI/SchemaPin) · [官网](https://schemapin.org) · 个人维护
 
-**为 AI agent 工具 schema 提供加密签名与验签的开源协议**
+**为 AI agent 工具 schema 提供签名与验证的密码学协议**
 
-SchemaPin 是一套防止 MCP/AI agent 工具供应链攻击（如 MCP Rug Pull）的密码学协议与多语言实现：工具开发者用 ECDSA P-256 密钥签名 schema 与技能文件夹，agent 端验签确保未被篡改。公钥通过 .well-known/schemapin.json（RFC 8615）发现，配合 TOFU 首次使用信任锁定防止密钥替换，另支持密钥撤销、离线信任包、可插拔解析器。提供 Python/JavaScript/Go/Rust 四种语言的 SDK 与 .well-known 端点服务器的源码。当前版本为 v1.4.0-alpha.2，引入签名过期、DNS TXT 交叉验证与 schema 版本绑定等可选特性。
+SchemaPin 是一个用于加密签名与验证 AI agent 工具 schema 的协议，目的是防止 schema 被篡改的供应链攻击（MCP Rug Pull）。工具开发者用 ECDSA P-256 密钥对 schema 与技能文件夹签名，agent 端验证签名；公钥通过 RFC 8615 的 .well-known 端点发现，配合 TOFU 密钥固定、密钥吊销文档与离线信任包。v2.0 增加签名过期、DNS TXT 交叉验证与 schema 版本绑定。提供 Python/JavaScript/Go/Rust 四语言 SDK 与 .well-known 端点服务器实现。
 
 ## 筛选速览
 
@@ -16,20 +16,20 @@ SchemaPin 是一套防止 MCP/AI agent 工具供应链攻击（如 MCP Rug Pull�
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |
 | 安装摩擦 | `low` | 无编译、无系统依赖或容器化 |
-| 成熟度 | `idea` | |
+| 成熟度 | — | 结构信号不足 |
 
 ## 能力要点
 
-- ECDSA P-256 + SHA-256 签名与验签工作流
-- TOFU 密钥锁定与 .well-known（RFC 8615）公钥发现
-- 密钥撤销文档、离线信任包、可插拔解析器
-- Python/JavaScript/Go/Rust 四语言 SDK，附 .well-known 端点服务器
+- ECDSA P-256 + SHA-256 签名与 .well-known 公钥发现（RFC 8615）
+- TOFU 密钥固定、密钥吊销文档与离线/隔离网络信任包
+- 支持 AgentSkills 技能文件夹（SKILL.md + 文件清单）签名
+- 提供 Python、JavaScript、Go、Rust 四种语言实现
 
 ## 适用场景
 
-- 为 MCP 服务器或 agent 工具的 schema 做签名与防篡改验证
-- 离线/隔离环境使用信任包完成验签
-- 防止工具方上线后偷换 schema 的 Rug Pull 攻击
+- MCP 服务器开发者对工具 schema 签名以防被替换
+- AI agent 运行时在调用工具前验证 schema 未被篡改
+- 离线/隔离网络环境下用信任包做签名验证
 
 ## 场景标签
 
@@ -54,4 +54,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-10-30 · 置信度 high · 依据 README sha `169ea99f94ae` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-27 · 置信度 high · 依据 README sha `d622276f9130` · [字段定义](../../DATASET.md)*

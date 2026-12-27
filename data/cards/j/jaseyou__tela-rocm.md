@@ -2,9 +2,9 @@
 
 ⭐ 24 · C++ · NOASSERTION · 推送 2026-12-26 · [GitHub](https://github.com/jaseyou/tela-rocm) · 个人维护 · 中文 README
 
-**面向 AMD RDNA 3/4 GPU 的视频/图像生成推理引擎社区移植**
+**面向 AMD RDNA 3/4 GPU 的视频/图像生成推理引擎 ROCm 移植版**
 
-上游 sfumato-ai/tela 的非官方 AMD ROCm/HIP 社区移植，基于 C++20/HIP 的单二进制推理引擎，跟踪上游 v0.5.23。面向持有 RDNA 3（gfx1100/gfx1150）与 RDNA 4（gfx1200/gfx1201）GPU 的用户，生成视频/图像并提供 OpenAI 兼容的 tela serve 服务。关键机制包括硬件 v_wmma W4A8/INT8 内核、零 NCCL 双 GPU DiT TP=2、PrefixStream 长视频续写与 --vram-budget 显存预算控制；README 未提供安装命令细节（窗口外提供 source/binary 安装说明），许可为 BUSL-1.1，年营收/资金低于 $1M 场景免费。
+上游 sfumato-ai/tela 的社区 AMD ROCm/HIP 移植，跟踪 v0.6.1 版本并保留自有扩展。为 MiniMax-H3、Qwen-Image 2.1、Krea 2、Ideogram 4.6-dev 等模型提供免 Python 的 C++20/HIP 单二进制推理，支持视频/音频/图像生成、RelayVSR 与 SeedVR2 超分、SelfLift 3D 上采样，并提供 OpenAI 兼容的 tela serve 服务。针对 RDNA 3/4 实现原生 v_wmma W4A8/INT8 内核、Spark 稀疏注意力、零 NCCL 双卡 TP=2 与显存预算控制。目标用户为持有 AMD RDNA 3/4 显卡的生成模型使用者。许可证为 BUSL-1.1（年收入/融资低于 100 万美元时免费商用）。
 
 ## 筛选速览
 
@@ -14,23 +14,22 @@
 | 许可风险 | `none` | NOASSERTION |
 | 部署形态 | `desktop` | 安装包/桌面程序 |
 | 模型依赖 | — | README 未给出锁定关系 |
-| 硬件要求 | `gpu-8g` | |
+| 硬件要求 | — | 无带数字的原话,不猜 |
 | 安装摩擦 | `high` | 编译与系统依赖俱全 |
 | 成熟度 | — | 结构信号不足 |
 
 ## 能力要点
 
-- RDNA 3/4 原生硬件 v_wmma W4A8/INT8 内核（0 VGPR spill 路径）
-- 零 NCCL 双 GPU MiniMax-H3 DiT TP=2（P2P/SDMA 激活重叠）
-- 支持 RelayVSR ×2/×4、SeedVR2 7B/7B-sharp、SelfLift 3D 等放大器
-- OpenAI 兼容的 tela serve，支持按请求 HTTP LoRA 切换
+- 免 Python 的 C++20/HIP 单二进制推理引擎，含 ROCm 兼容层
+- RDNA 3/4 原生 v_wmma W4A8/INT8 内核与 Spark 稀疏注意力
+- 零 NCCL 双 GPU MiniMax-H3 DiT TP=2 与 40 Hz latent 链接
+- OpenAI 兼容的 tela serve 服务与多图像引擎家族
 
 ## 适用场景
 
-- 在 7900 XTX / R9700 / RX 9060 XT 等 AMD GPU 上本地生成视频与图像
-- 通过 OpenAI 兼容接口把生成能力接入现有工作流
-- 对视频做 2×/4× 放大或 1080p 超分（RelayVSR/SeedVR2）
-- 长视频分段渲染时做续写拼接并抑制画面过曝
+- 在 7900 XTX / RX 9060 XT / R9700 上本地生成视频与图像
+- 无 NCCL 环境下用两张 AMD 卡跑 DiT TP=2 推理
+- 用 RelayVSR/SeedVR2 做视频超分与 SelfLift 3D 上采样
 
 ## 场景标签
 
@@ -40,7 +39,7 @@
 
 > L6:  Bare-metal C++20 / HIP inference engine for MiniMax-H3 video/audio/stills (with Spectral Tracing, 3.26× native RDNA
 > L19: > **Unofficial Community Port & Licensing:** `tela-rocm` is an independent community AMD ROCm / HIP port tracking u
-> L52:  - Zero-Python C++20 / HIP single binary with a self-contained ROCm compatibility layer (`native/compat/rocm/`).
+> L57:  - Zero-Python C++20 / HIP single binary with a self-contained ROCm compatibility layer (`native/compat/rocm/`).
 
 ## 星数曲线
 
@@ -56,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-26 · 置信度 high · 依据 README sha `5f8fd111f232` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-27 · 置信度 high · 依据 README sha `66d682e01c7a` · [字段定义](../../DATASET.md)*

@@ -2,9 +2,9 @@
 
 ⭐ 17 · Go · MIT · 推送 2026-12-18 · [GitHub](https://github.com/kubk/slop-police) · [官网](https://www.npmjs.com/package/slop-police) · 个人维护
 
-**检测 LLM 生成代码坏味道的 TypeScript 静态分析工具**
+**检测 AI 生成代码残留（转发包装/死代码/重复）的 TS linter**
 
-面向 TypeScript 项目（含 monorepo）的静态分析/lint 工具，定位是捕捉 LLM 生成代码常见问题：直传包装函数、仅改名的类型别名与变量、重复代码/重复函数、未使用的导出、枚举成员、对象键与类成员、未解析导入等。核心机制是先跨所有 tsconfig 项目链接全部用法再报告，而非逐文件分析。通过 npm/npx 运行，需 macOS/Linux(arm64/x64，Windows 用 WSL) 与 Node.js 22.18+，自带 TypeScript 7 编译器。支持 JSON 配置、CI 集成、插件自定义规则与行内忽略注释。
+面向 TypeScript 项目的静态分析 linter，内置 11 条规则，检测纯转发函数、恒等类型别名、复制粘贴代码块、跨文件重复函数、未使用的导出/枚举成员/对象键/类成员、未解析导入等。先跨所有 tsconfig 项目链接全部用法再上报，因此能发现单文件 lint 无法检出的跨文件问题；支持 slop-police.json 配置、自定义插件规则、CI 集成与 ignore 注释。README 的动机明确指向 AI 编码助手造成的代码残留，并提供给 agent 的自动安装指令。
 
 ## 筛选速览
 
@@ -20,26 +20,24 @@
 
 ## 能力要点
 
-- 跨项目链接全部用法后再报告，检测跨文件的未使用导出/成员/键
-- 内置 11+ 条规则：直传包装、重复代码、未使用导出/枚举/对象键/类成员等
-- 支持 TypeScript/JavaScript 编写插件自定义规则（defineRule API）
-- 内存策略：默认最多用机器内存 1/4，可用 SLOP_POLICE_MEMORY_GB 调整
+- 先链接全项目用法再上报，检出单文件 linter 无法发现的跨文件未用导出与重复函数
+- 11 条内置规则，除 unused-class-members 外默认开启
+- 支持 TypeScript/JavaScript 编写自定义插件规则并提供规则测试工具
+- 提供可直接粘贴给 AI agent 的安装配置指令
 
 ## 适用场景
 
-- AI 辅助编码后清理生成代码中的冗余与无用代码
-- CI 中用 npx slop-police 拦截未使用导出与重复实现
-- monorepo 级别的死代码与重复函数检测
+- 检查 AI 编码助手是否在代码库里留下了重复实现或无用包装
+- 在 CI 中拦截死代码与未使用导出
+- 大型 monorepo 跨包统计导出使用情况
 
 ## 场景标签
 
-`代码审查` · 领域:编码与开发
+ · 领域:开发者工具/代码质量
 
 ## 证据(README 行号)
 
-> L1: slop-police: Stop LLM crimes in your codebase
 > L7:  slop-police flags a function that just forwards, a variable that is just a rename, and a method that is never calle
-> L259: ## Why not ESLint / Oxlint / tsgolint?
 
 ## 星数曲线
 
@@ -55,4 +53,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-11-18 · 置信度 high · 依据 README sha `f83f7d4332a4` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-27 · 置信度 high · 依据 README sha `ee5b83628394` · [字段定义](../../DATASET.md)*

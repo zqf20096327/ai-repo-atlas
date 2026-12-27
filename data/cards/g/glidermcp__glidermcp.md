@@ -2,9 +2,9 @@
 
 ⭐ 19 · MIT · 推送 2026-12-25 · [GitHub](https://github.com/glidermcp/glidermcp) · [官网](https://glidermcp.com) · 组织维护
 
-**为编码 agent 提供本地代码分析的 MCP 工具集**
+**为编程 agent 提供 C#/.NET 等代码分析工具的 MCP 服务器集**
 
-为 MCP 客户端（如 Claude Code、Codex CLI）提供本地代码分析工具的服务器插件集合：Glider 负责 C#/.NET 导航、诊断、分析与重构，TGlider 覆盖 TypeScript/JavaScript，另有只读 Java 预览、仓库搜索（已冻结）等独立产品。每个产品通过插件接入 MCP 客户端并提供技能文件；代码在本地处理，服务器实现不在本仓库内。非商业使用免费，商业使用当前免费，包带 90 天有效期。
+本仓库提供一组面向 coding agent 的本地 MCP 工具的产品插件与配置模板：Glider 负责 C#/.NET 代码导航、诊断、分析与重构，TGlider 覆盖 TypeScript/JavaScript，另有 Scout、JGlider、Keep、GliderTrace 等产品。各产品以插件形式接入 Claude Code 与 Codex CLI 等 MCP 客户端，并提供专用 skill 与专家 agent。代码在本地处理；仓库本身不含服务器实现，产品包有独立许可条款，未来包发布 90 天后过期。
 
 ## 筛选速览
 
@@ -20,16 +20,16 @@
 
 ## 能力要点
 
-- 多产品线：C#/.NET、TS/JS、Java（只读预览）代码导航与分析
-- 提供 Claude Code 与 Codex CLI 插件及配套 skill
-- 代码本地处理，由 MCP 客户端控制返回内容流向
-- 支持手动 MCP 连接与插件方式两种接入途径
+- Glider 提供 C#/.NET 导航、诊断、分析、编辑与重构
+- TGlider 支持 TypeScript/JavaScript 导航与分析
+- 提供 Claude Code 与 Codex CLI 插件安装方式
+- 代码在本地处理，服务器不含实现于本仓库
 
 ## 适用场景
 
-- 让编码 agent 导航、诊断和重构 C#/.NET 项目
-- 在 Claude Code 中接入本地代码分析工具
-- 让 agent 查询 Java 源码与编译器证据
+- 让 Claude Code 等 MCP 客户端分析并重构 C#/.NET 项目
+- 在 agent 工作流中对 TypeScript/JavaScript 代码做导航与编辑
+- 本地运行代码分析工具以处理私有代码库
 
 ## 场景标签
 
@@ -39,7 +39,6 @@
 
 > L3: Local tools for coding agents. Start with **Glider** to navigate, analyze, edit, and refactor C#/.NET code through M
 > L18: Each product connects independently to your MCP client. Choose its installation guide for requirements, connection 
-> L83: This repository contains public support resources, plugins, and configuration templates. It does not contain the pr
 
 ## 星数曲线
 
@@ -55,4 +54,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-25 · 置信度 mid · 依据 README sha `ea9ea44c94a5` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-27 · 置信度 mid · 依据 README sha `d70cb317c71d` · [字段定义](../../DATASET.md)*

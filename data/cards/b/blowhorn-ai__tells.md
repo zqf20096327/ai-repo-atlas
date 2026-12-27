@@ -2,9 +2,9 @@
 
 ⭐ 17 · JavaScript · Apache-2.0 · 推送 2026-12-25 · [GitHub](https://github.com/blowhorn-ai/tells) · 组织维护
 
-**免费的浏览器机器人检测与指纹检查工具**
+**检测浏览器机器人信号与指纹的免费在线检查与 CLI/API**
 
-部署为 Cloudflare Worker 的在线检查服务（tells.blowhorn.ai），读取网站可见的机器人检测与指纹信号：服务器端请求头与数据中心 ASN 启发式、浏览器 canvas/WebGL/音频/字体指纹、跨上下文一致性比对、行为打分与可选交互测试，输出 0-100 分与 likely_human/suspicious/likely_bot 判定。提供 HTTP API（JSON schema 固定版本）、报告对比页与 CLI；CLI 默认经 Playwright 打开 headless Chromium 读取页面报告，--server-only 模式仅做服务器端检查。隐私部分明确声明评分在服务器进行并向 ipapi.is 发送 IP。
+一个以 Cloudflare Worker 运行的浏览器自动化检测服务，从服务端请求头、浏览器 navigator/Canvas/WebGL/字体等指纹、跨上下文一致性、行为打分等维度收集信号，输出 0-100 分与一句话判定。用户可在网页上检测自己的浏览器，也可将 Playwright/Puppeteer/Selenium 脚本指向它读取 JSON 结果；提供 /api/check、/api/report 等 HTTP API、npm/Homebrew 安装的 CLI、报告对比页与校准脚本。README 给出标注集上的召回率数据（26/39）并说明阈值校准依赖人工运行样本的局限。
 
 ## 筛选速览
 
@@ -20,26 +20,26 @@
 
 ## 能力要点
 
-- 服务器端 + 浏览器端 + 跨上下文一致性三层检测信号
-- 指纹保护分类：stable/randomized/blocked/context-inconsistent
-- JSON API 带 schema_version 与公开 check catalog（1.0.2）
-- CLI 支持 npm/brew/npx 安装，退出码区分 human/suspicious/bot
+- 服务端+浏览器+跨上下文（Worker/iframe）多类信号检测
+- 指纹保护检测：识别 Canvas/WebGL 等表面的随机化/阻断状态
+- 提供 /api/check、/api/report 等 JSON API 与 schema 文件
+- npm/Homebrew CLI 与 npx 免安装运行方式
 
 ## 适用场景
 
-- 测试我的 Playwright/Puppeteer/Selenium 自动化脚本会被如何识别
-- 检查我自己的浏览器向网站暴露了哪些指纹信号
-- 对比修改指纹前后的两份报告差异
+- 检测自己的浏览器暴露了哪些机器人识别信号
+- 用 Playwright/Puppeteer/Selenium 脚本调用 API 查看被识别情况
+- 对比两份保存的报告找出指纹差异
+- 浏览器自动化脚本上线前检查是否被判定为 bot
 
 ## 场景标签
 
-`网络安全` `浏览器自动化` · 领域:效率与自动化
+`网络安全` · 领域:学习与行业
 
 ## 证据(README 行号)
 
 > L3: **Am I a Bot?** A free check of what websites can see about your browser: the bot-detection and fingerprinting signa
 > L5: It runs at tells.blowhorn.ai as one Cloudflare Worker with static assets. Use it to test your own browser, or point 
-> L23: ## API for scripts
 
 ## 星数曲线
 
@@ -55,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-11-22 · 置信度 high · 依据 README sha `75ed86e49f55` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-27 · 置信度 high · 依据 README sha `73bb8fcfe6f1` · [字段定义](../../DATASET.md)*

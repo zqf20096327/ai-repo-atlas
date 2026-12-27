@@ -1,46 +1,46 @@
 # apimeister/gguf-runner
 
-⭐ 18 · Rust · MIT · 推送 2026-12-09 · [GitHub](https://github.com/apimeister/gguf-runner) · 个人维护
+⭐ 18 · Rust · MIT · 推送 2026-12-09 · [GitHub](https://github.com/apimeister/gguf-runner) · 组织维护
 
-**本地 GGUF 模型运行器：CPU 推理，终端问答/视觉/转录**
+**纯 Rust 的 GGUF 模型运行库与 CLI，CPU 离线推理**
 
-Rust 编写的命令行工具，加载本地 .gguf 模型文件在终端生成回答。基于 mmap 与 CPU-only 推理，不受 GPU/VRAM 限制，上限取决于存储与文件系统缓存。提供 oneshot 单次提示与 REPL 交互两种模式，支持多轮对话、思考输出控制、视觉模型图像输入（含 JSONL 批量处理）以及 Qwen3-ASR 离线音频转录；内置代理层可读写文件与执行白名单 shell 命令。面向希望离线运行模型、在 shell 工作流中脚本化提示的用户。安装方式为 GitHub Releases 预编译二进制或 Cargo 源码编译。
+在 CPU 上以纯 Rust 运行 GGUF 模型的库和命令行工具，覆盖文本/工具调用、视觉、语音转写、说话人识别与人脸检测/嵌入。权重从文件或编译进二进制的字节做内存映射，推理依赖 CPU 向量指令（AArch64 NEON、x86 AVX2/AVX-VNNI/AVX-512 运行时选择），数据留在本机。支持 F32/Q4_0–Q8_0/Q2_K–Q6_K/IQ4_NL 等量化格式；CLI 提供 oneshot 与 REPL 两种模式及内置 agent 工具（文件读写、目录列举、白名单 shell 命令）。
 
 ## 筛选速览
 
 | 维度 | 判定 | 备注 |
 |---|---|---|
-| AI 角色 | `ai-ecosystem` | LLM/agent 周边工具 |
+| AI 角色 | `ai-native` | 本体是模型或模型工具 |
 | 许可风险 | `permissive` | MIT |
 | 部署形态 | `library` | 以包/库形式分发 |
-| 模型依赖 | local-ok | 支持本地模型 |
-| 硬件要求 | `cpu-ok` | |
+| 模型依赖 | — | README 未给出锁定关系 |
+| 硬件要求 | — | 无带数字的原话,不猜 |
 | 安装摩擦 | `medium` | 含编译或系统依赖之一 |
 | 成熟度 | — | 结构信号不足 |
 
 ## 能力要点
 
-- mmap + CPU-only 推理，不依赖 GPU，可用普通硬件运行不同规模模型
-- oneshot / REPL 双模式，REPL 支持多轮对话与 slash 命令
-- 内置工具代理层：文件读写、目录操作与白名单沙箱 shell 执行
-- 支持视觉模型图像输入（JSONL 批量推理）与 Qwen3-ASR 离线音频转录
+- 纯 Rust 引擎，内存映射权重，离线运行且数据不出本机
+- 内置 agent 工具循环：工具调用、结果回填、流式回调（REPL 默认启用）
+- include_bytes! 将模型编译进单个可执行文件，fork() 多线程共享权重
+- 语音转写、说话人验证/识别/diarization 与人脸检测嵌入在同一引擎
 
 ## 适用场景
 
-- 在没有 GPU 的机器上离线运行 GGUF 模型并保持数据本地
-- 在脚本、cron、CI 等非交互场景中调用模型生成输出
-- REPL 会话中让模型借助文件与 shell 工具执行代理任务
-- 用视觉模型批量提取图片信息或离线转录音频文件
+- 在脚本/管道中一行命令调用本地 GGUF 模型生成摘要
+- 为 Rust 程序嵌入文本/视觉/语音推理能力
+- 会议录音转写并做说话人分段与身份识别
+- 离线环境下用 REPL 对话并用内置工具操作项目文件
 
 ## 场景标签
 
-`推理引擎` `语音识别` · 领域:感知与多模态
+`语音识别` `人脸识别` `推理引擎` · 领域:感知与多模态
 
 ## 证据(README 行号)
 
-> L3: `gguf-runner` is a small command-line tool that lets you run AI models on your own machine.
-> L15: Under the hood, `gguf-runner` uses memory mapping (`mmap`) and CPU-only inference.
-> L115: `gguf-runner` has two distinct operation modes selected with `--mode`:
+> L3: `gguf-runner` runs GGUF models on the CPU, in pure Rust. It is a library that puts text, vision,
+> L6: Weights are memory-mapped from a file or from bytes compiled into the binary. Inference uses the
+> L204: ## Command line
 
 ## 星数曲线
 
@@ -56,4 +56,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-10-30 · 置信度 high · 依据 README sha `a6824769ca04` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-27 · 置信度 high · 依据 README sha `1b355126e39b` · [字段定义](../../DATASET.md)*

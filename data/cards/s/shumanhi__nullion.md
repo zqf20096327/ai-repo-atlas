@@ -2,9 +2,9 @@
 
 ⭐ 17 · Python · NOASSERTION · 推送 2026-12-26 · [GitHub](https://github.com/shumanhi/nullion) · [官网](https://www.nullion.ai) · 个人维护
 
-**本地运行的个人 AI 助手：浏览器研究、文件与定时任务**
+**在本地电脑运行的个人 AI 助手，代办网上研究、表单与定时任务**
 
-本地运行的开源个人 AI 助手，将用户自选的模型接入浏览器、文件与启用的工具，通过本地 Web 控制台或 Telegram/Slack/Discord 交互，产出回答、可下载文件或定时/监控任务的更新。支持提醒、周期任务与限时页面监控，工具权限、文件范围与审批规则由用户配置，历史与记忆存于本机并支持本地加密。运行时基于 LangGraph 与 LangChain 兼容适配器，采用 Apache 2.0 许可，模型与连接服务的费用由用户另行承担。
+Nullion 是一个跑在用户自己电脑上的开源 AI 助手（Apache 2.0，支持 macOS/Windows/Linux）：用户通过聊天下达任务，它在本地浏览器窗口打开网页、比较选项、填写表单，并在执行购买/预订等关键步骤前请求确认。支持一次性提醒、循环任务与页面监控，可接入 Telegram、Slack、Discord 收发任务，具备可读写更正的记忆。模型可选：ChatGPT 账号、OpenAI/Anthropic/Google API key 或本地模型。限制：计算机需开机联网，邮箱与日历为预览功能，部分功能需额外安装插件包。
 
 ## 筛选速览
 
@@ -13,33 +13,34 @@
 | AI 角色 | `ai-native` | 本体是模型或模型工具 |
 | 许可风险 | `none` | NOASSERTION |
 | 部署形态 | `None` |  |
-| 模型依赖 | — | README 未给出锁定关系 |
+| 模型依赖 | local-ok | 支持本地模型 |
 | 硬件要求 | — | 无带数字的原话,不猜 |
 | 安装摩擦 | `low` | 无编译、无系统依赖或容器化 |
 | 成熟度 | — | 结构信号不足 |
 
 ## 能力要点
 
-- 接入自选模型，驱动浏览器研究与文件任务
-- 定时任务、周期简报与限时页面监控
-- 多端入口：本地 Web 控制台、Telegram、Slack、Discord
-- 工具权限与审批模式可配置，支持本地加密存储
+- 在本地真实浏览器窗口执行网页操作，可共享登录会话并 watched 过程
+- 购买/预订/发送等关键步骤前先确认（回复 1 继续 / 2 停止）
+- 支持提醒、循环任务与限时页面监控
+- 模型可切换：ChatGPT 账号、多家 API key 或本地模型
 
 ## 适用场景
 
-- 让助手在浏览器中比较选项并生成带来源的报告
-- 把附件笔记整理成项目文档
-- 每天定时接收指定主题的研究简报
-- 限时监控某网页并在条件出现时通知
+- 让 AI 比较多个商品并输出带链接与价格的 PDF 清单
+- 监控售票页面并在有票时收到通知
+- 每天早晨定时汇总需要回复的邮件
+- 从手机上通过 Telegram 派发任务
 
 ## 场景标签
 
-`AI 助手` `浏览器自动化` · 领域:效率与自动化
+`AI 助手` `浏览器自动化` `工作流自动化` · 领域:效率与自动化
 
 ## 证据(README 行号)
 
-> L13: Nullion connects the model you choose to your browser, files, and enabled tools.
-> L184: The runtime uses LangGraph, LangChain-compatible adapters, and Deep Agents.
+> L3:  The AI assistant that does your online errands, from your own computer.
+> L32: Nullion doesn't click around on a server somewhere. With the recommended setup, it
+> L85: - **You choose the AI behind it.** Sign in with your ChatGPT account, use a key
 
 ## 星数曲线
 
@@ -55,4 +56,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-11-23 · 置信度 high · 依据 README sha `0c99edbd0bf2` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-27 · 置信度 high · 依据 README sha `2d537f5473f6` · [字段定义](../../DATASET.md)*

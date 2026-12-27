@@ -1,10 +1,10 @@
 # khangbuiquoc203/vicecut
 
-⭐ 17 · Python · MIT · 推送 2026-12-08 · [GitHub](https://github.com/khangbuiquoc203/vicecut) · [官网](https://github.com/khangbuiquoc203/vicecut#readme) · 个人维护
+⭐ 17 · Python · MIT · 推送 2026-12-08 · [GitHub](https://github.com/khangbuiquoc203/vicecut) · [官网](https://github.com/khangbuiquoc203/vicecut#readme) · 个人维护 · 中文 README
 
-**自托管工具：AI 从越南语 GTA VI 直播中剪出带字幕的短视频**
+**自托管工具：把越南语 GTA VI 直播切片成带越南语字幕的 9:16 短视频**
 
-ViceCut 是一个自托管的开源流水线：跟踪用户关注的越南语 GTA VI 频道的直播回放与投稿，通过弹幕爆发、评论时间戳、Most replayed 曲线、响度与语音转写等多信号定位精彩片段，由 Whisper 转写、本地 LLM（Ollama）裁剪打分并撰写越南语标题与标签，渲染成 9:16 竖版片段后进入网页 Studio 供人工审核，默认以 dry-run 模式写文件，TikTok 发布功能为实验性且默认关闭。支持 Docker、pipx、源码安装，模型下载由内置设置向导完成。
+自托管的开源流水线，扫描用户指定的越南语 GTA VI 频道直播回放与上传视频，通过聊天高能片段、评论区时间戳、Most Replayed 曲线与响度定位片段，仅下载相关区间；Whisper 转写、Ollama 模型精修剪切点、打分并生成越南语 hook/标题/标签，视觉模型核对画面，ffmpeg 渲染 9:16 逐词字幕竖版视频。所有剪辑先进入 Web Studio 人工审核，默认仅写文件不发布；本地运行模型，无遥测。
 
 ## 筛选速览
 
@@ -20,26 +20,26 @@ ViceCut 是一个自托管的开源流水线：跟踪用户关注的越南语 GT
 
 ## 能力要点
 
-- 多信号精彩时刻检测：弹幕基线爆发、评论时间戳、Most replayed 曲线、响度与本地 AI 语音分析
-- 本地流水线：Whisper 转写 + Ollama LLM 裁剪打分写钩子 + 视觉模型校验画面
-- 9:16 渲染：词级越南语字幕、webcam 面板布局、−14 LUFS、GPU 可用时启用 NVENC
-- 网页 Studio 审核：键盘快捷键、命令面板、任务进度与系统健康检查
+- Whisper 转写 + Ollama 模型完成剪切点精修、0-10 打分与越南语文案生成
+- 多信号定位精彩片段：聊天爆发、越南语热词、评论时间戳、Most Replayed、响度
+- Web Studio 键盘化审核流程（A 批准/R 拒绝/J-K-L 拖动），发布需人工批准
+- 按内存/显存分档推荐 Whisper 与 qwen2.5 模型，NVENC 可用时启用
 
 ## 适用场景
 
-- 把关注的越南语 GTA 直播回放自动剪成待审核的短视频片段
-- 全程本地运行 AI 模型、不经外部服务处理视频内容
-- 以 dry-run 模式离线生成片段与文案再人工决定是否发布
+- 批量把关注的越南语 GTA 直播回放剪成 TikTok 竖版短片
+- 在本地跑模型生成带逐词越南语字幕的高光剪辑
+- 先人工审核再决定哪些片段发布到 TikTok
 
 ## 场景标签
 
-`语音识别` `图像视频处理` · 领域:感知与多模态
+`AI 写作` `语音识别` `推理引擎` `图像视频处理` · 领域:内容生成
 
 ## 证据(README 行号)
 
-> L23: ViceCut watches the Vietnamese GTA 6 (GTA VI) scene for you. It finds the moments worth sharing in the
-> L56: - 🧠 **AI picks, trims and writes:** Whisper transcribes, a local LLM (Ollama) trims each clip to the moment,
-> L61: - ✅ **You stay in control:** every clip waits for your review (keyboard shortcuts, undo, "next clip"), you
+> L24: ViceCut watches the Vietnamese GTA 6 scene from your own machine. You pick the channels. It goes through their fini
+> L46: - 🧠 **Trims and writes with local models.** Whisper transcribes. An Ollama model trims each clip to the moment, sco
+> L118: |Your machine|Speech model|AI model (Ollama)|Notes|
 
 ## 星数曲线
 
@@ -55,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-04 · 置信度 high · 依据 README sha `62b511978992` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-27 · 置信度 high · 依据 README sha `4896c04e04ba` · [字段定义](../../DATASET.md)*

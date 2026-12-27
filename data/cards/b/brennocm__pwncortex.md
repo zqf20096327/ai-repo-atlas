@@ -2,15 +2,15 @@
 
 ⭐ 17 · Python · AGPL-3.0 · 推送 2026-12-05 · [GitHub](https://github.com/brennocm/pwncortex) · 个人维护
 
-**自托管渗透测试编排平台，AI 上下文辅助**
+**面向独立渗透测试者的自托管测试编排与报告平台**
 
-面向渗透测试人员的自托管平台：导入 Nmap XML/JSON/MD/TXT 扫描结果，自动生成 Cytoscape.js 交互网络拓扑，并用 NVD API 补充 CVE/CVSS 数据。每次 AI 对话以 system prompt 注入全部项目上下文（节点、端口、漏洞、笔记），支持本地 Ollama 与 OpenRouter 两种后端，可在界面运行时切换。笔记遵循 Draft→Verified→Reported 生命周期并同步进执行报告，报告按 CVSS 计算风险评分并可导出 PDF。含 121 项 OWASP WSTG 检查清单。数据存于本地 SQLite，无遥测。仅限授权测试用途，许可证为 AGPL-3.0。
+以「资产→发现→证据→报告」流程组织的自托管渗透测试平台：导入 Nmap/Nessus/Nuclei/Burp 等扫描结果进入分诊队列，人工接受后生成带 CVSS 评分、CWE/CVE、截图证据的 finding，最终经 Jinja 沙箱模板由 WeasyPrint 渲染为 PDF 报告。附 25 个葡语 finding 模板、125 项检查清单、NVD/KEV/EPSS 富集。AI 助手以侧边栏形式基于本地 Ollama 或 OpenRouter 协助撰写 finding、翻译与执行摘要，建议需人工应用才保存。Docker 部署，支持离线模式，接口与模板为葡语（pt-BR）。
 
 ## 筛选速览
 
 | 维度 | 判定 | 备注 |
 |---|---|---|
-| AI 角色 | `ai-native` | 本体是模型或模型工具 |
+| AI 角色 | `ai-enhanced` | 去掉 AI 部分产品仍成立 |
 | 许可风险 | `viral` | AGPL-3.0 |
 | 部署形态 | `self-host` | docker 或自建部署 |
 | 模型依赖 | local-ok | 支持本地模型 |
@@ -20,17 +20,16 @@
 
 ## 能力要点
 
-- AI 聊天自动注入全项目上下文（节点、端口、漏洞、笔记）
-- 支持本地 Ollama 与 OpenRouter 双后端，运行时切换
-- 扫描导入自动建拓扑并用 NVD/CVSS 补充漏洞数据
-- 按 CVSS 生成执行报告，含风险评分卡与修复路线图
+- 多格式扫描器结果导入与幂等、可撤销的导入队列
+- CVSS 3.1/4.0 分段编辑与服务端重算评分
+- 沙箱 Jinja 模板经 WeasyPrint 生成 PDF 报告并保留版本
+- AI 助手基于本地 Ollama 或 OpenRouter，支持离线模式
 
 ## 适用场景
 
-- 在断网/隔离环境中本地运行 AI 辅助的渗透测试项目管理
-- 把原始扫描结果整理成交互拓扑并自动补充 CVE 数据
-- 从对话与笔记自动汇总生成给客户的执行报告
-- 按 OWASP WSTG 121 项清单跟踪测试进度
+- 独立渗透测试者管理资产、finding 并生成客户报告
+- 将多种扫描器输出统一分诊合并为 finding
+- 离线环境下完成测试记录与 AI 辅助撰写
 
 ## 场景标签
 
@@ -38,9 +37,9 @@
 
 ## 证据(README 行号)
 
-> L9: PwnCortex was built for a real problem of the modern pentester: **keeping all the intelligence of an engagement in o
-> L15: - **Context-aware AI chat**: ask about the target in natural language. The LLM receives the full project context (n
-> L19: - **Two LLM providers**: use local Ollama (default: `qwen2.5:3b`) for air-gapped engagements, or switch to any Open
+> L9: PwnCortex organizes an engagement around the actual pentest workflow: **assets → findings → evidence → report**.
+> L42: - **AI assistant**: local Ollama or OpenRouter, in a side drawer opened with `Ctrl+J` that takes the open finding o
+> L80: Requirements: Docker with the Compose plugin.
 
 ## 星数曲线
 
@@ -56,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-11-24 · 置信度 high · 依据 README sha `ad9a07dcea8c` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-27 · 置信度 mid · 依据 README sha `1c79fc7991f0` · [字段定义](../../DATASET.md)*

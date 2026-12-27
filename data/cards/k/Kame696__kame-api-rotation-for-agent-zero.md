@@ -2,9 +2,9 @@
 
 ⭐ 32 · Python · MIT · 推送 2026-12-26 · [GitHub](https://github.com/Kame696/kame-api-rotation-for-agent-zero) · [官网](https://github.com/Kame696/kame-api-rotation-for-agent-zero) · 个人维护
 
-**Agent Zero 的免费 API 密钥轮换插件：一密受限自动切换**
+**为 Agent Zero 提供免费 API key 轮换与故障切换的插件**
 
-以 Agent Zero 插件形式提供的 API 密钥轮换工具：将多个提供商的多个 API 密钥合并为一个密钥池，当某个密钥达到限额或某个模型响应慢/中断时，自动切换到下一个健康密钥或备用模型，并按提供商声明的 retryDelay/Retry-After 安排休眠。提供竞速机制（先返回者胜）、Agent 状态行与只读查询工具、API Rotation 管理界面及 /kame 系列命令。依赖 Agent Zero v1.14+ 或 V2 线，无需额外安装包。
+以 Agent Zero 插件形式安装（Plugin Hub 或拷贝到插件目录），将同一提供商的多个 API key 合成一个池：429 时按 provider 返回的 retryDelay 让被拒 key 休息并切换到健康 key，模型慢或忙时并发请求其他 key/模型，先答者胜。按 provider:model 维护健康状态，60 秒窗口选最空闲 key；提供 API Rotation 页面、聊天命令（/kame 系列）、事件时间线与匿名指纹日志。需要 Agent Zero v1.14+，无需额外依赖与配置。
 
 ## 筛选速览
 
@@ -20,16 +20,16 @@
 
 ## 能力要点
 
-- 多密钥合并为一个密钥池，按提供商声明的退避时间休眠被拒密钥
-- 竞速机制：回复迟滞/中断时同时请求下一模型，先答者胜
-- 面向 Agent 的状态行（约 100 tokens）与只读工具 kame_state
-- API Rotation 页面、/kame 命令集与 refusal 记录器
+- 多 key 池化轮换：被拒 key 按 provider 指示休息，最长 1 小时
+- racing 机制：慢回复同时在其他 key/模型上重发，先答者胜
+- 按 provider:model 的身份感知健康管理与 60 秒负载窗口选 key
+- 提供 API Rotation 仪表页、/kame 命令集与事件时间线
 
 ## 适用场景
 
-- 用多个免费密钥（如 Gemini 多项目配额）扩展 Agent Zero 的可用额度
-- 某模型经常响应慢或中断时让备用模型自动接管
-- 为团队代理配置多提供商密钥并查看每次回答由哪个模型给出
+- 免费 key（如按项目计配额的 Gemini）频繁撞限时维持可用
+- 单一 key 偶发卡死时自动重试
+- 多个免费 provider 组合成一个池按优先级回退
 
 ## 场景标签
 
@@ -37,9 +37,9 @@
 
 ## 证据(README 行号)
 
-> L1: KAME: API key rotation for Agent Zero
-> L3: # 🐢⚡ KAME: free API key rotation for Agent Zero. When one key hits its limit, another answers
-> L189: |🤝 **Delegated execution**|Agent Zero makes the call; KAME picks the key and binds to A0's model layer by shape, s
+> L3: # 🐢⚡ KAME: free API key rotation for Agent Zero
+> L21: 1. **Install.** In Agent Zero: **Plugins → Plugin Hub**, search **KAME**, install. (Or from the GitHub URL `https:/
+> L160: |🤝 **Delegated execution**|Agent Zero makes the call; KAME picks the key and binds to A0's model layer by shape, s
 
 ## 星数曲线
 
@@ -55,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-26 · 置信度 high · 依据 README sha `1e31cc6a9d12` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-27 · 置信度 high · 依据 README sha `9905b12d0c10` · [字段定义](../../DATASET.md)*

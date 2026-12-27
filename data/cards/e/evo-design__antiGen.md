@@ -2,9 +2,9 @@
 
 ⭐ 17 · Python · MIT · 推送 2026-12-04 · [GitHub](https://github.com/evo-design/antiGen) · 组织维护
 
-**基于系统发生树预测病毒蛋白未来突变的科研模型**
+**基于系统发育树预测病毒蛋白未来突变的模型工具包**
 
-antiGen 从带突变注释的系统发生树生成训练数据，训练后输出病毒蛋白氨基酸替换的概率分布，可用于排序候选突变并做时间截断式回测评估。提供 PyPI 包与多个 CLI（train/infer/eval/top-decile），内置 2023-01-01 截止日期前序列训练的 SARS-CoV-2 spike 预训练模型，CPU 数秒即可完成 RBD 打分；另含 C++/CUDA 数据生成器与 R 复现脚本。适用于病毒演化研究者，需自行准备 Nextstrain 树数据以训练自定义模型。
+antiGen 从推断的系统发育树生成训练数据，训练 transformer（或微调 ESM-2）模型来预测病毒蛋白的替换概率，并提供预训练的 SARS-CoV-2 spike 模型对新查询序列的候选替换打分排名。仓库覆盖训练数据生成（C++17/OpenMP）、模型训练、替换概率查询、论文评估与图表复现五部分；内置防时间泄漏校验，拒绝含 cutoff 后记录的训练文件。核心包为纯 Python wheel，CPU 即可运行预训练打分，GPU 仅训练加速时可选。
 
 ## 筛选速览
 
@@ -20,27 +20,26 @@ antiGen 从带突变注释的系统发生树生成训练数据，训练后输出
 
 ## 能力要点
 
-- 基于系统发生树预测氨基酸替换概率，输出 top-decile 排名
-- 内置 2023-01-01 截止日期前训练的 SARS-CoV-2 spike 预训练模型
-- 支持 transformer、ESM-2 及 BLOSUM62/PFM 等多种模型类型
-- 强制时间截断防泄漏：训练拒绝含截断后记录的文件
+- 预训练 SARS-CoV-2 spike 模型在 CPU 上数秒内对 3,819 个候选替换排名
+- 数据生成→训练→打分→评估的完整流水线与 CLI（antiGen-train/-infer/-eval 等）
+- 内置时间 cutoff 校验，防止测试树信息泄漏进训练
+- 支持 transformer、ESM-2 微调及 BLOSUM62/PFM 等统计基线
 
 ## 适用场景
 
-- 用预训练模型对 SARS-CoV-2 spike 序列排序候选突变
-- 基于自己的 Nextstrain 树生成数据并训练病毒蛋白演化预测模型
-- 按时间截断做前瞻式回测评估
-- 复现论文中的评估与图表
+- 对新的病毒 spike 序列预测高概率突变并生成 top-decile 面板
+- 用自己的系统发育树生成训练语料并训练预测模型
+- 复现论文中的评估结果与图表
 
 ## 场景标签
 
-`科研工具` · 领域:学习与行业
+`微调` `模型训练` · 领域:训练与推理
 
 ## 证据(README 行号)
 
 > L3: Welcome to antiGen, a model that predicts future mutations to viral proteins based on inferred phylogenetic trees. T
+> L5: **The paper.** Specht, Park, Vermani, Chithrananda, Driscoll, Brixi, Palacios and Hie,
 > L20: pip install antigen-model            # core: from-scratch transformer + BLOSUM62 / PFM / gated (no model downloads)
-> L79: generator is C++ and the figure code is R. No non-standard hardware is required. A GPU
 
 ## 星数曲线
 
@@ -56,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-11-18 · 置信度 high · 依据 README sha `aa0f740bfe21` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-27 · 置信度 high · 依据 README sha `dca6cb585a86` · [字段定义](../../DATASET.md)*

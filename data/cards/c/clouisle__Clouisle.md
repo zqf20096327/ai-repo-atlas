@@ -2,9 +2,9 @@
 
 ⭐ 17 · Python · GPL-3.0 · 推送 2026-12-26 · [GitHub](https://github.com/clouisle/Clouisle) · [官网](https://clouisle.asia) · 组织维护 · 中文 README
 
-**企业级多智能体协作平台与可视化工作流引擎**
+**自托管的团队 Agent 协作平台：可视化编排+共享知识库**
 
-面向企业部署的多智能体协作平台：提供拖拽式工作流编排（19 种节点类型）、多智能体编排（agent/sub_workflow 节点组合）、带人机协同审批与持久化执行。知识库系统支持 PDF/DOCX 等多格式解析、向量+BM25 混合检索与重排，并提供检索实验室做 A/B 对比。管理端可注册 23 个 LLM 供应商代码，含 openai、deepseek、ollama 等。企业特性含多租户、RBAC、SSO、TOTP 2FA、审计日志与 .clouisle 跨环境迁移包。沙箱执行依赖 Bubblewrap 用户/挂载命名空间且 worker 需特定内核能力。通过 Docker Compose/Helm 引导脚本部署。
+面向团队协作的开源 Agent 平台，三大支柱：可视化 Workflow 编排（19 种节点、子工作流嵌套）配生产级 Agent Harness（Bubblewrap 沙箱执行、SKILL.md 技能包、MCP 工具、人机协同审批）；将文档与飞书/微信内容转为共享知识库与实体关系记忆图谱，采用 hybrid RAG、重排序与检索评测实验室；每位成员有基于自身上下文的 Personal Agent。企业能力含多租户、RBAC、SSO、TOTP 2FA、审计日志与 23 个 LLM provider 注册码。通过 Docker Compose/Helm 自托管部署。
 
 ## 筛选速览
 
@@ -20,27 +20,27 @@
 
 ## 能力要点
 
-- 可视化工作流编排，19 种节点类型，支持子工作流与人机审批
-- 混合检索（Qdrant 向量 + pg_search BM25 + RRF）与检索实验室 A/B 诊断
-- 23 个 LLM 供应商代码，覆盖 chat/embedding/文生图/文生视频/TTS/STT
-- 多租户、RBAC、SSO、TOTP 2FA、审计日志与 .clouisle 标准化迁移包
+- 19 种节点的拖拽式可视化 Workflow 编排，支持子工作流与 agent 节点
+- hybrid RAG：Qdrant 向量 + BM25 词法检索 + RRF 融合，附检索 A/B 评测实验室
+- 23 个 LLM provider 统一配置，支持 chat/embedding/图像/视频/TTS/STT 等能力注册
+- Bubblewrap 沙箱代码执行、SKILL.md 技能包与 MCP 协议工具集成
 
 ## 适用场景
 
-- 在企业内搭建与编排多智能体工作流并接入多种 LLM
-- 构建带混合检索与重排的知识库问答系统
-- 通过 Feishu/微信渠道做私有 Agent 对话与知识收集
-- 以 Docker Compose 或 Kubernetes 单机/集群部署
+- 为企业搭建自托管的团队知识库问答与 Agent 工作流
+- 把飞书/微信群聊中的分散知识沉淀为共享记忆图谱
+- 以拖拽方式编排多 Agent 流水线并接入人工审批
+- 按团队配额与 RBAC 管控各成员可用的模型与工具
 
 ## 场景标签
 
-`多智能体` `工作流自动化` `RAG` `文档问答` · 领域:Agent 开发
+`多智能体` `工作流自动化` `文档问答` `RAG` · 领域:Agent 开发
 
 ## 证据(README 行号)
 
-> L28: - **Multi-Agent & Collaborative Runtime**: Build and orchestrate production-ready AI agent teams — workflows compos
-> L76: Every provider is configured from the admin console: you supply the API key, optional base URL, model ID, and capab
-> L130: - Docker and Docker Compose v2 for single-server deployment
+> L28: - **Visual Workflow Orchestration + Production Agent Harness**: Move beyond chat-only demos by pairing an intuitive
+> L74: Every provider is configured from the admin console: you supply the API key, optional base URL, model ID, and capab
+> L128: - Docker and Docker Compose v2 for single-server deployment
 
 ## 星数曲线
 
@@ -56,4 +56,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-10-28 · 置信度 high · 依据 README sha `915885eed17f` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-27 · 置信度 high · 依据 README sha `5a7e53c81d19` · [字段定义](../../DATASET.md)*

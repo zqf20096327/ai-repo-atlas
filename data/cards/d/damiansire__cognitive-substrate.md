@@ -2,9 +2,9 @@
 
 ⭐ 28 · TypeScript · MIT · 推送 2026-12-26 · [GitHub](https://github.com/damiansire/cognitive-substrate) · 个人维护
 
-**文件系统优先的本地 agentic 任务运行器，由 Gemini 驱动**
+**文件系统优先的 Gemini 驱动 agentic 任务运行器**
 
-TypeScript 编写的本地任务执行引擎：给定工作区的 goal.md 后分解为任务队列，由沙箱化的工具调用 agent 执行文件读写与 shell 命令，经确定性检查（及 LLM 校验）后写入 runs/ 证据目录。全部状态为可编辑的 markdown 文件，无 API key 时以确定性仿真模式运行。提供 CLI、Ink TUI、Angular 网页面板与审批队列；支持多工作区并行守护进程与多机协调。原生终端模式不构成安全边界，容器隔离为可选项。
+TypeScript 编写的本地 agentic 任务运行器：用户在 workspace 中给出 goal.md，引擎将其分解为任务队列，由沙箱化工具调用 agent 执行，验证结果并把证据写入 runs/ 目录。所有状态以可读可编辑的 markdown 文件保存（goal/tasks/knowledge/dashboard），无 API key 时可运行确定性模拟模式。提供 CLI、TUI 与 Angular web 仪表盘三种界面，支持多 workspace 并行 daemon、审批队列、任务预算、多机协调与 eval 基准。原生 shell 模式不构成安全边界，容器沙箱为可选开关。
 
 ## 筛选速览
 
@@ -16,20 +16,20 @@ TypeScript 编写的本地任务执行引擎：给定工作区的 goal.md 后分
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |
 | 安装摩擦 | `low` | 无编译、无系统依赖或容器化 |
-| 成熟度 | `idea` | |
+| 成熟度 | — | 结构信号不足 |
 
 ## 能力要点
 
-- goal.md 分解为任务队列，agent 沙箱化执行并写入 runs/ 证据
-- 全部状态为磁盘上的 markdown 文件，可人工审计编辑
-- 无 API key 时以确定性仿真模式运行
-- CLI/TUI/Web 面板三界面 + 审批队列与审计日志
+- 全部状态为本地 markdown 文件，可读可审计可编辑
+- 沙箱化工具调用 agent，路径限制 symlink-aware，Docker 容器执行可选
+- 确定性检查加 LLM verifier 的证据式验证，每轮写入 run.json 与 summary.md
+- npm run eval 提供 pass@1/时间/成本指标并 gate CI
 
 ## 适用场景
 
-- 让 agent 在本地工作区自主分解并执行任务目标
-- 以文件形式审计 agent 每次运行的证据与决策
-- 多工作区并行运行带治理预算的自动化任务
+- 把目标写成 markdown 让 agent 分解执行并留下证据轨迹
+- 本地多机环境下用协调服务器安全分发任务给多个 worker
+- 为 agent 行为做回归/对抗性评测并接入 CI
 
 ## 场景标签
 
@@ -38,7 +38,7 @@ TypeScript 编写的本地任务执行引擎：给定工作区的 goal.md 后分
 ## 证据(README 行号)
 
 > L6: A lightweight, local, **filesystem-first agentic task runner** built in TypeScript and
-> L8: tasks, executes each one with a sandboxed tool-calling agent, **verifies the result and
+> L22: - **Sandboxed tool-calling agent.** The agent reads/writes files and runs shell commands
 
 ## 星数曲线
 
@@ -54,4 +54,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-10-26 · 置信度 high · 依据 README sha `93b487c384d2` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-27 · 置信度 high · 依据 README sha `f5e3d98b9898` · [字段定义](../../DATASET.md)*

@@ -2,43 +2,43 @@
 
 ⭐ 17 · Python · Apache-2.0 · 推送 2026-12-04 · [GitHub](https://github.com/19PINE-AI/programmable-kv) · [官网](https://01.me/research/programmable-kv/) · 组织维护
 
-**KV 缓存可编辑可组合机制的论文及复现代码与结果**
+**可编辑/可组合 KV Cache 的论文配套代码与实验系统**
 
-arXiv:2606.17107 论文（33 页）的官方仓库，含 LaTeX 源码、交互式配套网站、实验系统（esys/e1/e2）、可独立安装的 editkv 可编辑 KV 模块、用户记忆应用（mem）与全部结果 JSON 记录。研究发现 prefill 阶段模型已把字段相关结论写入下游聚合 token 的 KV 上，据此提出以一行 erratum 就地编辑缓存与 RoPE 重定位复用技能缓存两种操作，并在在线服务场景报告吞吐与 TTFT 数据。面向 LLM 推理与可解释性方向的研究者，实验在单张 RTX PRO 6000 上运行。
+对应论文 arXiv:2606.17107 的研究仓库：发现 prefill 时模型把字段条件结论写入下游 token 的 KV，据此将 KV cache 视为可编程对象，提供 editkv 可编辑 KV 模块（原地编辑 + erratum 追加）与技能 KV 移植组合机制，覆盖机制实验、组件级 circuit、在线服务与用户记忆应用等实验目录，附带结果记录 JSON、交互式配套网站与复现脚本。面向 LLM 推理/可解释性研究者，Python 3.9+ 环境。
 
 ## 筛选速览
 
 | 维度 | 判定 | 备注 |
 |---|---|---|
-| AI 角色 | `ai-knowledge` | 知识聚合/清单类 |
+| AI 角色 | `ai-ecosystem` | LLM/agent 周边工具 |
 | 许可风险 | `permissive` | Apache-2.0 |
 | 部署形态 | `library` | 以包/库形式分发 |
-| 模型依赖 | — | README 未给出锁定关系 |
+| 模型依赖 | local-ok | 支持本地模型 |
 | 硬件要求 | — | 无带数字的原话,不猜 |
 | 安装摩擦 | `low` | 无编译、无系统依赖或容器化 |
 | 成熟度 | — | 结构信号不足 |
 
 ## 能力要点
 
-- 提出 KV 缓存即"记忆化结论笔记本"的机制解释，跨四个模型家族复现
-- editkv 模块：就地编辑 + erratum 的可独立安装 Python 包
-- 可组合技能缓存：O(L) 时间预编译并 RoPE 重定位到任意上下文
-- 提供交互式配套网站与全部结果 JSON 记录供核验
+- editkv 模块：EditableContext 支持原地编辑与 erratum 追加
+- 技能 KV 经 RoPE 重定位移植到任意上下文，TTFT O(L)
+- results/ JSON 记录论文与网站全部数字的来源
+- 跨四个模型族、MoE、量化与多模态图像 cache 验证
 
 ## 适用场景
 
-- 复现论文中缓存编辑与组合实验
-- 研究 KV 缓存内部机制与注意力电路
-- 基于 editkv 模块构建可编辑上下文的原型
+- 复现论文中的 KV cache 机制与编辑实验
+- 在 agent 前缀缓存场景中更新时间戳等字段而无需重算
+- 研究 attention 头与 MLP 在缓存结论写入/读取中的作用
 
 ## 场景标签
 
- · 领域:LLM 推理/可解释性研究
+`科研工具` · 领域:学习与行业
 
 ## 证据(README 行号)
 
-> L10: > 📄 **Paper:** arXiv:2606.17107 (33 pp.)
-> L54: |`results/`|Result records (JSON) — the source of every number in the paper and on the site; see `results/README.md
+> L15: When an LLM agent reuses a cached prefill, changing a single token inside the reused
+> L55: |`editkv/`|Core editable-KV module (`EditableContext`: in-place edit + erratum, with a per-edit diagnostic) — see `
 
 ## 星数曲线
 
@@ -54,4 +54,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-10-30 · 置信度 high · 依据 README sha `b9c3c572cb2f` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-27 · 置信度 high · 依据 README sha `0e9416d1ac1c` · [字段定义](../../DATASET.md)*

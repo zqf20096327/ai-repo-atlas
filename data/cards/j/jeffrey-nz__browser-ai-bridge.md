@@ -2,9 +2,9 @@
 
 ⭐ 17 · JavaScript · MIT · 推送 2026-12-26 · [GitHub](https://github.com/jeffrey-nz/browser-ai-bridge) · 个人维护
 
-**本地 REST API 网关：驱动已登录浏览器标签调用多家 AI 网页服务**
+**经本地 REST API 统一调用浏览器中已登录的各 AI 网页服务**
 
-Node.js 编写的本地服务器，通过 Playwright 与 Chrome DevTools Protocol 自动化已登录的 AI 网页会话：向指定 provider 的标签页输入提示词，等待生成完成后返回完整回复文本。支持 ChatGPT、Gemini、DeepSeek、Grok、Copilot、Kimi、Qwen 等 11 个网页服务，提供会话管理、provider 分层降级、验证码检测与人手处理流程、模型/模式选择接口。需 Node.js ≥ 20 与 Chrome，登录态保存在独立 Chrome profile 中，首次运行有交互式配置向导。
+一个本地 REST API 服务器，通过 Playwright 经 Chrome DevTools Protocol 驱动真实浏览器中已登录的 AI 网页会话，把提示词输入对应标签页并返回生成的回答文本。支持 ChatGPT、Gemini、DeepSeek、Grok、Copilot、Kimi、Qwen、Mistral、Perplexity 等 13 个服务商，无需 API key。机制包括按服务商保持保温标签页、限速冷却、PROVIDER_TIERS 降级链、验证码检测与移交人工处理、会话管理与仪表盘。需要 Node.js ≥ 20、已安装 Chrome 及对应服务的浏览器登录态。
 
 ## 筛选速览
 
@@ -20,16 +20,16 @@ Node.js 编写的本地服务器，通过 Playwright 与 Chrome DevTools Protoco
 
 ## 能力要点
 
-- 通过 Playwright CDP 驱动已登录浏览器标签，无需 API key
-- 支持 11 个 AI 网页服务，后 6 个共用 spec-driven 实现
-- PROVIDER_TIERS 支持被限流时降级到另一 provider
-- 内置 audit 命令对每个 provider 的 5 个自动化步骤做通过性检测
+- 一个本地 REST API（POST /api/ask）统一调用 13 个 AI 网页服务，无需 API key
+- Playwright + CDP 驱动已登录 Chrome 标签页，按服务商保温标签页（默认每商 3 个）
+- 限速冷却与 PROVIDER_TIERS 降级链、验证码检测并通知人工处理
+- 提供仪表盘（实时事件流、机器资源、各服务商状态）与 Node.js 客户端
 
 ## 适用场景
 
-- 在没有 API key 的环境下通过 HTTP 调用 ChatGPT/Gemini 等服务
-- 为本地应用统一接入多家 AI 网页对话接口
-- 复用已登录会话做多轮对话（session 管理）
+- 用统一的 HTTP 接口在多个已登录的 AI 网页服务间切换提问
+- 不想申请各平台 API key、复用已有浏览器登录态的场景
+- 脚本或应用中批量调用多家 AI 服务并做降级兜底
 
 ## 场景标签
 
@@ -39,6 +39,7 @@ Node.js 编写的本地服务器，通过 Playwright 与 Chrome DevTools Protoco
 
 > L3: A local REST API server that automates real browser sessions to interact with AI web interfaces. No API keys require
 > L23: ## Supported providers
+> L53: Your app → POST /api/ask → browser-ai-bridge
 
 ## 星数曲线
 
@@ -54,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-07 · 置信度 high · 依据 README sha `f3947452b8fb` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-27 · 置信度 high · 依据 README sha `46277638fbb0` · [字段定义](../../DATASET.md)*

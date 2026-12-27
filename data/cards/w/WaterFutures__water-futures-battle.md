@@ -2,9 +2,9 @@
 
 ⭐ 18 · Jupyter Notebook · MIT · 推送 2026-11-05 · [GitHub](https://github.com/WaterFutures/water-futures-battle) · [官网](https://waterfutures.github.io/water-futures-battle/) · 组织维护
 
-**WDSA/CCWI 2026 供水系统深度不确定性设计竞赛的官方仓库**
+**面向科研的水系统规划不确定性测试床与竞赛基准**
 
-The Battle of the Water Futures 竞赛的 GitHub 门户：竞赛在 2026 年 5 月于塞浦路斯帕福斯举办的 WDSA/CCWI 2024 联合会议上进行，任务是长期视野下在深度不确定性中分阶段设计并运行供水分配系统。README 本身仅提供竞赛介绍与外部链接（官网、Zenodo 仓库、arXiv 问题描述、GitHub 讨论页与联系邮箱），不含代码、数据或安装说明。由 Water-Futures 团队组织，受欧盟 ERC Horizon 2020 资助（Grant No. 951424）。
+Battle of the Water Futures 是围绕 WDSA/CCWI 2026 会议组织的水分配系统竞赛，提供一个在深度不确定性下评估大规模供水网络规划与管理适应性方法的测试床。仓库包含测试床的 Python 库实现（pip 包 water-futures-battle）、数据生成流程、示例求解方案（masterplans）、竞赛结果可视化分析脚本与基准问题实例生成，首个实例设定为假想的荷兰国家管网。面向水系统研究者与竞赛参与者。
 
 ## 筛选速览
 
@@ -12,7 +12,7 @@ The Battle of the Water Futures 竞赛的 GitHub 门户：竞赛在 2026 年 5 �
 |---|---|---|
 | AI 角色 | `ai-knowledge` | 知识聚合/清单类 |
 | 许可风险 | `permissive` | MIT |
-| 部署形态 | `None` |  |
+| 部署形态 | `library` | 以包/库形式分发 |
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |
 | 安装摩擦 | `low` | 无编译、无系统依赖或容器化 |
@@ -20,24 +20,26 @@ The Battle of the Water Futures 竞赛的 GitHub 门户：竞赛在 2026 年 5 �
 
 ## 能力要点
 
-- 任务为深度不确定性下的供水系统分阶段设计与运行
-- 竞赛详情托管于官网与 Zenodo，问题描述发布于 arXiv
-- 由 KWR Water-Futures 团队组织，获 ERC Horizon 2020 资助
+- pip 安装的 Python 测试床库，含示例脚本与测试
+- 生成深度不确定性下 WDS 规划基准问题实例
+- 竞赛数据集与分析工具归档（Zenodo）
+- MIT 源码 + 第三方数据 + CC BY 4.0 数据集的分层许可
 
 ## 适用场景
 
-- 参加 2026 年供水系统设计竞赛并获取官方资料入口
-- 查阅深度不确定性决策与多目标优化赛题描述
-- 追踪 Water-Futures 团队的竞赛与研究活动
+- 在深度不确定性下测试供水网络规划与干预算法
+- 复现或对比 BWF 竞赛的基准结果
+- 基于测试床开展多目标优化与公平性研究
 
 ## 场景标签
 
- · 领域:城市水务/决策科学
+`科研工具` · 领域:学习与行业
 
 ## 证据(README 行号)
 
-> L4: The Battle of the Water Futures is competition hosted at the **4th International Joint Conference on Water Distribut
-> L5: The objective is to **design and operate** a water distribution system over a long-term horizon **under deep uncerta
+> L5: The BWF introduced a testbed for evaluating adaptive methodologies for large-scale WDS planning and management under
+> L6: This testbed provides the basis for generating benchmark problem instance, the first instance was the BWF competitio
+> L36: - `src/water_futures_battle/` — the Python library implementing the Battle of the Water Futures testbed.
 
 ## 星数曲线
 
@@ -53,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-10-29 · 置信度 mid · 依据 README sha `b86c75753258` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-27 · 置信度 mid · 依据 README sha `7e0a32cc304e` · [字段定义](../../DATASET.md)*

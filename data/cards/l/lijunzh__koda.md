@@ -2,9 +2,9 @@
 
 ⭐ 17 · Rust · MIT · 推送 2026-12-26 · [GitHub](https://github.com/lijunzh/koda) · [官网](https://lijunzh.github.io/koda/) · 个人维护
 
-**Rust 编写的终端 AI 编码代理：读写项目并沙箱执行命令**
+**开发者的 Rust 终端 AI 编码代理，读取/编辑项目并执行命令**
 
-面向 macOS 与 Linux 的 AI 编码代理，用 Rust 实现：读取并编辑项目文件，在内核级沙箱（macOS 用 Seatbelt、Linux 用 bubblewrap）内运行 shell 命令。提供全屏 TUI 与无界面 `koda exec` 两种运行方式，支持脚本与 CI 调用。默认 Auto 模式自动执行、破坏性命令前询问；另有 Plan 模式只读并给出方案。模型可从 15 个 provider 中选择，`koda --oss` 可在本地 llama.cpp 上启动模型且无需 API key；会话、设置与密钥存储在本机，声明无遥测。
+面向 macOS 与 Linux 的 AI 编码代理：读取并编辑项目文件，在内核沙箱中运行命令，支持终端 TUI、桌面应用（Apple Silicon）与脚本三种使用方式。提供 Auto/Plan 两种模式，破坏性命令由第二模型复核或询问用户。模型可选 15 个 provider，含本地服务器；`koda --oss` 无 API key 启动本地模型。线程、设置与密钥存于本地，无遥测。MIT 许可，经 Homebrew 或 Cargo 安装。
 
 ## 筛选速览
 
@@ -21,16 +21,15 @@
 ## 能力要点
 
 - 内核沙箱包裹每条命令（macOS Seatbelt / Linux bubblewrap）
-- 支持 15 个模型 provider，含本地服务器；`--oss` 免 API key 本地运行
-- TUI 与 `koda exec` 两种模式，后者可用于脚本和 CI
-- 拆分为多个已发布 crate，提供 JSON-RPC 2.0 客户端协议用于嵌入
+- 支持 15 个模型 provider，含本地服务器
+- koda --oss 无 API key 启动 llama.cpp 本地模型
+- 客户端 API 与 JSON-RPC 协议支持嵌入
 
 ## 适用场景
 
-- 在终端里让代理读取代码库、修改文件并运行测试排查失败用例
-- 在 CI 或脚本中通过 `koda exec` 以单条提示执行任务
+- 让代理自动修复失败的测试并执行命令
+- 在脚本或 CI 中用 koda exec 非交互运行提示
 - 无 API key 场景下用本地模型进行编码辅助
-- 需要命令在沙箱内受控执行的工作流
 
 ## 场景标签
 
@@ -40,7 +39,7 @@
 
 > L10: **Koda is an AI coding agent for macOS and Linux.** It reads and edits your
 > L22: - **Your choice of model:** [15
-> L77: |koda-core|The engine: the agent loop, tools, approval and compaction|
+> L79: |koda-oss|`koda --oss`: a local model on llama.cpp|
 
 ## 星数曲线
 
@@ -56,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-24 · 置信度 high · 依据 README sha `378cb9877e5c` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-27 · 置信度 high · 依据 README sha `cb39633010cd` · [字段定义](../../DATASET.md)*

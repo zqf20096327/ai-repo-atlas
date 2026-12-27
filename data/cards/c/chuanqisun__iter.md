@@ -2,9 +2,9 @@
 
 ⭐ 18 · TypeScript · MIT · 推送 2026-12-22 · [GitHub](https://github.com/chuanqisun/iter) · [官网](https://chuanqisun.github.io/iter/) · 个人维护
 
-**面向提示词快速迭代的 Gen AI 聊天前端**
+**面向提示词工程师的生成式 AI 聊天前端**
 
-极简风格的生成式 AI 聊天模型前端，定位为提示词工程师的试验场：凭据存于浏览器、请求直连 API 无中间层；支持在对话中途热切换 API 端点与模型而不丢进度。功能包括 Markdown 渲染与代码高亮、SVG/HTML/Mermaid/TS/React 的 Artifacts 实时预览、TypeScript 解释器（可访问 NPM 注册表与虚拟文件系统）、视觉/语音/PDF 输入，以及通过 run/edit/search/fetch 代码块改变 LLM 行为的指令机制。支持 OpenAI、Anthropic、Google、xAI、Cerebras、Inception、OpenRouter 等多家模型提供商。
+一个极简的生成式 AI 聊天模型前端，定位为快速迭代提示词的沙盒。凭证存于浏览器、请求直连 API、无中间人。支持 API 端点与模型热切换而不丢失聊天进度，内置 Markdown/代码高亮、Artifacts 实时预览（SVG/HTML/Mermaid/TS/React）、LaTeX 数学渲染、TypeScript 解释器、视觉/语音/PDF 输入，并通过 run/edit/search/fetch 等指令块扩展模型能力（代码执行、网页搜索、URL 抓取）。README 未给出安装部署说明。
 
 ## 筛选速览
 
@@ -20,25 +20,25 @@
 
 ## 能力要点
 
-- 凭据存浏览器、请求直连 API 无中间层、无追踪
-- API 端点与模型热切换且不丢失对话进度
-- Artifacts 实时编辑预览 SVG/HTML/Mermaid/TypeScript/React
-- run/edit/search/fetch 指令代码块改变 LLM 行为并启用代码执行与联网
+- API 端点与模型热切换，保留聊天进度
+- Artifacts 实时编辑与预览 SVG/HTML/Mermaid/TS/React 代码块
+- run/edit/search/fetch 指令块扩展模型能力
+- 凭证存浏览器、请求直连 API、无追踪
 
 ## 适用场景
 
-- 快速对比不同提示词和模型的效果
-- 让 LLM 生成代码并直接在应用内运行预览
-- 通过截图或 PDF 输入做 UI 复刻等任务
-- 在一个界面里切换多家 API 提供商调试提示词
+- 在多个 API 与模型间快速迭代同一提示词
+- 对模型生成的代码进行实时编辑、预览与运行
+- 用指令块让模型执行代码、联网搜索或抓取网页
 
 ## 场景标签
 
-`提示工程` `聊天机器人` · 领域:Agent 开发
+`提示工程` · 领域:Agent 开发
 
 ## 证据(README 行号)
 
 > L3: A minimalist frontend for Gen AI Chat models, optimized for rapid prompt iteration.
+> L6: - **⚡ API endpoint and model hot-swap**: Switch between different APIs and models without losing any chat progress
 > L25: ## Supported model providers
 
 ## 星数曲线
@@ -55,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-10-31 · 置信度 high · 依据 README sha `b925fc836326` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-27 · 置信度 high · 依据 README sha `4bb3054f826f` · [字段定义](../../DATASET.md)*

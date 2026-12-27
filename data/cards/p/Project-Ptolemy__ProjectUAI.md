@@ -2,9 +2,9 @@
 
 ⭐ 51 · Lua · MIT · 推送 2026-12-26 · [GitHub](https://github.com/Project-Ptolemy/ProjectUAI) · [官网](https://project-ptolemy.github.io/ProjectUAI/) · 个人维护
 
-**在 Roblox 客户端内运行的通用 AI agent 工作区**
+**在 Roblox 内运行的通用 AI agent 工作区，接任意 OpenAI 兼容服务**
 
-一个嵌入 Roblox 执行器运行的开源 AI 工作区，提供对话、游戏状态检查、脚本构建与工具执行，采用 Claude Code 式 agent 循环。用户自行添加 OpenAI 兼容或自定义端点的服务（BYOK，不自动添加 provider），可配置每分钟请求限额与工具权限模式（默认 Allow everything，可选 Ask first）。附带 Master Vault 本地知识库、micro-goals 任务管理、子代理、UI mods 与可选本地桥（浏览器 Cowork、MCP、Obsidian）。
+开源的 Roblox 内 AI 工作区：通过 executor 加载发布客户端，用户在游戏内配置模型服务后可对话、检查游戏状态、生成脚本并运行工具，采用 Claude Code 式 agent 循环。功能包括本地知识库（Master Vault）、微目标任务管理、子代理委托、UI 模组、代码工作区，以及可选的本地桥接（浏览器 Cowork、MCP、Obsidian）。工具调用有权限模式（Allow everything / Ask first），服务限额按 RPM 配置。需 Roblox executor 运行，服务由用户自带 API key。
 
 ## 筛选速览
 
@@ -20,25 +20,26 @@
 
 ## 能力要点
 
-- Claude Code 式 agent 循环，通过原生工具检查并操作 Roblox 环境
-- 自带 API key 接入任意 OpenAI 兼容服务或自定义端点
-- 工具权限模式与子代理权限继承（Read only / Full access）
-- 可选本地桥提供 MCP 访问、CLI 路由与 Obsidian vault 支持
+- 在 Roblox 客户端内运行 agent 循环，检查游戏环境并通过原生工具执行操作
+- 接入 OpenAI 兼容服务或自定义端点，无内置强制服务，BYOK
+- 工具调用权限模式：Allow everything 与 Ask first 审阅
+- 本地桥接提供 MCP 访问、浏览器工作区与 Obsidian 支持
 
 ## 适用场景
 
-- 在 Roblox 内用自选模型对话并自动执行游戏内操作
-- 沉淀可搜索的技术配方与项目笔记到本地知识库
-- 通过子代理或脚本工作区分解并推进构建目标
+- 在 Roblox 中用 AI 检查并自动化游戏环境操作
+- 让 agent 按目标分解微目标并委托子代理执行任务
+- 在游戏内构建和维护可搜索的脚本知识库
 
 ## 场景标签
 
-`编码 Agent` `知识库管理` `AI 助手` · 领域:编码与开发
+`编码 Agent` `Agent 框架` `工作流自动化` · 领域:Agent 开发
 
 ## 证据(README 行号)
 
 > L6: An open-source AI workspace inside Roblox: chat with your chosen model, inspect
-> L24: **No provider is added automatically.** Choose a hosted service, an available free
+> L7: the game, build scripts, and run tools. Use it on its own or embed it in a host script.
+> L21: 2. Open **Providers**, add a service from the library, and select a model.
 
 ## 星数曲线
 
@@ -54,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-09 · 置信度 mid · 依据 README sha `41f7a95c2f17` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-27 · 置信度 high · 依据 README sha `8081a19db196` · [字段定义](../../DATASET.md)*

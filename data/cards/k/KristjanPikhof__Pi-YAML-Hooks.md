@@ -2,9 +2,9 @@
 
 ⭐ 18 · TypeScript · MIT · 推送 2026-12-22 · [GitHub](https://github.com/KristjanPikhof/Pi-YAML-Hooks) · [官网](https://npmjs.com/package/pi-yaml-hooks) · 个人维护
 
-**为 Pi/OMP 编码 agent 提供 YAML 钩子：守卫工具调用与自动化会话事件**
+**为 Pi/OMP 编码 agent 提供 YAML 钩子自动化配置**
 
-面向 Pi 与 Oh My Pi（OMP）两个宿主的 YAML 钩子运行器，用同一包和同一钩子格式接入。可监听 user.prompt.submit、tool.before/after、file.changed、session.idle 等事件，执行 bash、tool、notify、confirm、setStatus 等动作；bash 动作通过 stdin JSON 与 PI_* 环境变量接收上下文，tool.before 钩子可用退出码 2 阻断工具调用或改写参数。项目级钩子需 /hooks-trust 显式信任后才加载，导入其他 YAML 需环境变量开启。要求 macOS/Linux、Node.js>=22.19.0、bash，不支持 Windows。
+一个以 YAML 文件定义钩子的插件包，可在 Pi 与 Oh My Pi（OMP）两个编码 agent 宿主中使用：支持 shell 命令执行前请求批准、向提示注入项目规则、agent 编辑文件后运行检查、会话空闲时发通知等动作。项目级钩子保存在 .pi/hook 或 .omp/hook 目录，需经 /hooks-trust 信任后生效，Pi 与各 OMP profile 各自维护信任列表。运行要求 macOS/Linux、Node.js 22.19+ 与 bash，OMP 宿主另需 Bun。
 
 ## 筛选速览
 
@@ -20,25 +20,27 @@
 
 ## 能力要点
 
-- 同一包与钩子格式同时支持 Pi 与 OMP 两个宿主
-- tool.before 钩子可阻断工具调用或改写其参数
-- 事件覆盖 prompt 提交、工具调用前后、文件变更与会话生命周期
-- 项目钩子基于信任锚点加载，导入需显式环境开关
+- 同一份 YAML 钩子文件可同时用于 Pi 和 OMP 宿主
+- 支持工具调用拦截/修改、日志记录与提示上下文注入
+- 提供 /hooks-status、/hooks-validate、/hooks-trust 等校验与信任机制
+- 钩子以用户权限执行命令，按项目与 profile 分离信任列表
 
 ## 适用场景
 
-- 在编码 agent 执行危险工具调用前加确认或拦截
-- 文件变更或会话空闲时自动运行脚本与通知
-- 为提交的 prompt 动态注入系统上下文
+- 在 agent 执行 shell 命令前弹出批准确认
+- agent 修改文件后自动运行检查
+- 给项目规则注入提示上下文
+- 会话空闲时接收系统通知
 
 ## 场景标签
 
- · 领域:开发者工具/编码 agent 扩展
+`编码 Agent` `工作流自动化` · 领域:效率与自动化
 
 ## 证据(README 行号)
 
-> L3: `pi-yaml-hooks` runs YAML-configured hooks in Pi and Oh My Pi (OMP). Use it to guard tool calls, react to file and s
-> L51: |Events|`user.prompt.submit`, `tool.before.*`, `tool.after.*`, `file.changed`, `session.created`, `session.idle`, `
+> L3: Use the same YAML hooks in Pi and Oh My Pi (OMP). You can ask for approval before a shell command, add project rules
+> L11: |Pi|`pi install npm:pi-yaml-hooks`|`~/.pi/agent/hook/hooks.yaml`|
+> L12: |OMP|`omp plugin install pi-yaml-hooks`|`~/.omp/agent/hook/hooks.yaml`|
 
 ## 星数曲线
 
@@ -54,4 +56,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-10-30 · 置信度 high · 依据 README sha `940dc589b60e` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-27 · 置信度 high · 依据 README sha `37929146a951` · [字段定义](../../DATASET.md)*

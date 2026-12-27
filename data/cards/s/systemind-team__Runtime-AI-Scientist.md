@@ -1,10 +1,10 @@
 # systemind-team/Runtime-AI-Scientist
 
-⭐ 16 · Python · MIT · 推送 2026-12-08 · [GitHub](https://github.com/systemind-team/Runtime-AI-Scientist) · [官网](https://systemind-team.github.io/Runtime-AI-Scientist/) · 组织维护 · 中文 README
+⭐ 16 · Python · MIT · 推送 2026-12-08 · [GitHub](https://github.com/systemind-team/Runtime-AI-Scientist) · [官网](https://systemind-team.github.io/Runtime-AI-Scientist/) · 组织维护
 
-**多智能体 AI 科学家的运行时协调与评测层（论文官方代码）**
+**为多智能体 AI 科学家提供运行时协调机制的论文官方代码**
 
-论文 "Can AI Scientists Coordinate at Runtime?" 的官方代码，提出运行时智能体协调（RAC）：在每次交接时由当前智能体基于研究实时状态选择下一个智能体，可附加工作契约与基于产物的验证。以一套共享的 N0–R3 策略、runner、schema 与预算账本，不加修改地接入 ARK、Agent Laboratory、EvoScientist 三个 AI 科学家宿主，并在 ResearchClawBench 上评测。提供 rac-ai-scientist CLI（八个子命令）与 Docker Compose 运行方式；评测为单种子探索性研究（10 任务），作者明确邀请社区扩展实验。需 Linux + Docker 与 OpenAI 兼容端点。
+论文 Can AI Scientists Coordinate at Runtime?（arXiv 2610.00980）的官方代码与评测层：提出 Runtime Agent Coordination（RAC），在每个 agent 交接点由当前 agent 依据研究实时状态选择下一个 agent，并可选施加工作契约与基于产物的验证。集成 ARK、Agent Laboratory、EvoScientist 三个宿主，提供共享的 N0–R3 策略、runner、schema 与预算账本，在 ResearchClawBench 上评测。结果为单种子探索性评测（10 任务，ARK 为 5 个）。
 
 ## 筛选速览
 
@@ -20,16 +20,16 @@
 
 ## 能力要点
 
-- RAC：交接时由当前智能体基于实时研究状态选择下一智能体
-- 同一 N0–R3 策略接入 ARK / Agent Laboratory / EvoScientist 三个宿主
-- CLI 含 doctor/plan/run-one/score-episode 等八个子命令，多数无需模型调用
-- 上游项目经 upstream.lock.json 精确固定，评分在独立 scorer 镜像中进行
+- N0–R3 四级条件阶梯的统一评测框架与预算账本
+- 三个宿主（ARK/Agent Laboratory/EvoScientist）适配器与 Docker Compose 隔离镜像
+- 八子命令 CLI，多数命令零模型调用
+- SharedNet Room 作为 R1–R3 的通信平面，每轮 episode 需新建
 
 ## 适用场景
 
-- 复现论文中 N0–R3 条件对比实验
-- 为多智能体 AI 科学家的协调机制做受控评测
-- 参与作者列出的开放实验（更多种子/任务/模型）
+- 在 ResearchClawBench 上对比不同协调条件的宿主表现
+- 复现论文中的单种子探索性实验并扩展更多种子与任务
+- 为已有 AI-scientist 宿主接入运行时协调层
 
 ## 场景标签
 
@@ -37,9 +37,9 @@
 
 ## 证据(README 行号)
 
-> L20: **Runtime AI Scientist** is the official code for our paper **Can AI Scientists Coordinate at Runtime?** It introdu
-> L22: This repository is the integration and evaluation layer behind the paper: one shared N0–R3 policy, runner, schema s
-> L81: - **Offline development and tests:** Python 3.10 or newer. No model calls, credentials, or upstream checkouts are n
+> L21: **Runtime AI Scientist** is the official code for our paper **Can AI Scientists Coordinate at Runtime?** It introdu
+> L23: This repository is the integration and evaluation layer behind the paper: one shared N0–R3 policy, runner, schema s
+> L86: - **Live experiments:** a Linux host with Docker Compose, network access to your model provider, and disk space for
 
 ## 星数曲线
 
@@ -55,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-10-31 · 置信度 high · 依据 README sha `d6585d2608b2` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-27 · 置信度 high · 依据 README sha `b3866e962cfe` · [字段定义](../../DATASET.md)*

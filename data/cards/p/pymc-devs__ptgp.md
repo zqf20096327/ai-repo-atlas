@@ -2,9 +2,9 @@
 
 ⭐ 16 · Jupyter Notebook · MIT · 推送 2026-12-18 · [GitHub](https://github.com/pymc-devs/ptgp) · 组织维护
 
-**基于 PyTensor 的高斯过程建模库，面向实际问题的 GP 建模者**
+**面向从业者的高斯过程建模库，基于 PyTensor/PyMC**
 
-PTGP 是构建在 PyTensor 符号图之上的高斯过程（GP）Python 库，面向需要灵活 GP 建模的从业者与研究者。提供精确 GP、VFE、SVGP、VFF 四类模型，覆盖从数千到约 50 万规模的数据；内置完整核函数库、非高斯似然（Bernoulli/Poisson 等）、PyMC 先验设定与 L-BFGS-B/Adam 训练工具。关键机制是直接书写 GP 线性代数表达式，由 PyTensor 重写系统自动下推为基于 Cholesky 的高效实现。另附带供 AI 编码助手读取的文档与技能脚本。
+PTGP 是构建在 PyTensor 符号图与重写系统上的高斯过程库，提供精确 GP、VFE、SVGP（小批量训练）、VFF 等算法，完整核函数库、非高斯似然，并可与 PyMC 分布结合为超参数设置先验，默认 MAP 训练。面向需要灵活 GP 建模的从业者和研究者。提供 AGENTS.md 与 docs/agents/ 等 LLM 可读文档，支持将技能安装到 Claude Code 等编码助手。安装支持 pixi、conda、pip。PyTensor C 后端需 C++ 编译器。
 
 ## 筛选速览
 
@@ -20,20 +20,21 @@ PTGP 是构建在 PyTensor 符号图之上的高斯过程（GP）Python 库，�
 
 ## 能力要点
 
-- 四类 GP 模型：Unapproximated/VFE/SVGP/FourierFeatures1D，覆盖约 50 万规模数据
-- 基于 PyTensor 符号图与重写系统，自动将朴素线性代数下推为 Cholesky 高效实现
-- 完整核函数库与非高斯似然，支持 PyMC 先验、MAP 训练与分阶段优化
-- 提供 LLM 可读的训练调试文档（docs/agents/）与 AI 编码助手约定文件
+- 提供 exact GP、VFE、SVGP、VFF 四类模型，覆盖 N<500,000 规模
+- 完整核函数库（Matern、Gibbs、WarpedInput、分类核等）与非高斯似然
+- 超参数可设 PyMC 先验，默认 MAP 训练
+- 附带 LLM 可读的调试文档与可安装的 agent 技能
 
 ## 适用场景
 
-- 在中小到大规模数据上构建回归/分类 GP 模型
-- 利用 PyMC 分布为 GP 超参数与均值函数设定贝叶斯先验
-- 研究者基于符号图系统实现新的 GP 近似方法与自定义模型
+- 对数千到数十万条数据做高斯过程回归/分类
+- 为超参数设置先验并进行 MAP 训练
+- 处理非高斯似然（伯努利、泊松等）的 GP 建模
+- 让 AI 编码助手阅读项目文档以调试 GP 训练问题
 
 ## 场景标签
 
- · 领域:机器学习/概率编程
+ · 领域:机器学习/贝叶斯建模
 
 ## 证据(README 行号)
 
@@ -55,4 +56,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-10-31 · 置信度 high · 依据 README sha `8c9e76006235` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-27 · 置信度 high · 依据 README sha `31ffb947a45d` · [字段定义](../../DATASET.md)*

@@ -1,10 +1,10 @@
 # 0xclaw-ai/0xClaw
 
-⭐ 17 · Python · MIT · 推送 2026-11-04 · [GitHub](https://github.com/0xclaw-ai/0xClaw) · [官网](https://0xclaw-ai.github.io) · 组织维护 · 中文 README
+⭐ 17 · Python · MIT · 推送 2026-11-04 · [GitHub](https://github.com/0xclaw-ai/0xClaw) · [官网](https://0xclaw-ai.github.io) · 组织维护
 
-**自主黑客松参赛 agent：从调研到编码、测试、提交全自动运行**
+**自主参赛的 hackathon agent：给 URL 即完成研究到提交**
 
-给 0xClaw 一个黑客松页面 URL，它在本机自主执行研究、方案生成、架构规划、编码、测试、文档到提交的多阶段流水线。默认通过 Z.ai API（glm-5.1）推理，可切换 FLock.io、Claude Code 后端；论文配套的 BudgetRouter 与 DeadlineFramer 为独立仓库的可选组件（本地 Qwen3.5-2B LoRA 推理、阶段预算与截止时间调节）。以 Python 包安装，提供交互式 CLI、会话管理与 Telegram/Discord/飞书/钉钉等多消息通道适配。
+0xClaw 是一个自主开放型 agent，输入 hackathon 链接后在本地机器上自主完成研究、创意、选题、规划、编码、测试与提交文档七个阶段的工作，并在聊天中继续迭代已完成项目。核心机制为阶段感知的预算分配（BudgetRouter）与时间压力引导（DeadlineFramer），两者为可独立安装的可选组件，基于 Qwen3.5-2B 的 LoRA 适配器做本地推理。默认安装不依赖这些组件及其模型依赖。配置通过 .env 完成，示例使用 Z.ai Coding Plan 端点。
 
 ## 筛选速览
 
@@ -20,25 +20,26 @@
 
 ## 能力要点
 
-- 研究→编码→测试→提交的多阶段自主流水线（CLI 交互与 /resume 会话恢复）
-- 可选 BudgetRouter/DeadlineFramer 组件：本地模型阶段预算与截止时间控制
-- 10 种消息通道适配（Telegram/Discord/Slack/飞书/钉钉/QQ/WhatsApp 等）
-- EMNLP 2026 论文配套项目，附 Hugging Face 模型与数据集
+- 七阶段自主工作流：研究、创意、选题、规划、编码、测试、提交文档
+- BudgetRouter 与 DeadlineFramer 可选组件提供阶段预算与截止时间引导
+- 配套 LoRA 训练管线、Qwen3.5-2B 适配器与脱敏数据集（Hugging Face）
+- 附论文（EMNLP 2026 Findings）、网站、演示视频与 BibTeX
 
 ## 适用场景
 
-- 把黑客松 URL 交给 agent 自主完成调研到提交的全流程
-- 按阶段调试或重跑（/redo）agent 的开发流水线
-- 通过 Telegram/WhatsApp 等消息渠道远程驱动 agent
+- 给 agent 一个 hackathon 链接，让它自主完成参赛项目
+- 研究自主 agent 在时间压力下的预算分配行为
+- 复用其训练管线与数据集做阶段路由相关研究
 
 ## 场景标签
 
-`编码 Agent` · 领域:编码与开发
+`编码 Agent` `微调` · 领域:编码与开发
 
 ## 证据(README 行号)
 
-> L3: **Autonomous hackathon agent** — give it a hackathon URL; it runs research through submission on your machine.
-> L141: ```text
+> L28: **Give 0xClaw a hackathon URL — it researches, codes, tests, and prepares the submission on your machine.**
+> L29: Its seven-phase workflow covers research, ideas, selection, planning, coding,
+> L6:  Autonomous open-ended agents with phase-aware budget allocation and temporal pressure
 
 ## 星数曲线
 
@@ -54,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-10-31 · 置信度 mid · 依据 README sha `e814d093ae30` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-27 · 置信度 mid · 依据 README sha `810fbdaa7116` · [字段定义](../../DATASET.md)*

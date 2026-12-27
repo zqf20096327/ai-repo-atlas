@@ -2,9 +2,9 @@
 
 ⭐ 17 · Python · NOASSERTION · 推送 2026-12-24 · [GitHub](https://github.com/vast-data/vast-admin-mcp) · [官网](https://pypi.org/project/vast-admin-mcp/) · 组织维护
 
-**面向 VAST Data 集群管理的 MCP 服务器，供 AI 助手调用**
+**面向 VAST 集群管理员的 MCP 服务器：让 AI 工具执行存储监控与管理**
 
-实现 Model Context Protocol 的服务器，为 AI 助手提供与 VAST 存储集群交互的工具：静态列表工具（集群状态、性能指标、用户查询）与基于 YAML 模板自动生成的动态列表工具；以 --read-write 启动后可创建 view、快照与克隆。支持 stdio 与 HTTP 传输，HTTP 模式提供 Bearer token 与 OAuth/OIDC 认证、SSL/TLS、Kubernetes/OpenShift 部署清单，凭据可经 keyring 或 K8s Secrets 存储。同时提供独立 CLI。面向集群与租户管理员使用，需 Python 3.10+ 与 jq。
+将 VAST 数据集群的管理操作通过 MCP 协议暴露给 AI 工具（Cursor、Claude Desktop、VS Code、Windsurf），供集群管理员与租户管理员使用。提供集群/视图/租户/配额/快照/告警/硬件的列举与监控、性能图表与数据流图；默认只读，加 --read-write 后开放视图/快照/配额/用户等创建删除工具，且所有变更调用须经 API 白名单。支持 stdio 或 HTTP 传输（bearer token 或 OAuth/OIDC 认证），凭据可经 keyring/环境变量/K8s secrets 提供，列表工具可通过 YAML 模板定制。要求 Python 3.10+ 与 jq。
 
 ## 筛选速览
 
@@ -20,25 +20,25 @@
 
 ## 能力要点
 
-- MCP 工具覆盖集群列表、性能指标与用户查询
-- YAML 模板自动注册动态列表工具，支持用户修改
-- HTTP 传输 + Bearer/OAuth/OIDC 认证 + SSL/TLS
-- 提供 Docker 构建脚本与 Kubernetes/OpenShift 部署清单，凭据支持 K8s Secrets
+- 通过 MCP 向 AI 工具暴露集群监控、管理与诊断操作
+- 默认只读；--read-write 模式开放创建/删除工具并经 API 白名单限制
+- stdio/HTTP 双传输，支持 bearer token、OAuth/OIDC 与 per-request 凭据
+- YAML 模板驱动的动态工具扩展与 Kubernetes/Helm/systemd 部署支持
 
 ## 适用场景
 
-- 让 Claude Desktop/Cursor 等 AI 助手查看 VAST 集群状态与性能
-- 通过 AI 助手创建 NFS/S3 视图、快照与克隆（read-write 模式）
-- 在 Kubernetes/OpenShift 环境以 HTTP 方式远程接入 MCP 服务器
+- 在 IDE 中用自然语言查询 VAST 集群容量、性能与告警
+- 让 AI 助手创建 NFS 视图、快照或设置配额（需 --read-write）
+- 通过 HTTP/远程方式为 Kubernetes 环境部署集中管理入口
 
 ## 场景标签
 
- · 领域:存储基础设施管理/AI 工具集成
+ · 领域:基础设施/存储管理
 
 ## 证据(README 行号)
 
-> L8: VAST Admin MCP Server is a Model Context Protocol (MCP) server for VAST Data administration tasks. It provides AI as
-> L14: - **MCP Integration**: Full MCP server implementation for AI assistant integration
+> L8: VAST Admin MCP exposes VAST cluster admin operations to MCP-capable AI tools (Cursor, Claude Desktop, VS Code, Winds
+> L327: - **fastmcp** — MCP server framework
 
 ## 星数曲线
 
@@ -54,4 +54,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-10-30 · 置信度 high · 依据 README sha `a802d0739255` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-27 · 置信度 high · 依据 README sha `7b33d86deacd` · [字段定义](../../DATASET.md)*

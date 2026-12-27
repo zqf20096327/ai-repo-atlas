@@ -2,9 +2,9 @@
 
 ⭐ 17 · TypeScript · Apache-2.0 · 推送 2026-12-26 · [GitHub](https://github.com/PerryLink/dsh-output-styles) · [官网](https://www.npmjs.com/package/dsh-output-styles) · 个人维护 · 中文 README
 
-**DeepSeek Harness 插件：运行时切换模型输出风格并会话级持久化**
+**为 DeepSeek Harness 提供运行时可切换的模型输出风格插件**
 
-Claude Code outputStyles 在 DeepSeek Harness（DSH）中的对应实现：提供 /style 命令在会话内切换输出风格，选择持久化于 output_style 存储域（按 sessionId 键控），通过 systemPrompt.section() 注入在每次提示词组装时生效。内置 concise、explanatory、formal、learning、proactive、step-by-step 六种风格（Markdown 文件+frontmatter），兼容 Claude Code outputStyles JSON，支持分层 stylesDir、热重载、按工具/会话的渲染规则与 /transcript 会话导出。通过 dsh plugin 命令安装，Node ≥22.19 或 ≥24。
+DeepSeek Harness 的社区插件，将模型输出风格定义为 Markdown 文件：内置 6 种风格（concise/explanatory/formal 等），通过 /style 命令或 Web 选择器按会话切换，选择写入 output_style 存储域并在每轮提示词组装时经 systemPrompt.section() 注入。支持 stylesDir 自定义风格热更新、output.render.* 呈现注册表、/transcript 会话导出（落盘需审批）、超长风格截断。要求 DSH 0.4.x 与 Node 24.x，Apache-2.0 许可，与 DeepSeek 官方无关。
 
 ## 筛选速览
 
@@ -20,16 +20,16 @@ Claude Code outputStyles 在 DeepSeek Harness（DSH）中的对应实现：提�
 
 ## 能力要点
 
-- /style 命令运行时切换风格，按 sessionId 会话级持久化并跨重启保留
-- 系统提示注入（systemPrompt.section），风格体按 maxStyleChars 预算截断
-- Claude Code 对齐：outputStyles JSON 兼容、分层 stylesDir、热重载、项目默认风格回退
-- 渲染器注册表（output.render.*）与 /transcript 会话导出（Markdown/HTML）
+- 6 种内置输出风格，Markdown 文件自定义并支持热更新
+- /style 按会话持久化切换，经 systemPrompt 注入不影响其他会话
+- /transcript 导出 Markdown/HTML 会话记录，落盘走审批门禁
+- 声明 fs/storage/settings 六项权限与字符上限截断机制
 
 ## 适用场景
 
-- 在 DSH 会话中让模型回答更简洁或更详尽而不改代码
-- 按工具类型自动应用渲染规则（如 bash 输出用 concise）
-- 把会话渲染导出为 Markdown/HTML 文档
+- 在 DSH 会话中用 /style concise 让后续回复保持简洁
+- 团队编写统一风格的 Markdown 模板热加载到选择器
+- 导出会话记录为 Markdown/HTML 存档
 
 ## 场景标签
 
@@ -37,8 +37,8 @@ Claude Code outputStyles 在 DeepSeek Harness（DSH）中的对应实现：提�
 
 ## 证据(README 行号)
 
-> L63: `dsh-output-styles` is the Claude Code `outputStyles` equivalent for DeepSeek Harness: a `/style` command that swit
-> L7: **Claude Code `outputStyles` for DeepSeek Harness** — switch the model's output style at runtime, per session, durab
+> L23: `dsh-output-styles` 是 DeepSeek Harness 的 Claude Code `outputStyles` 等价实现。它将模型输出风格定义为普通 Markdown 文件，内置 6 种开箱即用的风格，通过
+> L39: - **按会话持久化与系统提示注入**：风格选择写入 `output_style` 存储域，通过 `systemPrompt.section()`（默认排序 `90`）在每次请求组装时注入，不影响其他会话。
 
 ## 星数曲线
 
@@ -54,4 +54,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-10-31 · 置信度 high · 依据 README sha `961174be1b62` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-27 · 置信度 mid · 依据 README sha `29e6ec15fc03` · [字段定义](../../DATASET.md)*

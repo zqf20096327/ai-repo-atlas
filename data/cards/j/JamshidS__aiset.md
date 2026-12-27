@@ -2,9 +2,9 @@
 
 ⭐ 18 · Python · MIT · 推送 2026-12-25 · [GitHub](https://github.com/JamshidS/aiset) · [官网](https://pypi.org/project/aiset-cli/) · 个人维护
 
-**把仓库变成带持久记忆的 Claude Code 多 agent 团队**
+**把代码仓库组织成 Claude Code 智能体团队的开发工具**
 
-面向使用 Claude Code 的开发者：`aiset-init` 扫描一个或多个仓库，生成 PM、每仓库/栈一名工程师、QA 与集成检查员等 subagent 文件，写入 `<folder>/.claude/`。约定与经验以 Markdown/JSON 简报和任务剧集形式保存在工作区，跨任务复用。本地仪表盘（仅绑定 127.0.0.1）实时展示各 agent 的任务、模型与 token 成本，并提供 `teammap` 代码检索工具（端点溯源、变更影响、测试失败分组）。模型调用全部经用户自己的 Claude Code 配置；零运行时依赖，需 Python 3.9+ 与 Git，TypeScript 索引另需 Node.js。
+一个 CLI 工具（PyPI 包 aiset-cli）：扫描仓库或 monorepo 后，通过 aiset-init 生成 PM、每仓库/技术栈一名工程师、QA 与集成检查器的 Claude Code 子代理团队，并写入 .claude/ 目录。工作区记忆以纯 Markdown/JSON 文件保存知识简报、笔记与任务记录，跨会话保留；本地仪表盘（127.0.0.1）实时显示各代理的读取文件、模型与 token 成本。需 Python 3.9+、Git 与 Claude Code；零运行时依赖，仅用 Python 标准库。
 
 ## 筛选速览
 
@@ -20,16 +20,16 @@
 
 ## 能力要点
 
-- `aiset-init` 自动生成 PM/工程师/QA 等 Claude Code subagent 编队
-- 工作区持久记忆：知识简报、field notes、任务剧集均为可读可编辑的纯文本
-- 本地 Office/Brain/Architecture 仪表盘，展示每 agent 任务、模型与成本
-- `teammap` 代码感知检索：端点到 handler、变更影响、测试失败分组
+- aiset-init 生成 PM+工程师+QA 团队及持久化工作区记忆（briefs/notes/episodes）
+- teammap 命令提供端点→处理函数→前端调用、变更影响与测试失败分组等代码检索
+- 本地仪表盘实时显示每个代理的任务、模型、token 与成本，架构图可导出 Mermaid
+- 零运行时依赖，仪表盘仅绑定 127.0.0.1，不读取 .env 与 secrets
 
 ## 适用场景
 
-- 多仓库/monorepo 项目用一组有记忆的 agent 并行开发
-- 跨会话保留架构约定与经验教训供 agent 复用
-- 实时查看各 coding agent 在读什么文件、花多少 token
+- 多个仓库并行开发时让代理团队分工协作并共享记忆
+- 让 AI 代理按 GitHub issue 工作并生成草稿 PR
+- 为大型 monorepo 生成可追溯的架构图与代码地图
 
 ## 场景标签
 
@@ -38,8 +38,8 @@
 ## 证据(README 行号)
 
 > L7: Turn your repositories into a team of Claude Code agents that remember what they learn,
-> L169: aiset is built on them. `aiset-init` writes the subagent files for you, one per repo or stack, with each agent's r
-> L161: - **No new data flows.** aiset reads the transcripts Claude Code already writes. Model calls go through your own C
+> L41:  Needs Python 3.9+, Git and Claude Code; TypeScript indexing also uses Node.js. Works with a folder of repositories
+> L190: aiset is built on them. `aiset-init` writes the subagent files for you, one per repo or stack, with each agent's r
 
 ## 星数曲线
 
@@ -55,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-10-31 · 置信度 mid · 依据 README sha `653644211aea` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-27 · 置信度 mid · 依据 README sha `00b807304e3e` · [字段定义](../../DATASET.md)*

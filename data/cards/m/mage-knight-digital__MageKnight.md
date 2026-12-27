@@ -4,13 +4,13 @@
 
 **Mage Knight 桌游的开源数字实现与 RL 训练环境**
 
-以三部分组成：确定性 Rust 规则引擎（8 crate、2,300+ 测试、VecDeque 效果队列与四阶段战斗）、React 19 + PixiJS v8 的浏览器六边形地图客户端（WebSocket 连接 mk-server）、以及基于 PyO3 与 Rayon 并行化的 Python 强化学习 SDK，用于训练 PPO/REINFORCE 策略梯度智能体，另含 DFS 战斗搜索 Oracle、TensorBoard 日志与回放查看器。面向单人/合作游玩与游戏 AI 研究两类用途。项目为非商业粉丝作品，不含原版卡牌扫描与美术资源，源码 MIT 许可。
+以 Rust 规则引擎为核心的开源非商业 Mage Knight 桌游数字实现：8-crate 工作区配 2300+ 测试实现确定性规则模拟（效果队列、四阶段战斗、昼夜法术），React 19 + PixiJS v8 浏览器客户端经 WebSocket 与服务器通信，支持单人/合作游玩；另提供 PyO3 绑定的 Python RL 环境与 Rayon 向量化并行环境，用于训练 PPO/REINFORCE 策略梯度智能体，附 DFS 战斗搜索 Oracle、TensorBoard 日志与回放查看器。项目为非商业粉丝作品，不含原版卡牌美术资源。
 
 ## 筛选速览
 
 | 维度 | 判定 | 备注 |
 |---|---|---|
-| AI 角色 | `ai-enhanced` | 去掉 AI 部分产品仍成立 |
+| AI 角色 | `ai-native` | 本体是模型或模型工具 |
 | 许可风险 | `permissive` | MIT |
 | 部署形态 | `None` |  |
 | 模型依赖 | — | README 未给出锁定关系 |
@@ -20,25 +20,25 @@
 
 ## 能力要点
 
-- 确定性 Rust 规则引擎，2,300+ 测试，快照式撤销
-- PyO3/Rayon 向量化并行环境训练 PPO/REINFORCE 智能体
-- 7 名英雄、120+ 行动卡、72+ 敌人定义的规则覆盖
-- DFS 战斗搜索 Oracle 与 TensorBoard 日志、回放查看器
+- 确定性 Rust 规则引擎（8 crates，2300+ 测试）与快照回退
+- PyO3 + Rayon 向量化并行 RL 环境，支持 PPO/REINFORCE 训练
+- 穷举 DFS 战斗搜索 Oracle 与 TensorBoard 日志、回放查看器
+- React 19 + PixiJS v8 六边形地图浏览器客户端
 
 ## 适用场景
 
-- 本地或无头终端环境游玩 Mage Knight 单人/合作局
-- 用 Python SDK 向量化环境训练策略梯度智能体
-- 用战斗搜索 Oracle 与课程评估套件研究组合博弈决策
+- 在浏览器上单人或合作游玩 Mage Knight 数字版
+- 训练和评估游戏 AI 策略梯度智能体
+- 将游戏作为顺序决策与组合博弈研究的基准环境
+- 本地无头模式批量跑引擎对局与测试
 
 ## 场景标签
 
-`强化学习` · 领域:训练与推理
+`强化学习` `模型评测` · 领域:评测与运维
 
 ## 证据(README 行号)
 
 > L5:  Open-source, non-commercial digital implementation and reinforcement learning environment for the Mage Knight board
-> L14: **Mage Knight Digital** brings Vlaada Chvátil's acclaimed tactical deck-building and hex-exploration tabletop game 
 > L20: 3. **High-Throughput Python RL Environment (`packages/python-sdk`)** — Native **PyO3** bindings (`mk-python`) and *
 
 ## 星数曲线
@@ -55,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-04 · 置信度 high · 依据 README sha `5ae844ebe760` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-27 · 置信度 high · 依据 README sha `beeaa02d406c` · [字段定义](../../DATASET.md)*

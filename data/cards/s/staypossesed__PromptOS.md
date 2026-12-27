@@ -2,9 +2,9 @@
 
 ⭐ 17 · TypeScript · 推送 2026-12-26 · [GitHub](https://github.com/staypossesed/PromptOS) · [官网](https://www.umprompt.com/) · 个人维护
 
-**面向普通用户的 AI 提示词构建工作台，把粗略想法转为可用提示词**
+**把粗略想法转成可执行提示词的 AI 提示词构建工作区**
 
-Umprompt 是一个 Next.js 15 构建的 Web 工作台，帮助不熟悉提示词工程的用户把粗略想法整理为结构化、可复制到 Claude/Cursor/ChatGPT 等助手的提示词。流程为：输入想法、按需回答最多两个澄清问题、生成结果、可选质量评分与优化，支持历史保存与模板。附带 Chrome 侧边栏扩展（0.1.2，商店审核中）。AI 层用 Vercel AI SDK 接入 Anthropic 与 OpenRouter；数据在 Supabase/PostgreSQL（行级安全），支付走 Stripe，提供免费生成额度与月付/买断方案。自部署需 Node.js 22+、Supabase 项目、AI provider 凭据及八个 SQL 迁移文件。
+面向普通用户（无需学习提示词工程）的 Web 工作区：以日常任务为入口，通过少量问答澄清，将粗略想法生成面向特定工具（Claude、Cursor、ChatGPT 等）的结构化提示词，支持可选评分、保存/重开/精炼/导出、私有上下文库与提示包。技术栈为 Next.js 15 + Supabase（认证与 PostgreSQL 行级安全）+ Vercel AI SDK（Anthropic/OpenRouter 后端）+ Stripe 计费，附 Chrome 侧边栏扩展。免费额度有限（注册账户每周 7 次，访客 1 次试用），付费订阅与买断通过 Stripe 管理。
 
 ## 筛选速览
 
@@ -20,16 +20,16 @@ Umprompt 是一个 Next.js 15 构建的 Web 工作台，帮助不熟悉提示词
 
 ## 能力要点
 
-- 想法到结构化提示词的生成流程，含最多两轮澄清问题与可选评分
-- 支持 Anthropic 与 OpenRouter 双 provider，可配置生成/评分模型
-- 私有上下文 profile 与可复用 playbook 库，行级安全保护
-- Chrome 侧边栏扩展（v0.1.2），与网站共享账户历史
+- 问答式引导流程：最多两轮澄清问题后生成提示词
+- 支持 Anthropic 与 OpenRouter 双后端，模型注册表匹配提供商
+- 私有库：上下文配置与可复用 playbook（需 Supabase workspace.sql）
+- Chrome 侧边栏扩展，支持英/西/俄三语界面
 
 ## 适用场景
 
-- 把模糊的想法整理成可复制给 AI 助手的提示词
-- 保存和复用上下文 profile 与提示词模板
-- 在浏览器侧边栏中随时优化和复制请求
+- 为 Claude/ChatGPT 等工具快速写出结构化提示词
+- 保存与复用个人上下文偏好和提示词模板
+- 在浏览器侧边栏中随时优化请求
 
 ## 场景标签
 
@@ -37,8 +37,8 @@ Umprompt 是一个 Next.js 15 构建的 Web 工作台，帮助不熟悉提示词
 
 ## 证据(README 行号)
 
-> L3: Turn rough ideas into clear, ready-to-use AI prompts.
-> L66: |AI|Vercel AI SDK 4 with Anthropic and OpenRouter providers|
+> L5: Umprompt helps people describe what they want without learning prompt engineering. Start with an everyday task, answ
+> L74: |AI|Vercel AI SDK 4 with Anthropic and OpenRouter providers|
 
 ## 星数曲线
 
@@ -54,4 +54,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-10-29 · 置信度 high · 依据 README sha `5f5db669ac5d` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-27 · 置信度 high · 依据 README sha `df8f7c3b257d` · [字段定义](../../DATASET.md)*

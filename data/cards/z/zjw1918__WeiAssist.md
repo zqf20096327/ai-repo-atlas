@@ -2,9 +2,9 @@
 
 ⭐ 17 · Kotlin · Apache-2.0 · 推送 2026-12-21 · [GitHub](https://github.com/zjw1918/WeiAssist) · 个人维护 · 中文 README
 
-**在 Android 手机上替用户操作手机的开源 AI 代理应用**
+**在 Android 手机上替用户操作手机的开源 AI 助手**
 
-WeiAssist（小维助手）是一个运行在 Android 手机上的开源 AI 代理，直接操作用户的应用、运行 Linux 命令、处理照片与文件，并支持多任务并行，无中间服务器，密钥保存在手机上。代理循环由内置的 Pi 或应用安装的 DeepSeek Harness 引擎执行；可选的 Gateway 应用把手机变成 AI 网关，向本机与局域网设备提供 OpenAI/Anthropic/Gemini 兼容 API。语音输入依赖用户自备的 Apple Silicon Mac 上运行的 MLX Whisper 服务器。风险操作前需用户确认。
+基于 Android 无障碍服务的 AI agent 应用，直接操作手机上的应用、运行 Linux 命令（经 Termux）、处理照片与文件，并支持多任务并行。提供三种 AI 引擎：内置 Pi、可安装的 DeepSeek Harness 与 Antigravity CLI；可选把手机经 magpie 变为局域网 AI 网关。支持 Telegram 远程对话与语音输入（需自建 Mac 端转写服务器）。无自有服务器，密钥经 Android Keystore 存于本机。安装需 Android 8.0+ 的 APK。
 
 ## 筛选速览
 
@@ -20,27 +20,26 @@ WeiAssist（小维助手）是一个运行在 Android 手机上的开源 AI 代�
 
 ## 能力要点
 
-- Pi（内置）与 DeepSeek Harness（Termux 安装）双引擎可选
-- 通过无障碍服务操作手机应用，风险操作前请求确认
-- 可选 Gateway 应用提供 OpenAI/Anthropic/Gemini 兼容的本地网关 API
-- Telegram bot 远程对话与语音消息交互
+- 三种 AI 引擎可选（Pi 内置 / DeepSeek Harness / Antigravity，均经 Termux 集成）
+- 内置 magpie AI 网关：订阅与密钥以一份 API 供本机、其他应用与局域网设备使用
+- 手机任务经无障碍服务操作应用，Send/Pay/Delete 等操作前询问确认
+- DeepSeek Harness 支持并行 subagents，每个有独立实时卡片
 
 ## 适用场景
 
-- 让 AI 代理代为操作手机上的应用（发邮件、查信息等）
-- 在手机上用 Termux 写代码、跑数据任务
-- 通过 Telegram 在远离手机时远程指挥手机
-- 把手机作为局域网内的 AI 网关供多设备调用
+- 让 AI 代为操作手机上的应用完成任务
+- 外出时经 Telegram 远程指挥家中手机干活
+- 把手机当 AI 网关给局域网内其他设备共用订阅
 
 ## 场景标签
 
-`GUI 自动化` `AI 助手` `模型网关` · 领域:Agent 开发
+`AI 助手` · 领域:对话与助手
 
 ## 证据(README 行号)
 
 > L12: WeiAssist is an open-source AI agent that operates your Android phone for you, with no server in between. It uses
-> L3:  WeiAssist (小维助手), an open-source AI agent for Android. AI engines: Pi and DeepSeek Harness. Linux tools: Termux.
-> L44: 1. Open WeiAssist and connect an AI provider: sign in with ChatGPT, SuperGrok or X Premium, or paste an API key.
+> L157: - **Three AI engines:** Pi built in, or DeepSeek Harness or Google's Antigravity in Termux, all with the same phon
+> L170: - **Phone tasks:** it can use your apps, and asks before anything like Send, Pay or Delete. After one Wireless
 
 ## 星数曲线
 
@@ -56,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-11-20 · 置信度 high · 依据 README sha `31b33eb91b4a` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-27 · 置信度 high · 依据 README sha `02f7c517452d` · [字段定义](../../DATASET.md)*

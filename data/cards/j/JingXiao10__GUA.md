@@ -1,16 +1,16 @@
 # JingXiao10/GUA
 
-⭐ 18 · Python · MIT · 推送 2026-12-18 · [GitHub](https://github.com/JingXiao10/GUA) · [官网](https://arxiv.org/abs/2609.01558) · 组织维护
+⭐ 18 · Python · MIT · 推送 2026-12-18 · [GitHub](https://github.com/JingXiao10/GUA) · [官网](https://arxiv.org/abs/2609.01558) · 个人维护
 
-**修正梯度手术与优化器不一致的 PINN 无冲突训练方法**
+**PINN 梯度冲突处理的论文官方实现，供研究者复现实验**
 
-论文官方实现：提出 Gradient-Update Mismatch（GUM）现象——梯度手术构造的无冲突方向经 Adam 等现代优化器变换后可能离开无冲突锥；GUA 在优化器变换之后，将优化器提案在正定度量下投影回无冲突锥，并可对有状态优化器的内部状态做对齐。基于 ConFIG 实现扩展，支持 6 种梯度手术方法、6 个 PDE 方程及 CelebA 多任务实验，实验在单张 RTX 4090 上运行。以 Python/PyTorch 源码仓库形式提供，需 conda 建环境并 pip 安装依赖。
+ICLR 2027 论文 Gradient-Update Alignment (GUA) 的官方代码库：在优化器变换之后对实际应用的更新做冲突处理，将其投影到当前无冲突锥体，并支持对有状态优化器内部状态的对齐。基于并扩展 ConFIG 官方实现，包含 conflictfree 核心算子库、PINN 训练器（6 个 PDE 方程、6 种梯度手术方法）与 CelebA 多任务训练入口。环境需 Python 3.10、PyTorch 2.12 与 CUDA，参考实验在单张 RTX 4090 上运行。
 
 ## 筛选速览
 
 | 维度 | 判定 | 备注 |
 |---|---|---|
-| AI 角色 | `ai-ecosystem` | LLM/agent 周边工具 |
+| AI 角色 | `ai-native` | 本体是模型或模型工具 |
 | 许可风险 | `permissive` | MIT |
 | 部署形态 | `library` | 以包/库形式分发 |
 | 模型依赖 | — | README 未给出锁定关系 |
@@ -20,26 +20,26 @@
 
 ## 能力要点
 
-- 在优化器变换后将更新投影回冲突无关锥（GUA 算子）
-- 支持 ConFIG/PCGrad/CAGrad/UpGrad 等 6 种梯度手术方法
-- 覆盖 Burgers、Schrodinger 等 6 个 PDE 基准与 CelebA 多任务实验
-- 可对有状态优化器的内部状态做再对齐
+- 对优化器变换后的实际更新做无冲突投影，并支持优化器状态对齐
+- 覆盖 6 个 PINN 方程与 6 种梯度手术方法（config/pcgrad/cagrad 等）
+- 含 CelebA 多任务实验入口，支持 2–40 个任务数
+- 6 个 PDE 基准、2/3 损失分解的可复现实验配置
 
 ## 适用场景
 
-- PINN 训练中缓解物理残差与边界条件的梯度冲突
-- 复现论文中的 GUM 现象与 GUA 对比实验
-- 在已有梯度手术方法上叠加更新级冲突修正
+- 复现论文中 PINN 无冲突训练的基准实验
+- 在现有梯度手术方法上启用 GUA 对齐并比较效果
+- 研究优化器状态与梯度冲突交互机制的实验基础
 
 ## 场景标签
 
-`模型训练` · 领域:训练与推理
+`模型训练` `科研工具` · 领域:学习与行业
 
 ## 证据(README 行号)
 
-> L33: **Gradient-Update Alignment (GUA)** operates after optimizer transformation.
-> L119: Specifically, after the optimizer transforms $a_t$ into $u_t$, GUA projects $u_t$
-> L192: conflictfree/                 Core gradient, conflict, and projection operators
+> L37: **Gradient-Update Alignment (GUA)** operates after optimizer transformation.
+> L91: Across six PDE benchmarks and two- and three-loss decompositions, GUA eliminates
+> L196: conflictfree/                 Core gradient, conflict, and projection operators
 
 ## 星数曲线
 
@@ -55,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-10-30 · 置信度 mid · 依据 README sha `3be77cefd8e0` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-27 · 置信度 high · 依据 README sha `60b3946e2cb8` · [字段定义](../../DATASET.md)*

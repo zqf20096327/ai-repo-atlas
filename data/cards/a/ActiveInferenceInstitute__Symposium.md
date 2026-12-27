@@ -2,9 +2,9 @@
 
 ⭐ 17 · Python · MIT · 推送 2026-12-26 · [GitHub](https://github.com/ActiveInferenceInstitute/Symposium) · [官网](https://activeinferenceinstitute.github.io/Symposium/) · 组织维护
 
-**Active Inference 研讨会组织与研究分析 Python 工具集**
+**为 Active Inference Symposium 提供节目组织、研究档案与发布工具**
 
-面向 Active Inference Institute 研讨会组织者的 Python 工具：管理演讲者研究档案、参与者学习计划、项目提案、文本可视化与日历导出（ICS/JSON/CSV），并以可搜索工作流将研讨会方法关联到 Institute 公开仓库。核心组织与校验流程离线运行、无需 API key；可选付费分析通过 Perplexity 做网络辅助背景研究、OpenRouter 做档案分析与课程生成，AI 产出需组织者审核后才可分享。要求 Python 3.12+ 与 uv，版本初始化支持 macOS/Linux。
+面向 Active Inference Symposium 组织者与参与者的 Python 工具集：生成讲者研究档案、参与者学习计划与项目提案，输出文本可视化（词云、嵌入图、网络图、PCA）与 ICS/JSON/CSV 日历，并发布经同意审核的公开节目页与摘要书籍（Zenodo DOI）。核心命令离线运行、无需 API key；付费 AI 分析需显式配置 Perplexity/OpenRouter 凭据，AI 生成内容须经组织者审核后才能发布。要求 Python 3.12+ 与 uv。
 
 ## 筛选速览
 
@@ -20,26 +20,26 @@
 
 ## 能力要点
 
-- 演讲者/参与者分析、课程与基于 catechism 的项目提案生成
-- 文本嵌入、网络、分布、词云与 PCA 的 PNG 可视化
-- 同意（consent）门控的公开发布流程与 intake 审查报告
-- 离线组织与校验命令，无需 API 凭证
+- 可搜索的方法枢纽与九个工作流目录，链接十个已审阅公共仓库
+- 同意感知发布：仅显式同意（yes/y/true/1）的参与者进入公开文件
+- Markdown/JSON 报告与 PNG 可视化（嵌入、网络、词云、PCA）
+- 离线初始化与验证，付费 API 调用需显式选择并可选
 
 ## 适用场景
 
-- 组织学术研讨会并管理参与者数据与公开发布
-- 为演讲者生成研究档案与参与者定制学习计划
-- 将研讨会方法与机构公开仓库建立可搜索关联
+- 组织学术研讨会节目并生成讲者档案与摘要书
+- 为参与者生成背景研究与学习课程
+- 在公开发布前审核新增内容的差异与同意状态
+- 导出会议日程到日历应用
 
 ## 场景标签
 
-`工作流自动化` `科研工具` · 领域:效率与自动化
+ · 领域:科研工具/开放科学
 
 ## 证据(README 行号)
 
-> L6: Python tools for presenter research profiles, participant learning plans, project
-> L29: These commands run offline without API keys. The website publishes a page sitemap,
-> L46: Initialization and validation run offline without API credentials. Edition initialization
+> L34: These commands run offline without API keys. The website publishes a page sitemap,
+> L108: provider availability before a paid run. Setup and tests make no paid API calls.
 
 ## 星数曲线
 
@@ -55,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-10-31 · 置信度 mid · 依据 README sha `d36a0909fbc9` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-27 · 置信度 high · 依据 README sha `4e804cda2097` · [字段定义](../../DATASET.md)*

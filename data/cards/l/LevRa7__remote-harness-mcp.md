@@ -2,9 +2,9 @@
 
 ⭐ 18 · Python · MIT · 推送 2026-12-22 · [GitHub](https://github.com/LevRa7/remote-harness-mcp) · 个人维护
 
-**把 Gemini/ChatGPT/Claude 变成远程执行节点的 MCP 服务器**
+**MCP 服务器：把 Gemini/ChatGPT/Claude 连到你设备的远程执行节点**
 
-开源 MCP 服务器，通过 SSE/Streamable HTTP/OAuth 2.1 把 Gemini、ChatGPT、Claude（含免费账户）接入用户自己的电脑、服务器或 Android 设备，使其能运行 shell 命令、读写文件、搜索索引、启动后台任务、读取遥测并回传结果。0.7.0 起无需中继网关，节点经 Tailscale Funnel 自行发布 HTTPS 地址。安全机制包括默认仅回环绑定、强制令牌/OAuth 认证、SSRF 防护、--folder/--no-shell/read_only 模式与 Docker 沙箱。提供 Windows/Linux/macOS 安装器，MIT 许可。
+开源 Model Context Protocol 服务器，通过 SSE/Streamable HTTP 与 OAuth 2.1 PKCE 将 Gemini、ChatGPT、Claude（App 与网页，含免费账号）接入用户的 PC、服务器或 Android（Termux）设备，提供 38+ 工具：shell 命令、文件读写与批量编辑、git 状态查看、媒体读取、SQLite FTS5 文件检索、定时任务与文件分享。0.7.0 起节点经 Tailscale Funnel 自发布公网 HTTPS 地址，无需 VPS/域名/端口转发；默认仅绑定回环地址、强制 token/OAuth 认证，并提供 --folder/--no-shell/read_only/Docker 沙箱等受限模式。npm 包已弃用，建议自托管或使用 Rust 后继版。
 
 ## 筛选速览
 
@@ -13,33 +13,33 @@
 | AI 角色 | `ai-ecosystem` | LLM/agent 周边工具 |
 | 许可风险 | `permissive` | MIT |
 | 部署形态 | `desktop` | 安装包/桌面程序 |
-| 模型依赖 | — | README 未给出锁定关系 |
+| 模型依赖 | locked-api |  |
 | 硬件要求 | — | 无带数字的原话,不猜 |
 | 安装摩擦 | `medium` | 含编译或系统依赖之一 |
 | 成熟度 | — | 结构信号不足 |
 
 ## 能力要点
 
-- 连接 Gemini/ChatGPT/Claude（App & Web，含免费账户）远程执行任务
-- 0.7.0 起经 Tailscale Funnel 自发布地址，无需 VPS 中继
-- shell/文件/索引/分享/遥测等 MCP 工具集，支持 Termux 运行于 Android
-- 强制认证、SSRF 防护、read_only/--no-shell/Docker 沙箱隔离
+- 38+ MCP 工具：shell 执行、文件读写/批量编辑、git 查看、媒体读取与 OCR、文件搜索
+- 节点经 Tailscale Funnel 自发布公网地址，无需 VPS、域名或端口转发
+- OAuth 2.1 PKCE S256 与 token 认证，支持 --folder/--no-shell/read_only/Docker 沙箱受限模式
+- Android 手机/平板可在 Termux 中运行同一节点，支持移动端 Gemini 应用
 
 ## 适用场景
 
-- 在手机聊天中远程管理家里的服务器和电脑
-- 让 AI 助手拉取代码、跑测试并回报失败原因
-- 无公网 IP/端口转发的 NAT 环境下远程访问自己的机器
+- 在手机聊天里让 AI 检查家里服务器进程、磁盘等状态
+- 让 Gemini 拉取代码、跑测试并汇报失败原因
+- 多台机器（含 Android 设备）注册为同一 AI 客户端的执行节点
 
 ## 场景标签
 
-`AI 助手` · 领域:对话与助手
+ · 领域:AI 工具接入/远程运维自动化
 
 ## 证据(README 行号)
 
 > L3: > **An open-source MCP server that turns Gemini, ChatGPT, and Claude (App & Web — including free accounts!) from a c
-> L11: **Remote Harness MCP** closes that gap. It is a free, open-source **Model Context Protocol (MCP)** server that conn
-> L35: - **Loopback-only bind (`127.0.0.1`)** — the standalone server never listens on `0.0.0.0` by default; public ingres
+> L22: **Remote Harness MCP** closes that gap. It is a free, open-source **Model Context Protocol (MCP)** server that conn
+> L24: - runs shell commands and scripts (`python`, `powershell`, `bash`, `cmd`), builds and tests code;
 
 ## 星数曲线
 
@@ -55,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-11-28 · 置信度 mid · 依据 README sha `79a45e01716d` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-27 · 置信度 mid · 依据 README sha `9f2782239dfc` · [字段定义](../../DATASET.md)*

@@ -1,10 +1,10 @@
 # Apertur3/headroom
 
-⭐ 18 · TypeScript · NOASSERTION · 推送 2026-12-25 · [GitHub](https://github.com/Apertur3/headroom) · [官网](https://github.com/Apertur3/headroom#readme) · 组织维护
+⭐ 18 · TypeScript · NOASSERTION · 推送 2026-12-25 · [GitHub](https://github.com/Apertur3/headroom) · [官网](https://github.com/Apertur3/headroom#readme) · 个人维护
 
-**AI 编程代理的配额监测守护进程：读订阅限额，答 go/wait/reroute**
+**为 AI 编码代理读取订阅限额的守护进程：回答 go/wait/reroute**
 
-面向使用 Claude、Codex、Kimi 等订阅服务的 AI 编程代理用户：本地守护进程 headroomd 读取各服务报告的 5 小时与每周限额，通过 CLI 或 MCP 回答 can/gate/route 决策，支持容量预留与租约，读取过期时输出 UNKNOWN 而非数字。可读取 Claude、Codex、Kimi、Antigravity、Grok 及本地 vLLM/llama.cpp 池。macOS 为主平台，Windows 为实验性；依赖厂商私有端点，Antigravity 与 Grok 支持为实验性。
+headroomd 守护进程读取 Claude、Codex、Kimi 订阅服务的 5 小时/周/月限额（Antigravity 与 Grok 为实验性），并探测本地 vLLM 或 llama.cpp 服务是否空闲，通过 CLI 或 MCP 向编码代理返回 go、wait 或 reroute 决策；读取失败或过期时输出 UNKNOWN 而非数字。支持容量预约、租约、路由回退与历史记录，无遥测、零运行时依赖。面向让多个代理分发任务的开发者，提供 npm/Homebrew 安装与 Claude Code 插件。
 
 ## 筛选速览
 
@@ -16,20 +16,20 @@
 | 模型依赖 | local-ok | 支持本地模型 |
 | 硬件要求 | — | 无带数字的原话,不猜 |
 | 安装摩擦 | `low` | 无编译、无系统依赖或容器化 |
-| 成熟度 | `idea` | |
+| 成熟度 | — | 结构信号不足 |
 
 ## 能力要点
 
-- 读取 5 个订阅服务与 vLLM/llama.cpp 两类本地池的配额
-- can/gate/route 决策、容量预留与租约机制，支持协作式调度
-- CLI 与 MCP 双通道，提供 Claude Code 插件
-- 读取过期或失败时输出 UNKNOWN，不伪造数字；零遥测
+- 读取 5 个订阅服务限额与 2 类本地服务器（vLLM/llama.cpp）状态
+- 通过 CLI 与 MCP 提供 can/gate/route 决策与容量预约
+- Claude Code 插件与 hook：每次 prompt 附带一行配额信息
+- 读取失败/过期输出 UNKNOWN，无遥测、零运行时依赖
 
 ## 适用场景
 
-- 代理派发任务前先检查订阅账户剩余配额
-- 多代理并发作业时预留容量避免超限
-- 限额不足时按回退清单切换到其他账户或本地池
+- 多个编码代理并行分发任务前检查账户余量
+- 配额不足时自动路由到回退账户或本地服务器
+- 在终端查看各账户用量百分比、重置时间与节奏状态
 
 ## 场景标签
 
@@ -37,8 +37,7 @@
 
 ## 证据(README 行号)
 
-> L5: headroomd reads the 5-hour and weekly limits your subscriptions report and answers go, wait or reroute, over the CLI
-> L168: |Works with|Claude Code through MCP (registered with `claude mcp add`, covered by `mcp-registration.test.ts` and `
+> L5: headroomd reads the 5-hour, weekly and monthly limits that Claude, Codex and Kimi report (Antigravity and Grok are e
 > L180: One daemon reads quota across Claude, Codex, Antigravity, Grok, Kimi, and local vLLM or llama.cpp
 
 ## 星数曲线
@@ -55,4 +54,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-10-26 · 置信度 high · 依据 README sha `845199c917fe` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-27 · 置信度 high · 依据 README sha `1e6ac0c171a6` · [字段定义](../../DATASET.md)*

@@ -2,9 +2,9 @@
 
 ⭐ 17 · Python · Apache-2.0 · 推送 2026-11-07 · [GitHub](https://github.com/prompt-armor/prompt-armor) · [官网](https://pypi.org/project/prompt-armor/) · 组织维护
 
-**离线 LLM 提示注入检测器：5 层并行分析，毫秒级判定**
+**离线运行的 LLM 提示注入与越狱检测库**
 
-面向 LLM 应用开发者与安全工程师的提示注入/越狱检测库。Python 安装后提供 analyze() API 与 CLI，5 个分析层（正则、DeBERTa ONNX 分类器、FAISS 相似度匹配 2.5 万已知攻击、结构分析、Isolation Forest 异常检测）并行运行，经训练的逻辑回归元分类器融合评分，输出攻击类别、证据与置信度，无需 LLM 调用、可离线运行。支持 MCP Server、LangChain/FastAPI/Open WebUI 集成与 CI/CD 扫描。内部基准 F1 84.4%（留出集 85.5%±1.2%），需 Python 3.10+，首次运行自动下载模型。
+以 Python 库和 CLI 形式提供的提示注入检测器：并行运行 5 个分析层（正则、多语言分类模型、FAISS 相似度检索、结构分析、异常检测），用逻辑回归元分类器融合分数，输出带证据与置信度的判定，无需调用 LLM、可离线运行。附带 MCP Server 供 AI 助手调用，提供 LangChain 回调、FastAPI 中间件、CI/CD 退出码等集成方式。首次运行自动下载约 510MB 模型文件，要求 Python 3.10+。
 
 ## 筛选速览
 
@@ -20,16 +20,16 @@
 
 ## 能力要点
 
-- 5 层并行分析 + 训练的元分类器评分融合，平均延迟约 24ms
-- 识别 8 类攻击（注入、越狱、数据外泄、编码攻击等），离线运行无需 LLM
-- 提供 MCP Server、CLI、LangChain/FastAPI/Open WebUI 集成与 CI/CD 扫描
-- 基准含泄漏审计：留出集 F1 85.5%±1.2%，零日攻击召回 81%，多语言（EN/DE/ES/FR/PT）
+- 5 层并行分析 + 训练式元分类器融合，检测 8 类攻击
+- 离线运行，平均延迟约 17ms，无需调用 LLM
+- 多语言覆盖（EN/PT/ES/DE/FR 有 CI 语言一致性测试）
+- MCP Server 与 Claude Desktop、Cursor 等 MCP 客户端配合使用
 
 ## 适用场景
 
-- 在 LLM 应用入口拦截提示注入与越狱攻击
-- 通过 MCP 让 Claude Desktop/Cursor 等客户端在处理输入前先做检测
-- 在 CI/CD 流水线中批量扫描 system prompt 文件的安全性
+- 在 LLM 应用处理用户输入前检查提示注入
+- 将检测嵌入 FastAPI 服务或 LangChain 流程做安全过滤
+- 在 CI/CD 中扫描系统提示词目录并失败退出
 
 ## 场景标签
 
@@ -37,9 +37,8 @@
 
 ## 证据(README 行号)
 
+> L4:  Detect prompt injections, jailbreaks, and attacks in ~17ms. No LLM needed. Runs offline.
 > L13: **prompt-armor** runs 5 analysis layers in parallel, fuses their scores via a trained meta-classifier, and tells yo
-> L60: - **L2 Classifier** — DeBERTa-v3-xsmall (22M params) via ONNX Runtime. Understands semantic intent — catches subtle
-> L61: - **L3 Similarity** — contrastive fine-tuned embeddings + FAISS IVF cosine similarity against 25,160 known attacks.
 
 ## 星数曲线
 
@@ -55,4 +54,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-10-30 · 置信度 high · 依据 README sha `eb947e55fc03` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-27 · 置信度 high · 依据 README sha `959f174f22db` · [字段定义](../../DATASET.md)*

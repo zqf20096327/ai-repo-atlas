@@ -2,9 +2,9 @@
 
 ⭐ 17 · Python · Apache-2.0 · 推送 2026-12-17 · [GitHub](https://github.com/deoliveirajoshua/torchtangents) · 个人维护
 
-**PyTorch 版无限宽神经网络库：闭式计算 NNGP 与 NTK**
+**给 PyTorch 开发者提供无限宽 NNGP/NTK 精确计算的库**
 
-Google JAX 库 Neural Tangents 的 PyTorch 移植：在标准 PyTorch 中构建深度网络，并解析提取其无限宽极限下的 NNGP 核与 NTK 核。提供有状态 torch.nn.Module 层（可同时做有限宽前向与经验 NTK）、无状态 stax 核层、vanilla 模型自动转换（支持残差/分支结构）以及闭式无限宽训练与贝叶斯 GP 推断。要求 Python>=3.9、PyTorch>=2.2；支持 CPU 与 CUDA 12.x+ 的 NVIDIA GPU，torch.compile 在 Linux 与 Windows+WSL2 可用。
+PyTorch 原生库，将标准 torch.nn.Module 网络提升为闭式、可自动微分的无限宽 NNGP 与 NTK 核，无需重写架构。提供四个子模块：可即插即用的有状态层、函数式核构造（stax）、已有模型的自动转换（convert）、以及闭式无限宽训练与 GP 推断（predict）。支持 eager 模式与 torch.compile 加速、按批计算核矩阵。要求 Python≥3.9、PyTorch≥2.2、NumPy≥1.20；支持 CPU 与 NVIDIA GPU，自称是 Google 已归档 JAX neural-tangents 的 PyTorch 后继者，工作已被 NeurIPS 2026 OPT workshop 接收。
 
 ## 筛选速览
 
@@ -16,20 +16,20 @@ Google JAX 库 Neural Tangents 的 PyTorch 移植：在标准 PyTorch 中构建�
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |
 | 安装摩擦 | `medium` | 含编译或系统依赖之一 |
-| 成熟度 | — | 结构信号不足 |
+| 成熟度 | `idea` | |
 
 ## 能力要点
 
-- 闭式逐层递归计算 NNGP 与 NTK 核
-- convert 子模块可转换已有的 vanilla torch.nn.Module（含残差/分支图）
-- 闭式无限宽训练与 GP 推断（任意连续训练时刻 t 的预测）
+- 将 torch.nn.Module 提升为闭式无限宽 NNGP/NTK 核，无需架构重写
+- 支持有状态层与函数式（stax）两种构造方式
+- 闭式无限宽训练与 GP 推断，无需运行优化循环
 - 支持 mini-batch 核计算与 torch.compile 加速
 
 ## 适用场景
 
-- 在 PyTorch 里对已有模型提取经验 NTK 或无限宽核
-- 用 GP 闭式解做无限宽网络的训练与预测，不跑优化循环
-- 做 NTK/NNGP 理论相关的科研实验与基准测试
+- 在不重写模型的前提下计算现有 PyTorch 模型的经验 NTK
+- 用解析核做无限宽极限下的训练预测或 GP 推断
+- 在 GPU 上分批计算大规模数据集的 NTK 矩阵
 
 ## 场景标签
 
@@ -37,9 +37,9 @@ Google JAX 库 Neural Tangents 的 PyTorch 移植：在标准 PyTorch 中构建�
 
 ## 证据(README 行号)
 
-> L8: **TorchTangents** (`torchtangents`) is a **PyTorch-native** port of Google's JAX-native Neural Tangents library. It 
-> L45: |**`torchtangents.nn`**|Stateful `torch.nn.Module` drop-in layers (`Linear`, `Conv2d`, `ReLU`, `Sequential`, etc.)|
-> L48: |**`torchtangents.predict`**|Closed-form infinite-width training & Bayesian GP inference (`gp_inference`, `gradient
+> L1: TorchTangents: Neural Tangent Kernels in PyTorch
+> L20: **TorchTangents** (`torchtangents`) is a **PyTorch-native** library for exact infinite-width NNGP and NTK computati
+> L58: |**`torchtangents.predict`**|Closed-form infinite-width training & Bayesian GP inference (`gp_inference`, `gradient
 
 ## 星数曲线
 
@@ -55,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-11-18 · 置信度 high · 依据 README sha `1ed2071917f1` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-27 · 置信度 high · 依据 README sha `faa7cee6b353` · [字段定义](../../DATASET.md)*

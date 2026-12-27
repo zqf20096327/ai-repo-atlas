@@ -2,9 +2,9 @@
 
 ⭐ 17 · Ruby · MIT · 推送 2026-12-16 · [GitHub](https://github.com/RockSolt/ruby_llm-test) · 个人维护
 
-**给 Ruby 开发者的 RubyLLM 调用测试打桩 gem**
+**Ruby 应用测试中 stub RubyLLM 调用的 Gem**
 
-RubyLLM::Test 是一个 Ruby gem，为使用 RubyLLM 库的应用提供测试打桩能力：将 LLM 视为外部系统，在测试中用 stub_response/stub_responses 替换真实 LLM 调用，支持字符串（包装为 assistant 角色的 Message）、Message 对象、Hash（转为 JSON 内容）及块形式打桩。无需 API 或特定 provider 知识，可通过 requests/last_request 检查传给 LLM 的参数与工具类。通过 Gemfile 或 gem install 安装，需在测试 helper 中 require 并 prepend 模块，MIT 许可。
+面向使用 RubyLLM 库的 Ruby 应用提供测试工具：在测试环境中将 LLM 视为外部系统并对其调用进行 stub，使业务逻辑测试不发起真实 API 请求。支持以字符串、RubyLLM::Message 对象或 Hash（转 JSON）形式设定响应，多次调用可用 stub_responses 或 block 形式 with_responses 自动装配与清理；提供 requests/last_request/tool_classes 检查传入参数，默认禁用 LLM 调用并可用 with_llm_calls_enabled 或 enable/disable 方法临时开启。以 Gem 形式分发，加入 Gemfile 测试组使用。
 
 ## 筛选速览
 
@@ -20,25 +20,26 @@ RubyLLM::Test 是一个 Ruby gem，为使用 RubyLLM 库的应用提供测试打
 
 ## 能力要点
 
-- 以字符串/Message/Hash 多种形式打桩 LLM 响应
-- 通过 requests/last_request 与 tool_classes 检查传给 LLM 的参数
-- 块形式 with_responses 自动处理打桩的建立与清理
-- 无需 API 或 provider 专门知识即可打桩
+- stub_response 支持字符串、Message 对象与 Hash（JSON）三种响应形式
+- with_responses block 自动处理 stub 的装配与清理
+- requests/last_request/tool_classes 可校验传给 LLM 的参数与工具
+- 默认禁用 LLM 调用，提供临时开启机制且异常时自动恢复
 
 ## 适用场景
 
-- 对使用 RubyLLM 的业务逻辑写快速、稳定的测试
-- 验证应用传给 LLM 的提示词与工具参数
-- 避免测试中真实调用 LLM 产生的不确定性与开销
+- 在 RSpec/minitest 中隔离 LLM 外部依赖、加速并稳定测试
+- 校验应用传给 LLM 的参数与注册的工具是否正确
+- 多次 LLM 调用的流程按序返回预设响应
 
 ## 场景标签
 
- · 领域:LLM 应用测试工具
+ · 领域:开发工具/测试
 
 ## 证据(README 行号)
 
 > L8: How do you test your business logic when it interacts with large language models (LLMs)? From a testing point of vie
 > L10: Part of the appeal of the RubyLLM library is that code using it does not need to know the specifics of provider API
+> L46: RubyLLM::Models.singleton_class.prepend(RubyLLM::Test::ResolveWithTestProvider)
 
 ## 星数曲线
 
@@ -54,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-10-30 · 置信度 high · 依据 README sha `ad5becec77c2` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-27 · 置信度 high · 依据 README sha `dedf2b86e6bd` · [字段定义](../../DATASET.md)*

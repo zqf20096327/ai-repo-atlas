@@ -34,7 +34,7 @@ InfiniBot 以桌面应用（Windows/Linux）、npm 网关或 InfiniBot Cloud 三
 
 ## 场景标签
 
- · 领域:AI agent 平台/自动化
+`多智能体` `AI 助手` `编码 Agent` · 领域:Agent 开发
 
 ## 证据(README 行号)
 

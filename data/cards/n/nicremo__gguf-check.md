@@ -2,9 +2,9 @@
 
 ⭐ 17 · Python · MIT · 推送 2026-12-23 · [GitHub](https://github.com/nicremo/gguf-check) · 个人维护
 
-**扫描本地 LLM 模型文件中隐藏恶意内容的只读离线工具**
+**扫描本地 LLM 模型文件以发现隐藏恶意内容的只读工具**
 
-跨平台（macOS/Linux/Windows）安全扫描脚本，检查 GGUF、Safetensors、PyTorch/Pickle、ONNX、Keras、HDF5、Ollama 清单/模板等本地模型文件的结构异常、危险模板与已知 IOC，不加载不执行任何模型。以交互式全屏 TUI 提供三种扫描模式与 Hugging Face 远程仓库检查，也可经 CLI 在脚本/CI 中使用并导出 JSON/HTML 报告。零 pip 依赖，仅要求 Node.js 16+ 与 Python 3.8+。README 自述为实验性质，无法保证检测所有后门。
+静态扫描本地模型文件（GGUF、Safetensors、ONNX、Pickle、HDF5 等）以查找警告迹象，检查元数据、张量布局、聊天模板、runner 清单及宿主机残留痕迹。以只读方式运行，不加载模型、不执行模板，本地扫描不发起网络请求（仅 --hf 主动拉取远端仓库数据）。提供交互式 TUI 与 CLI 三种扫描强度（quick/standard/deep），输出 JSON 报告并定义退出码语义。需要 Python 3.8+，仅用标准库；README 自述为实验性，OK 结果不代表模型安全。
 
 ## 筛选速览
 
@@ -12,24 +12,24 @@
 |---|---|---|
 | AI 角色 | `ai-ecosystem` | LLM/agent 周边工具 |
 | 许可风险 | `permissive` | MIT |
-| 部署形态 | `desktop` | 安装包/桌面程序 |
+| 部署形态 | `library` | 以包/库形式分发 |
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |
 | 安装摩擦 | `low` | 无编译、无系统依赖或容器化 |
-| 成熟度 | — | 结构信号不足 |
+| 成熟度 | `idea` | |
 
 ## 能力要点
 
-- 100% 只读且离线：不加载/运行任何模型或 pickle 载荷，本地扫描零网络调用
-- 覆盖 GGUF v2/v3 全部 36 种张量类型及多种格式的结构检查与 SHA-256 IOC 匹配
-- 交互式 5 步 TUI 与 CLI 双模式，含退出码规范便于 CI/脚本集成
-- 云盘安全：不触发 iCloud/OneDrive 占位文件下载
+- 支持 GGUF v2/v3、Safetensors、ONNX、Pickle、Keras/HDF5 等格式的静态检查
+- 自动发现 Ollama、LM Studio、Hugging Face、llama.cpp 等运行器的模型目录
+- 只读且离线：不加载模型、不评估模板、本地扫描无网络请求
+- 提供 --strict JSON 输出、自检（CLI 20 项检查）与德英双语 TUI
 
 ## 适用场景
 
-- 下载/运行本地 GGUF 模型前检查是否含恶意模板或异常结构
-- 定期扫描本机 AI 应用文件夹与宿主机持久化痕迹
-- 在 CI/脚本中用 CLI 模式批量检查模型文件并按退出码处理
+- 下载陌生 GGUF 模型后先做静态检查再使用
+- 审计本机多个 LLM 运行器目录中的模型文件
+- 在自动化流水线中用 --strict JSON 对扫描结果判定
 
 ## 场景标签
 
@@ -37,9 +37,9 @@
 
 ## 证据(README 行号)
 
-> L7: Cross-platform security scanner for local AI models (macOS, Linux, Windows). Inspects **GGUF**, **Safetensors**, **P
-> L9: - **100% read-only & offline:** Never loads, runs, or executes any AI model, chat template, or pickle payload. Zero 
-> L63: - **GGUF (v2/v3, all 36 active GGML tensor types):** Header padding, inter-tensor gaps, trailing overlays behind th
+> L3: > **Experimental** static scanner for local model files on macOS, Linux and Windows. An OK result means the selected
+> L56: - **GGUF v2/v3** checks metadata, tensor dimensions and offsets, padding, gaps, appended data, chat templates, sele
+> L64: The scanner opens inputs read-only. It never loads a model, evaluates a template or runs files from an archive. Exp
 
 ## 星数曲线
 
@@ -55,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-03 · 置信度 high · 依据 README sha `90c4cc268373` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-27 · 置信度 high · 依据 README sha `3c20e8f8e39a` · [字段定义](../../DATASET.md)*

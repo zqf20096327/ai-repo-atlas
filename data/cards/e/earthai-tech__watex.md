@@ -2,9 +2,9 @@
 
 ⭐ 17 · Python · BSD-3-Clause · 推送 2026-12-26 · [GitHub](https://github.com/earthai-tech/watex) · [官网](https://watex.readthedocs.io) · 组织维护
 
-**水文地质与ML研究者：从电法数据预测地下水**
+**面向地下水勘探的 Python 机器学习工具包**
 
-面向地下水勘探的 Python 工具包：读取野外电法数据（Res2dinv、Excel、CSV），提供电阻率成像（ERP/VES/ERT）、极化（IP/SIP/SSIP/SP）、抽水试验解释、水质对比 WHO 限值与供水优先级排序；机器学习部分在未采样区域预测涌水量、渗透率并给出不确定性区间。所有方法遵循 scikit-learn 风格的 fit/summary 接口，提供命令行与管道插件机制。版本 2.0 为完全重写，v0.3 脚本需迁移；电磁方法（MT/CSAMT）已移至 pyCSAMT。
+WATex 是用于地下水勘探的 Python 工具包：从电阻率测量数据成像地下结构、用机器学习预测站点出水量与渗透率、分析抽水试验并按 WHO 限值评估水质。所有方法遵循 scikit-learn 风格的 fit/predict 接口，输出附带不确定性区间。需要 Python 3.11+，支持 Linux/macOS/Windows，提供文档、示例与命令行用法；桌面应用 SBC 为单独收费程序。
 
 ## 筛选速览
 
@@ -20,21 +20,21 @@
 
 ## 能力要点
 
-- scikit-learn 风格统一接口（fit/summary/plot，下划线结尾结果属性）
-- 电法成像与激电数据读取：Res2dinv 文件、Excel、CSV
-- ML 预测涌水量与渗透率，并输出不确定性区间
-- 自带数据集（gbalo、bagoue），示例开箱即运行
+- 电法成像：ERP 剖面、VES 测深与 ERT 二维断面，支持 Res2dinv/Excel/CSV 文件
+- 机器学习预测流量等级、预期水量与渗透率，并给出不确定性区间
+- 水文地质功能：抽水试验、长期产水量、水质对照 WHO 限值
+- 统一 scikit-learn 风格接口，支持管道链与自定义插件
 
 ## 适用场景
 
-- 用电阻率剖面为钻井选址排名
-- 解释抽水试验并评估长期产水量
-- 野外勘测前模拟验证方案能否命中目标
-- 为缺水村庄排序供水优先级
+- 钻井选址前对比多个站点的预期出水量并排序
+- 用激发极化数据区分粘土层与含水层
+- 模拟野外勘测方案以评估能否找到目标
+- 评估村庄供水缺口并确定优先援助顺序
 
 ## 场景标签
 
- · 领域:地球科学/水文地质
+`科研工具` · 领域:学习与行业
 
 ## 证据(README 行号)
 
@@ -55,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-24 · 置信度 high · 依据 README sha `5bb54e9dd8c7` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-27 · 置信度 high · 依据 README sha `7ab6ce4e230e` · [字段定义](../../DATASET.md)*

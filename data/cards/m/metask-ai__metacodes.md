@@ -1,10 +1,10 @@
 # metask-ai/metacodes
 
-⭐ 17 · Zig · MIT · 推送 2026-12-26 · [GitHub](https://github.com/metask-ai/metacodes) · [官网](https://app.metask-ai.com) · 组织维护
+⭐ 17 · Zig · MIT · 推送 2026-12-26 · [GitHub](https://github.com/metask-ai/metacodes) · [官网](https://app.metask-ai.com) · 组织维护 · 中文 README
 
-**可嵌入任意宿主的 Zig 编码 agent 运行框架与 CLI**
+**可嵌入任意宿主的 Zig 编码 agent 框架与终端 CLI**
 
-用 Zig 从零编写的 coding-agent 框架：内核固定拥有 agent 循环、权限、预算与形式化判定，插件只能收紧策略不能放宽。对外提供多种嵌入面：Zig 模块、C ABI（sdk/ 内含 C/C++/Rust 绑定，另实验性提供 Python/Node 包）、headless NDJSON、HTTP/UDS 守护进程与 Web UI。附带 TinyKG 图记忆（BM25+图遍历，无向量库）、CLI swarm 多 agent 协作、Lean 4 形式化规则等实验特性。提供 macOS/Linux 安装脚本与 Windows 安装包，源码构建需 Zig 0.16；TinyKG 源码未公开，仅以 SHA-256 固定二进制分发。
+以 Zig 从零编写的编码 agent 框架，核心定位是库而非应用：固定内核持有 agent 循环、权限、预算与形式化判定，插件只能收窄策略不能放宽。提供五种宿主接入面（Zig 模块、C ABI、Python/Node 包、headless NDJSON、HTTP/UDS 守护进程），附终端 CLI。内置 TinyKG 图记忆（BM25+图遍历，无嵌入模型）、多 agent 协作调度、四类插件与热交换 profile，支持 Anthropic/OpenAI/Gemini 协议及多家国产模型适配器，可选 Lean 4 形式化规则。安装脚本分发预编译二进制。
 
 ## 筛选速览
 
@@ -20,26 +20,27 @@
 
 ## 能力要点
 
-- 固定内核：插件无法绕过权限、预算与判定
-- 多嵌入面：C ABI、Zig 模块、NDJSON headless、HTTP/UDS 守护进程、Web UI
-- TinyKG 图记忆与持久任务 DAG，BM25 检索无向量库
-- 多 agent：host 调度团队与 worktree 隔离的 CLI swarm
+- C ABI 嵌入：C/C++/Rust/Python/Node 等任何带 FFI 的宿主均可调用
+- 固定内核：权限、预算、形式化判定不可被插件绕过或放宽
+- TinyKG 图记忆：长期记忆与持久任务 DAG，BM25+图遍历检索
+- CLI swarm 与 host-scheduled teams 支持多 agent 并行协作
 
 ## 适用场景
 
-- 把编码 agent 嵌入编辑器、CI 或桌面应用中运行
-- 在服务器上以 headless/守护进程方式批量跑 agent 任务
-- 需要长期记忆与任务 DAG 的多 agent 协作场景
+- 把 agent 循环嵌入编辑器、桌面应用、CI 或边缘设备
+- 在单个守护进程内托管多会话、多 agent 团队
+- 给编码 agent 加不依赖向量库的长期图记忆
+- 用固定内核约束插件的权限与预算边界
 
 ## 场景标签
 
-`编码 Agent` `Agent 框架` `Agent 记忆` `多智能体` · 领域:Agent 开发
+`Agent 框架` `编码 Agent` `Agent 记忆` `多智能体` · 领域:Agent 开发
 
 ## 证据(README 行号)
 
 > L14: metacodes is a coding-agent harness written from scratch in Zig. You can use
 > L17: inside surfaces that let any program host it. Those surfaces are a Zig module,
-> L216: - **Model-agnostic.** It speaks Anthropic Messages, OpenAI Chat Completions and
+> L156: - MCP and Skills;
 
 ## 星数曲线
 
@@ -55,4 +56,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-11-18 · 置信度 high · 依据 README sha `b0147d218535` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-27 · 置信度 high · 依据 README sha `24df9162833e` · [字段定义](../../DATASET.md)*

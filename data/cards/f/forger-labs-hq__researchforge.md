@@ -1,16 +1,16 @@
 # forger-labs-hq/researchforge
 
-⭐ 18 · Python · Apache-2.0 · 推送 2026-12-26 · [GitHub](https://github.com/forger-labs-hq/researchforge) · [官网](https://www.researchforgehq.com/) · 个人维护
+⭐ 18 · Python · Apache-2.0 · 推送 2026-12-26 · [GitHub](https://github.com/forger-labs-hq/researchforge) · [官网](https://www.researchforgehq.com/) · 组织维护
 
-**让 coding agent 隔夜跑实验的协议：冻结基线只留改进**
+**过夜自动跑 ML 实验的研究代理：只保留击败基线的改动**
 
-ResearchForge 是一个驱动 Claude Code、Cursor 或 API 模型做自动实验的 Python 工具：为仓库或 Kaggle 竞赛冻结基线，AI 每轮提出假设并在隔离的 git worktree 中运行、对照基线评分，保留胜出项并记录失败原因。支持终端 API key 或 Ollama 本地模型驱动、后台 auto-run 调度（launchd/systemd/Task Scheduler）、ntfy 手机通知与本地仪表盘；任何提交或发布均需人工批准。要求 Python 3.12+ 与 git。
+以 Claude Code/Cursor 插件或纯终端 CLI 形式运行的自动化实验工具：用户给出 Kaggle 竞赛或自己的仓库，AI 提出实验改动，在隔离 git worktree 中运行并与冻结基线对比，仅保留真正提升的改动；Kaggle 模式每小时跟踪公开 notebook 排名并在此基础上继续实验，任何提交/合并都需用户批准。驱动方式可选 Claude 订阅、Cursor、API key 或本地 Ollama 模型；提供 localhost 仪表盘与 ntfy 手机通知。需 Python 3.12+ 和 git。
 
 ## 筛选速览
 
 | 维度 | 判定 | 备注 |
 |---|---|---|
-| AI 角色 | `ai-native` | 本体是模型或模型工具 |
+| AI 角色 | `ai-ecosystem` | LLM/agent 周边工具 |
 | 许可风险 | `permissive` | Apache-2.0 |
 | 部署形态 | `library` | 以包/库形式分发 |
 | 模型依赖 | local-ok | 支持本地模型 |
@@ -20,26 +20,25 @@ ResearchForge 是一个驱动 Claude Code、Cursor 或 API 模型做自动实验
 
 ## 能力要点
 
-- 冻结基线 + 每轮对照评分，只保留验证过的改进
-- 实验在独立 git worktree 中运行，不触碰用户检出
-- Claude Code / Cursor / API key / Ollama 本地模型四种驱动方式
-- Kaggle 每小时检查公开 notebook 并合并为新一轮
+- 冻结基线 + 隔离 git worktree 逐轮对比，仅保留击败基线的改动
+- 每小时跟踪 Kaggle 公开 notebook 排名并自动采纳为实验轮次
+- 所有提交/合并前需用户批准，支持仪表盘与 ntfy 手机审批
+- 驱动后端可选 Claude 订阅、Cursor、API key 或本地 Ollama 模型
 
 ## 适用场景
 
-- 睡前挂上 Kaggle 竞赛，自动跟随排行榜并尝试改进
-- 给仓库定义一个指标（如 F1），隔夜自动跑实验并出晨报
-- 无编辑器环境下用终端加本地模型运行实验循环
+- 睡前给一个 Kaggle 竞赛让它整夜追赶榜单并实验
+- 对自己的仓库自动提出并验证改进指标（如 F1、延迟）的改动
+- 早晨收到简报后一键批准提交或合并获胜分支
 
 ## 场景标签
 
-`编码 Agent` `科研工具` · 领域:编码与开发
+`编码 Agent` · 领域:编码与开发
 
 ## 证据(README 行号)
 
-> L7:  Give it a Kaggle competition or your repository before bed. On Kaggle it keeps your score current: every hour it fi
-> L64: |**Every round**|The AI proposes one change → it runs on your chosen GPU, or in an isolated copy of your repo → it'
-> L130: 5. Type `/researchforge-autorun`. Each round it plans experiments, you approve the first batch, and they run in se
+> L15:  Give it a Kaggle competition or your repository before bed. On Kaggle it keeps your score current: every hour it f
+> L105: |**One-time setup**|`researchforge claude install --user`|`researchforge cursor install --user`|an API key: `expor
 
 ## 星数曲线
 
@@ -55,4 +54,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-11-19 · 置信度 high · 依据 README sha `1e1f25dd4352` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-27 · 置信度 high · 依据 README sha `4e0dfb094424` · [字段定义](../../DATASET.md)*

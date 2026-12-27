@@ -1,10 +1,10 @@
 # junginho0901/Kubeast
 
-⭐ 17 · TypeScript · MIT · 推送 2026-12-26 · [GitHub](https://github.com/junginho0901/Kubeast) · [官网](https://junginho0901.github.io/Kubeast/) · 个人维护 · 中文 README
+⭐ 17 · TypeScript · MIT · 推送 2026-12-26 · [GitHub](https://github.com/junginho0901/Kubeast) · [官网](https://junginho0901.github.io/Kubeast/) · 个人维护
 
-**多集群 Kubernetes 控制台，内置按用户权限操作的 AI 助手**
+**多集群 Kubernetes 管理控制台，内置权限受限的 AI 助手**
 
-自托管的多集群 Kubernetes 运维平台：Web UI 中跨集群查看与管理资源（工作负载、网络、存储、RBAC、GPU、Helm 等），并内置通过 tool calling 操作集群的 LLM 聊天助手，支持 OpenAI、Anthropic、Gemini、Azure OpenAI、Ollama。告警到达时 AI 用只读工具调查并留报告；AI 读取的密码/密钥/令牌在送入模型前被遮蔽；写操作经哈希链审计日志记录。通过 Helm 一行安装到 Kubernetes 或 Docker，提供 MCP server 供外部 AI agent 接入。
+Kubeast 提供一个 Web UI 管理跨多个 Kubernetes 集群的资源，覆盖 Workloads、Network、Storage、RBAC、GPU 与 Helm 操作。内置的 LLM 聊天助手可检查、诊断和变更资源，其工具调用在每个用户的权限范围内执行；敏感的密码、密钥与 token 在送达模型前会被掩码。另提供 Alertmanager/Grafana 告警的 AI 调查报告、MCP 服务器外部 agent 接入、哈希链审计日志、终端会话录制，以及默认关闭的仪表盘模块（alpha）。支持 Helm、Docker、安装脚本三种安装方式，界面支持韩文与英文。
 
 ## 筛选速览
 
@@ -20,16 +20,17 @@
 
 ## 能力要点
 
-- 多集群资源管理与按用户/按集群的 RBAC 及临时访问审批
-- AI 助手通过 tool calling 查看、诊断与变更集群资源
-- Alertmanager/Grafana 告警触发 AI 只读调查并生成报告
-- 敏感信息在到达模型前遮蔽；哈希链审计日志与会话录像
+- AI 助手工具调用在每用户 RBAC 权限内执行
+- 密码/密钥/token 在送达模型前掩码
+- 通过 MCP 服务器接入外部 AI agent
+- 哈希链审计日志与终端会话录制
 
 ## 适用场景
 
-- 跨多个 Kubernetes 集群统一管理和诊断资源
-- 告警到达后让 AI 自动调查并输出报告
-- 在不暴露密钥的前提下用对话方式操作集群
+- 在一个界面里管理多个 Kubernetes 集群的资源与 Helm 发布
+- 让 AI 助手在权限范围内排查 Pod 崩溃与告警原因
+- 对写操作与敏感操作做可审计的记录
+- 自托管环境接入 OpenAI/Ollama 等模型辅助运维
 
 ## 场景标签
 
@@ -37,8 +38,8 @@
 
 ## 证据(README 行号)
 
-> L5: A multi-cluster Kubernetes operations platform with a built-in AI assistant. In the web UI you can view and manage r
-> L13: - AI assistant with multiple LLMs (OpenAI, Anthropic, Gemini, Azure OpenAI, Ollama) that operates clusters through 
+> L5: Kubeast gives you one web UI for managing Kubernetes resources across clusters. You can work with Workloads, Network
+> L13: - Operate clusters through the AI assistant's tool calls with OpenAI, Anthropic, Gemini, Azure OpenAI, Ollama and o
 
 ## 星数曲线
 
@@ -54,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-11-02 · 置信度 high · 依据 README sha `577f893193ee` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-27 · 置信度 high · 依据 README sha `f600336d74b2` · [字段定义](../../DATASET.md)*

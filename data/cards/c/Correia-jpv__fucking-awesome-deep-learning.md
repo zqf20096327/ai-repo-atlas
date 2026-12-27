@@ -2,9 +2,9 @@
 
 ⭐ 18 · 推送 2026-11-16 · [GitHub](https://github.com/Correia-jpv/fucking-awesome-deep-learning) · 个人维护
 
-**深度学习教程、论文与社区资源的策展清单**
+**深度学习教程/论文/课程资源清单，供学习者检索**
 
-一个 awesome 风格的策展清单仓库，按目录组织深度学习资源：书籍（含 Bengio/Goodfellow 等教材及多本专著）、大学与在线课程（Stanford/MIT/CMU/Oxford 等）、视频讲座、经典论文（RNN/LSTM/Transformer/图像识别等方向共 50 余篇）以及教程链接。部分条目标注 GitHub 星标数与 fork 数。仓库本身为纯链接列表，无可安装代码、无运行组件，面向寻找学习资料的开发者与学习者。
+一个深度学习领域的 awesome 类策展清单，按书籍、课程、视频讲座、论文、教程等分类组织资源链接，每条附年份或出处说明，如 Bengio 的《Deep Learning》、Andrew Ng 的 Coursera 课程、经典论文（LSTM、GAN、ViT 等）及 TensorFlow/PyTorch 实践教程。仓库描述注明以星标和 fork 数作为展示信息，本身不含代码或模型，也不提供安装运行方式。
 
 ## 筛选速览
 
@@ -20,15 +20,16 @@
 
 ## 能力要点
 
-- 按书籍/课程/视频/论文/教程五大类组织资源条目
-- 收录 RNN、LSTM、GAN、ViT 等方向的经典论文列表
-- 部分条目附带仓库星标与 fork 数据
+- 收录 24 本深度学习书籍（L5-L30）
+- 45 门课程，覆盖 Stanford/MIT/Berkeley 等机构（L32-L79）
+- 52 篇高引论文清单（L120-L174）
+- 25 个教程条目（L176-L203）
 
 ## 适用场景
 
-- 系统查找深度学习教材与在线课程
-- 按主题检索经典深度学习论文
-- 收集深度学习入门与实践教程链接
+- 系统入门深度学习时按图索骥找书籍和课程
+- 查找某类经典论文（如 RNN、GAN、注意力机制）的原始出处
+- 为团队选培训材料时浏览视频讲座清单
 
 ## 场景标签
 
@@ -38,6 +39,7 @@
 
 > L1: ﻿# Awesome Deep Learning Awesome
 > L3: ## Table of Contents
+> L121: *You can also find the most cited deep learning papers from here*
 
 ## 星数曲线
 
@@ -53,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-10-29 · 置信度 mid · 依据 README sha `c6122e500157` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-27 · 置信度 mid · 依据 README sha `10c395d5db2e` · [字段定义](../../DATASET.md)*

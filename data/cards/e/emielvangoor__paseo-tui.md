@@ -2,9 +2,9 @@
 
 ⭐ 17 · Go · Apache-2.0 · 推送 2026-12-01 · [GitHub](https://github.com/emielvangoor/paseo-tui) · 个人维护
 
-**在终端运行并操控 Paseo 编码代理的键盘优先 TUI 客户端**
+**Paseo 的键盘优先终端客户端：在终端运行与操控编码 agent**
 
-基于 Go 与 Bubble Tea 构建的 Paseo 终端客户端，复用桌面版的 projects→workspaces→agent tabs 模型：侧边栏按项目/工作区组织代理标签页，实时流式展示代理状态、转录、工具权限与子代理；支持在会话中途切换模型与思考级别、fork 代理、粘贴图片、内置命令面板模糊搜索。通过内嵌的 JavaScript bridge 与本地或远程 Paseo daemon 通信，依赖 Paseo daemon 才能运行。提供 macOS/Linux/Windows 自包含二进制。声明为独立社区构建客户端，与 Paseo 项目无隶属关系。
+基于 Go 与 Bubble Tea 构建的 TUI 客户端，连接本地或远程 Paseo daemon（SSH/TCP），以项目→工作区→agent 标签页的结构在终端内运行与操控 Claude Code、Codex、Copilot、OpenCode、Oh My Pi 等编码 agent。实时流式展示 agent 状态、转录、权限请求与提问；支持中途切换模型、fork 会话、子代理追踪、语法高亮 diff、用量额度面板与模糊搜索。独立社区项目，与 Paseo 官方无隶属关系。运行需 Paseo daemon、JS 运行时（通常由 Paseo 应用内建）及支持真彩色的终端。
 
 ## 筛选速览
 
@@ -20,16 +20,16 @@
 
 ## 能力要点
 
-- 实时流式展示代理状态、转录与权限，无轮询
-- 单自包含二进制，覆盖 macOS/Linux/Windows (arm64/amd64)
-- fork 代理可从聊天历史开启新标签页或工作区
-- 通过 NDJSON stdio + WebSocket 与本地/远程 daemon 通信
+- 实时流式展示 agent 状态、转录、权限与提问，无轮询
+- 发送追问、粘贴图片、中途切换模型/thinking/模式，fork agent 为新标签
+- 用量面板显示各 provider 账户的会话/周窗口限额与重置倒计时
+- macOS/Linux/Windows 单一二进制分发（arm64/amd64），带签名校验的自更新
 
 ## 适用场景
 
-- 在终端内同时管理多个项目下的 AI 编码代理
-- 通过 SSH 或网络连接远程 Paseo daemon 操控代理
-- 键盘优先工作流下审查代理的工具调用与权限请求
+- 在终端内并行运行并操控多个 AI 编码 agent
+- 通过 SSH 连接远程 daemon 管理服务器上的 agent 会话
+- 查看 agent 的 token 用量、成本与上下文窗口占用
 
 ## 场景标签
 
@@ -39,6 +39,7 @@
 
 > L13: Paseo runs AI coding agents (Claude Code, Codex, Copilot, OpenCode, Oh My Pi, and more) in isolated workspaces
 > L15: away. paseo-tui gives you the desktop app's model (**projects → workspaces → agent tabs**) as a snappy TUI.
+> L19: > paseo-tui is an independent, community-built client. It is not affiliated with or endorsed by the Paseo project.
 
 ## 星数曲线
 
@@ -54,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-11-26 · 置信度 high · 依据 README sha `19a5bd1837a1` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-27 · 置信度 high · 依据 README sha `5a900604078c` · [字段定义](../../DATASET.md)*

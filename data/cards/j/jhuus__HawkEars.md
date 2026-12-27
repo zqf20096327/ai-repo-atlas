@@ -1,10 +1,10 @@
 # jhuus/HawkEars
 
-⭐ 18 · Python · MIT · 推送 2026-12-25 · [GitHub](https://github.com/jhuus/HawkEars) · 个人维护
+⭐ 18 · Python · MIT · 推送 2026-12-25 · [GitHub](https://github.com/jhuus/HawkEars) · 组织维护
 
-**检测音频录音中鸟类与两栖动物声音的桌面应用**
+**从音频录音中检测并识别鸟类等动物声音的分析工具**
 
-HawkEars 是一个声学检测桌面应用，训练模型可识别加拿大及美国北部的 381 种鸟类和 15 种两栖动物。提供 GUI（项目管理、分析、频谱图审阅与回放、导出报告）、CLI（批量分析与脚本化流程）和 Python API 三种接口。支持按地点和日期过滤罕见物种、多模型集成（1-6 个）调节速度与准确度，输出 Audacity/Raven/CSV 格式标签。安装方式包括 Windows 安装包（仅 GUI）与 pip（GUI/CLI/API）。仓库含源码与训练模型，不含训练数据。
+HawkEars 对音频录音做动物声音检测与物种识别，加拿大/北美北部目录覆盖 431 个目标（鸟类、两栖类、哺乳类），全球模式使用 11,560 个 BirdNET 类别。提供 GUI（项目管理、查看频谱图并回放审核检出）、CLI（批量分析与脚本化流程）和 Python API 三种接口，支持修正识别结果与边界、导出报告或音频标签，项目保留设置与审核历史。仓库含源码与训练好的模型，但不包含训练原始数据。
 
 ## 筛选速览
 
@@ -13,32 +13,32 @@ HawkEars 是一个声学检测桌面应用，训练模型可识别加拿大及�
 | AI 角色 | `ai-native` | 本体是模型或模型工具 |
 | 许可风险 | `permissive` | MIT |
 | 部署形态 | `library` | 以包/库形式分发 |
-| 模型依赖 | local-ok | 支持本地模型 |
+| 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |
 | 安装摩擦 | `medium` | 含编译或系统依赖之一 |
 | 成熟度 | — | 结构信号不足 |
 
 ## 能力要点
 
-- 识别 381 种鸟类与 15 种两栖动物，含物种完整类列表
-- GUI/CLI/API 三种接口，支持批量分析与审阅队列
-- 可安装 BirdNET 与 BirdCODE 模型做多模型集成与加权
-- 输出 Audacity、Raven、CSV 标签格式
+- 三种接口：GUI、CLI 与 Python API
+- 区域目录 431 目标 / 全球 BirdNET 11,560 类别
+- 支持 BirdCODE 与 BirdNET 模型及多模型集成模式
+- 可生成 BriteKit 兼容的蒸馏教师目标
 
 ## 适用场景
 
-- 批量分析野外录音并审阅鸟类检测结果
-- 生态学研究中导出声学标签与汇总报告
-- 校正识别结果并保留项目审阅历史
+- 批量分析野外录音并审阅物种检出结果
+- 修正识别与检测边界后导出音频标签数据
+- 生态学研究中的声学监测与论文引用分析
 
 ## 场景标签
 
-`目标检测` · 领域:感知与多模态
+`目标检测` `科研工具` · 领域:学习与行业
 
 ## 证据(README 行号)
 
-> L4: HawkEars is a desktop application for detecting bird and amphibian sounds in audio recordings and reviewing the resu
-> L10: - Graphical user interface (GUI) for managing projects, analyzing recordings, reviewing detections and exporting re
+> L4: HawkEars detects animal sounds in audio recordings and helps you review the results. The Canada / Northern USA catal
+> L11: - Command-line interface (CLI) for batch analysis and scripted workflows.
 
 ## 星数曲线
 
@@ -54,4 +54,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-21 · 置信度 high · 依据 README sha `c4d8752a58c2` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-27 · 置信度 high · 依据 README sha `e1133d3b4f86` · [字段定义](../../DATASET.md)*

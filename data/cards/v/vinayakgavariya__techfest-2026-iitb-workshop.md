@@ -2,9 +2,9 @@
 
 ⭐ 16 · Python · MIT · 推送 2026-12-16 · [GitHub](https://github.com/vinayakgavariya/techfest-2026-iitb-workshop) · 个人维护
 
-**面向初学者的 RAG/MCP/AI agent 纯 Python 工作坊**
+**IIT 孟买 TechFest 工作坊教程：纯 Python 从零构建 RAG/MCP/Agent**
 
-TechFest 2026（IIT Bombay）的动手教学工作坊仓库，分三个递进部分：从零实现 RAG（分块、TF-IDF 嵌入、余弦相似度、向量存储、原始 HTTP 调用 LLM，可选 PDF 支持）、实现 MCP 服务器与客户端（基于 stdio 的 JSON-RPC，可接入 Claude/Cursor/VS Code）、实现带工具调用的 agent。全程仅用 Python 标准库，无框架、无 pip 安装，采用带 # TODO 的 starter 文件加分步指南，并提供隐藏答案与 checkpoints 目录供追赶进度。
+面向 TechFest 2026（IIT Bombay）的动手工作坊教程，分三个递进部分：从零构建 RAG 聊天机器人（分块、TF-IDF 嵌入、余弦相似度、向量存储、原始 HTTP 调用 LLM）、从零实现 MCP 服务器与客户端（stdio 上的 JSON-RPC）、构建带工具调用的首个 Agent。全程仅用 Python 标准库，无 pip 依赖，通过带 TODO 的起始文件与分步指南教学，支持离线模式与 GitHub Codespaces。附 PDF 讲义，MIT 许可。
 
 ## 筛选速览
 
@@ -20,25 +20,26 @@ TechFest 2026（IIT Bombay）的动手教学工作坊仓库，分三个递进部
 
 ## 能力要点
 
-- 零依赖：仅用 Python 标准库实现 RAG、MCP 与 agent
-- MCP 服务器使用原始 JSON-RPC over stdio 实现
-- 每步提供隐藏答案与 checkpoints 目录
-- 提供 PDF 版讲义与离线模式
+- 三个递进项目：RAG、MCP、Agent，各约 35 分钟
+- 零依赖：仅 Python 标准库，无 pip install
+- 起始文件带 TODO 与 skip-ahead 机制，每步含隐藏解答
+- 支持离线模式与浏览器端 GitHub Codespaces
 
 ## 适用场景
 
-- 参加 IIT Bombay TechFest 工作坊动手练习
-- 自学理解 LangChain、向量库、MCP SDK 等框架底层原理
-- 搭建可接入 Claude Desktop / Cursor / VS Code 的 MCP server
+- 在无框架依赖下理解 RAG、MCP、Agent 的底层原理
+- 为工作坊/课堂教学准备 AI 工程入门材料
+- 在无 GPU、无 WiFi 环境下离线练习 LLM 应用开发
 
 ## 场景标签
 
-`RAG` `教程课程` · 领域:知识与检索
+`教程课程` · 领域:学习与行业
 
 ## 证据(README 行号)
 
-> L7: No frameworks, no `pip install`, no magic. Just Python's standard library and
+> L3: **Build RAG, MCP and your first AI agent from scratch, with zero dependencies.**
 > L16: |**1**|🔎 **RAG from Scratch**|A chatbot that answers questions about private documents: chunking, TF-IDF embeddings
+> L18: |**3**|🤖 **Your First Agent**|An agent that uses tools: chat memory, tool calling, the agent loop, tools discovered
 
 ## 星数曲线
 
@@ -54,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-16 · 置信度 mid · 依据 README sha `65c607658c59` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-27 · 置信度 mid · 依据 README sha `96cd3accf9e3` · [字段定义](../../DATASET.md)*

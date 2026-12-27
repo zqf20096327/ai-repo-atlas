@@ -2,9 +2,9 @@
 
 ⭐ 17 · Python · Apache-2.0 · 推送 2026-12-26 · [GitHub](https://github.com/shell-nlp/deepclaw) · 组织维护 · 中文 README
 
-**企业级智能体工作台：单进程提供 Agent 运行时、RAG 与 IM 渠道接入**
+**企业级智能体工作台：单进程承载 Agent 运行时、RAG 与渠道接入**
 
-基于 FastAPI + LangGraph 的智能体工作台与脚手架，一个进程同时提供 AG-UI 协议运行时（SSE 流式、断线重放）、通用 Agent 与 RAG 知识库问答（通过 agentId 切换）、技能管理、飞书/钉钉/微信渠道绑定、人工审批（HITL）与用户认证。会话状态经 LangGraph checkpoint 持久化到 PostgreSQL，支持多实例共享；模型走任意 OpenAI 兼容网关，支持三种执行后端与用户级容器沙箱隔离。面向需要私有化部署、统一承载多个业务智能体的团队，前端 Next.js 由同一进程托管，通过 uv 与 docker compose 安装运行。
+以 FastAPI 单进程提供 AG-UI 运行时、知识库、技能管理、IM 渠道接入与前端界面的智能体工作台。通用与 RAG 智能体通过同一 agentId 切换，会话状态由 LangGraph checkpoint 持久化到 PostgreSQL；内置飞书/钉钉/微信渠道绑定、工具调用前人工审批（HITL）、OIDC 单点登录、RBAC 角色权限、多用户沙箱隔离与日志管理。需 Python ≥3.12 与 OpenAI 兼容模型网关，前端需另行用 pnpm 启动，公开注册默认关闭、账号由管理员创建。
 
 ## 筛选速览
 
@@ -20,17 +20,17 @@
 
 ## 能力要点
 
-- 浏览器与 IM 渠道统一走 AG-UI 协议，SSE 流式返回并支持断线重放
-- 新增 Agent 只需定义 Agent 子类，注册表自动发现，无需改路由
-- RAG 混合检索（BM25 + 向量 + RRF），可选 pgvector 或 Elasticsearch 后端
-- 工具调用前人工审批（批准/编辑/拒绝），恢复走标准 resume[]
+- 统一 AG-UI 运行时：浏览器与 IM 渠道走同一 `/api/agui/runs`，SSE 流式返回与断线重放
+- 多智能体自动发现：新增 Agent 子类即被注册表加载，无需改路由
+- RAG 知识库：PostgreSQL+pgvector 或 Elasticsearch，BM25+向量+RRF 混合检索
+- HITL 审批、OIDC SSO、RBAC 与多用户沙箱隔离
 
 ## 适用场景
 
-- 统一入口承载多个业务智能体并接入飞书、钉钉、微信内部渠道
-- 私有化部署企业知识库问答，状态落自己的 PostgreSQL
-- 在关键工具调用前插入人工审批流程
-- 为每个用户分配独立沙箱容器运行 Agent 任务
+- 企业内统一入口承载多个业务智能体与知识库问答
+- 将智能体接入飞书/钉钉/微信等内部渠道并支持多用户绑定
+- 私有化部署，模型走自建 OpenAI 兼容网关、状态落自有数据库
+- 对工具调用配置人工审批与用户追问流程
 
 ## 场景标签
 
@@ -38,9 +38,9 @@
 
 ## 证据(README 行号)
 
+> L6:  一个 FastAPI 进程同时提供 AG-UI 运行时、知识库、技能、渠道接入与前端界面
 > L27: DeepClaw 把「智能体运行时」和「周边工程」收敛成一个可直接部署的服务：浏览器与 IM 渠道走同一套
-> L42: |统一 AG-UI 运行时|浏览器与渠道都调用 `/api/agui/runs`，顶层 `agentId` 选择智能体，SSE 流式返回并支持 `Last-Event-ID` 断线重放|
-> L45: |通用 Agent|基于 LangGraph / DeepAgents 构建，内置天气、网页抓取、检索等工具，支持 MCP 配置与技能包扩展|
+> L168: |智能体|LangGraph, LangChain, DeepAgents, ag-ui-langgraph|
 
 ## 星数曲线
 
@@ -56,4 +56,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-10-31 · 置信度 mid · 依据 README sha `d6bfcf7ecf8e` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-27 · 置信度 mid · 依据 README sha `9e71ee4c2192` · [字段定义](../../DATASET.md)*

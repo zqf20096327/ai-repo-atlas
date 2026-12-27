@@ -2,9 +2,9 @@
 
 ⭐ 17 · NOASSERTION · 推送 2026-12-24 · [GitHub](https://github.com/Endrx2008/skorpion_os) · [官网](https://skossite.pages.dev) · 个人维护
 
-**内置本地 AI 助手的轻量级 Linux 发行版**
+**内置本地 AI 助手 SKAI 的轻量 Linux 发行版**
 
-基于 Debian/Arch 的开源 Linux 发行版，三个版本（Cinnamon/Lite/Mantis），系统集成由 Ollama 驱动的本地 AI 助手 SKAI，组件共享单一本地模型，无云端与账号，可通过一次点击移除 AI。配套生态含本地 AI 控制中心、笔记、自然语言文件管理器、LibreOffice/Thunderbird/Firefox 扩展等。需 x86_64 AVX2 CPU、8GB 内存（推荐模型需 16GB）、4GB VRAM；首次启动需联网下载 Ollama 与模型。GPLv3 许可。
+基于 Debian 与 Arch 的开源 Linux 发行版，提供 Cinnamon、Lite（i3）、Mantis（Arch/Hyprland）三个版本，ISO 在 SourceForge 提供。内置由 Ollama 驱动的本地 AI 助手 SKAI，覆盖办公与日常计算，全套件含 SKAI Manager 开关向导及 Firefox、Thunderbird、LibreOffice 插件；SKAI Manager 可整体关闭 AI。系统强调本地运行：无云端、无账号、数据不出本机。本仓库为通用素材（logo、GRUB/Plymouth/LightDM/Ventoy 主题），应用代码在各自仓库。
 
 ## 筛选速览
 
@@ -14,32 +14,31 @@
 | 许可风险 | `none` | NOASSERTION |
 | 部署形态 | `None` |  |
 | 模型依赖 | local-ok | 支持本地模型 |
-| 硬件要求 | `gpu-8g` | |
-| 安装摩擦 | `medium` | 含编译或系统依赖之一 |
+| 硬件要求 | — | 无带数字的原话,不猜 |
+| 安装摩擦 | `low` | 无编译、无系统依赖或容器化 |
 | 成熟度 | — | 结构信号不足 |
 
 ## 能力要点
 
-- 三个版本：Cinnamon(Debian)/Lite(Debian+i3)/Mantis(Arch+Hyprland)
-- SKAI 本地 AI 助手由 Ollama 驱动，全部本地运行
-- 配套 SKAI 生态：控制中心、笔记、CLI 文件管理器、办公与浏览器扩展
-- AI 可一键移除
+- 三个版本：Debian/Cinnamon、Debian/i3、Arch/Hyprland
+- 内置 Ollama 驱动的本地 AI 助手 SKAI，无云端无账号
+- SKAI Manager 可开关 AI，向导中可选用小模型（如 qwen2.5:3b）
+- 提供 GRUB、Plymouth、LightDM、Ventoy 主题素材
 
 ## 适用场景
 
-- 想用带本地 AI 助手的 Linux 桌面系统
-- 旧硬件上跑轻量级发行版（Lite 版 i3）
-- 注重隐私、不依赖云端的本地 AI 体验
+- 想在旧电脑上跑一个带本地 AI 的轻量 Linux 系统
+- 办公套件和浏览器中直接调用本地 AI 助手
+- 不想要 AI 时可一键关闭，仅作普通 Linux 使用
 
 ## 场景标签
 
-`AI 助手` `知识库管理` · 领域:对话与助手
+`AI 助手` `推理引擎` · 领域:对话与助手
 
 ## 证据(README 行号)
 
-> L3: **A lightweight Linux distribution with a local AI built in — your butler, not your master.**
-> L9: Skorpion OS is an open source Linux distribution that ships with an integrated AI assistant, **SKAI**, powered by **
-> L11: The AI works *alongside* you, not *instead of* you. It simplifies office work and everyday computing so you have mo
+> L11: Skorpion OS is an open source Linux distribution with a built-in AI assistant, **SKAI**, powered by
+> L18: power to experts. And if you don't want the AI, SKAI Manager turns it off.
 
 ## 星数曲线
 
@@ -55,4 +54,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-11-18 · 置信度 high · 依据 README sha `4707d118c9eb` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-27 · 置信度 high · 依据 README sha `b915257f9d36` · [字段定义](../../DATASET.md)*

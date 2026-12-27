@@ -2,9 +2,9 @@
 
 ⭐ 16 · TypeScript · AGPL-3.0 · 推送 2026-12-20 · [GitHub](https://github.com/polka-codes/polka-codes) · [官网](https://polka.codes) · 组织维护
 
-**TypeScript 多 agent AI 编程助手框架，面向开发者任务规划与代码生成**
+**给开发者的命令行 AI 编码助手框架：规划、生成、审查、修复代码**
 
-基于 TypeScript 与 Bun 的 AI 编程助手框架，以 CLI（polka）提供任务规划（plan）、代码生成（code）、自动修复失败测试（fix）、AI 代码审查（review）、commit/PR 生成、检查点保存与恢复等命令。采用多 agent 协作架构（Architect、Coder 等），支持 Anthropic Claude、Google Vertex、DeepSeek、OpenAI、OpenRouter、Ollama 等多种 AI 提供方，支持 MCP 消费与暴露，可运行 MCP server 将工作流暴露给 Claude Code，并提供 GitHub Actions 集成与 GitHub App runner。运行需要 Bun≥1.0.0 与 ripgrep；项目处于活跃开发期，API 可能演进；TypeScript 自定义脚本目前进程内全权限运行，权限声明仅为预留。
+基于 TypeScript 的 AI 编码助手，以 CLI 为主要形态：通过 plan/code/fix/review/commit/pr 等命令覆盖任务规划、代码生成、自动修复失败测试、PR 与本地变更审查、提交信息与 PR 生成等环节；采用多 Agent 协作架构（Architect、Coder 等），支持自定义 TypeScript 脚本与 YAML 工作流、MCP 工具消费与对外暴露、GitHub Actions 集成（含 OIDC 认证的 runner 服务）。项目处于活跃开发期，声明尽量保持向后兼容；开发需 Bun 1.5.0+，打包后的 CLI 需 Node.js 24.15+/26+。
 
 ## 筛选速览
 
@@ -20,21 +20,21 @@
 
 ## 能力要点
 
-- plan/code/fix/review/commit/pr 等 CLI 命令覆盖开发工作流
-- 多 agent 协作架构（Architect、Coder 等专职 agent）
-- 支持 6 类 AI 提供方与 MCP 双向集成（消费外部工具、暴露工作流）
-- 检查点保存与恢复、GitHub Actions 集成、自定义 TypeScript/shell 脚本
+- plan/code/fix/review/commit/pr 等命令覆盖开发工作流
+- 多 Agent 系统（Architect、Coder 等）协作处理复杂任务
+- 支持消费外部 MCP 服务器工具，并可将自身工作流以 MCP server 暴露给 Claude Code
+- 支持 Anthropic、Google Vertex、DeepSeek、OpenAI、OpenRouter、Ollama 等多个 AI 提供方
 
 ## 适用场景
 
-- 用自然语言让 AI 规划并实现功能、修复失败测试
-- 对 PR 或本地改动做 AI 代码审查并自动应用修复
-- 通过 MCP 把 Polka 工作流接入 Claude Code 等 agent 客户端
-- 在 GitHub Actions 中通过 runner 执行 agent 任务
+- 在终端用自然语言描述任务，生成实现计划并落地代码
+- 对 PR 或本地变更做 AI 审查并自动应用修复
+- 在 GitHub Actions 中通过 mention 触发 PR/issue 处理
+- 通过 MCP 将自有工具接入 agent 工作流
 
 ## 场景标签
 
-`多智能体` `编码 Agent` `代码审查` · 领域:Agent 开发
+`编码 Agent` `多智能体` · 领域:Agent 开发
 
 ## 证据(README 行号)
 
@@ -55,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-10-30 · 置信度 high · 依据 README sha `05fd4350325b` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-27 · 置信度 high · 依据 README sha `3eb6b8d26719` · [字段定义](../../DATASET.md)*

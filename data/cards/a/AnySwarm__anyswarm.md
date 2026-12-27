@@ -2,9 +2,9 @@
 
 ⭐ 23 · TypeScript · MIT · 推送 2026-12-26 · [GitHub](https://github.com/AnySwarm/anyswarm) · [官网](https://anyswarm.github.io/anyswarm/) · 组织维护 · 中文 README
 
-**多智能体协作 TypeScript SDK 与 CLI：隔离运行并可审查**
+**给开发者构建多智能体协同的 TypeScript SDK 与 CLI**
 
-AnySwarm 提供 CLI 与 TypeScript SDK，将「智能体协作方式（Harness）」与「隔离/监督/观测（Runtime）」分离：本地可运行 Codex 或 Pi peers 执行任务，SDK 侧提供带认证的 Service 调用、Agent Profiles 权限、编排事件与独立验收检查，执行在 OpenSandbox 中隔离进行，模型凭证保留在宿主。内置 Trace Viewer 可在浏览器中查看运行时间线、Service 交接与导出工件。需 Node.js 22.19+；隔离路径需 Docker 与已安装的 Pi 或 Codex。
+AnySwarm 提供 TypeScript SDK 与 CLI，将 Agent 协作方式（Harness）与隔离、监督、观测（Runtime）分层：开发者编写宿主治理的 Services、Agent Profiles 与权限、编排与事件、独立验收检查，Runtime 负责隔离的 OpenSandbox 执行、宿主侧模型凭证管理与产物收集。CLI 支持本地 Codex 或 Pi 对等端运行任务、发送消息、spawn 分支、检查记录与关闭，并内置浏览器版 Trace Viewer 查看执行时间线。要求 Node.js 22.19+；隔离路径需 Docker 与 Pi/Codex。MIT 许可。
 
 ## 筛选速览
 
@@ -20,25 +20,25 @@ AnySwarm 提供 CLI 与 TypeScript SDK，将「智能体协作方式（Harness�
 
 ## 能力要点
 
-- CLI 启动多智能体任务并提供 list/send/spawn/inspect/close 控制
-- 内置 Trace Viewer 浏览器查看每次运行的执行记录
-- 三种协作模式文档：Subagents、TaskPool、Substrate
-- 宿主网关管理模型访问，凭证不进入沙箱
+- Harness/Runtime 分层：协作逻辑与隔离执行解耦
+- CLI 支持本地对等端、消息传递、spawn 分支与 run 记录检查
+- 内置零依赖浏览器 Trace Viewer 查看时间线与模型交换
+- 提供 Subagents/TaskPool/Substrate 三种协作模式设计配方
 
 ## 适用场景
 
-- 在本地对同一任务运行多个 coding agent 并审查各自改动
-- 用 TypeScript 编写自定义的多智能体协作 Harness
-- 在浏览器中回放与检查多智能体运行记录
+- 让多个 coding agent 在隔离沙箱中协作修改仓库
+- 构建自定义的多 Agent 编排 Harness
+- 事后审计每个 Agent 的执行记录与产物导出
 
 ## 场景标签
 
-`多智能体` `Agent 框架` · 领域:Agent 开发
+`多智能体` `Agent 框架` `编码 Agent` · 领域:Agent 开发
 
 ## 证据(README 行号)
 
-> L43: AnySwarm separates **how Agents collaborate (the Harness)** from **how Agents are isolated, supervised, and observe
-> L48: - **Isolated SDK execution** — Run `anyswarm setup` to prepare local OpenSandbox, or configure a trusted Sandbox Pr
+> L47: AnySwarm separates **how Agents collaborate (the Harness)** from **how Agents are isolated, supervised, and observe
+> L7:  Run local Codex or Pi peers on a task, inspect existing run records, or build a custom Harness with the TypeScript 
 
 ## 星数曲线
 
@@ -54,4 +54,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-25 · 置信度 high · 依据 README sha `4350dda83a74` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-27 · 置信度 high · 依据 README sha `8ad9d2807cd2` · [字段定义](../../DATASET.md)*

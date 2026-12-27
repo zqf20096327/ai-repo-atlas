@@ -2,9 +2,9 @@
 
 ⭐ 18 · MIT · 推送 2026-12-26 · [GitHub](https://github.com/archestack/best-of-ai) · [官网](https://archestack.com/best-of-ai/) · 组织维护
 
-**面向选型者的开源 AI 项目排名清单（1,801 个，21 类）**
+**开源 AI 项目排行榜：2,787 个项目按 GitHub 信号打分排名**
 
-由 Archestack 维护的开源 AI 项目排名清单：收录 1,801 个项目，覆盖聊天应用、agent 平台、RAG、模型服务、开源模型、向量数据库、网关、可观测性、MCP 服务器等 21 个类别。每个条目给出优势、弱点、规格与基于公开 GitHub 数据的评分（活跃度、维护、agent-ready 等），每两个月核对一次并每日重排两次，另提供网页版与本周星标上升榜。
+以清单形式收录 2,787 个开源 AI 项目，覆盖聊天应用、Agent 平台、RAG、模型服务、训练微调、向量数据库、网关、MCP 服务器等 21 个类别。每条条目附优势、劣势、规格与基于公开 GitHub 数据（采纳度、活跃度、可运行性等）的百分制评分，每日重排两次，并标注 GPU 需求与 arm64 支持。另提供网站版、RSS 榜单与只读 MCP 服务器（npx @archestack/mcp）供编程 Agent 查询。榜单声明独立，不收费改变排名。
 
 ## 筛选速览
 
@@ -12,7 +12,7 @@
 |---|---|---|
 | AI 角色 | `ai-knowledge` | 知识聚合/清单类 |
 | 许可风险 | `permissive` | MIT |
-| 部署形态 | `None` |  |
+| 部署形态 | `library` | 以包/库形式分发 |
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |
 | 安装摩擦 | `low` | 无编译、无系统依赖或容器化 |
@@ -20,16 +20,16 @@
 
 ## 能力要点
 
-- 1,801 个开源 AI 项目按 21 个类别排名
-- 每个条目含优势、弱点与基于公开 GitHub 信号的评分
-- 列出各项目 GPU 需求与 arm64/Apple Silicon 支持情况
-- 提供开源替代品对照表与场景化选择指南
+- 收录 2,787 个开源 AI 项目，21 个类别，基于公开 GitHub 信号评分
+- 每条条目附优势、劣势、规格与评分构成说明
+- 每日两次基于 GitHub 数据重新排名，另有每周涨星榜
+- 提供只读 MCP 服务器（@archestack/mcp）供编程 Agent 查询榜单
 
 ## 适用场景
 
-- 按类别浏览并比较开源 AI 项目
-- 寻找某个商业产品的开源替代品
-- 根据 GPU/硬件条件筛选可本地运行的项目
+- 为特定用途挑选可自托管的开源 AI 应用或 Agent 框架
+- 按 GPU 需求或 arm64 支持筛选适合本机运行的项目
+- 跟踪开源 AI 生态的排名变动与本周涨星项目
 
 ## 场景标签
 
@@ -37,8 +37,8 @@
 
 ## 证据(README 行号)
 
-> L11:  Best of Open-Source AI is a ranked list of 1,801 open-source AI projects: chat apps and assistants, desktop apps, 
-> L148: - 📖 Learning and cookbooks · 136
+> L11:  Best of Open-Source AI is a ranked list of 2,787 open-source AI projects: chat apps and assistants, desktop apps, 
+> L17: > 🤝 **Independent.** We sell none of the tools listed here, and nobody can pay to move up. Ranks come from public G
 
 ## 星数曲线
 
@@ -54,4 +54,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-11-20 · 置信度 high · 依据 README sha `709cc8780fc0` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-27 · 置信度 mid · 依据 README sha `e5f4f3ae8100` · [字段定义](../../DATASET.md)*

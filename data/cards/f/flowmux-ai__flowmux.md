@@ -2,9 +2,9 @@
 
 ⭐ 23 · Rust · GPL-3.0 · 推送 2026-12-26 · [GitHub](https://github.com/flowmux-ai/flowmux) · [官网](https://flowmux.org) · 组织维护
 
-**在 Linux/macOS 终端中并行运行与通知管理 AI 编码 agent**
+**面向 AI 编码 agent 的多路复用终端，集成通知与可控浏览器**
 
-面向 Linux 与 macOS 的终端多路复用器，将 AI 编码 agent（Claude Code、Codex、OpenCode、Gemini CLI、Antigravity CLI）与终端标签、浏览器标签、任务通知集中在同一窗口。提供 agent 完成时的工作区高亮与桌面通知、agent 可通过 CLI 控制的浏览器标签、分屏与总览模式、Git worktree 面板、代码评审反馈回传 agent、会话 fork 树、SSH 工作区，以及由 lead agent 向分屏 worker 委派任务的 Team workspace。Ubuntu 24.04+/amd64 与 Apple Silicon macOS 提供安装脚本，支持源码构建。
+基于 Electron 的桌面终端应用，运行于 Linux、macOS 和 Windows，将多个 AI 编码 agent 的终端、聊天标签页、浏览器标签页与任务通知放在一个窗口内管理。提供分屏与总览模式、Git worktree 面板、代码评审反馈发送、会话分叉树（Session Flow）、SSH 远程工作区、Team workspace（主 agent 委派 worker agent）与像素画风格的 AgentOffice 状态视图。提供安装脚本、安装包与源码构建途径，安装时可选配置 claude、codex、agy 命令。
 
 ## 筛选速览
 
@@ -12,34 +12,35 @@
 |---|---|---|
 | AI 角色 | `ai-ecosystem` | LLM/agent 周边工具 |
 | 许可风险 | `viral` | GPL-3.0 |
-| 部署形态 | `None` |  |
-| 模型依赖 | — | README 未给出锁定关系 |
+| 部署形态 | `desktop` | 安装包/桌面程序 |
+| 模型依赖 | locked-api |  |
 | 硬件要求 | — | 无带数字的原话,不猜 |
 | 安装摩擦 | `low` | 无编译、无系统依赖或容器化 |
 | 成熟度 | — | 结构信号不足 |
 
 ## 能力要点
 
-- 并行运行多个 AI 编码 agent，带工作区高亮与桌面通知
-- agent 可通过 flowmux CLI 打开、读取、填写并点击浏览器页面
-- 会话 fork 与 Session Flow 分支图，可在保留历史的情况下尝试多种修复
-- Team workspace：lead agent 在分屏中委派 worker 并行工作
+- 支持 Claude Code、Codex、OpenCode、Gemini CLI、Cline、Antigravity 等 agent 的通知、聊天与会话分叉
+- 内置浏览器标签页，agent 可通过 flowmux browser CLI 读取页面、填表、点击
+- Team workspace 支持一个主 agent 委派多个 worker agent 在分屏中并行工作
+- SSH 工作区、Git worktree 面板与跨工作区终端输出搜索
 
 ## 适用场景
 
-- 同时跑多个编码 agent 并第一时间知道哪个需要审批
-- 让 agent 操作浏览器页面同时自己旁观过程
-- 把代码评审意见连同上下文直接发给运行中的 agent
-- 通过 SSH 在远程主机上使用相同的标签与分屏工作流
+- 在同一窗口并行运行多个 AI 编码 agent 并追踪哪个需要审批
+- 让 agent 操作内置浏览器完成网页读取与表单填写
+- 通过分叉会话尝试多种修复方案并对比结果
+- 用主 agent 委派研究、实现与评审任务给多个 worker agent
 
 ## 场景标签
 
-`编码 Agent` `代码审查` `浏览器自动化` · 领域:效率与自动化
+`多智能体` · 领域:Agent 开发
 
 ## 证据(README 行号)
 
+> L4: **Agent Workflow Multiplexer Terminal** — *Go with the agents' flow.*
 > L16: Run AI coding agents side by side, with terminals, browser tabs, and task
-> L37: Know which agent needs you. When Claude Code, Codex, OpenCode, Gemini CLI,
+> L79: Know which agent needs you. When Claude Code, Codex, OpenCode, Gemini CLI,
 
 ## 星数曲线
 
@@ -55,4 +56,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-20 · 置信度 high · 依据 README sha `d54723010e21` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-27 · 置信度 high · 依据 README sha `1aab8e2c4dcf` · [字段定义](../../DATASET.md)*

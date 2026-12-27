@@ -2,9 +2,9 @@
 
 ⭐ 18 · TypeScript · MIT · 推送 2026-12-23 · [GitHub](https://github.com/KristjanPikhof/Pi-Agents-Team) · [官网](https://npmjs.com/package/pi-agents-team) · 个人维护
 
-**Pi 编辑器的多 agent 扩展：主会话编排后台 RPC 工作进程**
+**把单个 Pi 编码会话扩展为多 agent 后台协作团队的插件**
 
-为 Pi coding agent 提供的扩展：主会话作为协调者，将任务委托给后台 RPC 工作进程执行。协调者不读取 worker 完整转录，仅接收摘要与 `<final_answer>` 块；提供实时仪表盘监控成本、token、活动流，并有 7 个斜杠命令（/team、/team-steer、/team-stop 等）。内置 7 种角色（explorer/fixer/reviewer 等），worker 会话持久化到 Pi 的 JSONL 会话文件，支持恢复。通过 `pi install npm:pi-agents-team` 安装，依赖 Pi >=1.1.0、Node >=22.19.0 与 Git；不支持 Git 包直接安装（dist/ 未入库）。
+Pi 编码工具的扩展：将一个 Pi 会话作为 orchestrator，把任务委派给后台 RPC worker agents，自动回答 worker 的常规问题并将结果汇总给用户。提供 /team 面板查看 worker 活动并可接管控制，支持路径写入检查、Verified 独立 diff 审查、Git worktree 隔离，以及 /team-steer、/team-stop、/team-result 等命令管理运行中的 worker。无需配置文件即可启动，需要 macOS/Linux、Node.js ≥22.19.0 与 Pi ≥1.1.0；Windows 存在已知缺口。
 
 ## 筛选速览
 
@@ -12,7 +12,7 @@
 |---|---|---|
 | AI 角色 | `ai-ecosystem` | LLM/agent 周边工具 |
 | 许可风险 | `permissive` | MIT |
-| 部署形态 | `library` | 以包/库形式分发 |
+| 部署形态 | `None` |  |
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |
 | 安装摩擦 | `low` | 无编译、无系统依赖或容器化 |
@@ -20,16 +20,16 @@
 
 ## 能力要点
 
-- 主会话作协调者，后台 RPC worker 执行任务，仅回传摘要与 final_answer
-- 7 个内置角色与 /team 系列操作命令、实时仪表盘（Workers/Inspect/Console/Cost）
-- worker 状态以紧凑记录持久化到 Pi 会话 JSONL，支持重载恢复
-- 上下文感知的 worker 复用（<50% 复用、>=80% 拒绝复用）
+- 单会话编排多个后台 RPC worker agents
+- /team 面板查看活动、接管控制（按键选择 agent 与可编辑文件）
+- Verified 模式独立 diff 审查与 Git worktree 隔离
+- 全套 /team-* 命令：steer、stop、result、reply、enable 切换
 
 ## 适用场景
 
-- 在 Pi 编码会话中并行委派探索、修复、评审等多文件任务
-- 通过仪表盘监控多 agent 成本、token 与运行状态
-- 向运行中的 worker 发送引导消息或终止任务
+- 把大任务拆给多个后台 agent 并行处理代码修改
+- 在面板中审查每个 worker 的活动与最终结果
+- 用 Git worktree 隔离各 agent 的写路径避免冲突
 
 ## 场景标签
 
@@ -37,9 +37,8 @@
 
 ## 证据(README 行号)
 
-> L1: # Pi Agents Team
-> L3: Pi main session acts as the coordinator, while background RPC workers execute the tasks. The orchestrator does not v
-> L85: For delegated work, the orchestrator **picks a role** from the loaded config (seven built-ins by default: explorer,
+> L3: **Pi-Agents-Team** turns one Pi session into a multi-agent team. Your main session (the **orchestrator**) delegates 
+> L7: You need macOS or Linux (Windows has known gaps), Node.js `>=22.19.0`, Git, and Pi `>=1.1.0` (tested with `1.11.0`).
 
 ## 星数曲线
 
@@ -55,4 +54,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-10-30 · 置信度 high · 依据 README sha `3a899dee166c` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-27 · 置信度 high · 依据 README sha `b56d9139ba3e` · [字段定义](../../DATASET.md)*

@@ -2,9 +2,9 @@
 
 ⭐ 18 · TypeScript · AGPL-3.0 · 推送 2026-11-19 · [GitHub](https://github.com/KenKaiii/content-cat) · [官网](https://www.kenkais.com) · 个人维护
 
-**带可视化工作流编辑器的 AI 图像与视频生成平台**
+**面向内容创作者的图像视频生成平台，带可视化工作流编辑器**
 
-基于 Next.js/React/TypeScript 的自托管生成平台：通过 fal.ai API 调用 Nano Banana Pro 生成 1K-4K 多比例图像，用 Kling 2.6/2.5 Turbo/Wan 2.6 生成视频，支持图生视频、参考图风格引导、由自拍创建 AI 角色以保持人脸一致性、产品摄影变体。核心机制为基于节点（XYFlow+Dagre）的可视化工作流编辑器，可拖拽组合图像生成、视频生成、剪辑、拼接、字幕等节点并导入导出工作流。依赖 PostgreSQL、Redis、Docker，一键脚本安装，AGPL-3.0 许可，需自备 fal.ai API key。
+通过 fal.ai 接口调用 Nano Banana Pro 生成 1K-4K 多比例图像，调用 Kling 2.6/2.5 Turbo 与 Wan 2.6 生成视频，支持参考图风格引导与图生视频。内置 XYFlow/Dagre 节点式工作流编辑器，可拖拽组合图像生成、视频生成、裁剪、拼接、转场、字幕等节点，工作流可保存、加载、导入导出。另提供自拍生成一致性 AI 角色、产品图摄影变体、提示词画廊与素材库。安装脚本自动装 Node.js、pnpm、PostgreSQL、Redis、Docker，需在设置中填入 fal.ai API key。AGPL-3.0 许可。
 
 ## 筛选速览
 
@@ -20,27 +20,25 @@
 
 ## 能力要点
 
-- Nano Banana Pro 图像生成（1K-4K、多比例）与 Kling/Wan 视频生成
-- XYFlow+Dagre 节点式可视化工作流编辑器，支持导入导出
-- 由自拍创建 AI 角色实现人脸一致性生成
-- 产品摄影变体（背景/光照/角度）与提示词画廊
+- 节点式可视化工作流编辑器（图像/视频生成、裁剪、拼接、转场、字幕）
+- Kling 2.6/2.5 Turbo 与 Wan 2.6 视频生成、图生视频
+- 自拍生成一致性角色与产品图多背景/灯光/角度变体
+- 安装脚本自动部署 Node.js、pnpm、PostgreSQL、Redis、Docker
 
 ## 适用场景
 
-- 搭建自己的 AI 图像与视频生成工作台
-- 用节点编排批量生成与后期（剪辑/拼接/字幕）管线
-- 生成保持角色面部一致性的系列图像
-- 批量生成不同背景光照的产品图
+- 用拖拽节点搭建图像/视频生成流水线
+- 自拍创建一致人脸的 AI 角色内容
+- 为电商产品图批量生成不同背景与角度的变体
 
 ## 场景标签
 
-`图像生成` `视频生成` `图像视频处理` · 领域:内容生成
+`工作流自动化` `图像生成` `视频生成` · 领域:效率与自动化
 
 ## 证据(README 行号)
 
-> L3: AI-powered image and video generation platform with a visual workflow builder by Ken Kai.
-> L8: - Image generation with Nano Banana Pro (1K-4K, multiple aspect ratios)
-> L9: - Video generation with Kling 2.6, Kling 2.5 Turbo, and Wan 2.6
+> L13: - Image generation with Nano Banana Pro (1K-4K, multiple aspect ratios)
+> L19: - Visual node-based editor for complex generation pipelines
 
 ## 星数曲线
 
@@ -56,4 +54,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-10-29 · 置信度 mid · 依据 README sha `5be446cb517b` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-27 · 置信度 high · 依据 README sha `7e3ad39acac2` · [字段定义](../../DATASET.md)*

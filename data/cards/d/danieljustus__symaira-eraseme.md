@@ -2,9 +2,9 @@
 
 ⭐ 17 · Rust · Apache-2.0 · 推送 2026-12-23 · [GitHub](https://github.com/danieljustus/symaira-eraseme) · [官网](https://symaira.com) · 个人维护
 
-**行使 GDPR/CCPA 删除权、向数据中介发起数据删除请求的本地 CLI 工具**
+**向数据经纪商行使 GDPR/CCPA 删除权的本地 CLI 与 macOS 应用**
 
-本地优先的 Rust CLI，附带 SwiftUI macOS 应用与带鉴权的 MCP JSON-RPC 接口，帮助用户对数据中介行使 GDPR/CCPA 删除权。内置 1,200+ 数据中介注册表（含司法辖区与法律元数据），采用事件溯源 SQLite 存储与审计轨迹，提供画像设置、计划生成、执行、收件箱分诊、反驳与报告等 CLI 命令；共享 Rust LLM 供应商层用于回复分类与反驳生成；本地 MCP 服务器编目 26 个工具，Bearer 令牌鉴权。销毁操作需显式同意，部分中介流程仍需人工处理。状态为 Beta。
+本地优先的 Rust CLI，配套 SwiftUI 原生 macOS 应用与带认证的 MCP JSON-RPC 接口，用于向数据经纪商发送删除请求并跟踪流程。内置 1,200+ 经纪商注册表（含辖区与法律元数据），事件溯源 SQLite 存储、期限处理、收件箱分拣、报告与人工兜底任务；通过共享 Rust LLM provider 层做回信分类与反驳信生成。 Beta 状态，部分经纪商网页流程仍需人工复核，仅支持 macOS arm64 与 Linux（amd64/arm64）。
 
 ## 筛选速览
 
@@ -20,26 +20,26 @@
 
 ## 能力要点
 
-- 1,200+ 数据中介注册表，含司法辖区与法律元数据
-- 本地 MCP HTTP JSON-RPC 服务器，26 个编目工具，Bearer 令牌鉴权
-- AES-256-GCM 加密身份档案与 Fernet 加密数据库，销毁操作需显式同意
-- 共享 Rust LLM 供应商层用于回复分类与反驳生成
+- 1,200+ 数据经纪商注册表，含辖区与法律元数据
+- 本地 MCP HTTP JSON-RPC 服务器，35 个目录化工具与 Bearer 认证
+- AES-256-GCM 身份加密与 Fernet 数据库静态加密、显式破坏性操作同意
+- 可选泄露监测（XposedOrNot/HIBP）与离线数字足迹评分
 
 ## 适用场景
 
-- 批量向数据中介提交数据删除请求并跟踪期限
-- 对中介的回复自动分类并生成反驳
-- 通过 MCP 客户端以工具形式调用删除工作流
+- 批量向数据经纪商提交并跟踪 GDPR/CCPA 删除请求
+- 监控邮箱是否出现在泄露数据库中
+- 梳理个人数字足迹并生成行动方案
 
 ## 场景标签
 
- · 领域:隐私/数据权利工具
+`工作流自动化` · 领域:效率与自动化
 
 ## 证据(README 行号)
 
-> L13: Symaira EraseMe helps you exercise your GDPR/CCPA right to erasure against
-> L45: - Shared Rust LLM provider layer for reply classification and rebuttal generation.
-> L46: - Local MCP HTTP JSON-RPC server with 26 catalogued tools and Bearer-token auth.
+> L17: Symaira EraseMe helps you exercise your GDPR/CCPA right to erasure against
+> L61: - Shared Rust LLM provider layer for reply classification and rebuttal generation.
+> L62: - Local MCP HTTP JSON-RPC server with 35 catalogued tools and Bearer-token auth.
 
 ## 星数曲线
 
@@ -55,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-11-19 · 置信度 high · 依据 README sha `1966b4741d5c` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-27 · 置信度 high · 依据 README sha `4bfec5afc59e` · [字段定义](../../DATASET.md)*

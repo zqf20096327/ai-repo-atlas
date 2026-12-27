@@ -2,16 +2,16 @@
 
 ⭐ 17 · Rust · NOASSERTION · 推送 2026-12-26 · [GitHub](https://github.com/fleetifydev/fleetify) · [官网](https://fleetify.dev) · 组织维护
 
-**在一个桌面应用中并行运行多个 AI 编码代理的控制中心**
+**AI 编码 agent 的统一指挥台：一屏启动、调度、查看多个 CLI agent 会话**
 
-基于 Tauri v2 的桌面应用，将 Claude Code、Codex、OpenCode、Cursor CLI、GitHub Copilot CLI 等编码代理 CLI 与 OpenAI、Anthropic、Gemini、OpenRouter、Ollama 等模型 API 汇集到单一窗口：Fleet hub 汇总各会话状态、token 与花费并提供一键停止；每个会话可用独立 git worktree 与分支隔离，内置浏览器与 dev server 预览，支持定时任务、插件市场、MCP sidecar 代理互派任务。需免费账号登录，开发构建可跳过；提交自动附加 Co-Authored-By 署名，可在设置中关闭。
+Fleetify 是一个桌面应用（Tauri v2，Rust shell + 本地 axum 后端），把 Claude Code、Codex、OpenCode 等 CLI agent 会话集中到一个窗口：侧边栏管理会话、Fleet chat 以自然语言分发任务、并行扇出目标并回收结果，Fleet hub 汇总各会话状态与花费。每个会话可配独立 git worktree，内置浏览器、开发服务器预览、跨 agent 共享的 prompts/skills/hooks 库、插件市场、定时任务与 MCP sidecar。需要免费账号（dev 构建可跳过），Fleet 路由智能闭源，主体代码以 FSL-1.1-ALv2 源码可得许可发布。
 
 ## 筛选速览
 
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-ecosystem` | LLM/agent 周边工具 |
-| 许可风险 | `permissive` | NOASSERTION |
+| 许可风险 | `none` | NOASSERTION |
 | 部署形态 | `desktop` | 安装包/桌面程序 |
 | 模型依赖 | local-ok | 支持本地模型 |
 | 硬件要求 | — | 无带数字的原话,不猜 |
@@ -20,27 +20,27 @@
 
 ## 能力要点
 
-- Fleet hub 汇总所有会话的状态、token、花费与一键停止
-- 通过 git worktree 隔离并行代理会话并从应用内开 PR
-- 插件市场一次安装即可分发给所有支持的 CLI 代理
-- 捆绑 MCP sidecar：代理互派任务与驱动无头浏览器
+- Fleet chat：一句话分发任务、@mention 会话、目标并行扇出并回收结果
+- 会话可配独立 git worktree 与分支，并从应用内开 PR
+- Library/Marketplace：一次编写 prompts/skills/hooks，安装到所有支持的 CLI agent
+- 捆绑 MCP sidecar：agent 间互派任务并驱动 headless 浏览器
 
 ## 适用场景
 
-- 同时运行多个编码代理并行处理不同任务
-- 在一个界面跟踪各代理会话的花费与 token 用量
-- 用定时例程让代理任务按计划执行
-- 为一组代理统一分发提示词、技能、hooks 与规则
+- 同时运行多个编码 agent 会话并统一查看状态与花费
+- 用自然语言把一个目标拆给多个并行 agent 会话执行
+- 用 git worktree 隔离多个 agent 的并行代码改动
+- 以一套 prompts/skills/hooks 配置所有 CLI agent
 
 ## 场景标签
 
-`多智能体` `编码 Agent` · 领域:Agent 开发
+`编码 Agent` `多智能体` · 领域:Agent 开发
 
 ## 证据(README 行号)
 
-> L9:  A command center for AI agents.
-> L10:  Run Claude Code, Codex, OpenCode and more side by side, from one desktop app.
-> L48: Fleetify runs the agent CLIs you already use, such as Claude Code, Codex, OpenCode, Cursor CLI and GitHub Copilot C
+> L10:  A command center for AI agents. Launch, steer and watch Claude Code, Codex, OpenCode and more from one screen.
+> L32: Running several coding agents means juggling terminals, branches and dashboards, and routing work between them your
+> L110: Fleetify is a single Tauri v2 process. Its Rust shell embeds an axum backend on 127.0.0.1 that serves the UI, a RE
 
 ## 星数曲线
 
@@ -56,4 +56,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-11-24 · 置信度 high · 依据 README sha `17f67d48a123` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-27 · 置信度 high · 依据 README sha `73ab1e32402c` · [字段定义](../../DATASET.md)*

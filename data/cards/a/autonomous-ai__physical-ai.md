@@ -2,9 +2,9 @@
 
 ⭐ 680 · Rust · Apache-2.0 · 推送 2026-12-26 · [GitHub](https://github.com/autonomous-ai/physical-ai) · [官网](https://autonomous.ai/lamp) · 组织维护
 
-**给机器人装上 AI agent 的开源机器人操作系统（SDK+CLI）**
+**给 AI agent 赋身体、给机器人赋智能的开源机器人操作系统**
 
-PhysicalAI 定位为 agentic robotics 的开源操作系统：把 Claude Code、Codex、OpenClaw 等 agent 连接到虚拟或真实机器人（Lamp、Intern、Reachy Mini、Unitree Go2-W）。核心机制包括 pai CLI 与 Python/JavaScript SDK、topics/services 通信模型、两个文件定义的 Physical Skill（支持主动触发）、以及可部署到机器人本体的程序运行。无需硬件即可在浏览器环境 FILAMENT 中使用虚拟机器人，真实机器人通过局域网 Wi-Fi 连接。
+面向机器人开发者的开源系统：以 Python SDK（pip install physical-ai-sdk）与 JavaScript 包形式提供 CLI（pai）和库，将摄像头、麦克风、触觉、电机等硬件抽象为 topic/service 消息层，让 Claude Code、Codex、OpenClaw、Hermes 等 agent 可驱动物理或虚拟机器人（Lamp、Intern、Reachy Mini、Unitree Go2-W）。架构分感知、知识、三层大脑（反射/快思考/慢思考）、动作五层；开发者可写程序、技能、环境，或移植新 agent 与新机器人。程序可部署到机器人上脱离笔记本独立运行。限制：无真实机器人时部分功能（如运行技能）不可用，虚拟机器人先用于开发。
 
 ## 筛选速览
 
@@ -20,26 +20,27 @@ PhysicalAI 定位为 agentic robotics 的开源操作系统：把 Claude Code、
 
 ## 能力要点
 
-- pip 安装 SDK，无需机器人即可用虚拟 Lamp/Reachy Mini 开发
-- topics/services 两种进程间通信：pai-eyes/pai-voice/pai-body 分工运行
-- 两个小文件定义 Physical Skill，支持感知触发的主动技能
-- Python/JavaScript SDK 及任意语言经 WebSocket 接入，程序可部署到机器人本体
+- topic/service 消息架构，单个程序崩溃不影响其余功能
+- 三层大脑：免网络的即时反射、快模型对话、慢 agent 长任务
+- 提供虚拟机器人（Lamp 模拟器），无需硬件即可开发
+- pai CLI 支持程序部署、日志、环境创建与提交
 
 ## 适用场景
 
-- 没有真机时在虚拟环境里开发机器人程序
-- 让编码 agent（如 Claude Code）帮自己改进机器人行为
-- 给桌面小机器人编写技能并部署到设备上长期运行
+- 给桌面机器人编写感知触发的反射程序
+- 为 agent 接入物理机器人的语音、视觉与运动能力
+- 创建机器人行为测试环境并发布给他人挑战
+- 参加物理 AI 黑客松，在模拟环境中调试机器人程序
 
 ## 场景标签
 
-`编码 Agent` `语音 Agent` `Agent 框架` · 领域:Agent 开发
+ · 领域:机器人/具身智能开发平台
 
 ## 证据(README 行号)
 
 > L9: **PhysicalAI** is the open-source operating system that brings them together. **Give any agent a body**: eyes, ears,
-> L112: |**Robot**|A body: a real one on your network, or a virtual one on your computer.|`pai robot`|
-> L117: On the robot, programs each do one job: `pai-eyes` sees, `pai-voice` listens and speaks, `pai-body` moves. Yours r
+> L62: Each layer is made of small programs with one job each. If the one that sees crashes, the robot can still hear you.
+> L80: pip install physical-ai-sdk
 
 ## 星数曲线
 
@@ -55,4 +56,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-23 · 置信度 high · 依据 README sha `ff546d6d8fd3` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-27 · 置信度 mid · 依据 README sha `653c55640a0e` · [字段定义](../../DATASET.md)*

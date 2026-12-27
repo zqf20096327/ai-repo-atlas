@@ -2,15 +2,15 @@
 
 ⭐ 17 · TypeScript · MIT · 推送 2026-12-14 · [GitHub](https://github.com/f1shyondrugs/metis) · [官网](https://metis.f1shy312.com) · 个人维护
 
-**自托管的 AI Agent 工作台：会话、工具、浏览器与记忆一体化**
+**自托管的 AI Agent 私有工作台：整合工具、记忆与 MCP**
 
-以 Next.js/TypeScript 构建的自托管应用，将对话组织为持久工作区：Agent 运行时（流式响应、工具调用、运行取消与恢复）、工作区（计划、画布、笔记、记忆、终端）、带认证的浏览器会话控制、语音输入转写、MCP 网关与远程客户端命令执行。安装器支持 Linux/macOS/Windows，提供 SHA-256 校验包与更新回滚；默认绑定 127.0.0.1，对外暴露需自行配置 TLS 反向代理；凭据加密存储，需设置 AI_CHAT_SECRETS_KEY。
+以 Next.js/TypeScript 构建的自托管应用，将对话作为持久工作区承载 Agent 运行时、上下文、工具与生成文件。提供流式响应与工具调用、MCP 网关（发现并调用本地/远程 MCP 服务器）、带认证的持久浏览器控制、远程设备命令执行，以及工作区（计划、画布、笔记、记忆、终端）。通过安装脚本分发 SHA-256 校验包，接入多家托管与本地模型后端，凭据静态加密。README 提示不要将默认安装暴露公网。
 
 ## 筛选速览
 
 | 维度 | 判定 | 备注 |
 |---|---|---|
-| AI 角色 | `ai-native` | 本体是模型或模型工具 |
+| AI 角色 | `ai-ecosystem` | LLM/agent 周边工具 |
 | 许可风险 | `permissive` | MIT |
 | 部署形态 | `library` | 以包/库形式分发 |
 | 模型依赖 | local-ok | 支持本地模型 |
@@ -20,17 +20,17 @@
 
 ## 能力要点
 
-- MCP 网关：发现、注册并调用本地/远程 MCP 服务器，支持工作流与自动化
-- 多 Provider 接入：OpenAI、Anthropic、Google、xAI、OpenRouter、Ollama 及 OpenAI 兼容端点
-- 浏览器控制：认证会话下的标签、表单、点击、截图与视口控制
-- 聊天与附件链接分享，可加密码保护并撤销访问
+- Agent 运行时：流式、工具调用、thinking 块、取消与恢复、持久历史
+- MCP 网关从单一端点发现、注册并调用本地/远程 MCP 服务器
+- 带标签页、表单、点击、输入与截图的持久认证浏览器会话
+- 支持托管、本地与 Agent CLI 多类 Provider，凭据加密存储
 
 ## 适用场景
 
-- 自托管私有 Agent 环境，避免绑定单一模型供应商
-- 让 Agent 操作浏览器完成表单填写、页面信息采集
-- 通过 MCP 服务器扩展 Agent 的工具与自动化流程
-- 团队内部署可分享、可管理的 AI 对话工作区
+- 在自己的机器上私有运行 AI Agent 工作区
+- 统一接入多个模型后端并管理 API 凭据
+- 通过 MCP 网关挂载自有工具与自动化工作流
+- 让 Agent 在受控浏览器会话中操作网页
 
 ## 场景标签
 
@@ -38,9 +38,9 @@
 
 ## 证据(README 行号)
 
-> L17: > Metis AI is designed for people who want an agent workspace they can run,
-> L38: |**Provider freedom**|OpenAI, Anthropic, Google, xAI, OpenRouter, Cursor, Codex, Claude Code, Ollama, Vertex/ADC an
-> L39: |**MCP gateway**|Discover, register and call local or remote MCP servers, plus workflows, automations, web/document
+> L3: ### A private, extensible workspace for AI agents. Self-hosted, with any model, built on MCP.
+> L23: - **MCP gateway** - discover, register and call local or remote MCP servers from one endpoint
+> L25: - **Any provider** - OpenAI, Anthropic, Google, xAI, OpenRouter, Ollama, Codex, Claude Code and any OpenAI-compatib
 
 ## 星数曲线
 
@@ -56,4 +56,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-10 · 置信度 mid · 依据 README sha `aaef36e65f94` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-27 · 置信度 mid · 依据 README sha `140786a653c3` · [字段定义](../../DATASET.md)*

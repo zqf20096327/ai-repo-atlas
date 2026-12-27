@@ -2,9 +2,9 @@
 
 ⭐ 18 · Rust · MIT · 推送 2026-12-25 · [GitHub](https://github.com/Mellow-Artificial-Intelligence/openextract) · [官网](https://mellow-artificial-intelligence.github.io/openextract/) · 组织维护
 
-**Python 库：用 LLM 从文档/图像/音视频中抽取结构化数据**
+**用 LLM 从文档/图像/音频/视频提取结构化数据的 Python 库**
 
-提供单一 extract/extract_async 函数：输入 Pydantic schema、模型字符串与文件源（路径、URL 或 bytes），返回经校验的实例。媒体类型按扩展名、Content-Type 与文件首字节自动推断，支持 PDF、PNG/JPEG/GIF/WebP、MP3/WAV/FLAC/OGG、MP4 与 UTF-8 文本。模型通过 pydantic-ai 字符串接入 OpenAI/Anthropic/Google/Ollama 等，需 Python 3.12+ 与对应 API key；另有仅限 bool/Literal/Enum 字段的决策模型通道（OpenAI Decisions/OpenRouter），不支持 PDF、音视频与自由文本字段。
+Python 库与 Rust CLI：传入 Pydantic schema、模型字符串和文本/文件/URL/bytes 源，调用 extract 返回经 schema 校验的实例。仅依赖 HTTPX 与 Pydantic，所有 provider 通过 HTTP 调用，无需安装各家 SDK。支持字段约束校验并将校验失败反馈给模型重试一次；URL 下载上限 50 MiB；不支持流式输出；校验仅检查结构与类型而非事实。要求 Python 3.12+，Rust CLI 通过 cargo 从源码安装，crates.io 与预编译二进制在下一版本提供。
 
 ## 筛选速览
 
@@ -20,25 +20,25 @@
 
 ## 能力要点
 
-- 单一 extract 函数：schema + 模型 + 文件 → 校验后的 Pydantic 实例
-- 媒体类型三级自动推断（扩展名/Content-Type/首字节）
-- 支持本地路径、URL、bytes 多种文件源
-- 决策模型通道支持 1–400 个 bool/Literal/Enum 字段的确定性判定
+- Pydantic schema 定义提取结构，字段描述/约束/校验器生效
+- 校验失败作为反馈回传模型重试一次，随后抛出 SchemaValidationError
+- 统一 provider:model 字符串接入十余家 HTTP API，仅依赖 HTTPX 与 Pydantic
+- 同一提取逻辑提供 Python 库与 Rust CLI 两种形态
 
 ## 适用场景
 
-- 从发票、收据等 PDF 中抽取结构化字段
-- 对图像或音视频文件做字段化数据提取
-- 用布尔/枚举 schema 对文档做分类与判定
+- 从发票 PDF 提取供应商、总额、币种等字段
+- 对音频/视频文件按 schema 生成结构化记录
+- 通过 Mistral OCR 对扫描件做文档标注提取
 
 ## 场景标签
 
-`文档解析` · 领域:知识与检索
+`文档解析` `多模态` · 领域:知识与检索
 
 ## 证据(README 行号)
 
 > L3: **Extract structured data from documents, images, audio, and video using LLMs.**
-> L12: One function: give it a Pydantic schema, a model, and a file. You get back a validated instance.
+> L13: Pass a Pydantic schema, a model, and a source to `extract`. You get back a validated instance.
 
 ## 星数曲线
 
@@ -54,4 +54,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-10-29 · 置信度 high · 依据 README sha `4e755dcfa9ed` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-27 · 置信度 high · 依据 README sha `3836adcc207c` · [字段定义](../../DATASET.md)*

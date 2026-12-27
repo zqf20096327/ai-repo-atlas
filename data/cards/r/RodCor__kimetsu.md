@@ -2,9 +2,9 @@
 
 ⭐ 17 · Rust · Apache-2.0 · 推送 2026-12-26 · [GitHub](https://github.com/RodCor/kimetsu) · 个人维护
 
-**给编码 agent 配套的本地记忆边车：捕获并回注经验教训**
+**给 Claude Code/Codex 等编码 agent 提供本地持久记忆的旁路工具**
 
-以单个 Rust 二进制加每项目一个 SQLite 文件的形式，为 Claude Code、Codex、Pi、OpenClaw、Cursor 等 agent 宿主提供记忆层，经 MCP 接入或自带终端聊天使用。默认记忆管线不做 LLM 调用：存储与检索基于 FTS5、本地 embedding 与本地 cross-encoder，可离线运行。任务前由 broker 打分注入上下文，任务后按引用情况提升或衰减记忆；支持导出/合并/同步记忆包及 HTTP MCP 团队共享（Kimetsu Remote，beta）。另有需 API key 的实验性 decision-provider 通道。
+Kimetsu 是一个以 Rust 二进制 + 每项目单个 SQLite 文件形式存在的 agent 记忆层，通过 MCP 接入 Claude Code、Codex、Cursor、Grok Bot、Pi、OpenClaw 等宿主，也可独立在终端运行。它记录 agent 会话中的经验教训，按相关性/有用性/新鲜度打分后在下次任务前注入上下文，被引用的记忆获得提升、未用的按半衰期衰减。默认记忆管线零 LLM 调用（FTS5 + 本地嵌入 + 本地交叉编码器），离线可用、无遥测；提供 npm 与 cargo 等安装方式。
 
 ## 筛选速览
 
@@ -13,23 +13,23 @@
 | AI 角色 | `ai-ecosystem` | LLM/agent 周边工具 |
 | 许可风险 | `permissive` | Apache-2.0 |
 | 部署形态 | `library` | 以包/库形式分发 |
-| 模型依赖 | local-ok | 支持本地模型 |
+| 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |
 | 安装摩擦 | `low` | 无编译、无系统依赖或容器化 |
-| 成熟度 | `idea` | |
+| 成熟度 | — | 结构信号不足 |
 
 ## 能力要点
 
-- 单个 Rust 二进制 + 每项目一个 SQLite 文件，经 MCP 接入多种 agent 宿主
-- 默认记忆管线零 LLM 调用：FTS5 + 本地 embedding + 本地 cross-encoder，可离线
-- 记忆按引用提升、按半衰期衰减，非平凡会话自动收获教训
-- 记忆包导出自动脱敏（凭据/PII），支持合并与跨机同步
+- 默认记忆管线零 LLM 调用：FTS5 + 本地嵌入 + 本地交叉编码器，离线可用
+- 基于引用的记忆生命周期：被引用则提升，未引用按半衰期衰减并清理
+- 记忆以每项目单个 SQLite 文件存储，可导出为经 PII 清洗与 Ed25519 签名的共享包
+- 附 `kimetsu ask`：用本地模型从记忆生成带引用的回答
 
 ## 适用场景
 
-- 让编码 agent 记住项目约定、失败模式与命令，跨会话复用
-- 新成员或新机器通过导入记忆包快速获得团队经验
-- 想为终端编码助手加本地记忆但不想引入云端服务的开发者
+- 让编码 agent 跨会话记住项目约定与失败模式，避免重复踩坑
+- 新同事或新机器通过导入 brain 包快速获得项目经验
+- 团队通过 Kimetsu Remote 在服务器上共享每仓库的记忆
 
 ## 场景标签
 
@@ -38,7 +38,8 @@
 ## 证据(README 行号)
 
 > L21: Kimetsu is a sidecar brain for your agent. One Rust binary and one SQLite file
-> L22: per project, wired into Claude Code, Codex, Pi, OpenClaw, or Cursor over MCP,
+> L22: per project, wired into Claude Code, Codex, Cursor, Grok Bot, Pi, or OpenClaw over MCP
+> L26: default memory pipeline calls no LLM: storage and retrieval are local, free, and
 
 ## 星数曲线
 
@@ -54,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-10-30 · 置信度 high · 依据 README sha `8d3320a7707e` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-27 · 置信度 high · 依据 README sha `5963c48a7cd7` · [字段定义](../../DATASET.md)*

@@ -2,9 +2,9 @@
 
 ⭐ 17 · Python · AGPL-3.0 · 推送 2026-12-24 · [GitHub](https://github.com/pieria-art/Pieria) · [官网](https://pieria.org) · 个人维护
 
-**自托管的数字画框系统：把电视/显示器/墨水屏变成博物馆展墙**
+**自托管数字艺术画框：把电视/墨水屏变成博物馆展墙**
 
-将自有屏幕改造为美术馆展示墙：内置 2,800+ 公有领域馆藏画作、每幅配展签与缓慢平移缩放动画。支持两种部署路径——刷入 Raspberry Pi 一体镜像，或在任意带 Docker 的机器上运行策展服务器并接入多块屏幕。AI 部分为可选项：接 Gemini/OpenAI/Anthropic/OpenRouter 或本地 Ollama/LM Studio 后可解锁自动策展、元数据生成与多语言翻译；不接 AI 时开箱即用。AGPL v3 许可，无订阅无账号。
+将电视、显示器或墨水屏变为数字艺术展墙：内置 2,800+ 公有领域馆藏作品与展签，支持 Ken Burns 式缓慢平移缩放。提供两种部署方式：刷写 Raspberry Pi 一体机镜像，或在任意 Docker 主机运行策展服务器并连接多块屏幕。AI 为可选功能：接入 Gemini/OpenAI/Anthropic/OpenRouter 或本地 Ollama/LM Studio 后解锁元数据生成、多语言翻译与智能搜索，AI 生成内容经人工审核队列确认后才发布。
 
 ## 筛选速览
 
@@ -20,17 +20,16 @@
 
 ## 能力要点
 
-- 2,800+ 公有领域馆藏画作分 28 个收藏包，含预制展签与焦点点
-- Raspberry Pi 一体化镜像：手机热点配网，无 SSH 无配置文件，一键更新
-- 可选 AI 引擎：元数据生成、翻译、RAG 策展，支持本地 Ollama/LM Studio 或云端 API
-- 从 Met、Rijksmuseum、SMK、NASA、Wikimedia Commons 等来源检索下载高清原作
+- Raspberry Pi 一体机镜像，手机配网，无需 SSH 与配置文件
+- 内置 28 个收藏、2,800+ 公有领域作品，验证签名后可离线播放
+- Vision RAG 策展：自动生成 VRA Core 元数据并翻译外文记录
+- 从 GUI 配置 OpenAI 兼容 AI 引擎，AI 内容经审核队列人工批准
 
 ## 适用场景
 
-- 把闲置电视或显示器变成展厅里的艺术画框
-- 自托管场景下管理多块屏幕播放不同画集
-- 给彩色墨水屏做低功耗常驻艺术展示
-- 把自己的照片配上 AI 说明文字放上展墙
+- 在自家电视上轮播博物馆名画与展签
+- 用彩色墨水屏搭建长期展示的艺术画框
+- 自托管管理多块屏幕展示馆藏作品与个人照片
 
 ## 场景标签
 
@@ -38,9 +37,9 @@
 
 ## 证据(README 行号)
 
-> L11: Open source, self-hosted, no subscription, no account — and nothing a vendor can switch off.
-> L95: ### Connect a Model (optional, in-app — applies to both paths)
+> L9: **Museum art on any screen you own.** Pieria turns a TV, monitor or e-ink panel into a museum wall:
 > L96: Pieria works immediately without any AI — the starter art ships with full placards, and the
+> L118: * **🔌 Bring Your Own Model:** Configure the AI engine from the GUI — Google Gemini, OpenAI, Anthropic, OpenRouter 
 
 ## 星数曲线
 
@@ -56,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-20 · 置信度 high · 依据 README sha `2f3d0f20ab50` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-27 · 置信度 mid · 依据 README sha `c9616c763cf8` · [字段定义](../../DATASET.md)*

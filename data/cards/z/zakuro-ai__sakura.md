@@ -2,9 +2,9 @@
 
 ⭐ 17 · Python · BSD-3-Clause · 推送 2026-12-22 · [GitHub](https://github.com/zakuro-ai/sakura) · [官网](https://docs.zakuro-ai.com/sakura/overview) · 组织维护
 
-**面向 PyTorch/Lightning/HF Trainer 的异步分布式训练加速库**
+**为 PyTorch 训练循环提供不改动代码的加速服务库**
 
-架设在 PyTorch DDP、Lightning、HuggingFace Trainer 之上的 Python 训练服务库：以可安装服务形式提供异步评估、异步 checkpoint、混合精度、torch.compile、ZeRO-1 优化器分片等能力；异步任务经 Rust 编写的 QUIC 传输（PyO3 暴露）派发到 sakura-worker 子进程，实现与训练循环的 GIL 隔离。提供 Lightning/HF/DDP 三种适配器与五种执行模式（线程/进程/本机子进程/远程/Zakuro 基础设施）。pip 安装，源码安装需 maturin 编译 Rust 组件；另附基准测试 CLI sakura-bench。
+Sakura 以适配器形式接入 PyTorch DDP、Lightning 和 Hugging Face Trainer，用户逐行开启训练服务：评估与 checkpointing 移出训练线程异步执行、混合精度、torch.compile 与 ZeRO-1 优化器分片，模型、数据和训练循环保持不变。提供单文件 demo.py 无需 GPU 与数据下载即可对比计时，另可把任务分发到独立的 sakura-worker 进程。以 sakura-ml 包发布，提供 macOS/Linux/Windows 的 wheel，Python 3.10+，采用 BSD-3-Clause 许可。
 
 ## 筛选速览
 
@@ -16,21 +16,20 @@
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |
 | 安装摩擦 | `medium` | 含编译或系统依赖之一 |
-| 成熟度 | `idea` | |
+| 成熟度 | — | 结构信号不足 |
 
 ## 能力要点
 
-- 异步评估/checkpoint 派发至 QUIC 子进程，GIL 隔离（Rust 传输，PyO3 暴露）
-- 7 个可安装服务：混合精度、ZeRO-1 分片、torch.compile、激活检查点等
-- Lightning / HuggingFace / 原生 DDP 三种框架适配器即插即用
-- 附带可复现基准 CLI sakura-bench（CPU/GPU，含 LLaMA/Mistral LoRA 工作负载）
+- 异步评估与 checkpointing：评估与下一 epoch 重叠执行
+- 接入 DDP/Lightning/HF Trainer 的三种适配器
+- ZeRO-1 优化器分片、混合精度与 torch.compile 支持
+- 单文件 demo，CPU 即可运行，无构建步骤
 
 ## 适用场景
 
-- 训练循环中将评估与 checkpoint 移出主线程以重叠耗时
-- 在 Lightning 或 HF Trainer 上叠加混合精度与 ZeRO-1 分片
-- 用统一遥测事件总线监控 DDP 训练过程
-- 本地或远程 worker 上跑异步评估（LAN/WAN QUIC）
+- 不重写训练循环地为现有 PyTorch 训练提速
+- 评估和保存 checkpoint 不阻塞训练线程
+- 单机或分布式训练中启用 ZeRO-1 与混合精度
 
 ## 场景标签
 
@@ -38,8 +37,8 @@
 
 ## 证据(README 行号)
 
-> L18: Sakura v1.0 is a standard library that sits on top of every PyTorch frontend (`torch.distributed.DistributedDataPar
-> L28: Async services dispatch work to a **`sakura-worker` subprocess over QUIC** (loopback or LAN/WAN). The transport is 
+> L15: Sakura plugs into PyTorch DDP, Lightning and the Hugging Face Trainer, and adds training services you switch on one
+> L40: pip install sakura-ml                              # wheels for macOS, Linux and Windows, Python 3.10+
 
 ## 星数曲线
 
@@ -55,4 +54,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-10-29 · 置信度 high · 依据 README sha `c48805e9e57f` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-27 · 置信度 high · 依据 README sha `39608a44b625` · [字段定义](../../DATASET.md)*

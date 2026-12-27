@@ -2,9 +2,9 @@
 
 ⭐ 17 · TypeScript · MIT · 推送 2026-12-21 · [GitHub](https://github.com/kabmo-labs/kabmo) · [官网](https://kabmo-labs.github.io/kabmo) · 组织维护
 
-**AI 编码 agent 的 Web 控制台与诊断工作台，默认接 omp**
+**AI 编程 agent 的 Web 控制台与诊断工作台**
 
-以 Web 形式提供面向 AI 编码 agent 的会话控制台与诊断工作台：读取 agent 自身的会话数据（omp 的 JSONL 存储、项目注册表、子 agent 转录，或 ACP agent 的协议数据），合并为实时视图并写回同一通道。默认通过 RPC 接 omp，另支持 15 种 ACP agent（含用户自加）。提供流式时间线、文件/编辑器、终端 PTY、源码管理、上下文与成本遥测、插件化右侧面板、fork/子会话编排、定时任务与本地语音听写。运行需 Bun 1.4+ 且 PATH 上有 omp 二进制，服务器缺 omp 拒绝启动；MOCK=true 可脱离真实 agent 用演示数据运行。
+运行在 Bun 1.5+ 上的单进程 Web 控制台（Elysia + Preact），默认接入 omp（Oh-My-Pi）编程 agent，并可并排连接 Claude Code、Codex、OpenCode 等 17 种 ACP agent 及用户自定义 ACP harness。读取 agent 自身的会话数据（omp JSONL、项目注册表、子代理转录）折叠为实时视图，并通过同一通道写回。提供会话侧栏、流式时间线、文件面板、搜索、源码控制、PTY 终端、上下文与遥测等十一个插件化面板；支持会话中途转向、fork/子会话编排、定时任务、自更新与本地语音听写。omp 二进制是前置条件，Kabmo 不会代为安装。
 
 ## 筛选速览
 
@@ -20,26 +20,27 @@
 
 ## 能力要点
 
-- 默认走 omp RPC，另支持 15 种 ACP agent 与用户自加的启动行
-- 能力探测而非假设：fork 等控件仅在该 agent 声明支持时出现
-- 11 个右侧面板均为插件，可带视图、服务端、RPC 与实时主题
-- 流式中途转向（steering）将提示送入运行中的回合而非取消
+- 单进程：API、客户端包与 agent 事件 WebSocket 共用一个监听器（SSE 兜底）
+- 17 种 ACP harness 并排接入，能力探测而非硬编码（如 fork 仅在 agent 声明 session/fork 时出现）
+- 会话中途转向（prompt 送入运行中的 turn）、fork、子会话与 @harness 编排
+- 十一个右面板视图均为插件，63 套主题与 surface/icon 双外观轴
 
 ## 适用场景
 
-- 在一个仪表板中监视、转向和审计多个 AI 编码 agent 的自治会话
-- 按项目/工作区组织多 agent 会话并查看上下文用量与成本
-- 通过 fork 与子会话把工作分派给不同 agent 并回收结果
+- 在一个仪表盘中同时查看和审计多个 AI 编程 agent 的自治会话
+- 在会话运行中途插入指令而不取消当前回答
+- 查看 agent 的上下文窗口占用、缓存命中率与每模型 token 花费
+- 通过定时任务在指定时区后台运行 agent 任务
 
 ## 场景标签
 
-`编码 Agent` `多智能体` · 领域:Agent 开发
+`编码 Agent` · 领域:编码与开发
 
 ## 证据(README 行号)
 
 > L3:  Web console and diagnostic workbench for AI coding agents.
-> L25: The web app over a live agent install. It is not a terminal wrapper: Kabmo reads the agent's own
-> L160: Kabmo is published to npm and runs on **Bun 1.4+**, not Node. Live capabilities need the `omp`
+> L61: - **Many harnesses, one console.** `omp` over RPC is the default; seventeen ACP agents sit beside it
+> L54: The web app over a live agent install. It is not a terminal wrapper: Kabmo reads the agent's own
 
 ## 星数曲线
 
@@ -55,4 +56,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-11-19 · 置信度 high · 依据 README sha `a6bb3f5c906d` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-27 · 置信度 high · 依据 README sha `1aaf56791f33` · [字段定义](../../DATASET.md)*

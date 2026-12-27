@@ -2,9 +2,9 @@
 
 ⭐ 18 · Python · MIT · 推送 2026-12-26 · [GitHub](https://github.com/jacob7choi-xyz/harmonyrestorer-v1) · [官网](https://harmonyrestorer.online/) · 个人维护
 
-**修复模拟时代古典录音的降噪 Web 应用（OpGAN）**
+**修复模拟时代古典录音噪声的去噪 Web 应用**
 
-面向模拟时代古典录音的修复应用，处理磁带嘶声、黑胶爆音、电源嗡声与高频损失：上传音频后由后端运行自训练的 1D Operational GAN（OpGAN，基于 Ince et al. 2022）输出 16 kHz 单声道修复结果。后端 FastAPI + PyTorch，前端 React/TypeScript；模型在合成退化数据上训练和基准测试，README 明确尚未在真实模拟转录上测试。部署为单个 AWS Lambda 函数，托管版限 4 MB/10 分钟且一次只能处理一个任务；也可用 Docker Compose 本地运行。
+上传录音后由后端运行一个从零训练的 1D Operational GAN（OpGAN，基于 Ince et al. 2022），输出去除磁带嘶声、黑胶碎裂声、电源哼声与高频损失的 16 kHz 单声道音频；可通过 audio-separator 改选 UVR-DeNoise 引擎。后端 FastAPI + PyTorch，前端 React/TypeScript；托管端部署为单个 AWS Lambda 函数（并发 1，一次只处理一个任务），上传上限 4 MB/10 分钟，结果保留 20 分钟；模型在合成噪声上训练与评测，尚未在真实模拟转录上测试。
 
 ## 筛选速览
 
@@ -20,25 +20,24 @@
 
 ## 能力要点
 
-- 自训练 1D OpGAN，16 kHz 单声道推理，可切换 UVR-DeNoise 引擎（DENOISER_ENGINE=uvr）
-- 支持 WAV/MP3/FLAC/OGG/M4A/AAC 输入，五种格式输出
-- 数据集流水线：145 首公有领域古典录音，146,200 训练对，支持 CUDA 混合精度训练
-- API 一体化处理（POST /api/v1/denoise），上传含魔数字节校验、限速与字节预算等控制
+- 从零训练的 1D OpGAN 去噪模型，16 kHz 单声道输出
+- 支持 DENOISER_ENGINE=uvr 切换 UVR-DeNoise 引擎
+- 支持 WAV/MP3/FLAC/OGG/M4A/AAC 输入与多种格式输出
+- 数据集管线从公有领域古典录音构建训练对（146,200 对）
 
 ## 适用场景
 
-- 去除古典录音中的磁带嘶声和黑胶爆音
-- 自托管对录音文件做 16 kHz 单声道降噪
-- 在合成退化数据上训练和评测音频修复模型
+- 修复有磁带嘶声或黑胶碎裂声的旧古典录音
+- 通过 API 将音频文件提交去噪并下载结果
+- 本地 Docker 部署运行自己的去噪服务
 
 ## 场景标签
 
- · 领域:音频处理/音频修复
+ · 领域:音频处理/机器学习
 
 ## 证据(README 行号)
 
 > L3: A web app built to restore analog-era classical recordings (tape hiss, vinyl crackle, hum, high-frequency loss). It 
-> L5: - **Model**: a custom-trained OpGAN, based on Ince et al. 2022. UVR-DeNoise, through audio-separator, can be selecte
 > L7: - **Stack**: FastAPI and PyTorch on the backend, React and TypeScript on the frontend.
 
 ## 星数曲线
@@ -55,4 +54,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-21 · 置信度 high · 依据 README sha `2c2ee5bc179c` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-27 · 置信度 high · 依据 README sha `c05a2fd7726a` · [字段定义](../../DATASET.md)*

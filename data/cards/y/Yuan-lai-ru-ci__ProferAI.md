@@ -2,9 +2,9 @@
 
 ⭐ 17 · TypeScript · AGPL-3.0 · 推送 2026-12-21 · [GitHub](https://github.com/Yuan-lai-ru-ci/ProferAI) · [官网](https://profer.cn/) · 组织维护 · 中文 README
 
-**桌面端通用 AI Agent 应用：本地执行多步骤任务与定时自动化**
+**本地优先的 AI Agent 桌面应用：多步任务执行与子 Agent 协作**
 
-基于 Electron 的本地优先 AI Agent 桌面应用，双运行时（Claude Agent SDK + Pi Agent SDK）。区分聊天模式与 Agent 模式：将任务拆解为带依赖的子任务图并行执行，支持多子 Agent 会话协作、cron 式定时任务（含重试与产物记录）、手机端（Profer-pocket）通过局域网/VPN 触发与查看。支持 Anthropic、DeepSeek、Kimi、Ollama 等十余种模型接入。提供 macOS DMG 与 Windows 安装包；2026-10-11 起桌面端团队工作区运行时已移除，团队后端移至独立仓库。基于 Proma，AGPL-3.0 许可。
+基于 Claude Agent SDK 与 Pi Agent SDK 双运行时的 Electron 桌面应用，区分 Chat 与 Agent 两种模式；Agent 模式执行多步任务（编码、文件操作、研究综合、数据管道），支持并行子 Agent 会话与定时调度自动化。默认本地运行，工作区与会话存储在本机，可用自有模型账户。提供 macOS/Windows 安装包；远程执行需另装 headless Core。内建团队工作区运行时已于 2026-10-11 退役。
 
 ## 筛选速览
 
@@ -20,26 +20,27 @@
 
 ## 能力要点
 
-- 双运行时：Claude Agent SDK + Pi Agent SDK，任务拆解为依赖子图并行执行
-- 多子 Agent 会话协作，各自独立工作区
-- cron 式定时自动化任务，含成功/失败记录与重试逻辑
-- 本地优先：工作区与会话数据留在本机，无需账号
+- Chat/Agent 双模式，Agent 模式执行多步任务并以任务图记录依赖
+- 并行子 Agent 会话，父任务分发、共享项目目录运行
+- 日/周/月/间隔定时调度，含运行记录与忙时重试
+- Android 原生应用经局域网或 VPN 触发桌面 Agent，无云中继
 
 ## 适用场景
 
-- 让 Agent 执行代码重构、依赖审计、文档生成等多步骤任务
-- 定时生成团队周报、监控网页变更、夜间同步知识库
-- 用手机触发或查看桌面 Agent 的工作进度
+- 让 Agent 重构代码库、审计依赖并生成升级方案
+- 并行分派安全扫描、性能分析、架构提取等子任务
+- 定时汇总 Git/Jira 数据生成团队周报
+- 手机远程触发桌面 Agent 并查看执行结果
 
 ## 场景标签
 
-`AI 助手` · 领域:对话与助手
+`AI 助手` `编码 Agent` `工作流自动化` · 领域:效率与自动化
 
 ## 证据(README 行号)
 
 > L7: Built for people who need AI to *do* things, not just chat. Profer runs autonomous agents locally—planning multi-ste
-> L26: Built on dual runtimes (Claude Agent SDK + Pi Agent SDK), Profer balances autonomy with control: agents work indepe
-> L97: |Provider|Chat|Agent (Pi runtime)|Agent (Claude runtime)|Notes|
+> L26: Built on dual runtimes (Claude Agent SDK + Pi Agent SDK), Profer provides local session records, configurable permi
+> L140: Profer is a **local-first Electron app**: the desktop runs local tasks directly, while an independent Core runs ta
 
 ## 星数曲线
 
@@ -55,4 +56,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-10-30 · 置信度 high · 依据 README sha `fa436f8d7b9c` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-27 · 置信度 high · 依据 README sha `19cc0b1d3591` · [字段定义](../../DATASET.md)*

@@ -1,10 +1,10 @@
 # agonist/contentbit
 
-⭐ 17 · TypeScript · MIT · 推送 2026-12-03 · [GitHub](https://github.com/agonist/contentbit) · [官网](https://contentbit.dev) · 组织维护
+⭐ 17 · TypeScript · MIT · 推送 2026-12-03 · [GitHub](https://github.com/agonist/contentbit) · [官网](https://contentbit.dev) · 个人维护
 
-**面向编码 agent 的程序化 SEO 内容契约与校验工具包**
+**面向 agent 的 SEO 内容检查 CLI：部署前发现 SEO 与链接问题**
 
-开源程序化 SEO 工具包：以代码库中的页面契约定义可复用页面族（frontmatter、区块、内链），在 Markdown 文件存在前生成 agent 可用的写作简报；通过 Doctor 命令按契约校验内容结构与内部链接，输出分级问题与严格 CI 退出码。内容保持便携 Markdown，经 React、Astro 或纯 Markdown 适配器渲染。提供 CLI（init/validate/doctor/studio/brief）与多个 npm 包，可为 Codex、Cursor、Copilot、Claude Code 等 agent 安装指令文件。
+contentbit 提供 CLI 命令：`check` 读取静态构建产出的 HTML，报告 SEO 与链接问题，并将每条发现定位到 Markdown 行、共享模板元素或页面；`context` 向 agent 输出页面或整站上下文，供其在写入或修复前使用。适用于 Astro、Next.js 静态导出、Eleventy 或任意 HTML 文件夹。`check` 出错时退出码为 1，可用于 CI 失败；`init --ci github` 写入 workflow；另提供 studio 本地面板与 typed Markdown blocks（经 React/Astro 渲染）。
 
 ## 筛选速览
 
@@ -20,26 +20,26 @@
 
 ## 能力要点
 
-- 页面契约生成 agent 写作简报（contentbit brief）
-- Doctor 校验内容结构、链接与 SEO 契约，输出严格 CI 退出码
-- 结构化 Markdown 的类型化指令区块，每区块带 schema 校验
-- React/Astro/纯 Markdown 三种渲染适配器，shadcn 注册表分发
+- `check` 将 SEO/链接问题定位到 Markdown 行或模板元素，出错时退出码 1 接入 CI
+- `context` 命令向 agent 提供页面级或整站上下文
+- SEO contracts 按页面类型声明所需链接与结构并输出给 agent
+- `init --ci github` 直接生成 GitHub workflow
 
 ## 适用场景
 
-- 批量生成程序化 SEO 页面并保持结构一致
-- 给编码 agent 下发可执行的内容写作规则与验收标准
-- 发布前校验内容结构、内链与薄段落等质量问题
+- 静态站点部署前批量检查链接缺失与 SEO 问题
+- 让 AI agent 依据 context 与发现码修复内容问题
+- 在 CI 流水线中拦截 SEO 不达标的内容
 
 ## 场景标签
 
- · 领域:Web 开发/内容工程
+ · 领域:Web 开发/内容质量工具
 
 ## 证据(README 行号)
 
-> L22: **Open-source programmatic SEO toolkit for coding agents.**
-> L30: - **Give agents live rules** from the same contracts and block registry the CLI checks.
-> L117: After `init --seo`, your agent has a short, repeatable writing loop:
+> L9: **An SEO content check for agents.**
+> L13: template element, or a page. `contentbit context` gives an agent a page's
+> L37: `check` exits 1 on errors, so the same script fails a CI job. `init --ci github`
 
 ## 星数曲线
 
@@ -55,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-10-29 · 置信度 high · 依据 README sha `cd57bf0cd642` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-27 · 置信度 high · 依据 README sha `dddd78f24d48` · [字段定义](../../DATASET.md)*

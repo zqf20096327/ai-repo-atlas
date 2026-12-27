@@ -2,9 +2,9 @@
 
 ⭐ 18 · Python · MIT · 推送 2026-12-26 · [GitHub](https://github.com/hu-zlatan/embodied-ai-radar) · [官网](https://embodied-ai-radar.com/) · 个人维护 · 中文 README
 
-**具身智能研究者双语论文/代码/数据集雷达：每日追踪 arXiv 机器人论文**
+**具身智能与机器人学习的中英双语每日更新论文/资源地图**
 
-以静态网站呈现的具身智能与机器人学习双语导航：手工核验的论文/代码/数据集/模拟器/硬件条目（含一句话中英摘要），并由 GitHub Action 每日自动抓取并按主题打标新的 cs.RO 等 arXiv 论文。提供搜索与多维过滤（主题、机器人类型、会议、有无代码）、GitHub stars 与 HF 日报社区票数排序、代码仓库追踪页、10 步阅读路径（41 条精选）、BibTeX 导出。面向具身智能研究者与工程人员。附带零依赖 stdio MCP server（radar_search/radar_trending 等 4 个工具）、llms.txt、SKILL.md 与 JSON API 供 AI agent 调用。
+以静态网站形式聚合具身智能与机器人学习资源：2,070+ 条人工核验的精选条目覆盖 12 个主题（VLA、操作、行走、世界模型、仿真、硬件等），另有每日由 GitHub Action 自动抓取并按主题打标的 arXiv cs.RO 等新论文（5,890+）。提供 ⌘K 全局搜索、按机器人类型/会议/实验室过滤、双语一句话摘要、BibTeX 导出、代码仓库追踪页面。面向该领域研究者与新入门者，另提供 llms.txt、分片 JSON API、Agent Skill 与零依赖 MCP server 供 AI agent 检索其索引。
 
 ## 筛选速览
 
@@ -20,17 +20,17 @@
 
 ## 能力要点
 
-- GitHub Action 每日自动抓取并打标 cs.RO 及 cs.CV/LG/AI/CL 机器人论文
-- 2,000+ 篇论文支持中英双语搜索与主题/机器人类型/会议过滤
-- 零依赖 stdio MCP server 提供 4 个检索工具，另含 llms.txt 与 SKILL.md
-- curated.json/csv（CC BY 4.0）与 BibTeX 批量导出，链接 CI 每周核验
+- GitHub Action 每日自动抓取 arXiv cs.RO 等新论文并按主题打标
+- 2,070+ 条经人工与 CI 周核验的精选条目，每条附中英双语摘要
+- 零依赖 stdio MCP server，提供 radar_search/radar_trending 等 4 个工具
+- 支持导出 curated.json/csv（CC BY 4.0）与 llms.txt 等面向 agent 的数据接口
 
 ## 适用场景
 
-- 追踪具身智能/VLA/操作学习方向的最新 arXiv 论文
-- 为研究入门按 10 步阅读路径学习机器人学习基础
-- 给 AI coding/research agent 配置 MCP 工具检索论文库
-- 导出 BibTeX 引用与结构化数据集用于文献综述
+- 追踪具身智能领域每日新增 arXiv 论文
+- 入门者按 10 步阅读路径系统学习机器人学习
+- 为 AI research agent 接入 MCP server 检索论文索引
+- 按机器人类型或会议浏览与筛选论文及开源代码
 
 ## 场景标签
 
@@ -38,9 +38,9 @@
 
 ## 证据(README 行号)
 
+> L3: **A bilingual (English / 中文), always-fresh map of embodied AI and robot learning.**
 > L4: Hand-verified papers, code, datasets, simulators and hardware with one-line takeaways — plus every new robotics pape
-> L39: Embodied AI Radar ships a **zero-dependency stdio MCP server** (`scripts/radar_mcp.py`, Python 3.10+ stdlib only) a
-> L64: ## Curated index
+> L30: - **Reusable & Agent-ready.** Download the full curated index as `curated.json` or `curated.csv` (CC BY 4.0). For A
 
 ## 星数曲线
 
@@ -56,4 +56,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-25 · 置信度 high · 依据 README sha `2644edc00706` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-27 · 置信度 mid · 依据 README sha `ae34e26314a0` · [字段定义](../../DATASET.md)*

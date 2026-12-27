@@ -2,9 +2,9 @@
 
 ⭐ 34 · Python · NOASSERTION · 推送 2026-12-26 · [GitHub](https://github.com/parth-thakre/exl3-rdna4-recipes) · 个人维护
 
-**在 AMD RDNA4 GPU 上本地运行多个 LLM 的配方集**
+**在 AMD RDNA4 GPU 本地运行 LLM 的发行版与配方集**
 
-面向 AMD RX 9070 XT（16 GB）等 RDNA4 显卡的本地 LLM 运行配方仓库：基于打过补丁的 ExLlamaV3 与 TabbyAPI，提供 Docker/Podman 容器、Windows 11 WSL2、Linux 主机源码构建三条安装路径，以脚本一键部署并启动 OpenAI 兼容 API 与网页聊天。预置 Qwen4、Muse-Glimmer-1.5、NemoChonk-Nano-95B、Inkling 等模型的量化与上下文预设，附带各模型在指定硬件上的吞吐测量表与调优文档。
+RDNA4 Lab 是面向 16 GB AMD Radeon RX 9070 XT 的本地 LLM 运行方案：打包 TabbyAPI 与 ExLlamaV3（含 RDNA4 + Zen 5 补丁栈），提供 Desktop headroom 与 Full GPU 两种显存模式，附带模型推荐、硬件检查、Open WebUI 与编码工具连接。分发形式含 Linux AppImage、Fedora RPM、DEB、Docker/Podman 容器与 Windows WSL2 预设；用户直接获得本地推理输出。基准表给出各模型 tok/s、KLD 与上下文/槽位上限。
 
 ## 筛选速览
 
@@ -15,32 +15,30 @@
 | 部署形态 | `None` |  |
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |
-| 安装摩擦 | `medium` | 含编译或系统依赖之一 |
+| 安装摩擦 | `low` | 无编译、无系统依赖或容器化 |
 | 成熟度 | — | 结构信号不足 |
 
 ## 能力要点
 
-- 三种部署路径：Docker/Podman 容器、Windows WSL2、Linux 主机源码构建
-- 启动 OpenAI 兼容 API（127.0.0.1:8096/v1）并附网页聊天界面
-- 基于 30 提交的 RDNA4 与 Zen 5 补丁栈（WMMA GEMV、AVX-512 CPU MoE、DFlash2）
-- 提供逐模型的上下文/量化预设与吞吐、RAM 需求对照表
+- 打包 TabbyAPI + ExLlamaV3（45-commit RDNA4 + Zen 5 栈）
+- Desktop headroom 与 Full GPU 两种显存划分模式
+- 提供 AppImage/RPM/DEB、Docker/Podman、WSL2 多种分发形式
+- 附各模型在 RX 9070 XT 上的 tok/s 与 KLD 基准表
 
 ## 适用场景
 
-- 在 RX 9070 XT 等 RDNA4 显卡上本地跑 Qwen4、Muse-Glimmer 等模型
-- 通过 OpenAI 兼容 API 把本地模型接入自己的应用
-- 在 Windows 11 上经 WSL2 调用 AMD GPU 推理
-- 为 16 GB/32 GB 内存环境选择合适的模型与量化预设
+- 在 RX 9070 XT 上本地跑 Muse-Glimmer、Qwen 等模型
+- 16 GB 显存下按 Desktop/Full GPU 模式管理上下文与槽位
+- 配合 Open WebUI 与编码工具搭建本地推理服务
 
 ## 场景标签
 
-`模型量化` `推理引擎` · 领域:训练与推理
+`推理引擎` · 领域:训练与推理
 
 ## 证据(README 行号)
 
-> L3: **The fastest way to run NemoChonk-Nano-95B, Qwen4, Muse-Glimmer-1.5, Qwen3.8, and Inkling locally on a 16 GB AMD RX
-> L14: Linux with Docker or Podman — no host ROCm or Python needed. Starts an OpenAI-compatible API at `http://127.0.0.1:8
-> L95: Built on patched ExLlamaV3 (`dev` `62258151`, `v1.7.5` + 53 commits) and unmodified TabbyAPI (`e0a192d8`). The tabl
+> L3: **Run language models locally on a 16 GB AMD Radeon RX 9070 XT.**
+> L54: RDNA4 Lab pairs TabbyAPI (`e0a192d8`) with ExLlamaV3 (`2ebd5193`, 45-commit RDNA4 + Zen 5 stack). On a dedicated RX
 
 ## 星数曲线
 
@@ -56,4 +54,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-26 · 置信度 high · 依据 README sha `3b62b4b704a8` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-27 · 置信度 high · 依据 README sha `178edde9ec91` · [字段定义](../../DATASET.md)*

@@ -2,9 +2,9 @@
 
 ⭐ 17 · Python · MIT · 推送 2026-12-26 · [GitHub](https://github.com/AgentLatch/agent-latch) · 组织维护
 
-**给 AI agent 项目做本地安全扫描与 MCP 流量记录的工具**
+**本机运行的 AI agent 安全扫描器与 MCP 流量监控工具**
 
-本地优先的 AI agent 安全工具包，含两部分：静态扫描器读取 Python agent 代码、manifest 与 prompt 模板，输出终端/JSON/SARIF 报告，可映射到 OWASP Agentic ASI01–ASI10，支持 pre-commit 与 GitHub Actions 在 CI 中按阈值失败；运行时代理置于 agent 与 MCP 服务器之间，记录 tool list/call/prompt 流量并掩码密钥，附带哈希链防篡改账本（均为 preview）。项目自述为早期概念验证，仅报告不拦截，全部在本地运行，唯一网络使用是可选的依赖审计。
+面向 AI agent 项目开发者的安全工具，覆盖三个环节：静态扫描（解析项目代码、提示词与清单文件，检测提示注入、过度授权工具、密钥泄露等风险模式，不做污染传播分析之外的执行）、运行时监控（作为代理置于 agent 与 MCP 服务器之间，记录工具调用并对敏感值脱敏，对比工具列表基线）、以及哈希链防篡改日志。输出文本/JSON/SARIF 与 HTML 报告，映射 OWASP Agentic Top 10。全程本地运行，不做阻断。需 Python 3.11+。
 
 ## 筛选速览
 
@@ -20,17 +20,16 @@
 
 ## 能力要点
 
-- 静态扫描输出终端/JSON/SARIF，映射 OWASP Agentic ASI01–ASI10
-- MCP 运行时代理记录工具调用并掩码密钥（ALR03/ALR04/ALR10 四道 preview 门）
-- 提供 CLI、pre-commit hook、GitHub Action 与容器镜像多种运行方式
-- 哈希链密封运行日志，可验证记录未被篡改
+- 静态扫描解析源文件但从不执行被检代码
+- 运行时代理记录 MCP 工具流量并按模式脱敏密钥
+- 哈希链账本使被修改或删除的日志在验证时暴露
+- 集成 pre-commit、GitHub Actions 并输出 SARIF
 
 ## 适用场景
 
-- 在本机扫描 agent 项目，发现 prompt 注入、过度授权工具与硬编码密钥
-- 在 pull request 中按严重度阈值拦截风险变更
-- 记录并审计 agent 对 MCP 工具的实际调用流量
-- 验证运行日志未被编辑或删除
+- 在运行前扫描 agent 项目中的提示注入与密钥泄露风险
+- 在 PR 流程中对风险变更让 CI 检查失败
+- 记录并审计 agent 对 MCP 工具的调用行为
 
 ## 场景标签
 
@@ -38,9 +37,9 @@
 
 ## 证据(README 行号)
 
+> L3: # AgentLatch — Local-First AI Agent Security Scanner and MCP Traffic Monitor
 > L10: **Find selected security risks in AI-agent projects before you run them, and see what your agent does with its MCP 
-> L13: - **Runtime proxy for MCP, preview** (`agent-latch-runtime`): sits between an AI agent and a Model Context Protocol
-> L17: > **Project status: early proof of concept.** AgentLatch is not a complete vulnerability scanner, runtime protectio
+> L32: 1. **Static scan:** reads an agent project's code, prompts and manifests before anything runs, and reports risky pa
 
 ## 星数曲线
 
@@ -56,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-11-19 · 置信度 mid · 依据 README sha `a0d62a09dd49` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-27 · 置信度 mid · 依据 README sha `cc93c2be545a` · [字段定义](../../DATASET.md)*

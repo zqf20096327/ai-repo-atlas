@@ -2,9 +2,9 @@
 
 ⭐ 16 · Python · MIT · 推送 2026-12-26 · [GitHub](https://github.com/whutlichao/orchestra-auto) · 个人维护 · 中文 README
 
-**把 Matt Pocock 工程技能链编排到 Orca 上的 Agent Skill**
+**在 Orca 上以监督循环运行 Matt Pocock 工程技能链的 Agent Skill**
 
-一个可安装的 Agent Skill，在 Orca 上按固定链条运行 grill-with-docs、to-spec、to-tickets、implement/implement-spec 与 code-review：协调者每步派发一个 worker 在独立 worktree 中执行，工件通过对应 gate 后，由人授权合并 PR。提供中英两个技能变体、flow 记录与 resume/exit-check 检查脚本。限制：仅驱动 Orca CLI，需预先安装 Orca 与 Matt Pocock 的技能本体，不具通用编排能力，命令不可移植。
+一个 Agent Skill：将 grill-with-docs、to-spec、to-tickets、implement/implement-spec、code-review 组成的工程技能链在 Orca 编排上作为单条受监督循环运行。协调器把每一步派发到独立 worktree 的 worker，按 R0–R16 路由门分类请求，按工单类型校验交付物（tdd、code-review、diff 检查），授权后合并 PR；决策类问题回到用户。提供中英双语言包、本地进度仪表盘（Python 3 stdlib）与 59 个 prompt 级评测场景。依赖 Orca CLI 与 Matt Pocock 技能，声明与 Matt Pocock 无关联。
 
 ## 筛选速览
 
@@ -20,26 +20,25 @@
 
 ## 能力要点
 
-- 以单一连续流程运行 Matt Pocock 技能链，人只在 gate 处介入
-- 每步 worker 在独立 top-level worktree 中执行，默认开 PR、授权后合并
-- flow.py 写入版本化流程记录（节点/依赖/gate/证据），支持 resume 与 exit-check
-- 提供英文与简体中文两个独立技能包
+- R0–R16 路由门分类请求，worker 在独立顶层 worktree 中执行
+- 门控与升级机制：范围/凭证/不可逆操作等决策回传用户
+- 中英两个独立技能包，脚本与工作流规则一致
+- 本地只读进度仪表盘与 59 个 prompt 级评测场景
 
 ## 适用场景
 
-- 在 Orca 中把需求从访谈到规格、工单到实现一次跑通
-- 需要多人格 worker 在隔离 worktree 并行实现同一 spec 的工单
-- 希望合并等不可逆操作保留人工决策点的开发流程
+- 以规格驱动流程跑通从想法到工单到实现到评审的链路
+- 让多个 worker 在独立 worktree 中并行执行各步骤并按门控合并
+- 为技能链工作流补充离线测试与评测场景
 
 ## 场景标签
 
-`多智能体` `编码 Agent` · 领域:Agent 开发
+`多智能体` `编码 Agent` `代码审查` `Agent 框架` · 领域:Agent 开发
 
 ## 证据(README 行号)
 
-> L9: An Agent Skill that runs Matt Pocock's engineering chain on Orca as one continuous flow: you say what you want, a co
-> L11: > **Requires Orca and Matt Pocock's skills.** It drives the Orca CLI; it is not a general orchestrator. Read Prereq
-> L116: |Orca|The Orca app with a reachable CLI. The skills call `orca orchestration worker-start`, `check`, `send`, `repl
+> L9: An Agent Skill that runs Matt Pocock's engineering skill chain on Orca as one supervised loop. Say what you want onc
+> L45: - **Orca** with a reachable CLI (`ORCA_CLI_COMMAND`, `orca`, `orca-dev`, or `orca-ide`) and enabled TUI worker agen
 
 ## 星数曲线
 
@@ -55,4 +54,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-11-19 · 置信度 high · 依据 README sha `d191a9e054d0` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-27 · 置信度 high · 依据 README sha `a8a9fc1dcf2c` · [字段定义](../../DATASET.md)*

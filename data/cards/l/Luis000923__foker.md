@@ -2,34 +2,35 @@
 
 ⭐ 18 · TypeScript · AGPL-3.0 · 推送 2026-12-25 · [GitHub](https://github.com/Luis000923/foker) · [官网](https://foker.pdsx.org/) · 个人维护
 
-**为 AI 编码代理提供项目地图、最小上下文与校验门的 MCP 基础设施**
+**为 AI 编码代理提供项目地图、上下文包与校验门的基础设施**
 
-Foker 是装在仓库里的 CLI 与 MCP 服务器，面向在 TypeScript monorepo 中使用编码代理的开发者与小团队。它为代理（Claude Code、Codex、OpenCode、Google Antigravity）提供 tree-sitter/PageRank 构建的项目地图、按任务可复现选取的最小上下文包，以及决定任务完成的确定性检查；状态存于 .foker/ 目录，Foker 本身不调用任何 LLM，由代理使用自身会话。需 Node.js 22.14+ 与 Git，通过 npm 安装。
+Foker 是安装到代码仓库中的 CLI 与 MCP 服务器，面向在 TypeScript monorepo 中使用编码代理的开发者与小团队。它不调用任何 LLM、不连接模型 API、不保存密钥，由用户已有的代理（Claude Code、Codex、OpenCode、Antigravity）通过 MCP 或 npx 调用。核心机制：用 tree-sitter 与 PageRank 建立项目地图、按 token 预算生成 Context Pack、以人工授权的确定性 checks 作为任务完成条件；另含 token 预算、安全扫描、SSHSIG 签名审批与 TLA+ 形式化验证模型。
 
 ## 筛选速览
 
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-ecosystem` | LLM/agent 周边工具 |
-| 许可风险 | `permissive` | AGPL-3.0 |
+| 许可风险 | `viral` | AGPL-3.0 |
 | 部署形态 | `library` | 以包/库形式分发 |
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |
 | 安装摩擦 | `low` | 无编译、无系统依赖或容器化 |
-| 成熟度 | — | 结构信号不足 |
+| 成熟度 | `idea` | |
 
 ## 能力要点
 
-- Project Map：tree-sitter + PageRank 构建符号/依赖地图，不消耗 token
-- Context Engine：按任务可复现地选择代理可见内容
-- MCP 服务器与 foker sync 在四类代理宿主间同步配置、skills 与角色
-- 默认安全机制：命令授权、密钥扫描、check-security/check-deps、SSHSIG 签名
+- Project Map：用 tree-sitter 与 PageRank 索引符号、imports 与依赖，不消耗 token
+- Context Engine：按 token 预算可复现地选取代理可见的代码
+- 任务 gates：显式范围、人工授权 checks 与签名的证据
+- 同一套配置、skills 与角色跨四个代理宿主（MCP 与 foker sync）
 
 ## 适用场景
 
-- 在 TypeScript monorepo 中用编码代理时减少 token 消耗与重复读取
-- 为代理任务建立显式范围与确定性完成校验
-- 多个代理工具间保持同一套配置与工作流
+- 在 TypeScript monorepo 中让编码代理少读仓库、少花 token
+- 要求任务完成后必须通过人工授权的检查才算完成
+- 在 Claude Code 与 Codex 之间迁移并续接未完成任务
+- 按项目/任务/代理设置 token 与费用上限
 
 ## 场景标签
 
@@ -37,9 +38,9 @@ Foker 是装在仓库里的 CLI 与 MCP 服务器，面向在 TypeScript monorep
 
 ## 证据(README 行号)
 
-> L17: > **EN:** Foker is deterministic infrastructure for AI coding agents: project maps, minimal context packs,
-> L22: Foker es una CLI y un servidor MCP que se instalan en tu repositorio. Da a tu agente de IA (Claude Code,
-> L27: Para desarrolladores y equipos pequeños que usan agentes en monorepos TypeScript.
+> L22: Foker es una CLI y un servidor MCP que se instalan en tu repositorio para que tu agente de IA (Claude Code,
+> L25: **Foker no llama a ningún LLM.** Foker no se conecta a la API de ningún proveedor de modelos, no guarda claves de A
+> L40: Pensado para desarrolladores y equipos pequeños que usan agentes en monorepos TypeScript.
 
 ## 星数曲线
 
@@ -55,4 +56,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-15 · 置信度 high · 依据 README sha `e985fa79c388` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-27 · 置信度 high · 依据 README sha `2015bb62f7d8` · [字段定义](../../DATASET.md)*

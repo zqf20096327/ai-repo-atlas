@@ -2,9 +2,9 @@
 
 ⭐ 17 · Python · MIT · 推送 2026-12-24 · [GitHub](https://github.com/MattyB95/Jabberjay) · [官网](https://mattyb95.github.io/Jabberjay/) · 个人维护
 
-**合成语音检测工具库：统一 API/CLI 判别音频真伪**
+**统一 Python API 与 CLI，检测 AI 合成语音**
 
-面向开发者的合成语音（AI 生成语音）检测 Python 库与命令行工具：将 ViT、AST、Wav2Vec2、HuBERT、WavLM、Spectra 系列、RawNet2 及 KNN 经典基线等十个模型家族收拢到同一 API 下，输入音频文件即可输出统一格式的 DetectionResult（Bonafide/Spoof 标签、置信度、完整分数分布）。模型首次使用时从 Hugging Face Hub 自动下载并本地缓存，支持预加载音频与多模型批量运行。要求 Python ≥ 3.12；开发者贡献需 uv 与 just。
+Jabberjay 将分散在多个研究仓库中的合成语音检测模型整合到统一的 Python API 与命令行工具之下：传入音频文件路径即返回统一的 DetectionResult（label/confidence/scores）。聚合 11 个模型家族（ViT、AST、Wav2Vec2、HuBERT、WavLM、RawNet2、Spectra 系列等），模型首次使用时从 Hugging Face Hub 下载并本地缓存，内存中复用已加载权重。需 Python ≥ 3.13；DF Arena 权重仅限研究与非商业用途，代码本身为 MIT。
 
 ## 筛选速览
 
@@ -20,16 +20,16 @@
 
 ## 能力要点
 
-- 十个模型家族统一在同一 Python API 与 CLI 下
-- 所有模型返回统一 DetectionResult（label/confidence/scores）
-- 模型从 Hugging Face Hub 自动下载并本地缓存，权重在进程内复用
-- 提供预加载音频以在同一片段上高效运行多个模型
+- 统一 11 个模型家族到一个 Python API 与 CLI
+- 所有模型返回一致的 DetectionResult（label/confidence/scores）
+- 模型从 Hugging Face Hub 自动下载、缓存并在内存中复用
+- 支持字符串与枚举两种模型指定方式及音频预加载
 
 ## 适用场景
 
-- 用一条命令检测音频是人声还是 AI 合成
-- 在同一音频片段上对比多个检测模型的结果
-- 在 Python 应用中集成合成语音检测能力
+- 检测一段录音是否为 AI 生成的合成语音
+- 在同一音频上批量运行多个检测模型对比结果
+- 研究中集成统一的合成语音检测接口
 
 ## 场景标签
 
@@ -37,6 +37,7 @@
 
 ## 证据(README 行号)
 
+> L3: > One API. Every state-of-the-art synthetic voice detector.
 > L20: Synthetic voice detection is a fragmented landscape — state-of-the-art models are scattered across research reposit
 > L23: - **Unified output** — every model returns the same `DetectionResult` with `label`, `confidence`, and `scores`
 
@@ -54,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-10-31 · 置信度 high · 依据 README sha `39d5854a448c` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-27 · 置信度 high · 依据 README sha `2f859c7664a6` · [字段定义](../../DATASET.md)*

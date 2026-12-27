@@ -2,9 +2,9 @@
 
 ⭐ 17 · TypeScript · MIT · 推送 2026-12-26 · [GitHub](https://github.com/createdbyadham/LiteDB) · [官网](https://litedb-landing.vercel.app/) · 个人维护
 
-**带 AI 写入护栏的 SQLite/PostgreSQL 桌面 SQL 客户端**
+**带 AI 写入审批护栏的本地优先桌面 SQL 客户端**
 
-Tauri + Rust + React 构建的桌面数据库客户端，支持 SQLite 原生读写与 PostgreSQL 连接（含 Supabase、SSH 隧道、生产标签只读）。AI 相关机制：内置 MCP 服务器让 Claude Code/Cursor 等 agent 连接，所有写入需在应用内逐条批准、记录审计日志并可撤销；Text-to-SQL 支持本地模型（默认 Ollama），采用 schema 注入、示例值、few-shot 与编译修复的流水线，并附带 109 例执行准确率公开基准。三平台提供安装包，Windows 安装包尚未代码签名。
+基于 Tauri + Rust + React 的桌面数据库客户端，支持 SQLite、PostgreSQL、MySQL、MariaDB、SQL Server、Azure SQL 和 Oracle。核心机制是代理写入安全层：AI 代理的每条写语句在应用内等待人工 Approve，显示将变更的行数与具体行，写入过程锁定在批准的行数内，所有变更记录于审计日志且可一键 Undo。内置 MCP 服务器（无需 Node），提供 Text-to-SQL（可接本地模型）、个人数据脱敏、生产连接只读标签、pgvector 语义搜索。支持 brew/winget/scoop/AppImage 安装，无账号无遥测。
 
 ## 筛选速览
 
@@ -20,17 +20,17 @@ Tauri + Rust + React 构建的桌面数据库客户端，支持 SQLite 原生读
 
 ## 能力要点
 
-- MCP 服务器：agent 写入需应用内批准，附审计日志与撤销
-- Text-to-SQL 流水线：schema 注入、示例值、K=3 few-shot、编译修复
-- 109 例执行准确率公开基准，含留出集与复现命令
-- pgvector 语义搜索与本地 embedding 模型（Transformers.js）
+- 代理写入需在应用内 Approve，显示行数与具体行，可 Undo
+- 内置 MCP 服务器（LiteDB --mcp），无需 Node
+- Text-to-SQL 支持 OpenAI/Anthropic/Gemini/OpenAI 兼容端点/本地 Ollama，附带 109 例执行准确率基准
+- 生产标签连接强制只读，代理读取时本地脱敏个人数据
 
 ## 适用场景
 
-- 让 AI agent 操作数据库但拦截危险写入
-- 在本地模型下用自然语言生成 SQL 查询
-- 通过可视化 ERD 查看表关系与外键
-- 对 Postgres 数据做基于 pgvector 的语义搜索
+- 让 Claude Code 或 Cursor 通过 MCP 代理安全地管理数据库
+- 对生产库强制只读并审计每条变更语句
+- 用本地模型从自然语言生成 SQL 并预览执行结果
+- 日常 SQL 编辑、表编辑与模式图绘制
 
 ## 场景标签
 
@@ -38,9 +38,9 @@ Tauri + Rust + React 构建的桌面数据库客户端，支持 SQLite 原生读
 
 ## 证据(README 行号)
 
-> L3: A desktop database client for SQLite and PostgreSQL that lets AI agents in
-> L56: - **AI Agent (Text-to-SQL)**: Turn natural language into SQL queries.
-> L59: - **MCP**: Settings → **Agents**, or the status-bar **MCP** chip. Claude Desktop / Claude Code / Cursor / OpenCode 
+> L3: A desktop database client for SQLite, PostgreSQL, MySQL, SQL Server and Oracle
+> L9: It is also an everyday client: a real SQL editor with Text to SQL, inline
+> L102: - **Built-in MCP server**: `LiteDB --mcp`, no Node needed. Agents follow the
 
 ## 星数曲线
 
@@ -56,4 +56,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-11-19 · 置信度 mid · 依据 README sha `65a36bde5fa5` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-27 · 置信度 mid · 依据 README sha `de0efed1b143` · [字段定义](../../DATASET.md)*

@@ -2,9 +2,9 @@
 
 ⭐ 18 · C · MIT · 推送 2026-12-25 · [GitHub](https://github.com/pmalfa31-svg/tomato-grading-ML) · 个人维护
 
-**番茄光学分拣 ML 平台：训练模型并导出 PLC 嵌入式运行时**
+**用多光谱线扫描读数做番茄成熟度五级分级的研究与嵌入式实现**
 
-面向工业分拣线的多光谱番茄分选平台：Python 流水线从 17 列 VIS/NIR 光学数据流提取 18 个光照不变光谱特征，训练 ExtraTrees 模型按成熟度等级（Standard 0–4）或樱桃番茄品种（Cherry 5–7）分类，并将训练后的模型转译为零堆分配的 C99/C++17 与 IEC 61131-3 ST PLC 代码（目标 CODESYS、TwinCAT、TIA Portal）。附带 WebAssembly 工作台、离线触屏 HMI、ESP32/Wokwi 固件演示与 Docker 运行方式。README 注明樱桃样本量仅 23 个、验证限于单传感器条两个采集日。
+基于分选机线扫描传感器（RGB+三个近红外波段）读数的研究项目：153 个番茄、五级成熟度标度，比较红绿归一化指数阈值规则与 LDA、随机森林、有序回归、小型神经网络等模型，使用 5 折分层交叉验证、bootstrap 置信区间与跨日迁移测试；核心发现是四阈值红绿指数规则与其他模型在统计不确定度内相当。规则被实现为 C 微控制器程序（在模拟 ESP32 上测试）、PLC 功能块与操作员界面。附短论文 paper/paper.pdf。
 
 ## 筛选速览
 
@@ -12,7 +12,7 @@
 |---|---|---|
 | AI 角色 | `ai-native` | 本体是模型或模型工具 |
 | 许可风险 | `permissive` | MIT |
-| 部署形态 | `self-host` | docker 或自建部署 |
+| 部署形态 | `None` |  |
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |
 | 安装摩擦 | `low` | 无编译、无系统依赖或容器化 |
@@ -20,16 +20,16 @@
 
 ## 能力要点
 
-- 模型转译为零堆 C99/C++17 与 IEC 61131-3 ST PLC 代码
-- 光照不变光谱特征消除 Day 1→Day 2 ADC 漂移
-- 提供 WebAssembly 工作台、触屏 HMI 与 ESP32 固件演示
-- Python 与 C/C++17 决策一致性在 2,647 切片上校验
+- 红绿通道归一化指数 + 四阈值规则，80% 分级准确率（95% CI 73–86%）
+- 与随机森林、LDA、有序回归、神经网络等模型交叉验证对比
+- C 微控制器实现（模拟 ESP32 测试）、PLC 功能块与操作员界面
+- 分析传感器暗电平、光照减弱等变化的模型稳健性
 
 ## 适用场景
 
-- 把分拣模型部署到 PLC 工业分选线
-- 按买家成熟度阈值配置分选预设并估算产出
-- 在 ESP32 上演示嵌入式光谱分类
+- 分选线上用单传感器读数估计番茄成熟度等级
+- 在微控制器或 PLC 上部署简单的分级规则
+- 评估更复杂模型在嵌入式分选场景下是否值得采用
 
 ## 场景标签
 
@@ -37,8 +37,9 @@
 
 ## 证据(README 行号)
 
-> L11: Industrial multi-spectral optical tomato sorting platform combining an **illumination-invariant Python ML pipeline*
-> L107: Trained `np.float32` ensembles transpile directly into both a **zero-heap ISO C99 & C++17 Function Block SDK** (`p
+> L9: Sorting machines grade tomatoes by colour while the fruit moves on a belt. This project asks how much of a five-grad
+> L20: The rule is also implemented as a sorting system: a C program for microcontrollers, tested on an emulated ESP32, an
+> L13: 1. **One index performs as well as larger models.** The normalised difference between the red and green channels, w
 
 ## 星数曲线
 
@@ -54,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-21 · 置信度 high · 依据 README sha `6243984657d4` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-27 · 置信度 high · 依据 README sha `aeb50a1a0fe1` · [字段定义](../../DATASET.md)*

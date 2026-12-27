@@ -1,10 +1,10 @@
 # Eliot5566/paper-radar
 
-⭐ 51 · Python · MIT · 推送 2026-12-26 · [GitHub](https://github.com/Eliot5566/paper-radar) · [官网](https://eliot5566.github.io/paper-radar/public/) · 个人维护
+⭐ 51 · Python · MIT · 推送 2026-12-26 · [GitHub](https://github.com/Eliot5566/paper-radar) · [官网](https://eliot5566.github.io/paper-radar/public/) · 个人维护 · 中文 README
 
-**为编码 agent 每日筛读 arXiv 新论文的文献雷达**
+**为研究者提供 arXiv 论文按兴趣自动筛选的每日雷达，含 MCP 服务**
 
-每日读取 arXiv 全量新论文（约每工作日 1,500 篇），按用户用自然语言写下的兴趣条目逐条向判定模型提问是/否，返回概率并据此筛选，输出每日网页、RSS 与周选。以 MCP server、Claude Code/Codex 技能、CLI 与 GitHub Actions 定时流程提供，另有七个公开雷达免费订阅。判定用数值判断而非生成摘要以控制成本，每次运行的决策与开销记录在 data/ 中作为审计轨迹；自身筛查基准在四个 Cochrane 综述上测得，Claude 后端的概率为自报未校准，README 提示需自行标注校准。
+每日读取 arXiv 新论文（工作日约 1,500 篇），按用户用自然语言写的兴趣条目逐篇向决策模型提问并返回概率，输出 must-read/maybe 列表、网页页面与 RSS。提供 MCP server、Codex/Claude Code 技能、Claude 插件，以及七个免安装的公开订阅雷达；支持 Cochrane 系统综述的文献筛选模式，并记录每次判定的成本与模型版本。后端可选 TypeSafe Jev、Gemini Decision 1、Claude 或 OpenRouter 模型，需 fork 仓库并配置一个 API key 才能运行自建雷达。
 
 ## 筛选速览
 
@@ -20,27 +20,26 @@
 
 ## 能力要点
 
-- 逐兴趣条目的数值判定（yes/no 概率）而非生成摘要，全量阅读 arXiv 约 $0.06/天
-- MCP server + Claude Code/Codex 技能，agent 询问无需 API key
-- 七条公开雷达提供免费每日页面、周选与 RSS
-- 支持 Jev/Claude/Gemini 等多后端，附 label 与 calibrate 阈值校准命令
+- 逐篇对每条兴趣返回概率判定而非生成式摘要，成本约 $0.06/天读全部 arXiv
+- 提供 MCP server 与 Codex/Claude Code 技能供编码 agent 调用
+- 在 4 个未见过的 Cochrane 综述上筛选 19,447 条记录的基准数据
+- 每个判定、概率与模型版本提交到 data/ 作为审计轨迹
 
 ## 适用场景
 
-- 让编码 agent 每天告诉我今天必读的 agent 论文
-- 为系统综述批量筛选文献记录
-- fork 仓库自建一条自己领域的订阅雷达
-- 用 RSS 把筛选结果接进 Zotero 文献库
+- 让编码 agent 每天告诉我今天该读哪些 arXiv 论文
+- 为系统综述筛选大量导出的文献记录
+- 订阅现成雷达 RSS，把筛选结果接进 Zotero
 
 ## 场景标签
 
-`科研工具` · 领域:学习与行业
+`推荐系统` `科研工具` · 领域:学习与行业
 
 ## 证据(README 行号)
 
 > L3: **A daily paper radar for you and your coding agent.** It reads every new arXiv paper (about 1,500 a weekday), keeps
+> L31: |Ask my coding agent what to read|MCP server and plugin for Codex, Claude Code and others|uv or pip; no key|
 > L44: The daily workflow described below uses numeric judgement rather than generated summaries. It asks a model one yes/
-> L46: Judgement instead of prose is what makes the arithmetic work. There is nothing to parse and no invented labels, and
 
 ## 星数曲线
 
@@ -56,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-24 · 置信度 high · 依据 README sha `9244b7bd622f` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-27 · 置信度 high · 依据 README sha `6a3231c128fd` · [字段定义](../../DATASET.md)*

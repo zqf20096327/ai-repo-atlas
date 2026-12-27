@@ -2,9 +2,9 @@
 
 ⭐ 17 · Go · MIT · 推送 2026-12-23 · [GitHub](https://github.com/goadesign/goa-ai) · [官网](https://goa.design/docs/2-goa-ai/) · 组织维护
 
-**Go 语言设计优先的 AI agent/MCP 框架：声明式生成类型化运行时**
+**Go 设计优先的 agent 开发框架：声明式生成 agent、MCP 与工具契约**
 
-Goa DSL 的 AI 扩展：在 Go 设计文件中声明 agent、工具、MCP 客户端/服务器、分布式工具注册表与结构化模型输出，通过 goa gen 命令生成类型化接口、JSON Schema、验证、编解码与运行时接线，业务逻辑仍用普通 Go 实现。同一设计可同时产出 HTTP、gRPC、MCP 工具与本地 agent 工具。支持可组合提示词、人工审批的持久化继续、分页工具调用、OAuth/签名令牌授权与 Temporal/Redis/MongoDB 持久执行（quickstart 无需这些依赖）。面向 Go 工程师与 coding agent，要求 Go 1.27.0+。
+Goa-AI 是 Goa 框架的扩展，用 Go 编写设计声明后生成类型化代码：agent 工具、MCP 客户端/服务器、HTTP 与 gRPC API、JSON Schema 与校验逻辑。支持结构化模型输出、可组合提示词、无效工具调用纠正、人工审批中断、子 agent 编排、分布式工具注册表与分页大结果处理。运行时基于持久化工作流，快速入门示例无需模型 API key 即可运行确定性规划器。面向需要在 Go 服务中构建 agent 与 MCP 集成的工程师。
 
 ## 筛选速览
 
@@ -20,17 +20,16 @@ Goa DSL 的 AI 扩展：在 Go 设计文件中声明 agent、工具、MCP 客户
 
 ## 能力要点
 
-- 一份 Go 设计生成类型化 agent 工具、MCP 客户端/服务器及 HTTP/gRPC API
-- 生成时校验的可组合提示词（missingkey=error、字段引用检查、OpenTelemetry 追踪）
-- 无效工具调用的纠正机制与恢复预算
-- MCP 2026-07-28 over HTTP/stdio，含资源、提示词、进度订阅、OAuth 授权与 Apps/Skills
+- 一次设计生成 agent 工具、MCP 客户端/服务器与 HTTP/gRPC 契约
+- 无效工具调用的字段级纠正与恢复预算机制
+- 人工输入与审批：持久化挂起问题并从宿主答复继续
+- 分布式工具注册表：跨服务发布与发现能力，带租约路由
 
 ## 适用场景
 
-- 用设计优先方式为 Go 服务生成 AI agent 与类型化工具
-- 将现有 Go 方法暴露为 MCP 工具或 MCP 服务器
-- 跨服务发布与发现工具注册表，路由到带租约的 provider
-- 需要人工审批、分页与持久化执行的 agent 工作流
+- 在 Go 微服务中声明并生成 AI agent 与类型化工具
+- 将既有 Go 服务方法通过 MCP 暴露给 agent 宿主
+- 构建需要人工审批中断与恢复的持久化 agent 工作流
 
 ## 场景标签
 
@@ -39,8 +38,8 @@ Goa DSL 的 AI 扩展：在 Go 设计文件中声明 agent、工具、MCP 客户
 ## 证据(README 行号)
 
 > L21: Goa-AI extends Goa with AI agents, the Model Context Protocol
-> L23: clients, servers, model schemas, validation, and runtime wiring. Implement your
-> L42: |**An MCP server** exposing Go service methods, resources, and prompts, or **an MCP client** consuming them|MCP int
+> L22: (MCP), and distributed tool registries. Write a design in Go; generate typed
+> L40: |**An AI agent** that calls typed tools, returns structured answers, and can pause for human input|Agent quickstart
 
 ## 星数曲线
 
@@ -56,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-11-18 · 置信度 mid · 依据 README sha `8f7fdc0e010f` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-27 · 置信度 mid · 依据 README sha `01caa868103a` · [字段定义](../../DATASET.md)*

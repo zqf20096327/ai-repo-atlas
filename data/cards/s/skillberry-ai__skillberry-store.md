@@ -2,9 +2,9 @@
 
 ⭐ 16 · Python · Apache-2.0 · 推送 2026-12-14 · [GitHub](https://github.com/skillberry-ai/skillberry-store) · [官网](https://skillberry-ai.github.io/skillberry-store/) · 组织维护
 
-**面向 agent 工作流的技能/工具仓库服务：管理、执行与分发**
+**Agent 技能仓库控制面：管理、搜索、执行并分发 skills/tools**
 
-Skillberry Store（SBS）是一个管理 agent 技能、工具与代码片段的服务：提供增删改查、生命周期管理、语义与经典搜索、基于 Docker 沙箱的工具执行，以及文件系统/GitHub 持久化。接入方式包括 FastAPI 的 OpenAPI 接口、CLI（单文件原生可执行）、React Web UI、虚拟 MCP 服务器（VMCP）、可挂载的 WebDAV/NFSv3 虚拟文件系统（vNFS），以及通过 /.well-known/agent-skills 约定让 Claude Code、Cursor、Codex 等约 70 种 agent 一条 npx 命令安装技能。工具执行依赖 Docker 或 Podman。支持插件架构与多 MCP 后端路由。
+面向 agentic workflow 的技能仓库服务（SBS）：集中管理 skills、tools 与 snippets，提供语义与传统搜索、生命周期管理、命名空间分类，以及基于 Docker 沙箱的工具执行。分发通道包括 MCP frontend（虚拟 MCP 服务器）、WebDAV/NFS 可挂载文件系统、OpenAPI/Python SDK/CLI，以及通过 `npx skills add` 将技能安装进 Claude Code、Cursor、Codex 等约 70 个 agent。自带 React Web UI 与可观测性指标。运行需 Docker 或 Podman。
 
 ## 筛选速览
 
@@ -20,16 +20,17 @@ Skillberry Store（SBS）是一个管理 agent 技能、工具与代码片段的
 
 ## 能力要点
 
-- Docker 沙箱执行工具，含参数调用与生命周期管理
-- 虚拟 MCP 服务器（VMCP）与 WebDAV/NFSv3 可挂载文件系统（vNFS）两种暴露方式
-- npx skills add 一条命令将技能安装进约 70 种 agent（Claude Code/Cursor/Codex 等）
-- 提供 Web UI、OpenAPI、CLI、Python SDK 多种交互通道，含指标与追踪观测
+- 虚拟 MCP 服务器：将任意技能子集暴露为独立 MCP 端点
+- 技能经 `/.well-known/agent-skills` 约定一键安装进约 70 个 agent（npx skills add）
+- 技能以 WebDAV/NFSv3 可挂载文件系统形式暴露（vNFS）
+- 工具执行使用 Docker 沙箱，并提供指标与追踪
 
 ## 适用场景
 
-- 集中管理团队的 agent 技能、工具与代码片段并做语义搜索
-- 把技能子集作为 MCP 服务器或网络文件系统暴露给 agent 与其他工具
-- 让 Claude Code/Cursor 等 agent 一条命令安装存储中的技能
+- 为团队集中管理与分发 agent 技能和工具
+- 把多个后端 MCP 服务器的工具聚合路由给 agent
+- 以挂载网络盘的方式让任意工具读取技能文件
+- 通过 MCP 客户端调用仓库控制 API 进行搜索与增删
 
 ## 场景标签
 
@@ -39,7 +40,7 @@ Skillberry Store（SBS）是一个管理 agent 技能、工具与代码片段的
 
 > L12: This service implements a smart skills repository for agentic workflows. Manage, execute, and organize your skills,
 > L49: - **MCP frontend**: Expose virtual MCP servers for any subset of the tools or all of them.
-> L52: - **Support Multiple MCP backends**: Consume and route additional tools from multiple backend MCP servers.
+> L53: - **Agentic Framework Integration**: Connect to different agentic frameworks via the MCP frontend.
 
 ## 星数曲线
 
@@ -55,4 +56,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-10-30 · 置信度 mid · 依据 README sha `6831eee85008` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-27 · 置信度 high · 依据 README sha `ebc6beed4c94` · [字段定义](../../DATASET.md)*

@@ -2,9 +2,9 @@
 
 ⭐ 16 · Python · Apache-2.0 · 推送 2026-12-22 · [GitHub](https://github.com/zapsyq/tracord_release) · 个人维护 · 中文 README
 
-**本地小模型多智能体的移动端旅行规划助手**
+**面向旅行者的本地小模型多智能体行程规划与记账 App**
 
-Flutter 移动端 + FastAPI 后端的旅行应用：地图点亮去过城市、一句话记账、攻略知识库问答，核心是 AI 行程规划——小模型槽位填充后交给自研确定性 DFS 引擎，基于真实景点/车次/航班数据生成按天时间轴行程与逐项费用。多智能体采用 LangChain/LangGraph supervisor 架构，依赖两个 llama.cpp 本地模型服务（Qwen3.5-0.8B 对话、m3e 向量），需 MySQL/Redis 及高德、天地图等第三方 key，从源码构建运行。
+移动端旅行应用，集地图点亮足迹、AI 行程规划、一句话记账与攻略问答于一体。多智能体后端由 supervisor 路由意图：0.8B 级小模型做槽位填充与对话生成，行程由确定性 DFS 引擎基于真实景点/车次/航班数据规划，外层 Python 验收机制对模型输出校验并重试。RAG 攻略问答基于 Chroma 向量库，支持 txt/pdf/csv 导入。Flutter 前端 + FastAPI 后端，需自备 MySQL、Redis、两个 llama.cpp 模型服务及高德/天地图等 API key。
 
 ## 筛选速览
 
@@ -20,27 +20,27 @@ Flutter 移动端 + FastAPI 后端的旅行应用：地图点亮去过城市、�
 
 ## 能力要点
 
-- 小模型槽位填充 + 确定性 DFS 规划引擎（真实车次/景点/预算数据）
-- LangGraph 多智能体 supervisor 意图路由，Harness 确定性代码验收模型输出
-- 本地攻略知识库向量检索（Chroma + m3e，支持 txt/pdf/csv 导入增量更新）
-- 提供 LLaMA-Factory LoRA 微调流程与训练数据
+- 小模型槽位填充 + 确定性 DFS 规划引擎，输出含逐项费用的时间轴行程
+- 0.8B 小模型经验收/重试 Harness 稳定完成多轮对话与工具调用
+- 本地攻略知识库向量检索问答，支持 txt/pdf/csv 增量导入
+- 提供 LoRA 微调流程（LLaMA-Factory）与回归验证脚本
 
 ## 适用场景
 
-- 一句话生成按天可执行行程与费用明细
-- 旅行中一句话记账并按城市归档查账
-- 导入攻略文档做本地知识库问答
-- 长按地图点亮去过的城市建立旅行档案
+- 用一句话生成按天分组、含交通餐饮住宿费用的行程单
+- 旅行中用自然语言快速记账并按城市查账单
+- 在地图上点亮去过的城市并归档旅行记录
+- 基于本地攻略文档问答景点信息
 
 ## 场景标签
 
-`文档问答` `微调` · 领域:知识与检索
+`多智能体` `RAG` `文档问答` `微调` · 领域:Agent 开发
 
 ## 证据(README 行号)
 
-> L11: 在地图上点亮去过的城市、一句话记账；AI 助手听懂一句"上海去杭州玩4天，预算3000"，
-> L65: |智能体|LangChain + LangGraph，多智能体 supervisor|
-> L121: llama-server -m qwen3.5-0.8b.gguf --port 8080
+> L34: ### 🧭 AI 行程规划
+> L49: - 通过外层验收机制，使 0.8B 小模型也能稳定完成多轮对话与工具调用
+> L77: |智能体|LangChain + LangGraph，多智能体 supervisor|
 
 ## 星数曲线
 
@@ -56,4 +56,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-10-31 · 置信度 high · 依据 README sha `45df6b822d15` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-27 · 置信度 high · 依据 README sha `23cfca6cc972` · [字段定义](../../DATASET.md)*

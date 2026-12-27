@@ -2,15 +2,15 @@
 
 ⭐ 17 · Rust · Apache-2.0 · 推送 2026-12-19 · [GitHub](https://github.com/DioNanos/codex-vl) · [官网](https://www.npmjs.com/package/@mmmbuto/codex-vl) · 个人维护
 
-**OpenAI Codex CLI 社区分支：增加循环任务与 Vivling 陪伴层**
+**OpenAI Codex CLI 的社区分支，为 Linux/Termux/macOS 加本地循环编排**
 
-Codex VL 是 OpenAI Codex CLI 的社区 fork，以 codex-vl 命令与官方 codex 并存安装，保留上游运行时模型并追加实验性工作流功能：/loop 会话级周期检查任务、/vivling 本地陪伴与编排层（生长/生命周期/可选 brain 配置）、/vl 直接对话、/remote-control 守护进程控制与 ChatGPT 移动端配对、/mcp reload 免重启加载 MCP 配置，以及基于 WebRTC 的 /voice 实时语音（macOS 与 glibc Linux，Termux 不可用）。提供 npm 安装：Linux/Android 为预编译二进制，macOS arm64 需本地 Cargo 源码构建（首次 10-30 分钟）。Vivling 行为仍为实验性。
+以 `codex-vl` 命令与官方 `codex` 并存安装的 Codex CLI 分支，保留上游 Codex 运行时模型，附加实验性工作流功能：会话内循环任务（/loop）、本地持久伴侣 Vivling 及其聊天通道（/vivling、/vl）、远程控制守护进程管理（/remote-control）、MCP 配置热重载（/mcp reload），以及基于 WebRTC 与内置 GStreamer 运行时的实时语音对话（/voice，Android 不可用）。面向在 Linux、Android/Termux 与 macOS 终端使用编码代理的开发者。仍处活跃开发阶段，Vivling 行为标注为实验性。
 
 ## 筛选速览
 
 | 维度 | 判定 | 备注 |
 |---|---|---|
-| AI 角色 | `ai-native` | 本体是模型或模型工具 |
+| AI 角色 | `ai-ecosystem` | LLM/agent 周边工具 |
 | 许可风险 | `permissive` | Apache-2.0 |
 | 部署形态 | `library` | 以包/库形式分发 |
 | 模型依赖 | — | README 未给出锁定关系 |
@@ -20,20 +20,20 @@ Codex VL 是 OpenAI Codex CLI 的社区 fork，以 codex-vl 命令与官方 code
 
 ## 能力要点
 
-- fork 官方 Codex CLI，以 codex-vl 命令并存安装不覆盖原命令
-- /loop 周期任务与 /vivling 本地陪伴层（实验性）
-- /mcp reload 免重启应用 MCP 配置变更
-- 基于 WebRTC 与内置 GStreamer 运行时的 /voice 实时语音
+- 与官方 codex 并存安装，不覆盖上游二进制
+- /loop 会话级循环检查与后续任务编排
+- 内置 GStreamer 私有运行时的 WebRTC 实时语音（macOS/glibc Linux）
+- MCP 配置热重载，无需重启即可生效
 
 ## 适用场景
 
-- 在 Linux/树莓派/Termux 上运行带附加工作流功能的 Codex CLI
-- 用周期循环任务做状态检查与长任务监督
-- 通过 ChatGPT 移动端配对远程控制 Codex 守护进程
+- 在 Termux/Android 上运行 Codex CLI 编码代理
+- 让代理周期性检查长任务状态并执行后续操作
+- 在不重启 CLI 的情况下增删改 MCP 服务器配置
 
 ## 场景标签
 
-`编码 Agent` · 领域:编码与开发
+`编码 Agent` `语音 Agent` · 领域:编码与开发
 
 ## 证据(README 行号)
 
@@ -54,4 +54,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-10-30 · 置信度 high · 依据 README sha `c05e5d358a59` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-27 · 置信度 high · 依据 README sha `9ce0dea48287` · [字段定义](../../DATASET.md)*

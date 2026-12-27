@@ -2,9 +2,9 @@
 
 ⭐ 17 · Python · MIT · 推送 2026-12-26 · [GitHub](https://github.com/Briella009/Africa-AI-Incident-Observatory) · [官网](https://aaio-africa.streamlit.app/) · 个人维护
 
-**记录非洲 AI 事件的开源数据集：可溯源的结构化证据**
+**面向治理与安全研究者的非洲 AI 事件开源数据集**
 
-面向 AI 安全、治理与公共利益研究的开放数据集：将分散的公开报道转化为保留来源溯源、不确定性与证据质量标注的结构化事件记录。当前含 19 条核心事件，覆盖 9 个非洲国家与合成媒体、虚假信息、金融诈骗等主题；设多语言证据层、运营证据层、观察清单与仅追加的变更台账。提供 Streamlit 在线仪表盘、CSV 数据、JSON Schema 校验脚本与 Zenodo DOI 归档，并声明 AIID/OECD 语义互操作映射。数据集声明不具全面性与代表性。
+AAIO 是一个记录影响非洲人群与机构的 AI 事件的开源研究数据集，当前含 38 条核心记录、覆盖 12 个非洲国家。每条记录须满足 AI 关联、真实发生、非洲关联、可溯源公开证据与校准措辞五项收录规则；证据置信度（A–D 分级）与严重度分离管理。项目提供 CSV 数据层、JSON Schema 校验脚本、AIID/OECD 语义互操作导出、Zenodo DOI 存档、证据链接健康巡检，以及一个 Streamlit 交互式浏览器。
 
 ## 筛选速览
 
@@ -20,24 +20,26 @@
 
 ## 能力要点
 
-- 19 条核心事件含证据置信度分级（A–D）与严重度评分体系
-- 多语言证据层覆盖法语、阿拉伯语、葡萄牙语来源
-- AIID/OECD 语义互操作与 DOI 持久化归档
-- GitHub Actions 定期审计公开证据链接可达性
+- 38 条核心事件记录覆盖 12 个非洲国家，附完整来源溯源
+- 证据置信度 A–D 分级与严重度分离，附只追加历史账本
+- AIID/OECD 语义互操作导出与 Zenodo DOI 版本存档
+- 多套 Python 校验脚本与 Streamlit 交互式探索面板
 
 ## 适用场景
 
-- 研究非洲 AI 事件的结构化公开证据
-- 治理与公共利益研究中的事件比较与审计
-- 向 AIID 等上游数据库提交非洲案例素材
+- 为 AI 治理与安全研究获取结构化、可溯源的非洲 AI 事件数据
+- 复用 CSV 与 schema 做可复现的数据分析
+- 核对证据链与置信度分级以支撑事实核查工作
 
 ## 场景标签
 
- · 领域:AI 安全/治理数据
+`数据分析` · 领域:效率与自动化
 
 ## 证据(README 行号)
 
 > L3: **A source-traceable, open research dataset for documenting AI incidents affecting African people, institutions and 
+> L120: Promotion into the core dataset requires a credible AI linkage, a realised event, a material African nexus, tracea
+> L126: - `data/incidents.csv` — versioned core incidents
 
 ## 星数曲线
 
@@ -53,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-10-30 · 置信度 mid · 依据 README sha `6efaebb52399` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-27 · 置信度 high · 依据 README sha `6cb92fdcf1a8` · [字段定义](../../DATASET.md)*

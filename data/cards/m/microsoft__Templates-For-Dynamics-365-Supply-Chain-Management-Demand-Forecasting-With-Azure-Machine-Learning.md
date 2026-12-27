@@ -2,15 +2,15 @@
 
 ⭐ 17 · PowerShell · MIT · 推送 2026-11-27 · [GitHub](https://github.com/microsoft/Templates-For-Dynamics-365-Supply-Chain-Management-Demand-Forecasting-With-Azure-Machine-Learning) · 组织维护
 
-**D365 SCM 需求预测对接 Azure ML 的设置模板与脚本集**
+**在 Azure ML 中生成需求预测并接入 Dynamics 365 SCM 的模板脚本**
 
-微软提供的模板仓库：用 quick_setup.ps1 在 Azure 订阅中创建或复用 Azure ML 工作区、存储、数据存储与计算资源，部署基于 SDK v2（azure-ai-ml）的预测管道，并通过一个中继 Azure Function 将 Supply Chain Management 的需求预测连接器请求翻译到 v2 管道，实现 Dynamics 365 供应链管理与 Azure 机器学习的集成。脚本完成后输出需填入需求预测参数页的配置值，并附 sampleInput.csv 用于验证。限制：依赖 Azure 订阅与 Dynamics 365 供应链管理。
+微软提供的模板脚本与设置指南：运行 quick_setup.ps1 在 Azure 订阅中创建/复用 Azure ML 工作区、存储、datastore、计算资源，并部署一个 Azure Function 中继——因 Supply Chain Management 的连接器调用 v1 发布管道 REST 端点而 SDK v2 不再暴露该端点类型，中继将 D365 请求转换为 v2 管道。管道用 Python 与 R 脚本并行执行预测。前提为 PowerShell 5.1/7、Azure CLI 及其 ml v2 扩展，以及具备相应权限的 Azure 账户。
 
 ## 筛选速览
 
 | 维度 | 判定 | 备注 |
 |---|---|---|
-| AI 角色 | `ai-ecosystem` | LLM/agent 周边工具 |
+| AI 角色 | `ai-native` | 本体是模型或模型工具 |
 | 许可风险 | `permissive` | MIT |
 | 部署形态 | `None` |  |
 | 模型依赖 | — | README 未给出锁定关系 |
@@ -20,24 +20,26 @@
 
 ## 能力要点
 
-- quick_setup.ps1 幂等完成 Azure ML 工作区与中继 Function 的部署
-- 中继 Azure Function 将 SCM 请求桥接到 SDK v2 管道
-- 脚本从 SDK v1 迁移至 SDK v2（azure-ai-ml）
+- 一键 PowerShell 脚本完成 Azure ML 工作区、存储与计算的资源准备
+- Azure Function 中继桥接 D365 v1 连接器与 AML SDK v2 管道
+- 支持新建安装与更新既有中继两种流程，脚本幂等可重跑
+- 管道含并行作业与 R 预测脚本（forecast.r）及 Python 入口 shim
 
 ## 适用场景
 
-- 为企业搭建 Azure ML 需求预测环境并与 D365 供应链管理集成
-- 验证需求预测管道配置是否可用
-- 参考 v1→v2 迁移后的管道与中继架构
+- 为 Dynamics 365 供应链管理启用基于 Azure ML 的需求预测
+- 将旧有 AML SDK v1 预测部署迁移到 SDK v2 管道
+- 以脚本化方式在企业 Azure 订阅中自动化部署预测基础设施
 
 ## 场景标签
 
-`数据分析` · 领域:效率与自动化
+ · 领域:企业供应链/需求预测
 
 ## 证据(README 行号)
 
 > L3: This repository contains template scripts that you can use to set up your Azure environment to generate demand forec
-> L14: Supply Chain Management's demand forecasting connector calls an Azure Machine Learning **v1 published-pipeline REST
+> L54: Supply Chain Management's demand forecasting connector calls an Azure Machine Learning **v1 published-pipeline REST
+> L63: New relay Function apps use Python 3.12; rerunning setup does not change an existing app's Python version. The pipe
 
 ## 星数曲线
 
@@ -53,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-10-29 · 置信度 high · 依据 README sha `015625719afb` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-27 · 置信度 high · 依据 README sha `11a462e9feb8` · [字段定义](../../DATASET.md)*

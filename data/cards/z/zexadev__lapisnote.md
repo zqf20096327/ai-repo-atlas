@@ -2,9 +2,9 @@
 
 ⭐ 17 · TypeScript · AGPL-3.0 · 推送 2026-11-03 · [GitHub](https://github.com/zexadev/lapisnote) · [官网](https://jdnotes.zexa.cc/) · 个人维护 · 中文 README
 
-**带 AI 助手与 MCP 集成的本地优先跨端笔记应用**
+**面向个人用户的本地优先三端笔记应用，内置 AI 助手与 MCP 服务**
 
-基于 Tauri 2 + React + Rust + SQLite 的本地优先笔记应用，覆盖 Windows、Android、iOS 三端同一套功能。提供富文本 Markdown 编辑、双向链接、日历与提醒、标签与数据概览面板，支持局域网 mDNS 发现与跨网 P2P 加密同步（基于 iroh）。AI 部分包括多平台助手（DeepSeek/OpenAI/Claude/Gemini/Ollama）、内联改写与侧边栏对话，并内置 HTTP MCP Server（127.0.0.1:19230）供 Claude Code、Cursor 等 AI 工具直接读写本地笔记库。2.0 起由 jdnotes 更名，AGPL-3.0 许可。
+基于 Tauri 2 的本地优先笔记应用，Windows/Android/iOS 三端同一套功能。核心机制：本地 SQLite 存储、局域网 mDNS 发现 + 跨网 P2P 加密同步（基于 iroh，配对码防中间人、冲突保留双份）；内置 AI 助手支持配置多平台 API 来源，提供内联改写、侧边栏对话、AI 读写笔记；启动时自动在本地提供 HTTP MCP Server 并注册到多个 AI 编程工具。限制：iOS 为未签名 IPA 需自签且未真机验收，2.0 起改为 AGPL-3.0 许可。
 
 ## 筛选速览
 
@@ -20,27 +20,26 @@
 
 ## 能力要点
 
-- 内置 MCP Server 提供 6 个读写工具，自动注册到 Claude Code 等 9 个 AI 工具
-- 局域网 mDNS 自动发现 + 跨网 P2P 加密直连多设备同步，无中心服务器
-- 本地 SQLite 存储，断网可用，安装包约 8MB
-- 多平台 AI 助手：DeepSeek / OpenAI / Claude / Gemini / Ollama，可同时配置多来源
+- 内置 MCP Server（127.0.0.1:19230），提供 6 个笔记读写工具并自动注册到 Claude Code/Cursor/Windsurf 等
+- AI 助手支持多来源配置与切换，含内联改写（Ctrl+J）、侧边栏对话、自动标题
+- 局域网 mDNS 发现 + 跨网 P2P 加密直连，首次配对码与冲突副本机制
+- 本地 SQLite 存储，断网可用，支持同步包离线搬运
 
 ## 适用场景
 
-- 本地记录与管理 Markdown 笔记，数据不出本机
-- 让 Claude Code 等 AI 编程工具直接读写我的笔记库
-- 电脑与手机之间免费加密同步笔记
-- 选中文本让 AI 就地改写、续写、总结或翻译
+- 在无中心服务器的条件下多设备同步个人笔记
+- 让 Claude Code 等 AI 工具直接读写本地笔记库
+- 在笔记中选中文本让 AI 就地改写或续写
 
 ## 场景标签
 
-`知识库管理` · 领域:知识与检索
+`AI 助手` `知识库管理` · 领域:对话与助手
 
 ## 证据(README 行号)
 
-> L31: **Lapis** 是一款本地优先的笔记应用（Tauri 2 构建），桌面与手机同一套功能。支持局域网 + 跨网 P2P 加密多设备同步，AI 可经 MCP 直接读写你的笔记库。数据本地存储，隐私安全。
-> L41: |🤖|**AI 赋能**|多平台 AI 助手，支持 DeepSeek / Claude / Gemini / Ollama|
-> L39: |🔌|**AI Agent 读写**|内置 MCP Server，Claude Code / Cursor 等 AI 工具可直接在你的本地笔记库查看、创建、追加、修改笔记|
+> L31: **Lapis**（GitHub 仓库 `lapisnote`，前身 JDNotes）是一款本地优先的笔记应用（Tauri 2 构建），桌面与手机同一套功能。支持局域网 + 跨网 P2P 加密多设备同步，AI 可经 MCP 直接读
+> L43: |🤖|**AI 赋能**|多平台 AI 助手，支持 DeepSeek / Claude / Gemini / Ollama|
+> L91: - **内置 HTTP MCP Server** — Lapis 启动时自动提供服务（`127.0.0.1:19230`）
 
 ## 星数曲线
 
@@ -56,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-10-30 · 置信度 high · 依据 README sha `552f1acdb465` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-27 · 置信度 high · 依据 README sha `c1bc2c9efa3d` · [字段定义](../../DATASET.md)*

@@ -2,9 +2,9 @@
 
 ⭐ 18 · Python · MIT · 推送 2026-12-26 · [GitHub](https://github.com/jcmaker/prd-maker) · 个人维护 · 中文 README
 
-**通过对话式访谈生成 AI 编程代理可执行的 PRD.md 插件**
+**通过访谈生成 AI 编码代理可执行 PRD.md 的 Claude Code/Codex 插件**
 
-面向 Claude Code 与 Codex 的插件（也兼容 Cursor 等支持 Agent Skills 标准的工具），把“写一份代理能执行的 PRD”的方法固化为访谈流程与模板：从用户首条消息推断技术水平，区分开发者/非开发者两条提问路径，围绕 8 个必需要素逐一提问（最多 10 问），生成含明确非目标、可机器验证验收标准、分阶段范围的七节纯 markdown PRD。保存前由 Python 标准库脚本 validate_prd.py 做五项结构检查；另有 prd-to-html 把 PRD 转为离线单文件 HTML 供人阅读。非开发者可用，无外部依赖。
+以 Claude Code / Codex 插件形式分发的一套 agent skill：通过自适应访谈（最多 10 问、单问单条、可多选）从用户想法中抽取 8 个必备要素，生成单一 PRD.md。针对 agent 执行特性强制三项结构原则：显式 non-goals、机器可验证验收标准、分阶段范围；文件顶部附 agent 指令头并要求实施中写 ADR 决策记录。附带纯 Python 标准库的结构 linter（6 项确定性检查）与 /prd-to-html 确定性转换脚本。无外部依赖，输出纯 markdown。
 
 ## 筛选速览
 
@@ -13,32 +13,33 @@
 | AI 角色 | `ai-ecosystem` | LLM/agent 周边工具 |
 | 许可风险 | `permissive` | MIT |
 | 部署形态 | `None` |  |
-| 模型依赖 | — | README 未给出锁定关系 |
+| 模型依赖 | locked-api |  |
 | 硬件要求 | — | 无带数字的原话,不猜 |
 | 安装摩擦 | `low` | 无编译、无系统依赖或容器化 |
 | 成熟度 | — | 结构信号不足 |
 
 ## 能力要点
 
-- 自适应访谈：按用户技术水平切换开发者/非开发者提问路径，最多 10 问
-- 输出七节纯 markdown PRD，含明确非目标与分阶段需求
-- validate_prd.py 结构检查器（Python 标准库，五项确定性检查）
-- prd-to-html 将 PRD 转为离线自包含 HTML 供人阅读
+- 自适应访谈按技术水平分开发者/非开发者两条提问路径
+- 生成含 agent 指令头与 ADR 机制的单文件 PRD.md
+- Python 标准库 linter 做六项确定性结构检查
+- 遵循开放 Agent Skills 标准，可用于 Codex/Cursor 等其他 agent
 
 ## 适用场景
 
-- 不写代码的人通过回答问题获得一份可交给 AI 代理执行的 PRD
-- 开发者在动手前用访谈固化范围、非目标与验收标准
-- 把 PRD 转成 HTML 发给不使用终端的协作者阅读
+- 非开发者通过回答问题得到可供 AI 编码代理执行的 PRD
+- 开发者为 agent 项目补充 non-goals 与可验证验收标准
+- 把现有 PRD 转成便于人类阅读的离线 HTML 报告
 
 ## 场景标签
 
-`AI 写作` · 领域:内容生成
+ · 领域:开发者工具/AI 编码工作流
 
 ## 证据(README 行号)
 
 > L13: **Say your idea out loud, get a `PRD.md` any AI coding agent can execute — a plugin for Claude Code · Codex.**
-> L223: The skill content (`SKILL.md` + `references/` + `scripts/`) follows the tool-agnostic **open Agent Skills standard
+> L54: The internals follow **progressive disclosure**. A thin orchestrator (`SKILL.md`, 45 lines) runs the flow and pulls
+> L226: The skill content (`SKILL.md` + `references/` + `scripts/`) follows the tool-agnostic **open Agent Skills standard
 
 ## 星数曲线
 
@@ -54,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-10-31 · 置信度 high · 依据 README sha `21af77246ee0` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-27 · 置信度 high · 依据 README sha `a807c70fd30e` · [字段定义](../../DATASET.md)*

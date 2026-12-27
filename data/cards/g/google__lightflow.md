@@ -2,9 +2,9 @@
 
 ⭐ 41 · Python · Apache-2.0 · 推送 2026-12-26 · [GitHub](https://github.com/google/lightflow) · [官网](https://google.github.io/lightflow/) · 组织维护
 
-**给 AI Agent 用的本地 DAG 工作流编译与执行引擎**
+**面向 AI Agent 的本地 DAG 工作流编译与执行引擎**
 
-以 lightflow.yaml 清单替代 prose 型 SKILL.md 检查清单的 Python DAG 工作流引擎：机械步骤编译为 python_action，人工/主 Agent 审批为 operator_action 检查点（进程以 exit 2 暂停并给出 resume 命令），支持 polling_policy、隔离上下文的 subagent_action 与有界 repeat_until 循环。状态存于本地 passport.json 追加式账本，支持失败子图选择性恢复、JSON Schema 参数校验与秘密脱敏。纯 Python 实现，无服务端或守护进程，通过 CLI 由 Agent 驱动。
+纯 Python 的 DAG 工作流引擎：用 lightflow.yaml 声明式定义阶段，将机械步骤编译为 python_action，人审/主 Agent 签核为 operator_action 检查点，支持 subagent_action 隔离子代理、repeat_until 有界循环与 polling_policy。以 exit 2 暂停进程并输出 resume 命令，状态存于本地 passport.json 账本，支持失败子图选择性恢复、rewind/replay 与审计戳。无服务端或守护进程，依赖 PyYAML 与 jsonschema。README 自述 pre-1.0，接口可能变更，建议固定版本标签安装。
 
 ## 筛选速览
 
@@ -20,27 +20,26 @@
 
 ## 能力要点
 
-- operator_action 检查点以 exit 2 暂停进程并生成 lightflow resume 命令
-- passport.json 追加式本地状态账本，resume 仅重跑失败子图
-- subagent_action 提供隔离 LLM 上下文与 READ_WRITE/READ_ONLY/NONE 工具集契约
-- repeat_until 在编译期静态展开为无环 DAG
+- prose SKILL.md 清单转可执行 DAG，数据留在磁盘（自述基准中减少 18% 轮次、23% 上下文 token）
+- operator_action 检查点经 exit 2 挂起进程，跨 CLI 调用从磁盘恢复
+- passport.json 追加式状态账本，支持 resume/rewind/replay 选择性恢复与审计戳
+- subagent_action 隔离上下文与工具集，含 post_condition、受保护路径篡改检测等防护机制
 
 ## 适用场景
 
-- 让 Agent 执行带副作用的多步骤流程，失败后不重复已完成阶段
-- 在关键发布/发送步骤插入人工审批检查点
-- 把现有 SKILL.md 流程转换为可执行的 YAML 清单
-- 跨多次 CLI 调用或压缩后的 Agent 会话恢复运行
+- 让编码 Agent 驱动多阶段、有副作用且需人工审核的流程
+- 将既有 SKILL.md 操作手册转成可恢复、可校验的工作流清单
+- 需要跨会话/定时任务断点续跑的本地自动化
 
 ## 场景标签
 
-`Agent 框架` · 领域:Agent 开发
+`工作流自动化` `Agent 框架` · 领域:Agent 开发
 
 ## 证据(README 行号)
 
-> L1: # Lightflow: Deterministic DAG Workflow Engine for Python and AI Agents
 > L7: **Lightflow** replaces the prose checklist with an executable DAG (`lightflow.yaml`). Mechanical steps become Python
-> L50: |**Manifest (`lightflow.yaml`)**|Declarative YAML or JSON file defining `actions` (Python import paths) and `stages
+> L44: Lightflow is a pure-Python package (`PyYAML` and `jsonschema`, with stdlib fallbacks from a checkout) with no serve
+> L67: - **You need distributed multi-machine execution.** Local in-process DAG parallelism is supported via `max_concurre
 
 ## 星数曲线
 
@@ -56,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-25 · 置信度 high · 依据 README sha `e18ee7a9b98e` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-27 · 置信度 high · 依据 README sha `7e874464747d` · [字段定义](../../DATASET.md)*

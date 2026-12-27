@@ -2,34 +2,34 @@
 
 ⭐ 16 · Kotlin · GPL-3.0 · 推送 2026-11-17 · [GitHub](https://github.com/pluja/sasayaki) · [官网](https://pluja.github.io/sasayaki/) · 个人维护
 
-**安卓语音听写应用：连接自选后端把语音转成文字**
+**安卓全局语音听写应用：说话即转清晰文字**
 
-2MB 的 Android 听写应用，通过悬浮气泡或键盘麦克风键录音，发送到任意 OpenAI 兼容后端做语音转文字，可选再经 LLM 后处理将口语整理成书面文字（去填充词、纠正口误、按应用场景调整语气）。支持多后端、多配置档案、词汇表与替换规则；静音录音不上传，拒录密码框与银行支付应用。需 Android 9 及以上，通过 releases 页 APK 或 Obtainium 安装。作者声明本应用由 AI 辅助编写。
+体积小于 5MB 的 Android 听写应用，需 Android 9 及以上，通过悬浮气泡或键盘麦克风键在任意应用内语音输入，连接用户自选的 OpenAI 兼容语音识别后端。支持多配置文件（语言/模型/写作风格组合，按应用记忆）、可选 LLM 后处理清理口语文本、自定义词表与正则替换规则、历史记录管理；拒绝在密码框和银行/支付应用中录音，除用户配置的 provider 请求外数据不出设备，无分析统计与云备份。安装方式为 APK 或 Obtainium。
 
 ## 筛选速览
 
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-native` | 本体是模型或模型工具 |
-| 许可风险 | `none` | GPL-3.0 |
+| 许可风险 | `viral` | GPL-3.0 |
 | 部署形态 | `desktop` | 安装包/桌面程序 |
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |
 | 安装摩擦 | `low` | 无编译、无系统依赖或容器化 |
-| 成熟度 | — | 结构信号不足 |
+| 成熟度 | `idea` | |
 
 ## 能力要点
 
-- 连接任意 OpenAI 兼容后端做语音转文字，自托管无需 key
-- 可选 LLM 后处理：按档案设置标点、大小写、改写幅度、语气与 emoji
-- 隐私机制：静音录音丢弃、拒录密码框与银行/支付应用、无分析无云备份
-- 悬浮气泡 + HeliBoard/FlorisBoard 键盘麦克风键两种触发方式
+- 悬浮气泡听写：实时波形、计时、暂停/丢弃，静音自动停止
+- 可选 LLM 后处理：按应用上下文调整语气，清理口误并控制标点/改写幅度
+- 拒绝在密码框与识别出的银行/支付应用录音，无遥测与云备份
+- 支持多个 OpenAI 兼容服务器与自托管后端，密钥可选
 
 ## 适用场景
 
-- 在任意应用里用语音代替打字输入
-- 连接自托管 whisper/LLM 后端实现私密听写
-- 按应用（邮件/聊天）切换不同的听写语气与风格
+- 在任意安卓应用的输入框里用说话代替打字
+- 自托管语音识别后端做完全本地的听写
+- 把口述内容自动整理成适合邮件或聊天的书面文字
 
 ## 场景标签
 
@@ -37,8 +37,8 @@
 
 ## 证据(README 行号)
 
-> L7: A tiny (2MB) Android dictation app. Point it at any OpenAI-compatible backend and type by speaking.
-> L25: - **Post-processing**: a small model turns what you said into a clean written message.
+> L9:  Voice dictation for any Android app, using speech servers you choose.
+> L39: - **Providers**: add any number of OpenAI-compatible servers, each with a default speech and cleanup model picked f
 
 ## 星数曲线
 
@@ -54,4 +54,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-11-01 · 置信度 high · 依据 README sha `c263234974bd` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-27 · 置信度 high · 依据 README sha `64003b750c1e` · [字段定义](../../DATASET.md)*

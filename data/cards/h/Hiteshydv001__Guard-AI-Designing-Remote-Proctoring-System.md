@@ -1,44 +1,46 @@
 # Hiteshydv001/Guard-AI-Designing-Remote-Proctoring-System
 
-⭐ 17 · TypeScript · 推送 2026-12-21 · [GitHub](https://github.com/Hiteshydv001/Guard-AI-Designing-Remote-Proctoring-System) · [官网](https://guard-ai-proctor.vercel.app/) · 组织维护
+⭐ 17 · TypeScript · 推送 2026-12-21 · [GitHub](https://github.com/Hiteshydv001/Guard-AI-Designing-Remote-Proctoring-System) · [官网](https://guard-ai-proctor.vercel.app/) · 个人维护
 
-**面向远程考试的 AI 监考系统：检测作弊行为并生成报告**
+**面向教师的 AI 监考在线考试系统：身份核验、实时监控与证据回看**
 
-开源的 AI 远程监考系统，用于在线考试的场景监控。通过机器学习实现眼球与嘴唇动作检测、面部情绪识别、实时屏幕活动分析、语音转文字音频校验，并扫描 Wi-Fi/蓝牙信号与端口以识别未授权设备。后端基于 Python/FastAPI，前端使用 HTML/CSS/JavaScript，数据存于 MongoDB。README 中的架构、技术栈、用途部分内容不完整；给出 git fork/branch 的贡献流程，未给出面向最终用户的安装运行命令。提供社区演示视频入口与 Vercel 项目站点。
+前后端分离的在线考试平台：教师端提供学生/批次管理、组卷排期、实时网格监控、风险评分与带快照证据的违规时间线回看、成绩分析与 CSV 导出；学生端在浏览器内完成考试并先过摄像头与身份校准流程。关键机制是浏览器每秒上传一帧压缩画面加音频摘要，服务端以 YuNet/SFace、MediaPipe、YOLOX-Tiny 等 CPU 模型做人脸、视线、头部姿态与物品检测；不存储视频，仅保存违规快照，设计为单实例进程内运行，可整体部署到免费套餐。
 
 ## 筛选速览
 
 | 维度 | 判定 | 备注 |
 |---|---|---|
-| AI 角色 | `ai-native` | 本体是模型或模型工具 |
-| 许可风险 | `none` | — |
-| 部署形态 | `None` |  |
-| 模型依赖 | — | README 未给出锁定关系 |
-| 硬件要求 | — | 无带数字的原话,不猜 |
+| AI 角色 | `ai-enhanced` | 去掉 AI 部分产品仍成立 |
+| 许可风险 | `permissive` | — |
+| 部署形态 | `self-host` | docker 或自建部署 |
+| 模型依赖 | locked-api |  |
+| 硬件要求 | `cpu-ok` | |
 | 安装摩擦 | `low` | 无编译、无系统依赖或容器化 |
 | 成熟度 | — | 结构信号不足 |
 
 ## 能力要点
 
-- 眼球与嘴唇动作检测、面部情绪识别
-- 实时屏幕活动分析与语音转文字校验
-- Wi-Fi/蓝牙信号扫描与端口异常检测
-- FastAPI 后端 + MongoDB 存储
+- 服务端 CV 监考：YuNet 人脸检测、SFace 余弦身份匹配、MediaPipe 头部姿态/视线、YOLOX-Tiny 物品检测
+- 模型全部宽松许可、CPU-only、总计约 65 MB，不存储视频仅存违规快照
+- 教师助手聊天（Groq 驱动）可生成题目、邀学生，敏感操作需显式批准
+- WebRTC 点对点实时观看学生摄像头，视频不经服务器
 
 ## 适用场景
 
-- 在线考试中对考生进行行为监控与作弊检测
-- 考试后查看监考活动分析报告
-- 教育与招聘等远程评估场景的监考
+- 学校或培训机构组织远程在线考试并防止作弊
+- 教师实时查看多名学生摄像头画面并一键警告或终止
+- 考后回看违规快照证据并批改主观题
+- 在零成本免费套餐上跑起一套完整的监考考试系统
 
 ## 场景标签
 
-`人脸识别` `语音识别` `目标检测` · 领域:感知与多模态
+`人脸识别` `目标检测` · 领域:感知与多模态
 
 ## 证据(README 行号)
 
-> L41: This project introduces a cutting-edge **AI-powered proctoring system** designed to maintain **fairness**, **securi
-> L67:  Eyeball and Lips Movement Detection
+> L22: Guard AI lets teachers run online exams that are proctored by computer-vision models running on the server. Teacher
+> L47: **Server-side AI proctoring.** The browser uploads one compressed frame per second plus a short audio summary; all
+> L87: |AI|OpenCV (YuNet, SFace), MediaPipe Tasks, ONNX Runtime (YOLOX)|Render (CPU)|
 
 ## 星数曲线
 
@@ -54,4 +56,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-10-30 · 置信度 mid · 依据 README sha `bf46cc213d45` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-27 · 置信度 mid · 依据 README sha `caeba99ef32f` · [字段定义](../../DATASET.md)*

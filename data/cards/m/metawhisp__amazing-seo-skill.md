@@ -2,15 +2,15 @@
 
 ⭐ 17 · Python · Apache-2.0 · 推送 2026-12-01 · [GitHub](https://github.com/metawhisp/amazing-seo-skill) · [官网](https://github.com/metawhisp/amazing-seo-skill) · 个人维护
 
-**Claude Code 的 SEO/AEO/GEO 审计技能：站点体检+AI 引用检测**
+**面向网站运营者的 Claude Code SEO/AEO/GEO 审计技能包**
 
-以 Claude Code Skill 形式交付的网站审计工具集：约 29 个确定性 Python 检查器覆盖 robots/sitemap/安全头/断链/图片/Schema/hreflang/内链图/Core Web Vitals/CMS 检测等传统 SEO 项，叠加 AEO/GEO 层——通过多 LLM（ChatGPT、Claude、Perplexity、Grok、带 Google Search grounding 的 Gemini）实测目标查询是否引用域名，并输出 0-100 健康分与优先级行动清单。分轻量（仅推理）与全功能（4 层数据、需各 API key）两种模式，git clone 到 skills 目录即装，含 6 种行业模板与 SQLite 审计历史。
+以 Claude Code 技能形式分发的站点审计工具集：覆盖传统 SEO（爬取、Schema.org 校验、真实浏览器 Core Web Vitals、内链图、hreflang、死链、重定向链）、AI 可见性（记录 ChatGPT/Claude/Perplexity/Gemini/Grok 是否在回答中引用目标站点）、llms.txt 与 AI 爬虫可达性检查、以及增长机会分析。采用 4 层数据模型：Claude 推理、约 29 个确定性 Python 检查脚本、本地 CLI 引擎、外部 API（Ahrefs/GSC），每条结论带置信标签；支持轻量模式（纯推理）与完整模式（需配置各提供商 API key）。
 
 ## 筛选速览
 
 | 维度 | 判定 | 备注 |
 |---|---|---|
-| AI 角色 | `ai-ecosystem` | LLM/agent 周边工具 |
+| AI 角色 | `ai-native` | 本体是模型或模型工具 |
 | 许可风险 | `permissive` | Apache-2.0 |
 | 部署形态 | `None` |  |
 | 模型依赖 | locked-api |  |
@@ -20,26 +20,26 @@
 
 ## 能力要点
 
-- 29 个确定性检查器 + 6 个编排工具，输出 0-100 SEO 健康分
-- 跨 5 个 LLM 表面的实时引用测试（AEO）与 AI 可见性评分
-- 真实浏览器 Core Web Vitals、JS 渲染 diff、服务器日志分析
-- 6 种行业模板（SaaS/电商/本地/出版/代理/通用）自动匹配
+- 50+ 项审计检查分为 L0-L4 四层数据模型，每条发现带 Confirmed/Likely/Hypothesis 置信标签
+- 通过各提供商 web-search API 逐条记录 AI 回答引用的来源域名，失败调用报错而非误判为未引用
+- 真实浏览器 Core Web Vitals、内链真孤页检测、24+ CMS/框架识别
+- 6 类行业模板与基于 SQLite 的审计历史与分数趋势
 
 ## 适用场景
 
-- 新站或改版上线前做技术 SEO 与 AI 搜索可见性体检
-- 查我的域名是否被 ChatGPT/Perplexity/Claude/Grok 引用
-- 按季度跟踪 SEO 分数趋势与竞品关键词差距
+- 新站点上线前或改版后做一次全面 SEO 审计
+- 检查自己的域名是否被 ChatGPT/Perplexity 等引用
+- 迁移 CMS 或改模板时的 Schema 标记核对
+- 为内容策略做竞品关键词差距分析
 
 ## 场景标签
 
-`网页抓取` · 领域:效率与自动化
+ · 领域:网站运营/SEO 工具
 
 ## 证据(README 行号)
 
-> L1: # Amazing SEO Skill — SEO + AEO + GEO Audit for Claude Code
-> L104: git clone https://github.com/metawhisp/amazing-seo-skill.git \
-> L211: Active development. v0.7 series — 29 deterministic checkers + 6 orchestrator
+> L93: |L1|Python scripts (~29 deterministic checkers)|Reproducible verdicts on robots, sitemap, redirects, security heade
+> L106: git clone https://github.com/metawhisp/amazing-seo-skill.git \
 
 ## 星数曲线
 
@@ -55,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-10-31 · 置信度 high · 依据 README sha `07f4657cce74` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-27 · 置信度 mid · 依据 README sha `a1e5b10490e7` · [字段定义](../../DATASET.md)*

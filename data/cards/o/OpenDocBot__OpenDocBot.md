@@ -2,9 +2,9 @@
 
 ⭐ 18 · TypeScript · NOASSERTION · 推送 2026-12-23 · [GitHub](https://github.com/OpenDocBot/OpenDocBot) · [官网](https://opendocbot.com/) · 组织维护 · 中文 README
 
-**面向 M365 用户的客户端 AI Office 加载项，BYOK 可自托管**
+**M365 内运行的客户端 Office AI agent 插件，可自选模型提供商**
 
-一个运行在 Word/Excel/PowerPoint 中的 Microsoft 365 加载项，通过自带 API key 连接多种 AI 提供商，在文档内读写内容、生成公式、自动排版表格与制作幻灯片。任务面板首次从 opendocbot.com 加载后完全在本地运行，文档数据不经服务器。提供人工审批环节与只读的 Suggestion Mode；个人及 30 人以下团队免费，更大规模需商业授权；可自托管并配置 OIDC SSO。
+面向 Microsoft 365（Word/Excel/PowerPoint 桌面与网页版）的 Office 加载项型 AI agent：在文档内读取、写入、分析内容、生成公式、自动排版表格与生成幻灯片。核心机制包括 BYOK 自选提供商（含 Ollama 本地离线路径）、任务执行前的人工审批、受限页内沙盒运行 Office.js 代码片段，以及只添加批注的 Suggestion 模式。支持从 Microsoft Marketplace 安装或自托管；个人与 30 人以下团队免费，更大规模需商业授权。
 
 ## 筛选速览
 
@@ -20,26 +20,26 @@
 
 ## 能力要点
 
-- 一个加载项覆盖 Word、Excel、PowerPoint 的读写与排版操作
-- 接入 OpenAI/Anthropic/Gemini/DeepSeek/Ollama 等多种提供商，可完全离线搭配 Ollama
-- 沙箱内执行 Office.js 代码片段，操作前需人工审批
-- 支持自托管，含 SSO 与统一 provider 配置
+- 一个加载项覆盖 Word/Excel/PowerPoint，桌面与网页版支持
+- 可接入 OpenAI/Anthropic/Gemini/DeepSeek/Ollama 等或任意 OpenAI 兼容 API
+- 模型操作文档前需人工审批，并提供只读 Suggestion 模式
+- 支持自托管并配置 OIDC SSO 与统一提供商管理配置
 
 ## 适用场景
 
-- 在 Office 文档内用自选模型生成与修改内容
-- 通过 Ollama 离线处理敏感文档
-- 企业自托管并向全员统一配置 AI 提供商
+- 在 Word/Excel/PPT 里直接让 AI 生成公式、排版表格、做幻灯片
+- 用本地 Ollama 离线处理文档，数据不出本机
+- 企业自托管并为全员统一配置 AI 提供商与 SSO 登录
 
 ## 场景标签
 
-`AI 写作` `AI 助手` · 领域:对话与助手
+`AI 助手` · 领域:对话与助手
 
 ## 证据(README 行号)
 
+> L5:  The Office AI agent you can actually trust Client-side, provider-agnostic, and fully auditable. No lock-in. No hidd
 > L17: - **Universal Office Suite Integration**: One add-in for Word, Excel, and PowerPoint. Read, write, analyze content,
 > L18: - **Provider Freedom & Zero Lock-In**: Connect to OpenAI, Anthropic, Gemini, DeepSeek, Ollama, OpenRouter, OpenCode
-> L19: - **100% Client-Side & Local-First**: Zero telemetry. Your document data goes straight from your browser to your pr
 
 ## 星数曲线
 
@@ -55,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-11-18 · 置信度 mid · 依据 README sha `9f1aa81fddcf` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-27 · 置信度 high · 依据 README sha `9e5b995175ae` · [字段定义](../../DATASET.md)*

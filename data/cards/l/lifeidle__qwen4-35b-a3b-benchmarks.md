@@ -2,9 +2,9 @@
 
 ⭐ 38 · HTML · 推送 2026-12-26 · [GitHub](https://github.com/lifeidle/qwen4-35b-a3b-benchmarks) · [官网](https://models.specul.com/benchmark/matrix4d.html) · 个人维护 · 中文 README
 
-**Qwen4-35B-A3B 量化×硬件×引擎的一手实测数据集**
+**Qwen4-35B-A3B 量化×硬件×引擎的实测基准数据集与速查表**
 
-收录 164 条（134 条社区/作者一手、30 条官方/机构）针对 Qwen4-35B-A3B 的推理基准数据，每条按硬件/显存档位、量化方案、推理引擎三层标签组织，覆盖 llama.cpp、Strata、Basalt、vLLM、SGLang 等 9 类引擎与 15 个量化家族。提供量化后估分图、显存档位查找表、单流解码速度矩阵，图表支持明暗主题与中英双语，附 data.json 方法说明与在线 4D 选择器。数据以表格与图表形式发布，Apache-2.0 许可。
+收录 Qwen4-35B-A3B 模型在量化等级、显存档位与推理引擎三维度下的 176 条实测数据（含 146 条社区/作者一手数据、30 条官方/机构数据），按显存档位分组输出解码速度、量化质量（KLD/Top-1/PPL）速查表与图表，支持明暗主题，附在线 4D 选择器与 data.json 逐条数据。面向在本地或服务器上为该模型选量化方案与引擎的用户；同协议组可直接对比，跨协议组仅作方向性参考。
 
 ## 筛选速览
 
@@ -20,26 +20,26 @@
 
 ## 能力要点
 
-- 164 条带三层标签（硬件×量化×引擎）的实测数据
-- 按 8GB–服务器/多 GPU 显存档位组织的速查表
-- 单流解码与聚合吞吐分开标注，不混计
-- 在线 4D 选择器与 data.json 方法说明
+- 176 条实测数据，每条带硬件/量化/引擎三级标签
+- 按显存档位（8GB 至服务器多卡）分组的速查表
+- 量化质量测量：KLD、Top-1、PPL 漂移
+- 提供在线 4D 矩阵选择器与逐条数据 BENCHMARKS
 
 ## 适用场景
 
-- 选显卡前查我的显存档位该跑哪个量化方案
-- 对比 llama.cpp、Strata、vLLM 在同一张卡上的解码速度
-- 查某条社区实测的完整配置与测试条件
+- 按手中显卡显存选择该模型的量化档位与引擎
+- 对比不同量化格式在相近体积下的质量损失
+- 查询特定 GPU 型号上各引擎的单流解码速度
 
 ## 场景标签
 
-`模型评测` `模型量化` · 领域:评测与运维
+`模型评测` · 领域:评测与运维
 
 ## 证据(README 行号)
 
-> L1: # Qwen4-35B-A3B Benchmark Matrix: Quantization × Hardware × Engine
-> L21: > 164 runs (134 community/author first-hand, 30 official/institutional); each carries three tags L1 hardware/VRAM x
-> L23: **Keywords:** Qwen4-35B-A3B benchmark, quantization matrix, speed and quality comparison, GGUF, Unsloth, llama.cpp,
+> L27: > 176 runs (146 community/author first-hand, 30 official/institutional); each carries three tags L1 hardware/VRAM x
+> L29: **Keywords:** Qwen4-35B-A3B benchmark, quantization matrix, speed and quality comparison, GGUF, Unsloth, llama.cpp,
+> L31: > Main content: public "quant tier x hardware x engine" quick-reference tables and detail (below and BENCHMARKS.md)
 
 ## 星数曲线
 
@@ -55,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-26 · 置信度 high · 依据 README sha `11cab5f3f22f` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-27 · 置信度 high · 依据 README sha `d699b412a415` · [字段定义](../../DATASET.md)*

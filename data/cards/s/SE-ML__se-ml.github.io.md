@@ -2,9 +2,9 @@
 
 ⭐ 17 · Python · MIT · 推送 2026-12-22 · [GitHub](https://github.com/SE-ML/se-ml.github.io) · [官网](https://se-ml.github.io) · 组织维护
 
-**Software Engineering for Machine Learning 社区主页（Jekyll 站点）**
+**机器学习软件工程知识站点：实践、模式与文章汇编**
 
-SE-ML 组织的项目官网源码仓库，基于 Jekyll 静态站点生成器构建，主题使用 al-folio，部分图标来自 Freepik。README 仅给出开发与部署流程：git clone 后切换到 source 分支、bundle install 安装依赖，bundle exec jekyll serve 运行本地开发服务器，./bin/deploy 脚本部署到生产环境。面向维护该站点的组织成员或贡献者，不提供面向终端用户的功能。
+一个知识型网站的源码仓库：`source` 分支存放站点生成器，构建后发布到 GitHub Pages（se-ml.github.io），内容涵盖 ML 软件工程的实践（practices）、模式（patterns）、文章与课程。构建仅需 Python 3、无第三方包，通过 `tools/build.py` 生成页面、旧地址重定向、sitemap 与 robots.txt；内容数据来自旧站抓取（`tools/fetch.py`）及人工编辑的 JSON 文件，旧版 Jekyll 站点已归档到独立分支。
 
 ## 筛选速览
 
@@ -20,23 +20,25 @@ SE-ML 组织的项目官网源码仓库，基于 Jekyll 静态站点生成器构
 
 ## 能力要点
 
-- Jekyll 静态站点，需 git clone 并切换 source 分支开发
-- 提供 ./bin/deploy 部署脚本
-- 使用 al-folio 主题
+- 纯 Python 3 构建站点，无第三方包依赖
+- 内容按 practices、patterns、articles、courses 组织
+- 自动生成旧地址重定向、sitemap.xml 与 robots.txt
+- 旧版站点归档在 `jekyll-2025` 分支并可访问存档页
 
 ## 适用场景
 
-- 维护 SE-ML 组织主页内容
-- 本地预览并部署站点更新
+- 查阅机器学习软件开发实践与设计模式
+- 查找 ML 工程相关文章与课程资料
+- 为团队建立 ML 工程规范时参考已整理条目
 
 ## 场景标签
 
- · 领域:软件工程/机器学习社区站点
+`教程课程` · 领域:学习与行业
 
 ## 证据(README 行号)
 
-> L1: # se-ml.github.io
-> L3: Software Engineering for Machine Learning Homepage
+> L3: This branch (`source`) holds the generator for https://se-ml.github.io. The built site is on `master`, which GitHub 
+> L23: - `content/site.json`: practices, patterns, articles (scraped from the old site by `tools/fetch.py`)
 
 ## 星数曲线
 
@@ -52,4 +54,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-10-30 · 置信度 low · 依据 README sha `8559a154c0df` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-27 · 置信度 high · 依据 README sha `07ffd795b6e4` · [字段定义](../../DATASET.md)*

@@ -2,9 +2,9 @@
 
 ⭐ 17 · TypeScript · MIT · 推送 2026-12-26 · [GitHub](https://github.com/GijungKim/expo-local-llm) · [官网](https://www.npmjs.com/package/expo-local-llm) · 个人维护
 
-**Expo 模块：在 iOS/Android 应用内调用系统自带端侧 LLM**
+**React/Expo 开发者一行 hook 接入 iOS/Android 端侧 LLM 推理**
 
-为 Expo/React Native 应用提供的原生模块，接入操作系统内置模型——iOS 26+ 的 Apple Foundation Models 与 Android 的 Gemini Nano——实现文本生成、流式输出、schema 约束的结构化输出与工具调用，无需打包模型权重、API key 或联网。无运行时依赖，通过 useLocalLLM hook 与 generate/createLLMSession API 暴露稳定错误码与能力探测。限制：需原生开发构建（Expo Go 不可用），结构化输出与工具调用仅 iOS 支持，Android 端生成功能尚未在真机验证（标记 experimental），多数 Android 设备报告 notEligible。
+一个 Expo 原生模块，通过 useLocalLLM() hook 在 React Native 应用中调用 Apple Foundation Models（iOS 26+）与 Gemini Nano（Android）做端侧推理，支持流式输出、图片提示（最多 8 张本地图片）、带 schema 校验的结构化输出（generateObject，含自动/受限/校验三种路径）与工具调用。无云端回退、无需 API key、不打包模型权重，模型由 OS 管理或 downloadModel() 下载，就绪后可离线生成。需原生开发构建，不支持 Expo Go。
 
 ## 筛选速览
 
@@ -16,30 +16,31 @@
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |
 | 安装摩擦 | `low` | 无编译、无系统依赖或容器化 |
-| 成熟度 | `idea` | |
+| 成熟度 | — | 结构信号不足 |
 
 ## 能力要点
 
-- 接入 iOS Foundation Models 与 Android Gemini Nano，模型由系统管理、无需打包权重
-- schema 约束的结构化输出与工具调用（iOS，约束解码）
-- getCapabilities() 运行时能力探测与稳定错误码
-- 无运行时依赖，流式输出、取消、会话重置齐全
+- useLocalLLM() 一个 hook 覆盖就绪检查、流式响应与取消
+- generateObject() 结构化输出：iOS 原生受限解码，Android JS 校验加一次修复请求
+- defineTool() 类型化工具调用，参数经 schema 约束
+- getCapabilities()/getModelReadiness() 报告设备与模型支持状态
 
 ## 适用场景
 
-- 在 Expo 应用中离线生成文本或流式对话
-- 从用户输入提取符合 schema 的结构化数据
-- 通过工具调用让应用内模型触发本地功能
+- 在 Expo 应用中离线生成文本且不依赖云端 API
+- 本地图片的描述或对比（如前后照片变更）
+- 从模型输出提取 schema 校验的结构化数据
+- 让模型调用应用内定义的工具查询本地数据
 
 ## 场景标签
 
-`推理引擎` · 领域:训练与推理
+`模型网关` · 领域:Agent 开发
 
 ## 证据(README 行号)
 
-> L8: On-device language models for Expo apps, using the models the operating system already ships: Apple Foundation Model
-> L27: npx expo install expo-local-llm expo-dev-client expo-build-properties
-> L190: Returns `platform`, `backend`, `status`, boolean `text`/`streaming`/`tools`/`structuredOutput` flags, `structuredO
+> L8: **On-device AI for Expo apps, with one React hook.**
+> L12: Inference runs on Apple Foundation Models (iOS 26+) or Gemini Nano (Android), with no cloud fallback, API key, or b
+> L33: Use an existing Expo app and a native development build; **Expo Go is not supported**. Generation needs Apple Intel
 
 ## 星数曲线
 
@@ -55,4 +56,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-10-31 · 置信度 high · 依据 README sha `be8ad468e405` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-27 · 置信度 high · 依据 README sha `3b6ed66917dc` · [字段定义](../../DATASET.md)*
