@@ -1,10 +1,10 @@
 # Aero-by-AI/live-weights
 
-⭐ 120 · Python · 推送 2026-12-26 · [GitHub](https://github.com/Aero-by-AI/live-weights) · 个人维护
+⭐ 120 · Python · 推送 2026-12-26 · [GitHub](https://github.com/Aero-by-AI/live-weights) · 个人维护 · 中文 README
 
-**给运行中的本地 LLM 实时读写权重的编辑器与自编辑实验台**
+**运行中本地 LLM 的实时权重编辑器与自检面板**
 
-工具定位为 GGUF 格式模型的运行时权重编辑器：在模型保持加载并继续回答的同时，定位 GPU 内存中的每个张量并读取/改写数值，磁盘文件不变且支持一键还原。其上叠加一个自编辑实验框架：模型作为无网络无文件沙箱中的 agent，提出编辑前须给出数值预测，由普通代码编写的 judge 按预设规则判定是否改进。作者声明状态为 experimental，且尚无编辑通过密封确认测试。
+面向在本地引擎上已加载运行的 GGUF 模型：提供权重实时查看与编辑（不重载、不训练、不改磁盘文件）、层间断点调试、脉冲式最小编辑搜索、激活路径可视化、专家剪枝与 Agent 沙箱（模型作为 agent 研究并编辑自身权重）等功能，以标签页面板组织。依赖 Linux、root 权限与 Gufo 引擎，当前仅在 Qwen4-35B-A3B 单机单模型上验证；编辑写入另一进程内存，写坏可致模型异常。
 
 ## 筛选速览
 
@@ -20,40 +20,38 @@
 
 ## 能力要点
 
-- 运行中模型张量的实时读取/改写/还原，含量化格式回写与偏差报告
-- 模型作为沙箱 agent 自编辑权重，代码 judge 而非模型自评
-- 专家路由可视化、答案交换、逐步剪枝与行为地图等测量面板
-- 另有 stdio MCP 服务器向沙箱外 agent 提供只读与测量工具
+- 运行中模型权重实时编辑，可撤销且不改磁盘文件
+- 外挂式层断点调试器：停在任意层读写状态、单步继续
+- Pulse 标签扫描各层寻找最小编辑并带随机对照验证
+- Agent 沙箱：模型在无网络、无文件访问下自编辑权重
 
 ## 适用场景
 
-- 秒级验证某个张量/专家对特定问题答案的影响
-- 向已加载模型注入已知退化来测试服务自身的健康检查
-- 动手演示量化（Q4_K 等）回写如何抹除编辑
-- 搭建递归自我改进实验的测试台
+- 对运行中的本地模型即时试验某条权重的修改效果
+- 逐层观察一个词在模型内部的激活路径
+- 研究主题引导方向、离群值扫描与专家剪枝
 
 ## 场景标签
 
-`模型评测` · 领域:评测与运维
+ · 领域:LLM 基础设施/可解释性与调试
 
 ## 证据(README 行号)
 
-> L9: **live-weights** opens a local LLM that is already running, finds every tensor in GPU memory and lets you read and r
-> L11: On top of the editor there is a harness that lets the model study and edit its own weights, with a judge written in
-> L69: 1. The model is already running. A small server finds its process and maps every tensor of the GGUF file to where i
+> L13: **live-weights** lets you change the weights of a local LLM while it is running. Ask a question, change a number, a
+> L134: You need Linux, root, Python 3 and a GGUF model already running on **Gufo**, the engine this was developed on. The
 
 ## 星数曲线
 
 ```mermaid
 xychart-beta
-    title "Aero-by-AI/live-weights 星数(近 3 点)"
-    x-axis ["2026-12-24", "2026-12-25", "2026-12-26"]
-    y-axis "stars" 5 --> 13
-    line [6, 9, 12]
+    title "Aero-by-AI/live-weights 星数(近 4 点)"
+    x-axis ["2026-12-24", "2026-12-25", "2026-12-26", "2026-12-27"]
+    y-axis "stars" 0 --> 131
+    line [6, 9, 12, 120]
 ```
 
-2026-12-24 6 → 2026-12-26 12（+6）
+2026-12-24 6 → 2026-12-27 120（+114）
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-24 · 置信度 high · 依据 README sha `2808b5108f75` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-27 · 置信度 high · 依据 README sha `61f429632e73` · [字段定义](../../DATASET.md)*

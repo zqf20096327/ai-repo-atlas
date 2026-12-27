@@ -2,9 +2,9 @@
 
 ⭐ 52 · Shell · MIT · 推送 2026-12-26 · [GitHub](https://github.com/lsszz2100/Codex_King) · 个人维护
 
-**韩语教程书仓库：从零学 Codex CLI 到独立开发 SaaS**
+**面向韩语读者的 Codex CLI 与一人 SaaS 开发教程书**
 
-一本 100 节、约 19 万字的韩语教程书《GPT & Codex 기초부터 고급까지 100》的配套仓库，以 Markdown 分节文件形式发布全部正文，并在 Wikidocs 免费阅读、以 PDF/EPUB 电子书付费销售。内容覆盖 GPT 模型与 Codex CLI 安装、config.toml/AGENTS.md/沙箱/审批策略/MCP/Skills/Hooks/SDK 配置，以及贯穿全书的个人开发者 SaaS 项目 TaskFlow 的规划、构建、部署全流程。面向从终端初学者到需要在配置、MCP、SDK 层面深入使用 Codex 的实务开发者。
+一部 100 节、约 19 万字的韩语电子书/开源书稿仓库，讲解从安装 Codex CLI 到构建一人 SaaS（贯穿项目 TaskFlow，FastAPI 后端）的完整流程。内容按初级/中级/高级/实战/附录组织，覆盖 config.toml、AGENTS.md、沙箱与审批策略、MCP、Skills、Hooks、SDK 与子代理编排等配置与机制。正文在 Wikidocs 免费阅读，PDF/EPUB 电子书另售；每节为独立 Markdown 文件，仓库含合订本与 templates 样例。
 
 ## 筛选速览
 
@@ -20,16 +20,16 @@
 
 ## 能力要点
 
-- 100 节正文按 Markdown 分文件发布，另提供单文件合订本
-- 覆盖 Codex CLI 安装、config.toml、AGENTS.md、沙箱、MCP、Skills、Hooks、SDK 等实务配置
-- 贯穿式实战项目：AI 待办 SaaS TaskFlow 从规划到部署
-- templates/ 目录提供 AGENTS.md、config.toml、钩子等可直接使用的样例
+- 100 节 Markdown 教程，按初级到高级分 Part 组织，含贯穿项目 TaskFlow
+- 覆盖 Codex CLI 配置：config.toml、AGENTS.md、沙箱、审批策略、MCP、Skills、Hooks、SDK
+- 仓库提供 templates 目录（AGENTS.md、config.toml、hook 样例）与 100 节合订本
+- 正文在 Wikidocs 免费阅读，另提供 PDF/EPUB 付费电子书
 
 ## 适用场景
 
-- 零基础学习在终端使用 Codex CLI 进行 vibe coding
-- 查阅 Codex 的 MCP、Skills、Hooks、SDK 实际配置方法
-- 跟随完整项目流程练习用 AI 独立构建并部署一个 SaaS
+- 从零学习安装和使用 Codex CLI 进行 vibe coding
+- 查阅 Codex 配置项（config.toml、AGENTS.md、MCP）的实务设定
+- 按实战项目流程构建一个一人开发的 SaaS
 
 ## 场景标签
 
@@ -38,21 +38,21 @@
 ## 证据(README 行号)
 
 > L1: # GPT & Codex 기초부터 고급까지 100
-> L13: 대상 독자: 터미널이 처음인 입문자부터 Codex 설정과 MCP, SDK를 제대로 쓰려는 실무 개발자.
-> L89: - 001_*.md … 100_*.md — 본문 100개 절(파일명은 절 번호와 제목)
+> L5: AI 에이전트와 함께하는 바이브 코딩 — 코드 한 줄부터 1인 SaaS까지
+> L91: - 001_*.md … 100_*.md — 본문 100개 절(파일명은 절 번호와 제목)
 
 ## 星数曲线
 
 ```mermaid
 xychart-beta
     title "lsszz2100/Codex_King 星数(近 2 点)"
-    x-axis ["2026-12-18", "2026-12-26"]
+    x-axis ["2026-12-18", "2026-12-27"]
     y-axis "stars" 51 --> 53
     line [52, 52]
 ```
 
-2026-12-18 52 → 2026-12-26 52（+0）
+2026-12-18 52 → 2026-12-27 52（+0）
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-26 · 置信度 high · 依据 README sha `ae24a0a9f512` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-27 · 置信度 high · 依据 README sha `ac0384f3a1ee` · [字段定义](../../DATASET.md)*

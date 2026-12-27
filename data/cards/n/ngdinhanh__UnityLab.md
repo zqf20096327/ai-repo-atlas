@@ -40,6 +40,18 @@
 > L18: **UnityLab** gives Unity developers **two tools in one free Apache-2.0 package**:
 > L21: 2. **Optional Built-in Unity MCP Server** — connect **Claude Code**, **Codex**, **Gemini**, **Cursor**, or any MCP 
 
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "ngdinhanh/UnityLab 星数(近 2 点)"
+    x-axis ["2026-12-26", "2026-12-27"]
+    y-axis "stars" 2 --> 6
+    line [3, 5]
+```
+
+2026-12-26 3 → 2026-12-27 5（+2）
+
 
 ---
 *卡片 v1 · prompt 1.4 · 生成 2026-12-26 · 置信度 high · 依据 README sha `def30f77e3c8` · [字段定义](../../DATASET.md)*

@@ -46,13 +46,13 @@ DSH Desktop 插件，在右侧栏渲染 Electron `<webview>` 浏览器面板，�
 
 ```mermaid
 xychart-beta
-    title "linhuanwen/dsh-plugin-agent-browser 星数(近 5 点)"
-    x-axis ["2026-11-27", "2026-11-28", "2026-12-02", "2026-12-14", "2026-12-26"]
-    y-axis "stars" 9 --> 14
-    line [10, 11, 12, 13, 13]
+    title "linhuanwen/dsh-plugin-agent-browser 星数(近 4 点)"
+    x-axis ["2026-11-28", "2026-12-02", "2026-12-14", "2026-12-27"]
+    y-axis "stars" 10 --> 14
+    line [11, 12, 13, 13]
 ```
 
-2026-11-27 10 → 2026-12-26 13（+3）
+2026-11-28 11 → 2026-12-27 13（+2）
 
 
 ---

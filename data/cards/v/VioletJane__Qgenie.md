@@ -42,6 +42,18 @@ Qgenie 是面向 Windows 桌面与 Linux WebUI 的 Android 设备管理与 Agent
 > L15: 只想投屏？连接真机就能使用，无需配置模型或下载模拟器镜像。首次使用请选择上面的完整安装包，感知助手已随包提供。
 > L59: - **选你熟悉的模型** · 配置内置供应商或自定义 API。执行任务时，Agent 可以结合屏幕和控件树定位目标。
 
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "VioletJane/Qgenie 星数(近 2 点)"
+    x-axis ["2026-12-26", "2026-12-27"]
+    y-axis "stars" 3 --> 6
+    line [4, 5]
+```
+
+2026-12-26 4 → 2026-12-27 5（+1）
+
 
 ---
 *卡片 v1 · prompt 1.4 · 生成 2026-12-26 · 置信度 mid · 依据 README sha `20370ec5ed2e` · [字段定义](../../DATASET.md)*

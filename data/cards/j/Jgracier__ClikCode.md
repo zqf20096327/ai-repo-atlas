@@ -45,13 +45,13 @@ ClikCode 位于多个 AI 编码工具之前，接入 29 个 provider（含 4 个
 
 ```mermaid
 xychart-beta
-    title "Jgracier/ClikCode 星数(近 2 点)"
-    x-axis ["2026-10-18", "2026-12-26"]
+    title "Jgracier/ClikCode 星数(近 3 点)"
+    x-axis ["2026-10-18", "2026-12-26", "2026-12-27"]
     y-axis "stars" 7 --> 11
-    line [8, 10]
+    line [8, 10, 10]
 ```
 
-2026-10-18 8 → 2026-12-26 10（+2）
+2026-10-18 8 → 2026-12-27 10（+2）
 
 
 ---

@@ -42,6 +42,18 @@
 > L16: - **`v620/modelscope-gfx1030`** - ModelScope Swift based training image for CPT,PEFT,LoRA,QLoRA workloads
 > L200: **vLLM** (Virtual Large Language Model) is a high-throughput LLM serving engine optimized for production deploymen
 
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "sar/v620 星数(近 2 点)"
+    x-axis ["2026-12-26", "2026-12-27"]
+    y-axis "stars" 9 --> 11
+    line [10, 10]
+```
+
+2026-12-26 10 → 2026-12-27 10（+0）
+
 
 ---
 *卡片 v1 · prompt 1.4 · 生成 2026-12-26 · 置信度 mid · 依据 README sha `7a92cc15e213` · [字段定义](../../DATASET.md)*

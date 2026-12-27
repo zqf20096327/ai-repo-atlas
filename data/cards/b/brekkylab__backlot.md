@@ -1,10 +1,10 @@
 # brekkylab/backlot
 
-⭐ 235 · Python · Apache-2.0 · 推送 2026-12-26 · [GitHub](https://github.com/brekkylab/backlot) · [官网](https://pypi.org/project/backlot) · 个人维护
+⭐ 235 · Python · Apache-2.0 · 推送 2026-12-26 · [GitHub](https://github.com/brekkylab/backlot) · [官网](https://pypi.org/project/backlot) · 组织维护
 
-**本地模拟 Slack/Gmail 等 SaaS API，供集成开发与 agent 测试**
+**在本地模拟企业 SaaS API，供开发者无账号测试集成**
 
-Backlot 在本地运行一个进程，模拟 Slack、Gmail、Google Drive、Microsoft Teams、GitHub、Jira、Notion、S3 等企业 SaaS API 的文档化子集：复现响应结构、分页、认证、错误与按文档 ACL，数据来自用户提供的 JSONL 语料或内置语料，全部读取单一 SQLite 库。使用方式是把官方厂商 SDK 的 base URL 指向本地端口，无需厂商账号、OAuth 审批或网络。支持 write overlay 记录写入并重置语料，提供 MCP 服务器与 agent 插件安装方式。仅模拟各 API 的文档化子集，不覆盖全部厂商端点。
+Backlot 以本地服务形式模拟 Slack、Gmail、Google Drive、Teams、GitHub、Jira、Notion、S3 等企业 API，复现官方响应结构、分页、认证、错误体与文档级 ACL，数据来自用户提供的确定性语料（SQLite 存储，可由 JSONL 导入）。开发者只需改一个 base URL 即可指向官方 SDK 测试，无需厂商账号、OAuth 审批、CI 密钥与外网。提供 `backlot import`/`serve` 命令、write-overlay 写入与重置端点，以及供 coding agent 使用的插件市场与 MCP 服务。仅模拟各 API 的文档化子集，非全部端点。
 
 ## 筛选速览
 
@@ -20,21 +20,21 @@ Backlot 在本地运行一个进程，模拟 Slack、Gmail、Google Drive、Micr
 
 ## 能力要点
 
-- 单进程模拟 12 类 SaaS API，读取同一 SQLite 语料
-- 复现分页、认证、错误与按文档 ACL，确定性输出
-- write overlay 记录写入行为并可重置语料
-- 以 MCP 工具形式提供给 agent，或作为插件安装
+- 单进程/单端口模拟 12 个企业 SaaS API，路径前缀与官方 SDK 期望一致
+- 语料驱动：JSONL 导入、确定性 id/token/ACL，本地与 CI 结果一致
+- write-overlay 支持部分厂商写 API，供 agent 行为评分后重置语料
+- 以 `backlot mcp` 将数据源作为 MCP 工具暴露，并自带 agent 插件市场
 
 ## 适用场景
 
-- 在无厂商账号的环境下开发和测试 SaaS 集成
-- 用固定语料在 CI 中做可复现的集成测试
-- 为 RAG 管线或 agent 评估提供确定性数据源
-- 构造无法访问的数据样本来复现解析 bug
+- 构建或升级集成时，在无厂商账号的环境下获得真实分页与错误体
+- 在 CI 中用同一语料做确定性集成测试并断言跨用户 ACL
+- 用固定语料评估 RAG 检索或 agent 的读写行为
+- 复现他人工作区数据触发的解析 bug 并保留失败测试
 
 ## 场景标签
 
- · 领域:开发工具/API 模拟
+ · 领域:开发工具/API 测试
 
 ## 证据(README 行号)
 
@@ -45,14 +45,14 @@ Backlot 在本地运行一个进程，模拟 Slack、Gmail、Google Drive、Micr
 
 ```mermaid
 xychart-beta
-    title "brekkylab/backlot 星数(近 17 点)"
-    x-axis ["2026-11-19", "2026-11-21", "2026-11-23", "2026-11-25", "2026-11-26", "2026-11-27", "2026-11-28", "2026-12-03", "2026-12-04", "2026-12-13", "2026-12-15", "2026-12-16", "2026-12-17", "2026-12-18", "2026-12-20", "2026-12-22", "2026-12-26"]
+    title "brekkylab/backlot 星数(近 18 点)"
+    x-axis ["2026-11-20", "2026-11-21", "2026-11-23", "2026-11-25", "2026-11-26", "2026-11-27", "2026-11-28", "2026-12-03", "2026-12-04", "2026-12-13", "2026-12-15", "2026-12-16", "2026-12-17", "2026-12-18", "2026-12-20", "2026-12-22", "2026-12-26", "2026-12-27"]
     y-axis "stars" 224 --> 237
-    line [228, 227, 226, 227, 228, 227, 226, 225, 226, 225, 226, 229, 231, 232, 234, 235, 236]
+    line [228, 227, 226, 227, 228, 227, 226, 225, 226, 225, 226, 229, 231, 232, 234, 235, 236, 235]
 ```
 
-2026-11-19 228 → 2026-12-26 236（+8）
+2026-11-20 228 → 2026-12-27 235（+7）
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-11-25 · 置信度 high · 依据 README sha `c6eef86a060c` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-27 · 置信度 high · 依据 README sha `7efbfde7efb2` · [字段定义](../../DATASET.md)*

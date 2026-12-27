@@ -1,10 +1,10 @@
 # vieval-dev/vieval
 
-⭐ 73 · TypeScript · MIT · 推送 2026-12-26 · [GitHub](https://github.com/vieval-dev/vieval) · [官网](https://vieval.dev/en/) · 个人维护 · 中文 README
+⭐ 73 · TypeScript · MIT · 推送 2026-12-26 · [GitHub](https://github.com/vieval-dev/vieval) · [官网](https://vieval.dev/en/) · 组织维护
 
-**面向 agent 与模型的 Vitest 风格评测框架**
+**基于 Vitest 的 agent/模型评测框架**
 
-基于 Vitest 的评测框架，让评测代码贴近产品代码组织：提供 describeTask/caseOf 等编写 API、项目-评测-任务三层的矩阵调度（模型/场景/评分/数据集变体）、可重复的任务发现、实时 CLI 输出、JSON 报告产物与 report 命令。运行层级为 comparison→workspace→project→task→case，支持跨多个实现的横向对比与排行榜输出，提供 attempt/retry 可靠性估算机制。面向需要为 agent、模型和任务流水线编写可重复评测的开发者。
+以 Vitest 风格 API（describeTask、caseOf、expect）编写评测任务的框架，评测文件与产品代码同仓维护。提供项目/评测/任务三层矩阵调度、多 workspace 并排 comparison 运行、实时终端输出、JSON 报告工件与排行榜。支持内置聊天模型注册与自定义执行器（ASR/TTS/图像等非聊天负载），通过 attempt/retry 机制估计可靠性。需要 Node.js 22.12+，通过 npm 分发并提供 CLI 与可选 viewer。
 
 ## 筛选速览
 
@@ -20,16 +20,16 @@
 
 ## 能力要点
 
-- Vitest 风格评测编写 API（describeTask/caseOf/expect）
-- comparison→workspace→project→task→case 的分层运行模型
-- 支持模型/场景/评分/数据集的矩阵展开与调度
-- 同时输出终端可读结果与机器可读 JSON/报告产物
+- Vitest 风格评测编写 API（describeTask/caseOf/expect）与 *.eval.* 文件自动发现
+- run/eval 矩阵与三层配置继承，支持多 workspace 并排对比与排行榜输出
+- 同一 CLI 产出人类可读终端输出与机器可读 JSON/报告工件
+- 自定义 executor 支持非聊天领域负载
 
 ## 适用场景
 
-- 为 agent 实现编写可重复的评测任务并生成报告
-- 在多个模型/场景/数据集变体间做矩阵化评测调度
-- 多 workspace 横向对比并按主分数生成排行榜
+- 为 agent 或模型流水线编写可重复运行的评测任务集
+- 并行对比多个 agent 实现并生成排行榜
+- 用矩阵参数批量评测不同模型/数据集/rubric 组合
 
 ## 场景标签
 
@@ -45,13 +45,13 @@
 ```mermaid
 xychart-beta
     title "vieval-dev/vieval 星数(近 2 点)"
-    x-axis ["2026-11-27", "2026-12-26"]
+    x-axis ["2026-11-28", "2026-12-27"]
     y-axis "stars" 72 --> 74
     line [73, 73]
 ```
 
-2026-11-27 73 → 2026-12-26 73（+0）
+2026-11-28 73 → 2026-12-27 73（+0）
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-11-29 · 置信度 high · 依据 README sha `dab0fd3e2cf7` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-27 · 置信度 high · 依据 README sha `8852660737d6` · [字段定义](../../DATASET.md)*

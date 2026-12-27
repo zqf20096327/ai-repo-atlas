@@ -46,12 +46,12 @@ Spellbook 以安装脚本形式部署，向 Claude Code、OpenCode、Codex、Gem
 ```mermaid
 xychart-beta
     title "axiomantic/spellbook 星数(近 2 点)"
-    x-axis ["2026-11-27", "2026-12-26"]
+    x-axis ["2026-11-28", "2026-12-27"]
     y-axis "stars" 12 --> 14
     line [13, 13]
 ```
 
-2026-11-27 13 → 2026-12-26 13（+0）
+2026-11-28 13 → 2026-12-27 13（+0）
 
 
 ---

@@ -45,13 +45,13 @@ Seeed Studio 维护的嵌入式 AI 项目：将 OpenMMLab 等来源的算法（�
 
 ```mermaid
 xychart-beta
-    title "Seeed-Studio/ModelAssistant 星数(近 3 点)"
-    x-axis ["2026-11-27", "2026-12-05", "2026-12-26"]
+    title "Seeed-Studio/ModelAssistant 星数(近 4 点)"
+    x-axis ["2026-11-28", "2026-12-05", "2026-12-26", "2026-12-27"]
     y-axis "stars" 447 --> 451
-    line [450, 449, 448]
+    line [450, 449, 448, 448]
 ```
 
-2026-11-27 450 → 2026-12-26 448（-2）
+2026-11-28 450 → 2026-12-27 448（-2）
 
 
 ---

@@ -1,10 +1,10 @@
 # futuregene/future-os
 
-⭐ 124 · Rust · MIT · 推送 2026-12-26 · [GitHub](https://github.com/futuregene/future-os) · [官网](https://future-os.cn) · 组织维护 · 中文 README
+⭐ 124 · Rust · MIT · 推送 2026-12-26 · [GitHub](https://github.com/futuregene/future-os) · [官网](https://future-os.cn) · 个人维护 · 中文 README
 
-**跨终端/桌面/手机/IM 的统一个人 AI agent（Rust）**
+**跨终端/桌面/手机/IM 的统一 AI agent，Rust 内核**
 
-以单个 Rust 核心（二进制 + gRPC agent）驱动终端 TUI、桌面应用、移动端、CLI 与 IM 机器人的个人 AI agent 平台，各端共享会话、记忆与技能。提供四档工具执行边界（off/manual/sandbox/auto）、macOS Seatbelt/Linux Bubblewrap 沙箱、面向 24+ 小时长任务的 goal 控制平面（事件溯源状态、验证门）、定时任务、15+ 内置技能与可 fork 的会话历史。安装为平台脚本（macOS/Linux/Windows），移动端 pairing 需账号，中继可自托管。
+以单一 Rust 二进制为内核的个人 AI agent：同一 gRPC agent 驱动终端 TUI、桌面应用、移动端（Android/iOS）、CLI 与 IM 机器人，共享会话、记忆与技能。工具执行提供文件访问审批与 OS 沙箱（macOS Seatbelt、Linux Bubblewrap、Windows 受限令牌），分 off/manual/sandbox/auto 四档。内置目标控制平面支持 24 小时以上长任务，含事件溯源状态与验证门；提供 15+ 内置技能（图像、PDF/Word 解析、网页搜索、浏览器控制等）。模型通过自带 API key、models.json 自定义端点或 FutureOS 托管登录接入。手机↔主机通道端到端加密，中继可自托管。
 
 ## 筛选速览
 
@@ -20,40 +20,39 @@
 
 ## 能力要点
 
-- 单一 gRPC agent 驱动 TUI/桌面/移动/CLI/IM 机器人，共享会话与技能
-- 四档工具执行边界（off/manual/sandbox/auto）与 OS 级沙箱
-- 面向 24+ 小时长任务的 goal 控制平面与验证门
-- 端到端加密的 phone↔host 通道，中继可自托管
+- 一个 gRPC agent 驱动 TUI/桌面/移动/CLI/IM 多端，共享会话与技能
+- 四级工具执行边界（off/manual/sandbox/auto）与平台沙箱（Seatbelt/Bubblewrap）
+- 目标控制平面：持久目标、事件溯源状态、验证门，支持 24+ 小时长任务
+- BYOK + OpenAI/Anthropic 兼容自定义端点，或托管登录自动配置密钥
 
 ## 适用场景
 
-- 在手机上查看和控制家中/实验室桌面上的 agent 会话
-- 夜间启动长时研究任务，次日手机上审阅结果
-- 按计划定时运行带完整权限的重复任务
-- 通过 TUI 以树状结构查看工具调用与思考过程
+- 在手机上查看和接管家里/办公室桌面正在运行的 agent 会话
+- 夜间启动长时研究任务，早上用手机查看验证结果
+- 对不可信内容将工具执行切到沙箱或 auto 档位限制文件写入
 
 ## 场景标签
 
-`AI 助手` `Agent 框架` · 领域:Agent 开发
+`AI 助手` · 领域:对话与助手
 
 ## 证据(README 行号)
 
 > L3:  One AI agent, everywhere you work.
+> L5:  Terminal, desktop, mobile, and your chat apps — one Rust core, one agent.
 > L24: - **One backend, every surface.** A single gRPC agent drives the terminal UI, desktop app, mobile apps, CLI, and IM
-> L35: |**Model Flexibility**|**Bring your own key**: the built-in catalog covers the major providers, and any OpenAI- or 
 
 ## 星数曲线
 
 ```mermaid
 xychart-beta
     title "futuregene/future-os 星数(近 7 点)"
-    x-axis ["2026-11-27", "2026-12-04", "2026-12-09", "2026-12-20", "2026-12-22", "2026-12-23", "2026-12-26"]
+    x-axis ["2026-11-28", "2026-12-04", "2026-12-09", "2026-12-20", "2026-12-22", "2026-12-23", "2026-12-27"]
     y-axis "stars" 118 --> 125
     line [119, 120, 121, 122, 123, 124, 124]
 ```
 
-2026-11-27 119 → 2026-12-26 124（+5）
+2026-11-28 119 → 2026-12-27 124（+5）
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-11-28 · 置信度 high · 依据 README sha `636635d4c23d` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-27 · 置信度 high · 依据 README sha `ea7abaed7fc6` · [字段定义](../../DATASET.md)*

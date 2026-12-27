@@ -42,6 +42,18 @@ ctxgen 是一个 Python 命令行工具，含两个子命令：`pack` 在离线�
 > L11: 1. **`ctxgen init`** — analyzes a repository (directory tree, manifests, AST/regex Internal API map, and neural net
 > L50: > `ctxgen pack` runs completely offline and does not require an API key.
 
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "obormot-mr/ctxgen 星数(近 2 点)"
+    x-axis ["2026-12-26", "2026-12-27"]
+    y-axis "stars" 2 --> 4
+    line [3, 3]
+```
+
+2026-12-26 3 → 2026-12-27 3（+0）
+
 
 ---
 *卡片 v1 · prompt 1.4 · 生成 2026-12-26 · 置信度 high · 依据 README sha `dd6ced460870` · [字段定义](../../DATASET.md)*

@@ -40,6 +40,18 @@ DuckDB 是一个进程内运行的分析型数据库，README 说明其特点包
 > L7: **High-performance in-process analytical database**
 > L13: High-performance in-process analytical database
 
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "joranemla/duckdb 星数(近 2 点)"
+    x-axis ["2026-12-26", "2026-12-27"]
+    y-axis "stars" 157 --> 159
+    line [158, 158]
+```
+
+2026-12-26 158 → 2026-12-27 158（+0）
+
 
 ---
 *卡片 v1 · prompt 1.4 · 生成 2026-12-26 · 置信度 low · 依据 README sha `8e4bcd0bf2fa` · [字段定义](../../DATASET.md)*

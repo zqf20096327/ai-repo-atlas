@@ -42,6 +42,18 @@
 > L17: you type an idea in your own words. silicio asks what's missing, with buttons, designs the chip, draws the silicon 
 > L61: download Silicio-2.0.0-instalar.exe (77 mb), or the portable zip if you don't want to install anything. the free ve
 
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "franciscoaldun/silicio 星数(近 2 点)"
+    x-axis ["2026-12-26", "2026-12-27"]
+    y-axis "stars" 15 --> 17
+    line [16, 16]
+```
+
+2026-12-26 16 → 2026-12-27 16（+0）
+
 
 ---
 *卡片 v1 · prompt 1.4 · 生成 2026-12-26 · 置信度 high · 依据 README sha `020771ba0ee1` · [字段定义](../../DATASET.md)*

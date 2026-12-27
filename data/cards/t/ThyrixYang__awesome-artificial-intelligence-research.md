@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "ThyrixYang/awesome-artificial-intelligence-research 星数(近 3 点)"
-    x-axis ["2026-11-27", "2026-12-18", "2026-12-26"]
+    x-axis ["2026-11-28", "2026-12-18", "2026-12-27"]
     y-axis "stars" 132 --> 135
     line [133, 134, 134]
 ```
 
-2026-11-27 133 → 2026-12-26 134（+1）
+2026-11-28 133 → 2026-12-27 134（+1）
 
 
 ---

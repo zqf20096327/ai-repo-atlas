@@ -46,13 +46,13 @@
 
 ```mermaid
 xychart-beta
-    title "dogukanerguner/vithree 星数(近 3 点)"
-    x-axis ["2026-12-24", "2026-12-25", "2026-12-26"]
-    y-axis "stars" 6 --> 14
-    line [7, 10, 13]
+    title "dogukanerguner/vithree 星数(近 4 点)"
+    x-axis ["2026-12-24", "2026-12-25", "2026-12-26", "2026-12-27"]
+    y-axis "stars" 6 --> 15
+    line [7, 10, 13, 14]
 ```
 
-2026-12-24 7 → 2026-12-26 13（+6）
+2026-12-24 7 → 2026-12-27 14（+7）
 
 
 ---

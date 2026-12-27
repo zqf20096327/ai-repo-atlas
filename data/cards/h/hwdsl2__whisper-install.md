@@ -46,13 +46,13 @@ Bash 安装脚本，在 Ubuntu/Debian/AlmaLinux/Rocky/CentOS/RHEL/Fedora 上自�
 
 ```mermaid
 xychart-beta
-    title "hwdsl2/whisper-install 星数(近 3 点)"
-    x-axis ["2026-11-27", "2026-12-10", "2026-12-26"]
+    title "hwdsl2/whisper-install 星数(近 4 点)"
+    x-axis ["2026-11-28", "2026-12-10", "2026-12-26", "2026-12-27"]
     y-axis "stars" 10 --> 14
-    line [11, 12, 13]
+    line [11, 12, 13, 13]
 ```
 
-2026-11-27 11 → 2026-12-26 13（+2）
+2026-11-28 11 → 2026-12-27 13（+2）
 
 
 ---

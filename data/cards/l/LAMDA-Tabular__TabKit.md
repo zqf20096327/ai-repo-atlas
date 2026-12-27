@@ -1,10 +1,10 @@
 # LAMDA-Tabular/TabKit
 
-⭐ 61 · Python · Apache-2.0 · 推送 2026-12-26 · [GitHub](https://github.com/LAMDA-Tabular/TabKit) · [官网](https://lamda-tabular.github.io/TabKit/) · 组织维护 · 中文 README
+⭐ 61 · Python · Apache-2.0 · 推送 2026-12-26 · [GitHub](https://github.com/LAMDA-Tabular/TabKit) · [官网](https://lamda-tabular.github.io/TabKit/) · 组织维护
 
-**表格基础模型的定义、训练与推理框架**
+**表格基础模型的 PyTorch 框架：统一预训练、微调与推理接口**
 
-开源 PyTorch 框架，统一定义、训练和运行表格基础模型（TFM），覆盖 31 个模型家族 37 个变体（含 TabPFN、TabICL、Kumo、Lattice 等）。每个架构实现为 PyTorch 模块，以 scikit-learn 风格接口提供分类与回归；通过 Trainer 支持从零预训练与微调，网络与预处理/集成/后处理解耦，可配置注意力后端与 KV cache 量化。需要 Python 3.12+ 与 PyTorch 2.9+。
+面向表格基础模型（TFM）的开源 PyTorch 框架，覆盖 31 个模型家族、37 个变体（含 TabPFN、TabICL 等 ICL 类模型），以 scikit-learn 风格接口提供分类与回归。将网络与预处理、集成、后处理分离，Trainer 支持从零预训练与检查点微调；提供注意力后端选择与 KV cache 量化（含 FP8 CUDA 内核）。面向 TFM 研究者与应用开发者，限制为需 Python 3.12+ 与 PyTorch 2.9+。
 
 ## 筛选速览
 
@@ -20,39 +20,40 @@
 
 ## 能力要点
 
-- 31 个模型家族 37 个变体，AutoModel.from_name 一接口切换
-- Trainer 支持从零预训练与检查点微调，训练配方可复用
-- 注意力后端与 KV cache 量化（FP8/INT8）可独立配置
-- 扩展覆盖 conformal prediction、可解释性、TabEBM 等
+- 统一接口实现 37 个变体、31 个模型家族，通过 AutoModel.from_name 切换
+- Trainer 支持从零预训练与在自有表格上微调检查点
+- 预处理/后处理与网络分离，可跨模型家族复用同一策略
+- 注意力后端与 KV cache 精度可独立配置（sdpa/fp8/int8 等）
 
 ## 适用场景
 
-- 在新表格数据上用 TabPFN/TabICL 等模型做分类与回归
-- 在同一训练配方下对比开发新的表格模型架构
-- 研究预处理/上下文选择策略在分布偏移下的跨模型表现
+- 在同一评测协议下对比多个表格基础模型的预测性能与耗时
+- 用标注行作为上下文对新表格做分类或回归预测
+- 在自己的数据上微调或从零预训练表格基础模型
+- 研究分布偏移下上下文选择策略对不同模型的影响
 
 ## 场景标签
 
-`模型训练` `微调` `推理引擎` · 领域:训练与推理
+`模型评测` `微调` `模型训练` · 领域:评测与运维
 
 ## 证据(README 行号)
 
-> L22: **TabKit** is an open-source PyTorch framework for defining, training, and running tabular foundation models. It pr
-> L37: **Tabular foundation models (TFMs)** are neural networks pretrained on a wide range of tabular prediction tasks to 
-> L39: **TabKit** implements each architecture as a PyTorch module and exposes it through a scikit-learn-style interface f
+> L23: **TabKit** is an open-source PyTorch framework for tabular foundation models, designed to advance TFM research and 
+> L38: **Tabular foundation models (TFMs)** are neural networks pretrained on a wide range of tabular prediction tasks to 
+> L40: **TabKit** implements each architecture as a PyTorch module and exposes it through a scikit-learn-style interface f
 
 ## 星数曲线
 
 ```mermaid
 xychart-beta
     title "LAMDA-Tabular/TabKit 星数(近 8 点)"
-    x-axis ["2026-12-19", "2026-12-20", "2026-12-21", "2026-12-22", "2026-12-23", "2026-12-24", "2026-12-25", "2026-12-26"]
+    x-axis ["2026-12-19", "2026-12-20", "2026-12-21", "2026-12-22", "2026-12-23", "2026-12-24", "2026-12-25", "2026-12-27"]
     y-axis "stars" 12 --> 66
-    line [16, 32, 44, 55, 60, 61, 62, 62]
+    line [16, 32, 44, 55, 60, 61, 62, 61]
 ```
 
-2026-12-19 16 → 2026-12-26 62（+46）
+2026-12-19 16 → 2026-12-27 61（+45）
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-26 · 置信度 high · 依据 README sha `233a7d0b4959` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-27 · 置信度 high · 依据 README sha `83f10758e920` · [字段定义](../../DATASET.md)*

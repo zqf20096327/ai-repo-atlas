@@ -45,13 +45,13 @@ AgentaOS 以 merchant of record 身份作为法律卖方销售产品：代收卡
 
 ```mermaid
 xychart-beta
-    title "AgentaOS/agentaos 星数(近 2 点)"
-    x-axis ["2026-12-07", "2026-12-26"]
+    title "AgentaOS/agentaos 星数(近 3 点)"
+    x-axis ["2026-12-07", "2026-12-26", "2026-12-27"]
     y-axis "stars" 9 --> 12
-    line [10, 11]
+    line [10, 11, 11]
 ```
 
-2026-12-07 10 → 2026-12-26 11（+1）
+2026-12-07 10 → 2026-12-27 11（+1）
 
 
 ---

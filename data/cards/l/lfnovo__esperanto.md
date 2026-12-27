@@ -2,9 +2,9 @@
 
 ⭐ 231 · Python · MIT · 推送 2026-12-26 · [GitHub](https://github.com/lfnovo/esperanto) · 个人维护
 
-**为开发者提供统一接口调用多家 AI 模型服务商的 Python 库**
+**统一接口库：用同一套代码调用 15+ 家 LLM/嵌入/语音服务商**
 
-Python 库，通过统一接口访问 15+ 家模型服务商的 LLM、Embedding、Reranking、语音转写与语音合成能力，API 直接走 httpx/websockets 调用而非依赖厂商 SDK。提供 AI Factory 工厂方法创建模型实例、模型发现（结果缓存 1 小时）、标准化响应对象、结构化输出与异步/流式支持；Transformers 提供商支持本地模型。LangChain 集成需手动安装对应 SDK；实例上的 .models 属性将在 3.0 版移除。
+Python 库，为 LLM、Embedding、Reranking、Speech-to-Text、Text-to-Speech 五类模型 API 提供统一调用接口，通过 AI Factory 创建模型实例并支持模型发现（结果缓存 1 小时）。所有服务商返回标准化响应对象，切换服务商无需改应用代码；直接以 httpx/websockets 调 API，不依赖厂商 SDK。支持同步/异步与流式输出，可转换为 LangChain chat 模型。transformers 本地模型与 MP3 输出需装对应 extra；pip 安装，MIT 许可。
 
 ## 筛选速览
 
@@ -20,17 +20,17 @@ Python 库，通过统一接口访问 15+ 家模型服务商的 LLM、Embedding�
 
 ## 能力要点
 
-- AI Factory 统一创建 LLM/Embedding/Reranker/STT/TTS 实例并支持模型发现
-- 跨 15+ 提供商的标准化响应对象与结构化 JSON 输出
-- 同步/异步与流式调用，直接 HTTP 调用无需厂商 SDK
-- 任务感知 Embedding（8 种任务类型）与 OpenAI 兼容端点接入
+- 统一接口覆盖 LLM/Embedding/Reranking/STT/TTS 五类能力
+- 15+ 服务商标准化响应，切换不改动应用代码
+- AI Factory 创建实例并缓存模型发现结果
+- 支持异步、流式、JSON 模式与任务感知嵌入
 
 ## 适用场景
 
-- 在多个模型服务商之间切换而不改业务代码
-- 统一接入本地 Ollama/vLLM/LM Studio 端点
-- 为 RAG 应用统一生成向量和重排序
-- 将模型转换为 LangChain 聊天模型使用
+- 在不锁定单一厂商的前提下切换 LLM 服务商并比较成本
+- 一套代码同时调用嵌入、重排序与语音模型
+- 接入 LM Studio/Ollama/vLLM 等本地 OpenAI 兼容端点
+- 与 LangChain 集成构建应用
 
 ## 场景标签
 
@@ -39,21 +39,21 @@ Python 库，通过统一接口访问 15+ 家模型服务商的 LLM、Embedding�
 ## 证据(README 行号)
 
 > L8: Esperanto is a powerful Python library that provides a unified interface for interacting with various Large Language
-> L18: - **Standardized Responses**: Switch between any provider (OpenAI ↔ Anthropic ↔ Google ↔ etc.) without changing a s
 > L31: - **Unified Interface**: Work with multiple LLM providers using a consistent API
+> L34:  - OpenAI-Compatible (LM Studio, Ollama, vLLM, custom endpoints)
 
 ## 星数曲线
 
 ```mermaid
 xychart-beta
     title "lfnovo/esperanto 星数(近 8 点)"
-    x-axis ["2026-11-27", "2026-12-05", "2026-12-09", "2026-12-10", "2026-12-12", "2026-12-18", "2026-12-22", "2026-12-26"]
+    x-axis ["2026-11-28", "2026-12-05", "2026-12-09", "2026-12-10", "2026-12-12", "2026-12-18", "2026-12-22", "2026-12-27"]
     y-axis "stars" 223 --> 232
     line [224, 225, 226, 228, 229, 230, 231, 231]
 ```
 
-2026-11-27 224 → 2026-12-26 231（+7）
+2026-11-28 224 → 2026-12-27 231（+7）
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-26 · 置信度 high · 依据 README sha `097321953371` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-27 · 置信度 high · 依据 README sha `48086107acf0` · [字段定义](../../DATASET.md)*

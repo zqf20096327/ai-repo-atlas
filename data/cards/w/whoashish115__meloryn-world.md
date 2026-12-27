@@ -42,6 +42,18 @@ Meloryn 包含一个原创 2D 平台游戏（8 个世界、最终 Boss）以及�
 > L19: trained on it. Given the last 31 frames and the button being pressed, the model generates the next frame. Run in a
 > L20: loop, a whole level is played inside the network with no game engine running.
 
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "whoashish115/meloryn-world 星数(近 2 点)"
+    x-axis ["2026-12-26", "2026-12-27"]
+    y-axis "stars" 8 --> 14
+    line [9, 13]
+```
+
+2026-12-26 9 → 2026-12-27 13（+4）
+
 
 ---
 *卡片 v1 · prompt 1.4 · 生成 2026-12-26 · 置信度 mid · 依据 README sha `546df7e4b3c0` · [字段定义](../../DATASET.md)*

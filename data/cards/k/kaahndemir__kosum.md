@@ -41,6 +41,18 @@
 > L22: Koşum, Bilge'ye bilgisayarında iş yapabileceği araçları verir. İngilizcede bu tür uygulamalara *harness* deniyor. "
 > L98: Koşum, açık kaynak OpenCode motorunun üzerine kurulu. Bilge'nin bu motorla iş yapabilmesi için şunları ekledik:
 
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "kaahndemir/kosum 星数(近 2 点)"
+    x-axis ["2026-12-26", "2026-12-27"]
+    y-axis "stars" 2 --> 5
+    line [3, 4]
+```
+
+2026-12-26 3 → 2026-12-27 4（+1）
+
 
 ---
 *卡片 v1 · prompt 1.4 · 生成 2026-12-26 · 置信度 high · 依据 README sha `e726cb967071` · [字段定义](../../DATASET.md)*

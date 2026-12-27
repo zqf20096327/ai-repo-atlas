@@ -44,13 +44,13 @@ SafeAgents（又称 SafeAgentEval）提供框架无关的 API 用于创建多智
 
 ```mermaid
 xychart-beta
-    title "microsoft/SafeAgents 星数(近 5 点)"
-    x-axis ["2026-11-27", "2026-11-28", "2026-12-07", "2026-12-16", "2026-12-26"]
-    y-axis "stars" 21 --> 26
-    line [22, 23, 24, 25, 25]
+    title "microsoft/SafeAgents 星数(近 4 点)"
+    x-axis ["2026-11-28", "2026-12-07", "2026-12-16", "2026-12-27"]
+    y-axis "stars" 22 --> 26
+    line [23, 24, 25, 25]
 ```
 
-2026-11-27 22 → 2026-12-26 25（+3）
+2026-11-28 23 → 2026-12-27 25（+2）
 
 
 ---

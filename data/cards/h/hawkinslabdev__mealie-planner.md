@@ -44,13 +44,13 @@
 
 ```mermaid
 xychart-beta
-    title "hawkinslabdev/mealie-planner 星数(近 3 点)"
-    x-axis ["2026-11-27", "2026-11-28", "2026-12-26"]
-    y-axis "stars" 40 --> 43
-    line [41, 42, 42]
+    title "hawkinslabdev/mealie-planner 星数(近 2 点)"
+    x-axis ["2026-11-28", "2026-12-27"]
+    y-axis "stars" 41 --> 43
+    line [42, 42]
 ```
 
-2026-11-27 41 → 2026-12-26 42（+1）
+2026-11-28 42 → 2026-12-27 42（+0）
 
 
 ---

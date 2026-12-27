@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "itallstartedwithaidea/google-ads-gemini-extension 星数(近 2 点)"
-    x-axis ["2026-12-25", "2026-12-26"]
+    x-axis ["2026-12-25", "2026-12-27"]
     y-axis "stars" 9 --> 11
     line [10, 10]
 ```
 
-2026-12-25 10 → 2026-12-26 10（+0）
+2026-12-25 10 → 2026-12-27 10（+0）
 
 
 ---

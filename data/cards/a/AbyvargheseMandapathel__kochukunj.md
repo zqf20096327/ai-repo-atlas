@@ -41,6 +41,18 @@
 > L22: Everything is stored in a SQLite file on your machine, with no telemetry. KochuKunj itself makes only a few outboun
 > L30: - **Bring your own CLI.** Any agent that speaks the Agent Client Protocol (ACP), plus a Claude Agent SDK backend th
 
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "AbyvargheseMandapathel/kochukunj 星数(近 2 点)"
+    x-axis ["2026-12-26", "2026-12-27"]
+    y-axis "stars" 6 --> 8
+    line [7, 7]
+```
+
+2026-12-26 7 → 2026-12-27 7（+0）
+
 
 ---
 *卡片 v1 · prompt 1.4 · 生成 2026-12-26 · 置信度 mid · 依据 README sha `3ce58386f1d9` · [字段定义](../../DATASET.md)*

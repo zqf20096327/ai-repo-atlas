@@ -41,6 +41,18 @@
 > L5: **42 kHz**. Two tasks: **binary** (Healthy vs Faulty) and **multiclass** (8 fault codes).
 > L68: - **Models**: 12 estimators (LogReg, kNN, GaussianNB, LinearSVM, RBF-SVM, DecisionTree, RandomForest, ExtraTrees, G
 
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "solxire88/induction-motor-fault-diagnosis 星数(近 2 点)"
+    x-axis ["2026-12-26", "2026-12-27"]
+    y-axis "stars" 3 --> 5
+    line [4, 4]
+```
+
+2026-12-26 4 → 2026-12-27 4（+0）
+
 
 ---
 *卡片 v1 · prompt 1.4 · 生成 2026-12-26 · 置信度 high · 依据 README sha `0c8ed2a3bda7` · [字段定义](../../DATASET.md)*

@@ -2,9 +2,9 @@
 
 ⭐ 89 · Python · AGPL-3.0 · 推送 2026-12-26 · [GitHub](https://github.com/jaylfc/taosmd) · 个人维护
 
-**本地离线运行的 AI 长期记忆系统：存档+知识图谱+混合检索**
+**本地离线运行的 AI agent 长期记忆系统（8GB RAM 即可）**
 
-taOSmd 是一个框架无关的 AI 记忆系统，为本地运行的 agent 提供长期记忆层。核心机制：所有对话原文先进入 append-only 档案（不覆盖不删除），检索层由档案派生；对每条抽取的事实校验其来源文本，无法支撑的事实不进入召回。组件包括零损失存档、知识图谱、混合检索，嵌入用 ONNX 模型，事实抽取与回答默认用 Qwen3-4B（经 Ollama）。要求 8 GB+ RAM 与 Python 3.10+，支持 Pi 4B、mini PC、Orange Pi 5 Plus 等，NPU/GPU 可选。提供 MCP server（pip install "taosmd[mcp]"）。
+面向 AI agent 的本地优先记忆层：所有对话原文先进入不可覆盖的 append-only 存档，其上派生知识图谱与混合检索（关键词+向量），并内置校验器核对每条抽取事实是否被原文支持，不支持的事实不进入召回。安装脚本按检测到的硬件自动选择模型（ONNX 嵌入模型、Qwen3-4B 或 RK3588 NPU 版），支持 pip、源码及 agent 代装路径，提供 MCP 服务器选项。README 报告 LongMemEval-S 检索 Recall@5 为 97.0%，并披露端到端 Judge 指标曾因评分解析 bug 被高估、修复后为 43–61%（视配置）。
 
 ## 筛选速览
 
@@ -20,40 +20,39 @@ taOSmd 是一个框架无关的 AI 记忆系统，为本地运行的 agent 提�
 
 ## 能力要点
 
-- 零损失 append-only 档案，检索层由档案派生、永不覆盖
-- 事实校验器：逐条核对来源，统计并排除无支撑事实
-- LongMemEval-S Recall@5 97.0%（自述，Orange Pi 5 Plus 16 GB 实测环境）
-- 支持每 agent 隔离索引与多 agent 注册，提供 MCP server
+- 零丢失 verbatim 存档 + 事实-原文校验器，不支持的事实被排除在召回外
+- 混合检索（关键词+向量融合）与知识图谱
+- 安装脚本按硬件自动配置：8GB RAM 起步，NPU/GPU 可选，RK3588 走 RKLLM NPU 模型
+- 框架无关，提供 agent 规则块与多 agent 隔离机制
 
 ## 适用场景
 
-- 给本地/离线 agent 挂一层可审计的长期记忆
-- air-gapped 环境下不把对话发往第三方 API
-- 在 Pi/mini PC 等低配硬件上运行记忆层
-- 多 agent 共享一个记忆服务但各自隔离索引
+- 让本地运行的 coding agent 拥有可审计的长期记忆
+- 离线/隔离环境下为 agent 提供对话记忆
+- 在树莓派/迷你主机等低配设备上运行记忆层
 
 ## 场景标签
 
-`Agent 记忆` `知识图谱` `RAG` · 领域:Agent 开发
+`Agent 记忆` `知识图谱` · 领域:Agent 开发
 
 ## 证据(README 行号)
 
 > L5: **Framework-agnostic AI memory system. Provable, auditable memory. 97.0% Recall@5 on LongMemEval-S.**
+> L51: The agent will pull the repo, run the install, register itself, append the per-turn rules block to its own instruct
 > L61: > **Install:** `pip install taosmd` (add the MCP server with `pip install "taosmd[mcp]"`). For a source install ins
-> L70: 3. Install Ollama and pull Qwen3-4B for fact extraction + answering (2.6GB)
 
 ## 星数曲线
 
 ```mermaid
 xychart-beta
-    title "jaylfc/taosmd 星数(近 5 点)"
-    x-axis ["2026-11-27", "2026-11-29", "2026-12-06", "2026-12-13", "2026-12-26"]
+    title "jaylfc/taosmd 星数(近 6 点)"
+    x-axis ["2026-11-28", "2026-11-29", "2026-12-06", "2026-12-13", "2026-12-26", "2026-12-27"]
     y-axis "stars" 84 --> 90
-    line [85, 86, 87, 88, 89]
+    line [85, 86, 87, 88, 89, 89]
 ```
 
-2026-11-27 85 → 2026-12-26 89（+4）
+2026-11-28 85 → 2026-12-27 89（+4）
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-26 · 置信度 high · 依据 README sha `5596e2d67580` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-27 · 置信度 mid · 依据 README sha `583f8cd6be20` · [字段定义](../../DATASET.md)*

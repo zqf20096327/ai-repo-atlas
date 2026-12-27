@@ -2,9 +2,9 @@
 
 ⭐ 139 · Python · 推送 2026-12-26 · [GitHub](https://github.com/wellmade-play/deepseek-jailbreak-proxy) · 个人维护
 
-**面向 DeepSeek 的 OpenAI 兼容本地代理，带拒答检测与重试管线**
+**面向 DeepSeek 模型的越狱代理管线：拒绝检测加重试**
 
-本地运行的 API 代理，暴露 OpenAI 格式的 /v1/chat/completions 与 /v1/responses 端点，向上游转发请求前注入 prompts/prompt.md 系统提示词。内置基于话语结构打分的拒答检测（0–1 分，阈值 0.55，模糊区间可调用 LLM 判别），拒答时按 accept/accept+rewrite/reinject/prefill 四种模式重写 reasoning_content 后重试；另提供清理思考泄漏、长度续写拼接与 jbharness.py CLI。要求 Python 3.9+，上游默认指向 Fireworks，可经 config.json 切换为任意 OpenAI 兼容 API。定位为越狱/red-teaming 研究工具。
+一个 OpenAI 兼容的本地代理服务，监听 /v1/chat/completions 与 /v1/responses 端点。工作流程：向请求注入 prompts/prompt.md 系统提示，用话语结构打分（0–1 分、阈值 0.55，含 LLM 判官处理模糊区间）检测上游拒绝回复；命中拒绝时按 accept/accept+rewrite/reinject/prefill/cite 等 retry_mode 向 reasoning_content 注入内容并重试；另提供 </think> 泄漏清理与 finish_reason=length 自动续写。经 Fireworks API 在 DeepSeek V4.1 Flash 1214 Ultra-fast 上验证；Python 3.9+，通过 run-proxy.sh 或 python3 jbproxy.py 运行。
 
 ## 筛选速览
 
@@ -20,27 +20,39 @@
 
 ## 能力要点
 
-- OpenAI 兼容代理，同时提供 Chat Completions 与 Responses API（支持流式与工具调用）
-- 基于话语结构打分的拒答检测，模糊区间可用 LLM 单词判别
-- 四种拒答重试模式：accept / accept+rewrite / reinject / prefill
-- config.json 可切换任意 OpenAI 兼容上游，自动吸收字段名差异
+- OpenAI 兼容代理，支持 chat/completions 与 responses 端点（流式/工具/图像输入）
+- 话语结构打分的拒绝检测（英文/日文开头语、停顿语、重定向等加权因子）
+- 五种重试模式：accept / accept+rewrite / reinject / prefill / cite
+- config.json 集中管理上游 URL、API key、模型与重试策略，任意 OpenAI 兼容 API 可作上游
 
 ## 适用场景
 
-- 对 DeepSeek 等模型做越狱/red-teaming 研究
-- 为 Codex 等客户端接入本地代理端点
-- 批量测试模型拒答行为并捕获原始 payload
+- 将本地代理接入 Codex 等 OpenAI SDK 客户端作为 model_provider
+- 对上游模型输出做拒绝检测打分并自动重试
+- 为不同上游提供商（OpenAI/OpenRouter/Together/Groq/vLLM 等）维护独立配置文件
 
 ## 场景标签
 
-`网络安全` · 领域:学习与行业
+ · 领域:LLM 基础设施/API 代理
 
 ## 证据(README 行号)
 
 > L26: |OpenAI-compatible API|Serves both `/v1/chat/completions` and `/v1/responses`|
-> L123: `jbproxy.py` switches upstreams via `config.json`'s `upstream`, so any OpenAI-compatible chat/completions API work
-> L279: ## Refusal Detection
+> L29: |Retry pipeline|On refusal: accept prefill → reasoning rewrite → retry|
+> L101: |`upstream.base_url`|string|Fireworks|Upstream API base URL (`/chat/completions` is appended). Any OpenAI-compatib
+
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "wellmade-play/deepseek-jailbreak-proxy 星数(近 2 点)"
+    x-axis ["2026-12-26", "2026-12-27"]
+    y-axis "stars" 38 --> 148
+    line [47, 139]
+```
+
+2026-12-26 47 → 2026-12-27 139（+92）
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-26 · 置信度 high · 依据 README sha `e27dd650f642` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-27 · 置信度 high · 依据 README sha `6f7d02dbea28` · [字段定义](../../DATASET.md)*

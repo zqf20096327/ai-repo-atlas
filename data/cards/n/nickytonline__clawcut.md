@@ -41,6 +41,18 @@
 > L37: Timeline editing, preview, export and local MCP work without Docker, OpenShell or an AI model.
 > L44: To use the built-in **OpenClaw** agent, start Docker and Ollama.
 
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "nickytonline/clawcut 星数(近 2 点)"
+    x-axis ["2026-12-26", "2026-12-27"]
+    y-axis "stars" 3 --> 6
+    line [4, 5]
+```
+
+2026-12-26 4 → 2026-12-27 5（+1）
+
 
 ---
 *卡片 v1 · prompt 1.4 · 生成 2026-12-26 · 置信度 high · 依据 README sha `578e6d4a80f9` · [字段定义](../../DATASET.md)*

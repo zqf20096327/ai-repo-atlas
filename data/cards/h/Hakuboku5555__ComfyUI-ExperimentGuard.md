@@ -41,6 +41,18 @@
 > L39: PASS means the **recorded workflow changes** fit your rules. It does not certify model weights, the software enviro
 > L41: Inputs stay on your computer. The app does not run ComfyUI, upload files, or fetch models. Exported reports retain 
 
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "Hakuboku5555/ComfyUI-ExperimentGuard 星数(近 2 点)"
+    x-axis ["2026-12-26", "2026-12-27"]
+    y-axis "stars" 4 --> 6
+    line [5, 5]
+```
+
+2026-12-26 5 → 2026-12-27 5（+0）
+
 
 ---
 *卡片 v1 · prompt 1.4 · 生成 2026-12-26 · 置信度 high · 依据 README sha `f78f1a4a5dda` · [字段定义](../../DATASET.md)*

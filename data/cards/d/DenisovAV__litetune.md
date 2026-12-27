@@ -46,13 +46,13 @@
 
 ```mermaid
 xychart-beta
-    title "DenisovAV/litetune 星数(近 2 点)"
-    x-axis ["2026-12-18", "2026-12-26"]
+    title "DenisovAV/litetune 星数(近 3 点)"
+    x-axis ["2026-12-18", "2026-12-26", "2026-12-27"]
     y-axis "stars" 10 --> 13
-    line [11, 12]
+    line [11, 12, 12]
 ```
 
-2026-12-18 11 → 2026-12-26 12（+1）
+2026-12-18 11 → 2026-12-27 12（+1）
 
 
 ---

@@ -41,6 +41,18 @@ Windows/macOS/Linux 桌面应用，在本机以 llama.cpp 运行 GGUF 模型，�
 > L18: Hokusai is a free, open-source desktop app for Windows, macOS and Linux. It runs AI models (GGUF files, with llama.
 > L21: - **Compare:** Kepler gives every model the same tasks: speed, logic, code, tool use, SVG icons, pixel art and 3D s
 
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "Script-hpp/hokusai-bench 星数(近 2 点)"
+    x-axis ["2026-12-26", "2026-12-27"]
+    y-axis "stars" 4 --> 6
+    line [5, 5]
+```
+
+2026-12-26 5 → 2026-12-27 5（+0）
+
 
 ---
 *卡片 v1 · prompt 1.4 · 生成 2026-12-26 · 置信度 mid · 依据 README sha `d9275ca889c1` · [字段定义](../../DATASET.md)*

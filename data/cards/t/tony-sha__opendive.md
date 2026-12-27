@@ -46,13 +46,13 @@ OpenDive 是面向 macOS（14+，Apple Silicon）的原生菜单栏桌面 Agent 
 
 ```mermaid
 xychart-beta
-    title "tony-sha/opendive 星数(近 2 点)"
-    x-axis ["2026-12-19", "2026-12-26"]
-    y-axis "stars" 2 --> 6
-    line [3, 5]
+    title "tony-sha/opendive 星数(近 3 点)"
+    x-axis ["2026-12-19", "2026-12-26", "2026-12-27"]
+    y-axis "stars" 2 --> 8
+    line [3, 5, 7]
 ```
 
-2026-12-19 3 → 2026-12-26 5（+2）
+2026-12-19 3 → 2026-12-27 7（+4）
 
 
 ---

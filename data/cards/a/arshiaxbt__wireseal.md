@@ -41,6 +41,18 @@
 > L147:     Client["Client / Agent<br/>@wireseal/sdk · AI SDK · Python · CLI · MCP"] -->|"OpenAI / Anthropic / MCP"| Gatew
 > L154: Wireseal uses a Day-1 **Hybrid Open-Core** split so teams can embed SDKs, providers, and cryptographic verificatio
 
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "arshiaxbt/wireseal 星数(近 2 点)"
+    x-axis ["2026-12-26", "2026-12-27"]
+    y-axis "stars" 2 --> 7
+    line [3, 6]
+```
+
+2026-12-26 3 → 2026-12-27 6（+3）
+
 
 ---
 *卡片 v1 · prompt 1.4 · 生成 2026-12-26 · 置信度 high · 依据 README sha `dc83912d391e` · [字段定义](../../DATASET.md)*

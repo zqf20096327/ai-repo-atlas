@@ -2,9 +2,9 @@
 
 ⭐ 55 · Python · MIT · 推送 2026-12-26 · [GitHub](https://github.com/sandraschi/calibremcp) · 个人维护
 
-**给 Calibre 电子书库的 FastMCP 服务器：AI 搜索、RAG 与库管理**
+**通过 MCP 将 Calibre 电子书库接入 AI 助手进行管理**
 
-基于 FastMCP 3.2 的 MCP 服务器，直接读取 Calibre 的 metadata.db，将电子书库接入 Claude Desktop、Cursor 等 AI 助手。提供 33 个 MCP 工具做自然语言库管理，含 LanceDB 元数据语义 RAG、FTS5 全文检索、混排语义搜索（RRF）、Canon 缺口分析、库健康扫描、OCR 与重复书聚类。附带 Next.js 15 WebApp（AI 对话、智能导入，支持 Ollama/LM Studio/OpenAI）与 Tauri 桌面程序。Windows 原生发行 exe 安装包，开发者可从源码运行；默认仅本机回环访问，LAN 模式无鉴权，限可信网络。
+基于 FastMCP 3.2 的 MCP 服务器，直接读取 Calibre 的 metadata.db，提供 34 个聚合工具，支持自然语言的图书库管理：元数据语义检索（LanceDB RAG）、FTS5 与向量嵌入的混合检索（RRF 融合）、全文分块检索、OPDS 目录发现与去重、藏书缺口分析等。附带 Next.js 15 WebApp（AI 图书管理员对话，可配 Ollama/LM Studio/OpenAI）与 Tauri Windows 桌面安装包；Claude Desktop 可通过 .mcpb 包安装，WebApp 默认仅回环访问且无认证。
 
 ## 筛选速览
 
@@ -20,38 +20,38 @@
 
 ## 能力要点
 
-- 33 个 MCP 工具覆盖搜索、管理、导出、OCR、阅读器等操作
-- LanceDB 元数据 RAG + FTS5 全文 chunk 检索，RRF 混排语义搜索
-- Next.js WebApp 提供 AI 对话、智能导入、局域网/Tailscale 远程访问
-- Windows 提供 x64 安装包，另有 Tauri 桌面程序与 Calibre GUI 插件
+- 34 个 MCP 聚合工具，stdio + HTTP 双通道连接
+- LanceDB 元数据语义检索与 FTS5+RRF 混合检索
+- OPDS 1.2/2.0 目录浏览、查重与导入
+- Windows 安装包、Claude Desktop .mcpb、源码三种安装方式
 
 ## 适用场景
 
-- 通过 Claude Desktop 等助手用自然语言管理我的 Calibre 书库
-- 对书库做语义搜索与全文内容检索
-- 分析书库健康度、查重、对照经典书单找缺口
+- 用自然语言查询和管理 Calibre 电子书库
+- 对藏书做语义搜索与智能书架整理
+- 通过 OPDS 目录发现并导入图书
 
 ## 场景标签
 
-`RAG` `语义搜索` `OCR` `知识库管理` · 领域:知识与检索
+`RAG` `语义搜索` · 领域:知识与检索
 
 ## 证据(README 行号)
 
-> L14: **FastMCP 3.2 MCP server for Calibre e-book library management — AI-assisted search, RAG, and agentic workflows for
-> L46: calibre-mcp bridges your Calibre e-book library and AI assistants (Claude Desktop, Cursor, etc.) via the Model Cont
+> L28: calibre-mcp bridges your Calibre e-book library and AI assistants (Claude Desktop, Cursor, etc.) via the Model Cont
+> L86: - **FastMCP 3.2** — Universal connect (stdio + HTTP), sampling, agentic tool chaining
 
 ## 星数曲线
 
 ```mermaid
 xychart-beta
     title "sandraschi/calibremcp 星数(近 7 点)"
-    x-axis ["2026-11-27", "2026-11-29", "2026-12-03", "2026-12-04", "2026-12-17", "2026-12-18", "2026-12-26"]
+    x-axis ["2026-11-28", "2026-11-29", "2026-12-03", "2026-12-04", "2026-12-17", "2026-12-18", "2026-12-27"]
     y-axis "stars" 50 --> 56
-    line [51, 52, 53, 54, 55, 54, 54]
+    line [51, 52, 53, 54, 55, 54, 55]
 ```
 
-2026-11-27 51 → 2026-12-26 54（+3）
+2026-11-28 51 → 2026-12-27 55（+4）
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-10-24 · 置信度 high · 依据 README sha `d524d07e649f` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-27 · 置信度 high · 依据 README sha `3651156a60f7` · [字段定义](../../DATASET.md)*

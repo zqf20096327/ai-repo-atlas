@@ -45,13 +45,13 @@
 
 ```mermaid
 xychart-beta
-    title "VolkanSah/How-to-OpenAI-compatible-API 星数(近 2 点)"
-    x-axis ["2026-11-27", "2026-12-26"]
+    title "VolkanSah/How-to-OpenAI-compatible-API 星数(近 3 点)"
+    x-axis ["2026-11-28", "2026-12-26", "2026-12-27"]
     y-axis "stars" 84 --> 88
-    line [85, 87]
+    line [85, 87, 87]
 ```
 
-2026-11-27 85 → 2026-12-26 87（+2）
+2026-11-28 85 → 2026-12-27 87（+2）
 
 
 ---

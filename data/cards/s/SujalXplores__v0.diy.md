@@ -2,9 +2,9 @@
 
 ⭐ 172 · TypeScript · MIT · 推送 2026-12-26 · [GitHub](https://github.com/SujalXplores/v0.diy) · [官网](https://v0-diy.vercel.app) · 个人维护
 
-**自托管的 v0.app 克隆：自然语言生成 React 应用**
+**自托管的开源 v0 工作区，AI 生成 React 应用**
 
-基于 Next.js 16 的开源 Web 应用，复刻 v0.app 的 agentic 应用生成工作流：用户用自然语言描述应用，通过官方 v0 Platform API v2 实时观看 AI 思考、读写文件、执行命令，并在隔离源的沙盒预览中查看生成结果。用户自带 v0 API key（AES-256-GCM 加密存储于服务端），支持项目/聊天管理、代码编辑、版本回滚、ZIP 下载与一键部署到 Vercel。数据存 PostgreSQL（Drizzle ORM），需 Node.js 22+、pnpm 10+ 环境自行部署运行。
+一个自托管的 Next.js 工作区，用户通过描述应用、附加截图或导入 GitHub 仓库/ZIP/本地文件夹来生成 React 应用；生成过程通过 v0 Platform API 完成，生成内容与聊天存储在 v0 侧，本应用存储账户、加密的 API 密钥与聊天归属。每个用户接入自己的 v0 API key，消耗自己的 v0 额度。支持文件编辑流式展示、多端预览、版本恢复、ZIP 下载与部署到 Vercel。要求 Node.js 22+、pnpm 10 与 PostgreSQL。
 
 ## 筛选速览
 
@@ -20,16 +20,16 @@
 
 ## 能力要点
 
-- 用户自带 v0 API key，密钥 AES-256-GCM 加密存储、不进浏览器
-- 实时流式展示 AI 思考、文件读写、搜索与命令执行过程
-- 隔离源的签名短时 token 沙盒预览，生成代码不接触会话
-- 项目与聊天管理、GitHub/ZIP/本地目录导入、一键部署 Vercel
+- 支持描述、截图或导入仓库/ZIP/本地文件夹作为生成起点
+- 文件编辑与命令流式展示到聊天，可回答问题、批准计划、断点续作
+- 多设备布局预览、版本恢复、ZIP 下载与 Vercel 部署
+- 生成应用在独立站点以短时效签名令牌加载
 
 ## 适用场景
 
-- 想自托管一个类 v0.app 的 AI 应用生成器，掌握自己的数据与域名
-- 用自己的 v0 API key 在私有部署中生成 React/shadcn 组件
-- 生成后直接编辑代码、回滚版本并部署到 Vercel
+- 自托管一个用 AI 生成 React 应用的构建工作区
+- 用截图描述需求生成 React 组件与应用
+- 生成后直接下载 ZIP 或部署到 Vercel
 
 ## 场景标签
 
@@ -37,21 +37,22 @@
 
 ## 证据(README 行号)
 
-> L12: Describe an app in plain English. Watch v0 think, write files, run commands and ship a live preview. On your own do
-> L31: v0.app is a great AI app builder, but it's a hosted product. **v0.diy** gives you the same agentic workflow, built 
+> L10: **A self-hosted workspace for building React apps with v0.**
+> L27: - **Ship the result.** Download a ZIP or deploy to Vercel. Each user connects their own v0 key and can check their 
+> L74: You host the Next.js app and PostgreSQL database. The database stores accounts, encrypted API keys, and chat owners
 
 ## 星数曲线
 
 ```mermaid
 xychart-beta
     title "SujalXplores/v0.diy 星数(近 2 点)"
-    x-axis ["2026-11-27", "2026-12-26"]
+    x-axis ["2026-11-28", "2026-12-27"]
     y-axis "stars" 171 --> 173
     line [172, 172]
 ```
 
-2026-11-27 172 → 2026-12-26 172（+0）
+2026-11-28 172 → 2026-12-27 172（+0）
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-11-17 · 置信度 mid · 依据 README sha `bd65edbd895c` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-27 · 置信度 high · 依据 README sha `1e7e731c2c3e` · [字段定义](../../DATASET.md)*

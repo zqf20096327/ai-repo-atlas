@@ -44,13 +44,13 @@
 
 ```mermaid
 xychart-beta
-    title "Ardha-Eco-System/synapse 星数(近 2 点)"
-    x-axis ["2026-11-27", "2026-12-26"]
+    title "Ardha-Eco-System/synapse 星数(近 3 点)"
+    x-axis ["2026-11-28", "2026-12-26", "2026-12-27"]
     y-axis "stars" 79 --> 82
-    line [80, 81]
+    line [80, 81, 81]
 ```
 
-2026-11-27 80 → 2026-12-26 81（+1）
+2026-11-28 80 → 2026-12-27 81（+1）
 
 
 ---

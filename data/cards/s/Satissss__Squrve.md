@@ -45,13 +45,13 @@ Python 编写的研究框架，面向 Text-to-SQL 方向的学生与研究者：
 
 ```mermaid
 xychart-beta
-    title "Satissss/Squrve 星数(近 3 点)"
-    x-axis ["2026-11-27", "2026-11-28", "2026-12-26"]
-    y-axis "stars" 50 --> 53
-    line [52, 51, 51]
+    title "Satissss/Squrve 星数(近 2 点)"
+    x-axis ["2026-11-28", "2026-12-27"]
+    y-axis "stars" 50 --> 52
+    line [51, 51]
 ```
 
-2026-11-27 52 → 2026-12-26 51（-1）
+2026-11-28 51 → 2026-12-27 51（+0）
 
 
 ---

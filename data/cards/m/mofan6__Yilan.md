@@ -42,6 +42,18 @@
 > L7: **Offline translator for Windows with 38 languages, screenshot OCR, image translation, and document translation**, p
 > L76: - 文本翻译、截图 OCR、图片识别、文档翻译与查词均在本机完成。
 
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "mofan6/Yilan 星数(近 2 点)"
+    x-axis ["2026-12-26", "2026-12-27"]
+    y-axis "stars" 10 --> 12
+    line [11, 11]
+```
+
+2026-12-26 11 → 2026-12-27 11（+0）
+
 
 ---
 *卡片 v1 · prompt 1.4 · 生成 2026-12-26 · 置信度 high · 依据 README sha `de1c37e039e2` · [字段定义](../../DATASET.md)*

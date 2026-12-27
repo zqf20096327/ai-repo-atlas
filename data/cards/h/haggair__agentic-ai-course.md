@@ -44,13 +44,13 @@ Haggai Roitman 的全套课程讲义，共 35 讲（含数学附录），按同�
 
 ```mermaid
 xychart-beta
-    title "haggair/agentic-ai-course 星数(近 3 点)"
-    x-axis ["2026-12-24", "2026-12-25", "2026-12-26"]
-    y-axis "stars" 16 --> 42
-    line [18, 35, 40]
+    title "haggair/agentic-ai-course 星数(近 4 点)"
+    x-axis ["2026-12-24", "2026-12-25", "2026-12-26", "2026-12-27"]
+    y-axis "stars" 16 --> 44
+    line [18, 35, 40, 42]
 ```
 
-2026-12-24 18 → 2026-12-26 40（+22）
+2026-12-24 18 → 2026-12-27 42（+24）
 
 
 ---

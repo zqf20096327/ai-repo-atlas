@@ -42,6 +42,18 @@ Kotlin Multiplatform 架构库，提供严格 MVI 表现层（ViewIntent→Actio
 > L21: * **Built for AI Agents:** Kide is the first architecture that ships with an embedded Model Context Protocol (MCP) 
 > L33: Using the `kide-devtools` module, Kide keeps a queryable, causally ordered trace of every processor's life. An embe
 
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "Fuusio/kide 星数(近 2 点)"
+    x-axis ["2026-12-26", "2026-12-27"]
+    y-axis "stars" 10 --> 12
+    line [11, 11]
+```
+
+2026-12-26 11 → 2026-12-27 11（+0）
+
 
 ---
 *卡片 v1 · prompt 1.4 · 生成 2026-12-26 · 置信度 high · 依据 README sha `105a09a0a9a2` · [字段定义](../../DATASET.md)*

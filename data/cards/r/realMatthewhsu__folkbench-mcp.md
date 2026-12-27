@@ -42,6 +42,18 @@ Folkbench MCP 是一个零依赖的本地 Model Context Protocol 服务器，内
 > L39: **Folkbench MCP 补齐的正是这块实时数据缺口**：它把 Folkbench 每日实测的可用率、稳定性、延迟、分组报价、直连探针和研究报告，封装成 **8 个结构化只读工具**，让你的编程助手直接按需调用。
 > L146: 接入后客户端会自动发现以下 8 个工具，Agent 会按你的问题自行组合调用：
 
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "realMatthewhsu/folkbench-mcp 星数(近 2 点)"
+    x-axis ["2026-12-26", "2026-12-27"]
+    y-axis "stars" 97 --> 253
+    line [110, 240]
+```
+
+2026-12-26 110 → 2026-12-27 240（+130）
+
 
 ---
 *卡片 v1 · prompt 1.4 · 生成 2026-12-26 · 置信度 high · 依据 README sha `f7fc8999cc21` · [字段定义](../../DATASET.md)*

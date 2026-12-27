@@ -45,12 +45,12 @@ PyTorch 实现的手写序列生成系统，复现 Alex Graves 论文的 3 层 L
 ```mermaid
 xychart-beta
     title "h3nock/scriptify 星数(近 2 点)"
-    x-axis ["2026-11-27", "2026-12-26"]
-    y-axis "stars" 12 --> 14
-    line [13, 13]
+    x-axis ["2026-11-28", "2026-12-27"]
+    y-axis "stars" 12 --> 15
+    line [13, 14]
 ```
 
-2026-11-27 13 → 2026-12-26 13（+0）
+2026-11-28 13 → 2026-12-27 14（+1）
 
 
 ---

@@ -46,12 +46,12 @@ devml 是由 Pragmatic AI Labs 赞助的 Python 库与命令行工具（dml）�
 ```mermaid
 xychart-beta
     title "noahgift/devml 星数(近 2 点)"
-    x-axis ["2026-11-27", "2026-12-26"]
+    x-axis ["2026-11-28", "2026-12-27"]
     y-axis "stars" 27 --> 29
     line [28, 28]
 ```
 
-2026-11-27 28 → 2026-12-26 28（+0）
+2026-11-28 28 → 2026-12-27 28（+0）
 
 
 ---

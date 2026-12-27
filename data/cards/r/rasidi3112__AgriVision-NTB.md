@@ -40,6 +40,18 @@ Flutter + FastAPI 构建的移动应用，为西努沙登加拉（NTB）农民�
 > L27: - **Scan daun:** dugaan penyakit, dan keparahan yang diukur dari foto
 > L45: console.groq.com/keys. Diagnosis foto dan konsultasi langsung aktif,
 
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "rasidi3112/AgriVision-NTB 星数(近 2 点)"
+    x-axis ["2026-12-26", "2026-12-27"]
+    y-axis "stars" 12 --> 15
+    line [13, 14]
+```
+
+2026-12-26 13 → 2026-12-27 14（+1）
+
 
 ---
 *卡片 v1 · prompt 1.4 · 生成 2026-12-26 · 置信度 high · 依据 README sha `51a990f5d3d9` · [字段定义](../../DATASET.md)*

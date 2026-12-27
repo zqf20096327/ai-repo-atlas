@@ -45,13 +45,13 @@ SyftHub 是面向 AI/ML 端点的注册与发现平台：用户可发布模型�
 
 ```mermaid
 xychart-beta
-    title "OpenMined/syfthub 星数(近 3 点)"
-    x-axis ["2026-11-27", "2026-11-28", "2026-12-26"]
-    y-axis "stars" 9 --> 12
-    line [10, 11, 11]
+    title "OpenMined/syfthub 星数(近 2 点)"
+    x-axis ["2026-11-28", "2026-12-27"]
+    y-axis "stars" 10 --> 12
+    line [11, 11]
 ```
 
-2026-11-27 10 → 2026-12-26 11（+1）
+2026-11-28 11 → 2026-12-27 11（+0）
 
 
 ---

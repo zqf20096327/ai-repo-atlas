@@ -46,12 +46,12 @@ Django 网页应用：输入 GitHub 仓库 URL 或上传 ZIP 文件，抽取其�
 ```mermaid
 xychart-beta
     title "dmwyatt/gh_repo_download 星数(近 2 点)"
-    x-axis ["2026-11-27", "2026-12-26"]
+    x-axis ["2026-11-28", "2026-12-27"]
     y-axis "stars" 43 --> 45
     line [44, 44]
 ```
 
-2026-11-27 44 → 2026-12-26 44（+0）
+2026-11-28 44 → 2026-12-27 44（+0）
 
 
 ---

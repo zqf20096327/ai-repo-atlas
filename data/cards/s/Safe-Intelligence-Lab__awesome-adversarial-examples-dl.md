@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "Safe-Intelligence-Lab/awesome-adversarial-examples-dl 星数(近 3 点)"
-    x-axis ["2026-11-27", "2026-12-23", "2026-12-26"]
+    x-axis ["2026-11-28", "2026-12-23", "2026-12-27"]
     y-axis "stars" 266 --> 269
     line [268, 267, 267]
 ```
 
-2026-11-27 268 → 2026-12-26 267（-1）
+2026-11-28 268 → 2026-12-27 267（-1）
 
 
 ---

@@ -46,13 +46,13 @@
 
 ```mermaid
 xychart-beta
-    title "bumorales/text-generation-webui 星数(近 3 点)"
-    x-axis ["2026-12-24", "2026-12-25", "2026-12-26"]
-    y-axis "stars" 30 --> 286
-    line [51, 186, 265]
+    title "bumorales/text-generation-webui 星数(近 4 点)"
+    x-axis ["2026-12-24", "2026-12-25", "2026-12-26", "2026-12-27"]
+    y-axis "stars" 19 --> 405
+    line [51, 186, 265, 373]
 ```
 
-2026-12-24 51 → 2026-12-26 265（+214）
+2026-12-24 51 → 2026-12-27 373（+322）
 
 
 ---

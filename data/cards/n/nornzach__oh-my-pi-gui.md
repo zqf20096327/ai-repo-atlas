@@ -2,9 +2,9 @@
 
 ⭐ 259 · TypeScript · MIT · 推送 2026-12-26 · [GitHub](https://github.com/nornzach/oh-my-pi-gui) · [官网](https://nornzach.github.io/oh-my-pi-gui/) · 个人维护 · 中文 README
 
-**omp 编码 Agent 的桌面 GUI：并行会话、工具调用可视化与用量统计**
+**omp 编码 Agent 的桌面 GUI：并行会话与多 Bot 管理**
 
-基于 Electron/React 的 omp 编码 Agent 图形界面，提供多标签并行会话（每个标签独立 sidecar 与 Git worktree）、分屏对比、diff/Bash/工具调用的专用渲染器、内置终端与浏览器视图、定时任务、Agent Hub、MCP 服务器管理、模型与 Provider 管理、本地统计仪表盘与语音听写。DMG/NSIS/便携包内置 omp Agent，无需单独安装 omp、Bun 或 Node，与 TUI 共享 ~/.omp 配置与会话。模型请求仍发往用户配置的 Provider，凭据与外部 Git/OpenSSH/MCP 工具需另行配置。
+基于 Electron/React 的桌面应用，为 omp 编码 Agent 提供图形界面：并行会话标签、Git worktree 隔离、可视化的工具调用与 diff 审查、模型/提供商管理（OAuth、API key、自定义 OpenAI/Anthropic 端点）以及 30 天用量与成本统计。Bots 模块支持编排 Chief 与子 Bot 的多 Agent 团队，含持久记忆、定时例程、文件监听、Webhook 触发与 MCP 连接器，可本地（零 Docker）、本地 Docker 或 SSH 远程运行。安装包内置编译好的 agent 二进制，无需单独安装 omp/Bun/Node；与 TUI 共享 ~/.omp 配置与会话。
 
 ## 筛选速览
 
@@ -20,40 +20,39 @@
 
 ## 能力要点
 
-- 多标签并行会话，每标签独立 sidecar、会话与消息队列，支持 Git worktree
-- 内置 Terminal 与完整 Browser 视图，可观察或接管 Agent 的命令与页面操作
-- 从兼容 OpenAI/Anthropic 端点拉取模型列表并管理自定义 Provider
-- 本地统计仪表盘：请求、token、成本、缓存与速度
+- 并行会话标签与 Git worktree 隔离运行、分屏对比
+- Bots 多 Agent 团队：Chief 编排、子任务委派、群聊房间与持久记忆
+- Settings 内直接管理 OAuth/API key/自定义 OpenAI/Anthropic 端点
+- 30 天成本与成功率统计，支持 HTML/Markdown/JSON/PDF 导出
 
 ## 适用场景
 
-- 在图形界面同时运行多个编码 Agent 会话并分屏对比
-- 审查 Agent 产生的 diff 与工具调用而不丢失对话线程
-- 管理多个 Provider 与模型角色分配并跟踪本地用量成本
-- 把重复请求变成定时任务并查看运行洞察
+- 在同一桌面端并行运行多个编码 Agent 会话并审查改动
+- 组建带预算与审批策略的多 Bot 团队处理项目任务
+- 统一管理各模型提供商的账号、密钥与用量开销
 
 ## 场景标签
 
-`编码 Agent` · 领域:编码与开发
+`编码 Agent` `多智能体` · 领域:Agent 开发
 
 ## 证据(README 行号)
 
-> L3: **A desktop home for parallel coding agents.**
-> L21: Built on omp, this Electron desktop app bundles its own agent: **users of the DMG, NSIS, and portable packages do n
-> L48: |**Providers**|Sign in, add/edit/remove custom providers, and fetch a model list from compatible OpenAI or Anthropi
+> L1: # omp GUI
+> L21: Built on omp, this Electron desktop app bundles its own compiled agent binary: **users of the DMG, NSIS, portable, 
+> L62: |**Models, Roles & Providers**|Sign in via OAuth, manage API keys, add custom OpenAI/Anthropic endpoints with auto 
 
 ## 星数曲线
 
 ```mermaid
 xychart-beta
-    title "nornzach/oh-my-pi-gui 星数(近 24 点)"
-    x-axis ["2026-11-27", "2026-11-28", "2026-11-29", "2026-11-30", "2026-12-02", "2026-12-03", "2026-12-04", "2026-12-05", "2026-12-06", "2026-12-07", "2026-12-10", "2026-12-12", "2026-12-13", "2026-12-14", "2026-12-15", "2026-12-17", "2026-12-18", "2026-12-19", "2026-12-20", "2026-12-22", "2026-12-23", "2026-12-24", "2026-12-25", "2026-12-26"]
-    y-axis "stars" 191 --> 265
-    line [197, 203, 205, 206, 207, 211, 215, 221, 223, 228, 235, 237, 240, 239, 241, 243, 249, 251, 253, 255, 257, 259, 258, 258]
+    title "nornzach/oh-my-pi-gui 星数(近 23 点)"
+    x-axis ["2026-11-28", "2026-11-29", "2026-11-30", "2026-12-02", "2026-12-03", "2026-12-04", "2026-12-05", "2026-12-06", "2026-12-07", "2026-12-10", "2026-12-12", "2026-12-13", "2026-12-14", "2026-12-15", "2026-12-17", "2026-12-18", "2026-12-19", "2026-12-20", "2026-12-22", "2026-12-23", "2026-12-24", "2026-12-25", "2026-12-27"]
+    y-axis "stars" 198 --> 264
+    line [203, 205, 206, 207, 211, 215, 221, 223, 228, 235, 237, 240, 239, 241, 243, 249, 251, 253, 255, 257, 259, 258, 259]
 ```
 
-2026-11-27 197 → 2026-12-26 258（+61）
+2026-11-28 203 → 2026-12-27 259（+56）
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-17 · 置信度 high · 依据 README sha `d9031d32ae39` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-27 · 置信度 high · 依据 README sha `8743062ad045` · [字段定义](../../DATASET.md)*

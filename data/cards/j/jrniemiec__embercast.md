@@ -46,12 +46,12 @@ Embercast 持续读取 Bluesky firehose 与 Wikipedia 编辑流，将帖子嵌�
 ```mermaid
 xychart-beta
     title "jrniemiec/embercast 星数(近 2 点)"
-    x-axis ["2026-12-25", "2026-12-26"]
+    x-axis ["2026-12-25", "2026-12-27"]
     y-axis "stars" 4 --> 6
     line [5, 5]
 ```
 
-2026-12-25 5 → 2026-12-26 5（+0）
+2026-12-25 5 → 2026-12-27 5（+0）
 
 
 ---

@@ -45,13 +45,13 @@
 
 ```mermaid
 xychart-beta
-    title "littleshell112/MemDock 星数(近 2 点)"
-    x-axis ["2026-12-25", "2026-12-26"]
-    y-axis "stars" 4 --> 8
-    line [5, 7]
+    title "littleshell112/MemDock 星数(近 3 点)"
+    x-axis ["2026-12-25", "2026-12-26", "2026-12-27"]
+    y-axis "stars" 4 --> 23
+    line [5, 7, 22]
 ```
 
-2026-12-25 5 → 2026-12-26 7（+2）
+2026-12-25 5 → 2026-12-27 22（+17）
 
 
 ---

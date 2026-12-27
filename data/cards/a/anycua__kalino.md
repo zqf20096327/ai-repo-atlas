@@ -41,6 +41,18 @@ Kalino 是一个语音驱动的桌面自动化 Agent，覆盖 macOS/Linux/Window
 > L22: Kalino is the open-source Skydive: a voice agent for your computer. Say what you want, and it clicks, types and ope
 > L102: |`kalino --server http://127.0.0.1:8000/v1`|this time, your own model server, any OpenAI-compatible endpoint such 
 
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "anycua/kalino 星数(近 2 点)"
+    x-axis ["2026-12-26", "2026-12-27"]
+    y-axis "stars" 55 --> 146
+    line [62, 139]
+```
+
+2026-12-26 62 → 2026-12-27 139（+77）
+
 
 ---
 *卡片 v1 · prompt 1.4 · 生成 2026-12-26 · 置信度 high · 依据 README sha `fc9fe80e5b0b` · [字段定义](../../DATASET.md)*

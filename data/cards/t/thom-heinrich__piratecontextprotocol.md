@@ -46,13 +46,13 @@ PCP 是一个开放协议与参考服务器实现：应用所有者生成带权�
 
 ```mermaid
 xychart-beta
-    title "thom-heinrich/piratecontextprotocol 星数(近 3 点)"
-    x-axis ["2026-12-24", "2026-12-25", "2026-12-26"]
-    y-axis "stars" 425 --> 929
-    line [467, 753, 887]
+    title "thom-heinrich/piratecontextprotocol 星数(近 4 点)"
+    x-axis ["2026-12-24", "2026-12-25", "2026-12-26", "2026-12-27"]
+    y-axis "stars" 409 --> 1108
+    line [467, 753, 887, 1050]
 ```
 
-2026-12-24 467 → 2026-12-26 887（+420）
+2026-12-24 467 → 2026-12-27 1,050（+583）
 
 
 ---

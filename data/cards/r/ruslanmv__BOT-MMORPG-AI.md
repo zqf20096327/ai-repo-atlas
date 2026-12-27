@@ -2,9 +2,9 @@
 
 ⭐ 331 · Jupyter Notebook · Apache-2.0 · 推送 2026-12-26 · [GitHub](https://github.com/ruslanmv/BOT-MMORPG-AI) · [官网](https://ruslanmv.com/BOT-MMORPG-AI/) · 个人维护
 
-**观看玩家操作并学习模仿的 MMORPG 自动打怪 AI 助手**
+**观看玩家操作并学习模仿的 MMORPG 游戏自动化 AI 助手**
 
-基于 PyTorch 的游戏自动化工具：录制玩家 10–15 分钟操作后训练神经网络（EfficientNet-LSTM、MobileNetV3 等多种架构），通过计算机视觉识别画面并自主执行导航、战斗、拾取等操作，支持 9/29/48/73 四种动作空间与多档输入分辨率。提供 Windows .exe 安装包、交互式 Launcher 仪表盘和 Python 脚本入口；仅支持 Windows 10/11，GPU 训练需另行安装 CUDA 版 PyTorch。
+基于 PyTorch 的游戏自动化工具：录制玩家 10-15 分钟操作作为数据集，训练视觉模型（提供 EfficientNet-LSTM、MobileNetV3、ResNet18-LSTM 等多种架构），随后由模型实时读取画面并输出键盘/手柄动作，实现自动采集、导航与战斗。面向普通玩家提供 .exe 安装包和图形化 Launcher，面向开发者提供源码与脚本；仅支持 Windows 10/11。训练时间依赖硬件，GPU 约 30-60 分钟，CPU 需 2-4 小时。
 
 ## 筛选速览
 
@@ -20,16 +20,16 @@
 
 ## 能力要点
 
-- 录制玩家操作并模仿其风格的训练流程（collect/train/test 三步）
-- 支持 EfficientNet-LSTM、MobileNetV3 等多种网络架构与 4 种动作空间
-- 交互式 Launcher 仪表盘，集成录制、训练、运行与 API key 配置
-- 提供 Windows .exe 安装包，玩家无需编码即可使用
+- 录制玩家操作→训练→代玩的完整流程，含图形化 Launcher 一键操作
+- 支持 EfficientNet-LSTM、MobileNetV3 等多种网络架构与 4 种动作空间配置
+- 基于计算机视觉的路径识别与卡死自动逃逸
+- 提供 Releases .exe 安装包，无需编程即可使用
 
 ## 适用场景
 
-- 在原神等 MMORPG 中自动完成采集与刷怪等重复任务
-- 录制自己的游戏路线让模型学习后自动跑图
-- 在低配设备上用 MobileNetV3 进行实时推理
+- 挂机自动采集资源和刷级
+- 录制自己的路线让 AI 自动跑图导航
+- 在低配或高配机器上按 VRAM 选择不同模型架构
 
 ## 场景标签
 
@@ -39,20 +39,20 @@
 
 > L20: **BOT-MMORPG-AI** is your personal gaming assistant that uses artificial intelligence to play your favorite MMORPG 
 > L53: - 🎯 **Path Recognition**: Knows where to go using computer vision
-> L336: The project uses **PyTorch 2.x** and supports multiple modern neural network architectures optimized for real-time
+> L114: > Windows 10/11 only.
 
 ## 星数曲线
 
 ```mermaid
 xychart-beta
-    title "ruslanmv/BOT-MMORPG-AI 星数(近 10 点)"
-    x-axis ["2026-11-27", "2026-11-28", "2026-11-30", "2026-12-04", "2026-12-10", "2026-12-14", "2026-12-15", "2026-12-19", "2026-12-21", "2026-12-26"]
-    y-axis "stars" 324 --> 331
-    line [325, 326, 327, 328, 330, 329, 328, 329, 330, 330]
+    title "ruslanmv/BOT-MMORPG-AI 星数(近 9 点)"
+    x-axis ["2026-11-28", "2026-11-30", "2026-12-04", "2026-12-10", "2026-12-14", "2026-12-15", "2026-12-19", "2026-12-21", "2026-12-27"]
+    y-axis "stars" 325 --> 332
+    line [326, 327, 328, 330, 329, 328, 329, 330, 331]
 ```
 
-2026-11-27 325 → 2026-12-26 330（+5）
+2026-11-28 326 → 2026-12-27 331（+5）
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-22 · 置信度 mid · 依据 README sha `6ddc4cde0e23` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-27 · 置信度 high · 依据 README sha `28ab33b6991b` · [字段定义](../../DATASET.md)*

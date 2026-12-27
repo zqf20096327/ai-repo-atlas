@@ -45,13 +45,13 @@
 
 ```mermaid
 xychart-beta
-    title "ENSTA-U2IS-AI/awesome-uncertainty-deeplearning 星数(近 4 点)"
-    x-axis ["2026-11-27", "2026-12-10", "2026-12-13", "2026-12-26"]
+    title "ENSTA-U2IS-AI/awesome-uncertainty-deeplearning 星数(近 5 点)"
+    x-axis ["2026-11-28", "2026-12-10", "2026-12-13", "2026-12-26", "2026-12-27"]
     y-axis "stars" 828 --> 833
-    line [829, 830, 831, 832]
+    line [829, 830, 831, 832, 832]
 ```
 
-2026-11-27 829 → 2026-12-26 832（+3）
+2026-11-28 829 → 2026-12-27 832（+3）
 
 
 ---

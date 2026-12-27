@@ -40,6 +40,18 @@
 > L3: MarkdownAPI turns readable public HTML into clean Markdown using Mozilla Readability and Turndown.
 > L7: 2. **Local MCP Server** (`npm run mcp`) — stdio MCP server exposing `convert_url_to_markdown` to Claude Code, Codex,
 
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "Myusername-isnotavailable/markdownapi 星数(近 2 点)"
+    x-axis ["2026-12-26", "2026-12-27"]
+    y-axis "stars" 10 --> 15
+    line [11, 14]
+```
+
+2026-12-26 11 → 2026-12-27 14（+3）
+
 
 ---
 *卡片 v1 · prompt 1.4 · 生成 2026-12-26 · 置信度 high · 依据 README sha `0f7c0373cf34` · [字段定义](../../DATASET.md)*

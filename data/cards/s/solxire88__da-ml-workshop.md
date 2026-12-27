@@ -41,6 +41,18 @@
 > L9: **The idea:** train the same XGBoost model twice, first on the crude data, then again after you have cleaned, explor
 > L124: Workshop by **Chementel Naoufel** for the **Alphabit Club**. Released under the MIT License.
 
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "solxire88/da-ml-workshop 星数(近 2 点)"
+    x-axis ["2026-12-26", "2026-12-27"]
+    y-axis "stars" 2 --> 4
+    line [3, 3]
+```
+
+2026-12-26 3 → 2026-12-27 3（+0）
+
 
 ---
 *卡片 v1 · prompt 1.4 · 生成 2026-12-26 · 置信度 high · 依据 README sha `10ca5fe72370` · [字段定义](../../DATASET.md)*

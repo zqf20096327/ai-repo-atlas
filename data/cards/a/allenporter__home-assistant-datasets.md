@@ -2,9 +2,9 @@
 
 ⭐ 291 · Jupyter Notebook · Apache-2.0 · 推送 2026-12-26 · [GitHub](https://github.com/allenporter/home-assistant-datasets) · [官网](https://allenporter.github.io/home-assistant-datasets) · 个人维护
 
-**面向 Home Assistant 的 AI 模型评测数据集集合**
+**面向 Home Assistant 场景的 AI 模型评测数据集集合**
 
-一套围绕 Home Assistant 场景评测 AI/LLM 模型的数据集与评测流程：用少量种子数据经 LLM 生成合成家庭数据，加载到 Home Assistant（Synthetic Home 格式）并驱动设备状态变化，配合对话 agent（OpenAI、Google、自定义组件等）收集模型输出，再以 pytest 运行评测或由人工标注打分，并可视化跟踪不同模型、prompt、工具、RAG 配置的效果变化。包含 assist/assist-mini/intents 语音动作数据集、自动化蓝图生成评测集和区域摘要人工评测集。面向智能助手开发者与模型评测人员。
+该项目提供一系列数据集，用于在 Home Assistant 语境下评测 AI 模型：先通过 LLM 从种子示例与提示词生成合成的家庭与设备数据，载入 Home Assistant 并驱动设备状态变化；再让集成的对话代理（不同模型）运行数据集生成工具调用与回复，随后与 ground truth 对比或由人工标注打分，并以排行榜跟踪不同模型、提示词、工具配置随时间的变化。数据生成基于 Jupyter notebooks，评测用 pytest 运行。
 
 ## 筛选速览
 
@@ -20,16 +20,16 @@
 
 ## 能力要点
 
-- 合成家庭数据生成（LLM + 种子数据 + prompt）
-- pytest + Synthetic Home + 任意对话 agent 的离线评测流程
-- 含 assist/assist-mini/intents/automations 等多个数据集目录
-- 人工标注（1-3 分）与 Doccano 流程支持
+- 包含 assist、assist-mini、questions、intents、automations 等多套数据集
+- 合成数据由少量种子示例与提示词经 LLM 生成并持久化
+- 支持模型输出与 ground truth 自动对比或人工标注评分
+- 提供 zero-shot blueprint/自动化生成的评测数据集
 
 ## 适用场景
 
-- 评测不同 LLM 在智能家居语音指令上的动作正确性
-- 测试模型生成自动化蓝图/蓝图代码的正确性
-- 跟踪模型、prompt、工具、RAG 改进对效果的影响
+- 在接入 Home Assistant 的对话代理上对比不同 LLM 的表现
+- 为语音 assist 动作挑战模型的边界用例做离线评测
+- 人工标注打分评估区域摘要任务的质量
 
 ## 场景标签
 
@@ -38,21 +38,20 @@
 ## 证据(README 行号)
 
 > L3: This package is a collection of datasets for evaluating AI Models in the context
-> L8: - Collect Model Outputs: Run the datasets with Home Assistant Conversation agents with different models (e.g. OpenAI
-> L9: - Evaluate Results: Evaluate the model outsputs with the groundtruth (e.g. is the action correct), or humans can ann
+> L9: - Evaluate Results: Evaluate the model outputs with the ground truth (e.g. is the action correct), or humans can ann
 
 ## 星数曲线
 
 ```mermaid
 xychart-beta
     title "allenporter/home-assistant-datasets 星数(近 6 点)"
-    x-axis ["2026-11-27", "2026-12-02", "2026-12-10", "2026-12-18", "2026-12-22", "2026-12-26"]
-    y-axis "stars" 284 --> 290
-    line [285, 286, 287, 288, 289, 289]
+    x-axis ["2026-11-28", "2026-12-02", "2026-12-10", "2026-12-18", "2026-12-22", "2026-12-27"]
+    y-axis "stars" 284 --> 292
+    line [285, 286, 287, 288, 289, 291]
 ```
 
-2026-11-27 285 → 2026-12-26 289（+4）
+2026-11-28 285 → 2026-12-27 291（+6）
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-10-22 · 置信度 high · 依据 README sha `25cb01457640` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-27 · 置信度 high · 依据 README sha `2228b802c32e` · [字段定义](../../DATASET.md)*

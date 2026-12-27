@@ -41,6 +41,18 @@
 > L20: - Multi-role research desk: macro, fundamentals, quant, risk
 > L23: - Exports a structured daily research note
 
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "bharinosha/vibe-trading 星数(近 2 点)"
+    x-axis ["2026-12-26", "2026-12-27"]
+    y-axis "stars" 156 --> 158
+    line [157, 157]
+```
+
+2026-12-26 157 → 2026-12-27 157（+0）
+
 
 ---
 *卡片 v1 · prompt 1.4 · 生成 2026-12-26 · 置信度 mid · 依据 README sha `d8caffed1aee` · [字段定义](../../DATASET.md)*

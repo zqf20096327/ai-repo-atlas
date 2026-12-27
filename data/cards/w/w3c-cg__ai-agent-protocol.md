@@ -44,12 +44,12 @@ W3C AI Agent Protocol Community Group 的工作仓库，托管两份核心文档
 ```mermaid
 xychart-beta
     title "w3c-cg/ai-agent-protocol 星数(近 3 点)"
-    x-axis ["2026-11-27", "2026-12-12", "2026-12-26"]
+    x-axis ["2026-11-28", "2026-12-12", "2026-12-27"]
     y-axis "stars" 78 --> 81
     line [79, 80, 80]
 ```
 
-2026-11-27 79 → 2026-12-26 80（+1）
+2026-11-28 79 → 2026-12-27 80（+1）
 
 
 ---

@@ -2,9 +2,9 @@
 
 ⭐ 226 · NOASSERTION · 推送 2026-12-25 · [GitHub](https://github.com/OpenCognit/OpenCognit) · [官网](https://opencognit.com) · 组织维护
 
-**多编码 agent 桌面编排器：同窗运行并核查各 CLI agent**
+**桌面应用集中管理并编排多个编码 agent CLI**
 
-桌面应用，把 Claude Code、Codex、Gemini、Kimi 等 CLI agent 放进真实 PTY 终端并排运行，由一个编排 agent 给其他 agent 分派编号任务与文件集，任务互不重叠；结果经测试检查后才能进入项目，shell 命令按用户规则做拦截/询问/警告的守门，提交前扫描密钥。附带按导入分组的代码图谱、任务板自动执行（独立 worktree）、本地 token 用量统计。使用用户已有的各 CLI 订阅，本地运行、无遥测。Linux/Windows 提供安装包，macOS Apple Silicon 为 beta。
+桌面应用，将 Claude Code、Codex、Gemini、Kimi 等 CLI agent 放入同一窗口并行运行：每个 CLI 使用真实 PTY 会话，支持一个 agent 作为编排者向其他 agent 分发编号任务与文件。任务看板含 autopilot，可在夜间按限定自动处理卡片，仅通过测试的结果进入项目。所有 agent 共享同一 harness（AGENTS.md、MCP 服务器、防护规则），并按 A-D 分级提示配置偏差。所有 shell 命令先按规则检查，提交前扫描密钥，本地运行、无遥测。前开源平台已停止，现为专有商业产品，legacy 分支保留 MIT 代码。
 
 ## 筛选速览
 
@@ -20,16 +20,16 @@
 
 ## 能力要点
 
-- 多 CLI agent 并排运行，一个编排 agent 分派任务与文件集
-- 执行前守门：shell 命令按规则拦截/询问/警告，提交前扫描密钥
-- 统一 harness：共享 AGENTS.md、MCP 服务器与 A–D 分级检查
-- 从本地日志汇总各 CLI 的 token 用量
+- 多 CLI agent 并行会话与编排者分发编号任务
+- 统一 harness：AGENTS.md、MCP 服务器与防护规则，A-D 分级
+- 命令拦截检查与提交前密钥扫描
+- 从本地日志统计各 CLI token 用量
 
 ## 适用场景
 
-- 在同一窗口管理多个编码 CLI agent 协作
-- 夜间让自动任务板在独立 worktree 中完成卡片任务
-- 统计各 agent CLI 的每日/每模型 token 消耗
+- 在同一界面同时运行并监督多个编码 agent
+- 夜间让 autopilot 自动完成看板任务并通过测试验收
+- 统一管理各 agent 的规则配置与 token 消耗
 
 ## 场景标签
 
@@ -45,14 +45,14 @@
 
 ```mermaid
 xychart-beta
-    title "OpenCognit/OpenCognit 星数(近 10 点)"
-    x-axis ["2026-11-30", "2026-12-13", "2026-12-15", "2026-12-16", "2026-12-19", "2026-12-21", "2026-12-22", "2026-12-24", "2026-12-25", "2026-12-26"]
+    title "OpenCognit/OpenCognit 星数(近 11 点)"
+    x-axis ["2026-11-30", "2026-12-13", "2026-12-15", "2026-12-16", "2026-12-19", "2026-12-21", "2026-12-22", "2026-12-24", "2026-12-25", "2026-12-26", "2026-12-27"]
     y-axis "stars" 0 --> 248
-    line [4, 160, 179, 178, 179, 178, 179, 203, 202, 226]
+    line [4, 160, 179, 178, 179, 178, 179, 203, 202, 226, 226]
 ```
 
-2026-11-30 4 → 2026-12-26 226（+222）
+2026-11-30 4 → 2026-12-27 226（+222）
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-26 · 置信度 mid · 依据 README sha `6aa9e4410c40` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-27 · 置信度 mid · 依据 README sha `825df5a74ab7` · [字段定义](../../DATASET.md)*

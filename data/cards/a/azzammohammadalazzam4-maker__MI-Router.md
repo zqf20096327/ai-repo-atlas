@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "azzammohammadalazzam4-maker/MI-Router 星数(近 2 点)"
-    x-axis ["2026-12-10", "2026-12-26"]
+    x-axis ["2026-12-10", "2026-12-27"]
     y-axis "stars" 5 --> 7
     line [6, 6]
 ```
 
-2026-12-10 6 → 2026-12-26 6（+0）
+2026-12-10 6 → 2026-12-27 6（+0）
 
 
 ---

@@ -40,6 +40,18 @@
 > L7:  Run single-file quantized .gguf LLMs via <code>io.github.ljcamargo:llamacpp-kotlin</code> (SmolLM2 135M Instruct &a
 > L74: - **Local GGUF Language Models (`io.github.ljcamargo:llamacpp-kotlin`):** Search Hugging Face directly inside the a
 
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "hackoilll000/TRB-FLOW 星数(近 2 点)"
+    x-axis ["2026-12-26", "2026-12-27"]
+    y-axis "stars" 4 --> 7
+    line [5, 6]
+```
+
+2026-12-26 5 → 2026-12-27 6（+1）
+
 
 ---
 *卡片 v1 · prompt 1.4 · 生成 2026-12-26 · 置信度 high · 依据 README sha `20f7c26ffa5f` · [字段定义](../../DATASET.md)*

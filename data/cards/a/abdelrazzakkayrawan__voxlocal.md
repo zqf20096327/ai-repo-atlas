@@ -41,6 +41,18 @@
 > L15: `voxlocal` solves the hard real-time audio layer in native Rust:
 > L19: - **Works with any local LLM server:** Native Ollama `/api/chat` (`think: false` for Qwen3/DeepSeek) **plus** auto-
 
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "abdelrazzakkayrawan/voxlocal 星数(近 2 点)"
+    x-axis ["2026-12-26", "2026-12-27"]
+    y-axis "stars" 6 --> 9
+    line [7, 8]
+```
+
+2026-12-26 7 → 2026-12-27 8（+1）
+
 
 ---
 *卡片 v1 · prompt 1.4 · 生成 2026-12-26 · 置信度 high · 依据 README sha `451018cf6913` · [字段定义](../../DATASET.md)*

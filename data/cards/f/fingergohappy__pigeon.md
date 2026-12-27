@@ -41,6 +41,18 @@
 > L15: - **Millisecond Thin CLI + Structured JSON**: Every command supports `--json` and semantic exit codes (e.g., exit c
 > L71: |`skills/pigeon/`|Standard Agent Skill (`SKILL.md`) for local Unix Socket CLI and remote HTTP JSON-RPC / `curl` wor
 
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "fingergohappy/pigeon 星数(近 2 点)"
+    x-axis ["2026-12-26", "2026-12-27"]
+    y-axis "stars" 3 --> 5
+    line [4, 4]
+```
+
+2026-12-26 4 → 2026-12-27 4（+0）
+
 
 ---
 *卡片 v1 · prompt 1.4 · 生成 2026-12-26 · 置信度 mid · 依据 README sha `c67b2fc60485` · [字段定义](../../DATASET.md)*

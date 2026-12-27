@@ -2,9 +2,9 @@
 
 ⭐ 257 · Python · AGPL-3.0 · 推送 2026-12-26 · [GitHub](https://github.com/jasoncheng7115/jt-doc-tools) · [官网](https://jasoncheng7115.github.io/jt-doc-tools/) · 个人维护 · 中文 README
 
-**自架开源的 PDF/Office 文件处理平台，55 个工具整合**
+**给企业与个人用的自托管 PDF/Office 文档处理平台**
 
-整合式 PDF / Office 文档处理平台，提供页面合并拆分、水印、转档、扫描拼合、去识别化、加密、发票与名片识别等 55 个工具。企业功能含 LDAP/AD 认证、SSO、RBAC、审计记录、SIEM 转送、REST API 与 MCP 接口（供 Claude Code 等调用非 LLM 工具）。部分 AI 功能为可选（LLM 摘要、OCR 校正、公文撰拟）。不上云、数据本地化，Linux/macOS/Windows 可单机或内网多人使用。AGPL v3。
+自托管的整合式 PDF/Office 文档处理平台，整合 55 个工具：合并/拆分、水印、用印、转档、去识别化、OCR、差异比对、逐句翻译、电子发票与名片处理等。提供本机/LDAP/AD 认证、SSO、RBAC、审计记录、REST API 与 MCP 接口（供 Claude Code 等调用）。部分工具标注需 OxOffice/LibreOffice 引擎；LLM 相关功能（摘要、公文撰拟、OCR 校正）为可选项，数据不上云、纯内网可运行。以一行脚本安装，支持 Linux/macOS/Windows。
 
 ## 筛选速览
 
@@ -20,20 +20,21 @@
 
 ## 能力要点
 
-- 55 个工具：合并/拆分/水印/转档/去识别化/加密/发票处理等
-- 企业功能：LDAP/AD 认证、SSO(OIDC+SAML)、RBAC、审计记录、SIEM 转送
+- 55 个文档处理工具整合于单一自托管平台
+- 企业功能：LDAP/AD 认证、SSO（OIDC/SAML）、RBAC、审计与 SIEM 转送
 - MCP 接口供 Claude Code/Codex/OpenCode 调用非 LLM 工具
-- 可选外部 GPU 识别服务器（DGX Spark/H100/4090）加速 OCR
+- OCR 双引擎（EasyOCR/Tesseract），支持外部 GPU 识别服务器部署
 
 ## 适用场景
 
-- 机关/企业内网自架统一文件处理平台
-- 公文撰拟、用印申请与审批流程管理
-- 扫描件 OCR 可搜索化与批量文件去识别化
+- 公司内部用印申请与审批流程的文档处理
+- 扫描件 OCR 后转为可搜索、可复制文本
+- 台湾电子发票 QR Code 批量解出并导出报帐表格
+- 内网环境自建多人使用的文档处理站点
 
 ## 场景标签
 
-`OCR` `文档解析` `工作流自动化` · 领域:效率与自动化
+`OCR` `文档解析` · 领域:知识与检索
 
 ## 证据(README 行号)
 
@@ -46,13 +47,13 @@
 ```mermaid
 xychart-beta
     title "jasoncheng7115/jt-doc-tools 星数(近 5 点)"
-    x-axis ["2026-11-27", "2026-12-03", "2026-12-17", "2026-12-24", "2026-12-26"]
-    y-axis "stars" 250 --> 256
-    line [251, 253, 254, 255, 255]
+    x-axis ["2026-11-28", "2026-12-03", "2026-12-17", "2026-12-24", "2026-12-27"]
+    y-axis "stars" 250 --> 258
+    line [251, 253, 254, 255, 257]
 ```
 
-2026-11-27 251 → 2026-12-26 255（+4）
+2026-11-28 251 → 2026-12-27 257（+6）
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-26 · 置信度 mid · 依据 README sha `1aad1903e841` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-27 · 置信度 low · 依据 README sha `fa4244eb8176` · [字段定义](../../DATASET.md)*

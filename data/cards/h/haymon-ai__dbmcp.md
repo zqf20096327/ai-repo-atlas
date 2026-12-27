@@ -46,12 +46,12 @@ dbmcp 是一个 MCP 服务器，连接 MySQL、MariaDB、PostgreSQL 和 SQLite�
 ```mermaid
 xychart-beta
     title "haymon-ai/dbmcp 星数(近 3 点)"
-    x-axis ["2026-11-27", "2026-12-09", "2026-12-26"]
+    x-axis ["2026-11-28", "2026-12-09", "2026-12-27"]
     y-axis "stars" 32 --> 35
     line [33, 34, 34]
 ```
 
-2026-11-27 33 → 2026-12-26 34（+1）
+2026-11-28 33 → 2026-12-27 34（+1）
 
 
 ---

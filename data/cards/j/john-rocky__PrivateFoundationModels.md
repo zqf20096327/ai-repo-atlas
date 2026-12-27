@@ -46,12 +46,12 @@ Swift 软件包，镜像 Apple FoundationModels API（LanguageModelSession、@Ge
 ```mermaid
 xychart-beta
     title "john-rocky/PrivateFoundationModels 星数(近 3 点)"
-    x-axis ["2026-11-27", "2026-12-24", "2026-12-26"]
+    x-axis ["2026-11-28", "2026-12-24", "2026-12-27"]
     y-axis "stars" 12 --> 15
     line [13, 14, 14]
 ```
 
-2026-11-27 13 → 2026-12-26 14（+1）
+2026-11-28 13 → 2026-12-27 14（+1）
 
 
 ---

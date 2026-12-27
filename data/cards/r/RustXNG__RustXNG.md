@@ -1,10 +1,10 @@
 # RustXNG/RustXNG
 
-⭐ 1,734 · Rust · AGPL-3.0 · 推送 2026-12-26 · [GitHub](https://github.com/RustXNG/RustXNG) · [官网](https://xng.sahen.site/) · 个人维护
+⭐ 1,734 · Rust · AGPL-3.0 · 推送 2026-12-26 · [GitHub](https://github.com/RustXNG/RustXNG) · [官网](https://xng.sahen.site/) · 组织维护
 
-**面向 AI agent 的自托管元搜索与网页抽取服务器**
+**给 AI agent 用的自托管元搜索与网页抓取服务器**
 
-用 Rust 实现的单二进制元搜索与网页抽取服务器，基于 SearXNG 的设计与引擎行为，提供 HTTP API、Web UI 与 MCP 接口。核心端点包括 /search（JSON/CSV/RSS/HTML）、/scrape（页面转 Markdown）、/crawl、/extract 与 /research（多阶段检索流式输出）。支持 standard/clean/full 三种源配置：standard 使用 41 个免 key 源，clean 仅用本地索引不发起外部搜索，full 启用可选 BYOK 源。需 API key 或外部索引不是必须项，fetch 校验非公网 IP 重定向并遵循 robots.txt。
+用 Rust 实现的元搜索与网页提取服务器，单个二进制提供 HTTP API、Web UI 与 MCP 传输。提供 /search（JSON/CSV/RSS/HTML 合并结果）、/scrape（Markdown/链接/记录提取）、/crawl、/extract、/research（SSE/NDJSON 流式多阶段检索）等端点，并暴露 search/read_page/scrape_page/research 四个 MCP 只读工具。默认 profile 使用 45 个免 key 来源，无需 API key 与外部索引；clean profile 仅本地索引。提供 Rust/Python/TypeScript SDK，含 token 预算、重定向校验与 robots.txt 遵循等安全限制。PDF 提取需 Poppler，JS 页面渲染需可选 Firefox。
 
 ## 筛选速览
 
@@ -20,38 +20,39 @@
 
 ## 能力要点
 
-- 单二进制集成 HTTP API、Web UI 与 MCP，无需 API key 或外部索引
-- 三档 profile：standard（41 个免 key 源）、clean（纯本地索引）、full（可选 BYOK 源）
-- MCP 暴露 search/read_page/scrape_page/research 四个只读工具，支持 token 预算控制
-- 提供 Python 与 TypeScript SDK，SearXNG 兼容
+- 单二进制提供 HTTP API、Web UI 与 MCP（Stdio 与 Streamable HTTP）
+- search/read_page/scrape_page/research 四个 MCP 只读工具，支持 token 预算控制
+- 默认无需 API key，standard/clean/full 三种来源 profile 可选
+- 抓取验证重定向目标、遵循 robots.txt，MCP 仅读取同会话搜索返回的 URL
 
 ## 适用场景
 
-- 为 AI agent 自托管提供搜索与网页内容 grounding
-- 在无外部 API key 的本地索引环境下执行检索
-- 通过 MCP 将搜索与页面读取接入 agent 工作流
+- 为本地运行的 AI agent 提供自托管的搜索与网页阅读工具
+- 给 RAG 流程抓取页面并提取 Markdown 正文
+- 在无外部搜索引擎依赖的环境用本地索引做检索
 
 ## 场景标签
 
-`RAG` `语义搜索` `网页抓取` · 领域:效率与自动化
+`网页抓取` · 领域:效率与自动化
 
 ## 证据(README 行号)
 
 > L3:  Self-hosted metasearch and web extraction server in Rust. HTTP API, web UI, and MCP in one binary.
 > L99: ## MCP
+> L119: The MCP `initialize` instructions start with the active profile and the search sources that can actually answer, f
 
 ## 星数曲线
 
 ```mermaid
 xychart-beta
-    title "RustXNG/RustXNG 星数(近 17 点)"
-    x-axis ["2026-11-16", "2026-11-18", "2026-11-19", "2026-11-20", "2026-11-21", "2026-11-22", "2026-12-16", "2026-12-17", "2026-12-18", "2026-12-19", "2026-12-20", "2026-12-21", "2026-12-22", "2026-12-23", "2026-12-24", "2026-12-25", "2026-12-26"]
-    y-axis "stars" 905 --> 1783
-    line [978, 982, 983, 988, 993, 996, 995, 999, 1011, 1029, 1127, 1461, 1548, 1622, 1651, 1691, 1710]
+    title "RustXNG/RustXNG 星数(近 18 点)"
+    x-axis ["2026-11-16", "2026-11-18", "2026-11-19", "2026-11-20", "2026-11-21", "2026-11-22", "2026-12-16", "2026-12-17", "2026-12-18", "2026-12-19", "2026-12-20", "2026-12-21", "2026-12-22", "2026-12-23", "2026-12-24", "2026-12-25", "2026-12-26", "2026-12-27"]
+    y-axis "stars" 903 --> 1809
+    line [978, 982, 983, 988, 993, 996, 995, 999, 1011, 1029, 1127, 1461, 1548, 1622, 1651, 1691, 1710, 1734]
 ```
 
-2026-11-16 978 → 2026-12-26 1,710（+732）
+2026-11-16 978 → 2026-12-27 1,734（+756）
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-26 · 置信度 high · 依据 README sha `60003dcfc6c9` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-27 · 置信度 high · 依据 README sha `6c4f4ccae11c` · [字段定义](../../DATASET.md)*

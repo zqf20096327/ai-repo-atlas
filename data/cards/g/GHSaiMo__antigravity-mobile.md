@@ -1,10 +1,10 @@
 # GHSaiMo/antigravity-mobile
 
-⭐ 320 · Go · MIT · 推送 2026-12-26 · [GitHub](https://github.com/GHSaiMo/antigravity-mobile) · [官网](https://multigravity.app) · 个人维护 · 中文 README
+⭐ 320 · Go · MIT · 推送 2026-12-26 · [GitHub](https://github.com/GHSaiMo/antigravity-mobile) · [官网](https://multigravity.app) · 组织维护
 
-**Google Antigravity AI Agent 的开源 iOS/Android 移动与远程伴侣**
+**Google Antigravity 的移动/手表端伴侣客户端，远程审阅与批准 agent 任务**
 
-为 Google Antigravity AI Agent 提供移动端与远程访问的伴侣应用：本机 Go 网关 `mgy` 通过本地 ConnectRPC 对接官方 Antigravity 运行时，经 mgy-e2ee-v1 端到端加密中继连接手机客户端，支持实时聊天、高风险命令审批、多 Agent 工作流展示、5h/周配额小组件与 Dynamic Island/锁屏一键批准。提供 App Store、Google Play、APK、PWA 多端安装，内置离线 Demo 模式；不充当 API 代理、不做账号池、不提取 OAuth token。
+Multigravity 是 Google Antigravity 的独立开源伴侣客户端，覆盖 iOS、Apple Watch、Android 与 Web/PWA。用户在离开桌面后可在手机上查看 agent 会话与代码 diff、通过锁屏 Live Activity、Dynamic Island 或手表批准高风险命令、查看 5 小时/每周配额小组件。通过本地运行的 Go 网关 mgy 连接主机，支持 LAN/Tailscale/IPv6/自建中继，中继会话端到端加密；手机端配对无需 Google 密码。分发包含 App Store、Google Play、直接 APK、TestFlight。
 
 ## 筛选速览
 
@@ -15,21 +15,22 @@
 | 部署形态 | `desktop` | 安装包/桌面程序 |
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |
-| 安装摩擦 | `medium` | 含编译或系统依赖之一 |
+| 安装摩擦 | `low` | 无编译、无系统依赖或容器化 |
 | 成熟度 | — | 结构信号不足 |
 
 ## 能力要点
 
-- 本地 Go 网关 mgy + 零知识 E2EE 中继，自托管远程控制
-- Dynamic Island、锁屏 Live Activity 一键 Allow/Deny 审批
-- 5h/每周配额小组件、20 周 token 热力图与多账号切换
-- 支持 iPhone Duo 折叠屏适配、Apple Watch 独立应用与 20 语言 UI
+- 锁屏 Live Activity、Dynamic Island、Apple Watch 交互式 Allow/Deny 批准
+- 本地 Go 网关 mgy，LAN/Tailscale/IPv6/自建中继连接，E2EE 加密
+- 5h/7d 配额小组件与多账号切换，20 周 token 热力图
+- PTY 终端、Git Commit/Push、并行子 agent 状态卡与 Mermaid 计划审阅
 
 ## 适用场景
 
-- 离开电脑时在手机上查看并批准 Agent 的高风险命令
-- 远程监控 Agent 的 5h/周配额消耗与多 Agent 并行进度
-- 在手表/锁屏上接收审批推送并远程回复提示词
+- 离开电脑时在手机上审阅并批准 agent 的命令与计划
+- 通过手表或锁屏快捷批准高风险命令
+- 随时查看 agent 配额消耗与 token 支出
+- 在外网通过自建中继安全连接家里主机
 
 ## 场景标签
 
@@ -37,21 +38,22 @@
 
 ## 证据(README 行号)
 
-> L7: > **The Full-Stack Mobile & Remote Companion for Google Antigravity AI Agent.**
-> L10: > 🔒 **Self-Hosted E2EE Remote Control · Zero OAuth Exposure**: The local Go gateway talks directly to the official 
+> L7: **Keep working with Antigravity when you step away from your desk.**
+> L9: Multigravity is an independent, MIT-licensed companion for Google Antigravity. Review changes on your phone, approve
+> L21: **2.** Choose one installer. Run `mgy` in the foreground and leave it running. If the service is already running, s
 
 ## 星数曲线
 
 ```mermaid
 xychart-beta
     title "GHSaiMo/antigravity-mobile 星数(近 27 点)"
-    x-axis ["2026-11-27", "2026-11-28", "2026-11-29", "2026-11-30", "2026-12-02", "2026-12-03", "2026-12-04", "2026-12-05", "2026-12-06", "2026-12-07", "2026-12-09", "2026-12-10", "2026-12-12", "2026-12-13", "2026-12-14", "2026-12-15", "2026-12-16", "2026-12-17", "2026-12-18", "2026-12-19", "2026-12-20", "2026-12-21", "2026-12-22", "2026-12-23", "2026-12-24", "2026-12-25", "2026-12-26"]
-    y-axis "stars" 13 --> 343
-    line [40, 47, 53, 55, 59, 73, 85, 96, 107, 119, 154, 182, 197, 204, 213, 224, 232, 243, 256, 261, 269, 275, 283, 298, 304, 310, 316]
+    x-axis ["2026-11-28", "2026-11-29", "2026-11-30", "2026-12-02", "2026-12-03", "2026-12-04", "2026-12-05", "2026-12-06", "2026-12-07", "2026-12-09", "2026-12-10", "2026-12-12", "2026-12-13", "2026-12-14", "2026-12-15", "2026-12-16", "2026-12-17", "2026-12-18", "2026-12-19", "2026-12-20", "2026-12-21", "2026-12-22", "2026-12-23", "2026-12-24", "2026-12-25", "2026-12-26", "2026-12-27"]
+    y-axis "stars" 20 --> 347
+    line [47, 53, 55, 59, 73, 85, 96, 107, 119, 154, 182, 197, 204, 213, 224, 232, 243, 256, 261, 269, 275, 283, 298, 304, 310, 316, 320]
 ```
 
-2026-11-27 40 → 2026-12-26 316（+276）
+2026-11-28 47 → 2026-12-27 320（+273）
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-26 · 置信度 high · 依据 README sha `2a91f85f354f` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-27 · 置信度 mid · 依据 README sha `1ac3942d0314` · [字段定义](../../DATASET.md)*

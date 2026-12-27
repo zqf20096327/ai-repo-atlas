@@ -40,6 +40,18 @@ Swift/SwiftUI 实现的 iOS 应用：因官方 Gadget SDK 无 iOS 版，作者�
 > L9: するプロジェクトです。大きなボタンを押して話しかけると、自分の Muse が
 > L19:  Muse に届き、回答がテキスト表示され、声でも読み上げられます
 
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "wtnbgo/muse-gadget-ios 星数(近 2 点)"
+    x-axis ["2026-12-26", "2026-12-27"]
+    y-axis "stars" 2 --> 4
+    line [3, 3]
+```
+
+2026-12-26 3 → 2026-12-27 3（+0）
+
 
 ---
 *卡片 v1 · prompt 1.4 · 生成 2026-12-26 · 置信度 high · 依据 README sha `8c5708dac41a` · [字段定义](../../DATASET.md)*

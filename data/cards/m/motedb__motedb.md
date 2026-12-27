@@ -2,9 +2,9 @@
 
 ⭐ 52 · Rust · MIT · 推送 2026-12-26 · [GitHub](https://github.com/motedb/motedb) · [官网](https://motedb.github.io) · 组织维护
 
-**面向具身智能与机器人的嵌入式多模态 SQL 数据库**
+**面向具身智能与机器人的嵌入式多模态数据库**
 
-Rust 编写的嵌入式列式存储数据库，单库内提供 ACID 事务、向量检索（DiskANN）、全文检索（BM25 倒排索引）、空间索引（3D 八叉树）与时序能力。提供 RRF 混合检索、ASOF JOIN、episode 建模、数据集快照与 MCAP 机器人数据导入。支持边缘精简构建与多种内存/磁盘预设。提供 Rust、Python、Node.js、Go 多语言绑定；pre-1.0 阶段，SQL 面与 FFI 仍在演进。
+以单个嵌入式库形式提供的 Rust 列式存储引擎，带 ACID 事务、MVCC 快照隔离与 WAL 崩溃恢复，在 SQL 表面同时提供向量检索（DiskANN）、BM25 全文检索、3D 空间索引与时序能力，并支持 RRF 混合检索、ASOF JOIN、episode 轨迹模型与数据集快照。提供 Rust/Python/Node/Go 多语言 SDK 与 MCAP 机器人数据导入 CLI。当前处于 pre-1.0：存储引擎与 Rust API 稳定，SQL 表面与多语言 FFI 仍在演进。
 
 ## 筛选速览
 
@@ -20,17 +20,17 @@ Rust 编写的嵌入式列式存储数据库，单库内提供 ACID 事务、向
 
 ## 能力要点
 
-- 单嵌入式库内含向量/全文/空间/时序四类索引与 ACID 事务
-- RRF 一条 SQL 融合 BM25 与向量检索
-- MCAP 机器人录制数据一键导入，按 topic 建表并支持 Python 解码钩子
-- Rust/Python/Node.js/Go 多语言 SDK，支持无守护进程嵌入
+- 单一嵌入式库内提供向量、全文、空间、时序多模态索引
+- RRF 一条 SQL 完成 BM25⊕向量混合检索
+- MCAP 机器人录数据一键导入为按 topic 分表并支持去重续传
+- Rust/Python/Node/Go 四语言绑定，含 arm64/边缘目标 CI
 
 ## 适用场景
 
-- 为机器人项目本地存储和检索多模态传感器数据
-- 导入 MCAP 录制后对轨迹与关节状态做 SQL 查询
-- 边缘设备上的低内存嵌入式数据管理
-- 向量+关键词混合搜索
+- 为机器人数据记录与检索建立本地嵌入式存储
+- 在边缘设备上运行低内存的多模态数据查询
+- 对抓取失败等日志做向量与全文混合检索
+- 将传感器帧与关节状态按时间戳对齐分析
 
 ## 场景标签
 
@@ -39,20 +39,20 @@ Rust 编写的嵌入式列式存储数据库，单库内提供 ACID 事务、向
 ## 证据(README 行号)
 
 > L3: **AI-native embedded multimodal database for embodied intelligence.**
-> L204: |Vector|DiskANN (Vamana graph)|`ORDER BY col <-> query LIMIT k`|
+> L4: Columnar storage engine with ACID transactions, vector search, full-text search, and spatial indexing — in a single 
 
 ## 星数曲线
 
 ```mermaid
 xychart-beta
     title "motedb/motedb 星数(近 2 点)"
-    x-axis ["2026-11-27", "2026-12-26"]
+    x-axis ["2026-11-28", "2026-12-27"]
     y-axis "stars" 51 --> 53
     line [52, 52]
 ```
 
-2026-11-27 52 → 2026-12-26 52（+0）
+2026-11-28 52 → 2026-12-27 52（+0）
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-19 · 置信度 high · 依据 README sha `a1d42101ed11` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-27 · 置信度 high · 依据 README sha `a0c1edc28bfb` · [字段定义](../../DATASET.md)*

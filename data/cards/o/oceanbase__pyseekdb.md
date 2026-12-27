@@ -45,13 +45,13 @@ pyseekdb 是面向 seekdb 与 OceanBase AI 搜索的 Python SDK，支持嵌入�
 
 ```mermaid
 xychart-beta
-    title "oceanbase/pyseekdb 星数(近 4 点)"
-    x-axis ["2026-11-27", "2026-12-14", "2026-12-20", "2026-12-26"]
+    title "oceanbase/pyseekdb 星数(近 5 点)"
+    x-axis ["2026-11-28", "2026-12-14", "2026-12-20", "2026-12-26", "2026-12-27"]
     y-axis "stars" 60 --> 64
-    line [61, 62, 63, 62]
+    line [61, 62, 63, 62, 62]
 ```
 
-2026-11-27 61 → 2026-12-26 62（+1）
+2026-11-28 61 → 2026-12-27 62（+1）
 
 
 ---

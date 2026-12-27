@@ -42,6 +42,18 @@
 > L27: - **One-Click Engine Setup:** Managed installation and health verification of ostris/ai-toolkit inside its own isol
 > L35: - **Real-Time Telemetry:** Live monitoring for GPU (VRAM usage, compute utilization, temperature, power), CPU, RAM,
 
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "lora-studio/lora-studio 星数(近 2 点)"
+    x-axis ["2026-12-26", "2026-12-27"]
+    y-axis "stars" 4 --> 6
+    line [5, 5]
+```
+
+2026-12-26 5 → 2026-12-27 5（+0）
+
 
 ---
 *卡片 v1 · prompt 1.4 · 生成 2026-12-26 · 置信度 mid · 依据 README sha `434f9feaa472` · [字段定义](../../DATASET.md)*

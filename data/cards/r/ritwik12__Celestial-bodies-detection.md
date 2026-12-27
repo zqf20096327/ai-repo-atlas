@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "ritwik12/Celestial-bodies-detection 星数(近 2 点)"
-    x-axis ["2026-11-27", "2026-12-26"]
+    x-axis ["2026-11-28", "2026-12-27"]
     y-axis "stars" 83 --> 85
     line [84, 84]
 ```
 
-2026-11-27 84 → 2026-12-26 84（+0）
+2026-11-28 84 → 2026-12-27 84（+0）
 
 
 ---

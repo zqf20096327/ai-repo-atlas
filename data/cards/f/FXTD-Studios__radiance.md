@@ -2,15 +2,15 @@
 
 ⭐ 266 · Python · Apache-2.0 · 推送 2026-12-26 · [GitHub](https://github.com/FXTD-Studios/radiance) · [官网](https://www.fxtdstudios.com) · 组织维护
 
-**给 ComfyUI 加 HDR/色彩管理与 VFX 审片交付能力的节点套件**
+**为 ComfyUI 提供 HDR 生成、调色与交付的节点套件**
 
-面向使用 ComfyUI 的影像工作流：在 ComfyUI 内以 32-bit 精度生成、做 ACES 2.0 HDR 转换（含 SDR→HDR 的学习模型路线与无模型解析路线）、在专用 Viewer 中查看/对比/QC，并输出 EXR、HDR10/HDR10+、ProRes 母版对接 Nuke 与 DaVinci Resolve。含 40 个工作流模板（部分本地 GPU 运行，部分走 ComfyUI API 节点）、121 个节点。依赖 ComfyUI 本体；ffmpeg、OpenColorIO 2.5+ 为特定功能所需。
+一套 ComfyUI 自定义节点，把 HDR 与色彩科学流程接入 ComfyUI：用 FLUX、Qwen-Image、Wan、LTX 等模型生成图像，用 RUDRA 模型或解析路径将 SDR 转 HDR，在内置 Viewer 中查看、对比与质检，并输出 32-bit EXR、HDR10 与 ProRes 母版到 Nuke 和 DaVinci Resolve。安装依赖 ComfyUI 与 ComfyUI Manager；40 个工作流中部分依赖本地 GPU，部分走 ComfyUI API 节点。
 
 ## 筛选速览
 
 | 维度 | 判定 | 备注 |
 |---|---|---|
-| AI 角色 | `ai-enhanced` | 去掉 AI 部分产品仍成立 |
+| AI 角色 | `ai-native` | 本体是模型或模型工具 |
 | 许可风险 | `permissive` | Apache-2.0 |
 | 部署形态 | `desktop` | 安装包/桌面程序 |
 | 模型依赖 | — | README 未给出锁定关系 |
@@ -20,16 +20,16 @@
 
 ## 能力要点
 
-- SDR→HDR 双路线：RUDRA 学习模型（ACES 2）与无模型解析法（无需 GPU）
-- 内置 Viewer：查看/对比/检查/调色、示波器与 Deliver Master 渲染队列
-- 一键交付 EXR、HDR10/HDR10+ 与 ProRes 母版到 Nuke 和 Resolve
-- 自动模型下载带固定版本与哈希校验，可用环境变量关闭
+- SDR→HDR 双路径：RUDRA 学习型 ACES 2 模型或无模型解析路线
+- 内置 Viewer 提供查看、对比、检查与调色等 Pro tools
+- 支持交付 EXR、HDR10/HDR10+、ProRes 母版到 Nuke 与 Resolve
+- 121 个节点，附带 40 个现成工作流
 
 ## 适用场景
 
-- 在 ComfyUI 里生成 HDR 图像并输出 32-bit EXR 母版
-- 把 SDR 照片或视频转成 ACES 2.0 HDR
-- 调色、审片并在 Nuke/Resolve 间交付
+- 把 ComfyUI 生成的图像转成 HDR 母版供后期使用
+- 将 SDR 照片或视频重制为 ACES 2.0 HDR
+- 在 ComfyUI 内完成调色与画面质检
 
 ## 场景标签
 
@@ -37,21 +37,22 @@
 
 ## 证据(README 行号)
 
+> L5: Generate in HDR, grade and review like a finishing suite, and deliver masters to Nuke and DaVinci Resolve, without l
 > L20: Radiance adds HDR to ComfyUI: **generate** with FLUX 3 Klein, Qwen-Image, Wan and LTX, **turn SDR into HDR** with R
-> L3: ### HDR, colour and VFX review for ComfyUI
+> L103: **See all 40 workflows →** 15 run on your own GPU; 25 generate with a ComfyUI API node (Nano Banana, Seedance, Veo
 
 ## 星数曲线
 
 ```mermaid
 xychart-beta
     title "FXTD-Studios/radiance 星数(近 7 点)"
-    x-axis ["2026-11-27", "2026-12-04", "2026-12-09", "2026-12-16", "2026-12-19", "2026-12-22", "2026-12-26"]
+    x-axis ["2026-11-28", "2026-12-04", "2026-12-09", "2026-12-16", "2026-12-19", "2026-12-22", "2026-12-27"]
     y-axis "stars" 261 --> 267
     line [262, 264, 265, 264, 265, 266, 266]
 ```
 
-2026-11-27 262 → 2026-12-26 266（+4）
+2026-11-28 262 → 2026-12-27 266（+4）
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-11-26 · 置信度 high · 依据 README sha `ca083b9111af` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-27 · 置信度 high · 依据 README sha `4e2bf3a2d66b` · [字段定义](../../DATASET.md)*

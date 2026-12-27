@@ -38,6 +38,18 @@
 > L5: An MCP server for controlling a Flipper Zero from AI agents.
 > L16: By default the server looks for `/dev/ttyACM0`. On Linux the Flipper is usually a
 
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "mattyspangler/AgentFlipper 星数(近 2 点)"
+    x-axis ["2026-12-26", "2026-12-27"]
+    y-axis "stars" 57 --> 60
+    line [58, 59]
+```
+
+2026-12-26 58 → 2026-12-27 59（+1）
+
 
 ---
 *卡片 v1 · prompt 1.4 · 生成 2026-12-26 · 置信度 high · 依据 README sha `23a165f95821` · [字段定义](../../DATASET.md)*

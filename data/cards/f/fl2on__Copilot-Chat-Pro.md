@@ -41,6 +41,18 @@
 > L10: > Independent project. It is not made, sponsored or approved by Microsoft. Bing and Copilot are Microsoft's tradema
 > L18: - 🔍 Support for Bing Chat and Copilot. Amplify your workflow with intelligent search and collaborative coding.
 
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "fl2on/Copilot-Chat-Pro 星数(近 2 点)"
+    x-axis ["2026-12-26", "2026-12-27"]
+    y-axis "stars" 37 --> 39
+    line [38, 38]
+```
+
+2026-12-26 38 → 2026-12-27 38（+0）
+
 
 ---
 *卡片 v1 · prompt 1.4 · 生成 2026-12-26 · 置信度 high · 依据 README sha `1deef54daada` · [字段定义](../../DATASET.md)*

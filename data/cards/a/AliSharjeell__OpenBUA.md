@@ -2,9 +2,9 @@
 
 ⭐ 68 · TypeScript · 推送 2026-12-25 · [GitHub](https://github.com/AliSharjeell/OpenBUA) · [官网](www.openbua.com) · 个人维护
 
-**本地运行于已登录浏览器的自主 AI 浏览器代理 Chrome 扩展**
+**开源浏览器 AI Agent Chrome 扩展：用已有登录态自动执行网页任务**
 
-以 Chrome 扩展（Manifest V3）形式运行的开源自主浏览器代理：在用户已登录的浏览器会话内执行网页研究、结构化表格汇总、表单填写、邮件草拟发送与多平台社媒发帖。核心机制包括 DOM 实时感知与多步导航、合成事件表单填充、增量流式的 Live Research Preview、自学习记忆系统（Global/Tab 两级）与人机协作的 CAPTCHA 处理。模型接入采用 BYOK/BYOS：直接 API 字段或经 CLI 订阅（ChatGPT via Codex、Claude Code 等）。安装需 npm 构建后以 Load unpacked 加载。
+OpenBUA 是以 Chrome 扩展（Manifest V3）形式构建的自主 AI 浏览器 Agent，直接运行在用户已登录的浏览器会话中，复用现有 cookies 与凭据，无需云端无头容器或远程服务器。支持自主网页研究与结构化表格输出、增量流式预览、表单自动填充、跨社媒发帖、网页邮件撰写发送、多标签页协调、人工处理验证码，以及全局/标签页两级自学习记忆系统。模型接入采用 BYOK 或复用订阅 CLI（ChatGPT via Codex、Claude Code、Cursor 等）。通过 npm ci + npm run build 构建，并以 Load unpacked 方式加载。
 
 ## 筛选速览
 
@@ -20,17 +20,17 @@
 
 ## 能力要点
 
-- 在已登录浏览器会话内执行自主工作流，数据不离开本机
-- 录制工作流生成示例（上限 120 步）供对话复用
-- 自学习记忆：Global/Tab 两级，建议记忆可审核
-- HITL 验证码处理：检测 Cloudflare Turnstile/reCAPTCHA/hCaptcha 等并暂停待人工解决
+- 以 Manifest V3 Chrome 扩展形式在用户已登录浏览器内本地运行
+- 自主网页研究与增量流式 Live Research Preview 表格输出
+- 自学习记忆系统（Global/Tab 两级记忆 + 建议记忆审核界面）
+- HITL 验证码处理：检测 Cloudflare Turnstile/reCAPTCHA/hCaptcha 并由用户手动解决后续跑
 
 ## 适用场景
 
-- 在 LinkedIn 等平台跨页搜索并汇总结构化候选人表格
-- 用已登录 Gmail 自动草拟并批量发送外联邮件
-- 对 Greenhouse/Workday 等招聘门户自动填写申请表单
-- 一条指令向多个社媒平台发布媒体与文案
+- 在 LinkedIn 等平台自主搜索并汇总结构化候选人表格
+- 用已登录的 Gmail/Outlook 会话直接撰写并发送邮件
+- 自动填充求职网站（Greenhouse/Lever/Workday）的申请表单
+- 通过 WhatsApp 发送任务指令远程驱动浏览器自动化
 
 ## 场景标签
 
@@ -39,20 +39,20 @@
 ## 证据(README 行号)
 
 > L9: **OpenBUA** (Open Browser Use Agent) is an open-source, autonomous AI browser agent built as a Chrome Extension (Man
-> L11: Built with **`@earendil-works/pi-agent-core`** and **`@earendil-works/pi-ai`**, OpenBUA equips AI models with real-
+> L56: Because OpenBUA runs directly in your existing browser, it executes end-to-end autonomous workflows without login b
 
 ## 星数曲线
 
 ```mermaid
 xychart-beta
-    title "AliSharjeell/OpenBUA 星数(近 9 点)"
-    x-axis ["2026-11-27", "2026-11-29", "2026-11-30", "2026-12-02", "2026-12-05", "2026-12-06", "2026-12-07", "2026-12-16", "2026-12-26"]
+    title "AliSharjeell/OpenBUA 星数(近 10 点)"
+    x-axis ["2026-11-28", "2026-11-29", "2026-11-30", "2026-12-02", "2026-12-05", "2026-12-06", "2026-12-07", "2026-12-16", "2026-12-26", "2026-12-27"]
     y-axis "stars" 60 --> 70
-    line [61, 62, 63, 64, 65, 66, 67, 69, 68]
+    line [61, 62, 63, 64, 65, 66, 67, 69, 68, 68]
 ```
 
-2026-11-27 61 → 2026-12-26 68（+7）
+2026-11-28 61 → 2026-12-27 68（+7）
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-21 · 置信度 high · 依据 README sha `13156951d719` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-27 · 置信度 high · 依据 README sha `1e551aef6e4d` · [字段定义](../../DATASET.md)*

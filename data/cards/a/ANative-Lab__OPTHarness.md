@@ -46,13 +46,13 @@
 
 ```mermaid
 xychart-beta
-    title "ANative-Lab/OPTHarness 星数(近 2 点)"
-    x-axis ["2026-12-25", "2026-12-26"]
-    y-axis "stars" 15 --> 22
-    line [16, 21]
+    title "ANative-Lab/OPTHarness 星数(近 3 点)"
+    x-axis ["2026-12-25", "2026-12-26", "2026-12-27"]
+    y-axis "stars" 15 --> 28
+    line [16, 21, 27]
 ```
 
-2026-12-25 16 → 2026-12-26 21（+5）
+2026-12-25 16 → 2026-12-27 27（+11）
 
 
 ---

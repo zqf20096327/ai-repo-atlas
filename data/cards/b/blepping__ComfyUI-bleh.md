@@ -44,13 +44,13 @@
 
 ```mermaid
 xychart-beta
-    title "blepping/ComfyUI-bleh 星数(近 3 点)"
-    x-axis ["2026-11-27", "2026-11-28", "2026-12-26"]
-    y-axis "stars" 155 --> 158
-    line [156, 157, 157]
+    title "blepping/ComfyUI-bleh 星数(近 2 点)"
+    x-axis ["2026-11-28", "2026-12-27"]
+    y-axis "stars" 156 --> 158
+    line [157, 157]
 ```
 
-2026-11-27 156 → 2026-12-26 157（+1）
+2026-11-28 157 → 2026-12-27 157（+0）
 
 
 ---

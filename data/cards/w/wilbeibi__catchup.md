@@ -2,9 +2,9 @@
 
 ⭐ 93 · Go · MIT · 推送 2026-12-26 · [GitHub](https://github.com/wilbeibi/catchup) · [官网](https://catchup.pages.dev/) · 个人维护
 
-**本地 CLI：在多个 coding agent 间移交并恢复会话**
+**本地 CLI：在多个编码 Agent 间交接并恢复会话上下文**
 
-CatchUp 是一个本地优先的命令行工具，解决在多个 AI coding agent 之间继续同一任务的问题：读取本地会话记录转为 Markdown，通过 catchup fork 在同款或另一款 agent 中恢复工作，无需重新描述任务。支持会话关键字搜索、配额耗尽前的移交、只读导出等；同 agent fork 保留原生会话状态，跨 agent fork 仅以转录播种新会话。MIT 协议，无账号、无托管服务。Windows 提供二进制，macOS 走 Homebrew。
+catchup 是一个 local-first 的命令行工具，将编码 Agent（如 Claude Code、Codex、Cursor、Cline 等）的本地会话读取为 Markdown，并通过 fork 命令在同一或不同 Agent 中恢复工作，避免重新描述任务背景。支持按关键词跨项目、跨 Agent 搜索历史会话，可读取 IDE 桌面数据库与 Devin 网页会话（经 API key）。MIT 许可、无账号、无托管服务；以 Homebrew 与 Windows 二进制分发。限制包括单 Agent 操作、不合并历史、部分 Agent 无法作为 --into 目标启动。
 
 ## 筛选速览
 
@@ -20,21 +20,21 @@ CatchUp 是一个本地优先的命令行工具，解决在多个 AI coding agen
 
 ## 能力要点
 
-- catchup fork --into 在跨 agent 时以转录播种新会话
-- 按关键字跨项目、跨 agent 搜索并按 ID 打开会话
-- Devin web 会话经 API key 导入，密钥仅发送至其 API 且不存储
-- 同 agent fork 走原生 resume 路径以保留真实会话状态
+- 跨 Agent 会话交接：catchup fork --into 将会话种子到另一 Agent
+- 按关键词跨项目、跨 Agent 搜索并列出会话及 fork 关系
+- 读取 Cursor IDE 桌面库与 Devin 网页会话（v3beta1 端点）
+- Homebrew 与 Windows 二进制分发，MIT 许可，无托管服务
 
 ## 适用场景
 
-- Claude Code 用量达到限额时一条命令把会话交给 Codex 继续
-- 中途切换工具时避免向新 agent 重新解释任务
-- 按关键字找回并继续较早的会话
-- 留存任务过程的干净 Markdown 记录
+- Claude Code 达到用量上限后把会话交接给 Codex 继续
+- 中途换工具时恢复之前的任务上下文
+- 按关键词找回并重新打开旧的编码会话
+- 为发生过 compaction 的会话读取裁剪后的上下文
 
 ## 场景标签
 
- · 领域:开发者工具/AI coding agent 工作流
+`编码 Agent` · 领域:编码与开发
 
 ## 证据(README 行号)
 
@@ -47,13 +47,13 @@ CatchUp 是一个本地优先的命令行工具，解决在多个 AI coding agen
 ```mermaid
 xychart-beta
     title "wilbeibi/catchup 星数(近 6 点)"
-    x-axis ["2026-11-27", "2026-12-05", "2026-12-06", "2026-12-09", "2026-12-24", "2026-12-26"]
-    y-axis "stars" 84 --> 93
-    line [85, 86, 87, 88, 92, 92]
+    x-axis ["2026-11-28", "2026-12-05", "2026-12-06", "2026-12-09", "2026-12-24", "2026-12-27"]
+    y-axis "stars" 84 --> 94
+    line [85, 86, 87, 88, 92, 93]
 ```
 
-2026-11-27 85 → 2026-12-26 92（+7）
+2026-11-28 85 → 2026-12-27 93（+8）
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-25 · 置信度 high · 依据 README sha `c401c4fea4a7` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-27 · 置信度 high · 依据 README sha `318d241ff4ad` · [字段定义](../../DATASET.md)*

@@ -44,13 +44,13 @@
 
 ```mermaid
 xychart-beta
-    title "EricFeng9/whoami 星数(近 2 点)"
-    x-axis ["2026-12-16", "2026-12-26"]
-    y-axis "stars" 3 --> 6
-    line [4, 5]
+    title "EricFeng9/whoami 星数(近 3 点)"
+    x-axis ["2026-12-16", "2026-12-26", "2026-12-27"]
+    y-axis "stars" 3 --> 14
+    line [4, 5, 13]
 ```
 
-2026-12-16 4 → 2026-12-26 5（+1）
+2026-12-16 4 → 2026-12-27 13（+9）
 
 
 ---

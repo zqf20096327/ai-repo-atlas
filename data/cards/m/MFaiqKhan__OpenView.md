@@ -45,13 +45,13 @@
 
 ```mermaid
 xychart-beta
-    title "MFaiqKhan/OpenView 星数(近 2 点)"
-    x-axis ["2026-12-21", "2026-12-26"]
+    title "MFaiqKhan/OpenView 星数(近 3 点)"
+    x-axis ["2026-12-21", "2026-12-26", "2026-12-27"]
     y-axis "stars" 2 --> 5
-    line [3, 4]
+    line [3, 4, 3]
 ```
 
-2026-12-21 3 → 2026-12-26 4（+1）
+2026-12-21 3 → 2026-12-27 3（+0）
 
 
 ---

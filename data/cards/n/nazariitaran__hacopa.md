@@ -42,6 +42,18 @@ hacopa 是一个终端 TUI 项目追踪工作区，把工单看板、里程碑�
 > L7: Agents update tickets, docs, and plans through a structured CLI while you read, review, and steer in a keyboard-firs
 > L26: - **Oversee the work, not the agents.** hacopa is not an agent orchestrator. It does not spawn or schedule runtimes
 
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "nazariitaran/hacopa 星数(近 2 点)"
+    x-axis ["2026-12-26", "2026-12-27"]
+    y-axis "stars" 21 --> 23
+    line [22, 22]
+```
+
+2026-12-26 22 → 2026-12-27 22（+0）
+
 
 ---
 *卡片 v1 · prompt 1.4 · 生成 2026-12-26 · 置信度 high · 依据 README sha `59c5ce010862` · [字段定义](../../DATASET.md)*

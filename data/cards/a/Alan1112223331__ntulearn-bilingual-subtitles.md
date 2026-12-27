@@ -45,13 +45,13 @@
 
 ```mermaid
 xychart-beta
-    title "Alan1112223331/ntulearn-bilingual-subtitles 星数(近 3 点)"
-    x-axis ["2026-11-27", "2026-11-28", "2026-12-26"]
-    y-axis "stars" 8 --> 11
-    line [9, 10, 10]
+    title "Alan1112223331/ntulearn-bilingual-subtitles 星数(近 2 点)"
+    x-axis ["2026-11-28", "2026-12-27"]
+    y-axis "stars" 9 --> 11
+    line [10, 10]
 ```
 
-2026-11-27 9 → 2026-12-26 10（+1）
+2026-11-28 10 → 2026-12-27 10（+0）
 
 
 ---

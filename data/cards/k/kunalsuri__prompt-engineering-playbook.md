@@ -42,6 +42,18 @@
 > L16: - **For:** developers, contributors, educators, and researchers who want practical prompt-engineering curriculum an
 > L58: A seven-module curriculum that takes you from first principles through advanced techniques like RAG, adversarial ro
 
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "kunalsuri/prompt-engineering-playbook 星数(近 2 点)"
+    x-axis ["2026-12-26", "2026-12-27"]
+    y-axis "stars" 9 --> 11
+    line [10, 10]
+```
+
+2026-12-26 10 → 2026-12-27 10（+0）
+
 
 ---
 *卡片 v1 · prompt 1.4 · 生成 2026-12-26 · 置信度 mid · 依据 README sha `be49785e6ef2` · [字段定义](../../DATASET.md)*

@@ -42,6 +42,18 @@
 > L56: |**PDF-Based Dataset Construction**|Parses ISMP drug confusion alert PDFs via `pdfplumber` to extract labeled posit
 > L62: |**Multi-Signal Decision Engine**|Aggregates base ML score, ISMP-known-pair boost, context mismatch penalty, and ST
 
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "SAPTARSHI-coder/lasa-drug-error-detection 星数(近 2 点)"
+    x-axis ["2026-12-26", "2026-12-27"]
+    y-axis "stars" 9 --> 11
+    line [10, 10]
+```
+
+2026-12-26 10 → 2026-12-27 10（+0）
+
 
 ---
 *卡片 v1 · prompt 1.4 · 生成 2026-12-26 · 置信度 mid · 依据 README sha `1d5220a09dc4` · [字段定义](../../DATASET.md)*

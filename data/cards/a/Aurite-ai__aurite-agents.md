@@ -46,12 +46,12 @@ Aurite Agents 是一个 Python 框架，用于构建、测试和运行 AI agent�
 ```mermaid
 xychart-beta
     title "Aurite-ai/aurite-agents 星数(近 2 点)"
-    x-axis ["2026-11-27", "2026-12-26"]
+    x-axis ["2026-11-28", "2026-12-27"]
     y-axis "stars" 17 --> 19
     line [18, 18]
 ```
 
-2026-11-27 18 → 2026-12-26 18（+0）
+2026-11-28 18 → 2026-12-27 18（+0）
 
 
 ---

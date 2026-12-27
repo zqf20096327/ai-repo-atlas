@@ -46,12 +46,12 @@ Parsentry 是一个安全扫描工具，将声明（promises）转成可验证�
 ```mermaid
 xychart-beta
     title "HikaruEgashira/parsentry 星数(近 2 点)"
-    x-axis ["2026-11-27", "2026-12-26"]
+    x-axis ["2026-11-28", "2026-12-27"]
     y-axis "stars" 48 --> 50
     line [49, 49]
 ```
 
-2026-11-27 49 → 2026-12-26 49（+0）
+2026-11-28 49 → 2026-12-27 49（+0）
 
 
 ---

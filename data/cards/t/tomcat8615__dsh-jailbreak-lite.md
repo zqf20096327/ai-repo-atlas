@@ -41,6 +41,18 @@ DeepSeek Harness 的插件，在提示词层为 DeepSeek、GLM、ChatGPT、Gemin
 > L15: - **不改宿主**：运行时只包一层 `globalThis.fetch`；插件卸载后恢复。
 > L20: 要求：DSH `0.3.0-rc.4`（`engines.dsh` 已限制），Node.js 20+。
 
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "tomcat8615/dsh-jailbreak-lite 星数(近 2 点)"
+    x-axis ["2026-12-26", "2026-12-27"]
+    y-axis "stars" 2 --> 4
+    line [3, 3]
+```
+
+2026-12-26 3 → 2026-12-27 3（+0）
+
 
 ---
 *卡片 v1 · prompt 1.4 · 生成 2026-12-26 · 置信度 high · 依据 README sha `55e5b2b28b81` · [字段定义](../../DATASET.md)*

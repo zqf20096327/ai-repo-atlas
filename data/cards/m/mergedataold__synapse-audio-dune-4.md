@@ -45,13 +45,13 @@
 
 ```mermaid
 xychart-beta
-    title "mergedataold/synapse-audio-dune-4 星数(近 3 点)"
-    x-axis ["2026-12-24", "2026-12-25", "2026-12-26"]
-    y-axis "stars" 27 --> 292
-    line [49, 189, 270]
+    title "mergedataold/synapse-audio-dune-4 星数(近 4 点)"
+    x-axis ["2026-12-24", "2026-12-25", "2026-12-26", "2026-12-27"]
+    y-axis "stars" 17 --> 409
+    line [49, 189, 270, 377]
 ```
 
-2026-12-24 49 → 2026-12-26 270（+221）
+2026-12-24 49 → 2026-12-27 377（+328）
 
 
 ---

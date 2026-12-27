@@ -46,13 +46,13 @@
 
 ```mermaid
 xychart-beta
-    title "xingbofeng/HearthPilot-Client 星数(近 3 点)"
-    x-axis ["2026-12-24", "2026-12-25", "2026-12-26"]
-    y-axis "stars" 69 --> 75
-    line [70, 73, 74]
+    title "xingbofeng/HearthPilot-Client 星数(近 4 点)"
+    x-axis ["2026-12-24", "2026-12-25", "2026-12-26", "2026-12-27"]
+    y-axis "stars" 69 --> 80
+    line [70, 73, 74, 79]
 ```
 
-2026-12-24 70 → 2026-12-26 74（+4）
+2026-12-24 70 → 2026-12-27 79（+9）
 
 
 ---

@@ -42,6 +42,18 @@
 > L113: **Work with AI**
 > L115: - `doc_reader` agent tool: the assistant reads, outlines and searches local documents in any supported format.
 
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "wangjianghu/dsh-document-reader 星数(近 2 点)"
+    x-axis ["2026-12-26", "2026-12-27"]
+    y-axis "stars" 2 --> 4
+    line [3, 3]
+```
+
+2026-12-26 3 → 2026-12-27 3（+0）
+
 
 ---
 *卡片 v1 · prompt 1.4 · 生成 2026-12-26 · 置信度 high · 依据 README sha `ea1a07a25f84` · [字段定义](../../DATASET.md)*

@@ -46,13 +46,13 @@
 
 ```mermaid
 xychart-beta
-    title "121forget/RustyText 星数(近 2 点)"
-    x-axis ["2026-12-25", "2026-12-26"]
-    y-axis "stars" 2 --> 5
-    line [3, 4]
+    title "121forget/RustyText 星数(近 3 点)"
+    x-axis ["2026-12-25", "2026-12-26", "2026-12-27"]
+    y-axis "stars" 2 --> 6
+    line [3, 4, 5]
 ```
 
-2026-12-25 3 → 2026-12-26 4（+1）
+2026-12-25 3 → 2026-12-27 5（+2）
 
 
 ---

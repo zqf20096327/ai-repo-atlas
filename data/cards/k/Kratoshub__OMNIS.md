@@ -42,6 +42,18 @@
 > L22: It is a **Local-First Personal Intelligence Operating System** that installs permanently on your machine and sits b
 > L81: - **Local Offline Mode:** 100% private inference via local Ollama (`qwen2.5-coder:14b`, `llama3.1:8b`, `mxbai-embed
 
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "Kratoshub/OMNIS 星数(近 2 点)"
+    x-axis ["2026-12-26", "2026-12-27"]
+    y-axis "stars" 2 --> 4
+    line [3, 3]
+```
+
+2026-12-26 3 → 2026-12-27 3（+0）
+
 
 ---
 *卡片 v1 · prompt 1.4 · 生成 2026-12-26 · 置信度 high · 依据 README sha `c08c2c742c63` · [字段定义](../../DATASET.md)*

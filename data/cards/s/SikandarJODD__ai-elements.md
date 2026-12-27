@@ -2,9 +2,9 @@
 
 ⭐ 328 · Svelte · MIT · 推送 2026-12-26 · [GitHub](https://github.com/SikandarJODD/ai-elements) · [官网](https://svelte-ai-elements.vercel.app) · 个人维护
 
-**给 Svelte 开发者的 AI 聊天/流式 UI 组件库（Vercel AI Elements 移植）**
+**Svelte 开发者的 AI 界面组件库：聊天/流式/推理 UI 组件**
 
-基于 shadcn-svelte 的组件库，将 Vercel AI Elements 非官方移植到 Svelte。提供聊天消息、提示输入、流式 markdown 渲染、推理视图等组件与工具，供开发者构建 AI 应用界面。通过 shadcn-svelte CLI 从注册表按需添加组件安装；markdown 流式渲染使用 streamdown-svelte。附两个子库：全功能组件集与轻量 Prompt Kit。MIT 许可。
+Vercel AI Elements 的非官方 Svelte 移植版，基于 shadcn-svelte 构建，为开发者提供构建 AI 应用的组件与工具集。组件覆盖聊天消息、流式 Markdown 响应渲染、可展开的推理视图、工具与工作流式 AI 界面；通过 shadcn-svelte registry 命令逐个安装组件（如 Prompt Input），流式渲染依赖 streamdown-svelte。安装流程为创建 Svelte 应用、初始化 shadcn-svelte、再添加组件。MIT 许可。
 
 ## 筛选速览
 
@@ -20,37 +20,39 @@
 
 ## 能力要点
 
-- 聊天/流式响应/推理视图/工具调用类 UI 组件
-- 通过 shadcn-svelte CLI 注册表按需安装组件
-- 含 Svelte Prompt Kit 轻量提示工程组件集
+- 提供 Message/Prompt Input/Conversation/Response/Reasoning 等常用 AI 界面组件
+- 支持流式 Markdown 响应渲染（基于 streamdown-svelte）
+- 通过 shadcn-svelte registry 命令按需安装组件
+- 附带 Svelte Prompt Kit 轻量对话 UI 组件集
 
 ## 适用场景
 
-- 用 Svelte 快速搭建 AI 聊天应用界面
-- 渲染流式 markdown 回复与推理过程视图
-- 复用提示输入与对话结构组件
+- 用 Svelte 搭建聊天机器人界面
+- 为 AI 应用添加流式响应渲染与推理过程展示
+- 快速组装对话式 AI 产品前端
 
 ## 场景标签
 
- · 领域:AI 前端 UI 组件
+ · 领域:前端组件库/AI 应用开发
 
 ## 证据(README 行号)
 
 > L9: **Svelte AI Elements** is a unofficial port of Vercel AI Elements for Svelte. It provides a set of components and ut
 > L47: Full-featured components for chat apps, streaming responses, reasoning UIs, tools, and workflow-style AI interfaces
+> L73: For markdown and streaming response rendering, this project uses `streamdown-svelte`, the Svelte port used througho
 
 ## 星数曲线
 
 ```mermaid
 xychart-beta
     title "SikandarJODD/ai-elements 星数(近 7 点)"
-    x-axis ["2026-11-27", "2026-11-29", "2026-12-07", "2026-12-14", "2026-12-16", "2026-12-17", "2026-12-26"]
-    y-axis "stars" 320 --> 328
-    line [321, 322, 323, 324, 325, 327, 327]
+    x-axis ["2026-11-28", "2026-11-29", "2026-12-07", "2026-12-14", "2026-12-16", "2026-12-17", "2026-12-27"]
+    y-axis "stars" 320 --> 329
+    line [321, 322, 323, 324, 325, 327, 328]
 ```
 
-2026-11-27 321 → 2026-12-26 327（+6）
+2026-11-28 321 → 2026-12-27 328（+7）
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-10-21 · 置信度 high · 依据 README sha `f2e1919336d4` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-27 · 置信度 high · 依据 README sha `2c24b830f982` · [字段定义](../../DATASET.md)*

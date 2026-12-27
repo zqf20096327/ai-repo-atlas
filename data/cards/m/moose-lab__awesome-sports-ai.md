@@ -44,13 +44,13 @@
 
 ```mermaid
 xychart-beta
-    title "moose-lab/awesome-sports-ai 星数(近 4 点)"
-    x-axis ["2026-11-27", "2026-11-28", "2026-11-30", "2026-12-26"]
-    y-axis "stars" 17 --> 21
-    line [18, 19, 20, 20]
+    title "moose-lab/awesome-sports-ai 星数(近 3 点)"
+    x-axis ["2026-11-28", "2026-11-30", "2026-12-27"]
+    y-axis "stars" 18 --> 21
+    line [19, 20, 20]
 ```
 
-2026-11-27 18 → 2026-12-26 20（+2）
+2026-11-28 19 → 2026-12-27 20（+1）
 
 
 ---

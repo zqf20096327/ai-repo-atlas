@@ -45,12 +45,12 @@ ICCV '23 论文 Multimodal Motion Conditioned Diffusion Model for Skeleton-based
 ```mermaid
 xychart-beta
     title "aleflabo/MoCoDAD 星数(近 3 点)"
-    x-axis ["2026-11-27", "2026-12-23", "2026-12-26"]
+    x-axis ["2026-11-28", "2026-12-23", "2026-12-27"]
     y-axis "stars" 92 --> 95
     line [93, 94, 94]
 ```
 
-2026-11-27 93 → 2026-12-26 94（+1）
+2026-11-28 93 → 2026-12-27 94（+1）
 
 
 ---

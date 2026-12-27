@@ -42,6 +42,18 @@
 > L53: - **`fcode` plugin pack** (`plugin/fcode-plugin.toml`): `/reverse` and
 > L3: `f*ckreverse`: static-first binary analysis, symbol inspection, and bounded
 
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "ftooling/freverse 星数(近 2 点)"
+    x-axis ["2026-12-26", "2026-12-27"]
+    y-axis "stars" 9 --> 12
+    line [11, 10]
+```
+
+2026-12-26 11 → 2026-12-27 10（-1）
+
 
 ---
 *卡片 v1 · prompt 1.4 · 生成 2026-12-26 · 置信度 high · 依据 README sha `40a7d8ca87e0` · [字段定义](../../DATASET.md)*

@@ -2,9 +2,9 @@
 
 ⭐ 177 · Python · MIT · 推送 2026-12-26 · [GitHub](https://github.com/grregis/MuckScraper) · [官网](https://sample.muckscraper.news) · 个人维护
 
-**自托管新闻聚合器：多源聚合并用本地 LLM 生成摘要与偏向分析**
+**自托管新闻聚合器：多源归组故事并本地 LLM 生成摘要与偏置评分**
 
-以 Flask + PostgreSQL/pgvector 构建的自托管应用：按 RSS（及可选 NewsAPI/GNews）定时抓取文章，用 nomic-embed-text 嵌入做跨媒体事件聚类成故事，为每条故事生成摘要、左/中/右报道分布及深度报告，评论文章单独归类。默认通过 Ollama 在本地硬件运行，也可切换 Gemini、Groq 等 OpenAI 兼容端点；以 Docker Compose 部署，默认要求登录，文中提示不宜直接暴露于公网，建议置于内网或 VPN 后。
+以 Docker 自托管运行的新闻聚合应用：定时从 RSS（可选 NewsAPI/GNews）抓取文章，用嵌入（nomic-embed-text + pgvector）将报道同一事件的文章归组为单一故事，生成每则故事的摘要、左右中三派覆盖对比与深度报告；每家媒体带偏置评级，社论与新闻分列。默认经 Ollama 在本地硬件运行模型，也可改用云端端点；默认需登录访问，部署建议置于内网或 VPN 之后。
 
 ## 筛选速览
 
@@ -20,39 +20,39 @@
 
 ## 能力要点
 
-- 多源文章嵌入聚类合并为单条故事（nomic-embed-text + pgvector）
-- 本地 LLM 生成故事摘要与左/中/右报道对比及深度报告
-- 内置防截断/编造摘要的护栏与数据质量报告
-- 每日两次自动发布 20 条故事的平衡版面
+- 嵌入比对将多源报道归组为单一故事，通讯社通稿按文本重叠去重
+- 每家媒体偏置评级，故事展示左右中三派覆盖数并可补抓缺口一侧
+- 摘要与深度报告全部由本地模型生成，带质量报告与截断输出剔除机制
+- 每日两次发布固定 20 条的均衡版面，历史版面保留可读
 
 ## 适用场景
 
-- 自建新闻聚合站，避免多家媒体重复报道刷屏
-- 跟踪同一事件在左/中/右媒体上的不同报道角度
-- 在本地硬件上隐私化地抓取和阅读新闻
+- 在自有服务器上聚合多家媒体并对比左右中三派报道角度
+- 用本地 LLM 生成新闻摘要而不把阅读数据交给外部服务
+- 自建报纸式新闻站点，按日程发布每日版面
 
 ## 场景标签
 
-`AI 写作` · 领域:内容生成
+ · 领域:新闻/内容聚合
 
 ## 证据(README 行号)
 
 > L5: > **TL;DR:** MuckScraper pulls news from multiple sources, groups related articles into stories, scores outlet bias,
+> L20: - **One story, every outlet.** Each new article is turned into an embedding (`nomic-embed-text`, stored in pgvector
 > L70: - **LLM Runtime:** Ollama by default; Gemini, Groq, or any OpenAI-compatible endpoint optional
-> L94: - Docker with the Compose v2 plugin (`docker compose`). PostgreSQL with pgvector runs as part of the stack.
 
 ## 星数曲线
 
 ```mermaid
 xychart-beta
     title "grregis/MuckScraper 星数(近 6 点)"
-    x-axis ["2026-11-27", "2026-12-06", "2026-12-12", "2026-12-13", "2026-12-20", "2026-12-26"]
+    x-axis ["2026-11-28", "2026-12-06", "2026-12-12", "2026-12-13", "2026-12-20", "2026-12-27"]
     y-axis "stars" 169 --> 178
     line [170, 171, 172, 175, 177, 177]
 ```
 
-2026-11-27 170 → 2026-12-26 177（+7）
+2026-11-28 170 → 2026-12-27 177（+7）
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-26 · 置信度 high · 依据 README sha `5c8779ab72fd` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-27 · 置信度 high · 依据 README sha `a16d56ae8f39` · [字段定义](../../DATASET.md)*

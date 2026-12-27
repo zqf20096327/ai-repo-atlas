@@ -43,13 +43,13 @@
 
 ```mermaid
 xychart-beta
-    title "tonywu71/colpali-cookbooks 星数(近 2 点)"
-    x-axis ["2026-11-27", "2026-12-26"]
+    title "tonywu71/colpali-cookbooks 星数(近 3 点)"
+    x-axis ["2026-11-28", "2026-12-26", "2026-12-27"]
     y-axis "stars" 354 --> 357
-    line [355, 356]
+    line [355, 356, 356]
 ```
 
-2026-11-27 355 → 2026-12-26 356（+1）
+2026-11-28 355 → 2026-12-27 356（+1）
 
 
 ---

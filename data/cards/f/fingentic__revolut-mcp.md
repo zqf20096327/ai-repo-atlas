@@ -44,13 +44,13 @@ Model Context Protocol 服务器，桥接 Claude、Cursor 等 AI 助手与 Revol
 
 ```mermaid
 xychart-beta
-    title "fingentic/revolut-mcp 星数(近 4 点)"
-    x-axis ["2026-11-27", "2026-11-28", "2026-12-05", "2026-12-26"]
-    y-axis "stars" 38 --> 42
-    line [39, 40, 41, 41]
+    title "fingentic/revolut-mcp 星数(近 3 点)"
+    x-axis ["2026-11-28", "2026-12-05", "2026-12-27"]
+    y-axis "stars" 39 --> 42
+    line [40, 41, 41]
 ```
 
-2026-11-27 39 → 2026-12-26 41（+2）
+2026-11-28 40 → 2026-12-27 41（+1）
 
 
 ---

@@ -2,9 +2,9 @@
 
 ⭐ 55 · Go · MIT · 推送 2026-12-26 · [GitHub](https://github.com/FelixIsaac/whatsapp-mcp-extended) · 个人维护
 
-**给 AI 客户端提供 WhatsApp 收发与管理能力的 MCP 服务器**
+**给 AI agent 提供 WhatsApp 消息能力的 MCP 服务器（26 个工具）**
 
-基于 MCP 的 WhatsApp 服务器，由 Go 桥接（whatsmeow）与 Python MCP 服务组成，另有 Web UI。默认暴露 26 个工具，按 toolset 分组：消息收发/编辑/撤回/反应、媒体下载、联系人搜索、群组管理、在线状态、频道、历史同步；提供带 HMAC 签名与重试的 webhook 系统。通过 stdio/SSE/streamable-http 传输接入 Claude Desktop、Cursor 等客户端。提供 Docker 部署、联系人白名单安全门，README 明确第三方桥接存在封号风险并建议使用非个人号码。
+基于 AdamRussak/whatsapp-mcp（其 fork 自 lharries/whatsapp-mcp）扩展的 WhatsApp MCP 服务器，通过 Go + whatsmeow 桥接与 Python MCP 服务器通信。提供消息收发、搜索、媒体、群组管理、反应、投票、消息编辑、webhook、在线状态等 26 个默认工具，支持按 toolset 裁剪 agent 上下文。Docker 一键部署，可通过 claude_desktop_config.json 接入 Claude Desktop / Cursor。README 提示这是使用非官方 API 的第三方桥接，需使用专用号码并承担封号风险。
 
 ## 筛选速览
 
@@ -20,21 +20,20 @@
 
 ## 能力要点
 
-- 26 个 MCP 工具按 10 个 toolset 门控，可裁剪为 15 个 lean 工具集
-- webhook 支持多触发器、正则匹配、HMAC-SHA256 签名与指数退避重试
-- 设计为原始数据传输层，返回原始文件路径与消息数组供 agent 组合
-- plugins/ 目录提供语音转写（whisper/mlx-whisper）与语义检索参考插件
+- 26 个默认 MCP 工具，支持 10 种 toolset 按需裁剪
+- 实时 webhook：HMAC-SHA256 签名、正则匹配、指数退避重试
+- Docker 部署 + 8 位配对码免扫码配对
+- raw 数据优先的响应设计，减少消费 LLM 的 token 浪费
 
 ## 适用场景
 
-- 让 Claude Desktop/Cursor 直接读写和搜索 WhatsApp 消息
-- 通过 webhook 把新消息实时推送到自有服务
-- 批量管理群组成员、频道订阅与在线状态
-- 给 agent 提供语音消息转写与历史语义检索素材
+- 让 Claude Desktop / Cursor 通过 MCP 读写和管理 WhatsApp 消息
+- 用 webhook 触发自动化流程处理来报
+- 批量管理群组、联系人、频道与媒体文件
 
 ## 场景标签
 
-`工作流自动化` `聊天机器人` · 领域:效率与自动化
+`工作流自动化` · 领域:效率与自动化
 
 ## 证据(README 行号)
 
@@ -47,13 +46,13 @@
 ```mermaid
 xychart-beta
     title "FelixIsaac/whatsapp-mcp-extended 星数(近 9 点)"
-    x-axis ["2026-11-27", "2026-12-12", "2026-12-17", "2026-12-18", "2026-12-19", "2026-12-20", "2026-12-22", "2026-12-23", "2026-12-26"]
-    y-axis "stars" 44 --> 55
-    line [45, 46, 47, 49, 51, 52, 53, 54, 54]
+    x-axis ["2026-11-28", "2026-12-12", "2026-12-17", "2026-12-18", "2026-12-19", "2026-12-20", "2026-12-22", "2026-12-23", "2026-12-27"]
+    y-axis "stars" 44 --> 56
+    line [45, 46, 47, 49, 51, 52, 53, 54, 55]
 ```
 
-2026-11-27 45 → 2026-12-26 54（+9）
+2026-11-28 45 → 2026-12-27 55（+10）
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-25 · 置信度 high · 依据 README sha `95a77b248c2a` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-27 · 置信度 high · 依据 README sha `fa37ac40a568` · [字段定义](../../DATASET.md)*

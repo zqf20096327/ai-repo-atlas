@@ -2,9 +2,9 @@
 
 ⭐ 55 · TypeScript · MIT · 推送 2026-12-26 · [GitHub](https://github.com/anandanair/shortlisted) · [官网](https://github.com/anandanair/shortlisted/releases/latest) · 个人维护
 
-**求职者的 AI 求职代理：找职位、打分、定制简历并跟踪申请**
+**求职者的 AI 求职代理：抓职位、匹配简历、生成申请材料**
 
-运行在用户本地电脑上的求职代理桌面应用（Windows/Mac），也支持便携版、一键脚本和 Vercel+Supabase 云部署。按日程抓取 LinkedIn、Greenhouse/Lever/Ashby 职业页、RemoteOK 等来源的职位，对简历做匹配打分并指出技能差距；用三步 AI 流程为每个职位定制简历、生成求职信、筛选问答与面试准备；提供申请跟踪、Company Intel 公司情报与连胜分析。数据默认保留在本地，AI 通过用户自己的 key 调用（Gemini 有免费档）。
+运行在本地电脑的桌面应用（Windows/Mac），每小时从 LinkedIn、公司招聘页（Greenhouse/Lever/Ashby）、RemoteOK 等来源抓取职位，按用户简历打分并给出技能缺口；用三步 AI 流程为意向职位定制简历、求职信、筛选问答与面试准备，并跟踪每个申请的状态。数据默认存本地，AI 调用使用用户自带的 API key；也支持一键脚本安装和 Vercel+Supabase 云部署。曾名 JobTrack（anandanair/job-scraper）。
 
 ## 筛选速览
 
@@ -20,24 +20,25 @@
 
 ## 能力要点
 
-- 按日程抓取 LinkedIn、Greenhouse、Lever、Ashby、RemoteOK 等职位来源，每源每日限 30 条
-- 基于简历的匹配打分与技能差距分析，两种打分模式（Get Hired Fast / Dream Hunter）
-- 三步 AI 流程为每个职位定制简历与求职信，带 ATS 友好 PDF 实时预览
-- 数据本地存储，支持 Supabase 多设备同步与 GitHub Actions 云端运行
+- 每小时抓取 LinkedIn、Greenhouse/Lever/Ashby、RemoteOK、CareersFuture 职位并按简历打分
+- 三步 AI 定制简历流程，保留真实履历并生成 ATS 友好 PDF
+- Company Intel：汇总公开来源的公司新闻、评价与 AI 风险摘要
+- 支持 Gemini/OpenAI/Anthropic/Fireworks 或本地 Ollama 模型
 
 ## 适用场景
 
-- 每天自动获取匹配职位并按分数决定申请优先级
-- 为每个目标职位生成定制简历和求职信
-- 跟踪所有申请状态并在该跟进时收到提醒
+- 自动盯守多渠道职位信息并筛选值得投递的岗位
+- 为每个意向职位快速生成定制简历和求职信
+- 记录申请进度并在该跟进时收到提醒
+- 用演示模式向他人展示应用而不暴露个人数据
 
 ## 场景标签
 
-`AI 写作` `网页抓取` · 领域:效率与自动化
+`网页抓取` `AI 写作` · 领域:效率与自动化
 
 ## 证据(README 行号)
 
-> L9: **Shortlisted finds jobs for you every day, scores each one against your resume, tailors your resume and cover lette
+> L9: **Shortlisted finds jobs for you through the day, scores each one against your resume, tailors your resume and cover
 > L30: - **Your data stays yours.** Everything is kept on your computer by default. No account to sign up for, and the AI 
 
 ## 星数曲线
@@ -45,13 +46,13 @@
 ```mermaid
 xychart-beta
     title "anandanair/shortlisted 星数(近 2 点)"
-    x-axis ["2026-12-21", "2026-12-26"]
+    x-axis ["2026-12-21", "2026-12-27"]
     y-axis "stars" 54 --> 56
     line [55, 55]
 ```
 
-2026-12-21 55 → 2026-12-26 55（+0）
+2026-12-21 55 → 2026-12-27 55（+0）
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-22 · 置信度 high · 依据 README sha `9cc8143d5fcc` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-27 · 置信度 high · 依据 README sha `1c938978a8ab` · [字段定义](../../DATASET.md)*

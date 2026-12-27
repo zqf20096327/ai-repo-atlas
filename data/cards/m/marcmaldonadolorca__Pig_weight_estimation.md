@@ -46,12 +46,12 @@ BSc 学位论文代码库（UAB，评分 9.2/10）：用养殖场头顶深度相
 ```mermaid
 xychart-beta
     title "marcmaldonadolorca/Pig_weight_estimation 星数(近 2 点)"
-    x-axis ["2026-11-27", "2026-12-26"]
+    x-axis ["2026-11-28", "2026-12-27"]
     y-axis "stars" 11 --> 13
     line [12, 12]
 ```
 
-2026-11-27 12 → 2026-12-26 12（+0）
+2026-11-28 12 → 2026-12-27 12（+0）
 
 
 ---

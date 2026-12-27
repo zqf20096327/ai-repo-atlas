@@ -47,12 +47,12 @@ LocalCode 是一个运行在 Apple Silicon Mac 上的 agentic 编码 CLI：读�
 ```mermaid
 xychart-beta
     title "mjwsolo/localcode 星数(近 3 点)"
-    x-axis ["2026-12-23", "2026-12-25", "2026-12-26"]
-    y-axis "stars" 218 --> 221
-    line [219, 220, 220]
+    x-axis ["2026-12-23", "2026-12-25", "2026-12-27"]
+    y-axis "stars" 218 --> 222
+    line [219, 220, 221]
 ```
 
-2026-12-23 219 → 2026-12-26 220（+1）
+2026-12-23 219 → 2026-12-27 221（+2）
 
 
 ---

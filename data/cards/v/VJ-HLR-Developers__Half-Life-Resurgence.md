@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "VJ-HLR-Developers/Half-Life-Resurgence 星数(近 2 点)"
-    x-axis ["2026-11-27", "2026-12-26"]
+    x-axis ["2026-11-28", "2026-12-27"]
     y-axis "stars" 78 --> 80
     line [79, 79]
 ```
 
-2026-11-27 79 → 2026-12-26 79（+0）
+2026-11-28 79 → 2026-12-27 79（+0）
 
 
 ---

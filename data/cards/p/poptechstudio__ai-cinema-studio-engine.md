@@ -45,13 +45,13 @@ PopTech Studio 维护的自托管电影级 AI 视频生产管线：以 N8N 编�
 
 ```mermaid
 xychart-beta
-    title "poptechstudio/ai-cinema-studio-engine 星数(近 3 点)"
-    x-axis ["2026-11-27", "2026-12-21", "2026-12-26"]
+    title "poptechstudio/ai-cinema-studio-engine 星数(近 4 点)"
+    x-axis ["2026-11-28", "2026-12-21", "2026-12-26", "2026-12-27"]
     y-axis "stars" 17 --> 21
-    line [18, 19, 20]
+    line [18, 19, 20, 20]
 ```
 
-2026-11-27 18 → 2026-12-26 20（+2）
+2026-11-28 18 → 2026-12-27 20（+2）
 
 
 ---

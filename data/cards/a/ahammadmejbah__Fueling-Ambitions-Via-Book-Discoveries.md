@@ -36,12 +36,12 @@
 ```mermaid
 xychart-beta
     title "ahammadmejbah/Fueling-Ambitions-Via-Book-Discoveries 星数(近 3 点)"
-    x-axis ["2026-11-27", "2026-12-20", "2026-12-26"]
+    x-axis ["2026-11-28", "2026-12-20", "2026-12-27"]
     y-axis "stars" 219 --> 222
     line [221, 220, 220]
 ```
 
-2026-11-27 221 → 2026-12-26 220（-1）
+2026-11-28 221 → 2026-12-27 220（-1）
 
 
 ---

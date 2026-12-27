@@ -45,12 +45,12 @@ DeepMind 发布的视频基础模型仓库，提供 VideoPrism 视频/视频-文
 ```mermaid
 xychart-beta
     title "google-deepmind/videoprism 星数(近 2 点)"
-    x-axis ["2026-11-27", "2026-12-26"]
+    x-axis ["2026-11-28", "2026-12-27"]
     y-axis "stars" 403 --> 405
     line [404, 404]
 ```
 
-2026-11-27 404 → 2026-12-26 404（+0）
+2026-11-28 404 → 2026-12-27 404（+0）
 
 
 ---

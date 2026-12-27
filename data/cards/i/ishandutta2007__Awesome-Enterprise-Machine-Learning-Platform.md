@@ -41,6 +41,18 @@
 > L12: > **Curated Directory of Enterprise MLOps Platforms, SaaS AI Suites & Open-Source Machine Learning Infrastructure**
 > L16: This repository tracks the leading **SaaS/commercial platforms** and **open-source projects** for **Enterprise Mach
 
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "ishandutta2007/Awesome-Enterprise-Machine-Learning-Platform 星数(近 2 点)"
+    x-axis ["2026-12-26", "2026-12-27"]
+    y-axis "stars" 2 --> 4
+    line [3, 3]
+```
+
+2026-12-26 3 → 2026-12-27 3（+0）
+
 
 ---
 *卡片 v1 · prompt 1.4 · 生成 2026-12-26 · 置信度 high · 依据 README sha `e2f59055eb37` · [字段定义](../../DATASET.md)*

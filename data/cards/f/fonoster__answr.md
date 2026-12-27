@@ -41,6 +41,18 @@
 > L113: - **A server that fits your stack.** OpenAI-style APIs: Chat Completions for text, and Realtime for speech.
 > L256: Answr is part of Fonoster, and is built to be used on its own.
 
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "fonoster/answr 星数(近 2 点)"
+    x-axis ["2026-12-26", "2026-12-27"]
+    y-axis "stars" 11 --> 15
+    line [12, 14]
+```
+
+2026-12-26 12 → 2026-12-27 14（+2）
+
 
 ---
 *卡片 v1 · prompt 1.4 · 生成 2026-12-26 · 置信度 high · 依据 README sha `169321c83a38` · [字段定义](../../DATASET.md)*

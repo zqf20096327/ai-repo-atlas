@@ -45,12 +45,12 @@ Sagentic.ai Agent Framework 是面向 TypeScript 开发者的自主 Agent 开发
 ```mermaid
 xychart-beta
     title "sagentic-ai/sagentic-af 星数(近 2 点)"
-    x-axis ["2026-11-27", "2026-12-26"]
+    x-axis ["2026-11-28", "2026-12-27"]
     y-axis "stars" 77 --> 79
     line [78, 78]
 ```
 
-2026-11-27 78 → 2026-12-26 78（+0）
+2026-11-28 78 → 2026-12-27 78（+0）
 
 
 ---

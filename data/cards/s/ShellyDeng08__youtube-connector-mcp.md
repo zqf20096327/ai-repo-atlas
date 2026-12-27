@@ -44,13 +44,13 @@
 
 ```mermaid
 xychart-beta
-    title "ShellyDeng08/youtube-connector-mcp 星数(近 3 点)"
-    x-axis ["2026-11-27", "2026-12-10", "2026-12-26"]
+    title "ShellyDeng08/youtube-connector-mcp 星数(近 4 点)"
+    x-axis ["2026-11-28", "2026-12-10", "2026-12-26", "2026-12-27"]
     y-axis "stars" 68 --> 72
-    line [69, 70, 71]
+    line [69, 70, 71, 71]
 ```
 
-2026-11-27 69 → 2026-12-26 71（+2）
+2026-11-28 69 → 2026-12-27 71（+2）
 
 
 ---

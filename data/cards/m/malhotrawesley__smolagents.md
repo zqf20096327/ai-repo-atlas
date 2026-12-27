@@ -44,13 +44,13 @@ Smolagents 是一个用于构建会编写代码的 AI agent 的轻量级 Python 
 
 ```mermaid
 xychart-beta
-    title "malhotrawesley/smolagents 星数(近 3 点)"
-    x-axis ["2026-12-24", "2026-12-25", "2026-12-26"]
-    y-axis "stars" 24 --> 278
-    line [45, 180, 257]
+    title "malhotrawesley/smolagents 星数(近 4 点)"
+    x-axis ["2026-12-24", "2026-12-25", "2026-12-26", "2026-12-27"]
+    y-axis "stars" 13 --> 403
+    line [45, 180, 257, 371]
 ```
 
-2026-12-24 45 → 2026-12-26 257（+212）
+2026-12-24 45 → 2026-12-27 371（+326）
 
 
 ---

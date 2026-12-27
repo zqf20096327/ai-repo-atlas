@@ -46,12 +46,12 @@ jevc 读取 agent 指令文件（CLAUDE.md、AGENTS.md、.cursorrules 等），�
 ```mermaid
 xychart-beta
     title "doronp/jevc 星数(近 2 点)"
-    x-axis ["2026-10-18", "2026-11-07"]
-    y-axis "stars" 7 --> 9
-    line [8, 8]
+    x-axis ["2026-10-18", "2026-12-27"]
+    y-axis "stars" 7 --> 11
+    line [8, 10]
 ```
 
-2026-10-18 8 → 2026-11-07 8（+0）
+2026-10-18 8 → 2026-12-27 10（+2）
 
 
 ---

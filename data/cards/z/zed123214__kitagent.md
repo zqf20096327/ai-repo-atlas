@@ -2,9 +2,9 @@
 
 ⭐ 100 · Python · MIT · 推送 2026-12-26 · [GitHub](https://github.com/zed123214/kitagent) · [官网](https://github.com/zed123214/kitagent) · 个人维护 · 中文 README
 
-**面向算子开发与性能优化的 Coding Agent**
+**面向算子开发与性能优化的开源 Coding Agent**
 
-以 LangGraph 状态机编排算子开发、验证与迭代，在同一会话中修改算子、校验精度并与基线配对测速。提供 Web 工作台、CLI、TUI 三种入口，共用 Core 运行时；支持工具调用人工审批、检查点持久化与跨重启恢复、Skills/MCP/Subagents 扩展，以及按会话创建 Pod 的 Kubernetes 沙箱。要求 Python 3.12 与 uv，Web 前端需 Node.js 22.12+ 构建，模型 API key 由用户在 .env 中自行配置。附 Ascend C 两个算子的完整优化案例。
+以 Python 3.12 编写的 Coding Agent Harness：在会话内修改算子代码、运行精度测试、与基线配对测速并生成报告。Core 运行时通过 Loop / LangGraph Graph 两种引擎执行模型与工具调用，提供 Web 工作台、CLI、TUI 三种交互入口，带工具审批、检查点恢复、Skills / MCP / Subagents 扩展与按会话创建 Pod 的 Kubernetes 沙箱。面向算子开发工程师，README 以 Ascend C 算子（Equal、SparseFlashAttentionGrad）为示例场景。
 
 ## 筛选速览
 
@@ -20,17 +20,16 @@
 
 ## 能力要点
 
-- Web/CLI/TUI 三种交互入口共用 Core 运行时协议
-- Graph + SQLite 支持检查点持久化、审批中断与 Core 重启后续接任务
-- 按会话创建 Pod 的 Kubernetes 沙箱，支持资源限制、空闲回收
-- 附 Ascend C 算子（Equal / SparseFlashAttentionGrad）实测案例与四步优化方法
+- Loop 与 LangGraph Graph 双引擎，支持 SQLite 检查点在 Core 重启后续跑任务
+- Web / CLI / TUI 三种入口共用运行时协议与工具审批机制
+- 内置工具与 MCP 工具经同一套注册、参数校验与权限策略接入
+- 按会话创建 Pod 的 Kubernetes 沙箱，支持资源限制与空闲回收
 
 ## 适用场景
 
-- 让 Agent 在会话中迭代修改算子并自动做精度校验与配对测速
-- 需要人工审批工具调用、可审计执行过程的开发任务
-- Core 崩溃或重启后从检查点续跑未完成的任务
-- 为每个会话提供隔离的 Kubernetes 容器工作区
+- 让 Agent 修改算子实现并跑精度测试与配对测速
+- Core 崩溃后从检查点续接未完成的开发任务
+- 通过 Kubernetes 沙箱为多会话提供隔离工作区
 
 ## 场景标签
 
@@ -39,21 +38,21 @@
 ## 证据(README 行号)
 
 > L3:  面向算子开发的开源 Coding Agent Harness 在一次会话里修改算子、校验精度，并与基线配对测速。
-> L204: **任务路径：** 提交目标 → Core 创建任务 → 执行引擎调用模型 → 工具审批与执行 → 事件推送 → 会话结果。
 > L212: |**模型接入**|Core 支持 Anthropic Messages 和 OpenAI Chat Completions，可在服务端配置模型与密钥。|
+> L196: 本地开发使用 **Local** 工具环境；需要独立工作区时，启用 **Kubernetes Sandbox**，为每个会话按需创建 Pod。同一会话中的多轮任务与子 Agent 共用工作区，支持资源限制、网络策略、空闲回收和关
 
 ## 星数曲线
 
 ```mermaid
 xychart-beta
     title "zed123214/kitagent 星数(近 8 点)"
-    x-axis ["2026-11-27", "2026-12-07", "2026-12-09", "2026-12-16", "2026-12-20", "2026-12-21", "2026-12-22", "2026-12-26"]
+    x-axis ["2026-11-28", "2026-12-07", "2026-12-09", "2026-12-16", "2026-12-20", "2026-12-21", "2026-12-22", "2026-12-27"]
     y-axis "stars" 97 --> 111
     line [108, 109, 110, 101, 98, 99, 100, 100]
 ```
 
-2026-11-27 108 → 2026-12-26 100（-8）
+2026-11-28 108 → 2026-12-27 100（-8）
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-11-30 · 置信度 high · 依据 README sha `114d79f1c250` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-27 · 置信度 high · 依据 README sha `209e445af13c` · [字段定义](../../DATASET.md)*

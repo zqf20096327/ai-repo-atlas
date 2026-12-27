@@ -41,6 +41,18 @@
 > L27: - **ML Engineering**: can one model go from features to monitored retraining without leaking future data?
 > L53: You need Linux or WSL, Python 3.12+ and uv. Both test suites below run on synthetic data in a fresh checkout and ne
 
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "Jiahong-Que-9527/SoloLakehouse 星数(近 2 点)"
+    x-axis ["2026-12-26", "2026-12-27"]
+    y-axis "stars" 69 --> 71
+    line [70, 70]
+```
+
+2026-12-26 70 → 2026-12-27 70（+0）
+
 
 ---
 *卡片 v1 · prompt 1.4 · 生成 2026-12-26 · 置信度 low · 依据 README sha `764325da02b4` · [字段定义](../../DATASET.md)*

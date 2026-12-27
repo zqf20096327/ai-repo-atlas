@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "MalayAgr/generative-ai-with-llms-notes 星数(近 2 点)"
-    x-axis ["2026-11-27", "2026-12-26"]
+    x-axis ["2026-11-28", "2026-12-27"]
     y-axis "stars" 172 --> 174
     line [173, 173]
 ```
 
-2026-11-27 173 → 2026-12-26 173（+0）
+2026-11-28 173 → 2026-12-27 173（+0）
 
 
 ---

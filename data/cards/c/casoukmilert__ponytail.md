@@ -44,13 +44,13 @@ ponytail 提供 Agent 提示词与可直接接入的 JavaScript 技能，让编�
 
 ```mermaid
 xychart-beta
-    title "casoukmilert/ponytail 星数(近 3 点)"
-    x-axis ["2026-12-23", "2026-12-25", "2026-12-26"]
+    title "casoukmilert/ponytail 星数(近 4 点)"
+    x-axis ["2026-12-23", "2026-12-25", "2026-12-26", "2026-12-27"]
     y-axis "stars" 210 --> 324
-    line [219, 220, 315]
+    line [219, 220, 315, 314]
 ```
 
-2026-12-23 219 → 2026-12-26 315（+96）
+2026-12-23 219 → 2026-12-27 314（+95）
 
 
 ---

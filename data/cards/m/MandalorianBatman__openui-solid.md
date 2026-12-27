@@ -45,13 +45,13 @@ OpenUI 的 Solid 2 渲染器：模型以 OpenUI Lang 语句流式回答，`<Rend
 
 ```mermaid
 xychart-beta
-    title "MandalorianBatman/openui-solid 星数(近 3 点)"
-    x-axis ["2026-12-14", "2026-12-21", "2026-12-26"]
-    y-axis "stars" 4 --> 8
-    line [5, 6, 7]
+    title "MandalorianBatman/openui-solid 星数(近 4 点)"
+    x-axis ["2026-12-14", "2026-12-21", "2026-12-26", "2026-12-27"]
+    y-axis "stars" 4 --> 10
+    line [5, 6, 7, 9]
 ```
 
-2026-12-14 5 → 2026-12-26 7（+2）
+2026-12-14 5 → 2026-12-27 9（+4）
 
 
 ---

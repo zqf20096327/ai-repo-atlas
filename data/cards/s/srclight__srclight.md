@@ -47,12 +47,12 @@ Srclight 用 SQLite FTS5、tree-sitter 与嵌入向量构建代码库索引，�
 ```mermaid
 xychart-beta
     title "srclight/srclight 星数(近 2 点)"
-    x-axis ["2026-11-27", "2026-12-26"]
-    y-axis "stars" 60 --> 62
-    line [61, 61]
+    x-axis ["2026-11-28", "2026-12-27"]
+    y-axis "stars" 60 --> 63
+    line [61, 62]
 ```
 
-2026-11-27 61 → 2026-12-26 61（+0）
+2026-11-28 61 → 2026-12-27 62（+1）
 
 
 ---

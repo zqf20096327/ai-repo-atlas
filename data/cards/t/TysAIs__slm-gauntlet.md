@@ -41,6 +41,18 @@
 > L130: Every task is run against your model's OpenAI-compatible endpoint (`/v1/chat/completions`) through a **multi-turn 
 > L138: Three layers, all deterministic:
 
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "TysAIs/slm-gauntlet 星数(近 2 点)"
+    x-axis ["2026-12-26", "2026-12-27"]
+    y-axis "stars" 12 --> 14
+    line [13, 13]
+```
+
+2026-12-26 13 → 2026-12-27 13（+0）
+
 
 ---
 *卡片 v1 · prompt 1.4 · 生成 2026-12-26 · 置信度 high · 依据 README sha `4563defee363` · [字段定义](../../DATASET.md)*

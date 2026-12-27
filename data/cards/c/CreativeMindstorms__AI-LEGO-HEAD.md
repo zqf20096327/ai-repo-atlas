@@ -45,12 +45,12 @@ Python 项目：通过 Google Gemini Developer API 实现实时语音对话、�
 ```mermaid
 xychart-beta
     title "CreativeMindstorms/AI-LEGO-HEAD 星数(近 2 点)"
-    x-axis ["2026-11-27", "2026-12-26"]
-    y-axis "stars" 22 --> 24
-    line [23, 23]
+    x-axis ["2026-11-28", "2026-12-27"]
+    y-axis "stars" 22 --> 25
+    line [23, 24]
 ```
 
-2026-11-27 23 → 2026-12-26 23（+0）
+2026-11-28 23 → 2026-12-27 24（+1）
 
 
 ---

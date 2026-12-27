@@ -45,13 +45,13 @@
 
 ```mermaid
 xychart-beta
-    title "cherywsu/geo-site-audit-bygemini 星数(近 3 点)"
-    x-axis ["2026-12-24", "2026-12-25", "2026-12-26"]
+    title "cherywsu/geo-site-audit-bygemini 星数(近 4 点)"
+    x-axis ["2026-12-24", "2026-12-25", "2026-12-26", "2026-12-27"]
     y-axis "stars" 4 --> 11
-    line [5, 9, 10]
+    line [5, 9, 10, 10]
 ```
 
-2026-12-24 5 → 2026-12-26 10（+5）
+2026-12-24 5 → 2026-12-27 10（+5）
 
 
 ---

@@ -41,6 +41,18 @@
 > L21: This repository is a publication-oriented implementation aligned with
 > L52: OpenAI-compatible `/chat/completions` endpoint through the standard library.
 
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "ant-intl/Code2Skill 星数(近 2 点)"
+    x-axis ["2026-12-26", "2026-12-27"]
+    y-axis "stars" 428 --> 432
+    line [429, 431]
+```
+
+2026-12-26 429 → 2026-12-27 431（+2）
+
 
 ---
 *卡片 v1 · prompt 1.4 · 生成 2026-12-26 · 置信度 high · 依据 README sha `4f68d6d943c1` · [字段定义](../../DATASET.md)*

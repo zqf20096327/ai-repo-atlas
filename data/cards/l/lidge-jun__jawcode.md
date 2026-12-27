@@ -45,12 +45,12 @@ Jawcode（jwc）是一个独立的 coding-agent harness，以 Bun 为运行时�
 ```mermaid
 xychart-beta
     title "lidge-jun/jawcode 星数(近 2 点)"
-    x-axis ["2026-11-27", "2026-12-26"]
+    x-axis ["2026-11-28", "2026-12-27"]
     y-axis "stars" 9 --> 11
     line [10, 10]
 ```
 
-2026-11-27 10 → 2026-12-26 10（+0）
+2026-11-28 10 → 2026-12-27 10（+0）
 
 
 ---

@@ -40,6 +40,18 @@
 > L6: assay 是一个在终端里运行的编码 agent，支持 12 个工具和 6 种权限模式，零运行时依赖；会话记录以 JSONL 保存，可以直接用文本编辑器查看。
 > L61: 内置 32 家提供商、4 种协议适配器。提供商包括 Anthropic、OpenAI、Google、xAI、Mistral、DeepSeek、Moonshot、智谱、MiniMax、DashScope、Ark 和 SiliconF
 
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "Dh-atomheart/assay 星数(近 2 点)"
+    x-axis ["2026-12-26", "2026-12-27"]
+    y-axis "stars" 11 --> 30
+    line [12, 29]
+```
+
+2026-12-26 12 → 2026-12-27 29（+17）
+
 
 ---
 *卡片 v1 · prompt 1.4 · 生成 2026-12-26 · 置信度 high · 依据 README sha `41bf4d77a701` · [字段定义](../../DATASET.md)*

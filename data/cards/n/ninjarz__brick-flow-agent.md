@@ -41,6 +41,18 @@
 > L17: 3. **Make something of your own.** Build with LEGO-compatible parts or Minecraft-style blocks, import a JSON, LDraw
 > L3: A 3D brick-building workspace in your browser. Open a model and make it your own, build from scratch, or start with 
 
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "ninjarz/brick-flow-agent 星数(近 2 点)"
+    x-axis ["2026-12-26", "2026-12-27"]
+    y-axis "stars" 11 --> 13
+    line [12, 12]
+```
+
+2026-12-26 12 → 2026-12-27 12（+0）
+
 
 ---
 *卡片 v1 · prompt 1.4 · 生成 2026-12-26 · 置信度 high · 依据 README sha `7ba2b05cd937` · [字段定义](../../DATASET.md)*

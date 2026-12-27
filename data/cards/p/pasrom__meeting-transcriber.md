@@ -2,9 +2,9 @@
 
 ⭐ 299 · Swift · MIT · 推送 2026-12-26 · [GitHub](https://github.com/pasrom/meeting-transcriber) · [官网](https://meetingtranscriber.app) · 个人维护
 
-**macOS 本地会议转写器：自动录制会议并在设备上转写分讲者**
+**macOS 本地会议转录工具：录制 Teams/Zoom/Webex 并本地转写分人**
 
-面向 macOS 的菜单栏应用：自动检测 Teams/Zoom/Webex 会议并录制应用音频与麦克风双轨，设备端转写（WhisperKit / Parakeet TDT v3 / Cohere Transcribe，可选）、讲话人分离（FluidAudio/CoreML/ANE）与跨会议讲话人识别，生成 Markdown 会议纪要；摘要可接 Claude Code CLI、OpenAI 兼容 API（Ollama/LM Studio 等）或关闭。音频不上传，无需账号。要求 Apple Silicon 与 macOS 14.2+，通过 Homebrew Cask 或源码运行，MKV/WebM 需 ffmpeg。
+面向 macOS 的菜单栏应用，自动检测并录制 Teams、Zoom、Webex 会议，在本机完成语音转写与说话人分离，生成 Markdown 会议纪要；音频不上传、无账号。转写支持 WhisperKit 与 Parakeet 双引擎及自定义词表，纪要摘要可选 Claude CLI、OpenAI 兼容 API（Ollama/LM Studio 等）或关闭。需 Apple Silicon 与 macOS 14.2+，经 Homebrew Cask、DMG 或源码运行；ffmpeg 为可选依赖，仅 MKV/WebM 格式需要。
 
 ## 筛选速览
 
@@ -21,15 +21,16 @@
 ## 能力要点
 
 - 自动检测 Teams/Zoom/Webex 会议并双轨录制（应用音频+麦克风）
-- 设备端转写两引擎可选：WhisperKit（99+ 语言）与 Parakeet TDT v3（25 种欧洲语言）
-- 基于 FluidAudio/CoreML/ANE 的设备端讲话人分离与声纹识别
-- 纪要摘要支持 Claude CLI、OpenAI 兼容 API 或仅存转写
+- 本机转写：WhisperKit（99+语言）与 Parakeet TDT v3（25 种欧洲语言）可选
+- 基于 FluidAudio/CoreML 的本机说话人分离，最多支持 8 人（Nemotron 3）
+- 纪要生成可选 Claude CLI、Ollama/LM Studio 等 OpenAI 兼容端点或仅保存转写文本
 
 ## 适用场景
 
-- 在法务/医疗/NDA 场景下本地转写会议，音频不出本机
-- 为已保存的转写文本批量生成 Markdown 会议纪要
-- 离线环境下完成录制、转写与本地模型摘要
+- 法律/医疗/NDA 等场景下本地留存会议记录
+- 离线环境下转写会议并生成纪要
+- 用本地 LLM 自动产出结构化 Markdown 会议纪要
+- 会议音频与文本不出本机的隐私需求
 
 ## 场景标签
 
@@ -39,20 +40,20 @@
 
 > L3: > **The local-first meeting transcriber for macOS.** Records Teams, Zoom, and Webex calls, transcribes them on-devic
 > L64: - **On-device transcription** — Two engines, selectable in Settings:
-> L69: - **On-device speaker diarization** — FluidAudio via CoreML/ANE — no HuggingFace token needed; three modes: standar
+> L93: - macOS 14.2+ on Apple Silicon (required for CATapDescription audio capture and the Neural Engine)
 
 ## 星数曲线
 
 ```mermaid
 xychart-beta
-    title "pasrom/meeting-transcriber 星数(近 18 点)"
-    x-axis ["2026-11-27", "2026-11-28", "2026-11-30", "2026-12-02", "2026-12-03", "2026-12-04", "2026-12-05", "2026-12-06", "2026-12-07", "2026-12-09", "2026-12-10", "2026-12-12", "2026-12-14", "2026-12-16", "2026-12-18", "2026-12-19", "2026-12-21", "2026-12-26"]
-    y-axis "stars" 266 --> 302
-    line [269, 270, 271, 272, 274, 277, 278, 279, 280, 282, 289, 290, 291, 295, 297, 298, 299, 299]
+    title "pasrom/meeting-transcriber 星数(近 17 点)"
+    x-axis ["2026-11-28", "2026-11-30", "2026-12-02", "2026-12-03", "2026-12-04", "2026-12-05", "2026-12-06", "2026-12-07", "2026-12-09", "2026-12-10", "2026-12-12", "2026-12-14", "2026-12-16", "2026-12-18", "2026-12-19", "2026-12-21", "2026-12-27"]
+    y-axis "stars" 268 --> 301
+    line [270, 271, 272, 274, 277, 278, 279, 280, 282, 289, 290, 291, 295, 297, 298, 299, 299]
 ```
 
-2026-11-27 269 → 2026-12-26 299（+30）
+2026-11-28 270 → 2026-12-27 299（+29）
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-26 · 置信度 high · 依据 README sha `d5c614ea6ccb` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-27 · 置信度 high · 依据 README sha `d6fab944ce68` · [字段定义](../../DATASET.md)*

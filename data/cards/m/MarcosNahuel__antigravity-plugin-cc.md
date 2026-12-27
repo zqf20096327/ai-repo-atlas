@@ -45,13 +45,13 @@
 
 ```mermaid
 xychart-beta
-    title "MarcosNahuel/antigravity-plugin-cc 星数(近 5 点)"
-    x-axis ["2026-11-27", "2026-11-28", "2026-12-10", "2026-12-13", "2026-12-26"]
-    y-axis "stars" 32 --> 36
-    line [33, 34, 35, 34, 34]
+    title "MarcosNahuel/antigravity-plugin-cc 星数(近 4 点)"
+    x-axis ["2026-11-28", "2026-12-10", "2026-12-13", "2026-12-27"]
+    y-axis "stars" 33 --> 36
+    line [34, 35, 34, 34]
 ```
 
-2026-11-27 33 → 2026-12-26 34（+1）
+2026-11-28 34 → 2026-12-27 34（+0）
 
 
 ---

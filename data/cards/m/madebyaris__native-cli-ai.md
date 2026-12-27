@@ -1,36 +1,36 @@
 # madebyaris/native-cli-ai
 
-⭐ 218 · Rust · MIT · 推送 2026-12-26 · [GitHub](https://github.com/madebyaris/native-cli-ai) · [官网](https://nca-cli.com) · 组织维护
+⭐ 218 · Rust · MIT · 推送 2026-12-26 · [GitHub](https://github.com/madebyaris/native-cli-ai) · [官网](https://nca-cli.com) · 个人维护
 
-**Rust 单二进制编码 agent CLI：多 provider、持久会话与 worktree 隔离**
+**为开发者提供单二进制 Rust 终端编码 Agent 编排工具**
 
-以单个 Rust 二进制发布的编码 agent，提供全屏 TUI、行式 REPL、一次性任务与可后台运行并重新接附的会话四种运行方式。会话以 JSON 加事件日志持久化，支持恢复、父子会话谱系，子 agent 在 git worktree 中隔离工作。内置文件、搜索、shell、web 等工具并支持 stdio/HTTP 的 MCP 服务器；上下文按模型窗口压缩且保留完整工具调用。通过 Agent Client Protocol 为桌面客户端服务，并可输出 JSON/NDJSON 供脚本使用。
+nca 是以单个 Rust 二进制分发的编码 Agent，可在全屏 TUI、行式 REPL、一次性任务或可后续 attach 的后台会话中运行，并通过 Agent Client Protocol 为桌面客户端提供服务、输出 JSON/NDJSON 供脚本使用。会话以 JSON 与事件日志保存，支持 resume、父子会话谱系与 git worktree 隔离的子 Agent；内置文件、搜索、shell、web 等工具及 MCP 服务器接入；上下文按模型窗口做压缩，工具输出保持紧凑以降低 token 占用。README 未展示安装段细节（截断于 L146）。
 
 ## 筛选速览
 
 | 维度 | 判定 | 备注 |
 |---|---|---|
-| AI 角色 | `ai-native` | 本体是模型或模型工具 |
+| AI 角色 | `ai-ecosystem` | LLM/agent 周边工具 |
 | 许可风险 | `permissive` | MIT |
 | 部署形态 | `desktop` | 安装包/桌面程序 |
-| 模型依赖 | — | README 未给出锁定关系 |
+| 模型依赖 | locked-api |  |
 | 硬件要求 | — | 无带数字的原话,不猜 |
 | 安装摩擦 | `medium` | 含编译或系统依赖之一 |
 | 成熟度 | — | 结构信号不足 |
 
 ## 能力要点
 
-- 单 Rust 二进制，四种运行形态（TUI/REPL/一次性/后台会话）
-- 会话持久化并可恢复，子 agent 以 git worktree 隔离
-- 内置工具与 MCP 服务器接入，技能从 AGENTS.md 与项目/用户目录发现
-- 通过 ACP 服务桌面客户端，输出 JSON/NDJSON 供脚本调用
+- 三种运行方式：TUI、行式 REPL、一次性或后台会话
+- 会话持久化为 JSON+事件日志，支持 resume 与父子谱系、git worktree 隔离子 Agent
+- 内置工具与 MCP（stdio/HTTP），Skills 从 AGENTS.md 与项目/用户目录发现
+- 通过 ACP 服务 T3 Code、Zed、Termul 等桌面客户端
 
 ## 适用场景
 
-- 在终端里用对话方式让 agent 完成 build/plan/review/fix/test 等编码任务
-- 启动后台会话跑长任务，之后 attach 回去查看进度
-- 在 Zed、T3 Code 等 ACP 桌面客户端中接入该 agent
-- 用脚本或 CI 以 JSON 输出方式调用一次性 agent 任务
+- 在终端中运行编码 Agent 完成项目任务
+- 通过 ACP 将 Agent 接入 Zed、T3 Code 等桌面编辑器
+- 用脚本/JSON 输出批量编排 Agent 任务
+- 用 git worktree 隔离并行运行多个子 Agent
 
 ## 场景标签
 
@@ -39,21 +39,20 @@
 ## 证据(README 行号)
 
 > L5:  Rust-native coding agent. Single binary. Terminal-first.
-> L15: `nca` is a coding agent that ships as one Rust binary. Run it in a full-screen TUI, a line REPL, a one-shot task, o
-> L22: - **Many providers:** MiniMax (default), Command Code, OpenAI, Anthropic, OpenRouter, Alibaba DashScope, and custom
+> L16: `nca` is a coding agent that ships as one Rust binary. Run it in a full-screen TUI, a line REPL, a one-shot task, o
 
 ## 星数曲线
 
 ```mermaid
 xychart-beta
-    title "madebyaris/native-cli-ai 星数(近 9 点)"
-    x-axis ["2026-11-27", "2026-12-04", "2026-12-12", "2026-12-13", "2026-12-15", "2026-12-21", "2026-12-23", "2026-12-24", "2026-12-26"]
+    title "madebyaris/native-cli-ai 星数(近 10 点)"
+    x-axis ["2026-11-28", "2026-12-04", "2026-12-12", "2026-12-13", "2026-12-15", "2026-12-21", "2026-12-23", "2026-12-24", "2026-12-26", "2026-12-27"]
     y-axis "stars" 210 --> 219
-    line [211, 212, 213, 214, 216, 215, 216, 217, 218]
+    line [211, 212, 213, 214, 216, 215, 216, 217, 218, 218]
 ```
 
-2026-11-27 211 → 2026-12-26 218（+7）
+2026-11-28 211 → 2026-12-27 218（+7）
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-24 · 置信度 high · 依据 README sha `4188c6118a4d` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-27 · 置信度 high · 依据 README sha `4b7daf6c6d11` · [字段定义](../../DATASET.md)*

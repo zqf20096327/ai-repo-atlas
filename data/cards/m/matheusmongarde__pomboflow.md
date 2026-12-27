@@ -42,6 +42,18 @@
 > L69: - **IA opcional**, desligada por padrão: Claude com a sua chave ou um modelo local.
 > L175: Desligada por padrão. Com o Claude, o texto da conversa sai da sua máquina e vai para a Anthropic; o Opus 5.6 exig
 
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "matheusmongarde/pomboflow 星数(近 2 点)"
+    x-axis ["2026-12-26", "2026-12-27"]
+    y-axis "stars" 6 --> 10
+    line [7, 9]
+```
+
+2026-12-26 7 → 2026-12-27 9（+2）
+
 
 ---
 *卡片 v1 · prompt 1.4 · 生成 2026-12-26 · 置信度 high · 依据 README sha `11d39296b480` · [字段定义](../../DATASET.md)*

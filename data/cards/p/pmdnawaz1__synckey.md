@@ -41,6 +41,18 @@
 > L126: The 15 built-in providers are **Gemini, Groq, Cerebras, NVIDIA NIM, GitHub Models, Cohere, OpenRouter, Together AI
 > L135: You can also register a custom OpenAI-compatible endpoint in `~/.synckey/config.toml`.
 
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "pmdnawaz1/synckey 星数(近 2 点)"
+    x-axis ["2026-12-26", "2026-12-27"]
+    y-axis "stars" 9 --> 13
+    line [10, 12]
+```
+
+2026-12-26 10 → 2026-12-27 12（+2）
+
 
 ---
 *卡片 v1 · prompt 1.4 · 生成 2026-12-26 · 置信度 mid · 依据 README sha `2f80b000d480` · [字段定义](../../DATASET.md)*

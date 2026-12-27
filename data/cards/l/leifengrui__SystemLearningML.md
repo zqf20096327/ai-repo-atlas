@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "leifengrui/SystemLearningML 星数(近 2 点)"
-    x-axis ["2026-11-27", "2026-12-26"]
-    y-axis "stars" 32 --> 34
-    line [33, 33]
+    x-axis ["2026-11-28", "2026-12-27"]
+    y-axis "stars" 32 --> 35
+    line [33, 34]
 ```
 
-2026-11-27 33 → 2026-12-26 33（+0）
+2026-11-28 33 → 2026-12-27 34（+1）
 
 
 ---

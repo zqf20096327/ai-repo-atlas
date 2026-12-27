@@ -40,6 +40,18 @@
 > L18: TokenWing is the engine inside Run My AI. It streams the routed experts of MoE models from NVMe, so models far larg
 > L51: ./llama-server -m MODEL.gguf -c 65536 --moe-stream model
 
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "runmyai/tokenwing 星数(近 2 点)"
+    x-axis ["2026-12-26", "2026-12-27"]
+    y-axis "stars" 122 --> 125
+    line [123, 124]
+```
+
+2026-12-26 123 → 2026-12-27 124（+1）
+
 
 ---
 *卡片 v1 · prompt 1.4 · 生成 2026-12-26 · 置信度 high · 依据 README sha `76a7f2a75730` · [字段定义](../../DATASET.md)*

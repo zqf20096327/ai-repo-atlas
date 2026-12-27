@@ -41,6 +41,18 @@
 > L3: これはComfyUIのカスタムノードです。
 > L11: - 指定数で減色して色相/彩度/輝度の変更を行う
 
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "852wa/ComfyUI-ColorshiftColor 星数(近 2 点)"
+    x-axis ["2026-12-26", "2026-12-27"]
+    y-axis "stars" 55 --> 57
+    line [56, 56]
+```
+
+2026-12-26 56 → 2026-12-27 56（+0）
+
 
 ---
 *卡片 v1 · prompt 1.4 · 生成 2026-12-26 · 置信度 high · 依据 README sha `030c823d21a8` · [字段定义](../../DATASET.md)*

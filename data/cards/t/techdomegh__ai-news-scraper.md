@@ -46,12 +46,12 @@ Python 应用：用 Beautiful Soup 与 Requests 抓取新闻文章的标题、�
 ```mermaid
 xychart-beta
     title "techdomegh/ai-news-scraper 星数(近 2 点)"
-    x-axis ["2026-11-27", "2026-12-26"]
+    x-axis ["2026-11-28", "2026-12-27"]
     y-axis "stars" 14 --> 16
     line [15, 15]
 ```
 
-2026-11-27 15 → 2026-12-26 15（+0）
+2026-11-28 15 → 2026-12-27 15（+0）
 
 
 ---

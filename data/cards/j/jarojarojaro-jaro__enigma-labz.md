@@ -46,12 +46,12 @@ Enigma LABZ 发布的单卡（RX 7900 XTX 24GB，Linux）本地 LLM 运行配置
 ```mermaid
 xychart-beta
     title "jarojarojaro-jaro/enigma-labz 星数(近 2 点)"
-    x-axis ["2026-12-25", "2026-12-26"]
-    y-axis "stars" 17 --> 19
-    line [18, 18]
+    x-axis ["2026-12-25", "2026-12-27"]
+    y-axis "stars" 17 --> 21
+    line [18, 20]
 ```
 
-2026-12-25 18 → 2026-12-26 18（+0）
+2026-12-25 18 → 2026-12-27 20（+2）
 
 
 ---

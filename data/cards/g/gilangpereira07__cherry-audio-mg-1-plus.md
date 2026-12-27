@@ -44,13 +44,13 @@
 
 ```mermaid
 xychart-beta
-    title "gilangpereira07/cherry-audio-mg-1-plus 星数(近 3 点)"
-    x-axis ["2026-12-24", "2026-12-25", "2026-12-26"]
-    y-axis "stars" 20 --> 288
-    line [42, 179, 266]
+    title "gilangpereira07/cherry-audio-mg-1-plus 星数(近 4 点)"
+    x-axis ["2026-12-24", "2026-12-25", "2026-12-26", "2026-12-27"]
+    y-axis "stars" 9 --> 414
+    line [42, 179, 266, 381]
 ```
 
-2026-12-24 42 → 2026-12-26 266（+224）
+2026-12-24 42 → 2026-12-27 381（+339）
 
 
 ---

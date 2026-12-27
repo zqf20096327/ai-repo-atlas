@@ -41,6 +41,18 @@ ZENITH 以库/CLI/MCP server 形式运行在应用进程内，无需数据库服
 > L56: ## Use it with your agent framework
 > L153: `go get github.com/shramanb113/ZENITH/pkg/zenith` (0.2.1 or later). For search by meaning, pass your API key (`zen
 
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "shramanb113/ZENITH 星数(近 2 点)"
+    x-axis ["2026-12-26", "2026-12-27"]
+    y-axis "stars" 34 --> 36
+    line [35, 35]
+```
+
+2026-12-26 35 → 2026-12-27 35（+0）
+
 
 ---
 *卡片 v1 · prompt 1.4 · 生成 2026-12-26 · 置信度 mid · 依据 README sha `ece7f1b6cc6a` · [字段定义](../../DATASET.md)*

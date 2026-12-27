@@ -45,13 +45,13 @@
 
 ```mermaid
 xychart-beta
-    title "hdmotionpersonal/REDsMiniMaxOutpaint 星数(近 4 点)"
-    x-axis ["2026-12-21", "2026-12-22", "2026-12-23", "2026-12-26"]
+    title "hdmotionpersonal/REDsMiniMaxOutpaint 星数(近 5 点)"
+    x-axis ["2026-12-21", "2026-12-22", "2026-12-23", "2026-12-26", "2026-12-27"]
     y-axis "stars" 3 --> 17
-    line [4, 14, 15, 16]
+    line [4, 14, 15, 16, 16]
 ```
 
-2026-12-21 4 → 2026-12-26 16（+12）
+2026-12-21 4 → 2026-12-27 16（+12）
 
 
 ---

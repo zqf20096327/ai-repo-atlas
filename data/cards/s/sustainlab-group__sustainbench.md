@@ -40,6 +40,18 @@ SustainBench 收录跨 7 个 SDG 的 15 个基准任务，覆盖贫困、农业�
 > L12: SustainBench is a collection of 15 benchmark tasks across 7 SDGs, including tasks related to economic development, 
 > L21: SustainBench provides datasets and standardized benchmarks for 15 SDG-related tasks, listed below. Details for each
 
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "sustainlab-group/sustainbench 星数(近 2 点)"
+    x-axis ["2026-12-26", "2026-12-27"]
+    y-axis "stars" 122 --> 124
+    line [123, 123]
+```
+
+2026-12-26 123 → 2026-12-27 123（+0）
+
 
 ---
 *卡片 v1 · prompt 1.4 · 生成 2026-12-26 · 置信度 high · 依据 README sha `197737ec25c8` · [字段定义](../../DATASET.md)*

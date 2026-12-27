@@ -41,6 +41,18 @@ Twenty 是一个开源 CRM，提供联系人、公司、商机与销售管道管
 > L20: - Contacts, companies, deals and pipelines
 > L23: - Self-hosted with Docker; also hosted cloud
 
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "binkljinokef/twenty 星数(近 2 点)"
+    x-axis ["2026-12-26", "2026-12-27"]
+    y-axis "stars" 151 --> 153
+    line [152, 152]
+```
+
+2026-12-26 152 → 2026-12-27 152（+0）
+
 
 ---
 *卡片 v1 · prompt 1.4 · 生成 2026-12-26 · 置信度 mid · 依据 README sha `eac3ecf29b51` · [字段定义](../../DATASET.md)*

@@ -42,6 +42,18 @@
 > L19: QuodPaper reads scientific papers with you. Ask a question and each point of the answer links to the page it comes 
 > L101: Connect the model you already use: **OpenAI**, **Anthropic**, **Ollama**, or any **OpenAI-compatible** server such
 
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "mtahator/QuodPaper 星数(近 2 点)"
+    x-axis ["2026-12-26", "2026-12-27"]
+    y-axis "stars" 3 --> 5
+    line [4, 4]
+```
+
+2026-12-26 4 → 2026-12-27 4（+0）
+
 
 ---
 *卡片 v1 · prompt 1.4 · 生成 2026-12-26 · 置信度 high · 依据 README sha `a137bed81174` · [字段定义](../../DATASET.md)*

@@ -41,6 +41,18 @@ NAPKIN 是针对 AMD Ryzen AI Max+ 395（gfx1151 GPU + XDNA 2 NPU，128 GB 共�
 > L20: NAPKIN downloads a model, loads it into GPU memory and serves it on your machine, with an **OpenAI and Anthropic co
 > L21: API**, a web chat and a live dashboard. It does not wrap llama.cpp, vLLM or PyTorch: the GPU kernels, the weight lo
 
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "mavizao/napkin 星数(近 2 点)"
+    x-axis ["2026-12-26", "2026-12-27"]
+    y-axis "stars" 15 --> 19
+    line [16, 18]
+```
+
+2026-12-26 16 → 2026-12-27 18（+2）
+
 
 ---
 *卡片 v1 · prompt 1.4 · 生成 2026-12-26 · 置信度 high · 依据 README sha `64fda2b9fb6a` · [字段定义](../../DATASET.md)*

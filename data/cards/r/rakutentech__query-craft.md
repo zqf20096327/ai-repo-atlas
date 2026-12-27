@@ -41,6 +41,18 @@ QueryCraft 是一个 Web 应用：用户连接自己的数据库（默认 SQLite
 > L7: - Natural language to SQL conversion
 > L83:  - Type your question in natural language
 
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "rakutentech/query-craft 星数(近 2 点)"
+    x-axis ["2026-12-26", "2026-12-27"]
+    y-axis "stars" 22 --> 24
+    line [23, 23]
+```
+
+2026-12-26 23 → 2026-12-27 23（+0）
+
 
 ---
 *卡片 v1 · prompt 1.4 · 生成 2026-12-26 · 置信度 high · 依据 README sha `fd531eef3530` · [字段定义](../../DATASET.md)*

@@ -45,12 +45,12 @@ langchain-ai 组织维护的集成库，用 Postgres 后端实现 LangChain 核�
 ```mermaid
 xychart-beta
     title "langchain-ai/langchain-postgres 星数(近 2 点)"
-    x-axis ["2026-11-27", "2026-12-26"]
-    y-axis "stars" 281 --> 283
-    line [282, 282]
+    x-axis ["2026-11-28", "2026-12-27"]
+    y-axis "stars" 281 --> 284
+    line [282, 283]
 ```
 
-2026-11-27 282 → 2026-12-26 282（+0）
+2026-11-28 282 → 2026-12-27 283（+1）
 
 
 ---

@@ -45,12 +45,12 @@ docs.weaviate.io 的源仓库，收录 Weaviate 向量数据库、Weaviate Cloud
 ```mermaid
 xychart-beta
     title "weaviate/docs 星数(近 3 点)"
-    x-axis ["2026-11-27", "2026-12-12", "2026-12-26"]
+    x-axis ["2026-11-28", "2026-12-12", "2026-12-27"]
     y-axis "stars" 19 --> 22
     line [20, 21, 21]
 ```
 
-2026-11-27 20 → 2026-12-26 21（+1）
+2026-11-28 20 → 2026-12-27 21（+1）
 
 
 ---

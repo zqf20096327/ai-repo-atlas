@@ -45,12 +45,12 @@ Home Assistant OS/Supervised 环境的 Add-on，将 Google Antigravity CLI（agy
 ```mermaid
 xychart-beta
     title "morhimi/ha-antigravity-app 星数(近 3 点)"
-    x-axis ["2026-12-04", "2026-12-25", "2026-12-26"]
-    y-axis "stars" 2 --> 11
-    line [3, 10, 10]
+    x-axis ["2026-12-04", "2026-12-25", "2026-12-27"]
+    y-axis "stars" 2 --> 12
+    line [3, 10, 11]
 ```
 
-2026-12-04 3 → 2026-12-26 10（+7）
+2026-12-04 3 → 2026-12-27 11（+8）
 
 
 ---

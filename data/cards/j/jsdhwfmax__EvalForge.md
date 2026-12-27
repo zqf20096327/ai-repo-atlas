@@ -2,9 +2,9 @@
 
 ⭐ 172 · Python · MIT · 推送 2026-12-26 · [GitHub](https://github.com/jsdhwfmax/EvalForge) · 个人维护
 
-**面向 CI 的 RAG/AI 评测证据与质量门禁工具，输出多格式报告**
+**RAG 应用发布前的离线评估证据与质量门禁工具**
 
-将 AI 评测结果转化为可审查的发布证据：导入 promptfoo、Ragas、DeepEval 的结果文件（或任意扁平数值摘要），套用带版本的政策门禁（绝对阈值、基线增量、单位/方向契约），在现有 CI 中输出 JSON、JUnit、SARIF 与 Markdown 报告，回归时返回非零退出码。内置离线 RAG 评测器（BM25/向量/混合检索、确定性指标），无需模型 key 或托管账号；gate 仅两个直接依赖。提供 CLI、FastAPI、Streamlit 看板、GitHub Action 与 Docker Compose。v0.6.0 alpha，自述仍在寻求独立验证的下游采用。
+EvalForge 把 AI 评估结果转换为可审查的发布证据：导入 promptfoo、Ragas 或 DeepEval 的结果，按版本化策略执行阈值与基线对比门禁，并输出 JSON、JUnit、SARIF、Markdown 报告供 CI 使用。门禁离线运行，仅两个直接依赖，无需托管账户；内置 BM25/向量/混合检索的 RAG 评估器可在无模型密钥下复现完整流程。提供 PyPI 包、FastAPI 服务、CLI、Streamlit 面板与 GitHub 复合 Action。当前为 v0.6.0 alpha，尚在寻求经独立验证的下沉采用。
 
 ## 筛选速览
 
@@ -20,39 +20,38 @@
 
 ## 能力要点
 
-- 导入 promptfoo/Ragas/DeepEval 结果为统一可移植 JSON 工件
-- 政策门禁：绝对阈值、基线增量、单位/方向契约、数据集指纹可比性校验
-- 输出 JSON/JUnit/SARIF/Markdown 报告，回归时 CI 非零退出
-- 内置离线 RAG 评测器，无需模型 key 与托管服务
+- 评估器中立的版本化 JSON 证据与 JSON Schema
+- 门禁输出 JSON/JUnit XML/SARIF 2.1.0 报告并在回归时返回非零退出码
+- 数据集指纹、配置快照与指标版本标识保障基线可比性
+- SHA-256 输入/策略摘要的审计证据
 
 ## 适用场景
 
-- 在 CI 中对 RAG 应用做发布前质量门禁与回归阻断
-- 把不同评测框架的结果统一为可比、可审计的发布证据
-- 无托管服务地跑基线/候选对比与安全、成本、延迟检查
+- 在 CI 中用阈值和基线对比拦截 RAG 质量回归
+- 统一 promptfoo/Ragas/DeepEval 等不同评估框架的结果格式
+- 为发布流程留档机器可读的质量证据
 
 ## 场景标签
 
-`模型评测` `MLOps` · 领域:评测与运维
+`模型评测` `RAG` `MLOps` · 领域:评测与运维
 
 ## 证据(README 行号)
 
 > L12: EvalForge turns AI evaluation results into reviewable release evidence. Import promptfoo, Ragas, or supported DeepE
 > L24: EvalForge provides that missing, deliberately narrow interoperability layer. It does not try to replace Ragas, Deep
-> L32: 5. Emit a portable artifact plus JSON, JUnit, and SARIF reports; return a non-zero exit code on regression.
 
 ## 星数曲线
 
 ```mermaid
 xychart-beta
     title "jsdhwfmax/EvalForge 星数(近 4 点)"
-    x-axis ["2026-11-27", "2026-12-16", "2026-12-20", "2026-12-26"]
+    x-axis ["2026-11-28", "2026-12-16", "2026-12-20", "2026-12-27"]
     y-axis "stars" 170 --> 195
     line [193, 181, 172, 172]
 ```
 
-2026-11-27 193 → 2026-12-26 172（-21）
+2026-11-28 193 → 2026-12-27 172（-21）
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-10-22 · 置信度 high · 依据 README sha `891a1e1345b1` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-27 · 置信度 high · 依据 README sha `3580b0f37ecc` · [字段定义](../../DATASET.md)*

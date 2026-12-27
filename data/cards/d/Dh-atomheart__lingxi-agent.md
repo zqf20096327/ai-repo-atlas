@@ -46,13 +46,13 @@
 
 ```mermaid
 xychart-beta
-    title "Dh-atomheart/lingxi-agent 星数(近 2 点)"
-    x-axis ["2026-12-25", "2026-12-26"]
-    y-axis "stars" 14 --> 31
-    line [15, 30]
+    title "Dh-atomheart/lingxi-agent 星数(近 3 点)"
+    x-axis ["2026-12-25", "2026-12-26", "2026-12-27"]
+    y-axis "stars" 14 --> 33
+    line [15, 30, 32]
 ```
 
-2026-12-25 15 → 2026-12-26 30（+15）
+2026-12-25 15 → 2026-12-27 32（+17）
 
 
 ---

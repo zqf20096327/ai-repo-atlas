@@ -41,6 +41,18 @@
 > L15: - **Durable AI operations** through Operator sessions and workflow-scoped agents with typed, auditable actions.
 > L111: - **Run-scoped capabilities**: Workflows select the servers and tools exposed to an AI Agent for that immutable ru
 
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "zebbern/Sentris 星数(近 2 点)"
+    x-axis ["2026-12-26", "2026-12-27"]
+    y-axis "stars" 9 --> 11
+    line [10, 10]
+```
+
+2026-12-26 10 → 2026-12-27 10（+0）
+
 
 ---
 *卡片 v1 · prompt 1.4 · 生成 2026-12-26 · 置信度 high · 依据 README sha `f48439e3ad64` · [字段定义](../../DATASET.md)*

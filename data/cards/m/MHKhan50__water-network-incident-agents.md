@@ -41,6 +41,18 @@ AquaSentinel 是面向供水管网事件（漏水、水压损失、污染警报�
 > L15: - Scores urgency using a transparent heuristic over loss, population impact, critical sites, recency, and evidence 
 > L21: ## Six-agent workflow
 
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "MHKhan50/water-network-incident-agents 星数(近 2 点)"
+    x-axis ["2026-12-26", "2026-12-27"]
+    y-axis "stars" 5 --> 7
+    line [6, 6]
+```
+
+2026-12-26 6 → 2026-12-27 6（+0）
+
 
 ---
 *卡片 v1 · prompt 1.4 · 生成 2026-12-26 · 置信度 high · 依据 README sha `90f7af81774e` · [字段定义](../../DATASET.md)*

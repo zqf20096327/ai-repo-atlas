@@ -2,9 +2,9 @@
 
 ⭐ 73 · Python · Apache-2.0 · 推送 2026-12-26 · [GitHub](https://github.com/airmang/python-hwpx-automation) · [官网](https://pypi.org/project/hwpx-mcp-server/) · 个人维护
 
-**无需 Hancom Office 的 HWPX 文档自动化库与 MCP 服务器**
+**让 AI 代理读写校验本地 HWPX 文档的 MCP 服务器**
 
-在 python-hwpx 引擎之上提供 HWPX（韩国 OWPML 标准）文档的实务自动化：按名称标签填表并保留原格式、从 Markdown/JSON 规格生成含甘特图与预算表的文档、邮件合并批量生成证书、页面适配/数字校验/打印检查等核验命令。同时提供 hwpx CLI、MCP 服务器与 Claude Code/Codex 插件，使 AI 代理能在副本上通过验证过的工具操作本地文档；支持 Ollama 等本地小模型抽取表单值并经人工审核后保存。依赖 Python 3.10+ 与 python-hwpx 7.0+。
+在 python-hwpx 引擎之上提供韩文 HWPX/HWP 文档的实务自动化层：保留原格式按名称标签填充表单、Markdown/JSON 规格生成报告、CSV/Excel 邮件合并、页数与数字核对、个人信息扫描等，附 hwpx CLI。通过 MCP 服务器接入 Claude Code、Codex 等代理客户端，编辑均在副本上进行并经安全门校验。依赖 Python 3.10+ 与 python-hwpx 7.0+，无需安装 Hancom Office。
 
 ## 筛选速览
 
@@ -20,39 +20,40 @@
 
 ## 能力要点
 
-- 名称标签定位填表，保留原格式并事后验证改动范围
-- Markdown 与 document_plan.v1 JSON 规格编译为 HWPX
-- MCP 服务器与 Claude Code/Codex 插件，代理仅通过验证工具操作文档副本
-- LocalTask API 配合 Ollama 本地模型抽取表单值，保存前需人工审核
+- MCP 服务器支持 Claude Desktop/VS Code/Gemini CLI 等客户端配置
+- 表单填充保留原文档结构并用 analyze/apply/verify 三步验证
+- LocalTask/LocalChat API 支持经 Ollama 或 OpenAI 兼容服务器的本地小模型抽取字段
+- 提供 hwpx CLI 及页面适配、数字核验、文风检查等校验命令
 
 ## 适用场景
 
-- 机关/学校下发的申请表、计划书保持原版式只填值
-- 把会议纪要 Markdown 转成公文体 HWPX 报告
-- 按 Excel 名单批量生成奖状、结业证书
-- 让 Claude 等 AI 代理读取、修改、检查本地 HWPX 文件
+- 机构下发表单不改动版式仅填值并校验
+- 会议纪要 Markdown 自动转公函报告
+- 名单批量生成证书类文档
+- AI 代理在副本上安全编辑 HWPX 文档
 
 ## 场景标签
 
-`文档解析` `AI 写作` · 领域:内容生成
+`文档解析` · 领域:知识与检索
 
 ## 证据(README 行号)
 
 > L70: python-hwpx가 HWPX 공개 표준(OWPML, KS X 6101)에 맞춰 문서를 읽고 쓰는 엔진이라면,
+> L71: 이 패키지는 그 위에서 실무 자동화(양식 채우기·메일 머지·보고서 생성·미리보기·한컴 렌더)와 AI 에이전트 연동을 맡습니다.
 > L77: |🔌|`python-hwpx-automation`|변환·양식 채움·메일 머지·미리보기·보고서 서식, `hwpx` CLI, MCP 서버, Claude Code·Codex 플러그인 (이 저장소)|
 
 ## 星数曲线
 
 ```mermaid
 xychart-beta
-    title "airmang/python-hwpx-automation 星数(近 6 点)"
-    x-axis ["2026-11-27", "2026-11-28", "2026-12-03", "2026-12-12", "2026-12-22", "2026-12-26"]
-    y-axis "stars" 68 --> 74
-    line [69, 70, 71, 72, 73, 73]
+    title "airmang/python-hwpx-automation 星数(近 5 点)"
+    x-axis ["2026-11-28", "2026-12-03", "2026-12-12", "2026-12-22", "2026-12-27"]
+    y-axis "stars" 69 --> 74
+    line [70, 71, 72, 73, 73]
 ```
 
-2026-11-27 69 → 2026-12-26 73（+4）
+2026-11-28 70 → 2026-12-27 73（+3）
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-23 · 置信度 high · 依据 README sha `403a97e76545` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-27 · 置信度 high · 依据 README sha `613d04634689` · [字段定义](../../DATASET.md)*

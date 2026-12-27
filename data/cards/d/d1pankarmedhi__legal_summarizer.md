@@ -41,6 +41,18 @@ ClauseSense 是一个全栈 RAG 应用：上传合同 PDF（≤25MB、≤200页�
 > L28: This project demonstrates a practical, end-to-end **Retrieval-Augmented Generation (RAG)** system for one focused t
 > L36: - **Make the LLM swappable and optional.** The same backend talks to OpenAI-compatible APIs, a local Ollama instanc
 
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "d1pankarmedhi/legal_summarizer 星数(近 2 点)"
+    x-axis ["2026-12-26", "2026-12-27"]
+    y-axis "stars" 23 --> 25
+    line [24, 24]
+```
+
+2026-12-26 24 → 2026-12-27 24（+0）
+
 
 ---
 *卡片 v1 · prompt 1.4 · 生成 2026-12-26 · 置信度 mid · 依据 README sha `b72ebc7b7ff9` · [字段定义](../../DATASET.md)*

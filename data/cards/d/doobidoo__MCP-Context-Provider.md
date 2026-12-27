@@ -45,12 +45,12 @@ TypeScript 编写的 MCP 服务器，为 Claude Desktop 与 Claude Code 提供�
 ```mermaid
 xychart-beta
     title "doobidoo/MCP-Context-Provider 星数(近 3 点)"
-    x-axis ["2026-11-27", "2026-12-03", "2026-12-26"]
+    x-axis ["2026-11-28", "2026-12-03", "2026-12-27"]
     y-axis "stars" 30 --> 33
     line [31, 32, 32]
 ```
 
-2026-11-27 31 → 2026-12-26 32（+1）
+2026-11-28 31 → 2026-12-27 32（+1）
 
 
 ---

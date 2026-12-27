@@ -2,9 +2,9 @@
 
 ⭐ 111 · JavaScript · MIT · 推送 2026-12-26 · [GitHub](https://github.com/MiniMax-AI/MiniMax-Code-MiniApps) · [官网](https://agent.minimax.io/docs/miniapp/overview) · 组织维护 · 中文 README
 
-**MiniMax Code 桌面应用的社区 MiniApp 插件目录**
+**MiniMax Code 桌面应用的社区 MiniApp 插件合集仓库**
 
-面向 MiniMax Code 桌面应用的官方社区插件仓库：插件以 MiniMax Plugin 形式打包，按作者目录组织，社区可通过 pull request 提交，用户下载后手动安装进 MiniMax Code。架构分四层（Electron 宿主、Chromium 展示层、Node.js 应用层、连接器/MCP 能力层），凭据与控制保留在宿主。收录约 30 个插件，含直播控制台、Token 用量看板、视频/图像编辑、3D 模型查看器、Bot 团队等，部分为官方插件且要求 MiniMax Code 3.1.2 及以上。
+MiniMax Code 桌面应用的官方社区插件仓库：将打包为 MiniMax Plugin 的交互式应用（MiniApps）按作者目录组织，开发者可通过 PR 贡献插件，用户下载后在 MiniMax Code 中手动安装。收录约 28 个插件，覆盖直播控制、Token 用量统计、视频/图像编辑、CAD 模型查看、Git 历史可视化、番茄钟等。架构上插件运行于 Electron 宿主中，分展示层、Node 应用层与连接器/MCP 数据访问层，Agent 通过宿主 MCP 客户端通信。要求已安装 MiniMax Code。
 
 ## 筛选速览
 
@@ -20,39 +20,39 @@
 
 ## 能力要点
 
-- 按 plugins/<github-username>/<plugin-id>/ 组织的社区插件包，含源码与使用说明
-- 四层架构：Electron 宿主、Chromium 展示、Node.js 应用、Connector/MCP 能力接入
-- 约 30 个插件覆盖直播控制、Token 用量、视频/图像编辑、CAD 查看等场景
-- 强调 Human-in-the-Loop：Agent 执行、人可随时审查、编辑、确认
+- 约 28 个社区贡献插件，按 plugins/<用户名>/<插件id> 目录组织
+- 四层架构：Electron 宿主管理、Chromium 展示层、Node.js 应用层、连接器与 MCP 访问
+- 插件可接入 MCP 服务器与宿主 Connector，凭据由宿主托管
+- 包含官方插件（Self-drive Route Planner、MiniMax Bot）
 
 ## 适用场景
 
-- 为 MiniMax Code 桌面应用查找和安装社区插件
-- 以现有插件源码为起点开发自己的 MiniApp 插件
-- 在直播、看板、视频剪辑等专业工作流中接入 Agent 能力
+- 为 MiniMax Code 桌面应用查找并安装现成插件
+- 下载插件源码作为自己开发 MiniApp 的起点
+- 通过 PR 向社区贡献自制的 MiniApp 插件
 
 ## 场景标签
 
- · 领域:AI 应用生态/插件平台
+ · 领域:AI Agent 插件生态
 
 ## 证据(README 行号)
 
 > L5: The official community repository for **MiniApps built for the MiniMax Code desktop app**. Discover useful tools, pl
+> L11: This repository is open to the community: anyone can contribute a MiniApp plugin by opening a pull request. MiniApp
 > L43: MiniApps run inside the MiniMax Code desktop host through four cooperating layers:
-> L45: - **Host management:** The host provides Electron page hosting, runtime services, plugin installation and publishin
 
 ## 星数曲线
 
 ```mermaid
 xychart-beta
-    title "MiniMax-AI/MiniMax-Code-MiniApps 星数(近 18 点)"
-    x-axis ["2026-11-27", "2026-11-28", "2026-12-03", "2026-12-05", "2026-12-07", "2026-12-09", "2026-12-10", "2026-12-12", "2026-12-13", "2026-12-14", "2026-12-15", "2026-12-17", "2026-12-19", "2026-12-20", "2026-12-22", "2026-12-24", "2026-12-25", "2026-12-26"]
-    y-axis "stars" 81 --> 112
-    line [83, 84, 86, 87, 88, 89, 93, 97, 98, 99, 100, 101, 103, 104, 107, 108, 110, 110]
+    title "MiniMax-AI/MiniMax-Code-MiniApps 星数(近 17 点)"
+    x-axis ["2026-11-28", "2026-12-03", "2026-12-05", "2026-12-07", "2026-12-09", "2026-12-10", "2026-12-12", "2026-12-13", "2026-12-14", "2026-12-15", "2026-12-17", "2026-12-19", "2026-12-20", "2026-12-22", "2026-12-24", "2026-12-25", "2026-12-27"]
+    y-axis "stars" 82 --> 113
+    line [84, 86, 87, 88, 89, 93, 97, 98, 99, 100, 101, 103, 104, 107, 108, 110, 111]
 ```
 
-2026-11-27 83 → 2026-12-26 110（+27）
+2026-11-28 84 → 2026-12-27 111（+27）
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-26 · 置信度 high · 依据 README sha `5ce6f96d415a` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-27 · 置信度 high · 依据 README sha `038530d582b5` · [字段定义](../../DATASET.md)*

@@ -44,13 +44,13 @@
 
 ```mermaid
 xychart-beta
-    title "HuyLe82US/awesome-seedance-prompts 星数(近 4 点)"
-    x-axis ["2026-11-27", "2026-11-28", "2026-12-10", "2026-12-26"]
-    y-axis "stars" 72 --> 76
-    line [73, 74, 75, 75]
+    title "HuyLe82US/awesome-seedance-prompts 星数(近 3 点)"
+    x-axis ["2026-11-28", "2026-12-10", "2026-12-27"]
+    y-axis "stars" 73 --> 76
+    line [74, 75, 75]
 ```
 
-2026-11-27 73 → 2026-12-26 75（+2）
+2026-11-28 74 → 2026-12-27 75（+1）
 
 
 ---

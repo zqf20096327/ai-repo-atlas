@@ -46,12 +46,12 @@ IntelliJ 平台插件，在 IDE 内提供多 Agent 系统：按托尔金角色�
 ```mermaid
 xychart-beta
     title "GiacomoSaccaggi/Celebrimbot 星数(近 2 点)"
-    x-axis ["2026-11-27", "2026-12-26"]
+    x-axis ["2026-11-28", "2026-12-27"]
     y-axis "stars" 12 --> 14
     line [13, 13]
 ```
 
-2026-11-27 13 → 2026-12-26 13（+0）
+2026-11-28 13 → 2026-12-27 13（+0）
 
 
 ---

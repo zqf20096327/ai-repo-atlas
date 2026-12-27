@@ -2,9 +2,9 @@
 
 ⭐ 139 · Python · MIT · 推送 2026-12-26 · [GitHub](https://github.com/ChrisChen667788/pixcull) · [官网](https://github.com/ChrisChen667788/pixcull) · 个人维护 · 中文 README
 
-**面向职业摄影师的本地 AI 选片工具：打分并给出理由**
+**面向职业摄影师的本地优先 AI 选片工具，给出评分与理由**
 
-在本地机器上运行的摄影选片（culling）工具：将照片分为保留/待定/淘汰，按技术、主体、构图、光线、瞬间、美学六轴打分并给出可读的理由与建议。强调本地优先——RAW 文件不上传，可选 DeepSeek 云评审使用用户自己的 API token。输出 XMP sidecar 供 Lightroom 与 Capture One 原生读取，支持 IPTC 说明、HTML 画廊、本地人脸聚类、GPS 聚类、连拍峰值排序、iOS 配套应用与视频选片。MIT 许可，Python 实现，PyPI 分发。
+PixCull 在本机完成 RAW 解码、六轴评分（技术/主体/构图/光线/瞬间/美感）、人脸聚类与 GPS 聚类，将照片分为保留/待定/淘汰，并为每帧生成可向客户解释的文字理由与引用摄影经典的建议。以 PyPI 包发布 Python 应用，通过 XMP sidecar 与 Lightroom、Capture One 衔接，支持联机拍摄监听、连拍峰值排序、主动学习队列与 iOS 伴侣应用（需自行用 Xcode 构建）。可选 DeepSeek 云端评审使用用户自己的 API token，照片不离开磁盘。
 
 ## 筛选速览
 
@@ -20,40 +20,40 @@
 
 ## 能力要点
 
-- 六轴评分体系，每轴 1–5 星并附理由与引典建议
-- 本地运行：RAW 解码、评分、人脸、GPS 均在本地执行，照片不上传
-- InsightFace ArcFace 嵌入 + DBSCAN 跨批次人脸库
-- XMP sidecar 导出，Lightroom 与 Capture One 原生识别
+- 六轴评分且每轴附简短理由，支持 10 个题材纵向预设
+- InsightFace ArcFace 嵌入 + DBSCAN 的本地人脸跨批次库
+- XMP/IPTC/HTML 画廊导出，Lightroom 与 Capture One 原生读取
+- 主动学习队列：根据用户修正调整轴权重与个人风格
 
 ## 适用场景
 
-- 婚礼/活动摄影师批量选片且需向客户解释淘汰理由
-- 受 NDA 或 IP 合同约束不能上传客户照片的场景
-- 连拍同一场景自动挑选峰值帧并保留前后帧
-- 通过修正反馈学习个人选片偏好（主动学习队列）
+- 婚礼/活动摄影师在不上传客户照片的前提下批量选片
+- 向客户解释每张照片的取舍理由并留审计痕迹
+- 联机拍摄时对每张新照片实时给出保留/淘汰判断
+- 视频素材按同一六轴加时间轴评分并按镜头边界切分候选
 
 ## 场景标签
 
-`图像视频处理` · 领域:感知与多模态
+ · 领域:摄影/创意工具
 
 ## 证据(README 行号)
 
-> L28:  PixCull sorts a shoot into keep, maybe and cull, scores every frame on six
-> L78: - **Local-first.** RAW decode, scoring, faces, GPS — everything runs
-> L110: 1. **6-axis rubric scoring.** Technical, subject, composition, light,
+> L98: - **Local-first.** RAW decode, scoring, faces, GPS — everything runs
+> L130: 1. **6-axis rubric scoring.** Technical, subject, composition, light,
+> L153: 4. **Local face clustering.** InsightFace ArcFace embeddings →
 
 ## 星数曲线
 
 ```mermaid
 xychart-beta
     title "ChrisChen667788/pixcull 星数(近 9 点)"
-    x-axis ["2026-11-27", "2026-11-30", "2026-12-09", "2026-12-10", "2026-12-16", "2026-12-20", "2026-12-24", "2026-12-25", "2026-12-26"]
+    x-axis ["2026-11-28", "2026-11-30", "2026-12-09", "2026-12-10", "2026-12-16", "2026-12-20", "2026-12-24", "2026-12-25", "2026-12-27"]
     y-axis "stars" 134 --> 146
     line [142, 143, 144, 145, 135, 136, 137, 139, 139]
 ```
 
-2026-11-27 142 → 2026-12-26 139（-3）
+2026-11-28 142 → 2026-12-27 139（-3）
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-18 · 置信度 high · 依据 README sha `fb1f378dfd10` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-27 · 置信度 high · 依据 README sha `dd75a9825c54` · [字段定义](../../DATASET.md)*

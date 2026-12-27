@@ -44,13 +44,13 @@ DSH（Cordis）插件，为 AI 提供_uid 0_的 Android 命令通道，由 Cordi
 
 ```mermaid
 xychart-beta
-    title "ajajdgsjajwf-wq/dsh-android-root-shell 星数(近 2 点)"
-    x-axis ["2026-12-25", "2026-12-26"]
+    title "ajajdgsjajwf-wq/dsh-android-root-shell 星数(近 3 点)"
+    x-axis ["2026-12-25", "2026-12-26", "2026-12-27"]
     y-axis "stars" 2 --> 5
-    line [3, 4]
+    line [3, 4, 4]
 ```
 
-2026-12-25 3 → 2026-12-26 4（+1）
+2026-12-25 3 → 2026-12-27 4（+1）
 
 
 ---

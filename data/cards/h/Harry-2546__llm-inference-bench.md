@@ -41,6 +41,18 @@
 > L3: Reproducible benchmark harnesses and measurement discipline for multi-GPU LLM serving — developed on a 4×RTX 5090 ri
 > L5: These are the tools behind every performance number I publish. The point of this repo is less the scripts and more t
 
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "Harry-2546/llm-inference-bench 星数(近 2 点)"
+    x-axis ["2026-12-26", "2026-12-27"]
+    y-axis "stars" 10 --> 14
+    line [11, 13]
+```
+
+2026-12-26 11 → 2026-12-27 13（+2）
+
 
 ---
 *卡片 v1 · prompt 1.4 · 生成 2026-12-26 · 置信度 high · 依据 README sha `456ee5600e99` · [字段定义](../../DATASET.md)*

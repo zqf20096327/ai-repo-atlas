@@ -45,12 +45,12 @@ Windows の TSF（Text Services Framework）として動作する日本語 IME�
 ```mermaid
 xychart-beta
     title "fukuyori/rakukan 星数(近 3 点)"
-    x-axis ["2026-11-27", "2026-12-14", "2026-12-26"]
+    x-axis ["2026-11-28", "2026-12-14", "2026-12-27"]
     y-axis "stars" 45 --> 48
     line [46, 47, 47]
 ```
 
-2026-11-27 46 → 2026-12-26 47（+1）
+2026-11-28 46 → 2026-12-27 47（+1）
 
 
 ---

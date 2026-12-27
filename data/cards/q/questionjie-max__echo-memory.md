@@ -45,13 +45,13 @@
 
 ```mermaid
 xychart-beta
-    title "questionjie-max/echo-memory 星数(近 2 点)"
-    x-axis ["2026-11-27", "2026-12-26"]
+    title "questionjie-max/echo-memory 星数(近 3 点)"
+    x-axis ["2026-11-28", "2026-12-26", "2026-12-27"]
     y-axis "stars" 24 --> 27
-    line [25, 26]
+    line [25, 26, 26]
 ```
 
-2026-11-27 25 → 2026-12-26 26（+1）
+2026-11-28 25 → 2026-12-27 26（+1）
 
 
 ---

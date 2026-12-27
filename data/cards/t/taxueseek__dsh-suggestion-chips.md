@@ -46,12 +46,12 @@ DeepSeek Harness 插件：在每条回复末尾展示最多 5 条可点击的建
 ```mermaid
 xychart-beta
     title "taxueseek/dsh-suggestion-chips 星数(近 2 点)"
-    x-axis ["2026-11-27", "2026-12-26"]
+    x-axis ["2026-11-28", "2026-12-27"]
     y-axis "stars" 6 --> 8
     line [7, 7]
 ```
 
-2026-11-27 7 → 2026-12-26 7（+0）
+2026-11-28 7 → 2026-12-27 7（+0）
 
 
 ---

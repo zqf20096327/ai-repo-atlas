@@ -45,13 +45,13 @@
 
 ```mermaid
 xychart-beta
-    title "hu-haibin/wonderful-launcher-comfyui 星数(近 3 点)"
-    x-axis ["2026-11-27", "2026-11-28", "2026-12-26"]
-    y-axis "stars" 43 --> 46
-    line [44, 45, 45]
+    title "hu-haibin/wonderful-launcher-comfyui 星数(近 2 点)"
+    x-axis ["2026-11-28", "2026-12-27"]
+    y-axis "stars" 44 --> 46
+    line [45, 45]
 ```
 
-2026-11-27 44 → 2026-12-26 45（+1）
+2026-11-28 45 → 2026-12-27 45（+0）
 
 
 ---

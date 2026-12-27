@@ -41,6 +41,18 @@
 > L3: chonk.cpp runs sparse MoE models on a single GPU. It keeps frequently used experts in VRAM and loads the rest from s
 > L46: In this staging checkout, `--engine auto|cuda-native|llama` selects the inference engine. The default, `auto`, rout
 
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "V3sr/chonk.cpp 星数(近 2 点)"
+    x-axis ["2026-12-26", "2026-12-27"]
+    y-axis "stars" 364 --> 376
+    line [365, 375]
+```
+
+2026-12-26 365 → 2026-12-27 375（+10）
+
 
 ---
 *卡片 v1 · prompt 1.4 · 生成 2026-12-26 · 置信度 high · 依据 README sha `ba4b8017e1f0` · [字段定义](../../DATASET.md)*

@@ -45,13 +45,13 @@
 
 ```mermaid
 xychart-beta
-    title "Synaptic-Graph/Synaptic 星数(近 2 点)"
-    x-axis ["2026-11-27", "2026-12-26"]
+    title "Synaptic-Graph/Synaptic 星数(近 3 点)"
+    x-axis ["2026-11-28", "2026-12-26", "2026-12-27"]
     y-axis "stars" 31 --> 34
-    line [32, 33]
+    line [32, 33, 33]
 ```
 
-2026-11-27 32 → 2026-12-26 33（+1）
+2026-11-28 32 → 2026-12-27 33（+1）
 
 
 ---

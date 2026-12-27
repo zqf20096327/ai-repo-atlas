@@ -44,12 +44,12 @@ agent 开发工具集，当前包含 agent-debugger：一个基于 Textual 的�
 ```mermaid
 xychart-beta
     title "dkondo/agent-tackle-box 星数(近 2 点)"
-    x-axis ["2026-11-27", "2026-12-26"]
+    x-axis ["2026-11-28", "2026-12-27"]
     y-axis "stars" 52 --> 54
     line [53, 53]
 ```
 
-2026-11-27 53 → 2026-12-26 53（+0）
+2026-11-28 53 → 2026-12-27 53（+0）
 
 
 ---

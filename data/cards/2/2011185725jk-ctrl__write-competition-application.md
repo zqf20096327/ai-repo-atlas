@@ -41,6 +41,18 @@
 > L42: 请安装竞赛助手和 Python 依赖，在技能目录运行 python scripts/quickstart.py，打开生成的示例。
 > L61: > 我要参加挑战杯，项目是电路板缺陷检测。请下载同类国奖作品，标出团队如何证明漏检率下降，并列出原文页码或段落。只有报道的项目单独列出。
 
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "2011185725jk-ctrl/write-competition-application 星数(近 2 点)"
+    x-axis ["2026-12-26", "2026-12-27"]
+    y-axis "stars" 2 --> 4
+    line [3, 3]
+```
+
+2026-12-26 3 → 2026-12-27 3（+0）
+
 
 ---
 *卡片 v1 · prompt 1.4 · 生成 2026-12-26 · 置信度 mid · 依据 README sha `b87cdae65657` · [字段定义](../../DATASET.md)*

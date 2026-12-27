@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "hoangquan-ai/Efficient-Neural-Architecture-Search 星数(近 2 点)"
-    x-axis ["2026-12-25", "2026-12-26"]
+    x-axis ["2026-12-25", "2026-12-27"]
     y-axis "stars" 3 --> 5
     line [4, 4]
 ```
 
-2026-12-25 4 → 2026-12-26 4（+0）
+2026-12-25 4 → 2026-12-27 4（+0）
 
 
 ---

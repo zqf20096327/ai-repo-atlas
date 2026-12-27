@@ -2,9 +2,9 @@
 
 ⭐ 109 · TypeScript · MIT · 推送 2026-12-26 · [GitHub](https://github.com/mengrru/Spherse) · [官网](https://spherse.mengru.work) · 个人维护 · 中文 README
 
-**本地运行的个人多 Agent 运行时与 Agent Workspace 平台**
+**本地运行的个人 Agent 运行时：多 Agent 共享数据空间并组装应用**
 
-基于 Electron 的桌面应用，让用户在一个项目目录内创建多个 Agent：每个 Agent 拥有独立系统提示词、工具权限、Skill、MCP Server 连接与多个 Session；通过 Cron 定时和自定义事件实现 Agent 自动化；内置本地 HTTP Preview Server 托管项目 HTML，页面可经 UI SDK 读写数据、创建会话、触发 Agent。项目目录作为完整分发单元，数据以普通文件、SQLite 形式保存在本地。桌面端提供 macOS/Windows/Linux 安装包，移动设备可通过 Web 客户端连接。安装后需配置受支持的 LLM Provider API Key。
+Spherse 是一个本地运行的 Agent 运行时基础设施：以本地文件夹为共享数据空间，支持多个拥有独立提示词、工具权限、Skill、MCP Server 与 Session 的 Agent 协作；Trigger 提供 Cron 定时与事件驱动的自动化；内置 HTTP Preview Server 托管 HTML 页面，页面可经 UI SDK 读写数据、创建会话与触发 Agent，形成完整 Workspace。桌面应用提供 macOS/Windows/Linux 安装包，安装后需配置一个 LLM Provider API Key 方可创建空间和 Agent。
 
 ## 筛选速览
 
@@ -20,40 +20,39 @@
 
 ## 能力要点
 
-- 多 Agent 共享项目数据空间，各自独立配置、Skill 与 MCP Server
-- Cron 与自定义事件驱动的 Agent 自动化网络
-- HTML + UI SDK 将 Agent 与数据组合为可交互应用
-- 整个 Workspace（数据+Agent+自动化+UI）以项目目录形式分发
+- 多 Agent 共享同一本地数据空间，各自拥有独立配置与 Session
+- Trigger 自动化：Cron 定时与自定义事件驱动，保存执行状态与日志
+- HTML + UI SDK 把 Agent 与数据组合成交互应用，Workspace 整体可分发
+- 本地优先：数据以普通文件保存，路径权限约束与危险操作需用户批准
 
 ## 适用场景
 
-- 搭建由多个角色持续维护的世界观与互动叙事空间
-- 建立带仪表盘、日报和自动整理的个人记录系统
-- 组合多个研究、摘要、归档 Agent 的知识工作台
-- 通过事件联动制作 AI 角色社区或文字游戏
+- 多个角色持续维护世界观与互动叙事舞台
+- 带仪表盘、日报和自动整理流程的个人记录系统
+- 研究、摘要和归档 Agent 协作的知识工作台
+- 移动端通过 Web 客户端连接桌面运行时
 
 ## 场景标签
 
-`多智能体` `Agent 框架` · 领域:Agent 开发
+`多智能体` `AI 助手` · 领域:Agent 开发
 
 ## 证据(README 行号)
 
 > L5: **一个本地运行、开箱即用的个人 Agent 运行时。**
 > L15: Spherse 是一套让用户运行 Agent、管理本地数据并消费自制内容的基础设施。
-> L20: - **Agent 是独立的执行者**：每个 Agent 都可以拥有自己的系统提示词、工具权限、私有 Skill、MCP Server、会话和聊天主题。
 
 ## 星数曲线
 
 ```mermaid
 xychart-beta
     title "mengrru/Spherse 星数(近 7 点)"
-    x-axis ["2026-11-27", "2026-12-03", "2026-12-07", "2026-12-09", "2026-12-10", "2026-12-23", "2026-12-26"]
+    x-axis ["2026-11-28", "2026-12-03", "2026-12-07", "2026-12-09", "2026-12-10", "2026-12-23", "2026-12-27"]
     y-axis "stars" 102 --> 110
     line [103, 104, 105, 106, 108, 109, 109]
 ```
 
-2026-11-27 103 → 2026-12-26 109（+6）
+2026-11-28 103 → 2026-12-27 109（+6）
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-10-23 · 置信度 high · 依据 README sha `948234e8fac1` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-27 · 置信度 high · 依据 README sha `ccd827da4958` · [字段定义](../../DATASET.md)*

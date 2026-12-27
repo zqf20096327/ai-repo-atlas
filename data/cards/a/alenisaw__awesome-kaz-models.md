@@ -45,13 +45,13 @@
 
 ```mermaid
 xychart-beta
-    title "alenisaw/awesome-kaz-models 星数(近 3 点)"
-    x-axis ["2026-11-27", "2026-11-28", "2026-12-26"]
-    y-axis "stars" 38 --> 41
-    line [39, 40, 40]
+    title "alenisaw/awesome-kaz-models 星数(近 2 点)"
+    x-axis ["2026-11-28", "2026-12-27"]
+    y-axis "stars" 39 --> 41
+    line [40, 40]
 ```
 
-2026-11-27 39 → 2026-12-26 40（+1）
+2026-11-28 40 → 2026-12-27 40（+0）
 
 
 ---

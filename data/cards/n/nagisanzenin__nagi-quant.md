@@ -40,6 +40,18 @@
 > L15: > **Why this repository is open:** Most extreme GGUF quantization pipelines ship only final weights without exposin
 > L19: All benchmarks run identically on **unmodified stock `llama-server`** (`-ngl 99 -fa on --jinja`, greedy `temp=0.0`,
 
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "nagisanzenin/nagi-quant 星数(近 2 点)"
+    x-axis ["2026-12-26", "2026-12-27"]
+    y-axis "stars" 4 --> 8
+    line [5, 7]
+```
+
+2026-12-26 5 → 2026-12-27 7（+2）
+
 
 ---
 *卡片 v1 · prompt 1.4 · 生成 2026-12-26 · 置信度 high · 依据 README sha `ae36c29a51fe` · [字段定义](../../DATASET.md)*

@@ -40,6 +40,18 @@
 > L5: > Header-only C++17 implementations of classic machine learning and deep learning algorithms with **zero third-party
 > L13: - **Zero external dependencies:** Pure standard library C++17 (`namespace ml`), no Eigen/OpenCV/Python required to 
 
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "magikerwin/ml-from-scratch-cpp 星数(近 2 点)"
+    x-axis ["2026-12-26", "2026-12-27"]
+    y-axis "stars" 31 --> 33
+    line [32, 32]
+```
+
+2026-12-26 32 → 2026-12-27 32（+0）
+
 
 ---
 *卡片 v1 · prompt 1.4 · 生成 2026-12-26 · 置信度 mid · 依据 README sha `2ad74509ab41` · [字段定义](../../DATASET.md)*

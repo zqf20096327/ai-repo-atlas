@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "DHURJATI-JS/podcast-qa-studio 星数(近 2 点)"
-    x-axis ["2026-11-27", "2026-12-26"]
+    x-axis ["2026-11-28", "2026-12-27"]
     y-axis "stars" 4 --> 6
     line [5, 5]
 ```
 
-2026-11-27 5 → 2026-12-26 5（+0）
+2026-11-28 5 → 2026-12-27 5（+0）
 
 
 ---

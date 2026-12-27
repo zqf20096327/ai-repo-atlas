@@ -42,6 +42,18 @@
 > L6:  Add a local AI model to explain a passage, translate a message or ask a follow-up.
 > L29: English explanations check the built-in dictionary and previously cached answers before loading the model. Ask star
 
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "SidK2003/TxtSense 星数(近 2 点)"
+    x-axis ["2026-12-26", "2026-12-27"]
+    y-axis "stars" 25 --> 27
+    line [26, 26]
+```
+
+2026-12-26 26 → 2026-12-27 26（+0）
+
 
 ---
 *卡片 v1 · prompt 1.4 · 生成 2026-12-26 · 置信度 mid · 依据 README sha `24a5e312d6c8` · [字段定义](../../DATASET.md)*

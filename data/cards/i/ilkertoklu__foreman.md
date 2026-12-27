@@ -41,6 +41,18 @@ Foreman 是一个团队聊天应用，AI 代理在其中自主使用团队工具
 > L4: team's tools on their own, and nothing changes until someone approves it.
 > L10: You need Ruby 4.0.10, libvips, and Python 3 with venv. Python is for the
 
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "ilkertoklu/foreman 星数(近 2 点)"
+    x-axis ["2026-12-26", "2026-12-27"]
+    y-axis "stars" 2 --> 4
+    line [3, 3]
+```
+
+2026-12-26 3 → 2026-12-27 3（+0）
+
 
 ---
 *卡片 v1 · prompt 1.4 · 生成 2026-12-26 · 置信度 mid · 依据 README sha `09eb8781690b` · [字段定义](../../DATASET.md)*

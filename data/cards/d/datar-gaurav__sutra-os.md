@@ -42,6 +42,18 @@ Sutra 是一个全栈多智能体编排平台：每个 agent 具备角色、工�
 > L13: Sutra is a full-stack platform for building and managing teams of AI agents. Each agent has a role, tools, memory, 
 > L142: |Agent framework|LangChain, LangGraph (ReAct agents)|
 
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "datar-gaurav/sutra-os 星数(近 2 点)"
+    x-axis ["2026-12-26", "2026-12-27"]
+    y-axis "stars" 9 --> 11
+    line [10, 10]
+```
+
+2026-12-26 10 → 2026-12-27 10（+0）
+
 
 ---
 *卡片 v1 · prompt 1.4 · 生成 2026-12-26 · 置信度 mid · 依据 README sha `3bc7a0bf1c9f` · [字段定义](../../DATASET.md)*

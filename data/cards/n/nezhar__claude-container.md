@@ -45,13 +45,13 @@
 
 ```mermaid
 xychart-beta
-    title "nezhar/claude-container 星数(近 3 点)"
-    x-axis ["2026-11-27", "2026-11-28", "2026-12-26"]
-    y-axis "stars" 172 --> 175
-    line [174, 173, 173]
+    title "nezhar/claude-container 星数(近 2 点)"
+    x-axis ["2026-11-28", "2026-12-27"]
+    y-axis "stars" 172 --> 174
+    line [173, 173]
 ```
 
-2026-11-27 174 → 2026-12-26 173（-1）
+2026-11-28 173 → 2026-12-27 173（+0）
 
 
 ---

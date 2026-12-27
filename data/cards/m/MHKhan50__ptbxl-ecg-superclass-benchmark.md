@@ -41,6 +41,18 @@
 > L10: The models predict the five PTB-XL diagnostic superclasses: `NORM`, `MI`, `STTC`, `CD` and `HYP`.
 > L12: > **Research use only. Not a medical device.** Outputs are model scores against dataset labels. They are not diagno
 
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "MHKhan50/ptbxl-ecg-superclass-benchmark 星数(近 2 点)"
+    x-axis ["2026-12-26", "2026-12-27"]
+    y-axis "stars" 6 --> 8
+    line [7, 7]
+```
+
+2026-12-26 7 → 2026-12-27 7（+0）
+
 
 ---
 *卡片 v1 · prompt 1.4 · 生成 2026-12-26 · 置信度 high · 依据 README sha `ec9f5b7a2267` · [字段定义](../../DATASET.md)*

@@ -42,6 +42,18 @@
 > L70: |**Speech Input (STT)**|Single STT pipeline|**12 presets**: built-in offline **Faster-Whisper** & **Qwen3-ASR (`0.6
 > L95: > | **1. Main Brain (Planner · Vision LLM API)** | **Yes** | **Settings → General** | Sees your screen and plans ac
 
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "wawo-123/freedive 星数(近 2 点)"
+    x-axis ["2026-12-26", "2026-12-27"]
+    y-axis "stars" 5 --> 7
+    line [6, 6]
+```
+
+2026-12-26 6 → 2026-12-27 6（+0）
+
 
 ---
 *卡片 v1 · prompt 1.4 · 生成 2026-12-26 · 置信度 high · 依据 README sha `4576e44ed66e` · [字段定义](../../DATASET.md)*

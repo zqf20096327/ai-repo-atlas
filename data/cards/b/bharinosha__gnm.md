@@ -39,6 +39,18 @@
 > L21: - Recovers body shape and pose from ordinary video
 > L30: python -m gnm infer ./video.mp4
 
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "bharinosha/gnm 星数(近 2 点)"
+    x-axis ["2026-12-26", "2026-12-27"]
+    y-axis "stars" 570 --> 574
+    line [573, 571]
+```
+
+2026-12-26 573 → 2026-12-27 571（-2）
+
 
 ---
 *卡片 v1 · prompt 1.4 · 生成 2026-12-26 · 置信度 mid · 依据 README sha `19e8506d0df5` · [字段定义](../../DATASET.md)*

@@ -41,6 +41,18 @@
 > L104: It is a loop around a language model. Each simulated day is a new conversation, and the model remembers nothing fr
 > L140: **Models and cost.** The published run used Claude Opus 5.5, for the agent and for the listeners, and cost $7.52. 
 
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "montevive/la-bola-negra-de-lorca 星数(近 2 点)"
+    x-axis ["2026-12-26", "2026-12-27"]
+    y-axis "stars" 2 --> 5
+    line [3, 4]
+```
+
+2026-12-26 3 → 2026-12-27 4（+1）
+
 
 ---
 *卡片 v1 · prompt 1.4 · 生成 2026-12-26 · 置信度 high · 依据 README sha `0f513a08610e` · [字段定义](../../DATASET.md)*

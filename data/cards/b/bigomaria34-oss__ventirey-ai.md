@@ -41,6 +41,18 @@
 > L11: > This repository is a product showcase. The bot's source code and production infrastructure are private and are no
 > L22: - **Developer API:** OpenAI-compatible API with streaming, tools and full message context.
 
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "bigomaria34-oss/ventirey-ai 星数(近 2 点)"
+    x-axis ["2026-12-26", "2026-12-27"]
+    y-axis "stars" 26 --> 28
+    line [27, 27]
+```
+
+2026-12-26 27 → 2026-12-27 27（+0）
+
 
 ---
 *卡片 v1 · prompt 1.4 · 生成 2026-12-26 · 置信度 high · 依据 README sha `17a968add432` · [字段定义](../../DATASET.md)*

@@ -2,9 +2,9 @@
 
 ⭐ 59 · C · Apache-2.0 · 推送 2026-12-26 · [GitHub](https://github.com/fkkarakurt/Nerve) · [官网](https://fkkarakurt.github.io/Nerve/) · 个人维护
 
-**零依赖单头文件的 C 语言机器学习库：符号回归、Transformer 推理与嵌入**
+**单头文件 C 机器学习库：训练网络、推理 LLM、符号回归**
 
-以单个 C99 头文件实现的机器学习库：包含 MLP 训练（Adam/Dropout/Xavier/He）、基于遗传规划的符号回归公式发现（Feynman 100 方程中恢复 82 个至 R²≥0.999）、1.1B 参数 decoder Transformer 推理（RMSNorm/RoPE/GQA/KV-cache/int8）、MiniLM 句子嵌入与 MNIST 手写识别。自带 xoshiro128** 随机数生成器保证跨平台确定性。可用 gcc 单命令编译，或经 WebAssembly 以 npm 包在浏览器/Node 运行，支持微控制器到浏览器等多种环境。
+Nerve 以多个互不依赖的单头文件 C 库提供机器学习能力：nerve.h 训练全连接网络，nerve_discover.h 做符号回归（数据输入、公式输出），nerve_infer.h 运行 Llama 风格 Transformer（int8/float），nerve_embed.h 提供 MiniLM 句子嵌入。仅需 C 编译器与 libm，无其他依赖；header-only 方式复制即用，另提供编译到 WebAssembly 的 npm 包供浏览器和 Node 使用。限制：无 GPU 支持，nerve_infer.h 仅读取 Llama 风格、SentencePiece 词表的模型。Apache-2.0 许可。
 
 ## 筛选速览
 
@@ -20,39 +20,39 @@
 
 ## 能力要点
 
-- 符号回归从数据中恢复可读公式（Feynman 基准 82/100 达 R²≥0.999）
-- 单头文件实现 1.1B 参数 Transformer 推理，TinyLlama 笔记本 CPU 约 3 tok/s
-- 内置确定性随机数生成器与反向自动微分
-- 可编译为 WebAssembly 在浏览器端运行，另有 npm 包
+- 五个互不依赖的单头文件，仅需 C 编译器与 libm
+- 符号回归：在 100 个 Feynman 方程上 82/83 个达到 held-out R² ≥ 0.999
+- Llama 风格模型 int8 推理，支持 draft decoding 与 OpenMP 多核
+- 同一份 C 编译为 WebAssembly，提供 npm 包
 
 ## 适用场景
 
-- 在嵌入式设备或微控制器上运行神经网络训练与推理
-- 从实验数据中拟合出可读的数学公式
-- 在浏览器中本地运行文本生成、语义搜索与手写识别
-- 阅读源码学习 Transformer、Adam、自动微分等算法实现
+- 在无法部署 Python/Julia 运行时的嵌入式或 C 环境做推理与训练
+- 从数值数据中发现公式（符号回归）
+- 在浏览器或 Node 中运行方程发现与文本生成
+- 教学与研究中的小型可复现实现
 
 ## 场景标签
 
-`语义搜索` `推理引擎` · 领域:知识与检索
+`推理引擎` · 领域:训练与推理
 
 ## 证据(README 行号)
 
-> L50: |**Run a real 1.1B-parameter LLM**|decoder Transformer (RMSNorm, RoPE, GQA + KV-cache, SwiGLU, int8) in one header|
-> L52: |**Understand meaning**|a MiniLM BERT-style sentence encoder (int8, ~22 MB)|`hamburger → food`, `running shoes → fi
+> L8: Machine learning in single C headers. Nerve trains networks, runs Llama-style
+> L22: |`nerve_infer.h`|Llama-style Transformer inference, int8 or float|C99|`tests/test_infer.c`, `bench/infer`|
 
 ## 星数曲线
 
 ```mermaid
 xychart-beta
     title "fkkarakurt/Nerve 星数(近 3 点)"
-    x-axis ["2026-11-27", "2026-12-20", "2026-12-26"]
-    y-axis "stars" 56 --> 59
-    line [57, 58, 58]
+    x-axis ["2026-11-28", "2026-12-20", "2026-12-27"]
+    y-axis "stars" 56 --> 60
+    line [57, 58, 59]
 ```
 
-2026-11-27 57 → 2026-12-26 58（+1）
+2026-11-28 57 → 2026-12-27 59（+2）
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-10-24 · 置信度 high · 依据 README sha `a8160be86488` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-27 · 置信度 high · 依据 README sha `56c3044d8408` · [字段定义](../../DATASET.md)*

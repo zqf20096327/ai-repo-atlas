@@ -40,6 +40,18 @@
 > L7: Cavalry is a source-available command line tool for incident response. It notices an attack in your server logs, tak
 > L135: Five towers, one for each amount of memory. Under 8 GB runs gemma 4 e4b, 8 to 11 GB runs foundation-sec 8b, 12 to 
 
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "ThomasConway01/cavalry 星数(近 2 点)"
+    x-axis ["2026-12-26", "2026-12-27"]
+    y-axis "stars" 2 --> 4
+    line [3, 3]
+```
+
+2026-12-26 3 → 2026-12-27 3（+0）
+
 
 ---
 *卡片 v1 · prompt 1.4 · 生成 2026-12-26 · 置信度 high · 依据 README sha `f2051f46f08f` · [字段定义](../../DATASET.md)*

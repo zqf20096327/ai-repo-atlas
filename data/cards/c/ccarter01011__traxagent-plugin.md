@@ -2,9 +2,9 @@
 
 ⭐ 244 · Python · MIT · 推送 2026-12-26 · [GitHub](https://github.com/ccarter01011/traxagent-plugin) · [官网](https://ccarter01011.github.io/traxagent-plugin/) · 个人维护
 
-**为使用 AI 工具的团队提供 AI 支出审计与 agent 安全扫描**
+**让团队在 AI 工具内查询 AI 开销并扫描 agent 安全配置的 MCP 服务与插件**
 
-包含两个工具：一是 AI spend 的只读 MCP 服务器及 Claude Code 插件，将 Anthropic、OpenAI、Gemini API 与 Claude Code、Codex、Cursor 等工具的支出按团队和个人汇总，生成按工作量排序的降本建议，并支持用自然语言查询支出；二是本机离线运行的 Agent Security Scan（traxagent scan），对 Claude Code、Cursor、Windsurf、Gemini CLI 等的配置做 43 项检查，输出 100 分制评分、SARIF/JSON 结果与修复清单。MCP 服务器依赖 TraxAgent 付费计划，$100/月支出以内免费。
+本仓库提供两个工具：一是 AI spend，通过只读 MCP 服务器（https://www.traxagent.io/mcp）把 Anthropic、OpenAI、Gemini API 及 Claude Code、Codex、Cursor 等渠道的花费汇总到一处，按团队/个人分组，由 AI 给出按工作量排序的省费建议，并提供 demo 数据免登录试用；二是 Agent Security Scan，本机离线运行 43 项检查，扫描 Claude Code、Cursor、Windsurf、Gemini CLI、MCP 等配置中的风险访问，输出百分制评分与 SARIF/JSON。MCP 服务器属付费计划，免费额度至每月 $100 AI 花费。
 
 ## 筛选速览
 
@@ -13,24 +13,24 @@
 | AI 角色 | `ai-ecosystem` | LLM/agent 周边工具 |
 | 许可风险 | `permissive` | MIT |
 | 部署形态 | `library` | 以包/库形式分发 |
-| 模型依赖 | locked-api |  |
+| 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |
 | 安装摩擦 | `low` | 无编译、无系统依赖或容器化 |
 | 成熟度 | — | 结构信号不足 |
 
 ## 能力要点
 
-- 只读 MCP 服务器，可在 Claude、ChatGPT、Cursor、VS Code、Gemini CLI、Codex 及任意 MCP 客户端中使用
-- 跨多个厂商 API 与工具 seat 的 AI 支出按团队/个人汇总，夜间拉取
-- Agent Security Scan 在本机离线运行，43 项检查输出评分与修复排序
-- 免费路径：上传 usage CSV 审计、curl 一行快速扫描、示例数据 demo
+- 只读 MCP 服务器可在 Claude、ChatGPT、Cursor、VS Code 及任意 MCP 客户端中使用
+- spend-audit 读取 Claude Code 本地日志，按模型/项目/天/会话统计 API 价成本与缓存命中率
+- Agent Security Scan 本机离线运行，43 项检查，输出评分、等级与 SARIF/JSON 供 CI 使用
+- 提供免登录的 demo 数据与上传 CSV 的免费审计入口
 
 ## 适用场景
 
-- 想知道团队各成员在不同 AI 工具上花了多少钱、哪些支出可削减
-- 检查开发者的 Claude Code/Cursor 等 agent 配置是否存在密钥泄露或越权访问
-- 在 CI 中用 SARIF 输出跟踪 agent 安全评分
-- 对比不同模型在自身任务上的成功率与每次成功成本
+- 按团队和个人统计各 AI 渠道的月度开销并生成省费清单
+- 上线前扫描开发机上 agent 配置中的泄露密钥与过宽权限
+- 对比不同模型在同任务上的成功率与单次成功成本
+- 为工程师设置日/周/月的 AI 花费上限并提前告警
 
 ## 场景标签
 
@@ -38,22 +38,23 @@
 
 ## 证据(README 行号)
 
-> L1: # TraxAgent: AI spend and agent security for your AI tools
-> L12: |**Covers**|Claude, OpenAI and Gemini APIs, Claude Code, Codex, Cursor, seats|Claude Code, Claude Desktop, Cursor, 
+> L5: **Two open tools for teams that build with AI.** See who spent your AI budget and what to fix, and check your agents
+> L27: Your teams may pay for AI in 5 places or more: the Anthropic, OpenAI and Gemini APIs, Claude Code or Codex, Cursor,
 > L166: *A free security audit of your AI agents: 43 checks, ranked fixes, live blocking with `traxagent guard`. Runs on y
+> L182: **Find the risky access in your AI agents before someone else does.** Developers' Claude Code, Cursor, Windsurf, G
 
 ## 星数曲线
 
 ```mermaid
 xychart-beta
     title "ccarter01011/traxagent-plugin 星数(近 4 点)"
-    x-axis ["2026-12-19", "2026-12-20", "2026-12-21", "2026-12-26"]
+    x-axis ["2026-12-19", "2026-12-20", "2026-12-21", "2026-12-27"]
     y-axis "stars" 243 --> 247
     line [246, 245, 244, 244]
 ```
 
-2026-12-19 246 → 2026-12-26 244（-2）
+2026-12-19 246 → 2026-12-27 244（-2）
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-25 · 置信度 mid · 依据 README sha `191d67b0bba4` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-27 · 置信度 high · 依据 README sha `7c6825ddfe3e` · [字段定义](../../DATASET.md)*

@@ -40,6 +40,18 @@
 > L3: 面向技术探索与生活随笔的极简个人博客，基于 GitHub Issues 写作并自动构建部署。
 > L10: - **AI 问答与开源周刊**：提供文章级 AI 对话问答，并自动同步与展示每周 GitHub 开源热点周刊。
 
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "bosens-China/blog 星数(近 2 点)"
+    x-axis ["2026-12-26", "2026-12-27"]
+    y-axis "stars" 9 --> 11
+    line [10, 10]
+```
+
+2026-12-26 10 → 2026-12-27 10（+0）
+
 
 ---
 *卡片 v1 · prompt 1.4 · 生成 2026-12-26 · 置信度 high · 依据 README sha `a838187d3f57` · [字段定义](../../DATASET.md)*

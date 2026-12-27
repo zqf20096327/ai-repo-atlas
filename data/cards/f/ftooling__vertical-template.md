@@ -40,6 +40,18 @@
 > L4: core contract crate, a working stdio MCP server built on `rmcp`, a SHA-256
 > L17: The hydrator copies this tree, renames `vertical-core` / `vertical-mcp` and
 
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "ftooling/vertical-template 星数(近 2 点)"
+    x-axis ["2026-12-26", "2026-12-27"]
+    y-axis "stars" 10 --> 12
+    line [11, 11]
+```
+
+2026-12-26 11 → 2026-12-27 11（+0）
+
 
 ---
 *卡片 v1 · prompt 1.4 · 生成 2026-12-26 · 置信度 high · 依据 README sha `f22fed7d68a8` · [字段定义](../../DATASET.md)*

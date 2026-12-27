@@ -46,12 +46,12 @@ EMNLP 2026 论文 RNGBench 的官方实现：通过 Matching Pairs 与 3D Maze �
 ```mermaid
 xychart-beta
     title "InternLM/RNGBench 星数(近 2 点)"
-    x-axis ["2026-11-27", "2026-12-26"]
+    x-axis ["2026-11-28", "2026-12-27"]
     y-axis "stars" 41 --> 43
     line [42, 42]
 ```
 
-2026-11-27 42 → 2026-12-26 42（+0）
+2026-11-28 42 → 2026-12-27 42（+0）
 
 
 ---

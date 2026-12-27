@@ -40,6 +40,18 @@
 > L16: No model weights are in this repository.
 > L25: |`results/`|The measurements: tables, one line per run (`runs.csv`), and the four prompts.|
 
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "grawwww-studio/comfyui-minimax-h3-sparse-attention 星数(近 2 点)"
+    x-axis ["2026-12-26", "2026-12-27"]
+    y-axis "stars" 4 --> 7
+    line [5, 6]
+```
+
+2026-12-26 5 → 2026-12-27 6（+1）
+
 
 ---
 *卡片 v1 · prompt 1.4 · 生成 2026-12-26 · 置信度 high · 依据 README sha `b9a4602631a3` · [字段定义](../../DATASET.md)*

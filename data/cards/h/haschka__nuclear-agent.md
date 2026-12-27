@@ -42,6 +42,18 @@
 > L9: can put several of your servers to work on one task: as an **ensemble** of
 > L11: judged, or as an **orchestra** in which a lead model plans, delegates to
 
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "haschka/nuclear-agent 星数(近 2 点)"
+    x-axis ["2026-12-26", "2026-12-27"]
+    y-axis "stars" 2 --> 4
+    line [3, 3]
+```
+
+2026-12-26 3 → 2026-12-27 3（+0）
+
 
 ---
 *卡片 v1 · prompt 1.4 · 生成 2026-12-26 · 置信度 high · 依据 README sha `a5e2d6603871` · [字段定义](../../DATASET.md)*

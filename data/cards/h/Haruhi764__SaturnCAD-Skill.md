@@ -41,6 +41,18 @@
 > L15: SaturnCAD 是我为 Codex 开发的开源 AI CAD 自动绘图 Skill，结合可编辑二维 DXF 制图、限定范围的图纸修改和证据驱动工程验收（OQA）。纯 Python DXF 工作流不依赖 AutoCAD；Wind
 > L141: **Codex 用户从这里开始。**
 
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "Haruhi764/SaturnCAD-Skill 星数(近 2 点)"
+    x-axis ["2026-12-26", "2026-12-27"]
+    y-axis "stars" 569 --> 587
+    line [570, 586]
+```
+
+2026-12-26 570 → 2026-12-27 586（+16）
+
 
 ---
 *卡片 v1 · prompt 1.4 · 生成 2026-12-26 · 置信度 high · 依据 README sha `7a6f8ae54c3b` · [字段定义](../../DATASET.md)*

@@ -46,12 +46,12 @@ Python 框架，用于构建 LLM 聊天应用：将服务器、UI、LLM 客户�
 ```mermaid
 xychart-beta
     title "eliasdabbas/chatnificent 星数(近 2 点)"
-    x-axis ["2026-11-27", "2026-12-26"]
+    x-axis ["2026-11-28", "2026-12-27"]
     y-axis "stars" 21 --> 23
     line [22, 22]
 ```
 
-2026-11-27 22 → 2026-12-26 22（+0）
+2026-11-28 22 → 2026-12-27 22（+0）
 
 
 ---

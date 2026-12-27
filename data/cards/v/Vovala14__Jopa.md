@@ -40,6 +40,18 @@
 > L7: Jopa is a free frontend template for an image and video creation studio. The static demo has no build step, dependen
 > L37: The optional ComfyUI setup adds a real local studio: copy Jopa into `custom_nodes`, restart ComfyUI, then open `/jo
 
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "Vovala14/Jopa 星数(近 2 点)"
+    x-axis ["2026-12-26", "2026-12-27"]
+    y-axis "stars" 6 --> 9
+    line [7, 8]
+```
+
+2026-12-26 7 → 2026-12-27 8（+1）
+
 
 ---
 *卡片 v1 · prompt 1.4 · 生成 2026-12-26 · 置信度 high · 依据 README sha `642083f32a4a` · [字段定义](../../DATASET.md)*

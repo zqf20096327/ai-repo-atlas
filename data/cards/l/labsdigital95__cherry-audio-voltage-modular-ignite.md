@@ -44,13 +44,13 @@
 
 ```mermaid
 xychart-beta
-    title "labsdigital95/cherry-audio-voltage-modular-ignite 星数(近 3 点)"
-    x-axis ["2026-12-24", "2026-12-25", "2026-12-26"]
-    y-axis "stars" 38 --> 285
-    line [58, 175, 265]
+    title "labsdigital95/cherry-audio-voltage-modular-ignite 星数(近 4 点)"
+    x-axis ["2026-12-24", "2026-12-25", "2026-12-26", "2026-12-27"]
+    y-axis "stars" 26 --> 411
+    line [58, 175, 265, 379]
 ```
 
-2026-12-24 58 → 2026-12-26 265（+207）
+2026-12-24 58 → 2026-12-27 379（+321）
 
 
 ---

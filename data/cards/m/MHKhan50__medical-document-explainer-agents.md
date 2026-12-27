@@ -41,6 +41,18 @@
 > L11: - Uses sequential agents for plain-language overview, terminology explanation, clinician-question preparation and s
 > L12: - Runs through a local Ollama model; no cloud LLM API is configured.
 
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "MHKhan50/medical-document-explainer-agents 星数(近 2 点)"
+    x-axis ["2026-12-26", "2026-12-27"]
+    y-axis "stars" 5 --> 7
+    line [6, 6]
+```
+
+2026-12-26 6 → 2026-12-27 6（+0）
+
 
 ---
 *卡片 v1 · prompt 1.4 · 生成 2026-12-26 · 置信度 high · 依据 README sha `2b95529d2cfd` · [字段定义](../../DATASET.md)*

@@ -2,9 +2,9 @@
 
 ⭐ 86 · Python · Apache-2.0 · 推送 2026-12-26 · [GitHub](https://github.com/melih-unsal/nightskill) · [官网](https://nightskill.web.app/) · 个人维护
 
-**让 agent 学一次应用后转成免模型调用的 MCP 工具与技能**
+**把对网页/桌面应用的一次演示固化为可复用 MCP 工具与技能**
 
-自动化工具：agent（如 Claude Code 经 Playwright MCP）对网页或桌面应用操作一次后，nightskill 在后台将其转化为带类型参数的 MCP 工具与 Agent Skills，并在应用副本上测试两次通过才算验证。之后可一条命令对 CSV/Excel 批量执行且不调用模型，或以一句话由小模型选参数。支持无 API 的应用，提供 heal 修复失效工具、policy 控制可执行操作。学习阶段需模型且计费，工具调用速度取决于应用本身。以 Python 包分发，需 Python 3.12+，无需 Docker。
+命令行与应用形式的自动化工具：agent 或用户在网页/桌面应用中完成一次操作后，nightskill 将其学习为带类型参数的 MCP 工具、Agent Skills 与可重复执行的命令，每个工具须在应用副本上连续两次测试通过才算验证。后续运行不调用模型，可按 CSV/Excel 逐行执行；支持生成可分享链接、应用变更后用 heal 修复失效工具。面向重复操作同一批网站/应用的用户与使用 Claude Code、Codex 等 MCP 客户端的开发者。
 
 ## 筛选速览
 
@@ -13,24 +13,24 @@
 | AI 角色 | `ai-ecosystem` | LLM/agent 周边工具 |
 | 许可风险 | `permissive` | Apache-2.0 |
 | 部署形态 | `library` | 以包/库形式分发 |
-| 模型依赖 | locked-api |  |
+| 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |
 | 安装摩擦 | `low` | 无编译、无系统依赖或容器化 |
 | 成熟度 | — | 结构信号不足 |
 
 ## 能力要点
 
-- agent 操作一次即可生成经测试的 MCP server、技能与运行报告
-- 学习后的命令/工具运行不调用模型，支持 CSV/Excel 逐行批量与断点不重复录入
-- 自动探索无 API 的网页与桌面应用，读取 accessibility tree 或 DOM，仅在必要时调用视觉模型
-- 工具失效时 nightskill heal 定位并重新学习；支持 policy 设置可执行范围
+- 一次演示生成经测试验证的 MCP 工具与技能，重复运行无需模型
+- 支持按 CSV/Excel 逐行批量执行，带断点去重防重复录入
+- nightskill heal 在应用变更后定位并重新学习失效工具
+- job share 生成自包含链接，接收方无需 API key 或 Claude 即可运行
 
 ## 适用场景
 
-- 让 Claude Code/Codex 反复操作某个内部后台或无 API 的应用
-- 把 agent 已完成的操作固化为命令，对整张表格批量执行
-- 为 OpenClaw 等 agent 提供已学工具以降低模型成本
-- 对 GIMP、LibreOffice Calc 等桌面软件生成可调用的工具集
+- 把每天在后台管理系统里重复录入的流程固化成一条命令
+- 让 Claude Code 通过一次工具调用替代逐屏截图点击
+- 把学到的操作以链接形式发给同事在干净环境运行
+- 为无 API 的桌面应用（如 GIMP）生成可被 agent 调用的工具
 
 ## 场景标签
 
@@ -38,22 +38,22 @@
 
 ## 证据(README 行号)
 
-> L43: nightskill explores a web or desktop app, even one with no API, and writes an MCP server for it: tools such as "add
-> L44: customer" or "export the image", each tested on the real app. Claude Code, Codex, Gemini CLI, OpenClaw or any
-> L124: 2. **Write.** What they found becomes tools with typed arguments, and Agent Skills that say when to use them.
+> L30: **Your AI does the job once. After that, it's one command, no model, $0.** This is the command line tool that the a
+> L77: nightskill explores a web or desktop app, even one with no API, and writes an MCP server for it: tools such as "add
+> L161: 4. **Use, and repair.** The tools are a normal MCP server. When the app changes, `nightskill heal` finds the broke
 
 ## 星数曲线
 
 ```mermaid
 xychart-beta
-    title "melih-unsal/nightskill 星数(近 9 点)"
-    x-axis ["2026-12-18", "2026-12-19", "2026-12-20", "2026-12-21", "2026-12-22", "2026-12-23", "2026-12-24", "2026-12-25", "2026-12-26"]
+    title "melih-unsal/nightskill 星数(近 10 点)"
+    x-axis ["2026-12-18", "2026-12-19", "2026-12-20", "2026-12-21", "2026-12-22", "2026-12-23", "2026-12-24", "2026-12-25", "2026-12-26", "2026-12-27"]
     y-axis "stars" 31 --> 91
-    line [36, 43, 49, 56, 62, 71, 79, 85, 86]
+    line [36, 43, 49, 56, 62, 71, 79, 85, 86, 86]
 ```
 
-2026-12-18 36 → 2026-12-26 86（+50）
+2026-12-18 36 → 2026-12-27 86（+50）
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-26 · 置信度 high · 依据 README sha `703024447b25` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-27 · 置信度 high · 依据 README sha `dcf5fba512e7` · [字段定义](../../DATASET.md)*

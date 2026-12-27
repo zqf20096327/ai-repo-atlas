@@ -45,12 +45,12 @@ ACKS Studio 出品的 Python 库（安装名 acks-office），按主题生成 Wo
 ```mermaid
 xychart-beta
     title "shynloc/ACKS-Office-Suite-Simplify 星数(近 3 点)"
-    x-axis ["2026-11-27", "2026-11-29", "2026-12-26"]
+    x-axis ["2026-11-28", "2026-11-29", "2026-12-27"]
     y-axis "stars" 11 --> 14
     line [12, 13, 13]
 ```
 
-2026-11-27 12 → 2026-12-26 13（+1）
+2026-11-28 12 → 2026-12-27 13（+1）
 
 
 ---

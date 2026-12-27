@@ -43,13 +43,13 @@
 
 ```mermaid
 xychart-beta
-    title "Bengal1/CNN-Architecture-Guide 星数(近 4 点)"
-    x-axis ["2026-11-27", "2026-11-28", "2026-12-10", "2026-12-26"]
-    y-axis "stars" 47 --> 51
-    line [48, 49, 50, 50]
+    title "Bengal1/CNN-Architecture-Guide 星数(近 3 点)"
+    x-axis ["2026-11-28", "2026-12-10", "2026-12-27"]
+    y-axis "stars" 48 --> 51
+    line [49, 50, 50]
 ```
 
-2026-11-27 48 → 2026-12-26 50（+2）
+2026-11-28 49 → 2026-12-27 50（+1）
 
 
 ---

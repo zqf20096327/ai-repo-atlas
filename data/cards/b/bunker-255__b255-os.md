@@ -41,6 +41,18 @@
 > L53:  Plug in Claude Code, Codex, Gemini CLI, Copilot, OpenCode, Qwen, or Pi . Speak via local Android STT, navigate wit
 > L105: |**AI Agents**|Claude Code, Codex, Gemini CLI, Copilot CLI, OpenCode, Grok, Qwen, Pi (`AGENTS.md` auto-context)|
 
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "bunker-255/b255-os 星数(近 2 点)"
+    x-axis ["2026-12-26", "2026-12-27"]
+    y-axis "stars" 2 --> 4
+    line [3, 3]
+```
+
+2026-12-26 3 → 2026-12-27 3（+0）
+
 
 ---
 *卡片 v1 · prompt 1.4 · 生成 2026-12-26 · 置信度 high · 依据 README sha `5cc44a69e08a` · [字段定义](../../DATASET.md)*

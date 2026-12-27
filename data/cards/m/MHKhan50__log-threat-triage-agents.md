@@ -41,6 +41,18 @@
 > L22: - Multi-agent AI security analysis using local Ollama models.
 > L22: - Multi-agent AI security analysis using local Ollama models.
 
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "MHKhan50/log-threat-triage-agents 星数(近 2 点)"
+    x-axis ["2026-12-26", "2026-12-27"]
+    y-axis "stars" 5 --> 7
+    line [6, 6]
+```
+
+2026-12-26 6 → 2026-12-27 6（+0）
+
 
 ---
 *卡片 v1 · prompt 1.4 · 生成 2026-12-26 · 置信度 mid · 依据 README sha `283ada6dc0c8` · [字段定义](../../DATASET.md)*

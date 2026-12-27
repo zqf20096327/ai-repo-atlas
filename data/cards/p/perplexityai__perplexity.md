@@ -2,15 +2,15 @@
 
 ⭐ 168 · NOASSERTION · 推送 2026-12-25 · [GitHub](https://github.com/perplexityai/perplexity) · [官网](https://www.perplexity.ai) · 组织维护
 
-**从终端启动和操控 Perplexity Computer 云端 agent 的 CLI 客户端**
+**从终端启动和管理 Perplexity Computer 云端 agent 会话的 CLI**
 
-本仓库存放 Perplexity CLI 的文档与 issue 跟踪，不包含 CLI 源码。CLI 用于在终端、脚本或 CI 中启动、跟随和引导 Perplexity Computer 会话，agent 本体运行在 Perplexity 云端；用户可选择 shell 与文件工具的执行位置：本地设备、已连接的其他设备或 Perplexity Cloud。支持 macOS/Linux/Windows 多架构安装脚本、设备后台连接（perplexity connect）、无头 exec 自动化、AGENTS.md 指令文件、skills/plugins/MCP 扩展机制，以及与 Claude Code 和 Codex 的迁移与兼容。使用需 Perplexity Pro/Max/Enterprise 账户并消耗 Computer credits；CLI 软件本身为专有软件。
+命令行工具，用于在终端、脚本或 CI 中启动、跟随和引导 Perplexity Computer 会话；agent 运行在 Perplexity 云端，其 shell 与文件工具可选择在本地设备、已连接的其他设备或 Perplexity Cloud 中执行。支持 `perplexity connect` 将设备注册到账户以供桌面端/网页端/其他终端调用，提供登录、doctor 诊断、自动更新、headless exec（NDJSON 输出）等机制。本仓库仅含文档与 issue tracker，不含源码；CLI 为专有软件，需 Perplexity Pro/Max/Enterprise 账户，按 Computer credits 计费。
 
 ## 筛选速览
 
 | 维度 | 判定 | 备注 |
 |---|---|---|
-| AI 角色 | `ai-ecosystem` | LLM/agent 周边工具 |
+| AI 角色 | `ai-native` | 本体是模型或模型工具 |
 | 许可风险 | `none` | NOASSERTION |
 | 部署形态 | `None` |  |
 | 模型依赖 | — | README 未给出锁定关系 |
@@ -20,40 +20,39 @@
 
 ## 能力要点
 
-- 从终端、脚本或 CI 启动/跟随/引导 Perplexity Computer 会话，agent 在云端运行
-- perplexity connect 将多台设备后台接入账户，跨桌面/web/终端切换工具执行位置
-- 支持无头 exec（NDJSON 输出、退出码）、定时自动化与 AGENTS.md/skills/plugins/MCP 扩展
-- 提供与 Claude Code 和 Codex 的迁移映射及兼容机制
+- 在终端、脚本或 CI 中启动/跟随/引导 Perplexity Computer 会话
+- shell 与文件工具可运行在本地设备、已连接设备或 Perplexity Cloud
+- perplexity connect 将设备接入账户，供桌面/网页/终端多端调用
+- 支持 Claude Code 与 Codex 的迁移与兼容，提供 llms.txt 文档索引
 
 ## 适用场景
 
-- 在终端里让云端 agent 完成编码、研究或自动化任务
-- 把构建服务器或 VM 连入账户，从任意设备指派工具执行位置
-- 在 CI/脚本中无头运行 agent 会话并解析结构化输出
-- 从 Claude Code 或 Codex 迁移到 Perplexity CLI
+- 在项目文件夹中用终端 UI 与云端 coding agent 交互
+- 将构建服务器或 VM 连接为 agent 的执行设备
+- 在 CI 中以 headless 方式运行自动化会话并解析 NDJSON 输出
 
 ## 场景标签
 
-`编码 Agent` `AI 助手` · 领域:编码与开发
+`编码 Agent` · 领域:编码与开发
 
 ## 证据(README 行号)
 
 > L7: The Perplexity CLI (`perplexity`) starts, follows, and steers Perplexity Computer sessions from a terminal, a script
 > L9: This repository holds the CLI's documentation and issue tracker. It doesn't contain the CLI's source code.
-> L113: - Hooks and compatibility: Claude Code and Codex compatibility, and alternatives to hooks
+> L16: The CLI runs on macOS (Apple silicon and Intel), Linux (x86_64 and ARM64), and Windows (x86_64 and ARM64). You need
 
 ## 星数曲线
 
 ```mermaid
 xychart-beta
-    title "perplexityai/perplexity 星数(近 9 点)"
-    x-axis ["2026-12-18", "2026-12-19", "2026-12-20", "2026-12-21", "2026-12-22", "2026-12-23", "2026-12-24", "2026-12-25", "2026-12-26"]
-    y-axis "stars" 0 --> 173
-    line [3, 46, 65, 73, 84, 89, 98, 126, 158]
+    title "perplexityai/perplexity 星数(近 10 点)"
+    x-axis ["2026-12-18", "2026-12-19", "2026-12-20", "2026-12-21", "2026-12-22", "2026-12-23", "2026-12-24", "2026-12-25", "2026-12-26", "2026-12-27"]
+    y-axis "stars" 0 --> 184
+    line [3, 46, 65, 73, 84, 89, 98, 126, 158, 168]
 ```
 
-2026-12-18 3 → 2026-12-26 158（+155）
+2026-12-18 3 → 2026-12-27 168（+165）
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-22 · 置信度 high · 依据 README sha `f53c91d58b15` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-27 · 置信度 high · 依据 README sha `ebcd5c324e06` · [字段定义](../../DATASET.md)*

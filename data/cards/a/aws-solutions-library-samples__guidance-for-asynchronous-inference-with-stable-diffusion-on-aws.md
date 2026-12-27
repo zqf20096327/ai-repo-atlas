@@ -45,12 +45,12 @@ AWS 官方 Guidance 项目：提供 CDK 部署脚本与示例代码，在 AWS �
 ```mermaid
 xychart-beta
     title "aws-solutions-library-samples/guidance-for-asynchronous-inference-with-stable-diffusion-on-aws 星数(近 2 点)"
-    x-axis ["2026-11-27", "2026-12-26"]
+    x-axis ["2026-11-28", "2026-12-27"]
     y-axis "stars" 36 --> 38
     line [37, 37]
 ```
 
-2026-11-27 37 → 2026-12-26 37（+0）
+2026-11-28 37 → 2026-12-27 37（+0）
 
 
 ---

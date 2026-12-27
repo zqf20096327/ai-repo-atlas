@@ -46,12 +46,12 @@ openFrameworks 生态的 addon，封装 llama.cpp 推理引擎与 minja.hpp 聊�
 ```mermaid
 xychart-beta
     title "yannickhofmann/ofxLlamaCpp 星数(近 2 点)"
-    x-axis ["2026-11-27", "2026-12-26"]
+    x-axis ["2026-11-28", "2026-12-27"]
     y-axis "stars" 9 --> 11
     line [10, 10]
 ```
 
-2026-11-27 10 → 2026-12-26 10（+0）
+2026-11-28 10 → 2026-12-27 10（+0）
 
 
 ---

@@ -45,12 +45,12 @@ Cactus 推理引擎的 Swift SDK，支持全部 Apple 平台、Android 与 Linux
 ```mermaid
 xychart-beta
     title "mhayes853/swift-cactus 星数(近 3 点)"
-    x-axis ["2026-11-27", "2026-12-17", "2026-12-26"]
+    x-axis ["2026-11-28", "2026-12-17", "2026-12-27"]
     y-axis "stars" 25 --> 28
     line [26, 27, 27]
 ```
 
-2026-11-27 26 → 2026-12-26 27（+1）
+2026-11-28 26 → 2026-12-27 27（+1）
 
 
 ---

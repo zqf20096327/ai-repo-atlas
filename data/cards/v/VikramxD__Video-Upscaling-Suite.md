@@ -40,6 +40,18 @@
 > L3:  Open-source video upscaling and post-production in one place
 > L40: |**Upscale**|Up to 4x, and up to 4K depending on the model|FlashVSR+, ReCaVSR, RelayVSR, Kandinsky VSR 2.0, SeedVR2
 
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "VikramxD/Video-Upscaling-Suite 星数(近 2 点)"
+    x-axis ["2026-12-26", "2026-12-27"]
+    y-axis "stars" 12 --> 14
+    line [13, 13]
+```
+
+2026-12-26 13 → 2026-12-27 13（+0）
+
 
 ---
 *卡片 v1 · prompt 1.4 · 生成 2026-12-26 · 置信度 high · 依据 README sha `4f66ba7e8736` · [字段定义](../../DATASET.md)*

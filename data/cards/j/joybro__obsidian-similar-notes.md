@@ -2,9 +2,9 @@
 
 ⭐ 109 · TypeScript · MIT · 推送 2026-12-26 · [GitHub](https://github.com/joybro/obsidian-similar-notes) · 个人维护
 
-**Obsidian 插件：打开笔记时显示语义相似的笔记并支持语义搜索**
+**Obsidian 插件：在笔记底部显示语义相似笔记并提供语义搜索**
 
-一款 Obsidian 社区插件，打开笔记时在底部与侧边栏显示语义相似的笔记，编辑后数秒自动刷新；提供按含义而非关键词检索 vault 的语义搜索，编辑器中输入 `;;` 可按含义选取笔记并插入链接。默认内置模型（Hugging Face Sentence Transformer 的 ONNX 版本）在本地运行，无需 API key，笔记文本不外发；也可切换 Ollama、任意 OpenAI 兼容 API 或 Google Gemini。索引本地存储于 IndexedDB，不随同步工具跨设备同步；移动端默认使用云 API 以避免内存不足导致崩溃。
+Obsidian 插件，打开笔记时在其底部展示语义相似笔记（编辑后几秒刷新），并支持按语义而非关键词搜索整个 vault；在编辑器中输入 `;;` 可按语义选取笔记并插入链接。嵌入模型可选：桌面端内置 Sentence Transformer（ONNX，约 90MB，经 Transformers.js/ONNX Runtime Web 本地运行，WebGPU 加速），也可配置 Ollama、任意 OpenAI 兼容 API、OpenRouter 或 Google Gemini；移动端默认走云 API。索引存储在设备本地 IndexedDB，不随同步工具迁移。另提供把相似笔记结果导出为 JSON 供外部 coding agent 复用的命令。
 
 ## 筛选速览
 
@@ -20,17 +20,17 @@
 
 ## 能力要点
 
-- 打开笔记时自动显示相似笔记并随编辑刷新
-- Cmd/Ctrl+Shift+O 语义搜索，`;;` 按含义插入链接
-- 内置模型经 Transformers.js 本地运行，支持 WebGPU 加速与 CPU 回退
-- 可导出相似笔记 JSON 供外部 coding agent 复用
+- 写笔记时实时刷新的相似笔记列表与 `;;` 语义插链
+- 内置模型本地运行，无需 API key，笔记文本不出本机
+- 支持 Ollama、OpenAI 兼容 API、OpenRouter、Gemini 多种嵌入后端
+- 相似笔记结果可导出 JSON 供外部 agent 使用
 
 ## 适用场景
 
-- 写作时在 Obsidian 中发现自己没想到去查的相似笔记
-- 在大型 vault 中按含义而非关键词检索笔记
-- 本地模型保持笔记内容不出电脑的隐私需求
-- 让外部 agent 读取导出的 JSON 复用相似性搜索
+- 在 Obsidian 写作时自动发现没想起去找的相关笔记
+- 用语义搜索替代关键词检索 vault
+- 通过云 API 在移动端使用语义搜索
+- 让 coding agent 复用插件的相似度检索结果
 
 ## 场景标签
 
@@ -40,20 +40,20 @@
 
 > L5: Find semantically similar notes using AI. Choose local models for privacy or cloud APIs for flexibility.
 > L21: - **Similar notes while you write**: notes you didn't think to look for show at the bottom of the note and in a sid
-> L24: - **Private by default on desktop**: the built-in model runs on your computer, with no API key and no note text lea
+> L43: Supports any Sentence Transformer model from Hugging Face that ships ONNX weights. Local processing, no API keys re
 
 ## 星数曲线
 
 ```mermaid
 xychart-beta
     title "joybro/obsidian-similar-notes 星数(近 2 点)"
-    x-axis ["2026-11-27", "2026-12-26"]
+    x-axis ["2026-11-28", "2026-12-27"]
     y-axis "stars" 108 --> 110
     line [109, 109]
 ```
 
-2026-11-27 109 → 2026-12-26 109（+0）
+2026-11-28 109 → 2026-12-27 109（+0）
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-11-28 · 置信度 high · 依据 README sha `b78b1723fb10` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-27 · 置信度 high · 依据 README sha `0f0e41097dcd` · [字段定义](../../DATASET.md)*

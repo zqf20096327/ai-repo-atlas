@@ -41,6 +41,18 @@ Rust 内核加 Python 策略 API 的事件驱动交易引擎，回测与实盘�
 > L20: - Rust core with a Python strategy API
 > L30: python -m nautilus_trader backtest --config config.toml
 
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "yyexee/nautilus-trader 星数(近 2 点)"
+    x-axis ["2026-12-26", "2026-12-27"]
+    y-axis "stars" 514 --> 519
+    line [518, 515]
+```
+
+2026-12-26 518 → 2026-12-27 515（-3）
+
 
 ---
 *卡片 v1 · prompt 1.4 · 生成 2026-12-26 · 置信度 mid · 依据 README sha `bb9455c813a7` · [字段定义](../../DATASET.md)*

@@ -39,6 +39,18 @@
 > L2: This is a repo with links to everything you want to learn about data science, AI & Generative AI and LLMs.
 > L17: ### 1.1. Problem Statment Defining Bussines Questions ###
 
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "youssefHosni/Data-Science-Handbook 星数(近 2 点)"
+    x-axis ["2026-12-26", "2026-12-27"]
+    y-axis "stars" 568 --> 570
+    line [569, 569]
+```
+
+2026-12-26 569 → 2026-12-27 569（+0）
+
 
 ---
 *卡片 v1 · prompt 1.4 · 生成 2026-12-26 · 置信度 high · 依据 README sha `d5875c8861d0` · [字段定义](../../DATASET.md)*

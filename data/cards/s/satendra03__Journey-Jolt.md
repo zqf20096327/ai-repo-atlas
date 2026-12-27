@@ -44,13 +44,13 @@
 
 ```mermaid
 xychart-beta
-    title "satendra03/Journey-Jolt 星数(近 2 点)"
-    x-axis ["2026-11-27", "2026-12-26"]
+    title "satendra03/Journey-Jolt 星数(近 3 点)"
+    x-axis ["2026-11-28", "2026-12-26", "2026-12-27"]
     y-axis "stars" 79 --> 82
-    line [81, 80]
+    line [81, 80, 80]
 ```
 
-2026-11-27 81 → 2026-12-26 80（-1）
+2026-11-28 81 → 2026-12-27 80（-1）
 
 
 ---

@@ -45,13 +45,13 @@ Chip First Exam 是一系列由从业者构建、经 EDA 验证的基准，覆�
 
 ```mermaid
 xychart-beta
-    title "MiniMax-AI/Chip-First-Exam 星数(近 3 点)"
-    x-axis ["2026-12-24", "2026-12-25", "2026-12-26"]
+    title "MiniMax-AI/Chip-First-Exam 星数(近 4 点)"
+    x-axis ["2026-12-24", "2026-12-25", "2026-12-26", "2026-12-27"]
     y-axis "stars" 12 --> 20
-    line [13, 18, 19]
+    line [13, 18, 19, 19]
 ```
 
-2026-12-24 13 → 2026-12-26 19（+6）
+2026-12-24 13 → 2026-12-27 19（+6）
 
 
 ---

@@ -1,10 +1,10 @@
 # iLearn-Lab/NovelClaw
 
-⭐ 382 · Python · MIT · 推送 2026-12-26 · [GitHub](https://github.com/iLearn-Lab/NovelClaw) · [官网](https://hitsz-ds.github.io/CoLong-Idea-Studio/) · 组织维护 · 中文 README
+⭐ 382 · Python · MIT · 推送 2026-12-26 · [GitHub](https://github.com/iLearn-Lab/NovelClaw) · [官网](https://hitsz-ds.github.io/CoLong-Idea-Studio/) · 个人维护 · 中文 README
 
-**面向长篇小说写作的 FastAPI 工作区：会话、章节与记忆管理**
+**面向长篇小说作者的章节化 AI 写作工作台**
 
-基于 FastAPI 与 Python 3.10+ 的长篇小说写作工作区，将写作组织为持续会话、章节草稿、run 检查（worker.log/progress.log/章节文件）与稿件评审；提供故事板、世界/角色/风格面板和可编辑记忆库等延续性控制面。使用前需在 /console/models 配置模型供应商 API key，也可添加自定义供应商。部署方式包括 Docker 脚本（docker-start.bat/.sh）、Windows 一键 START_LOCAL.bat 与手动 PowerShell 脚本，另有在线平台与中文文档。
+基于 FastAPI 的长篇小说写作工作区，将长篇创作组织为持续会话、故事板、手稿视图、角色/世界观面板与可编辑记忆库，而非单次提示生成。写作过程通过 /console/chat 发起，运行状态（worker.log、progress.log、章节输出、下载工件）全程可检查，章节生成后可在手稿/故事板/记忆库页面继续修订与续写。需自行在 /console/models 配置至少一个模型 API key，无配置则聊天不可用。包含 Portal 入口层、MultiAgent 构思层与主工作区 NovelClaw，另提供 Captain 任务路由与 Codex CLI 启动选项。
 
 ## 筛选速览
 
@@ -20,15 +20,17 @@
 
 ## 能力要点
 
-- 会话式写作 + run 级检查（worker.log、progress.log、章节产物可下载）
-- 故事板/稿件/世界/角色/风格面板与可编辑记忆库
-- Docker 与本地脚本两种启动方式，含中文文档与在线平台
+- 会话式长篇写作：故事板、手稿、角色/世界观面板与可编辑记忆库
+- 运行全程可检查：worker.log、progress.log、章节文件与下载工件
+- Docker 一键部署或 Windows 本地脚本启动（Portal/MultiAgent/NovelClaw 三服务）
+- Captain 控制面：Scout/Builder/Architect/Expert Codex 路由与 JSONL 证据台账
 
 ## 适用场景
 
-- 连载式长篇小说逐章写作与续写
-- 需要跨章节一致性记忆追踪的写作项目
-- 作者持续介入、人机协作的审稿与修改流程
+- 按章节持续推进长篇或连载小说写作
+- 需要跨章节保持世界观与角色一致性的写作项目
+- 作者主导、AI 辅助的协作式草稿与修订流程
+- 构建可检查、可审计的长篇生成系统实验
 
 ## 场景标签
 
@@ -37,7 +39,7 @@
 ## 证据(README 行号)
 
 > L10:  ✨ A structured long-form fiction workspace centered on chapter drafting, inspectable runs, manuscript review, and 
-> L51: - 📚 long-form fiction, serial writing, and chapter-by-chapter continuation.
+> L52: - 🧠 memory-aware drafting with inspectable chapter output and reusable story state.
 > L215:  Open `/console/chat`, choose a provider, and submit an initial premise, tone, cast, or writing task. NovelClaw wi
 
 ## 星数曲线
@@ -45,13 +47,13 @@
 ```mermaid
 xychart-beta
     title "iLearn-Lab/NovelClaw 星数(近 10 点)"
-    x-axis ["2026-11-27", "2026-11-30", "2026-12-02", "2026-12-04", "2026-12-06", "2026-12-07", "2026-12-14", "2026-12-20", "2026-12-23", "2026-12-26"]
-    y-axis "stars" 373 --> 382
-    line [375, 374, 375, 376, 377, 378, 379, 380, 381, 381]
+    x-axis ["2026-11-28", "2026-11-30", "2026-12-02", "2026-12-04", "2026-12-06", "2026-12-07", "2026-12-14", "2026-12-20", "2026-12-23", "2026-12-27"]
+    y-axis "stars" 373 --> 383
+    line [375, 374, 375, 376, 377, 378, 379, 380, 381, 382]
 ```
 
-2026-11-27 375 → 2026-12-26 381（+6）
+2026-11-28 375 → 2026-12-27 382（+7）
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-10-21 · 置信度 high · 依据 README sha `5747480700be` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-27 · 置信度 high · 依据 README sha `889d44671c3b` · [字段定义](../../DATASET.md)*

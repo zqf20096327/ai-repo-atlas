@@ -40,6 +40,18 @@
 > L21: Glimmer Forge is a single-binary inference engine for **Meta Muse Glimmer 1.5 30B** with zero `llama.cpp`, Python, 
 > L25: - **Supported hardware:** verified on **Windows 11 + RTX 3090 24 GB (`sm_86`) + CUDA 13.1**. WSL Ubuntu builds and 
 
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "ApatheticMioz/glimmer-forge 星数(近 2 点)"
+    x-axis ["2026-12-26", "2026-12-27"]
+    y-axis "stars" 10 --> 18
+    line [11, 17]
+```
+
+2026-12-26 11 → 2026-12-27 17（+6）
+
 
 ---
 *卡片 v1 · prompt 1.4 · 生成 2026-12-26 · 置信度 high · 依据 README sha `b87d34ca2edf` · [字段定义](../../DATASET.md)*

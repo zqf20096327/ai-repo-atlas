@@ -47,12 +47,12 @@
 ```mermaid
 xychart-beta
     title "zhaopeizhao41-ops/optiforge 星数(近 2 点)"
-    x-axis ["2026-10-26", "2026-11-02"]
-    y-axis "stars" 2 --> 4
-    line [3, 3]
+    x-axis ["2026-10-26", "2026-12-27"]
+    y-axis "stars" 2 --> 11
+    line [3, 10]
 ```
 
-2026-10-26 3 → 2026-11-02 3（+0）
+2026-10-26 3 → 2026-12-27 10（+7）
 
 
 ---

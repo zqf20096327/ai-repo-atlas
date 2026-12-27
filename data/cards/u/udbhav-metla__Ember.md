@@ -41,6 +41,18 @@
 > L50: - Asks in plain words and gets an answer built from approved replies
 > L188: |`GROQ_API_KEY`|Writing drafts (`openai/gpt-oss-120b`, falling back to `openai/gpt-oss-20b`, then Gemini Flash-Lit
 
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "udbhav-metla/Ember 星数(近 2 点)"
+    x-axis ["2026-12-26", "2026-12-27"]
+    y-axis "stars" 2 --> 4
+    line [3, 3]
+```
+
+2026-12-26 3 → 2026-12-27 3（+0）
+
 
 ---
 *卡片 v1 · prompt 1.4 · 生成 2026-12-26 · 置信度 high · 依据 README sha `e86d0e9cee2d` · [字段定义](../../DATASET.md)*

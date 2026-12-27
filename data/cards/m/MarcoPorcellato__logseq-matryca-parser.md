@@ -47,12 +47,12 @@ Python 库与 CLI，将 Logseq Markdown 图谱解析为保留父子层级的类�
 ```mermaid
 xychart-beta
     title "MarcoPorcellato/logseq-matryca-parser 星数(近 2 点)"
-    x-axis ["2026-11-27", "2026-12-26"]
+    x-axis ["2026-11-28", "2026-12-27"]
     y-axis "stars" 29 --> 31
     line [30, 30]
 ```
 
-2026-11-27 30 → 2026-12-26 30（+0）
+2026-11-28 30 → 2026-12-27 30（+0）
 
 
 ---

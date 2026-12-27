@@ -47,13 +47,13 @@
 
 ```mermaid
 xychart-beta
-    title "mayank953/document-intelligence-system 星数(近 2 点)"
-    x-axis ["2026-12-25", "2026-12-26"]
-    y-axis "stars" 25 --> 32
-    line [26, 31]
+    title "mayank953/document-intelligence-system 星数(近 3 点)"
+    x-axis ["2026-12-25", "2026-12-26", "2026-12-27"]
+    y-axis "stars" 25 --> 33
+    line [26, 31, 32]
 ```
 
-2026-12-25 26 → 2026-12-26 31（+5）
+2026-12-25 26 → 2026-12-27 32（+6）
 
 
 ---

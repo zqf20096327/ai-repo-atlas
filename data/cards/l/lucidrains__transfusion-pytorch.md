@@ -46,12 +46,12 @@ MetaAI 论文《Predict the Next Token and Diffuse Images with One Multi-Modal M
 ```mermaid
 xychart-beta
     title "lucidrains/transfusion-pytorch 星数(近 4 点)"
-    x-axis ["2026-11-27", "2026-12-06", "2026-12-12", "2026-12-26"]
+    x-axis ["2026-11-28", "2026-12-06", "2026-12-12", "2026-12-27"]
     y-axis "stars" 1411 --> 1415
     line [1412, 1413, 1414, 1414]
 ```
 
-2026-11-27 1,412 → 2026-12-26 1,414（+2）
+2026-11-28 1,412 → 2026-12-27 1,414（+2）
 
 
 ---

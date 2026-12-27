@@ -41,6 +41,18 @@
 > L54: 1. **Researches.** Runs live web searches across *your* topics, judges the results, and
 > L63:  A free cron service posts to GitHub Actions at 08:00. The runner checks out the repo, runs the agent against Tavil
 
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "tballochi/daily-briefing 星数(近 2 点)"
+    x-axis ["2026-12-26", "2026-12-27"]
+    y-axis "stars" 9 --> 11
+    line [10, 10]
+```
+
+2026-12-26 10 → 2026-12-27 10（+0）
+
 
 ---
 *卡片 v1 · prompt 1.4 · 生成 2026-12-26 · 置信度 high · 依据 README sha `dc7dc42846ad` · [字段定义](../../DATASET.md)*

@@ -40,6 +40,18 @@
 > L16: ## 1. Guided Large Language Models Projects ##
 > L66: ## 4. Guided Computer Vision Projects ##
 
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "youssefHosni/Awesome-AI-Data-Guided-Projects 星数(近 2 点)"
+    x-axis ["2026-12-26", "2026-12-27"]
+    y-axis "stars" 718 --> 720
+    line [719, 719]
+```
+
+2026-12-26 719 → 2026-12-27 719（+0）
+
 
 ---
 *卡片 v1 · prompt 1.4 · 生成 2026-12-26 · 置信度 high · 依据 README sha `6df1163a11a2` · [字段定义](../../DATASET.md)*

@@ -45,13 +45,13 @@ Kuvo Code 是一个原生桌面应用（GPUI/Rust 构建），作为编码代理
 
 ```mermaid
 xychart-beta
-    title "serhatandic/kuvo 星数(近 3 点)"
-    x-axis ["2026-11-27", "2026-11-28", "2026-12-26"]
-    y-axis "stars" 75 --> 78
-    line [76, 77, 77]
+    title "serhatandic/kuvo 星数(近 2 点)"
+    x-axis ["2026-11-28", "2026-12-27"]
+    y-axis "stars" 76 --> 78
+    line [77, 77]
 ```
 
-2026-11-27 76 → 2026-12-26 77（+1）
+2026-11-28 77 → 2026-12-27 77（+0）
 
 
 ---

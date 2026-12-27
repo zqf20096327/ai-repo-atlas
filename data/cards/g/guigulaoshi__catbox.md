@@ -2,9 +2,9 @@
 
 ⭐ 94 · JavaScript · MIT · 推送 2026-12-26 · [GitHub](https://github.com/guigulaoshi/catbox) · 个人维护 · 中文 README
 
-**本地优先的 AI 工作台：同一聊天中切换多个 CLI agent**
+**本地优先的 AI 工作台：同一聊天中切换多种 CLI agent**
 
-桌面端 AI 工作台，将 Antigravity、Claude Code、Codex 及任意 ACP agent 接入同一聊天界面，切换时自动生成 handoff 使新 agent 从上一次中断处继续。每个聊天可动态生成专属 UI（行程页、时间线编辑器、打印预览），桌面程序同时作为本地服务器，支持手机或浏览器远程访问。MIT 许可、无需注册，提供 macOS/Windows 安装包与 Android APK，也可让 CLI agent 从源码安装。
+桌面端 AI 工作台，可在同一聊天中随时切换 Antigravity、Claude Code、Codex 或任意 ACP agent，切换时自动生成 handoff 使后续 agent 接续上下文。每个聊天可长出专属 UI（行程页、时间轴编辑器、打印预览等），并展示 agent 动作、后台任务与配额余量。桌面应用同时作为本机服务器，可从手机或浏览器访问，支持 LAN/Tailscale 配对；聊天、模板、技能存于用户目录。需至少一个已登录的 CLI agent。
 
 ## 筛选速览
 
@@ -20,16 +20,16 @@
 
 ## 能力要点
 
-- 同一聊天中切换 Antigravity/Claude Code/Codex 等 ACP agent，自动 handoff 上下文
-- 聊天可生成专属 UI（行程页、视频时间线、打印预览），界面随 agent 运行实时刷新
-- 桌面程序作为本地服务器，手机或浏览器可远程访问，支持 Tailscale 配对
-- 用户可通过聊天让 agent 修改 CatBox 自身代码，先在 staging 副本测试再切换
+- 同一聊天内切换 Antigravity/Claude Code/Codex 等 ACP agent，自动 handoff 接续上下文
+- 每个聊天可生成专属 UI，agent 工作时界面实时刷新
+- 桌面应用兼作本机服务器，手机/浏览器可远程访问，Android 有专用 APK
+- 可在聊天中让 agent 修改 CatBox 自身代码，先在 staging 副本测试再切换
 
 ## 适用场景
 
-- 在多个 CLI agent 之间接力处理长任务而不丢失上下文
-- 通过聊天生成旅行行程页、视频剪辑工作台等专属界面
-- 在手机或浏览器上远程访问家中/办公电脑上的 AI 工作台
+- 在 Antigravity 用量达限后无缝切到 Claude Code 继续当前任务
+- 从手机或异地浏览器访问家里/公司电脑上的 agent 会话
+- 规划行程或剪辑视频时获得与聊天并排的专属操作界面
 
 ## 场景标签
 
@@ -37,22 +37,21 @@
 
 ## 证据(README 行号)
 
-> L3: **CatBox: build your own AI workspace.**
 > L7: - **Switch agents anytime**: Antigravity, Claude Code, Codex or any ACP agent, right in the same chat. The new one p
-> L11: Free and open source (MIT), no registration, works on macOS and Windows (Linux runs in the browser), and connects f
+> L30: Once installed, it's a regular desktop app (available for both Mac and Windows). Just open it and start using it. W
 
 ## 星数曲线
 
 ```mermaid
 xychart-beta
-    title "guigulaoshi/catbox 星数(近 4 点)"
-    x-axis ["2026-12-23", "2026-12-24", "2026-12-25", "2026-12-26"]
-    y-axis "stars" 20 --> 82
-    line [25, 59, 68, 77]
+    title "guigulaoshi/catbox 星数(近 5 点)"
+    x-axis ["2026-12-23", "2026-12-24", "2026-12-25", "2026-12-26", "2026-12-27"]
+    y-axis "stars" 19 --> 100
+    line [25, 59, 68, 77, 94]
 ```
 
-2026-12-23 25 → 2026-12-26 77（+52）
+2026-12-23 25 → 2026-12-27 94（+69）
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-26 · 置信度 high · 依据 README sha `90cb92de5e7c` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-27 · 置信度 high · 依据 README sha `4a04ecf90733` · [字段定义](../../DATASET.md)*

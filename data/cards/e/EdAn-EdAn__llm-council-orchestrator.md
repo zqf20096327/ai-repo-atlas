@@ -40,6 +40,18 @@
 > L7: A sanitized, modular Python interface and FastAPI schema package extracted from the **LLM Council** 3-stage multi-mo
 > L19: 1. **Stage 1 — First Opinions (`stage1_collect_responses`)**: Dispatches the user prompt concurrently to all `COUNC
 
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "EdAn-EdAn/llm-council-orchestrator 星数(近 2 点)"
+    x-axis ["2026-12-26", "2026-12-27"]
+    y-axis "stars" 10 --> 23
+    line [11, 22]
+```
+
+2026-12-26 11 → 2026-12-27 22（+11）
+
 
 ---
 *卡片 v1 · prompt 1.4 · 生成 2026-12-26 · 置信度 high · 依据 README sha `e7a03725197b` · [字段定义](../../DATASET.md)*

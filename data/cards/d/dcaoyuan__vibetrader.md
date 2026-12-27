@@ -45,13 +45,13 @@ VibeTrader 是一个开源交易平台，提供 API 指定股票代码、时间�
 
 ```mermaid
 xychart-beta
-    title "dcaoyuan/vibetrader 星数(近 2 点)"
-    x-axis ["2026-11-27", "2026-12-26"]
+    title "dcaoyuan/vibetrader 星数(近 3 点)"
+    x-axis ["2026-11-28", "2026-12-26", "2026-12-27"]
     y-axis "stars" 56 --> 60
-    line [57, 59]
+    line [57, 59, 59]
 ```
 
-2026-11-27 57 → 2026-12-26 59（+2）
+2026-11-28 57 → 2026-12-27 59（+2）
 
 
 ---

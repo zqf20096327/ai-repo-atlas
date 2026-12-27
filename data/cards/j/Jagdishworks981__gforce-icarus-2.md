@@ -43,13 +43,13 @@ Gforce Icarus 2 是 Windows 10/11 上的复音合成器 VST 插件，包含双�
 
 ```mermaid
 xychart-beta
-    title "Jagdishworks981/gforce-icarus-2 星数(近 3 点)"
-    x-axis ["2026-12-24", "2026-12-25", "2026-12-26"]
-    y-axis "stars" 23 --> 282
-    line [44, 182, 261]
+    title "Jagdishworks981/gforce-icarus-2 星数(近 4 点)"
+    x-axis ["2026-12-24", "2026-12-25", "2026-12-26", "2026-12-27"]
+    y-axis "stars" 12 --> 402
+    line [44, 182, 261, 370]
 ```
 
-2026-12-24 44 → 2026-12-26 261（+217）
+2026-12-24 44 → 2026-12-27 370（+326）
 
 
 ---

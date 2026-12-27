@@ -45,13 +45,13 @@
 
 ```mermaid
 xychart-beta
-    title "withceleste/celeste-python 星数(近 3 点)"
-    x-axis ["2026-11-27", "2026-11-28", "2026-12-26"]
-    y-axis "stars" 228 --> 231
-    line [230, 229, 229]
+    title "withceleste/celeste-python 星数(近 2 点)"
+    x-axis ["2026-11-28", "2026-12-27"]
+    y-axis "stars" 228 --> 230
+    line [229, 229]
 ```
 
-2026-11-27 230 → 2026-12-26 229（-1）
+2026-11-28 229 → 2026-12-27 229（+0）
 
 
 ---

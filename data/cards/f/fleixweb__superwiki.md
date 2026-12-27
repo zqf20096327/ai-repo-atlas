@@ -42,6 +42,18 @@
 > L31: SuperWiki 通过本地 MCP（Model Context Protocol）连接 **Codex / ChatGPT Desktop、DSH（DeepSeek Harness）、Antigravity（AGY）和 Clau
 > L100: - **多语言与语义搜索**　支持 50 多种语言。可以直接用买家的描述查产品，也能按型号、OE 号和参数范围筛选。本地检索不消耗外部 AI 额度。
 
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "fleixweb/superwiki 星数(近 2 点)"
+    x-axis ["2026-12-26", "2026-12-27"]
+    y-axis "stars" 3 --> 5
+    line [4, 4]
+```
+
+2026-12-26 4 → 2026-12-27 4（+0）
+
 
 ---
 *卡片 v1 · prompt 1.4 · 生成 2026-12-26 · 置信度 high · 依据 README sha `7a30ddc805dd` · [字段定义](../../DATASET.md)*

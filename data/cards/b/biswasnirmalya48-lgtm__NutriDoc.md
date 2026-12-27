@@ -40,6 +40,18 @@
 > L7: 1. **Food check** — Scan or search a packaged food item. NutriDoc reads the nutrition and gives it a simple score wi
 > L63: - **AI:** Groq API and Google Gemini API
 
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "biswasnirmalya48-lgtm/NutriDoc 星数(近 2 点)"
+    x-axis ["2026-12-26", "2026-12-27"]
+    y-axis "stars" 9 --> 12
+    line [10, 11]
+```
+
+2026-12-26 10 → 2026-12-27 11（+1）
+
 
 ---
 *卡片 v1 · prompt 1.4 · 生成 2026-12-26 · 置信度 high · 依据 README sha `9d1b5b115791` · [字段定义](../../DATASET.md)*

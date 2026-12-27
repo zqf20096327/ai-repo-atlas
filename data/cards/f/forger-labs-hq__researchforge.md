@@ -45,13 +45,13 @@ ResearchForge 是一个驱动 Claude Code、Cursor 或 API 模型做自动实验
 
 ```mermaid
 xychart-beta
-    title "forger-labs-hq/researchforge 星数(近 4 点)"
-    x-axis ["2026-11-27", "2026-12-19", "2026-12-25", "2026-12-26"]
-    y-axis "stars" 11 --> 18
-    line [12, 13, 16, 17]
+    title "forger-labs-hq/researchforge 星数(近 5 点)"
+    x-axis ["2026-11-28", "2026-12-19", "2026-12-25", "2026-12-26", "2026-12-27"]
+    y-axis "stars" 11 --> 19
+    line [12, 13, 16, 17, 18]
 ```
 
-2026-11-27 12 → 2026-12-26 17（+5）
+2026-11-28 12 → 2026-12-27 18（+6）
 
 
 ---

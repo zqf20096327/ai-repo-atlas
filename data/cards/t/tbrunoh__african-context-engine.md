@@ -42,6 +42,18 @@ ACE 是一个面向非洲用户的本地知识问答引擎：无需语言模型�
 > L13: ACE answers the questions that matter to people who will never install an app: a farmer whose maize is being eaten,
 > L58: |**MCP server**|Any AI assistant can ask ACE for cited African context, scam checks and emergency numbers|`mcp_serv
 
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "tbrunoh/african-context-engine 星数(近 2 点)"
+    x-axis ["2026-12-26", "2026-12-27"]
+    y-axis "stars" 2 --> 4
+    line [3, 3]
+```
+
+2026-12-26 3 → 2026-12-27 3（+0）
+
 
 ---
 *卡片 v1 · prompt 1.4 · 生成 2026-12-26 · 置信度 high · 依据 README sha `309ff09e9613` · [字段定义](../../DATASET.md)*

@@ -47,12 +47,12 @@ radarODE 与 radarODE-MTL 两篇论文的官方代码仓库，基于 PyTorch 与
 ```mermaid
 xychart-beta
     title "ZYY0844/radarODE-MTL 星数(近 2 点)"
-    x-axis ["2026-11-27", "2026-12-26"]
+    x-axis ["2026-11-28", "2026-12-27"]
     y-axis "stars" 60 --> 62
     line [61, 61]
 ```
 
-2026-11-27 61 → 2026-12-26 61（+0）
+2026-11-28 61 → 2026-12-27 61（+0）
 
 
 ---

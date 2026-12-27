@@ -42,6 +42,18 @@
 > L11: Scarlett runs as a small **Electron desktop app** (React frontend) talking to a **Python backend** that streams you
 > L35: - A real plugin system: every feature above is a self-contained plugin. Adding a new tool means adding a folder; no
 
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "MahanBiabani/Scarlett 星数(近 2 点)"
+    x-axis ["2026-12-26", "2026-12-27"]
+    y-axis "stars" 2 --> 4
+    line [3, 3]
+```
+
+2026-12-26 3 → 2026-12-27 3（+0）
+
 
 ---
 *卡片 v1 · prompt 1.4 · 生成 2026-12-26 · 置信度 mid · 依据 README sha `d6e8e3775e6d` · [字段定义](../../DATASET.md)*

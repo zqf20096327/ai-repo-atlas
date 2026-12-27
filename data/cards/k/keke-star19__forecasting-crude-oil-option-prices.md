@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "keke-star19/forecasting-crude-oil-option-prices 星数(近 2 点)"
-    x-axis ["2026-11-27", "2026-12-26"]
+    x-axis ["2026-11-28", "2026-12-27"]
     y-axis "stars" 20 --> 22
     line [21, 21]
 ```
 
-2026-11-27 21 → 2026-12-26 21（+0）
+2026-11-28 21 → 2026-12-27 21（+0）
 
 
 ---

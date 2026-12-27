@@ -45,13 +45,13 @@
 
 ```mermaid
 xychart-beta
-    title "wangyuchen5110/opencodeplugginprogram 星数(近 3 点)"
-    x-axis ["2026-11-27", "2026-11-28", "2026-12-26"]
-    y-axis "stars" 66 --> 71
-    line [67, 70, 70]
+    title "wangyuchen5110/opencodeplugginprogram 星数(近 2 点)"
+    x-axis ["2026-11-28", "2026-12-27"]
+    y-axis "stars" 69 --> 71
+    line [70, 70]
 ```
 
-2026-11-27 67 → 2026-12-26 70（+3）
+2026-11-28 70 → 2026-12-27 70（+0）
 
 
 ---

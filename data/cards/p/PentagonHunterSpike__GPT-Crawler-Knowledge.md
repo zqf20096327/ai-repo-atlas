@@ -44,13 +44,13 @@
 
 ```mermaid
 xychart-beta
-    title "PentagonHunterSpike/GPT-Crawler-Knowledge 星数(近 2 点)"
-    x-axis ["2026-12-10", "2026-12-26"]
+    title "PentagonHunterSpike/GPT-Crawler-Knowledge 星数(近 3 点)"
+    x-axis ["2026-12-10", "2026-12-26", "2026-12-27"]
     y-axis "stars" 71 --> 120
-    line [116, 75]
+    line [116, 75, 75]
 ```
 
-2026-12-10 116 → 2026-12-26 75（-41）
+2026-12-10 116 → 2026-12-27 75（-41）
 
 
 ---

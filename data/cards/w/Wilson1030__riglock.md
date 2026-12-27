@@ -40,6 +40,18 @@ RigLock 是面向 coding agents 的本地编排与守护工具：将任务按 8 
 > L44: Coding agents frequently verify their own edits, skip checks under context pressure, or run expensive models on tri
 > L109: |Host / Agent|Managed Entrypoint|State & Manifest|Skills Directory|
 
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "Wilson1030/riglock 星数(近 2 点)"
+    x-axis ["2026-12-26", "2026-12-27"]
+    y-axis "stars" 76 --> 112
+    line [79, 109]
+```
+
+2026-12-26 79 → 2026-12-27 109（+30）
+
 
 ---
 *卡片 v1 · prompt 1.4 · 生成 2026-12-26 · 置信度 mid · 依据 README sha `9011b94692ba` · [字段定义](../../DATASET.md)*

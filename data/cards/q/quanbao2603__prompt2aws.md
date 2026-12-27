@@ -42,6 +42,18 @@ Rust 编写的本地优先、面向 AWS 的语义架构工作台，提供 Local 
 > L35: - **Approval-Gated Safety:** AI edits, version restores, destructive deletes, cloud discovery imports, drift sync m
 > L60: |**AI & Vision 2-Pass**|OpenAI & Compatible, Anthropic & Compatible, Gemini, AWS Bedrock, Ollama (local), Mock. Sup
 
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "quanbao2603/prompt2aws 星数(近 2 点)"
+    x-axis ["2026-12-26", "2026-12-27"]
+    y-axis "stars" 6 --> 14
+    line [7, 13]
+```
+
+2026-12-26 7 → 2026-12-27 13（+6）
+
 
 ---
 *卡片 v1 · prompt 1.4 · 生成 2026-12-26 · 置信度 high · 依据 README sha `eb12ec40d4bb` · [字段定义](../../DATASET.md)*

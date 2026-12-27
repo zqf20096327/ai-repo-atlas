@@ -45,13 +45,13 @@ Talivia 是收入优先的网站分析服务，本仓库为其 Agent Kit：通�
 
 ```mermaid
 xychart-beta
-    title "talivia-group/agent 星数(近 3 点)"
-    x-axis ["2026-11-27", "2026-11-28", "2026-12-26"]
-    y-axis "stars" 21 --> 24
-    line [23, 22, 22]
+    title "talivia-group/agent 星数(近 2 点)"
+    x-axis ["2026-11-28", "2026-12-27"]
+    y-axis "stars" 21 --> 23
+    line [22, 22]
 ```
 
-2026-11-27 23 → 2026-12-26 22（-1）
+2026-11-28 22 → 2026-12-27 22（+0）
 
 
 ---

@@ -46,12 +46,12 @@ NVIDIA 提供的 Agentic Commerce Protocol（ACP）与 Universal Commerce Protoc
 ```mermaid
 xychart-beta
     title "NVIDIA-AI-Blueprints/Retail-Agentic-Commerce 星数(近 5 点)"
-    x-axis ["2026-11-27", "2026-12-02", "2026-12-14", "2026-12-17", "2026-12-26"]
+    x-axis ["2026-11-28", "2026-12-02", "2026-12-14", "2026-12-17", "2026-12-27"]
     y-axis "stars" 89 --> 94
     line [90, 91, 92, 93, 93]
 ```
 
-2026-11-27 90 → 2026-12-26 93（+3）
+2026-11-28 90 → 2026-12-27 93（+3）
 
 
 ---

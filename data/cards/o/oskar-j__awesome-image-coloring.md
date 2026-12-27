@@ -2,9 +2,9 @@
 
 ⭐ 63 · CC0-1.0 · 推送 2026-12-26 · [GitHub](https://github.com/oskar-j/awesome-image-coloring) · 个人维护
 
-**AI 图像上色开源软件策展清单，面向实践者**
+**图像上色与老照片修复的开源工具清单**
 
-策展类 awesome 清单，收录 AI 驱动的图像上色框架、库与应用。与侧重研究论文的 Awesome-Image-Colorization 不同，本清单聚焦可运行的开源软件，按技术栈组织：TensorFlow（含 GAN）、Keras、Fast.AI、Caffe、PyTorch、C++、C#，另含语言引导上色、iOS/Web 应用及相关教程与关联清单。条目多为论文实现的仓库链接。README 提示多数软件需 Python 与 AI 框架，可能需要 GPU 与 CUDA 才能在合理时间内运行。
+策展型 awesome 清单，收录 AI 图像上色、老照片修复与视频上色的框架、库和软件。按框架（TensorFlow/Keras/PyTorch/Caffe）与语言（Python/C++/C#）、语言驱动上色、照片修复、视频上色、iOS/Web 应用及 ComfyUI/sd-webui 插件等类别组织。区别于论文集合，聚焦可直接使用的开源软件；多数工具以 Python 运行并依赖 AI 框架，可能需配置 CUDA 的 GPU。涂色书类应用与通用 AI 图像生成器被明确排除在范围外。
 
 ## 筛选速览
 
@@ -20,15 +20,16 @@
 
 ## 能力要点
 
-- 按深度学习框架（TensorFlow/Keras/PyTorch/Caffe 等）组织条目
-- 聚焦可运行的开源软件而非研究论文
-- 覆盖图像、视频、历史照片与语言引导上色
+- 按框架与语言组织上色/修复工具条目，含 DeOldify、DDColor、GFPGAN 等
+- 覆盖图像上色、老照片修复、视频上色与修复四大类
+- 收录 iOS/Web 应用与 ComfyUI、sd-webui 插件
+- 标注部分条目的非商业许可限制
 
 ## 适用场景
 
-- 为图像上色项目寻找对应框架的开源实现
-- 按技术栈（PyTorch/TensorFlow 等）筛选可复用代码
-- 了解图像上色领域的软件生态与相关教程
+- 为黑白照片找合适的上色或修复开源工具
+- 查找视频上色与老影片修复方案
+- 对比不同框架实现的上色模型
 
 ## 场景标签
 
@@ -36,21 +37,21 @@
 
 ## 证据(README 行号)
 
+> L1: # Awesome Software for Image Coloring Awesome
 > L3: A curated list of awesome AI-powered image coloring frameworks, libraries and software. Inspired by `josephmisiti/aw
-> L9: ## Frameworks and libraries
 
 ## 星数曲线
 
 ```mermaid
 xychart-beta
     title "oskar-j/awesome-image-coloring 星数(近 2 点)"
-    x-axis ["2026-11-27", "2026-12-26"]
+    x-axis ["2026-11-28", "2026-12-27"]
     y-axis "stars" 62 --> 64
     line [63, 63]
 ```
 
-2026-11-27 63 → 2026-12-26 63（+0）
+2026-11-28 63 → 2026-12-27 63（+0）
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-10-30 · 置信度 high · 依据 README sha `c7f6026c2e68` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-27 · 置信度 high · 依据 README sha `efd4932ac3ff` · [字段定义](../../DATASET.md)*

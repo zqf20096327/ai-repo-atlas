@@ -2,9 +2,9 @@
 
 ⭐ 71 · Python · Apache-2.0 · 推送 2026-12-26 · [GitHub](https://github.com/mindspore-ai/hyper-multicore) · 组织维护 · 中文 README
 
-**昇腾 NPU 上的 MegaKernel 编程框架，加速 MoE 训练**
+**面向昇腾 NPU 开发者的 MoE MegaKernel 编程框架**
 
-面向 Ascend NPU 的 MegaKernel 编程框架，将计算与通信合并到单次 kernel 启动中，使不同核心可并发处理不同数据块。提供 PyTorch 组件（MegaGate、MegaMoE、MegaMHC）覆盖专家路由、专家计算与残差流混合，核心机制包括算子的计算与调度分离、融合后的逐位一致（bitwise）校验、可替换激活算子等组件，以及通过复制繁忙专家实现负载均衡的 HotReplica。从 PyPI 安装，需 Linux、Ascend NPU、CANN 与 torch-npu 环境；文档多为中文。
+面向华为昇腾 NPU 的 MegaKernel 编程框架，将计算与通信合并到单次 kernel launch 中，使不同核心可并行处理不同数据块，覆盖 MoE 路由（MegaGate）、专家计算（MegaMoE）与残差/RMSNorm 混合（MegaMHC）三类算子。提供 PyTorch API、位级一致性验证、可替换激活组件与 HotReplica 负载均衡，可通过 pip 安装或从源码构建，需搭配 CANN、torch-npu 等环境。面向在昇腾硬件上训练大模型（如 MoE、多模态长序列）的开发者。
 
 ## 筛选速览
 
@@ -13,47 +13,46 @@
 | AI 角色 | `ai-ecosystem` | LLM/agent 周边工具 |
 | 许可风险 | `permissive` | Apache-2.0 |
 | 部署形态 | `library` | 以包/库形式分发 |
-| 模型依赖 | locked-api |  |
+| 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |
 | 安装摩擦 | `low` | 无编译、无系统依赖或容器化 |
 | 成熟度 | — | 结构信号不足 |
 
 ## 能力要点
 
-- 单次 kernel 启动内合并计算与通信，跨核心调度与同步
-- 提供 MegaGate/MegaMoE/MegaMHC 等 PyTorch 组件，替换 native_experts 即可接入
-- BF16 MegaMoE 与 NativeExperts 逐位一致（八卡 BF16 测试）
-- HotReplica 通过在空闲 NPU 上复制繁忙专家动态均衡负载
+- MegaGate/MegaMoE/MegaMHC 三个 MegaKernel，提供对应 PyTorch API
+- 计算与通信融合于单次 kernel launch，跨核心调度与同步由框架处理
+- 融合后保持位级一致（BF16 测试对照 NativeExperts 逐位校验）
+- HotReplica 通过复制繁忙专家实现动态负载均衡
 
 ## 适用场景
 
-- 在昇腾 SuperPoD 上做 MoE 大模型低精度训练加速
-- 用 PyTorch 组件替换现有 MoE 层的专家计算部分
-- 开发新的 MegaKernel 时复用算子并自动处理跨核调度
-- 排查多核执行问题（时间线与张量值诊断）
+- 在昇腾 NPU 上训练 MoE 模型时替换 native_experts 提升吞吐
+- 开发新的融合算子 kernel，组合计算与通信任务
+- 多模态长序列（1M token）训练场景下接入 MegaGate/MegaMHC
 
 ## 场景标签
 
-`模型训练` `模型量化` · 领域:训练与推理
+`模型训练` · 领域:训练与推理
 
 ## 证据(README 行号)
 
-> L13: HyperMultiCore is a MegaKernel programming framework for Ascend NPUs. It combines computation and communication
-> L17: while other tokens are still in transit. HyperMultiCore provides PyTorch components for
-> L25: - ⚡ **Faster MegaKernel development.** Build a new MegaKernel by composing compute and communication tasks,
+> L14: HyperMultiCore is a MegaKernel programming framework for Ascend NPUs. It combines computation and communication
+> L20: ## 🧩 Supported MegaKernels
+> L56: ## 🛠️ Installation
 
 ## 星数曲线
 
 ```mermaid
 xychart-beta
     title "mindspore-ai/hyper-multicore 星数(近 6 点)"
-    x-axis ["2026-11-27", "2026-12-03", "2026-12-12", "2026-12-14", "2026-12-25", "2026-12-26"]
+    x-axis ["2026-11-28", "2026-12-03", "2026-12-12", "2026-12-14", "2026-12-25", "2026-12-27"]
     y-axis "stars" 66 --> 72
     line [67, 68, 69, 70, 71, 71]
 ```
 
-2026-11-27 67 → 2026-12-26 71（+4）
+2026-11-28 67 → 2026-12-27 71（+4）
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-23 · 置信度 high · 依据 README sha `1b15df70443d` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-27 · 置信度 high · 依据 README sha `7091135f5d69` · [字段定义](../../DATASET.md)*

@@ -40,6 +40,18 @@
 > L13: repository is the working component: a small gateway (`toolgate`) that every tool call from an agent must pass
 > L127: - Single process and in-memory ledger. A deployment needs persistent, concurrent storage and an external audit
 
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "MHKhan50/agent-tool-permission-gateway 星数(近 2 点)"
+    x-axis ["2026-12-26", "2026-12-27"]
+    y-axis "stars" 5 --> 7
+    line [6, 6]
+```
+
+2026-12-26 6 → 2026-12-27 6（+0）
+
 
 ---
 *卡片 v1 · prompt 1.4 · 生成 2026-12-26 · 置信度 high · 依据 README sha `07e937241c81` · [字段定义](../../DATASET.md)*

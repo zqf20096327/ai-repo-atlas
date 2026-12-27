@@ -44,13 +44,13 @@
 
 ```mermaid
 xychart-beta
-    title "moshesipper/Applied-Machine-Learning-Course 星数(近 2 点)"
-    x-axis ["2026-11-27", "2026-12-26"]
+    title "moshesipper/Applied-Machine-Learning-Course 星数(近 3 点)"
+    x-axis ["2026-11-28", "2026-12-26", "2026-12-27"]
     y-axis "stars" 57 --> 60
-    line [58, 59]
+    line [58, 59, 59]
 ```
 
-2026-11-27 58 → 2026-12-26 59（+1）
+2026-11-28 58 → 2026-12-27 59（+1）
 
 
 ---

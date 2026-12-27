@@ -41,6 +41,18 @@
 > L54: - **Built-in GPT-2 / Qwen2 byte-level BPE tokenizer**: `--chat`, `--prompt`, `--prompt-file`, `--ctx`, `--eval-ppl`
 > L61: ## Usage
 
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "marcin-titkin/lutcore 星数(近 2 点)"
+    x-axis ["2026-12-26", "2026-12-27"]
+    y-axis "stars" 7 --> 13
+    line [8, 12]
+```
+
+2026-12-26 8 → 2026-12-27 12（+4）
+
 
 ---
 *卡片 v1 · prompt 1.4 · 生成 2026-12-26 · 置信度 high · 依据 README sha `27db63a918f1` · [字段定义](../../DATASET.md)*

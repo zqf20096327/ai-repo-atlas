@@ -45,13 +45,13 @@
 
 ```mermaid
 xychart-beta
-    title "laozuzhen/xianyu-openclaw-channel 星数(近 4 点)"
-    x-axis ["2026-11-27", "2026-11-28", "2026-12-22", "2026-12-26"]
+    title "laozuzhen/xianyu-openclaw-channel 星数(近 3 点)"
+    x-axis ["2026-11-28", "2026-12-22", "2026-12-27"]
     y-axis "stars" 95 --> 98
-    line [97, 96, 97, 97]
+    line [96, 97, 97]
 ```
 
-2026-11-27 97 → 2026-12-26 97（+0）
+2026-11-28 96 → 2026-12-27 97（+1）
 
 
 ---

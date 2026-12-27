@@ -46,13 +46,13 @@
 
 ```mermaid
 xychart-beta
-    title "systempromptio/systemprompt-template 星数(近 3 点)"
-    x-axis ["2026-11-27", "2026-12-09", "2026-12-26"]
+    title "systempromptio/systemprompt-template 星数(近 4 点)"
+    x-axis ["2026-11-28", "2026-12-09", "2026-12-26", "2026-12-27"]
     y-axis "stars" 28 --> 31
-    line [30, 29, 30]
+    line [30, 29, 30, 30]
 ```
 
-2026-11-27 30 → 2026-12-26 30（+0）
+2026-11-28 30 → 2026-12-27 30（+0）
 
 
 ---

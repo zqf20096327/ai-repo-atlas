@@ -42,6 +42,18 @@
 > L20: **`music-mashup-studio`** turns an AI agent (Antigravity, Claude Code, Cursor, Codex, etc.) into a disciplined, ear
 > L24: - **Ready-to-run cross-platform toolkit** — Ships with 5 standalone Python scripts (`scripts/`) for environment che
 
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "UceyL1n/music-mashup-studio 星数(近 2 点)"
+    x-axis ["2026-12-26", "2026-12-27"]
+    y-axis "stars" 2 --> 5
+    line [3, 4]
+```
+
+2026-12-26 3 → 2026-12-27 4（+1）
+
 
 ---
 *卡片 v1 · prompt 1.4 · 生成 2026-12-26 · 置信度 mid · 依据 README sha `0f5e453815b4` · [字段定义](../../DATASET.md)*

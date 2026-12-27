@@ -42,6 +42,18 @@
 > L23: 这是一个基于 **AdaFace (IR-101) + Sub-center AdaFace** 打造的离线、毫秒级、抗模糊 / 抗跨年代 / 抗妆造变化的女优人脸识别模型，导出为 **FP16 ONNX + FAISS** 向量
 > L40:  - 引入 **Top-1 / Top-2 Margin 联合得分** `S = top1_sim + α × (top1_sim - top2_sim)` 配合三段式阈值（绿灯自动锁定 / 黄灯人工复核 / 红灯未知拒识），在 
 
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "Qrispoon/Kagami4Actress 星数(近 2 点)"
+    x-axis ["2026-12-26", "2026-12-27"]
+    y-axis "stars" 2 --> 4
+    line [3, 3]
+```
+
+2026-12-26 3 → 2026-12-27 3（+0）
+
 
 ---
 *卡片 v1 · prompt 1.4 · 生成 2026-12-26 · 置信度 high · 依据 README sha `14f1a203a4db` · [字段定义](../../DATASET.md)*

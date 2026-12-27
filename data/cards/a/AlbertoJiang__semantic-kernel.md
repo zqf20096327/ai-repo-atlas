@@ -44,13 +44,13 @@
 
 ```mermaid
 xychart-beta
-    title "AlbertoJiang/semantic-kernel 星数(近 3 点)"
-    x-axis ["2026-12-24", "2026-12-25", "2026-12-26"]
-    y-axis "stars" 27 --> 276
-    line [47, 185, 256]
+    title "AlbertoJiang/semantic-kernel 星数(近 4 点)"
+    x-axis ["2026-12-24", "2026-12-25", "2026-12-26", "2026-12-27"]
+    y-axis "stars" 15 --> 408
+    line [47, 185, 256, 376]
 ```
 
-2026-12-24 47 → 2026-12-26 256（+209）
+2026-12-24 47 → 2026-12-27 376（+329）
 
 
 ---

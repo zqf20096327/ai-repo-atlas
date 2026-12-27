@@ -41,6 +41,18 @@
 > L19: LC Vision runs on the **vision build of `llama-cpp-python`** from the JamePeng fork. The one on PyPI can't load Qwe
 > L121: - **Model discovery:** scans every path registered under the `LLM` folder key (`models/LLM/GGUF` by default), pair
 
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "lonecatone23/ComfyUI_LC_Vision_nodes 星数(近 2 点)"
+    x-axis ["2026-12-26", "2026-12-27"]
+    y-axis "stars" 24 --> 26
+    line [25, 25]
+```
+
+2026-12-26 25 → 2026-12-27 25（+0）
+
 
 ---
 *卡片 v1 · prompt 1.4 · 生成 2026-12-26 · 置信度 high · 依据 README sha `82549c6ae248` · [字段定义](../../DATASET.md)*

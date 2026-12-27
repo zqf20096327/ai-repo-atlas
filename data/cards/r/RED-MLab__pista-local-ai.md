@@ -42,6 +42,18 @@
 > L23: - **Easy start:** if Ollama is missing, one click installs it. If it isn't running, the app starts it, and stops it
 > L5: **A light, native chat app for local AI models, on Windows and Linux.**
 
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "RED-MLab/pista-local-ai 星数(近 2 点)"
+    x-axis ["2026-12-26", "2026-12-27"]
+    y-axis "stars" 6 --> 11
+    line [7, 10]
+```
+
+2026-12-26 7 → 2026-12-27 10（+3）
+
 
 ---
 *卡片 v1 · prompt 1.4 · 生成 2026-12-26 · 置信度 high · 依据 README sha `9dbdbae7130f` · [字段定义](../../DATASET.md)*

@@ -45,13 +45,13 @@ Windows 桌面应用（Tk/ttk + Python 标准库，无 PyPI 运行时依赖）�
 
 ```mermaid
 xychart-beta
-    title "IT-Shelter-Labs/Shelter-Humanizer 星数(近 5 点)"
-    x-axis ["2026-11-27", "2026-11-28", "2026-12-03", "2026-12-10", "2026-12-26"]
-    y-axis "stars" 65 --> 71
-    line [66, 67, 68, 70, 70]
+    title "IT-Shelter-Labs/Shelter-Humanizer 星数(近 4 点)"
+    x-axis ["2026-11-28", "2026-12-03", "2026-12-10", "2026-12-27"]
+    y-axis "stars" 66 --> 71
+    line [67, 68, 70, 70]
 ```
 
-2026-11-27 66 → 2026-12-26 70（+4）
+2026-11-28 67 → 2026-12-27 70（+3）
 
 
 ---

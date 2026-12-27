@@ -41,6 +41,18 @@
 > L27: Add a model to get answers. Use Claude with `ANTHROPIC_API_KEY`, or any OpenAI-compatible endpoint, including a loc
 > L58: Any MCP client can search the knowledge base, read around a passage, follow relations and recall memories. It can o
 
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "romiluz13/Hybrid-Search-RAG 星数(近 2 点)"
+    x-axis ["2026-12-26", "2026-12-27"]
+    y-axis "stars" 67 --> 69
+    line [68, 68]
+```
+
+2026-12-26 68 → 2026-12-27 68（+0）
+
 
 ---
 *卡片 v1 · prompt 1.4 · 生成 2026-12-26 · 置信度 high · 依据 README sha `422dc8352e85` · [字段定义](../../DATASET.md)*

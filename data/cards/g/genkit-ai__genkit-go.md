@@ -45,13 +45,13 @@
 
 ```mermaid
 xychart-beta
-    title "genkit-ai/genkit-go 星数(近 3 点)"
-    x-axis ["2026-11-27", "2026-11-28", "2026-12-26"]
-    y-axis "stars" 28 --> 31
-    line [29, 30, 30]
+    title "genkit-ai/genkit-go 星数(近 2 点)"
+    x-axis ["2026-11-28", "2026-12-27"]
+    y-axis "stars" 29 --> 31
+    line [30, 30]
 ```
 
-2026-11-27 29 → 2026-12-26 30（+1）
+2026-11-28 30 → 2026-12-27 30（+0）
 
 
 ---

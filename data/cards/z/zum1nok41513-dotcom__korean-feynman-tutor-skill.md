@@ -45,13 +45,13 @@
 
 ```mermaid
 xychart-beta
-    title "zum1nok41513-dotcom/korean-feynman-tutor-skill 星数(近 4 点)"
-    x-axis ["2026-12-19", "2026-12-20", "2026-12-21", "2026-12-26"]
+    title "zum1nok41513-dotcom/korean-feynman-tutor-skill 星数(近 5 点)"
+    x-axis ["2026-12-19", "2026-12-20", "2026-12-21", "2026-12-26", "2026-12-27"]
     y-axis "stars" 14 --> 21
-    line [15, 17, 19, 20]
+    line [15, 17, 19, 20, 20]
 ```
 
-2026-12-19 15 → 2026-12-26 20（+5）
+2026-12-19 15 → 2026-12-27 20（+5）
 
 
 ---

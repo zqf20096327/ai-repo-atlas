@@ -44,12 +44,12 @@ IEEE TCSS 2024 论文的配套仓库，提出面向云环境的能耗感知任�
 ```mermaid
 xychart-beta
     title "harshaljanjani/taskschedulingdqn 星数(近 2 点)"
-    x-axis ["2026-11-27", "2026-12-26"]
+    x-axis ["2026-11-28", "2026-12-27"]
     y-axis "stars" 11 --> 13
     line [12, 12]
 ```
 
-2026-11-27 12 → 2026-12-26 12（+0）
+2026-11-28 12 → 2026-12-27 12（+0）
 
 
 ---

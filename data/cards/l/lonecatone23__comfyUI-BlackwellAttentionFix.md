@@ -40,6 +40,18 @@
 > L13: It works by redirecting ComfyUI’s attention entry points to the built-in `attention_pytorch` (SDPA) implementation,
 > L58: # 🚫 This node is purely for the **RTX 50xx** users. All other users can delete it
 
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "lonecatone23/comfyUI-BlackwellAttentionFix 星数(近 2 点)"
+    x-axis ["2026-12-26", "2026-12-27"]
+    y-axis "stars" 9 --> 11
+    line [10, 10]
+```
+
+2026-12-26 10 → 2026-12-27 10（+0）
+
 
 ---
 *卡片 v1 · prompt 1.4 · 生成 2026-12-26 · 置信度 high · 依据 README sha `0462693033df` · [字段定义](../../DATASET.md)*

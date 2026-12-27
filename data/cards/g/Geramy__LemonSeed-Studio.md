@@ -43,13 +43,13 @@
 
 ```mermaid
 xychart-beta
-    title "Geramy/LemonSeed-Studio 星数(近 2 点)"
-    x-axis ["2026-11-27", "2026-12-26"]
+    title "Geramy/LemonSeed-Studio 星数(近 3 点)"
+    x-axis ["2026-11-28", "2026-12-26", "2026-12-27"]
     y-axis "stars" 59 --> 62
-    line [61, 60]
+    line [61, 60, 60]
 ```
 
-2026-11-27 61 → 2026-12-26 60（-1）
+2026-11-28 61 → 2026-12-27 60（-1）
 
 
 ---

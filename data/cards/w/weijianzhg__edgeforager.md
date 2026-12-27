@@ -41,6 +41,18 @@
 > L16: - **Investigate.** Ask a question such as “Did CoreWeave fall more than QQQ today?” The private analyst uses OpenCl
 > L139: For research cards, scheduled scans and Telegram alerts, see the private analyst guide. OpenClaw investigates your
 
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "weijianzhg/edgeforager 星数(近 2 点)"
+    x-axis ["2026-12-26", "2026-12-27"]
+    y-axis "stars" 2 --> 6
+    line [3, 5]
+```
+
+2026-12-26 3 → 2026-12-27 5（+2）
+
 
 ---
 *卡片 v1 · prompt 1.4 · 生成 2026-12-26 · 置信度 high · 依据 README sha `96032b042753` · [字段定义](../../DATASET.md)*

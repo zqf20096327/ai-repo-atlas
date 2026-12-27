@@ -1,10 +1,10 @@
 # openwaka/openwaka
 
-⭐ 301 · TypeScript · NOASSERTION · 推送 2026-12-26 · [GitHub](https://github.com/openwaka/openwaka) · [官网](https://go.openwaka.com/github) · 组织维护
+⭐ 301 · TypeScript · NOASSERTION · 推送 2026-12-26 · [GitHub](https://github.com/openwaka/openwaka) · [官网](https://go.openwaka.com/github) · 组织维护 · 中文 README
 
-**开源 AI 员工应用：团队在 Slack 等渠道雇佣并协作**
+**团队级 AI 员工：在 Slack/WhatsApp/Telegram 接任务并交付结果**
 
-面向团队的 AI 员工（AI employee）应用，定位为 Viktor 的开源替代：成员通过 Web 聊天、Slack、WhatsApp、Telegram 或 iMessage 分配任务，结果回传同一会话。关键机制包括团队级 Skills/Docs/记忆共享、发消息/删数据等操作需成员在聊天内审批、定时自动化与 webhook 触发、沙箱内运行脚本生成文件。集成经 OpenConnector（需 OOMOL API key）达 1,700+ 应用，另提供 6,000+ 外部数据 API（需 AISA_API_KEY）。托管多团队需商业许可。
+自托管的开源 AI 员工应用：团队共享一个 Waka 实例，成员通过 Web 聊天、Slack、WhatsApp、Telegram 或 iMessage 下达任务，Waka 读取团队文件与 Doc、运行沙箱脚本、调用 1,700+ 应用集成（经 OpenConnector）与 6,000+ 外部数据 API，并可在计划任务中定时交付报告。默认对外发消息、付款、删除等操作需成员在聊天内批准。模型经 Vercel AI Gateway 配置，默认 Claude Sonnet 5.6。生产部署仅支持 Vercel，本机可 Docker Compose 全栈运行；自托管需 OOMOL 与 AIsa 的 API key。
 
 ## 筛选速览
 
@@ -20,40 +20,40 @@
 
 ## 能力要点
 
-- Web/Slack/WhatsApp/Telegram/iMessage 多渠道收发任务
-- 审批机制：发送、删除、付款、循环任务须成员在聊天内确认
+- Web/Slack/WhatsApp/Telegram/iMessage 多渠道收发任务与结果
 - 1,700+ 应用集成（OpenConnector）与 6,000+ 外部数据 API
-- 定时自动化、webhook 触发与沙箱脚本运行
+- 审批机制：对外消息、付款、删除等默认等待成员批准
+- 技能与 Doc 团队共享，含团队/个人/频道记忆与定时自动化
 
 ## 适用场景
 
-- 每周一在 Slack 自动生成收入与支出对比报表
-- 客服团队核对订单、退货政策与历史对话后起草回复
-- 销售团队用外部数据筛选并排序优先跟进的线索
-- 把已签署提案转成带负责人和期限的交付计划
+- 每周一自动汇总 Stripe 支付与 Google Ads 支出并回传 Slack
+- 让 AI 核对 Zendesk 工单与 Shopify 订单并起草退款回复
+- 把已签提案转成带负责人与期限的交付计划 Doc
+- 对两名竞品做市场调研并输出带引用的 PDF
 
 ## 场景标签
 
-`AI 助手` `工作流自动化` `聊天机器人` · 领域:效率与自动化
+`AI 助手` `聊天机器人` `工作流自动化` · 领域:效率与自动化
 
 ## 证据(README 行号)
 
 > L3: Hi, I’m Waka, your team’s AI employee. Hire me where your team works and connect your apps.
-> L40: Mention Waka in a Slack thread or send a direct message on WhatsApp, Telegram or iMessage. Waka brings the result b
-> L96: - **Approvals** — Outgoing and destructive connector actions, MCP tools that are not read-only, paid lookups over t
+> L99: - **Models** — Any model on Vercel AI Gateway, set with `WAKA_MODEL`. The default is Claude Sonnet 5.6. Optionally 
+> L137: |Run the open source version for my team|**Deploy on Vercel** for a production URL and control over your code, sto
 
 ## 星数曲线
 
 ```mermaid
 xychart-beta
-    title "openwaka/openwaka 星数(近 11 点)"
-    x-axis ["2026-12-16", "2026-12-17", "2026-12-18", "2026-12-19", "2026-12-20", "2026-12-21", "2026-12-22", "2026-12-23", "2026-12-24", "2026-12-25", "2026-12-26"]
-    y-axis "stars" 55 --> 320
-    line [77, 144, 235, 258, 266, 271, 282, 289, 292, 294, 298]
+    title "openwaka/openwaka 星数(近 12 点)"
+    x-axis ["2026-12-16", "2026-12-17", "2026-12-18", "2026-12-19", "2026-12-20", "2026-12-21", "2026-12-22", "2026-12-23", "2026-12-24", "2026-12-25", "2026-12-26", "2026-12-27"]
+    y-axis "stars" 55 --> 323
+    line [77, 144, 235, 258, 266, 271, 282, 289, 292, 294, 298, 301]
 ```
 
-2026-12-16 77 → 2026-12-26 298（+221）
+2026-12-16 77 → 2026-12-27 301（+224）
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-26 · 置信度 high · 依据 README sha `946da2170c04` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-27 · 置信度 high · 依据 README sha `03329813ef92` · [字段定义](../../DATASET.md)*

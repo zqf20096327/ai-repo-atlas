@@ -40,6 +40,18 @@
 > L3:  An assistant for your day, a team of agents for your company and a software factory.
 > L50: A team of agents takes it from the request to a pull request in your repository:
 
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "gacherubini/revy-agents 星数(近 2 点)"
+    x-axis ["2026-12-26", "2026-12-27"]
+    y-axis "stars" 3 --> 7
+    line [4, 6]
+```
+
+2026-12-26 4 → 2026-12-27 6（+2）
+
 
 ---
 *卡片 v1 · prompt 1.4 · 生成 2026-12-26 · 置信度 high · 依据 README sha `0e632da0d3a5` · [字段定义](../../DATASET.md)*

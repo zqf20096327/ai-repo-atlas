@@ -41,6 +41,18 @@
 > L6: Give it a HuggingFace link; `aiod` figures out how much VRAM the model needs, finds
 > L19: vLLM serves the **OpenAI** API. CCR runs locally and translates between them, so the
 
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "jhammant/AIonDemandCluster 星数(近 2 点)"
+    x-axis ["2026-12-26", "2026-12-27"]
+    y-axis "stars" 41 --> 43
+    line [42, 42]
+```
+
+2026-12-26 42 → 2026-12-27 42（+0）
+
 
 ---
 *卡片 v1 · prompt 1.4 · 生成 2026-12-26 · 置信度 mid · 依据 README sha `23c990117a0e` · [字段定义](../../DATASET.md)*

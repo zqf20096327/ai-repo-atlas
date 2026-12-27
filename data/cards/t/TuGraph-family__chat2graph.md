@@ -44,13 +44,13 @@ Chat2Graph 自称 Graph Native Agentic System，以 agent 为蓝图探索“图 
 
 ```mermaid
 xychart-beta
-    title "TuGraph-family/chat2graph 星数(近 5 点)"
-    x-axis ["2026-11-27", "2026-11-28", "2026-11-30", "2026-12-07", "2026-12-26"]
-    y-axis "stars" 429 --> 434
-    line [430, 431, 432, 433, 433]
+    title "TuGraph-family/chat2graph 星数(近 4 点)"
+    x-axis ["2026-11-28", "2026-11-30", "2026-12-07", "2026-12-27"]
+    y-axis "stars" 430 --> 434
+    line [431, 432, 433, 433]
 ```
 
-2026-11-27 430 → 2026-12-26 433（+3）
+2026-11-28 431 → 2026-12-27 433（+2）
 
 
 ---

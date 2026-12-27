@@ -41,6 +41,18 @@
 > L11: This project classifies voice recordings using statistical, pitch and spectral envelope features. The object-orient
 > L84: |Model Training|XGBoost with early stopping and validation-based threshold selection|
 
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "Aketirani/audio-mnist 星数(近 2 点)"
+    x-axis ["2026-12-26", "2026-12-27"]
+    y-axis "stars" 11 --> 13
+    line [12, 12]
+```
+
+2026-12-26 12 → 2026-12-27 12（+0）
+
 
 ---
 *卡片 v1 · prompt 1.4 · 生成 2026-12-26 · 置信度 mid · 依据 README sha `a7f3647bc8ca` · [字段定义](../../DATASET.md)*

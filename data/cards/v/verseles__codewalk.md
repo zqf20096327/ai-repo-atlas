@@ -2,9 +2,9 @@
 
 ⭐ 195 · Dart · NOASSERTION · 推送 2026-12-26 · [GitHub](https://github.com/verseles/codewalk) · 个人维护
 
-**跨平台客户端：在手机/桌面/浏览器远程操控 OpenCode 等 AI 编码代理**
+**跨设备远程操控 OpenCode/Codex/Claude Code 等 agent 的客户端**
 
-Flutter 构建的原生客户端，用户在自己电脑或服务器上运行 OpenCode、Codex、Claude Code、Antigravity 等编码代理，CodeWalk 提供从手机、桌面或浏览器连接、跟随对话、审批命令、继续提问的界面。通过二维码配对或 SSH 连接服务器，支持 Mermaid 图表渲染、LaTeX、语音输入/朗读、Provider 用量配额显示、会话管理（倒回/分叉/队列）、Git worktree 隔离副本、文件浏览与终端。代理本体在用户服务器上运行，客户端本地不装代理。
+用 Flutter 构建的原生客户端，运行于手机、桌面和浏览器：用户在电脑或服务器上运行 OpenCode、Codex、Claude Code 或 Antigravity CLI 等 agent，CodeWalk 通过 QR 配对或 SSH 从任意设备跟随对话、批准命令、发送后续提示。提供 Mermaid 图渲染、LaTeX、语音输入（系统识别或本地 ASR 模型）、provider 配额显示、Git worktree 隔离会话、MCP 服务器管理等功能。要求服务端达到指定 agent CLI 最低版本。
 
 ## 筛选速览
 
@@ -20,17 +20,16 @@ Flutter 构建的原生客户端，用户在自己电脑或服务器上运行 Op
 
 ## 能力要点
 
-- 支持 OpenCode/Codex/Claude Code/Antigravity 四类代理服务端，可经 SSH 或浏览器 CORS 直连
-- Mermaid 28 种图表原生渲染，LaTeX/SVG/图片画廊富内容显示
-- 语音输入支持系统识别、本地模型（tinyasr/Parakeet，语音不出设备）及 OpenAI 兼容在线服务
-- 显示订阅/余额类 Provider 配额与上下文占用、费用
+- 跨 Android/Linux/macOS/Windows/Web 多端，通过 SSH 或配对连接服务端 agent
+- 本地语音识别模型 tinyasr/Parakeet v3，语音不出设备
+- Mermaid 28 种图原生渲染、LaTeX、媒体画廊等富回复展示
+- 显示 Codex/Claude/Gemini/Copilot 等订阅配额与 OpenRouter/DeepSeek 余额
 
 ## 适用场景
 
-- 在工位启动编码任务，通勤时用手机查看结果并审批下一条命令
-- 开车时通过语音与代理对话并听取回答
-- 从浏览器直接访问自己服务器上的 OpenCode 会话
-- 在独立 Git worktree 中开新会话以隔离代码改动
+- 在手机上跟进并操控电脑上运行的编码 agent 会话
+- 远程批准 agent 的命令执行或发送下一条提示
+- 通勤或开车时用语音与 agent 交互
 
 ## 场景标签
 
@@ -47,13 +46,13 @@ Flutter 构建的原生客户端，用户在自己电脑或服务器上运行 Op
 ```mermaid
 xychart-beta
     title "verseles/codewalk 星数(近 6 点)"
-    x-axis ["2026-11-27", "2026-12-04", "2026-12-07", "2026-12-12", "2026-12-18", "2026-12-26"]
+    x-axis ["2026-11-28", "2026-12-04", "2026-12-07", "2026-12-12", "2026-12-18", "2026-12-27"]
     y-axis "stars" 190 --> 196
     line [191, 192, 193, 194, 195, 195]
 ```
 
-2026-11-27 191 → 2026-12-26 195（+4）
+2026-11-28 191 → 2026-12-27 195（+4）
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-26 · 置信度 high · 依据 README sha `9b6a2c87f500` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-27 · 置信度 high · 依据 README sha `414f2013e1e7` · [字段定义](../../DATASET.md)*

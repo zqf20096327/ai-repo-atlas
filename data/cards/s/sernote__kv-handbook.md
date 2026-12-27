@@ -41,6 +41,18 @@
 > L11: An interactive engineering reference on LLM **Prefix & KV Caching** — from 4 KiB NVMe pages (`MFlashKV`), attention
 > L13: - **8 chapters** with live math, diagrams, and **25 interactive figures**
 
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "sernote/kv-handbook 星数(近 2 点)"
+    x-axis ["2026-12-26", "2026-12-27"]
+    y-axis "stars" 12 --> 21
+    line [13, 20]
+```
+
+2026-12-26 13 → 2026-12-27 20（+7）
+
 
 ---
 *卡片 v1 · prompt 1.4 · 生成 2026-12-26 · 置信度 high · 依据 README sha `83f6bc90a72c` · [字段定义](../../DATASET.md)*

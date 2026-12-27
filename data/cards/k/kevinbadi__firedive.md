@@ -44,13 +44,13 @@ Firedive 在 iPhone 上部署名为 Jarvis 的语音助手：Apple 语音识别�
 
 ```mermaid
 xychart-beta
-    title "kevinbadi/firedive 星数(近 2 点)"
-    x-axis ["2026-12-25", "2026-12-26"]
-    y-axis "stars" 8 --> 14
-    line [9, 13]
+    title "kevinbadi/firedive 星数(近 3 点)"
+    x-axis ["2026-12-25", "2026-12-26", "2026-12-27"]
+    y-axis "stars" 8 --> 16
+    line [9, 13, 15]
 ```
 
-2026-12-25 9 → 2026-12-26 13（+4）
+2026-12-25 9 → 2026-12-27 15（+6）
 
 
 ---

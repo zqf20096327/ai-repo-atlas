@@ -42,13 +42,13 @@
 
 ```mermaid
 xychart-beta
-    title "rh-aiservices-bu/ai-on-openshift 星数(近 3 点)"
-    x-axis ["2026-11-27", "2026-11-28", "2026-12-26"]
-    y-axis "stars" 108 --> 111
-    line [109, 110, 110]
+    title "rh-aiservices-bu/ai-on-openshift 星数(近 2 点)"
+    x-axis ["2026-11-28", "2026-12-27"]
+    y-axis "stars" 109 --> 111
+    line [110, 110]
 ```
 
-2026-11-27 109 → 2026-12-26 110（+1）
+2026-11-28 110 → 2026-12-27 110（+0）
 
 
 ---

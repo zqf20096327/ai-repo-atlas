@@ -41,6 +41,18 @@ dsh-solidworks 由一个 MCP 服务器和 DeepSeek Harness 插件组成，通过
 > L21: `dsh-solidworks` runs a local MCP server that drives SolidWorks through its COM API. DeepSeek Harness (or any stand
 > L65: The registry currently exposes **89 MCP tools + 3 host meta-tools** (`solidworks_status`, `solidworks_confirm`, `so
 
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "tan000tan/dsh-solidworks 星数(近 2 点)"
+    x-axis ["2026-12-26", "2026-12-27"]
+    y-axis "stars" 9 --> 11
+    line [10, 10]
+```
+
+2026-12-26 10 → 2026-12-27 10（+0）
+
 
 ---
 *卡片 v1 · prompt 1.4 · 生成 2026-12-26 · 置信度 high · 依据 README sha `599b29c4ecbd` · [字段定义](../../DATASET.md)*

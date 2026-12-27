@@ -2,15 +2,15 @@
 
 ⭐ 95 · TypeScript · NOASSERTION · 推送 2026-12-26 · [GitHub](https://github.com/ShunL12324/comfy-portal) · [官网](https://comfyportal.com) · 个人维护 · 中文 README
 
-**在 iPhone/iPad/Android 上连接自有 ComfyUI 服务器运行工作流**
+**在 iPhone/iPad 上连接自有 ComfyUI 服务器生成图像与视频**
 
-Comfy Portal 是连接用户自建 ComfyUI 服务器的移动客户端：读取服务器上的工作流，提供单页参数控制（提示词、模型、尺寸、种子、LoRA）、运行预览、队列与按日期排序的图库，生成过程在用户服务器上完成，应用本身不含 AI 模型。内置 agent 可诊断运行失败原因、修改工作流并复查服务器，使用用户自选 AI 提供商的 API key，密钥存于 Keychain。iOS 版通过 App Store 分发，Android 提供 APK；仓库另含 2.0 原生版源码与 Expo/React-Native 代码。
+Comfy Portal 是一款 iOS/iPadOS（及 Android）客户端应用，连接用户自建的 ComfyUI 服务器：导入或模板创建工作流、固定常用参数、查看逐步生成预览、排队多次运行，并将图片视频按日期归档到图库，可保存或分享。生成在用户服务器上执行，应用本身不包含 AI 模型。内置排错 agent，可分析失败原因、修改工作流并检查服务器，使用用户自选 AI 提供商的 API key，密钥存于 Keychain。分发方式为 App Store 与 Releases 中的 APK；开发需 Xcode 或 Node.js/Android Studio。
 
 ## 筛选速览
 
 | 维度 | 判定 | 备注 |
 |---|---|---|
-| AI 角色 | `ai-ecosystem` | LLM/agent 周边工具 |
+| AI 角色 | `ai-enhanced` | 去掉 AI 部分产品仍成立 |
 | 许可风险 | `none` | NOASSERTION |
 | 部署形态 | `library` | 以包/库形式分发 |
 | 模型依赖 | — | README 未给出锁定关系 |
@@ -20,39 +20,38 @@ Comfy Portal 是连接用户自建 ComfyUI 服务器的移动客户端：读取�
 
 ## 能力要点
 
-- 连接用户自有 ComifyUI 服务器，应用本身不含模型
-- 工作流参数单页控制、运行预览与多任务队列
-- agent 诊断失败运行并可撤销其对工作流的修改
-- 图库集中保存图像与视频并记录生成参数
+- 连接自有 ComfyUI 服务器运行工作流，生成在服务器端执行，应用不含 AI 模型
+- 工作流参数定制控件、逐步预览与多次运行排队
+- 图片视频统一图库按日期归档，含生成参数，可保存到 Photos 或分享
+- 排错 agent：分析失败原因、修改工作流、检查服务器，操作可撤销
 
 ## 适用场景
 
-- 在手机或平板上查看和运行家里/云端的 ComfyUI 工作流
-- 生成中途离开应用，回来后继续查看结果
-- 通过 agent 排查工作流失败原因
+- 在 iPhone/iPad 上远程操作家中或云端 ComfyUI 服务器生成图片视频
+- 通过配套 ComfyUI 扩展直接读取服务器上已保存的工作流
+- 生成失败时让 agent 排查并自动修改工作流
 
 ## 场景标签
 
-`图像生成` · 领域:内容生成
+`图像生成` `视频生成` · 领域:内容生成
 
 ## 证据(README 行号)
 
 > L13: Comfy Portal connects to the ComfyUI server you run: at home, in the studio or in the cloud. Open a workflow, set w
 > L15: You need your own ComfyUI server. The app does not include one, and it contains no AI models.
-> L33: The agent finds out why a run failed, changes the workflow and checks the server. You can undo the edits it makes t
 
 ## 星数曲线
 
 ```mermaid
 xychart-beta
-    title "ShunL12324/comfy-portal 星数(近 7 点)"
-    x-axis ["2026-11-27", "2026-11-28", "2026-12-09", "2026-12-20", "2026-12-21", "2026-12-22", "2026-12-26"]
-    y-axis "stars" 89 --> 96
-    line [90, 91, 92, 93, 94, 95, 95]
+    title "ShunL12324/comfy-portal 星数(近 6 点)"
+    x-axis ["2026-11-28", "2026-12-09", "2026-12-20", "2026-12-21", "2026-12-22", "2026-12-27"]
+    y-axis "stars" 90 --> 96
+    line [91, 92, 93, 94, 95, 95]
 ```
 
-2026-11-27 90 → 2026-12-26 95（+5）
+2026-11-28 91 → 2026-12-27 95（+4）
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-26 · 置信度 high · 依据 README sha `25db30088b73` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-27 · 置信度 high · 依据 README sha `fa92c9564f57` · [字段定义](../../DATASET.md)*

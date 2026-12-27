@@ -43,13 +43,13 @@ TMLR 2026 综述论文 Beyond Single-Turn 的配套 GitHub 仓库，按任务类
 
 ```mermaid
 xychart-beta
-    title "yubol-bobo/Awesome-Multi-Turn-LLMs 星数(近 5 点)"
-    x-axis ["2026-11-27", "2026-11-28", "2026-12-04", "2026-12-18", "2026-12-26"]
+    title "yubol-bobo/Awesome-Multi-Turn-LLMs 星数(近 4 点)"
+    x-axis ["2026-11-28", "2026-12-04", "2026-12-18", "2026-12-27"]
     y-axis "stars" 212 --> 215
-    line [214, 213, 214, 213, 213]
+    line [213, 214, 213, 213]
 ```
 
-2026-11-27 214 → 2026-12-26 213（-1）
+2026-11-28 213 → 2026-12-27 213（+0）
 
 
 ---

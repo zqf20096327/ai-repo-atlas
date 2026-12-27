@@ -47,12 +47,12 @@ openaivec 是一个 Python 库，把 OpenAI Responses API 调用应用到 DataFr
 ```mermaid
 xychart-beta
     title "microsoft/openaivec 星数(近 2 点)"
-    x-axis ["2026-12-25", "2026-12-26"]
+    x-axis ["2026-12-25", "2026-12-27"]
     y-axis "stars" 25 --> 27
     line [26, 26]
 ```
 
-2026-12-25 26 → 2026-12-26 26（+0）
+2026-12-25 26 → 2026-12-27 26（+0）
 
 
 ---

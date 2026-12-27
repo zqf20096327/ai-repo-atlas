@@ -45,13 +45,13 @@
 
 ```mermaid
 xychart-beta
-    title "nerufuyo/nerubot 星数(近 3 点)"
-    x-axis ["2026-11-27", "2026-11-28", "2026-12-26"]
-    y-axis "stars" 35 --> 38
-    line [36, 37, 37]
+    title "nerufuyo/nerubot 星数(近 2 点)"
+    x-axis ["2026-11-28", "2026-12-27"]
+    y-axis "stars" 36 --> 38
+    line [37, 37]
 ```
 
-2026-11-27 36 → 2026-12-26 37（+1）
+2026-11-28 37 → 2026-12-27 37（+0）
 
 
 ---

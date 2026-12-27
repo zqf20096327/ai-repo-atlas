@@ -41,6 +41,18 @@ quotanap 是一个面向 Antigravity（agy/IDE/App）用户的单二进制 Rust 
 > L55: `quotanap` polls `agy -p "/usage" --output-format json` on a 5s floor with exponential backoff and makes zero extra
 > L43: For scripts or agents that need live spend without manual math, `quotanap quota --json` prints `session_weekly_spen
 
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "oranmcclintock/quotanap 星数(近 2 点)"
+    x-axis ["2026-12-26", "2026-12-27"]
+    y-axis "stars" 3 --> 5
+    line [4, 4]
+```
+
+2026-12-26 4 → 2026-12-27 4（+0）
+
 
 ---
 *卡片 v1 · prompt 1.4 · 生成 2026-12-26 · 置信度 high · 依据 README sha `59c1a6fff3d0` · [字段定义](../../DATASET.md)*

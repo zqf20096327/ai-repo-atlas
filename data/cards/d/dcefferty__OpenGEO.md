@@ -41,6 +41,18 @@
 > L71: The rigour is in the defaults, so you don't have to know it to benefit from it: 24 runs per
 > L120: Python 3.9+. The runner is standard library only; `numpy` is used for analysis.
 
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "dcefferty/OpenGEO 星数(近 2 点)"
+    x-axis ["2026-12-26", "2026-12-27"]
+    y-axis "stars" 55 --> 70
+    line [56, 69]
+```
+
+2026-12-26 56 → 2026-12-27 69（+13）
+
 
 ---
 *卡片 v1 · prompt 1.4 · 生成 2026-12-26 · 置信度 high · 依据 README sha `30490a475af6` · [字段定义](../../DATASET.md)*

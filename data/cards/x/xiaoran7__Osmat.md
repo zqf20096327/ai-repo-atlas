@@ -42,6 +42,18 @@ Osmat 是一个自托管的开源 AI agent 平台，提供原生 Android 应用�
 > L11: - **Android phone-use agent:** use a configured model to read the screen, work with apps and run permitted shell co
 > L14: - **Configurable agent harness:** start with a Pi-inspired model-led loop and on-demand tool discovery. Desktop wor
 
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "xiaoran7/Osmat 星数(近 2 点)"
+    x-axis ["2026-12-26", "2026-12-27"]
+    y-axis "stars" 3 --> 5
+    line [4, 4]
+```
+
+2026-12-26 4 → 2026-12-27 4（+0）
+
 
 ---
 *卡片 v1 · prompt 1.4 · 生成 2026-12-26 · 置信度 mid · 依据 README sha `2df80fcbe5be` · [字段定义](../../DATASET.md)*

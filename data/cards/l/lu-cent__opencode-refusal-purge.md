@@ -40,6 +40,18 @@
 > L10: dsh-purge 思路的 **OpenCode V2 原生插件**：清洗宿主 system 里的拒绝/自我设限话术，置顶注入可编辑的工作契约，命中拒答自动续跑，只把 `ask` 审批放宽为 `allow`。**不改宿主文件**，
 > L44: - OpenCode V2 插件 API（本机实测：`opencode --version` 2.6.1，后台服务/插件运行时 `ctx.app.version` 2.6.7；按 `@opencode/plugin` 2.6.1 
 
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "lu-cent/opencode-refusal-purge 星数(近 2 点)"
+    x-axis ["2026-12-26", "2026-12-27"]
+    y-axis "stars" 3 --> 7
+    line [4, 6]
+```
+
+2026-12-26 4 → 2026-12-27 6（+2）
+
 
 ---
 *卡片 v1 · prompt 1.4 · 生成 2026-12-26 · 置信度 high · 依据 README sha `7e4269865c20` · [字段定义](../../DATASET.md)*

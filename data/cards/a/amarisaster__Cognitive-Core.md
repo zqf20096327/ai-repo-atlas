@@ -45,12 +45,12 @@ CogCor 是部署在 Cloudflare Workers + Supabase 上的 MCP 服务器，为 AI 
 ```mermaid
 xychart-beta
     title "amarisaster/Cognitive-Core 星数(近 3 点)"
-    x-axis ["2026-11-27", "2026-12-18", "2026-12-26"]
-    y-axis "stars" 14 --> 17
-    line [15, 16, 16]
+    x-axis ["2026-11-28", "2026-12-18", "2026-12-27"]
+    y-axis "stars" 14 --> 18
+    line [15, 16, 17]
 ```
 
-2026-11-27 15 → 2026-12-26 16（+1）
+2026-11-28 15 → 2026-12-27 17（+2）
 
 
 ---

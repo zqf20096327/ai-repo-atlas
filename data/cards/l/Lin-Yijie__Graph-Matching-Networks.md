@@ -44,13 +44,13 @@
 
 ```mermaid
 xychart-beta
-    title "Lin-Yijie/Graph-Matching-Networks 星数(近 3 点)"
-    x-axis ["2026-11-27", "2026-11-28", "2026-12-26"]
-    y-axis "stars" 318 --> 321
-    line [320, 319, 319]
+    title "Lin-Yijie/Graph-Matching-Networks 星数(近 2 点)"
+    x-axis ["2026-11-28", "2026-12-27"]
+    y-axis "stars" 318 --> 320
+    line [319, 319]
 ```
 
-2026-11-27 320 → 2026-12-26 319（-1）
+2026-11-28 319 → 2026-12-27 319（+0）
 
 
 ---

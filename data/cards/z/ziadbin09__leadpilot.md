@@ -41,6 +41,18 @@ LeadPilot 是一个面向网站所有者的销售助手：访客通过聊天组�
 > L34: - 🎯 **Explainable lead scoring** — the AI only collects facts; plain, tested code does the math (hot / warm / cold)
 > L95: |AI|Google Gemini via the `openai` SDK (OpenAI-compatible endpoint), function / tool calling|
 
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "ziadbin09/leadpilot 星数(近 2 点)"
+    x-axis ["2026-12-26", "2026-12-27"]
+    y-axis "stars" 2 --> 4
+    line [3, 3]
+```
+
+2026-12-26 3 → 2026-12-27 3（+0）
+
 
 ---
 *卡片 v1 · prompt 1.4 · 生成 2026-12-26 · 置信度 high · 依据 README sha `15a04cd67bc9` · [字段定义](../../DATASET.md)*

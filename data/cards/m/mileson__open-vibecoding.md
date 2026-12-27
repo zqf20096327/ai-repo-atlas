@@ -45,13 +45,13 @@
 
 ```mermaid
 xychart-beta
-    title "mileson/open-vibecoding 星数(近 3 点)"
-    x-axis ["2026-11-27", "2026-11-28", "2026-12-26"]
-    y-axis "stars" 147 --> 150
-    line [148, 149, 149]
+    title "mileson/open-vibecoding 星数(近 2 点)"
+    x-axis ["2026-11-28", "2026-12-27"]
+    y-axis "stars" 148 --> 151
+    line [149, 150]
 ```
 
-2026-11-27 148 → 2026-12-26 149（+1）
+2026-11-28 149 → 2026-12-27 150（+1）
 
 
 ---

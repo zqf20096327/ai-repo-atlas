@@ -41,6 +41,18 @@
 > L19: `glimmer-turbo-win` packages pinned `llama.cpp` (`e922afc6`) plus **10 audited patches**, portable AVX2 CPU binarie
 > L115: scripts/start.sh              # default 1m mode on http://127.0.0.1:18020/v1
 
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "ApatheticMioz/glimmer-turbo-win 星数(近 2 点)"
+    x-axis ["2026-12-26", "2026-12-27"]
+    y-axis "stars" 26 --> 30
+    line [27, 29]
+```
+
+2026-12-26 27 → 2026-12-27 29（+2）
+
 
 ---
 *卡片 v1 · prompt 1.4 · 生成 2026-12-26 · 置信度 high · 依据 README sha `4afc01a682ea` · [字段定义](../../DATASET.md)*

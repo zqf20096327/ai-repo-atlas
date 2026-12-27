@@ -46,12 +46,12 @@ Jolokia 的 MCP 服务器实现。Jolokia 本身是 Java 应用的 JMX-HTTP 桥�
 ```mermaid
 xychart-beta
     title "jolokia/jolokia-mcp-server 星数(近 2 点)"
-    x-axis ["2026-11-27", "2026-12-26"]
+    x-axis ["2026-11-28", "2026-12-27"]
     y-axis "stars" 17 --> 19
     line [18, 18]
 ```
 
-2026-11-27 18 → 2026-12-26 18（+0）
+2026-11-28 18 → 2026-12-27 18（+0）
 
 
 ---

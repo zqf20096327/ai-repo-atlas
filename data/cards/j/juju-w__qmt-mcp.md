@@ -41,6 +41,18 @@
 > L22: Code、自建 Agent 和 `qmtctl` 都通过 Streamable HTTP MCP 获取行情和可选的账户
 > L42: 项目当前专注于**行情、研究数据和账户只读查询**，没有下单、撤单或划转工具。
 
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "juju-w/qmt-mcp 星数(近 2 点)"
+    x-axis ["2026-12-26", "2026-12-27"]
+    y-axis "stars" 11 --> 13
+    line [12, 12]
+```
+
+2026-12-26 12 → 2026-12-27 12（+0）
+
 
 ---
 *卡片 v1 · prompt 1.4 · 生成 2026-12-26 · 置信度 high · 依据 README sha `0a4f4fd0afaa` · [字段定义](../../DATASET.md)*

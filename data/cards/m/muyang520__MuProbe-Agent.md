@@ -45,13 +45,13 @@
 
 ```mermaid
 xychart-beta
-    title "muyang520/MuProbe-Agent 星数(近 2 点)"
-    x-axis ["2026-12-25", "2026-12-26"]
-    y-axis "stars" 0 --> 179
-    line [9, 164]
+    title "muyang520/MuProbe-Agent 星数(近 3 点)"
+    x-axis ["2026-12-25", "2026-12-26", "2026-12-27"]
+    y-axis "stars" 0 --> 227
+    line [9, 164, 208]
 ```
 
-2026-12-25 9 → 2026-12-26 164（+155）
+2026-12-25 9 → 2026-12-27 208（+199）
 
 
 ---

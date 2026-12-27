@@ -40,6 +40,18 @@
 > L7: **Headless browser written from scratch in Zig — not a Chromium fork**
 > L23: - Designed for AI and large-scale automation
 
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "zeeekh35k/lightpanda 星数(近 2 点)"
+    x-axis ["2026-12-26", "2026-12-27"]
+    y-axis "stars" 154 --> 156
+    line [155, 155]
+```
+
+2026-12-26 155 → 2026-12-27 155（+0）
+
 
 ---
 *卡片 v1 · prompt 1.4 · 生成 2026-12-26 · 置信度 low · 依据 README sha `aa7fc6546964` · [字段定义](../../DATASET.md)*

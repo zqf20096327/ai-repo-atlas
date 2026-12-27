@@ -2,9 +2,9 @@
 
 ⭐ 54 · Rust · Apache-2.0 · 推送 2026-12-26 · [GitHub](https://github.com/ltspace/dowse) · [官网](https://lter.space/dowse/) · 个人维护 · 中文 README
 
-**Windows 本地文件内容秒搜工具，为用户与 AI agent 提供离线检索**
+**Windows 离线全文搜索工具：搜 PDF、Office、代码与截图内容并接入 AI agent**
 
-约 15 MB 的 Windows 桌面搜索工具，对 PDF、Office 文档、代码与截图内容建立本地索引，支持拼音/CJK/GBK 查询、`Alt+`` 快捷键呼出预览、跳转到编辑器指定行。通过 Windows 内置 WinRT OCR 离线识别截图与扫描件（扫描 PDF 上限 25 页），索引自动排除 .env 与私钥等敏感文件。内置 `dowse mcp` MCP 服务器经 stdio 向 agent 提供检索工具；索引与配置全部留在本机，无网络请求。
+约 15 MB 的 Windows 桌面应用，通过 Tantivy BM25 索引本地 PDF、Office 文档、78 种代码格式与图片 OCR 文本，Alt+` 唤起悬浮搜索并跳转 file:line；OCR 使用 Windows 系统内置能力，全程离线无遥测。内置 dowse mcp 服务器（stdio），向 Claude Desktop、Codex 等 agent 暴露 multi_search、recent_files 等只读工具，且默认排除 .env 与私钥文件。支持拼音、中日韩文与 GBK 编码检索，提供安装包、Cargo 安装与源码构建三种途径。
 
 ## 筛选速览
 
@@ -20,26 +20,26 @@
 
 ## 能力要点
 
-- 100% 离线 OCR：截图与扫描 PDF 内容可搜索，无需下载模型或 Copilot+ NPU
-- 内置 `dowse mcp` MCP 服务器，向 AI agent 提供只读检索工具与内置 prompts
-- 支持拼音首字母/全拼、CJK、GBK 编码与精确短语等查询语法
-- 索引自动排除 .env、SSH/AWS 配置与私钥，严格只读
+- 本地索引搜索 PDF/Office/代码/截图 OCR 文本，全程离线
+- 内置 MCP 服务器，为 AI agent 提供只读检索工具
+- 支持拼音/中日韩文/GBK 检索，跳转精确 file:line
+- 秘密防火墙默认排除 .env、.ssh、私钥等敏感文件
 
 ## 适用场景
 
-- 在电脑里按内容秒搜 PDF、Office 文档与代码
-- 搜索截图里的报错信息并直接定位到原文件
-- 让 Claude 等 agent 通过 MCP 检索本地文档与代码
-- 中文环境下用拼音搜文件内容
+- 在大量 PDF 与扫描件中定位具体内容
+- 在代码仓库中按符号或注释精确跳转到行
+- 让 Claude/Codex 等 agent 复用本地索引检索文件
+- 按拼音缩写快速找中文文档
 
 ## 场景标签
 
-`OCR` `语义搜索` · 领域:知识与检索
+`OCR` · 领域:感知与多模态
 
 ## 证据(README 行号)
 
-> L7:  Instantly search inside your files — PDFs, Office docs, code, and screenshots — in ~15 MB, 100% offline, for you an
-> L95: Stop burning context tokens with blind filesystem greps or heavy 1 GB local vector stacks. `dowse mcp` serves your 
+> L7:  Search the text inside your PDFs, Office docs, code, and screenshots. A ~15 MB Windows app that works offline, for 
+> L95: Left alone, an agent greps the disk file by file, or leans on a local vector stack that weighs a gigabyte. `dowse m
 > L186: - **Two crates**: `dowse` (Tantivy BM25 + RRF core, `jieba`/pinyin, `chardetng`, extractors, Secret Firewall, WinR
 
 ## 星数曲线
@@ -47,13 +47,13 @@
 ```mermaid
 xychart-beta
     title "ltspace/dowse 星数(近 4 点)"
-    x-axis ["2026-12-21", "2026-12-24", "2026-12-25", "2026-12-26"]
+    x-axis ["2026-12-21", "2026-12-24", "2026-12-25", "2026-12-27"]
     y-axis "stars" 51 --> 55
     line [52, 53, 54, 54]
 ```
 
-2026-12-21 52 → 2026-12-26 54（+2）
+2026-12-21 52 → 2026-12-27 54（+2）
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-25 · 置信度 mid · 依据 README sha `05cbd934486d` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-27 · 置信度 mid · 依据 README sha `b098d0bad1bc` · [字段定义](../../DATASET.md)*

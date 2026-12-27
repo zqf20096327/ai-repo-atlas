@@ -2,9 +2,9 @@
 
 ⭐ 277 · TypeScript · MIT · 推送 2026-12-26 · [GitHub](https://github.com/hanishrao/collective-ai-tools) · [官网](https://collectiveai.tools/) · 组织维护
 
-**面向开发者与研究者的人工智能工具资源清单站**
+**面向开发者与爱好者的 AI 工具与资源精选清单站点**
 
-collectiveai.tools 是一个开源社区维护的 AI 工具与资源聚合清单，按 3D、农业、应用构建器、艺术、音频与语音、头像等领域分类组织条目，每条附简述与定价标签（#free/#freemium/#paid/#opensource），搜索时可用这些标签过滤。条目收录外部产品与服务，社区通过 Pull Request 贡献新条目，仓库提供贡献指南并接受 Hacktoberfest 类贡献活动标注。清单条目包含部分 MCP 服务器类工具。
+collectiveai.tools 是一个开源社区维护的 AI 工具与资源精选目录，收录工具、MCP 服务器、提示词、技能与热门仓库，可通过单一查询跨生态检索。条目按 3D、农业、应用构建、艺术、语音等类别组织，并使用 #free/#freemium/#paid/#opensource 等标签供搜索过滤。社区通过 Pull Request 贡献新条目，需遵循贡献指南。README 中未提供本地安装或运行说明。
 
 ## 筛选速览
 
@@ -20,16 +20,16 @@ collectiveai.tools 是一个开源社区维护的 AI 工具与资源聚合清单
 
 ## 能力要点
 
-- 按领域分类的 AI 工具清单（3D、农业、App Builder、艺术、音频等）
-- 条目带定价标签，搜索时可用 #free/#paid/#opensource 等过滤
-- 通过 Pull Request 开放贡献，附贡献指南
-- 收录部分 MCP 服务器类工具条目
+- 跨工具、MCP 服务器、提示词、技能与热门仓库的一站式检索
+- 按类别组织的精选条目（3D、农业、App Builder、Art、Audio 等）
+- 以 #free/#freemium/#paid/#opensource 标签过滤定价与许可属性
+- 接受社区 Pull Request 贡献并设有贡献指南
 
 ## 适用场景
 
-- 按领域和定价标签查找可用的 AI 工具
-- 向清单提交新的 AI 工具条目参与开源贡献
-- 寻找支持 MCP 协议的服务器类工具
+- 按类别和定价标签查找特定领域的 AI 工具
+- 寻找可用于 agent 的 MCP 服务器
+- 通过贡献 PR 向目录添加新的 AI 服务
 
 ## 场景标签
 
@@ -38,21 +38,21 @@ collectiveai.tools 是一个开源社区维护的 AI 工具与资源聚合清单
 ## 证据(README 行号)
 
 > L5: > Explore a curated selection of AI tools and resources.
-> L6: We're thrilled to invite you to this our open-source community dedicated in creating a comprehensive collection of t
 > L25: Use these hashtags in search to filter out the tools
+> L31: # Table of Contents
 
 ## 星数曲线
 
 ```mermaid
 xychart-beta
     title "hanishrao/collective-ai-tools 星数(近 10 点)"
-    x-axis ["2026-11-27", "2026-11-28", "2026-12-10", "2026-12-16", "2026-12-20", "2026-12-22", "2026-12-23", "2026-12-24", "2026-12-25", "2026-12-26"]
-    y-axis "stars" 261 --> 278
-    line [262, 263, 265, 266, 267, 270, 272, 275, 276, 277]
+    x-axis ["2026-11-28", "2026-12-10", "2026-12-16", "2026-12-20", "2026-12-22", "2026-12-23", "2026-12-24", "2026-12-25", "2026-12-26", "2026-12-27"]
+    y-axis "stars" 262 --> 278
+    line [263, 265, 266, 267, 270, 272, 275, 276, 277, 277]
 ```
 
-2026-11-27 262 → 2026-12-26 277（+15）
+2026-11-28 263 → 2026-12-27 277（+14）
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-26 · 置信度 high · 依据 README sha `20630bd2ba12` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-27 · 置信度 high · 依据 README sha `c92ed41250e2` · [字段定义](../../DATASET.md)*

@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "microsoft/Learn-Microsoft-Agent-Framework-with-Foundry-ZavaShop-Supply-Chain-Workshop 星数(近 4 点)"
-    x-axis ["2026-11-27", "2026-11-29", "2026-11-30", "2026-12-26"]
+    x-axis ["2026-11-28", "2026-11-29", "2026-11-30", "2026-12-27"]
     y-axis "stars" 46 --> 49
     line [48, 47, 48, 48]
 ```
 
-2026-11-27 48 → 2026-12-26 48（+0）
+2026-11-28 48 → 2026-12-27 48（+0）
 
 
 ---

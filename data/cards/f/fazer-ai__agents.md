@@ -2,9 +2,9 @@
 
 ⭐ 154 · TypeScript · Apache-2.0 · 推送 2026-12-26 · [GitHub](https://github.com/fazer-ai/agents) · [官网](https://fazer.ai/agents) · 组织维护
 
-**自助托管的客服 AI Agent 平台：接入 WhatsApp 自动接待客户**
+**自托管 AI 客服代理平台，替企业接管 WhatsApp 等渠道的接待**
 
-自助托管的 AI 客服代理平台：代理可转录音频、读取图片、以文字或语音回复，查询知识库（RAG）、安排日程、报价、收款、移动销售漏斗卡片，并在需要时转接人工团队。核心机制包括 LangGraph TS 运行时与基于 Postgres 的会话记忆、Chatwoot 多渠道接入、pgvector 知识库、HTTP 工具与 MCP 服务器集成。Free 版为 Apache 2.0 开源，Pro 版为订阅制专有 EULA，提供多租户与白标能力。
+自托管的多渠道 AI 客服平台：代理可转录语音、读取图片、以文字或语音回复，检索知识库（RAG）、调用 HTTP 工具与 MCP 服务器，执行预约、报价、收款、移动看板卡片，并将对话转接人工团队；渠道经由 Chatwoot 接入 WhatsApp 等多种收件箱。模型接入通过 OpenAI 兼容端点，支持云端与本地模型；部署为 Docker/compose，Coolify 或 Portainer，并提供 CLI 引导式 VPS 安装。Free 版 Apache 2.0，Pro 版为订阅制闭源。
 
 ## 筛选速览
 
@@ -20,16 +20,16 @@
 
 ## 能力要点
 
-- 多模型支持：OpenAI、Anthropic、Google、DeepSeek、OpenRouter 及本地模型（Ollama、LM Studio、vLLM）
-- 原生多模态：听音频、读图片、按联系人偏好以语音或文字回复
-- 知识库 RAG（pgvector）、自定义 HTTP 工具与外部 MCP 服务器接入
-- REST v1、MCP 服务器与 Web 控制台三种驱动方式，带费用统计与执行日志
+- 多模态：音频转写（STT）、语音回复（TTS）、图片与文档识读
+- 任意模型接入：OpenAI/Anthropic/Google/DeepSeek/OpenRouter 及本地模型（Ollama、LM Studio、vLLM）
+- RAG 知识库（pgvector）、HTTP 自定义工具、外部 MCP 服务器与 toolpacks
+- LangGraph TS 运行时，Postgres 持久记忆，人工 handoff 与 Kanban 销售漏斗
 
 ## 适用场景
 
-- 让 AI 代理在 WhatsApp 上自动接待并预约客户
-- 多渠道客服中在 AI 与人工团队间路由会话
-- 自助部署符合自身数据隔离要求的客服代理
+- 在 WhatsApp 上用 AI 代理自动接待客户咨询与预约
+- 将现有客服流程接入自托管 AI 代理并保留人工转接
+- 以多收件箱路由方式统一管理多个渠道的客户对话
 
 ## 场景标签
 
@@ -45,13 +45,13 @@
 ```mermaid
 xychart-beta
     title "fazer-ai/agents 星数(近 7 点)"
-    x-axis ["2026-12-12", "2026-12-16", "2026-12-18", "2026-12-20", "2026-12-22", "2026-12-25", "2026-12-26"]
+    x-axis ["2026-12-12", "2026-12-16", "2026-12-18", "2026-12-20", "2026-12-22", "2026-12-25", "2026-12-27"]
     y-axis "stars" 148 --> 155
     line [149, 150, 151, 152, 153, 154, 154]
 ```
 
-2026-12-12 149 → 2026-12-26 154（+5）
+2026-12-12 149 → 2026-12-27 154（+5）
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-17 · 置信度 high · 依据 README sha `24e1d0b5d435` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-27 · 置信度 high · 依据 README sha `805c21dcc584` · [字段定义](../../DATASET.md)*

@@ -41,6 +41,18 @@ noeta 是一个以 Claude Code 形态出现的编码 agent：对模型呈现 Cla
 > L22: skills, agents, MCP servers and plugins work too. Underneath, every task is a log in a store:
 > L31: - 🌐 **Self-host it on many workers.** One Postgres store, any number of `noeta worker`
 
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "sota-yang/noeta 星数(近 2 点)"
+    x-axis ["2026-12-26", "2026-12-27"]
+    y-axis "stars" 10 --> 12
+    line [11, 11]
+```
+
+2026-12-26 11 → 2026-12-27 11（+0）
+
 
 ---
 *卡片 v1 · prompt 1.4 · 生成 2026-12-26 · 置信度 high · 依据 README sha `6a309e7db9be` · [字段定义](../../DATASET.md)*

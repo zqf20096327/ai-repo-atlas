@@ -44,13 +44,13 @@
 
 ```mermaid
 xychart-beta
-    title "LollosoSi/bruxism-detector 星数(近 2 点)"
-    x-axis ["2026-11-27", "2026-12-26"]
+    title "LollosoSi/bruxism-detector 星数(近 3 点)"
+    x-axis ["2026-11-28", "2026-12-26", "2026-12-27"]
     y-axis "stars" 45 --> 48
-    line [46, 47]
+    line [46, 47, 47]
 ```
 
-2026-11-27 46 → 2026-12-26 47（+1）
+2026-11-28 46 → 2026-12-27 47（+1）
 
 
 ---

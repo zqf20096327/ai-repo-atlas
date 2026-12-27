@@ -45,13 +45,13 @@ Uni-merge 是一个开源、免训练的模型合并工具包，通过单一 CLI
 
 ```mermaid
 xychart-beta
-    title "inclusionAI/Uni-merge 星数(近 2 点)"
-    x-axis ["2026-12-25", "2026-12-26"]
-    y-axis "stars" 1 --> 32
-    line [3, 30]
+    title "inclusionAI/Uni-merge 星数(近 3 点)"
+    x-axis ["2026-12-25", "2026-12-26", "2026-12-27"]
+    y-axis "stars" 0 --> 41
+    line [3, 30, 38]
 ```
 
-2026-12-25 3 → 2026-12-26 30（+27）
+2026-12-25 3 → 2026-12-27 38（+35）
 
 
 ---

@@ -2,9 +2,9 @@
 
 ⭐ 88 · TypeScript · MIT · 推送 2026-12-26 · [GitHub](https://github.com/tuxevil/tuxevil-rotator) · 个人维护
 
-**多提供商多账号 LLM 代理网关，带配额路由与轮换**
+**多提供商多账号 AI 代理轮换网关：配额路由与成本审计**
 
-面向使用 AI agent 的开发者的本地 OpenAI 兼容网关：将多个免费额度提供商（Google Antigravity、Antigravity AGY、Ollama Cloud、OpenAI Codex、OpenCode Zen）聚合为单一本地端点，提供多账号负载均衡、按模型配额路由、账号健康评分、Virtual Keys 访问控制与成本审计。支持 agent 引导式安装（docs/agent-install-prompt.md），提供 Docker 镜像与 npm 包。README 明确警告流量代理可能触发提供商 ToS 执行，建议使用低风险账号。
+以本地单一端点形式提供 OpenAI 兼容网关，任何 agent 客户端均可接入；功能包括多账号负载均衡、按模型配额路由、账号健康评分、Virtual Keys 访问控制与成本审计。最初为 Google Antigravity 的多账号轮换工具，现泛化为跨提供商轮换层（Google Antigravity、Antigravity AGY、Ollama Cloud、OpenAI Codex、OpenCode Zen）。README 明确警告该非官方代理可能触发提供商 ToS 执行，导致账号受限或封禁。面向非开发者提供 agent 安装提示文档。
 
 ## 筛选速览
 
@@ -20,16 +20,16 @@
 
 ## 能力要点
 
-- 多账号负载均衡与按模型配额路由（sticky-quota/sequential-quota）
-- Virtual Keys 访问控制与成本审计、实时遥测面板
-- OpenAI 兼容端点，含图像生成 /v1/images/generations
-- 支持 agent 引导安装（OpenCode、Codex、Claude Code 等执行现成提示词）
+- 多账号负载均衡与按模型配额路由，单账号亦可使用
+- Virtual Keys 访问控制与成本审计
+- 支持 Google Antigravity、Antigravity AGY、Ollama Cloud、OpenAI Codex、OpenCode Zen 等提供商
+- 提供 agent 安装提示文档（docs/agent-install-prompt.md，英文与西班牙文）
 
 ## 适用场景
 
-- 把多个免费额度账号聚合为单一本地 API 端点供 agent 调用
-- 按模型配额自动在多账号间轮换以减少 429 中断
-- 通过仪表盘审计各账号请求量、token 与成本
+- 为多个 AI agent 客户端提供统一的本地 OpenAI 兼容端点
+- 在多个免费额度账号间轮换以跟踪配额
+- 审计通过网关的请求成本与 token 用量
 
 ## 场景标签
 
@@ -46,13 +46,13 @@
 ```mermaid
 xychart-beta
     title "tuxevil/tuxevil-rotator 星数(近 8 点)"
-    x-axis ["2026-11-27", "2026-11-29", "2026-11-30", "2026-12-03", "2026-12-07", "2026-12-16", "2026-12-24", "2026-12-26"]
+    x-axis ["2026-11-28", "2026-11-29", "2026-11-30", "2026-12-03", "2026-12-07", "2026-12-16", "2026-12-24", "2026-12-27"]
     y-axis "stars" 83 --> 90
     line [84, 85, 86, 87, 88, 89, 88, 88]
 ```
 
-2026-11-27 84 → 2026-12-26 88（+4）
+2026-11-28 84 → 2026-12-27 88（+4）
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-21 · 置信度 high · 依据 README sha `fdaeddf2b630` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-27 · 置信度 high · 依据 README sha `a4e3a62a1dcd` · [字段定义](../../DATASET.md)*

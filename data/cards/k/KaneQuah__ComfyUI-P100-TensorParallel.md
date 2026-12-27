@@ -41,6 +41,18 @@
 > L104: - **System:** Linux and NVIDIA GPUs. cuBLAS and the CUDA driver are reached through ctypes.
 > L148: The graph order is: loader with a small GPU allocation → (LoRA) → tensor-parallel node → guider/sampler →
 
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "KaneQuah/ComfyUI-P100-TensorParallel 星数(近 2 点)"
+    x-axis ["2026-12-26", "2026-12-27"]
+    y-axis "stars" 3 --> 6
+    line [4, 5]
+```
+
+2026-12-26 4 → 2026-12-27 5（+1）
+
 
 ---
 *卡片 v1 · prompt 1.4 · 生成 2026-12-26 · 置信度 high · 依据 README sha `8ebeab906845` · [字段定义](../../DATASET.md)*

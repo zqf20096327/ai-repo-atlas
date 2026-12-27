@@ -42,6 +42,18 @@ PenAI Chat 是 PenAI 自动化渗透测试系统的开源操作端：React 18 SP
 > L22: > - `PenAI Chat` contains **only** the standalone user-facing Web SPA and stateless BFF proxy gateway (`AGPL-3.0-on
 > L23: > - **This repository cannot execute security workflows standalone.** It depends on a running upstream **`PenAI Cor
 
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "penai-sec/penai-chat 星数(近 2 点)"
+    x-axis ["2026-12-26", "2026-12-27"]
+    y-axis "stars" 6 --> 8
+    line [7, 7]
+```
+
+2026-12-26 7 → 2026-12-27 7（+0）
+
 
 ---
 *卡片 v1 · prompt 1.4 · 生成 2026-12-26 · 置信度 high · 依据 README sha `6107d306aa60` · [字段定义](../../DATASET.md)*

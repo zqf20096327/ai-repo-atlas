@@ -46,13 +46,13 @@ Rumi 运行在 WhatsApp 上，为缺乏培训资源的教师提供课堂教练�
 
 ```mermaid
 xychart-beta
-    title "Orenda-Project/rumi-platform 星数(近 2 点)"
-    x-axis ["2026-11-27", "2026-12-26"]
+    title "Orenda-Project/rumi-platform 星数(近 3 点)"
+    x-axis ["2026-11-28", "2026-12-26", "2026-12-27"]
     y-axis "stars" 24 --> 27
-    line [25, 26]
+    line [25, 26, 26]
 ```
 
-2026-11-27 25 → 2026-12-26 26（+1）
+2026-11-28 25 → 2026-12-27 26（+1）
 
 
 ---

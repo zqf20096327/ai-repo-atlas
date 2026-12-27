@@ -41,6 +41,18 @@
 > L4:  Niuna reviews every pull request automatically and posts a summary plus
 > L39: - **Automatic review on open** — a pull request is reviewed as soon as it is
 
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "Seizmann/niuna 星数(近 2 点)"
+    x-axis ["2026-12-26", "2026-12-27"]
+    y-axis "stars" 4 --> 6
+    line [5, 5]
+```
+
+2026-12-26 5 → 2026-12-27 5（+0）
+
 
 ---
 *卡片 v1 · prompt 1.4 · 生成 2026-12-26 · 置信度 high · 依据 README sha `a4a8f8d8e893` · [字段定义](../../DATASET.md)*

@@ -42,13 +42,13 @@
 
 ```mermaid
 xychart-beta
-    title "shreyansh26/Annotated-ML-Papers 星数(近 3 点)"
-    x-axis ["2026-11-27", "2026-11-28", "2026-12-26"]
-    y-axis "stars" 287 --> 290
-    line [288, 289, 289]
+    title "shreyansh26/Annotated-ML-Papers 星数(近 2 点)"
+    x-axis ["2026-11-28", "2026-12-27"]
+    y-axis "stars" 288 --> 290
+    line [289, 289]
 ```
 
-2026-11-27 288 → 2026-12-26 289（+1）
+2026-11-28 289 → 2026-12-27 289（+0）
 
 
 ---

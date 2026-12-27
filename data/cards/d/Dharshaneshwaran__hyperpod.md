@@ -46,12 +46,12 @@ HyperPod 是本地推理控制器：在可信局域网内通过 UDP 广播发现
 ```mermaid
 xychart-beta
     title "Dharshaneshwaran/hyperpod 星数(近 2 点)"
-    x-axis ["2026-11-27", "2026-12-26"]
-    y-axis "stars" 55 --> 57
-    line [56, 56]
+    x-axis ["2026-11-28", "2026-12-27"]
+    y-axis "stars" 55 --> 58
+    line [56, 57]
 ```
 
-2026-11-27 56 → 2026-12-26 56（+0）
+2026-11-28 56 → 2026-12-27 57（+1）
 
 
 ---

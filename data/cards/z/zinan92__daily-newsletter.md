@@ -44,13 +44,13 @@ local-first 的每日信息流水线，从官方博客、RSS、GitHub Trending�
 
 ```mermaid
 xychart-beta
-    title "zinan92/daily-newsletter 星数(近 2 点)"
-    x-axis ["2026-11-27", "2026-12-26"]
+    title "zinan92/daily-newsletter 星数(近 3 点)"
+    x-axis ["2026-11-28", "2026-12-26", "2026-12-27"]
     y-axis "stars" 9 --> 12
-    line [10, 11]
+    line [10, 11, 11]
 ```
 
-2026-11-27 10 → 2026-12-26 11（+1）
+2026-11-28 10 → 2026-12-27 11（+1）
 
 
 ---

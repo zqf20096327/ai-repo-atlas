@@ -40,6 +40,18 @@
 > L7: **LLM-ready web crawling and extraction**
 > L18: LLM-ready web crawling and extraction
 
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "yyexee/crawl4ai 星数(近 2 点)"
+    x-axis ["2026-12-26", "2026-12-27"]
+    y-axis "stars" 151 --> 154
+    line [152, 153]
+```
+
+2026-12-26 152 → 2026-12-27 153（+1）
+
 
 ---
 *卡片 v1 · prompt 1.4 · 生成 2026-12-26 · 置信度 mid · 依据 README sha `f5a7bb5c0b64` · [字段定义](../../DATASET.md)*

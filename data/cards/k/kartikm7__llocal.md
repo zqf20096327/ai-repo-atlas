@@ -41,6 +41,18 @@ LLocal 是一个 Electron + React + TypeScript 桌面应用，通过 Ollama 在�
 > L13: - Llocal utilizes Ollama which ensures that from processing to utilizing everything happens on your machine LLocall
 > L55: LLocal is an Electron application with React and TypeScript.
 
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "kartikm7/llocal 星数(近 2 点)"
+    x-axis ["2026-12-26", "2026-12-27"]
+    y-axis "stars" 171 --> 173
+    line [172, 172]
+```
+
+2026-12-26 172 → 2026-12-27 172（+0）
+
 
 ---
 *卡片 v1 · prompt 1.4 · 生成 2026-12-26 · 置信度 high · 依据 README sha `8efc925f03fd` · [字段定义](../../DATASET.md)*

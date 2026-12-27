@@ -46,13 +46,13 @@
 
 ```mermaid
 xychart-beta
-    title "LikithMeruvu/AI-Clipping-Software 星数(近 5 点)"
-    x-axis ["2026-11-27", "2026-11-28", "2026-12-03", "2026-12-09", "2026-12-26"]
-    y-axis "stars" 45 --> 52
-    line [46, 47, 50, 51, 51]
+    title "LikithMeruvu/AI-Clipping-Software 星数(近 4 点)"
+    x-axis ["2026-11-28", "2026-12-03", "2026-12-09", "2026-12-27"]
+    y-axis "stars" 46 --> 52
+    line [47, 50, 51, 51]
 ```
 
-2026-11-27 46 → 2026-12-26 51（+5）
+2026-11-28 47 → 2026-12-27 51（+4）
 
 
 ---

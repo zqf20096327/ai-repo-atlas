@@ -40,6 +40,18 @@ Firecrawl 提供网页内容到 Markdown 的转换能力：抓取单页、按深
 > L7: **Knowledge infrastructure for agents — turn web pages into clean Markdown**
 > L23: - Search + page fetch combo for agent RAG pipelines
 
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "zeeekh35k/firecrawl 星数(近 2 点)"
+    x-axis ["2026-12-26", "2026-12-27"]
+    y-axis "stars" 540 --> 542
+    line [541, 541]
+```
+
+2026-12-26 541 → 2026-12-27 541（+0）
+
 
 ---
 *卡片 v1 · prompt 1.4 · 生成 2026-12-26 · 置信度 mid · 依据 README sha `e498bc4a166c` · [字段定义](../../DATASET.md)*

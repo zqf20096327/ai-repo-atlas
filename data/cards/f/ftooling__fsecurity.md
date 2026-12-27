@@ -40,6 +40,18 @@
 > L42: - **Native MCP server** (`fsecurity-mcp`): ten typed tools with a SHA-256
 > L44: - **`fcode` plugin pack** (`plugin/fcode-plugin.toml`): `/hack`, `/bounty` and
 
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "ftooling/fsecurity 星数(近 2 点)"
+    x-axis ["2026-12-26", "2026-12-27"]
+    y-axis "stars" 8 --> 11
+    line [10, 9]
+```
+
+2026-12-26 10 → 2026-12-27 9（-1）
+
 
 ---
 *卡片 v1 · prompt 1.4 · 生成 2026-12-26 · 置信度 mid · 依据 README sha `615b112243ac` · [字段定义](../../DATASET.md)*

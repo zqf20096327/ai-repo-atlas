@@ -45,12 +45,12 @@ KGP Talkie 维护的 Udemy 课程目录仓库，覆盖 LLM 与 Agent 开发（Ag
 ```mermaid
 xychart-beta
     title "laxmimerit/Agentic-RAG-with-LangGraph-and-Ollama 星数(近 4 点)"
-    x-axis ["2026-11-27", "2026-11-29", "2026-12-24", "2026-12-26"]
+    x-axis ["2026-11-28", "2026-11-29", "2026-12-24", "2026-12-27"]
     y-axis "stars" 46 --> 49
     line [47, 48, 47, 47]
 ```
 
-2026-11-27 47 → 2026-12-26 47（+0）
+2026-11-28 47 → 2026-12-27 47（+0）
 
 
 ---

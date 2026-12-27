@@ -41,6 +41,18 @@
 > L22: - **ReAct-агент** (LangGraph4j + Spring AI): рассуждение → вызов инструмента → наблюдение, до 10 итераций, состояни
 > L118: - **ReAct agent** (LangGraph4j + Spring AI): reason → tool call → observe, up to 10 iterations, state checkpointed
 
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "PavelDemyanenko/nexile-interior-ai 星数(近 2 点)"
+    x-axis ["2026-12-26", "2026-12-27"]
+    y-axis "stars" 15 --> 18
+    line [16, 17]
+```
+
+2026-12-26 16 → 2026-12-27 17（+1）
+
 
 ---
 *卡片 v1 · prompt 1.4 · 生成 2026-12-26 · 置信度 high · 依据 README sha `f276d59acc6e` · [字段定义](../../DATASET.md)*

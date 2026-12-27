@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "meiyor/Deep-Learning-Emotion-Decoding-using-EEG-data-from-Autism-individuals 星数(近 3 点)"
-    x-axis ["2026-11-27", "2026-12-12", "2026-12-26"]
+    x-axis ["2026-11-28", "2026-12-12", "2026-12-27"]
     y-axis "stars" 59 --> 62
     line [60, 61, 61]
 ```
 
-2026-11-27 60 → 2026-12-26 61（+1）
+2026-11-28 60 → 2026-12-27 61（+1）
 
 
 ---

@@ -41,6 +41,18 @@
 > L9: This benchmarking suite aims to provide an empirical basis for comparing the performance of several popular ANN-enab
 > L15: |Qdrant|1.21.0|Run Qdrant|
 
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "codelibs/search-ann-benchmark 星数(近 2 点)"
+    x-axis ["2026-12-26", "2026-12-27"]
+    y-axis "stars" 9 --> 11
+    line [10, 10]
+```
+
+2026-12-26 10 → 2026-12-27 10（+0）
+
 
 ---
 *卡片 v1 · prompt 1.4 · 生成 2026-12-26 · 置信度 high · 依据 README sha `24ae19a013de` · [字段定义](../../DATASET.md)*

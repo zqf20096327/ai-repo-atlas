@@ -46,12 +46,12 @@ open-webui/open-terminal 的 Node.js 重写版，以约 400MB 的 Alpine Docker 
 ```mermaid
 xychart-beta
     title "Mintplex-Labs/open-terminal-lite 星数(近 3 点)"
-    x-axis ["2026-11-27", "2026-12-02", "2026-12-26"]
+    x-axis ["2026-11-28", "2026-12-02", "2026-12-27"]
     y-axis "stars" 12 --> 15
     line [13, 14, 14]
 ```
 
-2026-11-27 13 → 2026-12-26 14（+1）
+2026-11-28 13 → 2026-12-27 14（+1）
 
 
 ---

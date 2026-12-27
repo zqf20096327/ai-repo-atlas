@@ -44,12 +44,12 @@ DeepMind 论文《Evaluating Frontier Models for Dangerous Capabilities》的评
 ```mermaid
 xychart-beta
     title "google-deepmind/dangerous-capability-evaluations 星数(近 4 点)"
-    x-axis ["2026-11-27", "2026-12-21", "2026-12-23", "2026-12-26"]
+    x-axis ["2026-11-28", "2026-12-21", "2026-12-23", "2026-12-27"]
     y-axis "stars" 77 --> 80
     line [78, 79, 78, 78]
 ```
 
-2026-11-27 78 → 2026-12-26 78（+0）
+2026-11-28 78 → 2026-12-27 78（+0）
 
 
 ---

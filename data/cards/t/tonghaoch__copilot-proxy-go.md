@@ -41,6 +41,18 @@ Go 编写的本地代理服务，将 GitHub Copilot 订阅转换为 OpenAI 与 A
 > L11: copilot-proxy-go is a local Go proxy that turns your GitHub Copilot subscription into OpenAI-compatible and Anthrop
 > L25: - **OpenAI + Anthropic compatible** — supports Chat Completions, Responses, Messages, and Embeddings
 
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "tonghaoch/copilot-proxy-go 星数(近 2 点)"
+    x-axis ["2026-12-26", "2026-12-27"]
+    y-axis "stars" 21 --> 24
+    line [22, 23]
+```
+
+2026-12-26 22 → 2026-12-27 23（+1）
+
 
 ---
 *卡片 v1 · prompt 1.4 · 生成 2026-12-26 · 置信度 high · 依据 README sha `7ea1920a7de6` · [字段定义](../../DATASET.md)*

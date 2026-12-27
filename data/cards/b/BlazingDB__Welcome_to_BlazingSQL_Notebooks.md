@@ -40,6 +40,18 @@ BlazingSQL Notebooks 的官方笔记本集合：每个环境提供带 GPU 的 Ju
 > L3: BlazingSQL Notebooks is a fully managed, high-performance JupyterLab environment.
 > L11: Below, we have listed a series of notebooks that demonstrate the utility of an open-source GPU powered Jupyter envi
 
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "BlazingDB/Welcome_to_BlazingSQL_Notebooks 星数(近 2 点)"
+    x-axis ["2026-12-26", "2026-12-27"]
+    y-axis "stars" 21 --> 23
+    line [22, 22]
+```
+
+2026-12-26 22 → 2026-12-27 22（+0）
+
 
 ---
 *卡片 v1 · prompt 1.4 · 生成 2026-12-26 · 置信度 high · 依据 README sha `0df3fee9d840` · [字段定义](../../DATASET.md)*

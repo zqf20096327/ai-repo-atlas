@@ -46,13 +46,13 @@
 
 ```mermaid
 xychart-beta
-    title "omnirexflora-labs/omnicoreagent 星数(近 3 点)"
-    x-axis ["2026-11-27", "2026-12-18", "2026-12-26"]
+    title "omnirexflora-labs/omnicoreagent 星数(近 4 点)"
+    x-axis ["2026-11-28", "2026-12-18", "2026-12-26", "2026-12-27"]
     y-axis "stars" 253 --> 257
-    line [254, 255, 256]
+    line [254, 255, 256, 256]
 ```
 
-2026-11-27 254 → 2026-12-26 256（+2）
+2026-11-28 254 → 2026-12-27 256（+2）
 
 
 ---

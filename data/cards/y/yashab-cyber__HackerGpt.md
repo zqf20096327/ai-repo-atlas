@@ -2,15 +2,15 @@
 
 ⭐ 110 · Python · MIT · 推送 2026-12-26 · [GitHub](https://github.com/yashab-cyber/HackerGpt) · [官网](https://yashab-cyber.github.io/HackerGpt/) · 个人维护
 
-**授权安全评估与漏洞管理平台，AI agent 编排安全工具链**
+**为授权安全评估提供 AI 辅助的漏洞管理平台**
 
-面向授权渗透测试与 AppSec 防御场景的安全评估平台：Next.js 15 仪表盘 + 多租户 FastAPI 后端（RBAC、TOTP MFA），六个专用 agent 覆盖侦察、Web/网络安全评估、漏洞情报（NVD/CISA KEV/MITRE CWE/CVSS v3.1）、非破坏性验证与报告生成（PDF/HTML/JSON/CSV）。核心机制包括工具白名单执行、授权确认门控、作用域校验与提示注入隔离；未配置 LLM 时降级为本地确定性引擎。支持 Docker Compose 或本地源码部署。
+面向授权渗透测试与 AppSec 场景的安全评估与漏洞管理平台：Next.js 15 仪表盘 + FastAPI 多租户后端（RBAC、TOTP MFA），运行六个专用 Agent 覆盖侦察、Web/网络评估、漏洞情报、安全验证与报告。工具执行走严格白名单并设人工审批门；集成 NVD、CISA KEV、MITRE CWE 并计算 CVSS v3.1 分数；支持 PDF/HTML/JSON/CSV 报告导出。未配置 LLM key 时切换到本地确定性引擎，强制授权确认与 SSRF/元数据阻断。
 
 ## 筛选速览
 
 | 维度 | 判定 | 备注 |
 |---|---|---|
-| AI 角色 | `ai-enhanced` | 去掉 AI 部分产品仍成立 |
+| AI 角色 | `ai-native` | 本体是模型或模型工具 |
 | 许可风险 | `permissive` | MIT |
 | 部署形态 | `self-host` | docker 或自建部署 |
 | 模型依赖 | local-ok | 支持本地模型 |
@@ -20,16 +20,16 @@
 
 ## 能力要点
 
-- 六个专用 agent：侦察、Web/网络安全评估、漏洞情报、安全验证、报告
-- 工具白名单执行框架，AI 输出不直接转为 shell 命令，主动扫描需人工审批
-- 漏洞情报集成 NIST NVD API 2.0、CISA KEV、MITRE CWE 与 CVSS v3.1 评分
-- 提示注入防御：外部数据隔离在 untrusted 标记内并二次校验
+- 六个专用 Agent 覆盖侦察到报告的 9 阶段评估流程
+- 工具白名单执行框架：无任意 shell，活跃步骤需人工审批
+- 集成 NVD API 2.0、CISA KEV、MITRE CWE 与 CVSS v3.1 精确评分
+- LLM 未配置时展示 Local Engine，执行确定性逻辑
 
 ## 适用场景
 
-- 授权范围内的 bug bounty 与安全评估自动化
-- AppSec 团队的漏洞管理、去重与修复跟踪
-- 生成多格式安全评估报告交付客户或管理层
+- 对获授权目标执行自动化安全评估并生成报告
+- 管理 bug bounty 项目的漏洞全生命周期
+- 在受控实验环境中训练安全评估流程
 
 ## 场景标签
 
@@ -39,8 +39,19 @@
 
 > L22: HackerGPT combines a dark-first Next.js security operations dashboard, a multi-tenant FastAPI backend with RBAC and
 > L45: |**Vulnerability Intelligence Agent**|Deduplicates findings by fingerprint, enriches MITRE CWE metadata, calculates
-> L126: |`LLM_PROVIDER`|`openai`, `anthropic`, `openai_compatible`, or `none`|
+
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "yashab-cyber/HackerGpt 星数(近 2 点)"
+    x-axis ["2026-12-26", "2026-12-27"]
+    y-axis "stars" 109 --> 111
+    line [110, 110]
+```
+
+2026-12-26 110 → 2026-12-27 110（+0）
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-26 · 置信度 high · 依据 README sha `e01359bc62e6` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-27 · 置信度 high · 依据 README sha `f8ae8e3c9dc5` · [字段定义](../../DATASET.md)*

@@ -2,9 +2,9 @@
 
 ⭐ 696 · Rust · MIT · 推送 2026-12-26 · [GitHub](https://github.com/arcships/dim) · [官网](https://dimagent.com) · 组织维护
 
-**事件驱动时间线驱动的通用 agent 运行时与 CLI**
+**事件驱动时间线+全插件化运行时的通用 agent 范式**
 
-Dim 提供一个以事件驱动 Timeline 和全插件化运行时为核心的通用 agent 范式：Rust/TypeScript/Python 插件可为 agent 注册新动作与使用说明，agent 可在会话内自我编写并热加载工具。以终端 CLI、Web 工作区和可嵌入库形式提供，经 Aimux 接入 OpenAI/Anthropic/Gemini 及兼容端点，支持 ACP 与 MCP 协议、只读权限模式、分支会话与离线数据迁移。安装需 Node 22+/npm，源码开发需 Rust 工具链。
+Dim 是一个通用 agent 运行时：以事件驱动的 Timeline 连接 agent 的感知与行动，运行时完全由插件构成，插件可用 Rust、TypeScript 或 Python 编写，为 agent 添加新动作与使用时机描述。Rust alpha 版支持在会话内让 agent 为自己编写 TypeScript 工具插件并在同会话加载、编辑与热重载。提供终端 CLI、Web 工作区、App Server 与 ACP/MCP 接入，支持分支会话、read-only 权限模式与从源码构建。安装依赖 Node.js 22+ 的 npm 包，贡献代码需 Rust 工具链。
 
 ## 筛选速览
 
@@ -20,16 +20,16 @@ Dim 提供一个以事件驱动 Timeline 和全插件化运行时为核心的通
 
 ## 能力要点
 
-- Rust/TypeScript/Python 插件可跨语言注册动作与信号指南
-- 会话内自写工具插件、编辑后同会话热重载
-- Aimux 接入 OpenAI Chat/Responses、Anthropic Messages、Gemini 及兼容端点
-- 只读权限模式、进程隔离与项目级插件默认禁用的安全机制
+- 事件驱动 Timeline 与全插件化运行时，插件跨 Rust/TS/Python 三语言调用
+- 会话内自写工具插件并热重载
+- ACP 与 MCP 协议接入，read-only 权限与进程隔离
+- 提供 CLI、Web 工作区与可嵌入的 Rust harness 库
 
 ## 适用场景
 
-- 在终端中让 agent 探索代码库并做只读调研
-- 让 agent 在会话内为自己编写并加载 TypeScript 工具
-- 通过 ACP/MCP 将 agent 会话接入现有客户端与工具服务器
+- 在终端里通过对话让 agent 探索与调查代码仓库
+- 为 agent 扩展自定义工具插件并即时加载
+- 将 agent harness 作为库嵌入自有应用
 
 ## 场景标签
 
@@ -38,20 +38,20 @@ Dim 提供一个以事件驱动 Timeline 和全插件化运行时为核心的通
 ## 证据(README 行号)
 
 > L5: **Dim is a paradigm for general-purpose agents that grow into the environments they inhabit.**
-> L79: |Model providers|Aimux connects the harness to OpenAI Chat Completions, OpenAI Responses, Anthropic Messages, Gemin
+> L11: An event-driven Timeline connects what an agent senses to what it does next. The runtime is built entirely from plu
 
 ## 星数曲线
 
 ```mermaid
 xychart-beta
-    title "arcships/dim 星数(近 13 点)"
-    x-axis ["2026-12-05", "2026-12-09", "2026-12-10", "2026-12-13", "2026-12-15", "2026-12-16", "2026-12-17", "2026-12-18", "2026-12-19", "2026-12-22", "2026-12-23", "2026-12-24", "2026-12-26"]
+    title "arcships/dim 星数(近 14 点)"
+    x-axis ["2026-12-05", "2026-12-09", "2026-12-10", "2026-12-13", "2026-12-15", "2026-12-16", "2026-12-17", "2026-12-18", "2026-12-19", "2026-12-22", "2026-12-23", "2026-12-24", "2026-12-26", "2026-12-27"]
     y-axis "stars" 679 --> 697
-    line [680, 681, 682, 683, 682, 683, 686, 688, 690, 692, 693, 694, 696]
+    line [680, 681, 682, 683, 682, 683, 686, 688, 690, 692, 693, 694, 696, 696]
 ```
 
-2026-12-05 680 → 2026-12-26 696（+16）
+2026-12-05 680 → 2026-12-27 696（+16）
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-17 · 置信度 high · 依据 README sha `40b2a2329739` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-27 · 置信度 high · 依据 README sha `8ddad1b98d36` · [字段定义](../../DATASET.md)*

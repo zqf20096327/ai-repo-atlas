@@ -2,9 +2,9 @@
 
 ⭐ 82 · PHP · GPL-2.0 · 推送 2026-12-26 · [GitHub](https://github.com/bilalnaseer/wsp-wordpress-mcp) · [官网](https://wspmcp.com) · 组织维护
 
-**给 WordPress 站点接 MCP 协议的免费插件，让 AI agent 经聊天管理站点**
+**面向 WordPress 站长的免费 MCP 插件：用聊天管理站点**
 
-面向 WordPress 的 MCP 插件：安装后在 wp-admin 内开启能力并选择客户端即可接入。内置 300+ 工具，覆盖文章/页面、WooCommerce 商品与订单、SEO（Yoast/Rank Math）、媒体、插件/主题、用户、菜单、站点编辑器、诊断等；每个工具默认关闭并有独立开关，写入操作受 WordPress 用户权限约束，内置审计日志与用量分析。要求 WordPress 6.9+ 与 PHP 7.4+；Claude Desktop 与 OpenClaw 经 mcp-remote 桥接需 Node.js 18+，其余客户端原生连接。
+一个 WordPress MCP 插件，提供 300+ 工具，使支持 MCP 的 AI 客户端（Claude、ChatGPT、Cursor 等）能读取和更新 WordPress 站点：写文章/草稿、检查 SEO 元数据、管理 WooCommerce 订单与商品、维护菜单与用户、文件管理与插件/主题安装。机制上内置 OAuth 服务器与配置生成器，每个工具有独立开关且默认关闭写操作，权限遵循对应 WordPress 用户角色，并内置审计日志与用量分析。要求 WordPress 6.9+ 与 PHP 7.4+。
 
 ## 筛选速览
 
@@ -13,47 +13,46 @@
 | AI 角色 | `ai-ecosystem` | LLM/agent 周边工具 |
 | 许可风险 | `viral` | GPL-2.0 |
 | 部署形态 | `None` |  |
-| 模型依赖 | — | README 未给出锁定关系 |
+| 模型依赖 | locked-api |  |
 | 硬件要求 | — | 无带数字的原话,不猜 |
 | 安装摩擦 | `low` | 无编译、无系统依赖或容器化 |
 | 成熟度 | — | 结构信号不足 |
 
 ## 能力要点
 
-- 300+ 工具覆盖文章、WooCommerce、SEO、媒体、插件/主题、用户与站点诊断
-- 每个工具独立开关、默认关闭，操作受 WordPress 用户权限限制
-- 内置审计日志与用量分析，数据存于站点自身数据库
-- OAuth 连接支持 claude.ai/Desktop/移动端与 ChatGPT，其余客户端用配置生成器
+- 300+ 内置 MCP 工具，覆盖文章、SEO、WooCommerce、媒体、插件/主题、用户管理
+- 内置 OAuth 服务器与配置生成器，支持 Claude/ChatGPT/Cursor 等多种客户端接入
+- 每个工具独立开关、写操作默认关闭，权限受限于对应 WordPress 用户角色
+- 内置审计日志与用量分析面板，数据存于站点自身数据库
 
 ## 适用场景
 
-- 用对话让 AI 写博客草稿、补全页面 meta 描述
-- 通过 AI 查询并处理本周 WooCommerce 订单
-- 让 AI 管理站点菜单、插件、主题与用户
-- 在 AI 操作后到审计日志复查其改动
+- 用自然语言让 AI 写博客并保存为草稿
+- 批量查找缺失 meta description 的页面并生成建议
+- 通过对话查看并处理 WooCommerce 订单与商品
+- 让 AI 分析并维护站点的 SEO 设置
 
 ## 场景标签
 
-`AI 助手` · 领域:对话与助手
+`AI 写作` `工作流自动化` · 领域:效率与自动化
 
 ## 证据(README 行号)
 
 > L12: WSP MCP is a **free MCP plugin for WordPress**. Install it, connect your AI app, and just ask:
 > L27: > **What is MCP?** The Model Context Protocol is the standard way AI assistants connect to other apps. Once your si
-> L35: **Prerequisites:** WordPress 6.9+ (tested up to 7.2; on older branches 7.0.3 or 6.9.6+ recommended), PHP 7.4+ — **t
 
 ## 星数曲线
 
 ```mermaid
 xychart-beta
-    title "bilalnaseer/wsp-wordpress-mcp 星数(近 8 点)"
-    x-axis ["2026-11-27", "2026-11-28", "2026-11-30", "2026-12-03", "2026-12-15", "2026-12-18", "2026-12-19", "2026-12-26"]
-    y-axis "stars" 74 --> 83
-    line [75, 77, 78, 79, 80, 81, 82, 82]
+    title "bilalnaseer/wsp-wordpress-mcp 星数(近 7 点)"
+    x-axis ["2026-11-28", "2026-11-30", "2026-12-03", "2026-12-15", "2026-12-18", "2026-12-19", "2026-12-27"]
+    y-axis "stars" 76 --> 83
+    line [77, 78, 79, 80, 81, 82, 82]
 ```
 
-2026-11-27 75 → 2026-12-26 82（+7）
+2026-11-28 77 → 2026-12-27 82（+5）
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-06 · 置信度 high · 依据 README sha `6ccfe7c180e4` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-27 · 置信度 high · 依据 README sha `160815a47add` · [字段定义](../../DATASET.md)*

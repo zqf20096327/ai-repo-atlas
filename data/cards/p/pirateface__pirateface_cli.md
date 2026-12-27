@@ -2,9 +2,9 @@
 
 ⭐ 225 · Python · MIT · 推送 2026-12-26 · [GitHub](https://github.com/pirateface/pirateface_cli) · [官网](https://pirateface.co) · 组织维护
 
-**开发者用 BitTorrent P2P 下载/做种 HF 模型的 CLI**
+**用 BitTorrent P2P 下载/做种 HF 模型的 CLI**
 
-pirateface_cli 是一个 Python CLI，通过 BitTorrent 网络从 Pirate Face 种子下载 Hugging Face 模型到 HF 缓存目录，也可下载任意 magnet/infohash 目标。安装钩子后，transformers、diffusers 与 hf download 的请求改为从 P2P 网络拉取，文件先经 HF SHA-256 校验，网络失败时回退到 HF 官方下载。提供 pf work 任务队列（断点续传、租约、哈希检查点）、pf seed/smart-seed 做种（磁盘预算、并发哈希线程）与 JSON 状态监控。需要 Python 3.12 或 3.13。
+一个 Python CLI（pf 命令），通过 BitTorrent swarm 从 Pirate Face 种子下载 Hugging Face 模型，并提供 HF hook：transformers、diffusers、hf download 等工具的下载被重定向到 swarm，文件以 Hugging Face 的 SHA-256 校验后才被信任；未收录或无 peer 时回退到 HF 官方下载。功能覆盖模型下载、magnet/infohash 目标、pf work 构建 .torrent、租约与断点续传、smart-seed 做种、JSON 状态监控与统计输出。需要 Python 3.12/3.13，Windows 上 libtorrent 依赖 VC++ 运行库。
 
 ## 筛选速览
 
@@ -20,39 +20,39 @@ pirateface_cli 是一个 Python CLI，通过 BitTorrent 网络从 Pirate Face �
 
 ## 能力要点
 
-- 通过 HF hook 使 transformers/diffusers/hf download 从 P2P 网络拉取模型
-- 文件经 HF SHA-256 校验，失败回退 HF 官方下载（PF_HF_FIRST 可反转顺序）
-- pf work 支持租约、检查点续传与 1–256 并发哈希线程
-- JSON 状态/事件流监控 worker 阶段、字节进度与错误码
+- HF hook：transformers/diffusers/hf download 自动改为从 P2P swarm 拉取
+- 文件经 HF SHA-256 校验后才被信任，支持离线用 torrent piece hash 校验
+- pf work 流式构建 torrent，支持断点续传、多线程哈希与做种预算管理
+- JSON 事件与统计快照输出，可监控 worker 状态
 
 ## 适用场景
 
-- 用 P2P 方式下载 Hugging Face 模型而不直接走官方下载
-- 为模型分发网络持续做种并管理磁盘预算
-- 在受限网络环境下利用 BT 网络获取模型文件
+- P2P 方式下载 Hugging Face 上的大模型文件
+- 为模型分发 swarm 长期做种并管理磁盘预算
+- 把现有 transformers/diffusers 工作流的下载重定向到 swarm
 
 ## 场景标签
 
- · 领域:LLM 基础设施/模型分发
+ · 领域:模型分发/开发者工具
 
 ## 证据(README 行号)
 
 > L3: Downloads HF models over BitTorrent from Pirate Face seeders.
-> L37: Anything that downloads through HF (transformers, diffusers, `hf download`) now pulls from the swarm. Files are che
-> L42: pf download org/model      # download into the Hugging Face cache (--local-dir DIR for a folder)
+> L31: For the Hugging Face hook (transformers, diffusers, `hf download` pulling from the swarm), install into the environ
+> L39: Anything that downloads through HF (transformers, diffusers, `hf download`) now pulls from the swarm. Files are che
 
 ## 星数曲线
 
 ```mermaid
 xychart-beta
-    title "pirateface/pirateface_cli 星数(近 16 点)"
-    x-axis ["2026-11-27", "2026-12-12", "2026-12-13", "2026-12-14", "2026-12-15", "2026-12-16", "2026-12-17", "2026-12-18", "2026-12-19", "2026-12-20", "2026-12-21", "2026-12-22", "2026-12-23", "2026-12-24", "2026-12-25", "2026-12-26"]
-    y-axis "stars" 13 --> 243
-    line [32, 35, 37, 40, 117, 160, 167, 182, 195, 199, 204, 212, 214, 220, 223, 224]
+    title "pirateface/pirateface_cli 星数(近 17 点)"
+    x-axis ["2026-11-28", "2026-12-12", "2026-12-13", "2026-12-14", "2026-12-15", "2026-12-16", "2026-12-17", "2026-12-18", "2026-12-19", "2026-12-20", "2026-12-21", "2026-12-22", "2026-12-23", "2026-12-24", "2026-12-25", "2026-12-26", "2026-12-27"]
+    y-axis "stars" 13 --> 244
+    line [32, 35, 37, 40, 117, 160, 167, 182, 195, 199, 204, 212, 214, 220, 223, 224, 225]
 ```
 
-2026-11-27 32 → 2026-12-26 224（+192）
+2026-11-28 32 → 2026-12-27 225（+193）
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-24 · 置信度 high · 依据 README sha `45a768e78546` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-27 · 置信度 high · 依据 README sha `ce3ff5dfb8ed` · [字段定义](../../DATASET.md)*

@@ -40,6 +40,18 @@
 > L3: 将 **`freecode.sh`** 转换为标准 **OpenAI 兼容 API**（同时支持 `/v1/chat/completions` 与 `/v1/responses`）的轻量级多账号 Cookie + WebSocket
 > L54: - **双协议 OpenAI 兼容**
 
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "c1660181647-hash/freecode2api 星数(近 2 点)"
+    x-axis ["2026-12-26", "2026-12-27"]
+    y-axis "stars" 3 --> 9
+    line [4, 8]
+```
+
+2026-12-26 4 → 2026-12-27 8（+4）
+
 
 ---
 *卡片 v1 · prompt 1.4 · 生成 2026-12-26 · 置信度 high · 依据 README sha `843d3b182f5a` · [字段定义](../../DATASET.md)*

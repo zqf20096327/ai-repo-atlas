@@ -44,13 +44,13 @@
 
 ```mermaid
 xychart-beta
-    title "ilsilfverskiold/Awesome-LLM-Resources-List 星数(近 4 点)"
-    x-axis ["2026-11-27", "2026-11-28", "2026-12-09", "2026-12-26"]
-    y-axis "stars" 559 --> 563
-    line [560, 561, 562, 562]
+    title "ilsilfverskiold/Awesome-LLM-Resources-List 星数(近 3 点)"
+    x-axis ["2026-11-28", "2026-12-09", "2026-12-27"]
+    y-axis "stars" 560 --> 563
+    line [561, 562, 562]
 ```
 
-2026-11-27 560 → 2026-12-26 562（+2）
+2026-11-28 561 → 2026-12-27 562（+1）
 
 
 ---

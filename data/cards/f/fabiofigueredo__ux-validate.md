@@ -46,13 +46,13 @@ ux-validate 对 web 应用（AI 生成或非 AI 生成）做内容、导航、�
 
 ```mermaid
 xychart-beta
-    title "fabiofigueredo/ux-validate 星数(近 5 点)"
-    x-axis ["2026-11-27", "2026-11-28", "2026-12-10", "2026-12-18", "2026-12-26"]
-    y-axis "stars" 8 --> 13
-    line [9, 10, 11, 12, 12]
+    title "fabiofigueredo/ux-validate 星数(近 4 点)"
+    x-axis ["2026-11-28", "2026-12-10", "2026-12-18", "2026-12-27"]
+    y-axis "stars" 9 --> 13
+    line [10, 11, 12, 12]
 ```
 
-2026-11-27 9 → 2026-12-26 12（+3）
+2026-11-28 10 → 2026-12-27 12（+2）
 
 
 ---

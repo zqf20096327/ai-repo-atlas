@@ -2,9 +2,9 @@
 
 ⭐ 247 · Python · Apache-2.0 · 推送 2026-12-26 · [GitHub](https://github.com/onnx/turnkeyml) · 组织维护
 
-**面向 ONNX 工作流的无代码 CLI 工具链**
+**面向 ONNX 工作流的 no-code CLI 工具链**
 
-TurnkeyML 提供 `turnkey` 命令行工具，用于发现 PyTorch 模型、将其导出为 ONNX 格式，并按可配置序列运行工具链。要求 Python 3.11，支持 Windows 与 Linux，可从 PyPI 安装或源码检出开发；提供插件机制扩展自定义工具与设备，另附演示、工作流指南与 CLI/API 参考文档。原仓库中的 Lemonade SDK 已迁移至独立仓库，需单独安装。项目由 ONNX Model Zoo SIG 赞助维护，采用 Apache 2.0 许可。
+TurnkeyML 提供 no-code 命令行界面，用于执行 ONNX 工作流：用户可用 `turnkey` 发现 PyTorch 模型、将其导出为 ONNX，并按可配置序列运行工具。支持 Python 3.11–3.12，在 Windows 和 Linux 上测试；通过 PyPI 安装，也支持源码检出方式用于开发本体。提供 discover/export-pytorch 等工具命令、插件机制（自定义工具与设备）以及 Slurm 可选依赖。由 ONNX Model Zoo 特别兴趣组（SIG）赞助维护，采用 Apache 2.0 许可。
 
 ## 筛选速览
 
@@ -20,38 +20,39 @@ TurnkeyML 提供 `turnkey` 命令行工具，用于发现 PyTorch 模型、将�
 
 ## 能力要点
 
-- 无代码 CLI 发现 PyTorch 模型并导出为 ONNX
-- 可配置序列运行工具链
-- 插件机制扩展自定义工具与设备
-- 内置自测模型，支持 Bash 与 PowerShell
+- no-code CLI 发现 PyTorch 模型并导出为 ONNX
+- 以可配置序列运行工具链
+- 插件机制支持扩展自定义工具与设备
+- 内置 selftest 示例模型便于上手
 
 ## 适用场景
 
 - 将 PyTorch 模型批量导出为 ONNX 格式
-- 以命令行方式串联 ONNX 模型处理流程
-- 通过插件为自有设备/工具接入 Turnkey 工作流
+- 以命令行序列化方式执行 ONNX 模型处理流程
+- 通过插件机制扩展自定义工具与设备支持
 
 ## 场景标签
 
- · 领域:AI 工具链/模型工作流
+ · 领域:AI 模型工具链
 
 ## 证据(README 行号)
 
 > L7: TurnkeyML provides a no-code CLI for ONNX workflows. Use `turnkey` to discover
 > L8: PyTorch models, export them to ONNX, and run tools in configurable sequences.
+> L73: This project is sponsored by the ONNX Model Zoo special interest group (SIG). It is maintained by @danielholanda @j
 
 ## 星数曲线
 
 ```mermaid
 xychart-beta
     title "onnx/turnkeyml 星数(近 3 点)"
-    x-axis ["2026-11-27", "2026-12-06", "2026-12-26"]
+    x-axis ["2026-11-28", "2026-12-06", "2026-12-27"]
     y-axis "stars" 246 --> 249
     line [248, 247, 247]
 ```
 
-2026-11-27 248 → 2026-12-26 247（-1）
+2026-11-28 248 → 2026-12-27 247（-1）
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-05 · 置信度 high · 依据 README sha `f5a12a74b40b` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-27 · 置信度 high · 依据 README sha `65f545c3042b` · [字段定义](../../DATASET.md)*

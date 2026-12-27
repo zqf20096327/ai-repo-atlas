@@ -44,13 +44,13 @@ Shulman et al., Cell 2026 论文的配套代码库，由相互独立的组件构
 
 ```mermaid
 xychart-beta
-    title "eldadshulman/path2space-companion 星数(近 4 点)"
-    x-axis ["2026-11-27", "2026-11-28", "2026-12-12", "2026-12-26"]
-    y-axis "stars" 12 --> 16
-    line [13, 14, 15, 15]
+    title "eldadshulman/path2space-companion 星数(近 3 点)"
+    x-axis ["2026-11-28", "2026-12-12", "2026-12-27"]
+    y-axis "stars" 13 --> 16
+    line [14, 15, 15]
 ```
 
-2026-11-27 13 → 2026-12-26 15（+2）
+2026-11-28 14 → 2026-12-27 15（+1）
 
 
 ---

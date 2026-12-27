@@ -44,13 +44,13 @@
 
 ```mermaid
 xychart-beta
-    title "sanchomuzax/hermes-webui 星数(近 3 点)"
-    x-axis ["2026-11-27", "2026-11-28", "2026-12-26"]
-    y-axis "stars" 112 --> 115
-    line [113, 114, 114]
+    title "sanchomuzax/hermes-webui 星数(近 2 点)"
+    x-axis ["2026-11-28", "2026-12-27"]
+    y-axis "stars" 113 --> 115
+    line [114, 114]
 ```
 
-2026-11-27 113 → 2026-12-26 114（+1）
+2026-11-28 114 → 2026-12-27 114（+0）
 
 
 ---

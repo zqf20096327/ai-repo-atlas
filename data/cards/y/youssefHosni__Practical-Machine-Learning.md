@@ -41,6 +41,18 @@
 > L18: ## Overview of Machine Learning Project Life Cycle ##
 > L57: ## MLOps & Model Deployment
 
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "youssefHosni/Practical-Machine-Learning 星数(近 2 点)"
+    x-axis ["2026-12-26", "2026-12-27"]
+    y-axis "stars" 944 --> 946
+    line [945, 945]
+```
+
+2026-12-26 945 → 2026-12-27 945（+0）
+
 
 ---
 *卡片 v1 · prompt 1.4 · 生成 2026-12-26 · 置信度 high · 依据 README sha `49771ae40e9f` · [字段定义](../../DATASET.md)*

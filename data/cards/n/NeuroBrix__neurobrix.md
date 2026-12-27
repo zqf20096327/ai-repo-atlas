@@ -2,9 +2,9 @@
 
 ⭐ 70 · Python · Apache-2.0 · 推送 2026-12-26 · [GitHub](https://github.com/NeuroBrix/neurobrix) · [官网](https://neurobrix.org) · 个人维护
 
-**让用户在自有 GPU 上运行语言、语音、图像、视频模型的推理引擎**
+**单引擎本地运行语言/语音/图像/视频模型的推理引擎**
 
-NeuroBrix 是一个本地模型推理引擎，以统一的 `.nbx` 容器格式封装模型的计算图、权重与运行时默认值，同一引擎可运行 mixture-of-experts 语言模型、语音识别、语音合成与视频扩散等模型，无需为每个模型手写 pipeline。提供两条独立计算分支：默认 PyTorch 分支与基于自有张量库 nbxtensor 的 Triton 分支（可脱离 PyTorch 运行）。引擎根据机器硬件画像自动规划组件放置（单卡/多卡/流式/主机内存卸载），放不下的请求会以数据拒绝而非静默降级。模型从自建 hub 导入，支持 serve/chat/run 命令与 HTTP API。
+以 `.nbx` 容器格式打包模型计算图、权重与运行时默认值，通过通用执行流程（自回归解码、迭代去噪、编码器-解码器等）在同一引擎上运行语言、语音、图像与视频模型，hub 提供 54 个模型。提供 Triton 与 PyTorch 两条独立计算分支；依据机器硬件配置文件计算组件放置方案（单 GPU/多 GPU/流式/主机内存卸载），放不下时拒绝请求并给出数据。通过 pip 安装，`neurobrix serve/chat/run` 提供常驻服务、多轮对话与单次运行。
 
 ## 筛选速览
 
@@ -20,39 +20,39 @@ NeuroBrix 是一个本地模型推理引擎，以统一的 `.nbx` 容器格式�
 
 ## 能力要点
 
-- 统一 `.nbx` 容器格式，54 个模型共用同一引擎与通用执行流
-- Triton 引擎基于 nbxtensor 运行，无需安装 PyTorch
-- 按硬件画像自动计算放置计划，`--explain-plan` 可打印计划与被否选项
-- 会话级 KV 缓存与上下文压缩（旧轮次替换为模型摘要）
+- 一种 `.nbx` 容器格式承载计算图、权重与运行时配置
+- Triton（无需 PyTorch）与 PyTorch 双计算分支运行同一容器
+- 基于硬件配置自动计算放置方案，`--explain-plan` 打印计划
+- 支持 NVIDIA/AMD/Intel/Apple GPU 与 CPU，覆盖 Linux/Windows/macOS
 
 ## 适用场景
 
-- 在自有 NVIDIA/AMD/Intel/Apple GPU 或 CPU 上本地运行 LLM 与多模态模型
-- 文本转语音、语音转文字、文生图等一次性推理任务
-- 通过后台守护进程常驻模型并进行多轮对话
+- 在自有 GPU 上本地运行 LLM、TTS、语音识别与扩散模型
+- 无 PyTorch 环境下用 Triton 引擎执行推理
+- 通过 serve/chat 提供常驻模型服务与多轮对话
 
 ## 场景标签
 
-`图像生成` `语音合成` `视频生成` `语音识别` · 领域:内容生成
+`推理引擎` `多模态` · 领域:感知与多模态
 
 ## 证据(README 行号)
 
-> L63: ## What NeuroBrix does
+> L65: - **One engine and one container format for every family it runs.** A model is shipped as
 > L72: - **Two independent compute branches over the same container.** The default branch runs
-> L93: It has two engines. The **Triton engine** (`--triton`) runs on
+> L90: NeuroBrix requires Python 3.10 or newer. See the
 
 ## 星数曲线
 
 ```mermaid
 xychart-beta
-    title "NeuroBrix/neurobrix 星数(近 11 点)"
-    x-axis ["2026-11-27", "2026-11-30", "2026-12-02", "2026-12-04", "2026-12-05", "2026-12-07", "2026-12-09", "2026-12-12", "2026-12-13", "2026-12-16", "2026-12-26"]
+    title "NeuroBrix/neurobrix 星数(近 12 点)"
+    x-axis ["2026-11-28", "2026-11-30", "2026-12-02", "2026-12-04", "2026-12-05", "2026-12-07", "2026-12-09", "2026-12-12", "2026-12-13", "2026-12-16", "2026-12-26", "2026-12-27"]
     y-axis "stars" 69 --> 74
-    line [72, 73, 72, 73, 72, 71, 72, 73, 72, 71, 70]
+    line [72, 73, 72, 73, 72, 71, 72, 73, 72, 71, 70, 70]
 ```
 
-2026-11-27 72 → 2026-12-26 70（-2）
+2026-11-28 72 → 2026-12-27 70（-2）
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-24 · 置信度 high · 依据 README sha `36d2d68a70f4` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-27 · 置信度 high · 依据 README sha `e12e38d96e0d` · [字段定义](../../DATASET.md)*

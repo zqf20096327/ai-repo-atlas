@@ -46,12 +46,12 @@ Langfuse 官方提供的 GitHub Action，把 LLM 实验脚本接入 CI 流水线
 ```mermaid
 xychart-beta
     title "langfuse/experiment-action 星数(近 3 点)"
-    x-axis ["2026-11-27", "2026-12-22", "2026-12-26"]
+    x-axis ["2026-11-28", "2026-12-22", "2026-12-27"]
     y-axis "stars" 16 --> 19
     line [17, 18, 18]
 ```
 
-2026-11-27 17 → 2026-12-26 18（+1）
+2026-11-28 17 → 2026-12-27 18（+1）
 
 
 ---

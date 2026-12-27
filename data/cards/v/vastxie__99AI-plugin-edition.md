@@ -45,13 +45,13 @@
 
 ```mermaid
 xychart-beta
-    title "vastxie/99AI-plugin-edition 星数(近 3 点)"
-    x-axis ["2026-11-27", "2026-11-28", "2026-12-26"]
-    y-axis "stars" 19 --> 22
-    line [20, 21, 21]
+    title "vastxie/99AI-plugin-edition 星数(近 2 点)"
+    x-axis ["2026-11-28", "2026-12-27"]
+    y-axis "stars" 20 --> 22
+    line [21, 21]
 ```
 
-2026-11-27 20 → 2026-12-26 21（+1）
+2026-11-28 21 → 2026-12-27 21（+0）
 
 
 ---

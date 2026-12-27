@@ -45,13 +45,13 @@
 
 ```mermaid
 xychart-beta
-    title "lucidrains/SAC-pytorch 星数(近 2 点)"
-    x-axis ["2026-11-27", "2026-12-26"]
+    title "lucidrains/SAC-pytorch 星数(近 3 点)"
+    x-axis ["2026-11-28", "2026-12-26", "2026-12-27"]
     y-axis "stars" 71 --> 74
-    line [73, 72]
+    line [73, 72, 72]
 ```
 
-2026-11-27 73 → 2026-12-26 72（-1）
+2026-11-28 73 → 2026-12-27 72（-1）
 
 
 ---

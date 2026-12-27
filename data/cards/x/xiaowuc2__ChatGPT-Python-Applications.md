@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "xiaowuc2/ChatGPT-Python-Applications 星数(近 2 点)"
-    x-axis ["2026-11-27", "2026-12-26"]
+    x-axis ["2026-11-28", "2026-12-27"]
     y-axis "stars" 187 --> 189
     line [188, 188]
 ```
 
-2026-11-27 188 → 2026-12-26 188（+0）
+2026-11-28 188 → 2026-12-27 188（+0）
 
 
 ---

@@ -45,13 +45,13 @@ PHANTOM 是一个实验性的本地音频-视觉目标说话人提取系统：�
 
 ```mermaid
 xychart-beta
-    title "Tech-Side-Quest/phantom 星数(近 2 点)"
-    x-axis ["2026-12-25", "2026-12-26"]
-    y-axis "stars" 16 --> 21
-    line [17, 20]
+    title "Tech-Side-Quest/phantom 星数(近 3 点)"
+    x-axis ["2026-12-25", "2026-12-26", "2026-12-27"]
+    y-axis "stars" 16 --> 24
+    line [17, 20, 23]
 ```
 
-2026-12-25 17 → 2026-12-26 20（+3）
+2026-12-25 17 → 2026-12-27 23（+6）
 
 
 ---

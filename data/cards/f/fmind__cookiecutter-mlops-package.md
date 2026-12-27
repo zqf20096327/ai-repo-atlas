@@ -45,13 +45,13 @@ Cookiecutter 模板，用于生成面向 MLOps 任务的 Python 包与 Docker �
 
 ```mermaid
 xychart-beta
-    title "fmind/cookiecutter-mlops-package 星数(近 4 点)"
-    x-axis ["2026-11-27", "2026-11-28", "2026-12-02", "2026-12-26"]
-    y-axis "stars" 442 --> 446
-    line [443, 444, 445, 445]
+    title "fmind/cookiecutter-mlops-package 星数(近 3 点)"
+    x-axis ["2026-11-28", "2026-12-02", "2026-12-27"]
+    y-axis "stars" 443 --> 446
+    line [444, 445, 445]
 ```
 
-2026-11-27 443 → 2026-12-26 445（+2）
+2026-11-28 444 → 2026-12-27 445（+1）
 
 
 ---

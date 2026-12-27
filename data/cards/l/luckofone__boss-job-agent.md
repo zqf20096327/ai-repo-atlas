@@ -41,6 +41,18 @@
 > L9: - **像人**：招呼语改成「补充体」——不重复姓名、学校、方向，直接给一条和 JD 对得上的具体证据，再问一个真问题；内置 lint 拦住 AI 味太重的措辞。
 > L88:   humanize.py    # 调 LLM 生成「补充体」，自动选最优变体
 
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "luckofone/boss-job-agent 星数(近 2 点)"
+    x-axis ["2026-12-26", "2026-12-27"]
+    y-axis "stars" 2 --> 4
+    line [3, 3]
+```
+
+2026-12-26 3 → 2026-12-27 3（+0）
+
 
 ---
 *卡片 v1 · prompt 1.4 · 生成 2026-12-26 · 置信度 high · 依据 README sha `f9815eadedfe` · [字段定义](../../DATASET.md)*

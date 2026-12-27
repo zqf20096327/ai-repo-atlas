@@ -2,9 +2,9 @@
 
 ⭐ 67 · TypeScript · Apache-2.0 · 推送 2026-12-26 · [GitHub](https://github.com/ZengLiangYi/ChatCrystal) · [官网](https://zengliangyi.github.io/ChatCrystal/) · 个人维护 · 中文 README
 
-**本地优先的 AI 编程对话知识库：导入沉淀、语义检索、MCP 记忆**
+**开发者的本地优先 AI PKM：沉淀 AI 编码对话为可复用知识**
 
-面向使用 AI 编程 agent 的开发者的本地优先 PKM 应用：后台自动同步并解析 32 种 agent harness 的会话记录（含 WSL 内会话），将对话蒸馏为带标题、摘要、结论与标签的结构化笔记，提供基于嵌入的语义搜索与标签共现知识图，并通过 CLI 与 MCP 工具让 agent 回读和写回经验。LLM 与嵌入 provider 可分开配置，对话解析缓存为本地 gzip 快照（自清理 512 MB/30 天）。提供 Windows 安装包、npm 全局 CLI 与 Docker Compose 云部署。
+面向使用 AI 编码 agent 的开发者的本地优先个人知识管理应用：从 32 种 agent harness（Claude Code、Codex CLI、Cursor 等）后台同步会话记录，解析为带标题、摘要、结论与标签的结构化笔记，支持基于嵌入的语义检索与标签知识图谱，并通过 CLI 与 MCP 工具让 agent 检索和写回经验。提供 Windows 桌面安装包、npm 全局安装的 CLI/Web 模式与 Docker 云端自托管部署；需自行配置 LLM 与嵌入 provider，README 另给出 WSL 会话读取与 gzip 快照缓存等机制说明。
 
 ## 筛选速览
 
@@ -20,17 +20,17 @@
 
 ## 能力要点
 
-- 从 32 种 agent harness 自动同步并解析 AI 编程对话（含 Windows 读取 WSL 会话）
-- 对话蒸馏为结构化笔记，嵌入语义搜索带关系感知扩展
-- 标签共现知识图与 MCP 工具供 agent 回读/写回经验
-- 三种运行形态：Windows 桌面安装包、npm CLI/Web、Docker Compose 自托管
+- 后台自动同步 32 种 agent harness 的会话记录，支持读取 Windows WSL 内的 agent 会话
+- 语义检索与标签共现知识图谱
+- CLI 与 MCP 工具供 agent 检索、写回经验
+- 桌面安装包、npm CLI、Docker Compose 云端部署三种形态
 
 ## 适用场景
 
-- 把散落在 Claude Code、Codex、Cursor 等工具里的对话沉淀成可检索笔记
-- 多设备间自托管同步 AI 编程历史
-- 让 agent 通过 MCP 复用过往问题的解决经验
-- 本地语义搜索自己的 AI 编程知识
+- 把散落的 Claude Code/Cursor 对话整理成结构化笔记
+- 语义搜索自己历史会话中的解决方案
+- 让 agent 通过 MCP 复用过往编码经验
+- 多设备自托管同步 AI 会话知识库
 
 ## 场景标签
 
@@ -39,21 +39,21 @@
 ## 证据(README 行号)
 
 > L5: **Local-first AI PKM for coding conversations**
-> L27: It turns scattered AI coding conversations into structured notes, semantic search, a tag knowledge graph, Markdown 
-> L58: - **Exposes CLI and MCP tools** so agents can recall and write back reusable experience.
+> L29: It turns scattered AI coding conversations into structured notes, semantic search, a tag knowledge graph, Markdown 
+> L57: - **Distills conversations into structured notes** with titles, summaries, conclusions, snippets, and tags.
 
 ## 星数曲线
 
 ```mermaid
 xychart-beta
-    title "ZengLiangYi/ChatCrystal 星数(近 5 点)"
-    x-axis ["2026-11-27", "2026-11-28", "2026-12-16", "2026-12-22", "2026-12-26"]
-    y-axis "stars" 63 --> 68
-    line [64, 65, 66, 67, 67]
+    title "ZengLiangYi/ChatCrystal 星数(近 4 点)"
+    x-axis ["2026-11-28", "2026-12-16", "2026-12-22", "2026-12-27"]
+    y-axis "stars" 64 --> 68
+    line [65, 66, 67, 67]
 ```
 
-2026-11-27 64 → 2026-12-26 67（+3）
+2026-11-28 65 → 2026-12-27 67（+2）
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-11-29 · 置信度 high · 依据 README sha `4b90e34b3d88` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-27 · 置信度 high · 依据 README sha `ca30f7b0c26a` · [字段定义](../../DATASET.md)*

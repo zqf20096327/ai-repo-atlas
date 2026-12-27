@@ -41,6 +41,18 @@
 > L14: Built around the **`Ada-Dual-8`** microarchitecture (**`AdaPair-S8` Direct-IMMA** for `VTQ`/`FITQ` + **Zero-Scratch
 > L53: Requires **CUDA Toolkit 12.x / 13.x**, **CMake 3.24+**, **Ninja**, and a **C++20 compiler** (GCC 13+ / Clang 16+ or
 
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "wjsghk7664/AdaXceed-Dense 星数(近 2 点)"
+    x-axis ["2026-12-26", "2026-12-27"]
+    y-axis "stars" 3 --> 5
+    line [4, 4]
+```
+
+2026-12-26 4 → 2026-12-27 4（+0）
+
 
 ---
 *卡片 v1 · prompt 1.4 · 生成 2026-12-26 · 置信度 high · 依据 README sha `46c23068b765` · [字段定义](../../DATASET.md)*

@@ -47,12 +47,12 @@ MeshDesk 由运行在电脑端的 Bridge 与 Android/Web 客户端组成：Bridg
 ```mermaid
 xychart-beta
     title "fjl-gj/meshdesk 星数(近 2 点)"
-    x-axis ["2026-12-25", "2026-12-26"]
+    x-axis ["2026-12-25", "2026-12-27"]
     y-axis "stars" 2 --> 4
     line [3, 3]
 ```
 
-2026-12-25 3 → 2026-12-26 3（+0）
+2026-12-25 3 → 2026-12-27 3（+0）
 
 
 ---

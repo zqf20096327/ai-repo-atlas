@@ -40,6 +40,18 @@
 > L18: Open-source platform for secrets, certificates and identity
 > L23: - CLI + SDK + self-hosted deployment
 
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "khang99kl/infisical 星数(近 2 点)"
+    x-axis ["2026-12-26", "2026-12-27"]
+    y-axis "stars" 155 --> 158
+    line [156, 157]
+```
+
+2026-12-26 156 → 2026-12-27 157（+1）
+
 
 ---
 *卡片 v1 · prompt 1.4 · 生成 2026-12-26 · 置信度 low · 依据 README sha `0cd30ed8c27e` · [字段定义](../../DATASET.md)*

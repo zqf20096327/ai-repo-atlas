@@ -45,13 +45,13 @@
 
 ```mermaid
 xychart-beta
-    title "studie-tech/GameAsset-Tex-4B 星数(近 3 点)"
-    x-axis ["2026-12-24", "2026-12-25", "2026-12-26"]
-    y-axis "stars" 5 --> 19
-    line [6, 15, 18]
+    title "studie-tech/GameAsset-Tex-4B 星数(近 4 点)"
+    x-axis ["2026-12-24", "2026-12-25", "2026-12-26", "2026-12-27"]
+    y-axis "stars" 5 --> 22
+    line [6, 15, 18, 21]
 ```
 
-2026-12-24 6 → 2026-12-26 18（+12）
+2026-12-24 6 → 2026-12-27 21（+15）
 
 
 ---

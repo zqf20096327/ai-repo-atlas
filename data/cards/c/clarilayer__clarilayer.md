@@ -45,13 +45,13 @@ ClariLayer 是一个托管 MCP 服务及配套 CLI：把用户选定的事实、
 
 ```mermaid
 xychart-beta
-    title "clarilayer/clarilayer 星数(近 4 点)"
-    x-axis ["2026-11-27", "2026-11-28", "2026-12-18", "2026-12-26"]
+    title "clarilayer/clarilayer 星数(近 3 点)"
+    x-axis ["2026-11-28", "2026-12-18", "2026-12-27"]
     y-axis "stars" 67 --> 70
-    line [68, 69, 68, 68]
+    line [69, 68, 68]
 ```
 
-2026-11-27 68 → 2026-12-26 68（+0）
+2026-11-28 69 → 2026-12-27 68（-1）
 
 
 ---

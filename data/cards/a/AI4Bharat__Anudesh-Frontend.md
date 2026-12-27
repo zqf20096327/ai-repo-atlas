@@ -42,12 +42,12 @@ AI4Bharat 开源的数据规模化标注与打标平台 Anudesh 的前端仓库�
 ```mermaid
 xychart-beta
     title "AI4Bharat/Anudesh-Frontend 星数(近 2 点)"
-    x-axis ["2026-11-27", "2026-12-26"]
+    x-axis ["2026-11-28", "2026-12-27"]
     y-axis "stars" 13 --> 15
     line [14, 14]
 ```
 
-2026-11-27 14 → 2026-12-26 14（+0）
+2026-11-28 14 → 2026-12-27 14（+0）
 
 
 ---

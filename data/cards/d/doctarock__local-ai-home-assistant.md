@@ -45,13 +45,13 @@ Nova 是运行在本机、使用本地模型的自托管 AI 助手与操作器�
 
 ```mermaid
 xychart-beta
-    title "doctarock/local-ai-home-assistant 星数(近 3 点)"
-    x-axis ["2026-11-27", "2026-12-25", "2026-12-26"]
+    title "doctarock/local-ai-home-assistant 星数(近 4 点)"
+    x-axis ["2026-11-28", "2026-12-25", "2026-12-26", "2026-12-27"]
     y-axis "stars" 19 --> 23
-    line [20, 21, 22]
+    line [20, 21, 22, 22]
 ```
 
-2026-11-27 20 → 2026-12-26 22（+2）
+2026-11-28 20 → 2026-12-27 22（+2）
 
 
 ---

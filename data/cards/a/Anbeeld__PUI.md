@@ -46,13 +46,13 @@ PUI 是一个安装与组装脚本层，将 Pi coding agent harness 与其生态
 
 ```mermaid
 xychart-beta
-    title "Anbeeld/PUI 星数(近 2 点)"
-    x-axis ["2026-12-25", "2026-12-26"]
-    y-axis "stars" 13 --> 19
-    line [14, 18]
+    title "Anbeeld/PUI 星数(近 3 点)"
+    x-axis ["2026-12-25", "2026-12-26", "2026-12-27"]
+    y-axis "stars" 13 --> 20
+    line [14, 18, 19]
 ```
 
-2026-12-25 14 → 2026-12-26 18（+4）
+2026-12-25 14 → 2026-12-27 19（+5）
 
 
 ---

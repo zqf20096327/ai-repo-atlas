@@ -44,13 +44,13 @@ Mcp Hub 是一款 Windows 10/11 本地桌面应用，用于管理 Model Context 
 
 ```mermaid
 xychart-beta
-    title "nugroho-jose/mcp-hub 星数(近 3 点)"
-    x-axis ["2026-12-24", "2026-12-25", "2026-12-26"]
-    y-axis "stars" 20 --> 286
-    line [42, 190, 264]
+    title "nugroho-jose/mcp-hub 星数(近 4 点)"
+    x-axis ["2026-12-24", "2026-12-25", "2026-12-26", "2026-12-27"]
+    y-axis "stars" 9 --> 407
+    line [42, 190, 264, 374]
 ```
 
-2026-12-24 42 → 2026-12-26 264（+222）
+2026-12-24 42 → 2026-12-27 374（+332）
 
 
 ---

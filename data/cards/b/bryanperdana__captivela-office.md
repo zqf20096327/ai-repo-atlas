@@ -46,12 +46,12 @@ Electron 桌面办公套件，集文档（DOCX）、表格（XLSX/XLS/CSV）、�
 ```mermaid
 xychart-beta
     title "bryanperdana/captivela-office 星数(近 2 点)"
-    x-axis ["2026-11-27", "2026-12-26"]
+    x-axis ["2026-11-28", "2026-12-27"]
     y-axis "stars" 15 --> 17
     line [16, 16]
 ```
 
-2026-11-27 16 → 2026-12-26 16（+0）
+2026-11-28 16 → 2026-12-27 16（+0）
 
 
 ---

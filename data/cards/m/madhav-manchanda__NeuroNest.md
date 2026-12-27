@@ -41,6 +41,18 @@
 > L15: Modern phones scatter your life across dozens of apps, PDFs, screenshots, emails, and bookmarks. **NeuroNest** brin
 > L22: |**On-Device AI Document Q&A**|Ask natural-language questions (e.g. *"my roll number"* or *"where does X train?"*) 
 
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "madhav-manchanda/NeuroNest 星数(近 2 点)"
+    x-axis ["2026-12-26", "2026-12-27"]
+    y-axis "stars" 2 --> 4
+    line [3, 3]
+```
+
+2026-12-26 3 → 2026-12-27 3（+0）
+
 
 ---
 *卡片 v1 · prompt 1.4 · 生成 2026-12-26 · 置信度 high · 依据 README sha `30de107b09ba` · [字段定义](../../DATASET.md)*

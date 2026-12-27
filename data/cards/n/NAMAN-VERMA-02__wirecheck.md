@@ -40,6 +40,18 @@
 > L7: **Your coding agent says "Done. All tests pass." wirecheck checks whether that is true, and whether the new code is 
 > L9: No model calls, no API key, no dependencies. Your code is parsed, never executed.
 
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "NAMAN-VERMA-02/wirecheck 星数(近 2 点)"
+    x-axis ["2026-12-26", "2026-12-27"]
+    y-axis "stars" 5 --> 7
+    line [6, 6]
+```
+
+2026-12-26 6 → 2026-12-27 6（+0）
+
 
 ---
 *卡片 v1 · prompt 1.4 · 生成 2026-12-26 · 置信度 high · 依据 README sha `1578f825d21a` · [字段定义](../../DATASET.md)*

@@ -45,13 +45,13 @@
 
 ```mermaid
 xychart-beta
-    title "Querycomm1tdeploy/weave-wandb 星数(近 3 点)"
-    x-axis ["2026-12-24", "2026-12-25", "2026-12-26"]
-    y-axis "stars" 30 --> 277
-    line [50, 189, 257]
+    title "Querycomm1tdeploy/weave-wandb 星数(近 4 点)"
+    x-axis ["2026-12-24", "2026-12-25", "2026-12-26", "2026-12-27"]
+    y-axis "stars" 18 --> 407
+    line [50, 189, 257, 375]
 ```
 
-2026-12-24 50 → 2026-12-26 257（+207）
+2026-12-24 50 → 2026-12-27 375（+325）
 
 
 ---

@@ -2,9 +2,9 @@
 
 ⭐ 363 · 推送 2026-12-26 · [GitHub](https://github.com/RichardScottOZ/mineral-exploration-machine-learning) · 个人维护
 
-**矿物勘探与机器学习资源清单：收录代码与示例**
+**矿物勘探与机器学习资源清单：汇总代码、论文与数据**
 
-由作者按实践使用经验整理的链接清单，覆盖矿物勘探中的机器学习资源，并附带数据分析、转换与可视化资源。内容按框架（PyTorch/TensorFlow 生态的地学深度学习库）、成矿远景区预测（按地区组织的研究与竞赛项目）、地质建模、岩性/矿物分类、训练数据集等类别组织；多数条目附论文、代码仓库、Zenodo 数据或视频链接，部分链接指向作者修改过的仓库 fork。欢迎通过 discussion/issue/PR 提交建议。
+一份由个人维护的资源列表，按框架、成矿预测（Prospectivity，按区域组织）、地质制图、岩性识别、矿物学等类别收集带代码与示例的仓库，并附论文与数据链接。条目多为第三方项目，部分指向作者自己修改过的 fork。内容还包含数据分析、转换与可视化资源。该仓库本身不提供可安装的产品，仅作为参考目录使用，接受 issue 与 pull request 补充条目。
 
 ## 筛选速览
 
@@ -20,39 +20,39 @@
 
 ## 能力要点
 
-- 按框架、远景区预测、地质、岩性、矿物学等类别组织的资源列表
-- 条目多附论文、代码、Zenodo 数据、教程视频链接
-- 覆盖全球多地区（澳洲、美洲、中国、印度、非洲等）的成矿预测案例
-- 提供 DeepWiki 自动生成仓库 wiki 分析的入口
+- 按框架、成矿预测、地质、岩性、矿物学等主题组织的资源清单
+- 覆盖全球多区域的成矿预测项目条目并附论文链接
+- 含数据集资源（如 Noddyverse 3D 地质模型库、Geo-Bench）
+- 接受社区通过 issue/PR 提交建议
 
 ## 适用场景
 
-- 查找矿物勘探机器学习的论文与代码起点
-- 检索特定地区成矿远景区预测的公开项目与数据
-- 了解地质/岩性分类与遥感深度学习的可用数据集
+- 查找矿物成矿预测建模的开源代码与论文
+- 为地质制图或岩性分类任务寻找模型与数据集
+- 了解地球科学机器学习框架的参考入口
 
 ## 场景标签
 
-`精选清单` · 领域:学习与行业
+`精选清单` `科研工具` · 领域:学习与行业
 
 ## 证据(README 行号)
 
 > L2: This page lists resources for mineral exploration and machine learning, generally with useful code and examples.
-> L3: ML and Data Science is a huge field, these are resources I have found useful and/or interesting to me in practice.
 > L15: # Frameworks
+> L70: # Prospectivity
 
 ## 星数曲线
 
 ```mermaid
 xychart-beta
     title "RichardScottOZ/mineral-exploration-machine-learning 星数(近 3 点)"
-    x-axis ["2026-11-27", "2026-12-23", "2026-12-26"]
+    x-axis ["2026-11-28", "2026-12-23", "2026-12-27"]
     y-axis "stars" 361 --> 364
     line [362, 363, 363]
 ```
 
-2026-11-27 362 → 2026-12-26 363（+1）
+2026-11-28 362 → 2026-12-27 363（+1）
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-25 · 置信度 high · 依据 README sha `7657f1690b37` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-27 · 置信度 high · 依据 README sha `cdd60192ca78` · [字段定义](../../DATASET.md)*

@@ -45,13 +45,13 @@
 
 ```mermaid
 xychart-beta
-    title "Ramcharan747/cursor-trajectory 星数(近 2 点)"
-    x-axis ["2026-11-27", "2026-12-26"]
+    title "Ramcharan747/cursor-trajectory 星数(近 3 点)"
+    x-axis ["2026-11-28", "2026-12-26", "2026-12-27"]
     y-axis "stars" 9 --> 12
-    line [11, 10]
+    line [11, 10, 10]
 ```
 
-2026-11-27 11 → 2026-12-26 10（-1）
+2026-11-28 11 → 2026-12-27 10（-1）
 
 
 ---

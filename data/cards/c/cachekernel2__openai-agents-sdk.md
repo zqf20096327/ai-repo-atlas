@@ -44,13 +44,13 @@
 
 ```mermaid
 xychart-beta
-    title "cachekernel2/openai-agents-sdk 星数(近 3 点)"
-    x-axis ["2026-12-24", "2026-12-25", "2026-12-26"]
-    y-axis "stars" 30 --> 289
-    line [51, 191, 268]
+    title "cachekernel2/openai-agents-sdk 星数(近 4 点)"
+    x-axis ["2026-12-24", "2026-12-25", "2026-12-26", "2026-12-27"]
+    y-axis "stars" 19 --> 412
+    line [51, 191, 268, 380]
 ```
 
-2026-12-24 51 → 2026-12-26 268（+217）
+2026-12-24 51 → 2026-12-27 380（+329）
 
 
 ---

@@ -41,6 +41,18 @@ Next.js + Express + MongoDB 的全栈垃圾回收平台，按客户、操作员�
 > L28: |**AI assistant**|EcoBot chat widget powered by Gemini when configured, with a built-in knowledge fallback|
 > L117: `EcoBot` (floating chat on every page) calls `POST /api/ai/chat`. When `GEMINI_API_KEY` is set in `server/.env`, a
 
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "mah11-dot-ui/B14-A1-waste-collecting-platform 星数(近 2 点)"
+    x-axis ["2026-12-26", "2026-12-27"]
+    y-axis "stars" 12 --> 31
+    line [13, 30]
+```
+
+2026-12-26 13 → 2026-12-27 30（+17）
+
 
 ---
 *卡片 v1 · prompt 1.4 · 生成 2026-12-26 · 置信度 high · 依据 README sha `69d77c4e957b` · [字段定义](../../DATASET.md)*

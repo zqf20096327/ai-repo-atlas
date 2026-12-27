@@ -45,13 +45,13 @@ ONB 定义 ONB-0.1 规范与运行时：在冻结的 Transformer Attention 骨�
 
 ```mermaid
 xychart-beta
-    title "jrvrc/open-neural-bus 星数(近 3 点)"
-    x-axis ["2026-12-24", "2026-12-25", "2026-12-26"]
-    y-axis "stars" 11 --> 22
-    line [12, 18, 21]
+    title "jrvrc/open-neural-bus 星数(近 4 点)"
+    x-axis ["2026-12-24", "2026-12-25", "2026-12-26", "2026-12-27"]
+    y-axis "stars" 11 --> 25
+    line [12, 18, 21, 24]
 ```
 
-2026-12-24 12 → 2026-12-26 21（+9）
+2026-12-24 12 → 2026-12-27 24（+12）
 
 
 ---

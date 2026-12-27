@@ -45,13 +45,13 @@
 
 ```mermaid
 xychart-beta
-    title "lifeidle/qwen4-35b-a3b-benchmarks 星数(近 2 点)"
-    x-axis ["2026-12-21", "2026-12-26"]
-    y-axis "stars" 33 --> 38
-    line [34, 37]
+    title "lifeidle/qwen4-35b-a3b-benchmarks 星数(近 3 点)"
+    x-axis ["2026-12-21", "2026-12-26", "2026-12-27"]
+    y-axis "stars" 33 --> 39
+    line [34, 37, 38]
 ```
 
-2026-12-21 34 → 2026-12-26 37（+3）
+2026-12-21 34 → 2026-12-27 38（+4）
 
 
 ---

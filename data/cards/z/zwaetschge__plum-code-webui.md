@@ -45,13 +45,13 @@
 
 ```mermaid
 xychart-beta
-    title "zwaetschge/plum-code-webui 星数(近 4 点)"
-    x-axis ["2026-11-27", "2026-11-28", "2026-12-03", "2026-12-26"]
-    y-axis "stars" 28 --> 32
-    line [29, 30, 31, 31]
+    title "zwaetschge/plum-code-webui 星数(近 3 点)"
+    x-axis ["2026-11-28", "2026-12-03", "2026-12-27"]
+    y-axis "stars" 29 --> 32
+    line [30, 31, 31]
 ```
 
-2026-11-27 29 → 2026-12-26 31（+2）
+2026-11-28 30 → 2026-12-27 31（+1）
 
 
 ---

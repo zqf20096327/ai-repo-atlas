@@ -2,9 +2,9 @@
 
 ⭐ 92 · TypeScript · MIT · 推送 2026-12-26 · [GitHub](https://github.com/damiansire/genai-fullstack-blueprint) · 个人维护
 
-**多模态 GenAI 全栈参考架构：Angular + Node.js AI Gateway 脚手架**
+**多模态 GenAI 全栈参考架构：Angular + Node/Express AI 网关**
 
-TypeScript monorepo 形式提供的多模态生成式 AI 应用参考蓝图（自称 scaffold 而非 turnkey 产品）：Angular 22 独立组件前端 + Node.js/Express 分层后端构成 AI Gateway，接入 Google Gemini（文本生成、Vision OCR、Nano Banana 图像生成）与 OpenAI 双真实 provider，所有插件实现统一 IModelStrategy 端口，含熔断与 FALLBACK_MODEL_CHAIN 回退链。附带 RAG（可选 sqlite-vec）、提示注入启发式与 PII 掩码 guardrails、token/延迟计费观测、SHA-256 精确缓存。安装走 npm workspaces 或 Docker Compose；多租户为 roadmap 未实现。
+TypeScript monorepo 形式的脚手架项目（README 自述为构建参考而非成品），前端 Angular standalone 组件架构，后端 Node.js/Express 分层 API 网关，接入 Google Gemini 与 OpenAI 插件实现文本生成、图像生成、流式输出、工具调用驱动的服务端 UI 渲染、RCI 迭代精炼与 token 用量追踪。内置认证、限流、prompt 注入启发式检查等网关防护模式；含 228 个后端测试与 99 个前端测试的 CI 验证，以及 Docker Compose 冒烟脚本。RAG 摄取为 501 存根，Image OCR 为模拟实现。
 
 ## 筛选速览
 
@@ -16,44 +16,44 @@ TypeScript monorepo 形式提供的多模态生成式 AI 应用参考蓝图（�
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |
 | 安装摩擦 | `low` | 无编译、无系统依赖或容器化 |
-| 成熟度 | `idea` | |
+| 成熟度 | — | 结构信号不足 |
 
 ## 能力要点
 
-- 统一 IModelStrategy 插件端口接入 Gemini 与 OpenAI，含熔断与多级回退链
-- Server-Driven Generative UI：基于 LLM Tool Calls 动态渲染组件，SSE 流式
-- RAG 基础设施：可选 sqlite-vec 语义搜索 + 上下文注入，默认关闭
-- Guardrails：提示注入启发式校验、PII 掩码、毒性过滤钩子
-- LLMOps 观测：按用户/租户的 token 与 TTFT 追踪、OTLP 分布式追踪、精确匹配缓存
+- 统一 IModelStrategy 插件端口的多模型路由与断路器自动降级链（OpenAI、本地 SLM 槽位）
+- Express AI 网关内置 auth→限流→token 限额→安全检查链与 SSE 流式传输
+- 基于 LLM Tool Calls 的服务端驱动 Generative UI（@defer 动态渲染）
+- CI 全链路验证：228 后端测试、99 前端测试、Docker Compose 冒烟脚本
 
 ## 适用场景
 
-- 作为多模态 GenAI SaaS 应用的起点脚手架进行二次开发
-- 搭建带 provider 抽象与回退链的 AI Gateway
-- 为 B2B 应用实现 RAG 私有数据问答与 token 计费追踪
+- 搭建多模态 AI 应用的全栈起点脚手架
+- 学习 AI 网关的认证、限流、降级与安全防护模式
+- 搭建支持文本/图像生成的企业级 B2B SaaS AI 平台原型
+- 参考 TypeScript monorepo 前后端解耦的工程实践
 
 ## 场景标签
 
-`图像生成` `RAG` `多模态` · 领域:内容生成
+`模型网关` `图像生成` · 领域:Agent 开发
 
 ## 证据(README 行号)
 
+> L1: # 🚀 Full-Stack Multimodal AI Application: A Reference Blueprint
 > L5: This repository is a **reference blueprint** (a scaffold to build on, not a turnkey product) for modern, scalable we
-> L46: ||**Express.js**|Minimalist framework for building RESTful APIs.|
-> L133: - Routing across the plugins that ship today: three **Google** model plugins (`google-text-bison`, `gemini-image-g
+> L135: - Routing across the plugins that ship today: three **Google** model plugins (`gemini-text-gen`, on Gemini 3.5 Fla
 
 ## 星数曲线
 
 ```mermaid
 xychart-beta
     title "damiansire/genai-fullstack-blueprint 星数(近 2 点)"
-    x-axis ["2026-11-27", "2026-12-26"]
+    x-axis ["2026-11-28", "2026-12-27"]
     y-axis "stars" 91 --> 93
     line [92, 92]
 ```
 
-2026-11-27 92 → 2026-12-26 92（+0）
+2026-11-28 92 → 2026-12-27 92（+0）
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-10-23 · 置信度 high · 依据 README sha `9fdbabf09121` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-27 · 置信度 high · 依据 README sha `ece0d31dfb3a` · [字段定义](../../DATASET.md)*

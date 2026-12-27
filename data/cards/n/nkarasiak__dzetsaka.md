@@ -2,9 +2,9 @@
 
 ⭐ 99 · Python · GPL-3.0 · 推送 2026-12-25 · [GitHub](https://github.com/nkarasiak/dzetsaka) · 个人维护
 
-**QGIS 遥感影像分类插件：11 种机器学习算法**
+**QGIS 遥感影像分类插件：11 种机器学习算法做栅格分类**
 
-dzetsaka 是 QGIS 的栅格分类插件，提供 GMM、随机森林、SVM、KNN 等 11 种机器学习算法，输入为栅格与含类别编号的 ROI shapefile。支持交叉验证网格搜索调参、Optuna 大参数空间搜索、SHAP 解释与 SMOTE 类别不平衡处理；稀疏类别标签自动编码。核心 ML 代码位于共享 dzetsaka 包，可不依赖 QGIS 运行，支持 CLI 与批处理（pip 安装后使用 train/classify 命令）。XGBoost/CatBoost 需另装库，可选自动依赖安装。
+面向 QGIS 用户的栅格分类插件：输入一张栅格与一个 ROI 矢量图层（shapefile/GeoPackage 等）即可训练并生成分类图。基于 Mathieu Fauvel 的 GMM 分类器发展而来，现内置 11 种机器学习算法（RF、SVM、KNN、XGBoost、CatBoost 等），支持交叉验证网格搜索与 Optuna 超参数调优、SHAP 解释和类别不平衡处理（SMOTE）。依赖缺失时插件可自动后台运行 pip 安装；ML 代码独立于 QGIS 运行，提供 CLI 用于批处理。
 
 ## 筛选速览
 
@@ -20,16 +20,16 @@ dzetsaka 是 QGIS 的栅格分类插件，提供 GMM、随机森林、SVM、KNN 
 
 ## 能力要点
 
-- 11 种机器学习分类算法（GMM 无需 scikit-learn）
-- 交叉验证网格搜索与 Optuna 调参
+- 11 种机器学习算法，含 XGBoost/CatBoost 可选后端
+- 交叉验证网格搜索与 Optuna 超参数调优
 - SHAP 解释与 SMOTE 类别不平衡处理
-- ML 核心可脱离 QGIS 运行，提供 CLI 训练/分类命令
+- 依赖缺失自动 pip 安装，并提供独立 CLI（classify/train）
 
 ## 适用场景
 
-- 在 QGIS 中基于 ROI 对遥感影像做地物分类
-- 通过命令行批量训练模型并输出分类栅格
-- 对植被等地物类别做调参与结果解释
+- 对卫星影像做土地覆盖/植被分类
+- 在 QGIS 中用 ROI 样本训练分类模型并复用到其他影像
+- 用 CLI 对栅格批量分类并输出置信度图
 
 ## 场景标签
 
@@ -38,20 +38,20 @@ dzetsaka 是 QGIS 的栅格分类插件，提供 GMM、随机森林、SVM、KNN 
 ## 证据(README 行号)
 
 > L7: dzetsaka dzetsaka logo is a raster classification plugin for QGIS. It started around the Gaussian Mixture Model clas
-> L24: ## Supported algorithms
+> L30: - Support Vector Machine (SVM)
 
 ## 星数曲线
 
 ```mermaid
 xychart-beta
     title "nkarasiak/dzetsaka 星数(近 2 点)"
-    x-axis ["2026-11-27", "2026-12-26"]
+    x-axis ["2026-11-28", "2026-12-27"]
     y-axis "stars" 98 --> 100
     line [99, 99]
 ```
 
-2026-11-27 99 → 2026-12-26 99（+0）
+2026-11-28 99 → 2026-12-27 99（+0）
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-10-23 · 置信度 high · 依据 README sha `4fffffa1e1ed` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-27 · 置信度 high · 依据 README sha `5adfe7e8dda1` · [字段定义](../../DATASET.md)*

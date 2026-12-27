@@ -45,13 +45,13 @@
 
 ```mermaid
 xychart-beta
-    title "ilynt/awesome-turkish-datasets 星数(近 3 点)"
-    x-axis ["2026-12-23", "2026-12-24", "2026-12-26"]
+    title "ilynt/awesome-turkish-datasets 星数(近 4 点)"
+    x-axis ["2026-12-23", "2026-12-24", "2026-12-26", "2026-12-27"]
     y-axis "stars" 11 --> 16
-    line [12, 14, 15]
+    line [12, 14, 15, 15]
 ```
 
-2026-12-23 12 → 2026-12-26 15（+3）
+2026-12-23 12 → 2026-12-27 15（+3）
 
 
 ---

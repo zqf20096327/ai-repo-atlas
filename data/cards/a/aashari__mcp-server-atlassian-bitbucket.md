@@ -45,12 +45,12 @@ Node.js/TypeScript 实现的 MCP server，使 Claude Desktop、Cursor、Cline �
 ```mermaid
 xychart-beta
     title "aashari/mcp-server-atlassian-bitbucket 星数(近 3 点)"
-    x-axis ["2026-11-27", "2026-12-06", "2026-12-26"]
+    x-axis ["2026-11-28", "2026-12-06", "2026-12-27"]
     y-axis "stars" 162 --> 165
     line [164, 163, 163]
 ```
 
-2026-11-27 164 → 2026-12-26 163（-1）
+2026-11-28 164 → 2026-12-27 163（-1）
 
 
 ---

@@ -1,10 +1,10 @@
 # tlcdv/the_consciousness_ai
 
-⭐ 119 · Python · NOASSERTION · 推送 2026-12-26 · [GitHub](https://github.com/tlcdv/the_consciousness_ai) · [官网](https://theconsciousness.ai) · 个人维护
+⭐ 119 · Python · NOASSERTION · 推送 2026-12-26 · [GitHub](https://github.com/tlcdv/the_consciousness_ai) · [官网](https://theconsciousness.ai) · 组织维护
 
-**面向研究者模拟合成意识涌现的开源研究框架**
+**研究合成意识涌现的 Python 仿真研究框架**
 
-以'情感稳态'驱动行为的研究框架，基于 Feinberg & Mallatt 神经演化理论设计六项神经生物学特征，包含感知顶盖层（卷积视觉编码、Gammatone 听觉管线）、Kuramoto 振荡绑定、全局工作空间广播、PAD 情感核心与 RSSM 世界模型。提供交互式架构图（节点链接源码）、失败结果公开文档，并明确标注哪些模块（DINOv2、Qwen2-VL、语义通道）默认关闭或未接入训练循环。
+面向意识研究的开源仿真框架：以情绪稳态驱动的智能体为实验载体，架构包含仿视顶盖多感官整合层（视觉卷积编码、Gammatone 听觉通路、体感通道）、Kuramoto 振荡绑定、全局工作空间广播、情感调制核心等模块。基于 Feinberg & Mallatt 神经演化理论设计，供意识科学、认知科学研究者运行训练实验。文档明确记录部分目标（如 RSSM 工作记忆修复）尚未达成，且集成信息理论组件已于 2026-11-03 移除。
 
 ## 筛选速览
 
@@ -20,16 +20,16 @@
 
 ## 能力要点
 
-- 多层架构：感知顶盖、振荡绑定、全局工作空间、情感核心、RSSM 世界模型
-- AKOrN 与 KomplexNet 两种绑定机制可通过训练参数切换
-- 交互式架构图，每个组件带 git 校验的源码链接
-- 公开记录失败实验结果（如 WM 预测目标、Stage 2 评估）
+- 多感官架构：视觉 RetinotopicConvStack、Gammatone 听觉通路与体感通道在公共坐标框架融合
+- 两种可选 Kuramoto 绑定机制（AKOrN 默认 / KomplexNet）通过 --binding-mechanism 切换
+- 全局工作空间实现 sigmoid 点火、循环回响与最多 5 次重入竞争
+- 提供交互式架构图，节点带 git 校验源码链接并自动重新验证
 
 ## 适用场景
 
-- 研究全局工作空间与振荡绑定等意识理论的计算模拟
-- 复现或扩展多模态感知融合与情感调节 agent
-- 查阅意识测量仪器（CE 2.0、Brian2 验证）的实现细节
+- 运行合成意识假说的仿真训练实验
+- 研究全局工作空间与振荡绑定机制在智能体中的实现
+- 用 Causal Emergence 2.0 等工具测量涌现复杂度指标
 
 ## 场景标签
 
@@ -46,13 +46,13 @@
 ```mermaid
 xychart-beta
     title "tlcdv/the_consciousness_ai 星数(近 6 点)"
-    x-axis ["2026-11-27", "2026-12-03", "2026-12-10", "2026-12-13", "2026-12-23", "2026-12-26"]
-    y-axis "stars" 114 --> 118
-    line [115, 116, 117, 116, 117, 117]
+    x-axis ["2026-11-28", "2026-12-03", "2026-12-10", "2026-12-13", "2026-12-23", "2026-12-27"]
+    y-axis "stars" 114 --> 120
+    line [115, 116, 117, 116, 117, 119]
 ```
 
-2026-11-27 115 → 2026-12-26 117（+2）
+2026-11-28 115 → 2026-12-27 119（+4）
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-25 · 置信度 mid · 依据 README sha `5b1122ea827e` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-27 · 置信度 high · 依据 README sha `0a1d1ad9f717` · [字段定义](../../DATASET.md)*

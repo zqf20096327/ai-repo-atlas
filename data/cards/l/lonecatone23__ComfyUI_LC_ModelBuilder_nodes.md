@@ -42,6 +42,18 @@ lonecatone23 开发的 ComfyUI 自定义节点包，与其 LC123/LC_AV 节点包
 > L3: Model and checkpoint merging tools by lonecatone23. Companion pack to ComfyUI_LC123_nodes and ComfyUI_LC_AV_nodes, k
 > L44: 💡 The merge itself isn't custom tensor math. It builds the same prefix-to-ratio mapping ComfyUI's own `ModelMergeKr
 
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "lonecatone23/ComfyUI_LC_ModelBuilder_nodes 星数(近 2 点)"
+    x-axis ["2026-12-26", "2026-12-27"]
+    y-axis "stars" 21 --> 23
+    line [22, 22]
+```
+
+2026-12-26 22 → 2026-12-27 22（+0）
+
 
 ---
 *卡片 v1 · prompt 1.4 · 生成 2026-12-26 · 置信度 high · 依据 README sha `f456bdebf220` · [字段定义](../../DATASET.md)*

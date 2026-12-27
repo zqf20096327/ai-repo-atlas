@@ -46,13 +46,13 @@
 
 ```mermaid
 xychart-beta
-    title "venkatasaichadalavada/asku-pilot 星数(近 2 点)"
-    x-axis ["2026-12-25", "2026-12-26"]
-    y-axis "stars" 15 --> 24
-    line [16, 23]
+    title "venkatasaichadalavada/asku-pilot 星数(近 3 点)"
+    x-axis ["2026-12-25", "2026-12-26", "2026-12-27"]
+    y-axis "stars" 15 --> 27
+    line [16, 23, 26]
 ```
 
-2026-12-25 16 → 2026-12-26 23（+7）
+2026-12-25 16 → 2026-12-27 26（+10）
 
 
 ---

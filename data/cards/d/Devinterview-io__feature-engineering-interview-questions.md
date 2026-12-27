@@ -45,12 +45,12 @@ Devinterview.io 维护的特征工程面试题集合，含 50 道问答（README
 ```mermaid
 xychart-beta
     title "Devinterview-io/feature-engineering-interview-questions 星数(近 2 点)"
-    x-axis ["2026-11-27", "2026-12-26"]
+    x-axis ["2026-11-28", "2026-12-27"]
     y-axis "stars" 17 --> 19
     line [18, 18]
 ```
 
-2026-11-27 18 → 2026-12-26 18（+0）
+2026-11-28 18 → 2026-12-27 18（+0）
 
 
 ---

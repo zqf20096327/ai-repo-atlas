@@ -46,13 +46,13 @@ Swizzle Runtime 是用 Rust 编写的本地推理运行时，读取 GGUF 与 .kt
 
 ```mermaid
 xychart-beta
-    title "Swizzle-AI/swizzle-runtime 星数(近 4 点)"
-    x-axis ["2026-11-27", "2026-12-17", "2026-12-25", "2026-12-26"]
-    y-axis "stars" 2 --> 8
-    line [3, 4, 6, 7]
+    title "Swizzle-AI/swizzle-runtime 星数(近 5 点)"
+    x-axis ["2026-11-28", "2026-12-17", "2026-12-25", "2026-12-26", "2026-12-27"]
+    y-axis "stars" 2 --> 9
+    line [3, 4, 6, 7, 8]
 ```
 
-2026-11-27 3 → 2026-12-26 7（+4）
+2026-11-28 3 → 2026-12-27 8（+5）
 
 
 ---

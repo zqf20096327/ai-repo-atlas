@@ -41,6 +41,18 @@
 > L3: LLM inference runtime for the Digilent Arty A7-100T, an Artix-7 board with no hard CPU. The runtime runs on a MicroB
 > L15: |SmolLM2-135M-Instruct|int8|193.9 ms/token (~5.2 token/s)|on-board tokenizer, multi-turn chat (ChatML)|
 
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "bakiatmaca/fpga-llm-inference-arty 星数(近 2 点)"
+    x-axis ["2026-12-26", "2026-12-27"]
+    y-axis "stars" 25 --> 33
+    line [26, 32]
+```
+
+2026-12-26 26 → 2026-12-27 32（+6）
+
 
 ---
 *卡片 v1 · prompt 1.4 · 生成 2026-12-26 · 置信度 high · 依据 README sha `6ed678e615dc` · [字段定义](../../DATASET.md)*

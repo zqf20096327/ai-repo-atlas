@@ -45,12 +45,12 @@ TypeScript 编写的 OpenCode 插件，通过 Discord Rich Presence 展示当前
 ```mermaid
 xychart-beta
     title "Puri12/opencode-discord-presence 星数(近 2 点)"
-    x-axis ["2026-11-27", "2026-12-26"]
+    x-axis ["2026-11-28", "2026-12-27"]
     y-axis "stars" 22 --> 24
     line [23, 23]
 ```
 
-2026-11-27 23 → 2026-12-26 23（+0）
+2026-11-28 23 → 2026-12-27 23（+0）
 
 
 ---

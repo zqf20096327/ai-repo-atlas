@@ -45,13 +45,13 @@ Python 3.11+ 后端 Web 框架。核心机制：路由只需注解一次，同�
 
 ```mermaid
 xychart-beta
-    title "DevilsAutumn/quater 星数(近 2 点)"
-    x-axis ["2026-11-27", "2026-12-26"]
+    title "DevilsAutumn/quater 星数(近 3 点)"
+    x-axis ["2026-11-28", "2026-12-26", "2026-12-27"]
     y-axis "stars" 18 --> 21
-    line [20, 19]
+    line [20, 19, 19]
 ```
 
-2026-11-27 20 → 2026-12-26 19（-1）
+2026-11-28 20 → 2026-12-27 19（-1）
 
 
 ---

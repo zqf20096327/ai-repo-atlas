@@ -43,13 +43,13 @@
 
 ```mermaid
 xychart-beta
-    title "Vadim-Matsul/it-mountain-hh-verification-tests 星数(近 5 点)"
-    x-axis ["2026-11-27", "2026-11-28", "2026-11-30", "2026-12-05", "2026-12-26"]
-    y-axis "stars" 122 --> 127
-    line [123, 124, 125, 126, 126]
+    title "Vadim-Matsul/it-mountain-hh-verification-tests 星数(近 4 点)"
+    x-axis ["2026-11-28", "2026-11-30", "2026-12-05", "2026-12-27"]
+    y-axis "stars" 123 --> 127
+    line [124, 125, 126, 126]
 ```
 
-2026-11-27 123 → 2026-12-26 126（+3）
+2026-11-28 124 → 2026-12-27 126（+2）
 
 
 ---

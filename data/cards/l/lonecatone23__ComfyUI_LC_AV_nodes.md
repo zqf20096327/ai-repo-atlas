@@ -42,6 +42,18 @@
 > L9: * **Version:** 0.7.29 · **65 nodes**
 > L30: **Requirements:** ComfyUI’s Python (`torch`, `numpy`), plus **pyworld** (LC Voice Shaper) and **imageio-ffmpeg** (a
 
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "lonecatone23/ComfyUI_LC_AV_nodes 星数(近 2 点)"
+    x-axis ["2026-12-26", "2026-12-27"]
+    y-axis "stars" 22 --> 24
+    line [23, 23]
+```
+
+2026-12-26 23 → 2026-12-27 23（+0）
+
 
 ---
 *卡片 v1 · prompt 1.4 · 生成 2026-12-26 · 置信度 mid · 依据 README sha `2402bf71a21e` · [字段定义](../../DATASET.md)*

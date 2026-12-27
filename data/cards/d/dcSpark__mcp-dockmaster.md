@@ -41,6 +41,18 @@
 > L11: 🎯 **One-Click Installation** → Browse, install, and manage MCP servers
 > L13: 🌐 **Multi-Platform** → Available as Desktop App, CLI, and library for Mac, Windows, and Linux
 
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "dcSpark/mcp-dockmaster 星数(近 2 点)"
+    x-axis ["2026-12-26", "2026-12-27"]
+    y-axis "stars" 90 --> 92
+    line [91, 91]
+```
+
+2026-12-26 91 → 2026-12-27 91（+0）
+
 
 ---
 *卡片 v1 · prompt 1.4 · 生成 2026-12-26 · 置信度 high · 依据 README sha `059be196954e` · [字段定义](../../DATASET.md)*

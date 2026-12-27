@@ -44,13 +44,13 @@
 
 ```mermaid
 xychart-beta
-    title "polatmelissa81/synapse-audio-the-legend-hz 星数(近 3 点)"
-    x-axis ["2026-12-24", "2026-12-25", "2026-12-26"]
-    y-axis "stars" 26 --> 279
-    line [47, 180, 258]
+    title "polatmelissa81/synapse-audio-the-legend-hz 星数(近 4 点)"
+    x-axis ["2026-12-24", "2026-12-25", "2026-12-26", "2026-12-27"]
+    y-axis "stars" 16 --> 397
+    line [47, 180, 258, 366]
 ```
 
-2026-12-24 47 → 2026-12-26 258（+211）
+2026-12-24 47 → 2026-12-27 366（+319）
 
 
 ---

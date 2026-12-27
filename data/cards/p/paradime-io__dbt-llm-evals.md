@@ -46,12 +46,12 @@ dbt 包形式的 LLM 评测监控工具：通过 post-hook 自动捕获 AI 模�
 ```mermaid
 xychart-beta
     title "paradime-io/dbt-llm-evals 星数(近 2 点)"
-    x-axis ["2026-11-27", "2026-12-26"]
+    x-axis ["2026-11-28", "2026-12-27"]
     y-axis "stars" 35 --> 37
     line [36, 36]
 ```
 
-2026-11-27 36 → 2026-12-26 36（+0）
+2026-11-28 36 → 2026-12-27 36（+0）
 
 
 ---

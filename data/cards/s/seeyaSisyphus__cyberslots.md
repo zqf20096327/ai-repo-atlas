@@ -1,10 +1,10 @@
 # seeyaSisyphus/cyberslots
 
-⭐ 164 · TypeScript · MIT · 推送 2026-12-26 · [GitHub](https://github.com/seeyaSisyphus/cyberslots) · 个人维护
+⭐ 164 · TypeScript · MIT · 推送 2026-12-26 · [GitHub](https://github.com/seeyaSisyphus/cyberslots) · 个人维护 · 中文 README
 
-**把 8 个本地 AI 编码 CLI 整合为一个桌面工作台的编排客户端**
+**多引擎桌面 AI 编码 Agent 客户端：统一调度 8 个本地 CLI**
 
-基于 Electron 的桌面及移动端 PWA 客户端，将用户本地已安装的 8 个 AI 编码代理 CLI（Claude Code、Codex、Kimi Code、opencode、Oh My Pi、Pi、DeepSeek Harness、Antigravity）编排为一个工程团队：提供多模型盲评竞速（盲规划→交叉驳斥→裁决综合→构建→独立审计）、跨引擎子代理委派（内置 MCP，工作树隔离）、会话中途无上下文损失切换引擎、Shadow Git 逐轮快照回滚、内置开发浏览器与 Computer Use。前提是本地需装有至少一个受支持的 CLI，复用其认证与配置。
+基于 Electron 的桌面（含移动 PWA）客户端，将本地的 Claude Code、Codex、Kimi Code、opencode、Oh My Pi、Pi、DSH、Antigravity 八个 AI 编码 Agent CLI 编排为一组工作流：跨引擎中途切换并交接上下文、通过内置 MCP 把任一引擎派生为子代理（任务卡片、权限转发、worktree 隔离）、2–3 模型盲写方案→交叉反驳→裁判合成的 Race 流程，并配 Shadow Git 回滚、Dev Browser、token/成本统计。零代理复用本地 CLI 的配置与认证；运行需 Node.js ≥22.19 且至少装有一个受支持的 CLI。
 
 ## 筛选速览
 
@@ -20,20 +20,21 @@
 
 ## 能力要点
 
-- 直接调用 8 个本地 CLI，复用现有配置与认证，中途切换引擎自动交接上下文
-- 多模型竞速：2–3 个模型盲规划、交叉驳斥、裁决综合、独立审计与分阶段成本统计
-- 内置 MCP 将任意引擎作为子代理派发，配合 Git Worktree 隔离并行改动
-- 移动端 PWA 扫码远程运行桌面工作台（LAN 直连或自托管 relay）
+- 统一接入 8 个本地 CLI，中途切换引擎并自动交接上下文
+- 跨引擎子代理：经内置 MCP 派发任务、权限转发与 worktree 隔离
+- Multi-Model Race：盲写规划→交叉反驳→裁判合成→独立审计
+- 手机 PWA 远程操控整个桌面工作台（LAN 直连或自建 relay）
 
 ## 适用场景
 
-- 让多个 AI 编码代理互相审查方案，减少单一代理的返工
-- 并行派发子任务给不同引擎的子代理并合并结果
-- 在手机上远程查看/控制桌面上的代理会话与工具审批
+- 让多个模型对同一任务竞写方案并互相批驳后取长
+- 把子任务并行派给不同引擎的子代理
+- 在手机上远程查看、纠偏和审批桌面上的 Agent 任务
+- 并行改动用 worktree 隔离并干净合并回主分支
 
 ## 场景标签
 
-`编码 Agent` `多智能体` · 领域:Agent 开发
+`多智能体` `编码 Agent` · 领域:Agent 开发
 
 ## 证据(README 行号)
 
@@ -44,14 +45,14 @@
 
 ```mermaid
 xychart-beta
-    title "seeyaSisyphus/cyberslots 星数(近 11 点)"
-    x-axis ["2026-12-13", "2026-12-14", "2026-12-18", "2026-12-19", "2026-12-20", "2026-12-21", "2026-12-22", "2026-12-23", "2026-12-24", "2026-12-25", "2026-12-26"]
+    title "seeyaSisyphus/cyberslots 星数(近 12 点)"
+    x-axis ["2026-12-13", "2026-12-14", "2026-12-18", "2026-12-19", "2026-12-20", "2026-12-21", "2026-12-22", "2026-12-23", "2026-12-24", "2026-12-25", "2026-12-26", "2026-12-27"]
     y-axis "stars" 0 --> 180
-    line [4, 5, 6, 8, 48, 85, 110, 122, 129, 156, 164]
+    line [4, 5, 6, 8, 48, 85, 110, 122, 129, 156, 164, 164]
 ```
 
-2026-12-13 4 → 2026-12-26 164（+160）
+2026-12-13 4 → 2026-12-27 164（+160）
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-26 · 置信度 high · 依据 README sha `ad41c2314d92` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-27 · 置信度 high · 依据 README sha `d35c5942eb24` · [字段定义](../../DATASET.md)*

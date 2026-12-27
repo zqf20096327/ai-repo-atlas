@@ -41,6 +41,18 @@ AutoReRep 是用于探索性表示分析、模型机制诊断与证据驱动改�
 > L87: Given a model, data and task objective, AutoReRep translates the research question into testable hypotheses about t
 > L95: **To explore the library**, follow step 1 and try the local search. **To run the workbench**, continue through step
 
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "Silicon-Sojourners/AutoReRep 星数(近 2 点)"
+    x-axis ["2026-12-26", "2026-12-27"]
+    y-axis "stars" 3 --> 6
+    line [4, 5]
+```
+
+2026-12-26 4 → 2026-12-27 5（+1）
+
 
 ---
 *卡片 v1 · prompt 1.4 · 生成 2026-12-26 · 置信度 mid · 依据 README sha `1c554d7e4f6c` · [字段定义](../../DATASET.md)*

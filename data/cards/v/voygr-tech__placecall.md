@@ -2,9 +2,9 @@
 
 ⭐ 126 · Python · MIT · 推送 2026-12-26 · [GitHub](https://github.com/voygr-tech/placecall) · [官网](https://voygr.tech/placecall/) · 组织维护
 
-**给 AI agent 提供拨打美国商家电话的服务：预约、询价、转录**
+**给 agent 用的 AI 电话服务：拨打商家处理预订与询价**
 
-PlaceCall 通过 API、MCP 服务器与 agent 技能/插件，让 Claude Code、Codex、ChatGPT 等 agent 拨打美国商家电话，处理预约、取消、改期、核实信息、询价与批量联系；无号码时按描述查找候选商家并生成通话 brief。每次通话返回带标签的结果、完整转录与录音，失败通话返回原因（挂断、占线、语音信箱、错号）。支持通话中转接给用户（按 1 接管），前几次通话免费，账户通过浏览器登录创建。
+PlaceCall 是面向 AI agent 的电话外呼服务：给定电话号码和英文任务简报（询问、报价、预订），拨打电话、穿透 IVR 与等待，返回结果、完整转录和录音（依国家法规）。也支持无号码时按描述查找商家。通过 REST API、Claude Code/Codex/Cursor 插件、MCP 服务器（已在官方 MCP Registry）及 claude.ai/ChatGPT 连接器接入，浏览器登录即建账户并含免费额度；关闭录音等少数选项需 API key。仅限拨打美英加澳等 25 个国家的电话。
 
 ## 筛选速览
 
@@ -20,39 +20,39 @@ PlaceCall 通过 API、MCP 服务器与 agent 技能/插件，让 Claude Code、
 
 ## 能力要点
 
-- 提供 REST API、MCP 服务器与多种 agent 插件/技能接入方式
-- 通话返回带标签结果、完整转录与录音
-- 支持无号码时按自然语言描述查找商家并生成 brief
-- 通话中可将电话转接给用户接管
+- 自然语言 brief 驱动外呼，返回结果、转录与录音
+- 支持预订、取消、询价、查库存及批量联系多家商家
+- 以 MCP 服务器与插件接入 Claude Code、Codex、Cursor 等
+- 商家需要真人时来电转接给用户（call 升级通道）
 
 ## 适用场景
 
-- 让 agent 代打餐厅预约或牙医问诊电话
-- 批量向多个商家询价并逐条回收答复
-- 没有电话号码时让服务查找商家并发起联系
+- 让 agent 代打餐厅、牙医等预订与确认电话
+- 向多家搬家公司批量获取报价
+- 没号码时让 agent 按描述找商家并打电话
 
 ## 场景标签
 
-`语音 Agent` `工作流自动化` · 领域:效率与自动化
+ · 领域:AI agent 语音工具/电话自动化
 
 ## 证据(README 行号)
 
-> L3: PlaceCall makes AI phone calls for your agent: it calls US businesses to handle
-> L60: The Claude Code, Codex and Cursor plugins carry the skill and the PlaceCall
+> L3: PlaceCall makes AI phone calls for your agent: it calls businesses in the US, UK, Canada, Australia and 21 more coun
+> L61: MCP server (`https://api.voygr.tech/mcp`). You sign in once in a browser; the
 > L194: Point the client at `https://api.voygr.tech/mcp` (streamable HTTP transport).
 
 ## 星数曲线
 
 ```mermaid
 xychart-beta
-    title "voygr-tech/placecall 星数(近 7 点)"
-    x-axis ["2026-11-27", "2026-11-30", "2026-12-13", "2026-12-17", "2026-12-18", "2026-12-22", "2026-12-26"]
+    title "voygr-tech/placecall 星数(近 8 点)"
+    x-axis ["2026-11-28", "2026-11-30", "2026-12-13", "2026-12-17", "2026-12-18", "2026-12-22", "2026-12-26", "2026-12-27"]
     y-axis "stars" 121 --> 127
-    line [122, 123, 122, 123, 124, 125, 126]
+    line [122, 123, 122, 123, 124, 125, 126, 126]
 ```
 
-2026-11-27 122 → 2026-12-26 126（+4）
+2026-11-28 122 → 2026-12-27 126（+4）
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-26 · 置信度 high · 依据 README sha `e351c5654b01` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-27 · 置信度 high · 依据 README sha `6bd1ec75ebd2` · [字段定义](../../DATASET.md)*

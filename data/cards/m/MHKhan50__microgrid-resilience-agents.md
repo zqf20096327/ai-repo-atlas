@@ -41,6 +41,18 @@ GridWeave 是本地优先的多 agent 决策支持原型：六个可审计 agent
 > L11: GridWeave models a constrained winter-evening microgrid scenario and coordinates six auditable agents to validate t
 > L35: Telemetry -> Forecast -> Criticality ranking -> Dispatch proposal -> Equity review -> Safety audit
 
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "MHKhan50/microgrid-resilience-agents 星数(近 2 点)"
+    x-axis ["2026-12-26", "2026-12-27"]
+    y-axis "stars" 5 --> 7
+    line [6, 6]
+```
+
+2026-12-26 6 → 2026-12-27 6（+0）
+
 
 ---
 *卡片 v1 · prompt 1.4 · 生成 2026-12-26 · 置信度 high · 依据 README sha `538cac561fa1` · [字段定义](../../DATASET.md)*

@@ -41,6 +41,18 @@
 > L3:  DeepSeek Harness 的社区原生 Windows 客户端
 > L53: **DeepSeek Harness** 提供会话、模型调用、工具执行、轨迹、文件与终端工作流、子智能体、定时任务和插件生态。**DSH-MyGo** 用 Go 和 MyGo 原生绘制主窗口，连接 DSH 运行时，实现 Windo
 
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "sakikoTGW/DSH-MyGo.Ver 星数(近 2 点)"
+    x-axis ["2026-12-26", "2026-12-27"]
+    y-axis "stars" 3 --> 5
+    line [4, 4]
+```
+
+2026-12-26 4 → 2026-12-27 4（+0）
+
 
 ---
 *卡片 v1 · prompt 1.4 · 生成 2026-12-26 · 置信度 high · 依据 README sha `eec4aac9e273` · [字段定义](../../DATASET.md)*

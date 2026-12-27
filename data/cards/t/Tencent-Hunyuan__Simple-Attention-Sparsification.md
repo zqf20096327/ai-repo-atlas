@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "Tencent-Hunyuan/Simple-Attention-Sparsification 星数(近 2 点)"
-    x-axis ["2026-11-27", "2026-12-26"]
+    x-axis ["2026-11-28", "2026-12-27"]
     y-axis "stars" 68 --> 70
     line [69, 69]
 ```
 
-2026-11-27 69 → 2026-12-26 69（+0）
+2026-11-28 69 → 2026-12-27 69（+0）
 
 
 ---

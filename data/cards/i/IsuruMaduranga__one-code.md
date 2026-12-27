@@ -2,9 +2,9 @@
 
 ⭐ 86 · TypeScript · NOASSERTION · 推送 2026-12-26 · [GitHub](https://github.com/IsuruMaduranga/one-code) · 个人维护
 
-**开源 CLI 编码代理：用任意模型/供应商重现 Claude Code 工作流**
+**面向开发者的开源编码代理 CLI，可自由替换模型与提供商**
 
-基于 pi 构建的独立开源终端编码代理，将 Claude Code 的工作流（子代理、Git worktrees、auto mode、plan mode、权限管理、上下文管理）实现于开放的 harness 中，模型槽位可自由替换。直接读取现有 CLAUDE.md、.claude/ 配置、技能、命令、代理定义与 MCP 服务器配置，无需导入步骤；每个代理可分配不同模型与供应商，会话中可切换模型。依赖 Node.js 22.19+，MIT 许可；依赖 Claude Code 托管或桌面服务的功能不在范围内。
+基于 pi 构建的独立开源实现，将 Claude Code 的工作流（子代理、Git worktree、auto mode、plan mode、权限管理、上下文管理）置于工具层，使其适配用户自选的任意模型与提供商。直接读取现有 CLAUDE.md 与 .claude/ 配置（skills、commands、agents、权限规则、MCP），无需导入步骤；同一会话中主代理与各子代理可分别指定模型和提供商；以四个能力层级按模型调整提示与工具指引。MIT 许可，依赖 Node.js 22.19+，托管与桌面服务相关的功能不在范围内。
 
 ## 筛选速览
 
@@ -20,16 +20,16 @@
 
 ## 能力要点
 
-- 主代理与每个子代理可各自指定模型与供应商，会话中可切换模型
-- 直接读取 CLAUDE.md、.claude/ 技能/命令/代理/权限规则与 MCP 配置
-- 四档模型能力分层调整提示与工具指引，适配小模型/本地模型
-- 自建两阶段分类器使 auto mode 在任意供应商上可用，支持命令沙箱
+- 子代理、worktree、auto/plan mode、权限管理内置于工具层，随所换模型保留
+- 主代理与子代理可分别指定模型和提供商，无需路由网关
+- 四个能力层级按模型调整提示与工具指引
+- 直接读取 CLAUDE.md 与 .claude/ 配置，另提供独立模式读 AGENTS.md
 
 ## 适用场景
 
-- 已使用 Claude Code，希望换用其他模型并保留现有配置与工作流
-- 同一会话中主任务用前沿模型、探索与测试用更便宜的模型
-- 在本地或自定义供应商端点上运行终端编码代理
+- 已有 Claude Code 配置想换用其他模型或本地模型
+- 主任务用前沿模型、探索与测试用低价模型的会话内混搭
+- 在 open harness 中自建扩展、主题与设置
 
 ## 场景标签
 
@@ -37,22 +37,22 @@
 
 ## 证据(README 行号)
 
-> L7: One Code rebuilds the Claude Code workflow around the model you choose.
 > L18: One Code is an independent, open-source implementation built on
-> L37: npm install -g @one-ai/one-code
+> L98: - **Choose models by task.** Use Anthropic, OpenAI, Gemini, OpenRouter, or a
+> L104:  Model Context Protocol (MCP) server configuration. There is no import step.
 
 ## 星数曲线
 
 ```mermaid
 xychart-beta
-    title "IsuruMaduranga/one-code 星数(近 6 点)"
-    x-axis ["2026-11-27", "2026-11-28", "2026-12-02", "2026-12-07", "2026-12-18", "2026-12-26"]
-    y-axis "stars" 83 --> 89
-    line [84, 86, 87, 88, 87, 87]
+    title "IsuruMaduranga/one-code 星数(近 5 点)"
+    x-axis ["2026-11-28", "2026-12-02", "2026-12-07", "2026-12-18", "2026-12-27"]
+    y-axis "stars" 85 --> 89
+    line [86, 87, 88, 87, 86]
 ```
 
-2026-11-27 84 → 2026-12-26 87（+3）
+2026-11-28 86 → 2026-12-27 86（+0）
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-06 · 置信度 high · 依据 README sha `fa076ad3df6e` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-27 · 置信度 high · 依据 README sha `e9da96920b28` · [字段定义](../../DATASET.md)*

@@ -40,6 +40,18 @@ CUDA-native 的表格学习库，提供 leaf-wise 梯度提升树、随机森林
 > L11: Falcata is a CUDA-native library for gradient boosted decision trees, random
 > L12: forests (`boosting="rf"`), and pure-tree / hybrid tabular AutoML
 
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "MechaFauna-ai/Falcata 星数(近 2 点)"
+    x-axis ["2026-12-26", "2026-12-27"]
+    y-axis "stars" 41 --> 45
+    line [42, 44]
+```
+
+2026-12-26 42 → 2026-12-27 44（+2）
+
 
 ---
 *卡片 v1 · prompt 1.4 · 生成 2026-12-26 · 置信度 high · 依据 README sha `cbef26359486` · [字段定义](../../DATASET.md)*

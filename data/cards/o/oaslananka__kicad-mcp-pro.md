@@ -2,9 +2,9 @@
 
 ⭐ 329 · Python · AGPL-3.0 · 推送 2026-12-26 · [GitHub](https://github.com/oaslananka/kicad-mcp-pro) · [官网](https://oaslananka.github.io/kicad-mcp-pro/) · 个人维护
 
-**连接 KiCad EDA 与 AI agent 的 MCP server：原理图/PCB 工作流**
+**让 AI agent 驱动 KiCad 原理图与 PCB 设计流程的 MCP server**
 
-面向 KiCad EDA 工作流的 Model Context Protocol server，通过工具、资源与提示暴露原理图、PCB、ERC/DRC 验证、DFM 检查、BOM 分析与制造导出自动化，采用受控编辑与人工把关的发布流程。服务器默认以只读的 `default` profile 启动（25 个评审工具），可用 `build`（受控写入）、`release`（制造交接）、`expert`/`full` profile 扩展。支持 stdio 与 Streamable HTTP 传输，提供浏览器 dashboard、CLI 安装与可选的 Cloud 远程连接；遥测默认关闭。信号完整性/热等工具为一阶估算，非场求解器替代。
+KiCad MCP Pro 是面向 KiCad EDA 工作流的 Model Context Protocol 服务器，向 MCP 客户端暴露工具、资源与提示，覆盖原理图、PCB、ERC/DRC 校验、DFM 检查、BOM 分析与制造导出。服务器默认以只读 review 档启动（25 个工具），可切换 build（受控编辑）、release（人工门禁交接）与 expert/full 档；ERC/DRC 与导出管线调用 KiCad 自身引擎，信号完整性等工具为一阶闭式估算（约 5–10% 精度）。通过 PyPI/npm 分发，支持 stdio 与 Streamable HTTP 传输，可选 Cloud 远程接入，遥测默认关闭。
 
 ## 筛选速览
 
@@ -16,28 +16,28 @@
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |
 | 安装摩擦 | `low` | 无编译、无系统依赖或容器化 |
-| 成熟度 | — | 结构信号不足 |
+| 成熟度 | `idea` | |
 
 ## 能力要点
 
-- 默认只读 profile 启动，含受控编辑与人工把关的发布工作流
-- 支持 stdio 与 Streamable HTTP 两种传输方式，提供浏览器 dashboard
-- ERC/DRC 与导出管线调用 KiCad 自身引擎，Capability parity 矩阵公开覆盖度（当前 76.6%）
-- BOM 与 Gerber 导出、元件来源默认使用 JLCPCB 公共目录
+- 默认 25 个只读工具的渐进式披露档案，支持 build/release/expert 分级
+- ERC/DRC 与 Gerber 导出驱动 KiCad 自身引擎，编辑前自动备份（保留最近 50 份）
+- stdio 与 Streamable HTTP 双传输，浏览器 dashboard 与 CLI（setup/doctor/undo）
+- capability-parity 矩阵公开声明可驱动的 KiCad 编程面比例（76.6%）
 
 ## 适用场景
 
-- 用 MCP-capable AI agent 驱动 KiCad 的原理图与 PCB 工作流
-- 在提交制造前进行 ERC/DRC 验证与 DFM 检查
-- 通过受控编辑与 undo 备份机制进行带审计的项目修改
-- 本地或远程（Cloud 连接器）访问 KiCad 项目
+- 让 Claude Desktop/Cursor 等 MCP 客户端读取与修改 KiCad 工程
+- 打样前运行 ERC/DRC、DFM 检查并导出 BOM 与 Gerber
+- 通过 Cloud 远程在 Web/移动端 AI 中查看本地 KiCad 项目
 
 ## 场景标签
 
- · 领域:EDA/硬件设计自动化
+ · 领域:电子设计自动化/开发工具
 
 ## 证据(README 行号)
 
+> L5:  Drive KiCad schematic, PCB, DRC/ERC, DFM, and manufacturing review from any MCP-capable AI agent.
 > L36: KiCad MCP Pro is a Model Context Protocol server for KiCad EDA workflows. It exposes tools, resources, and prompts 
 > L38: The server now starts with the bounded `default` profile: 25 read-only review tools instead of the complete expert 
 
@@ -46,13 +46,13 @@
 ```mermaid
 xychart-beta
     title "oaslananka/kicad-mcp-pro 星数(近 25 点)"
-    x-axis ["2026-11-27", "2026-11-28", "2026-11-29", "2026-11-30", "2026-12-02", "2026-12-03", "2026-12-04", "2026-12-05", "2026-12-06", "2026-12-07", "2026-12-09", "2026-12-10", "2026-12-12", "2026-12-13", "2026-12-14", "2026-12-15", "2026-12-16", "2026-12-17", "2026-12-18", "2026-12-20", "2026-12-21", "2026-12-23", "2026-12-24", "2026-12-25", "2026-12-26"]
-    y-axis "stars" 234 --> 337
-    line [242, 245, 244, 250, 252, 255, 257, 262, 268, 274, 287, 292, 295, 296, 297, 299, 303, 304, 306, 307, 316, 319, 324, 327, 329]
+    x-axis ["2026-11-28", "2026-11-29", "2026-11-30", "2026-12-02", "2026-12-03", "2026-12-04", "2026-12-05", "2026-12-06", "2026-12-07", "2026-12-09", "2026-12-10", "2026-12-12", "2026-12-13", "2026-12-14", "2026-12-15", "2026-12-16", "2026-12-17", "2026-12-18", "2026-12-20", "2026-12-21", "2026-12-23", "2026-12-24", "2026-12-25", "2026-12-26", "2026-12-27"]
+    y-axis "stars" 236 --> 337
+    line [245, 244, 250, 252, 255, 257, 262, 268, 274, 287, 292, 295, 296, 297, 299, 303, 304, 306, 307, 316, 319, 324, 327, 329, 329]
 ```
 
-2026-11-27 242 → 2026-12-26 329（+87）
+2026-11-28 245 → 2026-12-27 329（+84）
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-26 · 置信度 high · 依据 README sha `f36329c1b08d` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-27 · 置信度 high · 依据 README sha `3a436d93595b` · [字段定义](../../DATASET.md)*

@@ -2,9 +2,9 @@
 
 ⭐ 181 · C++ · AGPL-3.0 · 推送 2026-12-26 · [GitHub](https://github.com/igrbible/Ruach_Studio) · [官网](https://ruachstudio.art) · 组织维护
 
-**本地运行的 AI 音乐生成工作站：作词作曲演唱渲染全流程**
+**本地运行的 AI 音乐生成工作台，覆盖作曲到 MV**
 
-围绕开源歌曲模型 YuE2（含自研 YuE2-RS-FTW-4.6B v2）构建的本地音乐生成套件，在自有 NVIDIA GPU 上运行。包含八个功能间：Musician 作曲演唱（先输出 ABC 乐谱可编辑）、Writer 歌词、Refiner 后期（30+ 节点与 DAW）、Artist 封面（Qwen-Image）、Videographer 音乐视频、Narrator 语音朗读、Librarian 作品管理、LoRA Trainer 自有歌曲训练。需自备 Linux 机器与 NVIDIA GPU（24 GB，小模型 16 GB），不支持免费云 GPU，安装占 30+ GB 磁盘，并在机器上编译 C++/CUDA 引擎。
+围绕 YuE2 开放歌曲模型构建的一体化音乐工作台，在本机 NVIDIA GPU 上运行：Writer 写词、Musician 先生成 ABC 乐谱再合成演唱（最长 8 分钟）、Refiner 提供 30+ 节点画布与内置 DAW、Artist 生成封面、Videographer 剪辑 MV（beta）、Narrator 十二语言朗读、Librarian 管理所有版本、Trainer 在本机做 LoRA 训练。安装占用 30–247 GB 磁盘，不支持 Colab 等免费云 GPU，页面可整页切换 13 种语言，并提供 OpenAPI 与 MCP 服务器。
 
 ## 筛选速览
 
@@ -20,40 +20,40 @@
 
 ## 能力要点
 
-- YuE2 模型本地生成完整歌曲，先写 ABC 乐谱再渲染，可在 piano roll 编辑
-- Refiner 含 30+ 后期节点与 DAW（EQ、压缩、自动化），可导出 REAPER 工程
-- Narrator 基于 Fish Audio Drama 3 十二语言朗读，支持声音克隆（需授权）
-- 提供 OpenAPI 3.1 API 与 MCP server，支持多 GPU 分工与 LoRA 训练
+- 先乐谱后演唱：ABC 乐谱可在 piano roll 中编辑，支持导入自有乐谱/MIDI 或续写
+- 八个功能室：作曲、写词、精修/DAW、封面、MV、朗读、素材库、LoRA 训练
+- 提供 OpenAPI 3.1 与 MCP 服务器，可接入 Claude Code/Claude Desktop
+- 所有生成数据保留在本机，页面不加载外部资源
 
 ## 适用场景
 
-- 在自己的 GPU 上从歌词与风格描述生成整首歌
-- 用 AI 生成乐谱后手动编辑旋律与和弦再渲染
-- 用自己的歌曲训练 LoRA 适配器补足模型不会演奏的乐器
-- 为歌曲生成封面图与节拍对齐的音乐视频
+- 在本机 GPU 上从歌词与风格描述生成完整歌曲
+- 对生成音乐做分轨、混音、响度归一等后期精修
+- 用自己的歌曲训练 LoRA 适配器
+- 从歌词生成封面与配套音乐视频
 
 ## 场景标签
 
-`图像生成` `微调` `视频生成` · 领域:内容生成
+`图像生成` `微调` · 领域:内容生成
 
 ## 证据(README 行号)
 
 > L3: **Ruach Studio — a free, open-source, local AI music generator (an open alternative to SUNO), powered by YuE2-RS-FTW
-> L17: **Songs from words, on your own machine.** A full studio around **YuE2**, the open song model: write the style and 
 > L13: > **⚠ Not on free cloud GPUs.** Ruach Studio does not run on Google Colab, Kaggle or any free notebook GPU, so don'
+> L22: > - **Eight rooms on one page**: the Musician makes the song, the Writer writes it, the Refiner finishes it, the Ar
 
 ## 星数曲线
 
 ```mermaid
 xychart-beta
-    title "igrbible/Ruach_Studio 星数(近 19 点)"
-    x-axis ["2026-12-05", "2026-12-06", "2026-12-07", "2026-12-09", "2026-12-10", "2026-12-12", "2026-12-13", "2026-12-14", "2026-12-15", "2026-12-16", "2026-12-17", "2026-12-18", "2026-12-19", "2026-12-21", "2026-12-22", "2026-12-23", "2026-12-24", "2026-12-25", "2026-12-26"]
-    y-axis "stars" 106 --> 185
-    line [112, 122, 125, 128, 135, 141, 144, 146, 149, 152, 155, 157, 158, 169, 173, 174, 175, 178, 179]
+    title "igrbible/Ruach_Studio 星数(近 20 点)"
+    x-axis ["2026-12-05", "2026-12-06", "2026-12-07", "2026-12-09", "2026-12-10", "2026-12-12", "2026-12-13", "2026-12-14", "2026-12-15", "2026-12-16", "2026-12-17", "2026-12-18", "2026-12-19", "2026-12-21", "2026-12-22", "2026-12-23", "2026-12-24", "2026-12-25", "2026-12-26", "2026-12-27"]
+    y-axis "stars" 106 --> 187
+    line [112, 122, 125, 128, 135, 141, 144, 146, 149, 152, 155, 157, 158, 169, 173, 174, 175, 178, 179, 181]
 ```
 
-2026-12-05 112 → 2026-12-26 179（+67）
+2026-12-05 112 → 2026-12-27 181（+69）
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-25 · 置信度 mid · 依据 README sha `7f83b365232c` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-27 · 置信度 mid · 依据 README sha `93297a703283` · [字段定义](../../DATASET.md)*

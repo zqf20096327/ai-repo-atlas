@@ -43,12 +43,12 @@ Python 包，用户传入数据与自然语言提示，内部调用 OpenAI GPT A
 ```mermaid
 xychart-beta
     title "notY0rick/matplotlib_ai 星数(近 2 点)"
-    x-axis ["2026-11-27", "2026-12-26"]
-    y-axis "stars" 29 --> 31
-    line [30, 30]
+    x-axis ["2026-11-28", "2026-12-27"]
+    y-axis "stars" 29 --> 32
+    line [30, 31]
 ```
 
-2026-11-27 30 → 2026-12-26 30（+0）
+2026-11-28 30 → 2026-12-27 31（+1）
 
 
 ---

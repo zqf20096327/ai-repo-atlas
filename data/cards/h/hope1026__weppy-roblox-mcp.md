@@ -2,9 +2,9 @@
 
 ⭐ 100 · PowerShell · NOASSERTION · 推送 2026-12-26 · [GitHub](https://github.com/hope1026/weppy-roblox-mcp) · [官网](https://weppyai.com) · 个人维护
 
-**把 AI 编码助手接入 Roblox Studio 的 MCP 服务器与插件**
+**Roblox Studio 的 MCP 服务器与插件：让 AI 代理直接操控 Studio**
 
-由 MCP Server 和 Roblox Studio 插件组成的工具包：MCP 服务器将 Claude Code、Codex、Gemini CLI、Antigravity 等 AI 客户端接入 Studio，AI 可直接创建和修改实例、脚本、属性、地形、光照、音频与动画；支持最多五个 Studio 窗口按 Studio ID 路由的多 Place 工作流、图片资产生成并通过 Roblox Open Cloud 上传应用、双向项目同步（含冲突审阅）。同步默认关闭，删除 Studio 实例需额外确认。依赖 Node.js 22+ 与 Roblox Studio，支持 Windows 10+/macOS 12+。
+由 MCP Server 与 Roblox Studio 插件两部分组成：MCP 服务器把外部 AI 代理接入 Studio，AI 可直接创建和修改实例、脚本、属性、地形、光照、资产、音频与动画，变更即时反映在 Studio 与仪表盘；支持最多五个 Studio 窗口按 Studio ID 路由的多 Place 协作、通过 Roblox Open Cloud 上传生成图像并应用到 Place、项目本地镜像与双向同步、自动化试玩测试。提供一条式安装脚本自动注册到支持的 AI 客户端，任意 MCP 兼容客户端也可手动配置。要求 Node.js 22+、Roblox Studio、Windows 10+ 或 macOS 12+；部分功能（Pro）为付费层级。
 
 ## 筛选速览
 
@@ -20,17 +20,17 @@
 
 ## 能力要点
 
-- AI 经 MCP 直接在 Studio 内操作脚本、实例、地形、光照、资产
-- 最多五个 Studio 窗口接入一个 MCP 服务器，按 Studio ID 路由
-- 资产生成后经 Roblox Open Cloud 上传并应用到 Studio 属性
-- 双向同步支持五种模式与冲突比对审阅
+- AI 通过 MCP 直接在 Studio 中创建/修改脚本、实例、地形、光照、资产
+- 最多五个 Studio 窗口按 Studio ID 路由的多 Place 协作
+- 生成图像经 Roblox Open Cloud 上传并应用到 Studio 属性
+- 项目本地镜像双向同步与仪表盘连接状态可视化
 
 ## 适用场景
 
-- 让 Claude Code 直接在 Roblox Studio 里搭场景写脚本
-- 一个需求同时更新大厅、商店等多个 Place
-- 生成图标/贴图并自动上传应用到 Studio
-- 本地代码与 Studio 工程做受审阅的双向同步
+- 用 Claude Code 或 Cursor 以自然语言在 Studio 中搭建地图与玩法
+- 多个 Place（大厅/商店/教程）一次性批量更新
+- 生成图标/贴图并直接上传应用到游戏内
+- 让 AI 读取完整项目上下文后再改动并人工审核
 
 ## 场景标签
 
@@ -40,20 +40,20 @@
 
 > L3: > **WEPPY Roblox AI Toolkit** is a Roblox Studio AI development product. It includes the **WEPPY MCP Server** for AI
 > L15: The **WEPPY MCP Server** connects AI agents to the **WEPPY Roblox Studio Plugin**. AI directly creates and modifies
-> L47: Automatic **WEPPY MCP Server** registration supports Claude Code, Claude Desktop, Grok Build (Cursor), Grok CLI, Co
+> L66: > Any MCP-compatible AI client works. The server command is `npx -y @weppy/roblox-mcp@latest`.
 
 ## 星数曲线
 
 ```mermaid
 xychart-beta
-    title "hope1026/weppy-roblox-mcp 星数(近 9 点)"
-    x-axis ["2026-11-27", "2026-12-03", "2026-12-05", "2026-12-09", "2026-12-10", "2026-12-13", "2026-12-24", "2026-12-25", "2026-12-26"]
+    title "hope1026/weppy-roblox-mcp 星数(近 10 点)"
+    x-axis ["2026-11-28", "2026-12-03", "2026-12-05", "2026-12-09", "2026-12-10", "2026-12-13", "2026-12-24", "2026-12-25", "2026-12-26", "2026-12-27"]
     y-axis "stars" 85 --> 101
-    line [86, 89, 90, 91, 95, 96, 98, 99, 100]
+    line [86, 89, 90, 91, 95, 96, 98, 99, 100, 100]
 ```
 
-2026-11-27 86 → 2026-12-26 100（+14）
+2026-11-28 86 → 2026-12-27 100（+14）
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-19 · 置信度 high · 依据 README sha `5e7ccd102235` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-27 · 置信度 high · 依据 README sha `79ba10c2b192` · [字段定义](../../DATASET.md)*

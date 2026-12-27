@@ -44,13 +44,13 @@
 
 ```mermaid
 xychart-beta
-    title "Albonire/notebooklm-watermark-remover 星数(近 3 点)"
-    x-axis ["2026-11-27", "2026-12-25", "2026-12-26"]
+    title "Albonire/notebooklm-watermark-remover 星数(近 4 点)"
+    x-axis ["2026-11-28", "2026-12-25", "2026-12-26", "2026-12-27"]
     y-axis "stars" 82 --> 86
-    line [83, 84, 85]
+    line [83, 84, 85, 85]
 ```
 
-2026-11-27 83 → 2026-12-26 85（+2）
+2026-11-28 83 → 2026-12-27 85（+2）
 
 
 ---

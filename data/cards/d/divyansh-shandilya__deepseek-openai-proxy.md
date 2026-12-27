@@ -44,13 +44,13 @@
 
 ```mermaid
 xychart-beta
-    title "divyansh-shandilya/deepseek-openai-proxy 星数(近 2 点)"
-    x-axis ["2026-11-27", "2026-12-26"]
+    title "divyansh-shandilya/deepseek-openai-proxy 星数(近 3 点)"
+    x-axis ["2026-11-28", "2026-12-26", "2026-12-27"]
     y-axis "stars" 15 --> 19
-    line [16, 18]
+    line [16, 18, 18]
 ```
 
-2026-11-27 16 → 2026-12-26 18（+2）
+2026-11-28 16 → 2026-12-27 18（+2）
 
 
 ---

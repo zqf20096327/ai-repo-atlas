@@ -2,9 +2,9 @@
 
 ⭐ 54 · TypeScript · NOASSERTION · 推送 2026-12-26 · [GitHub](https://github.com/Saluana/streamdown-vue) · 个人维护
 
-**Vue 3/Nuxt 3 的流式 Markdown 渲染组件，适配 LLM 逐 token 输出**
+**Vue 3/Nuxt 3 的流式 Markdown 渲染组件库**
 
-提供 `<StreamMarkdown>` 组件，将到达中的 Markdown 增量渲染（逐 token/逐 chunk），内置不完整 Markdown 修复（parseIncompleteMarkdown）与分块解析（parseBlocks），支持 GFM 表格、KaTeX 数学（按需加载）、Shiki 语法高亮、Mermaid 图、链接/图片 URL 白名单加固、组件覆盖层与 data-streamdown 样式钩子。面向 Vue 3 / Nuxt 3 开发者，配套 SSE 流式示例教程。需自行安装 peer 依赖 vue；KaTeX 不再捆绑，含数学内容时需 preloadMath() 预加载。
+提供 <StreamMarkdown> 组件与配套工具函数，在 Vue 3 与 Nuxt 3 中逐 token/逐块增量渲染 Markdown，并在流式过程中修复不完整标记（parseIncompleteMarkdown/parseBlocks）。功能覆盖 GFM 表格与任务列表、KaTeX 数学（按需加载）、Shiki 代码高亮（含复制/下载按钮与可扩展操作栏）、Mermaid 图表、URL 前缀白名单安全加固，以及组件覆盖层与 data-streamdown 数据属性便于样式定制与测试。支持 SSR 与快速水合，通过 npm/pnpm/yarn/bun 安装。
 
 ## 筛选速览
 
@@ -20,38 +20,39 @@
 
 ## 能力要点
 
-- 流式过程中的不完整 Markdown 修复，保持中间渲染稳定
-- GFM/KaTeX/Shiki/Mermaid 渲染支持，KaTeX 按需加载
-- 链接与图片 URL 的 allow-list 安全加固（拦截 javascript: 等）
-- data-streamdown 属性标记与组件覆盖层，便于定制样式与测试
+- 流式渲染中增量修复不完整 Markdown，避免闪烁与高亮丢失
+- KaTeX 按需加载，无数学内容不下载约 250 KB JS
+- 基于 allow-list 的链接/图片 URL 加固（拦截 javascript: 等）
+- 组件覆盖层与 data-streamdown 属性支持样式定制与测试
 
 ## 适用场景
 
-- 为 AI 聊天界面渲染逐 token 到达的 LLM Markdown 回复
-- SSE 流式接口输出的实时 Markdown 展示
-- 需要数学公式、代码高亮、Mermaid 图的流式内容页面
+- AI 聊天应用中逐 token 流式渲染 LLM 回复
+- Nuxt SSR 页面中渲染含数学公式与代码块的 Markdown
+- 需要自定义代码块按钮或标签渲染的 Markdown 界面
 
 ## 场景标签
 
- · 领域:前端组件/AI 应用 UI
+`聊天机器人` · 领域:对话与助手
 
 ## 证据(README 行号)
 
 > L3: `streamdown-vue` brings Streamdown-style streaming Markdown to Vue 3 & Nuxt 3. It ships a `<StreamMarkdown>` compone
 > L178: ## 5. Deep Dive Tutorial – Live Streaming (AI / SSE)
+> L213: Why repair first? Without repair, a trailing `**` or lone ``` will invalidate the final tree and cause flicker or 
 
 ## 星数曲线
 
 ```mermaid
 xychart-beta
     title "Saluana/streamdown-vue 星数(近 2 点)"
-    x-axis ["2026-11-27", "2026-12-26"]
-    y-axis "stars" 52 --> 54
-    line [53, 53]
+    x-axis ["2026-11-28", "2026-12-27"]
+    y-axis "stars" 52 --> 55
+    line [53, 54]
 ```
 
-2026-11-27 53 → 2026-12-26 53（+0）
+2026-11-28 53 → 2026-12-27 54（+1）
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-11-30 · 置信度 mid · 依据 README sha `08a33532ff24` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-27 · 置信度 high · 依据 README sha `d3b25d581ec0` · [字段定义](../../DATASET.md)*

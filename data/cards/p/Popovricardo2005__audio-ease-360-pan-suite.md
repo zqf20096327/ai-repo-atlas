@@ -43,13 +43,13 @@
 
 ```mermaid
 xychart-beta
-    title "Popovricardo2005/audio-ease-360-pan-suite 星数(近 3 点)"
-    x-axis ["2026-12-24", "2026-12-25", "2026-12-26"]
-    y-axis "stars" 28 --> 280
-    line [49, 176, 259]
+    title "Popovricardo2005/audio-ease-360-pan-suite 星数(近 4 点)"
+    x-axis ["2026-12-24", "2026-12-25", "2026-12-26", "2026-12-27"]
+    y-axis "stars" 17 --> 402
+    line [49, 176, 259, 370]
 ```
 
-2026-12-24 49 → 2026-12-26 259（+210）
+2026-12-24 49 → 2026-12-27 370（+321）
 
 
 ---

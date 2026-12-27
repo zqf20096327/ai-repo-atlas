@@ -41,6 +41,18 @@
 > L7: 128 AI topics, from tokens to agents to GPUs. One page and one picture each, in plain English.
 > L39:  Part 1: LLM Basics. The words you need before anything else.
 
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "ashishpatel26/agentic-ai-visual-guide 星数(近 2 点)"
+    x-axis ["2026-12-26", "2026-12-27"]
+    y-axis "stars" 7 --> 10
+    line [8, 9]
+```
+
+2026-12-26 8 → 2026-12-27 9（+1）
+
 
 ---
 *卡片 v1 · prompt 1.4 · 生成 2026-12-26 · 置信度 high · 依据 README sha `e051ffcf3842` · [字段定义](../../DATASET.md)*

@@ -46,12 +46,12 @@ DeepSpot2Cell 是一个基于 PyTorch 的深度学习模型实现，以斑点级
 ```mermaid
 xychart-beta
     title "ratschlab/DeepSpot2Cell 星数(近 2 点)"
-    x-axis ["2026-11-27", "2026-12-26"]
+    x-axis ["2026-11-28", "2026-12-27"]
     y-axis "stars" 22 --> 24
     line [23, 23]
 ```
 
-2026-11-27 23 → 2026-12-26 23（+0）
+2026-11-28 23 → 2026-12-27 23（+0）
 
 
 ---

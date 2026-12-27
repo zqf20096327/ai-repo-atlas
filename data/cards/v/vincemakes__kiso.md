@@ -2,9 +2,9 @@
 
 ⭐ 100 · TypeScript · MIT · 推送 2026-12-26 · [GitHub](https://github.com/vincemakes/kiso) · [官网](https://kiso.work) · 个人维护 · 中文 README
 
-**给开发者的持久化 agent 框架：崩溃后可续跑的编码 agent**
+**持久化终端编码 agent 运行框架，崩溃可恢复**
 
-一个以 TypeScript 编写的持久化 agent harness：内核限制在 2,200 行，其上构建了终端与浏览器两端的编码 agent。会话以 JSONL 追加日志存储，进程崩溃或被 kill -9 后可用 kiso resume 从已提交前缀续跑，结果未知的副作用交由人工确认而非重放。支持多模型接入（含 ChatGPT 订阅登录与任意 OpenAI 兼容网关）、上下文压缩、项目记忆笔记、后台任务与四级审批模式，并提供 SDK 供自行构建 agent。仅支持 macOS 与 Linux，暂不支持 Windows。
+kiso 是一个用 TypeScript 编写的持久化 agent harness：内核限定在 2,200 行以内，其上构建了终端与浏览器两个编码 agent。核心机制为事件溯源式的持久会话存储（JSONL 日志），崩溃或 kill -9 后可从已提交前缀恢复，副作用结果未知的命令交由用户裁决而非静默重跑；支持四种审批模式、后台任务、上下文自动压缩、项目记忆笔记与 .mjs 扩展（内置 MCP、skills、subagents 等）。以 npm 全局包分发，支持 macOS 与 Linux，Windows 尚不支持。面向自行构建 agent 的开发者与在终端使用编码 agent 的用户。
 
 ## 筛选速览
 
@@ -20,16 +20,17 @@
 
 ## 能力要点
 
-- 会话持久化：崩溃/kill -9 后 kiso resume 从已提交前缀继续
-- 终端与浏览器共用同一 agent，会话可在两端移交
-- 接入 DeepSeek/Claude/GPT/ChatGPT 订阅或任意 OpenAI 兼容端点
-- 内核限制 2,200 行，53 条 ADR 记录设计决策，JSONL 日志可读
+- 事件溯源持久会话：崩溃或 kill -9 后 kiso resume 从已提交前缀恢复
+- 终端与浏览器（kiso web）同一 agent，会话可在两侧接续
+- 四种审批模式与 deny>allow>ask 规则链，内置破坏性命令拒绝
+- harness 以库形式提供：会话存储、agent 工厂与类型化事件流
 
 ## 适用场景
 
-- 终端里跑长任务编码 agent，崩溃后不丢进度
-- 在浏览器或手机上接管/继续终端里开的会话
-- 基于其 SDK 自行构建带持久会话的 agent
+- 长时间运行的编码任务在崩溃后从中断处继续
+- 在不同模型（DeepSeek/Claude/GPT/兼容端点）之间切换运行 agent
+- 通过浏览器或手机远程跟进本机 agent 的运行与审批
+- 基于 kiso-runtime 库自行构建带持久会话的 agent
 
 ## 场景标签
 
@@ -45,14 +46,14 @@
 
 ```mermaid
 xychart-beta
-    title "vincemakes/kiso 星数(近 3 点)"
-    x-axis ["2026-11-27", "2026-12-04", "2026-12-26"]
+    title "vincemakes/kiso 星数(近 4 点)"
+    x-axis ["2026-11-28", "2026-12-04", "2026-12-26", "2026-12-27"]
     y-axis "stars" 97 --> 101
-    line [98, 99, 100]
+    line [98, 99, 100, 100]
 ```
 
-2026-11-27 98 → 2026-12-26 100（+2）
+2026-11-28 98 → 2026-12-27 100（+2）
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-26 · 置信度 high · 依据 README sha `5bf5d3e7fc7b` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-27 · 置信度 high · 依据 README sha `0bf5d1c07355` · [字段定义](../../DATASET.md)*

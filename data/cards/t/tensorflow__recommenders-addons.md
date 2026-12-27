@@ -45,12 +45,12 @@ TensorFlow Recommenders Addons（TFRA）由 SIG Recommenders 维护，在 Tensor
 ```mermaid
 xychart-beta
     title "tensorflow/recommenders-addons 星数(近 2 点)"
-    x-axis ["2026-11-27", "2026-12-26"]
+    x-axis ["2026-11-28", "2026-12-27"]
     y-axis "stars" 634 --> 636
     line [635, 635]
 ```
 
-2026-11-27 635 → 2026-12-26 635（+0）
+2026-11-28 635 → 2026-12-27 635（+0）
 
 
 ---

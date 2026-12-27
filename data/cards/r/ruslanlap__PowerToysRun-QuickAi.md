@@ -44,13 +44,13 @@
 
 ```mermaid
 xychart-beta
-    title "ruslanlap/PowerToysRun-QuickAi 星数(近 3 点)"
-    x-axis ["2026-11-27", "2026-12-15", "2026-12-26"]
+    title "ruslanlap/PowerToysRun-QuickAi 星数(近 4 点)"
+    x-axis ["2026-11-28", "2026-12-15", "2026-12-26", "2026-12-27"]
     y-axis "stars" 19 --> 23
-    line [20, 21, 22]
+    line [20, 21, 22, 22]
 ```
 
-2026-11-27 20 → 2026-12-26 22（+2）
+2026-11-28 20 → 2026-12-27 22（+2）
 
 
 ---

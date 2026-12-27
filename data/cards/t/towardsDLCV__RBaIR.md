@@ -44,13 +44,13 @@ Pattern Recognition 论文的官方代码库，提出 RBaIR 图像修复网络�
 
 ```mermaid
 xychart-beta
-    title "towardsDLCV/RBaIR 星数(近 3 点)"
-    x-axis ["2026-11-27", "2026-11-28", "2026-12-26"]
-    y-axis "stars" 9 --> 12
-    line [10, 11, 11]
+    title "towardsDLCV/RBaIR 星数(近 2 点)"
+    x-axis ["2026-11-28", "2026-12-27"]
+    y-axis "stars" 10 --> 12
+    line [11, 11]
 ```
 
-2026-11-27 10 → 2026-12-26 11（+1）
+2026-11-28 11 → 2026-12-27 11（+0）
 
 
 ---

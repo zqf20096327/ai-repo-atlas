@@ -41,6 +41,18 @@
 > L7: Agent skills for building Roblox games with an AI agent, from RoDesigner: made and tested in Claude Code, and loadab
 > L13: 27 skills, MIT licensed. The command asks which skills and which agents; the other ways to install are below.
 
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "RoDesignerAI/roblox-skills 星数(近 2 点)"
+    x-axis ["2026-12-26", "2026-12-27"]
+    y-axis "stars" 43 --> 50
+    line [44, 49]
+```
+
+2026-12-26 44 → 2026-12-27 49（+5）
+
 
 ---
 *卡片 v1 · prompt 1.4 · 生成 2026-12-26 · 置信度 high · 依据 README sha `367b10a0ad74` · [字段定义](../../DATASET.md)*

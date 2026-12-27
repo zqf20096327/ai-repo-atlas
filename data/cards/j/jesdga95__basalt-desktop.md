@@ -45,13 +45,13 @@
 
 ```mermaid
 xychart-beta
-    title "jesdga95/basalt-desktop 星数(近 2 点)"
-    x-axis ["2026-12-25", "2026-12-26"]
-    y-axis "stars" 12 --> 27
-    line [13, 26]
+    title "jesdga95/basalt-desktop 星数(近 3 点)"
+    x-axis ["2026-12-25", "2026-12-26", "2026-12-27"]
+    y-axis "stars" 12 --> 29
+    line [13, 26, 28]
 ```
 
-2026-12-25 13 → 2026-12-26 26（+13）
+2026-12-25 13 → 2026-12-27 28（+15）
 
 
 ---

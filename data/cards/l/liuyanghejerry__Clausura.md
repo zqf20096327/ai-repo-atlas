@@ -2,9 +2,9 @@
 
 ⭐ 205 · Rust · MIT · 推送 2026-12-26 · [GitHub](https://github.com/liuyanghejerry/Clausura) · 个人维护 · 中文 README
 
-**给 CI/CD 流水线做确定性门禁的 agent CLI 工具**
+**面向 CI/CD 流水线的确定性 LLM agent 门禁 CLI**
 
-面向 CI/CD 流水线的 agent CLI：在代码库上运行有边界的 LLM agent 任务，抽取结构化 findings，再由确定性规则引擎评估并输出 0/1/2/3 退出码与 SARIF v2.1.0 报告。支持迭代数、超时、token 与美元成本预算等运行上限，未完成运行默认 fail-closed。可复用社区 Markdown skill 文件作评审提示词（渐进式披露加载），findings 可经 System One 决策模型或 LLM-as-a-Judge 二次核验。以 Rust 单静态二进制分发，无运行时依赖。
+Clausura 是为 CI/CD 流水线构建的 agent CLI 工具：在代码库上执行有界的 LLM agent 任务，抽取结构化 findings，按确定性门禁规则评估并输出 pass/fail 退出码，全程无人在环。运行受 max_iterations、token/token 成本预算等边界约束，不完整运行默认 fail-closed；输出 0/1/2/3 退出码与 SARIF v2.1.0，并保留 append-only 运行事件日志与 findings 台账。提供 skills 复用、MCP 工具、findings 验证（System One 模型或 LLM-as-a-Judge）与 USD 成本预算机制。以单一静态二进制发布，无运行时依赖。
 
 ## 筛选速览
 
@@ -20,17 +20,17 @@
 
 ## 能力要点
 
-- 确定性门禁：规则引擎决定 pass/fail，退出码 + SARIF v2.1.0 输出
-- 运行边界控制：max_iterations/timeout/token_budget/max_cost_usd，fail-closed 默认
-- 兼容 OpenAI-compatible、Anthropic 与自定义企业端点三类 LLM 供应商
-- 支持社区 Markdown skill 复用与 findings 二次核验（决策模型或 LLM-as-a-Judge）
+- 确定性门禁：LLM 找问题，规则引擎判定是否阻断流水线，退出码 0/1/2/3 + SARIF v2.1.0
+- 运行边界控制：max_iterations、timeout_secs、token_budget、max_cost_usd，不完整运行默认 fail-closed
+- findings 验证：System One 决策模型或 LLM-as-a-Judge，验证 fail-open 不会阻断 CI
+- skills 渐进披露加载与社区 SKILL.md 复用；单一静态二进制无运行时依赖
 
 ## 适用场景
 
-- 在 PR 合并前用 LLM 做代码评审并通过阈值控制流水线是否通过
-- 跨多个仓库强制执行团队编码约定
-- 扫描源码校验 i18n 词条覆盖情况
-- 按项目约定检查代码架构合规性
+- 在 PR 合并前用 LLM 代码审查结果做流水线门禁
+- 跨仓库一致性检查与架构规范校验
+- 按阈值智能判定：仅当 findings 超限才 fail 流水线
+- 扫描源码验证 i18n 词条覆盖
 
 ## 场景标签
 
@@ -40,20 +40,19 @@
 
 > L11: Clausura is a platform-agnostic agent CLI tool built for CI/CD pipelines. It runs bounded LLM agent tasks against y
 > L13: **Key philosophy: closed-loop execution with deterministic gating.** The LLM finds issues. The rule engine decides 
-> L82: ## Supported LLM Providers
 
 ## 星数曲线
 
 ```mermaid
 xychart-beta
     title "liuyanghejerry/Clausura 星数(近 2 点)"
-    x-axis ["2026-11-27", "2026-12-26"]
+    x-axis ["2026-11-28", "2026-12-27"]
     y-axis "stars" 204 --> 206
     line [205, 205]
 ```
 
-2026-11-27 205 → 2026-12-26 205（+0）
+2026-11-28 205 → 2026-12-27 205（+0）
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-18 · 置信度 high · 依据 README sha `9d6602e0ccd8` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-27 · 置信度 high · 依据 README sha `b1d670227e20` · [字段定义](../../DATASET.md)*

@@ -45,13 +45,13 @@ Mochy 是一个开源、可自托管的云原生 Agent Harness，核心由纯 Go
 
 ```mermaid
 xychart-beta
-    title "mochyai/mochy 星数(近 2 点)"
-    x-axis ["2026-12-25", "2026-12-26"]
+    title "mochyai/mochy 星数(近 3 点)"
+    x-axis ["2026-12-25", "2026-12-26", "2026-12-27"]
     y-axis "stars" 2 --> 12
-    line [3, 11]
+    line [3, 11, 11]
 ```
 
-2026-12-25 3 → 2026-12-26 11（+8）
+2026-12-25 3 → 2026-12-27 11（+8）
 
 
 ---

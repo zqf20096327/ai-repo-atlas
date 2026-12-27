@@ -45,13 +45,13 @@
 
 ```mermaid
 xychart-beta
-    title "nczz/pi-knowledge 星数(近 3 点)"
-    x-axis ["2026-11-27", "2026-11-28", "2026-12-26"]
-    y-axis "stars" 37 --> 40
-    line [39, 38, 38]
+    title "nczz/pi-knowledge 星数(近 2 点)"
+    x-axis ["2026-11-28", "2026-12-27"]
+    y-axis "stars" 37 --> 39
+    line [38, 38]
 ```
 
-2026-11-27 39 → 2026-12-26 38（-1）
+2026-11-28 38 → 2026-12-27 38（+0）
 
 
 ---

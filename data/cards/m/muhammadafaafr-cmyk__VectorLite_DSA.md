@@ -41,6 +41,18 @@
 > L5: **A local vector database engine built from first principles in Python — featuring a from-scratch HNSW graph, Okapi 
 > L27: - **Hybrid Search (BM25 + HNSW via RRF):** Combines semantic retrieval (`BAAI/bge-small-en-v1.5`, 384-D) with exact
 
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "muhammadafaafr-cmyk/VectorLite_DSA 星数(近 2 点)"
+    x-axis ["2026-12-26", "2026-12-27"]
+    y-axis "stars" 2 --> 4
+    line [3, 3]
+```
+
+2026-12-26 3 → 2026-12-27 3（+0）
+
 
 ---
 *卡片 v1 · prompt 1.4 · 生成 2026-12-26 · 置信度 high · 依据 README sha `4feb8972ffc9` · [字段定义](../../DATASET.md)*

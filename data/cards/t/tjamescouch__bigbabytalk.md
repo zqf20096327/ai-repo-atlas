@@ -40,6 +40,18 @@
 > L5: per character (single run). `bigbabytalk` asks how far that same idea goes: a
 > L8: Apple Silicon Metal and NVIDIA CUDA compute kernels by
 
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "tjamescouch/bigbabytalk 星数(近 2 点)"
+    x-axis ["2026-12-26", "2026-12-27"]
+    y-axis "stars" 2 --> 4
+    line [3, 3]
+```
+
+2026-12-26 3 → 2026-12-27 3（+0）
+
 
 ---
 *卡片 v1 · prompt 1.4 · 生成 2026-12-26 · 置信度 high · 依据 README sha `240c4e0b2bdb` · [字段定义](../../DATASET.md)*

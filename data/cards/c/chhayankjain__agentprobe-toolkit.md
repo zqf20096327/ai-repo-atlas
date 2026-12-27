@@ -44,13 +44,13 @@ AgentProbe 让开发者把自建的 agent 包裹起来，对其工具注入确�
 
 ```mermaid
 xychart-beta
-    title "chhayankjain/agentprobe-toolkit 星数(近 4 点)"
-    x-axis ["2026-12-21", "2026-12-23", "2026-12-25", "2026-12-26"]
-    y-axis "stars" 9 --> 17
-    line [10, 12, 14, 16]
+    title "chhayankjain/agentprobe-toolkit 星数(近 5 点)"
+    x-axis ["2026-12-21", "2026-12-23", "2026-12-25", "2026-12-26", "2026-12-27"]
+    y-axis "stars" 9 --> 19
+    line [10, 12, 14, 16, 18]
 ```
 
-2026-12-21 10 → 2026-12-26 16（+6）
+2026-12-21 10 → 2026-12-27 18（+8）
 
 
 ---

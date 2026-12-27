@@ -44,13 +44,13 @@
 
 ```mermaid
 xychart-beta
-    title "leverage-computer/zector 星数(近 2 点)"
-    x-axis ["2026-12-25", "2026-12-26"]
-    y-axis "stars" 11 --> 23
-    line [12, 22]
+    title "leverage-computer/zector 星数(近 3 点)"
+    x-axis ["2026-12-25", "2026-12-26", "2026-12-27"]
+    y-axis "stars" 11 --> 26
+    line [12, 22, 25]
 ```
 
-2026-12-25 12 → 2026-12-26 22（+10）
+2026-12-25 12 → 2026-12-27 25（+13）
 
 
 ---

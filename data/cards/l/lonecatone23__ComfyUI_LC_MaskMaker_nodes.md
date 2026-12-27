@@ -42,6 +42,18 @@ lonecatone23 发布的 ComfyUI 自定义节点包（v0.30.5，34 个 Python 节�
 > L8: - **Version:** 0.30.5 · **34 Python nodes**
 > L27: |**LC Remove Background ✂️**|Cut the subject out with a BiRefNet model. Outputs **cutout** (RGBA), **mask**, and **
 
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "lonecatone23/ComfyUI_LC_MaskMaker_nodes 星数(近 2 点)"
+    x-axis ["2026-12-26", "2026-12-27"]
+    y-axis "stars" 31 --> 33
+    line [32, 32]
+```
+
+2026-12-26 32 → 2026-12-27 32（+0）
+
 
 ---
 *卡片 v1 · prompt 1.4 · 生成 2026-12-26 · 置信度 high · 依据 README sha `ae59684333ff` · [字段定义](../../DATASET.md)*

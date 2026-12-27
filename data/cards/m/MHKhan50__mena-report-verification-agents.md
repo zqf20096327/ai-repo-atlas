@@ -41,6 +41,18 @@
 > L49: ## Real-data study: does similarity count a contradiction as corroboration?
 > L74: ## Real-data study: can a claim be judged without reading its source?
 
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "MHKhan50/mena-report-verification-agents 星数(近 2 点)"
+    x-axis ["2026-12-26", "2026-12-27"]
+    y-axis "stars" 5 --> 7
+    line [6, 6]
+```
+
+2026-12-26 6 → 2026-12-27 6（+0）
+
 
 ---
 *卡片 v1 · prompt 1.4 · 生成 2026-12-26 · 置信度 mid · 依据 README sha `d9fc424cb7b8` · [字段定义](../../DATASET.md)*

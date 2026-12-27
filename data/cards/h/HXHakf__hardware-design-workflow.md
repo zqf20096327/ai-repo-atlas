@@ -41,6 +41,18 @@
 > L20: 3. **做自己的板**　安装所需技能，在支持 Agent Skills 的助手里打开仓库，发出上面的需求，换成你的产品、供电条件和交付目标。整板与局部任务入口
 > L262: 先下载仓库并解压，或使用离线体验中的 Git 命令克隆。按 AGENTS.md 找到五个阶段，在本地宿主中注册各阶段含 `SKILL.md` 的完整目录。Codex 可使用 `~/.agents/skills/`。需求、选型和预
 
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "HXHakf/hardware-design-workflow 星数(近 2 点)"
+    x-axis ["2026-12-26", "2026-12-27"]
+    y-axis "stars" 2 --> 4
+    line [3, 3]
+```
+
+2026-12-26 3 → 2026-12-27 3（+0）
+
 
 ---
 *卡片 v1 · prompt 1.4 · 生成 2026-12-26 · 置信度 high · 依据 README sha `71c2166b1620` · [字段定义](../../DATASET.md)*

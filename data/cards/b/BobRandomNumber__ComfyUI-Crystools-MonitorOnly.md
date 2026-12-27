@@ -42,13 +42,13 @@ ComfyUI-Crystools 的轻量 fork，仅保留实时系统资源监控功能（CPU
 
 ```mermaid
 xychart-beta
-    title "BobRandomNumber/ComfyUI-Crystools-MonitorOnly 星数(近 2 点)"
-    x-axis ["2026-11-27", "2026-12-26"]
+    title "BobRandomNumber/ComfyUI-Crystools-MonitorOnly 星数(近 3 点)"
+    x-axis ["2026-11-28", "2026-12-26", "2026-12-27"]
     y-axis "stars" 26 --> 29
-    line [27, 28]
+    line [27, 28, 28]
 ```
 
-2026-11-27 27 → 2026-12-26 28（+1）
+2026-11-28 27 → 2026-12-27 28（+1）
 
 
 ---

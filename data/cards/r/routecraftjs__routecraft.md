@@ -45,12 +45,12 @@ Routecraft 以类型化 TypeScript 路由封装能力：从源经操作到目标
 ```mermaid
 xychart-beta
     title "routecraftjs/routecraft 星数(近 2 点)"
-    x-axis ["2026-11-27", "2026-12-26"]
+    x-axis ["2026-11-28", "2026-12-27"]
     y-axis "stars" 37 --> 39
     line [38, 38]
 ```
 
-2026-11-27 38 → 2026-12-26 38（+0）
+2026-11-28 38 → 2026-12-27 38（+0）
 
 
 ---

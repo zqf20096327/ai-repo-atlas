@@ -46,13 +46,13 @@ Scalecast 通过 Forecaster 与 MVForecaster 两个接口，将 scikit-learn、s
 
 ```mermaid
 xychart-beta
-    title "mikekeith52/scalecast 星数(近 4 点)"
-    x-axis ["2026-11-27", "2026-12-13", "2026-12-19", "2026-12-26"]
+    title "mikekeith52/scalecast 星数(近 5 点)"
+    x-axis ["2026-11-28", "2026-12-13", "2026-12-19", "2026-12-26", "2026-12-27"]
     y-axis "stars" 353 --> 358
-    line [354, 355, 356, 357]
+    line [354, 355, 356, 357, 357]
 ```
 
-2026-11-27 354 → 2026-12-26 357（+3）
+2026-11-28 354 → 2026-12-27 357（+3）
 
 
 ---

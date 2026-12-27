@@ -45,12 +45,12 @@ OpenCompass 体系下的科学能力评测框架：覆盖科学知识理解、�
 ```mermaid
 xychart-beta
     title "InternScience/SciEvalKit 星数(近 2 点)"
-    x-axis ["2026-11-27", "2026-12-26"]
-    y-axis "stars" 87 --> 89
-    line [88, 88]
+    x-axis ["2026-11-28", "2026-12-27"]
+    y-axis "stars" 87 --> 90
+    line [88, 89]
 ```
 
-2026-11-27 88 → 2026-12-26 88（+0）
+2026-11-28 88 → 2026-12-27 89（+1）
 
 
 ---

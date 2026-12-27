@@ -41,6 +41,18 @@
 > L51: - **ACP + Scoped MCP**: Drives `agy` over ACP and exposes tightly scoped local MCP tools for history, memory, sched
 > L66: - **Local-first storage & privacy**: Chat history, memories, and scheduled tasks live right in SQLite on your own L
 
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "Wings-030/WeChat-Agent-Daemon 星数(近 2 点)"
+    x-axis ["2026-12-26", "2026-12-27"]
+    y-axis "stars" 2 --> 4
+    line [3, 3]
+```
+
+2026-12-26 3 → 2026-12-27 3（+0）
+
 
 ---
 *卡片 v1 · prompt 1.4 · 生成 2026-12-26 · 置信度 high · 依据 README sha `347b94e5bb60` · [字段定义](../../DATASET.md)*

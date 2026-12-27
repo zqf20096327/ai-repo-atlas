@@ -40,6 +40,18 @@
 > L5: **Read English and Japanese PDFs in Vietnamese, side by side with the original.** The translation keeps the original
 > L29: The app is free. Translation runs on an AI service of your choice, so you need either an **API key** (billed by usa
 
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "nguyenhoanrv/twinlex-pdf 星数(近 2 点)"
+    x-axis ["2026-12-26", "2026-12-27"]
+    y-axis "stars" 4 --> 6
+    line [5, 5]
+```
+
+2026-12-26 5 → 2026-12-27 5（+0）
+
 
 ---
 *卡片 v1 · prompt 1.4 · 生成 2026-12-26 · 置信度 mid · 依据 README sha `d1646b84dc95` · [字段定义](../../DATASET.md)*

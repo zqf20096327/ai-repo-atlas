@@ -45,12 +45,12 @@ Microsoft 维护的 MCP（Model Context Protocol）安全实施指南仓库，�
 ```mermaid
 xychart-beta
     title "microsoft/mcp-azure-security-guide 星数(近 4 点)"
-    x-axis ["2026-11-27", "2026-12-09", "2026-12-15", "2026-12-26"]
+    x-axis ["2026-11-28", "2026-12-09", "2026-12-15", "2026-12-27"]
     y-axis "stars" 12 --> 16
     line [13, 14, 15, 15]
 ```
 
-2026-11-27 13 → 2026-12-26 15（+2）
+2026-11-28 13 → 2026-12-27 15（+2）
 
 
 ---

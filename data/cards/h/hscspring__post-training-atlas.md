@@ -45,13 +45,13 @@
 
 ```mermaid
 xychart-beta
-    title "hscspring/post-training-atlas 星数(近 4 点)"
-    x-axis ["2026-11-27", "2026-11-28", "2026-12-03", "2026-12-26"]
-    y-axis "stars" 78 --> 82
-    line [79, 80, 81, 81]
+    title "hscspring/post-training-atlas 星数(近 3 点)"
+    x-axis ["2026-11-28", "2026-12-03", "2026-12-27"]
+    y-axis "stars" 79 --> 82
+    line [80, 81, 81]
 ```
 
-2026-11-27 79 → 2026-12-26 81（+2）
+2026-11-28 80 → 2026-12-27 81（+1）
 
 
 ---

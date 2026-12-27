@@ -46,12 +46,12 @@ TypeScript 编写的 CLI 工具，连接 OpenCode TUI 的 web 服务器（端口
 ```mermaid
 xychart-beta
     title "DasDigitaleMomentum/opencode-agent-evaluator 星数(近 2 点)"
-    x-axis ["2026-11-27", "2026-12-26"]
+    x-axis ["2026-11-28", "2026-12-27"]
     y-axis "stars" 13 --> 15
     line [14, 14]
 ```
 
-2026-11-27 14 → 2026-12-26 14（+0）
+2026-11-28 14 → 2026-12-27 14（+0）
 
 
 ---

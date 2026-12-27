@@ -40,6 +40,18 @@ Automation in Construction 论文的官方实现仓库：基于 SENet 的 squeez
 > L5: This repository is an official implementation of our new paper Automated Classification of Piping Components from 3D
 > L7: In this study, we proposed **a novel local aggregation operator(LAO) based the squeeze-and-excite mechanism from the
 
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "PointCloudYC/se-pseudogrid 星数(近 2 点)"
+    x-axis ["2026-12-26", "2026-12-27"]
+    y-axis "stars" 9 --> 11
+    line [10, 10]
+```
+
+2026-12-26 10 → 2026-12-27 10（+0）
+
 
 ---
 *卡片 v1 · prompt 1.4 · 生成 2026-12-26 · 置信度 high · 依据 README sha `39b268fa27c2` · [字段定义](../../DATASET.md)*

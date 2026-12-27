@@ -45,12 +45,12 @@ Currents 平台的 MCP 服务器，把 Cursor、Claude Code 等 AI 编码客户�
 ```mermaid
 xychart-beta
     title "currents-dev/currents-mcp 星数(近 2 点)"
-    x-axis ["2026-11-27", "2026-12-26"]
+    x-axis ["2026-11-28", "2026-12-27"]
     y-axis "stars" 21 --> 23
     line [22, 22]
 ```
 
-2026-11-27 22 → 2026-12-26 22（+0）
+2026-11-28 22 → 2026-12-27 22（+0）
 
 
 ---

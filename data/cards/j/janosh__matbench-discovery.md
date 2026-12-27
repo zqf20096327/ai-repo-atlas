@@ -2,9 +2,9 @@
 
 ⭐ 272 · Python · MIT · 推送 2026-12-26 · [GitHub](https://github.com/janosh/matbench-discovery) · [官网](https://matbench-discovery.materialsproject.org) · 组织维护
 
-**给材料研究者按任务排名 ML 原子间势的基准排行榜**
+**ML 原子间势的交互式排行榜，助选材料模拟模型**
 
-Matbench Discovery 是一个交互式排行榜，对 ML 原子间势在晶体稳定性预测、几何优化、声子与热导率、分子动力学、双原子势能曲线等任务上排名，覆盖 GNN 势、GNN 单步预测器、贝叶斯优化器、随机森林等方法，并暴露精度、稳健性与计算成本的权衡。评测凸包由 DFT 参考能量构建而非模型预测。需要 Python 3.14+，通过 PyPI 安装，投稿新模型走分支专属 PR 流程，附论文引用信息。
+Matbench Discovery 是一个交互式排行榜，对 ML 原子间势在晶体稳定性预测、几何优化、声子与热导率、分子动力学及双原子势能曲线等任务上排名。覆盖图神经网络势、GNN 单次预测器、迭代贝叶斯优化器与浅层学习结构指纹等方法，展示精度、鲁棒性与计算成本的权衡。稳定性评估的凸包由 DFT 参考能量构建；新模型经分支特定 PR 流程提交，配有发表论文学术引用。
 
 ## 筛选速览
 
@@ -20,16 +20,16 @@ Matbench Discovery 是一个交互式排行榜，对 ML 原子间势在晶体稳
 
 ## 能力要点
 
-- 跨稳定性预测、几何优化、声子、分子动力学、双原子曲线五类任务排名 ML 势
-- 稳定性评测凸包由 DFT 参考能量构建
-- 覆盖 GNN 势、单步预测器、贝叶斯优化器、随机森林等方法
-- 提供投稿新模型的贡献指南与 checklist 机制
+- 跨晶体稳定性、几何优化、声子、分子动力学、双原子曲线的多任务基准
+- 交互式排行榜展示精度、鲁棒性与计算成本权衡
+- 凸包由 DFT 参考能量构建并在 README 中明确说明
+- 提供分支特定 PR 的模型提交流程与 GitHub discussion 支持
 
 ## 适用场景
 
-- 为静态与有限温材料模拟挑选合适的 ML 势模型
-- 投稿新模型参与基准排名
-- 了解晶体稳定性评测中凸包构建口径差异
+- 为静态或有限温材料模拟挑选合适的 ML 势模型
+- 提交新训练的原子间势参与基准排名
+- 解读材料稳定性预测指标时参考 DFT 基准的口径差异
 
 ## 场景标签
 
@@ -38,20 +38,20 @@ Matbench Discovery 是一个交互式排行榜，对 ML 原子间势在晶体稳
 ## 证据(README 行号)
 
 > L10: Matbench Discovery is an interactive leaderboard that ranks ML interatomic potentials across crystal stability pred
-> L12: The benchmark exposes accuracy, robustness, and computational-cost trade-offs across these tasks to help users choo
+> L18: > Riebesell, J., Goodall, R.E.A., Benner, P. et al. A framework to evaluate machine learning crystal stability pred
 
 ## 星数曲线
 
 ```mermaid
 xychart-beta
     title "janosh/matbench-discovery 星数(近 11 点)"
-    x-axis ["2026-11-27", "2026-11-28", "2026-11-29", "2026-12-05", "2026-12-09", "2026-12-12", "2026-12-16", "2026-12-21", "2026-12-23", "2026-12-24", "2026-12-26"]
-    y-axis "stars" 259 --> 273
-    line [260, 261, 262, 263, 264, 266, 268, 269, 270, 271, 272]
+    x-axis ["2026-11-28", "2026-11-29", "2026-12-05", "2026-12-09", "2026-12-12", "2026-12-16", "2026-12-21", "2026-12-23", "2026-12-24", "2026-12-26", "2026-12-27"]
+    y-axis "stars" 260 --> 273
+    line [261, 262, 263, 264, 266, 268, 269, 270, 271, 272, 272]
 ```
 
-2026-11-27 260 → 2026-12-26 272（+12）
+2026-11-28 261 → 2026-12-27 272（+11）
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-23 · 置信度 high · 依据 README sha `2949a9ee1442` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-27 · 置信度 high · 依据 README sha `b299b60d6b91` · [字段定义](../../DATASET.md)*

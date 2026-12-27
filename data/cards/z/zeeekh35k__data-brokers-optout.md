@@ -40,6 +40,18 @@
 > L13: Automate personal-data removal requests to data brokers
 > L18: - Runs locally — your personal data never leaves your machine
 
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "zeeekh35k/data-brokers-optout 星数(近 2 点)"
+    x-axis ["2026-12-26", "2026-12-27"]
+    y-axis "stars" 277 --> 281
+    line [280, 278]
+```
+
+2026-12-26 280 → 2026-12-27 278（-2）
+
 
 ---
 *卡片 v1 · prompt 1.4 · 生成 2026-12-26 · 置信度 low · 依据 README sha `f5b033daa797` · [字段定义](../../DATASET.md)*

@@ -2,9 +2,9 @@
 
 ⭐ 197 · Rust · MIT · 推送 2026-12-26 · [GitHub](https://github.com/mag123c/toktrack) · [官网](https://www.npmjs.com/package/toktrack) · 个人维护
 
-**AI 编程 CLI 的本地 token 用量与成本追踪仪表盘**
+**为 AI 编码 CLI 用户提供统一的 token 用量与成本追踪面板**
 
-用 Rust 编写的 CLI/TUI 工具：读取 Claude Code、Copilot CLI、Codex、Gemini CLI 等多个 AI 编程 CLI 的本地会话日志，建立持久化缓存以避免 CLI 30 天删除会话数据导致历史丢失；提供 5 个标签页的 TUI 仪表盘、daily/weekly/monthly/stats 命令、按项目拆分、SVG 报告和年度回顾视频导出。成本由 LiteLLM 价格表估算或直接读取日志自带价格，支持离线价目快照与自定义 pricing.toml。视频导出需 Node.js 18+，安装无需 Rust 工具链。
+用 Rust 编写的命令行工具，读取本地各 AI 编码 CLI 的会话日志（Claude Code、Copilot CLI、Codex CLI、Gemini CLI 等十种），解析 token 用量并按 LiteLLM 价格快照或来源自带价格计算美元成本。核心机制是持久化缓存：即使上游 CLI 删除超过 30 天的会话数据，历史仍保留，缓存查询约 0.04 秒。提供 TUI 面板（5 个标签页）、daily/weekly/monthly/stats 命令、SVG 报告、shell 提示符集成、SSH 远程 Codex 日志同步，以及生成本地年度回顾视频。成本为估算值，以美元显示，无货币设置。
 
 ## 筛选速览
 
@@ -20,39 +20,40 @@
 
 ## 能力要点
 
-- 持久缓存防止 CLI 30 天删除会话后历史丢失
-- 10 个 AI 编程 CLI 的用量汇总到一个仪表盘
-- simd-json + rayon 解析，缓存查询约 0.04 秒
-- 支持 SSH 远程 Codex 日志同步与自定义价格表
+- 持久化缓存：上游 CLI 删除 30 天会话数据后历史仍可查询
+- 一个面板汇总 10 种 AI 编码 CLI 的用量与成本
+- simd-json + rayon 并行解析，缓存查询约 0.04 秒
+- 支持 SSH 远程 Codex 日志同步与本地年度回顾视频生成
 
 ## 适用场景
 
-- 追踪我在多个 AI 编程 CLI 上的 token 花费
-- 保留超过 30 天的历史用量与成本记录
-- 按项目查看每天、每个模型的用量明细
+- 查看我在多个 AI 编码 CLI 上的总 token 花费
+- 保留被 Claude Code 清理的历史成本记录
+- 按项目统计各仓库的 AI 使用开销
+- 在 shell 提示符里显示当天 AI 支出
 
 ## 场景标签
 
- · 领域:开发者工具/LLM 用量与成本监控
+`LLM 可观测性` · 领域:评测与运维
 
 ## 证据(README 行号)
 
-> L13: Track usage across **all your AI coding CLIs** — Claude Code, GitHub Copilot CLI, Codex CLI, Gemini CLI, Qwen Code,
-> L59: - **Data Preservation** — Persistent cache keeps your cost history even after a CLI deletes its own session files
-> L203: |CLI|Status|Data Location|
+> L11: **The token & cost tracker that never loses your history.** Most tools re-read your CLI's session files on every ru
+> L60: - **Multi-CLI Support** — Claude Code, GitHub Copilot CLI, Codex CLI, Gemini CLI, Qwen Code, OpenCode, PI Agent, An
+> L63: - **CLI Commands** — `daily`, `weekly`, `monthly`, `stats` with JSON output support
 
 ## 星数曲线
 
 ```mermaid
 xychart-beta
     title "mag123c/toktrack 星数(近 5 点)"
-    x-axis ["2026-11-27", "2026-11-30", "2026-12-14", "2026-12-24", "2026-12-26"]
+    x-axis ["2026-11-28", "2026-11-30", "2026-12-14", "2026-12-24", "2026-12-27"]
     y-axis "stars" 194 --> 198
     line [196, 195, 196, 197, 197]
 ```
 
-2026-11-27 196 → 2026-12-26 197（+1）
+2026-11-28 196 → 2026-12-27 197（+1）
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-17 · 置信度 high · 依据 README sha `f7f46537ccab` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-27 · 置信度 high · 依据 README sha `cc187b12be13` · [字段定义](../../DATASET.md)*

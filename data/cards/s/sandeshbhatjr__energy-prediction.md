@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "sandeshbhatjr/energy-prediction 星数(近 2 点)"
-    x-axis ["2026-11-27", "2026-12-26"]
-    y-axis "stars" 39 --> 41
-    line [40, 40]
+    x-axis ["2026-11-28", "2026-12-27"]
+    y-axis "stars" 38 --> 41
+    line [40, 39]
 ```
 
-2026-11-27 40 → 2026-12-26 40（+0）
+2026-11-28 40 → 2026-12-27 39（-1）
 
 
 ---

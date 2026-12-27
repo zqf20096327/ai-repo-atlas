@@ -44,13 +44,13 @@ Hyrax 是一个可扩展的机器学习平台，用于处理天文学 ML 项目�
 
 ```mermaid
 xychart-beta
-    title "lincc-frameworks/hyrax 星数(近 2 点)"
-    x-axis ["2026-11-27", "2026-12-26"]
+    title "lincc-frameworks/hyrax 星数(近 3 点)"
+    x-axis ["2026-11-28", "2026-12-26", "2026-12-27"]
     y-axis "stars" 43 --> 46
-    line [44, 45]
+    line [44, 45, 45]
 ```
 
-2026-11-27 44 → 2026-12-26 45（+1）
+2026-11-28 44 → 2026-12-27 45（+1）
 
 
 ---

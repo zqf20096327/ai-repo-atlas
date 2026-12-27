@@ -41,6 +41,18 @@
 > L7: Not a chat app with a cloud API behind it. A local LLM — Qwen2.5 7B, Llama 3.1 8B,
 > L19: - **Drives any app you allow.** It reads the screen through Android's
 
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "dafarusd/Ultra-Agent-Release 星数(近 2 点)"
+    x-axis ["2026-12-26", "2026-12-27"]
+    y-axis "stars" 9 --> 11
+    line [10, 10]
+```
+
+2026-12-26 10 → 2026-12-27 10（+0）
+
 
 ---
 *卡片 v1 · prompt 1.4 · 生成 2026-12-26 · 置信度 high · 依据 README sha `fe022c1fd297` · [字段定义](../../DATASET.md)*

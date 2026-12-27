@@ -44,13 +44,13 @@ macOS 桌面应用，通过 Gemini Live 免费层驱动：用户说唤醒词后�
 
 ```mermaid
 xychart-beta
-    title "krishbuilds01/skyglide 星数(近 2 点)"
-    x-axis ["2026-12-25", "2026-12-26"]
-    y-axis "stars" 18 --> 28
-    line [19, 27]
+    title "krishbuilds01/skyglide 星数(近 3 点)"
+    x-axis ["2026-12-25", "2026-12-26", "2026-12-27"]
+    y-axis "stars" 18 --> 36
+    line [19, 27, 35]
 ```
 
-2026-12-25 19 → 2026-12-26 27（+8）
+2026-12-25 19 → 2026-12-27 35（+16）
 
 
 ---

@@ -45,13 +45,13 @@
 
 ```mermaid
 xychart-beta
-    title "Makdok/llama.cpp-inkling2-amd 星数(近 3 点)"
-    x-axis ["2026-11-27", "2026-12-16", "2026-12-26"]
+    title "Makdok/llama.cpp-inkling2-amd 星数(近 4 点)"
+    x-axis ["2026-11-28", "2026-12-16", "2026-12-26", "2026-12-27"]
     y-axis "stars" 6 --> 10
-    line [7, 8, 9]
+    line [7, 8, 9, 9]
 ```
 
-2026-11-27 7 → 2026-12-26 9（+2）
+2026-11-28 7 → 2026-12-27 9（+2）
 
 
 ---

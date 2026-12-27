@@ -45,13 +45,13 @@
 
 ```mermaid
 xychart-beta
-    title "GreenCoreFast/gpt-researcher 星数(近 3 点)"
-    x-axis ["2026-12-24", "2026-12-25", "2026-12-26"]
-    y-axis "stars" 28 --> 288
-    line [49, 190, 267]
+    title "GreenCoreFast/gpt-researcher 星数(近 4 点)"
+    x-axis ["2026-12-24", "2026-12-25", "2026-12-26", "2026-12-27"]
+    y-axis "stars" 16 --> 412
+    line [49, 190, 267, 379]
 ```
 
-2026-12-24 49 → 2026-12-26 267（+218）
+2026-12-24 49 → 2026-12-27 379（+330）
 
 
 ---

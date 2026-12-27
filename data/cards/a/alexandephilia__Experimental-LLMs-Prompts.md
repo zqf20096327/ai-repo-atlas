@@ -45,13 +45,13 @@
 
 ```mermaid
 xychart-beta
-    title "alexandephilia/Experimental-LLMs-Prompts 星数(近 2 点)"
-    x-axis ["2026-11-27", "2026-12-26"]
+    title "alexandephilia/Experimental-LLMs-Prompts 星数(近 3 点)"
+    x-axis ["2026-11-28", "2026-12-26", "2026-12-27"]
     y-axis "stars" 17 --> 20
-    line [19, 18]
+    line [19, 18, 18]
 ```
 
-2026-11-27 19 → 2026-12-26 18（-1）
+2026-11-28 19 → 2026-12-27 18（-1）
 
 
 ---

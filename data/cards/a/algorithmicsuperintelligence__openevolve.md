@@ -42,6 +42,18 @@ OpenEvolve 是 DeepMind AlphaEvolve 的开源实现：LLM 变异程序，配合 
 > L114: - **Quality-diversity evolution:** MAP-Elites keeps diverse programs across feature dimensions.
 > L116: - **LLM ensembles:** weighted combinations of models, from any OpenAI-compatible API or the Claude Code, GitHub Co
 
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "algorithmicsuperintelligence/openevolve 星数(近 2 点)"
+    x-axis ["2026-12-26", "2026-12-27"]
+    y-axis "stars" 8120 --> 8135
+    line [8121, 8134]
+```
+
+2026-12-26 8,121 → 2026-12-27 8,134（+13）
+
 
 ---
 *卡片 v1 · prompt 1.4 · 生成 2026-12-26 · 置信度 high · 依据 README sha `9ac9d144ec96` · [字段定义](../../DATASET.md)*

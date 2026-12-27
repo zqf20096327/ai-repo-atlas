@@ -42,6 +42,18 @@
 > L40: MCP 是 Muse Cockpit 最核心的自动化底座。通过将所有原生 Muse 桌面端实例抽象为**纯结构化 JSON 状态资源**与**39 个原子化控制工具**，任何支持 MCP 的本地 AI（如 Antigravity、
 > L49: ### 2. 毫秒级自动识别本机 17 款 AI 工具与无损一键接入
 
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "SFDW-Cloud/muse-cockpit 星数(近 2 点)"
+    x-axis ["2026-12-26", "2026-12-27"]
+    y-axis "stars" 2 --> 7
+    line [3, 6]
+```
+
+2026-12-26 3 → 2026-12-27 6（+3）
+
 
 ---
 *卡片 v1 · prompt 1.4 · 生成 2026-12-26 · 置信度 high · 依据 README sha `a418c567bff3` · [字段定义](../../DATASET.md)*

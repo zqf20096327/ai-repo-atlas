@@ -44,13 +44,13 @@
 
 ```mermaid
 xychart-beta
-    title "Gloriagroup/prometheus-prompts 星数(近 3 点)"
-    x-axis ["2026-12-24", "2026-12-25", "2026-12-26"]
-    y-axis "stars" 35 --> 290
-    line [56, 190, 269]
+    title "Gloriagroup/prometheus-prompts 星数(近 4 点)"
+    x-axis ["2026-12-24", "2026-12-25", "2026-12-26", "2026-12-27"]
+    y-axis "stars" 24 --> 412
+    line [56, 190, 269, 380]
 ```
 
-2026-12-24 56 → 2026-12-26 269（+213）
+2026-12-24 56 → 2026-12-27 380（+324）
 
 
 ---

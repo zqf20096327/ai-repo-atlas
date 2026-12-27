@@ -45,12 +45,12 @@ Quarkus 生态的 Dev Mode 专用扩展：为开发者提供 AI 辅助，包括�
 ```mermaid
 xychart-beta
     title "quarkiverse/quarkus-chappie 星数(近 2 点)"
-    x-axis ["2026-11-27", "2026-12-26"]
+    x-axis ["2026-11-28", "2026-12-27"]
     y-axis "stars" 15 --> 17
     line [16, 16]
 ```
 
-2026-11-27 16 → 2026-12-26 16（+0）
+2026-11-28 16 → 2026-12-27 16（+0）
 
 
 ---

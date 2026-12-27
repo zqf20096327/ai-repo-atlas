@@ -44,13 +44,13 @@ Xinference 是一个模型推理平台，通过统一 API 提供开源的语言�
 
 ```mermaid
 xychart-beta
-    title "OksanaSolutions35/xinference 星数(近 3 点)"
-    x-axis ["2026-12-24", "2026-12-25", "2026-12-26"]
-    y-axis "stars" 27 --> 286
-    line [48, 184, 265]
+    title "OksanaSolutions35/xinference 星数(近 4 点)"
+    x-axis ["2026-12-24", "2026-12-25", "2026-12-26", "2026-12-27"]
+    y-axis "stars" 16 --> 406
+    line [48, 184, 265, 374]
 ```
 
-2026-12-24 48 → 2026-12-26 265（+217）
+2026-12-24 48 → 2026-12-27 374（+326）
 
 
 ---

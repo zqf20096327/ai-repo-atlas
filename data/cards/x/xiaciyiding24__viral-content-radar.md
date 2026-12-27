@@ -41,6 +41,18 @@
 > L15: **1. 让 Agent 自己装（推荐）**：把本仓库链接发给支持 `SKILL.md` 的 Agent（Claude Code / Codex / WorkBuddy 等），直接说：
 > L44: **环境探测 → 扫描 → 去重聚类 → 打分 → 拆解爆点与受众 → 复刻出品（文案/视频/图片）→ 落盘 → 长期监控 → 发布效果回填**
 
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "xiaciyiding24/viral-content-radar 星数(近 2 点)"
+    x-axis ["2026-12-26", "2026-12-27"]
+    y-axis "stars" 2 --> 4
+    line [3, 3]
+```
+
+2026-12-26 3 → 2026-12-27 3（+0）
+
 
 ---
 *卡片 v1 · prompt 1.4 · 生成 2026-12-26 · 置信度 high · 依据 README sha `61fc4ea96d02` · [字段定义](../../DATASET.md)*

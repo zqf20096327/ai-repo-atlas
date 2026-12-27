@@ -2,9 +2,9 @@
 
 ⭐ 92 · Python · Apache-2.0 · 推送 2026-12-26 · [GitHub](https://github.com/dynatrace-oss/dynatrace-ai-agent-instrumentation-examples) · [官网](https://www.dynatrace.com/solutions/ai-observability/) · 组织维护
 
-**给 AI Agent 接入 Dynatrace 可观测性的示例集**
+**给 AI agent 开发者提供 Dynatrace 可观测性接入示例集**
 
-Dynatrace 官方维护的示例仓库，演示如何用 OpenTelemetry 对 AI Agent 工作负载做插桩，采集运行时行为、性能、token 消耗与成本数据。覆盖三类示例：各模型 SDK 的插桩演示、Agent 框架（LangGraph、CrewAI、LlamaIndex 等）的监控演示、以及零代码接入的 AI 编码 Agent（Claude Code、Cursor 等）可观测性指南。数据可经 OneAgent、OTel SDK 或 OTel Collector 上送，需 Dynatrace 租户查看。Python 示例用 uv+make 运行。
+Dynatrace 官方维护的示例仓库，演示如何为 AI agent 工作负载接入可观测性：监控 agent 执行、工具调用、token 消耗与成本，覆盖约 20 个模型 SDK 与 agent 框架的仪表化 demo，以及零代码采集 AI 编码 agent 内置 OTel 信号的指南。数据可经 OneAgent、OTel SDK 或 OTel Collector 上报。每个 demo 提供 make install/run/request 统一接口，使用 uv 管理依赖，需 Dynatrace 租户。
 
 ## 筛选速览
 
@@ -20,17 +20,17 @@ Dynatrace 官方维护的示例仓库，演示如何用 OpenTelemetry 对 AI Age
 
 ## 能力要点
 
-- 模型 SDK、Agent 框架、AI 编码 Agent 三类插桩示例
-- 支持 OneAgent、OTel SDK 与 OTel Collector 三条上送路径
-- 内置 LLM 评估：faithfulness、PII 泄露、偏见、上下文相关性
-- 编码 Agent 零代码变更采集 OTel 信号，按 user/session/organization 维度归因
+- 覆盖约 20 个模型 SDK 与 agent 框架的仪表化示例（Python/TypeScript）
+- AI 编码 agent（Claude Code、Cursor 等）零代码采集内置 OTel 信号
+- 内置 LLM 评估：faithfulness、PII 泄露、偏差、上下文相关性等指标
+- 遥测支持 OneAgent、OTel SDK 或 OTel Collector 三种上报路径
 
 ## 适用场景
 
-- 为自研 AI Agent 接入 Dynatrace 追踪与成本监控
-- 监控团队内 Claude Code、Copilot 等编码 Agent 的用量与工具调用
-- 对 Agent 回答批量做 faithfulness 与 PII 泄露评估
-- 排查分布式 Agent 工作流的瓶颈与依赖
+- 为自建的 agent 应用接入 Dynatrace 监控执行与成本
+- 团队级追踪 AI 编码 agent 的 token 花费与工具行为
+- 对 agent 回答批量做质量与安全评估
+- 排查多服务分布式 agent 工作流的故障根因
 
 ## 场景标签
 
@@ -40,20 +40,20 @@ Dynatrace 官方维护的示例仓库，演示如何用 OpenTelemetry 对 AI Age
 
 > L5: This project demonstrates how to instrument AI agents with Dynatrace to gain observability into Agentic AI workloads
 > L7: By integrating Dynatrace with AI agents, developers can monitor agent execution, understand tool interactions, trace
-> L41: ## Who This Repository Is For
+> L45: - Developers building AI-powered applications
 
 ## 星数曲线
 
 ```mermaid
 xychart-beta
     title "dynatrace-oss/dynatrace-ai-agent-instrumentation-examples 星数(近 2 点)"
-    x-axis ["2026-11-27", "2026-12-26"]
+    x-axis ["2026-11-28", "2026-12-27"]
     y-axis "stars" 91 --> 93
     line [92, 92]
 ```
 
-2026-11-27 92 → 2026-12-26 92（+0）
+2026-11-28 92 → 2026-12-27 92（+0）
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-26 · 置信度 high · 依据 README sha `bf43639d7db1` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-27 · 置信度 high · 依据 README sha `de6a07a64932` · [字段定义](../../DATASET.md)*

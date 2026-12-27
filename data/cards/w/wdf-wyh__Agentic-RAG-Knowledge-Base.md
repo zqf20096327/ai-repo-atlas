@@ -41,6 +41,18 @@
 > L21: 一个面向**本地部署 / 私有知识管理**的 Agentic RAG 系统：文档入库 → 混合检索 → 带来源问答 → Agent 工具调用 → 可选联网搜索。
 > L45: - **Agentic Workflow** — ReAct 推理循环：规划 → 工具调用 → 汇总
 
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "wdf-wyh/Agentic-RAG-Knowledge-Base 星数(近 2 点)"
+    x-axis ["2026-12-26", "2026-12-27"]
+    y-axis "stars" 9 --> 11
+    line [10, 10]
+```
+
+2026-12-26 10 → 2026-12-27 10（+0）
+
 
 ---
 *卡片 v1 · prompt 1.4 · 生成 2026-12-26 · 置信度 high · 依据 README sha `c37e23916481` · [字段定义](../../DATASET.md)*

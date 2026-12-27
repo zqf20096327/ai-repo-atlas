@@ -41,6 +41,18 @@
 > L38: 2. **Score Locally:** `LinUcbPolicy` computes UCB scores (`θᵀx + α·√max(0, xᵀA⁻¹x)`) using zero-allocation `Float64
 > L45: - **Discounted LinUCB (`LinUcbPolicy`):** Learns context-dependent preferences (e.g., morning coffee vs. evening of
 
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "abdallahyassein-dev/edgix 星数(近 2 点)"
+    x-axis ["2026-12-26", "2026-12-27"]
+    y-axis "stars" 4 --> 12
+    line [5, 11]
+```
+
+2026-12-26 5 → 2026-12-27 11（+6）
+
 
 ---
 *卡片 v1 · prompt 1.4 · 生成 2026-12-26 · 置信度 high · 依据 README sha `d07cd646a2bd` · [字段定义](../../DATASET.md)*

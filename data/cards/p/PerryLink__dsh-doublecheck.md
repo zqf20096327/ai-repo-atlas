@@ -1,10 +1,10 @@
 # PerryLink/dsh-doublecheck
 
-⭐ 63 · TypeScript · Apache-2.0 · 推送 2026-12-26 · [GitHub](https://github.com/PerryLink/dsh-doublecheck) · [官网](https://www.npmjs.com/package/dsh-doublecheck) · 组织维护 · 中文 README
+⭐ 63 · TypeScript · Apache-2.0 · 推送 2026-12-26 · [GitHub](https://github.com/PerryLink/dsh-doublecheck) · [官网](https://www.npmjs.com/package/dsh-doublecheck) · 个人维护 · 中文 README
 
-**DeepSeek Harness 交付质量门禁插件：先拷问需求再裁决交付**
+**给 DeepSeek Harness 加四阶段交付门禁的插件**
 
-由 grill 与 guard 两个插件行组成的 DeepSeek Harness 社区插件，将 grill→design→red→green→review→verify 六阶段工程纪律落成内置技能、模型工具与四阶段交付门禁。所有纪律事实从持久会话日志重放折叠，需求与测试证据阶段零模型调用，任一红灯即判返工，输出可贴入 PR 的 gate-report.md 与供 CI 消费的 JSON/SARIF。要求 DSH 0.3.x 与 Node 24.x，声明零外联。
+面向 DeepSeek Harness 的社区插件，由 grill 与 guard 两行组成，从持久会话日志重放折叠纪律证据，执行需求拷问、红/绿测试证据、实现一致性与评审结论四阶段门禁，输出 deliverable/rework 裁决。生成可贴入 PR 的 gate-report.md 与供 CI 消费的 JSON/SARIF 报告。零外联、声明只读评审沙箱；依赖 DSH >=0.3.0-rc.4 <0.5.0-0 与 Node 24.x，前两个阶段零模型调用。
 
 ## 筛选速览
 
@@ -20,16 +20,16 @@
 
 ## 能力要点
 
-- 四阶段交付门禁：需求询问、测试证据、实现一致性、评审结论
-- 需求与测试证据阶段零模型调用，全程从持久会话日志重放折叠
-- CI 无损输出：gate-report 转 JSON 或 SARIF 2.1.0，退出码区分可交付/返工/错误
-- 三档门禁强度 remind/warn/block 与可选分叉对抗式评审
+- 四阶段交付门禁输出 deliverable/rework 裁决，任一红灯即判 rework
+- 从持久会话日志重放折叠证据，恢复/分叉会话结果一致
+- CI 可消费的 gate-report.json 并可转 SARIF 2.1.0
+- 零外联、只读评审沙箱、落盘前密钥脱敏
 
 ## 适用场景
 
-- 在 AI 编码助手交付前强制核验需求与测试证据
-- 把交付裁决接入 CI 流水线与 GitHub Code Scanning
-- 团队会话恢复或分叉后获得一致的门禁结果
+- AI agent 交付前强制核验需求与测试证据
+- CI 流水线中以退出码和 SARIF 阻断返工
+- 重放历史会话日志生成审计安全的门禁报告
 
 ## 场景标签
 
@@ -46,13 +46,13 @@
 ```mermaid
 xychart-beta
     title "PerryLink/dsh-doublecheck 星数(近 3 点)"
-    x-axis ["2026-11-27", "2026-12-06", "2026-12-26"]
+    x-axis ["2026-11-28", "2026-12-06", "2026-12-27"]
     y-axis "stars" 61 --> 64
     line [62, 63, 63]
 ```
 
-2026-11-27 62 → 2026-12-26 63（+1）
+2026-11-28 62 → 2026-12-27 63（+1）
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-26 · 置信度 high · 依据 README sha `8bdebd261eb1` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-27 · 置信度 high · 依据 README sha `26097f49a4de` · [字段定义](../../DATASET.md)*

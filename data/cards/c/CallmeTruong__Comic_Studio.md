@@ -46,12 +46,12 @@ ComicStudio 将一个创意转化为可编辑的漫画页：agent 工作流依�
 ```mermaid
 xychart-beta
     title "CallmeTruong/Comic_Studio 星数(近 2 点)"
-    x-axis ["2026-11-27", "2026-12-26"]
+    x-axis ["2026-11-28", "2026-12-27"]
     y-axis "stars" 12 --> 14
     line [13, 13]
 ```
 
-2026-11-27 13 → 2026-12-26 13（+0）
+2026-11-28 13 → 2026-12-27 13（+0）
 
 
 ---

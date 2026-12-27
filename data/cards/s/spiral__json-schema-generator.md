@@ -45,12 +45,12 @@ Spiral 维护的 PHP Composer 包：通过 Generator::generate 读取 DTO 类（
 ```mermaid
 xychart-beta
     title "spiral/json-schema-generator 星数(近 2 点)"
-    x-axis ["2026-11-27", "2026-12-26"]
+    x-axis ["2026-11-28", "2026-12-27"]
     y-axis "stars" 114 --> 116
     line [115, 115]
 ```
 
-2026-11-27 115 → 2026-12-26 115（+0）
+2026-11-28 115 → 2026-12-27 115（+0）
 
 
 ---

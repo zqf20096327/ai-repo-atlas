@@ -2,15 +2,15 @@
 
 ⭐ 91 · Python · NOASSERTION · 推送 2026-12-26 · [GitHub](https://github.com/kaya70875/ytfetcher) · [官网](https://kaya70875.github.io/ytfetcher/) · 个人维护
 
-**批量抓取 YouTube 字幕、评论与元数据并导出结构化数据集的 Python 工具**
+**批量抓取 YouTube 字幕、元数据与评论，供 NLP/ML 工作流使用**
 
-面向 NLP/ML/RAG 工作流的数据获取库：从频道、播放列表、视频 ID 或搜索词批量抓取字幕、评论与元数据（标题、描述、缩略图、发布日期），支持并发抓取、元数据前置过滤（时长/播放量/标题）、SQLite 转录缓存、代理配置与失败重试，结果可导出为 CSV/TXT/JSON，并可将转录片段拼接为行式结构以配合 Pandas、HuggingFace datasets、Parquet 使用。以 PyPI 包安装，同时提供 CLI 命令。
+提供 CLI 与 Python API 两种方式，从频道、播放列表、搜索结果或指定视频 ID 批量读取字幕（含时间戳）、视频元数据与评论，导出为 JSON、CSV 或 TXT。支持按标题、时长、观看数预过滤，按偏好顺序选取字幕语言、仅取人工字幕，并发请求、SQLite 缓存复用结果，失败字幕结构化记录并对瞬时失败自动重试一次。需 Python 3.11–3.13，经 pip 安装。
 
 ## 筛选速览
 
 | 维度 | 判定 | 备注 |
 |---|---|---|
-| AI 角色 | `ai-ecosystem` | LLM/agent 周边工具 |
+| AI 角色 | `ai-enhanced` | 去掉 AI 部分产品仍成立 |
 | 许可风险 | `permissive` | NOASSERTION |
 | 部署形态 | `self-host` | docker 或自建部署 |
 | 模型依赖 | — | README 未给出锁定关系 |
@@ -20,16 +20,17 @@
 
 ## 能力要点
 
-- 四种抓取入口：频道、播放列表、视频 ID 列表、搜索词
-- 并发抓取与 SQLite 转录缓存（默认开启，支持 TTL 与清理）
-- 抓取前按时长/播放量/标题过滤视频元数据
-- 结果导出 CSV/TXT/JSON，并可转为行式结构对接 Pandas/HuggingFace datasets
+- 四种抓取入口：频道（含 videos/shorts/streams 标签页）、播放列表、搜索、视频 ID 列表
+- 并发字幕请求（默认 20）与 SQLite 缓存（可设 TTL）
+- 导出前按时长/观看数/标题过滤，支持语言偏好回退与人工字幕筛选
+- 辅助工具可将结果转换为适配 Pandas、HuggingFace datasets 的行式结构
 
 ## 适用场景
 
-- 为 NLP/ML 训练或 RAG 语料库批量构建 YouTube 字幕数据集
-- 按搜索词或播放列表定向收集视频转录与评论
-- 抓取后按元数据条件过滤，减少处理量
+- 为 NLP 训练批量收集带时间戳的视频字幕数据集
+- 为 RAG 流水线抓取频道内容作为知识来源
+- 分析 YouTube 视频的评论数据
+- 对既有视频 ID 清单批量补齐元数据与字幕
 
 ## 场景标签
 
@@ -37,21 +38,21 @@
 
 ## 证据(README 行号)
 
-> L8: > ⚡ Build structured YouTube datasets for NLP, ML, sentiment analysis & RAG in minutes.
-> L227: If you want a flat, row-based structure for ML workflows (Pandas, HuggingFace datasets, JSON/Parquet), you can use
+> L8: Fetch **YouTube transcripts, video metadata, and comments** in bulk from the command line or Python. Export channels
+> L231: If you want a flat, row-based structure for ML workflows (Pandas, HuggingFace datasets, JSON/Parquet), you can use
 
 ## 星数曲线
 
 ```mermaid
 xychart-beta
     title "kaya70875/ytfetcher 星数(近 2 点)"
-    x-axis ["2026-11-27", "2026-12-26"]
+    x-axis ["2026-11-28", "2026-12-27"]
     y-axis "stars" 90 --> 92
     line [91, 91]
 ```
 
-2026-11-27 91 → 2026-12-26 91（+0）
+2026-11-28 91 → 2026-12-27 91（+0）
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-10-23 · 置信度 high · 依据 README sha `aa0899b50291` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-27 · 置信度 mid · 依据 README sha `4dd8b1b786ea` · [字段定义](../../DATASET.md)*

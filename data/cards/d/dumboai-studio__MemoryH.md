@@ -40,6 +40,18 @@
 > L23: **MemoryH** unifies MVCC-versioned storage, hybrid retrieval, temporal reasoning, and an MCP server into a **single
 > L44: |**1. Server / MCP** (`memoryh-mcp` / `memoryh-server`)|Claude Code, Cursor, Windsurf, Codex, or multi-agent shared
 
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "dumboai-studio/MemoryH 星数(近 2 点)"
+    x-axis ["2026-12-26", "2026-12-27"]
+    y-axis "stars" 10 --> 12
+    line [11, 11]
+```
+
+2026-12-26 11 → 2026-12-27 11（+0）
+
 
 ---
 *卡片 v1 · prompt 1.4 · 生成 2026-12-26 · 置信度 high · 依据 README sha `0e4dcee1af17` · [字段定义](../../DATASET.md)*

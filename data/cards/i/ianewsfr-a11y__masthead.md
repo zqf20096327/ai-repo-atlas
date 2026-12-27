@@ -42,6 +42,18 @@
 > L21: - **Domain editor.** Create a domain or change one in the same screen: subject and AI, sources (paste, test, add), 
 > L99: Horizon is a dependency, pinned to one commit. MastHead calls the pipeline service Horizon ships for assistants (`s
 
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "ianewsfr-a11y/masthead 星数(近 2 点)"
+    x-axis ["2026-12-26", "2026-12-27"]
+    y-axis "stars" 2 --> 5
+    line [3, 4]
+```
+
+2026-12-26 3 → 2026-12-27 4（+1）
+
 
 ---
 *卡片 v1 · prompt 1.4 · 生成 2026-12-26 · 置信度 mid · 依据 README sha `71a336d3fc92` · [字段定义](../../DATASET.md)*

@@ -46,13 +46,13 @@
 
 ```mermaid
 xychart-beta
-    title "PratikWani8/MarineGuard 星数(近 2 点)"
-    x-axis ["2026-12-24", "2026-12-26"]
+    title "PratikWani8/MarineGuard 星数(近 3 点)"
+    x-axis ["2026-12-24", "2026-12-26", "2026-12-27"]
     y-axis "stars" 16 --> 19
-    line [18, 17]
+    line [18, 17, 17]
 ```
 
-2026-12-24 18 → 2026-12-26 17（-1）
+2026-12-24 18 → 2026-12-27 17（-1）
 
 
 ---

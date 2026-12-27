@@ -45,13 +45,13 @@ OpenUI Lang 语言（模型用来描述用户界面的紧凑语言）的 Rust �
 
 ```mermaid
 xychart-beta
-    title "wenod/openui-lang 星数(近 2 点)"
-    x-axis ["2026-12-14", "2026-12-26"]
+    title "wenod/openui-lang 星数(近 3 点)"
+    x-axis ["2026-12-14", "2026-12-26", "2026-12-27"]
     y-axis "stars" 6 --> 9
-    line [7, 8]
+    line [7, 8, 8]
 ```
 
-2026-12-14 7 → 2026-12-26 8（+1）
+2026-12-14 7 → 2026-12-27 8（+1）
 
 
 ---

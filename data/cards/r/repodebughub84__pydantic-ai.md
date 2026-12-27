@@ -44,13 +44,13 @@ Pydantic AI 是一个 Python agent 框架，用于构建由 LLM 驱动的应用�
 
 ```mermaid
 xychart-beta
-    title "repodebughub84/pydantic-ai 星数(近 3 点)"
-    x-axis ["2026-12-24", "2026-12-25", "2026-12-26"]
-    y-axis "stars" 28 --> 284
-    line [49, 184, 263]
+    title "repodebughub84/pydantic-ai 星数(近 4 点)"
+    x-axis ["2026-12-24", "2026-12-25", "2026-12-26", "2026-12-27"]
+    y-axis "stars" 17 --> 405
+    line [49, 184, 263, 373]
 ```
 
-2026-12-24 49 → 2026-12-26 263（+214）
+2026-12-24 49 → 2026-12-27 373（+324）
 
 
 ---

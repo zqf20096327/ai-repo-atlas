@@ -41,6 +41,18 @@
 > L3: **Production Python runtime for LLM agents — hard USD/token budgets with zero-infra SQLite pause/resume, cache-aware
 > L31: Arcana treats the runtime like an **Agent OS**: **the LLM owns strategy** (direct answer when one call suffices, mu
 
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "tyxben/arcana 星数(近 2 点)"
+    x-axis ["2026-12-26", "2026-12-27"]
+    y-axis "stars" 231 --> 234
+    line [232, 233]
+```
+
+2026-12-26 232 → 2026-12-27 233（+1）
+
 
 ---
 *卡片 v1 · prompt 1.4 · 生成 2026-12-26 · 置信度 high · 依据 README sha `67616396f387` · [字段定义](../../DATASET.md)*

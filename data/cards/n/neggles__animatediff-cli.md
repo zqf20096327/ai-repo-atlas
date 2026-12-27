@@ -44,13 +44,13 @@
 
 ```mermaid
 xychart-beta
-    title "neggles/animatediff-cli 星数(近 2 点)"
-    x-axis ["2026-11-27", "2026-12-26"]
+    title "neggles/animatediff-cli 星数(近 3 点)"
+    x-axis ["2026-11-28", "2026-12-26", "2026-12-27"]
     y-axis "stars" 271 --> 274
-    line [272, 273]
+    line [272, 273, 273]
 ```
 
-2026-11-27 272 → 2026-12-26 273（+1）
+2026-11-28 272 → 2026-12-27 273（+1）
 
 
 ---

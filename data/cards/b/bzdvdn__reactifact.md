@@ -2,9 +2,9 @@
 
 ⭐ 82 · Python · MIT · 推送 2026-12-26 · [GitHub](https://github.com/bzdvdn/reactifact) · [官网](https://bzdvdn.github.io/reactifact/) · 个人维护
 
-**面向开发者的类型化 Flow 图 Python agent 运行时，内置可审计与确定性重放**
+**Python 类型化 Flow 图运行时：构建可审计、可重放的 agent**
 
-Reactifact 是用于构建可审计 Python agent 的运行时库：以类型化节点、类型化工件与生命周期端口声明 Flow 图，由工件状态推导执行顺序，内置契约校验、阶段编排、HITL 可恢复审批、ScenarioLab 场景测试、数据集评测、追踪与确定性重放。每次运行生成 context_hash 与溯源链接，答案引用来源且数值由 Python 计算而非模型给出。以 PyPI 包分发，核心仅三个依赖，可离线运行、无需 API key。面向需要可追溯、可测试 agent 流程的 Python 开发者。
+Reactifact 是一个 Python 库，提供类型化、响应式的 agent 图运行时：节点以类型化输入/返回声明，运行时根据 artifact 状态派生执行顺序，支持 stages、生命周期端口、版本化 artifact 与溯源。内置 contracts、ScenarioLab 场景测试、数据集评测、traces 与确定性重放，HITL 以 PendingQuestion 可恢复状态实现，LLM 仅负责措辞、数值由 Python 计算。核心仅 3 个依赖，离线运行无需 API key；同一管道可作为库、CLI、HTTP 服务、daemon 或 MCP 工具运行。
 
 ## 筛选速览
 
@@ -20,40 +20,40 @@ Reactifact 是用于构建可审计 Python agent 的运行时库：以类型化�
 
 ## 能力要点
 
-- 类型化 Flow 图与生命周期端口，执行顺序由工件状态推导
-- 版本化工件与溯源（provenance）链接，支持确定性重放与 context_hash 校验
-- 契约、场景测试、数据集评测、追踪与 CI 门禁内置于同一运行时
-- 同一 pipeline 以库、CLI、HTTP 服务、daemon 或 MCP 工具形式运行
+- 类型化 Flow 图：运行时从 artifact 状态派发执行，无需手写边或共享 state dict
+- 每个派生 artifact 链接输入，答案携带 context hash，支持确定性重放
+- contracts、场景测试、数据集评测、traces 与 CI 门禁内建于同一运行时
+- 一条管道多形态运行：CLI / HTTP(SSE) / daemon / MCP 适配器
 
 ## 适用场景
 
-- 构建需要答案可溯源、运行可重放的知识助手
-- 多步骤 agent 流程的契约校验与 CI 评测门禁
-- 以 MCP 工具或 HTTP 服务形式暴露 agent 流程
-- 带审批环节（HITL）的支持型 agent，如下单退款审批
+- 构建需要溯源与审计的 Python agent 应用
+- 在 CI 中以 contracts/scenarios/evals 门禁 agent 质量
+- 本地离线开发与测试 LLM agent（FakeLLM/ReplayLLM 无需密钥）
+- 将同一管道以 MCP 工具或 HTTP 服务对外提供
 
 ## 场景标签
 
-`Agent 框架` `模型评测` `LLM 可观测性` · 领域:Agent 开发
+`Agent 框架` · 领域:Agent 开发
 
 ## 证据(README 行号)
 
 > L9: Reactifact is a Python runtime for **typed, reactive agent graphs**. A `Flow`
-> L104: The same typed pipeline runs as a library, CLI, HTTP service, daemon or MCP
 > L28: > **Is:** a Python library (3 core deps) · single-process · typed, versioned artifacts with provenance · determinis
+> L104: The same typed pipeline runs as a library, CLI, HTTP service, daemon or MCP
 
 ## 星数曲线
 
 ```mermaid
 xychart-beta
     title "bzdvdn/reactifact 星数(近 7 点)"
-    x-axis ["2026-12-05", "2026-12-07", "2026-12-13", "2026-12-18", "2026-12-19", "2026-12-22", "2026-12-26"]
+    x-axis ["2026-12-05", "2026-12-07", "2026-12-13", "2026-12-18", "2026-12-19", "2026-12-22", "2026-12-27"]
     y-axis "stars" 52 --> 84
     line [55, 54, 68, 69, 70, 82, 82]
 ```
 
-2026-12-05 55 → 2026-12-26 82（+27）
+2026-12-05 55 → 2026-12-27 82（+27）
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-22 · 置信度 mid · 依据 README sha `877bd73913c5` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-27 · 置信度 mid · 依据 README sha `7b5d7d1a3e87` · [字段定义](../../DATASET.md)*

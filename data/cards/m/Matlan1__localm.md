@@ -41,6 +41,18 @@ LocaLM 是在用户自己的电脑上下载并运行 AI 模型的程序，提供
 > L11: programs can use the models through an OpenAI, Anthropic or Ollama compatible API, or through MCP.
 > L55: - **Server** with an OpenAI, Anthropic and Ollama compatible API.
 
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "Matlan1/localm 星数(近 2 点)"
+    x-axis ["2026-12-26", "2026-12-27"]
+    y-axis "stars" 9 --> 11
+    line [10, 10]
+```
+
+2026-12-26 10 → 2026-12-27 10（+0）
+
 
 ---
 *卡片 v1 · prompt 1.4 · 生成 2026-12-26 · 置信度 high · 依据 README sha `0906c4b2cee4` · [字段定义](../../DATASET.md)*

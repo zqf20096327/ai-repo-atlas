@@ -41,6 +41,18 @@ DSH（DeepSeek Harness）宿主的插件包，将中枢任务调度（SQLite 任
 > L45: - **开箱即用，单库单包**：安装单个插件即可同时获得脑图工作台、JARVIS 3D 控制台、任务中枢（SQLite）、分层项目记忆与 `.scoped-skills` 作用域技能发现。
 > L73: - **DeepSeek Harness (DSH)**：`>= 0.2.2-rc.3`（使用 `settings.section` 设置页分区 API）
 
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "sssjjy/dsh-agent-cockpit 星数(近 2 点)"
+    x-axis ["2026-12-26", "2026-12-27"]
+    y-axis "stars" 3 --> 6
+    line [4, 5]
+```
+
+2026-12-26 4 → 2026-12-27 5（+1）
+
 
 ---
 *卡片 v1 · prompt 1.4 · 生成 2026-12-26 · 置信度 high · 依据 README sha `93c9a2810f43` · [字段定义](../../DATASET.md)*

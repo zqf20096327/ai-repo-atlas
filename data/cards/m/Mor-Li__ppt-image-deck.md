@@ -40,6 +40,18 @@
 > L5: **`ppt-image-deck`** is a new image-generation-based way to craft sleek, visually cohesive PPT decks effortlessly. W
 > L46: |`OPENAI_API_KEY`|API key from your shell or secret manager|Required for image requests|
 
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "Mor-Li/ppt-image-deck 星数(近 2 点)"
+    x-axis ["2026-12-26", "2026-12-27"]
+    y-axis "stars" 2 --> 4
+    line [3, 3]
+```
+
+2026-12-26 3 → 2026-12-27 3（+0）
+
 
 ---
 *卡片 v1 · prompt 1.4 · 生成 2026-12-26 · 置信度 high · 依据 README sha `4b0486148812` · [字段定义](../../DATASET.md)*

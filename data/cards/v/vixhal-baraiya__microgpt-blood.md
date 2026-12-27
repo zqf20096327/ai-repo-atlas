@@ -44,13 +44,13 @@
 
 ```mermaid
 xychart-beta
-    title "vixhal-baraiya/microgpt-blood 星数(近 2 点)"
-    x-axis ["2026-12-25", "2026-12-26"]
-    y-axis "stars" 23 --> 103
-    line [29, 97]
+    title "vixhal-baraiya/microgpt-blood 星数(近 3 点)"
+    x-axis ["2026-12-25", "2026-12-26", "2026-12-27"]
+    y-axis "stars" 21 --> 124
+    line [29, 97, 116]
 ```
 
-2026-12-25 29 → 2026-12-26 97（+68）
+2026-12-25 29 → 2026-12-27 116（+87）
 
 
 ---

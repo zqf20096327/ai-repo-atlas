@@ -2,9 +2,9 @@
 
 ⭐ 122 · TypeScript · Apache-2.0 · 推送 2026-12-26 · [GitHub](https://github.com/iammrduncan/thermite) · [官网](https://usethermite.com) · 个人维护
 
-**自主实验编排框架：AI agent 循环跑实验，独立 judge 裁决结果**
+**在自有硬件上运行自主 agent 研究与优化的开源 harness**
 
-开源 autoresearch 编排系统：AI agent 在多车道上并行提出代码改动与实验方案，由 agent 无法读写的独立 judge 程序在同一硬件上构建、测量并验证每个改动，仅保留经确认的改进（champion），结果以补丁形式取回。支持三种模式（爬山/目标/研究），通过 dashboard、REST API 与 MCP 监控，可在本机、SSH GPU 机器、Kubernetes 或 RunPod 上运行。模型可选 OpenAI 兼容端点、Anthropic 或订阅；运行代码在用户机器上执行是已知安全限制。项目自述处于重度开发早期，建议锁定 tag 发布版安装。
+Thermite 是一个自主研究 harness，由中心 Control 平台（账本、调度器、agent 运行时、judge）与轻量硬件 runner 组成，经 NATS JetStream 通信；agent 提交改动，agent 无法触碰的评测代码负责测量、判定与晋升。提供 hill_climb/goal/research 三种 campaign 模式，统一 REST API、MCP、CLI 与 Web UI 表面，采用 Apache-2.0 Open-Core 模式（Pro/Enterprise 为商业插件）。要求 Node.js 22.19+，Linux 一键安装，runner 支持 Linux 与 macOS Apple Silicon。
 
 ## 筛选速览
 
@@ -12,48 +12,47 @@
 |---|---|---|
 | AI 角色 | `ai-ecosystem` | LLM/agent 周边工具 |
 | 许可风险 | `permissive` | Apache-2.0 |
-| 部署形态 | `self-host` | docker 或自建部署 |
+| 部署形态 | `None` |  |
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |
-| 安装摩擦 | `low` | 无编译、无系统依赖或容器化 |
-| 成熟度 | `idea` | |
+| 安装摩擦 | `medium` | 含编译或系统依赖之一 |
+| 成熟度 | — | 结构信号不足 |
 
 ## 能力要点
 
-- agent 只提议，独立 judge 构建/测量/裁决，防止自我评分作弊
-- 三种模式：Hill climb / Goal / Research，模式可组合
-- docker compose/Podman 方式运行，本地到 Kubernetes/RunPod 多种部署
-- dashboard + REST API + MCP 统一监控与操控所有机器上的 campaign
+- 三种 campaign 模式：hill climb、goal、research，judge 在 agent 工作区外只读运行
+- 单一 CORE_ACTIONS 注册表驱动 REST/MCP/CLI/Web UI，支持 PolicyGrant 权限过滤
+- runner 硬件探测支持 CPU、CUDA（CDI 透传）、macOS Metal/MLX
+- 捆绑 thermy 研究副驾与 web/notebooks/nats/git-sync 插件
 
 ## 适用场景
 
-- 让 AI agent 通宵自动优化内核/性能/精度等可量化指标
-- 自动化满足一组构建与测试检查的移植或改造任务
-- 带逐字引用核验的自动文献调研
-- 管理跨多台机器的多个自主实验 campaign
+- 在自有机器上让 agent 长时间做代码优化并按统计置信度晋升改动
+- 让 agent 基于可归档来源回答技术问题并生成结构化综述
+- 通过 MCP/CLI 让外部 agent 委托管理 campaign 运行
 
 ## 场景标签
 
-`科研工具` `Agent 框架` · 领域:Agent 开发
+`模型评测` `编码 Agent` `Agent 框架` · 领域:Agent 开发
 
 ## 证据(README 行号)
 
-> L5: Thermite is open-source **autoresearch**: AI agents that run experiments in a loop, for hours or days, on your own m
-> L25: The hard part is trusting the results. An agent asked to make a number go up will sometimes make it only look highe
-> L42: 2. **Agents try ideas side by side.** Each agent works in its own **lane**, on its own copy of the code. A stateles
+> L3: **Agents propose changes; code they cannot touch measures, judges, and promotes them.**
+> L5: Thermite is an open-source **autoresearch harness** for long-running engineering, optimization, and evidence-backed 
+> L119: |`packages/harness-libfx`|Built-in `HarnessPlugin` wrapping `libfx@0.0.18`: fenced PostgreSQL checkpoints, isolate
 
 ## 星数曲线
 
 ```mermaid
 xychart-beta
-    title "iammrduncan/thermite 星数(近 9 点)"
-    x-axis ["2026-11-27", "2026-11-28", "2026-11-29", "2026-12-02", "2026-12-03", "2026-12-04", "2026-12-14", "2026-12-25", "2026-12-26"]
-    y-axis "stars" 110 --> 123
-    line [111, 112, 113, 114, 119, 120, 121, 122, 122]
+    title "iammrduncan/thermite 星数(近 8 点)"
+    x-axis ["2026-11-28", "2026-11-29", "2026-12-02", "2026-12-03", "2026-12-04", "2026-12-14", "2026-12-25", "2026-12-27"]
+    y-axis "stars" 111 --> 123
+    line [112, 113, 114, 119, 120, 121, 122, 122]
 ```
 
-2026-11-27 111 → 2026-12-26 122（+11）
+2026-11-28 112 → 2026-12-27 122（+10）
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-11-17 · 置信度 mid · 依据 README sha `924d7c5b172d` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-27 · 置信度 high · 依据 README sha `37731e18a882` · [字段定义](../../DATASET.md)*

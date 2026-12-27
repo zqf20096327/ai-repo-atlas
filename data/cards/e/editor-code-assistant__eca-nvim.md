@@ -42,13 +42,13 @@
 
 ```mermaid
 xychart-beta
-    title "editor-code-assistant/eca-nvim 星数(近 2 点)"
-    x-axis ["2026-11-27", "2026-12-26"]
+    title "editor-code-assistant/eca-nvim 星数(近 3 点)"
+    x-axis ["2026-11-28", "2026-12-26", "2026-12-27"]
     y-axis "stars" 68 --> 71
-    line [69, 70]
+    line [69, 70, 70]
 ```
 
-2026-11-27 69 → 2026-12-26 70（+1）
+2026-11-28 69 → 2026-12-27 70（+1）
 
 
 ---

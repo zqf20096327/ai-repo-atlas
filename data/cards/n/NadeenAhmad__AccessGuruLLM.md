@@ -46,13 +46,13 @@ ASSETS '25 论文的配套仓库：结合 Axe-Playwright 无障碍测试引擎�
 
 ```mermaid
 xychart-beta
-    title "NadeenAhmad/AccessGuruLLM 星数(近 5 点)"
-    x-axis ["2026-11-27", "2026-11-28", "2026-12-07", "2026-12-19", "2026-12-26"]
-    y-axis "stars" 16 --> 21
-    line [17, 18, 19, 20, 20]
+    title "NadeenAhmad/AccessGuruLLM 星数(近 4 点)"
+    x-axis ["2026-11-28", "2026-12-07", "2026-12-19", "2026-12-27"]
+    y-axis "stars" 17 --> 21
+    line [18, 19, 20, 20]
 ```
 
-2026-11-27 17 → 2026-12-26 20（+3）
+2026-11-28 18 → 2026-12-27 20（+2）
 
 
 ---

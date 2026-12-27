@@ -43,13 +43,13 @@
 
 ```mermaid
 xychart-beta
-    title "lab-cosmo/atomistic-cookbook 星数(近 4 点)"
-    x-axis ["2026-11-27", "2026-11-28", "2026-12-09", "2026-12-26"]
-    y-axis "stars" 58 --> 62
-    line [59, 60, 61, 61]
+    title "lab-cosmo/atomistic-cookbook 星数(近 3 点)"
+    x-axis ["2026-11-28", "2026-12-09", "2026-12-27"]
+    y-axis "stars" 59 --> 62
+    line [60, 61, 61]
 ```
 
-2026-11-27 59 → 2026-12-26 61（+2）
+2026-11-28 60 → 2026-12-27 61（+1）
 
 
 ---

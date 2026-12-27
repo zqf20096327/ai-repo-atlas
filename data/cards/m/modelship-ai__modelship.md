@@ -2,9 +2,9 @@
 
 ⭐ 58 · Python · Apache-2.0 · 推送 2026-12-26 · [GitHub](https://github.com/modelship-ai/modelship) · [官网](https://docs.model-ship.ai/) · 组织维护
 
-**自托管 OpenAI 兼容推理网关：多模型共享 GPU 统一服务**
+**自托管 OpenAI 兼容推理网关：多模型共享 GPU 供 Agent 调用**
 
-基于 Ray Serve 的自托管推理网关，提供 OpenAI 兼容的 /v1 接口，覆盖 Responses API、chat、embeddings、语音转写/合成、图像生成与实验性 realtime 语音会话。每个模型作为独立 Ray Serve 部署运行，支持按模型分配 GPU 分数或纯 CPU 运行；会话状态存于共享 store（默认 Ray actor，可选 Redis）以支持网关横向扩展；支持服务端 MCP 工具调用、模型集增量变更与蓝绿切换。对 Open Responses 合规套件报告 17/17 通过。
+基于 Ray Serve 的自托管推理网关，提供 OpenAI 兼容的 /v1 接口（Responses、chat completions、embeddings、realtime 语音），面向需要自有推理后端的 Agent 应用开发者。核心机制：每个模型作为独立 Ray Serve 部署，可按 GPU 分数或纯 CPU 分配资源；支持 vLLM、llama.cpp、Diffusers、whisper.cpp、sherpa-onnx、stable-diffusion.cpp 六种后端共存在一个部署中；服务端执行 MCP 工具调用，会话状态存于 Ray actor 或 Redis；模型集变更支持蓝绿切换与热更新。实时语音为实验性功能。
 
 ## 筛选速览
 
@@ -20,40 +20,40 @@
 
 ## 能力要点
 
-- 六种推理后端共存：vLLM、llama.cpp、stable-diffusion.cpp、Diffusers、sherpa-onnx、whisper.cpp
-- OpenAI 兼容单端点覆盖文本、嵌入、语音与图像多模态
-- 按模型 GPU 分数分配与纯 CPU 运行，多模型共享硬件
-- 服务端 MCP 工具执行与推理内容解析为一等 reasoning 输出
+- OpenAI 兼容 /v1 端点覆盖文本、语音、embedding、图像生成，通过独立 Open Responses 一致性套件 17/17 测试
+- 六种推理后端（vLLM/llama.cpp/Diffusers/whisper.cpp/sherpa-onnx/stable-diffusion.cpp）共存于单集群
+- 按模型分配 GPU 分数或纯 CPU 运行，跨 NVIDIA/AMD/Intel GPU 与 Apple Silicon
+- 服务端 MCP 工具执行与服务端会话状态（previous_response_id）
 
 ## 适用场景
 
-- 为已有 OpenAI SDK 的 agent 应用替换为自托管后端
-- 在同一集群同时服务聊天、RAG 嵌入与图像生成模型
-- 在自有硬件上搭建实时语音助手管线
-- 多网关共享一个 Ray 集群并各自挂载不同模型集
+- 为已有的 OpenAI 客户端 Agent 换成自托管后端，只改 base URL
+- 在自有 GPU/CPU 硬件上同时服务聊天、RAG embedding、语音与图像模型
+- 搭建使用自托管语音模型的 Realtime 语音助手
+- 在网关侧配置 MCP 服务器并按需审批工具调用
 
 ## 场景标签
 
-`推理引擎` `模型网关` `图像生成` `语音识别` · 领域:Agent 开发
+`推理引擎` `模型网关` · 领域:Agent 开发
 
 ## 证据(README 行号)
 
 > L11: **Your agents already speak OpenAI. Give them a backend you own: `/v1/responses` for text, `/v1/realtime` for voice
-> L13: Modelship serves the whole agentic surface — reasoning, tool calling, server-side conversation state, and MCP serve
-> L127:  Modelship architecture: an agent app calls Modelship over HTTP; one Ray Serve HTTP proxy on port 8000 fronts any 
+> L21: - **A stack that fits the hardware you have.** Allocate GPU fractions per model (70% for the LLM, 5% for TTS), or r
+> L129: Each model runs as an isolated Ray Serve deployment with its own lifecycle, health checks, and resource budget. Si
 
 ## 星数曲线
 
 ```mermaid
 xychart-beta
     title "modelship-ai/modelship 星数(近 3 点)"
-    x-axis ["2026-11-27", "2026-12-18", "2026-12-26"]
-    y-axis "stars" 54 --> 58
-    line [55, 57, 57]
+    x-axis ["2026-11-28", "2026-12-18", "2026-12-27"]
+    y-axis "stars" 54 --> 59
+    line [55, 57, 58]
 ```
 
-2026-11-27 55 → 2026-12-26 57（+2）
+2026-11-28 55 → 2026-12-27 58（+3）
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-26 · 置信度 high · 依据 README sha `22dfc56e026c` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-27 · 置信度 high · 依据 README sha `cd29794a22c4` · [字段定义](../../DATASET.md)*

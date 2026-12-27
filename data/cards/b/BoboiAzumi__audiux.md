@@ -40,6 +40,18 @@
 > L3: Aplikasi web SPA (Single Page Application) untuk memisahkan trek vokal dan musik dari file audio secara langsung di 
 > L8: - **Proses di Browser**: Seluruh dekode sinyal (Web Audio API), STFT/iSTFT (`fft.js`), dan inferensi HTDemucs berjal
 
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "BoboiAzumi/audiux 星数(近 2 点)"
+    x-axis ["2026-12-26", "2026-12-27"]
+    y-axis "stars" 12 --> 25
+    line [13, 24]
+```
+
+2026-12-26 13 → 2026-12-27 24（+11）
+
 
 ---
 *卡片 v1 · prompt 1.4 · 生成 2026-12-26 · 置信度 high · 依据 README sha `2d457a5e31de` · [字段定义](../../DATASET.md)*

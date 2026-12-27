@@ -1,10 +1,10 @@
 # beckettlab/beckett-godot-mcp
 
-⭐ 57 · GDScript · MIT · 推送 2026-12-26 · [GitHub](https://github.com/beckettlab/beckett-godot-mcp) · [官网](https://beckettlabs.itch.io/beckett-godot-mcp) · 个人维护
+⭐ 57 · GDScript · MIT · 推送 2026-12-26 · [GitHub](https://github.com/beckettlab/beckett-godot-mcp) · [官网](https://beckettlabs.itch.io/beckett-godot-mcp) · 组织维护
 
-**嵌入 Godot 编辑器的零 sidecar MCP 服务器，供 AI agent 开发游戏**
+**嵌入 Godot 编辑器的 MCP 服务器：让 AI agent 检查、编写、运行并观察游戏**
 
-以 Godot 4 EditorPlugin（GDScript）形式实现的 MCP 服务器：AI 客户端（Claude Code、Cursor 等）通过编辑器内置的 TCPServer HTTP/JSON-RPC 接口驱动 Godot，无 Node/Python sidecar。免费 Lite 版（MIT）提供 56 个工具，覆盖检查、创作、运行与观察运行中游戏（截图、远程场景树、性能监视、日志），支持 GDScript 与 C#，写入前先做编译校验；付费 Full 版（$15 买断）增加输入驱动、断言与自动化测试。安装方式为 Godot 资产库安装插件或手动复制 addons 目录，要求 Godot 4.2+。
+以 GDScript EditorPlugin 形式嵌入 Godot 4 编辑器的 MCP 服务器，无 Node/Python 桥接进程。AI agent 经 HTTP/JSON-RPC 调用 57 个反射通用工具，覆盖检查、编写、运行、观察循环：读写场景节点、validate-before-write 的 GDScript/C# 脚本检查、运行游戏后截图、读取实时场景树、轮询性能监控与日志。经 EditorUndoRedoManager 提供可撤销编辑，本地localhost安全限制。免费 MIT Lite 版与付费 $15 Full 版（AI 驱动输入做自动游玩测试，93 工具+54 知识包）构成商业分层。要求 Godot 4.2+。
 
 ## 筛选速览
 
@@ -20,16 +20,17 @@
 
 ## 能力要点
 
-- 56 个反射通用工具经 ClassDB 覆盖引擎全部类，无需按领域手写封装
-- validate-before-write：拒绝写入无法编译的 GDScript
-- 免费版即可观察运行中游戏：截图、远程场景树、节点状态、性能监视、日志
-- 场景/节点变更经 EditorUndoRedoManager 可撤销，localhost-only 带 Host/Origin 校验与项目级 token
+- 零 sidecar：插件本身即 MCP 服务器，无需 Node.js
+- 57 个反射通用工具经 ClassDB 覆盖任意 Godot 类
+- AI 可截图运行中的游戏并读取实时场景树与日志
+- validate-before-write 拒绝无法编译的脚本写入
 
 ## 适用场景
 
-- 让 Claude Code / Cursor 等 agent 在 Godot 编辑器中直接创建场景与编写脚本
-- AI 运行游戏并读取截图、场景树与日志以诊断问题
-- 用 C#/.NET 进行 Godot 开发并获取结构化编译诊断
+- 让 Claude Code 或 Cursor 直接在 Godot 编辑器里搭场景、写脚本
+- AI 运行游戏后读截图与日志定位渲染或逻辑问题
+- 为 C# Godot 项目提供 dotnet build 编译检查回路
+- 用 batch_execute op=undo 回滚一次 agent 会话的全部改动
 
 ## 场景标签
 
@@ -38,21 +39,20 @@
 ## 证据(README 行号)
 
 > L14: **Beckett** is a **zero-sidecar** Model Context Protocol (MCP) server embedded directly in the **Godot 4** editor a
-> L31: - **The AI sees your game (free)** — `screenshot` the running game, read the live remote scene tree (`get_remote_tr
-> L45: > **Fewer tools, on purpose — that's the moat, not a limitation.** Most Godot MCPs hand-code one tool per task (`cr
+> L40: - **One-step install** — enabling the plugin auto-starts the server and writes `.mcp.json`, so `claude`/Cursor conn
 
 ## 星数曲线
 
 ```mermaid
 xychart-beta
-    title "beckettlab/beckett-godot-mcp 星数(近 7 点)"
-    x-axis ["2026-11-27", "2026-11-28", "2026-12-06", "2026-12-09", "2026-12-10", "2026-12-18", "2026-12-26"]
+    title "beckettlab/beckett-godot-mcp 星数(近 6 点)"
+    x-axis ["2026-11-28", "2026-12-06", "2026-12-09", "2026-12-10", "2026-12-18", "2026-12-27"]
     y-axis "stars" 53 --> 58
-    line [54, 55, 54, 55, 56, 57, 57]
+    line [55, 54, 55, 56, 57, 57]
 ```
 
-2026-11-27 54 → 2026-12-26 57（+3）
+2026-11-28 55 → 2026-12-27 57（+2）
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-10-25 · 置信度 high · 依据 README sha `1a0c24256fac` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-27 · 置信度 high · 依据 README sha `449042e6635c` · [字段定义](../../DATASET.md)*

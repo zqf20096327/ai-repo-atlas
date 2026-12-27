@@ -45,12 +45,12 @@ AWS build-on-aws 的示例工程：通过 AWS CDK 一条命令部署 Amazon Bedr
 ```mermaid
 xychart-beta
     title "build-on-aws/bedrock-agent-appointment-manager-dynamodb 星数(近 2 点)"
-    x-axis ["2026-11-27", "2026-12-26"]
+    x-axis ["2026-11-28", "2026-12-27"]
     y-axis "stars" 11 --> 13
     line [12, 12]
 ```
 
-2026-11-27 12 → 2026-12-26 12（+0）
+2026-11-28 12 → 2026-12-27 12（+0）
 
 
 ---

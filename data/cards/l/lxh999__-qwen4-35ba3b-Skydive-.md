@@ -41,6 +41,18 @@
 > L6: 所有推理均在本机完成，无任何云端依赖。
 > L36: |basalt|**0.9.0**|本地推理引擎，OpenAI 兼容 API `:8080`|MIT（上游）|
 
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "lxh999/-qwen4-35ba3b-Skydive- 星数(近 2 点)"
+    x-axis ["2026-12-26", "2026-12-27"]
+    y-axis "stars" 3 --> 6
+    line [4, 5]
+```
+
+2026-12-26 4 → 2026-12-27 5（+1）
+
 
 ---
 *卡片 v1 · prompt 1.4 · 生成 2026-12-26 · 置信度 high · 依据 README sha `d15744f00ef7` · [字段定义](../../DATASET.md)*

@@ -45,13 +45,13 @@
 
 ```mermaid
 xychart-beta
-    title "lawrencesystems/llamacpp-top 星数(近 2 点)"
-    x-axis ["2026-12-25", "2026-12-26"]
-    y-axis "stars" 2 --> 7
-    line [3, 6]
+    title "lawrencesystems/llamacpp-top 星数(近 3 点)"
+    x-axis ["2026-12-25", "2026-12-26", "2026-12-27"]
+    y-axis "stars" 2 --> 14
+    line [3, 6, 13]
 ```
 
-2026-12-25 3 → 2026-12-26 6（+3）
+2026-12-25 3 → 2026-12-27 13（+10）
 
 
 ---

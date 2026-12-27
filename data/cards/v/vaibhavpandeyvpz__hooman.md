@@ -45,13 +45,13 @@ MIT 许可的全栈 agent 运行时，提供 CLI（有状态 TUI、一次性 exe
 
 ```mermaid
 xychart-beta
-    title "vaibhavpandeyvpz/hooman 星数(近 2 点)"
-    x-axis ["2026-11-27", "2026-12-26"]
+    title "vaibhavpandeyvpz/hooman 星数(近 3 点)"
+    x-axis ["2026-11-28", "2026-12-26", "2026-12-27"]
     y-axis "stars" 15 --> 18
-    line [16, 17]
+    line [16, 17, 17]
 ```
 
-2026-11-27 16 → 2026-12-26 17（+1）
+2026-11-28 16 → 2026-12-27 17（+1）
 
 
 ---

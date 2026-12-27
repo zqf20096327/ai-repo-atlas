@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "ErickWendel/ollama-webui-traefik-docker 星数(近 2 点)"
-    x-axis ["2026-11-27", "2026-12-26"]
+    x-axis ["2026-11-28", "2026-12-27"]
     y-axis "stars" 91 --> 93
     line [92, 92]
 ```
 
-2026-11-27 92 → 2026-12-26 92（+0）
+2026-11-28 92 → 2026-12-27 92（+0）
 
 
 ---

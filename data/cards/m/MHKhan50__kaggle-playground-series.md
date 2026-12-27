@@ -38,6 +38,18 @@
 > L3: Code for my entries in the Kaggle Tabular Playground Series. Each day the notebook runs one experiment that makes a
 > L17: The task (binary or regression), target and ID columns are read from `sample_submission.csv`, so the same code runs
 
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "MHKhan50/kaggle-playground-series 星数(近 2 点)"
+    x-axis ["2026-12-26", "2026-12-27"]
+    y-axis "stars" 5 --> 7
+    line [6, 6]
+```
+
+2026-12-26 6 → 2026-12-27 6（+0）
+
 
 ---
 *卡片 v1 · prompt 1.4 · 生成 2026-12-26 · 置信度 high · 依据 README sha `06602678c9a8` · [字段定义](../../DATASET.md)*

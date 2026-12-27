@@ -43,13 +43,13 @@
 
 ```mermaid
 xychart-beta
-    title "regolo-ai/awesome-regolo-ai 星数(近 3 点)"
-    x-axis ["2026-11-27", "2026-11-28", "2026-12-26"]
-    y-axis "stars" 23 --> 26
-    line [24, 25, 25]
+    title "regolo-ai/awesome-regolo-ai 星数(近 2 点)"
+    x-axis ["2026-11-28", "2026-12-27"]
+    y-axis "stars" 24 --> 27
+    line [25, 26]
 ```
 
-2026-11-27 24 → 2026-12-26 25（+1）
+2026-11-28 25 → 2026-12-27 26（+1）
 
 
 ---

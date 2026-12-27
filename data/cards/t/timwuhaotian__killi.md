@@ -2,9 +2,9 @@
 
 ⭐ 61 · Rust · MIT · 推送 2026-12-26 · [GitHub](https://github.com/timwuhaotian/killi) · [官网](https://timwuhaotian.github.io/killi/) · 个人维护
 
-**面向开发者的终端 AI 编码 agent：单一 Rust 原生二进制**
+**Rust 编写的终端 AI 编码 agent，单二进制极省 token**
 
-用 Rust 编写的终端 AI 编码 agent，以单个原生二进制（8.8–11.5 MB）分发，支持 macOS（Apple silicon）与 Linux（x64/arm64），无运行时依赖，启动不足 10 ms，运行一次提示约用 18 MB 内存。核心设计是固定会话内的系统提示与工具列表、历史只追加，使供应商的 prompt 缓存命中率达 70–90%。支持 MCP 服务器、子代理与 swarm、plan mode、skills、hooks、AGENTS.md 与 /undo。限制：默认不审批命令、不支持 Windows 与 Intel Mac、无 LSP。安装通过 curl 脚本或 cargo 从源码构建。
+面向终端的 AI 编码 agent，以 Rust 编写，分发为 8.8–11.5 MB 的原生二进制（macOS Apple silicon 与 Linux x64/arm64），无需安装运行时。读取代码、运行命令、编辑文件，支持 MCP、子代理、计划模式、技能、hooks 与 AGENTS.md。核心机制是会话内固定系统提示与工具列表、历史只追加，以提升提供商 prompt 缓存命中率（自称 70–90%）。限制：默认无命令审批、不支持 Windows 与 Intel Mac、无 LSP，工具列表会话中不可增减。
 
 ## 筛选速览
 
@@ -20,17 +20,16 @@
 
 ## 能力要点
 
-- 单一原生二进制分发，无运行时依赖，启动不足 10 ms，约 18 MB 内存
-- 固定提示与工具列表加只追加历史，prompt 缓存命中率 70–90%
-- 支持 MCP、子代理/swarm（至多 128）、plan mode、skills、hooks 与 AGENTS.md
-- macOS Skydive 面板：语音指令跨应用操作，语音本地或 Apple 服务器识别
+- 单一原生二进制（8.8–11.5 MB），启动 <10 ms，运行提示约 18 MB 内存
+- 会话固定提示与工具列表、历史只追加，自称 70–90% 输入 token 命中 prompt 缓存
+- 子代理并行与 swarm（最多 128 个）、计划模式、MCP 网关工具、skills/hooks/AGENTS.md
+- macOS Skydive 语音面板可控制本机应用（需视觉模型，macOS 14+）
 
 ## 适用场景
 
-- 在终端中让 agent 读取代码、运行命令并编辑文件
-- 长会话编码任务中降低 token 开销
-- 并行子代理/swarm 批量处理模板化任务
-- 通过语音面板用自然语言操作 Mac 应用
+- 在终端里让 agent 读代码、改文件、跑测试
+- 多代理并行拆分批量编码任务
+- 希望降低长会话 token 开销的开发者工作流
 
 ## 场景标签
 
@@ -40,20 +39,20 @@
 
 > L10: **killi is a fast, tiny, free and open-source AI coding agent for your terminal**, written in
 > L12: in under 10 ms, and uses about 18 MB of memory while running a prompt. It reads your code, runs commands and edits 
-> L173: killi is a fast, tiny, open-source AI coding agent for the terminal, written in Rust. It ships as one native binar
+> L25: - **No approval prompts by default.** killi runs commands and edits files without asking.
 
 ## 星数曲线
 
 ```mermaid
 xychart-beta
     title "timwuhaotian/killi 星数(近 7 点)"
-    x-axis ["2026-11-27", "2026-12-02", "2026-12-12", "2026-12-17", "2026-12-22", "2026-12-25", "2026-12-26"]
-    y-axis "stars" 54 --> 61
-    line [55, 56, 57, 58, 59, 60, 60]
+    x-axis ["2026-11-28", "2026-12-02", "2026-12-12", "2026-12-17", "2026-12-22", "2026-12-25", "2026-12-27"]
+    y-axis "stars" 54 --> 62
+    line [55, 56, 57, 58, 59, 60, 61]
 ```
 
-2026-11-27 55 → 2026-12-26 60（+5）
+2026-11-28 55 → 2026-12-27 61（+6）
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-24 · 置信度 mid · 依据 README sha `6154589236ce` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-27 · 置信度 mid · 依据 README sha `fec439ab052e` · [字段定义](../../DATASET.md)*

@@ -39,6 +39,18 @@
 > L7: **AI search engine and MCP server for agents — one Rust binary**
 > L21: - MCP server so agents can query it directly
 
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "yyexee/xerj 星数(近 2 点)"
+    x-axis ["2026-12-26", "2026-12-27"]
+    y-axis "stars" 275 --> 279
+    line [278, 276]
+```
+
+2026-12-26 278 → 2026-12-27 276（-2）
+
 
 ---
 *卡片 v1 · prompt 1.4 · 生成 2026-12-26 · 置信度 mid · 依据 README sha `8884842dd130` · [字段定义](../../DATASET.md)*

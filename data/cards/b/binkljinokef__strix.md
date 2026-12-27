@@ -40,6 +40,18 @@
 > L20: - Runs locally in Docker — no cloud dependency required
 > L22: - Works with your own model / ChatGPT subscription
 
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "binkljinokef/strix 星数(近 2 点)"
+    x-axis ["2026-12-26", "2026-12-27"]
+    y-axis "stars" 556 --> 559
+    line [557, 558]
+```
+
+2026-12-26 557 → 2026-12-27 558（+1）
+
 
 ---
 *卡片 v1 · prompt 1.4 · 生成 2026-12-26 · 置信度 high · 依据 README sha `424864db7511` · [字段定义](../../DATASET.md)*

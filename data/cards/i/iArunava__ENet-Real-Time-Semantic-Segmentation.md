@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "iArunava/ENet-Real-Time-Semantic-Segmentation 星数(近 2 点)"
-    x-axis ["2026-11-27", "2026-12-26"]
+    x-axis ["2026-11-28", "2026-12-27"]
     y-axis "stars" 284 --> 286
     line [285, 285]
 ```
 
-2026-11-27 285 → 2026-12-26 285（+0）
+2026-11-28 285 → 2026-12-27 285（+0）
 
 
 ---

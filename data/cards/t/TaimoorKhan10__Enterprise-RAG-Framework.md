@@ -41,6 +41,18 @@
 > L17: Open `review.html` and switch between **Regressions** and **Lost evidence**. Gate lost evidence in GitHub Actions o
 > L62: **CI behavior** — A valid comparison exits 0 by default. With `--fail-on-regression`, any query with a lower score 
 
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "TaimoorKhan10/Enterprise-RAG-Framework 星数(近 2 点)"
+    x-axis ["2026-12-26", "2026-12-27"]
+    y-axis "stars" 18 --> 20
+    line [19, 19]
+```
+
+2026-12-26 19 → 2026-12-27 19（+0）
+
 
 ---
 *卡片 v1 · prompt 1.4 · 生成 2026-12-26 · 置信度 high · 依据 README sha `199d5a0dd4ab` · [字段定义](../../DATASET.md)*

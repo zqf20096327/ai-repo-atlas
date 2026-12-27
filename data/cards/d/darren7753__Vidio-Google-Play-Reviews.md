@@ -40,6 +40,18 @@
 > L3: **What 284,000 Google Play Store reviews, written since May 2015, say about Indonesia's Vidio app: scraped every day
 > L28: |**Who reads the reviews**|GPT-3.5 Turbo, paid per token|Sahabat-AI 9B, an open Indonesian model on a free GPU|
 
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "darren7753/Vidio-Google-Play-Reviews 星数(近 2 点)"
+    x-axis ["2026-12-26", "2026-12-27"]
+    y-axis "stars" 11 --> 13
+    line [12, 12]
+```
+
+2026-12-26 12 → 2026-12-27 12（+0）
+
 
 ---
 *卡片 v1 · prompt 1.4 · 生成 2026-12-26 · 置信度 high · 依据 README sha `3770694e5a5a` · [字段定义](../../DATASET.md)*

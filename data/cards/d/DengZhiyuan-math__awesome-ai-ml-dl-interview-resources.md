@@ -45,13 +45,13 @@
 
 ```mermaid
 xychart-beta
-    title "DengZhiyuan-math/awesome-ai-ml-dl-interview-resources 星数(近 3 点)"
-    x-axis ["2026-11-27", "2026-11-28", "2026-12-26"]
-    y-axis "stars" 10 --> 13
-    line [11, 12, 12]
+    title "DengZhiyuan-math/awesome-ai-ml-dl-interview-resources 星数(近 2 点)"
+    x-axis ["2026-11-28", "2026-12-27"]
+    y-axis "stars" 11 --> 13
+    line [12, 12]
 ```
 
-2026-11-27 11 → 2026-12-26 12（+1）
+2026-11-28 12 → 2026-12-27 12（+0）
 
 
 ---

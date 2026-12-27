@@ -44,13 +44,13 @@
 
 ```mermaid
 xychart-beta
-    title "taylorsegell/hermes-inlay 星数(近 2 点)"
-    x-axis ["2026-12-25", "2026-12-26"]
-    y-axis "stars" 38 --> 58
-    line [39, 57]
+    title "taylorsegell/hermes-inlay 星数(近 3 点)"
+    x-axis ["2026-12-25", "2026-12-26", "2026-12-27"]
+    y-axis "stars" 37 --> 63
+    line [39, 57, 61]
 ```
 
-2026-12-25 39 → 2026-12-26 57（+18）
+2026-12-25 39 → 2026-12-27 61（+22）
 
 
 ---

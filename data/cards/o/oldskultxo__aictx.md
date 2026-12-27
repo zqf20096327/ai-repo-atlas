@@ -2,9 +2,9 @@
 
 ⭐ 58 · Python · MIT · 推送 2026-12-26 · [GitHub](https://github.com/oldskultxo/aictx) · [官网](https://aictx.org) · 个人维护
 
-**给 AI 编程 agent 的仓库级会话延续运行时，避免每次冷启动**
+**为 AI 编码代理提供仓库级任务连续性运行时，避免每次会话冷启动**
 
-面向 Codex、Claude Code、GitHub Copilot 等编程 agent 的轻量仓库本地延续运行时：通过 resume/work/finalize 生命周期把当前任务、交接内容、决策、失败记录与验证证据写入 .aictx/ 目录，让后续会话从可检视的仓库状态恢复，而非依赖厂商聊天历史。兼容 agent 优先使用 MCP 工具、可回退 CLI；提供 continuity-view 报告与 doctor 诊断。声明不是 agent 框架、向量库或云端记忆服务。pip 安装，全程本地、无账号与守护进程。
+AICTX 是一个仓库本地的连续性运行时：编码代理可通过显式任务 ID 创建、检查点、恢复任务，切换代理时继承可检查的工作状态。保留内容覆盖任务状态（每任务 20 个修订版本、冲突写入报错）、证据分离（报告成功与进程退出分开记录）、漂移抑制（commit/分支/路径变化时压制过期指引）。检查点存储于本地 .aictx/ 目录，需代理主动保存，无云端同步、模型调用与任务调度器；README 声明成本收益需自行测量。
 
 ## 筛选速览
 
@@ -16,42 +16,43 @@
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |
 | 安装摩擦 | `low` | 无编译、无系统依赖或容器化 |
-| 成熟度 | — | 结构信号不足 |
+| 成熟度 | `idea` | |
 
 ## 能力要点
 
-- resume/finalize 生命周期将任务、决策、失败与验证证据写入仓库本地 .aictx/
-- 支持 Codex/Claude Code/Copilot 及任意可读指令并调用 CLI 或 MCP 的通用 agent
-- 生成可检视的 continuity 报告（markdown 与 mermaid 图）与 doctor 健康诊断
-- 本地优先：无账号、守护进程、仪表盘或云同步
+- 显式任务 ID 的创建、检查点与跨代理恢复流程
+- 证据机制：报告的成功与进程退出分离记录
+- 漂移检测：commit/分支/文件变化时压制过期指引
+- 通过本地 MCP 提供 aictx_transfer 工具
 
 ## 适用场景
 
-- 让新会话的编程 agent 直接接着上一会话的任务与决策继续工作
-- 跨不同厂商 agent 交接仓库上下文，避免上下文困在单一聊天历史
-- 查看与审计 agent 留下的工作状态、失败记录与质量信号
+- 切换不同编码代理时继承未完成的任务状态
+- 多代理并行开发时避免互相覆盖任务写入
+- 代理崩溃后从最近检查点恢复工作
 
 ## 场景标签
 
-`Agent 记忆` · 领域:Agent 开发
+`Agent 记忆` `编码 Agent` · 领域:Agent 开发
 
 ## 证据(README 行号)
 
-> L11: AICTX is a lightweight repo-local continuity runtime for Codex, Claude Code, GitHub Copilot, and other coding agent
-> L135: It is a lightweight continuity runtime that helps cooperating coding agents start from useful repository state.
+> L9: **Switch coding agents without losing your place.**
+> L11: A parser fix is blocked. A different agent starts working on billing. Which task should it inherit? AICTX lets the 
+> L34: The first command returns the parser checkpoint. The second creates an independent task. Run `aictx transfer list` 
 
 ## 星数曲线
 
 ```mermaid
 xychart-beta
     title "oldskultxo/aictx 星数(近 2 点)"
-    x-axis ["2026-11-27", "2026-12-26"]
-    y-axis "stars" 58 --> 60
-    line [59, 59]
+    x-axis ["2026-11-28", "2026-12-27"]
+    y-axis "stars" 57 --> 60
+    line [59, 58]
 ```
 
-2026-11-27 59 → 2026-12-26 59（+0）
+2026-11-28 59 → 2026-12-27 58（-1）
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-10-24 · 置信度 high · 依据 README sha `6479efbea4e7` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-27 · 置信度 high · 依据 README sha `9b8066e61cc8` · [字段定义](../../DATASET.md)*

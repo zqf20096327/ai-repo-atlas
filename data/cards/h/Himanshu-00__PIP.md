@@ -41,6 +41,18 @@ Pip 是一款运行在 MacBook 刘海（notch）位置的 macOS 应用，读取�
 > L5: **An AI that lives in your MacBook notch and knows your files.**
 > L84: |**Brain**|Qwen3.5-9B (4-bit) on MLX, with its own tool loop — Ollama as a fallback|
 
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "Himanshu-00/PIP 星数(近 2 点)"
+    x-axis ["2026-12-26", "2026-12-27"]
+    y-axis "stars" 2 --> 4
+    line [3, 3]
+```
+
+2026-12-26 3 → 2026-12-27 3（+0）
+
 
 ---
 *卡片 v1 · prompt 1.4 · 生成 2026-12-26 · 置信度 high · 依据 README sha `3406001b9f99` · [字段定义](../../DATASET.md)*

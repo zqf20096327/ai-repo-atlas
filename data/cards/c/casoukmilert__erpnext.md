@@ -41,6 +41,18 @@ ERPNext 的一个开源 ERP 发行：覆盖会计与多币种账务、制造 BOM
 > L7: **Free and open-source ERP — full stack, no locked modules**
 > L20: - Accounting, invoicing and multi-currency ledgers
 
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "casoukmilert/erpnext 星数(近 2 点)"
+    x-axis ["2026-12-26", "2026-12-27"]
+    y-axis "stars" 151 --> 153
+    line [152, 152]
+```
+
+2026-12-26 152 → 2026-12-27 152（+0）
+
 
 ---
 *卡片 v1 · prompt 1.4 · 生成 2026-12-26 · 置信度 mid · 依据 README sha `1e2fd2b9f62f` · [字段定义](../../DATASET.md)*

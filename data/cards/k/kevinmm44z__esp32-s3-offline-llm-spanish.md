@@ -40,6 +40,18 @@
 > L5:  Ejecuta un modelo de lenguaje (LLM) en español 100% offline dentro de un ESP32-S3 N16R8 usando Arduino IDE, sin Wi-
 > L17: > **Resumen:** Motor de inferencia **Llama en C/C++** para **ESP32-S3 N16R8** (16 MB Flash, 8 MB OPI PSRAM) que eje
 
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "kevinmm44z/esp32-s3-offline-llm-spanish 星数(近 2 点)"
+    x-axis ["2026-12-26", "2026-12-27"]
+    y-axis "stars" 2 --> 4
+    line [3, 3]
+```
+
+2026-12-26 3 → 2026-12-27 3（+0）
+
 
 ---
 *卡片 v1 · prompt 1.4 · 生成 2026-12-26 · 置信度 mid · 依据 README sha `54992bef62e4` · [字段定义](../../DATASET.md)*

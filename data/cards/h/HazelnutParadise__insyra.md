@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "HazelnutParadise/insyra 星数(近 2 点)"
-    x-axis ["2026-11-27", "2026-12-26"]
-    y-axis "stars" 57 --> 59
-    line [58, 58]
+    x-axis ["2026-11-28", "2026-12-27"]
+    y-axis "stars" 57 --> 60
+    line [58, 59]
 ```
 
-2026-11-27 58 → 2026-12-26 58（+0）
+2026-11-28 58 → 2026-12-27 59（+1）
 
 
 ---

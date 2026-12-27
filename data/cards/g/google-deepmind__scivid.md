@@ -46,12 +46,12 @@ Google DeepMind 发布的 ViFM（视频基础模型）评测基准：覆盖 FlyV
 ```mermaid
 xychart-beta
     title "google-deepmind/scivid 星数(近 2 点)"
-    x-axis ["2026-11-27", "2026-12-26"]
+    x-axis ["2026-11-28", "2026-12-27"]
     y-axis "stars" 17 --> 19
     line [18, 18]
 ```
 
-2026-11-27 18 → 2026-12-26 18（+0）
+2026-11-28 18 → 2026-12-27 18（+0）
 
 
 ---

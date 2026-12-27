@@ -2,9 +2,9 @@
 
 ⭐ 56 · Go · MIT · 推送 2026-12-26 · [GitHub](https://github.com/doITmagic/rag-code-mcp) · [官网](https://doitmagic.github.io/rag-code-mcp/) · 个人维护
 
-**本地语义代码导航 MCP 服务器：为 AI 编码助手提供搜索与调用链**
+**本地化 MCP 服务器：为 AI 编码助手提供代码语义导航**
 
-以 MCP 服务器形式运行的代码索引工具：在本机为项目建 SQLite 索引，向 AI 客户端提供 7 个 rag_ 工具（语义搜索、符号用法、调用层次、包导出、文件上下文、索引管理）。嵌入模型通过自带下载的 llama.cpp 本地运行，无需 Docker、数据库服务器或 API key，凭据类文件不纳入索引。安装器自动配置已检测到的客户端；提供 Linux/macOS/Windows 二进制与源码构建。支持 Go、PHP、Python、JS/TS/Vue、GDScript、HTML 及文档格式。
+在用户机器上索引项目并回答符号级问题的 MCP 服务器：支持语义搜索、符号使用处查找、调用层级（四层）、包导出与文件大纲查询，覆盖 Go、PHP/Laravel、Python、JS/TS/Vue、GDScript 与 HTML。索引为每项目一个 SQLite 文件，嵌入模型经内置下载的 llama.cpp 本地运行，无 Docker、数据库服务器或 API key。安装器自动配置 14 种 MCP 客户端条目，支持每日自动更新与卸载清理。含凭据类文件（.env、*.pem 等）不被索引。
 
 ## 筛选速览
 
@@ -20,39 +20,38 @@
 
 ## 能力要点
 
-- 7 个 rag_ 工具：搜索、用法、调用层次（4 层）、包导出、文件上下文
-- 100% 本地：内置 llama.cpp 嵌入与每项目一个 SQLite 索引文件
-- 安装器自动向检测到的 MCP 客户端写入配置，支持 14+ 客户端
-- 凭据类文件（.env、*.pem、id_rsa 等）从不被索引
+- 7 个 rag_ 前缀 MCP 工具：搜索、用法、调用层级、导出、文件上下文等
+- 嵌入模型经 llama.cpp 本地运行，索引为内嵌 SQLite，无需 Docker/API key
+- 安装器自动检测并配置 14 种 MCP 客户端，支持 HTTP 或 stdio 传输
+- 凭据类文件按文件名过滤，永不索引
 
 ## 适用场景
 
-- 在大型代码库中让 AI 助手回答'谁调用这个方法/哪些类型实现该接口'
-- 描述功能语义搜索代码位置，直接定位到符号与行号
-- 隐私要求下代码与索引不出本机的团队
+- 在大型代码库中问 AI 助手"谁调用了这个方法"或"哪些类型实现了该接口"
+- 用自然语言描述功能来定位不记得名字的代码
+- 需要代码与索引全部留在本机的隐私场景
 
 ## 场景标签
 
-`RAG` `语义搜索` · 领域:知识与检索
+`语义搜索` · 领域:知识与检索
 
 ## 证据(README 行号)
 
-> L10: RagCode helps an AI coding assistant find its way around your code. It indexes
 > L16: It is an MCP server, so it works with Claude
-> L19: project. The embedding model is small and runs locally through
+> L21: starts by itself. You do not need Docker, a database server or an API key.
 
 ## 星数曲线
 
 ```mermaid
 xychart-beta
     title "doITmagic/rag-code-mcp 星数(近 2 点)"
-    x-axis ["2026-11-27", "2026-12-26"]
+    x-axis ["2026-11-28", "2026-12-27"]
     y-axis "stars" 55 --> 57
     line [56, 56]
 ```
 
-2026-11-27 56 → 2026-12-26 56（+0）
+2026-11-28 56 → 2026-12-27 56（+0）
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-26 · 置信度 high · 依据 README sha `3e1cc2e04150` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-27 · 置信度 high · 依据 README sha `31a875d38af8` · [字段定义](../../DATASET.md)*

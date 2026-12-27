@@ -45,12 +45,12 @@ TARSy（Thoughtful Alert Response System）接收来自监控系统的告警，�
 ```mermaid
 xychart-beta
     title "codeready-toolchain/tarsy 星数(近 3 点)"
-    x-axis ["2026-11-27", "2026-12-05", "2026-12-26"]
+    x-axis ["2026-11-28", "2026-12-05", "2026-12-27"]
     y-axis "stars" 9 --> 12
     line [10, 11, 11]
 ```
 
-2026-11-27 10 → 2026-12-26 11（+1）
+2026-11-28 10 → 2026-12-27 11（+1）
 
 
 ---

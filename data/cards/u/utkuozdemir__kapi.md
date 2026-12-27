@@ -44,13 +44,13 @@ kapi 是面向 homelab 和自托管环境的多用户 LLM 网关：部署在一�
 
 ```mermaid
 xychart-beta
-    title "utkuozdemir/kapi 星数(近 2 点)"
-    x-axis ["2026-12-25", "2026-12-26"]
+    title "utkuozdemir/kapi 星数(近 3 点)"
+    x-axis ["2026-12-25", "2026-12-26", "2026-12-27"]
     y-axis "stars" 3 --> 6
-    line [4, 5]
+    line [4, 5, 5]
 ```
 
-2026-12-25 4 → 2026-12-26 5（+1）
+2026-12-25 4 → 2026-12-27 5（+1）
 
 
 ---

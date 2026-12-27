@@ -41,6 +41,18 @@
 > L34: - **Great fit:** Rust AI CLIs/TUIs (scrollback + live tail), native desktop AI clients (GPUI, egui,
 > L35:  iced, Dioxus, Tauri Rust backends), and streaming agent gateways.
 
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "Latias94/mdstream 星数(近 2 点)"
+    x-axis ["2026-12-26", "2026-12-27"]
+    y-axis "stars" 9 --> 11
+    line [10, 10]
+```
+
+2026-12-26 10 → 2026-12-27 10（+0）
+
 
 ---
 *卡片 v1 · prompt 1.4 · 生成 2026-12-26 · 置信度 high · 依据 README sha `a5d6796834bd` · [字段定义](../../DATASET.md)*

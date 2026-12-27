@@ -37,6 +37,18 @@
 
 > L3: This is an old copy - real app is here https://github.com/hejny/webgpt-app
 
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "hejny/webgpt 星数(近 2 点)"
+    x-axis ["2026-12-26", "2026-12-27"]
+    y-axis "stars" 11 --> 13
+    line [12, 12]
+```
+
+2026-12-26 12 → 2026-12-27 12（+0）
+
 
 ---
 *卡片 v1 · prompt 1.4 · 生成 2026-12-26 · 置信度 low · 依据 README sha `c5523b18cd72` · [字段定义](../../DATASET.md)*

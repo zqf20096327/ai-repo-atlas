@@ -45,13 +45,13 @@
 
 ```mermaid
 xychart-beta
-    title "NetraRuntime/sam3.c 星数(近 3 点)"
-    x-axis ["2026-11-27", "2026-11-28", "2026-12-26"]
-    y-axis "stars" 25 --> 28
-    line [26, 27, 27]
+    title "NetraRuntime/sam3.c 星数(近 2 点)"
+    x-axis ["2026-11-28", "2026-12-27"]
+    y-axis "stars" 26 --> 28
+    line [27, 27]
 ```
 
-2026-11-27 26 → 2026-12-26 27（+1）
+2026-11-28 27 → 2026-12-27 27（+0）
 
 
 ---

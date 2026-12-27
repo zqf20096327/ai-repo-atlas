@@ -46,13 +46,13 @@
 
 ```mermaid
 xychart-beta
-    title "shroomgaze/muse-app 星数(近 2 点)"
-    x-axis ["2026-12-25", "2026-12-26"]
-    y-axis "stars" 6 --> 11
-    line [7, 10]
+    title "shroomgaze/muse-app 星数(近 3 点)"
+    x-axis ["2026-12-25", "2026-12-26", "2026-12-27"]
+    y-axis "stars" 6 --> 14
+    line [7, 10, 13]
 ```
 
-2026-12-25 7 → 2026-12-26 10（+3）
+2026-12-25 7 → 2026-12-27 13（+6）
 
 
 ---

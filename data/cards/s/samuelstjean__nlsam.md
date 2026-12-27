@@ -46,12 +46,12 @@ Non Local Spatial and Angular Matching (NLSAM) 去噪算法的参考实现，面
 ```mermaid
 xychart-beta
     title "samuelstjean/nlsam 星数(近 2 点)"
-    x-axis ["2026-11-27", "2026-12-26"]
+    x-axis ["2026-11-28", "2026-12-27"]
     y-axis "stars" 24 --> 26
     line [25, 25]
 ```
 
-2026-11-27 25 → 2026-12-26 25（+0）
+2026-11-28 25 → 2026-12-27 25（+0）
 
 
 ---

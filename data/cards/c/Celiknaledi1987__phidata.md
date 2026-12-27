@@ -45,13 +45,13 @@ Phidata 是用于构建 AI agent 的 Python 框架，支持通过 `Agent` 类配
 
 ```mermaid
 xychart-beta
-    title "Celiknaledi1987/phidata 星数(近 3 点)"
-    x-axis ["2026-12-24", "2026-12-25", "2026-12-26"]
-    y-axis "stars" 36 --> 288
-    line [57, 183, 267]
+    title "Celiknaledi1987/phidata 星数(近 4 点)"
+    x-axis ["2026-12-24", "2026-12-25", "2026-12-26", "2026-12-27"]
+    y-axis "stars" 26 --> 405
+    line [57, 183, 267, 374]
 ```
 
-2026-12-24 57 → 2026-12-26 267（+210）
+2026-12-24 57 → 2026-12-27 374（+317）
 
 
 ---

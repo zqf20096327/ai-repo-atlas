@@ -44,13 +44,13 @@
 
 ```mermaid
 xychart-beta
-    title "pantheraudits/move-auditor 星数(近 4 点)"
-    x-axis ["2026-11-27", "2026-11-28", "2026-12-22", "2026-12-26"]
-    y-axis "stars" 24 --> 28
-    line [25, 26, 27, 27]
+    title "pantheraudits/move-auditor 星数(近 3 点)"
+    x-axis ["2026-11-28", "2026-12-22", "2026-12-27"]
+    y-axis "stars" 25 --> 28
+    line [26, 27, 27]
 ```
 
-2026-11-27 25 → 2026-12-26 27（+2）
+2026-11-28 26 → 2026-12-27 27（+1）
 
 
 ---

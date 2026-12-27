@@ -44,12 +44,12 @@ pi coding agent 的扩展：通过系统提示注入的 Boss Mode，将任务拆
 ```mermaid
 xychart-beta
     title "skyfallsin/pi-boss 星数(近 2 点)"
-    x-axis ["2026-11-27", "2026-12-26"]
+    x-axis ["2026-11-28", "2026-12-27"]
     y-axis "stars" 11 --> 13
     line [12, 12]
 ```
 
-2026-11-27 12 → 2026-12-26 12（+0）
+2026-11-28 12 → 2026-12-27 12（+0）
 
 
 ---

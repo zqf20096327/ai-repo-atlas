@@ -41,6 +41,18 @@ Prism 是一个桌面 agentic 开发环境（ADE），以 Rust agent 引擎嵌�
 > L12: **Prism is a desktop agentic development environment (ADE): a Rust agent engine in a Tauri 2 app.**
 > L14: Prism reads, edits and runs commands in your project folder, and asks before it changes anything. Bring your own mo
 
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "NoobBandi/Prism 星数(近 2 点)"
+    x-axis ["2026-12-26", "2026-12-27"]
+    y-axis "stars" 2 --> 4
+    line [3, 3]
+```
+
+2026-12-26 3 → 2026-12-27 3（+0）
+
 
 ---
 *卡片 v1 · prompt 1.4 · 生成 2026-12-26 · 置信度 mid · 依据 README sha `f9fdda554e0e` · [字段定义](../../DATASET.md)*

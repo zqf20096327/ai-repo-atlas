@@ -44,12 +44,12 @@ Windows 右键菜单工具：通过 OpenSubtitles.com 账号，对视频文件�
 ```mermaid
 xychart-beta
     title "Gabriel-sy/OmniSubs 星数(近 2 点)"
-    x-axis ["2026-11-27", "2026-12-26"]
+    x-axis ["2026-11-28", "2026-12-27"]
     y-axis "stars" 19 --> 21
     line [20, 20]
 ```
 
-2026-11-27 20 → 2026-12-26 20（+0）
+2026-11-28 20 → 2026-12-27 20（+0）
 
 
 ---

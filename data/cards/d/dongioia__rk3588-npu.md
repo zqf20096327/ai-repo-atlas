@@ -42,6 +42,18 @@
 > L13: |NPU service|Works. Qwen3.5 4B with 4-bit weights on three NPU cores, behind a local OpenAI-compatible HTTP server.
 > L24: |Summaries, extraction, questions, tool calls|Qwen3.5 4B W4A8|NPU|42–45 of 58 tasks correct, 12 s per request on av
 
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "dongioia/rk3588-npu 星数(近 2 点)"
+    x-axis ["2026-12-26", "2026-12-27"]
+    y-axis "stars" 8 --> 11
+    line [9, 10]
+```
+
+2026-12-26 9 → 2026-12-27 10（+1）
+
 
 ---
 *卡片 v1 · prompt 1.4 · 生成 2026-12-26 · 置信度 mid · 依据 README sha `95b7d291aab8` · [字段定义](../../DATASET.md)*

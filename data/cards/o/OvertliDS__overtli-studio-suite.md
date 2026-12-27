@@ -46,12 +46,12 @@ Windows 优先的 ComfyUI 自定义节点套件，通过统一的高级路由节
 ```mermaid
 xychart-beta
     title "OvertliDS/overtli-studio-suite 星数(近 2 点)"
-    x-axis ["2026-11-27", "2026-12-26"]
-    y-axis "stars" 18 --> 20
-    line [19, 19]
+    x-axis ["2026-11-28", "2026-12-27"]
+    y-axis "stars" 18 --> 21
+    line [19, 20]
 ```
 
-2026-11-27 19 → 2026-12-26 19（+0）
+2026-11-28 19 → 2026-12-27 20（+1）
 
 
 ---

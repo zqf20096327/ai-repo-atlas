@@ -41,6 +41,18 @@
 > L111: For DeepSeek the script first sets up the direct path (it asks for `sudo`, and falls back to `--low-ram` alone whe
 > L118: All of Basalt's commands, configuration and API are unchanged (`bin/ssdamn` and `bin/basalt` are the same program)
 
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "selimsengil/ssdamn 星数(近 2 点)"
+    x-axis ["2026-12-26", "2026-12-27"]
+    y-axis "stars" 20 --> 24
+    line [21, 23]
+```
+
+2026-12-26 21 → 2026-12-27 23（+2）
+
 
 ---
 *卡片 v1 · prompt 1.4 · 生成 2026-12-26 · 置信度 high · 依据 README sha `188d45a68407` · [字段定义](../../DATASET.md)*

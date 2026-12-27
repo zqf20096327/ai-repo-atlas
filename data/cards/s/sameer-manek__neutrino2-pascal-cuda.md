@@ -41,6 +41,18 @@ llama.cpp v1.1.1 加六个补丁与自写 CUDA 内核的组合，在 llama.cpp �
 > L7: server with an OpenAI-compatible API.
 > L40: Any tool that speaks the OpenAI API can use it, coding agents included: tool calls work. The server has no password
 
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "sameer-manek/neutrino2-pascal-cuda 星数(近 2 点)"
+    x-axis ["2026-12-26", "2026-12-27"]
+    y-axis "stars" 2 --> 7
+    line [3, 6]
+```
+
+2026-12-26 3 → 2026-12-27 6（+3）
+
 
 ---
 *卡片 v1 · prompt 1.4 · 生成 2026-12-26 · 置信度 high · 依据 README sha `4604e6843a7e` · [字段定义](../../DATASET.md)*

@@ -45,13 +45,13 @@
 
 ```mermaid
 xychart-beta
-    title "fursonek/wingmode 星数(近 2 点)"
-    x-axis ["2026-12-25", "2026-12-26"]
-    y-axis "stars" 9 --> 35
-    line [11, 33]
+    title "fursonek/wingmode 星数(近 3 点)"
+    x-axis ["2026-12-25", "2026-12-26", "2026-12-27"]
+    y-axis "stars" 7 --> 55
+    line [11, 33, 51]
 ```
 
-2026-12-25 11 → 2026-12-26 33（+22）
+2026-12-25 11 → 2026-12-27 51（+40）
 
 
 ---

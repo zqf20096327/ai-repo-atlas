@@ -44,13 +44,13 @@ Rust CLI + API 后端 + React Web UI 的自托管应用：自动检测 Claude Co
 
 ```mermaid
 xychart-beta
-    title "ron3899/aftercode 星数(近 2 点)"
-    x-axis ["2026-11-27", "2026-12-26"]
+    title "ron3899/aftercode 星数(近 3 点)"
+    x-axis ["2026-11-28", "2026-12-26", "2026-12-27"]
     y-axis "stars" 20 --> 24
-    line [21, 23]
+    line [21, 23, 23]
 ```
 
-2026-11-27 21 → 2026-12-26 23（+2）
+2026-11-28 21 → 2026-12-27 23（+2）
 
 
 ---

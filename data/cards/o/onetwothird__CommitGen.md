@@ -46,13 +46,13 @@ Go 编写的命令行工具，读取 git 暂存变更生成 Conventional Commit 
 
 ```mermaid
 xychart-beta
-    title "onetwothird/CommitGen 星数(近 3 点)"
-    x-axis ["2026-12-09", "2026-12-16", "2026-12-26"]
+    title "onetwothird/CommitGen 星数(近 4 点)"
+    x-axis ["2026-12-09", "2026-12-16", "2026-12-26", "2026-12-27"]
     y-axis "stars" 2 --> 12
-    line [3, 4, 11]
+    line [3, 4, 11, 11]
 ```
 
-2026-12-09 3 → 2026-12-26 11（+8）
+2026-12-09 3 → 2026-12-27 11（+8）
 
 
 ---

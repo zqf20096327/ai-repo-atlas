@@ -41,6 +41,18 @@
 > L32: > **家机负责决策，本机负责高速感知与执行。**
 > L101: > **如何接入你自己的家机？** 两种方式任选：① 在 `config.yaml` 填写 OpenAI 兼容多模态模型 API 或自定义 HTTP 游戏通道，直接通过 CLI 调用；② 保持 `play.py serve --
 
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "linqiuyan22/cyber-handheld 星数(近 2 点)"
+    x-axis ["2026-12-26", "2026-12-27"]
+    y-axis "stars" 3 --> 9
+    line [4, 8]
+```
+
+2026-12-26 4 → 2026-12-27 8（+4）
+
 
 ---
 *卡片 v1 · prompt 1.4 · 生成 2026-12-26 · 置信度 high · 依据 README sha `89152284c430` · [字段定义](../../DATASET.md)*

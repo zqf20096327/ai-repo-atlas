@@ -42,13 +42,13 @@
 
 ```mermaid
 xychart-beta
-    title "cartercpp/ml-from-scratch 星数(近 2 点)"
-    x-axis ["2026-11-27", "2026-12-26"]
-    y-axis "stars" 20 --> 26
-    line [21, 25]
+    title "cartercpp/ml-from-scratch 星数(近 3 点)"
+    x-axis ["2026-11-28", "2026-12-26", "2026-12-27"]
+    y-axis "stars" 20 --> 29
+    line [21, 25, 28]
 ```
 
-2026-11-27 21 → 2026-12-26 25（+4）
+2026-11-28 21 → 2026-12-27 28（+7）
 
 
 ---

@@ -41,6 +41,18 @@
 > L43: 3. **The first pass looks for problems,** with PR-Agent or
 > L45: 4. **The second pass tries to knock each one down.** To survive, a problem needs an input that breaks and a quoted 
 
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "zaynstackdev/codebilli-action 星数(近 2 点)"
+    x-axis ["2026-12-26", "2026-12-27"]
+    y-axis "stars" 8 --> 10
+    line [9, 9]
+```
+
+2026-12-26 9 → 2026-12-27 9（+0）
+
 
 ---
 *卡片 v1 · prompt 1.4 · 生成 2026-12-26 · 置信度 high · 依据 README sha `69aa82d85e53` · [字段定义](../../DATASET.md)*

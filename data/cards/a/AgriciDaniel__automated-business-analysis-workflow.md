@@ -43,13 +43,13 @@
 
 ```mermaid
 xychart-beta
-    title "AgriciDaniel/automated-business-analysis-workflow 星数(近 5 点)"
-    x-axis ["2026-11-27", "2026-11-28", "2026-12-06", "2026-12-19", "2026-12-26"]
-    y-axis "stars" 229 --> 234
-    line [230, 231, 232, 233, 233]
+    title "AgriciDaniel/automated-business-analysis-workflow 星数(近 4 点)"
+    x-axis ["2026-11-28", "2026-12-06", "2026-12-19", "2026-12-27"]
+    y-axis "stars" 230 --> 234
+    line [231, 232, 233, 233]
 ```
 
-2026-11-27 230 → 2026-12-26 233（+3）
+2026-11-28 231 → 2026-12-27 233（+2）
 
 
 ---

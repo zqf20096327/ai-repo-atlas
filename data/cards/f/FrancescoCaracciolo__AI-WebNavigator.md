@@ -45,12 +45,12 @@ Newelle（GNOME 平台的本地 AI 助手）的扩展：LLM 可打开 Newelle �
 ```mermaid
 xychart-beta
     title "FrancescoCaracciolo/AI-WebNavigator 星数(近 3 点)"
-    x-axis ["2026-11-27", "2026-11-29", "2026-12-26"]
+    x-axis ["2026-11-28", "2026-11-29", "2026-12-27"]
     y-axis "stars" 58 --> 61
     line [59, 60, 60]
 ```
 
-2026-11-27 59 → 2026-12-26 60（+1）
+2026-11-28 59 → 2026-12-27 60（+1）
 
 
 ---

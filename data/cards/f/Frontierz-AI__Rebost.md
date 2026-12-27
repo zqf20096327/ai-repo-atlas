@@ -2,9 +2,9 @@
 
 ⭐ 54 · Rust · MIT · 推送 2026-12-26 · [GitHub](https://github.com/Frontierz-AI/Rebost) · [官网](https://rebost.ai/) · 组织维护
 
-**本地运行的桌面 AI 文档问答应用：对本地文件提问并给出引用**
+**本地桌面应用：对本地文件问答并生成文档，数据不出机器**
 
-面向 Mac、Windows 与 Linux 的桌面应用（MIT 许可、无需账号），在本机运行下载好的 AI 模型，对用户文件夹（Shelf）中的文档进行检索问答，答案附带可溯源的文件引用。核心机制：Shelf 索引文件夹内容（默认上限 1,000 个文件）、Recipe 复用提示词、House rules 全局指令、默认关闭的联网查询开关。语音输入与录音转写由 whisper.cpp 在本地完成。文档不上传，网络仅用于下载模型与检查更新。
+基于 Tauri/Rust/Svelte 的桌面应用，覆盖 Mac、Windows 与 Linux，在安装机器上运行 AI 并对本地文档回答问题。核心机制：通过 Shelf 将文件夹挂入检索，回答附引用并链接到源文件；Recipe 保存可复用提示词，House rules 是全局固定指令；语音转写用 whisper.cpp 本地完成；可生成 Word/Markdown/HTML/CSV 等文件并整理 Shelf 文件夹。MIT 许可、免费、无账号。文档不上传，联网仅用于下载 AI 与检查更新，Online 检索默认关闭。
 
 ## 筛选速览
 
@@ -20,40 +20,40 @@
 
 ## 能力要点
 
-- 本地模型生成回答，每个答案引用所依据的源文件
-- Shelf 机制将文件夹链接为可检索知识库，支持 PDF/Word/Excel/EPUB 等格式
-- whisper.cpp 本地语音转写，支持录音时间点引用与会议纪要草稿
-- Chat 可生成 Word/Markdown/HTML/CSV 等文件并整理文件夹（操作需确认）
+- 本地 RAG：Shelf 挂接文件夹，回答附可点击的文件引用
+- whisper.cpp 本地语音转写，支持 MP3/M4A/WAV/FLAC/OGG 及时间戳引用
+- Recipes 保存提示词，House rules 全局生效；可读取 PDF/Office/EPUB/邮件等格式
+- 支持本地图像问答、文件生成与受审批的文件夹整理
 
 ## 适用场景
 
-- 对本地文档库提问并获得带文件出处的回答
-- 团队每人独立安装，共享文件夹各自索引，不经中间服务器
-- 离线环境（无联网）下处理录音转写与文档检索
-- 用 Recipe 与 House rules 固化重复性问答流程
+- 在本地向 AI 提问并引用自己的文档
+- 团队各装一份，指向共享文件夹协作，无需服务器
+- 转写会议录音并起草会议纪要
+- 按行业模板（律所、税务、物业等）一键启用预设 Recipes
 
 ## 场景标签
 
-`文档问答` `语音识别` · 领域:知识与检索
+`RAG` `文档问答` `语音识别` · 领域:知识与检索
 
 ## 证据(README 行号)
 
 > L7: Rebost is a desktop application for Mac, Windows, and Linux. It runs an AI on the machine where it is installed and 
 > L9: Documents reach the AI through a Shelf, a folder on the same machine that a conversation can be pointed at. Chat sea
-> L11: The first launch offers an AI sized for the machine's memory and downloads it. That file stays on disk, and every l
+> L73: With voice on, the microphone button in the composer (⌘⇧D on a Mac, Ctrl+Shift+D on Windows and Linux) writes what 
 
 ## 星数曲线
 
 ```mermaid
 xychart-beta
     title "Frontierz-AI/Rebost 星数(近 4 点)"
-    x-axis ["2026-11-27", "2026-12-09", "2026-12-14", "2026-12-26"]
+    x-axis ["2026-11-28", "2026-12-09", "2026-12-14", "2026-12-27"]
     y-axis "stars" 51 --> 55
     line [52, 53, 54, 54]
 ```
 
-2026-11-27 52 → 2026-12-26 54（+2）
+2026-11-28 52 → 2026-12-27 54（+2）
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-23 · 置信度 mid · 依据 README sha `22736a65bcf7` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-27 · 置信度 mid · 依据 README sha `c98a62bf934d` · [字段定义](../../DATASET.md)*

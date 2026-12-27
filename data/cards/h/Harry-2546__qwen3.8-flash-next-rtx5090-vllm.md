@@ -41,6 +41,18 @@
 > L73: |Engine|upstream vLLM nightly `c389fd6fa` (2026-12-23), unmodified image, 73 patched or added files mounted read-on
 > L92: 1. **Use upstream vLLM and mount the few unmerged fixes you need over an unmodified image.** Each patch stays a sep
 
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "Harry-2546/qwen3.8-flash-next-rtx5090-vllm 星数(近 2 点)"
+    x-axis ["2026-12-26", "2026-12-27"]
+    y-axis "stars" 7 --> 13
+    line [8, 12]
+```
+
+2026-12-26 8 → 2026-12-27 12（+4）
+
 
 ---
 *卡片 v1 · prompt 1.4 · 生成 2026-12-26 · 置信度 high · 依据 README sha `d0555214694a` · [字段定义](../../DATASET.md)*

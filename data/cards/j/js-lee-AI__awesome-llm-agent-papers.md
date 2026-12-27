@@ -1,10 +1,10 @@
 # js-lee-AI/awesome-llm-agent-papers
 
-⭐ 126 · Python · MIT · 推送 2026-12-26 · [GitHub](https://github.com/js-lee-AI/awesome-llm-agent-papers) · 个人维护 · 中文 README
+⭐ 126 · Python · MIT · 推送 2026-12-26 · [GitHub](https://github.com/js-lee-AI/awesome-llm-agent-papers) · 个人维护
 
-**LLM 智能体论文策展清单：规划、记忆、工具、多智能体**
+**LLM agent 论文阅读清单：228+ 篇按功能分类注释**
 
-以清单形式收录 200+ 篇 LLM 智能体相关论文，按综述配套的十类结构组织（综述、架构、规划、记忆、工具使用、多智能体、环境、应用、评测、安全），每条附一句贡献说明、发表场合年份及官方代码链接；另含 10 篇入门 Starter Kit 与 2026 年关注度条目，配套同名综述（DOI 在列）及 GitBook 在线书。MIT 许可，接受 PR 更新，README 提供六种语言版本切换。
+作为配套综述《LLM Agents: A Survey》的论文清单，收录 228 篇以上参考文献，按 Surveys、Architectures、Planning、Memory、Tool Use、Multi-Agent、Environments、Applications、Evaluation、Safety 十个功能板块组织。每条条目附一行贡献说明、发表会议/年份，存在官方实现时给出 [code] 链接。另含 10 篇入门 Starter Kit、2026 年 10 篇关注列表，并提供 GitBook 在线书版本，持续更新，接受 PR。无代码、无安装，纯文献目录。
 
 ## 筛选速览
 
@@ -20,16 +20,16 @@
 
 ## 能力要点
 
-- 228+ 篇论文按十类功能结构组织，持续更新
-- 每条带一句话注释、venue/年份与 [code] 官方实现链接
-- Starter Kit 提供 10 篇入门论文及阅读理由
-- 配套综述 PDF、GitBook 在线书与姊妹清单（524 篇 agent loop 论文）
+- 228+ 篇论文按 10 个功能板块组织，附一行注释与 venue 年份
+- 10 篇 Starter Kit 入门清单与逐篇阅读理由
+- 存在官方实现时附 [code] 链接
+- 配套 GitBook 在线书，支持 6 种语言切换
 
 ## 适用场景
 
-- 入门 LLM 智能体领域时按 Starter Kit 顺序阅读
-- 为智能体研究选题查找规划/记忆/评测方向的论文
-- 需要论文官方代码实现时按条目索引定位
+- 入门 LLM agent 研究时按顺序阅读核心论文
+- 查找 planning/memory/tool use 等特定方向的代表工作
+- 为综述或课程准备参考文献列表
 
 ## 场景标签
 
@@ -45,14 +45,14 @@
 
 ```mermaid
 xychart-beta
-    title "js-lee-AI/awesome-llm-agent-papers 星数(近 7 点)"
-    x-axis ["2026-11-27", "2026-11-28", "2026-12-19", "2026-12-20", "2026-12-22", "2026-12-24", "2026-12-26"]
-    y-axis "stars" 118 --> 127
-    line [119, 122, 123, 124, 125, 126, 126]
+    title "js-lee-AI/awesome-llm-agent-papers 星数(近 6 点)"
+    x-axis ["2026-11-28", "2026-12-19", "2026-12-20", "2026-12-22", "2026-12-24", "2026-12-27"]
+    y-axis "stars" 121 --> 127
+    line [122, 123, 124, 125, 126, 126]
 ```
 
-2026-11-27 119 → 2026-12-26 126（+7）
+2026-11-28 122 → 2026-12-27 126（+4）
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-23 · 置信度 high · 依据 README sha `407e7a724207` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-27 · 置信度 high · 依据 README sha `edfd74f01d36` · [字段定义](../../DATASET.md)*

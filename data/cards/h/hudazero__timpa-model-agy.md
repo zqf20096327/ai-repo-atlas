@@ -41,6 +41,18 @@ Antigravity 的插件，将用户自选提供商的模型替换 Google 默认模
 > L5: Penyedia yang didukung: paket ChatGPT, OpenAI, Anthropic, Google Gemini, OpenRouter, DeepSeek, Groq, Mistral, xAI, M
 > L188: |`lib/providers.mjs`|Sambungan ke format OpenAI dan Anthropic|
 
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "hudazero/timpa-model-agy 星数(近 2 点)"
+    x-axis ["2026-12-26", "2026-12-27"]
+    y-axis "stars" 2 --> 4
+    line [3, 3]
+```
+
+2026-12-26 3 → 2026-12-27 3（+0）
+
 
 ---
 *卡片 v1 · prompt 1.4 · 生成 2026-12-26 · 置信度 high · 依据 README sha `01346e94fd27` · [字段定义](../../DATASET.md)*

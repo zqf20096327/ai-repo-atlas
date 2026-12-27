@@ -41,6 +41,18 @@
 > L10: $ bazel-bin/llm stories15M.bin -z tokenizer.bin -i "Once upon a time" -t 0 -n 60 -j 4 --q8
 > L48: You need x86-64 Linux. `//:llm` needs a processor with AVX-512, including VNNI, VBMI, VBMI2 and VPOPCNTDQ, such as 
 
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "bruce3401/llm.rattle 星数(近 2 点)"
+    x-axis ["2026-12-26", "2026-12-27"]
+    y-axis "stars" 2 --> 4
+    line [3, 3]
+```
+
+2026-12-26 3 → 2026-12-27 3（+0）
+
 
 ---
 *卡片 v1 · prompt 1.4 · 生成 2026-12-26 · 置信度 high · 依据 README sha `3d4b597d24b7` · [字段定义](../../DATASET.md)*

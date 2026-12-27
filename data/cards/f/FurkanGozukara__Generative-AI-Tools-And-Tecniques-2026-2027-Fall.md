@@ -47,12 +47,12 @@ SECourses 出品的 14 讲教程系列，覆盖图像、视频、语音、音乐
 ```mermaid
 xychart-beta
     title "FurkanGozukara/Generative-AI-Tools-And-Tecniques-2026-2027-Fall 星数(近 2 点)"
-    x-axis ["2026-12-25", "2026-12-26"]
+    x-axis ["2026-12-25", "2026-12-27"]
     y-axis "stars" 17 --> 19
     line [18, 18]
 ```
 
-2026-12-25 18 → 2026-12-26 18（+0）
+2026-12-25 18 → 2026-12-27 18（+0）
 
 
 ---

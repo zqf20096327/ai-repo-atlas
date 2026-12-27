@@ -41,6 +41,18 @@
 > L16: - **No protocol conversion:** OpenAI-shape routes (`/v1/chat/completions`, `/v1/responses`, `/v1/embeddings`) go to
 > L23: - Limits are per process (no Redis, no multi-node sharing); there is no web console, user accounts, billing, or ima
 
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "NHTanvir/tiny-ai-gateway 星数(近 2 点)"
+    x-axis ["2026-12-26", "2026-12-27"]
+    y-axis "stars" 2 --> 4
+    line [3, 3]
+```
+
+2026-12-26 3 → 2026-12-27 3（+0）
+
 
 ---
 *卡片 v1 · prompt 1.4 · 生成 2026-12-26 · 置信度 high · 依据 README sha `435e3f4cfa14` · [字段定义](../../DATASET.md)*

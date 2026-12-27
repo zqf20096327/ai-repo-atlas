@@ -45,12 +45,12 @@ Echo 追踪 Solana 代币的 Crypto Twitter 提及，将相似声明聚类为叙
 ```mermaid
 xychart-beta
     title "EchoSentiment/Echo 星数(近 2 点)"
-    x-axis ["2026-11-27", "2026-12-26"]
+    x-axis ["2026-11-28", "2026-12-27"]
     y-axis "stars" 24 --> 26
     line [25, 25]
 ```
 
-2026-11-27 25 → 2026-12-26 25（+0）
+2026-11-28 25 → 2026-12-27 25（+0）
 
 
 ---

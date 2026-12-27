@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "sfxnz/DeepSeek-V4.1-Flash-1214-EXL3-2.78bpw-vLLM-2x-DGX-Spark 星数(近 2 点)"
-    x-axis ["2026-12-25", "2026-12-26"]
+    x-axis ["2026-12-25", "2026-12-27"]
     y-axis "stars" 2 --> 4
     line [3, 3]
 ```
 
-2026-12-25 3 → 2026-12-26 3（+0）
+2026-12-25 3 → 2026-12-27 3（+0）
 
 
 ---

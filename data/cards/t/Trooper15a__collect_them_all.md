@@ -45,13 +45,13 @@
 
 ```mermaid
 xychart-beta
-    title "Trooper15a/collect_them_all 星数(近 2 点)"
-    x-axis ["2026-12-23", "2026-12-26"]
-    y-axis "stars" 11 --> 15
-    line [12, 14]
+    title "Trooper15a/collect_them_all 星数(近 3 点)"
+    x-axis ["2026-12-23", "2026-12-26", "2026-12-27"]
+    y-axis "stars" 11 --> 17
+    line [12, 14, 16]
 ```
 
-2026-12-23 12 → 2026-12-26 14（+2）
+2026-12-23 12 → 2026-12-27 16（+4）
 
 
 ---

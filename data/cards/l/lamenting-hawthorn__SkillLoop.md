@@ -41,6 +41,18 @@ SkillLoop 是面向 AI agent 的本地学习治理层，以 sidecar 形式运行
 > L24: It runs as a **local sidecar** beside an agent runtime, ingests completed traces, normalizes them, evaluates them, 
 > L53: SkillLoop       = evaluates traces and governs learning
 
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "lamenting-hawthorn/SkillLoop 星数(近 2 点)"
+    x-axis ["2026-12-26", "2026-12-27"]
+    y-axis "stars" 9 --> 11
+    line [10, 10]
+```
+
+2026-12-26 10 → 2026-12-27 10（+0）
+
 
 ---
 *卡片 v1 · prompt 1.4 · 生成 2026-12-26 · 置信度 high · 依据 README sha `b351e20960de` · [字段定义](../../DATASET.md)*

@@ -41,6 +41,18 @@
 > L23: - **Embeddable First**: Use `felo` directly as a Rust library (`crates/felo`) inside your own server, TUI, or deskt
 > L87: - An OpenAI Chat Completions–compatible endpoint and API key (OpenAI, DeepSeek, OpenRouter, Ollama, vLLM, etc.)
 
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "wangtao94/felo 星数(近 2 点)"
+    x-axis ["2026-12-26", "2026-12-27"]
+    y-axis "stars" 2 --> 4
+    line [3, 3]
+```
+
+2026-12-26 3 → 2026-12-27 3（+0）
+
 
 ---
 *卡片 v1 · prompt 1.4 · 生成 2026-12-26 · 置信度 high · 依据 README sha `f3b1a0be2dd1` · [字段定义](../../DATASET.md)*

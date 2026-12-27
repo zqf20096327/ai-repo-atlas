@@ -1,10 +1,10 @@
 # logicplanes/kaeso
 
-⭐ 107 · Rust · MIT · 推送 2026-12-26 · [GitHub](https://github.com/logicplanes/kaeso) · [官网](https://kaeso.app) · 个人维护 · 中文 README
+⭐ 107 · Rust · MIT · 推送 2026-12-26 · [GitHub](https://github.com/logicplanes/kaeso) · [官网](https://kaeso.app) · 个人维护
 
-**自托管 AI 网关：统一 API 接入多家模型并控制预算路由**
+**自托管的 AI 网关：统一 API 接入多家模型并做预算与路由管控**
 
-用 Rust 编写的开源（MIT，无付费版）自托管 AI 网关：应用保留现有 OpenAI/Anthropic/Gemini/ElevenLabs SDK，由网关翻译转发至 52 个 provider 及本地 vLLM/Ollama/LM Studio/llama.cpp。控制面提供路由与故障转移、按组织/项目/成员/密钥的硬预算、脱敏 guardrails、请求日志、SSO/SCIM 与审计、MCP portal、版本化 evals。默认依赖 PostgreSQL、ClickHouse 与 Valkey，提供一键安装脚本、`kaeso up` 本地启动及 Render/AWS/Kubernetes 等多平台部署。
+用 Rust 编写的开源 AI 网关，将 52 个模型提供方与本地运行时整合到单一 API 后端；应用保留原有 OpenAI、Anthropic、Gemini 或 ElevenLabs SDK，由 Kaeso 做协议转换。控制面提供回退与重试路由、按组织/项目/成员/密钥的硬软预算、敏感信息屏蔽、成本日志、SSO 与 SCIM、MCP 门户以及版本化评测。通过安装脚本或 Docker 在 Linux 服务器启动，依赖 PostgreSQL、ClickHouse 与 Valkey，也可部署到各云平台与 Kubernetes。MIT 许可，无付费版本。
 
 ## 筛选速览
 
@@ -20,17 +20,16 @@
 
 ## 能力要点
 
-- 52 个 provider 统一为一个 API，兼容各家 SDK 的自动翻译
-- 硬/软预算控制与 key 池、fallback、加权分流
-- SSO、SCIM、角色与审计日志；MCP portal 供 claude.ai/ChatGPT 等客户端使用
-- 版本化 prompts、数据集与评分的 evals 功能
+- 52 个 provider 经协议转换接入统一 API，兼容各家官方 SDK
+- 硬/软预算按组织、项目、成员或密钥分级控制
+- 回退、重试、加权分流与密钥池路由
+- MCP 门户向 claude.ai、ChatGPT 等客户端暴露自建 MCP 服务器
 
 ## 适用场景
 
-- 为团队自托管一个统一入口管理多家模型 API 密钥与用量预算
-- 应用不改代码即可切换或 fallback 到其他模型 provider
-- 接入本地 vLLM/Ollama 等模型并与云端模型共用一套路由
-- 为 claude.ai、ChatGPT 等客户端托管 MCP 服务器门户
+- 为团队统一管理多个模型 API 密钥与预算
+- 在同一后端下切换云端与本地模型并配置故障回退
+- 给内部应用提供带日志与成本核算的 LLM 网关
 
 ## 场景标签
 
@@ -40,20 +39,19 @@
 
 > L6:  The open-source AI gateway you run yourself
 > L57: Apps keep their OpenAI, Anthropic, Gemini or ElevenLabs SDK, and Kaeso translates for each of the 52 providers and 
-> L63:  Routes Fallbacks, retries, weighted splits and key pools
 
 ## 星数曲线
 
 ```mermaid
 xychart-beta
     title "logicplanes/kaeso 星数(近 14 点)"
-    x-axis ["2026-11-27", "2026-12-04", "2026-12-05", "2026-12-09", "2026-12-10", "2026-12-13", "2026-12-17", "2026-12-18", "2026-12-19", "2026-12-21", "2026-12-22", "2026-12-23", "2026-12-24", "2026-12-26"]
+    x-axis ["2026-11-28", "2026-12-04", "2026-12-05", "2026-12-09", "2026-12-10", "2026-12-13", "2026-12-17", "2026-12-18", "2026-12-19", "2026-12-21", "2026-12-22", "2026-12-23", "2026-12-24", "2026-12-27"]
     y-axis "stars" 58 --> 111
     line [62, 65, 66, 68, 91, 92, 93, 98, 99, 100, 102, 106, 107, 107]
 ```
 
-2026-11-27 62 → 2026-12-26 107（+45）
+2026-11-28 62 → 2026-12-27 107（+45）
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-25 · 置信度 high · 依据 README sha `6ad62597ce6c` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-27 · 置信度 high · 依据 README sha `34ab53bd88bc` · [字段定义](../../DATASET.md)*

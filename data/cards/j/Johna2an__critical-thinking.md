@@ -41,6 +41,18 @@
 > L17: **critical-thinking** is an open-source Agent Skill for Claude Code and Claude-based agents that makes Claude reaso
 > L25: |What|An Agent Skill: one operating manual (SKILL.md) + 9 reference libraries + 51 book teaching files, all markdow
 
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "Johna2an/critical-thinking 星数(近 2 点)"
+    x-axis ["2026-12-26", "2026-12-27"]
+    y-axis "stars" 9 --> 12
+    line [10, 11]
+```
+
+2026-12-26 10 → 2026-12-27 11（+1）
+
 
 ---
 *卡片 v1 · prompt 1.4 · 生成 2026-12-26 · 置信度 high · 依据 README sha `a7e13b6ba544` · [字段定义](../../DATASET.md)*

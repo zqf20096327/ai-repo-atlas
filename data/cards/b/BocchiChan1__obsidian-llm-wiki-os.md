@@ -41,6 +41,18 @@
 > L27: > A public, ready-to-adopt architecture blueprint and starter kit for turning any fresh or existing Obsidian knowle
 > L30: > - **For Non-Developers & Knowledge Designers**: Understand the entire architecture and knowledge taxonomy right a
 
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "BocchiChan1/obsidian-llm-wiki-os 星数(近 2 点)"
+    x-axis ["2026-12-26", "2026-12-27"]
+    y-axis "stars" 2 --> 5
+    line [3, 4]
+```
+
+2026-12-26 3 → 2026-12-27 4（+1）
+
 
 ---
 *卡片 v1 · prompt 1.4 · 生成 2026-12-26 · 置信度 mid · 依据 README sha `310668f3dda2` · [字段定义](../../DATASET.md)*

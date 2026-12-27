@@ -38,6 +38,18 @@
 > L3: A curated list of awesome AI tools and applications. Visit https://www.aitoollist.org for a searchable interface.
 > L8: （略）
 
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "aitoollist/awesome-ai-tool-list 星数(近 2 点)"
+    x-axis ["2026-12-26", "2026-12-27"]
+    y-axis "stars" 24 --> 26
+    line [25, 25]
+```
+
+2026-12-26 25 → 2026-12-27 25（+0）
+
 
 ---
 *卡片 v1 · prompt 1.4 · 生成 2026-12-26 · 置信度 high · 依据 README sha `aabfc02027eb` · [字段定义](../../DATASET.md)*

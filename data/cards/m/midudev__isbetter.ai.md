@@ -2,15 +2,15 @@
 
 ⭐ 65 · TypeScript · NOASSERTION · 推送 2026-12-25 · [GitHub](https://github.com/midudev/isbetter.ai) · [官网](https://isbetter.ai) · 个人维护
 
-**在浏览器中盲测对比多个 AI 模型输出的对决式竞技场**
+**在同一提示词下盲测对比多个 AI 模型的输出、速度与成本**
 
-一个 bring-your-own-keys 的模型对比工具：同一 prompt 发给最多 6 个模型，逐流式显示回答，提供原始输出、抽取代码与沙箱实时预览三种视图，并统计总耗时、首 token 时间、生成速度、token 数与成本。支持盲评模式、可分享的对战链接、本地历史。另含站点部分：Google 登录的盲对决投票、Bradley–Terry 排行榜与录制目录，部署在 Cloudflare Workers/D1/R2，需 Node ≥24 与 pnpm。API key 仅存浏览器 localStorage。
+一个模型对比平台：让两个匿名模型回答同一提示词，用户盲选更优结果后揭示来源，投票汇总为 Bradley–Terry 公共排行榜，附速度、token 与成本数据。自带 Playground，支持同时向最多 6 个模型发起同一提示并流式查看结果，可提取代码并在沙箱中实时预览。密钥保存在浏览器 localStorage，不经过其服务器。基于 Astro + Cloudflare Workers/D1/R2 构建，投票需 Google 登录，完整榜单与对决功能需本地配置 D1/R2 及 OAuth 凭据。
 
 ## 筛选速览
 
 | 维度 | 判定 | 备注 |
 |---|---|---|
-| AI 角色 | `ai-native` | 本体是模型或模型工具 |
+| AI 角色 | `ai-ecosystem` | LLM/agent 周边工具 |
 | 许可风险 | `none` | NOASSERTION |
 | 部署形态 | `library` | 以包/库形式分发 |
 | 模型依赖 | local-ok | 支持本地模型 |
@@ -20,16 +20,16 @@
 
 ## 能力要点
 
-- 同一 prompt 同时跑最多 6 个模型，流式对比输出
-- 盲评模式隐藏并打乱模型身份，投票后揭示
-- 对战指标含 TTFT、生成速度、token 与估算成本
-- key 存 localStorage，不经过服务器
+- 盲测对决：匿名双模型同题作答，投票后揭示来源
+- Playground 同一提示最多对 6 个模型流式对比，含首 token 时间、生成速度、成本指标
+- 支持 12 类接入渠道，含任何 OpenAI 兼容本地服务器（Ollama、LM Studio、llama.cpp）
+- 密钥仅存浏览器 localStorage，服务器不经手 API key
 
 ## 适用场景
 
-- 用自己的 API key 并排对比几个模型的回答质量
-- 对比不同模型生成网页/游戏/3D 场景的代码效果
-- 查看某模型的速度与成本指标后再选型
+- 盲选判断哪个模型的输出更适合我的任务
+- 对比各模型的生成速度、token 用量与成本
+- 在本地通过 OpenAI 兼容服务器对比自托管模型
 
 ## 场景标签
 
@@ -38,21 +38,21 @@
 ## 证据(README 行号)
 
 > L14: - **Playground** — the original bring-your-own-keys arena at `/playground`:
-> L18: - **Side-by-side battles** — run one prompt against up to 6 models at once and watch every answer stream in.
-> L24: - **Bring your own keys** — Direct provider keys stay in `localStorage`. OpenCode uses a local pairing code. API ke
+> L26: ## Supported providers
+> L66: - Streaming responses over SSE with a per-provider registry (`src/scripts/providers/`)
 
 ## 星数曲线
 
 ```mermaid
 xychart-beta
     title "midudev/isbetter.ai 星数(近 5 点)"
-    x-axis ["2026-11-27", "2026-12-14", "2026-12-18", "2026-12-19", "2026-12-26"]
+    x-axis ["2026-11-28", "2026-12-14", "2026-12-18", "2026-12-19", "2026-12-27"]
     y-axis "stars" 61 --> 66
     line [62, 63, 64, 65, 65]
 ```
 
-2026-11-27 62 → 2026-12-26 65（+3）
+2026-11-28 62 → 2026-12-27 65（+3）
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-18 · 置信度 high · 依据 README sha `57e5dbb1aae1` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-27 · 置信度 high · 依据 README sha `10092b09ee6b` · [字段定义](../../DATASET.md)*

@@ -42,6 +42,18 @@ ViVút 将越南语文本转成语音，提供 Python 包、JavaScript 包（含
 > L48: - The model is inside the package: 3.8 MB for Python (the download with its dependencies, ONNX Runtime, NumPy and a
 > L51: - Streaming from an LLM: `tts.stream()` takes the stream of OpenAI, Gemini, Anthropic or a local model as it is, an
 
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "toantranct/vivut-tts 星数(近 2 点)"
+    x-axis ["2026-12-26", "2026-12-27"]
+    y-axis "stars" 6 --> 9
+    line [7, 8]
+```
+
+2026-12-26 7 → 2026-12-27 8（+1）
+
 
 ---
 *卡片 v1 · prompt 1.4 · 生成 2026-12-26 · 置信度 high · 依据 README sha `d7b23f1ec314` · [字段定义](../../DATASET.md)*

@@ -42,6 +42,18 @@ REK 是面向授权安全测试的本地控制台，运行在本机 127.0.0.1，
 > L52: |Findings|Possible issues and their evidence, waiting for your review|
 > L173: |`rek_agent/`|Research console, agents and engine|
 
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "workflow-builder/rek 星数(近 2 点)"
+    x-axis ["2026-12-26", "2026-12-27"]
+    y-axis "stars" 28 --> 32
+    line [29, 31]
+```
+
+2026-12-26 29 → 2026-12-27 31（+2）
+
 
 ---
 *卡片 v1 · prompt 1.4 · 生成 2026-12-26 · 置信度 high · 依据 README sha `da420e8e0de5` · [字段定义](../../DATASET.md)*

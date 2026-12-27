@@ -44,12 +44,12 @@ SAP LeanIX 官方发布的 Agent Skills 集合：以 sap-leanix 插件打包自�
 ```mermaid
 xychart-beta
     title "SAP/leanix-ai-plugins 星数(近 2 点)"
-    x-axis ["2026-11-27", "2026-12-26"]
+    x-axis ["2026-11-28", "2026-12-27"]
     y-axis "stars" 11 --> 13
     line [12, 12]
 ```
 
-2026-11-27 12 → 2026-12-26 12（+0）
+2026-11-28 12 → 2026-12-27 12（+0）
 
 
 ---

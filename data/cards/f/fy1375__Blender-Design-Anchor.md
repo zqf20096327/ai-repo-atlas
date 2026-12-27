@@ -45,13 +45,13 @@
 
 ```mermaid
 xychart-beta
-    title "fy1375/Blender-Design-Anchor 星数(近 2 点)"
-    x-axis ["2026-12-14", "2026-12-26"]
+    title "fy1375/Blender-Design-Anchor 星数(近 3 点)"
+    x-axis ["2026-12-14", "2026-12-26", "2026-12-27"]
     y-axis "stars" 14 --> 17
-    line [15, 16]
+    line [15, 16, 16]
 ```
 
-2026-12-14 15 → 2026-12-26 16（+1）
+2026-12-14 15 → 2026-12-27 16（+1）
 
 
 ---

@@ -45,12 +45,12 @@ AIcademy 是一个类似 Udemy 的 LMS 平台的前端仓库：学生可购买�
 ```mermaid
 xychart-beta
     title "abhiram-ar/aicademy-fontend 星数(近 2 点)"
-    x-axis ["2026-11-27", "2026-12-26"]
+    x-axis ["2026-11-28", "2026-12-27"]
     y-axis "stars" 17 --> 19
     line [18, 18]
 ```
 
-2026-11-27 18 → 2026-12-26 18（+0）
+2026-11-28 18 → 2026-12-27 18（+0）
 
 
 ---

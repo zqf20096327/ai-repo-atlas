@@ -46,12 +46,12 @@ TypeScript 库与 CLI（`sfs`）：输入产品描述或 URL，经 LLM 规划搜
 ```mermaid
 xychart-beta
     title "shutiancheng/short-form-searcher 星数(近 2 点)"
-    x-axis ["2026-11-27", "2026-12-26"]
+    x-axis ["2026-11-28", "2026-12-27"]
     y-axis "stars" 6 --> 8
     line [7, 7]
 ```
 
-2026-11-27 7 → 2026-12-26 7（+0）
+2026-11-28 7 → 2026-12-27 7（+0）
 
 
 ---

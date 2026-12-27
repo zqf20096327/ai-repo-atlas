@@ -41,6 +41,18 @@
 > L15: - **二维插件化引擎注册表**：以 `(model_family, engine_id)` 解耦管理模型家族与训练引擎，支持在总工作台一键切换 `MOSS-Image / Kohaku`、`Anima / Fizgig`、`Kr
 > L93: - **M4（已完成）**：新增单文件自包含 `train_fizgig_cloud.py` 与 `core/kaggle_bridge.py` 双引擎路由，打通 Kaggle 双卡 T4 / 单卡云端闭环。
 
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "abysschaos/lohnaz-trainer 星数(近 2 点)"
+    x-axis ["2026-12-26", "2026-12-27"]
+    y-axis "stars" 11 --> 13
+    line [12, 12]
+```
+
+2026-12-26 12 → 2026-12-27 12（+0）
+
 
 ---
 *卡片 v1 · prompt 1.4 · 生成 2026-12-26 · 置信度 high · 依据 README sha `801a88c3d2c3` · [字段定义](../../DATASET.md)*

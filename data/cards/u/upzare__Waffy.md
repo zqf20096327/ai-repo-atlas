@@ -2,9 +2,9 @@
 
 ⭐ 71 · TypeScript · Apache-2.0 · 推送 2026-12-26 · [GitHub](https://github.com/upzare/Waffy) · [官网](https://waffy.io) · 个人维护
 
-**开源 Chrome AI 浏览器助手：总结、写作与自动化**
+**Chrome 浏览器 AI 助手扩展：网页摘要、写作与自动化**
 
-Waffy 是面向 Chrome 及兼容 Chromium 浏览器的开源 AI 助手扩展，提供网页总结、跨标签页研究、页面内起草改写文本、浏览器自动化以及本地 ARM64 Debian 虚拟机（Waffy's Computer）执行任务。支持登录账号或手动配置模型来源（内置浏览器 AI、Ollama/LM Studio 本地服务、自带 API key 的云服务商），可接入 MCP 服务器工具、导入 SKILL.md 格式的可复用 Agent Skills，并带跨会话记忆功能。可从 Chrome 商店安装或用 Bun 从源码构建。
+面向 Chrome 及兼容 Chromium 浏览器的开源 AI 助手扩展，提供网页摘要与聊天、跨标签页检索研究、页面内文本起草改写、浏览器自动化、可复用 Agent Skills、MCP 工具集成与跨会话记忆。安装时附带一个本地 ARM64 Debian 虚拟机（Waffy's Computer），可执行命令行任务。模型接入支持官方账号、浏览器内置 AI、本地服务器与多家云供应商 API key，按阶段（Chat/Computer/Planning/Execution 等）分别配置模型。可从 Chrome 商店安装或用 Bun 从源码构建。
 
 ## 筛选速览
 
@@ -20,39 +20,39 @@ Waffy 是面向 Chrome 及兼容 Chromium 浏览器的开源 AI 助手扩展，�
 
 ## 能力要点
 
-- 六阶段模型配置：Chat/Computer/Planning/Execution/Output/Step 各自选模型
-- 内置 MCP 客户端，可发现并调用 Model Context Protocol 服务器工具
-- 内置本地 ARM64 Debian 虚拟机，支持 /computer 执行任务与文件夹共享
-- 支持 Ollama、LM Studio 等 OpenAI 兼容本地端点及多种云服务商
+- 内置 MCP 客户端，可发现并调用外部 MCP 服务器工具
+- 安装即提供本地 ARM64 Debian 虚拟机，支持命令执行、端口预览与文件夹共享
+- 按阶段配置模型，支持本地 Ollama/LM Studio 与多家云 API
+- 导入 SKILL.md 格式的可复用 Agent Skills
 
 ## 适用场景
 
-- 在网页上直接总结内容、草拟回复、修正语法或调整语气
-- 让助手自动填写表单、点击流程、跨标签页完成重复操作
-- 在本地虚拟机中克隆仓库、安装依赖、跑测试并预览 Web 应用
-- 导入 SKILL.md 技能以复用比价、审页、研究笔记等流程
+- 总结网页内容并对多个标签页做对比研究
+- 在页面输入框中直接起草或改写回复
+- 让 AI 自动填写表单、点击流程操作网页
+- 在浏览器内置的本地 Linux 环境中跑代码任务
 
 ## 场景标签
 
-`AI 助手` `浏览器自动化` · 领域:效率与自动化
+`浏览器自动化` `AI 助手` · 领域:效率与自动化
 
 ## 证据(README 行号)
 
 > L8: **Waffy** is a free, open-source AI browser assistant for Chrome and compatible Chromium browsers. Use it to summari
-> L10: Choose **Sign in to Waffy** to continue with Google or Microsoft, or **Configure Manually** to use built-in browser
+> L58: Browser automation is on by default. You can turn it off during setup or in **Settings → General**. Use `/automate`
 
 ## 星数曲线
 
 ```mermaid
 xychart-beta
     title "upzare/Waffy 星数(近 12 点)"
-    x-axis ["2026-11-27", "2026-12-02", "2026-12-03", "2026-12-04", "2026-12-05", "2026-12-06", "2026-12-07", "2026-12-09", "2026-12-16", "2026-12-23", "2026-12-24", "2026-12-26"]
+    x-axis ["2026-11-28", "2026-12-02", "2026-12-03", "2026-12-04", "2026-12-05", "2026-12-06", "2026-12-07", "2026-12-09", "2026-12-16", "2026-12-23", "2026-12-24", "2026-12-27"]
     y-axis "stars" 43 --> 74
     line [45, 46, 52, 58, 59, 64, 66, 68, 71, 72, 71, 71]
 ```
 
-2026-11-27 45 → 2026-12-26 71（+26）
+2026-11-28 45 → 2026-12-27 71（+26）
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-23 · 置信度 high · 依据 README sha `8d44736f0fda` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-27 · 置信度 high · 依据 README sha `6ee98d6bdfb5` · [字段定义](../../DATASET.md)*

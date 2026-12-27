@@ -44,12 +44,12 @@
 ```mermaid
 xychart-beta
     title "blacksnail789521/Time-Series-Reasoning-Survey 星数(近 2 点)"
-    x-axis ["2026-11-27", "2026-12-26"]
+    x-axis ["2026-11-28", "2026-12-27"]
     y-axis "stars" 56 --> 58
     line [57, 57]
 ```
 
-2026-11-27 57 → 2026-12-26 57（+0）
+2026-11-28 57 → 2026-12-27 57（+0）
 
 
 ---

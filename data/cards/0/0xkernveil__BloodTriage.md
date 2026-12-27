@@ -43,6 +43,18 @@
 > L63: **Agent skill.** Copy `skills/blood-triage/` into your agent’s skills directory. Ask it to check the exact revision
 > L65: **MCP.** Start the zero-dependency stdio server with `python3 -I mcp/blood_triage_mcp.py` after building the CLI. I
 
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "0xkernveil/BloodTriage 星数(近 2 点)"
+    x-axis ["2026-12-26", "2026-12-27"]
+    y-axis "stars" 2 --> 4
+    line [3, 3]
+```
+
+2026-12-26 3 → 2026-12-27 3（+0）
+
 
 ---
 *卡片 v1 · prompt 1.4 · 生成 2026-12-26 · 置信度 high · 依据 README sha `46675670f0bf` · [字段定义](../../DATASET.md)*

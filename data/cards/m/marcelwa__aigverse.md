@@ -1,10 +1,10 @@
 # marcelwa/aigverse
 
-⭐ 96 · Python · MIT · 推送 2026-12-26 · [GitHub](https://github.com/marcelwa/aigverse) · [官网](https://aigverse.readthedocs.io/) · 组织维护
+⭐ 96 · Python · MIT · 推送 2026-12-26 · [GitHub](https://github.com/marcelwa/aigverse) · [官网](https://aigverse.readthedocs.io/) · 个人维护
 
-**面向 EDA/ML 研究者的 Python 逻辑综合与 AIG 处理库**
+**给 Python 用户提供逻辑网络综合与优化的封装库**
 
-以 Python 优先接口封装 EPFL Logic Synthesis Libraries（mockturtle/kitty/lorina）的 C++ 后端，提供 AIG 构建、逻辑优化（resubstitution/refactoring/rewriting/balancing）、SAT 等价性检查、随机与结构化电路生成、基准电路按需加载与缓存，以及 AIGER/Verilog/PLA 等格式读写。可选 adapters 扩展将 AIG 导出为 NetworkX 图与 NumPy 数组，供机器学习流程使用；还可调用用户自装的 ABC 可执行文件运行优化脚本。API 处于早期开发阶段，可能变更。
+将 EPFL Logic Synthesis Libraries（mockturtle/kitty/lorina）等 C/C++ 后端经 nanobind 封装为 Python 接口，提供 AIG/k-LUT 网络构建与遍历、逻辑优化（resubstitution、refactoring、rewriting、balancing）、SAT 等价性检查、随机与结构化电路生成、EPFL 基准套件按需加载，以及 AIGER/Verilog/PLA 等格式读写。可选 adapters extra 将 AIG 导出为 NetworkX 图与 NumPy 数组供 ML 流水线使用；ABC 优化脚本集成依赖用户自装的 abc 可执行文件。当前处于早期开发阶段，API 可能变更。
 
 ## 筛选速览
 
@@ -20,17 +20,17 @@
 
 ## 能力要点
 
-- 封装 EPFL C++ 综合库，提供 Pythonic AIG 操作与优化接口
-- 支持 AIGER/Verilog/PLA/Bench 等格式读写与 SAT 等价性检查
-- 可选 adapters 导出 NetworkX 图与 NumPy 数组用于 ML 流程
-- EPFL 基准套件按需下载并本地缓存
+- 封装 C/C++ 后端提供 Python 接口的 AIG 构建与优化
+- 支持 AIGER/Verilog/PLA/BLIF 等格式读写与 SAT 等价性检查
+- 可选 adapters 将 AIG 转为 NetworkX 图/NumPy 数组供 ML 流水线
+- EPFL 基准套件按需下载与本地缓存
 
 ## 适用场景
 
-- 在 Python 中构建、优化和验证逻辑电路
-- 为图神经网络等 ML 模型生成逻辑电路图/数组数据
-- 调用 ABC 优化脚本处理自研网络
-- 加载 EPFL 基准电路做综合实验
+- 在 Python 中构建和操作与或反相器图（AIG）
+- 对逻辑网络执行优化与等价性检查流程
+- 把电路导出为图/数组表示用于机器学习实验
+- 复现或驱动 ABC 的 resyn2 等优化脚本
 
 ## 场景标签
 
@@ -39,21 +39,21 @@
 ## 证据(README 行号)
 
 > L20: `aigverse` is an open-source infrastructure project that brings mature logic synthesis capabilities into
-> L41: - **ML/Data Science Interoperability**: Optional adapters for graph and array representations used in Python data
-> L375:   title     = {{aigverse}: A Unified Infrastructure for Machine Learning-Driven Logic Synthesis},
+> L42: - **ML/Data Science Interoperability**: Optional adapters for graph and array representations used in Python data
+> L46: - **ABC Integration**: Optionally run ABC optimization scripts such as `resyn2`
 
 ## 星数曲线
 
 ```mermaid
 xychart-beta
     title "marcelwa/aigverse 星数(近 5 点)"
-    x-axis ["2026-11-27", "2026-12-03", "2026-12-10", "2026-12-25", "2026-12-26"]
+    x-axis ["2026-11-28", "2026-12-03", "2026-12-10", "2026-12-25", "2026-12-27"]
     y-axis "stars" 92 --> 97
     line [93, 94, 95, 96, 96]
 ```
 
-2026-11-27 93 → 2026-12-26 96（+3）
+2026-11-28 93 → 2026-12-27 96（+3）
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-11-28 · 置信度 mid · 依据 README sha `0895edc8360a` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-27 · 置信度 mid · 依据 README sha `1f64bba1252f` · [字段定义](../../DATASET.md)*

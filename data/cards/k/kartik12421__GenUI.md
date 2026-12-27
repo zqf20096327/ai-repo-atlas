@@ -40,6 +40,18 @@ GenUI 是一个 Web 应用：用户通过提示词经 OpenRouter 生成 React �
 > L3: GenUI is a web app for generating React components with AI, previewing and saving them, and browsing a collection of
 > L66: - Generate React components from prompts using OpenRouter
 
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "kartik12421/GenUI 星数(近 2 点)"
+    x-axis ["2026-12-26", "2026-12-27"]
+    y-axis "stars" 76 --> 78
+    line [77, 77]
+```
+
+2026-12-26 77 → 2026-12-27 77（+0）
+
 
 ---
 *卡片 v1 · prompt 1.4 · 生成 2026-12-26 · 置信度 high · 依据 README sha `c9c01cfbf2a9` · [字段定义](../../DATASET.md)*

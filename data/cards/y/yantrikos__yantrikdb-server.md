@@ -2,9 +2,9 @@
 
 ⭐ 184 · Rust · Apache-2.0 · 推送 2026-12-26 · [GitHub](https://github.com/yantrikos/yantrikdb-server) · [官网](https://yantrikdb.com) · 个人维护
 
-**为 AI agent 提供带遗忘、合并与矛盾检测的记忆数据库**
+**为 AI agent 提供带遗忘与矛盾检测的记忆数据库**
 
-用 Rust 编写的认知记忆引擎，以嵌入式库（Python/Rust）、MCP server 或 HTTP 集群三种形式提供。记录的记忆带重要度与半衰期做时间衰减，think() 合并相似片段、检测矛盾（按主语键控的声明，属性类默认关闭），并提供实体图、主动触发器、从记忆模式派生的个性与程序性记忆。默认用本地 SQLite 存储，提供 15 个 MCP 工具；服务器版支持 openraft HA 集群、Prometheus 指标与静态加密。README 含基准修正声明与未修复的写负载下读崩溃问题记录。
+用 Rust 编写的认知记忆数据库，提供三种形态：嵌入库（Python/Rust）、MCP 服务器、HTTP 集群。核心机制包括时间衰减遗忘（可配置半衰期）、按请求触发的记忆合并去重、基于实体关系的矛盾检测，以及多信号召回评分（时间×重要性×相似度×图邻近）。通过 MCP 为 agent 提供 15 个记忆工具，支持 SQLite 本地存储或 openraft HA 集群、Prometheus 指标、静态加密。矛盾检测存在文档中声明的两条限制（按主语键控、系动词属性默认关闭）。
 
 ## 筛选速览
 
@@ -16,20 +16,21 @@
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |
 | 安装摩擦 | `low` | 无编译、无系统依赖或容器化 |
-| 成熟度 | — | 结构信号不足 |
+| 成熟度 | `idea` | |
 
 ## 能力要点
 
-- 记忆时间衰减（可配置半衰期）与相似片段合并（think()）
-- 矛盾检测限定在抽取器可识别的关系上，属性声明需显式开启
-- 15 个 MCP 工具：remember/recall/forget/correct/think/graph 等
-- 服务器版提供 2 选举者+1 见证的 openraft HA 集群与内置 /admin 控制台
+- 时间衰减遗忘：记忆带半衰期，不查询则降低显现权重
+- 主动式矛盾检测：基于可抽取的实体关系识别冲突记忆
+- 15 个 MCP 工具接入 Claude Code/Cursor/Windsurf 等 MCP 客户端
+- 支持 HTTP+二进制协议、openraft HA 集群与内置 /admin 管理控制台
 
 ## 适用场景
 
-- 给 Claude Code/Cursor 等 MCP 客户端接入持久化 agent 记忆
-- 多机或多人共享一个记忆集群
-- 替代把全部记忆塞进 CLAUDE.md 的文件式记忆方案
+- 给 agent 配置跨会话持久记忆，自动召回决策与事实
+- 合并同一主题的重复记忆片段以压缩存储
+- 检测不同会话中写入的相互矛盾的事实
+- 多机/多租户共享记忆的集群部署
 
 ## 场景标签
 
@@ -37,21 +38,22 @@
 
 ## 证据(README 行号)
 
-> L107: ## Get started in 60 seconds — Claude Code / Cursor / Windsurf
-> L169: Single Rust binary. HTTP + binary wire protocol. 2-voter + 1-witness HA cluster via Docker Compose or Kubernetes. 
+> L11: **A memory database that forgets, consolidates, and detects contradictions.**
+> L109: **The fastest adoption path.** One `pip install`, one config block, and your agent gets persistent memory that aut
+> L146: ### The 15 MCP tools your agent gets
 
 ## 星数曲线
 
 ```mermaid
 xychart-beta
     title "yantrikos/yantrikdb-server 星数(近 4 点)"
-    x-axis ["2026-11-27", "2026-12-06", "2026-12-21", "2026-12-26"]
+    x-axis ["2026-11-28", "2026-12-06", "2026-12-21", "2026-12-27"]
     y-axis "stars" 181 --> 185
     line [182, 183, 184, 184]
 ```
 
-2026-11-27 182 → 2026-12-26 184（+2）
+2026-11-28 182 → 2026-12-27 184（+2）
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-24 · 置信度 low · 依据 README sha `2a7871eb12d7` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-27 · 置信度 mid · 依据 README sha `76d381ee16a0` · [字段定义](../../DATASET.md)*

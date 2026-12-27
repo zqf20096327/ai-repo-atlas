@@ -45,13 +45,13 @@ MathWorks 官方维护的 MATLAB 附加功能（add-on），在 MATLAB 中连接
 
 ```mermaid
 xychart-beta
-    title "matlab-deep-learning/llms-with-matlab 星数(近 5 点)"
-    x-axis ["2026-11-27", "2026-11-28", "2026-12-04", "2026-12-20", "2026-12-26"]
-    y-axis "stars" 239 --> 244
-    line [240, 241, 242, 243, 243]
+    title "matlab-deep-learning/llms-with-matlab 星数(近 4 点)"
+    x-axis ["2026-11-28", "2026-12-04", "2026-12-20", "2026-12-27"]
+    y-axis "stars" 240 --> 244
+    line [241, 242, 243, 243]
 ```
 
-2026-11-27 240 → 2026-12-26 243（+3）
+2026-11-28 241 → 2026-12-27 243（+2）
 
 
 ---

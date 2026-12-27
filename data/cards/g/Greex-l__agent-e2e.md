@@ -42,6 +42,18 @@ Agent 驱动的 E2E 测试框架：将验收标准加浏览器探索结果转成
 > L46: - **Knowledge index (RAG)**: cited notes retrieved with BM25, TF-IDF/SVD and RRF,
 > L69: The browser runner does not call a model during normal execution. A generation
 
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "Greex-l/agent-e2e 星数(近 2 点)"
+    x-axis ["2026-12-26", "2026-12-27"]
+    y-axis "stars" 6 --> 8
+    line [7, 7]
+```
+
+2026-12-26 7 → 2026-12-27 7（+0）
+
 
 ---
 *卡片 v1 · prompt 1.4 · 生成 2026-12-26 · 置信度 high · 依据 README sha `6f865f61ca49` · [字段定义](../../DATASET.md)*

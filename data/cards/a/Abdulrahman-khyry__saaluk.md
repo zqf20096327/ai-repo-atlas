@@ -42,6 +42,18 @@ Sa'luk v2.5 是一个从零训练的 127.4M 参数 Llama 风格解码器语言�
 > L15: **Try it live: saaluk.streamlit.app** — poetry, chat, base completion and the standalone prosody verifier in one En
 > L19: - **Semantics is the ceiling.** Sa'luk is good at form and style — vocalized Arabic, classical verse shape, sermon/
 
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "Abdulrahman-khyry/saaluk 星数(近 2 点)"
+    x-axis ["2026-12-26", "2026-12-27"]
+    y-axis "stars" 4 --> 6
+    line [5, 5]
+```
+
+2026-12-26 5 → 2026-12-27 5（+0）
+
 
 ---
 *卡片 v1 · prompt 1.4 · 生成 2026-12-26 · 置信度 high · 依据 README sha `0e36f4eca35f` · [字段定义](../../DATASET.md)*

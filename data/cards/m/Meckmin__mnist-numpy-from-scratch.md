@@ -44,13 +44,13 @@
 
 ```mermaid
 xychart-beta
-    title "Meckmin/mnist-numpy-from-scratch 星数(近 5 点)"
-    x-axis ["2026-11-27", "2026-11-28", "2026-12-06", "2026-12-15", "2026-12-26"]
-    y-axis "stars" 4 --> 9
-    line [5, 6, 7, 8, 8]
+    title "Meckmin/mnist-numpy-from-scratch 星数(近 4 点)"
+    x-axis ["2026-11-28", "2026-12-06", "2026-12-15", "2026-12-27"]
+    y-axis "stars" 5 --> 9
+    line [6, 7, 8, 8]
 ```
 
-2026-11-27 5 → 2026-12-26 8（+3）
+2026-11-28 6 → 2026-12-27 8（+2）
 
 
 ---

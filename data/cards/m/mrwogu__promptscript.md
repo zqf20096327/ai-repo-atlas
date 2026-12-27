@@ -2,9 +2,9 @@
 
 ⭐ 327 · TypeScript · MIT · 推送 2026-12-26 · [GitHub](https://github.com/mrwogu/promptscript) · [官网](https://getpromptscript.dev/) · 个人维护
 
-**为团队统一编写并编译 AI 编码助手规则的命令行编译器**
+**为团队统一管理各 AI 编码助手规则文件的编译器**
 
-开源编译器：以 `.prs` 源文件定义指令、标准、技能、agents、MCP 配置、hooks 与策略，通过 `prs compile` 确定性生成 Claude Code、GitHub Copilot、Cursor 等 50 余个工具的原生规则文件，解决各工具规则文件格式与路径不一、多处维护漂移的问题。支持继承与组合（@inherit/@use/@override）、lockfile 锁定远程依赖、CI 校验、模型别名映射、Docker 运行与浏览器 playground。
+开源的 AI 编码代理规则编译器：用户用 .prs 源文件定义指令、标准、限制、技能、代理、MCP 服务器、hooks 与工作流，经 promptscript.yaml 配置目标后，编译为各工具的原生文件（如 CLAUDE.md、copilot-instructions.md、.cursor/rules 等约 50 个目标）。支持继承与多层组合、远程依赖 lockfile 锁定、CI 校验、模型别名按目标转换、离线 vendor 模式。以 npm CLI、Docker 镜像与浏览器 playground 提供。面向从个人开发者到需向大量仓库统一推送标准的平台团队。
 
 ## 筛选速览
 
@@ -20,16 +20,17 @@
 
 ## 能力要点
 
-- 单一 `.prs` 源编译为各 AI 工具原生规则文件（CLAUDE.md、copilot-instructions.md、.cursor/rules 等）
-- 继承与组合机制（@inherit/@use/@extend/@override）支持组织分层下发标准
-- 远程依赖以 lockfile 固定 commit 与完整性数据，支持离线 vendor 模式
-- 模型别名映射：一次命名，按目标工具写出其期望的模型名
+- 一次定义，编译为各 AI 工具的原生规则文件（约 50 个目标）
+- @inherit/@use/@extend/@override 的分层组合与确定性合并
+- 远程技能与导入在 promptscript.lock 中按 commit 与完整性数据锁定
+- 模型别名按目标写出对应名称，无法支持时给出警告而非写入无效值
 
 ## 适用场景
 
-- 团队同时使用多个 AI 编码工具时避免规则文件多处维护与漂移
-- 平台团队通过继承将组织标准下发到数百个仓库
-- 在 CI 中校验并评审 AI 规则变更的 diff
+- 团队同时使用多个 AI 编码工具时避免规则文件副本漂移
+- 平台团队通过继承与 Git 注册表向数百个仓库推送统一标准
+- 在 CI 中校验 agent 规则变更并通过 PR 审查生成差异
+- 离线/气隙环境下构建 agent 技能
 
 ## 场景标签
 
@@ -45,14 +46,14 @@
 
 ```mermaid
 xychart-beta
-    title "mrwogu/promptscript 星数(近 9 点)"
-    x-axis ["2026-11-27", "2026-12-03", "2026-12-05", "2026-12-07", "2026-12-09", "2026-12-12", "2026-12-20", "2026-12-22", "2026-12-26"]
+    title "mrwogu/promptscript 星数(近 10 点)"
+    x-axis ["2026-11-28", "2026-12-03", "2026-12-05", "2026-12-07", "2026-12-09", "2026-12-12", "2026-12-20", "2026-12-22", "2026-12-26", "2026-12-27"]
     y-axis "stars" 323 --> 328
-    line [324, 325, 326, 327, 326, 327, 326, 325, 327]
+    line [324, 325, 326, 327, 326, 327, 326, 325, 327, 327]
 ```
 
-2026-11-27 324 → 2026-12-26 327（+3）
+2026-11-28 324 → 2026-12-27 327（+3）
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-23 · 置信度 high · 依据 README sha `b2781878fcea` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-27 · 置信度 high · 依据 README sha `a29e4fdadfd2` · [字段定义](../../DATASET.md)*

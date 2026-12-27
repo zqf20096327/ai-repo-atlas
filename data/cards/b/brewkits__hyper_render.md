@@ -42,6 +42,18 @@
 > L60: ## AI/LLM Real-Time Streaming
 > L62: Render live streaming token feeds from **Google Gemini, OpenAI ChatGPT, Anthropic Claude**, or WebSocket backends w
 
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "brewkits/hyper_render 星数(近 2 点)"
+    x-axis ["2026-12-26", "2026-12-27"]
+    y-axis "stars" 28 --> 30
+    line [29, 29]
+```
+
+2026-12-26 29 → 2026-12-27 29（+0）
+
 
 ---
 *卡片 v1 · prompt 1.4 · 生成 2026-12-26 · 置信度 high · 依据 README sha `7eb80656a4af` · [字段定义](../../DATASET.md)*

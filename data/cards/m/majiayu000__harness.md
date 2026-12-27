@@ -1,10 +1,10 @@
 # majiayu000/harness
 
-⭐ 99 · Rust · MIT · 推送 2026-12-26 · [GitHub](https://github.com/majiayu000/harness) · 个人维护
+⭐ 99 · Rust · MIT · 推送 2026-12-26 · [GitHub](https://github.com/majiayu000/harness) · 个人维护 · 中文 README
 
-**并行编码 agent 舰队的 Rust 治理控制平面**
+**为并行 AI 编码 agent 提供编排、策略与可观测的 Rust 控制平面**
 
-面向多 agent 编码工作流的 Rust 控制平面：包装 Claude Code、Codex、Anthropic API 等编码 agent，提供生命周期管理、策略引擎、跨 agent 审查、OpenTelemetry 轨迹与 Web 仪表盘。单任务路径仅需 Docker 与 provider 凭据；舰队模式需 Postgres 14+ 与 API token。沙箱分级（read-only 至 danger-full-access）配合网络白名单代理控制 agent 出网。提供预编译二进制与源码构建两种安装方式。
+面向运行多支编码 agent 团队的开发者的 Rust 控制平面：包装 Claude Code、Codex、Anthropic API、OpenCode 等编码 agent，提供生命周期管理、策略引擎、跨 agent 评审与 OpenTelemetry 轨迹可观测。核心机制包括容器级隔离、出口网络白名单代理、四种沙箱模式（默认拒绝 root/sudo）、WORKFLOW.md 热编辑与 Web 仪表盘。单任务运行仅需 Docker 与 provider 凭据；编队模式需 Postgres 14+、API token 与 Docker Compose。
 
 ## 筛选速览
 
@@ -20,38 +20,39 @@
 
 ## 能力要点
 
-- Rust 控制平面统一编排 Claude Code / Codex / Anthropic API 适配器
-- 策略引擎与网络白名单代理约束 agent 出网与权限（4 种沙箱模式）
-- 跨 agent 审查、任务队列、OpenTelemetry 轨迹与 Web 仪表盘
-- 离线 plan demo 无需模型、Docker 或数据库
+- 编排并行 agent 编队：任务队列、跨 agent 评审、Web 仪表盘
+- 容器隔离与出口白名单代理，空 allowlist 默认拒绝全部 agent 联网
+- 四种沙箱模式，默认拒绝 root/sudo 执行
+- OpenTelemetry 轨迹记录执行证据
 
 ## 适用场景
 
-- 多个编码 agent 并行处理 issues 与分支时做统一编排
-- 隔离不受信任的 issue 输入并在容器内运行 agent
-- 对 agent 执行过程做策略管控与可观测性审计
+- 并行运行多个编码 agent 处理 issue 与分支
+- 对不受信的 issue 输入做容器级隔离
+- 审计 agent 执行轨迹与完成证据
 
 ## 场景标签
 
-`多智能体` `编码 Agent` `LLM 可观测性` · 领域:Agent 开发
+`编码 Agent` `多智能体` `LLM 可观测性` · 领域:Agent 开发
 
 ## 证据(README 行号)
 
+> L23: AI development is no longer one agent in one terminal — it is fleets of agents working in parallel across issues, b
 > L25: Harness is a Rust-native control plane for that fleet. It wraps AI coding agents (Claude Code, Codex, Anthropic API
-> L197: For parallel agents, task queues, cross-agent review, and the web dashboard,
+> L190: Useful flags: `--project <dir>`, `--agent claude|codex|anthropic-api|opencode`,
 
 ## 星数曲线
 
 ```mermaid
 xychart-beta
     title "majiayu000/harness 星数(近 8 点)"
-    x-axis ["2026-11-27", "2026-12-03", "2026-12-05", "2026-12-10", "2026-12-20", "2026-12-24", "2026-12-25", "2026-12-26"]
+    x-axis ["2026-11-28", "2026-12-03", "2026-12-05", "2026-12-10", "2026-12-20", "2026-12-24", "2026-12-25", "2026-12-27"]
     y-axis "stars" 91 --> 100
     line [92, 93, 94, 96, 97, 98, 99, 99]
 ```
 
-2026-11-27 92 → 2026-12-26 99（+7）
+2026-11-28 92 → 2026-12-27 99（+7）
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-17 · 置信度 mid · 依据 README sha `df2c2d7ec4ab` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-27 · 置信度 mid · 依据 README sha `4475045ccfb3` · [字段定义](../../DATASET.md)*

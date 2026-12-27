@@ -41,6 +41,18 @@ Manifest V3 的 Chrome 新标签页扩展：按本地时段与天气心情展示
 > L5: Works **100% offline without an API key** from a built-in set of 6 Leap wallpapers and 16 quotes. No build step is r
 > L27: - **Optional BYOK Leap generation:** Add your own key from app.tryleap.ai/go/api in **Settings** to generate widesc
 
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "leap-ai/ambience 星数(近 2 点)"
+    x-axis ["2026-12-26", "2026-12-27"]
+    y-axis "stars" 34 --> 36
+    line [35, 35]
+```
+
+2026-12-26 35 → 2026-12-27 35（+0）
+
 
 ---
 *卡片 v1 · prompt 1.4 · 生成 2026-12-26 · 置信度 high · 依据 README sha `3ac829396c94` · [字段定义](../../DATASET.md)*

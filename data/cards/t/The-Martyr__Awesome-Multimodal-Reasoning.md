@@ -4,7 +4,7 @@
 
 **面向研究者的多模态推理论文聚合清单**
 
-整理多模态大语言模型（图像/视频）中与推理相关的论文，并收录结合 RL/CoT 的视觉生成（图像/视频生成）方向论文。条目按 Survey、Image Reasoning 等类别组织，每条附 arXiv 链接与部分 GitHub 链接，持续更新。仓库声明目标是覆盖所有可能相关的论文以支持文献综述，而非仅挑选代表性工作，适用对象为开展相关研究的研究者。
+整理多模态大语言模型（图像/视频/音频）中与多模态推理相关的论文清单，并收录使用 RL/CoT 进行视觉生成（图像/视频生成）的论文。条目按 Survey、Image Reasoning 等章节组织，每条附日期与 arXiv 链接，部分附 GitHub 链接。仓库声明目标是覆盖所有可能相关的论文以支持文献综述，而非仅精选代表性论文，列表持续更新。README 本身不提供安装或运行内容。
 
 ## 筛选速览
 
@@ -20,16 +20,15 @@
 
 ## 能力要点
 
-- 按 Survey、Image Reasoning 等类别组织论文条目
-- 覆盖 RL/CoT 驱动的多模态推理与视觉生成方向
-- 声明目标是全量覆盖相关论文以支持文献综述
-- 部分条目附 GitHub 代码链接
+- 按 Survey、Image Reasoning 等类别组织的论文列表，持续更新
+- 覆盖 MLLM/LVLM/LSLM 的 RL 推理与 RL/CoT 视觉生成论文
+- 声明全面收录相关论文以支持研究综述，每条附 arXiv 链接
 
 ## 适用场景
 
-- 开展多模态推理方向的文献调研与综述撰写
-- 跟踪 RL/CoT 在多模态大模型中的最新论文
-- 为相关课题查找已有的代码与论文资源
+- 检索多模态推理方向的最新论文
+- 为撰写多模态推理综述收集素材
+- 跟踪 RL 用于视觉生成的研究进展
 
 ## 场景标签
 
@@ -39,20 +38,19 @@
 
 > L3: This is a repository for organizing papers related to Multimodal Reasoning in Multimodal Large Language Models (Imag
 > L9: **This repository aims to cover ALL possibly relevant papers to support research surveys, not just selected best pap
-> L15: ## Paper List (Updating...)
 
 ## 星数曲线
 
 ```mermaid
 xychart-beta
     title "The-Martyr/Awesome-Multimodal-Reasoning 星数(近 3 点)"
-    x-axis ["2026-11-27", "2026-12-06", "2026-12-26"]
+    x-axis ["2026-11-28", "2026-12-06", "2026-12-27"]
     y-axis "stars" 109 --> 112
     line [110, 111, 111]
 ```
 
-2026-11-27 110 → 2026-12-26 111（+1）
+2026-11-28 110 → 2026-12-27 111（+1）
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-17 · 置信度 high · 依据 README sha `782547c83af8` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-27 · 置信度 high · 依据 README sha `0f91ebeb9130` · [字段定义](../../DATASET.md)*

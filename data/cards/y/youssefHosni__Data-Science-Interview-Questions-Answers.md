@@ -40,6 +40,18 @@
 > L17: The questions can be divided into six categories: machine learning questions, deep learning questions, statistics q
 > L23: The questions are divided into seven categories:
 
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "youssefHosni/Data-Science-Interview-Questions-Answers 星数(近 2 点)"
+    x-axis ["2026-12-26", "2026-12-27"]
+    y-axis "stars" 5922 --> 5924
+    line [5923, 5923]
+```
+
+2026-12-26 5,923 → 2026-12-27 5,923（+0）
+
 
 ---
 *卡片 v1 · prompt 1.4 · 生成 2026-12-26 · 置信度 high · 依据 README sha `144ff76bdfaf` · [字段定义](../../DATASET.md)*

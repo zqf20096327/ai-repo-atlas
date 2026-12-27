@@ -41,6 +41,18 @@ Kite（云鸢）是一个自托管的智能体开发环境（ADE），由 kite-r
 > L24: 如果你已经在用 Claude Code、Codex 这类编码智能体，同时开几个会话跑一件跨天的活时，事情很容易散掉：窗口切来切去上下文乱了，隔天新开一个对话又得把背景从头交代一遍，活干完了还要挨个翻改动做验收。Kite 是一套自己
 > L54: - **支持多家编码智能体**：内置支持多家编码智能体 CLI，如 Claude Code、Codex、OpenCode、GitHub Copilot CLI、Qoder、Kimi Code、DeepSeek Harness 等（
 
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "lumenlanai/kite 星数(近 2 点)"
+    x-axis ["2026-12-26", "2026-12-27"]
+    y-axis "stars" 2 --> 4
+    line [3, 3]
+```
+
+2026-12-26 3 → 2026-12-27 3（+0）
+
 
 ---
 *卡片 v1 · prompt 1.4 · 生成 2026-12-26 · 置信度 high · 依据 README sha `214854cbeeb0` · [字段定义](../../DATASET.md)*

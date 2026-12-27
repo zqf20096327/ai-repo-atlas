@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "hoangsonww/Moodify-Emotion-Music-App 星数(近 2 点)"
-    x-axis ["2026-11-27", "2026-12-26"]
+    x-axis ["2026-11-28", "2026-12-27"]
     y-axis "stars" 82 --> 84
     line [83, 83]
 ```
 
-2026-11-27 83 → 2026-12-26 83（+0）
+2026-11-28 83 → 2026-12-27 83（+0）
 
 
 ---

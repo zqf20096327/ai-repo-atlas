@@ -2,9 +2,9 @@
 
 ⭐ 155 · JavaScript · MIT · 推送 2026-12-26 · [GitHub](https://github.com/Gary2005/cs-net) · [官网](https://gary2005.github.io/cs-net/) · 个人维护 · 中文 README
 
-**CS2 比赛录像的本地 AI 分析与 3D 回放工具**
+**CS2 比赛回放的本地 AI 分析与 3D 回放工具**
 
-读取 Counter-Strike 2 的 .dem 录像文件，在本地运行 Transformer 模型生成 AI 预测：回合胜率、每名玩家五项指标、对枪胜负弧线，并内置 3D 回放页面（玩家、烟雾、燃烧、击杀信息、小地图）。由 Flask + SQLite 组成的 web 应用提供录像库管理、玩家数据聚合与 PNG 分享。推理只接受经温度校准的权重；两个模型共 665 MB 存放于 Hugging Face，可自动切换镜像下载。
+基于 Transformer 的深度学习框架，解析 Counter-Strike 2 的 .dem 回放文件：将每场 demo 抽取为 .csz 格式，提供 Flask + SQLite 的 Web 应用管理 demo 库与玩家统计页，配合 Three.js 的 3D 回放视图（玩家、投掷物、烟体积、火区、击杀信息等）。AI 面板输出回合胜率、每玩家五项预测和对枪胜者弧线，推理仅接受经过温度校准的权重。面向 CS2 玩家与社区，本地运行，提供 Windows 免环境 zip 与源码两种使用方式。
 
 ## 筛选速览
 
@@ -20,39 +20,40 @@
 
 ## 能力要点
 
-- 本地运行的 AI 预测面板：回合胜率、玩家五头指标、对枪胜负
-- .dem → .csz 抽取器按每 tick（≈64Hz）采样，含烟雾体素与火焰单元，经 Go 侧通道读取
-- 3D 回放工作室（Flask + Three.js）与录像库管理
-- 权重仅从 Hugging Face 下载一次，失败时自动切换 hf-mirror.com
+- Transformer 模型输出回合胜率、五项玩家预测与对枪胜者预测，仅接受校准后权重
+- .dem → .csz 精确编解码（bit-identical），每 tick 采样，Go side-channel 读取烟/火体素
+- Flask Web 应用管理 demo 库、玩家聚合页与一键全库 AI 分析缓存
+- 模型权重托管在 Hugging Face，下载脚本自动切换 hf-mirror 镜像
 
 ## 适用场景
 
-- 回放自己的 CS2 比赛录像并查看 AI 胜率与对枪预测
-- 聚合多场录像生成玩家瞄准/影响统计
-- 离线环境使用含权重的完整版分析录像
+- 本地回放自己的 CS2 demo 并观看 3D 复盘
+- 查看玩家档案中的瞄准/影响力统计与 AI 数据页
+- 上传 5E 平台打包的 demo 批量入库并自动跑 AI 分析
+- 生成带 logo 的比赛数据分享图片
 
 ## 场景标签
 
-`数据分析` · 领域:效率与自动化
+ · 领域:游戏/电竞数据分析
 
 ## 证据(README 行号)
 
-> L26: cs-net v5 is an AI analysis tool that runs locally, with 3D replay built in.
-> L131: 5. **Turn on AI** — bottom of the replay page: **AI 预测面板** (round win chance,
-> L132:  per-player five heads) and **AI 对枪** (who wins the next duel, as an arc).
+> L5:  A CS2 3D AI analysis and replay tool
+> L28: cs-net v5 is an AI analysis tool that runs locally, with 3D replay built in.
+> L133: 5. **Turn on AI** — in the right sidebar's **Analysis** switches on the replay page:
 
 ## 星数曲线
 
 ```mermaid
 xychart-beta
     title "Gary2005/cs-net 星数(近 21 点)"
-    x-axis ["2026-11-27", "2026-11-28", "2026-11-29", "2026-11-30", "2026-12-02", "2026-12-07", "2026-12-09", "2026-12-10", "2026-12-12", "2026-12-13", "2026-12-14", "2026-12-15", "2026-12-16", "2026-12-17", "2026-12-18", "2026-12-19", "2026-12-20", "2026-12-22", "2026-12-24", "2026-12-25", "2026-12-26"]
-    y-axis "stars" 116 --> 158
-    line [119, 120, 121, 123, 124, 126, 130, 136, 137, 139, 140, 141, 143, 144, 147, 148, 149, 151, 152, 154, 155]
+    x-axis ["2026-11-28", "2026-11-29", "2026-11-30", "2026-12-02", "2026-12-07", "2026-12-09", "2026-12-10", "2026-12-12", "2026-12-13", "2026-12-14", "2026-12-15", "2026-12-16", "2026-12-17", "2026-12-18", "2026-12-19", "2026-12-20", "2026-12-22", "2026-12-24", "2026-12-25", "2026-12-26", "2026-12-27"]
+    y-axis "stars" 117 --> 158
+    line [120, 121, 123, 124, 126, 130, 136, 137, 139, 140, 141, 143, 144, 147, 148, 149, 151, 152, 154, 155, 155]
 ```
 
-2026-11-27 119 → 2026-12-26 155（+36）
+2026-11-28 120 → 2026-12-27 155（+35）
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-17 · 置信度 high · 依据 README sha `89017127d4c2` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-27 · 置信度 high · 依据 README sha `b820ea802c4e` · [字段定义](../../DATASET.md)*

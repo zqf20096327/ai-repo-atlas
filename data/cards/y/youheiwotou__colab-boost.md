@@ -45,13 +45,13 @@
 
 ```mermaid
 xychart-beta
-    title "youheiwotou/colab-boost 星数(近 3 点)"
-    x-axis ["2026-11-27", "2026-11-28", "2026-12-26"]
-    y-axis "stars" 2 --> 6
-    line [3, 5, 5]
+    title "youheiwotou/colab-boost 星数(近 2 点)"
+    x-axis ["2026-11-28", "2026-12-27"]
+    y-axis "stars" 4 --> 6
+    line [5, 5]
 ```
 
-2026-11-27 3 → 2026-12-26 5（+2）
+2026-11-28 5 → 2026-12-27 5（+0）
 
 
 ---

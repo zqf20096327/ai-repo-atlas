@@ -41,6 +41,18 @@ Herdr 应用的侧边栏 mod，读取本地 LLM 服务器（Ollama、LM Studio�
 > L5: Displays currently loaded local LLM models (from **Ollama**, **LM Studio**, **LM Studio Bionic**, **llama.cpp**, **M
 > L11: ## Supported Backends
 
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "JeongSoonMin/herdr-llmon 星数(近 2 点)"
+    x-axis ["2026-12-26", "2026-12-27"]
+    y-axis "stars" 2 --> 4
+    line [3, 3]
+```
+
+2026-12-26 3 → 2026-12-27 3（+0）
+
 
 ---
 *卡片 v1 · prompt 1.4 · 生成 2026-12-26 · 置信度 high · 依据 README sha `0daebe7d1336` · [字段定义](../../DATASET.md)*

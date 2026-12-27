@@ -45,13 +45,13 @@
 
 ```mermaid
 xychart-beta
-    title "robbin/grokbot-local-agent 星数(近 2 点)"
-    x-axis ["2026-12-23", "2026-12-26"]
+    title "robbin/grokbot-local-agent 星数(近 3 点)"
+    x-axis ["2026-12-23", "2026-12-26", "2026-12-27"]
     y-axis "stars" 103 --> 106
-    line [104, 105]
+    line [104, 105, 105]
 ```
 
-2026-12-23 104 → 2026-12-26 105（+1）
+2026-12-23 104 → 2026-12-27 105（+1）
 
 
 ---

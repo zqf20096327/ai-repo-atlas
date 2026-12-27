@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "pasqal-io/quantum-evolution-kernel 星数(近 2 点)"
-    x-axis ["2026-11-27", "2026-12-26"]
+    x-axis ["2026-11-28", "2026-12-27"]
     y-axis "stars" 59 --> 61
     line [60, 60]
 ```
 
-2026-11-27 60 → 2026-12-26 60（+0）
+2026-11-28 60 → 2026-12-27 60（+0）
 
 
 ---

@@ -2,9 +2,9 @@
 
 ⭐ 120 · Python · NOASSERTION · 推送 2026-12-26 · [GitHub](https://github.com/AppitStudio/awesome-jev) · 组织维护
 
-**面向开发者的 Jev 类型化决策资源与可运行示例目录**
+**面向开发者的 Jev 类型化决策模型资源与示例目录**
 
-由社区维护的独立目录，聚合使用 TypeSafe Jev（System One 模型）的应用、开发者资源与小型可检查工作流。提供 awesome-jev-guide 编码 agent 技能（npx 安装，支持 Codex 等 agent），通过自然语言引导选择示例、适配项目或构建起步工程；离线示例无需账号、API key 或包安装。收录条目附用例、设置、示例、限制与审查证据，检查绑定到已审查版本。
+由社区维护的独立目录，收录使用 TypeSafe 的 System One 模型（Jev）的应用、开发者资源与可运行的决策示例。Jev 接收状态与类型化问题，返回选项、分数与概率。目录提供 awesome-jev-guide 编码代理技能（npx 安装，引导选择与改造示例）、官方快速开始、HTTP API 参考及 JS/Python SDK 入口；社区项目页按用例、安装、限制与验证范围组织，检查与已审版本绑定。
 
 ## 筛选速览
 
@@ -20,16 +20,16 @@
 
 ## 能力要点
 
-- awesome-jev-guide 编码 agent 技能，通过 npx 安装并支持选择 agent
-- 离线示例可在无账号、无 API key、无包安装的情况下运行
-- 收录 JavaScript/Python SDK、HTTP API 参考与 System One Adapter 等官方工具
-- 社区项目条目附验证范围与审查证据说明
+- 收录使用 Jev 的应用目录，每个项目页含用例、安装、限制与审查证据
+- awesome-jev-guide 技能可由编码代理引导选择、改造示例或搭建入门项目
+- 提供无账户、无 API key、无需安装的本地离线示例路径
+- 汇总官方 JS/Python SDK 与 HTTP API 参考
 
 ## 适用场景
 
-- 想了解 Jev 的状态与类型化问题接口并从示例上手
-- 为自己的工作流找到合适的 Jev 决策模式（Choice/Score/Noul）起步工程
-- 浏览使用 Jev 的应用目录，按结果选择实现参考
+- 为我的工作流找基于 Jev 的决策模式（Choice/Score/Noul）示例
+- 让编码代理帮我从一个示例改造成自己的入门项目
+- 浏览社区里 Jev 应用的实现与验证限制
 
 ## 场景标签
 
@@ -37,21 +37,22 @@
 
 ## 证据(README 行号)
 
+> L3: > Discover Jev-powered apps, developer resources, and runnable decision examples.
 > L5: Jev is TypeSafe AI's System One model: give it state and typed questions, then use the returned choices, scores, and
-> L79: The community knowledge base turns credited articles into original implementation guides with source links, project
+> L81: **Browse the project directory** for separate app and tool directories, each with full project pages covering use c
 
 ## 星数曲线
 
 ```mermaid
 xychart-beta
     title "AppitStudio/awesome-jev 星数(近 6 点)"
-    x-axis ["2026-11-27", "2026-12-02", "2026-12-04", "2026-12-14", "2026-12-18", "2026-12-26"]
+    x-axis ["2026-11-28", "2026-12-02", "2026-12-04", "2026-12-14", "2026-12-18", "2026-12-27"]
     y-axis "stars" 115 --> 121
     line [116, 117, 118, 119, 120, 120]
 ```
 
-2026-11-27 116 → 2026-12-26 120（+4）
+2026-11-28 116 → 2026-12-27 120（+4）
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-26 · 置信度 high · 依据 README sha `aead538a8595` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-27 · 置信度 high · 依据 README sha `9c3461060a11` · [字段定义](../../DATASET.md)*

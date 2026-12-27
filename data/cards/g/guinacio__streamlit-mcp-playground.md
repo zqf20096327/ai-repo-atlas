@@ -41,6 +41,18 @@
 > L7: - Let a model use the tools, and see each step: what was called, with which arguments, how long it took and what cam
 > L36: Choose a model at the bottom left.
 
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "guinacio/streamlit-mcp-playground 星数(近 2 点)"
+    x-axis ["2026-12-26", "2026-12-27"]
+    y-axis "stars" 49 --> 51
+    line [50, 50]
+```
+
+2026-12-26 50 → 2026-12-27 50（+0）
+
 
 ---
 *卡片 v1 · prompt 1.4 · 生成 2026-12-26 · 置信度 high · 依据 README sha `2e0c422395ee` · [字段定义](../../DATASET.md)*

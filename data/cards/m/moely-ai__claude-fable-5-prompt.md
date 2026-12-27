@@ -43,13 +43,13 @@
 
 ```mermaid
 xychart-beta
-    title "moely-ai/claude-fable-5-prompt 星数(近 2 点)"
-    x-axis ["2026-11-27", "2026-12-26"]
+    title "moely-ai/claude-fable-5-prompt 星数(近 3 点)"
+    x-axis ["2026-11-28", "2026-12-26", "2026-12-27"]
     y-axis "stars" 62 --> 65
-    line [64, 63]
+    line [64, 63, 64]
 ```
 
-2026-11-27 64 → 2026-12-26 63（-1）
+2026-11-28 64 → 2026-12-27 64（+0）
 
 
 ---

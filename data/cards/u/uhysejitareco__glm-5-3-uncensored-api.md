@@ -40,6 +40,18 @@
 > L3: The **GLM 5.3 Uncensored API** is available through the OpenAI-compatible endpoint on [NanoGPT][nanogpt]. Use `z-ai/
 > L21: ## How to get an API key and call the model
 
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "uhysejitareco/glm-5-3-uncensored-api 星数(近 2 点)"
+    x-axis ["2026-12-26", "2026-12-27"]
+    y-axis "stars" 52 --> 54
+    line [53, 53]
+```
+
+2026-12-26 53 → 2026-12-27 53（+0）
+
 
 ---
 *卡片 v1 · prompt 1.4 · 生成 2026-12-26 · 置信度 high · 依据 README sha `943c246fc0d9` · [字段定义](../../DATASET.md)*

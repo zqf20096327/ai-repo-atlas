@@ -40,6 +40,18 @@
 > L3: A 541 MiB LibreOffice Calc workbook that stores the complete Qwen 3.5 0.8B Q4_0 checkpoint in 31,280 cells. The mode
 > L12: The launcher creates `Weights Chat.ods` and saves the transcript after each reply. At startup it decodes the cells 
 
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "LynnColeArt/qwen-in-a-spreadsheet 星数(近 2 点)"
+    x-axis ["2026-12-26", "2026-12-27"]
+    y-axis "stars" 2 --> 4
+    line [3, 3]
+```
+
+2026-12-26 3 → 2026-12-27 3（+0）
+
 
 ---
 *卡片 v1 · prompt 1.4 · 生成 2026-12-26 · 置信度 high · 依据 README sha `8d90a910ad5b` · [字段定义](../../DATASET.md)*

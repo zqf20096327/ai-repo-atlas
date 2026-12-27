@@ -41,6 +41,18 @@
 > L9: - **3D U-Net**: MONAI `DynUNet` in the nnU-Net style (residual blocks, instance norm, filters 32 to 320).
 > L143: python -m pip install -e ".[train,dev]"
 
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "MHKhan50/brats-glioma-segmentation 星数(近 2 点)"
+    x-axis ["2026-12-26", "2026-12-27"]
+    y-axis "stars" 6 --> 8
+    line [7, 7]
+```
+
+2026-12-26 7 → 2026-12-27 7（+0）
+
 
 ---
 *卡片 v1 · prompt 1.4 · 生成 2026-12-26 · 置信度 high · 依据 README sha `50c07ba5f898` · [字段定义](../../DATASET.md)*

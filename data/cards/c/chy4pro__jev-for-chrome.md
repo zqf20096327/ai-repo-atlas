@@ -46,12 +46,12 @@ Manifest V3 Chrome 扩展，把 browser-use/jev-ultrafast 移植到用户自己�
 ```mermaid
 xychart-beta
     title "chy4pro/jev-for-chrome 星数(近 3 点)"
-    x-axis ["2026-11-27", "2026-12-25", "2026-12-26"]
+    x-axis ["2026-11-28", "2026-12-25", "2026-12-27"]
     y-axis "stars" 45 --> 48
     line [46, 47, 47]
 ```
 
-2026-11-27 46 → 2026-12-26 47（+1）
+2026-11-28 46 → 2026-12-27 47（+1）
 
 
 ---

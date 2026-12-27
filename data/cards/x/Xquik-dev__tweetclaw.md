@@ -46,12 +46,12 @@ TweetClaw 将 Xquik 的 X (Twitter) 数据 API 和爬虫接入 OpenClaw，支持
 ```mermaid
 xychart-beta
     title "Xquik-dev/tweetclaw 星数(近 3 点)"
-    x-axis ["2026-11-27", "2026-12-16", "2026-12-26"]
+    x-axis ["2026-11-28", "2026-12-16", "2026-12-27"]
     y-axis "stars" 96 --> 99
     line [97, 98, 98]
 ```
 
-2026-11-27 97 → 2026-12-26 98（+1）
+2026-11-28 97 → 2026-12-27 98（+1）
 
 
 ---

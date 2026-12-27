@@ -1,1 +1,83 @@
-{"fn": "Tencent-Hunyuan/UniRL", "sha": "9426a31edb89", "source": "readme", "identity": {"one_liner": "对多模态生成模型做 RL 后训练的统一框架", "review": "UniRL 提供一套 RL 后训练循环——生成样本、打分、计算优势、更新策略并回同步权重到 rollout worker——覆盖扩散、自回归与统一多模态模型家族。系统分层组合：训练入口加载 Hydra 配置并创建对应 trainer，协调可插拔的 rollout 引擎、算法、模型包与奖励服务，底层依赖 Ray DevicePool、FSDP、Transfer Queue 及 LoRA/全量权重同步。提供 SFT、agentic、异步训练等 8 条训练路径与逐步教程配方。依赖安装见 INSTALL.md。", "highlights": ["统一 RL 后训练循环覆盖扩散/AR/统一多模态模型", "团队提出 Flow-DPPO、DRPO、CPPO 三种算法并附教程", "8 条训练路径：Diffusion RL、AR RL、SFT、agentic、异步等", "多轮工具调用 agentic 工作流，奖励服务打分"], "use_cases": ["对图像/视频扩散模型做 RL 后训练", "对 LLM/VLM 做 GRPO 类 token 级强化学习", "训练多轮工具调用的 agentic 模型", "异步重叠 rollout 与训练的多节点训练"]}, "filters": {"ai_role": "ai-ecosystem", "license_risk": "none", "deploy": null, "model_dep": "local-ok", "hardware": null, "install_friction": "low", "maturity": "research"}, "eval": {"target_user": "科研", "paper_url": "arXiv:2612.35213", "demo_url": null, "self_declared_early": {"flag": false, "lines": []}}, "links": {"scenario_tags": ["强化学习", "多模态", "后训练", "训练框架"], "domain": "AI 基础设施/模型训练", "alternative_to": [], "competitors_mentioned": [], "ecosystem_compat": ["vllm"]}, "intel": {"maintainer_type": "company", "zh_origin": true, "zh_origin_signals": ["腾讯混元（Tencent-Hunyuan）团队出品", "README 提供 WeChat 联系方式"]}, "trust": {"confidence": "high", "evidence": ["L1: UniRL — A Reinforcement Learning Framework for Unified Multimodal Models", "L27: UniRL applies one RL post-training loop — generate samples, score them, compute", "L33: UniRL is a layered, composable system. Each **training entrypoint** loads a"], "ver": 1, "prompt_ver": "1.4", "generated_at": "2026-12-26", "softened": null, "model_harness": {"model": "glm-5.3-flash", "thinking": "off", "max_tokens": 24000, "seed": null}}}
+{
+ "fn": "Tencent-Hunyuan/UniRL",
+ "sha": "9426a31edb89",
+ "source": "readme",
+ "identity": {
+  "one_liner": "对多模态生成模型做 RL 后训练的统一框架",
+  "review": "UniRL 提供一套 RL 后训练循环——生成样本、打分、计算优势、更新策略并回同步权重到 rollout worker——覆盖扩散、自回归与统一多模态模型家族。系统分层组合：训练入口加载 Hydra 配置并创建对应 trainer，协调可插拔的 rollout 引擎、算法、模型包与奖励服务，底层依赖 Ray DevicePool、FSDP、Transfer Queue 及 LoRA/全量权重同步。提供 SFT、agentic、异步训练等 8 条训练路径与逐步教程配方。依赖安装见 INSTALL.md。",
+  "highlights": [
+   "统一 RL 后训练循环覆盖扩散/AR/统一多模态模型",
+   "团队提出 Flow-DPPO、DRPO、CPPO 三种算法并附教程",
+   "8 条训练路径：Diffusion RL、AR RL、SFT、agentic、异步等",
+   "多轮工具调用 agentic 工作流，奖励服务打分"
+  ],
+  "use_cases": [
+   "对图像/视频扩散模型做 RL 后训练",
+   "对 LLM/VLM 做 GRPO 类 token 级强化学习",
+   "训练多轮工具调用的 agentic 模型",
+   "异步重叠 rollout 与训练的多节点训练"
+  ]
+ },
+ "filters": {
+  "ai_role": "ai-ecosystem",
+  "license_risk": "none",
+  "deploy": null,
+  "model_dep": "local-ok",
+  "hardware": null,
+  "install_friction": "low",
+  "maturity": "research"
+ },
+ "eval": {
+  "target_user": "科研",
+  "paper_url": "arXiv:2612.35213",
+  "demo_url": null,
+  "self_declared_early": {
+   "flag": false,
+   "lines": []
+  }
+ },
+ "links": {
+  "scenario_tags": [
+   "强化学习",
+   "多模态",
+   "后训练",
+   "训练框架"
+  ],
+  "domain": "训练与推理",
+  "alternative_to": [],
+  "competitors_mentioned": [],
+  "ecosystem_compat": [
+   "vllm"
+  ],
+  "scenario_tags_v2": [
+   "reinforcement-learning"
+  ]
+ },
+ "intel": {
+  "maintainer_type": "company",
+  "zh_origin": true,
+  "zh_origin_signals": [
+   "腾讯混元（Tencent-Hunyuan）团队出品",
+   "README 提供 WeChat 联系方式"
+  ]
+ },
+ "trust": {
+  "confidence": "high",
+  "evidence": [
+   "L1: UniRL — A Reinforcement Learning Framework for Unified Multimodal Models",
+   "L27: UniRL applies one RL post-training loop — generate samples, score them, compute",
+   "L33: UniRL is a layered, composable system. Each **training entrypoint** loads a"
+  ],
+  "ver": 1,
+  "prompt_ver": "1.4",
+  "generated_at": "2026-12-26",
+  "softened": null,
+  "model_harness": {
+   "model": "glm-5.3-flash",
+   "thinking": "off",
+   "max_tokens": 24000,
+   "seed": null
+  },
+  "vocab_ver": "1.0"
+ }
+}

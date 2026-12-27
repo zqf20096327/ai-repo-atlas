@@ -46,12 +46,12 @@ APEX（Agent Protocol for EXchange）是定义 AI 代理如何与金融经纪商
 ```mermaid
 xychart-beta
     title "APEX-Standard/protocol 星数(近 3 点)"
-    x-axis ["2026-11-27", "2026-12-15", "2026-12-26"]
+    x-axis ["2026-11-28", "2026-12-15", "2026-12-27"]
     y-axis "stars" 15 --> 18
     line [17, 16, 16]
 ```
 
-2026-11-27 17 → 2026-12-26 16（-1）
+2026-11-28 17 → 2026-12-27 16（-1）
 
 
 ---

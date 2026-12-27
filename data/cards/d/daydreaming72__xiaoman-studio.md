@@ -40,6 +40,18 @@
 > L3: 给 ComfyUI 用的中文创作界面。用中文描述想法，本地语言模型把它整理成英文提示词，再交给 ComfyUI 出图。
 > L11: - **中文整理提示词**：用本机 Ollama 运行 `qwen3:4b-instruct`，新描述与旧标签冲突时以新描述为准
 
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "daydreaming72/xiaoman-studio 星数(近 2 点)"
+    x-axis ["2026-12-26", "2026-12-27"]
+    y-axis "stars" 3 --> 6
+    line [4, 5]
+```
+
+2026-12-26 4 → 2026-12-27 5（+1）
+
 
 ---
 *卡片 v1 · prompt 1.4 · 生成 2026-12-26 · 置信度 high · 依据 README sha `9295758be506` · [字段定义](../../DATASET.md)*

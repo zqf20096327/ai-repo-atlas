@@ -2,9 +2,9 @@
 
 ⭐ 57 · TypeScript · MIT · 推送 2026-12-26 · [GitHub](https://github.com/flare-collection/flare-redact) · [官网](https://flare-collection.github.io/flare-redact/) · 组织维护
 
-**给开发者用于在日志、Sentry、LLM 提示与提交前遮蔽密钥与 PII 的脱敏库**
+**给开发者把密钥和 PII 从日志与 LLM 请求中脱敏的库**
 
-Node.js/TypeScript 脱敏库，按值内容而非字段名检测：157 个检测器覆盖 API 密钥、JWT、卡号、IBAN、邮箱与多国证件号，支持校验和验证，提供 24 种语言的密钥词表与证件格式。可通过 --import 标志免改代码遮蔽全部 console 输出，或以 pino/winston/Sentry/Express/OTel 中间件接入；LLM 场景提供 wrapOpenAI/wrapAnthropic 包装与 Vercel AI SDK 中间件，模型只见占位符、应用收到还原后的真实值。零依赖，另提供 Python/Go/Rust/Java/.NET 引擎与 pre-commit/CI 扫描。
+flare-redact 是 Node.js/TypeScript 脱敏库，按值而非字段名识别 API key、token、卡号、邮箱、证件号等敏感内容，提供 157 个检测器、24 种语言的规则与校验。零依赖、进程内运行、无模型调用。接入点覆盖 console/pino/winston 日志、OpenAI 与 Anthropic 客户端包装、Vercel AI SDK 与 LangChain 中间件、Sentry、pre-commit/GitHub Actions 扫描、测试录制文件，并提供面向 Claude Code/Codex 的本地网关。同一检测规格有 Python/Go/Rust/Java/.NET 引擎并共享一致性测试集。
 
 ## 筛选速览
 
@@ -20,40 +20,40 @@ Node.js/TypeScript 脱敏库，按值内容而非字段名检测：157 个检测
 
 ## 能力要点
 
-- 157 个检测器按值检测，含校验和验证，覆盖 24 种语言
-- node --import 免改代码遮蔽所有 console 输出；shadow 模式先行观察
-- wrapOpenAI/wrapAnthropic 与 Vercel AI SDK 中间件：LLM 看到占位符，应用拿回真实值，支持流式
-- pre-commit 钩子与 GitHub Actions CI 扫描，SARIF 输出
+- 157 个按值检测的敏感信息检测器，含 checksum 校验，24 种语言规则
+- node --import 方式零代码修改脱敏全部 console 输出
+- 包装 OpenAI/Anthropic 客户端与 Vercel AI SDK 中间件，模型只见占位符、应用还原真实值
+- pre-commit 钩子与 CI 扫描（SARIF 输出），GitHub Actions 标注 PR 中的发现项
 
 ## 适用场景
 
-- 防止会话令牌和 API 密钥进入日志聚合与错误追踪
-- 调用 OpenAI/Anthropic 前遮蔽客户 PII，回复中自动还原
-- 在提交与 CI 阶段拦截新写入的密钥
-- 清理测试 cassette、HAR 文件与快照中的敏感值
+- 在日志和错误追踪中阻止 token、密码、卡号泄漏
+- 调用 OpenAI/Claude 前把客户 PII 替换为占位符再还原回复
+- 提交代码前扫描新增行中的密钥
+- 让 Claude Code/Codex 等编码 agent 通过网关脱敏后访问模型
 
 ## 场景标签
 
- · 领域:开发者工具/隐私与安全
+ · 领域:开发者工具/数据安全
 
 ## 证据(README 行号)
 
 > L5:  Keep secrets and personal data out of your logs, Sentry, LLM prompts and commits.
-> L27: **flare-redact** looks at the values themselves, so the AWS key pasted into a
 > L49: - 🤖 **Private LLM calls.** Wrap the OpenAI or Anthropic client, or add one
+> L61: - 🪶 **Zero dependencies.** Node 20+, browsers, edge runtimes, Bun and Deno;
 
 ## 星数曲线
 
 ```mermaid
 xychart-beta
     title "flare-collection/flare-redact 星数(近 4 点)"
-    x-axis ["2026-11-27", "2026-11-29", "2026-12-18", "2026-12-26"]
+    x-axis ["2026-11-28", "2026-11-29", "2026-12-18", "2026-12-27"]
     y-axis "stars" 54 --> 58
     line [55, 56, 57, 57]
 ```
 
-2026-11-27 55 → 2026-12-26 57（+2）
+2026-11-28 55 → 2026-12-27 57（+2）
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-25 · 置信度 high · 依据 README sha `97bf59314ef3` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-27 · 置信度 high · 依据 README sha `6f318c97b975` · [字段定义](../../DATASET.md)*

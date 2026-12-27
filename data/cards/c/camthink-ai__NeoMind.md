@@ -41,6 +41,18 @@
 > L86: |**AI Agents &amp; Multimodal Chat**|Natural-language device control, image upload &amp; camera analysis, typed `@`
 > L87: |**Device Onboarding &amp; Control**|Embedded MQTT broker (mTLS) + External MQTT connectors, HTTP/Webhook (tolerant
 
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "camthink-ai/NeoMind 星数(近 2 点)"
+    x-axis ["2026-12-26", "2026-12-27"]
+    y-axis "stars" 70 --> 72
+    line [71, 71]
+```
+
+2026-12-26 71 → 2026-12-27 71（+0）
+
 
 ---
 *卡片 v1 · prompt 1.4 · 生成 2026-12-26 · 置信度 high · 依据 README sha `e15671114109` · [字段定义](../../DATASET.md)*

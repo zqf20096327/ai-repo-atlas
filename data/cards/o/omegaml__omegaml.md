@@ -47,12 +47,12 @@ omega-ml 提供 Python 库与集成平台，支持从 Jupyter Notebook 或任意
 ```mermaid
 xychart-beta
     title "omegaml/omegaml 星数(近 2 点)"
-    x-axis ["2026-11-27", "2026-12-26"]
+    x-axis ["2026-11-28", "2026-12-27"]
     y-axis "stars" 107 --> 109
     line [108, 108]
 ```
 
-2026-11-27 108 → 2026-12-26 108（+0）
+2026-11-28 108 → 2026-12-27 108（+0）
 
 
 ---

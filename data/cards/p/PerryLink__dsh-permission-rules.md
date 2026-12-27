@@ -4,7 +4,7 @@
 
 **为 DeepSeek Harness 提供声明式工具调用权限规则**
 
-面向 DeepSeek Harness 的社区插件，在 tools/pre-execute waterfall 上按有序 YAML 规则裁决工具调用，支持 allow/deny/ask 三态、工具名 glob、参数 glob/正则、工作区路径匹配与内置高危基线；ask 交给官方审批接缝，插件自身不调用任何模型。另带进程级网络策略与本地 HTTP/CONNECT 代理管束 shell 子进程出站流量，支持热重载、试运行、会话日志审计与 JSONL 账本。需 DSH 特定版本与 Node 24/26。
+一个面向 DeepSeek Harness 的社区插件（与官方无关），在 tools/pre-execute 上按有序 YAML 规则对每次工具调用做 allow/deny/ask 三态裁决，支持工具名 glob、参数 glob/正则、路径匹配与会话条件，并内置不可覆盖的高危命令基线；未命中规则时交给官方审批接缝。另提供进程级 HTTP/CONNECT 代理治理 shell 子进程出站流量、会话日志审计与热重载。插件自身不调用任何模型。
 
 ## 筛选速览
 
@@ -13,24 +13,23 @@
 | AI 角色 | `ai-ecosystem` | LLM/agent 周边工具 |
 | 许可风险 | `permissive` | Apache-2.0 |
 | 部署形态 | `library` | 以包/库形式分发 |
-| 模型依赖 | locked-api |  |
+| 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |
 | 安装摩擦 | `low` | 无编译、无系统依赖或容器化 |
 | 成熟度 | — | 结构信号不足 |
 
 ## 能力要点
 
-- 有序 allow/deny/ask YAML 规则链，首个匹配胜出，配单调拒绝 ctx.tools.guard()
-- 匹配维度覆盖工具名、agents、params、paths、effects、profiles、宿主条件与 shell argv
-- 内置高危基线默认不可覆盖，支持分层合并、逐工具配额与坏规则隔离
-- 本地 HTTP/CONNECT 代理执行进程级网络策略，管束 shell 子进程出站
+- 有序 YAML 规则链的三态裁决与单调拒绝 ctx.tools.guard()
+- 工具名/参数/路径/agents/effects 等多维度匹配与内置高危基线
+- 本地 HTTP/CONNECT 代理执行进程级网络策略（deny-all/whitelist 等）
+- /rules 命令试跑、审计日志与 Chokidar 热重载
 
 ## 适用场景
 
-- 限制 AI agent 只能运行白名单内的 shell 命令和访问路径
-- 对敏感操作（如 git push 到受保护路径）弹人工审批
-- 管控 agent 派生子进程的出站网络连接到指定域名与端口
-- 对权限规则变更做会话审计与账本存证
+- 限制 agent 执行 git push、提权等危险命令
+- 控制 shell 子进程的出站网络访问范围
+- 对 AI agent 的工具调用留审计记录
 
 ## 场景标签
 
@@ -46,13 +45,13 @@
 ```mermaid
 xychart-beta
     title "PerryLink/dsh-permission-rules 星数(近 11 点)"
-    x-axis ["2026-11-27", "2026-12-02", "2026-12-03", "2026-12-09", "2026-12-10", "2026-12-14", "2026-12-16", "2026-12-17", "2026-12-19", "2026-12-23", "2026-12-26"]
+    x-axis ["2026-11-28", "2026-12-02", "2026-12-03", "2026-12-09", "2026-12-10", "2026-12-14", "2026-12-16", "2026-12-17", "2026-12-19", "2026-12-23", "2026-12-27"]
     y-axis "stars" 136 --> 149
     line [143, 145, 144, 145, 147, 148, 138, 137, 139, 140, 140]
 ```
 
-2026-11-27 143 → 2026-12-26 140（-3）
+2026-11-28 143 → 2026-12-27 140（-3）
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-26 · 置信度 high · 依据 README sha `37dc7d734949` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-27 · 置信度 high · 依据 README sha `84e4229072d4` · [字段定义](../../DATASET.md)*

@@ -41,6 +41,18 @@
 > L82: 连接后，在工具列表里找 `memory_read`。宿主可以用 `memory_write` 记下经历，再用 `memory_revise` 给同一条经历追加后记。何时调用由宿主或模型决定，接入后不会自动保存所有聊天。
 > L106: 安装 `npm install then-later`。把下面的代码保存为 `story.mjs`，运行 `node story.mjs`。
 
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "firefly1office/then-later 星数(近 2 点)"
+    x-axis ["2026-12-26", "2026-12-27"]
+    y-axis "stars" 5 --> 9
+    line [6, 8]
+```
+
+2026-12-26 6 → 2026-12-27 8（+2）
+
 
 ---
 *卡片 v1 · prompt 1.4 · 生成 2026-12-26 · 置信度 high · 依据 README sha `96bbd486994c` · [字段定义](../../DATASET.md)*

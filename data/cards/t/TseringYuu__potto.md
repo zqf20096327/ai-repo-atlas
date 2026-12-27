@@ -41,6 +41,18 @@
 > L18: Build macOS, Windows, and Web apps with web tech like Electron or Tauri — **without `Node.js`, without `node_module
 > L22: - **End-to-end autonomous AI workflow**: Built-in headless preview, contract-first verification (`potto verify` wit
 
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "TseringYuu/potto 星数(近 2 点)"
+    x-axis ["2026-12-26", "2026-12-27"]
+    y-axis "stars" 12 --> 14
+    line [13, 13]
+```
+
+2026-12-26 13 → 2026-12-27 13（+0）
+
 
 ---
 *卡片 v1 · prompt 1.4 · 生成 2026-12-26 · 置信度 mid · 依据 README sha `716e5ddd268b` · [字段定义](../../DATASET.md)*

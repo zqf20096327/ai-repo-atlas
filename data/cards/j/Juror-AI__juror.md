@@ -44,13 +44,13 @@ Juror 以 GitHub Action 或 npx CLI 形式运行：将 PR diff 分发给多个�
 
 ```mermaid
 xychart-beta
-    title "Juror-AI/juror 星数(近 4 点)"
-    x-axis ["2026-11-27", "2026-11-28", "2026-12-20", "2026-12-26"]
-    y-axis "stars" 98 --> 102
-    line [101, 100, 99, 99]
+    title "Juror-AI/juror 星数(近 3 点)"
+    x-axis ["2026-11-28", "2026-12-20", "2026-12-27"]
+    y-axis "stars" 98 --> 101
+    line [100, 99, 99]
 ```
 
-2026-11-27 101 → 2026-12-26 99（-2）
+2026-11-28 100 → 2026-12-27 99（-1）
 
 
 ---

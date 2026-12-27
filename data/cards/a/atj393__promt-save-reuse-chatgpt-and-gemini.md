@@ -41,6 +41,18 @@ Manifest V3 浏览器扩展，把用户在 AI 聊天输入框中键入的文本�
 > L15: Prompt Save Reuse stores the text you have typed into an AI chat composer, keyed by the
 > L19: It runs on **seven** chat platforms: ChatGPT, Gemini, Claude, Perplexity, Grok, Mistral, and
 
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "atj393/promt-save-reuse-chatgpt-and-gemini 星数(近 2 点)"
+    x-axis ["2026-12-26", "2026-12-27"]
+    y-axis "stars" 9 --> 11
+    line [10, 10]
+```
+
+2026-12-26 10 → 2026-12-27 10（+0）
+
 
 ---
 *卡片 v1 · prompt 1.4 · 生成 2026-12-26 · 置信度 high · 依据 README sha `66bc4e038838` · [字段定义](../../DATASET.md)*

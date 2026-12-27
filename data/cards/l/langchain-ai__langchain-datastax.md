@@ -43,12 +43,12 @@ langchain-ai 组织下的集成仓库，包含 1 个包：langchain-astradb，�
 ```mermaid
 xychart-beta
     title "langchain-ai/langchain-datastax 星数(近 2 点)"
-    x-axis ["2026-11-27", "2026-12-26"]
+    x-axis ["2026-11-28", "2026-12-27"]
     y-axis "stars" 33 --> 35
     line [34, 34]
 ```
 
-2026-11-27 34 → 2026-12-26 34（+0）
+2026-11-28 34 → 2026-12-27 34（+0）
 
 
 ---

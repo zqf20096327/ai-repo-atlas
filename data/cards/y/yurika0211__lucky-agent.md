@@ -48,12 +48,12 @@ LuckyAgent 是一套 Go 编写的 Agent 基础设施：CLI、HTTP API 和消息�
 ```mermaid
 xychart-beta
     title "yurika0211/lucky-agent 星数(近 2 点)"
-    x-axis ["2026-11-27", "2026-12-26"]
+    x-axis ["2026-11-28", "2026-12-27"]
     y-axis "stars" 16 --> 18
     line [17, 17]
 ```
 
-2026-11-27 17 → 2026-12-26 17（+0）
+2026-11-28 17 → 2026-12-27 17（+0）
 
 
 ---

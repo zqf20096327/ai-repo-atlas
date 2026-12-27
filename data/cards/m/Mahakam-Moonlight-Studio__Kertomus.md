@@ -42,6 +42,18 @@
 > L34: 31 seconds, no voice-over, three modes in one window: **Chat** with any model,
 > L73: |**The model you already pay for**|OpenAI, Anthropic, OpenRouter, Groq, Ollama, LM Studio, or any OpenAI-compatible
 
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "Mahakam-Moonlight-Studio/Kertomus 星数(近 2 点)"
+    x-axis ["2026-12-26", "2026-12-27"]
+    y-axis "stars" 11 --> 13
+    line [12, 12]
+```
+
+2026-12-26 12 → 2026-12-27 12（+0）
+
 
 ---
 *卡片 v1 · prompt 1.4 · 生成 2026-12-26 · 置信度 mid · 依据 README sha `2aac76a0cb55` · [字段定义](../../DATASET.md)*

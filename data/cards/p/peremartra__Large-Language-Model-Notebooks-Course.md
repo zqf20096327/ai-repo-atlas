@@ -45,13 +45,13 @@
 
 ```mermaid
 xychart-beta
-    title "peremartra/Large-Language-Model-Notebooks-Course 星数(近 4 点)"
-    x-axis ["2026-11-27", "2026-12-13", "2026-12-16", "2026-12-26"]
+    title "peremartra/Large-Language-Model-Notebooks-Course 星数(近 5 点)"
+    x-axis ["2026-11-28", "2026-12-13", "2026-12-16", "2026-12-26", "2026-12-27"]
     y-axis "stars" 1824 --> 1828
-    line [1827, 1826, 1825, 1827]
+    line [1827, 1826, 1825, 1827, 1827]
 ```
 
-2026-11-27 1,827 → 2026-12-26 1,827（+0）
+2026-11-28 1,827 → 2026-12-27 1,827（+0）
 
 
 ---

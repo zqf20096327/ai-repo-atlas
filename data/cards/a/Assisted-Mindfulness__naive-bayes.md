@@ -45,12 +45,12 @@ PHP Composer 包，实现朴素贝叶斯文本分类：通过 learn 方法传入
 ```mermaid
 xychart-beta
     title "Assisted-Mindfulness/naive-bayes 星数(近 2 点)"
-    x-axis ["2026-11-27", "2026-12-26"]
+    x-axis ["2026-11-28", "2026-12-27"]
     y-axis "stars" 44 --> 46
     line [45, 45]
 ```
 
-2026-11-27 45 → 2026-12-26 45（+0）
+2026-11-28 45 → 2026-12-27 45（+0）
 
 
 ---

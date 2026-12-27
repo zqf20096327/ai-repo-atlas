@@ -2,9 +2,9 @@
 
 ⭐ 58 · Go · MIT · 推送 2026-12-26 · [GitHub](https://github.com/jmrplens/libgen-mcp) · [官网](https://docs.jmrp.io/libgen-mcp/) · 个人维护
 
-**Go 编写的 MCP server：让 AI 助手检索、下载并阅读 Library Genesis 与开放获取文献**
+**Go 编写的 MCP server：让 AI 助手检索、下载并阅读书籍与论文**
 
-面向 MCP 客户端（Claude、Cursor、VS Code 等）的 Model Context Protocol 服务器，用 Go 编写，以单一静态二进制或容器分发。提供四个工具：search（联合检索 Library Genesis 及 Anna's Archive、arXiv、OpenAlex、Crossref、PubMed 等 10 个无 key 数据源，去重并标注来源）、get_details（含 BibTeX/RIS 等 7 种引用格式与自由文本引文解析 DOI）、download、read（提取文本、分页、按章节阅读）。镜像自动发现与故障转移，四个工具约增加 6,800 token 上下文占用，无需账号或 API key。另有公共托管端点与 .mcpb 一键安装包。
+以 MCP 协议向 Claude、Cursor、VS Code 等客户端提供四个工具（search/get_details/download/read），对接 Library Genesis 目录，并在目录无结果时按 auto 策略联合检索 Anna's Archive、arXiv、OpenAlex、Europe PMC、Crossref 等 10 个无密钥来源；支持 DOI/自由文本引用解析、BibTeX/RIS 等引文导出、文内搜索与分章节阅读、镜像自动发现与故障转移。交付为单静态二进制或容器，无需账号或 API key，四工具上下文占用约 6,800 tokens。
 
 ## 筛选速览
 
@@ -20,16 +20,17 @@
 
 ## 能力要点
 
-- search/get_details/download/read 四个聚焦工具加 4 个引导式 MCP prompt
-- 目录无结果时自动回退到 10 个无 key 开放获取源，结果去重并标注来源
-- get_details 输出 BibTeX/RIS 等 7 种引用格式，可将自由文本引文解析为 DOI
-- read 工具无需完整下载即可提取文本、检索并按章节阅读
+- 四个 MCP 工具与四个引导式 prompt（acquire_book/research_topic/get_paper/download_troubleshoot）
+- 10+ 开放获取来源联合检索与下载链，自动 failover，全部无密钥
+- 引用解析与多格式引文导出（BibTeX/RIS/APA/MLA 等 9 种）
+- 单静态二进制，提供 npm/PyPI/NuGet/Homebrew/Docker 等多种分发渠道
 
 ## 适用场景
 
-- 在 Claude/Cursor 等 MCP 客户端中直接检索和下载图书与论文
-- 让 AI 助手按 DOI 获取论文并总结某一章节
-- 把粘贴的参考文献解析为 DOI 并生成多种格式引用
+- 让 AI 助手按自然语言找书、按 DOI 下载论文
+- 检索后直接让助手分章阅读并总结书籍或论文
+- 把粘贴的参考文献解析为 DOI 并导出指定引文格式
+- 公共托管实例上不安装即试用 MCP 检索能力
 
 ## 场景标签
 
@@ -37,21 +38,21 @@
 
 ## 证据(README 行号)
 
-> L17: **A Model Context Protocol (MCP) server, written in Go, for federated search, citation and reading of books, papers
 > L12: libgen-mcp MCP server
+> L17: **A Model Context Protocol (MCP) server, written in Go, for federated search, citation and reading of books, papers
 
 ## 星数曲线
 
 ```mermaid
 xychart-beta
     title "jmrplens/libgen-mcp 星数(近 15 点)"
-    x-axis ["2026-11-27", "2026-11-29", "2026-11-30", "2026-12-03", "2026-12-04", "2026-12-05", "2026-12-07", "2026-12-10", "2026-12-12", "2026-12-13", "2026-12-18", "2026-12-22", "2026-12-23", "2026-12-24", "2026-12-26"]
-    y-axis "stars" 39 --> 58
-    line [40, 41, 42, 43, 46, 47, 49, 50, 51, 53, 54, 55, 57, 56, 56]
+    x-axis ["2026-11-28", "2026-11-29", "2026-11-30", "2026-12-03", "2026-12-04", "2026-12-05", "2026-12-07", "2026-12-10", "2026-12-12", "2026-12-13", "2026-12-18", "2026-12-22", "2026-12-23", "2026-12-24", "2026-12-27"]
+    y-axis "stars" 39 --> 59
+    line [40, 41, 42, 43, 46, 47, 49, 50, 51, 53, 54, 55, 57, 56, 58]
 ```
 
-2026-11-27 40 → 2026-12-26 56（+16）
+2026-11-28 40 → 2026-12-27 58（+18）
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-10-27 · 置信度 high · 依据 README sha `7b03637bb093` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-27 · 置信度 high · 依据 README sha `e3dd54ff1e68` · [字段定义](../../DATASET.md)*

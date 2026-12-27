@@ -40,6 +40,18 @@
 > L5: me 替你盯着企业微信、邮件和会议：看出哪些是要你回的话、要你办的事，拟好回复、把事办到只差你点一下；
 > L8: 它常驻在你自己的电脑上，底层是 Claude Agent SDK，
 
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "fangsaturday6/digital-me 星数(近 2 点)"
+    x-axis ["2026-12-26", "2026-12-27"]
+    y-axis "stars" 2 --> 4
+    line [3, 3]
+```
+
+2026-12-26 3 → 2026-12-27 3（+0）
+
 
 ---
 *卡片 v1 · prompt 1.4 · 生成 2026-12-26 · 置信度 high · 依据 README sha `2cc25f3bb268` · [字段定义](../../DATASET.md)*

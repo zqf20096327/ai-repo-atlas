@@ -41,6 +41,18 @@
 > L20: llama.cpp. It gives you a local address that opencode, or any program that works
 > L31: Works with NVIDIA, AMD and Intel graphics and with Apple chips. The right engine for yours is downloaded on the fir
 
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "youssefKadaouiAbbassi/ember 星数(近 2 点)"
+    x-axis ["2026-12-26", "2026-12-27"]
+    y-axis "stars" 3 --> 5
+    line [4, 4]
+```
+
+2026-12-26 4 → 2026-12-27 4（+0）
+
 
 ---
 *卡片 v1 · prompt 1.4 · 生成 2026-12-26 · 置信度 high · 依据 README sha `4b643d8bddda` · [字段定义](../../DATASET.md)*

@@ -40,6 +40,18 @@
 > L3: Claude Code plugin marketplace — 80 installable reference skills across vLLM/SGLang inference, Kubernetes & Harveste
 > L12: Plugins are either single-skill (e.g. `jinja-expert`, `aiperf`) or multi-skill suites (e.g. `vllm` — bundles all vL
 
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "air-gapped/skills 星数(近 2 点)"
+    x-axis ["2026-12-26", "2026-12-27"]
+    y-axis "stars" 9 --> 11
+    line [10, 10]
+```
+
+2026-12-26 10 → 2026-12-27 10（+0）
+
 
 ---
 *卡片 v1 · prompt 1.4 · 生成 2026-12-26 · 置信度 high · 依据 README sha `df1652957d54` · [字段定义](../../DATASET.md)*

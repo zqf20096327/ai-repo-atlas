@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "MarceloBear8052/coregold-ai-agent-runaway-spend-prepaid-card-circuit-breaker 星数(近 2 点)"
-    x-axis ["2026-12-24", "2026-12-26"]
-    y-axis "stars" 11 --> 13
-    line [12, 12]
+    x-axis ["2026-12-24", "2026-12-27"]
+    y-axis "stars" 11 --> 15
+    line [12, 14]
 ```
 
-2026-12-24 12 → 2026-12-26 12（+0）
+2026-12-24 12 → 2026-12-27 14（+2）
 
 
 ---

@@ -2,9 +2,9 @@
 
 ⭐ 355 · Rust · AGPL-3.0 · 推送 2026-12-26 · [GitHub](https://github.com/ftooling/fcode) · [官网](https://ftooling.dev/fcode/) · 个人维护
 
-**给开发者的本地优先 Rust 编码 agent 工具：CLI/TUI/桌面三形态**
+**为开发者提供原生 Rust 编码代理 harness（CLI/TUI/桌面/MCP）**
 
-fcode 是以原生 Rust 编写的编码 agent 工具集，单一 daemon 持有 append-only SQLite 日志，CLI、Ratatui TUI、Tauri v2 桌面应用、ACP 编辑器客户端与 MCP 服务器共享同一状态。内置 /swarm 多 agent 协调（编排器、规划器、critic 否决、git worktree worker），文件写入使用 LINE#HASH 锚点并自动创建检查点，shell 命令经 Landlock/Seatbelt/AppContainer 沙箱执行。支持 330 个 provider 的 /connect 目录与本地服务器自动探测。提供脚本安装、包管理器、桌面安装包与源码编译四种途径。
+fcode 是一个编译为原生 Rust 的 coding-agent harness：单一 daemon 持有 append-only SQLite journal，CLI、Ratatui TUI、Tauri v2 桌面应用、ACP 编辑器客户端与 MCP 服务器共享同一事件源状态。支持 OS 级 shell 沙箱（Linux Landlock、macOS Seatbelt、Windows AppContainer）、LINE#HASH 锚点的文件写入与自动 checkpoint、/swarm 多代理协调（orchestrator/planner/critic/worktree workers），以及 330 个 provider 接入，包括自动探测本地服务器（Ollama、LM Studio、llama.cpp、vLLM）和 /connect 目录。限制：AGPL-3.0-or-later 许可，需要 Rust 1.90+ 才能从源码构建。
 
 ## 筛选速览
 
@@ -20,16 +20,17 @@ fcode 是以原生 Rust 编写的编码 agent 工具集，单一 daemon 持有 a
 
 ## 能力要点
 
-- CLI、Ratatui TUI、Tauri v2 桌面应用共享单一事件溯源 daemon
-- 内置 /swarm 多 agent 协调：编排器、规划器、critic 否决、git worktree worker
-- 330 个 provider 的 /connect 目录，自动探测 Ollama/LM Studio/llama.cpp/vLLM 本地服务
-- OS 原生 shell 沙箱（Landlock/Seatbelt/AppContainer）与 LINE#HASH 编辑锚点
+- 单一 daemon + 事件源 SQLite journal，多界面（CLI/TUI/Desktop/ACP/MCP）状态同步
+- OS 原生 shell 沙箱：Landlock/Seatbelt/AppContainer，缺失沙箱助手时 fail closed
+- 330 provider 支持，自动探测本地服务器并经 /connect 目录接入云服务
+- /swarm 多代理协调：git worktree workers、文件锁与 critic veto
 
 ## 适用场景
 
-- 在终端或桌面中运行编码 agent 修改本地仓库
-- 用多 agent swarm 并行处理带文件锁的代码任务
-- 通过 MCP/ACP 将编码 agent 接入编辑器与其他工具
+- 在终端或桌面中以本地沙箱运行编码代理会话
+- 通过 MCP 服务器/客户端接入编辑器与工具链
+- 用 /swarm 在多个 worktree 中并行编排代理任务
+- 以 BYOK 方式连接本地或云端模型服务
 
 ## 场景标签
 
@@ -39,20 +40,19 @@ fcode 是以原生 Rust 编写的编码 agent 工具集，单一 daemon 持有 a
 
 > L5:  Native Rust coding-agent harness: CLI, Ratatui TUI, Tauri v2 Desktop, MCP, ACP, and multi-agent /swarm on one event
 > L17: Most coding agents wrap a Node.js or Python loop around shell calls and keep separate UI histories. `fcode` compile
-> L23: - **Built-in `/swarm` coordination:** An orchestrator, planner, cross-family critic, and git worktree workers run a
 
 ## 星数曲线
 
 ```mermaid
 xychart-beta
-    title "ftooling/fcode 星数(近 8 点)"
-    x-axis ["2026-12-19", "2026-12-20", "2026-12-21", "2026-12-22", "2026-12-23", "2026-12-24", "2026-12-25", "2026-12-26"]
+    title "ftooling/fcode 星数(近 9 点)"
+    x-axis ["2026-12-19", "2026-12-20", "2026-12-21", "2026-12-22", "2026-12-23", "2026-12-24", "2026-12-25", "2026-12-26", "2026-12-27"]
     y-axis "stars" 159 --> 372
-    line [176, 179, 189, 204, 348, 349, 353, 355]
+    line [176, 179, 189, 204, 348, 349, 353, 355, 355]
 ```
 
-2026-12-19 176 → 2026-12-26 355（+179）
+2026-12-19 176 → 2026-12-27 355（+179）
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-25 · 置信度 mid · 依据 README sha `90a943e19782` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-27 · 置信度 mid · 依据 README sha `61f77df53149` · [字段定义](../../DATASET.md)*

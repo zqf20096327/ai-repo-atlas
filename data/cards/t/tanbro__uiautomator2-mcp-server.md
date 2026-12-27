@@ -2,9 +2,9 @@
 
 ⭐ 62 · Python · Apache-2.0 · 推送 2026-12-26 · [GitHub](https://github.com/tanbro/uiautomator2-mcp-server) · 个人维护 · 中文 README
 
-**让 AI 通过 MCP 控制 Android 设备的服务器**
+**让 AI 通过自然语言控制 Android 设备的 MCP 服务器**
 
-基于 uiautomator2 的 MCP 服务器，向 MCP 客户端暴露 70+ 工具，覆盖点击/滑动/输入、应用管理、截图与 UI 层级读取、XPath 元素交互等 Android 设备操作。用户在 Claude Desktop 等 MCP 客户端中配置后，用自然语言驱动设备自动化。支持 STDIO 本地与 HTTP 远程两种运行模式、基于标签的工具过滤以减少暴露给 LLM 的工具数量、TOML/YAML/JSON 配置文件自动发现，可用 PyInstaller 打包为免 Python 运行时的独立可执行文件，并内置 AI 驱动的 UI 测试框架。
+基于 uiautomator2 实现的 MCP 服务器，向 AI 客户端暴露 70 余个工具：截图、点击/滑动、输入文本、应用管理与 UI 元素查询等。支持 STDIO（本地）与 HTTP（远程）两种传输模式，可按标签过滤工具以减少 LLM 混淆，支持 TOML/YAML/JSON 配置文件与环境变量。依赖启用 USB 调试的 Android 设备，主流平台 adb 随 adbutils 轮子附带，无需单独安装。
 
 ## 筛选速览
 
@@ -20,17 +20,17 @@
 
 ## 能力要点
 
-- 70+ 工具：点击、滑动、输入、应用管理、截图、XPath 元素交互
-- STDIO 本地与 HTTP 远程两种运行模式，HTTP 支持鉴权
-- 基于标签的工具过滤，控制暴露给 LLM 的工具集
-- 可用 PyInstaller/Nuitka 打包为独立可执行文件，或经 uvx 免安装运行
+- 70+ 工具覆盖点击、滑动、输入、截图与应用管理
+- STDIO/HTTP 双模式与基于标签的工具过滤机制
+- TOML/YAML/JSON 配置文件自动发现与环境变量支持
+- 可通过 PyInstaller/Nuitka 打包为独立可执行文件
 
 ## 适用场景
 
-- 用自然语言执行 Android UI 自动化测试
+- 用自然语言驱动 Android UI 自动化测试
 - 不写代码快速验证 App 交互原型
-- 自动化重复性任务如表单填写、页面导航
-- 远程读取 UI 层级与截图做调试
+- 远程检查设备 UI 层级并截图调试
+- 自动执行填表、导航等重复性任务
 
 ## 场景标签
 
@@ -39,21 +39,21 @@
 ## 证据(README 行号)
 
 > L18: An MCP server that provides tools for controlling Android devices using uiautomator2.
-> L20: > Use AI to automate your Android device: take screenshots, tap/swipe, manage apps, send text, and more.
 > L50: - 🔄 **Two Modes** - STDIO for local, HTTP for remote
+> L69:     AI[AI Assistant<br/>Claude/GPT/etc.] --> MCP[MCP Protocol]
 
 ## 星数曲线
 
 ```mermaid
 xychart-beta
     title "tanbro/uiautomator2-mcp-server 星数(近 7 点)"
-    x-axis ["2026-11-27", "2026-12-03", "2026-12-04", "2026-12-06", "2026-12-21", "2026-12-22", "2026-12-26"]
+    x-axis ["2026-11-28", "2026-12-03", "2026-12-04", "2026-12-06", "2026-12-21", "2026-12-22", "2026-12-27"]
     y-axis "stars" 58 --> 64
     line [59, 60, 61, 62, 63, 62, 62]
 ```
 
-2026-11-27 59 → 2026-12-26 62（+3）
+2026-11-28 59 → 2026-12-27 62（+3）
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-06 · 置信度 mid · 依据 README sha `dd58b3e9afb1` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-27 · 置信度 mid · 依据 README sha `e401fb28ac86` · [字段定义](../../DATASET.md)*

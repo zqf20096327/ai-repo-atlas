@@ -45,12 +45,12 @@ Summoner 协议的核心 SDK，提供构建和协调自主 agent 所需的钩子
 ```mermaid
 xychart-beta
     title "Summoner-Network/summoner-core 星数(近 2 点)"
-    x-axis ["2026-11-27", "2026-12-26"]
+    x-axis ["2026-11-28", "2026-12-27"]
     y-axis "stars" 14 --> 16
     line [15, 15]
 ```
 
-2026-11-27 15 → 2026-12-26 15（+0）
+2026-11-28 15 → 2026-12-27 15（+0）
 
 
 ---

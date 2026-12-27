@@ -46,12 +46,12 @@ NVIDIA 维护的独立插件，实现 ORT Plugin EP ABI，通过 TensorRT for RT
 ```mermaid
 xychart-beta
     title "NVIDIA/TensorRT-RTX-EP-ABI 星数(近 3 点)"
-    x-axis ["2026-11-27", "2026-12-02", "2026-12-26"]
-    y-axis "stars" 32 --> 35
-    line [33, 34, 34]
+    x-axis ["2026-11-28", "2026-12-02", "2026-12-27"]
+    y-axis "stars" 32 --> 36
+    line [33, 34, 35]
 ```
 
-2026-11-27 33 → 2026-12-26 34（+1）
+2026-11-28 33 → 2026-12-27 35（+2）
 
 
 ---

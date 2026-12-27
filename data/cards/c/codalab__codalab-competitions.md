@@ -44,13 +44,13 @@
 
 ```mermaid
 xychart-beta
-    title "codalab/codalab-competitions 星数(近 3 点)"
-    x-axis ["2026-11-27", "2026-11-28", "2026-12-26"]
-    y-axis "stars" 540 --> 543
-    line [541, 542, 542]
+    title "codalab/codalab-competitions 星数(近 2 点)"
+    x-axis ["2026-11-28", "2026-12-27"]
+    y-axis "stars" 541 --> 543
+    line [542, 542]
 ```
 
-2026-11-27 541 → 2026-12-26 542（+1）
+2026-11-28 542 → 2026-12-27 542（+0）
 
 
 ---

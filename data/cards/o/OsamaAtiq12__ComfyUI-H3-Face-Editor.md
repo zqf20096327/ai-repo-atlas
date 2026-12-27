@@ -40,6 +40,18 @@
 > L11: - **As a ComfyUI node.** The face goes straight into MiniMax H3. One Run makes the whole video.
 > L58: 3. Open the **Talk** tab and press **Add voice file**. The mouth follows your voice on its own. Then type or paste 
 
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "OsamaAtiq12/ComfyUI-H3-Face-Editor 星数(近 2 点)"
+    x-axis ["2026-12-26", "2026-12-27"]
+    y-axis "stars" 3 --> 5
+    line [4, 4]
+```
+
+2026-12-26 4 → 2026-12-27 4（+0）
+
 
 ---
 *卡片 v1 · prompt 1.4 · 生成 2026-12-26 · 置信度 high · 依据 README sha `d4223554e774` · [字段定义](../../DATASET.md)*

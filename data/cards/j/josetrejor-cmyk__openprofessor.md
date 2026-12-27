@@ -42,6 +42,18 @@
 > L30: - **No server, no account.** OpenProfessor is a static page. Your progress stays in your browser (or in your Claude
 > L55: |**Ollama** (local, free)|Ollama running on your computer|OpenProfessor talks to Ollama's own API, asks for a 16k c
 
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "josetrejor-cmyk/openprofessor 星数(近 2 点)"
+    x-axis ["2026-12-26", "2026-12-27"]
+    y-axis "stars" 2 --> 4
+    line [3, 3]
+```
+
+2026-12-26 3 → 2026-12-27 3（+0）
+
 
 ---
 *卡片 v1 · prompt 1.4 · 生成 2026-12-26 · 置信度 high · 依据 README sha `009bae65ca23` · [字段定义](../../DATASET.md)*

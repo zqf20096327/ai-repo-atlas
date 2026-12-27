@@ -44,13 +44,13 @@
 
 ```mermaid
 xychart-beta
-    title "zeeekh35k/deepseek-pojia 星数(近 2 点)"
-    x-axis ["2026-12-25", "2026-12-26"]
-    y-axis "stars" 539 --> 673
-    line [550, 662]
+    title "zeeekh35k/deepseek-pojia 星数(近 3 点)"
+    x-axis ["2026-12-25", "2026-12-26", "2026-12-27"]
+    y-axis "stars" 537 --> 698
+    line [550, 662, 685]
 ```
 
-2026-12-25 550 → 2026-12-26 662（+112）
+2026-12-25 550 → 2026-12-27 685（+135）
 
 
 ---

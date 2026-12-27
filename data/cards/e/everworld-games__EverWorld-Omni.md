@@ -44,13 +44,13 @@
 
 ```mermaid
 xychart-beta
-    title "everworld-games/EverWorld-Omni 星数(近 2 点)"
-    x-axis ["2026-12-25", "2026-12-26"]
+    title "everworld-games/EverWorld-Omni 星数(近 3 点)"
+    x-axis ["2026-12-25", "2026-12-26", "2026-12-27"]
     y-axis "stars" 11 --> 25
-    line [12, 24]
+    line [12, 24, 24]
 ```
 
-2026-12-25 12 → 2026-12-26 24（+12）
+2026-12-25 12 → 2026-12-27 24（+12）
 
 
 ---

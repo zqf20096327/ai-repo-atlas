@@ -41,6 +41,18 @@
 > L43: 2. `CLAUDE.md` 會被 Claude Code 自動載入。第一次醒來，agent 還沒有名字，它會帶你走 `BOOTSTRAP.md`：取名、定個性、建靈魂檔。
 > L103: - **Claude Code** — 這顆種子預設跑的環境（CLAUDE.md 自動載入、`.claude/skills/` 自動發現）
 
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "frank890417/muse-crystal-seed 星数(近 2 点)"
+    x-axis ["2026-12-26", "2026-12-27"]
+    y-axis "stars" 43 --> 45
+    line [44, 44]
+```
+
+2026-12-26 44 → 2026-12-27 44（+0）
+
 
 ---
 *卡片 v1 · prompt 1.4 · 生成 2026-12-26 · 置信度 high · 依据 README sha `3f79a41a529e` · [字段定义](../../DATASET.md)*

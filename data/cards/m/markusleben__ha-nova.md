@@ -46,12 +46,12 @@ HA NOVA 在 AI 应用与 Home Assistant 之间提供一层安全连接：简单�
 ```mermaid
 xychart-beta
     title "markusleben/ha-nova 星数(近 2 点)"
-    x-axis ["2026-11-27", "2026-12-26"]
+    x-axis ["2026-11-28", "2026-12-27"]
     y-axis "stars" 19 --> 21
     line [20, 20]
 ```
 
-2026-11-27 20 → 2026-12-26 20（+0）
+2026-11-28 20 → 2026-12-27 20（+0）
 
 
 ---

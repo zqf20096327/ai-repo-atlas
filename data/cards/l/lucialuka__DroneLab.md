@@ -41,6 +41,18 @@
 > L32: - **Zero-Friction Training & Export** — Train autonomous flight policies live in the studio, take over mid-flight t
 > L49:  Take manual stick control anytime or kick off live autonomous training with real-time LiDAR rays and flight trails
 
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "lucialuka/DroneLab 星数(近 2 点)"
+    x-axis ["2026-12-26", "2026-12-27"]
+    y-axis "stars" 14 --> 25
+    line [15, 24]
+```
+
+2026-12-26 15 → 2026-12-27 24（+9）
+
 
 ---
 *卡片 v1 · prompt 1.4 · 生成 2026-12-26 · 置信度 high · 依据 README sha `5de3f3ee10fb` · [字段定义](../../DATASET.md)*

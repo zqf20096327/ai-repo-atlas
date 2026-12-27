@@ -40,6 +40,18 @@ typ0 是一个运行于终端的编码 agent，单文件体积 299 KB，读取�
 > L3: typ0 is a coding agent for your terminal. It reads your project, edits files, runs commands and checks its work, in 
 > L21: The first start shows whose models you can use: the Vercel AI Gateway, OpenAI, Anthropic, Google, xAI, DeepSeek, Mi
 
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "galfrevn/typ0 星数(近 2 点)"
+    x-axis ["2026-12-26", "2026-12-27"]
+    y-axis "stars" 45 --> 52
+    line [46, 51]
+```
+
+2026-12-26 46 → 2026-12-27 51（+5）
+
 
 ---
 *卡片 v1 · prompt 1.4 · 生成 2026-12-26 · 置信度 high · 依据 README sha `0e26a342d416` · [字段定义](../../DATASET.md)*

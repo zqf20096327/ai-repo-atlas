@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "dhsakilkhan503-a11y/coregold-usdt-vcc-can-frozen-or-closed-virtual-card-receive-refund 星数(近 4 点)"
-    x-axis ["2026-12-21", "2026-12-23", "2026-12-24", "2026-12-26"]
-    y-axis "stars" 5 --> 30
-    line [7, 13, 28, 28]
+    x-axis ["2026-12-21", "2026-12-23", "2026-12-24", "2026-12-27"]
+    y-axis "stars" 5 --> 31
+    line [7, 13, 28, 29]
 ```
 
-2026-12-21 7 → 2026-12-26 28（+21）
+2026-12-21 7 → 2026-12-27 29（+22）
 
 
 ---

@@ -45,12 +45,12 @@ AI 优先的数据与研究工作台（原名 DataPilot，README 标为 SciPilot
 ```mermaid
 xychart-beta
     title "yzhou86/Data-Pilot 星数(近 2 点)"
-    x-axis ["2026-11-27", "2026-12-26"]
+    x-axis ["2026-11-28", "2026-12-27"]
     y-axis "stars" 47 --> 49
     line [48, 48]
 ```
 
-2026-11-27 48 → 2026-12-26 48（+0）
+2026-11-28 48 → 2026-12-27 48（+0）
 
 
 ---

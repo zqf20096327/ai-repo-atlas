@@ -2,9 +2,9 @@
 
 ⭐ 68 · Python · 推送 2026-12-26 · [GitHub](https://github.com/TangSY/dailydawn) · [官网](https://dailydawn.dev) · 个人维护 · 中文 README
 
-**面向独立开发者的中英双语 AI 趋势日报**
+**面向独立开发者的中英双语 AI 趋势日报生成流水线**
 
-自动化流水线：GitHub Actions 每天 UTC 00:00 从 Hacker News、GitHub Trending、Product Hunt、Reddit、HuggingFace、V2EX、Google Trends 共 7 个源抓取 150+ 条信号，跨源去重后分入 5 个维度，每个维度由一个 agent 深挖，经主笔合成约 5000 中文字的中英双语日报。内容包含 20 个当日动态生成的深度小节、三级构建建议与关键词涨幅。约 1500 行 Python、零数据库；任一源失败自动跳过。用户通过网站、邮件订阅、RSS/JSON Feed 获取，也可克隆仓库本地运行。
+每日 UTC 00:00 由 GitHub Actions 定时运行：从 Hacker News、GitHub Trending、Product Hunt、Reddit、HuggingFace、V2EX、Google Trends 七个信号源抓取 150+ 条原始信号，跨源去重后分入 5 个维度，每个维度由一个 agent 深挖，再由主笔合成约 5000 中文字/5500 英文词的结构化双语日报，含 20 个动态生成的小节与三级构建建议。LLM 调用走任意 OpenAI 兼容网关；产出以网页、RSS/JSON Feed、邮件订阅形式发布，也可本地克隆运行。Web 订阅层在另一私有仓库。
 
 ## 筛选速览
 
@@ -20,38 +20,39 @@
 
 ## 能力要点
 
-- 7 个信号源并发抓取，跨源去重后按 5 维度组织
-- 每天 20 个基于当日信号动态生成的深度小节
-- 输出中英双语，支持网站、邮件、RSS/JSON Feed 分发
-- 约 18 次 LLM 调用，走任意 OpenAI 兼容网关
+- 7 个信号源并发抓取、跨源去重，单源失败自动跳过
+- 5 维度各派一个 agent 深挖，主笔合成结构化日报
+- 每天约 18 次 LLM 调用，OpenAI SDK 兼容任意网关
+- GitHub Actions 全自动调度，~1500 行 Python、零数据库
 
 ## 适用场景
 
-- 每天快速了解独立开发领域值得做的方向
-- 获取技术选型与竞争情报维度的每日摘要
-- 通过 RSS 或邮件订阅跟踪开源与产品动向
+- 每天早晨获取一份面向独立开发者的 AI 趋势摘要
+- 通过 RSS/JSON Feed 或邮件订阅持续跟踪信号
+- 克隆仓库用自有 LLM API key 本地生成日报
 
 ## 场景标签
 
-`网页抓取` `多智能体` `工作流自动化` `AI 写作` · 领域:Agent 开发
+`多智能体` `网页抓取` `工作流自动化` · 领域:Agent 开发
 
 ## 证据(README 行号)
 
 > L28: DailyDawn 替你把这件事干完：每天 UTC 00:00 自动从 7 个信号源抓 150+ 条原始信号，跨源去重后分进 5 个维度（**发现机会 / 技术选型 / 竞争情报 / 需求雷达 / 趋势判断**），每个维度派一个 
-> L30: 每篇约 5000 中文字 / 5500 英文词，包含：
+> L79: 每天约 18 次 LLM 调用，走任意 OpenAI 兼容网关（DeepSeek / OpenAI / Doubao 等都行）。
+> L84: - **OpenAI SDK** 兼容任意 LLM 网关
 
 ## 星数曲线
 
 ```mermaid
 xychart-beta
     title "TangSY/dailydawn 星数(近 2 点)"
-    x-axis ["2026-11-27", "2026-12-26"]
-    y-axis "stars" 66 --> 68
-    line [67, 67]
+    x-axis ["2026-11-28", "2026-12-27"]
+    y-axis "stars" 66 --> 69
+    line [67, 68]
 ```
 
-2026-11-27 67 → 2026-12-26 67（+0）
+2026-11-28 67 → 2026-12-27 68（+1）
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-26 · 置信度 high · 依据 README sha `e700c00aa369` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-27 · 置信度 high · 依据 README sha `41910144f3a2` · [字段定义](../../DATASET.md)*

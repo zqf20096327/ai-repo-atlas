@@ -45,13 +45,13 @@ Undercurrent 是一个 Python 库，在模型生成过程中对内部激活运�
 
 ```mermaid
 xychart-beta
-    title "wrynx/undercurrent 星数(近 3 点)"
-    x-axis ["2026-11-15", "2026-11-28", "2026-12-26"]
-    y-axis "stars" 5 --> 11
-    line [6, 10, 10]
+    title "wrynx/undercurrent 星数(近 2 点)"
+    x-axis ["2026-11-28", "2026-12-27"]
+    y-axis "stars" 9 --> 11
+    line [10, 10]
 ```
 
-2026-11-15 6 → 2026-12-26 10（+4）
+2026-11-28 10 → 2026-12-27 10（+0）
 
 
 ---

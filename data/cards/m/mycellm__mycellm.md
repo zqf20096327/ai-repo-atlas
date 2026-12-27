@@ -46,13 +46,13 @@ mycellm 将互联网上的 GPU 汇聚为单一推理网络：消费端通过 Ope
 
 ```mermaid
 xychart-beta
-    title "mycellm/mycellm 星数(近 3 点)"
-    x-axis ["2026-11-27", "2026-11-28", "2026-12-26"]
-    y-axis "stars" 9 --> 12
-    line [10, 11, 11]
+    title "mycellm/mycellm 星数(近 2 点)"
+    x-axis ["2026-11-28", "2026-12-27"]
+    y-axis "stars" 10 --> 12
+    line [11, 11]
 ```
 
-2026-11-27 10 → 2026-12-26 11（+1）
+2026-11-28 11 → 2026-12-27 11（+0）
 
 
 ---
