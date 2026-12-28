@@ -45,12 +45,12 @@ CVPR 2026 Agriculture-Vision Workshop 论文配套框架，提供叶片级实例
 ```mermaid
 xychart-beta
     title "cropandweed/releaf 星数(近 2 点)"
-    x-axis ["2026-11-28", "2026-12-27"]
+    x-axis ["2026-11-29", "2026-12-28"]
     y-axis "stars" 22 --> 24
     line [23, 23]
 ```
 
-2026-11-28 23 → 2026-12-27 23（+0）
+2026-11-29 23 → 2026-12-28 23（+0）
 
 
 ---

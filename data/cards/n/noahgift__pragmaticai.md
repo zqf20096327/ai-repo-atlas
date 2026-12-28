@@ -45,12 +45,12 @@ Noah Gift 所著《Pragmatic AI: An Introduction to Cloud-based Machine Learning
 ```mermaid
 xychart-beta
     title "noahgift/pragmaticai 星数(近 3 点)"
-    x-axis ["2026-11-28", "2026-12-05", "2026-12-27"]
+    x-axis ["2026-11-29", "2026-12-05", "2026-12-28"]
     y-axis "stars" 138 --> 141
     line [140, 139, 139]
 ```
 
-2026-11-28 140 → 2026-12-27 139（-1）
+2026-11-29 140 → 2026-12-28 139（-1）
 
 
 ---

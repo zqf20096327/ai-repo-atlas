@@ -46,12 +46,12 @@ Streamlit Web 应用：通过 MediaPipe 提取人体关键点，用 LSTM/BiLSTM 
 ```mermaid
 xychart-beta
     title "RiccardoRiccio/Fitness-AI-Trainer-With-Automatic-Exercise-Recognition-and-Counting 星数(近 3 点)"
-    x-axis ["2026-11-28", "2026-12-10", "2026-12-27"]
+    x-axis ["2026-11-29", "2026-12-10", "2026-12-28"]
     y-axis "stars" 170 --> 174
     line [171, 173, 173]
 ```
 
-2026-11-28 171 → 2026-12-27 173（+2）
+2026-11-29 171 → 2026-12-28 173（+2）
 
 
 ---

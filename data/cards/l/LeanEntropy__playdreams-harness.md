@@ -41,6 +41,18 @@
 > L15: PlayDreams is a layer underneath your regular work with Claude Code, and it needs no special
 > L17: automatically: **Civi** the game design, **Jen** the art, **Dani** growth and the stores. Starting
 
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "LeanEntropy/playdreams-harness 星数(近 2 点)"
+    x-axis ["2026-12-27", "2026-12-28"]
+    y-axis "stars" 2 --> 6
+    line [3, 5]
+```
+
+2026-12-27 3 → 2026-12-28 5（+2）
+
 
 ---
 *卡片 v1 · prompt 1.4 · 生成 2026-12-26 · 置信度 high · 依据 README sha `da78e6c6bbc6` · [字段定义](../../DATASET.md)*

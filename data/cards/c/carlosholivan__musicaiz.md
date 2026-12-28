@@ -1,10 +1,10 @@
 # carlosholivan/musicaiz
 
-⭐ 194 · Python · AGPL-3.0 · 推送 2026-12-27 · [GitHub](https://github.com/carlosholivan/musicaiz) · [官网](https://carlosholivan.github.io/musicaiz) · 个人维护
+⭐ 194 · Python · AGPL-3.0 · 推送 2026-12-27 · [GitHub](https://github.com/carlosholivan/musicaiz) · [官网](https://carlosholivan.github.io/musicaiz) · 组织维护
 
-**符号音乐分析与评估 Python 库：乐谱、MIDI 解析与生成评估**
+**符号音乐分析评估库：解析乐谱与 MIDI 并量化评估生成模型**
 
-读取与写出 MIDI、MusicXML、ABC 文件，提供乐段/动机/声部/和声分析、录音转谱、难度评估、模型评估（20 项指标）、多种 tokenizer（REMI/MMM/Octuple 等）与 11 个以上数据集一行加载。需要 Python 3.9+，基础依赖仅 numpy，绘图与乐谱渲染需安装 extras。AGPL v3 许可，附论文引用清单与结果复现脚本。
+musicaiz 是一个 Python 库，读取与写入 MIDI、MusicXML、MEI、Humdrum、ABC 格式，提供乐句/动机/声部/和声/调性分析、演奏对齐与难度评估等功能，每个模块附带验证指标与失败场景说明。内置 20 个生成音乐评估指标与基准测试，支持 REMI、MMM、Octuple 等 tokenizer 训练，一键加载 MAESTRO、Lakh、POP909 等数据集，并可转换到 symusic、pretty_midi、music21 等库。安装需 Python 3.9+，基础依赖仅 numpy。
 
 ## 筛选速览
 
@@ -20,17 +20,17 @@
 
 ## 能力要点
 
-- 读取 MIDI/MusicXML/ABC 并批量处理数千个文件
-- 20 项生成音乐评估指标，输出置信区间与 LaTeX 表格
-- REMI、MMM、Octuple 等 9 种 tokenizer 与 MAESTRO、Lakh 等 11+ 数据集
-- 提供 MCP 服务接入 Claude 类助手分析乐谱
+- 支持 MIDI/MusicXML/MEI/Humdrum/ABC 多格式读写与批量加载
+- 提供乐句、赋格、和声、声部、难度等分析功能并公开验证结果
+- 20 个生成音乐评估指标，输出含置信区间的报告
+- 内置 MAESTRO、Lakh、POP909 等 11+ 数据集一键加载
 
 ## 适用场景
 
-- 对符号音乐数据集做结构与和声分析
-- 评估音乐生成模型输出与真实音乐的差异
-- 为音乐生成模型准备 tokenizer 化的训练数据
-- 在论文中对比符号音乐库的读取速度与准确率
+- 分析乐谱结构、和声与声部并量化难度
+- 用 20 个指标对比模型生成音乐与真实音乐
+- 为音乐生成模型训练 tokenizer 与加载数据集
+- 在 MIDI/MusicXML/ABC 等格式间批量转换
 
 ## 场景标签
 
@@ -39,21 +39,21 @@
 ## 证据(README 行号)
 
 > L5: A Python library to analyze, compare and prepare symbolic music: scores and MIDI files.
-> L56: |The notes of a recording, with each instrument in its track|`transcribe("song.mp3", model="multi")`|audio|
-> L62: |To compare generated music with real music|`evaluate("generated/", "reference/")`|the 20 metrics|
+> L56: |The notes of a recording, from a file or a direct link, with each instrument in its track|`transcribe("song.mp3", 
+> L58: |Tokens for a model: REMI, MMM, Octuple, BEAT and 4 more. Train a vocabulary with your music|`score.tokenize("remi"
 
 ## 星数曲线
 
 ```mermaid
 xychart-beta
     title "carlosholivan/musicaiz 星数(近 2 点)"
-    x-axis ["2026-12-26", "2026-12-27"]
+    x-axis ["2026-12-26", "2026-12-28"]
     y-axis "stars" 193 --> 195
     line [194, 194]
 ```
 
-2026-12-26 194 → 2026-12-27 194（+0）
+2026-12-26 194 → 2026-12-28 194（+0）
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-27 · 置信度 high · 依据 README sha `1b3801b350be` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-28 · 置信度 high · 依据 README sha `e535a297b713` · [字段定义](../../DATASET.md)*

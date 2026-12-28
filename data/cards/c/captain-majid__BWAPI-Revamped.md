@@ -46,12 +46,12 @@ BWAPI Revamped 是围绕 BWAPI（星际争霸1 的用户自定义 AI 接口）�
 ```mermaid
 xychart-beta
     title "captain-majid/BWAPI-Revamped 星数(近 2 点)"
-    x-axis ["2026-11-28", "2026-12-27"]
+    x-axis ["2026-11-29", "2026-12-28"]
     y-axis "stars" 12 --> 14
     line [13, 13]
 ```
 
-2026-11-28 13 → 2026-12-27 13（+0）
+2026-11-29 13 → 2026-12-28 13（+0）
 
 
 ---

@@ -46,12 +46,12 @@ GET（General Expression Transformer）是人类细胞类型转录调控基础�
 ```mermaid
 xychart-beta
     title "GET-Foundation/get_model 星数(近 3 点)"
-    x-axis ["2026-11-28", "2026-12-12", "2026-12-27"]
+    x-axis ["2026-11-29", "2026-12-12", "2026-12-28"]
     y-axis "stars" 116 --> 119
     line [117, 118, 118]
 ```
 
-2026-11-28 117 → 2026-12-27 118（+1）
+2026-11-29 117 → 2026-12-28 118（+1）
 
 
 ---

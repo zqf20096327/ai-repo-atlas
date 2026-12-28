@@ -44,13 +44,13 @@
 
 ```mermaid
 xychart-beta
-    title "MentionNetwork/awesome-agentic-commerce 星数(近 4 点)"
-    x-axis ["2026-11-28", "2026-11-29", "2026-11-30", "2026-12-27"]
+    title "MentionNetwork/awesome-agentic-commerce 星数(近 3 点)"
+    x-axis ["2026-11-29", "2026-11-30", "2026-12-28"]
     y-axis "stars" 52 --> 55
-    line [53, 54, 53, 53]
+    line [54, 53, 53]
 ```
 
-2026-11-28 53 → 2026-12-27 53（+0）
+2026-11-29 54 → 2026-12-28 53（-1）
 
 
 ---

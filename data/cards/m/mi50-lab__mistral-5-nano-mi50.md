@@ -41,6 +41,18 @@
 > L56: ```bash
 > L59: MODELS=/path/to/models scripts/start.sh                # checks the build and the cards, then starts the server
 
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "mi50-lab/mistral-5-nano-mi50 星数(近 2 点)"
+    x-axis ["2026-12-27", "2026-12-28"]
+    y-axis "stars" 3 --> 8
+    line [4, 7]
+```
+
+2026-12-27 4 → 2026-12-28 7（+3）
+
 
 ---
 *卡片 v1 · prompt 1.4 · 生成 2026-12-26 · 置信度 high · 依据 README sha `f796574c753e` · [字段定义](../../DATASET.md)*

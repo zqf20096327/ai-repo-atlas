@@ -45,13 +45,13 @@
 
 ```mermaid
 xychart-beta
-    title "bartczernicki/MachineLearning-BaseballPrediction-BlazorApp 星数(近 2 点)"
-    x-axis ["2026-11-28", "2026-12-27"]
+    title "bartczernicki/MachineLearning-BaseballPrediction-BlazorApp 星数(近 3 点)"
+    x-axis ["2026-11-29", "2026-12-27", "2026-12-28"]
     y-axis "stars" 54 --> 57
-    line [56, 55]
+    line [56, 55, 55]
 ```
 
-2026-11-28 56 → 2026-12-27 55（-1）
+2026-11-29 56 → 2026-12-28 55（-1）
 
 
 ---

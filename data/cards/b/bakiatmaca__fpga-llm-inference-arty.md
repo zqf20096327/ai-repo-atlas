@@ -45,13 +45,13 @@
 
 ```mermaid
 xychart-beta
-    title "bakiatmaca/fpga-llm-inference-arty 星数(近 2 点)"
-    x-axis ["2026-12-26", "2026-12-27"]
-    y-axis "stars" 25 --> 33
-    line [26, 32]
+    title "bakiatmaca/fpga-llm-inference-arty 星数(近 3 点)"
+    x-axis ["2026-12-26", "2026-12-27", "2026-12-28"]
+    y-axis "stars" 25 --> 34
+    line [26, 32, 33]
 ```
 
-2026-12-26 26 → 2026-12-27 32（+6）
+2026-12-26 26 → 2026-12-28 33（+7）
 
 
 ---

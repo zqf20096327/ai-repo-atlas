@@ -46,13 +46,13 @@ Meloryn 包含一个原创 2D 平台游戏（8 个世界、最终 Boss）以及�
 
 ```mermaid
 xychart-beta
-    title "whoashish115/meloryn-world 星数(近 2 点)"
-    x-axis ["2026-12-26", "2026-12-27"]
-    y-axis "stars" 8 --> 14
-    line [9, 13]
+    title "whoashish115/meloryn-world 星数(近 3 点)"
+    x-axis ["2026-12-26", "2026-12-27", "2026-12-28"]
+    y-axis "stars" 8 --> 16
+    line [9, 13, 15]
 ```
 
-2026-12-26 9 → 2026-12-27 13（+4）
+2026-12-26 9 → 2026-12-28 15（+6）
 
 
 ---

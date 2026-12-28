@@ -47,12 +47,12 @@ Consensus 提供的 REST API，对 4 亿+学术文章（含全部 PubMed）做�
 ```mermaid
 xychart-beta
     title "Consensus-NLP/consensus-api 星数(近 2 点)"
-    x-axis ["2026-11-28", "2026-12-27"]
+    x-axis ["2026-11-29", "2026-12-28"]
     y-axis "stars" 17 --> 19
     line [18, 18]
 ```
 
-2026-11-28 18 → 2026-12-27 18（+0）
+2026-11-29 18 → 2026-12-28 18（+0）
 
 
 ---

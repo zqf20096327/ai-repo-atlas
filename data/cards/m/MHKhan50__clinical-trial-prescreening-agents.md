@@ -45,12 +45,12 @@ ClinMatch 是一个面向临床试验预筛查的多智能体研究原型，将�
 ```mermaid
 xychart-beta
     title "MHKhan50/clinical-trial-prescreening-agents 星数(近 2 点)"
-    x-axis ["2026-12-26", "2026-12-27"]
-    y-axis "stars" 5 --> 7
-    line [6, 6]
+    x-axis ["2026-12-26", "2026-12-28"]
+    y-axis "stars" 5 --> 9
+    line [6, 8]
 ```
 
-2026-12-26 6 → 2026-12-27 6（+0）
+2026-12-26 6 → 2026-12-28 8（+2）
 
 
 ---

@@ -47,12 +47,12 @@ Digital Gardener 提供 Node.js 命令行工作流：采集端运行既有插件
 ```mermaid
 xychart-beta
     title "bozp-pzob/digital-gardener 星数(近 2 点)"
-    x-axis ["2026-11-28", "2026-12-27"]
+    x-axis ["2026-11-29", "2026-12-28"]
     y-axis "stars" 87 --> 89
     line [88, 88]
 ```
 
-2026-11-28 88 → 2026-12-27 88（+0）
+2026-11-29 88 → 2026-12-28 88（+0）
 
 
 ---

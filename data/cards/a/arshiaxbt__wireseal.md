@@ -45,13 +45,13 @@
 
 ```mermaid
 xychart-beta
-    title "arshiaxbt/wireseal 星数(近 2 点)"
-    x-axis ["2026-12-26", "2026-12-27"]
+    title "arshiaxbt/wireseal 星数(近 3 点)"
+    x-axis ["2026-12-26", "2026-12-27", "2026-12-28"]
     y-axis "stars" 2 --> 7
-    line [3, 6]
+    line [3, 6, 6]
 ```
 
-2026-12-26 3 → 2026-12-27 6（+3）
+2026-12-26 3 → 2026-12-28 6（+3）
 
 
 ---

@@ -2,9 +2,9 @@
 
 ⭐ 367 · Python · AGPL-3.0 · 推送 2026-12-27 · [GitHub](https://github.com/xiaYuTian11/maskit) · 个人维护 · 中文 README
 
-**给 AI 编程工具用户的本地隐私脱敏网关：请求打码、回复还原**
+**给 AI 编程工具加密数据出站的本地脱敏网关**
 
-架设在本地终端与大模型 API 之间的脱敏网关：出网前将请求中的密钥、连接串、PII 等敏感数据替换为占位符（图片物理涂黑），模型回复经 SSE 流式增量还原为原文。提供 22 类内置文本规则与自定义正则词库、本地 ONNX NER 语义识别（两套离线模型）、OCR 图片/PDF/Office 文档打码、响应侧 7 类安全审计与危险命令拦截，100% 本地运算零遥测。通过反向代理、显式代理、CLI 封装、浏览器扩展、Docker 多种方式接入；Anthropic 签名思考块整块跳过处理；CLI TLS 解密通道标注存在账号风控风险。
+运行在本地的 LLM 代理网关：请求外发前将密钥、数据库连接串、PII 等替换为结构化占位符，图片敏感区域做像素级涂黑，并在流式响应返回时实时还原占位符。提供 22 条内置规则与自定义词表、本地 ONNX NER 模型（中文与中英混合两个离线模型）、OpenAI/Anthropic/Gemini 等多协议接管与 SSE/WebSocket 逐帧还原。桌面端支持 Windows/macOS/Linux 安装包与 Docker 部署，声明 100% 本地运行、零遥测，许可证为 AGPL-3.0。
 
 ## 筛选速览
 
@@ -13,46 +13,47 @@
 | AI 角色 | `ai-ecosystem` | LLM/agent 周边工具 |
 | 许可风险 | `viral` | AGPL-3.0 |
 | 部署形态 | `desktop` | 安装包/桌面程序 |
-| 模型依赖 | — | README 未给出锁定关系 |
+| 模型依赖 | locked-api |  |
 | 硬件要求 | — | 无带数字的原话,不猜 |
 | 安装摩擦 | `low` | 无编译、无系统依赖或容器化 |
 | 成熟度 | — | 结构信号不足 |
 
 ## 能力要点
 
-- 22 类内置脱敏规则 + 自定义词库，多轮会话占位符稳定复用
-- SSE 毫秒级流式还原与工具调用参数还原，保留打字机体验
-- 本地 NER 与 OCR：中文 NER（约 98MB）与 AstrLink Guard（约 36MB）离线推理
-- Fail-Closed 熔断：脱敏管线异常返回 503 不放行未脱敏请求
+- 22 条内置脱敏规则加自定义词表与 re: 正则，同值跨轮复用同一占位符
+- 本地 NER 双模型（中文 ~98MB、AstrLink Guard ~36MB）经 ONNX Runtime 在 CPU 运行
+- 覆盖 OpenAI/Anthropic/Gemini 等协议的 SSE 流式与 WebSocket 逐帧还原
+- 五种接入路径：反向代理、显式代理、CLI 包装、浏览器扩展、文件工作台
 
 ## 适用场景
 
-- 用 Cursor / Claude Code 写代码时防止 API Key 和内网连接串被上传
-- 团队通过 Docker 共享网关统一脱敏出口
-- 对截图、PDF、Word 附件中的敏感信息做物理打码后再发给模型
+- 让 Cursor/Claude Code 等工具在保留真实凭证使用的同时不外泄密钥
+- 团队通过 Docker/NAS 共享网关统一拦截敏感数据出站
+- 对 Word/PPT/PDF/截图中的敏感信息做本地批量脱敏
+- 合规要求下审计并记录高风险 shell 命令
 
 ## 场景标签
 
-`网络安全` `OCR` · 领域:学习与行业
+`模型网关` · 领域:Agent 开发
 
 ## 证据(README 行号)
 
-> L5:  专为大模型打造的本地隐私脱敏与还原网关 · 多协议多入口 · 图片/文档 OCR 打码 · 本地 NER · 安全审计 · 100% 本地运算零遥测
-> L23: **Maskit 的使命**：在你的开发终端与大模型之间架设一道透明的本地网关 —— **出网前在本地打码成结构化占位符（图片则物理涂黑），模型回答时毫秒级流式无感还原为原文！**
-> L117: |**多端口反向代理（默认）**|Cursor、Claude Code、Codex、Pi、OpenCode 等所有可改 Base URL 的客户端|在「客户端管理」为每个上游建一张本地端口卡片，复制 Base URL 即可；内置
+> L23: **Maskit's Mission**: A zero-overhead local privacy gateway between your developer tools and external LLMs — **mask
+> L109: - **Broad protocol coverage**: OpenAI Chat / Completions / Responses / Assistants, Anthropic Messages (including `
+> L117: |**Multi-port reverse proxy (default)**|Any client with a configurable Base URL: Cursor, Claude Code, Codex, Pi, O
 
 ## 星数曲线
 
 ```mermaid
 xychart-beta
     title "xiaYuTian11/maskit 星数(近 15 点)"
-    x-axis ["2026-11-28", "2026-12-02", "2026-12-05", "2026-12-09", "2026-12-10", "2026-12-15", "2026-12-16", "2026-12-18", "2026-12-19", "2026-12-22", "2026-12-23", "2026-12-24", "2026-12-25", "2026-12-26", "2026-12-27"]
-    y-axis "stars" 351 --> 366
-    line [352, 354, 355, 356, 357, 356, 357, 358, 359, 360, 361, 363, 364, 365, 365]
+    x-axis ["2026-11-29", "2026-12-02", "2026-12-05", "2026-12-09", "2026-12-10", "2026-12-15", "2026-12-16", "2026-12-18", "2026-12-19", "2026-12-22", "2026-12-23", "2026-12-24", "2026-12-25", "2026-12-26", "2026-12-28"]
+    y-axis "stars" 351 --> 368
+    line [352, 354, 355, 356, 357, 356, 357, 358, 359, 360, 361, 363, 364, 365, 367]
 ```
 
-2026-11-28 352 → 2026-12-27 365（+13）
+2026-11-29 352 → 2026-12-28 367（+15）
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-22 · 置信度 high · 依据 README sha `232c6a2f7621` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-28 · 置信度 mid · 依据 README sha `91f0d8470fc2` · [字段定义](../../DATASET.md)*

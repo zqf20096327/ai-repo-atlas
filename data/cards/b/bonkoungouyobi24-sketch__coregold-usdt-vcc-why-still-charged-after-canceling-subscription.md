@@ -44,13 +44,13 @@
 
 ```mermaid
 xychart-beta
-    title "bonkoungouyobi24-sketch/coregold-usdt-vcc-why-still-charged-after-canceling-subscription 星数(近 4 点)"
-    x-axis ["2026-12-21", "2026-12-23", "2026-12-24", "2026-12-27"]
+    title "bonkoungouyobi24-sketch/coregold-usdt-vcc-why-still-charged-after-canceling-subscription 星数(近 5 点)"
+    x-axis ["2026-12-21", "2026-12-23", "2026-12-24", "2026-12-27", "2026-12-28"]
     y-axis "stars" 6 --> 33
-    line [8, 14, 29, 31]
+    line [8, 14, 29, 31, 31]
 ```
 
-2026-12-21 8 → 2026-12-27 31（+23）
+2026-12-21 8 → 2026-12-28 31（+23）
 
 
 ---

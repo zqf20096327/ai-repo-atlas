@@ -46,12 +46,12 @@ SillyTavern 扩展，把世界书（lorebook）存放在 Obsidian vault 中，�
 ```mermaid
 xychart-beta
     title "pixelnull/sillytavern-DeepLore 星数(近 4 点)"
-    x-axis ["2026-11-28", "2026-12-03", "2026-12-12", "2026-12-27"]
+    x-axis ["2026-11-29", "2026-12-03", "2026-12-12", "2026-12-28"]
     y-axis "stars" 95 --> 99
     line [96, 97, 98, 98]
 ```
 
-2026-11-28 96 → 2026-12-27 98（+2）
+2026-11-29 96 → 2026-12-28 98（+2）
 
 
 ---

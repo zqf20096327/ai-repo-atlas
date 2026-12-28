@@ -42,6 +42,18 @@
 > L19: The bundled Claude Code skill makes the flow feel native: just say *"save this session as foo"* and Claude runs `dr
 > L71: Drev pulls the latest, rewrites every path from your machine to theirs (including the OS conventions if you're on d
 
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "fuatcankoseoglu/drev 星数(近 2 点)"
+    x-axis ["2026-12-27", "2026-12-28"]
+    y-axis "stars" 15 --> 17
+    line [16, 16]
+```
+
+2026-12-27 16 → 2026-12-28 16（+0）
+
 
 ---
 *卡片 v1 · prompt 1.4 · 生成 2026-12-26 · 置信度 high · 依据 README sha `874e2c4b64ed` · [字段定义](../../DATASET.md)*

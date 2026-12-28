@@ -46,12 +46,12 @@ TheCacophonyProject 的分类流水线，覆盖热成像（CPTV）动物识别�
 ```mermaid
 xychart-beta
     title "TheCacophonyProject/classifier-pipeline 星数(近 3 点)"
-    x-axis ["2026-11-28", "2026-12-15", "2026-12-27"]
+    x-axis ["2026-11-29", "2026-12-15", "2026-12-28"]
     y-axis "stars" 22 --> 25
     line [23, 24, 24]
 ```
 
-2026-11-28 23 → 2026-12-27 24（+1）
+2026-11-29 23 → 2026-12-28 24（+1）
 
 
 ---

@@ -45,13 +45,13 @@ openPASO（前身为 OASiS）是一个 MCP 服务器，将 scikit-fem、NGSolve�
 
 ```mermaid
 xychart-beta
-    title "open-PASO/openPASO 星数(近 5 点)"
-    x-axis ["2026-11-28", "2026-11-29", "2026-12-03", "2026-12-04", "2026-12-27"]
-    y-axis "stars" 29 --> 34
-    line [30, 31, 32, 33, 33]
+    title "open-PASO/openPASO 星数(近 4 点)"
+    x-axis ["2026-11-29", "2026-12-03", "2026-12-04", "2026-12-28"]
+    y-axis "stars" 30 --> 34
+    line [31, 32, 33, 33]
 ```
 
-2026-11-28 30 → 2026-12-27 33（+3）
+2026-11-29 31 → 2026-12-28 33（+2）
 
 
 ---

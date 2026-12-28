@@ -45,12 +45,12 @@ AnySwarm 提供 TypeScript SDK 与 CLI，将 Agent 协作方式（Harness）与�
 ```mermaid
 xychart-beta
     title "AnySwarm/anyswarm 星数(近 3 点)"
-    x-axis ["2026-12-09", "2026-12-10", "2026-12-27"]
+    x-axis ["2026-12-09", "2026-12-10", "2026-12-28"]
     y-axis "stars" 16 --> 24
     line [17, 23, 23]
 ```
 
-2026-12-09 17 → 2026-12-27 23（+6）
+2026-12-09 17 → 2026-12-28 23（+6）
 
 
 ---

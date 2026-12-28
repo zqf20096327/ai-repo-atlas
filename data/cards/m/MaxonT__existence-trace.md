@@ -45,13 +45,13 @@ existence-trace 是一个命令行日记系统：AI 每天通过 PAD 情绪、G�
 
 ```mermaid
 xychart-beta
-    title "MaxonT/existence-trace 星数(近 3 点)"
-    x-axis ["2026-11-28", "2026-12-05", "2026-12-27"]
+    title "MaxonT/existence-trace 星数(近 4 点)"
+    x-axis ["2026-11-29", "2026-12-05", "2026-12-27", "2026-12-28"]
     y-axis "stars" 22 --> 26
-    line [23, 24, 25]
+    line [23, 24, 25, 25]
 ```
 
-2026-11-28 23 → 2026-12-27 25（+2）
+2026-11-29 23 → 2026-12-28 25（+2）
 
 
 ---

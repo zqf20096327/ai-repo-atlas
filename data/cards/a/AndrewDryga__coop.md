@@ -2,9 +2,9 @@
 
 ⭐ 101 · Go · MIT · 推送 2026-12-27 · [GitHub](https://github.com/AndrewDryga/coop) · [官网](https://coop.dryga.com/) · 个人维护
 
-**在沙箱容器中安全运行编程 agent 并管理任务队列的工具**
+**在受限沙箱容器中运行编码 agent 的 CLI，隐藏密钥并管理任务队列**
 
-co:op 用容器沙箱隔离编程 agent（Claude Code、Codex CLI、Antigravity CLI、Grok CLI）：仅挂载项目目录，隐藏 SSH 密钥、.env、云登录与 Git 凭据，默认过滤网络只允许 AI provider 与已批准域名。提供任务队列（coop loop 无人值守逐任务执行，每个任务用新 agent 避免上下文塞满）、fork 分支工作流（按 PR 方式审查合并）、多账号/模型切换与用量统计、Compose 项目服务管理、模型评测，以及 Zed/ACP 编辑器与 MCP 集成。以单个静态二进制分发，依赖 Docker 或 Apple Container。
+co:op 是一个静态二进制 CLI，把 Claude Code、Codex CLI、Antigravity CLI、Grok CLI 等编码 agent 放进容器沙箱运行：容器只挂载当前项目，隐藏 home 目录、SSH 密钥、.env、云登录与 Git 凭据，网络默认过滤为仅可达 AI 提供商和已批准域名。在此边界内 agent 以跳过权限确认的方式自主工作。另提供 .agent/tasks 任务队列（coop loop 无人值守逐任务执行）、临时 fork 隔离改动、多账号/模型 preset 切换、用量统计与模型评测，支持 Docker 与 Apple Container 两种运行时，覆盖 macOS 与 Linux。
 
 ## 筛选速览
 
@@ -20,38 +20,40 @@ co:op 用容器沙箱隔离编程 agent（Claude Code、Codex CLI、Antigravity 
 
 ## 能力要点
 
-- 沙箱容器隔离：仅挂载项目、隐藏密钥、默认过滤网络出口
-- 任务队列与无人值守 loop，每任务新建 agent 并做最终审查
-- 多账号/模型 preset 团队配置，用量限制自动切换
-- coop doctor 自检密钥隔离与网络限制，评测用独立 verifier 打分
+- 容器沙箱隔离：仅挂载项目目录，隐藏密钥文件与 Git 凭据
+- 默认过滤网络：仅可达 AI 提供商与已批准域名
+- 任务队列 coop loop 无人值守逐任务执行，每任务新开 agent
+- coop doctor 验证密钥隐藏、网络过滤与凭据隔离
 
 ## 适用场景
 
-- 让编程 agent 通宵处理任务队列而不用担心密钥泄露
-- 在 fork 中跑大型重构后再人工审查合并
-- 用评测对比不同模型或 preset 在相同任务上的表现
+- 让编码 agent 通宵自主处理任务队列而不接触本机密钥
+- 大型重构先用 fork 隔离，审阅后再合并
+- 防止 prompt 注入导致 agent 外传 SSH 密钥或 .env
+- 多账号/多模型 preset 与评测对比 agent 表现
 
 ## 场景标签
 
-`编码 Agent` `模型评测` · 领域:编码与开发
+`编码 Agent` · 领域:编码与开发
 
 ## 证据(README 行号)
 
-> L14: co:op runs the agent in a box: a container with your project mounted inside and nothing else of
+> L13: co:op runs the agent in a box: a container with your project mounted inside and nothing else of
 > L3: Run Claude Code, Codex, Antigravity CLI and Grok in a sandbox where they can't read your secrets, API keys or other 
+> L52: co:op runs on macOS and Linux with Docker, or on Apple silicon with Apple Container. `coop` is one static binary. T
 
 ## 星数曲线
 
 ```mermaid
 xychart-beta
     title "AndrewDryga/coop 星数(近 4 点)"
-    x-axis ["2026-11-28", "2026-12-02", "2026-12-22", "2026-12-27"]
+    x-axis ["2026-11-29", "2026-12-02", "2026-12-22", "2026-12-28"]
     y-axis "stars" 99 --> 102
     line [101, 100, 101, 101]
 ```
 
-2026-11-28 101 → 2026-12-27 101（+0）
+2026-11-29 101 → 2026-12-28 101（+0）
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-18 · 置信度 mid · 依据 README sha `c883facc768b` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-28 · 置信度 mid · 依据 README sha `6034151348c2` · [字段定义](../../DATASET.md)*

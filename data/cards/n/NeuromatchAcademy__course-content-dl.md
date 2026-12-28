@@ -46,12 +46,12 @@ Neuromatch Academy（NMA-DL）深度学习课程的公开内容仓库，覆盖�
 ```mermaid
 xychart-beta
     title "NeuromatchAcademy/course-content-dl 星数(近 3 点)"
-    x-axis ["2026-11-28", "2026-12-10", "2026-12-27"]
+    x-axis ["2026-11-29", "2026-12-10", "2026-12-28"]
     y-axis "stars" 821 --> 824
     line [822, 823, 823]
 ```
 
-2026-11-28 822 → 2026-12-27 823（+1）
+2026-11-29 822 → 2026-12-28 823（+1）
 
 
 ---

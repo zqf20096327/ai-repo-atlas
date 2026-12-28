@@ -40,6 +40,18 @@ WebTestBench 是一个评测基准：考察 agent 能否决定测什么并检出
 > L20:  An agent reads the development request and source code, explores the website, writes checks, and verifies them in 
 > L60: WebTestBench spans **100 web applications** across **7 domains**. Its **1,750 verification checks** cover three dim
 
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "friedrichor/WebTestBench 星数(近 2 点)"
+    x-axis ["2026-12-27", "2026-12-28"]
+    y-axis "stars" 12 --> 14
+    line [13, 13]
+```
+
+2026-12-27 13 → 2026-12-28 13（+0）
+
 
 ---
 *卡片 v1 · prompt 1.4 · 生成 2026-12-26 · 置信度 high · 依据 README sha `19967671672e` · [字段定义](../../DATASET.md)*

@@ -41,6 +41,18 @@
 > L30: |**⚙️ 阶段一：提取**|**Extraction**|本地 CLI + CPU/GPU 算力|音视频拉取/解码、PPT 翻页去重与 **OCR**、PDF/PPTX 原生提取、五档自适应 **ASR 语音转译**、**时间轴
 > L31: |**🧪 阶段二：蒸馏**|**Distillation**|AI Agent（多子代理跨讲精读）|**把提取出的全部信息拿来用**：跨讲并行精读、视觉复核关键图表、可选挂载 MCP 补充作业/考务、消解前后讲矛盾与勘误、按真实考
 
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "Ykuang771/course-distill 星数(近 2 点)"
+    x-axis ["2026-12-27", "2026-12-28"]
+    y-axis "stars" 3 --> 6
+    line [4, 5]
+```
+
+2026-12-27 4 → 2026-12-28 5（+1）
+
 
 ---
 *卡片 v1 · prompt 1.4 · 生成 2026-12-26 · 置信度 high · 依据 README sha `6a72e8827449` · [字段定义](../../DATASET.md)*

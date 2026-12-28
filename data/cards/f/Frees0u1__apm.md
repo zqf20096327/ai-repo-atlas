@@ -45,12 +45,12 @@ APM（Agent Program Manager）是一个面向 AI 编码 agent 的开源编排器
 ```mermaid
 xychart-beta
     title "Frees0u1/apm 星数(近 2 点)"
-    x-axis ["2026-12-25", "2026-12-27"]
-    y-axis "stars" 2 --> 4
-    line [3, 3]
+    x-axis ["2026-12-25", "2026-12-28"]
+    y-axis "stars" 2 --> 5
+    line [3, 4]
 ```
 
-2026-12-25 3 → 2026-12-27 3（+0）
+2026-12-25 3 → 2026-12-28 4（+1）
 
 
 ---

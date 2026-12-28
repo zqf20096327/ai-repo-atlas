@@ -46,12 +46,12 @@ Quarterdeck 是一个 Claude Code 插件（MCP server 形式）：用户用 /goa
 ```mermaid
 xychart-beta
     title "shannonbay/Quarterdeck 星数(近 3 点)"
-    x-axis ["2026-11-28", "2026-11-30", "2026-12-27"]
+    x-axis ["2026-11-29", "2026-11-30", "2026-12-28"]
     y-axis "stars" 45 --> 48
-    line [46, 47, 47]
+    line [46, 47, 46]
 ```
 
-2026-11-28 46 → 2026-12-27 47（+1）
+2026-11-29 46 → 2026-12-28 46（+0）
 
 
 ---

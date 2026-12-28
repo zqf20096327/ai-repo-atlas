@@ -2,9 +2,9 @@
 
 ⭐ 92 · Apache-2.0 · 推送 2026-12-27 · [GitHub](https://github.com/phcp-tech/toolmaker-agent) · [官网](https://toolmaker.io) · 组织维护 · 中文 README
 
-**人机协作的 AI SDLC 平台：需求/测试/UML 结构化管理**
+**人机协作的 AI SDLC 平台：把需求/设计等沉淀为结构化记录**
 
-以 Go 单一可执行文件（内嵌 React 前端、SQLite 存储）交付的软件工程生命周期平台，将 Product/Feature/Requirement/Testcase/Defect/UML 图管理为带 OID、版本与父子关系的类型化记录，支持 Web UI 表单、LLM 对话代理（写入前需 propose-confirm 人工确认）与 MCP Server（48 个工具，供 Claude Code/Codex/DeepSeek Harness 直接读写）三种操作入口，并提供 RAG 语义搜索；LLM 与 Embedding 均为可插拔多 Provider 配置，未配置 Embedding 不影响其余功能。
+以结构化数据模型管理 Product/Feature/Requirement/Testcase/Defect 与 UML（4+1 视图、Mermaid 渲染、PNG/SVG 导出），每条记录带 OID、修订与乐观并发控制。提供三种操作入口：Web UI 表单、LLM 对话代理（每次写入走 propose→confirm 人工确认流程）、MCP Server（48 个工具，供 Claude Code/Codex 等编码代理直接读写）。以 Go 编译的单体可执行文件分发，内嵌 React 前端，存储用 SQLite；聊天与 MCP 不依赖嵌入配置即可工作，语义检索为可选功能。
 
 ## 筛选速览
 
@@ -20,40 +20,38 @@
 
 ## 能力要点
 
-- Web UI / LLM 对话 / MCP Server 三入口操作同一数据模型
-- MCP Server 暴露 48 个工具（Streamable HTTP）
-- 写入走 propose-confirm 工具调用流程，人工确认后才落库
-- 支持 7 类 Mermaid 图的 4+1 视图，可导出 PNG/SVG
+- Web UI / LLM 对话代理 / MCP Server 三入口共用同一服务层与数据库
+- 每次 LLM 写入须经 propose→confirm 人工确认
+- MCP Server 暴露 48 个工具，支持 Streamable HTTP
+- 全局语义搜索，每次 Create/Update 异步重嵌入实体内容
 
 ## 适用场景
 
-- 团队以结构化记录管理需求、测试用例与缺陷
-- 让编码代理通过 MCP 在终端直接读写需求数据
-- 对话式生成 UML 设计图并导出图片
-- 按语义查找相似需求而非仅关键词匹配
+- 把散落的 Markdown 规格文档收拢为可查询的结构化需求库
+- 用自然语言对话生成需求与测试用例并人工确认落库
+- 让 Claude Code/Codex 等编码代理通过 MCP 直接维护同一套 SDLC 数据
+- 为系统设计生成并导出 4+1 视图的 Mermaid 图
 
 ## 场景标签
 
-`RAG` `语义搜索` · 领域:知识与检索
+`语义搜索` `知识库管理` · 领域:知识与检索
 
 ## 证据(README 行号)
 
 > L13: It manages **Products, Features, Requirements, Test Cases, Defects, and UML/4+1-view system-design diagrams** as ty
-> L43:  - Pluggable multi-provider configuration — OpenAI, Anthropic, Gemini, DeepSeek, Ollama, LM Studio, Hunyuan, Moonsh
-> L152: Every entity in Toolmaker Agent — Product, Feature, Requirement, Testcase, Defect, UML diagram — can be created, u
 
 ## 星数曲线
 
 ```mermaid
 xychart-beta
     title "phcp-tech/toolmaker-agent 星数(近 2 点)"
-    x-axis ["2026-11-28", "2026-12-27"]
+    x-axis ["2026-11-29", "2026-12-28"]
     y-axis "stars" 91 --> 93
     line [92, 92]
 ```
 
-2026-11-28 92 → 2026-12-27 92（+0）
+2026-11-29 92 → 2026-12-28 92（+0）
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-23 · 置信度 mid · 依据 README sha `36ed72cbcaac` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-28 · 置信度 mid · 依据 README sha `ee26c14d4e24` · [字段定义](../../DATASET.md)*

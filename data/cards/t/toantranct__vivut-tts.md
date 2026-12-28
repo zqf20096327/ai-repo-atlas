@@ -46,13 +46,13 @@ ViVút 将越南语文本转成语音，提供 Python 包、JavaScript 包（含
 
 ```mermaid
 xychart-beta
-    title "toantranct/vivut-tts 星数(近 2 点)"
-    x-axis ["2026-12-26", "2026-12-27"]
+    title "toantranct/vivut-tts 星数(近 3 点)"
+    x-axis ["2026-12-26", "2026-12-27", "2026-12-28"]
     y-axis "stars" 6 --> 9
-    line [7, 8]
+    line [7, 8, 8]
 ```
 
-2026-12-26 7 → 2026-12-27 8（+1）
+2026-12-26 7 → 2026-12-28 8（+1）
 
 
 ---

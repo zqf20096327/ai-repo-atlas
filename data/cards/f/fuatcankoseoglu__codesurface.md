@@ -40,6 +40,18 @@
 > L13: **MCP server that indexes your codebase's public API at startup and serves it via compact tool responses, saving to
 > L15: Parses source files, extracts public classes/methods/properties/fields/events, and serves them through 5 MCP tools.
 
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "fuatcankoseoglu/codesurface 星数(近 2 点)"
+    x-axis ["2026-12-27", "2026-12-28"]
+    y-axis "stars" 20 --> 22
+    line [21, 21]
+```
+
+2026-12-27 21 → 2026-12-28 21（+0）
+
 
 ---
 *卡片 v1 · prompt 1.4 · 生成 2026-12-26 · 置信度 high · 依据 README sha `68415d870aeb` · [字段定义](../../DATASET.md)*

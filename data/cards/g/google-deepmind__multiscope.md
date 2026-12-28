@@ -44,12 +44,12 @@ Google DeepMind 代码库所有的实时可视化工具：通过 Go、C++、Pyth
 ```mermaid
 xychart-beta
     title "google-deepmind/multiscope 星数(近 2 点)"
-    x-axis ["2026-11-28", "2026-12-27"]
+    x-axis ["2026-11-29", "2026-12-28"]
     y-axis "stars" 38 --> 40
     line [39, 39]
 ```
 
-2026-11-28 39 → 2026-12-27 39（+0）
+2026-11-29 39 → 2026-12-28 39（+0）
 
 
 ---

@@ -2,9 +2,9 @@
 
 ⭐ 102 · Swift · NOASSERTION · 推送 2026-12-27 · [GitHub](https://github.com/Mantux775/NVAI-open) · [官网](https://github.com/Mantux775/NVAI-open/releases) · 个人维护
 
-**本地运行的图像/视频/语音/音乐/3D 全模态生成工作室**
+**本地运行的音视频/图像/3D 生成工作室，面向创作者**
 
-面向个人创作者的本地 AI 生成工作室，以视频编辑器式界面（媒体库、预览、时间轴）组织从图像生成、带声音的视频、语音、音乐到 3D 模型的全流程制作。支持角色卡保持人物跨镜头一致，通过 FLUX 3、LTX-2.5、MiniMax H3、TRELLIS.2 等模型完成各环节生成；对 NVIDIA、AMD Radeon、Intel Arc 和 Apple Silicon 提供安装包，可按小时租用远程 GPU 处理超出本机能力的项目。MIT 许可，模型不过滤，不含内置审查。
+一个在本地电脑上运行的媒体生成工作室：从一句话生成视频、配音、音乐、图像与 3D 模型（GLB），内置视频编辑器式界面（媒体栏/预览/时间线），通过角色卡保持人物跨镜头一致性。支持 Windows 安装包与 macOS dmg 安装，可在 NVIDIA、AMD ROCm、Intel Arc、Vulkan 旧卡与 Apple Silicon 上运行，也可按时租用远程 GPU。MIT 许可，无内置过滤。作者自述由个人 vibe-code 而来。
 
 ## 筛选速览
 
@@ -13,47 +13,47 @@
 | AI 角色 | `ai-native` | 本体是模型或模型工具 |
 | 许可风险 | `none` | NOASSERTION |
 | 部署形态 | `desktop` | 安装包/桌面程序 |
-| 模型依赖 | — | README 未给出锁定关系 |
+| 模型依赖 | local-ok | 支持本地模型 |
 | 硬件要求 | `gpu-8g` | |
 | 安装摩擦 | `low` | 无编译、无系统依赖或容器化 |
 | 成熟度 | — | 结构信号不足 |
 
 ## 能力要点
 
-- 视频编辑器式 Studio：场景构建、剪辑并以显卡编码器导出成片
-- 角色卡（character sheet）机制保持人物/车辆/道具跨镜头一致
-- 图像（FLUX 3、Qwen-Image 等）、视频（LTX-2.5、MiniMax H3）、语音（22 种语言）、音乐、3D（TRELLIS.2 生成 GLB）一体覆盖
-- 支持 Claude Code、Cursor 等 agent 通过 MCP 调用生成资产，可租用远程 GPU
+- 一句话到成片的向导式流程，含场景建议与旁白音乐生成
+- 角色卡机制保持人脸、服装与视角跨镜头一致
+- 支持本地多显卡后端（NVIDIA/AMD ROCm/Intel Arc/Vulkan/Mac）及按小时租用的远程 GPU
+- 可接入 Claude Code 等 AI agent 代为操作，支持 LoRA 从 Hugging Face/Civitai 加载或自行训练
 
 ## 适用场景
 
-- 从照片生成带旁白和音乐的动画短片
-- 在同一项目中批量生成保持人物一致的视频镜头
-- 本地生成图像、配音、音效与 3D 模型资产
-- 通过 MCP 让 AI agent 在工作中直接创建素材
+- 在本地电脑上生成带配音与音效的短视频或动画短片
+- 把家庭照片做成十二种风格的动画故事片
+- 制作对口型的音乐视频并输出竖屏社媒版本
+- 从单张照片生成带纹理的 GLB 3D 模型供 Unity/Blender 使用
 
 ## 场景标签
 
-`图像生成` `视频生成` `语音合成` · 领域:内容生成
+`图像生成` `视频生成` `微调` `语音合成` · 领域:内容生成
 
 ## 证据(README 行号)
 
 > L3:  Privacy first: a studio for films, images, voices, music and 3D models that runs on your own computer.
-> L33: - **Studio:** build a whole video from scenes, cut it and export it with your graphics card's encoder.
-> L48: - **AI agents:** Claude Code, WorkBuddy, Cursor and other agents create your assets over MCP while they work on you
+> L5:  What you make stays with you: no cloud, no subscription, no credits. Your own graphics card does the work. The inte
+> L39:  A butterfly made of light flies out of an old open book From one sentence to a film You write one sentence, the as
 
 ## 星数曲线
 
 ```mermaid
 xychart-beta
     title "Mantux775/NVAI-open 星数(近 20 点)"
-    x-axis ["2026-11-28", "2026-11-29", "2026-11-30", "2026-12-02", "2026-12-03", "2026-12-04", "2026-12-05", "2026-12-06", "2026-12-07", "2026-12-09", "2026-12-10", "2026-12-12", "2026-12-14", "2026-12-15", "2026-12-17", "2026-12-18", "2026-12-20", "2026-12-25", "2026-12-26", "2026-12-27"]
-    y-axis "stars" 35 --> 102
-    line [40, 45, 47, 55, 60, 62, 63, 64, 72, 76, 82, 83, 84, 89, 91, 92, 93, 94, 96, 97]
+    x-axis ["2026-11-29", "2026-11-30", "2026-12-02", "2026-12-03", "2026-12-04", "2026-12-05", "2026-12-06", "2026-12-07", "2026-12-09", "2026-12-10", "2026-12-12", "2026-12-14", "2026-12-15", "2026-12-17", "2026-12-18", "2026-12-20", "2026-12-25", "2026-12-26", "2026-12-27", "2026-12-28"]
+    y-axis "stars" 40 --> 107
+    line [45, 47, 55, 60, 62, 63, 64, 72, 76, 82, 83, 84, 89, 91, 92, 93, 94, 96, 97, 102]
 ```
 
-2026-11-28 40 → 2026-12-27 97（+57）
+2026-11-29 45 → 2026-12-28 102（+57）
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-27 · 置信度 high · 依据 README sha `c96cb210d396` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-28 · 置信度 high · 依据 README sha `780e95d2a268` · [字段定义](../../DATASET.md)*

@@ -2,9 +2,9 @@
 
 ⭐ 104 · Python · MIT · 推送 2026-12-27 · [GitHub](https://github.com/Ta0p1/ResolveLab) · 个人维护 · 中文 README
 
-**给 LLM agent 注入故障并按副作用评分的评测与后训练环境**
+**为 LLM agent 提供带故障注入与副作用判分的评估环境**
 
-ResolveLab 提供带故障注入的 HTTP 工具环境：在真实服务（FastAPI）上模拟 502、412、429、403 等故障，并从服务器状态、提交日志与读取版本对 agent 的每轮操作评分（重复写入、假成功、未读新版本均判失败）。用于评测工具调用 agent，也可通过教师标注（回放验证的 DAgger 数据）生成训练数据。以 PyPI 包分发，含 CLI 与 CaseDesk 基准，脚本化运行无需模型、GPU 或 API key，支持 pytest 与 CI 集成。
+ResolveLab 向真实 HTTP 服务注入丢失确认、412 冲突、429 限流、权限撤销等故障，运行 agent 后依据服务器状态、提交日志与读取版本对整个回合判分，而非采信 agent 的自我声明；同一环境提供经回放验证的教师标签，可产出训练数据（BC/DAgger）。以 Python 包分发，含 CLI 与本地退款沙箱、CaseDesk 基准，离线回放无需模型或 API key；支持 pytest 夹具、JUnit/JSON 报告与发布研究的哈希锁定审计。
 
 ## 筛选速览
 
@@ -20,39 +20,40 @@ ResolveLab 提供带故障注入的 HTTP 工具环境：在真实服务（FastAP
 
 ## 能力要点
 
-- 真实 HTTP 服务上的故障注入：502/412/429/403、近失记录、并发操作员等
-- 副作用评分：从服务器状态与提交日志判定，而非采信 agent 自述
-- 教师标签经回放验证，可生成 DAgger 训练数据用于后训练
-- 研究注册、输入哈希锁定、已发布 episode 可本地离线回放审计
+- 注入会改变正确下一步动作的故障（502 后提交写、If-Match 冲突、Retry-After、权限撤销）
+- 基于服务器状态与提交日志的副作用判分：重复提交、错误记录写入、无依据升级均判失败
+- 预注册研究、哈希锁定输入，发布回合可在真实 HTTP 上无 GPU 回放审计
+- 内置 CaseDesk 基准与本地退款沙箱，脚本化回放无需模型或 API key
 
 ## 适用场景
 
-- 测试我的 agent 在 502 后是否会安全重试而不重复退款
-- 用 DAgger 数据做 Qwen3 + LoRA 后训练并对比行为克隆
-- 在 CI 中对 agent 跑隔离测试套件并输出 JSON/JUnit 报告
+- 评估我的 agent 在故障注入场景下是否重复执行写操作
+- 为 tool-calling agent 后训练生成经回放验证的 DAgger 标签
+- 在 CI 中运行 agent 测试套件并输出 JUnit 报告
+- 复算并审计已发布研究结果的可复现性
 
 ## 场景标签
 
-`模型评测` `微调` · 领域:评测与运维
+`模型评测` · 领域:评测与运维
 
 ## 证据(README 行号)
 
 > L3: **Would your agent refund twice after a 502?** ResolveLab injects failures into HTTP
-> L94: that hid a lost acknowledgement. ResolveLab runs agents against a real HTTP service that
-> L229: Transformers (`hf:`), Ollama, OpenAI-compatible servers, DeepSeek and Claude are supported.
+> L109: injects those failures, and grades the episode from server state, the commit log and read
+> L243: Transformers (`hf:`), Ollama, OpenAI-compatible servers, DeepSeek and Claude are supported.
 
 ## 星数曲线
 
 ```mermaid
 xychart-beta
     title "Ta0p1/ResolveLab 星数(近 2 点)"
-    x-axis ["2026-11-28", "2026-12-27"]
+    x-axis ["2026-11-29", "2026-12-28"]
     y-axis "stars" 103 --> 105
     line [104, 104]
 ```
 
-2026-11-28 104 → 2026-12-27 104（+0）
+2026-11-29 104 → 2026-12-28 104（+0）
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-20 · 置信度 high · 依据 README sha `b991cc0a4c57` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-28 · 置信度 high · 依据 README sha `fd23e57cff2e` · [字段定义](../../DATASET.md)*

@@ -44,12 +44,12 @@
 ```mermaid
 xychart-beta
     title "ViTAE-Transformer/ViTAE-Transformer-Remote-Sensing 星数(近 2 点)"
-    x-axis ["2026-12-23", "2026-12-27"]
+    x-axis ["2026-12-23", "2026-12-28"]
     y-axis "stars" 482 --> 484
     line [483, 483]
 ```
 
-2026-12-23 483 → 2026-12-27 483（+0）
+2026-12-23 483 → 2026-12-28 483（+0）
 
 
 ---

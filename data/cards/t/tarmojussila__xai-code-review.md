@@ -46,12 +46,12 @@ GitHub Action 形式的 PR 代码审查工具：在 CI 流程中调用 xAI Grok 
 ```mermaid
 xychart-beta
     title "tarmojussila/xai-code-review 星数(近 3 点)"
-    x-axis ["2026-11-28", "2026-12-20", "2026-12-27"]
+    x-axis ["2026-11-29", "2026-12-20", "2026-12-28"]
     y-axis "stars" 19 --> 23
     line [20, 22, 22]
 ```
 
-2026-11-28 20 → 2026-12-27 22（+2）
+2026-11-29 20 → 2026-12-28 22（+2）
 
 
 ---

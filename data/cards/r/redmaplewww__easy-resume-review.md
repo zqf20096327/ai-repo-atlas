@@ -44,13 +44,13 @@
 
 ```mermaid
 xychart-beta
-    title "redmaplewww/easy-resume-review 星数(近 4 点)"
-    x-axis ["2026-11-28", "2026-11-29", "2026-12-19", "2026-12-27"]
+    title "redmaplewww/easy-resume-review 星数(近 3 点)"
+    x-axis ["2026-11-29", "2026-12-19", "2026-12-28"]
     y-axis "stars" 9 --> 12
-    line [11, 10, 11, 11]
+    line [10, 11, 11]
 ```
 
-2026-11-28 11 → 2026-12-27 11（+0）
+2026-11-29 10 → 2026-12-28 11（+1）
 
 
 ---

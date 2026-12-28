@@ -44,13 +44,13 @@ Chrome 浏览器扩展（Manifest V3），将 Reddit 讨论帖提取为带 YAML 
 
 ```mermaid
 xychart-beta
-    title "mkarimdev/ThreadToLLM 星数(近 2 点)"
-    x-axis ["2026-11-28", "2026-12-27"]
+    title "mkarimdev/ThreadToLLM 星数(近 3 点)"
+    x-axis ["2026-11-29", "2026-12-27", "2026-12-28"]
     y-axis "stars" 2 --> 5
-    line [3, 4]
+    line [3, 4, 4]
 ```
 
-2026-11-28 3 → 2026-12-27 4（+1）
+2026-11-29 3 → 2026-12-28 4（+1）
 
 
 ---

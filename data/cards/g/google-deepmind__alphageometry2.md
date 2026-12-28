@@ -44,13 +44,13 @@ Google DeepMind 发布的 AlphaGeometry2 符号引擎 DDAR 的复现代码库。
 
 ```mermaid
 xychart-beta
-    title "google-deepmind/alphageometry2 星数(近 5 点)"
-    x-axis ["2026-11-28", "2026-11-29", "2026-12-09", "2026-12-10", "2026-12-27"]
+    title "google-deepmind/alphageometry2 星数(近 4 点)"
+    x-axis ["2026-11-29", "2026-12-09", "2026-12-10", "2026-12-28"]
     y-axis "stars" 111 --> 115
-    line [113, 112, 113, 114, 114]
+    line [112, 113, 114, 114]
 ```
 
-2026-11-28 113 → 2026-12-27 114（+1）
+2026-11-29 112 → 2026-12-28 114（+2）
 
 
 ---

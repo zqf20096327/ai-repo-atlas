@@ -45,12 +45,12 @@ Corterm 是由 Gateway、Worker、Console 三部分组成的远程终端平台�
 ```mermaid
 xychart-beta
     title "monster-echo/CortexTerminal2 星数(近 2 点)"
-    x-axis ["2026-11-28", "2026-12-27"]
+    x-axis ["2026-11-29", "2026-12-28"]
     y-axis "stars" 35 --> 37
     line [36, 36]
 ```
 
-2026-11-28 36 → 2026-12-27 36（+0）
+2026-11-29 36 → 2026-12-28 36（+0）
 
 
 ---

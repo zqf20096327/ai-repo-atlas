@@ -1,16 +1,16 @@
 # triwifarma-commits/sitaka-academic-research-suite
 
-⭐ 141 · Python · MIT · 推送 2026-12-26 · [GitHub](https://github.com/triwifarma-commits/sitaka-academic-research-suite) · 组织维护
+⭐ 141 · Python · MIT · 推送 2026-12-26 · [GitHub](https://github.com/triwifarma-commits/sitaka-academic-research-suite) · 组织维护 · 中文 README
 
-**面向学者与 AI agent 的学术检索与引用验证套件**
+**面向学者与 AI 代理的学术研究套件：查询 25 个学术库并核验引用**
 
-将 25 个学术数据库、10 个 MCP 服务器与 11 种学术工作模式（文献综述、DOI 验证、差距分析、起草、润色、期刊投稿打包、DOCX 导出、Mendeley/CSL 引用等）统一到单一 CLI、MCP 服务器与桌面 Setup Wizard 之下。核心机制为对每条 DOI、作者、年份、来源逐项对照在线学术 API 校验，标注撤稿与检索缺口；一个邮箱即可解锁 18 个免费数据库，Scopus、IEEE Xplore 等可选密钥。需 Python 3.10+，经 uv tool install 安装，可选 git 与 Node.js 支持特定伴随 MCP。
+以单一 CLI、内置 MCP 服务器与桌面 Setup Wizard 形式提供的学术研究工具套件，统一接入 25 个学术数据库、10 个 MCP 模板与 11 个端到端学术模式（A–K）。每条 DOI、作者、年份、venue 等元数据均通过在线学术 API 核验，撤稿论文与缺失文献以显式标记呈现；模式覆盖文献检索、引用补全、差距分析、模块化起草、双语润色、期刊投稿打包与 DOCX 导出。通过 uv tool install 两行安装，可将 12 个技能与 MCP 配置同步到多个 AI 应用。
 
 ## 筛选速览
 
 | 维度 | 判定 | 备注 |
 |---|---|---|
-| AI 角色 | `ai-native` | 本体是模型或模型工具 |
+| AI 角色 | `ai-ecosystem` | LLM/agent 周边工具 |
 | 许可风险 | `permissive` | MIT |
 | 部署形态 | `desktop` | 安装包/桌面程序 |
 | 模型依赖 | — | README 未给出锁定关系 |
@@ -20,17 +20,17 @@
 
 ## 能力要点
 
-- DOI、作者、年份、来源逐项对照在线学术 API 验证，标注撤稿与文献缺口
-- 25 个学术数据库接入，18 个仅需一个邮箱即可使用
-- 11 种模式覆盖文献检索到 DOCX 导出与投稿打包
-- 12 个技能包与 MCP 配置可同步到多款 AI 客户端
+- 每条引用元数据经在线学术 API 实时核验（zero-hallucination 流程）
+- 单一 CLI/MCP 服务器统一查询 25 个学术数据库（18 个免费开箱即用）
+- 11 种学术模式：检索、DOI 核验、差距分析、起草、润色、投稿打包、DOCX 导出
+- Setup Wizard 将技能与 MCP 配置同步到多个 AI 应用并自动备份
 
 ## 适用场景
 
-- 为论文写作检索并核验真实文献引用
-- 审计手稿中的引用错误与撤稿论文
-- 将起草内容导出为投稿格式（盲审版/署名版）
-- 通过 Mendeley 库管理脚注与 CSL 引用样式
+- 为论文草稿的每条声明找到真实文献引用并核验 DOI
+- 系统化检索文献、聚类主题并输出带排除清单的综述报告
+- 按目标期刊规范生成盲审/署名投稿包与出版级 DOCX
+- 在 AI 编码助手中接入学术检索与引用核验 MCP 服务
 
 ## 场景标签
 
@@ -38,22 +38,22 @@
 
 ## 证据(README 行号)
 
-> L5: **Stop hallucinated citations — verified academic research across 25 scholarly databases, from literature discovery 
 > L22: **Sitaka** unifies **25 scholarly databases**, **biomedical & classical heritage companions**, **10 MCP servers**, 
 > L32: - **Multi-Agent Ready:** Works natively across **Antigravity**, **Hermes**, **Claude Code**, **Codex**, **Cursor**,
+> L117: All 25 providers are exposed through the built-in sitaka-mcp.json server and the async CLI router.
 
 ## 星数曲线
 
 ```mermaid
 xychart-beta
-    title "triwifarma-commits/sitaka-academic-research-suite 星数(近 5 点)"
-    x-axis ["2026-12-23", "2026-12-24", "2026-12-25", "2026-12-26", "2026-12-27"]
-    y-axis "stars" 73 --> 145
-    line [79, 102, 108, 136, 139]
+    title "triwifarma-commits/sitaka-academic-research-suite 星数(近 6 点)"
+    x-axis ["2026-12-23", "2026-12-24", "2026-12-25", "2026-12-26", "2026-12-27", "2026-12-28"]
+    y-axis "stars" 73 --> 147
+    line [79, 102, 108, 136, 139, 141]
 ```
 
-2026-12-23 79 → 2026-12-27 139（+60）
+2026-12-23 79 → 2026-12-28 141（+62）
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-26 · 置信度 mid · 依据 README sha `e4070566d9d3` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-28 · 置信度 mid · 依据 README sha `9da3eeb1b950` · [字段定义](../../DATASET.md)*

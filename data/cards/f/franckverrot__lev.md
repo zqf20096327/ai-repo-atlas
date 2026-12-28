@@ -45,12 +45,12 @@ kev 的克隆，将 Qwen 骨干替换为 LiquidAI LFM2.5-350M 的 Jev 风格决�
 ```mermaid
 xychart-beta
     title "franckverrot/lev 星数(近 2 点)"
-    x-axis ["2026-11-28", "2026-12-27"]
+    x-axis ["2026-11-29", "2026-12-28"]
     y-axis "stars" 12 --> 14
     line [13, 13]
 ```
 
-2026-11-28 13 → 2026-12-27 13（+0）
+2026-11-29 13 → 2026-12-28 13（+0）
 
 
 ---

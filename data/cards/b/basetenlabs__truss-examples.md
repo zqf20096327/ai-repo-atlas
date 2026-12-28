@@ -43,13 +43,13 @@ Baseten 维护的 Truss 部署示例仓库，收录数十个示例模型，可�
 
 ```mermaid
 xychart-beta
-    title "basetenlabs/truss-examples 星数(近 4 点)"
-    x-axis ["2026-11-28", "2026-11-29", "2026-12-03", "2026-12-27"]
-    y-axis "stars" 234 --> 238
-    line [235, 236, 237, 237]
+    title "basetenlabs/truss-examples 星数(近 3 点)"
+    x-axis ["2026-11-29", "2026-12-03", "2026-12-28"]
+    y-axis "stars" 235 --> 238
+    line [236, 237, 237]
 ```
 
-2026-11-28 235 → 2026-12-27 237（+2）
+2026-11-29 236 → 2026-12-28 237（+1）
 
 
 ---

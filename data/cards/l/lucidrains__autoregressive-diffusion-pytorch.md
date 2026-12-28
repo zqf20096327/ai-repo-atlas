@@ -44,12 +44,12 @@
 ```mermaid
 xychart-beta
     title "lucidrains/autoregressive-diffusion-pytorch 星数(近 2 点)"
-    x-axis ["2026-11-28", "2026-12-27"]
+    x-axis ["2026-11-29", "2026-12-28"]
     y-axis "stars" 441 --> 443
     line [442, 442]
 ```
 
-2026-11-28 442 → 2026-12-27 442（+0）
+2026-11-29 442 → 2026-12-28 442（+0）
 
 
 ---

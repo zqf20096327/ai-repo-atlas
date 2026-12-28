@@ -40,6 +40,18 @@ phone-cli 提供单一命令行工具和 stdio MCP server，用于控制真实 i
 > L9: `phone-cli` gives coding agents a single command-line tool and stdio MCP server for real iPhones, Android phones, em
 > L65: `phone mcp` starts a stdio JSON-RPC 2.0 MCP server locally, or against Lusor Cloud phones when you pass `--cloud`. 
 
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "lusor-ai/phone-cli 星数(近 2 点)"
+    x-axis ["2026-12-27", "2026-12-28"]
+    y-axis "stars" 17 --> 44
+    line [19, 42]
+```
+
+2026-12-27 19 → 2026-12-28 42（+23）
+
 
 ---
 *卡片 v1 · prompt 1.4 · 生成 2026-12-26 · 置信度 high · 依据 README sha `946def6a2212` · [字段定义](../../DATASET.md)*

@@ -44,13 +44,13 @@ FastAPI webhook 服务：接收 Meta 广告线索、网站表单或任意扁平 
 
 ```mermaid
 xychart-beta
-    title "RutuK2005/lead-router 星数(近 3 点)"
-    x-axis ["2026-11-28", "2026-11-29", "2026-12-27"]
-    y-axis "stars" 4 --> 7
-    line [5, 6, 6]
+    title "RutuK2005/lead-router 星数(近 2 点)"
+    x-axis ["2026-11-29", "2026-12-28"]
+    y-axis "stars" 5 --> 7
+    line [6, 6]
 ```
 
-2026-11-28 5 → 2026-12-27 6（+1）
+2026-11-29 6 → 2026-12-28 6（+0）
 
 
 ---

@@ -42,6 +42,18 @@
 > L25: - **Agentic LangGraph pipeline** — deterministic multi-node workflow with conditional routing, compiled with an in-
 > L30: - **Grounded synthesis with LLM fallback chain** — LiteLLM tries the primary model (Gemini) and automatically falls
 
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "shrinivask007/IT-Support-Agentic-RAG-ChatBot 星数(近 2 点)"
+    x-axis ["2026-12-27", "2026-12-28"]
+    y-axis "stars" 4 --> 11
+    line [5, 10]
+```
+
+2026-12-27 5 → 2026-12-28 10（+5）
+
 
 ---
 *卡片 v1 · prompt 1.4 · 生成 2026-12-26 · 置信度 high · 依据 README sha `e3f50ac16ad2` · [字段定义](../../DATASET.md)*

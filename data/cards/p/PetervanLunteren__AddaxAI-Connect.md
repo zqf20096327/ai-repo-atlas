@@ -40,6 +40,18 @@
 > L18: AddaxAI Connect looks at the photos your connected camera traps send, names the species, and tells you when it sees
 > L20: Connected camera traps send their photos from the field as they are taken, far more than a team can look through, a
 
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "PetervanLunteren/AddaxAI-Connect 星数(近 2 点)"
+    x-axis ["2026-12-27", "2026-12-28"]
+    y-axis "stars" 18 --> 20
+    line [19, 19]
+```
+
+2026-12-27 19 → 2026-12-28 19（+0）
+
 
 ---
 *卡片 v1 · prompt 1.4 · 生成 2026-12-26 · 置信度 mid · 依据 README sha `9a60b553c298` · [字段定义](../../DATASET.md)*

@@ -41,6 +41,18 @@
 > L13: **ComputerDive** gives AI agents direct, reliable visual control over desktop operating systems through a single li
 > L46: |`src/mcp.rs`|`#![forbid(unsafe_code)]`|Zero-overhead JSON-RPC 2.0 stdio MCP server exposing 9 lean tools with comp
 
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "Yahiaashry/ComputerDive 星数(近 2 点)"
+    x-axis ["2026-12-27", "2026-12-28"]
+    y-axis "stars" 2 --> 5
+    line [3, 4]
+```
+
+2026-12-27 3 → 2026-12-28 4（+1）
+
 
 ---
 *卡片 v1 · prompt 1.4 · 生成 2026-12-26 · 置信度 high · 依据 README sha `0498574552f8` · [字段定义](../../DATASET.md)*

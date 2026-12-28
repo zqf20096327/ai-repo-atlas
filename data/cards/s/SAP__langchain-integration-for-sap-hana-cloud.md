@@ -45,12 +45,12 @@ SAP 维护的 LangChain 集成包（langchain-hana），使 LLM 应用使用 SAP
 ```mermaid
 xychart-beta
     title "SAP/langchain-integration-for-sap-hana-cloud 星数(近 3 点)"
-    x-axis ["2026-11-28", "2026-12-25", "2026-12-27"]
+    x-axis ["2026-11-29", "2026-12-25", "2026-12-28"]
     y-axis "stars" 18 --> 21
     line [19, 20, 20]
 ```
 
-2026-11-28 19 → 2026-12-27 20（+1）
+2026-11-29 19 → 2026-12-28 20（+1）
 
 
 ---

@@ -41,6 +41,18 @@
 > L56: |**文档接入与 RAG**|PDF、Word、PPT、Markdown、网页自动解析、分块与向量索引（Milvus），内置检索测试与 RAG 评估|
 > L57: |**图谱构建与证据链**|LLM 抽取实体与关系写入 Neo4j；支持 1–8 跳路径分析、逆向遍历、原文行号定位、Markdown 证据导出与可选 AI 讲解|
 
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "KrisWuli006/k-graph-saas 星数(近 2 点)"
+    x-axis ["2026-12-27", "2026-12-28"]
+    y-axis "stars" 945 --> 949
+    line [946, 948]
+```
+
+2026-12-27 946 → 2026-12-28 948（+2）
+
 
 ---
 *卡片 v1 · prompt 1.4 · 生成 2026-12-26 · 置信度 mid · 依据 README sha `15c3ae77ab78` · [字段定义](../../DATASET.md)*

@@ -2,9 +2,9 @@
 
 ⭐ 102 · TypeScript · Apache-2.0 · 推送 2026-12-27 · [GitHub](https://github.com/growupanand/ConvoForm) · [官网](https://convoform.com) · 个人维护
 
-**把静态表单变成 AI 对话式数据收集体验的工具**
+**对话式表单生成工具：一次一问，模糊回答自动追问**
 
-ConvoForm 将传统静态表单转换为聊天式对话界面：填写者以对话方式回答问题，AI 实时校验回答并在需要时追问。支持用自然语言描述需求由 AI 生成表单，提供实时编辑器与品牌化提交页定制。技术栈为 Next.js + tRPC + PostgreSQL + Drizzle ORM，依赖 Node.js v22+ 与 Bun，数据库可用 Docker 本地启动，含 Telegram 通道服务器与实时服务器等组件，Apache 2.0 许可。
+ConvoForm 把静态表单转为对话式收集流程，每次只问一个问题，答案不符合要求时最多连续追问两次，保存后同时保留结构化答案与完整对话。创建者可用自然语言描述或从 Google Form/Sheet/Excel 生成表单草稿；支持 9 种答案类型（含照片、录像、重复分组）、英印双语、自定义主题与语气、批量生成个性化链接；答案可导出至 Google Sheets/Excel/CSV、通过签名 webhook 推送，表单还可在 Telegram 上运行。提供完成率与流失题目的分析面板，可用 Docker 自托管。
 
 ## 筛选速览
 
@@ -20,16 +20,17 @@ ConvoForm 将传统静态表单转换为聊天式对话界面：填写者以对�
 
 ## 能力要点
 
-- 自然语言描述需求，由 AI 生成表单
-- 聊天式填答界面与 AI 实时校验/追问
-- 实时编辑器即时预览表单变更
-- 本地开发支持 Docker 一键启动带测试数据的 Postgres
+- AI 生成表单草稿，支持从 Google Form/Sheet/Excel 起步
+- 答案不匹配时自动追问（最多连续两次），保留完整对话
+- 9 种答案类型与英印双语支持
+- Google Sheets/Excel/CSV 导出、签名 webhook、Telegram 渠道
 
 ## 适用场景
 
-- 把传统问卷表单改成对话式收集体验
-- 用自然语言快速生成调研/报名表单
-- 需要 AI 实时校验并追问的开放式数据收集
+- 替代静态问卷，用对话方式收集更准确的结构化答案
+- 从 CSV/Excel 批量生成带个性化参数的表单链接
+- 自托管一套可对接 Google Sheets 与 webhook 的表单服务
+- 查看表单完成率并定位流失最多的题目
 
 ## 场景标签
 
@@ -37,22 +38,22 @@ ConvoForm 将传统静态表单转换为聊天式对话界面：填写者以对�
 
 ## 证据(README 行号)
 
-> L12: ConvoForm transforms traditional, static forms into interactive, AI-powered conversational experiences. It makes da
-> L16: - **AI-Powered Generation**: Describe your needs, and let AI build the form for you.
-> L18: - **Smart Validation**: AI validates responses in real-time and asks follow-up questions if needed.
+> L16: ConvoForm turns a static form into a short conversation. It asks one question at a time and follows up when an answ
+> L26: - **AI drafts the form**: Describe what you need, or start from a Google Form, a Google Sheet or an Excel file. The
+> L27: - **Follow-up questions**: When an answer doesn't fit the question, the form asks again, up to two times in a row.
 
 ## 星数曲线
 
 ```mermaid
 xychart-beta
     title "growupanand/ConvoForm 星数(近 2 点)"
-    x-axis ["2026-11-28", "2026-12-27"]
+    x-axis ["2026-11-29", "2026-12-28"]
     y-axis "stars" 101 --> 103
     line [102, 102]
 ```
 
-2026-11-28 102 → 2026-12-27 102（+0）
+2026-11-29 102 → 2026-12-28 102（+0）
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-26 · 置信度 mid · 依据 README sha `dac29682abd4` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-28 · 置信度 high · 依据 README sha `5e3db899c180` · [字段定义](../../DATASET.md)*

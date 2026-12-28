@@ -2,9 +2,9 @@
 
 ⭐ 241 · Python · Apache-2.0 · 推送 2026-12-27 · [GitHub](https://github.com/jpezzulli/pennyroyal) · [官网](https://msoexpert.com) · 个人维护
 
-**面向个人开发者的 RTX PRO 6000 单/双卡长上下文本地推理运行时**
+**在 RTX PRO 6000 上运行 Qwen/Mistral 长上下文推理的引擎**
 
-基于 SGLang 构建的推理运行时，针对一到两块 NVIDIA RTX PRO 6000 Blackwell GPU 运行 Qwen3.8 Flash-Next 与 Mistral 5 Nano（LeChonk）两个模型档位，支持 52 万至 100 万 token 的单请求上下文、MXFP4/NVFP4 量化权重、原生投机解码（NEXTN 头与 FR-Spec 编码词表）、8 个并发请求槽位，以及跨重启的磁盘 KV 缓存恢复与对话分支回放。通过引导式配置脚本或 Docker 镜像启动，附带测量数据与资格测试报告。
+从 SGLang 派生的推理引擎，面向在一到两块 NVIDIA RTX PRO 6000 Blackwell GPU 上运行 Qwen3.8 Flash-Next（最长 524,288 token 请求）与 Mistral 5 Nano（最长 1,048,576 token）两个模型，用于长对话、编码 agent 与工具调用。关键机制包括 MXFP4/MXFP8 专家权重执行、FP8 KV 缓存、NEXTN 预测头的投机解码、HiCache 主机/磁盘缓存实现重启后恢复会话，以及稀疏注意力索引。提供原生安装脚本与 Docker 镜像两种运行方式，README 附带多组吞吐与首 token 延迟实测数据。
 
 ## 筛选速览
 
@@ -20,16 +20,16 @@
 
 ## 能力要点
 
-- 单卡可容纳最多 1,048,576 token 请求上下文与共享 KV 缓存池
-- 支持 NVFP4/MXFP4 量化权重、FP8 KV 缓存与原生投机解码
-- 磁盘缓存跨重启恢复对话，可编辑分支后回到原对话
-- 提供引导配置脚本（configure-penny）与 Docker 镜像两种启动方式
+- 单卡最长支持 1,048,576 token 请求（Nano），跨重启可复用磁盘缓存的历史
+- 基于检查点内置预测头的原生投机解码，支持 64K FR-Spec 编码词表
+- 单卡支持 7-8 个并发请求槽位，多请求聚合吞吐的实测数据以表格给出
+- 原生启动脚本与 ghcr.io Docker 镜像两种部署路径，支持配置向导
 
 ## 适用场景
 
-- 在单张或两张 RTX PRO 6000 上本地运行长对话与编码 agent 工作流
-- 重启后恢复数百万 token 级别的缓存对话继续推理
-- 为 Codex、Claude Code 等客户端提供本地长上下文后端
+- 在一到两块 RTX PRO 6000 上本地运行长上下文大模型推理
+- 为编码 agent（如 Claude Code、Codex）提供长前缀的本地推理后端
+- 需要重启后恢复长对话并继续分支编辑的工作流
 
 ## 场景标签
 
@@ -37,21 +37,21 @@
 
 ## 证据(README 行号)
 
-> L5: Penny Royal is an SGLang runtime for long conversations, coding agents and tool use on one or two NVIDIA RTX PRO 600
-> L54: - **Editable launchers.** Both native recipes put the `sglang serve` settings together. Choose the number of active
+> L5: Penny Royal is an SGLang-derived inference engine for long conversations, coding agents and tool use on one or two N
+> L11: The same native install or Penny Royal image runs either model. Pick one at startup. Both answer to `pennyroyal` by
 
 ## 星数曲线
 
 ```mermaid
 xychart-beta
-    title "jpezzulli/pennyroyal 星数(近 6 点)"
-    x-axis ["2026-12-20", "2026-12-21", "2026-12-22", "2026-12-23", "2026-12-25", "2026-12-27"]
-    y-axis "stars" 220 --> 237
-    line [221, 226, 230, 231, 230, 236]
+    title "jpezzulli/pennyroyal 星数(近 7 点)"
+    x-axis ["2026-12-20", "2026-12-21", "2026-12-22", "2026-12-23", "2026-12-25", "2026-12-27", "2026-12-28"]
+    y-axis "stars" 219 --> 243
+    line [221, 226, 230, 231, 230, 236, 241]
 ```
 
-2026-12-20 221 → 2026-12-27 236（+15）
+2026-12-20 221 → 2026-12-28 241（+20）
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-27 · 置信度 high · 依据 README sha `e4e84216e831` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-28 · 置信度 high · 依据 README sha `bbdbce5aa694` · [字段定义](../../DATASET.md)*

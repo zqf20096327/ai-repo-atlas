@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "youssefkaroud/heart-disease-kernel-vs-logistic 星数(近 2 点)"
-    x-axis ["2026-12-06", "2026-12-27"]
-    y-axis "stars" 2 --> 4
-    line [3, 3]
+    x-axis ["2026-12-06", "2026-12-28"]
+    y-axis "stars" 2 --> 6
+    line [3, 5]
 ```
 
-2026-12-06 3 → 2026-12-27 3（+0）
+2026-12-06 3 → 2026-12-28 5（+2）
 
 
 ---

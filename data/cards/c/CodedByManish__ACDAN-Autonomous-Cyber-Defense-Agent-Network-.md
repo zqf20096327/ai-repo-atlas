@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "CodedByManish/ACDAN-Autonomous-Cyber-Defense-Agent-Network- 星数(近 3 点)"
-    x-axis ["2026-11-28", "2026-12-04", "2026-12-27"]
+    x-axis ["2026-11-29", "2026-12-04", "2026-12-28"]
     y-axis "stars" 12 --> 15
     line [14, 13, 13]
 ```
 
-2026-11-28 14 → 2026-12-27 13（-1）
+2026-11-29 14 → 2026-12-28 13（-1）
 
 
 ---

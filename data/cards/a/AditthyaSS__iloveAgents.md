@@ -46,13 +46,13 @@ React + Vite 构建的 Web 平台，收录 160+ 配置驱动的 AI agents，覆�
 
 ```mermaid
 xychart-beta
-    title "AditthyaSS/iloveAgents 星数(近 4 点)"
-    x-axis ["2026-11-28", "2026-11-29", "2026-12-18", "2026-12-27"]
-    y-axis "stars" 153 --> 158
-    line [157, 156, 154, 154]
+    title "AditthyaSS/iloveAgents 星数(近 3 点)"
+    x-axis ["2026-11-29", "2026-12-18", "2026-12-28"]
+    y-axis "stars" 153 --> 157
+    line [156, 154, 154]
 ```
 
-2026-11-28 157 → 2026-12-27 154（-3）
+2026-11-29 156 → 2026-12-28 154（-2）
 
 
 ---

@@ -2,9 +2,9 @@
 
 ⭐ 123 · C · NOASSERTION · 推送 2026-12-27 · [GitHub](https://github.com/jaywyawhare/C-ML) · [官网](https://jaywyawhare.github.io/C-ML/) · 个人维护
 
-**纯 C11 编写的机器学习库：张量、autograd、编译器与 GPU 后端**
+**C11 从零实现的机器学习库：张量/autograd/编译器**
 
-从零用 C11 实现的机器学习库，包含张量、autograd、常见层与优化器，以及能做算子融合并生成 CPU/GPU 内核的编译器；可训练小模型、从 GGUF 文件运行 LLaMA、读取 ONNX 与 SafeTensors，并支持 int8/int4/NF4 量化。仅需 C 编译器与 CMake 即可构建，安装了 LLVM/BLAS 会被启用；提供遵循 PyTorch 风格 API 的 Python 绑定（通过 cffi 构建）。后端中 CPU 与 Metal、WebGPU 经硬件测试，CUDA/ROCm 等仅通过编译验证。
+用 C11 从零编写的机器学习库，提供张量、autograd、常见层与优化器，以及将算子融合并生成 CPU/GPU 内核的编译器。可训练小型模型、从 GGUF 文件运行 LLaMA，并读取 ONNX 与 SafeTensors。仅需 C 编译器与 CMake，LLVM 与 BLAS 在已安装时被使用。提供 Python 绑定（API 沿用 PyTorch），通过 git clone + CMake 构建，或 pip 本地安装。非商业许可（DBaJ-NC-CFL）。
 
 ## 筛选速览
 
@@ -20,20 +20,20 @@
 
 ## 能力要点
 
-- 零依赖：仅需 C 编译器与 CMake，可选启用 LLVM/BLAS
-- 模型 I/O 支持 GGUF、SafeTensors、ONNX、PyTorch checkpoints 及量化格式
-- 编译器支持算子融合与生成 C、PTX、SPIR-V、WGSL、MSL 内核
-- 训练组件含 11 种优化器、14 种损失、DDP 与流水线/张量并行
+- 纯 C11 实现，零依赖，仅需 C 编译器与 CMake
+- 编译器支持算子融合与生成 C/PTX/SPIR-V/WGSL/MSL 内核，AOT 与 JIT
+- 模型 I/O 支持 GGUF、SafeTensors、ONNX、PyTorch checkpoints 及 int8/int4/NF4 量化
+- 11 种优化器、14 种损失、8 种调度器，DDP 与流水线/张量并行
 
 ## 适用场景
 
-- 不依赖 Python 生态在纯 C 环境中训练小型模型
+- 在无第三方依赖的 C 环境中训练小型模型
 - 从 GGUF 文件本地运行 LLaMA 类模型
-- 在 Apple silicon 或 WebGPU 设备上运行 GPU 推理
+- 通过 Python 绑定以 PyTorch 风格 API 编写训练代码
 
 ## 场景标签
 
-`模型量化` `推理引擎` `模型训练` · 领域:训练与推理
+`推理引擎` `模型训练` · 领域:训练与推理
 
 ## 证据(README 行号)
 
@@ -45,13 +45,13 @@
 ```mermaid
 xychart-beta
     title "jaywyawhare/C-ML 星数(近 4 点)"
-    x-axis ["2026-11-28", "2026-12-06", "2026-12-16", "2026-12-27"]
+    x-axis ["2026-11-29", "2026-12-06", "2026-12-16", "2026-12-28"]
     y-axis "stars" 120 --> 124
     line [121, 122, 123, 123]
 ```
 
-2026-11-28 121 → 2026-12-27 123（+2）
+2026-11-29 121 → 2026-12-28 123（+2）
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-25 · 置信度 high · 依据 README sha `e36da3d4f046` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-28 · 置信度 high · 依据 README sha `99c4b9a305df` · [字段定义](../../DATASET.md)*

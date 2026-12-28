@@ -42,6 +42,18 @@ Dixi 是开源自托管的数据报告发布层：用户描述报表需求、由
 > L54: **One link that stays up to date.** Dixi runs the queries on a schedule, without the AI. It reads BigQuery, Databri
 > L94:   AI["Claude, ChatGPT,<br>your notebook"] -->|"draft over MCP"| R{"A person<br>publishes"}
 
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "dixi-labs/dixi 星数(近 2 点)"
+    x-axis ["2026-12-27", "2026-12-28"]
+    y-axis "stars" 3 --> 5
+    line [4, 4]
+```
+
+2026-12-27 4 → 2026-12-28 4（+0）
+
 
 ---
 *卡片 v1 · prompt 1.4 · 生成 2026-12-27 · 置信度 high · 依据 README sha `c563404df16b` · [字段定义](../../DATASET.md)*

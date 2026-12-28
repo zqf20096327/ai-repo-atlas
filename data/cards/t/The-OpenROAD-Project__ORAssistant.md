@@ -47,12 +47,12 @@ ORAssistant 是 OpenROAD 及其 OpenROAD-flow-scripts 的聊天助手，对官�
 ```mermaid
 xychart-beta
     title "The-OpenROAD-Project/ORAssistant 星数(近 4 点)"
-    x-axis ["2026-11-28", "2026-12-04", "2026-12-14", "2026-12-27"]
+    x-axis ["2026-11-29", "2026-12-04", "2026-12-14", "2026-12-28"]
     y-axis "stars" 50 --> 54
     line [51, 52, 53, 53]
 ```
 
-2026-11-28 51 → 2026-12-27 53（+2）
+2026-11-29 51 → 2026-12-28 53（+2）
 
 
 ---

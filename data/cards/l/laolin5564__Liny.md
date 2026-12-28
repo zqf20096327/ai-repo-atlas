@@ -42,6 +42,18 @@
 > L114: |接入方式|怎么开始|
 > L116: |**已有官方账号**|在 Claude Code、使用 ChatGPT 登录的 Codex、Google Antigravity 或 Grok Build 的官方命令行工具里登录。回到 Liny 点「刷新连接」。|
 
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "laolin5564/Liny 星数(近 2 点)"
+    x-axis ["2026-12-27", "2026-12-28"]
+    y-axis "stars" 6 --> 8
+    line [7, 7]
+```
+
+2026-12-27 7 → 2026-12-28 7（+0）
+
 
 ---
 *卡片 v1 · prompt 1.4 · 生成 2026-12-27 · 置信度 high · 依据 README sha `653435d49f33` · [字段定义](../../DATASET.md)*

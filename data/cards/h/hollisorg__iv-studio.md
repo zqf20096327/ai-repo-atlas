@@ -2,9 +2,9 @@
 
 ⭐ 219 · JavaScript · MIT · 推送 2026-12-27 · [GitHub](https://github.com/hollisorg/iv-studio) · [官网](https://infinitevariance.ai/studio) · 组织维护
 
-**在本地 PC 运行的开源 AI 影片工作室，含角色一致性与剪辑器**
+**在本地 PC 生成 AI 短片的开源电影工作室**
 
-基于 Electron 的桌面应用（Windows/macOS/Linux 安装包），用于制作短片：为角色固定人脸与声音，跨镜头保持一致（可为每个图片模型配置 LoRA），生成视频镜头、图片、台词与音乐，并内置剪辑器完成剪切、配乐、字幕与导出。视频生成默认经本机 ComfyUI 运行 MiniMax H3 等 22 个模型；无强显卡可接 RunPod/Modal/Comfy Cloud 按秒计费渲染。提供 254 个 MCP 工具，可由 Claude Code、Codex 或 Hermes 驱动，聊天亦支持 Ollama 本地模型。MIT 许可。
+基于 Electron 的桌面 AI 影片制作应用：为角色赋予固定面孔与声音，跨镜头保持一致，覆盖视频镜头、图片、台词配音、音乐生成与剪辑导出的完整流程。视频生成默认用 MiniMax H3，经本机 ComfyUI 或用户自有的 RunPod/Modal/Comfy Cloud GPU 渲染；提供 22 个模型的统一选择器、按模型的 LoRA 角色管理、渲染队列与导演/剧组流水线。提供 256 个 MCP 工具，可由 Claude Code、Codex 或 Hermes 驱动操作。MIT 许可，Windows/macOS/Linux 提供安装包。
 
 ## 筛选速览
 
@@ -20,17 +20,17 @@
 
 ## 能力要点
 
-- 角色跨镜头保持同一人脸与声音，支持按模型配置 LoRA
-- 22 个模型统一选择器：7 个视频 + 15 个图片，本地或自有云端账户
-- 254 个 MCP 工具，可由 Claude Code/Codex/Hermes 驱动
-- 内置剪辑器与导演/剧组流程，从分镜到成片
+- 跨镜头保持角色面孔与声音一致的固定演员机制
+- 22 个视频/图片模型的统一选择器，价格先展示后调用
+- 256 个 MCP 工具供 Claude Code/Codex/Hermes 驱动
+- 本机 ComfyUI 或自有云 GPU 渲染，密钥本机加密存储
 
 ## 适用场景
 
-- 在本地 PC 上制作角色一致的 AI 短片或音乐视频
-- 从网站宣传页生成带品牌素材的商业广告片
-- 用 AI agent 自动完成生成、剪辑与修复镜头
-- 无强显卡时在自有云 GPU 账户上按秒计费渲染
+- 在本地制作角色贯穿全片的 AI 短片
+- 从分镜到成片自动导演一部商业宣传视频
+- 让代码 Agent 通过 MCP 工具代为生成和剪辑镜头
+- 无独显时用自有云 GPU 账号按秒计费渲染
 
 ## 场景标签
 
@@ -39,21 +39,21 @@
 ## 证据(README 行号)
 
 > L19: **A free, open-source AI film studio that runs on your own PC.** Give an actor a face and a voice, write their
-> L38: - **Your agent can drive it.** 254 MCP tools, so Claude Code, Codex or Hermes can make, edit and fix things for
-> L41: **Runs on** Windows 10 or 11 (signed installer), Linux and macOS 12 or newer (Macs render in the cloud). Best with 
+> L27: - **Recurring actors.** Your characters keep the same face and voice from shot to shot, across a whole film.
+> L38: - **Your agent can drive it.** 256 MCP tools, so Claude Code, Codex or Hermes can make, edit and fix things for
 
 ## 星数曲线
 
 ```mermaid
 xychart-beta
     title "hollisorg/iv-studio 星数(近 22 点)"
-    x-axis ["2026-11-28", "2026-11-29", "2026-11-30", "2026-12-02", "2026-12-03", "2026-12-04", "2026-12-05", "2026-12-06", "2026-12-07", "2026-12-10", "2026-12-12", "2026-12-13", "2026-12-14", "2026-12-18", "2026-12-19", "2026-12-20", "2026-12-21", "2026-12-22", "2026-12-24", "2026-12-25", "2026-12-26", "2026-12-27"]
-    y-axis "stars" 116 --> 227
-    line [125, 152, 156, 159, 170, 172, 174, 175, 180, 183, 185, 186, 189, 193, 196, 203, 204, 208, 213, 214, 215, 218]
+    x-axis ["2026-11-29", "2026-11-30", "2026-12-02", "2026-12-03", "2026-12-04", "2026-12-05", "2026-12-06", "2026-12-07", "2026-12-10", "2026-12-12", "2026-12-13", "2026-12-14", "2026-12-18", "2026-12-19", "2026-12-20", "2026-12-21", "2026-12-22", "2026-12-24", "2026-12-25", "2026-12-26", "2026-12-27", "2026-12-28"]
+    y-axis "stars" 146 --> 225
+    line [152, 156, 159, 170, 172, 174, 175, 180, 183, 185, 186, 189, 193, 196, 203, 204, 208, 213, 214, 215, 218, 219]
 ```
 
-2026-11-28 125 → 2026-12-27 218（+93）
+2026-11-29 152 → 2026-12-28 219（+67）
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-24 · 置信度 high · 依据 README sha `b3c2dba14e45` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-28 · 置信度 high · 依据 README sha `c0bddf1cb6fe` · [字段定义](../../DATASET.md)*

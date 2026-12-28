@@ -46,12 +46,12 @@ Packt 出版书籍的代码仓库，提供全书各章节示例源码，内容�
 ```mermaid
 xychart-beta
     title "jamesmawm/mastering-python-for-finance-second-edition 星数(近 2 点)"
-    x-axis ["2026-11-28", "2026-12-27"]
+    x-axis ["2026-11-29", "2026-12-28"]
     y-axis "stars" 471 --> 473
     line [472, 472]
 ```
 
-2026-11-28 472 → 2026-12-27 472（+0）
+2026-11-29 472 → 2026-12-28 472（+0）
 
 
 ---

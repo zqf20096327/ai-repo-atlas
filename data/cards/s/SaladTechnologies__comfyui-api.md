@@ -45,13 +45,13 @@ SaladTechnologies 维护的 ComfyUI API 封装服务器：接收 ComfyUI prompt 
 
 ```mermaid
 xychart-beta
-    title "SaladTechnologies/comfyui-api 星数(近 5 点)"
-    x-axis ["2026-11-28", "2026-11-29", "2026-12-06", "2026-12-09", "2026-12-27"]
-    y-axis "stars" 461 --> 466
-    line [462, 463, 464, 465, 465]
+    title "SaladTechnologies/comfyui-api 星数(近 4 点)"
+    x-axis ["2026-11-29", "2026-12-06", "2026-12-09", "2026-12-28"]
+    y-axis "stars" 462 --> 466
+    line [463, 464, 465, 465]
 ```
 
-2026-11-28 462 → 2026-12-27 465（+3）
+2026-11-29 463 → 2026-12-28 465（+2）
 
 
 ---

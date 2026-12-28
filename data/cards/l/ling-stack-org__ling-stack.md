@@ -45,13 +45,13 @@
 
 ```mermaid
 xychart-beta
-    title "ling-stack-org/ling-stack 星数(近 3 点)"
-    x-axis ["2026-11-28", "2026-11-29", "2026-12-27"]
-    y-axis "stars" 982 --> 986
-    line [983, 985, 985]
+    title "ling-stack-org/ling-stack 星数(近 2 点)"
+    x-axis ["2026-11-29", "2026-12-28"]
+    y-axis "stars" 984 --> 986
+    line [985, 985]
 ```
 
-2026-11-28 983 → 2026-12-27 985（+2）
+2026-11-29 985 → 2026-12-28 985（+0）
 
 
 ---

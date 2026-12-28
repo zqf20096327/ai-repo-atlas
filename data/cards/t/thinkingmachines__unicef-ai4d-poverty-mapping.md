@@ -46,12 +46,12 @@ Thinking Machines 与 UNICEF AI4D 合作的贫困制图项目：开放数据集�
 ```mermaid
 xychart-beta
     title "thinkingmachines/unicef-ai4d-poverty-mapping 星数(近 2 点)"
-    x-axis ["2026-11-28", "2026-12-27"]
+    x-axis ["2026-11-29", "2026-12-28"]
     y-axis "stars" 24 --> 26
     line [25, 25]
 ```
 
-2026-11-28 25 → 2026-12-27 25（+0）
+2026-11-29 25 → 2026-12-28 25（+0）
 
 
 ---

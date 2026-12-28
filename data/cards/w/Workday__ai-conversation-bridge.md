@@ -45,12 +45,12 @@ Workday 官方发布的参考架构：通过桥接服务把 LINE WORKS、钉钉�
 ```mermaid
 xychart-beta
     title "Workday/ai-conversation-bridge 星数(近 2 点)"
-    x-axis ["2026-11-28", "2026-12-27"]
+    x-axis ["2026-11-29", "2026-12-28"]
     y-axis "stars" 11 --> 13
     line [12, 12]
 ```
 
-2026-11-28 12 → 2026-12-27 12（+0）
+2026-11-29 12 → 2026-12-28 12（+0）
 
 
 ---

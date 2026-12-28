@@ -42,6 +42,18 @@
 > L109: |AI models|Gemini, Claude, ChatGPT, Ollama|OpenAI|–|
 > L235: The voice is Gemini Live, so it needs the internet. Background agents and screen work can use a model on your Mac 
 
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "shivatmax/hey-mint 星数(近 2 点)"
+    x-axis ["2026-12-27", "2026-12-28"]
+    y-axis "stars" 12 --> 14
+    line [13, 13]
+```
+
+2026-12-27 13 → 2026-12-28 13（+0）
+
 
 ---
 *卡片 v1 · prompt 1.4 · 生成 2026-12-26 · 置信度 high · 依据 README sha `189a69b1d962` · [字段定义](../../DATASET.md)*

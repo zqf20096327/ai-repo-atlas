@@ -41,6 +41,18 @@ Python 编写的 CLI/TUI 路由工具：将多个 Kaggle（2×T4）与 Colab Fre
 > L26: OpenCode / any OpenAI client
 > L27:         │  http://127.0.0.1:18100/v1   (fixed URL, fixed model: gpu-router/uncensored)
 
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "roman10899/gpubindr 星数(近 2 点)"
+    x-axis ["2026-12-27", "2026-12-28"]
+    y-axis "stars" 2 --> 4
+    line [3, 3]
+```
+
+2026-12-27 3 → 2026-12-28 3（+0）
+
 
 ---
 *卡片 v1 · prompt 1.4 · 生成 2026-12-26 · 置信度 high · 依据 README sha `d45f17eb1b00` · [字段定义](../../DATASET.md)*

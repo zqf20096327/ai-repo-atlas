@@ -44,13 +44,13 @@ Python 优化算法统一接口库，提供 31 种算法（局部、全局、种
 
 ```mermaid
 xychart-beta
-    title "hyperactive-project/Hyperactive 星数(近 3 点)"
-    x-axis ["2026-11-28", "2026-11-29", "2026-12-27"]
-    y-axis "stars" 550 --> 553
-    line [551, 552, 552]
+    title "hyperactive-project/Hyperactive 星数(近 2 点)"
+    x-axis ["2026-11-29", "2026-12-28"]
+    y-axis "stars" 551 --> 553
+    line [552, 552]
 ```
 
-2026-11-28 551 → 2026-12-27 552（+1）
+2026-11-29 552 → 2026-12-28 552（+0）
 
 
 ---

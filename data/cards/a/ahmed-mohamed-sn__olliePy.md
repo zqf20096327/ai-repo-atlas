@@ -45,13 +45,13 @@ Python 包，供数据科学家探索数据并评估分析机器学习实验：�
 
 ```mermaid
 xychart-beta
-    title "ahmed-mohamed-sn/olliePy 星数(近 3 点)"
-    x-axis ["2026-11-28", "2026-11-29", "2026-12-27"]
-    y-axis "stars" 52 --> 55
-    line [54, 53, 53]
+    title "ahmed-mohamed-sn/olliePy 星数(近 2 点)"
+    x-axis ["2026-11-29", "2026-12-28"]
+    y-axis "stars" 52 --> 54
+    line [53, 53]
 ```
 
-2026-11-28 54 → 2026-12-27 53（-1）
+2026-11-29 53 → 2026-12-28 53（+0）
 
 
 ---

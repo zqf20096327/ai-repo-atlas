@@ -45,13 +45,13 @@ MIT-NPAI-1.0 是 The Shop 的 MITNC-1.0 的独立改编许可证，非上游版�
 
 ```mermaid
 xychart-beta
-    title "CodingLikeCoking/MIT-No-Proprietary-AI 星数(近 5 点)"
-    x-axis ["2026-12-23", "2026-12-24", "2026-12-25", "2026-12-26", "2026-12-27"]
-    y-axis "stars" 9 --> 45
-    line [12, 15, 18, 31, 42]
+    title "CodingLikeCoking/MIT-No-Proprietary-AI 星数(近 6 点)"
+    x-axis ["2026-12-23", "2026-12-24", "2026-12-25", "2026-12-26", "2026-12-27", "2026-12-28"]
+    y-axis "stars" 9 --> 51
+    line [12, 15, 18, 31, 42, 48]
 ```
 
-2026-12-23 12 → 2026-12-27 42（+30）
+2026-12-23 12 → 2026-12-28 48（+36）
 
 
 ---

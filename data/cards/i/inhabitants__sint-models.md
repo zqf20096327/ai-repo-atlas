@@ -46,12 +46,12 @@ Sint.fyi 的模型目录仓库：收录运行于 Krea 2、MiniMax H3、Z-Image T
 ```mermaid
 xychart-beta
     title "inhabitants/sint-models 星数(近 3 点)"
-    x-axis ["2026-12-25", "2026-12-26", "2026-12-27"]
-    y-axis "stars" 4 --> 7
-    line [5, 6, 6]
+    x-axis ["2026-12-25", "2026-12-26", "2026-12-28"]
+    y-axis "stars" 4 --> 8
+    line [5, 6, 7]
 ```
 
-2026-12-25 5 → 2026-12-27 6（+1）
+2026-12-25 5 → 2026-12-28 7（+2）
 
 
 ---

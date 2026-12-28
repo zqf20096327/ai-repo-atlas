@@ -40,6 +40,18 @@
 > L9: **Lille** is a 130-million-parameter language model built from the ground up as a core component of a completely ope
 > L143: python train.py
 
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "Nikityyy/lille 星数(近 2 点)"
+    x-axis ["2026-12-27", "2026-12-28"]
+    y-axis "stars" 78 --> 80
+    line [79, 79]
+```
+
+2026-12-27 79 → 2026-12-28 79（+0）
+
 
 ---
 *卡片 v1 · prompt 1.4 · 生成 2026-12-26 · 置信度 high · 依据 README sha `ec731ba7f9a3` · [字段定义](../../DATASET.md)*

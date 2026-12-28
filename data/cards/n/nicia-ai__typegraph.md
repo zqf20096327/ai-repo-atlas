@@ -2,9 +2,9 @@
 
 ⭐ 108 · TypeScript · MIT · 推送 2026-12-27 · [GitHub](https://github.com/nicia-ai/typegraph) · [官网](https://typegraph.dev) · 组织维护
 
-**嵌入 SQLite/PostgreSQL 的 TypeScript 知识图谱库，供 Agent 记忆与 RAG 建模**
+**嵌入 SQLite/PostgreSQL 的 TypeScript 知识图谱库**
 
-TypeScript 嵌入式属性图谱库：在现有 SQLite 或 PostgreSQL 数据库上以 Zod 定义节点与边，通过流式 TypeScript API 进行编译期类型安全的遍历查询，支持 subClassOf/implies/inverseOf/disjointWith 等本体原语、向量与全文混合检索（pgvector、sqlite-vec、libSQL/Turso）、双时态历史读取，以及从 agent 提出的 JSON 在运行时演化 schema。明确不面向分布式图处理与十亿级图。面向需要图语义但不引入独立图服务的开发者，以 npm 包分发，MIT 许可。
+TypeGraph 是一个 TypeScript 优先的内嵌知识图谱库，在既有 SQLite 或 PostgreSQL 数据库上提供属性图建模与本体支持：用 Zod 定义节点和边，通过类型安全的 fluent API 查询，支持子类/逆关系/互斥等本体语义、递归遍历、pgvector/sqlite-vec/libSQL 向量与全文混合检索，以及双时态历史读取。面向需要图语义但不想引入独立图服务的团队，适用于知识图谱、RAG 上下文建模和可审计的 agent 记忆。作者声明不面向分布式图处理与十亿级规模图。
 
 ## 筛选速览
 
@@ -20,24 +20,25 @@ TypeScript 嵌入式属性图谱库：在现有 SQLite 或 PostgreSQL 数据库�
 
 ## 能力要点
 
-- 图数据留在现有 SQL 数据库，无需独立图服务，SQLite 可平滑迁移 PostgreSQL
-- subClassOf/implies/inverseOf/disjointWith 本体建模原语
-- pgvector / sqlite-vec / libSQL 原生向量的混合检索
-- 双时态（valid-time/recorded-time）历史读取与运行时 schema 演化
+- 在既有 SQL 数据库内建模属性图，无需独立图服务
+- Zod 定义节点/边，编译期类型安全查询与递归遍历
+- pgvector、sqlite-vec、libSQL/Turso 向量与全文混合检索
+- 双时态（valid-time/recorded-time）历史读取，运行时由 agent 提议的 JSON 扩展 schema
 
 ## 适用场景
 
-- 为 LLM 应用构建知识图谱与 RAG 上下文建模
-- 构建可审计的 Agent 记忆与决策回放
-- 在权限/身份等关系密集领域获得图语义而不增加基础设施
+- 为 RAG 系统建模知识图谱上下文
+- 记录可审计的 agent 记忆与决策回放
+- 在关系数据库中建模身份/权限等重关系领域
+- 从 SQLite 起步后平滑迁移到 PostgreSQL
 
 ## 场景标签
 
-`知识图谱` `Agent 记忆` `RAG` · 领域:Agent 开发
+`知识图谱` `RAG` `Agent 记忆` · 领域:Agent 开发
 
 ## 证据(README 行号)
 
-> L36: - Knowledge graphs and RAG context modeling
+> L9: TypeScript-first embedded knowledge graph library.
 > L37: - Auditable agent memory, decision replay, and bitemporal forensics
 
 ## 星数曲线
@@ -45,13 +46,13 @@ TypeScript 嵌入式属性图谱库：在现有 SQLite 或 PostgreSQL 数据库�
 ```mermaid
 xychart-beta
     title "nicia-ai/typegraph 星数(近 10 点)"
-    x-axis ["2026-11-28", "2026-12-02", "2026-12-03", "2026-12-05", "2026-12-06", "2026-12-19", "2026-12-22", "2026-12-24", "2026-12-25", "2026-12-27"]
+    x-axis ["2026-11-29", "2026-12-02", "2026-12-03", "2026-12-05", "2026-12-06", "2026-12-19", "2026-12-22", "2026-12-24", "2026-12-25", "2026-12-28"]
     y-axis "stars" 94 --> 109
     line [95, 97, 98, 101, 102, 104, 105, 107, 108, 108]
 ```
 
-2026-11-28 95 → 2026-12-27 108（+13）
+2026-11-29 95 → 2026-12-28 108（+13）
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-11-17 · 置信度 high · 依据 README sha `716fad99a7fb` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-28 · 置信度 high · 依据 README sha `ae079052dc48` · [字段定义](../../DATASET.md)*

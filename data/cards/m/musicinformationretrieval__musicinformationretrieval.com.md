@@ -45,12 +45,12 @@ musicinformationretrieval.com 的源码仓库，收录 Jupyter 教学笔记本�
 ```mermaid
 xychart-beta
     title "musicinformationretrieval/musicinformationretrieval.com 星数(近 5 点)"
-    x-axis ["2026-11-28", "2026-12-03", "2026-12-09", "2026-12-10", "2026-12-27"]
+    x-axis ["2026-11-29", "2026-12-03", "2026-12-09", "2026-12-10", "2026-12-28"]
     y-axis "stars" 1309 --> 1314
     line [1310, 1311, 1312, 1313, 1313]
 ```
 
-2026-11-28 1,310 → 2026-12-27 1,313（+3）
+2026-11-29 1,310 → 2026-12-28 1,313（+3）
 
 
 ---

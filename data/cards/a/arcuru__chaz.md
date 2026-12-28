@@ -2,9 +2,9 @@
 
 ⭐ 69 · Rust · AGPL-3.0 · 推送 2026-12-27 · [GitHub](https://github.com/arcuru/chaz) · [官网](https://chaz.is) · 个人维护
 
-**基于 Eidetica 的实验性 AI Agent 编排器**
+**实验性 AI Agent 编排器：终端/脚本/Matrix/Discord 中运行代理**
 
-Chaz 是构建在 Eidetica 之上的实验性 AI agent 编排器，可从本地终端、脚本或 Matrix/Discord 会话运行同一个 agent；agent 能使用工具、执行定时任务并参与持久化、可共享的会话。本地 YAML 配置指定 Eidetica 连接、执行角色与模型后端，agent 配置存于 Agent DB；启动时不会自动创建 Eidetica store 或登录。README 声明处于实验阶段，API、配置与磁盘状态可能变更。开发流程基于 nix 与 just。
+基于 Eidetica 构建的实验性 AI agent 编排器，可从本地终端（TUI）、脚本或 Matrix/Discord 对话运行同一个 agent，支持工具调用、定时任务与持久可共享会话。配置经由本地 YAML 指定 Eidetica 连接、执行角色与模型后端，agent 配置存放在 Agent DB；聊天桥接（chaz-matrix/chaz-discord）需与执行器分开运行。README 明确声明处于实验阶段，API、配置与磁盘状态可能变更。开发流程使用 Nix 与 Cargo 测试，文档以 mdBook 构建。
 
 ## 筛选速览
 
@@ -20,20 +20,20 @@ Chaz 是构建在 Eidetica 之上的实验性 AI agent 编排器，可从本地�
 
 ## 能力要点
 
-- 同一 agent 支持终端、脚本与 Matrix/Discord 聊天入口
-- 支持工具调用、定时任务与持久化可共享会话
-- 本地 YAML 统一配置 Eidetica 连接、执行角色与模型后端
-- 提供 TUI 会话中心与单条 prompt 命令行模式
+- 同一 agent 可在 TUI、单次 prompt、Matrix/Discord 多种入口运行
+- 支持工具调用、定时任务与持久可共享会话
+- 配置分离：执行器与聊天桥接独立运行，凭据不入执行器配置
+- Nix 开发环境与 Cargo 测试、LCOV 覆盖率工作流
 
 ## 适用场景
 
-- 在终端 TUI 中管理多个 agent 会话
-- 将 agent 接入 Matrix 或 Discord 群聊
-- 让 agent 运行定时任务并调用工具
+- 在本地终端通过对话运行带工具的 agent
+- 把 agent 接入 Matrix/Discord 频道参与对话
+- 为 agent 配置定时任务并与他人共享会话
 
 ## 场景标签
 
-`聊天机器人` `Agent 框架` `AI 助手` · 领域:Agent 开发
+`聊天机器人` `Agent 框架` · 领域:Agent 开发
 
 ## 证据(README 行号)
 
@@ -45,13 +45,13 @@ Chaz 是构建在 Eidetica 之上的实验性 AI agent 编排器，可从本地�
 ```mermaid
 xychart-beta
     title "arcuru/chaz 星数(近 3 点)"
-    x-axis ["2026-11-28", "2026-12-09", "2026-12-27"]
+    x-axis ["2026-11-29", "2026-12-09", "2026-12-28"]
     y-axis "stars" 67 --> 70
     line [68, 69, 69]
 ```
 
-2026-11-28 68 → 2026-12-27 69（+1）
+2026-11-29 68 → 2026-12-28 69（+1）
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-11-29 · 置信度 high · 依据 README sha `502d7d9ddb47` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-28 · 置信度 high · 依据 README sha `f88c37c43114` · [字段定义](../../DATASET.md)*

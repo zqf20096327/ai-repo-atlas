@@ -46,12 +46,12 @@ Microsoft Frontier Tour 2027 的 BRK330 分会场配套仓库，为讲授者与�
 ```mermaid
 xychart-beta
     title "microsoft/frontiertour27-BRK330-optimize-agents-with-microsoft-foundry-github-copilot 星数(近 3 点)"
-    x-axis ["2026-12-12", "2026-12-24", "2026-12-27"]
+    x-axis ["2026-12-12", "2026-12-24", "2026-12-28"]
     y-axis "stars" 10 --> 13
     line [11, 12, 12]
 ```
 
-2026-12-12 11 → 2026-12-27 12（+1）
+2026-12-12 11 → 2026-12-28 12（+1）
 
 
 ---

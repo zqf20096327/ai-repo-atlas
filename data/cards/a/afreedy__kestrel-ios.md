@@ -40,6 +40,18 @@ Kestrel 是一个 iOS/iPadOS 应用，用户以语音下达指令，应用截取
 > L5:  Say what you want. Kestrel taps, swipes, types and switches apps on your iPhone or iPad, using the AI you already p
 > L19: - **Uses the AI you have.** Claude Code, Codex or Antigravity on your Mac, a ChatGPT plan, an API key, or your own 
 
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "afreedy/kestrel-ios 星数(近 2 点)"
+    x-axis ["2026-12-27", "2026-12-28"]
+    y-axis "stars" 2 --> 5
+    line [3, 4]
+```
+
+2026-12-27 3 → 2026-12-28 4（+1）
+
 
 ---
 *卡片 v1 · prompt 1.4 · 生成 2026-12-26 · 置信度 high · 依据 README sha `ef4230390352` · [字段定义](../../DATASET.md)*

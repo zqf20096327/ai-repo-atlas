@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "PerryLink/dsh-data-quality 星数(近 2 点)"
-    x-axis ["2026-11-28", "2026-12-27"]
-    y-axis "stars" 55 --> 57
-    line [56, 56]
+    x-axis ["2026-11-29", "2026-12-28"]
+    y-axis "stars" 55 --> 58
+    line [56, 57]
 ```
 
-2026-11-28 56 → 2026-12-27 56（+0）
+2026-11-29 56 → 2026-12-28 57（+1）
 
 
 ---

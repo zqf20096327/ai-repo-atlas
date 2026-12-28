@@ -44,13 +44,13 @@
 
 ```mermaid
 xychart-beta
-    title "realkalash/fluent_gpt_app 星数(近 3 点)"
-    x-axis ["2026-11-28", "2026-11-29", "2026-12-27"]
-    y-axis "stars" 27 --> 30
-    line [29, 28, 28]
+    title "realkalash/fluent_gpt_app 星数(近 2 点)"
+    x-axis ["2026-11-29", "2026-12-28"]
+    y-axis "stars" 27 --> 29
+    line [28, 28]
 ```
 
-2026-11-28 29 → 2026-12-27 28（-1）
+2026-11-29 28 → 2026-12-28 28（+0）
 
 
 ---

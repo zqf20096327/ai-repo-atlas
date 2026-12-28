@@ -41,6 +41,18 @@
 > L5: Connect Claude to your TradingView Desktop charts. This MCP gives your AI assistant eyes and hands on your own chart
 > L68: This is not a trading bot. It is an interface layer that makes a trading application legible to an LLM agent, allow
 
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "bottradingnet/tradingview-mcp 星数(近 2 点)"
+    x-axis ["2026-12-27", "2026-12-28"]
+    y-axis "stars" 9 --> 11
+    line [10, 10]
+```
+
+2026-12-27 10 → 2026-12-28 10（+0）
+
 
 ---
 *卡片 v1 · prompt 1.4 · 生成 2026-12-26 · 置信度 high · 依据 README sha `70e11835ff40` · [字段定义](../../DATASET.md)*

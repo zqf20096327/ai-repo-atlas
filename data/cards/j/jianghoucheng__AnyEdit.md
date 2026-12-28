@@ -44,13 +44,13 @@ ICML 2025 论文 AnyEdit 的配套代码：将长篇知识拆分为顺序片段�
 
 ```mermaid
 xychart-beta
-    title "jianghoucheng/AnyEdit 星数(近 2 点)"
-    x-axis ["2026-10-18", "2026-12-27"]
+    title "jianghoucheng/AnyEdit 星数(近 3 点)"
+    x-axis ["2026-10-18", "2026-12-27", "2026-12-28"]
     y-axis "stars" 48 --> 51
-    line [49, 50]
+    line [49, 50, 50]
 ```
 
-2026-10-18 49 → 2026-12-27 50（+1）
+2026-10-18 49 → 2026-12-28 50（+1）
 
 
 ---

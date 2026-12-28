@@ -46,12 +46,12 @@ Pen 是一个 block-native 富文本编辑器 SDK，运行时 headless，文档�
 ```mermaid
 xychart-beta
     title "input-systems/pen 星数(近 2 点)"
-    x-axis ["2026-11-28", "2026-12-27"]
+    x-axis ["2026-11-29", "2026-12-28"]
     y-axis "stars" 51 --> 53
     line [52, 52]
 ```
 
-2026-11-28 52 → 2026-12-27 52（+0）
+2026-11-29 52 → 2026-12-28 52（+0）
 
 
 ---

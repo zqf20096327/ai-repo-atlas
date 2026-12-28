@@ -46,12 +46,12 @@ WombatKV 将 LLM 推理的 KV cache 以内容寻址块形式存入 S3 兼容对�
 ```mermaid
 xychart-beta
     title "Venkat2811/wombatkv 星数(近 2 点)"
-    x-axis ["2026-11-28", "2026-12-27"]
-    y-axis "stars" 19 --> 21
-    line [20, 20]
+    x-axis ["2026-11-29", "2026-12-28"]
+    y-axis "stars" 19 --> 22
+    line [20, 21]
 ```
 
-2026-11-28 20 → 2026-12-27 20（+0）
+2026-11-29 20 → 2026-12-28 21（+1）
 
 
 ---

@@ -47,12 +47,12 @@ Alcove 是一个 Rust 编写的本地 HTTP API 服务器（兼容 MCP），让 A
 ```mermaid
 xychart-beta
     title "epicsagas/alcove 星数(近 2 点)"
-    x-axis ["2026-11-28", "2026-12-27"]
+    x-axis ["2026-11-29", "2026-12-28"]
     y-axis "stars" 17 --> 19
     line [18, 18]
 ```
 
-2026-11-28 18 → 2026-12-27 18（+0）
+2026-11-29 18 → 2026-12-28 18（+0）
 
 
 ---

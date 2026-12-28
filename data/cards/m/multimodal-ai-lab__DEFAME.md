@@ -44,13 +44,13 @@
 
 ```mermaid
 xychart-beta
-    title "multimodal-ai-lab/DEFAME 星数(近 2 点)"
-    x-axis ["2026-11-28", "2026-12-27"]
+    title "multimodal-ai-lab/DEFAME 星数(近 3 点)"
+    x-axis ["2026-11-29", "2026-12-27", "2026-12-28"]
     y-axis "stars" 63 --> 66
-    line [64, 65]
+    line [64, 65, 65]
 ```
 
-2026-11-28 64 → 2026-12-27 65（+1）
+2026-11-29 64 → 2026-12-28 65（+1）
 
 
 ---

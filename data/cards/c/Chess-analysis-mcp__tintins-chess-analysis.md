@@ -2,15 +2,15 @@
 
 ⭐ 72 · Python · MIT · 推送 2026-12-27 · [GitHub](https://github.com/Chess-analysis-mcp/tintins-chess-analysis) · [官网](https://chess-analysis-mcp.github.io/tintins-chess-analysis/) · 个人维护
 
-**面向棋手的 Stockfish+LLM 复盘教练：MCP 服务与网页棋盘**
+**面向棋手：用 Stockfish+LLM 以通俗语言复盘讲解对局错误**
 
-一个国际象棋复盘工具，提供两种运行形态：作为 MCP 服务器接入 Claude Code 终端，以及一个交互式网页棋盘，两者共享同一引擎进程与分析会话。核心机制：本地 Stockfish 引擎池做整局复盘，按 Lichess 式胜率跌幅标注失误，输出失误清单、胜率曲线、多 PV 最佳着法箭头与互动棋盘；可选的 AI 教练在提供引擎事实的前提下用自然语言解释局面。支持 Lichess/Chess.com 按用户名同步棋局与任意 PGN 导入，附带 Glicko-2 评分的战术谜题训练，可将本人过往失误转为练习题。棋盘部分离线可用，AI 教练默认走 Claude Code，也可换其他模型。安装上提供 macOS 应用包与 Windows/Linux 双击启动器，自动经 uv 安装 Python 与 Stockfish。
+以 MCP 服务器与交互式网页棋盘两种形态运行的国际象棋复盘工具：本地 Stockfish 引擎完成整局审查，按 win%-drop 阈值列出错误、生成准确率报告与胜率曲线，并提供多 PV 箭头、威胁提示与自由探索棋盘。可选 AI 教练以引擎事实为上下文回答提问、讲解战术主题，默认经 Claude Code 接入，也可换用其他模型。可从 Lichess/Chess.com 按用户名拉取对局或粘贴 PGN。附带带 Glicko-2 评分的战术题训练器，并能把个人过往失误转成练习题。
 
 ## 筛选速览
 
 | 维度 | 判定 | 备注 |
 |---|---|---|
-| AI 角色 | `ai-enhanced` | 去掉 AI 部分产品仍成立 |
+| AI 角色 | `ai-native` | 本体是模型或模型工具 |
 | 许可风险 | `permissive` | MIT |
 | 部署形态 | `desktop` | 安装包/桌面程序 |
 | 模型依赖 | local-ok | 支持本地模型 |
@@ -20,17 +20,17 @@
 
 ## 能力要点
 
-- MCP 服务器与网页棋盘共享同一 Stockfish 引擎池与分析会话
-- 整局复盘输出失误分级、胜率图、多 PV 最佳着法与威胁提示
-- AI 教练可选：默认经 Claude Code，可换 ChatGPT via Codex 或自接模型
-- 内置 Glicko-2 评分谜题训练与个人失误转化练习
+- Stockfish 引擎审查 + 本地走法解释，AI 教练基于引擎事实作答以减少臆测
+- MCP 服务器与网页棋盘共享同一引擎进程，分析结果一致
+- 可从 Lichess/Chess.com 按用户名同步对局，支持任意 PGN
+- 战术题训练器：Glicko-2 评分、Storm 限时、个人失误转题
 
 ## 适用场景
 
-- 把棋局导入后逐个分析自己的失误与更佳着法
-- 在 Claude Code 里用对话方式分析 PGN 棋局
-- 绑定 Lichess/Chess.com 账号自动同步并后台复盘新棋局
-- 训练战术谜题并让 AI 解释每个解法背后的模式
+- 复盘自己在 Lichess/Chess.com 或 PGN 对局中的失误
+- 在 Claude Code 终端里用自然语言询问某步棋为何是错误
+- 做战术题训练并由 AI 讲解每题背后的战术模式
+- 查看一段时间内的对局统计与常见失误主题
 
 ## 场景标签
 
@@ -38,22 +38,22 @@
 
 ## 证据(README 行号)
 
+> L9: real **Stockfish** lines instead of guessed. Under the hood it reviews your game with the engine and
 > L26: > **AI coaching is optional.** The board, move notes, reports and personal puzzles work
 > L67: One Python process holds one Stockfish engine pool and one in-memory review session. The MCP server
-> L73: Stockfish and the rule-based notes run locally. Chat and AI summaries use the selected provider.
 
 ## 星数曲线
 
 ```mermaid
 xychart-beta
     title "Chess-analysis-mcp/tintins-chess-analysis 星数(近 9 点)"
-    x-axis ["2026-11-28", "2026-12-03", "2026-12-05", "2026-12-10", "2026-12-13", "2026-12-16", "2026-12-21", "2026-12-25", "2026-12-27"]
-    y-axis "stars" 59 --> 70
-    line [60, 61, 63, 64, 65, 66, 68, 69, 69]
+    x-axis ["2026-11-29", "2026-12-03", "2026-12-05", "2026-12-10", "2026-12-13", "2026-12-16", "2026-12-21", "2026-12-25", "2026-12-28"]
+    y-axis "stars" 59 --> 73
+    line [60, 61, 63, 64, 65, 66, 68, 69, 72]
 ```
 
-2026-11-28 60 → 2026-12-27 69（+9）
+2026-11-29 60 → 2026-12-28 72（+12）
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-27 · 置信度 mid · 依据 README sha `9e789c4fa157` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-28 · 置信度 mid · 依据 README sha `0b698bb494da` · [字段定义](../../DATASET.md)*

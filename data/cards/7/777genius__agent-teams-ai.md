@@ -2,9 +2,9 @@
 
 ⭐ 2,711 · TypeScript · AGPL-3.0 · 推送 2026-12-27 · [GitHub](https://github.com/777genius/agent-teams-ai) · [官网](https://agentteams.live) · 组织维护
 
-**把 AI 编码 agent 组织成团队协作的多 agent 桌面工作区**
+**把 AI agent 组织成团队协作的桌面编排工作台**
 
-开源桌面应用（Electron），用于组建和管理跨多运行时的 AI agent 团队：以团队/角色/通信规则为单位编排最多 30 个 agent，支持跨团队委托、任务看板、执行日志、群聊、审批流、定时调度与 token 用量/预算分析。通过自动检测本机 Claude Code/Codex/OpenCode 运行时或从 UI 连接 Cursor、GitHub Copilot 等服务接入模型；支持本地/自托管 OpenAI 兼容端点。提供 macOS/Windows/Linux 安装包，本地优先存储数据；成本数字为估算值。
+Electron 桌面应用（macOS/Windows/Linux），用于创建并运行 AI agent 团队：每个团队最多 30 个成员，可指定 lead、角色、模型与运行时；支持跨团队消息传递与任务交接、Kanban 看板、执行日志、token 用量与预算分析、定时调度（含 cron）与逐项工具审批。运行时自动检测本机已装的 Claude Code、Codex、OpenCode，也可在 UI 内连接其他编码服务；无自建云后端，数据由本地应用管理。安装包从 GitHub Releases 下载，无额外前置依赖。
 
 ## 筛选速览
 
@@ -20,38 +20,40 @@
 
 ## 能力要点
 
-- 每 agent 独立选择运行时与模型，可混合 Claude Code/Codex/OpenCode/Cursor 等
-- 跨团队通信、handoff 与实时 agent 关系图
-- 按团队/项目/模型维度的 token 用量与预算告警（80%/100% 阈值）
-- 本地/自托管模型：Ollama、LM Studio、llama.cpp 等 OpenAI 兼容端点
+- 单团队最多 30 个 agent，支持角色分配、模型/运行时逐员选择与跨团队协调
+- 自动检测 Claude Code、Codex、OpenCode 运行时，并可连接 Cursor、GitHub Copilot、Kimi 等服务
+- token 用量、成本估算与按团队/项目/全局的预算告警
+- 本地优先：团队、任务与项目数据由桌面应用本地管理
 
 ## 适用场景
 
-- 让工程与 QA 两个 agent 团队协作完成一个开发任务并由 lead 汇报结果
-- 统一查看多个 AI 编码订阅账号的用量、成本与预算
-- 用定时调度让 agent 团队周期性执行任务
+- 把编码任务拆给多个 agent 团队并由 lead 汇总结果
+- 用 Kanban 与执行日志跟踪各 agent 的任务进展
+- 按模型/团队统计 token 消耗并设置预算告警
+- 用 cron 定时调度单个 agent 或整个团队执行任务
 
 ## 场景标签
 
-`多智能体` `编码 Agent` · 领域:Agent 开发
+ · 领域:开发者工具/Agent 编排
 
 ## 证据(README 行号)
 
-> L123: Agent Teams AI is a free, open-source workspace for building and running AI teams across Codex, Claude Code, OpenC
-> L141: - **Multi-provider orchestration** — choose a runtime and model for each teammate. Auto-detect installed Claude Co
+> L16:  Free, open-source desktop app for macOS, Windows and Linux. For coding and broader project work. 300+ models · 200
+> L133: Agent Teams AI is a free, open-source workspace for building and running AI teams across Codex, Claude Code, OpenC
+> L151: - **Multi-provider orchestration** — choose a runtime and model for each teammate. Auto-detect installed Claude Co
 
 ## 星数曲线
 
 ```mermaid
 xychart-beta
     title "777genius/agent-teams-ai 星数(近 25 点)"
-    x-axis ["2026-11-28", "2026-11-29", "2026-11-30", "2026-12-02", "2026-12-03", "2026-12-04", "2026-12-05", "2026-12-06", "2026-12-07", "2026-12-09", "2026-12-10", "2026-12-12", "2026-12-13", "2026-12-14", "2026-12-15", "2026-12-16", "2026-12-17", "2026-12-18", "2026-12-19", "2026-12-20", "2026-12-22", "2026-12-24", "2026-12-25", "2026-12-26", "2026-12-27"]
-    y-axis "stars" 2563 --> 2704
-    line [2574, 2581, 2583, 2592, 2598, 2608, 2614, 2615, 2616, 2620, 2624, 2631, 2637, 2644, 2655, 2661, 2664, 2669, 2671, 2675, 2680, 2681, 2686, 2688, 2693]
+    x-axis ["2026-11-29", "2026-11-30", "2026-12-02", "2026-12-03", "2026-12-04", "2026-12-05", "2026-12-06", "2026-12-07", "2026-12-09", "2026-12-10", "2026-12-12", "2026-12-13", "2026-12-14", "2026-12-15", "2026-12-16", "2026-12-17", "2026-12-18", "2026-12-19", "2026-12-20", "2026-12-22", "2026-12-24", "2026-12-25", "2026-12-26", "2026-12-27", "2026-12-28"]
+    y-axis "stars" 2568 --> 2724
+    line [2581, 2583, 2592, 2598, 2608, 2614, 2615, 2616, 2620, 2624, 2631, 2637, 2644, 2655, 2661, 2664, 2669, 2671, 2675, 2680, 2681, 2686, 2688, 2693, 2711]
 ```
 
-2026-11-28 2,574 → 2026-12-27 2,693（+119）
+2026-11-29 2,581 → 2026-12-28 2,711（+130）
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-22 · 置信度 mid · 依据 README sha `a5237f387052` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-28 · 置信度 mid · 依据 README sha `9b2798d3a323` · [字段定义](../../DATASET.md)*

@@ -42,6 +42,18 @@
 > L5: V-Frames is a local-first, open-source AI video editing application built with Rust, Next.js, and MCP. It connects A
 > L117: - The AI's edits wait until a person approves its plan, and only a person can export.
 
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "rushigulumkar/v-frames 星数(近 2 点)"
+    x-axis ["2026-12-27", "2026-12-28"]
+    y-axis "stars" 5 --> 8
+    line [6, 7]
+```
+
+2026-12-27 6 → 2026-12-28 7（+1）
+
 
 ---
 *卡片 v1 · prompt 1.4 · 生成 2026-12-26 · 置信度 mid · 依据 README sha `6dd353ee553f` · [字段定义](../../DATASET.md)*

@@ -44,13 +44,13 @@
 
 ```mermaid
 xychart-beta
-    title "ananasDDA/pocket-ai-lab 星数(近 3 点)"
-    x-axis ["2026-11-28", "2026-11-29", "2026-12-27"]
-    y-axis "stars" 14 --> 17
-    line [15, 16, 16]
+    title "ananasDDA/pocket-ai-lab 星数(近 2 点)"
+    x-axis ["2026-11-29", "2026-12-28"]
+    y-axis "stars" 15 --> 17
+    line [16, 16]
 ```
 
-2026-11-28 15 → 2026-12-27 16（+1）
+2026-11-29 16 → 2026-12-28 16（+0）
 
 
 ---

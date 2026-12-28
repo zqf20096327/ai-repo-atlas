@@ -44,13 +44,13 @@
 
 ```mermaid
 xychart-beta
-    title "gutrfgtd-cyber/coregold-usdt-vcc-december-2026-ai-roundup-all-in-one-virtual-card-stack-guide 星数(近 8 点)"
-    x-axis ["2026-12-16", "2026-12-17", "2026-12-18", "2026-12-19", "2026-12-22", "2026-12-23", "2026-12-24", "2026-12-27"]
+    title "gutrfgtd-cyber/coregold-usdt-vcc-december-2026-ai-roundup-all-in-one-virtual-card-stack-guide 星数(近 9 点)"
+    x-axis ["2026-12-16", "2026-12-17", "2026-12-18", "2026-12-19", "2026-12-22", "2026-12-23", "2026-12-24", "2026-12-27", "2026-12-28"]
     y-axis "stars" 0 --> 78
-    line [3, 6, 33, 40, 49, 55, 71, 72]
+    line [3, 6, 33, 40, 49, 55, 71, 72, 72]
 ```
 
-2026-12-16 3 → 2026-12-27 72（+69）
+2026-12-16 3 → 2026-12-28 72（+69）
 
 
 ---

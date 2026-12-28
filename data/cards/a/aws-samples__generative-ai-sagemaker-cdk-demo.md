@@ -46,12 +46,12 @@ AWS 官方示例仓库：以 AWS CDK 基础设施即代码方式，在 SageMaker
 ```mermaid
 xychart-beta
     title "aws-samples/generative-ai-sagemaker-cdk-demo 星数(近 2 点)"
-    x-axis ["2026-11-28", "2026-12-27"]
+    x-axis ["2026-11-29", "2026-12-28"]
     y-axis "stars" 73 --> 75
     line [74, 74]
 ```
 
-2026-11-28 74 → 2026-12-27 74（+0）
+2026-11-29 74 → 2026-12-28 74（+0）
 
 
 ---

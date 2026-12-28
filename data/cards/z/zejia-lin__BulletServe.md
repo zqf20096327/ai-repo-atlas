@@ -46,12 +46,12 @@ BulletServe（Bullet）是面向 LLM serving 的系统，通过单设备内 pref
 ```mermaid
 xychart-beta
     title "zejia-lin/BulletServe 星数(近 3 点)"
-    x-axis ["2026-11-28", "2026-12-14", "2026-12-27"]
+    x-axis ["2026-11-29", "2026-12-14", "2026-12-28"]
     y-axis "stars" 56 --> 59
     line [57, 58, 58]
 ```
 
-2026-11-28 57 → 2026-12-27 58（+1）
+2026-11-29 57 → 2026-12-28 58（+1）
 
 
 ---

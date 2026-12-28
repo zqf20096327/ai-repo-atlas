@@ -44,12 +44,12 @@ Hugging Face 官方的模型服务工具包：将 Transformers、Sentence Transf
 ```mermaid
 xychart-beta
     title "huggingface/huggingface-inference-toolkit 星数(近 3 点)"
-    x-axis ["2026-11-28", "2026-12-02", "2026-12-27"]
+    x-axis ["2026-11-29", "2026-12-02", "2026-12-28"]
     y-axis "stars" 98 --> 101
     line [99, 100, 100]
 ```
 
-2026-11-28 99 → 2026-12-27 100（+1）
+2026-11-29 99 → 2026-12-28 100（+1）
 
 
 ---

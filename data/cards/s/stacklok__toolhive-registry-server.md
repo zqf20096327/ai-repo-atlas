@@ -44,13 +44,13 @@
 
 ```mermaid
 xychart-beta
-    title "stacklok/toolhive-registry-server 星数(近 4 点)"
-    x-axis ["2026-11-28", "2026-11-29", "2026-12-05", "2026-12-27"]
+    title "stacklok/toolhive-registry-server 星数(近 3 点)"
+    x-axis ["2026-11-29", "2026-12-05", "2026-12-28"]
     y-axis "stars" 30 --> 33
-    line [31, 32, 31, 31]
+    line [32, 31, 31]
 ```
 
-2026-11-28 31 → 2026-12-27 31（+0）
+2026-11-29 32 → 2026-12-28 31（-1）
 
 
 ---

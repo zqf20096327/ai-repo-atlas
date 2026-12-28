@@ -2,9 +2,9 @@
 
 ⭐ 156 · TypeScript · NOASSERTION · 推送 2026-12-27 · [GitHub](https://github.com/subev/libratory) · [官网](https://libratory.dev) · 个人维护
 
-**本机运行的书籍实验室：自有 PDF 转 M4B 有声书与双语版**
+**在电脑或 iPhone 上把 PDF/EPUB 转成有声书并跟读**
 
-一个本地优先的书库应用，把用户自有的 PDF（或 DRM-free EPUB）整理成带章节标记的 M4B 有声书、页面上高亮跟读的书，以及逐句对照的双语版本。章节检测先用规则再可选 AI 模型；OCR 提供 Tesseract/Surya 与可选云视觉模型；TTS 本地引擎（如 Kokoro）在 GPU/CPU 上运行，翻译、改写、清理、摘要与问答可接 Ollama 或 LM Studio，云 API 为自愿开启。提供带引用来源的库内问答助手、MCP 服务器与 JSON API，另有 Hacker News 转播客脚本。许可为 PolyForm Noncommercial 1.0.0。
+桌面与服务器工具库：将 PDF、EPUB 及扫描页转成带章节标记的 M4B 有声书、带旁白高亮的跟读书或双语对照版。核心机制包括章节检测（规则优先、可选 AI、Tesseract/Surya/云视觉 OCR）、逐章编辑与重 narration、AI 翻译/改写变体（原文本保留）、BGE-M3 本地混合检索的书籍问答助手，以及 JSON API 与 MCP 服务器供 agent 驱动。默认离线运行，可自动探测 Ollama 与 LM Studio，或配置 API key 使用云服务；桌面许可为 PolyForm Noncommercial。
 
 ## 筛选速览
 
@@ -14,46 +14,46 @@
 | 许可风险 | `none` | NOASSERTION |
 | 部署形态 | `self-host` | docker 或自建部署 |
 | 模型依赖 | local-ok | 支持本地模型 |
-| 硬件要求 | `cpu-ok` | |
+| 硬件要求 | — | 无带数字的原话,不猜 |
 | 安装摩擦 | `low` | 无编译、无系统依赖或容器化 |
 | 成熟度 | — | 结构信号不足 |
 
 ## 能力要点
 
-- PDF 转带章节标记的 M4B 有声书与逐句高亮跟读书
-- 翻译/改写/摘要等 AI 功能默认走本地（Ollama/LM Studio 自动发现），云 API 自愿开启
-- 带可点击引用来源的库内语义+全文混合搜索助手（BGE-M3）
-- MCP 服务器与 JSON API，代理或脚本可端到端生成有声书
+- PDF→M4B 有声书，自动章节检测与逐章控制
+- 本地 BGE-M3 全文+语义检索，带可点击引用的书籍问答助手
+- 支持 MCP 服务器与 JSON API，agent 可端到端生成有声书
+- 双语跟读：句子配对、词级链接与交替播放
 
 ## 适用场景
 
-- 把自己手里的 PDF 书做成可在播放器里显示章节的有声书
-- 做双语文本并配双语音频用于语言学习跟读
-- 在本地对整库书籍做带出处的问答与笔记
-- 通过 MCP 让编码代理把 PDF 路径直接变成有声书
+- 把论文或书籍转成离线有声书在 iPhone 上听读
+- 对扫描版或外文书做 OCR、翻译并双语对照朗读
+- 用 AI 助手在个人书库中检索并回答问题
+- 通过脚本或 MCP agent 批量把 PDF 转成音频
 
 ## 场景标签
 
-`语音合成` `RAG` `OCR` `文档解析` · 领域:内容生成
+`语音合成` `OCR` `文档问答` `文档解析` · 领域:内容生成
 
 ## 证据(README 行号)
 
-> L4:  Turn the PDFs you already own into chapter-marked audiobooks — on your own machine, offline-first.
-> L15: Take a book apart, clean up the OCR, translate or rewrite a chapter, pick a voice, and put it back together as an M
-> L28: - **Assistant** — a panel beside every page that searches the *content* of every book with citations you can click 
+> L35: This repository contains the desktop and server tools. Clean up scanned text, translate or rewrite a chapter, and p
+> L39: **Offline by default.** Once the models are downloaded, you can keep your books and audio on your own machine. Loca
+> L54: - **JSON API and MCP** — plain endpoints so scripts can create books straight to audio, and an MCP server so an AI 
 
 ## 星数曲线
 
 ```mermaid
 xychart-beta
     title "subev/libratory 星数(近 10 点)"
-    x-axis ["2026-11-28", "2026-12-02", "2026-12-07", "2026-12-10", "2026-12-14", "2026-12-19", "2026-12-22", "2026-12-23", "2026-12-24", "2026-12-27"]
+    x-axis ["2026-11-29", "2026-12-02", "2026-12-07", "2026-12-10", "2026-12-14", "2026-12-19", "2026-12-22", "2026-12-23", "2026-12-24", "2026-12-28"]
     y-axis "stars" 147 --> 157
     line [148, 149, 150, 151, 152, 153, 154, 155, 156, 156]
 ```
 
-2026-11-28 148 → 2026-12-27 156（+8）
+2026-11-29 148 → 2026-12-28 156（+8）
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-27 · 置信度 mid · 依据 README sha `bdec6d73ed63` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-28 · 置信度 high · 依据 README sha `284f58fde810` · [字段定义](../../DATASET.md)*

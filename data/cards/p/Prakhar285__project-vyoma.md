@@ -40,6 +40,18 @@
 > L11: **Project Vyoma** unifies live global seismic streams, point meteorological forecasts, active satellite thermal hot
 > L17: - **III. Risk Observatory (ML Inference & What-If Simulator):** Real-time risk scoring driven by Tab I live telemet
 
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "Prakhar285/project-vyoma 星数(近 2 点)"
+    x-axis ["2026-12-27", "2026-12-28"]
+    y-axis "stars" 2 --> 4
+    line [3, 3]
+```
+
+2026-12-27 3 → 2026-12-28 3（+0）
+
 
 ---
 *卡片 v1 · prompt 1.4 · 生成 2026-12-26 · 置信度 high · 依据 README sha `e744b4f66a64` · [字段定义](../../DATASET.md)*

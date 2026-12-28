@@ -2,9 +2,9 @@
 
 ⭐ 99 · Dart · MIT · 推送 2026-12-27 · [GitHub](https://github.com/leehack/llamadart) · [官网](https://llamadart.leehack.com) · 个人维护
 
-**给 Flutter/Dart 开发者在端侧运行 LLM 的统一 API 库**
+**Flutter/Dart 开发者在设备端本地运行 GGUF 与 LiteRT-LM 模型**
 
-llamadart 是 Dart/Flutter 包，通过一个 API 在 Android、iOS、macOS、Linux、Windows 与 Web 上运行 GGUF 模型（llama.cpp 后端）与 .litertlm 包（LiteRT-LM 后端）。提示词留在设备本地，无推理服务器与 API key，原生平台模型下载后无需联网。功能覆盖流式生成、多轮会话、结构化输出、工具调用、多模态输入、嵌入与重排、语音转写/合成、图像生成（Preview）、LoRA 适配器等。Web 支持为实验性；构建钩子自动下载预编译原生运行时，无需 C++ 工具链。
+面向 Flutter 与 Dart 应用的设备端 LLM 推理库：通过统一 API 将 GGUF 模型路由到 llama.cpp，将 .litertlm 包路由到 LiteRT-LM，覆盖 Android、iOS、macOS、Linux、Windows 与 Web。提示词留在设备上，无推理服务器与 API key，原生平台模型下载后可离线运行。功能含流式生成、结构化输出、工具调用、多模态输入、语音转写、图像生成（预览）、嵌入与 LoRA。Web 支持为实验性，各平台能力随运行时与设备而定，不支持组合会抛出异常。
 
 ## 筛选速览
 
@@ -20,21 +20,21 @@ llamadart 是 Dart/Flutter 包，通过一个 API 在 Android、iOS、macOS、Li
 
 ## 能力要点
 
-- 一个 API 同时路由 GGUF（llama.cpp）与 .litertlm（LiteRT-LM）两类模型
-- 覆盖聊天、结构化输出、工具调用、嵌入/RAG、语音、图像生成等多种能力
-- 模型文件保存在设备本地，无推理服务器与 API key
-- engine.capabilities 查询能力，不支持组合抛 LlamaUnsupportedException
+- 单一 API 路由 GGUF→llama.cpp、.litertlm→LiteRT-LM，覆盖六大平台
+- 无推理服务器与 API key，提示词留在设备上，原生端模型缓存后可离线
+- 支持结构化输出、工具调用、LoRA 适配器与嵌入/RAG
+- 构建钩子自动下载预编译原生运行时，无需 C++ 工具链
 
 ## 适用场景
 
-- 在 Flutter 应用中离线运行本地 LLM 对话
-- 用嵌入与重排构建端侧 RAG 检索
-- 在移动/桌面应用中做语音转写与文生图
-- 为端侧模型构建带工具调用的 Agent
+- Flutter 应用内集成离线聊天与文本生成
+- 设备端多模态输入（图像/音频/视频）与 OCR
+- 本地嵌入向量检索构建 RAG 应用
+- 浏览器内 WebGPU 加载 GGUF 模型（实验性）
 
 ## 场景标签
 
-`推理引擎` `RAG` `语音识别` `图像生成` · 领域:内容生成
+`推理引擎` · 领域:训练与推理
 
 ## 证据(README 行号)
 
@@ -47,13 +47,13 @@ llamadart 是 Dart/Flutter 包，通过一个 API 在 Android、iOS、macOS、Li
 ```mermaid
 xychart-beta
     title "leehack/llamadart 星数(近 7 点)"
-    x-axis ["2026-11-28", "2026-12-05", "2026-12-10", "2026-12-12", "2026-12-24", "2026-12-26", "2026-12-27"]
+    x-axis ["2026-11-29", "2026-12-05", "2026-12-10", "2026-12-12", "2026-12-24", "2026-12-26", "2026-12-28"]
     y-axis "stars" 92 --> 100
     line [93, 94, 95, 97, 98, 99, 99]
 ```
 
-2026-11-28 93 → 2026-12-27 99（+6）
+2026-11-29 93 → 2026-12-28 99（+6）
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-26 · 置信度 high · 依据 README sha `6f5dcc5d41a5` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-28 · 置信度 high · 依据 README sha `5dae0e0d1caf` · [字段定义](../../DATASET.md)*

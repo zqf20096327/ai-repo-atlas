@@ -41,6 +41,18 @@
 > L72:         ▼  MCP stdio (Node.js or Native Go Host) / Unified CLI (exit codes: 0 ok | 2 invalid args | 6 engine fault)
 > L85: - **Godot 4.4.1 – 4.8** (Standard GDScript build; optionally Godot .NET + dotnet/OmniSharp/NetCoreDbg for C# debugg
 
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "liaojunkainiuboyi/godot-godmode 星数(近 2 点)"
+    x-axis ["2026-12-27", "2026-12-28"]
+    y-axis "stars" 2 --> 5
+    line [3, 4]
+```
+
+2026-12-27 3 → 2026-12-28 4（+1）
+
 
 ---
 *卡片 v1 · prompt 1.4 · 生成 2026-12-26 · 置信度 mid · 依据 README sha `86fe633cc9cd` · [字段定义](../../DATASET.md)*

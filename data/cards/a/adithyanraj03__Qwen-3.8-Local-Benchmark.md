@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "adithyanraj03/Qwen-3.8-Local-Benchmark 星数(近 2 点)"
-    x-axis ["2026-11-28", "2026-12-27"]
+    x-axis ["2026-11-29", "2026-12-28"]
     y-axis "stars" 6 --> 8
     line [7, 7]
 ```
 
-2026-11-28 7 → 2026-12-27 7（+0）
+2026-11-29 7 → 2026-12-28 7（+0）
 
 
 ---

@@ -47,12 +47,12 @@ Elgato Stream Deck 插件，在实体按键上显示 Claude 会话（5 小时）
 ```mermaid
 xychart-beta
     title "saeedkolivand/claude-usage-streamdeck-plugin 星数(近 3 点)"
-    x-axis ["2026-11-28", "2026-12-03", "2026-12-27"]
+    x-axis ["2026-11-29", "2026-12-03", "2026-12-28"]
     y-axis "stars" 21 --> 24
     line [22, 23, 23]
 ```
 
-2026-11-28 22 → 2026-12-27 23（+1）
+2026-11-29 22 → 2026-12-28 23（+1）
 
 
 ---

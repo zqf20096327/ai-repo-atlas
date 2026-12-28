@@ -41,6 +41,18 @@
 > L21: Full **DeepSeek Harness (`@deepseek-ai/dsh@0.3.0-rc.2` + Cordis `4.2.0`)** with a **native Android ARM64 (Bionic EL
 > L26:  - `MainActivity` hosts Android's Chromium `WebView` against the local loopback HTTP/WebSocket server (`libnode.so`
 
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "1Alcazer/dsh-android 星数(近 2 点)"
+    x-axis ["2026-12-27", "2026-12-28"]
+    y-axis "stars" 2 --> 4
+    line [3, 3]
+```
+
+2026-12-27 3 → 2026-12-28 3（+0）
+
 
 ---
 *卡片 v1 · prompt 1.4 · 生成 2026-12-26 · 置信度 mid · 依据 README sha `c724fcf35acf` · [字段定义](../../DATASET.md)*

@@ -45,13 +45,13 @@ LangSmith 平台的 TypeScript 客户端 SDK，用于与该平台交互：记录
 
 ```mermaid
 xychart-beta
-    title "langchain-ai/langsmith-javascript 星数(近 5 点)"
-    x-axis ["2026-11-28", "2026-11-29", "2026-12-10", "2026-12-18", "2026-12-27"]
-    y-axis "stars" 19 --> 25
-    line [20, 22, 23, 24, 24]
+    title "langchain-ai/langsmith-javascript 星数(近 4 点)"
+    x-axis ["2026-11-29", "2026-12-10", "2026-12-18", "2026-12-28"]
+    y-axis "stars" 21 --> 25
+    line [22, 23, 24, 24]
 ```
 
-2026-11-28 20 → 2026-12-27 24（+4）
+2026-11-29 22 → 2026-12-28 24（+2）
 
 
 ---

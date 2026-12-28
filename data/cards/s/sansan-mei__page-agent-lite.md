@@ -44,13 +44,13 @@ AI 驱动的浏览器插件：在侧栏输入目标，助手按授权进入网�
 
 ```mermaid
 xychart-beta
-    title "sansan-mei/page-agent-lite 星数(近 3 点)"
-    x-axis ["2026-11-28", "2026-11-29", "2026-12-27"]
-    y-axis "stars" 2 --> 9
-    line [3, 8, 8]
+    title "sansan-mei/page-agent-lite 星数(近 2 点)"
+    x-axis ["2026-11-29", "2026-12-28"]
+    y-axis "stars" 7 --> 9
+    line [8, 8]
 ```
 
-2026-11-28 3 → 2026-12-27 8（+5）
+2026-11-29 8 → 2026-12-28 8（+0）
 
 
 ---

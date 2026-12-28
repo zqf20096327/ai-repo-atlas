@@ -45,13 +45,13 @@ NVIDIA Halos for Robotics 下的开源参考架构，由三部分组成：AI 感
 
 ```mermaid
 xychart-beta
-    title "NVIDIA/halos-outside-in-safety 星数(近 5 点)"
-    x-axis ["2026-11-28", "2026-11-29", "2026-12-04", "2026-12-18", "2026-12-27"]
-    y-axis "stars" 85 --> 91
-    line [86, 87, 89, 90, 90]
+    title "NVIDIA/halos-outside-in-safety 星数(近 4 点)"
+    x-axis ["2026-11-29", "2026-12-04", "2026-12-18", "2026-12-28"]
+    y-axis "stars" 86 --> 91
+    line [87, 89, 90, 90]
 ```
 
-2026-11-28 86 → 2026-12-27 90（+4）
+2026-11-29 87 → 2026-12-28 90（+3）
 
 
 ---

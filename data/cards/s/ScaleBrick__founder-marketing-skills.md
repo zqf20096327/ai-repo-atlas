@@ -45,13 +45,13 @@
 
 ```mermaid
 xychart-beta
-    title "ScaleBrick/founder-marketing-skills 星数(近 5 点)"
-    x-axis ["2026-11-28", "2026-11-29", "2026-12-06", "2026-12-24", "2026-12-27"]
-    y-axis "stars" 93 --> 98
-    line [94, 95, 96, 97, 97]
+    title "ScaleBrick/founder-marketing-skills 星数(近 4 点)"
+    x-axis ["2026-11-29", "2026-12-06", "2026-12-24", "2026-12-28"]
+    y-axis "stars" 94 --> 98
+    line [95, 96, 97, 97]
 ```
 
-2026-11-28 94 → 2026-12-27 97（+3）
+2026-11-29 95 → 2026-12-28 97（+2）
 
 
 ---

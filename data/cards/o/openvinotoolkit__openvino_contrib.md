@@ -44,13 +44,13 @@ OpenVINO 的贡献模块仓库，收录尚未进入官方发行版、API 可能�
 
 ```mermaid
 xychart-beta
-    title "openvinotoolkit/openvino_contrib 星数(近 3 点)"
-    x-axis ["2026-11-28", "2026-12-10", "2026-12-27"]
+    title "openvinotoolkit/openvino_contrib 星数(近 4 点)"
+    x-axis ["2026-11-29", "2026-12-10", "2026-12-27", "2026-12-28"]
     y-axis "stars" 185 --> 189
-    line [186, 187, 188]
+    line [186, 187, 188, 187]
 ```
 
-2026-11-28 186 → 2026-12-27 188（+2）
+2026-11-29 186 → 2026-12-28 187（+1）
 
 
 ---

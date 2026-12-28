@@ -46,13 +46,13 @@
 
 ```mermaid
 xychart-beta
-    title "PatchSenator/capri-ai-desktop 星数(近 3 点)"
-    x-axis ["2026-12-25", "2026-12-26", "2026-12-27"]
-    y-axis "stars" 311 --> 316
-    line [312, 313, 315]
+    title "PatchSenator/capri-ai-desktop 星数(近 4 点)"
+    x-axis ["2026-12-25", "2026-12-26", "2026-12-27", "2026-12-28"]
+    y-axis "stars" 268 --> 802
+    line [312, 313, 315, 758]
 ```
 
-2026-12-25 312 → 2026-12-27 315（+3）
+2026-12-25 312 → 2026-12-28 758（+446）
 
 
 ---

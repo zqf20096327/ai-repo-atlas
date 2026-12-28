@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "852wa/ComfyUI-ColorshiftColor 星数(近 2 点)"
-    x-axis ["2026-12-26", "2026-12-27"]
-    y-axis "stars" 55 --> 57
-    line [56, 56]
+    x-axis ["2026-12-26", "2026-12-28"]
+    y-axis "stars" 55 --> 58
+    line [56, 57]
 ```
 
-2026-12-26 56 → 2026-12-27 56（+0）
+2026-12-26 56 → 2026-12-28 57（+1）
 
 
 ---

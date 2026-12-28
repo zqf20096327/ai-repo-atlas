@@ -2,9 +2,9 @@
 
 ⭐ 157 · Python · NOASSERTION · 推送 2026-12-27 · [GitHub](https://github.com/bharinosha/vibe-trading) · [官网](https://bharinosha.github.io/vibe-trading/) · 个人维护
 
-**面向交易者的多角色 AI 研究助手 CLI**
+**为独立投资者提供多角色 AI 交易研究工作台**
 
-以 Python CLI 形式运行的交易研究工具，自称'个人多角色交易研究台'：提供宏观、基本面、量化、风控等多角色分析，支持基于用户自有数据的策略回测，可结合实时行情做模拟交易（paper trading），并生成结构化的每日研究笔记。通过 git clone 获取源码后在本机自托管运行，Telegram 群组提供免费 beta 通道，MIT 许可。
+一个自托管的多角色交易研究工具：在统一的市场调研工作台中协调专门的 AI 分析角色，包括宏观、技术与风险审查三类 agent，从不同角度交叉检验投资论点假设，读取实时价格数据与财报文件，并在资金配置决策前生成结构化的信念备忘录。通过 git clone 获取源码并以 Python 命令行运行，支持指定股票代码执行研究流程，另有 Telegram 群组提供的免费 beta 渠道。
 
 ## 筛选速览
 
@@ -20,39 +20,38 @@
 
 ## 能力要点
 
-- 多角色研究台：宏观/基本面/量化/风控
-- 基于自有数据的策略回测
-- 结合实时行情的模拟交易
-- 生成结构化每日研究笔记
+- 宏观、技术、风险审查三类 AI 分析角色交叉检验论点
+- 读取实时价格数据与财报文件
+- 生成结构化 conviction 备忘录
+- git clone 源码安装，Python CLI 运行
 
 ## 适用场景
 
-- 对某个 ticker 生成交易研究分析
-- 用自己的历史数据回测策略
-- 用实时行情做模拟盘验证
+- 买入前让多角色 AI 检验我的投资论点
+- 把行情与财报信息整合成结构化研究备忘录
+- 在本地运行自己的交易研究工作台
 
 ## 场景标签
 
-`金融量化` · 领域:学习与行业
+`金融量化` `多智能体` `数据分析` · 领域:Agent 开发
 
 ## 证据(README 行号)
 
-> L7: **Your personal multi-role trading research desk**
-> L20: - Multi-role research desk: macro, fundamentals, quant, risk
-> L23: - Exports a structured daily research note
+> L18: Instead of juggling disconnected charting tabs and ad-hoc spreadsheets, independent investors rely on vibe-trading 
+> L25: python -m vibe_trading plan --ticker AAPL
 
 ## 星数曲线
 
 ```mermaid
 xychart-beta
     title "bharinosha/vibe-trading 星数(近 2 点)"
-    x-axis ["2026-12-26", "2026-12-27"]
+    x-axis ["2026-12-26", "2026-12-28"]
     y-axis "stars" 156 --> 158
     line [157, 157]
 ```
 
-2026-12-26 157 → 2026-12-27 157（+0）
+2026-12-26 157 → 2026-12-28 157（+0）
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-26 · 置信度 mid · 依据 README sha `d8caffed1aee` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-28 · 置信度 mid · 依据 README sha `c0f9d47acb61` · [字段定义](../../DATASET.md)*

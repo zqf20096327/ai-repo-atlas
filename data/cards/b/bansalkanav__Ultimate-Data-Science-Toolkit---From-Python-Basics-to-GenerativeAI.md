@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "bansalkanav/Ultimate-Data-Science-Toolkit---From-Python-Basics-to-GenerativeAI 星数(近 4 点)"
-    x-axis ["2026-11-28", "2026-12-03", "2026-12-18", "2026-12-27"]
+    x-axis ["2026-11-29", "2026-12-03", "2026-12-18", "2026-12-28"]
     y-axis "stars" 971 --> 974
     line [972, 973, 972, 972]
 ```
 
-2026-11-28 972 → 2026-12-27 972（+0）
+2026-11-29 972 → 2026-12-28 972（+0）
 
 
 ---

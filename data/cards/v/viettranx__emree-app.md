@@ -40,6 +40,18 @@
 > L2:  Local AI for everyone. A free, open source desktop app that runs AI on your own computer: chat, translation, meetin
 > L7: Emree is made for people who want to get office work done with AI and do not want to learn about models, graphics me
 
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "viettranx/emree-app 星数(近 2 点)"
+    x-axis ["2026-12-27", "2026-12-28"]
+    y-axis "stars" 21 --> 37
+    line [22, 36]
+```
+
+2026-12-27 22 → 2026-12-28 36（+14）
+
 
 ---
 *卡片 v1 · prompt 1.4 · 生成 2026-12-26 · 置信度 high · 依据 README sha `2ae6d47027e3` · [字段定义](../../DATASET.md)*

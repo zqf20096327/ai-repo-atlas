@@ -41,6 +41,18 @@
 > L40: All layers share the same epistemic discipline (source receipts, explicit contradictions, zero embeddings, Python s
 > L79: Client config (Claude Code, Cursor, Windsurf, Cline, and other MCP clients):
 
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "Rafse7en/sage-witness 星数(近 2 点)"
+    x-axis ["2026-12-27", "2026-12-28"]
+    y-axis "stars" 17 --> 22
+    line [18, 21]
+```
+
+2026-12-27 18 → 2026-12-28 21（+3）
+
 
 ---
 *卡片 v1 · prompt 1.4 · 生成 2026-12-26 · 置信度 high · 依据 README sha `4b92965bd178` · [字段定义](../../DATASET.md)*

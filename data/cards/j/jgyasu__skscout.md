@@ -40,6 +40,18 @@ skscout 是一个 Python 库：用户在 estimator 上调用 fit，LLM 依据列
 > L5:  LLM-driven scouting for scikit-learn and compatible estimators.
 > L7: skscout finds estimators for your data. You call `fit` on an skscout estimator, and a language model does what you w
 
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "jgyasu/skscout 星数(近 2 点)"
+    x-axis ["2026-12-27", "2026-12-28"]
+    y-axis "stars" 6 --> 13
+    line [7, 12]
+```
+
+2026-12-27 7 → 2026-12-28 12（+5）
+
 
 ---
 *卡片 v1 · prompt 1.4 · 生成 2026-12-26 · 置信度 high · 依据 README sha `94465d890135` · [字段定义](../../DATASET.md)*

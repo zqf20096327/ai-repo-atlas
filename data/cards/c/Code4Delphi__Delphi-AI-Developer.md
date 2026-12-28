@@ -46,12 +46,12 @@ Delphi IDE 插件，接入 OpenAI、Gemini、Mistral、Groq API，并支持通�
 ```mermaid
 xychart-beta
     title "Code4Delphi/Delphi-AI-Developer 星数(近 2 点)"
-    x-axis ["2026-11-28", "2026-12-27"]
+    x-axis ["2026-11-29", "2026-12-28"]
     y-axis "stars" 318 --> 320
     line [319, 319]
 ```
 
-2026-11-28 319 → 2026-12-27 319（+0）
+2026-11-29 319 → 2026-12-28 319（+0）
 
 
 ---

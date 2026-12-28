@@ -45,12 +45,12 @@ LinkSentinel 将短链接管理与基于 RAG 的分析端点结合：用户注�
 ```mermaid
 xychart-beta
     title "Nikhil-creat/linksentinel 星数(近 2 点)"
-    x-axis ["2026-12-03", "2026-12-27"]
+    x-axis ["2026-12-03", "2026-12-28"]
     y-axis "stars" 3 --> 5
     line [4, 4]
 ```
 
-2026-12-03 4 → 2026-12-27 4（+0）
+2026-12-03 4 → 2026-12-28 4（+0）
 
 
 ---

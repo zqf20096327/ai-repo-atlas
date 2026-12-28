@@ -1,10 +1,10 @@
 # VeraTools/vera
 
-⭐ 168 · Rust · MIT · 推送 2026-12-27 · [GitHub](https://github.com/VeraTools/vera) · 组织维护
+⭐ 168 · Rust · MIT · 推送 2026-12-27 · [GitHub](https://github.com/VeraTools/vera) · 个人维护
 
-**给 AI 编码代理与开发者的本地代码检索 CLI：省上下文定位代码**
+**为编程 agent 提供本地代码搜索的工具：按行为/符号/调用方/路由定位代码**
 
-面向 AI 编码代理与终端开发者的代码检索与结构导航工具：以 BM25 关键词搜索加向量相似度并行检索，融合排序后可选接 cross-encoder 重排，输出带文件路径、行范围与符号标识的 Markdown 代码块。以 Rust 编写的单一原生二进制分发，索引存于项目内 `.vera/`，无后台守护进程或数据库服务。嵌入默认在本机 CPU 上离线运行，也可指向 OpenAI 兼容 API。支持 tree-sitter 解析 65 种语言中的符号级分块，并提供 MCP server 与 agent skill 两种接入方式。
+Vera 是面向编程 agent 的本地代码搜索引擎：对仓库建索引后，按自然语言、符号、函数调用方、HTTP 路由或环境变量读取位置返回排序结果，并附文件路径与行号。以单个二进制运行，默认在 CPU 本地运行、无需服务器与 API key；setup 下载 17 MB 嵌入模型后可离线使用。通过 `vera agent install` 安装 skill 教 agent 何时调用，也可作为 MCP server 接入 MCP 客户端。API 模式（嵌入+可选 reranker）为可选替代。README 注明 callers 按语法树名称匹配，未经类型检查器解析；自测基准为自跑，token 减少仅 API 模式具统计显著性。
 
 ## 筛选速览
 
@@ -13,24 +13,23 @@
 | AI 角色 | `ai-ecosystem` | LLM/agent 周边工具 |
 | 许可风险 | `permissive` | MIT |
 | 部署形态 | `library` | 以包/库形式分发 |
-| 模型依赖 | local-ok | 支持本地模型 |
+| 模型依赖 | locked-api |  |
 | 硬件要求 | — | 无带数字的原话,不猜 |
-| 安装摩擦 | `medium` | 含编译或系统依赖之一 |
+| 安装摩擦 | `low` | 无编译、无系统依赖或容器化 |
 | 成熟度 | — | 结构信号不足 |
 
 ## 能力要点
 
-- BM25 与向量相似度混合检索，融合后可选 cross-encoder 重排
-- tree-sitter 符号级 AST 分块，支持 65 种语言中的 54 种符号提取
-- 结构化查询：definitions/references/routes/env/sql/impls 一调用完成
-- MCP server（stdio、7 个工具）与跨代理 skill 两种集成方式
+- 按行为、符号、调用方、HTTP 路由、环境变量读取五种方式检索，返回文件路径与行号
+- 单二进制、CPU 本地运行，索引存于 .vera/ 且默认离线可用
+- 提供 agent skill 安装与 MCP server 两种接入编程 agent 的方式
+- vera update / vera watch 支持编辑后增量与持续重建索引
 
 ## 适用场景
 
-- 让编码代理在陌生仓库中直接定位相关符号，减少上下文消耗
-- 在终端中按自然语言或符号名搜索函数定义与调用点
-- 重构前枚举某符号的调用者或被调函数
-- 离线/内网环境下对代码库与依赖缓存建立本地索引检索
+- 让 Claude Code/Codex/Cursor 等 agent 用自然语言检索代码库
+- 在陌生仓库中快速概览结构（vera overview）与接口实现
+- 离线环境下查找函数调用方与 HTTP 路由
 
 ## 场景标签
 
@@ -38,22 +37,21 @@
 
 ## 证据(README 行号)
 
-> L12: **Code retrieval and structural navigation for AI coding agents, built to spend less context finding the right code
-> L18: Coding agents burn context fast in unfamiliar repositories: running broad text searches, opening half-related files
-> L80: Use `vera mcp` when your client is built around MCP tools, runs without general shell access, or shares a team serv
+> L12: **Local code search for coding agents. Ask in plain words, get the functions that answer.**
+> L108: The skill tells the agent when to search with Vera and when `rg` or reading a file is the better choice. For clien
 
 ## 星数曲线
 
 ```mermaid
 xychart-beta
-    title "VeraTools/vera 星数(近 11 点)"
-    x-axis ["2026-11-20", "2026-11-23", "2026-11-27", "2026-11-28", "2026-12-02", "2026-12-04", "2026-12-13", "2026-12-16", "2026-12-23", "2026-12-24", "2026-12-27"]
+    title "VeraTools/vera 星数(近 12 点)"
+    x-axis ["2026-11-21", "2026-11-23", "2026-11-27", "2026-11-28", "2026-12-02", "2026-12-04", "2026-12-13", "2026-12-16", "2026-12-23", "2026-12-24", "2026-12-27", "2026-12-28"]
     y-axis "stars" 151 --> 169
-    line [152, 153, 154, 155, 156, 158, 163, 165, 166, 167, 168]
+    line [152, 153, 154, 155, 156, 158, 163, 165, 166, 167, 168, 168]
 ```
 
-2026-11-20 152 → 2026-12-27 168（+16）
+2026-11-21 152 → 2026-12-28 168（+16）
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-22 · 置信度 high · 依据 README sha `98ab201bcad1` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-28 · 置信度 high · 依据 README sha `3eac7ee442d9` · [字段定义](../../DATASET.md)*

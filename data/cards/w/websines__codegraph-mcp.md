@@ -45,12 +45,12 @@ Rust 编写的 MCP 服务器（stdio/JSON-RPC 2.0），向 AI 编码 agent 暴�
 ```mermaid
 xychart-beta
     title "websines/codegraph-mcp 星数(近 3 点)"
-    x-axis ["2026-11-28", "2026-12-26", "2026-12-27"]
-    y-axis "stars" 22 --> 25
-    line [23, 24, 24]
+    x-axis ["2026-11-29", "2026-12-26", "2026-12-28"]
+    y-axis "stars" 22 --> 26
+    line [23, 24, 25]
 ```
 
-2026-11-28 23 → 2026-12-27 24（+1）
+2026-11-29 23 → 2026-12-28 25（+2）
 
 
 ---

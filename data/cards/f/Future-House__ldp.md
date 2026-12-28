@@ -44,13 +44,13 @@ Future-House 维护的 Python 框架，将语言智能体交互形式化为语�
 
 ```mermaid
 xychart-beta
-    title "Future-House/ldp 星数(近 3 点)"
-    x-axis ["2026-11-28", "2026-11-29", "2026-12-27"]
-    y-axis "stars" 138 --> 141
-    line [139, 140, 140]
+    title "Future-House/ldp 星数(近 2 点)"
+    x-axis ["2026-11-29", "2026-12-28"]
+    y-axis "stars" 139 --> 141
+    line [140, 140]
 ```
 
-2026-11-28 139 → 2026-12-27 140（+1）
+2026-11-29 140 → 2026-12-28 140（+0）
 
 
 ---

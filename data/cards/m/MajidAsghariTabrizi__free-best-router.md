@@ -45,13 +45,13 @@
 
 ```mermaid
 xychart-beta
-    title "MajidAsghariTabrizi/free-best-router 星数(近 4 点)"
-    x-axis ["2026-10-18", "2026-12-14", "2026-12-25", "2026-12-27"]
+    title "MajidAsghariTabrizi/free-best-router 星数(近 5 点)"
+    x-axis ["2026-10-18", "2026-12-14", "2026-12-25", "2026-12-27", "2026-12-28"]
     y-axis "stars" 2 --> 12
-    line [3, 10, 11, 10]
+    line [3, 10, 11, 10, 10]
 ```
 
-2026-10-18 3 → 2026-12-27 10（+7）
+2026-10-18 3 → 2026-12-28 10（+7）
 
 
 ---

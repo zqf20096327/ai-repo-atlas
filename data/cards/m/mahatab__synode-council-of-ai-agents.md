@@ -45,13 +45,13 @@
 
 ```mermaid
 xychart-beta
-    title "mahatab/synode-council-of-ai-agents 星数(近 5 点)"
-    x-axis ["2026-11-28", "2026-11-29", "2026-12-03", "2026-12-24", "2026-12-27"]
-    y-axis "stars" 59 --> 64
-    line [60, 61, 62, 63, 63]
+    title "mahatab/synode-council-of-ai-agents 星数(近 4 点)"
+    x-axis ["2026-11-29", "2026-12-03", "2026-12-24", "2026-12-28"]
+    y-axis "stars" 60 --> 64
+    line [61, 62, 63, 63]
 ```
 
-2026-11-28 60 → 2026-12-27 63（+3）
+2026-11-29 61 → 2026-12-28 63（+2）
 
 
 ---

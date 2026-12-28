@@ -2,9 +2,9 @@
 
 ⭐ 73 · HTML · CC0-1.0 · 推送 2026-12-27 · [GitHub](https://github.com/NipunaRanasinghe/awesome-ai-agents) · [官网](https://nipunaranasinghe.github.io/awesome-ai-agents) · 组织维护
 
-**面向构建与部署 AI agent 的框架、工具与资源策展清单**
+**构建与部署 AI Agent 的框架和工具精选清单**
 
-以 awesome list 形式维护的 AI agent 资源索引：核心框架（AutoGen、LangChain、CrewAI 等）、专用 agent（编码、研究、创意、Web/计算机使用）等类别收录条目，每条附简介。内容由社区贡献者协作维护，仓库提供网站入口与新增项目通道，许可证为 CC0-1.0。本体为清单，不包含可直接运行的软件，也未提供本清单自身的安装方式。
+以 CC0-1.0 许可发布的精选清单（awesome list），收录用于构建和部署 AI Agent 的框架、工具与资源，按核心框架、编程 Agent、研究 Agent、创意 Agent、网页与计算机操作 Agent 等类别组织，每条以表格列出名称与描述，并附网站、更新日志、贡献指南与提交入口，由社区贡献维护。
 
 ## 筛选速览
 
@@ -20,15 +20,15 @@
 
 ## 能力要点
 
-- 按核心框架、编码/研究/创意/Web 使用 agent 等类别组织条目
-- 收录 AutoGen、LangChain、CrewAI 等框架及 Browser Use、GPT Researcher 等专用 agent
-- 社区贡献者协作维护，许可证 CC0-1.0
+- 按 Core Frameworks、Coding/Research/Creative/Web & Computer Use Agents 等类别组织条目
+- 以表格形式收录大量 Agent 框架与工具的名称及描述
+- 提供网站、What's new、贡献者与项目提交入口
 
 ## 适用场景
 
-- 为构建 AI agent 应用选型时查找框架与工具
-- 按任务类型浏览特定领域的现成 agent 项目
-- 跟踪 agent 生态新增项目
+- 寻找构建 AI Agent 的框架时做候选筛选
+- 了解不同任务类别下有哪些开源 Agent 项目
+- 将自己的 Agent 项目提交到清单获取曝光
 
 ## 场景标签
 
@@ -43,14 +43,14 @@
 
 ```mermaid
 xychart-beta
-    title "NipunaRanasinghe/awesome-ai-agents 星数(近 10 点)"
-    x-axis ["2026-11-28", "2026-12-05", "2026-12-09", "2026-12-10", "2026-12-12", "2026-12-15", "2026-12-16", "2026-12-18", "2026-12-20", "2026-12-27"]
+    title "NipunaRanasinghe/awesome-ai-agents 星数(近 11 点)"
+    x-axis ["2026-11-29", "2026-12-05", "2026-12-09", "2026-12-10", "2026-12-12", "2026-12-15", "2026-12-16", "2026-12-18", "2026-12-20", "2026-12-27", "2026-12-28"]
     y-axis "stars" 61 --> 74
-    line [62, 64, 63, 65, 66, 69, 70, 71, 72, 73]
+    line [62, 64, 63, 65, 66, 69, 70, 71, 72, 73, 73]
 ```
 
-2026-11-28 62 → 2026-12-27 73（+11）
+2026-11-29 62 → 2026-12-28 73（+11）
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-26 · 置信度 high · 依据 README sha `ae9aa864b287` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-28 · 置信度 high · 依据 README sha `e54d54e03776` · [字段定义](../../DATASET.md)*

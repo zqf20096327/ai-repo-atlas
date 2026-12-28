@@ -46,12 +46,12 @@ QueryCraft 是一个 Web 应用：用户连接自己的数据库（默认 SQLite
 ```mermaid
 xychart-beta
     title "rakutentech/query-craft 星数(近 2 点)"
-    x-axis ["2026-12-26", "2026-12-27"]
+    x-axis ["2026-12-26", "2026-12-28"]
     y-axis "stars" 22 --> 24
     line [23, 23]
 ```
 
-2026-12-26 23 → 2026-12-27 23（+0）
+2026-12-26 23 → 2026-12-28 23（+0）
 
 
 ---

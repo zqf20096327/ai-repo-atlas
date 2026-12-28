@@ -2,9 +2,9 @@
 
 ⭐ 70 · Jupyter Notebook · MIT · 推送 2026-12-27 · [GitHub](https://github.com/aasimansari1/fake-news-detector) · [官网](https://github.com/aasimansari1/fake-news-detector) · 个人维护
 
-**输入新闻文本即输出真假判定与置信度的 NLP 分类器**
+**检测新闻真伪的 Web 应用：输入标题即输出真伪与置信度**
 
-基于 TF-IDF 特征与 scikit-learn 的假新闻分类 Web 应用：训练时对比 Passive Aggressive、Naive Bayes、Logistic Regression、Random Forest 四种模型并自动选用最优（样例数据集约 91% 准确率），通过 Flask 提供 Web 界面与 POST /predict REST API，返回真假判定、置信度与影响判定的关键词。附训练 notebook 与可视化（混淆矩阵、ROC 曲线等）。样例数据集较小，README 提示生产环境需替换为更大数据集。
+基于 Flask 的假新闻检测应用：用 TF-IDF 特征与 scikit-learn 训练 4 个模型（Passive Aggressive、Naive Bayes、Logistic Regression、Random Forest），训练时自动选择最优模型；输入标题或文章后返回 REAL/FAKE 判定、置信度、真假概率及触发判定的关键词方向。提供 POST /predict REST 接口、网页前端、训练可视化（准确率对比、混淆矩阵、ROC 曲线），并附 4 个 Jupyter 笔记本流程。默认为小样本数据集，README 建议替换为 Kaggle 更大数据集。
 
 ## 筛选速览
 
@@ -20,23 +20,24 @@
 
 ## 能力要点
 
-- 4 种模型训练对比并自动选用最优模型
-- POST /predict JSON API，可接入任意应用或浏览器扩展
-- 可解释输出：置信度、真假概率与触发判定的关键词
-- 训练可视化：准确率对比、混淆矩阵、ROC 曲线、Top 20 预测词
+- 4 个 ML 模型对比，训练时自动选择最优模型
+- 返回置信度、真假概率与影响判定的关键词
+- POST /predict REST API，JSON 输入输出
+- 附 EDA 到评估的 4 个 Jupyter 笔记本流程
 
 ## 适用场景
 
-- 粘贴新闻标题或文章获取真假判定与置信度
-- 将假新闻检测作为 REST API 接入自己的应用
-- 通过 notebook 学习 NLP 分类模型的训练与评估流程
+- 输入新闻标题快速查看真伪判定与置信度
+- 为应用或浏览器扩展接入 /predict 接口
+- 作为 NLP 分类教学与模型对比的实践项目
 
 ## 场景标签
 
-`教程课程` · 领域:学习与行业
+ · 领域:NLP/内容真实性检测
 
 ## 证据(README 行号)
 
+> L5: ### Paste any headline or article. Get an instant REAL / FAKE verdict with confidence score and linguistic evidence.
 > L14: > FakeShield uses NLP and machine learning to classify news articles in milliseconds — with a confidence score, fak
 > L19: - 4 models compared: Passive Aggressive, Naive Bayes, Logistic Regression, Random Forest
 
@@ -45,13 +46,13 @@
 ```mermaid
 xychart-beta
     title "aasimansari1/fake-news-detector 星数(近 3 点)"
-    x-axis ["2026-11-28", "2026-12-18", "2026-12-27"]
+    x-axis ["2026-11-29", "2026-12-18", "2026-12-28"]
     y-axis "stars" 68 --> 71
     line [69, 70, 70]
 ```
 
-2026-11-28 69 → 2026-12-27 70（+1）
+2026-11-29 69 → 2026-12-28 70（+1）
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-10-27 · 置信度 mid · 依据 README sha `204cf967bc8c` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-28 · 置信度 high · 依据 README sha `fb5cb200a01d` · [字段定义](../../DATASET.md)*

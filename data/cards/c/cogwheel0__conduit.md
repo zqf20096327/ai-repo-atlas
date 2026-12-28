@@ -2,9 +2,9 @@
 
 ⭐ 2,690 · Dart · GPL-3.0 · 推送 2026-12-27 · [GitHub](https://github.com/cogwheel0/conduit) · [官网](https://conduit.mobile) · 个人维护
 
-**自托管 LLM 服务器的原生 iOS/Android/桌面客户端**
+**面向自托管 LLM 用户的原生移动/桌面聊天客户端**
 
-用 Flutter 构建的 Open WebUI 与 LibreChat 原生移动客户端，也可直连 OpenAI 兼容端点、Ollama、OpenRouter、Apple 本地模型与 Hermes agent 服务器。功能覆盖 WebSocket 流式对话、代码/LaTeX/Mermaid 渲染、语音输入与通话、桌面小组件、文件与多模态上传；针对反向代理认证（Authelia、oauth2-proxy 等）做了适配，凭据存于 Keychain/Keystore。需 iOS 16 或 Android 7.0+；服务器端未开放的功能不显示。聊天数据默认留在设备上，不经维护者后端。
+用 Flutter 编写的 Open WebUI、LibreChat 及自有模型端点的原生 iOS/Android 客户端，另有 macOS/Windows/Linux 桌面版。连接方式覆盖 Open WebUI 全功能集、LibreChat（beta）、OpenAI 兼容端点/Ollama/OpenRouter 直连、Apple 本地与云端模型、Hermes agent 服务器。聊天记录优先存于本地设备，不经维护者后端。需要 iOS 16/Android 7.0 以上；从 App Store/Google Play 安装，也可从源码构建。
 
 ## 筛选速览
 
@@ -21,16 +21,16 @@
 ## 能力要点
 
 - 六种连接方式：Open WebUI、LibreChat、Direct、Apple On-Device、Apple PCC、Hermes
-- 覆盖 Open WebUI 全部认证路径，支持主流反向代理与会话捕获
-- Token 级流式输出，支持多模态上传、语音输入与语音通话
-- 14 种语言界面，凭据存于平台安全存储
+- 支持反向代理认证（oauth2-proxy/Authelia/Authentik 等）与 LDAP/SSO/JWT
+- 原生渲染代码块、Mermaid、LaTeX、推理与工具调用折叠区
+- 凭据存于 Keychain/Keystore，支持 Tailscale 访问家庭服务器
 
 ## 适用场景
 
-- 在手机上使用自托管的 Open WebUI 或 LibreChat
-- 通过 Tailscale 从外网访问家中的模型服务器
-- 直连本地 Ollama 或 LM Studio 模型而无需账户
-- 用 Apple Intelligence 在符合条件的设备上离线对话
+- 在手机上使用自托管的 Open WebUI 或 LibreChat 服务
+- 不带 Open WebUI 服务器直连本地 Ollama 或 OpenRouter 模型
+- 在移动端查看和审批 Hermes agent 的工具执行与定时任务
+- 在符合条件的 iOS 设备上离线使用 Apple 本地模型对话
 
 ## 场景标签
 
@@ -40,20 +40,20 @@
 
 > L10:  A native iOS and Android client for Open WebUI, LibreChat, your own model endpoints, and Hermes agents, with a des
 > L84: screen. Conduit is a real Flutter app built to close that gap, and as of 4.0 it
-> L103: |**Direct**|OpenAI-compatible, Ollama, OpenRouter|Talk straight to a provider or a model on your own machine. No O
+> L94: ## Ways to connect
 
 ## 星数曲线
 
 ```mermaid
 xychart-beta
     title "cogwheel0/conduit 星数(近 26 点)"
-    x-axis ["2026-11-28", "2026-11-29", "2026-11-30", "2026-12-02", "2026-12-03", "2026-12-04", "2026-12-05", "2026-12-06", "2026-12-09", "2026-12-10", "2026-12-12", "2026-12-13", "2026-12-14", "2026-12-15", "2026-12-16", "2026-12-17", "2026-12-18", "2026-12-19", "2026-12-20", "2026-12-21", "2026-12-22", "2026-12-23", "2026-12-24", "2026-12-25", "2026-12-26", "2026-12-27"]
-    y-axis "stars" 2514 --> 2700
-    line [2529, 2533, 2541, 2546, 2553, 2557, 2567, 2572, 2578, 2587, 2598, 2606, 2612, 2616, 2624, 2625, 2636, 2643, 2652, 2655, 2658, 2669, 2670, 2675, 2679, 2685]
+    x-axis ["2026-11-29", "2026-11-30", "2026-12-02", "2026-12-03", "2026-12-04", "2026-12-05", "2026-12-06", "2026-12-09", "2026-12-10", "2026-12-12", "2026-12-13", "2026-12-14", "2026-12-15", "2026-12-16", "2026-12-17", "2026-12-18", "2026-12-19", "2026-12-20", "2026-12-21", "2026-12-22", "2026-12-23", "2026-12-24", "2026-12-25", "2026-12-26", "2026-12-27", "2026-12-28"]
+    y-axis "stars" 2518 --> 2705
+    line [2533, 2541, 2546, 2553, 2557, 2567, 2572, 2578, 2587, 2598, 2606, 2612, 2616, 2624, 2625, 2636, 2643, 2652, 2655, 2658, 2669, 2670, 2675, 2679, 2685, 2690]
 ```
 
-2026-11-28 2,529 → 2026-12-27 2,685（+156）
+2026-11-29 2,533 → 2026-12-28 2,690（+157）
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-26 · 置信度 high · 依据 README sha `ee396958da5e` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-28 · 置信度 high · 依据 README sha `56a79e42589e` · [字段定义](../../DATASET.md)*

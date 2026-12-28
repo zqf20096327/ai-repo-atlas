@@ -39,6 +39,18 @@
 > L8: - Association database created with the help of Word2Vec neural word embedding model.
 > L9: - DeepBeliefSDK used for image classification. Only 1000 image categories for now.
 
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "alexsosn/AssociationBot 星数(近 2 点)"
+    x-axis ["2026-12-27", "2026-12-28"]
+    y-axis "stars" 17 --> 19
+    line [18, 18]
+```
+
+2026-12-27 18 → 2026-12-28 18（+0）
+
 
 ---
 *卡片 v1 · prompt 1.4 · 生成 2026-12-26 · 置信度 mid · 依据 README sha `03da708a9f19` · [字段定义](../../DATASET.md)*

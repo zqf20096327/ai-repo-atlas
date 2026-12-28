@@ -2,9 +2,9 @@
 
 ⭐ 70 · Rust · MIT · 推送 2026-12-27 · [GitHub](https://github.com/laolarou726/Pawsh) · [官网](https://pawsh.larou.io) · 个人维护 · 中文 README
 
-**跨平台 GPU 加速终端与一体化远程工作台**
+**GPU 加速的跨平台终端与 SSH 客户端，含可选 AI 助手**
 
-用 Rust + GPUI 构建的 GPU 加速终端模拟器与纯 Rust SSH 客户端，覆盖 macOS/Windows/Linux。核心终端之上提供 31 个可热开关的内置插件：SSH/SFTP/Mosh/串口/Docker/K8s/tmux 连接管理、分屏、命令面板、IntelliSense 补全、会话录制、主题系统、双语 UI 与 WASM/Lua 第三方插件。凭据存于系统钥匙串。可选 AI 助手默认关闭，需自带 API key 或本地 Ollama，不自动执行命令。提供包管理器安装、预编译包与源码编译途径。
+用 Rust 与 GPUI 0.3 构建的终端模拟器与 SSH 客户端，覆盖 macOS/Windows/Linux。核心为 GPU 加速渲染的终端，围绕 31 个可实时开关的内置插件扩展：SSH/SFTP/端口隧道、Docker/Podman/Kubernetes、Mosh、串口、tmux 连接管理，配合拆分面板、命令面板、IntelliSense 补全、会话录制、加密云同步与 WASM/Lua 插件。AI 助手默认关闭，需自带 API key 或本地 Ollama，且不会自动执行命令。通过 Homebrew/Winget/预构建安装包分发，也可 cargo 源码构建。
 
 ## 筛选速览
 
@@ -20,17 +20,17 @@
 
 ## 能力要点
 
-- 31 个可随时开关的内置插件，含 SSH/SFTP/Mosh/Docker/K8s/tmux 连接
-- 可选 AI 助手默认关闭，支持自带 API key 或本地 Ollama
-- 凭据仅存系统钥匙串，云同步本地加密后上传
-- 支持 WASM/Lua 第三方插件与中英双语界面
+- GPU 加速渲染，支持字体连字、CJK/emoji 对齐与终端内图片
+- 31 个内置插件可实时开关，支持第三方 WASM/Lua 插件
+- 统一侧栏管理 SSH/SFTP/Mosh/容器/串口/tmux 连接，双向同步 ~/.ssh/config
+- 凭据仅存于系统原生密钥链，可选加密云/团队同步
 
 ## 适用场景
 
-- 统一管理 SSH、容器与串口等远程连接
-- 用 AI 助手辅助命令输入（自带 key 或 Ollama）
-- 录制并回放终端会话，自动脱敏敏感信息
-- 跨设备加密同步配置与凭据
+- 远程服务器运维中统一管理 SSH 连接与文件传输
+- 通过 Docker/K8s 插件查看容器内会话
+- 在终端中使用拆分面板与命令块提升命令行工作效率
+- 中英双语界面下定制主题与字体链
 
 ## 场景标签
 
@@ -38,7 +38,6 @@
 
 ## 证据(README 行号)
 
-> L5:  A fast, GPU-accelerated terminal and all-in-one remote workspace for macOS, Windows, and Linux.
 > L39: Press `Cmd+K` *(macOS)* or `Ctrl+Shift+K` *(Windows / Linux)* to jump anywhere instantly — connect to saved servers
 > L73: All **31 built-in plugins** can be turned on or off live in **Preferences → Plugins** (the AI Assistant is **off by
 
@@ -46,14 +45,14 @@
 
 ```mermaid
 xychart-beta
-    title "laolarou726/Pawsh 星数(近 5 点)"
-    x-axis ["2026-12-23", "2026-12-24", "2026-12-25", "2026-12-26", "2026-12-27"]
-    y-axis "stars" 17 --> 69
-    line [21, 41, 52, 61, 65]
+    title "laolarou726/Pawsh 星数(近 6 点)"
+    x-axis ["2026-12-23", "2026-12-24", "2026-12-25", "2026-12-26", "2026-12-27", "2026-12-28"]
+    y-axis "stars" 17 --> 74
+    line [21, 41, 52, 61, 65, 70]
 ```
 
-2026-12-23 21 → 2026-12-27 65（+44）
+2026-12-23 21 → 2026-12-28 70（+49）
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-27 · 置信度 high · 依据 README sha `35c9b61c3563` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-28 · 置信度 high · 依据 README sha `3be1662587f2` · [字段定义](../../DATASET.md)*

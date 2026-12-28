@@ -2,57 +2,58 @@
 
 ⭐ 266 · Rust · Apache-2.0 · 推送 2026-12-27 · [GitHub](https://github.com/quanliew28/baremetal.llm) · 个人维护
 
-**把裸机 Rust 内核直接启动进 Qwen3.5 推理的研究项目**
+**在无操作系统的手机上直接运行 GGUF 大模型的 Rust 推理引擎**
 
-一个操作系统研究项目（alpha 阶段）：用 no_std Rust 内核替代 Linux/Android，通过 fastboot 将 POCO F3 引导进内存直接运行 LLM，内核自身绘制聊天界面、驱动 8 核 CPU 做推理。同一推理核心支持四种运行形态：裸机手机、Android 应用（JNI 调用）、macOS/主机命令行工具 bmllm、QEMU 模拟。读取标准 GGUF 模型，带 NEON/标量双后端，与 llama.cpp 输出对齐验证。限制：裸机仅支持 POCO F3 一款机型，大 MoE 模型不支持，需解锁 bootloader。
+一个面向 GGUF 模型的 Rust freestanding 推理引擎与 no_std 内核，可将 POCO F3 通过 fastboot 直接引导进 Qwen3.5 等模型，绘制自带聊天界面；同一推理核心也可作为命令行工具 bmllm 在电脑上运行、以 JNI 方式嵌入 Android 应用或在 QEMU 中模拟运行。支持 8 核推理、ARM NEON 后端、OpenAI 格式 API、USB 网页聊天界面与分布式推理。项目处于 alpha 阶段（0.1.0-alpha.2），裸机路径目前只验证了一款手机。
 
 ## 筛选速览
 
 | 维度 | 判定 | 备注 |
 |---|---|---|
-| AI 角色 | `ai-ecosystem` | LLM/agent 周边工具 |
+| AI 角色 | `ai-native` | 本体是模型或模型工具 |
 | 许可风险 | `permissive` | Apache-2.0 |
 | 部署形态 | `None` |  |
-| 模型依赖 | local-ok | 支持本地模型 |
+| 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |
 | 安装摩擦 | `high` | 编译与系统依赖俱全 |
 | 成熟度 | `idea` | |
 
 ## 能力要点
 
-- no_std Rust 内核经 USB 引导进 RAM，不写手机存储，长按电源键可回 Android
-- 一个推理核心四种运行形态：裸机、Android 应用、主机命令行、QEMU
-- ARM NEON/dot-product 后端与标量参考做 bit-identical 验证，GGUF 模型与 llama.cpp 输出对齐
-- 带 failsafe、热停机、触摸输入、USB 网页聊天与 OpenAI 兼容 API 等裸机功能
+- 同一 Rust 推理核心支持裸机内核、Android 应用、命令行与 QEMU 四种运行方式
+- 裸机模式下提供触摸/USB 串行输入、屏幕聊天界面、热保护与看门狗等 failsafe 机制
+- 支持 OpenAI 格式 API、USB 网页界面与跨设备的分布式推理
+- 标量与 ARM NEON/dot-product 量化后端，结果与 llama.cpp 按文档核对
 
 ## 适用场景
 
-- 研究无操作系统环境下 LLM 推理的极限性能
-- 在一台旧手机上做 bare-metal 系统开发实验
-- 在 QEMU 或自己电脑上体验裸机内核推理而不动手机
+- 在没有操作系统加载的手机上直接运行本地大模型
+- 研究裸机（bare-metal）ARM64 推理内核与系统开发
+- 在 Android 应用或电脑命令行中复用同一推理引擎
+- 用 QEMU 在无真机的情况下验证内核启动流程
 
 ## 场景标签
 
-`推理引擎` `模型量化` · 领域:训练与推理
+`推理引擎` · 领域:训练与推理
 
 ## 证据(README 行号)
 
-> L23: So we wrote a kernel in Rust that does one job: **think**. It loads into RAM
-> L71: All four share one inference core (`crates/inference-core`) with a portable
-> L23: So we wrote a kernel in Rust that does one job: **think**. It loads into RAM
+> L24: **baremetal.llm** is a Rust inference engine for GGUF models. The freestanding kernel loads into RAM over USB, star
+> L80: |**Bare metal**|Xiaomi POCO F3 (`alioth`, Snapdragon 870)|A freestanding `no_std` kernel, booted into RAM over USB.
+> L85: All four share one inference core (`crates/inference-core`) with a portable
 
 ## 星数曲线
 
 ```mermaid
 xychart-beta
-    title "quanliew28/baremetal.llm 星数(近 5 点)"
-    x-axis ["2026-12-23", "2026-12-24", "2026-12-25", "2026-12-26", "2026-12-27"]
-    y-axis "stars" 7 --> 275
-    line [29, 182, 231, 246, 253]
+    title "quanliew28/baremetal.llm 星数(近 6 点)"
+    x-axis ["2026-12-23", "2026-12-24", "2026-12-25", "2026-12-26", "2026-12-27", "2026-12-28"]
+    y-axis "stars" 6 --> 289
+    line [29, 182, 231, 246, 253, 266]
 ```
 
-2026-12-23 29 → 2026-12-27 253（+224）
+2026-12-23 29 → 2026-12-28 266（+237）
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-27 · 置信度 high · 依据 README sha `1ffbf3f25a4b` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-28 · 置信度 high · 依据 README sha `7bc645767391` · [字段定义](../../DATASET.md)*

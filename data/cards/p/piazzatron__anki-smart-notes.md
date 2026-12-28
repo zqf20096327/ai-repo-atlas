@@ -45,13 +45,13 @@
 
 ```mermaid
 xychart-beta
-    title "piazzatron/anki-smart-notes 星数(近 2 点)"
-    x-axis ["2026-11-28", "2026-12-27"]
+    title "piazzatron/anki-smart-notes 星数(近 3 点)"
+    x-axis ["2026-11-29", "2026-12-27", "2026-12-28"]
     y-axis "stars" 39 --> 42
-    line [40, 41]
+    line [40, 41, 40]
 ```
 
-2026-11-28 40 → 2026-12-27 41（+1）
+2026-11-29 40 → 2026-12-28 40（+0）
 
 
 ---

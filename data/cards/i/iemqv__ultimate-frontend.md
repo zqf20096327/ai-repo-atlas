@@ -44,13 +44,13 @@
 
 ```mermaid
 xychart-beta
-    title "iemqv/ultimate-frontend 星数(近 4 点)"
-    x-axis ["2026-11-28", "2026-11-29", "2026-12-07", "2026-12-27"]
-    y-axis "stars" 3 --> 9
-    line [4, 7, 8, 8]
+    title "iemqv/ultimate-frontend 星数(近 3 点)"
+    x-axis ["2026-11-29", "2026-12-07", "2026-12-28"]
+    y-axis "stars" 6 --> 9
+    line [7, 8, 8]
 ```
 
-2026-11-28 4 → 2026-12-27 8（+4）
+2026-11-29 7 → 2026-12-28 8（+1）
 
 
 ---

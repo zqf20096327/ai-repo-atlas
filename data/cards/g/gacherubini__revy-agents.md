@@ -44,13 +44,13 @@
 
 ```mermaid
 xychart-beta
-    title "gacherubini/revy-agents 星数(近 2 点)"
-    x-axis ["2026-12-26", "2026-12-27"]
-    y-axis "stars" 3 --> 7
-    line [4, 6]
+    title "gacherubini/revy-agents 星数(近 3 点)"
+    x-axis ["2026-12-26", "2026-12-27", "2026-12-28"]
+    y-axis "stars" 3 --> 9
+    line [4, 6, 8]
 ```
 
-2026-12-26 4 → 2026-12-27 6（+2）
+2026-12-26 4 → 2026-12-28 8（+4）
 
 
 ---

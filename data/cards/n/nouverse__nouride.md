@@ -1,10 +1,10 @@
 # nouverse/nouride
 
-⭐ 139 · TypeScript · NOASSERTION · 推送 2026-12-27 · [GitHub](https://github.com/nouverse/nouride) · [官网](https://nouride.com) · 组织维护 · 中文 README
+⭐ 139 · TypeScript · NOASSERTION · 推送 2026-12-27 · [GitHub](https://github.com/nouverse/nouride) · [官网](https://nouride.com) · 组织维护
 
-**在小盒子/迷你服务器上运行多 agent 的单进程 AI 守护程序**
+**在小型设备上运行多智能体 AI 的单守护进程**
 
-以单个二进制守护进程形式在自有小型设备（树莓派、Orange Pi、NUC、LXC 等）上运行多个 AI agent，每个 agent 有独立人格、模型、聊天应用与工具配置；内存起点 64 MB，空闲 CPU 占用低于单核 1%。通过 Telegram/Discord/WhatsApp/网页面板对话，支持高风险命令审批、自主 Mission、定时任务、webhook、本地记忆与技能池。内置 Nougate 网关，可用已有 Claude/ChatGPT/Copilot/Gemini/Kiro 订阅账号登录替代 API key；数据留在本机，密钥加密存储。提供 Linux/macOS 一行安装脚本、Docker 镜像与各平台 tarball；许可证为 FSL-1.1-ALv2，Pro 版组件不在开源仓库内。
+Nouride 以单个二进制守护进程在本机运行多个 AI agent，每个 agent 可配置各自的个性、模型、聊天渠道与工具；通过 Telegram、Discord、WhatsApp 或内置 web dashboard 交互。内置内存上限 64MB 的资源控制、危险命令审批、自主任务清单、本地记忆存储、技能/连接器池，以及可选的 Nougate LLM 网关（用已有订阅账号代替 API key）。面向在自有小型设备（树莓派、NUC 等）上自托管 agent 的 homelab 用户；注意 Pro 版组件不在开源仓库中。
 
 ## 筛选速览
 
@@ -20,40 +20,39 @@
 
 ## 能力要点
 
-- 单二进制守护进程，64 MB 内存起步，适合迷你设备
-- 多 agent 共享一个进程，各 agent 独立配置模型与聊天渠道
-- 高风险命令需在聊天或面板中逐次/永久审批
-- 内置 Nougate LLM 网关，支持订阅账号登录而非 API key
+- 单二进制守护进程，64MB 内存上限、空闲 CPU 占用低于单核 1%
+- 每个 agent 独立配置模型、聊天渠道与工具；多 agent 同房间可 @ 指定
+- Nougate 网关支持用 Claude/ChatGPT/Copilot/Gemini/Kiro 订阅账号代替 API key
+- 对话、记忆与密钥留在本机，密钥静态加密
 
 ## 适用场景
 
-- 在家庭 homelab 小设备上自托管 AI 助手
-- 通过 Telegram/Discord/WhatsApp 与自建 agent 对话
-- 给 agent 下达目标后由其按清单自主完成 Mission
-- 本地保存对话、记忆与密钥的数据主权场景
+- 在树莓派或迷你主机上自托管多个 AI agent
+- 通过 Telegram/Discord/WhatsApp 与本机 agent 对话
+- 让 agent 自主执行带清单的定时任务并审批危险操作
 
 ## 场景标签
 
-`多智能体` `AI 助手` · 领域:Agent 开发
+`多智能体` `聊天机器人` `AI 助手` · 领域:Agent 开发
 
 ## 证据(README 行号)
 
 > L7: Nouride runs a few AI agents on a small box you own, and uses very little of it.
-> L8: Chat with them on Telegram, Discord, WhatsApp or right in your browser.
 > L25:  A few agents, each its own. Every agent has its own personality, model, chat apps and tools. They all run in
+> L146: Every install carries the Nougate LLM gateway in the same process: model calls answered from inside the daemon, wi
 
 ## 星数曲线
 
 ```mermaid
 xychart-beta
     title "nouverse/nouride 星数(近 13 点)"
-    x-axis ["2026-11-28", "2026-12-02", "2026-12-03", "2026-12-04", "2026-12-07", "2026-12-10", "2026-12-15", "2026-12-18", "2026-12-21", "2026-12-22", "2026-12-23", "2026-12-26", "2026-12-27"]
+    x-axis ["2026-11-29", "2026-12-02", "2026-12-03", "2026-12-04", "2026-12-07", "2026-12-10", "2026-12-15", "2026-12-18", "2026-12-21", "2026-12-22", "2026-12-23", "2026-12-26", "2026-12-28"]
     y-axis "stars" 119 --> 140
     line [120, 122, 124, 126, 127, 130, 132, 134, 136, 137, 138, 139, 139]
 ```
 
-2026-11-28 120 → 2026-12-27 139（+19）
+2026-11-29 120 → 2026-12-28 139（+19）
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-06 · 置信度 high · 依据 README sha `424e9aaf582a` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-28 · 置信度 high · 依据 README sha `e096c29dffd7` · [字段定义](../../DATASET.md)*

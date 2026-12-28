@@ -45,13 +45,13 @@ OpenAssembler 是面向 NVIDIA A100（SM80）的开源编译器，将 typed Pyth
 
 ```mermaid
 xychart-beta
-    title "lucialuka/OpenAssembler 星数(近 3 点)"
-    x-axis ["2026-11-28", "2026-12-04", "2026-12-27"]
+    title "lucialuka/OpenAssembler 星数(近 4 点)"
+    x-axis ["2026-11-29", "2026-12-04", "2026-12-27", "2026-12-28"]
     y-axis "stars" 232 --> 236
-    line [233, 234, 235]
+    line [233, 234, 235, 235]
 ```
 
-2026-11-28 233 → 2026-12-27 235（+2）
+2026-11-29 233 → 2026-12-28 235（+2）
 
 
 ---

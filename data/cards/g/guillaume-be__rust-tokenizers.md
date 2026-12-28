@@ -44,13 +44,13 @@
 
 ```mermaid
 xychart-beta
-    title "guillaume-be/rust-tokenizers 星数(近 2 点)"
-    x-axis ["2026-11-28", "2026-12-27"]
+    title "guillaume-be/rust-tokenizers 星数(近 3 点)"
+    x-axis ["2026-11-29", "2026-12-27", "2026-12-28"]
     y-axis "stars" 343 --> 346
-    line [344, 345]
+    line [344, 345, 345]
 ```
 
-2026-11-28 344 → 2026-12-27 345（+1）
+2026-11-29 344 → 2026-12-28 345（+1）
 
 
 ---

@@ -2,9 +2,9 @@
 
 ⭐ 140 · Rust · MIT · 推送 2026-12-27 · [GitHub](https://github.com/Mechres/ocak) · [官网](https://ocak.mechres.dev/) · 个人维护
 
-**为消费级 GPU 用户从零实现的 Rust LLM 推理引擎与 API 服务器**
+**Rust 编写的本地 LLM 推理引擎与 OpenAI/Anthropic 兼容服务器**
 
-以 Rust 从零编写的 LLM 推理引擎与 API 服务器，通过自研 GLSL/Vulkan 计算着色器在 GPU 上运行 GGUF 模型，无需 CUDA/ROCm/llama.cpp，另提供可选 HIP 后端与 x86-64 CPU 回退。对外提供 OpenAI 与 Anthropic 兼容 API，支持投机解码（MTP、DFlash、prompt-lookup）、KV 缓存量化、连续批处理、Prometheus 指标、内置 Web UI 与模型下载。面向在消费级 AMD/NVIDIA 显卡上本地运行 1.7B–95B 参数模型的用户，提供预编译二进制与源码构建两种方式。
+从零以 Rust 实现的 LLM 推理引擎和 API 服务器：通过自研 Vulkan 计算着色器（130+ GLSL）在 GPU 上运行 GGUF 模型，无需 CUDA/ROCm/llama.cpp，另有可选 HIP 后端与 x86-64 CPU 回退。支持 44 种模型架构（含 MoE、混合架构）、多种投机解码策略、长上下文 KV 量化与专家显存预算，可在超显存的 MoE 模型上运行。对外提供 OpenAI/Anthropic 兼容 API、Web UI、下载页与 Prometheus 指标。提供 Linux/Windows 预编译二进制一键安装脚本，或从源码构建（需 Rust 与 Vulkan 1.3 驱动）。
 
 ## 筛选速览
 
@@ -20,17 +20,16 @@
 
 ## 能力要点
 
-- 自研 130+ GLSL 计算着色器驱动 Vulkan，无需 CUDA/ROCm/llama.cpp 构建
-- OpenAI/Anthropic 兼容 API 与 Claude Code/OpenCode 等客户端的 connect 配置写入
-- 支持 43 种模型架构、24 种权重量化格式，含图像/音频输入
-- 投机解码与 KV 缓存量化（hq4/hk8v4/hk4v2）支持 12 GB 显卡上的长上下文
+- 自研 130+ GLSL Vulkan 计算着色器，无 CUDA/ROCm/llama.cpp 依赖
+- OpenAI 与 Anthropic 兼容 API（chat/completions/embeddings/audio、工具调用、流式）
+- 44 种模型架构，支持 MoE 专家自动显存预算与主机内存溢出
+- 多种无损投机解码（MTP、DFlash、prompt-lookup）与 KV 量化长上下文
 
 ## 适用场景
 
-- 在消费级 AMD 显卡上本地运行 MoE 大模型并提供 API 服务
-- 为 Claude Code 等编码 agent 接入本地模型
-- 在低显存显卡上运行超出显存容量的混合专家模型
-- 替代云端 API 在本地部署 Whisper 语音转写与多模态输入
+- 在消费级 AMD GPU 上本地运行 GGUF 模型
+- 为 Claude Code/OpenCode 等编码 agent 提供本地模型端点
+- 通过内置 Web UI 聊天并从 Hugging Face 下载模型
 
 ## 场景标签
 
@@ -46,14 +45,14 @@
 
 ```mermaid
 xychart-beta
-    title "Mechres/ocak 星数(近 11 点)"
-    x-axis ["2026-12-14", "2026-12-18", "2026-12-19", "2026-12-20", "2026-12-21", "2026-12-22", "2026-12-23", "2026-12-24", "2026-12-25", "2026-12-26", "2026-12-27"]
-    y-axis "stars" 0 --> 148
-    line [4, 16, 48, 102, 110, 122, 125, 127, 130, 133, 135]
+    title "Mechres/ocak 星数(近 12 点)"
+    x-axis ["2026-12-14", "2026-12-18", "2026-12-19", "2026-12-20", "2026-12-21", "2026-12-22", "2026-12-23", "2026-12-24", "2026-12-25", "2026-12-26", "2026-12-27", "2026-12-28"]
+    y-axis "stars" 0 --> 153
+    line [4, 16, 48, 102, 110, 122, 125, 127, 130, 133, 135, 140]
 ```
 
-2026-12-14 4 → 2026-12-27 135（+131）
+2026-12-14 4 → 2026-12-28 140（+136）
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-27 · 置信度 high · 依据 README sha `dbbf26845a53` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-28 · 置信度 high · 依据 README sha `9de185dfd9b9` · [字段定义](../../DATASET.md)*

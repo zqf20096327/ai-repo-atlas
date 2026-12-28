@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "matlab-deep-learning/Pretrained-YOLOv8-Network-For-Object-Detection 星数(近 2 点)"
-    x-axis ["2026-11-28", "2026-12-27"]
+    x-axis ["2026-11-29", "2026-12-28"]
     y-axis "stars" 69 --> 71
     line [70, 70]
 ```
 
-2026-11-28 70 → 2026-12-27 70（+0）
+2026-11-29 70 → 2026-12-28 70（+0）
 
 
 ---

@@ -41,6 +41,18 @@
 > L83: AlongDesk includes a background automation runtime for AI agents and desktop automation tools. The release ships wi
 > L96: AlongDesk supports Windows 10 and 11 x64. The release includes the .NET 10 Desktop Runtime, and the host runs as ad
 
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "HaoW-Tao/AlongDesk 星数(近 2 点)"
+    x-axis ["2026-12-27", "2026-12-28"]
+    y-axis "stars" 8 --> 38
+    line [10, 36]
+```
+
+2026-12-27 10 → 2026-12-28 36（+26）
+
 
 ---
 *卡片 v1 · prompt 1.4 · 生成 2026-12-26 · 置信度 high · 依据 README sha `76cbe49f8f31` · [字段定义](../../DATASET.md)*

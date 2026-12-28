@@ -44,13 +44,13 @@ MemDock 是一个 MCP 服务器与 CLI 工具，为 Claude Code、Cursor、Codex
 
 ```mermaid
 xychart-beta
-    title "littleshell112/MemDock 星数(近 3 点)"
-    x-axis ["2026-12-25", "2026-12-26", "2026-12-27"]
-    y-axis "stars" 4 --> 23
-    line [5, 7, 22]
+    title "littleshell112/MemDock 星数(近 4 点)"
+    x-axis ["2026-12-25", "2026-12-26", "2026-12-27", "2026-12-28"]
+    y-axis "stars" 3 --> 31
+    line [5, 7, 22, 29]
 ```
 
-2026-12-25 5 → 2026-12-27 22（+17）
+2026-12-25 5 → 2026-12-28 29（+24）
 
 
 ---

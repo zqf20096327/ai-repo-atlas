@@ -46,12 +46,12 @@ StarCi harness 是一个 npm 分发的 CLI（starci-harness），用于在隔离
 ```mermaid
 xychart-beta
     title "starci183/starci-harness 星数(近 3 点)"
-    x-axis ["2026-11-28", "2026-12-10", "2026-12-27"]
+    x-axis ["2026-11-29", "2026-12-10", "2026-12-28"]
     y-axis "stars" 16 --> 20
     line [17, 19, 19]
 ```
 
-2026-11-28 17 → 2026-12-27 19（+2）
+2026-11-29 17 → 2026-12-28 19（+2）
 
 
 ---

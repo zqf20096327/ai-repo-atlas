@@ -44,13 +44,13 @@
 
 ```mermaid
 xychart-beta
-    title "SamanKhamesian/Credit-Card-Fraud-Detection 星数(近 5 点)"
-    x-axis ["2026-11-28", "2026-11-29", "2026-11-30", "2026-12-25", "2026-12-27"]
-    y-axis "stars" 11 --> 15
-    line [14, 12, 13, 12, 12]
+    title "SamanKhamesian/Credit-Card-Fraud-Detection 星数(近 4 点)"
+    x-axis ["2026-11-29", "2026-11-30", "2026-12-25", "2026-12-28"]
+    y-axis "stars" 11 --> 14
+    line [12, 13, 12, 12]
 ```
 
-2026-11-28 14 → 2026-12-27 12（-2）
+2026-11-29 12 → 2026-12-28 12（+0）
 
 
 ---

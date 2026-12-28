@@ -45,13 +45,13 @@ MCP 服务器，扫描目录中的 Oracle Forms 二进制模块（.fmb/.mmb/.pll
 
 ```mermaid
 xychart-beta
-    title "aoreshkov/oracle-forms-mcp 星数(近 5 点)"
-    x-axis ["2026-11-28", "2026-11-29", "2026-12-17", "2026-12-25", "2026-12-27"]
-    y-axis "stars" 10 --> 15
-    line [11, 12, 13, 14, 14]
+    title "aoreshkov/oracle-forms-mcp 星数(近 4 点)"
+    x-axis ["2026-11-29", "2026-12-17", "2026-12-25", "2026-12-28"]
+    y-axis "stars" 11 --> 15
+    line [12, 13, 14, 14]
 ```
 
-2026-11-28 11 → 2026-12-27 14（+3）
+2026-11-29 12 → 2026-12-28 14（+2）
 
 
 ---

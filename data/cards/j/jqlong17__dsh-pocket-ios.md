@@ -41,6 +41,18 @@
 > L120: ## 连接 Claude Code / Codex / Antigravity（通用 ACP 桥接）
 > L122: 除原生支持 DSH 外，也支持通过标准 **ACP（Agent Client Protocol）** 直连电脑上运行的本地 AI 编程 Agent（包括 **Claude Code、Codex、Gemini CLI、Google
 
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "jqlong17/dsh-pocket-ios 星数(近 2 点)"
+    x-axis ["2026-12-27", "2026-12-28"]
+    y-axis "stars" 9 --> 11
+    line [10, 10]
+```
+
+2026-12-27 10 → 2026-12-28 10（+0）
+
 
 ---
 *卡片 v1 · prompt 1.4 · 生成 2026-12-27 · 置信度 high · 依据 README sha `7eff5f722d4c` · [字段定义](../../DATASET.md)*

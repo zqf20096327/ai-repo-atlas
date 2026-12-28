@@ -45,13 +45,13 @@
 
 ```mermaid
 xychart-beta
-    title "prooflinedev/session-recorder-chrome-extension 星数(近 6 点)"
-    x-axis ["2026-11-28", "2026-11-29", "2026-12-06", "2026-12-15", "2026-12-18", "2026-12-27"]
-    y-axis "stars" 20 --> 26
-    line [21, 22, 23, 24, 25, 25]
+    title "prooflinedev/session-recorder-chrome-extension 星数(近 5 点)"
+    x-axis ["2026-11-29", "2026-12-06", "2026-12-15", "2026-12-18", "2026-12-28"]
+    y-axis "stars" 21 --> 26
+    line [22, 23, 24, 25, 25]
 ```
 
-2026-11-28 21 → 2026-12-27 25（+4）
+2026-11-29 22 → 2026-12-28 25（+3）
 
 
 ---

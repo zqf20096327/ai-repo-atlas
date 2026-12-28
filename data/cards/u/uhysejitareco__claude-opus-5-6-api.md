@@ -40,6 +40,18 @@
 > L21: ## How to get an API key and call the model
 > L38: ## API code examples
 
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "uhysejitareco/claude-opus-5-6-api 星数(近 2 点)"
+    x-axis ["2026-12-27", "2026-12-28"]
+    y-axis "stars" 51 --> 53
+    line [52, 52]
+```
+
+2026-12-27 52 → 2026-12-28 52（+0）
+
 
 ---
 *卡片 v1 · prompt 1.4 · 生成 2026-12-26 · 置信度 high · 依据 README sha `fbd7481c7563` · [字段定义](../../DATASET.md)*

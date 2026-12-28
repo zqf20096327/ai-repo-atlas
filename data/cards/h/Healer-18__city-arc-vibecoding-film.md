@@ -40,6 +40,18 @@
 > L12: > 本仓库是按公开教程方法封装的 Skill，含完整参数规范与避坑经验，可直接放入 AI Agent 的 skills 目录使用。方法灵感来自薛猫的城市弧线动态大片教程，特此致谢。
 > L47: 换城市时套 pack_01 换槽位，先出底图过闸门 1；刷到新爆款，拆解后扩 pack_02。把整个目录放入你的 AI Agent skills 目录即可触发使用。
 
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "Healer-18/city-arc-vibecoding-film 星数(近 2 点)"
+    x-axis ["2026-12-27", "2026-12-28"]
+    y-axis "stars" 8 --> 10
+    line [9, 9]
+```
+
+2026-12-27 9 → 2026-12-28 9（+0）
+
 
 ---
 *卡片 v1 · prompt 1.4 · 生成 2026-12-26 · 置信度 high · 依据 README sha `8ca3728e8494` · [字段定义](../../DATASET.md)*

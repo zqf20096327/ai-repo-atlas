@@ -46,12 +46,12 @@ PyTorch 实现的频带切分式音乐源分离模型包：以 BandSplitRotator 
 ```mermaid
 xychart-beta
     title "hunterhogan/hunterFormsBS 星数(近 2 点)"
-    x-axis ["2026-11-28", "2026-12-27"]
+    x-axis ["2026-11-29", "2026-12-28"]
     y-axis "stars" 13 --> 15
     line [14, 14]
 ```
 
-2026-11-28 14 → 2026-12-27 14（+0）
+2026-11-29 14 → 2026-12-28 14（+0）
 
 
 ---

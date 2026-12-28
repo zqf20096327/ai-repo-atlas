@@ -45,13 +45,13 @@ synthcity 是一个 Python 库（要求 Python 3.8+），用于生成和评估�
 
 ```mermaid
 xychart-beta
-    title "vanderschaarlab/synthcity 星数(近 3 点)"
-    x-axis ["2026-11-28", "2026-12-16", "2026-12-27"]
+    title "vanderschaarlab/synthcity 星数(近 4 点)"
+    x-axis ["2026-11-29", "2026-12-16", "2026-12-27", "2026-12-28"]
     y-axis "stars" 702 --> 705
-    line [703, 704, 703]
+    line [703, 704, 703, 703]
 ```
 
-2026-11-28 703 → 2026-12-27 703（+0）
+2026-11-29 703 → 2026-12-28 703（+0）
 
 
 ---

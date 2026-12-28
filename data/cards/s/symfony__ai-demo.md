@@ -47,12 +47,12 @@ symfony 官方维护的 Symfony AI 组件演示应用：以 Symfony 8.2 + Twig L
 ```mermaid
 xychart-beta
     title "symfony/ai-demo 星数(近 2 点)"
-    x-axis ["2026-11-28", "2026-12-27"]
+    x-axis ["2026-11-29", "2026-12-28"]
     y-axis "stars" 47 --> 49
     line [48, 48]
 ```
 
-2026-11-28 48 → 2026-12-27 48（+0）
+2026-11-29 48 → 2026-12-28 48（+0）
 
 
 ---

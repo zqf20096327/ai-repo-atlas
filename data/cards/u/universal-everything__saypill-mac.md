@@ -40,6 +40,18 @@
 > L3: **Talk. Your Mac types.** Free dictation for your Mac: hold **Fn**, say it, done. No cloud, no account, and your voi
 > L13: - **Swappable speech models:** Cohere Transcribe 2.0 Nano (454 MB, 14 languages) or Parakeet Ultra (632 MB, 25 lang
 
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "universal-everything/saypill-mac 星数(近 2 点)"
+    x-axis ["2026-12-27", "2026-12-28"]
+    y-axis "stars" 18 --> 22
+    line [19, 21]
+```
+
+2026-12-27 19 → 2026-12-28 21（+2）
+
 
 ---
 *卡片 v1 · prompt 1.4 · 生成 2026-12-26 · 置信度 high · 依据 README sha `739ff016356e` · [字段定义](../../DATASET.md)*

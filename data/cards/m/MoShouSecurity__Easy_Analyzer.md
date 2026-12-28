@@ -46,13 +46,13 @@ Rust 编写的应急响应分析工具，提供 CLI 与桌面 GUI 两种形态�
 
 ```mermaid
 xychart-beta
-    title "MoShouSecurity/Easy_Analyzer 星数(近 3 点)"
-    x-axis ["2026-11-28", "2026-11-29", "2026-12-27"]
-    y-axis "stars" 31 --> 34
-    line [32, 33, 33]
+    title "MoShouSecurity/Easy_Analyzer 星数(近 2 点)"
+    x-axis ["2026-11-29", "2026-12-28"]
+    y-axis "stars" 32 --> 34
+    line [33, 33]
 ```
 
-2026-11-28 32 → 2026-12-27 33（+1）
+2026-11-29 33 → 2026-12-28 33（+0）
 
 
 ---

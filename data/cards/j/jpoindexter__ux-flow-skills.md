@@ -41,6 +41,18 @@
 > L34: Each skill follows the Agent Skills specification: a directory with a `SKILL.md` containing YAML frontmatter (`name
 > L45: Because it's plain markdown with standard frontmatter, any agent that can read files can use these — skill-aware ha
 
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "jpoindexter/ux-flow-skills 星数(近 2 点)"
+    x-axis ["2026-12-27", "2026-12-28"]
+    y-axis "stars" 9 --> 11
+    line [10, 10]
+```
+
+2026-12-27 10 → 2026-12-28 10（+0）
+
 
 ---
 *卡片 v1 · prompt 1.4 · 生成 2026-12-26 · 置信度 high · 依据 README sha `69470438c390` · [字段定义](../../DATASET.md)*

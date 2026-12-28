@@ -2,9 +2,9 @@
 
 ⭐ 119 · Python · BSD-3-Clause · 推送 2026-12-27 · [GitHub](https://github.com/Sets88/sets88_telegram_bot) · 个人维护
 
-**个人 Telegram 机器人，提供多模型 AI 助手对话与多媒体生成**
+**个人 Telegram 多模型 AI 助手机器人**
 
-部署在自有服务器上的个人 Telegram 机器人，接入 OpenAI、Anthropic、Replicate 及本地 Ollama 模型，在聊天中提供流式回答、函数调用、图像分析与语音处理等能力。内置记忆系统、17 个 AI 角色、按用户与功能的权限控制；可生成并托管 Web 应用（Telegram Mini Apps），支持视频/音乐生成与视频下载。配置通过 config.json 完成，需注册 Telegram bot 并按需填入各模型 API key。
+面向个人用户部署的 Telegram 机器人，接入 OpenAI、Anthropic、Replicate 与本地 Ollama 模型，提供流式回答、图像分析与生成、语音转写与合成、视频/音乐生成、网页阅读、PDF 等文档解析、跨会话记忆、17 个可自定义 AI 人设及按用户/功能的细粒度权限控制。可通过自然语言生成 HTML/JS/CSS 应用并以 Telegram Mini Apps 形式托管在聊天内。部署方式为克隆仓库、在 config.json 配置各服务密钥与允许的用户 ID，运行 run.sh 启动；README 自述处于永久概念验证阶段。
 
 ## 筛选速览
 
@@ -20,39 +20,39 @@
 
 ## 能力要点
 
-- 接入 OpenAI、Anthropic、Ollama 本地模型与 Replicate 多类模型
-- 函数调用与工具：LLM 可生成图像、搜索网页、生成 Web 应用
-- 跨会话记忆系统与按用户/功能的权限控制
-- 语音通话、语音转文本/文本转语音及 PDF/Word/Excel 文档读取
+- 接入 OpenAI、Anthropic、Replicate 与本地 Ollama 多类模型
+- 在 Telegram 内生成并托管 Web 应用（Mini Apps），提供内置 REST API
+- 语音转写/合成与实时语音通话，模型可在 Capabilities 菜单中自选
+- 跨会话记忆、17 个 AI 人设与按用户的权限系统
 
 ## 适用场景
 
-- 在 Telegram 里用多个 AI 模型对话与生成图片/语音
-- 把个人账号信息（兴趣、偏好）交给 agent 管理
-- 用自然语言生成可在聊天中打开的 Web 小应用
+- 为个人或小范围用户搭建多模型 Telegram AI 助手
+- 在聊天中直接生成并分享小型 Web 应用
+- 通过语音通话与 AI 对话并进行图像/文档分析
 
 ## 场景标签
 
-`AI 助手` `图像生成` · 领域:对话与助手
+`AI 助手` `语音 Agent` `文档解析` `语音识别` · 领域:对话与助手
 
 ## 证据(README 行号)
 
 > L1: Personal Telegram bot with a comprehensive AI assistant platform:
-> L4: - **OpenAI Models**: GPT-4, GPT-5, O3, O4-mini, DALL-E, Whisper, TTS
 > L10: - **Function Calling & Tools**: LLM models can call functions, generate images, search web
+> L27: The bot can generate and host fully functional web applications directly in Telegram:
 
 ## 星数曲线
 
 ```mermaid
 xychart-beta
     title "Sets88/sets88_telegram_bot 星数(近 2 点)"
-    x-axis ["2026-11-28", "2026-12-27"]
+    x-axis ["2026-11-29", "2026-12-28"]
     y-axis "stars" 118 --> 120
     line [119, 119]
 ```
 
-2026-11-28 119 → 2026-12-27 119（+0）
+2026-11-29 119 → 2026-12-28 119（+0）
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-27 · 置信度 high · 依据 README sha `94dd1d8a758f` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-28 · 置信度 high · 依据 README sha `502a8afa1a40` · [字段定义](../../DATASET.md)*

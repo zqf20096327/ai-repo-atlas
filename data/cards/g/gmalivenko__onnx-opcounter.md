@@ -43,13 +43,13 @@
 
 ```mermaid
 xychart-beta
-    title "gmalivenko/onnx-opcounter 星数(近 3 点)"
-    x-axis ["2026-11-28", "2026-11-29", "2026-12-27"]
-    y-axis "stars" 93 --> 96
-    line [95, 94, 94]
+    title "gmalivenko/onnx-opcounter 星数(近 2 点)"
+    x-axis ["2026-11-29", "2026-12-28"]
+    y-axis "stars" 93 --> 95
+    line [94, 94]
 ```
 
-2026-11-28 95 → 2026-12-27 94（-1）
+2026-11-29 94 → 2026-12-28 94（+0）
 
 
 ---

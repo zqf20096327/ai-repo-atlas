@@ -2,9 +2,9 @@
 
 ⭐ 98 · TypeScript · MIT · 推送 2026-12-27 · [GitHub](https://github.com/Codara-Solutions/codara-studio) · [官网](https://studio.codarasolutions.com) · 组织维护
 
-**统一管理多个 AI 编码代理的桌面工作台**
+**给开发者的 AI 编码代理桌面控制台：一窗监督多个 agent**
 
-基于 Electron 的桌面应用，将 Claude Code、Codex、Grok、Pi、Oh My Pi、Antigravity 六个编码代理 CLI 汇集在同一窗口，提供聊天/终端双视图、任务看板（依赖仓库内 .codara/verify.json 检查通过才移入 Done）、逐行变更评审、Git/GitHub 操作、内置浏览器预览与代理 MCP 操控、SSH 工作区与手机配对、定时/Git 事件触发的自动化。macOS 与 Windows 提供下载，Linux 需从源码构建 AppImage；运行依赖本机已安装的各代理 CLI。
+Electron 桌面应用，把 Claude Code、Codex、Grok、Pi 等本机已装的 agent CLI 并排运行，配套 Chat/Terminal 双视图、任务看板、变更评审、Git/GitHub、文件与 Jupyter 笔记本编辑、内置浏览器预览以及 SSH 远程工作区。关键机制：通过 MCP server 让 agent 调用浏览器与工具；`.codara/verify.json` 中的仓库检查通过后任务才进入 Done；任务可配独立 Git worktree 并行。限制：Windows 下 Chat 为只读，Linux 需自行从源码构建。
 
 ## 筛选速览
 
@@ -20,40 +20,39 @@
 
 ## 能力要点
 
-- 一个窗口运行六个编码代理 CLI，Chat 与 Terminal 视图共享同一会话
-- 任务看板由仓库内 verify.json 检查结果驱动状态流转
-- 内置浏览器供代理通过 MCP 服务器打开页面、点击、截图并读取控制台
-- 支持 SSH 工作区、手机配对访问与定时/Git 事件自动化
+- 一窗并排运行六个 agent CLI（Claude Code/Codex/Grok/Pi 等），Chat 与 Terminal 同会话可切换
+- 任务看板以 `.codara/verify.json` 中仓库检查通过为准才标记 Done
+- 内置浏览器与 MCP server，agent 可打开页面、点击、截图并读取控制台
+- 多账号管理、token 用量统计与定时/文件变更触发的 Automations
 
 ## 适用场景
 
-- 同时监督多个编码代理并行处理不同任务
-- 在看板上给代理派发任务并以仓库检查作为完成标准
-- 在手机上跟进代理运行、处理终端与 PR
-- 把重复性作业配置为按计划或 Git 事件自动执行
+- 在同一窗口监督多个编码 agent 并行处理不同任务
+- 用看板给 agent 派活并以 CI 检查自动验收
+- 通过浏览器预览给 agent 圈点网页元素反馈修改
+- 用 SSH 工作区在远程机器上跑 agent 并用 tmux 保持会话
 
 ## 场景标签
 
-`编码 Agent` `多智能体` · 领域:Agent 开发
+`编码 Agent` · 领域:编码与开发
 
 ## 证据(README 行号)
 
-> L3: Codara Studio is a desktop workspace for coding agents. Run Claude Code,
-> L32: starting a second one. Studio runs the agent CLIs installed on your computer.
-> L43:  existing agent through Studio's MCP server.
+> L31: Studio runs the agent CLIs installed on your computer with the accounts you
+> L130: Agents connected to Studio's MCP server can open pages,
 
 ## 星数曲线
 
 ```mermaid
 xychart-beta
     title "Codara-Solutions/codara-studio 星数(近 6 点)"
-    x-axis ["2026-12-16", "2026-12-17", "2026-12-18", "2026-12-19", "2026-12-25", "2026-12-27"]
-    y-axis "stars" 69 --> 99
-    line [71, 84, 97, 96, 97, 97]
+    x-axis ["2026-12-16", "2026-12-17", "2026-12-18", "2026-12-19", "2026-12-25", "2026-12-28"]
+    y-axis "stars" 69 --> 100
+    line [71, 84, 97, 96, 97, 98]
 ```
 
-2026-12-16 71 → 2026-12-27 97（+26）
+2026-12-16 71 → 2026-12-28 98（+27）
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-22 · 置信度 high · 依据 README sha `c3866e01e328` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-28 · 置信度 high · 依据 README sha `d625f6055190` · [字段定义](../../DATASET.md)*

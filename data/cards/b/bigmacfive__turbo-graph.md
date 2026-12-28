@@ -46,12 +46,12 @@ turbovec 的 fork，保留 TurboQuant 编码/搜索核心，叠加图记忆层�
 ```mermaid
 xychart-beta
     title "bigmacfive/turbo-graph 星数(近 2 点)"
-    x-axis ["2026-11-28", "2026-12-27"]
+    x-axis ["2026-11-29", "2026-12-28"]
     y-axis "stars" 49 --> 51
     line [50, 50]
 ```
 
-2026-11-28 50 → 2026-12-27 50（+0）
+2026-11-29 50 → 2026-12-28 50（+0）
 
 
 ---

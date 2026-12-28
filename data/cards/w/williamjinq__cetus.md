@@ -1,10 +1,10 @@
 # williamjinq/cetus
 
-⭐ 153 · TypeScript · MIT · 推送 2026-12-27 · [GitHub](https://github.com/williamjinq/cetus) · [官网](https://cetus.run) · 个人维护 · 中文 README
+⭐ 153 · TypeScript · MIT · 推送 2026-12-27 · [GitHub](https://github.com/williamjinq/cetus) · [官网](https://cetus.run) · 个人维护
 
-**macOS 桌面客户端：统一管理与审批多个 coding agent 的工作**
+**macOS 桌面客户端：统一管理多个编码 agent 运行时**
 
-Cetus 是面向 macOS 的桌面客户端，用于审阅和管理多个 agent 运行时（Claude Code、Codex、DeepSeek Harness、OpenCode、Grok Build、Kimi CLI、Antigravity 及内置运行时）的工作产出。核心机制：权限提示与问题以卡片形式集中呈现、In progress/Needs review/Done 审阅看板、按会话的 git worktree 实现并行运行互不冲突、定时任务（cron/at/every/daily）落回同一看板、全局热键唤起的 Quick Launcher 附带屏幕上下文（Apple Vision 本地 OCR）。要求 Apple Silicon 与 macOS 13+，以 dmg 安装包分发，复用用户已登录的 CLI 账号。
+Cetus 是一款 macOS 桌面应用，把 Claude Code、Codex、DeepSeek Harness 等多个 agent CLI 运行时汇总到同一窗口：复用用户已安装并登录的 CLI 的账号、模型与工具，提供统一的通知与审批收件箱、评审看板（In progress/Needs review/Done）、按会话的 git worktree 并行运行、定时自动化任务（at/every/cron）、全局热键快速启动器，以及 iPhone 配套应用通过端到端加密配对处理审批。另提供 RSI 项目（带试运行机制的自改进循环，标注为 beta）。需 Apple Silicon Mac 与 macOS 13+，通过 dmg 安装。
 
 ## 筛选速览
 
@@ -20,16 +20,17 @@ Cetus 是面向 macOS 的桌面客户端，用于审阅和管理多个 agent 运
 
 ## 能力要点
 
-- 一个窗口接入多种 agent 运行时，复用已安装 CLI 的登录与工具
-- 按会话 git worktree 支持多 agent 并行编辑同一仓库
-- 定时/重复任务与长周期目标（Owners）自动排程并产出周报
-- iPhone 伴侣应用经端到端加密配对，锁屏可审批
+- 一个窗口接入多个已安装的 agent CLI 运行时，复用其登录与模型
+- 审批、提问、待评审工作统一收件箱，支持 iPhone 锁屏审批
+- 按会话 git worktree 实现多 agent 并行编辑同一仓库
+- 内置运行时支持 30+ 模型提供方；屏幕上下文经 Apple Vision 本地 OCR
 
 ## 适用场景
 
-- 同时使用多个 coding agent 时统一处理权限提示与审阅
-- 把常用提示词设为定时任务并集中查看结果
-- 让 agent 长期推进一个目标并按周审查进展
+- 同时使用 Claude Code 与 Codex 时集中处理权限请求与任务评审
+- 把重复提示词设为 cron 定时任务并在看板回收结果
+- 多 agent 并行改同一个仓库而互不冲突
+- 在手机上审批 agent 的 git push 等操作
 
 ## 场景标签
 
@@ -37,21 +38,22 @@ Cetus 是面向 macOS 的桌面客户端，用于审阅和管理多个 agent 运
 
 ## 证据(README 行号)
 
-> L5:  Cetus is a desktop client for reviewing and managing the work of every agent you run — Claude Code, Codex, DeepSeek
-> L36: - **Every runtime in one window.** Use the CLI you already have installed and signed in to. Cetus reuses its login,
+> L47: Cetus is built for the human side of the loop: a real desktop app where every agent's work is easy to read, easy to
+> L55: - **Every runtime in one window.** Use the CLI you already have installed and signed in to. Cetus reuses its login,
+> L99: - **30+ model providers** for the built-in runtime, including Anthropic, OpenAI, Google, Bedrock, Ollama, LM Studio
 
 ## 星数曲线
 
 ```mermaid
 xychart-beta
     title "williamjinq/cetus 星数(近 4 点)"
-    x-axis ["2026-12-09", "2026-12-16", "2026-12-18", "2026-12-27"]
+    x-axis ["2026-12-09", "2026-12-16", "2026-12-18", "2026-12-28"]
     y-axis "stars" 150 --> 154
-    line [153, 152, 151, 151]
+    line [153, 152, 151, 153]
 ```
 
-2026-12-09 153 → 2026-12-27 151（-2）
+2026-12-09 153 → 2026-12-28 153（+0）
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-23 · 置信度 high · 依据 README sha `5d0f84a1c3fb` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-28 · 置信度 high · 依据 README sha `42d2c33ac9e1` · [字段定义](../../DATASET.md)*

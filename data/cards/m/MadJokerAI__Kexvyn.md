@@ -42,6 +42,18 @@
 > L10: especially **ComfyUI** users. The Gallery reads the prompts saved inside ComfyUI files, and the Feed page watches
 > L130: **Generate again with ComfyUI** (experimental, off at first: turn it on in Settings, under ComfyUI)
 
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "MadJokerAI/Kexvyn 星数(近 2 点)"
+    x-axis ["2026-12-27", "2026-12-28"]
+    y-axis "stars" 2 --> 4
+    line [3, 3]
+```
+
+2026-12-27 3 → 2026-12-28 3（+0）
+
 
 ---
 *卡片 v1 · prompt 1.4 · 生成 2026-12-27 · 置信度 mid · 依据 README sha `d541dce0d381` · [字段定义](../../DATASET.md)*

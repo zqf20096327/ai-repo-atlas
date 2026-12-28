@@ -2,9 +2,9 @@
 
 ⭐ 149 · Go · MIT · 推送 2026-12-27 · [GitHub](https://github.com/Limbo0x01/osm) · 个人维护
 
-**终端里的开源漏洞赏金 AI agent：侦察、挖洞、取证**
+**终端里的 AI 漏洞赏金 agent：自动侦察并取证漏洞**
 
-osm 是运行在终端的开源 bug bounty / 渗透测试 / CTF agent：在 bubblewrap 沙箱内执行真实命令、读取返回并推进侦察、爬取、漏洞测试流程，对 IDOR、XSS、SSRF、SQL 注入等类别用真实证据自证（模型不决定何为漏洞）。内置 94 个 playbook 与离线知识库，提供四种执行模式、最多 4 个 helper agents、可复用的经验教训存储。要求 Linux 与 Go 1.22+ 构建，支持托管 API 或本机模型服务；任何可调用工具的模型皆可，benchmark 与自测脚本随仓库提供。
+以 Go 编写的开源命令行 agent，面向漏洞赏金、渗透测试与 CTF 场景：读取授权范围内的目标后执行侦察（域名、主机、端口），按 94 个 playbook 爬取并测试，对 IDOR、XSS、SSRF、SQL 注入等漏洞给出真实证据而非仅凭模型判断。每条命令在 bubblewrap 沙箱内运行，网络仅可达 scope 内目标，提供四种执行确认模式。通过 /connect 选择模型 provider（云端 API 或本机模型服务器），支持 Claude Code 经 MCP 引导、最多 4 个辅助 agent 分工与本地离线知识库检索。仅支持 Linux。
 
 ## 筛选速览
 
@@ -20,17 +20,16 @@ osm 是运行在终端的开源 bug bounty / 渗透测试 / CTF agent：在 bubb
 
 ## 能力要点
 
-- 对 IDOR、XSS、SSRF、SQL 注入等 8 类漏洞以真实证据自证，94 个 playbook 覆盖更多类别
-- 沙箱限制：文件只读、网络仅达 scope 内目标，四种执行权限模式
-- 支持任意模型：Claude、GPT、Gemini、OpenRouter 或本机模型服务，每请求约 1.1K token 开销
-- Claude Code 可通过 MCP 引导 osm，最多 4 个 helper agents 并行分工
+- 对 IDOR、XSS、SSRF、SQL 注入等漏洞类别做证据自校验
+- bubblewrap 沙箱：文件只读、网络限定在 scope 内
+- 支持任意模型：Claude/GPT/Gemini/OpenRouter 或本机模型
+- 94 个 playbook 与离线知识库检索，可保存经验教训
 
 ## 适用场景
 
-- 在授权的 bug bounty 范围内自动侦察并寻找访问控制漏洞
-- CTF 练习靶场中自动化取证拿 flag
-- 接入本地模型离线做渗透测试任务
-- 将 osm 挂为 Claude Code 的 MCP server 让 Claude 引导测试方向
+- 在赏金项目 scope 内自动化侦察与漏洞验证
+- CTF 练习中让 agent 找到并证明 flag
+- 本地模型驱动的授权渗透测试流程
 
 ## 场景标签
 
@@ -39,21 +38,20 @@ osm 是运行在终端的开源 bug bounty / 渗透测试 / CTF agent：在 bubb
 ## 证据(README 行号)
 
 > L31: osm is an open-source bug bounty agent (bugbounty, pentesting and CTF). It runs real commands, reads what comes bac
-> L181: - **Linux.** The sandbox is bubblewrap, which is Linux-only.
 > L183: - **A model that can call tools**: an API key for a hosted model, or a model server on your machine (see below).
 
 ## 星数曲线
 
 ```mermaid
 xychart-beta
-    title "Limbo0x01/osm 星数(近 6 点)"
-    x-axis ["2026-12-21", "2026-12-23", "2026-12-24", "2026-12-25", "2026-12-26", "2026-12-27"]
-    y-axis "stars" 31 --> 147
-    line [40, 80, 96, 109, 117, 138]
+    title "Limbo0x01/osm 星数(近 7 点)"
+    x-axis ["2026-12-21", "2026-12-23", "2026-12-24", "2026-12-25", "2026-12-26", "2026-12-27", "2026-12-28"]
+    y-axis "stars" 30 --> 159
+    line [40, 80, 96, 109, 117, 138, 149]
 ```
 
-2026-12-21 40 → 2026-12-27 138（+98）
+2026-12-21 40 → 2026-12-28 149（+109）
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-27 · 置信度 high · 依据 README sha `91e7084bdcdd` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-28 · 置信度 high · 依据 README sha `3175920e4f48` · [字段定义](../../DATASET.md)*

@@ -45,13 +45,13 @@
 
 ```mermaid
 xychart-beta
-    title "B0yko/taskdistill 星数(近 3 点)"
-    x-axis ["2026-11-28", "2026-11-29", "2026-12-27"]
-    y-axis "stars" 13 --> 16
-    line [14, 15, 15]
+    title "B0yko/taskdistill 星数(近 2 点)"
+    x-axis ["2026-11-29", "2026-12-28"]
+    y-axis "stars" 14 --> 16
+    line [15, 15]
 ```
 
-2026-11-28 14 → 2026-12-27 15（+1）
+2026-11-29 15 → 2026-12-28 15（+0）
 
 
 ---

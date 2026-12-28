@@ -46,13 +46,13 @@ CONNECT AI LAB 出品的一个 agent 技能包，通过 npx 安装到 Claude Cod
 
 ```mermaid
 xychart-beta
-    title "wonseokjung/connect-ai-xr 星数(近 5 点)"
-    x-axis ["2026-11-28", "2026-11-29", "2026-12-02", "2026-12-07", "2026-12-27"]
-    y-axis "stars" 7 --> 13
-    line [8, 10, 11, 12, 12]
+    title "wonseokjung/connect-ai-xr 星数(近 4 点)"
+    x-axis ["2026-11-29", "2026-12-02", "2026-12-07", "2026-12-28"]
+    y-axis "stars" 9 --> 13
+    line [10, 11, 12, 12]
 ```
 
-2026-11-28 8 → 2026-12-27 12（+4）
+2026-11-29 10 → 2026-12-28 12（+2）
 
 
 ---

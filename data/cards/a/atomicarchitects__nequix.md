@@ -49,13 +49,13 @@ Nequix 提供材料科学领域的机器学习原子间势基础模型源码与�
 
 ```mermaid
 xychart-beta
-    title "atomicarchitects/nequix 星数(近 2 点)"
-    x-axis ["2026-11-28", "2026-12-27"]
+    title "atomicarchitects/nequix 星数(近 3 点)"
+    x-axis ["2026-11-29", "2026-12-27", "2026-12-28"]
     y-axis "stars" 80 --> 83
-    line [81, 82]
+    line [81, 82, 82]
 ```
 
-2026-11-28 81 → 2026-12-27 82（+1）
+2026-11-29 81 → 2026-12-28 82（+1）
 
 
 ---

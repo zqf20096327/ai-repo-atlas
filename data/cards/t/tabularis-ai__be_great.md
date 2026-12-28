@@ -45,13 +45,13 @@ GReaT 框架基于预训练 Transformer 语言模型生成合成表格数据，�
 
 ```mermaid
 xychart-beta
-    title "tabularis-ai/be_great 星数(近 3 点)"
-    x-axis ["2026-11-28", "2026-11-29", "2026-12-27"]
-    y-axis "stars" 375 --> 378
-    line [376, 377, 377]
+    title "tabularis-ai/be_great 星数(近 2 点)"
+    x-axis ["2026-11-29", "2026-12-28"]
+    y-axis "stars" 376 --> 378
+    line [377, 377]
 ```
 
-2026-11-28 376 → 2026-12-27 377（+1）
+2026-11-29 377 → 2026-12-28 377（+0）
 
 
 ---

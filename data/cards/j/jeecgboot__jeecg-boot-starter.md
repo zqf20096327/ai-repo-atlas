@@ -45,12 +45,12 @@ JeecgBoot 低代码平台的核心启动器模块集合，基于 Spring Boot 4 �
 ```mermaid
 xychart-beta
     title "jeecgboot/jeecg-boot-starter 星数(近 2 点)"
-    x-axis ["2026-11-28", "2026-12-27"]
+    x-axis ["2026-11-29", "2026-12-28"]
     y-axis "stars" 103 --> 105
     line [104, 104]
 ```
 
-2026-11-28 104 → 2026-12-27 104（+0）
+2026-11-29 104 → 2026-12-28 104（+0）
 
 
 ---

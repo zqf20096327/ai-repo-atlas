@@ -44,13 +44,13 @@
 
 ```mermaid
 xychart-beta
-    title "DirectorySurf/awesome-ai-agents-directories 星数(近 5 点)"
-    x-axis ["2026-11-28", "2026-11-29", "2026-12-07", "2026-12-10", "2026-12-27"]
-    y-axis "stars" 162 --> 167
-    line [163, 164, 165, 166, 166]
+    title "DirectorySurf/awesome-ai-agents-directories 星数(近 4 点)"
+    x-axis ["2026-11-29", "2026-12-07", "2026-12-10", "2026-12-28"]
+    y-axis "stars" 163 --> 167
+    line [164, 165, 166, 166]
 ```
 
-2026-11-28 163 → 2026-12-27 166（+3）
+2026-11-29 164 → 2026-12-28 166（+2）
 
 
 ---

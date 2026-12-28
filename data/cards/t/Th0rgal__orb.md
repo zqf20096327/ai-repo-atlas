@@ -2,9 +2,9 @@
 
 ⭐ 742 · Lean · 推送 2026-12-27 · [GitHub](https://github.com/Th0rgal/orb) · [官网](https://orb.thomas.md) · 个人维护
 
-**给开发者的多 agent 编排客户端：统一连接 provider、机器与 agent harness**
+**为开发者提供统一管理 AI 提供商、机器与 agent 运行环境的客户端**
 
-Orb 是一个客户端应用，后端为 Core，用于在桌面与 Android 上编排 coding agent harness（Claude Code、Codex、Antigravity、OpenCode、Grok）。支持三种执行位置：本机、自有服务器（隔离容器工作区）、云 agent（Hermes、Grok Bot、Cursor Cloud）。通过 OAuth 登录订阅账号或经 CLIProxyAPI Plus 代理做推理路由与账号轮换。后端用 Lean 4 实现，含形式化验证的决策内核；桌面端不捆绑 Chromium/Node.js，自带与 Electron IDE 的资源占用对比表。iOS 应用已停用。
+Orb 是一个多 agent 编排平台的客户端（桌面端与 Android 端），后端为 Core，负责项目记录、任务历史与远程执行服务。用户可将订阅账号、API key 与本地/远程机器接入，选择 Claude Code、Codex、Antigravity、OpenCode、Grok 等 harness 以及执行模式（本机、私有云、云端 agent）。后端决策内核以 Lean 4 形式化验证，桌面端不打包 Chromium/Node.js，使用 Lean 4 daemon 与 SQLite 提供 transcript 读取。iOS 应用已停止维护。
 
 ## 筛选速览
 
@@ -20,24 +20,25 @@ Orb 是一个客户端应用，后端为 Core，用于在桌面与 Android 上�
 
 ## 能力要点
 
-- 在桌面/Android 客户端编排本地、私有云与云三类 agent harness
-- 订阅账号登录与 CLIProxyAPI Plus 代理的推理路由/轮换
-- Lean 4 后端与形式化验证决策内核（含 ABI 清单与内核审计）
-- 桌面端不捆绑 Chromium/Node.js，附带资源占用对比数据
+- 支持本机、私有云、云端 agent 三种执行模式与多 harness 切换
+- 订阅账号接入与多账号路由代理（CLIProxyAPI Plus）
+- 后端编排决策内核以 Lean 4 形式化验证
+- 桌面端原生 shell，不打包 Chromium/Node.js
 
 ## 适用场景
 
-- 在多台远程机器上统一启动和监控 coding agent 任务
-- 把多个订阅/API key 账号接到本地或云端 agent 上做推理路由
-- 中断后自动恢复长时任务并跨机器迁移工作区
+- 从桌面或 Android 统一管理多个 coding agent 的运行
+- 将自有服务器注册为 agent 执行机器
+- 在多个订阅账号间路由模型推理
 
 ## 场景标签
 
-`多智能体` `编码 Agent` · 领域:Agent 开发
+`多智能体` · 领域:Agent 开发
 
 ## 证据(README 行号)
 
 > L5:  All your AI providers, machines, and agent harnesses in one place.
+> L6:  Connect your subscriptions, API keys, and local hardware to your machines, and orchestrate every agent harness from
 > L88: **Orb is the client; Core is its backend.**
 > L137: |`Th0rgal/orb` *(this repo)*|Multi-agent orchestration platform (`OrbCore`, `OrbNode`, `OrbLocald`) backed by a fo
 
@@ -45,14 +46,14 @@ Orb 是一个客户端应用，后端为 Core，用于在桌面与 Android 上�
 
 ```mermaid
 xychart-beta
-    title "Th0rgal/orb 星数(近 13 点)"
-    x-axis ["2026-11-28", "2026-11-29", "2026-11-30", "2026-12-02", "2026-12-03", "2026-12-04", "2026-12-05", "2026-12-09", "2026-12-14", "2026-12-18", "2026-12-22", "2026-12-24", "2026-12-27"]
-    y-axis "stars" 722 --> 742
-    line [723, 724, 725, 729, 730, 733, 735, 736, 737, 738, 740, 741, 741]
+    title "Th0rgal/orb 星数(近 12 点)"
+    x-axis ["2026-11-29", "2026-11-30", "2026-12-02", "2026-12-03", "2026-12-04", "2026-12-05", "2026-12-09", "2026-12-14", "2026-12-18", "2026-12-22", "2026-12-24", "2026-12-28"]
+    y-axis "stars" 723 --> 743
+    line [724, 725, 729, 730, 733, 735, 736, 737, 738, 740, 741, 742]
 ```
 
-2026-11-28 723 → 2026-12-27 741（+18）
+2026-11-29 724 → 2026-12-28 742（+18）
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-22 · 置信度 high · 依据 README sha `d86090ace9e0` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-28 · 置信度 high · 依据 README sha `2fddbdc2726c` · [字段定义](../../DATASET.md)*

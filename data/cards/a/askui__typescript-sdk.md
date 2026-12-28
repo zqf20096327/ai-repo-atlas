@@ -43,12 +43,12 @@ AskUI 的 TypeScript SDK（ADK）仓库，面向端到端自动化与 UI 测试�
 ```mermaid
 xychart-beta
     title "askui/typescript-sdk 星数(近 2 点)"
-    x-axis ["2026-11-28", "2026-12-27"]
+    x-axis ["2026-11-29", "2026-12-28"]
     y-axis "stars" 99 --> 101
     line [100, 100]
 ```
 
-2026-11-28 100 → 2026-12-27 100（+0）
+2026-11-29 100 → 2026-12-28 100（+0）
 
 
 ---

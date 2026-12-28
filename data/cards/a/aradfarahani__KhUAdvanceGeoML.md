@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "aradfarahani/KhUAdvanceGeoML 星数(近 2 点)"
-    x-axis ["2026-12-09", "2026-12-27"]
+    x-axis ["2026-12-09", "2026-12-28"]
     y-axis "stars" 29 --> 31
     line [30, 30]
 ```
 
-2026-12-09 30 → 2026-12-27 30（+0）
+2026-12-09 30 → 2026-12-28 30（+0）
 
 
 ---

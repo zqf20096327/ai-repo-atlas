@@ -41,6 +41,18 @@
 > L10: 装完这个 Skill，就能让你的 AI Agent（Antigravity、Claude Code、Codex、Cursor 等）**一键发布**或**按需勾选发布** AI 小游戏到 **13 个主流国内外平台**——自动识别工
 > L69: 除了让 AI Agent 调用，你也可以直接运行内置的零依赖 Node.js 编排器（先拿仓库自带的示例小游戏 `examples/demo-h5` 试跑）：
 
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "paipiange2/ai-minigame-publisher 星数(近 2 点)"
+    x-axis ["2026-12-27", "2026-12-28"]
+    y-axis "stars" 0 --> 134
+    line [8, 123]
+```
+
+2026-12-27 8 → 2026-12-28 123（+115）
+
 
 ---
 *卡片 v1 · prompt 1.4 · 生成 2026-12-26 · 置信度 high · 依据 README sha `de89a36c0868` · [字段定义](../../DATASET.md)*

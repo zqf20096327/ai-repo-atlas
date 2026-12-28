@@ -40,6 +40,18 @@
 > L3: Find the OpenAI and Anthropic calls that would cost less through Cheaper Inference. Keep your models and SDKs. See t
 > L36: The first run finds SDKs and model calls in JavaScript, TypeScript and Python, checks endpoints and features, and l
 
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "cheaper-inference/reduce-ai-costs 星数(近 2 点)"
+    x-axis ["2026-12-27", "2026-12-28"]
+    y-axis "stars" 11 --> 24
+    line [12, 23]
+```
+
+2026-12-27 12 → 2026-12-28 23（+11）
+
 
 ---
 *卡片 v1 · prompt 1.4 · 生成 2026-12-26 · 置信度 high · 依据 README sha `f1c4bb48228f` · [字段定义](../../DATASET.md)*

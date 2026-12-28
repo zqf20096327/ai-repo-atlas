@@ -38,6 +38,18 @@
 > L2: Swift port of ConvnetJS - a library for training Deep Learning models (mainly Neural Networks).
 > L37: This is not a production-ready library. It is a personal research project and work in progress.
 
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "alexsosn/ConvNetSwift 星数(近 2 点)"
+    x-axis ["2026-12-27", "2026-12-28"]
+    y-axis "stars" 41 --> 43
+    line [42, 42]
+```
+
+2026-12-27 42 → 2026-12-28 42（+0）
+
 
 ---
 *卡片 v1 · prompt 1.4 · 生成 2026-12-26 · 置信度 high · 依据 README sha `5554ed1dc81c` · [字段定义](../../DATASET.md)*

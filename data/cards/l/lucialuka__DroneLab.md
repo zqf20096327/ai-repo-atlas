@@ -45,13 +45,13 @@ DroneLab 提供 3D 物理仿真与在线强化学习训练环境：内置 92 种
 
 ```mermaid
 xychart-beta
-    title "lucialuka/DroneLab 星数(近 2 点)"
-    x-axis ["2026-12-26", "2026-12-27"]
-    y-axis "stars" 14 --> 25
-    line [15, 24]
+    title "lucialuka/DroneLab 星数(近 3 点)"
+    x-axis ["2026-12-26", "2026-12-27", "2026-12-28"]
+    y-axis "stars" 11 --> 65
+    line [15, 24, 61]
 ```
 
-2026-12-26 15 → 2026-12-27 24（+9）
+2026-12-26 15 → 2026-12-28 61（+46）
 
 
 ---

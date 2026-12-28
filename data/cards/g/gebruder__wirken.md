@@ -2,9 +2,9 @@
 
 ⭐ 227 · Rust · MIT · 推送 2026-12-27 · [GitHub](https://github.com/gebruder/wirken) · [官网](https://wirken.ai) · 组织维护
 
-**企业级自主代理网关：隔离通道、凭证保险库与审计日志**
+**面向企业安全团队的自主 agent 网关：隔离、审计与凭证管控**
 
-位于团队消息渠道与 AI 代理之间的网关，单二进制（Rust 静态编译）分发。消息进入渠道后唤醒代理，代理的文件读取、API 与工具调用先经网关控制：三层权限模型、代理不可信假设、凭证存于加密保险库不暴露给模型、shell 命令默认在无网络的一次性容器中执行、每次工具调用写入哈希链审计日志。支持代理模式为外部代理与 MCP 客户端提供同等记录与拦截。模型连接提供商无关，按代理配置预算上限。
+Wirken 定位为自主 agent 的企业网关，介于团队消息渠道与为其工作的 AI agent 之间。核心机制包括：加密凭证金库（令牌与密钥不经手模型与 agent）、哈希链防篡改审计日志并按发送者归因、三层权限模型、默认无网络容器沙箱执行 shell 命令、按 agent 的预算上限，以及代理模式让外部编码 agent 的模型调用与 MCP 工具调用经过同一道闸门。以单个静态 Rust 二进制分发，MIT 许可，支持各渠道独立进程隔离。
 
 ## 筛选速览
 
@@ -20,39 +20,39 @@
 
 ## 能力要点
 
-- 哈希链审计日志，支持链头签名与离机密钥校验
-- 凭证保险库：令牌与密钥在边缘注入，代理与 LLM 不可见
-- shell 命令默认在无网络的一次性容器沙箱运行
-- 代理模式让外部代理与 MCP 客户端过同一控制门
+- 凭证存于加密金库，agent 与 LLM 均不可见
+- 哈希链防篡改审计日志，每次工具调用先记录归因再执行
+- 三层权限模型与无网络容器沙箱（默认）
+- 代理模式：外部 agent 的模型调用与 MCP 工具调用经同一闸门
 
 ## 适用场景
 
-- 安全团队对代理行为做权限管控与审计
-- 通过 Telegram/Discord/Slack 等渠道接入代理
-- 为外部编码代理提供凭证托管与调用记录
+- 为接入消息渠道的 AI agent 提供统一安全管控与审计
+- 安全团队对 agent 行为做防篡改追溯与归因
+- 让外部编码 agent 通过代理模式持有 Wirken 令牌而非平台密钥
 
 ## 场景标签
 
-`网络安全` `模型网关` · 领域:Agent 开发
+`网络安全` · 领域:学习与行业
 
 ## 证据(README 行号)
 
-> L7: Wirken is the enterprise gateway for autonomous agents: the switchboard
-> L14: points its model base URL and its MCP client at Wirken and holds a Wirken
-> L60:  proxy mode another agent's model calls go through Wirken
+> L5: Wirken is the enterprise gateway for autonomous agents: the switchboard
+> L12: points its model base URL and its MCP client at Wirken and holds a Wirken
+> L30: ## How it works
 
 ## 星数曲线
 
 ```mermaid
 xychart-beta
     title "gebruder/wirken 星数(近 10 点)"
-    x-axis ["2026-11-28", "2026-12-04", "2026-12-05", "2026-12-06", "2026-12-10", "2026-12-13", "2026-12-14", "2026-12-16", "2026-12-25", "2026-12-27"]
+    x-axis ["2026-11-29", "2026-12-04", "2026-12-05", "2026-12-06", "2026-12-10", "2026-12-13", "2026-12-14", "2026-12-16", "2026-12-25", "2026-12-28"]
     y-axis "stars" 220 --> 228
     line [221, 222, 223, 222, 223, 224, 225, 226, 227, 227]
 ```
 
-2026-11-28 221 → 2026-12-27 227（+6）
+2026-11-29 221 → 2026-12-28 227（+6）
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-26 · 置信度 high · 依据 README sha `f4518ba7d678` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-28 · 置信度 high · 依据 README sha `090095df7e8c` · [字段定义](../../DATASET.md)*

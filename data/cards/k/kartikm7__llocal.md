@@ -46,12 +46,12 @@ LLocal 是一个 Electron + React + TypeScript 桌面应用，通过 Ollama 在�
 ```mermaid
 xychart-beta
     title "kartikm7/llocal 星数(近 2 点)"
-    x-axis ["2026-12-26", "2026-12-27"]
+    x-axis ["2026-12-26", "2026-12-28"]
     y-axis "stars" 171 --> 173
     line [172, 172]
 ```
 
-2026-12-26 172 → 2026-12-27 172（+0）
+2026-12-26 172 → 2026-12-28 172（+0）
 
 
 ---

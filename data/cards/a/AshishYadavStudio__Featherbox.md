@@ -46,13 +46,13 @@
 
 ```mermaid
 xychart-beta
-    title "AshishYadavStudio/Featherbox 星数(近 3 点)"
-    x-axis ["2026-11-28", "2026-11-29", "2026-12-27"]
-    y-axis "stars" 3 --> 6
-    line [4, 5, 5]
+    title "AshishYadavStudio/Featherbox 星数(近 2 点)"
+    x-axis ["2026-11-29", "2026-12-28"]
+    y-axis "stars" 4 --> 6
+    line [5, 5]
 ```
 
-2026-11-28 4 → 2026-12-27 5（+1）
+2026-11-29 5 → 2026-12-28 5（+0）
 
 
 ---

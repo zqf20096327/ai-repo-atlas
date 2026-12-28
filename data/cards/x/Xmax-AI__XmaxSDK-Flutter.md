@@ -46,13 +46,13 @@ XmaxSDK 是接入 Xmax 模型的 Flutter SDK，实现媒体采集、视频流传
 
 ```mermaid
 xychart-beta
-    title "Xmax-AI/XmaxSDK-Flutter 星数(近 4 点)"
-    x-axis ["2026-11-28", "2026-11-29", "2026-12-16", "2026-12-27"]
+    title "Xmax-AI/XmaxSDK-Flutter 星数(近 3 点)"
+    x-axis ["2026-11-29", "2026-12-16", "2026-12-28"]
     y-axis "stars" 40 --> 43
-    line [41, 42, 41, 41]
+    line [42, 41, 41]
 ```
 
-2026-11-28 41 → 2026-12-27 41（+0）
+2026-11-29 42 → 2026-12-28 41（-1）
 
 
 ---

@@ -41,6 +41,18 @@
 > L37:  🤖 AI ready Agents search and follow your linked notes over MCP, read only. How it works
 > L113: Lembar is also an MCP server. Open the **AI** dialog and copy the command, for Claude Code:
 
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "zidniryi/lembar 星数(近 2 点)"
+    x-axis ["2026-12-27", "2026-12-28"]
+    y-axis "stars" 18 --> 23
+    line [19, 22]
+```
+
+2026-12-27 19 → 2026-12-28 22（+3）
+
 
 ---
 *卡片 v1 · prompt 1.4 · 生成 2026-12-26 · 置信度 mid · 依据 README sha `5774b94c2941` · [字段定义](../../DATASET.md)*

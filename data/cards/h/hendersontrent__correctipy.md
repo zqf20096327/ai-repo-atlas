@@ -44,13 +44,13 @@ Python 库，实现 Nadeau and Bengio (2003) 提出的校正检验统计量，�
 
 ```mermaid
 xychart-beta
-    title "hendersontrent/correctipy 星数(近 4 点)"
-    x-axis ["2026-11-28", "2026-11-29", "2026-12-09", "2026-12-27"]
-    y-axis "stars" 10 --> 14
-    line [11, 12, 13, 13]
+    title "hendersontrent/correctipy 星数(近 3 点)"
+    x-axis ["2026-11-29", "2026-12-09", "2026-12-28"]
+    y-axis "stars" 11 --> 14
+    line [12, 13, 13]
 ```
 
-2026-11-28 11 → 2026-12-27 13（+2）
+2026-11-29 12 → 2026-12-28 13（+1）
 
 
 ---

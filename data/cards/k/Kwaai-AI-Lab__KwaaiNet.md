@@ -45,13 +45,13 @@ Kwaai Foundation 开发的去中心化节点软件（kwaainet CLI 与守护进�
 
 ```mermaid
 xychart-beta
-    title "Kwaai-AI-Lab/KwaaiNet 星数(近 3 点)"
-    x-axis ["2026-11-28", "2026-11-29", "2026-12-27"]
-    y-axis "stars" 26 --> 29
-    line [27, 28, 28]
+    title "Kwaai-AI-Lab/KwaaiNet 星数(近 2 点)"
+    x-axis ["2026-11-29", "2026-12-28"]
+    y-axis "stars" 27 --> 29
+    line [28, 28]
 ```
 
-2026-11-28 27 → 2026-12-27 28（+1）
+2026-11-29 28 → 2026-12-28 28（+0）
 
 
 ---

@@ -45,13 +45,13 @@ ComfyUI 自定义节点包，接入 Solstice 62M 或 Nyx Image 36M 模型，生�
 
 ```mermaid
 xychart-beta
-    title "thalismind/comfyui-pixel-art-nodes 星数(近 5 点)"
-    x-axis ["2026-12-16", "2026-12-19", "2026-12-24", "2026-12-25", "2026-12-27"]
-    y-axis "stars" 1 --> 27
-    line [3, 4, 12, 23, 25]
+    title "thalismind/comfyui-pixel-art-nodes 星数(近 6 点)"
+    x-axis ["2026-12-16", "2026-12-19", "2026-12-24", "2026-12-25", "2026-12-27", "2026-12-28"]
+    y-axis "stars" 1 --> 28
+    line [3, 4, 12, 23, 25, 26]
 ```
 
-2026-12-16 3 → 2026-12-27 25（+22）
+2026-12-16 3 → 2026-12-28 26（+23）
 
 
 ---

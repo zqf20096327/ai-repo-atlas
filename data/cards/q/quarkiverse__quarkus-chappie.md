@@ -46,12 +46,12 @@ Quarkiverse 下的 Chappie 扩展，为 Quarkus 开发模式（Dev Mode）添加
 ```mermaid
 xychart-beta
     title "quarkiverse/quarkus-chappie 星数(近 2 点)"
-    x-axis ["2026-11-28", "2026-12-27"]
+    x-axis ["2026-11-29", "2026-12-28"]
     y-axis "stars" 15 --> 17
     line [16, 16]
 ```
 
-2026-11-28 16 → 2026-12-27 16（+0）
+2026-11-29 16 → 2026-12-28 16（+0）
 
 
 ---

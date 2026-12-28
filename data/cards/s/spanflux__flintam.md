@@ -41,6 +41,18 @@ FlintAM 是一个开源的规则学习工具：对可试玩的游戏或可调用
 > L122: In Claude Code or Codex, install FlintAM first (below), then the plugin. It starts FlintAM's MCP server, so your a
 > L162: FlintAM learns while it plays. When something on screen doesn't match what its rules predicted, it proposes new ru
 
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "spanflux/flintam 星数(近 2 点)"
+    x-axis ["2026-12-27", "2026-12-28"]
+    y-axis "stars" 2 --> 4
+    line [3, 3]
+```
+
+2026-12-27 3 → 2026-12-28 3（+0）
+
 
 ---
 *卡片 v1 · prompt 1.4 · 生成 2026-12-26 · 置信度 mid · 依据 README sha `c5c96f2f73d7` · [字段定义](../../DATASET.md)*

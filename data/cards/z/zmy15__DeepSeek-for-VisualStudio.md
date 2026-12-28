@@ -4,7 +4,7 @@
 
 **面向 Visual Studio 用户的 DeepSeek 编码助手扩展**
 
-VSIX 扩展形式，将对话问答、内联代码补全、逐块可审阅 diff 编辑与多 Agent 自主编码整合进 Visual Studio 2022/2026 IDE。五个专职 Agent（Ask/Explore/Plan/Edit/Build）互相交接任务，内置 30 个工具并支持 MCP 工具，可在审批模型下读取解决方案、修改文件、运行构建测试与 Git 操作。默认使用 DeepSeek 官方 API，亦可配置任意 OpenAI 兼容端点（含 Anthropic Messages 等三种线协议）。仅支持 Windows x64 与 .NET 桌面工作负载。
+一个 VSIX 扩展，将编码助手集成到 Visual Studio 2022（17.14+）与 Visual Studio 2026 IDE 中：流式对话、内联代码补全（FIM ghost text、Ctrl+I 内联编辑）、以及五个专职 agent（Ask/Explore/Plan/Edit/Build）通过 handoff 协作，配备 30 个内置工具与 MCP 工具、只读/写入边界在运行时强制执行、修改以逐 hunk diff 审核呈现。默认使用 DeepSeek API key，也可配置任意 OpenAI 兼容端点（含 Anthropic Messages 与 OpenAI Responses 三种协议）。仅支持 Windows x64，不提供 VS Code 版本。
 
 ## 筛选速览
 
@@ -20,20 +20,20 @@ VSIX 扩展形式，将对话问答、内联代码补全、逐块可审阅 diff 
 
 ## 能力要点
 
-- 五个 Agent 分工协作：问答、代码库研究、计划、编辑、构建修复
-- 30 个内置工具加 MCP 工具，读写边界在运行时强制执行
-- 内联补全（ghost text）与 Ctrl+I 自然语言内联编辑
-- 双语 UI 含 2100+ 本地化字符串，支持 PaddleOCR 或 Windows 内置 OCR
+- 五个专职 agent 协作，30 个内置工具加 MCP 工具，只读边界运行时强制
+- 内联补全（FIM）与 Ctrl+I 自然语言内联编辑，AI 修改以逐 hunk diff 审核并自动备份
+- 支持三种自定义端点协议（OpenAI Chat / Anthropic Messages / OpenAI Responses）
+- 双语界面（2100+ 本地化字符串）、PaddleOCR 或 Windows 内置 OCR 的本地 OCR
 
 ## 适用场景
 
-- 在 Visual Studio 中对话式解释与修改代码
-- 让 Agent 自主完成多文件改动的规划与实施
-- 自定义 OpenAI 兼容端点接入自有模型服务
+- 在 Visual Studio 内对话式解释代码、排查错误
+- 让 agent 制定多文件修改计划并逐步执行、构建验证
+- 接入自定义 OpenAI 兼容端点作为 IDE 编码助手
 
 ## 场景标签
 
-`多智能体` `代码生成` `编码 Agent` · 领域:Agent 开发
+`编码 Agent` · 领域:编码与开发
 
 ## 证据(README 行号)
 
@@ -46,13 +46,13 @@ VSIX 扩展形式，将对话问答、内联代码补全、逐块可审阅 diff 
 ```mermaid
 xychart-beta
     title "zmy15/DeepSeek-for-VisualStudio 星数(近 12 点)"
-    x-axis ["2026-11-28", "2026-12-03", "2026-12-04", "2026-12-05", "2026-12-10", "2026-12-15", "2026-12-16", "2026-12-19", "2026-12-21", "2026-12-23", "2026-12-25", "2026-12-27"]
+    x-axis ["2026-11-29", "2026-12-03", "2026-12-04", "2026-12-05", "2026-12-10", "2026-12-15", "2026-12-16", "2026-12-19", "2026-12-21", "2026-12-23", "2026-12-25", "2026-12-28"]
     y-axis "stars" 147 --> 163
     line [148, 153, 154, 155, 156, 157, 159, 160, 162, 161, 162, 162]
 ```
 
-2026-11-28 148 → 2026-12-27 162（+14）
+2026-11-29 148 → 2026-12-28 162（+14）
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-17 · 置信度 high · 依据 README sha `376b9cfb0fce` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-28 · 置信度 high · 依据 README sha `4b7381a6fb24` · [字段定义](../../DATASET.md)*

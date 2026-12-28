@@ -43,13 +43,13 @@
 
 ```mermaid
 xychart-beta
-    title "Devinterview-io/data-scientist-interview-questions 星数(近 4 点)"
-    x-axis ["2026-11-28", "2026-11-29", "2026-12-05", "2026-12-27"]
+    title "Devinterview-io/data-scientist-interview-questions 星数(近 3 点)"
+    x-axis ["2026-11-29", "2026-12-05", "2026-12-28"]
     y-axis "stars" 216 --> 219
-    line [218, 217, 218, 218]
+    line [217, 218, 218]
 ```
 
-2026-11-28 218 → 2026-12-27 218（+0）
+2026-11-29 217 → 2026-12-28 218（+1）
 
 
 ---

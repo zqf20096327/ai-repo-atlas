@@ -46,12 +46,12 @@ F4code 是面向编程 agent 的图形界面，通过 Node WebSocket 服务器�
 ```mermaid
 xychart-beta
     title "melonlee/f4code 星数(近 2 点)"
-    x-axis ["2026-11-28", "2026-12-27"]
+    x-axis ["2026-11-29", "2026-12-28"]
     y-axis "stars" 4 --> 6
     line [5, 5]
 ```
 
-2026-11-28 5 → 2026-12-27 5（+0）
+2026-11-29 5 → 2026-12-28 5（+0）
 
 
 ---

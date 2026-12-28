@@ -42,6 +42,18 @@ AI CLUB 公开数据镜像仓库：每日由 GitHub Actions 自动抓取更新�
 > L6: 本仓库是 AI CLUB 的公开数据镜像：ChatGPT、Claude、Gemini、Grok、Cursor 会员在 163 个国家和地区 App Store 的官方标价，卡网店铺按「商品 × 买法（代充 / 成品号）」分开统计的报
 > L99: 数据与文字按 CC BY 4.0 授权。引用请注明「AI CLUB（aiclub.center）」、附链接并保留数据日期。AI CLUB 指 aiclub.center，与其他使用 AI Club 名称的网站或社群无关联。纠错：1
 
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "aiclub-center/ai-subscription-prices 星数(近 2 点)"
+    x-axis ["2026-12-27", "2026-12-28"]
+    y-axis "stars" 2 --> 4
+    line [3, 3]
+```
+
+2026-12-27 3 → 2026-12-28 3（+0）
+
 
 ---
 *卡片 v1 · prompt 1.4 · 生成 2026-12-26 · 置信度 high · 依据 README sha `6aeb919a0c91` · [字段定义](../../DATASET.md)*

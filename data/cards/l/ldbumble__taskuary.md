@@ -1,10 +1,10 @@
 # ldbumble/taskuary
 
-⭐ 160 · Python · MIT · 推送 2026-12-27 · [GitHub](https://github.com/ldbumble/taskuary) · [官网](https://taskuary.com) · 组织维护 · 中文 README
+⭐ 160 · Python · MIT · 推送 2026-12-27 · [GitHub](https://github.com/ldbumble/taskuary) · [官网](https://taskuary.com) · 个人维护 · 中文 README
 
-**把邮件/聊天/工单合并为任务列表并由 AI 代理代办、人工审批的工具**
+**把邮件/聊天/工单整合为任务清单并交 AI agent 处理的本地应用**
 
-Taskuary 将邮件、聊天与工单汇入统一任务列表：AI 代理可调查请求、收集文件并起草回复（含 WhatsApp/LinkedIn 草稿、GitHub/GitLab 编码代理操作），所有回复在发送前需用户审批，可保存权限或设每日 AI 调用上限。消息按来源、发件人与规则路由，可疑指令或陌生发件人触发人工审查。本地运行，收件箱与报告支持 Windows/macOS/Linux，代理运行仅限 Windows/macOS；支持 Claude Code、Codex、Gemini、API 或本地模型作为提供方。
+开源工作台，将邮件、聊天消息和工单汇总为一个按规则排序的任务清单；AI agent 可调查请求、收集文件并起草回复，所有回复保持草稿状态，需用户审核后才能发送。工作区支持选择 Claude Code、Codex、Gemini、API 提供商或本地模型；可配置自动启动 agent、每日 AI 调用上限与保存权限。收件箱与报告支持 Windows/macOS/Linux，运行 agent 需 Windows 或 macOS；提供 Windows 安装包与 PyPI 安装方式。
 
 ## 筛选速览
 
@@ -20,16 +20,16 @@ Taskuary 将邮件、聊天与工单汇入统一任务列表：AI 代理可调�
 
 ## 能力要点
 
-- 邮件、聊天与工单合并为一个有序任务列表
-- 代理起草的回复在发送前均需人工审批（human-in-the-loop）
-- 代理可等待回复、定时跟进并起草追问
-- Game 视图以动画界面展示代理工作、会议室与记忆归档
+- 邮件/聊天/工单合并为统一任务清单，含规则路由与 FYI 分流
+- agent 起草回复，发送前需用户审核（human-in-the-loop）
+- 支持 Claude Code、Codex、Gemini、API 提供商或本地模型作为后端
+- 本地运行，含演示模式（无需账号或 AI key）
 
 ## 适用场景
 
-- 把供应商邮件自动整理为成本分析并起草议价回复
-- 审计邮件合并为单一任务，代理追查账目差异
-- 让编码代理在连接的 GitHub/GitLab 仓库复现并修复问题
+- 把供应商邮件整理成任务并由 agent 起草报价回复
+- 审计类多封邮件合并为一个任务并自动收集文件
+- 连接 GitHub 仓库让编码 agent 复现并修复问题后审核
 
 ## 场景标签
 
@@ -38,20 +38,21 @@ Taskuary 将邮件、聊天与工单汇入统一任务列表：AI 代理可调�
 ## 证据(README 行号)
 
 > L10: **Taskuary brings email, chats and tickets into one task list.** AI agents can investigate requests, gather files a
+> L51: |An agent can handle the request|On work from people you know, an agent can start by itself. You can turn that off,
 > L101: 1. Choose **Claude Code**, **Codex**, **Gemini**, an API provider or a local model. Your provider may charge for u
 
 ## 星数曲线
 
 ```mermaid
 xychart-beta
-    title "ldbumble/taskuary 星数(近 5 点)"
-    x-axis ["2026-11-28", "2026-12-04", "2026-12-06", "2026-12-19", "2026-12-27"]
+    title "ldbumble/taskuary 星数(近 6 点)"
+    x-axis ["2026-11-29", "2026-12-04", "2026-12-06", "2026-12-19", "2026-12-27", "2026-12-28"]
     y-axis "stars" 154 --> 161
-    line [155, 156, 157, 159, 160]
+    line [155, 156, 157, 159, 160, 160]
 ```
 
-2026-11-28 155 → 2026-12-27 160（+5）
+2026-11-29 155 → 2026-12-28 160（+5）
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-27 · 置信度 high · 依据 README sha `b1545f12c2c0` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-28 · 置信度 high · 依据 README sha `0f5663f7359c` · [字段定义](../../DATASET.md)*

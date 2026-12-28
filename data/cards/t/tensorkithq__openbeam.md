@@ -46,13 +46,13 @@ OpenBeam 是桌面应用 Rhema 的云端版本：通过浏览器麦克风采集�
 
 ```mermaid
 xychart-beta
-    title "tensorkithq/openbeam 星数(近 3 点)"
-    x-axis ["2026-11-28", "2026-11-29", "2026-12-27"]
-    y-axis "stars" 79 --> 84
-    line [83, 80, 80]
+    title "tensorkithq/openbeam 星数(近 2 点)"
+    x-axis ["2026-11-29", "2026-12-28"]
+    y-axis "stars" 79 --> 81
+    line [80, 80]
 ```
 
-2026-11-28 83 → 2026-12-27 80（-3）
+2026-11-29 80 → 2026-12-28 80（+0）
 
 
 ---

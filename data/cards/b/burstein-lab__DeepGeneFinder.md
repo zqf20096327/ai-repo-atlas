@@ -40,6 +40,18 @@
 > L12: DeepGeneFinder (DGF) calls genes with exact starts and stops, detects genetic codes 11, 4 and 25 automatically, cal
 > L36: Linux x86-64 and Python 3.10 to 3.14 (3.10 to 3.13 with the GPU engine). With an NVIDIA GPU (Turing or newer), the
 
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "burstein-lab/DeepGeneFinder 星数(近 2 点)"
+    x-axis ["2026-12-27", "2026-12-28"]
+    y-axis "stars" 8 --> 10
+    line [9, 9]
+```
+
+2026-12-27 9 → 2026-12-28 9（+0）
+
 
 ---
 *卡片 v1 · prompt 1.4 · 生成 2026-12-27 · 置信度 high · 依据 README sha `2b7324668edf` · [字段定义](../../DATASET.md)*

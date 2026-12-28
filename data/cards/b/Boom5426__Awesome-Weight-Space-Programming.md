@@ -45,13 +45,13 @@
 
 ```mermaid
 xychart-beta
-    title "Boom5426/Awesome-Weight-Space-Programming 星数(近 3 点)"
-    x-axis ["2026-12-24", "2026-12-26", "2026-12-27"]
-    y-axis "stars" 48 --> 54
-    line [49, 51, 53]
+    title "Boom5426/Awesome-Weight-Space-Programming 星数(近 4 点)"
+    x-axis ["2026-12-24", "2026-12-26", "2026-12-27", "2026-12-28"]
+    y-axis "stars" 48 --> 56
+    line [49, 51, 53, 55]
 ```
 
-2026-12-24 49 → 2026-12-27 53（+4）
+2026-12-24 49 → 2026-12-28 55（+6）
 
 
 ---

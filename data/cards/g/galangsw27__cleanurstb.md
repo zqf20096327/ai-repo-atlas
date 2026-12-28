@@ -40,6 +40,18 @@
 > L15: **STB Unlock** detects what access already exists, enables the two relevant Android settings through the safest ava
 > L40: This repo is built to be driven by a coding agent (OpenCode, Claude Code, Codex, Gemini CLI, Cursor, and anything e
 
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "galangsw27/cleanurstb 星数(近 2 点)"
+    x-axis ["2026-12-27", "2026-12-28"]
+    y-axis "stars" 7 --> 13
+    line [8, 12]
+```
+
+2026-12-27 8 → 2026-12-28 12（+4）
+
 
 ---
 *卡片 v1 · prompt 1.4 · 生成 2026-12-26 · 置信度 mid · 依据 README sha `abf579eb4719` · [字段定义](../../DATASET.md)*

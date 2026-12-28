@@ -4,7 +4,7 @@
 
 **在 Android 手机上运行完整 OpenCode 服务器的客户端**
 
-通过 proot（免 root）在手机上解包 Ubuntu 24.04 并运行 `opencode serve`，为触屏设计的客户端提供聊天、图表与图片渲染、artifacts 预览、多子代理并行（agent teams）、SKILL.md 技能导入与生成、GitHub 设备码登录与推送/PR、手机工具 MCP 服务器（通知/相机/剪贴板等）。Opencode 固定在 1.19.4。提供 Android APK、armv7 仅客户端版及 Windows/macOS/Linux 桌面版；构建需 JDK 21。非官方客户端，beta 阶段。
+在 Android 手机（8+，arm64）上通过 proot（免 root）解包 Ubuntu 24.04，运行 `opencode serve`，并提供触屏适配的 Compose 客户端界面。代理可编写并运行代码、构建即时预览的站点、在回复中绘制折线/柱状/饼图与 SVG 图，并可调用手机工具（通知、相机、剪贴板等，经 MCP 服务器）。支持 OpenCode 子代理并行工作、SKILL.md 技能导入、GitHub 设备码登录后 clone/commit/push/PR。OpenCode 版本固定为 1.19.4；armv7 版本仅作客户端连接电脑，不含本地服务器。
 
 ## 筛选速览
 
@@ -20,16 +20,17 @@
 
 ## 能力要点
 
-- proot 免 root 运行完整 OpenCode 服务器于手机
-- 回复内渲染折线/柱状/饼图、数学绘图与 SVG
-- 多子代理并行与每步命令/diff 审查及文件回滚
-- 手机工具经 MCP 服务器供 agent 调用，可逐项关闭
+- proot 免 root 在手机上运行完整 OpenCode 服务器（固定 1.19.4）
+- 回复内绘制图表与 SVG，Artifacts 即时预览网页
+- 多代理团队并行 + SKILL.md 技能导入（兼容 Claude/ChatGPT 技能）
+- 通过 MCP 服务器提供通知/相机/剪贴板等手机工具
 
 ## 适用场景
 
-- 在无电脑时让 agent 写代码并即时预览生成的网页
-- 扫描 QR 码连接电脑上的 OpenCode 并同步会话
-- 通过 GitHub 让 agent 克隆、提交、推送并开 PR
+- 只用手机运行 AI 编码代理，无需电脑
+- 让代理直接生成图表、页面等可即时查看的内容
+- 通过 GitHub 让代理代为提交代码和开 PR
+- 扫码连接电脑上的 OpenCode，手机与电脑共享会话
 
 ## 场景标签
 
@@ -39,20 +40,19 @@
 
 > L19: cl0udly runs a full OpenCode server on your Android phone. It unpacks Ubuntu 24.04 in proot (no root), starts `open
 > L68: **Any model.** OpenCode Zen and Go, the free models, GitHub Copilot, a key for any provider OpenCode supports, or y
-> L84: - `runtime/` downloads and unpacks the rootfs and OpenCode and runs them through proot (from Termux, shipped as `li
 
 ## 星数曲线
 
 ```mermaid
 xychart-beta
     title "mistqkw/cl0udly-mobile 星数(近 24 点)"
-    x-axis ["2026-11-28", "2026-11-29", "2026-11-30", "2026-12-03", "2026-12-04", "2026-12-05", "2026-12-06", "2026-12-07", "2026-12-09", "2026-12-10", "2026-12-12", "2026-12-13", "2026-12-14", "2026-12-15", "2026-12-16", "2026-12-17", "2026-12-18", "2026-12-19", "2026-12-20", "2026-12-22", "2026-12-23", "2026-12-25", "2026-12-26", "2026-12-27"]
-    y-axis "stars" 25 --> 184
-    line [38, 39, 40, 44, 47, 48, 84, 102, 110, 123, 131, 133, 136, 140, 143, 146, 150, 152, 153, 159, 161, 169, 170, 171]
+    x-axis ["2026-11-29", "2026-11-30", "2026-12-03", "2026-12-04", "2026-12-05", "2026-12-06", "2026-12-07", "2026-12-09", "2026-12-10", "2026-12-12", "2026-12-13", "2026-12-14", "2026-12-15", "2026-12-16", "2026-12-17", "2026-12-18", "2026-12-19", "2026-12-20", "2026-12-22", "2026-12-23", "2026-12-25", "2026-12-26", "2026-12-27", "2026-12-28"]
+    y-axis "stars" 26 --> 188
+    line [39, 40, 44, 47, 48, 84, 102, 110, 123, 131, 133, 136, 140, 143, 146, 150, 152, 153, 159, 161, 169, 170, 171, 175]
 ```
 
-2026-11-28 38 → 2026-12-27 171（+133）
+2026-11-29 39 → 2026-12-28 175（+136）
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-27 · 置信度 high · 依据 README sha `6a8f09a6b2bd` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-28 · 置信度 high · 依据 README sha `402f90f74239` · [字段定义](../../DATASET.md)*

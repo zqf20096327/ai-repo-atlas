@@ -47,12 +47,12 @@ Scrapfly 官方的 MCP 服务器，通过 Model Context Protocol 让 Claude、Cu
 ```mermaid
 xychart-beta
     title "scrapfly/scrapfly-mcp 星数(近 3 点)"
-    x-axis ["2026-11-28", "2026-12-03", "2026-12-27"]
+    x-axis ["2026-11-29", "2026-12-03", "2026-12-28"]
     y-axis "stars" 14 --> 17
     line [15, 16, 16]
 ```
 
-2026-11-28 15 → 2026-12-27 16（+1）
+2026-11-29 15 → 2026-12-28 16（+1）
 
 
 ---

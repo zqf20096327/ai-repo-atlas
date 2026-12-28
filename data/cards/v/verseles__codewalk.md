@@ -2,9 +2,9 @@
 
 ⭐ 195 · Dart · NOASSERTION · 推送 2026-12-27 · [GitHub](https://github.com/verseles/codewalk) · 个人维护
 
-**跨设备远程操控 OpenCode/Codex/Claude Code 等 agent 的客户端**
+**在手机/桌面/浏览器远程跟进并操控代码 Agent 的客户端**
 
-用 Flutter 构建的原生客户端，运行于手机、桌面和浏览器：用户在电脑或服务器上运行 OpenCode、Codex、Claude Code 或 Antigravity CLI 等 agent，CodeWalk 通过 QR 配对或 SSH 从任意设备跟随对话、批准命令、发送后续提示。提供 Mermaid 图渲染、LaTeX、语音输入（系统识别或本地 ASR 模型）、provider 配额显示、Git worktree 隔离会话、MCP 服务器管理等功能。要求服务端达到指定 agent CLI 最低版本。
+Flutter 构建的跨平台客户端，让用户从手机、桌面或浏览器连接并操控运行在自己电脑或服务器上的编码 Agent（OpenCode、Codex、Claude Code、Antigravity）。提供会话流式时间线、命令审批、Mermaid/LaTeX 渲染、语音输入（系统/本地 tinyasr 与 Parakeet 模型/在线服务）、车用模式、提供商额度显示、Git worktree 分支会话、项目文件浏览与终端。Agent 须先在服务器上运行；Codex/Claude Code/Antigravity 经 SSH 连接需 Android 或桌面应用，浏览器无法建立 SSH 连接。
 
 ## 筛选速览
 
@@ -20,16 +20,17 @@
 
 ## 能力要点
 
-- 跨 Android/Linux/macOS/Windows/Web 多端，通过 SSH 或配对连接服务端 agent
-- 本地语音识别模型 tinyasr/Parakeet v3，语音不出设备
-- Mermaid 28 种图原生渲染、LaTeX、媒体画廊等富回复展示
-- 显示 Codex/Claude/Gemini/Copilot 等订阅配额与 OpenRouter/DeepSeek 余额
+- Android/Linux/macOS/Windows/Web 多平台构建，桌面应用内置更新
+- 连接 OpenCode/Codex/Claude Code/Antigravity 服务器，跨设备审批命令与继续对话
+- 本地语音识别模型 tinyasr（约 35 MB、78 种语言）与 Parakeet v3，语音不出设备
+- 显示订阅与余额类提供商额度及会话上下文占用、成本、缓存占比
 
 ## 适用场景
 
-- 在手机上跟进并操控电脑上运行的编码 agent 会话
-- 远程批准 agent 的命令执行或发送下一条提示
-- 通勤或开车时用语音与 agent 交互
+- 在工位启动编码任务，通勤时用手机查看结果并批准命令
+- 从手机或浏览器远程操控跑在服务器上的 Claude Code 会话
+- 在无网环境用本地语音模型口述提示词
+- 在会话中查看 Agent 生成的图表、图像与代码差异
 
 ## 场景标签
 
@@ -46,13 +47,13 @@
 ```mermaid
 xychart-beta
     title "verseles/codewalk 星数(近 6 点)"
-    x-axis ["2026-11-28", "2026-12-04", "2026-12-07", "2026-12-12", "2026-12-18", "2026-12-27"]
+    x-axis ["2026-11-29", "2026-12-04", "2026-12-07", "2026-12-12", "2026-12-18", "2026-12-28"]
     y-axis "stars" 190 --> 196
     line [191, 192, 193, 194, 195, 195]
 ```
 
-2026-11-28 191 → 2026-12-27 195（+4）
+2026-11-29 191 → 2026-12-28 195（+4）
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-27 · 置信度 high · 依据 README sha `414f2013e1e7` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-28 · 置信度 high · 依据 README sha `4077c74289bb` · [字段定义](../../DATASET.md)*

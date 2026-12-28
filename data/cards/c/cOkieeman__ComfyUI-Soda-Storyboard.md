@@ -41,6 +41,18 @@
 > L17: 1. 将本仓库放进 `ComfyUI/custom_nodes/ComfyUI-Soda-Storyboard`，为 ComfyUI 使用的 Python 安装 soda-storyboard wheel，然后重启。**本例使用核
 > L232: Load a Soda Storyboard bundle, bare page JSON or MOSS layout JSON into ComfyUI. Inspect the draft, warnings and ex
 
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "cOkieeman/ComfyUI-Soda-Storyboard 星数(近 2 点)"
+    x-axis ["2026-12-27", "2026-12-28"]
+    y-axis "stars" 13 --> 15
+    line [14, 14]
+```
+
+2026-12-27 14 → 2026-12-28 14（+0）
+
 
 ---
 *卡片 v1 · prompt 1.4 · 生成 2026-12-26 · 置信度 high · 依据 README sha `26c989f7082d` · [字段定义](../../DATASET.md)*

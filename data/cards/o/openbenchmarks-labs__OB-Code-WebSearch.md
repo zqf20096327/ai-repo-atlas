@@ -45,12 +45,12 @@ OpenBenchmarks Labs 维护的公开基准：给定针对企业产品 API（Workd
 ```mermaid
 xychart-beta
     title "openbenchmarks-labs/OB-Code-WebSearch 星数(近 4 点)"
-    x-axis ["2026-11-28", "2026-12-06", "2026-12-16", "2026-12-27"]
+    x-axis ["2026-11-29", "2026-12-06", "2026-12-16", "2026-12-28"]
     y-axis "stars" 2 --> 6
     line [3, 4, 5, 5]
 ```
 
-2026-11-28 3 → 2026-12-27 5（+2）
+2026-11-29 3 → 2026-12-28 5（+2）
 
 
 ---

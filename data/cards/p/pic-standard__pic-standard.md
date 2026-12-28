@@ -46,12 +46,12 @@ PIC（Provenance & Intent Contracts）是一个开放协议及 Python 参考实�
 ```mermaid
 xychart-beta
     title "pic-standard/pic-standard 星数(近 3 点)"
-    x-axis ["2026-11-28", "2026-12-16", "2026-12-27"]
+    x-axis ["2026-11-29", "2026-12-16", "2026-12-28"]
     y-axis "stars" 72 --> 75
     line [74, 73, 73]
 ```
 
-2026-11-28 74 → 2026-12-27 73（-1）
+2026-11-29 74 → 2026-12-28 73（-1）
 
 
 ---

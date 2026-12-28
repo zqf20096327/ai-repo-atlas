@@ -45,13 +45,13 @@
 
 ```mermaid
 xychart-beta
-    title "NullLabTests/software-periodic-table 星数(近 4 点)"
-    x-axis ["2026-11-28", "2026-12-02", "2026-12-26", "2026-12-27"]
+    title "NullLabTests/software-periodic-table 星数(近 5 点)"
+    x-axis ["2026-11-29", "2026-12-02", "2026-12-26", "2026-12-27", "2026-12-28"]
     y-axis "stars" 85 --> 90
-    line [86, 87, 88, 89]
+    line [86, 87, 88, 89, 89]
 ```
 
-2026-11-28 86 → 2026-12-27 89（+3）
+2026-11-29 86 → 2026-12-28 89（+3）
 
 
 ---

@@ -45,13 +45,13 @@
 
 ```mermaid
 xychart-beta
-    title "ra1nyxin/immersive-vibration-response-skill 星数(近 5 点)"
-    x-axis ["2026-11-28", "2026-11-29", "2026-11-30", "2026-12-21", "2026-12-27"]
-    y-axis "stars" 50 --> 55
-    line [51, 52, 53, 54, 54]
+    title "ra1nyxin/immersive-vibration-response-skill 星数(近 4 点)"
+    x-axis ["2026-11-29", "2026-11-30", "2026-12-21", "2026-12-28"]
+    y-axis "stars" 51 --> 55
+    line [52, 53, 54, 54]
 ```
 
-2026-11-28 51 → 2026-12-27 54（+3）
+2026-11-29 52 → 2026-12-28 54（+2）
 
 
 ---

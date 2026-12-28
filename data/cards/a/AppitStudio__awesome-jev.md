@@ -2,9 +2,9 @@
 
 ⭐ 120 · Python · NOASSERTION · 推送 2026-12-27 · [GitHub](https://github.com/AppitStudio/awesome-jev) · 组织维护
 
-**面向开发者的 Jev 类型化决策模型资源与示例目录**
+**Jev 类型化 AI 决策模型的应用与资源策展清单**
 
-由社区维护的独立目录，收录使用 TypeSafe 的 System One 模型（Jev）的应用、开发者资源与可运行的决策示例。Jev 接收状态与类型化问题，返回选项、分数与概率。目录提供 awesome-jev-guide 编码代理技能（npx 安装，引导选择与改造示例）、官方快速开始、HTTP API 参考及 JS/Python SDK 入口；社区项目页按用例、安装、限制与验证范围组织，检查与已审版本绑定。
+围绕 TypeSafe 的 System One 模型（Jev）的社区目录：Jev 接收状态与带类型的提问，返回选项、分数与概率供代码使用。本仓库收录使用 Jev 的应用列表、官方 SDK 与工具链接、决策模式（Choice/Score/Noul）入门文档，以及一个可通过 npx 安装到编码 agent 的引导技能，用自然语言帮开发者选示例、改项目或搭 starter；应用条目附使用场景、安装方式、限制与验证范围说明，离线示例可用合成 mock 响应运行而无需账号或 API key。
 
 ## 筛选速览
 
@@ -20,16 +20,15 @@
 
 ## 能力要点
 
-- 收录使用 Jev 的应用目录，每个项目页含用例、安装、限制与审查证据
-- awesome-jev-guide 技能可由编码代理引导选择、改造示例或搭建入门项目
-- 提供无账户、无 API key、无需安装的本地离线示例路径
-- 汇总官方 JS/Python SDK 与 HTTP API 参考
+- 收录多个使用 Jev 的应用条目，含用例、安装、限制与验证说明
+- 提供 npx 安装的 awesome-jev-guide 引导技能，支持 Codex 等 coding agent
+- 官方 SDK 覆盖 JavaScript/TypeScript 与 Python，附 HTTP API 参考与离线 mock 示例
 
 ## 适用场景
 
-- 为我的工作流找基于 Jev 的决策模式（Choice/Score/Noul）示例
-- 让编码代理帮我从一个示例改造成自己的入门项目
-- 浏览社区里 Jev 应用的实现与验证限制
+- 想了解 Jev 的状态-提问接口和三种决策原语怎么用
+- 让 coding agent 帮我选一个 Jev 示例并改造成自己的工作流
+- 找用 Jev 做分类/打分/决策的应用参考实现
 
 ## 场景标签
 
@@ -37,22 +36,22 @@
 
 ## 证据(README 行号)
 
-> L3: > Discover Jev-powered apps, developer resources, and runnable decision examples.
 > L5: Jev is TypeSafe AI's System One model: give it state and typed questions, then use the returned choices, scores, and
-> L81: **Browse the project directory** for separate app and tool directories, each with full project pages covering use c
+> L13: ## Explore Jev with our skill
+> L83: Checks are tied to reviewed versions; see each page and the validation scope. Mocked tests and reported live smoke 
 
 ## 星数曲线
 
 ```mermaid
 xychart-beta
     title "AppitStudio/awesome-jev 星数(近 6 点)"
-    x-axis ["2026-11-28", "2026-12-02", "2026-12-04", "2026-12-14", "2026-12-18", "2026-12-27"]
+    x-axis ["2026-11-29", "2026-12-02", "2026-12-04", "2026-12-14", "2026-12-18", "2026-12-28"]
     y-axis "stars" 115 --> 121
     line [116, 117, 118, 119, 120, 120]
 ```
 
-2026-11-28 116 → 2026-12-27 120（+4）
+2026-11-29 116 → 2026-12-28 120（+4）
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-27 · 置信度 high · 依据 README sha `9c3461060a11` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-28 · 置信度 high · 依据 README sha `aa34c83407b8` · [字段定义](../../DATASET.md)*

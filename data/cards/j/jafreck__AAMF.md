@@ -40,6 +40,18 @@ AAMF（Autonomous Agent Migration Framework）是一个面向大规模代码语�
 > L13: AAMF is an agent orchestration framework for large-scale language migrations, such as C to Rust or Python to TypeSc
 > L64: - One supported provider runtime: **Copilot CLI** (`copilot`, the default), **Claude Code CLI** (`claude-code`), **
 
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "jafreck/AAMF 星数(近 2 点)"
+    x-axis ["2026-12-27", "2026-12-28"]
+    y-axis "stars" 12 --> 14
+    line [13, 13]
+```
+
+2026-12-27 13 → 2026-12-28 13（+0）
+
 
 ---
 *卡片 v1 · prompt 1.4 · 生成 2026-12-26 · 置信度 high · 依据 README sha `982fd0e1ea16` · [字段定义](../../DATASET.md)*

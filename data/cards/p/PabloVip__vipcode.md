@@ -45,13 +45,13 @@ vipcode 是运行于终端的编程代理（AGPL-3.0，macOS/Linux/Windows，Nod
 
 ```mermaid
 xychart-beta
-    title "PabloVip/vipcode 星数(近 3 点)"
-    x-axis ["2026-11-28", "2026-12-10", "2026-12-27"]
+    title "PabloVip/vipcode 星数(近 4 点)"
+    x-axis ["2026-11-29", "2026-12-10", "2026-12-27", "2026-12-28"]
     y-axis "stars" 15 --> 19
-    line [16, 17, 18]
+    line [16, 17, 18, 18]
 ```
 
-2026-11-28 16 → 2026-12-27 18（+2）
+2026-11-29 16 → 2026-12-28 18（+2）
 
 
 ---

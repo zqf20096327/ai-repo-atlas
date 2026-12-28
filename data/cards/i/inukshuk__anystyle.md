@@ -40,6 +40,18 @@ AnyStyle 是基于机器学习（条件随机场）的参考文献解析器，�
 > L4: AnyStyle is a fast and smart parser of bibliographic references.
 > L6: AnyStyle uses machine learning algorithms
 
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "inukshuk/anystyle 星数(近 2 点)"
+    x-axis ["2026-12-27", "2026-12-28"]
+    y-axis "stars" 1306 --> 1308
+    line [1307, 1307]
+```
+
+2026-12-27 1,307 → 2026-12-28 1,307（+0）
+
 
 ---
 *卡片 v1 · prompt 1.4 · 生成 2026-12-26 · 置信度 high · 依据 README sha `ae745be17612` · [字段定义](../../DATASET.md)*

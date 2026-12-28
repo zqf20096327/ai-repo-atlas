@@ -45,13 +45,13 @@
 
 ```mermaid
 xychart-beta
-    title "velocitybolt/open-extract 星数(近 2 点)"
-    x-axis ["2026-11-28", "2026-12-27"]
+    title "velocitybolt/open-extract 星数(近 3 点)"
+    x-axis ["2026-11-29", "2026-12-27", "2026-12-28"]
     y-axis "stars" 189 --> 192
-    line [191, 190]
+    line [191, 190, 190]
 ```
 
-2026-11-28 191 → 2026-12-27 190（-1）
+2026-11-29 191 → 2026-12-28 190（-1）
 
 
 ---

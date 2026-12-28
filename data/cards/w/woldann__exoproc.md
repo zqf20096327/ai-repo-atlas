@@ -2,9 +2,9 @@
 
 ⭐ 104 · TypeScript · MIT · 推送 2026-12-27 · [GitHub](https://github.com/woldann/exoproc) · 个人维护
 
-**将 AI agent 接入 Windows x64 进程做内存与逆向分析的 MCP 工具箱**
+**把 AI agent 连接到 Windows x64 进程的 MCP 逆向工具箱**
 
-提供单个独立可执行文件 exoproc.exe，通过 MCP 服务器把 AI agent 连接到活的 Windows x64 进程，提供内存读写、模式扫描、MinHook 钩子、线程劫持调用、TinyCC JIT 编译、Capstone 反汇编与窗口截图等 MCP 工具。setup 命令自动检测已安装的 AI agent 并注册 MCP 服务器与配置；也提供 stdio MCP 服务、环境检查等 CLI 子命令，支持从源码用 Bun 构建。仅限 Windows x64，含负责任使用免责声明。
+单个独立可执行文件 exoproc.exe，通过 MCP server（21 个 stdio 工具）让 AI agent 对活动的 Windows x64 进程执行内存读写、模式扫描、MinHook detour、线程劫持、NamedPipe 调用循环、TinyCC JIT 编译、Capstone 反汇编与截屏。setup 命令自动检测并配置已安装的 AI agent；也以多个可独立使用的 Bun 包提供底层能力。仅支持 Windows x64，附负责任使用免责声明。
 
 ## 筛选速览
 
@@ -20,16 +20,16 @@
 
 ## 能力要点
 
-- 单文件 exoproc.exe 无需 Node.js/Bun 运行时
-- setup 自动检测并配置 8 类 AI agent 的 MCP 服务器
-- 内存读写/模式扫描/MinHook/线程劫持/TinyCC JIT/Capstone 反汇编等 MCP 工具集
-- 提供窗口列举与桌面截图工具
+- 21 工具 stdio MCP server，单文件 exoproc.exe 免 Node/Bun 运行
+- 内存读写/模式扫描/Hook/线程劫持/反汇编等 7 类 MCP 工具
+- setup 自动检测并配置 8 种 AI agent
+- 13 个可独立使用的模块化 Bun 包（bun-winapi、bun-capstone 等）
 
 ## 适用场景
 
-- 让 AI agent 对我拥有或授权的 Windows 程序做动态分析
-- 在逆向工作流中用自然语言驱动内存扫描与反汇编
-- 通过 agent 自动化进程检测与钩子操作
+- 让 Claude Code 或 Cursor 通过 MCP 工具检查自己拥有或授权的 Windows 进程
+- 逆向工程中用 AI 代理辅助反汇编与模式扫描
+- 对自有软件做动态分析与运行时插桩
 
 ## 场景标签
 
@@ -39,20 +39,20 @@
 
 > L5: **One standalone executable (`exoproc.exe`) that connects AI agents directly to live Windows x64 processes — memory 
 > L22: This detects your installed AI agents, registers Exoproc's MCP server, and configures agent instructions. Restart y
-> L29: ## Supported AI Agents
+> L31: `exoproc setup` automatically detects, backs up, and configures:
 
 ## 星数曲线
 
 ```mermaid
 xychart-beta
     title "woldann/exoproc 星数(近 3 点)"
-    x-axis ["2026-11-28", "2026-11-30", "2026-12-27"]
+    x-axis ["2026-11-29", "2026-11-30", "2026-12-28"]
     y-axis "stars" 102 --> 105
     line [103, 104, 104]
 ```
 
-2026-11-28 103 → 2026-12-27 104（+1）
+2026-11-29 103 → 2026-12-28 104（+1）
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-26 · 置信度 high · 依据 README sha `0e3596d72fca` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-28 · 置信度 high · 依据 README sha `3091bb601aa2` · [字段定义](../../DATASET.md)*

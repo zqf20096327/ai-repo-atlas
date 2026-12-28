@@ -45,13 +45,13 @@ Clara Vale Studio 发布的开源 Agent Skill：将短故事转换为竖版动�
 
 ```mermaid
 xychart-beta
-    title "Clara-Vale-Studio/3d-stickman-animation 星数(近 3 点)"
-    x-axis ["2026-12-25", "2026-12-26", "2026-12-27"]
-    y-axis "stars" 7 --> 13
-    line [8, 10, 12]
+    title "Clara-Vale-Studio/3d-stickman-animation 星数(近 4 点)"
+    x-axis ["2026-12-25", "2026-12-26", "2026-12-27", "2026-12-28"]
+    y-axis "stars" 7 --> 14
+    line [8, 10, 12, 13]
 ```
 
-2026-12-25 8 → 2026-12-27 12（+4）
+2026-12-25 8 → 2026-12-28 13（+5）
 
 
 ---

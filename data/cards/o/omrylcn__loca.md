@@ -41,6 +41,18 @@ Loca 是一个服务器（称为 Building）加客户端的协作平台：人在
 > L12: Nobody copies text between terminals. Loca is not a job queue, a CI system
 > L10: People and coding agents (Claude Code, Codex and others) sit at one table.
 
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "omrylcn/loca 星数(近 2 点)"
+    x-axis ["2026-12-27", "2026-12-28"]
+    y-axis "stars" 12 --> 14
+    line [13, 13]
+```
+
+2026-12-27 13 → 2026-12-28 13（+0）
+
 
 ---
 *卡片 v1 · prompt 1.4 · 生成 2026-12-27 · 置信度 high · 依据 README sha `d52f412fa3e1` · [字段定义](../../DATASET.md)*

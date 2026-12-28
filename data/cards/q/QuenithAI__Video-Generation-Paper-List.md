@@ -2,9 +2,9 @@
 
 ⭐ 176 · 推送 2026-12-27 · [GitHub](https://github.com/QuenithAI/Video-Generation-Paper-List) · 组织维护 · 中文 README
 
-**视频生成领域论文追踪清单，面向科研人员**
+**视频生成领域论文与模型资源的策展清单**
 
-由 QuenithAI（应达学术）维护的视频生成领域论文与资源清单，按综述、文生视频等方向组织，按 CVPR、ECCV、ICLR、NeurIPS、AAAI、ACM MM、ICLR、ICML 等会议分类收录论文条目，条目附 Paper、Project Page、GitHub、Hugging Face 等链接。更新日志记录各会议录取论文的持续收录，欢迎通过 issue 与 PR 参与共建。README 同时提供科研论文投稿的 1V1 指导联系方式，为商业服务引流。
+由 QuenithAI（应达学术）维护的视频生成领域论文清单（Awesome List），按 Survey、Text-to-Video 等方向组织，收录来自 AAAI、CVPR、ECCV、ICLR、NeurIPS、ACM MM、ACL 等会议的已录用论文，每条附论文、项目页、GitHub、Hugging Face 等链接，并按日期发布更新日志，新增长视频、音频驱动、强化学习等方向。仓库接受 issue 与 PR 协作，同时提供科研论文投稿的付费 1 对 1 指导服务联系方式。
 
 ## 筛选速览
 
@@ -20,16 +20,16 @@
 
 ## 能力要点
 
-- 按会议（CVPR/ECCV/ICLR/NeurIPS/AAAI 等）与研究方向组织论文条目
-- 持续更新各会议录取论文（更新日志至 2026 年 11 月）
-- 条目附 Paper/Project Page/GitHub/Hugging Face 链接
-- 新增 Audio-Driven 与 Reinforcement Learning for Video Generation 方向
+- 按会议与年份归类收录视频生成领域已录用论文
+- 每条论文附 Paper/Project Page/GitHub/Hugging Face 链接
+- 按更新日志跟踪 NeurIPS、CVPR、ECCV 等会议录用论文
+- 提供 Survey 专栏与新研究方向（音频驱动、强化学习）
 
 ## 适用场景
 
-- 查找视频生成方向的最新发表论文
-- 跟踪各顶会视频生成录取论文动态
-- 调研文生视频、世界模型等细分方向的研究脉络
+- 调研视频生成方向的最新研究进展
+- 按会议查找某年度视频生成论文
+- 寻找文本生成视频、长视频叙事等细分课题的文献入口
 
 ## 场景标签
 
@@ -39,19 +39,20 @@
 
 > L6:  A curated collection of papers, models, and resources for the field of Video Generation.
 > L49: ### ✍️ Survey Papers
+> L59: ### 🎥 Text-to-Video (T2V) Generation
 
 ## 星数曲线
 
 ```mermaid
 xychart-beta
     title "QuenithAI/Video-Generation-Paper-List 星数(近 7 点)"
-    x-axis ["2026-11-28", "2026-12-02", "2026-12-16", "2026-12-17", "2026-12-18", "2026-12-20", "2026-12-27"]
+    x-axis ["2026-11-29", "2026-12-02", "2026-12-16", "2026-12-17", "2026-12-18", "2026-12-20", "2026-12-28"]
     y-axis "stars" 170 --> 177
     line [171, 172, 173, 174, 175, 176, 176]
 ```
 
-2026-11-28 171 → 2026-12-27 176（+5）
+2026-11-29 171 → 2026-12-28 176（+5）
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-11-26 · 置信度 high · 依据 README sha `42f888177af9` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-28 · 置信度 high · 依据 README sha `f5fe11396d30` · [字段定义](../../DATASET.md)*

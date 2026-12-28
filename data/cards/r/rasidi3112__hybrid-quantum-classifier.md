@@ -41,6 +41,18 @@
 > L14: > **TL;DR.** Four tasks (MNIST 0 vs 1, MNIST 0–3, Fashion-MNIST T-shirt vs Shirt, Fashion-MNIST 0–3), 5 seeds each.
 > L73: The scale $\pi$ maps $[-1, 1]$ one-to-one onto a full great circle of the Bloch sphere ($\theta \in [-\pi, \pi]$), 
 
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "rasidi3112/hybrid-quantum-classifier 星数(近 2 点)"
+    x-axis ["2026-12-27", "2026-12-28"]
+    y-axis "stars" 2 --> 4
+    line [3, 3]
+```
+
+2026-12-27 3 → 2026-12-28 3（+0）
+
 
 ---
 *卡片 v1 · prompt 1.4 · 生成 2026-12-26 · 置信度 high · 依据 README sha `b73186cadd02` · [字段定义](../../DATASET.md)*

@@ -42,6 +42,18 @@
 > L14: > 不是 Photoshop 的替代品，也不是图像生成器——它是一个**本地优先、可被 Agent 操作的图像工作台**。
 > L22: - **Agent 原生。** `--mcp` 启动 stdio MCP server，**55 个 `photo_*` 工具**；另有 `--mcp-http` 本机 loopback Streamable HTTP。工具调用真
 
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "sungwsx/photostudio 星数(近 2 点)"
+    x-axis ["2026-12-27", "2026-12-28"]
+    y-axis "stars" 2 --> 6
+    line [3, 5]
+```
+
+2026-12-27 3 → 2026-12-28 5（+2）
+
 
 ---
 *卡片 v1 · prompt 1.4 · 生成 2026-12-26 · 置信度 high · 依据 README sha `108e7e944b77` · [字段定义](../../DATASET.md)*

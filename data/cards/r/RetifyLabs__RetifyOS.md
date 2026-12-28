@@ -40,6 +40,18 @@
 > L5: **An open-source runtime for AI agents with durable memory, scoped tools and isolated signing.**
 > L36: |**Model choice**|Route requests to hosted or local OpenAI-compatible models without changing the tool definitions.
 
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "RetifyLabs/RetifyOS 星数(近 2 点)"
+    x-axis ["2026-12-27", "2026-12-28"]
+    y-axis "stars" 24 --> 26
+    line [25, 25]
+```
+
+2026-12-27 25 → 2026-12-28 25（+0）
+
 
 ---
 *卡片 v1 · prompt 1.4 · 生成 2026-12-26 · 置信度 high · 依据 README sha `609f2eade27e` · [字段定义](../../DATASET.md)*

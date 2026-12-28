@@ -2,15 +2,15 @@
 
 ⭐ 110 · Python · MIT · 推送 2026-12-26 · [GitHub](https://github.com/yashab-cyber/HackerGpt) · [官网](https://yashab-cyber.github.io/HackerGpt/) · 个人维护
 
-**为授权安全评估提供 AI 辅助的漏洞管理平台**
+**授权安全评估与漏洞管理平台，AI 分析发现并出报告**
 
-面向授权渗透测试与 AppSec 场景的安全评估与漏洞管理平台：Next.js 15 仪表盘 + FastAPI 多租户后端（RBAC、TOTP MFA），运行六个专用 Agent 覆盖侦察、Web/网络评估、漏洞情报、安全验证与报告。工具执行走严格白名单并设人工审批门；集成 NVD、CISA KEV、MITRE CWE 并计算 CVSS v3.1 分数；支持 PDF/HTML/JSON/CSV 报告导出。未配置 LLM key 时切换到本地确定性引擎，强制授权确认与 SSRF/元数据阻断。
+面向授权渗透测试、AppSec 评审与漏洞管理场景的平台：Next.js 15 仪表盘 + 多租户 FastAPI 后端（RBAC、TOTP MFA），内置六个专项 Agent（侦察、Web/网络安全评估、漏洞情报、安全验证、报告），接入 NVD/CISA KEV/CWE 并计算 CVSS v3.1 评分。关键机制包括工具允许清单与人工审批门、SSRF/元数据拦截、提示注入隔离、非破坏性验证，输出 PDF/HTML/JSON/CSV 报告；未配置 LLM key 时回退到确定性本地引擎。
 
 ## 筛选速览
 
 | 维度 | 判定 | 备注 |
 |---|---|---|
-| AI 角色 | `ai-native` | 本体是模型或模型工具 |
+| AI 角色 | `ai-enhanced` | 去掉 AI 部分产品仍成立 |
 | 许可风险 | `permissive` | MIT |
 | 部署形态 | `self-host` | docker 或自建部署 |
 | 模型依赖 | local-ok | 支持本地模型 |
@@ -20,16 +20,16 @@
 
 ## 能力要点
 
-- 六个专用 Agent 覆盖侦察到报告的 9 阶段评估流程
-- 工具白名单执行框架：无任意 shell，活跃步骤需人工审批
-- 集成 NVD API 2.0、CISA KEV、MITRE CWE 与 CVSS v3.1 精确评分
-- LLM 未配置时展示 Local Engine，执行确定性逻辑
+- 六个专项 Agent 覆盖侦察、评估、漏洞情报、验证与报告
+- 工具允许清单执行框架：AI 输出不直接成为 shell 命令，主动工具需人工审批
+- 漏洞情报集成 NVD API 2.0、CISA KEV、CWE 与 CVSS v3.1 精确评分
+- 多格式报告输出（PDF/HTML/JSON/CSV）与修复任务跟踪
 
 ## 适用场景
 
-- 对获授权目标执行自动化安全评估并生成报告
-- 管理 bug bounty 项目的漏洞全生命周期
-- 在受控实验环境中训练安全评估流程
+- 对已获书面授权的目标执行分阶段安全评估
+- 汇总扫描发现并生成带 CVSS 评分的漏洞报告
+- 在 bug bounty 项目中跟踪修复与复测状态
 
 ## 场景标签
 
@@ -37,21 +37,22 @@
 
 ## 证据(README 行号)
 
+> L5: ### Authorized AI-Powered Security Assessment & Vulnerability Management Platform
 > L22: HackerGPT combines a dark-first Next.js security operations dashboard, a multi-tenant FastAPI backend with RBAC and
-> L45: |**Vulnerability Intelligence Agent**|Deduplicates findings by fingerprint, enriches MITRE CWE metadata, calculates
+> L133: When no LLM key is configured, the UI honestly shows **LLM Unconfigured — Local Engine** and executes transparent 
 
 ## 星数曲线
 
 ```mermaid
 xychart-beta
     title "yashab-cyber/HackerGpt 星数(近 2 点)"
-    x-axis ["2026-12-26", "2026-12-27"]
+    x-axis ["2026-12-26", "2026-12-28"]
     y-axis "stars" 109 --> 111
     line [110, 110]
 ```
 
-2026-12-26 110 → 2026-12-27 110（+0）
+2026-12-26 110 → 2026-12-28 110（+0）
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-27 · 置信度 high · 依据 README sha `f8ae8e3c9dc5` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-28 · 置信度 high · 依据 README sha `4e447725c73b` · [字段定义](../../DATASET.md)*

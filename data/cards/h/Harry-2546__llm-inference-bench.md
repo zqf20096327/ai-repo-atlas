@@ -45,13 +45,13 @@
 
 ```mermaid
 xychart-beta
-    title "Harry-2546/llm-inference-bench 星数(近 2 点)"
-    x-axis ["2026-12-26", "2026-12-27"]
-    y-axis "stars" 10 --> 14
-    line [11, 13]
+    title "Harry-2546/llm-inference-bench 星数(近 3 点)"
+    x-axis ["2026-12-26", "2026-12-27", "2026-12-28"]
+    y-axis "stars" 10 --> 18
+    line [11, 13, 17]
 ```
 
-2026-12-26 11 → 2026-12-27 13（+2）
+2026-12-26 11 → 2026-12-28 17（+6）
 
 
 ---

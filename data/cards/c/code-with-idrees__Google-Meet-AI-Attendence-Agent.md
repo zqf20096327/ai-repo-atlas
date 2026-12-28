@@ -45,13 +45,13 @@ Python 编写的自主机器人，通过 Playwright 控制浏览器加入 Google
 
 ```mermaid
 xychart-beta
-    title "code-with-idrees/Google-Meet-AI-Attendence-Agent 星数(近 3 点)"
-    x-axis ["2026-11-28", "2026-11-29", "2026-12-27"]
-    y-axis "stars" 9 --> 12
-    line [11, 10, 10]
+    title "code-with-idrees/Google-Meet-AI-Attendence-Agent 星数(近 2 点)"
+    x-axis ["2026-11-29", "2026-12-28"]
+    y-axis "stars" 9 --> 11
+    line [10, 10]
 ```
 
-2026-11-28 11 → 2026-12-27 10（-1）
+2026-11-29 10 → 2026-12-28 10（+0）
 
 
 ---

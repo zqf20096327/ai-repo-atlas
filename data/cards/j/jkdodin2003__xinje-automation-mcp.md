@@ -41,6 +41,18 @@
 > L12: 无需启动图形界面、无需模拟键鼠点击，让 AI Agent（Antigravity、Claude Code、Codex、Cursor 等）端到端生成、修改、交叉编译并校验可直接打开下载的 **信捷 PLC 工程（`.xdp`：多分支
 > L32:  ├── MCP Server 1: xinje-xdppro (14 Tools, stdio JSON-RPC 2.0 + CLI)
 
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "jkdodin2003/xinje-automation-mcp 星数(近 2 点)"
+    x-axis ["2026-12-27", "2026-12-28"]
+    y-axis "stars" 22 --> 24
+    line [23, 23]
+```
+
+2026-12-27 23 → 2026-12-28 23（+0）
+
 
 ---
 *卡片 v1 · prompt 1.4 · 生成 2026-12-26 · 置信度 high · 依据 README sha `27c00fee48a6` · [字段定义](../../DATASET.md)*

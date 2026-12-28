@@ -40,6 +40,18 @@
 > L7:  72.9M SOTA frontier reasoning language model.
 > L51: - 72.9M parameter deep-and-thin decoder-only transformer (20 layers, d_model 512, 8Q/2KV GQA, 2048 context)
 
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "CyberTofue/Superintelligence-1 星数(近 2 点)"
+    x-axis ["2026-12-27", "2026-12-28"]
+    y-axis "stars" 110 --> 297
+    line [125, 282]
+```
+
+2026-12-27 125 → 2026-12-28 282（+157）
+
 
 ---
 *卡片 v1 · prompt 1.4 · 生成 2026-12-26 · 置信度 high · 依据 README sha `63ba48ac2215` · [字段定义](../../DATASET.md)*

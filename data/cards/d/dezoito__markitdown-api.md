@@ -44,13 +44,13 @@
 
 ```mermaid
 xychart-beta
-    title "dezoito/markitdown-api 星数(近 3 点)"
-    x-axis ["2026-11-28", "2026-11-29", "2026-12-27"]
-    y-axis "stars" 89 --> 92
-    line [90, 91, 91]
+    title "dezoito/markitdown-api 星数(近 2 点)"
+    x-axis ["2026-11-29", "2026-12-28"]
+    y-axis "stars" 90 --> 92
+    line [91, 91]
 ```
 
-2026-11-28 90 → 2026-12-27 91（+1）
+2026-11-29 91 → 2026-12-28 91（+0）
 
 
 ---

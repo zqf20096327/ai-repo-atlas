@@ -2,9 +2,9 @@
 
 ⭐ 95 · TypeScript · GPL-3.0 · 推送 2026-12-27 · [GitHub](https://github.com/rhymeas/Creativefield) · [官网](https://www.creativefield.app) · 个人维护
 
-**面向创作者的本地生成工作室：文字生成视频、图片与 3D**
+**本地 GPU 上的开源图像/视频/3D 生成工作室，基于 ComfyUI**
 
-基于 ComfyUI 的开源创意工作室，通过图形化菜单把生成工作流组织为视频、图片、3D 三类工具，本地运行依赖 Windows 与 NVIDIA GPU，也可通过 Comfy API key 在 Comfy Router 云端以自有额度渲染。内置 FotoField 照片编辑器（SAM 3 快速选择、分层、蒙版编辑）。每个功能指定单一默认模型（如本地视频用 HyperFlow H3 Flash，图像用 FLUX 3 Klein/Qwen Image 2.1），并支持把 ComfyUI 工作流模板转成应用。
+运行在自有电脑上的开源创作工具：输入文字或图片，生成图片、短视频或 3D 模型，底层通过 ComfyUI 调度本地模型。功能覆盖文生图、图生视频、单图新视角、重打光、变体、一键抠背景、剪辑截帧，另含分层照片编辑器 FotoField 与 Film Studio。要求 Windows 加 NVIDIA 显卡与较大磁盘空间；Mac 版未经测试，无 Linux 安装包；安装器未签名，网站版需自有 Comfy API key。代码为 GPL-3.0-only，模型遵循各自许可。
 
 ## 筛选速览
 
@@ -12,7 +12,7 @@
 |---|---|---|
 | AI 角色 | `ai-native` | 本体是模型或模型工具 |
 | 许可风险 | `viral` | GPL-3.0 |
-| 部署形态 | `library` | 以包/库形式分发 |
+| 部署形态 | `None` |  |
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |
 | 安装摩擦 | `medium` | 含编译或系统依赖之一 |
@@ -20,16 +20,16 @@
 
 ## 能力要点
 
-- 文生视频、图生视频、关键帧时间线与效果片段等视频工具集
-- FotoField 照片编辑器：SAM 3 快速选择、图层、蒙版编辑、局部重绘
-- 每个功能绑定单一默认模型，本地/云端（Comfy Router）双路径
-- 可浏览官方 Comfy 模板并把工作流转换成应用菜单项
+- 基于 ComfyUI 的本地生成：文字/图片输入产出图片、视频、3D 模型
+- 功能含图生视频、单图新视角、重打光、变体、抠背景与剪辑
+- 通过 native-workflows/ 目录以 manifest 方式添加新工具，可在应用内导入 ComfyUI 工作流
+- 提供 Windows/Mac 安装包，也可用 Node.js 22+ 从源码运行
 
 ## 适用场景
 
-- 在自己的 GPU 上用文字提示生成视频和图片
-- 用 FotoField 做选区、换物、重绘、放大等图片编辑
-- 把 ComfyUI 工作流封装成菜单里的应用给他人使用
+- 在自己的 GPU 上生成图片和短视频
+- 对已有照片做换视角、重打光、抠背景等编辑
+- 由单张照片生成 3D 模型
 
 ## 场景标签
 
@@ -37,22 +37,22 @@
 
 ## 证据(README 行号)
 
-> L6:  Runs on ComfyUI
-> L17:  **A free, open-source creative studio on ComfyUI: video, pictures and 3D from a few words, plus FotoField, an AI p
-> L87: **On an RTX 4090, locally.** CreativeField has been developed and tested on a Windows computer with an RTX 4090 and
+> L5: **A free, open-source studio for pictures, film and 3D on your own computer.** You type a few words or drop a pictur
+> L66: - **Windows** with an **NVIDIA graphics card**, driver 580 or newer. A stronger card is faster. It is developed on 
+> L97: - **Models on your computer:** pi-H3 and HyperFlow H3 Flash for video, MiniMax H3 and MiniMax H3 Image, FLUX 3 Klei
 
 ## 星数曲线
 
 ```mermaid
 xychart-beta
-    title "rhymeas/Creativefield 星数(近 17 点)"
-    x-axis ["2026-11-28", "2026-11-29", "2026-12-02", "2026-12-04", "2026-12-07", "2026-12-09", "2026-12-10", "2026-12-13", "2026-12-14", "2026-12-15", "2026-12-16", "2026-12-17", "2026-12-18", "2026-12-21", "2026-12-23", "2026-12-24", "2026-12-27"]
-    y-axis "stars" 69 --> 97
-    line [71, 73, 75, 76, 77, 79, 81, 83, 84, 86, 88, 89, 91, 92, 93, 95, 95]
+    title "rhymeas/Creativefield 星数(近 16 点)"
+    x-axis ["2026-11-29", "2026-12-02", "2026-12-04", "2026-12-07", "2026-12-09", "2026-12-10", "2026-12-13", "2026-12-14", "2026-12-15", "2026-12-16", "2026-12-17", "2026-12-18", "2026-12-21", "2026-12-23", "2026-12-24", "2026-12-28"]
+    y-axis "stars" 71 --> 97
+    line [73, 75, 76, 77, 79, 81, 83, 84, 86, 88, 89, 91, 92, 93, 95, 95]
 ```
 
-2026-11-28 71 → 2026-12-27 95（+24）
+2026-11-29 73 → 2026-12-28 95（+22）
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-17 · 置信度 mid · 依据 README sha `aa9832c22a38` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-28 · 置信度 high · 依据 README sha `d2361fd077b0` · [字段定义](../../DATASET.md)*

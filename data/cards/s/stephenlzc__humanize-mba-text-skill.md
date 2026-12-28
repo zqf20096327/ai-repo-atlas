@@ -46,13 +46,13 @@
 
 ```mermaid
 xychart-beta
-    title "stephenlzc/humanize-mba-text-skill 星数(近 4 点)"
-    x-axis ["2026-11-28", "2026-11-29", "2026-12-19", "2026-12-27"]
-    y-axis "stars" 62 --> 66
-    line [63, 64, 65, 65]
+    title "stephenlzc/humanize-mba-text-skill 星数(近 3 点)"
+    x-axis ["2026-11-29", "2026-12-19", "2026-12-28"]
+    y-axis "stars" 63 --> 66
+    line [64, 65, 65]
 ```
 
-2026-11-28 63 → 2026-12-27 65（+2）
+2026-11-29 64 → 2026-12-28 65（+1）
 
 
 ---

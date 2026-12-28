@@ -45,13 +45,13 @@
 
 ```mermaid
 xychart-beta
-    title "pushkarkumarvats/OmniQuant 星数(近 4 点)"
-    x-axis ["2026-11-28", "2026-11-29", "2026-12-03", "2026-12-27"]
-    y-axis "stars" 19 --> 23
-    line [20, 21, 22, 22]
+    title "pushkarkumarvats/OmniQuant 星数(近 3 点)"
+    x-axis ["2026-11-29", "2026-12-03", "2026-12-28"]
+    y-axis "stars" 20 --> 23
+    line [21, 22, 22]
 ```
 
-2026-11-28 20 → 2026-12-27 22（+2）
+2026-11-29 21 → 2026-12-28 22（+1）
 
 
 ---

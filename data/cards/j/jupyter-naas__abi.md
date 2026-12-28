@@ -2,9 +2,9 @@
 
 ⭐ 179 · Python · MIT · 推送 2026-12-27 · [GitHub](https://github.com/jupyter-naas/abi) · [官网](https://naas.ai) · 组织维护
 
-**企业级开源 AI 操作系统：以本体知识图谱驱动 LLM agent 平台**
+**开源 AI 操作系统：把 LLM 锚定到组织本体上构建 agent 平台**
 
-ABI（Agentic Brain Infrastructure）将 LLM agent 建立在组织本体的知识图谱之上，基于 BFO（ISO/IEC 21838-2）顶层本体标准组织数据。功能按模块组织，每个模块包含 agents、web UI/REST API/CLI 应用层、外部服务连接器、OWL 本体文件、数据管道与工作流工具。三层存储（三元组库、向量库、关系库）均以可替换适配器形式提供，社区版以 Docker 容器交付，企业版可换用云托管服务。通过 uv CLI 创建项目，支持 `abi dev up` 无 Docker 开发运行时与 docker compose 生产部署。
+ABI（Agentic Brain Infrastructure）以模块为单位组织系统：每个模块包含 agent、应用界面（Web UI/REST API/CLI）、外部 API 连接器、OWL/Turtle 本体、作业、管线与工作流。知识图谱基于 BFO 顶层本体标准，各基础设施以可换适配器抽象（三元组库、向量库、消息总线等），社区版全栈以 Docker 容器交付，企业部署可换为托管云服务或 Kubernetes。定位为 Palantir 的开源替代。由 NaasAI、OpenTeams、University at Buffalo、NCOR 协作开发。
 
 ## 筛选速览
 
@@ -20,40 +20,38 @@ ABI（Agentic Brain Infrastructure）将 LLM agent 建立在组织本体的知�
 
 ## 能力要点
 
-- 基于 BFO 本体的知识图谱，三元组/向量/关系存储均为可替换适配器
-- 模块化架构：agents、integrations、ontologies、pipelines、workflows 打包为模块
-- 每个 agent 暴露为 REST 端点，附 Web UI 与终端 CLI 交互
-- abi dev 提供 Docker-less 开发运行时与确定性端口管理
+- 模块化架构：agent、本体、集成、管线、工作流打包为单行启用的模块
+- 可换适配器的基础设施抽象：Fuseki/Qdrant/PostgreSQL/NATS 等社区实现，企业可换云服务
+- 知识图谱基于 ISO/IEC 21838-2 BFO 本体标准
+- 提供 Web UI、每个 agent 一个 REST 端点与终端 CLI 三种交互面
 
 ## 适用场景
 
-- 为组织数据构建基于知识图谱的 AI agent 平台
-- 对接 GitHub/Salesforce/Notion 等外部服务构建自动化工作流
-- 需要数据可追溯/可审计以符合欧盟 AI Act 等合规要求的企业
-- 自托管部署并保持数据与逻辑的自主可控
+- 在自有数据上搭建基于本体的组织知识图谱与 agent 系统
+- 通过 REST API 把 agent 集成到自有工具或脚本
+- 替代多个拼装工具，跑通从数据摄取到 UI 的完整栈
 
 ## 场景标签
 
-`知识图谱` `工作流自动化` `Agent 框架` · 领域:Agent 开发
+`知识图谱` `Agent 框架` · 领域:Agent 开发
 
 ## 证据(README 行号)
 
 > L7: ABI (Agentic Brain Infrastructure) is the open-source AI Operating System that grounds LLMs in your organization's o
-> L89: Each infrastructure concern is abstracted as a port with a swappable adapter. Change the adapter in `config.yaml`, 
-> L91: - **Triple store** (knowledge graph): Community: Apache Fuseki / Enterprise: Amazon Neptune, Stardog, Ontotext Grap
+> L58: Every agent is exposed as a REST endpoint. Useful for integrating ABI into your own tools, triggering agents from s
 
 ## 星数曲线
 
 ```mermaid
 xychart-beta
     title "jupyter-naas/abi 星数(近 7 点)"
-    x-axis ["2026-11-28", "2026-12-02", "2026-12-10", "2026-12-13", "2026-12-16", "2026-12-24", "2026-12-27"]
+    x-axis ["2026-11-29", "2026-12-02", "2026-12-10", "2026-12-13", "2026-12-16", "2026-12-24", "2026-12-28"]
     y-axis "stars" 174 --> 181
     line [176, 175, 177, 178, 180, 179, 179]
 ```
 
-2026-11-28 176 → 2026-12-27 179（+3）
+2026-11-29 176 → 2026-12-28 179（+3）
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-18 · 置信度 mid · 依据 README sha `de191cf4d639` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-28 · 置信度 mid · 依据 README sha `60a1871c804f` · [字段定义](../../DATASET.md)*

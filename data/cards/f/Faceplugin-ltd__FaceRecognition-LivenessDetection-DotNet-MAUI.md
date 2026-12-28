@@ -46,12 +46,12 @@ FacePlugin 提供的 .NET MAUI（C#）人脸识别与被动活体检测 SDK 仓�
 ```mermaid
 xychart-beta
     title "Faceplugin-ltd/FaceRecognition-LivenessDetection-DotNet-MAUI 星数(近 3 点)"
-    x-axis ["2026-11-28", "2026-12-09", "2026-12-27"]
+    x-axis ["2026-11-29", "2026-12-09", "2026-12-28"]
     y-axis "stars" 52 --> 55
     line [53, 54, 54]
 ```
 
-2026-11-28 53 → 2026-12-27 54（+1）
+2026-11-29 53 → 2026-12-28 54（+1）
 
 
 ---

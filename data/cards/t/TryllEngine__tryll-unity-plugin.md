@@ -46,12 +46,12 @@ Tryll for Unity 是 Unity 包 com.tryll.client（0.10.2），通过 Package Mana
 ```mermaid
 xychart-beta
     title "TryllEngine/tryll-unity-plugin 星数(近 3 点)"
-    x-axis ["2026-11-28", "2026-12-04", "2026-12-27"]
+    x-axis ["2026-11-29", "2026-12-04", "2026-12-28"]
     y-axis "stars" 11 --> 14
     line [12, 13, 13]
 ```
 
-2026-11-28 12 → 2026-12-27 13（+1）
+2026-11-29 12 → 2026-12-28 13（+1）
 
 
 ---

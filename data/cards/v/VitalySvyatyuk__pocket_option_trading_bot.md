@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "VitalySvyatyuk/pocket_option_trading_bot 星数(近 2 点)"
-    x-axis ["2026-12-25", "2026-12-27"]
+    x-axis ["2026-12-25", "2026-12-28"]
     y-axis "stars" 152 --> 154
     line [153, 153]
 ```
 
-2026-12-25 153 → 2026-12-27 153（+0）
+2026-12-25 153 → 2026-12-28 153（+0）
 
 
 ---

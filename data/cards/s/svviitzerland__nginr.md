@@ -45,13 +45,13 @@
 
 ```mermaid
 xychart-beta
-    title "svviitzerland/nginr 星数(近 2 点)"
-    x-axis ["2026-12-26", "2026-12-27"]
-    y-axis "stars" 47 --> 53
-    line [48, 52]
+    title "svviitzerland/nginr 星数(近 3 点)"
+    x-axis ["2026-12-26", "2026-12-27", "2026-12-28"]
+    y-axis "stars" 47 --> 54
+    line [48, 52, 53]
 ```
 
-2026-12-26 48 → 2026-12-27 52（+4）
+2026-12-26 48 → 2026-12-28 53（+5）
 
 
 ---

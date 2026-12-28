@@ -2,9 +2,9 @@
 
 ⭐ 96 · Shell · NOASSERTION · 推送 2026-12-26 · [GitHub](https://github.com/lufox-digital/agent-rules-skill) · 组织维护
 
-**为开发者生成符合 agents.md 规范的 AGENTS.md 文件的 Skill**
+**为 AI 编码代理生成并维护 AGENTS.md 规范文件的 Claude 技能**
 
-以 Agent Skills 格式打包的技能，用于生成与维护面向 AI 编码 agent 的 AGENTS.md 上下文文件，遵循 agents.md 规范。功能包括约 30 行的精简根文件、按子系统自动创建作用域文件、从 Makefile/package.json/composer.json/go.mod 自动提取命令、支持 Go/PHP/TypeScript/Python/混合项目的模板、幂等更新与带时间戳的托管头标记。可通过 Claude Code 插件市场、skills 目录、npx、release 包、git clone、Composer 或 npm 安装，兼容多种支持 Agent Skills 的 agent。
+以 Agent Skills 格式打包的技能，依据 agents.md 规范为项目生成与更新 AGENTS.md 上下文文件。触发词激活后，可从 Makefile、package.json、composer.json、go.mod 自动提取命令，按语言模板（Go/PHP/TypeScript/Python/混合项目）生成约 30 行的根文件与按子系统拆分的作用域文件，支持幂等更新与时间戳管理头。安装途径包括 Claude Code 插件市场、skills 目录 git clone、npx、Composer、npm 与发布包下载，兼容 Claude Code、Cursor、GitHub Copilot 等 skills 兼容代理。
 
 ## 筛选速览
 
@@ -20,16 +20,16 @@
 
 ## 能力要点
 
-- 从 Makefile/package.json/composer.json/go.mod 自动提取命令
-- 支持 Go/PHP/TypeScript/Python 及混合项目的模板与子系统检测
-- 幂等更新，保留现有结构并刷新内容
-- 提供 Marketplace、npx、Composer、npm 等多种安装途径
+- 按 agents.md 规范生成与幂等更新 AGENTS.md 根文件与子系统作用域文件
+- 自动从 Makefile/package.json/composer.json/go.mod 提取命令
+- Go/PHP/TypeScript/Python/混合项目的多语言模板与框架检测
+- 支持 Claude Code、Cursor、GitHub Copilot 等 skills 兼容代理安装
 
 ## 适用场景
 
-- 为项目生成引导 AI 编码 agent 的上下文文件
-- 为前后端等各子系统分别创建作用域 AGENTS.md
-- 项目结构变化后刷新已有的 AGENTS.md 内容
+- 为新项目生成供 AI 编码代理读取的项目上下文文件
+- 按 backend/frontend 等子系统拆分维护多份作用域 AGENTS.md
+- 在多种 AI 编码工具间复用同一套 agent 规则文件
 
 ## 场景标签
 
@@ -45,13 +45,13 @@
 ```mermaid
 xychart-beta
     title "lufox-digital/agent-rules-skill 星数(近 4 点)"
-    x-axis ["2026-12-05", "2026-12-12", "2026-12-25", "2026-12-27"]
+    x-axis ["2026-12-05", "2026-12-12", "2026-12-25", "2026-12-28"]
     y-axis "stars" 93 --> 97
     line [94, 95, 96, 96]
 ```
 
-2026-12-05 94 → 2026-12-27 96（+2）
+2026-12-05 94 → 2026-12-28 96（+2）
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-05 · 置信度 high · 依据 README sha `0c7e90e03f9a` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-28 · 置信度 high · 依据 README sha `bbced1cfd388` · [字段定义](../../DATASET.md)*

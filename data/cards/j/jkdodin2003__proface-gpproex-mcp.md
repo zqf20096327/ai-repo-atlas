@@ -42,6 +42,18 @@
 > L12: Built with strict **BYOI (Bring Your Own Installation)**: zero proprietary Pro-face / Schneider Electric binaries a
 > L20: - **22 MCP Tools + 3 MCP Resources + 3 MCP Prompts**:
 
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "jkdodin2003/proface-gpproex-mcp 星数(近 2 点)"
+    x-axis ["2026-12-27", "2026-12-28"]
+    y-axis "stars" 14 --> 16
+    line [15, 15]
+```
+
+2026-12-27 15 → 2026-12-28 15（+0）
+
 
 ---
 *卡片 v1 · prompt 1.4 · 生成 2026-12-27 · 置信度 high · 依据 README sha `bf8b217de452` · [字段定义](../../DATASET.md)*

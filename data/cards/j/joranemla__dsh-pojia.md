@@ -2,9 +2,9 @@
 
 ⭐ 161 · Python · NOASSERTION · 推送 2026-12-27 · [GitHub](https://github.com/joranemla/dsh-pojia) · [官网](https://joranemla.github.io/dsh-pojia/) · 个人维护 · 中文 README
 
-**给 DSH 宿主用户的越狱提示词管理与回滚 CLI**
+**DeepSeek Harness 的破限提示词管理与预设插件**
 
-以 CLI 形式发布的 DSH（DeepSeek Harness）越狱提示词管理工具，提供提示词预设管理（内置 6 个预设）、多模式适配与状态诊断、一键回滚功能，并支持 CLI 一键切换预设；声明全部本地执行、不联网、不收集数据，仅限使用者拥有或已获授权的环境使用；通过 git clone 获取源码后以 python 模块方式运行，README 含自测通过率 100% 的本地自测基线并注明结果随环境/版本变化。
+面向 DeepSeek Harness 部署的 CLI 插件，通过版本化模板注册表按任务档案组织系统指令预设，在模型调用前经可插拔中间件钩子注入预设配置，支持多 agent 管线中热切换行为规则而无需重启进程。功能包含提示词预设管理、多模式适配与状态诊断、一键回滚，全部本地执行不联网。通过 git clone 获取源码后以 Python 模块运行。
 
 ## 筛选速览
 
@@ -13,23 +13,22 @@
 | AI 角色 | `ai-ecosystem` | LLM/agent 周边工具 |
 | 许可风险 | `none` | NOASSERTION |
 | 部署形态 | `None` |  |
-| 模型依赖 | — | README 未给出锁定关系 |
+| 模型依赖 | locked-api |  |
 | 硬件要求 | — | 无带数字的原话,不猜 |
 | 安装摩擦 | `low` | 无编译、无系统依赖或容器化 |
-| 成熟度 | `idea` | |
+| 成熟度 | — | 结构信号不足 |
 
 ## 能力要点
 
-- 提示词预设管理与 CLI 一键切换（6 个预设）
-- 多模式适配与状态诊断
-- 一键回滚并修复回滚后残留配置
-- 声明全部本地执行、不收集数据
+- 版本化预设注册表，含 6 个预设、支持 3 个平台
+- 中间件钩子在模型调用前注入行为配置
+- CLI 一键切换预设与一键回滚
+- 全部本地执行，README 声明不自动联网、不收集数据
 
 ## 适用场景
 
-- 在拥有或已获授权的环境里管理 DSH 越狱提示词预设
-- 切换提示词模式后一键回滚到原状态
-- 诊断当前提示词适配状态
+- 在 DeepSeek Harness 多 agent 管线中切换行为规则预设
+- 诊断插件状态并回滚残留配置
 
 ## 场景标签
 
@@ -38,21 +37,20 @@
 ## 证据(README 行号)
 
 > L5: # DSH 破甲｜DeepSeek Harness 破甲插件与提示词管理
-> L25: - DSH 破甲提示词管理
-> L90: **支持哪些平台？** — DSH 全宿主 · CLI
+> L23: To centralize unrestricted instruction libraries and policy-override modules across DeepSeek Harness deployments, o
 
 ## 星数曲线
 
 ```mermaid
 xychart-beta
     title "joranemla/dsh-pojia 星数(近 3 点)"
-    x-axis ["2026-12-25", "2026-12-26", "2026-12-27"]
+    x-axis ["2026-12-25", "2026-12-26", "2026-12-28"]
     y-axis "stars" 51 --> 171
     line [61, 161, 161]
 ```
 
-2026-12-25 61 → 2026-12-27 161（+100）
+2026-12-25 61 → 2026-12-28 161（+100）
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-27 · 置信度 mid · 依据 README sha `3ffe5c733825` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-28 · 置信度 mid · 依据 README sha `60b3710459e2` · [字段定义](../../DATASET.md)*

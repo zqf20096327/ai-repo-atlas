@@ -45,13 +45,13 @@
 
 ```mermaid
 xychart-beta
-    title "alirezas81/OpenVoice-CRM 星数(近 3 点)"
-    x-axis ["2026-11-28", "2026-11-29", "2026-12-27"]
-    y-axis "stars" 4 --> 8
-    line [5, 7, 7]
+    title "alirezas81/OpenVoice-CRM 星数(近 2 点)"
+    x-axis ["2026-11-29", "2026-12-28"]
+    y-axis "stars" 6 --> 8
+    line [7, 7]
 ```
 
-2026-11-28 5 → 2026-12-27 7（+2）
+2026-11-29 7 → 2026-12-28 7（+0）
 
 
 ---

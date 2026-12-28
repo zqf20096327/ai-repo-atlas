@@ -44,13 +44,13 @@ Python 脚本工具，面向检测工程师与威胁研究人员：抓取 urls.t
 
 ```mermaid
 xychart-beta
-    title "bobby-tablez/TTP-Threat-Feeds 星数(近 3 点)"
-    x-axis ["2026-11-28", "2026-12-03", "2026-12-27"]
+    title "bobby-tablez/TTP-Threat-Feeds 星数(近 4 点)"
+    x-axis ["2026-11-29", "2026-12-03", "2026-12-27", "2026-12-28"]
     y-axis "stars" 75 --> 79
-    line [76, 77, 78]
+    line [76, 77, 78, 78]
 ```
 
-2026-11-28 76 → 2026-12-27 78（+2）
+2026-11-29 76 → 2026-12-28 78（+2）
 
 
 ---

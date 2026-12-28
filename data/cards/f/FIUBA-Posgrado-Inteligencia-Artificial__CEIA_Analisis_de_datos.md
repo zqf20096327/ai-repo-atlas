@@ -45,12 +45,12 @@ FIUBA（布宜诺斯艾利斯大学工程学院）人工智能专业研究生课
 ```mermaid
 xychart-beta
     title "FIUBA-Posgrado-Inteligencia-Artificial/CEIA_Analisis_de_datos 星数(近 3 点)"
-    x-axis ["2026-11-28", "2026-12-10", "2026-12-27"]
+    x-axis ["2026-11-29", "2026-12-10", "2026-12-28"]
     y-axis "stars" 19 --> 22
     line [20, 21, 21]
 ```
 
-2026-11-28 20 → 2026-12-27 21（+1）
+2026-11-29 20 → 2026-12-28 21（+1）
 
 
 ---

@@ -44,12 +44,12 @@ Java 语言的设计模式教学/讽刺示例工程：将两行 hello-world 程�
 ```mermaid
 xychart-beta
     title "AdamBien/enterprisifier-example 星数(近 2 点)"
-    x-axis ["2026-11-28", "2026-12-27"]
+    x-axis ["2026-11-29", "2026-12-28"]
     y-axis "stars" 14 --> 16
     line [15, 15]
 ```
 
-2026-11-28 15 → 2026-12-27 15（+0）
+2026-11-29 15 → 2026-12-28 15（+0）
 
 
 ---

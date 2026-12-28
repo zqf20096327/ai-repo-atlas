@@ -41,6 +41,18 @@
 > L13: CADAI 将 AI 对话工作台直接嵌入 Autodesk AutoCAD。用户可以用自然语言完成当前 DWG 的查图体检、缺失字体修复、文字批量修改、段落排版对齐、几何绘制与标注、Excel/PDF 读写以及布局导出 PDF。所
 > L26: |进程内 MCP 工具引擎 (`CadAI.Mcp.AutoCAD`)|查图统计、字体修复、图层/图块/布局、几何绘制、工程标注、文字排版、Excel/PDF 读写等 `cad_*` 工具，配合工具面收窄与按需技能包。|
 
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "zly258/CADAI 星数(近 2 点)"
+    x-axis ["2026-12-27", "2026-12-28"]
+    y-axis "stars" 2 --> 4
+    line [3, 3]
+```
+
+2026-12-27 3 → 2026-12-28 3（+0）
+
 
 ---
 *卡片 v1 · prompt 1.4 · 生成 2026-12-26 · 置信度 high · 依据 README sha `d1fa8f9ab63a` · [字段定义](../../DATASET.md)*

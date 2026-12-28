@@ -2,9 +2,9 @@
 
 ⭐ 68 · TypeScript · MIT · 推送 2026-12-26 · [GitHub](https://github.com/carlassmann/tilly) · [官网](https://tilly.social) · 个人维护
 
-**离线优先的关系日志 PWA，带 AI 助手记录人际往来**
+**给想维系人际关系的人：离线优先的关系日记 PWA，带 AI 助手**
 
-开源关系日记应用，用于记录与追踪与亲友相关的重要事项并及时跟进。基于 React PWA 构建，数据在浏览器端加密后经 Jazz 分布式同步，支持离线使用与多人实时协作；认证使用 Clerk，推送通知用 VAPID 密钥，部署目标为 Vercel 并提供 Cloudflare 适配器。AI 部分为 Tilly Chat：将对话内容整理为记忆与提醒，是唯一需要联网的功能，需自行提供 Google Gemini API key。提供 tilly.social 托管服务（30 天试用+Plus 订阅），也可自托管；数据支持 JSON 导入导出。
+开源关系日记应用，以 React PWA 形式提供，解决'朋友提到的事久未跟进'这类问题，为每个人际关系提供独立空间。技术栈为 React + Astro + Hono，数据经浏览器端加密后通过 Jazz 同步，支持离线使用与实时协作，认证由 Clerk 处理。可选的 AI 助手（Tilly Chat/Assistant）把对话转为结构化记忆与提醒，是唯一需要联网的功能。可自托管到 Cloudflare Workers 或以 Node 服务器运行，提供 JSON 导出/导入；托管版 tilly.social 采用 30 天试用加 Plus 订阅。
 
 ## 筛选速览
 
@@ -20,39 +20,39 @@
 
 ## 能力要点
 
-- 客户端加密 + Jazz 离线优先分布式同步，支持实时协作
-- Tilly Chat 将对话转为有组织的记忆与提醒
-- 完整 JSON 导入导出，可迁移到自托管版本
-- 提供 Vercel 与 Cloudflare 两种部署路径
+- 离线优先的客户端加密分布式存储（Jazz），实时协作
+- AI 助手将对话整理为记忆与提醒（需 Cloudflare Workers AI）
+- 完整 JSON 导出/导入，可迁移到自托管版本
+- 推送通知、定时提醒与多设备登录
 
 ## 适用场景
 
-- 记录朋友提到的重要事项并定时提醒跟进
-- 在无网络环境下继续记录人际关系笔记
-- 自托管一份属于自己的关系日志服务
+- 记录朋友的重要事件并按时跟进提醒
+- 在离线环境下维护个人关系日记
+- 自托管一份属于自己的人际关系数据
 
 ## 场景标签
 
-`AI 助手` `知识库管理` · 领域:对话与助手
+ · 领域:个人工具/关系管理
 
 ## 证据(README 行号)
 
 > L5: Tilly is an open-source relationship journal that helps you stay connected with the people who matter most. Built as
-> L55: - **AI**: AI SDK with Google
 > L64: **Offline-First**: All data syncs through Jazz and works offline. AI assistant is the only feature requiring an act
+> L17: Your friend mentions their job interview. You care deeply. But weeks pass, and you realize you never asked how it w
 
 ## 星数曲线
 
 ```mermaid
 xychart-beta
-    title "carlassmann/tilly 星数(近 3 点)"
-    x-axis ["2026-11-28", "2026-11-29", "2026-12-27"]
-    y-axis "stars" 66 --> 69
-    line [67, 68, 68]
+    title "carlassmann/tilly 星数(近 2 点)"
+    x-axis ["2026-11-29", "2026-12-28"]
+    y-axis "stars" 67 --> 69
+    line [68, 68]
 ```
 
-2026-11-28 67 → 2026-12-27 68（+1）
+2026-11-29 68 → 2026-12-28 68（+0）
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-11-29 · 置信度 high · 依据 README sha `f902d8acceeb` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-28 · 置信度 high · 依据 README sha `5570d249ab44` · [字段定义](../../DATASET.md)*

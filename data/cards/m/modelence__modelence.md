@@ -2,15 +2,15 @@
 
 ⭐ 440 · TypeScript · NOASSERTION · 推送 2026-12-27 · [GitHub](https://github.com/modelence/modelence) · [官网](https://modelence.com) · 组织维护
 
-**由 Agent 托管运维的应用部署云平台：部署后端、数据库与定时任务**
+**托管 AWS 云平台：用编码代理部署应用并内置数据库与监控**
 
-Modelence 是一个云端托管平台：用户通过 coding agent（按 modelence.com/skill.md 指令）将现有应用原样部署，平台在 AWS 上运行后端、数据库与定时任务，并由 agent 持续监控运维。同时提供 Modelence Framework（基于 Node/TypeScript/React/MongoDB），可用 npx create-modelence-app 创建应用；README 的本地开发章节面向框架贡献者，采用 git clone + npm 构建。
+Modelence 提供托管 AWS 云服务，用户通过编码代理（Claude Code、Cursor 或 Codex）按原样部署现有应用，平台负责运行后端、数据库与定时任务，并在上线后持续监控、自动修复可处理的问题。部署入口为 modelence.com/skill.md 指令。仓库同时包含 Modelence Framework 的本地开发流程（clone、npm install、构建、watch 模式）及 create-modelence-app 测试应用示例，面向希望参与框架贡献的开发者。
 
 ## 筛选速览
 
 | 维度 | 判定 | 备注 |
 |---|---|---|
-| AI 角色 | `ai-enhanced` | 去掉 AI 部分产品仍成立 |
+| AI 角色 | `ai-ecosystem` | LLM/agent 周边工具 |
 | 许可风险 | `none` | NOASSERTION |
 | 部署形态 | `library` | 以包/库形式分发 |
 | 模型依赖 | — | README 未给出锁定关系 |
@@ -20,38 +20,38 @@ Modelence 是一个云端托管平台：用户通过 coding agent（按 modelenc
 
 ## 能力要点
 
-- agent 部署现有应用并持续监控运维
-- 托管后端、数据库与定时任务（运行于 AWS）
-- 通过 modelence.com/skill.md 供 Claude Code/Cursor/Codex 等 agent 调用
-- 提供 create-modelence-app 脚手架与示例项目
+- 通过 skill.md 让编码代理（Claude Code/Cursor/Codex）直接部署应用
+- 托管后端、数据库与定时任务，上线后持续监控并自动修复
+- 提供 create-modelence-app 脚手架创建测试应用
+- 开源框架部分支持本地构建与 watch 模式开发
 
 ## 适用场景
 
-- 把现有应用交给平台部署并自动运维
-- 用框架快速搭建 Node/React/MongoDB 全栈应用
-- 托管带定时任务的后端服务
+- 不写运维配置，直接用编码代理把应用部署到托管云
+- 需要平台托管数据库与定时任务的 Node.js/React 项目
+- 参与 Modelence 框架本身的开发与贡献
 
 ## 场景标签
 
- · 领域:云计算/部署运维
+ · 领域:云计算/开发者工具
 
 ## 证据(README 行号)
 
-> L16: Modelence is a production cloud on autopilot. Your agent deploys your existing app as it is, and Modelence runs the
-> L24: Ask your coding agent (Claude Code, Cursor or Codex) to deploy your app:
+> L16: Modelence is a managed AWS cloud on autopilot. You deploy your existing app as it is from Claude Code, Cursor or Co
+> L32: ### Local Development (Modelence Framework)
 
 ## 星数曲线
 
 ```mermaid
 xychart-beta
     title "modelence/modelence 星数(近 7 点)"
-    x-axis ["2026-11-28", "2026-11-30", "2026-12-02", "2026-12-15", "2026-12-16", "2026-12-18", "2026-12-27"]
-    y-axis "stars" 435 --> 440
-    line [436, 437, 438, 437, 438, 439, 439]
+    x-axis ["2026-11-29", "2026-11-30", "2026-12-02", "2026-12-15", "2026-12-16", "2026-12-18", "2026-12-28"]
+    y-axis "stars" 435 --> 441
+    line [436, 437, 438, 437, 438, 439, 440]
 ```
 
-2026-11-28 436 → 2026-12-27 439（+3）
+2026-11-29 436 → 2026-12-28 440（+4）
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-22 · 置信度 mid · 依据 README sha `5e174a30e9f4` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-28 · 置信度 high · 依据 README sha `a9d86c316795` · [字段定义](../../DATASET.md)*

@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "haseemajaz/ai-powered-phishing-detector 星数(近 2 点)"
-    x-axis ["2026-12-20", "2026-12-27"]
+    x-axis ["2026-12-20", "2026-12-28"]
     y-axis "stars" 3 --> 5
     line [4, 4]
 ```
 
-2026-12-20 4 → 2026-12-27 4（+0）
+2026-12-20 4 → 2026-12-28 4（+0）
 
 
 ---

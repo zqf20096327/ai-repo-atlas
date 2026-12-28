@@ -45,12 +45,12 @@ TidyFactor 是一个以 `tf` CLI 为核心的工具体系，用于在 Cursor、C
 ```mermaid
 xychart-beta
     title "TidyFactor/TidyFactor 星数(近 2 点)"
-    x-axis ["2026-11-28", "2026-12-27"]
+    x-axis ["2026-11-29", "2026-12-28"]
     y-axis "stars" 14 --> 16
     line [15, 15]
 ```
 
-2026-11-28 15 → 2026-12-27 15（+0）
+2026-11-29 15 → 2026-12-28 15（+0）
 
 
 ---

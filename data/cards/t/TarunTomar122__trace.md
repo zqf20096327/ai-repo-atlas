@@ -46,13 +46,13 @@ Trace 每天从 100+ RSS/Atom、Hacker News、Reddit、Product Hunt、X 等来�
 
 ```mermaid
 xychart-beta
-    title "TarunTomar122/trace 星数(近 5 点)"
-    x-axis ["2026-11-28", "2026-11-29", "2026-12-02", "2026-12-09", "2026-12-27"]
-    y-axis "stars" 10 --> 15
-    line [11, 12, 13, 14, 14]
+    title "TarunTomar122/trace 星数(近 4 点)"
+    x-axis ["2026-11-29", "2026-12-02", "2026-12-09", "2026-12-28"]
+    y-axis "stars" 11 --> 15
+    line [12, 13, 14, 14]
 ```
 
-2026-11-28 11 → 2026-12-27 14（+3）
+2026-11-29 12 → 2026-12-28 14（+2）
 
 
 ---

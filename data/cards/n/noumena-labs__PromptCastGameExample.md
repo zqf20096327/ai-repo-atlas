@@ -46,13 +46,13 @@ PromptCast 是一个基于 Next.js + React Three Fiber + Rapier 的 1v1 法术�
 
 ```mermaid
 xychart-beta
-    title "noumena-labs/PromptCastGameExample 星数(近 2 点)"
-    x-axis ["2026-11-28", "2026-12-27"]
+    title "noumena-labs/PromptCastGameExample 星数(近 3 点)"
+    x-axis ["2026-11-29", "2026-12-27", "2026-12-28"]
     y-axis "stars" 9 --> 12
-    line [10, 11]
+    line [10, 11, 11]
 ```
 
-2026-11-28 10 → 2026-12-27 11（+1）
+2026-11-29 10 → 2026-12-28 11（+1）
 
 
 ---

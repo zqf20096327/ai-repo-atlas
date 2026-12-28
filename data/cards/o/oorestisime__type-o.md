@@ -41,6 +41,18 @@
 > L8: AI models from Blood, with one interface over different providers.
 > L198: ### Providers
 
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "oorestisime/type-o 星数(近 2 点)"
+    x-axis ["2026-12-27", "2026-12-28"]
+    y-axis "stars" 2 --> 4
+    line [3, 3]
+```
+
+2026-12-27 3 → 2026-12-28 3（+0）
+
 
 ---
 *卡片 v1 · prompt 1.4 · 生成 2026-12-26 · 置信度 high · 依据 README sha `8684358ef663` · [字段定义](../../DATASET.md)*

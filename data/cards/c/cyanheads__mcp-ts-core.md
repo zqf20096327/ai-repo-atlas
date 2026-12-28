@@ -2,9 +2,9 @@
 
 ⭐ 154 · TypeScript · Apache-2.0 · 推送 2026-12-27 · [GitHub](https://github.com/cyanheads/mcp-ts-core) · [官网](https://www.npmjs.com/package/@cyanheads/mcp-ts-core) · 个人维护
 
-**面向开发者的 TypeScript MCP 服务器构建框架**
+**用 TypeScript 构建 MCP 服务器的基础设施框架**
 
-用于构建 Model Context Protocol 服务器的 TypeScript 框架：提供 tool/resource/prompt 等类型化构建器、createApp 入口、JWT/OAuth 鉴权、多种可切换存储后端、结构化日志与可选 OpenTelemetry。采用 agent-native 工作流：脚手架附带 Agent Skills（设计工具、测试、安全审查、发布），开发者可在 Claude Code/Codex 等 agent 中按技能驱动开发。运行于 Bun、Node.js 24+ 或 Cloudflare Workers，支持 stdio 与 HTTP 传输。
+面向开发者的 TypeScript 框架，用于构建 MCP（Model Context Protocol）服务器：提供工具/资源/提示词的类型化构建器、JWT/OAuth 鉴权与租户级存储、stdio 与 HTTP 传输、结构化日志与可选 OpenTelemetry、定义 lint 与契约/模糊测试。脚手架附带 Agent Skills（设计工具、写测试、安全审查、发版的工作流），可在 Claude Code/Codex 等 agent 中按技能构建与维护项目。运行于 Bun、Node.js 24+ 或 Cloudflare Workers，通过 bunx init 脚手架或 bun add 引入现有项目。
 
 ## 筛选速览
 
@@ -20,39 +20,38 @@
 
 ## 能力要点
 
-- 提供 tool/resource/prompt/MCP Apps 的类型化构建器与 createApp 入口
-- enrichment/errors 声明式契约，经 tools/list 对客户端可见并有 lint 校验
-- 支持 stdio 与 HTTP 传输，可部署于 Bun/Node.js 24+/Cloudflare Workers
-- 脚手架内置 Agent Skills 工作流与 CLAUDE.md/AGENTS.md
+- 类型化 builder 定义 tool/resource/prompt/MCP Apps，经 createApp() 注册
+- JWT/OAuth 鉴权、per-definition scopes、可切换后端的租户级存储
+- enrichment/errors 声明式契约：结果富化与带恢复指引的类型化错误
+- 定义 lint 在构建期检查 schema、scope、format parity；可选 OpenTelemetry
 
 ## 适用场景
 
-- 将团队内部 API 封装为 MCP 工具供 AI agent 调用
-- 构建需要鉴权、租户隔离存储的 MCP 服务器
+- 把团队内部 API 封装成 MCP 工具给 AI agent 调用
 - 在 Cloudflare Workers 上托管 MCP 服务
+- 通过 Claude Code 等 agent 按内置技能搭建并维护 MCP 服务器
 
 ## 场景标签
 
-`Agent 框架` · 领域:Agent 开发
+ · 领域:LLM 基础设施/MCP 开发框架
 
 ## 证据(README 行号)
 
 > L2:  Agent-native TypeScript framework for building MCP servers.
 > L13: Connect an API, a dataset, or a workflow to an AI agent through the Model Context Protocol (MCP). Your project hold
-> L15: **Agent-native.** Every scaffold ships the framework reference and a set of Agent Skills: workflows for designing t
 
 ## 星数曲线
 
 ```mermaid
 xychart-beta
     title "cyanheads/mcp-ts-core 星数(近 3 点)"
-    x-axis ["2026-11-28", "2026-12-02", "2026-12-27"]
+    x-axis ["2026-11-29", "2026-12-02", "2026-12-28"]
     y-axis "stars" 153 --> 156
     line [155, 154, 154]
 ```
 
-2026-11-28 155 → 2026-12-27 154（-1）
+2026-11-29 155 → 2026-12-28 154（-1）
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-17 · 置信度 high · 依据 README sha `70ef5382faba` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-28 · 置信度 high · 依据 README sha `86f8e436f62d` · [字段定义](../../DATASET.md)*

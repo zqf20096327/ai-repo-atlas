@@ -46,12 +46,12 @@ LattiAI 是基于 CipherFlow 的 LattiSense FHE 框架构建的隐私保护 AI �
 ```mermaid
 xychart-beta
     title "cipherflow-fhe/latti-ai 星数(近 2 点)"
-    x-axis ["2026-11-28", "2026-12-27"]
+    x-axis ["2026-11-29", "2026-12-28"]
     y-axis "stars" 9 --> 11
     line [10, 10]
 ```
 
-2026-11-28 10 → 2026-12-27 10（+0）
+2026-11-29 10 → 2026-12-28 10（+0）
 
 
 ---

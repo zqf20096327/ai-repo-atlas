@@ -45,13 +45,13 @@ NEXUS 是一个桌面端多 Agent 工作空间：用户只面对一个主 Agent�
 
 ```mermaid
 xychart-beta
-    title "Lawofall/AgentCore 星数(近 2 点)"
-    x-axis ["2026-11-28", "2026-12-27"]
+    title "Lawofall/AgentCore 星数(近 3 点)"
+    x-axis ["2026-11-29", "2026-12-27", "2026-12-28"]
     y-axis "stars" 89 --> 92
-    line [90, 91]
+    line [90, 91, 91]
 ```
 
-2026-11-28 90 → 2026-12-27 91（+1）
+2026-11-29 90 → 2026-12-28 91（+1）
 
 
 ---

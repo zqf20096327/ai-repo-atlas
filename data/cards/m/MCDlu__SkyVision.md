@@ -42,6 +42,18 @@
 > L4: > 基于 Python + Playwright + 云端 AI API（OpenAI 兼容，默认 DeepSeek），已打包为独立 EXE，普通用户无需安装 Python / Node.js。
 > L20: - **多模型系统**：`config/models.json` 配置多个 OpenAI 兼容模型（自定义 Endpoint / 模型名 / 能力 / 角色），按任务类型自动选择，支持不同模型切换；
 
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "MCDlu/SkyVision 星数(近 2 点)"
+    x-axis ["2026-12-27", "2026-12-28"]
+    y-axis "stars" 2 --> 5
+    line [3, 4]
+```
+
+2026-12-27 3 → 2026-12-28 4（+1）
+
 
 ---
 *卡片 v1 · prompt 1.4 · 生成 2026-12-26 · 置信度 mid · 依据 README sha `f48e2701ef80` · [字段定义](../../DATASET.md)*

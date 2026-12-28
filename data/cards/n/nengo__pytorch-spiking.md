@@ -45,12 +45,12 @@ PyTorchSpiking 提供 SpikingActivation 等工具，将任意激活函数转换�
 ```mermaid
 xychart-beta
     title "nengo/pytorch-spiking 星数(近 3 点)"
-    x-axis ["2026-11-28", "2026-12-13", "2026-12-27"]
+    x-axis ["2026-11-29", "2026-12-13", "2026-12-28"]
     y-axis "stars" 42 --> 45
     line [44, 43, 43]
 ```
 
-2026-11-28 44 → 2026-12-27 43（-1）
+2026-11-29 44 → 2026-12-28 43（-1）
 
 
 ---

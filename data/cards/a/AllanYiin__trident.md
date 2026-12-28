@@ -46,12 +46,12 @@ Trident 是构建在 PyTorch 与 TensorFlow（纯 Eager 模式，无 Keras 依�
 ```mermaid
 xychart-beta
     title "AllanYiin/trident 星数(近 2 点)"
-    x-axis ["2026-11-28", "2026-12-27"]
+    x-axis ["2026-11-29", "2026-12-28"]
     y-axis "stars" 68 --> 70
     line [69, 69]
 ```
 
-2026-11-28 69 → 2026-12-27 69（+0）
+2026-11-29 69 → 2026-12-28 69（+0）
 
 
 ---

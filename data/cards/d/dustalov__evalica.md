@@ -2,9 +2,9 @@
 
 ⭐ 83 · Python · Apache-2.0 · 推送 2026-12-27 · [GitHub](https://github.com/dustalov/evalica) · [官网](https://evalica.readthedocs.io/latest/) · 个人维护
 
-**面向开发者的成对比较排行榜评估工具库**
+**给模型评测者的排序统计工具包：从两两比较生成排行榜**
 
-从成对比较或逐项分数对模型排序的评估工具库：提供 Bradley-Terry、Elo、PageRank 等成对排序方法，rank_intervals 判定哪些名次已稳定，alpha 系数度量标注者一致性，judge_check 校验 LLM judge 与人工标注的可信度，并含数据检查与命令行界面。核心以 Rust 编写，同时提供 Python、Rust、JavaScript 三种绑定；附论文、教程与网络演示。
+以 Rust 为核心、提供 Python/Rust/JavaScript 三语言绑定的评测工具包：从成对比较或逐项分数出发计算模型排名（Bradley-Terry、Elo、PageRank 等主题标签所示），用 covariance 度量分数不确定性，用 rank_intervals 判定排名是否稳定，并提供标注者一致性度量（alpha 置信区间）、LLM judge 与人工标签的一致性检验（judge_check）及数据量检查（lint）。提供 CLI、教程、公开数据复现案例与 Web demo，附 COLING 2025 论文。
 
 ## 筛选速览
 
@@ -20,17 +20,16 @@
 
 ## 能力要点
 
-- 核心以 Rust 编写，提供 Python/Rust/JavaScript 三种语言绑定
-- 成对比较排序（Bradley-Terry、Elo、PageRank）与不确定性度量（covariance）
-- rank_intervals 判定已稳定名次，alpha 度量标注者一致性
-- judge_check 校验 LLM judge 输出是否可信
+- 成对比较/逐项分数→带不确定性度量的排名
+- rank_intervals 判定哪些排名已稳定
+- judge_check 检验 LLM judge 是否可信并给出校正分数
+- 核心 Rust 实现，Python/Rust/JavaScript 三端可用
 
 ## 适用场景
 
-- 由投票或对战数据生成带不确定性的模型排行榜
-- 评估多名标注者对同一批条目的一致性
-- 检验 LLM judge 与人工标注是否一致并得到修正分数
-- 复现公开数据上已发表的排行榜实验结果
+- 把两两比较投票结果整理成带不确定性说明的排行榜
+- 评测 LLM judge 输出与人工标注的一致性
+- 多位标注者对同批条目标注时度量一致性
 
 ## 场景标签
 
@@ -45,14 +44,14 @@
 
 ```mermaid
 xychart-beta
-    title "dustalov/evalica 星数(近 4 点)"
-    x-axis ["2026-11-28", "2026-12-02", "2026-12-20", "2026-12-27"]
-    y-axis "stars" 66 --> 71
-    line [67, 68, 69, 70]
+    title "dustalov/evalica 星数(近 5 点)"
+    x-axis ["2026-11-29", "2026-12-02", "2026-12-20", "2026-12-27", "2026-12-28"]
+    y-axis "stars" 66 --> 84
+    line [67, 68, 69, 70, 83]
 ```
 
-2026-11-28 67 → 2026-12-27 70（+3）
+2026-11-29 67 → 2026-12-28 83（+16）
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-26 · 置信度 high · 依据 README sha `222a6f55cb13` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-28 · 置信度 high · 依据 README sha `5fd069cc7c2b` · [字段定义](../../DATASET.md)*

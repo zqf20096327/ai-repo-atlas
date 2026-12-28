@@ -39,6 +39,18 @@
 > L3: The **DeepSeek V4 Pro 0813 API** is available through the OpenAI-compatible endpoint on [NanoGPT][nanogpt]. Use `dee
 > L40: Set `NANOGPT_API_KEY` in your shell before running an example. Each sample sends the same text request to the model
 
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "uhysejitareco/deepseek-v4-pro-0813-api 星数(近 2 点)"
+    x-axis ["2026-12-27", "2026-12-28"]
+    y-axis "stars" 49 --> 51
+    line [50, 50]
+```
+
+2026-12-27 50 → 2026-12-28 50（+0）
+
 
 ---
 *卡片 v1 · prompt 1.4 · 生成 2026-12-26 · 置信度 high · 依据 README sha `99a20c0b4077` · [字段定义](../../DATASET.md)*

@@ -47,12 +47,12 @@ Agent Skills Runtime 是 ORCA（Open Cognitive Runtime Architecture）的参考�
 ```mermaid
 xychart-beta
     title "gfernandf/agent-skills 星数(近 5 点)"
-    x-axis ["2026-11-28", "2026-12-03", "2026-12-07", "2026-12-13", "2026-12-27"]
+    x-axis ["2026-11-29", "2026-12-03", "2026-12-07", "2026-12-13", "2026-12-28"]
     y-axis "stars" 87 --> 91
-    line [88, 89, 90, 89, 89]
+    line [88, 89, 90, 89, 88]
 ```
 
-2026-11-28 88 → 2026-12-27 89（+1）
+2026-11-29 88 → 2026-12-28 88（+0）
 
 
 ---

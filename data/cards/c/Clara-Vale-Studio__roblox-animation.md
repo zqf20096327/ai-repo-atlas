@@ -45,13 +45,13 @@
 
 ```mermaid
 xychart-beta
-    title "Clara-Vale-Studio/roblox-animation 星数(近 3 点)"
-    x-axis ["2026-12-25", "2026-12-26", "2026-12-27"]
-    y-axis "stars" 3 --> 19
-    line [4, 17, 18]
+    title "Clara-Vale-Studio/roblox-animation 星数(近 4 点)"
+    x-axis ["2026-12-25", "2026-12-26", "2026-12-27", "2026-12-28"]
+    y-axis "stars" 3 --> 20
+    line [4, 17, 18, 19]
 ```
 
-2026-12-25 4 → 2026-12-27 18（+14）
+2026-12-25 4 → 2026-12-28 19（+15）
 
 
 ---

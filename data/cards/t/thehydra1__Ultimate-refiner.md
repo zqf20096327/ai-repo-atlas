@@ -45,13 +45,13 @@
 
 ```mermaid
 xychart-beta
-    title "thehydra1/Ultimate-refiner 星数(近 2 点)"
-    x-axis ["2026-12-21", "2026-12-27"]
-    y-axis "stars" 9 --> 12
-    line [10, 11]
+    title "thehydra1/Ultimate-refiner 星数(近 3 点)"
+    x-axis ["2026-12-21", "2026-12-27", "2026-12-28"]
+    y-axis "stars" 9 --> 13
+    line [10, 11, 12]
 ```
 
-2026-12-21 10 → 2026-12-27 11（+1）
+2026-12-21 10 → 2026-12-28 12（+2）
 
 
 ---

@@ -40,6 +40,18 @@
 > L3: I type fast and my prompts come out messy, so I made two buttons for that. **Fix Text** cleans up what you typed. **
 > L41: The buttons only change the text in the box. You read it and press Enter yourself. Fix Text and Master prompt run o
 
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "LegacyGH7/prompt-bar 星数(近 2 点)"
+    x-axis ["2026-12-27", "2026-12-28"]
+    y-axis "stars" 5 --> 7
+    line [6, 6]
+```
+
+2026-12-27 6 → 2026-12-28 6（+0）
+
 
 ---
 *卡片 v1 · prompt 1.4 · 生成 2026-12-26 · 置信度 high · 依据 README sha `5a5dac67fc96` · [字段定义](../../DATASET.md)*

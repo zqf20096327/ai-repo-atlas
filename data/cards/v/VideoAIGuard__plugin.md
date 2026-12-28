@@ -46,13 +46,13 @@
 
 ```mermaid
 xychart-beta
-    title "VideoAIGuard/plugin 星数(近 2 点)"
-    x-axis ["2026-12-24", "2026-12-27"]
-    y-axis "stars" 855 --> 858
-    line [857, 856]
+    title "VideoAIGuard/plugin 星数(近 3 点)"
+    x-axis ["2026-12-24", "2026-12-27", "2026-12-28"]
+    y-axis "stars" 854 --> 858
+    line [857, 856, 855]
 ```
 
-2026-12-24 857 → 2026-12-27 856（-1）
+2026-12-24 857 → 2026-12-28 855（-2）
 
 
 ---

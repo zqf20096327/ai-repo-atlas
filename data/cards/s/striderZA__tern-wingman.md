@@ -41,6 +41,18 @@
 > L5:  Tern Wingman is a task board that lives in a Tern block. You type what needs doing and the board's Coordinator turn
 > L11: Tern Wingman is **Tern-native and omp-only**: it needs Tern and omp, and starts no other agent program. It is a sep
 
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "striderZA/tern-wingman 星数(近 2 点)"
+    x-axis ["2026-12-27", "2026-12-28"]
+    y-axis "stars" 3 --> 5
+    line [4, 4]
+```
+
+2026-12-27 4 → 2026-12-28 4（+0）
+
 
 ---
 *卡片 v1 · prompt 1.4 · 生成 2026-12-26 · 置信度 high · 依据 README sha `50e55666af44` · [字段定义](../../DATASET.md)*

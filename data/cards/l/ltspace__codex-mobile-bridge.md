@@ -41,6 +41,18 @@
 > L55: - Choose a model and its supported reasoning level for a new or existing
 > L92: - Codex CLI installed and signed in
 
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "ltspace/codex-mobile-bridge 星数(近 2 点)"
+    x-axis ["2026-10-18", "2026-12-28"]
+    y-axis "stars" 2 --> 12
+    line [3, 11]
+```
+
+2026-10-18 3 → 2026-12-28 11（+8）
+
 
 ---
 *卡片 v1 · prompt 1.4 · 生成 2026-12-27 · 置信度 high · 依据 README sha `39b2131df3bf` · [字段定义](../../DATASET.md)*

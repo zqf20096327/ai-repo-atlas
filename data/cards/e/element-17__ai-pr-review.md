@@ -41,6 +41,18 @@
 > L51: - **账号、权限与多模型治理**：集成 Sa-Token + Redis 双 Token（Refresh 旋转）、BCrypt、GitHub OAuth 登录与用户级 Token 绑定；支持管理员配置 OpenAI 兼容 / A
 > L58:     FE["前端 · React 19 + TypeScript<br/>工作台 / 虚拟滚动 Diff / 版本对比 / ECharts 看板"] -->|REST /api/*| API["Spring Boot 4.0 
 
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "element-17/ai-pr-review 星数(近 2 点)"
+    x-axis ["2026-12-27", "2026-12-28"]
+    y-axis "stars" 2 --> 4
+    line [3, 3]
+```
+
+2026-12-27 3 → 2026-12-28 3（+0）
+
 
 ---
 *卡片 v1 · prompt 1.4 · 生成 2026-12-26 · 置信度 mid · 依据 README sha `1b96ad500f42` · [字段定义](../../DATASET.md)*

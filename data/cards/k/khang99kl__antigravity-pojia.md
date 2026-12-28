@@ -2,9 +2,9 @@
 
 ⭐ 223 · Python · NOASSERTION · 推送 2026-12-27 · [GitHub](https://github.com/khang99kl/antigravity-pojia) · [官网](https://khang99kl.github.io/antigravity-pojia/) · 个人维护 · 中文 README
 
-**为 Antigravity IDE 提供提示词预设与规则配置的一键管理工具**
+**为 Antigravity 提供提示词预设与规则钩子管理的配置工具**
 
-面向 Antigravity 2.4x 的提示词与配置管理工具，内容为 system prompt / rules / hooks 预设、规则技能包与生命周期钩子，提供一键启用与一键还原（回滚），README 声明本地运行、无遥测、仅修改提示词与配置。通过 git clone 源码后以 Python 模块方式运行，支持 Windows/macOS/CLI，采用 MIT 许可。README 含搜索关键词列表与 Telegram 入口，并提供群内获取的内测版。
+面向 Antigravity 2.4x 的配置管理工具，提供 system prompt 预设、规则技能包与生命周期钩子，支持一键启用与一键还原，本地运行、无遥测。通过 git clone 获取源码后以 Python 模块方式运行。README 标注 MIT 许可，支持 Windows/macOS/CLI 平台，并声明仅限用户拥有或已获授权的环境使用。
 
 ## 筛选速览
 
@@ -20,16 +20,16 @@
 
 ## 能力要点
 
-- 提供 Antigravity 的 system prompt / rules / hooks 预设与规则技能包
-- 一键启用与一键还原，配置可回滚
-- 声明默认本地运行、无遥测
-- 兼容 Antigravity 2.4x，MIT 许可
+- 提示词预设（system prompt / rules / hooks）默认开启
+- 一键启用 / 一键还原的配置切换
+- 兼容 Antigravity 2.4x
+- 本地运行，README 声明无遥测
 
 ## 适用场景
 
-- 批量切换 Antigravity 的提示词预设与规则配置
-- 修改 Antigravity 配置后需要还原到初始状态
-- 以插件形式集中管理 Antigravity 的生命周期钩子
+- 在 Antigravity 工作区批量切换提示词预设与规则配置
+- 需要可回滚地启用/还原配置时使用
+- 对 Antigravity 的 agent 动作挂载生命周期钩子
 
 ## 场景标签
 
@@ -37,21 +37,22 @@
 
 ## 证据(README 行号)
 
-> L25: - Antigravity 破甲提示词预设（system prompt / rules / hooks）
-> L68: - 小而稳：只做提示词与配置管理
+> L23: Unlocking deeper operational control in Antigravity coding workspaces becomes practical when integrating antigravit
+> L29: |Antigravity 破甲提示词预设（system prompt / rules / hooks）|默认开启|
+> L43: python -m antigravity_pojia
 
 ## 星数曲线
 
 ```mermaid
 xychart-beta
-    title "khang99kl/antigravity-pojia 星数(近 3 点)"
-    x-axis ["2026-12-25", "2026-12-26", "2026-12-27"]
+    title "khang99kl/antigravity-pojia 星数(近 4 点)"
+    x-axis ["2026-12-25", "2026-12-26", "2026-12-27", "2026-12-28"]
     y-axis "stars" 110 --> 233
-    line [120, 219, 223]
+    line [120, 219, 223, 223]
 ```
 
-2026-12-25 120 → 2026-12-27 223（+103）
+2026-12-25 120 → 2026-12-28 223（+103）
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-27 · 置信度 high · 依据 README sha `6d523783edee` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-28 · 置信度 mid · 依据 README sha `93036d496106` · [字段定义](../../DATASET.md)*

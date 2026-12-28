@@ -44,13 +44,13 @@ StreamingRUA 提供全双工流式 robot-use agent 的理论与控制器：机�
 
 ```mermaid
 xychart-beta
-    title "mikamikasuki/StreamingRUA 星数(近 3 点)"
-    x-axis ["2026-12-25", "2026-12-26", "2026-12-27"]
-    y-axis "stars" 58 --> 72
-    line [59, 65, 71]
+    title "mikamikasuki/StreamingRUA 星数(近 4 点)"
+    x-axis ["2026-12-25", "2026-12-26", "2026-12-27", "2026-12-28"]
+    y-axis "stars" 57 --> 89
+    line [59, 65, 71, 87]
 ```
 
-2026-12-25 59 → 2026-12-27 71（+12）
+2026-12-25 59 → 2026-12-28 87（+28）
 
 
 ---

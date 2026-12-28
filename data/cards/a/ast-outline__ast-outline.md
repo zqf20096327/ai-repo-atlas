@@ -45,13 +45,13 @@
 
 ```mermaid
 xychart-beta
-    title "ast-outline/ast-outline 星数(近 3 点)"
-    x-axis ["2026-11-28", "2026-11-29", "2026-12-27"]
-    y-axis "stars" 63 --> 66
-    line [64, 65, 65]
+    title "ast-outline/ast-outline 星数(近 2 点)"
+    x-axis ["2026-11-29", "2026-12-28"]
+    y-axis "stars" 64 --> 66
+    line [65, 65]
 ```
 
-2026-11-28 64 → 2026-12-27 65（+1）
+2026-11-29 65 → 2026-12-28 65（+0）
 
 
 ---

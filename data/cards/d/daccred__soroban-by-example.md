@@ -42,13 +42,13 @@
 
 ```mermaid
 xychart-beta
-    title "daccred/soroban-by-example 星数(近 3 点)"
-    x-axis ["2026-11-28", "2026-11-29", "2026-12-27"]
-    y-axis "stars" 112 --> 118
-    line [117, 113, 113]
+    title "daccred/soroban-by-example 星数(近 2 点)"
+    x-axis ["2026-11-29", "2026-12-28"]
+    y-axis "stars" 112 --> 114
+    line [113, 113]
 ```
 
-2026-11-28 117 → 2026-12-27 113（-4）
+2026-11-29 113 → 2026-12-28 113（+0）
 
 
 ---

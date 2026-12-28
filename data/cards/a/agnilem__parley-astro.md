@@ -46,13 +46,13 @@ Parley 是一个 MIT 许可的静态网站模板，提供 Astro 与 Next.js 两�
 
 ```mermaid
 xychart-beta
-    title "agnilem/parley-astro 星数(近 4 点)"
-    x-axis ["2026-11-28", "2026-11-29", "2026-12-03", "2026-12-27"]
-    y-axis "stars" 21 --> 25
-    line [22, 23, 24, 24]
+    title "agnilem/parley-astro 星数(近 3 点)"
+    x-axis ["2026-11-29", "2026-12-03", "2026-12-28"]
+    y-axis "stars" 22 --> 25
+    line [23, 24, 24]
 ```
 
-2026-11-28 22 → 2026-12-27 24（+2）
+2026-11-29 23 → 2026-12-28 24（+1）
 
 
 ---

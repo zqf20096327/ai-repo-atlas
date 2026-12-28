@@ -45,12 +45,12 @@ TypeScript 编写的 MCP 服务器，将多个 MCP server 聚合到一个 Model 
 ```mermaid
 xychart-beta
     title "abdullah1854/MCPGateway 星数(近 2 点)"
-    x-axis ["2026-11-28", "2026-12-27"]
+    x-axis ["2026-11-29", "2026-12-28"]
     y-axis "stars" 18 --> 20
     line [19, 19]
 ```
 
-2026-11-28 19 → 2026-12-27 19（+0）
+2026-11-29 19 → 2026-12-28 19（+0）
 
 
 ---

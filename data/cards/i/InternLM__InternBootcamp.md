@@ -46,12 +46,12 @@ InternAgentHarness（InternBootcamp）将智能体任务统一封装为可执行
 ```mermaid
 xychart-beta
     title "InternLM/InternBootcamp 星数(近 2 点)"
-    x-axis ["2026-11-28", "2026-12-27"]
+    x-axis ["2026-11-29", "2026-12-28"]
     y-axis "stars" 352 --> 354
     line [353, 353]
 ```
 
-2026-11-28 353 → 2026-12-27 353（+0）
+2026-11-29 353 → 2026-12-28 353（+0）
 
 
 ---

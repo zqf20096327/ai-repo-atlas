@@ -46,12 +46,12 @@ ReDeeM 是面向质谱蛋白质组学的 Rust workspace，包含多个 crate：�
 ```mermaid
 xychart-beta
     title "singjc/redeem 星数(近 2 点)"
-    x-axis ["2026-11-28", "2026-12-27"]
+    x-axis ["2026-11-29", "2026-12-28"]
     y-axis "stars" 17 --> 19
     line [18, 18]
 ```
 
-2026-11-28 18 → 2026-12-27 18（+0）
+2026-11-29 18 → 2026-12-28 18（+0）
 
 
 ---

@@ -45,13 +45,13 @@
 
 ```mermaid
 xychart-beta
-    title "ahmedaydinmustafa6767-sketch/coregold-usdt-vcc-us-dollar-ai-bull-run-cross-border-subscription-guide 星数(近 6 点)"
-    x-axis ["2026-12-18", "2026-12-19", "2026-12-22", "2026-12-23", "2026-12-24", "2026-12-27"]
+    title "ahmedaydinmustafa6767-sketch/coregold-usdt-vcc-us-dollar-ai-bull-run-cross-border-subscription-guide 星数(近 7 点)"
+    x-axis ["2026-12-18", "2026-12-19", "2026-12-22", "2026-12-23", "2026-12-24", "2026-12-27", "2026-12-28"]
     y-axis "stars" 6 --> 54
-    line [10, 18, 28, 34, 49, 50]
+    line [10, 18, 28, 34, 49, 50, 50]
 ```
 
-2026-12-18 10 → 2026-12-27 50（+40）
+2026-12-18 10 → 2026-12-28 50（+40）
 
 
 ---

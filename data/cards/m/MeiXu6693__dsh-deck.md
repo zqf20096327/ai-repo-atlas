@@ -40,6 +40,18 @@ DSH Deck 是一个 Android 应用，在手机的 Linux 沙箱中运行 DeepSeek 
 > L5: **AI 在副屏操作应用，主屏留给你。展开小窗，就能接手。**
 > L7: Deck 在 Android 手机上的 **Linux 沙箱**里运行 DeepSeek Harness。在工作区跑脚本、处理文件，无需电脑、Root 或手机操控权限。你可以单独接入一个手机文件夹，也可以授权 AI 操作指定应用。
 
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "MeiXu6693/dsh-deck 星数(近 2 点)"
+    x-axis ["2026-12-27", "2026-12-28"]
+    y-axis "stars" 2 --> 5
+    line [3, 4]
+```
+
+2026-12-27 3 → 2026-12-28 4（+1）
+
 
 ---
 *卡片 v1 · prompt 1.4 · 生成 2026-12-26 · 置信度 high · 依据 README sha `2b74dc26e7f3` · [字段定义](../../DATASET.md)*

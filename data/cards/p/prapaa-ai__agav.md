@@ -2,9 +2,9 @@
 
 ⭐ 211 · TypeScript · Apache-2.0 · 推送 2026-12-27 · [GitHub](https://github.com/prapaa-ai/agav) · [官网](https://agav.dev) · 组织维护
 
-**终端原生 AI 编码助手：一套 CLI 接入多家模型并控制 token 开销**
+**终端本地运行的 AI 编码助手，可跨多家模型供应商切换**
 
-以单二进制形式发布的终端编码 agent，支持在会话内切换模型（/model、/fast、/deep），在真实仓库中检查代码、编辑文件、运行测试并验证改动。机制上提供按工具的 OS 级沙箱（macOS Seatbelt/Linux Bubblewrap/Windows Restricted Token）、子 agent 隔离上下文、重试上限与 /compact 压缩，可无头运行用于 CI。README 附 Terminal-Bench 2.1 与 SWE-bench-Live Lite 的公开提交结果，以及同模型成本对比研究。面向需要在多供应商间控制 token 支出的开发者。
+单二进制的终端编码 agent：可检查代码、编辑文件、运行测试并验证改动，支持在同一会话中通过 /model、/fast、/deep 切换模型而保留上下文。提供分级权限模式（ask、auto-accept、deny-writes）、基于 OS 原生机制的按工具沙箱（macOS Seatbelt、Linux Bubblewrap、Windows Restricted Token）、成本模式（/cost-efficient）、会话恢复/分支/导出、可复用技能，以及 headless、NDJSON 流式与 JSON-RPC 服务端接口用于 CI/IDE 集成。以 curl 安装脚本或 GitHub Releases 二进制分发，无需 Node.js。README 含基准测试与成本研究数据。
 
 ## 筛选速览
 
@@ -20,21 +20,21 @@
 
 ## 能力要点
 
-- 会话内切换模型，/fast 用本地/低价模型、/deep 用前沿模型，保留上下文
-- 本地与离线运行：原生 Ollama 及 OpenAI 兼容服务（llama.cpp、LM Studio、MLX）
-- 按工具粒度的 OS 级沙箱与权限模式（ask/auto-accept/deny-writes）
-- 自包含单二进制，无需 Node.js，可脚本化用于 CI
+- 同一会话内切换模型（/model、/fast、/deep），保留会话上下文与工具历史
+- OS 级按工具沙箱：macOS Seatbelt、Linux Bubblewrap、Windows Restricted Token
+- 成本模式：prompt 缓存复用、修复循环重试上限、计划保留 /compact
+- headless、stream-json I/O 与 JSON-RPC app-server 接口用于 CI/SDK/IDE 集成
 
 ## 适用场景
 
-- 在终端中让 AI 检查、修改代码并运行测试验证改动
-- 把探索性任务路由到本地或低价模型以控制 API 开销
-- 在 CI 流水线中无头运行带权限控制的编码 agent
-- 完全离线的本地模型编码场景
+- 在终端中让 AI 检查代码、添加回归测试并运行验证
+- 混用本地模型与云端前沿模型以控制 API 开支
+- 在 CI 或 IDE 中以 headless/流式接口调用编码 agent
+- 离线或隔离环境中通过 Ollama/llama.cpp 运行本地模型编码
 
 ## 场景标签
 
-`编码 Agent` `模型网关` · 领域:Agent 开发
+`编码 Agent` · 领域:编码与开发
 
 ## 证据(README 行号)
 
@@ -46,13 +46,13 @@
 ```mermaid
 xychart-beta
     title "prapaa-ai/agav 星数(近 7 点)"
-    x-axis ["2026-11-28", "2026-11-30", "2026-12-06", "2026-12-09", "2026-12-18", "2026-12-21", "2026-12-27"]
+    x-axis ["2026-11-29", "2026-11-30", "2026-12-06", "2026-12-09", "2026-12-18", "2026-12-21", "2026-12-28"]
     y-axis "stars" 203 --> 212
     line [204, 205, 207, 208, 210, 211, 211]
 ```
 
-2026-11-28 204 → 2026-12-27 211（+7）
+2026-11-29 204 → 2026-12-28 211（+7）
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-20 · 置信度 high · 依据 README sha `6af51dc91273` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-28 · 置信度 high · 依据 README sha `5f56d08877bf` · [字段定义](../../DATASET.md)*

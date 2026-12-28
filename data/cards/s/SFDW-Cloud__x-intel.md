@@ -42,6 +42,18 @@
 > L5: 传统 X 数据获取往往面临官方 API 昂贵、浏览器爬虫弹窗占资源且易触发前端水合阻塞、第三方公共接口频繁 500/503 限流以及**静态关注名单导致严重信息茧房**等痛点。X-Intel (`v1.4.0`) 内置了基于 **X
 > L19: - **全生态多 Agent 客户端兼容（17 款主流 AI 客户端 + 远程工作流）**：同时提供 **Stdio MCP**、**Streamable HTTP MCP (`/mcp`)**、**CLI (`--json`)*
 
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "SFDW-Cloud/x-intel 星数(近 2 点)"
+    x-axis ["2026-12-27", "2026-12-28"]
+    y-axis "stars" 3 --> 5
+    line [4, 4]
+```
+
+2026-12-27 4 → 2026-12-28 4（+0）
+
 
 ---
 *卡片 v1 · prompt 1.4 · 生成 2026-12-26 · 置信度 high · 依据 README sha `6ac31249f5ec` · [字段定义](../../DATASET.md)*

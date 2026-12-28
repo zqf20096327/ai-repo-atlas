@@ -2,9 +2,9 @@
 
 ⭐ 243 · Python · MIT · 推送 2026-12-27 · [GitHub](https://github.com/martinopiaggi/summarize) · [官网](https://summarize.martino.im) · 个人维护
 
-**面向个人用户：把多来源视频转成结构化 markdown 摘要**
+**从多来源视频生成 markdown 摘要的命令行工具**
 
-读取 YouTube、X、Instagram、TikTok、Reddit、Facebook、Drive、Dropbox 与本地文件等来源的视频，生成含问答、事实核查、教程、Mermaid 图、文章等形态的 markdown 摘要。通过 yt-dlp 转录并支持字幕缓存；无对白视频可用 openai-vision 预设将视频上传至 OpenAI。支持 CLI、Streamlit、HTTP API、Telegram bot、Raycast、Agent skill 多种界面，可打印为带时间戳的 PDF。需 Python 3.10+、ffmpeg 及 OpenAI 兼容 API key。
+将 YouTube、TikTok、Instagram、本地文件等 11+ 来源的视频转录并生成 markdown 摘要（问答、事实核查、教程、Mermaid 图等），提供 CLI、Streamlit、HTTP API、Telegram bot、Docker 与 Raycast 等多种使用方式。用户自带 OpenAI 兼容 API key，支持缓存转录以恢复未完成摘要或更换风格；无对白视频可用 openai-vision 预设上传视觉内容。需要 Python 3.10+ 与 ffmpeg。
 
 ## 筛选速览
 
@@ -20,39 +20,38 @@
 
 ## 能力要点
 
-- 支持 11+ 种视频来源的本地转录与摘要
-- 兼容任意 OpenAI-compatible LLM，含 Groq/LiteLLM 通道
-- CLI/Streamlit/HTTP API/Telegram bot/Docker/Raycast 多界面
-- 可从各界面打印带可点击时间戳的 A4 PDF
+- 11+ 视频来源的本地优先摘要
+- CLI · Streamlit · HTTP API · Telegram bot · Docker · Raycast 多种接口
+- 缓存转录可恢复部分摘要或换风格重排
+- 所有界面可打印带可点击时间戳的 A4 PDF
 
 ## 适用场景
 
-- 把课程讲座视频转成 markdown 笔记与问答
-- 批量摘要 TikTok/Instagram 等短视频内容
-- 为无对白视频启用视觉模式生成摘要
+- 把讲座或长视频转成结构化 markdown 笔记
+- 为无对白视频调用视觉模型生成摘要
+- 用 Telegram bot 远程提交视频做摘要
 
 ## 场景标签
 
-`AI 写作` · 领域:内容生成
+`知识库管理` `语音识别` · 领域:知识与检索
 
 ## 证据(README 行号)
 
 > L5: > Turn any video — a lecture, TikTok, or Drive recording — into distilled markdown: Q&A, fact-checks, tutorials, Mer
 > L8: - **Bring your own API keys**: Works with any OpenAI-compatible LLM, Perplexity models, LiteLLM
-> L26: Requires Python 3.10+, **ffmpeg** on `PATH`, and an OpenAI-compatible API key in `.env`.
 
 ## 星数曲线
 
 ```mermaid
 xychart-beta
     title "martinopiaggi/summarize 星数(近 6 点)"
-    x-axis ["2026-11-28", "2026-12-03", "2026-12-13", "2026-12-21", "2026-12-22", "2026-12-27"]
+    x-axis ["2026-11-29", "2026-12-03", "2026-12-13", "2026-12-21", "2026-12-22", "2026-12-28"]
     y-axis "stars" 237 --> 244
     line [238, 239, 241, 242, 243, 243]
 ```
 
-2026-11-28 238 → 2026-12-27 243（+5）
+2026-11-29 238 → 2026-12-28 243（+5）
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-26 · 置信度 high · 依据 README sha `5ccd7daa744f` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-28 · 置信度 high · 依据 README sha `6daccf90cd65` · [字段定义](../../DATASET.md)*

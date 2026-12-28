@@ -44,13 +44,13 @@ HenWorks Agent 安卓应用的 PC 侧伴侣程序（非官方，与 Nous Researc
 
 ```mermaid
 xychart-beta
-    title "HenWorks/HenWorks-Agent-PC-Companion 星数(近 4 点)"
-    x-axis ["2026-12-19", "2026-12-20", "2026-12-23", "2026-12-27"]
+    title "HenWorks/HenWorks-Agent-PC-Companion 星数(近 5 点)"
+    x-axis ["2026-12-19", "2026-12-20", "2026-12-23", "2026-12-27", "2026-12-28"]
     y-axis "stars" 158 --> 163
-    line [159, 160, 161, 162]
+    line [159, 160, 161, 162, 162]
 ```
 
-2026-12-19 159 → 2026-12-27 162（+3）
+2026-12-19 159 → 2026-12-28 162（+3）
 
 
 ---

@@ -46,12 +46,12 @@ OpenFlows 是一个开源、自托管的系统，在 Coder 工作区上协调多
 ```mermaid
 xychart-beta
     title "The-AgenticFlow/openflows 星数(近 2 点)"
-    x-axis ["2026-11-28", "2026-12-27"]
+    x-axis ["2026-11-29", "2026-12-28"]
     y-axis "stars" 50 --> 52
     line [51, 51]
 ```
 
-2026-11-28 51 → 2026-12-27 51（+0）
+2026-11-29 51 → 2026-12-28 51（+0）
 
 
 ---

@@ -45,13 +45,13 @@
 
 ```mermaid
 xychart-beta
-    title "subshell-ai/subshell 星数(近 3 点)"
-    x-axis ["2026-11-28", "2026-11-29", "2026-12-27"]
-    y-axis "stars" 22 --> 25
-    line [23, 24, 24]
+    title "subshell-ai/subshell 星数(近 2 点)"
+    x-axis ["2026-11-29", "2026-12-28"]
+    y-axis "stars" 23 --> 25
+    line [24, 24]
 ```
 
-2026-11-28 23 → 2026-12-27 24（+1）
+2026-11-29 24 → 2026-12-28 24（+0）
 
 
 ---

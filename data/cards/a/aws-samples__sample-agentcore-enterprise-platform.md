@@ -45,13 +45,13 @@
 
 ```mermaid
 xychart-beta
-    title "aws-samples/sample-agentcore-enterprise-platform 星数(近 4 点)"
-    x-axis ["2026-11-28", "2026-12-04", "2026-12-23", "2026-12-27"]
+    title "aws-samples/sample-agentcore-enterprise-platform 星数(近 5 点)"
+    x-axis ["2026-11-29", "2026-12-04", "2026-12-23", "2026-12-27", "2026-12-28"]
     y-axis "stars" 27 --> 30
-    line [28, 29, 28, 29]
+    line [28, 29, 28, 29, 29]
 ```
 
-2026-11-28 28 → 2026-12-27 29（+1）
+2026-11-29 28 → 2026-12-28 29（+1）
 
 
 ---

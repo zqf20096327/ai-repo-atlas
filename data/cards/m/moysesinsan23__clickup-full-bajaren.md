@@ -40,6 +40,18 @@
 > L28: With clickup-full-mcp, you can connect an AI assistant to ClickUp through a local Model Context Protocol server. Th
 > L34: |Complete ClickUp API coverage|Exposes 173 ClickUp v2 and v3 operations for tasks, docs, chat, time tracking, and w
 
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "moysesinsan23/clickup-full-bajaren 星数(近 2 点)"
+    x-axis ["2026-12-27", "2026-12-28"]
+    y-axis "stars" 131 --> 133
+    line [132, 132]
+```
+
+2026-12-27 132 → 2026-12-28 132（+0）
+
 
 ---
 *卡片 v1 · prompt 1.4 · 生成 2026-12-26 · 置信度 mid · 依据 README sha `fd0603f21469` · [字段定义](../../DATASET.md)*

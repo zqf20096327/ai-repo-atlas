@@ -41,6 +41,18 @@
 > L7: **Self-host with Docker Compose. Choose Claude, OpenAI, Gemini, or local Ollama.**
 > L29: |AI-generated courses, source imports, talking teachers|Quizzes, projects, code labs, roleplay|Spaced reviews, flas
 
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "razorwill-cmd/learning-with-ai 星数(近 2 点)"
+    x-axis ["2026-12-27", "2026-12-28"]
+    y-axis "stars" 2 --> 4
+    line [3, 3]
+```
+
+2026-12-27 3 → 2026-12-28 3（+0）
+
 
 ---
 *卡片 v1 · prompt 1.4 · 生成 2026-12-26 · 置信度 mid · 依据 README sha `fea2ec7dd6f5` · [字段定义](../../DATASET.md)*

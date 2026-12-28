@@ -45,12 +45,12 @@ DeepSeek Harness 的社区插件，将模型输出风格定义为 Markdown 文�
 ```mermaid
 xychart-beta
     title "PerryLink/dsh-output-styles 星数(近 2 点)"
-    x-axis ["2026-11-28", "2026-12-27"]
-    y-axis "stars" 16 --> 18
-    line [17, 17]
+    x-axis ["2026-11-29", "2026-12-28"]
+    y-axis "stars" 16 --> 19
+    line [17, 18]
 ```
 
-2026-11-28 17 → 2026-12-27 17（+0）
+2026-11-29 17 → 2026-12-28 18（+1）
 
 
 ---

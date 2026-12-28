@@ -2,9 +2,9 @@
 
 ⭐ 71 · Python · MIT · 推送 2026-12-27 · [GitHub](https://github.com/tam159/next-role) · [官网](https://next-role.dev) · 个人维护
 
-**多智能体求职工具：定制简历并生成面试准备材料**
+**求职者上传简历与 JD，多智能体生成定制简历与面试准备材料**
 
-NextRole 面向求职者与内部晋升者：上传简历与目标 JD（或 JD URL），多智能体系统执行公司调研、按 JD 重写简历并经 rendercv 输出 PDF、生成自我介绍与逐轮 STAR 故事、按 1 个月/2 周/3 小时生成备战计划与面试当天 cheat sheet。基于 LangChain/LangGraph/DeepAgents 构建，暴露 MCP + A2A；支持对话式流式迭代、运行时切换 LLM。整栈（前端、后端、Postgres、Redis、对象存储、ClickHouse/Dagster/Cube/Superset 分析栈）经 docker compose 运行；shell 工具默认关闭，启用时有人工审批门。
+NextRole 是一个面向求职/内部晋升的 GenAI 应用：用户上传简历和目标职位描述（或 JD URL），多智能体系统结合网络调研重写简历并渲染 PDF、生成 STAR 故事库与逐轮面试计划、输出当日速查卡。内置聊天式迭代编辑与文件工作区，支持运行时切换 LLM。整套栈（前端、后端、Postgres、Redis、对象存储及 ClickHouse/Dagster/Cube/Superset 分析栈）通过 Docker Compose 部署，需配置 Google、Tavily/TinyFish、LlamaParse 等 API key。MIT 许可，可自托管或使用其托管站点。
 
 ## 筛选速览
 
@@ -20,21 +20,21 @@ NextRole 面向求职者与内部晋升者：上传简历与目标 JD（或 JD U
 
 ## 能力要点
 
-- CV+JD 输入生成定制简历 PDF、逐轮面试准备文档与当天 battlecard
-- 多智能体系统带长期记忆，支持对话式流式编辑
-- 暴露 MCP + A2A，支持运行时切换主/子 agent 模型
-- 内置分析栈：ClickHouse 仓库 + Superset 仪表盘与产品问答 analytics agent
+- 多智能体生成定制简历 PDF（rendercv 渲染，可再编辑）
+- 粘贴 JD URL 自动提取职位信息并做公司与岗位调研
+- 按 1 月/2 周/3 小时生成时间盒式面试准备计划
+- 运行时在应用内切换主/子智能体模型，无需重建
 
 ## 适用场景
 
-- 针对特定 JD 定制简历并输出 PDF
-- 为目标岗位生成逐轮 STAR 故事与备战计划
-- 面试前调研目标公司并生成当天速查卡
-- 自托管并按用量配额做多人共享部署
+- 针对具体 JD 定制简历并导出 PDF
+- 准备外聘或内部晋升的多轮面试
+- 自动完成目标公司的背景调研
+- 自托管并按用量配额给团队共享部署
 
 ## 场景标签
 
-`多智能体` · 领域:Agent 开发
+`多智能体` `AI 写作` · 领域:Agent 开发
 
 ## 证据(README 行号)
 
@@ -46,13 +46,13 @@ NextRole 面向求职者与内部晋升者：上传简历与目标 JD（或 JD U
 ```mermaid
 xychart-beta
     title "tam159/next-role 星数(近 4 点)"
-    x-axis ["2026-11-28", "2026-11-30", "2026-12-09", "2026-12-27"]
+    x-axis ["2026-11-29", "2026-11-30", "2026-12-09", "2026-12-28"]
     y-axis "stars" 68 --> 72
     line [69, 70, 71, 71]
 ```
 
-2026-11-28 69 → 2026-12-27 71（+2）
+2026-11-29 69 → 2026-12-28 71（+2）
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-27 · 置信度 mid · 依据 README sha `0f6a70ddabc9` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-28 · 置信度 mid · 依据 README sha `fda03fe3f1c3` · [字段定义](../../DATASET.md)*

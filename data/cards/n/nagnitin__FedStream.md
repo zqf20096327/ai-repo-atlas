@@ -40,6 +40,18 @@
 > L21: **We trained a model on real mobile recordings that predicts the next five seconds of download speed from the previ
 > L103: We used Flower in Google Colab to simulate **10 phones**. Each phone trained a simple linear model on its own gene
 
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "nagnitin/FedStream 星数(近 2 点)"
+    x-axis ["2026-12-27", "2026-12-28"]
+    y-axis "stars" 2 --> 4
+    line [3, 3]
+```
+
+2026-12-27 3 → 2026-12-28 3（+0）
+
 
 ---
 *卡片 v1 · prompt 1.4 · 生成 2026-12-26 · 置信度 high · 依据 README sha `be8377f0ccbe` · [字段定义](../../DATASET.md)*

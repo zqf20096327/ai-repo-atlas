@@ -45,13 +45,13 @@
 
 ```mermaid
 xychart-beta
-    title "khalilur14103026/crypto-accumulation-scanner 星数(近 4 点)"
-    x-axis ["2026-11-28", "2026-11-29", "2026-12-03", "2026-12-27"]
-    y-axis "stars" 0 --> 230
-    line [18, 211, 163, 163]
+    title "khalilur14103026/crypto-accumulation-scanner 星数(近 3 点)"
+    x-axis ["2026-11-29", "2026-12-03", "2026-12-28"]
+    y-axis "stars" 159 --> 215
+    line [211, 163, 163]
 ```
 
-2026-11-28 18 → 2026-12-27 163（+145）
+2026-11-29 211 → 2026-12-28 163（-48）
 
 
 ---

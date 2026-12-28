@@ -2,57 +2,57 @@
 
 ⭐ 190 · C++ · MIT · 推送 2026-12-27 · [GitHub](https://github.com/tsotchke/eshkol) · [官网](https://eshkol.ai) · 个人维护
 
-**面向科学计算与 AI 的 Scheme 方言语言，内置自动微分**
+**给科研与 ML 开发者的 Scheme 系数学计算语言，AD 为编译原语**
 
-基于 Scheme 的编程语言，将函数式编程与编译器原生的自动微分结合，定位为梯度优化、数值模拟与机器学习的数学计算基础。编译到本地代码（LLVM 后端）与字节码 VM，支持 WebAssembly/WebGPU、精确有理数运算、区域化无 GC 内存管理、能力策略与 seccomp/Landlock 沙箱。提供浏览器 Playground、在线教程与安装脚本；v1.4.0 发布说明中的发布日期标注为 2026 年。
+基于 Scheme 的编程语言，将函数式编程与原生自动微分统一：AD 作为语言语义内置（符号/前向/反向模式及任意阶 Taylor 展开），经 LLVM 编译为原生代码，同时支持字节码 VM 与 WebAssembly。内存采用区域分配、无后台 GC。安装提供 macOS/Linux/Windows 安装脚本（含 xla 与可选 cuda 变体），也可 CMake+LLVM 从源码构建；浏览器 Playground 无需安装即可试用。面向科学计算、数值模拟与机器学习开发者。
 
 ## 筛选速览
 
 | 维度 | 判定 | 备注 |
 |---|---|---|
-| AI 角色 | `ai-ecosystem` | LLM/agent 周边工具 |
+| AI 角色 | `ai-native` | 本体是模型或模型工具 |
 | 许可风险 | `permissive` | MIT |
 | 部署形态 | `None` |  |
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |
 | 安装摩擦 | `high` | 编译与系统依赖俱全 |
-| 成熟度 | `idea` | |
+| 成熟度 | — | 结构信号不足 |
 
 ## 能力要点
 
-- 自动微分作为语言原语：符号、前向、反向三种模式及任意阶 Taylor 展开
-- LLVM 本地编译与 WebAssembly 编译（含 97 绑定的浏览器 API 与 WebGPU 张量调度）
-- 区域化内存管理，无独立垃圾回收器，O(1) 分配
-- macOS/Linux/Windows 官方安装脚本，SHA-256 校验
+- 自动微分为语言原语：符号/前向/反向模式与任意阶 Taylor 引擎
+- LLVM 生成原生代码，支持 macOS/Linux/Windows 与 WebAssembly
+- 区域内存模型无 GC 暂停，零拷贝互操作 C11 与 Fortran 2008
+- 浏览器 Playground（73-opcode 字节码 VM 的 WebAssembly REPL）
 
 ## 适用场景
 
-- 需要精确可微分的梯度优化与数值模拟程序开发
-- 在浏览器中通过 WebAssembly REPL 学习与试验 Lisp 数学编程
-- 构建对资源与内存行为有确定性要求的机器学习程序
+- 训练线性/神经网络模型并自动求梯度
+- 求解 ODE 等数值模拟任务
+- 在浏览器中直接试用 REPL 与 AD 示例
+- 编译到 WebAssembly 做浏览器端张量计算
 
 ## 场景标签
 
- · 领域:编程语言/科学计算
+`模型训练` · 领域:训练与推理
 
 ## 证据(README 行号)
 
 > L5: Eshkol is a Scheme-based programming language that unifies functional programming with native automatic differentiat
-> L34: - **True automatic differentiation** - Not numerical approximation. Exact symbolic, forward-mode, and reverse-mode 
-> L148: Automatic differentiation is not a library feature—it is intrinsic to the language semantics. Eshkol provides thre
+> L160: Automatic differentiation is not a library feature—it is intrinsic to the language semantics. Eshkol provides thre
 
 ## 星数曲线
 
 ```mermaid
 xychart-beta
     title "tsotchke/eshkol 星数(近 9 点)"
-    x-axis ["2026-11-28", "2026-12-02", "2026-12-10", "2026-12-17", "2026-12-18", "2026-12-19", "2026-12-20", "2026-12-21", "2026-12-27"]
+    x-axis ["2026-11-29", "2026-12-02", "2026-12-10", "2026-12-17", "2026-12-18", "2026-12-19", "2026-12-20", "2026-12-21", "2026-12-28"]
     y-axis "stars" 175 --> 191
     line [176, 177, 178, 182, 185, 186, 189, 190, 190]
 ```
 
-2026-11-28 176 → 2026-12-27 190（+14）
+2026-11-29 176 → 2026-12-28 190（+14）
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-18 · 置信度 mid · 依据 README sha `b7a8f1a9db25` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-28 · 置信度 mid · 依据 README sha `f38e534c7f4a` · [字段定义](../../DATASET.md)*

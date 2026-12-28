@@ -40,6 +40,18 @@
 > L13: Hydra is a **322M-parameter Mixture-of-Experts (MoE) language model** with roughly **152M active parameters per tok
 > L22: |**Training**|3.3B-token pretrain → 1-epoch SFT → 3 GRPO stages (200 steps)|
 
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "danishnaseer00/Hydra-Moe 星数(近 2 点)"
+    x-axis ["2026-12-27", "2026-12-28"]
+    y-axis "stars" 2 --> 4
+    line [3, 3]
+```
+
+2026-12-27 3 → 2026-12-28 3（+0）
+
 
 ---
 *卡片 v1 · prompt 1.4 · 生成 2026-12-26 · 置信度 high · 依据 README sha `710b3e090abc` · [字段定义](../../DATASET.md)*

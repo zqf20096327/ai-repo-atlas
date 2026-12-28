@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "unsupportedpastels/mercury 星数(近 2 点)"
-    x-axis ["2026-11-28", "2026-12-27"]
-    y-axis "stars" 61 --> 63
-    line [62, 62]
+    x-axis ["2026-11-29", "2026-12-28"]
+    y-axis "stars" 60 --> 63
+    line [62, 61]
 ```
 
-2026-11-28 62 → 2026-12-27 62（+0）
+2026-11-29 62 → 2026-12-28 61（-1）
 
 
 ---

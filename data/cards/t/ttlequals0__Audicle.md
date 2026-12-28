@@ -4,7 +4,7 @@
 
 **自托管服务：把保存的文章转成个人播客订阅源**
 
-自托管的 Podcasting 2.0 服务：粘贴 URL 或上传文档（PDF 含扫描件、DOCX、EPUB、Markdown、文本、HTML、图片），生成带克隆语音旁白、章节、封面、LLM 撰写的单集简介和 WebVTT 字幕的播客单集；EPUB 和 PDF 书籍可按章拆分为多集。输出为标准 RSS 播客源，可用 Pocket Casts、Overcast 或 Apple Podcasts 订阅。架构为 FastAPI 后端 + SQLite + Chatterbox TTS 容器，支持 CPU 运行（含 Apple Silicon），GPU 仅加速。
+以 Docker Compose 运行的自托管 Podcasting 2.0 服务：粘贴 URL 或上传文档（PDF 含扫描件、DOCX、EPUB、Markdown、文本、HTML、图片），生成含克隆语音旁白、章节、封面、LLM 摘要与 WebVTT 字幕的单集，EPUB/PDF 可按章拆分。支持发布多个独立订阅源（各自 URL、封面、密钥与保留策略），可在常见播客客户端订阅。支持 CPU（含 Apple Silicon）运行，GPU 更快但非必需；可选 Culvert relay 实现无开放端口的远程访问。
 
 ## 筛选速览
 
@@ -20,39 +20,39 @@
 
 ## 能力要点
 
-- 克隆语音旁白 + 章节 + 封面 + LLM 简介的完整单集生成管线
-- 支持多格式输入，EPUB/PDF 按章拆分为多集
-- 输出标准 RSS 播客源，任意 podcatcher 可订阅
-- 无 GPU 可在 CPU（含 Apple Silicon）运行
+- 克隆语音旁白生成，支持上传参考音色
+- 多格式文档解析与按章拆分为多集
+- 标准 RSS 播客订阅源，兼容 Pocket Casts/Overcast/Apple Podcasts
+- CPU 可运行（含 Apple Silicon），GPU 容器为独立可选组件
 
 ## 适用场景
 
-- 把个人阅读清单转成通勤时听的播客
-- 用自己的声音或有授权的声音生成有声内容
-- 自托管保持阅读记录与音频私有
+- 把长文阅读清单变成通勤时听的私人播客
+- 将 EPUB/PDF 书籍按章生成有声书式订阅源
+- 用自己有权使用的声音生成旁白并自托管保留隐私
 
 ## 场景标签
 
-`语音合成` · 领域:内容生成
+`语音合成` `文档解析` · 领域:内容生成
 
 ## 证据(README 行号)
 
 > L5: Self-hosted Podcasting 2.0 service that turns saved articles into a personal podcast feed.
 > L7: Paste a URL or upload a document (PDF including scanned, DOCX, EPUB, Markdown, text, HTML, or an image), wait a few 
-> L22: That's what this is. No GPU? It runs on CPU too (including Apple Silicon), just slower.
+> L23: That's what this is. No GPU? It runs on CPU too (including Apple Silicon), just slower.
 
 ## 星数曲线
 
 ```mermaid
 xychart-beta
     title "ttlequals0/Audicle 星数(近 6 点)"
-    x-axis ["2026-11-28", "2026-12-03", "2026-12-09", "2026-12-10", "2026-12-23", "2026-12-27"]
+    x-axis ["2026-11-29", "2026-12-03", "2026-12-09", "2026-12-10", "2026-12-23", "2026-12-28"]
     y-axis "stars" 108 --> 114
     line [110, 109, 110, 112, 113, 113]
 ```
 
-2026-11-28 110 → 2026-12-27 113（+3）
+2026-11-29 110 → 2026-12-28 113（+3）
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-11-29 · 置信度 high · 依据 README sha `50848920aae3` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-28 · 置信度 high · 依据 README sha `83cf7805d87b` · [字段定义](../../DATASET.md)*

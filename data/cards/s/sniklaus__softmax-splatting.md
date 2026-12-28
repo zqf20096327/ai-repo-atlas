@@ -45,12 +45,12 @@ CVPR 2020 论文《Softmax Splatting for Video Frame Interpolation》的参考�
 ```mermaid
 xychart-beta
     title "sniklaus/softmax-splatting 星数(近 4 点)"
-    x-axis ["2026-11-28", "2026-12-03", "2026-12-10", "2026-12-27"]
+    x-axis ["2026-11-29", "2026-12-03", "2026-12-10", "2026-12-28"]
     y-axis "stars" 512 --> 516
     line [513, 514, 515, 515]
 ```
 
-2026-11-28 513 → 2026-12-27 515（+2）
+2026-11-29 513 → 2026-12-28 515（+2）
 
 
 ---

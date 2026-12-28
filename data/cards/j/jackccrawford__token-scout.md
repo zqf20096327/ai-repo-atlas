@@ -47,12 +47,12 @@ Token Scout 每次查询时实时发现 LLM 模型：查询 OpenRouter 等 云�
 ```mermaid
 xychart-beta
     title "jackccrawford/token-scout 星数(近 2 点)"
-    x-axis ["2026-10-18", "2026-11-07"]
+    x-axis ["2026-10-18", "2026-12-28"]
     y-axis "stars" 9 --> 11
     line [10, 10]
 ```
 
-2026-10-18 10 → 2026-11-07 10（+0）
+2026-10-18 10 → 2026-12-28 10（+0）
 
 
 ---

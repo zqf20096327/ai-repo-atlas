@@ -2,9 +2,9 @@
 
 ⭐ 437 · Python · Apache-2.0 · 推送 2026-12-27 · [GitHub](https://github.com/ThinkFlowLab/openSkydive) · [官网](https://thinkflowlab.ai/openskydive/) · 组织维护 · 中文 README
 
-**开源桌面代理：语音/文本/MCP 驱动电脑操作，支持任意模型**
+**开源桌面 agent：语音/文本/MCP 操控电脑，任意模型**
 
-开源的桌面代理应用（自称 OpenAI Skydive 的开源替代），覆盖 macOS、Windows 与 Linux。用户说出或输入任务，代理在应用中点击和键入以完成操作。可接入云端模型（OpenRouter 默认、OpenAI）、本地模型（Ollama、LM Studio），Claude Code、Codex、Cursor 等 MCP 客户端也可驱动。提供安装包、SHA256 校验、--doctor 设置检查命令，macOS 需授予辅助功能与屏幕录制权限，Linux 需 X11 会话。Mac 构建未经 Apple 公证，Windows 安装器未签名。
+面向 macOS、Windows 和 Linux 的免费桌面 agent：用户说出或输入任务，agent 通过点击和键入操作本机应用完成。模型可自由选择，包括通过 Ollama 或 LM Studio 运行的本地模型；Claude Code、Codex、Cursor 等 MCP 客户端也可驱动它。提供各平台安装包与 SHA256 校验，macOS 需授予辅助功能与屏幕录制权限，Linux 要求 X11 会话。定位为 OpenAI Skydive 的开源替代。
 
 ## 筛选速览
 
@@ -16,20 +16,20 @@
 | 模型依赖 | local-ok | 支持本地模型 |
 | 硬件要求 | — | 无带数字的原话,不猜 |
 | 安装摩擦 | `low` | 无编译、无系统依赖或容器化 |
-| 成熟度 | — | 结构信号不足 |
+| 成熟度 | `idea` | |
 
 ## 能力要点
 
-- 语音、文本或 MCP 客户端三种方式驱动桌面操作
-- 支持云端与本地模型：OpenRouter、OpenAI、Ollama、LM Studio
-- 单次模型调用执行多步操作，本地模型可自主点击移动目标
-- 提供 --doctor 设置自检与 SHA256 下载校验
+- 支持云模型、本地模型（Ollama/LM Studio）与无模型的 Demo 模式
+- MCP server 使 Claude Code、Codex、Cursor 等客户端可驱动桌面操作
+- 内置 --doctor 命令做安装与权限自检
+- 语音控制（Gemini/GPT Realtime）与本地语音模型可选
 
 ## 适用场景
 
-- 用语音或文本让代理代我点击和键入完成任务
-- 用本地 Ollama 模型离线控制我的电脑
-- 让 Claude Code 或 Cursor 等 MCP 客户端操作桌面应用
+- 用自然语言或语音让 agent 代为操作桌面应用完成任务
+- 本地运行模型，避免屏幕内容发送到云端
+- 让 MCP 客户端把桌面操作作为工具调用
 
 ## 场景标签
 
@@ -45,14 +45,14 @@
 
 ```mermaid
 xychart-beta
-    title "ThinkFlowLab/openSkydive 星数(近 11 点)"
-    x-axis ["2026-12-17", "2026-12-18", "2026-12-19", "2026-12-20", "2026-12-21", "2026-12-22", "2026-12-23", "2026-12-24", "2026-12-25", "2026-12-26", "2026-12-27"]
-    y-axis "stars" 0 --> 452
-    line [12, 91, 126, 142, 166, 214, 244, 277, 326, 370, 412]
+    title "ThinkFlowLab/openSkydive 星数(近 12 点)"
+    x-axis ["2026-12-17", "2026-12-18", "2026-12-19", "2026-12-20", "2026-12-21", "2026-12-22", "2026-12-23", "2026-12-24", "2026-12-25", "2026-12-26", "2026-12-27", "2026-12-28"]
+    y-axis "stars" 0 --> 479
+    line [12, 91, 126, 142, 166, 214, 244, 277, 326, 370, 412, 437]
 ```
 
-2026-12-17 12 → 2026-12-27 412（+400）
+2026-12-17 12 → 2026-12-28 437（+425）
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-26 · 置信度 mid · 依据 README sha `4445919c0b62` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-28 · 置信度 mid · 依据 README sha `5291f2550c59` · [字段定义](../../DATASET.md)*

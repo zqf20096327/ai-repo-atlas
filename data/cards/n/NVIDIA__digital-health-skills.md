@@ -45,13 +45,13 @@ NVIDIA Digital Health 维护的仓库，提供 markdown 形式的 agent skills�
 
 ```mermaid
 xychart-beta
-    title "NVIDIA/digital-health-skills 星数(近 5 点)"
-    x-axis ["2026-11-28", "2026-11-29", "2026-12-02", "2026-12-09", "2026-12-27"]
-    y-axis "stars" 19 --> 24
-    line [20, 21, 22, 23, 23]
+    title "NVIDIA/digital-health-skills 星数(近 4 点)"
+    x-axis ["2026-11-29", "2026-12-02", "2026-12-09", "2026-12-28"]
+    y-axis "stars" 20 --> 24
+    line [21, 22, 23, 23]
 ```
 
-2026-11-28 20 → 2026-12-27 23（+3）
+2026-11-29 21 → 2026-12-28 23（+2）
 
 
 ---

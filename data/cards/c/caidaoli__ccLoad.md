@@ -2,9 +2,9 @@
 
 ⭐ 453 · Go · MIT · 推送 2026-12-27 · [GitHub](https://github.com/caidaoli/ccLoad) · [官网](https://ccload.xyz) · 个人维护 · 中文 README
 
-**自托管 AI API 网关：聚合多上游密钥与订阅账号供 Claude Code 等客户端**
+**自托管 AI API 网关：为多客户端聚合池化 API key 与订阅账号**
 
-运行在自己电脑或服务器上的网关程序，用 Go 编写，内置 SQLite 与管理控制台。将官方 API key、中转服务、ChatGPT/Claude 订阅账号等上游配置为 Channel，客户端只需 ccLoad 地址与 token 即可访问，客户端不接触真实上游密钥。按模型名选择通道，支持优先级加权轮询、按作用域分级冷却的故障转移、四种客户端协议间的相互转换、请求前敏感信息占位替换，以及按通道与 token 的费用统计与限额。提供 Docker、Docker Compose、Homebrew、二进制及 Hugging Face Spaces 部署方式。
+ccLoad 是一个用 Go 编写的自托管 AI API 网关，把官方 API key、第三方中转服务和 Codex/Claude 等订阅账号统一为通道（Channel），客户端只需配置 ccLoad 地址与令牌即可访问。核心机制包括按模型名选择通道的优先级路由、健康检查、指数退避冷却、分级故障转移、客户端与上游协议间的自动转换、每请求日志与成本核算及按通道/令牌的支出上限。单二进制内嵌 SQLite 与管理控制台，MySQL/PostgreSQL 可选。适合持有多个 AI 订阅的开发者、共享模型访问的团队和多通道运维人员。
 
 ## 筛选速览
 
@@ -20,16 +20,16 @@
 
 ## 能力要点
 
-- 订阅账号接入：Codex/ChatGPT、Claude、Cursor 等账号可登录为通道
-- 协议转换：Anthropic Messages、OpenAI Chat、Codex Responses、Gemini 客户端互通
-- 分级故障转移与指数退避冷却，SSE 流内限流与伪 200 错误计入失败
-- 费用统计覆盖缓存读写、长上下文分档与图像生成，支持按日/月限额
+- Anthropic/OpenAI/Codex/Gemini 协议间自动转换，客户端可接任意上游
+- 首字节前故障转移与分级冷却（key/模型/通道级隔离）
+- 订阅账号登录作为通道，支持令牌刷新与额度跟随
+- 成本核算覆盖缓存读写与长上下文分档，支持按日/按令牌封顶
 
 ## 适用场景
 
-- 多个 AI 订阅与备用 API key 合并使用，配额耗尽自动切换
-- 团队共享模型访问，给成员分配带预算与并发限制的 token
-- 管理多上游通道的优先级、健康检查与请求日志
+- 多个 AI 订阅额度互补，避免 Claude Code 会话因配额耗尽中断
+- 团队为成员发放带模型/预算/并发限制的令牌，统一保管上游凭据
+- 运维多通道接入，配置优先级、健康排序与请求日志
 
 ## 场景标签
 
@@ -37,8 +37,7 @@
 
 ## 证据(README 行号)
 
-> L3: **Self-hosted AI API gateway for Claude Code, Codex, Gemini, and OpenAI-compatible clients.**
-> L18: You may have several AI sources: official API keys, third-party relay services, and ChatGPT or Claude subscriptions
+> L20: ccLoad is a gateway you run on your own computer or server. It manages all of those sources, and every client only 
 > L191: - **Any client on any upstream**: Anthropic Messages, OpenAI Chat, Codex Responses and Gemini clients can all use 
 
 ## 星数曲线
@@ -46,13 +45,13 @@
 ```mermaid
 xychart-beta
     title "caidaoli/ccLoad 星数(近 11 点)"
-    x-axis ["2026-11-28", "2026-11-29", "2026-12-02", "2026-12-04", "2026-12-09", "2026-12-10", "2026-12-13", "2026-12-16", "2026-12-17", "2026-12-20", "2026-12-27"]
+    x-axis ["2026-11-29", "2026-12-02", "2026-12-04", "2026-12-09", "2026-12-10", "2026-12-13", "2026-12-16", "2026-12-17", "2026-12-20", "2026-12-27", "2026-12-28"]
     y-axis "stars" 447 --> 456
-    line [450, 448, 449, 450, 451, 452, 453, 454, 455, 454, 452]
+    line [448, 449, 450, 451, 452, 453, 454, 455, 454, 452, 453]
 ```
 
-2026-11-28 450 → 2026-12-27 452（+2）
+2026-11-29 448 → 2026-12-28 453（+5）
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-26 · 置信度 high · 依据 README sha `b343c383af22` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-28 · 置信度 high · 依据 README sha `8d2fe57eab26` · [字段定义](../../DATASET.md)*

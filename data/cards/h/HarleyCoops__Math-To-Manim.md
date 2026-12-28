@@ -2,9 +2,9 @@
 
 ⭐ 3,461 · Python · MIT · 推送 2026-12-27 · [GitHub](https://github.com/HarleyCoops/Math-To-Manim) · 个人维护
 
-**用 LLM 将数学论文与研究问题生成 3D 数学动画的流水线**
+**把数学论文转为 3D Manim 动画影片的 LLM 流水线**
 
-将前沿数学论文、Lean 4 陈述和研究问题作为输入，通过多阶段规划（六阶段场景规格）再由按幕分工的编码代理编写 Manim 代码、渲染草稿帧并自我修正，最终在本机渲染并拼接出最长约四分钟的 3D 数学和物理影片，可选附带 LaTeX 论文与 Lean 4 文件。运行依赖本机 Git、Python 3.11+、Node.js 18+、FFmpeg 与 LaTeX 环境，通过 Claude 订阅登录驱动，无需 API key。另含 Prime Intellect RL 环境，用确定性校验与 microVM 渲染奖励训练开源编码模型。渲染整片耗时约 70-90 分钟。
+以 Python 包形式提供的动画生成流水线：输入论文摘要、Lean 4 陈述或研究问题，经六个规划阶段生成场景规格，再由多个 agent 会话分幕编写 Manim 代码、渲染并检查帧画面，最终合成为最长约四分钟的影片；支持断点续跑，可附带走 LaTeX 论文与 Lean 4 文件。运行依赖 Claude 订阅（无需 API key）、Git、Python 3.11+、Node.js、FFmpeg 与 LaTeX。另含 Prime Intellect RL 环境，用 376 个定理族训练开源编码模型生成数学影片。
 
 ## 筛选速览
 
@@ -20,39 +20,38 @@
 
 ## 能力要点
 
-- 六阶段规划 + 每幕独立编码代理的 Mythos 流水线，支持断点续跑（--resume）
-- 输出 1080p MP4 影片及规划文件、分幕代码与合并 Manim 源码
-- 可选 --companions paper,lean 同时生成 LaTeX 论文与 Lean 4 文件
-- Prime Intellect 闭环 RL 环境：376 定理族 + microVM 内真实 MP4 渲染校验作奖励
+- 六阶段规划 + 分幕编码/渲染/自查的影片流水线，输出 MP4 与 Manim 源码
+- 支持 --resume 断点续跑，保留已完成阶段与幕次
+- 可附加生成 LaTeX 论文与 Lean 4 文件（--companions paper,lean）
+- 附 Prime Intellect RL 环境与 Manim microVM 渲染奖励机制
 
 ## 适用场景
 
-- 把一篇数学/物理论文变成可讲解的 3D 动画影片
-- 为教学或科普制作 Manim 数学分镜
-- 研究用闭环 RL 训练能写 Manim 代码的模型
+- 把一篇数学论文的可视化讲解做成几分钟的 3D 动画
+- 为数学/物理内容创作批量生成带 Manim 源码的影片
+- 用编译与探针奖励训练能写 Manim 代码的开源模型
 
 ## 场景标签
 
-`代码生成` `模型训练` `强化学习` · 领域:编码与开发
+`代码生成` `强化学习` · 领域:编码与开发
 
 ## 证据(README 行号)
 
-> L29: Turn a new `openai/math` result into a 3D film of up to four minutes. This is the Mythos pipeline on Claude Fable 5
-> L92: **Math-To-Manim** turns frontier mathematical papers, Lean 4 statements, and research questions into verified 3D **
-> L33: Use Terminal on a Mac or Git Bash on a PC, which comes with Git for Windows. Sign in with a Claude subscription tha
+> L37: Turn a new `openai/math` result into a 3D film of up to four minutes. This is the Mythos pipeline on Claude Fable 5
+> L100: **Math-To-Manim** turns frontier mathematical papers, Lean 4 statements, and research questions into verified 3D *
 
 ## 星数曲线
 
 ```mermaid
 xychart-beta
-    title "HarleyCoops/Math-To-Manim 星数(近 7 点)"
-    x-axis ["2026-12-21", "2026-12-22", "2026-12-23", "2026-12-24", "2026-12-25", "2026-12-26", "2026-12-27"]
-    y-axis "stars" 3328 --> 3442
-    line [3337, 3354, 3380, 3402, 3411, 3417, 3433]
+    title "HarleyCoops/Math-To-Manim 星数(近 8 点)"
+    x-axis ["2026-12-21", "2026-12-22", "2026-12-23", "2026-12-24", "2026-12-25", "2026-12-26", "2026-12-27", "2026-12-28"]
+    y-axis "stars" 3325 --> 3473
+    line [3337, 3354, 3380, 3402, 3411, 3417, 3433, 3461]
 ```
 
-2026-12-21 3,337 → 2026-12-27 3,433（+96）
+2026-12-21 3,337 → 2026-12-28 3,461（+124）
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-26 · 置信度 high · 依据 README sha `78a3e8d8d443` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-28 · 置信度 mid · 依据 README sha `27756ca22cce` · [字段定义](../../DATASET.md)*

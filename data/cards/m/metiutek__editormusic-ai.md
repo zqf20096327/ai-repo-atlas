@@ -42,6 +42,18 @@ medit 是一个在浏览器中运行的开源 DAW，提供编排、钢琴卷帘�
 > L33: the buttons, the built-in assistant and any MCP agent call the exact same operations.
 > L40: - 🤖 **Generative AI, local or cloud** — text to music (whole sung songs, ACE-Step), text to sing (a voice sung over
 
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "metiutek/editormusic-ai 星数(近 2 点)"
+    x-axis ["2026-12-27", "2026-12-28"]
+    y-axis "stars" 2 --> 4
+    line [3, 3]
+```
+
+2026-12-27 3 → 2026-12-28 3（+0）
+
 
 ---
 *卡片 v1 · prompt 1.4 · 生成 2026-12-26 · 置信度 high · 依据 README sha `1cbfab9d7f7e` · [字段定义](../../DATASET.md)*

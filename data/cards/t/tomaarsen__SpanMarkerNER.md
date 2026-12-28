@@ -44,13 +44,13 @@ SpanMarker 是构建在 🤗 Transformers 之上的命名实体识别（NER）�
 
 ```mermaid
 xychart-beta
-    title "tomaarsen/SpanMarkerNER 星数(近 3 点)"
-    x-axis ["2026-11-28", "2026-12-03", "2026-12-27"]
+    title "tomaarsen/SpanMarkerNER 星数(近 4 点)"
+    x-axis ["2026-11-29", "2026-12-03", "2026-12-27", "2026-12-28"]
     y-axis "stars" 474 --> 480
-    line [475, 478, 479]
+    line [475, 478, 479, 479]
 ```
 
-2026-11-28 475 → 2026-12-27 479（+4）
+2026-11-29 475 → 2026-12-28 479（+4）
 
 
 ---

@@ -45,13 +45,13 @@
 
 ```mermaid
 xychart-beta
-    title "khushitheonexai-cloud/events-tracker 星数(近 4 点)"
-    x-axis ["2026-11-28", "2026-11-29", "2026-12-03", "2026-12-27"]
-    y-axis "stars" 0 --> 228
-    line [18, 209, 162, 162]
+    title "khushitheonexai-cloud/events-tracker 星数(近 3 点)"
+    x-axis ["2026-11-29", "2026-12-03", "2026-12-28"]
+    y-axis "stars" 158 --> 213
+    line [209, 162, 162]
 ```
 
-2026-11-28 18 → 2026-12-27 162（+144）
+2026-11-29 209 → 2026-12-28 162（-47）
 
 
 ---

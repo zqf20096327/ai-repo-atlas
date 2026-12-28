@@ -40,6 +40,18 @@
 > L10: **Requires:** Claude Code. The `.claude/` layer (permissions, hooks,
 > L30: The kit ships as a **clone, not a plugin** — everything (the `/keel-*` skills, the `researcher` ·
 
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "muratsilahtaroglu/claude-code-starter-kit 星数(近 2 点)"
+    x-axis ["2026-12-27", "2026-12-28"]
+    y-axis "stars" 9 --> 11
+    line [10, 10]
+```
+
+2026-12-27 10 → 2026-12-28 10（+0）
+
 
 ---
 *卡片 v1 · prompt 1.4 · 生成 2026-12-26 · 置信度 high · 依据 README sha `d6ff936e1dbc` · [字段定义](../../DATASET.md)*

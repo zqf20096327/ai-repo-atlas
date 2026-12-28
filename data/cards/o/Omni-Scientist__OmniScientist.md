@@ -45,13 +45,13 @@
 
 ```mermaid
 xychart-beta
-    title "Omni-Scientist/OmniScientist 星数(近 4 点)"
-    x-axis ["2026-11-28", "2026-11-29", "2026-12-23", "2026-12-27"]
-    y-axis "stars" 174 --> 178
-    line [175, 176, 177, 177]
+    title "Omni-Scientist/OmniScientist 星数(近 3 点)"
+    x-axis ["2026-11-29", "2026-12-23", "2026-12-28"]
+    y-axis "stars" 175 --> 178
+    line [176, 177, 177]
 ```
 
-2026-11-28 175 → 2026-12-27 177（+2）
+2026-11-29 176 → 2026-12-28 177（+1）
 
 
 ---

@@ -45,13 +45,13 @@
 
 ```mermaid
 xychart-beta
-    title "sernote/kv-handbook 星数(近 2 点)"
-    x-axis ["2026-12-26", "2026-12-27"]
-    y-axis "stars" 12 --> 21
-    line [13, 20]
+    title "sernote/kv-handbook 星数(近 3 点)"
+    x-axis ["2026-12-26", "2026-12-27", "2026-12-28"]
+    y-axis "stars" 12 --> 22
+    line [13, 20, 21]
 ```
 
-2026-12-26 13 → 2026-12-27 20（+7）
+2026-12-26 13 → 2026-12-28 21（+8）
 
 
 ---

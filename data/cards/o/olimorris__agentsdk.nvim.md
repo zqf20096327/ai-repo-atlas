@@ -45,13 +45,13 @@ AgentSDK.nvim 是一个 Lua SDK，供开发者在 Neovim 插件中通过 HTTP �
 
 ```mermaid
 xychart-beta
-    title "olimorris/agentsdk.nvim 星数(近 4 点)"
-    x-axis ["2026-12-23", "2026-12-24", "2026-12-26", "2026-12-27"]
-    y-axis "stars" 2 --> 18
-    line [3, 16, 15, 17]
+    title "olimorris/agentsdk.nvim 星数(近 5 点)"
+    x-axis ["2026-12-23", "2026-12-24", "2026-12-26", "2026-12-27", "2026-12-28"]
+    y-axis "stars" 2 --> 19
+    line [3, 16, 15, 17, 18]
 ```
 
-2026-12-23 3 → 2026-12-27 17（+14）
+2026-12-23 3 → 2026-12-28 18（+15）
 
 
 ---

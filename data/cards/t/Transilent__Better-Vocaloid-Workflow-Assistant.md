@@ -46,13 +46,13 @@
 
 ```mermaid
 xychart-beta
-    title "Transilent/Better-Vocaloid-Workflow-Assistant 星数(近 3 点)"
-    x-axis ["2026-12-23", "2026-12-24", "2026-12-27"]
-    y-axis "stars" 39 --> 43
-    line [40, 41, 42]
+    title "Transilent/Better-Vocaloid-Workflow-Assistant 星数(近 4 点)"
+    x-axis ["2026-12-23", "2026-12-24", "2026-12-27", "2026-12-28"]
+    y-axis "stars" 39 --> 44
+    line [40, 41, 42, 43]
 ```
 
-2026-12-23 40 → 2026-12-27 42（+2）
+2026-12-23 40 → 2026-12-28 43（+3）
 
 
 ---

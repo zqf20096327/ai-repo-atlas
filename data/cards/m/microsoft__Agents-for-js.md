@@ -47,12 +47,12 @@ Microsoft 365 Agent SDK 的 JavaScript/TypeScript 实现，提供一系列 NPM �
 ```mermaid
 xychart-beta
     title "microsoft/Agents-for-js 星数(近 3 点)"
-    x-axis ["2026-11-28", "2026-12-02", "2026-12-27"]
+    x-axis ["2026-11-29", "2026-12-02", "2026-12-28"]
     y-axis "stars" 89 --> 92
     line [90, 91, 91]
 ```
 
-2026-11-28 90 → 2026-12-27 91（+1）
+2026-11-29 90 → 2026-12-28 91（+1）
 
 
 ---

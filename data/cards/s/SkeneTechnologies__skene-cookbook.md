@@ -44,13 +44,13 @@
 
 ```mermaid
 xychart-beta
-    title "SkeneTechnologies/skene-cookbook 星数(近 5 点)"
-    x-axis ["2026-11-28", "2026-11-29", "2026-12-09", "2026-12-14", "2026-12-27"]
-    y-axis "stars" 55 --> 60
-    line [56, 57, 58, 59, 59]
+    title "SkeneTechnologies/skene-cookbook 星数(近 4 点)"
+    x-axis ["2026-11-29", "2026-12-09", "2026-12-14", "2026-12-28"]
+    y-axis "stars" 56 --> 60
+    line [57, 58, 59, 59]
 ```
 
-2026-11-28 56 → 2026-12-27 59（+3）
+2026-11-29 57 → 2026-12-28 59（+2）
 
 
 ---

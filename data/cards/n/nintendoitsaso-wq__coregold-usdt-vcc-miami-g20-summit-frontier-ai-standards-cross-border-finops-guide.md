@@ -43,13 +43,13 @@
 
 ```mermaid
 xychart-beta
-    title "nintendoitsaso-wq/coregold-usdt-vcc-miami-g20-summit-frontier-ai-standards-cross-border-finops-guide 星数(近 8 点)"
-    x-axis ["2026-12-16", "2026-12-17", "2026-12-18", "2026-12-19", "2026-12-22", "2026-12-23", "2026-12-24", "2026-12-27"]
+    title "nintendoitsaso-wq/coregold-usdt-vcc-miami-g20-summit-frontier-ai-standards-cross-border-finops-guide 星数(近 9 点)"
+    x-axis ["2026-12-16", "2026-12-17", "2026-12-18", "2026-12-19", "2026-12-22", "2026-12-23", "2026-12-24", "2026-12-27", "2026-12-28"]
     y-axis "stars" 7 --> 82
-    line [13, 16, 44, 51, 61, 67, 75, 76]
+    line [13, 16, 44, 51, 61, 67, 75, 76, 76]
 ```
 
-2026-12-16 13 → 2026-12-27 76（+63）
+2026-12-16 13 → 2026-12-28 76（+63）
 
 
 ---

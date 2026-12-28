@@ -42,6 +42,18 @@
 > L32: |Repair|Asks the LLM for a patch if the tests fail, at most 3 times|
 > L68: - Scans cover npm, Python, Go, Rust, Java, .NET, PHP and Ruby. Live deployment and LLM repair
 
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "fromearth03/guardpolicy 星数(近 2 点)"
+    x-axis ["2026-12-27", "2026-12-28"]
+    y-axis "stars" 12 --> 15
+    line [13, 14]
+```
+
+2026-12-27 13 → 2026-12-28 14（+1）
+
 
 ---
 *卡片 v1 · prompt 1.4 · 生成 2026-12-26 · 置信度 high · 依据 README sha `64890af87fc2` · [字段定义](../../DATASET.md)*

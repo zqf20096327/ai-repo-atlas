@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "devcristianlopez/lemoria-agents 星数(近 2 点)"
-    x-axis ["2026-12-09", "2026-12-27"]
+    x-axis ["2026-12-09", "2026-12-28"]
     y-axis "stars" 16 --> 18
     line [17, 17]
 ```
 
-2026-12-09 17 → 2026-12-27 17（+0）
+2026-12-09 17 → 2026-12-28 17（+0）
 
 
 ---

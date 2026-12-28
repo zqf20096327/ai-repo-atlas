@@ -44,13 +44,13 @@
 
 ```mermaid
 xychart-beta
-    title "mansoorivajira136-art/coregold-usdt-vcc-can-one-virtual-card-subscribe-multiple-ai-tools 星数(近 4 点)"
-    x-axis ["2026-12-21", "2026-12-23", "2026-12-24", "2026-12-27"]
+    title "mansoorivajira136-art/coregold-usdt-vcc-can-one-virtual-card-subscribe-multiple-ai-tools 星数(近 5 点)"
+    x-axis ["2026-12-21", "2026-12-23", "2026-12-24", "2026-12-27", "2026-12-28"]
     y-axis "stars" 2 --> 28
-    line [4, 10, 25, 26]
+    line [4, 10, 25, 26, 26]
 ```
 
-2026-12-21 4 → 2026-12-27 26（+22）
+2026-12-21 4 → 2026-12-28 26（+22）
 
 
 ---

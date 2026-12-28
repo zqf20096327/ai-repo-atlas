@@ -44,13 +44,13 @@ espectre 通过分析 2.4 GHz 无线信号的多径扰动，把廉价 ESP32 微�
 
 ```mermaid
 xychart-beta
-    title "bharinosha/espectre 星数(近 2 点)"
-    x-axis ["2026-12-26", "2026-12-27"]
+    title "bharinosha/espectre 星数(近 3 点)"
+    x-axis ["2026-12-26", "2026-12-27", "2026-12-28"]
     y-axis "stars" 733 --> 737
-    line [736, 734]
+    line [736, 734, 734]
 ```
 
-2026-12-26 736 → 2026-12-27 734（-2）
+2026-12-26 736 → 2026-12-28 734（-2）
 
 
 ---

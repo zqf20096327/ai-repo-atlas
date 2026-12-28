@@ -40,6 +40,18 @@
 > L7: As AI labs release experimental open-source tools like **Anthropic's Rattle** language (explicitly marked for sandbo
 > L14: ### 🧭 Zero-Experience, Step-by-Step CoreGold Setup Tutorial (~3 Minutes)
 
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "beombeim-alt/coregold-anthropic-rattle-sandbox-idle-card-cleanup-guide 星数(近 2 点)"
+    x-axis ["2026-12-27", "2026-12-28"]
+    y-axis "stars" 5 --> 7
+    line [6, 6]
+```
+
+2026-12-27 6 → 2026-12-28 6（+0）
+
 
 ---
 *卡片 v1 · prompt 1.4 · 生成 2026-12-26 · 置信度 mid · 依据 README sha `9bdd87956fa2` · [字段定义](../../DATASET.md)*

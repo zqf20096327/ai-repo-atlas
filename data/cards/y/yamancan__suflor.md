@@ -41,6 +41,18 @@
 > L35: There is no form to fill in. The agent you already use does the work, and Suflör gives it the instruction and check
 > L56: You need a Mac with Apple silicon, macOS 26, Xcode and a key from ElevenLabs or OpenRouter.
 
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "yamancan/suflor 星数(近 2 点)"
+    x-axis ["2026-12-27", "2026-12-28"]
+    y-axis "stars" 3 --> 5
+    line [4, 4]
+```
+
+2026-12-27 4 → 2026-12-28 4（+0）
+
 
 ---
 *卡片 v1 · prompt 1.4 · 生成 2026-12-26 · 置信度 high · 依据 README sha `c02d9cb5029c` · [字段定义](../../DATASET.md)*

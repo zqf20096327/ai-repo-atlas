@@ -2,9 +2,9 @@
 
 ⭐ 80 · Rust · NOASSERTION · 推送 2026-12-27 · [GitHub](https://github.com/antonellof/frink) · [官网](https://www.fratepietro.com/2026/frink-rust-alternative-to-llama-cpp/) · 个人维护
 
-**纯 Rust 编写的 GGUF 本地推理引擎，供本地 LLM 运行**
+**纯 Rust 实现的 GGUF 推理引擎，支持 CPU/Metal/CUDA 与 OpenAI 兼容服务**
 
-用 Rust 从零实现的 GGUF 推理引擎，不绑定 llama.cpp 也不包装 ggml，加载器、量化内核、注意力与专家路由均为自研代码；支持稠密与 MoE 模型，后端可选 CPU、Apple Metal、CUDA（vulkan 处于早期）。提供单二进制 CLI（含 download、bench、quantize、imatrix 等子命令）、OpenAI/Anthropic/Responses 兼容服务器、结构化输出与投机解码，另有 Frink Studio Web UI 和以 frink-inference 发布的 Rust 库。基准数据公开于 benchmarks/RESULTS.md，CUDA 与 CPU 路径落后于 llama.cpp 且已列入路线图。
+用 Rust 从加载器、量化内核到注意力与专家路由完整实现的 GGUF 推理引擎，无底层 C/C++ 引擎，支持 117 种模型架构（稠密与 MoE）。提供 CLI 与 OpenAI/Anthropic/Responses 兼容服务器，含工具调用、JSON schema、GBNF、嵌入、重排序与图像输入；支持连续批处理、前缀共享与投机解码，并附 download/quantize/imatrix/bench/parity 等工具。命令与参数与 llama.cpp 保持一致并以其为参照测试；性能基准表显示各后端与 llama.cpp 的速度对比结果。另以 frink-inference crate 暴露给 Rust 程序。
 
 ## 筛选速览
 
@@ -12,25 +12,25 @@
 |---|---|---|
 | AI 角色 | `ai-ecosystem` | LLM/agent 周边工具 |
 | 许可风险 | `permissive` | NOASSERTION |
-| 部署形态 | `self-host` | docker 或自建部署 |
+| 部署形态 | `library` | 以包/库形式分发 |
 | 模型依赖 | — | README 未给出锁定关系 |
-| 硬件要求 | `cpu-ok` | |
-| 安装摩擦 | `low` | 无编译、无系统依赖或容器化 |
+| 硬件要求 | — | 无带数字的原话,不猜 |
+| 安装摩擦 | `medium` | 含编译或系统依赖之一 |
 | 成熟度 | — | 结构信号不足 |
 
 ## 能力要点
 
-- 单二进制、无 Python，内存映射权重保持量化（K-quants、IQ、MXFP4、F16/BF16）
-- OpenAI 兼容服务器，另支持 Anthropic 与 Responses API、连续批处理与 KV 复用
-- MoE 支持 GPU 路由与按需流式加载专家；支持投机解码与 GBNF/JSON schema 约束输出
-- frink parity 对 libllama 做逐 token/logit 一致性校验并纳入 CI
+- 支持 117 种 GGUF 架构，含稠密与 MoE，逐架构与参照实现做 logit 对比
+- OpenAI/Anthropic/Responses 兼容服务器，支持工具调用、JSON schema、GBNF、嵌入、重排序与图像输入
+- K-quants、IQ、MXFP4、F16/BF16 量化，权重内存映射且保持量化状态
+- 提供 frink-inference Rust 库供程序嵌入
 
 ## 适用场景
 
-- 在本机 CPU/Metal/CUDA 上运行 GGUF 量化模型
-- 搭建 OpenAI 兼容的本地推理服务供客户端接入
-- 对同一 GGUF 与 llama.cpp 做逐项性能与数值对比
-- 作为 Rust 库嵌入自有应用做推理
+- 在本地 CPU 或 Apple 芯片上运行 GGUF 格式大模型
+- 用兼容 OpenAI 的本地服务替代托管 API 做推理
+- 对模型做量化、imatrix 与基准测试
+- 在 Rust 程序中直接嵌入推理引擎
 
 ## 场景标签
 
@@ -38,22 +38,22 @@
 
 ## 证据(README 行号)
 
-> L25: Frink loads GGUF checkpoints and runs them on the hardware you already
-> L46: - **An OpenAI-compatible server**, plus the Anthropic and Responses
-> L176: Serve it on `127.0.0.1:8383` and point any OpenAI client at `/v1`.
+> L3: **A GGUF inference engine in pure Rust, for CPU, Apple Metal and CUDA.**
+> L21: Frink runs GGUF language models from the command line or behind an
+> L32: - **Server.** OpenAI, Anthropic and Responses APIs, tool calls, JSON
 
 ## 星数曲线
 
 ```mermaid
 xychart-beta
     title "antonellof/frink 星数(近 9 点)"
-    x-axis ["2026-11-28", "2026-12-02", "2026-12-05", "2026-12-13", "2026-12-14", "2026-12-21", "2026-12-23", "2026-12-26", "2026-12-27"]
-    y-axis "stars" 70 --> 80
-    line [71, 72, 73, 74, 75, 77, 78, 79, 79]
+    x-axis ["2026-11-29", "2026-12-02", "2026-12-05", "2026-12-13", "2026-12-14", "2026-12-21", "2026-12-23", "2026-12-26", "2026-12-28"]
+    y-axis "stars" 70 --> 81
+    line [71, 72, 73, 74, 75, 77, 78, 79, 80]
 ```
 
-2026-11-28 71 → 2026-12-27 79（+8）
+2026-11-29 71 → 2026-12-28 80（+9）
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-27 · 置信度 mid · 依据 README sha `702e3b59a615` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-28 · 置信度 high · 依据 README sha `bcb8e6946f0b` · [字段定义](../../DATASET.md)*

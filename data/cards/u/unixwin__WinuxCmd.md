@@ -2,9 +2,9 @@
 
 ⭐ 279 · Rust · MIT · 推送 2026-12-27 · [GitHub](https://github.com/unixwin/WinuxCmd) · [官网](https://unixwin.dev/products/winuxcmd/) · 组织维护 · 中文 README
 
-**给 Windows 用户提供 176 个原生 Linux 命令的单文件工具**
+**在 Windows 原生运行 176 条 Unix 命令的单一可执行程序**
 
-一个 Windows 原生的多调用（multicall）可执行文件，在 Windows 路径上实现 GNU 语法的 176 个命令，覆盖 coreutils、findutils、grep/sed、util-linux 等，无需 WSL/Cygwin/MSYS2。2.0 版将 50 个命令的内核迁移到 Rust 静态库，保留 C++ 前端调度器；每个命令通过 GNU oracle 字节级对比、ctest 基线与新旧 exe 参数矩阵三重差异门验证。提供 winget、安装包、便携 zip 与源码构建四种获取方式，附带 wpm 包管理器和默认/Full 两个版本。
+面向需要在 Windows 上使用 Unix 命令的用户：以单个原生 Win32 可执行文件提供 176 个命令小工具（覆盖 coreutils、findutils、grep/sed、util-linux 等），不依赖 WSL/Cygwin/MSYS2。2.0 版将命令核心迁至 Rust，通过 GNU oracle 字节级比对、ctest 基线与新旧行为矩阵三重差异门禁验证行为。提供 winget、安装包、便携包与源码构建四种获取方式；含独立 full 版命令集与内置 wpm 包管理器，另有配套 niubash shell 注入命令链接。
 
 ## 筛选速览
 
@@ -20,38 +20,38 @@
 
 ## 能力要点
 
-- 单文件 Win32 可执行文件提供 176 个 GNU 语法命令，无运行时与虚拟机
-- 三重差异门验证：GNU oracle 字节等价、ctest 失败集、新旧 exe 对比矩阵
-- 2.0 中 50 个命令运行 Rust 内核（winux-regex、流式 stdin、IO 注入）
-- 自带 wpm 包管理器，可安装 jq、goawk、bsdtar 等工具
+- 单一原生可执行文件，176 个命令小工具，无 VM/无运行时
+- Rust 命令核心通过 GNU oracle 字节级差异门禁验证
+- 提供 wpm 包管理器与 multicall 二进制（default/full 两个版本）
+- 运行时消息支持按 WINUX_LANG 注入翻译目录
 
 ## 适用场景
 
-- 在 Windows 上直接使用 grep/sed/find 等 Unix 命令处理文件
-- 在 CI 或脚本中替代重量级的 WSL/Cygwin 方案
-- 配合 niubash 获得 bash 语言环境的完整命令行体验
+- 在 Windows 上直接运行 grep -rn、sed -i、find -exec 等 GNU 语法命令
+- 为 CI 脚本或批处理环境提供 Unix 命令行为
+- 替代安装体积较大的 WSL 环境完成日常文件与文本处理
 
 ## 场景标签
 
- · 领域:开发者工具/命令行
+ · 领域:开发者工具/命令行工具
 
 ## 证据(README 行号)
 
 > L1: WinuxCmd — Unix commands, native on Windows. 176 commands, one native executable, GNU-behavior differential gate.
-> L238: **Prerequisites:** Visual Studio 2022+ · CMake 3.30+ · Ninja · Rust (stable)
+> L15: 💾 Install · 🚀 What's new in 2.0 · ⚡ Quickstart · 🔁 1.x → 2.0 · 📚 Docs · 中文
 
 ## 星数曲线
 
 ```mermaid
 xychart-beta
-    title "unixwin/WinuxCmd 星数(近 6 点)"
-    x-axis ["2026-11-28", "2026-12-09", "2026-12-10", "2026-12-14", "2026-12-19", "2026-12-27"]
+    title "unixwin/WinuxCmd 星数(近 7 点)"
+    x-axis ["2026-11-29", "2026-12-09", "2026-12-10", "2026-12-14", "2026-12-19", "2026-12-27", "2026-12-28"]
     y-axis "stars" 276 --> 282
-    line [277, 278, 279, 280, 281, 279]
+    line [277, 278, 279, 280, 281, 279, 279]
 ```
 
-2026-11-28 277 → 2026-12-27 279（+2）
+2026-11-29 277 → 2026-12-28 279（+2）
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-11-29 · 置信度 mid · 依据 README sha `0437d93777c4` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-28 · 置信度 low · 依据 README sha `ab7498d01974` · [字段定义](../../DATASET.md)*

@@ -45,13 +45,13 @@
 
 ```mermaid
 xychart-beta
-    title "charlesdove977/carousel-builder 星数(近 4 点)"
-    x-axis ["2026-11-28", "2026-11-29", "2026-12-04", "2026-12-27"]
+    title "charlesdove977/carousel-builder 星数(近 3 点)"
+    x-axis ["2026-11-29", "2026-12-04", "2026-12-28"]
     y-axis "stars" 47 --> 50
-    line [48, 49, 48, 48]
+    line [49, 48, 48]
 ```
 
-2026-11-28 48 → 2026-12-27 48（+0）
+2026-11-29 49 → 2026-12-28 48（-1）
 
 
 ---

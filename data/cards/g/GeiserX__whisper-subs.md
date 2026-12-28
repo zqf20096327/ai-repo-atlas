@@ -2,9 +2,9 @@
 
 ⭐ 140 · C# · GPL-3.0 · 推送 2026-12-27 · [GitHub](https://github.com/GeiserX/whisper-subs) · [官网](https://geiserx.github.io/whisper-subs/) · 个人维护
 
-**Jellyfin 字幕插件：本地 Whisper 转录生成媒体字幕**
+**Jellyfin 插件：本地 AI 为无字幕影片生成字幕**
 
-WhisperSubs 是一个 Jellyfin 插件，为媒体库中没有字幕的条目用本地 AI 模型转录音频生成字幕，全部处理留在用户自己的服务器上。字幕按音频语言生成并保存到媒体文件旁，可翻译为英文或从英文音频译出 24 种欧洲语言（实验性）；支持强制字幕、用户点播请求、断点续转、夜间扫描。转录默认经由旁置的 akou 服务器，也可在本机运行 Whisper 引擎或添加远程 worker；GPU 可用（CUDA/Vulkan/ROCm）时使用 GPU。通过 Jellyfin 插件仓库清单安装，兼容 Jellyfin 10.11 与 12.1。
+WhisperSubs 是运行在 Jellyfin 内部的字幕生成插件：扫描媒体库中无字幕的条目，用本地 AI 模型转录音频生成 SRT 字幕文件，保存在媒体文件旁，并可翻译为英文或其他 24 种欧洲语言。转录默认在用户自建的 akou 服务器上运行，也可在本机 whisper-cli 引擎或自建 worker 上运行，媒体文件不经第三方云。支持强制字幕、夜间批处理、任务优先级请求、断点续跑、用户字幕请求队列。Linux 服务器上从设置页下载引擎与模型，macOS/Windows 需自行安装 whisper-cli。支持 CUDA、Vulkan、ROCm GPU 加速，兼容 Jellyfin 10.11 与 12.1。
 
 ## 筛选速览
 
@@ -20,17 +20,16 @@ WhisperSubs 是一个 Jellyfin 插件，为媒体库中没有字幕的条目用�
 
 ## 能力要点
 
-- 本地转录生成字幕，媒体不外传第三方云（除非主动配置）
-- 按音频语言生成字幕并可翻译为英文/24 种欧洲语言
-- 转录可分布到自有 worker 或托管端点，支持断点续转
-- Linux 上从设置页下载引擎与模型，GPU 支持 CUDA/Vulkan/ROCm
+- 在 Jellyfin 内部直接转录音频生成 SRT 字幕，无需第二服务
+- 支持英文音频翻译为 24 种欧洲语言（Canary，实验性）
+- GPU 加速：CUDA、Vulkan、ROCm
+- 可切换为 CrispASR 运行的 Qwen3-ASR 1.7B 模型（实验性）
 
 ## 适用场景
 
-- 给无字幕的本地媒体库自动补齐字幕
-- 家庭服务器上离线转录，媒体文件不出内网
-- 为含少量外语对白的影片生成强制字幕
-- 多语言家庭观影时生成翻译字幕
+- 家庭媒体库自动补齐缺失字幕
+- 观看外语影片时自动生成英文字幕
+- 在不依赖第三方云的前提下自托管字幕流水线
 
 ## 场景标签
 
@@ -40,20 +39,19 @@ WhisperSubs 是一个 Jellyfin 插件，为媒体库中没有字幕的条目用�
 
 > L10: **WhisperSubs** is a Jellyfin plugin that writes subtitles for the titles in your library that have none, by transc
 > L21: - The engine and a model download from the settings page on Linux (macOS and Windows servers install `whisper-cli` 
-> L22: - One switch swaps the transcription model for Qwen3-ASR 1.7B (experimental), run through CrispASR; detection and E
 
 ## 星数曲线
 
 ```mermaid
 xychart-beta
     title "GeiserX/whisper-subs 星数(近 11 点)"
-    x-axis ["2026-11-28", "2026-12-04", "2026-12-05", "2026-12-07", "2026-12-09", "2026-12-10", "2026-12-13", "2026-12-15", "2026-12-16", "2026-12-22", "2026-12-27"]
+    x-axis ["2026-11-29", "2026-12-04", "2026-12-05", "2026-12-07", "2026-12-09", "2026-12-10", "2026-12-13", "2026-12-15", "2026-12-16", "2026-12-22", "2026-12-28"]
     y-axis "stars" 129 --> 143
     line [130, 131, 132, 134, 135, 138, 141, 142, 139, 140, 140]
 ```
 
-2026-11-28 130 → 2026-12-27 140（+10）
+2026-11-29 130 → 2026-12-28 140（+10）
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-17 · 置信度 mid · 依据 README sha `9cb1fead054d` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-28 · 置信度 high · 依据 README sha `26128fccd238` · [字段定义](../../DATASET.md)*

@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "speediedan/finetuning-scheduler 星数(近 2 点)"
-    x-axis ["2026-11-28", "2026-12-27"]
+    x-axis ["2026-11-29", "2026-12-28"]
     y-axis "stars" 67 --> 69
     line [68, 68]
 ```
 
-2026-11-28 68 → 2026-12-27 68（+0）
+2026-11-29 68 → 2026-12-28 68（+0）
 
 
 ---

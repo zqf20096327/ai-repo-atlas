@@ -47,12 +47,12 @@ Budna 维护的 Agent Skills 集合，覆盖新品与二手市场商品的发现
 ```mermaid
 xychart-beta
     title "budna-marketplace/recommerce 星数(近 2 点)"
-    x-axis ["2026-11-28", "2026-12-27"]
+    x-axis ["2026-11-29", "2026-12-28"]
     y-axis "stars" 16 --> 18
     line [17, 17]
 ```
 
-2026-11-28 17 → 2026-12-27 17（+0）
+2026-11-29 17 → 2026-12-28 17（+0）
 
 
 ---

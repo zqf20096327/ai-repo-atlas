@@ -1,10 +1,10 @@
 # enapt/SwarmLLM
 
-⭐ 114 · Rust · Apache-2.0 · 推送 2026-12-27 · [GitHub](https://github.com/enapt/SwarmLLM) · [官网](https://enapt.github.io/SwarmLLM/) · 组织维护
+⭐ 114 · Rust · Apache-2.0 · 推送 2026-12-27 · [GitHub](https://github.com/enapt/SwarmLLM) · [官网](https://enapt.github.io/SwarmLLM/) · 个人维护
 
-**本地运行开源聊天模型的桌面应用，可跨设备分布式跑大模型**
+**在本地与多机协作运行开源大模型的桌面应用与 API 服务器**
 
-Rust 编写的单二进制应用，在 Windows/Mac/Linux 本地运行 GGUF 开源模型（Llama、Qwen、Gemma、Mistral 等），提供 ChatGPT 风格聊天界面与兼容 OpenAI/Anthropic 协议的 localhost:8800 API（含 Responses API、embeddings、工具调用、MCP server）。特色机制：基于 libp2p 的点对点分布式推理，多台机器按 pipeline-parallel 各持模型分层协同运行单机装不下的模型（至 70B），小模型投机解码降低长链路延迟，自研 Candle 推理引擎与 CUDA kernel。无账号、无订阅、自动更新。
+Rust 编写的单二进制应用：内置 ChatGPT 风格聊天界面（支持 21 种语言），同时在 localhost:8800 提供 OpenAI 与 Anthropic 兼容 API（chat completions、Responses、embeddings、tool calls、MCP server）。模型以 GGUF 分片形式从 Hugging Face 获取，多台机器通过 libp2p（QUIC/TCP、hole punching、Kademlia 索引）按流水线并行共同运行 27B–70B 模型；自带基于 Candle 的推理引擎与投机解码辅助模型。无中央服务器、无账号、自动更新。
 
 ## 筛选速览
 
@@ -20,17 +20,17 @@ Rust 编写的单二进制应用，在 Windows/Mac/Linux 本地运行 GGUF 开�
 
 ## 能力要点
 
-- OpenAI/Anthropic 兼容 API：chat completions、Responses API、Anthropic Messages、embeddings、tool calls、MCP server
-- 基于 libp2p 的跨互联网 pipeline-parallel 分布式推理，模型按层分片、哈希校验
-- 自研 Candle 推理引擎，含 CUDA kernel 与 x86/Apple 芯片手写优化
-- 免安装单二进制，自动更新，提供 Docker 与 .deb/.rpm 部署
+- OpenAI/Anthropic 兼容 API，可接入 Claude Code、Continue、Cline、Open WebUI 等
+- 跨互联网流水线并行：多机各持模型分片接力推理，最高支持 70B
+- 基于 Candle 的自有推理引擎，含 CUDA 内核与投机解码辅助模型
+- 单二进制、自动更新、模型分片经哈希校验
 
 ## 适用场景
 
-- 在自己的电脑上私密运行聊天助手，对话不出本机
-- 把 Claude Code、Continue、Cline 等编码工具指向本地开源模型
-- 多台家用/办公设备组网协同运行 27B–70B 模型
-- 为 Home Assistant、agent 框架等提供本地 API 后端
+- 在自己电脑上离线运行私有聊天助手，对话不出本机
+- 让 Claude Code 等编码工具使用本地开源模型，无按 token 计费
+- 多台设备组网协作运行单机装不下的大模型
+- 为家庭、办公室或学校的应用与智能家居接入本地 AI API
 
 ## 场景标签
 
@@ -39,21 +39,22 @@ Rust 编写的单二进制应用，在 Windows/Mac/Linux 本地运行 GGUF 开�
 ## 证据(README 行号)
 
 > L11: A ChatGPT-style app for everyone, and an OpenAI- and Anthropic-compatible
-> L40: **Building something?** The same install is a drop-in API on `localhost:8800`:
-> L202: - **Pipeline-parallel across the internet.** A planner prices the ways to
+> L42: **Building something?** The same install is a drop-in API on `localhost:8800`:
+> L180: An AI model is built from a stack of layers. SwarmLLM cuts a model into parts,
+> L217: - **Its own inference engine.** Built on Candle with CUDA kernels of our own
 
 ## 星数曲线
 
 ```mermaid
 xychart-beta
-    title "enapt/SwarmLLM 星数(近 16 点)"
-    x-axis ["2026-11-28", "2026-11-29", "2026-12-04", "2026-12-06", "2026-12-07", "2026-12-09", "2026-12-10", "2026-12-12", "2026-12-13", "2026-12-14", "2026-12-15", "2026-12-17", "2026-12-18", "2026-12-21", "2026-12-26", "2026-12-27"]
-    y-axis "stars" 92 --> 113
-    line [93, 94, 95, 96, 98, 97, 98, 99, 100, 101, 102, 103, 106, 109, 112, 112]
+    title "enapt/SwarmLLM 星数(近 15 点)"
+    x-axis ["2026-11-29", "2026-12-04", "2026-12-06", "2026-12-07", "2026-12-09", "2026-12-10", "2026-12-12", "2026-12-13", "2026-12-14", "2026-12-15", "2026-12-17", "2026-12-18", "2026-12-21", "2026-12-26", "2026-12-28"]
+    y-axis "stars" 92 --> 116
+    line [94, 95, 96, 98, 97, 98, 99, 100, 101, 102, 103, 106, 109, 112, 114]
 ```
 
-2026-11-28 93 → 2026-12-27 112（+19）
+2026-11-29 94 → 2026-12-28 114（+20）
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-27 · 置信度 high · 依据 README sha `051f6c903187` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-28 · 置信度 high · 依据 README sha `0346286ab227` · [字段定义](../../DATASET.md)*

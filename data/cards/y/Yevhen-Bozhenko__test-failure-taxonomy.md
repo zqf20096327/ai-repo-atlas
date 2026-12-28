@@ -40,6 +40,18 @@
 > L5: This project is a taxonomy of test failure causes with rules for deciding between them, based on
 > L18: |`TAXONOMY.md`|The classes and the rules. This is the part to reuse|
 
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "Yevhen-Bozhenko/test-failure-taxonomy 星数(近 2 点)"
+    x-axis ["2026-12-27", "2026-12-28"]
+    y-axis "stars" 11 --> 13
+    line [12, 12]
+```
+
+2026-12-27 12 → 2026-12-28 12（+0）
+
 
 ---
 *卡片 v1 · prompt 1.4 · 生成 2026-12-26 · 置信度 high · 依据 README sha `21e22a15aebe` · [字段定义](../../DATASET.md)*

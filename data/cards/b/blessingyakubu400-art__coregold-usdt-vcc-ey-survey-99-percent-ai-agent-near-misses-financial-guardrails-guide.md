@@ -45,13 +45,13 @@ README 围绕 CoreGold 虚拟卡服务展开：引用一项 EY 高管调查（1,
 
 ```mermaid
 xychart-beta
-    title "blessingyakubu400-art/coregold-usdt-vcc-ey-survey-99-percent-ai-agent-near-misses-financial-guardrails-guide 星数(近 7 点)"
-    x-axis ["2026-12-17", "2026-12-18", "2026-12-19", "2026-12-22", "2026-12-23", "2026-12-24", "2026-12-27"]
+    title "blessingyakubu400-art/coregold-usdt-vcc-ey-survey-99-percent-ai-agent-near-misses-financial-guardrails-guide 星数(近 8 点)"
+    x-axis ["2026-12-17", "2026-12-18", "2026-12-19", "2026-12-22", "2026-12-23", "2026-12-24", "2026-12-27", "2026-12-28"]
     y-axis "stars" 0 --> 80
-    line [3, 33, 39, 49, 55, 72, 73]
+    line [3, 33, 39, 49, 55, 72, 73, 73]
 ```
 
-2026-12-17 3 → 2026-12-27 73（+70）
+2026-12-17 3 → 2026-12-28 73（+70）
 
 
 ---

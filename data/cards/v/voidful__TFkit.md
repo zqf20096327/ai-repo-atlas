@@ -40,6 +40,18 @@ TFKit 是一个以文本生成为主要方向的 NLP 任务工具包，在一个
 > L21: TFKit is a tool kit mainly for language generation.
 > L22: It leverages the use of transformers on many tasks with different models in this all-in-one framework.
 
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "voidful/TFkit 星数(近 2 点)"
+    x-axis ["2026-12-27", "2026-12-28"]
+    y-axis "stars" 55 --> 57
+    line [56, 56]
+```
+
+2026-12-27 56 → 2026-12-28 56（+0）
+
 
 ---
 *卡片 v1 · prompt 1.4 · 生成 2026-12-26 · 置信度 high · 依据 README sha `252f443ad793` · [字段定义](../../DATASET.md)*

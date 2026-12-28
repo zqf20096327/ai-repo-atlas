@@ -44,13 +44,13 @@ TensorFlow SIG Build 社区组的成果展示仓库：汇集与 TensorFlow 构�
 
 ```mermaid
 xychart-beta
-    title "tensorflow/build 星数(近 2 点)"
-    x-axis ["2026-11-28", "2026-12-27"]
+    title "tensorflow/build 星数(近 3 点)"
+    x-axis ["2026-11-29", "2026-12-27", "2026-12-28"]
     y-axis "stars" 311 --> 314
-    line [313, 312]
+    line [313, 312, 312]
 ```
 
-2026-11-28 313 → 2026-12-27 312（-1）
+2026-11-29 313 → 2026-12-28 312（-1）
 
 
 ---

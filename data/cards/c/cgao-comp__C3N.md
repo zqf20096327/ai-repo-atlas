@@ -45,12 +45,12 @@ Information Processing & Management 2025 论文的官方代码，提出利用跨
 ```mermaid
 xychart-beta
     title "cgao-comp/C3N 星数(近 2 点)"
-    x-axis ["2026-11-28", "2026-12-27"]
+    x-axis ["2026-11-29", "2026-12-28"]
     y-axis "stars" 18 --> 20
     line [19, 19]
 ```
 
-2026-11-28 19 → 2026-12-27 19（+0）
+2026-11-29 19 → 2026-12-28 19（+0）
 
 
 ---

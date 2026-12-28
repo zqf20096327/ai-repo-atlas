@@ -41,6 +41,18 @@
 > L18: srgan download srgan-x4
 > L26: Prediction selects CUDA when available. Use `--device cpu` for the CPU or `--device cuda:1` to select a GPU.
 
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "Lornatang/srgan 星数(近 2 点)"
+    x-axis ["2026-12-27", "2026-12-28"]
+    y-axis "stars" 482 --> 484
+    line [483, 483]
+```
+
+2026-12-27 483 → 2026-12-28 483（+0）
+
 
 ---
 *卡片 v1 · prompt 1.4 · 生成 2026-12-26 · 置信度 high · 依据 README sha `e306d4a3ba83` · [字段定义](../../DATASET.md)*

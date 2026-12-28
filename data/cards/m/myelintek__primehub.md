@@ -45,12 +45,12 @@ PrimeHub Community Edition 是构建在 Kubernetes 之上的机器学习基础�
 ```mermaid
 xychart-beta
     title "myelintek/primehub 星数(近 3 点)"
-    x-axis ["2026-11-28", "2026-12-07", "2026-12-27"]
+    x-axis ["2026-11-29", "2026-12-07", "2026-12-28"]
     y-axis "stars" 409 --> 412
     line [410, 411, 411]
 ```
 
-2026-11-28 410 → 2026-12-27 411（+1）
+2026-11-29 410 → 2026-12-28 411（+1）
 
 
 ---

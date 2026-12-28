@@ -2,15 +2,15 @@
 
 ⭐ 325 · Swift · MIT · 推送 2026-12-27 · [GitHub](https://github.com/OskarGroth/ZeroKit) · [官网](https://oskargroth.com/blog/zerokit-metal-ui) · 个人维护
 
-**面向 macOS/iOS 的 Direct-to-Metal UI 库与展示应用**
+**为 Apple 平台提供直接渲染到 Metal 的 UI 组件栈**
 
-ZeroKit 提供 Swift + Metal 的 UI 基底（ZeroKitCore/ZeroKitMac/ZeroKitIOS/Recipes/TestKit/CLI），在单个 NSView/UIView 内渲染控件，接入 IME、VoiceOver、菜单等系统服务；附 113 项自动化 GPU/AX/IME/计算/契约测试、golden PNG 对比、Metal DevTools 与 zerokit CLI（init/add/verify 等）。定位为非 SwiftUI/AppKit 替代品的可复制自有基底，主要面向以 coding agent 协作的 Apple 平台开发者；需要 Apple Silicon/iOS 17+ 环境。
+ZeroKit 是一套 macOS/iOS 的 Direct-to-Metal UI 库：在单个 NSView/UIView 中渲染界面，不保留视图树，同时接入 IME、VoiceOver、菜单、文件面板等原生系统服务。采用 copy-and-own 分发方式——ZeroKitCore 提供 Swift+Metal 基底，视觉原子与蓝图可直接复制进应用；配套 zerokit CLI（init/add/verify 等）、123 项自动化 GPU/AX/IME 测试，并提供 --agent-inspect 与 zerokit-mcp.py 使编码代理可核验自身改动。通过 SwiftPM 引用，MIT 许可，提供公证的 macOS 展示应用与 iOS TestFlight。
 
 ## 筛选速览
 
 | 维度 | 判定 | 备注 |
 |---|---|---|
-| AI 角色 | `ai-enhanced` | 去掉 AI 部分产品仍成立 |
+| AI 角色 | `ai-ecosystem` | LLM/agent 周边工具 |
 | 许可风险 | `permissive` | MIT |
 | 部署形态 | `None` |  |
 | 模型依赖 | — | README 未给出锁定关系 |
@@ -20,39 +20,38 @@ ZeroKit 提供 Swift + Metal 的 UI 基底（ZeroKitCore/ZeroKitMac/ZeroKitIOS/R
 
 ## 能力要点
 
-- 单个 NSView/UIView 内 Direct-to-Metal 渲染，idle 0 Hz
-- 113 项自动化 GPU/AX/IME/契约测试与 headless 验证（zerokit verify --json）
-- shadcn 风格 agent CLI（init/add/diff/atoms/blueprints/verify/doctor）
-- 内置 --agent-inspect 与 zerokit-mcp.py 供 coding agent 自检
+- 单 NSView/UIView 直渲 Metal，空闲时 0 Hz，无保留视图树
+- zerokit CLI 提供脚手架、蓝图安装、headless 自验证等命令
+- --agent-inspect 与 Scripts/zerokit-mcp.py 使编码代理可核验 UI 改动
+- 含 9 个视觉原子与 20 个 copy-and-own 蓝图（图表、终端、看板等）
 
 ## 适用场景
 
-- 以 coding agent 构建和维护 Metal GPU UI 应用
-- 需要 120 Hz 自绘画布与 Liquid Glass 材质的 macOS/iOS 界面
-- 为自定义 GPU UI 提供 headless 测试与像素对比
+- 为 macOS/iOS 构建完全自绘的 Metal UI
+- 让编码代理生成 UI 并通过 zerokit verify 自动验证
+- 渲染十万级数据点的 120 Hz 图表或流式列表
 
 ## 场景标签
 
- · 领域:Apple 平台 UI 框架/图形
+ · 领域:软件开发工具/UI 框架
 
 ## 证据(README 行号)
 
 > L17: **ZeroKit = Direct-to-Metal UI for macOS & iOS (`Radix + shadcn/ui for Metal`).**
-> L38: The point is the opposite: every piece of `ZeroKitCore` is small, readable, zero-dependency Swift + Metal that your
-> L76: - **Pair it with your coding agent:** Copy `skills/zerokit/` into `~/.claude/skills/`, `~/.gemini/config/skills/`, 
+> L76: |**`ZeroKitTestKit` & `ZeroKitCLI`**|Headless GPU/AX verification & `shadcn`-style CLI|`TestHarness`, executable `C
 
 ## 星数曲线
 
 ```mermaid
 xychart-beta
-    title "OskarGroth/ZeroKit 星数(近 7 点)"
-    x-axis ["2026-12-21", "2026-12-22", "2026-12-23", "2026-12-24", "2026-12-25", "2026-12-26", "2026-12-27"]
-    y-axis "stars" 77 --> 314
-    line [96, 194, 211, 223, 270, 290, 295]
+    title "OskarGroth/ZeroKit 星数(近 8 点)"
+    x-axis ["2026-12-21", "2026-12-22", "2026-12-23", "2026-12-24", "2026-12-25", "2026-12-26", "2026-12-27", "2026-12-28"]
+    y-axis "stars" 74 --> 347
+    line [96, 194, 211, 223, 270, 290, 295, 325]
 ```
 
-2026-12-21 96 → 2026-12-27 295（+199）
+2026-12-21 96 → 2026-12-28 325（+229）
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-27 · 置信度 mid · 依据 README sha `6f2e3383c185` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-28 · 置信度 high · 依据 README sha `6841f9beed57` · [字段定义](../../DATASET.md)*

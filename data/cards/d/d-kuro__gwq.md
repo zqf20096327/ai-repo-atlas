@@ -2,9 +2,9 @@
 
 ⭐ 486 · Go · Apache-2.0 · 推送 2026-12-27 · [GitHub](https://github.com/d-kuro/gwq) · 个人维护
 
-**面向并行 AI 编码工作流的 Git worktree 管理 CLI**
+**Git worktree 命令行管理工具，面向并行开发与 AI 编码工作流**
 
-用 Go 编写的 CLI 工具，管理同一仓库的多个 Git worktree：通过模糊选择器创建、切换、删除 worktree，提供全局 worktree 管理、状态仪表盘、tmux 会话集成、shell 补全与集成。支持按仓库配置文件复制与环境初始化命令，目录按 URL 层级组织避免命名冲突。README 将多 worktree 并行运行多个 AI 编码 agent 列为主要使用场景之一；需 Git 2.5+，PowerShell 不支持 shell 集成。
+Go 编写的 CLI 工具，用于创建、切换、删除 Git worktree，通过内置模糊搜索器选择分支与 worktree。功能包括全局 worktree 管理、状态仪表盘、tmux 会话集成、shell 补全与配置文件（全局/本地合并）。README 将多 worktree 隔离目录作为并行运行多个 AI 编码代理的工作流场景：每个代理在独立目录工作以避免合并冲突。支持 macOS/Linux 的 Homebrew 安装与 go install、源码构建。
 
 ## 筛选速览
 
@@ -20,39 +20,40 @@
 
 ## 能力要点
 
-- 模糊选择器界面创建/切换/删除 worktree
-- 跨仓库全局 worktree 管理，基于文件系统扫描无需注册表
-- 状态仪表盘与 tmux 持久会话集成
-- 按仓库配置 copy_files 与 setup_commands 自动初始化
+- 内置模糊搜索器选择分支与 worktree
+- 状态仪表盘监视所有 worktree 的 git 状态（支持 watch/JSON/CSV）
+- tmux 会话集成管理长时运行进程
+- 按仓库配置文件复制（copy_files）与 setup_commands 模板命令
 
 ## 适用场景
 
-- 在多个 worktree 中同时运行多个 AI 编码 agent 处理不同任务
-- 同时开发多个功能分支且互不干扰
-- 在开发新功能的同时审查其他分支代码
+- 同时开发多个功能分支
+- 让多个 AI 编码代理在不同 worktree 中并行处理任务
+- 在保留主工作区的同时测试变更
+- 用 tmux 会话在 worktree 中运行长时进程
 
 ## 场景标签
 
- · 领域:开发者工具/版本管理
+ · 领域:开发者工具/版本控制
 
 ## 证据(README 行号)
 
 > L10: - Running parallel AI coding agents on different tasks
 > L16: One of the most powerful applications of `gwq` is enabling parallel AI coding workflows. Instead of having a single
-> L354: For a powerful development workflow, you can integrate `gwq` with ghq (repository manager) and fzf (fuzzy finder).
+> L25: Since each worktree has its own working directory with isolated files, AI agents can work at full speed without mer
 
 ## 星数曲线
 
 ```mermaid
 xychart-beta
     title "d-kuro/gwq 星数(近 7 点)"
-    x-axis ["2026-11-28", "2026-12-05", "2026-12-09", "2026-12-13", "2026-12-18", "2026-12-23", "2026-12-27"]
+    x-axis ["2026-11-29", "2026-12-05", "2026-12-09", "2026-12-13", "2026-12-18", "2026-12-23", "2026-12-28"]
     y-axis "stars" 482 --> 487
     line [483, 484, 485, 486, 485, 486, 486]
 ```
 
-2026-11-28 483 → 2026-12-27 486（+3）
+2026-11-29 483 → 2026-12-28 486（+3）
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-25 · 置信度 mid · 依据 README sha `11dfb12b0e0d` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-28 · 置信度 mid · 依据 README sha `3574aaf2ded2` · [字段定义](../../DATASET.md)*

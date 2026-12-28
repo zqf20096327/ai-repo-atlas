@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "MHKhan50/dialysisflow-agentbench 星数(近 2 点)"
-    x-axis ["2026-12-26", "2026-12-27"]
-    y-axis "stars" 6 --> 8
-    line [7, 7]
+    x-axis ["2026-12-26", "2026-12-28"]
+    y-axis "stars" 6 --> 10
+    line [7, 9]
 ```
 
-2026-12-26 7 → 2026-12-27 7（+0）
+2026-12-26 7 → 2026-12-28 9（+2）
 
 
 ---

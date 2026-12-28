@@ -46,12 +46,12 @@ JAMBOREE 是一个开源 PowerShell 脚本驱动的便携安装器：在无本�
 ```mermaid
 xychart-beta
     title "freeload101/Java-Android-Magisk-Burp-Objection-Root-Emulator-Easy 星数(近 3 点)"
-    x-axis ["2026-11-28", "2026-12-19", "2026-12-27"]
+    x-axis ["2026-11-29", "2026-12-19", "2026-12-28"]
     y-axis "stars" 282 --> 285
     line [283, 284, 284]
 ```
 
-2026-11-28 283 → 2026-12-27 284（+1）
+2026-11-29 283 → 2026-12-28 284（+1）
 
 
 ---

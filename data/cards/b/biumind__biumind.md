@@ -45,13 +45,13 @@ BiuMind 将写文档、跑 Agent、写代码、做笔记收进同一个工作台
 
 ```mermaid
 xychart-beta
-    title "biumind/biumind 星数(近 3 点)"
-    x-axis ["2026-11-28", "2026-11-29", "2026-12-27"]
-    y-axis "stars" 32 --> 35
-    line [33, 34, 34]
+    title "biumind/biumind 星数(近 2 点)"
+    x-axis ["2026-11-29", "2026-12-28"]
+    y-axis "stars" 33 --> 35
+    line [34, 34]
 ```
 
-2026-11-28 33 → 2026-12-27 34（+1）
+2026-11-29 34 → 2026-12-28 34（+0）
 
 
 ---

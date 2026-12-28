@@ -40,6 +40,18 @@
 > L9: A lightweight, light-themed local web client for the pi coding agent. piweb reads session JSONL files directly from 
 > L21: Requires Node.js >= 20.11 and the `pi` CLI installed and available on `PATH`.
 
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "xintrace/piweb 星数(近 2 点)"
+    x-axis ["2026-12-27", "2026-12-28"]
+    y-axis "stars" 2 --> 4
+    line [3, 3]
+```
+
+2026-12-27 3 → 2026-12-28 3（+0）
+
 
 ---
 *卡片 v1 · prompt 1.4 · 生成 2026-12-26 · 置信度 high · 依据 README sha `7de6130864d0` · [字段定义](../../DATASET.md)*

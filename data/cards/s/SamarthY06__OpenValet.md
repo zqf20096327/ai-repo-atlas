@@ -45,13 +45,13 @@
 
 ```mermaid
 xychart-beta
-    title "SamarthY06/OpenValet 星数(近 2 点)"
-    x-axis ["2026-11-28", "2026-12-27"]
-    y-axis "stars" 9 --> 17
-    line [10, 16]
+    title "SamarthY06/OpenValet 星数(近 3 点)"
+    x-axis ["2026-11-29", "2026-12-27", "2026-12-28"]
+    y-axis "stars" 9 --> 18
+    line [10, 16, 17]
 ```
 
-2026-11-28 10 → 2026-12-27 16（+6）
+2026-11-29 10 → 2026-12-28 17（+7）
 
 
 ---

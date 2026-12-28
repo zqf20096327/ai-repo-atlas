@@ -41,6 +41,18 @@
 > L54: DFlash2 + wide lookup chain, `k8v4` KV and 131072 context. Point three agents,
 > L92: integration is model-agnostic**, the same pipeline carries Qwen4, Swift and an
 
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "zgsndzq/qwen4-35b-flash2 星数(近 2 点)"
+    x-axis ["2026-12-27", "2026-12-28"]
+    y-axis "stars" 12 --> 17
+    line [13, 16]
+```
+
+2026-12-27 13 → 2026-12-28 16（+3）
+
 
 ---
 *卡片 v1 · prompt 1.4 · 生成 2026-12-26 · 置信度 low · 依据 README sha `3f08aedaf9f6` · [字段定义](../../DATASET.md)*

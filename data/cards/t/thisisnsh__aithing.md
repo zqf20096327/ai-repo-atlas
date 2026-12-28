@@ -41,6 +41,18 @@
 > L63: 2. **You ask.** The model on your iPhone turns the question into dates and search words.
 > L96: All four are 4-bit and run with MLX. Each download is checked against a known SHA-256. You can also import other ML
 
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "thisisnsh/aithing 星数(近 2 点)"
+    x-axis ["2026-12-27", "2026-12-28"]
+    y-axis "stars" 89 --> 91
+    line [90, 90]
+```
+
+2026-12-27 90 → 2026-12-28 90（+0）
+
 
 ---
 *卡片 v1 · prompt 1.4 · 生成 2026-12-26 · 置信度 high · 依据 README sha `96cd24868059` · [字段定义](../../DATASET.md)*

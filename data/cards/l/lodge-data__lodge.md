@@ -42,6 +42,18 @@
 > L93: The built-in chat and agents need a model. Open **Admin -> AI** and add an API key from OpenAI, Google AI Studio, O
 > L139: |**Permission-Aware Agents & MCP**|Native MCP server and agent runtime that inherit the caller's exact roles, reco
 
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "lodge-data/lodge 星数(近 2 点)"
+    x-axis ["2026-12-27", "2026-12-28"]
+    y-axis "stars" 6 --> 17
+    line [7, 16]
+```
+
+2026-12-27 7 → 2026-12-28 16（+9）
+
 
 ---
 *卡片 v1 · prompt 1.4 · 生成 2026-12-26 · 置信度 high · 依据 README sha `b82301cba6ed` · [字段定义](../../DATASET.md)*

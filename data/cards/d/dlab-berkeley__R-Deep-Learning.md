@@ -45,12 +45,12 @@ UC Berkeley D-Lab 出品的六小时 R 深度学习教学材料库：以 TensorF
 ```mermaid
 xychart-beta
     title "dlab-berkeley/R-Deep-Learning 星数(近 2 点)"
-    x-axis ["2026-11-28", "2026-12-27"]
+    x-axis ["2026-11-29", "2026-12-28"]
     y-axis "stars" 124 --> 126
     line [125, 125]
 ```
 
-2026-11-28 125 → 2026-12-27 125（+0）
+2026-11-29 125 → 2026-12-28 125（+0）
 
 
 ---

@@ -1,10 +1,10 @@
 # ikhsan3adi/gemini-web2api
 
-⭐ 94 · Go · MIT · 推送 2026-12-27 · [GitHub](https://github.com/ikhsan3adi/gemini-web2api) · 个人维护 · 中文 README
+⭐ 94 · Go · MIT · 推送 2026-12-27 · [GitHub](https://github.com/ikhsan3adi/gemini-web2api) · 个人维护
 
 **把 Gemini 网页版转成 OpenAI/Anthropic 兼容 API 的 Go 代理**
 
-以 Go 编写的代理服务，将 Google Gemini 网页接口封装为 OpenAI、Anthropic Messages 及 Google 原生三套 API 端点，支持 SSE 流式、工具调用、图像上传、多账号池（故障转移/冷却）与内置管理 Web UI。认证基于浏览器导入的 Cookie，支持 TLS 指纹模拟以绕过 WAF。提供单个静态二进制、Go 安装、源码构建与 Docker 四种运行方式，带后台守护与状态管理命令。
+Go 编写的代理服务，将 Gemini 网页接口包装为三类 API：OpenAI 兼容（chat/completions、responses）、Anthropic Messages（含 SSE 流式）与 Google 原生 v1beta 端点。提供多账号池（每账号独立 cookie/代理、冷却故障转移）、/admin 管理 UI 与 REST 管理接口、有状态会话（上下文压缩与滚动）、图像/音频/文件输入、TLS 模拟，工具调用通过提示词模拟实现。以单一静态二进制分发，支持后台运行与 Docker。
 
 ## 筛选速览
 
@@ -20,17 +20,16 @@
 
 ## 能力要点
 
-- 提供 OpenAI、Anthropic Messages 与 Google 原生三套兼容 API 端点
-- 多账号池管理：独立代理、自动故障转移与冷却，内置 /admin 管理界面
-- 工具调用与图像输入（Scotty Resumable Upload 协议、内置图片压缩）
-- 单静态二进制、零运行时依赖，支持后台守护运行
+- 同时暴露 OpenAI、Anthropic Messages、Google 原生三套兼容端点
+- 多账号池：每账号独立 cookie/代理，冷却故障转移，带 /admin UI 与 REST 管理接口
+- 有状态会话延续 Gemini 网页线程，含上下文压缩与滚动
+- 单静态二进制、无数据库，支持后台运行与 Docker 部署
 
 ## 适用场景
 
-- 让支持 OpenAI API 的客户端（Cherry Studio/ChatBox）接入 Gemini 网页账号
-- 配置 Claude Code 使用 Anthropic Messages 端点
-- 以 Codex CLI/Gemini CLI 通过本地代理调用模型
-- 集中管理多个 Gemini 账号并自动轮换
+- 用 Claude Code、Codex CLI、Gemini CLI 等编码代理接入 Gemini 网页账号
+- 让 Cherry Studio、ChatBox 等任意 OpenAI 兼容客户端使用本地代理端点
+- 管理多个 Gemini 账号 cookie 并在账号间自动故障转移
 
 ## 场景标签
 
@@ -38,23 +37,22 @@
 
 ## 证据(README 行号)
 
-> L7: High-performance Go proxy converting Google Gemini's web interface into OpenAI-compatible and Anthropic Messages API
-> L14: - **OpenAI Compatible**: Drop-in replacement for `/v1/chat/completions`, `/v1/models`, and `/v1/responses` (Codex C
-> L15: - **Anthropic Compatible**: `/v1/messages` and `/v1/messages/count_tokens` with SSE streaming for Claude Code 🔥.
-> L17: - **Multi-Account Pool & Easy Management**: Manage multiple Gemini accounts with per-account proxies, automatic fai
+> L7: Go proxy that turns the Gemini web interface into OpenAI-compatible, Anthropic Messages and Google native APIs. Sing
+> L13: - OpenAI-compatible `/v1/chat/completions`, `/v1/models` and `/v1/responses` (Codex CLI).
+> L16: - Multi-account pool with per-account cookies, proxies and `auth_user`, failover with cooldown, a `/admin` web UI, 
 
 ## 星数曲线
 
 ```mermaid
 xychart-beta
-    title "ikhsan3adi/gemini-web2api 星数(近 17 点)"
-    x-axis ["2026-11-28", "2026-11-29", "2026-11-30", "2026-12-04", "2026-12-07", "2026-12-10", "2026-12-12", "2026-12-13", "2026-12-18", "2026-12-19", "2026-12-20", "2026-12-21", "2026-12-22", "2026-12-23", "2026-12-24", "2026-12-25", "2026-12-27"]
-    y-axis "stars" 65 --> 93
-    line [67, 68, 67, 68, 70, 71, 72, 74, 73, 75, 76, 79, 82, 86, 89, 91, 91]
+    title "ikhsan3adi/gemini-web2api 星数(近 16 点)"
+    x-axis ["2026-11-29", "2026-11-30", "2026-12-04", "2026-12-07", "2026-12-10", "2026-12-12", "2026-12-13", "2026-12-18", "2026-12-19", "2026-12-20", "2026-12-21", "2026-12-22", "2026-12-23", "2026-12-24", "2026-12-25", "2026-12-28"]
+    y-axis "stars" 65 --> 96
+    line [68, 67, 68, 70, 71, 72, 74, 73, 75, 76, 79, 82, 86, 89, 91, 94]
 ```
 
-2026-11-28 67 → 2026-12-27 91（+24）
+2026-11-29 68 → 2026-12-28 94（+26）
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-25 · 置信度 high · 依据 README sha `adc511dffa8c` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-28 · 置信度 high · 依据 README sha `c7f02e7ead82` · [字段定义](../../DATASET.md)*

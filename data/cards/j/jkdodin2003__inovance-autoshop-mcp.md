@@ -41,6 +41,18 @@
 > L16: - **22 MCP Tools + 3 MCP Resources + 3 MCP Prompts** so any external AI agent can discover live CPU instructions, a
 > L56: 3. **Inovance AutoShop V4.10+** installed locally (verified on **AutoShop V4.12.0.3**).
 
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "jkdodin2003/inovance-autoshop-mcp 星数(近 2 点)"
+    x-axis ["2026-12-27", "2026-12-28"]
+    y-axis "stars" 69 --> 72
+    line [70, 71]
+```
+
+2026-12-27 70 → 2026-12-28 71（+1）
+
 
 ---
 *卡片 v1 · prompt 1.4 · 生成 2026-12-26 · 置信度 high · 依据 README sha `8de12b827fcf` · [字段定义](../../DATASET.md)*

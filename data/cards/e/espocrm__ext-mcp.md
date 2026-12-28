@@ -45,12 +45,12 @@ EspoCRM 官方扩展包：安装后使 EspoCRM 实例作为 MCP server 运行，
 ```mermaid
 xychart-beta
     title "espocrm/ext-mcp 星数(近 2 点)"
-    x-axis ["2026-11-28", "2026-12-27"]
+    x-axis ["2026-11-29", "2026-12-28"]
     y-axis "stars" 13 --> 15
     line [14, 14]
 ```
 
-2026-11-28 14 → 2026-12-27 14（+0）
+2026-11-29 14 → 2026-12-28 14（+0）
 
 
 ---

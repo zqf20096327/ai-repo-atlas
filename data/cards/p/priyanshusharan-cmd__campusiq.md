@@ -48,12 +48,12 @@ Expo/React Native 构建的大学生伴侣应用，整合课表、考勤与 SGPA
 ```mermaid
 xychart-beta
     title "priyanshusharan-cmd/campusiq 星数(近 2 点)"
-    x-axis ["2026-11-28", "2026-12-27"]
+    x-axis ["2026-11-29", "2026-12-28"]
     y-axis "stars" 45 --> 47
     line [46, 46]
 ```
 
-2026-11-28 46 → 2026-12-27 46（+0）
+2026-11-29 46 → 2026-12-28 46（+0）
 
 
 ---

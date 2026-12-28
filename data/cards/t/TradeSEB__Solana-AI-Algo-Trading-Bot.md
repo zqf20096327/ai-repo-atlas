@@ -40,13 +40,13 @@
 
 ```mermaid
 xychart-beta
-    title "TradeSEB/Solana-AI-Algo-Trading-Bot 星数(近 4 点)"
-    x-axis ["2026-12-24", "2026-12-25", "2026-12-26", "2026-12-27"]
-    y-axis "stars" 3 --> 11
-    line [4, 6, 8, 10]
+    title "TradeSEB/Solana-AI-Algo-Trading-Bot 星数(近 5 点)"
+    x-axis ["2026-12-24", "2026-12-25", "2026-12-26", "2026-12-27", "2026-12-28"]
+    y-axis "stars" 3 --> 13
+    line [4, 6, 8, 10, 12]
 ```
 
-2026-12-24 4 → 2026-12-27 10（+6）
+2026-12-24 4 → 2026-12-28 12（+8）
 
 
 ---

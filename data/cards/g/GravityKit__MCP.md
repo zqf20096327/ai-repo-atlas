@@ -46,12 +46,12 @@ GravityKit 发布的 Model Context Protocol 服务器，将 Gravity Forms 的 RE
 ```mermaid
 xychart-beta
     title "GravityKit/MCP 星数(近 2 点)"
-    x-axis ["2026-11-28", "2026-12-27"]
+    x-axis ["2026-11-29", "2026-12-28"]
     y-axis "stars" 24 --> 26
     line [25, 25]
 ```
 
-2026-11-28 25 → 2026-12-27 25（+0）
+2026-11-29 25 → 2026-12-28 25（+0）
 
 
 ---

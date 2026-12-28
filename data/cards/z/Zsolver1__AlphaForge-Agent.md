@@ -41,6 +41,18 @@
 > L3: **面向 A 股的自进化量化因子挖掘、个股可解释打分与可控多路主动荐股 Agent 框架**
 > L19: `AlphaForge-Agent` 将**离线正交因子自进化**、**在线个股真实打分**与**搜推级多路可控荐股**融为一体，带来四大生产级优势：
 
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "Zsolver1/AlphaForge-Agent 星数(近 2 点)"
+    x-axis ["2026-12-27", "2026-12-28"]
+    y-axis "stars" 3 --> 14
+    line [4, 13]
+```
+
+2026-12-27 4 → 2026-12-28 13（+9）
+
 
 ---
 *卡片 v1 · prompt 1.4 · 生成 2026-12-26 · 置信度 high · 依据 README sha `dca04c50faba` · [字段定义](../../DATASET.md)*

@@ -45,13 +45,13 @@
 
 ```mermaid
 xychart-beta
-    title "dcefferty/OpenGEO 星数(近 2 点)"
-    x-axis ["2026-12-26", "2026-12-27"]
-    y-axis "stars" 55 --> 70
-    line [56, 69]
+    title "dcefferty/OpenGEO 星数(近 3 点)"
+    x-axis ["2026-12-26", "2026-12-27", "2026-12-28"]
+    y-axis "stars" 52 --> 101
+    line [56, 69, 97]
 ```
 
-2026-12-26 56 → 2026-12-27 69（+13）
+2026-12-26 56 → 2026-12-28 97（+41）
 
 
 ---

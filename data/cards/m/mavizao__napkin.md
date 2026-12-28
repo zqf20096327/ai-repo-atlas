@@ -45,13 +45,13 @@ NAPKIN 是针对 AMD Ryzen AI Max+ 395（gfx1151 GPU + XDNA 2 NPU，128 GB 共�
 
 ```mermaid
 xychart-beta
-    title "mavizao/napkin 星数(近 2 点)"
-    x-axis ["2026-12-26", "2026-12-27"]
+    title "mavizao/napkin 星数(近 3 点)"
+    x-axis ["2026-12-26", "2026-12-27", "2026-12-28"]
     y-axis "stars" 15 --> 19
-    line [16, 18]
+    line [16, 18, 18]
 ```
 
-2026-12-26 16 → 2026-12-27 18（+2）
+2026-12-26 16 → 2026-12-28 18（+2）
 
 
 ---

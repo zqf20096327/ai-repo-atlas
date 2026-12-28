@@ -42,6 +42,18 @@
 > L36: Here, **"zero-sweep"** means running a fixed `(loss, paired training projector)` recipe without tuning loss weights
 > L97: - **AI-agent native & multi-family reviewed:** Load **`SKILL.md`** in any coding or research agent for progressive 
 
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "langotime/stable-ssl-losses 星数(近 2 点)"
+    x-axis ["2026-12-27", "2026-12-28"]
+    y-axis "stars" 3 --> 5
+    line [4, 4]
+```
+
+2026-12-27 4 → 2026-12-28 4（+0）
+
 
 ---
 *卡片 v1 · prompt 1.4 · 生成 2026-12-26 · 置信度 mid · 依据 README sha `a8016cbd86c1` · [字段定义](../../DATASET.md)*

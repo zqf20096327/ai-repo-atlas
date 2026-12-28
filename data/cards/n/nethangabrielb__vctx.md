@@ -41,6 +41,18 @@
 > L5: VCTX archives older turns locally without an extra model call. Retrieve the original output with `read_ref`. Availab
 > L61: In `auto` mode, local providers (`llama.cpp`, `ollama`, `vllm`, `sglang`, `lmstudio`, `basalt`, `localhost`, `127.0
 
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "nethangabrielb/vctx 星数(近 2 点)"
+    x-axis ["2026-12-27", "2026-12-28"]
+    y-axis "stars" 36 --> 40
+    line [37, 39]
+```
+
+2026-12-27 37 → 2026-12-28 39（+2）
+
 
 ---
 *卡片 v1 · prompt 1.4 · 生成 2026-12-26 · 置信度 high · 依据 README sha `1b1fe9995ed3` · [字段定义](../../DATASET.md)*

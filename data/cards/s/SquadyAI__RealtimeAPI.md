@@ -46,12 +46,12 @@ Rust 实现的开源实时语音 AI 平台，WebSocket 传输 Opus 音频，支�
 ```mermaid
 xychart-beta
     title "SquadyAI/RealtimeAPI 星数(近 2 点)"
-    x-axis ["2026-11-28", "2026-12-27"]
+    x-axis ["2026-11-29", "2026-12-28"]
     y-axis "stars" 13 --> 15
     line [14, 14]
 ```
 
-2026-11-28 14 → 2026-12-27 14（+0）
+2026-11-29 14 → 2026-12-28 14（+0）
 
 
 ---

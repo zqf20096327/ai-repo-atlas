@@ -45,13 +45,13 @@
 
 ```mermaid
 xychart-beta
-    title "zhenhanchen1-cyber/minimax-h3-nvidia-uncensored 星数(近 6 点)"
-    x-axis ["2026-11-28", "2026-11-29", "2026-12-05", "2026-12-06", "2026-12-10", "2026-12-27"]
-    y-axis "stars" 22 --> 28
-    line [23, 24, 25, 26, 27, 27]
+    title "zhenhanchen1-cyber/minimax-h3-nvidia-uncensored 星数(近 5 点)"
+    x-axis ["2026-11-29", "2026-12-05", "2026-12-06", "2026-12-10", "2026-12-28"]
+    y-axis "stars" 23 --> 28
+    line [24, 25, 26, 27, 27]
 ```
 
-2026-11-28 23 → 2026-12-27 27（+4）
+2026-11-29 24 → 2026-12-28 27（+3）
 
 
 ---

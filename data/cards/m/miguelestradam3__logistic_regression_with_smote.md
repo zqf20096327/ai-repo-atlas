@@ -44,13 +44,13 @@
 
 ```mermaid
 xychart-beta
-    title "miguelestradam3/logistic_regression_with_smote 星数(近 3 点)"
-    x-axis ["2026-11-28", "2026-11-29", "2026-12-27"]
-    y-axis "stars" 45 --> 48
-    line [46, 47, 47]
+    title "miguelestradam3/logistic_regression_with_smote 星数(近 2 点)"
+    x-axis ["2026-11-29", "2026-12-28"]
+    y-axis "stars" 46 --> 48
+    line [47, 47]
 ```
 
-2026-11-28 46 → 2026-12-27 47（+1）
+2026-11-29 47 → 2026-12-28 47（+0）
 
 
 ---

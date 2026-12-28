@@ -2,9 +2,9 @@
 
 ⭐ 461 · Go · Apache-2.0 · 推送 2026-12-27 · [GitHub](https://github.com/guregodevo/memdoor) · [官网](https://memdoor.ai) · 个人维护
 
-**单二进制开源编码 agent，可接本地或云端模型跑工作流**
+**单 Go 二进制的开源编码 agent，支持本地与云端模型**
 
-Go 编写的编码 agent 与工作流运行器：agent 可读取文件、编辑代码并运行检查；可重复任务通过 YAML 工作流编排，支持并行步骤、检查通过判定、审批门与失败断点续跑。通过 /connect 接入 OpenRouter、Anthropic、OpenAI 等提供商或本地运行时（memdoorllm、Ollama、llama.cpp、LM Studio、vLLM），无 key 模式可用本地开放权重模型。带 TUI 窗口、ACP 编辑器集成、GitHub Actions 内置工作流与 headless 脚本调用。Apache 2.0 许可。
+Memdoor 是一个编码 agent 与工作流运行器：agent 可读取文件、编辑代码并运行检查；可重复任务由 YAML 工作流编排，含并行步骤、检查通过才算完成、带 diff 的审批门与失败续跑。决策模型按校准概率过滤读取以降低 token 消耗。通过 ACP 接入 Zed、JetBrains、VS Code，支持终端 TUI、手机远程链接、MCP 服务器、GitHub Actions 内置工作流（pr-review、pr-triage 等）。本地可用 memdoorllm/Ollama/llama.cpp/LM Studio/vLLM，无 key；云端走 OpenRouter 或各厂商 key。Apache 2.0。
 
 ## 筛选速览
 
@@ -20,40 +20,39 @@ Go 编写的编码 agent 与工作流运行器：agent 可读取文件、编辑�
 
 ## 能力要点
 
-- 单 Go 二进制发行，提供 curl 安装脚本与 GitHub release 二进制
-- YAML 工作流编排：并行步骤、检查通过判定、审批门、失败续跑
-- /connect 支持多家云提供商与本地运行时（memdoorllm/Ollama/llama.cpp/LM Studio/vLLM），本地模式无 key
-- 提供 ACP 协议编辑器集成（Zed/JetBrains 原生，VS Code 经扩展）
+- YAML 工作流：并行步骤、审批门、失败从失败步骤续跑
+- 决策模型过滤读取，配对运行显示输入 token 下降 74%
+- 本地运行时 memdoorllm（MLX/CUDA），或连接 Ollama/llama.cpp/LM Studio/vLLM
+- 经 Agent Client Protocol 被 Zed 与 JetBrains 原生托管
 
 ## 适用场景
 
-- 在终端让 agent 读文件、改代码并跑测试
-- 用 YAML 工作流做每晚自动处理 issue 并开 PR
-- 在无 key 的机器上用本地开放权重模型运行编码 agent
-- 在 GitHub Actions 中对 PR 做审查、补测试与失败分析
+- 在终端用本地开源权重模型完成代码修改与测试
+- 用 cron 每晚自动处理一个 open issue 并开 PR
+- 在 GitHub Actions 里对 PR 做分诊与审查
+- 通过 SSH 网关在远程机器上运行编码任务
 
 ## 场景标签
 
-`编码 Agent` `工作流自动化` · 领域:效率与自动化
+`编码 Agent` `工作流自动化` `代码审查` · 领域:效率与自动化
 
 ## 证据(README 行号)
 
 > L24: Memdoor is a coding agent and workflow runner. Give the agent a task to read
-> L86: |`/connect`|Add a provider: OpenRouter, Anthropic, OpenAI, Gemini, DeepSeek, Baseten, Groq, xAI, any OpenAI-compati
-> L178: Local: `memdoor connect local` installs memdoorllm,
+> L85: |`/connect`|Add a provider: OpenRouter, Anthropic, OpenAI, Gemini, DeepSeek, Baseten, Groq, xAI, any OpenAI-compati
 
 ## 星数曲线
 
 ```mermaid
 xychart-beta
-    title "guregodevo/memdoor 星数(近 13 点)"
-    x-axis ["2026-11-28", "2026-11-30", "2026-12-02", "2026-12-03", "2026-12-05", "2026-12-06", "2026-12-07", "2026-12-09", "2026-12-10", "2026-12-12", "2026-12-15", "2026-12-23", "2026-12-27"]
+    title "guregodevo/memdoor 星数(近 14 点)"
+    x-axis ["2026-11-29", "2026-11-30", "2026-12-02", "2026-12-03", "2026-12-05", "2026-12-06", "2026-12-07", "2026-12-09", "2026-12-10", "2026-12-12", "2026-12-15", "2026-12-23", "2026-12-27", "2026-12-28"]
     y-axis "stars" 431 --> 463
-    line [433, 435, 441, 447, 449, 450, 452, 453, 459, 460, 459, 460, 461]
+    line [433, 435, 441, 447, 449, 450, 452, 453, 459, 460, 459, 460, 461, 461]
 ```
 
-2026-11-28 433 → 2026-12-27 461（+28）
+2026-11-29 433 → 2026-12-28 461（+28）
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-25 · 置信度 high · 依据 README sha `5aefc6fac875` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-28 · 置信度 high · 依据 README sha `f0e10dc10945` · [字段定义](../../DATASET.md)*

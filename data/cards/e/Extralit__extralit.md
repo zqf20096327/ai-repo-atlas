@@ -44,13 +44,13 @@
 
 ```mermaid
 xychart-beta
-    title "Extralit/extralit 星数(近 3 点)"
-    x-axis ["2026-11-28", "2026-11-29", "2026-12-27"]
-    y-axis "stars" 48 --> 51
-    line [49, 50, 50]
+    title "Extralit/extralit 星数(近 2 点)"
+    x-axis ["2026-11-29", "2026-12-28"]
+    y-axis "stars" 49 --> 51
+    line [50, 50]
 ```
 
-2026-11-28 49 → 2026-12-27 50（+1）
+2026-11-29 50 → 2026-12-28 50（+0）
 
 
 ---

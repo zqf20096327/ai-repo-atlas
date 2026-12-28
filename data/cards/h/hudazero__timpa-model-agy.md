@@ -46,12 +46,12 @@ Antigravity 的插件，将用户自选提供商的模型替换 Google 默认模
 ```mermaid
 xychart-beta
     title "hudazero/timpa-model-agy 星数(近 2 点)"
-    x-axis ["2026-12-26", "2026-12-27"]
+    x-axis ["2026-12-26", "2026-12-28"]
     y-axis "stars" 2 --> 4
     line [3, 3]
 ```
 
-2026-12-26 3 → 2026-12-27 3（+0）
+2026-12-26 3 → 2026-12-28 3（+0）
 
 
 ---

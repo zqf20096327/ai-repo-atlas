@@ -2,9 +2,9 @@
 
 ⭐ 515 · Python · NOASSERTION · 推送 2026-12-27 · [GitHub](https://github.com/yyexee/nautilus-trader) · [官网](https://yyexee.github.io/nautilus-trader/) · 个人维护
 
-**给交易开发者的事件驱动回测/实盘交易引擎**
+**面向量化开发者的事件驱动回测与实盘交易引擎**
 
-Rust 内核加 Python 策略 API 的事件驱动交易引擎，回测与实盘共用同一架构，提供订单管理、风险检查与交易所适配器，支持确定性回放以保持研究到实盘的一致性。README 给出 git clone 源码获取方式与 backtest CLI 命令，可自托管运行，另有免费 beta 渠道通过 Telegram 提供。主题标签含 ai，但 README 内容未描述 AI 功能。
+以 Rust 消息总线为核心、提供 Python 绑定的事件驱动交易引擎，将历史回测与实盘算法订单执行统一在同一量化框架内；同一策略代码可运行于确定性逐笔模拟与实时经纪会话，支持多资产订单簿建模、交易前组合风控，以及覆盖股票、衍生品、外汇与数字资产交易所的模块化适配器。从源码克隆运行，支持 TOML 配置发起回测，可自托管，MIT 许可，另有 Telegram 免费测试渠道。
 
 ## 筛选速览
 
@@ -16,20 +16,20 @@ Rust 内核加 Python 策略 API 的事件驱动交易引擎，回测与实盘�
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |
 | 安装摩擦 | `low` | 无编译、无系统依赖或容器化 |
-| 成熟度 | — | 结构信号不足 |
+| 成熟度 | `idea` | |
 
 ## 能力要点
 
-- Rust 内核 + Python 策略 API
-- 回测与实盘共用事件驱动架构
-- 订单管理、风险检查与交易所适配器
-- 确定性回放与研究到实盘一致性
+- Rust 消息总线核心 + Python 绑定
+- 回测与实盘共用同一策略代码
+- 多资产订单簿建模与交易前组合风控
+- 股票/衍生品/外汇/数字资产模块化适配器
 
 ## 适用场景
 
-- 用 Python 编写策略做事件驱动回测
-- 从研究环境迁移到实盘交易执行
-- 本地自托管运行交易引擎
+- 对量化策略做确定性逐笔回测
+- 将同一策略接入实时经纪会话执行
+- 多资产（股票/外汇/加密）算法交易系统搭建
 
 ## 场景标签
 
@@ -37,22 +37,21 @@ Rust 内核加 Python 策略 API 的事件驱动交易引擎，回测与实盘�
 
 ## 证据(README 行号)
 
-> L7: **Production-grade Rust-native event-driven trading engine**
-> L20: - Rust core with a Python strategy API
-> L30: python -m nautilus_trader backtest --config config.toml
+> L18: With a compiled Rust message-bus core underneath ergonomic Python bindings, nautilus-trader unifies historical back
+> L25: python -m nautilus_trader backtest --config config.toml
 
 ## 星数曲线
 
 ```mermaid
 xychart-beta
-    title "yyexee/nautilus-trader 星数(近 2 点)"
-    x-axis ["2026-12-26", "2026-12-27"]
+    title "yyexee/nautilus-trader 星数(近 3 点)"
+    x-axis ["2026-12-26", "2026-12-27", "2026-12-28"]
     y-axis "stars" 514 --> 519
-    line [518, 515]
+    line [518, 515, 515]
 ```
 
-2026-12-26 518 → 2026-12-27 515（-3）
+2026-12-26 518 → 2026-12-28 515（-3）
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-26 · 置信度 mid · 依据 README sha `bb9455c813a7` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-28 · 置信度 mid · 依据 README sha `87853b9ec810` · [字段定义](../../DATASET.md)*

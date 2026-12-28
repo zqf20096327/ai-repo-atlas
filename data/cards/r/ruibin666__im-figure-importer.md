@@ -41,6 +41,18 @@
 > L11: 面向 **Blender 5.3+** 的原生扩展：直接从本地原始 IM ZIP 导入 **Genesis 8 / 8.1（男女）** 与 **Genesis 9** 角色，支持实时 Morph 塑形、DUF 预设与头身独立混合、
 > L25: - **内置 MCP 与 AI Agent 一键接入**：在插件偏好设置中一键接入 Codex、Claude Desktop、Claude Code 或 Cursor，自动发现本机端口、直接使用 Blender 自带 Python
 
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "ruibin666/im-figure-importer 星数(近 2 点)"
+    x-axis ["2026-12-27", "2026-12-28"]
+    y-axis "stars" 2 --> 4
+    line [3, 3]
+```
+
+2026-12-27 3 → 2026-12-28 3（+0）
+
 
 ---
 *卡片 v1 · prompt 1.4 · 生成 2026-12-26 · 置信度 high · 依据 README sha `089d26ab556b` · [字段定义](../../DATASET.md)*

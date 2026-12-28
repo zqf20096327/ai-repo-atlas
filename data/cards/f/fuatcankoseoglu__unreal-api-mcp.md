@@ -41,6 +41,18 @@ MCP 服务器，为 AI agent 提供虚幻引擎 C++ API 文档的本地 SQLite �
 > L14: Works with Claude Code, Cursor, Windsurf, or any MCP-compatible AI tool. No Unreal Engine installation required. Ch
 > L56: 3. **Serve.** All tool calls query the version-specific SQLite database. Exact lookups return in <1ms, searches in 
 
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "fuatcankoseoglu/unreal-api-mcp 星数(近 2 点)"
+    x-axis ["2026-12-27", "2026-12-28"]
+    y-axis "stars" 103 --> 105
+    line [104, 104]
+```
+
+2026-12-27 104 → 2026-12-28 104（+0）
+
 
 ---
 *卡片 v1 · prompt 1.4 · 生成 2026-12-26 · 置信度 high · 依据 README sha `089648fd307a` · [字段定义](../../DATASET.md)*

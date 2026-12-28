@@ -40,6 +40,18 @@ MCP 服务器，向 AI 代理提供 Unity API 文档查询：按关键词检索�
 > L12: **MCP server that gives AI agents accurate Unity API documentation. Prevents hallucinated signatures, wrong namespa
 > L14: Supports **Unity 6** (one database per minor stream), **Unity 2023**, and **Unity 2022 LTS**. Works with Claude Cod
 
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "fuatcankoseoglu/unity-api-mcp 星数(近 2 点)"
+    x-axis ["2026-12-27", "2026-12-28"]
+    y-axis "stars" 63 --> 66
+    line [65, 64]
+```
+
+2026-12-27 65 → 2026-12-28 64（-1）
+
 
 ---
 *卡片 v1 · prompt 1.4 · 生成 2026-12-26 · 置信度 high · 依据 README sha `e52d57df0dcb` · [字段定义](../../DATASET.md)*

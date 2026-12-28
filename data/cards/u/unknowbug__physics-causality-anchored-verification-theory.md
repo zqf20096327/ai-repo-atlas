@@ -45,12 +45,12 @@ PCAVT（唯物实践论）仓库以 Markdown 文档形式发布一套形式化�
 ```mermaid
 xychart-beta
     title "unknowbug/physics-causality-anchored-verification-theory 星数(近 3 点)"
-    x-axis ["2026-11-28", "2026-12-18", "2026-12-27"]
+    x-axis ["2026-11-29", "2026-12-18", "2026-12-28"]
     y-axis "stars" 14 --> 17
     line [15, 16, 16]
 ```
 
-2026-11-28 15 → 2026-12-27 16（+1）
+2026-11-29 15 → 2026-12-28 16（+1）
 
 
 ---

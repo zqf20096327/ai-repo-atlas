@@ -42,6 +42,18 @@
 > L218: - Agents and models: harnesses, profiles and model providers
 > L236: |`@agentrypoint/models`|`packages/adapters/model`|Clients for OpenAI-compatible model providers and for Claude.|
 
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "VisionAIx/agentrypoint 星数(近 2 点)"
+    x-axis ["2026-12-27", "2026-12-28"]
+    y-axis "stars" 11 --> 17
+    line [12, 16]
+```
+
+2026-12-27 12 → 2026-12-28 16（+4）
+
 
 ---
 *卡片 v1 · prompt 1.4 · 生成 2026-12-26 · 置信度 high · 依据 README sha `ac3ba6632645` · [字段定义](../../DATASET.md)*

@@ -2,9 +2,9 @@
 
 ⭐ 618 · Elixir · Apache-2.0 · 推送 2026-12-27 · [GitHub](https://github.com/agentjido/req_llm) · [官网](https://jido.run/ecosystem/req_llm) · 组织维护
 
-**Elixir 开发者的统一 LLM 调用库：标准化多提供商请求与响应**
+**给 Elixir 开发者统一调用多家 LLM API 的库**
 
-基于 Req 与 Finch 的 Elixir 包，用于调用 LLM API，在多家提供商之间统一请求与响应格式。提供受 Vercel AI SDK 启发的高层函数（generate_text/stream_text/generate_object 等），支持文本、嵌入、图像生成、语音、转录、rerank、OCR 与视频等操作。集成路径分两类：带专用模块的提供商，以及经共享目录网关走 OpenAI 兼容协议的提供商；模型元数据来自 LLMDB。通过 mix.exs 依赖或 Igniter 安装。
+基于 Req 与 Finch 构建的 Elixir 包，统一各提供商的 LLM API 请求与响应格式。内置模型元数据目录（来自 LLMDB），支持文本生成、流式、嵌入、图像、语音、转写、重排、OCR 等操作；提供商接入分专属模块与共享目录网关两条路径。安装走 Hex 依赖（mix.exs 添加 {:req_llm, "~> 1.29"}），两个提供商的可选认证依赖需自行添加；README 记录了 1.9.0–1.28.0 的 TLS 证书验证安全公告并要求升级至 1.29.0。
 
 ## 筛选速览
 
@@ -20,17 +20,16 @@
 
 ## 能力要点
 
-- 统一高层 API：generate_text/3、stream_text/3、generate_object/4 等
-- 支持 40+ 托管提供商及 Ollama/LM Studio/vLLM 本地运行时
-- 覆盖文本、嵌入、图像、语音、转录、rerank、OCR、视频操作
-- 模型元数据（成本、上下文长度、模态、弃用信息）由 LLMDB 提供
+- 统一接口覆盖 40+ 托管 API 提供商与 Ollama/LM Studio/vLLM 本地运行时
+- 支持 text/embedding/image/speech/transcription/rerank/OCR 等多种操作类型
+- 专用提供商模块与共享 OpenAI 兼容目录网关两条接入路径
+- 结构化输出生成（generate_object/4、Output 描述符）与模型路由 behaviour
 
 ## 适用场景
 
-- 在 Elixir 应用中以同一接口接入多家 LLM 提供商
-- 对接本地 Ollama/vLLM 服务进行文本生成
-- 生成结构化 JSON 输出与多模态内容
-- 按应用自定义规则实现模型路由
+- 在 Elixir 应用中用统一 API 调用多家 LLM 提供商
+- 通过 Ollama/vLLM 等本地运行时调用自托管模型
+- 为应用实现自定义模型路由策略
 
 ## 场景标签
 
@@ -40,20 +39,20 @@
 
 > L13: A Req- and Finch-backed package to call LLM APIs that standardizes requests and responses across providers.
 > L17: LLM APIs are inconsistent. ReqLLM provides a unified, idiomatic Elixir interface with standardized requests and res
-> L21: - **High-level API** – Vercel AI SDK-inspired functions (`generate_text/3`, `stream_text/3`, `generate_object/4` an
+> L257: - **Provider-agnostic model registry**
 
 ## 星数曲线
 
 ```mermaid
 xychart-beta
     title "agentjido/req_llm 星数(近 8 点)"
-    x-axis ["2026-11-28", "2026-11-30", "2026-12-12", "2026-12-18", "2026-12-20", "2026-12-24", "2026-12-25", "2026-12-27"]
-    y-axis "stars" 610 --> 618
-    line [611, 613, 614, 615, 614, 616, 617, 617]
+    x-axis ["2026-11-29", "2026-11-30", "2026-12-12", "2026-12-18", "2026-12-20", "2026-12-24", "2026-12-25", "2026-12-28"]
+    y-axis "stars" 610 --> 619
+    line [611, 613, 614, 615, 614, 616, 617, 618]
 ```
 
-2026-11-28 611 → 2026-12-27 617（+6）
+2026-11-29 611 → 2026-12-28 618（+7）
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-26 · 置信度 high · 依据 README sha `2c8c772cbbfe` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-28 · 置信度 high · 依据 README sha `c59cf527cfb6` · [字段定义](../../DATASET.md)*

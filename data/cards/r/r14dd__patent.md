@@ -2,9 +2,9 @@
 
 ⭐ 572 · Rust · Apache-2.0 · 推送 2026-12-26 · [GitHub](https://github.com/r14dd/patent) · [官网](https://crates.io/crates/patent) · 个人维护
 
-**开发者查重工具：检索代码点子是否已有现成实现**
+**面向开发者的代码创意查重 CLI：检查开发工具是否已被实现**
 
-输入一段英文描述的开发工具点子，命令行同时检索 19 个来源（crates.io、npm、PyPI、Homebrew、Packagist、Hex 等包注册表，加 GitHub 与 Hacker News），用 fastembed 本地生成嵌入并按余弦相似度排序，再由 LLM 将结果归纳为 Open/Crowded/Saturated 三级结论，结论以相似度数据为下限。支持 TUI 交互、JSON/Markdown 输出、退出码供 CI 门禁，并提供可复用的 library crate。结论仅覆盖已检索来源，不能证明点子不存在先例。
+一个 Rust 编写的命令行/TUI 工具，输入一段自然语言描述的开发工具想法，并发检索 crates.io、npm、PyPI、Homebrew、GitHub、Hacker News 等 19 个来源，用 fastembed 在本地嵌入并以余弦相似度排序，最后由 LLM 将结果归纳为 Open/Crowded/Saturated 三级结论，且结论被相似度数据下限约束。支持 --fast 跳过 LLM、--json/--markdown 输出、退出码供 CI 使用，另可作为库 crate 复用。默认本地 Ollama 生成结论，或经 OpenAI 兼容接口调用远端模型。需 glibc 2.38+。
 
 ## 筛选速览
 
@@ -20,16 +20,16 @@
 
 ## 能力要点
 
-- 一次查询扇出到 19 个来源（包注册表+GitHub+Hacker News）
-- fastembed 本地嵌入 + 余弦相似度语义排序
-- LLM 三级结论 floored 于相似度数据；--fast 可跳过 LLM 纯本地运行
-- 退出码映射结论（0/1/2）可直接接入脚本与 CI
+- 一次查询并发检索 19 个来源，本地语义嵌入排序（fastembed + 余弦相似度）
+- LLM 结论被相似度数据下限约束，明确声明只能证明存在、不能证明不存在
+- 退出码映射三级结论，可用于脚本与 CI 门控
+- 提供 find-existing 技能供编码 agent 先检索再动手
 
 ## 适用场景
 
-- 动手开发新 CLI 工具前检查是否已有同类实现
-- 让 coding agent 在生成代码前先搜索最接近的现成工具
-- 在 CI 脚本里用退出码自动判断查重结果
+- 动手开发前检查类似的开发工具是否已存在
+- 在 CI 或脚本中按退出码判断某个工具赛道拥挤程度
+- 让编码 agent 在生成代码前先运行查重检索
 
 ## 场景标签
 
@@ -45,14 +45,14 @@
 
 ```mermaid
 xychart-beta
-    title "r14dd/patent 星数(近 7 点)"
-    x-axis ["2026-11-28", "2026-11-29", "2026-12-05", "2026-12-10", "2026-12-15", "2026-12-18", "2026-12-27"]
-    y-axis "stars" 568 --> 573
-    line [569, 570, 571, 570, 571, 572, 572]
+    title "r14dd/patent 星数(近 6 点)"
+    x-axis ["2026-11-29", "2026-12-05", "2026-12-10", "2026-12-15", "2026-12-18", "2026-12-28"]
+    y-axis "stars" 569 --> 573
+    line [570, 571, 570, 571, 572, 572]
 ```
 
-2026-11-28 569 → 2026-12-27 572（+3）
+2026-11-29 570 → 2026-12-28 572（+2）
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-26 · 置信度 mid · 依据 README sha `fe5953091cbb` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-28 · 置信度 mid · 依据 README sha `9987a47c797f` · [字段定义](../../DATASET.md)*

@@ -45,13 +45,13 @@ ComfyUI 插件，通过 kuai.host API 服务接入 Sora2 与 Veo 视频生成、
 
 ```mermaid
 xychart-beta
-    title "aigem/ComfyUI_KuAi_Power 星数(近 3 点)"
-    x-axis ["2026-11-28", "2026-11-29", "2026-12-27"]
-    y-axis "stars" 60 --> 63
-    line [61, 62, 62]
+    title "aigem/ComfyUI_KuAi_Power 星数(近 2 点)"
+    x-axis ["2026-11-29", "2026-12-28"]
+    y-axis "stars" 61 --> 63
+    line [62, 62]
 ```
 
-2026-11-28 61 → 2026-12-27 62（+1）
+2026-11-29 62 → 2026-12-28 62（+0）
 
 
 ---

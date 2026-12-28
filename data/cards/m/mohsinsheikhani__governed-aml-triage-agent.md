@@ -41,6 +41,18 @@
 > L5: The agent recommends; it does not decide. Closing an alert waits for a second person to approve it.
 > L8: OpenFGA for access checks, LiteLLM as the model gateway with Presidio PII masking, Postgres with pgvector for policy
 
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "mohsinsheikhani/governed-aml-triage-agent 星数(近 2 点)"
+    x-axis ["2026-12-27", "2026-12-28"]
+    y-axis "stars" 2 --> 4
+    line [3, 3]
+```
+
+2026-12-27 3 → 2026-12-28 3（+0）
+
 
 ---
 *卡片 v1 · prompt 1.4 · 生成 2026-12-26 · 置信度 high · 依据 README sha `365c9feeacd7` · [字段定义](../../DATASET.md)*

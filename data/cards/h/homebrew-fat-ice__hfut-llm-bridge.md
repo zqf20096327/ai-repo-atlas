@@ -41,6 +41,18 @@
 > L60: 桥接器启动后，所有支持 OpenAI 接口的工具统一填写：
 > L14: webvpn本质是给浏览器看静态网页使用的，而**AI harness**需要长连接，流式，真正难点在于抹平两者协议冲突。
 
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "homebrew-fat-ice/hfut-llm-bridge 星数(近 2 点)"
+    x-axis ["2026-12-27", "2026-12-28"]
+    y-axis "stars" 3 --> 6
+    line [4, 5]
+```
+
+2026-12-27 4 → 2026-12-28 5（+1）
+
 
 ---
 *卡片 v1 · prompt 1.4 · 生成 2026-12-26 · 置信度 high · 依据 README sha `a2592381d5cc` · [字段定义](../../DATASET.md)*

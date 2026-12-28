@@ -40,6 +40,18 @@
 > L2: 没有海外信用卡，想自己开通 ChatGPT Plus / Pro 又怕代充封号？这篇纯干货教程从注册 CoreGold、充 USDT、选美区卡 BIN 到 OpenAI 结账页每一栏怎么填，手把手带你一次绑卡成功。
 > L19: ### 三、手把手 5 步开通 CoreGold 并订阅 ChatGPT
 
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "KenjiIra5580/coregold-chatgpt-plus-pro-step-by-step-card-opening-tutorial 星数(近 2 点)"
+    x-axis ["2026-12-27", "2026-12-28"]
+    y-axis "stars" 3 --> 5
+    line [4, 4]
+```
+
+2026-12-27 4 → 2026-12-28 4（+0）
+
 
 ---
 *卡片 v1 · prompt 1.4 · 生成 2026-12-26 · 置信度 high · 依据 README sha `760c290e9c3a` · [字段定义](../../DATASET.md)*

@@ -43,12 +43,12 @@ tsml-eval 提供面向时间序列机器学习算法的基准测试与评测工�
 ```mermaid
 xychart-beta
     title "time-series-machine-learning/tsml-eval 星数(近 2 点)"
-    x-axis ["2026-11-26", "2026-12-27"]
+    x-axis ["2026-11-27", "2026-12-28"]
     y-axis "stars" 61 --> 63
     line [62, 62]
 ```
 
-2026-11-26 62 → 2026-12-27 62（+0）
+2026-11-27 62 → 2026-12-28 62（+0）
 
 
 ---

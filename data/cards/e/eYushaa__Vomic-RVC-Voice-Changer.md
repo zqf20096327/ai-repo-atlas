@@ -41,6 +41,18 @@
 > L11: **Speak live with any RVC voice: load a model, talk, and your voice comes out as the new one about 40 ms later (RTX
 > L19:  🎭 AI voices Load any RVC v1 or v2 model and speak with it live. On an RTX 3060 the sound is only about 40 ms behin
 
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "eYushaa/Vomic-RVC-Voice-Changer 星数(近 2 点)"
+    x-axis ["2026-12-27", "2026-12-28"]
+    y-axis "stars" 2 --> 6
+    line [3, 5]
+```
+
+2026-12-27 3 → 2026-12-28 5（+2）
+
 
 ---
 *卡片 v1 · prompt 1.4 · 生成 2026-12-26 · 置信度 high · 依据 README sha `678355dd761b` · [字段定义](../../DATASET.md)*

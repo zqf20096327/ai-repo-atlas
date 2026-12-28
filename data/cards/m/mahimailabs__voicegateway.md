@@ -45,13 +45,13 @@
 
 ```mermaid
 xychart-beta
-    title "mahimailabs/voicegateway 星数(近 4 点)"
-    x-axis ["2026-11-28", "2026-11-29", "2026-12-09", "2026-12-27"]
-    y-axis "stars" 58 --> 62
-    line [59, 60, 61, 61]
+    title "mahimailabs/voicegateway 星数(近 3 点)"
+    x-axis ["2026-11-29", "2026-12-09", "2026-12-28"]
+    y-axis "stars" 59 --> 62
+    line [60, 61, 61]
 ```
 
-2026-11-28 59 → 2026-12-27 61（+2）
+2026-11-29 60 → 2026-12-28 61（+1）
 
 
 ---

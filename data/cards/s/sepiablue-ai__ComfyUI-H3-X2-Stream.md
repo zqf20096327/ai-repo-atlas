@@ -45,13 +45,13 @@
 
 ```mermaid
 xychart-beta
-    title "sepiablue-ai/ComfyUI-H3-X2-Stream 星数(近 3 点)"
-    x-axis ["2026-11-28", "2026-11-29", "2026-12-27"]
-    y-axis "stars" 37 --> 40
-    line [38, 39, 39]
+    title "sepiablue-ai/ComfyUI-H3-X2-Stream 星数(近 2 点)"
+    x-axis ["2026-11-29", "2026-12-28"]
+    y-axis "stars" 38 --> 40
+    line [39, 39]
 ```
 
-2026-11-28 38 → 2026-12-27 39（+1）
+2026-11-29 39 → 2026-12-28 39（+0）
 
 
 ---

@@ -1,10 +1,10 @@
 # serhatandic/kuvo
 
-⭐ 78 · Rust · NOASSERTION · 推送 2026-12-27 · [GitHub](https://github.com/serhatandic/kuvo) · [官网](https://www.kuvo.run) · 组织维护
+⭐ 78 · Rust · NOASSERTION · 推送 2026-12-27 · [GitHub](https://github.com/serhatandic/kuvo) · [官网](https://www.kuvo.run) · 个人维护
 
-**把多台电脑上的编码 agent 和 bot 汇总到一个桌面应用**
+**多机统一的编码 agent 桌面管理应用**
 
-Kuvo 是一个跨 Mac/Windows/Linux 的桌面应用：在用户自己的电脑或服务器上运行 Claude Code、Codex、Grok Build、Antigravity、OpenCode 等编码 agent，并以单一界面统一管理。机制包括：每台机器后台各跑一个 Kuvo 进程、通过端到端加密中继互联、以专职 bot（定时唤醒、记忆）分发任务、群聊协作、统一工作队列、凭据 Vault 与技能/机器人市场。当前 0.8 处于 beta；许可为 PolyForm 非商用 1.0.0，商用需另行书面授权，且不接受外部 PR。
+一款 Rust 编写的桌面应用（gpui），把多台 Mac/Windows/Linux 机器上运行的编码 agent 汇聚到同一界面：每台机器后台各自运行 Kuvo，执行本机已装的 agent 并保存会话。以 bot 为单位分配任务，支持群聊协作、统一工作队列、定时自唤醒、变更审查、终端与浏览器侧栏，凭据经 Vault 托管且对 bot 不可见。机器间经官方 relay 端到端加密通信。当前为 0.8 beta，不接受外部代码贡献。
 
 ## 筛选速览
 
@@ -20,16 +20,16 @@ Kuvo 是一个跨 Mac/Windows/Linux 的桌面应用：在用户自己的电脑�
 
 ## 能力要点
 
-- 跨多台机器统一管理编码 agent 与 bot，通过端到端加密中继互联
-- 群聊中多个 bot/会话协作，Bot 具备定时唤醒与记忆
-- Vault 凭据管理：bot 可使用密码/SSH 密钥而不可见其内容
-- 以 Rust 编写，提供 skills、kuvo-import.json、kuvo-wake 等扩展接口
+- 跨 Mac/Windows/Linux 多机管理 agent，一个应用统一查看
+- bot 分工与群聊机制，附统一工作队列与定时唤醒
+- Vault 凭据托管，bot 可用凭据但不接触明文
+- 开源四类扩展点：SKILL.md 技能、导入文件、kuvo-code:// 链接、kuvo-wake 命令
 
 ## 适用场景
 
-- 在多台个人电脑和服务器上统一调度编码 agent
-- 让专职 bot 轮值守护构建或处理支持邮件
-- 与团队共享一组技能和现成 bot
+- 在个人多台电脑和服务器上统一运行编码 agent
+- 让多个 bot 分担构建维护、支持邮件等固定任务
+- 管理各 agent 订阅计划的用量余量
 
 ## 场景标签
 
@@ -39,19 +39,20 @@ Kuvo 是一个跨 Mac/Windows/Linux 的桌面应用：在用户自己的电脑�
 
 > L5:  Kuvo runs coding agents and bots on every computer you own, and brings them together in one desktop app.
 > L22: - **The agents you already use.** Claude Code, Codex, Grok Build, Antigravity and OpenCode, as their makers built t
+> L51: Every computer runs its own Kuvo in the background. It runs the agents installed there, keeps their conversations, 
 
 ## 星数曲线
 
 ```mermaid
 xychart-beta
     title "serhatandic/kuvo 星数(近 2 点)"
-    x-axis ["2026-11-28", "2026-12-27"]
-    y-axis "stars" 76 --> 78
-    line [77, 77]
+    x-axis ["2026-11-29", "2026-12-28"]
+    y-axis "stars" 76 --> 79
+    line [77, 78]
 ```
 
-2026-11-28 77 → 2026-12-27 77（+0）
+2026-11-29 77 → 2026-12-28 78（+1）
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-27 · 置信度 high · 依据 README sha `e0d3b377eb8f` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-28 · 置信度 high · 依据 README sha `36a6d6f8f07d` · [字段定义](../../DATASET.md)*

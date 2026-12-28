@@ -40,6 +40,18 @@
 > L9: ### Datasets
 > L41: ### 2024
 
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "0xNslabs/Awesome-AI-Deception 星数(近 2 点)"
+    x-axis ["2026-12-27", "2026-12-28"]
+    y-axis "stars" 9 --> 11
+    line [10, 10]
+```
+
+2026-12-27 10 → 2026-12-28 10（+0）
+
 
 ---
 *卡片 v1 · prompt 1.4 · 生成 2026-12-26 · 置信度 high · 依据 README sha `1e92ea1bb680` · [字段定义](../../DATASET.md)*

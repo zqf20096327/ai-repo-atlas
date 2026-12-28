@@ -41,6 +41,18 @@
 > L28: 本仓库砍掉了所有容易暴雷的裸奔协议，只打磨一套经过多年生产环境验证的黄金架构：**`V2Ray v5 (VMess AEAD) + WebSocket + Nginx TLS 1.2/1.3 真证书 + 纯 IP 握手硬件级拦截 
 > L148: v2ray-ctl chat      # 启动内置中文 AI 排障工程师，用大白话提问即可自动查日志并执行修复
 
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "dohwanyeo/V2Ray 星数(近 2 点)"
+    x-axis ["2026-12-27", "2026-12-28"]
+    y-axis "stars" 2 --> 4
+    line [3, 3]
+```
+
+2026-12-27 3 → 2026-12-28 3（+0）
+
 
 ---
 *卡片 v1 · prompt 1.4 · 生成 2026-12-26 · 置信度 mid · 依据 README sha `db7663857d81` · [字段定义](../../DATASET.md)*

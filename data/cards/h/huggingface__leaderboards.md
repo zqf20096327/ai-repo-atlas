@@ -43,12 +43,12 @@ huggingface 组织下的 leaderboards 仓库，README 仅包含文档构建说�
 ```mermaid
 xychart-beta
     title "huggingface/leaderboards 星数(近 2 点)"
-    x-axis ["2026-11-28", "2026-12-27"]
+    x-axis ["2026-11-29", "2026-12-28"]
     y-axis "stars" 25 --> 27
     line [26, 26]
 ```
 
-2026-11-28 26 → 2026-12-27 26（+0）
+2026-11-29 26 → 2026-12-28 26（+0）
 
 
 ---

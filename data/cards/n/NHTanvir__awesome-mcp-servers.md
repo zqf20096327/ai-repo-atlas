@@ -41,6 +41,18 @@
 > L5: A Model Context Protocol (MCP) server gives an AI assistant tools, such as a database, a browser or your calendar. T
 > L16: **85 servers**, 55 of them in the official MCP registry. Last checked on 2026-12-23.
 
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "NHTanvir/awesome-mcp-servers 星数(近 2 点)"
+    x-axis ["2026-12-27", "2026-12-28"]
+    y-axis "stars" 2 --> 5
+    line [3, 4]
+```
+
+2026-12-27 3 → 2026-12-28 4（+1）
+
 
 ---
 *卡片 v1 · prompt 1.4 · 生成 2026-12-26 · 置信度 mid · 依据 README sha `ed2e90013784` · [字段定义](../../DATASET.md)*

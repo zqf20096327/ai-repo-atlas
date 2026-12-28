@@ -2,9 +2,9 @@
 
 ⭐ 69 · Rust · NOASSERTION · 推送 2026-12-27 · [GitHub](https://github.com/getsigit/sigit) · [官网](https://sigitcode.com/) · 组织维护
 
-**在本地设备运行推理的模块化编程 Agent**
+**在本机运行推理的模块化编码 agent**
 
-siGit Code 是一个运行于用户机器上的编程 Agent，默认通过 Onde Inference 端侧推理 SDK 在本地执行模型推理，也可选择使用 siGit Code Cloud。无需 API key 即可启动，兼容任何支持 Agent Client Protocol 的编辑器。提供编辑器接入（sigit --acp）、终端全屏聊天界面（sigit）与脚本/CI 无头模式（sigit run，输出 JSONL 事件与退出码）三种使用方式。核心为 Apache-2.0 开源，Cloud 与 Factory 为托管付费侧。
+siGit Code 是一个运行在用户机器上的编码 agent，默认通过 Onde Inference 端侧推理 SDK 在本机执行推理，也可选择使用 siGit Code Cloud。启动无需 API key，支持任何实现 Agent Client Protocol 的编辑器接入（sigit --acp），也可在终端以全屏聊天 UI 运行，或在脚本/CI 中以 headless 模式输出 JSONL 事件与退出码。核心 agent 以 Apache-2.0 发布，Cloud 与 siGit Factory 为付费托管侧。
 
 ## 筛选速览
 
@@ -20,16 +20,16 @@ siGit Code 是一个运行于用户机器上的编程 Agent，默认通过 Onde 
 
 ## 能力要点
 
-- 默认端侧推理，无需 API key 即可启动
-- 兼容任何支持 Agent Client Protocol 的编辑器（Zed/Xcode/VS Code/JetBrains 有设置指南）
-- 支持终端聊天 UI、编辑器 ACP 接入、脚本/CI 无头 JSONL 模式
-- 通过 cargo/brew/npm 等多渠道分发，含桌面与移动应用
+- 默认端侧推理，启动无需 API key
+- 兼容 Agent Client Protocol 的编辑器（Zed、VS Code、JetBrains 等）
+- terminal 聊天 UI 与 headless JSONL 模式
+- 多渠道分发：cargo/brew/npm/PyPI/NuGet/winget/Scoop/deb/rpm 及桌面与移动应用
 
 ## 适用场景
 
-- 在本地设备上运行编程 Agent 而不依赖云端 API key
-- 在 Zed、VS Code 或 JetBrains 等 ACP 编辑器中接入 Agent
-- 在 CI 脚本中以无头模式执行提示并读取 JSONL 结果
+- 在本地代码库中运行编码 agent 而不依赖 API key
+- 在 Zed/VS Code/JetBrains 等编辑器中接入 ACP agent
+- 在 CI 脚本中非交互式运行 agent 并解析 JSONL 事件
 
 ## 场景标签
 
@@ -37,21 +37,22 @@ siGit Code 是一个运行于用户机器上的编程 Agent，默认通过 Onde 
 
 ## 证据(README 行号)
 
-> L6:  A modular on-device inference coding agent. Core component of siGit Factory.
 > L23: siGit Code runs on your machine and works in any codebase. Inference runs on-device by default through the Onde Inf
+> L64: - **In your editor.** Any ACP client starts `sigit --acp`. See ACP support.
+> L65: - **In the terminal.** Run `sigit` for a full-screen chat UI. See terminal mode.
 
 ## 星数曲线
 
 ```mermaid
 xychart-beta
     title "getsigit/sigit 星数(近 6 点)"
-    x-axis ["2026-11-28", "2026-12-02", "2026-12-09", "2026-12-10", "2026-12-23", "2026-12-27"]
+    x-axis ["2026-11-29", "2026-12-02", "2026-12-09", "2026-12-10", "2026-12-23", "2026-12-28"]
     y-axis "stars" 63 --> 70
     line [65, 64, 67, 68, 69, 69]
 ```
 
-2026-11-28 65 → 2026-12-27 69（+4）
+2026-11-29 65 → 2026-12-28 69（+4）
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-17 · 置信度 high · 依据 README sha `412a435c8e98` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-28 · 置信度 high · 依据 README sha `9aa51b4653a0` · [字段定义](../../DATASET.md)*

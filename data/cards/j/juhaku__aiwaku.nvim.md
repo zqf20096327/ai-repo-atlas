@@ -46,12 +46,12 @@ Neovim 插件，将 copilot、claude、opencode、aider 等任意命令行 AI �
 ```mermaid
 xychart-beta
     title "juhaku/aiwaku.nvim 星数(近 2 点)"
-    x-axis ["2026-11-28", "2026-12-27"]
+    x-axis ["2026-11-29", "2026-12-28"]
     y-axis "stars" 10 --> 12
     line [11, 11]
 ```
 
-2026-11-28 11 → 2026-12-27 11（+0）
+2026-11-29 11 → 2026-12-28 11（+0）
 
 
 ---

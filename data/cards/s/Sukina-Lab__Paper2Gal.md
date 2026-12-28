@@ -41,6 +41,18 @@
 > L18: - **剧本生成**：利用 LLM 将论文内容转化为 Galgame 风格的对话剧本
 > L61: > 支持所有 OpenAI 兼容的 API 服务（如 DeepSeek、智谱、本地 Ollama 等）
 
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "Sukina-Lab/Paper2Gal 星数(近 2 点)"
+    x-axis ["2026-12-27", "2026-12-28"]
+    y-axis "stars" 9 --> 11
+    line [10, 10]
+```
+
+2026-12-27 10 → 2026-12-28 10（+0）
+
 
 ---
 *卡片 v1 · prompt 1.4 · 生成 2026-12-26 · 置信度 high · 依据 README sha `e88127e47b04` · [字段定义](../../DATASET.md)*

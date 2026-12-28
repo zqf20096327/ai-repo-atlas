@@ -41,6 +41,18 @@ Tara 是一个免费的 Android 开源语音助手：听取用户一句自然语
 > L5:  Tara is a free, open-source voice assistant for Android that uses your apps for you.
 > L145: - **She has two small models of her own for thinking.** One finds the wishes in a sentence, whatever the wording. 
 
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "akhileshchandaluri/Tara 星数(近 2 点)"
+    x-axis ["2026-12-27", "2026-12-28"]
+    y-axis "stars" 3 --> 7
+    line [4, 6]
+```
+
+2026-12-27 4 → 2026-12-28 6（+2）
+
 
 ---
 *卡片 v1 · prompt 1.4 · 生成 2026-12-26 · 置信度 high · 依据 README sha `fb8ceee1766e` · [字段定义](../../DATASET.md)*

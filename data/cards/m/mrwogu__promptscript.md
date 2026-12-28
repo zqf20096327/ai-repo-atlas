@@ -2,9 +2,9 @@
 
 ⭐ 328 · TypeScript · MIT · 推送 2026-12-27 · [GitHub](https://github.com/mrwogu/promptscript) · [官网](https://getpromptscript.dev/) · 个人维护
 
-**为团队统一管理各 AI 编码助手规则文件的编译器**
+**为团队统一编写并编译各 AI 编码工具的规则文件**
 
-开源的 AI 编码代理规则编译器：用户用 .prs 源文件定义指令、标准、限制、技能、代理、MCP 服务器、hooks 与工作流，经 promptscript.yaml 配置目标后，编译为各工具的原生文件（如 CLAUDE.md、copilot-instructions.md、.cursor/rules 等约 50 个目标）。支持继承与多层组合、远程依赖 lockfile 锁定、CI 校验、模型别名按目标转换、离线 vendor 模式。以 npm CLI、Docker 镜像与浏览器 playground 提供。面向从个人开发者到需向大量仓库统一推送标准的平台团队。
+PromptScript 是一个开源编译器：用 `.prs` 源文件与 `promptscript.yaml` 定义指令、技能、agents、MCP 服务器、hooks 与策略，经继承/导入解析、语言与能力校验后，编译成 Claude Code、GitHub Copilot、Cursor 等 50 个目标工具各自的原生规则文件。提供 `prs` CLI（init/validate/compile/skills/explain），远程依赖以 lockfile 固定，支持企业到项目的分层组合，目标不支持的能力被省略而非近似。
 
 ## 筛选速览
 
@@ -20,17 +20,17 @@
 
 ## 能力要点
 
-- 一次定义，编译为各 AI 工具的原生规则文件（约 50 个目标）
-- @inherit/@use/@extend/@override 的分层组合与确定性合并
-- 远程技能与导入在 promptscript.lock 中按 commit 与完整性数据锁定
-- 模型别名按目标写出对应名称，无法支持时给出警告而非写入无效值
+- 一份源文件编译为 50 个 AI 工具的原生规则文件
+- @inherit/@use/@extend/@override 分层组合与确定性合并
+- 远程技能与依赖以 lockfile 固定，支持离线 vendor 模式
+- 模型别名统一映射到各目标工具的命名格式
 
 ## 适用场景
 
-- 团队同时使用多个 AI 编码工具时避免规则文件副本漂移
-- 平台团队通过继承与 Git 注册表向数百个仓库推送统一标准
-- 在 CI 中校验 agent 规则变更并通过 PR 审查生成差异
-- 离线/气隙环境下构建 agent 技能
+- 团队同时使用多个 AI 编码工具时统一维护规则源
+- 平台团队通过继承向数百个仓库下发编码规范
+- 在 CI 中校验 AI 规则变更并评审生成 diff
+- 以版本化方式复用组织内的 agent skills
 
 ## 场景标签
 
@@ -47,13 +47,13 @@
 ```mermaid
 xychart-beta
     title "mrwogu/promptscript 星数(近 10 点)"
-    x-axis ["2026-11-28", "2026-12-03", "2026-12-05", "2026-12-07", "2026-12-09", "2026-12-12", "2026-12-20", "2026-12-22", "2026-12-26", "2026-12-27"]
-    y-axis "stars" 323 --> 328
-    line [324, 325, 326, 327, 326, 327, 326, 325, 327, 327]
+    x-axis ["2026-11-29", "2026-12-03", "2026-12-05", "2026-12-07", "2026-12-09", "2026-12-12", "2026-12-20", "2026-12-22", "2026-12-26", "2026-12-28"]
+    y-axis "stars" 323 --> 329
+    line [324, 325, 326, 327, 326, 327, 326, 325, 327, 328]
 ```
 
-2026-11-28 324 → 2026-12-27 327（+3）
+2026-11-29 324 → 2026-12-28 328（+4）
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-27 · 置信度 high · 依据 README sha `a29e4fdadfd2` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-28 · 置信度 high · 依据 README sha `65307bedf88e` · [字段定义](../../DATASET.md)*

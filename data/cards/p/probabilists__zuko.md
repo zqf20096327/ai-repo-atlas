@@ -45,12 +45,12 @@ Zuko 是在 PyTorch 中实现归一化流的 Python 包，尽量复用 PyTorch �
 ```mermaid
 xychart-beta
     title "probabilists/zuko 星数(近 2 点)"
-    x-axis ["2026-11-28", "2026-12-27"]
+    x-axis ["2026-11-29", "2026-12-28"]
     y-axis "stars" 472 --> 474
     line [473, 473]
 ```
 
-2026-11-28 473 → 2026-12-27 473（+0）
+2026-11-29 473 → 2026-12-28 473（+0）
 
 
 ---

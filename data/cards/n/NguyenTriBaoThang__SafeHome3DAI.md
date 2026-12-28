@@ -47,12 +47,12 @@ Next.js 15 + Three.js 构建的 Web 应用，将居家跌倒风险管理组织�
 ```mermaid
 xychart-beta
     title "NguyenTriBaoThang/SafeHome3DAI 星数(近 2 点)"
-    x-axis ["2026-11-28", "2026-12-27"]
+    x-axis ["2026-11-29", "2026-12-28"]
     y-axis "stars" 2 --> 4
     line [3, 3]
 ```
 
-2026-11-28 3 → 2026-12-27 3（+0）
+2026-11-29 3 → 2026-12-28 3（+0）
 
 
 ---

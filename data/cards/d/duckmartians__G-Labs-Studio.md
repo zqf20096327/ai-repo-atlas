@@ -1,16 +1,16 @@
 # duckmartians/G-Labs-Studio
 
-⭐ 208 · 推送 2026-12-27 · [GitHub](https://github.com/duckmartians/G-Labs-Studio) · [官网](https://duckspace.net/g-labs-studio/) · 组织维护 · 中文 README
+⭐ 208 · 推送 2026-12-27 · [GitHub](https://github.com/duckmartians/G-Labs-Studio) · [官网](https://duckspace.net/g-labs-studio/) · 个人维护 · 中文 README
 
-**桌面应用：用自有账号在各 AI 平台批量生成图像与视频**
+**桌面端批量生成 AI 图片与视频的账号聚合工具**
 
-面向内容创作者的桌面应用，将 Google Flow（Veo 3.1、Omni Flash、Nano Banana）、Google Vids、Google Pics、GPT Image、Meta Vibes、Meta Muse、Dreamina、Grok 等生成服务聚合到统一界面，通过用户自己的账号进行批量生成。核心机制：粘贴 prompt 列表或导入 txt/Excel 入队、可调并发数、节点式 Workflow 流水线、角色库（@名称 引用）、视频时间线编辑与本地图像放大（Real-ESRGAN 等），并提供 MCP 与 REST API 供外部 agent 调用。需登录并选择 BASIC/PLUS/MAX 套餐，账号同时仅在一台设备运行。
+跨平台桌面应用，整合 Google Flow、Google Vids/Pics、GPT Image、Meta Vibes/Muse、Dreamina、Grok 等生成服务的自有账号，批量出图出视频：支持粘贴 prompt 列表或导入 .txt/Excel、并发队列管理、`@tên` 角色库保持人物一致性、节点式 Workflow 流水线、视频时间线剪辑与本地图片放大（Real-ESRGAN 等）。需登录应用账号并按 BASIC/PLUS/MAX 订阅解锁工具，单账号限一台设备。提供 Windows/macOS 安装包与应用内更新。
 
 ## 筛选速览
 
 | 维度 | 判定 | 备注 |
 |---|---|---|
-| AI 角色 | `ai-native` | 本体是模型或模型工具 |
+| AI 角色 | `ai-enhanced` | 去掉 AI 部分产品仍成立 |
 | 许可风险 | `none` | — |
 | 部署形态 | `desktop` | 安装包/桌面程序 |
 | 模型依赖 | — | README 未给出锁定关系 |
@@ -20,40 +20,39 @@
 
 ## 能力要点
 
-- 聚合多个 AI 生成平台，批量 prompt 队列与可调并发
-- 节点式 Workflow 流水线（prompt→图像→视频→抽帧→下一段）
-- 角色库 @名称 跨页面保持角色一致性
-- MCP 与 REST API、本地图像放大（Real-ESRGAN/UltraSharp 等）
+- 一个应用接入 8 类生成服务，用用户自己的账号批量运行
+- 粘贴 prompt 列表或导入 .txt/Excel，多线程并发与队列管理
+- 角色库以 @名称 引用保持图像/视频人物一致
+- 节点式 Workflow 与 MCP & REST API 自动化接口
 
 ## 适用场景
 
-- 用自有 ChatGPT/Google/Meta 账号批量生成图片和视频
-- 把 prompt 列表跑成队列并控制并发数量
-- 用节点工作流串联生图、生视频、抽帧与拼接
-- 通过 MCP 让 Claude Code 等 agent 调度生成任务
+- 批量给一批 prompt 生成图片或视频并自动排队下载
+- 用角色库保持系列图/视频里人物形象一致
+- 通过 Workflow 节点串联 prompt→图→视频的流水线
 
 ## 场景标签
 
-`工作流自动化` `图像生成` `视频生成` · 领域:效率与自动化
+`图像生成` · 领域:内容生成
 
 ## 证据(README 行号)
 
 > L3:  Một ứng dụng desktop để tạo hàng loạt ảnh &amp; video trên mọi nền tảng AI lớn - Google Flow (Veo 3.1, Omni Flash, 
+> L66: **Đăng nhập để bắt đầu.** Mở ứng dụng, đăng nhập bằng Google và chọn gói. Các gói (**BASIC / PLUS / MAX**) mở khóa 
 > L91: - **Mọi trình tạo lớn, trong một ứng dụng** - Google Flow (ảnh + video), Google Vids, Google Pics, GPT Image, Meta 
-> L205: MCP & REST API
 
 ## 星数曲线
 
 ```mermaid
 xychart-beta
-    title "duckmartians/G-Labs-Studio 星数(近 7 点)"
-    x-axis ["2026-12-06", "2026-12-13", "2026-12-14", "2026-12-16", "2026-12-21", "2026-12-24", "2026-12-27"]
-    y-axis "stars" 8 --> 224
-    line [26, 32, 35, 37, 38, 39, 206]
+    title "duckmartians/G-Labs-Studio 星数(近 8 点)"
+    x-axis ["2026-12-06", "2026-12-13", "2026-12-14", "2026-12-16", "2026-12-21", "2026-12-24", "2026-12-27", "2026-12-28"]
+    y-axis "stars" 8 --> 226
+    line [26, 32, 35, 37, 38, 39, 206, 208]
 ```
 
-2026-12-06 26 → 2026-12-27 206（+180）
+2026-12-06 26 → 2026-12-28 208（+182）
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-27 · 置信度 high · 依据 README sha `ef19bc84136a` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-28 · 置信度 high · 依据 README sha `42e7fa3521f6` · [字段定义](../../DATASET.md)*

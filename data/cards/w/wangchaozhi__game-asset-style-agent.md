@@ -44,13 +44,13 @@
 
 ```mermaid
 xychart-beta
-    title "wangchaozhi/game-asset-style-agent 星数(近 4 点)"
-    x-axis ["2026-11-12", "2026-11-13", "2026-12-18", "2026-12-27"]
-    y-axis "stars" 4 --> 11
-    line [5, 7, 10, 10]
+    title "wangchaozhi/game-asset-style-agent 星数(近 3 点)"
+    x-axis ["2026-11-13", "2026-12-18", "2026-12-28"]
+    y-axis "stars" 6 --> 11
+    line [7, 10, 10]
 ```
 
-2026-11-12 5 → 2026-12-27 10（+5）
+2026-11-13 7 → 2026-12-28 10（+3）
 
 
 ---

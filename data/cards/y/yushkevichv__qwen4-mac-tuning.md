@@ -44,13 +44,13 @@
 
 ```mermaid
 xychart-beta
-    title "yushkevichv/qwen4-mac-tuning 星数(近 2 点)"
-    x-axis ["2026-12-24", "2026-12-27"]
+    title "yushkevichv/qwen4-mac-tuning 星数(近 3 点)"
+    x-axis ["2026-12-24", "2026-12-27", "2026-12-28"]
     y-axis "stars" 6 --> 9
-    line [7, 8]
+    line [7, 8, 8]
 ```
 
-2026-12-24 7 → 2026-12-27 8（+1）
+2026-12-24 7 → 2026-12-28 8（+1）
 
 
 ---

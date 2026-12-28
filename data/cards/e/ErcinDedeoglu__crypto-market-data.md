@@ -44,13 +44,13 @@
 
 ```mermaid
 xychart-beta
-    title "ErcinDedeoglu/crypto-market-data 星数(近 4 点)"
-    x-axis ["2026-11-28", "2026-11-29", "2026-12-06", "2026-12-27"]
-    y-axis "stars" 95 --> 99
-    line [96, 97, 98, 98]
+    title "ErcinDedeoglu/crypto-market-data 星数(近 3 点)"
+    x-axis ["2026-11-29", "2026-12-06", "2026-12-28"]
+    y-axis "stars" 96 --> 99
+    line [97, 98, 98]
 ```
 
-2026-11-28 96 → 2026-12-27 98（+2）
+2026-11-29 97 → 2026-12-28 98（+1）
 
 
 ---

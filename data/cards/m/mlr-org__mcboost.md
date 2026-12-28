@@ -40,6 +40,18 @@ mcboost 是 mlr-org 生态中的 R 包，实现 Multi-Calibration Boosting（Heb
 > L12: **mcboost** implements Multi-Calibration Boosting (Hebert-Johnson et al., 2018; Kim et al., 2019) for the multi-cal
 > L34: Post-processing with `mcboost` needs three components. We start with an initial prediction model (1) and an auditin
 
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "mlr-org/mcboost 星数(近 2 点)"
+    x-axis ["2026-12-27", "2026-12-28"]
+    y-axis "stars" 32 --> 34
+    line [33, 33]
+```
+
+2026-12-27 33 → 2026-12-28 33（+0）
+
 
 ---
 *卡片 v1 · prompt 1.4 · 生成 2026-12-26 · 置信度 high · 依据 README sha `563c4379ca45` · [字段定义](../../DATASET.md)*

@@ -44,12 +44,12 @@
 ```mermaid
 xychart-beta
     title "rsxdalv/bark-speaker-directory 星数(近 2 点)"
-    x-axis ["2026-11-28", "2026-12-27"]
-    y-axis "stars" 48 --> 50
-    line [49, 49]
+    x-axis ["2026-11-29", "2026-12-28"]
+    y-axis "stars" 48 --> 51
+    line [49, 50]
 ```
 
-2026-11-28 49 → 2026-12-27 49（+0）
+2026-11-29 49 → 2026-12-28 50（+1）
 
 
 ---

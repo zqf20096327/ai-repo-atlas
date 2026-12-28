@@ -45,13 +45,13 @@
 
 ```mermaid
 xychart-beta
-    title "sissa-data-science/DADApy 星数(近 2 点)"
-    x-axis ["2026-11-28", "2026-12-27"]
+    title "sissa-data-science/DADApy 星数(近 3 点)"
+    x-axis ["2026-11-29", "2026-12-27", "2026-12-28"]
     y-axis "stars" 155 --> 158
-    line [156, 157]
+    line [156, 157, 157]
 ```
 
-2026-11-28 156 → 2026-12-27 157（+1）
+2026-11-29 156 → 2026-12-28 157（+1）
 
 
 ---

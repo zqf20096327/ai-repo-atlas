@@ -41,6 +41,18 @@
 > L75: .\engine\build.ps1                # Builds CPU V6.3 AVX-512-VNNI + CUDA V6.3 sm_89 + V5 Physical Emulator into .\bi
 > L86: ### 3. Run Million-Token Inference
 
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "SachekDenis/SpinorMind 星数(近 2 点)"
+    x-axis ["2026-12-27", "2026-12-28"]
+    y-axis "stars" 37 --> 44
+    line [38, 43]
+```
+
+2026-12-27 38 → 2026-12-28 43（+5）
+
 
 ---
 *卡片 v1 · prompt 1.4 · 生成 2026-12-26 · 置信度 mid · 依据 README sha `076d708f926b` · [字段定义](../../DATASET.md)*

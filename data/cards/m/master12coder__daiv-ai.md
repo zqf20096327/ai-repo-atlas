@@ -42,6 +42,18 @@
 > L29: - **LLM Interpretation** — Ollama (free/local), Groq (free), Claude, OpenAI
 > L75: ├── engine/src/daivai_engine/     # Package 1: Pure computation (zero AI)
 
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "master12coder/daiv-ai 星数(近 2 点)"
+    x-axis ["2026-12-27", "2026-12-28"]
+    y-axis "stars" 9 --> 11
+    line [10, 10]
+```
+
+2026-12-27 10 → 2026-12-28 10（+0）
+
 
 ---
 *卡片 v1 · prompt 1.4 · 生成 2026-12-27 · 置信度 high · 依据 README sha `95114ef06648` · [字段定义](../../DATASET.md)*

@@ -45,13 +45,13 @@
 
 ```mermaid
 xychart-beta
-    title "hukukca-cloud/baran-dogan-makaleler 星数(近 5 点)"
-    x-axis ["2026-11-28", "2026-11-29", "2026-12-22", "2026-12-23", "2026-12-27"]
-    y-axis "stars" 24 --> 30
-    line [25, 26, 28, 29, 29]
+    title "hukukca-cloud/baran-dogan-makaleler 星数(近 4 点)"
+    x-axis ["2026-11-29", "2026-12-22", "2026-12-23", "2026-12-28"]
+    y-axis "stars" 25 --> 30
+    line [26, 28, 29, 29]
 ```
 
-2026-11-28 25 → 2026-12-27 29（+4）
+2026-11-29 26 → 2026-12-28 29（+3）
 
 
 ---

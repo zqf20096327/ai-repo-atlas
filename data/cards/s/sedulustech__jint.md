@@ -45,13 +45,13 @@ jint 用 Tree-sitter 构建代码状态，将用户自定义规则交由模型�
 
 ```mermaid
 xychart-beta
-    title "sedulustech/jint 星数(近 2 点)"
-    x-axis ["2026-11-28", "2026-12-27"]
+    title "sedulustech/jint 星数(近 3 点)"
+    x-axis ["2026-11-29", "2026-12-27", "2026-12-28"]
     y-axis "stars" 23 --> 26
-    line [24, 25]
+    line [24, 25, 25]
 ```
 
-2026-11-28 24 → 2026-12-27 25（+1）
+2026-11-29 24 → 2026-12-28 25（+1）
 
 
 ---

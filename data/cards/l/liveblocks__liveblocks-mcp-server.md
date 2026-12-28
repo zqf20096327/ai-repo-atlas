@@ -46,12 +46,12 @@ Liveblocks 官方的 MCP server，使 AI 客户端能够调用 Liveblocks REST A
 ```mermaid
 xychart-beta
     title "liveblocks/liveblocks-mcp-server 星数(近 2 点)"
-    x-axis ["2026-11-28", "2026-12-27"]
+    x-axis ["2026-11-29", "2026-12-28"]
     y-axis "stars" 19 --> 21
     line [20, 20]
 ```
 
-2026-11-28 20 → 2026-12-27 20（+0）
+2026-11-29 20 → 2026-12-28 20（+0）
 
 
 ---

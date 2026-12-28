@@ -41,6 +41,18 @@
 > L7:  and after every task it remembers, scores itself and improves.
 > L43:  You ask Seraphim, it hands the work to an agent, then a judge scores it, a librarian remembers, and a builder impr
 
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "CorneliusTantius/seraphim 星数(近 2 点)"
+    x-axis ["2026-12-27", "2026-12-28"]
+    y-axis "stars" 4 --> 6
+    line [5, 5]
+```
+
+2026-12-27 5 → 2026-12-28 5（+0）
+
 
 ---
 *卡片 v1 · prompt 1.4 · 生成 2026-12-26 · 置信度 high · 依据 README sha `647da3efd95e` · [字段定义](../../DATASET.md)*

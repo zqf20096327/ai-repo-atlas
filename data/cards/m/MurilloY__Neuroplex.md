@@ -42,6 +42,18 @@ Neuroplex 将任意代码库解析为独立的知识图谱仓库（brain repo）
 > L38: Neuroplex gives your AI a **persistent, structured memory of your project**: a separate *brain repository* that map
 > L110: |**Serves it over MCP**|`ask`, `overview`, `search`, `explain`, `impact`, `path`, `neighbors`, `flow`, `source` an
 
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "MurilloY/Neuroplex 星数(近 2 点)"
+    x-axis ["2026-12-27", "2026-12-28"]
+    y-axis "stars" 2 --> 8
+    line [3, 7]
+```
+
+2026-12-27 3 → 2026-12-28 7（+4）
+
 
 ---
 *卡片 v1 · prompt 1.4 · 生成 2026-12-26 · 置信度 mid · 依据 README sha `33dc9a80772f` · [字段定义](../../DATASET.md)*

@@ -43,13 +43,13 @@
 
 ```mermaid
 xychart-beta
-    title "laxmimerit/Fine-Tuning-LLM-with-HuggingFace 星数(近 6 点)"
-    x-axis ["2026-11-28", "2026-11-29", "2026-12-06", "2026-12-09", "2026-12-20", "2026-12-27"]
-    y-axis "stars" 67 --> 74
-    line [68, 69, 70, 71, 73, 73]
+    title "laxmimerit/Fine-Tuning-LLM-with-HuggingFace 星数(近 5 点)"
+    x-axis ["2026-11-29", "2026-12-06", "2026-12-09", "2026-12-20", "2026-12-28"]
+    y-axis "stars" 68 --> 74
+    line [69, 70, 71, 73, 73]
 ```
 
-2026-11-28 68 → 2026-12-27 73（+5）
+2026-11-29 69 → 2026-12-28 73（+4）
 
 
 ---

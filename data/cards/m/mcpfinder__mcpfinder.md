@@ -45,12 +45,12 @@ MCPfinder 是一层面向 agent 的 MCP 服务器发现层，聚合 Official MCP
 ```mermaid
 xychart-beta
     title "mcpfinder/mcpfinder 星数(近 3 点)"
-    x-axis ["2026-11-28", "2026-12-14", "2026-12-27"]
+    x-axis ["2026-11-29", "2026-12-14", "2026-12-28"]
     y-axis "stars" 15 --> 18
     line [16, 17, 17]
 ```
 
-2026-11-28 16 → 2026-12-27 17（+1）
+2026-11-29 16 → 2026-12-28 17（+1）
 
 
 ---

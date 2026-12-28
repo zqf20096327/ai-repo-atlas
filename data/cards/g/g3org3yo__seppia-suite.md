@@ -41,6 +41,18 @@
 > L25: **TL;DR** — point the official seppia engine at a browser: start/stop it, pick a GPU preset,
 > L31: - 🚀 **Launcher** — start / stop / restart the engine from the dashboard, or zero-window via `.vbs`
 
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "g3org3yo/seppia-suite 星数(近 2 点)"
+    x-axis ["2026-12-27", "2026-12-28"]
+    y-axis "stars" 2 --> 4
+    line [3, 3]
+```
+
+2026-12-27 3 → 2026-12-28 3（+0）
+
 
 ---
 *卡片 v1 · prompt 1.4 · 生成 2026-12-26 · 置信度 mid · 依据 README sha `d1f6292b7721` · [字段定义](../../DATASET.md)*

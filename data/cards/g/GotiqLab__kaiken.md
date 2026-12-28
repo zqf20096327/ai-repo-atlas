@@ -42,6 +42,18 @@ Kaiken 是开源自主安全测试代理框架，面向渗透测试与漏洞赏�
 > L11: For pentesters, bug bounty hunters and AppSec engineers who drive an AI agent and want findings they can trust. It 
 > L47: - **54 MCP tools** for your agent: scoped requests, crawling, API maps, code-decided checks, retests and reports.
 
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "GotiqLab/kaiken 星数(近 2 点)"
+    x-axis ["2026-12-27", "2026-12-28"]
+    y-axis "stars" 8 --> 11
+    line [9, 10]
+```
+
+2026-12-27 9 → 2026-12-28 10（+1）
+
 
 ---
 *卡片 v1 · prompt 1.4 · 生成 2026-12-26 · 置信度 high · 依据 README sha `4fa4bb6d5d34` · [字段定义](../../DATASET.md)*

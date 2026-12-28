@@ -44,13 +44,13 @@ CUDA-native 的表格学习库，提供 leaf-wise 梯度提升树、随机森林
 
 ```mermaid
 xychart-beta
-    title "MechaFauna-ai/Falcata 星数(近 2 点)"
-    x-axis ["2026-12-26", "2026-12-27"]
-    y-axis "stars" 41 --> 45
-    line [42, 44]
+    title "MechaFauna-ai/Falcata 星数(近 3 点)"
+    x-axis ["2026-12-26", "2026-12-27", "2026-12-28"]
+    y-axis "stars" 41 --> 46
+    line [42, 44, 45]
 ```
 
-2026-12-26 42 → 2026-12-27 44（+2）
+2026-12-26 42 → 2026-12-28 45（+3）
 
 
 ---

@@ -41,6 +41,18 @@
 > L23: Wilco is made for people who can't use a mouse or keyboard, or can't use them for long. You talk; it looks at the a
 > L28: Wilco is free, all of it, always.** The thinking is done by an AI you pick: Claude or Gemini. What that costs is be
 
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "StopBanning/wilco 星数(近 2 点)"
+    x-axis ["2026-12-27", "2026-12-28"]
+    y-axis "stars" 2 --> 4
+    line [3, 3]
+```
+
+2026-12-27 3 → 2026-12-28 3（+0）
+
 
 ---
 *卡片 v1 · prompt 1.4 · 生成 2026-12-26 · 置信度 high · 依据 README sha `21737b746822` · [字段定义](../../DATASET.md)*

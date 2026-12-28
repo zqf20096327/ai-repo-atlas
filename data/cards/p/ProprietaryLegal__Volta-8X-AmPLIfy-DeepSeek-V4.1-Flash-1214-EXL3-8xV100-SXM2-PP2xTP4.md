@@ -41,6 +41,18 @@
 > L6: experts in card memory (7,449 in the model's own 4-bit format, 7,911 in EXL3 at 2.4 bits a weight on average), four 
 > L127: - Eight V100-SXM2 32 GB cards as two NVLink boards of four. Tensor parallelism stays inside a board; the one pipel
 
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "ProprietaryLegal/Volta-8X-AmPLIfy-DeepSeek-V4.1-Flash-1214-EXL3-8xV100-SXM2-PP2xTP4 星数(近 2 点)"
+    x-axis ["2026-12-27", "2026-12-28"]
+    y-axis "stars" 42 --> 47
+    line [43, 46]
+```
+
+2026-12-27 43 → 2026-12-28 46（+3）
+
 
 ---
 *卡片 v1 · prompt 1.4 · 生成 2026-12-26 · 置信度 high · 依据 README sha `074aa6fbbf25` · [字段定义](../../DATASET.md)*

@@ -46,13 +46,13 @@
 
 ```mermaid
 xychart-beta
-    title "albertandking/financial-data-science 星数(近 4 点)"
-    x-axis ["2026-11-28", "2026-12-04", "2026-12-16", "2026-12-27"]
-    y-axis "stars" 12 --> 15
-    line [13, 14, 13, 14]
+    title "albertandking/financial-data-science 星数(近 5 点)"
+    x-axis ["2026-11-29", "2026-12-04", "2026-12-16", "2026-12-27", "2026-12-28"]
+    y-axis "stars" 12 --> 16
+    line [13, 14, 13, 14, 15]
 ```
 
-2026-11-28 13 → 2026-12-27 14（+1）
+2026-11-29 13 → 2026-12-28 15（+2）
 
 
 ---

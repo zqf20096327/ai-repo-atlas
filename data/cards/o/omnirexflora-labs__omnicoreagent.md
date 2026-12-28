@@ -1,10 +1,10 @@
 # omnirexflora-labs/omnicoreagent
 
-⭐ 256 · Python · MIT · 推送 2026-12-27 · [GitHub](https://github.com/omnirexflora-labs/omnicoreagent) · [官网](https://docs-omnicoreagent.omnirexfloralabs.com/) · 个人维护
+⭐ 256 · Python · MIT · 推送 2026-12-27 · [GitHub](https://github.com/omnirexflora-labs/omnicoreagent) · [官网](https://docs-omnicoreagent.omnirexfloralabs.com/) · 组织维护
 
-**Python Agent 运行时：为无人值守代理提供策略、预算与崩溃恢复治理**
+**面向无人值守 agent 的 Python 运行时：策略检查+断点恢复**
 
-面向无人值守生产负载、RL 评测与受治理自动化的 Python agent 运行时。核心机制：每次工具调用前经过 allow/ask/deny 策略引擎，SQL/Redis/MongoDB 原子预算上限，逐工具 WAL 崩溃恢复（SIGKILL 后不重复非幂等操作），可插拔沙箱（Docker/E2B/Modal/Daytona/Vercel/local），原生 ATIF v2.0 遥测导出至 OTLP/LangSmith/Opik。支持本地与 MCP 工具、子代理、后台事件触发、OmniServe REST/SSE 服务。安装要求 Python 3.12–3.14，需配置 LLM API key。
+OmniCoreAgent 是一个 Python agent 运行时，为无人值守运行的 agent 提供治理能力：每次工具调用前按 allow/ask/deny 规则检查，模型调用前预估并扣留预算成本，逐步记录检查点使运行可在 SIGKILL 后恢复且不自动重复非幂等调用。支持 MCP 服务器、沙箱执行（Docker/E2B/Modal 等）、子 agent、后台任务、会话记忆，并将轨迹导出为 ATIF v2.0、OTLP、LangSmith 等格式。通过 pip 安装，需 Python 3.12-3.14 与 LLM API key。维护者以两个参考应用（Repository Steward、Support Desk）做故障注入测试并列出 69 项问题记录。
 
 ## 筛选速览
 
@@ -20,17 +20,17 @@
 
 ## 能力要点
 
-- 每次工具调用、MCP 服务器、shell 命令、网络请求前执行 allow/ask/deny 策略检查
-- 逐工具 WAL 检查点，SIGKILL 后恢复且不重复非幂等副作用
-- 美元/令牌/调用/沙箱秒数的原子预算持有，防止并发超支
-- 原生 ATIF v2.0 遥测导出（OTLP/LangSmith/Opik/JSONL/Redis Streams）
+- 工具调用前策略检查：allow/ask/deny，决策哈希随记录保存
+- 逐步检查点使运行在 SIGKILL 后恢复，不自动重复非幂等调用
+- 按美元/令牌/调用数/沙箱秒数设定预算，调用前扣留预估成本
+- 轨迹导出 ATIF v2.0、OTLP、LangSmith、Opik、JSONL
 
 ## 适用场景
 
-- 在无人值守环境中运行带审批门与花费上限的后台代理
-- 为 RL 评测生成带结果标注的训练轨迹记录
-- 将定时/事件驱动的代理任务接入 Redis Streams 与去重队列
-- 通过 OmniServe 以 REST/SSE 暴露代理的运行、审批与预算接口
+- 让 agent 执行退款等敏感操作，人工审批后再执行
+- 服务器上无人值守运行后台 agent 并在崩溃后继续任务
+- 按应用/会话/agent 维度限制模型调用成本
+- 在 CI 中无头运行 agent 并产出可审计轨迹
 
 ## 场景标签
 
@@ -38,22 +38,22 @@
 
 ## 证据(README 行号)
 
-> L22: **OmniCoreAgent** is a Python agent runtime built for unattended production workloads, RL evaluation, and governed 
-> L26: export LLM_API_KEY=your_api_key      # works with OpenAI, Anthropic, Gemini, Groq, DeepSeek, Mistral, Azure, OpenRo
-> L107: |**Governance & Policies**|`allow`, `ask`, and `deny` rules over every tool, MCP server, shell command prefix (AST
+> L24: OmniCoreAgent is a Python agent runtime. When it resumes the run, it doesn't repeat that call on its own. It tells 
+> L47: It also does three things you would otherwise build yourself:
+> L58:  How a run works: your app calls OmniCoreAgent, which checks every tool call against a policy, with budgets and san
 
 ## 星数曲线
 
 ```mermaid
 xychart-beta
     title "omnirexflora-labs/omnicoreagent 星数(近 4 点)"
-    x-axis ["2026-11-28", "2026-12-18", "2026-12-26", "2026-12-27"]
+    x-axis ["2026-11-29", "2026-12-18", "2026-12-26", "2026-12-28"]
     y-axis "stars" 253 --> 257
     line [254, 255, 256, 256]
 ```
 
-2026-11-28 254 → 2026-12-27 256（+2）
+2026-11-29 254 → 2026-12-28 256（+2）
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-24 · 置信度 high · 依据 README sha `ac7868c9861f` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-28 · 置信度 high · 依据 README sha `612f2e0826e6` · [字段定义](../../DATASET.md)*

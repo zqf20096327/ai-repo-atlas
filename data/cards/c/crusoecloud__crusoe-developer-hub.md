@@ -46,13 +46,13 @@ Crusoe Developer Hub 是面向在 Crusoe Cloud 上开发 AI 应用与基础设�
 
 ```mermaid
 xychart-beta
-    title "crusoecloud/crusoe-developer-hub 星数(近 6 点)"
-    x-axis ["2026-11-28", "2026-11-29", "2026-12-02", "2026-12-10", "2026-12-21", "2026-12-27"]
-    y-axis "stars" 20 --> 38
-    line [21, 22, 32, 37, 36, 36]
+    title "crusoecloud/crusoe-developer-hub 星数(近 5 点)"
+    x-axis ["2026-11-29", "2026-12-02", "2026-12-10", "2026-12-21", "2026-12-28"]
+    y-axis "stars" 21 --> 38
+    line [22, 32, 37, 36, 36]
 ```
 
-2026-11-28 21 → 2026-12-27 36（+15）
+2026-11-29 22 → 2026-12-28 36（+14）
 
 
 ---

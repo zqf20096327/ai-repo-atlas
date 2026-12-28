@@ -44,13 +44,13 @@
 
 ```mermaid
 xychart-beta
-    title "padmilkhandelwal/convert-claude-to-codex-skill 星数(近 3 点)"
-    x-axis ["2026-11-28", "2026-11-29", "2026-12-27"]
-    y-axis "stars" 14 --> 17
-    line [16, 15, 15]
+    title "padmilkhandelwal/convert-claude-to-codex-skill 星数(近 2 点)"
+    x-axis ["2026-11-29", "2026-12-28"]
+    y-axis "stars" 14 --> 16
+    line [15, 15]
 ```
 
-2026-11-28 16 → 2026-12-27 15（-1）
+2026-11-29 15 → 2026-12-28 15（+0）
 
 
 ---

@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "Ohara124c41/Udacity-MSc-MBA-AI-Projects-Master-Repo 星数(近 2 点)"
-    x-axis ["2026-11-28", "2026-12-27"]
-    y-axis "stars" 27 --> 29
-    line [28, 28]
+    x-axis ["2026-11-29", "2026-12-28"]
+    y-axis "stars" 27 --> 30
+    line [28, 29]
 ```
 
-2026-11-28 28 → 2026-12-27 28（+0）
+2026-11-29 28 → 2026-12-28 29（+1）
 
 
 ---

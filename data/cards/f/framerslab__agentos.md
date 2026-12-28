@@ -2,9 +2,9 @@
 
 ⭐ 700 · TypeScript · Apache-2.0 · 推送 2026-12-27 · [GitHub](https://github.com/framerslab/agentos) · [官网](https://docs.agentos.sh) · 组织维护
 
-**TypeScript AI agent 框架：持久记忆、多智能体协作与护栏运行时**
+**给 TypeScript 开发者的持久化 AI Agent 运行时框架**
 
-以 npm 包形式发布的 TypeScript 运行时，为持久化 agent 提供：混合 BM25+向量记忆与 GraphRAG、SOUL.md 角色文件与 HEXACO 人格、默认开启的假前提检查护栏（createPremiseGuard 可嵌入 Mem0/Mastra/Vercel AI SDK/LangGraph 等现有栈）、7 种策略的多智能体编排与花费上限（SpendBudget/CostGuard）、STT/TTS 与电话、37 个消息渠道适配。要求 Node.js 22+。README 大量列出基准对比数字与月度预算配方，自述为 Apache-2.0。
+基于 Node.js 22+（ESM）的开源 TypeScript 运行时（Apache-2.0），面向构建持久化 AI Agent 的开发者。提供混合记忆检索（BM25 + 密集向量 + RRF + 交叉编码器重排）、SOUL.md 角色文件与 HEXACO 人格、默认开启的前置错误前提检查守栏、7 种策略的多 Agent 编排（agency()）与带检查点的 DAG 工作流、运行时工具生成（node:vm/QuickJS WASM）、SpendBudget/CostGuard 花费上限，以及 STT/TTS、电话和 37 个消息通道适配。npm 安装，需配置所接 LLM 的 API key。
 
 ## 筛选速览
 
@@ -20,40 +20,40 @@
 
 ## 能力要点
 
-- 混合 BM25 + 向量召回 + RRF + 重排序 + 艾宾浩斯衰减的记忆系统
-- 默认开启的 PremiseContradictionGuardrail 假前提检查
-- agency() 提供 7 种多智能体团队策略与花费上限
-- 37 个消息渠道适配器与 STT/TTS/电话语音支持
+- createPremiseGuard() 可接入既有 Mem0/Mastra/LangGraph 等记忆栈并保留原数据库
+- agency() 支持 7 种团队策略与人工审批门控、SpendBudget 花费上限
+- 混合记忆：BM25+向量召回、RRF 融合、交叉编码器重排、Ebbinghaus 衰减、两层 Stacked GraphRAG
+- STT/TTS（Deepgram/ElevenLabs/Whisper）、电话（Twilio/Telnyx/Plivo）与 37 个消息通道适配
 
 ## 适用场景
 
-- 构建有长期记忆的客服/账单助手，拦截用户虚假的历史承诺
-- 做跨会话持久的陪伴、家教与游戏 NPC
-- 组织多智能体写作-审阅等工作流团队并控制预算
-- 跨网页、WhatsApp 与电话渠道共享同一助手记忆
+- 构建需要跨会话记住用户历史的教学/陪伴类对话 Agent
+- 给客服系统加一层防错误前提写入记忆的守栏
+- 编排写作-审阅等多 Agent 协作流水线并控制花费
+- 打通 WhatsApp、网页与电话的多渠道语音助手
 
 ## 场景标签
 
-`Agent 框架` `Agent 记忆` `多智能体` · 领域:Agent 开发
+`Agent 框架` `Agent 记忆` `多智能体` `RAG` · 领域:Agent 开发
 
 ## 证据(README 行号)
 
+> L2:  AgentOS: Open-Source TypeScript Runtime for Persistent AI Agents
 > L7: **Open-source TypeScript runtime (Apache-2.0) for persistent AI agents: Hybrid memory and character files, pre-commi
-> L38: `agency()` coordinates `7` team strategies (`graph`, `sequential`, `parallel`, `debate`, `review-loop`, `hierarchic
-> L44: `AgentOS.create()` shares one cognitive memory store, persona definition, and streaming guardrail pipeline across S
+> L55: npm install @framers/agentos
 
 ## 星数曲线
 
 ```mermaid
 xychart-beta
     title "framerslab/agentos 星数(近 9 点)"
-    x-axis ["2026-11-28", "2026-11-29", "2026-12-05", "2026-12-07", "2026-12-09", "2026-12-10", "2026-12-18", "2026-12-22", "2026-12-27"]
+    x-axis ["2026-11-29", "2026-12-05", "2026-12-07", "2026-12-09", "2026-12-10", "2026-12-18", "2026-12-22", "2026-12-27", "2026-12-28"]
     y-axis "stars" 691 --> 701
-    line [693, 692, 693, 694, 695, 696, 698, 699, 700]
+    line [692, 693, 694, 695, 696, 698, 699, 700, 700]
 ```
 
-2026-11-28 693 → 2026-12-27 700（+7）
+2026-11-29 692 → 2026-12-28 700（+8）
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-26 · 置信度 high · 依据 README sha `d56e1b1b4d89` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-28 · 置信度 high · 依据 README sha `5303bc6e7c3e` · [字段定义](../../DATASET.md)*

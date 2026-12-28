@@ -46,12 +46,12 @@ Weaviate 官方发布的 Java 客户端（client6），供 Java 开发者通过 
 ```mermaid
 xychart-beta
     title "weaviate/java-client 星数(近 2 点)"
-    x-axis ["2026-11-28", "2026-12-27"]
+    x-axis ["2026-11-29", "2026-12-28"]
     y-axis "stars" 33 --> 35
     line [34, 34]
 ```
 
-2026-11-28 34 → 2026-12-27 34（+0）
+2026-11-29 34 → 2026-12-28 34（+0）
 
 
 ---

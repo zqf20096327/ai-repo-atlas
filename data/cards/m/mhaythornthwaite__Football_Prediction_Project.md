@@ -44,13 +44,13 @@
 
 ```mermaid
 xychart-beta
-    title "mhaythornthwaite/Football_Prediction_Project 星数(近 5 点)"
-    x-axis ["2026-11-28", "2026-11-29", "2026-12-12", "2026-12-19", "2026-12-27"]
+    title "mhaythornthwaite/Football_Prediction_Project 星数(近 4 点)"
+    x-axis ["2026-11-29", "2026-12-12", "2026-12-19", "2026-12-28"]
     y-axis "stars" 319 --> 323
-    line [321, 320, 321, 322, 322]
+    line [320, 321, 322, 322]
 ```
 
-2026-11-28 321 → 2026-12-27 322（+1）
+2026-11-29 320 → 2026-12-28 322（+2）
 
 
 ---

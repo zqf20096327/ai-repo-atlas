@@ -45,13 +45,13 @@
 
 ```mermaid
 xychart-beta
-    title "Haruhi764/SaturnCAD-Skill 星数(近 2 点)"
-    x-axis ["2026-12-26", "2026-12-27"]
-    y-axis "stars" 569 --> 587
-    line [570, 586]
+    title "Haruhi764/SaturnCAD-Skill 星数(近 3 点)"
+    x-axis ["2026-12-26", "2026-12-27", "2026-12-28"]
+    y-axis "stars" 568 --> 600
+    line [570, 586, 598]
 ```
 
-2026-12-26 570 → 2026-12-27 586（+16）
+2026-12-26 570 → 2026-12-28 598（+28）
 
 
 ---

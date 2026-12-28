@@ -46,12 +46,12 @@ DeepSeek Harness 的社区插件（0.1.9），把 Laya 有类型决策模型（n
 ```mermaid
 xychart-beta
     title "PerryLink/dsh-laya 星数(近 2 点)"
-    x-axis ["2026-11-28", "2026-12-27"]
-    y-axis "stars" 9 --> 11
-    line [10, 10]
+    x-axis ["2026-11-29", "2026-12-28"]
+    y-axis "stars" 9 --> 12
+    line [10, 11]
 ```
 
-2026-11-28 10 → 2026-12-27 10（+0）
+2026-11-29 10 → 2026-12-28 11（+1）
 
 
 ---

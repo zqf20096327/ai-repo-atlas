@@ -2,9 +2,9 @@
 
 ⭐ 156 · Python · MIT · 推送 2026-12-27 · [GitHub](https://github.com/he-yufeng/ContractGuard) · 个人维护 · 中文 README
 
-**面向个人用户的合同 AI 审查 CLI：标出风险条款并解释**
+**面向普通人的合同风险扫描 CLI：上传合同输出红旗条款**
 
-CLI 与 Python 库形式的合同分析 agent：解析 PDF/DOCX/TXT 等文档，用 LLM 检测合同类型，将条款分为红旗/警告/保护/缺失保护四类，并给出公平性评分与修改建议。内置按司法辖区（中国/加州）运行的确定性法规清单校验，输出终端报告或导出 Markdown/JSON/HTML。通过 OpenAI 兼容 API 接入任意 LLM，支持本地 Ollama 保证数据不出本机；上限约 3 万 token，文档过长会被截断；明确声明非法律建议。
+命令行形式的合同分析 agent：读取 PDF/DOCX/RTF/TXT/MD 文档，自动检测合同类型（租约、NDA、雇佣、SaaS 条款等 7 类），调用 LLM 逐条审查并将发现归类为红旗、警告、已有保护与缺失保护，生成 A+ 到 F 的公平性评分。另设确定性法条清单与 LLM 并行运行，支持 cn 与 us-ca 两个法域，逐项返回 violation/ok/unknown。输出为终端 Rich 报告，可导出 Markdown/JSON/HTML；--json 适配 CI/CD。README 声明这是教育工具而非法律建议。
 
 ## 筛选速览
 
@@ -20,16 +20,16 @@ CLI 与 Python 库形式的合同分析 agent：解析 PDF/DOCX/TXT 等文档，
 
 ## 能力要点
 
-- 四类条款分类（红旗/警告/保护/缺失保护）与 A+~F 公平性评分
-- 司法辖区感知的确定性法规清单校验（PRC 劳动法/民法典、加州民法典）
-- 支持 PDF/DOCX/TXT/MD/RTF，扫描版 PDF 走 OCR
-- --json 输出 Pydantic 结构化结果，可嵌入 CI/CD
+- LLM 分析结果按 Pydantic 结构化输出，含公平性评分（A+ 至 F）
+- 确定性法条清单与 LLM 并行校验，支持 cn 与 us-ca 法域，缺失或无法判定时如实返回 unknown
+- 支持任意 OpenAI 兼容 API，含 Ollama 本地模型路径
+- DOCX 解析保留修订痕迹为 [deleted:]/[inserted:] 标记
 
 ## 适用场景
 
-- 签约前检查租房合同里的隐形罚则
-- 审查雇佣合同中的竞业限制与知识产权归属条款
-- 本地模型模式下私密分析合同不上传云端
+- 签约前扫描租房合同、NDA、雇佣协议中的风险条款
+- 在 CI/CD 中用 --json 对合同做批量结构化分析
+- 用本地 Ollama 模型分析涉隐私的合同文件
 
 ## 场景标签
 
@@ -37,22 +37,22 @@ CLI 与 Python 库形式的合同分析 agent：解析 PDF/DOCX/TXT 等文档，
 
 ## 证据(README 行号)
 
+> L3: Upload any contract → get red flags, unfair terms, and plain-English explanations in seconds.
 > L16: **ContractGuard** changes that. It's an open-source AI agent that reads every clause of your contract, flags proble
 > L130: 3. **Analyze** — The AI agent reviews every clause and categorizes findings into four groups:
-> L138: 5. **Verify** — A deterministic statute checklist runs alongside the LLM, checking the rules where a wrong answer 
 
 ## 星数曲线
 
 ```mermaid
 xychart-beta
     title "he-yufeng/ContractGuard 星数(近 5 点)"
-    x-axis ["2026-11-28", "2026-12-02", "2026-12-13", "2026-12-19", "2026-12-27"]
+    x-axis ["2026-11-29", "2026-12-02", "2026-12-13", "2026-12-19", "2026-12-28"]
     y-axis "stars" 152 --> 157
     line [153, 154, 155, 156, 156]
 ```
 
-2026-11-28 153 → 2026-12-27 156（+3）
+2026-11-29 153 → 2026-12-28 156（+3）
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-18 · 置信度 high · 依据 README sha `47b47e5b755e` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-28 · 置信度 high · 依据 README sha `f5a3b45ab853` · [字段定义](../../DATASET.md)*

@@ -2,9 +2,9 @@
 
 ⭐ 316 · Python · Apache-2.0 · 推送 2026-12-27 · [GitHub](https://github.com/DaoyuanLi2816/mini-verl) · [官网](https://daoyuanli2816.github.io/mini-verl/) · 个人维护 · 中文 README
 
-**单 GPU 运行 PPO/GRPO/蒸馏的 verl 兼容训练库**
+**单卡运行 verl 风格 PPO/GRPO/OPD 的 LLM 强化学习训练库**
 
-将 verl 的 RL 训练工作流适配到单张 NVIDIA GPU 上运行的独立 Apache-2.0 项目：以分时复用方式在同一 GPU 上顺序执行 actor、critic、reference、reward、teacher 各阶段，支持 PPO、GRPO、on-policy distillation，另提供 SFT、DPO、离线 KD 原生配方。可复用 verl 配置树与 Hydra overrides，支持断点精确恢复、适配器导出与多 GPU scale-out，附各 GPU 架构的实测显存数据与兼容性矩阵。
+将 verl 风格的 RLHF/RL 工作流带到单张 NVIDIA GPU：单卡按阶段轮流运行 actor、critic、reference、reward、teacher，支持 PPO、GRPO、on-policy distillation 及 SFT、DPO、离线 KD，可复用 verl 配置树与 Hydra overrides，提供断点精确恢复（模型/优化器/数据位置/随机状态）、adapter 与合并权重导出、托管本地 vLLM rollout 加速及多 GPU scale-out 导出。README 给出 T4/L4/RTX 4080/A100 上 0.6B–7B 工作流的实测显存与恢复验证，并注明模型是否放得下取决于 GPU 显存与工作负载。
 
 ## 筛选速览
 
@@ -20,40 +20,40 @@
 
 ## 能力要点
 
-- 单 GPU 分时复用运行 PPO/GRPO/on-policy 蒸馏
-- 直接复用 verl 配置树与 Hydra overrides
-- 断点恢复覆盖模型、优化器、数据位置与随机状态
-- 内置 vLLM RL rollout 后端与模型导出（export-merged/scale-out）
+- 单 GPU 分阶段运行 PPO、GRPO、on-policy distillation，另支持 SFT/DPO/离线 KD
+- 复用 verl 配置与 Hydra overrides，支持从检查点精确恢复训练
+- 托管本地 vLLM rollout（README 实测 2.52x 加速）与分块 log-probs 降低显存
+- 提供 export-merged 合并权重导出与 8-GPU verl scale-out 启动包
 
 ## 适用场景
 
-- 在消费级显卡上跑通 LLM 强化学习对齐实验
-- 把已有 verl 多卡配置迁移到单卡本地环境
-- 用教师模型对学生模型做 on-policy 蒸馏
-- 中断的实验从 checkpoint 精确恢复继续训练
+- 在消费级显卡或云 T4/L4 实例上本地跑 PPO/GRPO 训练
+- 给已有的 verl 实验换到单卡环境继续训练
+- 用教师模型反馈对学生模型做 on-policy 蒸馏
+- 训练后导出合并权重并迁移到多 GPU 集群
 
 ## 场景标签
 
-`微调` `强化学习` · 领域:训练与推理
+`强化学习` `微调` · 领域:训练与推理
 
 ## 证据(README 行号)
 
-> L14: **verl for a single GPU.**
 > L16: Run PPO, GRPO and on-policy distillation on one NVIDIA GPU — from consumer RTX
-> L126: miniVERL is an independent Apache-2.0 project for single-GPU NVIDIA CUDA
+> L70: ## How it works
+> L140: miniVERL is an independent Apache-2.0 project for single-GPU NVIDIA CUDA
 
 ## 星数曲线
 
 ```mermaid
 xychart-beta
     title "DaoyuanLi2816/mini-verl 星数(近 5 点)"
-    x-axis ["2026-11-28", "2026-12-10", "2026-12-19", "2026-12-22", "2026-12-27"]
+    x-axis ["2026-11-29", "2026-12-10", "2026-12-19", "2026-12-22", "2026-12-28"]
     y-axis "stars" 312 --> 317
     line [313, 314, 315, 316, 316]
 ```
 
-2026-11-28 313 → 2026-12-27 316（+3）
+2026-11-29 313 → 2026-12-28 316（+3）
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-26 · 置信度 high · 依据 README sha `4fc5ead0e73d` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-28 · 置信度 high · 依据 README sha `be7ea3642b23` · [字段定义](../../DATASET.md)*

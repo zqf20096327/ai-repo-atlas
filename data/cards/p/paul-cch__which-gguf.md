@@ -41,6 +41,18 @@
 > L33: - **2,185 builds** across 115 models with precomputed `llama.cpp` allocation plans (CPU, Apple M3, and GPU/RAM spli
 > L42: - **Data & offline bundles:** Browse 51 tables + DuckDB SQL · Hugging Face Parquet dataset · Offline Python picker 
 
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "paul-cch/which-gguf 星数(近 2 点)"
+    x-axis ["2026-12-27", "2026-12-28"]
+    y-axis "stars" 2 --> 4
+    line [3, 3]
+```
+
+2026-12-27 3 → 2026-12-28 3（+0）
+
 
 ---
 *卡片 v1 · prompt 1.4 · 生成 2026-12-26 · 置信度 high · 依据 README sha `7b813f9dcd53` · [字段定义](../../DATASET.md)*

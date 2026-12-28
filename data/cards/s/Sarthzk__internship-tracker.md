@@ -2,9 +2,9 @@
 
 ⭐ 240 · Python · NOASSERTION · 推送 2026-12-27 · [GitHub](https://github.com/Sarthzk/internship-tracker) · [官网](https://t.me/tech_internships) · 个人维护
 
-**为印度学生自动追踪 190+ 公司技术实习岗位并推送 Telegram 通知**
+**印度技术实习岗位自动追踪清单：学生找实习信息**
 
-通过 GitHub Actions 定时抓取 190+ 家公司官方招聘页，筛选位于印度的技术实习岗位，与上次抓取结果比对后写入 data/listings.json 并重新生成 README 榜单。无服务器、无数据库，仓库本身即数据存储。岗位按软件工程、数据与 ML、量化、硬件等类别分组，展示公司类型标签、地点、期限与发布天数；90 天内关闭的岗位归档至 archive 文件，各公司页面抓取健康度记录在 STATUS.md。官方通知渠道为 Telegram。
+通过 GitHub Actions 定时抓取 190+ 家公司官方招聘页面，筛选位于印度的技术类实习岗位，与上次结果对比后更新到 data/listings.json 并重新生成 README 页面。无服务器、无数据库，仓库本身即数据存储。按软件工程、数据与机器学习、量化交易、硬件等类别组织，附职位发布天数与公司类型标签，并通过 Telegram 频道 t.me/tech_internships 推送新岗位提醒，链接一律指向公司官方页面。
 
 ## 筛选速览
 
@@ -20,16 +20,16 @@
 
 ## 能力要点
 
-- GitHub Actions 定时抓取并去重更新，无服务器无数据库
-- 覆盖 Google、Microsoft、Amazon、Nvidia、Goldman Sachs 等 190+ 家公司职业页
-- 按 Software Engineering / Data & ML / Quant / Hardware 等类别分组展示
-- 关闭岗位 90 天归档，抓取健康度在 STATUS.md 公示
+- GitHub Actions 定时抓取 190+ 家公司官方招聘页并做增量对比
+- 无服务器无数据库，仓库自身作为数据存储
+- 按 Software Engineering / Data & ML / Quant 等类别组织岗位
+- Telegram 频道推送提醒，附 90 天归档与监控健康状态页
 
 ## 适用场景
 
-- 查找印度或 remote-India 的技术实习岗位
-- 通过 Telegram 频道接收新岗位上线提醒
-- 查看目标公司职业页是否有新实习职位发布
+- 查找印度或远程印度的科技公司实习岗位
+- 订阅 Telegram 频道获取新发布的实习提醒
+- 核对目标公司在官方招聘页的实习 openings
 
 ## 场景标签
 
@@ -37,22 +37,22 @@
 
 ## 证据(README 行号)
 
-> L1: # India Tech Internships Tracker
-> L10: A GitHub Actions job checks each company's official career page on a schedule, keeps only
-> L13: There is no server and no database: this repository is the database.
+> L5: An automatically updated list of **tech internships in India** (and remote-India) from the career
+> L12: A GitHub Actions job checks each company's official career page on a schedule, keeps only
+> L14: New postings are saved to `data/listings.json` and this page is regenerated.
 
 ## 星数曲线
 
 ```mermaid
 xychart-beta
     title "Sarthzk/internship-tracker 星数(近 24 点)"
-    x-axis ["2026-11-28", "2026-11-29", "2026-11-30", "2026-12-02", "2026-12-03", "2026-12-04", "2026-12-05", "2026-12-07", "2026-12-09", "2026-12-10", "2026-12-12", "2026-12-13", "2026-12-14", "2026-12-15", "2026-12-16", "2026-12-17", "2026-12-18", "2026-12-19", "2026-12-20", "2026-12-23", "2026-12-24", "2026-12-25", "2026-12-26", "2026-12-27"]
-    y-axis "stars" 168 --> 244
-    line [174, 177, 178, 180, 185, 187, 190, 192, 193, 199, 202, 207, 210, 214, 220, 222, 228, 230, 232, 233, 234, 236, 237, 238]
+    x-axis ["2026-11-29", "2026-11-30", "2026-12-02", "2026-12-03", "2026-12-04", "2026-12-05", "2026-12-07", "2026-12-09", "2026-12-10", "2026-12-12", "2026-12-13", "2026-12-14", "2026-12-15", "2026-12-16", "2026-12-17", "2026-12-18", "2026-12-19", "2026-12-20", "2026-12-23", "2026-12-24", "2026-12-25", "2026-12-26", "2026-12-27", "2026-12-28"]
+    y-axis "stars" 171 --> 246
+    line [177, 178, 180, 185, 187, 190, 192, 193, 199, 202, 207, 210, 214, 220, 222, 228, 230, 232, 233, 234, 236, 237, 238, 240]
 ```
 
-2026-11-28 174 → 2026-12-27 238（+64）
+2026-11-29 177 → 2026-12-28 240（+63）
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-27 · 置信度 high · 依据 README sha `5484ea3a9626` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-28 · 置信度 high · 依据 README sha `3e3dcdc6c898` · [字段定义](../../DATASET.md)*

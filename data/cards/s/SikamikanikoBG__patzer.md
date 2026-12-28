@@ -2,9 +2,9 @@
 
 ⭐ 125 · TypeScript · MIT · 推送 2026-12-27 · [GitHub](https://github.com/SikamikanikoBG/patzer) · [官网](https://sikamikanikobg.github.io/patzer/) · 个人维护
 
-**自托管国际象棋平台：复盘、对弈、教学与本地 LLM 教练**
+**自托管的家庭国际象棋平台：复盘、对战、教学与本地 LLM 教练**
 
-单 Docker 容器的自托管国际象棋应用，提供对 Chess.com/Lichess 公开棋局的引擎复盘（基于内置 Stockfish 的着法分类、准确率、Elo 估计、评估曲线）、15 个风格化 bot 对弈、同服务器 WebSocket PvP、4000 道 Lichess 谜题、71 课教学与开局训练器。AI 教练需用户自备 Ollama/LM Studio/vLLM 主机（或 DeepSeek/Gemini/OpenRouter 密钥），仅解释着法而事实判定由服务端引擎完成，答案与引擎矛盾会被拦截。多用户、儿童模式、9 种语言。
+单 Docker 容器部署的国际象棋自托管应用：从 Chess.com/Lichess 拉取或粘贴 PGN 复盘，内置 Stockfish 输出着法分级、准确率、估算 Elo 与关键局面；支持 15 个风格化 bot 对战、同服务器 WebSocket PvP、71 课教学、开局训练与 4000 道谜题。AI 教练接入用户自有的 Ollama/LM Studio/vLLM 主机，只解释不分析，事实由引擎服务端算出；无 GPU 可选 DeepSeek、Gemini、OpenRouter API。面向家庭多用户，含儿童模式与 9 种语言。
 
 ## 筛选速览
 
@@ -20,40 +20,40 @@
 
 ## 能力要点
 
-- 内置 Stockfish 复盘：9 级着法分类、准确率、Elo 估计与评估曲线
-- AI 教练接入自备 Ollama/LM Studio/vLLM 主机，仅本地/内网地址，教练不得与引擎结论矛盾
-- 15 个带等级与风格的 bot、4000 道 Lichess 谜题、71 课互动教学与开局训练
-- 多用户管理台、儿童模式与 OpenID Connect 单点登录
+- 内置 Stockfish 的 Game Review：着法分级、准确率、eval 曲线、关键局面
+- AI 教练自带 Ollama/LM Studio/vLLM 主机，教练解释与引擎事实分离防幻觉
+- 15 个带等级与风格的 bot、WebSocket PvP、71 课教学与 4000 谜题
+- 多用户管理台、儿童模式、9 种语言、单容器部署
 
 ## 适用场景
 
-- 在家用 NAS 或旧笔记本自建家庭国际象棋平台
-- 导入 Chess.com/Lichess 棋局做引擎复盘
-- 用本地 LLM 给孩子当象棋教练并启用儿童模式
-- 在开局训练器和谜题中复习自己的错着
+- 在家庭服务器上复盘我在 Chess.com/Lichess 的对局
+- 让孩子用儿童模式与专用棋子名称学棋
+- 接入本地 Ollama 模型获得走法讲解教练
+- 赛前用 Scout 查看对手的习惯与弱点
 
 ## 场景标签
 
- · 领域:游戏/自托管服务
+ · 领域:游戏/体育分析
 
 ## 证据(README 行号)
 
+> L27: - **Bring your own LLM.** The AI coach runs against your own Ollama, LM Studio or vLLM host. The coach teaches, but
+> L40: - **AI Coach (your LLM)** — point at any Ollama, LM Studio or vLLM host (or, if you have no GPU to spare, the hoste
 > L5:  Your private Chess.com. Self-hosted, AI-coached, family-friendly.
-> L39: - **AI Coach (your LLM)** — point at any Ollama, LM Studio or vLLM host (or, if you have no GPU to spare, the hoste
-> L173:  Architecture: your browser talks HTTPS/WebSocket to one Docker container running a Hono server, native Stockfish 
 
 ## 星数曲线
 
 ```mermaid
 xychart-beta
-    title "SikamikanikoBG/patzer 星数(近 19 点)"
-    x-axis ["2026-11-28", "2026-11-30", "2026-12-03", "2026-12-09", "2026-12-10", "2026-12-12", "2026-12-13", "2026-12-16", "2026-12-17", "2026-12-18", "2026-12-19", "2026-12-20", "2026-12-21", "2026-12-22", "2026-12-23", "2026-12-24", "2026-12-25", "2026-12-26", "2026-12-27"]
-    y-axis "stars" 81 --> 125
-    line [84, 86, 87, 88, 91, 93, 94, 97, 98, 100, 102, 103, 105, 109, 110, 111, 117, 120, 122]
+    title "SikamikanikoBG/patzer 星数(近 20 点)"
+    x-axis ["2026-11-29", "2026-11-30", "2026-12-03", "2026-12-09", "2026-12-10", "2026-12-12", "2026-12-13", "2026-12-16", "2026-12-17", "2026-12-18", "2026-12-19", "2026-12-20", "2026-12-21", "2026-12-22", "2026-12-23", "2026-12-24", "2026-12-25", "2026-12-26", "2026-12-27", "2026-12-28"]
+    y-axis "stars" 80 --> 129
+    line [84, 86, 87, 88, 91, 93, 94, 97, 98, 100, 102, 103, 105, 109, 110, 111, 117, 120, 122, 125]
 ```
 
-2026-11-28 84 → 2026-12-27 122（+38）
+2026-11-29 84 → 2026-12-28 125（+41）
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-26 · 置信度 mid · 依据 README sha `cba7af20278c` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-28 · 置信度 mid · 依据 README sha `ff42f5bdb543` · [字段定义](../../DATASET.md)*

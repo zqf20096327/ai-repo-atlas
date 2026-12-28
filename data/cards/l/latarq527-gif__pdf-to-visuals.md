@@ -41,6 +41,18 @@
 > L51: 2. Optional: paste a Gemini API key (free tier) and press generate for a model-written structure. The key is stored
 > L68: |No key|none|Local extraction. No network call at all.|
 
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "latarq527-gif/pdf-to-visuals 星数(近 2 点)"
+    x-axis ["2026-12-27", "2026-12-28"]
+    y-axis "stars" 2 --> 4
+    line [3, 3]
+```
+
+2026-12-27 3 → 2026-12-28 3（+0）
+
 
 ---
 *卡片 v1 · prompt 1.4 · 生成 2026-12-26 · 置信度 high · 依据 README sha `e11f5b0e53f5` · [字段定义](../../DATASET.md)*

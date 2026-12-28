@@ -41,6 +41,18 @@ marrow 以 Blood 语言实现 PyTorch 兼容的张量、自动微分、神经网
 > L62: 3. Run the exported model without Python using `marrow_run`. It writes `output.npy` and prints `--bench` JSON (`loa
 > L105: - **Export and GPU**: `197/197` `.pt2` ops, `marrow-aot` v2, persistent `CudaGraphSession` and `MetalGraphSession`
 
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "codepawl/marrow 星数(近 2 点)"
+    x-axis ["2026-12-27", "2026-12-28"]
+    y-axis "stars" 4 --> 17
+    line [5, 16]
+```
+
+2026-12-27 5 → 2026-12-28 16（+11）
+
 
 ---
 *卡片 v1 · prompt 1.4 · 生成 2026-12-26 · 置信度 high · 依据 README sha `2a29fd09cf7a` · [字段定义](../../DATASET.md)*

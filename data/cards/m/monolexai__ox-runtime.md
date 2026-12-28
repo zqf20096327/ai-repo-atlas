@@ -46,12 +46,12 @@ ox-runtime 是 OX 的持久化 Rust 服务：在一台计算机上维持多个�
 ```mermaid
 xychart-beta
     title "monolexai/ox-runtime 星数(近 2 点)"
-    x-axis ["2026-12-26", "2026-12-27"]
+    x-axis ["2026-12-26", "2026-12-28"]
     y-axis "stars" 2 --> 4
     line [3, 3]
 ```
 
-2026-12-26 3 → 2026-12-27 3（+0）
+2026-12-26 3 → 2026-12-28 3（+0）
 
 
 ---

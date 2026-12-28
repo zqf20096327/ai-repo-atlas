@@ -45,13 +45,13 @@ EMNLP 2026 论文官方仓库，提供零售领域基准：327 条查询、56 �
 
 ```mermaid
 xychart-beta
-    title "JiayuJeff/PlanBench-XL 星数(近 3 点)"
-    x-axis ["2026-11-28", "2026-11-29", "2026-12-27"]
-    y-axis "stars" 40 --> 43
-    line [41, 42, 42]
+    title "JiayuJeff/PlanBench-XL 星数(近 2 点)"
+    x-axis ["2026-11-29", "2026-12-28"]
+    y-axis "stars" 41 --> 43
+    line [42, 42]
 ```
 
-2026-11-28 41 → 2026-12-27 42（+1）
+2026-11-29 42 → 2026-12-28 42（+0）
 
 
 ---

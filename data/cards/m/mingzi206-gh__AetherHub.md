@@ -2,9 +2,9 @@
 
 ⭐ 164 · Python · NOASSERTION · 推送 2026-12-27 · [GitHub](https://github.com/mingzi206-gh/AetherHub) · [官网](https://github.com/mingzi206-gh/AetherHub/releases) · 个人维护 · 中文 README
 
-**多引擎模型部署与 OpenAI/Anthropic 统一网关的自托管编排器**
+**把免费云 GPU 与本地硬件统一编排部署开源模型，提供统一 API 网关**
 
-AetherHub 将本地 GPU、Apple Silicon、SSH 服务器与多个免费云 GPU 平台汇成一个算力池，通过预设或 Hugging Face/ModelScope 链接一键部署模型（llama.cpp、vLLM 等引擎），并暴露本地 /v1 统一网关（OpenAI + Anthropic + Responses + Embeddings/Images/Audio 格式）与本地 MCP 服务器。以 PyPI 包分发，支持桌面窗口、Web UI 与无头 CLI，内置付费 GPU 确认护栏与密钥脱敏。
+一个跨平台 AI 算力编排与模型部署工具：将 ModelScope、Radeon Cloud、Kaggle、Colab 等免费云 GPU 与本地 NVIDIA/AMD GPU、Apple Silicon、SSH 服务器合并为一个算力池，支持一键部署 Hugging Face/ModelScope 模型或本地 .gguf 文件，并暴露统一的 OpenAI/Anthropic/Responses 格式 /v1 网关与本地 MCP 服务器。通过 PyPI 安装或 Windows 独立包运行，提供桌面、Web UI 与无头 CLI 三种形态；凭据仅本地加密存储，付费 GPU 默认锁定。
 
 ## 筛选速览
 
@@ -20,16 +20,16 @@ AetherHub 将本地 GPU、Apple Silicon、SSH 服务器与多个免费云 GPU �
 
 ## 能力要点
 
-- 聚合免费云 GPU（ModelScope 192 GB、Radeon Cloud、Kaggle、Colab 等）与本地硬件为一个算力池
-- 单一 127.0.0.1:18090/v1 网关，兼容 OpenAI/Anthropic/Responses 格式并附带本地 MCP 服务器
-- aetherhub run 命令零配置连接 Claude Code / Codex CLI，agent install 一键注册 MCP 与 SKILL.md
-- 12 个 MCP 工具覆盖状态检查、部署规划、推理分载与云任务管理
+- 聚合 5 类云 GPU 平台与本地硬件为一个算力池，按 VRAM 能力申请 GPU
+- 暴露 http://127.0.0.1:18090/v1 统一网关（OpenAI/Anthropic/Responses 格式）与本地 MCP 服务器（13 个工具）
+- Warm Lease v2 租约机制：热复用、防抖冷却、滑动空闲与硬 TTL 释放
+- 凭据仅本地加密存储（Windows DPAPI 等），MCP 输出自动脱敏
 
 ## 适用场景
 
-- 无本地 GPU 时用免费云 GPU 部署开源模型供编码 agent 调用
-- 为多个 AI 桌面工具提供统一的本地 API 端点与密钥管理
-- 通过 MCP 让 agent 代为部署、检查和释放云 GPU 资源
+- 没有本地 GPU 时用免费云 GPU 部署开源模型
+- 让 Claude Code、Cursor 等编码工具通过统一网关调用自部署模型
+- 在 headless Linux 服务器上以 CLI 管理云 GPU 租用与推理服务
 
 ## 场景标签
 
@@ -37,21 +37,21 @@ AetherHub 将本地 GPU、Apple Silicon、SSH 服务器与多个免费云 GPU �
 
 ## 证据(README 行号)
 
-> L22: - **One Local Endpoint for Every AI Tool**: Exposes a single `http://127.0.0.1:18090/v1` gateway (OpenAI + Anthropi
-> L109: |`aetherhub serve [--daemon] [--port 18090]`|Run headless gateway & API server|
+> L20: - **Turn Free Cloud GPUs & Your Own Hardware Into One Pool**: Combine free cloud GPUs (**ModelScope 192 GB**, **Rad
+> L24: - **One Local Endpoint for Every AI Tool**: Exposes a single `http://127.0.0.1:18090/v1` gateway (OpenAI + Anthropi
 
 ## 星数曲线
 
 ```mermaid
 xychart-beta
-    title "mingzi206-gh/AetherHub 星数(近 4 点)"
-    x-axis ["2026-12-24", "2026-12-25", "2026-12-26", "2026-12-27"]
-    y-axis "stars" 0 --> 166
-    line [6, 62, 94, 152]
+    title "mingzi206-gh/AetherHub 星数(近 5 点)"
+    x-axis ["2026-12-24", "2026-12-25", "2026-12-26", "2026-12-27", "2026-12-28"]
+    y-axis "stars" 0 --> 179
+    line [6, 62, 94, 152, 164]
 ```
 
-2026-12-24 6 → 2026-12-27 152（+146）
+2026-12-24 6 → 2026-12-28 164（+158）
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-27 · 置信度 high · 依据 README sha `1d2f75c05036` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-28 · 置信度 high · 依据 README sha `c65aa1f64c39` · [字段定义](../../DATASET.md)*

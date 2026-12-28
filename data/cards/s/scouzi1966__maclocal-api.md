@@ -2,9 +2,9 @@
 
 ⭐ 357 · Swift · MIT · 推送 2026-12-27 · [GitHub](https://github.com/scouzi1966/maclocal-api) · 个人维护
 
-**让 Apple Silicon Mac 变成 OpenAI 兼容本地 AI 服务器的 CLI**
+**把 Apple Silicon Mac 变成本地 OpenAI 兼容 AI 服务器的 CLI**
 
-AFM 是一个 Swift 编写的 macOS 命令行工具，将 Hugging Face MLX 模型与 Apple 端侧 Foundation Model 暴露为统一的 OpenAI 兼容 API 端点（127.0.0.1:9999/v1），支持聊天、流式、工具调用、结构化输出、logprobs、Vision OCR、语音转录、嵌入及内置 WebUI 与 TUI。仅面向运行 macOS 26+ 的 Apple Silicon 机器；MLX 权重首次使用时从 Hugging Face 下载，DwarfStar 大模型对显存与磁盘要求较高。项目正迁移到 AFMKit 双层架构。
+AFM 提供一个 Swift 编写的命令行工具与本地服务器，聚合 Apple Foundation Models、MLX 模型及 DwarfStar 运行时，暴露 OpenAI 兼容的 HTTP API（chat/completions、embeddings、vision OCR 等），供已有客户端与 SDK 直接接入。支持流式输出、工具调用、结构化输出、推理内容提取、前缀缓存与 Prometheus 指标，内置 WebUI 与终端聊天界面。仅面向运行 macOS 26+ 的 Apple Silicon Mac；通过 Homebrew 或 pip wheel 安装，MLX 权重首次使用时从 Hugging Face 下载。
 
 ## 筛选速览
 
@@ -20,40 +20,39 @@ AFM 是一个 Swift 编写的 macOS 命令行工具，将 Hugging Face MLX 模�
 
 ## 能力要点
 
-- 单一 OpenAI 兼容端点聚合 MLX、Apple Foundation Models 与 DwarfStar 运行时
-- Gateway 模式统一管理 Ollama、LM Studio、Jan 等本地服务器模型列表
-- 内置 91 个确定性评测变体的本地模型评测套件
-- 原生工具格式自动检测、xgrammar 结构化输出、radix-tree 前缀缓存
+- 单一本地 OpenAI 兼容端点聚合 Apple Foundation Models 与 MLX 模型
+- 原生 Swift 可执行文件，服务端无需 Python 运行时
+- 工具调用格式自动检测（JSON/Qwen XML/Gemma/GLM 等）与 xgrammar 结构化输出
+- Gateway 模式统一 Ollama、LM Studio、Jan 等本地服务器的模型列表
 
 ## 适用场景
 
-- 在 Mac 上给 Cursor、Cline、Aider 等已有客户端接本地模型
-- 为零云依赖的本地 agent 应用提供工具调用与流式推理服务
-- 对本地 MLX 模型运行确定性评测并生成 HTML 报告
-- 通过 Gateway 聚合多个本地推理服务器
+- 在 Mac 本地运行模型并接入已有的 OpenAI 兼容客户端
+- 为多轮工具调用 Agent 提供本地推理后端
+- 用终端 TUI 进行私密对话与推理过程查看
+- 对本地 MLX 模型运行确定性评估套件
 
 ## 场景标签
 
-`推理引擎` `模型评测` · 领域:评测与运维
+`推理引擎` `OCR` · 领域:感知与多模态
 
 ## 证据(README 行号)
 
-> L39: AFM turns an Apple Silicon Mac into a private, OpenAI-compatible AI server. Run Hugging Face MLX models or Apple’s 
-> L7: OpenAI compatible
-> L176: |Runtime|Best for|Start it|
+> L38: AFM turns an Apple Silicon Mac into a private, OpenAI-compatible AI server. Run Hugging Face MLX models or Apple’s 
+> L42: - Chat, streaming, tools, structured output, reasoning, and logprobs
 
 ## 星数曲线
 
 ```mermaid
 xychart-beta
     title "scouzi1966/maclocal-api 星数(近 7 点)"
-    x-axis ["2026-11-28", "2026-12-03", "2026-12-05", "2026-12-12", "2026-12-18", "2026-12-21", "2026-12-27"]
+    x-axis ["2026-11-29", "2026-12-03", "2026-12-05", "2026-12-12", "2026-12-18", "2026-12-21", "2026-12-28"]
     y-axis "stars" 353 --> 358
     line [354, 355, 354, 355, 356, 357, 357]
 ```
 
-2026-11-28 354 → 2026-12-27 357（+3）
+2026-11-29 354 → 2026-12-28 357（+3）
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-23 · 置信度 high · 依据 README sha `861b624b473c` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-28 · 置信度 high · 依据 README sha `c121320716ae` · [字段定义](../../DATASET.md)*

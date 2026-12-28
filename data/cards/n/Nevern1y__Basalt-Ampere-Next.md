@@ -44,13 +44,13 @@ Basalt 的独立分叉，面向 Windows/Linux x64 提供 ZIP 下载包，通过 
 
 ```mermaid
 xychart-beta
-    title "Nevern1y/Basalt-Ampere-Next 星数(近 4 点)"
-    x-axis ["2026-12-24", "2026-12-25", "2026-12-26", "2026-12-27"]
-    y-axis "stars" 7 --> 23
-    line [8, 15, 20, 22]
+    title "Nevern1y/Basalt-Ampere-Next 星数(近 5 点)"
+    x-axis ["2026-12-24", "2026-12-25", "2026-12-26", "2026-12-27", "2026-12-28"]
+    y-axis "stars" 7 --> 27
+    line [8, 15, 20, 22, 26]
 ```
 
-2026-12-24 8 → 2026-12-27 22（+14）
+2026-12-24 8 → 2026-12-28 26（+18）
 
 
 ---

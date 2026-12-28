@@ -44,13 +44,13 @@
 
 ```mermaid
 xychart-beta
-    title "gfo-project/Gradient-Free-Optimizers 星数(近 4 点)"
-    x-axis ["2026-11-28", "2026-11-29", "2026-12-04", "2026-12-27"]
-    y-axis "stars" 1276 --> 1280
-    line [1277, 1278, 1279, 1279]
+    title "gfo-project/Gradient-Free-Optimizers 星数(近 3 点)"
+    x-axis ["2026-11-29", "2026-12-04", "2026-12-28"]
+    y-axis "stars" 1277 --> 1280
+    line [1278, 1279, 1279]
 ```
 
-2026-11-28 1,277 → 2026-12-27 1,279（+2）
+2026-11-29 1,278 → 2026-12-28 1,279（+1）
 
 
 ---

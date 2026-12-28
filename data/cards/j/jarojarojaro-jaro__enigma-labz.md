@@ -45,13 +45,13 @@
 
 ```mermaid
 xychart-beta
-    title "jarojarojaro-jaro/enigma-labz 星数(近 2 点)"
-    x-axis ["2026-12-25", "2026-12-27"]
-    y-axis "stars" 17 --> 21
-    line [18, 20]
+    title "jarojarojaro-jaro/enigma-labz 星数(近 3 点)"
+    x-axis ["2026-12-25", "2026-12-27", "2026-12-28"]
+    y-axis "stars" 17 --> 30
+    line [18, 20, 29]
 ```
 
-2026-12-25 18 → 2026-12-27 20（+2）
+2026-12-25 18 → 2026-12-28 29（+11）
 
 
 ---

@@ -2,9 +2,9 @@
 
 ⭐ 582 · C# · BSD-2-Clause · 推送 2026-12-27 · [GitHub](https://github.com/hhblaze/DBreeze) · 个人维护
 
-**面向 .NET 开发者的嵌入式多范式 ACID NoSQL 数据库**
+**给 .NET 开发者的嵌入式多范式 NoSQL 数据库**
 
-以嵌入式程序集形式提供的 C# .NET 数据管理系统，覆盖 Key-Value 存储、对象层、全文检索、多参数查询，并内置基于 HNSW 的向量数据库层与相似度搜索/聚类，支持 Raft 高可用。多线程、事务性、ACID 兼容，采用 Liana-Trie 索引。运行于 .NET5+/Framework 3.5+/Core/Standard/UWP/Xamarin/Unity，覆盖服务器、桌面、移动与 IoT。通过 NuGet 分发，自 2012 年起在作者生产环境中使用。
+面向 .NET 平台的嵌入式多范式数据库管理系统：以 Key-Value 存储为核心，集成对象数据库层、全文/部分文本搜索、多参数搜索、基于 HNSW 图的向量相似搜索与聚类，支持 ACID 事务、多线程、Liana-Trie 索引与增量备份。运行于 .NET Framework/.NET Core/.NET Standard/UWP/Xamarin/Unity 等多平台，覆盖 Linux、Windows、OS X 及移动端，自 2012 年起在作者生产环境使用，NuGet 分发。
 
 ## 筛选速览
 
@@ -20,16 +20,16 @@
 
 ## 能力要点
 
-- 嵌入式 Key-Value/对象/NoSQL 多范式存储，ACID 事务与多线程
-- 内置向量数据库层、相似度搜索与聚类（HNSW + TurboQuant 压缩）
-- 集成全文/部分匹配文本检索与多参数查询子系统
-- 支持 .NET 多平台：Linux/Windows/OS X 及 Xamarin Android/iOS
+- 嵌入式单程序集，无外部库引用，平台无关
+- ACID 事务与多线程读写、死锁消除方案
+- 集成向量数据库层/相似搜索/聚类（HNSW + TurboQuant 压缩）
+- Liana-Trie 索引免碎片整理，插入性能不随时间变化
 
 ## 适用场景
 
-- 在 .NET 应用中嵌入 Key-Value/对象存储而不依赖外部数据库进程
-- 为应用内置全文检索与向量相似度搜索能力
-- 需要事务性、增量备份与 Raft 冗余的本地数据管理
+- 为 .NET 桌面/移动/IoT 应用嵌入 Key-Value 持久化
+- 在应用内做文本与向量相似度搜索、聚类
+- 构建图/对象/文档等复杂数据存储层
 
 ## 场景标签
 
@@ -38,21 +38,21 @@
 ## 证据(README 行号)
 
 > L11: DBreeze Database is a professional, open-source, multi-paradigm (embedded Key-Value store, objects, NoSql, text sea
-> L60: - Integrated Vector Database Layer / Similarity Search Engine / Clustering, based on HNSW Graphs and TurboQuant vec
-> L16: ...for servers, desktops, mobiles and internet-of-things... Made with C#
+> L13: .NET5> / .NET Framework 3.5> / Xamarin MONO Android iOS / .NET Core 1.0> / .NET Standard 1.6> / Universal Windows P
+> L62: - Integrated Vector Database Layer / Similarity Search Engine / Clustering, based on HNSW Graphs and TurboQuant vec
 
 ## 星数曲线
 
 ```mermaid
 xychart-beta
-    title "hhblaze/DBreeze 星数(近 6 点)"
-    x-axis ["2026-11-28", "2026-11-29", "2026-12-04", "2026-12-24", "2026-12-26", "2026-12-27"]
+    title "hhblaze/DBreeze 星数(近 5 点)"
+    x-axis ["2026-11-29", "2026-12-04", "2026-12-24", "2026-12-26", "2026-12-28"]
     y-axis "stars" 580 --> 584
-    line [582, 583, 582, 581, 582, 582]
+    line [583, 582, 581, 582, 582]
 ```
 
-2026-11-28 582 → 2026-12-27 582（+0）
+2026-11-29 583 → 2026-12-28 582（-1）
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-26 · 置信度 mid · 依据 README sha `cdb6d83d5cf0` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-28 · 置信度 high · 依据 README sha `793eeddba560` · [字段定义](../../DATASET.md)*

@@ -2,9 +2,9 @@
 
 ⭐ 432 · 推送 2026-12-26 · [GitHub](https://github.com/apehex/awesome-poker) · 个人维护
 
-**面向牌手与开发者的扑克工具与资源清单**
+**面向玩家/研究者/开发者的德扑资源清单**
 
-以 awesome 清单形式收录扑克相关资源：手牌日志数据、自动桌面交互机器人、竞赛引擎与托管环境（ACPC、MIT Pokerbots）、强化学习框架（PokerRL、RLCard）、手牌评估器与胜率计算器、历史记录回放分析、HUD 追踪工具，以及 DeepStack、Libratus、Pluribus 等 AI 程序条目和相关研究论文与研究小组链接。条目按类别组织并附语言与游戏形式徽标，供提升牌技或开发扑克 AI 的人检索使用。
+按规则、策略理论、引擎与环境、数据格式、手牌评估、求解器、AI agent、基准比赛、复盘分析等章节组织的扑克资源目录，收录开源框架（PokerKit/RLCard/OpenSpiel）、商业软件（PioSOLVER/GTO Wizard）、研究系统（DeepStack/Pluribus）与数据集（PokerBench/PHH）。条目附许可与可用性说明，多处标注链接未经验证或开发已中止。
 
 ## 筛选速览
 
@@ -20,38 +20,38 @@
 
 ## 能力要点
 
-- 按数据/工具/机器人/论文等类别组织的资源清单
-- 收录 ACPC、MIT Pokerbots 等竞赛引擎与托管环境
-- 收录 RLCard、PokerRL 等强化学习框架与多款扑克 AI 程序
-- 附 arXiv/NIPS/Science 等扑克博弈论文列表
+- 覆盖规则/策略/引擎/数据/求解器/agent/基准等类别的资源集合
+- 收录 RLCard、PokerRL 等强化学习环境与 CFR 类算法论文条目
+- 对条目标注许可证（MIT/AGPL/Apache-2.0）与可用性状态
 
 ## 适用场景
 
-- 查找扑克手牌评估器或胜率计算工具
-- 寻找扑克强化学习框架开展 AI 研究
-- 了解 DeepStack、Pluribus 等知名扑克 AI 及其论文
+- 查找扑克模拟与手牌评估的开源库
+- 寻找扑克 AI 研究论文与数据集
+- 挑选 GTO 求解器或复盘分析软件
 
 ## 场景标签
 
-`精选清单` `科研工具` · 领域:学习与行业
+`精选清单` · 领域:学习与行业
 
 ## 证据(README 行号)
 
-> L3: > A curated list of awesome poker tools, bots, lessons, streaming and analyses :clubs: :diamonds: :hearts: :spades:
-> L120: - (Single) Deep CFR - A scalable implementation of Deep CFR and its successor Single Deep CFR (SD-CFR).
+> L1: # Awesome Poker
+> L3: A curated directory of resources for players, researchers, and developers: rules, strategy, software, data, training
+> L83: ## Agents
 
 ## 星数曲线
 
 ```mermaid
 xychart-beta
     title "apehex/awesome-poker 星数(近 2 点)"
-    x-axis ["2026-12-20", "2026-12-27"]
+    x-axis ["2026-12-20", "2026-12-28"]
     y-axis "stars" 431 --> 433
     line [432, 432]
 ```
 
-2026-12-20 432 → 2026-12-27 432（+0）
+2026-12-20 432 → 2026-12-28 432（+0）
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-19 · 置信度 high · 依据 README sha `5e9fe8c96f5c` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-28 · 置信度 high · 依据 README sha `c34225b6953b` · [字段定义](../../DATASET.md)*

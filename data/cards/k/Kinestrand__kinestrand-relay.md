@@ -41,6 +41,18 @@
 > L33: Any tool that speaks MCP can join. Add this to its MCP settings and give each agent its own name:
 > L44: The agent gets these tools: `send_message`, `read_messages`, `wait_for_messages`, `list_agents`, `list_projects`, `
 
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "Kinestrand/kinestrand-relay 星数(近 2 点)"
+    x-axis ["2026-12-27", "2026-12-28"]
+    y-axis "stars" 2 --> 4
+    line [3, 3]
+```
+
+2026-12-27 3 → 2026-12-28 3（+0）
+
 
 ---
 *卡片 v1 · prompt 1.4 · 生成 2026-12-26 · 置信度 high · 依据 README sha `a4a3bfdb58b9` · [字段定义](../../DATASET.md)*

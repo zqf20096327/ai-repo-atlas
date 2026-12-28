@@ -1,10 +1,10 @@
 # AndrewZhou924/Awesome-model-inversion-attack
 
-⭐ 225 · 推送 2026-12-27 · [GitHub](https://github.com/AndrewZhou924/Awesome-model-inversion-attack) · [官网](https://arxiv.org/pdf/2411.10023) · 个人维护
+⭐ 225 · 推送 2026-12-27 · [GitHub](https://github.com/AndrewZhou924/Awesome-model-inversion-attack) · [官网](https://arxiv.org/pdf/2411.10023) · 组织维护
 
-**模型反演攻击研究的跨领域论文策展清单（附综述）**
+**面向安全/隐私研究者的模型反演攻击论文清单与综述**
 
-围绕 arXiv:2411.10023 综述《Model Inversion Attacks: A Survey of Approaches and Countermeasures》构建的论文清单：收录图像、文本、图数据上的模型反演攻击（MIA）、防御、评测与相邻数据重建问题研究，覆盖基础模型/VLM、扩散先验、协同/分割推理等方向。条目按威胁模型标注访问方式（白盒/黑盒/仅标签等）、先验资源、目标与同行评审状态，并将梯度反演、联邦学习重建等列为相邻重建问题单独归类。面向 AI 安全与隐私方向的研究者，接受社区 PR 补充。
+围绕模型反演攻击（MIA）、防御、评估及相邻数据重建问题的跨领域研究文献索引，配套同名 arXiv 综述。条目按威胁模型（访问方式、先验资源、攻击目标、发表状态）打标签，覆盖图像/3D/扩散先验攻击、基础模型与视觉语言模型、协同与拆分推理防御等类别，并区分 post-training MIA 与梯度反演、训练数据提取等邻近问题。仓库持续更新至 2026 年，接收社区 PR。
 
 ## 筛选速览
 
@@ -20,38 +20,39 @@
 
 ## 能力要点
 
-- 配套自维护的跨领域 MIA 综述（图像/文本/图数据）
-- 条目按威胁模型四要素（访问/先验/目标/状态）结构化标注
-- 覆盖基础模型与 VLM、扩散先验、协同/分割推理等 2024–2026 新工作
-- 区分训练后 MIA 与梯度反演、训练数据提取等相邻重建问题
+- 覆盖图像、文本、图数据三类场景的统一综述与论文索引
+- 按访问方式/先验/目标/状态四维威胁模型标签组织条目
+- 收录 VLM、CLIP、扩散先验等基础模型 setting 的近期工作（2024–2026）
+- 区分 post-training MIA 与梯度反演等相邻重建问题
 
 ## 适用场景
 
-- 查找模型反演攻击与防御方向的论文与综述
-- 按访问方式与先验假设筛选符合特定威胁模型的攻击方法
-- 了解基础模型/VLM 场景下的隐私泄露研究进展
+- 调研模型反演攻击的威胁模型与防御进展
+- 为隐私评估研究查找相关基准与评估方法论文
+- 了解基础模型/CLIP 场景下的训练数据泄露研究
 
 ## 场景标签
 
-`精选清单` · 领域:学习与行业
+`科研工具` `精选清单` · 领域:学习与行业
 
 ## 证据(README 行号)
 
 > L8: A curated, cross-domain collection of research on **model inversion attacks (MIAs)**, defenses, evaluation, and clos
-> L13: > ### Our survey: Model Inversion Attacks: A Survey of Approaches and Countermeasures
+> L17: > Our survey provides a unified view of model inversion across **image, text, and graph data**, covering attack pri
+> L61: - ⭐ **[Our survey, arXiv 2024] Model Inversion Attacks: A Survey of Approaches and Countermeasures.** A unified cro
 
 ## 星数曲线
 
 ```mermaid
 xychart-beta
     title "AndrewZhou924/Awesome-model-inversion-attack 星数(近 2 点)"
-    x-axis ["2026-11-28", "2026-12-27"]
+    x-axis ["2026-11-29", "2026-12-28"]
     y-axis "stars" 224 --> 226
     line [225, 225]
 ```
 
-2026-11-28 225 → 2026-12-27 225（+0）
+2026-11-29 225 → 2026-12-28 225（+0）
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-10-22 · 置信度 high · 依据 README sha `b897531cf2ab` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-28 · 置信度 high · 依据 README sha `2ce87049e915` · [字段定义](../../DATASET.md)*

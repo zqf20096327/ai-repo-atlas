@@ -1,10 +1,10 @@
 # QwenLM/open-computer-use
 
-⭐ 392 · Rust · Apache-2.0 · 推送 2026-12-27 · [GitHub](https://github.com/QwenLM/open-computer-use) · 组织维护
+⭐ 392 · Rust · Apache-2.0 · 推送 2026-12-27 · [GitHub](https://github.com/QwenLM/open-computer-use) · 组织维护 · 中文 README
 
-**供 AI Agent 控制桌面与浏览器的 MCP 运行时与 SDK**
+**面向 AI agent 的桌面/浏览器控制运行时（MCP 服务与 SDK）**
 
-从 Qwen Code 抽取的 Computer Use 与 Browser Use 运行时集合，包含原生桌面驱动（cua-driver）、TypeScript 与 Python SDK、常驻 JavaScript MCP 服务器及 Chrome 扩展，可独立于 Qwen Code 运行。桌面自动化通过操作系统辅助功能 API 控制 macOS、Windows 和 Linux X11/XWayland；MCP 服务器提供 js/js_reset 工具并预加载 cua API 文档。需从源码构建（Node.js 22、Rust、Python 3、C/C++ 编译器），发布安装命令尚未可用，0.28 快照存在未解决的 macOS 原生崩溃问题。
+从 Qwen Code 0.28 开发快照中抽取的 Computer Use 与 Browser Use 运行时集合，包含原生桌面驱动（cua-driver）、TypeScript/Python SDK、持久化 JavaScript MCP 服务器和 Chrome 扩展，可独立于 Qwen Code 运行。通过操作系统辅助功能 API 控制 macOS、Linux 与 Windows 桌面；需从源码构建（Node.js 22+、Rust、Python 3、各平台 C/C++ 编译工具链）。桌面访问依赖系统权限，Wayland 原生不支持，且该快照存在未解决的 macOS 原生崩溃问题。
 
 ## 筛选速览
 
@@ -20,16 +20,16 @@
 
 ## 能力要点
 
-- 桌面驱动+TS/Python SDK+MCP 服务器+Chrome 扩展的多组件集合
-- 支持 macOS、Windows、Linux X11/XWayland 桌面自动化（原生 Wayland 不支持）
-- 任意 stdio MCP 客户端可接入，通过辅助功能 API 控制桌面
-- 浏览器控制支持 Chrome/Chromium/Edge
+- 提供桌面驱动、TypeScript/Python SDK、MCP 服务器与 Chrome 扩展四类组件
+- 通过辅助功能 API 控制 macOS/Windows/Linux X11 桌面
+- 任何 stdio MCP 客户端均可连接，可脱离 Qwen Code 独立运行
+- npm 包名与扩展身份保持不变以兼容既有消费者
 
 ## 适用场景
 
-- 为支持 MCP 的 AI Agent 接入桌面控制能力
-- 在自有应用中通过 SDK 调用 Computer Use / Browser Use 功能
-- 让 Agent 自动化操作浏览器完成网页任务
+- 让支持 MCP 的 agent 控制本地桌面执行操作
+- 为 agent 集成 Computer Use 或 Browser Use SDK
+- 配合 Chrome 扩展实现浏览器自动化
 
 ## 场景标签
 
@@ -38,21 +38,21 @@
 ## 证据(README 行号)
 
 > L5: Computer Use and Browser Use runtimes for AI agents. This repository contains
+> L6: the native desktop driver, TypeScript and Python SDKs, a persistent JavaScript
 > L7: MCP server, and the Chrome extension. They can run independently of Qwen Code.
-> L61: The server provides `js` and `js_reset`. Its JavaScript session preloads `cua`
 
 ## 星数曲线
 
 ```mermaid
 xychart-beta
     title "QwenLM/open-computer-use 星数(近 23 点)"
-    x-axis ["2026-11-28", "2026-12-02", "2026-12-03", "2026-12-04", "2026-12-05", "2026-12-06", "2026-12-07", "2026-12-09", "2026-12-10", "2026-12-12", "2026-12-13", "2026-12-14", "2026-12-15", "2026-12-16", "2026-12-17", "2026-12-18", "2026-12-19", "2026-12-20", "2026-12-22", "2026-12-23", "2026-12-24", "2026-12-25", "2026-12-27"]
-    y-axis "stars" 322 --> 396
-    line [328, 332, 334, 336, 337, 338, 339, 342, 351, 358, 363, 369, 372, 376, 377, 374, 376, 380, 382, 384, 389, 390, 390]
+    x-axis ["2026-11-29", "2026-12-02", "2026-12-03", "2026-12-04", "2026-12-05", "2026-12-06", "2026-12-07", "2026-12-09", "2026-12-10", "2026-12-12", "2026-12-13", "2026-12-14", "2026-12-15", "2026-12-16", "2026-12-17", "2026-12-18", "2026-12-19", "2026-12-20", "2026-12-22", "2026-12-23", "2026-12-24", "2026-12-25", "2026-12-28"]
+    y-axis "stars" 322 --> 398
+    line [328, 332, 334, 336, 337, 338, 339, 342, 351, 358, 363, 369, 372, 376, 377, 374, 376, 380, 382, 384, 389, 390, 392]
 ```
 
-2026-11-28 328 → 2026-12-27 390（+62）
+2026-11-29 328 → 2026-12-28 392（+64）
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-18 · 置信度 high · 依据 README sha `5c90f913a63d` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-28 · 置信度 mid · 依据 README sha `47aa88b2c449` · [字段定义](../../DATASET.md)*

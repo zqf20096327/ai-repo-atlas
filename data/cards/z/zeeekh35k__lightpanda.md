@@ -2,9 +2,9 @@
 
 ⭐ 155 · Python · NOASSERTION · 推送 2026-12-27 · [GitHub](https://github.com/zeeekh35k/lightpanda) · [官网](https://zeeekh35k.github.io/lightpanda/) · 个人维护
 
-**为 AI 自动化设计的 Zig 实现无头浏览器**
+**Zig 从零编写的无头浏览器，供自动化浏览与抓取**
 
-用 Zig 从零编写的无头浏览器，非 Chromium 分支；声明与 ES/CDP 兼容，可复用现有自动化脚本，面向 AI 与大规模自动化场景。快速开始给出 git clone 获取源码后以 python -m lightpanda 命令行抓取页面的方式；支持自托管运行。README 声称基准测试中内存峰值与页面加载速度低于 headless Chrome，提供免费 beta 渠道（Telegram）。README 中 Zig 语言声明与 Python 运行方式并存，细节需进一步核验。
+以 Zig 从零编写的无头浏览器引擎（非 Chromium 分支），面向自动化浏览器集群场景。内建原生 JavaScript 执行与基础 DOM API，兼容 Chrome DevTools Protocol，现有 Playwright 或 Puppeteer 脚本可直接连接。README 称其省去图形渲染子系统以降低内存占用，定位为高并发 agent 浏览、抓取与端到端验证场景。快速开始提供 git clone 加 python -m 调用方式，MIT 许可，本地自托管运行。
 
 ## 筛选速览
 
@@ -20,16 +20,16 @@
 
 ## 能力要点
 
-- Zig 从零实现，非 Chromium 分支
-- 兼容 ES / CDP，支持现有自动化脚本
-- 命令行方式抓取网页
-- 自托管，在本机运行
+- Zig 从零编写，非 Chromium 分支
+- 兼容 Chrome DevTools Protocol，可接 Playwright/Puppeteer 脚本
+- 原生 JavaScript 执行与基础 DOM API
+- 本地自托管，MIT 许可
 
 ## 适用场景
 
-- 为 AI 应用抓取网页内容
-- 复用现有 CDP 自动化脚本
-- 大规模网页采集任务
+- 高并发 agent 浏览与网页抓取
+- 复用现有 Playwright/Puppeteer 自动化脚本
+- 网页端到端验证
 
 ## 场景标签
 
@@ -38,20 +38,20 @@
 ## 证据(README 行号)
 
 > L7: **Headless browser written from scratch in Zig — not a Chromium fork**
-> L23: - Designed for AI and large-scale automation
+> L18: Automated browser fleets consume far less memory when running on lightpanda, a purpose-built headless web engine en
 
 ## 星数曲线
 
 ```mermaid
 xychart-beta
     title "zeeekh35k/lightpanda 星数(近 2 点)"
-    x-axis ["2026-12-26", "2026-12-27"]
+    x-axis ["2026-12-26", "2026-12-28"]
     y-axis "stars" 154 --> 156
     line [155, 155]
 ```
 
-2026-12-26 155 → 2026-12-27 155（+0）
+2026-12-26 155 → 2026-12-28 155（+0）
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-26 · 置信度 low · 依据 README sha `aa7fc6546964` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-28 · 置信度 mid · 依据 README sha `e072b2aaa73f` · [字段定义](../../DATASET.md)*

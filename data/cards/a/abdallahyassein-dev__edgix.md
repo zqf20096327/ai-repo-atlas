@@ -45,13 +45,13 @@
 
 ```mermaid
 xychart-beta
-    title "abdallahyassein-dev/edgix 星数(近 2 点)"
-    x-axis ["2026-12-26", "2026-12-27"]
+    title "abdallahyassein-dev/edgix 星数(近 3 点)"
+    x-axis ["2026-12-26", "2026-12-27", "2026-12-28"]
     y-axis "stars" 4 --> 12
-    line [5, 11]
+    line [5, 11, 11]
 ```
 
-2026-12-26 5 → 2026-12-27 11（+6）
+2026-12-26 5 → 2026-12-28 11（+6）
 
 
 ---

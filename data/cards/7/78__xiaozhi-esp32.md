@@ -42,6 +42,18 @@
 > L18: This repository (78/xiaozhi-esp32) is the system's **official open-source ESP32-family hardware reference implement
 > L45: - Opus audio streaming with conventional streaming ASR + LLM + TTS pipelines and Realtime end-to-end voice models; 
 
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "78/xiaozhi-esp32 星数(近 2 点)"
+    x-axis ["2026-12-27", "2026-12-28"]
+    y-axis "stars" 35112 --> 35202
+    line [35119, 35195]
+```
+
+2026-12-27 35,119 → 2026-12-28 35,195（+76）
+
 
 ---
 *卡片 v1 · prompt 1.4 · 生成 2026-12-26 · 置信度 high · 依据 README sha `429b54527a28` · [字段定义](../../DATASET.md)*

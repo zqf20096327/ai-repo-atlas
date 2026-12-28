@@ -45,12 +45,12 @@ NVIDIA 维护的编排工具：在 Docker/Podman 容器或 Kubernetes pod 中管
 ```mermaid
 xychart-beta
     title "NVIDIA/rumpelpod 星数(近 2 点)"
-    x-axis ["2026-11-28", "2026-12-27"]
+    x-axis ["2026-11-29", "2026-12-28"]
     y-axis "stars" 24 --> 26
     line [25, 25]
 ```
 
-2026-11-28 25 → 2026-12-27 25（+0）
+2026-11-29 25 → 2026-12-28 25（+0）
 
 
 ---

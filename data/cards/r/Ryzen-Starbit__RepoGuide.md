@@ -46,12 +46,12 @@ RepoGuide 读取 GitHub 仓库，用 Sentence Transformers 生成嵌入并经 FA
 ```mermaid
 xychart-beta
     title "Ryzen-Starbit/RepoGuide 星数(近 2 点)"
-    x-axis ["2026-11-28", "2026-12-27"]
+    x-axis ["2026-11-29", "2026-12-28"]
     y-axis "stars" 10 --> 12
     line [11, 11]
 ```
 
-2026-11-28 11 → 2026-12-27 11（+0）
+2026-11-29 11 → 2026-12-28 11（+0）
 
 
 ---

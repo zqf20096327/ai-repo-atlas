@@ -46,12 +46,12 @@ PaddlePaddle 官方基准测试仓库：针对 v1.5.0 版本，在 CV（SE-ResNe
 ```mermaid
 xychart-beta
     title "PaddlePaddle/benchmark 星数(近 2 点)"
-    x-axis ["2026-11-28", "2026-12-27"]
+    x-axis ["2026-11-29", "2026-12-28"]
     y-axis "stars" 80 --> 82
     line [81, 81]
 ```
 
-2026-11-28 81 → 2026-12-27 81（+0）
+2026-11-29 81 → 2026-12-28 81（+0）
 
 
 ---

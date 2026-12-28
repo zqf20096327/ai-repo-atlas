@@ -45,13 +45,13 @@ DSH 的本地优先记忆插件：Agent 可通过 memoir_record/update/read 三�
 
 ```mermaid
 xychart-beta
-    title "Qinling-Melon-Farmers/dsh-memoir 星数(近 4 点)"
-    x-axis ["2026-11-28", "2026-12-14", "2026-12-24", "2026-12-27"]
+    title "Qinling-Melon-Farmers/dsh-memoir 星数(近 5 点)"
+    x-axis ["2026-11-29", "2026-12-14", "2026-12-24", "2026-12-27", "2026-12-28"]
     y-axis "stars" 41 --> 46
-    line [42, 43, 44, 45]
+    line [42, 43, 44, 45, 45]
 ```
 
-2026-11-28 42 → 2026-12-27 45（+3）
+2026-11-29 42 → 2026-12-28 45（+3）
 
 
 ---

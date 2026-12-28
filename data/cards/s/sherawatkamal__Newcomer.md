@@ -41,6 +41,18 @@ Newcomer 是一个 Python CLI 与本地仪表盘，用于查明命令失败的�
 > L19: Newcomer finds out why a command fails, and tests whether a repair really works. It reproduces the failure in clean
 > L104: You choose how far to go. Reproducing needs no model, and you can supply your own explanations and patches for the
 
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "sherawatkamal/Newcomer 星数(近 2 点)"
+    x-axis ["2026-12-27", "2026-12-28"]
+    y-axis "stars" 11 --> 14
+    line [12, 13]
+```
+
+2026-12-27 12 → 2026-12-28 13（+1）
+
 
 ---
 *卡片 v1 · prompt 1.4 · 生成 2026-12-26 · 置信度 mid · 依据 README sha `580ba9c0bb52` · [字段定义](../../DATASET.md)*

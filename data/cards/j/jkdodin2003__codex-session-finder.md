@@ -41,6 +41,18 @@
 > L15: CodeX 项目查找器是一款 Windows 本地工具，帮你同时找回保存在本机的 **Codex** 与 **Google Antigravity（Gemini 反重力）** 对话。项目多、聊天多时，有些较早的对话可能不容易在原界
 > L25: - **只读与无损迁移**：以 SQLite 只读模式（`mode=ro`、`query_only=ON`）读取本机记录，创建独立搜索索引；已有旧版 `search.sqlite` 升级后自动保留原 Codex 记录与收藏，不会发
 
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "jkdodin2003/codex-session-finder 星数(近 2 点)"
+    x-axis ["2026-12-27", "2026-12-28"]
+    y-axis "stars" 6 --> 8
+    line [7, 7]
+```
+
+2026-12-27 7 → 2026-12-28 7（+0）
+
 
 ---
 *卡片 v1 · prompt 1.4 · 生成 2026-12-26 · 置信度 high · 依据 README sha `8f7ffd436af3` · [字段定义](../../DATASET.md)*

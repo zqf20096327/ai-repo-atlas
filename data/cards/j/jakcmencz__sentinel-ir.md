@@ -45,13 +45,13 @@ sentinel-ir 将 JavaScript/TypeScript/TSX/Python/Rust 源文件解析为小型�
 
 ```mermaid
 xychart-beta
-    title "jakcmencz/sentinel-ir 星数(近 5 点)"
-    x-axis ["2026-12-23", "2026-12-24", "2026-12-25", "2026-12-26", "2026-12-27"]
-    y-axis "stars" 18 --> 30
-    line [19, 23, 25, 28, 29]
+    title "jakcmencz/sentinel-ir 星数(近 6 点)"
+    x-axis ["2026-12-23", "2026-12-24", "2026-12-25", "2026-12-26", "2026-12-27", "2026-12-28"]
+    y-axis "stars" 18 --> 33
+    line [19, 23, 25, 28, 29, 32]
 ```
 
-2026-12-23 19 → 2026-12-27 29（+10）
+2026-12-23 19 → 2026-12-28 32（+13）
 
 
 ---

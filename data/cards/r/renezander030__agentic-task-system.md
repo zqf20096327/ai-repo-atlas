@@ -46,12 +46,12 @@ ats 是一个 MCP 服务器加 CLI，将 TickTick、Notion、GitHub、Obsidian �
 ```mermaid
 xychart-beta
     title "renezander030/agentic-task-system 星数(近 2 点)"
-    x-axis ["2026-11-28", "2026-12-27"]
+    x-axis ["2026-11-29", "2026-12-28"]
     y-axis "stars" 18 --> 20
     line [19, 19]
 ```
 
-2026-11-28 19 → 2026-12-27 19（+0）
+2026-11-29 19 → 2026-12-28 19（+0）
 
 
 ---

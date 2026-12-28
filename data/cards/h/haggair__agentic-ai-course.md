@@ -44,13 +44,13 @@ Haggai Roitman 制作的完整课程讲义仓库，从 transformer 基础讲到�
 
 ```mermaid
 xychart-beta
-    title "haggair/agentic-ai-course 星数(近 4 点)"
-    x-axis ["2026-12-24", "2026-12-25", "2026-12-26", "2026-12-27"]
-    y-axis "stars" 16 --> 44
-    line [18, 35, 40, 42]
+    title "haggair/agentic-ai-course 星数(近 5 点)"
+    x-axis ["2026-12-24", "2026-12-25", "2026-12-26", "2026-12-27", "2026-12-28"]
+    y-axis "stars" 16 --> 49
+    line [18, 35, 40, 42, 47]
 ```
 
-2026-12-24 18 → 2026-12-27 42（+24）
+2026-12-24 18 → 2026-12-28 47（+29）
 
 
 ---

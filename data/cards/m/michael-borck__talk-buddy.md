@@ -40,6 +40,18 @@
 > L5: Practice real-world conversations with an AI partner — job interviews, client presentations, difficult meetings, del
 > L20: Everything runs on your computer. Your recordings and transcripts never leave your machine. You bring your own AI k
 
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "michael-borck/talk-buddy 星数(近 2 点)"
+    x-axis ["2026-12-27", "2026-12-28"]
+    y-axis "stars" 9 --> 11
+    line [10, 10]
+```
+
+2026-12-27 10 → 2026-12-28 10（+0）
+
 
 ---
 *卡片 v1 · prompt 1.4 · 生成 2026-12-26 · 置信度 high · 依据 README sha `d399257df583` · [字段定义](../../DATASET.md)*

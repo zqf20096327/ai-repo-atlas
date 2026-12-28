@@ -41,6 +41,18 @@
 > L113: ONYX DiscFrame V1 acts as a **production controller, continuity guard, pixel motion gate, and automated post-produ
 > L62: |L0|Python alone|Shot checks, offline board, benchmark and score sheets|
 
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "DJAndy0102/ONYX-DiscFrame 星数(近 2 点)"
+    x-axis ["2026-12-27", "2026-12-28"]
+    y-axis "stars" 7 --> 18
+    line [8, 17]
+```
+
+2026-12-27 8 → 2026-12-28 17（+9）
+
 
 ---
 *卡片 v1 · prompt 1.4 · 生成 2026-12-26 · 置信度 mid · 依据 README sha `027f75735e0e` · [字段定义](../../DATASET.md)*

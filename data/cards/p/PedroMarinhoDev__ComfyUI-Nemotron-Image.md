@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "PedroMarinhoDev/ComfyUI-Nemotron-Image 星数(近 2 点)"
-    x-axis ["2026-11-28", "2026-12-27"]
+    x-axis ["2026-11-29", "2026-12-28"]
     y-axis "stars" 7 --> 9
     line [8, 8]
 ```
 
-2026-11-28 8 → 2026-12-27 8（+0）
+2026-11-29 8 → 2026-12-28 8（+0）
 
 
 ---

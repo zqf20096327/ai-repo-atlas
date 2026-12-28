@@ -2,9 +2,9 @@
 
 ⭐ 412 · Python · Apache-2.0 · 推送 2026-12-27 · [GitHub](https://github.com/ohdearquant/lionagi) · [官网](https://khive.ai) · 组织维护
 
-**面向开发者的 Python 多智能体编排框架与 li CLI**
+**LLM 编排 Python 库：Branch/Session 管理会话与操作流**
 
-lionagi 是一个带治理机制的多智能体编排框架：用 Python 构建 typed、可检查状态的 agent 工作流，或通过 li CLI 运行单 agent、并行扇出与编排器规划 DAG 的流。关键机制包括：Branch/Session/flow/team 等概念组织会话与工作流、运行持久化到 ~/.lionagi/runs/ 并可恢复、按工具调用的权限策略与阻止破坏性命令的 guard hooks、git-worktree 沙箱。CLI 别名以子进程方式启动 provider 自带 CLI，可用订阅登录免 API key。Lion Studio 提供内置 Web UI。v1.0 计划于 2026 年 10 月底左右。
+面向与语言模型协作的程序提供的 Python 库：Branch 封装一次会话，保存消息、调用模型并按模型请求执行函数；Session 持有多个 Branch 并在其上运行操作图。关键机制包括：以 pydantic 模型为答案并自动重试格式不符的回答、支持任意注解函数与 MCP 工具、按轮次/时间/成本上限运行、并发执行无依赖的操作流、将请求与调用记录存于内存或 SQLite。1.x 为默认安装版本，2.0 为 beta（计划 2027 年 3 月发布 2.0.0 正式版）。
 
 ## 筛选速览
 
@@ -20,40 +20,39 @@ lionagi 是一个带治理机制的多智能体编排框架：用 Python 构建 
 
 ## 能力要点
 
-- Python API 与 li CLI 双入口：单 agent、fanout、DAG flow、team 消息
-- 运行持久化到 ~/.lionagi/runs/，支持恢复、重连、监控与定时
-- 治理机制：工具调用权限策略、guard hooks、git-worktree 沙箱
-- CLI agent（Claude Code/Codex 等）与 API 模型在同一编排图中组合
+- Branch/Session 双抽象：会话管理与操作图编排
+- pydantic 模型作答案，格式不符自动重试
+- 支持 MCP 工具与任意注解函数
+- 运行上限控制：轮次、时间与成本
 
 ## 适用场景
 
-- 用 Python 编排多个 specialist agent 的 DAG 工作流
-- 在终端直接运行可恢复、可监控的单 agent 任务
-- 把订阅制 CLI agent 与 API 模型组合进同一流程
-- 需要工具调用权限控制与沙箱编辑的 agent 自动化
+- 构建需要函数调用的多会话 LLM 程序
+- 以操作图方式并发编排多个模型调用
+- 需要把模型调用记录落盘到 SQLite 的应用
 
 ## 场景标签
 
-`多智能体` `Agent 框架` · 领域:Agent 开发
+`Agent 框架` · 领域:Agent 开发
 
 ## 证据(README 行号)
 
-> L8: **lionagi is a governed multi-agent orchestration framework.** Build agent
-> L10: the terminal with the `li` CLI: single agents, parallel fan-outs, and DAG
-> L63: - **You own the loop.** Branches, sessions, and flows are ordinary Python
+> L8: lionagi is a Python library for programs that work with language models. A `Branch` is one conversation: it keeps
+> L9: the messages, asks the model, and calls your functions when the model asks for them. A `Session` holds several
+> L53: - **Flows.** A graph of operations, run at the same time where they do not depend on each other.
 
 ## 星数曲线
 
 ```mermaid
 xychart-beta
     title "ohdearquant/lionagi 星数(近 3 点)"
-    x-axis ["2026-11-28", "2026-12-18", "2026-12-27"]
+    x-axis ["2026-11-29", "2026-12-18", "2026-12-28"]
     y-axis "stars" 411 --> 414
     line [413, 412, 412]
 ```
 
-2026-11-28 413 → 2026-12-27 412（-1）
+2026-11-29 413 → 2026-12-28 412（-1）
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-21 · 置信度 mid · 依据 README sha `337dfed0d688` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-28 · 置信度 high · 依据 README sha `6c9c7f33cd40` · [字段定义](../../DATASET.md)*

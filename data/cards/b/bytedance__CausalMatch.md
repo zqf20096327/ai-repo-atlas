@@ -44,13 +44,13 @@
 
 ```mermaid
 xychart-beta
-    title "bytedance/CausalMatch 星数(近 2 点)"
-    x-axis ["2026-11-28", "2026-12-27"]
+    title "bytedance/CausalMatch 星数(近 3 点)"
+    x-axis ["2026-11-29", "2026-12-27", "2026-12-28"]
     y-axis "stars" 111 --> 114
-    line [113, 112]
+    line [113, 112, 112]
 ```
 
-2026-11-28 113 → 2026-12-27 112（-1）
+2026-11-29 113 → 2026-12-28 112（-1）
 
 
 ---

@@ -45,13 +45,13 @@
 
 ```mermaid
 xychart-beta
-    title "airborne-commando/civitai-mirror-list 星数(近 2 点)"
-    x-axis ["2026-11-28", "2026-12-27"]
+    title "airborne-commando/civitai-mirror-list 星数(近 3 点)"
+    x-axis ["2026-11-29", "2026-12-27", "2026-12-28"]
     y-axis "stars" 57 --> 60
-    line [58, 59]
+    line [58, 59, 59]
 ```
 
-2026-11-28 58 → 2026-12-27 59（+1）
+2026-11-29 58 → 2026-12-28 59（+1）
 
 
 ---

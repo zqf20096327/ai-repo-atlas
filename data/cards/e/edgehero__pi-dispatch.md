@@ -2,9 +2,9 @@
 
 ⭐ 206 · JavaScript · MIT · 推送 2026-12-27 · [GitHub](https://github.com/edgehero/pi-dispatch) · 组织维护
 
-**在自有服务器批量后台运行编码 agent 的控制平面**
+**在自有基础设施上批量编排 AI 编码 agent 的控制平面**
 
-pi-dispatch 是一个开源控制平面，用于在用户自己的计算机或服务器上后台运行 pi 编码 agent：任务可由定时、issue 标签或评论触发，在一次性隔离容器（sealed box）中执行，按用户设定的支出限额停止，并在一个 web 控制台实时展示。使用方式分为三档——在环、近环、出环；出环模式下由第二个 agent 审查变更，GitHub/GitLab 上默认止于变更提案，是否合入由人决定。安装依赖常驻机器、Docker 与 Node.js 22.19+，AI 费用由用户自己的 provider key 或订阅承担。
+pi-dispatch 是一个在用户自己的电脑或服务器上后台运行 pi 编码 agent 的编排工具。每个任务在一次性隔离容器中执行，按用户设定的花费上限停止，状态通过本地 Web 控制台实时展示。使用模式分三档：in loop（伴随观察并干预）、near loop（agent 停下提问时再介入）、out of loop（定时/标签/评论触发自动运行，由第二个 agent 审查改动）。在 GitHub/GitLab 项目上默认停在提议变更处，由人决定是否合入。安装通过 npm，前置要求 Docker 与 Node.js 22.19+，AI 调用费用由用户自己的 provider key 或订阅承担。
 
 ## 筛选速览
 
@@ -20,16 +20,17 @@ pi-dispatch 是一个开源控制平面，用于在用户自己的计算机或�
 
 ## 能力要点
 
-- 任务在一次性 sealed box 中运行，到支出限额自动停止
-- 三档参与度：在环监督、近环提问、出环由第二个 agent 审查
-- 支持定时、issue 标签、评论等触发器，控制台实时展示任务状态
-- 变更默认止于提案，合入决定保留给人
+- 在自有机器/服务器后台并行运行多个 pi 编码 agent
+- 每任务隔离容器执行，按花费上限自动停止
+- in/near/out of loop 三档参与度控制与触发规则（定时、issue 标签、评论）
+- GitHub/GitLab 上默认停在提议变更，人工决定是否合入
 
 ## 适用场景
 
-- 给仓库打标签自动触发修复任务
-- 每晚定时跑代码整理（tidy）流程
-- 在服务器上同时照看多个编码 agent 并控制支出
+- 让多个 agent 在后台并行处理 issue 修复等重复性编码工作
+- 为仓库设置定时整理任务或按标签自动触发的修复流程
+- 控制 AI 编码支出：按任务设定花费上限并查看成本
+- 在团队审批流程内让 agent 提交待审查的变更提案
 
 ## 场景标签
 
@@ -37,22 +38,22 @@ pi-dispatch 是一个开源控制平面，用于在用户自己的计算机或�
 
 ## 证据(README 行号)
 
-> L16: A dark factory runs with the lights off, because nobody needs to stand on the floor. pi-dispatch brings that idea t
 > L17: work: **dark engineering**. It runs the pi coding agent for you in the background, on
-> L24: It is free and open source. You pay your AI provider for what the agent uses, or use a subscription you already hav
+> L18: your own computer or server. Agents start on their own and do the work, and a second agent can review it. Each job 
+> L20: on GitHub or GitLab, the work stops by default at a proposed change, so what ships stays a person's decision.
 
 ## 星数曲线
 
 ```mermaid
 xychart-beta
-    title "edgehero/pi-dispatch 星数(近 11 点)"
-    x-axis ["2026-11-28", "2026-11-29", "2026-11-30", "2026-12-04", "2026-12-05", "2026-12-06", "2026-12-10", "2026-12-16", "2026-12-17", "2026-12-25", "2026-12-27"]
-    y-axis "stars" 198 --> 207
-    line [199, 200, 201, 202, 203, 202, 203, 204, 205, 206, 206]
+    title "edgehero/pi-dispatch 星数(近 10 点)"
+    x-axis ["2026-11-29", "2026-11-30", "2026-12-04", "2026-12-05", "2026-12-06", "2026-12-10", "2026-12-16", "2026-12-17", "2026-12-25", "2026-12-28"]
+    y-axis "stars" 199 --> 207
+    line [200, 201, 202, 203, 202, 203, 204, 205, 206, 206]
 ```
 
-2026-11-28 199 → 2026-12-27 206（+7）
+2026-11-29 200 → 2026-12-28 206（+6）
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-27 · 置信度 mid · 依据 README sha `7492033d2685` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-28 · 置信度 mid · 依据 README sha `037bdae98779` · [字段定义](../../DATASET.md)*

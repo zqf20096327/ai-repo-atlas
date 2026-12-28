@@ -41,6 +41,18 @@
 > L13: This project does neither: the PC is only **storage + keyboard + display**. Every layer, every matmul, every
 > L14: dequantization runs on the two Xtensa cores.
 
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "Zengxiang4135/esp32-s3-qwen-0.5b 星数(近 2 点)"
+    x-axis ["2026-12-27", "2026-12-28"]
+    y-axis "stars" 2 --> 4
+    line [3, 3]
+```
+
+2026-12-27 3 → 2026-12-28 3（+0）
+
 
 ---
 *卡片 v1 · prompt 1.4 · 生成 2026-12-26 · 置信度 mid · 依据 README sha `9d25ad5646ba` · [字段定义](../../DATASET.md)*

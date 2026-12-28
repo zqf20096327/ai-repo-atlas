@@ -45,13 +45,13 @@
 
 ```mermaid
 xychart-beta
-    title "z7b2h5/muse-wechat-fast-reply 星数(近 2 点)"
-    x-axis ["2026-12-25", "2026-12-27"]
-    y-axis "stars" 11 --> 16
-    line [12, 15]
+    title "z7b2h5/muse-wechat-fast-reply 星数(近 3 点)"
+    x-axis ["2026-12-25", "2026-12-27", "2026-12-28"]
+    y-axis "stars" 11 --> 17
+    line [12, 15, 16]
 ```
 
-2026-12-25 12 → 2026-12-27 15（+3）
+2026-12-25 12 → 2026-12-28 16（+4）
 
 
 ---

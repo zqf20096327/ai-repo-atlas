@@ -2,9 +2,9 @@
 
 ⭐ 86 · Lua · MIT · 推送 2026-12-27 · [GitHub](https://github.com/lambdalisue/nvim-aibo) · 个人维护
 
-**Neovim 插件：在编辑器内集成并编排 AI CLI 助手**
+**Neovim 内的 AI CLI 助手集成插件，统一管理 claude/codex/ollama 等交互式工具**
 
-纯 Lua 实现的 Neovim 插件，在浮动窗口中运行交互式 CLI 工具并提供透明提示浮层。针对 AI 助手内置支持：Claude（模式切换、verbose、todo 管理）、Codex（transcript 视图、导航）、Ollama（模型补全、thinking 模式），并兼容 Gemini 等 CLI 工具；也可运行编程 REPL 与数据库客户端等任意交互式 CLI。提供命令补全、:AiboSend 缓冲区内容发送、丰富的键位映射与自定义配置。需 Neovim 0.10.0+ 与外部 CLI 工具，README 声明处于 beta 阶段，API 可能变动。
+纯 Lua 编写的 Neovim 插件（要求 0.10.0+），在编辑器内通过浮动窗口与终端控制台运行 AI 助手 CLI（Claude、Codex、Ollama、Rovo）及任意交互式命令行工具（python/node REPL、psql 等）。为支持的 AI 工具提供专用按键映射（模式切换、todo 显示、transcript 查看）、命令/参数/模型名补全，并通过 :AiboSend 将缓冲区内容直接发送到 CLI 会话。README 标注当前处于 beta 阶段，API 与功能可能变化。
 
 ## 筛选速览
 
@@ -20,23 +20,24 @@
 
 ## 能力要点
 
-- 内置 Claude/Codex/Ollama 专门适配（模式切换、transcript、模型补全）
-- 支持任意交互式 CLI 工具（REPL、psql/mysql 等）
-- 工具名/子命令/参数/模型名的智能 Tab 补全
-- :AiboSend 直接将缓冲区内容发送到 CLI 控制台
+- 内置 Claude/Codex/Ollama/Rovo CLI 支持，含工具专用按键映射与补全
+- 支持任意交互式 CLI 工具（REPL、数据库客户端等）
+- 浮动窗口界面与透明提示输入层，:AiboSend 发送缓冲区内容
+- 纯 Lua 实现，支持工具级配置与键位定制
 
 ## 适用场景
 
-- 在 Neovim 中与 Claude/Codex/Ollama CLI 对话编码
-- 在编辑器内运行 Python/Node REPL 或数据库客户端
-- 把选中的代码或错误信息直接发给 AI 助手
+- 在 Neovim 中不切窗口直接与 Claude Code 等 CLI 对话
+- 把当前缓冲区代码片段或报错信息直接发给 AI 助手
+- 在编辑器内管理 python/node REPL 或 psql 等交互式终端
 
 ## 场景标签
 
-`AI 助手` · 领域:对话与助手
+ · 领域:开发者工具/编辑器插件
 
 ## 证据(README 行号)
 
+> L9: AI Bot Integration and Orchestration for Neovim
 > L20: Aibo (from Japanese "companion") is designed as your AI companion in Neovim, providing seamless integration with AI
 > L23: - **Optimized for AI assistants** with built-in support:
 
@@ -45,13 +46,13 @@
 ```mermaid
 xychart-beta
     title "lambdalisue/nvim-aibo 星数(近 2 点)"
-    x-axis ["2026-11-28", "2026-12-27"]
+    x-axis ["2026-11-29", "2026-12-28"]
     y-axis "stars" 85 --> 87
     line [86, 86]
 ```
 
-2026-11-28 86 → 2026-12-27 86（+0）
+2026-11-29 86 → 2026-12-28 86（+0）
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-10-23 · 置信度 high · 依据 README sha `ba8a55b4e41f` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-28 · 置信度 high · 依据 README sha `9c05b50208a4` · [字段定义](../../DATASET.md)*

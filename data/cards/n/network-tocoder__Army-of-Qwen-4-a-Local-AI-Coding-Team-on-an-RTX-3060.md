@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "network-tocoder/Army-of-Qwen-4-a-Local-AI-Coding-Team-on-an-RTX-3060 星数(近 2 点)"
-    x-axis ["2026-12-24", "2026-12-27"]
+    x-axis ["2026-12-24", "2026-12-28"]
     y-axis "stars" 6 --> 8
     line [7, 7]
 ```
 
-2026-12-24 7 → 2026-12-27 7（+0）
+2026-12-24 7 → 2026-12-28 7（+0）
 
 
 ---

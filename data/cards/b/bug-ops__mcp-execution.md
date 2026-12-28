@@ -46,12 +46,12 @@ Rust 编写的 CLI：内省 MCP 服务器后生成每个工具一份的 TypeScri
 ```mermaid
 xychart-beta
     title "bug-ops/mcp-execution 星数(近 2 点)"
-    x-axis ["2026-11-28", "2026-12-27"]
+    x-axis ["2026-11-29", "2026-12-28"]
     y-axis "stars" 47 --> 49
     line [48, 48]
 ```
 
-2026-11-28 48 → 2026-12-27 48（+0）
+2026-11-29 48 → 2026-12-28 48（+0）
 
 
 ---

@@ -47,12 +47,12 @@ Vectara 开源的 Python RAG 评测工具包，核心指标 UMBRELA 与 AutoNugg
 ```mermaid
 xychart-beta
     title "vectara/open-rag-eval 星数(近 2 点)"
-    x-axis ["2026-11-28", "2026-12-27"]
+    x-axis ["2026-11-29", "2026-12-28"]
     y-axis "stars" 427 --> 429
     line [428, 428]
 ```
 
-2026-11-28 428 → 2026-12-27 428（+0）
+2026-11-29 428 → 2026-12-28 428（+0）
 
 
 ---

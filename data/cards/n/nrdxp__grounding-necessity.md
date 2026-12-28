@@ -45,13 +45,13 @@
 
 ```mermaid
 xychart-beta
-    title "nrdxp/grounding-necessity 星数(近 2 点)"
-    x-axis ["2026-12-26", "2026-12-27"]
-    y-axis "stars" 50 --> 71
-    line [51, 70]
+    title "nrdxp/grounding-necessity 星数(近 3 点)"
+    x-axis ["2026-12-26", "2026-12-27", "2026-12-28"]
+    y-axis "stars" 49 --> 74
+    line [51, 70, 72]
 ```
 
-2026-12-26 51 → 2026-12-27 70（+19）
+2026-12-26 51 → 2026-12-28 72（+21）
 
 
 ---

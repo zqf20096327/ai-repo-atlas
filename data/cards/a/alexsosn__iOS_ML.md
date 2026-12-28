@@ -40,6 +40,18 @@
 > L5: Curated list of resources for iOS developers in following topics:
 > L13: This list consists mainly of libraries written in Objective-C, Swift, C, C++, JavaScript and some other languages t
 
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "alexsosn/iOS_ML 星数(近 2 点)"
+    x-axis ["2026-12-27", "2026-12-28"]
+    y-axis "stars" 1426 --> 1428
+    line [1427, 1427]
+```
+
+2026-12-27 1,427 → 2026-12-28 1,427（+0）
+
 
 ---
 *卡片 v1 · prompt 1.4 · 生成 2026-12-27 · 置信度 high · 依据 README sha `a9b8bef907e8` · [字段定义](../../DATASET.md)*

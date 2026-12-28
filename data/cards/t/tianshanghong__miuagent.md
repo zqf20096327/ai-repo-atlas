@@ -42,6 +42,18 @@ miuAgent 在浏览器 Web Worker 中完整运行 DeepSeek Harness（dsh）agent 
 > L25: |Capability|miuAgent (Browser-Local)|`npx @deepseek-ai/dsh web` (Local Node.js)|Cloud VM / VPS|
 > L47: - **Runtime model:** the dsh plugin tree and shell execute inside a dedicated browser Web Worker; browser storage A
 
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "tianshanghong/miuagent 星数(近 2 点)"
+    x-axis ["2026-12-27", "2026-12-28"]
+    y-axis "stars" 3 --> 8
+    line [4, 7]
+```
+
+2026-12-27 4 → 2026-12-28 7（+3）
+
 
 ---
 *卡片 v1 · prompt 1.4 · 生成 2026-12-26 · 置信度 high · 依据 README sha `70f28613dca4` · [字段定义](../../DATASET.md)*

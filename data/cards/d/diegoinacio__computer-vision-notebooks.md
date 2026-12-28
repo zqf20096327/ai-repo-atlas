@@ -44,12 +44,12 @@
 ```mermaid
 xychart-beta
     title "diegoinacio/computer-vision-notebooks 星数(近 2 点)"
-    x-axis ["2026-11-28", "2026-12-27"]
+    x-axis ["2026-11-29", "2026-12-28"]
     y-axis "stars" 131 --> 133
     line [132, 132]
 ```
 
-2026-11-28 132 → 2026-12-27 132（+0）
+2026-11-29 132 → 2026-12-28 132（+0）
 
 
 ---

@@ -46,12 +46,12 @@ Plumb-Link 是一个面向嵌入式 Linux 开发的可插拔 AI 技能集框架�
 ```mermaid
 xychart-beta
     title "kayembemike/plugforge-embedded 星数(近 2 点)"
-    x-axis ["2026-11-28", "2026-12-27"]
+    x-axis ["2026-11-29", "2026-12-28"]
     y-axis "stars" 52 --> 54
     line [53, 53]
 ```
 
-2026-11-28 53 → 2026-12-27 53（+0）
+2026-11-29 53 → 2026-12-28 53（+0）
 
 
 ---

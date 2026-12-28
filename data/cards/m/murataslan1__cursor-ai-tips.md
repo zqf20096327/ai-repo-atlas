@@ -44,13 +44,13 @@
 
 ```mermaid
 xychart-beta
-    title "murataslan1/cursor-ai-tips 星数(近 3 点)"
-    x-axis ["2026-11-28", "2026-11-29", "2026-12-27"]
-    y-axis "stars" 243 --> 246
-    line [245, 244, 244]
+    title "murataslan1/cursor-ai-tips 星数(近 2 点)"
+    x-axis ["2026-11-29", "2026-12-28"]
+    y-axis "stars" 243 --> 245
+    line [244, 244]
 ```
 
-2026-11-28 245 → 2026-12-27 244（-1）
+2026-11-29 244 → 2026-12-28 244（+0）
 
 
 ---

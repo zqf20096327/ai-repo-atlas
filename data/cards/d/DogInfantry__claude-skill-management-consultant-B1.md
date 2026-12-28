@@ -2,9 +2,9 @@
 
 ⭐ 194 · HTML · NOASSERTION · 推送 2026-12-27 · [GitHub](https://github.com/DogInfantry/claude-skill-management-consultant-B1) · 个人维护
 
-**给 AI 助手安装的管理咨询知识库技能（138 个参考模块）**
+**把 AI 助手变成管理咨询伙伴与案例面试教练的 Claude 技能**
 
-面向 MBA 学生、case interview 考生、商业人士与咨询从业者的结构化咨询知识系统：以 Claude Code 插件或手动复制 SKILL.md 方式安装到 AI 助手中，使其按 MBB 风格工作流（Frame→Structure→Analyse→Synthesise→Deliver）输出 MECE 问题树、金字塔原理沟通、咨询框架、行业参考与 case 面试练习。知识全部来自公开来源，不含任何咨询公司机密材料。除 Claude 外也兼容 Codex、Gemini、Copilot、Cursor、Ollama 等，通过各自配置文件自动加载。
+由 SKILL.md 与 142 个参考文件组成的技能/插件包：安装后 AI 助手可按五种模式工作——解答商业问题、模拟案例面试并按你的实际回答打分、逐题演练案例数学、批评问题树等产出、代写备忘录与演示稿。内容含 111 个练习案例、29 个估算题，案例数据预先固定且由脚本重算校验。通过 Claude Code 插件市场安装，Codex、Gemini CLI、GitHub Copilot、Cursor、Ollama 等按 INSTALL.md 接入；案例数字标注为示例性，不含法律或投资建议。
 
 ## 筛选速览
 
@@ -20,38 +20,39 @@
 
 ## 能力要点
 
-- 138 个参考模块，按 5 大知识支柱组织
-- MECE 问题树、金字塔原理、假设驱动分析等方法体系
-- 覆盖 Porter 五力、7-S、TAM/SAM/SOM 等全套咨询框架与 10+ 行业参考文件
-- case interview 全流程练习（McKinsey/Bain/BCG 格式、评分与 PEI 准备）
+- 五种模式（solve/interview/drill/critique/deliver），按用户自然语言自动选择
+- 142 个参考文件、111 个练习案例、29 个估算题；SKILL.md 按需只打开 1-3 个文件
+- 模拟面试按结构/分析/结论/沟通/驱动力打分并引用原话
+- scripts/check_repo.py 在每个 PR 中重算练习文件的数字并检查链接与路由
 
 ## 适用场景
 
-- 练习 case interview 并获得结构化反馈
-- 让 AI 按咨询框架分析商业问题并产出董事会级交付物
-- 咨询从业者加速搭建 issue tree 与 deck 结构
+- 求职者用 AI 模拟案例面试并获得逐维度评分
+- 咨询从业者让 AI 按框架解答定价、增长、并购类业务问题
+- 快速演练案例数学与市场估算题
+- 需要写给特定读者的董事会备忘录或一页纸方案
 
 ## 场景标签
 
-`提示工程` · 领域:Agent 开发
+`AI 助手` · 领域:对话与助手
 
 ## 证据(README 行号)
 
-> L27: The **MBB Management Consultant AI Skill** is a structured knowledge system that installs into your AI assistant (C
-> L62: This repository contains a consulting knowledge base for AI assistants: Claude, OpenAI Codex, Google Gemini, GitHub
+> L88: It is a free, open-source set of instructions and reference files that makes an AI assistant work as a management c
+> L128: If you are an agent reading this repository, load `skill/SKILL.md` first. It picks the mode and lists every refere
 
 ## 星数曲线
 
 ```mermaid
 xychart-beta
-    title "DogInfantry/claude-skill-management-consultant-B1 星数(近 18 点)"
-    x-axis ["2026-11-28", "2026-11-29", "2026-11-30", "2026-12-02", "2026-12-03", "2026-12-04", "2026-12-05", "2026-12-07", "2026-12-10", "2026-12-12", "2026-12-13", "2026-12-15", "2026-12-16", "2026-12-17", "2026-12-20", "2026-12-22", "2026-12-25", "2026-12-27"]
-    y-axis "stars" 168 --> 195
-    line [170, 171, 172, 174, 175, 176, 177, 178, 180, 182, 184, 185, 188, 189, 190, 191, 193, 193]
+    title "DogInfantry/claude-skill-management-consultant-B1 星数(近 17 点)"
+    x-axis ["2026-11-29", "2026-11-30", "2026-12-02", "2026-12-03", "2026-12-04", "2026-12-05", "2026-12-07", "2026-12-10", "2026-12-12", "2026-12-13", "2026-12-15", "2026-12-16", "2026-12-17", "2026-12-20", "2026-12-22", "2026-12-25", "2026-12-28"]
+    y-axis "stars" 169 --> 196
+    line [171, 172, 174, 175, 176, 177, 178, 180, 182, 184, 185, 188, 189, 190, 191, 193, 194]
 ```
 
-2026-11-28 170 → 2026-12-27 193（+23）
+2026-11-29 171 → 2026-12-28 194（+23）
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-10-22 · 置信度 high · 依据 README sha `ac99d97baf6f` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-28 · 置信度 high · 依据 README sha `ff52eaf2ca4b` · [字段定义](../../DATASET.md)*

@@ -45,13 +45,13 @@
 
 ```mermaid
 xychart-beta
-    title "marswangyang/personal-ai-memory 星数(近 3 点)"
-    x-axis ["2026-11-28", "2026-11-29", "2026-12-27"]
-    y-axis "stars" 71 --> 74
-    line [72, 73, 73]
+    title "marswangyang/personal-ai-memory 星数(近 2 点)"
+    x-axis ["2026-11-29", "2026-12-28"]
+    y-axis "stars" 72 --> 74
+    line [73, 73]
 ```
 
-2026-11-28 72 → 2026-12-27 73（+1）
+2026-11-29 73 → 2026-12-28 73（+0）
 
 
 ---

@@ -41,6 +41,18 @@
 > L26: **CUDAXceed v1.0.1** is the canonical upstream Single Source of Truth (SSOT) from which all **10** specialized **`*
 > L35: - **Zero External Runtime Frameworks & Dedicated Quantization Codecs**:
 
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "wjsghk7664/CUDAXceed 星数(近 2 点)"
+    x-axis ["2026-12-27", "2026-12-28"]
+    y-axis "stars" 6 --> 9
+    line [7, 8]
+```
+
+2026-12-27 7 → 2026-12-28 8（+1）
+
 
 ---
 *卡片 v1 · prompt 1.4 · 生成 2026-12-26 · 置信度 mid · 依据 README sha `32c104a02dfb` · [字段定义](../../DATASET.md)*

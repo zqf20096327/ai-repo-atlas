@@ -2,9 +2,9 @@
 
 ⭐ 99 · MIT · 推送 2026-12-27 · [GitHub](https://github.com/iamaanahmad/everything-muse) · [官网](https://muse.ai/) · 个人维护
 
-**Meta Muse AI agent 及周边工具的社区指南合集**
+**Meta Muse 个人 AI agent 的第三方社区指南与资源清单**
 
-围绕 Meta 个人 AI agent Muse 的独立社区文档项目：以 17 篇编号指南组织，覆盖 muse.ai 消费端用法、Muse Code CLI、Meta Model API（Spark/Wonder/Ember/Image 等）、连接器平台、MCP 服务器、Chrome 扩展与 Poppy 协议，附可复制粘贴的 prompt 与代码示例。明确声明与 Meta 无隶属关系，每条论断附官方来源链接，未验证内容标注 UNVERIFIED，MIT 许可。
+独立社区维护的 Muse 生态指南，覆盖 Muse 个人 agent、Muse Code CLI、Meta Model API、连接器与 MCP、Chrome 扩展、Poppy 协议、提示词与技能等 17 篇文档。采用来源分级标注机制（官方来源引用/社区报告/未验证），将官方信息与未证实说法区分。面向普通用户、创作者、企业与开发者，按角色提供快速入门路径与按受众分组的用例。为非官方项目，声明与 Meta 无隶属关系。
 
 ## 筛选速览
 
@@ -20,16 +20,17 @@
 
 ## 能力要点
 
-- 17 篇编号指南覆盖 Muse 消费用法与开发者接入（CLI/API/连接器/MCP）
-- Meta Model API 接入示例，兼容 OpenAI 与 Anthropic SDK
-- 社区邀请码目录与兑换指南
-- 声明独立项目、来源可溯、未验证内容标注 UNVERIFIED
+- 17 篇分主题指南覆盖 Muse 生态各组件
+- 来源三级标注：官方引用/社区报告/未验证
+- 按角色（用户/创作者/企业/开发者）组织的快速入门
+- 附可复制的提示词库与社区技能/插件目录
 
 ## 适用场景
 
-- 想上手 Meta Muse 并按场景查找 prompt 与用法指南
-- 把 Muse 接入自己的应用或 MCP 服务器
-- 想在其他编码 agent 中使用 Meta 模型
+- 上手 Muse agent 处理日常任务、图像、文档与报告
+- 开发者通过 Meta Model API 调用 Muse 系列模型
+- 企业让自己的服务通过 Poppy 协议和连接器接入 Muse
+- 查找 Muse 的社区提示词、技能与邀请码资源
 
 ## 场景标签
 
@@ -38,20 +39,21 @@
 ## 证据(README 行号)
 
 > L7: **Everything Muse** is a free, source-backed guide to **Muse** (Meta's personal AI agent at muse.ai) and the tools a
-> L130: ├── docs/        17 guides (numbered 01 to 17)
+> L9: It covers how to use Muse for everyday tasks, image creation, video, social media management, scheduling, PDFs and r
+> L11: > Independent community project. Not affiliated with or endorsed by Meta. The guide distinguishes official-source c
 
 ## 星数曲线
 
 ```mermaid
 xychart-beta
-    title "iamaanahmad/everything-muse 星数(近 13 点)"
-    x-axis ["2026-12-10", "2026-12-12", "2026-12-13", "2026-12-14", "2026-12-15", "2026-12-17", "2026-12-18", "2026-12-19", "2026-12-21", "2026-12-22", "2026-12-25", "2026-12-26", "2026-12-27"]
-    y-axis "stars" 15 --> 103
-    line [22, 54, 55, 59, 62, 64, 66, 69, 71, 75, 79, 88, 96]
+    title "iamaanahmad/everything-muse 星数(近 14 点)"
+    x-axis ["2026-12-10", "2026-12-12", "2026-12-13", "2026-12-14", "2026-12-15", "2026-12-17", "2026-12-18", "2026-12-19", "2026-12-21", "2026-12-22", "2026-12-25", "2026-12-26", "2026-12-27", "2026-12-28"]
+    y-axis "stars" 15 --> 106
+    line [22, 54, 55, 59, 62, 64, 66, 69, 71, 75, 79, 88, 96, 99]
 ```
 
-2026-12-10 22 → 2026-12-27 96（+74）
+2026-12-10 22 → 2026-12-28 99（+77）
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-27 · 置信度 high · 依据 README sha `128a8d6430d3` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-28 · 置信度 high · 依据 README sha `5cbd6ba9eb18` · [字段定义](../../DATASET.md)*

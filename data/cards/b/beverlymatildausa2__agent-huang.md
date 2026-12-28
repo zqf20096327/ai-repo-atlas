@@ -41,6 +41,18 @@ Chrome (Manifest V3) 扩展形式的浏览器 agent，驻留侧栏，可点击�
 > L5: Meet Agent Huang — a free, browser-native AI agent for Chrome (Manifest V3) that lives in your sidebar and actually 
 > L9: Works with any OpenAI-compatible API (NVIDIA NIM, OpenAI, Claude, Gemini, OpenRouter, local servers, etc.). Grab a f
 
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "beverlymatildausa2/agent-huang 星数(近 2 点)"
+    x-axis ["2026-12-27", "2026-12-28"]
+    y-axis "stars" 12 --> 14
+    line [13, 13]
+```
+
+2026-12-27 13 → 2026-12-28 13（+0）
+
 
 ---
 *卡片 v1 · prompt 1.4 · 生成 2026-12-26 · 置信度 high · 依据 README sha `54bee7dda439` · [字段定义](../../DATASET.md)*

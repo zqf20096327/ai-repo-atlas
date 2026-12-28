@@ -2,9 +2,9 @@
 
 ⭐ 69 · HCL · MIT · 推送 2026-12-27 · [GitHub](https://github.com/langfuse/langfuse-terraform-aws) · 组织维护
 
-**在 AWS 上以 Terraform 模块形式部署 Langfuse 可观测平台**
+**在 AWS 上一键部署 Langfuse 可观测平台的 Terraform 模块**
 
-面向需要在自有 AWS 账号中自托管 Langfuse 的团队：该 Terraform 模块在 EKS（Fargate）上部署开源 LLM 可观测平台 Langfuse，使用托管服务（Route53、ACM、EFS、Lambda 等）组成生产级部署。支持复用已有 VPC、可选启用 AI 网关、代码评测 Lambda 执行器、AI 功能（agent 与 Ask AI 所需的实例级模型）以及 Lambda MicroVM agent 沙箱。文档说明了首装时 CoreDNS 与 ClickHouse PVC 的调度竞态问题及处理命令。
+Terraform 模块，在 AWS 上通过 EKS Fargate、Helm 部署开源 LLM 可观测平台 Langfuse，覆盖 Route53 DNS、ACM 证书、VPC（新建或复用现有 VPC）等基础设施。提供可配置的容器资源分配、代码评估 Lambda 执行器（隔离 VPC）、AI 功能接入（可配置 Anthropic/OpenAI key 或 Bedrock 凭证链，含 IAM 权限授予）以及 Lambda MicroVM agent 沙箱。文档说明首装的 CoreDNS 与 ClickHouse 调度竞态问题的处理步骤，并给出模块升级时的状态迁移说明。
 
 ## 筛选速览
 
@@ -20,16 +20,16 @@
 
 ## 能力要点
 
-- 一键 Terraform 模块在 EKS Fargate 上部署 Langfuse 全栈
-- 支持复用已有 VPC 与子网，并自动打 Kubernetes 所需子网标签
-- 可选启用 AI 网关、代码评测执行器与 Lambda MicroVM agent 沙箱
-- AI 功能支持 Bedrock、Anthropic、OpenAI 等模型来源配置
+- Terraform 模块方式在 AWS 上部署 Langfuse（EKS Fargate + Helm）
+- 支持新建 VPC 或接入已有 VPC，自动处理子网 Kubernetes 标签
+- 可选启用代码评估执行器与 agent 沙箱（隔离 VPC、deny-all 安全组）
+- AI 功能支持 Anthropic/OpenAI key 或 Bedrock 凭证链与 IAM 权限配置
 
 ## 适用场景
 
-- 在企业自有 AWS 账号中自托管 Langfuse 可观测平台
-- 复用既有 VPC 与子网部署 Langfuse
-- 为 Langfuse 的 agent 与代码评测功能配置隔离执行环境
+- 在 AWS 自托管 Langfuse 做 LLM 应用可观测
+- 用基础设施即代码方式管理 Langfuse 生产部署
+- 为 Langfuse 的 AI 功能与 agent 沙箱配置隔离的执行环境
 
 ## 场景标签
 
@@ -38,21 +38,20 @@
 ## 证据(README 行号)
 
 > L5: This repository contains a Terraform module for deploying Langfuse - the open-source LLM observability platform - on
-> L96: When `enable_ai_gateway = true`, the module also deploys the Langfuse AI gateway in EKS Fargate behind a dedicated 
-> L147: Langfuse's AI features — the in-app agent and Ask AI in the filter search bar — need one
+> L6: This module aims to provide a production-ready, secure, and scalable deployment using managed services whenever poss
 
 ## 星数曲线
 
 ```mermaid
 xychart-beta
     title "langfuse/langfuse-terraform-aws 星数(近 5 点)"
-    x-axis ["2026-11-28", "2026-12-04", "2026-12-07", "2026-12-18", "2026-12-27"]
+    x-axis ["2026-11-29", "2026-12-04", "2026-12-07", "2026-12-18", "2026-12-28"]
     y-axis "stars" 65 --> 70
     line [66, 67, 68, 69, 69]
 ```
 
-2026-11-28 66 → 2026-12-27 69（+3）
+2026-11-29 66 → 2026-12-28 69（+3）
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-23 · 置信度 high · 依据 README sha `ab8948e22bba` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-28 · 置信度 high · 依据 README sha `f14be81c49b4` · [字段定义](../../DATASET.md)*

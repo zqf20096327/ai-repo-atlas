@@ -40,6 +40,18 @@
 > L7: **Does a Russian claim follow from the text?** Give this local verifier a passage and up to eight claims. It scores 
 > L65: V4 pools Qwen3-1.7B Q8_0 and RuBERT-tiny2 ONNX scores with weights 0.65 and 0.35 in log space. Temperature is 1.25.
 
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "segfltt/qwen3-russian-nli-critic 星数(近 2 点)"
+    x-axis ["2026-12-27", "2026-12-28"]
+    y-axis "stars" 2 --> 4
+    line [3, 3]
+```
+
+2026-12-27 3 → 2026-12-28 3（+0）
+
 
 ---
 *卡片 v1 · prompt 1.4 · 生成 2026-12-26 · 置信度 high · 依据 README sha `46ebc4e76be1` · [字段定义](../../DATASET.md)*

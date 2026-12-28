@@ -46,12 +46,12 @@ openprotein-python 是 OpenProtein.AI REST API 的 Python 接口库，用于蛋�
 ```mermaid
 xychart-beta
     title "OpenProteinAI/openprotein-python 星数(近 2 点)"
-    x-axis ["2026-11-28", "2026-12-27"]
+    x-axis ["2026-11-29", "2026-12-28"]
     y-axis "stars" 16 --> 18
     line [17, 17]
 ```
 
-2026-11-28 17 → 2026-12-27 17（+0）
+2026-11-29 17 → 2026-12-28 17（+0）
 
 
 ---

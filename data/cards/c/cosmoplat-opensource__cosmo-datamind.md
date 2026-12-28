@@ -45,13 +45,13 @@
 
 ```mermaid
 xychart-beta
-    title "cosmoplat-opensource/cosmo-datamind 星数(近 4 点)"
-    x-axis ["2026-12-24", "2026-12-25", "2026-12-26", "2026-12-27"]
+    title "cosmoplat-opensource/cosmo-datamind 星数(近 5 点)"
+    x-axis ["2026-12-24", "2026-12-25", "2026-12-26", "2026-12-27", "2026-12-28"]
     y-axis "stars" 12 --> 19
-    line [13, 15, 17, 18]
+    line [13, 15, 17, 18, 18]
 ```
 
-2026-12-24 13 → 2026-12-27 18（+5）
+2026-12-24 13 → 2026-12-28 18（+5）
 
 
 ---

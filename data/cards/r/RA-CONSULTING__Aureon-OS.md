@@ -45,13 +45,13 @@ Aureon OS（Harmonic Nexus Core）是一个 Python 3.11+ 与 Node.js 20 的本�
 
 ```mermaid
 xychart-beta
-    title "RA-CONSULTING/Aureon-OS 星数(近 3 点)"
-    x-axis ["2026-11-28", "2026-11-29", "2026-12-27"]
-    y-axis "stars" 38 --> 41
-    line [39, 40, 40]
+    title "RA-CONSULTING/Aureon-OS 星数(近 2 点)"
+    x-axis ["2026-11-29", "2026-12-28"]
+    y-axis "stars" 39 --> 41
+    line [40, 40]
 ```
 
-2026-11-28 39 → 2026-12-27 40（+1）
+2026-11-29 40 → 2026-12-28 40（+0）
 
 
 ---

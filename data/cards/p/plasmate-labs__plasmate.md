@@ -45,13 +45,13 @@ Plasmate 是以 Rust 编写的浏览器引擎，将 HTML 编译为 Semantic Obje
 
 ```mermaid
 xychart-beta
-    title "plasmate-labs/plasmate 星数(近 3 点)"
-    x-axis ["2026-11-28", "2026-11-29", "2026-12-27"]
-    y-axis "stars" 40 --> 43
-    line [41, 42, 42]
+    title "plasmate-labs/plasmate 星数(近 2 点)"
+    x-axis ["2026-11-29", "2026-12-28"]
+    y-axis "stars" 41 --> 43
+    line [42, 42]
 ```
 
-2026-11-28 41 → 2026-12-27 42（+1）
+2026-11-29 42 → 2026-12-28 42（+0）
 
 
 ---

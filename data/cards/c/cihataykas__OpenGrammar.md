@@ -41,6 +41,18 @@
 > L60: |`Sources/OpenGrammarEngine`|Runs the model with MLX and keeps evaluated prompts, so answers start after about 0.15
 > L24: - A Mac with Apple silicon. The model takes about 4.5 GB of memory while the app runs, so 16 GB or more is recommen
 
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "cihataykas/OpenGrammar 星数(近 2 点)"
+    x-axis ["2026-12-27", "2026-12-28"]
+    y-axis "stars" 3 --> 10
+    line [4, 9]
+```
+
+2026-12-27 4 → 2026-12-28 9（+5）
+
 
 ---
 *卡片 v1 · prompt 1.4 · 生成 2026-12-26 · 置信度 high · 依据 README sha `a1be4c5cdb1d` · [字段定义](../../DATASET.md)*

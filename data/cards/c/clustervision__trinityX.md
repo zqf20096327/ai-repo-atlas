@@ -45,13 +45,13 @@ ClusterVision 开源的集群部署平台 TrinityX 16，通过 Ansible playbook 
 
 ```mermaid
 xychart-beta
-    title "clustervision/trinityX 星数(近 3 点)"
-    x-axis ["2026-11-28", "2026-12-26", "2026-12-27"]
+    title "clustervision/trinityX 星数(近 4 点)"
+    x-axis ["2026-11-29", "2026-12-26", "2026-12-27", "2026-12-28"]
     y-axis "stars" 132 --> 136
-    line [133, 134, 135]
+    line [133, 134, 135, 135]
 ```
 
-2026-11-28 133 → 2026-12-27 135（+2）
+2026-11-29 133 → 2026-12-28 135（+2）
 
 
 ---

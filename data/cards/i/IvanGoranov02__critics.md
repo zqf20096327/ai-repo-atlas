@@ -40,6 +40,18 @@ Critics 是一种软件开发方法/技能包：派 12 种虚构顾客角色（�
 > L5: Critics is a software development method. It sends invented customers into your site, app or demo. They use it in a 
 > L55: - **Not customer research.** The critics are played by a model. They find faults and irritations. They do not prove
 
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "IvanGoranov02/critics 星数(近 2 点)"
+    x-axis ["2026-12-27", "2026-12-28"]
+    y-axis "stars" 3 --> 6
+    line [4, 5]
+```
+
+2026-12-27 4 → 2026-12-28 5（+1）
+
 
 ---
 *卡片 v1 · prompt 1.4 · 生成 2026-12-26 · 置信度 mid · 依据 README sha `ab21fdcac923` · [字段定义](../../DATASET.md)*

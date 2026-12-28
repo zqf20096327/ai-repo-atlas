@@ -46,13 +46,13 @@
 
 ```mermaid
 xychart-beta
-    title "FW1201/Visual-Design-for-Google-Workspace 星数(近 2 点)"
-    x-axis ["2026-12-24", "2026-12-27"]
-    y-axis "stars" 3 --> 12
-    line [4, 11]
+    title "FW1201/Visual-Design-for-Google-Workspace 星数(近 3 点)"
+    x-axis ["2026-12-24", "2026-12-27", "2026-12-28"]
+    y-axis "stars" 3 --> 17
+    line [4, 11, 16]
 ```
 
-2026-12-24 4 → 2026-12-27 11（+7）
+2026-12-24 4 → 2026-12-28 16（+12）
 
 
 ---

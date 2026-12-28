@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "devaineias/firefly-financial-ai 星数(近 2 点)"
-    x-axis ["2026-12-17", "2026-12-27"]
+    x-axis ["2026-12-17", "2026-12-28"]
     y-axis "stars" 2 --> 4
     line [3, 3]
 ```
 
-2026-12-17 3 → 2026-12-27 3（+0）
+2026-12-17 3 → 2026-12-28 3（+0）
 
 
 ---

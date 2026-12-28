@@ -2,9 +2,9 @@
 
 ⭐ 1,719 · Python · MIT · 推送 2026-12-27 · [GitHub](https://github.com/Gradiated/grad) · [官网](https://gradiated.com/docs/training) · 组织维护
 
-**开发者的模型后训练流水线：用生产数据训练专用小模型**
+**开发者用后训练栈：把生产数据训练成任务专用小模型**
 
-grad 是一个开源后训练（post-training）工具栈，围绕 CLI 与多语言 SDK 构建：从 Hugging Face、本地 jsonl/parquet 或 Langfuse/Braintrust/PostHog 等轨迹源导入数据，按预设 recipe（SFT LoRA、Router、决策模型、Embedding 等）训练 100M–27B 参数的小模型，支持训练前估算成本、下载 LoRA 权重或部署，并提供 Trainer API 支持自定义训练循环与 GRPO 等 RL 方法。可本地运行、Kubernetes 自托管或使用托管服务。当前处于 beta，API 与 CLI 参数可能在版本间变更。
+开源后训练（post-training）工具栈，提供 CLI 与 Python/TypeScript/Go/Rust SDK 管理训练任务：导入 Hugging Face 数据集或 Langfuse/LangSmith/Braintrust/PostHog 等生产 trace，套用 SFT、Router、DecisionModel、Embedding 等预置 recipe，训练 100M-27B 参数的 LoRA 小模型，支持成本预估（--plan）、部署或下载适配器权重自行 serve。可本地运行（grad ui）、Kubernetes 自托管或使用托管服务；README 声明处于 beta，API、CLI 参数与 recipe 可能随版本变动。
 
 ## 筛选速览
 
@@ -20,20 +20,21 @@ grad 是一个开源后训练（post-training）工具栈，围绕 CLI 与多语
 
 ## 能力要点
 
-- CLI 管理训练任务，含 --plan 成本预估与免费额度计费
-- 预设 recipe：SFT/DPO/GRPO/Router/DecisionModel/Embedding 等
-- Trainer API 分离本地训练循环与云端 GPU 权重更新
-- Python/TypeScript/Go/Rust 四种 SDK，支持下载 LoRA 适配器自部署
+- 预置训练 recipe：RouterRecipe、DecisionModelRecipe、SFTRecipe、EmbeddingRecipe 等，含成本预估（--plan）
+- 四语言 SDK（Python/TypeScript/Go/Rust）可自动化训练并在 CI 运行
+- Trainer API 支持自定义训练循环与 GRPO/DAPO/GKD/SDFT 等 RL 方法
+- 支持下载 LoRA 权重用 vLLM/SGLang 自行部署，数据与模型归用户所有
 
 ## 适用场景
 
-- 把生产环境的 LLM 调用轨迹转成路由或分类小模型
-- 用自有对话数据 LoRA 微调一个小模型并下载权重自部署
-- 在不自建训练基础设施的情况下运行 RL 训练方法
+- 把生产日志 trace 训练成低成本的路由或决策小模型
+- 对 0.8B 级 Qwen 模型做 SFT 微调并在线观察 loss 曲线
+- 在 Kubernetes 集群自托管训练服务，或本地运行训练 UI
+- 用 Trainer API 在自有算力上跑自定义 RL 训练循环
 
 ## 场景标签
 
-`微调` `强化学习` · 领域:训练与推理
+`微调` `强化学习` `MLOps` · 领域:训练与推理
 
 ## 证据(README 行号)
 
@@ -45,14 +46,14 @@ grad 是一个开源后训练（post-training）工具栈，围绕 CLI 与多语
 
 ```mermaid
 xychart-beta
-    title "Gradiated/grad 星数(近 14 点)"
-    x-axis ["2026-12-10", "2026-12-12", "2026-12-16", "2026-12-17", "2026-12-18", "2026-12-19", "2026-12-20", "2026-12-21", "2026-12-22", "2026-12-23", "2026-12-24", "2026-12-25", "2026-12-26", "2026-12-27"]
-    y-axis "stars" 0 --> 1864
-    line [8, 9, 829, 1128, 1394, 1480, 1509, 1531, 1571, 1607, 1658, 1680, 1684, 1696]
+    title "Gradiated/grad 星数(近 15 点)"
+    x-axis ["2026-12-10", "2026-12-12", "2026-12-16", "2026-12-17", "2026-12-18", "2026-12-19", "2026-12-20", "2026-12-21", "2026-12-22", "2026-12-23", "2026-12-24", "2026-12-25", "2026-12-26", "2026-12-27", "2026-12-28"]
+    y-axis "stars" 0 --> 1890
+    line [8, 9, 829, 1128, 1394, 1480, 1509, 1531, 1571, 1607, 1658, 1680, 1684, 1696, 1719]
 ```
 
-2026-12-10 8 → 2026-12-27 1,696（+1,688）
+2026-12-10 8 → 2026-12-28 1,719（+1,711）
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-26 · 置信度 high · 依据 README sha `85712bece24f` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-28 · 置信度 mid · 依据 README sha `8345b338e5bc` · [字段定义](../../DATASET.md)*

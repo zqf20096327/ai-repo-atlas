@@ -45,13 +45,13 @@
 
 ```mermaid
 xychart-beta
-    title "ApatheticMioz/glimmer-forge 星数(近 2 点)"
-    x-axis ["2026-12-26", "2026-12-27"]
-    y-axis "stars" 10 --> 18
-    line [11, 17]
+    title "ApatheticMioz/glimmer-forge 星数(近 3 点)"
+    x-axis ["2026-12-26", "2026-12-27", "2026-12-28"]
+    y-axis "stars" 10 --> 22
+    line [11, 17, 21]
 ```
 
-2026-12-26 11 → 2026-12-27 17（+6）
+2026-12-26 11 → 2026-12-28 21（+10）
 
 
 ---

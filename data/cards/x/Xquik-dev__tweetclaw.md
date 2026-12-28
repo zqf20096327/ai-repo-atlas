@@ -2,9 +2,9 @@
 
 ⭐ 98 · TypeScript · MIT · 推送 2026-12-27 · [GitHub](https://github.com/Xquik-dev/tweetclaw) · [官网](https://docs.xquik.com/guides/tweetclaw) · 组织维护
 
-**OpenClaw 的 X (Twitter) 数据插件与机器人**
+**为 OpenClaw 提供 X (Twitter) 数据 API 的插件**
 
-TweetClaw 将 Xquik 的 X (Twitter) 数据 API 和爬虫接入 OpenClaw，支持按日期搜索推文、抓取推文、导出关注者列表、监控账号与关键词，以及发推（写入需逐次审批）。读取按结果计费（每条 $0.00015），在 Xquik 自有基础设施上运行，无需 X 开发者账号。通过 openclaw plugins install 安装，支持 ClawHub、npm、版本固定、Nix 模式及 Skills.sh 技能安装。提供 explore 本地目录工具与 tweetclaw 调用工具，另有 MCP 端点供远程客户端使用。
+TweetClaw 将 Xquik 的 X (Twitter) 数据 API 与爬取能力接入 OpenClaw，作为插件与技能发布：支持按日期搜索推文、抓取推文与用户资料、导出关注者列表、监控账号关键词，以及经人工逐次批准后发推与回复。读取按量计费（每条结果 $0.00015），支持 API key 预付、MPP HTTP 402 按次支付与预付游客钱包三种付费方式；写操作通过工具暴露开关与逐次审批两道门控。另提供独立于插件的 MCP 接入端点。
 
 ## 筛选速览
 
@@ -20,17 +20,17 @@ TweetClaw 将 Xquik 的 X (Twitter) 数据 API 和爬虫接入 OpenClaw，支持
 
 ## 能力要点
 
-- 提供推文搜索、抓取、关注者导出、账号监控与发推能力
-- 写入、DM 回复等操作需逐次审批（双门控信任模型）
-- 支持预付额度、MPP 机器支付协议（Tempo USDC）与访客钱包三种付费方式
-- 提供免费本地 API 目录搜索工具 explore 与 MCP 端点
+- OpenClaw 插件形式安装：openclaw plugins install clawhub:@xquik/tweetclaw
+- 写操作需逐次审批，工具需加入 tools.alsoAllow 才启用
+- 三种付费路径：预付 API key、MPP USDC 按次支付、游客钱包
+- 免费本地 explore 目录可在无网络下检索可用 API 路由
 
 ## 适用场景
 
-- 让 OpenClaw agent 自然语言搜索和抓取推文
-- 导出 X 账号的关注者/关注列表
-- 自动回复和发推且每次写入需人工确认
-- 监控指定账号或关键词并接收提醒
+- 让 OpenClaw 代理按日期搜索并整理推文
+- 批量导出某账号的关注者名单
+- 经审批后自动回复或发布推文
+- 通过 MCP 端点在远程客户端调用 X 数据 API
 
 ## 场景标签
 
@@ -39,6 +39,7 @@ TweetClaw 将 Xquik 的 X (Twitter) 数据 API 和爬虫接入 OpenClaw，支持
 ## 证据(README 行号)
 
 > L6: TweetClaw brings the Xquik X (Twitter) data API and Twitter scraper to OpenClaw, documented at docs.xquik.com.
+> L8: Use this OpenClaw Twitter plugin and OpenClaw X (Twitter) skill by Xquik.
 > L25: openclaw plugins install clawhub:@xquik/tweetclaw
 
 ## 星数曲线
@@ -46,13 +47,13 @@ TweetClaw 将 Xquik 的 X (Twitter) 数据 API 和爬虫接入 OpenClaw，支持
 ```mermaid
 xychart-beta
     title "Xquik-dev/tweetclaw 星数(近 3 点)"
-    x-axis ["2026-11-28", "2026-12-16", "2026-12-27"]
+    x-axis ["2026-11-29", "2026-12-16", "2026-12-28"]
     y-axis "stars" 96 --> 99
     line [97, 98, 98]
 ```
 
-2026-11-28 97 → 2026-12-27 98（+1）
+2026-11-29 97 → 2026-12-28 98（+1）
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-26 · 置信度 high · 依据 README sha `abfc6291afc2` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-28 · 置信度 high · 依据 README sha `c1c28de8f6b5` · [字段定义](../../DATASET.md)*

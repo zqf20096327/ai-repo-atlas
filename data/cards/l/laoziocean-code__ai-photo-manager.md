@@ -44,13 +44,13 @@
 
 ```mermaid
 xychart-beta
-    title "laoziocean-code/ai-photo-manager 星数(近 3 点)"
-    x-axis ["2026-11-28", "2026-12-09", "2026-12-27"]
+    title "laoziocean-code/ai-photo-manager 星数(近 4 点)"
+    x-axis ["2026-11-29", "2026-12-09", "2026-12-27", "2026-12-28"]
     y-axis "stars" 35 --> 38
-    line [36, 37, 36]
+    line [36, 37, 36, 36]
 ```
 
-2026-11-28 36 → 2026-12-27 36（+0）
+2026-11-29 36 → 2026-12-28 36（+0）
 
 
 ---

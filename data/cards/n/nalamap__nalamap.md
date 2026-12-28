@@ -46,12 +46,12 @@ NaLaMap 是开源 Web 应用，由 Python FastAPI 后端与 Next.js 前端组成
 ```mermaid
 xychart-beta
     title "nalamap/nalamap 星数(近 2 点)"
-    x-axis ["2026-11-28", "2026-12-27"]
+    x-axis ["2026-11-29", "2026-12-28"]
     y-axis "stars" 19 --> 21
     line [20, 20]
 ```
 
-2026-11-28 20 → 2026-12-27 20（+0）
+2026-11-29 20 → 2026-12-28 20（+0）
 
 
 ---

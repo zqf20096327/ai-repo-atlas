@@ -41,6 +41,18 @@
 > L7: Karyo is a library that directs the loop of an agent: ask the model, run the tool calls it makes, send the results b
 > L9: Your code calls the model and runs the tools; Karyo never does. It gives your code one request at a time, called a *
 
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "Kohaku-Lab/Karyo 星数(近 2 点)"
+    x-axis ["2026-12-27", "2026-12-28"]
+    y-axis "stars" 3 --> 5
+    line [4, 4]
+```
+
+2026-12-27 4 → 2026-12-28 4（+0）
+
 
 ---
 *卡片 v1 · prompt 1.4 · 生成 2026-12-26 · 置信度 high · 依据 README sha `f6fa4731d733` · [字段定义](../../DATASET.md)*

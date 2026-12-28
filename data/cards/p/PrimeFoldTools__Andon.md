@@ -2,9 +2,9 @@
 
 ⭐ 173 · Python · MIT · 推送 2026-12-27 · [GitHub](https://github.com/PrimeFoldTools/Andon) · [官网](https://primefold.tools) · 个人维护
 
-**给 AI 编码代理加装防伪'done'钩子的精益质量工具包**
+**给 AI 编码 agent 加质量防错钩子，杜绝无证据的完成声明**
 
-由制造业操作员构建的精益质量系统，以 Claude Code/Codex 插件形式提供 Stop/UserPromptSubmit/PreToolUse 三类钩子：claim-check 钩子检测完成声明并核对同会话验证记录，pipe-guard 钩子拦截会掩盖退出状态的管道命令，auto-orient 钩子会话开始时读取 memory/MEMORY.md。配套缺陷台账（defect→根因→对策→结果）与五名 agent 简报。核心脚本仅用 Python 标准库，无依赖；README 自述验证匹配为词元重叠、不构成真实证明。
+借鉴精益生产的开源操作套件：以 Stop/UserPromptSubmit/PreToolUse 三类钩子拦截 AI 编码 agent 的典型失误——无验证记录的 "done" 声明、会话开始丢失上下文、隐藏退出状态的管道命令。核心机制是把反复出现的缺陷记录为“缺陷→根因→防错措施→结果”条目，并以测试套件强制复查控制措施。以 Claude Code / Codex 插件安装，或手动复制模板与脚本；脚本仅依赖 Python 标准库。钩子默认 warn 模式，block 模式需自行验证后启用。
 
 ## 筛选速览
 
@@ -20,16 +20,16 @@
 
 ## 能力要点
 
-- claim-check 钩子拦截无验证记录的"done"声明（warn/block 模式）
-- pipe-guard 钩子拦截 pytest|tail 等掩盖退出码的命令
-- 四层结构：memory 文件→CLAUDE.md→钩子→agent 团队，逐层可选
-- 缺陷台账带 verdict 与复查日期，逾期未复查控制项即测试失败
+- claim-check Stop 钩子检测完成声明并核对验证记录（warn/block 模式）
+- pipe-guard 钩子拦截隐藏退出状态的测试命令（默认关闭）
+- MEMORY.md 结构化记忆文件 + 自动在会话开始读取
+- Defect Ledger 记录真实缺陷并对失效控制强制失败测试
 
 ## 适用场景
 
-- 让 Claude Code/Codex 声称完成前必须留下验证记录
-- 为多会话并行开发建立共享记忆与防漂移机制
-- 把反复出现的 AI 错误固化为钩子/测试类对策
+- 让 Claude Code/Codex 不再无验证就声称任务完成
+- 跨会话保留项目决策与规则，避免 agent 重复犯错
+- 并行多会话时防止文件冲突与上下文漂移
 
 ## 场景标签
 
@@ -38,21 +38,21 @@
 ## 证据(README 行号)
 
 > L5: A Lean *quality system* for AI-assisted work — operators turn recurring defects into countermeasures. Built by a man
-> L90: - **Hooks, on at once:** the claim-check Stop hook in **warn** mode, the auto-orient UserPromptSubmit hook (it read
-> L126: |Claude Code|plugin (above)|yes|
+> L60: The claim-check hook detects some completion phrases and checks their verification entries. In block mode, a failed
+> L81: ## Install as a Claude Code plugin
 
 ## 星数曲线
 
 ```mermaid
 xychart-beta
     title "PrimeFoldTools/Andon 星数(近 5 点)"
-    x-axis ["2026-11-28", "2026-12-02", "2026-12-03", "2026-12-12", "2026-12-27"]
+    x-axis ["2026-11-29", "2026-12-02", "2026-12-03", "2026-12-12", "2026-12-28"]
     y-axis "stars" 169 --> 174
     line [170, 171, 172, 173, 173]
 ```
 
-2026-11-28 170 → 2026-12-27 173（+3）
+2026-11-29 170 → 2026-12-28 173（+3）
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-23 · 置信度 high · 依据 README sha `8e73a8ea92a4` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-28 · 置信度 high · 依据 README sha `caee2778740e` · [字段定义](../../DATASET.md)*

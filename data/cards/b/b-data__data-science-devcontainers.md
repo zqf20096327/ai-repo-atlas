@@ -47,12 +47,12 @@ b-data GmbH 维护的一组 Data Science 开发容器，覆盖 Julia、Python、
 ```mermaid
 xychart-beta
     title "b-data/data-science-devcontainers 星数(近 2 点)"
-    x-axis ["2026-11-28", "2026-12-27"]
+    x-axis ["2026-11-29", "2026-12-28"]
     y-axis "stars" 40 --> 42
     line [41, 41]
 ```
 
-2026-11-28 41 → 2026-12-27 41（+0）
+2026-11-29 41 → 2026-12-28 41（+0）
 
 
 ---

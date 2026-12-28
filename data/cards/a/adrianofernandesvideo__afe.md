@@ -45,13 +45,13 @@ AFE 是一款在浏览器中运行的 HTML 作品可视化编辑器，针对固�
 
 ```mermaid
 xychart-beta
-    title "adrianofernandesvideo/afe 星数(近 3 点)"
-    x-axis ["2026-11-28", "2026-11-29", "2026-12-27"]
-    y-axis "stars" 2 --> 5
-    line [3, 4, 4]
+    title "adrianofernandesvideo/afe 星数(近 2 点)"
+    x-axis ["2026-11-29", "2026-12-28"]
+    y-axis "stars" 3 --> 5
+    line [4, 4]
 ```
 
-2026-11-28 3 → 2026-12-27 4（+1）
+2026-11-29 4 → 2026-12-28 4（+0）
 
 
 ---

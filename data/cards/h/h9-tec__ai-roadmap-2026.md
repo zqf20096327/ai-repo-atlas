@@ -2,9 +2,9 @@
 
 ⭐ 260 · Python · CC-BY-4.0 · 推送 2026-12-27 · [GitHub](https://github.com/h9-tec/ai-roadmap-2026) · 个人维护
 
-**AI 工程师学习路线图：五层进阶路径配免费资源与小项目**
+**面向程序员的 25 周 LLM 应用工程学习路线图**
 
-面向初学者的 AI 工程师学习路线图，将学习路径分为 Foundations、LLM Engineering、Agents、Evaluation、Production 五层，每层以一个 mini-project 收尾（如 LLM proxy API、带引用的文档问答、研究 agent）。基于 2026 年市场分析，聚焦 RAG、Agents、Evals 三项技能。按每周约 10 小时估算，五层约需 25 周，另提供 12 周示例计划。资源链接经过验证且免费，内容以 CC BY 4.0 许可发布。
+面向已有编程经验者的应用型 AI 工程学习路线，按 Foundations、LLM Engineering、Evaluation、Agents、Production 五层组织，约 25 周 250 小时。全部层级围绕同一个文档助手服务扩展，每层含里程碑、学习资源、测试与产出物；配套可离线运行的 capstone 脚手架、固定语料与基准测试。真实 API、托管服务与 GPU 为可选项，可能产生费用。CC BY 4.0 许可。
 
 ## 筛选速览
 
@@ -20,38 +20,38 @@
 
 ## 能力要点
 
-- 五层结构：Foundations → Production(LLMOps)，每层配 mini-project
-- 所有资源链接经过验证且免费
-- 提供 12 周示例计划与逐层两种学习路径
-- 内容以 CC BY 4.0 许可发布
+- 五层结构：Foundations、LLM Engineering、Evaluation、Agents、Production
+- 五个层级共享一个文档助手服务，逐层扩展
+- 含可离线运行的 capstone 脚手架、固定语料与基准测试
+- 提供 12 周加速计划及每周学时建议
 
 ## 适用场景
 
-- 从零开始按层进阶成为 AI 工程师
-- 按 12 周计划有节奏地学习 RAG、Agents 与 Evals
-- 查找经过验证的免费 AI 工程学习资源
+- 程序员系统转入 LLM 应用工程方向
+- 按里程碑逐层构建并评测一个文档助手
+- 规划 25 周（或 12 周加速）的学习进度
 
 ## 场景标签
 
-`教程课程` `精选清单` · 领域:学习与行业
+`教程课程` · 领域:学习与行业
 
 ## 证据(README 行号)
 
-> L3:  AI Roadmap 2026: from zero to AI engineer in five layers
-> L13:  The route: five lines from Foundations to Production, each with its stations and the project you build at the end
+> L11: A project-first roadmap for **people who already program** and want to build, evaluate, and operate reliable LLM ap
+> L19: Read Start here and clone this repository, then open the capstone starter. All five layers extend one service, a do
 
 ## 星数曲线
 
 ```mermaid
 xychart-beta
-    title "h9-tec/ai-roadmap-2026 星数(近 11 点)"
-    x-axis ["2026-11-28", "2026-12-04", "2026-12-09", "2026-12-14", "2026-12-17", "2026-12-18", "2026-12-19", "2026-12-20", "2026-12-21", "2026-12-26", "2026-12-27"]
-    y-axis "stars" 200 --> 218
-    line [201, 202, 204, 205, 206, 207, 209, 212, 214, 216, 217]
+    title "h9-tec/ai-roadmap-2026 星数(近 12 点)"
+    x-axis ["2026-11-29", "2026-12-04", "2026-12-09", "2026-12-14", "2026-12-17", "2026-12-18", "2026-12-19", "2026-12-20", "2026-12-21", "2026-12-26", "2026-12-27", "2026-12-28"]
+    y-axis "stars" 196 --> 265
+    line [201, 202, 204, 205, 206, 207, 209, 212, 214, 216, 217, 260]
 ```
 
-2026-11-28 201 → 2026-12-27 217（+16）
+2026-11-29 201 → 2026-12-28 260（+59）
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-10-23 · 置信度 high · 依据 README sha `8274a4af84a1` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-28 · 置信度 high · 依据 README sha `e3c6e8ad65e8` · [字段定义](../../DATASET.md)*

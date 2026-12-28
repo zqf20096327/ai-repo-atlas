@@ -42,6 +42,18 @@
 > L13: |“保持时间违例为什么不能靠降频解决？”|用关键词与 512 维 BGE 向量查找相关方法，接入模型后结合资料生成解释|
 > L82: - **在线 API**　支持 DeepSeek、OpenAI 和 Anthropic。CLI 关闭时可直接使用 API。CLI 启用后可设置失败时是否尝试 API。
 
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "Wzhongkai/ucas-vlsi-course-rag 星数(近 2 点)"
+    x-axis ["2026-12-27", "2026-12-28"]
+    y-axis "stars" 2 --> 4
+    line [3, 3]
+```
+
+2026-12-27 3 → 2026-12-28 3（+0）
+
 
 ---
 *卡片 v1 · prompt 1.4 · 生成 2026-12-26 · 置信度 high · 依据 README sha `e6effefed0d6` · [字段定义](../../DATASET.md)*

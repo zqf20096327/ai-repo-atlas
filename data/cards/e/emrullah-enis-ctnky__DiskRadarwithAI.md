@@ -41,6 +41,18 @@
 > L18: Traditional disk analyzers only tell you which folders take up gigabytes of space, leaving you to guess what is saf
 > L24: - **Single-Package, Cross-Platform:** Built with Tauri v2 (Rust + React/TypeScript) for Windows, Linux, and macOS (
 
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "emrullah-enis-ctnky/DiskRadarwithAI 星数(近 2 点)"
+    x-axis ["2026-12-27", "2026-12-28"]
+    y-axis "stars" 2 --> 4
+    line [3, 3]
+```
+
+2026-12-27 3 → 2026-12-28 3（+0）
+
 
 ---
 *卡片 v1 · prompt 1.4 · 生成 2026-12-27 · 置信度 high · 依据 README sha `21d3b24fe950` · [字段定义](../../DATASET.md)*

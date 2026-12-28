@@ -44,13 +44,13 @@
 
 ```mermaid
 xychart-beta
-    title "Harry-2546/rtx-5090-p2p-pex88096-consumer-platform 星数(近 2 点)"
-    x-axis ["2026-12-26", "2026-12-27"]
-    y-axis "stars" 9 --> 17
-    line [10, 16]
+    title "Harry-2546/rtx-5090-p2p-pex88096-consumer-platform 星数(近 3 点)"
+    x-axis ["2026-12-26", "2026-12-27", "2026-12-28"]
+    y-axis "stars" 9 --> 20
+    line [10, 16, 19]
 ```
 
-2026-12-26 10 → 2026-12-27 16（+6）
+2026-12-26 10 → 2026-12-28 19（+9）
 
 
 ---

@@ -46,13 +46,13 @@
 
 ```mermaid
 xychart-beta
-    title "SyntheticAutonomicMind/SAM 星数(近 2 点)"
-    x-axis ["2026-11-28", "2026-12-27"]
+    title "SyntheticAutonomicMind/SAM 星数(近 3 点)"
+    x-axis ["2026-11-29", "2026-12-27", "2026-12-28"]
     y-axis "stars" 131 --> 134
-    line [133, 132]
+    line [133, 132, 132]
 ```
 
-2026-11-28 133 → 2026-12-27 132（-1）
+2026-11-29 133 → 2026-12-28 132（-1）
 
 
 ---

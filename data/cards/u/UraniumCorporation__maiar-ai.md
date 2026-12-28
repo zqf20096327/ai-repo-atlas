@@ -45,12 +45,12 @@ Node.js/TypeScript 的 AI Agent 框架，将智能体抽象为数据摄取触发
 ```mermaid
 xychart-beta
     title "UraniumCorporation/maiar-ai 星数(近 3 点)"
-    x-axis ["2026-11-28", "2026-12-20", "2026-12-27"]
+    x-axis ["2026-11-29", "2026-12-20", "2026-12-28"]
     y-axis "stars" 85 --> 88
     line [86, 87, 87]
 ```
 
-2026-11-28 86 → 2026-12-27 87（+1）
+2026-11-29 86 → 2026-12-28 87（+1）
 
 
 ---

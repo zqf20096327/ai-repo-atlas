@@ -46,12 +46,12 @@ DeepSeek Harness 社区插件，实现 ctx.memory 能力接缝：基于 node:sql
 ```mermaid
 xychart-beta
     title "PerryLink/dsh-memento 星数(近 3 点)"
-    x-axis ["2026-11-28", "2026-12-25", "2026-12-27"]
-    y-axis "stars" 146 --> 149
-    line [147, 148, 148]
+    x-axis ["2026-11-29", "2026-12-25", "2026-12-28"]
+    y-axis "stars" 146 --> 150
+    line [147, 148, 149]
 ```
 
-2026-11-28 147 → 2026-12-27 148（+1）
+2026-11-29 147 → 2026-12-28 149（+2）
 
 
 ---

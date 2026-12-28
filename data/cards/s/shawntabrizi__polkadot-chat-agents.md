@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "shawntabrizi/polkadot-chat-agents 星数(近 2 点)"
-    x-axis ["2026-12-12", "2026-12-27"]
+    x-axis ["2026-12-12", "2026-12-28"]
     y-axis "stars" 9 --> 11
     line [10, 10]
 ```
 
-2026-12-12 10 → 2026-12-27 10（+0）
+2026-12-12 10 → 2026-12-28 10（+0）
 
 
 ---

@@ -46,13 +46,13 @@ JetBrains 官方的 TeamCity CLI（Go 编写），通过 REST API 覆盖 CI/CD �
 
 ```mermaid
 xychart-beta
-    title "JetBrains/teamcity-cli 星数(近 5 点)"
-    x-axis ["2026-11-28", "2026-11-29", "2026-12-04", "2026-12-23", "2026-12-27"]
-    y-axis "stars" 131 --> 136
-    line [132, 133, 134, 135, 135]
+    title "JetBrains/teamcity-cli 星数(近 4 点)"
+    x-axis ["2026-11-29", "2026-12-04", "2026-12-23", "2026-12-28"]
+    y-axis "stars" 132 --> 136
+    line [133, 134, 135, 135]
 ```
 
-2026-11-28 132 → 2026-12-27 135（+3）
+2026-11-29 133 → 2026-12-28 135（+2）
 
 
 ---

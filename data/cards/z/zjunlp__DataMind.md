@@ -2,9 +2,9 @@
 
 ⭐ 159 · Python · 推送 2026-12-27 · [GitHub](https://github.com/zjunlp/DataMind) · [官网](https://zjunlp.github.io/DataMind/) · 组织维护 · 中文 README
 
-**面向研究者：开源 LLM 数据分析 agent 的多项目研究合集**
+**面向数据科学方向的 LLM 数据分析 Agent 研究合集（论文+工具）**
 
-由 zjunlp（浙江大学团队）维护的研究型仓库，聚合多个 LLM 数据分析 agent 相关项目：开源 LLM 数据分析能力的实证诊断（AAAI 2026）、通用数据分析 agent 的可扩展数据合成与训练配方（ICLR 2026）、环境感知的过程奖励模型 DataPRM（KDD 2026）、长程多轮数据分析评测基准 LongDS-Bench（EMNLP 2026）、无监督验证器引导的技能发现框架 DataCOPE（arXiv）。各项目以子文档形式组织并附论文链接，README 主体为项目导航与论文列表，具体安装运行方式在各子项目文档中。
+该仓库托管多个数据分析相关子项目，从实证诊断、通用 Agent 扩展、过程级监督、长程评测到无监督技能发现五个视角组织：DataMind-Analysis（开源 LLM 数据分析实证研究）、DataMind（数据合成与 Agent 训练方案）、DataPRM（过程奖励模型）、LongDS-Bench（长程基准）、DataCOPE（技能发现与技能生成框架），各子项目附带文档链接，并发布使用数据分析 Skills 的教程与候选工具评测博客。面向研究人员与开发者，以论文集合与研究代码形式提供。
 
 ## 筛选速览
 
@@ -20,38 +20,39 @@
 
 ## 能力要点
 
-- 收录 5 个子项目，均配套论文（AAAI/ICLR/KDD/EMNLP 2026 等）
-- 覆盖训练配方、过程奖励模型、长程评测基准、技能发现框架
-- 提供在 Claude Code 与 Codex 中使用数据分析技能的教程与技能生成框架
+- 托管 5 个子项目：DataMind-Analysis、DataMind、DataPRM、LongDS-Bench、DataCOPE
+- 多篇论文分别发表于 AAAI/ICLR/KDD/EMNLP/WSDM
+- 提供在 Claude Code 与 Codex 中使用数据分析 Skills 的教程
+- 提供基于 DataCOPE 的数据分析 Skills 生成实用框架
 
 ## 适用场景
 
-- 跟进 LLM 数据分析 agent 的研究进展与论文
-- 查找数据分析 agent 的训练数据合成与训练方法
-- 使用 LongDS-Bench 评测多轮长程数据分析能力
+- 查找数据解析 Agent 方向的论文与训练方案
+- 使用 LongDS-Bench 评测多轮数据分析中的状态管理
+- 用 DataCOPE 框架生成数据分析 Skills 并在编码工具中试用
 
 ## 场景标签
 
-`数据分析` `模型评测` `精选清单` · 领域:效率与自动化
+`数据分析` `模型评测` `教程课程` · 领域:效率与自动化
 
 ## 证据(README 行号)
 
-> L38: ## 🧭 Project Navigation
-> L39: This repository hosts multiple data analysis projects. The table below provides an overview and links to each proje
-> L41: |Project|Description|Paper|Documentation|
+> L11: **DataMind** develops open-source LLM-based data analysis agents from multiple perspectives, including empirical di
+> L41: This repository hosts multiple data analysis projects. The table below provides an overview and links to each proje
+> L45: |**DataMind-Analysis**|Empirical diagnosis and targeted training for understanding why open-source LLMs struggle wi
 
 ## 星数曲线
 
 ```mermaid
 xychart-beta
     title "zjunlp/DataMind 星数(近 8 点)"
-    x-axis ["2026-11-28", "2026-12-04", "2026-12-10", "2026-12-13", "2026-12-16", "2026-12-18", "2026-12-26", "2026-12-27"]
+    x-axis ["2026-11-29", "2026-12-04", "2026-12-10", "2026-12-13", "2026-12-16", "2026-12-18", "2026-12-26", "2026-12-28"]
     y-axis "stars" 154 --> 160
     line [155, 156, 157, 156, 157, 158, 159, 159]
 ```
 
-2026-11-28 155 → 2026-12-27 159（+4）
+2026-11-29 155 → 2026-12-28 159（+4）
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-10-22 · 置信度 mid · 依据 README sha `1d717d782682` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-28 · 置信度 high · 依据 README sha `cf34cb289dc9` · [字段定义](../../DATASET.md)*

@@ -41,6 +41,18 @@
 > L71: - **Gemini Live** cuida do áudio: escuta o microfone e gera a fala. Ele não resolve a tarefa sozinho — só repassa o
 > L73: - **Desktop Commander** é o braço no computador, conectado por MCP (Model Context Protocol). O Jarvis inicia o agen
 
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "fredigyn/jarvis-hibrido 星数(近 2 点)"
+    x-axis ["2026-12-27", "2026-12-28"]
+    y-axis "stars" 2 --> 4
+    line [3, 3]
+```
+
+2026-12-27 3 → 2026-12-28 3（+0）
+
 
 ---
 *卡片 v1 · prompt 1.4 · 生成 2026-12-26 · 置信度 high · 依据 README sha `6a447cb692aa` · [字段定义](../../DATASET.md)*

@@ -45,13 +45,13 @@ SIGN 是一个开放文件格式规范（Apache 2.0），用于将领域知识�
 
 ```mermaid
 xychart-beta
-    title "sign-protocol/sign-lang 星数(近 2 点)"
-    x-axis ["2026-11-28", "2026-12-27"]
+    title "sign-protocol/sign-lang 星数(近 3 点)"
+    x-axis ["2026-11-29", "2026-12-27", "2026-12-28"]
     y-axis "stars" 22 --> 26
-    line [23, 25]
+    line [23, 25, 25]
 ```
 
-2026-11-28 23 → 2026-12-27 25（+2）
+2026-11-29 23 → 2026-12-28 25（+2）
 
 
 ---

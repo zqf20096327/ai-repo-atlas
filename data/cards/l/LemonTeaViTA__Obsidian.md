@@ -42,6 +42,18 @@
 > L21: 6. 按题复习时，直接打开对应模块的 `模块名面试题.md`，先自测再跳到正文；首次学习仍从 MOC 的阅读路线进入。
 > L53: **LLM / Agent / RAG**
 
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "LemonTeaViTA/Obsidian 星数(近 2 点)"
+    x-axis ["2026-12-27", "2026-12-28"]
+    y-axis "stars" 9 --> 11
+    line [10, 10]
+```
+
+2026-12-27 10 → 2026-12-28 10（+0）
+
 
 ---
 *卡片 v1 · prompt 1.4 · 生成 2026-12-26 · 置信度 high · 依据 README sha `f1271d235c1a` · [字段定义](../../DATASET.md)*

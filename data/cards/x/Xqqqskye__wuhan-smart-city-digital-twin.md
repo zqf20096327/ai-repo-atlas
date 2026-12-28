@@ -46,13 +46,13 @@
 
 ```mermaid
 xychart-beta
-    title "Xqqqskye/wuhan-smart-city-digital-twin 星数(近 2 点)"
-    x-axis ["2026-12-21", "2026-12-27"]
+    title "Xqqqskye/wuhan-smart-city-digital-twin 星数(近 3 点)"
+    x-axis ["2026-12-21", "2026-12-27", "2026-12-28"]
     y-axis "stars" 48 --> 51
-    line [50, 49]
+    line [50, 49, 49]
 ```
 
-2026-12-21 50 → 2026-12-27 49（-1）
+2026-12-21 50 → 2026-12-28 49（-1）
 
 
 ---

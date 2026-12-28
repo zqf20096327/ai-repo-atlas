@@ -41,6 +41,18 @@
 > L6:  Say what you want. It sees your screen, moves the pointer and does it, with the AI you already have.
 > L165: |AI|Codex app server, Gemini Live API, Model Context Protocol|
 
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "oussama2210/skymit 星数(近 2 点)"
+    x-axis ["2026-12-27", "2026-12-28"]
+    y-axis "stars" 2 --> 4
+    line [3, 3]
+```
+
+2026-12-27 3 → 2026-12-28 3（+0）
+
 
 ---
 *卡片 v1 · prompt 1.4 · 生成 2026-12-26 · 置信度 high · 依据 README sha `ca3bcd81ccdd` · [字段定义](../../DATASET.md)*

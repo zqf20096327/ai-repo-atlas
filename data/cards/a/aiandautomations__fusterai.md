@@ -45,13 +45,13 @@
 
 ```mermaid
 xychart-beta
-    title "aiandautomations/fusterai 星数(近 3 点)"
-    x-axis ["2026-11-29", "2026-12-10", "2026-12-27"]
+    title "aiandautomations/fusterai 星数(近 4 点)"
+    x-axis ["2026-11-29", "2026-12-10", "2026-12-27", "2026-12-28"]
     y-axis "stars" 22 --> 27
-    line [23, 24, 26]
+    line [23, 24, 26, 26]
 ```
 
-2026-11-29 23 → 2026-12-27 26（+3）
+2026-11-29 23 → 2026-12-28 26（+3）
 
 
 ---

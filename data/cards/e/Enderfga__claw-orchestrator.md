@@ -1,10 +1,10 @@
 # Enderfga/claw-orchestrator
 
-⭐ 679 · TypeScript · MIT · 推送 2026-12-27 · [GitHub](https://github.com/Enderfga/claw-orchestrator) · [官网](https://github.com/Enderfga/claw-orchestrator#readme) · 个人维护
+⭐ 679 · TypeScript · MIT · 推送 2026-12-27 · [GitHub](https://github.com/Enderfga/claw-orchestrator) · [官网](https://github.com/Enderfga/claw-orchestrator#readme) · 个人维护 · 中文 README
 
-**给开发者用一个运行时统一调度多家编码 Agent CLI**
+**给开发者一个运行时统一调度多家编码 agent CLI**
 
-一个把 Claude Code、Codex、Antigravity、Grok Build、Cursor、OpenCode 及任意 ACP/A2A agent 作为持久会话挂在同一 API 之后的运行时。核心机制包括跨引擎委派与回退、多引擎 swarm 协作、由运行时执行的验收契约（运行 agent 未编写的检查后判定 verified/refuted/unverified）、逐轮计费台账与 maxBudgetUsd 支出上限、工作流检查点恢复。以 npm 全局包分发，要求 Node 22+ 与至少一个已登录的引擎 CLI。
+一个以 npm 发布的编码 agent 编排运行时：把 Claude Code、Codex、Antigravity、Grok Build、Cursor、OpenCode 及任意 ACP/A2A agent 作为持久会话纳入同一 API 之下，支持跨引擎委派、规划/执行分离、用量上限后的会话接力、预算封顶与逐轮成本/模型/token 记账。核心机制是运行时执行的验收契约——任务完成判定依赖 agent 本人未编写的检查，输出 verified/refuted/unverified。提供 CLI、MCP server、ACP agent、A2A agent、OpenAI 兼容端点与 TypeScript SDK 多种接入方式。
 
 ## 筛选速览
 
@@ -20,17 +20,17 @@
 
 ## 能力要点
 
-- 跨引擎 fan-out、委派、会话交接与用量限额回退
-- 运行时执行验收契约，运行结果判定为 verified/refuted/unverified
-- 逐轮记录模型、tokens、成本与 CLI 版本，强制 maxBudgetUsd 上限
-- 提供 CLI、MCP server、ACP agent、A2A agent、OpenAI 兼容端点与 TypeScript SDK 多种接入方式
+- 跨引擎 fan-out、council、委派与会话接力，多厂商 agent 在同一任务内协作
+- 运行时执行验收契约，判定 verified/refuted/unverified，agent 无法自写检查
+- maxBudgetUsd 预算封顶与逐轮 model/tokens/cost/CLI 版本账本
+- 崩溃可恢复的工作流检查点、resume/retry 与 goal 无人值守循环
 
 ## 适用场景
 
-- 让不同厂商的编码 agent 在同一个任务里协作分工
-- 在某个引擎达到用量上限时把会话切到另一引擎继续
-- 为自动化编码任务设置预算上限与不可篡改的验收检查
-- 在编辑器（Zed/JetBrains/Neovim 等）里通过 ACP 接入统一运行时
+- 在同一任务里让一个模型规划、另一个引擎执行
+- 会话撞到用量上限时自动换引擎续跑
+- 给无法自证的任务结果加独立验收检查
+- 把编码 agent 以 MCP/ACP/A2A 形式接入编辑器与服务
 
 ## 场景标签
 
@@ -38,22 +38,22 @@
 
 ## 证据(README 行号)
 
+> L5:  A Unified Runtime for Coding Agent CLIs
 > L19: **Claw Orchestrator** runs Claude Code, Codex, Antigravity, Grok Build, Cursor, OpenCode, any
 > L82: subagents and Codex's parallel attempts stay within one vendor. Claw Orchestrator is a headless runtime underneath:
-> L88: Requires Node 22+ and at least one engine CLI installed and logged in (`claude`, `codex`, `agy`, `grok` or `opencod
 
 ## 星数曲线
 
 ```mermaid
 xychart-beta
     title "Enderfga/claw-orchestrator 星数(近 23 点)"
-    x-axis ["2026-11-28", "2026-11-30", "2026-12-02", "2026-12-03", "2026-12-04", "2026-12-05", "2026-12-06", "2026-12-07", "2026-12-09", "2026-12-10", "2026-12-12", "2026-12-13", "2026-12-14", "2026-12-15", "2026-12-16", "2026-12-18", "2026-12-19", "2026-12-21", "2026-12-23", "2026-12-24", "2026-12-25", "2026-12-26", "2026-12-27"]
+    x-axis ["2026-11-29", "2026-11-30", "2026-12-02", "2026-12-03", "2026-12-04", "2026-12-05", "2026-12-06", "2026-12-07", "2026-12-09", "2026-12-10", "2026-12-12", "2026-12-13", "2026-12-14", "2026-12-15", "2026-12-16", "2026-12-18", "2026-12-19", "2026-12-21", "2026-12-23", "2026-12-24", "2026-12-25", "2026-12-26", "2026-12-28"]
     y-axis "stars" 619 --> 684
     line [624, 625, 626, 635, 639, 641, 642, 644, 646, 653, 656, 658, 661, 663, 665, 669, 672, 673, 674, 675, 676, 679, 679]
 ```
 
-2026-11-28 624 → 2026-12-27 679（+55）
+2026-11-29 624 → 2026-12-28 679（+55）
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-25 · 置信度 high · 依据 README sha `8fb258d29938` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-28 · 置信度 high · 依据 README sha `3e12fc5af20d` · [字段定义](../../DATASET.md)*

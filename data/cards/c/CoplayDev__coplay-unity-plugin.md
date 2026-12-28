@@ -44,13 +44,13 @@ Unity 编辑器插件形式的 AI 助手：通过自然语言控制 Unity 执行
 
 ```mermaid
 xychart-beta
-    title "CoplayDev/coplay-unity-plugin 星数(近 4 点)"
-    x-axis ["2026-11-28", "2026-11-29", "2026-12-13", "2026-12-27"]
+    title "CoplayDev/coplay-unity-plugin 星数(近 3 点)"
+    x-axis ["2026-11-29", "2026-12-13", "2026-12-28"]
     y-axis "stars" 164 --> 167
-    line [166, 165, 166, 166]
+    line [165, 166, 166]
 ```
 
-2026-11-28 166 → 2026-12-27 166（+0）
+2026-11-29 165 → 2026-12-28 166（+1）
 
 
 ---

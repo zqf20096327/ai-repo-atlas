@@ -46,12 +46,12 @@ OneBrain 是运行在本地的 AI OS 层，扩展 Claude Code、Gemini CLI、Cod
 ```mermaid
 xychart-beta
     title "onebrain-ai/onebrain 星数(近 2 点)"
-    x-axis ["2026-11-28", "2026-12-27"]
+    x-axis ["2026-11-29", "2026-12-28"]
     y-axis "stars" 30 --> 32
     line [31, 31]
 ```
 
-2026-11-28 31 → 2026-12-27 31（+0）
+2026-11-29 31 → 2026-12-28 31（+0）
 
 
 ---

@@ -46,12 +46,12 @@ DeepSeek Harness（dsh）的 bundle 插件：在 Web/桌面端对话区上叠加
 ```mermaid
 xychart-beta
     title "huashenglian/dsh-livechat 星数(近 2 点)"
-    x-axis ["2026-11-28", "2026-12-27"]
+    x-axis ["2026-11-29", "2026-12-28"]
     y-axis "stars" 10 --> 12
     line [11, 11]
 ```
 
-2026-11-28 11 → 2026-12-27 11（+0）
+2026-11-29 11 → 2026-12-28 11（+0）
 
 
 ---

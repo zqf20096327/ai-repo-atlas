@@ -46,12 +46,12 @@ TheSystem 基于 Qwen3.5-9B 冻结骨干，训练一个 <FAST> 门控按 prompt 
 ```mermaid
 xychart-beta
     title "bqpro1/TheSystem 星数(近 2 点)"
-    x-axis ["2026-11-28", "2026-12-27"]
+    x-axis ["2026-11-29", "2026-12-28"]
     y-axis "stars" 8 --> 10
     line [9, 9]
 ```
 
-2026-11-28 9 → 2026-12-27 9（+0）
+2026-11-29 9 → 2026-12-28 9（+0）
 
 
 ---

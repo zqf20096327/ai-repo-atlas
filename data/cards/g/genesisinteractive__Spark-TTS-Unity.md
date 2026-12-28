@@ -45,12 +45,12 @@ Spark-TTS 的 Unity 移植包：将原 PyTorch 模型转换为 ONNX，通过 com
 ```mermaid
 xychart-beta
     title "genesisinteractive/Spark-TTS-Unity 星数(近 3 点)"
-    x-axis ["2026-11-28", "2026-12-25", "2026-12-27"]
+    x-axis ["2026-11-29", "2026-12-25", "2026-12-28"]
     y-axis "stars" 42 --> 45
     line [43, 44, 44]
 ```
 
-2026-11-28 43 → 2026-12-27 44（+1）
+2026-11-29 43 → 2026-12-28 44（+1）
 
 
 ---

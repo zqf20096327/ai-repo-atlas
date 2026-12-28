@@ -45,13 +45,13 @@
 
 ```mermaid
 xychart-beta
-    title "microsoft/Conversation-Knowledge-Mining-Solution-Accelerator 星数(近 5 点)"
-    x-axis ["2026-11-28", "2026-12-05", "2026-12-10", "2026-12-18", "2026-12-27"]
+    title "microsoft/Conversation-Knowledge-Mining-Solution-Accelerator 星数(近 6 点)"
+    x-axis ["2026-11-29", "2026-12-05", "2026-12-10", "2026-12-18", "2026-12-27", "2026-12-28"]
     y-axis "stars" 480 --> 483
-    line [481, 482, 481, 482, 481]
+    line [481, 482, 481, 482, 481, 481]
 ```
 
-2026-11-28 481 → 2026-12-27 481（+0）
+2026-11-29 481 → 2026-12-28 481（+0）
 
 
 ---

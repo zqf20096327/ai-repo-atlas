@@ -45,13 +45,13 @@
 
 ```mermaid
 xychart-beta
-    title "lhe-hl/TokenBoxes 星数(近 2 点)"
-    x-axis ["2026-12-26", "2026-12-27"]
-    y-axis "stars" 8 --> 53
-    line [11, 50]
+    title "lhe-hl/TokenBoxes 星数(近 3 点)"
+    x-axis ["2026-12-26", "2026-12-27", "2026-12-28"]
+    y-axis "stars" 6 --> 73
+    line [11, 50, 68]
 ```
 
-2026-12-26 11 → 2026-12-27 50（+39）
+2026-12-26 11 → 2026-12-28 68（+57）
 
 
 ---

@@ -42,6 +42,18 @@ MindPalace 是用 Rust 编写的开源游戏引擎，目标平台为 Android（a
 > L3: **MindPalace** is an open-source Rust engine for 2D and hybrid 3D Android games,
 > L15: editor. Edit JSON scenes, Rust, or Luau, then use the same `mp` commands, JSON
 
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "AhmedAlDiab/MindPalace-The-Open-Game-Engine 星数(近 2 点)"
+    x-axis ["2026-12-27", "2026-12-28"]
+    y-axis "stars" 5 --> 8
+    line [6, 7]
+```
+
+2026-12-27 6 → 2026-12-28 7（+1）
+
 
 ---
 *卡片 v1 · prompt 1.4 · 生成 2026-12-27 · 置信度 mid · 依据 README sha `32877e3edac3` · [字段定义](../../DATASET.md)*

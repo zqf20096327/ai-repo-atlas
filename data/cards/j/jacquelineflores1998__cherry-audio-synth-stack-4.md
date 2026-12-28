@@ -45,13 +45,13 @@
 
 ```mermaid
 xychart-beta
-    title "jacquelineflores1998/cherry-audio-synth-stack-4 星数(近 4 点)"
-    x-axis ["2026-12-24", "2026-12-25", "2026-12-26", "2026-12-27"]
-    y-axis "stars" 17 --> 392
-    line [48, 173, 259, 361]
+    title "jacquelineflores1998/cherry-audio-synth-stack-4 星数(近 5 点)"
+    x-axis ["2026-12-24", "2026-12-25", "2026-12-26", "2026-12-27", "2026-12-28"]
+    y-axis "stars" 10 --> 474
+    line [48, 173, 259, 361, 436]
 ```
 
-2026-12-24 48 → 2026-12-27 361（+313）
+2026-12-24 48 → 2026-12-28 436（+388）
 
 
 ---

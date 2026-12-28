@@ -41,6 +41,18 @@
 > L3:  Antigravity 原生生命周期钩子与零依赖自动化增强套件
 > L43: - 自动复制 `memory_guard.py` 与 `sound_notify.py` 到 `~/.gemini/config/hooks/`，并安全合并到 `~/.gemini/config/hooks.json`（完整保留你
 
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "bendanxiaogou520/antigravity-kit 星数(近 2 点)"
+    x-axis ["2026-12-27", "2026-12-28"]
+    y-axis "stars" 2 --> 4
+    line [3, 3]
+```
+
+2026-12-27 3 → 2026-12-28 3（+0）
+
 
 ---
 *卡片 v1 · prompt 1.4 · 生成 2026-12-26 · 置信度 high · 依据 README sha `c91510e0b925` · [字段定义](../../DATASET.md)*

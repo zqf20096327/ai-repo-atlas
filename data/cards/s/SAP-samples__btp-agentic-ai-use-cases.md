@@ -46,12 +46,12 @@ SAP 官方仓库，收录网络研讨会 Reimagine your customer's business proc
 ```mermaid
 xychart-beta
     title "SAP-samples/btp-agentic-ai-use-cases 星数(近 3 点)"
-    x-axis ["2026-11-28", "2026-12-05", "2026-12-27"]
+    x-axis ["2026-11-29", "2026-12-05", "2026-12-28"]
     y-axis "stars" 17 --> 20
     line [18, 19, 19]
 ```
 
-2026-11-28 18 → 2026-12-27 19（+1）
+2026-11-29 18 → 2026-12-28 19（+1）
 
 
 ---

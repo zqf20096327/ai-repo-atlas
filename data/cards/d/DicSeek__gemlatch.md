@@ -2,9 +2,9 @@
 
 ⭐ 559 · Rust · GPL-3.0 · 推送 2026-12-27 · [GitHub](https://github.com/DicSeek/gemlatch) · 个人维护 · 中文 README
 
-**把 Gemini 网页端变成编码 Agent 的 MCP 网关**
+**把 Gemini 网页端接入编码 Agent 的 MCP 网关，节省主力模型额度**
 
-GemLatch 是一个以 Rust 单二进制发布的 MCP 网关：将 Gemini 网页端（Developer Mode）接入本地项目，用户通过 Gemini 聊天对仓库进行读取与编辑，写入操作触发 Gemini 原生 Allow/Deny 卡片。支持以子代理方式被 Claude Code、Cursor、Codex、Antigravity 调用，提供最多 8 路并发的 Swarm 模式、DAG 批处理、allowlist 权限配置与密钥脱敏。使用需个人 Google 账号、英文（美国）界面及 ngrok/cloudflared 公网 HTTPS 隧道，区域可用性取决于 Google。
+以单个 Rust 二进制提供的 MCP 网关：将 Gemini Web 开发者模式接入本地项目，使其可作为本地编码代理或作为宿主 Agent 的异步子代理运行。通过公网 HTTPS 隧道加密钥的方式供 Gemini 连接，写入操作触发 Gemini 原生允许/拒绝确认；支持最多 8 路并发 worker 与 DAG 批次、三角色工具权限矩阵、密文脱敏与沙盒回滚。要求个人 Google 账号、英文（美国）界面与公网隧道。
 
 ## 筛选速览
 
@@ -20,38 +20,38 @@ GemLatch 是一个以 Rust 单二进制发布的 MCP 网关：将 Gemini 网页�
 
 ## 能力要点
 
-- 官方 MCP 接入 Gemini Web Developer Mode，单 Rust 二进制、无需浏览器插件
+- 单 Rust 二进制、零浏览器插件的官方 MCP 接入
 - 最多 8 路并行 worker 与 DAG 批次的 Swarm 模式
-- 沙盒化的补丁写入与回滚机制，写入需 Allow/Deny 确认
-- 可作为 Claude Code/Cursor/Codex/Antigravity 的异步子代理
+- 沙盒化补丁与回滚、密文脱敏与恢复限制
+- 通过 install-rule 支持 Claude Code/Cursor/Codex/Antigravity 子代理委托
 
 ## 适用场景
 
-- 用 Gemini 网页端额度完成多文件编码任务，减少主力模型额度消耗
-- 让 Claude Code 等主机 Agent 把子任务委派给 Gemini Web 异步执行
-- 在本地仓库上以聊天方式做代码检查与受控编辑
+- 用 Gemini 网页端承担多文件编码任务以节省主力模型额度
+- 让 Claude Code 等宿主 Agent 把子任务异步委托给 Gemini
+- 本地仓库由 Gemini 检查与编辑并保留写操作确认
 
 ## 场景标签
 
-`编码 Agent` `模型网关` · 领域:Agent 开发
+`编码 Agent` · 领域:编码与开发
 
 ## 证据(README 行号)
 
 > L11: Turn Gemini Web into your local coding agent — or an async subagent for **Claude Code**, **Cursor**, **Codex**, and
-> L40: All advanced features — **Swarm Mode** (up to 8 concurrent workers & DAG batches), **Web Lead Mode** (`v0.8.0` dual
+> L33:  - **Subagent Delegation (optional)**: restart with `--enable-delegate`, launch Chrome with `--remote-debugging-por
 
 ## 星数曲线
 
 ```mermaid
 xychart-beta
-    title "DicSeek/gemlatch 星数(近 24 点)"
-    x-axis ["2026-12-02", "2026-12-03", "2026-12-04", "2026-12-05", "2026-12-06", "2026-12-07", "2026-12-09", "2026-12-10", "2026-12-12", "2026-12-13", "2026-12-14", "2026-12-15", "2026-12-16", "2026-12-17", "2026-12-18", "2026-12-19", "2026-12-20", "2026-12-21", "2026-12-22", "2026-12-23", "2026-12-24", "2026-12-25", "2026-12-26", "2026-12-27"]
-    y-axis "stars" 0 --> 603
-    line [13, 26, 42, 49, 59, 74, 87, 144, 253, 293, 341, 373, 400, 412, 455, 468, 475, 491, 507, 512, 521, 531, 540, 550]
+    title "DicSeek/gemlatch 星数(近 25 点)"
+    x-axis ["2026-12-02", "2026-12-03", "2026-12-04", "2026-12-05", "2026-12-06", "2026-12-07", "2026-12-09", "2026-12-10", "2026-12-12", "2026-12-13", "2026-12-14", "2026-12-15", "2026-12-16", "2026-12-17", "2026-12-18", "2026-12-19", "2026-12-20", "2026-12-21", "2026-12-22", "2026-12-23", "2026-12-24", "2026-12-25", "2026-12-26", "2026-12-27", "2026-12-28"]
+    y-axis "stars" 0 --> 613
+    line [13, 26, 42, 49, 59, 74, 87, 144, 253, 293, 341, 373, 400, 412, 455, 468, 475, 491, 507, 512, 521, 531, 540, 550, 559]
 ```
 
-2026-12-02 13 → 2026-12-27 550（+537）
+2026-12-02 13 → 2026-12-28 559（+546）
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-24 · 置信度 high · 依据 README sha `7d65291d8b1b` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-28 · 置信度 high · 依据 README sha `0b8bdfed9ec8` · [字段定义](../../DATASET.md)*

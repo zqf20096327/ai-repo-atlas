@@ -2,9 +2,9 @@
 
 ⭐ 88 · Swift · Apache-2.0 · 推送 2026-12-27 · [GitHub](https://github.com/carbongotfound/altitude) · 个人维护
 
-**macOS 本地优先的电脑操作助手：看屏代点代打**
+**macOS 本地优先的屏幕操作助手：看屏幕、点击、打字**
 
-面向 macOS 的开源、本地优先 computer-use 助手：按 ⌥Space 后说出或输入指令，应用读取屏幕、移动光标、点击、输入，并在应用上绘制箭头与清单，可执行填表、回邮件、整理窗口等多步任务，内置计划、逐步屏幕复核与失败重试/停止机制。模型接入方式包括 Claude Code CLI（默认）、Codex CLI、Ollama/LM Studio/llama.cpp/MLX 本地模型及多家 OpenAI 兼容 API；语音识别（Whisper）与语音回复（Kokoro）均在本地 Mac 上运行。无会话历史持久化，屏幕内容不写盘。需 macOS 14+，Apple 未公证，首次启动需手动放行。
+一款开源、local-first 的 macOS 原生桌面应用：用户按快捷键后用语音或文字下达指令，它读取屏幕内容并代替用户移动光标、点击、输入，还可在屏幕上绘制箭头与标注。语音识别（Whisper）与语音回复（Kokoro）均在本地 Mac 上运行。模型后端可选：Claude Code/Codex CLI 订阅、Ollama/LM Studio/llama.cpp/MLX 本地运行时，或任意 OpenAI 兼容 API。需 macOS 14+，约 150 MB 空闲内存（语音模型加载后更高）；未公证，首次启动需在系统设置中放行。
 
 ## 筛选速览
 
@@ -20,17 +20,17 @@
 
 ## 能力要点
 
-- 读取屏幕后自主点击与输入，支持多步任务计划与逐步复核
-- 多模型接入：Claude Code CLI、Codex CLI、Ollama/LM Studio/llama.cpp/MLX、OpenAI 兼容 API
-- 本地语音链路：Whisper 识别（GPU）+ Kokoro 语音回复（28 种声音）
-- 无任务历史持久化，屏幕内容不写盘，API key 存于 Keychain
+- 屏幕感知并代为点击/输入，支持长任务自写计划并逐步校验
+- Whisper 本地语音识别 + Kokoro 本地语音回复（28 种声音）
+- 多模型后端：CLI 订阅、本地运行时（Ollama/LM Studio/llama.cpp/MLX）或 API
+- 无会话历史，屏幕内容不落盘；密码字段自动让用户手动输入
 
 ## 适用场景
 
-- 从收据照片自动填写并提交报销表单
-- 语音口令整理窗口布局或查找系统设置
-- 让助手持续盯页面变化直到目标达成
-- 用本地模型在离线环境执行电脑操作任务
+- 说一句话让助手代为填写报销表、回复邮件
+- 让助手找到系统设置开关并画箭头指引
+- 整理文件夹、排列窗口等重复性桌面操作
+- 本地运行模型以保持数据不出本机
 
 ## 场景标签
 
@@ -39,21 +39,21 @@
 ## 证据(README 行号)
 
 > L7: Altitude is an open-source, local-first computer-use assistant for macOS. Press **⌥Space**, say or type what you
-> L19: It works with any model:
-> L24: Speech recognition (Whisper) and the optional spoken replies (Kokoro) run on your Mac.
+> L21: It works with any model:
+> L22: - **Your coding-agent subscription:** the Claude Code CLI (the default) or the Codex CLI. No API key needed.
 
 ## 星数曲线
 
 ```mermaid
 xychart-beta
-    title "carbongotfound/altitude 星数(近 10 点)"
-    x-axis ["2026-12-17", "2026-12-18", "2026-12-19", "2026-12-20", "2026-12-21", "2026-12-22", "2026-12-23", "2026-12-25", "2026-12-26", "2026-12-27"]
+    title "carbongotfound/altitude 星数(近 11 点)"
+    x-axis ["2026-12-17", "2026-12-18", "2026-12-19", "2026-12-20", "2026-12-21", "2026-12-22", "2026-12-23", "2026-12-25", "2026-12-26", "2026-12-27", "2026-12-28"]
     y-axis "stars" 0 --> 96
-    line [3, 65, 69, 74, 78, 80, 83, 86, 87, 88]
+    line [3, 65, 69, 74, 78, 80, 83, 86, 87, 88, 88]
 ```
 
-2026-12-17 3 → 2026-12-27 88（+85）
+2026-12-17 3 → 2026-12-28 88（+85）
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-18 · 置信度 mid · 依据 README sha `1adf0c4025bf` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-28 · 置信度 mid · 依据 README sha `232fa3fb94c9` · [字段定义](../../DATASET.md)*

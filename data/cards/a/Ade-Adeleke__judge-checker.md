@@ -2,9 +2,9 @@
 
 ⭐ 170 · Python · Apache-2.0 · 推送 2026-12-27 · [GitHub](https://github.com/Ade-Adeleke/judge-checker) · [官网](https://judge-checker.dev/) · 个人维护
 
-**校验 LLM judge 评分可信度并修正其偏差的评测工具**
+**校验 LLM judge 是否可信并修正其评分的评测库**
 
-面向已有 LLM 评测流程的开发者的 judge 质量校验库：将 judge 输出与人工标注比对，在二元、序数、名义与 pairwise 标度上计算 kappa、Krippendorff's alpha 等一致性指标与置信区间，通过 probe 检查位置、长度与自偏好偏差，多次运行检测一致性翻转率，并按敏感度/特异度修正原始通过率。输出 JSON/Markdown judge card、HTML 报告与 README 徽章；提供 Promptfoo、Inspect、DeepEval、MLflow 适配器，可经 GitHub Actions 门禁接入 CI。校验已保存的判定无需调用 LLM。
+面向已在使用 LLM 评审（judge）做评测的团队：将 judge 判定与人工标注对齐，计算 kappa、Krippendorff's alpha 等一致性指标及置信区间，输出 JSON/Markdown 的 judge card；支持 pass/fail、序数、名义与 pairwise（A/B/tie）量表及多标注者共识对比；可按 YAML 描述 judge 后用 estimate 命令得到一致性、跨次运行一致性与经错误率校正的通过率；probe 检查位置、长度与自偏好偏差；提供 GitHub Actions 门禁与 shields.io 徽章。经 pip 安装，CLI 与 Python API 两种用法。
 
 ## 筛选速览
 
@@ -16,21 +16,21 @@
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |
 | 安装摩擦 | `low` | 无编译、无系统依赖或容器化 |
-| 成熟度 | — | 结构信号不足 |
+| 成熟度 | `idea` | |
 
 ## 能力要点
 
-- judge-checker validate 支持二元/序数/名义/pairwise 标度与多标注者共识比对
-- estimate/probe/reliability 子命令：一致性、位置与自偏好偏差、pass@k/pass^k
-- correct_pass_rate 按敏感度/特异度修正测试集通过率并给出 Youden's J 门槛
-- 适配器读取 Promptfoo、Inspect、DeepEval、MLflow 的既有 judge 结果
+- validate 命令对比 judge 与人工标注，支持 4 种量表与多标注者共识
+- correct_pass_rate 按灵敏度/特异度校正 judge 原始通过率并给出区间
+- adapters 读取 Promptfoo、Inspect、DeepEval、MLflow 中已有的 judge
+- GitHub Actions 工作流按 kappa 门禁拦截 PR 并生成 README 徽章
 
 ## 适用场景
 
-- 上线前确认 LLM judge 与人工标注的一致性是否达标
-- 在 CI 中用 kappa 门禁拦截 judge 质量退化的 PR
-- 修正评测中 judge 虚高的原始通过率
-- 检测 judge 对同一问题的多次判定是否翻转
+- 上线前验证 LLM judge 与人工标注的一致程度
+- 在 CI 中按 kappa 阈值对评测门禁把关
+- 校正 judge 的原始 pass rate 偏差
+- 检测 judge 的位置/长度/自偏好偏差
 
 ## 场景标签
 
@@ -38,21 +38,22 @@
 
 ## 证据(README 行号)
 
-> L5: Every eval tool asks an LLM for a score. judge-checker tells you whether to believe it.
-> L15: > (`pip install "judge-checker[html]"`). Adapters read the judges you already run in Promptfoo,
+> L8: Every eval tool asks an LLM for a score. judge-checker tells you whether to believe it.
+> L18: > (`pip install "judge-checker[html]"`). Adapters read the judges you already run in Promptfoo,
+> L19: > Inspect, DeepEval and MLflow (`judge_checker.adapters`). For agents, `judge-checker reliability`
 
 ## 星数曲线
 
 ```mermaid
 xychart-beta
-    title "Ade-Adeleke/judge-checker 星数(近 5 点)"
-    x-axis ["2026-12-19", "2026-12-20", "2026-12-23", "2026-12-26", "2026-12-27"]
-    y-axis "stars" 16 --> 97
-    line [22, 26, 74, 72, 91]
+    title "Ade-Adeleke/judge-checker 星数(近 6 点)"
+    x-axis ["2026-12-19", "2026-12-20", "2026-12-23", "2026-12-26", "2026-12-27", "2026-12-28"]
+    y-axis "stars" 8 --> 184
+    line [22, 26, 74, 72, 91, 170]
 ```
 
-2026-12-19 22 → 2026-12-27 91（+69）
+2026-12-19 22 → 2026-12-28 170（+148）
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-27 · 置信度 high · 依据 README sha `fcdda41e770c` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-28 · 置信度 high · 依据 README sha `980dfc3706de` · [字段定义](../../DATASET.md)*

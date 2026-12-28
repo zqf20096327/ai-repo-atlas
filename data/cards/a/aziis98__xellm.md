@@ -41,6 +41,18 @@
 > L9: **xellm** is a standalone C inference engine for Intel Arc integrated GPUs and AVX2 x86-64 Linux laptops. It loads G
 > L45: Running `xellm chat` with no arguments opens an interactive model picker (downloaded models first; pass `--offline`
 
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "aziis98/xellm 星数(近 2 点)"
+    x-axis ["2026-12-27", "2026-12-28"]
+    y-axis "stars" 4 --> 7
+    line [5, 6]
+```
+
+2026-12-27 5 → 2026-12-28 6（+1）
+
 
 ---
 *卡片 v1 · prompt 1.4 · 生成 2026-12-26 · 置信度 high · 依据 README sha `55da5b92e62f` · [字段定义](../../DATASET.md)*

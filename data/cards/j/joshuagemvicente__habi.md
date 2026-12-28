@@ -46,12 +46,12 @@ habi 是一个终端 TUI 工具，把用户已安装并登录的编码 agent CLI
 ```mermaid
 xychart-beta
     title "joshuagemvicente/habi 星数(近 2 点)"
-    x-axis ["2026-12-24", "2026-12-27"]
+    x-axis ["2026-12-24", "2026-12-28"]
     y-axis "stars" 2 --> 4
     line [3, 3]
 ```
 
-2026-12-24 3 → 2026-12-27 3（+0）
+2026-12-24 3 → 2026-12-28 3（+0）
 
 
 ---

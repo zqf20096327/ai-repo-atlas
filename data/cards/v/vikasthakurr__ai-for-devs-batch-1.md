@@ -43,13 +43,13 @@ AI for Developers 课程仓库，内容涵盖 AI 工具使用、提示工程、a
 
 ```mermaid
 xychart-beta
-    title "vikasthakurr/ai-for-devs-batch-1 星数(近 2 点)"
-    x-axis ["2026-11-28", "2026-12-27"]
+    title "vikasthakurr/ai-for-devs-batch-1 星数(近 3 点)"
+    x-axis ["2026-11-29", "2026-12-27", "2026-12-28"]
     y-axis "stars" 24 --> 27
-    line [25, 26]
+    line [25, 26, 26]
 ```
 
-2026-11-28 25 → 2026-12-27 26（+1）
+2026-11-29 25 → 2026-12-28 26（+1）
 
 
 ---

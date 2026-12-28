@@ -2,9 +2,9 @@
 
 ⭐ 83 · Python · MIT · 推送 2026-12-27 · [GitHub](https://github.com/ElliotXie/autozyme) · [官网](https://www.autozyme.com) · 个人维护
 
-**多智能体框架：为科学计算函数生成 CPU 提速补丁**
+**多智能体框架：为科学计算软件生成保持结果的 CPU 加速补丁**
 
-AutoZyme 是一个自主多智能体框架，用于在普通 CPU 上加速科学软件并保持输出一致。已对 Seurat、Scanpy 等 30+ 包的 45 个函数提供加速：可直接安装 drop-in 替代包（fastmonocle、fastinfercnv 等），或激活预构建补丁，亦可用任意能运行 shell 命令的编码 agent（Claude Code、Codex、Cursor 等）驱动框架为未收录函数生成新补丁，流程分 scaffold、init、validate、iterate、scaling、package 六阶段，单次运行典型耗时 4–10 小时。R 包安装时需编译 C++ 内核。
+AutoZyme 是一个自主多智能体框架，用于优化科学软件在普通 CPU 上的运行速度并保持结果一致。内置 AutoZyme-Library 提供 54 个即插即用加速包（32 个 R + 22 个 Python），覆盖单细胞基因组学、系统发育、空间转录组学等领域；用户也可安装 CLI，让任意能执行 shell 命令的编程智能体（如 Claude Code、Codex、Cursor）按 scaffold→init→validate→iterate→scaling→package 流程为未内置的函数生成新补丁，每个补丁需在多个真实数据集上通过一致性校验。
 
 ## 筛选速览
 
@@ -20,38 +20,39 @@ AutoZyme 是一个自主多智能体框架，用于在普通 CPU 上加速科学
 
 ## 能力要点
 
-- 提供 drop-in 替代包，保持相同函数、参数与结果
-- 预构建补丁通过 activate 机制按需启用
-- 由编码 agent 驱动的六阶段自动优化流水线
-- 提供 R 与 Python 双语言接口及 dashboard 列出可用补丁
+- 54 个 drop-in 加速补丁，同名函数同参数同结果
+- 支持预构建补丁安装激活，或用编程智能体驱动流程优化新函数
+- 每个补丁在多个独立真实数据集上验证并通过一致性检查
+- 提供 R/Python 双语言接口与 dashboard 列出可用补丁
 
 ## 适用场景
 
-- 为单细胞分析流程中的耗时函数加速
-- 用 agent 流水线为自定义科学计算函数生成优化补丁
-- 在不改动现有代码的前提下替换原包获得提速
+- 在不改动分析代码的前提下加速 Seurat/Scanpy 等单细胞分析流程
+- 为自有代码库中运行缓慢的科学计算函数生成优化版本
+- 在没有 GPU 的普通 CPU 环境下加速系统发育与结构生物学计算
 
 ## 场景标签
 
-`多智能体` `编码 Agent` `代码生成` · 领域:Agent 开发
+`多智能体` `编码 Agent` · 领域:Agent 开发
 
 ## 证据(README 行号)
 
 > L3: **AutoZyme** is an autonomous multi-agent framework that makes scientific software run faster on ordinary CPUs while
-> L67: AutoZyme can also optimize functions it doesn't ship yet, driven by any coding agent that can run shell commands (C
+> L93: AutoZyme can also optimize functions it doesn't ship yet, driven by any coding agent that can run shell commands (C
+> L97: The manager agent runs the whole pipeline for you: it launches workers, waits for them, checks progress every 15 mi
 
 ## 星数曲线
 
 ```mermaid
 xychart-beta
     title "ElliotXie/autozyme 星数(近 4 点)"
-    x-axis ["2026-11-28", "2026-12-05", "2026-12-21", "2026-12-27"]
+    x-axis ["2026-11-29", "2026-12-05", "2026-12-21", "2026-12-28"]
     y-axis "stars" 80 --> 84
     line [81, 82, 83, 83]
 ```
 
-2026-11-28 81 → 2026-12-27 83（+2）
+2026-11-29 81 → 2026-12-28 83（+2）
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-19 · 置信度 high · 依据 README sha `fb5a5870bbbc` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-28 · 置信度 mid · 依据 README sha `f9d94d323946` · [字段定义](../../DATASET.md)*

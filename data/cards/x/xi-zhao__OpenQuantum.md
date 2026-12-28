@@ -2,15 +2,15 @@
 
 ⭐ 75 · JavaScript · MIT · 推送 2026-12-27 · [GitHub](https://github.com/xi-zhao/OpenQuantum) · [官网](https://xi-zhao.github.io/OpenQuantum/) · 个人维护 · 中文 README
 
-**量子科研 Agent 工作台：让 AI 调用量子软件栈并留下可复算依据**
+**给量子科研者的 AI Agent 工作台：Skill 套件+桌面客户端**
 
-面向量子科研的开源 Agent 工作区，同一核心以两种形态交付：OQ 插件版（194 个内置 Skill、202 项能力目录与零依赖 oq.mjs CLI，接入 Codex/Claude Code/OpenCode 宿主）与 OpenQuantum Desktop 桌面客户端。整合 Qiskit、PennyLane、QuTiP 等 122 个锁定 SDK 环境与 91 个 MCP 服务连接，提供 49 项可执行算法示例；通过算验分离、独立复核器与 L3 可回放验收区分运行完成与科学验收。提供 macOS Apple Silicon DMG，其他平台可源码启动。
+面向量子计算科研人员的 Agent 工作台，以双形态交付：OQ 插件版（Skill 套件+单文件 CLI，接入 Codex/Claude Code/OpenCode 等宿主）与 OpenQuantum Desktop 桌面客户端。内置 194 个 Skill、91 个 MCP 服务连接与 122 个锁定 SDK 环境（Qiskit/PennyLane/QuTiP 等），覆盖算法、纠错、化学、纠错等方向；机制上强调算验分离，用独立复核器与 Lean 形式化核查区分运行完成与科学验收。需 Node.js 24+，科学依赖按需在独立目录准备。
 
 ## 筛选速览
 
 | 维度 | 判定 | 备注 |
 |---|---|---|
-| AI 角色 | `ai-native` | 本体是模型或模型工具 |
+| AI 角色 | `ai-ecosystem` | LLM/agent 周边工具 |
 | 许可风险 | `permissive` | MIT |
 | 部署形态 | `self-host` | docker 或自建部署 |
 | 模型依赖 | local-ok | 支持本地模型 |
@@ -20,40 +20,40 @@
 
 ## 能力要点
 
-- 194 个内置 Skill、91 个 MCP 服务连接与 5 个原生量子 Tool，整合 122 个锁定 SDK 环境
-- 9 颗显式开关 Skill（文献验真、审稿模拟、Lean 4 形式化核查等）与零依赖 CLI
-- 算验分离机制：Scientific Validator 独立检查与 11 项 L3 可回放科学验收
-- 本地数值后端无需量子云账户；IBM Quantum、IonQ 等云后端默认只读、按需开启
+- 194 个内置 Skill 与 91 个 MCP 服务连接，122 个锁定 SDK/源码环境
+- 9 个显式顶层开关（/oq-mode、/grill、/literature-check 等），默认零上下文占用
+- 算验分离：Scientific Validator、独立数值参考与 Lean 4 机器证明核查
+- 双形态：插件版（零常驻进程）与桌面客户端（11 项 L3 可回放验收）
 
 ## 适用场景
 
-- 让 AI Agent 直接调用 Qiskit/PennyLane 等运行量子算法示例并核对结果
-- 写论文前用 /literature-check 验真引言文献并逐句核对公开全文
-- 量子纠错、误差缓解等方向的仿真与独立复核
-- 通过只读发现查询国内外量子云后端拓扑与校准信息
+- 让 AI Agent 调用 Qiskit/PennyLane 等工具跑量子算法并留存可复算依据
+- 写论文前用 /literature-check 逐句核对文献与付费墙分桶
+- 在本地无量子云账户情况下运行 49 项开源算法示例
+- 接入 Codex/Claude Code/OpenCode 宿主共享同一量子科研核心
 
 ## 场景标签
 
-`科研工具` `Agent 框架` · 领域:Agent 开发
+`编码 Agent` `科研工具` · 领域:编码与开发
 
 ## 证据(README 行号)
 
-> L3:  OpenQuantum — 共建可信的量子科研智能
-> L46:  完整源码仓库声明 202 项能力 （含 194 个内置 Skill 、 91 个 MCP 服务连接 、 5 个原生量子 Tool 与 122 套锁定 SDK 环境 ，其中 DSH 侧接通 11 项 L3 可回放验收 ）；独立 C
-> L183: OpenQuantum 以一份**共享量子科研插件**连接社区专业软件、论文方法与独立核对机制，让 AI 从研究问题出发，选对方法、跑出真实计算、留下可复算的依据。
+> L4:  统一双形态交付：OQ 插件版（独立 Skill 套件 + 本地 CLI，适配 Codex / Claude Code / OpenCode）· OpenQuantum Desktop 桌面客户端
+> L54: |**OQ 插件版（Skill 套件 + 本地 CLI）**|在 Codex / Claude Code / OpenCode（及标准 Agent Skills 宿主）中追求零默认上下文开销、零常驻进程|Node.js 24+（可
+> L295: OpenQuantum 以一份**与宿主解耦的共享科研核心**（能力策略、锁定依赖、Tool/校验器实现与科学合同）支撑两条清晰形态：**OQ 插件版（独立 Skill 套件 + `oq.mjs` CLI）**与 **OpenQ
 
 ## 星数曲线
 
 ```mermaid
 xychart-beta
     title "xi-zhao/OpenQuantum 星数(近 5 点)"
-    x-axis ["2026-11-28", "2026-12-07", "2026-12-16", "2026-12-21", "2026-12-27"]
+    x-axis ["2026-11-29", "2026-12-07", "2026-12-16", "2026-12-21", "2026-12-28"]
     y-axis "stars" 73 --> 77
     line [75, 76, 74, 75, 75]
 ```
 
-2026-11-28 75 → 2026-12-27 75（+0）
+2026-11-29 75 → 2026-12-28 75（+0）
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-27 · 置信度 high · 依据 README sha `a6f8d34d8731` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-28 · 置信度 mid · 依据 README sha `bb6fd998f2d4` · [字段定义](../../DATASET.md)*

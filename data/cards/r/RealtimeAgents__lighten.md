@@ -42,6 +42,18 @@
 > L21: - **Persistent tasks**: give it a goal once and it keeps watch. A large model can plan ahead while a small one watc
 > L22: - **Agent teams**: several models work together. For example, a large one thinks and a small one finds where to cli
 
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "RealtimeAgents/lighten 星数(近 2 点)"
+    x-axis ["2026-12-27", "2026-12-28"]
+    y-axis "stars" 2 --> 4
+    line [3, 3]
+```
+
+2026-12-27 3 → 2026-12-28 3（+0）
+
 
 ---
 *卡片 v1 · prompt 1.4 · 生成 2026-12-26 · 置信度 high · 依据 README sha `b7c0e477d0e6` · [字段定义](../../DATASET.md)*

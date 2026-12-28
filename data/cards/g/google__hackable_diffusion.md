@@ -45,13 +45,13 @@ Google 开发者维护的 JAX 扩散建模工具箱，面向扩散模型研究�
 
 ```mermaid
 xychart-beta
-    title "google/hackable_diffusion 星数(近 3 点)"
-    x-axis ["2026-11-28", "2026-11-29", "2026-12-27"]
-    y-axis "stars" 171 --> 174
-    line [172, 173, 173]
+    title "google/hackable_diffusion 星数(近 2 点)"
+    x-axis ["2026-11-29", "2026-12-28"]
+    y-axis "stars" 172 --> 174
+    line [173, 173]
 ```
 
-2026-11-28 172 → 2026-12-27 173（+1）
+2026-11-29 173 → 2026-12-28 173（+0）
 
 
 ---

@@ -45,13 +45,13 @@
 
 ```mermaid
 xychart-beta
-    title "Catherineparker9921/huggingface-autotrain 星数(近 4 点)"
-    x-axis ["2026-12-24", "2026-12-25", "2026-12-26", "2026-12-27"]
-    y-axis "stars" 8 --> 409
-    line [41, 180, 264, 376]
+    title "Catherineparker9921/huggingface-autotrain 星数(近 5 点)"
+    x-axis ["2026-12-24", "2026-12-25", "2026-12-26", "2026-12-27", "2026-12-28"]
+    y-axis "stars" 2 --> 472
+    line [41, 180, 264, 376, 433]
 ```
 
-2026-12-24 41 → 2026-12-27 376（+335）
+2026-12-24 41 → 2026-12-28 433（+392）
 
 
 ---

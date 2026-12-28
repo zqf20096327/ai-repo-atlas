@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "ashleykleynhans/stable-diffusion-docker 星数(近 2 点)"
-    x-axis ["2026-11-28", "2026-12-27"]
-    y-axis "stars" 75 --> 77
-    line [76, 76]
+    x-axis ["2026-11-29", "2026-12-28"]
+    y-axis "stars" 74 --> 77
+    line [76, 75]
 ```
 
-2026-11-28 76 → 2026-12-27 76（+0）
+2026-11-29 76 → 2026-12-28 75（-1）
 
 
 ---

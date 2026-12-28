@@ -41,6 +41,18 @@ trackr 由 Python 服务端采集、按相关性排序并存储文章，GTK4 桌
 > L48: A Python server collects, ranks and stores articles. A GTK4 app written in Go runs on your desktop and talks to it 
 > L84: Bring your own key: OpenRouter, Hugging Face, OpenAI, Anthropic, Google or any OpenAI-compatible endpoint. Without 
 
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "kristyancarvalho/trackr 星数(近 2 点)"
+    x-axis ["2026-12-27", "2026-12-28"]
+    y-axis "stars" 2 --> 5
+    line [3, 4]
+```
+
+2026-12-27 3 → 2026-12-28 4（+1）
+
 
 ---
 *卡片 v1 · prompt 1.4 · 生成 2026-12-26 · 置信度 high · 依据 README sha `072550c033c7` · [字段定义](../../DATASET.md)*

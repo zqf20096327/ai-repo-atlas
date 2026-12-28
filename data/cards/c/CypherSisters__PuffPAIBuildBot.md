@@ -45,13 +45,13 @@
 
 ```mermaid
 xychart-beta
-    title "CypherSisters/PuffPAIBuildBot 星数(近 4 点)"
-    x-axis ["2026-11-28", "2026-11-29", "2026-12-02", "2026-12-27"]
-    y-axis "stars" 18 --> 22
-    line [19, 20, 21, 21]
+    title "CypherSisters/PuffPAIBuildBot 星数(近 3 点)"
+    x-axis ["2026-11-29", "2026-12-02", "2026-12-28"]
+    y-axis "stars" 19 --> 22
+    line [20, 21, 21]
 ```
 
-2026-11-28 19 → 2026-12-27 21（+2）
+2026-11-29 20 → 2026-12-28 21（+1）
 
 
 ---

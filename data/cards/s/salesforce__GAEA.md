@@ -45,12 +45,12 @@ Salesforce Research 论文 GAEA 的配套数据与代码仓库：提供约束图
 ```mermaid
 xychart-beta
     title "salesforce/GAEA 星数(近 2 点)"
-    x-axis ["2026-11-28", "2026-12-27"]
+    x-axis ["2026-11-29", "2026-12-28"]
     y-axis "stars" 9 --> 11
     line [10, 10]
 ```
 
-2026-11-28 10 → 2026-12-27 10（+0）
+2026-11-29 10 → 2026-12-28 10（+0）
 
 
 ---

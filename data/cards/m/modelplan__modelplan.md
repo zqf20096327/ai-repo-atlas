@@ -46,12 +46,12 @@ ModelPlan 提供 macOS 菜单栏应用（beta）、网站、CLI、Skill 及 Clau
 ```mermaid
 xychart-beta
     title "modelplan/modelplan 星数(近 3 点)"
-    x-axis ["2026-11-28", "2026-12-24", "2026-12-27"]
-    y-axis "stars" 40 --> 43
-    line [41, 42, 42]
+    x-axis ["2026-11-29", "2026-12-24", "2026-12-28"]
+    y-axis "stars" 40 --> 46
+    line [41, 42, 45]
 ```
 
-2026-11-28 41 → 2026-12-27 42（+1）
+2026-11-29 41 → 2026-12-28 45（+4）
 
 
 ---

@@ -45,12 +45,12 @@ PerfectLab Studio 是一个 ComfyUI 自定义节点：在单一节点面板内�
 ```mermaid
 xychart-beta
     title "perfectmodelslab/ComfyUI-PerfectLab 星数(近 3 点)"
-    x-axis ["2026-11-28", "2026-12-25", "2026-12-27"]
-    y-axis "stars" 26 --> 29
-    line [27, 28, 28]
+    x-axis ["2026-11-29", "2026-12-25", "2026-12-28"]
+    y-axis "stars" 26 --> 30
+    line [27, 28, 29]
 ```
 
-2026-11-28 27 → 2026-12-27 28（+1）
+2026-11-29 27 → 2026-12-28 29（+2）
 
 
 ---

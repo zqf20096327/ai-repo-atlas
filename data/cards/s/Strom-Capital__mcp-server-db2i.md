@@ -45,12 +45,12 @@ Model Context Protocol 服务器，使 Claude Desktop、Claude Code、Cursor 等
 ```mermaid
 xychart-beta
     title "Strom-Capital/mcp-server-db2i 星数(近 3 点)"
-    x-axis ["2026-11-28", "2026-12-21", "2026-12-27"]
+    x-axis ["2026-11-29", "2026-12-21", "2026-12-28"]
     y-axis "stars" 30 --> 33
     line [31, 32, 32]
 ```
 
-2026-11-28 31 → 2026-12-27 32（+1）
+2026-11-29 31 → 2026-12-28 32（+1）
 
 
 ---

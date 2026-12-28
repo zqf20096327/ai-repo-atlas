@@ -2,9 +2,9 @@
 
 ⭐ 79 · Python · Apache-2.0 · 推送 2026-12-26 · [GitHub](https://github.com/google/cybernetic-agent-governance-engine) · 组织维护
 
-**给 AI Agent 的运行时治理控制平面：工具调用全部过策略门并留签名凭证**
+**AI agent 运行时治理控制平面：拦截每次工具调用并签发可验证凭据**
 
-CAGE 是部署在 AI Agent 与其可执行操作之间的运行时控制平面：每次工具调用、支出与执行动作都经过确定性策略管道（FTRA→STPA→OPA→consensus→CBF 等七层），输出 ALLOW/DENY/DEFER 决定并写入哈希链的防篡改凭证。默认各层确定性、无需模型参与，预算与安全屏障在状态存储中原子提交。策略格式可复用已有规范（Microsoft ACS、OSCAL、AAIF、Lula），内核不依赖任何 LLM 客户端。市场数据与执行通道为模拟件，非托管服务；finance 域标记为 production，healthcare 与 physical_ai 域为 stub。
+位于 agent 与其实际可执行动作之间的运行时控制平面：所有工具调用、花费与执行动作经确定性策略管线判定 ALLOW/DENY/DEFER/REQUIRE_APPROVAL，并写入哈希链签名的防篡改凭据。以参考架构形式提供，不绑定特定 agent 框架、模型提供方或云；默认全部判定层级确定性运行、无需模型参与，LLM critic 为可选项。策略格式可直接摄入 Microsoft ACS、AAIF、OSCAL 等既有规范。部署路径为 Docker Compose 或 infra/ 下的 Terraform；finance 域标记为 production，healthcare 与 physical_ai 为 stub。
 
 ## 筛选速览
 
@@ -20,16 +20,17 @@ CAGE 是部署在 AI Agent 与其可执行操作之间的运行时控制平面�
 
 ## 能力要点
 
-- 工具调用经确定性策略管道裁决并生成哈希链签名凭证
-- 支持复用 Microsoft ACS、OSCAL、AAIF、Lula 等既有策略格式
-- 决策证据流可用独立验证工具重放校验（proof/ 不依赖 src/）
-- 内核与领域插件分层，默认拒绝（deny by default）
+- 单次使用的非对称签名路由封印（routing seal）控制执行路径
+- 哈希链证据流可被独立验证工具离线核验，无需引入本仓库代码
+- 支持摄入 Microsoft ACS、Linux Foundation AAIF、NIST OSCAL 等策略格式
+- 三域插件架构：finance 为 production，healthcare/physical_ai 为 stub
 
 ## 适用场景
 
-- 为执行高风险操作的 Agent 添加预算上限与人工审批关卡
-- 对 Agent 的每次工具调用与拒绝记录做外部可验证的审计
-- 按监管区域（US_FED/EU_ECB/APAC_MAS）配置合规策略
+- 为执行高风险动作的 agent 加上预算与安全硬限制
+- 对 agent 的每次工具调用留存的签名审计凭据
+- 在金融交易场景按 FTRA 注册表拦截不可逆动作
+- 将治理 trace 重放到形式模型做机器验证的一致性检查
 
 ## 场景标签
 
@@ -38,21 +39,20 @@ CAGE 是部署在 AI Agent 与其可执行操作之间的运行时控制平面�
 ## 证据(README 行号)
 
 > L3: A runtime control plane that sits between an AI agent and the things it can actually do. Every tool call, spend, and
-> L76: |**1. Kernel**|`src/gateway/`|Domain- and vendor-neutral enforcement. It may not import a domain plugin, an integra
-> L108: By default every tier is deterministic and needs no model. `consensus` escalates an action at or above its thresho
+> L5: CAGE is domain-agnostic infrastructure. It makes no assumptions about what your agent does, and it does not require 
 
 ## 星数曲线
 
 ```mermaid
 xychart-beta
-    title "google/cybernetic-agent-governance-engine 星数(近 14 点)"
-    x-axis ["2026-11-28", "2026-11-29", "2026-12-03", "2026-12-06", "2026-12-07", "2026-12-12", "2026-12-15", "2026-12-18", "2026-12-19", "2026-12-20", "2026-12-21", "2026-12-22", "2026-12-26", "2026-12-27"]
-    y-axis "stars" 54 --> 79
-    line [56, 58, 59, 61, 60, 61, 62, 65, 66, 68, 72, 76, 77, 77]
+    title "google/cybernetic-agent-governance-engine 星数(近 13 点)"
+    x-axis ["2026-11-29", "2026-12-03", "2026-12-06", "2026-12-07", "2026-12-12", "2026-12-15", "2026-12-18", "2026-12-19", "2026-12-20", "2026-12-21", "2026-12-22", "2026-12-26", "2026-12-28"]
+    y-axis "stars" 56 --> 81
+    line [58, 59, 61, 60, 61, 62, 65, 66, 68, 72, 76, 77, 79]
 ```
 
-2026-11-28 56 → 2026-12-27 77（+21）
+2026-11-29 58 → 2026-12-28 79（+21）
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-27 · 置信度 mid · 依据 README sha `d71dbbd6a95e` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-28 · 置信度 mid · 依据 README sha `deaceab31987` · [字段定义](../../DATASET.md)*

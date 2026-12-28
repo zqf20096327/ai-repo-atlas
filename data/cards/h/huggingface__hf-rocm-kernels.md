@@ -45,12 +45,12 @@ Hugging Face 维护的 ROCm 设备优化 ML 内核库，以 CUDA/C++ 源码编�
 ```mermaid
 xychart-beta
     title "huggingface/hf-rocm-kernels 星数(近 2 点)"
-    x-axis ["2026-11-28", "2026-12-27"]
+    x-axis ["2026-11-29", "2026-12-28"]
     y-axis "stars" 23 --> 25
     line [24, 24]
 ```
 
-2026-11-28 24 → 2026-12-27 24（+0）
+2026-11-29 24 → 2026-12-28 24（+0）
 
 
 ---

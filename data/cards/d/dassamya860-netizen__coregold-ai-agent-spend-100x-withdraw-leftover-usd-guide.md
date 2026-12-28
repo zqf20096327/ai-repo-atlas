@@ -45,13 +45,13 @@
 
 ```mermaid
 xychart-beta
-    title "dassamya860-netizen/coregold-ai-agent-spend-100x-withdraw-leftover-usd-guide 星数(近 2 点)"
-    x-axis ["2026-12-24", "2026-12-27"]
+    title "dassamya860-netizen/coregold-ai-agent-spend-100x-withdraw-leftover-usd-guide 星数(近 3 点)"
+    x-axis ["2026-12-24", "2026-12-27", "2026-12-28"]
     y-axis "stars" 4 --> 9
-    line [5, 8]
+    line [5, 8, 8]
 ```
 
-2026-12-24 5 → 2026-12-27 8（+3）
+2026-12-24 5 → 2026-12-28 8（+3）
 
 
 ---

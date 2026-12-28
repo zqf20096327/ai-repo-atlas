@@ -42,6 +42,18 @@
 > L11: Every image is graded deterministically (`temperature = 0.0`, `seed = 42`) across an **Objective 14-Point Systems &
 > L16: |**Drop-In Local Agent Toolkits (`toolkits/`)**|Ready-to-import configs for **LiteLLM Router**, **Continue.dev**, *
 
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "eriktonon/ollama-uncensored-llm-benchmarks 星数(近 2 点)"
+    x-axis ["2026-12-27", "2026-12-28"]
+    y-axis "stars" 24 --> 26
+    line [25, 25]
+```
+
+2026-12-27 25 → 2026-12-28 25（+0）
+
 
 ---
 *卡片 v1 · prompt 1.4 · 生成 2026-12-26 · 置信度 high · 依据 README sha `77adaec1da4f` · [字段定义](../../DATASET.md)*

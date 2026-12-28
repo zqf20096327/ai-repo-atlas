@@ -44,13 +44,13 @@ Indie Kit Pro 的开源/Lite 版本：基于 Next.js 16 (App Router)、TypeScrip
 
 ```mermaid
 xychart-beta
-    title "Indie-Kit/nextjs-saas-starter 星数(近 4 点)"
-    x-axis ["2026-11-28", "2026-11-29", "2026-11-30", "2026-12-27"]
+    title "Indie-Kit/nextjs-saas-starter 星数(近 3 点)"
+    x-axis ["2026-11-29", "2026-11-30", "2026-12-28"]
     y-axis "stars" 26 --> 29
-    line [28, 27, 28, 28]
+    line [27, 28, 28]
 ```
 
-2026-11-28 28 → 2026-12-27 28（+0）
+2026-11-29 27 → 2026-12-28 28（+1）
 
 
 ---

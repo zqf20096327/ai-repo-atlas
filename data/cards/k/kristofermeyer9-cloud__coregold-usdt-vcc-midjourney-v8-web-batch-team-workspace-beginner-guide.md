@@ -44,13 +44,13 @@
 
 ```mermaid
 xychart-beta
-    title "kristofermeyer9-cloud/coregold-usdt-vcc-midjourney-v8-web-batch-team-workspace-beginner-guide 星数(近 5 点)"
-    x-axis ["2026-12-19", "2026-12-22", "2026-12-23", "2026-12-24", "2026-12-27"]
+    title "kristofermeyer9-cloud/coregold-usdt-vcc-midjourney-v8-web-batch-team-workspace-beginner-guide 星数(近 6 点)"
+    x-axis ["2026-12-19", "2026-12-22", "2026-12-23", "2026-12-24", "2026-12-27", "2026-12-28"]
     y-axis "stars" 2 --> 41
-    line [5, 16, 21, 37, 38]
+    line [5, 16, 21, 37, 38, 38]
 ```
 
-2026-12-19 5 → 2026-12-27 38（+33）
+2026-12-19 5 → 2026-12-28 38（+33）
 
 
 ---

@@ -45,13 +45,13 @@
 
 ```mermaid
 xychart-beta
-    title "DashHub-ai/DashHub 星数(近 2 点)"
-    x-axis ["2026-11-28", "2026-12-27"]
-    y-axis "stars" 45 --> 48
-    line [46, 47]
+    title "DashHub-ai/DashHub 星数(近 3 点)"
+    x-axis ["2026-11-29", "2026-12-27", "2026-12-28"]
+    y-axis "stars" 45 --> 50
+    line [46, 47, 49]
 ```
 
-2026-11-28 46 → 2026-12-27 47（+1）
+2026-11-29 46 → 2026-12-28 49（+3）
 
 
 ---

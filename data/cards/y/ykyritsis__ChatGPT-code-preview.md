@@ -45,12 +45,12 @@ Manifest V3 的 Chrome 扩展，用 MutationObserver 监视 ChatGPT 页面中新
 ```mermaid
 xychart-beta
     title "ykyritsis/ChatGPT-code-preview 星数(近 2 点)"
-    x-axis ["2026-11-28", "2026-12-27"]
+    x-axis ["2026-11-29", "2026-12-28"]
     y-axis "stars" 116 --> 118
     line [117, 117]
 ```
 
-2026-11-28 117 → 2026-12-27 117（+0）
+2026-11-29 117 → 2026-12-28 117（+0）
 
 
 ---

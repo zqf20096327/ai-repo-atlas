@@ -2,9 +2,9 @@
 
 ⭐ 528 · TypeScript · AGPL-3.0 · 推送 2026-12-27 · [GitHub](https://github.com/Wing900/ManimCat) · [官网](https://manimcat.5051001.xyz/) · 个人维护 · 中文 README
 
-**面向数学教学者的自然语言生成 Manim 动画与静态图像工具**
+**AI 数学动画生成器：自然语言生成 Manim 视频/图像**
 
-以 Web 工作区形式提供数学可视化创作系统，包含 Workflow 与 Agent 双模式：前者自然语言直出视频/图像，后者提供 Studio 内逐场景对话与工具调用（开发中）。动画走自研 ManimGX 引擎并用 Typst 排版（无需外部 TeX），静态图走 Plot Studio/matplotlib。采用两阶段生成（概念设计→代码生成），支持规划卡编辑、自动格式修复与重渲染。本地渲染要求 Python 3.13+ 与 Linux bubblewrap 沙箱，无沙箱则服务拒绝启动。
+从 manim-video-generator 完全重写的数学教学视觉创作系统，以 Workflow 模式（直接生成）与 Agent 模式（Studio 协作，开发中）双轨组织，动画走 ManimGX 引擎、静态图走 matplotlib。用户在浏览器输入自然语言描述，经规划卡确认后生成视频或图像，可预览、修改与再渲染；生成失败时后端依据行号向模型请求补丁，默认每任务自动修复六轮。后端 Express+Bull+Redis，支持 OpenAI 兼容上游（CatKey 或 BYOK）。浏览器渲染需 WebGPU 与 WebCodecs H.264，MP4 存于 IndexedDB。
 
 ## 筛选速览
 
@@ -20,39 +20,39 @@
 
 ## 能力要点
 
-- 自然语言生成可编辑视频与静态图像，支持规划卡与两阶段生成
-- ManimGX 动画引擎内置 Typst 排版，支持中文文本与数学混排，无需外部 TeX
-- matplotlib 驱动的 Plot Studio 静态图形迭代编辑
-- 强制 bubblewrap 渲染沙箱，无网络、无宿主权限
+- 自然语言生成/修改/重渲染动画与静态教学图
+- Workflow 与 Agent 双模式，Agent 模式含逐场景对话与工具调用展示
+- 自动代码修复：诊断信息发送后端请求补丁，默认六轮
+- 浏览器端渲染（WebGPU+WebCodecs）与服务器沙箱渲染可选
 
 ## 适用场景
 
-- 为课堂讲解快速生成几何证明或概念动画
-- 将例题拆解过程做成教学可视化素材
-- 迭代编辑静态数学图表与教学图示
+- 为课堂讲解生成数学概念动画
+- 生成例题拆解的步骤可视化视频
+- 迭代编辑静态数学图表与教学插图
 
 ## 场景标签
 
-`代码生成` `视频生成` · 领域:编码与开发
+`视频生成` `图像生成` · 领域:内容生成
 
 ## 证据(README 行号)
 
-> L28: It is designed for classroom explanation, worked-example breakdowns, and visual reasoning tasks. You can use natura
-> L188: Workflow mode is the current main path: describe what you want in natural language and get a playable video or a u
-> L32: - `Workflow Mode` is for direct generation and rendering when you want fast outputs
+> L10:  Turn a math question into an animation or illustration
+> L27: It is designed for classroom explanation, worked-example breakdowns, and visual reasoning tasks. You can use natura
+> L109: - Backend: Express + TypeScript, Bull + Redis, OpenAI-compatible upstream routing, Studio agent runtime, optional 
 
 ## 星数曲线
 
 ```mermaid
 xychart-beta
     title "Wing900/ManimCat 星数(近 13 点)"
-    x-axis ["2026-11-28", "2026-11-29", "2026-11-30", "2026-12-04", "2026-12-10", "2026-12-13", "2026-12-14", "2026-12-16", "2026-12-18", "2026-12-19", "2026-12-23", "2026-12-26", "2026-12-27"]
-    y-axis "stars" 516 --> 529
-    line [517, 519, 521, 524, 526, 527, 528, 527, 526, 525, 526, 527, 528]
+    x-axis ["2026-11-29", "2026-11-30", "2026-12-04", "2026-12-10", "2026-12-13", "2026-12-14", "2026-12-16", "2026-12-18", "2026-12-19", "2026-12-23", "2026-12-26", "2026-12-27", "2026-12-28"]
+    y-axis "stars" 518 --> 529
+    line [519, 521, 524, 526, 527, 528, 527, 526, 525, 526, 527, 528, 528]
 ```
 
-2026-11-28 517 → 2026-12-27 528（+11）
+2026-11-29 519 → 2026-12-28 528（+9）
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-11-25 · 置信度 mid · 依据 README sha `1252b8b702c7` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-28 · 置信度 high · 依据 README sha `a733bc146835` · [字段定义](../../DATASET.md)*

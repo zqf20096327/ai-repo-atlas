@@ -41,6 +41,18 @@ DrDebits 将 TPB 框架、APES 110、APES 220 及 AML/CTF 义务转化为可用�
 > L37: Supply `drdebits.md` as persistent project context at the highest configurable instruction tier beneath immutable p
 > L56: host run the `drdebits_build` executable's `gate` command on each high-impact
 
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "ryanduguid/DrDebits 星数(近 2 点)"
+    x-axis ["2026-12-27", "2026-12-28"]
+    y-axis "stars" 13 --> 15
+    line [14, 14]
+```
+
+2026-12-27 14 → 2026-12-28 14（+0）
+
 
 ---
 *卡片 v1 · prompt 1.4 · 生成 2026-12-27 · 置信度 high · 依据 README sha `8d6602d835af` · [字段定义](../../DATASET.md)*

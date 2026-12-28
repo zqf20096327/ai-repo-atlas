@@ -45,13 +45,13 @@ Fabric Mod（基于 Carpet mod 内部代码），在 Minecraft 中生成一个�
 
 ```mermaid
 xychart-beta
-    title "shasankp000/AI-Player 星数(近 3 点)"
-    x-axis ["2026-11-28", "2026-11-29", "2026-12-27"]
-    y-axis "stars" 152 --> 155
-    line [153, 154, 154]
+    title "shasankp000/AI-Player 星数(近 2 点)"
+    x-axis ["2026-11-29", "2026-12-28"]
+    y-axis "stars" 153 --> 155
+    line [154, 154]
 ```
 
-2026-11-28 153 → 2026-12-27 154（+1）
+2026-11-29 154 → 2026-12-28 154（+0）
 
 
 ---

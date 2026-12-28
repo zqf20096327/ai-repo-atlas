@@ -40,6 +40,18 @@ Prowess 是一款桌面应用与命令行工具，用于在 37 个 AI coding age
 > L7: Find, install, update, check and remove them for Claude Code, OpenAI Codex, GitHub Copilot, Gemini CLI, OpenCode, Cu
 > L63: - **Reproducible projects.** `prowess.toml` lists the skills and MCP servers a project needs. `prowess.lock` record
 
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "fabwaseem/prowess 星数(近 2 点)"
+    x-axis ["2026-12-27", "2026-12-28"]
+    y-axis "stars" 6 --> 9
+    line [7, 8]
+```
+
+2026-12-27 7 → 2026-12-28 8（+1）
+
 
 ---
 *卡片 v1 · prompt 1.4 · 生成 2026-12-26 · 置信度 mid · 依据 README sha `c194290ef928` · [字段定义](../../DATASET.md)*

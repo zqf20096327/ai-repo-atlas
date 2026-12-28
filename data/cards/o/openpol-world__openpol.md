@@ -40,6 +40,18 @@ OpenPOL 是一个开放社区项目，目标是构建一个属于公众的 AI，
 > L5: OpenPOL is an open project to build an AI that belongs to everyone. Its first job will be to help people, businesses
 > L14: - **Borrowed:** NeoCOP, who talks with you on the site when he is on duty, runs on a borrowed AI model, until ours 
 
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "openpol-world/openpol 星数(近 2 点)"
+    x-axis ["2026-12-27", "2026-12-28"]
+    y-axis "stars" 3 --> 8
+    line [4, 7]
+```
+
+2026-12-27 4 → 2026-12-28 7（+3）
+
 
 ---
 *卡片 v1 · prompt 1.4 · 生成 2026-12-26 · 置信度 mid · 依据 README sha `ac9dc22f05af` · [字段定义](../../DATASET.md)*

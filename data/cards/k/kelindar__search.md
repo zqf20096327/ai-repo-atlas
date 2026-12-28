@@ -2,9 +2,9 @@
 
 ⭐ 565 · Go · MIT · 推送 2026-12-27 · [GitHub](https://github.com/kelindar/search) · 个人维护
 
-**Go 向量检索与语义嵌入库：精确余弦索引+本地/云端嵌入**
+**Go 嵌入式向量检索库：Q8 索引+本地/云端嵌入**
 
-Go 库，核心包提供精确余弦相似度向量索引、检索与文件持久化，面向中小数据集，无原生依赖，要求 Go 1.27+。嵌入能力拆为两个独立模块：llama 模块经 llama.cpp 与 purego 做本地 GGUF 嵌入（如 MiniLM-L6-v2），openai 模块通过 OpenAI 兼容 API（含 OpenRouter）获取文本嵌入，二者均满足自定义 Embedder 接口。限制：索引逐向量扫描，大数据集需其他算法；本地嵌入需自行用 CMake 编译原生库，pinned 到 llama.cpp v0.4.1；云端模块仅覆盖文本。
+面向中小数据集的 Go 向量索引库，按余弦相似度做 Q8 量化检索并支持持久化；核心模块无原生依赖，嵌入来源可选：llama 子模块通过 llama.cpp 加载 GGUF 模型本地生成嵌入（GPU 层数为零时走 CPU），openai 子模块经 OpenAI 兼容 API（含 OpenRouter）获取云端嵌入，两者都满足自定义 Embedder 接口。版本 2 文件格式与 v1 不兼容，升级需重建索引；使用本地嵌入需自行编译原生库并放置到平台搜索路径。
 
 ## 筛选速览
 
@@ -20,39 +20,39 @@ Go 库，核心包提供精确余弦相似度向量索引、检索与文件持�
 
 ## 能力要点
 
-- 精确余弦相似度索引与持久化，核心包零依赖
-- llama 模块经 llama.cpp/purego 提供本地 GGUF 嵌入
-- openai 模块支持 OpenAI 兼容 API 与 OpenRouter
-- 任意返回 []float32 的函数可作为自定义嵌入提供方
+- Q8 量化向量索引，归一化后以点积近似余弦相似度检索
+- llama 子模块经 llama.cpp/purego 本地生成 GGUF 嵌入，可配 GPU 层数
+- openai 子模块支持 OpenAI 兼容 API 与 OpenRouter，仅用标准库
+- 任意返回 []float32 的函数可作为自定义嵌入提供者接入索引
 
 ## 适用场景
 
-- 在 Go 服务中为中小数据集做语义向量检索
-- 离线场景用本地 GGUF 模型生成嵌入
-- 切换云端嵌入供应商（OpenAI/OpenRouter）构建搜索
+- 在 Go 服务内为文档建向量索引并做语义搜索
+- 用本地 GGUF 模型离线生成文本嵌入
+- 通过 OpenAI/OpenRouter 云端嵌入配合自定义维度与请求头
 
 ## 场景标签
 
-`语义搜索` `向量数据库` · 领域:知识与检索
+`向量数据库` · 领域:知识与检索
 
 ## 证据(README 行号)
 
+> L11: A Q8 vector index for cosine similarity search for small and medium datasets, with optional local and cloud embeddi
+> L15: |`github.com/kelindar/search`|Vector indexing, search, and persistence. No native library required.|
 > L16: |`github.com/kelindar/search/llama`|Local GGUF embeddings through llama.cpp and purego.|
-> L42: model, err := llama.New("dist/MiniLM-L6-v2.Q8_0.gguf", 0)
-> L59: client, err := openai.New(os.Getenv("OPENAI_API_KEY"), "text-embedding-3-small")
 
 ## 星数曲线
 
 ```mermaid
 xychart-beta
     title "kelindar/search 星数(近 6 点)"
-    x-axis ["2026-11-28", "2026-12-03", "2026-12-07", "2026-12-16", "2026-12-23", "2026-12-27"]
+    x-axis ["2026-11-29", "2026-12-03", "2026-12-07", "2026-12-16", "2026-12-23", "2026-12-28"]
     y-axis "stars" 560 --> 566
     line [561, 562, 563, 564, 565, 565]
 ```
 
-2026-11-28 561 → 2026-12-27 565（+4）
+2026-11-29 561 → 2026-12-28 565（+4）
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-10-21 · 置信度 high · 依据 README sha `dc01fae316bf` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-28 · 置信度 high · 依据 README sha `a4b570a50ad0` · [字段定义](../../DATASET.md)*

@@ -42,6 +42,18 @@
 > L53: - **右侧 AI 助手（完全可选）**：支持 0 显存占用的 **OpenAI 兼容云端 API**（Gemini / DeepSeek / 硅基流动 / OpenRouter / OpenAI / LM Studio）与本地离
 > L110: |**ComfyUI + 任意 SDXL / NoobAI / IL / Anima 底模**|**必需**|核心渲染与出图引擎|仍可正常打开工作台拼词与管理资产|
 
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "lingning0806/Anime_Prompt_Studio 星数(近 2 点)"
+    x-axis ["2026-12-27", "2026-12-28"]
+    y-axis "stars" 2 --> 4
+    line [3, 3]
+```
+
+2026-12-27 3 → 2026-12-28 3（+0）
+
 
 ---
 *卡片 v1 · prompt 1.4 · 生成 2026-12-26 · 置信度 high · 依据 README sha `6ed23f50b3fc` · [字段定义](../../DATASET.md)*

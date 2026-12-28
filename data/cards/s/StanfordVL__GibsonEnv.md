@@ -45,13 +45,13 @@ StanfordVL 发布的具身智能体仿真环境（CVPR 2018），将真实空间
 
 ```mermaid
 xychart-beta
-    title "StanfordVL/GibsonEnv 星数(近 2 点)"
-    x-axis ["2026-11-28", "2026-12-27"]
+    title "StanfordVL/GibsonEnv 星数(近 3 点)"
+    x-axis ["2026-11-29", "2026-12-27", "2026-12-28"]
     y-axis "stars" 947 --> 950
-    line [949, 948]
+    line [949, 948, 948]
 ```
 
-2026-11-28 949 → 2026-12-27 948（-1）
+2026-11-29 949 → 2026-12-28 948（-1）
 
 
 ---

@@ -44,12 +44,12 @@ API4AI 是云端计算机视觉平台，本仓库收录调用其 Brand Recogniti
 ```mermaid
 xychart-beta
     title "api4ai/brand-det-examples 星数(近 2 点)"
-    x-axis ["2026-11-28", "2026-12-27"]
+    x-axis ["2026-11-29", "2026-12-28"]
     y-axis "stars" 11 --> 13
     line [12, 12]
 ```
 
-2026-11-28 12 → 2026-12-27 12（+0）
+2026-11-29 12 → 2026-12-28 12（+0）
 
 
 ---

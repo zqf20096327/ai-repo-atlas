@@ -1,10 +1,10 @@
 # perfectgf/lora-dataset-studio
 
-⭐ 567 · Python · NOASSERTION · 推送 2026-12-27 · [GitHub](https://github.com/perfectgf/lora-dataset-studio) · [官网](https://perfectgf.github.io/lora-dataset-studio/) · 个人维护
+⭐ 567 · Python · NOASSERTION · 推送 2026-12-27 · [GitHub](https://github.com/perfectgf/lora-dataset-studio) · [官网](https://perfectgf.github.io/lora-dataset-studio/) · 组织维护
 
-**本地图像/视频 AI 工作室：建数据集并训练 LoRA**
+**本地 AI 图像视频工作室：建数据集并训练 LoRA**
 
-基于 ComfyUI 的本地自托管工作室，在浏览器中使用、无节点图界面。功能覆盖从单张人像生成数据集变体、抠图、图像放大与修复、图生视频（最长 15 秒）、视频背景替换，以及通过 AI Toolkit 或 Fizgig 训练角色/风格 LoRA 并对比 checkpoint。支持 Krea 2、FLUX、Qwen-Image 2.1、Z-Image、SDXL、MiniMax H3 等模型。16 个公开插件按需安装；标注 member 的功能需要付费会员，其余免费供非商业使用。
+浏览器操作、ComfyUI 驱动的本地工作室：从一张照片生成变体构建训练数据集、批量配字幕、去背景、放大、生成视频片段，并内置 AI Toolkit/Fizgig 训练 LoRA、对比 checkpoint。含 16 个公开插件与会员插件，部分标注 member 的功能需会员。GitHub 下载版支持 AI Toolkit 训练，非商业用途免费。支持发布到 Hugging Face/Civitai，可租用 GPU 训练。
 
 ## 筛选速览
 
@@ -20,40 +20,39 @@
 
 ## 能力要点
 
-- 从一张人像生成多角度/表情/服装变体构建数据集
-- 内置 AI Toolkit 与 Fizgig 两种训练器及预设，无需写配置文件
-- 同一 prompt/seed 下并排对比多个 LoRA checkpoint
-- 图片生成、编辑、放大、抠图、图生视频集中在一个浏览器界面
+- 从一张人像生成缺失视角构建 LoRA 数据集（Dataset Forge，本地或经 Gemini/ChatGPT/OpenRouter）
+- 内置 AI Toolkit/Fizgig 两种训练器，浏览器内训练并按同 prompt/seed 对比 checkpoint
+- 图像编辑链：去背景、SeedVR2 放大修复、Krea 2 Edit 换装换光照
+- 照片转视频（MiniMax H3，最长 15 秒）与视频数据集（beta）
 
 ## 适用场景
 
-- 为自己的照片训练一个角色 LoRA 并批量出图
-- 整理大文件夹、筛选去重并批量生成图片描述
-- 把静态照片转成短视频或替换视频背景
-- 把数据集发布到 Hugging Face、模型发布到 Civitai
+- 为自己的照片训练角色 LoRA 并比较不同版本
+- 批量整理大文件夹、筛选去重并生成训练用 .txt 字幕
+- 单张人像换视角、去背景、生成视频片段
+- 把训练好的数据集/模型发布到 Hugging Face 或 Civitai
 
 ## 场景标签
 
-`图像生成` `视频生成` `微调` `图像视频处理` · 领域:内容生成
+`图像生成` `微调` `视频生成` `图像视频处理` · 领域:内容生成
 
 ## 证据(README 行号)
 
 > L3: **Create and edit images, train your own LoRAs and make videos from your photos in one local AI studio.**
-> L5: Build a training dataset from one portrait, remove the background from a photo or turn a still image into a video. W
-> L72: - **AI Toolkit** trains characters, styles, concepts and sliders from your browser for Krea 2, FLUX.1, FLUX.2 Klein
+> L74: - **AI Toolkit** trains characters, styles, concepts and sliders from your browser for Krea 2, FLUX.1, FLUX.2 Klein
 
 ## 星数曲线
 
 ```mermaid
 xychart-beta
     title "perfectgf/lora-dataset-studio 星数(近 23 点)"
-    x-axis ["2026-11-28", "2026-11-29", "2026-11-30", "2026-12-02", "2026-12-03", "2026-12-04", "2026-12-05", "2026-12-06", "2026-12-07", "2026-12-09", "2026-12-10", "2026-12-12", "2026-12-13", "2026-12-17", "2026-12-18", "2026-12-19", "2026-12-20", "2026-12-21", "2026-12-22", "2026-12-23", "2026-12-25", "2026-12-26", "2026-12-27"]
-    y-axis "stars" 374 --> 497
-    line [384, 401, 406, 408, 409, 410, 413, 415, 418, 423, 431, 441, 445, 447, 457, 463, 467, 468, 474, 476, 481, 484, 487]
+    x-axis ["2026-11-29", "2026-11-30", "2026-12-02", "2026-12-03", "2026-12-04", "2026-12-05", "2026-12-06", "2026-12-07", "2026-12-09", "2026-12-10", "2026-12-12", "2026-12-13", "2026-12-17", "2026-12-18", "2026-12-19", "2026-12-20", "2026-12-21", "2026-12-22", "2026-12-23", "2026-12-25", "2026-12-26", "2026-12-27", "2026-12-28"]
+    y-axis "stars" 385 --> 583
+    line [401, 406, 408, 409, 410, 413, 415, 418, 423, 431, 441, 445, 447, 457, 463, 467, 468, 474, 476, 481, 484, 487, 567]
 ```
 
-2026-11-28 384 → 2026-12-27 487（+103）
+2026-11-29 401 → 2026-12-28 567（+166）
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-24 · 置信度 high · 依据 README sha `708132f608d7` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-28 · 置信度 high · 依据 README sha `275257654234` · [字段定义](../../DATASET.md)*

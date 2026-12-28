@@ -40,6 +40,18 @@ StarTok 通过 GitHub Actions 定期拉取用户的 GitHub Stars，生成单一 
 > L16: **StarTok** turns any GitHub user's Stars into a **living, single-README knowledge map** powered by GitHub Actions 
 > L23: - **🪶 Zero Dependencies & Graceful Zero-Key Mode**: Pure Python 3.10+ stdlib (`urllib`, `json`, `re`). Even without
 
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "Nova-chen151/StarTok 星数(近 2 点)"
+    x-axis ["2026-12-27", "2026-12-28"]
+    y-axis "stars" 2 --> 4
+    line [3, 3]
+```
+
+2026-12-27 3 → 2026-12-28 3（+0）
+
 
 ---
 *卡片 v1 · prompt 1.4 · 生成 2026-12-26 · 置信度 mid · 依据 README sha `88e037890fc0` · [字段定义](../../DATASET.md)*

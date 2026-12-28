@@ -44,12 +44,12 @@ Python 3 封装库，经由 jpype 桥接在 Python 中调用 Java 机器学习�
 ```mermaid
 xychart-beta
     title "fracpete/python-weka-wrapper3 星数(近 2 点)"
-    x-axis ["2026-11-28", "2026-12-27"]
+    x-axis ["2026-11-29", "2026-12-28"]
     y-axis "stars" 148 --> 150
     line [149, 149]
 ```
 
-2026-11-28 149 → 2026-12-27 149（+0）
+2026-11-29 149 → 2026-12-28 149（+0）
 
 
 ---

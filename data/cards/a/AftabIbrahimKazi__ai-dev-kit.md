@@ -45,12 +45,12 @@ MIT 许可的工具包，让读取 markdown 的编码代理（Claude Code、Open
 ```mermaid
 xychart-beta
     title "AftabIbrahimKazi/ai-dev-kit 星数(近 3 点)"
-    x-axis ["2026-11-28", "2026-12-04", "2026-12-27"]
+    x-axis ["2026-11-29", "2026-12-04", "2026-12-28"]
     y-axis "stars" 14 --> 17
     line [15, 16, 16]
 ```
 
-2026-11-28 15 → 2026-12-27 16（+1）
+2026-11-29 15 → 2026-12-28 16（+1）
 
 
 ---
