@@ -2,9 +2,9 @@
 
 ⭐ 21 · Rust · AGPL-3.0 · 推送 2026-12-27 · [GitHub](https://github.com/AnnenkovLabs/flecten) · 组织维护 · 中文 README
 
-**面向开发者的编码 agent 桌面工作台：对话与后台执行并行**
+**给编程 agent 用的桌面 harness：边聊边干活加内置 IDE**
 
-Flecten 是一个运行编码 agent 的桌面工作台，支持 Windows/Linux/macOS。Talker 与用户对话（宣称亚秒回复），Worker 在后台读取文件、写补丁、运行测试、派生并行子 agent；回复内嵌可交互 HTML 卡片（表格、按钮、开关）把用户选择回传给模型。Twin 功能从 Claude Code、Cursor 等本地历史导入示例，学习用户代码标准并对 agent 结果做把关。内置 IDE、AST+BM25 代码搜索、命令级回滚、热加载模块。当前版本 0.3.0 Beta，AGPL-3.0 许可。
+面向使用编程 agent 的开发者的桌面工作台，双平台角色分工：Talker 以亚秒级回复与用户对话，Worker 在后台读取文件、写补丁、并行运行子代理与测试。回复内嵌双向交互 HTML 卡片（离线沙箱、无网络访问），支持聊天分支、文件与 shell 命令回滚、热加载模块。Twin 从 Claude Code、Codex、Cursor 等本地历史导入示例学习用户风格并自动审查代码；搜索采用 AST + BM25，将声明置于测试/锁文件之上。版本 0.3.1 Beta，AGPL-3.0，支持 Windows/Linux/macOS。
 
 ## 筛选速览
 
@@ -20,26 +20,27 @@ Flecten 是一个运行编码 agent 的桌面工作台，支持 Windows/Linux/ma
 
 ## 能力要点
 
-- Talker/Worker 双通道架构：对话与后台编辑、测试并行
-- 回复内嵌交互式 HTML 卡片，点击结果直接回传给模型
-- Twin 从 10 种工具的本地历史导入示例学习用户偏好
-- AST + BM25 搜索与内置 IDE、文件和命令级回滚
+- Talker/Worker 双通道架构：聊天不阻塞后台执行，支持中途纠偏
+- 回复内嵌双向交互 HTML 卡片，点击直接传回模型，离线沙箱隔离
+- Twin 从 10 种工具的本地历史导入，构建引用-backed 记忆与 114 条俚语词典
+- AST + BM25 语义搜索与函数感知读取
 
 ## 适用场景
 
-- 在与编码 agent 对话的同时让它后台执行重构
-- 让 AI 依照个人代码风格自动评审和拦截产出
-- 在一个窗口内完成对话、查看变更、终端操作与 IDE 编辑
+- 在单个窗口中与编程 agent 对话同时观察其后台编辑与测试
+- 让 agent 回复中的表格/按钮点击直接驱动下一步执行
+- 从 Claude Code、Cursor 等历史导入个人编码风格做自动审查
+- 在大型代码库中让 agent 首轮命中目标函数定义
 
 ## 场景标签
 
-`编码 Agent` `代码审查` · 领域:编码与开发
+`编码 Agent` · 领域:编码与开发
 
 ## 证据(README 行号)
 
 > L10:  While Talker talks with you, Worker works for you.
-> L30: |**Interactive HTML Answers** Don't just read answers, click them. Sortable tables, tabs, and buttons send your pic
 > L95: Choose which local histories to import from Claude Code, Codex, Cursor, Oh My Pi, Kilo Code, DeepSeek Harness, Open
+> L5:  Platforms: Windows, Linux, macOS
 
 ## 星数曲线
 
@@ -55,4 +56,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-27 · 置信度 mid · 依据 README sha `80002ad6eb17` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-28 · 置信度 mid · 依据 README sha `59a8d85fa1eb` · [字段定义](../../DATASET.md)*

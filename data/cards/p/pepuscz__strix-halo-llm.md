@@ -2,9 +2,9 @@
 
 ⭐ 42 · Python · MIT · 推送 2026-12-27 · [GitHub](https://github.com/pepuscz/strix-halo-llm) · 个人维护
 
-**为 Strix Halo 硬件提供六个大模型的 Ansible 部署配方与实测数据**
+**在 BOSGAME M5（可加双 RX 7900 XTX）上本地运行大模型的 Ansible 配方与实测数据集**
 
-针对 BOSGAME M5（Ryzen AI Max+ 395）可选加装双 RX 7900 XTX 的硬件组合，提供 DeepSeek-V4.1-Flash、Mistral 5 Flash、GLM-5.3-Flash、Qwen3.8-Flash-Next、DeepSeek-V4-Flash 六个模型的固定版本 Ansible 部署配方，覆盖 EXL3、llama.cpp Vulkan、ROCm 等栈，附带 decode/prefill 速度与质量实测表格。安装脚本校验硬件与产物、构建运行时并启用本地推理服务（127.0.0.1）。主机需 Ubuntu 26.04 LTS 及指定内核版本，磁盘占用约 120–478 GB。
+为 BOSGAME M5（Ryzen AI Max+ 395 / Radeon 8060S / 128 GiB RAM）以及可选的 OCuLink 外接 RX 7900 XTX 显卡提供六款大模型（DeepSeek-V4.1-Flash、Mistral 5 Flash、GLM-5.3-Flash、Qwen3.8-Flash-Next 等）的可安装 Ansible 配方，附带 decode/prefill 速度与质量检查的实测结果表。安装脚本校验硬件与产物、构建推理运行时并启用本地推理服务（127.0.0.1:18109）。限制：主机需 Ubuntu 26.04 LTS、关闭 swap 与 Secure Boot，指定内核版本，每型号需 120–478 GB 磁盘。
 
 ## 筛选速览
 
@@ -20,26 +20,26 @@
 
 ## 能力要点
 
-- 六个模型的 pinned Ansible 配方，按硬件组合区分（M5 单机/单卡/双卡）
-- 附带实测 decode/prefill 速度、困惑度与 30 项质量任务结果
-- 安装脚本校验硬件与产物，构建运行时并注册 systemd 推理服务
-- EXL3 量化支持最高 1M token 输入
+- 六个模型的固定版本 Ansible 配方，按 STRIX_SYSTEM 变量选择
+- 各硬件组合（M5 单机 / 单卡 / 双卡）的 decode/prefill 与质量实测表
+- EXL3 等量化方案支持最长 1M token 上下文输入
+- 安装器校验硬件与产物后构建运行时并注册 systemd 服务
 
 ## 适用场景
 
-- 在 Strix Halo APU 上部署可本地运行的大模型推理服务
-- 按预算与显存组合选择模型量化方案时参考实测数据
-- 用 Ansible 复现固定版本的本地 LLM 部署环境
+- 在 Strix Halo 平台上按配方部署长上下文本地大模型
+- 对比不同量化方案在同一硬件上的速度与质量数据
+- 为 OCuLink 外接双 RX 7900 XTX 的配置复现部署
 
 ## 场景标签
 
-`推理引擎` `模型量化` · 领域:训练与推理
+`模型量化` `推理引擎` · 领域:训练与推理
 
 ## 证据(README 行号)
 
 > L5: Installable recipes, measured results and pinned sources for six models on a **BOSGAME M5 / Ryzen AI Max+ 395**, thr
 > L180: The installer verifies the hardware and artifacts, builds the runtime, and enables `strix-halo-inference.service` 
-> L158: git clone https://github.com/pepuscz/strix-halo-llm.git
+> L23: |Ansible recipe|recipe|
 
 ## 星数曲线
 
@@ -55,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-27 · 置信度 high · 依据 README sha `7dda768156f5` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-28 · 置信度 high · 依据 README sha `fc26bc0e7cc3` · [字段定义](../../DATASET.md)*

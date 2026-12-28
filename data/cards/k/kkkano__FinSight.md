@@ -2,9 +2,9 @@
 
 ⭐ 66 · Python · MIT · 推送 2026-12-27 · [GitHub](https://github.com/kkkano/FinSight) · 个人维护 · 中文 README
 
-**给投资者的证据可溯源 AI 财报与市场研究平台**
+**AI 金融研究平台：多角色 agent 生成有出处的投研结论**
 
-基于多角色 agent 的金融研究平台：主研究员 agent 动态规划步骤并分派给 7 类专家角色（价格/技术面/基本面/新闻/宏观/风险/深度搜索），回答中的论断链接到原始财报与市场数据来源，报告经只读事实验证；量化脚本在网络隔离的 Docker 沙箱中运行，图表直接绑定原始数据句柄；个人预测与公开 US20 基准分账本记录。明确不覆盖组合管理、选股、回测与自动交易。提供在线版与 Docker Compose 自托管。
+基于 FastAPI、React 19 与 PostgreSQL(pgvector) 的自托管金融研究平台：用户在 Chat 中提问，由 7 个专家角色的多 agent 运行时并行执行研究任务，回答附带编号引用并经只读事实核验，图表直接绑定市场/财报数据支持区间切换与导出。量化脚本在 Docker 隔离沙箱内运行。支持关注清单、个人预测与 US20 公开基准台账，以及跟踪问题的更新回访。在线版可用，也可通过 Docker Compose 自托管或本地开发运行。
 
 ## 筛选速览
 
@@ -20,26 +20,27 @@
 
 ## 能力要点
 
-- 多角色 agent 研究流程：主研究员分派 7 类专家任务
-- 论断级引用与只读事实验证，预测按 ID 可回溯核验
-- 量化计算运行于网络隔离的 Docker Python 沙箱
-- 60 条固定评测基准与独立评分器（tests/agent_eval）
+- 7 个专家角色的自主多角色研究，主研究员动态规划并行任务
+- 每条声明链接原始来源 [1][2] 并经只读事实核验
+- 量化脚本运行于网络隔离的 Docker Python 沙箱
+- 个人预测与 US20 五日公开基准的独立台账
 
 ## 适用场景
 
-- 围绕财报与市场数据提问并追踪结论随证据更新
-- 在自托管的私有环境里做公司对比与个股查看
-- 记录个人预测并在事后按 ID 审阅结果
+- 提问苹果服务增长能否抵消硬件下滑并回看更新后的结论
+- 跟踪某个 ticker，新财报或新闻出现时收到草稿并复核后发送
+- 对比关注清单中两家公司的行情与财务指标
+- 按 ID 回看个人预测的条件与结果
 
 ## 场景标签
 
-`多智能体` `RAG` `金融量化` `模型评测` · 领域:Agent 开发
+`多智能体` `RAG` `金融量化` · 领域:Agent 开发
 
 ## 证据(README 行号)
 
-> L17: After signing in, ask a question in Chat, such as “Can growth in Apple’s services offset a decline in hardware?” Se
+> L3: **Open-source financial research with AI agents. Check filings and market data, then revisit your conclusions as evi
 > L51: - **Autonomous Multi-Role Research** — A lead researcher plans steps dynamically and fans out parallel tasks across
-> L53: - **Isolated Python Quant Worker** — Quantitative scripts run inside a network-isolated Docker sandbox backed by a 
+> L87: Open **finsight-ai.chat**, click **Direct Market View** to browse dashboards without signing in, or log in with Git
 
 ## 星数曲线
 
@@ -55,4 +56,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-27 · 置信度 high · 依据 README sha `fd1f4a1a508a` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-28 · 置信度 high · 依据 README sha `d90851db04a4` · [字段定义](../../DATASET.md)*

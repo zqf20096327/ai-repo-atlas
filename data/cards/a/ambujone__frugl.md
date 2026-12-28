@@ -2,9 +2,9 @@
 
 ⭐ 20 · Rust · MIT · 推送 2026-12-27 · [GitHub](https://github.com/ambujone/frugl) · [官网](https://ambujone.github.io/frugl/) · 个人维护
 
-**在笔记本上训练自己的小模型的语言与编译器，无需云 GPU 和 API key**
+**在本地电脑上训练自己的小 LLM：无需云 GPU 或 API key**
 
-frugl 是一种用于训练 LLM 的编程语言和编译器：用户从 CSV/JSONL/文件夹生成训练任务（frugl new），在本机 CPU 或自有 GPU 上训练（支持 LoRA），再用 score/chat/serve 使用模型。训练前用编译器计算内存占用（frugl fit），训练在本地进行、数据不外发。可通过 brew 安装，也提供 Colab 免费笔记本；serve 兼容 OpenAI API 格式，并支持导出到 Ollama 运行。作者同时提供免费的团队试点服务。
+frugl 是一个用于在本地训练小型语言模型的编程语言与编译器：用户提供 CSV/JSONL/文本文件夹，frugl new 生成训练任务文件，frugl train 训练（含 LoRA、GRPO），frugl chat 对话，frugl serve 提供兼容 OpenAI API 的本地接口。核心机制是编译器在训练前计算内存占用（frugl fit），训练数据不离开本机。支持 brew 安装，Mac/Ubuntu/Windows 可运行，提供 Colab 免费笔记本与 air-gapped 训练流程。
 
 ## 筛选速览
 
@@ -16,21 +16,21 @@ frugl 是一种用于训练 LLM 的编程语言和编译器：用户从 CSV/JSON
 | 模型依赖 | local-ok | 支持本地模型 |
 | 硬件要求 | — | 无带数字的原话,不猜 |
 | 安装摩擦 | `medium` | 含编译或系统依赖之一 |
-| 成熟度 | — | 结构信号不足 |
+| 成熟度 | `idea` | |
 
 ## 能力要点
 
-- 单文件描述整个模型，训练前预知内存占用（frugl fit 给出计划内存）
-- CPU 可训练：60 条样例约 2 分钟完成小模型分类训练
-- frugl serve 在 127.0.0.1:8080/v1 提供 OpenAI API 兼容接口
-- frugl app 网页上传表格并训练；支持 GRPO 奖励式训练与编码代理技能集成
+- 单一文件描述整个模型，训练前预知内存占用（frugl fit）
+- frugl serve 提供兼容 OpenAI API 的本地端点（127.0.0.1:8080/v1）
+- 支持 LoRA 微调与 GRPO 奖励训练
+- 支持无网络（air-gapped）环境训练与推理
 
 ## 适用场景
 
-- 在自己的笔记本电脑上用少量样例训练一个执行单一任务的模型
-- 把重复调用的任务分流到本地小模型以降低 API 支出
-- 在气隙计算机上完成训练与推理，数据不出内网
-- 让编码代理（Claude Code/Codex/Cursor）代为训练和评测文本分类模型
+- 在自己的 Mac 上用几十条样本训练文本分类或字段抽取模型
+- 把重复调用交给本地小模型以减少 API 账单
+- 在无外网的银行/医院内网环境训练和使用模型
+- 让编码 agent 通过 frugl skill 自动完成训练与测试
 
 ## 场景标签
 
@@ -38,9 +38,9 @@ frugl 是一种用于训练 LLM 的编程语言和编译器：用户从 CSV/JSON
 
 ## 证据(README 行号)
 
-> L50: - **Under it is a compiler.** You write the whole model in one file
-> L74: frugl new receipts.csv --job fields --model Qwen/Qwen3-0.6B -o receipts
-> L121: frugl app
+> L52: - **Under it is a compiler.** You write the whole model in one file
+> L22: brew install ambujone/tap/frugl
+> L146: frugl serve HuggingFaceTB/SmolLM2-135M-Instruct
 
 ## 星数曲线
 
@@ -56,4 +56,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-27 · 置信度 mid · 依据 README sha `90dd076a4f4a` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-28 · 置信度 high · 依据 README sha `8d7270903425` · [字段定义](../../DATASET.md)*

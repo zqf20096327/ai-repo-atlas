@@ -2,9 +2,9 @@
 
 ⭐ 37 · Shell · MIT · 推送 2026-12-27 · [GitHub](https://github.com/DollarDill/beads-superpowers) · [官网](https://algocents.com/beads-superpowers/) · 个人维护
 
-**为 AI 编程 agent 提供流程纪律与跨会话任务记忆的插件**
+**为 AI 编码代理提供流程纪律与持久记忆的插件**
 
-面向 Claude Code、Codex CLI、OpenCode、Cursor、Gemini CLI、GitHub Copilot CLI、Kimi Code、Antigravity、Factory Droid、Pi 等 10 种 AI 编程 agent 的插件。以可组合的 skills 强制执行开发流程：先研究/头脑风暴出经人批准的规格，再写计划，实现阶段执行 TDD（无失败测试不写实现）、系统化调试、子代理并行开发与代码审查。所有任务、决策与经验存入 bd（基于 Dolt 数据库）实现跨会话持久记忆，输入 "where are we" 即可恢复上下文。安装前需先装 bd（brew 或 npm），并声明与 obra/superpowers 不兼容（技能名冲突）。
+以插件形式安装到 Claude Code、Codex、OpenCode 等编码代理中，配合 Beads（bd）任务跟踪器提供持久记忆：会话开始加载项目状态，会话结束生成交接记录。内置约 20 个技能（skills），按设计确认、测试先行、系统化调试、代码审查、完成验证、记忆整理等阶段组织，大型工作在五个检查点暂停等待用户确认。依赖 bd 1.4.0+，通过 brew 安装，各代理的插件接入方式不同，Claude Code/OpenCode/Codex 经过完整测试。
 
 ## 筛选速览
 
@@ -12,24 +12,24 @@
 |---|---|---|
 | AI 角色 | `ai-ecosystem` | LLM/agent 周边工具 |
 | 许可风险 | `permissive` | MIT |
-| 部署形态 | `library` | 以包/库形式分发 |
-| 模型依赖 | locked-api |  |
+| 部署形态 | `None` |  |
+| 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |
 | 安装摩擦 | `low` | 无编译、无系统依赖或容器化 |
 | 成熟度 | — | 结构信号不足 |
 
 ## 能力要点
 
-- 10 种 AI 编程 agent 的插件化接入（plugin marketplace / extensions / npx / 脚本安装）
-- 强制工作流 skills：TDD、系统化调试、规格压力测试、完成前验证
-- bd（Dolt 数据库）持久存储任务/决策/经验，跨会话恢复上下文
-- subagent-driven-development：每任务独立子代理与 git worktree 隔离
+- 约 20 个技能覆盖设计确认、TDD、调试、审查到收尾的完整流程
+- 基于 Beads 任务数据库的跨会话任务与经验记忆
+- 会话交接（session-handoff）与记忆整理（memory-curator）机制
+- 支持 12 种编码代理接入，其中 3 种经过完整测试
 
 ## 适用场景
 
-- 让 Claude Code/Codex 等 agent 按规格→计划→TDD 的流程写代码
-- 跨会话保留项目任务与决策记忆，不依赖聊天历史
-- 并行派发子代理执行批量任务并做代码审查
+- 让编码代理先与我确认设计再动手写代码
+- 跨多个会话延续任务状态和已学到的经验
+- 大改动时让代理在关键节点停下来等我确认
 
 ## 场景标签
 
@@ -37,9 +37,8 @@
 
 ## 证据(README 行号)
 
-> L11: A plugin for Claude Code, Codex, OpenCode, and 7 more AI coding agents that makes your agent write tests before cod
-> L108: When you start a task, the agent runs **brainstorming** to nail down requirements before touching code, then **wri
-> L136: **Install `bd` before the plugin.** Its hooks call `bd` on every session start; without it they fail silently and 
+> L9: **beads-superpowers makes your coding agent work like a careful engineer: it agrees the design with you, tests first
+> L11: You ask and approve through your coding agent. The agent loads skills from beads-superpowers, changes your project 
 
 ## 星数曲线
 
@@ -55,4 +54,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-10-26 · 置信度 high · 依据 README sha `4ad61fcf1133` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-28 · 置信度 high · 依据 README sha `d463ed4903bf` · [字段定义](../../DATASET.md)*

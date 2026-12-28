@@ -1,10 +1,10 @@
 # nanojudge/nanojudge
 
-⭐ 30 · Rust · MIT · 推送 2026-12-27 · [GitHub](https://github.com/nanojudge/nanojudge) · [官网](https://nanojudge.ai/) · 个人维护 · 中文 README
+⭐ 30 · Rust · MIT · 推送 2026-12-27 · [GitHub](https://github.com/nanojudge/nanojudge) · [官网](https://nanojudge.ai/) · 个人维护
 
-**用 LLM 作评委按自定义标准对任意列表进行量化排序的 CLI 工具**
+**用 LLM 作裁判对任意列表按自定义标准打分排序的 CLI 工具**
 
-以 CLI 与 Rust 库形式提供的通用排序引擎：用户给出评判标准与条目列表，工具将任务拆解为大量两两比较的小请求交由 LLM 评委完成，用自适应配对决定下一步比较对象，并以 Bradley-Terry 统计合并胜负结果，输出带 95% 置信区间的得分排名。支持位置偏差测量与自动校正、多评委面板按权重分配、logprobs 置信读取、判定结果 JSONL 保存与复用、top-heavy 集中策略与早停。面向需要在主观标准下批量排序条目的开发者。
+NanoJudge 是一个 Rust 编写的排序引擎：用户给出评判标准（如"哪个更健康"）与任意长度的条目列表，工具将其拆解为大量两两对比的小提示词，按自适应配对策略选择 matchup，用 Bradley-Terry 统计合成带置信区间的排名，并自动校正位置偏差。支持任意 OpenAI 兼容 API 端点与多裁判面板配置，提供 Rust 库形态与合成基准评测框架。安装方式为下载预编译二进制或从源码 cargo 编译。
 
 ## 筛选速览
 
@@ -20,21 +20,21 @@
 
 ## 能力要点
 
-- 两两比较 + Bradley-Terry 统计生成带 95% CI 的量化排名
-- 自适应配对与 top-heavy 集中策略，支持 stop_confidence 早停
-- 位置偏差测量与自动校正，支持 2-9 个条目的 lineup 评判
-- 判定结果可保存为 JSONL 并复用/重算（score 命令无需调用端点）
+- 自适应两两对比 + Bradley-Terry 统计合成排名，输出带 95% 置信区间
+- 自动测量并校正 LLM 裁判的位置偏差
+- 支持多裁判面板加权、logprobs 置信读取、判断结果 JSONL 保存与复用
+- Cargo workspace 三个 crate：纯计算引擎、CLI/库、基准测试 harness
 
 ## 适用场景
 
-- 按主观标准（如更健康/更值得重看）给任意列表排序
-- 作为搜索引擎第二阶段对初筛候选做重排
-- 在 agent 系统中替代大上下文窗口的选项挑选
-- 用 benchmark 命令测量端点吞吐、延迟与可靠性
+- 按主观标准（如"哪个更适合重看"）给候选列表排序
+- 作为搜索引擎第二阶段对召回结果做重排
+- Agent 系统中在 100+ 候选项间做低成本决策
+- 用小模型评测端点的吞吐、延迟与可靠性基准
 
 ## 场景标签
 
- · 领域:LLM 应用/排序与评测
+`模型评测` `语义搜索` · 领域:评测与运维
 
 ## 证据(README 行号)
 
@@ -55,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-26 · 置信度 high · 依据 README sha `e97d1fa2ce96` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-28 · 置信度 high · 依据 README sha `4ed9e7132395` · [字段定义](../../DATASET.md)*

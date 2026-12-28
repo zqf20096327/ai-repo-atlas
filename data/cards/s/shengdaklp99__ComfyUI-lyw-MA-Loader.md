@@ -2,9 +2,9 @@
 
 ⭐ 62 · JavaScript · 推送 2026-12-27 · [GitHub](https://github.com/shengdaklp99/ComfyUI-lyw-MA-Loader) · 个人维护 · 中文 README
 
-**ComfyUI 可视化 LoRA 加载器：分组堆叠、预设收藏与图片导入**
+**给 ComfyUI 用户的可视化 LoRA 加载与管理插件**
 
-ComfyUI 自定义节点，提供可视化 LoRA 管理界面：LoRA 按群组/文件夹组织，支持预设与收藏快照、权重滑条、触发词按钮与启用开关，状态随工作流保存。可从出图（PNG/WebP/JPG）或工作流 JSON 解析 LoRA 串自动填入，抓取 Civitai 预览图、触发词与推荐权重；提供模型缺失补全、路径重匹配、链式输出与中英文界面切换。安装需 git clone 到 custom_nodes 目录并重启 ComfyUI。面向在 ComfyUI 中管理大量 LoRA 模型的用户。
+作为 ComfyUI 自定义节点运行：把 LoRA 以缩略图列表形式编组、堆叠，权重与触发词随工作流保存；支持从出图或工作流 JSON 导入 LoRA 串，缺失时按文件名匹配本地目录并给出 Civitai 候选。内置按 SHA256/文件名抓取 Civitai 预览图与触发词、模型缺失补全、路径重匹配、多站源画廊节点等，可选与 Lora Manager 互通。安装方式为 git clone 到 custom_nodes 后重启 ComfyUI。
 
 ## 筛选速览
 
@@ -20,17 +20,17 @@ ComfyUI 自定义节点，提供可视化 LoRA 管理界面：LoRA 按群组/文
 
 ## 能力要点
 
-- 从图片/工作流导入 LoRA 串并按文件名匹配本地缺失项
-- 抓取 Civitai 预览图、触发词与推荐权重，支持批量补全
-- 群组/预设/收藏管理与可选 Lora Manager 数据互通
-- LoRA 张量按（路径，权重）缓存，停用行不序列化到后端
+- 可视化 LoRA 列表：群组、预设、收藏、权重滑条与触发词按钮，随工作流保存
+- 从 PNG/WebP/JPG 图片或工作流 JSON 导入 LoRA 串并本地匹配缺失文件
+- 按 SHA256/文件名抓取 Civitai 预览图与触发词，支持模型缺失补全与一键修复引用
+- 内置 Danbooru/Gelbooru/Civitai/P站 多站源画廊节点，可选与 Lora Manager 同步
 
 ## 适用场景
 
-- 在 ComfyUI 工作流里可视化管理和堆叠多个 LoRA
-- 从他人分享的出图还原 LoRA 配置与提示词
-- 换机器或挪动模型目录后自动修复 LoRA 路径引用
-- 批量补全本地模型的 Civitai 信息与预览图
+- 在 ComfyUI 工作流中分组管理大量 LoRA 并一键启停
+- 从别人分享的出图或工作流还原所需的 LoRA 组合与权重
+- 批量补全本地 LoRA/底模的预览图、触发词与推荐权重
+- 换机器或挪动模型目录后自动重匹配失效的 LoRA 路径
 
 ## 场景标签
 
@@ -38,8 +38,8 @@ ComfyUI 自定义节点，提供可视化 LoRA 管理界面：LoRA 按群组/文
 
 ## 证据(README 行号)
 
-> L3: ComfyUI 的独立可视化 LoRA 加载器：把 LoRA 编成群组、管理预设与收藏、抓取 Civitai 预览图与触发词，并可选与 Lora Manager 互通。
-> L385: git clone https://github.com/shengdaklp99/ComfyUI-lyw-MA-Loader.git
+> L3: ComfyUI 的独立可视化 LoRA 加载器：把 LoRA 编成群组、管理预设与收藏、抓取 Civitai 预览图与触发词，并内置 Danbooru / Gelbooru / Civitai / P站 多站源画廊节点，可选与 Lo
+> L398: ## 安装
 
 ## 星数曲线
 
@@ -55,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-26 · 置信度 high · 依据 README sha `d778c66c4b77` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-28 · 置信度 high · 依据 README sha `baef79cacb77` · [字段定义](../../DATASET.md)*

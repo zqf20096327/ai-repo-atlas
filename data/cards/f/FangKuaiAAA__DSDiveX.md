@@ -2,9 +2,9 @@
 
 ⭐ 61 · JavaScript · GPL-3.0 · 推送 2026-12-27 · [GitHub](https://github.com/FangKuaiAAA/DSDiveX) · 个人维护 · 中文 README
 
-**语音驱动的 macOS GUI 电脑操作 Agent，专为 DeepSeek 优化**
+**语音驱动的 macOS GUI 电脑操作 Agent，说话即操作**
 
-基于 Electron + Swift 原生 helper + Python 语音 worker 的桌面操作 Agent：用户语音下指令，本地 Silero VAD 切句、Qwen3-ASR-0.6B（MLX）离线识别后交给 Agent 循环执行。每轮发送 2 张截图与固定结构的文本上下文（静态前缀命中 DeepSeek 缓存约 41%），模型以关思考模式输出 1-5 行工具 DSL，流式逐行立即执行，通过 CGEvent/AX 控件操作真实桌面。仅支持 macOS（Apple Silicon/arm64），模型与安装包分开打包。
+面向 macOS（Apple Silicon）的桌面自动化 Agent：用户通过语音（或键入）下达指令，程序以固定提示词结构 + 前后对比截图（每轮最多 2 张）驱动关闭思考模式的 DeepSeek 调用，流式输出极简工具 DSL 并逐行执行，经 Swift 原生 helper 调用 ScreenCaptureKit、CGEvent 与 AX 控件树操作真实桌面。语音侧为全本地链路：Silero VAD 切句 + Qwen3-ASR-0.6B（MLX）识别，配 180 条热词。作者声明项目仅迭代到第四版、部分功能未完善，暂不适配 Windows。
 
 ## 筛选速览
 
@@ -20,16 +20,16 @@
 
 ## 能力要点
 
-- 本地语音链路：Silero VAD + Qwen3-ASR（MLX）离线识别，热词上下文提升 App 名与专有名词识别
-- 截图前后对比代替视频流，静态文本前置命中 DeepSeek 前缀缓存约 41%
-- 流式逐行执行工具 DSL（点击/拖拽/AX 控件/窗口管理/聚焦搜索等约 20 个工具）
-- 事件驱动等待与单次执行铁律，输出 done/fail 自行判定任务结束
+- 每轮固定结构提示词 + 前缀缓存（README 称命中率约 41%）压低往返延迟
+- 关闭思考模式 + max_tokens=192 + 流式逐行执行的工具 DSL
+- 全本地语音链路：Silero VAD + Qwen3-ASR-0.6B（MLX），含热词机制
+- AX 控件树直操（press/set/focus）、窗口管理与聚焦搜索集成
 
 ## 适用场景
 
-- 对着麦克风说一句指令让 AI 代为操作电脑完成浏览器、访达等任务
-- 需要离线语音输入与本地识别的桌面自动化
-- 用自带 API Key 的 DeepSeek 端点驱动 GUI Agent 实验
+- 动口不动手地让 AI 帮我打开网页、找文件、操作桌面
+- 离线环境下用本地语音识别给电脑下指令
+- 本地部署 DeepSeek API Key 驱动的电脑自动化
 
 ## 场景标签
 
@@ -37,9 +37,9 @@
 
 ## 证据(README 行号)
 
-> L16: 这是一个GUI电脑操作AIAgent：用持续的快速无思考 LLM 轮次，前后对比式截图代替视频输入，默认的窗口控件树，默认app列表，单轮最多 5 个工具、流式输出一行立刻执行一行（同一工具可重复，不等整段输出）打造极快的速度。
-> L98: - **全本地**：Silero VAD 切句 + **Qwen3-ASR-0.6B（MLX）** 识别，不上传音频、离线可用。
-> L131:       │  规划(可选,默认跳过) → 循环 { 截图+环境 → LLM 1~5 行工具 → 流式逐行立即执行 → 统一事件驱动等待 }
+> L17:  *这是一个GUI语音电脑操作AIAgent：\
+> L129: - **全本地**：Silero VAD 切句 + **Qwen3-ASR-0.6B（MLX）** 识别，不上传音频、离线可用。
+> L165:  Swift helper（抓屏 / CGEvent 鼠标键盘 / AX 控件 / 窗口 / 聚焦） ──> 真实桌面
 
 ## 星数曲线
 
@@ -55,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-27 · 置信度 mid · 依据 README sha `022a2f6bb35d` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-28 · 置信度 high · 依据 README sha `62d9542bfd08` · [字段定义](../../DATASET.md)*

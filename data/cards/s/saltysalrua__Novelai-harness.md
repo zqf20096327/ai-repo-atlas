@@ -2,9 +2,9 @@
 
 ⭐ 25 · Dart · MIT · 推送 2026-12-27 · [GitHub](https://github.com/saltysalrua/Novelai-harness) · 个人维护 · 中文 README
 
-**给 NovelAI 用户的第三方跨平台客户端与 AI 对话工作台**
+**面向 NovelAI 用户的第三方跨平台生图与 AI 对话客户端**
 
-基于 Flutter 的非官方 NovelAI 跨平台客户端，覆盖 Windows/macOS/Linux/Android，提供 V5/V4.5/V4/V3 生图、局部重绘、精准参考与多角色定位。AI 对话部分支持 OpenAI/Anthropic/Gemini 多协议接入，AI 可调用工作台工具完成参数调整、生图与词库检索；另支持 SKILL.md 技能包与 MCP 服务扩展。需自备 NovelAI 账号，Anlas 与外部 API 费用由用户承担，API 密钥仅存本地。
+基于 Flutter 构建的 NovelAI 非官方第三方客户端，覆盖 Windows/macOS/Linux/Android。功能包括：V5/V4.5/V4/V3 系列生图协议适配、精准参考与局部重绘、多角色定位、Anlas 计费提示；多协议 LLM 对话（OpenAI/Anthropic/Gemini 接口）及工作台工具调用；Danbooru 离线词库与标签语法编辑；PNG 元数据回填与水印；可选 Cloudflare Workers 云同步。使用需自备 NovelAI 账号，API 费用用户自理。
 
 ## 筛选速览
 
@@ -20,21 +20,20 @@
 
 ## 能力要点
 
-- NovelAI Diffusion V5/V4.5/V4/V3 协议适配，含局部重绘与多角色定位
-- AI 对话调用工作台工具：调参、生图、检索词库，支持权限预设与批量编排
-- 内置 Danbooru 离线词库、SD/NAI 语法互转与 T5/Qwen Token 计数
-- 支持 SKILL.md 技能包导入与 HTTP/Stdio MCP 服务接入
+- 支持 NovelAI Diffusion V5/V4.5/V4/V3 及 Furry 系列模型
+- AI 对话可调用工作台工具（调参、生图、词库管理等），支持 MCP 与 SKILL.md 扩展
+- 内置 Danbooru 离线词库、SD/NAI 语法互转与 Token 计数
+- 提供各平台预构建产物，附 SHA256 校验与 Artifact Attestations 溯源
 
 ## 适用场景
 
-- 在桌面与移动端管理 NovelAI 生图与参数
-- 通过对话让 AI 直接操作画板、生图和标签词库
-- 连接本地 ComfyUI 下发参数出图
-- 用端到端加密云同步在多设备同步提示词预设
+- 在桌面或移动端调用 NovelAI 生成图片并管理参数与画板
+- 通过对话让 AI 调整生图参数并执行重绘等操作
+- 离线补全 Danbooru 标签并做提示词语法编辑
 
 ## 场景标签
 
-`图像生成` `AI 助手` · 领域:对话与助手
+`图像生成` `聊天机器人` · 领域:对话与助手
 
 ## 证据(README 行号)
 
@@ -56,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-20 · 置信度 high · 依据 README sha `c6d42e044346` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-28 · 置信度 high · 依据 README sha `2dce580261be` · [字段定义](../../DATASET.md)*

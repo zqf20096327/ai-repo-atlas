@@ -2,9 +2,9 @@
 
 ⭐ 21 · Python · Apache-2.0 · 推送 2026-12-27 · [GitHub](https://github.com/shanjeevrajendran/cloakroom) · [官网](https://cloakroom.sh/) · 个人维护
 
-**在 AI 编码 agent 读取前掩蔽本机密钥与 PII 的本地工具**
+**在 AI 编码代理读取前掩蔽本机密钥与个人数据的工具**
 
-以 hook 形式挂在 Claude Code、Codex、Gemini CLI、Cursor 等 agent 的工具调用前后：进入方向用规则加本地检测模型找出密钥与个人信息，替换为会话内一致的占位符；写出与命令执行前再把真实值还原。映射对存储在本机加密 vault，密钥放 OS keystore。除一次性模型下载外数据不出本机；无法校验的内容会被扣留而非放行。提供 doctor、exposure、give、proxy 等命令，Apache-2.0。
+以钩子形式运行在 Claude Code、Codex CLI、Gemini CLI、Cursor 等编码代理的工具调用前后：进入方向用规则加本地小模型识别密钥与 PII，替换为会话内一致的占位符；写出方向在执行前把占位符换回真实值。真实值存于本机加密保险库，密钥放在操作系统密钥库，模型下载外其余数据不出本机。提供 doctor/dashboard/exposure/give/proxy 等命令，支持本地 OCR 检查图片与 PDF。README 同时列明各代理覆盖范围的缺口（如 Cursor 命令行代理部分场景、输入过滤不可改写等）。
 
 ## 筛选速览
 
@@ -20,16 +20,17 @@
 
 ## 能力要点
 
-- hook 双向掩蔽：读入时替换占位符、写出前还原真实值
-- 加密 vault 存映射，密钥放 OS keystore，agent 无法读取
-- 本地检测模型（PII-Tracer）+ 规则双通道，可切 CLOAKROOM_MODE=rules 纯规则模式
-- exposure 命令列出 agent 见过的密钥以便轮换
+- 钩子机制在代理工具调用前后双向替换密钥与 PII 为会话一致占位符
+- 加密保险库存本机、密钥置于 OS keystore（Keychain/Credential Manager/Secret Service）
+- exposure 命令列出代理曾见过的密钥以提示轮换，give 命令以隐藏输入方式发放密钥
+- 自带 held-out 测试基准结果（1,005 项个人细节与 77 组密钥格式）
 
 ## 适用场景
 
-- 使用 AI 编码 agent 时防止 .env 里的密钥进入模型上下文
-- 发现并轮换曾被 agent 读到过的泄露密钥
-- 通过本地掩蔽代理保护不支持 hook 的工具
+- 使用 AI 编码代理时防止 .env 中的密钥进入模型上下文
+- 检查旧代理会话中泄露过的密钥并决定轮换
+- 代理需要某 API 密钥时通过隐藏输入获取占位符而非明文粘贴
+- 把密钥挡在 git 提交之外
 
 ## 场景标签
 
@@ -39,7 +40,7 @@
 
 > L19: **Cloakroom masks API keys, passwords and personal data on your machine before your AI coding agent sees them, and
 > L61: Cloakroom runs as hooks: checks the agent calls before and after each tool call. On the way in, pattern rules plus 
-> L87: ||Claude Code|Codex (CLI, app)|Gemini CLI|Cursor (editor, agent)|
+> L91: |File reads, command output, MCP results|✓|✓ · ✗ long-running commands|✓|✓|
 
 ## 星数曲线
 
@@ -55,4 +56,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-27 · 置信度 high · 依据 README sha `0370b73013b3` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-28 · 置信度 high · 依据 README sha `ca552db542c1` · [字段定义](../../DATASET.md)*

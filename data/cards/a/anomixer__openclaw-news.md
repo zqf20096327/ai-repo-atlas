@@ -2,9 +2,9 @@
 
 ⭐ 41 · JavaScript · 推送 2026-12-27 · [GitHub](https://github.com/anomixer/openclaw-news) · [官网](https://anomixer.github.io/openclaw-news/) · 个人维护 · 中文 README
 
-**OpenClaw 生态每日新闻日志，附 Ollama 快速安装指南**
+**OpenClaw 生态每日新闻日志，附 Ollama/Telegram 安装指南**
 
-以日志流形式记录 OpenClaw 生态的每日动态：星标数变化、版本发布（stable/beta/extended-stable 三条 npm 通道）、开源模型发布（Ling、LLM-jp 等）、推理引擎更新、agent 安全事件与行业新闻，另含安全事件专章、生态变体清单、历史档案与 AI 厂商视角章节。提供中文/英文/网页三版本，并附 Windows/WSL2 环境下 OpenClaw+Ollama+Telegram 的安装教程与模型选择指引。内容为叙事性新闻汇编，含虚构风格表述。
+以按日期倒序的日志流形式记录 OpenClaw 生态的每日动态，包括版本发布与合并记录、开源模型发布、Agent/安全事件、企业收购与监管动态等，分六个板块组织（日志、安全与企业合规、生态变体、历史、AI 对谈、哲学）。另附 OpenClaw + Ollama + Telegram 的 Windows 与 WSL2 快速安装指南及迁移、模型选型页面。提供中英文双语与网页版。
 
 ## 筛选速览
 
@@ -12,34 +12,34 @@
 |---|---|---|
 | AI 角色 | `ai-knowledge` | 知识聚合/清单类 |
 | 许可风险 | `none` | — |
-| 部署形态 | `desktop` | 安装包/桌面程序 |
-| 模型依赖 | — | README 未给出锁定关系 |
+| 部署形态 | `library` | 以包/库形式分发 |
+| 模型依赖 | local-ok | 支持本地模型 |
 | 硬件要求 | — | 无带数字的原话,不猜 |
 | 安装摩擦 | `medium` | 含编译或系统依赖之一 |
 | 成熟度 | — | 结构信号不足 |
 
 ## 能力要点
 
-- 按日期倒序的每日日志流覆盖 OpenClaw 版本、模型与安全事件
-- Windows 基础与 WSL2 完整安装指南及模型选择指引
-- 多条 npm 发布通道（latest/beta/extended-stable）的版本跟踪
-- 安全事件、生态变体、历史档案等专题分区
+- 按日期倒序的 OpenClaw 生态日志流（版本、PR、npm dist-tag 跟踪）
+- 附 OpenClaw + Ollama + Telegram 的 Windows/WSL2 快速安装指南
+- 安全板块覆盖漏洞、信息窃取、恶意技能与监管合规
+- 中英双语并提供网页版
 
 ## 适用场景
 
-- 跟踪 OpenClaw 生态的版本发布与社区动态
-- 按指南在 Windows/WSL2 上完成 OpenClaw+Ollama 安装
-- 了解 AI agent 领域的安全事件与监管动态
+- 跟踪 OpenClaw 生态的每日版本与动态
+- 阅读 AI 行业新闻、安全事件与监管动态汇总
+- 参照指南在 Windows/WSL2 上安装 OpenClaw 并接入 Ollama
 
 ## 场景标签
 
-`教程课程` · 领域:学习与行业
+ · 领域:AI 生态资讯/知识聚合
 
 ## 证据(README 行号)
 
-> L1: # 🦞 OpenClaw Battlefield News (Since Jan 2026)
+> L25: - **Part 1: 📅 Daily Battlefield News (The Logs)**
+> L81: Because the battle is too fierce, to save everyone from scrolling through updates from the beginning every day, thi
 > L12: > 🛠️ **OpenClaw + Ollama + Telegram Quick Start Setup Guide**:
-> L80: Because the battle is too fierce, to save everyone from scrolling through updates from the beginning every day, thi
 
 ## 星数曲线
 
@@ -55,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-27 · 置信度 mid · 依据 README sha `91d11d45a4cf` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-28 · 置信度 mid · 依据 README sha `4fa744cbdb75` · [字段定义](../../DATASET.md)*

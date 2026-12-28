@@ -2,9 +2,9 @@
 
 ⭐ 21 · Python · AGPL-3.0 · 推送 2026-12-27 · [GitHub](https://github.com/EnriqueNeyra/syntropy-health) · [官网](https://health.syntropylabs.io/) · 个人维护
 
-**自托管个人健康记录：聚合各来源医疗与健康数据于本机**
+**自托管个人健康档案：聚合各处医疗与穿戴数据**
 
-自托管的个人健康记录应用，将美国患者门户（MyChart/Epic、Oracle Health、athenahealth、eClinicalWorks 约 2,700 家机构）、Apple Health、Oura、WHOOP、Garmin 数据汇聚到自己的电脑上；支持 FHIR/C-CDA 文件、PDF/照片化验单与 DICOM 影像导入，提供多年化验指标图表、家庭成员记录、FHIR/CSV 导出与 CT/MRI/X 光查看。AI 为可选功能：通过 Ollama、LM Studio、自有 API key 或 MCP 接入，只能查询不能修改记录。提供 Mac/Windows 安装包、iPhone 应用、Linux/Docker 部署，许可 AGPL-3.0，处于 beta。
+自托管的个人健康记录应用：通过既有登录接入 MyChart/Oracle Health/athenahealth/healow 等患者门户与 Apple Health、Oura、WHOOP、Garmin，并支持导入化验报告、影像等文件；将多年的化验、睡眠、训练数据汇总在同一界面查看，可对记录提问、打印就诊摘要、导出 FHIR 或 CSV。数据 AES-256 加密存于本机，AI 功能可选且只读；Mac/Windows 提供安装包，Linux 提供脚本与 Docker 部署，另含 iPhone 应用与 MCP server。
 
 ## 筛选速览
 
@@ -16,30 +16,30 @@
 | 模型依赖 | local-ok | 支持本地模型 |
 | 硬件要求 | — | 无带数字的原话,不猜 |
 | 安装摩擦 | `low` | 无编译、无系统依赖或容器化 |
-| 成熟度 | `idea` | |
+| 成熟度 | — | 结构信号不足 |
 
 ## 能力要点
 
-- 连接约 2,700 家 Epic/Oracle Health 机构及 athenahealth、eClinicalWorks 门户
-- 支持 FHIR/C-CDA 文件、PDF/照片化验单与 DICOM 影像
-- 通过 Ollama、LM Studio、API key 或 MCP 接入 AI 问答，可只读查询记录
-- 数据库加密、密码保护，数据不经第三方
+- 聚合患者门户、Apple Health、Oura、WHOOP、Garmin 数据于本机
+- 记录 AES-256 加密，无需注册账号
+- AI 为可选功能，仅读取不可更改记录，可用本地模型
+- 支持导出 FHIR/CSV 与定时备份
 
 ## 适用场景
 
-- 把各医院患者门户和穿戴设备数据集中到自己的电脑管理
-- 多年化验指标可视化并打印就诊摘要
-- 在本机用本地模型询问自己的健康记录
-- 为家庭成员分别维护记录并控制可见性
+- 把多家医院的化验结果汇总到一张图上查看
+- 在自己电脑上私有地管理穿戴设备的睡眠与训练数据
+- 就诊前打印健康摘要或导出完整档案
 
 ## 场景标签
 
-`文档解析` · 领域:知识与检索
+ · 领域:健康/医疗数据管理
 
 ## 证据(README 行号)
 
-> L29: - **AI:** models on your computer with Ollama or LM Studio, your own API key, or apps like Claude and Cursor throug
-> L37:  can't change anything. Everything else works without AI.
+> L3: **All your health data in one place, on your own computer.**
+> L22:  Patient portals: MyChart, Oracle Health, athenahealth and healow. Phone and wearables: Apple Health, Oura, WHOOP a
+> L50: - **AI is optional.** It can read your records but never change them. With a model on your own computer, nothing le
 
 ## 星数曲线
 
@@ -55,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-27 · 置信度 high · 依据 README sha `d5bb2a6acaca` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-28 · 置信度 high · 依据 README sha `465cf4efd938` · [字段定义](../../DATASET.md)*

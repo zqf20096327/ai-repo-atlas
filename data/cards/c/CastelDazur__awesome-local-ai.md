@@ -2,9 +2,9 @@
 
 ⭐ 28 · CC0-1.0 · 推送 2026-12-27 · [GitHub](https://github.com/CastelDazur/awesome-local-ai) · 个人维护
 
-**本地运行 AI 的工具与框架策展清单：推理、RAG、编排、监控**
+**本地运行 AI 的工具与资源策展清单**
 
-一份按本地运行 AI 模型这一条件收录的工具清单，目标读者是在自有 GPU/硬件上跑模型而不调用云 API 的用户。条目按推理引擎、Python 绑定、量化优化、微调、RAG 与知识、编排与 Agent、模型管理、监控、UI、代码助手、语音等类别组织，每条附一句事实性说明，并标注条目是否另有云端或付费选项。
+面向在自己硬件上运行 AI 模型的用户（而非调用云 API），收录推理引擎、量化工具、微调库、RAG 与向量数据库、Agent 编排框架、模型管理、监控与 UI 等类别的开源工具，逐条给出一句功能描述。含入门路径（Getting Started）与 Field Notes 章节，记录作者在 RTX 5090 上的实测结果。条目注明云选项或付费层级的存在与否。
 
 ## 筛选速览
 
@@ -20,17 +20,16 @@
 
 ## 能力要点
 
-- 按 10+ 类别组织的本地 AI 工具清单（推理引擎/量化/微调/RAG/编排/监控/UI/代码助手/语音）
-- 覆盖 NVIDIA、AMD、Intel、Apple Silicon 等硬件后端的推理工具条目
-- 对有云端或付费选项的条目在条目内予以标注
-- 条目间关联说明，如 Ollama 封装 llama.cpp、合并量化脚本服务两者
+- 按推理引擎/量化/微调/RAG/编排/监控/UI 等类别组织条目
+- 含 RTX 5090 上的 Field Notes 实测记录
+- 标注工具是否有云选项或付费层级
+- 覆盖 OpenAI 兼容 API、GGUF 等本地生态关键词
 
 ## 适用场景
 
-- 挑选在自己 GPU 上本地运行 LLM 的推理引擎
-- 搭建不外发数据的本地 RAG 与知识库工具链
-- 查找本地微调（LoRA/QLoRA）与量化工具
-- 为本地模型选择监控、评测与聊天界面
+- 入门者在自己的显卡上挑选并运行本地 LLM
+- 为本地知识库/RAG 选型向量库与框架
+- 查找本地模型的微调、量化与监控工具
 
 ## 场景标签
 
@@ -38,9 +37,9 @@
 
 ## 证据(README 行号)
 
+> L1: # Awesome Local AI Awesome
 > L3: > A curated list of tools, frameworks, and resources for running AI models on your own hardware. No cloud required.
 > L5: If you run models on your own GPU instead of calling an API, this list is for you. The tools run on your own hardwar
-> L9: ## Inference Engines
 
 ## 星数曲线
 
@@ -56,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-25 · 置信度 mid · 依据 README sha `10b0c98762c9` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-28 · 置信度 mid · 依据 README sha `71f50e23087e` · [字段定义](../../DATASET.md)*

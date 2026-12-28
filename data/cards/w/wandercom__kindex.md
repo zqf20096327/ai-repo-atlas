@@ -2,9 +2,9 @@
 
 ⭐ 53 · Python · NOASSERTION · 推送 2026-12-27 · [GitHub](https://github.com/wandercom/kindex) · [官网](https://wandercom.github.io/kindex/) · 组织维护
 
-**给 MCP 编码 agent 提供跨工具共享的本地知识图谱记忆**
+**为 MCP 编码 agent 提供跨工具共享的本地知识图谱记忆索引**
 
-本地知识图谱型记忆索引：Claude Code、Codex、Gemini CLI、Cursor 等 MCP agent 各自记忆互不相通，Kindex 作为它们共同读写的图存储，提供带类型的节点、来源追溯与衰减机制，按 token 预算管理注入的上下文量。以 MCP 插件或独立 CLI（kin/kin-mcp）分发，图数据为本地 SQLite（~/.kindex/ 与仓库 .kin/），完整 MCP 服务器暴露 87 个工具，覆盖搜索、上下文注入、图合并、任务协调与锁定。同引擎的公司版 Kinbase 尚在开发中。
+Kindex 以本地 SQLite 知识图谱存储用户与代码库知识，供 Claude Code、Codex、Gemini CLI、Cursor 等 MCP agent 共同读写，实现跨会话/跨厂商的连续性、交接与多 agent 并行协调。图结构为带类型节点、来源标注与衰减的加权图，并按 token 预算控制注入上下文；提供 87 个 MCP 工具与 kin CLI，Dream 后台任务合并重复节点并做 schema 迁移（v12，含快照回滚流程）。Anthropic 抽取与向量检索为可选 extras，数据默认留在本机。BSL 1.1 许可，v0.55.0 为开发预览。
 
 ## 筛选速览
 
@@ -20,16 +20,16 @@
 
 ## 能力要点
 
-- 多 agent 共享读写的本地知识图谱（SQLite 存储，数据不出本机）
-- 带类型节点、来源追溯与衰减的加权图，按 token 预算控制上下文注入
-- 完整 MCP 服务器暴露 87 个工具（search/ask/learn/dream/graph_merge 等）
-- 提供 Claude Code 插件及 Codex/Gemini/Antigravity/Muse 的一键 MCP 配置命令
+- 跨 agent 共享的本地知识图谱（~/.kindex/ 与每仓库 .kin/，SQLite 存储）
+- 完整 MCP server 暴露 87 个工具（search/learn/context/graph_merge/coord 等）
+- 按可用 token 预算管理上下文注入；带 provenance 与 decay 的加权图
+- Claude Code 插件一键安装，Codex/Gemini/Antigravity/Muse 提供 setup 命令
 
 ## 适用场景
 
-- 多个编码 agent 之间延续会话记忆与交接决策
-- 团队内沉淀工程约束与标准供每次编码会话使用
-- 多个 agent 并行工作时的实时协调与锁定
+- 多个 AI 编码 agent 之间共享决策与约束，跨会话保持上下文
+- 跨厂商交接：新会话自动读取此前沉淀的工程决策
+- 在 token 预算内精确控制注入给 agent 的知识量
 
 ## 场景标签
 
@@ -54,4 +54,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-24 · 置信度 high · 依据 README sha `4444953cb9fd` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-28 · 置信度 high · 依据 README sha `d5b11538a679` · [字段定义](../../DATASET.md)*

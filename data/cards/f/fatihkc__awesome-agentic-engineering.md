@@ -2,9 +2,9 @@
 
 ⭐ 37 · JavaScript · CC0-1.0 · 推送 2026-12-27 · [GitHub](https://github.com/fatihkc/awesome-agentic-engineering) · [官网](https://awesomeagenticengineering.com) · 个人维护
 
-**面向工程师的 agentic 工程资源策展清单**
+**面向工程师的 AI 编码代理实践资源清单**
 
-一份按开发生命周期组织的 agentic 工程学习资源清单，由 Fatih Koc 维护并配有可浏览网站。内容按起点指南、基础文献、编码 agent 与工具、书籍、课程、播客、博客、文章、视频、生产案例研究等板块组织，收录 Anthropic、OpenAI 等来源的指南、论文与案例，鼓励社区贡献。清单本身不含代码或工具，属于资源索引性质；条目附一句摘要说明。
+一份按 agentic engineering 学习路径组织的策展清单，收录编码代理与工具、框架性文章、书籍、课程、播客、博客、论文与生产案例研究等资源条目，覆盖 harness 设计、上下文与循环工程、spec 驱动开发、评测与生产实践等主题。由 Fatih Koc 维护，收录以真实工程实践为标准，接受社区贡献，并提供可浏览网站版本。
 
 ## 筛选速览
 
@@ -20,16 +20,16 @@
 
 ## 能力要点
 
-- 按生命周期板块组织的资源索引（基础文献、工具、课程、案例研究）
-- 收录编码 agent 工具条目（Claude Code、Codex CLI、Aider、Cline、OpenHands 等）
-- 包含约 400,000 会话分析等生产环境案例研究条目
-- 提供 browsable 网站形态并接受社区贡献
+- 按 Start here/Foundations/工具/书籍/课程/案例等学习路径组织条目
+- 收录编码代理工具（Claude Code、Aider、Cline、OpenHands 等）与 MCP 标准
+- 含多篇真实生产案例研究（WhatsApp、Anthropic、CodeScene 等）
+- 提供 awesomeagenticengineering.com 浏览版站点
 
 ## 适用场景
 
-- 系统学习如何指挥 AI 编码 agent 开发软件
-- 为团队选型编码 agent 与 harness 时查找参考资料
-- 了解 agentic 工程在生产环境中的实际落地案例
+- 系统学习如何指挥 AI 编码代理完成软件开发
+- 为团队挑选编码代理工具与 harness 方案
+- 参考真实生产案例设计 agent 工作流与评测
 
 ## 场景标签
 
@@ -38,8 +38,7 @@
 ## 证据(README 行号)
 
 > L5: Agentic engineering is the discipline of building and shipping software by directing AI coding agents across the dev
-> L23: ## Coding agents and tools
-> L78: ## Case studies and in practice
+> L7: ## Contents
 
 ## 星数曲线
 
@@ -55,4 +54,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-25 · 置信度 high · 依据 README sha `5d414be20e1b` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-28 · 置信度 high · 依据 README sha `855d90c18996` · [字段定义](../../DATASET.md)*

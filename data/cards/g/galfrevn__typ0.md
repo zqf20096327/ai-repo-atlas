@@ -1,10 +1,10 @@
 # galfrevn/typ0
 
-⭐ 54 · C · Apache-2.0 · 推送 2026-12-27 · [GitHub](https://github.com/galfrevn/typ0) · [官网](https://typ0.sh) · 个人维护
+⭐ 54 · C · Apache-2.0 · 推送 2026-12-27 · [GitHub](https://github.com/galfrevn/typ0) · [官网](https://typ0.sh) · 组织维护
 
-**面向开发者的 300 KB 级终端编码 agent**
+**轻量开源终端编程 agent：探索代码、并行试改、审查后提交**
 
-typ0 是以单一小体积可执行文件分发的终端编码 agent，支持并行运行多个 agent 修复同一失败测试并取首个通过补丁（race --prove 用退出码验证）、子代理委派、/diff //undo 暂存区回滚、分级审批模式与 macOS/Linux 沙箱写路径限制。通过 /connect 接入多家云端与本地模型，支持 ACP 编辑器集成与 MCP 外部工具。标注为 experimental，要求在版本控制下使用；Linux 需 glibc 与 libcurl，v0.2.1 尚不含 --prove/--replay。
+运行于终端的编程 agent CLI：可搜索探索代码库、用 race 机制让多个 agent 在项目副本中并行尝试修复并取首个通过测试的补丁、通过 /diff /undo /redo 审查与回滚改动、用 /sandbox 控制文件与网络访问。提供 typ0 ask/commit/pr 子命令用于 shell 管道分析 diff、生成提交信息与操作 GitHub PR。支持 MCP 服务器、AGENTS.md 项目规则、ACP 客户端与 GitHub Actions。README 自述为实验性项目，建议配合版本控制使用；Windows/Android 默认无沙箱运行命令。
 
 ## 筛选速览
 
@@ -20,16 +20,16 @@ typ0 是以单一小体积可执行文件分发的终端编码 agent，支持并
 
 ## 能力要点
 
-- race 并行修复：多个 agent 各自项目副本中产出补丁，以测试退出码验证
-- 沙箱模式限制写入项目、临时目录与构建缓存，并保护 ~/.ssh 等敏感路径
-- 脚本/CI 可用 ask --json 与 --max-cost/--max-steps/--max-time 控制运行
-- 自带与 Codex、Claude Code、OpenCode 等的启动时间与内存基准数据
+- race 并行修复机制：多个 agent 在项目副本中工作，审查首个通过测试的补丁
+- /sandbox 检查文件与网络访问控制
+- 首次启动自选模型提供商，可连 Ollama/LM Studio 本地模型
+- 启动体积 299.8 KB、首屏 6.5 ms（README 自测基准）
 
 ## 适用场景
 
-- 在终端里对失败测试并行尝试多种修复并审阅补丁
-- 把修复流程接入 CI 脚本并限制成本与步数
-- 通过 MCP/ACP 把 agent 接入编辑器与外部工具链
+- 在终端里用自然语言探索和修改项目代码
+- 让多个 agent 并行尝试修复失败的测试再择优审查
+- 从 shell 管道分析 git diff 并生成提交信息与 PR
 
 ## 场景标签
 
@@ -37,8 +37,9 @@ typ0 是以单一小体积可执行文件分发的终端编码 agent，支持并
 
 ## 证据(README 行号)
 
-> L3:  An open-source terminal coding agent under 300 KB.
-> L4:  Try several fixes in parallel and review the first patch that passes your tests.
+> L3:  A lightweight, open-source coding agent for your terminal.
+> L42: Use `/connect` to switch providers or run a local model with Ollama or LM Studio. With a ChatGPT subscription, run 
+> L47: - **Compare fixes.** Give `race` a failing test. Agents work in separate copies of your project so you can review t
 
 ## 星数曲线
 
@@ -54,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-27 · 置信度 high · 依据 README sha `79d1446ddc6c` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-28 · 置信度 high · 依据 README sha `4fedf2a0bd31` · [字段定义](../../DATASET.md)*

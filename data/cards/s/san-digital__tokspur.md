@@ -2,9 +2,9 @@
 
 ⭐ 30 · C++ · Apache-2.0 · 推送 2026-12-27 · [GitHub](https://github.com/san-digital/tokspur) · [官网](https://tokspur.com) · 组织维护
 
-**在 Apple silicon Mac 本地运行 Qwen 的推理服务器与工具**
+**在 Apple silicon Mac 上本地运行 Qwen 的推理服务器**
 
-tokspur 是 macOS 上本地运行 Qwen4 与 Flash-Next 模型的服务器程序，通过官方安装脚本部署，随模型下载 DFlash2 草稿模型以提升生成速度。提供 OpenAI Chat Completions/Responses、Anthropic Messages 及 stdio MCP 协议的本地 API，可接入 OpenCode、Codex CLI、Claude Code 等客户端；支持 KV 缓存复用、多 agent 共享前缀、SSD 检查点恢复、最多 3 条分支回复（live KV forking），并带 tokspur review 子命令对 DOCX 合同按策略核对后导出 Word 修订稿。要求 macOS 26+、32 GB 起统一内存。
+面向 macOS 的本地 LLM 运行工具：下载并伺服 Qwen4（32 GB 内存起）与 Flash-Next（128 GB 起）模型，通过 DFlash2 投机解码、共享前缀缓存、KV 分叉与 SSD 检查点管理长上下文与多 agent 场景。服务器暴露 OpenAI Chat Completions/Responses、Anthropic Messages 与 stdio MCP 三种接口，供 OpenCode、Codex CLI、Claude Code、Cline 等客户端接入；另含 tokspur review 子命令，读取 Word/PDF 文档并按 references/ 中的政策生成带修订追踪的 docx。仅支持 macOS 26 及以上。
 
 ## 筛选速览
 
@@ -20,17 +20,17 @@ tokspur 是 macOS 上本地运行 Qwen4 与 Flash-Next 模型的服务器程序�
 
 ## 能力要点
 
-- 本地 API 同时支持 OpenAI Chat Completions/Responses、Anthropic Messages 与 stdio MCP
-- DFlash2 草稿模型加速生成，官方基准称 Qwen4 提升 8.1×
-- live KV forking 可从同一对话点并行生成最多 3 条分支回复
-- tokspur review 对 DOCX 合同做证据核对并导出 Word 修订稿
+- 本地运行 Qwen4-35B-A3B 与 Flash-Next，按 Mac 内存自动选型
+- DFlash2 投机解码与共享前缀缓存，改问句时从已存 512-token 边界续读
+- 提供 OpenAI/Anthropic 兼容 API 与本地 stdio MCP 工具
+- tokspur review 输出带 track changes 与证据清单的 docx 审阅结果
 
 ## 适用场景
 
-- 在 Mac 本地为 OpenCode/Codex CLI 等编码 agent 提供模型后端
-- 按自有政策审阅供应商合同并在 Word 中接受/拒绝建议修改
-- 长对话中断后从 SSD 检查点恢复继续提问
-- 对日文/中日韩文档切换专用 DFlash2 草稿变体
+- 在 Mac 上为编码 agent（OpenCode/Codex CLI）提供本地模型后端
+- 断网环境下离线运行模型
+- 按自有政策审阅合同并导出 Word 修订稿
+- 多个 agent 共享同一批文件时的本地推理服务
 
 ## 场景标签
 
@@ -38,8 +38,9 @@ tokspur 是 macOS 上本地运行 Qwen4 与 Flash-Next 模型的服务器程序�
 
 ## 证据(README 行号)
 
-> L35: tokspur serve --drafter dflash2 --shared-prefix-cache
+> L6: **Run Qwen4 on a 32 GB Mac or the full 177B Flash-Next model on 128 GB.** Both run locally on Apple silicon with no 
 > L155: The server supports OpenAI Chat Completions and Responses, plus Anthropic Messages. For MCP tools, configure your 
+> L159: |OpenCode, Cline, Aider and Chat Completions clients|`http://127.0.0.1:18081/v1`|`/v1/chat/completions`|
 
 ## 星数曲线
 
@@ -55,4 +56,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-25 · 置信度 high · 依据 README sha `2b5672b3b1b6` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-28 · 置信度 high · 依据 README sha `c59ccf48e143` · [字段定义](../../DATASET.md)*

@@ -1,1 +1,83 @@
-{"fn": "777genius/agent-teams-ai", "sha": "9b2798d3a323", "source": "readme", "identity": {"one_liner": "把 AI agent 组织成团队协作的桌面编排工作台", "review": "Electron 桌面应用（macOS/Windows/Linux），用于创建并运行 AI agent 团队：每个团队最多 30 个成员，可指定 lead、角色、模型与运行时；支持跨团队消息传递与任务交接、Kanban 看板、执行日志、token 用量与预算分析、定时调度（含 cron）与逐项工具审批。运行时自动检测本机已装的 Claude Code、Codex、OpenCode，也可在 UI 内连接其他编码服务；无自建云后端，数据由本地应用管理。安装包从 GitHub Releases 下载，无额外前置依赖。", "highlights": ["单团队最多 30 个 agent，支持角色分配、模型/运行时逐员选择与跨团队协调", "自动检测 Claude Code、Codex、OpenCode 运行时，并可连接 Cursor、GitHub Copilot、Kimi 等服务", "token 用量、成本估算与按团队/项目/全局的预算告警", "本地优先：团队、任务与项目数据由桌面应用本地管理"], "use_cases": ["把编码任务拆给多个 agent 团队并由 lead 汇总结果", "用 Kanban 与执行日志跟踪各 agent 的任务进展", "按模型/团队统计 token 消耗并设置预算告警", "用 cron 定时调度单个 agent 或整个团队执行任务"]}, "filters": {"ai_role": "ai-ecosystem", "license_risk": "viral", "deploy": "desktop", "model_dep": "local-ok", "hardware": null, "install_friction": "low", "maturity": null}, "eval": {"target_user": "开发者", "paper_url": null, "demo_url": "https://agentteams.live/", "self_declared_early": {"flag": false, "lines": []}}, "links": {"scenario_tags": ["agent编排", "多智能体", "桌面应用", "开发者工具", "编码agent"], "domain": "开发者工具/Agent 编排", "alternative_to": [], "competitors_mentioned": [], "ecosystem_compat": ["anthropic", "ollama"]}, "intel": {"maintainer_type": "team", "zh_origin": false, "zh_origin_signals": []}, "trust": {"confidence": "mid", "evidence": ["L16:  Free, open-source desktop app for macOS, Windows and Linux. For coding and broader project work. 300+ models · 200+ LLM", "L133: Agent Teams AI is a free, open-source workspace for building and running AI teams across Codex, Claude Code, OpenCode, C", "L151: - **Multi-provider orchestration** — choose a runtime and model for each teammate. Auto-detect installed Claude Code, Co"], "ver": 1, "prompt_ver": "1.4", "generated_at": "2026-12-28", "softened": null, "model_harness": {"model": "glm-5.3-flash", "thinking": "off", "max_tokens": 24000, "seed": null}}}
+{
+ "fn": "777genius/agent-teams-ai",
+ "sha": "9b2798d3a323",
+ "source": "readme",
+ "identity": {
+  "one_liner": "把 AI agent 组织成团队协作的桌面编排工作台",
+  "review": "Electron 桌面应用（macOS/Windows/Linux），用于创建并运行 AI agent 团队：每个团队最多 30 个成员，可指定 lead、角色、模型与运行时；支持跨团队消息传递与任务交接、Kanban 看板、执行日志、token 用量与预算分析、定时调度（含 cron）与逐项工具审批。运行时自动检测本机已装的 Claude Code、Codex、OpenCode，也可在 UI 内连接其他编码服务；无自建云后端，数据由本地应用管理。安装包从 GitHub Releases 下载，无额外前置依赖。",
+  "highlights": [
+   "单团队最多 30 个 agent，支持角色分配、模型/运行时逐员选择与跨团队协调",
+   "自动检测 Claude Code、Codex、OpenCode 运行时，并可连接 Cursor、GitHub Copilot、Kimi 等服务",
+   "token 用量、成本估算与按团队/项目/全局的预算告警",
+   "本地优先：团队、任务与项目数据由桌面应用本地管理"
+  ],
+  "use_cases": [
+   "把编码任务拆给多个 agent 团队并由 lead 汇总结果",
+   "用 Kanban 与执行日志跟踪各 agent 的任务进展",
+   "按模型/团队统计 token 消耗并设置预算告警",
+   "用 cron 定时调度单个 agent 或整个团队执行任务"
+  ]
+ },
+ "filters": {
+  "ai_role": "ai-ecosystem",
+  "license_risk": "viral",
+  "deploy": "desktop",
+  "model_dep": "local-ok",
+  "hardware": null,
+  "install_friction": "low",
+  "maturity": null
+ },
+ "eval": {
+  "target_user": "开发者",
+  "paper_url": null,
+  "demo_url": "https://agentteams.live/",
+  "self_declared_early": {
+   "flag": false,
+   "lines": []
+  }
+ },
+ "links": {
+  "scenario_tags": [
+   "agent编排",
+   "多智能体",
+   "桌面应用",
+   "开发者工具",
+   "编码agent"
+  ],
+  "domain": "Agent 开发",
+  "alternative_to": [],
+  "competitors_mentioned": [],
+  "ecosystem_compat": [
+   "anthropic",
+   "ollama"
+  ],
+  "scenario_tags_v2": [
+   "multi-agent",
+   "coding-agent"
+  ]
+ },
+ "intel": {
+  "maintainer_type": "team",
+  "zh_origin": false,
+  "zh_origin_signals": []
+ },
+ "trust": {
+  "confidence": "mid",
+  "evidence": [
+   "L16:  Free, open-source desktop app for macOS, Windows and Linux. For coding and broader project work. 300+ models · 200+ LLM",
+   "L133: Agent Teams AI is a free, open-source workspace for building and running AI teams across Codex, Claude Code, OpenCode, C",
+   "L151: - **Multi-provider orchestration** — choose a runtime and model for each teammate. Auto-detect installed Claude Code, Co"
+  ],
+  "ver": 1,
+  "prompt_ver": "1.4",
+  "generated_at": "2026-12-28",
+  "softened": null,
+  "model_harness": {
+   "model": "glm-5.3-flash",
+   "thinking": "off",
+   "max_tokens": 24000,
+   "seed": null
+  },
+  "vocab_ver": "1.0"
+ }
+}

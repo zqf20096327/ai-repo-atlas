@@ -2,9 +2,9 @@
 
 ⭐ 40 · PHP · GPL-2.0 · 推送 2026-12-27 · [GitHub](https://github.com/JonImmsWordpressDev/stratawp-seo) · [官网](https://stratawpseo.com) · 个人维护
 
-**WordPress 插件：AI 内容生成加技术 SEO 加 AI 引用追踪**
+**WordPress 站长的 AI 内容生成与 SEO/AEO 一体化插件**
 
-面向 WordPress 站点的四合一 SEO 插件：使用自有 API key 的 AI 内容引擎（Anthropic/OpenAI/Google/xAI，8 种文章模板、语音画像、成本追踪）、技术 SEO 套件（站点地图、重定向、schema @graph、10 模块审计、爬虫）、AEO 层（4 维 AI 可引用性评分、llms.txt、对 15 种 AI 爬虫的 robots 管理、爬取→访问→引用漏斗分析）以及带月度预算上限的自动化层。提供 release zip 一键下载安装，可与 Yoast/Rank Math 共存并自动关闭冲突输出。
+单个 WordPress 插件打包四块功能：一是基于用户自带 API key 的 AI 内容引擎，支持 Anthropic/OpenAI/Google/xAI 四家，生成含内链、FAQ schema、目录的站点感知文章与页面；二是 AI 可见性（AEO）层，含 4 维 AEO 评分、动态 llms.txt、15 个 AI 爬虫的 robots 管控与引用追踪漏斗；三是技术 SEO 套件（站点地图、重定向、schema @graph、审计、爬虫）；四是带月度预算上限的自动化层。可替换或与 Yoast/Rank Math 共存。
 
 ## 筛选速览
 
@@ -20,17 +20,16 @@
 
 ## 能力要点
 
-- 多提供商 AI 内容生成，模型列表从各 API 实时发现并每日刷新
-- AEO 评分四维度及 ChatGPT/Claude/Gemini/Grok 引用状态追踪
-- llms.txt 与 robots.txt 对 15 种已知 AI 爬虫的管理
+- 多供应商 AI 内容生成（Claude/GPT/Gemini/Grok），模型列表每日从各 API 动态发现
+- AEO 评分与 AI 引用追踪：爬取→访问→被引用三段漏斗分析
+- 动态 llms.txt 与 15 个 AI 爬虫的 robots.txt 允许/屏蔽管理
 - Autopilot Guardian 按月度预算上限控制 AI 支出
 
 ## 适用场景
 
-- 用自有 API key 批量生成与站点内容关联的博客文章
-- 追踪站点是否被 AI 回答引擎引用并分析引用漏斗
-- 管理 llms.txt 与 AI 爬虫的 robots.txt 访问策略
-- 从 Yoast 或 Rank Math 一键迁移或与之共存
+- 在自己的 WordPress 站点上批量生成符合 SEO 结构的博客文章
+- 追踪 ChatGPT/Perplexity 等引擎是否引用了自己的内容
+- 从 Yoast 或 Rank Math 一键迁移技术 SEO 配置
 
 ## 场景标签
 
@@ -38,7 +37,7 @@
 
 ## 证据(README 行号)
 
-> L28: StrataWP SEO is four products in one plugin:
+> L16: **AI-powered SEO that knows your WordPress site — and knows how AI search works.** Generate site-aware blog posts, 
 > L30: 1. **An AI content engine** — site-aware blog posts (Anthropic, OpenAI, Google, xAI) with internal linking, FAQ sch
 > L32: 3. **A complete technical SEO suite** — XML sitemaps, redirect manager, breadcrumbs, a unified schema.org `@graph` 
 
@@ -56,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-25 · 置信度 high · 依据 README sha `ed4004eaa59c` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-28 · 置信度 high · 依据 README sha `1563813c9f91` · [字段定义](../../DATASET.md)*

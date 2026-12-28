@@ -2,9 +2,9 @@
 
 ⭐ 19 · Shell · MIT · 推送 2026-12-27 · [GitHub](https://github.com/anmoln7/agent-standard-oss) · [官网](https://anmoln7.github.io/agent-standard-oss/) · 个人维护
 
-**给 AI 编码 agent 的指令文件维护规范与配套脚本**
+**让 AI 编码 agent 指令文件保持单一来源与准确性的规范+工具**
 
-一套约定加无依赖 bash 工具，用于保持 AGENTS.md/CLAUDE.md 等指令文件单一来源且不漂移：AGENTS.md 作为唯一真源、CLAUDE.md 以一行 include 指向，配合路径级作用域规则、docs/solutions/ 修复日志、Keep in sync 同步块与 SessionStart 自愈钩子。工具层含 adopt 向导、只读检查（--check 输出 L0–L3 成熟度与 STD 检查 ID）、密钥扫描/审计、提交身份与多账号部署规范，并提供 GitHub Action 在 CI 中执行检查。面向使用 AI 编码 agent 的开发者。
+一套约定与配套 bash 工具，用于组织 AI 编码 agent 读取的指令文件（AGENTS.md/CLAUDE.md），使其随代码库变更保持同步：AGENTS.md 为唯一来源，CLAUDE.md 通过 @AGENTS.md 引用或符号链接复用；附带 docs/solutions/ 修复日志、Keep in sync 同步块、SessionStart 自愈钩子、密钥扫描与历史审计、多模型路由策略等。提供 curl 一键安装脚本、git clone 源码方式与 Claude Code 插件，并可作为 GitHub Action 在 CI 中执行合规检查（L0–L3 成熟度评分）。
 
 ## 筛选速览
 
@@ -20,16 +20,16 @@
 
 ## 能力要点
 
-- AGENTS.md 单一真源 + CLAUDE.md 一行 include，跨 Claude Code/Codex/Cursor/Gemini 通用
-- adopt --check 输出 L0–L3 成熟度评分与 STD-01…STD-06 检查 ID，可接入 CI
+- AGENTS.md 单一来源 + CLAUDE.md @include 复用机制
+- adopt 向导生成 0/6 检查评分卡，--json 输出供 CI 门禁
 - pre-commit 密钥扫描与全历史密钥审计（bin/secrets-audit）
-- 模型路由策略（§8）：按配额与质量在多模型间分配任务
+- 跨 harness：同时服务 Claude Code、Codex、Cursor、Gemini
 
 ## 适用场景
 
-- 仓库里 AGENTS.md 与 README 内容不同步导致 agent 执行过时规则
-- 团队想在 CI 中强制检查指令文件是否符合规范
-- 多账号/多模型环境下约束提交身份与部署目标
+- 仓库同时存在 AGENTS.md 与 CLAUDE.md 导致规则漂移时统一来源
+- 团队希望以 CI 门禁方式约束 agent 指令文件合规
+- 多账号/多模型工作流下规范提交身份与模型路由
 
 ## 场景标签
 
@@ -39,7 +39,7 @@
 
 > L25: agent-standard is a small, opinionated convention for structuring the instruction
 > L68: agent-standard is **cross-harness** — a *harness* is whichever tool runs your agent
-> L82: |**Instruction drift control**|`AGENTS.md` + `CLAUDE.md` include, `docs/solutions/` fix log, `## Keep in sync` bloc
+> L181: This repo doubles as a GitHub Action that runs the `adopt --check` scorecard and
 
 ## 星数曲线
 
@@ -55,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-27 · 置信度 high · 依据 README sha `17227ae5b01f` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-28 · 置信度 high · 依据 README sha `7bc85debcfda` · [字段定义](../../DATASET.md)*

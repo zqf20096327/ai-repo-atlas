@@ -2,15 +2,15 @@
 
 ⭐ 37 · C# · MIT · 推送 2026-12-27 · [GitHub](https://github.com/grovegs/BehaviourTree) · 组织维护
 
-**给 .NET/Unity/Godot 开发者的 C# 行为树框架**
+**C# 游戏 AI 行为树框架，支持 Unity/Godot/.NET**
 
-Grove Games 开发的 C# 行为树框架，面向 .NET、Unity 与 Godot 三个平台。节点具备明确生命周期（Enter/Tick/Abort/Exit/Reset），通过类型化上下文传递状态，树以嵌套调用方式编写；Start/Tick/Stop 零分配，并自带独立时钟使冷却随树暂停。提供 [BehaviourNode] 特性生成构建器方法、Roslyn 分析器检查用法错误，Unity 侧含依赖注入、项目设置与可视化调试器，Godot 侧提供编辑器调试面板。安装走 NuGet 或 Unity Package Manager git URL。
+面向游戏 AI 的 C# 行为树框架：节点具备完整生命周期（Enter/Tick/Abort/Exit）、类型化上下文，树以嵌套调用方式构建，Tick 过程零内存分配。通过 [BehaviourNode] 特性生成构建器方法，内置 Selector/Sequence/Parallel/Cooldown 等 20 余种节点，附带 Roslyn 分析器检查用法错误，提供 Unity 与 Godot 的可视化调试器，并附基准测试数据与 1.x 迁移指南。
 
 ## 筛选速览
 
 | 维度 | 判定 | 备注 |
 |---|---|---|
-| AI 角色 | `ai-enhanced` | 去掉 AI 部分产品仍成立 |
+| AI 角色 | `ai-native` | 本体是模型或模型工具 |
 | 许可风险 | `permissive` | MIT |
 | 部署形态 | `None` |  |
 | 模型依赖 | — | README 未给出锁定关系 |
@@ -20,26 +20,26 @@ Grove Games 开发的 C# 行为树框架，面向 .NET、Unity 与 Godot 三个�
 
 ## 能力要点
 
-- 节点生命周期明确：进入必有一次 Exit，Abort 仅在中断时触发
-- Start/Tick/Stop 零内存分配，支持 IL2CPP 与 NativeAOT
-- [BehaviourNode] 特性自动生成构建器方法并解析服务
+- Tick/Start/Stop 零内存分配（附 .NET 10 与 IL2CPP 基准数据）
+- [BehaviourNode] 源生成器自动生成构建器方法，支持依赖注入解析服务
 - Unity 可视化调试器与 Godot 编辑器调试面板
+- AOT 友好，支持 IL2CPP 与 NativeAOT
 
 ## 适用场景
 
-- 为 Unity 游戏中的 NPC 编写决策逻辑
-- 在 Godot 项目中构建可调试的行为树
-- 在纯 .NET 服务端模拟 agent 行为
+- 为 Unity 或 Godot 游戏中的 NPC 编写行为决策逻辑
+- 需要零 GC 分配的行为树运行时以避免游戏中卡顿
+- 用可视化调试器在运行时查看行为树的活跃路径
 
 ## 场景标签
 
- · 领域:游戏开发/AI 决策框架
+ · 领域:游戏开发/AI 决策
 
 ## 证据(README 行号)
 
 > L3: A behaviour tree framework for AI in C#, with **Unity** and **Godot** integrations. Nodes have a clear lifecycle and
+> L10: ## Features
 > L18: - **Unity integration**: dependency injection, settings, a visual debugger and an on-device view.
-> L19: - **Godot integration**: a debugger panel in the Godot editor.
 
 ## 星数曲线
 
@@ -55,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-23 · 置信度 mid · 依据 README sha `f22b01b1ad9f` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-28 · 置信度 high · 依据 README sha `276048e19365` · [字段定义](../../DATASET.md)*

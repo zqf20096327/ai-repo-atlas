@@ -2,15 +2,15 @@
 
 ⭐ 53 · Python · MIT · 推送 2026-12-27 · [GitHub](https://github.com/conahmorgan2304/sentient) · 个人维护
 
-**Home Assistant 的共享家庭记忆与语音规则中枢组件**
+**为 Home Assistant 提供跨语音助手共享记忆与家庭规则的组件**
 
-Home Assistant 自定义组件，为家中所有语音助手和自动化提供单一共享记忆、房规与播报通道。机制上：简单命令（开关灯、音量）用规则直接执行不调用 AI，复杂问题才交给 HA 已接入的对话 agent；回复播出前对照实际设备状态核验，支持纠正指令、跨房间延续对话、按标签设备先确认再操作。功能覆盖提醒、监控、简报、文档问答、房间在场检测与暖气控制，多数功能默认关闭需手动开启。
+作为 Home Assistant 自定义组件运行，为家中所有语音助手与自动化提供单一的共享记忆、房屋规则与统一播报通道。简单指令（开关设备、调节音量）以规则直接执行、不调用 AI；复杂问题交给 Home Assistant 已有的对话 agent，并在回复前核验工具是否真的执行。记忆按事实/偏好/例程/纠正分类，可编辑与遗忘。多数扩展功能默认关闭，由用户逐项开启。
 
 ## 筛选速览
 
 | 维度 | 判定 | 备注 |
 |---|---|---|
-| AI 角色 | `ai-native` | 本体是模型或模型工具 |
+| AI 角色 | `ai-enhanced` | 去掉 AI 部分产品仍成立 |
 | 许可风险 | `permissive` | MIT |
 | 部署形态 | `None` |  |
 | 模型依赖 | local-ok | 支持本地模型 |
@@ -20,24 +20,24 @@ Home Assistant 自定义组件，为家中所有语音助手和自动化提供�
 
 ## 能力要点
 
-- 一个大脑供所有语音助手共享，使用 HA 已有 AI 无需额外账号或 API key
-- 回复播出前自检：与实际设备状态比对，未执行的事不报 Done
-- 记忆分类型存储，可读改删，夜间自动去重与合并矛盾项
-- 统一播报通道：按占用房间定向、静音时段、防打扰去重
+- 一个共享大脑供所有语音助手与自动化使用，复用 Home Assistant 已有 AI，无需额外账号或 API key
+- 回复前自检：比对 AI 回答与实际发生的设备动作
+- 记忆分类存储（事实/偏好/人物/例程/纠正），支持钉选、搜索、编辑与遗忘
+- 统一播报通道管理房间定位、安静时段、音量与防重复
 
 ## 适用场景
 
-- 给全屋语音助手装上共享记忆和家庭规则
-- 用自然语言查询门窗、暖气、设备历史
-- 管理全屋播报避免多个自动化互相抢话
-- 让各房间的提醒和简报说给该听的人
+- 在多个房间的语音助手间共享记忆与上下文继续对话
+- 让提醒播报到有人所在的房间并避开安静时段
+- 用自然句子添加房屋规则并让 AI 在操作特定设备前先询问
 
 ## 场景标签
 
-`语音 Agent` `文档问答` · 领域:对话与助手
+`Agent 记忆` · 领域:Agent 开发
 
 ## 证据(README 行号)
 
+> L3: **The household brain for Home Assistant: it remembers, speaks in the right room, notices what's going on and learns
 > L7: There is one brain, shared by every voice assistant and automation in the house. It uses the AI you already have in 
 > L21: Sentient works inside Home Assistant's own voice assistants. Tick it for a conversation agent and that agent gets t
 
@@ -55,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-24 · 置信度 mid · 依据 README sha `b4a0fc3663b2` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-28 · 置信度 high · 依据 README sha `d21689e7fa25` · [字段定义](../../DATASET.md)*

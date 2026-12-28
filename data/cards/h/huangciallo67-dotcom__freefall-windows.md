@@ -2,9 +2,9 @@
 
 ⭐ 22 · Python · MIT · 推送 2026-12-27 · [GitHub](https://github.com/huangciallo67-dotcom/freefall-windows) · [官网](https://github.com/huangciallo67-dotcom/freefall-windows/releases/tag/v3.6.2) · 个人维护 · 中文 README
 
-**Windows 语音控屏工具：本地离线识别与执行桌面操作**
+**Windows 本地离线语音控屏工具，免手操控桌面**
 
-基于 walidboulanouar/freefall 改造的 Windows 桌面语音交互工具：常驻热麦配合 sherpa-onnx 运行的 SenseVoiceSmall int8 模型做本地离线中英识别，指令按三级本地路由执行（盘符直达→本地快捷方式索引→WinRT/RapidOCR 找字点击），高频动作在本机完成不消耗云端额度。复杂开放任务可经悬浮胶囊调度至本地 Codex CLI 或 18 个云端 API 预设，并提供 MCP 服务与手机端局域网/Tailscale 听写遥控。安装需 Python 3.11+ 与约 165 MB 离线语音模型，未放置模型时回退 Windows 内置 System.Speech。
+基于 walidboulanouar/freefall 改造的 Windows 桌面语音控屏与多端 AI 调度工具。核心机制：常驻热麦消除冷启动、sherpa-onnx 运行的 SenseVoiceSmall int8 本地离线中英识别、三级本地指令路由（盘符直达→快捷方式拼音索引→WinRT/RapidOCR 找字点击），高频动作零云端调用；复杂任务可调度至 Codex CLI、Antigravity 与云端 API，并提供 MCP 服务与手机局域网/Tailscale 遥控。安全机制含双按 Esc 急停、mouse_down 必释与前台窗口保护名单。提供安装包与源码两种方式，README 未提供文档链接之外的测试数据来源。
 
 ## 筛选速览
 
@@ -20,16 +20,17 @@
 
 ## 能力要点
 
-- SenseVoiceSmall int8 本地离线中英语音识别，无需云端调用
-- 三级本地路由：盘符直达、本地快捷方式/拼音纠偏、WinRT+RapidOCR 找字点击
-- 双按 Esc 急停、mouse_down 必释、前台窗口保护名单等安全护栏
-- 18 个 API 与本机服务预设，--provider 直接切换模型
+- SenseVoiceSmall int8 本地离线中英语音识别，本地快轨 0 Token 消耗
+- 三级本地路由：盘符直达→快捷方式别名/拼音纠偏→WinRT/RapidOCR 找字点击
+- 双按 Esc 急停、键鼠必释、桌面/任务栏防误关等安全护栏
+- 局域网/Tailscale 手机听写遥控与 18 个 API/本机服务预设
 
 ## 适用场景
 
-- 免手操作 Windows 桌面，用语音启动应用、点击界面元素
-- 玩游戏时连续语音下达多步口令（如打开游戏并点击开始）
-- 局域网或 Tailscale 下用手机听写向电脑发送指令
+- 玩游戏时免按热键纯语音操控桌面与启动应用
+- 双手占用时用语音完成点击、滚动、窗口管理等操作
+- 通过手机远程向电脑发送听写指令
+- 本地离线环境下的中文语音控制电脑
 
 ## 场景标签
 
@@ -37,9 +38,9 @@
 
 ## 证据(README 行号)
 
-> L10:  Windows 桌面端毫秒级离线语音交互 · 常驻热麦 · 流式斜体预览 · 极速本地路由 · 安全护栏
+> L31: **Freefall Windows Edition** 是基于 `walidboulanouar/freefall` 深度改造的 **Windows 桌面端毫秒级语音控屏与多端 AI 调度工具**。
 > L35: - **常驻热麦 + 流式斜体预览**：`WarmMicStream` 常驻 WASAPI 麦克风消除冷启动，配合 `sherpa-onnx` **SenseVoiceSmall (`int8`)** 本地离线中英识别（不抢游戏焦
-> L154: **本地快轨，0 Token 消耗**。SenseVoiceSmall 语音识别、WinRT/RapidOCR 找字点击、应用启动与窗口控制全部在本机离线执行。「打开明日方舟，等 5 秒，点击开始游戏」也能由本地队列按顺序执行。
+> L36: - **极速本地三级路由**：**盘符系统直达 → 本地快捷方式索引 + 别名/拼音模糊纠偏 → WinRT OCR Tier 1 + RapidOCR 兜底（含帧哈希缓存与智能双击）**，绝大多数高频动作无需等待云端视觉模型。
 
 ## 星数曲线
 
@@ -55,4 +56,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-27 · 置信度 mid · 依据 README sha `f4e4616cff00` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-28 · 置信度 mid · 依据 README sha `1c28ab12b2bf` · [字段定义](../../DATASET.md)*

@@ -2,9 +2,9 @@
 
 ⭐ 34 · HCL · MIT · 推送 2026-12-27 · [GitHub](https://github.com/langfuse/langfuse-terraform-gcp) · 组织维护
 
-**在 GCP 上一键部署 Langfuse 可观测平台的 Terraform 模块**
+**在 GCP 上一键部署 Langfuse 的 Terraform 模块**
 
-由 Langfuse 官方维护的 Terraform 模块，用于在 Google Cloud 上部署 Langfuse（开源 LLM 可观测平台）。通过托管服务搭建完整技术栈：VPC、GKE 集群、Cloud SQL PostgreSQL、Memorystore Redis、Cloud Storage、由官方 ClickHouse 运算符管理的集群（或外接 ClickHouse Cloud）、TLS 证书与 Cloud DNS、IAM 与防火墙规则。安装采用两阶段 apply：先建 DNS 与 GKE 集群，再应用全栈；可选启用 Langfuse AI Gateway（独立 Ingress、600 秒流式超时）。要求 Terraform >= 1.3 与自控域名，不支持旧版本就地迁移。
+Langfuse 官方维护的 Terraform 模块，通过托管服务在 Google Cloud 上部署完整的 Langfuse LLM 可观测性栈：创建 VPC、GKE 集群、Cloud SQL PostgreSQL、Memorystore Redis、Cloud Storage 存储桶，并通过官方 ClickHouse Kubernetes Operator 部署 ClickHouse 集群（或接入外部 ClickHouse/ClickHouse Cloud）。可选启用 Langfuse AI Gateway（独立 GKE Ingress，620s 后端超时支持流式响应）。安装采用两阶段 apply 的固定流程，需先启用 9 项 GCP API 并由用户自备域名。
 
 ## 筛选速览
 
@@ -20,26 +20,25 @@
 
 ## 能力要点
 
-- 两阶段 terraform apply 部署流程（先建集群再全栈）
-- 全托管组件：GKE、Cloud SQL PostgreSQL、Memorystore Redis、Cloud Storage
-- ClickHouse 集群由官方 Kubernetes 运算符管理，支持外接 ClickHouse Cloud
+- 通过 Langfuse Helm chart v2 部署 Langfuse v4，app_version 显式锁定应用版本
 - 可选启用 Langfuse AI Gateway（独立 Ingress 与 SSL 证书）
+- 支持外部 ClickHouse（如 ClickHouse Cloud）与多种 ClickHouse 参数化配置
+- 提供 additional_env 注入自定义环境变量
 
 ## 适用场景
 
-- 在 GCP 上以托管服务部署生产级 Langfuse 环境
-- 将 Langfuse 部署嵌入企业现有 Terraform 配置与流水线
-- 为已部署 Langfuse 接入 AI Gateway 管理对 LLM 提供方的调用
-- 通过 external_clickhouse 复用已有的 ClickHouse Cloud 实例
+- 在 GCP 上以托管服务部署生产环境 Langfuse
+- 自建 Langfuse 实例并接入已有的外部 ClickHouse
+- 部署 Langfuse 并同时启用其 AI Gateway
 
 ## 场景标签
 
- · 领域:LLM 基础设施/部署运维
+`LLM 可观测性` · 领域:评测与运维
 
 ## 证据(README 行号)
 
 > L5: This repository contains a Terraform module for deploying Langfuse - the open-source LLM observability platform - on
-> L6: This module aims to provide a production-ready, secure, and scalable deployment using managed services whenever poss
+> L89: - Optional Langfuse AI gateway behind a dedicated GKE Ingress
 > L142: Set `enable_ai_gateway = true` to deploy the Langfuse AI gateway alongside Langfuse (off by default, requires Helm
 
 ## 星数曲线
@@ -56,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-24 · 置信度 high · 依据 README sha `03a39a8b093d` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-28 · 置信度 high · 依据 README sha `26b47f474dc9` · [字段定义](../../DATASET.md)*

@@ -2,9 +2,9 @@
 
 ⭐ 19 · JavaScript · MIT · 推送 2026-12-27 · [GitHub](https://github.com/renezander030/agentic-task-system) · [官网](https://www.npmjs.com/package/@reneza/ats-cli) · 个人维护
 
-**把任务系统变成 agent 上下文层的 MCP 服务与 CLI**
+**为 agent 提供任务系统上下文的 MCP 服务器与 CLI**
 
-ats 是一个 MCP 服务器加 CLI，将 TickTick、Notion、GitHub、Obsidian 等既有任务系统映射为统一任务契约，供 AI agent 做带来源溯源的检索与受控写回。核心机制包括 RRF 多路融合检索、五种置信度判定、--if-match 幂等写入、undo 回滚，以及 ats kg 知识图谱层（agent 提议、人工批准的三元组事实存储，默认无 LLM 无图服务器）。定位是 adapter 而非迁移：后端始终是权威记录。面向使用 Claude Code 等 MCP 客户端并已在任务系统中沉淀工作上下文的开发者。
+ats 是一个 MCP 服务器和 CLI，把用户已维护的任务系统（TickTick、Notion、GitHub、Obsidian、Airtable 等）映射为统一任务契约，供 Claude Code、Cursor 等 MCP 客户端检索相关任务、笔记与决策，并在适配器支持写回时写回结果。采用适配器而非迁移架构，源后端保持权威。包含任务层与知识图谱层（ats kg，人工审核事实）。检索用 RRF 融合多分支，结果带来源溯源，写入支持补丁语义与 undo。通过 npm 安装，需 Node.js。
 
 ## 筛选速览
 
@@ -20,16 +20,17 @@ ats 是一个 MCP 服务器加 CLI，将 TickTick、Notion、GitHub、Obsidian �
 
 ## 能力要点
 
-- 跨后端 RRF 融合检索，结果带来源溯源与置信度判定
-- 写回支持 --if-match、幂等键与 undo，防重放与并发冲突
-- ats kg 知识图谱层：agent 提议三元组、人工批准、可导出 Graphiti/LadybugDB
-- 组合适配器一次查询融合多个任务源
+- 多源检索经 RRF 融合排序并保留来源溯源（find --explain 可查贡献）
+- 写入具有幂等与并发保护：--if-match、--if-absent、--idempotency-key 与 before-image undo
+- ats kg 知识图谱层：agent 提议、人工审核三元组事实，无 LLM 确定性词法问答
+- 可选稠密检索：TickTick 适配器可搭配 Qdrant 与 Ollama
 
 ## 适用场景
 
-- 让 agent 在 TickTick/Notion/GitHub 中检索并更新任务上下文
-- 为 agent 建立人工审核的事实知识图谱
-- 跨会话传递任务的决策、依赖与产出链接
+- 让编码 agent 在 TickTick/Notion/GitHub 中检索项目上下文并回写结果
+- 为跨工具工作的 agent 建立任务级记忆与类型化交接链接
+- 沉淀经人工审核的事实知识并按时间点查询
+- 用 ats undo 与操作账本审计 agent 的写入行为
 
 ## 场景标签
 
@@ -39,7 +40,7 @@ ats 是一个 MCP 服务器加 CLI，将 TickTick、Notion、GitHub、Obsidian �
 
 > L10: `ats` is an **MCP server and CLI that keeps AI-agent context in the task systems you already maintain** — TickTick,
 > L14: **Two layers, one CLI: tasks and a knowledge graph.** The task layer is record-based on purpose — every entry lives
-> L38: - **Retrieval state is derived, not canonical.** Core keeps a five-minute corpus cache by default. Dense retrieval 
+> L40: - **Retrieval state is derived, not canonical.** Core keeps a five-minute corpus cache by default. Dense retrieval 
 
 ## 星数曲线
 
@@ -55,4 +56,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-25 · 置信度 high · 依据 README sha `203179328a06` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-28 · 置信度 high · 依据 README sha `c872e4d3de87` · [字段定义](../../DATASET.md)*

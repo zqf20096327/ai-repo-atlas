@@ -2,9 +2,9 @@
 
 ⭐ 23 · Python · GPL-3.0 · 推送 2026-12-27 · [GitHub](https://github.com/Sh1fuIs/urPal) · [官网](https://github.com/Sh1fuIs/urPal/releases/latest) · 个人维护
 
-**Windows 桌面 AI 代理：双代理并排比较网站、语音改道**
+**Windows 桌面 AI 操作助手：双代理并排执行网页任务**
 
-开源（GPL-3.0）的 Windows 桌面自动化代理应用，定位为 OpenAI Skydive 的开源替代。用户用语音或文字下达任务，代理在真实 Windows 应用与浏览器中代为操作；支持两个代理各占一个浏览器窗口并排比较同一商品，语音中改指令时一个继续、另一个切换目标。机制上通过 Windows 无障碍接口按名称定位按钮而非截图猜测，只共享工作窗口，发送/购买/删除前弹出卡片等待用户确认。使用用户自备的 Gemini Live API key。
+面向 Windows 终端用户的桌面自动化助手：通过用户自己的 Gemini API key 调用 Gemini Live，一个模型同时完成听音、看窗口与决定点击。支持双代理各占一个浏览器窗口并排比价，语音中途改指令时一个代理继续、另一个切换目标。机制上先向 Windows 读取按钮名称/类型/位置再按名称操作，无障碍信息缺失时自行读屏识别；发送/购买/删除前弹出确认卡。限制：仅 Windows、未代码签名、免费 key 的数据会提交给 Google。
 
 ## 筛选速览
 
@@ -20,16 +20,16 @@
 
 ## 能力要点
 
-- 双代理并排工作，语音中途改道时互不中断
-- 通过 Windows 无障碍信息按名称定位控件，多数点击不动用鼠标
-- 发送、发布、购买、删除等操作前弹卡确认
-- 任务后自查：第二个 Gemini 会话核对每项要求
+- 双代理并行：两个 Gemini Live 会话各控一个浏览器窗口，语音可中途重定向其一
+- 先向 Windows 读取控件名称与位置再按名点击，鼠标多数时候不被占用
+- 无法从 Windows 获取信息的应用/游戏，改用自行读屏找词与按钮
+- 发送/发布/购买/删除等操作弹出确认卡等待用户批准
 
 ## 适用场景
 
-- 在两个电商站点间并排比较同一商品价格
-- 语音口述任务让代理在 Windows 应用中代为完成
-- 无需管理员权限的桌面自动化（安装器免 admin）
+- 在两个电商网站上并排比较同一商品的页面信息
+- 语音口述任务让代理在 Windows 应用和浏览器里代为操作
+- 一边自己干活一边让代理后台跑网页任务
 
 ## 场景标签
 
@@ -37,9 +37,9 @@
 
 ## 证据(README 行号)
 
-> L3:  Best alternative to OpenAI Skydive
 > L5:  Tell Fast urPal what you need. Watch it work across your Windows apps.
-> L101: You talk, and one model does everything: **Gemini 3.8 Live** hears you, sees the window and decides what to press.
+> L71: Many screen agents look at a picture, guess where a button is, and move your mouse there. **Fast urPal asks Windows
+> L103: You talk, and one model does everything: **Gemini 3.8 Live** hears you, sees the window and decides what to press.
 
 ## 星数曲线
 
@@ -55,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-27 · 置信度 high · 依据 README sha `bcc7024763ad` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-28 · 置信度 high · 依据 README sha `7a68afee5874` · [字段定义](../../DATASET.md)*

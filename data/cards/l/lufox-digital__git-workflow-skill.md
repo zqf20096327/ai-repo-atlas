@@ -2,15 +2,15 @@
 
 ⭐ 66 · Shell · NOASSERTION · 推送 2026-12-27 · [GitHub](https://github.com/lufox-digital/git-workflow-skill) · 组织维护
 
-**为 AI Agent 提供工作流最佳实践的开源技能包**
+**面向 AI Agent 的 Git 工作流最佳实践技能包**
 
-一个遵循 Agent Skills 开放标准的过程性知识技能包，内容覆盖分支策略（Git Flow/GitHub Flow/主干开发）、Conventional Commits 提交规范、PR 协作流程、CI/CD 集成与 Git hooks 等。兼容 Claude Code、Cursor、GitHub Copilot 等支持该标准的 Agent。提供 marketplace、skills 目录克隆、npx skills、Composer、npm 多种安装途径；npx 方式仅安装 SKILL.md，hooks 与 commands 需经 marketplace 或 skills 目录加载。README 末尾声明采用 split licensing。
+以 Agent Skill 开放标准格式打包的 Git 流程知识包，内容涵盖分支策略（Git Flow/GitHub Flow/trunk-based）、Conventional Commits 与语义化版本、PR 协作与合并策略、CI/CD 集成、Git hooks 及交互式 rebase 等进阶操作。支持 Claude Code、Cursor、GitHub Copilot 等兼容 Agent 的平台加载；提供 marketplace、skills 目录、npx、release 下载、git clone、Composer、npm 多种安装途径，其中 npx 方式不安装 hooks 与 commands。仓库另附带 /pr-finish 命令驱动 PR 至合并状态。
 
 ## 筛选速览
 
 | 维度 | 判定 | 备注 |
 |---|---|---|
-| AI 角色 | `ai-ecosystem` | LLM/agent 周边工具 |
+| AI 角色 | `ai-knowledge` | 知识聚合/清单类 |
 | 许可风险 | `none` | NOASSERTION |
 | 部署形态 | `library` | 以包/库形式分发 |
 | 模型依赖 | — | README 未给出锁定关系 |
@@ -20,27 +20,26 @@
 
 ## 能力要点
 
-- 遵循 Anthropic 发起的 Agent Skills 开放标准，跨平台可移植
-- 覆盖分支策略、Conventional Commits、PR 流程、CI/CD、Git hooks 等领域
-- 提供 /pr-finish 命令驱动 PR 到合并状态（preflight/rebase/修 CI/合并）
-- 支持 marketplace、skills 目录、npx、Composer、npm 多种安装方式
+- 遵循 Agent Skills 开放标准，可跨兼容 Agent 平台加载
+- 覆盖分支策略、Conventional Commits、PR 流程、CI/CD、hooks 等模块
+- 提供 marketplace、npx、Composer、npm 等多种安装方式
+- 附带 /pr-finish 命令推进 PR 合并流程
 
 ## 适用场景
 
-- 让 Claude Code 等 Agent 按 Git Flow 或主干开发规范搭建团队分支流程
-- 为项目配置 Conventional Commits 与语义化版本发布
-- 通过 Agent 配置 PR 工作流、分支保护与 pre-commit hooks
-- 用 /pr-finish 命令让 Agent 完成 rebase、CI 修复与 PR 合并
+- 让 Agent 帮我建立 Git Flow 工作流
+- 为项目配置 conventional commits 与语义化版本
+- 通过 Agent 设置 pre-commit hooks 与分支保护规则
+- 在 Agent 中自动化处理 PR 评审线程并合并
 
 ## 场景标签
 
-`编码 Agent` · 领域:编码与开发
+`提示工程` · 领域:Agent 开发
 
 ## 证据(README 行号)
 
 > L7: This is an **Agent Skill** following the open standard originally developed by Anthropic and released for cross-plat
 > L15: > Skills are portable packages of procedural knowledge that work across any AI agent supporting the Agent Skills sp
-> L19: - **Branching Strategies**: Git Flow (feature/release/hotfix branches), GitHub Flow (simple feature branches), trun
 
 ## 星数曲线
 
@@ -56,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-05 · 置信度 high · 依据 README sha `1e901f370afc` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-28 · 置信度 high · 依据 README sha `a8ef7d5a37bb` · [字段定义](../../DATASET.md)*

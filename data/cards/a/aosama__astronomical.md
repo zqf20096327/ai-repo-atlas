@@ -1,10 +1,10 @@
 # aosama/astronomical
 
-⭐ 34 · Rust · Apache-2.0 · 推送 2026-12-27 · [GitHub](https://github.com/aosama/astronomical) · [官网](https://getastronomical.com) · 个人维护
+⭐ 34 · Rust · Apache-2.0 · 推送 2026-12-27 · [GitHub](https://github.com/aosama/astronomical) · [官网](https://getastronomical.com) · 组织维护
 
-**给 Mac 用户在内存上限内本地运行大模型的工作室**
+**给 Mac 用户的本地 AI 工作室：内存限额内运行大模型**
 
-面向 Apple silicon Mac 的本地 AI 工作室应用：用户设定 RAM 上限后，MoE 模型超出部分的热门专家驻留内存、其余从 SSD 流式读取，不降低量化精度。应用内提供聊天、多标签文档画布、打印/PDF 导出、FLUX.2 图像生成、Kokoro/Phonon 语音朗读与 Whisper 本地听写；同时绑定 127.0.0.1 暴露 OpenAI 与 Anthropic 格式本地 API，可经 CLI 启动多种编码 agent。需 macOS 14+，以签名安装包分发，模型按需下载并携带各自上游许可。
+面向 Apple silicon Mac 的开源 AI 工作室，用户设定 RAM 上限后即可运行超出该上限的稀疏 MoE 模型：常驻热点专家，其余专家按需从 SSD 流式读取且不降低量化精度。功能含聊天、多标签 Document Canvas、Print & PDF 导出、FLUX.2 本地图像生成、Whisper 本地语音听写、YouTube 转录与整文档阅读，并在 127.0.0.1:6732 提供 OpenAI 与 Anthropic 兼容本地 API。限制：仅支持 macOS 14+ 与 M 系列芯片，模型需另行下载且各自带上游许可。
 
 ## 筛选速览
 
@@ -20,27 +20,27 @@
 
 ## 能力要点
 
-- 设定 RAM 上限后 MoE 专家经 SSD 流式读取，不降量化精度
-- 本地运行聊天、图像生成（FLUX.2 Klein/Qwen-Image）、TTS 与 Whisper 听写
-- 绑定 loopback 提供 OpenAI 与 Anthropic 格式本地 API（含流式、工具、视觉、embeddings）
-- Observatory 面板实时展示每层在内存与 SSD 间的分布
+- 内存上限机制：`astro_expert_cache` 常驻热点专家，其余从 SSD 流式读取
+- 在 127.0.0.1 提供 OpenAI 与 Anthropic 本地 API（流式/工具/视觉/嵌入/语音）
+- Observatory 实时展示每层 RAM 与 SSD 的专家分布及内存压力
+- 本地 FLUX.2 Klein/Qwen-Image 图像生成与 Whisper 听写，数据不出本机
 
 ## 适用场景
 
-- 在内存较小的 Mac 上本地运行更大的稀疏 MoE 模型
-- 把本地模型接入 Claude Code/Codex 等编码 agent 使用
-- 文档撰写、PDF 导出、图像生成与语音听写全流程本地完成
-- 监控模型内存占用与 token 速度以调优内存上限
+- 在小内存 Mac 上私下运行较大的 MoE 模型聊天
+- 为本地编码 agent 提供 OpenAI/Anthropic 兼容 API 后端
+- 本地生成图像、PDF 导出与语音听写
+- 用 Observatory 监控模型内存占用与 token 速度
 
 ## 场景标签
 
-`推理引擎` `图像生成` `语音合成` `语音识别` · 领域:内容生成
+`聊天机器人` `图像生成` `语音识别` · 领域:对话与助手
 
 ## 证据(README 行号)
 
 > L7: Free, open-source AI studio for Apple silicon Macs. Tell Astronomical how much memory it may use, pick a model, and 
 > L81: Astronomical serves both the **OpenAI** and **Anthropic** local APIs at `http://127.0.0.1:6732/`—including chat wit
-> L118: - **Private by design:** Prompts, files, audio, and generated artwork never leave your Mac; the server binds stric
+> L119: - **Full model quality:** Streaming experts from SSD never lowers quantization precision—you get the exact weights
 
 ## 星数曲线
 
@@ -56,4 +56,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-27 · 置信度 high · 依据 README sha `db5b9cd0458f` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-28 · 置信度 high · 依据 README sha `c647a2035cb5` · [字段定义](../../DATASET.md)*

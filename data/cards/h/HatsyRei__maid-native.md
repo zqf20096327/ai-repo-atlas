@@ -2,15 +2,15 @@
 
 ⭐ 47 · Kotlin · MIT · 推送 2026-12-27 · [GitHub](https://github.com/HatsyRei/maid-native) · 个人维护 · 中文 README
 
-**直连 OpenAI 兼容端点的原生 Android 聊天客户端**
+**直连 OpenAI 兼容端点的轻量原生 Android 聊天客户端**
 
-Material 3 主题的 Kotlin/Jetpack Compose 原生 Android 应用，连接任意 OpenAI 兼容 API 端点使用。支持流式 Markdown 回复、分支对话、图像/音频附件、思考预算滑块与回复预填充；内置联网搜索、URL 抓取、沙箱 JavaScript 等工具并支持远程 MCP 服务器。API 密钥在设备端加密，历史本地离线存储，可导入导出 JSON。需自行准备服务端；构建需 Android SDK 与 JDK 21。
+约 2 MB 的 Kotlin/Jetpack Compose 原生 Android 客户端，连接任意 OpenAI 兼容 API 端点。支持流式 Markdown 回复、分支对话、图像/音频附件、思维链滑块、回复预填充、上下文压缩摘要、内置工具（网页搜索/沙箱 JS/文件读写）、远程 MCP 服务器，以及按端点扫描局域网本地服务器。API 密钥在设备端加密，历史本地存储，可 JSON 导入导出。无账号、无遥测、无广告。是 Mobile-Artificial-Intelligence/maid 的原生重实现，需 Android SDK 与 JDK 21 从源码构建。
 
 ## 筛选速览
 
 | 维度 | 判定 | 备注 |
 |---|---|---|
-| AI 角色 | `ai-ecosystem` | LLM/agent 周边工具 |
+| AI 角色 | `ai-native` | 本体是模型或模型工具 |
 | 许可风险 | `permissive` | MIT |
 | 部署形态 | `None` |  |
 | 模型依赖 | — | README 未给出锁定关系 |
@@ -20,16 +20,16 @@ Material 3 主题的 Kotlin/Jetpack Compose 原生 Android 应用，连接任意
 
 ## 能力要点
 
-- 支持任意 OpenAI 兼容端点，含 LAN 扫描发现本地服务器
-- 分支对话与上下文压缩（摘要后继续）
-- 内置工具与远程 MCP 服务器（Streamable HTTP），工具权限可配置
-- 约 2.0 MB 签名 APK，无遥测，API 密钥设备端加密
+- 支持任意 OpenAI 兼容端点与局域网本地服务器扫描
+- 分支对话、上下文压缩与逐回复 token/速度统计
+- 内置工具（网页搜索/URL 抓取/沙箱 JS）与远程 MCP 服务器
+- API 密钥设备端加密、历史本地离线可读，APK 约 2 MB
 
 ## 适用场景
 
-- 用本地 llama.cpp 或 OpenRouter 端点在手机上对话
-- 多端点多模型管理，按模型设置上下文与名称
-- 需要本地存储、无遥测的隐私型聊天客户端
+- 用自有 API key 或本地 llama.cpp 服务器在手机上聊天
+- 不联网上传数据、要求对话历史仅存本地的场景
+- 通过 MCP 与内置工具让模型执行网页搜索和文件操作
 
 ## 场景标签
 
@@ -38,8 +38,8 @@ Material 3 主题的 Kotlin/Jetpack Compose 原生 Android 应用，连接任意
 ## 证据(README 行号)
 
 > L5: A lightweight, Material 3 themed native Android client for OpenAI-compatible
-> L21: Endpoint, model, sampling, penalty, tools, MCP and thinking settings
-> L48: - Remote MCP servers (Streamable HTTP)
+> L52: - Works with any OpenAI-compatible endpoint
+> L71: Maid Native (`com.hatsyrei.maidnative`) is a standalone Kotlin/Compose
 
 ## 星数曲线
 
@@ -55,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-26 · 置信度 high · 依据 README sha `565e2d083d3a` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-28 · 置信度 high · 依据 README sha `6d7da746d7b0` · [字段定义](../../DATASET.md)*

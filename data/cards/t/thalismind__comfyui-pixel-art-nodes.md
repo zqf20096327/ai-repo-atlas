@@ -2,9 +2,9 @@
 
 ⭐ 26 · Python · Apache-2.0 · 推送 2026-12-27 · [GitHub](https://github.com/thalismind/comfyui-pixel-art-nodes) · [官网](https://huggingface.co/ThalisAI/solstice-80m-pixel-art) · 个人维护
 
-**为 ComfyUI 生成 32px 像素画精灵的节点包**
+**ComfyUI 节点包：用 Solstice 模型生成 32×32 像素画精灵**
 
-ComfyUI 自定义节点包，接入 Solstice 62M 或 Nyx Image 36M 模型，生成原生 32×32 透明像素精灵，无需 VAE 或 KSampler。节点覆盖 tileset 采样、区域网格、outpaint、提示词混合、调色板、局部重绘、装备换装、待机/行走动画、表情表、敌人配色分层等；包含精灵清理节点。包装会自动下载模型并可加载 LoRA。ONNX 推理需另装 onnxruntime 或 onnxruntime-gpu（≥1.18）。安装支持 ComfyUI Manager、comfy-cli 或手动 git clone。
+面向 ComfyUI 的自定义节点集，接入 Solstice 62M 与 Nyx Image 36M 模型，生成原生 32×32 透明背景像素画精灵，无需 VAE 或 KSampler。节点覆盖 16 块地形 tileset 绘制、区域网格采样、外扩、提示词插值、调色板约束、局部重绘、装备替换、闲置/行走动画 GIF、表情表、敌人配色分级等。提供多种安装方式与示例工作流模板。
 
 ## 筛选速览
 
@@ -20,26 +20,26 @@ ComfyUI 自定义节点包，接入 Solstice 62M 或 Nyx Image 36M 模型，生�
 
 ## 能力要点
 
-- 生成原生 32×32 透明像素精灵，无需 VAE 或 KSampler
-- 节点覆盖 tileset、区域网格、outpaint、动画、表情表、敌人配色分层
-- Solstice 以 1-2 GB GPU 显存运行，LoRA 可在 4 GB 显卡上训练
-- 模板浏览器提供带内嵌工作流的示例 PNG
+- 生成原生 32×32 透明像素画精灵，无需 VAE 或 KSampler
+- Tileset/区域网格/外扩/提示词插值等像素画专用采样节点
+- 调色板节点支持预设、#rrggbb 列表或参考图取色
+- Idle/Walk 动画生成并导出透明 GIF
 
 ## 适用场景
 
-- 为游戏生成像素风格的角色与怪物精灵
-- 为游戏地图绘制 16 块无缝地形 tileset
-- 把涂鸦草图转成干净的像素精灵
-- 给一个精灵生成待机与行走动画帧并导出 GIF
+- 为独立游戏生成精灵与地形 tileset 素材
+- 为现有精灵做换装、换色与动画帧扩展
+- 把涂鸦或抠图转成干净的 32×32 像素精灵
+- 为同一角色生成多视角或表情表
 
 ## 场景标签
 
-`图像生成` `微调` · 领域:内容生成
+`图像生成` · 领域:内容生成
 
 ## 证据(README 行号)
 
 > L12: Generate native 32×32 transparent pixel-art sprites in ComfyUI with Solstice 62M or Nyx Image 36M. No VAE or KSampl
-> L47: - **Tileset:** the **Pixel Art Tileset Sampler** draws 16 terrain tiles from two material names, with the Solstice 
+> L5: Get the Solstice 62M model on Hugging Face
 
 ## 星数曲线
 
@@ -55,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-27 · 置信度 high · 依据 README sha `fe100eca90d2` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-28 · 置信度 high · 依据 README sha `8b9d765c6cd0` · [字段定义](../../DATASET.md)*

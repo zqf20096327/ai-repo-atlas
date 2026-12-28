@@ -2,9 +2,9 @@
 
 ⭐ 26 · Python · MIT · 推送 2026-12-27 · [GitHub](https://github.com/Inozem/llm_api_adapter) · [官网](https://llm-api-adapter.dev/) · 个人维护
 
-**统一调用 10+ 家 LLM API 的轻量 Python SDK**
+**面向开发者的多 LLM 提供商统一 Python SDK**
 
-一个轻量、类型化、供应商中立的 Python SDK，直接调用各家 LLM 提供商 API，唯一必需运行时依赖是 requests。提供统一的聊天接口，支持同步/异步请求、流式输出、工具调用、结构化输出、图像与文档输入，以及规范化的用量与错误处理，并包含用量与成本追踪。核心内置 OpenAI、Anthropic、Google Gemini，其余提供商（Mistral、xAI、Qwen、Kimi、DeepSeek、Z.ai、Infomaniak）以可选包形式提供。要求 Python 3.10+，面向直接对接多家 LLM API 的开发者。
+轻量、带类型的 provider-neutral Python SDK，通过统一 chat 接口直接调用各提供商 API，唯一必需运行时依赖为 requests。支持同步与异步请求、流式输出、工具调用、结构化输出、图像与 PDF 输入，并规范化 usage 与错误信息；核心内置 OpenAI、Anthropic、Google Gemini，其他提供商以可选包形式提供，提供模型目录查询能力与用量/成本跟踪。另有关联项目 llm-api-resilience 提供重试与故障转移。
 
 ## 筛选速览
 
@@ -20,16 +20,16 @@
 
 ## 能力要点
 
-- 直接调用提供商 API，唯一必需运行时依赖为 requests
-- 支持流式、工具调用、结构化输出、图像与 PDF 输入
-- 内置 OpenAI/Anthropic/Gemini，其余提供商为可选包
-- 提供规范化的用量、成本追踪与错误处理
+- 统一接口直接调用提供商 API，必需依赖仅 requests
+- 支持同步/异步、流式、工具调用、结构化输出、图像与 PDF 输入
+- 规范化 usage 与错误，含用量与成本跟踪
+- 核心之外提供商以可选 extras 包提供
 
 ## 适用场景
 
-- 用统一接口在多提供商之间切换调用 LLM
-- 在项目中追踪 LLM 调用的用量与成本
-- 需要流式输出与工具调用的应用开发
+- 在多个 LLM 提供商之间用同一套代码切换调用
+- 为应用接入工具调用与结构化输出
+- 跟踪不同提供商调用的用量与成本
 
 ## 场景标签
 
@@ -54,4 +54,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-25 · 置信度 high · 依据 README sha `3ebc879be5bc` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-28 · 置信度 high · 依据 README sha `b93b9247b129` · [字段定义](../../DATASET.md)*

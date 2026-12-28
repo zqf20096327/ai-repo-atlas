@@ -2,9 +2,9 @@
 
 ⭐ 20 · Python · MIT · 推送 2026-12-27 · [GitHub](https://github.com/natsu0529/agent-mcts) · [官网](https://pypi.org/project/agent-mcts/) · 个人维护
 
-**本地 GPU 上用 MCTS 多次运行编程模型并按测试选优的工具**
+**在本地 GPU 上多次运行编码模型并按测试择优的 MCTS 工具**
 
-agent-mcts 在同一任务上多次运行本地 LLM（每次尝试在独立 git worktree 中进行），用用户测试加上模型自生成的测试对每次尝试打分，修订有希望的尝试，最终交付最优结果；支持树搜索与 best-of-N 两种策略，提供浏览器 UI 实时展示尝试树、得分与 diff，结果经 git merge --squash 暂存待人工审查。除本地模型外可驱动 Claude Code 与 Codex CLI。以 uv tool 安装，全程本地运行，无需 API key。README 注明基准仅覆盖单一模型家族与少量小任务。
+对同一任务在多个 git worktree 中多次运行本地模型（或 Claude Code、Codex CLI），用项目测试加自动生成的测试为每次尝试打分，按蒙特卡洛树搜索（或 best-of-N）迭代修订并提交最优结果。提供浏览器 UI 展示搜索树、评分与 diff，也可纯终端运行；输出以 git squash 暂存、不自动提交。README 含多组基准测量，并声明局限：模型仅读取文本文件、适合小型仓库，测速时长在 Mac/小 GPU 上可达每尝试数分钟。
 
 ## 筛选速览
 
@@ -20,16 +20,16 @@ agent-mcts 在同一任务上多次运行本地 LLM（每次尝试在独立 git 
 
 ## 能力要点
 
-- Monte Carlo Tree Search / best-of-N 多尝试并按测试打分选优
-- 每次尝试在独立 git worktree 中进行，diff 经 squash 合并暂存、不自动提交
-- 浏览器 UI 实时展示尝试树、得分曲线、token 数与 diff 对比
-- 支持 llama.cpp / Ollama / vLLM 本地后端及 Claude Code、Codex CLI 驱动
+- 每次尝试运行在独立 git worktree，按测试得分择优后以 squash 暂存、不自动提交
+- 浏览器 UI 实时展示尝试树、逐次得分、奖励与 diff，支持 --read-only 与启动 token 鉴权
+- 同时驱动 Claude Code（--agent claude）与 Codex CLI（--agent codex）
+- README 附多组 hidden tests 基准数据（Qwen3.5、qwen2.5-coder 等）
 
 ## 适用场景
 
-- 在能跑本地小模型的 GPU 上提升编程任务的通过率
-- 对同一编码任务并行多种尝试并自动按测试择优
-- 通过 SSH 端口转发在远程 GPU 机器上运行搜索并在笔记本查看
+- 用本地小模型在自有 GPU 上反复求解编码任务并自动择优
+- 为 Claude Code / Codex CLI 的输出做测试驱动的多路搜索
+- GPU 在远程主机时通过 SSH 端口转发在笔记本上查看搜索过程
 
 ## 场景标签
 
@@ -37,9 +37,9 @@ agent-mcts 在同一任务上多次运行本地 LLM（每次尝试在独立 git 
 
 ## 证据(README 行号)
 
-> L5: A small local model rarely gets a task right on its first try. agent-mcts runs it on the same task several times, ea
-> L23: > **Status: v1.0.** The whole loop (start a search, watch the tree, apply the answer) works from the browser or the
-> L45: model = "qwen3.5-9b"         # agent = "local" is the default: llama.cpp, Ollama, vLLM, ...
+> L23: It drives Claude Code the same way with `--agent claude` (measured with `haiku`), and Codex CLI with `--agent codex
+> L25: > **Status: v1.0.** The whole loop (start a search, watch the tree, apply the answer) works from the browser or the
+> L47: model = "qwen3.5-9b"         # agent = "local" is the default: llama.cpp, Ollama, vLLM, ...
 
 ## 星数曲线
 
@@ -55,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-21 · 置信度 high · 依据 README sha `ffda11c343f9` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-28 · 置信度 high · 依据 README sha `e2efb844cf62` · [字段定义](../../DATASET.md)*

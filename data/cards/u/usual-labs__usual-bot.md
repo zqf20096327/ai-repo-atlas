@@ -2,15 +2,15 @@
 
 ⭐ 24 · Swift · Apache-2.0 · 推送 2026-12-27 · [GitHub](https://github.com/usual-labs/usual-bot) · [官网](https://github.com/usual-labs/usual-bot/releases/latest) · 组织维护
 
-**Mac/iPhone 原生客户端：与 Hermes Bot 对话并审批命令**
+**为 Hermes Bot 提供的原生 Mac/iPhone 聊天客户端**
 
-面向运行 Hermes 网关的用户的原生消息客户端：每个 Bot 呈现为联系人，支持一对一 Bot 聊天、多 Bot 群聊（rooms）、命令审批、目标追踪（/goal）、后台任务、语音通话与例行任务管理，同时可从应用内配置网关的连接、模型、密钥、MCP 服务器等。Mac/iPhone 版通过 TestFlight 分发（需 macOS/iOS 26+），Web 版以 Docker 镜像自托管；也可用 Xcode 从源码构建。依赖用户自建的 Hermes 网关，项目声明与 Nous Research 无隶属关系。
+面向运行 Hermes gateway 的用户提供的原生消息客户端：将每个 Bot 呈现为联系人，支持一对一 Bot Chat 与多 Bot 群聊房间、内联审批 Bot 的命令执行请求、/goal 目标跟进、/bg 后台任务、/btw 侧问、语音通话与听写。macOS/iOS 版经 TestFlight beta 分发，也可用 Xcode 从源码构建；另有 Docker 镜像形式的 Web 版供 Windows/Linux/Android 浏览器使用。依赖用户自建并开启 Webapp 的 Hermes gateway，且需配置登录方式。
 
 ## 筛选速览
 
 | 维度 | 判定 | 备注 |
 |---|---|---|
-| AI 角色 | `ai-native` | 本体是模型或模型工具 |
+| AI 角色 | `ai-ecosystem` | LLM/agent 周边工具 |
 | 许可风险 | `permissive` | Apache-2.0 |
 | 部署形态 | `None` |  |
 | 模型依赖 | — | README 未给出锁定关系 |
@@ -20,26 +20,26 @@
 
 ## 能力要点
 
-- 每个 Bot 一个持续聊天，群聊为 rooms，@name 定向发言
-- 命令审批内联在对话中（允许一次/本聊天/总是/拒绝）
-- /btw 侧问不打断 Bot 工作，/bg 后台任务完成推送通知
-- 语音通话使用端侧语音、网关语音提供方或 GPT-Live
+- 每个 Bot 一个持续会话，群聊为房间，@name 定向呼叫
+- 内联审批 Bot 命令（一次/本聊天/总是/拒绝），敏感信息掩码输入
+- /btw 侧问、/goal 目标、/bg 后台任务与推送通知
+- 语音通话使用端侧语音、gateway 语音提供方或 GPT-Live
 
 ## 适用场景
 
-- 在 Mac/iPhone 上与自建 Hermes 网关的多个 Bot 聊天
-- 审批 Bot 要执行的命令并管理其目标与后台任务
-- 通过 Web 版在 Windows/Linux/Android 浏览器接入同一网关
+- 在 Mac/iPhone 上与自建 Hermes gateway 的 Bot 聊天并审批其命令
+- 多个 Bot 在房间里协作回答，通过 @ 定向提问
+- 通过 Docker 在 Windows/Linux/Android 浏览器上自托管使用
 
 ## 场景标签
 
-`聊天机器人` `AI 助手` · 领域:对话与助手
+`聊天机器人` `AI 助手` `语音 Agent` · 领域:对话与助手
 
 ## 证据(README 行号)
 
-> L5:  A new home for your Hermes Bots.
+> L6:  A native messenger for Mac and iPhone, and a self-hosted one for the web.
 > L20: Usual Bot connects to the Hermes gateway you already run and works with Hermes
-> L103: - **One chat per Bot.** Each Bot's ongoing Bot Chat from Hermes Bot Mode, with
+> L147: - **A Hermes gateway** with its Webapp on (`webapp.enabled`, port 9120), reachable from your
 
 ## 星数曲线
 
@@ -55,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-20 · 置信度 high · 依据 README sha `de653f58235b` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-28 · 置信度 high · 依据 README sha `9e75bc519ea3` · [字段定义](../../DATASET.md)*

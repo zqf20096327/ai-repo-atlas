@@ -2,9 +2,9 @@
 
 ⭐ 34 · C · Apache-2.0 · 推送 2026-12-27 · [GitHub](https://github.com/Joakimpalm-Zen/xyntetik-runner) · [官网](https://xyntetik.com) · 个人维护
 
-**单二进制 C 语言本地 GGUF 推理引擎，提供可验证的推理、量化与 LoRA 训练**
+**单二进制 C 语言本地 GGUF 推理引擎，提供可验证运行凭证**
 
-一个用纯 C 从零实现的自包含单二进制推理引擎：加载标准 GGUF 模型文件，直接提供 OpenAI 与 Anthropic 兼容的 HTTP API，无需 Python 运行时、CUDA toolkit 或后台守护进程。特色机制包括下载前读取 GGUF 头 16 MB 预测 GPU/CPU 放置（--info fit）、截断工具调用自动按 schema 补全 JSON、密码学签名可回放的运行回执，以及通过所部署的量化权重直接做 derive 评分与 4-bit LoRA 训练。通过 GitHub releases 二进制或 Homebrew 安装。
+用纯 C 从零编写的自包含本地推理引擎：加载标准 GGUF 模型文件，通过 OpenAI 与 Anthropic HTTP API 提供服务，覆盖 CPU、NVIDIA GPU 与 Apple Silicon。提供下载前的显存/内存放置预测（--info fit）、1M token 上下文、纯 C 多模态视觉、量化文件评分（runner derive）、4-bit LoRA 训练、截断工具调用自动闭合 JSON，以及密码学签名的可重放运行凭证。无需 Python、CUDA toolkit 或后台守护进程，Apache 2.0 许可。
 
 ## 筛选速览
 
@@ -14,33 +14,33 @@
 | 许可风险 | `permissive` | Apache-2.0 |
 | 部署形态 | `None` |  |
 | 模型依赖 | — | README 未给出锁定关系 |
-| 硬件要求 | — | 无带数字的原话,不猜 |
+| 硬件要求 | `gpu-8g` | |
 | 安装摩擦 | `medium` | 含编译或系统依赖之一 |
 | 成熟度 | — | 结构信号不足 |
 
 ## 能力要点
 
-- 单二进制零 Python 依赖：推理、量化、视觉、LoRA 训练与回执签名同一可执行文件
-- --info fit 下载前读取 GGUF 头 16 MB 预测 GPU/CPU 放置与剩余内存
-- OpenAI 与 Anthropic 兼容 API，截断工具调用自动补全为合法 JSON
-- 运行可密码学记录并按字节回放（signed receipts）
+- 单二进制覆盖推理、量化、视觉与 LoRA 训练，无 Python 运行时
+- 读取 GGUF 前 16 MB 预测 GPU/CPU 放置与剩余内存
+- 截断工具调用自动按 schema 闭合，运行可签名记录并重放
+- 兼容 OpenAI 与 Anthropic HTTP API，1M token 上下文
 
 ## 适用场景
 
-- 在没有 Python 环境的机器上本地部署 GGUF 模型并提供 API 服务
-- 为编码 agent 接入支持工具调用的本地推理后端
-- 下载大模型前先判断显存/内存是否够放
-- 量化权重并训练 LoRA 适配器
+- 本地为编码 agent 提供带工具调用的模型推理服务
+- 下载大模型前先判断本机显存是否放得下
+- 量化和训练自己部署的 GGUF 文件并核对保真度
+- 需要可审计、可重放运行记录的推理场景
 
 ## 场景标签
 
-`推理引擎` `模型量化` `微调` · 领域:训练与推理
+`多模态` `微调` `推理引擎` `模型量化` · 领域:感知与多模态
 
 ## 证据(README 行号)
 
 > L25: Runner is one self-contained program, written from scratch in plain C, for
 > L27: standard GGUF model files, speaks the OpenAI and Anthropic HTTP APIs out of
-> L122: server speaks OpenAI Chat Completions, Responses, Completions, Embeddings and
+> L159: 4. **One zero-Python binary from quantization to vision to receipts.** The same
 
 ## 星数曲线
 
@@ -56,4 +56,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-27 · 置信度 high · 依据 README sha `f0268013d30b` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-28 · 置信度 high · 依据 README sha `01208ff44713` · [字段定义](../../DATASET.md)*

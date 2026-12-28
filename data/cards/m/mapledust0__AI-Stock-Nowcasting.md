@@ -1,10 +1,10 @@
 # mapledust0/AI-Stock-Nowcasting
 
-⭐ 45 · HTML · MIT · 推送 2026-12-27 · [GitHub](https://github.com/mapledust0/AI-Stock-Nowcasting) · 个人维护
+⭐ 45 · HTML · MIT · 推送 2026-12-27 · [GitHub](https://github.com/mapledust0/AI-Stock-Nowcasting) · 组织维护
 
-**北大光华的实时股票截面预测研究项目与论文**
+**北大光华团队发布的 LLM 股票实时评分研究论文与数据集**
 
-北京大学光华管理学院的研究项目，每日向具备联网搜索能力的前沿大语言模型提交固定十部分提示词，由模型自行检索公开信息并对 Russell 1000 成分股输出 [-5,+5] 吸引力评分；对 2025 年 4 月至 2026 年 11 月共 394 个交易日打分进行冻结存档并构建前 20 名价值加权组合，以工作论文（SSRN）、交互式收益图（plot.html/data.json）、图表与 LaTeX 表格形式发布。原始逐股评分与持仓不公开，结果仅声明用于学术与教育目的。
+北京大学光华管理学院两位研究者发起的实证研究项目：2025 年 4 月起每日向开启联网搜索的前沿 LLM 提交统一 prompt，模型自行生成网络查询、读取公开来源并对 Russell 1000 成分股产出 [-5,+5] 评分，覆盖 6 个预测期限。仓库公开论文 PDF（SSRN）、交互式收益可视化（plot.html/data.json）、图表与汇总表，以及 2025 年 1,007 只证券、173,754 条观测的股票级评分 CSV；书面报告与每日持仓保持私有。项目仅限学术研究与教育用途，不构成投资建议。
 
 ## 筛选速览
 
@@ -20,16 +20,16 @@
 
 ## 能力要点
 
-- 每日以固定十部分提示词驱动前沿 LLM 联网生成股票评分
-- 评分与报告在采集时冻结存档，不可回溯重估
-- 发布工作论文 PDF、交互式收益序列（Top 10–200）与图表表格
-- 跨 6 个预测期限（1 天至 2 年）的 [-5,+5] 信号
+- 每日固定 prompt + 联网搜索的 LLM 评分协议，报告与评分即时冻结存档
+- 公开 2025 年 1,007 只证券、173,754 条观测的股票级评分 CSV（6 个期限）
+- 交互式组合收益查看器（Top/Bottom 组合 10–200 只股票、任意日期窗口）
+- Fama–French 六因子 alpha 与基准对比的完整结果表
 
 ## 适用场景
 
-- 查阅实时 agentic AI 选股预测的研究论文与结果
-- 复现或检验 LLM 联网选股的收益序列数据
-- 教学场景讨论 LLM 用于金融预测的方法论
+- 复现或检验 LLM 实时选股信号的研究者
+- 下载 2025 年股票级 AI 评分做横截面分析
+- 教学场景展示 agentic AI 在金融预测中的实证案例
 
 ## 场景标签
 
@@ -37,8 +37,9 @@
 
 ## 证据(README 行号)
 
-> L10: View Paper PDF
-> L60: This public repository shares the latest manuscript, interactive return series, and published figures and summary t
+> L22: ## 📝 Abstract
+> L62: This public repository shares the latest manuscript, interactive return series, published figures and summary table
+> L64: * `Artificial_Intelligence_ChenPu.pdf` — Latest working paper PDF
 
 ## 星数曲线
 
@@ -54,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-01 · 置信度 high · 依据 README sha `db2c8e154b95` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-28 · 置信度 high · 依据 README sha `c537c6a01c0f` · [字段定义](../../DATASET.md)*

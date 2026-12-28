@@ -2,9 +2,9 @@
 
 ⭐ 23 · TypeScript · Apache-2.0 · 推送 2026-12-27 · [GitHub](https://github.com/PerryLink/dsh-talk) · [官网](https://www.npmjs.com/package/dsh-talk) · 个人维护 · 中文 README
 
-**为 DeepSeek Harness 加语音闭环的社区插件：说与听都能打断**
+**DSH 的语音优先插件：麦克风语音输入与 TTS 朗读回复**
 
-以 DSH 插件形式（dsh plugin --profile web add）为 DeepSeek Harness 的 Web UI 提供双向语音能力：输入框麦克风按钮录音并经 STT 回填草稿，speak 工具将模型回复经 TTS 朗读，回合完成/待审批/出错事件可静音播报，开口即打断播放。STT 支持 Web Speech/FunASR/whisper.cpp 阶梯降级，TTS 支持浏览器/edge-tts/piper。零配置可用浏览器引擎；本地引擎需用户自行安装可执行文件与模型。音频字节不进入模型上下文。
+面向 DeepSeek Harness（DSH）Web UI 的社区插件，在输入框旁加入麦克风录音与语音转文字（浏览器 Web Speech、FunASR、本地 whisper.cpp 三级降级），并提供 speak 工具让模型朗读回复（浏览器语音、edge-tts、本地 piper），回合完成、待审批、出错时可静音播报，开口即打断。音频字节不进入模型上下文，仅导出 audioPath；本地引擎可执行文件与模型需用户自行安装，需 DSH >=0.4.0-rc.1 与 Node >=24.9.0。
 
 ## 筛选速览
 
@@ -20,25 +20,26 @@
 
 ## 能力要点
 
-- STT（auto/web/funasr/whisper）与 TTS（auto/browser/edge-tts/piper）双阶梯降级
-- 说话即打断播报，MediaRecorder 能量 VAD 自动停录
-- 本地 TTS 音频导出到受限目录并返回 audioPath，供其他插件复用
-- 全离线组合：whisper.cpp + piper 零外联
+- STT/TTS 多引擎阶梯降级（web/funasr/whisper、browser/edge-tts/piper）
+- 说话即打断与 VAD 能量静音停录、可选自动提交
+- 回合完成、待审批、出错的非阻塞语音播报
+- 本地合成音频导出至受限目录并按时间与数量自动清理
 
 ## 适用场景
 
-- 在 DSH Web UI 中用语音与 agent 对话并让回复被朗读
-- 配置 whisper.cpp/piper 实现完全离线的本地语音交互
-- 让回合完成、待审批等事件语音播报提醒
+- 在 DSH Web UI 里按下麦克风用语音下指令并回填草稿
+- 让模型把长回复朗读出来，开车或离开屏幕时听结果
+- 用 whisper+piper 组合实现零外联的本地双向语音交互
 
 ## 场景标签
 
-`语音 Agent` `语音识别` `语音合成` · 领域:对话与助手
+`语音合成` `语音识别` · 领域:内容生成
 
 ## 证据(README 行号)
 
-> L23: `dsh-talk` 为 DeepSeek Harness 构建完整的语音优先（voice-first）会话闭环：输入框旁增加麦克风录音与语音转文字（支持浏览器 Web Speech、FunASR HTTP 服务或本地 `whis
 > L13: > 社区插件，与 DeepSeek 官方无关。唯一上游仓库：PerryLink/dsh-talk（Gitee 镜像）。
+> L27: `dsh-talk` 为 DeepSeek Harness 构建完整的语音优先（voice-first）会话闭环：输入框旁增加麦克风录音与语音转文字（支持浏览器 Web Speech、FunASR HTTP 服务或本地 `whis
+> L89: DSH `>=0.4.0-rc.1 <0.5.0-0` · Node `>=24.9.0 <25 || >=26.13.1` · 客户端 `web` · 协议 `harness-profile` · 许可证 `Apache-2.0
 
 ## 星数曲线
 
@@ -54,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-27 · 置信度 high · 依据 README sha `f6d31735b9e1` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-28 · 置信度 high · 依据 README sha `539e6f0b5ebd` · [字段定义](../../DATASET.md)*

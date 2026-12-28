@@ -2,9 +2,9 @@
 
 ⭐ 23 · TypeScript · AGPL-3.0 · 推送 2026-12-27 · [GitHub](https://github.com/emplio-app/emplio) · [官网](https://emplio.app) · 组织维护
 
-**面向事务所与代理机构的团队共享自学习 AI 员工**
+**给代理/事务所等团队用的自学习 AI 员工，可自托管**
 
-Emplio 是面向客户服务型业务（代理公司、会计/律所、咨询、工作室）的团队共享 AI 员工：全队通过网页、WhatsApp、Telegram 或桌面应用与它对话，它在自己的容器电脑与浏览器上执行工作，把学到的业务知识写入可读的 git 仓库。关键机制：模型仅获一个 bash 工具（emplio 子命令扩展）；主聊天作为管理者交接并验收任务；每个成员有独立容器与浏览器；记忆即 git；角色、技能与工具由系统自写。需 Docker 与 OpenRouter key，内存规划 4GB 起加每人 2GB。
+Emplio 是面向客户服务型业务（代理公司、会计/律师事务所、咨询工作室）的共享 AI 员工：全团队通过网页、WhatsApp、Telegram 或桌面应用与之交互，它替团队在容器或本机中执行任务、管理客户记录与流程。关键机制包括：模型只获得一个 bash 工具、长任务作为独立 job 在服务器运行、记忆以 git 仓库（Gitea）存储并提供 diff/回滚与权限控制、自写技能（SKILL.md）、应用操作需审批。依赖 Docker 与 OpenRouter key 部署，AGPL-3.0 许可。
 
 ## 筛选速览
 
@@ -20,16 +20,16 @@ Emplio 是面向客户服务型业务（代理公司、会计/律所、咨询、
 
 ## 能力要点
 
-- 单 bash 工具 + emplio 子命令的扩展设计
-- 管理者交接与验收：任务线程三层级深，按 Done 标准回退返工
-- 记忆以 git 仓库存储，获得 diff/历史/回滚与仓库权限控制
-- 自建 agent 角色与技能，可由浏览器录屏生成技能
+- 单 bash 工具架构：所有能力经 emplio 子命令实现
+- 记忆即 git：按公司/受限/个人三类仓库存储，支持 diff 与权限
+- 自写技能：可录制浏览器操作自动转为 SKILL.md 技能
+- 模型分级：保存任务首轮用 Claude Sonnet，后续用 Claude Haiku
 
 ## 适用场景
 
-- 让 AI 员工为整个团队分配并跟进客户相关工作
-- 通过 WhatsApp/Telegram 随时向业务助手下达任务
-- 把重复业务流程沉淀为可复用的 agent 角色与技能
+- 让 AI 员工替团队处理客户项目并跟进到完成
+- 通过 WhatsApp/Telegram 随时给业务下达任务
+- 将重复业务流程固化为可复用的任务与技能
 
 ## 场景标签
 
@@ -37,8 +37,8 @@ Emplio 是面向客户服务型业务（代理公司、会计/律所、咨询、
 
 ## 证据(README 行号)
 
-> L3:  The AI employee for agencies and firms, shared by the whole team.
 > L14: Emplio is one agent for a whole client-servicing business: an agency, an accounting or law firm, a consultancy, a s
+> L106: - **Models:** anything on OpenRouter. Set `EMPLIO_MODEL_SET` in the server's `.env` to `save`, `default` or `best`
 
 ## 星数曲线
 
@@ -54,4 +54,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-26 · 置信度 high · 依据 README sha `9eaa5ed8d06c` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-28 · 置信度 high · 依据 README sha `30cea63a4f28` · [字段定义](../../DATASET.md)*

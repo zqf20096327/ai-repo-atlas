@@ -2,9 +2,9 @@
 
 ⭐ 23 · Python · 推送 2026-12-26 · [GitHub](https://github.com/voidful/llm-codec) · [官网](http://eric-lam.com/llm-codec/) · 个人维护
 
-**训练框架：微调神经音频编解码器使其 token 更易被 LM 预测**
+**面向语音 LM 研究者的编解码器训练框架：让 codec token 更易被 LLM 预测**
 
-用于神经音频编解码器微调的训练框架：在以 AUV 为基础 codec、Qwen3-4B-Instruct 为冻结 LM 骨干的设置下，加入面向 LM 的训练目标（FTP 未来 token 预测头、SA 语义对齐损失、可微 Gumbel 桥），同时保留 mel/STFT/GAN 等重建损失以稳定波形质量；部署时 codec 架构与推理成本不变。仓库包含训练循环、检查点导出与上传 Hugging Face Hub 的脚本，并附训练配方与网页音频示例生成；论文中的下游评测管线（SALMon、token-LM 困惑度评测等）不在本仓库内。需 CUDA 环境运行。
+以 AUV 为基础编解码器、Qwen3-4B-Instruct 为冻结 LM 主干的训练管线：在保持编解码器部署架构不变的前提下，加入 FTP（Medusa 式多头预测未来 audio token）与语义对齐（cosine+对比损失）两类 LM 面向损失，并用可微 Gumbel-Softmax 桥保持离散 token 梯度回传；重建侧保留 mel/STFT/VQ/GAN 等损失。仓库仅含训练与 checkpoint 导出（extract_upload.py 推送至 Hugging Face Hub），TTS 与 SALMon 评测脚本未包含。
 
 ## 筛选速览
 
@@ -20,20 +20,20 @@
 
 ## 能力要点
 
-- FTP（Medusa 式多头预测未来音频 token）与 SA（语音-文本表征对齐）两项 LM 面向损失
-- 可微 Gumbel 桥保持离散 token 前向的同时回传梯度至 codec 编码器
-- 重建保持训练：mel、多尺度 mel、多分辨率 STFT、VQ、MPD/MSD GAN 与特征匹配损失
-- 提供 25k 步训练脚本、检查点导出与 Hugging Face Hub 上传脚本
+- FTP 头从冻结 LLM 隐状态预测多个未来 audio token
+- SA 用 cosine 与对比损失对齐语音/文本表示
+- 部署时无需辅助训练头，推理成本不变
+- 25k 步训练脚本与 checkpoint 导出/上传脚本
 
 ## 适用场景
 
-- 为口语语言模型训练更易预测的音频 codec token
-- 在保持波形重建质量的前提下降低 codec token 困惑度
-- 复现论文训练流程并导出模型到 Hugging Face Hub
+- 为语音语言模型训练 LM 友好的离散 audio token
+- 复现论文中 token 可学习性与重建质量实验
+- 导出训练后 codec 权重并发布到 Hugging Face Hub
 
 ## 场景标签
 
-`微调` · 领域:训练与推理
+`模型训练` · 领域:训练与推理
 
 ## 证据(README 行号)
 
@@ -55,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-10-27 · 置信度 high · 依据 README sha `d58240b5ad13` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-28 · 置信度 high · 依据 README sha `3b163909754b` · [字段定义](../../DATASET.md)*

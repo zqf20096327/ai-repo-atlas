@@ -2,9 +2,9 @@
 
 ⭐ 42 · Python · MIT · 推送 2026-12-27 · [GitHub](https://github.com/ziya-ai/ziya) · [官网](https://github.com/ziya-ai/ziya) · 组织维护
 
-**自托管 AI 工作台：聊天 UI 与编码 agent 一体的本地工具**
+**自托管的本地 AI 技术工作台：聊天 UI 与编码 agent 合一**
 
-本地运行的 Python 工具，将聊天界面与编码 agent 结合：可并行运行多个对话与后台任务并保留各自文件、模型与历史；针对仓库提出变更时输出可点击应用、可撤销的 diff；依赖图、时序图、数学排版等在对话内渲染；支持 PDF/Word/Excel/图片/抓包文件直接进入上下文；线程可持久化、分叉并跨周恢复，模型被告知期间文件变化。通过 pip 安装后运行 ziya 命令打开 localhost:6969，无需账号与遥测，MIT 许可。
+以本地工具形式运行的 AI 工作台，将浏览器聊天界面与可直接改代码的 agent 结合：读取磁盘上的项目、以 diff 形式给出可一键应用与撤销的变更、运行 shell 工具、内联渲染图表与公式。支持多线程并行与后台任务通知，会话持久化、可分叉并在长期后恢复，文件变更被跟踪并告知模型。面向开发者与工程师，覆盖开发、架构分析与运维调查等场景；pip 安装，MIT 许可，无账号与遥测，模型经 Bedrock/Anthropic/OpenAI/Gemini/z.ai 或本地 Ollama 接入。
 
 ## 筛选速览
 
@@ -20,27 +20,27 @@
 
 ## 能力要点
 
-- 多线程并行与后台任务，各线程保留文件、模型与历史
-- 变更以可审阅、可一键应用、可撤销的 diff 呈现
-- 支持任意模型并可在会话中途切换（云厂商与本地 Ollama/LM Studio）
-- 工具结果带密码学签名，伪造的工具输出被拒绝
+- 多会话并行与后台任务，线程持久、可分叉、可数周后恢复
+- 输出经验证的 diff，一键应用与撤销；工具结果签名防伪造
+- PDF/Office/压缩包/抓包文件等直接入上下文，支持万页级 PDF
+- 线程中途切换模型，并按端点与模型家族逐请求组装提示词
 
 ## 适用场景
 
-- 同时推进多个项目分支与后台任务而不丢失上下文
-- 让 agent 修改仓库代码并通过 diff 审阅应用
-- 阅读大型 PDF 或抓包文件并就代码结构提问
-- 长会话分叉与摘要素材交接，数周后恢复继续工作
+- 并行推进迁移、生产调查与设计文档等多项任务
+- 让 agent 对仓库提出代码变更并以 diff 审核
+- 阅读大型 PDF、抓包文件等材料并就代码提问
+- 长时间（上百轮）会话中保持任务上下文不丢失
 
 ## 场景标签
 
-`编码 Agent` `AI 助手` · 领域:编码与开发
+`编码 Agent` `代码审查` `AI 助手` · 领域:编码与开发
 
 ## 证据(README 行号)
 
 > L1: A self-hosted AI harness for technical work — the chat UI and the coding agent in one local tool.
-> L11: - **Point it at a repo and ask for a change.** You get validated diffs to review, apply with a click, and undo if t
 > L16: - **Use any model, and switch mid-thread.** Bedrock, Anthropic, OpenAI, Gemini, z.ai, or a local model through Olla
+> L25: **Ziya is both halves in one local tool.** It reads your project straight from disk, proposes changes as diffs you 
 
 ## 星数曲线
 
@@ -56,4 +56,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-19 · 置信度 high · 依据 README sha `32e82ef050db` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-28 · 置信度 high · 依据 README sha `25f87347dfc7` · [字段定义](../../DATASET.md)*

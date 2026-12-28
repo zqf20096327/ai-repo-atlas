@@ -1,10 +1,10 @@
 # zzhaobh/titaninfra
 
-⭐ 28 · Python · BSD-3-Clause · 推送 2026-12-27 · [GitHub](https://github.com/zzhaobh/titaninfra) · 组织维护 · 中文 README
+⭐ 28 · Python · BSD-3-Clause · 推送 2026-12-27 · [GitHub](https://github.com/zzhaobh/titaninfra) · 个人维护 · 中文 README
 
-**基于 torchtitan 的 LLM 全流程训练框架：预训练/SFT/CPT/RL 一体**
+**基于 torchtitan 的大模型全流程训练框架：预训练/SFT/CPT/RL 一体**
 
-TitanInfra 使用 TorchTitan 在文本、对话与 rollout 数据上训练语言模型，覆盖预训练、监督微调、继续预训练与强化学习四类任务。通过 `titaninfra.config` 提供 104 个公开配置类型，按任务组织：模型架构与 MoE、数据流与打包、优化器（AdamW/Muon/DistMuon）、调度器、GRPO/PPO 等强化学习目标、GPU 布局与检查点。支持在 CPU 上用 `preflight` 检查配置后再启动 GPU 任务，README 含配置参考、数据加载模式与性能设置说明。
+TitanInfra 基于 TorchTitan 构建的语言模型训练框架，覆盖预训练、监督微调、继续预训练与强化学习四类任务。配置体系集中在 `titaninfra.config`（114 个公开名称），按任务给出 ModelConfig、TrainConfig、StreamConfig、RLConfig 等类型；数据加载支持 Grain 流式与全量预加载两种模式；RL 部分提供 GRPO/PPO/DAPO 等目标、环境与奖励配置及 GPU 放置（colocated/disjoint）。可在 CPU 上用 preflight 检查配置与 GPU 分配后再启动。要求 Python 3.12 与 PyTorch 2.16.0，BSD 3-Clause 许可。
 
 ## 筛选速览
 
@@ -20,17 +20,16 @@ TitanInfra 使用 TorchTitan 在文本、对话与 rollout 数据上训练语言
 
 ## 能力要点
 
-- 覆盖 pretrain、CPT、SFT、RL（GRPO/PPO 及多个变体）的训练流水线
-- 104 个类型化配置项，可在 CPU 上预检配置再启动 GPU 任务
-- 流式（Grain）与全量预加载两种数据加载模式，RL 由 rollout 直接供批
-- 支持 DeepEP v2、序列并行、流水线并行与 CPU offload 等性能选项
+- 统一配置入口 titaninfra.config，覆盖训练/数据/监控/RL 全部字段
+- 支持 GRPO、DAPO、PPO 等多种 RL 目标与 colocated/disjoint GPU 放置
+- 数据加载支持 Grain streaming（默认）与 full_preload 两种模式
+- CPU 端 preflight 可在启动前检查集群分配与配置约束
 
 ## 适用场景
 
-- 对自研大模型执行预训练或继续预训练
-- 在多节点 GPU 集群上运行 GRPO/PPO 强化学习训练
-- 为 Mini/Inkling 2 等布局配置 MoE 与分布式 Muon 优化器
-- 在提交作业前用 preflight 验证 GPU 分配与并行度
+- 对大模型执行预训练、继续预训练或监督微调
+- 搭建带环境与奖励的 GRPO/PPO 强化学习训练流程
+- 提交训练作业前在 CPU 上校验 GPU 分配与批次规划
 
 ## 场景标签
 
@@ -40,7 +39,7 @@ TitanInfra 使用 TorchTitan 在文本、对话与 rollout 数据上训练语言
 
 > L7: **One framework for pretraining, supervised fine-tuning, continued pretraining and reinforcement learning.**
 > L9: TitanInfra uses TorchTitan to train language models on text, conversations and
-> L13: **Start with the configuration reference.** Import every configuration type from `titaninfra.config`. Use completio
+> L27: |Sampling, rewards and policy updates|`RLConfig`, `RolloutConfig`, `GRPOConfig`, `PPOConfig`|
 
 ## 星数曲线
 
@@ -56,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-26 · 置信度 mid · 依据 README sha `655c773a58b6` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-28 · 置信度 high · 依据 README sha `462f90b25bb8` · [字段定义](../../DATASET.md)*

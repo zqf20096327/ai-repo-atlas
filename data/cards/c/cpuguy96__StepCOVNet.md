@@ -2,9 +2,9 @@
 
 ⭐ 22 · Python · Apache-2.0 · 推送 2026-12-27 · [GitHub](https://github.com/cpuguy96/StepCOVNet) · [官网](https://stepcov.net) · 个人维护
 
-**从任意歌曲音频生成 StepMania/ITGmania 可游玩谱面**
+**从任意歌曲音频生成 StepMania/ITGmania 可玩谱面的深度学习工具**
 
-以 PyTorch 两阶段流水线直接从原始音频生成节奏游戏谱面：第一阶段做节拍对齐的音符落点预测，第二阶段用对称感知自回归模型选择箭头方向；内置 Beat This! 节拍跟踪（librosa 回退）与 champion/fast 预设，输出含 .sm 文件、音频、封面与 Beginner–Challenge 难度的完整歌曲文件夹。提供 CLI、GUI、桌面安装包（Windows/macOS/Linux）及训练评测脚本，模型检查点支持自动下载与 SHA-256 校验。
+基于两阶段 PyTorch 模型的谱面生成工具：第一阶段做节拍对齐的自监督音频步点放置，第二阶段用对称感知自回归模型选择箭头方向，输出含 Beginner–Challenge 五难度、音频、封面与预览的完整 StepMania/ITGmania 歌曲文件夹。内置 Beat This! 节拍追踪（librosa 回退）、champion/fast 预设权重自动下载并 SHA-256 校验。提供 CLI、GUI 与桌面安装包（Windows .msix/.exe、macOS .dmg、Linux .AppImage、便携 .zip），首次运行后可 100% 离线推理。另附数据预处理与训练/评估脚本及 Colab 远程训练脚本。
 
 ## 筛选速览
 
@@ -20,20 +20,20 @@
 
 ## 能力要点
 
-- 两阶段 PyTorch 架构：落点预测 + 对称感知自回归箭头选择
-- 一次导出 5 难度（Beginner–Challenge）可直接游玩的歌曲文件夹
-- 内置 Beat This! 节拍跟踪与 librosa 回退，推理零配置
-- 桌面版离线运行，自动适配 CUDA/MPS/CPU
+- 两阶段 PyTorch 架构：音频步点放置 + 自回归箭头选择
+- CLI 一条命令导出五难度可直接游玩的歌曲文件夹
+- 权重自动下载并做 SHA-256 校验，支持离线运行
+- 桌面应用覆盖 Windows/macOS/Linux，含便携版构建脚本
 
 ## 适用场景
 
-- 把自己的歌曲转成 StepMania/ITGmania 谱面来玩
+- 把喜欢的歌曲一键转成 StepMania 谱面开玩
 - 为节奏游戏社区批量生成多难度谱面包
-- 在 Colab GPU/TPU 上训练和评测谱面生成模型
+- 基于自有 StepMania 曲包训练和评估模型
 
 ## 场景标签
 
- · 领域:游戏/生成式 AI
+ · 领域:游戏/音频内容生成
 
 ## 证据(README 行号)
 
@@ -54,4 +54,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-27 · 置信度 high · 依据 README sha `9be3ad9a3ec1` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-28 · 置信度 high · 依据 README sha `91336587aa51` · [字段定义](../../DATASET.md)*

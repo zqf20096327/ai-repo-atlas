@@ -2,9 +2,9 @@
 
 ⭐ 34 · CC0-1.0 · 推送 2026-12-27 · [GitHub](https://github.com/MigoXLab/awesome-data-quality) · 组织维护
 
-**数据质量资源清单：覆盖传统数据与 LLM 训练数据**
+**数据质量资源清单：覆盖传统数据、LLM 与多模态数据的论文/工具集合**
 
-按数据类型组织的数据质量资源合集，分为传统数据、LLM 预训练数据、微调数据、LLM 数据管理等板块，每个板块下再分论文与工具/项目两类。收录内容为条目名称、一句描述与年份的列表形式，不包含本仓库自身的安装或运行说明。面向数据中心 AI 的研究者与从业者，作为查找数据清洗、验证、剖析、数据就绪度评估等资源的参考索引。
+按数据类型组织的策展清单：传统数据部分收录约 30 个清洗、校验、剖析、监控工具与数据质量论文；LLM 部分分预训练数据、微调数据、数据管理三节，收录 The Pile、CCNet、Dolma、Dingo、Argilla 等数据集与工具；另有数据就绪度评估子节。条目附年份与一句话说明，面向数据中心 AI 的研究者与从业者，定位为参考索引而非可运行产品。
 
 ## 筛选速览
 
@@ -20,15 +20,16 @@
 
 ## 能力要点
 
-- 按传统数据、LLM 预训练/微调数据、多模态数据等类型分节组织
-- 每节分论文与工具/项目两个子类，条目附描述与年份
-- 包含数据就绪度评估（Data Readiness Assessment）专题小节
+- 按传统数据 / LLM 预训练 / 微调 / 数据管理分类组织条目
+- 传统数据部分收录校验、剖析、清洗、监控等多类工具
+- LLM 部分收录论文与工具，含 REWire、Dolma、Dingo 等
+- 包含数据就绪度评估（Data Readiness Assessment）子章节
 
 ## 适用场景
 
-- 为数据清洗/验证任务查找合适的开源工具
-- 查找 LLM 预训练与微调数据质量相关论文
-- 调研数据漂移检测与数据剖析工具生态
+- 为数据清洗或校验任务挑选合适的开源工具
+- 调研 LLM 预训练与微调数据质量相关论文
+- 了解数据中心 AI 领域的资源分布
 
 ## 场景标签
 
@@ -38,6 +39,7 @@
 
 > L1: # Awesome Data Quality Awesome
 > L9: Data quality is a critical aspect of any data-driven application or research. This repository collects resources rel
+> L78: ## Large Language Model Data
 
 ## 星数曲线
 
@@ -53,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-27 · 置信度 high · 依据 README sha `43149679e72e` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-28 · 置信度 high · 依据 README sha `123189c9c46b` · [字段定义](../../DATASET.md)*

@@ -2,9 +2,9 @@
 
 ⭐ 32 · C++ · MIT · 推送 2026-12-27 · [GitHub](https://github.com/kingjones30/superroc) · [官网](https://kingjones30.github.io/superroc/) · 个人维护
 
-**面向 AMD Strix Halo 的 LLM 推理引擎，提供 OpenAI/Anthropic 兼容服务**
+**面向 AMD Strix Halo 的 LLM 推理引擎：本地运行 GGUF/ROCmFP4 模型**
 
-Super Roc 是针对 AMD Strix Halo（Ryzen AI Max+ 395，gfx1151 GPU，最高 128 GB 统一内存）的 LLM 推理引擎。它以 GGUF 格式服务模型，包括 4-bit ROCmFP4 构建，通过 OpenAI 和 Anthropic 兼容的服务器输出；提供 MTP 与 DSpark/DFlash2 投机解码、可从任意早期对话状态恢复的 prompt cache、原生格式的工具调用，以及独立的 GGUF 量化器 superroc-quant。可作为 AMD Lemonade 的 drop-in 后端，运行不支持的模型时保留 Lemonade 自带 llama.cpp。目标用户是在该硬件上本地部署和推理大模型的用户。
+面向 AMD Ryzen AI Max+ 395（Radeon 8060S GPU，gfx1151，最高 128GB 统一内存）的 LLM 推理引擎，通过 OpenAI 与 Anthropic 兼容的 API 服务器服务 GGUF 模型（含 4-bit ROCmFP4 构建）。关键机制包括 MTP/DSpark/DFlash2 投机解码草稿、可从任意早期对话状态恢复的 prompt cache、ROCmFP4/ROCmFPX 量化张量类型，以及独立的 superroc-quant 量化器。也可作为 AMD Lemonade 的后端接入，未支持的模型回退到 Lemonade 自带的 llama.cpp；另提供其他 RDNA 3/3.5/4 GPU 的预览构建。
 
 ## 筛选速览
 
@@ -20,16 +20,17 @@ Super Roc 是针对 AMD Strix Halo（Ryzen AI Max+ 395，gfx1151 GPU，最高 12
 
 ## 能力要点
 
-- 服务 GGUF 模型，含 4-bit ROCmFP4/ROCmFPX 张量类型与配套内核
-- MTP、DSpark、DFlash2 投机解码与 prompt-cache 快照
-- OpenAI 与 Anthropic 兼容服务器，支持各模型原生格式工具调用
-- 独立 GGUF 量化器 superroc-quant 与多种量化配方
+- OpenAI 与 Anthropic 兼容的 API 服务器
+- MTP/DSpark/DFlash2 投机解码与 prompt cache 快照
+- ROCmFP4/ROCmFPX 4-bit 量化张量类型与 superroc-quant 独立量化器
+- 多模型家族支持（Qwen、Ling、LFM2.5、Flint 等）及各模型原生格式的工具调用
 
 ## 适用场景
 
-- 在 Strix Halo 机器上本地推理 GGUF 量化模型
-- 通过 OpenAI/Anthropic 兼容 API 接入本地模型
-- 作为 Lemonade 后端加速模型服务
+- 在 Strix Halo 机器上本地部署并服务大参数 GGUF 模型
+- 为现有 OpenAI/Anthropic 客户端提供本地推理后端
+- 对自有模型做 ROCmFP4 量化后在 AMD GPU 上推理
+- 作为 Lemonade 后端替代其默认 llama.cpp 运行指定模型
 
 ## 场景标签
 
@@ -55,4 +56,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-25 · 置信度 high · 依据 README sha `4711b2d7d305` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-28 · 置信度 high · 依据 README sha `1ea64313c757` · [字段定义](../../DATASET.md)*

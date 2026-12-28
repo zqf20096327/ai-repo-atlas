@@ -2,9 +2,9 @@
 
 ⭐ 31 · JavaScript · MIT · 推送 2026-12-27 · [GitHub](https://github.com/BaronCyrus/dsh-packycode-api) · 个人维护 · 中文 README
 
-**DSH 插件：用 PackyCode Key 选模型、轮换 Key、看余额**
+**DSH 插件：用 PackyCode API Key 做模型路由与 Key 轮换**
 
-面向 DeepSeek Harness（DSH）的插件，将 PackyCode（PackyAPI）的 API Key 接入 DSH：安装后模型选择器出现 PackyCode 分组，无需改 YAML 或另配 provider。核心机制包括多个 Key 按添加顺序轮换（额度用尽或被拒时切换）、按 Key 所属分组决定调用通道（cc 分组走本机官方 Claude Code CLI，其余走插件内 HTTP）、设置页展示每个 Key 的剩余/已用/额度/重置周期，以及可选将 DSH 的 web_search 改走 PackyCode。还支持 Codex CLI 与 Antigravity CLI 的安装检测与路径配置。凭据只存本机。
+面向 DeepSeek Harness（DSH）的插件，安装后自带 `PackyCode` 模型分组，无需手工配置 provider 或修改 YAML。功能包括：多 Key 按顺序轮换（额度用尽或被拒时自动切换）、按分组选择通道（cc 分组走本机 Claude Code CLI，其他分组走插件内 HTTP）、设置页显示每个 Key 的余额与用量、可选将 web_search 改走 PackyCode、独立图片 Key 支持生图与编辑。Key 仅存于本机凭据文件，通过桌面插件页安装，要求带精确版本号以避开 pnpm 的 24 小时延迟机制。
 
 ## 筛选速览
 
@@ -20,16 +20,16 @@
 
 ## 能力要点
 
-- 多 Key 按顺序轮换，额度用尽或被拒时自动切到下一个可用 Key
-- 按 Key 分组自动选通道：cc 分组走官方 Claude Code CLI，其余走插件内 HTTP
-- 设置页展示每个 Key 的余额、已用、额度、重置周期与用量条
-- web_search 可接管为 PackyCode 搜索，后端在 DeepSeek 与 GPT 间切换
+- 多 Key 按添加顺序轮换，额度用尽或 401 时自动切换并停用
+- 按 Key 分组自动选择通道：cc 走官方 Claude Code CLI，其余走插件内 HTTP
+- 设置页展示各 Key 剩余/已用额度、重置周期与用量条
+- 可选将 DSH 的 web_search 后端改接 PackyCode（DeepSeek/GPT 两种协议）
 
 ## 适用场景
 
-- 在 DSH 中用 PackyCode 的多个 Key 管理模型调用额度
-- 按分组自动选择 Claude/GPT 的调用通道
-- 在对话中实时查看所选 Key 的剩余余额
+- 在 DSH 中集中管理多个 PackyCode Key 并自动轮换
+- 按分组为 Claude/GPT/DeepSeek 模型选择不同计费通道
+- 在聊天界面直接查看所选模型将消耗的 Key 余额
 
 ## 场景标签
 
@@ -55,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-26 · 置信度 high · 依据 README sha `7b2058ab8d17` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-28 · 置信度 high · 依据 README sha `d548f5f40f63` · [字段定义](../../DATASET.md)*

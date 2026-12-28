@@ -1,10 +1,10 @@
 # jens-duttke/agent-monitor-for-claude
 
-⭐ 25 · Python · MIT · 推送 2026-12-27 · [GitHub](https://github.com/jens-duttke/agent-monitor-for-claude) · 个人维护 · 中文 README
+⭐ 25 · Python · MIT · 推送 2026-12-27 · [GitHub](https://github.com/jens-duttke/agent-monitor-for-claude) · 个人维护
 
-**本地桌面监控窗口：实时查看 Claude Code 智能体状态与成本**
+**本地桌面窗口：集中监控 Claude Code agent 的状态与成本**
 
-面向在本地并行运行多个 Claude Code 会话的开发者：以桌面窗口按项目分组展示各会话的实时状态（工作中、等待用户、阻塞、已完成）、估算美元成本、模型、主机与负载曲线，并支持一键聚焦到对应窗口、查看计划步骤、工具调用、未提交改动与会话连接图。工作方式为只读解析 Claude Code 写入 ~/.claude/ 的本地会话文件与进程列表，除可选的更新检查外无网络连接。提供 Windows 免安装可执行文件；Linux 无预编译版本，需从源码运行。
+面向在本地运行多个 Claude Code agent 的开发者的只读监控工具：读取 Claude Code 写入 ~/.claude/ 的会话文件与系统进程列表，按项目分组展示各 agent 的实时状态（工作中/等待用户/被权限阻塞/已完成）、估算美元成本、模型、负载曲线与未提交改动，并提供会话搜索、连接图、紧凑置顶条与一键聚焦窗口。Windows 提供单个签名可执行文件免安装运行；Linux 无预编译版本，需从源码运行且依赖 GTK/WebKit。默认不联网，仅在开启更新检查时产生网络连接。
 
 ## 筛选速览
 
@@ -20,17 +20,17 @@
 
 ## 能力要点
 
-- 按 Needs you / Stopped / Running 分组的会话列表与项目分组视图
-- 每会话估算成本、prompt cache 倒计时与 80% 预算信号
-- 连接图展示 subagent、工作流、后台进程与会话间消息
-- 只读运行、离线可用、无遥测，读取 ~/.claude/ 会话数据
+- 按项目分组展示会话状态、估算成本（含子 agent 与网页搜索）、模型与主机
+- 会话级 CPU/内存/GPU/IO 负载曲线与进程树、后台任务输出
+- 连接图展示子 agent、workflow、工具调用与会话间消息
+- 单可执行文件免安装、支持 WSL 会话与 13 种界面语言
 
 ## 适用场景
 
-- 同时跑多个 Claude Code 会话时快速看出哪些在等我处理
-- 跟踪各会话的token成本与预算消耗
-- 查看某个 agent 的子任务、后台命令与机器负载
-- 双击直接跳转到目标会话窗口处理权限请求
+- 同时跑多个 Claude Code agent 时一眼看出哪个在等我审批或报错
+- 按项目统计各会话的 token 花费与预算消耗
+- 查看某 agent 占用的机器资源和后台进程
+- 在紧凑置顶条上快速切回需要处理的会话窗口
 
 ## 场景标签
 
@@ -40,6 +40,7 @@
 
 > L3: A local desktop window that shows every running Claude Code agent at a glance - grouped by project, with each agent'
 > L121: Agent Monitor reads the session files Claude Code writes locally and the process list. See docs/how-it-works.md.
+> L63: - Claude Code (this tool reads the session data it writes under `~/.claude/`)
 
 ## 星数曲线
 
@@ -55,4 +56,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-25 · 置信度 mid · 依据 README sha `15280545a54a` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-28 · 置信度 mid · 依据 README sha `d9322076eb23` · [字段定义](../../DATASET.md)*

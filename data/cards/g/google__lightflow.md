@@ -2,9 +2,9 @@
 
 ⭐ 41 · Python · Apache-2.0 · 推送 2026-12-27 · [GitHub](https://github.com/google/lightflow) · [官网](https://google.github.io/lightflow/) · 组织维护
 
-**面向 AI Agent 的本地 DAG 工作流编译与执行引擎**
+**面向 Python 与 AI agent 的本地优先 DAG 工作流编译执行引擎**
 
-纯 Python 的 DAG 工作流引擎：用 lightflow.yaml 声明式定义阶段，将机械步骤编译为 python_action，人审/主 Agent 签核为 operator_action 检查点，支持 subagent_action 隔离子代理、repeat_until 有界循环与 polling_policy。以 exit 2 暂停进程并输出 resume 命令，状态存于本地 passport.json 账本，支持失败子图选择性恢复、rewind/replay 与审计戳。无服务端或守护进程，依赖 PyYAML 与 jsonschema。README 自述 pre-1.0，接口可能变更，建议固定版本标签安装。
+将 prose 形式的 SKILL.md 清单替换为可执行的 lightflow.yaml DAG：机械步骤用 python_action，人工/主 agent 签核用 operator_action 检查点（exit 2 挂起并打印 resume 命令），长外部等待用 polling_policy，隔离子 agent 用 subagent_action，受限循环用 repeat_until。状态以原子 JSON（passport.json）落盘，零服务器零数据库；支持失败子图选择性恢复（resume/rewind/replay）、JSON Schema 参数校验与声明式副作用审计。附 N=20 配对基准对比 prose runbook 的 turns/tokens/耗时数据。安装提供 pip/uv/pipx 与源码方式，当前为 pre-1.0，接口可能变动。
 
 ## 筛选速览
 
@@ -20,26 +20,26 @@
 
 ## 能力要点
 
-- prose SKILL.md 清单转可执行 DAG，数据留在磁盘（自述基准中减少 18% 轮次、23% 上下文 token）
-- operator_action 检查点经 exit 2 挂起进程，跨 CLI 调用从磁盘恢复
-- passport.json 追加式状态账本，支持 resume/rewind/replay 选择性恢复与审计戳
-- subagent_action 隔离上下文与工具集，含 post_condition、受保护路径篡改检测等防护机制
+- operator_action 检查点以 exit 2 挂起进程，支持跨进程暂停与恢复
+- passport.json 追加式本地状态，失败时仅重跑子图不重复上游副作用
+- subagent_action 提供隔离上下文、toolset 契约与 JSON Schema 校验
+- dry_run 声明式副作用摘要与 SHA-256 受保护路径篡改检测
 
 ## 适用场景
 
-- 让编码 Agent 驱动多阶段、有副作用且需人工审核的流程
-- 将既有 SKILL.md 操作手册转成可恢复、可校验的工作流清单
-- 需要跨会话/定时任务断点续跑的本地自动化
+- 把含人工审批环节的多步骤 agent 流程固化为可重放的 DAG
+- 长对话中让 agent 驱动带副作用的工作流并避免上下文膨胀
+- 在会话压缩后从磁盘状态确定性恢复未完成阶段
 
 ## 场景标签
 
-`工作流自动化` `Agent 框架` · 领域:Agent 开发
+`工作流自动化` · 领域:效率与自动化
 
 ## 证据(README 行号)
 
+> L1: # Lightflow: Deterministic DAG Workflow Engine for Python and AI Agents
 > L7: **Lightflow** replaces the prose checklist with an executable DAG (`lightflow.yaml`). Mechanical steps become Python
-> L44: Lightflow is a pure-Python package (`PyYAML` and `jsonschema`, with stdlib fallbacks from a checkout) with no serve
-> L67: - **You need distributed multi-machine execution.** Local in-process DAG parallelism is supported via `max_concurre
+> L46: Lightflow is a pure-Python package (`PyYAML` and `jsonschema`, with stdlib fallbacks from a checkout) with a lightw
 
 ## 星数曲线
 
@@ -55,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-27 · 置信度 high · 依据 README sha `7e874464747d` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-28 · 置信度 high · 依据 README sha `649c380fbec2` · [字段定义](../../DATASET.md)*

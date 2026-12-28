@@ -2,16 +2,16 @@
 
 ⭐ 36 · C · LGPL-3.0 · 推送 2026-12-27 · [GitHub](https://github.com/Meterbit/PIXLPAL-M1) · [官网](https://meterbitcyb.com) · 组织维护
 
-**ESP32-S3 桌面 AIoT 伴侣机器人（RGB LED 矩阵屏）的固件**
+**ESP32-S3 智能LED显示屏固件：托管网页控制多应用**
 
-Meterbit Cybernetics 的 Pixlpal-M1 固件，运行于 ESP32-S3（N16R8）之上，驱动 128×64 RGB LED 矩阵显示。基于 ESP-IDF 框架并结合 Arduino 库，各应用以独立 FreeRTOS 任务运行，经 BLE 由手机 App 启动，可实现时钟、日历、股票/加密货币行情、AI 对话助手及多种 API 集成。支持 Wi-Fi/BLE、I2S 音频输入输出、USB-OTG、双模式 OTA。限制：必须 PSRAM、仅 BLE 5.0、无电池管理。构建依赖 ESP-IDF v5.5.X，需自行编译烧录。
+面向 ESP32-S3 的开源智能 LED 显示屏固件，驱动 128×64 RGB 点阵面板。基于 ESP-IDF 框架，每个应用作为独立 FreeRTOS 任务运行，用户通过设备自托管的网页在同一 Wi-Fi 下启动和控制应用。内置时钟、新闻、股票、加密货币、足球比分、网络电台、语音问 ChatGPT 等约 19 个应用，部分应用需在应用页面填入对应服务的 API key。需 ESP32-S3（16 MB flash、8 MB PSRAM），仅支持 2.4 GHz Wi-Fi。
 
 ## 筛选速览
 
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-enhanced` | 去掉 AI 部分产品仍成立 |
-| 许可风险 | `none` | LGPL-3.0 |
+| 许可风险 | `viral` | LGPL-3.0 |
 | 部署形态 | `None` |  |
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |
@@ -20,26 +20,26 @@ Meterbit Cybernetics 的 Pixlpal-M1 固件，运行于 ESP32-S3（N16R8）之上
 
 ## 能力要点
 
-- FreeRTOS 任务化的模块化应用框架，经 BLE 远程启动
-- 支持文本/图形/GIF/PNG/SVG 绘制与 I2S 音频输入输出
-- GitHub 在线与 U 盘离线双模式 OTA 更新
-- 集成 PicoMQTT，计划支持 Home Assistant 与 ESP Matter
+- 模块化应用框架，每个应用为独立 FreeRTOS 任务，提供模板和 7 个示例应用
+- 通过设备自托管的网页在手机/电脑浏览器上控制应用
+- 支持绘制文字、图形及 GIF/PNG/SVG 图像，I2S 麦克风输入与 DAC 音频输出
+- USB Host 读取 U 盘并从 U 盘更新固件，集成 MQTT
 
 ## 适用场景
 
-- 为 Pixlpal AIoT 显示硬件烧录和扩展固件应用
-- 参考其 ESP-IDF+Arduino 混合架构开发联网视觉应用
-- 制作带 AI 对话助手的桌面交互显示设备
+- 自制一台可联网的 LED 信息显示屏，显示时钟、新闻、行情
+- 通过网页切换应用，在面板上展示文字、动画与音频可视化
+- 作为 ESP32-S3 FreeRTOS 应用开发的参考与扩展起点
 
 ## 场景标签
 
-`聊天机器人` · 领域:对话与助手
+ · 领域:硬件/IoT
 
 ## 证据(README 行号)
 
-> L4: Pixlpal is a smart AIoT desktop companion featuring an interactive 128×64 RGB LED matrix display.
-> L8: The firmware demonstrates how to build network-enabled visual applications such as clocks, calendars, stock/crypto t
-> L14: - **ESP32-S3 Target** – Optimized for neural network acceleration and signal processing.
+> L5: Its firmware is built on the **ESP-IDF** framework, combining ESP-IDF components, Arduino libraries, and custom appl
+> L8: The firmware demonstrates how to build network-enabled visual applications such as clocks, news, stock and crypto pr
+> L40: |ChatGPT|Ask by voice, hear and read the answer|OpenAI key with credit|
 
 ## 星数曲线
 
@@ -55,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-10-25 · 置信度 high · 依据 README sha `ca6021ebd842` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-28 · 置信度 high · 依据 README sha `b8e91fff31bc` · [字段定义](../../DATASET.md)*

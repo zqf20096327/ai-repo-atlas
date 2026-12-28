@@ -2,9 +2,9 @@
 
 ⭐ 27 · Go · Apache-2.0 · 推送 2026-12-27 · [GitHub](https://github.com/inference-gateway/adk) · 组织维护
 
-**Go 库：按 A2A 协议构建可互操作的 AI agent**
+**Go 语言的 A2A 协议 agent 开发工具包**
 
-A2A ADK 是一个 Go 语言库，用于实现 Agent-to-Agent（A2A）协议的 agent。提供 A2A JSON-RPC 服务端与客户端接口、agent card 元数据、流式/后台任务处理、工具与回调钩子、OIDC/OAuth2 认证、Redis/内存存储后端、文件工件（文件系统与 S3 兼容 RustFS）、OpenTelemetry 可观测性等组件。面向需要在 Go 中构建 agent 服务并跨系统协作、委派任务的开发者。README 标注项目处于早期阶段，API 可能出现破坏性变更，生产环境需固定版本。
+供 Go 开发者使用的 Agent Development Kit 库，用于构建兼容 Agent-to-Agent（A2A）协议的 agent。A2A 是 agent 间通过统一 JSON-RPC 接口通信、委托任务、流式响应、OIDC/OAuth2 认证与 agent 卡片能力发现的标准协议。该库提供 A2AServer/Builder、任务处理器接口、AgentBuilder、A2AClient 等核心组件，支持多 LLM 提供商接入、MCP 客户端、回调钩子、文件工件（文件系统/S3 兼容存储）、Redis/内存存储后端、推送通知与任务暂停恢复，并通过 OpenTelemetry 提供可观测性。项目处于早期阶段，API 可能出现破坏性变更。
 
 ## 筛选速览
 
@@ -20,17 +20,17 @@ A2A ADK 是一个 Go 语言库，用于实现 Agent-to-Agent（A2A）协议的 a
 
 ## 能力要点
 
-- 完整实现 A2A 协议，提供统一 JSON-RPC 接口的 agent 通信
-- 接入多家 LLM 提供商，含流式响应与自定义工具集成
-- MCP 客户端可连接 MCP 服务器并通过 selector 暴露工具
-- 内置 OIDC/OAuth2 认证、任务暂停/恢复与推送通知（webhook）
+- A2A 协议完整实现：JSON-RPC 方法覆盖 SendMessage、CancelTask、ListTasks、推送通知配置等
+- 多 LLM 提供商接入（Anthropic、DeepSeek、Groq、Ollama、llama.cpp 等）
+- MCP 客户端支持，通过选择器将 MCP 服务器工具暴露给 agent
+- 内置 OIDC/OAuth2 认证、TLS、OpenTelemetry 可观测性与 Redis 存储扩展
 
 ## 适用场景
 
-- 用 Go 构建 A2A 协议兼容的 agent 服务端
-- 让多个 agent 跨系统协作、委派任务并共享能力
-- 为 agent 服务接入流式输出、认证与可观测性组件
-- 连接 MCP 服务器并把其工具暴露给 agent
+- 用 Go 构建可与其他 agent 协作、互操作的 A2A 服务
+- 搭建带流式输出与任务状态管理的 LLM agent 服务器
+- 将 MCP 服务器工具接入 A2A agent 体系
+- 需要企业级认证、TLS 与监控的 agent 部署
 
 ## 场景标签
 
@@ -40,6 +40,7 @@ A2A ADK 是一个 Go 语言库，用于实现 Agent-to-Agent（A2A）协议的 a
 
 > L29: The **A2A ADK (Agent Development Kit)** is a Go library that simplifies building Agent-to-Agent (A2A) protocol comp
 > L86: - 🤖 **A2A Protocol Compliance**: Full implementation of the Agent-to-Agent communication standard
+> L29: The **A2A ADK (Agent Development Kit)** is a Go library that simplifies building Agent-to-Agent (A2A) protocol comp
 
 ## 星数曲线
 
@@ -55,4 +56,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-19 · 置信度 mid · 依据 README sha `e32844c7d2c7` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-28 · 置信度 mid · 依据 README sha `448f6141d650` · [字段定义](../../DATASET.md)*

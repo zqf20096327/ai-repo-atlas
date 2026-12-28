@@ -2,15 +2,15 @@
 
 ⭐ 27 · TypeScript · Apache-2.0 · 推送 2026-12-27 · [GitHub](https://github.com/rochecompaan/patchmill) · [官网](https://patchmill.dev) · 个人维护
 
-**把 issue 追踪器中的议题转成 pull request 的 AI agent 软件工厂**
+**把 issue 转成 pull request 的 agent 驱动软件工厂**
 
-Patchmill 读取 issue 追踪器中的议题，通过 AI 编码代理（Pi）完成分诊、撰写设计与计划、编写代码并开启 pull request，用户负责审查与合并。核心程序只负责启动代理、跟踪议题与校验结果；具体工作方式由仓库中的 Skills（Markdown 指令文件）定义，可编辑或替换。工作流含 planning gate、dry-run、无人值守 run 模式与交互式控制台，本地运行于仓库克隆，通过 gh/tea CLI 对接 GitHub、Forgejo 或 Gitea，需 Node.js 24+、Git 2.38+ 与模型提供方账户。
+Patchmill 在本地仓库克隆中运行，调用 AI 编码 agent（Pi）读取 issue、撰写设计与实现计划、编写代码并开出 pull request，用户负责审查与合并。核心程序只负责启动 agent、认领 issue 和检查结果；工作流由 Markdown 格式的 Skills 指令文件定义，可编辑或替换。支持 GitHub（gh CLI）与 Forgejo/Gitea（tea CLI），提供 planning gate 审批门、无人值守 run 循环、SQLite 事件账本、交互式 Pi 控制台和 Web board。需 Node.js 24+、Git 2.38+ 及已登录的宿主 CLI。
 
 ## 筛选速览
 
 | 维度 | 判定 | 备注 |
 |---|---|---|
-| AI 角色 | `ai-ecosystem` | LLM/agent 周边工具 |
+| AI 角色 | `ai-native` | 本体是模型或模型工具 |
 | 许可风险 | `permissive` | Apache-2.0 |
 | 部署形态 | `library` | 以包/库形式分发 |
 | 模型依赖 | — | README 未给出锁定关系 |
@@ -20,16 +20,17 @@ Patchmill 读取 issue 追踪器中的议题，通过 AI 编码代理（Pi）完
 
 ## 能力要点
 
-- 议题经分诊、认领、规划、实现、移交五步流转为 pull request
-- Skills（Markdown 指令文件）定义代理各阶段行为，可编辑或指向自有技能
-- 支持 planning gate（spec/plan 单独开 PR 审批）与 --dry-run/--plan-only 模式
-- 无人值守 run 模式含退避等待、冲突自动解决与 systemd 示例
+- issue→triage→plan→implement→PR 的全流程标签驱动状态机（agent-ready/in-progress/agent-done 等）
+- Skills（Markdown 指令文件）与内核分离，工作流可自定义
+- planning gate 可在写代码前要求人工合并 spec/plan 审批 PR
+- run-once/run/dry-run/plan-only/--interactive 多种运行模式与 systemd 示例
 
 ## 适用场景
 
-- 让编码代理自动把 issue 列表批量转化为待审查的 PR
-- 在 PR 之前增加 spec/plan 审批关卡控制自动化范围
-- 交互式控制台中与代理协作规划并推进单个议题
+- 让 agent 按批次把 issue tracker 中标记好的 issue 自动实现成 PR
+- 在写代码前通过 planning gate 人工审批设计文档与计划
+- 无人值守循环跑 issue 队列并自动解决与基分支的冲突
+- 通过交互式控制台与 agent 协作完成单个 issue 的规划与实现
 
 ## 场景标签
 
@@ -38,7 +39,6 @@ Patchmill 读取 issue 追踪器中的议题，通过 AI 编码代理（Pi）完
 ## 证据(README 行号)
 
 > L3: Patchmill turns issues in your issue tracker into pull requests. It uses an AI
-> L11: edit them, or point Patchmill at your own skills. The Patchmill program itself
 > L45: Patchmill has two parts. A small kernel (the core program) starts Pi, claims
 
 ## 星数曲线
@@ -55,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-19 · 置信度 high · 依据 README sha `48757804663b` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-28 · 置信度 high · 依据 README sha `b49dcff50387` · [字段定义](../../DATASET.md)*

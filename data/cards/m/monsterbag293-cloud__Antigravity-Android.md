@@ -2,9 +2,9 @@
 
 ⭐ 44 · Kotlin · 推送 2026-12-27 · [GitHub](https://github.com/monsterbag293-cloud/Antigravity-Android) · [官网](https://github.com/monsterbag293-cloud/Antigravity-Android/releases) · 个人维护
 
-**在 Android 本地运行 Google Antigravity agent 工作区的非官方移植**
+**在 Android 本地运行 Google Antigravity 智能体工作区的非官方移植**
 
-Google Antigravity 的非官方 Android 原生移植与移动兼容运行时，用 Kotlin 与 Jetpack Compose 构建。通过内含 Debian 12 的 PRoot 容器在设备本地运行上游未修改的 language_server 二进制及 Python 3.12、Node.js v22、Git，无需云 VM 或 tether PC。支持 Swarm 自动化、语音听写、MCP 服务器接入、BYOK API key。提供 Stable 与 Nightly 双通道 APK，与官方应用并存。README 明示非官方客户端存在服务条款与账号风险。
+将 Google Antigravity 的自主智能体工作区以原生 Android 应用形式在手机/平板上本地运行的社区移植版：通过免特权 Debian 12 PRoot 容器在设备上运行官方 language_server 二进制（含 Python 3.12、Node.js v22、Git），无需云 VM 或 tethering 电脑。提供 Swarm 界面、定时自动化、语音输入、MCP 服务器接入、生物识别锁等功能；以 APK 分发（Stable/Nightly 双通道），源码构建需 JDK 17 与 Android SDK。v1.5.0 起进入维护模式，仅接收关键修复。
 
 ## 筛选速览
 
@@ -20,25 +20,26 @@ Google Antigravity 的非官方 Android 原生移植与移动兼容运行时，�
 
 ## 能力要点
 
-- 本地 ARM64 PRoot 运行时运行官方 language_server 与 Python/Node.js/Git
-- Swarm 侧车界面与持久化定时自动化
-- 远程 HTTP/SSE MCP 服务器、skills 与 Chrome Custom Tab OAuth
-- 应用内 Stable/Nightly 更新器（SHA-256 校验下载）
+- PRoot 容器内本地运行官方 language_server 与 Python/Node.js/Git
+- 支持 Swarm 界面、定时自动化与 Android 通知
+- 接入远程 HTTP/SSE MCP 服务器、技能与 OAuth 流程
+- 提供 Stable/Nightly 双通道更新与 SHA-256 校验
 
 ## 适用场景
 
-- 在手机/平板上本地运行 Antigravity agent 工作区
-- 无云 VM 或联网电脑时使用 coding agent
-- 在移动端管理项目文件并接收 agent 通知
+- 在无电脑场景下于手机上使用 Antigravity 智能体工作区
+- 本地管理项目文件并运行沙箱化 Linux 代码执行
+- 通过定时自动化持续运行智能体任务
 
 ## 场景标签
 
-`编码 Agent` · 领域:编码与开发
+`多智能体` `编码 Agent` · 领域:Agent 开发
 
 ## 证据(README 行号)
 
-> L13: > **This unofficial port runs the full Antigravity workspace locally on-device** using a self-contained PRoot Linux
-> L15: An unofficial native Android port and mobile compatibility runtime for **Google Antigravity**, running Antigravity'
+> L20: An unofficial native Android port and mobile compatibility runtime for **Google Antigravity**, running Antigravity'
+> L47: - **On-Device ARM64 PRoot Runtime (`2.43.1`):** Runs the official `language_server`, Python 3.12, Node.js v22, and 
+> L51: - **Swarm & Automations Support:** Full Swarm sidecar UI, persistent scheduled automations with conversation reuse,
 
 ## 星数曲线
 
@@ -54,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-23 · 置信度 high · 依据 README sha `38f3a799d31d` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-28 · 置信度 high · 依据 README sha `b6471b78ffa5` · [字段定义](../../DATASET.md)*

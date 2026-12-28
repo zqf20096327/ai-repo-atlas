@@ -2,9 +2,9 @@
 
 ⭐ 31 · TypeScript · 推送 2026-12-27 · [GitHub](https://github.com/Breeze/temphire.angular) · 组织维护
 
-**基于 Angular+Breeze+.NET 的业务应用参考实现，含 MCP AI 助手**
+**Angular+Breeze+.NET 业务应用参考实现，内置 MCP AI 助手 Quinn**
 
-一个数据驱动型人力资源业务应用的参考实现：Angular 22 客户端 + Breeze 3 数据访问（实体缓存、变更跟踪、校验、保存）+ ASP.NET Core 10 与 EF Core 服务端。覆盖主从工作区、沙箱化编辑、客户端/服务端共享校验模型、多租户、OAuth 2.1 登录与基于角色控制。附带由 .NET 服务端内 MCP server 驱动的 AI 助手 Quinn，可用本地 Ollama 模型或 Claude 回答公司人员数据问题并在用户确认后修改数据。支持 Docker 部署，原为 Silverlight/WPF 应用的现代化移植示例。
+数据驱动型招聘/人员管理业务应用的参考实现：Angular 22 客户端 + Breeze 3 数据访问（实体缓存、变更跟踪、校验、保存）+ ASP.NET Core 10 / EF Core 10 服务端。覆盖主从工作区、沙箱编辑（保存/取消）、客户端与服务端共享的校验规则、多租户数据隔离、OAuth 2.1 登录与角色。由 Silverlight/WPF 旧版迁移而来，作为现代化示例。特色是 Quinn 助手：通过同服务端的 MCP server 接本地 Ollama 模型或 Claude，按用户角色提供问答与经确认的数据修改，并支持 Docker 部署。
 
 ## 筛选速览
 
@@ -20,16 +20,17 @@
 
 ## 能力要点
 
-- Quinn AI 助手经 MCP server 回答数据问题，确认后可修改数据，按角色控制可问范围
-- 实体类由服务端模型自动生成（breeze-gen-entities），校验规则客户端与服务端共用一份
-- 多租户：每条查询与保存限定在用户所属公司数据内
-- 提供 React 19 版本（temphire.react）与服务端共享的对照迁移
+- Quinn AI 助手：MCP server 接入本地 Ollama 或 Claude，变更数据需用户确认（human-in-the-loop）
+- 客户端与服务端共用一套模型的校验规则
+- 多租户：每条查询与保存限定在公司数据内，Quinn 也只知本公司数据
+- 从服务器模型生成 TypeScript 实体类（breeze-gen-entities）
 
 ## 适用场景
 
-- 作为 Angular+Breeze+.NET 技术栈的业务应用开发起点参考
-- 参考 Silverlight/WPF 到现代 Web 技术栈的迁移路径
-- 演示 MCP 在企业应用内接入 AI 助手并控制数据修改权限
+- 作为 .NET/Angular 业务应用的参考架构起点
+- 评估从 Silverlight/WPF/DevForce 迁移到现代 Web 技术栈
+- 为业务系统添加受控的 AI 数据问答与修改助手
+- 学习 Breeze 3 的实体生成、校验与多租户实践
 
 ## 场景标签
 
@@ -38,7 +39,7 @@
 ## 证据(README 行号)
 
 > L3: TempHire is a **reference implementation of a data-driven line-of-business application** on a
-> L33: Multi-tenancy). And it has **Quinn**,
+> L34: an AI assistant in a chat pane who answers questions about the company's staffing data in plain
 > L35: language, through an MCP server in the same .NET server, with a local Ollama model or Claude (see
 
 ## 星数曲线
@@ -55,4 +56,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-20 · 置信度 high · 依据 README sha `6c4d26d90e94` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-28 · 置信度 high · 依据 README sha `c3abfcf21aa7` · [字段定义](../../DATASET.md)*

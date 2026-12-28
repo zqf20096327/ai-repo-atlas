@@ -34,7 +34,7 @@ Electron 桌面应用（macOS/Windows/Linux），用于创建并运行 AI agent 
 
 ## 场景标签
 
- · 领域:开发者工具/Agent 编排
+`多智能体` `编码 Agent` · 领域:Agent 开发
 
 ## 证据(README 行号)
 

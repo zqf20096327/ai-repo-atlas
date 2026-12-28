@@ -2,9 +2,9 @@
 
 ⭐ 37 · Python · NOASSERTION · 推送 2026-12-27 · [GitHub](https://github.com/lufox-digital/retro-skill) · [官网](https://github.com/netresearch/retro-skill) · 组织维护
 
-**Claude Code 会话复盘技能：分析摩擦点并固化经验到合适位置**
+**给 AI 编码 agent 做会话复盘的 Claude Code 技能**
 
-以 Claude Code 插件形式分发的 /retro 技能，读取会话 transcript，对指令、知识、工具、环境与协作五类摩擦做一次全量复盘，为每个候选给出提案或处置结论。六种模式覆盖会话扫描、问题聚焦、事后结果回放、跨会话架构审计、记忆上移与完成度门禁。学习成果路由到七个目的地（全局/项目规则、技能 PR、checkpoint、harness 产物等），由人审批后落地，无微调。需要 Claude Code、uv（Python≥3.11）、jq、git 等依赖。
+以 Claude Code 插件形式运行的会话复盘工具，通过 /retro 命令读取会话 transcript，识别摩擦点、未达成目标与可复用经验，并将每条发现路由到七个目的地（全局规则、项目规则、技能 PR、checkpoint、harness 产物等）。先跑 22 项确定性信号的机械预筛，再由 LLM 分类；每次变更前校验既有授权，未覆盖的决策交由人工确认。依赖 Claude Code、uv（Python 3.11+）、jq、git 等工具。
 
 ## 筛选速览
 
@@ -21,15 +21,15 @@
 ## 能力要点
 
 - 六种模式：Sweep/Spotlight/Outcome/Audit/Promote/Done
-- 确定性预扫描 22 类信号 + LLM 分类两层流水线
-- 七目的地路由：规则、技能 PR、checkpoint、harness 产物
-- 授权校验：已有 mandate 覆盖的变更直接执行，其余交由人决策
+- 22 项确定性信号的机械预筛层，降低 token 成本
+- 按权威归属将学习路由到七个目的地
+- 机制式预筛与 LLM 分类结合，人工审批落地变更
 
 ## 适用场景
 
-- 编码 agent 会话结束后复盘摩擦并沉淀为持久规则
-- 把散落本地的记忆条目上移到规范的所有者文件
-- 按月回放历史会话的实际产出结果（revert/PR 拒绝/CI 失败）
+- 复盘一次 Claude Code 编码会话中的摩擦与教训
+- 把会话中学到的规则沉淀到 AGENTS.md/CLAUDE.md
+- 定期审计跨会话的设计漂移与约定侵蚀
 
 ## 场景标签
 
@@ -39,7 +39,7 @@
 
 > L3: **LLM-driven session retrospection for AI coding agents: runs in Claude Code and Codex, and reads opencode sessions 
 > L19: In the terms used elsewhere: `/retro` is a blameless postmortem and lessons-learned loop for agentic coding session
-> L43: |Claude Code|The host that runs the plugin and the `/retro` command|
+> L125: The pipeline is built in layers (the project calls them *Schicht* A/B/C/D — layer A/B/C/D). The deterministic laye
 
 ## 星数曲线
 
@@ -55,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-27 · 置信度 mid · 依据 README sha `7fa813007aea` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-28 · 置信度 mid · 依据 README sha `48412d99e5a6` · [字段定义](../../DATASET.md)*

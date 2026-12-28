@@ -2,9 +2,9 @@
 
 ⭐ 64 · Kotlin · GPL-3.0 · 推送 2026-12-27 · [GitHub](https://github.com/huecoder/MD3-Agent) · 个人维护
 
-**开源 Android AI 助手：让模型直接操作手机**
+**Android 开源 AI 助手应用：让模型通过辅助功能操作手机**
 
-面向 Android 10+ 的开源 AI 助手应用，用户可直接获得模型生成的回答与操作。核心机制为 Phone use——通过截图读取屏幕、执行点击/输入/滑动并暂停等待用户确认；内置 35 个工具（网页搜索、文件读写、Python/Shell 执行、长期记忆、提醒/闹钟等），带 Agent 运行时（上下文压缩、工具权限、文件 diff 回滚、后台命令）。模型接入支持 ChatGPT 登录或 OpenAI/Anthropic/Gemini 及 OpenAI 兼容服务器的 API key。分发以 APK 形式提供，另可从源码构建（需 JDK 17、Rust Android 工具链、Android SDK 37）。
+面向 Android 10+ 的开源 AI 助手应用，以 Kotlin/Jetpack Compose 编写。核心机制是通过辅助功能、Shizuku 或 root 让模型截图并操作手机，操作前可暂停等待用户确认；支持子代理并行工作、39 个内置工具（搜索、文件读写、Python、shell、提醒等）、MCP 服务器与 Skills 扩展、上下文压缩与工具权限控制。模型侧通过 ChatGPT 登录或 API key 接入 OpenAI、Anthropic、Gemini 及 OpenAI 兼容服务器。安装为 Releases 下载 APK，源码构建需 JDK 17、Rust 与 Android SDK。
 
 ## 筛选速览
 
@@ -20,16 +20,16 @@
 
 ## 能力要点
 
-- Phone use：模型经截图与屏幕元素操作手机，含暂停等待用户输入
-- 内置 35 个工具，含 Python 运行时、Shell、长期记忆与本地提醒
-- Agent 运行时：上下文压缩、工具权限、锁屏保护、文件 diff 回滚
-- 支持 ChatGPT 登录及 OpenAI/Anthropic/Gemini/OpenAI 兼容服务器 API key
+- 通过 accessibility/Shizuku/root 让模型截图并操作手机，支持暂停确认
+- 39 个内置工具与子代理并行运行机制
+- 支持 MCP 服务器、Skills、内置 Python 与 shell 访问
+- 提供离线语音识别与助手悬浮层
 
 ## 适用场景
 
-- 在手机上让 AI 助手代为执行点击、输入、打开应用等操作
-- 通过语音或悬浮窗在任意界面调用助手与离线语音识别
-- 在设备上运行 Python 脚本、Shell 命令并管理文件 diff
+- 让 AI 代理代替我完成手机上的点击、输入等操作
+- 在手机上并行运行多个各有独立上下文的子代理
+- 接入自己的 OpenAI/Anthropic/Gemini API key 做移动端对话与文件处理
 
 ## 场景标签
 
@@ -38,8 +38,8 @@
 ## 证据(README 行号)
 
 > L3:  Open-source AI assistant for Android.
-> L29: - **Phone use**: lets models operate your phone with screenshots and pauses for user input.
-> L30: - **Models**: ChatGPT sign-in or API keys for OpenAI, Anthropic, Gemini, and OpenAI-compatible servers.
+> L29: - **Phone use**: lets models operate your phone with screenshots and pauses for user input, through accessibility, 
+> L32: - **Models**: ChatGPT sign-in or API keys for OpenAI, Anthropic, Gemini, and OpenAI-compatible servers.
 
 ## 星数曲线
 
@@ -55,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-27 · 置信度 high · 依据 README sha `90728d2af7ff` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-28 · 置信度 high · 依据 README sha `b5d03bfc3eb6` · [字段定义](../../DATASET.md)*

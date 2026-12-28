@@ -2,9 +2,9 @@
 
 ⭐ 32 · TypeScript · Apache-2.0 · 推送 2026-12-26 · [GitHub](https://github.com/openclaw-easy/openclaw-easy-desktop) · [官网](https://openclaw-easy.com) · 组织维护 · 中文 README
 
-**面向普通用户的 AI 助手桌面应用，免终端接入消息平台**
+**给非技术用户的桌面 AI 助手：一键接入聊天应用**
 
-将开源 AI agent 平台 OpenClaw 封装为 Electron 桌面应用：用户安装后选择模型（默认经 Ollama 本地运行 llama3.2:3b，或填入 Google/OpenAI/Venice AI/OpenRouter 的 API key），扫码或粘贴 bot token 即可让 WhatsApp、Telegram、Discord、Slack、WeChat、飞书、LINE 等渠道获得 AI 助手。OpenClaw 核心随应用打包，无需单独安装。本仓库为可读源码构建版：无账号、无遥测，商业托管层被移除；安装器由私有仓库发布。提供 macOS/Windows 安装包，也可用 Node 22+/pnpm 12 从源码构建。
+OpenClaw 的桌面封装应用（Electron），把原本需要终端、配置文件与常驻网关进程的 OpenClaw agent 平台打包为一键安装程序。用户选择模型来源（本机 Ollama 免费运行、已有账号或 API key），扫码或填入开发者参数即可让 AI 助手接入 WhatsApp、Telegram、Discord、Slack、微信、飞书、LINE 等聊天应用。提供多 agent、技能插件市场、定时自动化、记忆管理、权限控制、Whisper 语音输入与 6 种界面语言。本仓库构建无遥测版本，官方安装器另含可选托管服务。
 
 ## 筛选速览
 
@@ -20,26 +20,27 @@
 
 ## 能力要点
 
-- OpenClaw 核心内置打包，无需终端、配置文件与单独安装
-- 默认本地模型路径：自动安装 Ollama 并从仪表盘管理模型
-- 支持 7 种消息渠道接入（WhatsApp/WeChat 扫码配对）
-- 多 agent、技能插件（ClawHub）、定时任务与本地 Whisper 语音输入
+- 打包 OpenClaw 核心，无需终端与配置文件
+- 本机模型经 Ollama 运行，按内存推荐并下载 Qwen/Gemma 等模型
+- WhatsApp 扫码配对，无 bot token、webhook 或公网地址
+- 技能市场（ClawHub）、多 agent、定时自动化与权限控制
 
 ## 适用场景
 
-- 不写代码就把 AI 助手接入自己的 WhatsApp 或 Telegram
-- 用本地 Ollama 模型离线运行助手，对话不出本机
-- 用已有 API key 让多家模型服务商驱动消息渠道助手
+- 不想碰终端的普通用户想在聊天软件里用 AI 助手
+- 用本机免费模型跑 WhatsApp/Telegram 助手且对话不出本机
+- 为不同聊天群组配置不同模型的多个 agent
+- 在应用内直接与助手对话并管理其记忆与权限
 
 ## 场景标签
 
-`AI 助手` `聊天机器人` · 领域:对话与助手
+`AI 助手` `多智能体` · 领域:Agent 开发
 
 ## 证据(README 行号)
 
+> L5:  The OpenClaw desktop app. Put an AI assistant on WhatsApp, Telegram, Discord and more — without a terminal, a serve
 > L29: **OpenClaw Easy** is that same engine wrapped in a desktop app. You install it like any other
-> L31: — scan a QR code, and your messaging apps have an AI assistant. The OpenClaw core ships inside the
-> L42: 3. **Pick your AI** under *AI Configuration* — either a **local model** (the default; the app
+> L43: 3. **Choose your AI** on the page *AI provider*: **an account you already have** (ChatGPT,
 
 ## 星数曲线
 
@@ -55,4 +56,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-10-27 · 置信度 mid · 依据 README sha `d2025ab8966c` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-28 · 置信度 mid · 依据 README sha `2427da4d1c3f` · [字段定义](../../DATASET.md)*

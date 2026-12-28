@@ -2,9 +2,9 @@
 
 ⭐ 32 · JavaScript · MIT · 推送 2026-12-27 · [GitHub](https://github.com/Consensus-NLP/consensus-mcp) · [官网](https://docs.consensus.app/consensus-mcp) · 组织维护
 
-**给 Claude/ChatGPT 等 MCP 客户端提供学术文献语义搜索**
+**给 Claude/ChatGPT 等 MCP 客户端接入 4 亿+论文语义检索的服务器**
 
-Consensus 官方托管的远程 MCP 服务器，无需安装，通过 https://mcp.consensus.app/mcp 接入。提供 16 个工具：对 4 亿+ 学术论文（含全部 PubMed）做语义搜索，支持按研究类型（RCT、meta 分析等 19 类）、样本量、期刊分区等过滤；另含研究代理 Threads、文献收藏库管理、用量查询。免费无账号可用（每次 3 篇），完整功能按订阅计划开放。面向研究者、临床人员及企业研发场景。
+Consensus 官方的远程 MCP 服务器，托管于 mcp.consensus.app，无需本地安装。为 Claude、ChatGPT、Cursor、VS Code、Windsurf 等 MCP 客户端提供对 4 亿+学术文章（含全部 PubMed）的语义检索，结果带 DOI、被引数、研究类型、样本量与一句话要点；提供 16 个工具，覆盖论文搜索、研究 Agent Thread、全文读取、引文/参考文献查询与文献收藏管理。按订阅计划限制每次返回论文数，支持 OAuth 与 API key 认证，宣称 SOC 2 Type II 且不用客户数据训练模型。
 
 ## 筛选速览
 
@@ -13,24 +13,24 @@ Consensus 官方托管的远程 MCP 服务器，无需安装，通过 https://mc
 | AI 角色 | `ai-ecosystem` | LLM/agent 周边工具 |
 | 许可风险 | `permissive` | MIT |
 | 部署形态 | `None` |  |
-| 模型依赖 | — | README 未给出锁定关系 |
+| 模型依赖 | locked-api |  |
 | 硬件要求 | — | 无带数字的原话,不猜 |
 | 安装摩擦 | `low` | 无编译、无系统依赖或容器化 |
 | 成熟度 | — | 结构信号不足 |
 
 ## 能力要点
 
-- 16 个 MCP 工具，覆盖搜索、研究代理 Threads、收藏库管理
-- 语义搜索 4 亿+ 论文，含全部 PubMed，每周更新
-- 按研究类型/样本量/SJR 期刊分区/年份等证据质量过滤
-- 托管远程服务器，OAuth/API key 认证，SOC 2 Type II
+- 400M+ 学术文章索引，含全部 PubMed，每周更新，支持 19 种研究类型过滤与 SJR 期刊质量过滤
+- 16 个 MCP 工具：search、研究 Agent Thread、全文/引文/参考文献、文献库集合管理
+- 托管远程服务器（Streamable HTTP），OAuth/API key/SSO 接入，无需自托管
+- 附带的 research workflow skills：文献综述助手、NIH 基金查找、课程阅读清单等
 
 ## 适用场景
 
-- 在 Claude 或 ChatGPT 里做带引用的文献综述与系统综述初筛
-- 给 Claude Code/Cursor 里的编码 agent 提供文献检索工具
-- 核验草稿中的论断是否有真实论文支持
-- 临床试验/药物靶点研究中检索同行评审证据
+- 在 Claude 或 ChatGPT 里做文献综述，筛 RCT 与 meta 分析并生成带引用的总结
+- 药物研发中为内部 AI scientist 检索靶点/机制的同行评审证据
+- 让编程 agent（Claude Code/Cursor）获得文献搜索工具
+- 核查草稿中的论断是否有真实论文支持
 
 ## 场景标签
 
@@ -38,9 +38,9 @@ Consensus 官方托管的远程 MCP 服务器，无需安装，通过 https://mc
 
 ## 证据(README 行号)
 
-> L3: # Consensus MCP Server: Scientific Literature Search for Claude, ChatGPT and Cursor
 > L10: The official Consensus MCP server gives Claude, ChatGPT, Cursor, VS Code, Microsoft 365 Copilot, Perplexity and any
-> L118: Any client that supports remote MCP servers (Streamable HTTP) works. Point it at `https://mcp.consensus.app/mcp` a
+> L12: It's a hosted remote server, so there's nothing to install. Connect, ask a research question, and get back ranked p
+> L130: The server has 16 tools. Your assistant picks the right one for the question.
 
 ## 星数曲线
 
@@ -56,4 +56,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-19 · 置信度 high · 依据 README sha `2aa8037e944f` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-28 · 置信度 high · 依据 README sha `6172aa1fb629` · [字段定义](../../DATASET.md)*

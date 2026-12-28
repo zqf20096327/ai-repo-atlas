@@ -2,9 +2,9 @@
 
 ⭐ 65 · Python · MIT · 推送 2026-12-27 · [GitHub](https://github.com/Alexli18/binex) · [官网](https://alexli18.github.io/binex) · 个人维护
 
-**本地运行的可调试 AI agent 工作流编排运行时**
+**面向开发者的 AI agent 工作流本地运行时：构建、调试、回放**
 
-Binex 是一个开源、本地优先的 AI agent 工作流运行时，提供可视化拖拽编辑器与 CLI 双入口，支持 DAG 流水线、产物血缘、trace/diff/bisect/replay 等调试能力，以及基于基线的回归评测与 LLM judge 校准。模型接入经 LiteLLM 支持 40+ 提供商，亦支持 A2A/MCP/CAO 等多种 agent 适配器。数据仅存本地，无遥测；运行预算可按成本上限控制。
+本地优先的可调试 agent 工作流运行时，提供可视化 Web UI 与 CLI 两种操作方式。核心机制包括 DAG 流水线执行、artifact lineage 追踪、逐节点 trace/diff/bisect 调试、从任意节点回放与失败恢复、基于基线的回归评测（LLM judge 可对照人工标注校准）以及预算控制。模型接入经 LiteLLM 支持 40+ 提供商，另提供 A2A 协议、MCP 服务器与 CAO（CLI coding agent）等适配器。数据仅存本地，无遥测。
 
 ## 筛选速览
 
@@ -20,21 +20,21 @@ Binex 是一个开源、本地优先的 AI agent 工作流运行时，提供可�
 
 ## 能力要点
 
-- 可视化拖拽编辑器与 YAML 双模式，节点含 LLM Agent/本地脚本/人工审批等类型
-- trace/diff/bisect/replay 与产物血缘的全量本地调试
-- YAML 评测套件：多次试验、LLM judge 与人工标注校准
-- 经 LiteLLM 接入 OpenAI/Anthropic/Google/Ollama 等 40+ 模型来源
+- trace/diff/bisect/replay 全套运行后调试能力，全部本地执行
+- YAML 评测套件 + golden-run 基线回归门禁，LLM judge 可校准
+- 通过 LiteLLM 接入 40+ 模型提供商，支持 Ollama 全本地运行
+- 可暴露为 MCP 服务器供 Claude Code/Cursor 调用
 
 ## 适用场景
 
-- 本地构建和调试多 agent 工作流
-- 在 CI 中用基线对比捕获 agent 回归
-- 追踪每次运行的成本与执行时间线
-- 将已有 CrewAI/LangGraph 运行接入调试而不迁移代码
+- 在本地构建和调试多 agent 工作流并追踪成本
+- 为 agent 建立回归测试套件接入 CI
+- 对已有 CrewAI/LangGraph 运行做观察式调试
+- 预算受限场景下按成本上限控制运行
 
 ## 场景标签
 
-`Agent 框架` `多智能体` `模型评测` · 领域:Agent 开发
+`Agent 框架` `模型评测` `LLM 可观测性` · 领域:Agent 开发
 
 ## 证据(README 行号)
 
@@ -56,4 +56,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-27 · 置信度 high · 依据 README sha `c6fbc6f0caa7` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-28 · 置信度 high · 依据 README sha `e5ba2cab5c74` · [字段定义](../../DATASET.md)*

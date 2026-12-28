@@ -2,15 +2,15 @@
 
 ⭐ 44 · Rust · MIT · 推送 2026-12-27 · [GitHub](https://github.com/itsthecsguy/makase) · [官网](https://huggingface.co/thecsguy/makase-GGUF) · 个人维护
 
-**给 Omarchy 用户：输入自然语言即可安全更改桌面设置**
+**在 Omarchy 桌面上把自然语言转为白名单内系统操作**
 
-面向 Omarchy 桌面（4.5+）的自然语言配置工具：按快捷键输入请求，本地内嵌的 64 MB 模型将其映射为 62 条 omarchy 命令、214 个菜单项与 61 项设置的动作，模型解码受允许清单语法约束、不生成 shell 命令，应用前展示计划并需确认，支持 undo 与 /themes 等无需模型的斜杠命令。以 omarchy 插件安装，模型从 Hugging Face 下载并校验 SHA-256；要求 x86-64 AVX2 或 64 位 ARM 的 CPU。
+面向 Omarchy（Arch/Hyprland）桌面用户的本地工具：按快捷键输入自然语言请求，内置 64 MB GGUF 模型（基于 SmolLM2-135M）在 CPU 上通过 llama.cpp 运行，从 62 条 omarchy 命令、214 个菜单项和 61 项设置的允许清单中生成操作计划，按回车执行、undo 可撤销。安全机制包括语法约束解码、参数列表运行无 shell、请求不存储不上传。通过 omarchy plugin 安装，需 Omarchy 4.5+ 与支持 AVX2 的 x86-64 或 64 位 ARM CPU。
 
 ## 筛选速览
 
 | 维度 | 判定 | 备注 |
 |---|---|---|
-| AI 角色 | `ai-enhanced` | 去掉 AI 部分产品仍成立 |
+| AI 角色 | `ai-native` | 本体是模型或模型工具 |
 | 许可风险 | `permissive` | MIT |
 | 部署形态 | `None` |  |
 | 模型依赖 | local-ok | 支持本地模型 |
@@ -20,16 +20,16 @@
 
 ## 能力要点
 
-- 64 MB 本地模型内嵌于 Rust 二进制，请求不离开本机
-- 模型解码受允许清单语法约束，二进制二次校验并以参数列表执行命令
-- 计划需 Enter 确认，风险操作二次确认，支持 undo
-- 斜杠命令（/themes、/undo 等）无需模型即可使用
+- 模型在语法约束下只能从 62 命令/214 菜单项/61 设置的允许清单中输出，从不生成 shell 命令
+- 请求经标准输入送本地二进制，不存储、无网络代码，模型下载校验 SHA-256
+- 显示计划+二次回车确认，敏感操作（关机/蓝牙/默认应用）额外确认，undo 撤销
+- 支持斜杠命令免模型直查主题/字体/设置，单请求最多 8 项修改，支持终端模式 makase ask/apply
 
 ## 适用场景
 
-- 用一句话切换主题、字体、调整栏位置等桌面设置
-- 修改键绑定、蓝牙、音量等设置时先看计划再确认
-- 通过 undo 撤销上一次桌面更改
+- 用一句自然语言切换 Hyprland 主题、字体、栏位置
+- 改指针速度、键位绑定等设置而不手动改配置文件
+- 向桌面提问当前主题、蓝牙是否开启等状态
 
 ## 场景标签
 
@@ -37,9 +37,8 @@
 
 ## 证据(README 行号)
 
-> L3:  Press a key, type what you want changed on your Omarchy desktop, press Enter.
 > L21: A 64 MB model runs on your CPU, inside the `makase` binary. Your requests never leave the machine. The model can on
-> L84: - The model never writes a shell command. It decodes under a grammar built from the allowlist, so a reply outside t
+> L31: That is the whole install. You need Omarchy 4.5 or newer on an x86-64 CPU with AVX2, which covers Intel since 2013 
 
 ## 星数曲线
 
@@ -55,4 +54,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-27 · 置信度 high · 依据 README sha `e0f27aacfeb7` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-28 · 置信度 high · 依据 README sha `7bc0a73c9afe` · [字段定义](../../DATASET.md)*

@@ -2,9 +2,9 @@
 
 ⭐ 40 · Python · MIT · 推送 2026-12-26 · [GitHub](https://github.com/wdm0006/elote) · [官网](https://wdm0006.github.io/elote/) · 个人维护
 
-**统一 Python 接口下比较多种评分排序算法的库**
+**统一接口下对比多种评分算法的 Python 库**
 
-进程内 Python 库，将 Elo、Glicko-1/2、TrueSkill、Bradley-Terry、Colley、Massey、Keener、Whole-History 等 13 种两两比较评分模型封装在共享的 competitor 接口下：输入胜负平记录，产出期望得分、排名与排行榜。提供 LambdaArena 管理动态选手群、DataSplit 与 benchmark_competitors 在同一数据上评估不同模型，并保留 History 支持准确率、校准、Brier 分数等指标与绘图辅助。不提供 CLI、API、服务器或数据库，持久化由应用自行处理。MIT 许可，Alpha 开发阶段分类器，需 Python 3.10+。
+Elote 将成对的胜负平记录转换为期望得分与排行榜，提供 Elo、Glicko-1/2、TrueSkill、Bradley-Terry、Colley、Massey、Keener、WHR 等 13 种评分模型，导出自统一接口；LambdaArena 管理动态选手种群，支持状态序列化导出/恢复，并内置 History 指标（准确率、精确率、F1、校准）、基准对比与绘图助手（可选 extras）。库内进程运行，不含 CLI、服务器或数据库；Python 3.10+，MIT 许可，当前为 Alpha 开发阶段。
 
 ## 筛选速览
 
@@ -20,26 +20,26 @@
 
 ## 能力要点
 
-- 13 种评分模型共享统一 competitor 工作流，可替换比较
-- LambdaArena 管理动态选手群并输出排行榜
-- DataSplit/benchmark 在留出数据上比较模型，含准确率、Brier、log loss
-- 状态序列化（export_state/to_json）与恢复
+- 13 种评分模型共享统一 competitor 接口，可替换比较
+- LambdaArena 管理动态种群并输出排行榜与历史
+- 内置评估工具：准确率/校准/Brier 分数/绘图助手
+- 支持状态序列化导出与恢复
 
 ## 适用场景
 
-- 我有对战/胜负记录，想给选手或队伍评分排名
-- 在同一比赛历史上比较 Elo、Glicko、TrueSkill 等模型哪个拟合
-- 游戏匹配或竞赛系统需要持续更新 ratings 并可保存恢复
+- 为对战/竞赛数据选择最合适的评分算法
+- 对两两比较结果生成期望得分与排行榜
+- 在同一比赛历史上基准对比多个评分模型
 
 ## 场景标签
 
- · 领域:机器学习/评分排序算法
+`数据分析` · 领域:效率与自动化
 
 ## 证据(README 行号)
 
 > L7: **The scikit-learn of rating algorithms: compare rating models behind one
-> L65: Every row below is exported from `elote` and supports the shared competitor
-> L91: Elote keeps pre-result predictions in `History` objects so you can inspect
+> L10: Use Elote to turn pairwise wins, losses, and draws into expected scores and
+> L111: Elote is an in-process Python library. It does not provide a CLI, hosted API,
 
 ## 星数曲线
 
@@ -55,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-10-25 · 置信度 high · 依据 README sha `93f289e002ae` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-28 · 置信度 high · 依据 README sha `7e454ec2bdb1` · [字段定义](../../DATASET.md)*

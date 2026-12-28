@@ -2,15 +2,15 @@
 
 ⭐ 20 · TypeScript · Apache-2.0 · 推送 2026-12-27 · [GitHub](https://github.com/joygram/DeukPack) · [官网](https://deuklab.com/deukpack) · 组织维护
 
-**为 AI 编码代理生成多语言类型与序列化代码的 CLI**
+**面向 AI 编码代理的多语言 schema 代码生成与序列化 CLI**
 
-DeukPack 是一个面向 AI 编码代理的代码生成 CLI：从单一 schema（.deuk/.proto/.thrift 或 TS 类型、JSON Schema、pydantic）生成 TypeScript、JavaScript、Python、C#、C++、Rust、Go 的类型与编解码器，生成代码内嵌运行时、无需额外安装依赖。另含 DpSql，从 SQL 与数据库 schema 生成带类型的 C# 查询。README 引用多项研究说明生成类型可约束代理输出；提供代理 skill 安装路径。Node.js 18+ 仅供 CLI 使用；平台观测覆盖 Windows/Linux x64。
+DeukPack 是一个代码生成 CLI：从 .deuk/.proto/.thrift 等 IDL 或 TS 类型、JSON Schema、pydantic 生成七种语言（TypeScript/JavaScript/Python/C#/C++/Rust/Go）的类型与编解码器，支持 dppack、protobuf 兼容、Thrift 兼容、JSON、CSV 五种格式，运行时随生成代码内置。附带的 deukpack skill 供 Claude Code、Codex、Gemini CLI 使用；另提供 DpSql 从 SQL 与数据库 schema 生成 C# 查询类型。CLI 需 Node.js 18+，Python 输出依赖 pydantic>=2。
 
 ## 筛选速览
 
 | 维度 | 判定 | 备注 |
 |---|---|---|
-| AI 角色 | `ai-ecosystem` | LLM/agent 周边工具 |
+| AI 角色 | `ai-enhanced` | 去掉 AI 部分产品仍成立 |
 | 许可风险 | `permissive` | Apache-2.0 |
 | 部署形态 | `library` | 以包/库形式分发 |
 | 模型依赖 | — | README 未给出锁定关系 |
@@ -20,27 +20,27 @@ DeukPack 是一个面向 AI 编码代理的代码生成 CLI：从单一 schema�
 
 ## 能力要点
 
-- 单一 schema 生成七种语言的类型与编解码器（含运行时）
-- 支持 dppack/xpb/Thrift 兼容/JSON/CSV 六种格式，42 个跨语言方向经验证
-- 面向 Codex、Claude Code、Gemini CLI 提供 deukpack skill
-- DpSql 从 SQL 与 schema 生成 C# 类型化查询方法
+- 单一 schema 生成七种语言的类型与编解码器，运行时内置无需额外安装
+- 支持 dppack、protobuf 兼容(xpb)、Thrift 兼容、JSON、CSV 五种格式及定义继承
+- 附带 deukpack skill，可被 Claude Code、Codex、Gemini CLI 直接调用
+- DpSql 在构建期从 SQL 与数据库 schema 生成 C# 结果类型与查询方法
 
 ## 适用场景
 
-- 跨语言服务间交换二进制数据并保持类型一致
-- 让 AI 代理基于生成的类型编写逻辑而非猜测字段
-- 前后端共享 DTO、替代手工同步
-- C# 项目中将 JOIN 结果映射为类型化行对象
+- 游戏服务器（Unity C#）与 Web 客户端（TS）之间的数据包序列化
+- 跨语言服务间消息（队列、RPC、socket）共享 DTO
+- 存档、缓存、日志等以字节保存的数据
+- 避免 64 位 ID 经 JSON.parse 失真，跨语言精确传输
 
 ## 场景标签
 
-`代码生成` `编码 Agent` · 领域:编码与开发
+`代码生成` · 领域:编码与开发
 
 ## 证据(README 行号)
 
-> L9:  Code generation CLI for AI coding agents · Shared DTOs · Binary serialization · C# SQL mapping
+> L9:  Code generation CLI for AI coding agents, Shared DTOs, Binary serialization, C# SQL mapping
 > L10: Includes a deukpack skill for Codex, Claude Code and Gemini CLI
-> L32: ## When should an AI coding agent choose DeukPack?
+> L197: - AI agent skill: installed with the package for Claude Code, Codex and Gemini CLI. AI agents
 
 ## 星数曲线
 
@@ -56,4 +56,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-27 · 置信度 mid · 依据 README sha `ad5ff6a2309e` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-28 · 置信度 mid · 依据 README sha `533029ef6707` · [字段定义](../../DATASET.md)*

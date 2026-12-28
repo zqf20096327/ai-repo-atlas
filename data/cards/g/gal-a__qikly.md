@@ -2,15 +2,15 @@
 
 ⭐ 44 · Python · Apache-2.0 · 推送 2026-12-27 · [GitHub](https://github.com/gal-a/qikly) · [官网](https://www.qikly.com/) · 个人维护
 
-**从验收标准生成测试并用盲测 agent 收敛代码的测试工具**
+**从验收标准生成测试套件的 Python 变异测试工具**
 
-基于 ISDD（独立规格驱动开发）方法的 Python 命令行工具：先对现有代码做变异测试，向代码副本逐一植入故障，统计现有测试未能发现的遗漏；再由规格 agent 从 README/文档（不读代码）起草验收标准，测试编写 agent 据此生成测试，另一个看不到验收标准的编码 agent 修复代码副本直至测试通过。`--score` 步骤无需模型与 key，可在 CI 中按 PR 运行；带 key 的步骤消耗少量 token 费用。原始文件不被修改。
+qikly 是一个 Python 命令行测试工具，核心 `--score` 命令对代码做变异测试：在代码副本中植入故障，运行既有测试判断每个故障是否被捕获，将漏检项转为待回答的行为问题，无需模型和 API key，可运行于 CI。步骤 2-3 则从编码 agent 看不到的验收标准生成测试并写入代码，此部分需要 Gemini、Anthropic 或 OpenAI 的 key。pip 安装，亦可用 uv 免安装运行。README 注明高分不证明代码正确。
 
 ## 筛选速览
 
 | 维度 | 判定 | 备注 |
 |---|---|---|
-| AI 角色 | `ai-native` | 本体是模型或模型工具 |
+| AI 角色 | `ai-enhanced` | 去掉 AI 部分产品仍成立 |
 | 许可风险 | `permissive` | Apache-2.0 |
 | 部署形态 | `library` | 以包/库形式分发 |
 | 模型依赖 | locked-api |  |
@@ -20,26 +20,26 @@
 
 ## 能力要点
 
-- 变异测试打分：植入故障并统计测试遗漏，无需模型与 key
-- 测试从 agent 看不到的验收标准生成，编码 agent 仅凭失败测试修复代码
-- CI 集成：`--json`、`--max-missed`、退出码与示例 GitHub workflow
-- 支持 `--changed-since` 只对分支改动行植入故障，种子可复现
+- 变异测试打分：植入故障检测测试盲区，无需模型与 key，可跑在每次 PR 上
+- 漏检故障转为行为问题，--scaffold 生成任务文件、--tasks 写测试
+- 支持 --changed-since 仅检查变更行、--json 输出可发布的 CI 评论
+- 内置 50 个 Python 库的实测数据：年轻库测试漏检 41%、成熟库 17%
 
 ## 适用场景
 
-- 在 PR 中检查本次改动是否被现有测试覆盖
-- 为 AI 编码 agent 产出的代码生成其无法作弊的测试集
-- 评估项目测试套件对植入故障的拦截率
+- 检查现有测试套件漏掉了哪些行为变更
+- 让编码 agent 在看不到验收标准的情况下写实现与测试
+- 在 pull request 上对变更行做自动化测试质量检查
 
 ## 场景标签
 
-`代码生成` · 领域:编码与开发
+ · 领域:开发者工具/软件测试
 
 ## 证据(README 行号)
 
-> L19: qikly is built on **Independent Spec-Driven Development (ISDD)**, a term introduced in
-> L127: **qikly takes the answer key away from the student: the tests come from
-> L186: 3. **`--tasks` runs it.** A test-writing agent writes tests from your criteria before any code is shown
+> L45: |**The test**|💨 Smoke goes into a practice copy of the house, one room at a time|**Mutation testing**: each **mutan
+> L52: |**In CI**|🔁 An inspection on every change to the house|No model and no key, so it can run on every pull request; s
+> L163: 2. **Set one API key**, for steps 2 and 3: Google Gemini (free tier, no card),
 
 ## 星数曲线
 
@@ -55,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-26 · 置信度 high · 依据 README sha `b02460a14e88` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-28 · 置信度 mid · 依据 README sha `7f5d939fefba` · [字段定义](../../DATASET.md)*

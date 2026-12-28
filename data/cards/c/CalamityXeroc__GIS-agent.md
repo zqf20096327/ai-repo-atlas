@@ -2,9 +2,9 @@
 
 ⭐ 47 · Python · 推送 2026-12-27 · [GitHub](https://github.com/CalamityXeroc/GIS-agent) · [官网](https://www.bst-note.top/gis-agent) · 个人维护 · 中文 README
 
-**面向 GIS 工作者的自然语言地理空间智能体框架**
+**给 GIS 用户：自然语言驱动的地理空间智能体框架**
 
-基于 OpenGeo 零授权地理栈（可选 ArcGIS Pro 3.7 商业后端）的开源 GIS 任务求解平台：执行前空间数据体检、有界观察-决策-执行循环、6 族 19 个确定性专家原语、双后端出版级制图，将自然语言指令转为数据处理与地图成果（.aprx 等）。配强制验收硬门禁、配方沉淀（giscli distill）、断点续跑与本机 Web GIS 工作台。提供 giscli CLI 与安装脚本，Python ≥ 3.10，无 ArcGIS Pro 机器可全链路运行。
+基于「观察-决策-执行」有界循环的 GIS 任务求解平台，v0.9.0。无需 ArcGIS Pro 授权即可通过内置 OpenGeo/GDAL 地理栈运行：执行前空间数据体检、19 个确定性专家原语、无头出版级制图、物理守恒与血缘溯源硬门禁、离线成果包导出，ArcGIS Pro 作为可选后端交付 .aprx。提供 CLI 交互会话、本机 Web GIS 工作台与 6 工具 MCP 服务端，支持配方沉淀、断点续跑与三车道算力档位。默认中文交互，面向中国 GIS 用户。
 
 ## 筛选速览
 
@@ -20,27 +20,27 @@
 
 ## 能力要点
 
-- 零授权全链路：无 ArcGIS Pro 经 FastGeo 地理栈跑通数据处理、原语与制图
+- 零授权离线运行：无 API Key、无 ArcGIS Pro 也可全链路跑通
+- 模块 B 物理守恒与血缘溯源硬门禁（0 LLM token 确定性核验）
 - 6 族 19 个确定性 GIS 专家原语与 47 个内置配方、11 个工作流模板
-- 执行前空间数据体检 + 5 类守恒硬门禁 + provenance 溯源
-- 三车道 --profile 算力档位与 model_proof 审计
+- 双后端制图：无头 Python 出版级出图 + ArcGIS Pro 可编辑 .aprx 交付
 
 ## 适用场景
 
-- 用自然语言让 Agent 合并图层、做流域分析并导出专题地图
-- 在中国 CRS/GCJ-02 数据上做坐标系纠偏与守恒校验
-- 在无 ArcGIS Pro 授权的机器上跑 GIS 处理与制图全流程
-- 沉淀成功运行配方供后续任务复用
+- 自然语言下指令完成数据处理、空间分析与制图导出
+- 无 ArcGIS Pro 授权的机器上跑 GIS 分析流程
+- 通过 MCP 把 GIS 工具接入 Claude Desktop / Cursor 等客户端
+- 社区适老化覆盖、15 分钟可达性、内涝分析等预制模板场景
 
 ## 场景标签
 
-`数据分析` · 领域:效率与自动化
+`Agent 框架` `数据分析` · 领域:Agent 开发
 
 ## 证据(README 行号)
 
-> L3: 面向 **OpenGeo 零授权地理栈（Windows / Linux / macOS）** 与 **ArcGIS Pro（Windows 可选商业后端）** 的通用 GIS 任务求解平台（Harness v2）。
-> L5: - **零授权全链路开箱可用**：无 ArcGIS Pro 机器通过 `python install.py --geo`（或 `pip install -e ".[primitives,cartography]"`）即可运行 Fas
-> L69: - 有界观察-决策-执行循环，原生 tool calling（不支持的模型自动降级 JSON 协议）
+> L41: 单一引擎（Harness v2）：**执行前空间数据体检 + 有界观察-决策-执行循环 + 确定性专家原语/制图闭环 + 物理守恒与溯源门禁**。
+> L9: - **零授权全链路开箱可用**：无 ArcGIS Pro 机器通过 `python install.py --geo`（或 `pip install -e ".[primitives,cartography]"`）即可运行 Fas
+> L85: - **模块 D（`cartography/`，双后端出版级制图）**：支持 **无头 Python 后端（`render_py.py`，零 ArcGIS Pro 依赖）** 与 **ArcGIS Pro 后端（`apply.py
 
 ## 星数曲线
 
@@ -56,4 +56,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-27 · 置信度 high · 依据 README sha `701475b10668` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-28 · 置信度 mid · 依据 README sha `2385728c1079` · [字段定义](../../DATASET.md)*

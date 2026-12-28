@@ -2,9 +2,9 @@
 
 ⭐ 329 · Python · MIT · 推送 2026-12-27 · [GitHub](https://github.com/he-yufeng/RepoWiki) · [官网](https://pypi.org/project/repowiki/) · 个人维护 · 中文 README
 
-**给代码库生成 wiki 文档的开源命令行与 Web 工具**
+**为任意代码库生成 wiki 文档的命令行与 Web 工具**
 
-面向开发者，从终端或浏览器为任意代码库生成结构化 wiki：项目总览、逐模块文档、Mermaid 架构图、基于 PageRank 的阅读路径，并支持 Markdown/JSON/HTML 导出。除生成外附带一组确定性静态分析命令（调用图、测试映射、死代码/未用导入/环境变量等候选清单），多数不需 LLM 调用。使用前需配置 LLM API key，扫描时遵循 .gitignore 并默认跳过本地密钥文件。依赖为 Python + SQLite。
+一个从终端或浏览器为任意代码库生成结构化 wiki 文档的工具：扫描目录并过滤二进制与敏感文件，跨 6 种语言解析 import 构建 PageRank 排序的文件图，分 4 个结构化步骤将文件树与关键文件交给 LLM 生成概览、模块文档、架构图与阅读路径，结果缓存于 SQLite 并可导出 Markdown/JSON/HTML/GitHub Pages。另提供带行号引用的问答 CLI 与纯本地静态分析（调用图、复杂度、死代码等，不依赖 LLM）。支持 40+ 语言检测，通过 litellm 接入任意提供商。
 
 ## 筛选速览
 
@@ -20,27 +20,27 @@
 
 ## 能力要点
 
-- pip 安装后可扫描本地仓库生成带 Mermaid 图与 PageRank 阅读路径的结构化 wiki
-- 一组确定性静态分析 CLI：callers/callpath/dataflow/testmap/dead-code 等，多条命令零 LLM 调用
-- 支持导出 Markdown/JSON/HTML，提供 repowiki chat 终端问答与 Web UI
-- 扫描遵循 .gitignore/.repowikiignore 并默认跳过 .env、SSH 私钥等本地密钥文件
+- pip 安装后 `repowiki scan . --site` 即可生成站点，支持本地仓库
+- 静态分析（调用图/复杂度/死代码/依赖检查等）不调用 LLM
+- LLM 部分经 litellm 支持任意 OpenAI 兼容端点与 100+ 提供商
+- 默认跳过 .env、SSH 私钥等本地敏感文件，并遵循 .gitignore
 
 ## 适用场景
 
-- 为团队代码库自动生成带阅读指引的项目文档站
-- 在 CI 中用 --check 退出码检查死代码、未用导入与未声明环境变量
-- 改动文件后查受影响的测试文件与静态调用路径
-- 接手陌生仓库时先浏览其符号索引与测试映射
+- 快速为陌生开源仓库生成带阅读路径的 wiki 文档
+- 在终端对代码库进行带行号引用的问答
+- CI 中用 `repowiki annotations --check` 检查类型注解覆盖率
+- 离线做代码库热点、耦合与死代码分析
 
 ## 场景标签
 
-`文档问答` · 领域:知识与检索
+ · 领域:开发者工具/代码文档
 
 ## 证据(README 行号)
 
 > L10: **Open-source DeepWiki alternative** — generate comprehensive wiki documentation for any codebase from your termina
-> L40: - **Structured wiki** — project overview, per-module docs, auto-detected architecture with Mermaid diagrams, and a 
-> L57: - **Class data flow**: `repowiki dataflow` lists, for each project class, the functions that create it (constructor
+> L51: Detects Python, JavaScript, TypeScript, Go, Rust, Java, Kotlin, C/C++, C#, Ruby, PHP, Swift, and 30+ more. Any of l
+> L86: 3. **Analyze** — Send file tree + key files to LLM in 4 structured passes (overview, modules, architecture, reading
 
 ## 星数曲线
 
@@ -56,4 +56,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-27 · 置信度 mid · 依据 README sha `97ed301d2d51` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-28 · 置信度 mid · 依据 README sha `1f31a7a174dd` · [字段定义](../../DATASET.md)*

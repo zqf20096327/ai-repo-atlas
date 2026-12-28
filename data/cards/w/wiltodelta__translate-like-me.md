@@ -1,10 +1,10 @@
 # wiltodelta/translate-like-me
 
-⭐ 20 · Swift · Apache-2.0 · 推送 2026-12-27 · [GitHub](https://github.com/wiltodelta/translate-like-me) · [官网](https://wiltodelta.com/projects/translate-like-me/) · 个人维护
+⭐ 20 · Swift · Apache-2.0 · 推送 2026-12-27 · [GitHub](https://github.com/wiltodelta/translate-like-me) · [官网](https://wiltodelta.com/projects/translate-like-me/) · 个人维护 · 中文 README
 
-**Mac 光标处听写、改写与就地翻译工具**
+**Mac 菜单栏应用：热键光标处听写、改写与就地翻译**
 
-一款驻留菜单栏的 macOS 应用：按住热键在光标处插入语音转录（本地识别，离线可用），选中文本后用快捷键按个人写作风格改写或就地翻译，支持最多三组各带风格的语言对。改写与翻译可选本地模型（MLX，Gemma 4）或通过官方 CLI 使用 Claude Code、Codex、Grok Build、Antigravity。需 Apple silicon 与 macOS 15+；提供 Mac App Store 版（功能受限）、Homebrew cask 与源码构建三种途径。
+面向 Mac 用户的输入辅助应用：按住按键在光标处听写（本地语音识别，自动检测语言），选中文本后按快捷键原地改写或翻译，改写与翻译按用户预设的写作风格生成。听写使用 Fluid Speech Pro、Whisper 或 Qwen3-ASR 本地运行；改写和翻译可用本地 MLX 模型（按内存选择 Gemma 4 E2B/12B），或通过 Claude Code、Codex、Grok Build、Antigravity 的官方 CLI。需要 Apple silicon 与 macOS 15+，支持 Homebrew 安装或 Xcode/Rust 源码构建。
 
 ## 筛选速览
 
@@ -13,23 +13,24 @@
 | AI 角色 | `ai-native` | 本体是模型或模型工具 |
 | 许可风险 | `permissive` | Apache-2.0 |
 | 部署形态 | `None` |  |
-| 模型依赖 | — | README 未给出锁定关系 |
+| 模型依赖 | locked-api |  |
 | 硬件要求 | — | 无带数字的原话,不猜 |
 | 安装摩擦 | `low` | 无编译、无系统依赖或容器化 |
 | 成熟度 | — | 结构信号不足 |
 
 ## 能力要点
 
-- 本地听写：Fluid Speech Pro / Whisper / Qwen3-ASR，离线可用
-- 改写与翻译可选本地模型或 Claude Code / Codex / Grok Build / Antigravity CLI
-- 写作风格预设贯穿改写与翻译，支持自定义词汇表
-- 无服务器、无遥测，插入后恢复原剪贴板内容
+- 按住 Right Option 在光标处本地听写，离线可用，支持自定义词汇替换
+- 选中文本快捷键就地改写/翻译，最多三组语言对并各自绑定风格
+- 本地模型（MLX/Gemma 4）或经官方 CLI 使用 Claude Code、Codex、Grok Build、Antigravity
+- 无服务器、无遥测，插入后恢复剪贴板，结果可恢复复制
 
 ## 适用场景
 
-- 按住快捷键把口述内容转成文字插入光标处
-- 把粗略草稿按个人风格改写成可发送的消息
-- 选中文本一键翻译成另一语言并保持自己的语气
+- 写邮件或回复时口述草稿再一键润色成文
+- 阅读或撰写外语文本时就地翻译成自己的语言
+- 为工作、朋友分别设置改写风格预设与快捷键
+- 离线环境下完成听写与本地翻译
 
 ## 场景标签
 
@@ -37,9 +38,9 @@
 
 ## 证据(README 行号)
 
-> L5: One small Mac app for getting from a thought to a message you can send.
-> L105: Dictation runs locally with Fluid Speech Pro, Whisper, or Qwen3-ASR, with no account or API key.
-> L106: For translation and Rewrite, choose a local model or use Claude Code, Codex,
+> L10: It works where you write. Hold a key to dictate at the cursor, or select text
+> L106: Dictation runs locally with Fluid Speech Pro, Whisper, or Qwen3-ASR, with no account or API key.
+> L107: For translation and Rewrite, choose a local model or use Claude Code, Codex,
 
 ## 星数曲线
 
@@ -55,4 +56,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-25 · 置信度 high · 依据 README sha `bd14e0211ad7` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-28 · 置信度 high · 依据 README sha `3fe5b752916d` · [字段定义](../../DATASET.md)*

@@ -2,9 +2,9 @@
 
 ⭐ 22 · Python · Apache-2.0 · 推送 2026-12-27 · [GitHub](https://github.com/gsVAM/SuperEGM) · 个人维护
 
-**把 Claude Code 变成 AI 工程团队的插件：从想法到待合并 PR**
+**把 Claude Code 变成多 agent 软件团队的插件**
 
-一个 Claude Code 插件，在用户自己的 GitHub 仓库内组织多个 agent 协作：先与用户头脑风暴形成书面 spec，由未见过对话的隔离 reviewer 多轮评审并按 sha256 冻结，再为每个工作单元生成 GitHub issue，多个 builder 各自分支、测试先行、以 SuperEGM GitHub App 身份并行开发并开 PR，PR 经 foreman 复查与 CI 验证后交用户合并。工作流含 judge 裁决、stale 指令清理、追踪树与事后复盘。依赖 Claude Code、git、gh CLI 与 python3；合并始终只能由人执行。
+SuperEGM 是一个 Claude Code 插件，在其上组织一组 agent 完成从想法到合并的软件开发流程：agents 协作头脑风暴出书面设计，由未见过对话上下文的隔离 reviewer 多轮评审，批准后按工作单元生成 GitHub issue，并行 builder 在各自分支上以测试先行方式实现并各自开 pull request，每个 PR 再经 foreman 与 CI 复核。合并权限通过仓库 ruleset 限制为用户本人，agent 提交以独立 GitHub App 身份进行。依赖 Claude Code、GitHub、gh CLI、python3，不可脱离该平台使用。
 
 ## 筛选速览
 
@@ -13,30 +13,31 @@
 | AI 角色 | `ai-ecosystem` | LLM/agent 周边工具 |
 | 许可风险 | `permissive` | Apache-2.0 |
 | 部署形态 | `None` |  |
-| 模型依赖 | — | README 未给出锁定关系 |
+| 模型依赖 | locked-api |  |
 | 硬件要求 | — | 无带数字的原话,不猜 |
 | 安装摩擦 | `low` | 无编译、无系统依赖或容器化 |
 | 成熟度 | — | 结构信号不足 |
 
 ## 能力要点
 
-- elephant（长记忆主会话）+ goldfish（隔离 fresh agent）的分工机制
-- spec 评审冻结于 sha256，builder 须在 base 分支字节一致时才启动
-- builder 以 GitHub App 身份提交、一小时 token、删除或削弱测试为 high finding
-- 可选 GPT reviewer/judge 与 Claude 并列，避免单一厂商自证
+- 隔离评审机制：spec 由从未见过对话的 reviewer 评审并按哈希冻结
+- 并行 builder 各自分支测试先行开发，foreman 复核每个 PR
+- 仓库 ruleset 保证只有用户能合并，agent 以 GitHub App 身份提交
+- 可选接入第二模型供应商的 GPT reviewer 与 judge
 
 ## 适用场景
 
-- 在个人或团队 GitHub 仓库中并行推进多个测试先行的工作单元
-- 让隔离评审 agent 对 AI 生成的代码做二次检查后再合并
--  overnight 留守模式下让 judge 代答问题、次日醒来合并 PR
+- 在 GitHub 仓库中用多 agent 流程从想法走到已评审的 PR
+- 让多个 builder 并行完成拆分后的工作单元
+- 要求 AI 产出的代码必须经隔离评审且由人工合并
 
 ## 场景标签
 
-`编码 Agent` `代码审查` `多智能体` · 领域:Agent 开发
+`多智能体` `编码 Agent` `代码审查` · 领域:Agent 开发
 
 ## 证据(README 行号)
 
+> L7:  The Super Elephant-Goldfish Model · one Claude Code plugin, from an idea to merged pull requests
 > L11:  A Claude Code plugin
 > L16: SuperEGM turns Claude Code into a small, disciplined software team that works in your GitHub repository. You descri
 
@@ -54,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-20 · 置信度 high · 依据 README sha `9d8d633a08da` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-28 · 置信度 high · 依据 README sha `9cb304b7ad9d` · [字段定义](../../DATASET.md)*

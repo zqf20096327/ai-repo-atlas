@@ -2,9 +2,9 @@
 
 ⭐ 21 · Rust · Apache-2.0 · 推送 2026-12-27 · [GitHub](https://github.com/lunaroute/lunatic-local) · 组织维护
 
-**在本地硬件上为 AI agent 运行模型的推理服务器**
+**在本地硬件上运行 agent 所需模型的推理服务器**
 
-单二进制的本地推理服务器：在用户自己的硬件上运行 agent 所依赖的模型，通过 OpenAI Responses 与 Anthropic Messages API 暴露生成与工具调用端点，另提供 /v1/decisions 结构化决策端点。支持前缀缓存、推测解码（MTP/DFlash/BurstEdit）、GGUF 与部分原生长度权重读取，提供 probe/catalog 命令按硬件估算内存与浏览量化预设。覆盖文本生成、视觉、翻译、语音转写、说话人分离与 TTS。服务器只负责推理，不执行命令。
+lunatic-local 以单一二进制在本地硬件上运行 agent 背后的模型，提供 OpenAI Responses 与 Anthropic Messages 兼容端点，支持工具调用流式传输、前缀缓存复用，以及同一模型权重上的生成与结构化决策两种推理模式。覆盖文本生成、视觉、翻译、语音转写、说话人分离与 TTS 任务，通过 catalog 与 probe 命令按硬件浏览和估算模型预设。引擎读取 GGUF 与部分原生 checkpoint，支持 Metal/CUDA/Vulkan 内核与推测解码。
 
 ## 筛选速览
 
@@ -20,26 +20,26 @@
 
 ## 能力要点
 
-- OpenAI Responses 与 Anthropic Messages API 端点，流式工具调用
-- 生成与决策共享同一模型权重与 GPU 前缀缓存
-- 原生 Metal/CUDA/Vulkan 后端与推测解码（MTP/DFlash-2）
-- probe/catalog 命令按硬件估算内存与列出量化预设，不下载权重
+- 提供 /v1/responses、/v1/messages、/v1/chat/completions 与 /v1/decisions 端点
+- 同一服务器上生成与决策共享模型权重和 GPU 前缀缓存
+- catalog 与 probe 命令按硬件浏览模型/量化预设并估算内存占用
+- 支持 Metal、CUDA、Vulkan 内核及 DFlash-2、MTP 等推测解码
 
 ## 适用场景
 
-- 让 Claude Code、Codex 等本地 agent 使用自己硬件上的模型
-- 在同一服务上用小模型做测试失败路由、修复评分等结构化决策
-- 本地运行语音转写、说话人分离与 TTS 流水线
+- 为 Claude Code、Codex 等本地 agent 提供自托管模型后端
+- 在本地 GPU 上跑代码生成、视觉与决策任务
+- 用语音转写、说话人分离与 TTS 构建语音 agent
 
 ## 场景标签
 
-`推理引擎` `语音合成` `语音识别` · 领域:内容生成
+`推理引擎` `语音识别` `语音合成` · 领域:内容生成
 
 ## 证据(README 行号)
 
 > L17: `lunatic-local` runs the model behind your agent on your own hardware. Connect **Claude Code**, **Codex**, **Pi**, 
-> L22: - **Find a model that fits.** `lunatic-local probe` estimates memory use for your hardware. Native Metal, CUDA, and
-> L98: |Generation|Code, explanations, or tool calls on supported models|`/v1/responses` · `/v1/messages` · `/v1/chat/comp
+> L19: - **Use your agent's tools.** Stream tool calls and send results back through the OpenAI Responses or Anthropic Mes
+> L99: |Generation|Code, explanations, or tool calls on supported models|`/v1/responses` · `/v1/messages` · `/v1/chat/comp
 
 ## 星数曲线
 
@@ -55,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-27 · 置信度 high · 依据 README sha `6b947400f833` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-28 · 置信度 high · 依据 README sha `23552c70a18f` · [字段定义](../../DATASET.md)*

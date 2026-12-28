@@ -1,10 +1,10 @@
 # hotic/acpira
 
-⭐ 33 · Rust · MIT · 推送 2026-12-27 · [GitHub](https://github.com/hotic/acpira) · [官网](acpira.com) · 个人维护
+⭐ 33 · Rust · MIT · 推送 2026-12-27 · [GitHub](https://github.com/hotic/acpira) · [官网](acpira.com) · 个人维护 · 中文 README
 
-**编码 agent 的原生工作台：运行多个 agent CLI 与内置 agent**
+**基于 ACP 的原生编码代理工作台：统一运行多个 agent CLI**
 
-以 Rust 编写、基于 ACP 协议的编码 agent 工作台：可运行 Claude Code、Codex 等官方 agent CLI（保留其各自 harness），并提供自带 agent 接任意 OpenAI 或 Anthropic 兼容端点。同一引擎驱动桌面应用、VS Code/Cursor/IntelliJ IDEA 插件及 iPhone/Android 配对手机端。支持跨 agent @ 调用、热插拔插件（agent 可自拟插件并需逐版本确认）、SSH 远程文件夹与扫码配对。桌面应用提供 macOS/Windows/Linux 安装包。
+以 Rust 为核心、基于 Agent Client Protocol 构建的编码代理工作台。桌面应用、VS Code/Cursor 扩展、IntelliJ IDEA 插件共享同一引擎与会话数据；通过 ACP 驱动 Claude Code、Codex、Kimi Code 等官方 agent CLI，内置 agent 可接任何 OpenAI 或 Anthropic 兼容端点。支持 @name 跨 agent 委派、热插拔插件（可由 agent 自行起草、逐版确认、可回滚）、SSH 远程文件夹与手机配对遥控。桌面提供 macOS/Windows/Linux 安装包，Linux 为预览版。
 
 ## 筛选速览
 
@@ -20,17 +20,17 @@
 
 ## 能力要点
 
-- 通过 ACP 运行 13+ 种编码 agent CLI，保留各家 harness 与上下文管理
-- 内置 agent 可接任意 OpenAI/Anthropic 兼容模型端点
-- 热插拔自扩展插件：agent 起草、用户逐版本确认、可回滚、有安全模式
-- 扫码配对手机驱动桌面会话，无需账号，端到端加密
+- 通过 ACP 驱动 Claude Code、Codex、Kimi Code 等 13 种 agent CLI，CLI 由厂商自带 harness 运行
+- 内置 agent 接任何 OpenAI 或 Anthropic 兼容端点，覆盖读文件、编辑、运行命令、联网搜索与规划
+- 插件为文件夹形式，热插拔、逐版本确认、可回滚，agent 可自行起草插件
+- SSH 远程主机文件夹与扫码配对的 iPhone/Android 遥控，无需账号
 
 ## 适用场景
 
-- 在统一界面管理多个编码 agent 的会话与审批
-- 用手机远程批准 agent 的计划与命令执行
-- 在 SSH 主机上打开文件夹并调用该主机上安装的 agent
-- 用插件为 agent 添加工具、MCP 服务器或专用 agent
+- 在一个界面里同时管理 Claude Code、Codex 等多个编码 agent 的会话
+- 只有模型 API 时用内置 agent 完成日常读写代码与跑测试
+- 通过手机扫码远程审批和操控电脑上运行的 agent 任务
+- 用插件机制为团队添加自定义工具、MCP 服务器或专属 agent
 
 ## 场景标签
 
@@ -56,4 +56,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-27 · 置信度 mid · 依据 README sha `9e8371b128fa` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-28 · 置信度 mid · 依据 README sha `f5b7a03d4c34` · [字段定义](../../DATASET.md)*

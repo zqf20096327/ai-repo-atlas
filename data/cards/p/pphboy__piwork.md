@@ -2,9 +2,9 @@
 
 ⭐ 59 · Go · Apache-2.0 · 推送 2026-12-27 · [GitHub](https://github.com/pphboy/piwork) · [官网](https://pphboy.github.io/piwork/) · 个人维护 · 中文 README
 
-**面向开发者的可移植 AI 工作区：让 AI 构建并运行应用**
+**可移植的 AI 工作区：让 AI 构建、运行并演进应用**
 
-Piwork 将 AI 生成应用后的运行、集成、修改与分享整合到一个可移植的 AI 工作区。核心抽象是 Work，由 Harness（基于 Pi Agent SDK 的 agent 运行时，可经 Skills 和 Pi Packages 扩展）、Service（工作区内运行的应用）和 Workspace（会话、文件、数据与配置）组成。支持从想法出发让 AI 构建应用，或接入已有的开源 Web 应用；整个 Work 可导出为 .work 文件，在其他 Piwork 安装上导入并继续。提供 Windows/Linux 桌面启动器与 standalone Core/CLI（Linux amd64），当前为预览版本。
+Piwork 将应用构建、运行、修改与分享整合进一个可移植的 AI 工作区。其核心单元 Work 是自包含工作区，由三部分组成：Harness（基于 Pi Agent SDK 的 AI agent 运行时，可通过 Skills 与 Pi Packages 扩展）、Service（工作区内运行的应用）和 Workspace（对话、文件、数据、环境与配置）。用户可从想法出发让 AI 构建应用，也可接入已有开源 Web 应用，随时将整个 Work 导出为 .work 文件在另一台安装上继续。当前为 preview 阶段，提供 Windows/Linux 桌面启动器与 Linux amd64 的独立 Core 及原生 CLI。
 
 ## 筛选速览
 
@@ -20,26 +20,27 @@ Piwork 将 AI 生成应用后的运行、集成、修改与分享整合到一个
 
 ## 能力要点
 
-- Work 打包应用、环境、文件、数据与会话历史为 .work 可移植文件
-- Harness 基于 Pi Agent SDK，可通过 Skills 和 Pi Packages 扩展
-- 支持接入兼容的开源 Web 应用而非全部重建
-- 提供 Windows/Linux 桌面启动器与 Linux native CLI
+- Work = Harness + Service + Workspace，将应用、环境、文件、数据与对话打包在一起
+- 整个 Work 可导出为 .work 文件并在其他安装间迁移续用
+- AI agent 运行时基于 Pi Agent SDK，可通过 Skills 与 Pi Packages 扩展
+- 支持接入已有开源 Web 应用而非全部重建
 
 ## 适用场景
 
-- 描述想法让 AI 构建一个可运行的应用
-- 把含环境与数据的完整工作区迁移到另一台机器继续
-- 在 AI 辅助下持续给已有 Web 应用添加和修改功能
+- 用自然语言描述想法，让 AI 直接生成可运行的应用
+- 在 AI 协助下为已有 Web 应用添加功能或修改现有功能
+- 把含环境与数据的工作打包分享给他人继续使用
+- 在服务器部署 Core 并通过浏览器远程访问
 
 ## 场景标签
 
-`编码 Agent` · 领域:编码与开发
+`编码 Agent` `Agent 框架` · 领域:Agent 开发
 
 ## 证据(README 行号)
 
-> L16: **Piwork brings all of this into one portable AI workspace.**
-> L47: A **Work** is a self-contained AI workspace connecting three things:
+> L18: Start from an idea or bring an existing web application. Let AI build, operate, and modify applications inside a Wo
 > L49: - **Harness** — The AI agent runtime, built on Pi Agent SDK and extensible through Skills and Pi Packages.
+> L59: Download the Piwork desktop launcher for Windows or Linux from the official downloads page. Follow the Quick Start 
 
 ## 星数曲线
 
@@ -55,4 +56,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-16 · 置信度 mid · 依据 README sha `0478212411b7` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-28 · 置信度 mid · 依据 README sha `1fd6b3a68f9d` · [字段定义](../../DATASET.md)*

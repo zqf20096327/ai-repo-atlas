@@ -2,9 +2,9 @@
 
 ⭐ 32 · Go · Apache-2.0 · 推送 2026-12-27 · [GitHub](https://github.com/Link2theWorld/kyuu) · [官网](https://link2theworld.github.io/kyuu/) · 个人维护 · 中文 README
 
-**面向个人与小团队的自托管 CTEM 安全审计单二进制工具**
+**单 Go 二进制的自托管 CTEM 工具，审计含自托管 AI 暴露面**
 
-单 Go 二进制的自托管持续威胁暴露管理（CTEM）工具：通过只读 SSH 与只读 API 检查 Linux/Windows 服务器、VPS、Docker、Kubernetes、云账号与自托管 AI 服务（Ollama、Open WebUI、LiteLLM 等），按可达性排序 N-day 漏洞、审计孤儿 SSH 密钥、评分 6 条零信任法则、布置两层金丝雀诱饵、用隔离 AI tarpit 消耗自动扫描器，并封存 Ed25519 签名的 DFIR 证据包；写操作经独立身份执行且可回滚。面向无专职安全工程师的独立开发者、站长、homelab 与小团队。
+单静态 Go 二进制（内嵌 SQLite，默认只读）实现的持续威胁暴露管理工具，读取 Linux/Windows 服务器、Docker、K8s、云账户及自托管 AI 服务（Ollama、Open WebUI、LiteLLM、vLLM、MCP Inspector），按可达性排序 N-day 漏洞，审计 SSH 密钥与离管账户，评分 Zero Trust，并针对自动化扫描器与 agentic 攻击框架提供金丝雀陷阱、AI tarpit、可回滚阻断与 DFIR 证据包。面向无专职安全工程师的独立开发者与小型团队。非 SIEM/SOAR，无 hack-back。
 
 ## 筛选速览
 
@@ -13,24 +13,23 @@
 | AI 角色 | `ai-enhanced` | 去掉 AI 部分产品仍成立 |
 | 许可风险 | `permissive` | Apache-2.0 |
 | 部署形态 | `desktop` | 安装包/桌面程序 |
-| 模型依赖 | local-ok | 支持本地模型 |
+| 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |
 | 安装摩擦 | `low` | 无编译、无系统依赖或容器化 |
 | 成熟度 | — | 结构信号不足 |
 
 ## 能力要点
 
-- 只读 SSH/API 无代理审计 Linux、Windows、Docker、K8s 与自托管 AI 栈
-- 可达性排序的 N-day 漏洞（OSV + CISA KEV + EPSS）
-- 金丝雀诱饵、AI tarpit 与经批准的默认可回滚阻断
-- Ed25519 + Merkle + STIX 2.1 证据封存与多 agent DFIR
+- 只读 SSH/API 审计 + 可达性排序的 N-day 漏洞（OSV/CISA KEV/EPSS）
+- 审计暴露的 Ollama/Open WebUI/LiteLLM/vLLM/MCP Inspector 实例与认证配置
+- 两级金丝雀陷阱与隔离 DMZ AI tarpit（硬性每日 LLM token 上限）
+- Ed25519+Merkle+STIX 2.1 DFIR 证据包，阻断操作可回滚
 
 ## 适用场景
 
-- 没有专职安全工程师的小团队定期审计服务器暴露面
-- 自托管 Ollama/Open WebUI 服务检查端口暴露与认证配置
-- 用蜜罐与 tarpit 记录并消耗自动化扫描行为
-- 入侵后封存可验证的主机与容器取证证据
+- 定期审计自托管服务器与 AI 服务暴露面并获取修复命令
+- 防护自动化扫描器和 agentic 渗透框架对公网主机的探测
+- 在没有 SIEM 集群的前提下做小团队持续暴露管理
 
 ## 场景标签
 
@@ -38,9 +37,9 @@
 
 ## 证据(README 行号)
 
-> L18: **Read-only checks that put the problems attackers can reach first, with the commands that fix them.** Built for so
+> L5: **Find, rank, and close the exposures attackers can actually reach on Linux and Windows servers, VPS, Docker, Kubern
 > L20: KYUU inspects Linux and Windows servers, VPS instances, Docker hosts, Coolify/Dokploy/Portainer stacks, 1Panel and 
-> L115: |**Machine-speed recon & AI stack probing**|Ranks genuinely internet-reachable N-days (OSV + CISA KEV + EPSS) and 
+> L130: KYUU is built on an analysis of public security incidents since 2024 and of attacks against self-hosted AI infrast
 
 ## 星数曲线
 
@@ -56,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-27 · 置信度 high · 依据 README sha `71dde90ae2e0` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-28 · 置信度 high · 依据 README sha `6c1e13d5a645` · [字段定义](../../DATASET.md)*

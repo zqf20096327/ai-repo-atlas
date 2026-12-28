@@ -2,9 +2,9 @@
 
 ⭐ 34 · Rust · GPL-3.0 · 推送 2026-12-27 · [GitHub](https://github.com/fruyorsan/Kiro) · [官网](https://fruyorsan.github.io/Kiro/) · 个人维护
 
-**Windows/Linux 任务栏替换：灵动岛+Dock，内嵌七个 AI 助手**
+**替换 Windows/Linux 任务栏的灵动岛式桌面定制工具，内嵌 AI 问答**
 
-Kiro 以灵动岛凹口和 Dock 替换 Windows 10/11 任务栏，支持 Linux。凹口内集成音乐、系统控制、日历、笔记与文件货架；提供四种表面样式与 23 个季节主题；七个 AI 提供商（Claude、ChatGPT、Gemini、OpenRouter、Groq、DeepSeek、Mistral）在凹口内回答并支持截图附件；游戏全屏时自动进入性能模式并让出系统资源。另有二维码手机传文件、图片转 PDF、番茄钟等功能。核心按 GPLv3 开源，高级主题与宠物为一次性付费内容。
+以弹簧动画灵动岛和 Dock 替换 Windows 10/11 任务栏，同时支持 Linux。功能覆盖音乐与同步歌词、控制中心、日历（支持 Google/Outlook/ICS 等订阅）、便签、番茄钟与呼吸练习、桌面小组件、二维码手机传文件（本地 Wi-Fi 免费，Lifetime 含 AES-256 加密云房间）、图片转 PDF/JPG/PNG/WebP/ICO。内嵌七个 AI 助手（Claude、ChatGPT、Gemini、OpenRouter、Groq、DeepSeek、Mistral）在灵动岛内回答，支持截图附加与中断输出；全屏游戏时自动进入性能模式并隐藏自身。核心 GPLv3 免费，高级主题与宠物为一次性付费。
 
 ## 筛选速览
 
@@ -20,17 +20,17 @@ Kiro 以灵动岛凹口和 Dock 替换 Windows 10/11 任务栏，支持 Linux。
 
 ## 能力要点
 
-- 七家 AI 提供商在凹口内直接回答，支持截图与中断输出
-- 全屏游戏时自动停止自身工作并让出直投屏幕翻转（性能模式）
-- 四种表面样式与 23 个季节主题，基于组合式 span 实现轻量粒子效果
-- 二维码扫描实现本机 Wi-Fi 免云传输与可选加密云同步
+- 灵动岛 + Dock 替换系统任务栏，四种表面样式与 23 个季节主题
+- 七个 AI 助手在灵动岛内回答，支持区域截图与最多四张截图附加
+- 全屏游戏自动性能模式：停止预览捕获、降低轮询、OS 级隐藏窗口
+- Kiro Drop 扫码本地 Wi-Fi 传文件与剪贴板文本，无需云服务
 
 ## 适用场景
 
-- 替换 Windows 任务栏获得可定制 Dock 与灵动岛体验
-- 不打开浏览器标签页即可调用多家 AI 助手
-- 全屏游戏时自动释放系统资源提升帧率
-- 通过二维码在手机与电脑之间传输文件与剪贴板文本
+- 替换 Windows 10/11 的任务栏，自定义灵动岛与 Dock 外观
+- 不打开浏览器标签页即可向 AI 助手提问并附带截图
+- 通过二维码在手机与 PC 间本地传输文件和文本
+- 玩游戏时让桌面组件自动隐藏并释放系统资源
 
 ## 场景标签
 
@@ -39,8 +39,8 @@ Kiro 以灵动岛凹口和 Dock 替换 Windows 10/11 任务栏，支持 Linux。
 ## 证据(README 行号)
 
 > L5: ### A taskbar replacement and desktop customization for Windows and Linux.
+> L9: snow, ivy, autumn leaves or blossom on every edge; seven AI providers inside the
 > L54: - **AI without a browser tab.** Seven assistants answer inside the notch —
-> L57: - **Frames when they matter.** Kiro stops its own work, hides its windows and
 
 ## 星数曲线
 
@@ -56,4 +56,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-26 · 置信度 high · 依据 README sha `f8996f037bb5` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-28 · 置信度 high · 依据 README sha `169adbc441af` · [字段定义](../../DATASET.md)*

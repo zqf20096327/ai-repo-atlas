@@ -2,15 +2,15 @@
 
 ⭐ 47 · C · BSD-3-Clause · 推送 2026-12-27 · [GitHub](https://github.com/alkavan/vecmat) · 个人维护
 
-**面向 2D/3D 图形、物理与机器学习场景的 C 语言数学与线性代数库**
+**面向 2D/3D 图形、物理与机器学习的 C 语言数学与线性代数库**
 
-以 C11 编写的单头文件数学库：提供向量/矩阵/四元数等值类型 API、OpenGL/Vulkan/D3D 裁剪空间预设、稠密代数与 GEMM、稀疏求解器（GMRES/AMG/CSC）、softmax/SiLU/RMSNorm、FFT 与积分器，并包含连续介质应变、状态方程、SPH、辐射输运等物理计算模块。核心机制是运行时 SIMD 分发（scalar→AVX→AVX-512/NEON→SVE 分层）与可注册的自定义后端/设备 API。自述当前尚非 GLM+OpenBLAS+PETSc 栈的完整替代，也不是物理/图形引擎。通过 CMake FetchContent 或 find_package 引入。
+纯 C11 实现的单头文件数学库，覆盖向量/矩阵/四元数、裁剪空间变换、GEMM、稀疏与稠密求解器（GMRES、AMG、LU/QR/SVD）、FFT、softmax/SiLU/RMSNorm 等，并附带连续介质力学、SPH、辐射输运等高级物理模块。核心机制是运行时 SIMD 分发：按注册后端→SVE2→SVE→NEON→AVX-512F→AVX2→AVX→scalar 的顺序选择内核，并提供 CPU/GPU/NPU 设备抽象层。x86 下限为 AVX，不支持 SSE。通过 CMake FetchContent 或 find_package 引入，BSD 3-Clause 许可。
 
 ## 筛选速览
 
 | 维度 | 判定 | 备注 |
 |---|---|---|
-| AI 角色 | `ai-enhanced` | 去掉 AI 部分产品仍成立 |
+| AI 角色 | `ai-native` | 本体是模型或模型工具 |
 | 许可风险 | `permissive` | BSD-3-Clause |
 | 部署形态 | `library` | 以包/库形式分发 |
 | 模型依赖 | — | README 未给出锁定关系 |
@@ -20,26 +20,26 @@
 
 ## 能力要点
 
-- 运行时 SIMD 分发，按 CPU 特性自动选择 scalar/AVX/AVX2/AVX-512/NEON/SVE 内核
-- 单头文件引入，默认按值传参的 vector2/3/4、matrix2/3/4、quaternion API
-- 数值扩展层含 GEMM、LU/QR/SVD/Cholesky、GMRES/AMG 稀疏求解、FFT 与随机采样
-- 高级物理模块：连续介质应变、Mie-Grüneisen 等状态方程、SPH、辐射离散纵标扫描
+- 运行时 SIMD 分发，应用无需传递 ISA 编译标志
+- 单头文件引入，统一导出 fp32/fp64 双精度（name32/name64 符号）
+- 覆盖 OpenGL/Vulkan/D3D 三种裁剪空间预设
+- 含 GMRES、AMG、SPH、Mie-Grüneisen 状态方程等数值与物理模块
 
 ## 适用场景
 
-- 在 C/C++ 图形程序中做 2D/3D 变换与裁剪空间矩阵计算
-- 为物理模拟（流体、SPH、结构力学）提供数值内核
-- 机器学习推理路径中的 GEMM、softmax、RMSNorm 等算子计算
+- 2D/3D 图形程序中的向量矩阵运算与裁剪空间变换
+- 物理仿真（SPH 流体、连续介质应力、辐射输运）的数值内核
+- 机器学习侧的 GEMM、softmax、RMSNorm 等算子计算
 
 ## 场景标签
 
- · 领域:开发者工具/数学计算库
+ · 领域:数学/数值计算
 
 ## 证据(README 行号)
 
 > L2: A simple math and linear algebra library in C for 2D/3D graphics,
-> L60: - Stay **portable C11**, easy to pull in with CMake (`FetchContent` or `find_package`).
-> L64: - At the current state — not a complete replacement for GLM+OpenBLAS+PETSc stack.
+> L10: * Dense algebra and GEMM
+> L11: * Softmax, SiLU, and RMSNorm
 
 ## 星数曲线
 
@@ -55,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-26 · 置信度 mid · 依据 README sha `a6a1c94be36a` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-28 · 置信度 low · 依据 README sha `b20f58c16f71` · [字段定义](../../DATASET.md)*

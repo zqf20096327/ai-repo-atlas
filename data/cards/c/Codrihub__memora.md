@@ -2,9 +2,9 @@
 
 ⭐ 45 · TypeScript · AGPL-3.0 · 推送 2026-12-27 · [GitHub](https://github.com/Codrihub/memora) · [官网](https://memora.codrihub.tech) · 组织维护
 
-**AI agent 的自托管长期记忆库：markdown + MCP 读写**
+**自托管的 AI agent 长期记忆库，经 MCP 读写 markdown 笔记**
 
-自托管的 AI agent 记忆库：笔记以纯 markdown 文件存放在 git 支持的文件夹中，agent 通过 MCP 协议的 89 个工具读写，用户通过 Web UI 浏览、编辑和治理。单个 Rust 二进制在同一端口提供 HTTP API、MCP 端点、Web UI 和实时更新，状态存于内嵌 SQLite。内置笔记 agent Mnemo 可用用户自备的 API key 检索和整理笔记；支持每 agent 的 API key/OAuth、权限范围与隐私规则。通过 npm、Docker、原生安装脚本或源码部署。
+面向自建服务器用户的 AI agent 记忆库：笔记为 git 版本化的纯 markdown 文件，agent 通过 MCP 的 89 个工具读写，单个 Rust 二进制同端口提供 HTTP API、MCP、Web UI 与 WebSocket，状态存于内嵌 SQLite。关键机制包括逐行审批（agent 改动需人工确认）、按 agent 的 key/scope/隐私规则、外部改动清单与备份恢复。内置 Mnemo 笔记 agent 需自备 OpenAI/Anthropic 或兼容 API key，无 web、shell 与永久删除权限。提供 npm、Docker、原生安装脚本与源码编译四种安装方式。
 
 ## 筛选速览
 
@@ -20,26 +20,26 @@
 
 ## 能力要点
 
-- 89 个 MCP 工具覆盖笔记、搜索、图遍历、历史与导入导出
-- 笔记为带 frontmatter 与 wikilinks 的纯 markdown，git 版本历史可 diff 与恢复
-- 内置 notes agent Mnemo，支持子 agent 并行、图表预览与多语言
-- 每 agent 独立 API key/OAuth，带 scope、工具开关与隐私规则
+- 通过 MCP 提供 89 个工具，按需加载工具以节省 token
+- 逐行审批机制：agent 每次修改需用户确认具体改动
+- 纯 markdown + git 历史笔记存储，支持 wikilinks、Kanban、graph 视图
+- per-agent 密钥、scope 与隐私规则；44 类事件的签名 Webhooks
 
 ## 适用场景
 
-- 给 Claude Code 等 MCP 客户端接入持久长期记忆
-- 在浏览器中浏览和治理 agent 产出的知识库
-- 团队用 markdown + Kanban 管理与 agent 协作的知识
+- 给自托管的 AI agent 配一套可审计的长期记忆
+- 用 Mnemo 定时整理、打标签、链接个人笔记
+- 让 Claude/ChatGPT 等 MCP 客户端经 OAuth 读写自有知识库
+- 团队内按 agent 分配读写权限与隐私范围
 
 ## 场景标签
 
-`Agent 记忆` `知识库管理` `知识图谱` · 领域:Agent 开发
+`Agent 记忆` `知识库管理` · 领域:Agent 开发
 
 ## 证据(README 行号)
 
 > L21: Memora is a self-hosted memory vault for AI agents. Notes are plain markdown
-> L22: files in a git-backed folder. Agents read and write them over the Model Context
-> L68: - **Mnemo, a built-in notes agent.** Chat with your notes in the browser or the
+> L72: - **MCP for agents.** 89 tools for notes, folders, search, tags, graph traversal,
 
 ## 星数曲线
 
@@ -55,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-25 · 置信度 high · 依据 README sha `401cd140ad77` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-28 · 置信度 high · 依据 README sha `174591fa028c` · [字段定义](../../DATASET.md)*

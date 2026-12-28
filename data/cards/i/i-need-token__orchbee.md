@@ -1,10 +1,10 @@
 # i-need-token/orchbee
 
-⭐ 65 · Rust · MIT · 推送 2026-12-27 · [GitHub](https://github.com/i-need-token/orchbee) · [官网](https://orchbee.com) · 个人维护 · 中文 README
+⭐ 65 · Rust · MIT · 推送 2026-12-27 · [GitHub](https://github.com/i-need-token/orchbee) · [官网](https://orchbee.com) · 组织维护 · 中文 README
 
-**在单一空间编排多个 AI 编码 agent 的终端多路复用器**
+**一个空间同时运行并编排 30+ AI 编码 Agent 的终端复用器**
 
-基于 Ghostty 内核的终端多路复用器与桌面应用：让 Claude Code、Codex、Antigravity CLI 等 30 多个 agent CLI 在各自终端中按原样运行，并在后台持久化 Session，可从终端、桌面应用与命令行多端接入同一 Session。核心机制是复用与编排：识别各 agent 状态（如等待输入以黄色标记）、支持一个 agent 通过命令行启动另一个 agent 并读取其输出、按 Git worktree 隔离各任务分支。提供 Git 分支图、变更审阅、服务器端口管理与 SSH 远程机器接入。不替代已有 agent，沿用用户自己的账号与设置。
+基于 Ghostty 核心的终端复用器与桌面应用：每个 Agent CLI 在独立终端中原样运行，Session 在后台持久化，可从终端、桌面应用与命令行多端同时接入同一会话。识别 30+ 种 Agent CLI 并在侧栏展示各自状态，Agent 可通过 orchbee 命令行互相启动、传递任务并读取答复；配套 Git worktree 隔离、变更审阅、端口服务管理、分支图与 SSH 远程机器接入。支持 Windows/macOS/Linux 安装包、安装脚本与 npm 方式，无遥测。
 
 ## 筛选速览
 
@@ -16,25 +16,25 @@
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |
 | 安装摩擦 | `low` | 无编译、无系统依赖或容器化 |
-| 成熟度 | — | 结构信号不足 |
+| 成熟度 | `idea` | |
 
 ## 能力要点
 
-- 识别 30+ 个 agent CLI 并汇总展示各自状态
-- Session 后台持久化，可从终端/桌面/CLI 多端实时接入
-- agent 可通过 orchbee CLI 启动并编排其他 agent
-- Git worktree 隔离、分支图与变更逐文件审阅
+- 持久化 Session 后台运行，终端/桌面/CLI 多端实时接入
+- 识别 30+ 种 Agent CLI，状态侧栏一目了然
+- Agent 可通过 orchbee CLI 互相启动并读写答复
+- Git worktree 隔离、变更逐文件审阅、SSH 远程机器接入
 
 ## 适用场景
 
-- 同时运行多个编码 agent 并在统一界面监督它们的状态
-- 让一个 agent 分派子任务给多个子 agent 并随时介入
-- 为不同任务开独立 worktree 分支，合并前逐文件审阅变更
-- 通过 SSH 把多台机器上的 agent 汇总到同一列表
+- 在同一界面同时管理多个编码 Agent 会话
+- 让一个 Agent 分派子任务给其他 Agent 并汇总结果
+- 关闭窗口后从另一台终端或机器继续后台运行的 Agent
+- 按项目用 worktree 隔离各 Agent 的文件改动并审阅提交
 
 ## 场景标签
 
-`多智能体` `编码 Agent` · 领域:Agent 开发
+`编码 Agent` `多智能体` · 领域:Agent 开发
 
 ## 证据(README 行号)
 
@@ -56,4 +56,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-26 · 置信度 high · 依据 README sha `90423fead232` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-28 · 置信度 high · 依据 README sha `c45d927b69f9` · [字段定义](../../DATASET.md)*

@@ -2,9 +2,9 @@
 
 ⭐ 31 · Python · NOASSERTION · 推送 2026-12-27 · [GitHub](https://github.com/workflow-builder/rek) · 个人维护
 
-**本地运行的安全研究控制台：给目标与范围，agent 测绘并收集证据**
+**授权安全研究的本地 Agent 控制台：测绘、检测并收集证据**
 
-REK 是面向授权安全测试的本地控制台，运行在本机 127.0.0.1，浏览器打开 Mission Control。用户提供目标与 scope，多个 agent 测绘攻击面、执行检查并收集证据，产出资源图、待复核 findings、时间线、流量记录与报告；另保留原 REK 终端扫描器与 playbook（子域名发现、存活检测、Nuclei 检查等），可选接入 Chaos/GitHub/GitLab API key。要求 Python 3.10+，仓库内置故意脆弱的练习靶场用于本地评估。
+运行在 127.0.0.1 的本地安全研究控制台：用户提供目标与授权范围，内置 agent 完成攻击面测绘、检查执行与证据收集，结果在浏览器界面分标签页展示（资源图、发现、流量、覆盖率、报告），由人工复核。附带终端扫描器与 recon playbook（子域名枚举、存活探测、Nuclei 等），支持通过 MCP 接入 Ghidra、SAST/SCA 等外部 sidecar（默认关闭）。需 Python 3.10+，另含演练用靶场应用。
 
 ## 筛选速览
 
@@ -20,17 +20,16 @@ REK 是面向授权安全测试的本地控制台，运行在本机 127.0.0.1，
 
 ## 能力要点
 
-- agent 自动测绘攻击面、运行检查并收集证据供人工复核
-- Mission Control 提供 Overview/资源图/Findings/Traffic/Report 等视图
-- 内置故意脆弱练习靶场（labs/rek_lab.py）供安全试跑
-- 终端模式提供子域名发现、扫描菜单与三类 recon playbook
+- Agent 按授权范围自动测绘攻击面、执行检查并收集证据
+- 浏览器控制台提供资源图、发现复核队列、流量与覆盖率视图
+- 终端模式提供子域名枚举、存活探测与三种 recon playbook
+- 支持 MCP 协议接入外部安全工具（默认关闭，带参数级范围检查）
 
 ## 适用场景
 
-- 对已授权的漏洞赏金项目执行侦察与证据收集
-- 在本地靶场演练 agent 驱动的安全研究流程
-- 一键跑子域名→存活→端口→Nuclei 的 recon playbook
-- 用 defend 命令复核已有问题的待审队列
+- 对已授权的目标做侦察与攻击面测绘并复核证据
+- 用 playbook 一键完成从子域名到报告的完整 recon 流程
+- 用自带靶场本地评估 agent 的发现能力
 
 ## 场景标签
 
@@ -39,8 +38,7 @@ REK 是面向授权安全测试的本地控制台，运行在本机 127.0.0.1，
 ## 证据(README 行号)
 
 > L3: REK is a local console for authorized security research. You give it a target and scope, and its agents map the surf
-> L52: |Findings|Possible issues and their evidence, waiting for your review|
-> L173: |`rek_agent/`|Research console, agents and engine|
+> L23: 3. Change the run settings or model if you want to, then start.
 
 ## 星数曲线
 
@@ -56,4 +54,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-26 · 置信度 high · 依据 README sha `da420e8e0de5` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-28 · 置信度 mid · 依据 README sha `9a498e37ff6a` · [字段定义](../../DATASET.md)*

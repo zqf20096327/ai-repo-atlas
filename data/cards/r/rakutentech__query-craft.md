@@ -2,9 +2,9 @@
 
 ⭐ 23 · TypeScript · MIT · 推送 2026-12-27 · [GitHub](https://github.com/rakutentech/query-craft) · 组织维护
 
-**自然语言查询数据库的 SQL 生成 Web 工具**
+**自然语言转 SQL 的查询工具：懂 schema、能执行并展示结果**
 
-QueryCraft 是一个 Web 应用：用户连接自己的数据库（默认 SQLite，可选 MySQL），以自然语言输入问题，应用生成 SQL 并执行、展示查询结果，附带查询历史管理。基于 Next.js 构建，通过 npm 安装依赖后以开发服务器运行；可选接入 GitHub Enterprise 做 OAuth 登录，未登录场景可直接使用。README 未说明所用 LLM 的配置方式，仅预留 .env 环境变量配置。
+基于 Next.js 的 Web 应用：用户连接数据库后，用自然语言提问，应用生成 SQL 并执行、展示查询结果。默认使用 SQLite，可选配置 MySQL 连接；查询历史与连接管理由应用内置保存。支持可选的 GitHub Enterprise OAuth 登录，未认证时有相应的访问处理界面。安装需 Node.js 22.x 以上，通过 clone 仓库、npm install、配置 .env 环境变量后以开发或生产模式运行于 localhost:3000。
 
 ## 筛选速览
 
@@ -20,26 +20,27 @@ QueryCraft 是一个 Web 应用：用户连接自己的数据库（默认 SQLite
 
 ## 能力要点
 
-- 自然语言输入生成 SQL 并执行展示结果
-- 支持 SQLite（默认）与 MySQL 连接
+- 自然语言转 SQL，并直接执行查询、展示结果
+- 默认 SQLite 零配置，支持 MySQL 连接（提供 schema 初始化脚本）
 - 可选 GitHub Enterprise OAuth 认证
-- 查询历史与管理功能
+- 查询历史与多个数据库连接的管理功能
 
 ## 适用场景
 
-- 不熟 SQL 的团队成员直接用中文/英文提问查数据库
-- 给内部数据库加一层带登录的自然语言查询入口
-- 管理并复用历史查询记录
+- 不写 SQL 直接用中文/英文提问查询数据库
+- 为团队内部数据查询工具配置企业登录
+- 在本地同时管理多个数据库连接的即席查询
 
 ## 场景标签
 
-`数据分析` · 领域:效率与自动化
+`数据分析` `代码生成` · 领域:效率与自动化
 
 ## 证据(README 行号)
 
-> L3: A powerful database query tool that supports natural language to SQL conversion.
 > L7: - Natural language to SQL conversion
 > L83:  - Type your question in natural language
+> L84:  - View the generated SQL
+> L85:  - Execute the query and see results
 
 ## 星数曲线
 
@@ -55,4 +56,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-26 · 置信度 high · 依据 README sha `fd531eef3530` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-28 · 置信度 high · 依据 README sha `d134ccb8130c` · [字段定义](../../DATASET.md)*

@@ -2,9 +2,9 @@
 
 ⭐ 27 · Rust · AGPL-3.0 · 推送 2026-12-27 · [GitHub](https://github.com/Squid-Proxy-Lovers/ccp) · [官网](https://ccp.dev) · 组织维护
 
-**为协作 AI agent 提供持久共享上下文的 Rust 客户端-服务端协议**
+**为协作 coding agent 提供持久共享上下文的自托管工作区**
 
-CCP 是一个基于 Rust 的客户端-服务端协议，为运行协作 agent 的团队提供持久化共享上下文，用于研究、评审与任务交接。Rust 服务端将上下文存储在按作用域划分的 workspace 中，用户通过浏览器管理面板管理访问与权限，agent 经 CLI 或 Python MCP 桥接读写内容。客户端以 mTLS 认证，workspace 内以 shelf/book/entry 层级组织内容并保留修订历史；owner/admin/instance admin 三级角色控制归档、删除与授权。提供 macOS/Linux/Windows 安装脚本与 Docker 镜像，采用 AGPL-3.0-or-later 许可。
+CCP 是一个用 Rust 编写的自托管服务端与客户端套件：服务器把研究笔记、评审、交接等上下文按 workspace 作用域存储，管理员通过浏览器面板管理访问、审批客户端注册与发布 guidance，agent 通过 CLI 或 Python MCP 桥（ccp-workspace-mcp）读写内容。支持 mTLS 客户端认证、CA 指纹校验、分层的 Owner/Admin/Instance-admin 角色与条目历史/归档恢复。可通过安装脚本、Windows PowerShell 脚本、Docker 或源码构建部署。
 
 ## 筛选速览
 
@@ -20,27 +20,26 @@ CCP 是一个基于 Rust 的客户端-服务端协议，为运行协作 agent �
 
 ## 能力要点
 
-- Rust 服务端提供按 workspace 作用域的持久共享上下文存储
-- 通过 CLI 或 Python MCP 桥接供 agent 读写，支持注册到 Claude、Cursor、Codex
-- mTLS 客户端认证与显式授权控制访问，支持 CA 指纹校验
-- owner/admin/instance admin 分级管理与浏览器管理面板
+- Rust 服务器按 workspace 作用域持久存储 agent 共享上下文
+- Python MCP 桥注册到 Claude、Cursor、Codex 宿主
+- mTLS 客户端注册与 CA SHA-256 指纹校验机制
+- Shelf/Book/Entry 三层内容模型，支持修订历史与归档恢复
 
 ## 适用场景
 
-- 多个协作 agent 之间共享研究、评审与交接上下文
-- 团队为 agent 客户端分发 enrollment 链接并管理各 workspace 访问权限
-- 通过 MCP 桥接把 workspace 接入已有 agent 宿主环境
+- 让团队多个 coding agent 共享研究结论与评审记录
+- 在 agent 之间做任务交接并保留上下文历史
+- 自托管管理 agent 客户端的访问授权与操作指引发布
 
 ## 场景标签
 
-`Agent 记忆` `多智能体` · 领域:Agent 开发
+`编码 Agent` `Agent 记忆` · 领域:Agent 开发
 
 ## 证据(README 行号)
 
 > L14: CCP (Cephalopod Coordination Protocol) gives teams running collaborating agents
-> L15: persistent, shared context for research, reviews and handoffs. A Rust server
 > L17: and agents read and write through the CLI or Python MCP bridge.
-> L90: Agents use the workspace bridge, `ccp-workspace-mcp`. The `--workspace-mcp`
+> L93: Agents use the workspace bridge, `ccp-workspace-mcp`. The `--workspace-mcp`
 
 ## 星数曲线
 
@@ -56,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-23 · 置信度 high · 依据 README sha `8be40d5e7a2d` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-28 · 置信度 high · 依据 README sha `d2f1527d73ed` · [字段定义](../../DATASET.md)*

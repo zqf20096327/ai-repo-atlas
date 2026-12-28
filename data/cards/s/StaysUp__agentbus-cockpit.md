@@ -2,9 +2,9 @@
 
 ⭐ 40 · TypeScript · NOASSERTION · 推送 2026-12-27 · [GitHub](https://github.com/StaysUp/agentbus-cockpit) · [官网](https://agentbus.art) · 组织维护
 
-**自托管浏览器驾驶舱：查看 Agent 会话、每轮模型调用与费用**
+**AgentBus 的自托管浏览器控制台：查看会话、模型调用与成本**
 
-面向 AgentBus 的参考 Web 界面：展示 agent 会话列表、每轮对话（turn）、每次模型调用及其费用，仅通过公开的 AgentBus API 读取数据，故界面所见的任何内容程序亦可读取。产品随 AgentBus 发行（agentbus up 即可访问），本仓库面向开发该驾驶舱本身，提供 Vite 开发服务器流程。功能包括 agent 配置（harness、模型、密钥）、多机管理、API 密钥权限行、模型密钥保管与轮次级调用详情查看。许可为免费使用但禁售为竞品，每次发布两年后转 Apache 2.0。
+面向 AgentBus 平台的参考控制台，通过公开 API 展示 agent 会话、每个回合、每次模型调用及其成本。AgentBus 发布版内置该控制台（agentbus up 即可使用），本仓库供开发者修改控制台本身，提供 Vite 开发服务器、构建与测试脚本。使用需运行同版本 AgentBus 并从数据目录复制 token 连接；也支持 ?recorded 打开录制样例。许可为免费使用，但不得作为竞争产品出售，发布两年后转为 Apache 2.0。
 
 ## 筛选速览
 
@@ -20,16 +20,16 @@
 
 ## 能力要点
 
-- 会话→轮次→模型调用三层视图，含每次调用的费用
-- 仅用公开 AgentBus API 读取，数据可被程序复用
-- 支持 Claude Code、Codex、Antigravity 等 harness 的 agent 配置
-- 多机管理与 API 密钥权限行（key scopes）展示
+- 展示 agent 会话、每个回合的模型调用与成本
+- 仅使用公开 AgentBus API，程序可读取相同数据
+- 支持多机管理与 API key 权限行配置
+- 发布版随 AgentBus 二进制打包分发
 
 ## 适用场景
 
-- 观察 agent 会话中每轮模型调用的结果、事件与费用
-- 在一个界面里向不同 agent 发消息并组织多轮对话
-- 集中管理各 agent 的模型密钥与访问范围
+- 查看 agent 会话中每次模型调用的明细与成本
+- 在同一对话里把消息发给不同的 agent 并查看回复
+- 管理多台机器上的 runner 审批与 API key 权限
 
 ## 场景标签
 
@@ -38,8 +38,8 @@
 ## 证据(README 行号)
 
 > L13: It shows your agents' sessions, every turn, every model call and its cost. It uses only the public
+> L16: **The cockpit ships inside AgentBus.** `agentbus up` serves it on its own address and opens it
 > L21: This repository is for working on the cockpit itself, with its dev server.
-> L67: - **An agent is a saved setup**: a harness (Claude Code, Codex or Antigravity), how it reaches a
 
 ## 星数曲线
 
@@ -55,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-27 · 置信度 high · 依据 README sha `537f143254f7` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-28 · 置信度 high · 依据 README sha `752e2c9a5e7c` · [字段定义](../../DATASET.md)*

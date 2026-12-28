@@ -2,9 +2,9 @@
 
 ⭐ 23 · Go · GPL-3.0 · 推送 2026-12-27 · [GitHub](https://github.com/dominicgisler/imap-spam-cleaner) · 个人维护
 
-**自托管邮件清理工具：用 AI 检测并整理 IMAP 收件箱垃圾邮件**
+**自托管 IMAP 邮箱垃圾邮件清理工具**
 
-读取配置的 IMAP 收件箱，将邮件内容交给用户指定的检测方（OpenAI、Ollama、Gemini、SpamAssassin、rspamd 等）评分，按垃圾邮件分值将邮件移动到垃圾邮件文件夹以保持收件箱整洁。以 Docker 镜像形式分发，通过 config.yml 配置收件箱与检测方，支持自托管部署。README 指引详细文档获取更多信息。
+读取已配置的 IMAP 收件箱邮件，使用所定义的提供方（OpenAI、Ollama、Gemini、TypeSafe、SpamAssassin 或 rspamd）检查邮件内容，按垃圾邮件评分将邮件移动到垃圾邮件文件夹，保持收件箱清洁。以 Docker 镜像形式分发，通过 config.yml 配置邮箱与提供方。文档另见 Documentation 链接。
 
 ## 筛选速览
 
@@ -20,14 +20,15 @@
 
 ## 能力要点
 
-- 支持 OpenAI、Ollama、Gemini、SpamAssassin、rspamd 等多种检测方式
-- 按垃圾分值自动将邮件移入垃圾邮件文件夹
-- Docker 单命令运行，通过 config.yml 配置
+- 从配置的 IMAP 收件箱加载邮件并检查内容
+- 支持多种检查提供方（OpenAI、Ollama、Gemini、SpamAssassin、rspamd 等）
+- 按垃圾邮件评分自动将邮件移至垃圾邮件文件夹
+- 通过 Docker 运行，config.yml 配置
 
 ## 适用场景
 
 - 自动清理自托管邮箱收件箱中的垃圾邮件
-- 搭配本地 Ollama 做不依赖外部 API 的邮件过滤
+- 结合本地 Ollama 或外部 API 判定邮件是否为垃圾邮件
 
 ## 场景标签
 
@@ -37,6 +38,7 @@
 
 > L19: This application loads mails from configured IMAP inboxes and checks their contents using the defined provider
 > L20: (OpenAI, Ollama, Gemini, TypeSafe, SpamAssassin or rspamd).
+> L21: Depending on a spam score, the message can be moved to the spam folder, keeping your inbox clean.
 
 ## 星数曲线
 
@@ -52,4 +54,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-20 · 置信度 mid · 依据 README sha `17fe9f4d9ea3` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-28 · 置信度 high · 依据 README sha `cb7d78fcd415` · [字段定义](../../DATASET.md)*

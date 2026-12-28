@@ -2,9 +2,9 @@
 
 ⭐ 24 · Python · 推送 2026-12-27 · [GitHub](https://github.com/tebjan/autobahn) · [官网](https://autolocal.app/) · 组织维护
 
-**本地 AI 工作站与个人助手：扫描硬件并下载适配模型**
+**本地 AI 工作站应用：自动扫描硬件并下载适配的本地模型**
 
-Autobahn 将本机配置为本地 AI 工作站：安装后扫描机器硬件，选择可运行的模型并下载针对硬件优化的版本，内置 Windows/macOS/Linux 上的推理引擎；官方称其优化 agent 持续产出新的 GPU 内核，每个版本更新速度、内存与精度。提供桌面安装包（Windows .exe、Linux AppImage/.deb），当前处于 Alpha 阶段，macOS 版本尚未发布，问题反馈通过 Discord 进行。
+Autobahn 是一个面向 Windows、macOS 和 Linux 的桌面应用，安装后扫描用户机器，选择可在该硬件上运行的模型并下载针对硬件优化过的版本，定位为本地 AI 工作站与个人助手。项目宣称其优化 agent 持续编写 GPU 内核，每个新版本在速度、内存和精度上有改动。当前发布处于 Alpha 阶段，通过 Releases 页面下载安装包，问题反馈通过 Discord 进行。
 
 ## 筛选速览
 
@@ -20,23 +20,24 @@ Autobahn 将本机配置为本地 AI 工作站：安装后扫描机器硬件，�
 
 ## 能力要点
 
-- 安装后扫描机器并自动选择、下载适配硬件的模型
-- 覆盖 Windows、macOS、Linux 的本地推理引擎
-- 官方称优化 agent 持续手写 GPU 内核以改进性能
+- 安装后扫描机器硬件，自动挑选并下载可运行的模型
+- 覆盖 Windows (x64)、Linux (x64)、macOS 三平台安装包
+- 持续优化机制：优化 agent 编写 GPU 内核并定期发布新版本
 
 ## 适用场景
 
-- 在本机离线运行 AI 模型处理任务
-- 无需手动配置即可搭建本地推理环境
+- 在本机搭建本地推理环境并自动匹配硬件可运行的模型
+- 在 Windows/Linux/macOS 桌面上使用本地 AI 助手
+- 参与 Alpha 测试并反馈使用问题
 
 ## 场景标签
 
-`AI 助手` `推理引擎` · 领域:对话与助手
+`AI 助手` · 领域:对话与助手
 
 ## 证据(README 行号)
 
+> L7:  Autobahn makes your computer the most productive local AI workstation.
 > L11:  Get things done on your machine, powered by the fastest AI inference engine on Windows, macOS and Linux.
-> L37: A complete workstation and local AI provider, tuned for your hardware and ready in minutes.
 > L43: After installation, Autobahn scans your machine, picks the
 
 ## 星数曲线
@@ -53,4 +54,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-25 · 置信度 mid · 依据 README sha `732340ce8c09` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-28 · 置信度 high · 依据 README sha `90dd4287a17a` · [字段定义](../../DATASET.md)*

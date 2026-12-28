@@ -2,9 +2,9 @@
 
 ⭐ 106 · MIT · 推送 2026-12-27 · [GitHub](https://github.com/TensorTonic/llm-optimization-handbook) · [官网](https://www.tensortonic.com?utm_source=github&utm_medium=official&utm_campaign=llm-optimization-handbook) · 个人维护
 
-**LLM 推理优化学习路线图：48 主题、7 阶段、配套练习**
+**LLM 推理优化的学习路线图：48 主题 + 动手练习题**
 
-一份以学习路线形式组织的 LLM 推理优化教程，按 7 个阶段覆盖 48 个主题：推理基础、量化、KV Cache 与注意力、投机解码与 MoE、GPU 内核、批处理与并行、生产服务。每个主题链接到说明文章与练习题，练习要求用 Python、CUDA 或 Triton 实现并通过测试。面向想理解推理为何慢的 ML 工程师、准备推理方向面试者与生产环境运维者，需 Python 基础，Stage 5 之前不需 GPU 编程经验。
+面向理解 LLM 推理为何慢、各优化技术如何生效的学习路线图，覆盖 48 个主题、分七个阶段：推理基础、量化、KV 缓存与注意力、投机解码与 MoE、GPU 内核、批处理与并行、生产部署。每个主题链接到短解释与练习题，练习需用 Python、CUDA 或 Triton 实现（如量化器、注意力内核、批处理调度模拟）并通过测试验证。先决条件为熟悉 Python 与 transformer 基本原理，Stage 5 之前无需 GPU 编程经验。仅提供目录与学习路径，不含可安装软件。
 
 ## 筛选速览
 
@@ -20,16 +20,16 @@
 
 ## 能力要点
 
-- 7 阶段 48 主题的推理优化路线图，覆盖量化到生产服务
-- 每主题配实践题，用 Python/CUDA/Triton 实现并对照测试
-- 围绕 measure→bottleneck→optimize 的优化循环组织内容
-- 附带 Cracking Inference 练习合集与 LLM Internals 图解指引
+- 48 个主题、七阶段覆盖推理全链路优化
+- 每主题附动手练习题，以测试驱动验证实现
+- CUDA 与 Triton 内核编写的渐进学习路径
+- 含推理服务器自建、基准测试与延迟 SLO 成本优化主题
 
 ## 适用场景
 
-- 系统学习 LLM 推理优化技术栈
-- 准备推理工程或 ML 系统方向的面试
-- 生产环境服务模型时按清单排查瓶颈
+- ML 工程师系统学习 LLM 推理优化
+- 准备推理或 ML systems 面试
+- 生产运维者对照清单排查已用库但未理解的优化点
 
 ## 场景标签
 
@@ -54,4 +54,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-11-19 · 置信度 high · 依据 README sha `3de48e4dc1dd` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-28 · 置信度 high · 依据 README sha `1538ee7ec839` · [字段定义](../../DATASET.md)*

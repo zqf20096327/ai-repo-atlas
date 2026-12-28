@@ -2,9 +2,9 @@
 
 ⭐ 43 · C# · MIT · 推送 2026-12-27 · [GitHub](https://github.com/adirh3/Lumi) · [官网](https://letlumi.com) · 个人维护
 
-**跨平台桌面 AI agent 应用：接入用户已有的 AI 账户执行任务**
+**开源桌面 AI agent，可接入已有 AI 账户或本地模型**
 
-基于 C#/.NET 与 Avalonia 构建的桌面 agent 应用，支持 Windows、macOS 与 Linux，并带 Android 伴侣应用与移动网页端。用户可连接 GitHub Copilot、ChatGPT 计划登录、API key（含 OpenRouter、Microsoft Foundry）或本地模型服务器作为模型来源；agent 运行时由 Microsoft Copilot SDK 提供。功能包括代码修改、shell 命令执行、文件与网页操作、图像生成、MCP 连接器、后台任务、工具审批机制以及跨设备从手机继续对话。
+基于 C#/.NET 与 Avalonia 的跨平台桌面 agent 应用，覆盖 Windows、macOS 与 Linux，附 Android 与移动网页伴生端。用户将代码、文件、文档与网页任务交给 agent 执行，默认 agent 运行时为 Microsoft Copilot SDK，可切换 Claude Code 等 ACP 兼容 agent。支持流式输出、工具审批、Copilot 本地 OS 沙箱、MCP 连接器、后台任务与跨设备接续。提供自包含安装包；聊天需接入 AI 账户或模型端点，使用量按各提供商计费。
 
 ## 筛选速览
 
@@ -20,27 +20,27 @@
 
 ## 能力要点
 
-- 四种 AI 接入路径：GitHub Copilot、ChatGPT 登录、API provider、本地模型
-- 工具审批机制，可选 Copilot 本地 OS 沙箱执行命令
-- Android 伴侣应用与移动网页端，通过 Tailscale/Dev Tunnel/局域网配对
-- 支持 MCP 连接器、技能、自定义 agent 与记忆
+- 默认运行时为 Microsoft Copilot SDK，可切换 Claude Code 等 ACP 兼容 agent
+- 支持 GitHub Copilot、ChatGPT 计划登录、API 密钥（含 OpenRouter）及 Ollama/LM Studio 本地模型多种接入
+- 跨设备接续：Android APK 与移动 PWA 通过二维码配对桌面
+- MCP 连接器、自定义 agent、skills 与 memories 上下文管理
 
 ## 适用场景
 
-- 用已有的 Copilot 或 ChatGPT 账户在桌面执行代码与文件任务
-- 通过 Ollama/LM Studio 本地模型驱动桌面 agent
-- 从手机继续桌面端正在进行的对话与后台任务
-- 通过 MCP 连接器把自有服务接入 agent 工作流
+- 在桌面端让 agent 执行代码修改与 shell 命令
+- 复用已有的 Copilot/ChatGPT/Claude 订阅接入 agent
+- 从手机继续桌面上的对话与后台任务
+- 用本地模型服务器驱动桌面 agent
 
 ## 场景标签
 
-`AI 助手` · 领域:对话与助手
+`编码 Agent` `AI 助手` · 领域:编码与开发
 
 ## 证据(README 行号)
 
 > L3: **The open-source agent for your desktop. It works with the AI you already have.**
-> L9: The Microsoft Copilot SDK, formerly the GitHub Copilot SDK, supplies the agent runtime.
-> L154: - **Work on real tasks:** ask for code changes, shell commands, research or files,
+> L9: The Microsoft Copilot SDK, formerly the GitHub Copilot SDK, supplies the default agent runtime.
+> L193: |Local models, such as Ollama or LM Studio|Run a compatible model server yourself and select a model with suitable
 
 ## 星数曲线
 
@@ -56,4 +56,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-25 · 置信度 high · 依据 README sha `957316cd5890` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-28 · 置信度 high · 依据 README sha `2ea06a5c346f` · [字段定义](../../DATASET.md)*

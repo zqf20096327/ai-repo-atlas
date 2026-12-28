@@ -2,9 +2,9 @@
 
 ⭐ 56 · Python · MIT · 推送 2026-12-27 · [GitHub](https://github.com/complydoc/complydoc) · [官网](complydoc.io) · 组织维护
 
-**文档加载的安全与观测层：遮蔽标识符并追踪每步摄取**
+**给 AI 应用做安全文档加载：脱敏、去隐藏指令、选最省读取器**
 
-以 cd.load 为核心的文档加载工具：按页选择读取器、遮蔽个人与金融标识符、移除模型可见但阅读器不可见的隐藏指令，并给出可用性判定。提供 viewer 界面逐层展示 LangChain 摄取管线中每个 loader、splitter、向量库调用的耗时、成本与传递的标识符；通过 MCP server 接入 Claude、Cursor、VS Code 等客户端；含 GitHub Action 用于 CI 检查。全程本地运行、阻断出站连接，PII 检测依赖两个可选 Veil 模型。MIT 许可，PyPI 分发。
+complydoc 提供 cd.load() 作为面向 AI 的文档加载步骤：按页选择成本最低的可用读取器，掩码个人与财务标识符，移除人眼不可见但模型可读的隐藏文本，并给出安全判定；全程本机运行且阻断外连。它可与 LangChain、LlamaIndex、Unstructured、Haystack、Docling 等配合使用，另带 MCP server 供 Claude、Cursor 等客户端接入，viewer UI 展示各加载步骤的时间、成本与标识符流转，并提供 CI 检查与 finance/legal/hr 预置策略。限制：路由基于 ParseBench 2 训练评分，图表少的文档收益较低。
 
 ## 筛选速览
 
@@ -20,17 +20,17 @@
 
 ## 能力要点
 
-- cd.load：最便宜读取器路由 + PII 遮蔽 + 隐藏指令移除
-- 摄取管线逐步追踪：时间、成本、标识符流向可视化
-- MCP server 形式接入 Claude/Cursor/VS Code 等客户端
-- GitHub Action 与 finance/legal/hr 预置策略做 CI 检查
+- cd.load()：按页路由九个读取器，掩码个人/财务标识符并移除针对模型的隐藏指令
+- cd.observe() 记录 ingestion 每步的设置、时间、token 与成本，viewer 并排对比
+- MCP server 以掩码形式向 Claude/Cursor/VS Code 等客户端开放文档读取
+- complydoc check 支持 CI 中按策略检查文档文件夹，含 finance/legal/hr 预置
 
 ## 适用场景
 
-- RAG 摄入前清理合同、财报等含敏感信息的文档
-- 对比多个文档 loader 在同一页面上的读取差异
-- 在 CI 中阻止含未处理标识符的文档进入知识库
-- 为本地助手客户端提供已脱敏的文档读取通道
+- RAG 摄取前清洗文档：脱敏 PII 并剔除隐藏注入文本
+- 对比多个 loader/splitter 的读取结果、耗时与成本
+- 通过 MCP 让助手读取含敏感信息的本地文档
+- 在 CI 中对文档仓库执行合规策略检查
 
 ## 场景标签
 
@@ -38,7 +38,7 @@
 
 ## 证据(README 行号)
 
-> L14: `cd.load()` is the load step for AI: it reads each page of a document with the cheapest
+> L12:  The complydoc viewer: a LangChain ingestion pipeline traced step by step, each loader, splitter, vector store and 
 > L33: says so. It works beside LangChain, LlamaIndex, Unstructured, Haystack, Docling, LlamaParse,
 
 ## 星数曲线
@@ -55,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-22 · 置信度 high · 依据 README sha `90aa350353c2` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-28 · 置信度 high · 依据 README sha `cbbb56b3485a` · [字段定义](../../DATASET.md)*

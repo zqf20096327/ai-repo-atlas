@@ -2,9 +2,9 @@
 
 ⭐ 22 · Rust · AGPL-3.0 · 推送 2026-12-27 · [GitHub](https://github.com/TheApathy/flux-engine) · [官网](https://theapathy.github.io/flux-engine/) · 个人维护
 
-**面向 Blackwell GPU 的 Rust 原生 LLM 推理引擎与服务端**
+**面向 Blackwell GPU 的 Rust+CUDA LLM 推理引擎，提供 OpenAI/Anthropic 兼容 API**
 
-以 Rust 编写、附带自研 Blackwell CUDA/PTX 内核的 LLM 推理服务器，推理二进制不依赖 Python 运行时。提供 OpenAI 与 Anthropic 兼容 API、Ollama 模型发现端点、SSE 流式与连续批处理，支持 DFlash2/MTP 投机解码、NVFP4/FP8/QTIP 量化、radix 前缀缓存、结构化输出、Prometheus 指标及 TUI/Web UI。针对 GB10（DGX Spark）与 SM120（RTX PRO 6000 等）编译专用内核，亦列出 SM103、Apple Metal、Vulkan/WebGPU 后端；README 以基准数据表为主，未含面向普通用户的安装说明。
+以 Rust 编写、内置 Blackwell CUDA/PTX 内核的 LLM 推理服务，推理二进制无 Python 依赖。暴露 OpenAI、Anthropic 兼容端点与 Ollama 模型发现接口，支持 GB10（DGX Spark）、SM120 离散显卡、Apple Silicon Metal 等后端，覆盖 NVFP4/FP8/BF16 量化、DFlash2 投机解码、多模型共驻一端口、radix 前缀缓存、结构化输出、Prometheus 指标等。附带 Z3 形式化校验与签名供应链流程。面向拥有对应 NVIDIA 硬件的本地推理部署者；README 主要给出基准数据，安装细节在 GETTING_STARTED 等文档中。
 
 ## 筛选速览
 
@@ -20,16 +20,16 @@
 
 ## 能力要点
 
-- OpenAI / Anthropic 兼容 API 加 Ollama 模型发现端点
-- NVFP4、FP8、QTIP 量化与 DFlash2/MTP 投机解码
-- 针对 GB10 与 SM120 编译的专用 CUDA/PTX 内核
-- Z3/TLA+ 形式化校验与 SLSA L3 供应链证明
+- OpenAI/Anthropic 兼容 API 与 Ollama 发现端点，支持 SSE 流式与 continuous batching
+- 针对 GB10(sm_121a)、SM120、SM103、Apple Silicon Metal 4、Slang/Vulkan/WebGPU 的多后端内核
+- NVFP4/FP8/BF16 量化、DFlash2/MTP 投机解码、1M 上下文（YaRN）
+- 单端口多模型共驻，Z3 形式化校验与 SLSA/Cosign 签名供应链
 
 ## 适用场景
 
-- 在 DGX Spark 或 RTX PRO 6000 上本地部署大模型推理服务
-- 为已有应用提供 OpenAI/Anthropic 兼容的本地推理端点
-- 需要长上下文（1M 级）推理的场景
+- 在 DGX Spark 或 RTX PRO 6000 上本地运行量化 LLM 服务
+- 为需要 OpenAI 或 Anthropic 兼容接口的客户端提供本地推理后端
+- 在单端口下同时托管并动态加载/卸载多个模型
 
 ## 场景标签
 
@@ -38,7 +38,8 @@
 ## 证据(README 行号)
 
 > L5:  Self-contained Rust + custom Blackwell CUDA/PTX LLM inference server.
-> L22: - **Drop-In Serving, Zero-Decode Decisions & Operations:** OpenAI (`/v1/chat/completions`, `/v1/responses`), Anthro
+> L6:  Zero Python in the inference binary · OpenAI &amp; Anthropic-compatible API (+ Ollama discovery) · Formally checked
+> L21: - **Native Rust + Blackwell CUDA/PTX + Typed Multi-Backend Kernels:** Single native inference binary (`flux-server`
 
 ## 星数曲线
 
@@ -54,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-27 · 置信度 high · 依据 README sha `f9d0f635be2a` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-28 · 置信度 mid · 依据 README sha `92d5e4c42c5f` · [字段定义](../../DATASET.md)*

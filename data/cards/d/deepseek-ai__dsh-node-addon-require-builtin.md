@@ -1,10 +1,10 @@
 # deepseek-ai/dsh-node-addon-require-builtin
 
-⭐ 32 · C++ · MIT · 推送 2026-12-27 · [GitHub](https://github.com/deepseek-ai/dsh-node-addon-require-builtin) · [官网](https://deepseek.com/harness/) · 组织维护 · 中文 README
+⭐ 32 · C++ · MIT · 推送 2026-12-27 · [GitHub](https://github.com/deepseek-ai/dsh-node-addon-require-builtin) · [官网](https://deepseek.com/harness/) · 组织维护
 
-**Node 原生扩展库：免 --expose-internals 获取 Node 内部 requireBuiltin**
+**让 Node-API 插件获取 Node 内部 requireBuiltin() 的原生组件**
 
-deepseek-ai 维护、DeepSeek Harness 使用的内部组件：以 Node-API v9 稳定入口加载原生插件，在运行时探测 Node/V8 私有状态，从而调用 Node 内部 requireBuiltin()，无需以 --expose-internals 启动 Node。提供两个产品线：internal-loader（仅允许 CJS/ESM loader 内部模块，原生层强制白名单）与 require-builtin（不限制模块 id）。每个平台发布 napi-v9 预编译二进制（macOS/Linux/Windows，Node 20–26，另测 Electron 43–45）；无可兼容预编译时安装直接失败，不做本地编译回退。面向需要访问 Node 内部模块的开发者，npm 安装。
+DeepSeek Harness 的内部组件，提供两组 npm 包（node-addon-internal-loader 与 node-addon-require-builtin）及共享加载器：通过 N-API v9 入口在运行时探测 Node/V8 私有状态，使插件无需 --expose-internals 即可加载 Node 内部模块。internal-loader 版本仅允许 CJS/ESM loader 白名单，require-builtin 版本不限制模块 id；运行时校验不变量，不匹配即失败关闭。提供 macOS/Linux/Windows 各平台的 napi-v9 预编译包，并给出 Node 20-26 与 Electron 多版本的支持矩阵。
 
 ## 筛选速览
 
@@ -20,25 +20,26 @@ deepseek-ai 维护、DeepSeek Harness 使用的内部组件：以 Node-API v9 �
 
 ## 能力要点
 
-- 两个产品线：白名单版 internal-loader 与不受限版 require-builtin
-- 通过 N-API v9 入口在运行时探测 Node/V8 私有状态
-- 8 类平台预编译二进制，覆盖 Node 20/22/24/26 与 Electron 43–45
-- 无可兼容预编译时安装 fail closed，不编译未验证的本地二进制
+- 无需 --expose-internals 即可加载 Node 内部模块
+- 运行时探测私有 Node/V8 状态并校验，失败时 fail closed
+- 发布 internal-loader（白名单）与 require-builtin（无限制）两类产品
+- 覆盖 Node 20/22/24/26 与多个 Electron 版本的预编译矩阵
 
 ## 适用场景
 
-- 在不使用 --expose-internals 的情况下加载 Node 内部模块
-- 访问 CJS/ESM loader 内部实现（如 getOrInitializeCascadedLoader）
-- 跨 macOS/Linux/Windows 的 Node 与 Electron 主进程中做内部模块诊断
+- Node-API 插件需要访问 internal/modules 的 loader 内部实现
+- 在 Electron 主进程中使用依赖 Node 内部模块的原生组件
+- CI 中对源码构建与预编译产物做后端一致性验证
 
 ## 场景标签
 
- · 领域:开发者工具/Node.js 原生扩展
+ · 领域:开发工具/Node.js 基础设施
 
 ## 证据(README 行号)
 
-> L1: # Node addon internal require
 > L5: Node-API addons that obtain Node's internal `requireBuiltin()` without starting
+> L8: These are not pure public Node-API implementations. Each addon is loaded
+> L148: Both product families publish one `napi-v9` binary per supported platform,
 
 ## 星数曲线
 
@@ -54,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-10-28 · 置信度 low · 依据 README sha `a390440b816c` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-28 · 置信度 mid · 依据 README sha `037f1f5e2d1e` · [字段定义](../../DATASET.md)*

@@ -2,15 +2,15 @@
 
 ⭐ 34 · Rust · NOASSERTION · 推送 2026-12-27 · [GitHub](https://github.com/jush-ai/jush) · [官网](https://jush.ai) · 组织维护
 
-**自托管网页 AI agent：多设备共用同一对话与执行环境**
+**自托管网页 AI agent：服务器存对话，任务跑在你多台机器上**
 
-Jush 是部署在自己服务器上的网页 AI agent，服务器集中保存所有对话，任务通过各设备上的 runner 执行，可运行于云沙箱或用户的 macOS/Windows/Linux 机器，关闭浏览器后任务继续运行并通知。架构为 Rust 编写的服务器、runner 与 shell 工具，网页端用 Vue/TypeScript。agent 以 shell 为核心工具，浏览器、其他机器与子 agent 均为 shell 命令，可管道组合；支持多 agent 并行、定时唤醒与多用户隔离。使用模型需在设置中自行添加 Provider。
+Jush 是部署在自己服务器上的网页版 AI agent：服务器集中保存所有对话，执行由各设备上的 runner 完成，可在云端 Linux 沙箱或 macOS/Windows/Linux 机器上运行，关闭浏览器后任务继续并通知结果。能力覆盖代码编辑、网页检索、浏览器自动化（驱动 Chrome）、iOS/Android 应用测试、多 agent 协作与定时任务。模型侧支持订阅账号与 API 两种接入。自带 Rust 实现的 bash 兼容 shell 作为统一工具接口。以 Docker Compose、Railway/Render/Fly.io 一键部署或 Linux 安装脚本分发，处于早期开发阶段。
 
 ## 筛选速览
 
 | 维度 | 判定 | 备注 |
 |---|---|---|
-| AI 角色 | `ai-native` | 本体是模型或模型工具 |
+| AI 角色 | `ai-ecosystem` | LLM/agent 周边工具 |
 | 许可风险 | `none` | NOASSERTION |
 | 部署形态 | `self-host` | docker 或自建部署 |
 | 模型依赖 | locked-api |  |
@@ -20,27 +20,26 @@ Jush 是部署在自己服务器上的网页 AI agent，服务器集中保存所
 
 ## 能力要点
 
-- 以 bash 兼容 shell（Rust 实现）作为 agent 唯一核心工具，命令可管道组合
-- 任务后台持续运行，关闭标签页后仍执行并通知
-- 多设备接入：浏览器、云沙箱、macOS/Windows/Linux 机器，支持 NAT 后外连
-- 多 agent 并行分工、cron 定时唤醒与多用户各自沙箱
+- 服务器存对话，runner 分散执行，跨设备接续同一会话
+- 自研 shell 作为统一工具接口，浏览器/设备/子 agent 均为 jush 命令
+- 支持订阅账号（Claude/ChatGPT/Grok Build）与任意 API 接入，任务中途可切换模型
+- 多 agent 并行、cron 定时唤醒、会话间互相通信
 
 ## 适用场景
 
-- 在手机和电脑间延续同一个 agent 对话与任务
-- 让 agent 操作多台机器，如 Mac 构建、Windows 测试
-- 家庭服务器（Homelab）上自托管日常 AI 助手
-- 通过浏览器让 agent 驱动 Chrome 做网页与文档调研
+- 让 agent 在自己的 Mac/Windows/Linux 机器上跨机执行构建与测试
+- 在手机浏览器上查看和接续家中服务器上的 agent 任务
+- 在私有沙箱中做网页调研、浏览器自动化与文件处理
 
 ## 场景标签
 
-`AI 助手` `浏览器自动化` · 领域:效率与自动化
+`多智能体` `浏览器自动化` `编码 Agent` `AI 助手` · 领域:Agent 开发
 
 ## 证据(README 行号)
 
 > L14: Jush is a web-based AI agent you host on your own server. Open it in any
-> L87: - **Any API**: Anthropic, OpenAI, Gemini, coding plans such as Kimi, GLM or MiniMax, and local models.
 > L94: Jush doesn't wrap Claude Code or Codex: its own runtime drives every model.
+> L123: - **The server runs the agent, runners do the work**: each runner connects
 
 ## 星数曲线
 
@@ -56,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-22 · 置信度 high · 依据 README sha `407ff1d1478e` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-28 · 置信度 high · 依据 README sha `f5f2605d49c0` · [字段定义](../../DATASET.md)*

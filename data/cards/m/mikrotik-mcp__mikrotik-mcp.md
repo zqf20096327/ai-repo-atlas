@@ -2,9 +2,9 @@
 
 ⭐ 52 · TypeScript · MIT · 推送 2026-12-27 · [GitHub](https://github.com/mikrotik-mcp/mikrotik-mcp) · [官网](https://mikrotik-mcp.usestrict.dev) · 个人维护
 
-**把 Claude/Codex 等 MCP 客户端接入 MikroTik 路由器的管理服务器**
+**把 MikroTik 路由器接入 MCP 客户端的管理服务器**
 
-一个 MCP 服务器，将 Claude、Codex 等 MCP 客户端连接到一台或多台 MikroTik 路由器，支持查看网络状态、排查连接问题、预览变更并验证结果。基于 Bun 运行，默认通过 SSH 连接路由器，路由器上无需安装 agent。提供本地仪表盘（默认 127.0.0.1:9090），涵盖网络操作、故障调查、受控变更（Safe Mode、快照、回滚）、MCP 工作区与企业级可观测性（OAuth 2.1/JWT 认证、RBAC 角色、速率限制、OpenTelemetry 追踪），并支持 Docker 可选部署。
+MikroTik MCP 是一个 MCP 服务器，将 Claude、Codex 等 MCP 客户端连接到一台或多台 MikroTik 路由器，用于网络检查、连接排查、变更预览与结果验证。服务器运行于 Bun 运行时，默认通过 SSH 连接路由器，无需在路由器上安装 agent。提供本地仪表盘（127.0.0.1:9090）管理设备与凭据，支持多客户端插件安装（Codex/Claude Code/Gemini CLI/Cursor 等）与手动 mcpServers 配置，Docker 为可选项。
 
 ## 筛选速览
 
@@ -20,26 +20,25 @@
 
 ## 能力要点
 
-- 通过 MCP 协议向 Claude/Codex 等客户端暴露 MikroTik 路由器管理工具
-- 本地仪表盘覆盖网络操作、事故调查与带快照/回滚的受控变更
-- 企业特性：OAuth 2.1/JWT 认证、RBAC 角色与速率限制
-- 默认 SSH 连接，路由器端无需 agent；Docker 可选
+- 通过 MCP 协议将路由器操作暴露给 Claude/Codex 等客户端，默认 SSH、路由器无需 agent
+- 本地仪表盘覆盖网络操作、排查取证、受控变更（Safe Mode/事务/回滚/快照）
+- 企业可观测性：OAuth 2.1/OIDC JWT 认证、RBAC 角色、限流、OpenTelemetry OTLP 追踪
+- 提供 Codex/Claude Code 插件市场安装与 Cursor 本地插件链接等多种接入方式
 
 ## 适用场景
 
-- 让 AI 助手检查和排查 MikroTik 网络连接问题
-- 通过对话预览配置变更并验证执行结果
-- 多路由器环境下的集中诊断与变更管理
+- 在对话式 AI 客户端中检查与诊断 MikroTik 网络状态
+- 以 Safe Mode 与回滚流程执行受控的配置变更
+- 多路由器环境下的集中管理与事件排查
 
 ## 场景标签
 
- · 领域:网络管理/AI 基础设施
+ · 领域:网络运维/AI 基础设施
 
 ## 证据(README 行号)
 
-> L11: **MikroTik MCP** connects Claude, Codex and other MCP clients to one or more MikroTik routers. Inspect the network,
-> L3:  RouterOS management, diagnostics and evidence for your AI assistant.
-> L107: - **Enterprise MCP & observability:** live `notifications/progress` updates, interactive MCP Elicitation approvals
+> L12: **MikroTik MCP** connects Claude, Codex and other MCP clients to one or more MikroTik routers. Inspect the network,
+> L108: - **Enterprise MCP & observability:** live `notifications/progress` updates, interactive MCP Elicitation approvals
 
 ## 星数曲线
 
@@ -55,4 +54,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-27 · 置信度 high · 依据 README sha `7bb55a591077` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-28 · 置信度 high · 依据 README sha `abc774ada28a` · [字段定义](../../DATASET.md)*

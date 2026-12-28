@@ -2,9 +2,9 @@
 
 ⭐ 20 · Go · Apache-2.0 · 推送 2026-12-27 · [GitHub](https://github.com/LottoLottoLotto/endpointmaxxing) · [官网](https://localmaxxing.com) · 个人维护
 
-**统一 CLI 与网关，一站式启动本地推理引擎并暴露单一端点**
+**本地推理引擎的统一 CLI 与 OpenAI 兼容网关**
 
-emx 是一个 Go 编写的命令行工具，为多种本地推理引擎（llama.cpp、vLLM、SGLang 等）提供统一管理层：通过 YAML manifest 声明各引擎的安装、启动与健康检查方式，将统一参数翻译为各引擎自身参数，并前置一个 OpenAI/Anthropic 兼容网关，提供 API 密钥、角色、配额、用量记账、prompt 策略与审计文件。支持按模型元数据路由到可用引擎、GPU 放置与多机 mesh。发布预编译二进制，源码构建需 Go 1.26+；目前为 pre-1.0，接口可能变动。
+emx 是一个管理本地推理引擎的 CLI 与网关：通过 YAML manifest 接入 llama.cpp、vLLM、SGLang 等引擎，将各引擎的启动参数、就绪检查与关闭行为统一为一套标志；`emx serve` 提供单一 OpenAI/Anthropic 兼容端点，带 API key、角色、配额、用量记账、提示词策略与审计文件。支持 GPU 显存检查与 LRU 驱逐、多机 mesh 组网、崩溃自动重启、systemd 服务安装，并通过 `emx mcp` 把命令暴露为 MCP 工具。构建需 Go 1.26+，当前为 pre-1.0，接口可能变动。
 
 ## 筛选速览
 
@@ -20,17 +20,17 @@ emx 是一个 Go 编写的命令行工具，为多种本地推理引擎（llama.
 
 ## 能力要点
 
-- 通过 YAML manifest 接入引擎，无引擎专属代码
-- 统一参数（--ctx/--gpus/--tp 等）翻译为各引擎自身参数
-- OpenAI/Anthropic 兼容网关，按 model 字段跨引擎与加速器路由，按需启动模型
-- 多机 mesh、GPU 放置与 LRU 逐出，支持 NVIDIA GPU 与 Tenstorrent 卡
+- YAML manifest 统一接入引擎，无引擎专属代码，统一标志翻译为各引擎参数
+- 单一 OpenAI/Anthropic 兼容网关，按 model 字段路由并按需启动模型
+- GPU 显存检查与 LRU 模型驱逐，多机 mesh 组网共享一个端点
+- 每命令可输出 JSON、`emx mcp` 将命令暴露为 MCP 工具
 
 ## 适用场景
 
-- 在自有 GPU/Tenstorrent 硬件上用统一端点服务多个本地模型
-- 为客户端和 agent 提供带密钥与配额的稳定推理端点
-- 以 systemd 服务运行生产级网关并采集 Prometheus 指标
-- 以 MCP 工具形式把管理命令暴露给 agent
+- 在自己的 NVIDIA/AMD GPU 或 Apple silicon 上用统一端点跑多个引擎
+- 为客户端和 agent 提供带配额与审计的稳定推理端点
+- 多台机器组网成一个共享密钥的推理入口
+- 检测机器上已运行的 vLLM/Ollama/LM Studio 服务并纳入网关路由
 
 ## 场景标签
 
@@ -39,8 +39,8 @@ emx 是一个 Go 编写的命令行工具，为多种本地推理引擎（llama.
 ## 证据(README 行号)
 
 > L7: behavior. EndpointMaxxing puts a common layer over them: `emx` launches local
-> L98: - **One endpoint.** `emx serve` provides a single OpenAI- and
-> L130:  `emx mcp` serves the commands as MCP tools
+> L9: Anthropic-compatible gateway with API keys, roles, quotas, usage accounting,
+> L99: - **One endpoint.** `emx serve` provides a single OpenAI- and
 
 ## 星数曲线
 
@@ -56,4 +56,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-11-29 · 置信度 high · 依据 README sha `1f63be72e2ee` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-28 · 置信度 high · 依据 README sha `dd2dc846cb2e` · [字段定义](../../DATASET.md)*

@@ -2,9 +2,9 @@
 
 ⭐ 39 · Rust · Apache-2.0 · 推送 2026-12-27 · [GitHub](https://github.com/None9527/NofyAgents) · 个人维护 · 中文 README
 
-**面向自主 AI Agent 的 Rust 微内核运行时种子**
+**面向自主 AI agent 的 Rust 微内核运行时：持久执行与沙箱隔离**
 
-用户态微内核种子：不可变 Rust 内核负责持久执行、崩溃可恢复的进程/PTY 隔离、能力下限、token 计账与统一 syscall ABI（nofy.kernel），其上通过声明式、可门控自演化的 userland 生长。针对传统 Agent 框架进程崩溃后状态丢失、审批副作用重复、子 Agent 逃逸预算等问题，提供 SQLite WAL 检查点、幂等键与回滚门控。以 Linux 为主要平台，从源码编译三个二进制运行，开发者预览阶段。
+以用户态微内核形式运行于 Linux 之上的 agent 基础设施：不可变 Rust 内核负责持久执行（SQLite WAL、checkpoint、幂等键）、崩溃可恢复的进程/PTY 沙箱隔离（namespaces、Landlock、seccomp）、权限底线与 token 记账，通过统一的 nofy.kernel syscall ABI 以 CLI、HTTP、MCP、SDK 四种同构入口暴露 43 个操作；可变 userland 通过 A/B 评测、gate.promote 与自动回滚做受控自演化。Linux 为主要目标平台，需 Rust 工具链源码构建 3 个二进制。
 
 ## 筛选速览
 
@@ -20,26 +20,27 @@
 
 ## 能力要点
 
-- 统一 syscall ABI：CLI/HTTP/MCP/SDK 100% 同构，43 个 SDK 操作
-- nofy-proc-daemon 基于 Linux namespaces/Landlock/seccomp 隔离，PTY 可在 SIGKILL 后存活
-- 门控自演化：A/B eval.run + gate.promote 原子升级或自动回滚
-- 内置 OpenAI/Anthropic 协议模块及本地推理服务器（sglang/vLLM/Ollama）支持
+- 统一 syscall ABI：CLI/HTTP/MCP/SDK 四入口 100% 同构，--toolset 位掩码控制上下文开销
+- nofy-proc-daemon 沙箱隔离，nofyd 被 SIGKILL 后 PTY 存活、状态精确恢复
+- 声明式 userland 自演化受 SandboxVerifier、A/B eval.run 与自动回滚门控
+- 内置 OpenAI/Anthropic 协议模块，兼容 sglang/vLLM/Ollama 等本地推理服务
 
 ## 适用场景
 
-- 为需要长时运行的自主 Agent 提供崩溃恢复与持久执行
-- 以低上下文开销的 MCP 服务器形式接入 Codex/Claude Code 等客户端
-- 在沙箱隔离与预算约束下运行多 Agent 并发会话
-- 对运行时自修改（RSI）做门控验证与回滚
+- 为长时间运行的自主 agent 提供崩溃可恢复的持久执行环境
+- 以低上下文开销的 MCP 服务器接入 Codex/Claude Code/Cursor 等客户端
+- 需要权限底线与预算记账的多 agent 并发执行
+- 在门控流程下进行 agent userland 的 A/B 评测与版本晋升
 
 ## 场景标签
 
-`Agent 框架` `Agent 记忆` · 领域:Agent 开发
+`Agent 框架` `多智能体` · 领域:Agent 开发
 
 ## 证据(README 行号)
 
-> L3: **A minimal, durable Rust microkernel, Linux sandbox daemon, and gated self-evolution runtime for autonomous AI agen
-> L92: Use `nofy` directly as a low-context-tax MCP server for Codex, Claude Code, Cursor, or custom clients:
+> L5: Nofy is neither a bare-metal kernel replacing Linux nor another prompt-chaining agent framework. It is a **user-spac
+> L20: |**Tooling & MCP Context Tax**|Bloated per-client schemas and duplicated glue|Single Code-First syscall ABI (`nofy.
+> L52: 6. **Provider-Agnostic Model Support (Cloud & Local LLMs)**
 
 ## 星数曲线
 
@@ -55,4 +56,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-24 · 置信度 high · 依据 README sha `7c3d83acd11a` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-28 · 置信度 high · 依据 README sha `c32e3549e0cf` · [字段定义](../../DATASET.md)*

@@ -2,9 +2,9 @@
 
 ⭐ 23 · Dart · GPL-3.0 · 推送 2026-12-27 · [GitHub](https://github.com/rfivesix/train-libre) · [官网](https://trainlibre.com/) · 个人维护
 
-**开源离线优先健身与营养追踪 App（Android/iOS），带 AI 餐食识别**
+**开源离线优先的健身与营养记录应用，含 AI 拍照记餐与助手**
 
-基于 Flutter 的开源、离线优先力量训练与营养追踪应用，覆盖训练与计划记录、卡路里与宏量营养、体重测量、恢复与睡眠分析；核心数据本地存储，无广告与强制账号。AI 部分作为附加功能：照片/语音/文本录入餐食，可选 Apple Foundation Models 或自备 API key 接入多家在线 provider，也支持 Ollama 与 OpenAI 兼容端点；内置 AI 助手可记录餐食、起草训练计划与食谱草案，变更需用户审阅。通过 App Store、Obtainium、F-Droid 分发。
+基于 Flutter 的开源离线优先力量训练与健身应用，覆盖训练记录、计划与常规管理、卡路里与宏量营养追踪、体重与围度测量、恢复度与睡眠评分、健康数据同步等功能。AI 部分：兼容 iPhone 上使用 Apple 端侧模型，或自带 key 接入多家在线供应商及本地端点；AI 助手可记录餐食、起草训练计划等，更改需人工确认。应用商店、Obtainium、F-Droid 渠道分发，Google Play 暂不可用。
 
 ## 筛选速览
 
@@ -20,27 +20,27 @@
 
 ## 能力要点
 
-- AI 餐食录入：照片/语音/文本四种记录方式之一，多 provider 可选并支持 OpenAI 兼容端点
-- 内置 AI 助手：记录餐食、起草训练计划与食谱，提议的变更需审阅后应用
-- 离线优先：1,000+ 离线动作目录，支持从 Hevy、Strong、CSV、Excel 导入历史记录
-- 含 Bayesian TDEE 估算器、Brzycki 1RM 曲线、肌肉恢复模型等算法功能
+- AI 餐食采集：拍照/语音/文本记录，保存前可人工复核估计值
+- 支持 Apple 端侧模型、自带 key 接入 OpenAI/Gemini/Claude/Mistral/Grok/DeepSeek 或 Ollama/OpenAI 兼容端点
+- 1,000+ 离线动作库，支持从 Hevy、Strong、CSV/Excel 导入历史
+- 数据本地优先：无广告、无强制账号，GPS v3 开源许可
 
 ## 适用场景
 
-- 记录训练组数并追踪个人记录与容量负荷趋势
-- 拍照或语音录入餐食，核对卡路里与宏量估算后保存
-- 在无广告、无强制账号的环境下本地管理健康数据
-- 从 Hevy、Strong 或 CSV/Excel 迁移训练历史
+- 训练者离线记录健身动作、组数与个人纪录
+- 拍照或语音快速记录餐食并追踪卡路里与宏量
+- 无广告无账号地管理体重、恢复度与睡眠数据
+- 配合 Apple Health/Health Connect 同步健康指标
 
 ## 场景标签
 
- · 领域:健康健身/移动应用
+`AI 助手` · 领域:对话与助手
 
 ## 证据(README 行号)
 
-> L5:  Private workout and nutrition tracking for Android and iOS.
-> L117: - **On-Device AI with Apple Foundation Models:** On compatible iPhones with iOS 26 or later, use Apple's on-device
-> L132: - **Privacy & Local-First:** Core data is stored locally. Optional health integrations, backups, AI providers, cat
+> L30: Train Libre is an open-source, offline-first strength training and fitness app for logging workouts, routines, calo
+> L119: - **On-Device AI with Apple Foundation Models:** On compatible iPhones with iOS 26 or later, use Apple's on-device
+> L120: - **AI Meal Capture & Provider Choice:** Capture meals from photos, dictated speech, or text using a compatible pr
 
 ## 星数曲线
 
@@ -56,4 +56,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-25 · 置信度 high · 依据 README sha `cbbcb4e94b5f` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-28 · 置信度 high · 依据 README sha `c285a614363f` · [字段定义](../../DATASET.md)*

@@ -2,9 +2,9 @@
 
 ⭐ 25 · Jupyter Notebook · 推送 2026-12-27 · [GitHub](https://github.com/rishabhmisra/Product-Catalog-Size-Recommendation-Framework) · 个人维护
 
-**基于协同过滤与度量学习的服装尺码推荐框架**
+**面向电商顾客的服装尺码推荐框架**
 
-实现 RecSys 2018 论文 Decomposing Fit Semantics for Product Size Recommendation in Metric Spaces 所提算法的框架，由协同过滤与度量学习两部分组成，用于预测服装商品不同尺码的合身度并向顾客推荐合适尺码。随项目发布了来自 ModCloth 与 Renttherunway 两个零售网站的衣服合身度数据集。运行前需安装 PyLMNN 库并下载数据集，README 未提供直接的安装命令。
+基于 RecSys 2018 论文 Decomposing Fit Semantics for Product Size Recommendation in Metric Spaces 提出的算法实现，由协同过滤与度量学习两部分组成，用于预测服装商品不同尺码的合身度并推荐合适尺码。作者同时发布了来自 ModCloth 与 Rent the Runway 两个零售网站的衣服合身数据集。运行前需安装 PyLMNN 库并下载数据集，作者提供论文引用格式。
 
 ## 筛选速览
 
@@ -20,16 +20,16 @@
 
 ## 能力要点
 
-- 实现 RecSys 2018 论文的合身度预测算法
-- 协同过滤与度量学习组件结合预测尺码适配
-- 附带 ModCloth 与 Renttherunway 两个服装合身数据集
-- 提供论文引用格式
+- 基于 RecSys 2018 论文算法的代码实现
+- 协同过滤 + 度量学习预测服装尺码合身度
+- 附带 ModCloth 与 Rent the Runway 两个合身数据集
+- 数据集在 Kaggle 有 15.2K+ 下载
 
 ## 适用场景
 
-- 为电商服装目录构建尺码推荐功能
-- 研究服装合身度预测时复用公开数据集
-- 复现论文中的度量学习方法
+- 为电商服装顾客推荐合适尺码
+- 基于合身数据集研究尺码推荐
+- 复现 RecSys 2018 尺码推荐论文结果
 
 ## 场景标签
 
@@ -54,4 +54,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-24 · 置信度 high · 依据 README sha `3fee9eddbe6c` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-28 · 置信度 high · 依据 README sha `ab9a122a05f0` · [字段定义](../../DATASET.md)*

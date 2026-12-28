@@ -1,10 +1,10 @@
 # coolbirdzik/CB-File-Hub
 
-⭐ 23 · Dart · 推送 2026-12-27 · [GitHub](https://github.com/coolbirdzik/CB-File-Hub) · 个人维护
+⭐ 23 · Dart · 推送 2026-12-27 · [GitHub](https://github.com/coolbirdzik/CB-File-Hub) · 组织维护
 
-**跨平台一体化文件管理器：搜索标签、媒体管理、SSH/SMB 访问与本地视频实时翻译**
+**跨平台文件管理器：搜索标签、网络存储、清理与 AI 视频翻译**
 
-用 Flutter 与 Rust 构建的文件管理器，覆盖 Windows/macOS/Linux/Android，功能包括标签式文件浏览、照片视频库与无损剪辑、SSH/SFTP 客户端、SMB/FTP/WebDAV 网络共享访问、磁盘清理、应用存储分析、种子库（支持 qBittorrent/Transmission 导入）与 Google Drive/Dropbox/OneDrive 备份。AI 部分：本地 Whisper 转录加翻译模型实现播放中的实时双语字幕（38 种目标语言、100 种识别语言，本地离线处理）；CB Agent 文件助手支持自然语言查找、整理文件，操作前需确认，可接 OpenAI/Anthropic/OpenRouter/Ollama/LM Studio 或本地 GGUF 模型。提供商店安装包与源码构建路径。
+基于 Flutter 与 Rust 构建的标签页式文件管理应用，覆盖 Windows/macOS/Linux/Android。功能包括照片视频图库与层级标签、SSH/SFTP/SMB/FTP/WebDAV 网络访问、磁盘与应用存储清理、种子管理与云备份。AI 部分包括：本地实时视频字幕翻译（Whisper 语音识别 + 翻译模型，38 种目标语言，离线运行，可导出 SRT），以及 CB Agent 文件助手（自然语言搜索与管理文件，改动前先确认）。提供商店安装包与源码构建路径。
 
 ## 筛选速览
 
@@ -20,17 +20,17 @@
 
 ## 能力要点
 
-- 本地实时视频翻译字幕：Whisper 识别 100 种口语、翻译 38 种目标语言，离线处理不上云
-- CB Agent 自然语言文件助手，移动/重命名/删除前先询问确认
-- SSH 客户端（SFTP、隧道、多客户端配置导入）与 SMB/FTP/WebDAV 网络共享
-- Rust 后台线程处理重负载：README 称 10 万文件全量重扫 84.9 ms
+- 本地实时视频字幕翻译：Whisper 识别 100 种口语、翻译 38 种目标语言，离线可用并导出 SRT
+- CB Agent 自然语言文件助手：支持 OpenAI/Anthropic/OpenRouter/Ollama/LM Studio 或本地 GGUF 模型，改动文件前先确认
+- 磁盘清理与应用存储分析：区分可安全清理项，清理走回收站
+- Rust 工作线程处理重负载操作，SSH 客户端支持隧道与多种主机导入格式
 
 ## 适用场景
 
-- 在桌面播放外语视频时实时生成双语字幕
-- 通过对话让 AI 助手查找重复视频、大文件并整理标签
-- 一站式管理本地文件、SSH 服务器与网络共享
-- 清理磁盘并分析各应用占用的缓存与数据
+- 在观看外文视频时生成本地双语字幕
+- 用自然语言查找重复视频、大文件或给照片打标签
+- 通过 SSH/SFTP 与 SMB/WebDAV 集中管理本地与远程文件
+- 清理各应用缓存与残留数据、释放磁盘空间
 
 ## 场景标签
 
@@ -39,8 +39,8 @@
 ## 证据(README 行号)
 
 > L3: **The all-in-one tool for your files and media.** CB File Hub is a tabbed file manager, a photo and video gallery an
-> L58: Ask in plain language: *"find duplicate videos"*, *"show large files from last year"*, *"tag these photos"*. The ag
-> L130: |**Windows**|Microsoft Store, or the MSI installer / portable ZIP|
+> L67: ### CB Agent: AI file assistant
+> L19: ## Real-time video translation on Android and desktop
 
 ## 星数曲线
 
@@ -56,4 +56,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-20 · 置信度 high · 依据 README sha `643ef4b06344` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-28 · 置信度 high · 依据 README sha `d832e606e3be` · [字段定义](../../DATASET.md)*

@@ -1,10 +1,10 @@
 # cresohq/cresoedit
 
-⭐ 63 · Rust · GPL-3.0 · 推送 2026-12-27 · [GitHub](https://github.com/cresohq/cresoedit) · [官网](https://edit.creso.dev) · 组织维护
+⭐ 63 · Rust · GPL-3.0 · 推送 2026-12-27 · [GitHub](https://github.com/cresohq/cresoedit) · [官网](https://edit.creso.dev) · 组织维护 · 中文 README
 
-**内置多个 AI agent CLI 的原生跨平台代码编辑器**
+**原生跨平台代码编辑器，集成多个 AI 编码 agent**
 
-以 Rust/GPUI 编写、GPU 渲染的代码编辑器，提供 Linux/macOS/Windows 安装包，不基于 Electron，也非 VS Code 分支。核心机制是把九个 agent CLI（Codex、Claude Code、Cursor、Copilot、OpenCode、Pi 等）整合进同一聊天界面，可中途切换 provider 或账号；Creso Pilot 按 agent:ready 标签逐个处理 GitHub issue 并产出 PR，支持 provider 顺序回退。编辑器部分提供多光标、Git 集成、SSH 远程项目、终端任务等常规功能，Claude Code/Pi 适配器需 Node.js。
+用 Rust/GPUI 编写、GPU 渲染、不基于 Electron 与 VS Code 的代码编辑器，覆盖 Linux、macOS、Windows。核心机制是把九个 agent CLI（Codex、Claude Code、Cursor、Copilot 等）接入统一聊天界面，可在对话中切换提供方与账号；Creso Pilot 按 agent:ready 标签逐个处理 GitHub issue 并产出 PR。编辑器部分提供 Quick Open、SSH 远程项目、Git 操作、终端与任务等常规功能，文件 I/O 与索引在后台运行。
 
 ## 筛选速览
 
@@ -20,17 +20,16 @@
 
 ## 能力要点
 
-- 九个 agent CLI 集成于统一聊天 UI，支持中途切换 provider/账号
-- Creso Pilot 按 agent:ready 标签自动跑 issue 并产出 PR，含 provider 回退
-- 自定模型服务器：LM Studio/llama.cpp/Anthropic Messages API/Responses API，Ollama 本地模型
-- Whisper 离线语音输入与 Remote Companion 手机端远程控制
+- 九个 agent CLI 集成于同一聊天界面，支持会话中切换提供方与账号
+- Creso Pilot 按 agent:ready 标签逐个处理 issue，以 Git worktree 隔离运行并产出 PR
+- Rust/GPUI 原生实现，GPU 渲染，无 Electron 与 WebView
+- 支持 SSH 远程项目、内嵌 Git、终端任务与远程手机伴侣
 
 ## 适用场景
 
-- 在同一编辑器里对比使用多个编程 agent 并审查各自改动
-- 把带 agent:ready 标签的 GitHub issue 批量转成 PR
-- 用本地模型服务器（LM Studio/llama.cpp/Ollama）驱动 agent
-- 通过手机远程查看/批准 agent 的对话与工具权限
+- 在一个编辑器里同时使用多个 AI 编码 agent 并对比改动
+- 把带标签的 GitHub issue 批量交给 agent 生成 pull request
+- 通过手机远程查看、审批和暂停 agent 会话
 
 ## 场景标签
 
@@ -56,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-26 · 置信度 high · 依据 README sha `fd58e8c26c87` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-28 · 置信度 high · 依据 README sha `10ada7b496c6` · [字段定义](../../DATASET.md)*

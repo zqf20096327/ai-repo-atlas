@@ -2,9 +2,9 @@
 
 ⭐ 20 · Python · Apache-2.0 · 推送 2026-12-27 · [GitHub](https://github.com/sandbaseai/sandbase) · [官网](https://www.sandbase.ai) · 组织维护 · 中文 README
 
-**一个 API key 接入 2,000+ 模型与数据 API 的 agent 构建平台**
+**给开发者提供 4500+ 模型与数据 API 的聚合目录、SDK 与 Agent 运行环境**
 
-SandBase 提供统一 API key 的模型与数据 API 聚合平台：内置 discover/inspect/run 工具的 agent 在隔离沙箱中自主查找并调用目录内的 500+ AI 模型与 2,200+ 数据 API（社交、搜索、SEO、电商、金融等 150+ 平台）。接口兼容 OpenAI Agents API、Chat Completions 与 Anthropic Messages 格式，沙箱兼容 E2B SDK。提供 Python/TypeScript/Go 无依赖 SDK、CLI/MCP、OpenAPI 3.1 文件与每日刷新的价格目录。沙箱、agent 与每日 100 次数据 API 调用免费，其余按标价计费。
+本仓库包含 SandBase 平台的 Python/TypeScript/Go SDK、示例与每日更新的 API 目录快照，收录 850+ AI 模型与 3700+ 数据 API（社媒、搜索/SEO、电商、金融等 350+ 平台）。所有能力通过统一 `POST /v1/run` 调用，端点与 OpenAI SDK 兼容，同时接受 Anthropic 与 Gemini 请求格式；Agent 遵循 OpenAI Agents API，自带沙箱（兼容 E2B SDK）与 discover/inspect/run 工具。沙箱、Agent 与每日 100 次数据 API 调用免费，其余按目录中的结构化价格表计费。
 
 ## 筛选速览
 
@@ -20,27 +20,27 @@ SandBase 提供统一 API key 的模型与数据 API 聚合平台：内置 disco
 
 ## 能力要点
 
-- 2,000+ 模型与数据 API 统一 `/v1/run` 调用，每日价格目录刷新并留 git 历史记录
-- Agent 默认携带 discover/inspect/run 工具，支持会话、HTTP Service 与 Schedule 部署
-- 兼容 OpenAI Agents API 与官方 OpenAI SDK，沙箱兼容 E2B SDK（改 E2B_API_URL 即可）
-- 提供 llms.txt 与 CLI/MCP 供 AI 编码助手直接接入
+- 4,500+ 模型与数据 API 统一 `POST /v1/run` 调用，目录每日刷新并记录价格历史
+- Python/TypeScript/Go 三语言无依赖 SDK，附 OpenAPI 3.1 规范与四种语言示例
+- Agent 遵循 OpenAI Agents API，默认带 discover/inspect/run 工具并在兼容 E2B SDK 的沙箱中运行
+- 沙箱、Agent 与每日 100 次数据 API 调用免费，价格表按参数预计算
 
 ## 适用场景
 
-- 用一个 key 在应用里直接调用 LLM、图像/视频模型与各平台数据 API
-- 构建能自主寻找并调用工具的个人 agent
-- 在 Claude Code、Codex、Cursor 中通过 MCP 调用目录内 API
-- 作为 API 提供方通过 pull request 接入平台
+- 为个人 Agent 一键接入 4500+ 模型与数据 API
+- 在自己的应用中用同一个 key 直接调用模型、搜索或社媒数据接口
+- 用 new-api/one-api/LiteLLM 做网关中转时读取导出的价格文件
+- 离线浏览与检索目录快照、比较不同定价档位的请求成本
 
 ## 场景标签
 
-`模型网关` `Agent 框架` · 领域:Agent 开发
+`模型网关` · 领域:Agent 开发
 
 ## 证据(README 行号)
 
-> L20: Create an agent, give it a job, get the answer. Every agent can find and call any of the 2,000+ models and APIs on 
-> L44: Keep the conversation going with `sb.send(reply["session_id"], "...")`. When the agent is ready, deploy it as an HT
-> L52: |🤖 **A job**|Sessions, HTTP Services and Schedules on the OpenAgentCore runtime, called through the OpenAI Agents A
+> L32: This repository contains SDKs, examples and the daily catalog snapshot. Use the CLI repository to install and conne
+> L61: Create an agent, give it a job, get the answer. Every agent can find and call any of the 4,500+ models and APIs on 
+> L233: **Is SandBase OpenAI-compatible?** Yes. Chat Completions, Responses and the Agents API work with the official Open
 
 ## 星数曲线
 
@@ -56,4 +56,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-11-20 · 置信度 high · 依据 README sha `f7ef1a014cf5` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-28 · 置信度 high · 依据 README sha `374f7d9546e7` · [字段定义](../../DATASET.md)*

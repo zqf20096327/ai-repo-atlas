@@ -2,9 +2,9 @@
 
 ⭐ 83 · Python · Apache-2.0 · 推送 2026-12-27 · [GitHub](https://github.com/lgarciamarrero92/ha-nilm) · [官网](https://ha-nilm.bigwicho.com/) · 个人维护
 
-**Home Assistant 本地 NILM：从总电表推测各电器活动与能耗**
+**Home Assistant 用户：由总功率传感器本地估计各电器用电与活动**
 
-面向 Home Assistant 用户的无侵入负荷监测（NILM）工具，由两个服务组成：NILM 推理服务监控总电表传感器，实时发布各电器的功率、累计能耗与开关状态实体；NILM Training Server 在引导式训练阶段从 Home Assistant 历史数据学习电器模式，返回训练后的嵌入与阈值。支持以 Home Assistant OS 应用或 Docker 容器部署，全流程本地运行。限制：训练范围仅限前 7 天历史，实时实体约每 8 秒更新，输出为估算值而非分电器计量。
+为 Home Assistant 提供的非侵入式负荷监测（NILM）方案：以一个总功率传感器和 HA 历史记录为输入，通过短时引导式训练学习电器模式，再实时估计各电器的开关状态、功率与累计能耗，并发布为实体供仪表盘、自动化与能源面板使用。由两个服务组成：NILM 推理服务与 NILM Training Server 训练服务，二者可分别以 HA OS 应用或 Docker 容器运行；训练范围限最近 7 天，实体约每 8 秒更新。README 明确其输出为估计值而非直接分路计量。
 
 ## 筛选速览
 
@@ -20,16 +20,16 @@
 
 ## 能力要点
 
-- 单一总电表传感器推测各电器活动、能耗与占比
-- 训练与推理分离：训练完成后可停用训练服务仅保留推理
-- 支持分相/多相供电的多个总电表传感器
-- 本地运行，实体可直接用于仪表盘、自动化与能源面板
+- 由单一总功率传感器估计各电器活动与能耗，全部本地运行
+- 训练与推理拆分为两个服务，模型训练完成后可停用训练服务
+- 支持单相与多相/多传感器电表，可分别查看或聚合显示
+- 提供 UI 完成传感器选择、训练任务管理与预测预览
 
 ## 适用场景
 
-- 不想给每台设备装计量插座，用总电表估算各电器用电
-- 在 Home Assistant 仪表盘查看各电器实时开关与能耗占比
-- 训练自家电器模型后接入自动化与能源工作流
+- 无需逐个安装智能插座即可了解各电器耗电占比
+- 在 HA 能源面板和仪表盘中展示估计的电器用电
+- 基于估计的电器开关实体搭建自动化
 
 ## 场景标签
 
@@ -37,9 +37,9 @@
 
 ## 证据(README 行号)
 
-> L11: HA-NILM learns your appliance patterns during a short guided training phase, then uses them to estimate real-time a
-> L49: - Runs live NILM inference.
-> L144: - `NILM Training Server` handles heavier ML training workloads.
+> L15: HA-NILM learns your appliance patterns during a short guided training phase, then uses them to estimate real-time a
+> L30: NILM estimates appliance behavior from one aggregate mains power sensor. It provides useful estimation, not direct 
+> L57: - Runs live NILM inference.
 
 ## 星数曲线
 
@@ -55,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-10-24 · 置信度 high · 依据 README sha `e1c3c211a819` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-28 · 置信度 high · 依据 README sha `79e8dc82e708` · [字段定义](../../DATASET.md)*

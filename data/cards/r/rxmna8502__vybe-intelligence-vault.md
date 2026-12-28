@@ -2,9 +2,9 @@
 
 ⭐ 27 · MIT · 推送 2026-12-27 · [GitHub](https://github.com/rxmna8502/vybe-intelligence-vault) · [官网](https://rxmna8502.github.io/vybe-intelligence-vault/) · 个人维护
 
-**面向 AI 工程师的自动更新知识库：索引 Agent/RAG/MCP 资源**
+**AI 工程知识的自更新索引库：给开发者提供经验证的 agent/RAG/MCP 资源**
 
-一个自更新的开源知识库，按 4 小时节奏收割并索引经模式校验的 AI Agent、RAG 架构、MCP 工具、开源权重模型与研究文献，含 5 万余条 canonical 节点（SQLite FTS5 索引）。数据与执行分离：本仓库只存 Markdown 节点与蓝图，收割、校验与查询核心在 vybe-engine。提供 npx vybe-vault sync 将 300 条栈规则注入 .cursorrules/AGENT.md/.windsurfrules，并可通过 MCP Server 接入 Claude Desktop、Cursor、Windsurf，或用 Python FastMCP 适配器查询同一数据库。
+以数据仓库形式维护的 AI 工程知识索引：收录的 Markdown 节点须经 JSON Schema 2020-12 校验门（严格 frontmatter、规范标识、去重哈希、可复现性检查），按 AI Agents、RAG、模型发布、工具与研究五类组织，每 4 小时通过增量采集生成版本化 release。配套 `npx vybe-vault sync` CLI 可将 300 条堆栈规则注入 `.cursorrules`/`AGENT.md` 等文件，并提供连接 Claude Desktop、Cursor、Windsurf 的 MCP 服务器与 Web 浏览界面。仓库本身只存数据与蓝图，采集与校验核心在另一个仓库 `vybe-engine`。
 
 ## 筛选速览
 
@@ -20,26 +20,26 @@
 
 ## 能力要点
 
-- 每 4 小时增量收割，JSON Schema 2020-12 门禁校验与 SHA-256 去重
-- npx vybe-vault sync 将 300 条栈规则注入 .cursorrules/AGENT.md/.windsurfrules
-- 零安装 MCP 集成（Node 与 Python FastMCP 适配器共享同一 SQLite FTS5 查询核心）
-- 含 8 个 7 天冲刺与 6 个生产栈蓝图
+- Schema 门（JSON Schema 2020-12 + Pydantic v2）强制校验每个节点
+- SHA-256 内容哈希去重：51,061 个原始文件收敛为 50,924 个规范节点
+- `npx vybe-vault sync` 将规则注入 .cursorrules/AGENT.md/.windsurfrules
+- 零克隆 MCP 集成与 SQLite FTS5 全文检索（bm25 排序）
 
 ## 适用场景
 
-- 为 Cursor/Claude Desktop 等 IDE 与客户端注入经过校验的 AI 架构知识
-- 检索 AI Agent、RAG、MCP 工具的经去重整理资源
-- 按 7 天冲刺蓝图学习 AI 工程（Agent/RAG/LLMOps 等）
-- 提交自己的 AI 工具或技能进入索引
+- 为 IDE 或 agent 提供经过校验的 AI 架构知识索引
+- 按分类查找 agent、RAG、MCP 工具与前沿研究资料
+- 提交自建的 AI 库/论文/工具进入自动化校验的索引流程
 
 ## 场景标签
 
-`精选清单` `教程课程` · 领域:学习与行业
+`精选清单` · 领域:学习与行业
 
 ## 证据(README 行号)
 
+> L4: ### *Schema-Gated AI Intelligence Index, Live Agent Memory & Canonical Knowledge Graph*
 > L6:  A living, self-updating intelligence vault indexing verified AI Agents, RAG Architectures, MCP Tooling, Open-Weight
-> L31: *Detects your local stack (Node/TypeScript, Python, Next.js, LangGraph, vLLM, FastMCP, etc.), fetches only the ligh
+> L41: 1. **`vybe-intelligence-vault` (This Repository — Pure Data & Blueprints):** Holds canonical, human-readable Markdo
 
 ## 星数曲线
 
@@ -55,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-21 · 置信度 high · 依据 README sha `23af06406477` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-28 · 置信度 high · 依据 README sha `fa058244eaa5` · [字段定义](../../DATASET.md)*

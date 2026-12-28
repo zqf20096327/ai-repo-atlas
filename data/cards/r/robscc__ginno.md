@@ -4,7 +4,7 @@
 
 **本地优先的个人 AI Agent 桌面应用，数据不出本机**
 
-将多 Agent 聊天与编排、工具/权限/技能/MCP/hooks、可视化 Workflow Studio（DSL 编译为 LangGraph 状态图）、本地知识库（索引 Obsidian vault 并带引用回答）、后台任务与长程目标等能力打包为一个桌面应用。无数据库、无账号、无云同步，全部状态以 JSON/Markdown 文件存于 ~/.ginno。技术栈为 Tauri 2 + Next.js + Python/FastAPI。macOS 提供 .dmg 下载，或从源码构建。
+将 AI Agent 所需能力整合为一个桌面应用：多 Agent 对话与编排（中途切换、子 Agent 依赖图、后台工作会话）、提问中继机制、任务面板、工具/权限/技能/MCP/hooks 内置、可视化 Workflow Studio（版本化 DSL 编译为 LangGraph 状态图）、索引 Obsidian 笔记的本地知识库（答案带引用）。无数据库、无账号、无云同步，状态以 JSON/JSONL/Markdown 存于 ~/.ginno/。用户自带模型密钥（OpenAI/Anthropic/DeepSeek 或兼容端点），本应用仅作客户端。目前标注为早期阶段，API 与 UI 仍会变动。
 
 ## 筛选速览
 
@@ -20,26 +20,25 @@
 
 ## 能力要点
 
-- 多 Agent 编排：会话中切换 Agent、子 Agent 依赖图、后台 worker 会话
-- 可视化 Workflow Studio，DSL 编译为 LangGraph 状态图并带实时运行观察器
-- 全文件存储（无 DB/账号/云同步），文件夹可复制迁移、可 git 管理
-- 本地知识库索引 Obsidian vault，回答附带引用出处
+- 多 Agent 编排：子 Agent 依赖图、后台工作会话、提问中继（一次性凭据）
+- 可视化 Workflow Studio：DSL 编译为 LangGraph 状态图并带实时运行观察
+- 本地知识库索引 Obsidian vault，回答附带引用
+- 全文件存储，无数据库/账号/云同步，目录可拷贝迁移
 
 ## 适用场景
 
-- 在本地桌面一站式使用带工具与权限管理的 AI Agent
-- 对自己的 Obsidian 笔记库进行带引用的检索问答
-- 编排可视化工作流并委托后台 Agent 执行长任务
-- 希望 API key 与数据完全留在本机的场景
+- 在本机运行个人 AI Agent 处理长时任务与目标
+- 索引 Obsidian 笔记做带引用的本地问答
+- 用可视化工作流搭建可版本化的 Agent 流程
 
 ## 场景标签
 
-`AI 助手` `多智能体` `工作流自动化` `知识库管理` · 领域:Agent 开发
+`Agent 框架` `多智能体` `知识库管理` `AI 助手` · 领域:Agent 开发
 
 ## 证据(README 行号)
 
 > L3: **A local-first personal AI agent that runs on your own machine.**
-> L30: - 🔀 **Visual Workflow Studio** — a versioned DSL you compile into a LangGraph state graph, with a live run observer
+> L19: Ginno turns the capabilities an AI agent should have into a **complete desktop app**,
 
 ## 星数曲线
 
@@ -55,4 +54,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-21 · 置信度 high · 依据 README sha `b0efe96acffa` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-28 · 置信度 high · 依据 README sha `ec7249efd9a9` · [字段定义](../../DATASET.md)*

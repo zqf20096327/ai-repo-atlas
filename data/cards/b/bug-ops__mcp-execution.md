@@ -2,9 +2,9 @@
 
 ⭐ 48 · Rust · Apache-2.0 · 推送 2026-12-27 · [GitHub](https://github.com/bug-ops/mcp-execution) · 组织维护
 
-**给 AI agent 用的 MCP 服务器到 TypeScript SDK 生成器**
+**把 MCP 服务器生成为 TypeScript SDK 的 CLI，节省模型上下文**
 
-Rust 编写的 CLI：内省 MCP 服务器后生成每个工具一份的 TypeScript 文件、仅含签名的 catalog.ts 和运行时桥接，模型读签名后写脚本调用工具，只将脚本输出带回上下文，以减少中间结果占用的 token。支持逐工具直接调用、脚本批量执行（带超时、输出上限、退出码、dry-run 与 restrict 限制），可生成 SKILL.md。生成文件需 Node.js 24.7+、Bun 或 Deno 运行；从源码构建需 Rust 1.100+。
+Rust 编写的命令行与库集合：内省 MCP 服务器后按工具生成 TypeScript 文件、类型签名目录 catalog.ts 和运行时桥，模型只需读取签名并编写脚本调用工具，脚本内循环、联接与大数据留在代码中，仅输出进入模型上下文。提供 stats 命令估算各级文本的 token 开销，并生成 SKILL.md 供 Claude Code 加载；支持从 Claude Code 多级配置发现服务器，带定义摘要校验与项目服务器审批机制。生成文件需 Node.js 24.7.0+（或 Bun/Deno）运行。
 
 ## 筛选速览
 
@@ -20,16 +20,16 @@ Rust 编写的 CLI：内省 MCP 服务器后生成每个工具一份的 TypeScri
 
 ## 能力要点
 
-- 内省 MCP 服务器生成带类型的 TypeScript SDK 与类型签名 catalog
-- 脚本模式让循环、join 与大结果留在代码中，仅输出进入模型上下文
-- 提供 stats 命令估算各级别上下文字节与 token 占用
-- 脚本执行带超时、输出截断、dry-run 策略与 restrict 文件/网络限制
+- 内省 MCP 服务器生成带类型的 TypeScript 工具文件与 catalog.ts 签名目录
+- stats 命令输出各级文本字节数与估算 token 数
+- 生成 SKILL.md 技能文件，支持加载时刷新 catalog 并预审批命令
+- 服务器定义摘要校验：定义变更时拒绝调用并要求重新生成
 
 ## 适用场景
 
-- 为 Claude 等宿主生成 MCP 工具的 TypeScript SDK
-- 一次脚本完成列表遍历、分页或多工具 join，减少模型往返
-- dry-run 与策略文件控制脚本对写操作的执行
+- 为 Claude Code 接入的 MCP 服务器生成可编程调用的工具 SDK
+- 用单个脚本批量调用工具、跨工具联接或过滤大结果以减少上下文占用
+- 为团队仓库分发带审批与凭据校验的 MCP 服务器配置
 
 ## 场景标签
 
@@ -39,7 +39,7 @@ Rust 编写的 CLI：内省 MCP 服务器后生成每个工具一份的 TypeScri
 
 > L10: Turn any MCP server into a typed TypeScript SDK that a model programs against. Loops, joins and large results stay 
 > L22: `mcp-execution-cli generate` introspects a server and writes one TypeScript file per tool, a type-only `catalog.ts`
-> L37: Some hosts offer their own code execution mode for MCP tools. This project does not replace it: it produces the typ
+> L151: mcp-execution-cli generate --from-config github
 
 ## 星数曲线
 
@@ -55,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-27 · 置信度 mid · 依据 README sha `c6f5b5b97adc` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-28 · 置信度 mid · 依据 README sha `306e2f4534b4` · [字段定义](../../DATASET.md)*

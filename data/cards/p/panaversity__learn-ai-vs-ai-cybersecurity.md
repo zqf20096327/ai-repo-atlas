@@ -2,9 +2,9 @@
 
 ⭐ 20 · Python · MIT · 推送 2026-12-27 · [GitHub](https://github.com/panaversity/learn-ai-vs-ai-cybersecurity) · 组织维护
 
-**37 步实战训练营：构建 AI 防守者与安全红队攻击者**
+**37 步实战训练营：构建 AI 防守与 AI 攻击系统学习网络安全**
 
-Panaversity 的实战训练营（课程代码 FDE-561），共 37 步、7 个里程碑与 3 个考试步骤，网络知识从零教起。学员在自己封闭的实验环境中构建 AI 防守 agent（Sentinel，部署于 Cloudflare 持续监控告警）与红队攻击框架（Raider，在授权范围内自主执行），并进行 AI 对 AI 演练。要求 16 GB 内存笔记本与 AI 编码 agent，每步签署 ETHICS.md 并有 SCOPE.md 范围限制。课程面向 Cisco CCNA、CompTIA SecAI+ 与 PCCD-F 认证准备。
+Panaversity 出品的实战型网络安全训练营（课程代码 FDE-561）：学员在本地封闭实验环境中构建 AI 防守系统 Sentinel（部署于 Cloudflare 持续运行）与受控的 AI 攻击工具 Raider，通过红蓝对抗学习网络与安全防护，覆盖网络、服务器、身份、邮件、云与企业 AI 系统。共 37 步、7 个里程碑，网络知识从零教授，并对应 Cisco CCNA、CompTIA SecAI+ 与 PCCD-F 认证准备。要求 16GB 内存的笔记本与 AI 编码代理（OpenCode 或 Claude Code），需签署 ETHICS.md 并遵守 SCOPE.md 范围约束。
 
 ## 筛选速览
 
@@ -20,16 +20,16 @@ Panaversity 的实战训练营（课程代码 FDE-561），共 37 步、7 个里
 
 ## 能力要点
 
-- Sentinel AI 防守者：监控告警、分诊调查并提议遏制，系统变更需人工批准
-- Raider 攻击框架：仅攻击自己的实验环境，每条命令带范围检查
-- 37 步课程结构：33 个构建步骤、7 个里程碑、3 个考试步骤
-- 面向 PCCD-F、Cisco CCNA 与 CompTIA SecAI+ 认证准备
+- 37 步课程含 7 个构建里程碑与 3 个考核步骤
+- 构建 Sentinel（AI 防守）与 Raider（受控 AI 攻击）进行红蓝对抗
+- Sentinel 基于代理工厂栈构建并部署至 Cloudflare 24/7 运行
+- 对应 PCCD-F、Cisco CCNA、CompTIA SecAI+ 认证准备
 
 ## 适用场景
 
-- 从零学习网络与网络安全并动手搭建 AI SOC
-- 在自己的封闭实验环境中做红蓝对抗演练
-- 准备网络安全方向认证考试
+- 从零学习网络与网络安全并准备相关认证
+- 在本地实验环境中搭建 AI 安全运营中心（SOC）
+- 以红蓝对抗方式练习检测与处置 AI 驱动的攻击
 
 ## 场景标签
 
@@ -38,8 +38,7 @@ Panaversity 的实战训练营（课程代码 FDE-561），共 37 步、7 个里
 ## 证据(README 行号)
 
 > L3: # AI vs. AI in the Hackpocalypse: Hands-On Ethical Hacking and Cyber Defense
-> L7: **In short:** 37 steps, with 7 build milestones and 3 exam steps. Networking is taught from zero. Prepares you for P
-> L91: |**What you need**|A laptop with 16 GB of memory (the target minimum, still being tested on Windows and Intel Macs)
+> L91: |**Prepares you for**|PCCD-F (Panaversity Certified Cyber Defender: Foundations), and through it Cisco's CCNA and C
 
 ## 星数曲线
 
@@ -55,4 +54,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-27 · 置信度 high · 依据 README sha `02b677648d0e` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-28 · 置信度 high · 依据 README sha `3d6251bf4480` · [字段定义](../../DATASET.md)*

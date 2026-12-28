@@ -2,9 +2,9 @@
 
 ⭐ 51 · Lua · MIT · 推送 2026-12-27 · [GitHub](https://github.com/Project-Ptolemy/ProjectUAI) · [官网](https://project-ptolemy.github.io/ProjectUAI/) · 个人维护
 
-**在 Roblox 内运行的通用 AI agent 工作区，接任意 OpenAI 兼容服务**
+**Roblox 内运行的通用 AI agent 工作区：检查与自动化游戏环境**
 
-开源的 Roblox 内 AI 工作区：通过 executor 加载发布客户端，用户在游戏内配置模型服务后可对话、检查游戏状态、生成脚本并运行工具，采用 Claude Code 式 agent 循环。功能包括本地知识库（Master Vault）、微目标任务管理、子代理委托、UI 模组、代码工作区，以及可选的本地桥接（浏览器 Cowork、MCP、Obsidian）。工具调用有权限模式（Allow everything / Ask first），服务限额按 RPM 配置。需 Roblox executor 运行，服务由用户自带 API key。
+嵌入 Roblox 客户端的开源 AI 工作区，提供 Claude Code 风格的 agent 循环：用户选择 OpenAI 兼容服务商或自定义端点接入模型（BYOK，默认不自动添加任何 provider），通过原生工具让模型检查游戏、生成脚本并执行。功能包括本地 Markdown 知识库（Master Vault）、微目标任务分解、子代理权限分级（只读/完全访问）、代码工作区，以及可选的本地桥接（浏览器 Cowork、MCP、Obsidian）。支持工具调用审批模式与按服务商限流。通过 executor 加载发布脚本运行，提供 Windows 桌面端自动发现。
 
 ## 筛选速览
 
@@ -20,26 +20,25 @@
 
 ## 能力要点
 
-- 在 Roblox 客户端内运行 agent 循环，检查游戏环境并通过原生工具执行操作
-- 接入 OpenAI 兼容服务或自定义端点，无内置强制服务，BYOK
-- 工具调用权限模式：Allow everything 与 Ask first 审阅
-- 本地桥接提供 MCP 访问、浏览器工作区与 Obsidian 支持
+- Claude Code 风格 agent 循环，通过原生工具检查与操作 Roblox 环境
+- 接入任意 OpenAI 兼容 provider 或自定义端点，BYOK 模式
+- 子代理权限分级：Read only / Full access，继承父会话工具范围
+- 可选本地桥接：MCP 访问、浏览器 Cowork、Obsidian vault 支持
 
 ## 适用场景
 
-- 在 Roblox 中用 AI 检查并自动化游戏环境操作
-- 让 agent 按目标分解微目标并委托子代理执行任务
-- 在游戏内构建和维护可搜索的脚本知识库
+- 在 Roblox 内用对话让 AI 生成并执行自动化脚本
+- 用 Master Vault 沉淀可搜索的技术知识与修复记录
+- 将客户端嵌入宿主脚本为游戏接入 agent 能力
 
 ## 场景标签
 
-`编码 Agent` `Agent 框架` `工作流自动化` · 领域:Agent 开发
+`编码 Agent` · 领域:编码与开发
 
 ## 证据(README 行号)
 
 > L6: An open-source AI workspace inside Roblox: chat with your chosen model, inspect
-> L7: the game, build scripts, and run tools. Use it on its own or embed it in a host script.
-> L21: 2. Open **Providers**, add a service from the library, and select a model.
+> L17: loadstring(game:HttpGet("https://raw.githubusercontent.com/Project-Ptolemy/ProjectUAI/main/dist/uai.lua"))()
 
 ## 星数曲线
 
@@ -55,4 +54,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-27 · 置信度 high · 依据 README sha `8081a19db196` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-28 · 置信度 mid · 依据 README sha `92a16fb7120c` · [字段定义](../../DATASET.md)*

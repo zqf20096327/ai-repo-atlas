@@ -2,15 +2,15 @@
 
 ⭐ 38 · TypeScript · MIT · 推送 2026-12-27 · [GitHub](https://github.com/freelensapp/freelens-ai-extension) · [官网](https://freelens.app/) · 组织维护
 
-**Freelens 的 Kubernetes 集群 AI 聊天扩展，靠 LLM API 或本地模型运行**
+**Freelens 的 Kubernetes 集群 AI 助手扩展：用自然语言查询和操作集群**
 
-面向 Freelens 用户的扩展：在每个集群中提供 AI agent 聊天，用自然语言询问集群状况，agent 读取资源、日志与事件并给出解释，变更前按审批模式请求确认。agent 与 Kubernetes 工具内置在扩展中，无需额外安装 agent 或服务器；只需一个支持 tool calling 的 LLM API，可接本地 Ollama/LM Studio、LiteLLM 网关或 OpenAI/Anthropic/Gemini。限制：依赖 Freelens >= 2.2.0，模型必须支持工具调用，本地模型上下文建议 16k 以上。
+作为 Freelens 的扩展提供集群内 AI 聊天 Agent：Agent 自带读取资源、日志、事件及增删改查 Kubernetes 资源的工具，也可调用 kubectl 和 helm；每次变更默认需用户批准，支持 Manual/Accept edits/Auto/YOLO 四种授权级别。只需一个支持工具调用的 LLM API，Agent 与工具内置于扩展，无需另装服务。API key 经系统密钥库加密存储，对话按集群持久化并支持上下文压缩与费用估算。
 
 ## 筛选速览
 
 | 维度 | 判定 | 备注 |
 |---|---|---|
-| AI 角色 | `ai-enhanced` | 去掉 AI 部分产品仍成立 |
+| AI 角色 | `ai-native` | 本体是模型或模型工具 |
 | 许可风险 | `permissive` | MIT |
 | 部署形态 | `library` | 以包/库形式分发 |
 | 模型依赖 | local-ok | 支持本地模型 |
@@ -20,26 +20,27 @@
 
 ## 能力要点
 
-- 内置 agent 与 Kubernetes 工具，无需另装服务端
-- 支持本地模型（Ollama/LM Studio）、网关与云端 API 三类接入
-- 四级审批模式（Manual/Accept edits/Auto/YOLO），变更前展示 YAML 或 diff
-- 可选接入 MCP 服务器扩展工具
+- Agent 内置 Kubernetes 工具：任意资源 CRUD、Pod 日志过滤、扩缩容与就地改资源
+- 变更前逐项审批，四级授权模式（Manual 到 YOLO）
+- 支持 OpenAI/Anthropic/Gemini API、Ollama/LM Studio 本地模型及 LiteLLM 网关
+- API key 经 macOS Keychain/DPAPI/GNOME Keyring 等系统密钥库加密
 
 ## 适用场景
 
-- 用自然语言排查 pod 失败等集群问题
-- 让 agent 代为执行资源增删改并逐项审批
-- 在本地模型上离线分析集群日志与事件
-- 为 Event 警告一键生成解释分析
+- 用自然语言排查 Pod 失败原因并查看相关日志
+- 让 Agent 生成并经我确认后修改集群资源
+- 通过本地 Ollama 模型离线查询集群状态
+- 对单个对象用 Ask AI 提出预设的上下文问题
 
 ## 场景标签
 
-`聊天机器人` · 领域:对话与助手
+`AI 助手` `聊天机器人` · 领域:对话与助手
 
 ## 证据(README 行号)
 
 > L11: Freelens AI is a chat with an AI agent in every cluster of
 > L16: **All it needs is an LLM API.** The agent and its Kubernetes tools are part of the
+> L17: extension, so there is no other AI agent, command line tool or server to install.
 
 ## 星数曲线
 
@@ -55,4 +56,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-27 · 置信度 mid · 依据 README sha `17a2517c2526` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-28 · 置信度 mid · 依据 README sha `5cb83163eca1` · [字段定义](../../DATASET.md)*

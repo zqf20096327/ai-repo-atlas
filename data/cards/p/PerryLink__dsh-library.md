@@ -1,16 +1,16 @@
 # PerryLink/dsh-library
 
-⭐ 36 · JavaScript · Apache-2.0 · 推送 2026-12-27 · [GitHub](https://github.com/PerryLink/dsh-library) · [官网](https://www.npmjs.com/package/dsh-library) · 组织维护 · 中文 README
+⭐ 36 · JavaScript · Apache-2.0 · 推送 2026-12-27 · [GitHub](https://github.com/PerryLink/dsh-library) · [官网](https://www.npmjs.com/package/dsh-library) · 个人维护 · 中文 README
 
-**DeepSeek Harness 的本地文档知识库插件：带引用编号可逐条核验**
+**DeepSeek Harness 的本地文档知识库插件：带引用可核验的检索**
 
-面向 DeepSeek Harness 的社区插件，将本地 Markdown、纯文本、PDF 与 Word 文档切片、嵌入后写入宿主存储域，提供 BM25+语义 RRF 混合检索、MMR 多样性重排、相关性过滤与中段丢失规避，返回带 [n] 来源标记的结果页并注入 agent；配套 library_cite_check 引用逐条核验与 library_remove 删除残留探针。默认确定性哈希嵌入，零模型下载、零网络请求，可完全离线运行；可通过 Ollama 或 OpenAI 兼容端点升级语义嵌入。
+面向 DeepSeek Harness（>=0.4.0-rc.1）的社区插件，将本地 .md/.txt/.pdf/.docx 导入为带 [n] 引用编号的检索库：滑窗切片后写入宿主 dsh_library 存储域（JSON/SQLite），检索时融合 BM25 与语义 RRF、MMR 多样性重排、相关性过滤与中段丢失规避。默认零模型下载零网络请求（确定性哈希嵌入），可选配本地 Ollama 或 OpenAI 兼容嵌入端点。配套 library_cite_check 引用核验、library_diagnose 索引诊断与 library_remove 清除残留探针。
 
 ## 筛选速览
 
 | 维度 | 判定 | 备注 |
 |---|---|---|
-| AI 角色 | `ai-native` | 本体是模型或模型工具 |
+| AI 角色 | `ai-ecosystem` | LLM/agent 周边工具 |
 | 许可风险 | `permissive` | Apache-2.0 |
 | 部署形态 | `library` | 以包/库形式分发 |
 | 模型依赖 | local-ok | 支持本地模型 |
@@ -20,16 +20,16 @@
 
 ## 能力要点
 
-- BM25+语义 RRF 混合检索、MMR 重排与中段丢失规避（最强切片钉在首尾）
+- 混合检索管线：BM25+语义 RRF、MMR 重排、相关性阈值过滤、中段丢失规避
+- 默认零模型下载零网络请求，内置确定性哈希与词法数学引擎可完全离线运行
 - library_cite_check 对回答中的 [n] 引用逐条输出有效/无效判定
-- 默认确定性哈希嵌入，零模型下载、零网络请求，离线可用
-- library_remove 用确定性签名探测删除后索引残留
+- library_remove 用确定性签名探测删除残留并如实报告
 
 ## 适用场景
 
-- 把本地 Markdown/PDF/Word 资料导入 agent 作为可核验检索库
-- 要求回答带 [n] 引用编号并逐条校验出处
-- 离线环境下构建本地文档知识库
+- 把本地 Markdown/PDF/Word 资料导入 agent 可检索的知识库
+- 要求 agent 回答带 [n] 引用并逐条核验出处
+- 审计知识库索引质量与删除是否彻底
 
 ## 场景标签
 
@@ -37,8 +37,9 @@
 
 ## 证据(README 行号)
 
-> L24: `dsh-library` 面向 DeepSeek Harness 提供开箱即用的本地文档知识库：按路径导入 `.md`、`.txt`、`.pdf` 与 `.docx` 文档，经滑窗切片与本地嵌入后写入宿主的 `dsh_libra
-> L51: |**外部调用与费用**|`Free`（默认零网络请求；可选配本地 Ollama 或 OpenAI 兼容 `/embeddings` 端点）|
+> L12: DSH `>=0.4.0-rc.1 <0.5.0-0`（已验证 `v0.4.0-rc.1`） · Node `>=24.9.0 <25 || >=26.13.1` · Apache-2.0 · 社区插件，与 DeepSeek 官方
+> L28: `dsh-library` 面向 DeepSeek Harness 提供开箱即用的本地文档知识库：按路径导入 `.md`、`.txt`、`.pdf` 与 `.docx` 文档，经滑窗切片与本地嵌入后写入宿主的 `dsh_libra
+> L61: - **高质量混合检索**：`library_search` 默认采用 **BM25 + 语义倒数排名融合（RRF）**、可审计的中英查询桥、MMR 多样性重排、相关性阈值过滤与**中段丢失规避**（最强切片钉在首尾）；`inje
 
 ## 星数曲线
 
@@ -54,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-27 · 置信度 high · 依据 README sha `a5e02fa13517` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-28 · 置信度 mid · 依据 README sha `f920087e1352` · [字段定义](../../DATASET.md)*

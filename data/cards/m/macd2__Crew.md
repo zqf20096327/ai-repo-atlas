@@ -1,10 +1,10 @@
 # macd2/Crew
 
-⭐ 27 · Python · Apache-2.0 · 推送 2026-12-27 · [GitHub](https://github.com/macd2/Crew) · [官网](https://crew.forgecoreai.com) · 组织维护
+⭐ 27 · Python · Apache-2.0 · 推送 2026-12-27 · [GitHub](https://github.com/macd2/Crew) · [官网](https://crew.forgecoreai.com) · 个人维护
 
-**Hermes Agent 插件：一条消息生成带证明验收的看板任务**
+**Hermes Agent 的插件：一条消息变成看板上经证明验证的工作**
 
-Hermes Agent 的插件，将一条 /crew 消息转换为看板上的任务卡片：写卡时生成目标、产物、验收命令与 token 预算的卡片契约，由协调者持有卡片直到证明命令退出码为 0 才算完成；支持最多六张卡并行、卡 stuck 时的治愈/重试/重划、本地仪表盘实时展示运行与工具调用。以 lineups JSON 定义专属团队角色，提供 Desktop 原生 UI 与浏览器仪表盘，自托管无遥测。要求 Hermes Agent 0.21.5+ 与 Python 3.11+。
+作为 Hermes Agent 的插件运行：用户发出一条 /crew 消息后，系统向用户提问澄清（最多五问，常为零），生成包含目标、产物、落地位置、完成条件、证明命令与 token 预算的卡片契约，交由协调者持有卡片直到证明命令退出码为 0，结果在同一会话中返回。提供浏览器仪表盘、Hermes Web UI 标签页与 Desktop 原生页面三种界面，支持 JSON 文件定义角色阵容（lineup），自带多个证明脚本防回归。依赖 Hermes（含 1.x），在 Windows 上有专门适配。
 
 ## 筛选速览
 
@@ -20,26 +20,26 @@ Hermes Agent 的插件，将一条 /crew 消息转换为看板上的任务卡片
 
 ## 能力要点
 
-- 卡片完成由 proof 命令退出码强制验收（tool guard 保证）
-- 一条消息扇出最多六张并行卡片，每卡设 token 硬预算
-- lineups 机制用一个 JSON 文件定义专用团队角色（内置 security/design/pentest 示例）
-- 本地仪表盘实时展示每张卡的运行、会话、工具调用与裁决
+- 卡片契约机制：目标/产物/完成条件/证明命令/token 预算
+- 协调者持有卡片直至证明命令 exit 0，结果回传同一会话
+- JSON lineup 定义专属团队角色，自带 security/design/pentest 示例
+- 浏览器仪表盘、Web UI 标签与 Desktop 原生页面共用同一 UI 源码
 
 ## 适用场景
 
-- 用一条对话指令派发并跟踪多步开发任务的完成与验收
-- 按安全/设计/渗透测试等预设角色组组建专属 agent 团队
-- 自托管环境下的多 agent 任务编排与过程可视化
+- 把一条需求消息拆成带验证的看板任务交给 agent 团队完成
+- 为安全、设计、渗透测试等场景预置专属 agent 阵容
+- 在 Hermes 中替换其自带看板，用带证明的工作流管理卡片
 
 ## 场景标签
 
-`多智能体` · 领域:Agent 开发
+`多智能体` `网络安全` · 领域:Agent 开发
 
 ## 证据(README 行号)
 
+> L7: Hermes plugin
 > L20: **The smart kanban replacement for Hermes Agent.** Hermes
-> L28: Crew asks only what it needs to deliver a good result (five questions at most, often none), writes a
-> L30: hands the card to a **coordinator** that owns it until the proof command exits 0. You get the verified
+> L29: **card contract** - goal, artifact, where it lands, *done when*, a **proof command**, a token budget - and
 
 ## 星数曲线
 
@@ -55,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-19 · 置信度 high · 依据 README sha `7cd678f1dc50` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-28 · 置信度 mid · 依据 README sha `cd1a644184d8` · [字段定义](../../DATASET.md)*

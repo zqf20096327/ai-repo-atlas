@@ -2,9 +2,9 @@
 
 ⭐ 19 · Python · MIT · 推送 2026-12-27 · [GitHub](https://github.com/lelandg/ImageAI) · 个人维护
 
-**给创作者的多服务商 AI 图像/视频生成桌面应用与 CLI**
+**面向创作者的多模型 AI 图像与视频生成桌面应用+CLI**
 
-基于 Qt/PySide6 的桌面应用与命令行工具，接入 Google Gemini、OpenAI GPT Image/DALL·E、Stability AI 及本地 Stable Diffusion 生成图像与视频；支持参考图编辑、批量生成、Real-ESRGAN 放大、成本估算、历史记录与元数据 sidecar。集成 GPT-5/Claude/Gemini/Ollama/LM Studio 做提示词增强与问答，视频管线含 FFmpeg 渲染、MIDI 同步与卡拉OK工作流，跨 Windows/macOS/Linux 运行。
+基于 Python/Qt 的桌面应用与命令行工具，调用多家云端与本地模型生成图像和视频：Google Gemini/Imagen/Veo、OpenAI GPT Image/DALL·E、Stability API 及本地 Stable Diffusion（支持 Hugging Face 模型浏览与下载）。提供 Real-ESRGAN 放大、参考图/风格控制、成本估算、历史与元数据记录，以及带 MIDI 同步与卡拉OK字幕的视频项目流水线。支持 API key、Google Cloud 等多种认证方式，跨 Windows/macOS/Linux 运行。
 
 ## 筛选速览
 
@@ -20,25 +20,26 @@
 
 ## 能力要点
 
-- 多服务商图像生成：Gemini、GPT Image/DALL·E、Stability AI 与本地 SD 可切换
-- LLM 提示词增强与问答，支持 OpenAI/Claude/Gemini/Ollama/LM Studio
-- Real-ESRGAN AI 放大，应用内一键安装，NVIDIA GPU 自动检测
-- 视频管线：文本到视频、FFmpeg 幻灯片渲染、MIDI 同步与卡拉OK字幕
+- 接入 Gemini、OpenAI、Stability API 与本地 Stable Diffusion 多类图像模型
+- 支持 Real-ESRGAN AI 放大与 NVIDIA GPU 自动检测
+- LLM 提示词增强：可选 GPT-5、Claude、Gemini、Ollama、LM Studio
+- 视频项目流水线含版本控制、FFmpeg 渲染与 MIDI 同步
 
 ## 适用场景
 
-- 用多个云/本地模型生成图像并管理提示词与成本
-- 用参考图保持角色一致性或转卡通风格
-- 制作带歌词同步与转场效果的 AI 视频
-- 排版照片书、漫画等出版物
+- 用多家人云模型批量生成并管理 AI 图像
+- 本地运行 Stable Diffusion 而不依赖 API key
+- 制作带歌词字幕与 MIDI 同步的 AI 视频
+- 排版生成照片书、漫画等出版物
 
 ## 场景标签
 
-`图像生成` `视频生成` `图像视频处理` · 领域:内容生成
+`图像生成` `视频生成` · 领域:内容生成
 
 ## 证据(README 行号)
 
 > L15: **ImageAI** is a powerful desktop application and CLI tool for AI image generation, video creation, and professiona
+> L32: - **Local Stable Diffusion** - Run models locally without API keys (GPU recommended)
 > L155: - **Multi-Provider Support** - OpenAI GPT-5, Claude, Gemini, Ollama, LM Studio
 
 ## 星数曲线
@@ -55,4 +56,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-25 · 置信度 high · 依据 README sha `92d8efb48233` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-28 · 置信度 high · 依据 README sha `087e942e55e4` · [字段定义](../../DATASET.md)*

@@ -2,9 +2,9 @@
 
 ⭐ 68 · Python · MIT · 推送 2026-12-27 · [GitHub](https://github.com/MihaiBuilds/memory-vault) · [官网](https://mihaibuilds.com) · 个人维护
 
-**给 AI 应用/会话提供持久化记忆的自托管 Postgres 记忆库**
+**为 AI 应用提供自托管持久记忆库：混合检索+MCP+知识图谱**
 
-基于 PostgreSQL 16 + pgvector 的本地优先记忆存储系统：以语义+关键词混合检索（RRF）存取决策、对话、笔记等项目上下文，通过 MCP 向 Claude 提供 recall/remember/forget 等 7 个工具，附带 React 仪表盘（Chat/Search/Graph/Ingest）、REST API 与基于 LM Studio 本地模型的带出处聊天。默认 CPU-only，嵌入用 sentence-transformers、实体抽取用 spaCy，无需 GPU。Docker 一键部署，数据留在本机；软件永久删除需手动执行 purge 命令，MCP 工具不做硬删。
+基于 PostgreSQL + pgvector 的自托管记忆层，存储决策、对话、笔记等项目上下文，提供语义+关键词混合检索（RRF 融合）。通过 MCP 暴露 recall/remember/forget 等 7 个工具供 Claude 在会话中读写记忆；另有本地 LLM 聊天（LM Studio，答案带来源）、React 仪表盘、REST API、CLI 四种客户端。嵌入与实体抽取均在 CPU 运行（sentence-transformers + spaCy），无 GPU 要求。纯删除操作被有意限制为两步确认以防 agent 误删。
 
 ## 筛选速览
 
@@ -13,35 +13,34 @@
 | AI 角色 | `ai-ecosystem` | LLM/agent 周边工具 |
 | 许可风险 | `permissive` | MIT |
 | 部署形态 | `self-host` | docker 或自建部署 |
-| 模型依赖 | — | README 未给出锁定关系 |
+| 模型依赖 | locked-api |  |
 | 硬件要求 | `cpu-ok` | |
 | 安装摩擦 | `low` | 无编译、无系统依赖或容器化 |
 | 成熟度 | — | 结构信号不足 |
 
 ## 能力要点
 
-- MCP 集成 7 个工具，Claude 可在会话中读写记忆
-- 语义+关键词混合检索，向量与全文索引同库存储
-- 知识图谱：spaCy 自动抽取实体与关系（CPU、无 LLM 调用）
-- 本地 LLM 聊天（LM Studio），每条回答附可点击出处
+- MCP 集成 7 个工具，Claude 会话中原生读写记忆
+- 单一 Postgres 库内实现向量+全文+关系数据，混合检索
+- 知识图谱自动抽取实体与关系，memory spaces 命名空间隔离
+- CPU-only 默认运行，数据留在本地自托管
 
 ## 适用场景
 
-- 让 Claude 跨会话记住项目决策与上下文
-- 自托管保存个人/团队记忆并做混合检索
-- 用本地模型离线问答自己的记忆库并核验出处
-- 通过 REST API 给自己的 AI 工具接入记忆能力
+- 让 Claude 跨会话记住项目决策与已解决问题
+- 通过本地 LLM 私有地检索自己的记忆库并核验来源
+- 为自己的 AI 应用通过 REST API 接入记忆能力
+- 按项目/领域用 memory spaces 分区管理笔记与上下文
 
 ## 场景标签
 
-`Agent 记忆` `知识库管理` `知识图谱` `RAG` · 领域:Agent 开发
+`知识图谱` `RAG` `Agent 记忆` · 领域:Agent 开发
 
 ## 证据(README 行号)
 
 > L11: **The memory database for AI applications.** Self-hosted Postgres + pgvector with hybrid search, MCP-native, and a 
-> L15: Memory Vault is the persistent layer underneath. It stores what you want your AI to remember — decisions, conversat
 > L110: - **MCP integration** — four tools (`recall`, `remember`, `forget`, `memory_status`) that Claude can use natively 
-> L144: Memory Vault exposes seven tools via the Model Context Protocol so Claude can read and write memories during any c
+> L114: - **REST API** — integrate AI memory into any application
 
 ## 星数曲线
 
@@ -57,4 +56,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-27 · 置信度 mid · 依据 README sha `e613131c7342` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-28 · 置信度 mid · 依据 README sha `a866ca25c74f` · [字段定义](../../DATASET.md)*

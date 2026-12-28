@@ -2,9 +2,9 @@
 
 ⭐ 42 · Python · MIT · 推送 2026-12-27 · [GitHub](https://github.com/geeks-accelerator/ollama-herd) · [官网](https://ollamaherd.com) · 组织维护
 
-**把自有 Mac/Linux/Windows 机器聚合成一个本地模型路由端点**
+**把自有 Mac/Linux/Windows 机器组成一个本地模型路由端点**
 
-开源 AI 路由器：将用户已有的 Apple Silicon Mac、Linux 服务器与 Windows PC 组成机群，对外提供 OpenAI/Ollama/Anthropic 兼容的单一端点，路由 LLM、嵌入、图像生成、语音转写与视觉请求。核心机制包括 8 信号评分路由、mDNS 自动发现、模型回退、容量学习、57 项健康检查与实时仪表盘。以 Python 包提供两个 CLI 入口（herd 路由器、herd-node 节点代理），无需配置文件；Apple Silicon 上额外提供 MLX 后端、图像生成与语音转写。
+提供 router（herd，FastAPI 服务）与 node（herd-node，指标采集代理）两个入口，将用户已有的 Apple Silicon Mac、Linux 服务器、Windows PC 组成统一端点，路由 LLM、embeddings、图像生成、语音转写与视觉请求。机制包括 8 信号打分路由、mDNS 自动发现、模型回退、容量学习、57 项健康检查与实时仪表盘。通过 pip 或 Homebrew 安装，无需配置文件与 Docker；图像生成与语音转写的 MLX 后端仅在 Apple Silicon 上提供，Windows 未做 CI 测试。
 
 ## 筛选速览
 
@@ -20,17 +20,17 @@
 
 ## 能力要点
 
-- 8 信号评分路由（温度/内存/队列/延迟等）+ mDNS 零配置发现
-- OpenAI/Ollama/Anthropic 兼容端点，Claude Code 与 Codex 可接入
-- 五类模型路由：LLM、视觉、嵌入、图像生成（FLUX/SD3.5）、语音转写
-- 57 项自动健康检查与按应用打标的用量分析
+- OpenAI、Ollama、Anthropic Messages 兼容的单一端点
+- 8 信号打分路由（温度、内存、队列深度、延迟等）与 mDNS 自动发现
+- 覆盖 LLM/视觉/embeddings/图像生成/语音转写五类模型的路由
+- 57 项自动健康检查与 168 槽周容量学习模型
 
 ## 适用场景
 
-- 在自有 Mac/Linux 机群上运行 Claude Code 和 Codex 等本地模型 CLI
-- 让多个 Ollama 设备聚合成单一端点供 Open WebUI 等客户端使用
-- 为团队应用按 tag 统计各应用的用量与延迟
-- 跨多台机器做负载分配，避免所有请求排队在一台机器上
+- 让 Claude Code 和 Codex 在自有硬件上的本地模型运行
+- 多台 Mac/Linux 机器组成一个本地推理集群
+- 为 Open WebUI、LangChain、Aider 等客户端提供统一 base_url
+- 按应用打标追踪各团队/应用的用量与延迟
 
 ## 场景标签
 
@@ -40,7 +40,7 @@
 
 > L8: Ollama Herd is an open-source smart AI router that turns the machines you already own (Apple Silicon Macs, Linux ser
 > L10: **Works with** Claude Code (Anthropic Messages API), Codex (OpenAI Responses API), Open WebUI, and any OpenAI- or O
-> L225: - **`herd`** — FastAPI server with scoring, queues, streaming proxy, trace store, health engine, and dashboard
+> L21: - **No config files, no Docker required, no Kubernetes**: two commands, mDNS auto-discovery (a container image is t
 
 ## 星数曲线
 
@@ -56,4 +56,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-19 · 置信度 high · 依据 README sha `d5bd2e22ea32` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-28 · 置信度 high · 依据 README sha `611d29c3948f` · [字段定义](../../DATASET.md)*

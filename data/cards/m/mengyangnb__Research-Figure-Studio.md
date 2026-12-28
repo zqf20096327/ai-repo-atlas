@@ -2,15 +2,15 @@
 
 ⭐ 27 · Python · 推送 2026-12-26 · [GitHub](https://github.com/mengyangnb/Research-Figure-Studio) · 个人维护 · 中文 README
 
-**把论文转成可逐格修改的科研框架图的编辑器与 Codex 技能**
+**为科研人员提供论文框架图生成与离线逐格编辑的 Codex skill**
 
-面向写好论文的研究者：交给 Codex 一篇论文可生成独立 HTML 方法总览图，也可离线打开编辑器手动修改。图元支持拖动、双击修改单个格子、改公式，选中后可用自然语言修改（经本机 Codex 发起独立请求，使用已有 ChatGPT 登录额度，无需额外 API Key）。离线手改与导出不调用模型。内置 47 个深度学习绘图部件与 14 个基础组件、8 组模板色卡，支持检索插入。导出独立 Python、SVG 与 PDF，Python 导出仅依赖标准库。
+以 Agent Skill 形式发布，将论文 PDF 或 LaTeX 工程交给助手，生成可逐格修改的研究框架图。核心机制是离线 HTML 编辑器：用户双击改格子、拖动模块、箭头随动，支持整稿切换构图与逐对象 AI 改图。产出四种交付物：交互 HTML、Python 标准库重绘脚本、SVG、PDF。安装方式为下载 ZIP 后通过安装脚本分发到各 agent 工具技能目录，生成新图需助手运行 Python 3.9+ 并按 requirements.txt 装依赖。公开包不含原论文图与完整参考图库。
 
 ## 筛选速览
 
 | 维度 | 判定 | 备注 |
 |---|---|---|
-| AI 角色 | `ai-enhanced` | 去掉 AI 部分产品仍成立 |
+| AI 角色 | `ai-ecosystem` | LLM/agent 周边工具 |
 | 许可风险 | `none` | — |
 | 部署形态 | `library` | 以包/库形式分发 |
 | 模型依赖 | — | README 未给出锁定关系 |
@@ -20,16 +20,16 @@
 
 ## 能力要点
 
-- 从论文生成可交互 HTML 框架图，并导出独立 Python、SVG、PDF
-- 离线编辑器支持逐格修改、拖动模块与撤销，不调用模型
-- 内置 47 个深度学习绘图部件与 14 个基础组件，可按关键词或页码检索
-- 以 Codex skill 形式安装到 ~/.codex/skills/，自然语言改图无需额外 API Key
+- 提供 HTML / Python / SVG / PDF 四种导出，HTML 支持逐格离线编辑
+- 一个 Skill 安装器适配 8 种 agent 工具（Codex、Claude Code、Cursor 等）
+- 内置 47 个科研图形与 14 个基础组件，以及 298 张参考图的构图图谱
+- 支持通过 Ctrl+K 选中对象后以一句话交给通用 Agent 修改并预览差异
 
 ## 适用场景
 
-- 为论文方法部分绘制并反复微调框架总览图
-- 与合作者共享 SVG、投稿排版用 PDF
-- 批量重绘实验示意图时导出 Python 脚本复用
+- 为自己的论文生成可编辑的方法框架图
+- 审稿或组会前统一调整图面配色与投稿排版
+- 在 Python 中批量修改图参数后重新导出 PDF
 
 ## 场景标签
 
@@ -37,8 +37,9 @@
 
 ## 证据(README 行号)
 
-> L3: **把论文画成一张能继续修改的框架图。** 交给 Codex 一篇写好的论文，拿到独立 HTML。拖动模块，改一行公式，双击改一个格子，再导出 Python、SVG 和 PDF。
-> L37: 离线手改和导出不调用模型。启动器在本机发起独立的 Codex 请求，使用已有登录和账号额度，不要求额外 API Key，也不会自动继承当前对话。提交前可以检查选区文字、邻近样式和指令。HTML 与 Python 可能保留素材、图层
+> L11:  Agent Skill
+> L70: **Windows** 解压后进入含 `SKILL.md` 的文件夹，双击 `Install-Windows.cmd`。**macOS / Linux** 在该文件夹运行 `python3 install.py`。安装器只复制选定
+> L83: 安装后新开会话，附上论文 PDF 或 LaTeX 工程。有实现代码、实测样本或投稿模板时可以一起提供。无需预先写图注。
 
 ## 星数曲线
 
@@ -54,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-20 · 置信度 high · 依据 README sha `75146935d079` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-28 · 置信度 low · 依据 README sha `92b5a3cc5e3d` · [字段定义](../../DATASET.md)*

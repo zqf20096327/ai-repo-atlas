@@ -2,9 +2,9 @@
 
 ⭐ 21 · HTML · Apache-2.0 · 推送 2026-12-27 · [GitHub](https://github.com/CatEacc/android-remote) · [官网](https://cateacc.github.io) · 个人维护 · 中文 README
 
-**全平台远控工具，附带 18 个 AI MCP 真机/桌面操控工具**
+**给个人用户的零依赖 60FPS 安卓/电脑远控与 Phone-Use MCP 平台**
 
-零第三方依赖的跨平台远控工具：支持 Win/macOS/Ubuntu/Debian 电脑互控（DXGI 硬编、WebCodecs 防堆帧画布、剪贴板与文件同步）、手机控电脑、电脑 60 FPS H.264 控安卓真机（音频转发、息屏防窥、ADB mDNS 重连）。提供 Windows 免安装 EXE 与 369 KB Android APK，公网接入支持自带 Cloudflare 域名与 Tailscale/ZeroTier P2P。内置 MCP 服务端（Streamable HTTP 与 Stdio），暴露 18 个截屏/点击/输入等工具供 AI 客户端调用。
+零 npm 第三方依赖的远控工具，提供电脑互控（Win/macOS/Ubuntu/Debian）、手机控电脑与电脑控 Android 真机三条路径，画面流走 H.264 硬编（DXGI/NVENC/QSV/AMF/VideoToolbox），公网经自带 Cloudflare 域名或 Tailscale/ZeroTier P2P，无中心服务器。内置 MCP 服务端（Streamable HTTP 与 Stdio），暴露 18 个截屏、点击、输入、窗口切换等原子工具，可接入 MCP 客户端让 AI 操控真机。Windows 提供 EXE、Android 提供 APK，macOS/Linux 脚本源码运行。
 
 ## 筛选速览
 
@@ -20,16 +20,16 @@
 
 ## 能力要点
 
-- 电脑互控与电脑控安卓，60 FPS H.264 硬编与音频转发
-- 内置 MCP 服务端，提供 18 个桌面与真机原子操控工具
-- 零 npm 第三方依赖，配置与密钥仅存本机 ar-config.json
-- 支持自带 Cloudflare 永久域名与 Tailscale/ZeroTier P2P 直连
+- 内置 MCP 服务端，18 个 Android 真机与桌面原子操控工具
+- 60 FPS 硬件 H.264 远控（2M/4M/12M 三档码率）与 48kHz 音频转发
+- 零第三方中心服务器：Cloudflare 自有域名 / Tailscale / ZeroTier 自托管连接
+- Windows 135KB 原生 EXE 与 369KB 零第三方 SDK 的 Android APK
 
 ## 适用场景
 
-- 手机或电脑远程控制另一台电脑办公
-- 在电脑上以 60 FPS 操控 Android 真机调试
-- 让 Claude Code、Cursor 等 MCP 客户端用自然语言操控手机
+- 用 AI 客户端通过自然语言操控 Android 真机做自动化测试
+- 手机或电脑远程办公操控另一台电脑
+- 局域网/公网远程查看和操作 Android 设备画面
 
 ## 场景标签
 
@@ -39,7 +39,6 @@
 
 > L4:  零依赖开源全平台 60 FPS 远控与 Computer-Use + Phone-Use AI MCP 平台
 > L38: |**Computer-Use + Phone-Use 双栈 AI MCP**|内置标准 Streamable HTTP (`POST /mcp`) 与 Stdio MCP 服务端，提供 **18 个原子操控工具**（10 个 A
-> L91: `AR远控` 启动后会自动在本地暴露标准 **Model Context Protocol (MCP)** 接口，可直接接入 **Antigravity、Claude Code、Cursor、Windsurf、Cline** 等任
 
 ## 星数曲线
 
@@ -55,4 +54,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-20 · 置信度 high · 依据 README sha `a9c71f5fbbef` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-28 · 置信度 high · 依据 README sha `1254db4125a0` · [字段定义](../../DATASET.md)*

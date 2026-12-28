@@ -2,9 +2,9 @@
 
 ⭐ 66 · Python · MIT · 推送 2026-12-26 · [GitHub](https://github.com/anticipate218/math-modeling-skill) · 个人维护 · 中文 README
 
-**给 AI 助手装数学建模竞赛技能：拆题、求解、检验到论文自检**
+**面向数学建模竞赛队伍的 AI 助手 Agent Skill 包**
 
-以 Agent Skill 形式分发的数学建模竞赛工作方法包，覆盖国赛 CUMCM、华为杯研赛与美赛 MCM/ICM。主控 SKILL.md 给出全流程 7 步与评奖四维标准，详细资料放 references/ 由助手按需读取（渐进式披露）。自带 17 个算法模块、260 个函数（仅依赖 numpy）、论文自检脚本（覆盖章节、摘要、AI 使用声明、匿名合规）以及四套可编译的 LaTeX 模板。安装方式包括让助手读 INSTALL.md 自装、install_skill.py 安装器、git clone 或 Release ZIP；LaTeX 编译为可选依赖。
+将作者备赛与复盘整理的建模方法、Python 代码和论文工具打包为 Agent Skill，安装到 AI 助手后可进行赛题拆解、建模选型、编程求解、结果检验、配图与论文自检。包含 17 个算法模块共 260 个公开函数、选址试跑案例、绘图与拼版脚本、3 套轻量与 4 套 LaTeX 完整模板，覆盖国赛 CUMCM、华为杯研赛与美赛 MCM/ICM。算法与绘图脚本也可脱离助手单独运行；商业字体未随包分发，使用字体回落设置。
 
 ## 筛选速览
 
@@ -12,7 +12,7 @@
 |---|---|---|
 | AI 角色 | `ai-knowledge` | 知识聚合/清单类 |
 | 许可风险 | `permissive` | MIT |
-| 部署形态 | `desktop` | 安装包/桌面程序 |
+| 部署形态 | `None` |  |
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |
 | 安装摩擦 | `low` | 无编译、无系统依赖或容器化 |
@@ -20,26 +20,26 @@
 
 ## 能力要点
 
-- SKILL.md 主控 + references/ 渐进式披露的技能结构
-- 17 个算法模块 260 个函数，仅依赖 numpy，固定种子可复现
-- 论文自检脚本覆盖必备章节、AI 使用声明与匿名合规（FAIL/WARN/INFO 分级）
-- 提供 CUMCM/华为杯/MCM 四套 LaTeX 模板与编译序列
+- 17 个算法模块、260 个公开函数，支持与数值基准自测比对
+- 论文自检脚本按 FAIL/WARN/INFO 列出章节、引用与疑似身份信息问题
+- 覆盖 CUMCM/华为杯/MCM-ICM 的 LaTeX 模板与编译入口
+- 提供选址案例（TOPSIS 排序与 2,000 次权重扰动灵敏度）试跑
 
 ## 适用场景
 
-- 赛前让助手帮我校招建模、比较 ARIMA/XGBoost/LSTM 等模型
-- 写完论文后跑自检脚本检查合规与摘要要素
-- 快速拿到能直接编译的竞赛 LaTeX 模板
+- 备赛 CUMCM/华为杯/美赛时让 AI 助手辅助拆题、建模与求解
+- 已有论文初稿时让助手对照代码核查摘要中的数字
+- 复用绘图脚本与 LaTeX 模板生成竞赛论文与配图
 
 ## 场景标签
 
-`AI 助手` · 领域:对话与助手
+ · 领域:教育竞赛/AI 助手技能
 
 ## 证据(README 行号)
 
-> L54: **English**: An agent skill for mathematical modeling competitions (China Undergraduate/Graduate MCM and COMAP MCM/
-> L60: ├── SKILL.md                      # 主控：全流程 7 步 + 官方评奖四维 + 红线 + Gotchas
-> L65: 设计上遵循 Agent Skills 的**渐进式披露**原则：`SKILL.md` 只放"每次都要用到"的核心流程，详细资料放进 `references/` 由助手按需读取。
+> L9: 我把自己备赛和复盘时用的建模方法、Python 代码和论文工具整理成了一套 Agent Skill，供参加**国赛 CUMCM、华为杯研赛和美赛 MCM/ICM** 的队伍使用。
+> L11: 把它装进 AI 助手后，可以从读题开始，逐问比较建模方案、编程求解、检验结果，再把关键证据写进论文。如果你已经有了初稿，可以直接让助手对照代码核查摘要里的数字。算法、绘图脚本和 LaTeX 模板也能单独使用。
+> L28: 如果你的助手支持 Agent Skills 并能访问 GitHub，可以直接把这段话发给它。
 
 ## 星数曲线
 
@@ -55,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-21 · 置信度 high · 依据 README sha `c8f154e6bc32` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-28 · 置信度 high · 依据 README sha `d5084b638776` · [字段定义](../../DATASET.md)*

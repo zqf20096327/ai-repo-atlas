@@ -2,9 +2,9 @@
 
 ⭐ 23 · Go · Apache-2.0 · 推送 2026-12-27 · [GitHub](https://github.com/Smana/runlore) · 个人维护
 
-**给 SRE 团队的开源事件调查 agent，带可积累的知识库**
+**调查事故并沉淀知识库的开源 SRE agent**
 
-以单个 Go 二进制在 Kubernetes 集群内运行的 SRE agent：事件触发后读取集群、指标、日志与网络流，生成带置信度的根因结论并发送到 Slack/Matrix。默认只读，唯一写入是通过人工评审的 PR 落入用户自己的 Git 知识库；已合并条目在同类事件复发时走召回路径（reranker + 对抗校验，两次模型调用），未确认则回落到完整调查。条目经确定性 prompt 注入模式筛查，另有可选 kb-steward 技能用于 PR 分诊。
+开源 SRE agent：接收告警或事件触发后读取集群、指标、日志和网络流，生成带置信度的根因结论并发送到 Slack/Matrix。默认只读，唯一写操作是通过人工评审的 Git PR。每次调查的知识以 markdown 条目合入用户自有的知识库仓库，重复事故走两步模型调用的即时召回而非重新调查，召回需通过结构匹配、领先幅度与对抗验证三道门槛。单 Go 二进制，Helm 部署到用户集群。
 
 ## 筛选速览
 
@@ -20,26 +20,26 @@
 
 ## 能力要点
 
-- 事件→调查→聊天通知→知识库 PR 的学习闭环，人工合并构建自有知识库
-- 召回路径含结构匹配、领先幅度、历史解决率三重门控与对抗校验，失败回落完整调查
-- MCP 客户端与服务器双重支持，可将外部 MCP 工具接入调查循环
-- 默认只读，仅通过评审 PR 写入 Git
+- 事故调查输出带置信度的根因结论与证据链，发送到 Slack/Matrix
+- 调查结果经人工合并 PR 后形成自有知识库，重复事故即时召回
+- 召回设三重门槛：结构匹配、领先幅度、按实际解决记录加权，并有对抗验证
+- 支持 MCP client/server，可接入任意 MCP 服务器扩展工具
 
 ## 适用场景
 
-- Kubernetes 集群告警触发后自动调查根因并推送 Slack
-- 把历次事故沉淀为可检索、带溯源的知识库条目
-- 通过 MCP 把自有运维工具接入调查流程
+- Kubernetes 集群告警触发后自动做根因调查并推送结论到聊天
+- 把事故处理经验沉淀为团队自有、可检索的知识库
+- 通过知识库复用让重复事故秒级获得答案并降低模型调用成本
 
 ## 场景标签
 
-`知识库管理` `Agent 记忆` · 领域:Agent 开发
+`知识库管理` · 领域:知识与检索
 
 ## 证据(README 行号)
 
+> L5: **An open-source SRE agent that investigates incidents — and remembers what it learns.**
 > L18: RunLore is an open-source SRE agent that investigates any incident — *what changed? what's wrong?*
-> L88: 3. **Findings land in chat** — ranked root causes with confidence, the evidence trail, and suggested next steps, de
-> L177: |**LLM**|Anthropic · Google Gemini · OpenAI-compatible *(vLLM, Ollama, OpenRouter…)*|`model.provider`|
+> L19: — and posts a confidence-scored root cause to chat (Slack, Matrix…). It is **read-only by default**:
 
 ## 星数曲线
 
@@ -55,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-27 · 置信度 high · 依据 README sha `9e8f79c44b7b` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-28 · 置信度 high · 依据 README sha `e1c3a8d3a132` · [字段定义](../../DATASET.md)*

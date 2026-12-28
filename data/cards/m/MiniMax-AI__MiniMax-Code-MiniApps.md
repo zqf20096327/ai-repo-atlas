@@ -2,9 +2,9 @@
 
 ⭐ 112 · JavaScript · MIT · 推送 2026-12-27 · [GitHub](https://github.com/MiniMax-AI/MiniMax-Code-MiniApps) · [官网](https://agent.minimax.io/docs/miniapp/overview) · 组织维护 · 中文 README
 
-**MiniMax Code 桌面应用的社区 MiniApp 插件合集仓库**
+**MiniMax Code 桌面应用的官方社区 MiniApp 插件合集**
 
-MiniMax Code 桌面应用的官方社区插件仓库：将打包为 MiniMax Plugin 的交互式应用（MiniApps）按作者目录组织，开发者可通过 PR 贡献插件，用户下载后在 MiniMax Code 中手动安装。收录约 28 个插件，覆盖直播控制、Token 用量统计、视频/图像编辑、CAD 模型查看、Git 历史可视化、番茄钟等。架构上插件运行于 Electron 宿主中，分展示层、Node 应用层与连接器/MCP 数据访问层，Agent 通过宿主 MCP 客户端通信。要求已安装 MiniMax Code。
+面向 MiniMax Code 桌面应用的官方社区插件仓库：MiniApps 以 MiniMax 插件形式打包，按 plugins/<github-username>/<plugin-id>/ 目录组织，社区成员可通过 PR 贡献。README 提供架构说明（Electron 宿主、Chromium 展示层、Node.js 应用层、连接器/MCP 能力层），并列出直播控制、Token 用量看板、视频编辑、CadQuery 查看器、Bot 团队等 20 余个插件及作者。产品理念强调 Human-in-the-Loop，用户需在 MiniMax Code 内手动安装插件。
 
 ## 筛选速览
 
@@ -20,26 +20,26 @@ MiniMax Code 桌面应用的官方社区插件仓库：将打包为 MiniMax Plug
 
 ## 能力要点
 
-- 约 28 个社区贡献插件，按 plugins/<用户名>/<插件id> 目录组织
-- 四层架构：Electron 宿主管理、Chromium 展示层、Node.js 应用层、连接器与 MCP 访问
-- 插件可接入 MCP 服务器与宿主 Connector，凭据由宿主托管
-- 包含官方插件（Self-drive Route Planner、MiniMax Bot）
+- 收录 20 余个社区与官方 MiniApp 插件，附源码与使用说明
+- 四层架构：Electron 宿主管理、Chromium 渲染、Node.js 应用层、连接器/MCP 能力层
+- 通过宿主 MCP 客户端与 Agent 通信，凭证与控制保留在宿主
+- 含官方插件 Self-drive Route Planner 与 MiniMax Bot
 
 ## 适用场景
 
-- 为 MiniMax Code 桌面应用查找并安装现成插件
-- 下载插件源码作为自己开发 MiniApp 的起点
-- 通过 PR 向社区贡献自制的 MiniApp 插件
+- 为 MiniMax Code 下载安装直播控制、规划、编辑等场景插件
+- 参考插件源码开发自己的 MiniApp 并提交 PR
+- 用 Token 用量看板、Session Trajectory 等工具查看账号与模型使用情况
 
 ## 场景标签
 
- · 领域:AI Agent 插件生态
+`编码 Agent` `AI 助手` · 领域:编码与开发
 
 ## 证据(README 行号)
 
 > L5: The official community repository for **MiniApps built for the MiniMax Code desktop app**. Discover useful tools, pl
-> L11: This repository is open to the community: anyone can contribute a MiniApp plugin by opening a pull request. MiniApp
 > L43: MiniApps run inside the MiniMax Code desktop host through four cooperating layers:
+> L50: The MiniMax Code Agent communicates through the host MCP client. Business requests and page data move between the p
 
 ## 星数曲线
 
@@ -55,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-27 · 置信度 high · 依据 README sha `038530d582b5` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-28 · 置信度 high · 依据 README sha `dfb61a5aba0f` · [字段定义](../../DATASET.md)*

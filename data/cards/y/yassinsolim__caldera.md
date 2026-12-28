@@ -2,9 +2,9 @@
 
 ⭐ 114 · C++ · MIT · 推送 2026-12-27 · [GitHub](https://github.com/yassinsolim/caldera) · 个人维护
 
-**面向 AMD Radeon GPU 的本地 LLM 推理引擎与服务器**
+**面向 AMD Radeon GPU 的本地 LLM 推理引擎与 OpenAI 兼容服务器**
 
-从 Basalt 分支而来的单文件、零依赖 AMD ROCm/HIP 推理引擎，同时提供 OpenAI 兼容 API 服务器和内嵌 Web 聊天 UI，面向 Linux 与 Windows 上的 AMD Radeon GPU（RDNA 2/3/3.5/4）。提供架构定制 HIP/WMMA 内核、NVFP4 与亚 4-bit STQ 量化包、混合 GPU+DRAM 推理和投机解码；模型包以 .caldera/.basalt 格式从 Hugging Face Collection 分发，支持视觉/视频输入。需从源码经 CMake 构建构建。
+从 Basalt fork 而来的单二进制、零依赖 AMD ROCm/HIP 推理引擎，支持 RDNA 2/3/3.5/4 多架构 Radeon GPU，内置自研 HIP/WMMA 内核、NVFP4 与 sub-4-bit STQ 量化打包，并提供 OpenAI 兼容 API 服务器与嵌入式网页聊天界面。支持多模态视觉/视频输入（FFmpeg CPU 解码）、推测解码与 GPU+DRAM 混合推理。预打包模型发布在 Hugging Face Collection；Linux 从源码用 CMake 构建，Windows 使用 AMD HIP SDK。面向拥有 AMD 显卡、希望在本地运行大模型的用户。
 
 ## 筛选速览
 
@@ -20,26 +20,26 @@
 
 ## 能力要点
 
-- 单文件零依赖二进制，含 OpenAI 兼容服务器与内嵌 Web 聊天 UI
-- RDNA 2/3/3.5/4 多架构原生 HIP/WMMA 内核支持（Linux + Windows）
-- NVFP4 与亚 4-bit STQ 量化包，16 GB 卡上 2.6x-3.0x 降低主机 DRAM 占用（README 自述基准）
-- 支持 MoE 混合 GPU+DRAM 推理与投机解码，多模态视频输入经 FFmpeg CPU 解码
+- 单二进制、零依赖，内置 OpenAI 兼容服务器与网页聊天 UI
+- RDNA 2/3/3.5/4 多架构原生 HIP/WMMA 内核（Linux + Windows）
+- NVFP4 与 sub-4-bit STQ 量化打包，16 GB 显卡可完整载入 35B MoE
+- 支持多模态视觉/视频输入与 GPU+DRAM 混合推理
 
 ## 适用场景
 
-- 在 AMD Radeon 消费级显卡上本地运行大模型推理
-- 为 16 GB 显存的 RDNA 3/4 显卡选择低 DRAM 占用的量化模型包
-- 通过 OpenAI 兼容 API 在本地部署推理服务并搭配内置聊天界面
+- 在没有 NVIDIA 显卡的 AMD Radeon 机器上本地运行大模型
+- 通过 OpenAI 兼容 API 接入本地模型服务
+- 在 16 GB 显存显卡上运行 35B MoE 模型
+- 通过网页界面对模型进行视觉/视频多模态问答
 
 ## 场景标签
 
-`推理引擎` `模型量化` · 领域:训练与推理
+`推理引擎` `模型量化` `多模态` · 领域:感知与多模态
 
 ## 证据(README 行号)
 
 > L5: A single-binary, zero-dependency AMD ROCm/HIP inference engine and OpenAI-compatible server for large language model
-> L13: - **Native AMD ROCm/HIP backend** across **RDNA 4** (`gfx1201`, `gfx1200`), **RDNA 3.5** (`gfx1151`, `gfx1150`), **
-> L57: The fastest way to build for your local GPU (auto-detects your `gfx*` target via `rocminfo`):
+> L83: ./build/bin/basalt serve models/Qwen4-35B-A3B-STQ-3.000bpw-16GB.caldera --port 8080
 
 ## 星数曲线
 
@@ -55,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-27 · 置信度 high · 依据 README sha `ea930dd6e503` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-28 · 置信度 high · 依据 README sha `5d387979cbb0` · [字段定义](../../DATASET.md)*

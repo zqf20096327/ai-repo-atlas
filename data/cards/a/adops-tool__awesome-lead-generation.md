@@ -1,10 +1,10 @@
 # adops-tool/awesome-lead-generation
 
-⭐ 30 · Python · CC0-1.0 · 推送 2026-12-27 · [GitHub](https://github.com/adops-tool/awesome-lead-generation) · [官网](https://adops-tool.github.io/awesome-lead-generation/) · 个人维护
+⭐ 30 · Python · CC0-1.0 · 推送 2026-12-27 · [GitHub](https://github.com/adops-tool/awesome-lead-generation) · [官网](https://adops-tool.github.io/awesome-lead-generation/) · 组织维护
 
-**面向销售/增长团队的获客工具清单：覆盖信号、数据、触达与社媒监听**
+**面向销售/增长的获客工具策展清单：线索挖掘、数据增强与外联**
 
-以「现代增长栈」为主线的策展清单，按获客流程组织条目：发现意向信号（社媒监听、网站访客识别、融资/招聘信号）→ 采集与丰富数据（爬虫框架、数据 API）→ 后续延伸至外联与 CRM。收录条目按 web/github 分类标注，部分条目由维护者自建的 Apify Actor 构成，多个条目带 AI 过滤、意向评分或 LLM 结构化抽取能力。README 提示可通过 Star 跟踪更新并欢迎贡献。
+以线索生成流程组织的英文目录：社交监听与意图信号、招聘/融资/技术栈信号、网页抓取与数据提取等板块，收录约上百个工具条目，每条附一句话功能描述与仓库或官网链接，部分条目标注开源仓库。目标读者为从事 B2B 销售、增长与市场工作的人群；仓库本身不提供软件，仅通过持续更新条目并接受社区 PR 来追踪新工具。
 
 ## 筛选速览
 
@@ -20,16 +20,16 @@
 
 ## 能力要点
 
-- 按获客管线组织：信号发现→数据采集丰富→外联→CRM
-- 收录开源爬虫/抓取库（Scrapy、Crawlee、ScrapeGraph-ai 等）与商业数据 API
-- 多个条目带 AI 能力：意向评分、LLM 结构化抽取、自动回复草拟
-- 部分 Apify Actor 条目由维护者自建并附 API/MCP 服务
+- 按 find signals → enrich → outreach → CRM 管道分节的工具目录
+- 每个条目附功能描述与 github/web 标注
+- 包含多个开源抓取库（Scrapy、Crawlee、Firecrawl 等）与开放数据集条目
+- 接受社区贡献并声明持续更新
 
 ## 适用场景
 
-- 为 B2B 销售流程挑选社媒监听与意向数据工具
-- 寻找无需付费 API key 的社交平台数据采集方案
-- 按技术栈、融资或招聘信号筛选潜在客户名单
+- 为销售流程挑选线索挖掘与数据增强工具
+- 查找可自托管的网页抓取与变更监控方案
+- 了解意图数据与社交媒体监听工具的品类构成
 
 ## 场景标签
 
@@ -54,4 +54,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-25 · 置信度 high · 依据 README sha `3f62e00670fe` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-28 · 置信度 high · 依据 README sha `47883b914d87` · [字段定义](../../DATASET.md)*

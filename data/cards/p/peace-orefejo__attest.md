@@ -2,9 +2,9 @@
 
 ⭐ 20 · Python · Apache-2.0 · 推送 2026-12-27 · [GitHub](https://github.com/peace-orefejo/attest) · [官网](https://pypi.org/project/agent-attest/) · 个人维护
 
-**给 AI Agent 评测库：逐条核验回答是否有工具证据支撑**
+**面向 AI agent 的证据核验式评估库与 CLI**
 
-Python 库与 CLI，针对使用工具的 Agent 运行记录（含问题、每次工具调用与返回、最终答案）做核验：检查每条声明是否被工具输出支撑、工具调用是否越权与错误是否处理、工具输出是否夹带注入指令、行为是否偏离系统提示，输出 pass/review/block 判定与 JSON 结果；评分器仅见声明与证据、不见推理过程，stats 子命令以 95% 置信区间报告通过率。区分于整体式 LLM judge 打分。限制：信任被记录的运行真实且完整。
+attest 是开源 Python 库与 CLI，用于 AI agent 评估：将 agent 回答中的每条声明与其工具实际返回的记录对照，检查工具调用是否越权、工具输出是否含提示注入、行为是否偏离系统提示，输出 pass/review/block 判定，所有命令打印 JSON。评分模型只看声明与证据、不看 agent 推理过程；`attest stats` 以 95% 置信区间区分真实改进与噪声。限制：信任 run 记录真实且完整；声明核查需 API key。
 
 ## 筛选速览
 
@@ -20,27 +20,26 @@ Python 库与 CLI，针对使用工具的 Agent 运行记录（含问题、每�
 
 ## 能力要点
 
-- 逐声明对照记录的工具输出做核验，评分器不接触 Agent 推理过程
-- 五类检查：忠实性、工具使用、提示注入、角色遵守、项目策略
-- attest stats 以 95% 置信区间将通过次数转换为通过率
-- 支持 LangGraph 与 Haystack 运行记录转换，并提供代码评审检查模式
+- 逐条声明对照工具实际输出，非整体性 LLM judge 打分
+- 五类检查：faithfulness、工具使用、提示注入、角色遵循、自定义策略
+- `attest stats` 输出带 95% 置信区间通过率
+- 提供 GitHub Action 代码评审模式，仅发布有证据支撑的评论
 
 ## 适用场景
 
-- 上线前核验 Agent 回答中的细节是否被工具输出支撑
-- 扫描工具输出中隐藏的提示注入指令是否被执行
-- 对比不同版本 Agent 的改进是否超出统计噪声
-- 过滤 AI 代码评审输出，只保留值得展示的发现
+- 评估工具调用型 agent 的回答是否有真实证据支撑
+- 扫描工具输出中的隐藏提示注入指令
+- 在 CI 中以 GitHub Action 评审 AI code reviewer 的输出
+- 用置信区间区分评测指标的波动与真实提升
 
 ## 场景标签
 
-`模型评测` `代码审查` · 领域:编码与开发
+`模型评测` `代码审查` `LLM 可观测性` · 领域:编码与开发
 
 ## 证据(README 行号)
 
 > L16: attest is an open-source Python library and CLI for **AI agent evaluation**. It checks a
 > L20: maps to a pass, review or block verdict, and every command prints JSON.
-> L73: `attest stats` turns a pass count into a rate with a 95% confidence interval, so you can tell a
 
 ## 星数曲线
 
@@ -56,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-20 · 置信度 high · 依据 README sha `b7049b70c5d1` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-28 · 置信度 high · 依据 README sha `409a952bbbf0` · [字段定义](../../DATASET.md)*

@@ -2,9 +2,9 @@
 
 ⭐ 55 · JavaScript · MIT · 推送 2026-12-27 · [GitHub](https://github.com/tndata/CodingAgentExplorer) · [官网](https://nestenius.se/ai/introducing-the-coding-agent-explorer-net/) · 组织维护
 
-**给开发者用的 .NET 代理与面板：实时检视 Claude Code API 调用**
+**为开发者提供实时检视 AI 编码代理 API 调用的代理与面板**
 
-用 .NET 编写的反向代理加 Web 面板，置于 Claude Code 与 Anthropic API 之间，捕获并展示每个请求与响应：完整头、体、流式 SSE 事件、token 用量与首字延迟；提供 HTTP Inspector、会话视图、子代理时间线（git 图式）、MCP 流量观察（端口 9999，仅 HTTP 传输）、Anthropic 模型参数页与 token 实验工具。上游可改指向任何 Anthropic Messages 兼容端点（如 LM Studio 本地模型）。运行需 .NET 10 SDK，从源码 clone 后用 dotnet 运行，通过 source 启用脚本设置 ANTHROPIC_BASE_URL。stdio 传输的 MCP 服务器流量不经过代理。
+基于 .NET 的反向代理加 Web 面板，部署在本机（端口 8888 代理、5001 面板），拦截并展示编码代理与 Anthropic Messages API 之间的每个请求与响应，包括头部、请求体、SSE 流事件、token 用量与时延。面板提供 HTTP Inspector、对话视图、Agent Timeline、Context 构成估算、Cost 缓存分析、Anthropic 模型参数总览、Token lab 与 MCP 流量观察等视图。需要 .NET 10 SDK，从源码构建运行；上游可改指向任意 Anthropic 兼容端点（如 LM Studio 本地模型），但不翻译 OpenAI 格式。
 
 ## 筛选速览
 
@@ -20,17 +20,17 @@
 
 ## 能力要点
 
-- 实时捕获完整请求/响应头、体与流式 SSE 事件
-- Agent Timeline 以 git 图展示主代理与子代理分支
-- MCP Observer 拦截 Claude Code 与 HTTP 传输 MCP 服务器之间的流量
-- 上游可切换至任何 Anthropic Messages 兼容服务器（如 LM Studio 本地模型）
+- 实时捕获并展示请求/响应头部、正文与流式 SSE 事件
+- Agent Timeline 以 git 图形式展示主代理与子代理分支
+- Context 页估算请求构成（工具、系统提示、CLAUDE.md、历史等）
+- MCP Observer 作为代理捕获 Claude Code 与 HTTP MCP 服务器间流量
 
 ## 适用场景
 
-- 调试和审查 Claude Code 的每次 API 请求与 token 消耗
-- 可视化一次运行中主代理与子代理的调用分布
-- 检视 Claude Code 与 MCP 服务器之间的工具调用流量
-- 接入 LM Studio 等本地模型并观察 Claude Code 的调用行为
+- 调试 Claude Code 会话中的 API 请求与工具调用细节
+- 分析会话 token 消耗与缓存节省，定位最贵的提示
+- 检视子代理编排过程与 MCP 工具调用流量
+- 对比模型在不同 effort 级别下的输出表现
 
 ## 场景标签
 
@@ -38,9 +38,9 @@
 
 ## 证据(README 行号)
 
-> L3: A real-time .NET proxy and dashboard for inspecting Claude Code API calls. Intercept, visualize, and analyze every r
-> L19: You need the .NET 10 SDK. Then:
-> L39: The dashboard offers four views for inspecting your coding agent's activity: HTTP Inspector, Conversation View, Age
+> L3: A real-time .NET proxy and dashboard for the Claude API. See every request and response between your coding agent an
+> L29: In a second terminal, point Claude Code at the proxy (`source EnableProxy.sh`, or `EnableProxy.bat` / `.\EnableProx
+> L130: - **Port 8888** - The reverse proxy (HTTP, point your coding agent here)
 
 ## 星数曲线
 
@@ -56,4 +56,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-23 · 置信度 high · 依据 README sha `6f85915b92de` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-28 · 置信度 high · 依据 README sha `e4da3e5aa215` · [字段定义](../../DATASET.md)*

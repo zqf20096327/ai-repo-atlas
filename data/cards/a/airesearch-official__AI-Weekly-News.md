@@ -2,9 +2,9 @@
 
 ⭐ 21 · 推送 2026-12-27 · [GitHub](https://github.com/airesearch-official/AI-Weekly-News) · 组织维护
 
-**面向 AI 关注者的每周前沿发布与开源工具新闻归档**
+**面向 AI 关注者的每周前沿发布与开源工具新闻存档**
 
-以仓库形式维护的每周 AI 新闻归档：按年份（2025/2026）与月份组织 54 期节目，每期对应一个 YouTube 视频链接，并附 videos/YYYY/<month>-<slug>/README.md 结构化笔记，含每周概览、按类别（LLM、图像/视频/音频、3D/世界模型、机器人）的分类解读、经核验的来源链接（博客、论文、GitHub、Hugging Face 权重）及视频链接。由 ReSearch AI 维护，配合 YouTube、X 与 Ko-fi 更新。
+以周更形式归档 AI 领域的模型发布、开源工具与研究进展，每期附技术要点拆解、验证过的来源链接及完整 YouTube 视频。内容按年份与月份组织（2025 年 8 月至 2026 年 12 月共 55 期），每期在 videos/YYYY/ 目录下以统一格式的 README 呈现：概览、分类拆解（LLM、图像/视频/音频、3D/世界模型、机器人）、来源链接与视频入口。维护方 ReSearch AI，通过 Ko-fi 接受支持。
 
 ## 筛选速览
 
@@ -20,25 +20,26 @@
 
 ## 能力要点
 
-- 54 期周更节目按年月归档，含 YouTube 视频链接
-- 每期文件夹遵循统一结构：概览、分类解读、来源链接、视频链接
-- 收录来源链接覆盖博客、论文、GitHub 仓库与 Hugging Face 权重
+- 55 期周更存档，按年份/月份目录组织，含 2025 与 2026 归档
+- 每期结构化拆解：LLM、图像/视频/音频 AI、3D/世界模型与机器人分类
+- 附验证来源链接：官方博客、论文、GitHub 仓库与 Hugging Face 权重
+- 每期配 YouTube 完整视频
 
 ## 适用场景
 
-- 按周回顾前沿模型与开源工具的发布动态
-- 查找某次模型发布的原始博客/论文/权重链接
-- 跟进 AI 领域各周主题（视频生成、TTS、Agent 等）
+- 每周跟进前沿模型与开源 AI 工具发布动态
+- 回溯某段时间内 AI 领域重要发布与论文链接
+- 结合 YouTube 视频快速了解一周 AI 主题
 
 ## 场景标签
 
- · 领域:AI 资讯/知识聚合
+`精选清单` · 领域:学习与行业
 
 ## 证据(README 行号)
 
 > L3: **Curated weekly archive of frontier AI releases, open-source tools, and research breakthroughs.**
-> L174: Every weekly folder under `videos/YYYY/<month>-<slug>/README.md` follows a consistent, scannable format:
-> L178: - **Verified Source Links** — Direct links to blog posts, papers, GitHub repos, and Hugging Face weights.
+> L175: Every weekly folder under `videos/YYYY/<month>-<slug>/README.md` follows a consistent, scannable format:
+> L179: - **Verified Source Links** — Direct links to blog posts, papers, GitHub repos, and Hugging Face weights.
 
 ## 星数曲线
 
@@ -54,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-20 · 置信度 high · 依据 README sha `c94eb0662997` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-28 · 置信度 high · 依据 README sha `7925cce62f02` · [字段定义](../../DATASET.md)*

@@ -2,9 +2,9 @@
 
 ⭐ 47 · JavaScript · MIT · 推送 2026-12-26 · [GitHub](https://github.com/hyeonsangjeon/Repolis) · [官网](https://hyeonsangjeon.github.io/Repolis/) · 个人维护
 
-**把公开 GitHub 仓库生成为可漫步 3D 城镇的可视化工具**
+**把公开 GitHub 仓库变成可漫游 3D 小镇的展示模板**
 
-读取公开 GitHub 元数据与累计流量（访客/派生/克隆/浏览/星标），将其映射为可步行浏览的 Three.js 3D 城镇：流量决定建筑形态，仓库按主题分区，居民按日程活动。支持输入任意 GitHub 用户名或 owner/repo 即时生成城镇，提供 GitHub Pages + Actions 模板自托管、每日刷新、城市卡片与分享链接；Gitber 以自然语言搜索并导航到对应仓库。无需注册或登录，公开模式不调用上游 AI 或 realtime Workers。
+输入 GitHub 用户名或仓库地址，将公开元数据（访客、浏览、克隆、fork、star、近期活动）映射为可漫游的 Three.js 三维小镇：建筑高度对应访客数、屋顶装饰对应 star 等；按主题分区设道路与标识，居民角色在街区中按日常例程活动，Gitber 支持自然语言搜索并驾车导航到结果。通过 GitHub Pages 模板部署，启用 Actions 每日刷新数据，无需注册或构建。公共 API 模式下无流量数据时以 star、fork、更新时间投影。
 
 ## 筛选速览
 
@@ -20,27 +20,27 @@
 
 ## 能力要点
 
-- 公开 GitHub 元数据与流量信号映射为建筑高度、宽度、装饰等（访客→高度、fork→宽度、星标→屋顶装饰）
-- Gitber 自然语言搜索仓库并由出租车导航到结果
-- ?user=<login> 无需 token 即可从任意公开账号重建城镇
-- 模板支持 GitHub Actions + Pages 自托管，可选 GH_PAT enrich 流量数据
+- 公开仓库元数据到 3D 城市建筑的确定性映射（访客→高度、fork→地块、star→屋顶装饰等）
+- Gitber 自然语言搜索并导航到目标仓库
+- ?user=<login> 无需 token/fork 即可为任意公开账号建镇
+- Actions + Pages 部署，每日刷新，可选 GH_PAT 引入真实流量数据
 
 ## 适用场景
 
-- 在自己的 GitHub 个人主页展示一个可交互的 3D 作品集城镇
-- 以漫步 3D 城镇的方式发现和分享开源项目
-- 为单个仓库生成可分享的展览页面入口
-- 回放自己的开源历史时间线（按年建设的仓库）
+- 把个人开源作品集做成可漫游的 3D 城市展示
+- 在 profile README 中嵌入城市卡片与分享链接
+- 按可达性查找当前可参与的开源 issue
+- 重放并分享自己的开源仓库成长时间线
 
 ## 场景标签
 
- · 领域:开发者工具/数据可视化
+`语义搜索` · 领域:知识与检索
 
 ## 证据(README 行号)
 
-> L54: |Gitber searches in natural language, then drives to the result|repository discovery becomes an interaction rather 
-> L90: Forks automatically infer `<owner>.github.io` as the town owner and do **not** call the upstream AI or realtime Wor
-> L105: Repositories are grouped into topic districts with roads, signs, hubs, and a world map. The owner's town refreshes
+> L7: **Public GitHub repos become a walkable 3D town. Traffic shapes the buildings, residents live there, and Gitber driv
+> L67: |Gitber searches in natural language, then drives to the result|repository discovery becomes an interaction rather 
+> L103: Forks automatically infer `<owner>.github.io` as the town owner and do **not** call the upstream AI or realtime Wo
 
 ## 星数曲线
 
@@ -56,4 +56,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-27 · 置信度 high · 依据 README sha `e39d16e34345` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-28 · 置信度 mid · 依据 README sha `fdacaa33634d` · [字段定义](../../DATASET.md)*

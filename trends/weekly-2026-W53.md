@@ -1,7 +1,7 @@
 # 周趋势 2026-W53
 
 > 数据窗口:最近 2 天快照(星数序列累积中,窗口将逐日放大至 90 天)。
-> A 层卡片 58070 张,其中 593 张带涨星数据。
+> A 层卡片 58071 张,其中 593 张带涨星数据。
 
 ## 涨星 Top 20
 
@@ -16,7 +16,7 @@
 | [affaan-m/ECC](https://github.com/affaan-m/ECC) | 330,287 | +1,474 | 为 Claude Code 等 coding agent 提供技能/记忆/安全护 |
 | [DietrichGebert/ponytail](https://github.com/DietrichGebert/ponytail) | 220,472 | +1,217 | 让 AI 编码代理按极简原则写代码的提示词/技能包 |
 | [deepseek-ai/deepseek-harness](https://github.com/deepseek-ai/deepseek-harness) | 301,118 | +1,193 | DeepSeek 开源的 agent 运行时框架，一切皆插件 |
-| [yetone/magpie](https://github.com/yetone/magpie) | 52,767 | +1,002 | 把多个已付费模型计划池化到本地网关，供任意 agent 使用 |
+| [yetone/magpie](https://github.com/yetone/magpie) | 52,767 | +1,002 | 把多个已付费的 AI 订阅/密钥池化到本地网关供任意 agent 使用 |
 | [heygen-com/hyperframes](https://github.com/heygen-com/hyperframes) | 114,911 | +994 | 开源 AI 视频编辑框架：写 HTML 渲染 MP4，供用户与 agent 制作 |
 | [obra/superpowers](https://github.com/obra/superpowers) | 344,448 | +926 | 为编码 Agent 提供可组合技能库与软件开发方法论 |
 | [Panniantong/Agent-Reach](https://github.com/Panniantong/Agent-Reach) | 126,392 | +712 | 给 AI Agent 装上互联网读取/搜索能力的本地 CLI |
@@ -30,16 +30,16 @@
 
 ## 场景标签分布(Top 12)
 
-- `编码 Agent` ×4699
-- `教程课程` ×3962
-- `AI 助手` ×3583
-- `多智能体` ×3289
-- `模型评测` ×3075
-- `Agent 框架` ×2910
-- `RAG` ×2785
-- `科研工具` ×2629
-- `聊天机器人` ×2568
-- `推理引擎` ×2255
+- `编码 Agent` ×4703
+- `教程课程` ×3960
+- `AI 助手` ×3581
+- `多智能体` ×3293
+- `模型评测` ×3079
+- `Agent 框架` ×2904
+- `RAG` ×2783
+- `科研工具` ×2626
+- `聊天机器人` ×2572
+- `推理引擎` ×2259
 - `图像生成` ×2237
 - `精选清单` ×2235
 

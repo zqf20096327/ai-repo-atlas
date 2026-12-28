@@ -2,9 +2,9 @@
 
 ⭐ 33 · Python · NOASSERTION · 推送 2026-12-27 · [GitHub](https://github.com/JehanneDussert/govllm) · [官网](https://arxiv.org/abs/2605.24737) · 个人维护
 
-**检测 LLM 评审模型与人类标注一致度的评测库与平台**
+**部署 LLM judge 前，用人类真值检验其可靠性**
 
-GovLLM 包含两部分：一个 Python 库，用 49 条带人工标注的语料测试 LLM judge，输出各 judge 与人类标注的一致率排名及'身份证'（哪些场景可用、哪些不可用）；一个自托管平台，持续对 LLM 回答打分并按治理标准路由用例，标准档位对齐 AI Act、GDPR、ANSSI、OWASP 与 RGAA，默认数据留在本地基础设施，且模型不评自身回答。库需 Python 3.11+ 与 Ollama；平台用 Docker compose、uv 与 Langfuse 运行。README 声明语料规模小、指标不构成合规证明等限制。
+GovLLM 测试 LLM judge 与人类标注真值的一致性，输出按一致率排序的 judge 排行榜与每个 judge 的“身份卡”，标明其在透明度、数据隐私等准则上可依赖的范围。测试路径需 Python 3.11+ 与本地 Ollama，通过 pip 安装；另提供自托管平台（Docker），按 AI Act、GDPR 等准则画像持续为 LLM 回答打分并按用例路由模型，数据保留在本地基础设施。限制：语料 49 例、单标注者，指标非合规证明。
 
 ## 筛选速览
 
@@ -12,7 +12,7 @@ GovLLM 包含两部分：一个 Python 库，用 49 条带人工标注的语料�
 |---|---|---|
 | AI 角色 | `ai-ecosystem` | LLM/agent 周边工具 |
 | 许可风险 | `none` | NOASSERTION |
-| 部署形态 | `self-host` | docker 或自建部署 |
+| 部署形态 | `desktop` | 安装包/桌面程序 |
 | 模型依赖 | local-ok | 支持本地模型 |
 | 硬件要求 | — | 无带数字的原话,不猜 |
 | 安装摩擦 | `low` | 无编译、无系统依赖或容器化 |
@@ -20,25 +20,26 @@ GovLLM 包含两部分：一个 Python 库，用 49 条带人工标注的语料�
 
 ## 能力要点
 
-- 对 8 个本地小模型 judge 输出与人类标注的一致率排行榜
-- 输出 judge'身份证'：标明可依赖与不可依赖的场景
-- 平台按 AI Act/GDPR/ANSSI/OWASP/RGAA 标准档位持续打分
-- 强制'不自评'：模型不评估自身回答
+- 以 49 条人工标注案例为真值评测 LLM judge 与人类判断的一致率
+- 输出 judge 身份卡：标明可依赖与不可依赖的准则
+- 自托管平台按 AI Act/GDPR/ANSSI/OWASP/RGAA 画像持续打分并路由模型
+- 禁止自评：模型不评自己的回答
 
 ## 适用场景
 
-- 在生产中采用某个 LLM judge 前，先验证它对人类标注的一致度
-- 自托管一个持续给 LLM 回答打分的合规监控平台
-- 按治理标准把不同用例路由到满足条件的模型
+- 上线 LLM judge 前验证其与人工判断的一致性
+- 对 LLM 回答做持续合规评分并按用例选择模型
+- 复现/对比本地小模型的 judge 表现
 
 ## 场景标签
 
-`模型评测` · 领域:评测与运维
+`模型评测` `LLM 可观测性` · 领域:评测与运维
 
 ## 证据(README 行号)
 
-> L17: ## Test your own judge
-> L40: GovLLM is also a self-hosted platform. It scores your LLMs' answers continuously and routes each use case to the mo
+> L7: **GovLLM tests your LLM judge against human ground truth, before you rely on it.**
+> L48: GovLLM is also a self-hosted platform. It scores your LLMs' answers continuously and routes each use case to the mo
+> L23: You need Python 3.11+ and Ollama running locally.
 
 ## 星数曲线
 
@@ -54,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-25 · 置信度 high · 依据 README sha `982bec3aaf93` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-28 · 置信度 high · 依据 README sha `125815a19c8a` · [字段定义](../../DATASET.md)*

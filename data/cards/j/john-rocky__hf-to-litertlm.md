@@ -2,9 +2,9 @@
 
 ⭐ 33 · Python · Apache-2.0 · 推送 2026-12-27 · [GitHub](https://github.com/john-rocky/hf-to-litertlm) · [官网](https://john-rocky.github.io/) · 个人维护
 
-**将 Hugging Face 开源 LLM/VLM 转换为端侧 .litertlm 文件的转换器**
+**把 Hugging Face 开源 LLM/VLM 转换为端侧 LiteRT-LM 文件的转换器**
 
-一个自定义转换工具：读取 Hugging Face 上的开源权重模型（含 LoRA/PEFT 微调仓库，自动合并），生成可在 Google LiteRT-LM 运行时上运行的 .litertlm 文件，覆盖 Android/iOS/macOS/Windows/Linux 平台。仓库列出 129 个已发布转换及在手机和 Mac 上实测的解码速度。转换带质量门控：聊天模型需通过 8 个测试问题中的至少 6 个，拒收 gated、remote-code 与预量化仓库；提供 lock 文件校验可复现性，以及 GPU 图重写、说话人分离、语音合成、OCR 等多条转换路线。
+一个模型格式转换工具：读取 Hugging Face 上的开源权重仓库（LLM、VLM、OCR、说话人分离、语音合成等检查点），输出可在 Google LiteRT-LM 运行时上运行的 .litertlm 文件，覆盖 Android/iOS/macOS/Windows/Linux。支持 LoRA/PEFT 微调权重自动合并，拒绝 gated、remote-code 与预量化仓库；转换后用锁文件校验字节一致，并对 chat 模板模型运行 8 个测试问题做输出比对。已发布 129 个转换结果并附带在手机与 Mac 上实测的解码速度表。
 
 ## 筛选速览
 
@@ -20,20 +20,20 @@
 
 ## 能力要点
 
-- 129 个已发布转换，附手机与 Mac 实测 tok/s 数据
-- 转换质量门控：8 题问答基准与 CPU float32 对照校验
-- verify_lock.py 从 lock 文件重建并逐字节比对，保证可复现
-- GPU 图重写（fast.py/decode_form.py）与 NPU 编译产物
+- 一键命令 uvx hf-to-litertlm 完成 PyPI 包路径转换
+- LoRA/PEFT 微调仓库自动合并；拒绝 gated 与 remote-code 仓库并说明原因
+- 锁文件校验（verify_lock.py）重建文件并逐字节比对 MATCH
+- 已发布 129 个转换，附手机/Mac 端解码速度数据表
 
 ## 适用场景
 
-- 把开源模型打包进 Android/iOS 应用做端侧推理
-- 为微调后的模型生成可复现的端侧部署文件
-- 按设备实测速度挑选适合手机运行的模型
+- 把开源模型转成 .litertlm 嵌入 Android/iOS 应用
+- 转换自己在 Hugging Face 上发布的微调模型用于端侧运行
+- 查询某开源模型在手机 GPU/NPU 上的实测解码速度
 
 ## 场景标签
 
-`模型量化` · 领域:训练与推理
+ · 领域:AI 基础设施/模型转换工具
 
 ## 证据(README 行号)
 
@@ -55,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-26 · 置信度 high · 依据 README sha `88868714a5a9` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-28 · 置信度 high · 依据 README sha `84115325ec21` · [字段定义](../../DATASET.md)*

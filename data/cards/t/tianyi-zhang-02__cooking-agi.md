@@ -2,9 +2,9 @@
 
 ⭐ 37 · JavaScript · NOASSERTION · 推送 2026-12-27 · [GitHub](https://github.com/tianyi-zhang-02/cooking-agi) · [官网](https://tianyi-zhang-02.github.io/cooking-agi/) · 个人维护 · 中文 README
 
-**双语 ML/LLM 学习笔记站：Core 75 学习路径与图解**
+**面向 ML/LLM 学习者的双语免费学习笔记站（Core 75 计划）**
 
-一个以静态站点形式发布的机器学习与大语言模型双语笔记项目：按 15 个板块组织 75 篇核心笔记，覆盖 Transformer 架构、训练与后训练、推理与检索、Agent 与系统设计等主题，附带逐步图示、代码示例与面试自检问题。阅读免费、无注册，阅读进度存于浏览器并可导出备份。内容采用 CC BY 4.0、代码采用 MIT 许可；社区通过 issue 与 PR 参与，提交前有本地检查脚本。
+以静态站点形式提供的英中双语机器学习与语言模型笔记：Core 75 学习计划按 15 个板块组织 75 篇笔记，内容覆盖 Transformer 架构、训练与后训练、推理与检索、Agent 与工具、AI 基础设施与系统设计等，配有逐步图解、动手示例与面试自查题。免登录阅读，进度存于浏览器。仓库含 Python 3.12 本地构建脚本与 Node.js 笔记检索服务，可接入 Claude/Codex 类助手边写代码边查笔记；社区贡献需通过检查与 CODEOWNER 审批，笔记 CC BY 4.0、代码 MIT。
 
 ## 筛选速览
 
@@ -20,16 +20,16 @@
 
 ## 能力要点
 
-- Core 75：15 个板块、75 篇按序编排的核心笔记
-- 英文/中文双语版本，免费阅读无需注册
-- 提供 Transformer 手推、逐 token 图解与代码练习
-- 支持将笔记检索接入 Claude/Codex 等命令行助手
+- Core 75 学习计划：15 个板块 75 篇笔记，按学习路径排序
+- 英中双语对照，含逐步图解与手算示例
+- 本地检索服务（Node.js 22.13+）可接入 Claude/Codex 助手查询
+- 贡献流程含 unittest、leakcheck、paritycheck 等检查脚本
 
 ## 适用场景
 
-- 按 Core 75 路径系统学习机器学习与大语言模型
-- 准备 ML/LLM 岗位面试的自检与复习
-- 查阅 Transformer、RLHF 等专题的图解讲解
+- 按 Core 75 顺序系统过一遍 ML/LLM 领域知识
+- 准备 ML/LLM 岗位面试的自查与复习
+- 本地启动站点边写代码边查笔记出处
 
 ## 场景标签
 
@@ -54,4 +54,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-24 · 置信度 high · 依据 README sha `35384babd76d` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-28 · 置信度 high · 依据 README sha `8d89a1130fbf` · [字段定义](../../DATASET.md)*

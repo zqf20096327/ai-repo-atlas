@@ -2,9 +2,9 @@
 
 ⭐ 34 · Swift · MIT · 推送 2026-12-27 · [GitHub](https://github.com/dotcomjack/grux) · [官网](https://gruxai.com) · 个人维护
 
-**可完全在 Mac 本地运行的 AI 代理，带 shell 撤销与明文日志**
+**macOS 本地优先的开源 AI agent：执行 shell/邮件/日历等任务且可撤销**
 
-面向 macOS 的开源 AI 代理应用，覆盖 37 项功能与 119 个工具：持久终端会话、并行 agent 群、iOS 模拟器构建、屏幕操作、会议转录与本地邮件/日历/通讯录等。关键机制：shell 工具在疑似破坏性命令前将项目快照到影子 git 仓库以支持 undo，所有命令写入明文日志。模型接入方式为自有 API key、任意 OpenAI 兼容端点、或经 Ollama 运行本地模型（Grux Local，Qwen 3.5 微调）。无账号、无服务器，凭据存于本机 Keychain。分发为 Grux.dmg 安装包，需 Apple silicon 与 macOS 14+。
+面向 macOS 用户的单窗口 agent 应用，声称 37 项功能、119 个工具，覆盖终端会话、iOS 模拟器构建、屏幕操作、会议转录、邮件/日历/笔记等。模型接入三条路：用户自备 API key、任意 OpenAI 兼容端点、或经 Ollama 运行本地模型 Grux Local（Qwen 3.5 微调，2B/4B/9B 按内存分档）。关键机制：破坏性命令前做 shadow git 快照以支持 undo、明文命令日志、命令需 Approvals 确认、无 Grux 账号与服务器。需 Apple silicon 与 macOS 14+。
 
 ## 筛选速览
 
@@ -20,26 +20,26 @@
 
 ## 能力要点
 
-- 破坏性命令前影子 git 快照，支持 undo 恢复文件
-- 本地模型经 Ollama 运行，聊天不出本机，无需 API key
-- 按 Mac 内存提供 2B/4B/9B 三档 Grux Local 模型（Qwen 3.5 微调，Apache-2.0）
-- 部分功能依赖 Anthropic key 或 Claude Code CLI
+- 破坏性 shell 命令前自动快照到 shadow git，支持 undo 恢复文件
+- 本地模型 Grux Local（Qwen 3.5 微调，2B/4B/9B 按 Mac 内存分档），经 Ollama 加载
+- 并行 agent swarm、iOS 应用脚手架与模拟器运行、设备端说话人分离转录
+- 无账号无中间服务器，凭据存 Keychain，支持 Self-Upgrade 且默认 ask-first
 
 ## 适用场景
 
-- 在 Mac 上本地运行 agent 处理终端任务且可撤销
-- 不想把对话数据发给任何模型提供商
-- 用 agent 搭建并运行 iOS 应用、整理邮件与会议记录
+- 在 Mac 上用本地模型执行文件、终端与日常任务且可撤销
+- 不想让聊天内容经过任何模型服务商
+- 让 agent 搭建并运行 iOS 模拟器应用、管理邮件日历
 
 ## 场景标签
 
-`编码 Agent` `AI 助手` · 领域:编码与开发
+`编码 Agent` `AI 助手` `多智能体` `GUI 自动化` · 领域:Agent 开发
 
 ## 证据(README 行号)
 
 > L3: **Grux is an open source AI agent for macOS that can run entirely on your Mac,** on
 > L6: it runs goes in a plain text log. Your own API key, any OpenAI-compatible endpoint you add
-> L98: Anthropic API key, and Agents, Jax Command and Self-Upgrade run the Claude Code CLI
+> L111: Grux's own local model, for when you want chat on your Mac and no key at all. It is
 
 ## 星数曲线
 
@@ -55,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-19 · 置信度 mid · 依据 README sha `4ec52b3c0568` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-28 · 置信度 mid · 依据 README sha `c8d23f472312` · [字段定义](../../DATASET.md)*

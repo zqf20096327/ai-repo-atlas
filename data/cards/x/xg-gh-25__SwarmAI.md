@@ -2,9 +2,9 @@
 
 ⭐ 67 · Python · MIT · 推送 2026-12-27 · [GitHub](https://github.com/xg-gh-25/SwarmAI) · [官网](https://github.com/xg-gh-25) · 个人维护 · 中文 README
 
-**自主运行并自我进化的 Agent 操作系统：领域知识驱动并行任务**
+**自进化 Agent OS：领域知识驱动云端并行执行并沉淀经验**
 
-以「单一大脑（Brain）」为核心的 Agent OS：每个项目一个 Brain，以 DDD 文档集保存领域知识并驱动工作决策；任务通过 Swarm Out 分发到本地或多台 AWS Hive 并行自主执行；会话结束后由 CDF 学习管线将纠错、决策、教训沉淀回知识库。知识层为轻量本体（分类×关系）纯文本存储，检索用 FTS5/BM25，无向量库。面向希望减少人工盯守与重复纠错的开发者与工程团队。
+SwarmAI 定位为面向个人与团队的 Agent 操作系统，核心是围绕单一 Brain（DDD 形式的领域知识文档集）组织工作流：知识决定任务如何执行，任务可在本机或用户自有 AWS Hive 上并行运行；每次会话经 CDF（认知蒸馏流程）提炼教训回写 Brain，检索读取侧提供每轮上下文注入、FTS5/BM25 自动召回、cognition CLI 检索等入口。质量由 Gate-0/Gate-2 等确定性检查与专家评审把关，并以纠正率、重复错误率等指标衡量自治程度。桌面应用需 AWS Bedrock 访问 Claude 模型。
 
 ## 筛选速览
 
@@ -20,16 +20,16 @@
 
 ## 能力要点
 
-- Brain 六段结构统一管理项目领域知识，知识在会话间复用
-- CDF 认知蒸馏管线自动从会话提取教训并校验入库
-- Swarm Out 将任务并行分发到 AWS Hive 并全程跟跑到交付
-- 自动召回用 FTS5/BM25，不依赖向量数据库
+- 单 Brain 设计：DDD 文档集承载领域知识，七类三层本体以纯文本组织
+- CDF 学习管线：会话结束自动提炼修正/决策/教训并核验入库
+- Swarm Out 将任务分发到 AWS Hive 并行执行并回传经验
+- 读取侧含 FTS5/BM25 召回、file:line 指针与 cognition CLI，无向量库
 
 ## 适用场景
 
-- 让多个 agent 并行处理任务而无需逐个盯守审批
-- 把项目踩坑与决策沉淀为可复用的团队知识
-- 自动化代码交付管线并附带确定性质检门禁
+- 让 Agent 团队在云端并行跑任务，减少人工盯守与审批
+- 把个人纠正与决策沉淀为可复用的项目知识库
+- 以确定性门禁和评审保障自主代码管线的交付质量
 
 ## 场景标签
 
@@ -37,7 +37,7 @@
 
 ## 证据(README 行号)
 
-> L26: 2. **Autonomous, in parallel, in the cloud.** Work runs to the end on its own, on your machine or on several **Hive
+> L13: > **SwarmAI in one sentence:** it does the work by itself, in parallel on your own cloud machines, driven by one br
 > L114: - You need an **AWS account** with access to Claude models on Amazon Bedrock: chat always runs on Bedrock. The set
 
 ## 星数曲线
@@ -54,4 +54,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-01 · 置信度 high · 依据 README sha `c85a65a7ecb3` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-28 · 置信度 high · 依据 README sha `eab8123e4790` · [字段定义](../../DATASET.md)*

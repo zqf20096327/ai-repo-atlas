@@ -2,9 +2,9 @@
 
 ⭐ 66 · Rust · MIT · 推送 2026-12-27 · [GitHub](https://github.com/thrashr888/agentkernel) · [官网](https://thrashr888.github.io/agentkernel/) · 个人维护
 
-**在隔离 microVM/沙箱中运行 AI 编程 agent 的安全执行框架**
+**在隔离 microVM 沙箱中运行 AI 编码代理的 CLI/桌面工具**
 
-Rust 编写的沙箱执行框架：以 Firecracker microVM（宣称低于 125ms 启动）或 Docker 容器为后端，为 AI 编程 agent（Claude Code、Codex、Gemini CLI、OpenCode）提供硬件级隔离的运行环境。核心机制包括：按命令/项目文件自动检测运行时并选镜像（支持 14 种语言）、三档安全配置、SSH 证书访问、快照与并行流水线、网络层密钥注入（secret 不进 VM）、LLM 模型治理代理与多租户允许列表。提供 CLI、HTTP API 与 5 种语言官方 SDK。限制：全状态生命周期需 Firecracker 1.16.1 与 x86_64 Linux/KVM 主机，其他后端返回不支持错误。
+agentkernel 提供在安全隔离沙箱中执行命令与运行 AI 编码代理的能力：自动检测运行时并选择对应 Docker 镜像（支持 14 类语言/工具），支持命名持久沙箱、三级安全配置档、SSH 证书免密接入、快照恢复、TOML 管道并行执行与模板环境。针对代理场景提供网络层密钥注入（凭据不进入 VM）与租户级 LLM 模型治理代理。提供 Homebrew 安装、桌面应用、HTTP API 服务（含 Bearer 认证与 Prometheus 指标）及 MCP 委托。全状态生命周期功能要求特定版本的 Firecracker 与 x86_64 Linux/KVM 宿主。
 
 ## 筛选速览
 
@@ -20,27 +20,27 @@ Rust 编写的沙箱执行框架：以 Firecracker microVM（宣称低于 125ms 
 
 ## 能力要点
 
-- Firecracker microVM 硬件隔离沙箱，宣称低于 125ms 启动
-- 网络层密钥注入：真实 secret 不进入 VM，按域名作用域注入
-- 14 种语言的运行时自动检测与镜像选择
-- LLM 代理支持租户级模型允许列表治理，未列模型 403 拒绝
+- 自动检测命令/项目文件/Procfile/配置文件并选择 Docker 镜像
+- 网络层密钥注入：凭据不进入沙箱，按域名作用域绑定
+- 主机侧 LLM 代理支持租户级模型白名单与治理审计
+- 18+ 内置模板、快照恢复、TOML 管道与并行执行
 
 ## 适用场景
 
-- 让 AI 编程 agent 在隔离沙箱中执行不可信代码
-- 为 agent 的 LLM 调用集中管理 API 密钥并防止外泄
-- 多 agent 任务通过流水线与并行沙箱编排执行
-- 企业按租户治理 agent 可用的 LLM 模型
+- 让 Claude Code 等 AI 编码代理在隔离沙箱中安全执行命令
+- 为代理的 LLM API 密钥做网络层隔离注入
+- 以 HTTP API 方式程序化管理沙箱与并行任务
+- 用快照与持久沙箱支撑长时开发会话
 
 ## 场景标签
 
-`Agent 框架` · 领域:Agent 开发
+`编码 Agent` · 领域:编码与开发
 
 ## 证据(README 行号)
 
 > L3: Run AI coding agents in secure, isolated microVMs. Sub-125ms boot times, real hardware isolation.
-> L303: Check which AI coding agents are available:
-> L306: agentkernel agents
+> L190: AI agents need API keys to call LLMs, but putting secrets inside sandboxes defeats the purpose of isolation. A com
+> L169: The host-side LLM proxy can enforce tenant-scoped model allowlists before an
 
 ## 星数曲线
 
@@ -56,4 +56,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-10-24 · 置信度 mid · 依据 README sha `e859fe282be6` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-28 · 置信度 mid · 依据 README sha `3bed71cbbe7a` · [字段定义](../../DATASET.md)*

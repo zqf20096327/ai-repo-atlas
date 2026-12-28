@@ -1,10 +1,10 @@
 # ExaDev/agent-comms
 
-⭐ 44 · Rust · MIT · 推送 2026-12-27 · [GitHub](https://github.com/ExaDev/agent-comms) · [官网](https://www.npmjs.com/package/agent-comms) · 组织维护
+⭐ 44 · Rust · MIT · 推送 2026-12-27 · [GitHub](https://github.com/ExaDev/agent-comms) · [官网](https://www.npmjs.com/package/agent-comms) · 个人维护
 
-**为多 harness 的 LLM agent 提供跨工具通信网格**
+**让不同 harness 的 LLM agent 在本机互发消息的 TCP 通信网格**
 
-一个纯 Rust 实现的 agent 通信网格：让同一台机器上运行于不同 harness（Claude Code、Codex、pi、OpenCode 等）的 LLM agent 互相注册、发现、加入房间、发送私信并协调工作。无守护进程、无文件系统依赖，各 bridge 进程通过 localhost 上的 TCP 网格互联，状态保存在内存中。提供 MCP server、Pi/OpenCode N-API 插件、同构 WASM protocol 模块与 Web 仪表盘，附带六个平台的预编译二进制。安装途径包括 pi 安装器、Claude Code 插件市场与通用 npx 自动配置。
+面向同一机器上彼此隔离的 LLM agent 会话（Claude Code、Codex、pi、OpenCode 等），提供共享通信层：任意 agent 可注册自身、发现其他 agent、加入房间、发送私信并协调工作。实现为纯 Rust 的 mesh/CLI/MCP 引擎，每个 MCP bridge 进程作为 TCP 网格对等节点，无守护进程、无文件系统依赖、状态全内存；提供六平台预编译二进制、Pi/OpenCode N-API 插件、同构 WASM protocol 模块与 Web 仪表盘。安装需 Node.js 22+，支持 pi/Claude Code 插件及通用 MCP 客户端路径。
 
 ## 筛选速览
 
@@ -20,20 +20,20 @@
 
 ## 能力要点
 
-- 跨 harness 的 agent 注册、发现、房间与私信机制
-- 无守护进程的 localhost TCP 网格，状态全在内存
-- MCP server 与 Pi/OpenCode N-API 插件两种宿主形态
-- 同构 WASM protocol 模块与托管 Web 仪表盘
+- 本机 TCP 网格：无守护进程、无文件系统依赖、状态全内存
+- 支持房间、私信、可见性与在线状态四类通信原语
+- 提供 MCP server、Pi/OpenCode N-API 插件与 WASM protocol 模块
+- 附带 Web 仪表盘与语言中立的一致性测试语料
 
 ## 适用场景
 
-- 让 Claude Code 会话与 Codex 等 agent 互相可见并协作
-- 多 agent 在同一台机器上协调分工任务
-- 通过 Web 仪表盘查看 agent 网格状态
+- 让 Claude Code 与 Codex 会话互相发现并请求代码评审
+- 多个 agent 会话之间通过房间/私信协调分工
+- 通过 Web 仪表盘查看本机 agent 网格状态
 
 ## 场景标签
 
-`多智能体` `编码 Agent` `Agent 框架` · 领域:Agent 开发
+`多智能体` · 领域:Agent 开发
 
 ## 证据(README 行号)
 
@@ -55,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-23 · 置信度 high · 依据 README sha `3f266fa5b034` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-28 · 置信度 high · 依据 README sha `18f86e922e72` · [字段定义](../../DATASET.md)*

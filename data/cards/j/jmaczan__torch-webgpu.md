@@ -2,9 +2,9 @@
 
 ⭐ 29 · C++ · Apache-2.0 · 推送 2026-12-27 · [GitHub](https://github.com/jmaczan/torch-webgpu) · [官网](https://torch-webgpu.maczan.pl) · 个人维护
 
-**给开发者在 WebGPU 上运行 PyTorch 模型与 LLM 的编译后端**
+**给 PyTorch 提供 WebGPU 后端：让模型在 GPU 上跨平台推理**
 
-通过 PrivateUse1 机制为 PyTorch 注册 "webgpu" 设备的编译器与运行时：提供原生 WGSL 算子核、torch.compile 集成（Inductor 生成融合 WGSL 核）、稀疏张量、autograd 与 CPU 回退。支持 transformers、Lightning、diffusers 等生态库，可运行 Llama 3.2 等模型。限制包括无 float64/complex128 计算、单设备不支持 torch.distributed。经 pip 安装，提供 Linux/macOS/Windows 预编译包。
+以 PyTorch PrivateUse1 自定义后端形式实现的编译器与运行时：注册 "webgpu" 设备，为算子生成原生 WGSL 内核，支持 torch.compile（Inductor 生成融合 WGSL 内核）、autograd、autocast、稀疏张量、多种 dtype 与 GPU profiler，接口对齐 torch.cuda。可在 Hugging Face transformers 下运行 GPT-2、Llama 3.2、Qwen 等模型的生成。限制包括无 float64/complex128 计算、单设备无 torch.distributed、进程需用 spawn。通过 pip 安装，源码构建需自建 Dawn。
 
 ## 筛选速览
 
@@ -20,16 +20,16 @@
 
 ## 能力要点
 
-- 为 PyTorch 注册 webgpu 设备，接口类似 torch.cuda
-- torch.compile 经 Inductor 生成融合 WGSL 核，支持 GEMV 与分组查询注意力
-- OpInfo 数据库全部算子与 CPU 对照测试（前向与反向）
-- GPU kernel 级时间戳查询 profiler
+- 注册 torch.device("webgpu")，提供类似 torch.cuda 的模块接口与 GPU kernel profiler
+- torch.compile 经 Inductor 生成融合 WGSL 内核（含 GEMV 与 grouped-query attention）
+- 覆盖 PyTorch OpInfo 数据库全部算子的前向与反向 CPU 对拍测试
+- 支持 Vulkan/Metal/D3D12/OpenGL(ES) 后端切换与兼容模式
 
 ## 适用场景
 
-- 在没有 CUDA 的设备（Apple Silicon 等）上用 GPU 跑 PyTorch 模型
-- 通过 Hugging Face transformers 在 WebGPU 上运行 LLM 推理
-- 对生成的 WGSL shader 与逐核 GPU 耗时做调试分析
+- 在没有 CUDA 的设备（Apple Silicon、普通桌面 GPU）上运行 PyTorch 模型推理
+- 用 transformers 加载 LLM 并在 WebGPU 设备上做文本生成
+- 开发与测试跨异构边缘设备分发的推理后端
 
 ## 场景标签
 
@@ -38,8 +38,7 @@
 ## 证据(README 行号)
 
 > L3: **PyTorch compiler and WebGPU runtime, capable of running LLMs like LLama 3.2 3B**
-> L41: `torch.compile` uses PyTorch's default compiler (Inductor) with a WebGPU code generator: pointwise
-> L64: - **Device**: `torch.device("webgpu")`, `.to("webgpu")`, `Tensor.webgpu()`, `Module.webgpu()`, and the
+> L38: compiled_model = torch.compile(model)   # Inductor, generating fused WGSL kernels for webgpu tensors
 
 ## 星数曲线
 
@@ -55,4 +54,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-26 · 置信度 high · 依据 README sha `b0ad33df7cad` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-28 · 置信度 high · 依据 README sha `c31d18233234` · [字段定义](../../DATASET.md)*

@@ -1,10 +1,10 @@
 # svetlovtech/capsa
 
-⭐ 49 · Go · Apache-2.0 · 推送 2026-12-27 · [GitHub](https://github.com/svetlovtech/capsa) · [官网](https://svetlovtech.github.io/capsa/) · 组织维护
+⭐ 49 · Go · Apache-2.0 · 推送 2026-12-27 · [GitHub](https://github.com/svetlovtech/capsa) · [官网](https://svetlovtech.github.io/capsa/) · 个人维护
 
-**自托管的 AI agent 个人记忆与知识库，经 MCP 供 agent 检索读写**
+**自托管 AI agent 个人记忆与知识库，经 MCP 提供**
 
-面向单人或小团队及其 agent 的记忆/知识库服务：知识以 OKF Markdown（带 YAML frontmatter 的类型化 concept）存于用户自运行的单个 PostgreSQL 实例，通过 MCP（Streamable HTTP 或 stdio）暴露检索、读取与版本化写入。检索支持词法与 embeddings 语义两种方式且无模型参与；写入由 agent 自行完成并记录审计。提供 Obsidian 目录导入、63 条规则 linter、审计 feed 与结果字节预算，配套 setup/resume/checkpoint/curate 技能；文件读取不内置 OCR，扫描件仅存储不读文本。以单一 Go 二进制、Docker 镜像与 Linux 包分发。
+面向个人或小团队的 AI agent 记忆与知识库：数据以 OKF Markdown 概念存储在用户自运行的 PostgreSQL 实例中，通过 MCP（Streamable HTTP 或 stdio）供 agent 按语义与关键词检索、读取、写入。检索仅含一次 embeddings 调用与排序，无模型参与推理；文件读取用格式读取器而非模型，OCR 由操作者自备。提供版本检查写入、64 条规则的 linter、审计 feed 与结果字节上限。安装方式含安装脚本、Docker Compose、go install、Linux 包。
 
 ## 筛选速览
 
@@ -20,16 +20,16 @@
 
 ## 能力要点
 
-- OKF Markdown 包与数据库字节级可逆互转（import/export）
-- 词法 + embeddings 双通道检索，检索路径无模型调用
-- 经 MCP（HTTP `/mcp` 或 stdio）提供带版本检查的读写工具
-- 配套 agent 技能：setup、resume、checkpoint、curate
+- 语义与关键词双路检索，检索路径无 LLM 参与
+- OKF Markdown bundle 导入导出字节级一致，Obsidian vault 可整包导入
+- MCP 接入（Streamable HTTP 与 stdio），capsa init 可为 claude/opencode/codex 客户端写入配置
+- 类型化概念与 64 条 linter 规则、memory_changes 审计 feed
 
 ## 适用场景
 
-- 让 coding assistant 跨会话记住项目决策并可追溯出处
-- 把 Obsidian vault 一次性导入作为 agent 知识库
-- 小团队自托管共享的项目记忆库
+- 让 AI agent 跨会话保存并检索项目决策
+- 将 Obsidian vault 导入为 agent 可检索的知识库
+- 小团队自托管本地数据不出机器的记忆服务
 
 ## 场景标签
 
@@ -39,6 +39,7 @@
 
 > L15: **capsa** is a personal memory and knowledge base for AI agents, over one PostgreSQL instance you run yourself: not
 > L29: - **One binary, one instance.** OKF Markdown bundles live in one PostgreSQL instance — the concepts, the vectors an
+> L32: An agent's first steps are in the skills under `skills/`. `capsa-setup` installs capsa. `capsa-resume` says where t
 
 ## 星数曲线
 
@@ -54,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-27 · 置信度 mid · 依据 README sha `da0677dce0e3` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-28 · 置信度 mid · 依据 README sha `a00259517c41` · [字段定义](../../DATASET.md)*

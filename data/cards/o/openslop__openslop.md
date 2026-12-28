@@ -2,9 +2,9 @@
 
 ⭐ 55 · TypeScript · Apache-2.0 · 推送 2026-12-27 · [GitHub](https://github.com/openslop/openslop) · [官网](https://openslop.ai) · 组织维护 · 中文 README
 
-**给创作者的 AI 影音制作工作室：对话式生成视频/有声书/配乐**
+**开源 AI 影音制作工作室：对话式生成电影、播客与音乐视频**
 
-基于 Next.js/Supabase/Remotion 的开源 AI 内容生产工具：用户输入一行描述或既有剧本，内置 copilot 读取剧本、拆分场景并写入画布；每个场景由语音、图像、视频、声音、音乐卡片组成，可逐卡选择模型、一键按依赖顺序生成，编辑后标记 Stale；提供五轨时间线播放器、逐词字幕、角色一致性、版本历史，最终经 Remotion Lambda 并行渲染导出最高 4K 的 MP4。在线版邀请制，本地模式可在自有电脑运行，密钥存于 Supabase Vault。
+基于 Next.js + Supabase + Remotion 的浏览器端创作工具：输入一行描述或粘贴剧本，由左侧 copilot 读取并生成脚本、分镜与场景；每个场景由语音、图像、视频、声音、音乐五类卡片组成，可逐卡选择模型，Generate all 按依赖顺序排队生成，修改提示词后卡片标记 Stale。带五轨时间线播放器、240+ 字体字幕、最高 4K MP4 导出（Remotion Lambda 渲染）、版本历史与角色一致性。在线版邀请制，本地模式以 npm run local 在 macOS/Windows/Linux 运行，密钥存于 Supabase Vault。
 
 ## 筛选速览
 
@@ -20,26 +20,26 @@
 
 ## 能力要点
 
-- 场景卡片式分镜：语音/图像/视频/声音/音乐五类元素，逐卡选模型
-- Generate all 按依赖图排队生成，改动提示词后标记 Stale 及原因
-- 自带密钥（Anthropic/OpenAI/fal.ai/Runware/Cartesia/ElevenLabs），存于 Supabase Vault
-- Remotion 渲染导出 MP4 最高 4K，五轨时间线与逐词字幕
+- 剧本 copilot 生成场景并实时落到画布
+- 五类元素卡片式分镜，逐卡选模型，依赖感知的批量生成与 Stale 标记
+- 五种 provider 密钥自带账户接入（BYOK），密钥存 Supabase Vault
+- 五轨时间线播放器与 4K MP4 导出（Remotion Lambda 并行渲染）
 
 ## 适用场景
 
-- 用一行描述或既有剧本生成短片、动画、纪录片
-- 制作带一致角色与配音的有声书或音频剧
-- 为音乐视频或故事片生成分镜并逐卡调整提示词
+- 从一句话生成带分镜与配音的短视频
+- 制作有声书或睡眠故事类内容
+- 为已有剧本批量生成画面、配音与字幕并导出成片
 
 ## 场景标签
 
-`视频生成` `图像生成` `语音合成` · 领域:内容生成
+`图像生成` `语音合成` `视频生成` · 领域:内容生成
 
 ## 证据(README 行号)
 
 > L4:  The open-source AI production studio. Chat your way to finished films, shows, audiobooks, music videos, documentari
 > L88: Hosted models come with your account. Paste a key for Anthropic, OpenAI, fal.ai, Runware, Cartesia, or ElevenLabs a
-> L131: |Video|Remotion 4 (composition, rendering, player)|
+> L166: Images from Runware, video from Runware and fal.ai, voices from Cartesia, music and sound effects from ElevenLabs,
 
 ## 星数曲线
 
@@ -55,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-25 · 置信度 high · 依据 README sha `90f76b88add8` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-28 · 置信度 high · 依据 README sha `7f27e19ea4e7` · [字段定义](../../DATASET.md)*

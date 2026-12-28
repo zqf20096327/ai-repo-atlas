@@ -2,9 +2,9 @@
 
 ⭐ 25 · Python · MIT · 推送 2026-12-27 · [GitHub](https://github.com/adlerqa/wardeniq) · [官网](https://adlerqa.in/products/wardeniq) · 组织维护
 
-**给 QA/测试团队：从需求文档生成测试用例并核查代码覆盖**
+**自托管 QA 平台：把需求文档和代码变成测试用例与覆盖分析**
 
-开源测试智能平台：读取 PRD/HLD/LLD 文档或 Jira 工单，生成功能/E2E/API/非功能四类测试用例，再分析代码仓库，将提交与 PR 映射到受影响的用例并按 covered/partial/uncovered 判定覆盖情况；支持回归周期管理、原子步骤复用、文档版本化与 PDF 报告。以单容器自托管运行，可接云端 MongoDB 与托管 LLM，也提供内置 MongoDB 与本地模型的全本地演示模式，模型后端可配置。
+面向测试团队的 AI 测试情报平台：读取 PRD/HLD/LLD 文档（PDF/DOCX/Markdown）或 Jira 工单，生成结构化测试用例（功能/E2E/API/非功能），并通过 LLM 将仓库的提交与 PR 映射到受影响的用例，输出 covered/partial/uncovered 判定、覆盖与自动化率仪表盘及 PDF 报告；支持回归周期管理与原子步骤复用。以单一 Docker 容器自托管，MIT 许可，需外部 MongoDB 与 LLM（可选全本地演示模式捆绑 MongoDB 与本地模型）。
 
 ## 筛选速览
 
@@ -20,25 +20,26 @@
 
 ## 能力要点
 
-- 从 PRD/PDF/DOCX/Markdown 或 Jira epic 生成类型化测试用例
-- LLM 分析真实生产代码，判定每功能 covered/partial/uncovered 并给出依据文件
-- 原子步骤构建用例，跨功能去重合并、一次编辑全局更新
-- 全本地演示模式：内置 MongoDB 与本地模型，无需云账号与 API key
+- 从 PRD 文档或 Jira epic 生成 typed 测试用例套件
+- Mind Map 深度分析：读取生产代码判定每个功能的覆盖状态并给出依据文件
+- 仪表盘汇总各项目覆盖率、自动化率，支持按功能导出 PDF 报告
+- 支持 Ollama/OpenAI/Anthropic/Gemini/Mistral/Groq/Bedrock 等多种模型
 
 ## 适用场景
 
-- 根据产品需求文档批量生成测试用例并评估覆盖缺口
-- CI 中检查合并的 PR 覆盖了哪些需求用例
-- 基于选定用例构建发布回归测试周期
+- 上传 PRD 后生成并维护结构化测试用例库
+- 检查 AI 生成的代码是否实现了需求文档要求
+- 基于 Jira 工单统计哪些需求行尚无测试覆盖
+- 为版本发布组建回归测试周期并跟踪状态
 
 ## 场景标签
 
-`代码审查` · 领域:编码与开发
+`代码生成` · 领域:编码与开发
 
 ## 证据(README 行号)
 
 > L9: > **QC for AI-built software.** Point wardenIQ at your requirement docs or Jira tickets
-> L44: wardenIQ is a single lightweight app container — it doesn't bundle MongoDB into the
+> L26: Upload a PRD, wardenIQ generates a grounded test suite
 > L62: |Runs|Hosted service|Self-hosted, MIT, any model (Ollama, OpenAI, Anthropic, Gemini, Mistral, Groq, Bedrock)|
 
 ## 星数曲线
@@ -55,4 +56,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-27 · 置信度 high · 依据 README sha `cde425635304` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-28 · 置信度 high · 依据 README sha `799d4d5204fc` · [字段定义](../../DATASET.md)*

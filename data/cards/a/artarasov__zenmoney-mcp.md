@@ -1,10 +1,10 @@
 # artarasov/zenmoney-mcp
 
-⭐ 22 · TypeScript · MIT · 推送 2026-12-27 · [GitHub](https://github.com/artarasov/zenmoney-mcp) · 个人维护
+⭐ 22 · TypeScript · MIT · 推送 2026-12-27 · [GitHub](https://github.com/artarasov/zenmoney-mcp) · 个人维护 · 中文 README
 
-**ZenMoney 个人理财 MCP 服务器，供 Claude 等客户端操作账目**
+**把 ZenMoney 记账接入 MCP 客户端的服务器**
 
-连接 ZenMoney 个人理财服务的 MCP server：向 MCP 兼容的 AI 客户端（Claude Desktop、Cursor、Claude Code）暴露 11 个工具，覆盖数据同步、账户/分类/商户/交易查询，以及添加收支、跨币种转账、修改与批量重分类交易、按收款方推荐分类等写操作。使用需 Node.js 18+、ZenMoney 账号及 zerro.app 签发的 API token；支持 npx 免克隆接入、MCPB 一键安装包（token 存 OS 钥匙串）或源码构建。
+一个 MCP 服务器，使 ZenMoney 用户能通过 Claude Desktop、Cursor 等 MCP 兼容 AI 客户端以自然语言操作个人财务数据。提供 11 个工具：同步数据、列出账户/分类/商户、筛选查询交易，以及添加支出/收入/转账、修改与删除交易（删除需 confirm 参数且不可恢复）、按商户自动建议分类。无需克隆构建，通过 npx 在客户端配置中直接运行，token 可存于 OS keychain（MCPB 包方式），也可从源码构建。
 
 ## 筛选速览
 
@@ -20,25 +20,25 @@
 
 ## 能力要点
 
-- 11 个工具：同步、查询账户/分类/商户/交易
-- 写操作：添加收支、跨币种转账、按 id 批量修改交易
-- suggest_category 按收款方自动推荐分类
-- 支持 npx 免克隆接入与 MCPB 一键安装包（token 存钥匙串）
+- 11 个 MCP 工具：同步、查询、记账、转账、改删交易
+- 支持 Claude Desktop（JSON 配置与 .mcpb 一键包）、Cursor、Claude Code 接入
+- npx 免构建启动，token 经 zerro.app/token 获取并存入 OS keychain
+- 交易按 id 批量改分类或删除，删除操作不可撤销
 
 ## 适用场景
 
-- 在 Claude/Cursor 中用自然语言查询自己的收支与账户
-- 让 AI 客户端代为记账、转账并修正错误分类
-- 按日期、类别筛选近期交易明细
+- 用对话查询近 7 天支出或按日期区间列出交易
+- 通过 AI 客户端快速记一笔咖啡支出或跨币种转账
+- 批量修正交易分类、注释或删除重复记录
 
 ## 场景标签
 
- · 领域:个人理财/AI 客具集成
+`数据分析` · 领域:效率与自动化
 
 ## 证据(README 行号)
 
 > L3: MCP server for ZenMoney — access your personal finance data from any MCP-compatible AI client (Claude Desktop, Curso
-> L30: ### Claude Desktop
+> L9: |`sync_data`|Sync data with ZenMoney (run first)|
 
 ## 星数曲线
 
@@ -54,4 +54,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-10-28 · 置信度 high · 依据 README sha `6b1df215f909` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-28 · 置信度 high · 依据 README sha `6deaaa43ae87` · [字段定义](../../DATASET.md)*

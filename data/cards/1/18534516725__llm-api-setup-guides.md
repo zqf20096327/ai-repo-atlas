@@ -2,9 +2,9 @@
 
 ⭐ 62 · JavaScript · MIT · 推送 2026-12-27 · [GitHub](https://github.com/18534516725/llm-api-setup-guides) · [官网](https://18534516725.github.io/llm-api-setup-guides/) · 组织维护 · 中文 README
 
-**面向中文用户的 AI API 接入与配置中文教程集**
+**面向中文用户的 AI API 接入配置教程合集（208 篇）**
 
-收录 205 篇中文文档，覆盖 110 款工具、协议与开发框架的 API 接入配置教程，按聊天客户端、AI 编程工具、本地模型、自托管知识库、SDK 框架、API 测试等目录组织。每篇教程包含安装、配置、首次验证与报错排查；所有教程按 OpenAI Chat Completions、OpenAI Responses、Anthropic Messages 等公开协议编写，指导用户替换 Base URL、API Key 与模型 ID。教程示例使用纽智中转站的服务演示，该站点提供每日免费额度与低价体验线路。仓库另设通用排错手册与兼容性总表。
+整理主流 AI 工具接入 API 的中文教程仓库，共 208 篇文档，覆盖 111 款工具、协议与框架。每篇包含安装、配置、首次验证、报错排查等内容，按聊天客户端、AI 编程工具、本地模型、自部署知识库、SDK 开发框架、API 测试等目录组织。教程按 OpenAI Chat Completions、OpenAI Responses、Anthropic Messages 等公开标准协议编写，示例使用第三方中转站演示，另提供通用排错手册与兼容性总表。适用于需要将各类客户端、IDE 插件或推理框架接入自定义 Base URL 与 API Key 的中文读者。
 
 ## 筛选速览
 
@@ -20,17 +20,17 @@
 
 ## 能力要点
 
-- 205 篇中文教程覆盖 110 款工具、协议、平台与开发框架
-- 按 OpenAI Chat Completions / Responses / Anthropic Messages 公开协议编写
-- 每篇含安装、配置、首次验证、安全提醒与报错排查
-- 提供通用排错手册（401/404/429/5xx）与兼容性总表
+- 208 篇中文文档，覆盖 111 款工具、协议、平台与开发框架
+- 覆盖 OpenAI Chat Completions、OpenAI Responses、Anthropic Messages 三类协议的配置方法
+- 含 401/404/429/5xx 状态码的通用排错手册与兼容性总表
+- 按聊天客户端、编程工具、本地模型、自部署、SDK 框架等类别组织教程目录
 
 ## 适用场景
 
-- 第一次给 Cherry Studio / Chatbox 等客户端填 API Key 和 Base URL
-- 配置 Claude Code / Codex CLI / Cursor 等编程工具的自定义 API
-- 排查 401、404、429 等接入报错
-- 查阅本地模型推理与自托管知识库工具的接入方法
+- 首次在 Cherry Studio / Chatbox 等客户端里配置自定义 API 地址与密钥
+- 为 Claude Code、Codex CLI、Cursor 等编程工具配置第三方兼容 API 并排查连接报错
+- 查询某工具应使用哪种协议、Base URL 该填到哪一段
+- 部署 Ollama、vLLM 等本地推理服务并对接兼容接口
 
 ## 场景标签
 
@@ -38,9 +38,9 @@
 
 ## 证据(README 行号)
 
+> L12: # AI API 中转站与自定义 API 接入教程
 > L29: **本仓库把主流 AI 工具的接入方式全部整理成统一格式的详细教程**:
-> L106: > 当前共 **205 篇中文文档，覆盖 110 款工具、协议、平台与开发框架**。不知道选哪个？先打开支持站内搜索的 **在线中文文档站**，或查看 **GitHub 教程总目录** 和 **兼容性总表**。
-> L132: ### 💬 聊天客户端 `guides/chat-clients/`
+> L106: > 当前共 **208 篇中文文档，覆盖 111 款工具、协议、平台与开发框架**。不知道选哪个？先打开支持站内搜索的 **在线中文文档站**，或查看 **GitHub 教程总目录** 和 **兼容性总表**。
 
 ## 星数曲线
 
@@ -56,4 +56,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-27 · 置信度 mid · 依据 README sha `9e17d6af12ec` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-28 · 置信度 high · 依据 README sha `ec575728c19a` · [字段定义](../../DATASET.md)*

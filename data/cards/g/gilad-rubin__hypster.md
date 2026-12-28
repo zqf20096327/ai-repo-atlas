@@ -2,9 +2,9 @@
 
 ⭐ 61 · Python · MIT · 推送 2026-12-27 · [GitHub](https://github.com/gilad-rubin/hypster) · [官网](https://hypster.giladrubin.com) · 个人维护
 
-**面向 AI/ML 工作流的 Python 配置与超参优化框架**
+**Python 配置框架：管理并优化 AI/ML 工作流配置与超参**
 
-Python 配置管理库，用于定义和实例化 AI/ML 工作流的配置：支持层级与条件化配置、类型安全校验，内置 Optuna 超参优化支持，可导出 JSON 可序列化的配置 schema。另提供 WHEN/THEN 规则即配置、可选 notebook 可视化 UI（viz 扩展），并发布面向 agent 的文档（llms.txt 与 Markdown 全量导出）。设计参考 Meta 的 hydra/hydra-zen 与 Optuna 的 define-by-run API。通过 uv/pip 安装，MIT 许可。
+以 Python 库形式提供的轻量配置框架，用于声明、嵌套和切换 AI/ML 工作流配置。核心机制包括层级化与条件化配置结构、内置类型注解与校验、原生集成 Optuna 做超参数优化，以及以 WHEN/THEN 规则形式保存可在 notebook 中控制的配置。需 Python 3.10+，通过 uv 或 pip 安装，提供 viz 与 optuna 两个可选扩展。配置函数实例化结果可返回任意对象，并支持输出 JSON schema。
 
 ## 筛选速览
 
@@ -20,20 +20,20 @@ Python 配置管理库，用于定义和实例化 AI/ML 工作流的配置：支
 
 ## 能力要点
 
-- 层级、条件化与可替换的配置定义
-- 原生集成 Optuna 超参优化
-- explore 检查条件分支并导出 JSON schema
-- 发布 AI 可读文档（llms.txt / llms-full.txt）
+- 层级化、可条件切换的嵌套配置，支持类型注解与校验
+- 原生集成 Optuna 的超参数优化
+- WHEN/THEN 规则作为配置，带 notebook 内置控件
+- explore() 可检查条件分支并输出 JSON schema
 
 ## 适用场景
 
-- 管理带条件分支的机器学习实验配置
-- 结合 Optuna 做超参数优化
-- 以 WHEN/THEN 规则列表定义可重放的配置规则
+- 为 ML/AI 工作流定义可复用的分层配置
+- 用 Optuna 对配置参数做超参搜索
+- 在 notebook 中交互式探索和切换条件配置分支
 
 ## 场景标签
 
- · 领域:机器学习工具链/配置管理
+ · 领域:AI/ML 开发工具链
 
 ## 证据(README 行号)
 
@@ -54,4 +54,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-10-24 · 置信度 high · 依据 README sha `8c217542d1e9` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-28 · 置信度 high · 依据 README sha `6907f1a6ffd5` · [字段定义](../../DATASET.md)*

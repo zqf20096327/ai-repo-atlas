@@ -2,9 +2,9 @@
 
 ⭐ 37 · HCL · MIT · 推送 2026-12-27 · [GitHub](https://github.com/langfuse/langfuse-terraform-azure) · 组织维护
 
-**在 Azure 上一键部署 Langfuse LLM 可观测平台的 Terraform 模块**
+**在 Azure 上以 Terraform 部署 Langfuse 的官方模块**
 
-由 Langfuse 官方维护的 Terraform 模块，将开源 LLM 可观测平台 Langfuse 部署到 Azure：创建资源组、VNet、AKS 集群、PostgreSQL Flexible Server、Azure Managed Redis、存储账户、DNS 区与 Key Vault、带 WAF 的 Application Gateway 等完整栈。通过 Langfuse Helm chart v2 安装应用（v4），内置 ClickHouse operator 与 cert-manager，支持外部 ClickHouse、AI Gateway（SSE 流式转发、620s 超时）与应用版本锁定。要求 Terraform >=1.3、azurerm >=5.0，执行者需 Owner/User Access Administrator 权限，提供 0.4.x→1.x 迁移说明。
+面向需要在 Azure 自托管 Langfuse（开源 LLM 可观测平台）的团队：该 Terraform 模块一键创建完整栈，包括 AKS 集群、PostgreSQL Flexible Server、Azure Managed Redis、存储账户、Key Vault、DNS 区域与带 WAF 的 Application Gateway，并通过 Helm chart 部署 Langfuse v4（含 ClickHouse operator 与 cert-manager）。支持外部 ClickHouse、可选 Langfuse AI gateway Ingress、自签名或自带 TLS 证书。安装采用两阶段 apply：先建 AKS 与 DNS，再应用全栈；要求 terraform>=1.3 与 Owner/User Access Administrator 权限。
 
 ## 筛选速览
 
@@ -20,25 +20,25 @@
 
 ## 能力要点
 
-- 使用 Azure 托管服务构建生产级部署：AKS、PostgreSQL、Managed Redis、Blob Storage、Application Gateway
-- 两阶段 apply 为官方支持流程：先建 AKS/DNS，再应用全栈
-- 可选启用 Langfuse AI Gateway：禁用响应缓冲以增量转发 LLM 提供方的 SSE 流
-- 支持外部 ClickHouse（如 ClickHouse Cloud）与私有端点隔离网络
+- 一个模块创建完整 Langfuse Azure 栈（AKS/PostgreSQL/Redis/存储/网关/Key Vault/DNS）
+- 可选启用 Langfuse AI gateway（支持 SSE 流式转发、620s 超时、消费限额计数）
+- 默认通过 ClickHouse operator 部署集群内 ClickHouse，也支持外部 ClickHouse
+- 支持通过 app_version 变量固定或升级 Langfuse 版本
 
 ## 适用场景
 
-- 在企业 Azure 订阅中以基础设施即代码方式自托管 Langfuse
-- 为 LLM 应用搭建带私有端点与 WAF 的可观测平台
-- 需要将 Langfuse 版本固定并纳入 CI/CD 管线部署
+- 在 Azure 上生产级自托管 Langfuse 做团队 LLM 可观测
+- 用外部 ClickHouse Cloud 搭配自托管 Langfuse
+- 需要私有网络、WAF 与 TLS 的合规部署
 
 ## 场景标签
 
-`LLM 可观测性` · 领域:评测与运维
+ · 领域:LLM 基础设施/部署工具
 
 ## 证据(README 行号)
 
 > L5: This repository contains a Terraform module for deploying Langfuse - the open-source LLM observability platform - on
-> L6: This module aims to provide a production-ready, secure, and scalable deployment using managed services whenever poss
+> L10: 1. Set up the module with the settings that suit your needs. A minimal installation requires a `domain` which is un
 > L82: The module deploys the Langfuse Helm chart v2 (`langfuse_helm_chart_version`), which ships Langfuse v4. The Langfus
 
 ## 星数曲线
@@ -55,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-24 · 置信度 high · 依据 README sha `1811804865ab` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-28 · 置信度 high · 依据 README sha `6ec6093578e2` · [字段定义](../../DATASET.md)*

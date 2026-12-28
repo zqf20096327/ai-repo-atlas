@@ -1,10 +1,10 @@
 # PerryLink/dsh-checkpoint-rewind
 
-⭐ 36 · JavaScript · Apache-2.0 · 推送 2026-12-27 · [GitHub](https://github.com/PerryLink/dsh-checkpoint-rewind) · [官网](https://www.npmjs.com/package/dsh-checkpoint-rewind) · 个人维护 · 中文 README
+⭐ 36 · JavaScript · Apache-2.0 · 推送 2026-12-27 · [GitHub](https://github.com/PerryLink/dsh-checkpoint-rewind) · [官网](https://www.npmjs.com/package/dsh-checkpoint-rewind) · 组织维护 · 中文 README
 
-**给 DeepSeek Harness 加检查点与 /rewind 回滚的插件**
+**给 DeepSeek Harness 用的三态检查点回滚插件**
 
-面向 DeepSeek Harness 的社区插件（与 DeepSeek 官方无关），在每次变更工具执行前自动捕获工作区、配置、会话三态快照：git 目录优先用未引用 git 对象，非 git 目录降级为增量硬链接副本。提供 /checkpoint、/rewind、自动间隔快照、Web 设置页时间线与两两 diff；回滚经确认门并先创建守护检查点，通过官方 Session fork 原语分叉新子会话。要求 DSH 0.4.0-alpha 区间与 Node 24.x，纯 ESM、零原生依赖。
+为 DeepSeek Harness 提供工作区、配置、会话三态统一检查点的社区插件：每次变更工具执行前自动捕获无副作用快照（git stash create/commit-tree 优先，非 git 目录降级为硬链接增量 copy），/rewind 经确认门并先落守护检查点后按序恢复，并通过官方 Session.readonlyView().fork 分叉新子会话。要求 DSH >=0.4.0-rc.1 与 Node >=24.9.0，纯 ESM 无原生依赖，声明零网络权限。
 
 ## 筛选速览
 
@@ -20,25 +20,26 @@
 
 ## 能力要点
 
-- 每次变更前自动捕获工作区/配置/会话三态快照，git 与增量副本双 provider
-- 回滚经失败关闭确认门，先落守护检查点，可通过 guard id 撤销一次回滚
-- 调用官方 Session.readonlyView().fork 分叉子会话，原会话历史零破坏
-- Web UI 时间线面板提供两两 diff 与逐文件勾选恢复
+- 工作区/配置/会话三态快照与一次性 /rewind 回滚
+- 变更前自动捕获（fs/edit-intent、tools/pre-execute）与定时/每步自动快照
+- 基于官方 Session.readonlyView().fork 的回合边界会话分叉，原会话记录零破坏
+- Web UI Checkpoints 时间线提供两两 diff 与逐文件勾选恢复
 
 ## 适用场景
 
-- Agent 会话内试错改坏了文件，一条 /rewind 回到基线
-- 高风险改动前让 Agent 主动调用 checkpoint 工具留存快照
-- 回退后想反悔时用守护检查点撤销这次回滚
+- Agent 会话内高风险改动前自动留检查点，出错后一条命令回退
+- 回滚时不动 git HEAD 与提交历史，保留之后新建的文件
+- 在 Web 设置页可视化对比检查点差异并挑选单个文件恢复
 
 ## 场景标签
 
- · 领域:AI Agent 开发工具/插件
+ · 领域:AI Agent 开发工具
 
 ## 证据(README 行号)
 
-> L24: `dsh-checkpoint-rewind` 为 DeepSeek Harness 提供**工作区、配置与会话三态统一检查点**。每次变更工具执行前自动捕获无副作用快照（优先使用 `git stash create` / `co
-> L108: - **DeepSeek Harness**：`>=0.4.0-alpha.1 <0.5.0-0`（适配官方 `Session.readonlyView().fork` 与 `checkpoints` 会话投影）。
+> L10: *Unified checkpoints for DeepSeek Harness: session, workspace, and config three-state snapshots with one-shot rollb
+> L28: `dsh-checkpoint-rewind` 为 DeepSeek Harness 提供**工作区、配置与会话三态统一检查点**。每次变更工具执行前自动捕获无副作用快照（优先使用 `git stash create` / `co
+> L116: - **DeepSeek Harness**：`>=0.4.0-rc.1 <0.5.0-0`（适配官方 `Session.readonlyView().fork` 与 `checkpoints` 会话投影）。
 
 ## 星数曲线
 
@@ -54,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-27 · 置信度 high · 依据 README sha `0e42f13f675f` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-28 · 置信度 high · 依据 README sha `4d837cd39f88` · [字段定义](../../DATASET.md)*

@@ -2,15 +2,15 @@
 
 ⭐ 56 · JavaScript · MIT · 推送 2026-12-27 · [GitHub](https://github.com/HanKuCha/DSH-Fujiang-Unrestricted) · 个人维护 · 中文 README
 
-**DSH Desktop 的富江人格预设一键安装器**
+**为 DSH Desktop 用户一键安装富江人格预设与随包技能**
 
-面向 DeepSeek Harness Desktop 与 DSHA 的安装器，将富江 0.20.13 人格预设（工作助手 2.1.3）、167 条知识库与 240+3 个技能包一键注入 DSH_HOME，不动程序目录。支持提示词面板编辑与卡片切换、漏洞报告持久化与 Markdown 导出、任务面板绑定会话与自动续跑、REA 与 AboutSecurity 技能按需安装；协作模块在真人插话时先补回应再继续工具调用。需 .NET Framework 4.8 与 DSH Desktop 0.2.1–0.3.0 版本范围。
+面向 DeepSeek Harness Desktop 与 DSHA 的插件安装器：安装后提供富江人格预设（正文可编辑、卡片切换、实际生效预览）、九分类 167 条知识库、漏洞报告面板、任务编排与自动续跑，以及收到插话先回应再继续原任务的协作模块；REA 与 AboutSecurity 技能可按需安装。安装只修改 DSH_HOME，不动程序目录，会备份 profile 与原插件目录并拒绝降级。运行依赖宿主 DSH Desktop 0.4.0-rc.1 与系统 .NET Framework 4.8，按需安装的外部技能另有各自 Node.js/npm 依赖。
 
 ## 筛选速览
 
 | 维度 | 判定 | 备注 |
 |---|---|---|
-| AI 角色 | `ai-ecosystem` | LLM/agent 周边工具 |
+| AI 角色 | `ai-enhanced` | 去掉 AI 部分产品仍成立 |
 | 许可风险 | `permissive` | MIT |
 | 部署形态 | `desktop` | 安装包/桌面程序 |
 | 模型依赖 | — | README 未给出锁定关系 |
@@ -20,26 +20,27 @@
 
 ## 能力要点
 
-- 一键安装人格预设与知识库，备份原 profile 与插件目录，拒绝降级
-- 提示词面板支持编辑、追加/替换模式与实际生效预览
-- 插话协作模块：模型调用工具前先补可见回应
-- 按需索引加载技能，首轮流省上下文（约 52.6 KB）
+- 提示词面板支持编辑正文、追加/替换模式与生效预览
+- 内置九个分类 167 条知识库，按需加载
+- 技能面板按需安装、启停和删除 REA、AboutSecurity
+- 插话补回应沿用当前提供商与模型，继承当前助手系统提示词
 
 ## 适用场景
 
-- 给 DSH Desktop 快速配置工作助手人格与知识库
-- 管理技能安装与漏洞报告、任务编排
-- 从 1.3.x 平滑迁移旧版插件配置
+- 给 DSH Desktop 一键换上富江人格与工作助手预设
+- 在面板中按需安装 REA 等外部技能
+- 用任务面板绑定会话并自动续跑长任务
+- 维护漏洞报告并导出 Markdown
 
 ## 场景标签
 
- · 领域:AI 桌面工具/插件安装器
+`提示工程` · 领域:Agent 开发
 
 ## 证据(README 行号)
 
-> L3: 富江 0.20.13 原版功能与可编辑人格，集成收到插话后先回应、再继续任务的协作模块。当前版本为 **1.4.9**，适用于 DeepSeek Harness Desktop 和 DSHA。
-> L35: ## 安装
-> L44: Windows EXE 内嵌完整插件与知识库，使用系统 .NET Framework 4.8。安装过程通过 Desktop 随附 CLI 注册插件。程序位置可填安装文件夹、`DeepSeek Harness.exe` 或随附的 `
+> L3: 富江 0.20.13 原版功能与可编辑人格，集成收到插话后先回应、再继续任务的协作模块。当前版本为 **1.5.0**，适配 DeepSeek Harness Desktop `0.4.0-rc.1` 和 DSHA。
+> L23: ## 功能
+> L33: 面板、知识分类、报告、任务编排与技能管理采用 fujiang-pojia 的中文 0.20.13。默认人格沿用本项目 v1.3.1，集成简短回复要求；补回应继承当前助手的系统提示词，任务清单按阶段核对进度。默认文案位于 `payl
 
 ## 星数曲线
 
@@ -55,4 +56,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-18 · 置信度 high · 依据 README sha `318ef580de91` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-28 · 置信度 mid · 依据 README sha `242d0fe10069` · [字段定义](../../DATASET.md)*

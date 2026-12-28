@@ -2,9 +2,9 @@
 
 ⭐ 24 · MIT · 推送 2026-12-27 · [GitHub](https://github.com/madhurimarawat/Developer-Resources-Hub) · [官网](https://madhurimarawat.github.io/Developer-Resources-Hub/) · 个人维护
 
-**为开发者聚合求职、编程、前后端、IoT、数据库等学习资源**
+**面向开发者的多领域资源聚合清单**
 
-由个人维护的开发者资源合集，按 30 余个类别组织链接、教程与 PDF 资料：求职准备、编程语言（Python/Go/Rust/Kotlin 等）、前端与后端、IoT、数据库（MariaDB/MongoDB/MySQL/Oracle）、区块链、编程题、AI/ML/DS 学习材料等。内容形式为 GitHub 仓库内的分类链接与 PDF 文件，同时提供基于 Jekyll 的在线网站浏览。还收录日常软件使用问题（如 Google Authenticator 操作）的解决方案，接受 issue 与 PR 补充条目。
+以 GitHub 仓库与配套 Jekyll 网站形式提供的开发者资源集，按求职准备、编程语言、前端/后端、IoT、数据库、区块链、AI/ML/DS 等类目组织链接、PDF 笔记与教程；内容持续以 issue/PR 方式补充收录，覆盖从小问题解法到学习路线的参考资料。维护者另附 Streamlit 个人记账应用等自有项目。不提供安装或运行时功能，消费方式为阅读网页与下载资料。
 
 ## 筛选速览
 
@@ -20,26 +20,26 @@
 
 ## 能力要点
 
-- 30+ 类别组织的资源清单，含 AI/ML/DS、LLM、Custom GPTs 等主题
-- 仓库内附带面试题、DSA 题集、学习笔记等 PDF 资料
-- 提供在线网站（Live Website）形式浏览
-- 通过 issue/PR 持续补充使用技巧与资源
+- 按 30+ 类目组织的开发与求职资源索引
+- 内含 AI Art Tools、AI/ML/DS、Custom GPTs、LLM 等人工智能相关资源区
+- 收录大量可下载 PDF 学习资料（机器学习速查表、面试题、数据库教程等）
+- 配套在线网站，接受 issue/PR 补充内容
 
 ## 适用场景
 
-- 准备技术面试时查找编程题与系统设计资料
-- 入门某个编程语言或数据库时找教程与笔记
-- 查找 AI、数据科学方向的免费学习资源
+- 找工作前收集面试题和编程练习资料
+- 按类目查找某语言或数据库的学习教程
+- 浏览 AI/数据科学方向的入门资源链接
 
 ## 场景标签
 
-`精选清单` `教程课程` · 领域:学习与行业
+`精选清单` · 领域:学习与行业
 
 ## 证据(README 行号)
 
 > L3: A comprehensive collection of valuable resources for developers, covering job preparation, programming, frontend, ba
 > L40: **Developer Resources Hub** brings together well-structured guides, tutorials, and reference materials across key d
-> L229: ## 🧠 AI / ML / DS Resources
+> L18:  Topics Covered
 
 ## 星数曲线
 
@@ -55,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-20 · 置信度 mid · 依据 README sha `46ea73efde5a` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-28 · 置信度 mid · 依据 README sha `0733425248ae` · [字段定义](../../DATASET.md)*

@@ -4,7 +4,7 @@
 
 **构建自托管 AI Waifu 个人 Agent 的开源资源清单**
 
-按五大支柱（Agency、记忆与身份、多模态具身、开放权重、本地自主）组织的开源项目与开放权重模型清单，收录运行时框架、具身伴侣应用、记忆层、实时语音与多模态管线、数字人/头像组件及开源模型，定期通过 GitHub Actions 同步 star 数并清理不再维护的项目，以 CC0-1.0 发布，接受 PR 贡献。
+按个人 Agent 框架组织的开源项目与开放权重模型清单，定义 AI Waifu 为具身化、人设驱动、用户自托管的 Personal Agent。条目分为五类支柱：Agent 运行时、具身陪伴 Agent、记忆与身份、实时语音与多模态、开放权重模型与形象呈现。维护方式为定期用 GitHub Actions 同步 star 数并剔除已停维护项目，采用 CC0-1.0 许可发布。
 
 ## 筛选速览
 
@@ -20,16 +20,16 @@
 
 ## 能力要点
 
-- 按运行时/伴侣应用/记忆/实时语音/模型/头像六类组织条目
-- 定期自动同步 star 数并移除不再维护的项目
-- 以 CC0-1.0 许可发布
-- 条目标注项目定位与关键能力
+- 按 Agency/Memory/Embodiment/Open Weights 四支柱组织条目结构
+- 覆盖运行时、陪伴应用、记忆层、语音管线、模型与 Avatar 六大板块
+- 定期剔除停维护项目并自动同步 star 数
+- 仅收录活跃维护的开源项目与开放权重模型
 
 ## 适用场景
 
-- 查找可自托管的数字人/虚拟伴侣开源框架
-- 为个人 Agent 选择记忆层或实时语音组件
-- 了解开放权重多模态模型的可用选项
+- 为自托管 AI 陪伴 Agent 挑选运行时和组件
+- 查找可本地部署的实时语音与数字人方案
+- 为个人 Agent 选择长期记忆或知识图谱方案
 
 ## 场景标签
 
@@ -38,7 +38,8 @@
 ## 证据(README 行号)
 
 > L8: A curated list of actively maintained open-source projects and open-weight models for building an **AI Waifu** — def
-> L34: ## Personal Agent Runtimes
+> L32: This list covers full-stack companion agents, composable infrastructure layers, and open-weight models.
+> L40: - OpenClaw ⭐ ~397k - Local-first personal AI assistant connecting 50+ messaging platforms, voice, canvas, and a ric
 
 ## 星数曲线
 
@@ -54,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-21 · 置信度 high · 依据 README sha `4d9c823672b0` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-28 · 置信度 high · 依据 README sha `4d977e1ca78e` · [字段定义](../../DATASET.md)*

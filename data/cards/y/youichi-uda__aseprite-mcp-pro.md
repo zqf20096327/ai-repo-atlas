@@ -1,10 +1,10 @@
 # youichi-uda/aseprite-mcp-pro
 
-⭐ 40 · Lua · MIT · 推送 2026-12-26 · [GitHub](https://github.com/youichi-uda/aseprite-mcp-pro) · [官网](https://aseprite-mcp.abyo.net/) · 个人维护 · 中文 README
+⭐ 40 · Lua · MIT · 推送 2026-12-26 · [GitHub](https://github.com/youichi-uda/aseprite-mcp-pro) · [官网](https://aseprite-mcp.abyo.net/) · 个人维护
 
-**通过 MCP 把 AI 助手接入 Aseprite 的像素画工具集**
+**把 AI 助手接入 Aseprite 的 MCP 工具集：自然语言创作像素画**
 
-以 Aseprite Lua 扩展形式提供的 MCP 工具集，将运行中的 Aseprite 编辑器与 AI 助手（如 Claude）经 stdio/MCP 协议连接，AI 可通过自然语言创建精灵、绘制像素画、管理图层与动画调色板并导出游戏资源。共 129 个工具，分为精灵、图层、帧、绘制、调色板、切片、瓦片地图、导出、Godot 集成等 13 类。仓库含免费扩展；完整功能需另购含 MCP 服务器（Node.js）的付费包。测试覆盖 Windows 与部分 Linux，macOS 未测试。
+通过 Model Context Protocol 将 AI 助手（如 Claude）连接到运行中的 Aseprite 编辑器，用自然语言创建精灵、绘制像素画、管理动画、操作调色板并导出。提供 129 个工具，分 13 类覆盖精灵、图层、帧、Cel、绘图、选区、调色板、标签、切片、瓦片地图、导出、Godot 集成与分析。架构为 AI 客户端经 stdio/MCP 协议连接 Node.js MCP 服务器，再驱动 Aseprite Lua 扩展。注意：本仓库仅含免费的扩展部分，MCP 服务器在付费包中（itch.io $10 / BOOTH ¥1,500），采用专有许可。
 
 ## 筛选速览
 
@@ -20,26 +20,26 @@
 
 ## 能力要点
 
-- 129 个工具覆盖精灵、图层、动画、调色板、导出等 13 类操作
-- Godot 集成：导出 SpriteFrames .tres、AtlasTexture 与 TileSet
-- 经 stdio/MCP 协议连接 AI 客户端与运行中的 Aseprite
-- 扩展本体 MIT 许可，仓库直接提供安装目录说明
+- 129 个工具分 13 类，覆盖精灵、图层、动画、调色板、导出等
+- 8 个 Godot 集成工具：SpriteFrames .tres、AtlasTexture、TileSet 生成
+- 通过 stdio/MCP 协议连接 Claude Code 等 AI 客户端
+- 免费扩展（MIT）与付费专有 MCP 服务器分离分发
 
 ## 适用场景
 
-- 在 Aseprite 中用自然语言驱动 AI 绘制像素精灵
-- 批量管理动画帧、标签与调色板并导出精灵表/GIF
-- AI 生成精灵后自动导出资源并导入 Godot 项目
+- 用自然语言让 AI 在 Aseprite 中创建和绘制像素精灵
+- 游戏开发中 AI 生成动画并自动导出到 Godot 项目
+- 通过 AI 批量管理调色板、动画标签与瓦片地图
 
 ## 场景标签
 
-`Agent 框架` · 领域:Agent 开发
+`图像生成` · 领域:内容生成
 
 ## 证据(README 行号)
 
-> L3: AI-powered pixel art creation with Aseprite via the Model Context Protocol.
 > L9: Aseprite MCP Pro connects AI assistants (Claude, etc.) directly to your running Aseprite editor. The AI can create s
 > L34: Node.js MCP Server
+> L78: MIT (this extension repository). The MCP server in the paid package has its own proprietary license.
 
 ## 星数曲线
 
@@ -55,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-25 · 置信度 high · 依据 README sha `684bfadc3ddd` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-28 · 置信度 high · 依据 README sha `84e9350f9f99` · [字段定义](../../DATASET.md)*

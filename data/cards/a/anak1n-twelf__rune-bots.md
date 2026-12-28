@@ -2,9 +2,9 @@
 
 ⭐ 48 · JavaScript · MIT · 推送 2026-12-27 · [GitHub](https://github.com/anak1n-twelf/rune-bots) · 个人维护
 
-**OpenCode Rune 插件：让 agent 成为带记忆与例程的持久队友**
+**为 OpenCode Rune 提供持久化 bot 的插件：连续会话与例程**
 
-为 OpenCode Rune 提供的插件，将 OpenCode agent 转化为持久化队友：每个 bot 仍是 OpenCode agent（独立会话、技能与权限），插件为其提供名称、动画头像、侧边栏入口、单一持续会话、记忆与基于 Automations 的定时例程。架构上不引入第二个 agent 运行时或调度器，无数据库；含上下文压缩（约 65% 时自动 compact）、每 bot 20 项待办清单与 handoff 文件机制。支持 Windows/Linux，需 OpenCode Rune 1.22+ 与 Side tabs 布局；语音通话另需 Node.js 20+。
+以 OpenCode 插件形式发布，将 OpenCode agent 封装为持久化 bot：为每个 bot 提供名称、动画头像、侧边栏入口、单一连续会话、隐藏记忆与基于 Automations 的定时例程。bot 仍使用 OpenCode 的会话、技能与权限体系，插件自身不含第二套运行时、调度器或数据库，提供 Build/Plan 模式选择、Ask/Read-only/Full 权限、上下文压缩、待办清单与交接文档等机制。支持 Windows/Linux/macOS，语音通话功能额外要求 Node.js。
 
 ## 筛选速览
 
@@ -20,16 +20,16 @@
 
 ## 能力要点
 
-- 单一持续会话与隐性记忆，不引入第二运行时/调度器/数据库
-- Routines 基于 OpenCode Automations：daily/weekly/cron 等调度，可走 subagent
-- 上下文管理：compact 摘要、20 项 open work 清单、handoff 文件
-- 两族动画头像（Open Bot Avatar / Bloub，均 MIT）
+- bot 即 OpenCode agent：复用会话、技能、权限，无第二套运行时或数据库
+- 隐藏式记忆与约 65% 阈值自动 Compact、open work 清单、handoff 交接文档
+- 从面板创建 daily/weekly/cron 等例程，支持在 subagent 中运行
+- Open Bot Avatar v0.5.2 头像库：23 种形状、六状态、六材质
 
 ## 适用场景
 
-- 在 OpenCode Rune 中让一个 agent 长期保留会话与记忆
-- 为 bot 配置定时任务（如每日自动执行提示）
-- 管理多个带独立技能与权限的持久化 agent
+- 在 OpenCode 中维护长期协作的 agent 队友
+- 让 agent 按计划定时执行提示任务
+- 为现有 agent 添加头像、侧边栏入口与记忆
 
 ## 场景标签
 
@@ -39,7 +39,7 @@
 
 > L14: Bots turns OpenCode agents into persistent teammates. Each bot is still an OpenCode agent, with its own session,
 > L16: a memory and scheduled routines. It is a thin layer: no second agent runtime, no second scheduler, no database.
-> L90: Requires **Windows or Linux**, **OpenCode Rune 1.22+**, the **Side tabs** layout, and `"automations": true` for
+> L87: opencode plugin add github:anak1n-twelf/rune-bots#main
 
 ## 星数曲线
 
@@ -55,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-27 · 置信度 high · 依据 README sha `889cc6dff470` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-28 · 置信度 high · 依据 README sha `6c82ee0db400` · [字段定义](../../DATASET.md)*

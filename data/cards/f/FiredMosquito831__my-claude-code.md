@@ -2,9 +2,9 @@
 
 ⭐ 20 · Python · NOASSERTION · 推送 2026-12-27 · [GitHub](https://github.com/FiredMosquito831/my-claude-code) · [官网](https://myclaudecode.danubelabs.net/) · 个人维护
 
-**本地 LLM 网关与模型路由器，统一管理编码 agent 的多模型接入**
+**本地 LLM 网关与模型路由器：为编码代理统一管理多提供商接入**
 
-在本机运行的 LLM 代理、模型路由与控制平面：Claude Code、Codex、OpenCode、Gemini CLI 等 60 家 provider 之前的统一入口，提供带 fallback 链的路由分层、密钥轮换与健康检查、推理控制、视觉适配、web 搜索代理、成本溯源与完整请求日志，并配 Web 控制台。支持 npm/npx/PyPI/安装脚本与 Windows/macOS/Linux 桌面应用多条安装路径，要求 Python 3.14（脚本会经 uv 自动安装）。AGPL v3 或商业许可。
+MCC 运行在本机，作为 AI 编码代理（Claude Code、Codex、OpenCode、Gemini CLI 等）前面的代理与控制平面：多个工具指向同一本地地址，共享路由分层与 fallback 链、凭据轮换与健康检查、web 搜索工具代理、带来源的成本记录与请求日志。完全本地运行、无遥测，密钥保存在用户自己的 .env。提供 Windows/macOS/Linux 桌面应用与服务器脚本、npm/npx、PyPI 多种安装路径，要求 Python 3.14（安装器经 uv 自动配置）。
 
 ## 筛选速览
 
@@ -20,26 +20,26 @@
 
 ## 能力要点
 
-- 多 provider 统一代理与 fallback 路由链，60 个 provider
-- 密钥轮换与健康检查、成本溯源与完整请求日志
-- 带 Web 控制台（127.0.0.1:8082/admin），本机运行、无遥测
-- 提供 npm/npx/PyPI/一键脚本与三平台桌面应用安装
+- 60+ 提供商接入，路由分层与 fallback 链
+- 凭据轮换与健康检查、带来源的成本追踪与完整请求日志
+- 20+ 编码代理客户端经同一地址接入，一个控制面板管理
+- 完全本地运行，无遥测，支持 SHA-256 校验安装
 
 ## 适用场景
 
-- 让多个编码 agent 共享一套模型、密钥与 fallback 配置
-- 把 Anthropic Messages 流量路由到云端、订阅或本地模型
-- 集中追踪各 agent 调用的模型成本与来源
+- 让 Claude Code 在多个云/订阅/本地模型间自动回退路由
+- 多个编码工具共享一套 API key 与模型配置
+- 统一追踪各代理的 token 花费与请求日志
 
 ## 场景标签
 
-`模型网关` `LLM 可观测性` · 领域:Agent 开发
+`模型网关` · 领域:Agent 开发
 
 ## 证据(README 行号)
 
-> L1: My Claude Code — a local LLM proxy and model router for AI coding agents
 > L5: **A local multi-provider LLM proxy, model router and control plane for AI coding agents.** Claude Code, Codex, OpenC
 > L92: **MCC is a local LLM gateway, proxy and model router for AI coding agents.** Instead of configuring providers, API 
+> L98: - a **Claude Code proxy and router**, sending Anthropic Messages traffic to cloud, subscription or local models;
 
 ## 星数曲线
 
@@ -55,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-25 · 置信度 high · 依据 README sha `af3afa57c06f` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-28 · 置信度 high · 依据 README sha `98caee9acd9b` · [字段定义](../../DATASET.md)*

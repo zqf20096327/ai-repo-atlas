@@ -2,9 +2,9 @@
 
 ⭐ 38 · Go · MIT · 推送 2026-12-27 · [GitHub](https://github.com/chmouel/liseur-sync) · [官网](https://chmouel.github.io/liseur-sync/) · 个人维护
 
-**自托管电子书/有声书进度同步与统计服务器**
+**自托管电子书与有声书阅读进度同步和统计服务器**
 
-用 Go 编写的自托管书库服务器：管理本地 EPUB 与 M4B/音频文件，按作者、系列组织并提供全文搜索；记录多设备阅读位置、笔记、高亮与阅读时长统计，支持多用户与权限隔离。可配合 Liseur、KOReader（KoInsight）、CrossPoint 及 OPDS 应用同步进度。可选 AI 功能：用 OpenAI 翻译书籍、生成有声书（按角色分配配音），以及连接 ChatGPT/Claude 助手查询书库；这些功能需 OpenAI 账户并产生费用。提供 Linux/macOS 安装脚本，基于 Docker 运行，MIT 许可。
+用 Go 编写的自托管服务器，记录电子书与有声书的阅读/收听进度并跨设备同步。支持 EPUB 书库管理（按作者、系列浏览、全文搜索）、多用户权限与独立书签，内置浏览器阅读器，兼容 Liseur、KOReader、OPDS 应用等客户端。提供阅读时长统计、生词本、M4B 有声书播放与 Audiobookshelf 双向同步；可选调用 OpenAI 或兼容服务商做翻译、文本转有声书，并可接入 ChatGPT/Claude 助手查询书库。
 
 ## 筛选速览
 
@@ -20,26 +20,27 @@
 
 ## 能力要点
 
-- 多设备阅读位置、笔记与阅读时长同步，多用户独立书签
-- 兼容 Liseur、KOReader、CrossPoint 及 OPDS 应用（Readest、Moon+ Reader 等）
-- 可选 OpenAI 翻译书籍与生成有声书（角色分声）
-- 与 Audiobookshelf 双向同步进度，支持 Spotify 听书后接续阅读
+- 跨设备同步阅读位置、笔记、高亮与阅读时长（支持 KOReader/KoInsight、OPDS）
+- 有声书与电子书进度互通，支持 Audiobookshelf 双向同步与 Spotify 续听
+- 可调用 OpenAI 或兼容服务商生成翻译版 EPUB 与多角色配音有声书
+- 生词本记录与跨设备复习，CSV 导出书单与进度
 
 ## 适用场景
 
-- 在家用电子阅读器读书，通勤时在手机上接着读
-- 管理本地电子书与有声书并统计每周阅读时长
-- 把已有有声书与电子书对齐，边听边看高亮
-- 学外语时保存生词与例句，跨设备复习
+- 在家用电子阅读器读一半，通勤时在手机上接着读
+- 家庭多成员共享书库但各自保留书签和阅读历史
+- 把已有电子书转成有声书并配多角色语音
+- 让 AI 助手回顾某本书读到当前章节前的人物情节
 
 ## 场景标签
 
- · 领域:阅读/自托管服务
+ · 领域:阅读/媒体服务器
 
 ## 证据(README 行号)
 
-> L78: LiseurSync can use OpenAI to translate a book or make an audiobook.
-> L93: You can connect ChatGPT, Claude or another assistant
+> L18: LiseurSync runs on your own computer. It works with the books you
+> L78: LiseurSync can translate a book
+> L95: You can connect ChatGPT, Claude or another assistant
 
 ## 星数曲线
 
@@ -55,4 +56,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-27 · 置信度 high · 依据 README sha `f64f47085b0b` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-28 · 置信度 high · 依据 README sha `4c3650a1b892` · [字段定义](../../DATASET.md)*

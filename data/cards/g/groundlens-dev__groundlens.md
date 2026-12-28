@@ -1,10 +1,10 @@
 # groundlens-dev/groundlens
 
-⭐ 259 · Rust · Apache-2.0 · 推送 2026-12-27 · [GitHub](https://github.com/groundlens-dev/groundlens) · [官网](https://groundlens.dev) · 组织维护
+⭐ 259 · Rust · Apache-2.0 · 推送 2026-12-27 · [GitHub](https://github.com/groundlens-dev/groundlens) · [官网](https://groundlens.dev) · 个人维护
 
-**面向 AI 回答的确定性校验引擎：核对数字、日期与结构化字段**
+**AI 回答的确定性核验引擎：对照源记录校验数字与字段并留签存证**
 
-以 Rust 引擎实现的确定性验证库：将 AI 回答中的数字、计算、日期与结构化字段对照来源记录核对，输出 PASS/REVIEW/FAIL 判定与签名记录，供 AI 治理与审计留存。不依赖第二个 LLM，基础包本地运行无需模型、API key 或额外 Python 依赖；可配 judge 策略让精确检查先行、FAIL 即拦截 judge 调用。通过 Langfuse、OpenTelemetry/Grafana 观测，暴露 MCP 只读工具，并提供 ClawHub 技能。字段语法覆盖有限的英文与西班牙语表达。
+Rust 引擎实现的确定性核验层：将 AI 回答中的数字、计算、日期与结构化字段对照可信源记录校验，输出 PASS/REVIEW/FAIL 三级判定并生成带签名的证据记录供审计与治理使用，不依赖第二个 LLM。可与 LLM-as-judge 策略叠加，精确校验先行、FAIL 时跳过 judge 调用。以 Python 包发布，本地运行无需模型或 API key；集成 Langfuse、OpenTelemetry/Grafana，并通过 MCP 与 OpenClaw 技能暴露核验工具。基准部分注明结果仅描述受控测试用例。
 
 ## 筛选速览
 
@@ -20,17 +20,17 @@
 
 ## 能力要点
 
-- 确定性核对，无第二个 LLM，输出 PASS/REVIEW/FAIL 与签名记录
-- judge 策略：精确检查先行，FAIL 阻止调用 judge
-- 批处理一次核对 1–32 条草稿，JSONL sink 存储签名记录
-- 集成 Langfuse、OpenTelemetry/Grafana，并提供 MCP 五个只读工具
+- 确定性校验：精确检查先行，PASS/REVIEW/FAIL 附签名记录
+- 无需第二个 LLM 与 API key，基础包本地运行
+- 支持 LLM-as-judge 策略叠加，FAIL 时阻断 judge 调用
+- 集成 Langfuse、OpenTelemetry/Grafana、MCP 与 OpenClaw
 
 ## 适用场景
 
-- 上线前校验智能体回答中的数字与来源记录是否一致
-- 在 LLM 评测流水线中先做精确检查以减少 judge 调用
-- 为 AI 治理合规留存带签名的判定证据
-- 通过 Grafana 指标与告警监控回答失败率
+- 上线前核验 AI 回答中的数字、日期与字段是否与源记录一致
+- 为合规治理留存带签名的核验证据记录
+- 为现有 LLM-as-judge 流程减少送审 judge 的答案量
+- 通过 Grafana/Prometheus 监控回答失败率并设置告警
 
 ## 场景标签
 
@@ -38,9 +38,9 @@
 
 ## 证据(README 行号)
 
-> L12:  Check figures, calculations, dates and structured fields against sources. No second LLM. Apply your policy and kee
-> L54: Python 3.10 or later. The base package runs locally without a model, API key or additional Python dependencies.
-> L178:  Trace decisions and evidence · <code>pip install "groundlens[langfuse]"</code>
+> L18:  Check figures, calculations, dates and structured fields against sources. No second LLM. Apply your policy and kee
+> L24:  Keep it. With a judge-enabled policy, GroundLens runs the exact checks first. A FAIL stops the call to the judge. 
+> L63: python -m pip install --upgrade groundlens
 
 ## 星数曲线
 
@@ -56,4 +56,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-22 · 置信度 mid · 依据 README sha `541861b1c046` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-28 · 置信度 mid · 依据 README sha `4ee6b86d57b1` · [字段定义](../../DATASET.md)*

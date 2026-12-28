@@ -2,9 +2,9 @@
 
 ⭐ 23 · TypeScript · AGPL-3.0 · 推送 2026-12-27 · [GitHub](https://github.com/woojubb/robota) · [官网](https://robota.io) · 个人维护
 
-**给开发者构建 AI agent 的 TypeScript SDK 与终端编码助手**
+**TypeScript AI Agent 框架：多提供商接入、工具调用与 CLI 编程助手**
 
-由多个 npm 包组成的 TypeScript SDK：提供严格类型、多模型供应商接入、工具调用（zod 校验）、权限模式与生命周期钩子、会话持久化、MCP 双向连接及插件/事件架构；同一套库之上构建了终端编码 agent（CLI），支持 sandbox、后台 daemon、多设备会话与 WebRTC 远程协作。要求 Node.js >=22.12.0，采用 AGPL-3.0 或商业许可双授权，API 可能变动。
+面向开发者的 TypeScript SDK 套件，用于构建 AI Agent：agent-core 提供 ConversationAgent（run/runStream、历史、工具调用、结构化输出），agent-provider 按厂商子路径接入 Anthropic/OpenAI/Gemini/DeepSeek/Qwen 等，agent-tools 提供 zod 校验的函数工具与内置编码工具，agent-framework 提供 createQuery、会话、权限模式与钩子。自带终端 CLI 编程助手与桌面应用，通过 npm 分发多个包。许可证为 AGPL-3.0 或商业许可，API 可能变化。
 
 ## 筛选速览
 
@@ -20,27 +20,27 @@
 
 ## 能力要点
 
-- 多供应商接入与 FallbackProvider 故障转移（Anthropic/OpenAI/Gemini/DeepSeek/Qwen 等）
-- zod 校验的函数工具与内置编码工具（shell/read/write/edit/glob/grep/web fetch）
-- 权限模式、allow/ask/deny 规则与 OS 级 shell sandbox（bubblewrap/Seatbelt）
-- MCP 双向：可作为 MCP 客户端，也可将自身会话作为 MCP server 提供服务
+- 多提供商接入与 FallbackProvider 故障转移（CLI 暴露 --fallback-model）
+- zod 运行时校验的函数工具与内置编码工具（shell/read/write/edit/glob/grep/web fetch）
+- 权限模式、allow/ask/deny 规则、生命周期钩子与 OS 级沙箱（bubblewrap/Seatbelt）
+- MCP 双向支持：连接 MCP 服务器，也可将 Robota 会话作为 MCP 服务器提供
 
 ## 适用场景
 
-- 在 Node.js 应用中嵌入带工具调用与权限控制的 AI agent
-- 在终端使用 CLI 编码助手并配置 fallback 模型
-- 将多个 agent 与人组织进共享的圆桌对话
-- 为多设备间的会话交接与远程共驾搭建通道
+- 在自己的 Node.js 应用中嵌入可调用工具的 AI Agent
+- 在终端用 CLI 助手操作代码库
+- 通过 OpenAI 兼容 baseURL 接入自建或本地模型服务
+- 为 Agent 运行添加权限控制、遥测与插件
 
 ## 场景标签
 
-`Agent 框架` `编码 Agent` `多智能体` · 领域:Agent 开发
+`Agent 框架` `编码 Agent` · 领域:Agent 开发
 
 ## 证据(README 行号)
 
-> L3: A composable TypeScript SDK for building AI agents, plus a terminal coding agent built on the same foundation.
-> L18: Its packages provide strict types, multi-provider support, tool calling, and a plugin/event
-> L178: Every package below is published on npm under `@robota-sdk/` and has its own version. An SDK package
+> L1: # Robota — An adaptable foundation for AI agents
+> L39: To add an agent to your app, start with the SDK.
+> L190: agent-cli                              ← Product interface: terminal AI coding assistant
 
 ## 星数曲线
 
@@ -56,4 +56,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-27 · 置信度 high · 依据 README sha `c3b054c09bd4` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-28 · 置信度 high · 依据 README sha `ffff251cc8e6` · [字段定义](../../DATASET.md)*

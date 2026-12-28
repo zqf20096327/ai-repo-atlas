@@ -2,9 +2,9 @@
 
 ⭐ 28 · Rust · MIT · 推送 2026-12-27 · [GitHub](https://github.com/bigduu/Bamboo-agent) · [官网](https://bigduu.github.io/Pavilion/) · 个人维护 · 中文 README
 
-**本地优先的 Rust agent 运行时：管理会话、工具与多 agent 协作**
+**Rust 本地优先 agent 运行时：为开发者管理会话、工具与任务**
 
-以 Rust 编写的 agent 运行时与 CLI：为 agent 会话提供文件、命令与 MCP 工具访问，本地保存会话记录，通过终端或应用流式输出进度。提供 Supervisor 多会话协调与子 agent 派发、HTTP 服务（bamboo serve）、Rust/Python/JS/TS/Go/Java SDK、工作流与定时任务、本地记忆检索（Jiandu）、桌面应用 Bodhi。README 附 CLI 启动、任务派发、桌面启动与记忆检索的基准数据，并注明部分实验不构成端到端准确率结论。面向需要构建或运行 agent 的开发者。
+以 Rust 实现的 AI agent harness 与运行时，提供会话恢复、工具调用、MCP 扩展、子代理协作、工作流、定时任务与上下文组装，支持 HTTP/SSE/WebSocket 传输。面向开发者与个人用户：Supervisor 会话可跨会话分派并复核项目工作，Personal Bot 管理日程与提醒。安装途径含 GitHub 预编译可执行文件、npm 与 cargo；首次使用需在向导中选择模型提供方并填入 API key。附带 Bodhi 桌面应用安装器与 CLI 启动基准数据。
 
 ## 筛选速览
 
@@ -16,30 +16,31 @@
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |
 | 安装摩擦 | `low` | 无编译、无系统依赖或容器化 |
-| 成熟度 | `idea` | |
+| 成熟度 | — | 结构信号不足 |
 
 ## 能力要点
 
-- 会话、工具、技能、MCP、子 agent、工作流与调度的本地运行时
-- Supervisor 多会话协调，子 agent 提交需人工审查
-- bamboo serve 提供 HTTP/SSE/WebSocket 传输，附多语言 SDK
-- Jiandu 本地记忆检索与 MiniLM 语义匹配（默认关闭）
+- 会话恢复与历史检索，长对话可回取早前轮次
+- Agent Team/Supervisor 机制：单会话拆分检查、跨会话复核与审批
+- 支持 MCP 服务器、Skills 打包、hooks 与浏览器/Nova 桌面工具
+- 提供 bamboo serve 的 HTTP/SSE 接口与 Rust SDK 及多语言客户端
 
 ## 适用场景
 
-- 在终端给 agent 派发读文件、跑测试等编码任务
-- 用 Supervisor 拆分目标给多个会话并审查结果
-- 通过 HTTP 服务或 SDK 把 agent 嵌入自己的应用
+- 让一个会话构建项目、另一个会话核对安装步骤，再由人工决定发布
+- 通过 bamboo tui 或 CLI 在终端内运行带工具权限的 agent 任务
+- 用 bamboo serve 构建浏览器聊天或接入 ACP 编辑器/评测框架
+- 用 Ledger 与 schedule 管理个人提醒与项目决策记录
 
 ## 场景标签
 
-`Agent 框架` `多智能体` `编码 Agent` · 领域:Agent 开发
+`Agent 框架` · 领域:Agent 开发
 
 ## 证据(README 行号)
 
-> L5: **Run a task in your terminal or coordinate several sessions with Supervisor.** Bamboo is a Rust agent runtime. Choo
-> L63: ## Build with Bamboo
-> L71: |Write a client in another language|See the Python, JavaScript, TypeScript, Go, and Java SDKs.|
+> L3: **A high-performance AI agent harness in Rust.** Use Personal Bot for everyday tasks and coordinate project work acr
+> L117: To run workers elsewhere, configure remote workers or choose an external executor such as Claude Code or Codex.
+> L141: |Start a chat over HTTP and stream events|Run `bamboo serve`. See the curl example and API and SSE reference. Buil
 
 ## 星数曲线
 
@@ -55,4 +56,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-27 · 置信度 high · 依据 README sha `c269b5cc8811` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-28 · 置信度 high · 依据 README sha `123f22a3605d` · [字段定义](../../DATASET.md)*

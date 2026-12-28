@@ -2,9 +2,9 @@
 
 ⭐ 30 · Python · NOASSERTION · 推送 2026-12-27 · [GitHub](https://github.com/YuanYeYouTao/Yuki) · 个人维护 · 中文 README
 
-**自部署的跨平台社交 AI agent：持久身份、长期记忆、可派活**
+**自托管的社交型 AI Agent，跨 QQ/Telegram/飞书运行**
 
-Yuki 是一个开源（AGPL-3.0）、自行部署的 agent，通过 QQ、Telegram、飞书/Lark 与桌面客户端交互。工作机制上，它可将 Codex、Claude Code、Antigravity 等编码 agent 作为子任务派出（支持 ACP v1 协议），运行在容器化的 Linux 工作区中，具备断点续跑、快照恢复与长期记忆（/ai memory 可查看与撤回）。模型侧支持 Chat Completions、Responses、Claude Messages、Gemini 四种协议。安装走 Docker 或 install.sh 脚本，桌面端为独立发布。
+Yuki 是一个以 Python 3.12 编写的开源、自行部署的多平台 Agent 服务：可部署在 Docker 容器中，通过 Yuki Desktop 或安装脚本（install.sh）安装。它把 Codex、Claude Code、Antigravity 等编码 Agent 作为子任务调度（支持 ACP v1 协议），提供断点续跑、持久化 Linux 工作区、长期记忆、群成员识别与记忆管理等能力。限制：主模型需支持工具调用，群友之间可通过它互相查询记忆，完整访问用户电脑需手动开启。
 
 ## 筛选速览
 
@@ -20,16 +20,17 @@ Yuki 是一个开源（AGPL-3.0）、自行部署的 agent，通过 QQ、Telegra
 
 ## 能力要点
 
-- 可调用 Codex、Claude Code、Antigravity 及 ACP v1 兼容 agent 作为子任务
-- 容器化 Linux 工作区，重启后任务从断点继续
-- 持久身份与长期记忆，支持 /ai memory 纠正与 /ai forgetme 撤回
-- 多设备管理：命令运行、文件读写、浏览器与窗口操作
+- 调度 Codex/Claude Code/Antigravity 等编码 Agent，支持 ACP v1 协议接入
+- 任务断点续跑与持久化容器工作区（终端/Python/Node.js/Git/浏览器）
+- 长期记忆管理：/ai memory 查看、纠正、撤回，/ai forgetme 忘却
+- 支持 Chat Completions、Responses、Claude Messages、Gemini 四种模型协议
 
 ## 适用场景
 
-- 在 QQ/Telegram/飞书群里部署一个有记忆的 AI 成员
-- 把编码任务派给多个 agent 并在多台电脑上并行执行
-- 需要一个长期在线、可断点续跑的个人 agent 工作台
+- 在服务器上部署一个长期在线、接入 QQ/Telegram/飞书的个人 Agent
+- 把编码任务派给 Codex 或 Claude Code 并由 Yuki 监督进度
+- 在群聊中让 Agent 识别并记住每位成员
+- 通过 Yuki Desktop 在本机部署并管理自己的多台设备
 
 ## 场景标签
 
@@ -38,7 +39,7 @@ Yuki 是一个开源（AGPL-3.0）、自行部署的 agent，通过 QQ、Telegra
 ## 证据(README 行号)
 
 > L16: Yuki 是一个开源、自己部署的 superagent，工作能力非常强。御三家的 Codex、Claude Code 和 Antigravity，她都能像调用自己的 subagent 一样调用，缓存命中率还一直很高。她也支持 AC
-> L108: - **填一个模型 API 就能用全。** 联网搜索、记忆、人物画像、夜间整理、定时任务和子任务装好就有。看图、看视频和听语音跟着模型走：模型会，她就会。少数服务商没有联网搜索接口，那时她只能读网页。
+> L70: - **群里每个人她都认识。** 换昵称、改群名片，她照样认得。你把 QQ、Telegram 和桌面端绑到一起，她就知道都是你。
 > L95: |在自己电脑上用，最简单|装好 Docker，打开 Yuki Desktop，选「在本机部署 Yuki」，跟着填完就能聊天|
 
 ## 星数曲线
@@ -55,4 +56,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-25 · 置信度 high · 依据 README sha `c2fadfa60db2` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-28 · 置信度 high · 依据 README sha `f6e1bcf0a3cf` · [字段定义](../../DATASET.md)*

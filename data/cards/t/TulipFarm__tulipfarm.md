@@ -2,34 +2,34 @@
 
 ⭐ 28 · TypeScript · MIT · 推送 2026-12-27 · [GitHub](https://github.com/TulipFarm/tulipfarm) · [官网](https://tulipfarm.ai) · 组织维护
 
-**自托管的 AI agent 工作区：共享表格与工作流加审批**
+**给团队提供共享工作区，用 AI 代理运行业务流程并保留人工审批**
 
-基于 TypeScript monorepo 的开源自托管工作区，让团队把 AI agent 接到共享表格、文件与工作流上运行：任务以行记录（如 TUL-042）分配给 agent，产生 run 状态流转，记录更新或发邮件前可设人工审批卡。包含 Tables/Agents/Skills/Workflows 等概念体系、字段规则与审批两级校验、Git 备份的配置历史（Soul），并带 Slack、Google Workspace、GitHub 等连接与 351 个 MCP 应用目录。需 Docker，支持本地、npm、源码与云版本；自托管为无支持模式。
+一个可自托管的团队工作区，将业务记录（Tables）、任务（Tasks）、文件知识、代理（Agents）与审批流程组织在一起：为每个代理配置指令、模型、技能与允许的动作，代理对记录提出的修改需经人工批准后生效，任务运行状态包括 queued/working/waiting for a person 等。工作流可配置触发器与审批步骤。提供 curl 安装脚本、npm CLI、源码运行与 Cloud 版；自托管版无官方支持。
 
 ## 筛选速览
 
 | 维度 | 判定 | 备注 |
 |---|---|---|
-| AI 角色 | `ai-ecosystem` | LLM/agent 周边工具 |
+| AI 角色 | `ai-native` | 本体是模型或模型工具 |
 | 许可风险 | `permissive` | MIT |
 | 部署形态 | `self-host` | docker 或自建部署 |
-| 模型依赖 | — | README 未给出锁定关系 |
+| 模型依赖 | local-ok | 支持本地模型 |
 | 硬件要求 | — | 无带数字的原话,不猜 |
 | 安装摩擦 | `low` | 无编译、无系统依赖或容器化 |
-| 成熟度 | — | 结构信号不足 |
+| 成熟度 | `idea` | |
 
 ## 能力要点
 
-- 记录更新与邮件发送前的人工审批机制（字段规则+审批两级校验）
-- 任务行驱动的 run 状态流转（queued/working/waiting/done/failed）
-- 内置连接：Slack、Google Workspace、GitHub、Atlassian 及 351 个 MCP 应用目录
-- Soul 提供 Git 备份的表格与 agent 定义历史
+- 代理修改记录前经人工审批（review card 展示具体行变更）
+- 字段规则校验格式、审批流程校验业务判断的双重检查机制
+- 含 351 个带官方 MCP 服务器的应用目录及 Slack/Google Workspace/GitHub 连接
+- Soul 提供 Git 备份的表与代理定义版本历史
 
 ## 适用场景
 
-- 让 agent 协助跟进销售线索，草稿审批后才写入表格
-- 把重复业务流程固化为带审批步骤的工作流
-- 团队自托管一套带权限与模型配额管理的 agent 工作区
+- 让销售代理起草跟进内容，审批后写入 Leads 表
+- 按资格指南自动审核线索并提议状态变更
+- 将审批环节固化为可重复的业务工作流
 
 ## 场景标签
 
@@ -37,9 +37,9 @@
 
 ## 证据(README 行号)
 
-> L3: **Run AI agents on your team's tables, files and workflows.** Give each agent access to the records it needs and cho
-> L81: 3. **Create the agent.** Give it a name, instructions, a model, any **Skills** it needs and its allowed actions. Sa
-> L124: A TypeScript monorepo using pnpm workspaces, Turborepo, and PostgreSQL with pgvector.
+> L3: **Build and run your business operations with AI and agents in a shared workspace for your team. Run AI agents on yo
+> L82: 3. **Create the agent.** Give it a name, instructions, a model, any **Skills** it needs and its allowed actions. Sa
+> L98: |**Agents vs Bud**|**Agents** are saved assistants with their own instructions, model, skills and allowed actions. 
 
 ## 星数曲线
 
@@ -55,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-25 · 置信度 high · 依据 README sha `721ee08ae1be` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-28 · 置信度 high · 依据 README sha `ca1279bfe963` · [字段定义](../../DATASET.md)*

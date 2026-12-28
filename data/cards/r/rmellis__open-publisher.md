@@ -2,9 +2,9 @@
 
 ⭐ 56 · JavaScript · GPL-2.0 · 推送 2026-12-27 · [GitHub](https://github.com/rmellis/open-publisher) · [官网](https://openpublisher.app) · 个人维护
 
-**替代 Microsoft Publisher 的免费桌面排版应用，含 AI 生成功能**
+**面向大众的免费开源桌面排版应用，可编辑 .pub/PDF/Word**
 
-开源（GNU GPL v2）的 WYSIWYG 桌面出版应用，覆盖 newsletter、传单、小册子、名片、海报等版面设计；支持导入编辑 Microsoft Publisher（.pub/.pubx 1995-2021）、PDF 与 Word 文件，内置 280+ 多层模板、129 个可变字体、20 种界面语言（含阿拉伯语 RTL 镜像）。提供 384 DPI 打印与矢量文本/可点击链接 PDF 导出。v5 起内置 AI Studio，可自然语言生成版面、FLUX.1 位图与 SVG 矢量，无需注册或 API key。桌面包启动需联网加载工作区；完全离线需克隆仓库本地运行。
+GNU GPL v2 的 WYSIWYG 桌面出版应用，定位为 Microsoft Publisher 的替代品。支持从零创建或打开编辑 .pub（1995-2021）、PDF（本地处理）、.doc/.docx 文件；提供 280+ 多层可编辑模板、129 个可变字体、700+ 背景主题、Wrap Text 与多栏排版、20 种内置界面语言（含中文与阿拉伯 RTL 镜像），可导出 150/384 DPI PDF 并支持小册子拼版。覆盖 Windows/macOS/Linux/Freebsd/Web（PWA），内置 AI Studio 提供自然语言排版与 FLUX.1 图像生成，无需注册或 API key。桌面包采用混合架构，启动时需联网加载工作区；完全离线需克隆仓库本地运行。
 
 ## 筛选速览
 
@@ -20,27 +20,26 @@
 
 ## 能力要点
 
-- 导入/编辑 Microsoft Publisher (.pub/.pubx)、PDF、Word 文件，本地处理无上传
-- 内置 AI Studio：自然语言版面、FLUX.1 图像与 SVG 矢量生成，无注册与 API key
-- 20 种内置语言含阿拉伯语完整 RTL 工作区镜像，384 DPI 打印与矢量 PDF 导出
-- 280+ 多层可编辑模板、129 可变字体、700+ 背景主题
+- 打开并编辑 .pub/.pubx（1995-2021）、PDF（本地处理）与 .doc/.docx 文件
+- 280+ 多层可编辑模板、129 个可变字体、214 种 WordArt 样式
+- 20 种内置界面语言，含阿拉伯语完整 RTL 工作区镜像
+- 内置 AI Studio：自然语言排版与 FLUX.1 图像/SVG 生成，无需注册或 API key
 
 ## 适用场景
 
-- 恢复和编辑旧的 .pub 出版文件
-- 设计名片、宣传册并直接出 384 DPI 打印 PDF
-- 生成多语言（含 RTL）多页刊物
-- 用 AI 从自然语言描述生成版面草图与插图
+- 恢复和编辑旧版 Microsoft Publisher .pub 文件
+- 设计传单、手册、名片、小册子并直接高质量打印
+- 离线低配设备或学校环境中做课堂工作表与拼图素材
 
 ## 场景标签
 
-`图像生成` · 领域:内容生成
+ · 领域:桌面出版/办公创意工具
 
 ## 证据(README 行号)
 
 > L33: Open Publisher is a free, open-source (GNU GPL v2) WYSIWYG desktop publishing application built as a modern alterna
 > L133: |**Free AI Studio & Tablet Touch**|Built-in **AI Studio** (natural-language layouts, FLUX.1 raster images, and SVG
-> L108: > **Online vs. Offline Note:** The prebuilt Windows/Linux/macOS desktop packages use a **hybrid architecture** tha
+> L134: |**Privacy-First & Open Source**|Licensed under **GNU GPL v2** with zero ads and zero accounts. Local `.opub` and 
 
 ## 星数曲线
 
@@ -56,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-27 · 置信度 high · 依据 README sha `36cad5720db5` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-28 · 置信度 high · 依据 README sha `385a9ded49aa` · [字段定义](../../DATASET.md)*

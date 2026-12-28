@@ -2,9 +2,9 @@
 
 ⭐ 56 · Go · MIT · 推送 2026-12-27 · [GitHub](https://github.com/doITmagic/rag-code-mcp) · [官网](https://doitmagic.github.io/rag-code-mcp/) · 个人维护
 
-**本地化 MCP 服务器：为 AI 编码助手提供代码语义导航**
+**本地 MCP 服务器：为 AI 编码助手提供语义代码导航**
 
-在用户机器上索引项目并回答符号级问题的 MCP 服务器：支持语义搜索、符号使用处查找、调用层级（四层）、包导出与文件大纲查询，覆盖 Go、PHP/Laravel、Python、JS/TS/Vue、GDScript 与 HTML。索引为每项目一个 SQLite 文件，嵌入模型经内置下载的 llama.cpp 本地运行，无 Docker、数据库服务器或 API key。安装器自动配置 14 种 MCP 客户端条目，支持每日自动更新与卸载清理。含凭据类文件（.env、*.pem 等）不被索引。
+以 MCP 服务器形式在本地索引项目代码，提供 7 个 rag_ 前缀工具：语义搜索、符号引用查找、最多四层调用层级、包导出列表、文件大纲读取、重建索引与服务器信息。嵌入模型通过自带的 llama.cpp 在本机运行，索引为每项目一个 SQLite 文件，无需 Docker、数据库服务器或 API key。安装器覆盖 Linux/macOS/Windows 二进制与源码构建，自动为检测到的客户端写入 MCP 配置。支持 Go、PHP/Python、JS/TS/Vue、GDScript 与 HTML 等语言。
 
 ## 筛选速览
 
@@ -20,25 +20,26 @@
 
 ## 能力要点
 
-- 7 个 rag_ 前缀 MCP 工具：搜索、用法、调用层级、导出、文件上下文等
-- 嵌入模型经 llama.cpp 本地运行，索引为内嵌 SQLite，无需 Docker/API key
-- 安装器自动检测并配置 14 种 MCP 客户端，支持 HTTP 或 stdio 传输
-- 凭据类文件按文件名过滤，永不索引
+- 7 个 MCP 工具：语义搜索、引用、调用层级、包导出、文件上下文等
+- 内置 llama.cpp 嵌入与 SQLite 索引，100% 本地运行，无需 Docker 或 Ollama
+- 支持 Go/PHP/Python/JS/TS/Vue/GDScript/HTML 等 6 类语言及文档文件
+- 附带 ragcode 命令行，一次调用查询多个符号
 
 ## 适用场景
 
-- 在大型代码库中问 AI 助手"谁调用了这个方法"或"哪些类型实现了该接口"
-- 用自然语言描述功能来定位不记得名字的代码
-- 需要代码与索引全部留在本机的隐私场景
+- 在大型代码库中让 AI 助手回答谁调用此方法、哪些类型实现此接口
+- 用自然语言描述定位不知名称的代码
+- 在终端直接查询符号代码、引用与调用者
 
 ## 场景标签
 
-`语义搜索` · 领域:知识与检索
+`RAG` `语义搜索` · 领域:知识与检索
 
 ## 证据(README 行号)
 
+> L10: RagCode helps an AI coding assistant find its way around your code. It indexes
 > L16: It is an MCP server, so it works with Claude
-> L21: starts by itself. You do not need Docker, a database server or an API key.
+> L19: project. The embedding model is small and runs locally through
 
 ## 星数曲线
 
@@ -54,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-27 · 置信度 high · 依据 README sha `31a875d38af8` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-28 · 置信度 high · 依据 README sha `0dba8d3e71ce` · [字段定义](../../DATASET.md)*

@@ -2,9 +2,9 @@
 
 ⭐ 20 · Rust · MIT · 推送 2026-12-27 · [GitHub](https://github.com/Verenu/Verenu) · [官网](https://verenu.com) · 个人维护
 
-**开源桌面 AI 听写应用：按住快捷键说话，清洗后文本贴入任意应用**
+**开源 AI 听写桌面应用：按住快捷键说话，清理后的文本输入任意应用**
 
-基于 Tauri/Svelte/Rust/SQLite 的跨平台（Windows/macOS/Linux）听写工具，本机录音后可选择本地转写或云端转写供应商，再经清理模型去除填充词、调整标点、语气与格式，最后粘贴回焦点应用。数据本地优先：API 密钥存于系统凭据管理器，历史记录存本地 SQLite，录音与文本只发送给用户选择的供应商。通过 Contexts 按应用/网站分组配置语气、词汇与片段；自称是闭源听写产品 Wispr Flow 的开源替代，MIT 许可，无订阅。
+基于 Tauri/Svelte/Rust/SQLite 的跨平台桌面听写应用，覆盖 Windows、macOS 与 Linux。按住全局快捷键录音，松开后本地或云端转录，再经清理模型去除口头填充词、应用标点、语气与格式规则，粘贴回焦点应用。支持按应用分组配置语气、词表与快捷片段，API 密钥存于系统密钥管理器，历史数据存本地 SQLite。MIT 许可，README 称为 Wispr Flow 的开源替代。最新发布版 0.21.0 beta 不含 README 全部功能。
 
 ## 筛选速览
 
@@ -16,20 +16,20 @@
 | 模型依赖 | locked-api |  |
 | 硬件要求 | — | 无带数字的原话,不猜 |
 | 安装摩擦 | `medium` | 含编译或系统依赖之一 |
-| 成熟度 | `idea` | |
+| 成熟度 | — | 结构信号不足 |
 
 ## 能力要点
 
-- 按住热键录音，转写+清理后自动粘贴到焦点应用
-- 支持本地转写与清理（默认 parakeet-v3 / qwen2.5-3b-instruct）及多云供应商自定义端点
-- Contexts 按应用/网站分组配置语气、清理规则、词汇与片段
-- 本地优先：密钥入系统凭据库，历史存本地 SQLite，支持局域网/Tailscale 设备同步
+- 按住即录、松开即粘贴的全局快捷键听写与免提模式
+- 转录与清理模型均可选择云端或全本地（默认本地 parakeet-v3 + qwen2.5-3b-instruct）
+- Contexts 机制按应用/网站分组配置语气、规则、词表与片段
+- 音频与文本仅在设备或直连所选服务商，不经自建服务器
 
 ## 适用场景
 
-- 在任意应用中用语音快速输入并自动整理成格式化文本
-- 按不同应用/网站配置不同的语气与词汇表
-- 希望语音数据不出本地的离线听写
+- 在任意应用中用语音输入并自动清理为格式化文本
+- 按不同应用配置专属语气、术语与快捷片段
+- 不希望语音数据经过第三方中转服务器的本地化听写
 
 ## 场景标签
 
@@ -38,8 +38,8 @@
 ## 证据(README 行号)
 
 > L13: Verenu is a free, open source desktop AI dictation app for Windows, macOS, and Linux, built with Tauri, Svelte, Rus
-> L74: 2. When you release, it either transcribes locally or sends the audio to your chosen cloud transcription provider.
-> L75: 3. If cleanup is enabled, it sends the resulting raw text to your chosen cleanup model so filler words, punctuation
+> L21: - Hold-to-record dictation with global hotkeys, plus a handsfree toggle mode
+> L73: 1. Verenu records audio locally while you hold the hotkey.
 
 ## 星数曲线
 
@@ -55,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-27 · 置信度 mid · 依据 README sha `e9d52742066c` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-28 · 置信度 high · 依据 README sha `c9dbd0c2db87` · [字段定义](../../DATASET.md)*

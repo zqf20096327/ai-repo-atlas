@@ -1,35 +1,35 @@
 # sobhanrajabi31/test-scenario-prompts
 
-⭐ 39 · HTML · MIT · 推送 2026-12-26 · [GitHub](https://github.com/sobhanrajabi31/test-scenario-prompts) · 个人维护 · 中文 README
+⭐ 39 · HTML · MIT · 推送 2026-12-26 · [GitHub](https://github.com/sobhanrajabi31/test-scenario-prompts) · 个人维护
 
-**给 QA 用的 AI 提示词：把代码库变成可勾选的手工测试手册**
+**让 AI agent 从代码库生成可判定手动测试场景书的提示词套件**
 
-仓库主体是一段可复制到编码 Agent（Claude Code、Cursor、Copilot Chat）的提示词：Agent 按指定路径读取真实源码，生成单个独立 HTML（或 Markdown）测试手册，条目为「操作 + 可判定期望」格式，含稳定编号、环境配置章节、错误必须/不得出现的两张汇总表，并通过 localStorage 记录 pass/fail 进度、提供搜索与过滤。要求期望可判定、禁止虚构 API，歧义标注为 undefined behavior。无构建步骤、无依赖，填写占位符后即可运行；输出语言与 RTL 本地化可配置。
+一套提示词+预构建 HTML 模板+Python 校验器的套件：用户将 AI 编码 agent 指向源码（或 demo 模式），模型只写入 schema:2 的 JSON 数据块，模板负责渲染、XSS 转义、RTL/LTR、主题、搜索过滤与 localStorage 进度持久化；validate.py 校验模板完整性、层级 ID、禁用模糊措辞与交叉引用。产物为单文件离线 HTML/Markdown，支持中/波斯语输出。要求 Python 3.8+（仅标准库），零 pip 依赖。
 
 ## 筛选速览
 
 | 维度 | 判定 | 备注 |
 |---|---|---|
-| AI 角色 | `ai-native` | 本体是模型或模型工具 |
+| AI 角色 | `ai-knowledge` | 知识聚合/清单类 |
 | 许可风险 | `permissive` | MIT |
 | 部署形态 | `library` | 以包/库形式分发 |
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |
-| 安装摩擦 | `medium` | 含编译或系统依赖之一 |
+| 安装摩擦 | `low` | 无编译、无系统依赖或容器化 |
 | 成熟度 | — | 结构信号不足 |
 
 ## 能力要点
 
-- 生成单文件独立 HTML 测试手册，双击打开、离线可用
-- 每行测试为可判定期望（精确字符串/数字/请求计数），禁止虚构 API 与模糊表述
-- localStorage 版本化键记录 pass/fail/N-A 进度，含搜索、过滤与进度条
-- 提示词分节配置项目类型、技术栈、文档语言与 RTL 本地化
+- 每个期望必须可判定：精确字符串/数字/HTTP 状态/CSS 类/存储键，模糊措辞被禁用
+- 路由、消息与常量须来自真实代码，歧义以 decision 行呈现而非编造
+- 进度按项目/版本存入 localStorage，file:// 打开互不覆盖
+- Agent Skill 打包，可放入 Antigravity/Claude Code 技能目录按描述调用
 
 ## 适用场景
 
-- 为已有代码库快速产出可执行的手工 QA 测试清单
-- 测试人员按编号逐条勾选执行并追踪进度
-- 排查守卫、回退与错误状态区分不清导致的静默回归
+- 为 Web/API/移动/桌面/CLI 项目生成手动 QA 场景书
+- 替换易腐烂的模糊测试文档，产出可逐项判定的用例
+- 离线追踪测试执行进度并导出 CSV/JSON 结果
 
 ## 场景标签
 
@@ -37,9 +37,9 @@
 
 ## 证据(README 行号)
 
-> L3: **A single prompt that turns any codebase into a complete, interactive manual-QA test book.**
-> L5: Feed it your source files. Get back one standalone HTML file — hundreds of judgeable test cases in Action and Expect
-> L82: **1. Copy the prompt** into your agent (Claude Code, Cursor, Copilot Chat — anything that can read files and write 
+> L5: Point your AI coding agent at your source files (or use `demo` mode). It writes a validated JSON data block into a p
+> L35: - A **Python validator** verifies template integrity, unique hierarchical IDs, required section roles, banned vague
+> L75: Copy `skills/test-scenario-book/` into your agent's skills directory:
 
 ## 星数曲线
 
@@ -55,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-07 · 置信度 low · 依据 README sha `8ead2b92324e` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-28 · 置信度 low · 依据 README sha `dea6dc318735` · [字段定义](../../DATASET.md)*

@@ -2,9 +2,9 @@
 
 ⭐ 20 · Go · MIT · 推送 2026-12-27 · [GitHub](https://github.com/10/chatgpt-codex-proxy) · 个人维护
 
-**将 Codex 账户转为 OpenAI/Anthropic 兼容 API 的多账户代理**
+**把 Codex 账号转成 OpenAI/Anthropic 兼容 API 的多账号代理**
 
-以 Go 编写的 API 代理层：对外暴露 OpenAI Chat Completions/Responses/Images 与 Anthropic Messages 端点，把请求翻译为 chatgpt.com 后端私有 Codex API 格式，并在多个登录账户间路由。支持 SSE/WebSocket 流式、自定义工具与结构化输出、设备登录添加账户，账户轮换支持 least_used/round_robin/sticky 策略并带冷却与配额感知。上游接口私有无文档、可能随时变更，定位为本地和小规模使用；配置仅通过环境变量，状态持久化于 Docker 卷。
+用 Go 编写的 API 代理服务器，将 OpenAI Chat Completions/Responses/Images 与 Anthropic Messages 形状的请求翻译为 chatgpt.com 私有 Codex 后端格式，并在多个已登录 Codex 账号间路由。提供设备登录添加账号、多账号轮换（least_used/round_robin/sticky，带冷却与配额感知）、SSE/WebSocket 流式输出、工具调用与结构化输出。需 Docker 或 Go 1.26+ 运行，配置仅通过环境变量。README 明确说明上游 API 为私有未文档化接口，面向本地与小规模使用。
 
 ## 筛选速览
 
@@ -20,16 +20,16 @@
 
 ## 能力要点
 
-- 同时暴露 OpenAI 与 Anthropic 两类端点，翻译为私有 Codex API
-- 多账户轮换（least_used/round_robin/sticky）带冷却与配额感知
-- 设备登录添加账户，无需抓取 cookie 或粘贴 token
-- 支持 SSE、持久 WebSocket 与流式/非流式响应
+- 暴露 OpenAI 与 Anthropic 两套 API 端点，翻译为私有 Codex 格式
+- 多账号轮换：least_used、round_robin、sticky，带冷却与配额感知
+- 设备登录添加账号，无需 cookie 抓取或粘贴 token
+- 全链路流式：SSE、Responses 持久 WebSocket 或普通 JSON
 
 ## 适用场景
 
-- 让任意 OpenAI 客户端通过本地代理调用 Codex 账户
-- 为 Claude Code 配置自定义 base URL 接入 Codex 模型
-- 在多个 Codex 账户间做配额轮换与冷却路由
+- 让 OpenAI/Anthropic 客户端通过本地代理访问 Codex 账号
+- 在多个 Codex 账号间自动轮换分配请求
+- 本地或小规模部署自用 API 网关
 
 ## 场景标签
 
@@ -38,6 +38,7 @@
 ## 证据(README 行号)
 
 > L17: Exposes OpenAI and Anthropic endpoints, translates each request into the private
+> L18: `chatgpt.com/backend-api/codex/*` format, and routes it across your logged-in
 > L28: - **Multi-account rotation** — least-used, round-robin, or sticky, with cooldowns and quota awareness.
 
 ## 星数曲线
@@ -54,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-21 · 置信度 high · 依据 README sha `133669f280ab` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-28 · 置信度 high · 依据 README sha `80d1d276c29c` · [字段定义](../../DATASET.md)*

@@ -2,34 +2,35 @@
 
 ⭐ 24 · Python · MIT · 推送 2026-12-27 · [GitHub](https://github.com/SOLRICKS/comfyui-solricks) · [官网](https://solricks.com/en) · 组织维护
 
-**ComfyUI 的视频/图像抗锯齿与细节增强节点包**
+**给 ComfyUI 用户的 AI 视频生产与 GPU 优化节点包**
 
-面向 ComfyUI 图像与视频工作流的自定义节点包，含三个节点：VideoTAADLAA（时间抗锯齿+抖动采样+DLAA 风格细化）、VideoDetailRefiner（轻量细节与纹理细化）、VideoAdaptiveAA（针对易锯齿区域的边缘清理）。实现基于 PyTorch 张量架构自行重写，不使用 NVIDIA 闭源 SDK 或原生 DLAA/DLSS 二进制。附带两个 1x 细化模型（保持原分辨率、非 ESRGAN、不做放大），提供游戏风格预设系统，经 ComfyUI Manager 验证，无需额外 Python 依赖。
+一组 ComfyUI 自定义节点，面向 AI 视频生产、后处理与性能优化。包含：模型感知的 GPU 优化器（Fast/Optimize/Monitor 三模式，Triton 内核与显存感知内存管理）、NVIDIA GB10 系统上的 Sol-Attn 注意力后端接入、MiniMax H3 潜空间视频放大（时间分块、空间平铺、音频支持）、TAA+DLAA 反走样（独立 PyTorch 实现，无 NVIDIA 专有 SDK 依赖）、TrueHDR HDR10 增强、视频文字跟踪、人脸身份漂移修复与 CPU 端提示词安全检查。通过 ComfyUI Manager 或克隆到 custom_nodes 安装；节点代码 MIT 许可，模型权重各有独立许可。
 
 ## 筛选速览
 
 | 维度 | 判定 | 备注 |
 |---|---|---|
-| AI 角色 | `ai-ecosystem` | LLM/agent 周边工具 |
+| AI 角色 | `ai-native` | 本体是模型或模型工具 |
 | 许可风险 | `permissive` | MIT |
 | 部署形态 | `None` |  |
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |
-| 安装摩擦 | `low` | 无编译、无系统依赖或容器化 |
+| 安装摩擦 | `medium` | 含编译或系统依赖之一 |
 | 成熟度 | — | 结构信号不足 |
 
 ## 能力要点
 
-- VideoTAADLAA 结合时间抗锯齿、抖动采样与 DLAA 风格细化
-- 附带 DLAANet 与 DLAATexture 两个 1x safetensors 细化模型
-- 自适应边缘清理与运动感知清理（减少鬼影/拖尾）
-- 轻量推理设计，ComfyUI 后处理场景低显存占用
+- GPU Optimizer：Fast/Optimize/Monitor 模式，Triton 内核与 VRAM 感知内存管理
+- MiniMax H3 潜空间放大：时间分块与空间平铺降低峰值显存，支持音频
+- TAA+DLAA 反走样，独立 PyTorch 实现，不含 NVIDIA 专有 DLAA/DLSS SDK
+- Shot Repair 自动检测并光流修复 1–4 帧人脸身份漂移
 
 ## 适用场景
 
-- 给 AI 生成的视频做抗锯齿与闪烁抑制后处理
-- 细化发丝、布料、细线等微纹理细节
-- 在 LTX/Wan 工作流末尾作为独立后处理节点使用
+- 在 ComfyUI 工作流中放大和增强 AI 生成视频
+- 减少视频闪烁、抖动与锯齿等后处理问题
+- 在 NVIDIA GB10 设备上启用 Sol-Attn 注意力后端
+- 生成前拦截受限提示词
 
 ## 场景标签
 
@@ -37,8 +38,8 @@
 
 ## 证据(README 行号)
 
-> L12: Anti-aliasing and detail refinement nodes for ComfyUI image and video workflows. VideoTAADLAA combines temporal ant
-> L96: 1. Install via **ComfyUI Manager** by searching for **SOLRICKS** or **Anti-Aliasing Pack**, or clone this repo into
+> L13: A collection of ComfyUI nodes for AI video production, post-processing, and performance optimization.
+> L17: A standalone web interface for local ComfyUI, with workflow discovery, dynamic model and LoRA selection, and batch 
 
 ## 星数曲线
 
@@ -54,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-10-31 · 置信度 high · 依据 README sha `4f88552cf9d3` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-28 · 置信度 high · 依据 README sha `9607eaf51ab8` · [字段定义](../../DATASET.md)*

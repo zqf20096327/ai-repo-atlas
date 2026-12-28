@@ -1,10 +1,10 @@
 # 2witstudios/PurePoint
 
-⭐ 28 · Rust · MIT · 推送 2026-12-27 · [GitHub](https://github.com/2witstudios/PurePoint) · [官网](https://PurePoint.dev) · 组织维护
+⭐ 28 · Rust · MIT · 推送 2026-12-27 · [GitHub](https://github.com/2witstudios/PurePoint) · [官网](https://PurePoint.dev) · 个人维护
 
-**给开发者的编码 agent 多路复用器：集中编排 Claude Code/Codex 等**
+**给开发者管理多个编码 agent 的多路复用工作区与编排 CLI**
 
-开源桌面与移动工作区，把 agent 对话、终端、文件编辑器和浏览器放进同一界面，通过 pu CLI 编排嵌套 git worktree 中的多个编码 agent（Claude Code、Codex、OpenCode、Pi、任意 ACP agent）。支持 Mac/Windows/Linux 组网、iPad/iPhone 远程查看与审批、swarm 批量运行。无托管模型与账号，agent 使用用户已有订阅。桌面应用尚处早期开发阶段，核心可用、部分功能在设计中。
+面向使用编码 agent 的开发者：把 agent 对话、终端、文件编辑器、diff 和浏览器放在同一工作区的多路复用应用，并提供 `pu` CLI 用于编排嵌套 git worktree 的 agent 任务流。每个任务对应一个 worktree，子任务派生子 worktree，子 PR 指向父分支实现堆叠式审查。支持 Mac/Windows/Linux 组成 mesh，agent 在持有代码的机器上运行，可从手机查看、批准和应答。不含托管模型，需用户自行安装并登录已有 agent（Claude Code、Codex、OpenCode、Pi 或任意 ACP agent/CLI）。桌面版支持 macOS 与 Windows，Linux 提供守护进程安装脚本。
 
 ## 筛选速览
 
@@ -20,27 +20,26 @@
 
 ## 能力要点
 
-- 每任务一个 git worktree，支持子任务嵌套 worktree 与堆叠 PR
-- pu CLI 驱动 agent/worktree/窗格/浏览器，全部命令支持 --json 与持久回执
-- 多机 mesh 组网，端到端加密，无托管中继，可从手机远程审批
-- 聊天层以 Rust crate（BYO Agent Kit）开源复用
+- 任意标签页可承载 agent、终端、文件、diff 或浏览器页面
+- 嵌套 git worktree：任务-子任务各有分支与 checkout，子 PR 指向父分支
+- `pu` CLI 全命令支持 --json，发送带回执可等待
+- BYO Agent Kit：开源 Rust crate 提供统一对话层
 
 ## 适用场景
 
-- 在同一界面并行管理多个编码 agent 的对话、diff 与审批
-- 大改动拆成嵌套 worktree 子任务，分别出 PR 逐层评审
-- 在 Linux 服务器上让 agent 持续运行，用手机远程跟进
-- 让 agent 之间通过 CLI 互相派发与检查子任务
+- 把大改动拆成多个 worktree 让 agent 并行工作并逐个审查
+- 在手机上批准、应答服务器上持续运行的 agent
+- 用 `pu spawn`/`pu swarm` 让 agent 互相委派子任务
 
 ## 场景标签
 
-`编码 Agent` `多智能体` · 领域:Agent 开发
+`多智能体` `编码 Agent` · 领域:Agent 开发
 
 ## 证据(README 行号)
 
 > L3: **The multiplexer for coding agents.**
 > L5: Agents, terminals, files and a browser in one workspace. Orchestrate them from the `pu` CLI, steer them from your ph
-> L38: `pu` drives the same agents, worktrees, panes and browser you see in the app. Every command can print JSON, and sen
+> L70: PurePoint has no hosted model and no account to create. Each agent runs its own program under the plan you're alrea
 
 ## 星数曲线
 
@@ -56,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-25 · 置信度 high · 依据 README sha `370b0793d393` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-28 · 置信度 high · 依据 README sha `bef5ab2a5a06` · [字段定义](../../DATASET.md)*

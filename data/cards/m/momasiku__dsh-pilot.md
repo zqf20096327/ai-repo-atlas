@@ -2,34 +2,34 @@
 
 ⭐ 246 · JavaScript · MIT · 推送 2026-12-27 · [GitHub](https://github.com/momasiku/dsh-pilot) · [官网](https://www.npmjs.com/package/@momasiku/dsh-pilot) · 个人维护 · 中文 README
 
-**给 DeepSeek Harness 加屏幕视觉与鼠标键盘操控的 Windows 插件**
+**DeepSeek Harness 的桌面操控插件：让模型看屏、动鼠标键盘**
 
-一个 DSH（DeepSeek Harness）插件，为宿主模型注册三个工具：screen_view 抓屏并作为图像块交付，desktop_control 执行鼠标、键盘、窗口聚焦等动作，desktop_sequence 在一次调用里批量执行动作序列。机制上通过 per-monitor DPI 感知与坐标刻度尺保证点击坐标可信，用常驻 PowerShell worker 降低往返延迟，支持 UI Automation 控件树读取、风险级别声明、dryRun 与 Esc 中断。要求 Windows、PowerShell 5.1/7 与支持图像输入的模型线路。
+面向 Windows 的 DeepSeek Harness 插件，提供 screen_view（截屏并以图像块交付）、desktop_control（鼠标/键盘/窗口操作）、desktop_sequence（批量动作单次往返）三个工具，使模型直接观察真实屏幕并驱动输入。通过常驻 PowerShell worker 降低动作与截图延迟，截图带坐标刻度尺与 per-monitor DPI 感知保证点击坐标，另支持读取 Windows UI Automation 控件树。安全机制包括风险分级前置确认、dryRun、遇错即停与 Esc 中断。要求 DSH 特定版本区间、Windows 与 PowerShell 5.1/7，需声明图像输入的模型线路。
 
 ## 筛选速览
 
 | 维度 | 判定 | 备注 |
 |---|---|---|
-| AI 角色 | `ai-native` | 本体是模型或模型工具 |
+| AI 角色 | `ai-ecosystem` | LLM/agent 周边工具 |
 | 许可风险 | `permissive` | MIT |
 | 部署形态 | `None` |  |
-| 模型依赖 | — | README 未给出锁定关系 |
+| 模型依赖 | locked-api |  |
 | 硬件要求 | — | 无带数字的原话,不猜 |
 | 安装摩擦 | `low` | 无编译、无系统依赖或容器化 |
 | 成熟度 | — | 结构信号不足 |
 
 ## 能力要点
 
-- screen_view 以真实图像块交付屏幕截图，附坐标刻度尺与光标/前台窗口信息
-- desktop_sequence 一次调用批量执行动作，配合 frameHash 跳过未变化帧
-- 读取 Windows UI Automation 控件树，按精确矩形点击
-- 风险分级声明、dryRun 校验、遇错即停与 Esc 取消令牌
+- screen_view/desktop_control/desktop_sequence 三工具：截屏、输入注入、批量动作单次往返
+- 截图带屏幕坐标刻度尺与 DPI 感知声明，附带交付尺寸比例换算
+- 读取 Windows UI Automation 控件树，按控件矩形精确点击
+- 风险分级、dryRun、遇错即停、Esc 取消令牌等安全机制
 
 ## 适用场景
 
-- 让 DSH 模型直接在 AutoCAD 命令行里逐步绘图
-- 自动操作 WPS/LibreOffice 表格并保存
-- 用模型驱动浏览器或桌面应用完成多步操作流程
+- 让 DeepSeek Harness 代为操作 AutoCAD/WPS/浏览器等桌面软件
+- 批量自动化 GUI 任务并减少模型与电脑的交互往返
+- 通过控件树在不依赖截屏的情况下完成精确点击
 
 ## 场景标签
 
@@ -38,7 +38,7 @@
 ## 证据(README 行号)
 
 > L20: > **给 DeepSeek Harness 装上眼睛和手——装在整个桌面上。**
-> L26: **dsh-pilot 把这个环闭上**：模型直接看真实像素，然后自己动手。
+> L24: DSH 原本只会"说"：它能推理、能写代码、能规划，但**看不见你的屏幕，也动不了你的鼠标**。于是看屏幕的是你、截图的是你、点按钮的是你、出错了汇报的也是你——你成了它的手、它的眼，还兼任它的报错信息。
 > L159: 要求 DSH **0.1.5-rc.2 至 0.2.x**（即 `package.json` 里的 peer 范围，也是 `dsh plugin add` 在安装前的门禁）。环境要求：**Windows**、PowerShell
 
 ## 星数曲线
@@ -55,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-14 · 置信度 mid · 依据 README sha `e25d1258a42d` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-28 · 置信度 high · 依据 README sha `3f2ab07e2327` · [字段定义](../../DATASET.md)*

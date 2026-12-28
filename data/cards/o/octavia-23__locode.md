@@ -2,9 +2,9 @@
 
 ⭐ 21 · Rust · MIT · 推送 2026-12-27 · [GitHub](https://github.com/octavia-23/locode) · 个人维护
 
-**本地运行的低显存 AI 编码代理：Windows 桌面应用与 CLI**
+**低显存 Windows 本地 AI 编码 Agent，桌面与 CLI 双形态**
 
-面向消费级硬件（README 称含 6 GB VRAM 笔记本）的本地优先编码代理，以内置 Vulkan 版 llama.cpp 运行开源权重 GGUF 模型，提供 Windows x64 安装包与终端 CLI 两种形态。机制上包括：8 个模型的目录与多量化选择、GPU/RAM 卸载与 KV 缓存调优、多策略文件编辑、编辑前审批门与快照回滚（/undo）、与 tsc/pytest/cargo check 等的自动验证集成、硬件监控遥测，以及路径限制、密钥脱敏等安全设计。可选接入云端 API。
+以 Rust 为核心的本地 AI 编码 Agent，Windows 桌面应用（Tauri + 内置 Vulkan llama.cpp）与独立终端 CLI 共享同一内核，无需 Node.js 运行时。内置 8 个 GGUF 模型目录与多量化选择下载，支持 mmproj 视觉、可调思考档位与上下文/KV 缓存配置；带文件树、可编辑代码视图与 diff 逐块接受、Git 面板、多 Shell 终端等完整工作区。编辑前需确认（approval gate）、提供 /undo 回滚，并集成 tsc、npm test、pytest、cargo check 做自动验证。面向使用消费级硬件（含 6 GB VRAM 笔记本）本地运行开放权重模型的开发者，另可通过 API key 接入云服务。
 
 ## 筛选速览
 
@@ -20,16 +20,17 @@
 
 ## 能力要点
 
-- 内置 llama.cpp 运行时（无需 Ollama），支持 CUDA 构建或任意 OpenAI 兼容服务器替换
-- 8 模型 GGUF 目录，带 VRAM 适配标签与分片下载、SHA-256 校验
-- 审批门 + 编辑前快照回滚，集成 tsc/npm test/pytest/cargo check 自动验证
-- mmproj 视觉投影支持与自适应思考等级（读取 llama-server /props）
+- 内置 Vulkan llama.cpp 运行时与 8 个 GGUF 模型目录，带硬件适配标签（Fits VRAM/Tight VRAM 等）
+- 桌面工作区含文件树、可编辑代码视图、逐 hunk 接受/拒绝的 diff、Git 面板与多 Shell 终端
+- 编辑与危险命令需确认（approval gates），支持 /undo 快照回滚，并集成 tsc/npm test/pytest/cargo check 自动验证
+- 可更换推理引擎（CUDA 构建、Strata 或任意 OpenAI 兼容服务器），支持 mmproj 视觉与逐请求思考档位切换
 
 ## 适用场景
 
-- 在低显存笔记本上本地运行开源模型写代码、修 bug
-- 不希望代码发送到云端时的本地编码助手
-- 对文件修改需要审批与回滚的代理工作流
+- 在 6 GB 显存的笔记本上本地运行 MoE 模型做编码任务
+- 让 Agent 定位并修复失败的测试，编辑文件后自动重跑验证
+- 通过 CLI 非交互模式自动执行修复任务（--auto）
+- 扫描本地已有的 GGUF 模型文件夹（含 LM Studio、Hugging Face 缓存）复用模型
 
 ## 场景标签
 
@@ -37,9 +38,8 @@
 
 ## 证据(README 行号)
 
-> L3: Locode is a local-first AI coding agent designed for running open-weight models — from compact 1B models to larger M
-> L68: Locode runs local-first with the bundled **llama.cpp** runtime (`.gguf` models with custom binary/flags, `mmproj` v
-> L35: - **Zero-setup local desktop app (Windows x64):** Download `Locode_0.5.0_x64-setup.exe` — ships with Node and a pin
+> L3: Locode is a local-first AI coding agent built around a **native Rust core** (`locode-core`) shared by a **Windows de
+> L97: Locode runs local-first with the bundled **llama.cpp** runtime (`.gguf` models with custom binary/flags, `mmproj` v
 
 ## 星数曲线
 
@@ -55,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-27 · 置信度 high · 依据 README sha `281149c2b363` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-28 · 置信度 mid · 依据 README sha `8cd04c8119be` · [字段定义](../../DATASET.md)*

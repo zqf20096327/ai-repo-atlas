@@ -2,9 +2,9 @@
 
 ⭐ 559 · Python · GPL-3.0 · 推送 2026-12-27 · [GitHub](https://github.com/HELPMEEADICE/BANDORI-PET-REV) · 个人维护 · 中文 README
 
-**BanG Dream! 角色的 Live2D 桌面宠物，带 LLM 角色扮演对话**
+**BanG Dream! 角色桌面宠物：Live2D 渲染 + LLM 角色扮演陪伴**
 
-基于 PySide6 与 Rust/wgpu 原生渲染的开源桌面宠物项目，收录 51+ 位 BanG Dream! 角色与 305+ 套服装，支持 Live2D 模型动作、表情、物理与口型，也可切换为像素小人或 VRM 3D 形态。AI 部分作为可选功能接入：LLM 角色扮演对话与好感度记忆系统、屏幕感知主动搭话、Qwen3TTS 语音合成、faster-whisper 或 OpenAI-compatible 语音识别、MCP 工具调用。模型包需另行下载（zstd 约 900MB），提供 Windows/macOS/Linux 多格式安装包与源码构建路径。
+基于 Neocari（Rust + wgpu）、PySide6 与 Slint 的开源桌面宠物应用，收录 51+ 位 BanG Dream! 角色与 305+ 套服装，支持 Live2D 模型动作、表情、物理与口型，另可导入 .vrm 或切换像素小人形态。AI 部分包括 LLM 角色扮演（每角色专属 System Prompt）、好感度与自动记忆系统、屏幕感知主动搭话、SenseVoice 语音输入与 Qwen3TTS 语音合成，并集成 MCP 协议与 Computer Use 工具调用。安装包不含模型文件，需另行下载；Windows 图形层要求 DirectX 12。
 
 ## 筛选速览
 
@@ -20,26 +20,27 @@
 
 ## 能力要点
 
-- 51+ 位角色、305+ 套服装，支持 Live2D、VRM 与像素三种形态
-- LLM 角色扮演 + 好感度/记忆系统，每角色独立 System Prompt
-- TTS 口型同步与 ASR 语音输入（本地 Qwen3TTS / faster-whisper 或 OpenAI-compatible 服务）
-- MCP + Computer Use：文件系统操作、浏览器与键鼠控制扩展
+- 51+ 位角色、305+ 套服装，支持 Live2D / VRM 3D / 像素三种形态
+- LLM 角色扮演 + 好感度记忆系统，多 LLM 后端可切换
+- Qwen3TTS 语音合成与 SenseVKoice 流式语音输入
+- MCP 协议 + Computer Use，可调用文件系统、浏览器控制等工具
 
 ## 适用场景
 
-- 把 BanG Dream! 角色摆在桌面上陪伴并日常对话
-- 让角色根据屏幕内容主动搭话聊天
-- 通过语音与桌宠角色进行输入和播报互动
+- 在桌面养 BanG Dream! 角色陪伴工作与学习
+- 和喜欢的角色进行 LLM 对话角色扮演
+- 用语音与桌宠角色交互并听到角色声线回复
+- 通过聊天软件机器人把消息转发给桌宠角色
 
 ## 场景标签
 
- · 领域:桌面应用/虚拟角色
+`语音合成` `聊天机器人` · 领域:对话与助手
 
 ## 证据(README 行号)
 
 > L22: BandoriPet 是一个使用 Neocari、wgpu、PySide6 和 Slint 的开源桌面宠物项目，支持 **51+ 位** BanG Dream! 角色、**305+ 套**服装，让你的桌面一秒变成 CiRCLE 排
 > L32: - 💬 **LLM 角色扮演 + 好感度记忆系统** — 接入大语言模型，每个角色都有专属 System Prompt，支持中日英多语言 + 动作标签。交互越多角色越了解你，好感度影响情绪和回复风格，支持人设方案保存/切换。
-> L44: - 🤖 **MCP + Computer Use 支持** — 通过 MCP 协议集成文件系统操作、浏览器控制等 AI Agent 扩展能力，让角色拥有"手"和"眼睛"。
+> L40: - 🔊 **TTS 语音合成** — 接入 Qwen3TTS 后端，角色说话时自动语音播放 + Live2D 口型同步，支持中日英多语言。
 
 ## 星数曲线
 
@@ -55,4 +56,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-26 · 置信度 high · 依据 README sha `2d01ed921ea6` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-28 · 置信度 high · 依据 README sha `018576faa4c4` · [字段定义](../../DATASET.md)*

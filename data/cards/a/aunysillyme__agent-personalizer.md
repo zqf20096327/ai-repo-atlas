@@ -2,9 +2,9 @@
 
 ⭐ 23 · JavaScript · MIT · 推送 2026-12-27 · [GitHub](https://github.com/aunysillyme/agent-personalizer) · [官网](https://agent-personalizer.aunysillyme.dev) · 个人维护
 
-**为多个 AI 编码工具统一生成并同步 custom instructions**
+**从单一来源为多款 AI 编码工具生成并同步个人自定义指令**
 
-以 npm CLI 形式运行的本地工具：从单一来源（用户档案 USER.md、确认/拒绝条目 LEARNED.md、规则源）渲染出各 AI 工具各自读取的指令文件（CLAUDE.md、AGENTS.md、GEMINI.md、ChatGPT 粘贴文件等），并提供漂移检查、会话开始注入、隐私字符串门禁等三级机制。安装时询问目标 AI 与是否读取历史会话（默认拒绝）；渲染器与安装器不做网络调用、不发送遥测。需要 Node 22+。非 Anthropic/OpenAI/Google/Anysphere/Nous Research 官方产品。
+一个 CLI 工具，将用户的个人档案与规则源渲染为 Claude Code、Codex、Cursor、Gemini CLI、Hermes Agent 和 ChatGPT 各自读取的指令文件（CLAUDE.md、AGENTS.md、GEMINI.md、ChatGPT 粘贴文件），并提供漂移检查、会话摘要学习、安装/卸载与同步更新。分三级安装配置，本地运行、安装器不做网络调用，支持 CI 在 Linux/macOS/Windows 上验证。面向同时使用多款 AI 编码工具的个人用户，解决指令在各应用中分散漂移的问题。
 
 ## 筛选速览
 
@@ -20,16 +20,17 @@
 
 ## 能力要点
 
-- 一份档案与规则源渲染为各 AI 各自的指令文件
-- 漂移检查：生成副本偏离源时检查失败
-- 经确认的条目（LEARNED.md）跨所选 AI 目标共享
-- 安装器/渲染器无网络调用、无遥测
+- 单一档案与规则源渲染到每个 AI 各自的指令文件
+- 漂移检查在生成副本偏离源时失败退出
+- 经确认的会话条目写入 LEARNED.md 并分发到各目标文件
+- 支持 --global 全局配置、--answers 无头安装与卸载清理
 
 ## 适用场景
 
-- 在 Claude Code、Codex、Cursor、Gemini CLI、ChatGPT 之间共享同一份个人偏好与规则
-- 长期使用中防止各工具的 custom instructions 漂移
-- 把每轮对话纠正沉淀为可复用的规则条目
+- 在 Claude Code、Codex、Cursor、Gemini CLI 间保持个人偏好与规则一致
+- 把经确认的纠错沉淀为跨工具共享的规则
+- 为 ChatGPT 导出档案与回复指令粘贴文件
+- 按 forbidden 列表在分享文件前拦截隐私字符串
 
 ## 场景标签
 
@@ -39,7 +40,6 @@
 
 > L5: **AI custom instructions kept in sync across every AI you use:** Claude Code, Codex, Cursor, Gemini CLI, Gemini (via
 > L9: **What you get:** One profile and one rule source, rendered into the exact file each AI reads, with a check that fai
-> L92: The tool runs locally after `npx` fetches the package. The installer and renderer make no network calls and send no
 
 ## 星数曲线
 
@@ -55,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-20 · 置信度 high · 依据 README sha `8bb1a5c1997a` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-28 · 置信度 high · 依据 README sha `e0632ff21c5e` · [字段定义](../../DATASET.md)*

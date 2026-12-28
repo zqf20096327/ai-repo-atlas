@@ -2,9 +2,9 @@
 
 ⭐ 24 · JavaScript · MIT · 推送 2026-12-27 · [GitHub](https://github.com/SAXEM1997/dsh-ppt-master-wrapper) · 个人维护 · 中文 README
 
-**把 ppt-master 技能集封装为 DeepSeek Harness 插件**
+**把上游 ppt-master 技能集封装为 DeepSeek Harness 插件**
 
-面向 DeepSeek Harness (DSH) 宿主的包装层插件：将上游 ppt-master 演示文稿技能集逐字节 vendor 进 DSH，注册技能与三个生命周期工具（信息查询、环境自检、依赖安装），提供可选 venv 解释器隔离、插件页图形化配置卡片与工具按工作区可见范围控制，并附一键同步上游版本的脚本（含完整性门与结构变化检测）。前置依赖包括 DSH ≥ 0.2.2-rc.1、Node.js ≥ 22.12、Python ≥ 3.10；venv 隔离仅支持 POSIX 布局，Windows 需用系统模式。
+本插件不做内容改写，将上游 ppt-master（AI 演示文稿工作流：生成/重构/美化 PPTX）逐字节 vendor 并注册进 DeepSeek Harness：提供三个生命周期工具（信息查询、环境自检、幂等安装 Python 依赖）、可选 venv 解释器隔离、插件页中英双语配置卡片（保存免重启生效）与工具可见范围控制，并支持一键同步上游新版本（含完整性门与结构变化检测）。前置依赖 DSH ≥ 0.2.2-rc.1、Node ≥ 22.12、python3 ≥ 3.10。
 
 ## 筛选速览
 
@@ -20,27 +20,26 @@
 
 ## 能力要点
 
-- vendored 技能与上游 release 逐字节一致，通过上游 attribution_guard.py 完整性门
-- 三个生命周期工具：ppt_master_info / check_env / setup_deps（幂等装依赖）
-- 可选 venv 解释器隔离与配置热更新（插件页卡片保存免重启生效）
-- sync-upstream.mjs 一键同步上游，含完整性门与结构变化人工确认流程
+- vendor 的技能目录与上游 release 逐字节一致，通过上游 attribution_guard.py 完整性门
+- 三个生命周期工具：ppt_master_info / ppt_master_check_env / ppt_master_setup_deps
+- 可选 venv 解释器隔离（仅 POSIX 布局）与个人模板目录外置（升级不丢）
+- scripts/sync-upstream.mjs 一键同步上游，含完整性门与退出码体系
 
 ## 适用场景
 
-- 在 DSH 宿主中安装并运行 ppt-master 技能生成/重构 PPTX
-- 容器场景下用 venv 模式隔离上游脚本的 Python 解释器
-- 多工作区环境下按名单收窄 ppt 工具的可见范围
-- 跟踪上游 ppt-master 新版本并自动同步到插件
+- 在 DSH 中让 agent 调用 ppt-master 技能生成和美化 PPTX
+- 容器场景下用 venv 隔离为上游脚本提供独立解释器
+- 多工作区环境下限制 PPT 工具只在指定工作区可见
+- 跟踪上游 ppt-master 新版本并自动同步 vendor 目录
 
 ## 场景标签
 
- · 领域:AI agent 工具链/演示文稿
+ · 领域:AI 生态/插件与技能集成
 
 ## 证据(README 行号)
 
 > L9: 上游技能集本身是一个完整的 AI 演示文稿工作流（生成 / 重构 / 美化 PPTX、Brand·Style·Layout·Deck 工作区、原生模板填充）。本包装层不做任何内容改写，只负责**把它可靠地装进 DSH**：注册技能、
 > L26: 技能面由 `index.js` 经 `ctx.skills` 注册：vendor 的 `ppt-master` 技能＋两个**内存合成、不落盘**的入口技能——`ppt-master-env`（解释器路由入口）与 `ppt-cre
-> L34: |**DeepSeek Harness**|运行宿主|插件本体需 **DSH ≥ 0.2.2-rc.1**（`engines.dsh` + 装载期能力自检双重把关）：0.2.2 用步骤级 `when`，0.3.0 起用 `tool
 
 ## 星数曲线
 
@@ -56,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-27 · 置信度 mid · 依据 README sha `dcf733635e1a` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-28 · 置信度 mid · 依据 README sha `d1b142a6e664` · [字段定义](../../DATASET.md)*

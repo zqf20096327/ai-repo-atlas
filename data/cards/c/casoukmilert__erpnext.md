@@ -2,9 +2,9 @@
 
 ⭐ 152 · Python · NOASSERTION · 推送 2026-12-27 · [GitHub](https://github.com/casoukmilert/erpnext) · [官网](https://casoukmilert.github.io/erpnext/) · 个人维护
 
-**给企业提供免费开源的全栈 ERP 系统**
+**免费开源 ERP：财务/库存/制造/HR/客服一体化自托管**
 
-ERPNext 的一个开源 ERP 发行：覆盖会计与多币种账务、制造 BOM 与工单排程、库存/采购/仓库管理、HR/薪资/项目/CRM 等模块，宣称无锁定模块、可自托管运行。README 提供从 git clone 获取源码后通过 python -m erpnext info 查看信息的快速启动方式，另设 Telegram 群提供免费 beta 渠道。采用 MIT 许可，附带教程文档链接。
+ERPNext 是一个社区许可的企业资源计划平台，README 称全部运营模块自初始安装即包含：复式记账财务、仓库库存控制、制造排程、人力资源薪资与客服工单，构建在可定制的低代码文档框架之上，各模块协同运行。自托管部署，README 给出 git clone 后以 python 模块方式查看信息的快速启动步骤，许可证为 MIT，另有 Telegram 群组提供免费 beta 渠道。
 
 ## 筛选速览
 
@@ -20,26 +20,24 @@ ERPNext 的一个开源 ERP 发行：覆盖会计与多币种账务、制造 BOM
 
 ## 能力要点
 
-- 开源 ERP：会计/开票/多币种账本
-- 制造 BOM、工单与排程
-- 库存、采购与仓库管理
-- HR、薪资、项目与 CRM 模块
+- 财务、库存、制造、HR 薪资、客服工单模块一体化
+- 基于可定制的低代码文档框架
+- MIT 许可，自托管运行
 
 ## 适用场景
 
-- 搭建企业自有财务与开票系统
-- 管理制造车间的 BOM 与工单排程
-- 一站式管理库存、采购与仓库
-- 处理 HR、薪资与项目管理
+- 为成长型组织部署统一的财务与库存后台
+- 管理制造排程与人力资源薪资流程
+- 自托管运行企业级客服工单系统
 
 ## 场景标签
 
- · 领域:企业管理软件/ERP
+ · 领域:企业应用/ERP
 
 ## 证据(README 行号)
 
 > L7: **Free and open-source ERP — full stack, no locked modules**
-> L20: - Accounting, invoicing and multi-currency ledgers
+> L18: Rather than splitting back-office workflows across paywalled vendor tiers, growing organizations deploy erpnext as 
 
 ## 星数曲线
 
@@ -55,4 +53,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-26 · 置信度 mid · 依据 README sha `1e2fd2b9f62f` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-28 · 置信度 low · 依据 README sha `6eada04325d9` · [字段定义](../../DATASET.md)*

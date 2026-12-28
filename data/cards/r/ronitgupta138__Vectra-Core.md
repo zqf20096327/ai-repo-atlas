@@ -2,9 +2,9 @@
 
 ⭐ 65 · Java · MIT · 推送 2026-12-27 · [GitHub](https://github.com/ronitgupta138/Vectra-Core) · 个人维护
 
-**Java 21 实现的内存向量搜索引擎与 HNSW ANN 图索引**
+**Java 21 内存向量搜索引擎：为嵌入提供毫秒级 KNN 检索**
 
-零原生依赖的内存向量数据库与近似最近邻（ANN）搜索引擎，用 Java 21 Project Loom 虚拟线程构建。实现 HNSW 分层图索引、8-bit 标量量化（SQ8）、元数据谓词过滤，支持 Cosine/L2/DotProduct 距离；面向 128-1536 维嵌入提供 REST API（建集合、插入、KNN 检索）。README 给出在 AMD Ryzen 5 5600H 上的基准数据（16,949 QPS、p50 0.283ms），基准规模为 2,000 条 128 维向量。以源码克隆方式运行，MIT 许可。
+用 Java 21 Project Loom 虚拟线程实现的零本地依赖内存向量数据库与 ANN 检索引擎，核心为 HNSW 图索引、SQ8 标量量化（Float32 压缩至 1 字节）与元数据谓词过滤，支持 128 至 1536 维嵌入的余弦、欧氏、点积相似度计算，并通过 REST API 提供集合创建、向量插入与 KNN 搜索接口。README 附基准数据：2,000 条 128 维嵌入、1,000 并发下 16,949 QPS、p50 延迟 0.283 ms、Recall@5 >92.5%。运行依赖 Java 21，源码 clone 后启动。
 
 ## 筛选速览
 
@@ -20,16 +20,16 @@
 
 ## 能力要点
 
-- 纯 Java 21 实现 HNSW 图索引（多层跳图 + beam search）
-- 8-bit 标量量化（SQ8）实现 4x 内存压缩
-- Layer 0 图遍历中直接执行元数据谓词过滤
-- 虚拟线程并发，REST API 提供集合/插入/检索接口
+- HNSW 图索引 + SQ8 标量量化，内存 4 倍压缩
+- Project Loom 虚拟线程支撑高并发检索（README 标注 16,000+ QPS）
+- 元数据过滤在 Layer 0 图遍历中前置剔除候选
+- REST API 支持集合创建、插入与 KNN 搜索
 
 ## 适用场景
 
-- 为应用提供内存向量 KNN 检索后端
-- 小规模嵌入集合（千级）的低延迟相似性搜索
-- 研究 HNSW 与 SQ8 量化的 Java 实现方式
+- 为嵌入检索搭建内存向量索引服务
+- 对 128-1536 维嵌入做亚毫秒级近邻搜索
+- 在内存受限场景用 SQ8 量化降低向量存储开销
 
 ## 场景标签
 
@@ -38,7 +38,7 @@
 ## 证据(README 行号)
 
 > L25: **Vectra Core** is an ultra-fast, zero-native-dependency in-memory vector database and Approximate Nearest Neighbor
-> L51: ### 1. Pure Java 21 HNSW Graph (`HnswGraphIndex`)
+> L107: ## 🚀 Quickstart
 
 ## 星数曲线
 
@@ -54,4 +54,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-10-24 · 置信度 high · 依据 README sha `18f13a37d201` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-28 · 置信度 high · 依据 README sha `7290b72d673e` · [字段定义](../../DATASET.md)*

@@ -2,9 +2,9 @@
 
 ⭐ 333 · Dart · GPL-3.0 · 推送 2026-12-27 · [GitHub](https://github.com/Link2theWorld/Myntra) · [官网](https://link2theworld.github.io/Myntra/) · 组织维护 · 中文 README
 
-**防止 AI 编码代理泄露真实 IP 的桌面防护应用**
+**防止 AI 编程代理泄露真实 IP 的开源桌面应用**
 
-面向 Windows 与 macOS 的免费开源应用，用于防止 AI 编码代理在运行命令时绕过代理设置而暴露真实 IP。连接后默认流量走自建服务器，其余流量由系统防火墙拦截（Windows WFP、macOS pf、Linux nftables），阻断 IPv6 与隧道外 DNS，UDP 经同服务器上的 Hysteria2/TUIC 节点承载。提供一键部署（Mintyx 面板）、指纹设置、流量统计、请求审计，并可在服务器上安装 Claude Code/Codex 等工具。限制：需自备 VPS；保护范围是运行 Myntra 的机器而非服务器本身。
+面向 Windows 与 macOS 的桌面应用，为运行 AI 编程代理的电脑提供 IP 泄露防护：流量默认经由用户自购服务器（VPS）转出，未走隧道的流量由系统防火墙强制拦截（Windows Filtering Platform/pf/nftables kill switch），TUN 常开、封锁 IPv6、DNS 在服务器端解析、默认阻断局域网与 WSL 逃逸。通过 Mintyx 面板在服务器上部署 VLESS+REALITY、NaiveProxy、Hysteria2 等线路，并提供流量统计、网络日志、指纹检查与服务器桌面化管理。限制：需自备 VPS，UDP 需配套节点，局域网设备默认被阻断需手动加白名单。
 
 ## 筛选速览
 
@@ -20,26 +20,26 @@
 
 ## 能力要点
 
-- 防火墙级 kill switch，从开机到接管期间保持拦截
-- IPv6 阻断与服务器端 DNS 解析，UDP 经 Hysteria2/TUIC 承载
-- 一键部署自建服务器并像桌面一样管理（终端/Docker/文件窗口）
-- My Fingerprint：时区/语言/区域一键对齐出口
+- 系统级防火墙 kill switch，开机即阻断隧道外流量
+- 服务器端 DNS 解析、IPv6 全阻断、局域网默认隔离
+- My Fingerprint 检查本机指纹并一键对齐出口时区/语言/地区
+- 通过服务器 App Center 安装并管理 Claude Code、Codex 等工具
 
 ## 适用场景
 
-- 使用 Claude Code/Codex 等代理时防止真实 IP 泄露
-- 管理自建代理服务器并查看流量与请求来源
-- 将系统指纹调整为出口国家配置
+- 让 AI 编程代理在电脑上运行命令时不暴露真实 IP
+- 自购 VPS 后一键部署代理线路并图形化管理服务器
+- 检查本机指纹、根证书与隐私设置是否与出口环境一致
 
 ## 场景标签
 
- · 领域:隐私/网络安全工具
+`网络安全` · 领域:学习与行业
 
 ## 证据(README 行号)
 
-> L1: Myntra icon: IP leak protection for AI coding agents
 > L7: Myntra is a free, open-source app for Windows and macOS that helps keep AI coding agents from leaking your real IP a
 > L24: You let an AI agent write code and run commands on your computer, and you don't read every line it runs. It may ign
+> L123: - **Kill switch at the firewall.** Windows Filtering Platform on Windows, pf on macOS, and nftables on Linux
 
 ## 星数曲线
 
@@ -55,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-27 · 置信度 high · 依据 README sha `90626c677667` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-28 · 置信度 high · 依据 README sha `1a8c8e3a6fe2` · [字段定义](../../DATASET.md)*

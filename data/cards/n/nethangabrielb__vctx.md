@@ -2,9 +2,9 @@
 
 ⭐ 39 · TypeScript · MIT · 推送 2026-12-27 · [GitHub](https://github.com/nethangabrielb/vctx) · [官网](https://vctx.nethangabrielb.dev/) · 个人维护
 
-**为 Pi/Oh My Pi 编码 agent 归档旧输出的上下文管理插件**
+**为 Pi/OpenCode 等编码 agent 提供本地虚拟内存与上下文归档**
 
-以插件形式为 Pi 与 Oh My Pi 编码 agent 提供上下文管理：将关闭的助手轮次与工具结果以 append-only capsule 归档到本地，用 read_ref 工具按需取回原文，避免 LLM 摘要调用并保留 prompt cache 前缀。按 auto/api/local 模式在本地固定 KV 高水位门与缓存收支门之间切换，提供 /vctx 状态查看、flush 命令、缓存命中率遥测（metrics.jsonl）与零配置默认值。限制：无法完全替代内置 compaction，短会话可能成本更高。
+VCTX 是一个面向编码 agent 的上下文管理插件：将较早的对话轮次与工具输出以 capsule 形式归档到本地磁盘（append-only），不调用额外模型做摘要；通过 read_ref 工具按需取回原始输出，并按模型缓存价格推导 flush 时机以利用 prompt cache。支持 Pi、Oh My Pi、OpenCode 三个宿主及 TypeScript 包 pi-vctx/core，提供 /vctx 状态、flush、manifest 等命令与环境变量配置。基准基于旧引擎且对比未测量回答质量；短会话可能成本更高，内置压缩仍可能在极端情况下运行。
 
 ## 筛选速览
 
@@ -20,26 +20,25 @@
 
 ## 能力要点
 
-- append-only capsule 归档关闭轮次，无需额外模型调用
-- read_ref 按需检索归档的代码与工具输出
-- 缓存感知的 flush 门控公式与 live cache 遥测（metrics.jsonl）
-- 同时分发为 Pi 扩展与 OMP 插件（npm/marketplace）
+- append-only capsule 归档旧轮次，无需摘要模型调用
+- read_ref 按需取回归档的工具输出与代码
+- 基于模型缓存价格的 flush 决策与本地固定 KV 双门控
+- metrics.jsonl 记录缓存命中率遥测
 
 ## 适用场景
 
 - 长会话编码 agent 超出上下文窗口时归档旧工具输出
-- 降低托管 API 下的 prompt token 成本
-- 恢复旧会话后继续读取已归档的工具结果
+- 降低托管 API 的 prompt 输入成本
+- 恢复历史 Pi 会话时保持归档可读
 
 ## 场景标签
 
-`编码 Agent` · 领域:编码与开发
+`编码 Agent` `Agent 记忆` · 领域:Agent 开发
 
 ## 证据(README 行号)
 
-> L1: # VCTX — Virtual memory for coding agents
 > L5: VCTX archives older turns locally without an extra model call. Retrieve the original output with `read_ref`. Availab
-> L61: In `auto` mode, local providers (`llama.cpp`, `ollama`, `vllm`, `sglang`, `lmstudio`, `basalt`, `localhost`, `127.0
+> L67: In `auto` mode, local providers (`llama.cpp`, `ollama`, `vllm`, `sglang`, `lmstudio`, `basalt`, `localhost`, `127.0
 
 ## 星数曲线
 
@@ -55,4 +54,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-26 · 置信度 high · 依据 README sha `1b1fe9995ed3` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-28 · 置信度 high · 依据 README sha `8edc8adb1b25` · [字段定义](../../DATASET.md)*

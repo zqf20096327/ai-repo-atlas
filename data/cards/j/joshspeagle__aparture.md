@@ -2,9 +2,9 @@
 
 ⭐ 20 · JavaScript · MIT · 推送 2026-12-27 · [GitHub](https://github.com/joshspeagle/aparture) · [官网](https://joshspeagle.com/aparture/) · 个人维护
 
-**面向研究者的 arXiv 每日论文筛选与简报生成工具**
+**面向科研人员：按个人研究方向筛选 arXiv 论文并生成每日简报**
 
-以自然语言描述研究方向为输入，每次运行对当日 arXiv 论文进行过滤，全文阅读最匹配的论文并生成一份包含执行摘要、主题综合与论文卡片的简报；引用在渲染前与输入论文核验以防编造参考文献。用户可对误判记录反馈，工具据此提议修改研究画像。支持作为本地 Web 应用（Node.js，需自带 API key）或 Claude Code 中的 agent skill（仅需 Python 3.10+，用现有订阅）运行，原为作者个人管理 cs/stat/astro-ph 每日论文监控而建。
+Aparture 让用户用几段文字描述自己的研究，每次运行对所在 arXiv 分类中的新论文逐篇评分，精读高分论文后生成一页简报；用户可在页面上标记/跳过论文并添加笔记，这些反馈连同历史运行保存为纯文本文件，作为下次运行的上下文。提供两种形态：可嵌入 Claude Code/Codex/Cursor 等已有 AI 产品的 Agent Skills 技能包（无需 API key），以及本地浏览器运行的 Next.js 应用，每步可选不同模型，并支持播客文本生成。
 
 ## 筛选速览
 
@@ -13,23 +13,24 @@
 | AI 角色 | `ai-native` | 本体是模型或模型工具 |
 | 许可风险 | `permissive` | MIT |
 | 部署形态 | `library` | 以包/库形式分发 |
-| 模型依赖 | — | README 未给出锁定关系 |
+| 模型依赖 | local-ok | 支持本地模型 |
 | 硬件要求 | — | 无带数字的原话,不猜 |
 | 安装摩擦 | `low` | 无编译、无系统依赖或容器化 |
 | 成熟度 | — | 结构信号不足 |
 
 ## 能力要点
 
-- 按自然语言研究画像每日筛选 arXiv 论文并生成简报
-- 引用在渲染前与输入论文核验，防编造参考文献
-- 反馈闭环：记录误判后提议修改研究画像
-- 两种运行方式：本地 Web 应用或 Claude Code agent skill
+- 按用户研究画像对每日新 arXiv 论文评分并生成一页简报
+- 用户反馈（星标/跳过/笔记）以纯文本文件持久化并影响后续运行
+- 双形态分发：开放 Agent Skills 格式技能包 + 本地 Next.js 网页应用
+- 应用内每步可指定模型，支持 Anthropic/Google/OpenAI/OpenRouter/xAI 或本地模型
 
 ## 适用场景
 
-- 每天自动跟踪本领域新论文而不漏掉相关工作
-- 在 Claude Code 中用一句指令生成 arXiv 简报
-- 为个人研究工作流定制论文监控画像
+- 每天自动收到与自己研究方向相关的论文简报
+- 在 Cursor/Claude Code 等工具里直接请求 my arXiv briefing
+- 定时跑命令行任务生成简报供团队阅读
+- 把精选论文转成播客文本收听
 
 ## 场景标签
 
@@ -37,9 +38,10 @@
 
 ## 证据(README 行号)
 
-> L3: Aparture exists so a researcher can stop skimming the arXiv without worrying about missing relevant papers. You desc
-> L5: Aparture renders a daily briefing with an executive summary, thematic synthesis, and claim-checked paper cards.
-> L25: The skill in `.claude/skills/aparture/` needs Python 3.10 or later, access to `arxiv.org` and `oaipmh.arxiv.org`, a
+> L9: Aparture uses your memory of your own research and reading to find the day's most relevant arXiv papers and write a 
+> L11: You describe your work in a few paragraphs. Each run grades every new paper in your arXiv categories against that t
+> L30: The skill is a folder of instructions and scripts in the open Agent Skills format. It runs inside an AI product tha
+> L41: The app runs in your browser, on your own computer. You choose a model for each step, from Anthropic, Google, OpenA
 
 ## 星数曲线
 
@@ -55,4 +57,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-27 · 置信度 high · 依据 README sha `c8b662f8ea7a` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-28 · 置信度 high · 依据 README sha `ed74c63582e6` · [字段定义](../../DATASET.md)*

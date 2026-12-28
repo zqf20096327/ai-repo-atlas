@@ -1,10 +1,10 @@
 # Wayan123/multi-plc-agent
 
-⭐ 55 · Python · Apache-2.0 · 推送 2026-12-27 · [GitHub](https://github.com/Wayan123/multi-plc-agent) · 个人维护
+⭐ 55 · Python · Apache-2.0 · 推送 2026-12-27 · [GitHub](https://github.com/Wayan123/multi-plc-agent) · 个人维护 · 中文 README
 
-**让 AI agent 在 9 家 PLC 编程工具中写梯形图的 MCP 服务器**
+**让 AI agent 在 9 家 PLC 工程软件中写梯形图的 MCP 服务器**
 
-以 MCP 协议把多套 PLC 工程软件接入 AI agent：为每个工具启动独立 MCP 服务器并加厂商前缀（如 mitsubishi_、siemens_），聚合为一个服务器暴露。GX Works2、TIA Portal、CX-Programmer 三个后端复用既有第三方项目，其余位于 backends/ 目录。每个后端保留各自的审批流程与安全检查，路由层不暴露操作在线 PLC 或删除项目内容的工具。支持状态标注要求经真实软件验证：程序写入、0 错误编译、读回一致。
+一个 MCP 服务器项目，将三菱 GX Works2、西门子 TIA Portal、欧姆龙 CX-Programmer 与 Sysmac Studio、CODESYS、施耐德 Machine Expert - Basic、台达 WPLSoft/DIADesigner、Outseal Studio、海为 Haiwell Happy 等工程工具封装为带厂商前缀的工具集，供 AI agent 调用生成梯形图程序。每个后端保留独立审批流与安全检查，作用于在线 PLC 或删除项目内容的工具不对外暴露。已验证后端以'写入-编译 0 错误-回读一致'流程确认，未勾选项为计划支持。
 
 ## 筛选速览
 
@@ -20,16 +20,16 @@
 
 ## 能力要点
 
-- 11 个工具、9 家厂商平台的梯形图写入后端，统一 MCP 暴露
-- 每个后端独立审批流与安全检查，不暴露操作在线 PLC 或删除项目的工具
-- 支持条目需经真实软件验证（写入、0 错误编译、读回匹配）
-- 提供按厂商组织的可复现示例目录与证据清单
+- 已验证 9 个厂商/平台共 11 个工具的后端，覆盖三菱/西门子/欧姆龙/CODESYS/施耐德/台达/倍福/Outseal/海为
+- 每个工具一个 MCP 服务器，统一以厂商前缀暴露为一台服务器
+- 各后端独立审批流与安全检查，在线 PLC 操作类工具不暴露
+- 提供可复现示例目录（数字/模拟 I/O、Modbus、交通灯等）及编译回读证据
 
 ## 适用场景
 
-- 让 Claude 等 agent 在 GX Works2/TIA Portal 中生成并编译梯形图程序
-- 按示例目录复现数字/模拟 I/O、交通灯等 PLC 教学案例
-- 为多个厂商 PLC 工具统一接入一套 MCP 工具集
+- 让 AI agent 按自然语言指令在三菱/西门子/欧姆龙等 PLC 软件中生成梯形图程序
+- 为不同品牌的 PLC 编程工具统一接入一套 MCP 工具接口
+- 教学场景下离线编写并编译演示用梯形图示例
 
 ## 场景标签
 
@@ -39,6 +39,7 @@
 
 > L5: One MCP server that lets an AI agent write ladder logic in many PLC engineering tools: Mitsubishi GX Works2, Siemens
 > L7: multi-plc-agent starts one MCP server per tool, gives every tool a vendor prefix (`mitsubishi_`, `siemens_`, `omron_
+> L15: A box is checked only after the tool was run on real software: program written, compile/build with 0 errors, and re
 
 ## 星数曲线
 
@@ -54,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-19 · 置信度 high · 依据 README sha `8d1f03b06959` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-28 · 置信度 mid · 依据 README sha `47cddaa5943e` · [字段定义](../../DATASET.md)*

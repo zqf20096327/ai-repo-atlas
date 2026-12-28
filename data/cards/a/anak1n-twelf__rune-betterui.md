@@ -2,9 +2,9 @@
 
 ⭐ 54 · JavaScript · MIT · 推送 2026-12-27 · [GitHub](https://github.com/anak1n-twelf/rune-betterui) · 个人维护
 
-**OpenCode Rune 插件：把模型回复渲染为可交互的原生卡片**
+**OpenCode Rune 插件：以原生卡片呈现图表/表单等可交互回答**
 
-面向 OpenCode Rune 的 UI 插件：模型在隐藏注释中写一段小程序，插件按封闭目录校验后，用 Rune 原生组件在回复下方绘制卡片（图表、表格、时间线、表单、选择项等），用户的点击或输入作为下一条消息回传给模型。目录含约 75 个去重组件、100+ 名称；目录之外的输出被丢弃，模型代码不接触宿主。提供 chalk 画板、动画 emoji 反应与 GIPHY meme（均默认关闭），通过 opencode plugin add 或 zip 手动安装，需插件契约 1.22。
+面向 OpenCode Rune 的插件：模型在隐藏注释中写一个小程序，插件对照封闭组件目录校验后，在模型回复下方绘制原生卡片（图表、表格、时间线、表单、选项等），用户的点击或输入作为下一条消息回传给模型。目录含约 75 个组件、100+ 名称，均使用 Rune 原生组件并支持深浅色与 17 种样式。可选功能：粉笔画板、动画 emoji 反应、GIPHY meme，默认关闭。安装需 OpenCode Rune 且插件契约 1.22。
 
 ## 筛选速览
 
@@ -20,25 +20,26 @@
 
 ## 能力要点
 
-- 模型输出在封闭目录内校验后以 Rune 原生卡片渲染，无 HTML/JS/宿主访问
-- 选择、表单（含校验）、向导、滑块等交互结果回传给模型，聊天内卡片间状态共享
-- 100+ 名称、约 75 个去重组件，含 17 种样式与深浅色适配
-- 附画板（本地渲染、不联网）、反应动画与 meme 功能，默认关闭
+- 封闭目录渲染：目录外内容一律丢弃，模型不产出可执行代码
+- 交互回传：选择、表单、向导等用户输入作为消息回复模型
+- 约 75 个组件/100+ 名称，含图表、DataTable、表单校验、多卡状态共享
+- 两个 SKILL.md 教模型语法；粉笔画板本地绘制、不联网
 
 ## 适用场景
 
-- 让模型回答以表格/图表形式呈现数据比较
-- 在对话中通过表单和选项卡收集用户决策并回传
-- 为 OpenCode 会话添加流程向导与交互式问卷
+- 让模型回答以表格/图表等结构化卡片展示
+- 通过表单或选项卡让用户选择策略并回传模型
+- 在 OpenCode 中询问可视化内容并获得原生渲染
 
 ## 场景标签
 
-`聊天机器人` · 领域:对话与助手
+`编码 Agent` `代码生成` · 领域:编码与开发
 
 ## 证据(README 行号)
 
-> L14: The model writes a small program in a hidden ` ` comment. BetterUI checks it against a closed catalog
-> L78: opencode plugin add github:anak1n-twelf/rune-betterui#main
+> L3: **Interactive answers for OpenCode Rune: charts, tables, timelines, forms and choices that reply, drawn as native ca
+> L16: The model writes a small program in a hidden ` ` comment. BetterUI checks it against a closed catalog
+> L122: opencode plugin add github:anak1n-twelf/rune-betterui#main
 
 ## 星数曲线
 
@@ -54,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-27 · 置信度 high · 依据 README sha `758561564032` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-28 · 置信度 high · 依据 README sha `c7026cfe7bad` · [字段定义](../../DATASET.md)*

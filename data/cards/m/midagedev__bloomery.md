@@ -2,9 +2,9 @@
 
 ⭐ 89 · Rust · MIT · 推送 2026-12-27 · [GitHub](https://github.com/midagedev/bloomery) · 个人维护
 
-**在单工作站/Mac 上混合 GPU+CPU 运行 MoE 大模型的推理服务**
+**本地运行 MoE 大模型的 Rust 推理服务器，兼容 llama-server**
 
-用 Rust（含 CUDA 与 Metal 内核）编写的 MoE 模型推理引擎，以 llama-server 替身形式提供 OpenAI 与 Anthropic 兼容 API。核心机制：专家张量自动分布于 GPU、内存与 NVMe，活跃专家动态驻留 GPU，从而在显存之外运行更大的模型；支持 GGUF/NVFP4/MXFP4/MLX 4-bit 文件原位加载、跨轮 prompt cache、压缩 K/V cache 与多槽并发。限制：尚不支持 AMD GPU，Ling 模型暂不支持图像与 Spark 节点。
+用 Rust 编写（含 CUDA/Metal 内核）的混合 GPU+CPU 推理服务器，作为 llama-server 的直接替代，对外提供 OpenAI 与 Anthropic API。将专家分布到 GPU、系统内存与 NVMe，使可运行模型的规模超过显存；支持 GGUF、NVFP4、MXFP4、MLX 4-bit 等格式直接加载，内置提示缓存与压缩 K/V 缓存，支持多槽并发与多模态模型。面向想在工作站或 Mac 上跑前沿 MoE 模型并接入编码 agent 的用户。
 
 ## 筛选速览
 
@@ -13,23 +13,23 @@
 | AI 角色 | `ai-ecosystem` | LLM/agent 周边工具 |
 | 许可风险 | `permissive` | MIT |
 | 部署形态 | `desktop` | 安装包/桌面程序 |
-| 模型依赖 | locked-api |  |
+| 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |
 | 安装摩擦 | `low` | 无编译、无系统依赖或容器化 |
 | 成熟度 | — | 结构信号不足 |
 
 ## 能力要点
 
-- 专家自动分布于 GPU/RAM/NVMe，活跃专家动态上卡
-- GGUF、NVFP4/MXFP4、MLX 4-bit 文件免转换原位加载
-- 提供 OpenAI 与 Anthropic Messages 兼容 API，跨轮 prompt cache 与压缩 K/V cache
-- install.sh 安装无需 CUDA toolkit 与 Rust 工具链，自动适配机器
+- 专家自动分布到 GPU/RAM/NVMe，可运行超出显存的模型
+- 提供 OpenAI 与 Anthropic API，可直接对接 Claude Code 等编码 agent
+- 支持 GGUF、NVFP4、MXFP4、MLX 4-bit 文件夹原地加载，无需转换
+- 压缩 K/V 缓存（-ctk/-ctv）与多槽并发 serving
 
 ## 适用场景
 
-- 在工作站或 Mac 上运行超过显存容量的 MoE 模型
-- 为 Claude Code 等编码 agent 提供本地 API 后端
-- 单卡同时服务多个并发会话
+- 在单台工作站上运行超出显存容量的 MoE 大模型
+- 为 Claude Code 或其他编码 agent 提供本地 API 后端
+- 在 Apple Silicon Mac 上以 Metal 运行量化模型
 
 ## 场景标签
 
@@ -55,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-27 · 置信度 high · 依据 README sha `4925d4924e5e` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-28 · 置信度 high · 依据 README sha `3388c1920c2d` · [字段定义](../../DATASET.md)*

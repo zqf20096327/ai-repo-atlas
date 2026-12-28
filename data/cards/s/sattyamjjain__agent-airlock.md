@@ -2,9 +2,9 @@
 
 ⭐ 27 · Python · Apache-2.0 · 推送 2026-12-27 · [GitHub](https://github.com/sattyamjjain/agent-airlock) · [官网](https://airlock.sattyamjjain.in) · 个人维护
 
-**AI agent 工具调用的入进程校验与安全层，供开发者使用**
+**为 AI agent 工具调用做前置校验的安全层**
 
-以 Python 装饰器形式在工具执行前检查 AI agent 的每次工具调用：Pydantic V2 严格模式参数校验、剥离签名外的幽灵参数、返回带 fix_hints 的结构化错误供模型重试。默认开启校验、输出脱敏、审计日志与启动钩子检查，RBAC、限流、路径与网络出口校验、MCP CVE 防护等可选。Python 3.11+，Apache 2.0 许可，PyPI 分发，含 23 个适配器模块支持 19 个 agent 框架。
+以 Python 装饰器形式提供的进程内工具调用契约层：在工具执行前运行固定检查序列——Pydantic V2 严格模式参数校验、剔除签名外的幽灵参数、基于 fix_hints 的自愈重试、RBAC/速率/成本预算授权、文件路径与网络出口校验、PII 与密钥脱敏及审计日志；被拦截调用返回结构化拒绝而非异常，供模型据此重试。提供 23 个适配模块覆盖 19 个框架，也可置于 Claude Code、Codex 等编码 agent 与 MCP 服务器前。面向构建 AI agent 应用的 Python 开发者。
 
 ## 筛选速览
 
@@ -20,25 +20,26 @@
 
 ## 能力要点
 
-- Pydantic V2 严格模式参数校验与幽灵参数剥离
-- 被拦截调用返回带 fix_hints 的结构化错误，模型可据此重试
-- 提供文件路径校验、网络出口控制、E2B/Docker/Modal 沙箱执行
-- 内置针对 stdio 注入、DNS rebinding、SSRF 等 MCP CVE 的防护
+- 一个装饰器实现严格参数校验、幽灵参数剥离与自愈重试提示
+- 覆盖路径、URL、shell 与安装器参数的调用前检查及按 CVE 的 MCP 防护
+- 23 个适配模块支持 LangChain、LangGraph、OpenAI Agents SDK、Anthropic 等框架
+- 提供人工审批升级、一次性效果守卫与 JSON-Lines 审计日志
 
 ## 适用场景
 
-- 给 Python agent 工具函数加调用前校验与审计
-- 保护 MCP server 免受参数注入类 CVE
-- 对不可逆操作加入人工审批与单次执行守卫
+- 防止 LLM 传错类型或编造参数导致工具行为异常
+- 为 MCP 服务器加固 shell 注入与 SSRF 等 CVE 攻击面
+- 对不可逆操作接入审批后再放行
+- 在 agent 框架中统一接入工具调用安全策略
 
 ## 场景标签
 
-`网络安全` · 领域:学习与行业
+`Agent 框架` `网络安全` · 领域:Agent 开发
 
 ## 证据(README 行号)
 
-> L5: **Strict argument validation, ghost-argument stripping, and self-healing retries — one decorator, any agent or MCP s
-> L39: pip install "agent-airlock>=0.10.3"
+> L3: ### An in-process contract layer for AI agent tool calls
+> L63: The decorator runs a fixed sequence of gates before your function and sanitises after it.
 > L199: **Adapter-shipped (23)** modules for 19 frameworks: LangChain (`integrations/langchain.py`),
 
 ## 星数曲线
@@ -55,4 +56,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-27 · 置信度 mid · 依据 README sha `94d6f670f596` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-28 · 置信度 mid · 依据 README sha `6e93b5270285` · [字段定义](../../DATASET.md)*

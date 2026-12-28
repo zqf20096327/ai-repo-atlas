@@ -2,9 +2,9 @@
 
 ⭐ 19 · Go · MIT · 推送 2026-12-27 · [GitHub](https://github.com/aveloxis/aveloxis) · [官网](https://aveloxis.readthedocs.io/en/latest/) · 组织维护
 
-**面向开源维护者的社区健康与贡献者指标分析平台**
+**面向开源维护者的大规模社区健康指标采集与分析平台**
 
-以 Go 实现的开源社区健康分析工具，定位为 Augur 的后继者：对 GitHub 与 GitLab 仓库采集 CHAOSS 指标、贡献者分析、SBOM 与漏洞扫描，提供 Web GUI、REST API 与采集调度器。运行需要 Go 1.26+、PostgreSQL 14+、git 及平台 API token；OAuth 登录为 Web 视图的前置条件，无登录则无可用功能。支持源码构建、Docker/Podman Compose 部署，可复用现有 Augur 数据库并自动建 187 张表。
+Go 编写的开源项目健康分析平台，自称 Augur 的 Go 后继者，由 CHAOSS 联合创始人开发。功能覆盖 CHAOSS 指标、贡献者分析、SBOM 生成与漏洞扫描，数据源为 GitHub 与 GitLab API。架构含 PostgreSQL 数据库（187 张表）、采集调度器、Web GUI（OAuth 登录）与 REST API，支持直接复用已有 Augur 数据库与密钥。需 Go 1.26+、PostgreSQL 14+ 与 API token；提供 Docker Compose/Podman 部署。
 
 ## 筛选速览
 
@@ -20,27 +20,25 @@
 
 ## 能力要点
 
-- 采集 CHAOSS 指标、贡献者分析、SBOM 与漏洞扫描（GitHub/GitLab）
-- 提供 Web GUI、采集监控面板与 REST API 三个界面
-- 兼容现有 Augur 数据库，迁移创建 187 张表且可重复执行
-- 支持 Docker Compose / Podman Compose 五容器部署
+- CHAOSS 指标采集与贡献者分析，支持 GitHub/GitLab
+- SBOM 与漏洞/许可证扫描（集成 ScanCode）
+- 兼容已有 Augur 数据库与 worker 密钥，四命令即可开始采集
+- Docker Compose/Podman 一键起 5 容器：postgres/migrate/serve/web/api
 
 ## 适用场景
 
-- 为组织内多个开源仓库批量采集社区健康指标
-- 接入现有 Augur 数据库快速迁移继续采集
-- 生成依赖 SBOM 并做供应链漏洞扫描
-- 通过 Web GUI 建组、添加仓库并可视化对比
+- 批量采集多个开源仓库的贡献与健康指标
+- 为既有 Augur 部署做数据迁移与并行采集
+- 生成仓库 SBOM 并扫描许可证与漏洞
 
 ## 场景标签
 
-`网络安全` · 领域:学习与行业
+ · 领域:开发者工具/开源健康分析
 
 ## 证据(README 行号)
 
 > L3: **Open source community health analytics at fleet scale — the Go successor to Augur, built by CHAOSS co-founders**, 
-> L19: Copyright © 2026 University of Missouri, Sean Goggins, and Derek Howard. This software is possible through the supp
-> L21: ## Requirements
+> L15: Read about the way Claude Code was used to create Aveloxis
 
 ## 星数曲线
 
@@ -56,4 +54,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-21 · 置信度 mid · 依据 README sha `530f4091d4f8` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-28 · 置信度 low · 依据 README sha `10d0e84552be` · [字段定义](../../DATASET.md)*

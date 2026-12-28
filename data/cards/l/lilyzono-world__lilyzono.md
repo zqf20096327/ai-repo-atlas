@@ -2,9 +2,9 @@
 
 ⭐ 32 · Rust · Apache-2.0 · 推送 2026-12-27 · [GitHub](https://github.com/lilyzono-world/lilyzono) · 个人维护
 
-**翻译漫画/韩漫/国漫的 Windows 应用：语音或文字下指令即可**
+**开源 Windows 漫画翻译应用：语音或文字指令驱动的翻译工作台**
 
-开源 Windows 桌面应用，包含三个部分：LilyDive 通过语音或文字指令驱动应用执行翻译流程；Studio 提供漫画翻译完整管线（打开图像/CBZ/PDF/PSD、检测与 OCR、抹除文字并重绘背景、翻译、排版、导出 PNG/PSD/PDF/CBZ）；Companion 在原窗口上叠加显示翻译。文本检测、抹除与语音识别在本地运行，下载模型后可离线使用，无需 NVIDIA 显卡。翻译可选在线服务（Google、ChatGPT、各类 API key 服务）或本地模型（多为日文→越南语方向）。应用未代码签名，需 64 位 Windows 10/11。
+面向个人读者与译者的 Windows 桌面应用，包含三个模块：LilyDive 通过语音或文字指令操作翻译流程；Studio 提供漫画翻译流水线（打开 CBZ/PDF/PSD、检测气泡与文字并 OCR、抹除原文并重绘背景、翻译、排版、导出 PNG/PSD/PDF/CBZ）；Companion 在浏览器或阅读器窗口上叠加显示译文，无需导入页面。文本检测、OCR、抹除与内置翻译模型均在本地运行，模型下载后可离线使用，无需 NVIDIA 显卡；也支持 Google Translate、ChatGPT 登录或多家 API key 翻译。目标语言为越南语、英语等 8 种。
 
 ## 筛选速览
 
@@ -20,25 +20,26 @@
 
 ## 能力要点
 
-- 语音/文字指令驱动应用操作，简单指令本地解析无需 AI 模型
-- 本地运行检测、OCR、抹字与排版，下载模型后可离线，无需 NVIDIA 显卡
-- 支持 9 种本地翻译模型与多种在线翻译服务（Google/ChatGPT/API key 类）
-- 危险操作需手动点击 Allow 确认，语音说 allow 不被接受
+- 语音/文字指令驱动操作，简单指令本地解析不依赖 AI 模型，复杂指令交由 ChatGPT、Ollama、LM Studio 等模型执行
+- 本地流水线：气泡检测、OCR、文本抹除重绘、翻译、排版、批量处理与书架管理
+- 多翻译后端：Google Translate、ChatGPT 账号登录、OpenAI/Gemini/DeepSeek 等 API key，以及 5 个本地翻译模型
+- 内置语音识别（越南语/英语）本地运行，操作前有 Allow 确认机制
 
 ## 适用场景
 
-- 把日文/韩文/中文漫画翻译成越南语、英语等 8 种语言
-- 批量处理整章漫画的检测、抹字、翻译与排版
-- 在浏览器或漫画阅读器中滚动时实时翻译当前画面
-- 通过语音指令免手动操作翻译流程
+- 把日/韩/中漫画翻译成越南语或英语等 8 种语言并导出
+- 在浏览器或漫画阅读器里滚动阅读时实时显示译文
+- 批量翻译整本章节并保留排版可手工微调
+- 通过语音指令让应用代为执行翻译步骤
 
 ## 场景标签
 
-`OCR` `语音识别` `图像视频处理` · 领域:感知与多模态
+`OCR` `图像视频处理` · 领域:感知与多模态
 
 ## 证据(README 行号)
 
 > L5:  Say “translate page 2”, and LilyDive does it. A free, open-source Windows app that translates manga, manhwa and man
+> L20: - **Studio** removes the text, translates it and letters it again, for one page or a whole chapter.
 > L23: The app finds, removes and letters text on your computer and sends no picture anywhere for it. Once the models are 
 
 ## 星数曲线
@@ -55,4 +56,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-25 · 置信度 high · 依据 README sha `d9eb033fa199` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-28 · 置信度 high · 依据 README sha `bcbf99219893` · [字段定义](../../DATASET.md)*

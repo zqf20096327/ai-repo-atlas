@@ -1,1 +1,76 @@
-{"fn": "bee-san/Ciphey", "sha": "bbe34da908d9", "source": "readme", "identity": {"one_liner": "自动识别并解码密文、编码与哈希的解密工具", "review": "Ciphey 接收无法阅读的文本，自动识别其编码/加密方式并逐层剥离，输出明文或识别结果（IP、JWT、CTF flag、比特币地址等）。提供网页版、Discord bot、pip 安装的命令行工具与 MCP server 供 AI 调用；0.13 版含 133 个解码器，支持从任意步骤手动指定解码器继续，也可对话式给出提示（自带 AI key 或本地模型）。MIT 许可。", "highlights": ["133 个解码器（含 Base100、Brainfuck、Caesar 等）", "自动识别非编码内容：IP、JWT、CTF flag、比特币地址", "提供 MCP server，可被 AI 作为解码工具调用", "网页版与 Discord bot 无需安装"], "use_cases": ["CTF 比赛中快速解出不明编码文本", "识别一段未知字符串属于哪种编码或标识", "让本地 AI 通过 MCP 调用解码工具逐层剥离"]}, "filters": {"ai_role": "ai-native", "license_risk": "permissive", "deploy": "library", "model_dep": null, "hardware": null, "install_friction": "low", "maturity": null}, "eval": {"target_user": "开发者", "paper_url": null, "demo_url": null, "self_declared_early": {"flag": false, "lines": []}}, "links": {"scenario_tags": ["密码学", "CTF", "解码工具", "网络安全"], "domain": "网络安全/密码学工具", "alternative_to": [], "competitors_mentioned": [], "ecosystem_compat": []}, "intel": {"maintainer_type": "individual", "zh_origin": false, "zh_origin_signals": []}, "trust": {"confidence": "high", "evidence": ["L5:  Paste in text you can't read. Ciphey tells you what it says, or what it is.", "L49: Install the Ciphey MCP server for me:"], "ver": 1, "prompt_ver": "1.4", "generated_at": "2026-12-28", "softened": null, "model_harness": {"model": "glm-5.3-flash", "thinking": "off", "max_tokens": 24000, "seed": null}}}
+{
+ "fn": "bee-san/Ciphey",
+ "sha": "bbe34da908d9",
+ "source": "readme",
+ "identity": {
+  "one_liner": "自动识别并解码密文、编码与哈希的解密工具",
+  "review": "Ciphey 接收无法阅读的文本，自动识别其编码/加密方式并逐层剥离，输出明文或识别结果（IP、JWT、CTF flag、比特币地址等）。提供网页版、Discord bot、pip 安装的命令行工具与 MCP server 供 AI 调用；0.13 版含 133 个解码器，支持从任意步骤手动指定解码器继续，也可对话式给出提示（自带 AI key 或本地模型）。MIT 许可。",
+  "highlights": [
+   "133 个解码器（含 Base100、Brainfuck、Caesar 等）",
+   "自动识别非编码内容：IP、JWT、CTF flag、比特币地址",
+   "提供 MCP server，可被 AI 作为解码工具调用",
+   "网页版与 Discord bot 无需安装"
+  ],
+  "use_cases": [
+   "CTF 比赛中快速解出不明编码文本",
+   "识别一段未知字符串属于哪种编码或标识",
+   "让本地 AI 通过 MCP 调用解码工具逐层剥离"
+  ]
+ },
+ "filters": {
+  "ai_role": "ai-native",
+  "license_risk": "permissive",
+  "deploy": "library",
+  "model_dep": null,
+  "hardware": null,
+  "install_friction": "low",
+  "maturity": null
+ },
+ "eval": {
+  "target_user": "开发者",
+  "paper_url": null,
+  "demo_url": null,
+  "self_declared_early": {
+   "flag": false,
+   "lines": []
+  }
+ },
+ "links": {
+  "scenario_tags": [
+   "密码学",
+   "CTF",
+   "解码工具",
+   "网络安全"
+  ],
+  "domain": "学习与行业",
+  "alternative_to": [],
+  "competitors_mentioned": [],
+  "ecosystem_compat": [],
+  "scenario_tags_v2": [
+   "cybersecurity"
+  ]
+ },
+ "intel": {
+  "maintainer_type": "individual",
+  "zh_origin": false,
+  "zh_origin_signals": []
+ },
+ "trust": {
+  "confidence": "high",
+  "evidence": [
+   "L5:  Paste in text you can't read. Ciphey tells you what it says, or what it is.",
+   "L49: Install the Ciphey MCP server for me:"
+  ],
+  "ver": 1,
+  "prompt_ver": "1.4",
+  "generated_at": "2026-12-28",
+  "softened": null,
+  "model_harness": {
+   "model": "glm-5.3-flash",
+   "thinking": "off",
+   "max_tokens": 24000,
+   "seed": null
+  },
+  "vocab_ver": "1.0"
+ }
+}

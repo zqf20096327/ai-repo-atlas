@@ -2,9 +2,9 @@
 
 ⭐ 56 · TypeScript · GPL-3.0 · 推送 2026-12-27 · [GitHub](https://github.com/Alex-2t/home-twin) · [官网](https://twin.sync.md) · 个人维护
 
-**为 Home Assistant 生成可交互的实时 3D 户型图，设备状态映射其中**
+**为 Home Assistant 用户生成可交互的实时 3D 户型仪表盘**
 
-面向 Home Assistant 用户的 3D 户型图集成：在户型照片上描摹房间，或上传照片由其服务器端 AI 识别生成墙体、门窗与家具，灯光、门、窗帘、温控和传感器按实际位置呈现在 3D 场景中并可点选控制。图纸存于 Home Assistant 的 .storage 并随备份保留，仪表盘与卡片不与开发者服务器通信，仅编辑器面板和 AI 构建时上传数据。提供 HACS 与手动两种安装方式，目前为 Beta。
+Home Assistant 的开源集成与仪表盘：在内置编辑器中绘制户型、摆放家具并关联房间到 Home Assistant areas，灯光、门、窗帘、空调与传感器状态实时呈现在 3D 视图中，支持第一人称行走、夜间预览、庭院与太阳能板等元素。计划存储在 Home Assistant 的 .storage 与备份中，仪表盘本地运行。可选的 AI 工具（读户型图、照片建模、视频布置）需登录并将上传文件发送至 Home Twin 服务处理，含免费额度与一次性付费包。通过 HACS 或 Marketplace 安装。
 
 ## 筛选速览
 
@@ -20,26 +20,27 @@
 
 ## 能力要点
 
-- 支持拍照描摹或 AI 识别户型照片自动生成 3D 图纸（每账户免费一次）
-- 带传感器的灯、门、窗帘在 3D 中随实际设备状态开合变化
-- 点选房间进入并控制其灯光、窗帘与温控，支持多层、楼梯、庭院与屋顶
-- 运行要求仅 Home Assistant 2024.7+ 和支持 WebGL 的浏览器，无需 Blender 或 YAML
+- 内置编辑器支持手绘、照片描摹与 AI 读取户型图三种建图方式
+- 灯光、门窗、窗帘、温湿度与 CO₂ 等设备状态实时映射到 3D 场景
+- 提供第一人称视角行走、多楼层对比与自定义视图
+- 仪表盘与卡片本地运行，不与服务端通信
 
 ## 适用场景
 
-- 把家里的灯光、门窗、温控状态在 3D 户型图中可视化查看
-- 在 3D 场景里直接点选灯具和房间进行控制
-- 在墙挂平板上展示家庭数字孪生面板
+- 在平板或侧边栏上以 3D 户型查看并控制家中灯光与门窗
+- 用 AI 读取户型图照片自动生成墙体、房间与门窗
+- 在庭院平面图中布置户外灯光并做夜间预览
+- 链接太阳能板传感器，在屋顶模型上查看发电量
 
 ## 场景标签
 
- · 领域:智能家居/家庭自动化可视化
+ · 领域:智能家居/可视化
 
 ## 证据(README 行号)
 
-> L3:  A live 3D floor plan of your home, right inside Home Assistant.
-> L46: - Trace rooms, walls, doors and windows over a photo of your floor plan, or let AI read the photo for free.
-> L77: Upload a photo of your floor plan, and the walls, rooms, doors and windows are drawn for you, **free** once per acc
+> L22: Home Twin is an open-source editor and dashboard for Home Assistant. Draw your floor plan, furnish it and link the 
+> L105: You can draw and furnish your whole home by hand. The optional AI tools require a sign-in and send the files you u
+> L83: Home Twin requires **Home Assistant 2024.7 or newer**. Use an administrator account for setup.
 
 ## 星数曲线
 
@@ -55,4 +56,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-27 · 置信度 high · 依据 README sha `0d0a23d56634` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-28 · 置信度 high · 依据 README sha `f60533cf4a56` · [字段定义](../../DATASET.md)*

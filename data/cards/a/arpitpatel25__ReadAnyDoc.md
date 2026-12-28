@@ -2,9 +2,9 @@
 
 ⭐ 28 · Python · Apache-2.0 · 推送 2026-12-27 · [GitHub](https://github.com/arpitpatel25/ReadAnyDoc) · [官网](https://readanydoc.com) · 个人维护
 
-**面向 LLM 的开源文档解析与智能文档处理库**
+**开源文档解析库：将 PDF/扫描件转为带引证的 Markdown 与结构化数据**
 
-以视觉模型逐页读取 PDF、扫描件、照片和 Office 文件，输出带词级引用的 Markdown、表格、类型化数据块与按 schema 提取的字段。默认使用 Claude Haiku（自有 API key），也可配置 OpenAI 模型或通过 Ollama、vLLM、OpenAI 兼容端点使用本地视觉模型。以 Python 库、CLI 和 MCP 服务器形式提供，并兼容 Reducto 的 HTTP API。基准表标注条形码与图表暂不支持，速度慢于部分对比对象。
+ReadAnyDoc 用视觉模型逐页读取 PDF、扫描件、照片或 Office 文件，返回类型化块、表格、Markdown 或按用户 schema 提取的字段，多数取值附带页面位置引证（bounding box）。默认调用用户自己的 Claude API key（默认 Claude Haiku 5.5），也可用 OpenAI 或经 Ollama/vLLM 接入的本地视觉模型。以 Python 库、CLI、Reducto 兼容 HTTP 服务器和 MCP 服务器形式提供；引擎模式在本地 CPU 运行布局模型与 OCR（Tesseract 可选）。README 不支持条码与图表读取，速度为每页 20-50 秒。
 
 ## 筛选速览
 
@@ -20,20 +20,21 @@
 
 ## 能力要点
 
-- 解析与提取结果带词级引用与页面位置（bounding box）
-- 兼容 Reducto HTTP API，现有集成改 URL 即可接入
-- 支持 Claude、OpenAI 及 Ollama/vLLM 本地视觉模型
-- 提供 Python 库、CLI、MCP 服务器多种形态
+- 解析结果带页面级引证与词级 citation，标注每个取值的出处
+- 支持 Reducto 兼容 API 服务器，改动一个 URL 即可接入现有集成
+- 可按 pydantic 类或 JSON Schema 提取类型化字段，支持 review/alternatives 选项
+- 可作 MCP 服务器接入 Claude Code 与 Claude Desktop
 
 ## 适用场景
 
-- 把发票、银行流水、保险理赔单提取为带出处的 JSON/CSV
-- 将扫描件与 PDF 转为带页码引用的 Markdown 供 RAG 使用
-- 自建 Reducto 兼容解析服务器替换现有集成
+- 把发票、银行对账单、保险理赔单提取为带引证的 JSON/CSV
+- 为 RAG 流程将 PDF 转为带页码的文本块
+- 用自有 API key 在本地机器上运行文档解析服务
+- 替换现有 Reducto 集成的解析后端
 
 ## 场景标签
 
-`文档解析` · 领域:知识与检索
+`文档解析` `RAG` `OCR` · 领域:知识与检索
 
 ## 证据(README 行号)
 
@@ -55,4 +56,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-27 · 置信度 high · 依据 README sha `95afd6e44236` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-28 · 置信度 high · 依据 README sha `c3328a943af9` · [字段定义](../../DATASET.md)*

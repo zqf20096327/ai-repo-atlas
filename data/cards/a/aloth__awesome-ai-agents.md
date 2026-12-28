@@ -2,9 +2,9 @@
 
 ⭐ 130 · Python · CC0-1.0 · 推送 2026-12-27 · [GitHub](https://github.com/aloth/awesome-ai-agents) · [官网](https://aloth.github.io/awesome-ai-agents/) · 个人维护
 
-**AI agent 框架、工具、平台与论文的资源清单**
+**AI agent 框架、工具、论文与资源的策展清单**
 
-自述为 AI agent 生态的策展清单（awesome-list），收录多智能体编排框架、单 agent 框架、编码 agent 及相关论文与资源，按类别以条目列表组织，每条附一句事实性描述。配套可搜索目录站点（aloth.github.io/awesome-ai-agents），社区可通过 issue 建议或 PR 提交新项目。License 为 CC0-1.0，带有 DOI。README 中不包含安装教程或运行说明，定位为生态索引而非可运行产品。
+收录 AI agent 生态的开源仓库与资源：按多智能体编排框架、单智能体框架、代码智能体、平台、基准与论文等类别组织条目，每条附一句话描述与许可证信息。面向希望寻找 agent 开发框架、编码 agent 或行业资源的开发者与研究者。提供可搜索的网页目录，接受社区通过 PR 或建议提交新条目。本身不包含可运行代码，属于资源索引型项目。
 
 ## 筛选速览
 
@@ -13,32 +13,33 @@
 | AI 角色 | `ai-knowledge` | 知识聚合/清单类 |
 | 许可风险 | `viral` | CC0-1.0 |
 | 部署形态 | `library` | 以包/库形式分发 |
-| 模型依赖 | local-ok | 支持本地模型 |
+| 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |
 | 安装摩擦 | `high` | 编译与系统依赖俱全 |
 | 成熟度 | — | 结构信号不足 |
 
 ## 能力要点
 
-- 按多智能体编排/单 agent/编码 agent 等类别组织的条目列表
-- 配套可搜索的目录网站
-- 接受 PR 与建议的社区贡献机制
-- CC0-1.0 许可并带 DOI
+- 按多智能体编排/单智能体/代码智能体等类别组织条目
+- 配套可搜索网页目录 aloth.github.io/awesome-ai-agents
+- 每条注明许可证与来源方（如 Anthropic、AWS、Microsoft）
+- 接受社区 PR 与建议方式贡献新条目
 
 ## 适用场景
 
-- 为项目选型时查找 agent 框架候选
-- 了解 agent 生态中各厂商的官方框架
-- 寻找开源编码 agent 与 CLI 工具
+- 选型时快速浏览 agent 开发框架并比较来源
+- 查找可自托管或本地运行的编码 agent 工具
+- 为多智能体编排方案收集候选项目
+- 了解 agent 生态中新近收录的项目
 
 ## 场景标签
 
-`精选清单` · 领域:学习与行业
+`精选清单` `Agent 框架` `多智能体` `编码 Agent` · 领域:Agent 开发
 
 ## 证据(README 行号)
 
-> L1: # Awesome AI Agents Awesome
 > L6: > A curated list of AI agent frameworks, tools, platforms, research papers, and resources.
+> L8: AI Agents are autonomous systems that use LLMs to reason, plan, and take actions. This list tracks the rapidly evolv
 > L10: **Searchable directory:** aloth.github.io/awesome-ai-agents · **Contributing:** Want to add a project? Open a sugge
 
 ## 星数曲线
@@ -55,4 +56,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-27 · 置信度 mid · 依据 README sha `37fe2fed7b32` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-28 · 置信度 mid · 依据 README sha `1432f63e01fb` · [字段定义](../../DATASET.md)*

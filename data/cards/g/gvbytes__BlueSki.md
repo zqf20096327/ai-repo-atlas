@@ -2,9 +2,9 @@
 
 ⭐ 46 · Swift · MIT · 推送 2026-12-27 · [GitHub](https://github.com/gvbytes/BlueSki) · [官网](https://blueski.gvbytes.com) · 个人维护
 
-**macOS/Windows 原生语音桌面助手，经 LLM 驱动电脑操作**
+**macOS/Windows 原生语音桌面助手：说话即可操控电脑**
 
-原生实现的桌面语音/文本助手：按住 Option+Space 说出指令，应用可在本地直接执行开应用、滚动、窗口平铺等简单命令，复杂任务则调用所配置的模型（订阅式 CLI、API key 或本地模型）结合 ScreenCaptureKit 屏幕帧队列逐行流式执行动作。提供 Drive/Background/Guide/Dry-run 四种执行模式、敏感信息遮蔽与两级安全检查、15 工具 Rust MCP 服务器，可在 macOS（AppKit/SwiftUI）与 Windows（Rust）运行。macOS 约 9 MB，无 Electron、无需 Python。
+以 Swift 和 Rust 编写的原生桌面助手，常驻屏幕顶部小圆点，按住快捷键语音或输入指令来控制电脑：本地命令直接执行（打开应用、滚动、窗口排列、音量等），复杂任务结合 ScreenCaptureKit 屏幕帧、密钥/提示注入遮蔽与两级安全检查。接入订阅 CLI（Codex/Antigravity/Claude Code）、API 密钥（Gemini/OpenAI/OpenRouter）与本地模型（Ollama/LM Studio/vLLM/Apple Intelligence）作为'大脑'。内置 15 工具 Rust MCP 服务器、本地语音识别、四种执行模式。作者声明仅部分 provider 经过实测，部分未经测试。
 
 ## 筛选速览
 
@@ -20,27 +20,27 @@
 
 ## 能力要点
 
-- 按住 Option+Space 语音输入，本地命令不经过模型直接执行
-- 四种执行模式：Drive/Background/Guide/Dry-run，含 Esc 双击急停
-- 内置 15 工具 Rust MCP 服务器，供其他 MCP 客户端复用权限与安全检查
-- 屏幕截图发送前遮蔽检测到的密钥与提示注入
+- 原生构建（AppKit/SwiftUI + Rust），无 Electron、运行无需 Python
+- 订阅 CLI（Codex/Antigravity/Claude Code）与本地模型（Ollama/LM Studio/vLLM/Apple Intelligence）多种接入方式
+- 四种执行模式：Drive/Background/Guide/Dry-run，含 Esc 双击紧急停止
+- 15 工具 Rust MCP 服务器，本地语音（Apple Speech 或 Whisper）与本地视觉跟踪
 
 ## 适用场景
 
-- 用语音或文字让电脑代为点击、输入、开应用和窗口操作
-- 无需 API key，通过已登录的订阅式 CLI 驱动任务
-- 使用本地模型在离线场景下完成桌面控制
-- 让窗口元素高亮标注并解答屏幕上的问题而不实际点击
+- 通过语音指令打开应用、排列窗口、控制音量播放
+- 让 AI 代为移动光标、点击、输入来完成复杂操作
+- 在本地模型下离线使用电脑助手，数据不出本机
+- 通过 MCP 服务器让其他客户端检查窗口并执行操作
 
 ## 场景标签
 
-`GUI 自动化` `AI 助手` · 领域:效率与自动化
+`GUI 自动化` · 领域:效率与自动化
 
 ## 证据(README 行号)
 
 > L5:  Talk or type, and your computer does the work. A small native assistant for macOS (~9 MB, Swift and Rust) and Windo
-> L23: It sits under your notch (or top center) as a small orb. Hold **Option + Space**, say what you want, and let go. Si
-> L67: - **Subscription CLIs (no API key):** Codex (`codex app-server`), Antigravity (`agy acp`), Claude Code (`claude`)
+> L20: Blueski is a native macOS app built on AppKit/SwiftUI, ScreenCaptureKit, Apple Vision, Accessibility APIs, and a 15
+> L24: It sits under your notch (or top center) as a small orb. Hold **Option + Space**, say what you want, and let go. Si
 
 ## 星数曲线
 
@@ -56,4 +56,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-26 · 置信度 high · 依据 README sha `d48983b2963a` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-28 · 置信度 high · 依据 README sha `7d1f80c76ad9` · [字段定义](../../DATASET.md)*

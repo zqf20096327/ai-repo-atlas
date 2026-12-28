@@ -2,9 +2,9 @@
 
 ⭐ 38 · JavaScript · 推送 2026-12-27 · [GitHub](https://github.com/yaowen51888-rich/lumencode) · 个人维护 · 中文 README
 
-**统计 15 款 AI 编码工具用量与行级 AI 代码归因的分析工具**
+**开发者用量分析 CLI：量化 AI 编码工具写了多少代码、花了多少钱**
 
-读取 Claude Code、Codex、Copilot CLI 等 15 款 AI 编码工具的本地会话日志，汇总 Token 消耗、费用、模型分布与项目分布；通过工具 hook 记录编辑步骤，把 AI 贡献从提交级细化到行级，每个提交可下钻查看逐行归因证据。内置 600+ 模型定价库（含 GLM/Kimi/Qwen/DeepSeek）加 Portkey API 兜底估算成本，可生成详报/简报/智能报告三种周报，输出 Markdown/飞书/钉钉格式。形态为 npm CLI + Web UI + MCP Server，需 Node.js >= 20 并编译原生 SQLite 依赖，零配置自动检测日志目录。
+读取本机 20 款 AI 编码工具（Claude Code、Codex、Copilot 等）的本地会话日志，统计 Token、费用与 AI 代码贡献度，支持行级归因（通过工具 hook 记录编辑步骤）、600+ 模型定价成本估算、Web 界面下钻与 Markdown/飞书/钉钉三格式周报，另提供 MCP Server 暴露 7 个分析工具供 Claude Code/Cursor 等客户端调用。需 Node.js ≥20，且本机至少装有一款被支持的工具并产生过日志。
 
 ## 筛选速览
 
@@ -20,28 +20,26 @@
 
 ## 能力要点
 
-- 15 款 AI 编码工具日志统一读取与汇总统计
-- 行级 AI 归因：hook 步骤追踪 + step 证据，可下钻查看逐行来源
-- 600+ 模型定价库（本地 590 条 + Portkey API 兜底）成本估算
-- CLI + Web UI + MCP Server（7 个工具）三种使用形态
-- 一键生成 Markdown/飞书/钉钉格式的详报/简报/智能报告
+- 统一读取 20 款 AI 编码工具的本地日志并跨工具对比
+- 行级 AI 归因：hook 步骤追踪，标记每行代码来源工具/会话
+- 600+ 模型内置定价 + Portkey API 兜底的成本估算
+- 内置 MCP Server，暴露 7 个分析工具
 
 ## 适用场景
 
-- 统计我每周用了多少 AI 编码额度、花了多少钱
-- 向负责人汇报 AI 辅助编码的产出与 ROI
-- 多工具并用时对比各 AI 编码工具的使用情况
-- 量化某个仓库中 AI 写的代码占比
+- 生成含 AI 贡献行数与成本数据的周报
+- 统计团队/个人使用各 AI 编码工具的 Token 花费
+- 下钻查看某个提交中哪些行由 AI 编写及证据
 
 ## 场景标签
 
-`LLM 可观测性` · 领域:评测与运维
+`数据分析` · 领域:效率与自动化
 
 ## 证据(README 行号)
 
-> L54: 15 款 AI 编码工具，全部 ✅ 完整支持（会话级 / Token 级 / 模型级统计）。
-> L95: |🎯 **行级 AI 归因**|不止"AI 帮了这个提交"，而是"这行代码是 AI 写的"——hook 步骤追踪 + step 证据，精确到每一行|
-> L185: |`mcp`|启动 MCP Server，供 Claude Code / Cursor 等调用（详见 MCP Server）|
+> L9:  AI 编码助手使用分析 —— 一行命令，看清 AI 到底帮你写了多少代码
+> L54: 20 款 AI 编码工具，全部 ✅ 完整支持（会话级 / Token 级 / 模型级统计）。
+> L190: |`mcp`|启动 MCP Server，供 Claude Code / Cursor 等调用（详见 MCP Server）|
 
 ## 星数曲线
 
@@ -57,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-10-25 · 置信度 high · 依据 README sha `f2c302162154` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-28 · 置信度 high · 依据 README sha `913291312aee` · [字段定义](../../DATASET.md)*

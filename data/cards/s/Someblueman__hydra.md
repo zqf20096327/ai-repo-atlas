@@ -2,9 +2,9 @@
 
 ⭐ 30 · C · MIT · 推送 2026-12-27 · [GitHub](https://github.com/Someblueman/hydra) · 个人维护
 
-**为开发者并行管理多个 AI 编码会话的 tmux/git worktree CLI**
+**为并行 AI 编码会话提供 tmux+git worktree 管理的 CLI 工具**
 
-基于 tmux ≥3.0 与 git worktree 的 POSIX 命令行工具，为每个任务创建独立分支、工作目录与终端会话（称为 head），并通过原生 C TUI（Work/Inbox/Hosts/Stats 四屏）监控本地与远程 SSH 主机上的编码 agent 会话。支持Antigravity、Cursor Agent、OpenCode、Claude Code、Codex、Pi 等无头 agent 配置文件，提供计划提议-审批-验证落地的 workflow 机制；无守护进程、数据库或云账户，规划功能本身不调用模型。
+Hydra 是一个 POSIX 兼容的命令行工具，封装 tmux（≥3.0）与 git worktree，将每个任务隔离为独立的 head（分支+工作目录+tmux 会话），并提供原生 C TUI（Work/Inbox/Hosts/Stats 四屏）监控各编码 agent 的会话与对话。支持通过 agent profile 启动本地与 SSH 远程主机上的 head，提供 plan 提案-审批-执行-合并的工作流与验证门。运行于 macOS/Linux，无需 daemon、数据库或云账户；交互式 head 需 tmux，headless 执行可不用。安装脚本会检查 Git/tmux/PATH 缺失情况。
 
 ## 筛选速览
 
@@ -13,23 +13,23 @@
 | AI 角色 | `ai-ecosystem` | LLM/agent 周边工具 |
 | 许可风险 | `permissive` | MIT |
 | 部署形态 | `None` |  |
-| 模型依赖 | locked-api |  |
+| 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |
-| 安装摩擦 | `low` | 无编译、无系统依赖或容器化 |
+| 安装摩擦 | `medium` | 含编译或系统依赖之一 |
 | 成熟度 | — | 结构信号不足 |
 
 ## 能力要点
 
-- 为每个任务生成隔离的 branch+worktree+tmux 会话
-- 支持远程 SSH 主机上的 agent 会话编排与 fleet 管理
-- 计划提议、审批门禁与验证后合并的工作流机制
-- 原生 C TUI 四屏：Work、Inbox、Hosts、Stats
+- 以 head 为单位隔离并行任务：分支+worktree+tmux 会话
+- 通过 agent profile 启动多种编码 agent（Claude Code、Codex、Cursor Agent、OpenCode 等）
+- plan 工作流：agent 提案、用户审批确切修订版、验证后本地合并
+- 通过 SSH 管理远程主机机群（fleet），支持远程 head 与工作流
 
 ## 适用场景
 
-- 在多个分支上并行运行 AI 编码任务而不互相干扰
-- 通过 SSH 在多台主机上批量调度编码 agent
-- 对 agent 产出做人工审批、验证与受控合并
+- 在多个分支上并行运行多个编码 agent 互不干扰
+- 从统一 TUI 监控本地与远程主机上的 agent 会话
+- 要求 agent 先提交计划、经审批后再执行并合并变更
 
 ## 场景标签
 
@@ -37,9 +37,9 @@
 
 ## 证据(README 行号)
 
+> L7: **Native mission control for coding agents, worktrees, and remote fleets.**
 > L9: Hydra coordinates coding agents across local projects and remote SSH hosts. Give
-> L51: - **Run coding agents across your fleet.** Select agent profiles and task prompts,
-> L87: Headless agents: **Antigravity (`agy`), Cursor Agent, OpenCode, Claude Code,
+> L90: Headless agents: **Antigravity (`agy`), Cursor Agent, OpenCode, Claude Code,
 
 ## 星数曲线
 
@@ -55,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-27 · 置信度 high · 依据 README sha `ecaebef9f564` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-28 · 置信度 high · 依据 README sha `965afd199cf7` · [字段定义](../../DATASET.md)*

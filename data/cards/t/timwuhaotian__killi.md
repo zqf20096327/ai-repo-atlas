@@ -1,10 +1,10 @@
 # timwuhaotian/killi
 
-⭐ 61 · Rust · MIT · 推送 2026-12-27 · [GitHub](https://github.com/timwuhaotian/killi) · [官网](https://timwuhaotian.github.io/killi/) · 个人维护
+⭐ 61 · Rust · MIT · 推送 2026-12-27 · [GitHub](https://github.com/timwuhaotian/killi) · [官网](https://timwuhaotian.github.io/killi/) · 个人维护 · 中文 README
 
-**Rust 编写的终端 AI 编码 agent，单二进制极省 token**
+**终端里的 Rust 编写 AI 编码 agent，单二进制低内存运行**
 
-面向终端的 AI 编码 agent，以 Rust 编写，分发为 8.8–11.5 MB 的原生二进制（macOS Apple silicon 与 Linux x64/arm64），无需安装运行时。读取代码、运行命令、编辑文件，支持 MCP、子代理、计划模式、技能、hooks 与 AGENTS.md。核心机制是会话内固定系统提示与工具列表、历史只追加，以提升提供商 prompt 缓存命中率（自称 70–90%）。限制：默认无命令审批、不支持 Windows 与 Intel Mac、无 LSP，工具列表会话中不可增减。
+以 Rust 编写的终端 AI 编码 agent，分发为单个原生二进制（8.8–11.5 MB，macOS 与 Linux），无需安装运行时，启动低于 10 ms，运行单个 prompt 约占 18 MB 内存。读取代码、运行命令并编辑文件，支持 MCP、子 agent、plan 模式、skills、hooks 与 AGENTS.md。机制上固定系统提示与工具列表、历史只追加，以提升 provider prompt 缓存命中率（README 称 70–90%）。默认不弹审批提示，以 /undo 与 git 兜底；不支持 Windows 与 LSP。
 
 ## 筛选速览
 
@@ -20,16 +20,16 @@
 
 ## 能力要点
 
-- 单一原生二进制（8.8–11.5 MB），启动 <10 ms，运行提示约 18 MB 内存
-- 会话固定提示与工具列表、历史只追加，自称 70–90% 输入 token 命中 prompt 缓存
-- 子代理并行与 swarm（最多 128 个）、计划模式、MCP 网关工具、skills/hooks/AGENTS.md
-- macOS Skydive 语音面板可控制本机应用（需视觉模型，macOS 14+）
+- 单原生二进制分发，8.8–11.5 MB，无需运行时
+- 固定提示与工具列表设计，README 称 prompt 缓存命中 70–90%
+- 子 agent/群集（最多 128）、plan 模式、MCP、hooks、AGENTS.md
+- Skydive 面板：macOS 上语音驱动操作应用（需 macOS 14+ 与视觉模型）
 
 ## 适用场景
 
-- 在终端里让 agent 读代码、改文件、跑测试
-- 多代理并行拆分批量编码任务
-- 希望降低长会话 token 开销的开发者工作流
+- 在终端中让 agent 读写代码、跑命令并修测试
+- 长时间编码会话中控制输入 token 开销
+- 多会话并行协作与后台任务管理
 
 ## 场景标签
 
@@ -39,7 +39,7 @@
 
 > L10: **killi is a fast, tiny, free and open-source AI coding agent for your terminal**, written in
 > L12: in under 10 ms, and uses about 18 MB of memory while running a prompt. It reads your code, runs commands and edits 
-> L25: - **No approval prompts by default.** killi runs commands and edits files without asking.
+> L14: servers, subagents, plan mode, skills, hooks and `AGENTS.md`.
 
 ## 星数曲线
 
@@ -55,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-27 · 置信度 mid · 依据 README sha `fec439ab052e` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-28 · 置信度 mid · 依据 README sha `1ce45f5d7449` · [字段定义](../../DATASET.md)*

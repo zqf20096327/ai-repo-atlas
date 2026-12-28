@@ -2,15 +2,15 @@
 
 ⭐ 20 · JavaScript · MIT · 推送 2026-12-27 · [GitHub](https://github.com/hanzhcn/laohan-skills) · [官网](https://github.com/hanzhcn/laohan-skills/releases) · 个人维护 · 中文 README
 
-**面向内容创作者的 Agent 技能包：选题到成片全流程**
+**面向 AI 编程助手的 23 个中文实战技能包：内容获取与短视频创作**
 
-由个人创作者「老韩AI」维护的 Agent Skills 集合，共 22/23 个技能，分三块：内容创作 13 个（选题、写稿、违规检测、校准、封面、分镜提示词、录屏、B-roll 等）、内容获取 2 个（30+ 平台下载/抓取/搜索与抖音搜索）、开发者与工作流工具 8 个。技能通过 npx skills add 安装到 Claude Code / Codex / OpenClaw，用自然语言触发词调用；部分技能依赖可选工具（opencli、yt-dlp、ffmpeg、whisper.cpp 等）。另有 11 个治理技能列出但不在本仓安装范围。
+遵循标准 Agent Skills 规范的技能集合，共 23 个技能，分四类：30+ 平台内容获取与联网查证（基于 opencli 2.2+/yt-dlp，含四层降级链）、短视频创作全流程（选题、写稿、违规检测、盲评、封面、录屏、多平台改写）、数字人与运营工作流、开发者辅助工具。支持 Claude Code、Antigravity、Codex、OpenClaw。通过 npx skills add 按需单装，README 建议先装 2-3 个以避免消耗上下文 Token；ffmpeg、yt-dlp、whisper.cpp 等为按需前置工具。
 
 ## 筛选速览
 
 | 维度 | 判定 | 备注 |
 |---|---|---|
-| AI 角色 | `ai-ecosystem` | LLM/agent 周边工具 |
+| AI 角色 | `ai-knowledge` | 知识聚合/清单类 |
 | 许可风险 | `permissive` | MIT |
 | 部署形态 | `library` | 以包/库形式分发 |
 | 模型依赖 | — | README 未给出锁定关系 |
@@ -20,27 +20,26 @@
 
 ## 能力要点
 
-- 13 个内容创作技能覆盖选题→写稿→审核→封面→成片流程
-- laohan-xiazai 支持 30+ 平台下载/抓取/搜索，含 6 种降级手段
-- 支持 Claude Code、Codex / OpenClaw 三种 agent 宿主
-- npx skills add 支持一键全装或按需单装
+- 23 个技能覆盖内容获取、技术查证与短视频创作全流程
+- 30+ 平台一站式内容获取，含四层降级链（平台直连→网页直读→登录态→自动化驱动）
+- laohan-sousuo 强制 (verified: URL) 溯源与版本日期标注
+- npx skills add 按需单装，支持 Claude Code / Antigravity / Codex / OpenClaw
 
 ## 适用场景
 
-- 用 Claude Code 一句话完成短视频选题到口播稿创作
-- 发布前检测抖音文案的 9 类违规风险
-- 从 30+ 平台下载视频、抓取网页、转录语音
-- 给 Codex / OpenClaw 添加内容创作与联网查证技能
+- 下载抖音、B站、YouTube 等平台视频或抓取评论
+- 写口播稿前先联网查证 API 用法，避免旧记忆编造
+- 从选题到写稿到违规检测到封面生成走完短视频流程
+- 把一篇口播稿改写成抖音、小红书、公众号三平台版本
 
 ## 场景标签
 
-`提示工程` `工作流自动化` `AI 写作` · 领域:Agent 开发
+`网页抓取` `AI 写作` · 领域:效率与自动化
 
 ## 证据(README 行号)
 
-> L10: **Agent Skills Pack** — Content creation pipeline + 30+ platform acquisition + dev tools
-> L15: 由 老韩AI 出品 · 抖音搜索「**老韩AI**」看实战教程 · 支持 Claude Code、Codex / OpenClaw
-> L22: # 一键全装（23 个技能，需要 Claude Code、Codex 或 OpenClaw）
+> L10: **Agent 实战技能包** — 30+ 平台内容获取与技术查证 + 短视频内容创作全流程 + 数字人与开发者效率工具
+> L14: 由 老韩AI 开源维护 · 抖音搜索「**老韩AI**」看实战教程 · 遵循标准 Agent Skills 规范，开箱支持 **Claude Code**、**Antigravity (Gemini)**、**Codex**、**
 
 ## 星数曲线
 
@@ -56,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-27 · 置信度 mid · 依据 README sha `a40a35bcd76d` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-28 · 置信度 mid · 依据 README sha `b54c07f5f9f6` · [字段定义](../../DATASET.md)*

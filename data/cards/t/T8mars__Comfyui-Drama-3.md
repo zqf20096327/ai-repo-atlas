@@ -1,10 +1,10 @@
 # T8mars/Comfyui-Drama-3
 
-⭐ 37 · Python · GPL-3.0 · 推送 2026-12-27 · [GitHub](https://github.com/T8mars/Comfyui-Drama-3) · [官网](https://huggingface.co/t8star/Drama-3-Comfy) · 个人维护
+⭐ 37 · Python · GPL-3.0 · 推送 2026-12-27 · [GitHub](https://github.com/T8mars/Comfyui-Drama-3) · [官网](https://huggingface.co/t8star/Drama-3-Comfy) · 个人维护 · 中文 README
 
-**给 ComfyUI 用户的本地 DRAMA-3 语音生成工作室与原生节点**
+**ComfyUI 本地语音创作工作室与 DRAMA-3 原生节点**
 
-为 ComfyUI 提供 Fish Audio DRAMA-3 的原生节点集与本地语音创作工作室：上传参考音频建立角色声库，导入台词/长文本/SRT，生成多版本配音，支持导演修订、infill 区域编辑、导出 WAV/角色分轨/SRT。免训练的原生参考音色条件机制；Studio 默认开启静音生成自动重试；内容绑定指纹实现续作。提供作者打包的 Windows 完整包（含 Python 环境与依赖），ComfyUI 侧需 0.40.0+ 与 Python 3.10+。
+面向 ComfyUI 用户的本地语音生成工具：提供 30 个原生 V3 节点与 19 个画布工作流，调用 Fish Audio DRAMA-3 模型做参考音色合成，无需训练即可绑定音色。附带的本地 Studio 整合声音库、剧本、多 take 对比与交付流程，支持 Director 修订、infill 编辑、静音自动重试、本地 ASR 转写、SRT/WAV/role stems 导出与项目 ZIP 跨机续作。Windows 提供含 Python 环境与依赖的完整包；节点需 ComfyUI 0.40.0+ 与 Python 3.10+。
 
 ## 筛选速览
 
@@ -20,26 +20,25 @@
 
 ## 能力要点
 
-- 30 个原生 ComfyUI V3 节点与 19 个画布工作流，推理直接在 ComfyUI 内运行
-- 版本化声音库：参考音频、自动本地转写、声卡快照与可移植声音包
-- 导演修订与源绑定 revise/infill，生成替代 take 且保留区域外 PCM
-- 交付支持 44.1/48 kHz、LUFS、角色分轨与 SRT 导出
+- 30 个原生 ComfyUI 节点与 19 个画布工作流，推理直接在 ComfyUI 内运行
+- 无需训练的原生参考音色绑定与多版本声音库（标签/收藏/便携音色包）
+- Director 修订与 infill 编辑，原始 take 保持不变
+- 本地 ASR 转写、说话人分组建议与静音生成自动重试
 
 ## 适用场景
 
-- 在 ComfyUI 工作流中直接生成多角色配音
-- 上传参考音频克隆角色声线并按情绪/语速导演表演
-- 导入 SRT 与长文本批量配音并导出分轨与字幕
-- 跨机器迁移完整项目 ZIP 继续制作
+- 为短剧/有声内容批量生成多角色对话配音
+- 用参考音频克隆音色并管理角色声音版本
+- 在 ComfyUI 工作流中直接生成并导出 WAV 与 SRT 字幕
 
 ## 场景标签
 
-`语音合成` · 领域:内容生成
+`语音合成` `语音识别` · 领域:内容生成
 
 ## 证据(README 行号)
 
 > L5: A local voice creation studio and native ComfyUI nodes for Fish Audio DRAMA-3, by T8star. Built with Fish Audio.
-> L76: **30 native V3 nodes**, standard `AUDIO`, and **19 canvas workflow JSONs**. Inference runs directly in ComfyUI with
+> L82: **30 native V3 nodes**, standard `AUDIO`, and **19 canvas workflow JSONs**. Inference runs directly in ComfyUI with
 
 ## 星数曲线
 
@@ -55,4 +54,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-08 · 置信度 high · 依据 README sha `b0453a9e5b13` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-28 · 置信度 high · 依据 README sha `4a733f9f1655` · [字段定义](../../DATASET.md)*

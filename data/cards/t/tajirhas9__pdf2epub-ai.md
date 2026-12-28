@@ -2,15 +2,15 @@
 
 ⭐ 408 · Python · NOASSERTION · 推送 2026-12-27 · [GitHub](https://github.com/tajirhas9/pdf2epub-ai) · 个人维护
 
-**把数字版/扫描版 PDF 转成可重排 EPUB3 的转换器**
+**把数字版或扫描版 PDF 转成重排版 EPUB3 的转换工具**
 
-将出生数字或扫描版 PDF 转换为可重排 EPUB3 电子书的工具：先用确定性视觉工具（PaddleOCR/Apple Vision）做版面检测、OCR、跨页拼图与页眉页脚清理，可选接入任意 OpenAI 兼容视觉模型逐页比对原图并返回编辑操作修正 OCR 错误。提供浏览器应用与 CLI 两种使用方式，支持逐页保存进度断点续转，跨 Linux/macOS/Windows 运行，也可用 Docker。许可证为 PolyForm Noncommercial 1.0.0，仅限非商业使用。
+面向普通用户的 PDF→EPUB 3 转换器：先用确定性视觉工具做版面检测与 OCR，可选接任意 OpenAI 兼容视觉 LLM 逐页比对原图并返回校正操作（不直接写标记）。处理跨页图拼接、混排文字、页眉页脚剥离、隐藏 OCR 层失效等场景；支持浏览器界面与 CLI 两种方式，逐页保存进度可断点续转，用 epubcheck 校验输出。许可证为 PolyForm Noncommercial，仅限非商业用途。
 
 ## 筛选速览
 
 | 维度 | 判定 | 备注 |
 |---|---|---|
-| AI 角色 | `ai-enhanced` | 去掉 AI 部分产品仍成立 |
+| AI 角色 | `ai-native` | 本体是模型或模型工具 |
 | 许可风险 | `none` | NOASSERTION |
 | 部署形态 | `self-host` | docker 或自建部署 |
 | 模型依赖 | local-ok | 支持本地模型 |
@@ -20,16 +20,16 @@
 
 ## 能力要点
 
-- 可选 AI 页面审查：OpenAI 兼容视觉模型比对原图返回编辑操作，不直接写标记
-- 硬件感知 OCR：NVIDIA GPU CUDA 版 PaddleOCR 或 Mac Neural Engine 上的 Apple Vision
-- 逐页保存进度，支持暂停/断电/AI 服务中断后续转
-- 混合文字（含 RTL）按行选 OCR 模型并嵌入字体
+- 浏览器应用与可脚本化 CLI 两种使用方式
+- 硬件感知 OCR：NVIDIA CUDA 版 PaddleOCR / Apple Vision（Neural Engine）/ CPU
+- 可选 AI 页面审校：llama.cpp、LM Studio、Ollama、OpenAI、Gemini 等 OpenAI 兼容端点
+- 逐页保存进度，可断点续转；输出经 epubcheck 校验
 
 ## 适用场景
 
-- 把扫描版旧书转换成手机/电纸书上可重排阅读的 EPUB
-- 转换含图片环绕、跨页插图或混合文字的复杂排版 PDF
-- 对干净数字 PDF 用 --no-llm 快速转换
+- 把扫描版旧书转换成手机/电纸书上可重排的 EPUB
+- OCR 质量差的 PDF 借助视觉 LLM 审校修正识别错误
+- 处理含跨页大图或中英/阿拉伯文混排的图书
 
 ## 场景标签
 
@@ -37,8 +37,8 @@
 
 ## 证据(README 行号)
 
-> L4:  Fast vision tools do the heavy lifting; an optional vision LLM checks every page against the original.
-> L23: tablet or e-reader. Fast deterministic vision tools do most of the work; an optional vision LLM (any
+> L3:  Turn any PDF, digital or scanned, into a clean, reflowable EPUB&nbsp;3.
+> L22: Convert PDFs (born-digital or scanned) into **reflowable EPUB 3** books that read well on a phone,
 > L43: - **Optional AI page review** — any OpenAI-compatible vision model (llama.cpp, LM Studio, Ollama,
 
 ## 星数曲线
@@ -55,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-11-26 · 置信度 mid · 依据 README sha `ab02d2e8bcf3` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-28 · 置信度 high · 依据 README sha `5f6345336b7a` · [字段定义](../../DATASET.md)*

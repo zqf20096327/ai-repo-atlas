@@ -2,9 +2,9 @@
 
 ⭐ 36 · C# · GPL-3.0 · 推送 2026-12-27 · [GitHub](https://github.com/HaoW-Tao/AlongDesk) · 个人维护 · 中文 README
 
-**给 Windows 加第二会话桌面，让 AI 与自动化后台操作应用**
+**给开发者/AI agent 提供后台运行的 Windows 第二桌面**
 
-在 Windows 会话层创建同用户的第二个交互桌面，AI agent 与自动化工具在后台会话操作应用，主会话输入与前台焦点不受干扰。支持 RDP 子会话（默认）与实验性原生无头会话两条路线；通过 WGC/DXGI 捕获 GPU 纹理做跨会话预览，避免 CPU 回读与编解码；内置 WinPcmFork 引擎做跨会话音频分流与独立音量。发布包含 MCP server、CLI、agent skill 与 Python/C# 客户端，提供 UI 结构化观察、16 步复合动作与执行回执。仅支持 Windows 10/11 x64，以管理员身份运行。
+在 Windows 会话层创建同一账户下的第二交互桌面：AI agent 与自动化工具在后台会话操作应用，用户主会话输入与前台焦点不受干扰。支持 RDP 子会话与实验性原生无头会话两种路线，提供跨会话 D3D11 GPU 纹理预览（WGC/DXGI 模式）、按会话音频混音（WinPcmFork），并内置 MCP 服务器、CLI、agent skill 与 Python/C# 客户端供 agent 集成桌面操作。需 Windows 10/11 x64 与管理员权限，Full 路线要求 Windows 11 25H2。
 
 ## 筛选速览
 
@@ -20,16 +20,16 @@
 
 ## 能力要点
 
-- 同机第二交互会话：独立光标、按键状态与前台焦点，后台自动化不干扰主会话输入
-- 跨会话 GPU 纹理传输（WGC/DXGI），支持至 8K 分辨率与自定义刷新率
-- 内置计算机使用运行时：MCP server、CLI、agent skill、Python/C# 客户端
-- 复合动作单请求最多 16 步，执行回供 agent 超时/断连后核查
+- 会话层第二桌面：后台点击/键盘/前台焦点与主会话相互隔离
+- 跨会话 GPU 纹理传输，避开 CPU 回读与视频编解码
+- 内置 MCP 服务器、CLI、agent skill 及 Python/C# 客户端
+- 复合动作单请求最多 16 步，附带执行回执可查
 
 ## 适用场景
 
-- 让 AI agent 在后台桌面操作软件，同时我在主桌面正常工作
-- 批量桌面自动化任务不被输入法快捷键拦截
-- 在主显示器上以高刷新率预览后台会话画面
+- 让 AI agent 在后台桌面操作应用而不占用我的鼠标键盘
+- 边工作边观察后台自动化任务（PiP/透明覆盖视图）
+- 给浏览器等单实例应用在两个会话中隔离运行
 
 ## 场景标签
 
@@ -37,7 +37,7 @@
 
 ## 证据(README 行号)
 
-> L18: AlongDesk creates a separate Windows session on the same PC under your current user account. AI agents and automati
+> L14: AlongDesk operates at the Windows session layer. Both sessions share the current user's installed applications, set
 > L83: AlongDesk includes a background automation runtime for AI agents and desktop automation tools. The release ships wi
 > L96: AlongDesk supports Windows 10 and 11 x64. The release includes the .NET 10 Desktop Runtime, and the host runs as ad
 
@@ -55,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-26 · 置信度 high · 依据 README sha `76cbe49f8f31` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-28 · 置信度 high · 依据 README sha `dd753b22cdfb` · [字段定义](../../DATASET.md)*

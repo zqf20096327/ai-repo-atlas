@@ -2,9 +2,9 @@
 
 ⭐ 41 · Python · MIT · 推送 2026-12-27 · [GitHub](https://github.com/hanlulong/econ-slides-skill) · [官网](https://openecon.ai) · 个人维护
 
-**把经济学论文转成 Beamer 演讲幻灯与计时讲稿的 Agent Skill**
+**把经济学论文转成 Beamer 学术报告幻灯片与讲稿的 Agent Skill**
 
-econ-slides 是面向 Claude Code 与 Codex 的 Agent Skill 插件：输入经济学论文 PDF 与演讲时长，生成 Beamer 幻灯（.tex/.pdf）、可打印的计时讲稿与讨论人（discussant）幻灯；也可编辑已有 deck、调整时长与场合。机制上通过 round.py 编译、check_deck.py 检查编译后 PDF（缺字、溢出、坏引用等 9 类阻断项），并让 agent 按页面图像逐页复核。依赖 Python 3.10+、XeLaTeX 发行版，可选 PyMuPDF。不生成 PowerPoint/Keynote 格式，PDF 无无障碍标签。
+面向 Claude Code 与 Codex 的 Agent Skill：读取论文 PDF/LaTeX，按会议、求职市场、点评人等场景生成分时长度的 Beamer 幻灯与计时讲稿，也可编辑既有 deck、压缩篇幅、做 discussant slides。通过编译 PDF 并逐页检查（9 类阻断性故障清单），数字与原论文核对，保留被删减内容到备份文件。依赖 Python 3.10+、含 XeLaTeX 的 TeX 发行版，可选 PyMuPDF；通过 OpenEcon.ai 插件市场安装或 git clone 链接安装。不生成 PowerPoint/Keynote。
 
 ## 筛选速览
 
@@ -20,26 +20,27 @@ econ-slides 是面向 Claude Code 与 Codex 的 Agent Skill 插件：输入经�
 
 ## 能力要点
 
-- 论文到演讲：几分钟到 90 分钟时长，先给标题与幻灯清单再起草
-- 检查编译后 PDF：9 类阻断项（compile-error、edge-overflow 等）与多轮自查
-- 计时讲稿按幻灯点击推进，附常见问题应答
-- 保留被删幻灯与旧版本目录，改动以提案形式暂存
+- 论文转 Beamer 报告：几分钟到 90 分钟研讨会时长的幻灯与计时讲稿
+- 编译后 PDF 逐页检查：9 类阻断性故障（编译错误、溢出、丢帧等）与数字核对
+- 编辑既有 deck：改题、更新数字、加 backup slide，删除内容保留到 cut-frames.tex
+- 支持自定义样式规则与 4 种主题，兼容任意原生 Beamer 主题
 
 ## 适用场景
 
-- 为学术会议准备 20-30 分钟的论文报告幻灯
-- 求职市场演讲（job-market talk）的初稿生成与压缩改版
-- 做讨论人时快速生成对他人论文的评论幻灯
-- 在 Overleaf 上继续编辑生成的 deck
+- 把求职市场论文转成带讲稿的学术报告
+- 将 90 分钟研讨会 deck 压缩为 20 分钟会议报告
+- 为研讨会论文准备 discussant 点评幻灯
+- 演示前检查既有 deck 的编译与排版故障
 
 ## 场景标签
 
-`科研工具` `AI 写作` · 领域:内容生成
+`科研工具` · 领域:学习与行业
 
 ## 证据(README 行号)
 
 > L17: `econ-slides` is an Agent Skill for Claude Code and Codex. It turns a paper into
-> L26: - **Paper to talk.** Give it the paper and the length, from a few minutes to a
+> L19: economists, keeps your wording and your style, and checks the compiled PDF, not only
+> L41: You need Python 3.10+ and a TeX distribution with XeLaTeX (TeX Live, MacTeX, or MiKTeX).
 
 ## 星数曲线
 
@@ -55,4 +56,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-27 · 置信度 high · 依据 README sha `ba424ddaec6b` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-28 · 置信度 high · 依据 README sha `0c3cd6b32484` · [字段定义](../../DATASET.md)*

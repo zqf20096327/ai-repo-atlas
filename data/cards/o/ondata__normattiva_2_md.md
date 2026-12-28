@@ -1,10 +1,10 @@
 # ondata/normattiva_2_md
 
-⭐ 25 · Python · MIT · 推送 2026-12-27 · [GitHub](https://github.com/ondata/normattiva_2_md) · [官网](https://ondata.github.io/normattiva_2_md/) · 组织维护
+⭐ 25 · Python · MIT · 推送 2026-12-27 · [GitHub](https://github.com/ondata/normattiva_2_md) · [官网](https://ondata.github.io/normattiva_2_md/) · 个人维护
 
-**将意大利法律文本转换为 LLM 可用的 Markdown 的命令行工具**
+**将意大利法律文本转为 Markdown 供 LLM 使用的 CLI 工具**
 
-命令行工具与 Python 库，将 normattiva.it 发布的 Akoma Ntoso XML 法律文件转换为带 YAML front matter 的 Markdown，支持按条款过滤（--art）、立法修改高亮、CD 动议导出 CSV，以及基于 Exa AI API 的自然语言检索。输出结构针对 LLM 上下文与 RAG 管线组织。依赖 Python 3.7+、requests、rich；法律文本非官方版本，README 提示以官方公报为准。
+命令行工具与 Python 库，将 normattiva.it 发布的 Akoma Ntoso XML 法律文件转换为格式化 Markdown，输出含 YAML 元数据（URL、日期、条款编号），支持按条款筛选（--art）、 legislative 修改高亮、表格与附件转换，面向需要将法规作为 LLM 上下文或 RAG 管道输入的场景。附自然语言检索功能，默认使用 Normattiva 官方搜索，自动选择时需 Exa AI API key。README 含法律效力免责声明：非官方文本。
 
 ## 筛选速览
 
@@ -20,16 +20,16 @@
 
 ## 能力要点
 
-- Akoma Ntoso XML → Markdown 转换，含 YAML 元数据 front matter
-- --art 条款级过滤与 ~artN 单条 URL 提取
-- CD 动议导出为 7 列 CSV
-- 可选 Exa AI API 自然语言法律检索（--search）
+- Akoma Ntoso XML→Markdown 转换，含 YAML front matter 元数据
+- --art 条款级筛选与单条 URL 提取（~artN）
+- 可作 CLI 或 Python 库使用（convert_url/convert_xml/search_law）
+- 自然语言搜索法律，可选 Exa AI API key 用于自动选择
 
 ## 适用场景
 
-- 为法律聊天机器人或问答系统准备意大利法规语料
-- 构建法律文本的 RAG 知识库
-- 将单条法律条款转换为 Markdown 用于文档或研究
+- 把整部意大利法律喂给 LLM 做问答与分析
+- 为法律 RAG 系统准备 Markdown 语料
+- 按条款提取法律文本用于研究或文档
 
 ## 场景标签
 
@@ -39,7 +39,6 @@
 
 > L9: **Normattiva2MD** è uno strumento da riga di comando progettato per convertire documenti XML in formato **Akoma Ntos
 > L25: - **📝 Ottimizzato per LLM**: Il formato Markdown è ideale per modelli linguistici di grandi dimensioni (Claude, Cha
-> L40: - ✅ **Machine-to-machine ready** per LLM, RAG e parsing automatici
 
 ## 星数曲线
 
@@ -55,4 +54,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-20 · 置信度 high · 依据 README sha `e75fd8020cb3` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-28 · 置信度 high · 依据 README sha `3f3835fdf85d` · [字段定义](../../DATASET.md)*

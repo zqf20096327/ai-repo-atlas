@@ -2,17 +2,17 @@
 
 ⭐ 21 · TypeScript · MIT · 推送 2026-12-27 · [GitHub](https://github.com/kotobarsik/openchamber-ru-installer) · 个人维护
 
-**为 OpenChamber 桌面版安装俄语界面翻译的 Windows 安装器**
+**给 OpenChamber Desktop 加俄语界面的 Windows 安装器**
 
-面向 Windows 平台 OpenChamber Desktop（Electron 应用）的俄语本地化补丁工具：通过 PowerShell 一行命令或本地 CMD 脚本定位已安装的应用（注册表/标准路径），备份待修改文件为 .bak，从仓库拉取 ru.ts 翻译源生成语言块，并按文件内容定位并补丁 i18n 核心与各语言词典；安装后用户在应用设置中选择俄语。带版本戳校验、失败自动回滚、node --check 语法验证与卸载还原；官方应用更新后需重新安装翻译。
+为 OpenChamber Desktop 提供 Windows x64 俄语界面翻译的安装器项目。提供三种安装路径：在线安装器运行 CMD 脚本（从 GitHub 拉取最新翻译）、PowerShell 一行命令（irm|iex 远程执行 install.ps1）、离线场景下载 Release ZIP 运行内置安装脚本；附带卸载脚本与备份，OpenChamber 更新后需重新安装翻译。MIT 许可覆盖仓库作者的贡献，OpenChamber 原材料权利归属其作者。
 
 ## 筛选速览
 
 | 维度 | 判定 | 备注 |
 |---|---|---|
-| AI 角色 | `ai-enhanced` | 去掉 AI 部分产品仍成立 |
-| 许可风险 | `none` | MIT |
-| 部署形态 | `desktop` | 安装包/桌面程序 |
+| AI 角色 | `ai-ecosystem` | LLM/agent 周边工具 |
+| 许可风险 | `permissive` | MIT |
+| 部署形态 | `None` |  |
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |
 | 安装摩擦 | `low` | 无编译、无系统依赖或容器化 |
@@ -20,16 +20,16 @@
 
 ## 能力要点
 
-- PowerShell 一行命令安装/卸载，翻译每次从 GitHub 拉取即为更新
-- 补丁前创建 .bak 备份，任一错误自动回滚全部改动
-- 按文件内容定位补丁锚点，兼容 OpenChamber v1.14.x–v2.9.0 多种构建形态
-- 翻译覆盖 v2.9.0 英文词典全部 10,932 个键
+- PowerShell 一行命令在线安装翻译
+- 离线场景提供 ZIP 安装包路径
+- 附带卸载脚本（uninstall.ps1 / 卸载 CMD）
+- 安装后从 Settings → Appearance → Language 切换俄语
 
 ## 适用场景
 
-- 让俄语用户以母语界面使用 OpenChamber 桌面版
-- OpenChamber 官方更新后重新应用俄语翻译
-- 通过 -Force、环境变量等参数在脚本中自动化安装/卸载
+- 在 Windows 上为 OpenChamber Desktop 启用俄语界面
+- 无网络环境下离线安装俄语翻译
+- OpenChamber 更新后重新应用翻译
 
 ## 场景标签
 
@@ -37,9 +37,8 @@
 
 ## 证据(README 行号)
 
-> L3: Простой установщик русского перевода для **десктоп-версии** OpenChamber (Windows, Electron).
-> L44: 5. Запустите OpenChamber снова, откройте **Settings → Appearance → Language → Russian**.
-> L57: - Патчит ядро i18n, карту `locale → Intl` и карту дневных подсказок (файлы определяются по содержимому, а не по име
+> L1: # Русский язык для OpenChamber Desktop
+> L7: ## Как установить на Windows x64
 
 ## 星数曲线
 
@@ -55,4 +54,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-21 · 置信度 mid · 依据 README sha `9c433e8af9ce` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-28 · 置信度 mid · 依据 README sha `410bb498ae4d` · [字段定义](../../DATASET.md)*

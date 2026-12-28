@@ -2,9 +2,9 @@
 
 ⭐ 64 · Python · MIT · 推送 2026-12-27 · [GitHub](https://github.com/microsoft/EnvOpt) · [官网](https://microsoft.github.io/EnvOpt/) · 组织维护
 
-**为 agent 策略自动构建训练环境的自进化训练框架**
+**为 agent 策略自动构建训练环境并用在线 RL 提升其表现的框架**
 
-EnvOpt 通过闭环迭代改进 agent 策略模型：数据 agent 将策略的失败轨迹分析为行为地图，规划并使用编码 agent 构建、审查、探测针对性的工具使用训练环境，再用在线 RL 训练策略并评估，循环往复。报告在 Qwen3-4B 上于 τ²-Bench、BFCL-v4、AppWorld 三个基准平均提升 16.2 分。要求 Linux + NVIDIA GPU、Docker、codex CLI、vLLM 与 slime/Megatron 环境及 OpenAI 兼容 API 端点。属 Microsoft Research 的 AgentOpt 系列，MIT 许可。
+EnvOpt 通过迭代闭环提升 agent 策略模型：将策略的失败轨迹分析为行为图，据此规划并定位目标环境，由编码 agent 构建、审查、探测环境，再用在线 RL 在通过的任务上训练策略，并将评估结果回灌下一轮。报告在 τ²-Bench、BFCL-v4、AppWorld 上对 Qwen3-4B 平均提升 16.2 分。运行要求 Linux + NVIDIA GPU、Docker 与 codex CLI、vLLM 与 slime/Megatron Python 环境，并通过 OpenAI 兼容 API 端点调用模型。
 
 ## 筛选速览
 
@@ -20,16 +20,16 @@ EnvOpt 通过闭环迭代改进 agent 策略模型：数据 agent 将策略的�
 
 ## 能力要点
 
-- 失败轨迹→行为地图→环境规划→RL 训练的闭环流程
-- 编码 agent 构建/审查/探测训练环境（内环 build-review 循环）
-- 支持多基准联合优化与跨基准迁移评估
-- 本地 API 转发器持有密钥，密钥不进入 agent 容器
+- 行为图分析→环境规划→构建审查→RL 训练→评估的迭代闭环
+- 支持 τ²-Bench、BFCL、AppWorld 多基准联合训练与 OOD 迁移评估
+- 本地 API 转发器持有 API key，不挂载进 agent 容器
+- 支持中断续跑（--resume）与 checkpoints/实验日志发布在 Hugging Face
 
 ## 适用场景
 
-- 对工具使用型 agent 策略做在线 RL 后训练
-- 按策略弱点自动生成针对性的工具使用训练环境
-- 在多个 agent 基准上做联合训练与迁移评估
+- 为工具调用 agent 策略做后训练强化
+- 按策略弱点自动生成针对性训练环境
+- 在多个 tool-use 基准上联合优化并检验泛化
 
 ## 场景标签
 
@@ -38,6 +38,7 @@ EnvOpt 通过闭环迭代改进 agent 策略模型：数据 agent 将策略的�
 ## 证据(README 行号)
 
 > L16: EnvOpt improves a policy model by building training environments for it. Each iteration:
+> L44: - One Linux machine with NVIDIA GPUs
 > L130: EnvOpt is part of the **AgentOpt** series from Microsoft Research. Each project tackles one part of an agent syste
 
 ## 星数曲线
@@ -54,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-04 · 置信度 high · 依据 README sha `e4f96b944c69` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-28 · 置信度 high · 依据 README sha `dc793155992d` · [字段定义](../../DATASET.md)*

@@ -2,9 +2,9 @@
 
 ⭐ 337 · Python · Apache-2.0 · 推送 2026-12-27 · [GitHub](https://github.com/jaykwok/jav-sub) · [官网](https://github.com/jaykwok/jav-sub/releases/latest) · 个人维护 · 中文 README
 
-**为日语视频一键生成日文/中文/双语 SRT 字幕的 Windows 桌面工具**
+**为日语视频一键生成日文/中文/双语 SRT 字幕的 Windows 本地工具**
 
-面向 Windows + NVIDIA 显卡用户的桌面工具：选择视频后自动完成日语语音识别、说话人时间轴对齐、翻译与 SRT 导出。识别基于 MOSS-Transcribe-Diarize（CUDA GGML 运行），翻译默认使用本地 Hy-MT3-7B Q4 模型，可切换 OpenAI 兼容 API 翻译。发布包内置 FFmpeg，首次运行自动安装依赖并下载模型（约需 10 GB 磁盘），支持批量队列、翻译风格与术语表定制、缓存复用与在线升级。仅日语识别最低 4 GB 显存，本地翻译推荐 8 GB。
+面向日语视频观看者与字幕制作者的桌面工具：选定视频后自动完成日语语音识别、说话人时间轴对齐、翻译与 SRT 排版导出。识别基于 GGML 运行的 MOSS-Transcribe-Diarize，翻译默认使用本地 Hy-MT3-7B Q4 模型（离线免费），可切换 OpenAI 兼容 API 翻译。提供 Windows 图形窗口与 CLI 自动化、在线一键升级、MKV 软字幕封装、任务队列与缓存复用。仅支持 Windows 10/11，需 ≥8 GB 显存的独立显卡；不支持其他操作系统。
 
 ## 筛选速览
 
@@ -20,16 +20,16 @@
 
 ## 能力要点
 
-- MOSS-Transcribe-Diarize 语音识别与说话人时间轴，RTX 4060 Ti 上约 0.05–0.08× 实时
-- 本地翻译默认启用（Hy-MT3-7B Q4，离线免费），可切换 OpenAI 兼容 API
-- 支持译文/双语/仅日文三种输出与翻译风格、术语表微调
-- 识别与翻译缓存复用、任务暂停续跑、在线一键升级
+- 本地翻译默认启用，零配置离线运行（Hy-MT3-7B Q4，自动下载）
+- API 翻译走 OpenAI 兼容 /chat/completions 接口，默认 OpenRouter
+- 支持 NVIDIA（CUDA 13）/AMD/Intel Arc（Vulkan，Intel 为实验性）显卡
+- 支持识别缓存复用、批量队列管理、MKV 软字幕封装与 CLI 自动化
 
 ## 适用场景
 
-- 为日语视频批量生成中文字幕或双语字幕
-- 已有日文 SRT 只需翻译而不重新识别
-- 无网络/不想配置 API 时用本地模型离线翻译
+- 为日语视频批量生成中文或双语 SRT 字幕
+- 导入已有日文 SRT，跳过识别仅做翻译
+- 封装带软字幕的 MKV 且不重编码原视频
 
 ## 场景标签
 
@@ -38,8 +38,7 @@
 ## 证据(README 行号)
 
 > L3: **为日语视频一键生成日文、中文或双语 SRT 字幕。** 在本机桌面窗口选好视频，自动完成日语识别、时间轴对齐、翻译（本地或 API）与字幕排版导出。
-> L20: |**显卡**|NVIDIA 独立显卡，推荐 **8 GB 及以上显存**（驱动需支持 CUDA 13；仅语音识别最低 4 GB 显存）|
-> L52: |**API 翻译**|支持 OpenAI 兼容接口的 API Key|按量计费 · 需联网|追求更强上下文理解与人名消歧|
+> L20: |**显卡**|NVIDIA 独立显卡（Turing 及以上支持 CUDA 13；不支持 CUDA 13 的旧款 N 卡如 GTX 10 系列自动回退 Vulkan，实验性）、AMD 独立显卡（Vulkan）或 Intel Arc
 
 ## 星数曲线
 
@@ -55,4 +54,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-23 · 置信度 mid · 依据 README sha `92ed97ca65b3` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-28 · 置信度 mid · 依据 README sha `f70ed96b935e` · [字段定义](../../DATASET.md)*

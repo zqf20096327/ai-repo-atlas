@@ -2,9 +2,9 @@
 
 ⭐ 54 · JavaScript · GPL-2.0 · 推送 2026-12-26 · [GitHub](https://github.com/chrisgleissner/c64bridge) · 个人维护
 
-**MCP 服务器：让编码 agent 运行与调试 C64 程序**
+**让编码 agent 通过 MCP 控制和编程 C64 模拟器与硬件的服务器**
 
-以 MCP 服务器形式连接 Claude Code、Codex 等 coding agent 与 VICE 模拟器或 C64 Ultimate/Ultimate 64/U2 硬件。提供运行调试（断点、屏幕/RAM 读取）、程序上传与磁盘挂载、SID 音乐合成（内置 SIDWave 文本格式与编译器，支持 MIDI/ProTracker 转换），以及 C64 编程与硬件知识库检索。经 npm 分发，由 MCP 客户端以 stdio 启动本地服务器；需要 Node.js 24 及以上，且需可达的 VICE 或 Ultimate 设备。
+C64 Bridge 是一个 Model Context Protocol 服务器，把 Claude Code、Codex 等 MCP 客户端连接到 VICE 模拟器或 Ultimate 系列 C64 硬件。agent 可运行和调试程序（断点、读屏幕/RAM）、向真实硬件上传程序和挂载磁盘、用 SIDWave 文本格式创作和转换 SID 音乐，并查询内置的 C64 编程与硬件知识库。需 Node.js 24+ 与 MCP 客户端，目标设备为 VICE 或可达的 Ultimate 硬件；通过 C64_MODE 等环境变量或 JSON 配置文件指定后端。
 
 ## 筛选速览
 
@@ -20,16 +20,16 @@
 
 ## 能力要点
 
-- 在 VICE 中运行程序、设断点、读取屏幕与 RAM 供 agent 修复代码
-- 向 C64 Ultimate/Ultimate 64/U2 硬件上传程序、挂载磁盘、改设置
-- SIDWave 文本格式：编写、转换（MIDI/ProTracker）与渲染 SID 音乐
-- 内置 C64 编程与硬件知识库检索
+- 为 MCP 客户端提供 C64 运行、调试、硬件操作与 SID 音乐工具
+- 支持 VICE 模拟器、C64 Ultimate/Ultimate 64 与 U2 系列卡带三类后端，可运行时切换
+- 内置 C64 编程与硬件知识库供 agent 查询
+- 提供 Claude Code/Codex/Copilot CLI 一行安装命令与主流编辑器配置
 
 ## 适用场景
 
-- 让 AI agent 编写并调试 6510 汇编或 BASIC 程序
-- 在真实 Ultimate 硬件上验证游戏的光栅时序与 REU 加载
-- 将 MIDI 曲目转换为 C64 SID 音乐并了解转换损失
+- 让编码 agent 在 VICE 中运行并调试我写的 6510 汇编或 BASIC 程序
+- 给 C64 Ultimate 上传程序、挂载磁盘并测试 REU 加载
+- 让 agent 把我的 MIDI 曲子转成 C64 SID 音乐并接入游戏
 
 ## 场景标签
 
@@ -38,8 +38,8 @@
 ## 证据(README 行号)
 
 > L11: C64 Bridge is a Model Context Protocol (MCP) server that connects coding agents such as Claude Code and Codex to th
-> L17: - **Run and debug.** Start a program, read the screen or RAM, set breakpoints in VICE, and use the results to fix t
-> L32: Install C64 Bridge by registering it with your client. The client launches `npx -y c64bridge@latest`, which fetches
+> L15: Your agent can:
+> L30: You need Node.js 24 or later with npm, an MCP client, and either VICE or a reachable Ultimate device. Node.js downl
 
 ## 星数曲线
 
@@ -55,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-27 · 置信度 high · 依据 README sha `c134d96040ce` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-28 · 置信度 high · 依据 README sha `6f797635ebf7` · [字段定义](../../DATASET.md)*

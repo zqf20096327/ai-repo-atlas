@@ -2,9 +2,9 @@
 
 ⭐ 34 · TypeScript · NOASSERTION · 推送 2026-12-27 · [GitHub](https://github.com/mishrasanjeev/grantex) · [官网](https://grantex.dev) · 组织维护
 
-**为 AI agent 提供可撤销的委派授权、身份与审计基础设施**
+**给 AI 代理提供身份、授权与审计的委托授权协议**
 
-Grantex 是面向 AI agent 的委派授权协议与参考实现：为每个 agent 提供可验证身份，以及来自个人或组织的带范围、限时、可撤销的权限，支持多级 agent 委派、服务端验证与审计记录。采用 OAuth Agent Grants Profile（PAR、PKCE S256、DPoP、RFC 8693/7009），并提供 agent 预付费钱包与 x402 v2 支付流程、OACP 签名工件层。SDK（TS/Python/Go）为 Apache 2.0 开源，服务器源码可见；任何组织使用或自托管平台须签署商业协议，个人使用免费。
+Grantex 是面向 AI 代理的委托授权协议及参考实现：为每个代理提供可验证身份、来自人或组织的作用域限定、限时且可撤销的权限，支持多代理委托、服务端验证与审计记录。提供 Apache 2.0 开源 SDK（TypeScript/Python/Go）与 source-available 服务器；组织使用平台需签署商业协议。定位与 OAuth 2.0、MCP 互补，另含代理预付费钱包、x402 v2 支付与 OACP 授权层。
 
 ## 筛选速览
 
@@ -20,26 +20,27 @@ Grantex 是面向 AI agent 的委派授权协议与参考实现：为每个 agen
 
 ## 能力要点
 
-- agent 获得 scoped、限时、可撤销的委派权限与加密身份，附不可变审计记录
-- 实现 IETF 候选草案 OAuth Agent Grants（PAR/PKCE/DPoP/RFC 9207/8693/7009）
-- agent 预付费钱包：多级预算控制、原子预留、人工审批与 x402 v2/Base USDC 支付
-- 多语言 SDK（TypeScript/Python/Go）Apache 2.0 开源，MCP 工具服务器
+- 基于 IETF 草案 OAuth Agent Grants 的委托授权协议（PAR/PKCE/DPoP/撤销）
+- 开源 SDK：npm/PyPI 发布的 TypeScript、Python 与 Go 客户端（Apache 2.0）
+- 代理预付费钱包：预算组、人工审批、原子预留、停止控制
+- OACP 签名工件与 ES256 验证的代理商务授权层
 
 ## 适用场景
 
-- 让 AI agent 代表用户调用第三方服务并由服务端验证其权限范围
-- 多 agent 之间传递并收敛委派权限、生成合规审计记录
-- 为 agentic 支付场景设置预算、审批与即时停止控制
+- AI 代理代表用户执行操作时让服务端核验其权限范围
+- 合规场景下保留代理行为的不可篡改审计记录
+- 为代理发放受策略管控的预付费钱包与支付授权
+- 多级代理委托中的权限衰减与撤销管理
 
 ## 场景标签
 
- · 领域:AI agent 安全/授权基础设施
+ · 领域:AI 代理基础设施/安全与授权
 
 ## 证据(README 行号)
 
 > L57: Grantex is a delegated authorization protocol and reference implementation for AI agents, with open-source SDKs and
 > L59: Grantex complements OAuth 2.0 and MCP: OAuth handles application and user authorization, MCP connects models to too
-> L2: > **Commercial agreement required.** Any organisation must sign a commercial
+> L16: ### AI Agent Authorization and Delegated Access, with Open-Source SDKs
 
 ## 星数曲线
 
@@ -55,4 +56,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-27 · 置信度 mid · 依据 README sha `be964ab0006b` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-28 · 置信度 high · 依据 README sha `427e3f859f44` · [字段定义](../../DATASET.md)*

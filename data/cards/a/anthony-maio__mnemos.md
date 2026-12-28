@@ -2,9 +2,9 @@
 
 ⭐ 33 · Python · MIT · 推送 2026-12-27 · [GitHub](https://github.com/anthony-maio/mnemos) · [官网](https://mnemos.making-minds.ai) · 个人维护
 
-**给编码 agent 提供本地分区记忆的存储层**
+**给编码 agent 提供本地分作用域持久记忆的 MCP 服务**
 
-Mnemos 是面向 coding agent 的 local-first 记忆层，将项目、工作区与全局上下文分 scope 存储于本地 SQLite，重启后可经 CLI 或 MCP 读取同一记录。0.7.0 版本提供显式事实存储、来源溯源、遗忘抑制与批量召回，通过 MCP 兼容 Claude Code、Claude Desktop、Cursor 与 Codex 等宿主。内置 UI 引导宿主配置与健康检查。五个仿生记忆模块（surprisal、mutable_rag、affective、sleep、spreading）默认关闭，需显式 opt-in，作者声明尚无 held-out 基准证明其质量优势。
+Mnemos 是面向编码 agent 的本地优先记忆层：按项目/工作区/全局分作用域隔离存储，基于单写者 SQLite WAL 服务，重启后事实可持久保留，通过 CLI 与 MCP 接口读写与检索，附带 UI 控制平面（预设、健康检查、记忆查看器、反馈记录）。五个仿生记忆模块（surprisal、mutable_rag、affective、sleep、spreading）默认关闭，声明为实验性 opt-in，作者明确表示尚无评测证明其质量优势。需要 Python 3.10+，嵌入用 FastEmbed 本地运行，认知部分可配置本地 Ollama 模型。
 
 ## 筛选速览
 
@@ -20,16 +20,16 @@ Mnemos 是面向 coding agent 的 local-first 记忆层，将项目、工作区�
 
 ## 能力要点
 
-- 项目/工作区/全局三档 scope 的本地 SQLite 持久化记忆
-- MCP 兼容 Claude Code、Claude Desktop、Cursor、Codex 等宿主
-- 记忆可检查：mnemos inspect 可解释某条记忆与任务的相关性
-- 五个仿生实验模块默认关闭，显式 opt-in
+- 本地 SQLite 持久存储，分作用域隔离且跨重启可复现召回
+- MCP 兼容 Claude Code、Cursor、Codex 等 host，UI 引导配置
+- mnemos inspect 提供召回来源与相关性解释
+- 五个仿生模块默认关闭并标注为实验性
 
 ## 适用场景
 
-- 让 Claude Code / Codex 跨会话记住仓库约定与修复经验
-- 需要记忆来源可检查、scope 不互相污染的多项目工作流
-- 在本地离线环境运行 agent 记忆服务
+- 让编码 agent 在会话间保留项目约定与环境约束
+- 排查 agent 记忆为何被召回、来源是否可靠
+- 在本地私有环境下运行 agent 记忆而不依赖托管服务
 
 ## 场景标签
 
@@ -54,4 +54,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-19 · 置信度 high · 依据 README sha `0cc25c54de47` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-28 · 置信度 high · 依据 README sha `ede6edcd1cab` · [字段定义](../../DATASET.md)*

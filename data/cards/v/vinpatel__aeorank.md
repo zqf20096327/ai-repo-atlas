@@ -2,9 +2,9 @@
 
 ⭐ 24 · TypeScript · MIT · 推送 2026-12-27 · [GitHub](https://github.com/vinpatel/aeorank) · [官网](https://aeorank.dev) · 个人维护
 
-**给网站做 AI 可见度体检的 CLI：12 维度评分并生成 8 个 AI 可读文件**
+**扫描网站 AI 可见性的 CLI：0-100 打分并生成 8 个 AI 可读文件**
 
-以 CLI 为核心的 AEO（答案引擎优化）扫描工具：对任意 URL 按 12 个维度（llms.txt、schema.org、AI 爬虫访问、E-E-A-T 等，按 high/medium/low 加权）输出 0–100 分及分项得分与建议，并生成 llms.txt、CLAUDE.md、JSON-LD、AI 版 robots/sitemap 等 8 个文件。提供三种使用方式：npx CLI、GitHub App 的零配置 PR Check（可在 GPTBot 等爬虫被封禁时使 Check 失败）、GitHub Action 的 CI 阈值门禁，另为 Next.js/Astro/Nuxt 等 11 个框架提供插件包，附带实验性托管 Dashboard（免费 1 站点 3 次/月，Pro $29）。MIT 许可，npm 发布版本 0.1.1。
+面向站长与开发者的 AEO 扫描工具：对任意 URL 跑 36 个确定性维度（按 5 大支柱加权），输出 0-100 分与逐维度 JSON 报告，并生成 llms.txt、CLAUDE.md、schema.json、robots-patch.txt 等 8 个 AI 可读文件。提供 CLI、GitHub App（PR Check）与 GitHub Action 三种用法，Action/App 可在 GPTBot 等 AI 爬虫被封禁时使 PR 失败。附 11 个框架插件与实验性 SaaS 仪表盘；不承诺引用结果。
 
 ## 筛选速览
 
@@ -20,16 +20,17 @@
 
 ## 能力要点
 
-- 12 维度加权评分（llms.txt、schema.org、AI 爬虫访问等）并输出 0–100 分
-- 生成 8 个 AI 可读文件：llms.txt、llms-full.txt、CLAUDE.md、schema.json、robots-patch.txt 等
-- GitHub App 零配置 PR Check，GPTBot/ClaudeBot/PerplexityBot/Google-Extended 被封禁时 Check 失败
-- 11 个框架插件（Next.js/Astro/Nuxt/Remix/SvelteKit/Shopify 等）一键生成同套文件
+- 36 个确定性维度按 5 支柱加权评分（权重合计 100）
+- 生成 llms.txt、llms-full.txt、CLAUDE.md、schema.json 等 8 个文件
+- CLI --fail-on-crawler-block / GitHub Action 在 GPTBot、ClaudeBot 等被封禁时使构建失败
+- 提供 Next.js、Astro、Nuxt 等 11 个框架插件与 compare 命令对比两次扫描
 
 ## 适用场景
 
-- 检查我的网站对 AI 搜索引擎爬虫是否可读、可引用
-- 在 CI 里对 PR 做 AEO 评分门禁，爬虫被封就挂掉
-- 给 Next.js/Nuxt 站点批量生成 llms.txt 等面向 LLM 的文件
+- 上线前检查网站对 AI 爬虫的可抓取性与可解析性
+- 在 CI/PR 流程中设置 AEO 分数与爬虫封禁门槛
+- 为 Next.js/Astro 等站点批量生成 llms.txt 与结构化数据
+- 优化前后用 compare 对比两次扫描的分数变化
 
 ## 场景标签
 
@@ -37,9 +38,9 @@
 
 ## 证据(README 行号)
 
-> L20: npx aeorank-cli@0.1.1 scan https://your-site.com
-> L77: ## 12 dimensions (aeorank-cli@0.1.1)
-> L95: |`llms.txt`|Site summary for LLM crawlers (llmstxt.org spec). Agent-docs hygiene, not a citation guarantee.|
+> L29: More people now find answers in ChatGPT, Perplexity, Claude and Google AI Overviews instead of a list of links. Tho
+> L35: Profound, Peec, Otterly, Scrunch, and Athena are **closed monitoring SaaS** (prompt tracking, brand mentions), typi
+> L97: |`llms.txt`|Site summary for LLM crawlers (llmstxt.org spec). Agent-docs hygiene, not a citation guarantee.|
 
 ## 星数曲线
 
@@ -55,4 +56,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-27 · 置信度 mid · 依据 README sha `7829104a4158` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-28 · 置信度 mid · 依据 README sha `b5a33d76bacd` · [字段定义](../../DATASET.md)*

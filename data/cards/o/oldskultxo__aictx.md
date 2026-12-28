@@ -2,9 +2,9 @@
 
 ⭐ 58 · Python · MIT · 推送 2026-12-27 · [GitHub](https://github.com/oldskultxo/aictx) · [官网](https://aictx.org) · 个人维护
 
-**为 AI 编码代理提供仓库级任务连续性运行时，避免每次会话冷启动**
+**给 AI 编码代理做任务协调与决策共享的本地 CLI**
 
-AICTX 是一个仓库本地的连续性运行时：编码代理可通过显式任务 ID 创建、检查点、恢复任务，切换代理时继承可检查的工作状态。保留内容覆盖任务状态（每任务 20 个修订版本、冲突写入报错）、证据分离（报告成功与进程退出分开记录）、漂移抑制（commit/分支/路径变化时压制过期指引）。检查点存储于本地 .aictx/ 目录，需代理主动保存，无云端同步、模型调用与任务调度器；README 声明成本收益需自行测量。
+AICTX 是面向多 AI 编码代理并行的协调层：通过文件预留（team claim 冲突时报错并指出持有者）、任务交接（handoff 携带决策与摘要）、决策记录（decision 关联 Git 路径、理由与回归测试）和本地任务数据库，让 Codex/Claude Code/Copilot 之间能恢复上下文而不互相覆盖工作。本体不做模型调用、无运行时依赖，全部数据本地存放于 Git info/exclude 与 .aictx-decisions/；预留机制是协作式的，shell 直接写入可绕过。以 PyPI 包分发，要求 Python 3.11+ 与 Git，支持 CLI 与 MCP 接入。
 
 ## 筛选速览
 
@@ -16,30 +16,29 @@ AICTX 是一个仓库本地的连续性运行时：编码代理可通过显式�
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |
 | 安装摩擦 | `low` | 无编译、无系统依赖或容器化 |
-| 成熟度 | `idea` | |
+| 成熟度 | — | 结构信号不足 |
 
 ## 能力要点
 
-- 显式任务 ID 的创建、检查点与跨代理恢复流程
-- 证据机制：报告的成功与进程退出分离记录
-- 漂移检测：commit/分支/文件变化时压制过期指引
-- 通过本地 MCP 提供 aictx_transfer 工具
+- 文件预留机制：单 checkout 阻止重叠编辑，跨 worktree 给出集成警告
+- handoff 交接返回已记录的决策与下一步
+- decision 记录将 Git 路径关联到理由与回归测试并可运行 pytest 校验
+- CLI 与 MCP 双接入方式，无运行时依赖、无模型调用
 
 ## 适用场景
 
-- 切换不同编码代理时继承未完成的任务状态
-- 多代理并行开发时避免互相覆盖任务写入
-- 代理崩溃后从最近检查点恢复工作
+- 多个 AI 编码代理并行修改同一仓库时避免互相覆盖
+- 会话用量耗尽后让另一个代理恢复之前任务的决策与进度
+- 把改动的理由和对应回归测试沉淀进代码仓库
 
 ## 场景标签
 
-`Agent 记忆` `编码 Agent` · 领域:Agent 开发
+`Agent 记忆` · 领域:Agent 开发
 
 ## 证据(README 行号)
 
-> L9: **Switch coding agents without losing your place.**
-> L11: A parser fix is blocked. A different agent starts working on billing. Which task should it inherit? AICTX lets the 
-> L34: The first command returns the parser checkpoint. The second creates an independent task. Run `aictx transfer list` 
+> L17: **Local CLI and MCP · Python 3.11+ · No runtime dependencies or model calls by AICTX**
+> L43: In your own trusted Git project, run `aictx setup` once. New integration files stay local using Git info/exclude. C
 
 ## 星数曲线
 
@@ -55,4 +54,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-27 · 置信度 high · 依据 README sha `9b8066e61cc8` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-28 · 置信度 high · 依据 README sha `b9d25f915005` · [字段定义](../../DATASET.md)*

@@ -1,10 +1,10 @@
 # hardenedlinux/SonicBoom
 
-⭐ 60 · C++ · GPL-3.0 · 推送 2026-12-27 · [GitHub](https://github.com/hardenedlinux/SonicBoom) · [官网](https://hardenedvault.com/sonicboom/) · 组织维护 · 中文 README
+⭐ 60 · C++ · GPL-3.0 · 推送 2026-12-27 · [GitHub](https://github.com/hardenedlinux/SonicBoom) · [官网](https://hardenedvault.com/sonicboom/) · 组织维护
 
-**无 Python 的单文件 AI 编译器推理运行时，覆盖七种模态与训练**
+**单 .so 的 C++/CUDA AI 编译器运行时：LLM/图像/视频/TTS/训练七模态推理**
 
-以 C++/CUDA 编写、经 C ABI 暴露并以 GNU Guile 为一等语言的推理与训练运行时，打包为单个 .so 库与 boom CLI。读取 GGUF 模型，覆盖 LLM、图像、视频、TTS、matting、音效与分类七种模态，并支持量化 GGUF 上的 LoRA/QLoRA 训练。通过 boom serve 网关提供 OpenAI 兼容 HTTP 服务与内嵌 Web UI。提供确定性输出（speculation 开关结果逐位一致）与 VRAM 自适应层驻留。提供 Linux x86-64 安装包及 Vulkan 后端构建。
+以 C++23 与 CUDA 编写、经 C ABI 暴露、以 GNU Guile 为一等语言，并通过 OpenAI 兼容 HTTP 服务（boom serve）提供本地推理。单库支持 LLM 生成、图像/视频生成、TTS、抠图、音效与多头分类七类模态，以及在量化 GGUF 上做 LoRA/QLoRA 训练，并有确定性输出与投机解码。安装以 Linux x86-64 的 tarball/Debian 包发布，另有 Vulkan 构建覆盖部分模态。对比数据均来自其自带基准测试脚本。
 
 ## 筛选速览
 
@@ -20,28 +20,27 @@
 
 ## 能力要点
 
-- 单 .so 覆盖 LLM/图像/视频/TTS/matting/foley/分类七种模态与训练
-- OpenAI 兼容 HTTP 服务网关，boom serve 发现模型并提供内嵌 Web UI
-- speculation 开关输出逐位一致，提供种子采样与预热表导出
-- 量化 7B–9B GGUF 上的 QLoRA 训练与 GGUF 量化导出流水线
+- 单一 libsonicboom.so 驱动 LLM、图像、视频、TTS、抠图、音效、分类七类模态
+- boom serve 提供 OpenAI 兼容服务、嵌入式 Web UI 与远程瘦客户端
+- 在量化 7B–9B GGUF 上支持 QLoRA 训练，含 --resume 与 PEFT 导出
+- 发布 Linux x86-64 tarball/Debian 包，另有零 CUDA 依赖的 Vulkan 构建
 
 ## 适用场景
 
-- 在 8 GB 显卡上本地运行大参数量 LLM 与多模态生成
-- 为本地模型部署 OpenAI 兼容推理服务
-- 在消费级 GPU 上对量化模型做 LoRA/QLoRA 微调
-- 在无 CUDA 环境用 Vulkan 运行 LLM 推理
+- 在单张 8 GB 显卡上本地运行大模型推理与图像/视频/TTS 生成
+- 对量化 GGUF 做本地 QLoRA 微调并导出适配器
+- 通过 OpenAI 兼容接口在本地提供模型服务
 
 ## 场景标签
 
-`语音合成` `多模态` `微调` `推理引擎` · 领域:内容生成
+`语音合成` `视频生成` `微调` `推理引擎` · 领域:内容生成
 
 ## 证据(README 行号)
 
 > L6: **An optimized AI compiler. No Python. One `.so`.**
 > L16: SonicBoom is written from the ground up in C++ and CUDA, exposed through a
-> L22:  SonicBoom: fast, exact and lean. The stack runs from Guile, C or an OpenAI-compatible server through one libsonicb
 > L101: - **One gateway.** `boom serve --models-dir DIR` discovers seven model kinds
+> L185: Linux x86-64 packages are published with every release; no build step and no
 
 ## 星数曲线
 
@@ -57,4 +56,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-27 · 置信度 low · 依据 README sha `4f49130ffc68` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-28 · 置信度 mid · 依据 README sha `9d1cc0d9a26d` · [字段定义](../../DATASET.md)*

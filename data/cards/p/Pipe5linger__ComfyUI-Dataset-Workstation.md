@@ -2,9 +2,9 @@
 
 ⭐ 21 · Python · MIT · 推送 2026-12-27 · [GitHub](https://github.com/Pipe5linger/ComfyUI-Dataset-Workstation) · [官网](https://registry.comfy.org/nodes/comfyui-dataset-workstation) · 个人维护
 
-**为角色 LoRA 数据集构建提供 ComfyUI 节点套件与策展工具**
+**为角色 LoRA 训练提供姿态矩阵数据集生成与筛选的 ComfyUI 节点套件**
 
-面向构建角色 LoRA 训练数据集的 ComfyUI 自定义节点套件：包含 8 个节点（2275 姿势矩阵序列器、双通道提示/描述编译器、InsightFace 生物特征剔除门等）、5 层姿势/服装数据集方法论，以及一个 FastAPI 策展工作室（:8886），提供 11 个预置工作流支持 Flux、SDXL、Illustrious、Pony、Z-Image-Turbo 等扩散主干模型。默认 SFW，可选成人内容包通过 civitai.red 分发。安装方式为浅克隆至 ComfyUI custom_nodes 或外部同步。
+面向 ComfyUI 的自定义节点套件，将角色 LoRA 数据集构建拆分为生成、筛选、标注三个阶段：内置 5 层 65 槽位姿态矩阵序列器（合计 2,275 个姿态）与 270 套服装池，双通道输出扩散提示词与正则分离的 .txt 训练标注；筛选环节使用 InsightFace buffalo_l（CPUExecutionProvider）做人脸相似度门控与 Laplacian 方差清晰度剔除；另附 FastAPI Curation Studio（:8886 端口）提供快速筛选、对比审阅与后台 QA。仓库默认 SFW，成人内容包经 civitai.red 单独分发。安装方式为浅克隆进 ComfyUI custom_nodes 目录，支持 Flux、SDXL、Illustrious、Pony、Z-Image-Turbo 等扩散底模。
 
 ## 筛选速览
 
@@ -20,16 +20,17 @@
 
 ## 能力要点
 
-- 2,275 姿势的 5 层确定性矩阵序列器
-- CPU InsightFace 生物特征剔除门
-- FastAPI 策展工作室带光箱筛选与键盘快捷键
-- 11 个用于 Flux/SDXL/Chroma 等的图形验证工作流
+- 5 层 65 槽位姿态矩阵序列器，生成 2,275 个姿态的数据集序列
+- InsightFace buffalo_l 生物特征门控（默认相似度阈值 0.65）与清晰度剔除
+- 8 个图校验的 ComfyUI 工作流模板，覆盖 Flux/SDXL/Chroma 等数据集生成
+- FastAPI Curation Studio 提供键盘快速筛选、SQLite WAL 清单与后台 QA
 
 ## 适用场景
 
-- 生成角色 LoRA 训练数据集
-- 筛选并管理生成的数据集图像
-- 为角色运行姿势矩阵提示生成
+- 为角色 LoRA 训练批量生成结构化姿态数据集
+- 按人脸相似度与清晰度门槛批量剔除不合格渲染图
+- 在 ComfyUI 中切换 Flux、SDXL 等底模生成训练图
+- 用 Studio 界面做图片保留/剔除的人工快速分诊
 
 ## 场景标签
 
@@ -38,7 +39,8 @@
 ## 证据(README 行号)
 
 > L8: A cross-platform, SFW-by-default ComfyUI custom-node suite, deterministic 5-tier pose/wardrobe matrix (`2,275` autho
-> L65: 3. **Dataset Balance & Curation Studio** (`python run_studio.py` / `tools/curation/dataset_450_webui.py`, `http://1
+> L56: The workstation separates **generation**, **curation**, and **captioning** into clean, deterministic stages:
+> L73: 3. **Dataset Balance & Curation Studio** (`python run_studio.py` / `tools/curation/dataset_450_webui.py`, `http://1
 
 ## 星数曲线
 
@@ -54,4 +56,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-25 · 置信度 high · 依据 README sha `125c2dd2e022` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-28 · 置信度 mid · 依据 README sha `5490b3f26964` · [字段定义](../../DATASET.md)*

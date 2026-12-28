@@ -1,10 +1,10 @@
 # dev-aly3n/aipager
 
-⭐ 25 · Python · MIT · 推送 2026-12-27 · [GitHub](https://github.com/dev-aly3n/aipager) · [官网](https://aipager.run) · 个人维护
+⭐ 25 · Python · MIT · 推送 2026-12-27 · [GitHub](https://github.com/dev-aly3n/aipager) · [官网](https://aipager.run) · 个人维护 · 中文 README
 
-**在 Telegram 手机端远程操控本机 Claude Code 会话**
+**在手机 Telegram 上远程控制本机 Claude Code 会话的工具**
 
-在用户自己的电脑上运行守护进程，通过 Telegram Bot 传递消息与 Claude Code 终端会话交互：每轮生成一张自编辑卡片展示工具调用、成本与改动，支持回合中插入消息、按钮式权限应答、Ask/Auto/Full access 三种权限模式、群组协作（成员角色与目录隔离）、15 种界面语言及 Mini App 仪表盘。会话运行于 dtach 中，终端关闭后仍存活；无中间服务器，不开放端口。支持 curl/uv/pipx/Homebrew/Nix/Snap/Docker 安装，需本机已登录 Claude Code 及自建 Telegram Bot。
+aipager 是一个运行在用户自己电脑上的 Python 守护进程，把 Claude Code 终端会话接入 Telegram：用户在 Telegram 发送消息，由其注入到本机终端中的 Claude Code 会话；每个回合生成一张自编辑消息卡片，展示工具调用、上下文、成本与改动行。权限询问以按钮形式回流，支持 Ask/Auto/Full access 三种权限模式；可加入群组并为成员分配 owner/admin/user/read_only 角色，按角色限制可运行的工具与目录范围。依赖 Claude Code 与一个自建 Telegram bot，通过 hooks 与 dtach 保持会话存活，无需自建服务器或开放端口。提供 15 种界面语言与 Telegram Mini App 仪表盘。
 
 ## 筛选速览
 
@@ -20,20 +20,20 @@
 
 ## 能力要点
 
-- 每轮一张自编辑卡片，实时显示工具调用、上下文、成本与改动
-- 群组协作：owner/admin/user/read_only 四种角色与目录隔离，操作入审计日志
-- dtach 会话持久化，终端关闭或 SSH 断开后继续运行
-- 三种权限模式（/mode）随时切换，权限提示按钮化应答
+- Telegram 消息实时注入 Claude Code 会话，回合中可插话
+- 权限询问按钮化与 Ask/Auto/Full access 三种权限模式
+- 群组协作：按角色控制工具权限与成员根目录
+- 基于 dtach 的会话存活，关闭终端/SSH 断开不影响运行
 
 ## 适用场景
 
-- 离开电脑时用手机跟进并指挥 Claude Code 任务
-- 团队群内共享 Claude Code 会话并按角色控制权限
-- 在 VPS/NAS/树莓派上以 Docker 方式托管会话
+- 在外出时用手机继续操控家里电脑上的 Claude Code
+- 团队共享一个 bot，按角色协作运行编码任务
+- 在 VPS/NAS/树莓派上通过 Docker 跑远程会话
 
 ## 场景标签
 
-`编码 Agent` `AI 助手` · 领域:编码与开发
+`编码 Agent` · 领域:编码与开发
 
 ## 证据(README 行号)
 
@@ -55,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-27 · 置信度 mid · 依据 README sha `27478d233c2f` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-28 · 置信度 mid · 依据 README sha `20afb7b875f9` · [字段定义](../../DATASET.md)*

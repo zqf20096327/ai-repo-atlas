@@ -2,15 +2,15 @@
 
 ⭐ 26 · TypeScript · MIT · 推送 2026-12-26 · [GitHub](https://github.com/Huskyauto/VisionClaw-Agent-Public-Release) · [官网](https://agenticcorporation.net) · 个人维护
 
-**多租户自托管 AI agent 工作区：接自有 API key 运行多智能体**
+**自托管多租户 AI agent 工作区平台，自带密钥接入多家模型**
 
-自托管（self-hosted）、自带密钥（BYO-keys）的多租户 AI agent 工作区，README 声明包含 18 个角色、429 个工具、68 个技能、104 个核心模型声明等平台能力，并覆盖路由、预算断路器、权限检查点、密钥验证与零数据保留决策等机制。仓库导出脱敏后的源码，明确声明源码推送不等于应用部署或平台认证；文档为按日期递增的更新日志式记录。
+一个自托管（self-hosted）的多租户 AI agent 工作区平台，README 描述其包含 18 个 persona、430 个工具、68 个技能、108 个声明接入的模型，采用 BYO-keys（用户自带 API 密钥）方式运行。平台覆盖定期任务调度（周报剪辑、周五就绪检查）、支出审批与限额、任务台账、Google Drive 文件集成、Discord/Telegram 通道、模型路由与故障转移、3-lane 前沿模型评审团（jury）等机制。仓库声明仅导出脱敏源码，非完整部署或平台认证。面向自托管运行个人/团队 agent 工作区的用户。
 
 ## 筛选速览
 
 | 维度 | 判定 | 备注 |
 |---|---|---|
-| AI 角色 | `ai-native` | 本体是模型或模型工具 |
+| AI 角色 | `ai-ecosystem` | LLM/agent 周边工具 |
 | 许可风险 | `permissive` | MIT |
 | 部署形态 | `self-host` | docker 或自建部署 |
 | 模型依赖 | locked-api |  |
@@ -20,25 +20,26 @@
 
 ## 能力要点
 
-- 多租户 + 自托管 + BYO-keys 的 agent 工作区
-- 声明 18 personas / 429 tools / 68 skills / 104 core AI models
-- 内置预算断路器、consequential-action 检查点与 fail-closed 权限机制
-- 仓库仅导出脱敏源码，不含客户数据与凭据
+- 多租户 agent 工作区，BYO-keys 自带模型密钥
+- 3-lane 模型评审团与自动路由、故障转移机制
+- 支出审批、限额与检查点等权限控制机制
+- 支持 Discord/Telegram 通道与 Google Drive 集成
 
 ## 适用场景
 
-- 自托管一套多租户 agent 工作区并接入自己的模型 API key
-- 需要多角色 agent 与工具编排的团队协作场景
-- 对 agent 支出、权限与敏感操作检查点有管控需求的部署
+- 自托管一套多租户 agent 工作区管理定时内容生产任务
+- 按租户隔离地接入多家 LLM 密钥并控制支出
+- 通过 Discord/Telegram 与后台 agent 交互
 
 ## 场景标签
 
-`多智能体` `Agent 框架` · 领域:Agent 开发
+`模型网关` `多智能体` `Agent 框架` · 领域:Agent 开发
 
 ## 证据(README 行号)
 
-> L1: # VisionClaw Agent
-> L41:  summary. This repository exports eligible sanitized source only—not private
+> L16: - **Jury, backups and fixes:** owner jury on direct OpenAI, Anthropic and xAI
+> L26: - **Claude 5.6 & GPT-6.3 Astra Standing Jury + Sonnet 5.6 Reasoning (GPT-6 Luna Workhorse Preserved):**
+> L116:  enforced the 128-tool provider API cap (`capToolsForProviderApi`), bound
 
 ## 星数曲线
 
@@ -54,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-25 · 置信度 low · 依据 README sha `d388bff101f7` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-28 · 置信度 low · 依据 README sha `ff2258b6e8d0` · [字段定义](../../DATASET.md)*

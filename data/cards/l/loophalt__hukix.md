@@ -2,9 +2,9 @@
 
 ⭐ 26 · Python · MIT · 推送 2026-12-27 · [GitHub](https://github.com/loophalt/hukix) · [官网](https://hukix.dev) · 组织维护
 
-**终端编码 Agent：一条提示生成可部署网站与应用并内置安全扫描**
+**终端编码 agent：一个提示词生成 SEO 就绪的网站与应用**
 
-以 Python 3.10+ 标准库实现的终端编码 Agent，流程为：接收单条提示后规划项目、选择脚手架、写文件、执行构建、自修复错误，并调用内置的 Loophalt 安全扫描器后才结束。支持读取任意 URL 先做站点画像（技术栈、SEO、站点地图、联系人）再生成代码。零第三方依赖，通过 API key 接入托管模型，或经 Ollama/LM Studio/llama.cpp/vLLM 预设运行本地模型；--offline 模式阻断外联、仅接受环回地址端点。支持从 Claude Code、Cursor 等其他编码 Agent 导入既有配置。
+在终端运行的编码 agent，接收单个提示词后完成项目规划、脚手架选择、文件生成、构建执行、错误自修复，并用内置的 Loophalt 安全扫描器扫描结果。可读取给定 URL 对目标站点做技术栈/SEO 画像后再生成。零依赖，仅用 Python 3.10+ 标准库实现，支持托管与本地共 10 余种模型后端，提供 REPL 会话、子 agent、技能/命令/插件包扩展、离线模式与会话管理，另带从 Claude Code、Codex、Cursor 等其他编码 agent 导入既有配置的功能。
 
 ## 筛选速览
 
@@ -20,25 +20,27 @@
 
 ## 能力要点
 
-- 单提示全流程：规划→脚手架→构建→自修复→安全扫描
-- 零依赖，仅用 Python 3.10+ 标准库实现
-- 四种本地模型预设与 --offline 离线模式（阻断外联与托管供应商）
-- hukix import 从 Claude Code/Codex/Cursor 等迁移配置
+- 单提示词完成 plan→scaffold→build→自修复→安全扫描的全流程
+- 内置 Anthropic/OpenAI 及 Gemini、DeepSeek、Groq、AWS Bedrock 等 10+ 托管后端与 Ollama/LM Studio/llama.cpp/vLLM 四个本地预设
+- --offline 离线模式阻断出站网络并拒绝所有托管 provider
+- 支持技能/命令/子 agent/插件包扩展及从 Claude Code、Cursor、Aider 等导入配置
 
 ## 适用场景
 
-- 从一条提示生成 SEO 就绪的落地页或完整网站
-- 离线环境下用本地模型做代码生成与安全扫描
-- 把已有的 Claude Code/Cursor 配置迁到 Hukix
+- 用一句话生成带 SEO 配置的落地页或完整应用
+- 离线环境下用本地开源模型做代码生成
+- 把已有编码 agent 的配置迁移到本工具
+- 生成后自动做安全扫描与代码地图/健康检查
 
 ## 场景标签
 
-`编码 Agent` `代码审查` · 领域:编码与开发
+`编码 Agent` · 领域:编码与开发
 
 ## 证据(README 行号)
 
 > L9: Hukix is a terminal coding agent (Claude Code-style) built around one
-> L13: zero-dependency security scanner — and only then calls the job done.
+> L11: scaffold, writes the files, runs the build, fixes its own errors, scans
+> L17: Zero dependencies. Python 3.10+ standard library only. Bring your own
 
 ## 星数曲线
 
@@ -54,4 +56,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-26 · 置信度 mid · 依据 README sha `ceba8d704edc` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-28 · 置信度 mid · 依据 README sha `ef55f14dce3b` · [字段定义](../../DATASET.md)*

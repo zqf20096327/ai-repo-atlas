@@ -2,9 +2,9 @@
 
 ⭐ 96 · 推送 2026-12-27 · [GitHub](https://github.com/rishabhmisra/News-Headlines-Dataset-For-Sarcasm-Detection) · 个人维护
 
-**面向讽刺检测任务的新闻标题标注数据集（28,619 条）**
+**面向讽刺检测任务的三万条新闻标题标注数据集**
 
-用于讽刺检测任务的新闻标题数据集，从 TheOnion 采集讽刺标题、从 HuffPost 采集非讽刺标题，共 28,619 条记录（讽刺 13,635 条、非讽刺 14,984 条）。每条记录含 is_sarcastic、headline、article_link 三个字段，以 JSON Lines 格式提供并附带 Python 读取示例。相比基于标签监督的 Twitter 数据集，标题由专业人员撰写、语言正式、自包含，标注噪音更低。数据集配套 AI Open 论文，也可在 Kaggle 与 Hugging Face Hub 获取。
+从 TheOnion（讽刺类标题）与 HuffPost（真实新闻标题）两个网站收集的新闻标题数据集，共 28,619 条记录，每条含 is_sarcastic 标签、headline 文本与原文链接三个字段，以 JSON Lines 格式发布。README 提供 Python 读取示例、与 Semeval Twitter 数据集的统计对比表、两类标题的词云可视化及学术论文引用条目。数据以标签质量与文本规范程度相对 Twitter 噪声数据集更低为特点。
 
 ## 筛选速览
 
@@ -20,16 +20,16 @@
 
 ## 能力要点
 
-- 28,619 条标注记录，讽刺/非讽刺两类各约半数
-- 三字段结构：is_sarcastic、headline、article_link
-- 以 JSON Lines 发布，附 Python json.loads 读取代码
-- 配套 AI Open 论文，并在 Kaggle 与 Hugging Face Hub 分发
+- 28,619 条记录（13,635 条讽刺 / 14,984 条非讽刺），标注为 is_sarcastic 0/1
+- 数据来源为 TheOnion 与 HuffPost 的新闻标题，以 JSON Lines 格式发布
+- 每条记录附原文链接（article_link），可用于收集补充数据
+- 提供 json.loads 读取示例与词云探索图
 
 ## 适用场景
 
-- 训练与评估讽刺检测模型
-- 作为替代含噪 Twitter 数据的文本分类数据源
-- 构建补充数据时通过 article_link 回溯原始文章
+- 训练或评估讽刺检测分类模型
+- 为 NLP 教学与实验准备标注语料
+- 对比新闻标题与 Twitter 文本在词向量覆盖率上的差异
 
 ## 场景标签
 
@@ -37,9 +37,9 @@
 
 ## 证据(README 行号)
 
-> L1: # News-Headlines-Dataset-For-Sarcasm-Detection
+> L7: To overcome the limitations related to noise in Twitter datasets, this **Headlines dataset for Sarcasm Detection** i
 > L14: ## Data
-> L42: |# Records|28,619|3,000|
+> L17: * ```is_sarcastic```: 1 if the record is sarcastic otherwise 0
 
 ## 星数曲线
 
@@ -55,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-24 · 置信度 high · 依据 README sha `a19efff1088a` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-28 · 置信度 high · 依据 README sha `a6d108649433` · [字段定义](../../DATASET.md)*

@@ -2,9 +2,9 @@
 
 ⭐ 53 · Rust · MIT · 推送 2026-12-27 · [GitHub](https://github.com/mlimarenko/IronRAG) · 个人维护 · 中文 README
 
-**自托管团队文档搜索与问答系统，带引用溯源**
+**自托管团队文档搜索问答系统，答案带来源引用**
 
-基于 Rust 后端、PostgreSQL/pgvector 与 Redis 的自托管文档搜索与问答系统：上传文档后可检索原文片段，或通过 grounded_answer 生成带引用的答案；提供 Web 应用、REST API 与 MCP 接口，供团队成员和 AI 客户端调用。支持 Docker Compose 与 Kubernetes 部署（安装器提供 micro/small 等内存档位），通过连接器同步 BookStack、Confluence、YouTrack、Git 仓库，模型按任务绑定，扫描与图片处理需绑定 Vision 模型到 extract_text。MIT 许可。
+自托管的知识库检索与问答服务：通过 Web 应用、REST API 或 MCP 客户端检索文档并提问，grounded_answer 生成带引用的答案，也可返回原文片段。后端为 Rust，存储层使用 PostgreSQL 与 pgvector 保存文档、向量与图，Redis 缓存，前端 React；提供 Docker Compose 单机安装脚本与 Kubernetes/Helm 部署文档，内置 BookStack、Confluence、YouTrack、Git 仓库连接器同步内容。安装器支持 memory profile（micro/small）选择。
 
 ## 筛选速览
 
@@ -20,27 +20,26 @@
 
 ## 能力要点
 
-- grounded_answer 生成带引用的答案，可追溯原文片段
-- MCP API 供 AI 客户端直接调用搜索与问答
-- 连接器同步 BookStack/Confluence/YouTrack/Git 仓库
-- Docker Compose 与 Kubernetes 两种部署路径，安装器含容量规划
+- grounded_answer 生成带引用的答案，可检索片段并阅读原文
+- Web 应用、REST API 与 MCP 客户端三种接入方式
+- PostgreSQL+pgvector 存储文档、向量与图，S3 兼容对象存储存原文件
+- 提供 Docker Compose 安装脚本与 Kubernetes/Helm 部署路径
 
 ## 适用场景
 
-- 团队自托管知识库，检索内部文档并获得带出处引用的答案
-- 让 AI agent 通过 MCP 接入企业文档检索
-- 同步 Confluence/YouTrack 等工具内容到统一知识库
-- 上传扫描件与图片并提取文本进入检索
+- 团队自托管知识库，文档问答并保留来源引用
+- 通过 MCP 让 AI agent 接入企业文档检索
+- 同步 Confluence/BookStack/YouTrack/Git 内容到统一搜索
 
 ## 场景标签
 
-`RAG` `文档问答` `文档解析` · 领域:知识与检索
+`文档问答` · 领域:知识与检索
 
 ## 证据(README 行号)
 
-> L16: MCP client. Use `grounded_answer` for an answer with citations, or search for
-> L12:  MCP API
-> L23: For a small installation on one host, start with Docker Compose, **4 vCPU and
+> L17: Search your documents and ask questions in the web app, over REST or from an
+> L18: MCP client. Use `grounded_answer` for an answer with citations, or search for
+> L56: PostgreSQL with pgvector stores documents, vectors and the graph. Original
 
 ## 星数曲线
 
@@ -56,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-19 · 置信度 high · 依据 README sha `be268265e94b` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-28 · 置信度 high · 依据 README sha `6d0ae5f6d526` · [字段定义](../../DATASET.md)*

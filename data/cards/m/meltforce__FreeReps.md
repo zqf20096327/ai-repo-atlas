@@ -2,9 +2,9 @@
 
 ⭐ 40 · Go · MIT · 推送 2026-12-26 · [GitHub](https://github.com/meltforce/FreeReps) · [官网](https://freereps.meltforce.org/) · 个人维护
 
-**自托管健康数据服务器：聚合多源数据并以 MCP 供 LLM 使用**
+**自托管健康数据服务器：聚合健康指标并以 MCP 供 LLM 查询**
 
-自托管服务器，从 Apple Health、Oura、Withings、Hevy、openGym、Alpha Progression 收集健康与训练数据，持久化到 PostgreSQL + TimescaleDB，通过 Web 仪表盘提供任意指标相关性分析、睡眠、训练、趋势可视化，并将数据暴露为 MCP 服务器供 LLM 调用。Go 单二进制 + 内嵌前端，Docker Compose 部署，默认通过 Tailscale 提供认证与 TLS；配套 iOS 应用同步 HealthKit 数据，数据保留在用户自己的服务器上。
+自托管服务器，从 Apple Health（经 iOS 应用）、Oura、Withings、Hevy 等来源收集健康与训练数据，存入 PostgreSQL + TimescaleDB，通过 Web 仪表盘可视化：每日概览、任意指标间相关性探索（Pearson r）、睡眠图、营养与运动分析等。以 MCP server 形式（mcp-go，stdio + Streamable HTTP）向 LLM 暴露数据。Go 单二进制 + Docker Compose 部署，默认经 Tailscale 认证。
 
 ## 筛选速览
 
@@ -20,17 +20,17 @@
 
 ## 能力要点
 
-- 将健康数据暴露为 MCP 服务器（stdio + Streamable HTTP），供 Claude Desktop 等 LLM 客户端调用
-- 相关性浏览器：任意两指标散点图叠加 Pearson r 及四阶滞后重算
-- 多数据源查询时去重，按可配置的来源优先级合并
-- Tailscale (tsnet) 零配置 TLS 与身份认证，无遥测外发
+- 从 Apple Health、Oura、Withings、Hevy 等多来源聚合数据并做查询时去重
+- 相关性探索器：任意指标配对、散点图、Pearson r 与四个滞后点的 r
+- MCP server 接口（stdio + Streamable HTTP）供 LLM 客户端访问
+- Go 单二进制内嵌 Web UI，Docker Compose 部署，隐私数据留在自托管服务器
 
 ## 适用场景
 
-- 把 Apple Watch、Oura 等设备数据汇总到自己控制的服务器上
-- 用 LLM 通过 MCP 查询和解读自己的健康数据
-- 探索不同健康指标之间的相关性
-- 家庭实验室 (homelab) 中自托管健康数据仪表盘
+- 把 Apple Health / Oura 等健康数据集中到自己的服务器并长期保存
+- 在仪表盘上探索不同健康指标之间的相关性
+- 让 Claude 等 LLM 客户端通过 MCP 查询和解读自己的健康数据
+- 家庭实验室（homelab）环境中的私有健康数据中枢
 
 ## 场景标签
 
@@ -40,7 +40,8 @@
 
 > L7: it through a web dashboard with freely configurable correlations, and exposes it
 > L8: as an MCP server for LLMs.
-> L104: - **Data over scores** — Raw data + visualization + LLM instead of proprietary algorithms.
+> L107: - **Data over scores** — Raw data + visualization + LLM instead of proprietary algorithms.
+> L120: |MCP|mcp-go, stdio + Streamable HTTP|
 
 ## 星数曲线
 
@@ -56,4 +57,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-26 · 置信度 mid · 依据 README sha `d30af65b8575` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-28 · 置信度 mid · 依据 README sha `372ec2d7315c` · [字段定义](../../DATASET.md)*

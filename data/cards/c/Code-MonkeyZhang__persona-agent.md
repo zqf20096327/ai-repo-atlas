@@ -2,9 +2,9 @@
 
 ⭐ 26 · TypeScript · MIT · 推送 2026-12-27 · [GitHub](https://github.com/Code-MonkeyZhang/persona-agent) · [官网](https://code-monkeyzhang.github.io/persona-agent/) · 个人维护 · 中文 README
 
-**面向普通用户的 AI 角色扮演 Personal Agent 桌面/移动应用**
+**结合 AI 角色扮演的全平台 Personal Agent 桌面/移动应用**
 
-Persona Agent 将 AI 角色扮演与 Personal Agent 功能结合：用户可定制角色性格、立绘、对话背景与声线，聊天与立绘界面可切换，角色按情绪切换表情。内置人设上下文与长期记忆系统，配有可视化记忆管理页。通过 Agent 商城一键安装角色模板、Skill、MCP 工具与小应用，可接入网易云音乐、Notion、GitHub 等服务。提供 macOS/Windows 安装包及 iOS/Android 客户端，手机扫码配对桌面端，经 Cloudflare Tunnel 不限局域网。语音合成由 MiniMax TTS 驱动，支持录制音频克隆声音。
+一个将 AI 角色扮演与个人 Agent 结合的客户端应用，覆盖 macOS、Windows、iOS、Android。角色支持自定义性格、立绘、对话背景与声线，并具备长期记忆与自动上下文压缩；Agent 可接入外部工具（音乐播放、Notion、GitHub 等），内置 Agent 商城一键安装角色模板、Skill、MCP 工具与小应用。桌面端通过 GitHub Releases 安装包分发，移动端经 Cloudflare Tunnel 扫码配对桌面端，多端状态实时同步。
 
 ## 筛选速览
 
@@ -16,30 +16,30 @@ Persona Agent 将 AI 角色扮演与 Personal Agent 功能结合：用户可定�
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |
 | 安装摩擦 | `low` | 无编译、无系统依赖或容器化 |
-| 成熟度 | — | 结构信号不足 |
+| 成熟度 | `idea` | |
 
 ## 能力要点
 
-- 全平台客户端：macOS、Windows、iOS（App Store）、Android（APK）
+- 角色性格、立绘、对话背景与专属声线（含语音克隆）自由定制
 - 长期记忆系统与可视化记忆管理页，上下文自动压缩
-- Agent 商城一键安装角色模板、Skill、MCP 工具、Agent App
-- MiniMax TTS 驱动语音合成并支持音频克隆声音
+- Agent 商城一键安装角色模板、Skill、MCP 工具与 Agent App
+- 移动端扫码配对桌面端，消息与状态多端实时同步
 
 ## 适用场景
 
-- 定制带立绘与专属声线的 AI 角色日常聊天陪伴
-- 让角色通过 MCP 工具操作 Notion、GitHub 等事务
-- 手机扫码远程连接桌面端，随时接着聊
+- 创建可长期陪伴的 AI 角色并切换聊天与立绘界面
+- 让角色代为处理日常事务如放歌、管理 Notion 笔记
+- 通过手机随时随地继续与桌面端角色的对话
 
 ## 场景标签
 
-`聊天机器人` `Agent 记忆` `语音合成` · 领域:Agent 开发
+`Agent 记忆` `语音合成` `聊天机器人` · 领域:Agent 开发
 
 ## 证据(README 行号)
 
 > L12: **Persona是一个结合AI角色扮演和Personal Agent的应用，支持 macOS、Windows、iOS 和 Android 全平台客户端。**
 > L18: - **创建属于自己的AI角色，聊天和立绘界面自由切换**：自由定制多位角色的性格、立绘、对话背景和专属声线。可以随时在经典的聊天软件界面和立绘界面中切换。角色会根据对话情绪自动切换表情并开口回应；
-> L22: - **真正能干活的扩展工具生态，让TA介入你的日常**：除了正常聊天，角色还能直接介入日常事务，接入网易云音乐给你放歌切歌、连接 Notion 和 GitHub 处理笔记与代码。内置 Agent 商城涵盖角色模板、Skill、M
+> L78: 1. **跟着引导配好模型**：首次启动会自动打开设置向导，按提示选择模型供应商并填入 API Key（常用供应商已置顶，应用内置初始 Agent，配完直接就能开聊）。
 
 ## 星数曲线
 
@@ -55,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-20 · 置信度 high · 依据 README sha `976ba80737bc` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-28 · 置信度 high · 依据 README sha `5dbc4b6819dd` · [字段定义](../../DATASET.md)*

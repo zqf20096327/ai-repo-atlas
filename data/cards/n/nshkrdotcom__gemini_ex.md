@@ -1,10 +1,10 @@
 # nshkrdotcom/gemini_ex
 
-⭐ 36 · Elixir · MIT · 推送 2026-12-26 · [GitHub](https://github.com/nshkrdotcom/gemini_ex) · 组织维护
+⭐ 36 · Elixir · MIT · 推送 2026-12-26 · [GitHub](https://github.com/nshkrdotcom/gemini_ex) · 个人维护
 
-**Elixir 开发者接入 Google Gemini API 的客户端库**
+**面向 Elixir 开发者的 Google Gemini API 客户端库**
 
-为 Elixir/BEAM 生态提供的 Gemini API 客户端库，同时支持 AI Studio API key 与 Vertex AI OAuth/服务账号两种认证。提供自动多轮工具调用循环、SSE 流式、WebSocket Live API、文件上传、RAG 存储、批量请求、微调管理、Imagen/Veo 图像视频生成、嵌入向量、上下文缓存、结构化 JSON 输出，内置限流重试与遥测。要求 Elixir 1.17+，通过 mix.exs 依赖引入。
+Google Gemini API 的 Elixir 客户端，同时支持 AI Studio API key 与 Vertex AI OAuth/服务账号双认证。提供自动多轮工具调用循环、SSE 流式输出、WebSocket 实时会话、结构化 JSON 输出、上下文缓存、文件与 RAG 存储 API、批量请求、微调管理、Imagen/Veo 图像视频生成及内置遥测与限流。通过 mix.exs 依赖引入，要求 Elixir 1.17 及以上。
 
 ## 筛选速览
 
@@ -20,27 +20,26 @@
 
 ## 能力要点
 
-- 双认证：Gemini API key 与 Vertex AI OAuth/服务账号/ADC
-- 自动多轮工具调用循环与内置搜索/URL 上下文/代码执行工具
-- SSE 流式与 WebSocket Live API 双向会话，含原生音频
-- 内置限流、并发门控、重试与遥测
+- 自动多轮工具调用循环与 Gemini 3 内置工具（Google Search、URL Context、Code Execution）
+- AI Studio 与 Vertex AI 双认证，含 ADC 自动发现与容器凭据支持
+- SSE 流式与 WebSocket Live API 双向实时会话
+- 内置限流、重试、并发门控与遥测
 
 ## 适用场景
 
-- 在 Elixir 应用中生成文本与结构化 JSON 输出
-- 构建带工具调用的多轮 Agent 流程
-- 接入 Gemini Live 做实时语音/视频交互
-- 通过 Files API 与 File Search Stores 搭建 RAG 工作流
+- 在 Elixir/Phoenix 应用中接入 Gemini 生成文本与结构化输出
+- 为应用构建多轮工具调用 Agent 流程
+- 通过 Files API 与 File Search Stores 实现多模态与 RAG 工作流
+- 利用 Live API 构建实时语音交互功能
 
 ## 场景标签
 
- · 领域:LLM 基础设施/API 客户端
+`Agent 框架` · 领域:Agent 开发
 
 ## 证据(README 行号)
 
-> L12: A comprehensive Elixir client for Google's Gemini AI API with dual authentication support, advanced streaming capab
-> L18: - **Dual Authentication**: Seamless support for both Gemini API keys and Vertex AI OAuth/Service Accounts
-> L56: Requires Elixir 1.17 or later (including the Altar dependency).
+> L10: A comprehensive Elixir client for Google's Gemini AI API with dual authentication support, advanced streaming capab
+> L16: - **Dual Authentication**: Seamless support for both Gemini API keys and Vertex AI OAuth/Service Accounts
 
 ## 星数曲线
 
@@ -56,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-20 · 置信度 high · 依据 README sha `f27856bb4235` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-28 · 置信度 high · 依据 README sha `20d47f95f25a` · [字段定义](../../DATASET.md)*

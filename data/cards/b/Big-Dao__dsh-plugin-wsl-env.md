@@ -1,10 +1,10 @@
 # Big-Dao/dsh-plugin-wsl-env
 
-⭐ 27 · JavaScript · MIT · 推送 2026-12-27 · [GitHub](https://github.com/Big-Dao/dsh-plugin-wsl-env) · [官网](https://github.com/Big-Dao/dsh-plugin-wsl-env#readme) · 组织维护 · 中文 README
+⭐ 27 · JavaScript · MIT · 推送 2026-12-27 · [GitHub](https://github.com/Big-Dao/dsh-plugin-wsl-env) · [官网](https://github.com/Big-Dao/dsh-plugin-wsl-env#readme) · 个人维护 · 中文 README
 
-**让 DeepSeek Harness 桌面端在 WSL 发行版内执行命令与文件操作的插件**
+**让 DeepSeek Harness 桌面应用在 WSL 发行版内执行命令与文件操作的插件**
 
-dsh-plugin-wsl-env 是 DeepSeek Harness（DSH）桌面应用的插件：UI 与模型调用留在 Windows，shell 命令、文件读写、搜索与 GUI 终端路由进 WSL 2 发行版的登录 shell 与 ext4，经单一 wsl.exe stdio 管道通信，不装常驻服务、不开监听端口。沙箱用发行版内 bubblewrap（含 systemd 用户作用域，缺失时回退逐命令隔离并失败关闭），支持 denyReads、socket/network 隔离，侧边栏提供策略卡、诊断与健康检查。面向在 Windows 桌面编码代理中开发 WSL 2 仓库的开发者。
+面向使用 Windows 桌面版 DeepSeek Harness（DSH）开发 WSL 2 仓库的用户：插件通过单个 wsl.exe stdio 管道把 shell 命令、文件读写和 GUI 终端路由到发行版内部（ext4），UI 与模型调用留在 Windows。内置静态 musl 常驻代理直接读写 ext4；沙箱用发行版内的 bubblewrap + systemd 用户作用域实现，支持 denyReads、socketIsolation、networkIsolation，缺失时回退到逐命令隔离并 fail-closed。提供侧边栏策略卡片、诊断面板与 npx 预检命令；无守护进程、无开放端口。
 
 ## 筛选速览
 
@@ -20,16 +20,16 @@ dsh-plugin-wsl-env 是 DeepSeek Harness（DSH）桌面应用的插件：UI 与�
 
 ## 能力要点
 
-- 命令与文件在发行版 ext4 内直接执行，避免 9p 共享开销
-- bubblewrap 内核级沙箱与凭据隔离，缺失时失败关闭
-- 侧边栏 Policy Card 切换 Standard/Balanced/Strict 沙箱姿态并可一键安装 bubblewrap
-- 零守护进程、零开放端口，经 wsl.exe stdio 管道通信
+- 命令/文件/GUI 终端在发行版 ext4 内执行，UI 留在 Windows
+- bubblewrap + systemd 内核级沙箱，支持 denyReads 与网络隔离
+- 零守护进程、零开放端口，经单条 wsl.exe stdio 管道通信
+- 侧边栏 Policy Card 切换沙箱策略并一键安装 bubblewrap
 
 ## 适用场景
 
-- 在 Windows 的 DSH 桌面应用中打开并开发 WSL 2 发行版里的仓库
-- 让编码代理的 shell 命令运行在 POSIX 登录 shell 而非 PowerShell
-- 对代理会话做内核级沙箱隔离并隐藏 .ssh/.env 等敏感文件
+- 在 Windows 上用 DSH 桌面应用开发 WSL 2 内的代码仓库
+- 让编码 agent 的命令运行在 POSIX shell 而非 CMD/PowerShell
+- 需要对 agent 会话做内核级沙箱与凭据隔离
 
 ## 场景标签
 
@@ -55,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-27 · 置信度 high · 依据 README sha `8ef0f8396627` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-28 · 置信度 high · 依据 README sha `f5eadc6b5065` · [字段定义](../../DATASET.md)*

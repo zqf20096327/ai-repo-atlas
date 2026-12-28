@@ -2,9 +2,9 @@
 
 ⭐ 35 · Go · MIT · 推送 2026-12-27 · [GitHub](https://github.com/Coff0xc/catchclaw) · [官网](https://github.com/Coff0xc/catchclaw) · 个人维护 · 中文 README
 
-**企业级 AI agent 风险工作台：审计暴露面、授权与修复有效性**
+**企业 AI agent 风险核查工作台：审计暴露面、授权与修复**
 
-以 Go 实现的本地工作台，为每个 AI 部署（如 MCP 服务）建立案例档案：审查运行版本与业务检查、分配待办、追踪回滚后哪些案例重新打开；可回放工具调用的授权链、执行记录与独立业务回执，核对 agent 是否越权、模型或工具变更影响哪些任务。默认本地内存会话，练习用合成数据；提供 CI ZIP 包、源码运行与单文件 HTML 查看器三种入口，另有独立的 runtime 服务接收事件源导出。
+Go 编写的本地工作台，围绕 AI 部署建立案例（case）：核查运行版本、依赖与授权状态，追踪工具调用的授权、执行记录与独立业务回执，区分已修复/未修复/未知版本，并在回滚后重新打开案例。桌面工作台、durable 运行时与导出连接器打包为 Windows/macOS/Linux ZIP；浏览器与回环 Go 服务通信，默认会话本地内存运行，练习使用合成数据，不修改客户部署或不经授权采集。
 
 ## 筛选速览
 
@@ -20,16 +20,17 @@
 
 ## 能力要点
 
-- 按部署建案例，追踪升级、回滚与案例重开
-- 回放工具调用的授权、执行记录与独立业务回执
-- AI 安全验收：对比组件清单、策略与导入评测的本地重算
-- 本地循环回送 Go 服务运行，支持离线审查与调度检查
+- 每个部署一个案例：版本核查、负责人指派、回滚后自动重开
+- 追踪工具调用的授权、委托、执行与独立业务回执链
+- supply-review 命令生成机器可读或双语 HTML 补丁证据报告
+- 发布验收：本地重算组件清单、策略与导入评测，逐条给出证据强度与控制满足两个结论
 
 ## 适用场景
 
-- 排查哪几个 MCP 部署仍运行受影响版本、谁负责升级
-- 核查 agent 是否超出授权额度或权限范围
-- 发布评审中核验 AI 安全声明是否有证据支撑
+- 盘点哪些 AI 部署仍在运行受影响版本、该由谁升级
+- 核查 agent 是否越权执行操作（如退款/审批）
+- 审查工具或模型变更影响了哪些任务
+- 离线复核签名发布包的安全验收声明
 
 ## 场景标签
 
@@ -38,8 +39,8 @@
 ## 证据(README 行号)
 
 > L3: **Find out which AI deployments need a fix, who owns them and whether the fix held.**
-> L53: The English and Simplified Chinese workbench runs locally with a Go decision engine. Its exercises use synthetic da
-> L69: ## AI security acceptance
+> L57: The English and Simplified Chinese workbench runs locally with a Go decision engine. Its exercises use synthetic da
+> L69: The runtime workbench, including the authorized AI asset center, opens at `/runtime/` on a synthetic or explicitly 
 
 ## 星数曲线
 
@@ -55,4 +56,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-27 · 置信度 high · 依据 README sha `0223d11ea76e` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-28 · 置信度 high · 依据 README sha `f7b43f18953c` · [字段定义](../../DATASET.md)*

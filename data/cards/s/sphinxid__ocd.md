@@ -2,9 +2,9 @@
 
 ⭐ 31 · Rust · MIT · 推送 2026-12-27 · [GitHub](https://github.com/sphinxid/ocd) · 个人维护
 
-**终端 AI 编程代理 opencode v2 的 Rust 重写替代品**
+**opencode v2 的 Rust 重写版：同接口的终端 AI 编码代理**
 
-以 Rust 重写的 opencode v2：提供与上游一致的 CLI、TUI、HTTP API、配置与数据目录，可作为 drop-in 替换直接读取 opencode.json、会话、凭证与插件。打包为单个自包含二进制（含 TUI、服务器与 web UI），支持自升级。与上游 2.6.4 做并排对比，569/596 场景输出一致；安装脚本提供 Linux/macOS/Windows 发布包，也可从源码构建（Rust 1.88+）。限制：部分实验性功能尚未实现。
+将终端 AI 编码代理 opencode v2 用 Rust 重写为单个自包含二进制，保持与上游相同的 CLI、TUI、HTTP API、配置文件、数据目录与会话凭据，可直接读取 opencode.json 等现有数据。跟踪上游 2.6.7 版本并做 642 个场景的并排对比（617 个输出一致）。含 TUI、后台服务器与 Web UI，支持 ocd upgrade 自升级；README 给出启动时间与内存占用的对照测量数据。Linux/macOS/Windows 均提供安装脚本或安装包，源码构建需 Rust 1.88+ 与 C 编译器。
 
 ## 筛选速览
 
@@ -20,16 +20,16 @@
 
 ## 能力要点
 
-- 与 opencode v2 同构的 CLI/TUI/HTTP API/配置，drop-in 替换
-- 单个自包含二进制，含 TUI、服务器与 web UI，支持 ocd upgrade 自升级
-- 并排对比：569/596 场景输出与 opencode 2.6.4 一致
-- 支持 MCP 服务器、编辑器集成（ACP）与多种登录方式
+- 与 opencode 共享数据目录、配置、凭据与插件的 drop-in 替换
+- 单二进制包含 TUI、服务器与 Web UI，支持 ocd upgrade 自升级
+- 642 个并排兼容场景中 617 个输出一致（README 声明）
+- CI 在 macOS、Windows、Linux ARM 上运行完整测试套件
 
 ## 适用场景
 
-- 在终端中用 AI 代理阅读和修改代码库
-- 复用现有 opencode 配置、会话与凭证而不迁移
-- 以更低内存占用运行后台编程代理服务
+- 在终端用 AI 代理解释、修改当前代码仓库
+- 已有 opencode 会话与配置时切换运行时而不迁移数据
+- 通过 HTTP API 与 Web UI 提供编码代理服务
 
 ## 场景标签
 
@@ -38,7 +38,6 @@
 ## 证据(README 行号)
 
 > L3: **ocd is opencode v2, the terminal AI coding agent, rewritten in Rust.**
-> L4: It has the same CLI, TUI, HTTP API, config files and data folders, and it starts faster and uses far less memory.
 > L68: |✅ **Same as upstream**|Sessions and history, the agent loop, permissions, built-in tools, Code Mode, agents/comman
 
 ## 星数曲线
@@ -55,4 +54,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-27 · 置信度 high · 依据 README sha `8472b34e6e07` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-28 · 置信度 high · 依据 README sha `4c93a3c708bf` · [字段定义](../../DATASET.md)*

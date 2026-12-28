@@ -1,10 +1,10 @@
 # PerryLink/dsh-mask
 
-⭐ 23 · JavaScript · Apache-2.0 · 推送 2026-12-27 · [GitHub](https://github.com/PerryLink/dsh-mask) · [官网](https://www.npmjs.com/package/dsh-mask) · 个人维护 · 中文 README
+⭐ 23 · JavaScript · Apache-2.0 · 推送 2026-12-27 · [GitHub](https://github.com/PerryLink/dsh-mask) · [官网](https://www.npmjs.com/package/dsh-mask) · 组织维护 · 中文 README
 
-**面向 DeepSeek Harness 的 PII 脱敏插件：进模型前遮蔽、显示层还原**
+**DeepSeek Harness 的 PII 脱敏中间件插件**
 
-dsh-mask 是运行在 DeepSeek Harness 上的主机端中间件插件：在用户消息进入模型前（agent/pre-step）及可选工具结果回喂前（tools/post-execute），用正则将手机号、邮箱、身份证、银行卡、密钥与可选 IP 替换为编号占位符；占位符→原文映射仅驻留本机内存与受控存储域，还原需用户显式执行 /mask restore 并写入 0600 权限文件。纯正则实现、零网络请求，覆盖中国大陆格式 PII；姓名、诊断、地址等自由文本未脱敏，且在无持久化存储的 profile 下恢复表会退化为仅内存。
+面向 DeepSeek Harness 的纯主机端 PII 遮罩插件：在用户消息进入模型前（agent/pre-step）及可选工具结果回喂前，用正则将中国大陆手机号、邮箱、身份证、银行卡、密钥与可选 IP 替换为可逆占位符；恢复表仅驻留本机内存与受控存储域，会话日志不含明文，还原需用户显式执行 /mask restore 并写入 0600 受控文件。纯正则实现、零外部依赖、零网络请求；当前仅覆盖结构化 PII，姓名、诊断、地址不脱敏。
 
 ## 筛选速览
 
@@ -20,25 +20,25 @@ dsh-mask 是运行在 DeepSeek Harness 上的主机端中间件插件：在用�
 
 ## 能力要点
 
-- 模型边界自动脱敏：正则将结构化 PII 重写为带编号占位符
-- 恢复表仅存本机内存与受控存储域，会话日志与审计事件不含明文
-- 本地离线涉敏自检与 OOXML（docx/xlsx/pptx）旁路扫描
-- 提供可复现正则基准（108 个合成样本）与零外联离线验证脚本
+- 模型调用前正则脱敏 5 类结构化 PII，占位符可逆还原
+- 恢复表仅存本机内存与受控存储域，日志与审计事件不含明文
+- /mask audit、mask_scan_file 支持本地离线涉敏自检与 OOXML 旁路扫描
+- 自带 108 样本正则基准，可本地复现 F1 指标
 
 ## 适用场景
 
-- 让对话消息里的手机号、身份证、银行卡等在进入模型前被替换为占位符
-- 读取本地日志或数据库查询结果回喂模型前同步脱敏
-- 本地自检文本/文件中的涉敏标识并获取处置提示
+- 对话中使用含敏感个人信息的文本而不希望原文抵达模型
+- 对本地文件做涉敏内容离线审计与脱敏预览
+- 让工具查询结果（日志/数据库）回喂模型前同步脱敏
 
 ## 场景标签
 
-`网络安全` · 领域:学习与行业
+ · 领域:隐私保护/开发者工具
 
 ## 证据(README 行号)
 
 > L27: `dsh-mask` 是面向 DeepSeek Harness 的纯主机端 PII 遮罩中间件。在用户消息进入模型之前（`agent/pre-step`）以及可选的工具结果回喂之前（`tools/post-execute`），它将
-> L112: - **DeepSeek Harness**：`>=0.4.0-alpha.1 <0.5.0-0`。
+> L109: - **执行隔离与端到端边界**：插件本身零外联（`network:none`、`credentials:none`、`filesystem:read/write`、`storage-domain:read/write`、`se
 
 ## 星数曲线
 
@@ -54,4 +54,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-27 · 置信度 high · 依据 README sha `22480bc2685b` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-28 · 置信度 high · 依据 README sha `44eaa5b09418` · [字段定义](../../DATASET.md)*

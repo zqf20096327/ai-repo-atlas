@@ -2,9 +2,9 @@
 
 ⭐ 20 · Python · MIT · 推送 2026-12-27 · [GitHub](https://github.com/ayeshamumtaz1057/AI-Business-analytics-studio) · [官网](https://ai-business-analytics-studio-nevsltyu5qtzhgcrzhxzak.streamlit.app/) · 个人维护
 
-**上传业务数据即得仪表盘、AI 洞察、预测与报告的分析平台**
+**上传业务数据即得仪表盘、AI 洞察、预测与 PDF 报告的分析平台**
 
-基于 Streamlit 的业务数据分析平台：上传 CSV/Excel/JSON/SQL 数据后自动完成剖析、清洗、转换，生成九项 KPI 仪表盘、14 类图表、7–365 期预测（含回测精度与置信带）、多方法异常检测、RFM 客户分层，并可导出 PDF/Excel/PowerPoint 报告。AI 部分调用 Gemini 生成洞察摘要与自然语言问答（生成单个经安全筛选的 pandas 表达式），无 API key 时切换到本地规则引擎的离线分析师模式，仅聚合摘要而非原始行发送外部。
+基于 Streamlit 的商业数据分析平台：上传 CSV/Excel/JSON/SQL 数据后自动完成数据画像、清洗、转换、KPI 仪表盘、14 种图表、预测（4 模型、回测 MAE/MAPE）、异常检测（Z-score/IQR/Isolation Forest）、客户 RFM 分群与产品分析。AI 部分调用 Google Gemini 生成洞察报告与自然语言问答，无 API key 时回退到内置离线规则引擎，仅发送聚合摘要不发送原始行。支持 Docker 部署、用户注册/访客模式与历史记录。
 
 ## 筛选速览
 
@@ -20,17 +20,17 @@
 
 ## 能力要点
 
-- 语义角色自动映射列名，适配任意表头命名的业务数据
-- 四种预测模型带回测 MAE/MAPE 与 95% 置信带
-- 无 Gemini key 时以本地规则引擎提供全部功能的离线分析师模式
-- 自然语言问答经禁止模式正则与沙箱化执行
+- 自然语言问答经正则白名单审查后生成 pandas 表达式执行
+- 无 Gemini key 时离线规则引擎接管全部功能
+- 语义角色列映射：不硬编码列名，适配任意表格数据
+- PDF/Excel/CSV/PowerPoint 四种格式报告生成
 
 ## 适用场景
 
-- 把电商/财务表格数据一键变成 KPI 仪表盘和可汇报的 PDF 报告
-- 用自然语言问销售数据中的具体问题
-- 对收入时间序列做预测和异常监测
-- 对客户做 RFM 分层与流失风险评估
+- 上传销售数据快速得到 KPI 仪表盘与预测
+- 用自然语言查询业务数据中销量下滑原因
+- 生成面向管理层的 PDF/PowerPoint 分析报告
+- 对客户做 RFM 分群与流失风险评估
 
 ## 场景标签
 
@@ -39,8 +39,7 @@
 ## 证据(README 行号)
 
 > L3: ### Upload your business data. Get a dashboard, AI insights, forecasts and board-ready reports in minutes.
-> L75:  ✨ AI Insights Executive summary, key trends, best and worst products, sales opportunities, business risks, custome
-> L208: The app builds a compact **data brief** — KPIs, monthly revenue, top categories, regions, products,
+> L128: |**AI**|Google Gemini|`gemini-2.0-flash` by default, with a deterministic offline fallback|
 
 ## 星数曲线
 
@@ -56,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-27 · 置信度 high · 依据 README sha `558ba2d728df` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-28 · 置信度 high · 依据 README sha `b8d1cd52e24a` · [字段定义](../../DATASET.md)*

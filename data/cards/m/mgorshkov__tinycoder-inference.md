@@ -2,9 +2,9 @@
 
 ⭐ 67 · C++ · MIT · 推送 2026-12-27 · [GitHub](https://github.com/mgorshkov/tinycoder-inference) · [官网](https://tinycoder.dev) · 个人维护
 
-**面向 NVIDIA GPU 的本地推理引擎，供开发者嵌入与运行量化模型**
+**面向开发者的 NVIDIA GPU 本地 LLM 推理引擎（C++/CUDA）**
 
-从零实现的 C++/CUDA 推理引擎，只含核心、头文件、测试与基准。读取 GGUF 或 EXL3 检查点，运行 Qwen、Gemma、GigaChat 等模型家族，支持混合量化、AMX/AVX-512/AVX2 CPU 加速与 CUDA GPU offload（含混合部分 offload 与 MoE 专家流式加载）。不依赖 llama.cpp、ggml、PyTorch 等推理库；作为静态库通过 CMake FetchContent 被嵌入，为 TinyCoder VS Code 扩展与 OpenAI API 提供底层运行时。构建需 C++20 编译器与 CMake，CUDA Toolkit 为强烈推荐项。
+一个从零实现的 C++/CUDA 推理引擎，为 TinyCoder VS Code 扩展与 TinyCoder OpenAI API 提供后端；本仓库只含引擎核心、头文件、测试与基准。从 GGUF、EXL3 或打包 INT4 检查点加载多个模型家族，支持混合量化、AMX/AVX-512/AVX2 CPU 加速（运行时 SIMD 调度）与 CUDA GPU offload，含 flash attention、CUDA graph 捕获、VRAM 超出时的混合部分 offload。通过 build.sh 或 CMake 构建，也可经 FetchContent 作为库嵌入。构建需 C++20 编译器（GCC≥13/Clang≥14）与 CMake≥3.18。
 
 ## 筛选速览
 
@@ -20,16 +20,16 @@
 
 ## 能力要点
 
-- 从零实现 C++/CUDA 内核，无 llama.cpp/ggml/PyTorch 等推理库依赖
-- 支持 GGUF 与 EXL3（trellis/mul1）检查点及混合量化
-- CUDA GPU offload：flash attention、int8 GEMM、CUDA graph 捕获、CPU 自动回退
-- 运行时 SIMD 分派：AMX/AVX-512/AVX2/Scalar，aarch64（Jetson）标量路径
+- 支持从 GGUF、EXL3、打包 INT4 检查点加载多个模型家族
+- CUDA GPU offload 引擎覆盖 Turing 至 Blackwell/Rubin 架构，含 PTX JIT 前向兼容
+- AMX/AVX-512/AVX2 运行时 SIMD 调度与 OpenMP CPU 并行
+- 零推理库依赖：不链接 llama.cpp、ggml、PyTorch 等
 
 ## 适用场景
 
-- 在受限硬件上本地运行量化 LLM 检查点
-- 通过 FetchContent 将引擎嵌入自己的应用或编辑器扩展
-- 在 Turing 到 Blackwell 各代 NVIDIA GPU 上做推理与基准测试
+- 在本地 NVIDIA GPU 上运行量化 LLM 推理
+- 将推理引擎以静态库形式嵌入自己的应用
+- 在有限内存/纯 CPU 环境下运行模型推理
 
 ## 场景标签
 
@@ -38,8 +38,8 @@
 ## 证据(README 行号)
 
 > L3: **High-performant local inference engine** behind the TinyCoder AI VS Code extension and the TinyCoder OpenAI API. T
-> L11: call llama.cpp, ggml, Candle, PyTorch, ExLlamaV3, or any other inference
-> L141: - **Enabled by default** in builds compiled with `ENABLE_CUDA=ON`; all layers offloaded; automatic fallback to CPU
+> L5: The engine runs the **Qwen2.5** (`qwen2`), **Qwen3.5**, **Qwen3.6** and **Qwen3.8** (`qwen35` dense, `qwen35moe` mix
+> L17: **GPU support.** The CUDA engine runs natively on **Turing, Ampere, Ada, Hopper
 
 ## 星数曲线
 
@@ -55,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-26 · 置信度 high · 依据 README sha `9ab154c9f076` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-28 · 置信度 high · 依据 README sha `b04d6a834159` · [字段定义](../../DATASET.md)*

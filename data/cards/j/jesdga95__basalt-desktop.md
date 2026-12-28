@@ -2,15 +2,15 @@
 
 ⭐ 36 · Rust · MIT · 推送 2026-12-27 · [GitHub](https://github.com/jesdga95/basalt-desktop) · [官网](https://basaltllm.com) · 个人维护
 
-**一键安装配置运行 Basalt 引擎的桌面客户端，本地或远程 GPU 跑 LLM**
+**安装、配置并运行 Basalt 引擎的桌面客户端**
 
-用 Rust 与 GPUI 构建的桌面应用，负责安装、配置并运行 Basalt 引擎，可在本机或通过 LAN/SSH 连接的 GPU 机器上运行模型。内含聊天界面（流式输出、分支重发、文件夹内工作）、Agent 循环与工具审批机制、引擎版本切换与自动回滚、存储与 GPU 状态监控，以及部署在 GPU 机器上的 Manager 二进制（下载引擎与模型包、写配置、配对认证）。仅支持 Apple Silicon macOS、x64 Windows/Linux，模型机需 NVIDIA Blackwell GPU。
+Rust/GPUI 编写的桌面应用，用于在本机或远程 GPU 机器上安装、配置、运行 Basalt 引擎：内置聊天界面（Ask/Plan/Auto 模式、文件夹工作区、编辑需审批）、引擎版本并列切换与健康检查回滚、存储与 GPU/RAM/CPU 监控。配套 Manager 二进制部署到 GPU 机器，负责读硬件、下载引擎与模型包、写配置并回传状态；支持本机配对、LAN mDNS 发现与 SSH 安装，配对经 SPAKE2，发布包经 Minisign 签名验证。
 
 ## 筛选速览
 
 | 维度 | 判定 | 备注 |
 |---|---|---|
-| AI 角色 | `ai-native` | 本体是模型或模型工具 |
+| AI 角色 | `ai-ecosystem` | LLM/agent 周边工具 |
 | 许可风险 | `permissive` | MIT |
 | 部署形态 | `desktop` | 安装包/桌面程序 |
 | 模型依赖 | — | README 未给出锁定关系 |
@@ -20,26 +20,25 @@
 
 ## 能力要点
 
-- 聊天可在文件夹内工作，模型编辑与命令需卡片式审批
-- 引擎版本一键切换，不健康时自动回滚
-- Manager 通过 HTTPS 证书固定与 SPAKE2 配对，验证引擎签名清单
-- 自动更新经 Minisign 签名与 SHA-256 校验
+- 聊天支持 Ask/Plan/Auto 三模式，文件编辑与命令需逐条审批
+- 引擎多版本并列，切换前检查配置、不健康自动回滚
+- Manager 通过 HTTPS 固定证书 + SPAKE2 配对管理远程 GPU 机器
+- 发布与更新均校验 Minisign 签名与 SHA-256
 
 ## 适用场景
 
-- 在桌面端管理多台 GPU 机器上的本地模型推理
-- 在聊天中让 Agent 读写本地文件夹并逐条审批命令
-- 在同一界面管理引擎版本、模型文件与缓存
+- 在带 NVIDIA Blackwell GPU 的机器上运行本地模型并在桌面端对话
+- 通过 SSH/LAN 让桌面应用控制远程 GPU 服务器上的推理引擎
+- 在聊天中对 AI 的文件编辑逐条批准或拒绝
 
 ## 场景标签
 
-`推理引擎` `AI 助手` `编码 Agent` · 领域:编码与开发
+`推理引擎` `编码 Agent` · 领域:编码与开发
 
 ## 证据(README 行号)
 
 > L3: Basalt Desktop installs, configures and runs the Basalt engine, either on this
-> L46: - **The computer that runs the models:** Linux or Windows on x64, with an NVIDIA Blackwell GPU (RTX 50 series or a
-> L50: ## Install
+> L28: - **The Manager** (`manager/`, Rust) is one small binary on each GPU machine, for Linux and Windows. It reads the
 
 ## 星数曲线
 
@@ -55,4 +54,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-24 · 置信度 high · 依据 README sha `e6e25b503305` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-28 · 置信度 high · 依据 README sha `56b316fea175` · [字段定义](../../DATASET.md)*

@@ -2,9 +2,9 @@
 
 ⭐ 61 · Clojure · Apache-2.0 · 推送 2026-12-27 · [GitHub](https://github.com/miniforge-ai/miniforge) · 组织维护
 
-**治理 AI 编码 agent 的开源运行时：控制权限、校验与合并部署**
+**治理 AI 编码 agent 的开源运行时：约束权限、校验变更、管控合并部署**
 
-Miniforge 是一个治理 AI 编码 agent 的运行时：为每个 agent 角色限定可用工具，变更须通过语法、lint、密钥、测试与策略检查，合并与部署需签名授权。核心流程将规格（EDN 或 Markdown）经 Explore/Plan/Implement/Verify/Review/Release 等阶段推进到 pull request，由用户审查合并。依赖 Babashka、gh CLI 与 OpenCode/Claude Code/Codex CLI 后端；容器化 governed 模式尚未完成，Windows 原生为 beta。
+Miniforge 是一个运行在本地、围绕 AI 编码 agent 的治理运行时。它按角色限定 agent 可用工具，要求每次变更通过语法、lint、secrets、测试与策略检查；合并与部署需持有时限签名的授权（merge 15 分钟、deploy 30 分钟）；每个任务运行在独立 git worktree，事件记录本地落盘并脱敏。主流程从 EDN/Markdown 规格经 Explore→Plan→Implement→Verify→Review→Release 各阶段产出 pull request，由人审查合并。governed 容器模式尚未完成，Codex 不受工具清单约束。
 
 ## 筛选速览
 
@@ -20,25 +20,27 @@ Miniforge 是一个治理 AI 编码 agent 的运行时：为每个 agent 角色�
 
 ## 能力要点
 
-- 按 agent 角色限制可用工具，未列出的工具被拒绝
-- 变更通过语法/lint/密钥/测试/策略检查，合并与部署需限时签名授权
-- 每个任务在独立 git worktree 运行，事件记录本地落盘并脱敏密钥
-- 支持 Canonical SDLC 与 Quick Fix 两种工作流，失败检查回退到 implement
+- 按角色限定 agent 可用工具清单，未列出的工具被拒绝
+- 合并/部署需一次性签名授权，合并授权 15 分钟、部署 30 分钟
+- 每个任务在独立 git worktree 运行，事件记录脱敏后落盘
+- 从规格到 pull request 的多阶段流水线，失败检查可回退并限制重试次数
 
 ## 适用场景
 
-- 让 AI agent 从书面规格生成 pull request，人工审查后合并
-- 约束 agent 可触达的文件与工具范围
-- 为团队建立 AI 变更的检查门禁与授权流程
+- 让编码 agent 从书面规格自动产出 pull request 供人审查
+- 限制 agent 在仓库中的工具与操作权限
+- 为 agent 的合并与部署动作引入带时效的签名授权
+- 并行执行多个独立任务，各自生成独立 pull request
 
 ## 场景标签
 
-`编码 Agent` · 领域:编码与开发
+`编码 Agent` `代码审查` · 领域:编码与开发
 
 ## 证据(README 行号)
 
 > L5: Miniforge is an open source runtime that governs AI coding agents.
-> L138: - An LLM backend: OpenCode CLI, Claude Code
+> L14: 1. **What may run.** Each agent role has a list of allowed tools in Claude Code
+> L137: - An LLM backend: OpenCode CLI, Claude Code
 
 ## 星数曲线
 
@@ -54,4 +56,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-26 · 置信度 high · 依据 README sha `037408979717` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-28 · 置信度 high · 依据 README sha `5d32c825bcdf` · [字段定义](../../DATASET.md)*

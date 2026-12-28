@@ -2,9 +2,9 @@
 
 ⭐ 42 · Rust · MIT · 推送 2026-12-27 · [GitHub](https://github.com/majiayu000/vibeguard) · [官网](https://majiayu000.github.io/vibeguard/) · 个人维护 · 中文 README
 
-**为 Claude Code/Codex/Grok 等编码 agent 安装本地防护钩子的 Rust CLI**
+**为 Claude Code/Codex/Grok 加 Bash 钩子与诊断的 Rust CLI**
 
-以 Rust 编写的 CLI，向编码 agent 宿主注册原生 Bash 钩子与 Git 钩子：拦截一批破坏性命令拼写（批量 checkout/restore、无路径强制 clean、递归强删根/主目录/系统路径），强制源文件不超过 800 行的限制，并通过 Git pre-push 钩子拒绝删除远端引用、替换已有标签等操作。提供 release 归档一键安装、Homebrew、cargo 与源码构建四种安装途径，附安装诊断（status/uninstall/--dry-run）。权限、沙箱与 agent 循环由宿主自己负责。
+Rust 编写的 CLI，为编码 agent 宿主（Claude Code、Codex、Grok）注册原生 Bash 钩子：拦截一组破坏性命令拼写并记录最近执行结果，另提供 800 行源码文件上限规则（编辑前拒绝、Bash 调用后提示、提交时拒绝三点检查）与可选的 Git pre-push 祖先校验钩子。安装经发布归档（SHA256 校验）、Homebrew、Cargo 或源码构建；宿主拥有权限、沙箱与 agent 循环。Windows 原生安装为实验性，仅覆盖 Claude Code 的 Bash 工具。
 
 ## 筛选速览
 
@@ -13,33 +13,33 @@
 | AI 角色 | `ai-ecosystem` | LLM/agent 周边工具 |
 | 许可风险 | `permissive` | MIT |
 | 部署形态 | `desktop` | 安装包/桌面程序 |
-| 模型依赖 | locked-api |  |
+| 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |
 | 安装摩擦 | `low` | 无编译、无系统依赖或容器化 |
-| 成熟度 | `idea` | |
+| 成熟度 | — | 结构信号不足 |
 
 ## 能力要点
 
-- 原生 Bash 钩子拦截破坏性命令并记录最近一次观测结果
-- 800 行源文件上限在编辑、Bash 调用、提交三个时点强制执行
-- Git pre-push 钩子校验提交祖先关系，拒绝远端引用删除与标签替换
-- 提供 --dry-run 预览、SHA256 校验安装与 status/uninstall 诊断
+- 原生 Bash 钩子拒绝破坏性命令并记录最近执行结果
+- 800 行文件上限在编辑/Bash/提交三点强制执行
+- install --dry-run 预览文件变更与钩子命令
+- 支持 Claude Code、Codex、Grok 与 DeepSeek Harness 适配器
 
 ## 适用场景
 
-- 为 Claude Code 或 Codex 配置防误删命令的本地防护
-- 在团队仓库强制源文件不超过 800 行
-- 保护 Git 仓库避免强制推送覆盖已有标签
+- 阻止 AI 编码助手执行破坏性 shell 命令
+- 给团队仓库加 800 行源码文件上限的提交钩子
+- 诊断与清理 agent 宿主的钩子安装状态
 
 ## 场景标签
 
- · 领域:开发者工具/编码 agent 基础设施
+ · 领域:开发者工具/agent 工程
 
 ## 证据(README 行号)
 
 > L3: A Rust CLI for native coding-agent hooks and installation diagnostics.
 > L9: VibeGuard does two jobs. Native Bash hooks reject a small set of destructive command spellings and record the latest
-> L129: |Before an edit|`Write`, `Edit`, `MultiEdit`|Claude Code|The edit is refused|`install claude`|
+> L17: Preview the changes for Claude Code. For Codex or Grok, replace `claude` with `codex` or `grok` in both commands. T
 
 ## 星数曲线
 
@@ -55,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-20 · 置信度 high · 依据 README sha `262ef9264312` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-28 · 置信度 high · 依据 README sha `a28b06661d8d` · [字段定义](../../DATASET.md)*

@@ -2,9 +2,9 @@
 
 ⭐ 23 · TypeScript · MIT · 推送 2026-12-27 · [GitHub](https://github.com/AnySwarm/anyswarm) · [官网](https://anyswarm.github.io/anyswarm/) · 组织维护 · 中文 README
 
-**给开发者构建多智能体协同的 TypeScript SDK 与 CLI**
+**多智能体编排的 TypeScript SDK 与 CLI**
 
-AnySwarm 提供 TypeScript SDK 与 CLI，将 Agent 协作方式（Harness）与隔离、监督、观测（Runtime）分层：开发者编写宿主治理的 Services、Agent Profiles 与权限、编排与事件、独立验收检查，Runtime 负责隔离的 OpenSandbox 执行、宿主侧模型凭证管理与产物收集。CLI 支持本地 Codex 或 Pi 对等端运行任务、发送消息、spawn 分支、检查记录与关闭，并内置浏览器版 Trace Viewer 查看执行时间线。要求 Node.js 22.19+；隔离路径需 Docker 与 Pi/Codex。MIT 许可。
+用于构建多智能体系统的 TypeScript SDK 与 CLI：一个 Run 由一个 Host 负责授权、唤醒、执行容量、操作回执与清理，成员通过共享状态与 Medium 交互。SDK 按 build/run/analysis/adapters/process/codex/http/gateway 划分模块，输出可离线核验的运行记录（record），并提供路由评估脚本。主分支存在破坏性变更，旧版本需按迁移指南处理；Host 不能隔离任意 JavaScript 或 shell 命令，不可信任务需独立隔离部署。
 
 ## 筛选速览
 
@@ -12,33 +12,34 @@ AnySwarm 提供 TypeScript SDK 与 CLI，将 Agent 协作方式（Harness）与�
 |---|---|---|
 | AI 角色 | `ai-ecosystem` | LLM/agent 周边工具 |
 | 许可风险 | `permissive` | MIT |
-| 部署形态 | `library` | 以包/库形式分发 |
+| 部署形态 | `None` |  |
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |
 | 安装摩擦 | `low` | 无编译、无系统依赖或容器化 |
-| 成熟度 | — | 结构信号不足 |
+| 成熟度 | `idea` | |
 
 ## 能力要点
 
-- Harness/Runtime 分层：协作逻辑与隔离执行解耦
-- CLI 支持本地对等端、消息传递、spawn 分支与 run 记录检查
-- 内置零依赖浏览器 Trace Viewer 查看时间线与模型交换
-- 提供 Subagents/TaskPool/Substrate 三种协作模式设计配方
+- Host 负责授权、唤醒、执行许可、操作回执与清理
+- 运行记录可离线解码并核验不变量（openRecord）
+- gateway 模块在多个 Run 间共享受限的进程内模型池
+- 确定性示例无需模型凭据即可运行
 
 ## 适用场景
 
-- 让多个 coding agent 在隔离沙箱中协作修改仓库
-- 构建自定义的多 Agent 编排 Harness
-- 事后审计每个 Agent 的执行记录与产物导出
+- 构建多个智能体响应共享状态的协作程序
+- 离线解码并核验一次多智能体运行的记录
+- 在多个 Run 间共享受限的模型调用池
 
 ## 场景标签
 
-`多智能体` `Agent 框架` `编码 Agent` · 领域:Agent 开发
+`多智能体` `Agent 框架` · 领域:Agent 开发
 
 ## 证据(README 行号)
 
-> L47: AnySwarm separates **how Agents collaborate (the Harness)** from **how Agents are isolated, supervised, and observe
-> L7:  Run local Codex or Pi peers on a task, inspect existing run records, or build a custom Harness with the TypeScript 
+> L3: Build a team of agents that can react to shared state after setup returns. A Run has one Host responsible for author
+> L36: |`/build`|Define the Program, its setup and optional online policy|
+> L41: |`/codex`|Resume a read-only Codex thread per member, including change-driven activations|
 
 ## 星数曲线
 
@@ -54,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-27 · 置信度 high · 依据 README sha `8ad9d2807cd2` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-28 · 置信度 high · 依据 README sha `a9781938043d` · [字段定义](../../DATASET.md)*

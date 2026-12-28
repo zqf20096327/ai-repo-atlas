@@ -2,9 +2,9 @@
 
 ⭐ 52 · Python · Apache-2.0 · 推送 2026-12-27 · [GitHub](https://github.com/muxi-ai/onellm) · [官网](https://muxi.org) · 组织维护
 
-**多提供商 LLM 统一接入的 Python 库，OpenAI 客户端即插替换**
+**统一的 LLM 接入 Python 库：一份 OpenAI 兼容 API 调用多提供商数百模型**
 
-provider-agnostic 的 Python 库，按 OpenAI 客户端 API 模式设计，改 import 即可接入 22 个提供商、约 300+ 模型。内置语义缓存、自动回退链、重试、连接池与流式支持，支持多模态（文本/图像/音频）。本地侧提供 Ollama、llama.cpp 运行与内置 GGUF/HuggingFace 下载 CLI，另有 local/ 嵌入提供商（ONNX 优先，PyTorch 回退）。Apache-2.0 许可，pip 安装，Extras 按需引入缓存/CUDA/PyTorch 依赖。
+Provider 无关的 Python 库，仿照 OpenAI 客户端 API 设计，开发者仅需更换 import 语句即可在现有应用中接入 25 个提供商、约 300+ 模型（云端 API 与本地运行时）。内置语义缓存（宣称 50-80% 成本节省）、连接池、自动重试与可配置 fallback 链、流式输出与多模态支持；附带 CLI 用于从 HuggingFace 下载 GGUF 模型及本地嵌入模型。本地嵌入默认走 ONNX Runtime，无 ONNX 权重时可回退 PyTorch（需另装 extra）。pip 安装，Apache-2.0 许可。
 
 ## 筛选速览
 
@@ -20,17 +20,17 @@ provider-agnostic 的 Python 库，按 OpenAI 客户端 API 模式设计，改 i
 
 ## 能力要点
 
-- OpenAI 兼容接口，改 import 即接入 22 个提供商、300+ 模型
-- 语义缓存、自动回退链、自动重试与连接池等可靠性机制
-- 本地运行支持 Ollama 与 llama.cpp，内置 GGUF 模型下载 CLI
-- local/ 嵌入提供商默认 ONNX Runtime，可选 CUDA/PyTorch Extras
+- OpenAI 兼容接口，25 提供商 / 300+ 模型统一接入
+- 语义缓存、自动 fallback 链与重试机制
+- 本地运行支持 Ollama、llama.cpp 与 local/ 嵌入（ONNX 优先）
+- 内置 CLI 从 HuggingFace 下载 GGUF 与嵌入模型，支持 revision 固定
 
 ## 适用场景
 
-- 现有 OpenAI 代码不改结构即可切换/增加多个模型提供商
-- 为应用配置备用模型链，主模型失败时自动回退
-- 通过缓存与流式支持降低调用成本与延迟
-- 本地运行 GGUF 模型或生成 HuggingFace 嵌入向量
+- 在一个应用中接入多家模型提供商并统一管理调用
+- 现有 OpenAI 代码库迁移到多提供商/本地模型
+- 为 LLM 调用添加缓存、重试与降级以提高可靠性
+- 本地运行 GGUF 模型或生成嵌入向量
 
 ## 场景标签
 
@@ -56,4 +56,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-11-30 · 置信度 high · 依据 README sha `3ee7c56b8b70` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-28 · 置信度 high · 依据 README sha `17d101fd5993` · [字段定义](../../DATASET.md)*

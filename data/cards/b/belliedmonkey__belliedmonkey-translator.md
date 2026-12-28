@@ -2,9 +2,9 @@
 
 ⭐ 22 · JavaScript · GPL-3.0 · 推送 2026-12-27 · [GitHub](https://github.com/belliedmonkey/belliedmonkey-translator) · [官网](https://belliedmonkey.cc) · 个人维护 · 中文 README
 
-**双语翻译应用与浏览器扩展：对照阅读、双字幕、口译与复习卡**
+**给语言学习者的双语阅读/字幕/口语传译应用与浏览器扩展**
 
-面向 iPhone/iPad/Mac 与 Chrome/Firefox 的双语翻译工具：网页逐段对照显示原文与译文，YouTube 与播客双字幕按句合并，Live Subtitles 对设备播放内容悬浮双语字幕，内含对话实时口译与文档翻译；阅读过的句子自动转为带分级复习间隔的学习卡片。用户自带 LLM key，翻译路径不经过其服务器，另有免费额度与大陆版专用发行（大肚猴翻译）。安装走各应用商店，源码构建零依赖仅需 Node.js ≥16。
+面向 iPhone/iPad/Mac 与 Chrome/Edge/Firefox 的翻译工具：网页逐段双语对照、YouTube/播客双语字幕、悬浮窗 Live Subtitles、面对面对话实时传译，以及把读过的句子生成间隔复习卡片。用户自带 LLM key，翻译路径不经过项目方服务器；亦提供免费额度与官方中转。App Store/浏览器商店分发，源码构建无 npm 依赖，仅要求 Node.js ≥ 16；另有仅用国内引擎的大肚猴翻译版本。
 
 ## 筛选速览
 
@@ -20,17 +20,17 @@
 
 ## 能力要点
 
-- 网页逐段双语对照与 YouTube/播客双字幕
-- Live Subtitles 悬浮字幕与实时对话口译
-- 阅读句自动生成复习卡，支持手机与 Mac 同步
-- 自带 LLM key（BYOK），翻译不经过项目方服务器
+- 网页段落级双语对照、视频/播客双语字幕、任意播放内容的 Live Subtitles
+- 对话实时传译，iOS 26/macOS 26 上语音可在设备本地识别
+- 读过的句子自动生成 read/listen/write 三层复习卡片并支持同步
+- 自带 LLM key（BYOK），翻译路径不经项目方服务器
 
 ## 适用场景
 
-- 在 Safari/Chrome 里逐段对照阅读外文网页
-- 看 YouTube 或听播客时显示双语字幕
-- 面对面对话时做实时双语口译
-- 把读过的句子沉淀为复习卡片学习语言
+- 在 Safari/Chrome/Firefox 里逐段对照阅读外文网页
+- 看 YouTube 或播客时显示逐句双语字幕
+- 面对面跨语言对话时用手机做实时传译
+- 把日常阅读的句子沉淀成复习卡片背单词句型
 
 ## 场景标签
 
@@ -38,9 +38,9 @@
 
 ## 证据(README 行号)
 
+> L3:  Read the world's web — both languages at once. And actually remember it.
 > L7:  Bring your own LLM key, and no server of ours is in the translation path.
 > L160: - **Bilingual web pages** — the original stays in place, the translation appears directly beneath it
-> L164: - **Conversation · live interpreter (app)** — both people speak freely; each sentence is transcribed, translated a
 
 ## 星数曲线
 
@@ -56,4 +56,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-27 · 置信度 mid · 依据 README sha `4aa0dfec059d` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-28 · 置信度 mid · 依据 README sha `db50bf4c5db4` · [字段定义](../../DATASET.md)*

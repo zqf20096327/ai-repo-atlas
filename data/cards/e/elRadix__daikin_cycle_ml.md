@@ -2,9 +2,9 @@
 
 ⭐ 32 · Python · NOASSERTION · 推送 2026-12-27 · [GitHub](https://github.com/elRadix/daikin_cycle_ml) · 个人维护
 
-**Home Assistant 集成：本地 ML 检测与自学习 Daikin 热泵启停行为**
+**Home Assistant 插件：本地 ML 分析大金热泵启停与能效**
 
-面向 Daikin Altherma 热泵用户的 Home Assistant 自定义集成，从 ESPAltherma（ESP32 读取 X10A 端口）或 P1/P2 MQTT 桥接读取数据，全程本地运行、无云端依赖。提供逐模式循环检测与质量评分、COP/SPF/SCOP 计算、与内置 59 份数据表的对比、按室外温度带学习的行为基线与自适应阈值、周聚类异常检测、21 项告警、运行时长与能耗统计、周/月/年报告及建筑热损失测算。通过 HACS Marketplace 或手动复制安装，附带 5 张原生卡片、多语言界面与自动化 blueprint；仅读取数据，不写入设定值。
+读取 ESPAltherma（ESP32 接 X10A 端口）或 P1/P2 MQTT 桥的传感器数据，对大金 Altherma 热泵做压缩机启停循环检测与 0-100 质量评分、按模式计算 COP/SPF/SCOP、与内置 59 份官方数据表对比，并在本地学习各模式的运行基线、自适应阈值与周聚类以产生 ML 异常告警（共 21 类），全部在本机运行、不连云端。另提供 5 张原生仪表卡片、6 种语言与控制用 Blueprint。安装走 HA Marketplace/HACS 或手动拷贝。
 
 ## 筛选速览
 
@@ -16,31 +16,31 @@
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |
 | 安装摩擦 | `low` | 无编译、无系统依赖或容器化 |
-| 成熟度 | — | 结构信号不足 |
+| 成熟度 | `idea` | |
 
 ## 能力要点
 
-- 本地 ML：逐模式行为基线、自适应阈值与周聚类异常检测，全部在 Home Assistant 内运行
-- 内置 59 份 Daikin 数据表，实测 COP 与同室外/水温条件的数据表值对比
-- 循环质量 0-100 评分与 21 项告警（摆动、短运行、辅热、除霜、COP 下降等）
-- 5 张原生卡片与 6 种语言界面，周/月/年/季报告支持同期对比
+- 循环检测与质量评分：按制冷/热水/制热模式输出 0-100 分
+- 本地 ML：按模式与室外温度带学习行为基线、自适应阈值与周聚类
+- 内置 59 份数据表，实测 COP 与同温工况数据表值对比
+- 5 张集成自带的原生卡片与自动化 Blueprint
 
 ## 适用场景
 
-- 监测 Daikin Altherma 热泵的启停循环质量与能效
-- 通过本地学习获得水温（heating curve）调整建议
-- 在 Energy dashboard 中跟踪压缩机与辅热的运行时长和电耗/热耗
-- 量化房屋热损失与保温等级，与安装商的计算对比
+- 监测大金 Altherma 热泵的启停摆动与短循环问题
+- 在 Home Assistant 能源面板记录压缩机与辅助电热的电量
+- 依据学习到的 COP 曲线调整出水温度设定
+- 对比去年同期与天气修正后的能效衰减
 
 ## 场景标签
 
- · 领域:智能家居/能源监测
+`数据分析` · 领域:效率与自动化
 
 ## 证据(README 行号)
 
 > L5: Home Assistant integration that turns your ESPAltherma sensor or P1/P2 MQTT bridge into a **complete heat pump intel
-> L93: - **Learns your installation.** A behaviour baseline per mode and outdoor
-> L94:  band, adaptive thresholds and weekly clustering, all local.
+> L91: - **21 alerts.** Pendulum, short runs, backup heater and defrost use,
+> L96:  band, adaptive thresholds and weekly clustering, all local.
 
 ## 星数曲线
 
@@ -56,4 +56,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-25 · 置信度 high · 依据 README sha `117aa83e9c58` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-28 · 置信度 high · 依据 README sha `ece1857cf317` · [字段定义](../../DATASET.md)*

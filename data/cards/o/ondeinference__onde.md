@@ -2,44 +2,44 @@
 
 ⭐ 31 · Rust · Apache-2.0 · 推送 2026-12-27 · [GitHub](https://github.com/ondeinference/onde) · [官网](https://ondeinference.com/sdk) · 个人维护
 
-**给移动/桌面开发者在端侧运行 LLM 与图像模型的推理库**
+**为开发者提供的在 Apple silicon 等设备本地运行 LLM 与图像模型的推理 SDK**
 
-Rust 编写的端侧推理库，通过 GGUF 与 UQFF 格式运行 LLM（聊天、流式输出、tool calling）与图像模型，Apple 平台走 Metal，其他平台走 CPU，全部在设备本地执行、无需云端调用。面向在其应用中集成端侧 AI 的开发者，提供 Swift、Kotlin Multiplatform、Flutter、React Native 与 Web 多语言 SDK，另有 Onde CLI 用于模型下载、选择与 GGUF 导出。Apple Silicon 上可通过 speech feature 调用 Parakeet 模型做语音转写。加载的模型各自有独立许可，使用者需自行遵守。
+Onde Inference 提供 Rust crate 及 Swift、Kotlin、Flutter、React Native、Web 多平台 SDK，在设备本地运行 GGUF 与 UQFF 格式的 LLM：支持对话、流式输出与工具调用，Apple 平台走 Metal 后端，其余平台走 CPU。图像生成（FLUX.1 Schnell）目前仅 Rust 可用；Apple Silicon 上可开启 speech 特性进行语音转录（需 Xcode 构建，首次加载约 460 MB）。SDK 默认上报匿名使用统计，可通过环境变量或 API 关闭。另提供 CLI 与基于该库的参考应用。
 
 ## 筛选速览
 
 | 维度 | 判定 | 备注 |
 |---|---|---|
-| AI 角色 | `ai-native` | 本体是模型或模型工具 |
+| AI 角色 | `ai-ecosystem` | LLM/agent 周边工具 |
 | 许可风险 | `permissive` | Apache-2.0 |
 | 部署形态 | `library` | 以包/库形式分发 |
-| 模型依赖 | — | README 未给出锁定关系 |
+| 模型依赖 | local-ok | 支持本地模型 |
 | 硬件要求 | — | 无带数字的原话,不猜 |
 | 安装摩擦 | `low` | 无编译、无系统依赖或容器化 |
 | 成熟度 | — | 结构信号不足 |
 
 ## 能力要点
 
-- GGUF/UQFF 模型的端侧推理：聊天、流式输出、tool calling，无云依赖
-- Swift/Kotlin/Flutter/React Native/Web 五种 SDK + Rust crate
-- Apple 平台 Metal 加速，其余平台 CPU 运行
-- Apple Silicon 上支持 Parakeet TDT 0.6B v3 语音转写（speech feature）
+- Swift/Kotlin/Flutter/React Native/Web 多语言 SDK 加 Rust crate
+- GGUF 与 UQFF 模型格式，支持聊天、流式与工具调用
+- Apple 平台 Metal 后端，其余平台 CPU 运行
+- Apple Silicon 上基于 Parakeet 的语音转录（speech 特性）
 
 ## 适用场景
 
-- 在 iOS/macOS 应用中离线运行 Qwen 等 LLM 做聊天与工具调用
-- 为跨平台移动 App 集成不外传用户数据的端侧推理能力
-- 在 Apple Silicon Mac 上做本地语音转写
-- 用 Onde CLI 先下载/选择模型再写应用代码
+- 在移动或桌面应用中集成本地 LLM 对话且不依赖云端
+- 使用 Rust 在 Apple silicon 设备上生成图像
+- 在 macOS 应用中加入离线语音转文字功能
 
 ## 场景标签
 
-`推理引擎` `图像生成` `语音识别` · 领域:内容生成
+`推理引擎` `图像生成` · 领域:内容生成
 
 ## 证据(README 行号)
 
-> L5:  Run LLMs and image models on-device with Onde Inference, with first-class support for Apple silicon.
 > L17: Onde runs LLMs and image models on the device: chat, streaming and tool calling over GGUF and
+> L19: user data leaving the device. Text works in the Swift, Kotlin, Flutter, React Native and web SDKs;
+> L23: selection or GGUF export before writing app code, use Onde CLI.
 
 ## 星数曲线
 
@@ -55,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-24 · 置信度 high · 依据 README sha `f94ce88c514f` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-28 · 置信度 high · 依据 README sha `b48fdd5e98c3` · [字段定义](../../DATASET.md)*

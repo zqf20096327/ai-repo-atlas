@@ -2,9 +2,9 @@
 
 ⭐ 59 · C# · MIT · 推送 2026-12-27 · [GitHub](https://github.com/petrel-cn/prompt-generator) · 个人维护 · 中文 README
 
-**中文/图片转英文绘图提示词的 Windows 单文件桌面工具**
+**给画图用户的中文/图片转英文提示词的 Windows 单文件工具**
 
-基于 .NET Framework 4.8 与 C# 5 编写的 WinForms 单机工具：输入中文文本描述或上传单张图片（JPG/PNG/WebP/BMP，≤32 MiB），调用 DeepSeek API 生成英文 text-to-image 提示词，支持额外指令与 Pony Mode 标签、图片反推、提示词保存与查看、思考模式配置。API Key 经 DPAPI 密文存储于 %APPDATA%，系统提示词在 prompt.txt 中可自行修改。仅支持 DeepSeek 一个服务商，需 Windows 10/11 与自有 API Key。
+单机 Windows 桌面工具（WinForms，.NET Framework 4.8）：将文本描述或单张图片经大模型翻译/反推为英文 text-to-image 提示词，并支持额外指令修改与 Pony 格式输出。内置 DeepSeek 默认配置，可添加多条 OpenAI 兼容自定义接口；API Key 以 DPAPI 密文存储，提示词缓存 1~100 条，数据目录便携存储并可从旧版迁移。零第三方依赖，Releases 直接下载 EXE 双击运行，或用系统 csc.exe 由 build.cmd 编译；面向本地绘图工作流，不做内容审查。
 
 ## 筛选速览
 
@@ -20,16 +20,17 @@
 
 ## 能力要点
 
-- 文本/图片（反推）转英文绘图提示词，调用 DeepSeek API
-- 零第三方依赖：系统自带 csc.exe 编译，单文件 exe 双击即用
-- 系统提示词 prompt.txt 可自行修改，改完即生效
-- API Key 以 DPAPI 密文存储，不落明文
+- 图片反推与文本翻译双模式，支持 JPG/PNG/WebP/BMP 单图上传（上限 32 MiB）
+- 内置 DeepSeek 配置（带余额查询与 thinking 参数），支持多条自定义 OpenAI 兼容接口
+- prompt.txt 系统提示词纯文本可改，改完即生效
+- 零第三方依赖：系统 csc.exe 编译，单文件 EXE 便携分发
 
 ## 适用场景
 
-- 把中文描述翻成 Stable Diffusion 等 English 绘图提示词
-- 上传图片反推英文提示词并用额外指令限定描述范围
-- 生成 Pony 格式正面提示词
+- 把中文画面描述转成可用的英文绘图提示词
+- 上传参考图反推英文提示词用于复现画面
+- 对接本地无鉴权 OpenAI 兼容服务生成提示词
+- 为 Pony 系模型批量产出格式化正面提示词
 
 ## 场景标签
 
@@ -38,7 +39,7 @@
 ## 证据(README 行号)
 
 > L3: 把文本描述或上传的图片，翻译 / 反推为英文绘图提示词（text-to-image prompt）的单机 Windows 桌面工具。并且可以根据用户的额外指令，对提示词进行相应修改。
-> L14: - **独立 API Key**：仅支持 DeepSeek，不与其它软件共享凭据，密文存储
+> L14: - **独立 API Key**：内置 DeepSeek 为默认配置，并可添加多条自定义 OpenAI 兼容接口（名称 / API 地址 / 模型 / API Key / 思考模式），可切换当前使用的配置；各配置的 API Key
 
 ## 星数曲线
 
@@ -54,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-11-18 · 置信度 high · 依据 README sha `7bee6361c26e` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-28 · 置信度 high · 依据 README sha `a0a3290cfd8c` · [字段定义](../../DATASET.md)*

@@ -2,9 +2,9 @@
 
 ⭐ 20 · Shell · MIT · 推送 2026-12-27 · [GitHub](https://github.com/henderson-01/Ollama-uninstall-guides) · 个人维护
 
-**Ollama 卸载指南与脚本：覆盖 macOS/Windows/Linux 清理**
+**Ollama 在三大系统的完整卸载指南与脚本**
 
-面向通过官方下载或 curl 脚本安装 Ollama 的用户，提供三个平台的逆向整理手动卸载命令，说明各平台安装脚本的落盘位置（应用、符号链接、systemd 服务、专用用户、模型目录 ~/.ollama 等），并附带可交互的自动化卸载脚本（uninstall-mac.sh / uninstall-windows.ps1 / uninstall-linux.sh），运行时会询问是否保留模型数据。通过包管理器（Homebrew/Winget/Chocolatey/Docker）安装的用户被引导使用各自包管理器的卸载命令。仓库以 MIT 许可发布，声明按现状提供、风险自负。
+个人整理后公开的 Ollama 卸载参考：按 macOS/Windows/Linux 分别逆向官方安装脚本，梳理其安装产物（应用包、/usr/local/bin 链接、systemd 服务、专用系统用户、.ollama 模型目录），给出对应的手动清除命令；同时附带三个交互式脚本（uninstall-mac.sh/uninstall-windows.ps1/uninstall-linux.sh），可选保留或删除已下载模型，并提供卸载验证命令。仅适用于通过官方下载链接或 curl 脚本安装的用户，包管理器安装者被指引改用其自带卸载方式。
 
 ## 筛选速览
 
@@ -20,25 +20,25 @@
 
 ## 能力要点
 
-- macOS/Windows/Linux 三平台手动卸载命令
-- 附带 .sh 与 .ps1 自动化一键卸载脚本，交互式询问是否保留模型
-- 各平台卸载后验证命令（检查残留命令与模型权重）
-- 说明官方安装脚本在各地的落盘细节（/usr/local/bin、systemd 服务、/usr/share/ollama 等）
+- 覆盖 macOS/Windows/Linux 三平台的逆向拆解命令
+- 附带 .sh/.ps1 交互式一键卸载脚本，可选保留模型文件
+- 提供卸载后残留模型权重的验证命令
+- 明确声明不适用于 Homebrew/Winget/Chocolatey/Docker 安装方式
 
 ## 适用场景
 
-- 彻底卸载 Ollama 并清理残留的模型权重
-- 干净重装 Ollama 前做完整清理
-- 了解官方安装脚本在各系统上的实际改动位置
+- 彻底卸载通过官方脚本安装的 Ollama
+- 清理卸载后残留的大体积模型权重文件
+- 编写自动化脚本批量移除机器上的 Ollama
 
 ## 场景标签
 
- · 领域:LLM 工具/系统运维
+ · 领域:开发者工具/文档指南
 
 ## 证据(README 行号)
 
-> L1: # 🤖 The Ollama Uninstall Guide macOS/Windows/Linux
-> L7: Below, you will find the accurate, reverse-engineered manual teardown commands for macOS, Windows, and Linux. **I ha
+> L3: Currently, the official installation scripts make it incredibly easy to get Ollama running, but there is no readily 
+> L5: Below, you will find the accurate, reverse-engineered manual teardown commands for macOS, Windows, and Linux. **I ha
 
 ## 星数曲线
 
@@ -54,4 +54,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-10-30 · 置信度 high · 依据 README sha `0f3170104f1d` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-28 · 置信度 high · 依据 README sha `7504a332185b` · [字段定义](../../DATASET.md)*

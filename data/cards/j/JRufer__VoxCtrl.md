@@ -2,9 +2,9 @@
 
 ⭐ 32 · Rust · MIT · 推送 2026-12-27 · [GitHub](https://github.com/JRufer/VoxCtrl) · [官网](https://jrufer.com/voxctrl/) · 个人维护
 
-**Linux/Windows 桌面语音输入网关：把语音转写并路由到任意目标**
+**Linux/Windows 本地语音输入网关：语音转文字并路由到任意应用**
 
-用 Rust/Tauri 2/Svelte 5 构建的本地语音转文字听写与可编程语音输入路由工具，强调零遥测、默认完全离线。内置 whisper.cpp、Moonshine、Parakeet TDT、Cohere Transcribe 四种 STT 引擎与远程 OpenAI 兼容转写端点，支持 Vulkan/CUDA/WebGPU 加速；通过 targets.toml 将转写结果按 12 种投递类型（注入窗口、剪贴板、shell、socket、HTTP、webhook、MCP 等）分发，可绑定全局热键与语音指令；另含 9 个离线 TTS 引擎、S1-mini 听写文本清理、内置 MCP 服务器与加密的听写历史。提供 AppImage 二进制与源码构建。
+基于 Rust/Tauri 2/Svelte 5 的桌面听写与语音输入路由工具：内置 whisper.cpp、Moonshine、Parakeet TDT、Cohere Transcribe 四种语音识别引擎及 OpenAI 兼容远程引擎，识别结果经 12 类输出通道（注入窗口、剪贴板、shell、socket、HTTP、webhook、MCP、TTS 回读等）分发到指定目标；另提供 11 种离线神经 TTS、S1-mini 听写文本清理、全局热键、HUD 覆盖层与内置 MCP 服务器，供 Claude Desktop/Cursor 等 AI 客户端调用语音工具。默认全本地运行、无遥测，AppImage/安装包分发。
 
 ## 筛选速览
 
@@ -20,17 +20,17 @@
 
 ## 能力要点
 
-- 四种本地 STT 引擎 + 远程 OpenAI 兼容转写端点，逐引擎 GPU 加速开关与 Speed test 测速
-- 12 种输出投递类型，支持多目标广播与语音指令动态分发
-- 9 个离线神经 TTS 引擎（含 Qwen3-TTS、Piper 等）与空闲自动卸载显存
-- 内置 MCP 服务器，向 Claude Desktop、Cursor 等 AI 客户端暴露转写与语音工具
+- 四引擎本地 STT（whisper.cpp/Moonshine/Parakeet/Cohere）加远程 OpenAI 兼容端点，含 CPU/GPU Speed test
+- 12 类可编程输出路由与口头语音命令分发、多目标广播
+- 11 种离线 TTS 引擎与空闲内存自动卸载
+- 内置 MCP 服务器暴露 transcribe_voice/speak_text 等工具给 AI 客户端
 
 ## 适用场景
 
-- 在任意编辑器或终端里用热键语音听写输入文本
-- 把语音转写同时广播到剪贴板、文件日志和 webhook 等多个目标
-- 用语音命令触发 shell 命令或智能家居自动化
-- 作为本地语音助手接入 Claude Desktop、Cursor 等 MCP 客户端
+- 在任意编辑器/终端里用热键语音输入文字
+- 把口述内容自动追加到日志文件或通过 webhook 触发智能家居
+- 给本地/远程 LLM 搭建语音对话入口
+- 作为服务器端 STT 为多台客户端机器提供转写服务
 
 ## 场景标签
 
@@ -56,4 +56,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-23 · 置信度 mid · 依据 README sha `83ce3ea6f51f` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-28 · 置信度 mid · 依据 README sha `f9abf12a59d2` · [字段定义](../../DATASET.md)*

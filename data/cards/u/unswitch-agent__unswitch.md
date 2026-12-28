@@ -2,9 +2,9 @@
 
 ⭐ 31 · TypeScript · MIT · 推送 2026-12-27 · [GitHub](https://github.com/unswitch-agent/unswitch) · [官网](https://www.unswitch.com) · 组织维护
 
-**本地优先的个人 AI 助手，读写你的邮件日历并需人工审批**
+**本地优先的个人 AI 助手：整合邮件/日历/笔记并需人工批准**
 
-运行在本机上的开源个人助手，用户自选离线模型或云端供应商，将自选的笔记、邮件与日历事件整理成会议简报。界面以 Start 页与可自定义 tiles 组织，含 Today、Calendar、Tasks、Projects、Inbox 标签页。支持 Gmail/Outlook/Notion/Slack 等连接与自定义 MCP 服务器、个人记忆、插件与 Markdown 技能、离线语音转录。敏感动作默认 Ask first，提供 AES-256-GCM 密钥库与 OS 级沙箱（Linux VM、Seatbelt/Bubblewrap）。提供 macOS/Linux/Windows 预构建安装。
+Unswitch 是一个开源、本地优先的个人助手应用，运行在用户自己的电脑上，可选用离线模型或云端提供商。它将用户选择的笔记、邮件和日历事件整理为会议简报，提供 Start 页、Today 简报、日历/收件箱/任务等界面，并支持自定义 tiles。关键机制包括：聊天、记录、附件的本地加密，发送邮件/删除等操作的 human-in-the-loop 审批卡片，OS 级沙箱执行（Seatbelt/Bubblewrap/Gondolin VM），以及 Whisper/Kokoro/llama-server 等本地离线模型组件。安装提供预构建脚本与源码构建两条路径，Windows 依赖 WSL 2。
 
 ## 筛选速览
 
@@ -20,16 +20,16 @@
 
 ## 能力要点
 
-- 人审机制：发邮件/删文件等动作默认需检查卡审批
-- 本地离线栈：Whisper 转录、Kokoro-82M 语音、multilingual-e5-small 检索、可选 llama-server 本地模型，校验 SHA-256 并在网络禁用沙箱运行
-- 连接 Gmail、Outlook、Drive、Slack、Notion、iCloud、Proton Mail 及自定义 MCP 服务器
-- Gondolin Linux VM 与 Seatbelt/Bubblewrap 沙箱隔离代码执行
+- 本地优先与加密存储，AES-256-GCM 密钥库接入系统密钥链
+- human-in-the-loop 审批卡：发送/删除/共享默认 Ask first
+- OS 强制沙箱：Gondolin Linux VM 与 Seatbelt/Bubblewrap 隔离进程
+- 离线语音、搜索与聊天模型（Whisper、Kokoro-82M、llama-server）
 
 ## 适用场景
 
-- 开会有前用自己选的材料生成简报与今日决策清单
-- 邮件和消息发出前逐条审批
-- 在本地离线处理笔记与待办，不连云端模型
+- 把邮件、笔记和日历整合成每日晨报与会议简报
+- 本地运行隐私优先的个人助手，数据不出本机
+- 对 AI 代发邮件、删改文件等敏感操作逐一审批
 
 ## 场景标签
 
@@ -38,7 +38,7 @@
 ## 证据(README 行号)
 
 > L3: Unswitch is an experimental, open-source, local-first personal assistant. It runs on your computer with your choice 
-> L39: - **Human-in-the-loop approvals:** Sending emails or messages, sharing files, deleting items, modifying host folder
+> L27: Unswitch connects to Gmail, Outlook, Calendar, Drive, OneDrive, Slack, Notion, iCloud, Proton Mail, Yahoo Mail, and
 > L124: |**AI Models**|Connect **OpenRouter** (Zero Data Retention routing by default), **ChatGPT**, **Claude** (API key o
 
 ## 星数曲线
@@ -55,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-27 · 置信度 high · 依据 README sha `58c8712800f8` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-28 · 置信度 high · 依据 README sha `f7836c489eef` · [字段定义](../../DATASET.md)*

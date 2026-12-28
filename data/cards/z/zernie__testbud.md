@@ -2,9 +2,9 @@
 
 ⭐ 22 · TypeScript · MIT · 推送 2026-12-27 · [GitHub](https://github.com/zernie/testbud) · [官网](https://testbud.dev) · 个人维护
 
-**为 Claude Code 配置做 lint 与测试的 CLI 工具**
+**Claude Code 配置的 linter 与测试工具：校验 CLAUDE.md、skills、hooks**
 
-针对 Claude Code 配置（CLAUDE.md、skills、subagents、hooks）的检查工具：audit 在本机读取文件并按 Integrity/Safety 给出 A-F 评级；lint 与 test 不调用模型、可在 CI 中使构建失败，test 在沙箱中运行 hooks；eval 通过用户自己的 claude 或 codex CLI 用真实模型度量规则/技能触发率。以 npm 包分发，Node 22.12+，无服务器、不上传数据；Codex 支持进行中，其他 agent 尚未支持。
+针对 Claude Code 配置的检查工具，提供四条命令：audit 在本机读取文件并按 Integrity/Safety 给出 A-F 评级与修复建议；lint 在 CI 中校验 CLAUDE.md 标记的文件、脚本与 linter 规则真实存在；test 在沙箱中用脚本化模型运行 hooks；eval 通过用户的 claude CLI 运行真实模型衡量规则遵循率。默认不调用模型，需 Node 22.12+，通过 npm/npx 分发，无服务端、不上传数据。Codex 支持进行中。
 
 ## 筛选速览
 
@@ -20,17 +20,17 @@
 
 ## 能力要点
 
-- audit 对配置的完整性与安全（数据泄露风险）分级并给出修复建议
-- lint 与 test 不调用模型，test 使用脚本化模型并在沙箱运行 hooks
-- eval 经用户 claude/codex CLI 用真实模型度量技能触发与规则遵循
-- 支持 rulesync、Ruler、npx skills 同步的技能，识别 11 种 linter
+- audit/lint/test 三条路径不调用模型，eval 经用户 claude CLI 按需调用
+- hooks 在 macOS 内置或 Linux bubblewrap/socat 沙箱中运行
+- lint 覆盖 11 种 linter，跨 Python/Rust/Go/Kotlin/Java/Ruby/CSS
+- 无服务端：无上传、无账号、无遥测
 
 ## 适用场景
 
-- 检查 CLAUDE.md 中标记的路径、脚本与 linter 规则是否真实存在且启用
-- 在 CI 中测试 hooks 与 skills 是否按预期运行
-- 用真实模型度量 skill 触发率与规则遵循率
-- 排查公开插件中 agent 不可用的工具或泄露配置
+- CI 中校验 CLAUDE.md 引用的脚本与规则未被悄悄移除
+- 测试 Claude Code hooks 是否按预期运行
+- 用 eval 衡量 agent 实际遵循自定义规则的比例
+- 审计公开 Claude Code 插件中的工具与 skills 配置错误
 
 ## 场景标签
 
@@ -39,8 +39,8 @@
 ## 证据(README 行号)
 
 > L5:  Tests for your Claude Code setup: check CLAUDE.md references, test skills, subagents and hooks.
-> L10: ✓ **No model unless you say yes:** `lint` and `test` never call one, and `audit` asks first. `test` uses a scripted
-> L42: - `test` runs your hooks in a sandbox: built into macOS, `bubblewrap` and `socat` on Linux. Where no sandbox works,
+> L6:  Like ESLint and Jest, for your Claude Code setup. Codex support is in progress.
+> L56: |Command|What it checks|Where|Model?|
 
 ## 星数曲线
 
@@ -56,4 +56,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-25 · 置信度 high · 依据 README sha `eed7d8977cb6` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-28 · 置信度 high · 依据 README sha `202fba63cd1b` · [字段定义](../../DATASET.md)*

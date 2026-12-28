@@ -2,9 +2,9 @@
 
 ⭐ 22 · Rust · MIT · 推送 2026-12-27 · [GitHub](https://github.com/farilyaz/Stardust) · [官网](https://stardustchess.online) · 个人维护
 
-**Rust 编写的开源国际象棋引擎，NNUE 评估走子**
+**Rust 编写的国际象棋引擎，NNUE 评估输出走子决策**
 
-一个用 Rust 从零编写的国际象棋引擎，遵循 UCI 协议，可被任意棋类 GUI 或 python-chess 驱动。同一份代码构建两个引擎：Stardust 使用手工规则剪枝，StarWanderer 以学习型走子剪枝网络替换（实验性）。评估器为每方 1024 神经元的 NNUE 网络，训练数据来自自我对弈、Lichess 人类对局及 Leela Chess Zero 公开数据。安装方式包括脚本、cargo 源码编译和 Releases 压缩包，网络内置于可执行文件中，支持 Syzygy 残局库与 Chess960。
+用 Rust 从零编写的 UCI 国际象棋引擎，一个代码库构建两个可执行文件：Stardust 使用自对弈调优的手写剪枝，StarWanderer 用学习到的走子剪枝网络做实验性替代。两者共用每侧 1024 神经元的 NNUE 评估网络，训练数据来自自身对局、Lichess 人类对局及 Leela Chess Zero 公开训练数据。提供安装脚本、Cargo 源码构建与预编译压缩包，可接入任意支持 UCI 的棋类 GUI 或 python-chess。官方 Elo 数据为自测估计值，CCRL 正式等级分尚在等待收录。
 
 ## 筛选速览
 
@@ -20,21 +20,21 @@
 
 ## 能力要点
 
-- 单代码库构建两个引擎：手工剪枝版与学习型走子剪枝实验版
-- NNUE 评估网络（每方 1024 神经元）内置于单个可执行文件
-- 支持 UCI 协议、Syzygy 残局表与 Chess960
-- 通过浏览器界面在本地 8080 端口游玩
+- NNUE 评估网络（每侧 1024 神经元）内置于单个可执行文件
+- 双引擎架构：手写剪枝与学习型走子剪枝并行实验
+- 支持 UCI 协议、Syzygy 残局库路径与 Chess960 选项
+- 提供浏览器对弈服务（cargo run -- serve）
 
 ## 适用场景
 
-- 在 Cute Chess、Arena 等 GUI 中作为 UCI 引擎对弈
-- 用 python-chess 或 cutechess-cli 做引擎自动化对局测试
-- 在浏览器中与引擎本地对弈
-- 研究学习型走子剪枝对搜索的影响
+- 接入 Cute Chess / Arena / ChessBase 等 GUI 进行对弈
+- 用 cutechess-cli 批量对局测试引擎等级分
+- 在浏览器中与引擎对弈
+- 研究 NNUE 与学习型剪枝的引擎实现
 
 ## 场景标签
 
- · 领域:游戏/棋类引擎
+ · 领域:游戏/引擎实现
 
 ## 证据(README 行号)
 
@@ -56,4 +56,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-27 · 置信度 high · 依据 README sha `46f1d4692768` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-28 · 置信度 high · 依据 README sha `8bfcf50d95d1` · [字段定义](../../DATASET.md)*

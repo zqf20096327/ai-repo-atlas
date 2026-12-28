@@ -2,15 +2,15 @@
 
 ⭐ 30 · Python · Apache-2.0 · 推送 2026-12-27 · [GitHub](https://github.com/gangtao/AgentPitch) · [官网](https://gangtao.github.io/AgentPitch/) · 个人维护
 
-**LLM 足球模拟：场上每个球员都是 AI agent**
+**给足球爱好者与开发者的 LLM 驱动多智能体足球模拟平台**
 
-一个用 LLM 驱动的足球模拟平台：每队通过一个 decide() 策略函数（Python/JavaScript/Rust）控制球员，LLM 或用户编写该策略，比赛时策略在语言专属沙箱中逐 tick 执行，不再调用 LLM。内置 3D 物理、真实规则（越位、犯规、伤停补时等）、浏览器 2D/3D 观赛器与赛事体系（单场、杯赛、联赛）。相同种子与配置可复现比赛。生成策略需配置 LLM API key，也可使用内置 baseline 策略免 key 运行。
+一个足球模拟平台：场上每名球员作为独立 agent，按队伍的 decide() 回调函数决策，回调由用户手写或由 LLM 生成，支持 Python、JavaScript、Rust 三种语言并在语言专属沙箱内运行。平台包含 tick 物理引擎、越位/犯规等比赛规则、2D/3D 浏览器观赛器、杯赛/联赛/竞技场等赛制，以及以 .pitchpack 文件导入俱乐部或整联赛的战术包机制。设计阶段可接入 LLM，运行阶段不调用 LLM，同种子同策略结果可复现。
 
 ## 筛选速览
 
 | 维度 | 判定 | 备注 |
 |---|---|---|
-| AI 角色 | `ai-native` | 本体是模型或模型工具 |
+| AI 角色 | `ai-enhanced` | 去掉 AI 部分产品仍成立 |
 | 许可风险 | `permissive` | Apache-2.0 |
 | 部署形态 | `self-host` | docker 或自建部署 |
 | 模型依赖 | local-ok | 支持本地模型 |
@@ -20,26 +20,26 @@
 
 ## 能力要点
 
-- 每队一个 decide() 策略函数，支持 Python/JS/Rust 三语言沙箱
-- 运行时不调用 LLM，同种子同策略结果可复现
-- 浏览器 2D/3D 观赛器，比赛可导出为单个 HTML 文件
-- 支持单场、arena 系列、杯赛、联赛等赛事形式
+- 每名球员是独立 AI agent，按 per-tick 执行 decide() 回调
+- 策略可用 Python/JavaScript/Rust 编写，运行在 RestrictedPython/QuickJS/Wasmtime 沙箱
+- 支持 OpenAI、Anthropic、Gemini、DeepSeek、OpenRouter 及本地 Ollama 生成策略
+- 比赛可导出为单文件 HTML 分享，且不包含战术内容
 
 ## 适用场景
 
-- 让 LLM 生成战术代码并模拟两队对抗
-- 设计并调校自己的球队策略参加杯赛/联赛
-- 将比赛录像打包为单文件 HTML 分享回放
+- 用 LLM 为自建球队生成战术策略并观看比赛验证
+- 组织杯赛或联赛对比不同战术代码的效果
+- 把一场比赛打包成单 HTML 文件分享给他人观看
 
 ## 场景标签
 
-`代码生成` · 领域:编码与开发
+`多智能体` `代码生成` · 领域:Agent 开发
 
 ## 证据(README 行号)
 
 > L8: An LLM-powered soccer simulation where every player on the field is an AI agent. You or a large language model write
-> L14: - **Strategies as code.** An LLM (or you) writes one `decide()` function per team in Python, JavaScript, or Rust. I
-> L59: - To generate strategies: an API key for a supported LLM provider (OpenAI, Anthropic, Gemini, DeepSeek, OpenRouter)
+> L63: - **Design time.** You build a team and write its strategy, by hand or with an LLM, in Python, JavaScript, or Rust.
+> L64: - **Run time.** In a match, series, cup, or league, teams play their strategies. No LLM is called and no strategy c
 
 ## 星数曲线
 
@@ -55,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-27 · 置信度 high · 依据 README sha `778bb66f4d1d` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-28 · 置信度 high · 依据 README sha `1d7fa05790ae` · [字段定义](../../DATASET.md)*

@@ -2,9 +2,9 @@
 
 ⭐ 59 · Python · GPL-3.0 · 推送 2026-12-27 · [GitHub](https://github.com/fishfinger44/MatteDesk) · 个人维护
 
-**浏览器端 VFX 抠像/ROTO 工具：修复底片并生成逐帧 alpha 遮罩**
+**浏览器交互的 VFX 抠像/逐帧工具，为镜头生成 alpha matte**
 
-面向 VFX 合成流程的交互式抠像工具：先一次性检查并修复受损底片帧（曝光跳变、坏帧、重复帧），再用 SAM 3.1 从文本或点选提示生成整段镜头的对象核心遮罩，经 CoTracker3 笔刷修正、MatAnyone2/VideoMaMa/ViTMatte 等边缘阶段精修，导出 EXR/PNG alpha 与 Nuke .nk 文件。0.60 版增加基于视频修复模型的 Cleanup 模式，可移除或替换对象。模型经 ComfyUI 运行，全部本地执行，UI 之外提供 REST API 与 CLI 供 agent 和脚本调用。
+面向 VFX 合成流程的交互式抠像工具：先对破损底片帧做一次性修复（坏帧检测、去闪、去噪、对齐、深度图），再经 SAM3.1 选择、多边缘引擎（MatAnyone2/VideoMaMa/ViTMatte/BiRefNet/LTX-2.5）精修、人工逐帧修正与质检，导出 EXR/PNG alpha 及 Nuke、After Effects、Resolve 工程数据。全部本地运行，依赖 ComfyUI 装载模型，提供 REST API 与 CLI 供 AI agent 和脚本调用。仅提供 Windows 安装包。
 
 ## 筛选速览
 
@@ -20,17 +20,17 @@
 
 ## 能力要点
 
-- SAM 3.1 文本/点选提示 + CoTracker3 笔刷修正，遮罩整段镜头传播
-- 多阶段边缘引擎：MatAnyone2、VideoMaMa、BiRefNet/ViTMatte、LTX-2.5 Alpha-Gen
-- 底片修复链：坏帧检测、去闪烁、去噪、清晰板对齐、DepthCrafter 深度图
-- 本地 REST API + CLI（tools/md.py），AI agent 可驱动开镜头/跑阶段/导出
+- SAM3.1 文本/点选生成全镜头掩膜，CoTracker3 笔刷修正传播
+- 底片修复链：坏帧检测、曝光跳变修复、去闪去噪、辅助底片对齐
+- REST API + CLI（tools/md.py）暴露全部 UI 功能给 AI agent
+- Environment Doctor 自动检测并一键安装 ComfyUI、节点与模型
 
 ## 适用场景
 
-- 为 Nuke / After Effects 合成生成多对象 alpha 遮罩
-- 修复受损镜头帧后一次性应用于下游流程
-- 通过 AI agent 或管线脚本在夜间队列批量跑抠像阶段
-- 从视频中移除或替换对象（Cleanup 模式）
+- 替代逐帧手动 roto，为合成镜头抠出多个对象
+- 修复破损或曝光跳变的底片帧后统一使用
+- 把遮罩与 roto 形状导出到 Nuke/After Effects 工程
+- 通过 API 让 AI agent 批量执行抠像流程
 
 ## 场景标签
 
@@ -39,8 +39,8 @@
 ## 证据(README 行号)
 
 > L5: **An interactive tool for cutting objects out of shots – alpha, matte, roto – right in the browser.**
-> L127: - **SAM3.1** finds the object from points or a text prompt in keyframes and propagates the core through the shot; 
-> L169: Everything the UI does is available over a local REST API and a command line, `tools/md.py` (standard library only
+> L9: `SAM3.1` · `CoTracker3` · `MatAnyone2` · `VideoMaMa` · `BiRefNet / ViTMatte` · `Sapiens2` · `LTX 2.5 Alpha Gen` · `C
+> L171: ### 🤖 API for AI agents and scripts
 
 ## 星数曲线
 
@@ -56,4 +56,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-23 · 置信度 high · 依据 README sha `5b6567c41acc` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-28 · 置信度 high · 依据 README sha `551915a72e26` · [字段定义](../../DATASET.md)*

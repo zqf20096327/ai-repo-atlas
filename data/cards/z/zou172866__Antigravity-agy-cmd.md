@@ -2,9 +2,9 @@
 
 ⭐ 102 · JavaScript · MIT · 推送 2026-12-27 · [GitHub](https://github.com/zou172866/Antigravity-agy-cmd) · 个人维护 · 中文 README
 
-**Antigravity 编码 agent 的护栏与自动路由插件**
+**Google Antigravity 的任务路由与守卫插件**
 
-面向 Google Antigravity Desktop/IDE 的后台插件：按任务规模路由内置指令，小改动直通、3 文件以上先出计划待批准；Stop 钩子在测试失败时自动重试直至通过或达到次数上限；本地确定性钩子拦截伪造测试通过、弱化断言、可执行桩与零编辑假完成；提供右侧 Auto-Router 面板管理重试上限、账户档位与 Boost 派工。安装器覆盖 Windows/macOS/Linux x64 与 ARM64，支持面板内更新、CN 镜像与 Ed25519 签名校验回滚。
+面向 Google Antigravity Desktop/IDE 的插件，在后台按任务规模路由指令：1–2 个文件的小任务直接执行，3 个以上文件或高风险改动先出计划待批准，批处理与多模块任务匹配 swarm/workflow 等原生流程。内置 Stop-hook 自动重试（默认 3 次，可 1–50 或无限），拦截假绿测试掩蔽、弱化断言与零编辑假完成；读-only Plan Mode 下阻止 exit_plan_mode 绕过，付费命令默认关闭。提供右侧 Auto-Router 面板管理更新与设置，支持 Ed25519 签名清单的静默更新与回滚。
 
 ## 筛选速览
 
@@ -20,26 +20,26 @@
 
 ## 能力要点
 
-- Stop 钩子自动重试：测试失败阻止提前停止，直至通过或达到重试上限
-- Anti-Shortcut Integrity Guard 以本地钩子零额外配额拦截伪造通过等捷径行为
-- 按改动规模路由：≥3 文件或高风险改动先出计划等待批准
-- 右侧 sidecar 面板提供重试上限、账户档位、更新渠道等实时控制
+- 按改动规模路由：小任务直通，大改动先计划后执行
+- Stop-hook 自动重试，测试失败阻止提前停止
+- 反捷径守卫：拦截 || true 假绿掩蔽与可执行 stub，零额外配额
+- 侧边面板一键更新，支持国内镜像与签名校验回滚
 
 ## 适用场景
 
-- 让编码 agent 修 bug 时不因测试失败提前宣布完成
-- 多文件改动强制先出计划再执行
-- 免费档账户避免误触付费命令
+- 防止 coding agent 在测试未通过时宣布完成
+- 免费额度账户避免误触付费命令
+- 多模块批量改动按计划与子智能体调度执行
 
 ## 场景标签
 
-`编码 Agent` `代码审查` `多智能体` · 领域:Agent 开发
+`编码 Agent` `多智能体` `工作流自动化` · 领域:Agent 开发
 
 ## 证据(README 行号)
 
 > L7: **Guardrail & auto-router plugin for Google Antigravity Desktop / IDE: never stop on failing tests · fresh-perspecti
+> L75: - **Scope-aware routing**: small edits run straight through; ≥3 files or risky changes wait for a plan; batch and m
 > L34: **Active immediately after reload:** **Free-Tier Protection**, **Auto-Retry (3×)**, and the zero-quota **Anti-Short
-> L73: Coding agents still announce "all done" on red tests, mask failures with `|| true` or weakened assertions, skip app
 
 ## 星数曲线
 
@@ -55,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-27 · 置信度 high · 依据 README sha `550119df9fc1` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-28 · 置信度 high · 依据 README sha `15145aa00d4e` · [字段定义](../../DATASET.md)*

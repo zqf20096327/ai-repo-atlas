@@ -2,9 +2,9 @@
 
 ⭐ 20 · Go · Apache-2.0 · 推送 2026-12-27 · [GitHub](https://github.com/mvplab-ai/boxfork) · [官网](https://boxfork.dev) · 组织维护
 
-**自托管的 agent 代码沙箱服务：可快照/分叉的 CPU/GPU 隔离环境**
+**自托管的 AI agent 代码沙箱：可快照、可 fork 的 CPU/GPU 隔离执行环境**
 
-以单个二进制把 Linux 机器变成 agent 沙箱服务：为 agent 生成的代码提供 gVisor 隔离的 Linux 沙箱，支持按沙箱分配整个 NVIDIA GPU、环境快照与多副本分叉（如并行尝试多个方案、RL 多 episode 从同一快照启动）。接入方式包括 Python/TypeScript SDK、CLI、HTTP API 与 MCP server，守护进程自身不调用模型。提供 AWS/GCP/k3s 部署指南，Apache-2.0 许可，无账号与遥测；目前仅在部分机型与单 GPU 场景验证过。
+面向 AI agent 的沙箱运行时：在一台自有 Linux 机器上运行 daemon，通过 gVisor 为每个沙箱提供用户态内核隔离，支持把沙箱快照并 fork 成多份（约 490 ms）或重置到快照（64 ms 起），单沙箱可独占一块 NVIDIA GPU。通过 CLI、Python/TypeScript SDK、HTTP API 和 MCP server 交付，可接入 Claude Code、Cursor 等 MCP 客户端；提供 Helm chart 与 Kubernetes operator 扩展到多机。Apache-2.0 许可，无许可证密钥与遥测。macOS 只能作为客户端，daemon 需要 Linux。
 
 ## 筛选速览
 
@@ -12,7 +12,7 @@
 |---|---|---|
 | AI 角色 | `ai-ecosystem` | LLM/agent 周边工具 |
 | 许可风险 | `permissive` | Apache-2.0 |
-| 部署形态 | `None` |  |
+| 部署形态 | `library` | 以包/库形式分发 |
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |
 | 安装摩擦 | `medium` | 含编译或系统依赖之一 |
@@ -20,26 +20,27 @@
 
 ## 能力要点
 
-- 单命令安装（含 gVisor），无需 Kubernetes/数据库/账号
-- gpu=1 为每个沙箱分配独占 NVIDIA GPU，空闲可释放
-- 快照与 fork：同一状态并行派生多个沙箱
-- 通过 MCP、JSON Schema 工具集、SDK/HTTP API 接入任意 agent
+- 沙箱可 fork 与快照重置，适配强化学习的 episode 间重置
+- 每个沙箱运行在 gVisor 用户态内核下，支持 `--isolation` 多级隔离策略
+- 提供 Python/TypeScript SDK、CLI、HTTP API 与 MCP server 四类客户端
+- 提供 Helm chart 与 Kubernetes operator 用于多节点部署
 
 ## 适用场景
 
-- 让 AI agent 在本地隔离环境中安全执行其生成的代码
-- 需要 GPU 跑模型/微调/训练的 agent，但代码数据须留在自己网络内
-- 强化学习或评测中从同一快照批量启动相同环境
+- 给 coding agent 一个隔离环境来安装依赖、跑测试、改代码
+- 为并行实验 fork 出多份相同环境的沙箱副本
+- 强化学习训练中在两个 episode 之间重置环境快照
+- 让代码和数据留在自己机器上而非托管沙箱服务
 
 ## 场景标签
 
-`Agent 框架` · 领域:Agent 开发
+`强化学习` · 领域:训练与推理
 
 ## 证据(README 行号)
 
-> L6: **The open-source AI sandbox for agents: CPU and GPU sandboxes that you can snapshot and fork, on your own machine.*
-> L72: - **Any model and any agent.** Agent apps connect through MCP.
-> L76:  The daemon itself never calls a model.
+> L8: The open-source sandbox for AI agents.
+> L71: AI agents install packages, run tests, change files and train models.
+> L117: The daemon itself never calls a model.
 
 ## 星数曲线
 
@@ -55,4 +56,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-07 · 置信度 high · 依据 README sha `885269bb1755` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-28 · 置信度 high · 依据 README sha `d90303a78aed` · [字段定义](../../DATASET.md)*

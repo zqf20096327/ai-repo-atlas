@@ -2,9 +2,9 @@
 
 ⭐ 19 · Python · MIT · 推送 2026-12-27 · [GitHub](https://github.com/sioaeko/NLLB_translator) · [官网](https://huggingface.co/spaces/Asanari/nllb-translator) · 个人维护
 
-**多引擎翻译 Web 应用：本地/云端模型统一界面译 200 种语言**
+**自托管多引擎神经翻译 Web 应用：200 种语言本地+云端一键翻译**
 
-面向终端用户的翻译 Web 应用：在单一界面中按请求切换 9 种翻译引擎——服务器本地运行的 NLLB-200（CTranslate2 int8 CPU 推理）、Hy-MT2（GGUF）、以及经 Ollama 托管的 TranslateGemma/Qwen 小模型；云端引擎 Gemini、Groq、OpenRouter、OpenAI 使用用户自有 key。后端为 FastAPI + provider registry 路由，前端 Next.js + Tailwind，支持流式输出、FLORES-200 全 200 语言、缓存与取消。通过 Docker Compose 或 HuggingFace Space 单容器部署；本地模型首次构建需下载约 2.4 GB（NLLB）。
+FastAPI 后端 + Next.js 前端的多引擎翻译 Web 应用，支持按请求选择引擎：服务器本地运行 NLLB-200、Hy-MT2、TranslateGemma、Qwen 等模型（CTranslate2 int8 / Ollama），也可用自有 key 接入 Gemini、Groq、OpenRouter、OpenAI 云端引擎。提供流式输出、翻译对比、数字核对提示、服务器与浏览器双层缓存、IME 组合输入等待。可通过 Docker Compose 单容器部署或拆分部署到 HuggingFace Space / Vercel。
 
 ## 筛选速览
 
@@ -20,25 +20,25 @@
 
 ## 能力要点
 
-- 9 种引擎（5 本地 + 4 云端）按请求切换，统一 UI
-- 本地引擎无需第三方 API，NLLB-200 支持 200 语言 int8 CPU 推理
-- LLM 翻译 token 级流式输出，支持请求取消与服务端/浏览器两级缓存
-- 新增引擎只需实现 TranslationProvider 接口的单文件
+- 按请求切换引擎：5 个本地模型（无需第三方 API）+ 多个自有 key 云端引擎
+- 200 种语言检索（英文名、FLORES 码、朝鲜语、原生名等）
+- NDJSON 流式翻译输出与可中断/缓存机制
+- 新增引擎只需实现 TranslationProvider 接口并注册一个文件
 
 ## 适用场景
 
-- 在自建服务器上免 API key 翻译 200 种语言
-- 在本地与云端模型间对比翻译结果并按需切换
-- 通过 REST/NDJSON 流式 API 将多引擎翻译接入其他应用
+- 在自己的服务器上私有部署多引擎翻译服务
+- 对比多个模型对同一段文本的翻译结果
+- 为低资源语言（FLORES-200 覆盖的 200 种语言）做翻译
 
 ## 场景标签
 
- · 领域:机器翻译/Web 应用
+ · 领域:机器翻译/应用工具
 
 ## 证据(README 行号)
 
+> L5: **A multi-engine translator across 200 languages — open models on your own server, or cloud models with your own key
 > L19: Pick the translation **engine per request**: **NLLB-200**, Tencent's **Hy-MT2**, **TranslateGemma 4B**, **Qwen3.5 2
-> L27: |**NLLB-200 (600M)**|🖥️ this server|model converted|Meta · 200 languages · int8 CPU inference|
 
 ## 星数曲线
 
@@ -54,4 +54,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-10-29 · 置信度 mid · 依据 README sha `a141ef02ebf9` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-28 · 置信度 high · 依据 README sha `fb281d2ab3d8` · [字段定义](../../DATASET.md)*

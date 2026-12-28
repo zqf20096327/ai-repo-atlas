@@ -1,10 +1,10 @@
 # dynaroars/dig
 
-⭐ 61 · Python · MIT · 推送 2026-12-27 · [GitHub](https://github.com/dynaroars/dig) · [官网](https://dig.roars.dev/) · 组织维护
+⭐ 61 · Python · MIT · 推送 2026-12-27 · [GitHub](https://github.com/dynaroars/dig) · [官网](https://dig.roars.dev/) · 个人维护
 
-**面向程序验证研究者的数值不变式自动推断工具**
+**面向科研人员的数值不变式推断工具，从 C 程序与执行轨迹生成不变式**
 
-DIG 从程序执行轨迹（CSV）或 C 源代码中推断数值不变式（循环不变式、后置条件等），支持非线性等式、八边形/区间不等式、min/max 析取、同余关系、数组嵌套关系等形式。默认通过符号执行收集符号状态并用 Z3 验证，保证结果无伪；也可用 `-noss` 走纯动态模式。LLM（Gemini）仅作为候选提议者参与实验性的神经符号模式，所有报告的不变式仍经 Z3 检查。依赖 Python/Sympy/Numpy/Z3，分析 .c 程序需要 gcc。
+DIG 从 C 程序源码或执行轨迹（csv 文件）中推断数值不变式，支持非线性/线性等式、区间与八边形不等式、min/max 析取、同余关系、数组嵌套关系与递推式等形式。C 源码模式下用内建符号执行引擎收集符号态，并用 Z3 验证候选、剔除伪不变式；可选 LLM 模式让 Gemini 提议候选，再经 Z3 检查保证可靠性。被用于程序验证、复杂度分析、终止性分析等研究，并提供 NLA 基准程序集供 SV-COMP 等使用。
 
 ## 筛选速览
 
@@ -20,17 +20,17 @@ DIG 从程序执行轨迹（CSV）或 C 源代码中推断数值不变式（循�
 
 ## 能力要点
 
-- 支持非线性等式、八边形不等式、同余、数组嵌套等多种数值不变式形式
-- 符号执行 + Z3 验证保证不变式可靠性，纯轨迹模式可能产生伪结果
-- LLM 仅提议候选不变式的 CEGIR 循环，可靠性不依赖 LLM
-- 附带 NLA 非线性基准程序集，被 SV-COMP 使用
+- 支持非线性等式、八边形不等式、min/max 析取、同余与数组嵌套关系等多种不变式形式
+- 基于符号执行与 Z3 的候选验证，可剔除仅拟合轨迹的伪结果
+- 可选神经符号模式：LLM 提议候选、Z3 验证，CEGIR 循环反馈反例
+- 产出 NLA 非线性不变式基准程序集，被 SV-COMP 采用
 
 ## 适用场景
 
-- 为循环和函数出口自动生成循环不变式与后置条件
-- 程序正确性/安全性验证与终止性分析研究
-- 从执行轨迹推断变量间的数值关系做程序理解
-- 为程序验证竞赛提供非线性基准程序
+- 从 C 程序中推断循环不变式与后置条件用于验证
+- 对程序运行轨迹做纯动态不变式推断
+- 推断递归程序的递推关系用于复杂度分析
+- 为程序验证研究提供非线性不变式基准程序
 
 ## 场景标签
 
@@ -38,9 +38,8 @@ DIG 从程序执行轨迹（CSV）或 C 源代码中推断数值不变式（循�
 
 ## 证据(README 行号)
 
-> L19: **DIG** is an _invariant generation_ tool that discovers program properties at _arbitrary_ program locations (e.g.,
-> L170: DIG can optionally use an LLM to *propose* candidate invariants, which DIG then
-> L175: the LLM** — it can hallucinate and still never produces a false invariant. The
+> L190: DIG can optionally use an LLM to *propose* candidate invariants, which DIG then
+> L194: (propose → verify → feed counterexamples back). So **soundness does not depend on
 
 ## 星数曲线
 
@@ -56,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-07 · 置信度 mid · 依据 README sha `cc2292f2b21e` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-28 · 置信度 mid · 依据 README sha `544abe595947` · [字段定义](../../DATASET.md)*

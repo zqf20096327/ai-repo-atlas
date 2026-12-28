@@ -1,10 +1,10 @@
 # Kevoyuan/AgentSCAD
 
-⭐ 51 · TypeScript · MIT · 推送 2026-12-26 · [GitHub](https://github.com/Kevoyuan/AgentSCAD) · [官网](https://agentscad.vercel.app) · 个人维护 · 中文 README
+⭐ 51 · TypeScript · MIT · 推送 2026-12-26 · [GitHub](https://github.com/Kevoyuan/AgentSCAD) · [官网](https://agentscad.vercel.app) · 个人维护
 
-**将自然语言描述转为经过几何校验的 OpenSCAD 模型的 CAD agent**
+**CAD agent：把自然语言或工程图转为经验证的 OpenSCAD/STEP 模型**
 
-开源 CAD agent：从文本描述或本地导入的尺寸图纸生成可编辑的 OpenSCAD 源码、STL 网格与 PNG 预览，也可对已有 STEP 实体做英文编辑。每次更改后在本地执行生成的 OpenSCAD 代码、测量网格并运行校验（HLR 投影对比、布尔材料证明），支持自动修复尝试。提供浏览器工作台、独立 CLI、完整 CLI（含任务管理数据库）与 SDK/MCP 接入，可通过 skills 供 codex/claude 等编码 agent 调用。运行需 Node.js 22.22+、OpenSCAD 及所选模型 provider，完整 CLI 另需 Python 3、uv 与 Bun。
+开源 CAD agent，接收自然语言描述或带尺寸的工程图（PNG/JPEG/WebP），在本地生成可编辑的 OpenSCAD、STL 网格与 STEP 实体，并支持离线用英文编辑已有 STEP 实体（孔径、孔距、孔删除、平面延伸）。每次改动后输出独立几何验证证据：正交与剖切 HLR 投影 diff、双向布尔材料证明、装配检查。提供浏览器工作区、CLI、MCP 服务器与 TypeScript SDK；本地运行需 Node.js 22.22+、OpenSCAD 及模型 provider，自带 CADGenBench 基准与装配验证器（离线验证器无需模型 key）。
 
 ## 筛选速览
 
@@ -12,7 +12,7 @@
 |---|---|---|
 | AI 角色 | `ai-native` | 本体是模型或模型工具 |
 | 许可风险 | `permissive` | MIT |
-| 部署形态 | `self-host` | docker 或自建部署 |
+| 部署形态 | `library` | 以包/库形式分发 |
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |
 | 安装摩擦 | `low` | 无编译、无系统依赖或容器化 |
@@ -20,27 +20,27 @@
 
 ## 能力要点
 
-- 文本/图纸→OpenSCAD/STL/PNG 生成，支持 STEP 实体英文编辑
-- 本地几何校验：HLR 投影 diff 与双向布尔材料证明（IoU/EdgeF1/Chamfer 指标）
-- 浏览器工作台、独立 CLI、完整 CLI、SDK 与 MCP 多种接入方式
-- 参数化 skill 复用与版本化测量报告
+- 文本/工程图到参数化 OpenSCAD、STL 与 STEP 生成
+- 离线自然语言 STEP 编辑，附双向布尔材料证明
+- HLR 投影 diff 与剖切 diff 等独立几何验证
+- 浏览器工作区、CLI、MCP 服务器与 TypeScript SDK 多形态提供
 
 ## 适用场景
 
-- 用自然语言生成带孔安装板等参数化零件并导出 STL 打印
-- 导入工程图纸重建为 STEP 并与原图做投影比对校验
-- 让编码 agent 通过 skills/MCP 调用 CAD 工具自动执行重建与校验
-- 离线测量与校验 STL 网格尺寸
+- 用一句话生成可编辑的参数化 CAD 零件并导出 STL/STEP
+- 对已有 STEP 实体做离线自然语言修改（如缩孔径、改孔距）
+- 导出前用 HLR diff 和装配检查核对几何证据
+- 把 CAD 建模与验证接入编码 agent（MCP 服务器/CLI）
 
 ## 场景标签
 
-`代码生成` `编码 Agent` · 领域:编码与开发
+`编码 Agent` · 领域:编码与开发
 
 ## 证据(README 行号)
 
-> L7:  An open-source CAD agent that designs, verifies, and iterates.
-> L14: Describe a part or import a dimensioned drawing locally to generate editable OpenSCAD, an STL mesh and a PNG previe
-> L24: |Generate a part from text|Browser workspace|Node.js 22.22+, OpenSCAD and a model provider|
+> L15: Describe a part or import a dimensioned engineering drawing locally to generate editable OpenSCAD, an STL/STEP soli
+> L23: - **Text & drawing to parametric CAD** — Generate editable OpenSCAD, STL meshes and STEP solids from natural langua
+> L26: - **Built for both humans and coding agents** — Use the browser workspace, CLI, MCP server (`modeling`, `verificati
 
 ## 星数曲线
 
@@ -56,4 +56,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-27 · 置信度 mid · 依据 README sha `2127cf27c763` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-28 · 置信度 mid · 依据 README sha `a35b5e2cdeb6` · [字段定义](../../DATASET.md)*

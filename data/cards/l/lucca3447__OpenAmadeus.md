@@ -2,9 +2,9 @@
 
 ⭐ 21 · Python · AGPL-3.0 · 推送 2026-12-27 · [GitHub](https://github.com/lucca3447/OpenAmadeus) · [官网](https://www.openamadeus.tech/) · 个人维护
 
-**在桌面本地运行 Steins;Gate 0 Amadeus 风格多模态 AI 陪伴**
+**本地运行的牧濑红莉 AI 桌面语音视觉伴侣**
 
-开源的《命运石之门0》同人致敬桌面应用，重建 Amadeus 系统：三语种（PT-BR/EN/JA）语音与视觉陪伴，再现牧濑红莉栖人格。机制包括基于 sqlite-vec 的单文件情景混合 RAG 记忆、PAD+Rapport 情绪状态、低延迟三语语音合成、4 层 60 FPS 行为化 Avatar Studio（2.5D/Live2D/3D VRM）、屏幕/摄像头/文档感知、审批门控 MCP 工具。面向想在自己 PC 上运行本地陪伴角色的爱好者和粉丝。
+致敬《命运石之门0》Amadeus 系统的开源桌面伴侣（Electron+React+FastAPI），支持 PT-BR/EN/JA 三语语音与视觉交互。核心机制：单文件 sqlite-vec ACID 记忆与关联图 RAG、PAD+Rapport 情绪状态、4 层 60 FPS 头像引擎（Living 2.5D/Live2D/3D VRM）、全双工语音（sherpa-onnx 唤醒词、faster-whisper STT、Qwen3-TTS 等多级 TTS）、屏幕/摄像头感知与审批式 MCP 工具。提供三个隔离人格与 Character Cards V2/V3 导入导出。不捆绑任何版权资产与 Live2D SDK 二进制。
 
 ## 筛选速览
 
@@ -20,26 +20,26 @@
 
 ## 能力要点
 
-- 三个隔离人格，支持 Character Cards V2/V3 导入导出
-- 单文件 sqlite-vec ACID 记忆与情景混合 RAG
-- 4 层行为化 Avatar Studio：2.5D WebGL2、Live2D、3D VRM 三种可插拔舞台
-- 4 级语音级联（Qwen3-TTS/Kokoro ONNX/Edge-TTS/Web Speech API）与 faster-whisper 离线 STT
+- 单文件 sqlite-vec 记忆库，含关联图 RAG 与双时序信念
+- 4 层行为头像引擎：Living 2.5D、Live2D 沙箱、3D VRM（WIP）
+- 全双工语音管线：唤醒词、DuplexTurn Nano 语义断句、多级 TTS
+- 零 VRAM 头像方案，支持 Ollama/LM Studio/llama.cpp 本地模型自动发现
 
 ## 适用场景
 
-- 在桌面运行本地 AI 陪伴角色进行语音对话
-- 自带本地 Live2D 模型或 VRM 头像接入陪伴应用
-- 低配 CPU 笔记本或 NVIDIA GPU 上按硬件分层运行
+- 在本地 PC 上运行一个有持续记忆与情绪的三语语音伴侣
+- 用自带 Live2D/VRM 模型搭建桌面虚拟形象交互
+- 通过屏幕与摄像头感知让助手了解当前工作上下文
 
 ## 场景标签
 
-`语音合成` `语音识别` `语音 Agent` · 领域:对话与助手
+`语音合成` `RAG` `语音识别` · 领域:内容生成
 
 ## 证据(README 行号)
 
 > L19: > **An open-source, non-commercial *Steins;Gate 0* fan tribute** that brings the **Amadeus System** to your desktop
-> L35: Rather than wrapping a generic chatbot in a skin, OpenAmadeus pairs **canon-faithful personality design** with real
-> L106: - **Unified LLM Connection Registry:** Official `openai` + `google-genai` 2-codec adapter, priority-ordered connec
+> L52: - **Local NVIDIA GPU:** Runs isolated local `Qwen3-TTS 1.7B` (CUDA 12.8 / CUDA Graphs), optional `RVC v2` timbre co
+> L107: - **Single-File ACID Memory (`sqlite-vec`), `MemGuard` & Associative Graph RAG:** Memory embeddings (`Xenova/multi
 
 ## 星数曲线
 
@@ -55,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-27 · 置信度 mid · 依据 README sha `81acfad4cb31` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-28 · 置信度 mid · 依据 README sha `db0c63f562d5` · [字段定义](../../DATASET.md)*

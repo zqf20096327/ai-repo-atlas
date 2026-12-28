@@ -2,9 +2,9 @@
 
 ⭐ 44 · JavaScript · MIT · 推送 2026-12-27 · [GitHub](https://github.com/RazinAleksandr/real-app) · [官网](https://real-agents.dev/) · 个人维护
 
-**多编码 Agent 会话管理应用：一张 Map 看清谁在工作**
+**给多会话编码 agent 用户统一管理 Claude Code/Codex 的桌面应用**
 
-面向同时运行多个编码 Agent 会话的桌面/移动应用：把 Claude Code、Codex、Qwen Code 等会话集中到一个窗口，用 Map 显示各会话状态（工作中/待回复/空闲），Spaces 按项目隔离账号与工作目录，AJournal 记录可被 Agent 读取的项目笔记，Proactive 层在获得用户确认后提示被搁置的工作。手机端通过端到端加密中继访问同一会话。支持 brew/dmg/exe 安装，也可在 Linux 服务器上自托管。
+Real 是一款运行于 Mac 与 Windows 的开源桌面应用，将 Claude Code、Codex、Qwen Code、Kimi Code、OpenCode 等编码 agent 会话集中到一个窗口，每个会话仍是终端可直接打开的正常 session。核心机制：Map 视图按 Space/项目/会话展示谁在工作、谁在等待回复；Proactive 层提示被遗忘或半成品的工作，需用户确认才发送；AJournal 按项目保存可被 agent 读取的笔记，支持语音转录；手机端通过端到端加密与 Mac 共享同一会话。Windows 缺少部分功能，多数 branch/多账户能力仅限 Claude Code 与 Codex。
 
 ## 筛选速览
 
@@ -13,34 +13,33 @@
 | AI 角色 | `ai-ecosystem` | LLM/agent 周边工具 |
 | 许可风险 | `permissive` | MIT |
 | 部署形态 | `desktop` | 安装包/桌面程序 |
-| 模型依赖 | — | README 未给出锁定关系 |
+| 模型依赖 | locked-api |  |
 | 硬件要求 | — | 无带数字的原话,不猜 |
 | 安装摩擦 | `low` | 无编译、无系统依赖或容器化 |
 | 成熟度 | — | 结构信号不足 |
 
 ## 能力要点
 
-- Map 视图按 Space/项目/会话三级展示各 Agent 工作状态
-- 会话保持原生形态，终端与 VS Code 可同时打开同一 Claude Code 会话
-- Spaces 支持每个空间独立账号，兼容 Anthropic 兼容 API 接入其他提供商
-- 手机端经端到端加密中继访问，中继只见密文
+- Map 视图集中展示多 Space、多 agent 会话状态（工作/等待/空闲）
+- 会话不另起聊天层，可直接在终端与 VS Code 打开同一 Claude Code session
+- AJournal 项目笔记支持语音录制、转录与拆分，agent 可读取
+- 支持 Anthropic 兼容 API 接入 DeepSeek、Kimi、GLM、Qwen 等提供商
 
 ## 适用场景
 
-- 同时管理多个编码 Agent 会话，一眼看清哪些在等回复
-- 在手机上回答 Agent 提出的问题
-- 按客户或项目隔离不同的 Claude/Codex 账号
-- 用语音记录想法并拆分为项目笔记供 Agent 使用
+- 同时运行多个编码 agent 会话时统一查看谁需要回复
+- 在手机上回复 Mac 上正在运行的 agent 会话
+- 按客户/项目划分 Space，隔离各自的 agent 账户与工作目录
 
 ## 场景标签
 
-`编码 Agent` `知识库管理` · 领域:编码与开发
+`编码 Agent` · 领域:编码与开发
 
 ## 证据(README 行号)
 
 > L5: **Real** is a free, open-source app for Mac and Windows, for people who run many coding-agent sessions at once:
-> L35: You need at least one agent installed: Claude Code,
-> L104: Real is a Node server (four dependencies, no framework), a React UI and a Swift shell. CONTRIBUTING.md
+> L6: Claude Code, Codex, Google Antigravity, Qwen Code, Kimi Code and OpenCode. They are in one window, and every chat st
+> L65: **13:10, an answer.** Real doesn't wrap the agent in another chat. A chat opens at the question it asks, in the age
 
 ## 星数曲线
 
@@ -56,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-27 · 置信度 high · 依据 README sha `f6d9e94b16f8` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-28 · 置信度 high · 依据 README sha `1c2b2c74fa28` · [字段定义](../../DATASET.md)*

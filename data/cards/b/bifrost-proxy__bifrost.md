@@ -2,9 +2,9 @@
 
 ⭐ 189 · Rust · NOASSERTION · 推送 2026-12-27 · [GitHub](https://github.com/bifrost-proxy/bifrost) · [官网](https://bifrost-proxy.github.io/) · 组织维护 · 中文 README
 
-**面向开发者的 Rust 代理服务器，支持拦截改写与 AI Agent 管理**
+**面向开发者的 Rust 代理服务器：抓包改包并可用 Agent 管理规则**
 
-Bifrost 是用 Rust 编写的 HTTP/HTTPS/SOCKS5 代理服务器，灵感来自 Whistle。核心能力包括基于 Tokio+Hyper 的代理内核、TLS 拦截与动态签发证书、规则引擎（路由/改写/注入/限速/Mock/脚本）、Web UI 管理端、请求重放与 Breakpoint 调试，并提供类 Postman 的请求管理与验证。AI 集成部分提供 Agent Skills 安装命令与设备可用性检查；支持 CLI 与 macOS/Windows 桌面 App 两种形态。
+用 Rust（Tokio + Hyper）编写的 HTTP/HTTPS/SOCKS5 代理服务器，灵感来自 Whistle。核心能力包括请求/响应拦截与改写、TLS 解密（CA 证书生成与按域名签发）、规则引擎（路由、Mock、延迟、限速、脚本）、流量查看与模糊搜索、请求重放、Breakpoint 编辑，以及内置 Web UI 管理端。提供 CLI 与 macOS/Windows 桌面端两种形态，安装脚本会自动安装并信任 CA 证书；通过内置 Agent Skills 与 Codex/Claude Code 等 CLI Runner 集成，支持 Coding Agent 自主管理代理规则。
 
 ## 筛选速览
 
@@ -20,26 +20,27 @@ Bifrost 是用 Rust 编写的 HTTP/HTTPS/SOCKS5 代理服务器，灵感来自 W
 
 ## 能力要点
 
-- 多协议支持：HTTP/1.1、HTTP/2、HTTP/3、SOCKS5、Shadowsocks、Trojan、Hysteria 2、TUIC v5、WireGuard 入口等
-- 规则引擎支持路由、请求/响应改写、注入、延迟、限速、Mock 与 QuickJS 脚本沙箱
+- 多协议代理：HTTP/1.1、HTTP/2、HTTP/3、SOCKS5、Shadowsocks、Trojan、Hysteria 2、TUIC v5、WireGuard 入口等
 - TLS 拦截：CA 证书生成、按域名动态签发、按规则选择拦截/透传
-- 支持 bifrost install-skill 安装内置 Agent Skills，可由 Coding Agent 自主管理
+- 规则引擎与 QuickJS 脚本沙箱，支持路由、改写、注入、Mock、限速
+- 内置 Agent Skills（bifrost/browser-use/computer-use），可由 CLI Agent 调用管理
 
 ## 适用场景
 
-- 开发调试时抓包、查看与重放 HTTP 请求
-- 用规则改写请求响应、Mock 接口
-- 给手机等设备配置代理并检查证书信任
-- 让 Coding Agent 通过 Skills 操作代理规则
+- 开发调试时抓包、改写请求响应并一键重放
+- 用规则对移动端设备流量做分流与 Mock
+- 让 Coding Agent 通过 Skills 自主配置和管理代理规则
+- 以类 Postman 方式管理和验证 API 请求
 
 ## 场景标签
 
- · 领域:网络工具/开发调试
+`GUI 自动化` · 领域:效率与自动化
 
 ## 证据(README 行号)
 
 > L14: Bifrost 是一个用 Rust 编写的高性能，AI 友好的代理服务器，灵感来源于 Whistle。它提供请求拦截、规则修改、TLS 拦截、脚本扩展、流量查看、请求重放以及 Web UI 管理能力。
 > L89: # 安装内置全部 Agent Skills（bifrost、bifrost-browser-use、bifrost-computer-use）到标准 Agent 目录
+> L95: ASR Daily Agent 支持把日报拆成独立研究问题，由明确配置的 Codex、Traex、Claude Code 或自定义 CLI Runner 执行。ChatGPT Web Runner 已移除；迁移说明。
 
 ## 星数曲线
 
@@ -55,4 +56,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-27 · 置信度 high · 依据 README sha `0b1d847e9921` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-28 · 置信度 high · 依据 README sha `43dfe07b4feb` · [字段定义](../../DATASET.md)*

@@ -1,10 +1,10 @@
 # nicedreamzapp/browser-agent
 
-⭐ 30 · Python · MIT · 推送 2026-12-27 · [GitHub](https://github.com/nicedreamzapp/browser-agent) · [官网](https://youtu.be/SIuMNa2k6Wc) · 组织维护
+⭐ 30 · Python · MIT · 推送 2026-12-27 · [GitHub](https://github.com/nicedreamzapp/browser-agent) · [官网](https://youtu.be/SIuMNa2k6Wc) · 个人维护
 
-**让 AI agent 在你已登录浏览器的后台标签页中执行网页任务的工具**
+**让 AI agent 在你已登录浏览器的后台标签中干活**
 
-由两部分组成：broker 是常驻后台的本地代理，占用浏览器调试端口（默认 9222），为每个 agent 分配独立后台标签页（lease 机制），阻止抢占用户正在使用的标签页，并在任务结束后关闭标签；agent 运行在 Apple Silicon Mac 上，使用本地模型理解任务并在真实浏览器与 shell 中执行步骤，不调用云端 API。broker 兼容任何讲 Chrome DevTools Protocol 的工具（Playwright、browser-use 等）。限制：Linux 无一行安装命令；新版 Chrome 需独立 profile。
+由两部分组成：broker 是常驻后台的本地代理，占用浏览器调试端口（9222），为每个 agent 分配独立后台标签（lease 机制），防止 agent 抢占或干扰用户正在使用的标签；agent 是运行在 Apple Silicon Mac 上的本地 AI 助手，用本地模型把英文任务拆解为浏览器与 shell 操作，不调用云端 API。支持 Mac/Windows/Linux 的一键安装脚本，Linux 暂无。依赖 CDP，兼容 Playwright、browser-use 等现有工具。
 
 ## 筛选速览
 
@@ -20,16 +20,16 @@
 
 ## 能力要点
 
-- broker 为每个 agent 提供独立后台标签页的 lease 机制
-- 检测真实键鼠输入，用户操作期间拒绝 agent 点击与按键
-- 本地模型运行于 Apple Silicon，无云端 API
-- 兼容 CDP 的任意工具可继续连接端口 9222
+- broker 为每个 agent 提供独立后台标签的 lease 机制，任务结束自动关闭标签
+- 检测真实键鼠输入（event.isTrusted），用户操作时 agent 让出标签
+- bb-click 以截图定位按钮发送真实鼠标点击，并在 3 秒无变化时重试
+- agent 本地模型运行于 Apple Silicon，无云端 API
 
 ## 适用场景
 
-- 让 AI 在已登录的网页邮箱后台整理收件箱
-- 多个 agent 共用一个浏览器而互不干扰
-- 自动填写隐私退出表单并在遇到验证码时停下询问
+- 让 AI 代办已登录网站上的杂事（如填写隐私退出表单、整理 webmail）
+- 多个 AI agent 在同一浏览器中并行工作互不干扰
+- 用 Playwright/browser-use 等现有 CDP 工具接入 broker 获得标签隔离
 
 ## 场景标签
 
@@ -37,9 +37,9 @@
 
 ## 证据(README 行号)
 
-> L17: browser-agent lets an AI agent use the web browser you already use, where you are already signed in, the way a care
 > L29: It has two parts. **The broker** runs quietly in the background and gives every agent its own tab, kept apart from 
 > L93: The repo is two pieces built to work together. **The agent** (`agent.py`): you type a task in plain English, a mode
+> L95: The broker works with any tool that speaks the Chrome DevTools Protocol (Playwright, chrome-devtools-mcp, agent-bro
 
 ## 星数曲线
 
@@ -55,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-25 · 置信度 mid · 依据 README sha `ac27f4e18713` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-28 · 置信度 low · 依据 README sha `94d33e8af6c1` · [字段定义](../../DATASET.md)*

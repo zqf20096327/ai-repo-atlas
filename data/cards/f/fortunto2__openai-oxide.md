@@ -2,9 +2,9 @@
 
 ⭐ 32 · Rust · MIT · 推送 2026-12-27 · [GitHub](https://github.com/fortunto2/openai-oxide) · [官网](https://fortunto2.github.io/openai-oxide/) · 个人维护
 
-**给 Rust/Node/Python 开发者的 OpenAI API 客户端 SDK**
+**OpenAI API 的 Rust 客户端库，附 Node.js/Python 绑定**
 
-实现 OpenAI Responses API、Chat Completions 及 20+ 端点的多语言客户端 SDK，以 Rust crate 为单一核心，通过 napi-rs、PyO3、WASM 提供稳定的 Node.js、Python 与浏览器绑定。提供类型安全的 Structured Outputs、流式事件助手、WebSocket 持久连接池、函数调用提前解析、hedged 请求与 webhook 签名校验等机制。未覆盖 Evals、Graders、legacy Completions 与组织 Admin API。README 附带与 async-openai、genai 及官方 openai SDK 的基准对比。
+实现 OpenAI Responses API、Chat Completions 及 20+ 端点的多语言 SDK：Rust 为核心，通过 napi-rs 与 PyO3 提供 Node.js/Python 绑定，可编译为 WASM 运行于浏览器与 Cloudflare Workers。提供类型安全 Structured Outputs、流式事件聚合、Responses API 持久 WebSocket 连接池、函数调用提前解析、冗余请求对冲与 HMAC webhook 验签。未覆盖 Evals、Graders、Skills、legacy Completions 与组织 Admin API。MIT 许可，发布于 crates.io/npm/PyPI。
 
 ## 筛选速览
 
@@ -20,25 +20,26 @@
 
 ## 能力要点
 
-- 单一 Rust 核心，Rust/Node/Python/WASM 四平台绑定均为 stable
-- WebSocket 持久连接（WsPool）用于 Responses API 多轮 agent 循环
-- parse::<T>() 结构化输出：从 Rust 类型自动生成 JSON schema 并反序列化
-- Stream FC 提前解析：函数调用参数完成即触发本地工具执行
+- 实现 Responses API、Chat Completions 等 20+ 端点，类型来自自动同步的 openai-types crate（1100+ 类型）
+- Responses API 持久 WebSocket 连接池与函数调用提前解析
+- 通过 schemars 从 Rust 类型自动生成 JSON schema 并反序列化（parse::<T>()）
+- 同一 Rust 核心输出 Rust/Node.js/Python/WASM 四平台包，iOS/Android 绑定计划中
 
 ## 适用场景
 
-- 在 Rust 项目中接入 OpenAI API 开发 agent 应用
-- 跨平台应用（含浏览器 WASM）复用同一套 AI 客户端层
-- 多轮工具调用场景下使用 WebSocket 连接降低延迟
+- 在 Rust/Node/Python 项目中调用 OpenAI API 并使用结构化输出与函数调用
+- 构建需要长时间运行、多轮工具调用的 agent 工作流
+- 在浏览器或 Cloudflare Workers 等边缘环境经 WASM 调用 OpenAI API
 
 ## 场景标签
 
- · 领域:AI 生态/SDK与客户端
+ · 领域:LLM 基础设施/SDK
 
 ## 证据(README 行号)
 
-> L3:  OpenAI client for Rust , Node.js , and Python . Streaming, WebSockets, structured outputs, WASM. Built for agentic 
 > L14: `openai-oxide` implements the full Responses API, Chat Completions, and 20+ other endpoints with **persistent WebSo
+> L3:  OpenAI client for Rust , Node.js , and Python . Streaming, WebSockets, structured outputs, WASM. Built for agentic 
+> L36: The Rust crate is the single source of truth. Bindings for other platforms are thin wrappers:
 
 ## 星数曲线
 
@@ -54,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-25 · 置信度 high · 依据 README sha `8498e0548cf3` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-28 · 置信度 high · 依据 README sha `9c4083df2ee5` · [字段定义](../../DATASET.md)*

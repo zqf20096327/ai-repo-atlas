@@ -2,9 +2,9 @@
 
 ⭐ 34 · Shell · MIT · 推送 2026-12-27 · [GitHub](https://github.com/lusor-ai/blood-phone) · [官网](https://github.com/lusor-ai/blood-phone) · 组织维护
 
-**给终端与 AI agent 用的手机控制 CLI 和 MCP 服务器**
+**给 AI agent 提供手机控制的 CLI 与 stdio MCP 服务器**
 
-以单个 Blood 语言编译的二进制（1.45 MiB，零第三方依赖）提供终端控制 Android 与回环 iPhone 的能力：通过固定参数调用 adb 控制 Android，通过回环 HTTP 与 WebDriverAgent 通信控制 iPhone，提供设备列表、UI 快照、点击、输入、滑动、截图等 CLI 命令，并内置 stdio JSON-RPC 2.0 MCP 服务器（11 个工具）供 Claude Code、Cursor、Codex 等 MCP 宿主调用。快照采用带 eN 引用的代际机制，stale_ref 时返回新屏幕内容以便单轮内重试。iOS 27+ 原生零 Xcode 控制需使用同系列的 phone-cli（Rust）。
+单一原生二进制（1.45 MiB，零第三方依赖）工具：Android 经本地 adb、iPhone 经回环 WebDriverAgent HTTP 提供设备枚举、UI 快照（Markdown 输出、eN 引用）、点击/输入/滑动/截图等控制命令；内置 11 个工具的 stdio JSON-RPC 2.0 MCP 服务器，供 Claude Code、Codex、Cursor 等宿主一键接入，供 agent 读取屏幕并操作手机。预编译二进制覆盖 macOS arm64 与 Linux x86_64，其余架构需 Blood 0.0.22（pre-alpha）工具链从源码构建。无 TLS/云模式。
 
 ## 筛选速览
 
@@ -20,16 +20,16 @@
 
 ## 能力要点
 
-- 单个 1.45 MiB 二进制，零第三方依赖、零 C FFI，冷启动中位数 1.17 ms
-- 内置 stdio JSON-RPC 2.0 MCP 服务器，暴露 11 个手机控制工具
-- 带 eN 引用的 Markdown UI 快照与跨轮会话快照持久化，stale_ref 时附新快照供单轮重试
-- iPhone 仅允许回环地址 HTTP，拒绝 https 与非回环主机
+- 单一 1.45 MiB 原生二进制，零第三方依赖，1.17 ms 冷启动
+- 内置 11 工具的 stdio JSON-RPC 2.0 MCP 服务器
+- Markdown 屏幕输出带 eN 引用，stale_ref 时随错误返回新鲜快照供单轮重试
+- Android adb（Wi-Fi/USB/模拟器）与 iPhone 回环 WDA 双通道
 
 ## 适用场景
 
-- 让 AI agent 通过 MCP 在真实手机上执行点击、输入、截图等操作
-- 在终端用命令行自动化 Android 模拟器或 USB/Wi-Fi 连接的设备
-- 以结构化 Markdown/JSON 读取手机屏幕 UI 树做测试脚本
+- 让 Claude Code/Codex/Cursor 等 agent 通过 MCP 控制真机或模拟器
+- 终端下快速查看与操作 Android/iPhone 设备 UI
+- 为 agent 自动化提供可复现的屏幕快照与引用定位
 
 ## 场景标签
 
@@ -37,8 +37,9 @@
 
 ## 证据(README 行号)
 
-> L109: |`mcp`|Run the newline-delimited stdio JSON-RPC 2.0 MCP server.|
-> L116: Add it to Claude Code, Cursor, Codex, or any stdio MCP host:
+> L28: blood-phone: control iPhone and Android phones from your terminal
+> L32: `blood-phone` has zero third-party dependencies, zero `std.Unsafe`, zero C FFI, and zero Blood TLS or cryptography.
+> L153: `blood-phone mcp` runs a pure-Blood stdio JSON-RPC 2.0 MCP server (`protocolVersion` `2025-03-26`). It reads newli
 
 ## 星数曲线
 
@@ -54,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-26 · 置信度 high · 依据 README sha `2fcf45ddd17f` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-28 · 置信度 high · 依据 README sha `7047b465a970` · [字段定义](../../DATASET.md)*

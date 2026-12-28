@@ -2,15 +2,15 @@
 
 ⭐ 24 · PowerShell · MIT · 推送 2026-12-27 · [GitHub](https://github.com/jhuse25/anti-slop-design-skills) · 个人维护
 
-**供 AI 编码工具使用的反 AI 味设计技能与 agent 包**
+**防 AI 模板化设计技能包：约束 UI、幻灯片与文档输出**
 
-一套以 SKILL.md 形式分发的提示词规则包，包含三个技能（Web UI、演示文稿、文档）与两个端到端构建 agent，用于在生成界面、幻灯片和文档时执行设计约束：禁用常见模板化样式、设置 VARIANCE/MOTION/DENSITY 参数、要求单一签名元素，并以检查清单作为交付门槛。以 Claude Code 插件安装，或复制到 ~/.claude/，也可将 SKILL.md 作为上下文加载到 Cursor、Copilot 等其他工具或原始 LLM。不含主题或组件库。
+以 Claude Code 插件形式分发的技能与 agent 集合，包含三个技能（网页 UI、演示文稿、文档）与两个端到端构建 agent。每个技能通过禁用模板化特征、设置 VARIANCE/MOTION/DENSITY 参数、要求一个签名元素并执行 pre-flight 检查清单来约束生成结果，产出 DESIGN.md/DECK.md/DOC.md。技能为纯 SKILL.md 文件，也可作为上下文加载到 Cursor、Windsurf、Copilot 或原始 LLM。不依赖 MCP 或付费服务，MIT 许可。
 
 ## 筛选速览
 
 | 维度 | 判定 | 备注 |
 |---|---|---|
-| AI 角色 | `ai-knowledge` | 知识聚合/清单类 |
+| AI 角色 | `ai-ecosystem` | LLM/agent 周边工具 |
 | 许可风险 | `permissive` | MIT |
 | 部署形态 | `None` |  |
 | 模型依赖 | — | README 未给出锁定关系 |
@@ -20,24 +20,25 @@
 
 ## 能力要点
 
-- 三个技能覆盖 Web UI、pptx/Slides、docx/PDF 三类媒介
-- 两个 agent 可端到端构建真实演示文稿与文档
-- 以 pre-flight 检查清单作为交付门槛（未豁免失败即不可发布）
-- 多媒介项目共享同一 DESIGN.md 设计系统
+- 三个技能分别覆盖 UI、pptx/Google Slides、docx/PDF 三种媒介
+- pre-flight 检查清单作为发布门禁：未豁免失败即不可交付
+- 媒介间继承 DESIGN.md，跨媒介保持同一品牌
+- 支持 Claude Code 插件安装及任意 LLM 作为上下文加载
 
 ## 适用场景
 
-- 用 Claude Code 生成不呈模板化样式的界面与幻灯片
-- 为多媒介项目建立统一的设计规范文档
-- 在 Cursor 等其他 AI 编码工具中加载设计规则
+- 为应用 UI 生成去模板化的设计系统文档
+- 制作基于断言-证据结构的演示文稿
+- 按 BLUF 结构与排版纪律生成文档
 
 ## 场景标签
 
-`提示工程` · 领域:Agent 开发
+`提示工程` `编码 Agent` · 领域:Agent 开发
 
 ## 证据(README 行号)
 
 > L10: It ships as three **skills** and two **agents**:
+> L20: No vendor, no MCP, no paid service. Everything runs on tools you already have.
 > L61: Cursor, Windsurf, Copilot, a raw LLM or the API — the skills are plain `SKILL.md` files you load as
 
 ## 星数曲线
@@ -54,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-11-27 · 置信度 high · 依据 README sha `bad0e319ce2c` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-28 · 置信度 mid · 依据 README sha `ab35d8facee0` · [字段定义](../../DATASET.md)*

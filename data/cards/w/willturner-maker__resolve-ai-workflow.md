@@ -2,9 +2,9 @@
 
 ⭐ 49 · Python · MIT · 推送 2026-12-27 · [GitHub](https://github.com/willturner-maker/resolve-ai-workflow) · 个人维护
 
-**给剪辑师在 Mac 上用本地 LLM 驱动 DaVinci Resolve 的脚本化工作台**
+**在 Mac Studio 上用本地 LLM 驱动 DaVinci Resolve 后期工作站的脚本套件**
 
-以脚本形式交付的一套后期制作工作台安装与启动方案：在单台 Apple Silicon Mac 上运行本地 LLM 引擎（Splash），通过 OpenCode agent 经三个 MCP 服务器操作 DaVinci Resolve Studio，另有 headless Blender 标题管线、whisper.cpp 本地转录、可选视觉信号模块与 :8280 实时观测面板。数据不出机器（除可选 Brave Search 检索），编辑路径无需 API key。依赖 Resolve Studio 的外部脚本权限，并提供 dry-run/confirm-token 等护栏机制。
+提供一套安装与启动脚本，把本地 LLM 引擎（Splash）、OpenCode 代理、三个 Resolve MCP 服务器、无头 Blender 渲染管线和实时监控面板组装在一台 Apple Silicon 机器上，实现无人值守的时间线读取、剪辑、渲染与校验（ffprobe 回读）。面向具备 DaVinci Resolve Studio 许可、能承受数十 GB 模型下载的本地化后期制作用户。限制：Resolve 21.1 起外部脚本需要 Studio 版；首个启动需下载模型且建议外接 SSD 作前缀缓存。
 
 ## 筛选速览
 
@@ -20,27 +20,26 @@
 
 ## 能力要点
 
-- install.sh/start.sh 一键装启：本地 LLM 引擎 + OpenCode agent + 三个 Resolve MCP 服务器
-- 74 个 MCP 工具覆盖媒体池、时间线、调色、渲染队列与 ffprobe 回读校验
-- headless Blender 管线生成透明 EXR 标题并导入 Resolve
-- 本地转录（whisper.cpp）与可选人脸检测/关键点模块（YuNet+SFace/MediaPipe）
+- install.sh 一键装配 OpenCode + 三个 Resolve MCP + 本地引擎
+- start.sh/stop.sh 启动器，支持 --Qwen4 备用模型与 --no-metrics 参数
+- 三路 MCP 合计 74 个工具，含 dry-run/confirm-token/自动归档护栏
+- 可选 Blender 无头标题管线与本地图像生成（Draw Things）
 
 ## 适用场景
 
-- 在一台 Mac 上搭建全本地、无云依赖的 AI 辅助剪辑工作流
-- 让 agent 读取时间线、规划并执行剪辑、标记、Fusion 与渲染
-- 用本地模型给时间线生成字幕与转写文本
-- 需要 dashboard 观测本地引擎 KV 缓存与解码性能
+- 让本地代理读取时间线并代为执行剪辑与渲染任务
+- 在没有云端与 API key 的环境下搭建后期制作工作站
+- 为渲染结果做 ffprobe 自动校验与 Blender 标题生成
 
 ## 场景标签
 
-`工作流自动化` `语音识别` `人脸识别` · 领域:效率与自动化
+ · 领域:音视频制作/本地 AI 工作流
 
 ## 证据(README 行号)
 
 > L11: A complete, scripted post-production workstation: **OpenCode driven by a
-> L12: fully local LLM**, operating **DaVinci Resolve Studio** through three MCP
-> L13: servers, with **Blender rendered headless** for titles and generated content,
+> L29: |**Splash 1.9.2** (incoai/tap, brew)|Local LLM engine — daily default **Muse Glimmer 1.5 30B INT4-Q4_K** (since 202
+> L31: |**Community `davinci-resolve` MCP** (samuelgursky/davinci-resolve-mcp, pinned 11.16.0)|The hands: 37 action-dispat
 
 ## 星数曲线
 
@@ -56,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-27 · 置信度 mid · 依据 README sha `dba941ccd34c` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-28 · 置信度 mid · 依据 README sha `1e6ac964d8f7` · [字段定义](../../DATASET.md)*

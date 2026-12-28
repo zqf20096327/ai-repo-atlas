@@ -2,9 +2,9 @@
 
 ⭐ 214 · Rust · Apache-2.0 · 推送 2026-12-27 · [GitHub](https://github.com/linuztx/alter-zero) · 个人维护
 
-**Rust 终端编码 agent：读写调试代码兼做安全与自动化**
+**给终端接入编码/安全/自动化 agent 的 Rust 工具**
 
-开源终端 AI 编码 agent，用 Rust 编写，灵感来自 Claude Code 与 Codex CLI。直接在项目内读取文件、修改代码、运行命令并检查结果；也可用于安全研究、技术调查与日常自动化。提供权限模式、变更审查与任务清单等可控执行机制，支持子 agent、技能、hooks 与 MCP 扩展。跨 Linux/macOS/Windows 提供 SHA-256 校验的安装脚本、npm 包、AUR、Docker/Kali 容器镜像与源码构建路径。
+Rust 编写的开源终端编码 agent，在项目目录内读取文件、编辑代码、运行命令并检查结果；同套工具可用于安全研究、技术调查与日常自动化。提供权限模式、变更审查、任务清单与持久会话等控制机制，支持子 agent、技能、hooks 与 MCP server 扩展。单二进制分发，内置离线演示模式；无模型配置时仅展示脚本化回合。基准表给出与 Codex CLI、Claude Code 等的启动、CPU 与内存测量数据及复现步骤。
 
 ## 筛选速览
 
@@ -20,17 +20,17 @@
 
 ## 能力要点
 
-- 单个 Rust 二进制，附自身启动/空闲 CPU/内存基准数据与复现步骤
-- 内置 16+ 模型接入通道（订阅、API key、本地 Ollama/LM Studio），可经 TOML 添加 OpenAI 兼容 provider
-- 支持权限模式、变更审批、会话保存/恢复/回退与 CI 脚本化
-- 可扩展子 agent、技能、生命周期 hooks 与 MCP server
+- 单 Rust 二进制，README 附启动/CPU/RAM 基准数据与复现步骤
+- 权限模式、diff 审查与任务清单的可控执行流程
+- 支持子 agent、技能、hooks 与 MCP server 扩展
+- 无配置时提供离线脚本化演示模式
 
 ## 适用场景
 
-- 在终端里让 agent 定位失败测试的根因并修复
-- 对代码仓库做安全漏洞排查并追溯到具体代码
-- 梳理陌生项目中认证与访问控制的实现
-- 用自然语言生成日志汇总/告警类自动化脚本
+- 在终端里让 agent 定位并修复测试失败的原因
+- 审查代码仓库中的安全漏洞并追踪到具体代码
+- 梳理项目认证流程等结构性问题
+- 让 agent 编写日志汇总与报错标记脚本
 
 ## 场景标签
 
@@ -40,7 +40,6 @@
 
 > L37: Alter Zero is an open-source AI coding agent written in Rust, inspired by Claude Code and Codex CLI. It works direc
 > L43: |**Your choice of model**|Connect with a supported subscription or API key, run local models with Ollama or LM Stud
-> L185: |Provider|How you connect|Good to know|
 
 ## 星数曲线
 
@@ -56,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-27 · 置信度 high · 依据 README sha `c1f8f9a30b2f` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-28 · 置信度 high · 依据 README sha `b1eada8f0e76` · [字段定义](../../DATASET.md)*

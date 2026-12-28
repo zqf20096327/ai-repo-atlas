@@ -2,9 +2,9 @@
 
 ⭐ 50 · Rust · Apache-2.0 · 推送 2026-12-27 · [GitHub](https://github.com/iTroy0/Keyhole) · 个人维护
 
-**在显卡显存放不下的本地 MoE 模型上做快速推理的引擎与应用**
+**面向 AMD Radeon 玩家 PC 的本地 MoE 大模型推理引擎与应用**
 
-用 Rust 从零编写的 mixture-of-experts 推理引擎，附带桌面应用：应用负责下载模型（SHA-256 校验、断点续传）、启动引擎并在用户文件夹中工作。机制：常用专家驻留 VRAM、其余驻留锁定 RAM，超大规模模型再下沉 NVMe；CPU（AVX-512/AVX2）与 GPU 并行计算，配合草稿头推测解码与 Vulkan 手写内核。提供 OpenAI/Anthropic 兼容的本地 API 服务、Claude Code 接入和 keyhole-cli。限制：一次处理一个请求；长上下文降低速度。
+用 Rust 从零编写的 mixture-of-experts 模型推理引擎，附自带桌面应用：应用负责下载 GGUF 模型文件（SHA-256 校验）、启动引擎并让模型在用户文件夹内工作。机制上把常用 expert 常驻 VRAM、其余放锁定 RAM（大模型再加 NVMe 层），GPU 与 CPU（AVX-512/AVX2）并行计算，配合 drafting head 的推测解码。提供 Exact 与 Never waiting 两种模式。限制：一次只处理一个请求，长上下文降速。通过 zip 包分发，无需安装，自带 Node.js。
 
 ## 筛选速览
 
@@ -13,33 +13,34 @@
 | AI 角色 | `ai-ecosystem` | LLM/agent 周边工具 |
 | 许可风险 | `permissive` | Apache-2.0 |
 | 部署形态 | `desktop` | 安装包/桌面程序 |
-| 模型依赖 | locked-api |  |
+| 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |
 | 安装摩擦 | `low` | 无编译、无系统依赖或容器化 |
 | 成熟度 | — | 结构信号不足 |
 
 ## 能力要点
 
-- 专家分层驻留：VRAM 存高频专家，RAM/NVMe 存其余，避免磁盘等待
-- CPU（AVX-512/AVX2）与 GPU 并行计算同层专家
-- 草稿头推测解码，一次 pass 保留 4.2 个 token（基准示例）
-- keyhole-cli serve 同时提供 OpenAI 与 Anthropic 兼容 API（127.0.0.1:8080/v1）
+- MoE expert 分层放置：VRAM/锁定 RAM/NVMe 三级存储
+- GPU 与 CPU 同时计算，hand-written Vulkan 内核
+- 推测解码每次推理通过约 4.2 个 token
+- 对外提供 OpenAI 与 Anthropic 兼容 API（127.0.0.1:8080/v1），支持流式、工具调用与图片
 
 ## 适用场景
 
-- 在 16 GB 显卡上运行超过显存容量的 MoE 大模型
-- 为 Claude Code 或 OpenAI/Anthropic 客户端提供本地模型后端
-- 让模型在指定文件夹中读写文件、执行操作（每步可见、命令先询问）
+- 在 16 GB 显存的 Radeon 显卡上运行超过 VRAM 容量的本地大模型
+- 给 Claude Code 等编码工具接本地模型推理
+- 在局域网内为多台设备提供模型 API 服务
+- 本地读取/写入文件夹的代理式任务
 
 ## 场景标签
 
-`推理引擎` · 领域:训练与推理
+`推理引擎` `聊天机器人` · 领域:对话与助手
 
 ## 证据(README 行号)
 
 > L18: **Keyhole runs AI models bigger than your graphics card, fast and exact.** It is an engine for mixture-of-experts m
+> L101: One layer, two compute paths: the Rust host loads the GGUF files and schedules the work; the GPU computes the expe
 > L123: - **OpenAI and Anthropic clients**: `keyhole-cli serve qwen4-35b-iq4xs` serves both APIs at `http://127.0.0.1:8080
-> L99: Qwen4-35B-A3B uses 8 of 256 in each of its 40 layers. Keyhole keeps the ones used most closest at hand.
 
 ## 星数曲线
 
@@ -55,4 +56,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-27 · 置信度 high · 依据 README sha `faf8fc9ca869` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-28 · 置信度 high · 依据 README sha `3ec9159f9bfb` · [字段定义](../../DATASET.md)*

@@ -2,9 +2,9 @@
 
 ⭐ 32 · C# · NOASSERTION · 推送 2026-12-27 · [GitHub](https://github.com/dsAI-Q/locmodel-downloader) · 个人维护 · 中文 README
 
-**给 LocModel 等本地模型运行器下载模型的 Windows 工具**
+**给本地模型运行器用的多源模型下载工具（Windows）**
 
-Windows 桌面模型下载工具，从 HuggingFace、ModelScope、Civitai 三个站点获取模型文件，下载统一走 aria2c 多线程引擎。支持粘贴链接自动识别来源、批量队列混排、断点续传、下载后按文件大小或 sha256 校验；勾选 .gguf 主体时自动附带 mmproj 与分片，图片/视频模型按「主体+文本编码器+VAE」配方下齐并放入 LocModel 目录。便携解压即用，也可从源码 build.cmd 构建单文件 C# 程序。限制包括 260 字符路径上限、仅 64 位系统、令牌经 aria2 命令行可见等。
+面向 LocModel 等本地模型运行器的 Windows 下载工具：从 HuggingFace、魔塔 ModelScope、C站 Civitai 三站获取模型文件，全部经 aria2c 多线程下载，支持断点续传、三来源混合批量队列、粘贴链接自动识别来源、.gguf 主体自动附带 mmproj 与分片、图片/视频模型三件套配方下载，以及下载后按大小或 sha256 校验。提供 Releases 便携包与单文件 C# 源码构建路径；限制包括不支持 32 位系统、长路径失败、仅认 LocModel 内置 10 条图片/视频管线。
 
 ## 筛选速览
 
@@ -20,27 +20,25 @@ Windows 桌面模型下载工具，从 HuggingFace、ModelScope、Civitai 三个
 
 ## 能力要点
 
-- HuggingFace / 魔塔 ModelScope / Civitai 三来源混合批量队列下载
-- aria2c 多线程、断点续传、下载后 sha256 校验并删除坏文件重下
-- 粘链接自动识别来源，.gguf 自动带 mmproj 与多分片
-- 支持接管 LocModel 未完成的 .part 下载并从源码单文件构建
+- 三来源混排批量队列，粘贴链接自动识别来源站点
+- aria2c 多线程下载，断点续传，下载后 sha256 校验
+- .gguf 主体自动配齐 mmproj 与多分片；图片/视频模型三件套配方下载
+- 可下载任意仓库文件，ComfyUI 等工具的模型也能使用
 
 ## 适用场景
 
-- 为本地模型运行器批量下载 GGUF 大模型并自动补齐分片
-- 从 Civitai 一次下齐图片/视频模型的三件套文件
-- 校验已下载模型文件的完整性
-- 国内网络下通过魔塔与镜像源下载 HuggingFace 模型
+- 为 LocModel 下载本地大模型与多模态模型文件
+- 从 HuggingFace/魔塔/C站 批量排队下载并校验模型完整性
+- 接管 LocModel 未完成的 .part 下载并用 aria2 续传
 
 ## 场景标签
 
- · 领域:AI基础设施/模型获取工具
+ · 领域:AI 基础设施/模型获取工具
 
 ## 证据(README 行号)
 
 > L3: 给 LocModel 这类本地模型运行器配的模型下载工具（Windows）。可以同时从 **HuggingFace、魔塔 ModelScope、C站 Civitai** 三站下载，全部走 `aria2c` 多线程，支持断点续传、批量
 > L22: - **不只给 LocModel 用**：主界面可以勾选任意文件；队列里 `repo :: *` 下载整个仓库（不限扩展名），ComfyUI 等工具的模型也能用它下；下载目录可改成任意路径
-> L32: - `aria2c.exe` 下载引擎：便携包已内置；用单文件版时程序会问你要不要自动下载安装（约 2.4 MB）
 
 ## 星数曲线
 
@@ -56,4 +54,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-19 · 置信度 high · 依据 README sha `5c8e8e9e2fe8` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-28 · 置信度 mid · 依据 README sha `04de45ecc6eb` · [字段定义](../../DATASET.md)*

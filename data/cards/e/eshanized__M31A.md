@@ -2,9 +2,9 @@
 
 ⭐ 25 · TypeScript · MIT · 推送 2026-12-27 · [GitHub](https://github.com/eshanized/M31A) · [官网](https://m31a.tonmoyinfrastructure.org/) · 组织维护
 
-**终端内开源 AI 编码代理：理解代码库、改代码并自查**
+**终端内的开源 AI 编码 agent，理解代码库并执行修改**
 
-运行于终端的开源编码代理（TypeScript，MIT），在打开的仓库中解释代码、追踪依赖、规划变更、编辑文件、运行命令并审查结果。执行受工作区信任、审批模式、策略与可选沙箱约束。内置静态依赖影响分析（M31A Impact，先确定性引擎后模型解读），支持 MCP 服务器、子代理与实验性代理团队、LSP 接入、会话恢复与 OpenCode 会话延续，可通过 Telegram 远程处理权限请求，并支持 headless JSON 输出与本地调度器。
+在终端中运行的 TypeScript 编码 agent，打开仓库后可解释代码、追踪依赖、规划变更、编辑文件、运行命令并复核结果。通过工作区信任、审批模式、策略与可选沙箱控制工具执行。内置多提供商路由（NVIDIA NIM 默认）与自定义 OpenAI 兼容端点，支持 MCP 服务器、Agent Skills、ACP 客户端、Telegram 远程控制与无头 JSON 输出。M31A Impact 提供静态依赖图与影响分析（当前覆盖 TS/JS、JSON、Python）。
 
 ## 筛选速览
 
@@ -20,17 +20,17 @@
 
 ## 能力要点
 
-- M31A Impact 静态依赖图分析（支持 TS/JS/JSON/Python）
-- 多 provider 路由：NVIDIA NIM（默认）、Groq、OpenRouter 等 8 个内置通道及自定义 OpenAI 兼容端点
-- 工作区信任、审批模式、策略与可选容器/OS 级沙箱控制
-- MCP 服务器、Agent Skills、hooks、ACP 客户端接入
+- M31A Impact 本地静态依赖图与影响分析，支持 --json 确定性报告
+- 内置 NVIDIA NIM/Groq/OpenRouter 等多个提供商与自定义 OpenAI 兼容端点
+- 子 agent 委派与实验性 agent 团队（Git worktree 隔离）
+- Telegram 远程网关、无头 JSON 运行与本地调度器
 
 ## 适用场景
 
-- 在终端里让 AI 解释陌生代码库并追踪依赖路径
-- 让代理做最小化代码变更并运行相关检查
-- 编辑共享模块前评估改动影响范围
-- 通过 Telegram 远程审批代理的权限请求
+- 让 agent 解释陌生代码库并追踪模块依赖路径
+- 用自然语言发起小规模代码修改并跑相关检查
+- 编辑共享模块前评估变更影响范围
+- 通过 Telegram 远程审批本地运行中的任务
 
 ## 场景标签
 
@@ -38,9 +38,9 @@
 
 ## 证据(README 行号)
 
-> L6:  A terminal-based coding agent for understanding repositories, making changes, and checking the work.
 > L76: M31A is an open-source coding agent that runs in your terminal and works in the
 > L82: M31A is written in TypeScript and released under the MIT License. It works with
+> L112: - **A model provider account:** M31A uses NVIDIA NIM by default. You can use
 
 ## 星数曲线
 
@@ -56,4 +56,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-27 · 置信度 high · 依据 README sha `2a78045a92da` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-28 · 置信度 high · 依据 README sha `066ff6cf5be1` · [字段定义](../../DATASET.md)*

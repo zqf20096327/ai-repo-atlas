@@ -1,10 +1,10 @@
 # aetna000/atmem
 
-⭐ 27 · Python · Apache-2.0 · 推送 2026-12-27 · [GitHub](https://github.com/aetna000/atmem) · [官网](https://atmem.ai) · 个人维护
+⭐ 27 · Python · Apache-2.0 · 推送 2026-12-27 · [GitHub](https://github.com/aetna000/atmem) · [官网](https://atmem.ai) · 组织维护
 
-**给多 AI 编码代理提供共享记忆与治理控制的工具**
+**给多个 AI 编码代理共享同一份可治理的本地记忆库**
 
-AtMem 为 Claude Code、Codex、Gemini CLI、Copilot 等编码代理提供单一共享记忆层：本地加密存储（SQLCipher/SQLite），内置 nomic-embed-text 本地嵌入模型做语义检索，无需 API key。关键机制包括每个代理独立密钥与访问规则、每次读取签署 Context Receipt、中毒记忆的一次命令召回冻结（incident hold/freeze）以及会话历史搜索。通过 MCP 服务器、CLI 与兼容 Mem0 的 Python API 提供。Windows 提供安装包，也可 pip 安装。
+AtMem 以 Python 包、CLI 和 MCP 服务器形式提供共享记忆层：多个编码代理（Claude Code、Codex、Gemini CLI、Copilot 等）通过 `atmem history connect` 接入同一记忆存储，每个代理获得独立密钥与访问规则，每次读取生成签名 Context Receipt。内置本地嵌入模型做语义检索，无需 API key；记忆存于加密 SQLite，可选 Postgres/pgvector/Qdrant 后端。提供 incident 流程按收据追溯并冻结被污染的记忆，可撤销恢复。跨设备共享需 atmem.ai 账户，默认关闭。
 
 ## 筛选速览
 
@@ -20,17 +20,16 @@ AtMem 为 Claude Code、Codex、Gemini CLI、Copilot 等编码代理提供单一
 
 ## 能力要点
 
-- 每个代理独立密钥、访问规则与签名 Context Receipt
-- 中毒记忆一键查找、冻结与恢复（incident/release）
-- 本地 nomic-embed-text 模型做语义检索，无需 API key
-- MCP 服务器 + CLI + Mem0 兼容 Python API
+- 每次读取签发 Context Receipt，可追溯污染记忆的传播路径并冻结
+- 内置本地 nomic-embed-text 模型，语义检索无需 API key，数据加密在本地
+- 提供与 Mem0 兼容的 Python API（改 import 即切换）及 MCP 服务器、CLI
+- 只读读取各代理会话文件，支持按项目/工作区控制可见范围
 
 ## 适用场景
 
-- 多个编码代理共享同一项目记忆，避免重复解释项目背景
-- 发现错误记忆后一键从所有代理中隔离并冻结
-- 审计每个代理读取过哪些记忆
-- 搜索并查询各代理的历史会话记录
+- 多个编码代理共享项目背景，避免重复向每个工具解释
+- 发现某条错误记忆后一键定位所有读过它的代理并隔离
+- 审计团队各代理实际读取和写入了哪些记忆
 
 ## 场景标签
 
@@ -39,8 +38,8 @@ AtMem 为 Claude Code、Codex、Gemini CLI、Copilot 等编码代理提供单一
 ## 证据(README 行号)
 
 > L7:  AtMem gives Claude Code, Codex, Gemini CLI, Copilot and your own agents one memory: better recall than Mem0 out of 
-> L38: |**1. Better recall**|Gives agents the memories they need to act, not just to answer. Learned semantic search is bu
 > L221: - **Your agents' tools.** An MCP server (`atmem mcp`), the CLI, a Python API
+> L148: No API key, vector database or service needed: `search` ranks by meaning with
 
 ## 星数曲线
 
@@ -56,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-27 · 置信度 high · 依据 README sha `8824691a0c38` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-28 · 置信度 high · 依据 README sha `f22add719527` · [字段定义](../../DATASET.md)*

@@ -2,9 +2,9 @@
 
 ⭐ 53 · TypeScript · Apache-2.0 · 推送 2026-12-27 · [GitHub](https://github.com/kmkarakaya/ragstation) · 个人维护
 
-**自托管多租户 RAG 服务器：文档索引、混合检索与有据回答**
+**自托管的本地优先多租户 RAG 检索服务器**
 
-自托管的 LLM 无关检索服务器：上传多格式文档（TXT/PDF/DOCX/PPTX/EPUB/JSON 等，OCR 开启时含扫描件）或读取本地文件夹，建索引并按集合隔离管理；提供 REST API、MCP 工具供应用与 AI 助手检索，可选接入任意 OpenAI 兼容聊天模型生成基于文档的回答。内置 CPU 运行的 EmbeddingGemma，支持混合检索、重排序、元数据过滤、用户角色与审计日志。通过 Docker Compose 一条命令运行，Apache-2.0 许可。
+以 Docker 服务器形式运行的 RAG 后端：上传或挂载本地文档（TXT/PDF/DOCX/PPTX/EPUB 等，可开 OCR 读扫描件），自动分块、索引，应用与 AI 助手通过 REST API 或 MCP 检索相关片段并获取出处；可选接入任意 OpenAI 兼容聊天模型生成基于文档的回答。面向需要在自有服务器上管理企业文档问答的企业、开发检索应用的开发者及个人用户。带 Web 管理面板、用户角色、访问密钥与审计日志，向量可存于 Chroma/PostgreSQL/Qdrant 等。
 
 ## 筛选速览
 
@@ -14,23 +14,23 @@
 | 许可风险 | `permissive` | Apache-2.0 |
 | 部署形态 | `desktop` | 安装包/桌面程序 |
 | 模型依赖 | local-ok | 支持本地模型 |
-| 硬件要求 | — | 无带数字的原话,不猜 |
+| 硬件要求 | `cpu-ok` | |
 | 安装摩擦 | `low` | 无编译、无系统依赖或容器化 |
 | 成熟度 | — | 结构信号不足 |
 
 ## 能力要点
 
-- 多集合管理，每集合独立索引与嵌入模型
-- 混合检索、重排序与元数据过滤（可选开启）
-- 内置 CPU 嵌入模型 EmbeddingGemma，首次使用时下载
-- MCP 协议接入 AI 助手，REST API 与 OpenAPI 描述
+- 多集合管理，每集合独立索引、嵌入模型与设置
+- 混合检索、内置多语言 reranker、MMR 去重与相邻片段合并
+- 内置 EmbeddingGemma 在 CPU 运行，无需外部嵌入服务即可使用
+- 通过 MCP 供 AI 助手检索，带用户角色与审计日志
 
 ## 适用场景
 
-- 团队在自己的服务器上对手册与产品文档做问答
-- 为聊天机器人或内部工具构建文档检索后端
-- 个人在本地电脑检索自己的文档库
-- 把文档接入 AI 助手或 agent
+- 在公司服务器上为手册、政策、产品文档搭建问答检索
+- 为聊天机器人或支持组件接入自有文档的检索能力
+- 让 AI 助手通过 MCP 搜索我的文档库并引用出处
+- 在个人电脑上检索自己的文档收藏
 
 ## 场景标签
 
@@ -39,8 +39,8 @@
 ## 证据(README 行号)
 
 > L1: RAGStation: a self-hosted, LLM-agnostic RAG server with easy multi-collection management and a web admin panel
-> L14: RAGStation features: multi-collection management, per-collection embedding models, web admin panel, built-in or ext
-> L51: - **Search from AI assistants (MCP).** Assistants that speak the Model Context Protocol search a collection with it
+> L52: - **Search from AI assistants (MCP).** Assistants that speak the Model Context Protocol search a collection with it
+> L68: - **One command to run.** `docker compose up -d` starts RAGStation and Chroma (amd64 and arm64), and a sample colle
 
 ## 星数曲线
 
@@ -56,4 +56,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-27 · 置信度 mid · 依据 README sha `2b6eff527515` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-28 · 置信度 mid · 依据 README sha `16554efcb6c0` · [字段定义](../../DATASET.md)*

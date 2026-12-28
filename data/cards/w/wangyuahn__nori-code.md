@@ -2,15 +2,15 @@
 
 ⭐ 19 · TypeScript · MIT · 推送 2026-12-27 · [GitHub](https://github.com/wangyuahn/nori-code) · 个人维护 · 中文 README
 
-**多 agent 编码助手工作区：Manager 分派任务会话并跟进完成**
+**多智能体持久会话的编程助手 CLI/工作区**
 
-基于 Kimi Code CLI (MIT) fork 的编码 agent 工作区，含两个产品形态：Nori Code（终端 CLI/TUI）与 Nori Work（Web 与 Electron 工作区）。核心机制是常驻 Manager 会话创建、恢复并监督任务会话，任务会话作为编码 agent 编辑项目、运行工具与测试，结果以摘要胶囊回传；记忆以 Markdown 文件存储于项目与全局目录。需要 Node.js >=24.15.0，模型通过 /login 或 /provider 配置。原有部门协作工作流已标记弃用并默认关闭。
+从 Kimi Code CLI (MIT) fork 而来的编程代理工作区，包含两个产品形态：Nori Code 终端 CLI/TUI 与 Nori Work Web/Electron 工作区。核心机制是常驻 Manager 会话向持久任务会话委派编码工作，任务代理以完成摘要（capsule）形式汇报，Manager 不读取完整执行记录。记忆以 Markdown 文件存储于项目与全局目录。README 声明项目已放弃（abandoned），维护者指向新仓库；早期的多代理讨论/群聊工作流已弃用并默认关闭。
 
 ## 筛选速览
 
 | 维度 | 判定 | 备注 |
 |---|---|---|
-| AI 角色 | `ai-native` | 本体是模型或模型工具 |
+| AI 角色 | `ai-ecosystem` | LLM/agent 周边工具 |
 | 许可风险 | `permissive` | MIT |
 | 部署形态 | `library` | 以包/库形式分发 |
 | 模型依赖 | — | README 未给出锁定关系 |
@@ -20,16 +20,16 @@
 
 ## 能力要点
 
-- Manager 常驻会话分派与监督任务会话，完成/中断/失败均上报
-- 记忆以普通 Markdown 文件存储（项目级/共享/Manager 三层，含 INDEX.md）
-- TUI 与 Web/Electron 工作区访问同一批会话
-- 保留上游 MCP、Skills、Hooks、Plugins、Cron 等功能
+- Manager 常驻会话创建/恢复任务会话并监督至完成
+- 任务结果以完成/中断摘要 capsule 呈现给 Manager
+- 记忆以 Markdown 文件+INDEX.md 存储于项目与全局目录
+- 提供 CLI/TUI、Web 与 Electron 桌面三种入口
 
 ## 适用场景
 
-- 在终端用 TUI 驱动编码 agent 修改项目并跑测试
-- 通过 Manager 会话把多项开发任务分派给持久任务会话
-- 用 Electron 桌面端集中查看文件、Git、浏览器与终端工具面板
+- 在终端里通过 nori 命令启动编程代理任务
+- 用常驻 Manager 会话拆分并跟踪多个编码任务
+- 以 Electron 桌面应用管理工作区文件、Git 与终端
 
 ## 场景标签
 
@@ -39,7 +39,6 @@
 
 > L3: Nori is a coding-agent workspace forked from Kimi Code CLI (MIT). Nori Code is the terminal CLI/TUI; Nori Work is th
 > L14: The Manager is a permanent conversation in Nori Work. Tell it what you want done; it can create a task conversation
-> L16: Task conversations are the coding agents: they inspect and edit their assigned project, run tools and tests, and re
 
 ## 星数曲线
 
@@ -55,4 +54,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-21 · 置信度 mid · 依据 README sha `e1b94506a415` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-28 · 置信度 high · 依据 README sha `c16ce9fcd0f8` · [字段定义](../../DATASET.md)*

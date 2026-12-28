@@ -2,9 +2,9 @@
 
 ⭐ 23 · TypeScript · MIT · 推送 2026-12-27 · [GitHub](https://github.com/commandoperator/cmdop-djangocfg) · [官网](https://djangocfg.cmdop.ai) · 组织维护
 
-**一条命令启动 Django+Next.js SaaS 开发栈，供 AI agent 协同开发**
+**一条命令启动 SaaS 开发栈的 Django 配置框架**
 
-Django CFG 是可复用的 Python 库与 Docker 开发工作区，提供 Django API、Next.js 前端与账户中心、Storybook、PostgreSQL 及 OpenAPI 多语言客户端生成。内置账户/OTP/JWT、TOTP、邮件、健康检查、支付、分析等应用模块，配置基于 Pydantic 类型化模型。Docker 工作区运行在 Linux 开发服务器上，经 CMDOP 准入后 AI agent 可通过 MCP 或 SDK 在该检出中编辑代码并运行测试；仅用库时可完全脱离 Docker 与 CMDOP。
+Django CFG 是可复用的 Python 库，提供类型化 Pydantic 配置、内置 Django 应用（账户/TOTP/邮件/分析/健康检查）、DRF+OpenAPI 多语言客户端生成，以及 Docker 组合的 Next.js 与 Storybook 开发工作区；可选通过 CMDOP 准入让 AI agent 经 MCP/SDK 在该 checkout 中编辑代码并运行测试。库本体不依赖 Docker 或 CMDOP；需 Python 3.12/3.13 与 Django 6.1 系列即可安装使用。
 
 ## 筛选速览
 
@@ -20,26 +20,27 @@ Django CFG 是可复用的 Python 库与 Docker 开发工作区，提供 Django 
 
 ## 能力要点
 
-- 一条 make docker-quickstart 启动 Django+Next.js+Storybook+PostgreSQL 工作区
-- 从 DRF/OpenAPI 契约生成 TypeScript/Python/Go/Rust/Swift/Protobuf 客户端
-- 内置账户、TOTP、邮件、支付、分析等开箱应用，经类型化配置开关
-- 经 CMDOP 准入后 AI agent 通过 MCP/SDK 接入开发工作区
+- 类型化配置与启动时校验，内置账户、TOTP、邮件等 Django 应用
+- 从 OpenAPI 契约生成 TypeScript/Python/Go/Rust/Swift/Protobuf 客户端
+- 可选 CMDOP 工作区：AI agent 经 MCP/SDK 接入开发机操作代码
+- LLM Services 模块支持文本、视觉、OCR/图像生成，带缓存与成本追踪
 
 ## 适用场景
 
-- 快速初始化 SaaS 产品的后端与前端开发脚手架
-- 让 AI agent 在远程服务器检出中代为修改代码并跑测试
-- 从同一 API 契约为多端生成类型化客户端
+- 快速搭建带管理后台与支付集成的 Django SaaS 后端
+- 前后端共享 OpenAPI 契约并自动生成多语言客户端
+- 把开发环境跑在 Linux 服务器上，通过 SSH 隧道在本地浏览器访问
+- 授权 AI agent 在服务端 checkout 中改代码并跑测试
 
 ## 场景标签
 
-`代码生成` · 领域:编码与开发
+ · 领域:Web 开发框架/开发工具
 
 ## 证据(README 行号)
 
-> L31:  The library works without Docker, the reference app or CMDOP.
-> L35: 1. **A container your AI can work in.** Quickstart starts the CMDOP workspace
 > L39: 2. **A lean Django app.** Django CFG is a reusable Python library for validated
+> L85: |LLM Services|Add text, vision and OCR or image generation through a configured provider, with caching and cost tra
+> L35: 1. **A container your AI can work in.** Quickstart starts the CMDOP workspace
 
 ## 星数曲线
 
@@ -55,4 +56,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-21 · 置信度 high · 依据 README sha `adab2ac4f28f` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-28 · 置信度 high · 依据 README sha `1c455b58a9e6` · [字段定义](../../DATASET.md)*

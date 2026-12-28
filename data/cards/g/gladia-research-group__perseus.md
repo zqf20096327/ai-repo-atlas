@@ -2,15 +2,15 @@
 
 ⭐ 44 · Rust · NOASSERTION · 推送 2026-12-27 · [GitHub](https://github.com/gladia-research-group/perseus) · [官网](https://arxiv.org/pdf/2611.04488) · 组织维护
 
-**面向隐私场景的全同态加密模型推理框架，支持单/多 GPU**
+**面向研究者的全同态加密模型推理框架，支持单/多 GPU**
 
-Perseus 是一个在完全同态加密（FHE）下运行 transformer 推理的全栈系统：服务器在看不到明文数据的条件下完成计算。Python 定义模型、打包方式、非线性近似与 bootstrap 放置，各模块编译为程序后由 Rust + CUDA 的 CKKS 运行时重放执行。支持 GPT-2、Llama-3、Gemma-2、BERT、ViT、ResNet、Whisper 编码器及 SANA-Sprint 文生图，支持单 GPU 与双 GPU（PCIe）拆分推理，密钥按 128 位安全等级估算。面向需要在加密数据上做推理的研究与工程场景。
+Perseus 在全同态加密（CKKS）下于 GPU 上运行 transformer 推理，服务器对明文数据不可见。模型、打包、非线性近似与 bootstrap 布置以纯 Python 描述，各块编译后由 Rust + CUDA CKKS 运行时重放。内置 GPT-2、Llama-3、BERT、ViT、ResNet、Whisper 编码器与 SANA-Sprint 文生图等实现，支持双 GPU 前向切分与 CKKS→TFHE→CKKS 查找表，并提供 Python API；论文由 Sapienza 罗马大学与 George Mason 大学等参与。
 
 ## 筛选速览
 
 | 维度 | 判定 | 备注 |
 |---|---|---|
-| AI 角色 | `ai-ecosystem` | LLM/agent 周边工具 |
+| AI 角色 | `ai-native` | 本体是模型或模型工具 |
 | 许可风险 | `none` | NOASSERTION |
 | 部署形态 | `library` | 以包/库形式分发 |
 | 模型依赖 | — | README 未给出锁定关系 |
@@ -20,27 +20,27 @@ Perseus 是一个在完全同态加密（FHE）下运行 transformer 推理的�
 
 ## 能力要点
 
-- Python 建模 + Rust/CUDA CKKS 运行时编译重放，关键路径无 Python
-- 支持多 GPU：双 RTX PRO 6000 PCIe 拆分前向，Llama-3-8B 128-token prefill 加速 1.69×
-- CKKS→TFHE→CKKS 查找表实现 ReLU/argmax 等精确非线性
-- 密钥切换密钥一半由 GPU 端 ChaCha12 种子再生，减少存储
+- Python 定义模型，编译为 Rust + CUDA CKKS 运行时程序重放
+- 支持单 GPU 与双 GPU（PCIe）加密推理，Llama-3-8B 128-token prefill 双 GPU 26.7 s
+- 支持加密语言建模、图像/句子分类、语音转写与文生图（flow matching）
+- 内核内密钥再生（ChaCha12 种子）与打包感知 bootstrap 布置
 
 ## 适用场景
 
-- 医疗/金融等敏感数据上运行加密的语言模型推理
-- 加密状态下做文本、图像分类与语音转录
-- 在密文上从文本提示生成图像
-- FHE 机器学习推理的性能与安全性研究复现
+- 在不向服务器暴露明文的前提下运行 LLM 推理
+- 加密状态下对图像或句子做分类
+- 加密语音转文字与文本生成图像的实验
+- 复现 FHE 推理相关论文结果
 
 ## 场景标签
 
-`图像生成` `语音识别` · 领域:内容生成
+`推理引擎` · 领域:训练与推理
 
 ## 证据(README 行号)
 
 > L33: Perseus runs transformers under fully homomorphic encryption on a single GPU, so the server computes
 > L35: placement are plain Python; each block is compiled into a program that a Rust + CUDA CKKS runtime
-> L18:  A full-stack system for homomorphic model inference
+> L47: - **Python models, compiled.** GPT-2, Llama-3, BERT, ViT, ResNet-18 on ImageNet, ResNet-20 on CIFAR-10 and
 
 ## 星数曲线
 
@@ -56,4 +56,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-27 · 置信度 mid · 依据 README sha `fd67bb02d7af` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-28 · 置信度 high · 依据 README sha `57e8cbc09599` · [字段定义](../../DATASET.md)*

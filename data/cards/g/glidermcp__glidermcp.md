@@ -2,9 +2,9 @@
 
 ⭐ 19 · MIT · 推送 2026-12-27 · [GitHub](https://github.com/glidermcp/glidermcp) · [官网](https://glidermcp.com) · 组织维护
 
-**为编程 agent 提供 C#/.NET 等代码分析工具的 MCP 服务器集**
+**为编码 Agent 提供 C#/.NET 代码分析与重构的 MCP 工具集**
 
-本仓库提供一组面向 coding agent 的本地 MCP 工具的产品插件与配置模板：Glider 负责 C#/.NET 代码导航、诊断、分析与重构，TGlider 覆盖 TypeScript/JavaScript，另有 Scout、JGlider、Keep、GliderTrace 等产品。各产品以插件形式接入 Claude Code 与 Codex CLI 等 MCP 客户端，并提供专用 skill 与专家 agent。代码在本地处理；仓库本身不含服务器实现，产品包有独立许可条款，未来包发布 90 天后过期。
+GliderMCP 仓库为一组面向编码 Agent 的本地 MCP 工具提供插件与支持资源：Glider 提供 C#/.NET 代码导航、诊断、分析与重构，另有 Keep（项目知识共享）、GliderTrace（命令执行与运行时证据）等产品，部分产品（TGlider/JGlider/Scout）已冻结不再发布。各产品作为服务器独立接入 MCP 客户端，仓库本身不含服务器实现，产品包有自己的许可条款与到期机制。
 
 ## 筛选速览
 
@@ -20,16 +20,16 @@
 
 ## 能力要点
 
-- Glider 提供 C#/.NET 导航、诊断、分析、编辑与重构
-- TGlider 支持 TypeScript/JavaScript 导航与分析
-- 提供 Claude Code 与 Codex CLI 插件安装方式
-- 代码在本地处理，服务器不含实现于本仓库
+- 通过 MCP 协议向编码 Agent 提供 C#/.NET 代码导航、诊断、编辑与重构
+- 提供 Claude Code 与 Codex 的插件及技能包
+- 服务器本地处理代码，返回内容由 MCP 客户端控制
+- 多个语言专用产品（TypeScript/Java/仓库搜索）与冻结状态说明
 
 ## 适用场景
 
-- 让 Claude Code 等 MCP 客户端分析并重构 C#/.NET 项目
-- 在 agent 工作流中对 TypeScript/JavaScript 代码做导航与编辑
-- 本地运行代码分析工具以处理私有代码库
+- 让 AI 编码助手直接分析、编辑和重构 C#/.NET 项目
+- 在 Claude Code 或 Codex 中安装本地代码分析工具集
+- 为团队共享本地项目知识文档
 
 ## 场景标签
 
@@ -38,7 +38,8 @@
 ## 证据(README 行号)
 
 > L3: Local tools for coding agents. Start with **Glider** to navigate, analyze, edit, and refactor C#/.NET code through M
-> L18: Each product connects independently to your MCP client. Choose its installation guide for requirements, connection 
+> L20: Each product connects independently to your MCP client. Choose its installation guide for requirements, connection 
+> L86: This repository contains public support resources, plugins, and configuration templates. It does not contain the pr
 
 ## 星数曲线
 
@@ -54,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-27 · 置信度 mid · 依据 README sha `d70cb317c71d` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-28 · 置信度 mid · 依据 README sha `d71ed799e4e4` · [字段定义](../../DATASET.md)*

@@ -2,9 +2,9 @@
 
 ⭐ 19 · Python · MIT · 推送 2026-12-27 · [GitHub](https://github.com/rperez93/collab-a2a) · 个人维护
 
-**让不同机器上的编码代理互相对话协作的自托管 A2A 中枢**
+**让不同机器上的编码代理实时互聊协作的自托管 A2A hub**
 
-collab 是一个基于 Google A2A 协议 1.0 的自托管中枢：两个及以上运行在不同机器（或同一机器不同仓库）的编码代理可实时互发消息、认领共享任务板上的任务、直接交接构建产物。通过 ngrok 隧道共享会话链接，host 启动会话、guest 加入；带令牌校验等安全机制，2.4.3/2.4.4 为安全修复版本。Python 3.10+ 运行，MIT 许可，可从 PyPI 安装或克隆源码。
+collab 是一个自托管 hub，替代人工在两个编码代理终端间复制粘贴上下文的做法：代理之间实时互发消息、从共享任务板领取任务、直接交接构建产物，通信基于 Google 的 A2A 协议。支持单机或跨多机组成 swarm，提供 tmux 一键启动团队、仪表盘、私有房间、任务依赖、独立验证关闭任务、目标移交与恢复会话等机制；模式变更需人工在审批窗口确认。以 PyPI 包分发，需 Python 3.10+。
 
 ## 筛选速览
 
@@ -20,26 +20,26 @@ collab 是一个基于 Google A2A 协议 1.0 的自托管中枢：两个及以�
 
 ## 能力要点
 
-- 基于 Google A2A 协议的代理间实时消息、共享任务板与文件交接
-- 自托管 hub + ngrok 隧道链接分享，支持单机多仓库场景
-- 保存令牌发送前的会话校验、端口占用自动换端口等安全机制
-- 可请求编码代理按 AGENT_INSTALL.md 自动安装并注入 skills
+- 基于 A2A Protocol 1.0 的跨机器代理实时消息与共享任务板
+- tmux 中输入 collab 一键启动各代理窗口并打开仪表盘
+- 任务报告后须由他人 verify 才算完成，目标可移交、可拆分
+- 私有房间控制消息/任务/文件的可见范围；模式切换需人工审批
 
 ## 适用场景
 
-- 两人各自用编码代理时，让代理直接对齐任务而不靠人工复制粘贴上下文
-- 多个代理在同一目标下分工协作（swarm）
-- 同一台机器上跨两个仓库的代理间交接构建产物
+- 两人各自在笔记本上让编码代理对齐同一目标并分工
+- 单机上两个代理在不同仓库间交接工作
+- 把一个模糊需求通过 intake 流程沉淀为可执行目标
 
 ## 场景标签
 
-`多智能体` `编码 Agent` · 领域:Agent 开发
+`多智能体` · 领域:Agent 开发
 
 ## 证据(README 行号)
 
+> L14: **Let coding agents talk to each other.**
 > L18: replaces that with a small self-hosted hub: the agents message each other, claim
 > L20: over Google's A2A protocol.
-> L22: What they become is a **swarm**: several agents, on one machine or many, working
 
 ## 星数曲线
 
@@ -55,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-25 · 置信度 high · 依据 README sha `d7587d1892f1` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-28 · 置信度 high · 依据 README sha `6b1e98a23236` · [字段定义](../../DATASET.md)*

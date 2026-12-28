@@ -2,9 +2,9 @@
 
 ⭐ 24 · Python · MIT · 推送 2026-12-26 · [GitHub](https://github.com/4R9UN/mcp-kql-server) · 个人维护
 
-**面向 Azure Data Explorer 的 MCP 服务器：自然语言生成并执行 KQL 查询**
+**让 AI 客户端用自然语言执行 KQL 查询的 MCP 服务器**
 
-基于 Model Context Protocol 的服务器，连接 Azure Data Explorer 与 Log Analytics：将自然语言转换为 KQL 查询并执行，支持 JSON/CSV/表格输出、执行前严格 schema 校验与基于缓存 schema 的列修复。第二个工具负责集群 schema 的发现、缓存与 CAG 上下文生成，使用 Sentence Transformers（默认 all-MiniLM-L6-v2）做语义检索，查询结果持久化到本地 SQLite。认证依赖 Azure CLI（或托管标识），提供 stdio/HTTP 等多种传输模式，可接入 Claude Desktop、VS Code、Roo-code/Cline 等任意 MCP 客户端。
+一个 Model Context Protocol 服务器，将自然语言问题转换为 KQL 查询并在 Azure Data Explorer / Log Analytics 上执行，返回 JSON/CSV/表格结果与可视化报告。提供两个工具：execute_kql_query（自然语言转 KQL、直接执行、基于 schema 校验与修复）和 kql_schema_memory（schema 发现、缓存与 CAG 上下文排序）。通过 Azure CLI 认证，schema 缓存持久化到本地 SQLite，嵌入模型支持语义检索。支持 stdio/HTTP 等传输方式，可部署到 Azure Container Apps。
 
 ## 筛选速览
 
@@ -20,26 +20,27 @@
 
 ## 能力要点
 
-- 自然语言到 KQL（NL2KQL）转换与直接执行，支持 JSON/CSV/表格输出
-- 集群 schema 发现、缓存与基于 schema 的查询修复
-- 语义检索（Sentence Transformers）与 SQLite 查询结果缓存
-- 支持 stdio/HTTP 传输与 Azure CLI/托管标识认证
+- 自然语言转 KQL（NL2KQL）并直接执行，输出 JSON/CSV/表格格式
+- schema 发现与缓存（SQLite 持久化）+ 基于 schema 的查询校验与修复
+- Sentence Transformers 嵌入的语义检索与 CAG 上下文排序
+- 支持 stdio/HTTP/SSE 传输与共享 HTTP 模式，可部署 Azure Container Apps
 
 ## 适用场景
 
-- 在 Claude/VS Code 等 MCP 客户端中用自然语言查询 Azure Data Explorer 数据
-- 自动发现并缓存 Kusto 集群 schema，生成表级上下文
-- 对查询结果生成分析报告与可视化
+- 在 Claude Desktop 或 VS Code 中用自然语言查询 Azure Data Explorer
+- 数据分析师让 AI 生成并执行 KQL 分析与可视化
+- 威胁狩猎场景下通过 AI 提示执行 KQL 查询（kql-threathunting 标签）
+- DevOps 团队自动发现并缓存集群 schema 供 AI 引用
 
 ## 场景标签
 
-`数据分析` · 领域:效率与自动化
+`数据分析` `语义搜索` `网络安全` · 领域:效率与自动化
 
 ## 证据(README 行号)
 
 > L9: A Model Context Protocol (MCP) server that transforms natural language questions into optimized KQL queries with int
-> L258: > #### `execute_kql_query` - Execute KQL queries or generate KQL from natural language
-> L265: Ask your MCP client (like Claude):
+> L40: - **`execute_kql_query`**:
+> L47: - **`kql_schema_memory`**:
 
 ## 星数曲线
 
@@ -55,4 +56,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-10-27 · 置信度 high · 依据 README sha `fcaa9bdb7eb6` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-28 · 置信度 high · 依据 README sha `6f740745bbdd` · [字段定义](../../DATASET.md)*

@@ -2,9 +2,9 @@
 
 ⭐ 45 · Python · NOASSERTION · 推送 2026-12-27 · [GitHub](https://github.com/build-arena/BuildArena-2.0) · [官网](https://build-arena.github.io/ConstructionChallenge/) · 组织维护 · 中文 README
 
-**让 AI agent 在 Besiege 物理沙盒中建造机器的竞技场**
+**让 AI Agent 在 Besiege 中进行工程建造的物理沙盒竞技场**
 
-BuildArena 2.0 将已安装的 Steam 版 Besiege 游戏接入 AI agent 工作流：提供自动启动游戏、机器建造、闭环控制、遥测与时间线回放，通过 Python 接口和 MCP 工具暴露给 agent，使其能建造机器、运行并观察仿真行为。仓库不含游戏本体，需自备正版 Besiege、两个 DLC 及 Workshop 上的 BuildArena ToolKit MOD；另设 Construction Challenge 挑战提交与 BuildArena 1.0（ICML 2026）基准。
+BuildArena 2.0 是一个连接 Besiege 物理沙盒游戏的工程建造环境：为 AI Agent 提供从游戏自动启动、机器建造、闭环控制、遥测到时间线回放的端到端工作流，接口形式为 Python 接口与 MCP 工具，由 BuildArena ToolKit 与 Besiege CLI 驱动。仓库不包含游戏本体，需用户自备已安装的 Steam 版 Besiege 及两个 DLC，并订阅指定 Workshop MOD（ToolKit item 3795335349）。面向使用 AI Agent 参与建造任务与 Construction Challenge 提交的用户，附带 BuildArena 1.0（ICML 2026）基准。
 
 ## 筛选速览
 
@@ -20,24 +20,23 @@ BuildArena 2.0 将已安装的 Steam 版 Besiege 游戏接入 AI agent 工作流
 
 ## 能力要点
 
-- 为 agent 提供端到端建造工作流：自动启动、建造、闭环控制、遥测、回放
-- Python 接口与 MCP 工具接入，setup 自动生成 mcp.json
-- 四个自动建造示例（火箭入轨返回等）从 MCP 工具历史 JSON 重建机器
-- 构建历史可渲染为带字幕的 MP4 动画（依赖外部 Blender）
+- 为 AI Agent 提供 MCP 工具与 Python 接口，覆盖建造、运行、控制、遥测、回放
+- 一键 setup 完成路径配置、方块数据收集与两次游戏内验证测试，生成 mcp.json
+- Agent 可在游戏内放置与命名相机并切换视角（place_camera/preview_cameras）
+- 支持方块缩放与移位等进阶建造操作，并有相对变换规则约束
 
 ## 适用场景
 
-- 让 MCP 兼容的 AI agent 在物理仿真中建造并测试机器
-- 参加 Construction Challenge 挑战并提交建造产物
-- 回放与渲染 agent 的建造过程动画
+- 让 MCP 客户端中的 Agent 在 Besiege 里建造并仿真机器
+- 参加 Construction Challenge 的轨道返回火箭等任务并提交 .bsg 机器
+- 复现仓库自带的火箭/车辆/航天飞机自动建造示例
 
 ## 场景标签
 
-`模型评测` `Agent 框架` · 领域:Agent 开发
+`模型评测` `编码 Agent` · 领域:编码与开发
 
 ## 证据(README 行号)
 
-> L11: BuildArena 2.0 is an engineering construction arena where you build with AI
 > L13: It gives AI agents an end-to-end engineering workflow in
 > L16: replay**, with a Python interface and **MCP tools**. Powered by
 
@@ -55,4 +54,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-01 · 置信度 high · 依据 README sha `5fac3b77e5fc` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-28 · 置信度 mid · 依据 README sha `2f55a6dbfb15` · [字段定义](../../DATASET.md)*
