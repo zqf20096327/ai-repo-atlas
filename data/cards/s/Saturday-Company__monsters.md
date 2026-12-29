@@ -1,10 +1,10 @@
 # Saturday-Company/monsters
 
-⭐ 16 · TypeScript · Apache-2.0 · 推送 2026-12-14 · [GitHub](https://github.com/Saturday-Company/monsters) · [官网](https://getmonsters.dev) · 组织维护 · 中文 README
+⭐ 16 · TypeScript · Apache-2.0 · 推送 2026-12-14 · [GitHub](https://github.com/Saturday-Company/monsters) · [官网](https://getmonsters.dev) · 组织维护
 
-**本地多智能体桌面应用：一队 AI agent 在自己电脑上干活**
+**本地优先的多 agent 桌面应用：主管派活给一组小 agent**
 
-面向终端用户的 local-first 桌面应用：一个 lead agent 规划并委派任务给多个 monster agent 并行执行，仅在需要用户决策时给出 2-4 个选项提问，完成后交付可撤销的回执。每个 monster 有独立聊天、权限与主备模型；模型自带，支持 OpenRouter 免费模型、Anthropic/OpenAI/Google/Mistral/Groq API key、Claude/ChatGPT 订阅或 Ollama/LM Studio 本地模型。知识存于 Obsidian 兼容 Markdown 文件夹，每次修改为 git commit；提供 Telegram/SSH 远程访问、支出上限与一键 Stop。跨平台提供 AppImage/.deb/.dmg/.exe 安装包。自述为 0.1.0-alpha 阶段。
+Electron 桌面应用，运行于 Linux/Windows/macOS：一个主管 agent 规划并向并行的小 agent（"monsters"）分派任务，产出可撤销的"回执"。知识存放于 Obsidian 兼容的 Markdown 库，每次改动为一个 git commit。自带模型接入（OpenRouter/Anthropic/OpenAI/Google/Mistral/Groq 密钥、Ollama/LM Studio 本地）、MCP 应用连接、支出限额与一键 Stop 终止键。当前状态为 alpha 0.1.0，文档以英文为主。
 
 ## 筛选速览
 
@@ -20,39 +20,39 @@
 
 ## 能力要点
 
-- lead 规划、委派、验收的多 agent 协作（回执可整单撤销）
-- Obsidian 兼容笔记库，agent 每次编辑均为 git commit
-- Telegram / SSH 终端远程控制与一键 Stop 停止全部工作
-- 应用接入 GitHub/Notion/Linear/Slack 及任意 MCP 应用
+- 主管向并行 agent 分派任务并核验完成，产出可撤销回执
+- 多模型接入：OpenRouter/Anthropic/OpenAI/Groq 等，本地 Ollama 与 LM Studio
+- Obsidian 兼容 Markdown 笔记库，每次 agent 编辑为一个可撤销 git commit
+- Activity 日志、支出限额与 Stop 键全面控制，密钥存于系统 keychain
 
 ## 适用场景
 
-- 让一组 AI agent 在自己电脑上完成项目与定时自动化任务
-- 通过 Telegram 从手机指挥和查看 agent 工作
-- 把 agent 笔记库通过 monsters mcp 暴露给 Claude Desktop/Codex/Cursor
+- 在桌面上让一组 agent 并行协作完成项目
+- 用已有的 Claude/ChatGPT 订阅驱动本地 agent
+- 通过 Telegram 或 SSH 远程与 agent 对话
 
 ## 场景标签
 
-`多智能体` `AI 助手` `工作流自动化` · 领域:Agent 开发
+`多智能体` `AI 助手` `知识库管理` · 领域:Agent 开发
 
 ## 证据(README 行号)
 
 > L5: **A local-first, provider-agnostic agentic hub: a squad of small AI agents ("monsters") that work on your own comput
 > L10: in Activity, and one **Stop** key halts all work at once. It is a desktop app for Linux, Windows and macOS, and you
-> L11: bring your own models: free ones through OpenRouter, the Claude or ChatGPT plan you already pay for, API keys, or
+> L32: - **A squad, not a chatbot.** Your lead plans the work, delegates it to the other monsters in parallel and checks t
 
 ## 星数曲线
 
 ```mermaid
 xychart-beta
     title "Saturday-Company/monsters 星数(近 2 点)"
-    x-axis ["2026-11-29", "2026-12-28"]
+    x-axis ["2026-11-30", "2026-12-29"]
     y-axis "stars" 15 --> 17
     line [16, 16]
 ```
 
-2026-11-29 16 → 2026-12-28 16（+0）
+2026-11-30 16 → 2026-12-29 16（+0）
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-10-31 · 置信度 mid · 依据 README sha `907827fc6aa4` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-29 · 置信度 mid · 依据 README sha `6dcce45aa683` · [字段定义](../../DATASET.md)*

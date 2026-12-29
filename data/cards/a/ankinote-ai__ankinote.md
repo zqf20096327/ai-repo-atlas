@@ -2,9 +2,9 @@
 
 ⭐ 17 · Python · MIT · 推送 2026-12-26 · [GitHub](https://github.com/ankinote-ai/ankinote) · 组织维护 · 中文 README
 
-**为 Anki 用户用 AI 自动生成单词/句子/理科题卡片**
+**给语言与理科学习者：AI 生成成品 Anki 卡片并存入牌库**
 
-AnkiNote 是一个 AI 驱动的 Anki 卡片制作工具：输入单词、短语、句子或理科题目（可拍照），生成含释义、例句、记忆钩子、插画与 TTS 音频的成品卡片并直接存入 Anki。通过 AnkiConnect 接入 Anki Desktop，或在内置 Anki + AnkiWeb 同步的无头服务器/NAS 上运行。提供 Web 界面、CLI 与 Agent 技能三种使用方式，支持 4 种卡片模式、多语言学习与多主题样式。需自带 API key，密钥保存在本地配置文件。
+AnkiNote 是 bring-your-own-key 的 AI 制卡工具：输入单词、短语、句子或理科题目，生成含释义、例句、插图、音频与逐步解答的成品 Anki 卡片并直接保存。提供 Web 界面、CLI 与 AI Agent 技能三种使用方式，支持四种卡片模式与多语言释义对。通过 AnkiConnect 写入 Anki Desktop，或在服务器上以内置 Anki 配合 AnkiWeb 同步运行；API key 存于本地配置文件，未内置登录机制，需自管网络边界。
 
 ## 筛选速览
 
@@ -13,23 +13,23 @@ AnkiNote 是一个 AI 驱动的 Anki 卡片制作工具：输入单词、短语�
 | AI 角色 | `ai-native` | 本体是模型或模型工具 |
 | 许可风险 | `permissive` | MIT |
 | 部署形态 | `self-host` | docker 或自建部署 |
-| 模型依赖 | — | README 未给出锁定关系 |
+| 模型依赖 | locked-api |  |
 | 硬件要求 | — | 无带数字的原话,不猜 |
 | 安装摩擦 | `low` | 无编译、无系统依赖或容器化 |
 | 成熟度 | — | 结构信号不足 |
 
 ## 能力要点
 
-- 单词/短语/句子/STEM 四种卡片模式，支持拍照输入题目生成解题卡
-- 通过 AnkiConnect 写入 Anki Desktop，或 Docker 自托管内置 Anki + AnkiWeb 同步
-- 支持 8 种语言学习（含中文拼音/ruby），任意语言解释任意语言
-- 提供 CLI 与 Agent 技能（ankinote skill install），可由 Claude Code/Codex 等调用
+- 四种卡片模式（Word/Phrase/Sentence/Knowledge），含 MathJax 公式与插图生成
+- 通过 AnkiConnect 直写 Anki Desktop，或内置 Anki 配合 AnkiWeb 同步自托管
+- CLI 可批量生成卡片，提供 skill install 供 Claude Code 等 Agent 调用
+- 提供 Docker 多架构镜像与 Setup Wizard 引导配置
 
 ## 适用场景
 
-- 阅读外语文章时把生词批量做成 Anki 卡片复习
-- 把做错的理科题目拍照生成带分步解答的复习卡
-- 在家庭服务器/NAS 上自托管，用手机随时造卡
+- 阅读外文材料时圈选生词，批量生成带释义与音频的单词卡
+- 把做错的数理题目拍照转成含解题步骤的知识卡
+- 在家庭服务器/NAS 上自托管，手机随时制卡复习
 
 ## 场景标签
 
@@ -37,22 +37,21 @@ AnkiNote 是一个 AI 驱动的 Anki 卡片制作工具：输入单词、短语�
 
 ## 证据(README 行号)
 
-> L16: Making great Anki cards shouldn't take longer than reviewing them. **AnkiNote** is an AI-powered Anki card studio t
-> L22: - **Works with Your Existing Anki** — Sends cards straight into Anki Desktop via AnkiConnect with no duplicate coll
-> L54: 1. **AI Provider** — Paste a Gemini API key (covers text, image, and speech) or expand **Advanced** for OpenAI, Cla
+> L16: **Make every flashcard worth your time.** Making one takes seconds, and each card earns the reviews it costs. **Ank
+> L79: 1. **AI Provider** — Paste a single Gemini API key (covers text, images, and speech; in mainland China, an Alibaba 
 
 ## 星数曲线
 
 ```mermaid
 xychart-beta
-    title "ankinote-ai/ankinote 星数(近 5 点)"
-    x-axis ["2026-11-29", "2026-11-30", "2026-12-05", "2026-12-27", "2026-12-28"]
-    y-axis "stars" 13 --> 18
-    line [14, 15, 16, 17, 17]
+    title "ankinote-ai/ankinote 星数(近 4 点)"
+    x-axis ["2026-11-30", "2026-12-05", "2026-12-27", "2026-12-29"]
+    y-axis "stars" 14 --> 18
+    line [15, 16, 17, 17]
 ```
 
-2026-11-29 14 → 2026-12-28 17（+3）
+2026-11-30 15 → 2026-12-29 17（+2）
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-11-26 · 置信度 high · 依据 README sha `b59650aa8aee` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-29 · 置信度 high · 依据 README sha `4d9829f666a3` · [字段定义](../../DATASET.md)*

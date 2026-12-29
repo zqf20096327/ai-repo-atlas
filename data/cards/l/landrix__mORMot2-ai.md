@@ -42,6 +42,18 @@
 > L4: compiler range as mORMot2. It covers the Model Context Protocol, LLM clients, embeddings,
 > L29: |**LLM clients**|`mormot.ai.llm[.openai/.anthropic/.native/.sse/.structured]`|OpenAI wire as lingua franca (OpenAI,
 
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "landrix/mORMot2-ai 星数(近 2 点)"
+    x-axis ["2026-12-28", "2026-12-29"]
+    y-axis "stars" 13 --> 15
+    line [14, 14]
+```
+
+2026-12-28 14 → 2026-12-29 14（+0）
+
 
 ---
 *卡片 v1 · prompt 1.4 · 生成 2026-12-27 · 置信度 high · 依据 README sha `ec17422d262a` · [字段定义](../../DATASET.md)*

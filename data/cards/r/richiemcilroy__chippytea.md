@@ -41,13 +41,13 @@
 
 ```mermaid
 xychart-beta
-    title "richiemcilroy/chippytea 星数(近 2 点)"
-    x-axis ["2026-12-24", "2026-12-28"]
+    title "richiemcilroy/chippytea 星数(近 3 点)"
+    x-axis ["2026-12-24", "2026-12-28", "2026-12-29"]
     y-axis "stars" 236 --> 239
-    line [237, 238]
+    line [237, 238, 238]
 ```
 
-2026-12-24 237 → 2026-12-28 238（+1）
+2026-12-24 237 → 2026-12-29 238（+1）
 
 
 ---

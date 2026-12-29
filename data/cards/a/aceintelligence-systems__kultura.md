@@ -42,6 +42,18 @@
 > L3: Kultura is a self-hosted AI inference gateway that puts a single OpenAI-compatible
 > L5: engines (Ollama, llama.cpp, KoboldCpp, LM Studio, Jan), coordinating which one is
 
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "aceintelligence-systems/kultura 星数(近 2 点)"
+    x-axis ["2026-12-28", "2026-12-29"]
+    y-axis "stars" 6 --> 8
+    line [7, 7]
+```
+
+2026-12-28 7 → 2026-12-29 7（+0）
+
 
 ---
 *卡片 v1 · prompt 1.4 · 生成 2026-12-27 · 置信度 high · 依据 README sha `5e21d0315405` · [字段定义](../../DATASET.md)*

@@ -2,9 +2,9 @@
 
 ⭐ 15 · Python · Apache-2.0 · 推送 2026-12-17 · [GitHub](https://github.com/lightonai/lighton-python-sdk) · [官网](https://lighton.ai) · 组织维护
 
-**LightOn 检索/RAG 平台的官方 Python SDK**
+**面向开发者的 LightOn RAG 检索 API 的 Python SDK**
 
-封装 LightOn API（欧洲 LightOn 公司的检索基础设施）的 Python 客户端：开发者配置 API key 后，可通过 ingest/ingest_many 上传文档入索引，用 ask 做基于检索的单轮 RAG 问答（支持流式 SSE、pydantic/JSON-Schema 结构化输出、自定义回答模型），用 search 做混合语义+词法检索，用 parse 将 PDF/Office/图片转为逐页 Markdown，用 extract 按模式抽取结构化字段。含工作区管理、文件生命周期、外部元数据合并等。代码库由 AI 辅助实现，维护方声明设计与 QA 由人工把关。
+封装 LightOn 云端检索基础设施 API 的 Python SDK，围绕四个核心动词组织：ask（检索增强问答，返回答案与来源）、search（混合语义+词法检索，返回带分数的片段）、parse（文档转 Markdown）、extract（按 schema 抽取结构化字段）。文档通过 Workspace 摄入即索引，SDK 内置请求限速（默认 1000 请求/分钟）与 429 冷却处理，支持异步作业与轮询、SSE 流式输出、pydantic/JSON-Schema 结构化输出。使用需在 console.lighton.ai 注册获取 API key，按 `uv add lighton-sdk` 安装。维护者声明代码由 AI 辅助实现但设计、评审与 QA 由人工把关。
 
 ## 筛选速览
 
@@ -20,39 +20,40 @@
 
 ## 能力要点
 
-- ask/search/parse/extract 四个主要动作，检索限定在已索引的工作区
-- 默认 1000 请求/分钟的客户端限速与 429 自动冷却
-- 批量和异步两种执行模式，可轮询任务进度
-- search 支持内容类型/属性过滤与 scope 参数从问题自动推导过滤条件
+- ask/search/parse/extract 四个核心动作覆盖 RAG 问答、检索、解析、抽取
+- 内置每分钟请求数限速与 429 冷却，默认 1000 请求/分钟
+- SSE 流式输出，sources 与 token 事件分离，可与 schema= 组合
+- pydantic 或 JSON-Schema 约束结构化输出，parse 支持 grounding 布局信息
 
 ## 适用场景
 
-- 在自有软件中集成文档问答与检索
-- 批量上传合同、报告等文档建立可查询索引
-- 把 PDF/Office 文档即时转为 Markdown 供其他工具使用
-- 按自定义 schema 从文档抽取结构化数据
+- 对自有文档语料构建带来源引用的问答
+- 把混合检索结果接入自己的下游 LLM 管线
+- 批量将 PDF/Office 文档解析为逐页 Markdown
+- 从发票等文档按 schema 抽取类型化字段
 
 ## 场景标签
 
-`RAG` `文档解析` `语义搜索` · 领域:知识与检索
+`RAG` `文档解析` · 领域:知识与检索
 
 ## 证据(README 行号)
 
+> L8: Seamlessly integrate state-of-the-art RAG directly into your software.
+> L11: LightOn is a 🇪🇺 European AI lab building industrial-grade retrieval infrastructure: index your
 > L14: This SDK wraps the LightOn API. Create an account and get an API key on console.lighton.ai 🚀
-> L93: Four actions live directly on the client. `ask` and `search` query your **indexed**
 
 ## 星数曲线
 
 ```mermaid
 xychart-beta
     title "lightonai/lighton-python-sdk 星数(近 2 点)"
-    x-axis ["2026-11-29", "2026-12-28"]
+    x-axis ["2026-11-30", "2026-12-29"]
     y-axis "stars" 14 --> 16
     line [15, 15]
 ```
 
-2026-11-29 15 → 2026-12-28 15（+0）
+2026-11-30 15 → 2026-12-29 15（+0）
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-10-30 · 置信度 high · 依据 README sha `913ffb3d0c29` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-29 · 置信度 high · 依据 README sha `010092c12ece` · [字段定义](../../DATASET.md)*

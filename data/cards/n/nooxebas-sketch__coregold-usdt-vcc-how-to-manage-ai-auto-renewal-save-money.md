@@ -44,12 +44,12 @@
 ```mermaid
 xychart-beta
     title "nooxebas-sketch/coregold-usdt-vcc-how-to-manage-ai-auto-renewal-save-money 星数(近 4 点)"
-    x-axis ["2026-12-23", "2026-12-24", "2026-12-27", "2026-12-28"]
+    x-axis ["2026-12-23", "2026-12-24", "2026-12-27", "2026-12-29"]
     y-axis "stars" 9 --> 27
     line [10, 25, 26, 26]
 ```
 
-2026-12-23 10 → 2026-12-28 26（+16）
+2026-12-23 10 → 2026-12-29 26（+16）
 
 
 ---

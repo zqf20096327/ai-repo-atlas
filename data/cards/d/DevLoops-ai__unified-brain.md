@@ -1,58 +1,58 @@
 # DevLoops-ai/unified-brain
 
-⭐ 42 · Python · AGPL-3.0 · 推送 2026-12-27 · [GitHub](https://github.com/DevLoops-ai/unified-brain) · [官网](https://www.devloops.ai) · 个人维护
+⭐ 42 · Python · AGPL-3.0 · 推送 2026-12-27 · [GitHub](https://github.com/DevLoops-ai/unified-brain) · [官网](https://www.devloops.ai) · 组织维护
 
-**给 coding agent 提供的 SQLite 持久记忆与证据检索层**
+**给开发者的免 ReAct 循环 coding harness：一步证据、固定守卫**
 
-由 DevLoops 开源的框架：在编码 agent 与模型之间插入一个本地 SQLite 记忆层，把证据收集拆解为大量是非判断调用（System One 决策模型），写作者阶段可用任意 LLM。通过 MCP 接入 Cursor、OpenCode、Claude Code 等宿主，自称是任何 harness 都可挂载的感知层而非 harness。仓库含 xz 与 open62541 两个库的评测与结果文件，README 以表格列出四种配置的得分、成本与耗时，并注明能耗节省未经测量。
+unified-brain 是 DevLoops 发布的 coding harness，以一次性证据收集替代 ReAct 多轮循环：tree-sitter 解析与静态嵌入存入 SQLite/Semble 索引，决策模型（Jev）两阶段语义过滤后，将证据与问题合并为单次扁平调用交给 writer，最多三轮 writer 调用并夹带测试/编译检查。附带 rogue-protector 守卫（拦截模型请求的 shell 命令、检测规范博弈）与桌面应用（rogue-mini harness 界面）。每个回答从 git diff 派生，不改动用户的 git 索引。需 Python 3.11+、Node.js、OpenRouter key；仅 macOS 上开发测试，测试发现为实验性。
 
 ## 筛选速览
 
 | 维度 | 判定 | 备注 |
 |---|---|---|
-| AI 角色 | `ai-ecosystem` | LLM/agent 周边工具 |
+| AI 角色 | `ai-native` | 本体是模型或模型工具 |
 | 许可风险 | `dual` | AGPL-3.0 |
 | 部署形态 | `library` | 以包/库形式分发 |
-| 模型依赖 | — | README 未给出锁定关系 |
+| 模型依赖 | locked-api |  |
 | 硬件要求 | — | 无带数字的原话,不猜 |
 | 安装摩擦 | `low` | 无编译、无系统依赖或容器化 |
-| 成熟度 | — | 结构信号不足 |
+| 成熟度 | `idea` | |
 
 ## 能力要点
 
-- 本地 SQLite 持久记忆层，答案不依赖会话上下文
-- 证据收集拆为数百个是非判断调用，用独立 judge 模型
-- 通过 MCP 挂载到 Cursor/OpenCode/Claude Code 等宿主
-- writer 阶段可用任意 LLM，judge 用 Jev 或开源 pplx-decider (27B)
+- 单步扁平证据调用替代 ReAct 累积式多轮循环
+- tree-sitter + SQLite/Semble 持久索引，回答均从 git diff 派生
+- rogue-protector 守卫逐条检查模型请求的 shell 命令
+- 桌面应用提供 Cursor/Claude Code/Codex/Gemini CLI/Copilot CLI 钩子
 
 ## 适用场景
 
-- 为长时间编码任务降低 token 与成本开销
-- 让 agent 回答不随会话丢失项目上下文
-- 对代码库或 Markdown 文档做证据式问答
+- 在大型仓库中快速获得代码级问题的回答
+- 以更低 token 成本让 agent 生成代码变更
+- 拦截与审查 agent 发出的危险 shell 命令
 
 ## 场景标签
 
-`编码 Agent` `Agent 记忆` · 领域:Agent 开发
+`编码 Agent` · 领域:编码与开发
 
 ## 证据(README 行号)
 
-> L5: On 24/10/2026 I have published as open source software a framework I call unified-brain: fast, cheap but also close 
-> L17: The agent spawned from unified-brain runs through MCP on Cursor, OpenCode or Claude Code etc. allowing you to use i
-> L19: > So to be clear here: unified-brain is not a harness but a perception layer any harness plugs in!
+> L27: unified-brain is essentially an alternative to the ReAct loop.
+> L69: |Evidence engine|the `.py` files at the top|Reads a repository with tree-sitter, keeps one SQLite index and one Sem
+> L72: |The harness (rogue-mini)|`rogue-mini/`|mini-swe-agent's interface in front of our frame. What you type goes one of
 
 ## 星数曲线
 
 ```mermaid
 xychart-beta
     title "DevLoops-ai/unified-brain 星数(近 4 点)"
-    x-axis ["2026-11-29", "2026-12-09", "2026-12-18", "2026-12-28"]
+    x-axis ["2026-11-30", "2026-12-09", "2026-12-18", "2026-12-29"]
     y-axis "stars" 37 --> 43
     line [38, 39, 42, 42]
 ```
 
-2026-11-29 38 → 2026-12-28 42（+4）
+2026-11-30 38 → 2026-12-29 42（+4）
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-22 · 置信度 mid · 依据 README sha `cdc4c88eff32` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-29 · 置信度 high · 依据 README sha `ace68a08640e` · [字段定义](../../DATASET.md)*

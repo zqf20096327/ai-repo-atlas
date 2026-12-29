@@ -2,9 +2,9 @@
 
 ⭐ 15 · Elixir · MIT · 推送 2026-12-27 · [GitHub](https://github.com/nornscode/norns) · [官网](https://nornscode.com) · 个人维护
 
-**长时间运行 Agent 的编排运行时：崩溃/部署不中断**
+**持久化 agent 的运行时：长时间运行、可中断恢复**
 
-用 Elixir/BEAM 编写的 Agent 编排器，用于运行需持续数天、独立工作的 agent。运行状态由 Postgres 持久化事件日志支撑而非进程：每次 LLM 调用、工具调用及结果都记录为事件，worker 崩溃或部署后由新 worker 重放日志继续执行，已完成步骤不会重复。编排器自身不调用模型、不运行工具，worker 通过 WebSocket 连接并持有 API key 与工具。提供 Python/Elixir SDK、CLI 及 Slack 机器人和编码 agent 等示例。当前为 v0.x，API 仍在变动。
+基于 Elixir/BEAM 与 PostgreSQL 的开源 agent 编排运行时。采用 orchestrator/worker 架构：服务端不调用模型、不执行工具，仅维护事件日志、定时器、重试、调度与崩溃恢复；worker 运行在用户自己的基础设施中，通过 WebSocket 出站连接，持有 API key 与工具代码。一次运行可持续数月、等待定时器或人工回复且不占用算力，重启或崩溃后可恢复。提供 Python/TypeScript/Elixir SDK、nornsctl CLI、内置 dashboard 与 OpenAPI 文档，支持自托管或早期访问的托管版 Norns Cloud。
 
 ## 筛选速览
 
@@ -12,7 +12,7 @@
 |---|---|---|
 | AI 角色 | `ai-ecosystem` | LLM/agent 周边工具 |
 | 许可风险 | `permissive` | MIT |
-| 部署形态 | `library` | 以包/库形式分发 |
+| 部署形态 | `self-host` | docker 或自建部署 |
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |
 | 安装摩擦 | `low` | 无编译、无系统依赖或容器化 |
@@ -20,38 +20,38 @@
 
 ## 能力要点
 
-- 运行状态存于 Postgres 事件日志，崩溃/部署后重放续跑
-- 编排器不调用模型，worker 经 WebSocket 注册工具并持有 API key
-- 运行可等待人工答复（如 Slack 审批）后再继续
-- 提供 Python SDK（PyPI）、Elixir SDK（Hex）与 CLI
+- 持久化事件日志：run 可持续数月，等待定时器或人工回复不占算力，崩溃/重启后恢复
+- orchestrator/worker 分离：服务端不持 API key，工具在用户自有基础设施执行
+- 支持定时、事件、webhook、频道消息触发，以及 agent 间委派、重试与从早前步骤分叉
+- Python/TypeScript/Elixir SDK 与内置 runs/tools/workers/keys/costs dashboard
 
 ## 适用场景
 
-- 运行需要持续数天、跨人工审批节点的自主 agent
-- 让 steward 类 agent 读 issue、分派编码 agent 并汇报 PR
-- 需要崩溃后从断点恢复的 agent 任务编排
+- 在自有基础设施上编排长周期、可中断恢复的 agent 工作流
+- 定时分诊邮件与消息收件箱并等待人工决策后继续执行
+- 需要集中管理事件日志、定时器、密钥与成本的多 agent 系统
 
 ## 场景标签
 
-`Agent 框架` · 领域:Agent 开发
+`Agent 框架` `多智能体` · 领域:Agent 开发
 
 ## 证据(README 行号)
 
-> L11: Norns runs agents that are on their own for days at a time. The run is backed by durable storage, not a process, so
-> L36: Norns is an orchestrator written in Elixir on the BEAM. It never calls a model and never runs a tool. Workers conne
+> L17: Norns is an open-source runtime for persistent agents. It works with any model provider, runs your tools on your ow
+> L25: Norns is an orchestrator. It never calls a model or runs a tool. Your workers run in your own infrastructure, conne
 
 ## 星数曲线
 
 ```mermaid
 xychart-beta
     title "nornscode/norns 星数(近 3 点)"
-    x-axis ["2026-11-29", "2026-12-16", "2026-12-28"]
+    x-axis ["2026-11-30", "2026-12-16", "2026-12-29"]
     y-axis "stars" 11 --> 16
     line [12, 15, 15]
 ```
 
-2026-11-29 12 → 2026-12-28 15（+3）
+2026-11-30 12 → 2026-12-29 15（+3）
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-11-01 · 置信度 high · 依据 README sha `c3f6a94de0bd` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-29 · 置信度 high · 依据 README sha `dae4c7ba759d` · [字段定义](../../DATASET.md)*

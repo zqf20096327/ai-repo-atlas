@@ -44,13 +44,13 @@ Vite/React 网页应用加 Figma 插件，后端为 Supabase。用户创建项�
 
 ```mermaid
 xychart-beta
-    title "Soba-noodl/qualia 星数(近 2 点)"
-    x-axis ["2026-11-29", "2026-12-28"]
+    title "Soba-noodl/qualia 星数(近 3 点)"
+    x-axis ["2026-11-30", "2026-12-28", "2026-12-29"]
     y-axis "stars" 9 --> 12
-    line [10, 11]
+    line [10, 11, 11]
 ```
 
-2026-11-29 10 → 2026-12-28 11（+1）
+2026-11-30 10 → 2026-12-29 11（+1）
 
 
 ---

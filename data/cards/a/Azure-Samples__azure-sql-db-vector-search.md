@@ -46,12 +46,12 @@ Azure-Samples 官方仓库，演示 Azure SQL DB 与 SQL Server 2025 的原生�
 ```mermaid
 xychart-beta
     title "Azure-Samples/azure-sql-db-vector-search 星数(近 2 点)"
-    x-axis ["2026-11-29", "2026-12-28"]
+    x-axis ["2026-11-30", "2026-12-29"]
     y-axis "stars" 99 --> 101
     line [100, 100]
 ```
 
-2026-11-29 100 → 2026-12-28 100（+0）
+2026-11-30 100 → 2026-12-29 100（+0）
 
 
 ---

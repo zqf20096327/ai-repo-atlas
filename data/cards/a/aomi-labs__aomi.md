@@ -2,9 +2,9 @@
 
 ⭐ 16 · TypeScript · MIT · 推送 2026-12-27 · [GitHub](https://github.com/aomi-labs/aomi) · [官网](https://aomi.dev/) · 组织维护
 
-**面向链上 agentic AI 的开发套件：聊天组件、运行时、SDK 与 CLI**
+**给开发者提供 AI 链上操作的前端组件与 SDK**
 
-提供四个 npm 包：@aomi-labs/widget（React 聊天 UI 与浏览器钱包集成）、@aomi-labs/react（无头对话运行时）、@aomi-labs/client（浏览器/Node 传输、账户与 Pipeline SDK）和 @aomi-labs/cli（终端命令）。面向需要把对话式 AI 与 EVM 链上钱包操作结合的开发者，默认 API 为 chat.aomi.dev，可自设 Portal/BFF 后端；CLI 与 SDK 共享会话、账户、guard 与 Pipeline 契约。可选 Privy、Para 钱包集成，需另装其 SDK。
+Aomi 是一个区块链 agentic AI 工具集，提供 React 聊天组件、无头 React 运行时、TypeScript SDK 和终端 CLI，用于构建对话与钱包操作界面。组件支持浏览器钱包作为默认认证方式、可选 Privy 集成；CLI 与 SDK 共享会话、账户、guard 与 Pipeline 契约。仓库以 pnpm monorepo 组织，含部署应用（Portal、Build）、示例工程与共享包。许可为 MIT。
 
 ## 筛选速览
 
@@ -20,17 +20,16 @@
 
 ## 能力要点
 
-- 四个包分工：聊天 UI / 无头运行时 / 传输与 Pipeline SDK / CLI
-- 浏览器钱包为默认认证方式，可选 Privy 与 Para 集成
-- CLI 支持会话读取、重命名归档、编辑重跑、guard 修订检查与账户报表
-- 仓库含 Vite、Next.js 与无头集成示例
+- 四个 npm 包：聊天 Widget、无头运行时、传输/账户 SDK、CLI
+- 浏览器钱包默认认证，可选 Privy 集成
+- CLI 支持会话列表、重命名归档、编辑重跑、账户对账等操作
+- 提供 Vite、Next.js 与 headless 集成示例
 
 ## 适用场景
 
-- 在 React 应用中嵌入带钱包登录的 AI 对话组件
-- 通过终端 CLI 管理远程与本地对话会话
-- 构建自定义对话 UI 并自行提供传输与钱包能力
-- 将 agentic AI 对话与 EVM 链上钱包操作结合
+- 在自己 React 应用中嵌入链上 AI 助手聊天组件
+- 通过终端 CLI 进行对话与钱包账户操作
+- 构建自定义 UI 接入 aomi 对话运行时与链上 Pipeline
 
 ## 场景标签
 
@@ -40,19 +39,20 @@
 
 > L3: Aomi provides a React chat widget, a headless React runtime, a TypeScript SDK
 > L10: |`@aomi-labs/client`|Browser and Node transport, accounts and Pipeline SDK|
+> L24:   return <AomiWidget agent="aomi/main" />;
 
 ## 星数曲线
 
 ```mermaid
 xychart-beta
     title "aomi-labs/aomi 星数(近 3 点)"
-    x-axis ["2026-11-29", "2026-12-27", "2026-12-28"]
+    x-axis ["2026-11-30", "2026-12-27", "2026-12-29"]
     y-axis "stars" 14 --> 17
     line [15, 16, 16]
 ```
 
-2026-11-29 15 → 2026-12-28 16（+1）
+2026-11-30 15 → 2026-12-29 16（+1）
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-10-31 · 置信度 mid · 依据 README sha `5a6f91bc2002` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-29 · 置信度 mid · 依据 README sha `3147b5b5909a` · [字段定义](../../DATASET.md)*

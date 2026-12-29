@@ -44,13 +44,13 @@
 
 ```mermaid
 xychart-beta
-    title "LingyunStudio/knowledge-vault 星数(近 4 点)"
-    x-axis ["2026-11-29", "2026-11-30", "2026-12-10", "2026-12-28"]
-    y-axis "stars" 17 --> 21
-    line [18, 19, 20, 20]
+    title "LingyunStudio/knowledge-vault 星数(近 3 点)"
+    x-axis ["2026-11-30", "2026-12-10", "2026-12-29"]
+    y-axis "stars" 18 --> 21
+    line [19, 20, 20]
 ```
 
-2026-11-29 18 → 2026-12-28 20（+2）
+2026-11-30 19 → 2026-12-29 20（+1）
 
 
 ---

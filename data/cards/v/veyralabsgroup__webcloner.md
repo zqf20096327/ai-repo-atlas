@@ -40,6 +40,18 @@
 > L3: Clone any landing page, marketing site, portfolio, or ecommerce storefront into a pixel-accurate Next.js replica. Wo
 > L55: Manual — copy to your agent's skills directory:
 
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "veyralabsgroup/webcloner 星数(近 2 点)"
+    x-axis ["2026-12-28", "2026-12-29"]
+    y-axis "stars" 9 --> 11
+    line [10, 10]
+```
+
+2026-12-28 10 → 2026-12-29 10（+0）
+
 
 ---
 *卡片 v1 · prompt 1.4 · 生成 2026-12-27 · 置信度 mid · 依据 README sha `fe2ee0461d10` · [字段定义](../../DATASET.md)*

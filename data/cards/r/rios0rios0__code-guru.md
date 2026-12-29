@@ -2,9 +2,9 @@
 
 ⭐ 15 · Go · MIT · 推送 2026-12-27 · [GitHub](https://github.com/rios0rios0/code-guru) · 个人维护
 
-**用 AI 自动审查 GitHub/Azure DevOps PR 的 CLI 工具**
+**面向开发团队的 AI 自动 PR 代码审查 CLI 工具**
 
-Go 编写的命令行工具与 webhook 服务器，调用三种 AI 后端（Anthropic Messages API、Claude Code CLI、OpenAI Chat Completions API）自动审查 GitHub 与 Azure DevOps 的拉取请求，依据 Markdown 规则文件（支持 frontmatter 按文件 glob 过滤）执行编码规范检查，并将行内评论与总体裁决（approve/request_changes/comment）回帖到 PR。附带意图感知审查、Claude Code 代理式六轮全仓审查、Kubernetes Job 执行、@提及触发复审、无需 LLM 的琐碎 PR 自动适配器等机制。通过 go install 或源码构建安装。
+基于 Go 的命令行工具，调用 AI（Anthropic Messages API、Claude Code CLI 或 OpenAI API）对 GitHub 与 Azure DevOps 上的 Pull Request 做自动代码审查，依据可配置的 Markdown 规则文件执行编码规范。支持单 PR、批量 review-all 与 discover 三种模式，审查时加载目标仓库的 AGENTS.md 作为项目上下文，可检出代码以 agentic 模式做多轮只读审查（规范、缺陷、安全、设计等六轮）。每次 PR 只审查一次，@code-guru 评论可触发复审并自动归档已解决线程。
 
 ## 筛选速览
 
@@ -20,17 +20,16 @@ Go 编写的命令行工具与 webhook 服务器，调用三种 AI 后端（Anth
 
 ## 能力要点
 
-- 三种 AI 后端：Anthropic API、Claude Code CLI、OpenAI API
-- Markdown 规则文件 + frontmatter 按文件 glob 过滤
-- Claude Code 代理式六轮审查与 Kubernetes Job 执行模式
-- @提及触发复审并自动归类/关闭既有评论线程
-- 琐碎 PR（依赖更新/版本号/纯文档）适配器免 LLM 自动处理
+- 三种 AI 后端：Anthropic Messages API、Claude Code CLI、OpenAI API
+- 基于 Markdown 规则文件与 YAML frontmatter 文件过滤的规则化审查
+- agentic 模式检出整个仓库做六轮只读审查并带置信度过滤
+- webhook 服务器可在 Kubernetes Job 中运行审查并带 FIFO 队列
 
 ## 适用场景
 
-- 团队在 CI 中自动审查 PR 并强制执行编码规范
-- 通过 PR 评论 @机器人 触发复审并追踪既有问题线程
-- 依赖更新等琐碎 PR 免调用 LLM 自动批准以节省 token
+- 为 GitHub 组织的 PR 自动执行团队编码规范审查
+- 在 Azure DevOps 项目中批量审查所有开放的 PR
+- 通过 @code-guru 评论按需触发 PR 复审
 
 ## 场景标签
 
@@ -46,13 +45,13 @@ Go 编写的命令行工具与 webhook 服务器，调用三种 AI 后端（Anth
 ```mermaid
 xychart-beta
     title "rios0rios0/code-guru 星数(近 2 点)"
-    x-axis ["2026-11-29", "2026-12-28"]
+    x-axis ["2026-11-30", "2026-12-29"]
     y-axis "stars" 14 --> 16
     line [15, 15]
 ```
 
-2026-11-29 15 → 2026-12-28 15（+0）
+2026-11-30 15 → 2026-12-29 15（+0）
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-10-30 · 置信度 high · 依据 README sha `0687610216e0` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-29 · 置信度 mid · 依据 README sha `137c73a42066` · [字段定义](../../DATASET.md)*

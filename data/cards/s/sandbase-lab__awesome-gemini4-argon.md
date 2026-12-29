@@ -1,10 +1,10 @@
 # sandbase-lab/awesome-gemini4-argon
 
-⭐ 15 · Python · NOASSERTION · 推送 2026-12-08 · [GitHub](https://github.com/sandbase-lab/awesome-gemini4-argon) · [官网](https://www.sandbase.ai/lab/ai-videos/gemini-4-argon) · 组织维护 · 中文 README
+⭐ 15 · Python · NOASSERTION · 推送 2026-12-08 · [GitHub](https://github.com/sandbase-lab/awesome-gemini4-argon) · [官网](https://www.sandbase.ai/lab/ai-videos/gemini-4-argon) · 组织维护
 
-**Gemini 4 Argon 生成视频与提示词的策展清单**
+**Gemini 4 Argon 生成作品清单：视频、提示词、教程与模型对比**
 
-由 SandBase Lab 维护的 awesome 清单，收录用 Google Gemini 4 Argon 模型生成的示例：400 条视频来自 244 位创作者，其中 81 条附创作者提示词，内容覆盖 Three.js/WebGL 3D 场景、SVG 与 canvas 动画、动态图形和浏览器游戏，逐条署名并链接原帖。清单按类别组织，附带提示词指南（7 种模式与填空模板）、从提示词到 HTML 再到 MP4 的教程，以及与 Claude Opus 5.5、GPT-6 等模型的对比页面，每日从 SandBase Lab 同步。
+按 Awesome 格式组织的 Gemini 4 Argon 示例合集，收录 400 条来自 253 位创作者的视频（Three.js/WebGL 三维场景、SVG/Canvas 动画、浏览器游戏等），其中 73 条附创作者原始提示词，每条标注作者并链接原帖。另提供 7 种提示词模式的写作指南、从提示到 HTML 再到 MP4 的教程（含 API 与录制脚本），以及与 Claude Opus 5.5、GPT-6 等模型的对比章节，每日同步。
 
 ## 筛选速览
 
@@ -20,39 +20,38 @@
 
 ## 能力要点
 
-- 收录 400 条视频，来自 244 位创作者，81 条附原始提示词
-- 附 7 种模式提示词指南与填空模板
-- 提供 prompt→HTML→MP4 的制作教程与录制脚本
-- 每日从 SandBase Lab 同步更新
+- 400 条视频、253 位创作者，73 条附原始提示词
+- 7 种模式的提示词指南与填写模板
+- 提示 → HTML → MP4 的教程（含 API 与录制脚本）
+- 每日同步并含模型对比章节
 
 ## 适用场景
 
-- 查找 Gemini 4 Argon 生成 Three.js/WebGL 示例的灵感
-- 复用创作者公开的提示词制作自己的生成视频
-- 按教程从提示词生成 HTML 并录制成 MP4
+- 查找用 Gemini 4 Argon 生成的创意编码示例
+- 复制现成提示词并按指南编写自己的提示词
+- 按教程把提示词变成可录制的网页作品
 
 ## 场景标签
 
-`精选清单` `教程课程` · 领域:学习与行业
+`精选清单` `提示工程` `教程课程` · 领域:Agent 开发
 
 ## 证据(README 行号)
 
 > L9: A curated list of **Gemini 4 Argon examples**: videos, prompts and demos made with Google's Gemini 4 Argon model. Th
-> L11: **400 videos** from **244 creators** · **81** with the creator's prompt · synced daily from SandBase Lab
-> L19: |Write your own prompt|Prompt guide: 7 patterns and a fill-in template|
+> L11: **400 videos** from **253 creators** · **73** with the creator's prompt · synced daily from SandBase Lab
 
 ## 星数曲线
 
 ```mermaid
 xychart-beta
     title "sandbase-lab/awesome-gemini4-argon 星数(近 4 点)"
-    x-axis ["2026-11-29", "2026-12-02", "2026-12-24", "2026-12-28"]
+    x-axis ["2026-11-30", "2026-12-02", "2026-12-24", "2026-12-29"]
     y-axis "stars" 12 --> 16
     line [13, 14, 15, 15]
 ```
 
-2026-11-29 13 → 2026-12-28 15（+2）
+2026-11-30 13 → 2026-12-29 15（+2）
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-11-19 · 置信度 high · 依据 README sha `931becc58372` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-29 · 置信度 high · 依据 README sha `3402d8733823` · [字段定义](../../DATASET.md)*

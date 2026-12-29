@@ -45,13 +45,13 @@
 
 ```mermaid
 xychart-beta
-    title "GGBond2424648901/YOLOv-AutoLabel-Tool_v3 星数(近 3 点)"
-    x-axis ["2026-11-29", "2026-11-30", "2026-12-28"]
-    y-axis "stars" 23 --> 26
-    line [24, 25, 25]
+    title "GGBond2424648901/YOLOv-AutoLabel-Tool_v3 星数(近 2 点)"
+    x-axis ["2026-11-30", "2026-12-29"]
+    y-axis "stars" 24 --> 26
+    line [25, 25]
 ```
 
-2026-11-29 24 → 2026-12-28 25（+1）
+2026-11-30 25 → 2026-12-29 25（+0）
 
 
 ---

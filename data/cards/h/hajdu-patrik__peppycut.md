@@ -42,6 +42,18 @@ Peppycut 是在本机运行的开源 AI 视频切片工具，输入长视频、�
 > L25: * **picks the moments with the strongest hooks** with a local LLM (Qwen3-14B through Ollama), ranked against each o
 > L106: video ─► Demucs voice isolation ─► Whisper large-v3-turbo, the clips again with large-v3 (hotwords, the video's ow
 
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "hajdu-patrik/peppycut 星数(近 2 点)"
+    x-axis ["2026-12-28", "2026-12-29"]
+    y-axis "stars" 120 --> 122
+    line [121, 121]
+```
+
+2026-12-28 121 → 2026-12-29 121（+0）
+
 
 ---
 *卡片 v1 · prompt 1.4 · 生成 2026-12-27 · 置信度 mid · 依据 README sha `e6a083319f62` · [字段定义](../../DATASET.md)*

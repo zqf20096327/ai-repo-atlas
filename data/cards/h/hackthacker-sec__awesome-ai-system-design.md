@@ -43,13 +43,13 @@
 
 ```mermaid
 xychart-beta
-    title "hackthacker-sec/awesome-ai-system-design 星数(近 4 点)"
-    x-axis ["2026-11-29", "2026-12-21", "2026-12-27", "2026-12-28"]
+    title "hackthacker-sec/awesome-ai-system-design 星数(近 5 点)"
+    x-axis ["2026-11-30", "2026-12-21", "2026-12-27", "2026-12-28", "2026-12-29"]
     y-axis "stars" 13 --> 18
-    line [14, 15, 16, 17]
+    line [14, 15, 16, 17, 17]
 ```
 
-2026-11-29 14 → 2026-12-28 17（+3）
+2026-11-30 14 → 2026-12-29 17（+3）
 
 
 ---

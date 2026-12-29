@@ -44,13 +44,13 @@ AgentScope Java 2.0 是面向企业的 agent 构建框架，提供 HarnessAgent 
 
 ```mermaid
 xychart-beta
-    title "agentscope-ai-java/agentscope-java 星数(近 3 点)"
-    x-axis ["2026-11-29", "2026-11-30", "2026-12-28"]
-    y-axis "stars" 48 --> 52
-    line [51, 49, 49]
+    title "agentscope-ai-java/agentscope-java 星数(近 2 点)"
+    x-axis ["2026-11-30", "2026-12-29"]
+    y-axis "stars" 48 --> 50
+    line [49, 49]
 ```
 
-2026-11-29 51 → 2026-12-28 49（-2）
+2026-11-30 49 → 2026-12-29 49（+0）
 
 
 ---

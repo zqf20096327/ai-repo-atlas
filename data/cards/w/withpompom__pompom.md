@@ -47,12 +47,12 @@ Pompom 是一个运行在本机的 Markdown 笔记应用：每日笔记（Today�
 ```mermaid
 xychart-beta
     title "withpompom/pompom 星数(近 2 点)"
-    x-axis ["2026-12-26", "2026-12-28"]
+    x-axis ["2026-12-26", "2026-12-29"]
     y-axis "stars" 2 --> 4
     line [3, 3]
 ```
 
-2026-12-26 3 → 2026-12-28 3（+0）
+2026-12-26 3 → 2026-12-29 3（+0）
 
 
 ---

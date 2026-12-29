@@ -2,9 +2,9 @@
 
 ⭐ 15 · Shell · 推送 2026-12-17 · [GitHub](https://github.com/rshankras/SwiftShip) · 个人维护
 
-**基于 Claude Code 的 iOS/macOS 应用规格驱动开发命令集**
+**基于 Claude Code 的 iOS/macOS 规格驱动开发工作流**
 
-一组以 Markdown 指令文件形式安装进 Claude Code 的 /apple:* 斜杠命令、专家 agents 与技能库引用，覆盖从想法验证、规格定义、7 阶段路线图、阶段计划到构建测试与上架的完整流程。通过项目内 .planning/ 文件夹记录规格、路线图、决策与进度以保持跨会话上下文；可接入 App Store Connect 自动化（可选、预览确认后执行）。本身无需编译，需 Claude Code 与 Xcode/Swift 工具链，仅支持 macOS。
+以 Markdown 指令文件与斜杠命令构成的 Claude Code 插件：通过 /apple:* 命令序列（55 条）覆盖从创意验证、规格编写、路线图、构建、测试到 App Store 提交的流程，用 .planning/ 文件夹跨会话保存决策与进度，并为 SwiftUI、内购、iCloud 等环节引入专职 agent。可选连接 App Store Connect 推送元数据与 TestFlight 设置，操作前预览确认。非可编译程序，需在 Mac 上配合 Claude Code 与 Xcode 安装，支持插件或脚本两种安装方式。
 
 ## 筛选速览
 
@@ -20,16 +20,16 @@
 
 ## 能力要点
 
-- 53 个 /apple:* 命令覆盖验证、规划、构建、测试、上架全生命周期
-- 以 .planning/ 文件夹持久化规格、路线图、决策与进度
-- 专家 agents 按需介入 SwiftUI、内购、iCloud、App Store 审核等领域
-- 可选 App Store Connect 自动化，预览确认后推送元数据与 TestFlight 配置
+- 55 条 /apple:* 命令覆盖创意验证到上架全流程
+- .planning/ 文件夹跨会话保存规格、路线图与决策
+- Given/When/Then 检查与植入 bug 验证机制
+- 可选 App Store Connect 自动化（预览确认后执行）
 
 ## 适用场景
 
-- 从零开始用 Claude Code 端到端开发并上架一个 iOS/macOS 应用
-- 为现有应用生成阶段化的功能与修复计划
-- 跨多个会话推进长期应用开发而不丢失决策上下文
+- 从零开始用 Claude Code 开发并提交一款 iOS/macOS 应用
+- 为已有代码库生成阶段性功能加修复的发布计划
+- 把应用元数据与 TestFlight 配置推送到 App Store Connect
 
 ## 场景标签
 
@@ -37,22 +37,22 @@
 
 ## 证据(README 行号)
 
-> L15: **SwiftShip is a project manager + a team of Apple specialists that sits on top of Claude Code.** It gives you:
+> L5: **Spec-driven development for iOS & macOS apps, run entirely through Claude Code.**
 > L21: > **Important:** SwiftShip is *not* an app and *not* a program you compile. It's a set of carefully‑written instruc
-> L36: - **53 commands** covering the whole lifecycle: idea validation, planning, building, testing, App Store metadata, s
+> L59: SwiftShip needs **Claude Code** and **Xcode + the Swift toolchain** on your Mac. The companion "manuals" library it
 
 ## 星数曲线
 
 ```mermaid
 xychart-beta
     title "rshankras/SwiftShip 星数(近 3 点)"
-    x-axis ["2026-11-29", "2026-12-10", "2026-12-28"]
+    x-axis ["2026-11-30", "2026-12-10", "2026-12-29"]
     y-axis "stars" 12 --> 16
     line [13, 15, 15]
 ```
 
-2026-11-29 13 → 2026-12-28 15（+2）
+2026-11-30 13 → 2026-12-29 15（+2）
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-11-01 · 置信度 high · 依据 README sha `3a83b4e091bb` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-29 · 置信度 high · 依据 README sha `fa0339e0fe00` · [字段定义](../../DATASET.md)*

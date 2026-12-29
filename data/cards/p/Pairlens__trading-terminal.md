@@ -2,9 +2,9 @@
 
 ⭐ 31 · TypeScript · NOASSERTION · 推送 2026-12-27 · [GitHub](https://github.com/Pairlens/trading-terminal) · [官网](https://pairlens.finance) · 组织维护
 
-**可对话的交易终端：一个窗口看多市场并让 AI 代为操作**
+**可对话的本地优先交易终端：加密/股票/NFT 一窗交易**
 
-基于 Tauri 2 与 React 19 的桌面/网页交易终端，聚合加密现货与永续、美股（Alpaca）、预测市场、NFT 与链上代币行情，内置 WebGL2 图表引擎（91 指标、42 画图工具）与 Python 自定义指标。AI 助手提供 117 个工具，可读行情、控图、写策略、回测、部署机器人并在用户确认后下单；推理走用户自有的 OpenRouter/API key/本地模型，请求从设备直达 provider。密钥存于系统钥匙串或浏览器加密库，不经 Pairlens 服务器；支持 PAIRLENS_STANDALONE 完全离线。
+基于 Tauri 2 与 React 19 的开源交易终端，覆盖现货、永续合约、美股、预测市场、NFT 与链上代币，内置 19 个交易所连接器与自研 WebGL2 图表引擎（91 指标、42 画图工具）。AI 助手在客户端本地运行 agentic loop，带 117 个工具可读取行情、绘图、写 Python 指标、回测并部署机器人，交易提案需用户确认且风控在 AI 之下执行。API 密钥存于系统钥匙串，数据直连交易所；支持浏览器、桌面安装包与源码三种运行方式，无需账户。
 
 ## 筛选速览
 
@@ -16,21 +16,20 @@
 | 模型依赖 | local-ok | 支持本地模型 |
 | 硬件要求 | — | 无带数字的原话,不猜 |
 | 安装摩擦 | `low` | 无编译、无系统依赖或容器化 |
-| 成熟度 | `idea` | |
+| 成熟度 | — | 结构信号不足 |
 
 ## 能力要点
 
-- AI 助手 117 个工具：读行情、控图、Python 指标、回测、机器人、告警
-- 交易提议需用户确认，风控护栏在 AI 之下强制执行
-- 支持 OpenRouter/ChatGPT 计划/API key/Ollama 等自有 AI 通道
-- 19 个交易所连接器与插件 SDK/Plugin Store/私有 registry
+- AI 助手 117 个工具：行情读取、绘图、Python 指标、回测、机器人与告警部署
+- 19 个加密交易所连接器与自研 WebGL2 图表引擎，MIT 许可独立仓库
+- 密钥存于 OS keychain，行情与订单直连交易所，无中间服务器
+- 插件 SDK 与可自托管的插件注册表，AI 提供商/交易所/主题均为插件
 
 ## 适用场景
 
-- 在一个窗口同时盯 BTC、美股与预测市场行情
-- 让 AI 助手标注图表指标并起草交易后人工确认
-- 用 Python 写自定义指标并在本机实时回测
-- 通过插件 SDK 接入自有交易所或数据源
+- 在一个窗口里同时盯加密、美股与 NFT 行情并下单
+- 用自然语言让 AI 助手画指标、回测策略、部署交易机器人
+- 本地优先运行，密钥不出机器地连接交易所 API
 
 ## 场景标签
 
@@ -38,22 +37,22 @@
 
 ## 证据(README 行号)
 
+> L3: # Pairlens is a free trading terminal you can talk to
 > L31: - **One assistant for the whole terminal.** It opens from one button on every page, sees what you are looking at, a
-> L34: - **It runs on the AI you already have.** Sign in with OpenRouter, use your ChatGPT plan in the desktop app, paste 
-> L44: - **In your browser, right now.** terminal.pairlens.finance runs the full terminal with nothing to install. On a ph
+> L105: - **AI assistant**: the agentic loop runs entirely client-side in the terminal, mounted above the routed content s
 
 ## 星数曲线
 
 ```mermaid
 xychart-beta
     title "Pairlens/trading-terminal 星数(近 6 点)"
-    x-axis ["2026-11-29", "2026-12-10", "2026-12-12", "2026-12-19", "2026-12-22", "2026-12-28"]
+    x-axis ["2026-11-30", "2026-12-10", "2026-12-12", "2026-12-19", "2026-12-22", "2026-12-29"]
     y-axis "stars" 25 --> 32
     line [26, 28, 29, 30, 31, 31]
 ```
 
-2026-11-29 26 → 2026-12-28 31（+5）
+2026-11-30 26 → 2026-12-29 31（+5）
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-27 · 置信度 mid · 依据 README sha `daae571c497a` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-29 · 置信度 high · 依据 README sha `eb3e9d6fd828` · [字段定义](../../DATASET.md)*

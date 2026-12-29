@@ -45,12 +45,12 @@ Mozilla Data Collective 平台的官方 Python 客户端库：下载/上传数�
 ```mermaid
 xychart-beta
     title "Mozilla-Data-Collective/datacollective-python 星数(近 2 点)"
-    x-axis ["2026-11-29", "2026-12-28"]
+    x-axis ["2026-11-30", "2026-12-29"]
     y-axis "stars" 30 --> 32
     line [31, 31]
 ```
 
-2026-11-29 31 → 2026-12-28 31（+0）
+2026-11-30 31 → 2026-12-29 31（+0）
 
 
 ---

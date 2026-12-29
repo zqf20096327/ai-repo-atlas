@@ -43,13 +43,13 @@
 
 ```mermaid
 xychart-beta
-    title "Konata9/chinese-lottery-predict-skills 星数(近 3 点)"
-    x-axis ["2026-11-29", "2026-11-30", "2026-12-28"]
-    y-axis "stars" 35 --> 38
-    line [36, 37, 37]
+    title "Konata9/chinese-lottery-predict-skills 星数(近 2 点)"
+    x-axis ["2026-11-30", "2026-12-29"]
+    y-axis "stars" 36 --> 38
+    line [37, 37]
 ```
 
-2026-11-29 36 → 2026-12-28 37（+1）
+2026-11-30 37 → 2026-12-29 37（+0）
 
 
 ---

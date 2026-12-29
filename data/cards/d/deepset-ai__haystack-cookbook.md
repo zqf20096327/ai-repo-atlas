@@ -43,13 +43,13 @@ deepset 维护的 Haystack 示例 notebook 合集，覆盖不同模型提供商�
 
 ```mermaid
 xychart-beta
-    title "deepset-ai/haystack-cookbook 星数(近 3 点)"
-    x-axis ["2026-11-29", "2026-12-10", "2026-12-28"]
+    title "deepset-ai/haystack-cookbook 星数(近 4 点)"
+    x-axis ["2026-11-30", "2026-12-10", "2026-12-28", "2026-12-29"]
     y-axis "stars" 550 --> 554
-    line [551, 552, 553]
+    line [551, 552, 553, 553]
 ```
 
-2026-11-29 551 → 2026-12-28 553（+2）
+2026-11-30 551 → 2026-12-29 553（+2）
 
 
 ---

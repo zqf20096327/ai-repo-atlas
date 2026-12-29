@@ -2,57 +2,56 @@
 
 ⭐ 16 · Python · NOASSERTION · 推送 2026-12-25 · [GitHub](https://github.com/berkaygediz/SolidSheets) · 个人维护
 
-**带机器学习功能的跨平台电子表格编辑器**
+**面向桌面与移动端的 CSV/XLSX/XLS 电子表格编辑器**
 
-基于 Python/PySide6 的桌面电子表格应用，支持打开、编辑与打印 CSV、SSFS/SSFS64 及 XLSX（部分）文件；提供公式函数（avg/sum/min/max 等）、图表（饼图/柱状图/直方图等）、实时行列统计、15 种语言界面与深浅色模式。机器学习部分集成了基于 statsmodels 的线性回归算法。跨平台支持 Windows，macOS 与 Linux 为实验性。通过 git clone 源码安装并用 python 运行，可用 pyinstaller 打包。
+基于 PySide6 与 NumPy 构建的跨平台电子表格编辑器，支持虚拟化稀疏网格（5 万行以上保持响应）、多工作表与跨表公式、AST 公式求值器（约 30 个函数）、200 步撤销重做、30 个内置模板、图表抽屉（含线性回归）、描述性统计对话框、PDF 导出与打印预览。提供 15 种语言界面与 7 种主题。可选 MCP 服务器、headless CLI 与本地管道监听默认关闭，需在 GUI 设置中启用。
 
 ## 筛选速览
 
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-enhanced` | 去掉 AI 部分产品仍成立 |
-| 许可风险 | `viral` | NOASSERTION |
-| 部署形态 | `library` | 以包/库形式分发 |
+| 许可风险 | `none` | NOASSERTION |
+| 部署形态 | `None` |  |
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |
 | 安装摩擦 | `low` | 无编译、无系统依赖或容器化 |
-| 成熟度 | `idea` | |
+| 成熟度 | — | 结构信号不足 |
 
 ## 能力要点
 
-- 支持 CSV、SSFS/SSFS64、XLSX（部分）文件读写与 PDF 导出
-- 内置线性回归机器学习算法
-- 图表函数：饼图/柱状图/直方图/散点图等
-- 15 种语言界面，Windows/macOS/Linux 跨平台（后两者实验性）
+- 虚拟化稀疏网格模型，5 万行以上工作表保持响应
+- AST 公式求值器支持 SUM/IF/VLOOKUP 等函数及跨表引用
+- 图表抽屉（线性/散点/柱状/饼图/直方图/线性回归）与统计对话框
+- 可选 MCP 服务器与 headless CLI（info/convert/stats/eval/query）
 
 ## 适用场景
 
-- 日常打开和编辑 CSV/XLSX 表格数据
-- 在表格内使用公式与图表分析数据
-- 对表格数据做线性回归分析
+- 在桌面或平板上编辑 CSV/XLSX 电子表格并导出 PDF
+- 用内置模板制作预算、发票、工资表等文档
+- 通过 CLI 对表格文件做格式转换与汇总统计
 
 ## 场景标签
 
-`数据分析` · 领域:效率与自动化
+ · 领域:办公/桌面工具
 
 ## 证据(README 行号)
 
-> L9: SolidSheets offers a user-friendly interface and powerful features to manage and analyze your data. Easily open, edi
-> L13: - [x] **File Operations**: Open and save CSV, SSFS/SSFS64 (SolidSheets Files) & XLSX (partial).
-> L24: - [x] **Machine Learning**: Integrated machine learning algorithms for linear regression.
+> L9: SolidSheets is a desktop and mobile spreadsheet editor for CSV, SSFS, SSFS64, XLSX, and XLS files, with formulas, ch
+> L23: - Optional MCP server (`solidsheets mcp`), headless CLI (`info`, `convert`, `stats`, `eval`, `query`), and Meshrani
 
 ## 星数曲线
 
 ```mermaid
 xychart-beta
     title "berkaygediz/SolidSheets 星数(近 3 点)"
-    x-axis ["2026-11-29", "2026-12-02", "2026-12-28"]
+    x-axis ["2026-11-30", "2026-12-02", "2026-12-29"]
     y-axis "stars" 15 --> 18
     line [17, 16, 16]
 ```
 
-2026-11-29 17 → 2026-12-28 16（-1）
+2026-11-30 17 → 2026-12-29 16（-1）
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-10-30 · 置信度 mid · 依据 README sha `bbfb5572aab6` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-29 · 置信度 high · 依据 README sha `05ccaae8324c` · [字段定义](../../DATASET.md)*

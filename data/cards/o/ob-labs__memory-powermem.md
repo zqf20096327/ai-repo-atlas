@@ -45,12 +45,12 @@ OpenClaw 插件，将 PowerMem 长期记忆系统接入 OpenClaw agent：提供�
 ```mermaid
 xychart-beta
     title "ob-labs/memory-powermem 星数(近 2 点)"
-    x-axis ["2026-11-29", "2026-12-28"]
+    x-axis ["2026-11-30", "2026-12-29"]
     y-axis "stars" 31 --> 33
     line [32, 32]
 ```
 
-2026-11-29 32 → 2026-12-28 32（+0）
+2026-11-30 32 → 2026-12-29 32（+0）
 
 
 ---

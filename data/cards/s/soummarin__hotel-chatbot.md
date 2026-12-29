@@ -41,6 +41,18 @@
 > L3: **Hotel Chatbot** is a reusable, tenant-isolated **Multi-Hotel AI Concierge** platform built with **React**, **TypeS
 > L55: |LLM Runtime|Ollama (`gemma3:1b` default, configurable URL & model)|
 
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "soummarin/hotel-chatbot 星数(近 2 点)"
+    x-axis ["2026-12-28", "2026-12-29"]
+    y-axis "stars" 2 --> 4
+    line [3, 3]
+```
+
+2026-12-28 3 → 2026-12-29 3（+0）
+
 
 ---
 *卡片 v1 · prompt 1.4 · 生成 2026-12-27 · 置信度 high · 依据 README sha `559222a3f86f` · [字段定义](../../DATASET.md)*

@@ -42,6 +42,18 @@
 > L31: The gate is the point. `executionAllowed` turns `true` when all four checks
 > L97: The `solve` command optimizes coefficients declared in `task.yaml` on a local
 
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "youssefkaroud/alphaevolve-studio 星数(近 2 点)"
+    x-axis ["2026-12-28", "2026-12-29"]
+    y-axis "stars" 2 --> 4
+    line [3, 3]
+```
+
+2026-12-28 3 → 2026-12-29 3（+0）
+
 
 ---
 *卡片 v1 · prompt 1.4 · 生成 2026-12-27 · 置信度 mid · 依据 README sha `a910fd93f933` · [字段定义](../../DATASET.md)*

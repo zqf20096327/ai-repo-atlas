@@ -46,13 +46,13 @@
 
 ```mermaid
 xychart-beta
-    title "XTOGENY/ComfyUI-NovelAI-GENYTOOLS 星数(近 4 点)"
-    x-axis ["2026-11-29", "2026-11-30", "2026-12-14", "2026-12-28"]
-    y-axis "stars" 19 --> 23
-    line [20, 21, 22, 22]
+    title "XTOGENY/ComfyUI-NovelAI-GENYTOOLS 星数(近 3 点)"
+    x-axis ["2026-11-30", "2026-12-14", "2026-12-29"]
+    y-axis "stars" 20 --> 23
+    line [21, 22, 22]
 ```
 
-2026-11-29 20 → 2026-12-28 22（+2）
+2026-11-30 21 → 2026-12-29 22（+1）
 
 
 ---

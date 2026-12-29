@@ -2,15 +2,15 @@
 
 ⭐ 15 · Python · MIT · 推送 2026-12-26 · [GitHub](https://github.com/tahamukhtar20/mapcv) · [官网](https://tahamukhtar20.github.io/mapcv/) · 个人维护
 
-**把影像与地理标签转成可训练遥感数据集的命令行工具**
+**从影像与标签快速生成可训练的遥感数据集**
 
-面向遥感机器学习研究者的数据集构建工具：通过一个 YAML 配置，从 XYZ 瓦片、本地/URL/S3 的 GeoTIFF/COG、Sentinel-2（EOPF Zarr 或 STAC COG）、Google Earth Engine 等影像源读取数据，将 GeoJSON/KML/Shapefile 等标签栅格化，切片输出 PNG/JPEG/GeoTIFF/NPY 补丁、清单与防泄漏的 train/val/test 划分，并可导出 Hugging Face Parquet、WebDataset、Zarr 等格式供 PyTorch 训练。提供 mapcv init/generate/split/stats/card/verify 命令行流程，另提供 MCP server 供 AI agent（Claude Code、Cursor 等）调用，默认只读并限制在单文件夹内。
+面向遥感/计算机视觉的 Python 库与 CLI，聚焦数据集构建环节：读取多源影像（XYZ 瓦片、GeoTIFF/COG、Sentinel-2、Google Earth Engine）与多格式标签（GeoJSON、Shapefile、GeoParquet 等），按 YAML 配置切片、栅格化标签、生成防泄漏划分与 manifest，并导出至 Hugging Face Parquet、WebDataset、Zarr、TerraTorch 供 PyTorch 加载。支持中断续跑、内存受限处理任意大小区域。另提供 MCP 服务器供 AI agent 以只读方式检视和生成数据集。
 
 ## 筛选速览
 
 | 维度 | 判定 | 备注 |
 |---|---|---|
-| AI 角色 | `ai-ecosystem` | LLM/agent 周边工具 |
+| AI 角色 | `ai-enhanced` | 去掉 AI 部分产品仍成立 |
 | 许可风险 | `permissive` | MIT |
 | 部署形态 | `library` | 以包/库形式分发 |
 | 模型依赖 | — | README 未给出锁定关系 |
@@ -20,38 +20,39 @@
 
 ## 能力要点
 
-- 单一 YAML 配置生成含防泄漏划分的遥感训练数据集
-- 支持多影像源（XYZ 瓦片、GeoTIFF/COG、Sentinel-2、Earth Engine）与多标签格式
-- 导出 Hugging Face Parquet / WebDataset / Zarr，附 MapcvDataset PyTorch 加载器
-- 可选 MCP server 供 AI agent 检查标签、校验与生成数据集
+- YAML 一份配置完成取图、栅格化、切片、划分全流程
+- 多源影像（XYZ/GeoTIFF/COG/Sentinel-2/Earth Engine）与多格式标签支持
+- 导出 Hugging Face Parquet、WebDataset、Zarr、TerraTorch，附 PyTorch Dataset
+- 提供 MCP 服务器供 Claude Code/Cursor 等 agent 调用
 
 ## 适用场景
 
-- 从航空影像与建筑物标签构建语义分割/实例分割训练集
-- 把 Sentinel-2 影像与 STAC 目录数据做成变化检测数据集
-- 为已有补丁数据重新划分 train/val/test 并生成数据集卡片
+- 为语义分割、目标检测等任务快速构建遥感训练数据
+- 整合多来源影像与 OpenStreetMap 等标签到同一网格
+- 生成 Hugging Face 数据集卡并做校验与统计
 
 ## 场景标签
 
- · 领域:地球观测/遥感数据处理
+`目标检测` · 领域:感知与多模态
 
 ## 证据(README 行号)
 
 > L43: Building a machine-learning dataset from geospatial data usually means a one-off script: fetch or read imagery, bur
-> L48: - **Output:** PNG/JPEG/GeoTIFF/NPY patches, a manifest, leakage-safe splits, and exports to Hugging Face Parquet, W
+> L47: - **Tasks:** semantic segmentation, object detection (COCO/YOLO), instance segmentation (COCO RLE), patch classific
+> L116: `pip install "mapcv[mcp]"` adds `mapcv mcp`, an MCP server that lets Claude Code, Claude Desktop, Cursor or VS Cod
 
 ## 星数曲线
 
 ```mermaid
 xychart-beta
     title "tahamukhtar20/mapcv 星数(近 3 点)"
-    x-axis ["2026-11-29", "2026-12-18", "2026-12-28"]
+    x-axis ["2026-11-30", "2026-12-18", "2026-12-29"]
     y-axis "stars" 13 --> 16
     line [14, 15, 15]
 ```
 
-2026-11-29 14 → 2026-12-28 15（+1）
+2026-11-30 14 → 2026-12-29 15（+1）
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-10-31 · 置信度 high · 依据 README sha `247e98e33140` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-29 · 置信度 high · 依据 README sha `d43d39f56277` · [字段定义](../../DATASET.md)*

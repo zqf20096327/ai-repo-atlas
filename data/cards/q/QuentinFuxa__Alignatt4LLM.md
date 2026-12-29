@@ -47,12 +47,12 @@ IWSLT 2026 同声传译任务的研究代码：将 AlignAtt 策略适配到 deco
 ```mermaid
 xychart-beta
     title "QuentinFuxa/Alignatt4LLM 星数(近 2 点)"
-    x-axis ["2026-11-29", "2026-12-28"]
+    x-axis ["2026-11-30", "2026-12-29"]
     y-axis "stars" 11 --> 13
     line [12, 12]
 ```
 
-2026-11-29 12 → 2026-12-28 12（+0）
+2026-11-30 12 → 2026-12-29 12（+0）
 
 
 ---

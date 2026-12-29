@@ -45,12 +45,12 @@ Yuan Tang 所著 Manning 出版书籍《Distributed Machine Learning Patterns》
 ```mermaid
 xychart-beta
     title "terrytangyuan/distributed-ml-patterns 星数(近 3 点)"
-    x-axis ["2026-11-29", "2026-12-06", "2026-12-28"]
+    x-axis ["2026-11-30", "2026-12-06", "2026-12-29"]
     y-axis "stars" 545 --> 548
     line [546, 547, 547]
 ```
 
-2026-11-29 546 → 2026-12-28 547（+1）
+2026-11-30 546 → 2026-12-29 547（+1）
 
 
 ---

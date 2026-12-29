@@ -42,6 +42,18 @@
 > L29: - **One Unified API for Image, Video, Audio & 3D:** Call open models (FLUX, Wan, Whisper, Kokoro, Trellis) and host
 > L23: > **Building v1 in public:** OpenFal is actively being designed and built in the open by ImagineArt. There is no se
 
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "imagine-art/OpenFal 星数(近 2 点)"
+    x-axis ["2026-12-28", "2026-12-29"]
+    y-axis "stars" 3 --> 5
+    line [4, 4]
+```
+
+2026-12-28 4 → 2026-12-29 4（+0）
+
 
 ---
 *卡片 v1 · prompt 1.4 · 生成 2026-12-27 · 置信度 high · 依据 README sha `2a3bc542bf21` · [字段定义](../../DATASET.md)*

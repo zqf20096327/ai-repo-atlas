@@ -44,13 +44,13 @@
 
 ```mermaid
 xychart-beta
-    title "rohitxsh/hermes-hive-ops 星数(近 2 点)"
-    x-axis ["2026-12-05", "2026-12-28"]
+    title "rohitxsh/hermes-hive-ops 星数(近 3 点)"
+    x-axis ["2026-12-05", "2026-12-28", "2026-12-29"]
     y-axis "stars" 2 --> 11
-    line [3, 10]
+    line [3, 10, 10]
 ```
 
-2026-12-05 3 → 2026-12-28 10（+7）
+2026-12-05 3 → 2026-12-29 10（+7）
 
 
 ---

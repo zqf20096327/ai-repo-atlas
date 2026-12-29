@@ -44,13 +44,13 @@
 
 ```mermaid
 xychart-beta
-    title "FabledSteersmanShack/ai--manus 星数(近 3 点)"
-    x-axis ["2026-11-29", "2026-11-30", "2026-12-28"]
-    y-axis "stars" 17 --> 140
-    line [130, 27, 27]
+    title "FabledSteersmanShack/ai--manus 星数(近 2 点)"
+    x-axis ["2026-11-30", "2026-12-29"]
+    y-axis "stars" 26 --> 28
+    line [27, 27]
 ```
 
-2026-11-29 130 → 2026-12-28 27（-103）
+2026-11-30 27 → 2026-12-29 27（+0）
 
 
 ---

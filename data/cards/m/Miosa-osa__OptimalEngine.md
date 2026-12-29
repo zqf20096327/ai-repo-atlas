@@ -42,6 +42,18 @@ MIOSA 背后的数据与知识引擎，为人员、应用与 AI agent 提供跨�
 > L28: - **Context for AI agents.** Combine text, vector and graph retrieval to assemble relevant sources under the caller
 > L29:  Agents can retrieve context over HTTP or MCP and record the result of their work.
 
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "Miosa-osa/OptimalEngine 星数(近 2 点)"
+    x-axis ["2026-12-28", "2026-12-29"]
+    y-axis "stars" 61 --> 63
+    line [62, 62]
+```
+
+2026-12-28 62 → 2026-12-29 62（+0）
+
 
 ---
 *卡片 v1 · prompt 1.4 · 生成 2026-12-27 · 置信度 high · 依据 README sha `74fd5f0ba004` · [字段定义](../../DATASET.md)*

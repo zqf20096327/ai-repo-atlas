@@ -2,9 +2,9 @@
 
 ⭐ 18 · Python · AGPL-3.0 · 推送 2026-12-27 · [GitHub](https://github.com/smarter-sh/smarter) · [官网](https://smarter.sh/) · 组织维护
 
-**企业自托管 AI 平台：代理网关+YAML 声明式管理 LLM 应用**
+**企业自托管 AI 平台：代理、清单化部署与治理 LLM 应用**
 
-自托管的开源 AI 平台，以 Smarter Proxy 为统一检查点：将 OpenAI、Anthropic、Gemini 等提供商 API 收拢到单一 base URL，应用只改 URL 与 key 即接入；平台侧提供预算限额、输入输出护栏、审计日志与成本核算。应用通过 YAML 清单（SAM）声明式定义，无代码部署，支持 API/SQL/Web 搜索/文档等 Resource 与 MCP 客户端；Orchestrator 可编排多 LLMClient 的多 agent 工作流。基于 Django/DRF/Pydantic，本地用 Docker Compose 运行，生产可上 Kubernetes（Helm chart），并附 23 门教学课程。
+开源自托管平台，核心是 Smarter Proxy：将 OpenAI、Anthropic、Google Gemini 等提供商统一到一个检查点，提供预算控制、提示与回答的护栏检查、审计记录，应用只需改 base URL 和 API key 即可接入。应用通过 YAML 声明式清单（SAM）描述并以 smarter apply 部署，支持 API/SQL/Web 搜索/MCP/向量存储等资源类型，由 Orchestrator 编排多 agent 工作流。基于 Django/DRF/Pydantic 构建，可单容器运行或经 Helm 部署到 Kubernetes，附带 24 门教学课程与 Python SDK、NPM 包、VS Code 扩展。
 
 ## 筛选速览
 
@@ -20,40 +20,39 @@
 
 ## 能力要点
 
-- Smarter Proxy 统一接入多家提供商 API，含预算、护栏与审计
-- YAML 声明式清单定义 AI 应用，无需编写代码即可部署
-- 多 agent 编排（Orchestrator）与 MCP 客户端、向量库支持
-- 提供 Python SDK、NPM 包、React 聊天组件与 VS Code 扩展
+- Smarter Proxy 统一多家模型提供商，含预算、护栏与审计
+- YAML 声明式清单部署 AI 应用，无需编写代码
+- LLMClient/Orchestrator 组合插件与多 agent 工作流
+- 输入/输出护栏覆盖提示注入、越狱、敏感数据等检查
 
 ## 适用场景
 
-- 企业将分散的 AI 调用收拢到统一网关做预算与审计管控
-- 业务分析师用 YAML 清单搭建内部 AI 应用
-- 在自有基础设施上部署多 agent 工作流并按账户共享资源
-- 高校/企业用内置课程开展 AI 教学
+- 在企业自有基础设施上统一管控多家 LLM 的访问与支出
+- 业务人员用 YAML 清单搭建和变更 AI 应用
+- 通过 Kubernetes Helm chart 扩展到生产部署
 
 ## 场景标签
 
-`多智能体` `工作流自动化` `教程课程` `模型网关` · 领域:Agent 开发
+`多智能体` `模型网关` · 领域:Agent 开发
 
 ## 证据(README 行号)
 
 > L18: Smarter is a free, open source platform that you run on your own
 > L21: it puts OpenAI, Anthropic, Google Gemini and other providers behind one
-> L102: - **No code. Just a manifest.** A Smarter Manifest (SAM)
+> L147:  - Build every AI resource with declarative YAML manifests, with no Python
 
 ## 星数曲线
 
 ```mermaid
 xychart-beta
     title "smarter-sh/smarter 星数(近 4 点)"
-    x-axis ["2026-11-29", "2026-12-05", "2026-12-09", "2026-12-28"]
+    x-axis ["2026-11-30", "2026-12-05", "2026-12-09", "2026-12-29"]
     y-axis "stars" 15 --> 19
     line [16, 17, 18, 18]
 ```
 
-2026-11-29 16 → 2026-12-28 18（+2）
+2026-11-30 16 → 2026-12-29 18（+2）
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-21 · 置信度 high · 依据 README sha `6afd38843799` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-29 · 置信度 high · 依据 README sha `6df625cf58ca` · [字段定义](../../DATASET.md)*

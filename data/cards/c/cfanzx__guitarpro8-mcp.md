@@ -41,6 +41,18 @@
 > L16: 不同于脆弱的模拟键鼠脚本，本项目通过进程内 C++17 处理器（`Gp8HandM25.dll`）直接调用 Guitar Pro 8 的原生 `GPCore` 与 `GPRSE` 接口，经由 Windows Named Pipe 
 > L18: > **通用客户端兼容**：遵循标准 MCP JSON-RPC 2.0 over Streamable HTTP（支持协议版本 `2025-06-18` / `2025-03-26` / `2024-11-05`），不绑定特定客户
 
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "cfanzx/guitarpro8-mcp 星数(近 2 点)"
+    x-axis ["2026-12-28", "2026-12-29"]
+    y-axis "stars" 2 --> 4
+    line [3, 3]
+```
+
+2026-12-28 3 → 2026-12-29 3（+0）
+
 
 ---
 *卡片 v1 · prompt 1.4 · 生成 2026-12-27 · 置信度 high · 依据 README sha `08701a7c8beb` · [字段定义](../../DATASET.md)*

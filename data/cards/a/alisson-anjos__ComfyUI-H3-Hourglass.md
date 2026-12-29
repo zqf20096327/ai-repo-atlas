@@ -41,6 +41,18 @@
 > L23: ## Install
 > L103: **MiniMax H3 Token Hourglass**: `MODEL` in, `MODEL` out. Every input also has a tooltip in ComfyUI.
 
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "alisson-anjos/ComfyUI-H3-Hourglass 星数(近 2 点)"
+    x-axis ["2026-12-28", "2026-12-29"]
+    y-axis "stars" 8 --> 10
+    line [9, 9]
+```
+
+2026-12-28 9 → 2026-12-29 9（+0）
+
 
 ---
 *卡片 v1 · prompt 1.4 · 生成 2026-12-27 · 置信度 high · 依据 README sha `734bc693fd18` · [字段定义](../../DATASET.md)*

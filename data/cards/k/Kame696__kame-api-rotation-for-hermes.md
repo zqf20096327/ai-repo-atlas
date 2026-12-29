@@ -40,6 +40,18 @@
 > L16: **KAME keeps it going.** Give it several keys and models, and it changes between them by itself. It is free, runs i
 > L39:  How a request goes and comes back. Your agent asks and KAME picks the healthiest key. If it answers in time, you g
 
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "Kame696/kame-api-rotation-for-hermes 星数(近 2 点)"
+    x-axis ["2026-12-28", "2026-12-29"]
+    y-axis "stars" 11 --> 13
+    line [12, 12]
+```
+
+2026-12-28 12 → 2026-12-29 12（+0）
+
 
 ---
 *卡片 v1 · prompt 1.4 · 生成 2026-12-27 · 置信度 high · 依据 README sha `f789b769c428` · [字段定义](../../DATASET.md)*

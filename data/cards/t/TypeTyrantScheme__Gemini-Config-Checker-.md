@@ -45,13 +45,13 @@
 
 ```mermaid
 xychart-beta
-    title "TypeTyrantScheme/Gemini-Config-Checker- 星数(近 4 点)"
-    x-axis ["2026-11-29", "2026-11-30", "2026-12-05", "2026-12-28"]
-    y-axis "stars" 233 --> 470
-    line [451, 253, 252, 252]
+    title "TypeTyrantScheme/Gemini-Config-Checker- 星数(近 3 点)"
+    x-axis ["2026-11-30", "2026-12-05", "2026-12-29"]
+    y-axis "stars" 251 --> 254
+    line [253, 252, 252]
 ```
 
-2026-11-29 451 → 2026-12-28 252（-199）
+2026-11-30 253 → 2026-12-29 252（-1）
 
 
 ---

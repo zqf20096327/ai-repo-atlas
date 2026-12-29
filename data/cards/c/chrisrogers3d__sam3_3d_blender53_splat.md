@@ -41,6 +41,18 @@
 > L13: - segment by positive and negative text prompt or with just clicks on 3d splats
 > L39: A Blender 5.3 addon that cuts a Gaussian splat into objects. Type what you want
 
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "chrisrogers3d/sam3_3d_blender53_splat 星数(近 2 点)"
+    x-axis ["2026-12-28", "2026-12-29"]
+    y-axis "stars" 4 --> 6
+    line [5, 5]
+```
+
+2026-12-28 5 → 2026-12-29 5（+0）
+
 
 ---
 *卡片 v1 · prompt 1.4 · 生成 2026-12-27 · 置信度 high · 依据 README sha `b0cfebacafe4` · [字段定义](../../DATASET.md)*

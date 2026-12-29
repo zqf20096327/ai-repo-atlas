@@ -2,15 +2,15 @@
 
 ⭐ 16 · Python · MIT · 推送 2026-12-12 · [GitHub](https://github.com/dborrull/DBS_SceneProjection) · 个人维护
 
-**给 VFX 合成师从单帧建立 Nuke 相机投影场景的 gizmo**
+**VFX 合成师的 Nuke gizmo：单帧生成相机投影几何设置**
 
-Nuke gizmo：从 plate 的单帧出发，通过 ComfyUI 调用 MoGe 2 获取深度/点云/焦距、SAM 3 获取实例掩码，用 Blender 变换几何，在 Nuke 中生成投影相机与几何体（地面/墙面/背景板及按标签拟合的 box、cylinder、cone、sphere、revolve、card 或 relief 网格），并接入 Nuke 的 USD 3D 或经典 3D 系统；可选生成 Gaussian splat（Apple SHARP）。几何可贴合跟踪相机的 3D 点以减少投影滑动，输出各对象的滑动像素统计与轮廓偏差检查。依赖 Nuke 17.1、Blender 4.2+ 与 ComfyUI，MIT 许可。
+面向 Nuke 合成流程的开源 gizmo（MIT，v0.9.0，需 Nuke 17.1）：从单帧画面与已跟踪相机出发，经 ComfyUI 调用 MoGe 2 生成度量点图/法线/焦距、SAM 3 按标签生成分割掩码，在 Nuke 的 USD 3D 或经典 3D 系统中构建投影相机与几何（地板、墙面、背景板、按 box/cylinder/relief 等拟合的物体），并吸附到跟踪点云；可选 Apple SHARP 高斯泼溅（仅限非商业用途）。支持从 3DEqualizer/PFTrack 等导入的相机、场景尺度求解、滑动量与轮廓检查、多帧补投影，及实验性的 Pixal3D 生成网格。
 
 ## 筛选速览
 
 | 维度 | 判定 | 备注 |
 |---|---|---|
-| AI 角色 | `ai-enhanced` | 去掉 AI 部分产品仍成立 |
+| AI 角色 | `ai-native` | 本体是模型或模型工具 |
 | 许可风险 | `permissive` | MIT |
 | 部署形态 | `None` |  |
 | 模型依赖 | — | README 未给出锁定关系 |
@@ -20,39 +20,39 @@ Nuke gizmo：从 plate 的单帧出发，通过 ComfyUI 调用 MoGe 2 获取深�
 
 ## 能力要点
 
-- 单帧生成投影相机与拟合几何，支持 USD 3D 与经典 Nuke 3D 系统
-- 通过 ComfyUI 调用 MoGe 2 与 SAM 3，标签用 text:role 行定义
-- 几何贴合跟踪点云并输出逐对象滑动像素与轮廓检查
-- 支持 extra frames 序列模式与可选 Gaussian splat（SHARP）
+- 单帧输入经 MoGe 2 深度与 SAM 3 掩码生成投影相机与几何
+- 几何吸附跟踪点云，实测投影滑动中位数低于 1.2 px（188 帧）
+- 支持 text:role 标签系统与 interior/exterior/urban 等预设
+- 可选 SHARP 高斯泼溅与 Pixal3D 实验性生成网格
 
 ## 适用场景
 
-- 合成中的 set extension / 投影绘景，从单帧搭建可投影的场景几何
-- 让投影 paint 贴合手持跟踪镜头的点云减少滑动
-- 为镜头生成地板、墙体、物体的代理几何与深度校正
+- 为跟踪好的镜头从单帧搭建投影合成设置
+- 投影绘画/补片在手持镜头上保持贴合
+- 用高斯泼溅补充背景板区域
 
 ## 场景标签
 
- · 领域:影视特效/合成工具
+`图像视频处理` · 领域:感知与多模态
 
 ## 证据(README 行号)
 
-> L7: Nuke gizmo: from one frame of a plate, builds a projection camera and geometry (floor, walls,
-> L18: Standalone: it talks to your ComfyUI directly (MoGe 2 for depth, SAM 3 for masks). It does
-> L21: With a tracked camera and its point cloud connected, the geometry is snapped to the tracker's
+> L15: DBS_SceneProjection is a Nuke gizmo: from one frame of a plate, builds a projection camera and geometry (floor, wal
+> L26: Standalone: it talks to your ComfyUI directly (MoGe 2 for depth, SAM 3 for masks). It does
+> L34: Nuke (DBS_SceneProjection)  frame -> PNG through the Viewer transform
 
 ## 星数曲线
 
 ```mermaid
 xychart-beta
-    title "dborrull/DBS_SceneProjection 星数(近 5 点)"
-    x-axis ["2026-11-29", "2026-11-30", "2026-12-03", "2026-12-13", "2026-12-28"]
-    y-axis "stars" 11 --> 17
-    line [12, 13, 15, 16, 16]
+    title "dborrull/DBS_SceneProjection 星数(近 4 点)"
+    x-axis ["2026-11-30", "2026-12-03", "2026-12-13", "2026-12-29"]
+    y-axis "stars" 12 --> 17
+    line [13, 15, 16, 16]
 ```
 
-2026-11-29 12 → 2026-12-28 16（+4）
+2026-11-30 13 → 2026-12-29 16（+3）
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-11-26 · 置信度 mid · 依据 README sha `f4f4fe747166` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-29 · 置信度 high · 依据 README sha `621ea6bbfffc` · [字段定义](../../DATASET.md)*

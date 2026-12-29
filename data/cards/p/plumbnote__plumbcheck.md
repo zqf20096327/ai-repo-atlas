@@ -42,6 +42,18 @@
 > L26: |🔌 **Your stack**|A JavaScript function, LangChain, CrewAI, AutoGen, OpenAI Agents, Pydantic AI, Mastra, LlamaIndex
 > L28: |✅ **CI in one step**|A GitHub Action with a pull request comment, JUnit XML, HTML/JSON/Markdown reports and a pass
 
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "plumbnote/plumbcheck 星数(近 2 点)"
+    x-axis ["2026-12-28", "2026-12-29"]
+    y-axis "stars" 2 --> 4
+    line [3, 3]
+```
+
+2026-12-28 3 → 2026-12-29 3（+0）
+
 
 ---
 *卡片 v1 · prompt 1.4 · 生成 2026-12-27 · 置信度 high · 依据 README sha `561a721bc092` · [字段定义](../../DATASET.md)*

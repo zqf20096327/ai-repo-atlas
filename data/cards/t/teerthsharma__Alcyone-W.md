@@ -44,13 +44,13 @@ W-JEPA 将质子-质子对撞事例的横向动量铺成 (η,φ) 地形，随机
 
 ```mermaid
 xychart-beta
-    title "teerthsharma/Alcyone-W 星数(近 2 点)"
-    x-axis ["2026-11-29", "2026-12-28"]
+    title "teerthsharma/Alcyone-W 星数(近 3 点)"
+    x-axis ["2026-11-30", "2026-12-28", "2026-12-29"]
     y-axis "stars" 2 --> 5
-    line [3, 4]
+    line [3, 4, 4]
 ```
 
-2026-11-29 3 → 2026-12-28 4（+1）
+2026-11-30 3 → 2026-12-29 4（+1）
 
 
 ---

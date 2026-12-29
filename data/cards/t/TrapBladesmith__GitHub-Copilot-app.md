@@ -44,13 +44,13 @@ GitHub, Inc. 发布的桌面应用，用于查找、启动、引导并合并跨�
 
 ```mermaid
 xychart-beta
-    title "TrapBladesmith/GitHub-Copilot-app 星数(近 3 点)"
-    x-axis ["2026-11-29", "2026-11-30", "2026-12-28"]
-    y-axis "stars" 202 --> 379
-    line [365, 216, 216]
+    title "TrapBladesmith/GitHub-Copilot-app 星数(近 2 点)"
+    x-axis ["2026-11-30", "2026-12-29"]
+    y-axis "stars" 215 --> 217
+    line [216, 216]
 ```
 
-2026-11-29 365 → 2026-12-28 216（-149）
+2026-11-30 216 → 2026-12-29 216（+0）
 
 
 ---

@@ -44,13 +44,13 @@
 
 ```mermaid
 xychart-beta
-    title "luwill/Machine_Learning_Code_Implementation 星数(近 5 点)"
-    x-axis ["2026-11-29", "2026-11-30", "2026-12-05", "2026-12-06", "2026-12-28"]
-    y-axis "stars" 1549 --> 1553
-    line [1552, 1551, 1550, 1551, 1551]
+    title "luwill/Machine_Learning_Code_Implementation 星数(近 4 点)"
+    x-axis ["2026-11-30", "2026-12-05", "2026-12-06", "2026-12-29"]
+    y-axis "stars" 1549 --> 1552
+    line [1551, 1550, 1551, 1551]
 ```
 
-2026-11-29 1,552 → 2026-12-28 1,551（-1）
+2026-11-30 1,551 → 2026-12-29 1,551（+0）
 
 
 ---

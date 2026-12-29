@@ -2,9 +2,9 @@
 
 ⭐ 15 · Rust · AGPL-3.0 · 推送 2026-12-24 · [GitHub](https://github.com/tsingliuwin/boundless) · [官网](https://github.com/tsingliuwin/boundless/releases) · 个人维护 · 中文 README
 
-**给设计师与演示者的手绘风无限白板，AI 直接在画布作画**
+**GPUI 无限手绘白板，AI 智能体直接在画布上作画**
 
-用 Rust + GPUI 编写的无限白板桌面应用：画笔带压感、rough 风格手绘抖动线条、多种填充与画布表面预设、多页面与 PowerPoint 式全屏放映、撤销/重做与自动保存。内置 rig 驱动的 AI 智能体，通过多轮工具调用把元素直接画到画布上，提供 slides、comic、文章插画、黑板报、水墨山水、思维导图六种 SKILL.md 格式技能，技能文件放入用户目录即可扩展。AI 端点在应用内设置页配置，任意 OpenAI 兼容端点可用。提供 Windows/macOS 安装包，源码构建需 Rust nightly。
+用 Rust + GPUI 编写的 Excalidraw 风格无限白板：画笔带压感、rough 风格手绘抖动线条、五种填充、多页面与 PowerPoint 式放映。内置 rig 驱动的多轮工具调用 AI 智能体，流式输出并直接操作画布元素；内置 slides/comic/mindmap 等六个 SKILL.md 技能，自定义技能放入用户目录即生效。提供 Windows 安装包/绿色版与 macOS Apple Silicon 安装包，源码构建需 Rust nightly 工具链。
 
 ## 筛选速览
 
@@ -20,40 +20,39 @@
 
 ## 能力要点
 
-- AI 智能体通过工具调用直接在画布上生成元素，而非返回图片或代码
-- 六种内置创作技能（slides/comic/插画/黑板报/水墨/思维导图），SKILL.md 文件即扩展
-- 手绘渲染：压感画笔、rough 风格抖动、五种填充、宣纸/黑板等画布预设
-- 多页面放映、自托管 latest.json 自动更新并带 minisign 签名校验
+- rig 驱动的多轮工具调用智能体，直接把元素画到画布
+- 任意 OpenAI 兼容端点可用（OpenAI/DeepSeek/本地 Ollama）
+- 内置六大创作技能，技能为 SKILL.md 文件、不改代码即可扩展
+- 压感笔迹、手绘渲染、多页面全屏放映
 
 ## 适用场景
 
-- 手绘风格的演示文稿和课堂板书制作
-- 画漫画分镜或给文章配解释性插画
-- 让 AI 帮忙把一段描述直接画成思维导图
-- 日常白板草图与头脑风暴
+- 手绘风格画演示幻灯片与思维导图
+- 把文章内容画成插画解释图
+- 白板手绘草图与课堂黑板报式海报
 
 ## 场景标签
 
-`图像生成` · 领域:内容生成
+ · 领域:创意绘图/桌面工具
 
 ## 证据(README 行号)
 
-> L5: **An infinite hand-drawn whiteboard on GPUI — with an AI agent that draws directly onto the canvas.**
+> L7: Excalidraw 风格的无限手绘白板，AI 智能体直接在画布上作画。
 > L12: 无界白板（boundless）是一个用 Rust + GPUI 写的无限白板：笔迹带压感、图形自带手绘抖动（rough.js 风格）、多页面放映，内置一个 rig 驱动的 AI 智能体——你说"画一份讲递归的 PPT"，它就调用工
-> L27: **AI 智能体**
+> L28: - 基于 rig 的多轮工具调用循环，流式输出，直接操作画布元素
 
 ## 星数曲线
 
 ```mermaid
 xychart-beta
     title "tsingliuwin/boundless 星数(近 5 点)"
-    x-axis ["2026-11-29", "2026-12-10", "2026-12-18", "2026-12-23", "2026-12-28"]
+    x-axis ["2026-11-30", "2026-12-10", "2026-12-18", "2026-12-23", "2026-12-29"]
     y-axis "stars" 11 --> 16
     line [12, 13, 14, 15, 15]
 ```
 
-2026-11-29 12 → 2026-12-28 15（+3）
+2026-11-30 12 → 2026-12-29 15（+3）
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-11-19 · 置信度 high · 依据 README sha `eee82c704749` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-29 · 置信度 high · 依据 README sha `7855f07e0490` · [字段定义](../../DATASET.md)*

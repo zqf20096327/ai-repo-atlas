@@ -44,13 +44,13 @@
 
 ```mermaid
 xychart-beta
-    title "rnikitin/QuantNavigator 星数(近 3 点)"
-    x-axis ["2026-11-29", "2026-11-30", "2026-12-28"]
-    y-axis "stars" 238 --> 241
-    line [239, 240, 240]
+    title "rnikitin/QuantNavigator 星数(近 2 点)"
+    x-axis ["2026-11-30", "2026-12-29"]
+    y-axis "stars" 239 --> 241
+    line [240, 240]
 ```
 
-2026-11-29 239 → 2026-12-28 240（+1）
+2026-11-30 240 → 2026-12-29 240（+0）
 
 
 ---

@@ -2,9 +2,9 @@
 
 ⭐ 17 · Rust · NOASSERTION · 推送 2026-12-24 · [GitHub](https://github.com/henrykbrzoska/bebok) · 个人维护
 
-**本地优先的无头 AI 编码 agent 引擎加 Angular/Tauri 桌面客户端**
+**本地优先的 AI 编程 Agent 与内置 IDE（Rust 引擎 + Tauri 桌面壳）**
 
-Bebok 由 Rust 无头引擎（axum + tokio，HTTP + SSE + WebSocket）承担会话、工具、权限、子代理与配置，客户端以 Tauri 2 桌面应用或浏览器方式连接引擎，全部在本地运行。聊天界面折叠工具调用、显示安全级别与上下文用量；内置 Git 全套操作、PTY 终端、子代理编排与监督、浏览器自动化工具、前端自主验证门禁、CLI 代理后端（Claude Code 等）与 MCP 工具桥。模型目录来自 vendored models.dev 快照，提供 token/成本统计与自动更新。
+用 Rust 编写的本地优先 AI 编程 Agent，内置 IDE：axum/tokio 引擎通过 HTTP + SSE 提供服务，前端为 Angular 20 zoneless 客户端，另有 Tauri 2 桌面壳。核心机制包括 agent 循环与 code/ask/plan/debug/orchestrator 预设、fleet 多 agent 编排（并发上限与 watchdog）、权限引擎（allow/ask/deny 规则）、检查点快照与回滚、代码索引（BM25 全文检索，可选 tree-sitter AST）。支持 12 个内置 HTTP 提供商、任意 OpenAI/Anthropic 兼容服务器，以及把 Claude Code 等 CLI agent 作为提供商运行。
 
 ## 筛选速览
 
@@ -20,40 +20,40 @@ Bebok 由 Rust 无头引擎（axum + tokio，HTTP + SSE + WebSocket）承担会�
 
 ## 能力要点
 
-- 无头 Rust 引擎 + Angular 20 zoneless 客户端 + Tauri 2 桌面 shell 架构
-- 子代理编排：fleet 委派、并发上限、watchdog 重启与任务状态跟踪
-- 权限引擎：工具安全分级、globset 规则（allow/deny/ask）、路径守卫与 capability token
-- 内置 Git/PTY/浏览器 CDP/全文代码索引（tantivy）与 AST 结构搜索
+- 多 agent 编排：orchestrator 委派 fleet 子 agent，含并发限制与 watchdog 重启
+- CLI agent 作为模型：Claude Code、Codex、Copilot CLI 等经权限钩子接入
+- 内置 IDE：编辑器、git gutter、终端、Xdebug 调试器、前端自动验证（截图+控制台检查）
+- 每次文件改动生成检查点快照，支持按会话 diff 与回滚
 
 ## 适用场景
 
-- 在本地桌面环境用多个 LLM 提供商驱动编码代理修改代码
-- 通过子代理与调度任务批量或定时执行项目内代理任务
-- 用权限规则与安全分级约束代理的文件与命令操作
-- 让代理自主启动前端依赖、截图并验证页面后给出 PASS/FAIL 报告
+- 在本地终端中用多 agent 编排完成编码任务
+- 需要精细权限控制（只读到 YOLO 可调）的 AI 编程工作流
+- 让子 agent 自动启动开发服务器并验证前端页面
+- 通过 MCP 双向集成扩展 agent 工具
 
 ## 场景标签
 
-`编码 Agent` `浏览器自动化` · 领域:效率与自动化
+`编码 Agent` `多智能体` · 领域:Agent 开发
 
 ## 证据(README 行号)
 
-> L3: Bebok is a local-first AI coding agent. A headless Rust engine (axum + tokio,
-> L68: ### Agents & verification
-> L126: ### Providers & models
+> L10: Bebok is a local-first AI coding agent with a built-in IDE: one Rust engine
+> L18: |Agent loop and presets|The model picks tools itself; `code` / `ask` / `plan` / `debug` / `orchestrator` presets pl
+> L22: |Any model|12 built-in HTTP providers, any OpenAI- or Anthropic-compatible server, a models.dev catalog with prices
 
 ## 星数曲线
 
 ```mermaid
 xychart-beta
     title "henrykbrzoska/bebok 星数(近 6 点)"
-    x-axis ["2026-12-07", "2026-12-12", "2026-12-14", "2026-12-16", "2026-12-19", "2026-12-28"]
+    x-axis ["2026-12-07", "2026-12-12", "2026-12-14", "2026-12-16", "2026-12-19", "2026-12-29"]
     y-axis "stars" 9 --> 18
     line [10, 12, 14, 16, 17, 17]
 ```
 
-2026-12-07 10 → 2026-12-28 17（+7）
+2026-12-07 10 → 2026-12-29 17（+7）
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-07 · 置信度 mid · 依据 README sha `cce062eb9fd9` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-29 · 置信度 high · 依据 README sha `c1764c9e39cd` · [字段定义](../../DATASET.md)*

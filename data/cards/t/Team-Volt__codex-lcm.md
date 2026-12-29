@@ -41,6 +41,18 @@
 > L25: - Serves MCP tools for the standard LCM flow: grep for candidates, describe
 > L106: codex plugin marketplace add Team-Volt/codex-lcm --ref v0.2.12
 
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "Team-Volt/codex-lcm 星数(近 2 点)"
+    x-axis ["2026-12-28", "2026-12-29"]
+    y-axis "stars" 9 --> 11
+    line [10, 10]
+```
+
+2026-12-28 10 → 2026-12-29 10（+0）
+
 
 ---
 *卡片 v1 · prompt 1.4 · 生成 2026-12-27 · 置信度 high · 依据 README sha `ca1334ff8a49` · [字段定义](../../DATASET.md)*

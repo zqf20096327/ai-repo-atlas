@@ -44,13 +44,13 @@ OpenPOL 是一个开放社区项目，目标是构建一个属于公众的 AI，
 
 ```mermaid
 xychart-beta
-    title "openpol-world/openpol 星数(近 2 点)"
-    x-axis ["2026-12-27", "2026-12-28"]
+    title "openpol-world/openpol 星数(近 3 点)"
+    x-axis ["2026-12-27", "2026-12-28", "2026-12-29"]
     y-axis "stars" 3 --> 8
-    line [4, 7]
+    line [4, 7, 7]
 ```
 
-2026-12-27 4 → 2026-12-28 7（+3）
+2026-12-27 4 → 2026-12-29 7（+3）
 
 
 ---

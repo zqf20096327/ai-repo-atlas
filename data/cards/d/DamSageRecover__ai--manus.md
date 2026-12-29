@@ -44,13 +44,13 @@ README 将 Manus 描述为一个自主 AI 代理，声称能代表用户编写�
 
 ```mermaid
 xychart-beta
-    title "DamSageRecover/ai--manus 星数(近 3 点)"
-    x-axis ["2026-11-29", "2026-11-30", "2026-12-28"]
-    y-axis "stars" 28 --> 176
-    line [164, 40, 40]
+    title "DamSageRecover/ai--manus 星数(近 2 点)"
+    x-axis ["2026-11-30", "2026-12-29"]
+    y-axis "stars" 39 --> 41
+    line [40, 40]
 ```
 
-2026-11-29 164 → 2026-12-28 40（-124）
+2026-11-30 40 → 2026-12-29 40（+0）
 
 
 ---

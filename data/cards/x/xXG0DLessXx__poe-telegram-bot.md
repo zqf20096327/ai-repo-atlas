@@ -40,6 +40,18 @@
 > L3: This is a Telegram bot that allows you to interact with AI models from the website poe.com. The bot is built using P
 > L6: - Select and use different AI models from poe.com
 
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "xXG0DLessXx/poe-telegram-bot 星数(近 2 点)"
+    x-axis ["2026-12-28", "2026-12-29"]
+    y-axis "stars" 15 --> 17
+    line [16, 16]
+```
+
+2026-12-28 16 → 2026-12-29 16（+0）
+
 
 ---
 *卡片 v1 · prompt 1.4 · 生成 2026-12-27 · 置信度 high · 依据 README sha `67216837506d` · [字段定义](../../DATASET.md)*

@@ -44,13 +44,13 @@ TrustFlow 是基于可信执行环境（TEE）的零信任计算系统，由 Sec
 
 ```mermaid
 xychart-beta
-    title "secretflow/trustflow 星数(近 3 点)"
-    x-axis ["2026-11-29", "2026-11-30", "2026-12-28"]
-    y-axis "stars" 40 --> 43
-    line [41, 42, 42]
+    title "secretflow/trustflow 星数(近 2 点)"
+    x-axis ["2026-11-30", "2026-12-29"]
+    y-axis "stars" 41 --> 43
+    line [42, 42]
 ```
 
-2026-11-29 41 → 2026-12-28 42（+1）
+2026-11-30 42 → 2026-12-29 42（+0）
 
 
 ---

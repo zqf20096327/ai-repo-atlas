@@ -44,13 +44,13 @@ ICLR 2026 论文 "Tokenizing Single-Channel EEG with Time-Frequency Motif Learni
 
 ```mermaid
 xychart-beta
-    title "Jathurshan0330/TFM-Tokenizer 星数(近 3 点)"
-    x-axis ["2026-11-29", "2026-12-05", "2026-12-28"]
+    title "Jathurshan0330/TFM-Tokenizer 星数(近 4 点)"
+    x-axis ["2026-11-30", "2026-12-05", "2026-12-28", "2026-12-29"]
     y-axis "stars" 38 --> 42
-    line [39, 40, 41]
+    line [39, 40, 41, 41]
 ```
 
-2026-11-29 39 → 2026-12-28 41（+2）
+2026-11-30 39 → 2026-12-29 41（+2）
 
 
 ---

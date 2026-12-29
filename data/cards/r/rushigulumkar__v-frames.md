@@ -46,13 +46,13 @@
 
 ```mermaid
 xychart-beta
-    title "rushigulumkar/v-frames 星数(近 2 点)"
-    x-axis ["2026-12-27", "2026-12-28"]
+    title "rushigulumkar/v-frames 星数(近 3 点)"
+    x-axis ["2026-12-27", "2026-12-28", "2026-12-29"]
     y-axis "stars" 5 --> 8
-    line [6, 7]
+    line [6, 7, 7]
 ```
 
-2026-12-27 6 → 2026-12-28 7（+1）
+2026-12-27 6 → 2026-12-29 7（+1）
 
 
 ---

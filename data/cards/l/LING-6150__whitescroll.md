@@ -42,6 +42,18 @@
 > L42: For supported tasks, a second model call reads the prompt without seeing the proposed answer. Lean rules compare de
 > L25: To generate lessons and ask your own questions, run these commands from the repository root with Python 3.11+ (use 
 
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "LING-6150/whitescroll 星数(近 2 点)"
+    x-axis ["2026-12-28", "2026-12-29"]
+    y-axis "stars" 4 --> 6
+    line [5, 5]
+```
+
+2026-12-28 5 → 2026-12-29 5（+0）
+
 
 ---
 *卡片 v1 · prompt 1.4 · 生成 2026-12-27 · 置信度 high · 依据 README sha `7d372b37b689` · [字段定义](../../DATASET.md)*

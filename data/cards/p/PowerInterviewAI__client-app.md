@@ -2,9 +2,9 @@
 
 ⭐ 16 · TypeScript · MIT · 推送 2026-12-20 · [GitHub](https://github.com/PowerInterviewAI/client-app) · [官网](https://www.powerinterviewai.com) · 组织维护
 
-**面向求职者的实时 AI 面试助手：实时转录与提示建议**
+**求职者的 AI 面试助手：模拟练习加实时提示与转录**
 
-Electron 桌面客户端，配合自有后端（FastAPI/MongoDB/Redis，含 ASR 与 LLM 服务）提供双通道实时语音转录、基于简历与职位描述的流式回答建议、截图理解与代码解答（支持最多 4 张截图）。强调隐私：转写不落盘、仅内存保存，账号配置跨设备同步，本地设置写入用户数据目录。提供隐身模式隐藏窗口防屏幕共享捕获。Windows 提供 x64 安装包，macOS 14.4+ 提供签名发布件，也支持源码运行（Node.js 22.15+/pnpm）。
+一款 Electron 桌面客户端，面向求职者提供面试准备与实时辅助：用户录入 CV 与职位描述后，AI 面试官可语音提问、追问并逐题评分生成报告；真实通话中监听系统音频与麦克风，检测到问题即生成提示或整句答案，支持编码题截图解答（含思路、代码与复杂度）。支持 97 种面试语言，可导出 DOCX/Markdown。转录不经服务器存储；免费档含 15 分钟，付费档解锁 Max 模型与不限时长；需账号登录，后端为闭源服务。
 
 ## 筛选速览
 
@@ -20,39 +20,40 @@ Electron 桌面客户端，配合自有后端（FastAPI/MongoDB/Redis，含 ASR 
 
 ## 能力要点
 
-- 双通道实时转录（说话人检测、WebSocket 流式）
-- 基于 CV 与职位描述的实时个性化建议（提示式或整句式）
-- 截图理解 + LLM 生成代码方案（最多 4 图，语法高亮输出）
-- 隐身模式：隐藏窗口、任务栏按钮与 Dock 图标
+- AI 面试官语音追问与逐题评分报告，可导出 DOCX/Markdown
+- 实时监听通话两侧音频，问题即出即给提示或整句模式
+- 编码题截图解答：思路、语法高亮代码、复杂度与口述要点
+- 97 种面试语言，可在通话中切换
 
 ## 适用场景
 
-- 技术面试中获取代码提示与调试协助
-- 行为面试中获得基于个人简历的实时回答建议
-- 面试练习时通过转录自我监控与复盘
+- 面试前用模拟面试练习并查看评分报告
+- 真实线上面试中获取实时问题提示
+- 练习编码题并获得可口述的解题讲解
+- 用非英语语言进行面试并导出双面转录
 
 ## 场景标签
 
-`语音识别` `AI 助手` · 领域:对话与助手
+`语音识别` `语音 Agent` · 领域:对话与助手
 
 ## 证据(README 行号)
 
-> L14: Power Interview is a privacy-first AI assistant designed to help you ace technical and behavioral interviews. With 
-> L31: Stay on top of the conversation with live ASR:
-> L94: - AI/LLM Service for suggestions
+> L7: Rehearse with an AI interviewer that scores every answer,
+> L92: During the real call, Power Interview AI listens to both sides and puts a short, personalised hint on screen as soo
+> L104: Screenshot a problem (up to six images per question, with earlier screenshots from the session carried along, up t
 
 ## 星数曲线
 
 ```mermaid
 xychart-beta
     title "PowerInterviewAI/client-app 星数(近 4 点)"
-    x-axis ["2026-11-29", "2026-12-13", "2026-12-14", "2026-12-28"]
+    x-axis ["2026-11-30", "2026-12-13", "2026-12-14", "2026-12-29"]
     y-axis "stars" 14 --> 17
     line [16, 15, 16, 16]
 ```
 
-2026-11-29 16 → 2026-12-28 16（+0）
+2026-11-30 16 → 2026-12-29 16（+0）
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-10-30 · 置信度 mid · 依据 README sha `43c2e53d46fd` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-29 · 置信度 high · 依据 README sha `aee8f5c2c074` · [字段定义](../../DATASET.md)*

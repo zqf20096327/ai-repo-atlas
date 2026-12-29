@@ -40,6 +40,18 @@
 > L5: An OpenCode plugin for Basalt, the local LLM server. It finds your running Basalt server and adds its models to Open
 > L90: - The plugin only reads from Basalt. It does not start the server, and it does not load or unload models itself.
 
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "indicozy/opencode-basalt 星数(近 2 点)"
+    x-axis ["2026-12-28", "2026-12-29"]
+    y-axis "stars" 2 --> 4
+    line [3, 3]
+```
+
+2026-12-28 3 → 2026-12-29 3（+0）
+
 
 ---
 *卡片 v1 · prompt 1.4 · 生成 2026-12-27 · 置信度 mid · 依据 README sha `dd22e3a4f473` · [字段定义](../../DATASET.md)*

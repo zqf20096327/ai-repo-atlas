@@ -40,6 +40,18 @@
 > L3: A nonlinear regression model that predicts **evaluation error from training set size and training cycles**. The proj
 > L9: **The data are synthetic.** This is a reproducible modeling study, not a benchmark of a trained classifier. The fitt
 
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "guilhermecamaratta/machine-learning-performance-prediction 星数(近 2 点)"
+    x-axis ["2026-12-28", "2026-12-29"]
+    y-axis "stars" 3 --> 5
+    line [4, 4]
+```
+
+2026-12-28 4 → 2026-12-29 4（+0）
+
 
 ---
 *卡片 v1 · prompt 1.4 · 生成 2026-12-27 · 置信度 high · 依据 README sha `5876ed93b858` · [字段定义](../../DATASET.md)*

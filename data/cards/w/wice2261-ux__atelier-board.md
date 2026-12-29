@@ -2,9 +2,9 @@
 
 ⭐ 15 · TypeScript · MIT · 推送 2026-12-15 · [GitHub](https://github.com/wice2261-ux/atelier-board) · [官网](https://wice2261-ux.github.io/atelier-board/) · 个人维护 · 中文 README
 
-**面向 AI 图像创作者的可视化构图与批改画布，生成结构化提示词**
+**AI 绘图提示词的可视化构图与评审画布**
 
-Atelier Board 是一个运行在浏览器中的实时交互画布，把构图、透视、灯光、多参考图拼贴与迭代修改从纯文字往返转为可视化操作，并输出语义化提示词简报、标注 PNG 与原生 ComfyUI .workflow.json。通过 MCP Apps、Local Bridge（HTTP+SSE）、DeepSeek Harness 侧边栏插件或离线单文件 HTML 与 AI agent 双向同步；提供 EN/中文双语界面、Simple/Pro 渐进展示，以及 FIX/ADD/MOVE/KEEP/DEL 的批改循环。需 Node.js 20+ 构建或 npx 直接运行。
+一个浏览器端实时交互画布，把构图、光照、多参考图拼接与迭代改图从纯文字往返转为可视化操作。支持 ComfyUI/A1111/NovelAI 等 PNG 元数据恢复、构图辅助线、色彩提取，并以语义化简报、标注图与原生 .workflow.json 导出。通过 MCP Apps、本地 HTTP+SSE Bridge、DeepSeek Harness 侧栏插件或离线 HTML 与 AI agent 双向同步；界面提供 EN/中文/한국어 三语与 Simple/Pro 视图。可无安装在线使用，MIT 许可。
 
 ## 筛选速览
 
@@ -20,39 +20,40 @@ Atelier Board 是一个运行在浏览器中的实时交互画布，把构图、
 
 ## 能力要点
 
-- 从 ComfyUI/A1111/NovelAI/WebP/JPEG PNG 元数据自动恢复提示词与采样设置
-- 导出 100% 原生 ComfyUI LiteGraph .workflow.json，零自定义节点依赖
-- 多参考图拼贴（Ref A–F）+ 构图辅助线 + 8 种构图模板
-- 多轮提示词快照历史与词级 Diff，及 AI 建议框人工确认机制
+- 多平台 PNG 元数据恢复（ComfyUI/A1111/NovelAI/EXIF）
+- 原生 ComfyUI .workflow.json 导出（零自定义节点依赖）
+- 经 MCP Apps / HTTP+SSE / DeepSeek 插件与 agent 双向同步
+- FIX/ADD/MOVE/KEEP/DEL 结构化评审循环与词级 Diff
 
 ## 适用场景
 
-- 不会摄影术语也能通过画框和灯光箭头把视觉直觉变成提示词
-- 从已有生成图恢复 prompt 并做多轮局部修改迭代
-- 为 ComfyUI 直接生成可用的区域条件工作流文件
-- 离线环境下用单文件 HTML 配合任意网页 AI 使用
+- 不懂透视与光学术语的创作者用画框和箭头表达构图意图
+- 把多张参考图裁剪拼接后再交给 AI 生成
+- 对已生成的图做逐区域修改建议与提示词回写
+- 为 ComfyUI 区域条件工作流导出原生 workflow
 
 ## 场景标签
 
-`提示工程` `图像生成` · 领域:Agent 开发
+`图像生成` `提示工程` · 领域:Agent 开发
 
 ## 证据(README 行号)
 
 > L5: **A real-time interactive composition & critique board for AI image prompting.**
 > L14: Atelier Board turns framing, lighting, multi-image references, and iterative image edits from vague text back-and-f
+> L16: - **For non-art AI creators**: No need to memorize cinematography, perspective, or lighting terminology—draw a few 
 
 ## 星数曲线
 
 ```mermaid
 xychart-beta
-    title "wice2261-ux/atelier-board 星数(近 8 点)"
-    x-axis ["2026-12-06", "2026-12-07", "2026-12-10", "2026-12-13", "2026-12-21", "2026-12-25", "2026-12-26", "2026-12-28"]
+    title "wice2261-ux/atelier-board 星数(近 9 点)"
+    x-axis ["2026-12-06", "2026-12-07", "2026-12-10", "2026-12-13", "2026-12-21", "2026-12-25", "2026-12-26", "2026-12-28", "2026-12-29"]
     y-axis "stars" 7 --> 16
-    line [8, 9, 10, 11, 12, 13, 14, 15]
+    line [8, 9, 10, 11, 12, 13, 14, 15, 15]
 ```
 
-2026-12-06 8 → 2026-12-28 15（+7）
+2026-12-06 8 → 2026-12-29 15（+7）
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-06 · 置信度 high · 依据 README sha `58d75c0a6b19` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-29 · 置信度 low · 依据 README sha `c142eab1130c` · [字段定义](../../DATASET.md)*

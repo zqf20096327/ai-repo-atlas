@@ -2,15 +2,15 @@
 
 ⭐ 15 · TypeScript · MIT · 推送 2026-12-27 · [GitHub](https://github.com/keerzzz/Omnixa) · 个人维护 · 中文 README
 
-**面向开发者的开源多智能体 AI 编码与工作流工作台**
+**开源多 Agent AI 工作台：编码、工作流与自定义 Agent 编排**
 
-Omnixa 是一个本地优先的多智能体 AI 工作台，覆盖编码、结构化工作流与自定义智能体编排，提供桌面（Electron）、Web、TUI 与 CLI 四种形态，共享同一本地 SQLite + SSE 会话服务。内置 build/plan/meta/@general 等智能体，支持子代理委派、多模型评审、可验证目标与定时任务；接入 Anthropic、OpenAI、Gemini、DeepSeek、OpenRouter、Ollama 等提供方，内置 MCP、LSP 支持。需 Bun 1.4.2+ 从源码构建或下载安装包。
+本地优先的多 Agent AI 工作台，同一引擎提供桌面端（Electron）、Web、TUI 与 CLI 四种界面，共享本地 SQLite + SSE 会话服务器。提供编码（build/plan）、资产工作室、结构化工作流、自定义 Agent、个人助理五种工作模式；支持 meta 协调器做子任务委派、可验证目标与定时任务；通过 MCP、PTY 终端与浏览器自动化连接工具。模型接入层支持多家服务商与 OpenAI 兼容端点。Custom 模式默认关闭，需服务器进程设置环境变量开启。
 
 ## 筛选速览
 
 | 维度 | 判定 | 备注 |
 |---|---|---|
-| AI 角色 | `ai-ecosystem` | LLM/agent 周边工具 |
+| AI 角色 | `ai-native` | 本体是模型或模型工具 |
 | 许可风险 | `permissive` | MIT |
 | 部署形态 | `desktop` | 安装包/桌面程序 |
 | 模型依赖 | local-ok | 支持本地模型 |
@@ -20,39 +20,40 @@ Omnixa 是一个本地优先的多智能体 AI 工作台，覆盖编码、结构
 
 ## 能力要点
 
-- 五类工作区（Coding/Chat/Work/Custom/Assistant）加自定义智能体组装
-- Meta-Agent 编排：子代理委派、多模型 Judge 评审、可验证目标与调度
-- 桌面/Web/TUI/CLI 四端共享本地 SQLite + SSE 会话服务
-- 支持 MCP、LSP、持久 PTY 终端
+- 五种工作模式：Coding/Chat/Work/Custom/Assistant
+- Meta-Agent 编排：子会话委派、多模型 Judge 审查、可验证目标与调度
+- Desktop/Web/TUI/CLI 四端共用一个本地 SQLite + SSE 会话服务器
+- 写入前执行声明、持久收件队列与步级恢复，重启后工作不丢失
 
 ## 适用场景
 
-- 用 AI 智能体完成代码编辑与实现任务
-- 编排多步骤结构化工作流与子代理协作
-- 本地接入多种模型提供方构建自定义智能体
+- 让 Coding Agent 修复一个失败的测试或做架构分析
+- 用八种内置预设生成 PRD、文献综述、竞品简报等结构化文档
+- 编排多 Agent 团队完成多步骤任务并追踪交付物
+- 本地管理个人知识库、笔记与定时提醒
 
 ## 场景标签
 
-`多智能体` `编码 Agent` `工作流自动化` · 领域:Agent 开发
+`多智能体` `编码 Agent` `工作流自动化` `AI 助手` · 领域:Agent 开发
 
 ## 证据(README 行号)
 
 > L6:  An open-source multi-agent AI workbench for coding, structured workflows, and custom agent orchestration across Des
-> L36:  - Native **Desktop App** (Electron for macOS Apple Silicon & Intel, Windows x64 & ARM64, Linux AppImage / `.deb` /
-> L40:  - Connect **Anthropic, OpenAI, Google Gemini, DeepSeek, OpenRouter, Ollama**, or any OpenAI-compatible provider wi
+> L18: Instead of locking AI inside a single chat box or a single-purpose coding loop, Omnixa provides a unified local-fir
+> L42:  - Connect **Anthropic, OpenAI, Google Gemini, DeepSeek, OpenRouter, Ollama**, or any OpenAI-compatible provider wi
 
 ## 星数曲线
 
 ```mermaid
 xychart-beta
     title "keerzzz/Omnixa 星数(近 3 点)"
-    x-axis ["2026-11-29", "2026-12-17", "2026-12-28"]
+    x-axis ["2026-11-30", "2026-12-17", "2026-12-29"]
     y-axis "stars" 13 --> 16
     line [14, 15, 15]
 ```
 
-2026-11-29 14 → 2026-12-28 15（+1）
+2026-11-30 14 → 2026-12-29 15（+1）
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-11-29 · 置信度 high · 依据 README sha `9ccb4cc065aa` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-29 · 置信度 high · 依据 README sha `98d6339591c0` · [字段定义](../../DATASET.md)*

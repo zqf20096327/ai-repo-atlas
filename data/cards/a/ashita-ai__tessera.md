@@ -2,9 +2,9 @@
 
 ⭐ 16 · Go · NOASSERTION · 推送 2026-12-22 · [GitHub](https://github.com/ashita-ai/tessera) · [官网](https://ashita-ai.github.io/tessera/) · 组织维护
 
-**API/数据契约协调服务器：破坏性变更需消费者确认后才发布**
+**服务契约协调工具：让开发者和 AI agent 在发布前发现破坏性变更**
 
-自托管的服务契约协调系统：生产者发布 schema 契约（OpenAPI、GraphQL、gRPC、dbt、JSON Schema 统一规范化），消费者注册依赖；当出现破坏性变更时创建 proposal 并通知所有下游消费者，全部确认后才发布，非破坏性变更自动发布。提供服务依赖图、影响分析、兼容性模式（对齐 Kafka Schema Registry 语义）、数据质量保障、签名 Webhook 与审计日志，含 React Web UI 与 Git 仓库自动同步后台任务。AI 角色限于集成：agent 可注册为消费者并参与 proposal 流程。需 PostgreSQL，Redis 为可选缓存。
+Tessera 将代码、API 契约与线上流量映射起来，追踪服务间调用关系，在变更合入前识别破坏性改动并定位受影响的消费者。以单一静态 Go 二进制发布，内置 React + D3 UI、OpenAPI/gRPC/GraphQL/SLO 原生差异引擎、内嵌 MCP 服务器和可选 OpenTelemetry 接收器。本地零配置即可运行；通过 `tessera serve`（SQLite 或 PostgreSQL）可部署为共享注册表，支持跨仓库消费者追踪、漂移与影子 API 检测、原子 ChangeSets 和签名发布门。另提供 GitHub Action 在 PR 中发布评论。
 
 ## 筛选速览
 
@@ -20,39 +20,39 @@
 
 ## 能力要点
 
-- 破坏性变更的 proposal-acknowledgment 工作流，阻塞发布直至全部下游确认
-- 多格式 sync 适配器（OpenAPI/GraphQL/gRPC/dbt）统一规范化为 JSON Schema 做同一套 diff 与兼容性检查
-- 服务依赖图 API、递归下游影响分析与只追加审计日志
-- Git 仓库注册后自动 clone、发现 spec 并发布契约的后台同步 worker
+- 单一静态 Go 二进制，本地零配置运行（无服务器、数据库或运行中的应用依赖）
+- 内嵌 MCP 服务器：本地 stdio 8 个工具、共享注册表 9 个工具，供 AI coding agent 调用
+- OpenAPI/gRPC/GraphQL/SLO 四类协议原生差异引擎
+- 共享注册表模式支持漂移检测、影子/僵尸 API 识别与原子 ChangeSets
 
 ## 适用场景
 
-- 微服务团队协调 API schema 变更，避免下游在半夜被告警唤醒
-- 在发布前分析某字段变更会影响哪些下游服务与团队
-- 让 AI agent 在修改 schema 前查询契约并参与变更确认流程
+- 提交变更前确认会影响哪些下游服务消费者
+- 让 Claude Code/Cursor 等 agent 通过 MCP 追踪调用链并审查 diff
+- 在 CI 中通过 GitHub Action 检查 PR 的破坏性变更
+- 部署共享注册表协调多仓库团队的契约冻结与发布门
 
 ## 场景标签
 
- · 领域:数据/API 治理
+ · 领域:开发者工具/API 治理
 
 ## 证据(README 行号)
 
-> L18: When a producer publishes a breaking change, Tessera creates a proposal, notifies every registered consumer, and bl
-> L33: Tessera makes dependencies explicit and breaking changes coordinated. It works the same way regardless of source fo
-> L85: - **AI agent integration** — Agents register as consumers, check contracts before modifying schemas, and participat
+> L12: **Tessera maps service calls across code, API contracts, and live traffic so developers and coding agents can catch
+> L49: ## MCP for AI Agents
 
 ## 星数曲线
 
 ```mermaid
 xychart-beta
     title "ashita-ai/tessera 星数(近 2 点)"
-    x-axis ["2026-11-29", "2026-12-28"]
+    x-axis ["2026-11-30", "2026-12-29"]
     y-axis "stars" 15 --> 17
     line [16, 16]
 ```
 
-2026-11-29 16 → 2026-12-28 16（+0）
+2026-11-30 16 → 2026-12-29 16（+0）
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-10-30 · 置信度 mid · 依据 README sha `1bbd5f94fba6` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-29 · 置信度 mid · 依据 README sha `3480f87da338` · [字段定义](../../DATASET.md)*

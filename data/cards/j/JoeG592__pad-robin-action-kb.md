@@ -2,9 +2,9 @@
 
 ⭐ 16 · JavaScript · NOASSERTION · 推送 2026-11-28 · [GitHub](https://github.com/JoeG592/pad-robin-action-kb) · 个人维护
 
-**给 AI 助手用的 1,135 条 PAD Robin 动作参考知识库**
+**供 AI 助手使用的 PAD Robin 动作知识库：1,135 条可粘贴校验的动作参考**
 
-Power Automate Desktop（PAD）背后 Robin 脚本语言的粘贴验证参考库：收录 1,135 个动作（46 个模块），每条含模板、零错误粘贴进 Designer 的黄金示例、带类型的输入输出参数、同动作的其他选择器变体及 ON ERROR 处理信息；另有 44 种参数类型的语法参考、Classic 与 Power Fx 两个版本、456 条探针粘贴语料及部署/解决方案迁移指南。设计用法是通过系统提示词让模型做查表与替换而非代码生成。全部黄金示例已在 PAD 2.74 上重新粘贴验证，CC BY 4.0 许可。
+Power Automate Desktop 的 Robin 脚本语言参考知识库。因官方 Robin 文档已于 2021 年下线，该仓库提供 1,135 条动作（46 个模块）、44 种参数类型参考、经典版与 Power Fx 版两套数据，以及 456 条探针粘贴记录。使用方式为让模型做查表与填值而非生成代码：从 KB 选动作、复制 golden example、按 Type Reference 格式化参数。全部示例在 PAD 2.74 两个 build 上重新粘贴验证，零错误。附部署 KB 与 Solutions KB 两个流程运维指南，CC BY 4.0 许可。
 
 ## 筛选速览
 
@@ -20,40 +20,40 @@ Power Automate Desktop（PAD）背后 Robin 脚本语言的粘贴验证参考库
 
 ## 能力要点
 
-- 1,135 个 Robin 动作、46 个模块，黄金示例在 PAD 2.74 零错误粘贴验证
-- Classic 与 Power Fx 双版本知识库及对应系统提示词
-- 456 条探针粘贴语料记录 PAD 的实际接受/拒绝结果
-- 部署 KB 与 Solutions KB 覆盖 Flow API、Dataverse 与跨租户方案迁移
+- 1,135 条 Robin 动作记录，含模板、golden example、类型化参数与同动作的其他 selector 形式
+- 经典版与 Power Fx 版两套 KB 数据（各 1,135 条）
+- 456 条探针粘贴语料，全部在 PAD 2.74 上重新验证
+- 提供 PROMPT.md 系统提示词与部署/Solutions 两个补充知识库
 
 ## 适用场景
 
 - 让 AI 助手生成能直接粘贴进 PAD Designer 的桌面流程脚本
-- 查阅某动作的参数类型、枚举值与选择器变体
-- 为动作配置正确的 ON ERROR 错误处理
-- 用代码方式部署流程或在环境/租户间迁移 Power Platform 解决方案
+- 查询某动作的参数类型、枚举合法值与 ON ERROR 处理支持
+- 了解 Robin 语法规则（转义、变量引用、UNC 路径等）
+- 通过代码方式部署流程或在租户间迁移 Power Platform 解决方案
 
 ## 场景标签
 
-`知识库管理` · 领域:知识与检索
+ · 领域:RPA/开发者知识库
 
 ## 证据(README 行号)
 
+> L1: # PAD Robin Action Knowledge Base
 > L3: A paste-validated reference for the Robin scripting language behind Power Automate Desktop (PAD), built so AI assist
-> L17: |`PAD_Robin_ActionKB.json`|1,135 Robin actions across 46 modules. Every record has a template, a golden example tha
-> L19: |`PROMPT.md`|A system prompt that turns a model into a template filler over these two files. This is how the data i
+> L21: |`PROMPT.md`|A system prompt that turns a model into a template filler over these two files. This is how the data i
 
 ## 星数曲线
 
 ```mermaid
 xychart-beta
     title "JoeG592/pad-robin-action-kb 星数(近 6 点)"
-    x-axis ["2026-11-29", "2026-12-02", "2026-12-03", "2026-12-05", "2026-12-23", "2026-12-28"]
+    x-axis ["2026-11-30", "2026-12-02", "2026-12-03", "2026-12-05", "2026-12-23", "2026-12-29"]
     y-axis "stars" 10 --> 17
     line [11, 12, 14, 15, 16, 16]
 ```
 
-2026-11-29 11 → 2026-12-28 16（+5）
+2026-11-30 11 → 2026-12-29 16（+5）
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-11-20 · 置信度 high · 依据 README sha `4dd7c9049cca` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-29 · 置信度 high · 依据 README sha `98cd1a798844` · [字段定义](../../DATASET.md)*

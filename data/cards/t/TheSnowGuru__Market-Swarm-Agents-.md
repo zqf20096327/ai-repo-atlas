@@ -2,9 +2,9 @@
 
 ⭐ 28 · Python · GPL-3.0 · 推送 2026-12-27 · [GitHub](https://github.com/TheSnowGuru/Market-Swarm-Agents-) · [官网](https://hodlstock.com) · 个人维护
 
-**多代理加密货币交易框架，供交易者模拟训练代理**
+**多 AI 交易 Agent 框架：模拟并优化多种交易风格策略**
 
-面向金融市场策略的开源多代理交易框架，内置高频剥头皮、趋势跟随、相关性分析三类交易代理，由 Master Agent 监督各代理表现并分配资源。提供交互式 CLI 进行代理创建、特征选择、策略配置、训练与回测，支持 vectorbt 与 quantstats 做回测和绩效分析，JSON 版本化配置管理，MIT 许可。
+面向金融市场的多 Agent 交易框架：内置 Scalper、Trend Follower、Correlation 三类专职交易 Agent，由 Master Agent 监督各 Agent 表现并分配资源。提供交互式 CLI 引导完成特征选择、策略创建、Agent 训练与回测，回测基于 quantstats 和 vectorbt。安装方式为 git clone 源码后 pip 安装，通过 pytest 提供单元与集成测试。README 未给出具体机器学习模型名称，AI 能力以 Agent 架构描述为主。
 
 ## 筛选速览
 
@@ -20,39 +20,39 @@
 
 ## 能力要点
 
-- 多代理体系：Scalper/Trend Follower/Correlation 代理由 Master Agent 统一调度
-- 交互式 CLI 覆盖代理创建、策略开发、训练、回测全流程
-- 集成 pytest 测试框架与 vectorbt/quantstats 回测分析
-- 模块化架构支持策略与资源管理插件化扩展
+- 三类专职交易 Agent（Scalper/Trend Follower/Correlation）与 Master Agent 分层管理
+- 交互式 CLI 覆盖特征选择、策略创建、训练与回测流程
+- 集成 quantstats 与 vectorbt 进行回测与绩效分析
+- pytest 单元/集成测试与配置文件版本化管理
 
 ## 适用场景
 
-- 我想在模拟环境中训练和回测多风格交易代理
-- 我想通过 CLI 一步步创建和调优交易策略
-- 我想对比多个代理的表现并让主代理分配资源
+- 创建并训练不同交易风格的 Agent 做策略模拟
+- 对交易策略进行历史数据回测与绩效分析
+- 在统一框架下比较多个 Agent 的表现并分配资源
 
 ## 场景标签
 
-`金融量化` `多智能体` · 领域:Agent 开发
+`多智能体` `金融量化` · 领域:Agent 开发
 
 ## 证据(README 行号)
 
-> L6: This platform leverages advanced machine learning models and customizable trading strategies under a unified framewo
-> L16: - **Hierarchical Agent Management**: The Master Agent supervises individual agents, dynamically tracks their perfor
-> L12: The **Master Agent** oversees all these agents, ranks their performance, allocates resources, and ensures optimal o
+> L8: This platform leverages advanced machine learning models and customizable trading strategies under a unified framewo
+> L10: - **Scalper Agent**: Specializes in high-frequency trading, executing quick entries and exits to capture small mark
+> L17: - **Advanced Agent Ecosystem**: A sophisticated multi-agent system with specialized trading agents, each with uniqu
 
 ## 星数曲线
 
 ```mermaid
 xychart-beta
     title "TheSnowGuru/Market-Swarm-Agents- 星数(近 2 点)"
-    x-axis ["2026-12-10", "2026-12-28"]
+    x-axis ["2026-12-10", "2026-12-29"]
     y-axis "stars" 27 --> 29
     line [28, 28]
 ```
 
-2026-12-10 28 → 2026-12-28 28（+0）
+2026-12-10 28 → 2026-12-29 28（+0）
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-10 · 置信度 mid · 依据 README sha `9aba83d311e9` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-29 · 置信度 mid · 依据 README sha `b5ed7f4be57d` · [字段定义](../../DATASET.md)*

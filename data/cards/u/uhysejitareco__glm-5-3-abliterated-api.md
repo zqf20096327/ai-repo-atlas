@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "uhysejitareco/glm-5-3-abliterated-api 星数(近 2 点)"
-    x-axis ["2026-12-27", "2026-12-28"]
+    x-axis ["2026-12-27", "2026-12-29"]
     y-axis "stars" 51 --> 53
     line [52, 52]
 ```
 
-2026-12-27 52 → 2026-12-28 52（+0）
+2026-12-27 52 → 2026-12-29 52（+0）
 
 
 ---

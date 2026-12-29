@@ -42,6 +42,18 @@
 > L11: This project exposes safe MySQL introspection tools to Claude Desktop via MCP. Claude can explore databases, descri
 > L21: - MCP tools:
 
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "askdba/mysql-mcp-server 星数(近 2 点)"
+    x-axis ["2026-12-28", "2026-12-29"]
+    y-axis "stars" 47 --> 49
+    line [48, 48]
+```
+
+2026-12-28 48 → 2026-12-29 48（+0）
+
 
 ---
 *卡片 v1 · prompt 1.4 · 生成 2026-12-27 · 置信度 high · 依据 README sha `0df35500b556` · [字段定义](../../DATASET.md)*

@@ -41,6 +41,18 @@
 > L7: Most "awesome" lists are link dumps. This one is **annotated and verified**: every entry says *what it is and why it
 > L14: **456 curated links · 52 deep reading notes** (see `notes/`). Markers: 🆕 = released or updated in 2026 · ⚠️ = cavea
 
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "benchflow-ai/awesome-rl 星数(近 2 点)"
+    x-axis ["2026-12-28", "2026-12-29"]
+    y-axis "stars" 3 --> 5
+    line [4, 4]
+```
+
+2026-12-28 4 → 2026-12-29 4（+0）
+
 
 ---
 *卡片 v1 · prompt 1.4 · 生成 2026-12-27 · 置信度 high · 依据 README sha `fb7d01ed9ba8` · [字段定义](../../DATASET.md)*

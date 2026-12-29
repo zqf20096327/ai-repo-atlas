@@ -2,9 +2,9 @@
 
 ⭐ 15 · TypeScript · Apache-2.0 · 推送 2026-12-25 · [GitHub](https://github.com/meanllbrl/dreamcontext) · 个人维护
 
-**让 Claude/agent 以文件为“大脑”运行整个项目的 CLI 记忆层**
+**给创始人和团队用 Claude Code 管理项目全流程的上下文记忆层**
 
-面向把项目全过程跑在 AI agent 上的创始人和小团队：以本地 markdown/JSON 文件构建 _dream_context/ 结构化上下文，含知识库、PRD、任务与路线图、指标、白板、多人格辩论与团队同步。核心机制是 Capture（7 个 hook 自动记录）→ Sleep（agent 并行蒸馏为人类可读文件）→ Start ready（下个会话预加载上下文）。当前支持 Claude Code，声明 agent 无关设计；处于 v1.0 前活跃开发阶段，API 与命令可能变更。安装经 curl 脚本或 npm，需 Node.js ≥ 18。
+一个 Apache-2.0 的 CLI 与桌面应用，把项目知识、产品功能与 PRD、任务与路线图、实时指标存为人类和 agent 都可读的本地 markdown/JSON 文件。核心机制为记忆三段循环：Capture（7 种 hook 与书签自动记录决策）、Sleep（agent 并行把会话蒸馏为知识文件）、Start ready（下次会话预加载全部上下文，零工具调用）。提供团队同步（git-backed、ClickUp/GitHub 后端）、Council 多角色辩论、Whiteboard 协作白板。README 声明处于活跃开发期，v1.0 前 API 可能变动。
 
 ## 筛选速览
 
@@ -20,39 +20,39 @@
 
 ## 能力要点
 
-- 7 个 hook 自动捕获决策/约束，SessionStart 前注入全量上下文
-- Sleep 机制：三个并行专家 agent 将会话蒸馏为人类可读文件
-- 知识/PRD/任务/指标/白板/Council 多表面共用同一记忆引擎
-- 数据全部为本地 git 跟踪的 markdown/JSON，可用 Obsidian 打开为知识图谱
+- 7 种 hook 自动捕获决策、约束与发现（含子 agent 预算化简报）
+- Sleep 机制：3 个并行专家把会话蒸馏为人类可读知识文件
+- 上下文预加载至会话，零工具调用、本地即时召回不耗 token
+- git-backed 团队同步，支持 ClickUp/GitHub 任务后端
 
 ## 适用场景
 
-- 让 Claude Code 每次会话免重复探索代码库直接开工
-- 维护团队始终新鲜的 PRD、路线图与指标文档
-- 通过 git 同步把项目全貌共享给团队与各 agent
+- 让 Claude Code 每次会话都带着完整项目上下文开工
+- 让 agent 自动维护团队 PRD、路线图与知识库的时效性
+- 通过 Obsidian 知识图谱浏览和审计项目上下文
 
 ## 场景标签
 
-`Agent 记忆` `知识库管理` · 领域:Agent 开发
+`Agent 记忆` · 领域:Agent 开发
 
 ## 证据(README 行号)
 
-> L13:  Works with Claude Code today. Built agent-agnostic.
+> L9:  dreamcontext is the layer where your project actually lives — structured knowledge,
 > L56: - **Capture** — while you work, hooks and bookmarks record what matters — decisions, constraints, discoveries — wit
-> L115: > Requires **Node.js >= 18**. Currently supports **Claude Code**.
+> L115: > Requires **Node.js >= 18**. Full support for **Claude Code**; Codex and Antigravity chats run in the desktop app
 
 ## 星数曲线
 
 ```mermaid
 xychart-beta
     title "meanllbrl/dreamcontext 星数(近 2 点)"
-    x-axis ["2026-11-29", "2026-12-28"]
+    x-axis ["2026-11-30", "2026-12-29"]
     y-axis "stars" 14 --> 16
     line [15, 15]
 ```
 
-2026-11-29 15 → 2026-12-28 15（+0）
+2026-11-30 15 → 2026-12-29 15（+0）
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-10-31 · 置信度 high · 依据 README sha `187765b31b8a` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-29 · 置信度 high · 依据 README sha `fd326cdcc792` · [字段定义](../../DATASET.md)*

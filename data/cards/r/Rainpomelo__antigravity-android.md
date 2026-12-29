@@ -40,6 +40,18 @@ Antigravity CLI 的原生 Android 客户端，用 Kotlin 与 Jetpack Compose 构
 > L5: Antigravity CLI 的原生 Android 客户端（Jetpack Compose，ARM64）。
 > L15: - **双模式本地引擎与启动体验**：在手机本地通过 ACP 协议运行 Antigravity CLI，支持普通 / Root 模式切换与后台静默保活（从最近任务划掉即彻底停止）；冷启动配有流光胶囊阶段提示与 Gemini 星标滚
 
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "Rainpomelo/antigravity-android 星数(近 2 点)"
+    x-axis ["2026-12-28", "2026-12-29"]
+    y-axis "stars" 22 --> 24
+    line [23, 23]
+```
+
+2026-12-28 23 → 2026-12-29 23（+0）
+
 
 ---
 *卡片 v1 · prompt 1.4 · 生成 2026-12-27 · 置信度 high · 依据 README sha `316b11f5b37c` · [字段定义](../../DATASET.md)*

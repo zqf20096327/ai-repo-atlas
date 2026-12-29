@@ -40,6 +40,18 @@
 > L10: 面向 **AI Agent** 的浏览器取证与逆向分析 MCP / CLI 运行时，把浏览器控制、全量抓包、调用栈溯源、源码检索、真实断点调试和指纹/反调试观测直接交给 Claude Code、Codex、Cursor 等客户端。
 > L47: |`wdh mcp [选项]`|启动 stdio MCP 服务|
 
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "decrypthub/WebDecryptHub 星数(近 2 点)"
+    x-axis ["2026-12-28", "2026-12-29"]
+    y-axis "stars" 15 --> 17
+    line [16, 16]
+```
+
+2026-12-28 16 → 2026-12-29 16（+0）
+
 
 ---
 *卡片 v1 · prompt 1.4 · 生成 2026-12-27 · 置信度 high · 依据 README sha `8594c1812a98` · [字段定义](../../DATASET.md)*

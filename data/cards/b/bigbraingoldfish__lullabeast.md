@@ -2,15 +2,15 @@
 
 ⭐ 16 · Python · MIT · 推送 2026-12-22 · [GitHub](https://github.com/bigbraingoldfish/lullabeast) · [官网](https://lullabeast.ai) · 个人维护
 
-**门控多智能体开发流水线：用开源模型从想法自动产出可运行应用**
+**用本地/低价开源模型跑多 Agent 流水线生成可用 MVP 的工具**
 
-运行在 OpenClaw 运行时之上的自主开发流水线与仪表盘：用户用自然语言描述想法，planner/executor/reviewer 等六个 agent 按阶段对真实 git 仓库实施开发，步骤间由确定性、无 LLM 的 Python 门控脚本校验（文件清单、git diff、测试结果等），失败三次后升级回人工。模型无关，支持 OpenRouter 云端开源模型、单卡本地 llama.cpp 运行或混合模式。Docker Compose 部署，自称早期 beta，单用户工具，可靠完成小型单用途 web 应用，较大项目仍需人工打磨。
+Lullabeast 是单人开发的开源多 Agent 流水线：用户用自然语言描述想法，由 planner、executor、reviewer 等 Agent 在真实 git 仓库中分阶段构建并测试应用。每个阶段由纯 Python 门禁检查（测试存在且通过、文件删除须声明、超时重试），卡住的阶段会停止并交给用户处理。运行方式模型无关：可经 OpenRouter 用云模型、在本地 GPU 用 llama.cpp/Qwen 等，或混合使用。通过 Docker Compose 部署，带仪表盘管理队列、成本与监控；README 自述为 Beta、单机单用户工具。
 
 ## 筛选速览
 
 | 维度 | 判定 | 备注 |
 |---|---|---|
-| AI 角色 | `ai-ecosystem` | LLM/agent 周边工具 |
+| AI 角色 | `ai-native` | 本体是模型或模型工具 |
 | 许可风险 | `permissive` | MIT |
 | 部署形态 | `self-host` | docker 或自建部署 |
 | 模型依赖 | local-ok | 支持本地模型 |
@@ -20,39 +20,38 @@
 
 ## 能力要点
 
-- planner/executor/reviewer 循环 + 无 LLM 确定性门控脚本校验每步交接
-- 模型无关：OpenRouter 云端开源模型、本地 llama.cpp 或混合模式
-- 队列多项目、依赖感知、三重尝试后升级回人工
-- Docker 镜像内置固定版本的 OpenClaw/Python/Node/Chromium，仅需 Docker 与 API key
+- planner/executor/reviewer 多 Agent 分阶段流水线，每阶段有 Python 门禁与成本记录
+- 模型无关：OpenRouter 云模型、本地 llama.cpp/Qwen 或云本混合三种模式
+- Docker 镜像内置 OpenClaw、Python、Node、Chromium，仪表盘管理项目队列与成本
+- 带示例构建记录：阶段数、时长、模型费用与隐藏测试通过数逐项列出
 
 ## 适用场景
 
-- 用便宜开源模型把小想法自动做成可运行的 web 应用 MVP
-- 排队批量构建多个小型项目并跟踪依赖
-- 在单张 GPU 上全本地运行智能体开发流水线
+- 把一个产品想法交给流水线生成带测试的应用原型
+- 用本地开源权重模型低成本批量产出小型 Web 应用
+- 观察每个阶段的成本与门禁拦截记录以调优模型分配
 
 ## 场景标签
 
-`Agent 框架` `多智能体` `编码 Agent` `代码生成` · 领域:Agent 开发
+`多智能体` `编码 Agent` · 领域:Agent 开发
 
 ## 证据(README 行号)
 
-> L12: Lullabeast is an open-source, local-capable, autonomous development pipeline. Describe what you want to build in pl
-> L14: Lullabeast runs on OpenClaw and requires it: Lullabeast is the pipeline and dashboard, while the agents themselves 
-> L18: > **Early release, and honest about it.** Lullabeast reliably builds small, single-purpose webapps end to end, and 
+> L12: Lullabeast is an open-source pipeline, built by one person, that gets real, tested apps out of local and cheap open
+> L75: One orchestrator runs this loop and owns git: it commits and merges each phase the reviewer passes. The agents them
 
 ## 星数曲线
 
 ```mermaid
 xychart-beta
     title "bigbraingoldfish/lullabeast 星数(近 2 点)"
-    x-axis ["2026-11-29", "2026-12-28"]
+    x-axis ["2026-11-30", "2026-12-29"]
     y-axis "stars" 15 --> 17
     line [16, 16]
 ```
 
-2026-11-29 16 → 2026-12-28 16（+0）
+2026-11-30 16 → 2026-12-29 16（+0）
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-10-30 · 置信度 high · 依据 README sha `d7737bb7ad07` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-29 · 置信度 high · 依据 README sha `39456d5d4cc5` · [字段定义](../../DATASET.md)*

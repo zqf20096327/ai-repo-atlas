@@ -45,12 +45,12 @@ FlexBench 是一个文本语言模型基准测试框架，通过 Docker Compose 
 ```mermaid
 xychart-beta
     title "flexaihq/flexbench 星数(近 2 点)"
-    x-axis ["2026-11-29", "2026-12-28"]
+    x-axis ["2026-11-30", "2026-12-29"]
     y-axis "stars" 12 --> 14
     line [13, 13]
 ```
 
-2026-11-29 13 → 2026-12-28 13（+0）
+2026-11-30 13 → 2026-12-29 13（+0）
 
 
 ---

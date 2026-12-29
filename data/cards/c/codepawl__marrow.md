@@ -45,13 +45,13 @@ marrow 以 Blood 语言实现 PyTorch 兼容的张量、自动微分、神经网
 
 ```mermaid
 xychart-beta
-    title "codepawl/marrow 星数(近 2 点)"
-    x-axis ["2026-12-27", "2026-12-28"]
+    title "codepawl/marrow 星数(近 3 点)"
+    x-axis ["2026-12-27", "2026-12-28", "2026-12-29"]
     y-axis "stars" 4 --> 17
-    line [5, 16]
+    line [5, 16, 16]
 ```
 
-2026-12-27 5 → 2026-12-28 16（+11）
+2026-12-27 5 → 2026-12-29 16（+11）
 
 
 ---

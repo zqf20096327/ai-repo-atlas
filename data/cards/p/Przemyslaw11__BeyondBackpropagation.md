@@ -2,9 +2,9 @@
 
 ⭐ 16 · Python · MIT · 推送 2026-11-13 · [GitHub](https://github.com/Przemyslaw11/BeyondBackpropagation) · [官网](https://arxiv.org/abs/2511.01061) · 组织维护
 
-**无反向传播深度学习算法的硬件实测基准研究代码**
+**无反向传播深度学习算法的硬件实测基准研究代码库**
 
-PPAM 2026 论文的配套代码库，实现并对比 Forward-Forward、Cascaded Forward、Mono-Forward 三种免反向传播算法与调优后的 BP 基线：在 MNIST、Fashion-MNIST、CIFAR-10/100 上近千次运行，通过 NVML 以 5Hz 采集功耗、利用率与显存，测量能耗、时间、内存与 CO₂e。提供 YAML 配置、消融阶梯分析脚本与复现流程。能耗测量依赖 NVIDIA GPU 与 NVML；macOS 仅支持功能运行不记录能耗。面向科研复现者，Python 3.10 + PyTorch 2.4 环境。
+实现并基准测试三种无反向传播学习算法（Forward-Forward、Cascaded Forward、Mono-Forward），在 NVIDIA A100 上通过 NVML 以 5 Hz 采样记录功耗、利用率与内存，与同预算调优的 BP 基线在 MNIST、Fashion-MNIST、CIFAR-10/100 上对近 1000 次运行做对比；提供预注册的后续实验（G1/W1/G2）、消融阶梯分析脚本与实验配置目录，结果表格由发布的分析脚本生成。面向复现该研究或研究前向学习算法的科研人员。
 
 ## 筛选速览
 
@@ -20,39 +20,39 @@ PPAM 2026 论文的配套代码库，实现并对比 Forward-Forward、Cascaded 
 
 ## 能力要点
 
-- 实现 FF/CaFo/MF 三种免反向传播算法及 BP 基线
-- NVML 5Hz 硬件级能耗/功耗/显存测量（19,944 条测量记录）
-- 预注册的消融阶梯分析（BP→BP-DS→MF-Joint→MF）
-- 提供 BP/MF 匹配数据通过数协议的对比实验
+- 实现 FF、CaFo、Mono-Forward 三种 forward-only 算法及 BP 基线
+- NVML 5 Hz 硬件实测能耗、功耗、内存与 CO₂e 数据
+- 预注册实验协议（prereg/）与冻结分析输出（analysis/）
+- 提供消融阶梯与逐配置实验配置文件
 
 ## 适用场景
 
-- 复现论文中的免反向传播算法能耗基准实验
-- 在自己的 GPU 环境下训练并测量 Mono-Forward 模型
-- 研究梯度分离等结构因素对精度与能耗的影响
+- 复现论文中的能耗与精度对比实验
+- 在自己的架构上运行 forward-only 学习算法
+- 获取逐运行的能耗/内存测量记录做二次分析
 
 ## 场景标签
 
-`科研工具` · 领域:学习与行业
+`模型评测` `科研工具` · 领域:评测与运维
 
 ## 证据(README 行号)
 
-> L4:  Forward-Forward, Cascaded Forward and Mono-Forward measured on an NVIDIA A100
+> L31: Backpropagation (BP) keeps every activation in memory until a global backward sweep consumes it.
 > L34: hardware: across almost 1000 runs on MNIST, Fashion-MNIST, CIFAR-10 and CIFAR-100, every run is
-> L35: instrumented through NVML at 5 Hz for power, utilisation, clock and memory, and each algorithm is
+> L43: |Mono-Forward (MF)|no|layer-local cross-entropy through learned projections|MLPs|
 
 ## 星数曲线
 
 ```mermaid
 xychart-beta
     title "Przemyslaw11/BeyondBackpropagation 星数(近 2 点)"
-    x-axis ["2026-11-29", "2026-12-28"]
+    x-axis ["2026-11-30", "2026-12-29"]
     y-axis "stars" 15 --> 17
     line [16, 16]
 ```
 
-2026-11-29 16 → 2026-12-28 16（+0）
+2026-11-30 16 → 2026-12-29 16（+0）
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-10-30 · 置信度 mid · 依据 README sha `b7bae5bde12f` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-29 · 置信度 high · 依据 README sha `48ba255c7eec` · [字段定义](../../DATASET.md)*

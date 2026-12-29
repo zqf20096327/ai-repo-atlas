@@ -46,12 +46,12 @@ ComfyUI 自定义节点包，提供 HyperFlow INT8 Loader、HyperFlow LoRA 与 p
 ```mermaid
 xychart-beta
     title "BennyDaBall930/comfyui_hyperflow_int8_nodes 星数(近 2 点)"
-    x-axis ["2026-11-29", "2026-12-28"]
+    x-axis ["2026-11-30", "2026-12-29"]
     y-axis "stars" 43 --> 45
     line [44, 44]
 ```
 
-2026-11-29 44 → 2026-12-28 44（+0）
+2026-11-30 44 → 2026-12-29 44（+0）
 
 
 ---

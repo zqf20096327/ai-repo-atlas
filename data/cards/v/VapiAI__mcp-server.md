@@ -46,12 +46,12 @@ Vapi 官方提供的 Model Context Protocol 服务器，将 Vapi 平台能力以
 ```mermaid
 xychart-beta
     title "VapiAI/mcp-server 星数(近 2 点)"
-    x-axis ["2026-11-29", "2026-12-28"]
+    x-axis ["2026-11-30", "2026-12-29"]
     y-axis "stars" 57 --> 59
     line [58, 58]
 ```
 
-2026-11-29 58 → 2026-12-28 58（+0）
+2026-11-30 58 → 2026-12-29 58（+0）
 
 
 ---

@@ -42,6 +42,18 @@
 > L26: Behind it are more than 380 typed tools. The agent calls them one by one; none of them runs code the model writes.
 > L49: |**A model behind an API key**|DeepSeek, OpenRouter, Ollama on your computer, or any OpenAI-compatible server.|
 
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "sclMAX/MaxFCAgent 星数(近 2 点)"
+    x-axis ["2026-12-28", "2026-12-29"]
+    y-axis "stars" 2 --> 4
+    line [3, 3]
+```
+
+2026-12-28 3 → 2026-12-29 3（+0）
+
 
 ---
 *卡片 v1 · prompt 1.4 · 生成 2026-12-27 · 置信度 high · 依据 README sha `bd1e30d2d3e8` · [字段定义](../../DATASET.md)*

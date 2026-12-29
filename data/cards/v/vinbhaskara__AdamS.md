@@ -46,12 +46,12 @@ PyTorch 实现，提供论文《Exploiting Uncertainty of Loss Landscape for Sto
 ```mermaid
 xychart-beta
     title "vinbhaskara/AdamS 星数(近 2 点)"
-    x-axis ["2026-11-29", "2026-12-28"]
+    x-axis ["2026-11-30", "2026-12-29"]
     y-axis "stars" 15 --> 17
     line [16, 16]
 ```
 
-2026-11-29 16 → 2026-12-28 16（+0）
+2026-11-30 16 → 2026-12-29 16（+0）
 
 
 ---

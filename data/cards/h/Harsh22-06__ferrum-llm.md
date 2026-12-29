@@ -41,6 +41,18 @@
 > L8: Runs **Qwen2/2.5/3**, **Llama-3**, and **Gemma 1/2/3** (including **native Gemma-3 SigLIP vision**) on **Apple Metal
 > L16: ## Install (Apple Silicon)
 
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "Harsh22-06/ferrum-llm 星数(近 2 点)"
+    x-axis ["2026-12-28", "2026-12-29"]
+    y-axis "stars" 2 --> 4
+    line [3, 3]
+```
+
+2026-12-28 3 → 2026-12-29 3（+0）
+
 
 ---
 *卡片 v1 · prompt 1.4 · 生成 2026-12-27 · 置信度 high · 依据 README sha `a9722217b6d5` · [字段定义](../../DATASET.md)*

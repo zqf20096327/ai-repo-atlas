@@ -41,6 +41,18 @@
 > L5: `xpu-fast-ops` closes a critical systems gap in the PyTorch XPU / ComfyUI ecosystem: bringing near-roofline **INT8 C
 > L39: - **Drop-In ComfyUI / `comfy-kitchen` Backend**: Covers **100% of `comfy-kitchen`'s 5 `input_act` modes** (`none`, 
 
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "chaster987/xpu-fast-ops 星数(近 2 点)"
+    x-axis ["2026-12-28", "2026-12-29"]
+    y-axis "stars" 2 --> 4
+    line [3, 3]
+```
+
+2026-12-28 3 → 2026-12-29 3（+0）
+
 
 ---
 *卡片 v1 · prompt 1.4 · 生成 2026-12-27 · 置信度 high · 依据 README sha `30f8f355ade8` · [字段定义](../../DATASET.md)*

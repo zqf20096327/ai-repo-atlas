@@ -41,6 +41,18 @@
 > L36: 1. **Ingestion**: when a PDF is added or updated in Google Drive, the file is downloaded, its text is extracted and
 > L45: |AI models|OpenAI (chat, transcription, image analysis, embeddings)|
 
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "abderrahmane-staili/AI-Powered-Customer-Support-Agent 星数(近 2 点)"
+    x-axis ["2026-12-28", "2026-12-29"]
+    y-axis "stars" 12 --> 14
+    line [13, 13]
+```
+
+2026-12-28 13 → 2026-12-29 13（+0）
+
 
 ---
 *卡片 v1 · prompt 1.4 · 生成 2026-12-27 · 置信度 high · 依据 README sha `ce28a4d4841f` · [字段定义](../../DATASET.md)*

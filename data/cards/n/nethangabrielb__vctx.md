@@ -44,13 +44,13 @@ VCTX 是一个面向编码 agent 的上下文管理插件：将较早的对话�
 
 ```mermaid
 xychart-beta
-    title "nethangabrielb/vctx 星数(近 2 点)"
-    x-axis ["2026-12-27", "2026-12-28"]
+    title "nethangabrielb/vctx 星数(近 3 点)"
+    x-axis ["2026-12-27", "2026-12-28", "2026-12-29"]
     y-axis "stars" 36 --> 40
-    line [37, 39]
+    line [37, 39, 39]
 ```
 
-2026-12-27 37 → 2026-12-28 39（+2）
+2026-12-27 37 → 2026-12-29 39（+2）
 
 
 ---

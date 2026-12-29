@@ -41,6 +41,18 @@
 > L64: - Claude Code, on a Pro subscription or
 > L86: Both sleeves — and the shared Monitor safety net — are just **Claude
 
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "RenwayAILab/automated-ai-trading-bot 星数(近 2 点)"
+    x-axis ["2026-12-28", "2026-12-29"]
+    y-axis "stars" 2 --> 4
+    line [3, 3]
+```
+
+2026-12-28 3 → 2026-12-29 3（+0）
+
 
 ---
 *卡片 v1 · prompt 1.4 · 生成 2026-12-27 · 置信度 high · 依据 README sha `b5b0874e2e06` · [字段定义](../../DATASET.md)*

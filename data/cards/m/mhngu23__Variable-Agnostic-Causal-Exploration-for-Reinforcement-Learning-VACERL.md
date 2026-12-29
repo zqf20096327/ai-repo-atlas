@@ -46,12 +46,12 @@ ECML PKDD 2024 论文《Variable Agnostic Causal Exploration for Reinforcement L
 ```mermaid
 xychart-beta
     title "mhngu23/Variable-Agnostic-Causal-Exploration-for-Reinforcement-Learning-VACERL 星数(近 2 点)"
-    x-axis ["2026-12-25", "2026-12-28"]
+    x-axis ["2026-12-25", "2026-12-29"]
     y-axis "stars" 9 --> 11
     line [10, 10]
 ```
 
-2026-12-25 10 → 2026-12-28 10（+0）
+2026-12-25 10 → 2026-12-29 10（+0）
 
 
 ---

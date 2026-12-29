@@ -38,6 +38,18 @@
 > L2: A Deep Learning project for detecting Age and Gender developed using Python and ML.
 > L6: You need Python 3 and a webcam.
 
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "nixrajput/age-gender-detector-python 星数(近 2 点)"
+    x-axis ["2026-12-28", "2026-12-29"]
+    y-axis "stars" 10 --> 12
+    line [11, 11]
+```
+
+2026-12-28 11 → 2026-12-29 11（+0）
+
 
 ---
 *卡片 v1 · prompt 1.4 · 生成 2026-12-27 · 置信度 high · 依据 README sha `d49fc0b82077` · [字段定义](../../DATASET.md)*

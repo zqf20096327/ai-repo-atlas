@@ -41,6 +41,18 @@
 > L13: The face turns in 3D, blinks, smiles, laughs, talks in 42 languages and pulls faces. Its dots can rain in, shatter,
 > L152: |1|`decode.rs`, `finder.rs`, `photo.rs`|Reads the photo, finds the face and 478 landmarks on it with three small n
 
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "nullkelvin/mascaron 星数(近 2 点)"
+    x-axis ["2026-12-28", "2026-12-29"]
+    y-axis "stars" 7 --> 9
+    line [8, 8]
+```
+
+2026-12-28 8 → 2026-12-29 8（+0）
+
 
 ---
 *卡片 v1 · prompt 1.4 · 生成 2026-12-27 · 置信度 high · 依据 README sha `d48443e642bf` · [字段定义](../../DATASET.md)*

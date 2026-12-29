@@ -46,13 +46,13 @@
 
 ```mermaid
 xychart-beta
-    title "wyldfyre-ai/cbrowser 星数(近 2 点)"
-    x-axis ["2026-11-29", "2026-12-28"]
+    title "wyldfyre-ai/cbrowser 星数(近 3 点)"
+    x-axis ["2026-11-30", "2026-12-28", "2026-12-29"]
     y-axis "stars" 18 --> 21
-    line [19, 20]
+    line [19, 20, 20]
 ```
 
-2026-11-29 19 → 2026-12-28 20（+1）
+2026-11-30 19 → 2026-12-29 20（+1）
 
 
 ---

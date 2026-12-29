@@ -46,12 +46,12 @@ Go 编写的 CLI，基于 git worktree 与 merge-tree 并行运行多个 AI 编�
 ```mermaid
 xychart-beta
     title "surya-koritala/sigbound 星数(近 3 点)"
-    x-axis ["2026-11-29", "2026-12-20", "2026-12-28"]
+    x-axis ["2026-11-30", "2026-12-20", "2026-12-29"]
     y-axis "stars" 35 --> 38
     line [37, 36, 36]
 ```
 
-2026-11-29 37 → 2026-12-28 36（-1）
+2026-11-30 37 → 2026-12-29 36（-1）
 
 
 ---

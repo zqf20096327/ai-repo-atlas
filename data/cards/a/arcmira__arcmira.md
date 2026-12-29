@@ -2,15 +2,15 @@
 
 ⭐ 16 · TypeScript · Apache-2.0 · 推送 2026-12-27 · [GitHub](https://github.com/arcmira/arcmira) · [官网](https://arcmira.com) · 组织维护
 
-**Arcmira 官方 TypeScript SDK/CLI：搜索 YouTube 转录与品牌提及**
+**为 AI agent 与终端提供 YouTube 语音内容检索、转录与监控**
 
-Arcmira 平台的官方 TypeScript/JavaScript SDK 与 CLI：通过 API 拉取 YouTube 转录文本（含时间戳）、按说话人/公司/频道/日期搜索语音片段、读取实体提及、频道赞助商与推荐内容，并支持设置公司提及监控（邮件/Slack/webhook 告警）。需 ARCMIRA_API_KEY，功能受积分与付费计划限制（免费 1,000 积分/月，付费自 $20/月起）。提供 MCP server 供 AI agent 接入，支持 Claude Code、Cursor 等。零运行时依赖，Node.js 18+。
+Arcmira 是面向口语网络内容的搜索引擎，提供 YouTube 精确引文检索（带说话人、频道、日期与时间戳观看链接）、按说话人过滤、实体提及动量对比、赞助/自然推荐区分、负面提及检索、关键词实时监控（邮件/Slack/签名 webhook），以及对任意公开 YouTube 视频的按需转录。以 npm 全局 CLI 分发，零运行时依赖，Apache-2.0 许可；免费档每月 600 credits，付费档按 credits 计费。
 
 ## 筛选速览
 
 | 维度 | 判定 | 备注 |
 |---|---|---|
-| AI 角色 | `ai-ecosystem` | LLM/agent 周边工具 |
+| AI 角色 | `ai-native` | 本体是模型或模型工具 |
 | 许可风险 | `permissive` | Apache-2.0 |
 | 部署形态 | `library` | 以包/库形式分发 |
 | 模型依赖 | — | README 未给出锁定关系 |
@@ -20,39 +20,39 @@ Arcmira 平台的官方 TypeScript/JavaScript SDK 与 CLI：通过 API 拉取 Yo
 
 ## 能力要点
 
-- 带时间戳的 YouTube/播客转录文本搜索与拉取
-- 公司提及监控与邮件/Slack/webhook 告警
-- 实体提及、频道赞助商、有机推荐查询
-- MCP server 供 AI agent 调用（npx arcmira setup）
+- 精确引文检索，返回说话人、频道、日期与时间戳观看链接
+- 实体提及动量对比（accelerating/flat/fading/none 标签）
+- 任意公开 YouTube 视频的说话人标注转录（免费档 600 credits/mo）
+- 本地剪辑 MP4 至 1080p，视频不经 Arcmira 服务器
 
 ## 适用场景
 
-- 调研某公司或产品在 YouTube/播客中被提及的内容
-- 为 AI agent 接入带时间戳的转录搜索能力
-- 监控自家或竞品公司的媒体提及与告警
+- 追踪投资论点关键词、创始人、投资人在 YouTube 播客中的提及趋势
+- 监控品牌被自然推荐还是付费广告朗读
+- 检索竞品负面口碑作为外联切入点
+- 为任意公开 YouTube 视频获取带说话人标签的转录文本
 
 ## 场景标签
 
- · 领域:媒体监测/搜索服务
+`金融量化` `语音识别` `语义搜索` · 领域:知识与检索
 
 ## 证据(README 行号)
 
-> L3: Pull YouTube transcripts, search spoken passages, and monitor company mentions with Arcmira. Results include timesta
-> L97: For tasks such as "pull YouTube transcripts", "find quotes with timestamps", "research podcast sponsors", or "monit
-> L122: Zero runtime dependencies. Node.js 18+ supports ESM and CommonJS. Deno installation. For Workers, pass your API ke
+> L9:  Search, transcribe, and monitor YouTube with exact quotes, speaker attribution, momentum, dates, and a link to the 
+> L233: Supported agents in `arcmira setup` include Claude Code, Codex, Antigravity, Gemini CLI, Grok Build (Cursor & CLI)
 
 ## 星数曲线
 
 ```mermaid
 xychart-beta
     title "arcmira/arcmira 星数(近 4 点)"
-    x-axis ["2026-11-29", "2026-12-14", "2026-12-16", "2026-12-28"]
+    x-axis ["2026-11-30", "2026-12-14", "2026-12-16", "2026-12-29"]
     y-axis "stars" 15 --> 18
     line [16, 17, 16, 16]
 ```
 
-2026-11-29 16 → 2026-12-28 16（+0）
+2026-11-30 16 → 2026-12-29 16（+0）
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-10-26 · 置信度 high · 依据 README sha `2681432cc4a8` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-29 · 置信度 high · 依据 README sha `48897c290d12` · [字段定义](../../DATASET.md)*

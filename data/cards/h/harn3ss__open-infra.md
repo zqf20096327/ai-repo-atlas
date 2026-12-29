@@ -2,9 +2,9 @@
 
 ⭐ 16 · Go · Apache-2.0 · 推送 2026-12-27 · [GitHub](https://github.com/harn3ss/open-infra) · 个人维护
 
-**自托管 AWS 兼容云平台：用自有硬件运行 25+ AWS 风格服务**
+**自托管 AWS 兼容云平台：在自己硬件上提供 AWS 式服务面**
 
-部署在自有 Linux 硬件上的云平台，在 Kubernetes/GitOps（k3s + Argo CD + Crossplane）之上提供 AWS 形态的服务面：S3（MinIO）、RDS（CloudNativePG/Babelfish）、DynamoDB（FerretDB）、Lambda（Knative）、EC2 式 VM（KubeVirt）、Step Functions、IAM 等 25+ 映射，另含 Bedrock/SageMaker 对应的 GPU 推理与训练（Ollama、GPU batch Job，多项标注 experimental）。三种使用面：infra.yaml/GitOps、Web 控制台、Terraform provider；可选 AWS-SDK shim 以 SigV4 应答未修改的 AWS CLI/SDK。未覆盖的 AWS 服务返回 501。面向无法采用超大规模云的学校、医院、地方政府等。非 AI 基础设施本身，AI 推理是其中功能之一。
+一个运行在自有硬件上的自托管云平台，对外同时提供两种使用面：一是通过环境变量将现有 AWS CLI、SDK、Terraform、CloudFormation 指向内置 shim，以 SigV4 认证按 AWS 协议响应（S3、RDS、DynamoDB、Lambda、IAM 等 25+ 服务，未经适配的服务返回 501）；二是编写 infra.yaml 由 GitOps（k3s + Argo CD）调和出应用、数据库、存储、队列等资源。底层复用 MinIO、CloudNativePG、Knative 等项目，安全控制以 NIST SP 800-53 为目标，部分能力标注为实验性。
 
 ## 筛选速览
 
@@ -16,43 +16,44 @@
 | 模型依赖 | local-ok | 支持本地模型 |
 | 硬件要求 | — | 无带数字的原话,不猜 |
 | 安装摩擦 | `low` | 无编译、无系统依赖或容器化 |
-| 成熟度 | `idea` | |
+| 成熟度 | — | 结构信号不足 |
 
 ## 能力要点
 
-- AWS wire protocol shim：SigV4 认证、真实后端、兼容探针验证
-- infra.yaml 声明意图，GitOps 自动协调，无需手写 Kubernetes
-- 25+ AWS 服务概念映射（S3/RDS/DynamoDB/Lambda/Step Functions/IAM 等）
-- GPU 推理与训练：Ollama 后端 kind:Model、SageMaker 系列（多项 experimental）
+- AWS shim 以 SigV4 认证响应未修改的 AWS CLI/SDK/Terraform/CloudFormation
+- infra.yaml 声明式 GitOps，无需手写 Kubernetes
+- 支持 GPU 推理（kind: Model，基于 Ollama）与训练任务等 25+ 服务映射
+- 以 NIST SP 800-53 控制族为设计目标，附审计日志与控制台
 
 ## 适用场景
 
-- 在学校/医院/政府等自有硬件上运行 AWS 形态的私有云
-- 让现有 AWS CLI/SDK/Terraform/CloudFormation 工具不改代码接入自有基础设施
-- 在自有 GPU 节点上运行托管式模型推理（Ollama 后端）
+- 学校、医院、政府等需将数据留在自有边界的机构搭建云式基础设施
+- 用现有 AWS 工具链管理自有服务器上的资源
+- 在本地硬件上运行托管数据库、对象存储与队列
+- 以 Terraform 将平台资源纳入更广泛的 IaC 资产管理
 
 ## 场景标签
 
- · 领域:云计算/基础设施
+ · 领域:云基础设施/自托管平台
 
 ## 证据(README 行号)
 
 > L7: > A **self-hosted cloud that speaks AWS**, running entirely inside your own trust boundary.
-> L93: |Bedrock|managed inference (`kind: Model`)|Ollama on GPU + NVIDIA device plugin|
-> L48: **Who it's for.** Organisations that need cloud-style infrastructure but can't justify — or safely
+> L95: |Bedrock|managed inference (`kind: Model`)|Ollama on GPU + NVIDIA device plugin|
+> L129: **Hardware.** One or more Linux boxes (**amd64**). A single box runs everything in `dev` mode; **3+
 
 ## 星数曲线
 
 ```mermaid
 xychart-beta
     title "harn3ss/open-infra 星数(近 2 点)"
-    x-axis ["2026-11-29", "2026-12-28"]
+    x-axis ["2026-11-30", "2026-12-29"]
     y-axis "stars" 15 --> 17
     line [16, 16]
 ```
 
-2026-11-29 16 → 2026-12-28 16（+0）
+2026-11-30 16 → 2026-12-29 16（+0）
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-10-31 · 置信度 high · 依据 README sha `99bea7d46104` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-29 · 置信度 high · 依据 README sha `498056c6b775` · [字段定义](../../DATASET.md)*

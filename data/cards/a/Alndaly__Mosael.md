@@ -2,9 +2,9 @@
 
 ⭐ 16 · Python · NOASSERTION · 推送 2026-12-25 · [GitHub](https://github.com/Alndaly/Mosael) · [官网](https://mosael.com) · 个人维护 · 中文 README
 
-**本地优先的桌面 AI 视频创作软件：生成、剪辑、配音一站式**
+**给个人创作者的本地优先 AI 视频创作桌面软件**
 
-面向 Mac/Windows 的 Electron 桌面应用，覆盖文本到视频/图像/音乐生成、多轨时间线剪辑与字幕、本地声音克隆与配音对口型、数字人说话视频、3D 预演与 Blender 交换、节点式工作流自动化，以及发布到抖音/B站等平台。模型能力来自用户自带的 API key（Seedance、Kling、Veo、Wan 等）或本机/LAN 的 ComfyUI 服务器，项目与媒体默认保存在本地。提供 macOS/Windows 安装包，个人非商业使用免费。
+macOS/Windows 桌面应用，覆盖从生成到发布的流程：接入用户自有 API key 或 ComfyUI 生成视频/图像/音乐，多轨时间线剪辑、转录式剪辑与字幕，本地声音克隆配音与口型同步，数字人照片说话，节点画布工作流自动化，以及向抖音/TikTok/B 站等平台发布。项目与媒体默认保存在本机；安装包即装即用，AI 功能需先在设置中添加模型连接。个人非商业使用免费。
 
 ## 筛选速览
 
@@ -20,39 +20,40 @@
 
 ## 能力要点
 
-- AI 生成 + 多轨剪辑 + 配音对口型 + 数字人 + 工作流自动化 + 发布的一体化桌面应用
-- 接入自带 API key 的多家模型供应商或本机 ComfyUI（工作流可作为模型和工具使用）
-- 本地声音克隆（F5-TTS / Fish Speech）与本地转录（FunASR、sherpa-onnx、WhisperX）
-- 导出时写入符合中国规范的 AIGC 标识
+- 自带 API key 接入 Seedance、Kling、Veo、Wan 等视频模型，不转售额度
+- 本地声音克隆（F5-TTS/Fish Speech）配音、翻译与口型同步流水线模板
+- ComfyUI 客户端：已保存工作流变为可调用的模型与工具，附模型/工作流库
+- 导出自动写入 AIGC 隐式标签，符合中国合成内容标注规则
 
 ## 适用场景
 
-- 用自带 API key 或本地 ComfyUI 生成并剪辑视频
-- 把播客或长视频转录、翻译、克隆配音并做对口型处理
-- 用模板把产品照片自动做成带解说的竖版短视频
-- 从选题到脚本、分镜、成片并一键发布到多平台
+- 用自己的模型账号从产品图生成带货口播短视频
+- 将长视频翻译配音并做口型同步后多平台分发
+- 把长访谈/直播切成带字幕的竖屏切片
+- 用节点画布把模型与工具串成自动化工作流
 
 ## 场景标签
 
-`视频生成` `语音合成` `图像生成` `语音识别` · 领域:内容生成
+`视频生成` `图像生成` `语音合成` · 领域:内容生成
 
 ## 证据(README 行号)
 
 > L18: Mosael is a desktop app that takes a video from idea to upload: **AI generation, a multi-track editor, voice clonin
-> L68: AI Studio generates images, video, music and sound effects from text, a first and last frame or reference images. P
+> L66: ### AI video, image and music generation with your own API keys
+> L171: |Video|Volcengine Ark (Seedance), Kuaishou Kling, Google (Veo), Alibaba Bailian (Wan), MiniMax (Hailuo), Evolink (
 
 ## 星数曲线
 
 ```mermaid
 xychart-beta
     title "Alndaly/Mosael 星数(近 5 点)"
-    x-axis ["2026-11-29", "2026-12-06", "2026-12-10", "2026-12-16", "2026-12-28"]
+    x-axis ["2026-11-30", "2026-12-06", "2026-12-10", "2026-12-16", "2026-12-29"]
     y-axis "stars" 15 --> 19
     line [17, 18, 17, 16, 16]
 ```
 
-2026-11-29 17 → 2026-12-28 16（-1）
+2026-11-30 17 → 2026-12-29 16（-1）
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-10-30 · 置信度 mid · 依据 README sha `0923e8788c88` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-29 · 置信度 mid · 依据 README sha `024f9bc34c33` · [字段定义](../../DATASET.md)*

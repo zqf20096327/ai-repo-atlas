@@ -1,10 +1,10 @@
 # knows-cloud/paperless-iq
 
-⭐ 16 · Python · NOASSERTION · 推送 2026-12-27 · [GitHub](https://github.com/knows-cloud/paperless-iq) · 组织维护
+⭐ 16 · Python · NOASSERTION · 推送 2026-12-27 · [GitHub](https://github.com/knows-cloud/paperless-iq) · 个人维护
 
-**Paperless-NGX 的自托管 AI 附加组件：元数据建议与文档对话**
+**为 Paperless-NGX 加装 LLM 元数据标注与 RAG 文档问答**
 
-连接既有 Paperless-NGX 实例的 LLM 附加组件：读取文档 OCR 文本（或视觉模型转录扫描件），生成标题、标签、往来方、文档类型、存储路径与自定义字段的结构化建议，经审批队列写入；提供基于 RAG 的多轮对话式文档检索，带长期记忆与多语言重排。支持 Ollama、Amazon Bedrock、Anthropic、OpenAI 四类提供方，向量存储用 ChromaDB 或 Qdrant，可完全离线运行。面向自托管 Paperless-NGX 用户，尤其是非英语档案场景。
+连接已有 Paperless-NGX 实例的外挂服务：LLM 读取文档 OCR 文本生成结构化元数据建议（标题、标签、往来方、类型、日期、自定义字段），全部经审批队列人工确认后才写入；另提供基于 ChromaDB/Qdrant 的对话式检索 Discovery，带来源引用、会话压缩与长期记忆。支持 Ollama、Amazon Bedrock、Anthropic、OpenAI 四类后端，可完全离线运行（Ollama+本地向量库）。针对扫描件提供视觉模型两阶段转录分析，输出语言可独立配置，界面含英德法西意日六种语言。
 
 ## 筛选速览
 
@@ -20,40 +20,40 @@
 
 ## 能力要点
 
-- LLM 生成结构化元数据建议，经审批队列（可编辑、批量、堆叠）后写入
-- 视觉两阶段流水线处理 OCR 效果差的图像型 PDF
-- RAG 对话式文档检索：内联引用、长期记忆、多语言重排（bge-reranker-v2-m3）
-- 四类 LLM 提供方可切换，索引嵌入自动迁移，可完全离线（Ollama+本地向量库）
+- OCR 文本→结构化元数据建议，审批队列批量通过/拒绝后才写入
+- ChromaDB/Qdrant 混合检索（dense+sparse + Reciprocal Rank Fusion）与跨编码器重排
+- 智能实体选择：向量相似度筛出相似文档作为 prompt 范例，收窄候选标签/往来方列表
+- 四类 LLM 后端可在线切换，嵌入自动迁移，凭据 Fernet 加密
 
 ## 适用场景
 
-- 给 Paperless-NGX 档案自动生成标签、标题等元数据并人工审核
-- 用自然语言对话检索整个文档档案并获得带引用的回答
-- 处理扫描质量差、OCR 无文本的图像型 PDF
-- 非英语（德/法/西/意等）文档档案的元数据与检索
+- 为自托管的 Paperless-NGX 档案自动生成标题、标签等元数据
+- 用自然语言提问并在整份文档库中检索带引用的回答
+- 对 OCR 失效的纯图像扫描件用视觉模型转录并分析
+- 德语等非英语文档库的多语言元数据与检索
 
 ## 场景标签
 
-`RAG` `文档问答` · 领域:知识与检索
+`文档问答` `RAG` · 领域:知识与检索
 
 ## 证据(README 行号)
 
+> L3: **Add LLM intelligence to your Paperless-NGX — self-hosted, privacy-first, and built for non-English archives.**
 > L5: Paperless IQ connects to your existing Paperless-NGX instance and gives it a brain: an LLM reads every document, sug
-> L33: Every document is sent to the LLM with its OCR text. The LLM returns structured JSON: title, tags, correspondent, d
-> L94: |**Ollama** (local)|✓|✓|
+> L103: |Provider|Completions|Embeddings|
 
 ## 星数曲线
 
 ```mermaid
 xychart-beta
     title "knows-cloud/paperless-iq 星数(近 2 点)"
-    x-axis ["2026-11-29", "2026-12-28"]
+    x-axis ["2026-11-30", "2026-12-29"]
     y-axis "stars" 15 --> 17
     line [16, 16]
 ```
 
-2026-11-29 16 → 2026-12-28 16（+0）
+2026-11-30 16 → 2026-12-29 16（+0）
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-10-30 · 置信度 high · 依据 README sha `cf9ee816cc67` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-29 · 置信度 high · 依据 README sha `bfb426f92b5a` · [字段定义](../../DATASET.md)*

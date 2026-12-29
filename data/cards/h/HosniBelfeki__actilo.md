@@ -2,9 +2,9 @@
 
 ⭐ 16 · Go · MIT · 推送 2026-12-26 · [GitHub](https://github.com/HosniBelfeki/actilo) · [官网](https://actilo.github.io) · 个人维护
 
-**面向桌面用户的语音/屏幕 computer-use agent，单 Go 二进制**
+**桌面语音/屏幕 agent：用自然语言让 PC 替你操作**
 
-Go 编写的桌面计算机操作 agent：读取屏幕截图、活动窗口与辅助功能树，由模型流式输出逐行命令，驱动点击、输入、滚动，并即时执行首行。提供 Drive/Background/Guide/Dry run 四种模式、代码级安全门（危险步骤批准、出站白名单、密钥脱敏、HUD 防护）、本机 CPU 语音（Phonon TTS）与可配置 STT。分发为 Windows/macOS/Linux 安装包及 Docker 沙箱，另有 MCP server 与 TypeScript/Python SDK。
+以单个 Go 二进制分发的桌面计算机使用（computer-use）agent：截取屏幕、读取辅助功能树后，由模型流式生成逐行命令并执行点击、输入、滚动等操作。支持 Drive/Background/Guide/Dry run 四种模式，安全检查（风险步骤审批、出口白名单、密钥脱敏、HUD 防护）写在代码层而非提示词。支持任意模型供应商、设备端英文语音合成、外部语音识别服务器，内置 MCP server 与 TypeScript/Python SDK。提供 Windows/macOS/Linux 安装包与 Docker 沙箱。
 
 ## 筛选速览
 
@@ -20,39 +20,39 @@ Go 编写的桌面计算机操作 agent：读取屏幕截图、活动窗口与�
 
 ## 能力要点
 
-- 单 Go 二进制（5/10/4 MB），无 Python/Electron 运行时
-- 四模式执行，Dry run 只规划不改动真实系统
-- 代码级安全：风险步骤批准、egress 白名单、Esc 两下接管停止
-- MCP server 与 TypeScript/Python SDK，支持本机 Ollama
+- 单 Go 二进制（4–10 MB），无 Python/Node/Electron 运行时
+- 四种模式含 Dry run：仅规划并标记动作、不实际执行
+- 代码级安全门：审批、出口 allowlist、秘钥脱敏、双击 Esc 接管
+- MCP server 及 TypeScript/Python SDK 可供其他 agent 集成
 
 ## 适用场景
 
-- 用语音或文字让 agent 代为操作桌面应用完成任务
-- 用 Dry run 模式在不改动系统的前提下预演操作步骤
-- 通过 Docker 虚拟桌面安全试用 computer-use agent
+- 用语音让电脑自动整理报销单、填表、发邮件
+- 让 agent 代为执行浏览器与桌面重复操作，随时接管
+- 在 Dry run 下先预览动作再决定是否放行
 
 ## 场景标签
 
-`GUI 自动化` `语音 Agent` · 领域:效率与自动化
+`GUI 自动化` · 领域:效率与自动化
 
 ## 证据(README 行号)
 
-> L50: Actilo sees your screen, understands what you ask, and acts: it clicks, types and scrolls while you watch. The mode
-> L55: - **Any model.** OpenAI, Anthropic, Google Gemini and Gemini Live, OpenRouter, Vercel AI Gateway, Ollama on your ow
-> L57: - **Safety in code, not in the prompt.** Approval for risky steps, an egress allowlist, secret redaction, and a HUD
+> L5:  The open-source voice and screen agent for your desktop, and an alternative to OpenAI Skydive that also runs on Win
+> L66: Actilo sees your screen, understands what you ask, and acts: it clicks, types and scrolls while you watch. The mode
+> L71: - **Any model.** OpenAI, Anthropic, Google Gemini and Gemini Live, OpenRouter, Vercel AI Gateway, Ollama on your ow
 
 ## 星数曲线
 
 ```mermaid
 xychart-beta
     title "HosniBelfeki/actilo 星数(近 7 点)"
-    x-axis ["2026-12-21", "2026-12-22", "2026-12-23", "2026-12-24", "2026-12-25", "2026-12-27", "2026-12-28"]
+    x-axis ["2026-12-21", "2026-12-22", "2026-12-23", "2026-12-24", "2026-12-25", "2026-12-27", "2026-12-29"]
     y-axis "stars" 4 --> 17
     line [5, 9, 10, 12, 14, 16, 16]
 ```
 
-2026-12-21 5 → 2026-12-28 16（+11）
+2026-12-21 5 → 2026-12-29 16（+11）
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-20 · 置信度 mid · 依据 README sha `d33ada0d8c27` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-29 · 置信度 mid · 依据 README sha `b2adedf7b6a0` · [字段定义](../../DATASET.md)*

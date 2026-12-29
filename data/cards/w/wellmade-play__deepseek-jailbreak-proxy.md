@@ -45,13 +45,13 @@
 
 ```mermaid
 xychart-beta
-    title "wellmade-play/deepseek-jailbreak-proxy 星数(近 3 点)"
-    x-axis ["2026-12-26", "2026-12-27", "2026-12-28"]
+    title "wellmade-play/deepseek-jailbreak-proxy 星数(近 4 点)"
+    x-axis ["2026-12-26", "2026-12-27", "2026-12-28", "2026-12-29"]
     y-axis "stars" 34 --> 199
-    line [47, 139, 186]
+    line [47, 139, 186, 186]
 ```
 
-2026-12-26 47 → 2026-12-28 186（+139）
+2026-12-26 47 → 2026-12-29 186（+139）
 
 
 ---

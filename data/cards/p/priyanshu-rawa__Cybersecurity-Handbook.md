@@ -45,13 +45,13 @@
 
 ```mermaid
 xychart-beta
-    title "priyanshu-rawa/Cybersecurity-Handbook 星数(近 4 点)"
-    x-axis ["2026-11-29", "2026-12-21", "2026-12-25", "2026-12-28"]
+    title "priyanshu-rawa/Cybersecurity-Handbook 星数(近 5 点)"
+    x-axis ["2026-11-30", "2026-12-21", "2026-12-25", "2026-12-28", "2026-12-29"]
     y-axis "stars" 68 --> 73
-    line [69, 70, 71, 72]
+    line [69, 70, 71, 72, 72]
 ```
 
-2026-11-29 69 → 2026-12-28 72（+3）
+2026-11-30 69 → 2026-12-29 72（+3）
 
 
 ---

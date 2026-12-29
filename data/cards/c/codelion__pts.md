@@ -46,13 +46,13 @@ Python 工具包，在 latent、token、sentence 三个尺度上搜索改变模�
 
 ```mermaid
 xychart-beta
-    title "codelion/pts 星数(近 3 点)"
-    x-axis ["2026-11-29", "2026-11-30", "2026-12-28"]
-    y-axis "stars" 167 --> 170
-    line [168, 169, 169]
+    title "codelion/pts 星数(近 2 点)"
+    x-axis ["2026-11-30", "2026-12-29"]
+    y-axis "stars" 168 --> 170
+    line [169, 169]
 ```
 
-2026-11-29 168 → 2026-12-28 169（+1）
+2026-11-30 169 → 2026-12-29 169（+0）
 
 
 ---

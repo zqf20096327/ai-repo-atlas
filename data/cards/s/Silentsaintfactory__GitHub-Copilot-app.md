@@ -44,13 +44,13 @@
 
 ```mermaid
 xychart-beta
-    title "Silentsaintfactory/GitHub-Copilot-app 星数(近 3 点)"
-    x-axis ["2026-11-29", "2026-11-30", "2026-12-28"]
-    y-axis "stars" 16 --> 76
-    line [71, 21, 21]
+    title "Silentsaintfactory/GitHub-Copilot-app 星数(近 2 点)"
+    x-axis ["2026-11-30", "2026-12-29"]
+    y-axis "stars" 20 --> 22
+    line [21, 21]
 ```
 
-2026-11-29 71 → 2026-12-28 21（-50）
+2026-11-30 21 → 2026-12-29 21（+0）
 
 
 ---

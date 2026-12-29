@@ -2,15 +2,15 @@
 
 ⭐ 16 · Python · MIT · 推送 2026-12-24 · [GitHub](https://github.com/inboxpraveen/Context-Search-Engine) · [官网](https://inboxpraveen.github.io/projects/project-1.html) · 个人维护
 
-**自托管文档混合搜索引擎：BM25+向量检索，结果带出处与排名理由**
+**自托管文档混合检索引擎：BM25+语义搜索并解释每条结果**
 
-面向自有文档的自托管搜索引擎：索引 PDF/DOCX/PPTX/Markdown/HTML 等格式，监听文件夹变更并增量更新。检索提供 BM25（SQLite FTS5）、稠密向量（任意 sentence-transformers 模型）与 RRF 融合的 hybrid 三种策略，可选用 cross-encoder 重排；每个结果返回页面、精确段落、命中的检索器与排名原因、各阶段耗时。单进程单 SQLite 文件运行，无外部服务；明确声明不使用语言模型改写结果。附带 Web UI、REST API（OpenAPI）、CLI、评测命令、Prometheus 指标与 API key 认证，也可作为 Python 库使用。
+自托管在本地文档上的搜索引擎：索引 PDF/DOCX/PPTX/Markdown 等格式，监视文件夹变动并自动更新索引。检索支持三种策略——SQLite FTS5 上的 BM25 关键词、sentence-transformers 句向量、以及二者经倒数排名融合的 hybrid 模式，可选用 cross-encoder 重排。每条结果返回页码、字符级片段、各阶段得分与置信标签。单进程单 SQLite 文件运行，附带 Web UI、REST API、CLI 与 Python 库接口，无语言模型参与生成。
 
 ## 筛选速览
 
 | 维度 | 判定 | 备注 |
 |---|---|---|
-| AI 角色 | `ai-ecosystem` | LLM/agent 周边工具 |
+| AI 角色 | `ai-native` | 本体是模型或模型工具 |
 | 许可风险 | `permissive` | MIT |
 | 部署形态 | `self-host` | docker 或自建部署 |
 | 模型依赖 | — | README 未给出锁定关系 |
@@ -20,20 +20,20 @@
 
 ## 能力要点
 
-- lexical/dense/hybrid 三策略 + 可选 cross-encoder 重排，RRF 融合
-- 每个结果带页面、字符区间、排名原因、置信标签与各阶段耗时
-- 文件夹监听：新增秒级索引、修改生成新版本、删除移出索引
-- 单进程单 SQLite 文件，附 Web UI、REST API、CLI、eval 评测（recall/MRR/nDCG/延迟）与 Prometheus 指标
+- BM25+向量检索+RRF 融合，可选 cross-encoder 重排
+- 每条结果给出页码、字符区间、各检索器排名与置信标签
+- 文件夹监视自动索引，定期重扫覆盖网络共享
+- eval 命令在自有标注查询上对比策略（recall/MRR/nDCG）
 
 ## 适用场景
 
-- 给自己的 PDF/Office/Markdown 文档库做可解释的本地搜索
-- 为 RAG 流水线提供可溯源的检索层
-- 用自有标注查询对比评估不同检索与重排策略
+- 在本地 PDF/Word/幻灯片资料库中按语义检索并定位到原文页码
+- 给自己的标注集评测不同检索策略的效果
+- 内网环境中自托管文档搜索，数据不出本机
 
 ## 场景标签
 
-`语义搜索` · 领域:知识与检索
+`语义搜索` `模型评测` · 领域:评测与运维
 
 ## 证据(README 行号)
 
@@ -45,13 +45,13 @@
 ```mermaid
 xychart-beta
     title "inboxpraveen/Context-Search-Engine 星数(近 2 点)"
-    x-axis ["2026-11-29", "2026-12-28"]
+    x-axis ["2026-11-30", "2026-12-29"]
     y-axis "stars" 15 --> 17
     line [16, 16]
 ```
 
-2026-11-29 16 → 2026-12-28 16（+0）
+2026-11-30 16 → 2026-12-29 16（+0）
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-10-31 · 置信度 high · 依据 README sha `6e94715bd94b` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-29 · 置信度 high · 依据 README sha `c7920498265c` · [字段定义](../../DATASET.md)*

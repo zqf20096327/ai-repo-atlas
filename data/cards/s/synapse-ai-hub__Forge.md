@@ -1,10 +1,10 @@
 # synapse-ai-hub/Forge
 
-⭐ 15 · Python · Apache-2.0 · 推送 2026-12-27 · [GitHub](https://github.com/synapse-ai-hub/Forge) · [官网](https://www.synapseaihub.com.ar) · 组织维护
+⭐ 15 · Python · Apache-2.0 · 推送 2026-12-27 · [GitHub](https://github.com/synapse-ai-hub/Forge) · [官网](https://www.synapseaihub.com.ar) · 组织维护 · 中文 README
 
 **构建、编排并分发 AI agent 应用的开源 Python 框架**
 
-以「定义—装备—运行—分发」流程组织的 Python 框架：用户用 .md 文件定义 agent 角色，配置技能、工具、RAG 集合与 YAML 工作流（DAG），由 Forge 转为带权限引擎、安全规则、agent 循环（SSE 流式）与持久记忆的系统。多提供商 LLM 支持（Ollama 本地 + 云端），MCP 协议接入外部工具服务器，可选决策模型做安全护栏。最终通过 pip 安装，产出 Docker 容器、桌面应用或便携 zip 分发包。面向需要构建自含 agent 应用的开发者。
+synapseForge 是用于创建、装备、运行和分发自主 AI agent 与多 agent 系统的开源框架。用户以 Markdown/YAML 定义 agent、技能、工具与工作流，框架提供权限引擎、注入防护规则、agent 循环（推理→工具调用→执行）、RAG 记忆（ChromaDB）、多 provider 接入、MCP 工具服务器、定时任务与用量计费面板。一条 CLI 命令脚手架生成 Python+React 全栈应用，可本地运行、以 Docker 部署或打包为含内嵌 Python 的桌面便携包。
 
 ## 筛选速览
 
@@ -12,7 +12,7 @@
 |---|---|---|
 | AI 角色 | `ai-ecosystem` | LLM/agent 周边工具 |
 | 许可风险 | `permissive` | Apache-2.0 |
-| 部署形态 | `self-host` | docker 或自建部署 |
+| 部署形态 | `desktop` | 安装包/桌面程序 |
 | 模型依赖 | local-ok | 支持本地模型 |
 | 硬件要求 | — | 无带数字的原话,不猜 |
 | 安装摩擦 | `low` | 无编译、无系统依赖或容器化 |
@@ -20,40 +20,40 @@
 
 ## 能力要点
 
-- 以 .md 定义 agent、YAML 定义 DAG 工作流，含权限引擎与 deny-by-default 安全规则
-- 多提供商 LLM：Ollama 本地可选 + 14 家 OpenAI 兼容云提供商与 Google
-- MCP 集成（stdio/HTTP/SSE），17 个原生工具含子 agent 委托与邮件收发
-- 分发产出：Docker 容器、内嵌 Python 的桌面应用或便携 zip
+- Markdown/YAML 定义 agent/技能/工具/工作流，CLI 一键脚手架全栈应用
+- deny-by-default 权限引擎与 prompt 注入/数据泄露防护规则
+- RAG 集合（ChromaDB + Gemini 嵌入）与跨会话持久记忆
+- 多 provider 接入：Ollama 本地及多家云厂商，密钥加密存储并实时校验
 
 ## 适用场景
 
-- 从 pip install 到分发行自己的自含 agent 应用
-- 需要权限控制与 prompt injection 防护的多 agent 系统
-- 本地 Ollama 或多云端模型间切换的 agent 运行环境
-- 用 DAG 工作流编排定时、可重试的后台 agent 任务
+- 搭建带会话、权限与知识库的完整 agent 应用而非仅 LLM 调用
+- 用 YAML DAG 工作流编排多 agent 与工具的确定性流程
+- 将 agent 应用打包为 Docker 容器或桌面便携包分发
+- 通过 Telegram 远程控制 agent 与管理定时任务
 
 ## 场景标签
 
-`Agent 框架` `多智能体` `RAG` `工作流自动化` · 领域:Agent 开发
+`Agent 框架` `多智能体` `RAG` · 领域:Agent 开发
 
 ## 证据(README 行号)
 
 > L15:  An open-source forge for creating, equipping, running and shipping autonomous AI agents.
-> L59: - **Multi-provider LLM** — Ollama (local), curated cloud providers (OpenAI-compatible + Google)
-> L103: FastAPI application with REST/SSE routers. The agent framework lives in `backend/agent/`: AgentLoop with native to
+> L28: synapseForge is an open-source forge for agentic AI and multi-agent systems. You define agents, skills and workflow
+> L34: synapseForge gives you an open-source foundation for complete agent applications, not just LLM calls. One CLI comma
 
 ## 星数曲线
 
 ```mermaid
 xychart-beta
     title "synapse-ai-hub/Forge 星数(近 6 点)"
-    x-axis ["2026-11-29", "2026-12-02", "2026-12-06", "2026-12-14", "2026-12-15", "2026-12-28"]
+    x-axis ["2026-11-30", "2026-12-02", "2026-12-06", "2026-12-14", "2026-12-15", "2026-12-29"]
     y-axis "stars" 10 --> 16
     line [11, 12, 13, 14, 15, 15]
 ```
 
-2026-11-29 11 → 2026-12-28 15（+4）
+2026-11-30 11 → 2026-12-29 15（+4）
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-11-18 · 置信度 high · 依据 README sha `165c2634e620` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-29 · 置信度 high · 依据 README sha `834083f7ec00` · [字段定义](../../DATASET.md)*

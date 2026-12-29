@@ -44,13 +44,13 @@ RepoSkein 用 Tree-sitter 为代码库构建确定性的 Code Property Graph（�
 
 ```mermaid
 xychart-beta
-    title "reposkein/reposkein 星数(近 4 点)"
-    x-axis ["2026-11-29", "2026-11-30", "2026-12-02", "2026-12-28"]
+    title "reposkein/reposkein 星数(近 3 点)"
+    x-axis ["2026-11-30", "2026-12-02", "2026-12-29"]
     y-axis "stars" 12 --> 15
-    line [13, 14, 13, 13]
+    line [14, 13, 13]
 ```
 
-2026-11-29 13 → 2026-12-28 13（+0）
+2026-11-30 14 → 2026-12-29 13（-1）
 
 
 ---

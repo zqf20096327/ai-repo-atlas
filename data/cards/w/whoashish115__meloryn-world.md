@@ -2,9 +2,9 @@
 
 ⭐ 15 · Python · Apache-2.0 · 推送 2026-12-27 · [GitHub](https://github.com/whoashish115/meloryn-world) · 个人维护
 
-**180M 扩散世界模型逐帧生成的像素风平台跳跃游戏**
+**用 180M 扩散世界模型逐帧生成的像素风平台跳跃游戏**
 
-Meloryn 包含一个原创 2D 平台游戏（8 个世界、最终 Boss）以及在其上训练的动作条件世界模型：给定前 31 帧和按键，模型生成下一帧，循环运行时整个关卡在网络内游玩、无游戏引擎。模型为 180M 参数扩散 transformer（ST-DiT）加 1.7M 调色板 tokenizer，训练数据由游戏实时生成（9,500 万帧，无存储数据集）。仓库提供游戏本体、训练脚本（单张 RunPod H100 全流程）、评测套件 `wm.evaluate` 与浏览器演示。RTX 3050 上约 10 FPS 推理；训练约 38 H100 小时。
+包含一个原创 2D 平台跳跃游戏与一个动作条件世界模型：180M 参数扩散 transformer 加 1.7M 参数调色板 tokenizer，根据过去 31 帧与玩家输入在神经网络内生成下一帧，不依赖游戏引擎。训练采用在线生成的 9500 万帧、无存储数据集，单张 RunPod H100 可复现完整训练流程。仓库同时提供真实游戏、窗口/浏览器运行模型推理、评估套件与训练脚本，代码、美术与权重以 Apache 2.0 发布。
 
 ## 筛选速览
 
@@ -20,40 +20,38 @@ Meloryn 包含一个原创 2D 平台游戏（8 个世界、最终 Boss）以及�
 
 ## 能力要点
 
-- 180M 参数扩散 transformer + 调色板 tokenizer，逐帧生成像素画面
-- 训练数据由游戏实时生成（9,500 万帧，无存储数据集）
-- KV 缓存 + 2 步去噪 + CUDA graph 的快速推理路径
-- 提供训练流水线脚本（RunPod H100）、评测套件与浏览器演示
+- 动作条件世界模型：31 帧上下文 + 玩家输入生成下一帧，无需游戏引擎
+- 训练 38 H100 等效 GPU 小时、成本约 $110，单卡 RunPod H100 管线可复现
+- 提供评估套件：多帧前瞻像素精度、主角重建精度、按键反应与游戏事件
+- 浏览器可玩演示与真实游戏/模型生成并排对比模式
 
 ## 适用场景
 
-- 在浏览器里游玩完全由神经网络生成的关卡
-- 复现整个训练流程（tokenizer、coarse/fine 两阶段、评测）
-- 研究动作条件世界模型与 diffusion forcing 训练方法
-- 用评测套件度量多帧像素精度与按键反应保真度
+- 在浏览器中游玩由神经网络逐帧生成的平台跳跃游戏
+- 复现或改造世界模型的训练与评估流程
+- 研究扩散 transformer 在交互式视频生成上的机制
 
 ## 场景标签
 
-`模型评测` `视频生成` `图像生成` · 领域:评测与运维
+`视频生成` · 领域:内容生成
 
 ## 证据(README 行号)
 
-> L18: Meloryn is an original 2D platformer (heroine Lumi, eight worlds, a final boss) and an action-conditioned world mod
-> L19: trained on it. Given the last 31 frames and the button being pressed, the model generates the next frame. Run in a
-> L20: loop, a whole level is played inside the network with no game engine running.
+> L18: Meloryn is an original 2D platformer featuring a heroine named Lumi, eight unique worlds, and a final boss, alongsi
+> L5:  An original 2D platformer, dreamed frame by frame by a 180M-parameter world model.
 
 ## 星数曲线
 
 ```mermaid
 xychart-beta
-    title "whoashish115/meloryn-world 星数(近 3 点)"
-    x-axis ["2026-12-26", "2026-12-27", "2026-12-28"]
+    title "whoashish115/meloryn-world 星数(近 4 点)"
+    x-axis ["2026-12-26", "2026-12-27", "2026-12-28", "2026-12-29"]
     y-axis "stars" 8 --> 16
-    line [9, 13, 15]
+    line [9, 13, 15, 15]
 ```
 
-2026-12-26 9 → 2026-12-28 15（+6）
+2026-12-26 9 → 2026-12-29 15（+6）
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-26 · 置信度 mid · 依据 README sha `546df7e4b3c0` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-29 · 置信度 high · 依据 README sha `94d883e8f4a0` · [字段定义](../../DATASET.md)*

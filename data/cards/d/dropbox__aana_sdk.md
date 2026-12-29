@@ -46,13 +46,13 @@ Aana SDK 是一个用于构建多模态应用的 Python 框架，基于 Ray 分�
 
 ```mermaid
 xychart-beta
-    title "dropbox/aana_sdk 星数(近 2 点)"
-    x-axis ["2026-12-18", "2026-12-28"]
+    title "dropbox/aana_sdk 星数(近 3 点)"
+    x-axis ["2026-12-18", "2026-12-28", "2026-12-29"]
     y-axis "stars" 56 --> 59
-    line [57, 58]
+    line [57, 58, 58]
 ```
 
-2026-12-18 57 → 2026-12-28 58（+1）
+2026-12-18 57 → 2026-12-29 58（+1）
 
 
 ---

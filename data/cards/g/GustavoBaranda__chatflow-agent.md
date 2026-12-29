@@ -47,12 +47,12 @@ async-first 的 Python 多智能体会话编排框架：Agent/Runner 两层抽�
 ```mermaid
 xychart-beta
     title "GustavoBaranda/chatflow-agent 星数(近 3 点)"
-    x-axis ["2026-11-29", "2026-12-21", "2026-12-28"]
+    x-axis ["2026-11-30", "2026-12-21", "2026-12-29"]
     y-axis "stars" 23 --> 26
     line [24, 25, 25]
 ```
 
-2026-11-29 24 → 2026-12-28 25（+1）
+2026-11-30 24 → 2026-12-29 25（+1）
 
 
 ---

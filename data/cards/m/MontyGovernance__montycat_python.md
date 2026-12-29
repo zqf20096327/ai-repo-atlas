@@ -47,12 +47,12 @@ Montycat 官方异步 Python 客户端，连接一个 Rust 编写的自托管服
 ```mermaid
 xychart-beta
     title "MontyGovernance/montycat_python 星数(近 2 点)"
-    x-axis ["2026-11-29", "2026-12-28"]
+    x-axis ["2026-11-30", "2026-12-29"]
     y-axis "stars" 10 --> 12
     line [11, 11]
 ```
 
-2026-11-29 11 → 2026-12-28 11（+0）
+2026-11-30 11 → 2026-12-29 11（+0）
 
 
 ---

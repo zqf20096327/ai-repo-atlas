@@ -45,13 +45,13 @@
 
 ```mermaid
 xychart-beta
-    title "RayXBuilds/Deep-Learning-Papers-Reading-Roadmap 星数(近 4 点)"
-    x-axis ["2026-11-29", "2026-11-30", "2026-12-27", "2026-12-28"]
-    y-axis "stars" 345 --> 349
-    line [348, 347, 346, 346]
+    title "RayXBuilds/Deep-Learning-Papers-Reading-Roadmap 星数(近 3 点)"
+    x-axis ["2026-11-30", "2026-12-27", "2026-12-29"]
+    y-axis "stars" 345 --> 348
+    line [347, 346, 346]
 ```
 
-2026-11-29 348 → 2026-12-28 346（-2）
+2026-11-30 347 → 2026-12-29 346（-1）
 
 
 ---

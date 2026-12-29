@@ -45,12 +45,12 @@ LobeHub 维护的 README 生成器：按 Hero、Features、Installation、Develo
 ```mermaid
 xychart-beta
     title "lobehub/lobe-readme-wizard 星数(近 3 点)"
-    x-axis ["2026-11-29", "2026-12-17", "2026-12-28"]
+    x-axis ["2026-11-30", "2026-12-17", "2026-12-29"]
     y-axis "stars" 31 --> 34
     line [32, 33, 33]
 ```
 
-2026-11-29 32 → 2026-12-28 33（+1）
+2026-11-30 32 → 2026-12-29 33（+1）
 
 
 ---

@@ -41,6 +41,18 @@
 > L17: 3. Open the **SpriteBranch** tab. Enter your OpenAI API key and press **Enter**. Right-click the canvas and choose 
 > L61: - **API costs** — SpriteBranch is free. Generating artwork requires an internet connection, your own OpenAI API key
 
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "rk042/spritebranch-godot 星数(近 2 点)"
+    x-axis ["2026-12-28", "2026-12-29"]
+    y-axis "stars" 5 --> 7
+    line [6, 6]
+```
+
+2026-12-28 6 → 2026-12-29 6（+0）
+
 
 ---
 *卡片 v1 · prompt 1.4 · 生成 2026-12-27 · 置信度 high · 依据 README sha `f4e71b93bf0f` · [字段定义](../../DATASET.md)*

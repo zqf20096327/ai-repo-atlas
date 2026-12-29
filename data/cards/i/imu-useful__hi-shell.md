@@ -2,9 +2,9 @@
 
 ⭐ 15 · QML · GPL-2.0 · 推送 2026-12-13 · [GitHub](https://github.com/imu-useful/hi-shell) · [官网](https://t.me/tux_emp) · 个人维护
 
-**面向 Hyprland 的 Material 3 桌面 shell，内置 AI 聊天**
+**Hyprland 的 Material 3 桌面 shell，内置 AI 聊天**
 
-基于 Quickshell 构建的 Arch Linux + Hyprland 桌面 shell，GPL-2.0 许可，界面支持英文与俄文。功能包括可配置栏、应用启动器、AI 侧边栏聊天（流式回答、模型选择、token/费用统计）、区域截图/OCR/录屏、专注模式、屏幕时间统计、动态壁纸与 matugen 取色主题。AI 部分通过 claude CLI 接入 Claude，也支持多家 API key 服务与本地 Ollama。提供脚本安装器、pacman 包（PKGBUILD）与 NixOS 说明，仅 Arch 路径经过测试。
+基于 Quickshell 构建的 Linux 桌面 shell：可配置栏、应用启动器、工作区总览、截图/OCR/录屏、专注模式、屏幕时间统计、壁纸取色主题（matugen）、左右侧边栏与桌面组件等。AI 部分提供快捷面板与侧栏聊天：流式回答、代码块复制、模型选择、token/费用统计与聊天存档；通过 claude CLI 接入 Claude，也支持 OpenRouter、OpenAI、Gemini、Groq、DeepSeek、Mistral、Ollama 本地模型或任意 OpenAI 兼容服务。依赖 Arch Linux + Hyprland 0.56+，提供图形/文本安装器与 pacman PKGBUILD；作者宣布暂停更新至 2027 年 2 月，现有版本继续可用。
 
 ## 筛选速览
 
@@ -20,40 +20,38 @@
 
 ## 能力要点
 
-- AI 侧边栏聊天：流式回答、代码块复制、模型选择器、token/费用统计
-- 通过 matugen 从壁纸生成 Material 3 配色，支持动态视频壁纸
-- 专注模式：番茄钟、屏蔽应用与站点、统计与成就
-- Quick install 脚本、PKGBUILD 打包与 NixOS 路径说明
+- AI 聊天支持多服务（Claude CLI、OpenRouter、OpenAI、Gemini、Groq、DeepSeek、Mistral、Ollama 本地模型、OpenAI 兼容服务）
+- 壁纸驱动 Material 3 配色（matugen）、动画系统与省电开关
+- 启动器带计算器/命令/表情/剪贴板/文件等前缀模式
+- 提供图形安装窗口、文本安装器与 PKGBUILD 三种安装路径
 
 ## 适用场景
 
-- 为 Arch Linux + Hyprland 配一套 Material 3 风格桌面
-- 在桌面侧边栏直接与多个 AI 服务对话
-- 用专注模式与屏幕时间统计管理使用习惯
-- 以预设文件保存并分享整套配置与配色
+- 在 Hyprland 上获得一套可配置的桌面 shell
+- 在桌面侧栏直接与多家 AI 服务对话
+- 用壁纸自动生成主题配色并管理组件
 
 ## 场景标签
 
-`OCR` `AI 助手` · 领域:对话与助手
+`聊天机器人` `OCR` · 领域:对话与助手
 
 ## 证据(README 行号)
 
 > L3: **A Material 3 Expressive desktop shell for Hyprland — with AI built in.**
-> L25: |✨ **AI**|Quick palette ( Super + Y ) and a full chat in the left sidebar: streamed answers, code blocks with copy 
-> L62: Arch Linux + Hyprland **0.56+** (the integration file uses the Lua config).
+> L28: |✨ **AI**|Quick palette ( Super + Y ) and a full chat in the left sidebar: streamed answers, code blocks with copy 
 
 ## 星数曲线
 
 ```mermaid
 xychart-beta
     title "imu-useful/hi-shell 星数(近 7 点)"
-    x-axis ["2026-11-29", "2026-12-02", "2026-12-13", "2026-12-21", "2026-12-24", "2026-12-27", "2026-12-28"]
+    x-axis ["2026-11-30", "2026-12-02", "2026-12-13", "2026-12-21", "2026-12-24", "2026-12-27", "2026-12-29"]
     y-axis "stars" 11 --> 16
     line [12, 13, 14, 15, 14, 15, 15]
 ```
 
-2026-11-29 12 → 2026-12-28 15（+3）
+2026-11-30 12 → 2026-12-29 15（+3）
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-11-18 · 置信度 mid · 依据 README sha `d3df6b4e283e` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-29 · 置信度 mid · 依据 README sha `4d17a8bac9cb` · [字段定义](../../DATASET.md)*

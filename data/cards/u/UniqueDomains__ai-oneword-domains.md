@@ -2,9 +2,9 @@
 
 ⭐ 17 · CC-BY-4.0 · 推送 2026-12-27 · [GitHub](https://github.com/UniqueDomains/ai-oneword-domains) · [官网](https://unique.domains/tld/ai) · 组织维护
 
-**每日 1,000 个可注册 .ai 单词域名的数据集**
+**.ai 单词域名每日可用性数据集：含状态与价格**
 
-Unique.domains 维护的公开数据集抽取：从其跟踪的 155,071 个 .ai 域名中，每晚导出 1,000 个可注册或可购买的单词域名，字段含状态、可见的购买价、续费价、需求度与长度等；以 CSV 和 JSON 两种格式发布，许可为 CC BY 4.0，并同时上传至 Kaggle 与 Hugging Face。文件为样本抽取而非完整清单，完整列表在 unique.domains/tld/ai；README 提醒行动前需重新核验状态与价格，因其可能随时变化。配套提供 Node.js SDK/CLI、Python 客户端与 MCP 服务器。
+Unique.domains 发布的公共数据抽取：从其跟踪的 159,085 个 .ai 域名中，每晚重建 1,000 个可注册或可购买的单词域名，字段含 status、purchase_price、renewal_price、demand、length 等，提供 CSV/JSON 下载及 pandas 读取示例，许可为 CC BY 4.0，并附数据字典、方法学与引用元数据（CITATION.cff，DOI 待 Zenodo 铸造）。面向做域名投资、创业命名的人群；README 强调状态与价格可能变动，使用前需自行核验。
 
 ## 筛选速览
 
@@ -20,16 +20,16 @@ Unique.domains 维护的公开数据集抽取：从其跟踪的 155,071 个 .ai 
 
 ## 能力要点
 
-- 每晚重建的 1,000 行 .ai 单词域名样本，含状态与价格字段
-- CSV 与 JSON 双格式，CC BY 4.0 许可
-- 附数据字典、方法论与引用元数据（CITATION.cff）
-- 配套 npm SDK/CLI、pip 客户端与 MCP 服务器
+- 每晚更新的 1,000 行可用 .ai 单词域名抽样
+- CSV/JSON 双格式，附字段数据字典
+- 含购买价、续费价、需求度等字段（已知时）
+- CC BY 4.0 许可，同步发布于 Kaggle 与 Hugging Face
 
 ## 适用场景
 
-- 为初创项目寻找可注册的单词 .ai 域名
-- 分析 .ai 域名的成交价格分布（12 个月 3,317 笔，中位数 $809）
-- 域名投资选品的每日参考数据源
+- 为创业项目筛选可注册的单词 .ai 域名
+- 分析 .ai 域名市场的价格与成交分布
+- 域名投资者跟踪过期与可注册名单
 
 ## 场景标签
 
@@ -37,22 +37,21 @@ Unique.domains 维护的公开数据集抽取：从其跟踪的 155,071 个 .ai 
 
 ## 证据(README 行号)
 
-> L1: # 98,720 Available One-Word .ai Domains
-> L5: This file is a sample: 1,000 names you can still register or buy, refreshed every night. They are coming from Unique
 > L25: updated: daily extract: 1,000 rows formats: CSV | JSON licence: CC BY 4.0
+> L83: - The files hold 1,000 rows of the 82,351 names in the live list.
 
 ## 星数曲线
 
 ```mermaid
 xychart-beta
     title "UniqueDomains/ai-oneword-domains 星数(近 2 点)"
-    x-axis ["2026-11-29", "2026-12-28"]
+    x-axis ["2026-11-30", "2026-12-29"]
     y-axis "stars" 16 --> 18
     line [17, 17]
 ```
 
-2026-11-29 17 → 2026-12-28 17（+0）
+2026-11-30 17 → 2026-12-29 17（+0）
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-27 · 置信度 mid · 依据 README sha `341f2275ff4e` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-29 · 置信度 mid · 依据 README sha `75cb6f531137` · [字段定义](../../DATASET.md)*

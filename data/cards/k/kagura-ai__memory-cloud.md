@@ -1,10 +1,10 @@
 # kagura-ai/memory-cloud
 
-⭐ 15 · Python · Apache-2.0 · 推送 2026-12-27 · [GitHub](https://github.com/kagura-ai/memory-cloud) · [官网](https://www.kagura-ai.com) · 组织维护 · 中文 README
+⭐ 15 · Python · Apache-2.0 · 推送 2026-12-27 · [GitHub](https://github.com/kagura-ai/memory-cloud) · [官网](https://www.kagura-ai.com) · 组织维护
 
-**面向 AI agent 与团队的自托管自适应记忆 MCP 服务器**
+**为 AI 助手与团队提供共享持久记忆的自托管 MCP 服务器**
 
-自托管的 MCP 记忆服务器：通过 remember/recall/explore 等 72 个 MCP 工具为 Claude、ChatGPT、Gemini 等 MCP 客户端提供跨会话记忆存储与检索。检索采用混合搜索（语义 + BM25）+ 可选 AI 重排序（Ollama/vLLM 本地或 Voyage AI/Cohere），并以 Hebbian 学习在后台构建神经记忆图，recall 时自动强化共现记忆的连接。技术栈为 FastAPI + PostgreSQL + Qdrant + Redis + Next.js，支持工作区、RBAC 与数据隔离；通过 git clone 与 setup.sh 部署，需要 Docker。
+自托管的 MCP + REST API 记忆服务器，为个人、团队与 AI agent 提供共享持久记忆：混合检索（语义搜索 + BM25，可选重排）、可维护的记忆版本（更新/取代/查看历史）、相关记忆图谱探索、工作区与上下文角色权限，以及 Web 管理界面。核心 MCP 工具为 remember/recall/reference，另有 bootstrap 等会话工具。部署需 Docker Compose、Python 3.11+ 并配置 embedding provider（OpenAI API 或自托管嵌入服务）。基准结果为开发者自测、未经基准维护者审核，且部分场景准确率低于全历史输入。
 
 ## 筛选速览
 
@@ -13,46 +13,46 @@
 | AI 角色 | `ai-ecosystem` | LLM/agent 周边工具 |
 | 许可风险 | `permissive` | Apache-2.0 |
 | 部署形态 | `self-host` | docker 或自建部署 |
-| 模型依赖 | local-ok | 支持本地模型 |
+| 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |
 | 安装摩擦 | `low` | 无编译、无系统依赖或容器化 |
-| 成熟度 | `idea` | |
+| 成熟度 | — | 结构信号不足 |
 
 ## 能力要点
 
-- 72 个 MCP 工具覆盖记忆、上下文、文件、密钥等 14 类操作
-- 混合搜索（语义+BM25）+ 可选自托管重排序（Ollama/vLLM）
-- Hebbian 学习自动构建神经记忆图，recall 触发边强化
-- 工作区隔离、RBAC、OAuth2 与 MFA 登录
+- 混合检索：语义搜索 + BM25 关键词匹配，可选重排
+- 记忆可维护：更新、取代旧记忆、查看修订历史
+- 相关记忆图谱探索，部分搜索可强化关联
+- 工作区、私有/共享上下文、角色与作用域凭证
 
 ## 适用场景
 
-- 让 Claude Code 等 MCP 客户端跨会话记住团队知识
-- 为 agent 提供带信任边界与状态通道的记忆底座
-- 私有化部署团队共享记忆库，数据不出本地
+- 在新会话或切换 AI 工具后恢复项目决策与上下文
+- 团队通过工作区与上下文共享项目知识
+- 为 agent 提供相关上下文而无需发送完整对话日志
 
 ## 场景标签
 
-`Agent 记忆` `知识库管理` · 领域:Agent 开发
+`Agent 记忆` · 领域:Agent 开发
 
 ## 证据(README 行号)
 
-> L10:  An MCP server that gets smarter every time you search:
-> L21:  Works with Claude, ChatGPT, Gemini, and any MCP-compatible client.
-> L50: |**72 MCP Tools**|Guide, Memory, Agent Substrate, Agent Control Plane, Neural edges, Contexts, Tags, Files (R2), An
+> L10:  Shared, persistent memory for people, teams, and AI agents.
+> L11:  Open source · Self-hostable · MCP + REST API
+> L36: It works with **ChatGPT, Claude, Codex, Cursor, Gemini, Muse, Grok, and Microsoft 365 Copilot**. Use the published 
 
 ## 星数曲线
 
 ```mermaid
 xychart-beta
     title "kagura-ai/memory-cloud 星数(近 5 点)"
-    x-axis ["2026-11-29", "2026-12-02", "2026-12-21", "2026-12-26", "2026-12-28"]
+    x-axis ["2026-11-30", "2026-12-02", "2026-12-21", "2026-12-26", "2026-12-29"]
     y-axis "stars" 13 --> 17
     line [14, 15, 16, 15, 15]
 ```
 
-2026-11-29 14 → 2026-12-28 15（+1）
+2026-11-30 14 → 2026-12-29 15（+1）
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-10-31 · 置信度 high · 依据 README sha `ab2f08d51b23` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-29 · 置信度 high · 依据 README sha `5067676914f0` · [字段定义](../../DATASET.md)*

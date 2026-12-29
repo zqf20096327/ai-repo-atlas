@@ -40,6 +40,18 @@ Freedive 是以 DSH NEXT 插件形式安装的中文桌面助手：按下快捷�
 > L18: Freedive 是一款基于 **DSH NEXT** 与 **DeepSeek Flash** 的中文桌面助手。按下快捷键，即可查询当前窗口的控件状态，或让它按指令代为操作。每次修改前，面板会先列出目标控件与具体动作供你确认；执
 > L3:  在当前窗口提问，让 AI 逐步操作，每一步由你确认。
 
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "Yuzu482/freedive 星数(近 2 点)"
+    x-axis ["2026-12-28", "2026-12-29"]
+    y-axis "stars" 2 --> 4
+    line [3, 3]
+```
+
+2026-12-28 3 → 2026-12-29 3（+0）
+
 
 ---
 *卡片 v1 · prompt 1.4 · 生成 2026-12-27 · 置信度 high · 依据 README sha `c18bffd0f9a0` · [字段定义](../../DATASET.md)*

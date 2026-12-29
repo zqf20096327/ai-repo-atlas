@@ -41,6 +41,18 @@
 > L6: **联网建档与 Setlist 整理 → 双语 LRC 歌词抓取 → Gemini Transcribe 1 混合转录与三级盲区兜底 → 日语读音字级防漂移预对齐 → L1/L2 复调和声本地直听拆轨 → 100% MC 手工精翻与
 > L21: > **零门槛起步**：即使没有独立显卡，也可以用**纯云端 Gemini 模式**（仅需 Python 3.10+、`ffmpeg` 和 `GEMINI_API_KEY`）在任意一台笔记本上完整跑通全流程！
 
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "NikaidouYui/livesub-agent 星数(近 2 点)"
+    x-axis ["2026-12-28", "2026-12-29"]
+    y-axis "stars" 2 --> 4
+    line [3, 3]
+```
+
+2026-12-28 3 → 2026-12-29 3（+0）
+
 
 ---
 *卡片 v1 · prompt 1.4 · 生成 2026-12-28 · 置信度 high · 依据 README sha `0a4c634aaff1` · [字段定义](../../DATASET.md)*

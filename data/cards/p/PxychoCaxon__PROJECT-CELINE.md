@@ -41,6 +41,18 @@ CELINE 是一个实验性认知架构，用于构建在无人对话时生命仍�
 > L67: Celine's room belongs to a fictional research program. Its occupants and experimental conditions are defined by the
 > L214: Receiving a message does not, by itself, start a conversation. The inbox appraises it using the activity, needs, a
 
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "PxychoCaxon/PROJECT-CELINE 星数(近 2 点)"
+    x-axis ["2026-12-28", "2026-12-29"]
+    y-axis "stars" 7 --> 9
+    line [8, 8]
+```
+
+2026-12-28 8 → 2026-12-29 8（+0）
+
 
 ---
 *卡片 v1 · prompt 1.4 · 生成 2026-12-27 · 置信度 high · 依据 README sha `977e3cfbc742` · [字段定义](../../DATASET.md)*

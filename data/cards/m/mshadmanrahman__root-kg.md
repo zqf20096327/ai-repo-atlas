@@ -45,12 +45,12 @@ ROOT 将 Obsidian 库、会议记录、邮件等来源索引为单一 SQLite 知
 ```mermaid
 xychart-beta
     title "mshadmanrahman/root-kg 星数(近 2 点)"
-    x-axis ["2026-11-29", "2026-12-28"]
+    x-axis ["2026-11-30", "2026-12-29"]
     y-axis "stars" 16 --> 18
     line [17, 17]
 ```
 
-2026-11-29 17 → 2026-12-28 17（+0）
+2026-11-30 17 → 2026-12-29 17（+0）
 
 
 ---

@@ -46,12 +46,12 @@ horde-engine 将固定 commit 的 ComfyUI 封装为 Python 库（PyPI 包 horde-
 ```mermaid
 xychart-beta
     title "Haidra-Org/hordelib 星数(近 2 点)"
-    x-axis ["2026-11-29", "2026-12-28"]
+    x-axis ["2026-11-30", "2026-12-29"]
     y-axis "stars" 73 --> 75
     line [74, 74]
 ```
 
-2026-11-29 74 → 2026-12-28 74（+0）
+2026-11-30 74 → 2026-12-29 74（+0）
 
 
 ---

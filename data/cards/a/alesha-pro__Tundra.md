@@ -42,6 +42,18 @@
 > L12: **Run fast local models on the NVIDIA Ampere GPUs you already own, on Linux and Windows.** Load standard GGUF weigh
 > L18: - **Chat or build an app.** Switch between Arctic Light and Polar Night in the WebUI, or connect through the OpenAI
 
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "alesha-pro/Tundra 星数(近 2 点)"
+    x-axis ["2026-12-28", "2026-12-29"]
+    y-axis "stars" 76 --> 78
+    line [77, 77]
+```
+
+2026-12-28 77 → 2026-12-29 77（+0）
+
 
 ---
 *卡片 v1 · prompt 1.4 · 生成 2026-12-27 · 置信度 mid · 依据 README sha `cd67b58adadc` · [字段定义](../../DATASET.md)*

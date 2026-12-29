@@ -2,9 +2,9 @@
 
 ⭐ 45 · Jupyter Notebook · MIT · 推送 2026-12-27 · [GitHub](https://github.com/mims-harvard/Madrigal) · [官网](https://zitniklab.hms.harvard.edu/projects/Madrigal) · 组织维护
 
-**从临床前多模态数据预测药物组合结局的模型库**
+**临床前多模态药物组合效果预测模型，服务药理学研究**
 
-哈佛团队发布的开源模型库：以分子结构、知识图谱、细胞活力与转录组等临床前数据为输入，预测药物组合的结局（如药物相互作用），输出预测分数与在 DrugBank 全药物对中的归一化排名。环境通过 mamba/conda 创建并 pip 以可编辑模式安装；数据与 checkpoint 需从 Harvard Dataverse 下载，论文级排名查询依赖约 170 GB 磁盘的预计算分数。训练分三个阶段，提供 SLURM 脚本，单 GPU 约 1 小时完成一次 DrugBank 微调。
+Madrigal 是一个开源多模态模型，从分子结构、知识图谱、细胞活性与转录组学等临床前数据预测药物组合效果。代码支持推理（五个 checkpoint 集成评分与排名归一化）、三阶段训练流程，以及论文复现的系列 notebook。安装需通过 mamba 创建 conda 环境（约一小时），数据与 checkpoint 从 Harvard Dataverse 下载，完整 DrugBank 预计算评分约需 170 GB 磁盘。目标用户为药理学与精准医学方向的研究人员。
 
 ## 筛选速览
 
@@ -20,39 +20,39 @@
 
 ## 能力要点
 
-- 多模态输入：分子图、知识图谱、细胞活力与转录组
-- 五个 checkpoint 集成推理，预测分数含 DrugBank 全对排名
-- 三阶段训练流程，提供 SLURM 脚本与微调命令示例
-- 支持自定义数据集（binary/multiclass/multilabel 任务）
+- 多模态输入：分子结构、知识图谱、细胞活性、转录组学
+- 三个训练阶段：模态预训练、对比对齐、药物组合效果微调
+- 提供论文全部图表的复现 notebook 与预计算评分下载脚本
+- 支持用户以自有数据集替换训练与评估流程
 
 ## 适用场景
 
-- 查询特定药物对的结局预测分数及其相对排名
-- 在 BeatAML、PDX 等自有队列上微调评估组合疗效
-- 复现论文各图表的分析与基准对比
+- 预测候选药物组合的疗效与不良事件风险
+- 复现论文中的基准对比与消融实验
+- 用自有临床前数据微调模型做新任务
 
 ## 场景标签
 
-`微调` · 领域:训练与推理
+`多模态` `微调` `科研工具` · 领域:学习与行业
 
 ## 证据(README 行号)
 
+> L1: Madrigal: A Unified Multimodal Model for Predicting Drug Combination Effects
 > L5: Madrigal is an open-source model for predicting drug combination outcomes from multimodal preclinical data. This rep
-> L25: Building the environment takes about an hour (see the mamba installation guide if you do not have mamba yet). It ta
-> L98: Madrigal is trained in three stages. The scripts below are SLURM job scripts: edit the `#SBATCH` header and `base` 
+> L92: - Prediction scores: precomputed scores for all DrugBank outcomes and drug pairs (shape 158 x 11,607 x 11,607, abou
 
 ## 星数曲线
 
 ```mermaid
 xychart-beta
     title "mims-harvard/Madrigal 星数(近 2 点)"
-    x-axis ["2026-11-29", "2026-12-28"]
+    x-axis ["2026-11-30", "2026-12-29"]
     y-axis "stars" 44 --> 46
     line [45, 45]
 ```
 
-2026-11-29 45 → 2026-12-28 45（+0）
+2026-11-30 45 → 2026-12-29 45（+0）
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-25 · 置信度 high · 依据 README sha `dd458477ecd5` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-29 · 置信度 high · 依据 README sha `5e189b15cfd0` · [字段定义](../../DATASET.md)*

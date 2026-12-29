@@ -2,17 +2,17 @@
 
 ⭐ 18 · Python · Apache-2.0 · 推送 2026-12-27 · [GitHub](https://github.com/Surya-Hariharan/Velune-CLI) · [官网](https://velune-cli.vercel.app/) · 个人维护
 
-**终端里的本地优先 AI 编码 agent，支持本地与云端模型**
+**本地优先的终端 AI 编码代理，改动前征求用户批准**
 
-开源 CLI 工具，读取项目代码、回答问题、编辑文件并运行命令，用户逐项审批变更 diff 并可回退。支持 19 个模型适配器（5 本地 14 云端），默认用本地模型时代码不出机器，不收集分析数据。内置五种 agent（Explorer/Implementer/Tester/Reviewer/Planner）组成的多 agent 团队机制，按 coding/planning/review/research 四类技能调度；支持 MCP 客户端与服务端、Docker/数据库/HTTP API 集成、项目记忆与 VELUNE.md 指令文件。提供 Manual/Plan/Auto 三种权限模式，当前为 beta，命令在本机非沙箱运行。
+运行在终端的编码代理，提供代码库理解、持久化项目记忆、自主任务执行与 MCP 集成。核心机制为计划-批准工作流：/plan 规划、逐条编辑批准、/diff 查看、/rewind 回退；声明隐私上不向 Velune 发送数据。内置 Rust 推理引擎，可在消费级硬件上运行本地 GGUF 模型，也可连接云厂商。一条命令安装于 Windows/macOS/Linux，无需 Python。当前为 beta，命令默认在本机运行，不处于沙箱，除非开启 Docker。
 
 ## 筛选速览
 
 | 维度 | 判定 | 备注 |
 |---|---|---|
-| AI 角色 | `ai-ecosystem` | LLM/agent 周边工具 |
+| AI 角色 | `ai-native` | 本体是模型或模型工具 |
 | 许可风险 | `permissive` | Apache-2.0 |
-| 部署形态 | `library` | 以包/库形式分发 |
+| 部署形态 | `None` |  |
 | 模型依赖 | local-ok | 支持本地模型 |
 | 硬件要求 | — | 无带数字的原话,不猜 |
 | 安装摩擦 | `low` | 无编译、无系统依赖或容器化 |
@@ -20,40 +20,39 @@
 
 ## 能力要点
 
-- 19 个 provider 适配器（5 本地 14 云端），含 Ollama 本地模型
-- diff 审批 + /rewind 回退，Manual 模式默认
-- 多 agent 团队机制（4 种 council 技能、6 种权限档案）
-- MCP 客户端与服务端，无分析数据收集
+- /plan → 逐条批准 → /diff → /rewind 的编辑审批工作流
+- 内置 Rust 推理引擎，可在消费级硬件运行本地 GGUF 模型
+- 支持 MCP 服务器、Docker 及多数据库集成
+- 本地（Ollama/LM Studio/Hugging Face）与 14 家云厂商模型接入
 
 ## 适用场景
 
-- 在终端用自然语言让 AI 修改代码并逐 diff 审批
-- 用本地模型处理不想外发的代码库
-- 让多 agent 团队做代码评审或规划
-- 通过 MCP 接入 Docker、数据库等开发工具
+- 在终端里让 AI 代理执行编码任务并逐条审批改动
+- 在本地消费级硬件上运行模型做代码辅助
+- 通过 MCP 服务器和数据库连接扩展代理能力
 
 ## 场景标签
 
-`多智能体` `代码审查` `编码 Agent` · 领域:Agent 开发
+`编码 Agent` `推理引擎` · 领域:编码与开发
 
 ## 证据(README 行号)
 
-> L7:  An open-source, local-first AI engineer for your terminal.
-> L99: - 🧠 **A team when you want one.** `velune run` picks a skill (coding, planning, review or research) and up to five 
-> L120: Velune CLI at the centre, connecting to 19 model providers (5 local and 14 cloud), to opt-in application integrati
+> L1: Velune: a coding agent for your terminal that asks before it changes your code
+> L5:  Your models. Your machine. Your approval. Free, open source, local or cloud. Plan with /plan, approve each edit, ch
+> L7:  1: install with one command on Windows, macOS or Linux, no Python needed. 2: run velune setup and choose a model. 3
 
 ## 星数曲线
 
 ```mermaid
 xychart-beta
     title "Surya-Hariharan/Velune-CLI 星数(近 2 点)"
-    x-axis ["2026-11-29", "2026-12-28"]
+    x-axis ["2026-11-30", "2026-12-29"]
     y-axis "stars" 17 --> 19
     line [18, 18]
 ```
 
-2026-11-29 18 → 2026-12-28 18（+0）
+2026-11-30 18 → 2026-12-29 18（+0）
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-27 · 置信度 mid · 依据 README sha `1e883456bdd1` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-29 · 置信度 high · 依据 README sha `99a6def56317` · [字段定义](../../DATASET.md)*

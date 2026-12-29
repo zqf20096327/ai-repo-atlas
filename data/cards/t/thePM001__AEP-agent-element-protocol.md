@@ -45,13 +45,13 @@ AEP 是一个参考协议库，以本地 Base Node 内核为核心：agent 的�
 
 ```mermaid
 xychart-beta
-    title "thePM001/AEP-agent-element-protocol 星数(近 5 点)"
-    x-axis ["2026-11-29", "2026-11-30", "2026-12-02", "2026-12-03", "2026-12-28"]
-    y-axis "stars" 31 --> 40
-    line [32, 36, 38, 39, 39]
+    title "thePM001/AEP-agent-element-protocol 星数(近 4 点)"
+    x-axis ["2026-11-30", "2026-12-02", "2026-12-03", "2026-12-29"]
+    y-axis "stars" 35 --> 40
+    line [36, 38, 39, 39]
 ```
 
-2026-11-29 32 → 2026-12-28 39（+7）
+2026-11-30 36 → 2026-12-29 39（+3）
 
 
 ---

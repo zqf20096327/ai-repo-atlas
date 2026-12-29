@@ -44,12 +44,12 @@
 ```mermaid
 xychart-beta
     title "sakifaahmad-gif/coregold-usdt-vcc-microsoft-copilot-grok-usage-based-billing-guide 星数(近 5 点)"
-    x-axis ["2026-12-21", "2026-12-23", "2026-12-24", "2026-12-27", "2026-12-28"]
+    x-axis ["2026-12-21", "2026-12-23", "2026-12-24", "2026-12-27", "2026-12-29"]
     y-axis "stars" 8 --> 35
     line [10, 17, 32, 33, 33]
 ```
 
-2026-12-21 10 → 2026-12-28 33（+23）
+2026-12-21 10 → 2026-12-29 33（+23）
 
 
 ---

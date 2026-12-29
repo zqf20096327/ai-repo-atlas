@@ -44,13 +44,13 @@ NAIM（Not Another Imputation Method）的 PyTorch 官方实现，面向表格�
 
 ```mermaid
 xychart-beta
-    title "cosbidev/NAIM 星数(近 3 点)"
-    x-axis ["2026-11-29", "2026-12-10", "2026-12-28"]
+    title "cosbidev/NAIM 星数(近 4 点)"
+    x-axis ["2026-11-30", "2026-12-10", "2026-12-28", "2026-12-29"]
     y-axis "stars" 14 --> 18
-    line [15, 16, 17]
+    line [15, 16, 17, 17]
 ```
 
-2026-11-29 15 → 2026-12-28 17（+2）
+2026-11-30 15 → 2026-12-29 17（+2）
 
 
 ---

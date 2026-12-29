@@ -2,9 +2,9 @@
 
 ⭐ 16 · Python · 推送 2026-12-23 · [GitHub](https://github.com/Manishkatel/Digital-Twin-LoRA) · 个人维护
 
-**个人数字分身 Character LoRA 权重与复现教程：文本一行生成带本人声音的说话视频**
+**把真人文本变成带本人语音说话视频的人物 LoRA 与训练配方**
 
-作者为 LTX-Video 2.5/2.3 与 Wan 2.1 训练的个人形象 LoRA，输入一行台词即可生成该人物开口说话的视频，LTX LoRA 同步生成语音，Wan 2.1 为无声视频。仓库内含 10 个成品视频、示例片段、训练数据集、ai-toolkit 训练配置、4 个 LTX 2.5 ComfyUI 工作流（文生视频/图生视频/锚定说话头/音频唇形同步）、33 次实验记录与训练日志，并提供从录制 19 段自拍数据、训练、选 checkpoint 到 ComfyUI 渲染的完整复现步骤，渲染在 RTX 4090 上测试。
+作者用 19 段带字幕的手机自拍片段训练 LTX-Video 2.5/2.3 与 Wan 2.1 的人物 LoRA，使一行文本生成其本人开口说话的视频（LTX 版本带合成语音，Wan 2.1 无声）。仓库提供数据集、ai-toolkit 训练配置、ComfyUI 工作流、10 个成品视频、8 项实验数据（渲染耗时、WER、LSE-C 等）与最终参数配方，并以论文图表与幻灯片形式记录。复现需 RTX 4090 级显卡，实验均在一块 RTX 4090 (24 GB) 上运行。
 
 ## 筛选速览
 
@@ -20,38 +20,39 @@
 
 ## 能力要点
 
-- LTX 2.5 LoRA 生成视频的同时生成人物语音，支持文本/图片/首尾帧锚定/音频唇同步 4 种工作流
-- 提供 ai-toolkit 训练配置（rank/步数/学习率等参数表）与 19 段自拍数据集结构说明
-- 仅使用 ComfyUI 核心节点，附每个工作流的 _api.json 副本与实际渲染参数清单
-- 33 次实验、训练 loss 曲线与按 250 步采样的样例用于 checkpoint 选择
+- 提供 LTX 2.5 四种 ComfyUI 工作流：文生视频、图生视频、首尾帧锚定、音频唇同步
+- 8 项实验给出渲染时间、台词准确率（WER 0.8%）与拼接跳变等量化结果
+- 包含 10,000 步训练日志、损失曲线与每 250 步的采样视频
+- 附完整四阶段复现流程：录制数据、ai-toolkit 训练、选 checkpoint、ComfyUI 生成
 
 ## 适用场景
 
-- 用自己录制的短视频训练数字分身 LoRA 并生成说话视频
-- 基于给定工作流在 ComfyUI 里做文本到带语音视频的生成
-- 复现 LoRA 训练到渲染的完整流程做实验记录
+- 训练自己的数字人 LoRA，用一行文本生成带本人声音的讲解视频
+- 按最终配方批量逐行生成课程或安全培训长视频并自动质检
+- 参考实验数据选择分辨率、步数、锚定帧与重渲染策略
 
 ## 场景标签
 
-`视频生成` `教程课程` `微调` · 领域:内容生成
+`视频生成` `微调` · 领域:内容生成
 
 ## 证据(README 行号)
 
 > L3: Character LoRAs for LTX-Video 2.5, LTX-Video 2.3 and Wan 2.1 that turn a line of text into a video of Manish saying
-> L63: ## Reproducing the pipeline
+> L59: 1. **Training.** The LoRA is trained on LTX-2.5 22B dev with 19 captioned phone clips (104 s in total), and the
+> L143: ### 1. Record the dataset
 
 ## 星数曲线
 
 ```mermaid
 xychart-beta
     title "Manishkatel/Digital-Twin-LoRA 星数(近 8 点)"
-    x-axis ["2026-12-16", "2026-12-17", "2026-12-18", "2026-12-20", "2026-12-23", "2026-12-24", "2026-12-26", "2026-12-28"]
+    x-axis ["2026-12-16", "2026-12-17", "2026-12-18", "2026-12-20", "2026-12-23", "2026-12-24", "2026-12-26", "2026-12-29"]
     y-axis "stars" 3 --> 17
     line [4, 6, 11, 12, 14, 15, 16, 16]
 ```
 
-2026-12-16 4 → 2026-12-28 16（+12）
+2026-12-16 4 → 2026-12-29 16（+12）
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-16 · 置信度 mid · 依据 README sha `f929a46d59b7` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-29 · 置信度 mid · 依据 README sha `52d1b579ae33` · [字段定义](../../DATASET.md)*

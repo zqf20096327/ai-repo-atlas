@@ -45,13 +45,13 @@ Portkey 官方 Python SDK，构建在 OpenAI SDK 之上，保持 OpenAI 方法�
 
 ```mermaid
 xychart-beta
-    title "Portkey-AI/portkey-python-sdk 星数(近 4 点)"
-    x-axis ["2026-11-29", "2026-11-30", "2026-12-06", "2026-12-28"]
+    title "Portkey-AI/portkey-python-sdk 星数(近 3 点)"
+    x-axis ["2026-11-30", "2026-12-06", "2026-12-29"]
     y-axis "stars" 118 --> 121
-    line [119, 120, 119, 119]
+    line [120, 119, 119]
 ```
 
-2026-11-29 119 → 2026-12-28 119（+0）
+2026-11-30 120 → 2026-12-29 119（-1）
 
 
 ---

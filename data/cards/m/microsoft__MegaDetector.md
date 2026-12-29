@@ -44,13 +44,13 @@ Microsoft AI for Good Lab 开源的相机陷阱图像检测模型 MegaDetector V
 
 ```mermaid
 xychart-beta
-    title "microsoft/MegaDetector 星数(近 6 点)"
-    x-axis ["2026-11-29", "2026-11-30", "2026-12-02", "2026-12-14", "2026-12-22", "2026-12-28"]
-    y-axis "stars" 59 --> 66
-    line [60, 61, 62, 64, 65, 65]
+    title "microsoft/MegaDetector 星数(近 5 点)"
+    x-axis ["2026-11-30", "2026-12-02", "2026-12-14", "2026-12-22", "2026-12-29"]
+    y-axis "stars" 60 --> 66
+    line [61, 62, 64, 65, 65]
 ```
 
-2026-11-29 60 → 2026-12-28 65（+5）
+2026-11-30 61 → 2026-12-29 65（+4）
 
 
 ---

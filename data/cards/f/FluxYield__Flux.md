@@ -45,12 +45,12 @@ TypeScript 编写的 Solana 收益优化机器人，每小时轮询 Kamino、Mar
 ```mermaid
 xychart-beta
     title "FluxYield/Flux 星数(近 2 点)"
-    x-axis ["2026-11-29", "2026-12-28"]
+    x-axis ["2026-11-30", "2026-12-29"]
     y-axis "stars" 21 --> 23
     line [22, 22]
 ```
 
-2026-11-29 22 → 2026-12-28 22（+0）
+2026-11-30 22 → 2026-12-29 22（+0）
 
 
 ---

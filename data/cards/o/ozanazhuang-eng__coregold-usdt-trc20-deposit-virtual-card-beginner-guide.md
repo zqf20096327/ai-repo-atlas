@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "ozanazhuang-eng/coregold-usdt-trc20-deposit-virtual-card-beginner-guide 星数(近 4 点)"
-    x-axis ["2026-12-23", "2026-12-24", "2026-12-27", "2026-12-28"]
+    x-axis ["2026-12-23", "2026-12-24", "2026-12-27", "2026-12-29"]
     y-axis "stars" 8 --> 26
     line [9, 23, 25, 25]
 ```
 
-2026-12-23 9 → 2026-12-28 25（+16）
+2026-12-23 9 → 2026-12-29 25（+16）
 
 
 ---

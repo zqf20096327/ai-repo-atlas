@@ -44,13 +44,13 @@ README 描述一个自主执行任务的 AI Agent：可自行编写并运行脚�
 
 ```mermaid
 xychart-beta
-    title "DestroyerSpanner/ai--manus 星数(近 3 点)"
-    x-axis ["2026-11-29", "2026-11-30", "2026-12-28"]
-    y-axis "stars" 25 --> 170
-    line [158, 37, 37]
+    title "DestroyerSpanner/ai--manus 星数(近 2 点)"
+    x-axis ["2026-11-30", "2026-12-29"]
+    y-axis "stars" 36 --> 38
+    line [37, 37]
 ```
 
-2026-11-29 158 → 2026-12-28 37（-121）
+2026-11-30 37 → 2026-12-29 37（+0）
 
 
 ---

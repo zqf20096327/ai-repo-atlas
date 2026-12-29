@@ -45,12 +45,12 @@ SwiftyChat 是一个 SwiftUI 聊天 UI 框架，提供 11 种内置消息类型�
 ```mermaid
 xychart-beta
     title "EnesKaraosman/SwiftyChat 星数(近 2 点)"
-    x-axis ["2026-11-29", "2026-12-28"]
+    x-axis ["2026-11-30", "2026-12-29"]
     y-axis "stars" 354 --> 356
     line [355, 355]
 ```
 
-2026-11-29 355 → 2026-12-28 355（+0）
+2026-11-30 355 → 2026-12-29 355（+0）
 
 
 ---

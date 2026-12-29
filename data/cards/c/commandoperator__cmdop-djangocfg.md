@@ -47,12 +47,12 @@ Django CFG 是可复用的 Python 库，提供类型化 Pydantic 配置、内置
 ```mermaid
 xychart-beta
     title "commandoperator/cmdop-djangocfg 星数(近 2 点)"
-    x-axis ["2026-12-02", "2026-12-28"]
+    x-axis ["2026-12-02", "2026-12-29"]
     y-axis "stars" 22 --> 24
     line [23, 23]
 ```
 
-2026-12-02 23 → 2026-12-28 23（+0）
+2026-12-02 23 → 2026-12-29 23（+0）
 
 
 ---

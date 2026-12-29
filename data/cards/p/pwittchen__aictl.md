@@ -45,13 +45,13 @@ Rust 编写的 AI agent 工具集，含三部分：CLI（交互式 REPL，支持
 
 ```mermaid
 xychart-beta
-    title "pwittchen/aictl 星数(近 3 点)"
-    x-axis ["2026-11-29", "2026-11-30", "2026-12-28"]
-    y-axis "stars" 11 --> 14
-    line [13, 12, 12]
+    title "pwittchen/aictl 星数(近 2 点)"
+    x-axis ["2026-11-30", "2026-12-29"]
+    y-axis "stars" 11 --> 13
+    line [12, 12]
 ```
 
-2026-11-29 13 → 2026-12-28 12（-1）
+2026-11-30 12 → 2026-12-29 12（+0）
 
 
 ---

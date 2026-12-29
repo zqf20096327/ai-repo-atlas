@@ -2,9 +2,9 @@
 
 ⭐ 15 · Shell · 推送 2026-12-26 · [GitHub](https://github.com/steventheworker/scripts) · 个人维护
 
-**个人 macOS/zsh 配套的零散脚本集合**
+**个人 macOS shell 配置与脚本合集，含 AI 相关脚本**
 
-作者自用脚本的汇总仓库，包含不适用于 shell 别名或具体项目版本控制的工具：shell 下的 ai 脚本（llama.cpp、pi、shell-gpt，含按任务设置默认模型的 /model 别名）、macOS 同步脚本、登录脚本，以及 AppleScript/Alfred/Automator 工作流（焦点设置、shell 命令 GUI 包装、右键用 Vim 打开、PDF 反色等），另有 Python/Objective-C/Swift 的零散脚本。提供 curl 安装脚本安装作者整套配置。
+作者个人在 macOS 上的配置与脚本积累（自称 steviaOS），包含 shell 别名之外的脚本：llama.cpp、pi、shell-gpt 等 AI 工具的设置与模型添加脚本、macOS 同步脚本、Applescript GUI 工具（登录脚本选择器、Alfred 工作流、Automator 工作流如 Open with Vim、PDF 反色），以及 py/obj-c/swift 杂项。提供一条 curl+bash 安装命令。定位为个人配置仓库，面向作者自身使用场景。
 
 ## 筛选速览
 
@@ -20,38 +20,38 @@
 
 ## 能力要点
 
-- ai/ 目录脚本配合 llama.cpp、pi、shell-gpt 使用，含任务级默认模型别名
-- mac 到 mac/fedora/antix/obsidian 的同步脚本
-- AppleScript 登录脚本选择器 GUI 与 Alfred 可搜索的 shell 命令包装
-- Automator 工作流（右键 Open with Vim、PDF 反色）
+- ai/ 目录含 llama.cpp、pi、shell-gpt 的设置与模型添加脚本
+- Applescript GUI 工具：登录脚本选择器、Alfred 工作流
+- Automator 工作流：Open with Vim、PDF 反色 invert.app
+- macOS 到 fedora/antix/github obsidian 的同步脚本
 
 ## 适用场景
 
-- 管理个人 macOS 登录与同步流程
-- 在 shell 中快捷调用本地 LLM 工具
-- 通过 Alfred/Automator 封装常用命令
+- 参考 macOS 本地运行 llama.cpp/shell-gpt 的配置方式
+- 借鉴 Alfred/Automator 工作流的封装思路
+- 参考 mac 间及向 fedora/antix 同步配置的脚本
 
 ## 场景标签
 
- · 领域:个人效率/系统工具
+ · 领域:macOS/效率工具
 
 ## 证据(README 行号)
 
-> L3: anything that didn't fit into an alias for my shell config, or belong in a specific project's scripts/version contro
-> L8: - `ai/` scripts for llama.cpp, pi, shell-gpt (/model alias to set default model for specific tasks)
+> L8: - `ai/` scripts for llama.cpp, pi, shell-gpt (/model alias to set default model for specific tasks); setup and addin
+> L29: ### Install "steviaOS"
 
 ## 星数曲线
 
 ```mermaid
 xychart-beta
     title "steventheworker/scripts 星数(近 2 点)"
-    x-axis ["2026-12-05", "2026-12-28"]
+    x-axis ["2026-12-05", "2026-12-29"]
     y-axis "stars" 14 --> 16
     line [15, 15]
 ```
 
-2026-12-05 15 → 2026-12-28 15（+0）
+2026-12-05 15 → 2026-12-29 15（+0）
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-05 · 置信度 mid · 依据 README sha `409ae9ffa8be` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-29 · 置信度 high · 依据 README sha `e4f48a40b458` · [字段定义](../../DATASET.md)*

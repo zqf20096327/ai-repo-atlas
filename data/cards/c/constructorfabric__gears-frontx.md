@@ -46,12 +46,12 @@ FrontX（Gears 的一部分）是为 AI 编码代理构建前端项目设计的�
 ```mermaid
 xychart-beta
     title "constructorfabric/gears-frontx 星数(近 2 点)"
-    x-axis ["2026-11-29", "2026-12-28"]
+    x-axis ["2026-11-30", "2026-12-29"]
     y-axis "stars" 29 --> 31
     line [30, 30]
 ```
 
-2026-11-29 30 → 2026-12-28 30（+0）
+2026-11-30 30 → 2026-12-29 30（+0）
 
 
 ---

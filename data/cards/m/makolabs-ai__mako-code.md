@@ -2,35 +2,34 @@
 
 ⭐ 15 · TypeScript · NOASSERTION · 推送 2026-12-23 · [GitHub](https://github.com/makolabs-ai/mako-code) · 组织维护
 
-**给开发者的 Rust 原生代码编辑器与终端编码 Agent**
+**Rust 原生代码编辑器与终端编码代理，接多后端 LLM**
 
-Mako Labs 出品的 Rust 原生代码编辑器与终端编码 Agent，前身为 ClifCode。包含桌面 IDE（mako-ide：Monaco 编辑器、原生 PTY 终端、内置 git 与 diff graph、pre-commit 密钥扫描、Agent 侧栏）与终端 Agent（mako-cli：suggest/auto-edit/full-auto 三种自主模式、9 个仓库工具、会话恢复、三级上下文压缩）。后端支持 Mako 1 Flash、OpenRouter、OpenAI、Anthropic、New-API 与本地 Ollama。通过 npm/cargo 安装 CLI，桌面端提供 .dmg/.exe/.deb/.AppImage 安装包；许可为 FSL-1.1-ALv2，两年后转 Apache 2.0。
+Mako Labs 开发的约 20MB 原生 Rust 代码编辑器与终端编码代理，由 mako-core（沙箱与守护规则）、mako-ide（Monaco 编辑器桌面 IDE）、mako-cli（终端 Agent）三部分组成。支持接入 Mako 1 Flash、OpenRouter、OpenAI、Anthropic、New-API 及本地 Ollama，Agent 侧提供沙箱防护与 Ask Each 逐项确认模式。以 npm/cargo 安装 CLI，桌面提供 dmg/exe/deb/AppImage 安装包。许可证为 FSL-1.1-ALv2，两年后转为 Apache 2.0。前身名为 ClifCode。
 
 ## 筛选速览
 
 | 维度 | 判定 | 备注 |
 |---|---|---|
-| AI 角色 | `ai-ecosystem` | LLM/agent 周边工具 |
+| AI 角色 | `ai-native` | 本体是模型或模型工具 |
 | 许可风险 | `none` | NOASSERTION |
 | 部署形态 | `desktop` | 安装包/桌面程序 |
 | 模型依赖 | local-ok | 支持本地模型 |
 | 硬件要求 | — | 无带数字的原话,不猜 |
 | 安装摩擦 | `low` | 无编译、无系统依赖或容器化 |
-| 成熟度 | — | 结构信号不足 |
+| 成熟度 | `idea` | |
 
 ## 能力要点
 
-- 桌面 IDE 与终端 Agent 双形态，Rust + Tauri 2 + SolidJS，声明无 Electron、无遥测
-- CLI 提供 suggest/auto-edit/full-auto 三种自主模式与 9 个仓库工具
-- 后端支持 OpenRouter、OpenAI、Anthropic、New-API 与本地 Ollama
-- Monaco 编辑器支持 70+ 语言，内置 git、diff graph 与密钥扫描
+- ~20MB 二进制、~80MB 空闲内存的 Rust + Tauri 2 + SolidJS 桌面 IDE
+- 内置 Monaco 编辑器（70+ 语言与 LSP）、PTY 终端、git/diff 图与语音输入
+- 终端 Agent 支持 one-shot 提示、本地 Ollama 后端、会话恢复与上下文压缩
+- macOS Seatbelt 沙箱、审计日志与 Semi-Auto/Ask Each 两种执行模式
 
 ## 适用场景
 
-- 在任意仓库终端里用一句话发起重构等代码修改
-- 需要本地模型离线运行编码 Agent（--backend ollama）
-- 想要低内存占用的桌面代码编辑器加 Agent 侧栏
-- 提交前自动扫描代码中的密钥泄露
+- 在任意仓库用终端 Agent 发起重构或一次性提示
+- 本地运行 Ollama 模型进行编码辅助
+- 需要轻量原生 IDE 替代 Electron 编辑器的场景
 
 ## 场景标签
 
@@ -39,21 +38,20 @@ Mako Labs 出品的 Rust 原生代码编辑器与终端编码 Agent，前身为 
 ## 证据(README 行号)
 
 > L3:  ~20MB native Rust code editor and terminal coding agent by Mako Labs. Built for Mako 1 Flash, OpenRouter, OpenAI, A
-> L31: - **`mako-ide/` (Desktop IDE):** Monaco editor (70+ languages), native PTY terminal, built-in Rust git + diff graph
-> L32: - **`mako-cli/` (Terminal Agent):** Pure Rust binary with 3 autonomy modes (`suggest`, `auto-edit`, `full-auto`), 9
+> L32: - **`mako-ide/` (Desktop IDE):** Monaco editor (70+ languages + built-in LSP), native PTY terminal, built-in Rust g
 
 ## 星数曲线
 
 ```mermaid
 xychart-beta
     title "makolabs-ai/mako-code 星数(近 2 点)"
-    x-axis ["2026-12-21", "2026-12-28"]
+    x-axis ["2026-12-21", "2026-12-29"]
     y-axis "stars" 14 --> 16
     line [15, 15]
 ```
 
-2026-12-21 15 → 2026-12-28 15（+0）
+2026-12-21 15 → 2026-12-29 15（+0）
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-22 · 置信度 high · 依据 README sha `b0bf9602ef66` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-29 · 置信度 high · 依据 README sha `1bd117dff65b` · [字段定义](../../DATASET.md)*

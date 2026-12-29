@@ -2,9 +2,9 @@
 
 ⭐ 18 · Python · Apache-2.0 · 推送 2026-12-27 · [GitHub](https://github.com/forger-labs-hq/researchforge) · [官网](https://www.researchforgehq.com/) · 组织维护
 
-**过夜自动跑 ML 实验的研究代理：只保留击败基线的改动**
+**过夜自动跑 ML 实验的 agent：只保留超过基线的改动**
 
-以 Claude Code/Cursor 插件或纯终端 CLI 形式运行的自动化实验工具：用户给出 Kaggle 竞赛或自己的仓库，AI 提出实验改动，在隔离 git worktree 中运行并与冻结基线对比，仅保留真正提升的改动；Kaggle 模式每小时跟踪公开 notebook 排名并在此基础上继续实验，任何提交/合并都需用户批准。驱动方式可选 Claude 订阅、Cursor、API key 或本地 Ollama 模型；提供 localhost 仪表盘与 ntfy 手机通知。需 Python 3.12+ 和 git。
+面向研究者与 Kaggle 选手的自动化实验工具：睡前给出竞赛 URL 或仓库，它按轮次提出改动、在选定算力上运行并与冻结基线比较，保留真实提升并拒绝退化改动；提交 Kaggle 前必须经用户批准。可由 Claude Code / Cursor 插件驱动，也可纯终端用 API key 或本地模型；支持每小时跟踪竞赛公共 notebook、ntfy 手机通知与本地 dashboard。
 
 ## 筛选速览
 
@@ -20,38 +20,39 @@
 
 ## 能力要点
 
-- 冻结基线 + 隔离 git worktree 逐轮对比，仅保留击败基线的改动
-- 每小时跟踪 Kaggle 公开 notebook 排名并自动采纳为实验轮次
-- 所有提交/合并前需用户批准，支持仪表盘与 ntfy 手机审批
-- 驱动后端可选 Claude 订阅、Cursor、API key 或本地 Ollama 模型
+- 实验以 git worktree 隔离运行，冻结基线对比，保留/拒绝并给出原因
+- 每小时抓取 Kaggle 公共 notebook 并将其转为后续实验轮次
+- 提交前经手机或 dashboard 审批，检查每日提交限额
+- 契约文件 researchforge.yaml 定义指标、硬性限制与受保护文件
 
 ## 适用场景
 
-- 睡前给一个 Kaggle 竞赛让它整夜追赶榜单并实验
-- 对自己的仓库自动提出并验证改进指标（如 F1、延迟）的改动
-- 早晨收到简报后一键批准提交或合并获胜分支
+- 睡前挂机参加 Kaggle 竞赛并跟踪排行榜
+- 通宵迭代仓库模型的指标（F1/时延等）
+- 早晨收到摘要并一键提交或导出获胜分支
 
 ## 场景标签
 
-`编码 Agent` · 领域:编码与开发
+`编码 Agent` `科研工具` · 领域:编码与开发
 
 ## 证据(README 行号)
 
-> L15:  Give it a Kaggle competition or your repository before bed. On Kaggle it keeps your score current: every hour it f
 > L105: |**One-time setup**|`researchforge claude install --user`|`researchforge cursor install --user`|an API key: `expor
+> L106: |**Who proposes experiments**|Claude, in your chat|Cursor's agent, in your chat|the API model, or your local model
+> L92: |**Every round**|The AI proposes one change → it runs on your chosen GPU, or in an isolated copy of your repo → it'
 
 ## 星数曲线
 
 ```mermaid
 xychart-beta
     title "forger-labs-hq/researchforge 星数(近 6 点)"
-    x-axis ["2026-11-29", "2026-12-19", "2026-12-25", "2026-12-26", "2026-12-27", "2026-12-28"]
+    x-axis ["2026-11-30", "2026-12-19", "2026-12-25", "2026-12-26", "2026-12-27", "2026-12-29"]
     y-axis "stars" 11 --> 19
     line [12, 13, 16, 17, 18, 18]
 ```
 
-2026-11-29 12 → 2026-12-28 18（+6）
+2026-11-30 12 → 2026-12-29 18（+6）
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-27 · 置信度 high · 依据 README sha `4e0dfb094424` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-29 · 置信度 high · 依据 README sha `1e62b55739d9` · [字段定义](../../DATASET.md)*

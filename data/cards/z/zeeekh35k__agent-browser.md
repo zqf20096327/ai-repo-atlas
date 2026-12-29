@@ -40,6 +40,18 @@ agent-browser 是一个命令行工具：加载网页后将其压缩为紧凑的
 > L18: agent-browser gives coding agents a cheap way to look at the web: it loads a page, compresses it into a compact acc
 > L20: No raw DOM dump, no screenshot tokens — only the structure that matters. Works with any agent harness that can run 
 
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "zeeekh35k/agent-browser 星数(近 2 点)"
+    x-axis ["2026-12-28", "2026-12-29"]
+    y-axis "stars" 9 --> 11
+    line [10, 10]
+```
+
+2026-12-28 10 → 2026-12-29 10（+0）
+
 
 ---
 *卡片 v1 · prompt 1.4 · 生成 2026-12-27 · 置信度 high · 依据 README sha `d32eb737dd76` · [字段定义](../../DATASET.md)*

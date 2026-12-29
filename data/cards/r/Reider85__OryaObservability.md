@@ -45,13 +45,13 @@
 
 ```mermaid
 xychart-beta
-    title "Reider85/OryaObservability 星数(近 2 点)"
-    x-axis ["2026-12-23", "2026-12-28"]
+    title "Reider85/OryaObservability 星数(近 3 点)"
+    x-axis ["2026-12-23", "2026-12-28", "2026-12-29"]
     y-axis "stars" 11 --> 19
-    line [12, 18]
+    line [12, 18, 18]
 ```
 
-2026-12-23 12 → 2026-12-28 18（+6）
+2026-12-23 12 → 2026-12-29 18（+6）
 
 
 ---

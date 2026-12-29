@@ -44,13 +44,13 @@
 
 ```mermaid
 xychart-beta
-    title "StatMixedML/LightGBMLSS 星数(近 3 点)"
-    x-axis ["2026-11-29", "2026-11-30", "2026-12-28"]
-    y-axis "stars" 397 --> 400
-    line [398, 399, 399]
+    title "StatMixedML/LightGBMLSS 星数(近 2 点)"
+    x-axis ["2026-11-30", "2026-12-29"]
+    y-axis "stars" 398 --> 400
+    line [399, 399]
 ```
 
-2026-11-29 398 → 2026-12-28 399（+1）
+2026-11-30 399 → 2026-12-29 399（+0）
 
 
 ---

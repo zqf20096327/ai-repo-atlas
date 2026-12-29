@@ -47,12 +47,12 @@ Hugging Face 用于构建其各仓库文档的 Python 包。提供 preview 本�
 ```mermaid
 xychart-beta
     title "huggingface/doc-builder 星数(近 2 点)"
-    x-axis ["2026-11-29", "2026-12-28"]
+    x-axis ["2026-11-30", "2026-12-29"]
     y-axis "stars" 146 --> 148
     line [147, 147]
 ```
 
-2026-11-29 147 → 2026-12-28 147（+0）
+2026-11-30 147 → 2026-12-29 147（+0）
 
 
 ---

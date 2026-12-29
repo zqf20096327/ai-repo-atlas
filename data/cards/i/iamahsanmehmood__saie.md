@@ -2,9 +2,9 @@
 
 ⭐ 17 · Python · MIT · 推送 2026-12-27 · [GitHub](https://github.com/iamahsanmehmood/saie) · 个人维护
 
-**让 AI agent 通过 MCP 驱动 SketchUp 2025 建模的桥接工具**
+**MCP 服务器：AI agent 读取图纸并构建、校验 SketchUp 模型**
 
-由 Python MCP 服务器（saie-mcp，67+ 工具）、运行于 SketchUp 2025 内的 Ruby 插件（WebSocket 监听）和 CLI（20+ 命令）组成，采用声明式 JSON-RPC 契约而非直接 Ruby eval。Claude Desktop、Cursor、Ollama 等 MCP 客户端可让 agent 建墙、开洞、放置构件、执行碰撞检测、生成巡游动画，并通过浏览器 MJPEG 流实时查看视口。限制：需 SketchUp 2025 与 Python 3.10+，默认仅本地监听，execute_ruby 为可选高危功能可禁用。
+SAIE（SketchUp Automation & Intelligence Engine）是一个 MIT 许可的开源 MCP 服务器（Beta），注册 97 个工具、27 条命令，让 Claude、Cursor 等 AI 程序读取 PDF、DXF 与扫描图纸，按真实尺寸构建 .skp 模型，对自身产物截图检查并修正碰撞、悬空构件等问题，并与图纸叠加比对贴合度。可在 SketchUp 2025 内实时操作打开的模型（70 工具），也可离线无需 SketchUp 直接生成 .skp（27 工具），并导出 GLB、OBJ、IFC 等 9 种格式。需 Python 3.10+ 与 Git，目前从 GitHub 安装、尚未上 PyPI。53 条建筑规范检查不进行构件设计，仍需工程师决策。
 
 ## 筛选速览
 
@@ -20,40 +20,38 @@
 
 ## 能力要点
 
-- 67+ MCP 工具覆盖几何、材质、BIM 元数据、视图与报告
-- Python MCP 服务器 + Ruby 插件经 WebSocket 桥接，声明式 JSON-RPC 契约
-- 浏览器实时 MJPEG 视口流与 AI 快照（base64 JPEG）
-- CLI 提供 20+ 命令，支持无 AI 的终端控制
+- 注册 97 个 MCP 工具，支持在线 SketchUp 2025（70）与离线 .skp 文件模式（27）
+- 读取 PDF、DXF 与扫描图纸的文本、尺寸与比例，并与模型叠加比对
+- 52 条碰撞、悬空、楼梯通行等检查与 53 条轻钢/木/混凝土/砌体规范规则
+- 导出 GLB、OBJ、STL、PLY、IFC、DAE、KMZ、DXF、JSON 九种格式
 
 ## 适用场景
 
-- 用 Claude/Cursor 等 MCP 客户端自动搭建建筑模型
-- 对 SketchUp 模型运行碰撞检测并生成报告
-- 离线场景用本地 Ollama 驱动建模 agent
-- 解析 DXF 平面图并自动建模
+- 给 AI agent 一套建筑图纸，让它生成并自检 .skp 模型
+- 在已打开的 SketchUp 2025 窗口中让 agent 建墙、开洞、查碰撞
+- 不装 SketchUp 时从命令行检查、统计和转换 .skp 文件
 
 ## 场景标签
 
-`Agent 框架` · 领域:Agent 开发
+`文档解析` · 领域:知识与检索
 
 ## 证据(README 行号)
 
-> L14: SAIE lets **Claude, Cursor, Antigravity, Ollama, and any MCP client** drive SketchUp 2025 natively. AI agents can b
-> L18: - A **Python MCP server** (`saie-mcp`) — exposes **67+ tools** to any MCP-compatible host.
-> L19: - A **Ruby SketchUp plugin** — runs inside SketchUp 2025, listens on a WebSocket, executes the tool calls.
+> L17: SAIE (SketchUp Automation & Intelligence Engine) is a free, open-source MCP server. It lets Claude, Cursor and othe
+> L85: It registers **97** MCP tools and **27** commands. Every one is described in What SAIE can do, in detail. File read
 
 ## 星数曲线
 
 ```mermaid
 xychart-beta
-    title "iamahsanmehmood/saie 星数(近 4 点)"
-    x-axis ["2026-11-29", "2026-12-02", "2026-12-17", "2026-12-28"]
+    title "iamahsanmehmood/saie 星数(近 5 点)"
+    x-axis ["2026-11-30", "2026-12-02", "2026-12-17", "2026-12-28", "2026-12-29"]
     y-axis "stars" 13 --> 18
-    line [14, 15, 16, 17]
+    line [14, 15, 16, 17, 17]
 ```
 
-2026-11-29 14 → 2026-12-28 17（+3）
+2026-11-30 14 → 2026-12-29 17（+3）
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-10-31 · 置信度 high · 依据 README sha `7b8a5cbd4799` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-29 · 置信度 high · 依据 README sha `6166708ffd74` · [字段定义](../../DATASET.md)*

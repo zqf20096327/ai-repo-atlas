@@ -44,13 +44,13 @@
 
 ```mermaid
 xychart-beta
-    title "ConductorGrid/ai--manus 星数(近 3 点)"
-    x-axis ["2026-11-29", "2026-11-30", "2026-12-28"]
-    y-axis "stars" 29 --> 181
-    line [169, 41, 41]
+    title "ConductorGrid/ai--manus 星数(近 2 点)"
+    x-axis ["2026-11-30", "2026-12-29"]
+    y-axis "stars" 40 --> 42
+    line [41, 41]
 ```
 
-2026-11-29 169 → 2026-12-28 41（-128）
+2026-11-30 41 → 2026-12-29 41（+0）
 
 
 ---

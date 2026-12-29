@@ -46,12 +46,12 @@ dgenerate 提供命令行、Python 库与 Console UI（Tkinter GUI）三种方�
 ```mermaid
 xychart-beta
     title "Teriks/dgenerate 星数(近 3 点)"
-    x-axis ["2026-11-29", "2026-12-18", "2026-12-28"]
+    x-axis ["2026-11-30", "2026-12-18", "2026-12-29"]
     y-axis "stars" 45 --> 48
     line [46, 47, 47]
 ```
 
-2026-11-29 46 → 2026-12-28 47（+1）
+2026-11-30 46 → 2026-12-29 47（+1）
 
 
 ---

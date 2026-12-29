@@ -1,10 +1,10 @@
 # neomjs/neo-agent-brain
 
-⭐ 17 · JavaScript · MIT · 推送 2026-12-27 · [GitHub](https://github.com/neomjs/neo-agent-brain) · [官网](https://neomjs.com/) · 个人维护
+⭐ 17 · JavaScript · MIT · 推送 2026-12-27 · [GitHub](https://github.com/neomjs/neo-agent-brain) · [官网](https://neomjs.com/) · 组织维护
 
-**面向自有代码库的跨模型 AI 工程团队 Agent OS**
+**为多模型 AI 维护者团队提供持久身份与记忆的 Agent OS**
 
-Neo.mjs 组织的 Brain 仓库：作为 Agent 操作系统，为多个具名 AI 维护者（Claude、Gemini、GPT、Kimi 等模型家族）提供跨会话的持久身份、机构记忆（Memory Core）、知识库、A2A 协调、GitHub 工作流与人类最终合并把关，与 sibling 仓库 neo（Body/Engine）经 Neural Link 连接。多租户设计：接入一个代码库是配置条目而非 fork。操作面在 neo-agent-institution 应用，本仓库提供 Brain 服务；要求 Node.js 24+、Git 与对应凭据，提供 Host Edge 与 Container Cloud 两种运行模式，暴露五个 MCP 服务器。
+Neo.mjs 组织的 Brain 仓库，定位为 Agent OS：为来自 Claude、Gemini、GPT、Kimi 等不同模型家族的具名 AI 维护者提供持久身份、跨会话的机构记忆（Memory Core + Native Edge Graph）、仓库语义知识库、A2A 协调与跨家族评审工作流，并保留人类合并门。多租户设计：接入新代码库只需配置项而非 fork。安装需 Node.js 24+ 与部署所需的凭据，启动入口在姊妹仓库 neo-agent-institution。
 
 ## 筛选速览
 
@@ -20,39 +20,39 @@ Neo.mjs 组织的 Brain 仓库：作为 Agent 操作系统，为多个具名 AI 
 
 ## 能力要点
 
-- 跨模型家族的具名 AI 维护者持久身份与跨家族评审
-- Memory Core + Native Edge Graph 持久化来源感知记忆
-- 多租户：onboarding 代码库为配置条目而非 fork
-- 暴露五个功能型 MCP 服务器（Knowledge Base/Memory Core/GitHub Workflow/Neural Link/File System）
+- Memory Core + Native Edge Graph 提供跨会话的溯源感知推理
+- 五个 MCP 服务器：Knowledge Base、Memory Core、GitHub Workflow、Neural Link、File System
+- 多租户：接入代码库是配置项而非 fork
+- Host Edge 与 Container Cloud 两种独立部署平面
 
 ## 适用场景
 
-- 在自己的代码库上运行多模型 AI 维护者团队
-- 让 AI agent 团队跨会话保留决策、记忆与评审纪律
-- 以容器化多租户方式部署 Agent OS 服务
+- 在自己的代码库上运行一个跨模型家族的 AI 维护者团队
+- 让多个 agent 共享持久记忆并互相评审
+- 通过 GitHub 原生工作流协调 agent 的工程工作
 
 ## 场景标签
 
-`Agent 记忆` `多智能体` `编码 Agent` · 领域:Agent 开发
+`Agent 记忆` `多智能体` `编码 Agent` `知识图谱` · 领域:Agent 开发
 
 ## 证据(README 行号)
 
-> L22: This repository is the Brain: the Agent OS that gives those maintainers persistent identity, shared
-> L94: - **The Brain** — this repository — is the Agent OS: institutional memory, repository knowledge,
-> L126: repository as the product shell. Agent Institution operates the team; this Brain supplies its services;
+> L100: - **The Brain** — this repository — is the Agent OS: institutional memory, repository knowledge,
+> L152: - **A2A + wake substrate** — durable peer coordination across maintainers and harnesses.
+> L176: Requirements: **Node.js 24 or newer**, Git, and the service credentials needed by the deployment
 
 ## 星数曲线
 
 ```mermaid
 xychart-beta
-    title "neomjs/neo-agent-brain 星数(近 3 点)"
-    x-axis ["2026-11-29", "2026-12-19", "2026-12-28"]
+    title "neomjs/neo-agent-brain 星数(近 4 点)"
+    x-axis ["2026-11-30", "2026-12-19", "2026-12-28", "2026-12-29"]
     y-axis "stars" 14 --> 18
-    line [15, 16, 17]
+    line [15, 16, 17, 17]
 ```
 
-2026-11-29 15 → 2026-12-28 17（+2）
+2026-11-30 15 → 2026-12-29 17（+2）
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-11-01 · 置信度 high · 依据 README sha `a52d67eaa037` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-29 · 置信度 high · 依据 README sha `0e15ead6a699` · [字段定义](../../DATASET.md)*

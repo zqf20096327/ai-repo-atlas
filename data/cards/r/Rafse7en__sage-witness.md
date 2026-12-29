@@ -45,13 +45,13 @@
 
 ```mermaid
 xychart-beta
-    title "Rafse7en/sage-witness 星数(近 2 点)"
-    x-axis ["2026-12-27", "2026-12-28"]
+    title "Rafse7en/sage-witness 星数(近 3 点)"
+    x-axis ["2026-12-27", "2026-12-28", "2026-12-29"]
     y-axis "stars" 17 --> 22
-    line [18, 21]
+    line [18, 21, 21]
 ```
 
-2026-12-27 18 → 2026-12-28 21（+3）
+2026-12-27 18 → 2026-12-29 21（+3）
 
 
 ---

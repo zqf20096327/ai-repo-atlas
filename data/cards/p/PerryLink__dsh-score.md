@@ -2,9 +2,9 @@
 
 ⭐ 18 · TypeScript · Apache-2.0 · 推送 2026-12-27 · [GitHub](https://github.com/PerryLink/dsh-score) · [官网](https://www.npmjs.com/package/dsh-score) · 组织维护 · 中文 README
 
-**为 DeepSeek Harness 插件输出带证据链接的五维质量评分卡**
+**给 DeepSeek Harness 插件打五维带证据质量评分卡的工具**
 
-面向 DeepSeek Harness 的本地五维质量评分器：输入 GitHub 仓库或 npm 包名，仅通过只读 gh api、npm view 与可选 test_drive 域采证，对安装成功率、维护、文档、安全、合规五个维度加权计分（默认权重 25/20/20/20/15），输出带时间戳与来源链接的结构化评分卡及 JSON/Markdown 排行榜；证据缺失维度记 no-evidence 并剔出加权分母。提供模型工具、斜杠命令、后台批量任务与徽章生成四种入口，评分卡可持久化到 storage 域（缺省时降级为内存返回）。
+面向 DeepSeek Harness 的本地五维质量评分器插件：输入任意 GitHub 仓库或 npm 包名，通过只读 gh api、npm view 与可选 test_drive 域采集证据，按安装成功率、维护、文档、安全、合规五个维度加权计分，输出带时间戳与来源链接的结构化评分卡或 JSON+Markdown 排行榜。缺失证据的维度如实记 no-evidence 并剔除加权分母，不估算填空；只读采证、不执行被评目标代码。
 
 ## 筛选速览
 
@@ -20,39 +20,38 @@
 
 ## 能力要点
 
-- 五维加权评分，每条证据含 source、脱敏 detail 与 observedAt，可追溯
-- 无证据维度记 no-evidence（0 分且不计入加权分母），不做估算
-- 批量评分生成 JSON 与 Markdown 排行榜快照（lb_...）
-- score_badge 生成 shields.io 徽章与五维 JSON
+- 五维加权评分（安装25/维护20/文档20/安全20/合规15，权重可自定义）
+- 每条证据记录 source、脱敏 detail 与 observedAt，可追溯
+- 批量评分任务产出 JSON 与 Markdown 排行榜快照
+- 可生成 shields.io 徽章与五维 JSON 信封
 
 ## 适用场景
 
-- 发布前为 DeepSeek Harness 插件生成可追溯的质量评分卡
-- 批量给多个仓库/npm 包打分并产出排行榜
-- 为项目 README 嵌入评分徽章
+- 在采用开源插件前核验其质量与维护状态
+- 批量给仓库/npm 包生成可追溯的评分排行榜
+- 为项目 README 生成质量评分徽章
 
 ## 场景标签
 
- · 领域:开发者工具/软件质量评估
+`模型评测` · 领域:评测与运维
 
 ## 证据(README 行号)
 
-> L17: `dsh-score` 是面向 DeepSeek Harness 的本地五维质量评分器：输入任意 GitHub 仓库或 npm 包名，仅通过只读 `gh api`、`npm view` 与可选 `test_drive` 域采证，输
-> L21: 1. 在 DeepSeek Harness 中安装 `dsh-score`：
-> L59: |`score`|模型工具|对单个 GitHub 仓库或 npm 包执行五维评分；支持 `refresh: true` 与 `background: true`|
+> L21: `dsh-score` 是面向 DeepSeek Harness 的本地五维质量评分器：输入任意 GitHub 仓库或 npm 包名，仅通过只读 `gh api`、`npm view` 与可选 `test_drive` 域采证，输
+> L25: 1. 在 DeepSeek Harness 中安装 `dsh-score`：
 
 ## 星数曲线
 
 ```mermaid
 xychart-beta
-    title "PerryLink/dsh-score 星数(近 3 点)"
-    x-axis ["2026-11-29", "2026-12-21", "2026-12-28"]
+    title "PerryLink/dsh-score 星数(近 4 点)"
+    x-axis ["2026-11-30", "2026-12-21", "2026-12-28", "2026-12-29"]
     y-axis "stars" 15 --> 19
-    line [16, 17, 18]
+    line [16, 17, 18, 18]
 ```
 
-2026-11-29 16 → 2026-12-28 18（+2）
+2026-11-30 16 → 2026-12-29 18（+2）
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-27 · 置信度 mid · 依据 README sha `c4af5081573e` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-29 · 置信度 high · 依据 README sha `b00689d979be` · [字段定义](../../DATASET.md)*

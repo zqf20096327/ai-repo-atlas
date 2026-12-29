@@ -45,12 +45,12 @@ Homebot 是一个可本地部署的个人 AI agent：通过自定义唤醒词、
 ```mermaid
 xychart-beta
     title "ysyisyourbrother/homebot 星数(近 2 点)"
-    x-axis ["2026-11-29", "2026-12-28"]
+    x-axis ["2026-11-30", "2026-12-29"]
     y-axis "stars" 15 --> 17
     line [16, 16]
 ```
 
-2026-11-29 16 → 2026-12-28 16（+0）
+2026-11-30 16 → 2026-12-29 16（+0）
 
 
 ---

@@ -2,9 +2,9 @@
 
 ⭐ 16 · C# · Apache-2.0 · 推送 2026-12-27 · [GitHub](https://github.com/bimwright/nwd-mcp) · [官网](https://bimwright.dev/nwd-mcp) · 组织维护 · 中文 README
 
-**让 AI agent 通过 MCP 查询与脚本化操作 Navisworks 的网关**
+**连接 AI 客户端与本地 Navisworks 的 MCP 网关**
 
-面向 Autodesk Navisworks Manage 的 Model Context Protocol 网关，通过 stdin/stdout 让本地 AI agent 查询、检查、导航并脚本化操作 Navisworks 桌面会话。采用两进程模型：.NET 8 控制台服务器与版本专属的进程内插件通信，回环 TCP NDJSON 传输，支持 2022–2027 六个版本。提供 35 个 nwd_* 工具（只读模式 25 个），覆盖目标路由、文件、查询、选择集、视点、可见性、C# 脚本与 ToolBaker 工具编译；含逐会话令牌校验、多实例 PID 路由与写入确认机制。仅支持 Manage 版本（Freedom/Simulate 不支持），Windows 平台。
+本地 MCP 网关，通过 Navisworks 原生 .NET API 将支持 MCP 的 AI 客户端接入本机 Autodesk Navisworks Manage 2022-2027 会话。提供 45 个类型化工具（15 个工具集），覆盖模型树与属性查询、选择集与搜索集、视点与可见性、文件合并、碰撞检测，以及 UI 线程上的 Roslyn C# 脚本执行与 ToolBaker 工具固化。支持 --read-only 只读模式（28 个工具）、PID/文档确认、回环 TCP 32 字节令牌认证等安全控制。仅支持 Windows 上的 Navisworks Manage（不含 Freedom/Simulate）。
 
 ## 筛选速览
 
@@ -20,40 +20,38 @@
 
 ## 能力要点
 
-- 35 个 MCP 工具覆盖查询、选择、视点、可见性与 C# 脚本执行
-- 多实例路由：PID/ID/年份/auto 选择器与写入前文档确认机制
-- 回环 TCP 传输 + 逐会话随机令牌校验 + 文件路径脱敏
-- ToolBaker 可将建议工作流编译为可复用工具
+- 45 个 MCP 工具覆盖模型查询、选择集、视点、碰撞检测与 C# 脚本
+- --read-only 模式保留 28 个只读工具，写操作需 PID 与文档确认
+- 本地回环 TCP NDJSON 传输，无云中继
+- ToolBaker 可将重复工作流固化为经过验证的工具
 
 ## 适用场景
 
-- 让 Claude 等 MCP 客户端查询模型树与构件属性
-- AI 辅助导航视点、控制构件显隐
-- 通过 nwd_send_code 在 UI 线程运行 C# 脚本做批量操作
-- 多个 Navisworks 实例并行时为 agent 固定目标会话
+- 用 AI 客户端查询和汇总 BIM 协调模型信息
+- 通过自然语言运行碰撞测试并汇报结果
+- 让 AI 代理检查视点、隐藏/恢复模型项并保存审查记录
 
 ## 场景标签
 
-`GUI 自动化` · 领域:效率与自动化
+ · 领域:建筑/工程/BIM 自动化
 
 ## 证据(README 行号)
 
-> L12: `nwd-mcp` is a professional-grade Model Context Protocol (MCP) gateway for **Autodesk Navisworks Manage** automatio
-> L17: - **Two-Process Model:** Lightweight `.NET 8` console server communicating with a version-specific in-process plug-
-> L60: A default launch registers every toolset: **35 tools**. `--read-only` leaves **25**. Every tool uses the `nwd_*` pr
+> L5:  Local Model Context Protocol (MCP) gateway for Autodesk Navisworks Manage 2022-2027.
+> L18: `nwd-mcp` connects MCP-capable AI clients (Claude, Antigravity, Codex, Grok Build, Pi, OpenCode, Devin, Kilo, Herme
 
 ## 星数曲线
 
 ```mermaid
 xychart-beta
     title "bimwright/nwd-mcp 星数(近 7 点)"
-    x-axis ["2026-11-29", "2026-12-05", "2026-12-07", "2026-12-15", "2026-12-16", "2026-12-23", "2026-12-28"]
+    x-axis ["2026-11-30", "2026-12-05", "2026-12-07", "2026-12-15", "2026-12-16", "2026-12-23", "2026-12-29"]
     y-axis "stars" 10 --> 17
     line [11, 12, 13, 14, 15, 16, 16]
 ```
 
-2026-11-29 11 → 2026-12-28 16（+5）
+2026-11-30 11 → 2026-12-29 16（+5）
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-11-19 · 置信度 high · 依据 README sha `d265c31c9537` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-29 · 置信度 high · 依据 README sha `d5a6b0334315` · [字段定义](../../DATASET.md)*

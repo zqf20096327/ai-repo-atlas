@@ -39,6 +39,18 @@
 > L7: **A curated archive of system prompts and model notes from popular AI tools**
 > L18: A living collection of system prompts, tool descriptions and model notes from widely used AI tools and coding agent
 
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "joranemla/system-prompts-ai-tools 星数(近 2 点)"
+    x-axis ["2026-12-28", "2026-12-29"]
+    y-axis "stars" 10 --> 12
+    line [11, 11]
+```
+
+2026-12-28 11 → 2026-12-29 11（+0）
+
 
 ---
 *卡片 v1 · prompt 1.4 · 生成 2026-12-27 · 置信度 high · 依据 README sha `87537bfd8f8f` · [字段定义](../../DATASET.md)*

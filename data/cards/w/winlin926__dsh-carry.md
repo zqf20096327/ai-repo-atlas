@@ -2,15 +2,15 @@
 
 ⭐ 26 · TypeScript · MIT · 推送 2026-12-26 · [GitHub](https://github.com/winlin926/dsh-carry) · [官网](https://awesome-dsh-plugin.com/p/winlin926/dsh-carry/) · 个人维护 · 中文 README
 
-**DSH 远程控制插件：手机扫码访问官方 Web 界面**
+**DSH 远程控制插件：手机扫码跨网络操控电脑上的 AI 会话**
 
-DeepSeek Harness 的远程控制插件，安装到桌面端或通过 dsh CLI 添加后，手机用浏览器或 Android 应用扫码配对即可访问 DSH 会话：阅读流式回复、批准工具调用、预览下载工作区文件、远程添加工作区。支持同 Wi-Fi 直连与远程访问（Tailscale Funnel/Cloudflare Tunnel/自定义域名/自建 relay），内置电脑防休眠与手机亮屏开关、设备吊销与指纹核对。要求 DSH 0.2.2-rc.1 及以上与对应 Node.js 版本，Android 端需 8.0+。
+面向 DeepSeek Harness（DSH）用户的远程控制插件：电脑端安装后，手机通过浏览器或 Android 应用扫码配对，即可查看流式回复与工具输出、回答提问、批准工具调用、浏览远程工作区文件并在沙箱中预览。连接方式覆盖局域网直连与公网隧道（Tailscale Funnel / Cloudflare Quick Tunnel / 自建中继），支持双端防休眠、设备指纹校验、即时吊销设备等安全机制。仅电脑端需安装插件，浏览器免安装，Android 需 8.0+。
 
 ## 筛选速览
 
 | 维度 | 判定 | 备注 |
 |---|---|---|
-| AI 角色 | `ai-enhanced` | 去掉 AI 部分产品仍成立 |
+| AI 角色 | `ai-ecosystem` | LLM/agent 周边工具 |
 | 许可风险 | `permissive` | MIT |
 | 部署形态 | `None` |  |
 | 模型依赖 | — | README 未给出锁定关系 |
@@ -20,16 +20,17 @@ DeepSeek Harness 的远程控制插件，安装到桌面端或通过 dsh CLI 添
 
 ## 能力要点
 
-- 扫码配对后手机可批准工具调用、预览文件、接收通知
-- 远程访问支持 Tailscale Funnel、Cloudflare Tunnel、自定义域名与自建 relay
-- 双端防休眠：电脑 keep-awake 与手机亮屏独立开关
-- 桌面端插件安装与 dsh CLI 安装两种途径
+- 扫码配对后手机可实时查看流式回复并批准工具调用
+- 公网访问支持 Tailscale Funnel、Cloudflare Quick Tunnel 与自建中继多条路由
+- 双端防休眠、主机指纹校验、设备即时吊销
+- 远程浏览与切换工作区文件夹，沙箱内预览 HTML/XML 文件
 
 ## 适用场景
 
-- 离开电脑时用手机继续跟进 AI 会话并批准工具调用
-- 跨网络（蜂窝数据）远程访问家里/公司电脑上的 DSH
-- 在多台电脑间切换并集中管理配对设备
+- 离开电脑时在手机上跟进 AI 任务的进展并批准下一步
+- 出门前启用远程访问，用蜂窝网络连接家中电脑
+- 用手机浏览电脑文件夹并把目录加入工作区
+- 多台电脑间切换管理，统一接收后台提醒
 
 ## 场景标签
 
@@ -38,21 +39,21 @@ DeepSeek Harness 的远程控制插件，安装到桌面端或通过 dsh CLI 添
 ## 证据(README 行号)
 
 > L3:  An open-source remote control plugin for DeepSeek Harness (DSH) — continue sessions, approve tool calls, and previe
-> L57: Tools and workspace files still run inside DSH on your computer—keep your computer online with DSH running.
-> L75: Test over cellular data before leaving your desk. In **Remote Access**, click **Enable remote access** (prefers Tai
+> L27: dsh plugin --profile default add @winlin926/dsh-carry@latest
+> L49: - **Follow tasks live:** Read streaming replies and tool output, answer questions, and approve next steps.
 
 ## 星数曲线
 
 ```mermaid
 xychart-beta
     title "winlin926/dsh-carry 星数(近 7 点)"
-    x-axis ["2026-11-29", "2026-12-02", "2026-12-18", "2026-12-19", "2026-12-20", "2026-12-25", "2026-12-28"]
+    x-axis ["2026-11-29", "2026-12-02", "2026-12-18", "2026-12-19", "2026-12-20", "2026-12-25", "2026-12-29"]
     y-axis "stars" 1 --> 28
     line [3, 5, 16, 21, 25, 26, 26]
 ```
 
-2026-11-29 3 → 2026-12-28 26（+23）
+2026-11-29 3 → 2026-12-29 26（+23）
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-25 · 置信度 high · 依据 README sha `f3d843b547de` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-29 · 置信度 high · 依据 README sha `04c0178a003e` · [字段定义](../../DATASET.md)*

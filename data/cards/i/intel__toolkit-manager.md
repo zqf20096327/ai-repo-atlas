@@ -2,9 +2,9 @@
 
 ⭐ 15 · Python · Apache-2.0 · 推送 2026-12-24 · [GitHub](https://github.com/intel/toolkit-manager) · 组织维护
 
-**在 Intel Xeon 的 Kubernetes 上一键部署 LLM 推理平台**
+**给企业在 Intel 平台一键部署 Kubernetes 上 OpenAI 兼容 LLM 推理栈**
 
-面向 Intel® Xeon® 平台的 Kubernetes 部署安装器：单个脚本从裸金属完成集群供给、平台服务（Istio、Envoy 网关、Keycloak 认证、PostgreSQL、可观测性栈）、模型服务（vLLM/OVMS）与 OpenAI 兼容端点配置，可选装 RAG（Chatbot Toolkit）与 Agent（Agent Toolkit）层。要求 Ubuntu 22.04/24.04 或 RHEL/Rocky x86_64、免密 sudo 与网络访问，单节点安装约 15-20 分钟。
+一个以 shell 安装脚本 `toolkit_manager.sh` 为入口的部署管理平台，按分层架构在裸机上构建 Kubernetes AI 栈：第 1 层用 Kubespray 建 Kubernetes 集群与存储，第 2 层安装 Envoy Gateway、Keycloak 认证、cert-manager、Grafana/Prometheus/Loki/Tempo 可观测组件，第 3 层经 KServe 与 vLLM/OpenVINO Model Server 提供 OpenAI 兼容 API 的模型服务，第 4 层可选部署 RAG 聊天或带沙箱与 LiteLLM 虚拟密钥的 Agent 工具包。面向 Intel Xeon/Arc 硬件，需 sudo、至少 32 核/64GB 内存/300GB 磁盘。
 
 ## 筛选速览
 
@@ -20,39 +20,39 @@
 
 ## 能力要点
 
-- 单脚本完成 Kubernetes 供给到 AI 网关的四层部署
-- OpenAI 兼容 API 端点，兼容现有 OpenAI 客户端
-- 内置 Keycloak OIDC 认证与 Grafana/Prometheus/Loki/Tempo 可观测性
-- 可选 RAG 与 Agent 工具层（向量库、MCP 网关、LiteLLM 虚拟密钥）
+- 分层安装目标（infrastructure/platform/inference/chatbot/agent-toolkit）自动安装下层依赖
+- 模型服务统一收口到 OpenAI 兼容 API，需 Keycloak 令牌或 LiteLLM 虚拟密钥认证
+- model-manager 命令一键部署/移除模型，Grafana 按引擎出仪表盘
+- 支持多机集群、BYO 集群、OpenShift 及 NUMA CPU 绑核调优
 
 ## 适用场景
 
-- 在 Intel Xeon 服务器上从裸金属搭建 LLM 推理端点
-- 为团队部署带认证与监控的生产级 AI 平台
-- 部署文档摄取、向量检索与聊天界面的完整 RAG 应用
-- 为 Agent 应用提供沙箱与受治理的 LLM 网关
+- 在 Intel Xeon 服务器上从零搭建可扩展的 LLM 推理端点
+- 为企业内部部署带 RAG 的文档问答聊天机器人
+- 给多个 Agent 分配独立虚拟密钥并追踪调用链
+- 搭建自带认证、监控与日志的生产级模型服务平台
 
 ## 场景标签
 
-`推理引擎` `MLOps` `RAG` · 领域:知识与检索
+`推理引擎` `MLOps` `聊天机器人` `RAG` · 领域:对话与助手
 
 ## 证据(README 行号)
 
-> L12: > Deploy and connect LLM inference, RAG, and agentic workflows in a customizable Kubernetes-based platform — with a
-> L20: A single installer script, `toolkit_manager.sh`, takes bare-metal nodes through Kubernetes provisioning, platform s
+> L20: Toolkit Manager wires these together in a pre-integrated, customizable Kubernetes stack optimized for Intel® platfo
+> L32: |3|**Intel® Inference Toolkit**|Serves models behind one OpenAI-compatible API|Envoy AI Gateway, KServe, vLLM / Ope
 
 ## 星数曲线
 
 ```mermaid
 xychart-beta
     title "intel/toolkit-manager 星数(近 4 点)"
-    x-axis ["2026-11-29", "2026-12-03", "2026-12-05", "2026-12-28"]
+    x-axis ["2026-11-30", "2026-12-03", "2026-12-05", "2026-12-29"]
     y-axis "stars" 12 --> 16
     line [13, 14, 15, 15]
 ```
 
-2026-11-29 13 → 2026-12-28 15（+2）
+2026-11-30 13 → 2026-12-29 15（+2）
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-11-21 · 置信度 high · 依据 README sha `2cb71897296d` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-29 · 置信度 high · 依据 README sha `27e65f324a02` · [字段定义](../../DATASET.md)*

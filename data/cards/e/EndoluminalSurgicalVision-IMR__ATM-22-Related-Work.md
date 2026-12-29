@@ -45,12 +45,12 @@ MICCAI 2022 Multi-site, Multi-domain Airway Tree Modeling (ATM'22) 挑战赛的�
 ```mermaid
 xychart-beta
     title "EndoluminalSurgicalVision-IMR/ATM-22-Related-Work 星数(近 2 点)"
-    x-axis ["2026-11-29", "2026-12-28"]
+    x-axis ["2026-11-30", "2026-12-29"]
     y-axis "stars" 173 --> 175
     line [174, 174]
 ```
 
-2026-11-29 174 → 2026-12-28 174（+0）
+2026-11-30 174 → 2026-12-29 174（+0）
 
 
 ---

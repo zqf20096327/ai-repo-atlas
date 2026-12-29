@@ -46,13 +46,13 @@ keinsaas Navigator（前身 better-chatbot）是一个可自托管的开源 AI �
 
 ```mermaid
 xychart-beta
-    title "keinsaasforever/better-chatbot 星数(近 4 点)"
-    x-axis ["2026-11-29", "2026-12-18", "2026-12-19", "2026-12-28"]
+    title "keinsaasforever/better-chatbot 星数(近 5 点)"
+    x-axis ["2026-11-30", "2026-12-18", "2026-12-19", "2026-12-28", "2026-12-29"]
     y-axis "stars" 1196 --> 1201
-    line [1197, 1198, 1199, 1200]
+    line [1197, 1198, 1199, 1200, 1200]
 ```
 
-2026-11-29 1,197 → 2026-12-28 1,200（+3）
+2026-11-30 1,197 → 2026-12-29 1,200（+3）
 
 
 ---

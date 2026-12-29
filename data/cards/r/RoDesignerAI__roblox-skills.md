@@ -45,13 +45,13 @@ RoDesigner 出品的 27 个 SKILL.md 格式 agent 技能，覆盖从规划访谈
 
 ```mermaid
 xychart-beta
-    title "RoDesignerAI/roblox-skills 星数(近 3 点)"
-    x-axis ["2026-12-26", "2026-12-27", "2026-12-28"]
+    title "RoDesignerAI/roblox-skills 星数(近 4 点)"
+    x-axis ["2026-12-26", "2026-12-27", "2026-12-28", "2026-12-29"]
     y-axis "stars" 43 --> 53
-    line [44, 49, 52]
+    line [44, 49, 52, 52]
 ```
 
-2026-12-26 44 → 2026-12-28 52（+8）
+2026-12-26 44 → 2026-12-29 52（+8）
 
 
 ---

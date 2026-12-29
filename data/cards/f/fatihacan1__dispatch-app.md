@@ -40,6 +40,18 @@
 > L3:  A team of coding agents, in one window.
 > L16: - **Your own subscriptions.** Every agent is the real CLI, signed in with your account. Dispatch sells no tokens an
 
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "fatihacan1/dispatch-app 星数(近 2 点)"
+    x-axis ["2026-12-28", "2026-12-29"]
+    y-axis "stars" 5 --> 7
+    line [6, 6]
+```
+
+2026-12-28 6 → 2026-12-29 6（+0）
+
 
 ---
 *卡片 v1 · prompt 1.4 · 生成 2026-12-27 · 置信度 high · 依据 README sha `44ce3426f1de` · [字段定义](../../DATASET.md)*

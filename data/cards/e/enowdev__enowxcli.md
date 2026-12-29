@@ -46,12 +46,12 @@ Rust 编写的终端 AI 编程代理：任务由 Orchestrator/Writer/Researcher 
 ```mermaid
 xychart-beta
     title "enowdev/enowxcli 星数(近 3 点)"
-    x-axis ["2026-11-29", "2026-12-10", "2026-12-28"]
+    x-axis ["2026-11-30", "2026-12-10", "2026-12-29"]
     y-axis "stars" 66 --> 69
     line [67, 68, 68]
 ```
 
-2026-11-29 67 → 2026-12-28 68（+1）
+2026-11-30 67 → 2026-12-29 68（+1）
 
 
 ---

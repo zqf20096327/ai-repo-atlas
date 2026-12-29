@@ -44,12 +44,12 @@ Gemini CLI 扩展：将 CLI 连接到 GitLab 官方托管的 MCP 服务器（git
 ```mermaid
 xychart-beta
     title "GitLab-Ecosystem/Gemini-CLI-Extensions 星数(近 2 点)"
-    x-axis ["2026-11-29", "2026-12-28"]
+    x-axis ["2026-11-30", "2026-12-29"]
     y-axis "stars" 14 --> 16
     line [15, 15]
 ```
 
-2026-11-29 15 → 2026-12-28 15（+0）
+2026-11-30 15 → 2026-12-29 15（+0）
 
 
 ---

@@ -45,13 +45,13 @@
 
 ```mermaid
 xychart-beta
-    title "Ktulu-Analog/promethee 星数(近 2 点)"
-    x-axis ["2026-11-29", "2026-12-28"]
+    title "Ktulu-Analog/promethee 星数(近 3 点)"
+    x-axis ["2026-11-30", "2026-12-28", "2026-12-29"]
     y-axis "stars" 9 --> 12
-    line [11, 10]
+    line [11, 10, 10]
 ```
 
-2026-11-29 11 → 2026-12-28 10（-1）
+2026-11-30 11 → 2026-12-29 10（-1）
 
 
 ---

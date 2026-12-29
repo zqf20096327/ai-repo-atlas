@@ -40,6 +40,18 @@
 > L5:  Open-Source OSINT, Attack-Surface Recon, and Cyber Threat Intelligence platform with interactive entity graphs, mul
 > L27: - **Multi-provider AI analyst** — bring your own key for Google Gemini, Anthropic Claude, OpenAI, DeepSeek, or Open
 
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "ShadowHorn-Project/ShadowHorn 星数(近 2 点)"
+    x-axis ["2026-12-28", "2026-12-29"]
+    y-axis "stars" 14 --> 16
+    line [15, 15]
+```
+
+2026-12-28 15 → 2026-12-29 15（+0）
+
 
 ---
 *卡片 v1 · prompt 1.4 · 生成 2026-12-27 · 置信度 high · 依据 README sha `630212fa83bc` · [字段定义](../../DATASET.md)*

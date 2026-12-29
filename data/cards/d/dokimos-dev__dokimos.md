@@ -2,9 +2,9 @@
 
 ⭐ 66 · Java · MIT · 推送 2026-12-27 · [GitHub](https://github.com/dokimos-dev/dokimos) · [官网](https://dokimos.dev) · 组织维护
 
-**给 Java/Kotlin 开发者的 LLM 与 Agent 评测框架，跑在 JUnit 和 CI 中**
+**给 Java/Kotlin 开发者的 LLM 与 Agent 评测框架**
 
-面向 Java 与 Kotlin LLM 应用的评测框架：提供幻觉检测、忠实度、上下文相关性、LLM as a judge 等内置评估器，支持从 JSON/CSV 加载数据集，在 JUnit 参数化测试与 CI/CD 流水线中运行，并可评估 agent 的工具调用、任务完成与执行轨迹。提供质量回归门禁、成本与延迟跟踪、实验结果导出（JSON/HTML/Markdown/CSV）。通过 Maven/Gradle 引入，模块化集成 Spring AI、LangChain4j、Koog、Embabel、Google ADK 等；另有可选实验服务器，用 docker-compose 部署并提供 Web UI。要求 Java 17+，部分集成需 Java 21。
+面向 Java 与 Kotlin 的 LLM 应用评测框架：提供幻觉检测、忠实度、上下文相关性、LLM-as-a-judge 等内置评估器，支持从 JSON/CSV 加载数据集并批量运行实验、导出 JSON/HTML/Markdown/CSV 报告。通过 JUnit 参数化测试与基线回归门禁接入现有测试套件与 CI/CD；提供 tool call 校验、任务完成度、参数幻觉检测等 Agent 评测能力，以及可选的实验追踪服务器（Docker 部署，带 Web UI）。要求 Java 17+，Embabel 集成需 Java 21。
 
 ## 筛选速览
 
@@ -20,16 +20,17 @@
 
 ## 能力要点
 
-- 内置幻觉检测、忠实度、上下文相关性与 LLM as a judge 评估器
-- 以 @DatasetSource 作为 JUnit 参数化测试运行，支持质量回归门禁
-- agent 评估：工具调用校验、参数幻觉检测与执行轨迹评分
-- 实验结果导出为 JSON/HTML/Markdown/CSV，可上报可选 Web UI 服务器
+- JUnit 集成：评测以参数化测试形式在现有测试套件中运行
+- 内置幻觉检测、忠实度、上下文相关性、LLM-as-a-judge 评估器
+- Agent 评测：tool call 校验、任务完成度、参数幻觉检测
+- 回归门禁与基线提交，质量下降时使构建失败，并对可疑样本重跑以降低噪声
 
 ## 适用场景
 
-- 在 CI/CD 流水线中对 LLM 应用做回归测试并在质量下降时使构建失败
-- 评估用 LangChain4j 或 Spring AI 构建的 RAG 流水线与 AI 助手
-- 对使用工具的 agent 进行工具调用正确性与任务完成度评分
+- 在 CI/CD 中对 LLM 应用做回归测试，质量下降时阻断构建
+- 评测使用工具调用的 AI Agent 行为与执行轨迹
+- 批量运行数据集实验并聚合通过率、成本与延迟指标
+- 用可选 Server 在 Web UI 中长期跟踪实验结果
 
 ## 场景标签
 
@@ -39,20 +40,20 @@
 
 > L17: Dokimos is an evaluation framework for LLM applications in Java and Kotlin. It helps you evaluate responses, track 
 > L19: It integrates with **JUnit**, **LangChain4j**, **Spring AI**, **Spring AI Alibaba**, **Google ADK (Java & Kotlin)**
-> L24: - **Framework agnostic**: Works with LangChain4j, Spring AI, Spring AI Alibaba, Google ADK (Java & Kotlin), Koog, a
+> L26: - **Agent evaluation**: Evaluate AI agents with tool call validation, task completion, argument hallucination detec
 
 ## 星数曲线
 
 ```mermaid
 xychart-beta
     title "dokimos-dev/dokimos 星数(近 4 点)"
-    x-axis ["2026-11-29", "2026-12-25", "2026-12-27", "2026-12-28"]
+    x-axis ["2026-11-30", "2026-12-25", "2026-12-27", "2026-12-29"]
     y-axis "stars" 63 --> 67
     line [64, 65, 66, 66]
 ```
 
-2026-11-29 64 → 2026-12-28 66（+2）
+2026-11-30 64 → 2026-12-29 66（+2）
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-27 · 置信度 high · 依据 README sha `abc0cf32856e` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-29 · 置信度 high · 依据 README sha `d7eacfa169ca` · [字段定义](../../DATASET.md)*

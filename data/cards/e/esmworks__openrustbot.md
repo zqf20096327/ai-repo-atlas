@@ -40,6 +40,18 @@
 > L21: OpenRustBot runs AI agents as bots, on a server of your own or on your own computer. Each bot works through an agen
 > L26: They run on the Claude, ChatGPT, Copilot or Gemini plan you already have, ask before they do anything that matters,
 
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "esmworks/openrustbot 星数(近 2 点)"
+    x-axis ["2026-12-28", "2026-12-29"]
+    y-axis "stars" 11 --> 13
+    line [12, 12]
+```
+
+2026-12-28 12 → 2026-12-29 12（+0）
+
 
 ---
 *卡片 v1 · prompt 1.4 · 生成 2026-12-27 · 置信度 high · 依据 README sha `6901259acd9d` · [字段定义](../../DATASET.md)*

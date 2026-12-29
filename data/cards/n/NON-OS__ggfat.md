@@ -42,6 +42,18 @@
 > L72: **An agent for real projects.** It maps your code, looks up who uses a function before changing it, and works in sm
 > L78: **Models bigger than your memory.** The NØNOS engine patches llama.cpp to stream a mixture-of-experts model from th
 
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "NON-OS/ggfat 星数(近 2 点)"
+    x-axis ["2026-12-28", "2026-12-29"]
+    y-axis "stars" 2 --> 4
+    line [3, 3]
+```
+
+2026-12-28 3 → 2026-12-29 3（+0）
+
 
 ---
 *卡片 v1 · prompt 1.4 · 生成 2026-12-27 · 置信度 high · 依据 README sha `5ad0395e66da` · [字段定义](../../DATASET.md)*

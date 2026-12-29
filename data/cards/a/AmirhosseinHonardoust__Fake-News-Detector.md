@@ -44,13 +44,13 @@
 
 ```mermaid
 xychart-beta
-    title "AmirhosseinHonardoust/Fake-News-Detector 星数(近 5 点)"
-    x-axis ["2026-11-29", "2026-11-30", "2026-12-04", "2026-12-15", "2026-12-28"]
+    title "AmirhosseinHonardoust/Fake-News-Detector 星数(近 4 点)"
+    x-axis ["2026-11-30", "2026-12-04", "2026-12-15", "2026-12-29"]
     y-axis "stars" 108 --> 111
-    line [109, 110, 109, 110, 110]
+    line [110, 109, 110, 110]
 ```
 
-2026-11-29 109 → 2026-12-28 110（+1）
+2026-11-30 110 → 2026-12-29 110（+0）
 
 
 ---

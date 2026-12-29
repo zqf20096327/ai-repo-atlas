@@ -2,34 +2,34 @@
 
 ⭐ 15 · Python · MIT · 推送 2026-11-25 · [GitHub](https://github.com/talos-kernel/Talos) · [官网](https://talos-agent.ch) · 组织维护
 
-**自托管 AI agent：以确定性权限内核约束终端/Telegram 上的模型操作**
+**自托管终端/Telegram AI agent，用确定性权限内核约束执行**
 
-Talos 是面向 macOS/Linux（含树莓派）的自托管 AI agent，通过终端与 Telegram 交互，可搜索、写文件、运行工具。核心机制是确定性权限内核：模型只能提议，每个副作用需绑定精确参数的一次性 30 秒令牌授权，shell 强制沙箱（Linux bubblewrap / macOS sandbox-exec），并有只追加审计日志。支持本地 Ollama、Claude Code CLI 或 API key 接入模型。当前为 release candidate 阶段；不防御恶意模型，非多租户边界。安装需 Python 3.11+，git clone 源码或安装脚本/Homebrew CLI。
+面向 macOS/Linux（含 Raspberry Pi）的自托管 AI agent，可接入终端与 Telegram，执行搜索、写作和工具调用。核心机制是确定性权限内核：模型只提议动作，每个动作需绑定精确参数、一次有效 30 秒的能力令牌才能执行，外壳在 bubblewrap/sandbox-exec 沙箱运行，附只增审计轨迹与 277 个对抗测试场景。支持本地 Ollama、Claude Code CLI 或 API provider，另有 faster-whisper 本地语音转写。MIT 许可，需 Python 3.11+。
 
 ## 筛选速览
 
 | 维度 | 判定 | 备注 |
 |---|---|---|
-| AI 角色 | `ai-native` | 本体是模型或模型工具 |
+| AI 角色 | `ai-ecosystem` | LLM/agent 周边工具 |
 | 许可风险 | `permissive` | MIT |
 | 部署形态 | `library` | 以包/库形式分发 |
 | 模型依赖 | local-ok | 支持本地模型 |
 | 硬件要求 | — | 无带数字的原话,不猜 |
 | 安装摩擦 | `medium` | 含编译或系统依赖之一 |
-| 成熟度 | `idea` | |
+| 成熟度 | — | 结构信号不足 |
 
 ## 能力要点
 
-- 权限令牌绑定精确参数，一次性、30 秒有效，原始 runner 无令牌不可达
-- shell 强制沙箱（bubblewrap/sandbox-exec），无沙箱则拒绝执行
-- 277 个对抗场景在每次变更时运行（redteam.py）
-- faster-whisper 本地转写、piper 离线语音、只读浏览器等本地能力
+- 确定性权限内核：能力令牌绑定精确参数，一次有效 30 秒
+- 沙箱化 shell 执行（bubblewrap/sandbox-exec）与 append-only 审计轨迹
+- 277 个对抗性红队场景随每次变更运行
+- 本地 faster-whisper 语音转写与 piper 离线语音合成
 
 ## 适用场景
 
-- 在自有硬件上跑带权限审批的终端/Telegram AI 助手
-- 让 agent 执行 shell 与文件操作但保留逐项审批与审计
-- 树莓派等本地设备上运行 local-first 的私人 agent
+- 让 AI agent 在终端安全执行搜索、笔记整理、报告生成等任务
+- 通过 Telegram 远程审批和跟踪 agent 任务
+- 在树莓派等自有硬件上运行本地模型的自主 agent
 
 ## 场景标签
 
@@ -37,22 +37,21 @@ Talos 是面向 macOS/Linux（含树莓派）的自托管 AI agent，通过终�
 
 ## 证据(README 行号)
 
-> L24: Talos is an **open-source, self-hosted AI agent for terminal and Telegram** on macOS
-> L26: the Claude Code CLI, or a configured API provider. Talos searches, writes and runs
-> L27: tools — but only after a deterministic permission kernel has ruled on the action.
+> L30: Talos is an **open-source, self-hosted AI agent for terminal and Telegram** on macOS
+> L33: tools — but only after a deterministic permission kernel has ruled on the action.
 
 ## 星数曲线
 
 ```mermaid
 xychart-beta
     title "talos-kernel/Talos 星数(近 3 点)"
-    x-axis ["2026-11-29", "2026-12-09", "2026-12-28"]
+    x-axis ["2026-11-30", "2026-12-09", "2026-12-29"]
     y-axis "stars" 14 --> 17
     line [16, 15, 15]
 ```
 
-2026-11-29 16 → 2026-12-28 15（-1）
+2026-11-30 16 → 2026-12-29 15（-1）
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-10-31 · 置信度 mid · 依据 README sha `4f9a5d3e027d` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-29 · 置信度 mid · 依据 README sha `48dadddfb7ac` · [字段定义](../../DATASET.md)*

@@ -45,13 +45,13 @@
 
 ```mermaid
 xychart-beta
-    title "treylom/prompt-engineering-skills 星数(近 3 点)"
-    x-axis ["2026-11-29", "2026-11-30", "2026-12-28"]
-    y-axis "stars" 193 --> 196
-    line [194, 195, 195]
+    title "treylom/prompt-engineering-skills 星数(近 2 点)"
+    x-axis ["2026-11-30", "2026-12-29"]
+    y-axis "stars" 194 --> 196
+    line [195, 195]
 ```
 
-2026-11-29 194 → 2026-12-28 195（+1）
+2026-11-30 195 → 2026-12-29 195（+0）
 
 
 ---

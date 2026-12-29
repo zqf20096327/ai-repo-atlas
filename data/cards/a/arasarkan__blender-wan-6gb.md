@@ -40,6 +40,18 @@
 > L8: pass from Blender and feeds it to **Wan 2.1 VACE 1.3B** in ComfyUI as a control video. Wan then paints the scene
 > L41: |GPU|NVIDIA, 6 GB VRAM (RTX 4050 Laptop)|
 
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "arasarkan/blender-wan-6gb 星数(近 2 点)"
+    x-axis ["2026-12-28", "2026-12-29"]
+    y-axis "stars" 2 --> 4
+    line [3, 3]
+```
+
+2026-12-28 3 → 2026-12-29 3（+0）
+
 
 ---
 *卡片 v1 · prompt 1.4 · 生成 2026-12-27 · 置信度 high · 依据 README sha `129b5669090b` · [字段定义](../../DATASET.md)*

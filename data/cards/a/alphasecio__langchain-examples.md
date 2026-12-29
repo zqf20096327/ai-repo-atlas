@@ -45,13 +45,13 @@
 
 ```mermaid
 xychart-beta
-    title "alphasecio/langchain-examples 星数(近 4 点)"
-    x-axis ["2026-11-29", "2026-11-30", "2026-12-05", "2026-12-28"]
-    y-axis "stars" 550 --> 554
-    line [551, 552, 553, 553]
+    title "alphasecio/langchain-examples 星数(近 3 点)"
+    x-axis ["2026-11-30", "2026-12-05", "2026-12-29"]
+    y-axis "stars" 551 --> 554
+    line [552, 553, 553]
 ```
 
-2026-11-29 551 → 2026-12-28 553（+2）
+2026-11-30 552 → 2026-12-29 553（+1）
 
 
 ---

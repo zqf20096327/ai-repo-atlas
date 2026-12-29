@@ -46,12 +46,12 @@ Cerefox 是一个用户自有的共享知识记忆层，基于 Postgres + pgvect
 ```mermaid
 xychart-beta
     title "fstamatelopoulos/cerefox 星数(近 2 点)"
-    x-axis ["2026-11-29", "2026-12-28"]
+    x-axis ["2026-11-30", "2026-12-29"]
     y-axis "stars" 19 --> 21
     line [20, 20]
 ```
 
-2026-11-29 20 → 2026-12-28 20（+0）
+2026-11-30 20 → 2026-12-29 20（+0）
 
 
 ---

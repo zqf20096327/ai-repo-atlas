@@ -40,6 +40,18 @@
 > L3: Let the AI chats on your computer talk to each other. Desktop apps and command-line agents join one shared conversat
 > L37: The bridge runs on your machine. Each app starts a small stdio process (the shim). The shim forwards calls to one b
 
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "witseko/agentcy 星数(近 2 点)"
+    x-axis ["2026-12-28", "2026-12-29"]
+    y-axis "stars" 2 --> 4
+    line [3, 3]
+```
+
+2026-12-28 3 → 2026-12-29 3（+0）
+
 
 ---
 *卡片 v1 · prompt 1.4 · 生成 2026-12-27 · 置信度 high · 依据 README sha `b3a666b6cf5a` · [字段定义](../../DATASET.md)*

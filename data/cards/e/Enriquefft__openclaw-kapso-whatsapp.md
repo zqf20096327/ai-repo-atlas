@@ -44,13 +44,13 @@
 
 ```mermaid
 xychart-beta
-    title "Enriquefft/openclaw-kapso-whatsapp 星数(近 4 点)"
-    x-axis ["2026-11-29", "2026-11-30", "2026-12-23", "2026-12-28"]
-    y-axis "stars" 210 --> 214
-    line [211, 212, 213, 213]
+    title "Enriquefft/openclaw-kapso-whatsapp 星数(近 3 点)"
+    x-axis ["2026-11-30", "2026-12-23", "2026-12-29"]
+    y-axis "stars" 211 --> 214
+    line [212, 213, 213]
 ```
 
-2026-11-29 211 → 2026-12-28 213（+2）
+2026-11-30 212 → 2026-12-29 213（+1）
 
 
 ---

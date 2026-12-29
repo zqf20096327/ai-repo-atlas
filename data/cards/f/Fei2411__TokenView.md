@@ -41,6 +41,18 @@
 > L30: - **CLI & Desktop**: Claude Code, Codex, Antigravity, Gemini CLI, Qwen Code, Kimi Code, Devin, DS Bot, Pi, OMP, Amp
 > L60: - **Zero dependencies** — Pure Python stdlib + vanilla ES Modules, no build step or external CDNs.
 
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "Fei2411/TokenView 星数(近 2 点)"
+    x-axis ["2026-12-28", "2026-12-29"]
+    y-axis "stars" 13 --> 15
+    line [14, 14]
+```
+
+2026-12-28 14 → 2026-12-29 14（+0）
+
 
 ---
 *卡片 v1 · prompt 1.4 · 生成 2026-12-27 · 置信度 high · 依据 README sha `1f6d327a7cef` · [字段定义](../../DATASET.md)*

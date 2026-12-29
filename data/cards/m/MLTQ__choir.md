@@ -42,6 +42,18 @@ Choir-1.15B 是一个 1,145.4M 参数的复数式循环语言模型（Toroid Tra
 > L31: Zero Python. Zero PyTorch. Zero virtualenvs. Everything — SafeTensors mmap loading, SmolLM2 byte-level BPE tokeniza
 > L51: - **8-Tab Native Desktop Workbench (Qt6 Quick + Omarchy live theme)**:
 
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "MLTQ/choir 星数(近 2 点)"
+    x-axis ["2026-12-28", "2026-12-29"]
+    y-axis "stars" 2 --> 4
+    line [3, 3]
+```
+
+2026-12-28 3 → 2026-12-29 3（+0）
+
 
 ---
 *卡片 v1 · prompt 1.4 · 生成 2026-12-27 · 置信度 high · 依据 README sha `63680fc97aeb` · [字段定义](../../DATASET.md)*

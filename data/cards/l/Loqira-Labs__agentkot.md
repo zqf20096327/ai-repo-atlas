@@ -1,10 +1,10 @@
 # Loqira-Labs/agentkot
 
-⭐ 16 · 推送 2026-12-25 · [GitHub](https://github.com/Loqira-Labs/agentkot) · [官网](https://agentkot.ai) · 组织维护 · 中文 README
+⭐ 16 · 推送 2026-12-25 · [GitHub](https://github.com/Loqira-Labs/agentkot) · [官网](https://agentkot.ai) · 个人维护
 
-**自托管单文件多 provider AI agent 编排运行时**
+**单文件自托管的 AI agent 运行时，跨模型提供商组建 agent 团队**
 
-以单个可执行文件形式分发的 agent harness：内置 web 界面、shell/文件/搜索/记忆/媒体生成/编排工具，可读取代码与文档、编辑文件、执行命令，并通过 Agent{spawn|delegate|hire} 让多个 agent 分别运行在不同 provider 的不同模型上组成团队。明确不提供沙箱、权限确认、skills 子系统与 MCP 隔离，隔离由外部环境（容器/虚拟机）承担。以预编译二进制分发（Linux/macOS/Windows），运行依赖 PATH 中的 ripgrep 与 git。
+KOT 是一个单可执行文件的 AI agent 工具，内置 web UI、工具集、记忆与编排机制，无需 MCP 或 skills 子系统。用户在主对话中下达任务，lead agent 将子任务分发给运行在不同提供商模型上的 helper，各 helper 拥有独立会话与上下文，结果回流主对话。支持会话中热切换模型/提供商、后台长任务监视器、项目/用户/本地三级记忆、上下文压缩，以及图像/视频/音乐/语音生成工具。README 明确声明不含沙箱、权限确认与安全隔离，建议用户自行在容器/虚拟机中运行。
 
 ## 筛选速览
 
@@ -13,46 +13,47 @@
 | AI 角色 | `ai-ecosystem` | LLM/agent 周边工具 |
 | 许可风险 | `none` | — |
 | 部署形态 | `desktop` | 安装包/桌面程序 |
-| 模型依赖 | local-ok | 支持本地模型 |
+| 模型依赖 | locked-api |  |
 | 硬件要求 | — | 无带数字的原话,不猜 |
 | 安装摩擦 | `low` | 无编译、无系统依赖或容器化 |
 | 成熟度 | — | 结构信号不足 |
 
 ## 能力要点
 
-- 单可执行文件：web UI、工具、记忆与编排内嵌于二进制
-- 多 provider 团队编排：子 agent 可指定 provider/model，运行中可切换
-- 支持 16 种 provider 接入（OAuth 订阅或 API key），ollama/lmstudio 可无 key 本地运行
--  kot doctor 检查环境依赖与凭据状态
+- 单可执行文件内置 web UI、工具、记忆与编排
+- 不同 provider 的模型在主聊天中协同分工，各 helper 独立会话
+- 会话中途热切换提供商与模型，历史保留无需重述
+- 后台长任务监视器（最长 12 小时）与 TOML 流水线断点恢复
 
 ## 适用场景
 
-- 在本机跨多个 LLM 提供商组建分工的多 agent 团队
-- 通过 web 界面驱动 agent 执行代码阅读、文件编辑与命令运行
-- 在容器或虚拟机内自行隔离运行高风险 agent 任务
+- 用一个主对话协调多个提供商的模型分工完成编码任务
+- 耗尽某个模型配额时无缝切换到另一提供商继续任务
+- 后台运行构建/测试/训练任务并由 agent 自动汇报
+- 在 agent 对话中直接生成图像、视频、音乐并保存到项目
 
 ## 场景标签
 
-`Agent 框架` `多智能体` · 领域:Agent 开发
+`多智能体` · 领域:Agent 开发
 
 ## 证据(README 行号)
 
-> L9: The best working agent you can install on your own machine. One executable: it reads code and documents, searches th
-> L25: One agent on one model is either slow, or shallow, or a bottleneck. Here roles are spread across providers, and eve
-> L166: Supported: `anthropic`, `anthropic-oauth`, `openai`, `openai-codex`, `gemini`, `deepseek`, `grok`, `openrouter`, `
+> L9: A working agent on your own machine. One executable reads code and documents, searches the project, edits files, run
+> L82: **KOT** is not a wrapper around someone else's CLI. It is the agent itself: its own runtime, its own tools, and dir
+> L104: **2. Install `git` and `ripgrep`.** The agent does not run properly without them, and `kot doctor` reports them as
 
 ## 星数曲线
 
 ```mermaid
 xychart-beta
     title "Loqira-Labs/agentkot 星数(近 4 点)"
-    x-axis ["2026-11-29", "2026-12-03", "2026-12-09", "2026-12-28"]
+    x-axis ["2026-11-30", "2026-12-03", "2026-12-09", "2026-12-29"]
     y-axis "stars" 13 --> 17
     line [14, 15, 16, 16]
 ```
 
-2026-11-29 14 → 2026-12-28 16（+2）
+2026-11-30 14 → 2026-12-29 16（+2）
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-10-31 · 置信度 high · 依据 README sha `8db2a00d4293` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-29 · 置信度 high · 依据 README sha `84802cc954ea` · [字段定义](../../DATASET.md)*

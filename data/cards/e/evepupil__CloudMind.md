@@ -45,13 +45,13 @@ CloudMind 是部署在用户自己 Cloudflare 账号里的 AI 记忆层：采集
 
 ```mermaid
 xychart-beta
-    title "evepupil/CloudMind 星数(近 3 点)"
-    x-axis ["2026-11-29", "2026-11-30", "2026-12-28"]
-    y-axis "stars" 16 --> 19
-    line [17, 18, 18]
+    title "evepupil/CloudMind 星数(近 2 点)"
+    x-axis ["2026-11-30", "2026-12-29"]
+    y-axis "stars" 17 --> 19
+    line [18, 18]
 ```
 
-2026-11-29 17 → 2026-12-28 18（+1）
+2026-11-30 18 → 2026-12-29 18（+0）
 
 
 ---

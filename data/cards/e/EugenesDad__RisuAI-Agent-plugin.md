@@ -45,13 +45,13 @@
 
 ```mermaid
 xychart-beta
-    title "EugenesDad/RisuAI-Agent-plugin 星数(近 3 点)"
-    x-axis ["2026-11-29", "2026-12-03", "2026-12-28"]
+    title "EugenesDad/RisuAI-Agent-plugin 星数(近 4 点)"
+    x-axis ["2026-11-30", "2026-12-03", "2026-12-28", "2026-12-29"]
     y-axis "stars" 18 --> 22
-    line [19, 20, 21]
+    line [19, 20, 21, 21]
 ```
 
-2026-11-29 19 → 2026-12-28 21（+2）
+2026-11-30 19 → 2026-12-29 21（+2）
 
 
 ---

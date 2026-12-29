@@ -40,6 +40,18 @@
 > L35: A cutting-edge AI SaaS platform that enables users to create, discover, and enjoy podcasts with advanced features l
 > L59: 👉 **Podcast Creation Page**: Facilitates podcast creation with text-to-speech conversion, AI-generated images, and 
 
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "deepsingh132/aionair 星数(近 2 点)"
+    x-axis ["2026-12-28", "2026-12-29"]
+    y-axis "stars" 51 --> 53
+    line [52, 52]
+```
+
+2026-12-28 52 → 2026-12-29 52（+0）
+
 
 ---
 *卡片 v1 · prompt 1.4 · 生成 2026-12-27 · 置信度 high · 依据 README sha `9f7fdb359b6d` · [字段定义](../../DATASET.md)*

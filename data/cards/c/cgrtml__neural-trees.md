@@ -45,13 +45,13 @@ scikit-learn 兼容的 Python 库，用 PyTorch 实现软决策树（分类/回�
 
 ```mermaid
 xychart-beta
-    title "cgrtml/neural-trees 星数(近 4 点)"
-    x-axis ["2026-11-29", "2026-11-30", "2026-12-06", "2026-12-28"]
+    title "cgrtml/neural-trees 星数(近 3 点)"
+    x-axis ["2026-11-30", "2026-12-06", "2026-12-29"]
     y-axis "stars" 37 --> 40
-    line [38, 39, 38, 38]
+    line [39, 38, 38]
 ```
 
-2026-11-29 38 → 2026-12-28 38（+0）
+2026-11-30 39 → 2026-12-29 38（-1）
 
 
 ---

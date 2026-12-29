@@ -40,6 +40,18 @@ Krita 绘图软件的 Stable Diffusion 插件，Fork 自 auto-sd-paint-ext，已
 > L8: > Extension for AUTOMATIC1111's webUI ~~**and** SD.Next~~ with Krita Plugin
 > L18: - Optimized workflow (txt2img, img2img, inpaint, upscale) & UI design.
 
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "poipoi300/auto-sd-krita-ext-xl 星数(近 2 点)"
+    x-axis ["2026-12-28", "2026-12-29"]
+    y-axis "stars" 35 --> 37
+    line [36, 36]
+```
+
+2026-12-28 36 → 2026-12-29 36（+0）
+
 
 ---
 *卡片 v1 · prompt 1.4 · 生成 2026-12-27 · 置信度 high · 依据 README sha `6e1e7e8a2621` · [字段定义](../../DATASET.md)*

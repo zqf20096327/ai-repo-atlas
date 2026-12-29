@@ -2,9 +2,9 @@
 
 ⭐ 16 · TypeScript · MIT · 推送 2026-12-25 · [GitHub](https://github.com/kernel4632/agent-core) · 个人维护 · 中文 README
 
-**面向开发者的轻量 AI Agent 循环核心库（Bun）**
+**嵌入项目的轻量 TypeScript Agent 循环核心库**
 
-一个 npm 包形式的 Agent 核心引擎：开发者提供模型服务地址（baseURL/model）和工具（工具文件目录或内存工具对象），包自动执行「问模型→执行工具→再问模型」循环直至任务完成。关键机制包括：history 只增不删、上下文压缩不丢原文只追加总结且总结折进 system、同轮工具并行且每个工具在独立子进程运行、支持 4 种协议（chat/responses/anthropic/gemini）、纯对话模型可通过 text 模式模拟工具调用、MCP 与技能由应用侧接入后汇入工具。限制：需要 Bun 运行时，不支持 Node.js；MCP 连接与技能读取不在包职责内。
+一个 TypeScript 编写的 AI Agent 核心包：给定模型和一组工具对象后，自动执行「问模型→执行工具→再问模型」的循环直至任务完成。工具可在内存中定义，或经 Agent.Tool.load 从文件读取并在子进程运行（超时/取消时 SIGKILL）。支持 chat/responses/anthropic/gemini 四种协议、上下文自动压缩、指数退避重试、tool-approve 事件拦截，以及用文字协议模拟工具调用。核心不带 MCP 连接，由宿主包装后注入。需 Node.js ≥ 20。
 
 ## 筛选速览
 
@@ -12,7 +12,7 @@
 |---|---|---|
 | AI 角色 | `ai-ecosystem` | LLM/agent 周边工具 |
 | 许可风险 | `permissive` | MIT |
-| 部署形态 | `None` |  |
+| 部署形态 | `library` | 以包/库形式分发 |
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |
 | 安装摩擦 | `low` | 无编译、无系统依赖或容器化 |
@@ -20,16 +20,16 @@
 
 ## 能力要点
 
-- 4 种协议支持：chat / responses / anthropic / gemini
-- 工具在独立子进程执行，同轮工具并行、崩溃隔离
-- 上下文压缩保留：history 永不删、总结折进 system、按回合裁剪
-- toolMode=text/auto 让纯对话模型也能用工具
+- 自动运行工具调用循环，stop() 立即生效且文件工具以子进程运行
+- 支持 chat/responses/anthropic/gemini 四种协议与流式输出
+- 上下文自动压缩（阈值/溢出触发）与指数退避重试
+- textTools 文字协议模拟工具调用，兼容不支持原生工具调用的模型
 
 ## 适用场景
 
-- 在自己的应用中嵌入模型-工具循环，只需写工具文件
-- 长会话 Agent 保留完整 history 并自动压缩上下文
-- 将 MCP 工具与 SKILL.md 技能汇入统一的工具注册体系
+- 在自己的 Node.js 应用中嵌入 Agent 工具循环能力
+- 把 MCP 服务器的工具包装后接入自有 Agent 流程
+- 给不支持原生工具调用的模型接入工具调用能力
 
 ## 场景标签
 
@@ -37,21 +37,22 @@
 
 ## 证据(README 行号)
 
-> L6: 一个轻量的 AI Agent 核心包。给它一个 LLM 地址和一些工具（工具文件目录，或内存里的工具对象），它就能自动循环"问模型 → 执行工具 → 再问模型"，直到任务完成。
-> L75: 这个包需要 Bun 运行时（不支持 Node.js）。
+> L6: 一个轻量的 AI Agent 核心包（TypeScript）。给它一个模型和一组工具对象，
+> L20: 模型每次回复要么"调用某个工具"，要么"我做完了"。这个包负责把循环跑起来；你只需要写工具，把工具对象交给它。
+> L176: 配置写在顶层，另带 `id`、`history`、`tools`（工具对象数组）、`contextRatio`、`ratios`。同步返回实例，没有任何 I/O。
 
 ## 星数曲线
 
 ```mermaid
 xychart-beta
     title "kernel4632/agent-core 星数(近 3 点)"
-    x-axis ["2026-11-29", "2026-12-04", "2026-12-28"]
+    x-axis ["2026-11-30", "2026-12-04", "2026-12-29"]
     y-axis "stars" 14 --> 17
     line [15, 16, 16]
 ```
 
-2026-11-29 15 → 2026-12-28 16（+1）
+2026-11-30 15 → 2026-12-29 16（+1）
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-10-31 · 置信度 high · 依据 README sha `31c43020c17e` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-29 · 置信度 high · 依据 README sha `110525aaaf72` · [字段定义](../../DATASET.md)*

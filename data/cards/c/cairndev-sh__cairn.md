@@ -2,9 +2,9 @@
 
 ⭐ 16 · Python · Apache-2.0 · 推送 2026-11-05 · [GitHub](https://github.com/cairndev-sh/cairn) · [官网](https://cairndev.sh/) · 组织维护
 
-**自助托管的开源 ModelOps 控制平面：治理微调、评测、晋升与部署**
+**治理层工具：让 AI/ML 流水线在预算、审批与审计下运行**
 
-以"受治理命令"驱动 AI 工作流的控制平面：声明一个结果（数据集把关、微调、评测、晋升、部署），由引擎驱动底层工具并强制预算上限、策略门控与人审，全程写入哈希链审计日志。引擎域中立，领域知识放 pack、工具操作放 operator，单一机制复用于微调、数据检查、评测与事件响应。Apache-2.0 自托管，以 pip 安装的 `cairndev` 分发，含 CLI 与 HTTP+SSE API，提供 Docker/Helm 部署与在线演示。README 自述处于 early access，API 可能变动。
+cairn 将微调、评估、晋升、部署等 AI/ML 工作封装为受治理的命令：执行前做成本上限检查，按声明式策略规则把关，高风险操作暂停等待人工审批，并以哈希链式 append-only 日志记录每次运行的输入、执行者与决策。引擎与领域逻辑分离，领域功能以独立的 pack wheel 安装，包括数据集准备与基于 SSH 的 LoRA/QLoRA 微调。开源部分含引擎、cairn CLI、API 服务器与客户端，Apache 2.0 协议，支持自托管；Web 控制台与 GPU 托管算子属 cairn-platform。
 
 ## 筛选速览
 
@@ -16,43 +16,43 @@
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |
 | 安装摩擦 | `low` | 无编译、无系统依赖或容器化 |
-| 成熟度 | `idea` | |
+| 成熟度 | — | 结构信号不足 |
 
 ## 能力要点
 
-- 硬预算上限：超限抛出 BudgetExceeded，运行不可静默超支
-- 策略规则 + 人工审批门控，高风险操作暂停等人审并从检查点恢复
-- 哈希链 append-only 审计日志记录每次模型调用、工具调用与审批
-- 引用校验：模型引用的标识符与上下文精确匹配，未匹配的引用被剥离
+- 预算上限、策略门、人工审批与篡改可见审计贯穿每条流水线
+- holdout 门拒绝与测试集共享行的训练数据版本
+- 运行记录可回放（cairn status --replay/--json）
+- README 提供可复现脚本与基准数据验证审计与成本上限行为
 
 ## 适用场景
 
-- 在自有基础设施上以预算和审批门控运行模型微调与评测流水线
-- 为模型晋升、资源销毁等高风险操作加入人工审批与可回放记录
-- 满足需要全程可审计的 ML 治理合规场景
+- 微调与模型晋升流程中加入成本上限与人工审批
+- 对 AI 流水线执行保留篡改证据的审计记录
+- 自托管环境下治理团队 ML 工作流
 
 ## 场景标签
 
-`工作流自动化` `模型评测` `微调` `MLOps` · 领域:效率与自动化
+`模型评测` `微调` `MLOps` · 领域:评测与运维
 
 ## 证据(README 行号)
 
-> L6:  Fine-tune, evaluate, promote, and serve models as single governed commands —
-> L25: cairn runs the work behind AI as **governed commands**. You declare an
-> L27: promote it, serve it — and cairn drives the tools underneath, enforces the
+> L5:  Cairn runs your AI and ML pipelines behind budgets, policy, approvals and an audit trail.
+> L26: cairn runs the work behind AI as **governed commands**. You declare an
+> L37: cairn is **open source** (Apache 2.0) and **self-hosted**: your keys, your
 
 ## 星数曲线
 
 ```mermaid
 xychart-beta
     title "cairndev-sh/cairn 星数(近 2 点)"
-    x-axis ["2026-11-29", "2026-12-28"]
+    x-axis ["2026-11-30", "2026-12-29"]
     y-axis "stars" 15 --> 17
     line [16, 16]
 ```
 
-2026-11-29 16 → 2026-12-28 16（+0）
+2026-11-30 16 → 2026-12-29 16（+0）
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-10-31 · 置信度 high · 依据 README sha `ea443afd4c3a` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-29 · 置信度 mid · 依据 README sha `184c5ebe022f` · [字段定义](../../DATASET.md)*

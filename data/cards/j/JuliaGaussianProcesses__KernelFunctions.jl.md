@@ -45,12 +45,12 @@ Julia 生态的通用核函数包，提供创建与操作核函数的框架及�
 ```mermaid
 xychart-beta
     title "JuliaGaussianProcesses/KernelFunctions.jl 星数(近 2 点)"
-    x-axis ["2026-11-29", "2026-12-28"]
+    x-axis ["2026-11-30", "2026-12-29"]
     y-axis "stars" 276 --> 278
     line [277, 277]
 ```
 
-2026-11-29 277 → 2026-12-28 277（+0）
+2026-11-30 277 → 2026-12-29 277（+0）
 
 
 ---

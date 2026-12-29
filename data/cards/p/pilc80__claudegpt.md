@@ -46,12 +46,12 @@ claudex 的一个 fork（基于上游 v0.2.4），作为 Claude Code 到 OpenAI 
 ```mermaid
 xychart-beta
     title "pilc80/claudegpt 星数(近 2 点)"
-    x-axis ["2026-11-29", "2026-12-28"]
+    x-axis ["2026-11-30", "2026-12-29"]
     y-axis "stars" 33 --> 35
     line [34, 34]
 ```
 
-2026-11-29 34 → 2026-12-28 34（+0）
+2026-11-30 34 → 2026-12-29 34（+0）
 
 
 ---

@@ -44,13 +44,13 @@
 
 ```mermaid
 xychart-beta
-    title "moesaif/dna-studio 星数(近 3 点)"
-    x-axis ["2026-11-29", "2026-11-30", "2026-12-28"]
-    y-axis "stars" 52 --> 55
-    line [53, 54, 54]
+    title "moesaif/dna-studio 星数(近 2 点)"
+    x-axis ["2026-11-30", "2026-12-29"]
+    y-axis "stars" 53 --> 55
+    line [54, 54]
 ```
 
-2026-11-29 53 → 2026-12-28 54（+1）
+2026-11-30 54 → 2026-12-29 54（+0）
 
 
 ---

@@ -1,18 +1,18 @@
 # Alqudimi/IdentiFaceCore
 
-⭐ 18 · Python · NOASSERTION · 推送 2026-12-24 · [GitHub](https://github.com/Alqudimi/IdentiFaceCore) · 组织维护
+⭐ 18 · Python · NOASSERTION · 推送 2026-12-24 · [GitHub](https://github.com/Alqudimi/IdentiFaceCore) · 个人维护
 
-**人脸识别系统：可动态切换 AI 库并提供识别 API**
+**可插拔后端的人脸识别 REST 引擎，一套接口切换多种库**
 
-面向高性能人脸识别应用的核心系统：封装 InsightFace 与 DeepFace 两个后端库，支持不重启切换，检测层可选 MTCNN/RetinaFace，特征提取用 ArcFace/FaceNet，并通过 Milvus 向量数据库存储与检索向量，提供余弦相似度/欧氏距离与 ROC/DET 阈值调优工具。对外暴露 RESTful API（注册/识别/删除/统计），推荐以 Docker 与 docker-compose 部署。README 给出最低与推荐硬件配置，MIT 许可，由 Alqudimi Technology 维护。
+RESTful 人脸识别引擎：客户端提交 base64 图像，系统检测人脸、按关键点对齐并生成 512 维归一化嵌入向量，注册存入向量库、识别按阈值检索最近邻。识别后端可在 InsightFace、DeepFace 与内置离线 HaarFace 之间通过环境变量或运行时切换；存储支持 Milvus（生产规模）与本地 SQLite+NumPy（零配置），并自动回退。附带 API-key 认证、限流、基准测试、阈值调优（EER/ROC）与 11 个 REST 端点，MIT 许可，需 Python 3.10+。
 
 ## 筛选速览
 
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-native` | 本体是模型或模型工具 |
-| 许可风险 | `none` | NOASSERTION |
-| 部署形态 | `None` |  |
+| 许可风险 | `permissive` | NOASSERTION |
+| 部署形态 | `self-host` | docker 或自建部署 |
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |
 | 安装摩擦 | `low` | 无编译、无系统依赖或容器化 |
@@ -20,16 +20,16 @@
 
 ## 能力要点
 
-- InsightFace 与 DeepFace 后端可在不重启的情况下切换
-- MTCNN/RetinaFace 检测与 ArcFace/FaceNet 特征提取
-- Milvus 向量数据库集成，支持 top-k 识别检索
-- 提供 RESTful API 与 Docker/docker-compose 部署
+- 三种可插拔识别引擎（InsightFace/DeepFace/HaarFace）统一接口，可运行时切换
+- Milvus 与本地 SQLite+NumPy 双存储后端，自动检测并回退
+- 内置基准测试、阈值调优（EER/ROC/DET）与 FAR/FRR/F1 等评估指标
+- Docker Compose 一键部署 Milvus + MinIO + etcd + API
 
 ## 适用场景
 
-- 通过 API 注册人脸库并执行人脸识别
-- 在多个识别后端之间按配置切换部署
-- 搭建基于向量数据库的人脸检索服务
+- 为应用搭建人脸注册与识别的 REST 服务
+- 在无网络/无服务器环境离线运行人脸识别
+- 针对自有数据集调优识别阈值并输出准确率报告
 
 ## 场景标签
 
@@ -37,22 +37,22 @@
 
 ## 证据(README 行号)
 
-> L7: IdentiFaceCore هو نظام شامل ومتقدم للتعرف على الوجوه مصمم خصيصاً للتطبيقات عالية الأداء والدقة. يوفر النظام إمكانية 
-> L11: - **التبديل الديناميكي**: إمكانية التبديل بين InsightFace و DeepFace دون إعادة تشغيل النظام
-> L17: - **API RESTful**: واجهة برمجة تطبيقات شاملة وسهلة الاستخدام
+> L3: **Advanced Face Recognition System with Dynamic AI Library Switching**
+> L24: 1. **Pluggable recognition engines.** InsightFace (ArcFace, top accuracy), DeepFace (FaceNet family), and a built-i
+> L56: **The recognition flow in one paragraph:** a client sends a base64 image. The system decodes it, detects every face
 
 ## 星数曲线
 
 ```mermaid
 xychart-beta
     title "Alqudimi/IdentiFaceCore 星数(近 2 点)"
-    x-axis ["2026-12-04", "2026-12-28"]
+    x-axis ["2026-12-04", "2026-12-29"]
     y-axis "stars" 17 --> 19
     line [18, 18]
 ```
 
-2026-12-04 18 → 2026-12-28 18（+0）
+2026-12-04 18 → 2026-12-29 18（+0）
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-04 · 置信度 high · 依据 README sha `e5cfb5c3e9f1` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-29 · 置信度 high · 依据 README sha `dbadf78685e1` · [字段定义](../../DATASET.md)*

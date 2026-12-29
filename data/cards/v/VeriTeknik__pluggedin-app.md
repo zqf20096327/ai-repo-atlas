@@ -44,13 +44,13 @@
 
 ```mermaid
 xychart-beta
-    title "VeriTeknik/pluggedin-app 星数(近 3 点)"
-    x-axis ["2026-11-29", "2026-11-30", "2026-12-28"]
-    y-axis "stars" 101 --> 104
-    line [102, 103, 103]
+    title "VeriTeknik/pluggedin-app 星数(近 2 点)"
+    x-axis ["2026-11-30", "2026-12-29"]
+    y-axis "stars" 102 --> 104
+    line [103, 103]
 ```
 
-2026-11-29 102 → 2026-12-28 103（+1）
+2026-11-30 103 → 2026-12-29 103（+0）
 
 
 ---

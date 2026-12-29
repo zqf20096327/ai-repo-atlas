@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "MarsTechHAN/deepseek-harness-tui-cardputer 星数(近 3 点)"
-    x-axis ["2026-11-29", "2026-12-02", "2026-12-28"]
+    x-axis ["2026-11-30", "2026-12-02", "2026-12-29"]
     y-axis "stars" 7 --> 10
     line [9, 8, 8]
 ```
 
-2026-11-29 9 → 2026-12-28 8（-1）
+2026-11-30 9 → 2026-12-29 8（-1）
 
 
 ---

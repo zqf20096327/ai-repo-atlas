@@ -2,9 +2,9 @@
 
 ⭐ 53 · Python · MIT · 推送 2026-12-27 · [GitHub](https://github.com/BuFuuu/shiftgrid) · [官网](https://blog.shiftgrid.net/) · 个人维护
 
-**带人工监督的 agentic 渗透测试 harness，供 agent 按清单测试**
+**渗透测试 agent 的协作 harness：管 scope、流程与可追溯记录**
 
-一个开源的 agentic 渗透测试 harness：用户将 agent 指向 shiftGRID 的本地 API，agent 据此获知测试范围、按 workflow.json 定义的阶段与清单逐项执行。工作循环包括步骤认领（focused 状态防止重复）、观察记录（≤200 词）、带时间戳的命令日志供操作者审计。提供人类用的 Web UI 与 agent 用的 API 两个端口，支持多 agent 并行与 planner/worker 角色分工， observations 与 notes 页作为项目级长期记忆。纯 Python 应用，无数据库与外部服务，MIT 许可。
+纯 Python 应用的 agentic pentesting harness，带人工监督：用户把 agent 指向 shiftGRID 的本地 API，agent 按 workflow.json 定义的阶段与检查清单推进测试。本地运行两个端口——给人类的 Web UI 与给 agent 的 API（OpenAPI 规范）；观察记录（≤200 词）、时间戳命令日志与 findings 提供过程透明性。支持多 agent 并行，planner/worker 角色分工，可注册其他模型作 oracle 做二次判断。无数据库、无外部服务，MIT 许可。
 
 ## 筛选速览
 
@@ -20,20 +20,20 @@
 
 ## 能力要点
 
-- 面向 agent 的 API 与面向人类的 Web UI 共用同一后端
-- workflow.json 驱动的阶段化工作流与全局清单，清单项含 passed/vulnerable/warning 等结果状态
-- planner/worker 角色分工：planner 决策不运行工具，worker 单项测试并回报
-- observations、notes.md 与 findings 列表提供过程可追溯性
+- agent 经 API 认领步骤（focused 状态）避免重复工作，提交带观察与命令日志
+- workflow.json 定义阶段化流程，checklist 与 endpoint 状态机防止漏测
+- planner/worker 角色分离，planner 不接触工具输出以保持上下文
+- Oracle 机制：独立提示咨询其他模型做二次判断并全程记录
 
 ## 适用场景
 
-- 让 agent 在指定范围内按专业渗透测试清单执行测试
-- 多 agent 并行测试同一项目且互不重复认领
-- 需要审计 agent 每条命令的测试过程留痕
+- 让 agent 按专业渗透测试流程对指定 scope 执行检查清单
+- 多人/多 agent 协作测试同一项目且可审计每条命令
+- 切换不同模型/agent 继续同一测试项目
 
 ## 场景标签
 
-`网络安全` · 领域:学习与行业
+`多智能体` `网络安全` · 领域:Agent 开发
 
 ## 证据(README 行号)
 
@@ -45,13 +45,13 @@
 ```mermaid
 xychart-beta
     title "BuFuuu/shiftgrid 星数(近 6 点)"
-    x-axis ["2026-12-13", "2026-12-16", "2026-12-17", "2026-12-19", "2026-12-22", "2026-12-28"]
+    x-axis ["2026-12-13", "2026-12-16", "2026-12-17", "2026-12-19", "2026-12-22", "2026-12-29"]
     y-axis "stars" 45 --> 54
     line [46, 48, 50, 52, 53, 53]
 ```
 
-2026-12-13 46 → 2026-12-28 53（+7）
+2026-12-13 46 → 2026-12-29 53（+7）
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-23 · 置信度 high · 依据 README sha `6e91d32f3d2b` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-29 · 置信度 mid · 依据 README sha `10afca51f7a0` · [字段定义](../../DATASET.md)*

@@ -2,9 +2,9 @@
 
 ⭐ 17 · Java · MPL-2.0 · 推送 2026-12-27 · [GitHub](https://github.com/lpnovi/Orbit-Assistant) · 个人维护
 
-**Android 全局 AI 助手应用：侧键唤起、屏幕上下文与设备操作**
+**开源 Android AI 助手：侧键悬浮调用、屏幕上下文与设备操作**
 
-面向 Android 10+ 用户的开源 AI 助手应用：可设为系统数字助手，通过手势或侧键在任意应用上方唤起悬浮层，支持输入、语音（Beta）、附件（图片/PDF/剪贴板）、屏幕文本或截图上下文，并在完整聊天应用中延续对话。设备操作覆盖定时器、闹钟、日历、媒体、手电筒等，经 Android 权限确认执行；提供 Routines 自动化、Orbit Deck 快捷面板与深度主题定制。模型可自选提供商（ChatGPT 账号、Claude/Grok API key、OpenRouter，或可选的 Orbit Local 本地组件）。以 APK 形式从 GitHub Releases 分发，含 SHA-256 校验，主 APK 无 ABI 原生库，Orbit Local 打包 arm64-v8a 库。
+面向 Android 10+ 的开源 AI 助手应用，通过系统数字助手手势或侧键在任意应用上方弹出悬浮层，可按用户选择附加当前屏幕文本或截图，并执行定时器、提醒、日历、媒体、手电筒等设备操作。支持全量聊天、PDF 阅读问答、Routines 自动化与主题定制。模型可自选：ChatGPT 账号登录、本地离线组件 Orbit Local、或以自有 API key 接入其他服务商。以 GitHub Releases APK 分发，非 Google Play 渠道。
 
 ## 筛选速览
 
@@ -20,25 +20,24 @@
 
 ## 能力要点
 
-- 悬浮于任意应用上方调用，支持屏幕上下文（需用户确认附加）
-- 设备操作：定时器/闹钟/日历/媒体/手电筒等经 Android 权限执行
-- Routines 自动化（步骤/条件/分支/时间位置触发）与声明式 Extensions
-- 多提供商接入：ChatGPT 账号、Claude/Grok key、OpenRouter、Orbit Local 本地组件
+- 悬浮层覆盖当前应用，屏幕上下文仅在用户点击时附加
+- 设备操作走 Android 权限体系，关键变更需确认
+- Routines 自动化支持条件分支、时间/位置触发与声明式 Extensions
+- 可选 Orbit Local 组件提供设备端离线生成
 
 ## 适用场景
 
-- 不离开当前应用，随时唤起 AI 处理屏幕内容或提问
-- 让助手代为设置提醒、定时器、日历事件等手机操作
-- 把常用步骤沉淀为 Routines 自动化或 Deck 快捷方式
-- 用 Orbit Local 在支持的硬件上做离线对话
+- 读文章时悬浮调出助手总结当前页面
+- 用语音或文字创建提醒、日历事件和定时器
+- 在支持的设备上本地离线对话以保护隐私
 
 ## 场景标签
 
-`AI 助手` `工作流自动化` · 领域:效率与自动化
+`AI 助手` · 领域:对话与助手
 
 ## 证据(README 行号)
 
-> L33: Set Orbit as Android's digital assistant and call it from the system assistant gesture or a mapped Side button. It 
+> L5: Orbit brings system assistant access, screen context, safe device actions, automation, and a full conversation app i
 > L54: |**Choose how Orbit thinks**|Pick the provider, model and reasoning strength yourself, per chat; Orbit always uses 
 
 ## 星数曲线
@@ -46,13 +45,13 @@
 ```mermaid
 xychart-beta
     title "lpnovi/Orbit-Assistant 星数(近 4 点)"
-    x-axis ["2026-11-29", "2026-12-10", "2026-12-25", "2026-12-28"]
+    x-axis ["2026-11-30", "2026-12-10", "2026-12-25", "2026-12-29"]
     y-axis "stars" 14 --> 18
     line [15, 16, 17, 17]
 ```
 
-2026-11-29 15 → 2026-12-28 17（+2）
+2026-11-30 15 → 2026-12-29 17（+2）
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-11-02 · 置信度 high · 依据 README sha `7dfdd68bf7c9` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-29 · 置信度 high · 依据 README sha `ba2899680e15` · [字段定义](../../DATASET.md)*

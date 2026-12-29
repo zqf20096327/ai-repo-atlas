@@ -44,13 +44,13 @@ InstaDeep 维护的 Python 库，为强化学习提供可在 jax.jit/jax.pmap �
 
 ```mermaid
 xychart-beta
-    title "instadeepai/flashbax 星数(近 4 点)"
-    x-axis ["2026-11-29", "2026-11-30", "2026-12-04", "2026-12-28"]
-    y-axis "stars" 281 --> 285
-    line [282, 283, 284, 284]
+    title "instadeepai/flashbax 星数(近 3 点)"
+    x-axis ["2026-11-30", "2026-12-04", "2026-12-29"]
+    y-axis "stars" 282 --> 285
+    line [283, 284, 284]
 ```
 
-2026-11-29 282 → 2026-12-28 284（+2）
+2026-11-30 283 → 2026-12-29 284（+1）
 
 
 ---

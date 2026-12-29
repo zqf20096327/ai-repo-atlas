@@ -44,13 +44,13 @@
 
 ```mermaid
 xychart-beta
-    title "originalankur/GenerateAgents.md 星数(近 3 点)"
-    x-axis ["2026-11-29", "2026-11-30", "2026-12-28"]
-    y-axis "stars" 260 --> 263
-    line [261, 262, 262]
+    title "originalankur/GenerateAgents.md 星数(近 2 点)"
+    x-axis ["2026-11-30", "2026-12-29"]
+    y-axis "stars" 261 --> 263
+    line [262, 262]
 ```
 
-2026-11-29 261 → 2026-12-28 262（+1）
+2026-11-30 262 → 2026-12-29 262（+0）
 
 
 ---

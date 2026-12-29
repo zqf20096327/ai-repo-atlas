@@ -40,6 +40,18 @@
 > L14: Manga Lens is a small personal project with one simple goal: open a comic page in a language you can't read, click 
 > L90: |Translation|Any single-file GGUF with a chat template. Default download: **Huihui Qwen3.5-9B abliterated Q4_K_M**,
 
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "phanhieunghia353/manga-lens 星数(近 2 点)"
+    x-axis ["2026-12-28", "2026-12-29"]
+    y-axis "stars" 47 --> 49
+    line [48, 48]
+```
+
+2026-12-28 48 → 2026-12-29 48（+0）
+
 
 ---
 *卡片 v1 · prompt 1.4 · 生成 2026-12-27 · 置信度 high · 依据 README sha `0b66c0a59644` · [字段定义](../../DATASET.md)*

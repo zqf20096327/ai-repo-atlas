@@ -44,12 +44,12 @@
 ```mermaid
 xychart-beta
     title "ismavetedessbessel746-web/coregold-usdt-vcc-anthropic-claude-conjectures-frozen-card-refunds 星数(近 4 点)"
-    x-axis ["2026-12-23", "2026-12-24", "2026-12-27", "2026-12-28"]
+    x-axis ["2026-12-23", "2026-12-24", "2026-12-27", "2026-12-29"]
     y-axis "stars" 3 --> 23
     line [4, 20, 22, 22]
 ```
 
-2026-12-23 4 → 2026-12-28 22（+18）
+2026-12-23 4 → 2026-12-29 22（+18）
 
 
 ---

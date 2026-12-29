@@ -41,6 +41,18 @@ mlvern 是一个用于组织机器学习工作流的 Python 库，提供数据�
 > L24: - Dataset registration with fingerprint-based identification
 > L45: pip install mlvern
 
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "N-T-Raghava/ml-vern 星数(近 2 点)"
+    x-axis ["2026-12-28", "2026-12-29"]
+    y-axis "stars" 14 --> 16
+    line [15, 15]
+```
+
+2026-12-28 15 → 2026-12-29 15（+0）
+
 
 ---
 *卡片 v1 · prompt 1.4 · 生成 2026-12-27 · 置信度 high · 依据 README sha `0bd10f51b3c7` · [字段定义](../../DATASET.md)*

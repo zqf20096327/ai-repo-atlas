@@ -41,6 +41,18 @@
 > L11: - **LLM Evaluation:** Execute question-and-answer datasets against a Groq-hosted language model.
 > L120: SOLVYN is intended as a practical evaluation workbench, not a certified hallucination detector.
 
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "Tarikh792/Solvyn 星数(近 2 点)"
+    x-axis ["2026-12-28", "2026-12-29"]
+    y-axis "stars" 2 --> 4
+    line [3, 3]
+```
+
+2026-12-28 3 → 2026-12-29 3（+0）
+
 
 ---
 *卡片 v1 · prompt 1.4 · 生成 2026-12-27 · 置信度 high · 依据 README sha `6562293528e0` · [字段定义](../../DATASET.md)*

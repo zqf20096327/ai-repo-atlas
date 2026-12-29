@@ -41,6 +41,18 @@
 > L12: 1. **Universal Local AI Second Brain, Neuro-Hippocampal Hybrid RAG & GraphRAG + Universal MCP Hub** — Capture every
 > L13: 2. **End-to-End Local AI Data, Fine-Tuning & Multi-Platform Serving Foundry** — Synthesize your Second Brain into a
 
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "Boom-Vitt/panyaforge 星数(近 2 点)"
+    x-axis ["2026-12-28", "2026-12-29"]
+    y-axis "stars" 19 --> 21
+    line [20, 20]
+```
+
+2026-12-28 20 → 2026-12-29 20（+0）
+
 
 ---
 *卡片 v1 · prompt 1.4 · 生成 2026-12-27 · 置信度 high · 依据 README sha `47ae54d009e7` · [字段定义](../../DATASET.md)*

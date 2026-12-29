@@ -41,6 +41,18 @@
 > L33: - **Secrets** (700 rules: AWS, GitHub, Stripe, OpenAI, Anthropic, database URLs, JWTs, private keys, …) never
 > L48: - **Nothing you type is sent to Omna.** Your requests go only to the provider you were already using.
 
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "gaurjin/omna-plugin 星数(近 2 点)"
+    x-axis ["2026-12-28", "2026-12-29"]
+    y-axis "stars" 9 --> 11
+    line [10, 10]
+```
+
+2026-12-28 10 → 2026-12-29 10（+0）
+
 
 ---
 *卡片 v1 · prompt 1.4 · 生成 2026-12-27 · 置信度 mid · 依据 README sha `96a590e6ab82` · [字段定义](../../DATASET.md)*

@@ -43,12 +43,12 @@ AstraZeneca 团队维护的 awesome 清单，作为 IJCAI 2022 综述论文《A 
 ```mermaid
 xychart-beta
     title "AstraZeneca/awesome-drug-pair-scoring 星数(近 3 点)"
-    x-axis ["2026-11-29", "2026-12-03", "2026-12-28"]
+    x-axis ["2026-11-30", "2026-12-03", "2026-12-29"]
     y-axis "stars" 100 --> 103
     line [101, 102, 102]
 ```
 
-2026-11-29 101 → 2026-12-28 102（+1）
+2026-11-30 101 → 2026-12-29 102（+1）
 
 
 ---

@@ -42,6 +42,18 @@
 > L28: **本 Skill (`autocad-electrical-schematic-skill`) 把 20+ 真实工业电气 CAD 项目的踩坑经验、无头 `accoreconsole.exe` 引擎、三轨自动化脚本与四道硬门控全部
 > L63: |`scripts/doctor.py`|开工体检|一键探测本机 `accoreconsole.exe`、年份、语言包、`GB2`/`IEC-60617` 符号库、`ACE_GB_*.dwt` 样板、Python 与 `.NET`
 
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "jkdodin2003/autocad-electrical-schematic-skill 星数(近 2 点)"
+    x-axis ["2026-12-28", "2026-12-29"]
+    y-axis "stars" 2 --> 4
+    line [3, 3]
+```
+
+2026-12-28 3 → 2026-12-29 3（+0）
+
 
 ---
 *卡片 v1 · prompt 1.4 · 生成 2026-12-27 · 置信度 mid · 依据 README sha `6155d1288a62` · [字段定义](../../DATASET.md)*

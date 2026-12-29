@@ -2,9 +2,9 @@
 
 ⭐ 15 · TypeScript · Apache-2.0 · 推送 2026-12-27 · [GitHub](https://github.com/tigu77/tiguclaw) · 个人维护
 
-**自托管常驻个人 AI 助手：一个入口按目标自动组建 agent 组织**
+**自托管个人 AI 助手：你只说目标，它自动组装经理与子代理**
 
-TypeScript 实现的自托管多 LLM agent 运行时：用户只面对一个主助手并陈述目标，由其决定自办或将目标交给 manager，manager 拆解并挂载 sub-agent 收集结果（层级固定为两层，不可再嵌套）。接入 Telegram/CLI/HTTP/Web 仪表盘，会话、记忆与数据库均存于本地 ~/.tiguclaw。支持 Anthropic/OpenAI/Google/Codex 订阅及任意 OpenAI 兼容端点（含本地 Ollama），兼容 Claude Code 的工具、hooks 与技能格式，可读取屏幕并操作，破坏性动作前请求确认。以安装脚本或 git clone 加 onboard 命令安装，需 Node 20+ 与至少一个 LLM 提供方。
+始终在线的自托管多 LLM 代理运行时，以一个主助手为唯一入口：用户陈述目标，助手按需组装经理与子代理的层级组织，深度限制为两层（经理不能再派生经理），核心强制经理收齐结果才算完成。支持 Telegram/CLI/HTTP/Web 面板多渠道共享同一身份与记忆，以后台服务常驻并自我更新。需 git、Node 22+ 与至少一个 LLM 提供商；数据（会话、记忆、数据库）保留在本地 ~/.tiguclaw。文档明确助手可访问 shell 与文件，破坏性操作有确认机制但非机械化沙箱。
 
 ## 筛选速览
 
@@ -20,16 +20,16 @@ TypeScript 实现的自托管多 LLM agent 运行时：用户只面对一个主�
 
 ## 能力要点
 
-- 主助手–manager–sub-agent 两层组织，manager 收齐结果才算完成
-- Telegram/CLI/HTTP/Web 仪表盘多通道同一身份共享记忆
-- 支持 Anthropic/OpenAI/Google/Codex 及 OpenAI 兼容端点（含 Ollama）跨提供方回退
-- 兼容 Claude Code 的工具、settings.json hooks 与技能布局
+- 经理-子代理两层组织，由助手按目标自动组装，核心强制收齐结果
+- Telegram/CLI/HTTP/Web 面板多渠道，同一身份共享记忆与会话
+- 多 LLM 支持（Anthropic/OpenAI/Codex/Google/兼容端点/Ollama 本地），跨提供商回退
+- 兼容 Claude Code 的工具、hooks 与 skill 格式
 
 ## 适用场景
 
-- 通过 Telegram 或网页仪表盘常驻使用同一个 AI 助手处理日常目标
-- 把大任务整体交给 manager 组建 sub-agent 并行执行并收集结果
-- 在本地用 Ollama 等端点自托管个人 AI 助手，数据留在自己机器上
+- 把一个完整目标交给助手，由它组织经理与子代理完成并汇报结果
+- 在 Telegram 手机端开始对话，回到桌面 Web 面板继续
+- 接入本地 Ollama 或自有订阅/密钥作为自托管私人助手
 
 ## 场景标签
 
@@ -38,21 +38,21 @@ TypeScript 实现的自托管多 LLM agent 运行时：用户只面对一个主�
 ## 证据(README 行号)
 
 > L12: tiguclaw is an always-on AI assistant built so that **you only ever talk to one of them**.
-> L30: tiguclaw goes the other way. You talk to **one assistant** and state a goal. The organization is
-> L180: 2. **Same assistant wherever you come in** — Telegram, CLI, HTTP, web dashboard. One identity, shared
+> L58: You need **git**, **one LLM provider** (below), and optionally a **Telegram bot**. Node 22+ too —
+> L129: You need one LLM. **Ollama** (free, local, no key), **Anthropic / OpenAI API keys**, **Claude or
 
 ## 星数曲线
 
 ```mermaid
 xychart-beta
     title "tigu77/tiguclaw 星数(近 6 点)"
-    x-axis ["2026-11-29", "2026-12-05", "2026-12-10", "2026-12-12", "2026-12-22", "2026-12-28"]
+    x-axis ["2026-11-30", "2026-12-05", "2026-12-10", "2026-12-12", "2026-12-22", "2026-12-29"]
     y-axis "stars" 12 --> 17
     line [13, 14, 15, 16, 15, 15]
 ```
 
-2026-11-29 13 → 2026-12-28 15（+2）
+2026-11-30 13 → 2026-12-29 15（+2）
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-11-02 · 置信度 high · 依据 README sha `4c0855388d07` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-29 · 置信度 high · 依据 README sha `d83eca54c9e2` · [字段定义](../../DATASET.md)*

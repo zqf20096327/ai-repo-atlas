@@ -45,13 +45,13 @@
 
 ```mermaid
 xychart-beta
-    title "eYushaa/Vomic-RVC-Voice-Changer 星数(近 2 点)"
-    x-axis ["2026-12-27", "2026-12-28"]
+    title "eYushaa/Vomic-RVC-Voice-Changer 星数(近 3 点)"
+    x-axis ["2026-12-27", "2026-12-28", "2026-12-29"]
     y-axis "stars" 2 --> 6
-    line [3, 5]
+    line [3, 5, 5]
 ```
 
-2026-12-27 3 → 2026-12-28 5（+2）
+2026-12-27 3 → 2026-12-29 5（+2）
 
 
 ---

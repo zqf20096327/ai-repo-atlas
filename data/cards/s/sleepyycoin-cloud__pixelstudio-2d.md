@@ -41,6 +41,18 @@
 > L116: **Die lokale KI richtet Claude für dich ein.** Claude übernimmt dabei:
 > L189: Vier Arten von KI-Modellen arbeiten nacheinander: eins für Text, eins für Stimmen, eins für Bilder und eins für sp
 
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "sleepyycoin-cloud/pixelstudio-2d 星数(近 2 点)"
+    x-axis ["2026-12-28", "2026-12-29"]
+    y-axis "stars" 2 --> 4
+    line [3, 3]
+```
+
+2026-12-28 3 → 2026-12-29 3（+0）
+
 
 ---
 *卡片 v1 · prompt 1.4 · 生成 2026-12-27 · 置信度 mid · 依据 README sha `058a5537eeab` · [字段定义](../../DATASET.md)*

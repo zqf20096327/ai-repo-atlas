@@ -42,6 +42,18 @@ Lube 是从零用纯 C99 编写的通用与系统编程语言：无 GC、无借�
 > L24: Lube gives you the ergonomics of a modern high-level language—no semicolons, string interpolation, closures, classe
 > L36: |Plugins|Files, TCP/UDP sockets, 2D & 3D graphics + gamepads, audio, NumPy-style `array`, PyTorch-style `nn`, sciki
 
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "lubelang/lube 星数(近 2 点)"
+    x-axis ["2026-12-28", "2026-12-29"]
+    y-axis "stars" 3 --> 5
+    line [4, 4]
+```
+
+2026-12-28 4 → 2026-12-29 4（+0）
+
 
 ---
 *卡片 v1 · prompt 1.4 · 生成 2026-12-27 · 置信度 high · 依据 README sha `c87773cbafd6` · [字段定义](../../DATASET.md)*

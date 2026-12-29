@@ -2,9 +2,9 @@
 
 ⭐ 29 · Python · MIT · 推送 2026-12-27 · [GitHub](https://github.com/appatalks/eva-agent) · [官网](https://appatalks.github.io/eva-agent/) · 个人维护
 
-**本地优先的桌面 AI 助手：对话、记忆、语音与自动化**
+**本地优先的桌面 AI 助手：对话、记忆、语音、自动化**
 
-桌面端 AI 助手应用，将云端与本地模型接入统一界面，涵盖对话、持久化本地记忆、语音交互、技能执行与编码工作区管理。模型路由支持 GitHub Copilot ACP、OpenAI、OpenAI 兼容端点及 LM Studio 本地模型；通过 Agent Observatory 检查代理状态、安全事件与历史任务。聊天数据、记忆与运行时数据默认存于本地，敏感动作需授权确认。提供脚本一键安装与 AppImage 独立构建。
+Eva 是一款本地优先的桌面 AI 助手，将云端与本地模型接入统一的桌面体验，配置、审批与个人数据由用户掌控。机制上提供统一模型路由（GitHub Copilot ACP、OpenAI 及兼容端点、LM Studio 本地模型）、持久本地记忆（带来源与修正控制）、Agent Observatory 可视化监控面板、经审批的工具与 MCP 自动化、本地语音与可选 Signal 集成、独立终端会话管理。默认数据存本地，敏感操作需确认，通过脚本安装并加入系统应用菜单。
 
 ## 筛选速览
 
@@ -20,38 +20,40 @@
 
 ## 能力要点
 
-- 统一模型路由：Copilot ACP / OpenAI / OpenAI 兼容端点 / LM Studio 本地模型
-- 带出处与生命周期控制的持久化本地记忆
-- Agent Observatory 可视化命令桥：代理、工作区、安全事件
-- 本地语音功能与可选 Signal 集成
+- 统一模型路由：GitHub Copilot ACP / OpenAI 兼容端点 / LM Studio 本地模型
+- 持久本地记忆：带来源、修正与生命周期控制及交互视图
+- Agent Observatory 命令桥：检查活动 agent、安全事件与记忆
+- 经审批的工具自动化：技能、定时任务、终端任务与 MCP 集成
 
 ## 适用场景
 
-- 在单一桌面应用中同时使用云端与本地模型对话
-- 让代理执行经过批准的技能、定时任务与终端操作
-- 监控和管理多个编码代理工作区
+- 在桌面端统一使用云端与本地模型进行对话
+- 让 AI 助手在授权工作区内执行终端与编码任务
+- 本地管理长期记忆并查看安全事件日志
+- 通过本地语音功能与 Signal 进行消息交互
 
 ## 场景标签
 
-`AI 助手` · 领域:对话与助手
+`AI 助手` `工作流自动化` · 领域:效率与自动化
 
 ## 证据(README 行号)
 
 > L3: **A local-first desktop AI assistant for conversation, memory, voice, automation, and software work.**
 > L30: - **Unified model routing:** use GitHub Copilot ACP, OpenAI, OpenAI-compatible
+> L36: - **Agent Observatory:** inspect active agents, coding workspaces, mission history,
 
 ## 星数曲线
 
 ```mermaid
 xychart-beta
     title "appatalks/eva-agent 星数(近 3 点)"
-    x-axis ["2026-11-29", "2026-12-05", "2026-12-28"]
+    x-axis ["2026-11-30", "2026-12-05", "2026-12-29"]
     y-axis "stars" 27 --> 30
     line [28, 29, 29]
 ```
 
-2026-11-29 28 → 2026-12-28 29（+1）
+2026-11-30 28 → 2026-12-29 29（+1）
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-19 · 置信度 high · 依据 README sha `7d41c9d99092` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-29 · 置信度 high · 依据 README sha `3529c1df1bbf` · [字段定义](../../DATASET.md)*

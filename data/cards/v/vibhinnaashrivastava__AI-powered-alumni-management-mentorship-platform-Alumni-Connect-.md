@@ -41,6 +41,18 @@ AlumniConnect 是连接学生、校友、教师和管理员的全栈平台：校
 > L13: - **Mentor recommendations aur mentorship:** pehle rules (skills, career goal, industry, department) se suggestions
 > L14: - **Career guide:** 8 curated career docs (resume, SDE prep, internships, roadmaps, mentorship etiquette) ko 35 chu
 
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "vibhinnaashrivastava/AI-powered-alumni-management-mentorship-platform-Alumni-Connect- 星数(近 2 点)"
+    x-axis ["2026-12-28", "2026-12-29"]
+    y-axis "stars" 3 --> 5
+    line [4, 4]
+```
+
+2026-12-28 4 → 2026-12-29 4（+0）
+
 
 ---
 *卡片 v1 · prompt 1.4 · 生成 2026-12-27 · 置信度 high · 依据 README sha `6dffbd8a90d2` · [字段定义](../../DATASET.md)*

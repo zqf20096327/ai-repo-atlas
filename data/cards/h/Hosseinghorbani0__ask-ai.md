@@ -2,9 +2,9 @@
 
 ⭐ 16 · Python · MIT · 推送 2026-12-17 · [GitHub](https://github.com/Hosseinghorbani0/ask-ai) · 个人维护
 
-**一行代码切换 LLM 供应商的极简 Python SDK**
+**统一的 Python LLM SDK：多厂商接入、流式与结构化校验**
 
-面向开发者的 Python SDK，将 OpenAI、Anthropic、Google Gemini、Groq、Azure、OpenRouter 等多家 LLM 供应商统一到单一的 .ask() 调用接口；API key 自动从环境变量读取，内置限流重试与超时、多供应商降级回退、同步/异步与流式输出、Pydantic 结构化输出、图像与音频生成、视觉多模态输入等能力。明确声明自身不是框架、不是 API 网关、不是 agent 记忆系统。以 PyPI 包 askai-python 分发，要求 Python 3.9+。
+类型化的 Python SDK，为 OpenAI、Anthropic、Gemini、Groq、Azure OpenAI、OpenRouter 及 OpenAI 兼容端点提供统一客户端接口，支持流式输出、dataclass/Pydantic 结构化校验、重试与多厂商 fallback 共享尝试上限和总超时。核心包无必需依赖，按 extras 安装各厂商 SDK。面向需要在多个 LLM 提供商之间切换、但不改流式与校验代码的 Python 开发者。不含工具执行、视觉输入与跨进程对话历史。
 
 ## 筛选速览
 
@@ -12,24 +12,24 @@
 |---|---|---|
 | AI 角色 | `ai-ecosystem` | LLM/agent 周边工具 |
 | 许可风险 | `permissive` | MIT |
-| 部署形态 | `self-host` | docker 或自建部署 |
-| 模型依赖 | locked-api |  |
+| 部署形态 | `library` | 以包/库形式分发 |
+| 模型依赖 | local-ok | 支持本地模型 |
 | 硬件要求 | — | 无带数字的原话,不猜 |
 | 安装摩擦 | `low` | 无编译、无系统依赖或容器化 |
-| 成熟度 | — | 结构信号不足 |
+| 成熟度 | `idea` | |
 
 ## 能力要点
 
-- 一行代码切换 OpenAI/Groq/Gemini/Anthropic/Azure/OpenRouter 六家供应商
-- 内置限流重试、超时与多供应商降级回退
-- 同步/异步/流式调用与 Pydantic 结构化输出
-- 图像与音频生成、视觉多模态输入
+- 统一 client.ask / 流式 / 异步接口覆盖 20 家提供商
+- dataclass 或 Pydantic 模型校验结构化输出
+- 重试与 fallback 共享 max_attempts 与 total_timeout
+- 核心包零依赖，按 extras 按需加载厂商 SDK
 
 ## 适用场景
 
-- 在脚本或应用中快速调用多家 LLM 而不绑定单一供应商
-- 为 LLM 调用增加自动重试与供应商降级
-- 用 Pydantic schema 约束模型输出格式
+- 在多个 LLM 提供商之间做 fallback 而不改业务代码
+- 把模型返回解析为 Pydantic 模型并校验
+- 本地 Ollama 离线环境配合统一接口调用
 
 ## 场景标签
 
@@ -37,22 +37,21 @@
 
 ## 证据(README 行号)
 
-> L15:  A minimal Python SDK to switch between LLM providers in one line.
-> L38: - **Multiple providers**: OpenAI, Anthropic, Google Gemini, Groq, Azure, OpenRouter
-> L44: > ❌ Not an AI framework
+> L8: AskAI is a typed Python SDK for OpenAI, Anthropic Claude, Google Gemini, Groq, Azure OpenAI, OpenRouter and OpenAI-c
+> L44: |Validate JSON|Parse results into a dataclass or Pydantic model and handle validation errors.|
 
 ## 星数曲线
 
 ```mermaid
 xychart-beta
     title "Hosseinghorbani0/ask-ai 星数(近 3 点)"
-    x-axis ["2026-11-29", "2026-12-18", "2026-12-28"]
+    x-axis ["2026-11-30", "2026-12-18", "2026-12-29"]
     y-axis "stars" 14 --> 17
     line [15, 16, 16]
 ```
 
-2026-11-29 15 → 2026-12-28 16（+1）
+2026-11-30 15 → 2026-12-29 16（+1）
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-10-30 · 置信度 mid · 依据 README sha `e1ed2128e0a6` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-29 · 置信度 high · 依据 README sha `393939aac036` · [字段定义](../../DATASET.md)*

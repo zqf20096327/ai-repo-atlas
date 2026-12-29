@@ -2,9 +2,9 @@
 
 ⭐ 16 · TypeScript · NOASSERTION · 推送 2026-12-23 · [GitHub](https://github.com/Silentzx2/ForMesh3D) · [官网](https://formesh3d-preview.netlify.app/workspace/generate) · 个人维护
 
-**自托管 AI 3D 资产工作室：图像生成与网格处理流水线**
+**自托管 AI 3D 资产工作台：生成、处理、绑定并导出 3D 模型**
 
-ForMesh3D 将图像到 3D 生成与网格生产工具整合到一个本地工作区，由 Next.js 前端、FastAPI 后端、模型推理适配器和持久化工作区/任务层组成，可在本机或 VPS 上运行。模型通过 backend/config/models.yaml 清单注册与启停，覆盖 Hunyuan3D、TripoSG、TripoSR、TRELLIS、Stable Fast 3D 等适配器，支持分割、重拓扑、UV 展开、自动绑定与动作生成。限制：模型权重需手动下载，配置启用不保证推理可用；GPU 推理需 NVIDIA GPU 与 CUDA 环境，CPU 模式仅用于开发与部分任务。
+自托管的 3D 资产创作平台，前端为 Next.js Studio，后端为 FastAPI 与调度器，通过模型目录（models.yaml）管理图像转 3D 生成、贴图、AI 重拓扑、UV 展开、语义分割、自动绑骨与烘焙等流程。提供 3D 视口检查 OBJ/GLB/FBX/STL/PLY 网格、节点式 DAG 工作流编辑器、SSE 流式对话的 Agent 模式（OpenAI 兼容端点）及 FastMCP 服务器集成。要求 Linux、Python 3.10 与 Node/Bun 环境；GPU 推理需 NVIDIA 驱动，也提供 CPU 模式。
 
 ## 筛选速览
 
@@ -12,46 +12,48 @@ ForMesh3D 将图像到 3D 生成与网格生产工具整合到一个本地工作
 |---|---|---|
 | AI 角色 | `ai-native` | 本体是模型或模型工具 |
 | 许可风险 | `none` | NOASSERTION |
-| 部署形态 | `None` |  |
+| 部署形态 | `self-host` | docker 或自建部署 |
 | 模型依赖 | — | README 未给出锁定关系 |
-| 硬件要求 | `cpu-ok` | |
-| 安装摩擦 | `medium` | 含编译或系统依赖之一 |
+| 硬件要求 | — | 无带数字的原话,不猜 |
+| 安装摩擦 | `low` | 无编译、无系统依赖或容器化 |
 | 成熟度 | — | 结构信号不足 |
 
 ## 能力要点
 
-- 图像生成 3D 网格，支持 Hunyuan3D、TripoSG、TRELLIS、Stable Fast 3D 等适配器
-- 网格处理流水线：分割、重拓扑、UV 展开、自动绑定、动作生成
-- GPU 推理调度器与模型适配器隔离的 worker 架构，任务状态持久化到 SQLite
-- 本地 Three.js 视口检查 GLB 资产，模型启用状态由 models.yaml 控制
+- 图像转 3D 生成、贴图、重拓扑、UV 展开、分割、自动绑骨一体化工作区
+- 节点式 DAG 工作流（formesh3d.workflow v1），支持 IMAGE/MESH/TEXT 类型端口
+- Agent 模式（Beta）：流式对话、工作区附件、破坏性操作单次审批
+- 暴露 FastMCP 服务器，可由 AI 客户端经 Bearer token 接入
 
 ## 适用场景
 
-- 在本地或 VPS 上搭建自托管的图像转 3D 资产生成工作流
-- 为 3D 打印或 Blender 流程准备网格：分割、重拓扑、UV、绑定
-- 用参考图或文字给现有网格生成纹理材质
+- 从图片生成并精修可用于游戏引擎的 3D 资产
+- 在本地 GPU 工作站搭建可控的 3D 生产管线
+- 通过节点工作流串联生成、烘焙与导出多阶段流程
+- 用 MCP 客户端远程调用平台的生成与处理工具
 
 ## 场景标签
 
- · 领域:3D 资产生成/工具
+`工作流自动化` · 领域:效率与自动化
 
 ## 证据(README 行号)
 
-> L14: ForMesh3D brings image-to-3D generation and practical mesh-production tools into one local workspace. It combines a
-> L24: |**Image to 3D**|Generate raw 3D geometry from a reference image with Hunyuan3D, TripoSG, and TRELLIS adapters.|
+> L5:  Self-hosted AI 3D asset studio
+> L30: |**Generation & Textures**|Image-to-3D generation, image-guided texturing, and YAML-driven model parameter controls
+> L36: |**Agent Mode (Beta)**|Hosted OpenAI-compatible chat assistant (`/workspace/agent`, `/c/<id>`) with streaming tools
 
 ## 星数曲线
 
 ```mermaid
 xychart-beta
     title "Silentzx2/ForMesh3D 星数(近 6 点)"
-    x-axis ["2026-11-29", "2026-12-05", "2026-12-06", "2026-12-09", "2026-12-10", "2026-12-28"]
+    x-axis ["2026-11-30", "2026-12-05", "2026-12-06", "2026-12-09", "2026-12-10", "2026-12-29"]
     y-axis "stars" 10 --> 17
     line [11, 12, 14, 15, 16, 16]
 ```
 
-2026-11-29 11 → 2026-12-28 16（+5）
+2026-11-30 11 → 2026-12-29 16（+5）
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-11-27 · 置信度 high · 依据 README sha `62a159fd8558` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-29 · 置信度 high · 依据 README sha `1d5aec49c1e4` · [字段定义](../../DATASET.md)*

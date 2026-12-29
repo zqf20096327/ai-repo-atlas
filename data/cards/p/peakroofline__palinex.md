@@ -42,6 +42,18 @@
 > L17: - **One history for all agents.** Sessions from 10 coding agents are in one place. One search covers projects, sess
 > L94: The agent gets two tools. `palinex_context` gives project context at the start of a task. `palinex_recall` finds a 
 
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "peakroofline/palinex 星数(近 2 点)"
+    x-axis ["2026-12-28", "2026-12-29"]
+    y-axis "stars" 3 --> 5
+    line [4, 4]
+```
+
+2026-12-28 4 → 2026-12-29 4（+0）
+
 
 ---
 *卡片 v1 · prompt 1.4 · 生成 2026-12-27 · 置信度 high · 依据 README sha `fd475de7acbe` · [字段定义](../../DATASET.md)*

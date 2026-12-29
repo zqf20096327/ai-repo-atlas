@@ -41,6 +41,18 @@
 > L31: |Structured LLM analysis|Two-pass triage + chunked review via `GroqAnalysisService.analyzeDiff()`|
 > L171: Offline benchmark under `server/eval/` (dataset + runner). Production analysis model: **`openai/gpt-oss-20b`**. Co
 
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "ahmadmustafa02/CodePulse 星数(近 2 点)"
+    x-axis ["2026-12-28", "2026-12-29"]
+    y-axis "stars" 18 --> 20
+    line [19, 19]
+```
+
+2026-12-28 19 → 2026-12-29 19（+0）
+
 
 ---
 *卡片 v1 · prompt 1.4 · 生成 2026-12-27 · 置信度 mid · 依据 README sha `adb80b2acd8d` · [字段定义](../../DATASET.md)*

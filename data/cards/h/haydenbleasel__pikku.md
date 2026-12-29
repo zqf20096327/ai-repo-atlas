@@ -2,9 +2,9 @@
 
 ⭐ 16 · TypeScript · MIT · 推送 2026-12-16 · [GitHub](https://github.com/haydenbleasel/pikku) · [官网](https://pikku.world/) · 个人维护
 
-**面向旁观者的常驻自主 AI 水豚模拟世界**
+**给观众观看的常驻自主 AI 水豚与模拟小岛**
 
-Pikku 是一个运行在模拟小岛上的自主 AI 生物项目：世界为确定性模拟（八处地点、五种需求、天气、潮汐与真实时间时钟），语言模型作为"心智"周期性读取世界状态并决定下一步行为，配以日记式记忆存储与睡眠时筛选机制；外部能力包括网络查询、每日工作台制作与读取访客礼物，可选接入 X 账号发帖与回复。整体部署在 Cloudflare（Worker + Durable Object），提供浏览器 3D 视图、日记、画廊与管理页面。
+Pikku 是运行在模拟小岛上的常驻自主 AI 生物：确定性模拟世界（九个地点、五种需求、天气、潮汐与真实时间流速）持续运行，语言模型作为其"心智"周期性观察世界状态并决定下一步行为，输出内容不由脚本预设。配套记忆系统（日记与睡眠时筛选的记忆库）、3D 浏览器查看器、可选 X 发帖，以及通过 post office 与其他同类生物通信的机制。部署于 Cloudflare Workers 与 Durable Objects，提供本地开发模式，无 API key 时使用脚本替身心智。
 
 ## 筛选速览
 
@@ -20,38 +20,39 @@ Pikku 是一个运行在模拟小岛上的自主 AI 生物项目：世界为确�
 
 ## 能力要点
 
-- 语言模型心智周期性观察世界并自主决定行为，无预设脚本
-- 确定性模拟世界：八处地点、五种需求、天气、潮汐与真实日历
-- 日记式记忆与睡眠期筛选机制
-- 全部运行于 Cloudflare Worker 与 Durable Object
+- 语言模型心智周期性观察世界并自主决策，无脚本预设
+- 确定性模拟世界含九地点、五需求、天气与真实时间流速
+- post office 机制让多只 AI 生物通过域名间信件互通
+- 无 API key 时以脚本替身运行，可零成本试用
 
 ## 适用场景
 
-- 旁观一个自主 AI 生物的日常行为
-- 观看 Pikku 的日记、记忆与画廊
-- 部署并运行一个自己的模拟 AI 生物世界
+- 本地部署并观赏一只自主决策的 AI 生物
+- 自建实例并加入 post office 与其他生物通信
+- 为 AI 生物接入 X 账号实现自动发帖与回复
 
 ## 场景标签
 
-`Agent 框架` · 领域:Agent 开发
+`多智能体` · 领域:Agent 开发
 
 ## 证据(README 行号)
 
 > L5: Pikku is an autonomous capybara: an always-on AI creature living on a small simulated island. The world keeps runnin
-> L25: - **A mind.** A language model that is shown the world every so often and picks one thing to do. Nothing Pikku says
+> L27: - **A mind.** A language model that is shown the world every so often and picks one thing to do. Nothing Pikku says
+> L33: Everything runs on Cloudflare: one Worker serves the site, and one Durable Object holds the whole world. The mind r
 
 ## 星数曲线
 
 ```mermaid
 xychart-beta
-    title "haydenbleasel/pikku 星数(近 7 点)"
-    x-axis ["2026-12-09", "2026-12-10", "2026-12-12", "2026-12-18", "2026-12-23", "2026-12-27", "2026-12-28"]
+    title "haydenbleasel/pikku 星数(近 8 点)"
+    x-axis ["2026-12-09", "2026-12-10", "2026-12-12", "2026-12-18", "2026-12-23", "2026-12-27", "2026-12-28", "2026-12-29"]
     y-axis "stars" 3 --> 17
-    line [4, 11, 12, 13, 14, 15, 16]
+    line [4, 11, 12, 13, 14, 15, 16, 16]
 ```
 
-2026-12-09 4 → 2026-12-28 16（+12）
+2026-12-09 4 → 2026-12-29 16（+12）
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-08 · 置信度 high · 依据 README sha `8a2192147219` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-29 · 置信度 high · 依据 README sha `243ec669e6d2` · [字段定义](../../DATASET.md)*

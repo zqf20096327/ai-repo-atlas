@@ -45,13 +45,13 @@
 
 ```mermaid
 xychart-beta
-    title "promptmastery/ComfyUI-PM-GOAT-Director 星数(近 4 点)"
-    x-axis ["2026-12-25", "2026-12-26", "2026-12-27", "2026-12-28"]
+    title "promptmastery/ComfyUI-PM-GOAT-Director 星数(近 5 点)"
+    x-axis ["2026-12-25", "2026-12-26", "2026-12-27", "2026-12-28", "2026-12-29"]
     y-axis "stars" 15 --> 57
-    line [18, 41, 50, 54]
+    line [18, 41, 50, 54, 54]
 ```
 
-2026-12-25 18 → 2026-12-28 54（+36）
+2026-12-25 18 → 2026-12-29 54（+36）
 
 
 ---

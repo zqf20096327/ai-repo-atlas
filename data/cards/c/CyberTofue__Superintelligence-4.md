@@ -41,6 +41,18 @@
 > L33: 1. **Pretraining**: 1T tokens (`1,048,576` tokens/step) at `16K` context across a 70/30 two-phase curriculum of gen
 > L50: Superintelligence 4 supports native function calling and the **OpenAI Responses API (`/v1/responses`)** as well as 
 
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "CyberTofue/Superintelligence-4 星数(近 2 点)"
+    x-axis ["2026-12-28", "2026-12-29"]
+    y-axis "stars" 3 --> 5
+    line [4, 4]
+```
+
+2026-12-28 4 → 2026-12-29 4（+0）
+
 
 ---
 *卡片 v1 · prompt 1.4 · 生成 2026-12-27 · 置信度 mid · 依据 README sha `82f95ae058ce` · [字段定义](../../DATASET.md)*

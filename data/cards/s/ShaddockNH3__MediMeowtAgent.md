@@ -45,13 +45,13 @@
 
 ```mermaid
 xychart-beta
-    title "ShaddockNH3/MediMeowtAgent 星数(近 2 点)"
-    x-axis ["2026-12-17", "2026-12-28"]
+    title "ShaddockNH3/MediMeowtAgent 星数(近 3 点)"
+    x-axis ["2026-12-17", "2026-12-28", "2026-12-29"]
     y-axis "stars" 30 --> 33
-    line [31, 32]
+    line [31, 32, 32]
 ```
 
-2026-12-17 31 → 2026-12-28 32（+1）
+2026-12-17 31 → 2026-12-29 32（+1）
 
 
 ---

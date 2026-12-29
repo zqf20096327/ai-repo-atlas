@@ -46,13 +46,13 @@ PyTorch 实现的水下图像/视频增强模型，出自 Expert Systems with Ap
 
 ```mermaid
 xychart-beta
-    title "alzayats/UDnet 星数(近 4 点)"
-    x-axis ["2026-11-29", "2026-11-30", "2026-12-18", "2026-12-28"]
-    y-axis "stars" 70 --> 75
-    line [71, 72, 74, 74]
+    title "alzayats/UDnet 星数(近 3 点)"
+    x-axis ["2026-11-30", "2026-12-18", "2026-12-29"]
+    y-axis "stars" 71 --> 75
+    line [72, 74, 74]
 ```
 
-2026-11-29 71 → 2026-12-28 74（+3）
+2026-11-30 72 → 2026-12-29 74（+2）
 
 
 ---

@@ -45,13 +45,13 @@ MITRE 中心维护的机器学习模型：输入先前观测到的 ATT&CK 技术
 
 ```mermaid
 xychart-beta
-    title "center-for-threat-informed-defense/technique-inference-engine 星数(近 2 点)"
-    x-axis ["2026-11-29", "2026-12-28"]
+    title "center-for-threat-informed-defense/technique-inference-engine 星数(近 3 点)"
+    x-axis ["2026-11-30", "2026-12-28", "2026-12-29"]
     y-axis "stars" 73 --> 76
-    line [75, 74]
+    line [75, 74, 74]
 ```
 
-2026-11-29 75 → 2026-12-28 74（-1）
+2026-11-30 75 → 2026-12-29 74（-1）
 
 
 ---

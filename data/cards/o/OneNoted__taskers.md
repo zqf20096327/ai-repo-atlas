@@ -2,15 +2,15 @@
 
 ⭐ 19 · Rust · MIT · 推送 2026-12-27 · [GitHub](https://github.com/OneNoted/taskers) · 个人维护
 
-**面向大量 agent 终端作业的 Linux 工作区应用**
+**面向 agent 密集终端工作的 Linux 平铺式工作区应用**
 
-Linux 桌面终端工作区应用：以顶层工作区窗口、窗口内窗格、窗格内标签三级结构组织终端作业，通过 attention rail 呈现未读、等待、错误与完成四类状态；本地 taskersctl CLI 提供通知、agent 状态检查、浏览器自动化与调试工具，并内置 shell 辅助函数供脚本上报状态。安装走 cargo install 或 AUR 包，需 GTK4/libadwaita 与 WebKitGTK 6.0 依赖；macOS 版本未在本仓库发布。
+基于 Rust 的 Linux 终端工作区应用：以顶层工作区窗口（平铺画布）、窗格、标签页和注意力栏（unread/waiting/error/completed 状态）组织大量终端任务，附带本地 taskersctl CLI 提供通知、浏览器快照与自动化、shell 集成和运行时调试。通过内部 terminal sidecar 实现终端会话持久化，首次启动自动拉取版本匹配的 Ghostty 运行时资产。仅支持 Linux，需 GTK4/libadwaita 与 WebKitGTK 6.0。
 
 ## 筛选速览
 
 | 维度 | 判定 | 备注 |
 |---|---|---|
-| AI 角色 | `ai-ecosystem` | LLM/agent 周边工具 |
+| AI 角色 | `ai-enhanced` | 去掉 AI 部分产品仍成立 |
 | 许可风险 | `permissive` | MIT |
 | 部署形态 | `library` | 以包/库形式分发 |
 | 模型依赖 | — | README 未给出锁定关系 |
@@ -20,38 +20,39 @@ Linux 桌面终端工作区应用：以顶层工作区窗口、窗口内窗格�
 
 ## 能力要点
 
-- 工作区窗口/窗格/标签三级终端组织模型
-- attention rail 聚合未读、等待、错误、完成状态供运维分诊
-- taskersctl 本地控制 CLI：通知、浏览器快照、shell 集成、运行时调试
-- 内部 terminal sidecar 维持终端会话持久化，缺失时回退新 shell 并警告
+- 工作区窗口/窗格/标签页三层结构与注意力栏状态分流
+- taskersctl CLI 提供通知、浏览器快照、shell 补全等操作接口
+- 内部 terminal sidecar 提供终端会话持久化，不可用时回退到新 shell
+- 内置 taskers_waiting/done/error 等 shell 助手命令
 
 ## 适用场景
 
-- 同时跑多个编码 agent 时分窗管理与分诊各任务状态
-- 通过脚本通知与状态上报让长任务结果可被关注栏追踪
-- 在终端工作区内打开浏览器窗格并用 CLI 做自动化检查
+- 在多窗口/多窗格中并行管理多个 AI agent 的终端任务
+- 通过注意力栏快速分流未读、等待、报错与完成的任务
+- 用 taskersctl 在终端内查看浏览器面板状态并做调试
 
 ## 场景标签
 
-`浏览器自动化` · 领域:效率与自动化
+ · 领域:开发者工具/终端
 
 ## 证据(README 行号)
 
 > L3:  A Linux-first terminal workspace for agent-heavy work. Top-level workspace windows, panes, tabs, an attention rail,
-> L25: work. The local `taskersctl` CLI ties those surfaces together with
+> L22: Taskers gives agent-heavy terminal work a native workspace model: top-level
+> L34: - Surfaces unread, waiting, error, and completed states through the attention rail so operators can triage quickly.
 
 ## 星数曲线
 
 ```mermaid
 xychart-beta
     title "OneNoted/taskers 星数(近 2 点)"
-    x-axis ["2026-11-29", "2026-12-28"]
+    x-axis ["2026-11-30", "2026-12-29"]
     y-axis "stars" 18 --> 20
     line [19, 19]
 ```
 
-2026-11-29 19 → 2026-12-28 19（+0）
+2026-11-30 19 → 2026-12-29 19（+0）
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-10-28 · 置信度 mid · 依据 README sha `bfe313939fb3` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-29 · 置信度 high · 依据 README sha `3ebc8e3be06e` · [字段定义](../../DATASET.md)*

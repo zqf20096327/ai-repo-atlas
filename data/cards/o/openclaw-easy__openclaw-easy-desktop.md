@@ -46,13 +46,13 @@ OpenClaw 的桌面封装应用（Electron），把原本需要终端、配置文
 
 ```mermaid
 xychart-beta
-    title "openclaw-easy/openclaw-easy-desktop 星数(近 4 点)"
-    x-axis ["2026-11-29", "2026-12-02", "2026-12-22", "2026-12-28"]
+    title "openclaw-easy/openclaw-easy-desktop 星数(近 5 点)"
+    x-axis ["2026-11-30", "2026-12-02", "2026-12-22", "2026-12-28", "2026-12-29"]
     y-axis "stars" 27 --> 33
-    line [28, 29, 30, 32]
+    line [28, 29, 30, 32, 32]
 ```
 
-2026-11-29 28 → 2026-12-28 32（+4）
+2026-11-30 28 → 2026-12-29 32（+4）
 
 
 ---

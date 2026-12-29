@@ -42,6 +42,18 @@ Muse OS 不是真正的操作系统，而是一个在网页中模仿 OS 的桌�
 > L10: > Muse OS is not a real operating system. It is a desktop-style Muse Space that imitates an OS in a web page. It do
 > L14: > This is an unofficial community project. It is not affiliated with or endorsed by Meta. "Muse" branding and any m
 
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "fuzionix/muse-os 星数(近 2 点)"
+    x-axis ["2026-12-28", "2026-12-29"]
+    y-axis "stars" 38 --> 40
+    line [39, 39]
+```
+
+2026-12-28 39 → 2026-12-29 39（+0）
+
 
 ---
 *卡片 v1 · prompt 1.4 · 生成 2026-12-27 · 置信度 mid · 依据 README sha `51fac2ca8c47` · [字段定义](../../DATASET.md)*

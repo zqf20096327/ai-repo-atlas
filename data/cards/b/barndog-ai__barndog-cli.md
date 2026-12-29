@@ -45,13 +45,13 @@ barndog 是 BarnDog 的命令行工具，把 Skills、MCP 服务器、Hooks 和�
 
 ```mermaid
 xychart-beta
-    title "barndog-ai/barndog-cli 星数(近 5 点)"
-    x-axis ["2026-11-29", "2026-11-30", "2026-12-02", "2026-12-12", "2026-12-28"]
-    y-axis "stars" 7 --> 12
-    line [8, 9, 10, 11, 11]
+    title "barndog-ai/barndog-cli 星数(近 4 点)"
+    x-axis ["2026-11-30", "2026-12-02", "2026-12-12", "2026-12-29"]
+    y-axis "stars" 8 --> 12
+    line [9, 10, 11, 11]
 ```
 
-2026-11-29 8 → 2026-12-28 11（+3）
+2026-11-30 9 → 2026-12-29 11（+2）
 
 
 ---

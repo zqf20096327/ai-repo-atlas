@@ -46,13 +46,13 @@ AutoRestTest 解析 OpenAPI 3.0 规范，结合图论、LLM 与多智能体强�
 
 ```mermaid
 xychart-beta
-    title "selab-gatech/autoresttest 星数(近 4 点)"
-    x-axis ["2026-11-29", "2026-11-30", "2026-12-13", "2026-12-28"]
+    title "selab-gatech/autoresttest 星数(近 3 点)"
+    x-axis ["2026-11-30", "2026-12-13", "2026-12-29"]
     y-axis "stars" 56 --> 59
-    line [57, 58, 57, 57]
+    line [58, 57, 57]
 ```
 
-2026-11-29 57 → 2026-12-28 57（+0）
+2026-11-30 58 → 2026-12-29 57（-1）
 
 
 ---

@@ -41,6 +41,18 @@
 > L45: git clone https://github.com/andreaaaaaaaaa11111/ZeroDRAM && cd ZeroDRAM && ./build.sh
 > L180: * **Weights may stay on the disk.** A large model asks a few of its many experts for every token. These are read w
 
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "andreaaaaaaaaa11111/ZeroDRAM 星数(近 2 点)"
+    x-axis ["2026-12-28", "2026-12-29"]
+    y-axis "stars" 2 --> 4
+    line [3, 3]
+```
+
+2026-12-28 3 → 2026-12-29 3（+0）
+
 
 ---
 *卡片 v1 · prompt 1.4 · 生成 2026-12-27 · 置信度 mid · 依据 README sha `23ecc0f969b7` · [字段定义](../../DATASET.md)*

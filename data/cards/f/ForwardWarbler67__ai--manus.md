@@ -45,13 +45,13 @@
 
 ```mermaid
 xychart-beta
-    title "ForwardWarbler67/ai--manus 星数(近 3 点)"
-    x-axis ["2026-11-29", "2026-11-30", "2026-12-28"]
-    y-axis "stars" 18 --> 126
-    line [117, 27, 27]
+    title "ForwardWarbler67/ai--manus 星数(近 2 点)"
+    x-axis ["2026-11-30", "2026-12-29"]
+    y-axis "stars" 26 --> 28
+    line [27, 27]
 ```
 
-2026-11-29 117 → 2026-12-28 27（-90）
+2026-11-30 27 → 2026-12-29 27（+0）
 
 
 ---

@@ -43,13 +43,13 @@
 
 ```mermaid
 xychart-beta
-    title "js05212/BayesianDeepLearning-Survey 星数(近 2 点)"
-    x-axis ["2026-11-29", "2026-12-28"]
+    title "js05212/BayesianDeepLearning-Survey 星数(近 3 点)"
+    x-axis ["2026-11-30", "2026-12-28", "2026-12-29"]
     y-axis "stars" 521 --> 524
-    line [522, 523]
+    line [522, 523, 523]
 ```
 
-2026-11-29 522 → 2026-12-28 523（+1）
+2026-11-30 522 → 2026-12-29 523（+1）
 
 
 ---

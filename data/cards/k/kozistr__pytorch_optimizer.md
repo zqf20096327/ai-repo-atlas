@@ -44,13 +44,13 @@
 
 ```mermaid
 xychart-beta
-    title "kozistr/pytorch_optimizer 星数(近 3 点)"
-    x-axis ["2026-11-29", "2026-11-30", "2026-12-28"]
-    y-axis "stars" 435 --> 438
-    line [436, 437, 437]
+    title "kozistr/pytorch_optimizer 星数(近 2 点)"
+    x-axis ["2026-11-30", "2026-12-29"]
+    y-axis "stars" 436 --> 438
+    line [437, 437]
 ```
 
-2026-11-29 436 → 2026-12-28 437（+1）
+2026-11-30 437 → 2026-12-29 437（+0）
 
 
 ---

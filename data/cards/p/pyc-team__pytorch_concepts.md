@@ -44,13 +44,13 @@ PyC（PyTorch Concepts）是构建在 PyTorch 与 PyTorch Lightning 之上的库
 
 ```mermaid
 xychart-beta
-    title "pyc-team/pytorch_concepts 星数(近 6 点)"
-    x-axis ["2026-11-29", "2026-11-30", "2026-12-02", "2026-12-06", "2026-12-15", "2026-12-28"]
-    y-axis "stars" 347 --> 353
-    line [348, 349, 350, 351, 352, 352]
+    title "pyc-team/pytorch_concepts 星数(近 5 点)"
+    x-axis ["2026-11-30", "2026-12-02", "2026-12-06", "2026-12-15", "2026-12-29"]
+    y-axis "stars" 348 --> 353
+    line [349, 350, 351, 352, 352]
 ```
 
-2026-11-29 348 → 2026-12-28 352（+4）
+2026-11-30 349 → 2026-12-29 352（+3）
 
 
 ---

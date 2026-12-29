@@ -1,10 +1,10 @@
 # TakashiYoshinaga/LocalVisionAI-for-Unity
 
-⭐ 17 · C# · MIT · 推送 2026-12-27 · [GitHub](https://github.com/TakashiYoshinaga/LocalVisionAI-for-Unity) · [官网](https://takashiyoshinaga.github.io/portfolio/) · 个人维护 · 中文 README
+⭐ 17 · C# · MIT · 推送 2026-12-27 · [GitHub](https://github.com/TakashiYoshinaga/LocalVisionAI-for-Unity) · [官网](https://takashiyoshinaga.github.io/portfolio/) · 个人维护
 
-**Unity 离线视觉 AI 示例：安卓端用 Gemma 描述照片并问答**
+**Android 离线 Unity 示例：端上用 Gemma 描述相机画面并回答问题**
 
-面向 Unity 开发者的 Android 示例工程：将 Gemma 4 E2B（约 2.6 GB，另行下载）打包进 APK，通过 Google LiteRT-LM 在设备本地推理，提供相机图像描述、指定目标的文字/数字提取（替代固定 ROI 的 OCR 思路）与纯文本问答。包含 AR Foundation 与 WebCamTexture 两个示例工程及三个场景；构建目标仅限 Android ARM64（API 29+），可在 macOS/Windows Unity Editor 内直接运行。模型加载占用逾 2.5 GB 内存，推理需数秒至数十秒，答案不流式输出、文本场景无对话历史。
+基于 Unity 的完整离线示例项目，用 Google 的 LiteRT-LM 在 Android 设备端运行 Gemma 4 E2B 模型（约 2.6 GB，需单独下载后放入项目），实现相机图像描述、定向文本与数字提取、纯文本问答；图像与提示词不离开设备。提供 AR Foundation、WebCamTexture、Android XR、Meta Quest 3 四个示例工程，构建时模型自动切分为 1 GiB 并入 APK，支持 macOS/Windows 编辑器直接推理。仅支持 Android ARM64（API 29+）构建，答案不流式返回。
 
 ## 筛选速览
 
@@ -20,38 +20,39 @@
 
 ## 能力要点
 
-- 模型打包进 APK，完全离线，图像与提示不离开设备
-- 自然语言指定目标替代固定 ROI 的文字/数字提取
-- 可复用的 Packages/LiteRtLmUnity 包，可拷贝到其他 Unity 工程
-- 构建时模型自动切分为 1 GiB 块放入 StreamingAssets，首启校验 SHA-256
+- 模型打包进 APK，推理全程离线，图像与提示词不出设备
+- 四个示例工程覆盖 ARCore、WebCamTexture、Android XR、Meta Quest 3
+- 支持 thinking 开关、Top K/Top P/Temperature/Seed 等推理参数配置
+- macOS/Windows 编辑器可直接加载模型推理（Metal/Direct3D 12，CPU 回退）
 
 ## 适用场景
 
-- 开发离线运行的安卓相机图像描述应用
-- 在 AR 应用中用自然语言指定目标提取文字与数字
-- 在 Unity Editor（macOS/Windows）内不接设备直接测试本地 LLM 推理
+- 在无网络环境下让设备描述相机画面并回答提问
+- AR 应用中用自然语言替代固定 ROI 做文字与数字提取
+- 为 Meta Quest 或 Android XR 设备开发离线视觉问答功能
 
 ## 场景标签
 
-`OCR` `多模态` · 领域:感知与多模态
+`多模态` · 领域:感知与多模态
 
 ## 证据(README 行号)
 
 > L5: A **fully offline** Unity sample that analyzes Android camera images with Gemma. It uses Google's LiteRT-LM, with th
-> L15: |Main features|Camera-image description, targeted text and number extraction, text-only Q&A|
+> L17: |Main features|Camera-image description, targeted text and number extraction, text-only Q&A|
+> L21: |Model|Gemma 4 E2B (about 2.6 GB, downloaded separately)|
 
 ## 星数曲线
 
 ```mermaid
 xychart-beta
-    title "TakashiYoshinaga/LocalVisionAI-for-Unity 星数(近 4 点)"
-    x-axis ["2026-11-29", "2026-12-14", "2026-12-27", "2026-12-28"]
+    title "TakashiYoshinaga/LocalVisionAI-for-Unity 星数(近 5 点)"
+    x-axis ["2026-11-30", "2026-12-14", "2026-12-27", "2026-12-28", "2026-12-29"]
     y-axis "stars" 12 --> 18
-    line [13, 14, 15, 17]
+    line [13, 14, 15, 17, 17]
 ```
 
-2026-11-29 13 → 2026-12-28 17（+4）
+2026-11-30 13 → 2026-12-29 17（+4）
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-10-31 · 置信度 high · 依据 README sha `9375774d7bc1` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-29 · 置信度 high · 依据 README sha `fb58b05dc645` · [字段定义](../../DATASET.md)*

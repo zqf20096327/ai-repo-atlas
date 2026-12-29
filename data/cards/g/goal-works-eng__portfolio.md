@@ -41,6 +41,18 @@
 > L20: - **AI chat assistant**: answers visitors' questions using only the facts on the site (Claude API via a Cloudflare 
 > L52: The site runs on **Cloudflare Workers** (static assets + `worker/index.mjs` for `/api/*`). The API handlers use sta
 
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "goal-works-eng/portfolio 星数(近 2 点)"
+    x-axis ["2026-12-28", "2026-12-29"]
+    y-axis "stars" 5 --> 7
+    line [6, 6]
+```
+
+2026-12-28 6 → 2026-12-29 6（+0）
+
 
 ---
 *卡片 v1 · prompt 1.4 · 生成 2026-12-27 · 置信度 high · 依据 README sha `1fd70ea81e95` · [字段定义](../../DATASET.md)*

@@ -2,9 +2,9 @@
 
 ⭐ 15 · Python · 推送 2026-12-03 · [GitHub](https://github.com/oficcejo/alphapilot) · [官网](https://discord.gg/jk4mnW53gK) · 个人维护 · 中文 README
 
-**面向 OKX 交易所的 AI 量化交易平台：自动挖掘 Alpha 因子并支持实盘交易**
+**面向 OKX 交易所的 AI 量化交易研究平台：自动挖掘因子并支持实盘**
 
-基于强化学习（REINFORCE）与 Looped Transformer 的量化研究与交易平台，覆盖数据下载、因子挖掘、回测、实盘交易与自进化闭环。模型从 81 个因果特征与 79 个算子中搜索因子公式，支持多因子组合、WebSocket 实时推送、波动率体制感知与 5 重影子门禁的策略原子热交付。默认模拟盘（paper）模式，实盘需显式开启并配置 OKX API 凭证；README 明示不保证收益。提供 Python 源码与 Docker 两种部署方式。
+面向 OKX 交易所的量化研究与交易平台，覆盖数据下载、离线因子挖掘、回测验证与实盘交易。因子挖掘采用 REINFORCE 策略梯度与 Looped Transformer，从 81 个因果特征和 79 个算子中搜索公式序列；Reef 模块基于 OKX 账单对齐构建实盘轨迹，经遗传变异生成候选策略并通过 5 重门禁评估后原子替换上线。默认 paper 模拟盘，实盘需显式开启 live 并配置 API 凭证；README 声明不保证收益、不构成投资建议。提供 FastAPI Web 平台与 Docker 部署，训练强制 CPU。
 
 ## 筛选速览
 
@@ -20,16 +20,16 @@
 
 ## 能力要点
 
-- REINFORCE + Looped Transformer 自动搜索因子公式（81 特征 / 79 算子）
-- Reef 自进化闭环：实盘因果归因、遗传变异繁衍与 5 重门禁原子交付
-- OKX v5 WebSocket 实时行情/持仓推送，自动断线重连
-- 7 页 Web 平台覆盖训练、回测、实时分析、实盘与自进化监控
+- REINFORCE + Looped Transformer 自动搜索特征+算子因子公式
+- 多因子组合融合与截面 Z-Score 标准化
+- OKX v5 WebSocket 行情/持仓实时推送与自动重连
+- Reef 自进化闭环：因果归因、5 重门禁、零停机原子交付
 
 ## 适用场景
 
-- 在 OKX 上自动挖掘并回测 Alpha 因子策略
-- 以 paper 模式验证策略后再分级切换实盘
-- 基于实盘账单对齐做策略归因与持续迭代
+- 在 OKX 上研究并回测自动挖掘的 Alpha 因子策略
+- 以模拟盘模式验证策略后再分级开启实盘交易
+- 基于实盘轨迹持续进化并热替换在线策略
 
 ## 场景标签
 
@@ -39,20 +39,20 @@
 
 > L5: **OKX AlphaPilot** 是一个面向 OKX 交易所的独立量化研究与自进化交易平台。它基于强化学习（REINFORCE）+ Looped Transformer 架构，自动搜索由 **81 个因果特征**和 **79 个
 > L43: - **强化学习搜索**：REINFORCE 策略梯度 + Actor-Critic baseline，搜索 8-token 公式序列
-> L44: - **Looped Transformer**：GPT 风格模型 + QK-Norm 注意力 + 权重共享输出头
+> L146: ### 4. Docker 部署（推荐）
 
 ## 星数曲线
 
 ```mermaid
 xychart-beta
     title "oficcejo/alphapilot 星数(近 5 点)"
-    x-axis ["2026-11-29", "2026-12-02", "2026-12-07", "2026-12-25", "2026-12-28"]
+    x-axis ["2026-11-30", "2026-12-02", "2026-12-07", "2026-12-25", "2026-12-29"]
     y-axis "stars" 11 --> 16
     line [12, 13, 14, 15, 15]
 ```
 
-2026-11-29 12 → 2026-12-28 15（+3）
+2026-11-30 12 → 2026-12-29 15（+3）
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-11-21 · 置信度 high · 依据 README sha `baf71ceba610` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-29 · 置信度 high · 依据 README sha `13a526799bf5` · [字段定义](../../DATASET.md)*

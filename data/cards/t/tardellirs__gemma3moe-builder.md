@@ -46,13 +46,13 @@
 
 ```mermaid
 xychart-beta
-    title "tardellirs/gemma3moe-builder 星数(近 4 点)"
-    x-axis ["2026-11-29", "2026-11-30", "2026-12-10", "2026-12-28"]
-    y-axis "stars" 31 --> 35
-    line [34, 33, 32, 32]
+    title "tardellirs/gemma3moe-builder 星数(近 3 点)"
+    x-axis ["2026-11-30", "2026-12-10", "2026-12-29"]
+    y-axis "stars" 31 --> 34
+    line [33, 32, 32]
 ```
 
-2026-11-29 34 → 2026-12-28 32（-2）
+2026-11-30 33 → 2026-12-29 32（-1）
 
 
 ---

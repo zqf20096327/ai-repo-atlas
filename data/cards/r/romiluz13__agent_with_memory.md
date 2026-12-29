@@ -41,6 +41,18 @@
 > L29: This library is for LangChain agents, and stores in MongoDB. The facts from what a user says in one conversation ar
 > L45: LangGraph's MongoDBStore keeps the latest value of a key. We need the history of a fact, search by words and meanin
 
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "romiluz13/agent_with_memory 星数(近 2 点)"
+    x-axis ["2026-12-28", "2026-12-29"]
+    y-axis "stars" 18 --> 20
+    line [19, 19]
+```
+
+2026-12-28 19 → 2026-12-29 19（+0）
+
 
 ---
 *卡片 v1 · prompt 1.4 · 生成 2026-12-27 · 置信度 mid · 依据 README sha `f7dfe01a79b0` · [字段定义](../../DATASET.md)*

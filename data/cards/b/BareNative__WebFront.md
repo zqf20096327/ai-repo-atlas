@@ -1,10 +1,10 @@
 # BareNative/WebFront
 
-⭐ 57 · C++ · NOASSERTION · 推送 2026-12-27 · [GitHub](https://github.com/BareNative/WebFront) · [官网](www.webfront.fr) · 组织维护
+⭐ 57 · C++ · NOASSERTION · 推送 2026-12-27 · [GitHub](https://github.com/BareNative/WebFront) · [官网](www.webfront.fr) · 组织维护 · 中文 README
 
-**为 C++23 应用生成原生/浏览器 UI 的 header-only 框架**
+**为 C++23 程序提供 TypeScript/React 界面的 header-only GUI 库**
 
-Header-only 的 C++23 UI 库：应用逻辑留在 C++，界面用 TypeScript/React/浏览器兼容包构建，最终嵌入为单个可执行文件，可在原生窗口（WebView2/WKWebView/WebKitGTK）、系统浏览器或 Android WebView 中运行。引擎保持自身 GPU 线程与 Vulkan/Metal 渲染，页面与场景经二进制 WebSocket 桥通信。通过 MCP 向编码 Agent 提供创建、预览、类型检查、测试与嵌入的完整工作流，开发者环境以 SHA-512 校验并锁定依赖版本，不依赖 Node.js/npm。
+一个 header-only 的 C++23 UI 框架：应用逻辑留在 C++，界面用 TypeScript/React 编写，经二进制 WebSocket 桥通信，最终嵌入单一可执行文件，可在原生窗口（WebView2/WKWebView/WebKitGTK）或浏览器中运行，也可部署到 headless 与嵌入式设备。不依赖 Node.js/npm，锁定依赖版本。开发环境提供 wf 工具链（创建、预览、类型检查、Jasmine 测试），并通过 MCP 让编码 agent 驱动同一工作流。支持 Vulkan/Metal 场景在窗口中的原生渲染。
 
 ## 筛选速览
 
@@ -20,40 +20,39 @@ Header-only 的 C++23 UI 库：应用逻辑留在 C++，界面用 TypeScript/Rea
 
 ## 能力要点
 
-- Header-only C++23，无 Node.js/npm 依赖，产物为单个自包含可执行文件
-- 通过 MCP 让编码 Agent 创建、预览、类型检查、测试并嵌入 UI
-- 二进制 WebSocket 桥直接传输数值数组/标准容器，无 JSON/base64 转换
-- CI 覆盖 Windows/macOS/Linux/aarch64/Jetson Orin/Android/iOS 模拟器
+- header-only C++23 库，无需 Node.js/npm，UI 资产嵌入单一可执行文件
+- 通过 MCP 支持编码 agent 创建、预览、类型检查、测试并嵌入界面
+- 二进制 WebSocket 桥直接传输数值数组与标准容器，无 JSON/base64 转换
+- 支持 Windows/macOS/Linux/iOS/Android/Jetson 等平台的系统 WebView
 
 ## 适用场景
 
-- 给现有 C++ 软件（事件循环/线程/SIMD 或 CUDA 负载）加现代化界面
-- 让编码 Agent 用自然语言描述并代建 React UI，再嵌入可执行文件
-- 为嵌入式和无头设备提供浏览器访问的界面
-- 在应用窗口内以原生 GPU 速度渲染自有的 Vulkan/Metal 场景
+- 给现有 C++/CUDA 项目加一个现代响应式界面
+- 让编码 agent 通过 MCP 按自然语言描述生成并预览 UI
+- 为嵌入式或 headless 设备交付浏览器可访问的界面
 
 ## 场景标签
 
- · 领域:开发者工具/C++ UI 框架
+ · 领域:开发者工具/GUI 框架
 
 ## 证据(README 行号)
 
-> L61: WebFront is a C++ UI framework that produces modern, reactive interfaces. It is a header-only C++23 library: your a
 > L49: Coding agents already know TypeScript, CSS and React. WebFront gives them the rest of the loop through MCP: create,
-> L97: Designed to follow standard C++ across platforms, the core uses standard facilities and a replaceable networking pr
+> L61: WebFront is a C++ UI framework that produces modern, reactive interfaces. It is a header-only C++23 library: your a
+> L73: - **Develop with a coding agent.** Let it create the UI, install packages, preview, test and embed through MCP. Wit
 
 ## 星数曲线
 
 ```mermaid
 xychart-beta
-    title "BareNative/WebFront 星数(近 7 点)"
-    x-axis ["2026-12-02", "2026-12-04", "2026-12-10", "2026-12-12", "2026-12-18", "2026-12-26", "2026-12-28"]
+    title "BareNative/WebFront 星数(近 8 点)"
+    x-axis ["2026-12-02", "2026-12-04", "2026-12-10", "2026-12-12", "2026-12-18", "2026-12-26", "2026-12-28", "2026-12-29"]
     y-axis "stars" 48 --> 58
-    line [49, 50, 53, 54, 55, 56, 57]
+    line [49, 50, 53, 54, 55, 56, 57, 57]
 ```
 
-2026-12-02 49 → 2026-12-28 57（+8）
+2026-12-02 49 → 2026-12-29 57（+8）
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-27 · 置信度 mid · 依据 README sha `49dee3b901a9` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-29 · 置信度 mid · 依据 README sha `da267b8a3e56` · [字段定义](../../DATASET.md)*

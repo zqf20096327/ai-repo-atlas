@@ -44,13 +44,13 @@
 
 ```mermaid
 xychart-beta
-    title "Sanaurrehmanarain/wqu-msc-financial-engineering 星数(近 5 点)"
-    x-axis ["2026-11-29", "2026-11-30", "2026-12-21", "2026-12-24", "2026-12-28"]
-    y-axis "stars" 17 --> 21
-    line [18, 19, 20, 19, 19]
+    title "Sanaurrehmanarain/wqu-msc-financial-engineering 星数(近 4 点)"
+    x-axis ["2026-11-30", "2026-12-21", "2026-12-24", "2026-12-29"]
+    y-axis "stars" 18 --> 21
+    line [19, 20, 19, 19]
 ```
 
-2026-11-29 18 → 2026-12-28 19（+1）
+2026-11-30 19 → 2026-12-29 19（+0）
 
 
 ---

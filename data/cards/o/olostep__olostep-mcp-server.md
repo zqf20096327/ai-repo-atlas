@@ -46,12 +46,12 @@ Olostep 官方的 Model Context Protocol 服务器，为 MCP 兼容的 AI agent 
 ```mermaid
 xychart-beta
     title "olostep/olostep-mcp-server 星数(近 2 点)"
-    x-axis ["2026-11-29", "2026-12-28"]
+    x-axis ["2026-11-30", "2026-12-29"]
     y-axis "stars" 24 --> 26
     line [25, 25]
 ```
 
-2026-11-29 25 → 2026-12-28 25（+0）
+2026-11-30 25 → 2026-12-29 25（+0）
 
 
 ---

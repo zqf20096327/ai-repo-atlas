@@ -4,7 +4,7 @@
 
 **供 AI 编码助手使用的 Vite+React SPA 最佳实践技能包**
 
-面向 AI 编码助手（Gemini CLI、Claude Code、OpenCode 等）的技能包：提供 Vite 单页应用在部署（静态重写、缓存策略、环境变量）、React 性能（路由懒加载、React Query/SWR、记忆化）与架构（按功能组织、避免 dist 二次打包）等类别的规则与指南，完整规则编译在 AGENTS.md 文件中。通过 npx skills add 命令安装到系统检测到的所有受支持 AI agent。
+该仓库是面向 AI 编码助手的技能包，内容为用 Vite 构建 React 单页应用的 11 条规则，按部署、React 核心性能、架构与清理三类组织，覆盖静态重写、缓存策略、路由分割、服务端状态、记忆化、图片优化、代码共置与故障排查等主题；每条规则含 impact/tags 前置元数据、理由、正误示例与参考链接，并附编译版 AGENTS.md/CLAUDE.md。规则针对 React 19.3、Vite 8.3（Node ^20.19.0 || >=22.12.0）、React Router 8.5、TanStack Query 5 等具体版本。
 
 ## 筛选速览
 
@@ -20,37 +20,39 @@
 
 ## 能力要点
 
-- 覆盖 Vite SPA 部署、React 性能、架构清理三类规则
-- 完整编译版规则存放于 AGENTS.md
-- npx skills add 一条命令安装到多个受支持的 AI agent
+- 11 条规则按部署、性能、架构三类组织，含 CRITICAL/HIGH/MEDIUM 分级
+- 每条规则含 frontmatter（impact/tags）、正误示例与参考
+- 提供 AGENTS.md 与 CLAUDE.md 编译版全文
+- npx skills add 一条命令安装到系统中已支持的 AI agent
 
 ## 适用场景
 
-- 让 AI 编码助手按最佳实践审查我的 Vite 项目性能问题
-- 指导 AI 助手完成 React 路由拆分与缓存配置
-- 构建生产就绪的 Vite SPA 时获得部署与架构规范指导
+- 让 AI 助手审查 Vite React 项目的性能问题
+- 让 AI 助手协助配置路由分割
+- 查询 Vite SPA 缓存相关最佳实践
 
 ## 场景标签
 
-`提示工程` · 领域:Agent 开发
+`提示工程` `代码审查` · 领域:Agent 开发
 
 ## 证据(README 行号)
 
 > L3: This repository contains the `vite-react-best-practices` skill, a comprehensive guide for building production-ready 
-> L30: You can install this skill for your AI coding assistant using the `npx skills add` command:
+> L9: This skill provides 11 rules organized into the following categories:
+> L34: You can install this skill for your AI coding assistant using the `npx skills add` command:
 
 ## 星数曲线
 
 ```mermaid
 xychart-beta
     title "claudiocebpaz/vite-react-best-practices 星数(近 2 点)"
-    x-axis ["2026-11-29", "2026-12-28"]
+    x-axis ["2026-11-30", "2026-12-29"]
     y-axis "stars" 15 --> 17
     line [16, 16]
 ```
 
-2026-11-29 16 → 2026-12-28 16（+0）
+2026-11-30 16 → 2026-12-29 16（+0）
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-10-30 · 置信度 high · 依据 README sha `86bbf8add58d` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-29 · 置信度 high · 依据 README sha `af1f992acad2` · [字段定义](../../DATASET.md)*

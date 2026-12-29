@@ -46,12 +46,12 @@ GIANT 风格的全切片病理图像（WSI）导航环境加评测运行器：LL
 ```mermaid
 xychart-beta
     title "The-Obstacle-Is-The-Way/gigapixel-goblin 星数(近 2 点)"
-    x-axis ["2026-11-29", "2026-12-28"]
+    x-axis ["2026-11-30", "2026-12-29"]
     y-axis "stars" 18 --> 20
     line [19, 19]
 ```
 
-2026-11-29 19 → 2026-12-28 19（+0）
+2026-11-30 19 → 2026-12-29 19（+0）
 
 
 ---

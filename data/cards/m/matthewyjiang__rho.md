@@ -2,9 +2,9 @@
 
 ⭐ 18 · Rust · MIT · 推送 2026-12-27 · [GitHub](https://github.com/matthewyjiang/rho) · [官网](https://matthewyjiang.github.io/rho/) · 个人维护
 
-**面向开发者的轻量 Rust agent 编排 CLI**
+**在自有机器上用任意模型运行编码 agent 的 Rust 工具**
 
-Rho 是一个用 Rust 编写的 agent harness，提供终端优先的编码代理界面。会话在每用户后台守护进程中运行，退出 TUI 后任务可继续，用 rho --resume 重连；也支持一次性提示（rho run）与确定性多步 workflow 图。内置 read/edit/search/shell/web/skills/workflows 工具，无需配置即可使用；支持 BYO provider（API key 或订阅计划）、跨 provider 的 agent 委派，以及构建 headless Rust agent 的嵌入式 SDK。提供 macOS/Linux 脚本、Windows PowerShell/Scoop、dnf 与 cargo 多种安装途径；Linux 二进制需 glibc 2.28+。
+用 Rust 编写的编码 agent 编排工具：在用户自己的机器上运行 agent 会话，支持终端 TUI、桌面应用 Rho UI 和 Discord 机器人三种入口。会话可在退出终端后于后台继续，`rho --resume` 恢复；可互联多台机器，让笔记本上的 agent 在工作站上开启会话。按模型拆分子 agent 并行分工，通过 MCP、OpenAPI、插件、技能、触发器、钩子与工作流扩展，并以 Rust SDK 供自行构建 agent。默认无需确认即运行命令和编辑文件，可通过权限模式调整。提供 macOS/Linux/Windows 安装脚本与 Scoop、dnf、Cargo 安装途径。
 
 ## 筛选速览
 
@@ -20,39 +20,39 @@ Rho 是一个用 Rust 编写的 agent harness，提供终端优先的编码代�
 
 ## 能力要点
 
-- 后台守护进程托管会话，退出 TUI 后任务继续运行
-- 多 provider 接入：OpenAI/Kimi/Anthropic/Gemini/Ollama/OpenRouter 等
-- 内置编码工具（read/edit/search/shell/web/skills/workflows）零配置
-- 嵌入式 SDK 构建无界面 Rust agent，支持显式工具、会话与取消
+- 会话后台运行，`rho --resume` 恢复继续
+- 互联多台机器，跨设备开启 agent 会话
+- 支持多 provider 接入及按模型拆分子 agent（含 Claude Code）
+- MCP/OpenAPI/插件/技能/触发器/钩子/工作流扩展与 Rust SDK
 
 ## 适用场景
 
-- 在终端中运行编码代理完成读取、修改、测试代码的任务
-- 跨多个模型 provider 委派和编排子代理
-- 用 SDK 构建自己的 headless Rust agent
+- 在终端或桌面窗口中运行编码 agent 并随时退出再恢复
+- 让笔记本上的 agent 调度工作站上的会话
+- 给 Discord 服务器加机器人回答项目相关问题
+- 用不同模型的子 agent 分担编码任务
 
 ## 场景标签
 
-`编码 Agent` `Agent 框架` · 领域:Agent 开发
+`编码 Agent` · 领域:编码与开发
 
 ## 证据(README 行号)
 
-> L8: Rho is a fast Rust agent harness with a small footprint and opinionated defaults.
-> L16: - **Agent orchestration**: Delegate work across providers, including Claude Code agents backed by your Claude subsc
-> L17: - **Embeddable SDK**: Build headless Rust agents with explicit providers, tools, sessions, and cancellation.
+> L8: Rho runs coding agents on your own machines, with the model you choose. It's written in Rust and it's lightning fast
+> L17: - Split work between subagents on different models, including Claude Code.
 
 ## 星数曲线
 
 ```mermaid
 xychart-beta
     title "matthewyjiang/rho 星数(近 5 点)"
-    x-axis ["2026-11-29", "2026-12-19", "2026-12-23", "2026-12-24", "2026-12-28"]
+    x-axis ["2026-11-30", "2026-12-19", "2026-12-23", "2026-12-24", "2026-12-29"]
     y-axis "stars" 15 --> 19
     line [17, 16, 17, 18, 18]
 ```
 
-2026-11-29 17 → 2026-12-28 18（+1）
+2026-11-30 17 → 2026-12-29 18（+1）
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-25 · 置信度 high · 依据 README sha `fbd4b03affae` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-29 · 置信度 high · 依据 README sha `a20549998e8d` · [字段定义](../../DATASET.md)*

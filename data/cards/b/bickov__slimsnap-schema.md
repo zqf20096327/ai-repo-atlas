@@ -2,15 +2,15 @@
 
 ⭐ 17 · MIT · 推送 2026-11-07 · [GitHub](https://github.com/bickov/slimsnap-schema) · [官网](https://slimsnap.ai) · 个人维护
 
-**截图转 AI agent 可读 JSON 的开放 MIT 规格**
+**面向 AI agent 的截图/录屏 JSON 规范（MIT）**
 
-定义一个 JSON Schema（2020-12 草案）规范：将 Mac 应用 SlimSnap 产出的截图结构化数据——OCR 文本、元素边界框、带 intent 的标注——供无法接收图像的终端 AI agent（Claude Code、Aider 等）作为文本消费。仓库仅含规格与示例；桌面应用闭源（发布期免费，计划付费），格式本身可自由读写实现。提供 Ajv 校验命令与字段级语义化版本说明，附 v1→v2 迁移规则。
+本仓库是 SlimSnap 截图与屏幕录制 JSON 格式的开放规范（JSON Schema draft 2020-12），MIT 许可。格式包含 frames（含滚动截屏分帧）、元素 bbox、结构化人工标注（intent + target_ref）、确定性元素 ID，v2.1 新增录制模式：逐屏 temporal frames、click/scroll 交互边、语音 caption 与 transcript。配套 Mac/Windows 桌面应用为闭源（slimsnap.ai，计划付费层），但任何人可读写、校验或自行实现该格式；仓库提供 schema 文件、示例与 Ajv 校验命令。
 
 ## 筛选速览
 
 | 维度 | 判定 | 备注 |
 |---|---|---|
-| AI 角色 | `ai-ecosystem` | LLM/agent 周边工具 |
+| AI 角色 | `ai-knowledge` | 知识聚合/清单类 |
 | 许可风险 | `permissive` | MIT |
 | 部署形态 | `library` | 以包/库形式分发 |
 | 模型依赖 | — | README 未给出锁定关系 |
@@ -20,38 +20,38 @@
 
 ## 能力要点
 
-- JSON Schema 2020-12 规格文件位于 schema/v2.0.json，附示例与 Ajv 校验流程
-- frames/elements/annotations/确定性 ID 结构，坐标归一化 0..1
-- 滚动截取按帧组织，v1 文档可作为单帧 v2 读取
-- MIT 许可，允许第三方自行实现生产者/消费者
+- screenshots、scroll captures、screen recordings 三种 capture 的统一 JSON Schema（2020-12）
+- 元素与标注带全局唯一稳定 ID，agent 可用 target_ref 精确引用
+- 坐标归一化 0..1，frames 划分保证长页面坐标一致
+- 录制模式含 interactions、transcript 与 source: "voice" caption
 
 ## 适用场景
 
-- 让终端 AI agent 以文本形式理解 UI 截图
-- 校验 SlimSnap 导出 JSON 的格式合规性
-- 构建浏览器扩展、CLI 等自有生产者实现
+- 给不支持图片输入的终端 agent 传达 UI 截图内容
+- 录制 bug 报告供 agent 按交互序列重放定位元素
+- 实现自己的截图转 SlimSnap JSON 的生产工具
 
 ## 场景标签
 
-`OCR` · 领域:感知与多模态
+ · 领域:AI agent 生态/数据格式规范
 
 ## 证据(README 行号)
 
-> L7: SlimSnap is a Mac app that turns any screenshot into a small JSON blob: OCR'd text, element bounding boxes, your ann
 > L9: This repository is the open, MIT-licensed **specification** of that JSON format. The desktop app that produces it is
+> L38: The formal JSON Schema (draft 2020-12) lives at `schema/v2.1.json`. Use it to validate any SlimSnap export. `schema
 
 ## 星数曲线
 
 ```mermaid
 xychart-beta
-    title "bickov/slimsnap-schema 星数(近 3 点)"
-    x-axis ["2026-11-29", "2026-12-27", "2026-12-28"]
+    title "bickov/slimsnap-schema 星数(近 4 点)"
+    x-axis ["2026-11-30", "2026-12-27", "2026-12-28", "2026-12-29"]
     y-axis "stars" 14 --> 18
-    line [15, 16, 17]
+    line [15, 16, 17, 17]
 ```
 
-2026-11-29 15 → 2026-12-28 17（+2）
+2026-11-30 15 → 2026-12-29 17（+2）
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-10-30 · 置信度 mid · 依据 README sha `ad50ab370602` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-29 · 置信度 mid · 依据 README sha `47fb9f220a2f` · [字段定义](../../DATASET.md)*

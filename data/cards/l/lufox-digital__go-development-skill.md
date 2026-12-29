@@ -2,9 +2,9 @@
 
 ⭐ 15 · Shell · NOASSERTION · 推送 2026-12-26 · [GitHub](https://github.com/lufox-digital/go-development-skill) · 组织维护
 
-**给 AI 编码代理加载企业级 Go 开发模式知识的技能包**
+**给 AI 编码 agent 提供企业级 Go 开发模式的开源技能包**
 
-遵循 Agent Skills 开放标准的技能包，将真实项目中提炼的 Go 开发流程知识打包供 AI 代理加载：涵盖包结构约定、go-cron 定时任务（重试/熔断/超时包装器、FakeClock 测试）、Docker 客户端集成、LDAP/Active Directory 对接、build tags 测试隔离与 Prometheus 可观测性。通过 Claude Code 插件市场、skills 目录、npx skills、Release 包或 Composer 等多种方式安装，兼容 Claude Code、Cursor、GitHub Copilot 等支持该规范的代理。仓库另含 bash 行为测试与组织治理/安全策略文档。
+遵循 Agent Skills 开放标准的知识型技能包，收录源自真实项目的 Go 开发模式：包结构约定、go-cron 调度与重试/熔断/超时封装、Docker 客户端集成、LDAP/Active Directory 客户端模式、基于 build tag 的测试隔离策略与 Prometheus 可观测性。面向使用支持该规范的 AI 编码 agent 的开发者，通过 marketplace、skills 目录 git clone、npx、release 下载或 Composer 安装，在构建 Go 服务等场景自动触发。附带离线行为测试脚本、治理与安全文档。
 
 ## 筛选速览
 
@@ -20,20 +20,20 @@
 
 ## 能力要点
 
-- 遵循 Anthropic 发起的 Agent Skills 开放规范，可跨代理平台使用
-- 收录 go-cron 定时任务的韧性模式与 FakeClock 确定性测试方法
-- 提供五种安装途径：marketplace、skills 目录、npx、Release、Composer
-- 仓库自带离线 bash 测试与 evals 定义，CI 校验技能结构
+- 覆盖架构、调度、弹性、Docker、LDAP、测试、可观测性七类模式
+- 兼容 Claude Code、Cursor、GitHub Copilot 等 skills 兼容 agent
+- 提供 marketplace/npx/git clone/release/Composer 多种安装途径
+- 自带离线测试脚本与 CI 校验工作流
 
 ## 适用场景
 
-- 在 Claude Code/Cursor 里写 Go 服务时自动加载韧性设计模式
-- 让 AI 代理协助实现带重试与熔断的定时任务调度器
-- 用 build tags 隔离方式搭建 Go 单元/集成/e2e 测试套件
+- 让 AI agent 按企业模式编写弹性 Go 服务与任务调度
+- 用 build tags 搭建单元/集成/e2e 隔离测试体系
+- 编写 Docker API 或 LDAP/AD 集成客户端时获得模式参考
 
 ## 场景标签
 
-`编码 Agent` · 领域:编码与开发
+`编码 Agent` `提示工程` · 领域:Agent 开发
 
 ## 证据(README 行号)
 
@@ -46,13 +46,13 @@
 ```mermaid
 xychart-beta
     title "lufox-digital/go-development-skill 星数(近 2 点)"
-    x-axis ["2026-12-05", "2026-12-28"]
+    x-axis ["2026-12-05", "2026-12-29"]
     y-axis "stars" 14 --> 16
     line [15, 15]
 ```
 
-2026-12-05 15 → 2026-12-28 15（+0）
+2026-12-05 15 → 2026-12-29 15（+0）
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-05 · 置信度 high · 依据 README sha `8a66a55e1dec` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-29 · 置信度 high · 依据 README sha `d771c8a1113e` · [字段定义](../../DATASET.md)*

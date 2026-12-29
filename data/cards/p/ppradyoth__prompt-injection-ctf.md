@@ -42,6 +42,18 @@
 > L38: |**LLM CTF**|16|What a model **says**: prompt injection, jailbreaks, system prompt leaks, RAG poisoning, zero-click
 > L101: **Practice mode makes no model calls.** LLM challenges use a deterministic evaluator with simulated responses. Age
 
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "ppradyoth/prompt-injection-ctf 星数(近 2 点)"
+    x-axis ["2026-12-28", "2026-12-29"]
+    y-axis "stars" 103 --> 105
+    line [104, 104]
+```
+
+2026-12-28 104 → 2026-12-29 104（+0）
+
 
 ---
 *卡片 v1 · prompt 1.4 · 生成 2026-12-27 · 置信度 high · 依据 README sha `04156f7082ff` · [字段定义](../../DATASET.md)*

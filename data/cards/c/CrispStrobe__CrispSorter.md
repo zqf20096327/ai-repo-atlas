@@ -2,9 +2,9 @@
 
 ⭐ 16 · Rust · AGPL-3.0 · 推送 2026-12-26 · [GitHub](https://github.com/CrispStrobe/CrispSorter) · 个人维护
 
-**本地 LLM 整理文档：提取标题作者年份并归档**
+**本地 LLM 文档整理器：读取 PDF/DOCX/电子书并按作者年份归档**
 
-桌面/CLI 文档整理工具：读入 PDF、DOCX、电子书等，用本地或可选云 LLM 提取标题、作者、年份，并按 `Sorted/Author/Year/Title` 层级移动文件，同时保留提取文本。支持数字与扫描版 PDF 的多级 OCR 流水线、音视频转录、跨模态搜索、批量去重与会话持久化。所有本地后端无需 API key，云服务商需自行配置密钥并存于系统钥匙串。核心目录引擎 crates/crispcat 以 MIT 许可独立发布，应用本体保留原许可。
+Rust 桌面应用与 CLI：将 PDF、DOCX、EPUB、PPTX、邮件等文件批量导入，由本地 LLM 抽取 Title/Author/Year 并移动到 Sorted/{Author}/{Year}/{Title} 层级，可保留提取文本。工作流为 Ingest→Analyse→Review→Sort，提供可编辑字段复核、四级 OCR 流水线、全文搜索工作区、音频视频转索引入库。支持 Ollama、mistral.rs、llama.cpp、MLX 等本地后端及多家自选云服务，API key 存于系统钥匙串。通过 cargo feature 开关启用部分 OCR/嵌入能力。
 
 ## 筛选速览
 
@@ -20,40 +20,40 @@
 
 ## 能力要点
 
-- 本地 LLM 提取 Title/Author/Year 并按目录层级归档
-- 四级 OCR 引擎（CrispEmbed GGUF / PaddleOCR / ocrs / Tesseract）与 Smart OCR 流水线
-- 音视频文件转录并索引为可搜索文档（22 种扩展名）
-- 本地后端无需 API key；云密钥存于 OS 钥匙串
+- 本地 LLM 抽取元数据并按 Author/Year/Title 层级移动文件，默认数据不出本机
+- 四级 OCR（CrispEmbed GGUF / PaddleOCR / ocrs / Tesseract）与可选 Smart OCR 流水线
+- 支持 PDF、DOCX、EPUB、PPTX、EML/MBOX、音视频等格式提取与索引
+- 本地后端覆盖 Ollama、mistral.rs、llama.cpp、MLX、WebLLM、ONNX Runtime
 
 ## 适用场景
 
-- 把一堆 PDF 和电子书自动整理进作者/年份目录
-- 扫描版 PDF 与图片的批量 OCR 与可搜索 PDF 导出
-- 对本地文档库做全文与跨模态（图/音频）搜索
-- 批量转录音视频文件并建立索引
+- 把堆积的 PDF 和电子书整理成作者/年份目录结构
+- 扫描件批量 OCR 并复核识别字段后导出
+- 对本地文档库做全文与跨模态检索
+- 离线环境批量转录音视频并纳入搜索索引
 
 ## 场景标签
 
-`OCR` `文档解析` · 领域:知识与检索
+`OCR` `文档解析` `语义搜索` · 领域:知识与检索
 
 ## 证据(README 行号)
 
 > L3: **AI-powered document organiser.** Drop in a folder of PDFs, DOCX files, or ebooks — CrispSorter extracts Title, Aut
 > L29: 2. **Analyse** — a local (or cloud) LLM reads each document and suggests Title, Author, Year
-> L111: - **Four-tier OCR** (in quality order):
+> L78: |**Ollama**|Easiest option — CrispSorter can start the server for you and pull models|
 
 ## 星数曲线
 
 ```mermaid
 xychart-beta
-    title "CrispStrobe/CrispSorter 星数(近 4 点)"
-    x-axis ["2026-11-29", "2026-12-03", "2026-12-12", "2026-12-28"]
+    title "CrispStrobe/CrispSorter 星数(近 5 点)"
+    x-axis ["2026-11-30", "2026-12-03", "2026-12-12", "2026-12-28", "2026-12-29"]
     y-axis "stars" 12 --> 17
-    line [13, 14, 15, 16]
+    line [13, 14, 15, 16, 16]
 ```
 
-2026-11-29 13 → 2026-12-28 16（+3）
+2026-11-30 13 → 2026-12-29 16（+3）
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-11-18 · 置信度 mid · 依据 README sha `deb0156d019c` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-29 · 置信度 mid · 依据 README sha `06dd3f99c441` · [字段定义](../../DATASET.md)*

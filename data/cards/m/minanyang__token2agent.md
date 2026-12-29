@@ -2,9 +2,9 @@
 
 ⭐ 16 · TypeScript · NOASSERTION · 推送 2026-12-24 · [GitHub](https://github.com/minanyang/token2agent) · [官网](https://token2agent.com) · 个人维护 · 中文 README
 
-**面向 AI/LLM 工程初学者的系统化学习路线图站点**
+**面向 AI/LLM 工程学习者的免费路线图教程**
 
-免费的中英（繁体）双语学习路线图，从 tokenization 讲到可评估、可上线安全的 agent 系统。内容含 20 章完整讲义、三条学习路线（应用路线无需 ML 背景、完整路线含模型原理、概念路线无编程）、每页 Simple/Deep 两种阅读模式、以规格形式给出的练习（不含答案）、贯穿章节的两个动手项目，以及 300+ 来源（含 24 门大学课程与 Anthropic/OpenAI/Google 工程指南）。通过网站 token2agent.com 阅读，无需安装。
+Token2Agent 是一个免费开放的 AI/LLM 工程学习路线图，提供英文与繁/简体中文版本。内容从文本如何变成 token 讲起，到可评估、可加固、可上线的 agent 系统为止，共 20 章，分应用路线（无需机器学习背景）、完整路线、无编程概念路线三条路径。每页提供 Simple/Deep 两种阅读模式，练习以带量化验收标准的规格形式给出，内容基于 300+ 来源（大学课程、厂商工程指南、论文）编成。
 
 ## 筛选速览
 
@@ -20,16 +20,16 @@
 
 ## 能力要点
 
-- 20 章、6 大部分（模型/应用/知识与工具/agents/生产/capstone）
-- 三条路线：应用/完整/概念，适配不同背景读者
-- 每页 Simple/Deep 双模式，练习以带数值验收标准的规格形式给出
-- 基于 300+ 来源整理，全部来源在清单中标注日期
+- 20 章路线图覆盖模型、应用、知识与工具、agent、生产实践
+- 三条学习路线：应用路线、含模型原理的完整路线、无编程概念路线
+- 每页 Simple/Deep 双阅读模式，练习带数值验收标准
+- 内容基于 300+ 来源，含 24 门大学课程与厂商工程指南
 
 ## 适用场景
 
-- 作为初学者按顺序学习 AI/LLM 工程的路径
-- 选择无需编程的路线理解 AI 系统概念
-- 通过两个渐进式动手项目（AI 应用与小模型训练）练习
+- 没有机器学习背景，想按顺序学会构建 AI 应用与 agent
+- 想系统理解从 token 到 agent 的完整知识体系
+- 想用自己的节奏跟练两个贯穿式实战项目（应用项目与小模型训练）
 
 ## 场景标签
 
@@ -37,7 +37,7 @@
 
 ## 证据(README 行号)
 
-> L11: Token2Agent is a free learning roadmap for AI/LLM engineering, in English and Traditional Chinese. It starts from h
+> L11: Token2Agent is a free learning roadmap for AI/LLM engineering, in English and Traditional Chinese, with a Simplifie
 > L25: - **20 chapters** with an introduction and six parts: models (optional), applications, knowledge and tools, agents,
 
 ## 星数曲线
@@ -45,13 +45,13 @@
 ```mermaid
 xychart-beta
     title "minanyang/token2agent 星数(近 2 点)"
-    x-axis ["2026-11-29", "2026-12-28"]
+    x-axis ["2026-11-30", "2026-12-29"]
     y-axis "stars" 15 --> 17
     line [16, 16]
 ```
 
-2026-11-29 16 → 2026-12-28 16（+0）
+2026-11-30 16 → 2026-12-29 16（+0）
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-11-18 · 置信度 high · 依据 README sha `f722014c0876` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-29 · 置信度 high · 依据 README sha `8b77037c08df` · [字段定义](../../DATASET.md)*

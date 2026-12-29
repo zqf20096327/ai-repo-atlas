@@ -41,6 +41,18 @@
 > L34: 真实执行顺序来自 `scripts/pipeline_runtime.py` 的 `PIPELINE_STEPS`（阶段 A 7 步 + 阶段 B 8 步，共 15 步）。除标注外，每步都是本地子进程或进程内函数，由 `scrip
 > L8: > - 免费 AI 技能包与开源小工具：open-seller-skill/README.md（零依赖命令行查报错、算 2 件装抛重利润，Claude / Cursor / Codex 即装即用）
 
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "jlcglobal/jlc-global-ozon-auto-listing 星数(近 2 点)"
+    x-axis ["2026-12-28", "2026-12-29"]
+    y-axis "stars" 138 --> 140
+    line [139, 139]
+```
+
+2026-12-28 139 → 2026-12-29 139（+0）
+
 
 ---
 *卡片 v1 · prompt 1.4 · 生成 2026-12-27 · 置信度 mid · 依据 README sha `682f56c9dc3b` · [字段定义](../../DATASET.md)*

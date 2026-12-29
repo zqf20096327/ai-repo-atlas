@@ -41,6 +41,18 @@
 > L25: - **Instant Selection Explanations**: Highlight text in any app and press a shortcut to stream a clear explanation 
 > L30:  - **Ollama / Local Offline AI**: Automatically detects local Ollama (`http://localhost:11434/api/tags`), lists you
 
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "NikhilDasari6/expobot 星数(近 2 点)"
+    x-axis ["2026-12-28", "2026-12-29"]
+    y-axis "stars" 2 --> 4
+    line [3, 3]
+```
+
+2026-12-28 3 → 2026-12-29 3（+0）
+
 
 ---
 *卡片 v1 · prompt 1.4 · 生成 2026-12-27 · 置信度 high · 依据 README sha `490c8c0909bf` · [字段定义](../../DATASET.md)*

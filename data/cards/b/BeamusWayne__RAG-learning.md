@@ -44,13 +44,13 @@
 
 ```mermaid
 xychart-beta
-    title "BeamusWayne/RAG-learning 星数(近 2 点)"
-    x-axis ["2026-11-29", "2026-12-28"]
+    title "BeamusWayne/RAG-learning 星数(近 3 点)"
+    x-axis ["2026-11-30", "2026-12-28", "2026-12-29"]
     y-axis "stars" 48 --> 51
-    line [50, 49]
+    line [50, 49, 49]
 ```
 
-2026-11-29 50 → 2026-12-28 49（-1）
+2026-11-30 50 → 2026-12-29 49（-1）
 
 
 ---

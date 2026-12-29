@@ -45,13 +45,13 @@
 
 ```mermaid
 xychart-beta
-    title "MHKhan50/ChronoFact-AgentBench 星数(近 2 点)"
-    x-axis ["2026-12-26", "2026-12-28"]
+    title "MHKhan50/ChronoFact-AgentBench 星数(近 3 点)"
+    x-axis ["2026-12-26", "2026-12-28", "2026-12-29"]
     y-axis "stars" 6 --> 10
-    line [7, 9]
+    line [7, 9, 9]
 ```
 
-2026-12-26 7 → 2026-12-28 9（+2）
+2026-12-26 7 → 2026-12-29 9（+2）
 
 
 ---

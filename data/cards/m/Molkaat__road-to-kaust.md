@@ -2,9 +2,9 @@
 
 ⭐ 18 · HTML · NOASSERTION · 推送 2026-12-27 · [GitHub](https://github.com/Molkaat/road-to-kaust) · [官网](https://molkaat.github.io/road-to-kaust/) · 个人维护
 
-**KAUST 全路径申请指南：申请链接与核实截止日期**
+**面向 KAUST 申请者的官方来源入学路线指南**
 
-面向 ML、CS 与工程背景申请者（尤其 MENA 与非洲地区）的 KAUST 申请信息聚合站：覆盖 VSRP 实习、MS/MS-PhD/PhD、访问学生、暑期学校四类路径，给出经核实的截止日期、资助细节与官方申请链接。维护规则声明只引用官方来源、逐条标注信息等级（Official/Firsthand/Unconfirmed）、每个文件带核对日期。README 免责声明与 KAUST 无官方关联，内容 CC BY 4.0、代码 MIT 双许可。
+汇总沙特阿卜杜拉国王科技大学（KAUST）全部入学路径的申请指南仓库：以表格整理 VSRP 实习、MS/MS-PhD/PhD、访问学生、暑期学校与训练营四类入口，标注截止日期、资助与状态，并附带 SOP、CV、推荐信等申请材料写作指引。维护规则要求每条条目链接 kaust.edu.sa 官方页面、标注核查日期与信息可信级别，并区分官方信息与个人经验帖。声明与 KAUST 官方无隶属关系，内容 CC BY 4.0 许可、代码 MIT 许可。
 
 ## 筛选速览
 
@@ -20,38 +20,39 @@
 
 ## 能力要点
 
-- 覆盖 VSRP 实习、学位项目、访问学生、学校与训练营四类申请路径
-- 只引用 kaust.edu.sa 官方来源，每条信息标注三级来源等级
-- 信息按日期核实维护，官方页面矛盾处同时展示并提示
-- 附申请文书、CV、推荐信、联系教授的专题指南
+- 整理 VSRP 实习、MS/MS-PhD/PhD、访问学生、学校训练营四类入学路径
+- 附 SOP、CV、推荐信、套磁邮件等申请材料写作指引
+- 每条信息标注来源级别（Official/Firsthand/Unconfirmed）与核查日期
+- 仅链接 kaust.edu.sa 等官方来源，标注已知不一致信息
 
 ## 适用场景
 
-- 查询 KAUST 各项目当前开放的申请与截止日期
-- 本科高年级学生规划资助实习（VSRP）申请
-- 了解 KAUST Fellowship 资助与申请常见误区
+- 查找 KAUST 各学位项目与实习的申请窗口和截止日期
+- 按自身身份（本科/硕士/在职研究者）选择合适申请路径
+- 准备 SOP、CV、推荐信等申请材料时参考结构建议
 
 ## 场景标签
 
-`精选清单` · 领域:学习与行业
+`教程课程` `精选清单` `科研工具` · 领域:学习与行业
 
 ## 证据(README 行号)
 
 > L3:  Every route into KAUST, with official apply links and verified deadlines.
-> L91: |programs/vsrp.md|The funded internship: eligibility, benefits, how to apply|
+> L105: 1. **Official sources only.** Every entry links to a `kaust.edu.sa` page or a named official program site. No aggr
+> L144: This repository is **not affiliated with, endorsed by, or produced by KAUST**. It is maintained by Molka Trabelsi,
 
 ## 星数曲线
 
 ```mermaid
 xychart-beta
     title "Molkaat/road-to-kaust 星数(近 5 点)"
-    x-axis ["2026-12-05", "2026-12-06", "2026-12-09", "2026-12-21", "2026-12-28"]
+    x-axis ["2026-12-05", "2026-12-06", "2026-12-09", "2026-12-21", "2026-12-29"]
     y-axis "stars" 11 --> 19
     line [12, 16, 17, 18, 18]
 ```
 
-2026-12-05 12 → 2026-12-28 18（+6）
+2026-12-05 12 → 2026-12-29 18（+6）
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-27 · 置信度 high · 依据 README sha `085d445cb0ec` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-29 · 置信度 high · 依据 README sha `0b61567944eb` · [字段定义](../../DATASET.md)*

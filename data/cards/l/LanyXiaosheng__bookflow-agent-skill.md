@@ -41,6 +41,18 @@
 > L5: 这是一套 **Agent Skill**：让 AI 代理按真实 Bookflow 平台 API 跑完整短篇生产管线——选题 → 立项 → 写章 → 汇总升华 → 配套配图 → QA → 打包。AI 加速草稿；**选题拍板、敏感操作、
 > L41: 同一份 `SKILL.md` 供下列代理使用：加载 skill 后，用 **HTTP + SSE** 调 Bookflow，方式相同。
 
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "LanyXiaosheng/bookflow-agent-skill 星数(近 2 点)"
+    x-axis ["2026-12-28", "2026-12-29"]
+    y-axis "stars" 13 --> 15
+    line [14, 14]
+```
+
+2026-12-28 14 → 2026-12-29 14（+0）
+
 
 ---
 *卡片 v1 · prompt 1.4 · 生成 2026-12-27 · 置信度 high · 依据 README sha `8280a64d3407` · [字段定义](../../DATASET.md)*

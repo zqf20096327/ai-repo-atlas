@@ -40,6 +40,18 @@
 > L5: **一句话：深庭是一套本地运行的 TRPG 叙事引擎；COC 是当前参考世界背景。**
 > L93: 一句话：**AI 可以建议发生了什么；角色状态、骰子、HP/SAN、物品、地点和时间由程序持有，
 
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "jinsida/shenting-trpg 星数(近 2 点)"
+    x-axis ["2026-12-28", "2026-12-29"]
+    y-axis "stars" 2 --> 4
+    line [3, 3]
+```
+
+2026-12-28 3 → 2026-12-29 3（+0）
+
 
 ---
 *卡片 v1 · prompt 1.4 · 生成 2026-12-27 · 置信度 mid · 依据 README sha `8ce9aad82a21` · [字段定义](../../DATASET.md)*

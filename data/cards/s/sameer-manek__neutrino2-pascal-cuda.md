@@ -46,12 +46,12 @@ llama.cpp v1.1.1 加六个补丁与自写 CUDA 内核的组合，在 llama.cpp �
 ```mermaid
 xychart-beta
     title "sameer-manek/neutrino2-pascal-cuda 星数(近 3 点)"
-    x-axis ["2026-12-26", "2026-12-27", "2026-12-28"]
+    x-axis ["2026-12-26", "2026-12-27", "2026-12-29"]
     y-axis "stars" 2 --> 7
     line [3, 6, 6]
 ```
 
-2026-12-26 3 → 2026-12-28 6（+3）
+2026-12-26 3 → 2026-12-29 6（+3）
 
 
 ---

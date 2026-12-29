@@ -46,12 +46,12 @@ TypeScript 编写的本地优先 agent 记忆控制层：以 append-only SQLite 
 ```mermaid
 xychart-beta
     title "orbitnorth/lumind 星数(近 2 点)"
-    x-axis ["2026-12-25", "2026-12-28"]
+    x-axis ["2026-12-25", "2026-12-29"]
     y-axis "stars" 10 --> 12
     line [11, 11]
 ```
 
-2026-12-25 11 → 2026-12-28 11（+0）
+2026-12-25 11 → 2026-12-29 11（+0）
 
 
 ---

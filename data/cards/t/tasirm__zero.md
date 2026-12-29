@@ -42,6 +42,18 @@
 > L14: > *Standalone native Python engine with a warm compiled C# UIAutomationClient daemon — supports Gemini 3.1 Flash-Li
 > L64: - **$0 free-tier multi-key pools** — Gemini, Groq, NVIDIA Nemotron with encrypted keys and automatic 429 failover; 
 
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "tasirm/zero 星数(近 2 点)"
+    x-axis ["2026-12-28", "2026-12-29"]
+    y-axis "stars" 5 --> 7
+    line [6, 6]
+```
+
+2026-12-28 6 → 2026-12-29 6（+0）
+
 
 ---
 *卡片 v1 · prompt 1.4 · 生成 2026-12-27 · 置信度 high · 依据 README sha `1b18bfd9f5ec` · [字段定义](../../DATASET.md)*

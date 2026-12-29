@@ -2,15 +2,15 @@
 
 ⭐ 16 · TypeScript · GPL-3.0 · 推送 2026-12-26 · [GitHub](https://github.com/DumiFlex/ComfyUI-Wildcard-Pipeline) · [官网](https://wp.dumiflex.dev) · 组织维护
 
-**ComfyUI 模块化提示词生成扩展：按上下文逐步构建随机提示词**
+**ComfyUI 智能通配符与提示词库扩展，批量生图可控组合**
 
-面向 ComfyUI 用户的自定义节点扩展，用于程序化生成相互协调的随机提示词：模块在 WP Context 内解析并输出 $变量，由 WP Prompt Assembler 填入模板后交给 CLIP Text Encode。模块类型含加权 Wildcard、固定值、组合、If/else 推导、约束与 Bundle，可嵌套引用；支持循环与 Seed List 做逐次变体。附带 Vue 构建的本地管理界面（模块库、Test Runner、社区模块导入导出），支持从 A1111/Forge/Dynamic Prompts 等导入 wildcard 包。全部本地运行，通过 ComfyUI Manager 或手动复制 zip 安装，源码安装需 Node.js 与 pnpm 构建前端。
+作为 ComfyUI 自定义节点集运行，核心是模块化提示词管理：加权通配符、规则约束互斥组合、依赖前序选择的派生值，经 WP Context 收集、WP Prompt Assembler 填充模板后送入常规文本编码器。附带可视化提示词库（模块/捆绑/模板）、多种子 Test Runner、库健康检查、Dynamic Prompts 等格式的通配符包导入，以及 WP Image Filter 选图续采样、WP Label Grid 标注网格、滑杆/开关画布控件。需 ComfyUI ≥0.11、Python ≥3.10；核心功能无需账号或语言模型。
 
 ## 筛选速览
 
 | 维度 | 判定 | 备注 |
 |---|---|---|
-| AI 角色 | `ai-ecosystem` | LLM/agent 周边工具 |
+| AI 角色 | `ai-native` | 本体是模型或模型工具 |
 | 许可风险 | `viral` | GPL-3.0 |
 | 部署形态 | `library` | 以包/库形式分发 |
 | 模型依赖 | — | README 未给出锁定关系 |
@@ -20,38 +20,41 @@
 
 ## 能力要点
 
-- 模块化提示词流水线：Wildcard/Fixed/Combine/Derivation/Constraint/Bundle 六类模块经 WP Context 链式解析
-- WP Context Loop + WP SeedList 支持单次 Generate 多次迭代变体与全组合扫描
-- 内置 Vue 管理器：模块库、多种子 Test Runner、社区模块浏览安装、JSON 导入导出
-- 可从 A1111/Forge/Dynamic Prompts/PPP/Impact Pack 的 txt/yaml/json 包导入 wildcard
+- 规则约束的通配符组合：控制哪些选项可同时出现
+- WP Image Filter 暂停批次人工选图，将选中图像及匹配 latents/conditioning 传入下一段采样
+- 可视化模块/捆绑库，支持导入 Dynamic Prompts、PPP、Impact Pack、Umi AI 通配符包
+- 五个内置模板工作流，含批次 XY 对比与选图精修
 
 ## 适用场景
 
-- 批量生成变体图片时保持提示词各要素逻辑一致
-- 按加载的模型（Pony/Illustrious 等）自动选择 LoRA 与标签
-- 多机器间迁移模块库，或复用 A1111/Forge 的 wildcard 包
+- 固定主体或风格，批量扫场景/光照/机位生成受控变体
+- 批量出图后人工挑选，只对选中的图做放大精修
+- 把已有 TXT/YAML/JSON 通配符包迁移进可视化库管理
+- 生成故事板、写真集等成组序列图像
 
 ## 场景标签
 
-`提示工程` · 领域:Agent 开发
+`提示工程` `图像生成` · 领域:Agent 开发
 
 ## 证据(README 行号)
 
-> L12:  Modules resolve inside WP Context, which emits named $variables that fill the WP Prompt Assembler template, which 
-> L22: - **ComfyUI Manager (recommended):** search for **Wildcard Pipeline** by
+> L5:  Intelligent wildcards, a visual prompt library, and workflow automation — all inside ComfyUI.
+> L19: Wildcard Pipeline gives you variety without giving up control. Build prompts that
+> L172: **Modules choose values → WP Context collects them → WP Prompt Assembler fills the template.**
+> L187: Wildcard Pipeline also includes a set of customizable tools for building better ComfyUI workflows. You can connect
 
 ## 星数曲线
 
 ```mermaid
 xychart-beta
     title "DumiFlex/ComfyUI-Wildcard-Pipeline 星数(近 3 点)"
-    x-axis ["2026-11-29", "2026-12-21", "2026-12-28"]
+    x-axis ["2026-11-30", "2026-12-21", "2026-12-29"]
     y-axis "stars" 14 --> 17
     line [15, 16, 16]
 ```
 
-2026-11-29 15 → 2026-12-28 16（+1）
+2026-11-30 15 → 2026-12-29 16（+1）
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-10-31 · 置信度 mid · 依据 README sha `00c8c0b4d3b7` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-29 · 置信度 mid · 依据 README sha `730eeb808217` · [字段定义](../../DATASET.md)*

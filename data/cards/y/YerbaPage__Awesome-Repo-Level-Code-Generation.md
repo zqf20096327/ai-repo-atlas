@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "YerbaPage/Awesome-Repo-Level-Code-Generation 星数(近 2 点)"
-    x-axis ["2026-11-29", "2026-12-28"]
+    x-axis ["2026-11-30", "2026-12-29"]
     y-axis "stars" 340 --> 342
     line [341, 341]
 ```
 
-2026-11-29 341 → 2026-12-28 341（+0）
+2026-11-30 341 → 2026-12-29 341（+0）
 
 
 ---

@@ -41,6 +41,18 @@
 > L23: Already signed in to a supported CLI? Choose it under **Settings → Providers** and use the model access you already
 > L43: BUA Dive saves time by deciding which work Windows can do locally and which decisions need a model. Before the firs
 
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "AliSharjeell/BUADive 星数(近 2 点)"
+    x-axis ["2026-12-28", "2026-12-29"]
+    y-axis "stars" 249 --> 251
+    line [250, 250]
+```
+
+2026-12-28 250 → 2026-12-29 250（+0）
+
 
 ---
 *卡片 v1 · prompt 1.4 · 生成 2026-12-28 · 置信度 high · 依据 README sha `86dc23e09e8b` · [字段定义](../../DATASET.md)*

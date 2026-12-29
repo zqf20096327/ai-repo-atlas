@@ -41,6 +41,18 @@ MC2SleepNet 是从单导联 EEG 自动进行睡眠分期（W/N1/N2/N3/REM）的�
 > L129: mc2sleepnet night.edf
 > L132: That is all: the pretrained model is inside the package (23 MB), and neither PyTorch nor a GPU is needed. The comm
 
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "younghoonNa/MC2SleepNet 星数(近 2 点)"
+    x-axis ["2026-12-28", "2026-12-29"]
+    y-axis "stars" 10 --> 12
+    line [11, 11]
+```
+
+2026-12-28 11 → 2026-12-29 11（+0）
+
 
 ---
 *卡片 v1 · prompt 1.4 · 生成 2026-12-27 · 置信度 high · 依据 README sha `7f794afbfddd` · [字段定义](../../DATASET.md)*

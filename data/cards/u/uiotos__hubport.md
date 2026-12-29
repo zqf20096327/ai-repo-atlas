@@ -42,6 +42,18 @@ HubPort 定位为设备与系统集成基础平台：用户提供接口文档（
 > L26: |**AI driver generation**|Upload interface docs (PDF / Word / URL / SDK) or describe the device in one sentence; Hu
 > L27: |**Studio / Runtime separation**|AI is used at creation time. The runtime has zero AI dependency, executes determin
 
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "uiotos/hubport 星数(近 2 点)"
+    x-axis ["2026-12-28", "2026-12-29"]
+    y-axis "stars" 2 --> 4
+    line [3, 3]
+```
+
+2026-12-28 3 → 2026-12-29 3（+0）
+
 
 ---
 *卡片 v1 · prompt 1.4 · 生成 2026-12-27 · 置信度 high · 依据 README sha `23d01fedd793` · [字段定义](../../DATASET.md)*

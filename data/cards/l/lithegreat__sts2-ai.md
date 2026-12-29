@@ -41,6 +41,18 @@
 > L15: - **Zero Setup for Players**: Runs locally inside the game—no Python, GPU, or external tools needed. Includes a dra
 > L33: Requires Windows 11 or WSL2, `.NET 9 SDK` (`global.json`), Python 3.12 (`.venv`), and an NVIDIA GPU for training.
 
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "lithegreat/sts2-ai 星数(近 2 点)"
+    x-axis ["2026-12-28", "2026-12-29"]
+    y-axis "stars" 2 --> 4
+    line [3, 3]
+```
+
+2026-12-28 3 → 2026-12-29 3（+0）
+
 
 ---
 *卡片 v1 · prompt 1.4 · 生成 2026-12-27 · 置信度 high · 依据 README sha `de0c2d2b53fb` · [字段定义](../../DATASET.md)*

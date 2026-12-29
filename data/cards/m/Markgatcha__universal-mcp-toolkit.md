@@ -1,10 +1,10 @@
 # Markgatcha/universal-mcp-toolkit
 
-⭐ 16 · TypeScript · MIT · 推送 2026-12-25 · [GitHub](https://github.com/Markgatcha/universal-mcp-toolkit) · [官网](https://context-core.dev/umt/) · 个人维护 · 中文 README
+⭐ 16 · TypeScript · MIT · 推送 2026-12-25 · [GitHub](https://github.com/Markgatcha/universal-mcp-toolkit) · [官网](https://context-core.dev/umt/) · 个人维护
 
-**为 AI agent 提供 31 个生产级 MCP 服务器的 monorepo 与统一 CLI**
+**给开发者的 MCP 服务器单体仓库：统一注册、配置与运行多个 MCP server**
 
-以 Turborepo 组织的 MCP 服务器集合与配套工具链：内置 GitHub、Slack、Notion、PostgreSQL、Stripe 等 31 个服务器，共享 strict-mode TypeScript 核心运行时（Zod 校验、pino 日志、stdio 与 HTTP+SSE 传输）。统一 CLI `umt` 支持安装、配置生成、运行、工具发现、工作流执行与诊断（doctor），并提供 TTL+LRU 缓存、懒加载工具注册、熔断器与 Token 预算管理等机制。面向需要为 Claude Desktop、Cursor 等 MCP 客户端配置服务器的开发者；每个服务器按环境变量配置所需凭证。
+以 Turborepo 组织的 MCP（Model Context Protocol）服务器集合，内含 GitHub、Notion、Slack、PostgreSQL、Redis 等 27+ 个服务器实现，配套统一 CLI（umt）提供 list/install/config/run/workflow/compose/doctor 等命令，支持 stdio 与 HTTP+SSE 传输，并能为 Claude Desktop、Cursor 等宿主生成配置片段。另提供工具定义锁定与审计（pin/audit/diff）用于检测工具描述漂移。需 Node/pnpm 环境，多数服务器需配置对应平台的环境变量令牌。
 
 ## 筛选速览
 
@@ -20,38 +20,40 @@
 
 ## 能力要点
 
-- 31 个生产级 MCP 服务器（GitHub/Slack/Notion/PostgreSQL/Stripe 等）
-- `umt` CLI 提供 list/config/install/run/tools/workflow/discover/doctor 命令
-- TTL+LRU 结果缓存、懒加载工具注册、熔断器与 Token 预算管理
-- MCP Registry 兼容的远程服务发现与 `.well-known/mcp-server.json` 服务卡片
+- 27+ 个内置 MCP 服务器，共享 strict-mode TypeScript 核心
+- umt CLI 统一安装、配置、运行与诊断
+- 工具定义锁定与投毒静态检查，可作为 CI 门禁
+- 支持 stdio 与 HTTP+SSE 传输及 .well-known/mcp-server.json 发现
 
 ## 适用场景
 
-- 为 Claude Desktop / Cursor 等 MCP 客户端一站式配置多台服务器
-- 跨多个 MCP 服务器发现并调用工具、编排版本化 JSON 工作流
-- 作为 MCP monorepo 的参考实现学习架构并扩展自定义服务器
+- 在一个仓库里集中管理与运行多个 MCP 服务器
+- 为 Claude Desktop 或 Cursor 生成 mcpServers 配置片段
+- 用 umt workflow 以 JSON 工作流编排多工具调用
+- 在 CI 中审计 MCP 工具定义是否被篡改
 
 ## 场景标签
 
- · 领域:AI 开发者工具/MCP 生态
+ · 领域:AI 开发者工具/MCP 基础设施
 
 ## 证据(README 行号)
 
-> L63: `universal-mcp-toolkit` fixes that with one opinionated, high-quality Turborepo:
-> L98: |Unified CLI|`universal-mcp-toolkit` with `list`, `config`, `install`, `run`, `tools list`, `workflow`, `compose`, 
+> L12: The canonical open-source monorepo for production-ready Model Context Protocol servers.
+> L24: |**universal-mcp-toolkit**|MCP protocol, server registry, and tool routing|
+> L120: |Unified CLI|`universal-mcp-toolkit` with `list`, `config`, `install`, `run`, `tools list`, `workflow`, `compose`,
 
 ## 星数曲线
 
 ```mermaid
 xychart-beta
     title "Markgatcha/universal-mcp-toolkit 星数(近 2 点)"
-    x-axis ["2026-11-29", "2026-12-28"]
+    x-axis ["2026-11-30", "2026-12-29"]
     y-axis "stars" 15 --> 17
     line [16, 16]
 ```
 
-2026-11-29 16 → 2026-12-28 16（+0）
+2026-11-30 16 → 2026-12-29 16（+0）
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-10-30 · 置信度 mid · 依据 README sha `a638e4d9a135` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-29 · 置信度 mid · 依据 README sha `88caadefff99` · [字段定义](../../DATASET.md)*

@@ -40,6 +40,18 @@
 > L5: An evidence-based **Generative Engine Optimization (GEO)** website audit skill built specifically for **Google Gemin
 > L22: 4. **Pure Markdown for Gemini Chat Compatibility:** Built strictly with Markdown instructions and reference rubrics
 
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "cherywsu/geo-site-audit 星数(近 2 点)"
+    x-axis ["2026-12-28", "2026-12-29"]
+    y-axis "stars" 9 --> 11
+    line [10, 10]
+```
+
+2026-12-28 10 → 2026-12-29 10（+0）
+
 
 ---
 *卡片 v1 · prompt 1.4 · 生成 2026-12-27 · 置信度 high · 依据 README sha `6d2c0844fba0` · [字段定义](../../DATASET.md)*

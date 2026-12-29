@@ -44,13 +44,13 @@ Manus 是一个自主 AI 代理，定位为个人助手：用户以自然语言�
 
 ```mermaid
 xychart-beta
-    title "topconstableinlet67/ai--manus2.0 星数(近 3 点)"
-    x-axis ["2026-11-29", "2026-11-30", "2026-12-28"]
-    y-axis "stars" 202 --> 378
-    line [364, 216, 216]
+    title "topconstableinlet67/ai--manus2.0 星数(近 2 点)"
+    x-axis ["2026-11-30", "2026-12-29"]
+    y-axis "stars" 215 --> 217
+    line [216, 216]
 ```
 
-2026-11-29 364 → 2026-12-28 216（-148）
+2026-11-30 216 → 2026-12-29 216（+0）
 
 
 ---

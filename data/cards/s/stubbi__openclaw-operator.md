@@ -46,12 +46,12 @@ Kubernetes operator，通过单个 OpenClawInstance 自定义资源将 OpenClaw 
 ```mermaid
 xychart-beta
     title "stubbi/openclaw-operator 星数(近 4 点)"
-    x-axis ["2026-11-29", "2026-12-10", "2026-12-20", "2026-12-28"]
+    x-axis ["2026-11-30", "2026-12-10", "2026-12-20", "2026-12-29"]
     y-axis "stars" 398 --> 403
     line [399, 400, 402, 402]
 ```
 
-2026-11-29 399 → 2026-12-28 402（+3）
+2026-11-30 399 → 2026-12-29 402（+3）
 
 
 ---

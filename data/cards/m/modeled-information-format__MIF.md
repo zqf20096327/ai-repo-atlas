@@ -1,16 +1,16 @@
 # modeled-information-format/MIF
 
-⭐ 15 · Python · MIT · 推送 2026-12-25 · [GitHub](https://github.com/modeled-information-format/MIF) · [官网](https://mif-spec.dev/) · 个人维护
+⭐ 15 · Python · MIT · 推送 2026-12-25 · [GitHub](https://github.com/modeled-information-format/MIF) · [官网](https://mif-spec.dev/) · 组织维护
 
-**AI 知识可移植交换的开放内容格式规范（Markdown+JSON-LD）**
+**面向 AI 知识互换的便携开放格式规范（JSON-LD+Markdown）**
 
-MIF（Modeled Information Format）是一个 MIT 许可的开放规范，为 OKF 目录信封补充具体内容模型：Markdown 为规范表示，JSON-LD 为派生投影，由脚本再生。定义 semantic/episodic/procedural 三类知识类型、类型化关系、双时间有效性、来源与信任层级（可选 W3C PROV 对齐层）、27 个顶层属性分三级一致性。AI Memory 是其首个领域 profile，含 Mem0/Zep/Letta 等迁移指南；提供转换、校验与迁移脚本，面向构建可移植 AI 记忆/知识库的开发者。
+MIF 是一个内容模型规范，为 OKF 开放知识格式定义具体的类型系统：semantic/episodic/procedural 三种基础知识类型、带类型的关系边、来源与信任层级、双时间轴有效性窗口。Markdown 为规范表示，JSON-LD 为派生投影，由 scripts/mif_convert.py 转换生成；规范站发布 llms.txt 系列。仓库含 schema/mif.schema.json 校验、okf_validate.py 一致性检查与 0.1→1.0 迁移脚本，MIT 许可。AI Memory 是其首个领域 profile。
 
 ## 筛选速览
 
 | 维度 | 判定 | 备注 |
 |---|---|---|
-| AI 角色 | `ai-ecosystem` | LLM/agent 周边工具 |
+| AI 角色 | `ai-knowledge` | 知识聚合/清单类 |
 | 许可风险 | `permissive` | MIT |
 | 部署形态 | `None` |  |
 | 模型依赖 | — | README 未给出锁定关系 |
@@ -20,16 +20,16 @@ MIF（Modeled Information Format）是一个 MIT 许可的开放规范，为 OKF
 
 ## 能力要点
 
-- Markdown 规范表示 + 可再生 JSON-LD 投影的双格式
-- semantic/episodic/procedural 三类知识分类与类型化关系
-- 双时间跟踪、validity 窗口与 TTL/新鲜度语义
-- OKF 兼容是超集关系：每个 MIF bundle 均通过 OKF 校验
+- Markdown 规范表示 + JSON-LD 派生投影，经 mif_convert.py 再生成
+- semantic/episodic/procedural 三类基础知识类型与带类型关系边
+- 双时间轴有效性窗口与 W3C PROV 对齐的来源/信任层
+- 每个 MIF bundle 同时是合规 OKF bundle，附 JSON Schema 校验
 
 ## 适用场景
 
-- 为 AI 记忆系统定义可移植的内容模型与来源信任语义
-- 在 Markdown 与 JSON-LD 之间做无损往返转换与校验
-- 从 Mem0/Zep/Letta 等记忆系统迁移到统一格式
+- 为 AI agent 记忆定义可移植、带溯源的知识存储格式
+- 在系统间无损往返交换 Markdown 概念文档与语义投影
+- 给记忆条目补充来源、信任层级与新鲜度语义
 
 ## 场景标签
 
@@ -37,22 +37,22 @@ MIF（Modeled Information Format）是一个 MIT 许可的开放规范，为 OKF
 
 ## 证据(README 行号)
 
-> L18: model* open. MIF supplies the concrete type system, typed relationships,
-> L27: bundle**. Markdown is the canonical representation; JSON-LD is a derived,
-> L205: Memory-specific material — forgetting-curve decay tuning, episodic *session*
+> L14: **MIF is the opinionated, OKF-compliant content model that fills OKF's
+> L19: provenance/trust, and validity/freshness semantics. **AI memory is the first
+> L26: A MIF bundle is a directory tree of `.md` concept files — **a valid OKF
 
 ## 星数曲线
 
 ```mermaid
 xychart-beta
     title "modeled-information-format/MIF 星数(近 4 点)"
-    x-axis ["2026-11-29", "2026-12-02", "2026-12-12", "2026-12-28"]
+    x-axis ["2026-11-30", "2026-12-02", "2026-12-12", "2026-12-29"]
     y-axis "stars" 12 --> 16
     line [13, 14, 15, 15]
 ```
 
-2026-11-29 13 → 2026-12-28 15（+2）
+2026-11-30 13 → 2026-12-29 15（+2）
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-10-31 · 置信度 high · 依据 README sha `46ca7d865885` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-29 · 置信度 high · 依据 README sha `2ac6e8384db0` · [字段定义](../../DATASET.md)*

@@ -41,6 +41,18 @@ MinniCode 是一个运行在终端的 MIT 开源编码 agent（beta 阶段）：
 > L47: MinniCode is our own low-cost, open-model coding agent, open source under the MIT License. It
 > L51: - **You pick the model.** NVIDIA, OpenRouter, Claude on your own Anthropic key, or a model on your
 
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "MinniAI-com/minnicode-cli 星数(近 2 点)"
+    x-axis ["2026-12-28", "2026-12-29"]
+    y-axis "stars" 4 --> 6
+    line [5, 5]
+```
+
+2026-12-28 5 → 2026-12-29 5（+0）
+
 
 ---
 *卡片 v1 · prompt 1.4 · 生成 2026-12-27 · 置信度 high · 依据 README sha `e081acff0abd` · [字段定义](../../DATASET.md)*

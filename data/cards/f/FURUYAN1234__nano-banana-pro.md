@@ -2,9 +2,9 @@
 
 ⭐ 26 · JavaScript · MIT · 推送 2026-12-27 · [GitHub](https://github.com/FURUYAN1234/nano-banana-pro) · [官网](https://furuyan1234.github.io/nano-banana-pro/) · 个人维护
 
-**用 Gemini/OpenAI API 自律生成 4 格漫画的制作系统**
+**用 Gemini/OpenAI API 自动生成 4 格漫画的制作系统**
 
-AI 漫画制作与演出支援系统：从人物设定资料与题材出发，经台本、演技、镜头与图像指令四个 STEP 流程生成 4–8 格彩色或黑白漫画页，人物/道具/背景可跨页延续，输出 PNG+JSON。提供 GitHub Pages 公开单页制作 demo 与 Windows 本地应用（内置 MCP 服务器与制作技能 ZIP，启动器自动获取 Node.js 运行时）；多页制作需本地应用加 MCP 连接。API 生成需联网与 API key，费用另计。
+将角色参考资料与题材转化为台本、演技、镜头与图像指令的漫画制作辅助系统，按 STEP1–STEP4 流程推进：素材识别、台本、分镜提示词组装、图像生成与原稿导出。支持彩色/黑白 4–8 格自由排版、人物跨格绘制、原稿用纸输出与 Muse 用复制；提供公开 demo（单页）与 Windows 本地应用（含 MCP 服务器，支持多页制作）。API 生成需网络、API key，费用另计。
 
 ## 筛选速览
 
@@ -20,39 +20,39 @@ AI 漫画制作与演出支援系统：从人物设定资料与题材出发，�
 
 ## 能力要点
 
-- 从人物参照与题材自动生成台本、演技、镜头与图像指令，各阶段可人工审阅编辑
-- OpenAI 与 Gemini 支持 4–8 格自由排版彩色/黑白页面，含全连续自动模式
-- 本地应用内置 MCP 服务器与制作技能，支持多页作品的人物一致性延续
-- 人物枠越え构图、原稿用纸打印导出与 Muse 用文本转换
+- 从角色参考与题材生成台本、镜头指示与最终图像的 STEP1–4 流程
+- Windows 本地应用内置 MCP 服务器，支持多页连贯制作并保存 PNG+JSON
+- 支持人物跨格构图指定与原稿用纸/打印格式输出
+- 单页制作也可通过公开 demo 在浏览器中使用
 
 ## 适用场景
 
-- 从人物设定画自动生成完整 4 格漫画作品
-- 配合 MCP 客户端制作多页连载漫画
-- 为漫画制作准备带镜头与台词的分镜指令
+- 让 AI 全自动或分步生成带角色一致性的 4 格漫画
+- 制作多页漫画并保留人物、道具、背景设定
+- 将生成的页面导出为原稿用纸或供 Muse 等排版工具使用
 
 ## 场景标签
 
-`图像生成` `AI 写作` · 领域:内容生成
+`图像生成` · 领域:内容生成
 
 ## 证据(README 行号)
 
-> L9: MCP-compatible production AI can use this same manga engine to create multipage works in color or monochrome, carry 
 > L13: An AI-assisted manga production and direction system that turns character references and a topic into a scenario, a
-> L31: **Windows setup / Windowsでの導入** Extract the whole ZIP and double-click `start_app.bat` in the extracted app folder 
+> L15: OpenAI and Gemini support free page composition with four to eight panels in color or monochrome. Full-auto can con
+> L33: **Windows setup / Windowsでの導入** Extract the whole ZIP and double-click `start_app.bat` in the extracted app folder 
 
 ## 星数曲线
 
 ```mermaid
 xychart-beta
     title "FURUYAN1234/nano-banana-pro 星数(近 4 点)"
-    x-axis ["2026-11-29", "2026-12-02", "2026-12-03", "2026-12-28"]
+    x-axis ["2026-11-30", "2026-12-02", "2026-12-03", "2026-12-29"]
     y-axis "stars" 22 --> 27
     line [23, 24, 26, 26]
 ```
 
-2026-11-29 23 → 2026-12-28 26（+3）
+2026-11-30 23 → 2026-12-29 26（+3）
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-27 · 置信度 high · 依据 README sha `15af75ae164e` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-29 · 置信度 high · 依据 README sha `879add65b40f` · [字段定义](../../DATASET.md)*

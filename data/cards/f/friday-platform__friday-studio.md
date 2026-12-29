@@ -45,13 +45,13 @@
 
 ```mermaid
 xychart-beta
-    title "friday-platform/friday-studio 星数(近 4 点)"
-    x-axis ["2026-11-29", "2026-11-30", "2026-12-22", "2026-12-28"]
-    y-axis "stars" 100 --> 104
-    line [101, 102, 103, 103]
+    title "friday-platform/friday-studio 星数(近 3 点)"
+    x-axis ["2026-11-30", "2026-12-22", "2026-12-29"]
+    y-axis "stars" 101 --> 104
+    line [102, 103, 103]
 ```
 
-2026-11-29 101 → 2026-12-28 103（+2）
+2026-11-30 102 → 2026-12-29 103（+1）
 
 
 ---

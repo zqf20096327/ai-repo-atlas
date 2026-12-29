@@ -42,6 +42,18 @@
 > L27: |Inspect model folders and Hugging Face repos|Fit estimates for your RAM and VRAM|LoRA fine-tuning|
 > L116: |**MCP server**|Permissioned, default-deny tools for AI agents|`kriya mcp serve`|
 
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "Irven-Systems/Kriya-AI 星数(近 2 点)"
+    x-axis ["2026-12-28", "2026-12-29"]
+    y-axis "stars" 20 --> 22
+    line [21, 21]
+```
+
+2026-12-28 21 → 2026-12-29 21（+0）
+
 
 ---
 *卡片 v1 · prompt 1.4 · 生成 2026-12-27 · 置信度 mid · 依据 README sha `28f4e7e948b9` · [字段定义](../../DATASET.md)*

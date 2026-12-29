@@ -40,6 +40,18 @@
 > L8: Keep a physical SIM in a cellular modem and route incoming calls through Asterisk to a SIP handset or a voice assist
 > L10: **Alpha preview.** The components have automated tests. A complete installation with a real SIM, handset and cloud 
 
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "qbcyt/QDC 星数(近 2 点)"
+    x-axis ["2026-12-28", "2026-12-29"]
+    y-axis "stars" 9 --> 11
+    line [10, 10]
+```
+
+2026-12-28 10 → 2026-12-29 10（+0）
+
 
 ---
 *卡片 v1 · prompt 1.4 · 生成 2026-12-27 · 置信度 mid · 依据 README sha `45574b696b04` · [字段定义](../../DATASET.md)*

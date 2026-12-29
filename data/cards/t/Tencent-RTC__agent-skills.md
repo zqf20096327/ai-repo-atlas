@@ -2,15 +2,15 @@
 
 ⭐ 18 · JavaScript · MIT · 推送 2026-12-21 · [GitHub](https://github.com/Tencent-RTC/agent-skills) · [官网](https://trtc.io) · 组织维护 · 中文 README
 
-**面向开发者的 TRTC SDK 集成引导 agent 技能包**
+**面向开发者的 TRTC/IM SDK 接入助手技能包**
 
-腾讯 RTC 团队发布的 agent 技能包：以自然语言描述需求后，技能识别目标（跑 demo、集成能力、排障、查文档），检测项目框架与平台，询问澄清问题并逐步引导实现 TRTC 各产品的集成，覆盖 Web/iOS/Android/Flutter 的会议、音视频通话、IM、离线推送与对话式 AI 场景。提供 SDK 日志离线分析（支持 .log/.xlog 等格式）、错误码与定价查询，进度保存于 .trtc-session.yaml 可跨会话续接。通过 npx 安装到 Claude Code、Cursor、CodeBuddy、Codex 等 IDE agent。Conference/Chat/Push/Call 等提供引导集成，Live 与 RTC Engine 标注 Coming soon。
+以 agent skill 形式分发的 TRTC 接入助手：通过 npx 安装到 Claude Code、Cursor、CodeBuddy、Codex 等 IDE，用自然语言描述需求后路由到对应接入路径，逐步指导实现会议、通话、聊天、离线推送等能力，并支持 SDK 日志分析、文档查询与错误码检索。通过 .trtc-session.yaml 保存进度以便跨会话续作。部分产品（Live、RTC Engine）的引导接入尚未提供。
 
 ## 筛选速览
 
 | 维度 | 判定 | 备注 |
 |---|---|---|
-| AI 角色 | `ai-knowledge` | 知识聚合/清单类 |
+| AI 角色 | `ai-ecosystem` | LLM/agent 周边工具 |
 | 许可风险 | `permissive` | MIT |
 | 部署形态 | `library` | 以包/库形式分发 |
 | 模型依赖 | — | README 未给出锁定关系 |
@@ -20,17 +20,17 @@
 
 ## 能力要点
 
-- 自然语言路由到对应 TRTC 产品与平台的集成路径，逐步引导至可用代码
-- 离线分析 TRTC/IM/TUI/应用/崩溃日志，支持 .log/.txt/.clog/.xlog 与压缩包
-- 对话式 AI 场景引导：语音 AI、客服、口语教练、实时翻译（含 LLM/STT/TTS 供应商切换）
-- 集成进度保存于 .trtc-session.yaml，跨会话续接
+- 自然语言路由到接入路径，逐步指导实现并验证
+- 支持 TRTC/IM/TUI/崩溃日志的离线分析（/sdk-log 触发）
+- 接入进度本地存档于 .trtc-session.yaml，可跨会话续作
+- 覆盖 Web/iOS/Android/HarmonyOS NEXT/Flutter 多平台
 
 ## 适用场景
 
-- 在我的 React 应用里加视频会议或音视频通话
-- 用自然语言让 IDE agent 引导接入 TRTC 即时通讯或离线推送
-- 排查 TRTC/IM 集成报错并分析 SDK 日志
-- 从零搭建带语音 AI 客服或实时翻译的应用
+- 在我的 React 应用中接入视频会议
+- 为现有 Android 应用添加音视频通话
+- 用自然语言排查集成报错并分析 SDK 日志
+- 搭建语音 AI 客服或实时翻译应用
 
 ## 场景标签
 
@@ -39,20 +39,20 @@
 ## 证据(README 行号)
 
 > L7: Describe what you want to build in plain language. The skill routes your request to the right integration path, asks
-> L61: ## How It Works
+> L46: Supported TRTC capabilities and scenarios include **video conferencing**, **audio and video calling**, **instant me
 
 ## 星数曲线
 
 ```mermaid
 xychart-beta
     title "Tencent-RTC/agent-skills 星数(近 4 点)"
-    x-axis ["2026-11-29", "2026-12-10", "2026-12-12", "2026-12-28"]
+    x-axis ["2026-11-30", "2026-12-10", "2026-12-12", "2026-12-29"]
     y-axis "stars" 15 --> 19
     line [16, 17, 18, 18]
 ```
 
-2026-11-29 16 → 2026-12-28 18（+2）
+2026-11-30 16 → 2026-12-29 18（+2）
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-10-30 · 置信度 mid · 依据 README sha `12790699cf03` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-29 · 置信度 high · 依据 README sha `63e34d705b91` · [字段定义](../../DATASET.md)*

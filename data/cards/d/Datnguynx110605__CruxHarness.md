@@ -41,6 +41,18 @@
 > L27: The model never touches your Mac directly. It asks, and ordinary code decides what happens next. Commands run in a 
 > L53: Use Claude, OpenAI, Gemini or a model on your own server, and switch any time with `/model`. Models and pipeline
 
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "Datnguynx110605/CruxHarness 星数(近 2 点)"
+    x-axis ["2026-12-28", "2026-12-29"]
+    y-axis "stars" 2 --> 4
+    line [3, 3]
+```
+
+2026-12-28 3 → 2026-12-29 3（+0）
+
 
 ---
 *卡片 v1 · prompt 1.4 · 生成 2026-12-27 · 置信度 high · 依据 README sha `5c6555e6e059` · [字段定义](../../DATASET.md)*

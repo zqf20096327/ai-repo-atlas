@@ -45,12 +45,12 @@ Obsidian 社区插件，接入 Replicate.com API：从选中文本或弹窗输�
 ```mermaid
 xychart-beta
     title "dsebastien/obsidian-replicate 星数(近 3 点)"
-    x-axis ["2026-11-29", "2026-12-24", "2026-12-28"]
+    x-axis ["2026-11-30", "2026-12-24", "2026-12-29"]
     y-axis "stars" 11 --> 14
     line [12, 13, 13]
 ```
 
-2026-11-29 12 → 2026-12-28 13（+1）
+2026-11-30 12 → 2026-12-29 13（+1）
 
 
 ---

@@ -45,12 +45,12 @@ Django + Next.js 全栈平台，分析来自聊天、语音、邮件渠道的客
 ```mermaid
 xychart-beta
     title "aparsoft/convo-insight-platform 星数(近 2 点)"
-    x-axis ["2026-11-29", "2026-12-28"]
+    x-axis ["2026-11-30", "2026-12-29"]
     y-axis "stars" 15 --> 17
     line [16, 16]
 ```
 
-2026-11-29 16 → 2026-12-28 16（+0）
+2026-11-30 16 → 2026-12-29 16（+0）
 
 
 ---

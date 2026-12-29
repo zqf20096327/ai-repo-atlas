@@ -45,13 +45,13 @@
 
 ```mermaid
 xychart-beta
-    title "rodmena-limited/stabilize 星数(近 3 点)"
-    x-axis ["2026-11-29", "2026-11-30", "2026-12-28"]
-    y-axis "stars" 86 --> 89
-    line [87, 88, 88]
+    title "rodmena-limited/stabilize 星数(近 2 点)"
+    x-axis ["2026-11-30", "2026-12-29"]
+    y-axis "stars" 87 --> 89
+    line [88, 88]
 ```
 
-2026-11-29 87 → 2026-12-28 88（+1）
+2026-11-30 88 → 2026-12-29 88（+0）
 
 
 ---

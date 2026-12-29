@@ -47,12 +47,12 @@ MetaGen 是一个用于开发元启发式算法和对机器学习/深度学习�
 ```mermaid
 xychart-beta
     title "Data-Science-Big-Data-Research-Lab/MetaGen 星数(近 2 点)"
-    x-axis ["2026-11-29", "2026-12-28"]
+    x-axis ["2026-11-30", "2026-12-29"]
     y-axis "stars" 32 --> 34
     line [33, 33]
 ```
 
-2026-11-29 33 → 2026-12-28 33（+0）
+2026-11-30 33 → 2026-12-29 33（+0）
 
 
 ---

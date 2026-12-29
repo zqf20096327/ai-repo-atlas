@@ -46,12 +46,12 @@ Buildkite 官方为 Claude Code、Cursor、Kiro 等 AI 编码代理提供的技�
 ```mermaid
 xychart-beta
     title "buildkite/skills 星数(近 3 点)"
-    x-axis ["2026-11-29", "2026-12-03", "2026-12-28"]
+    x-axis ["2026-11-30", "2026-12-03", "2026-12-29"]
     y-axis "stars" 20 --> 23
     line [21, 22, 22]
 ```
 
-2026-11-29 21 → 2026-12-28 22（+1）
+2026-11-30 21 → 2026-12-29 22（+1）
 
 
 ---

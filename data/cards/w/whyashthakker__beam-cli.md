@@ -2,9 +2,9 @@
 
 ⭐ 15 · TypeScript · AGPL-3.0 · 推送 2026-11-17 · [GitHub](https://github.com/whyashthakker/beam-cli) · [官网](https://www.agentbeam.com) · 组织维护
 
-**本地 AI agent 安全与监控层：安装钩子捕获活动并执行策略**
+**为 AI agent 提供本地安全监控层的 CLI 与 hooks 工具**
 
-AgentBeam 是面向 AI coding agent 的本地安全层 CLI（beam）。beam setup 检测机器上已安装的 agent（Claude Code、Codex、Gemini CLI、Cursor、Copilot CLI 等），为其安装原生 pre-tool 钩子，清点 MCP 服务器，应用组织策略（审批/阻止/脱敏/记录敏感变量、密钥、越界文件、破坏性命令），并将遥测发送至 AgentBeam dashboard。另含 WipeBench 编码 agent 安全基准（112 场景）、可选 Jev/任意 LLM 动作审判、应用日志监控（beam monitor）与 CVE 检查。通过 npm 全局安装，策略依赖云端 dashboard。
+AgentBeam 是面向本机 AI agent 的本地安全层：beam CLI 检测机器上已安装的 agent，为其安装原生 hooks，捕获 agent 与 MCP 活动并按本地策略执行审批、拦截、脱敏或记录，批准的遥测发送到 dashboard。支持 27 个 agent 的原生 hook 集成，可选接入 TypeSafe Jev 或任意 OpenAI 兼容 LLM 做动作判定（默认关闭，需自备 API key），另有可选的应用日志监控与 CVE 检查。npm 全局安装，附 WipeBench 安全基准（需 Python 3.11+ 与 Docker daemon）。
 
 ## 筛选速览
 
@@ -20,40 +20,38 @@ AgentBeam 是面向 AI coding agent 的本地安全层 CLI（beam）。beam setu
 
 ## 能力要点
 
-- 为 8+ 种 agent 安装原生 pre-tool 钩子并捕获 agent 与 MCP 活动
-- 本地策略执行：审批/阻止/脱敏/记录密钥、.env、越界文件、破坏性命令
-- WipeBench 安全基准：112 场景、12 类别、Docker 内评测
-- 可选 beam judge：任意 OpenAI 兼容端点（含 Ollama/vLLM）或自建决策服务给出 allow/review/deny
+- 27 个 agent 的原生 hook/plugin 集成，setup 自动检测已安装 agent
+- 按策略对环境变量、密钥、破坏性命令、MFP 写操作等执行审批/拦截/脱敏
+- 可选 beam judge：OpenAI 兼容端点（含 Ollama/vLLM）或自有决策服务做动作裁决
+- WipeBench 基准：112 个评分场景、12 类别，附无 key 冒烟测试
 
 ## 适用场景
 
-- 给团队的 coding agent 加统一的密钥与破坏性操作防护策略
-- 集中清点与审计 agent 的 MCP 服务器使用情况
-- 监控应用日志中的攻击迹象并做依赖 CVE 检查
-- 评测 coding agent 任务完成与有害副作用（WipeBench）
+- 为团队内的 Claude Code/Cursor 等 agent 统一配置安全策略与审批
+- 管理组织内 MCP server 的可见性与封禁
+- 监控运行中的应用日志并在疑似攻击时告警
 
 ## 场景标签
 
-`模型评测` `网络安全` · 领域:评测与运维
+`网络安全` · 领域:学习与行业
 
 ## 证据(README 行号)
 
 > L3: AgentBeam is a local security layer for AI agents. `beam` is the AgentBeam CLI. It installs hooks for the agents det
-> L64: Depending on organization policy, AgentBeam can ask for approval, block, redact, or log:
-> L79: |Agent|Hook support|
+> L79: Beam now provides **27 native agent hook/plugin integrations**, covering prompts, pre-tool calls, results, failures
 
 ## 星数曲线
 
 ```mermaid
 xychart-beta
     title "whyashthakker/beam-cli 星数(近 2 点)"
-    x-axis ["2026-11-29", "2026-12-28"]
+    x-axis ["2026-11-30", "2026-12-29"]
     y-axis "stars" 14 --> 16
     line [15, 15]
 ```
 
-2026-11-29 15 → 2026-12-28 15（+0）
+2026-11-30 15 → 2026-12-29 15（+0）
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-10-30 · 置信度 mid · 依据 README sha `09cbcc53898a` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-29 · 置信度 mid · 依据 README sha `85603e4f3a03` · [字段定义](../../DATASET.md)*

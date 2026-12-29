@@ -44,13 +44,13 @@
 
 ```mermaid
 xychart-beta
-    title "FasterAI-Labs/fasterai 星数(近 3 点)"
-    x-axis ["2026-11-29", "2026-11-30", "2026-12-28"]
-    y-axis "stars" 268 --> 271
-    line [269, 270, 270]
+    title "FasterAI-Labs/fasterai 星数(近 2 点)"
+    x-axis ["2026-11-30", "2026-12-29"]
+    y-axis "stars" 269 --> 271
+    line [270, 270]
 ```
 
-2026-11-29 269 → 2026-12-28 270（+1）
+2026-11-30 270 → 2026-12-29 270（+0）
 
 
 ---

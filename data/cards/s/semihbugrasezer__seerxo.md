@@ -42,6 +42,18 @@
 > L15: Then keep improving: **score**, **fix**, and **keyword-mine** existing listings from the same CLI, MCP server, and 
 > L46: |🤖 **Claude Desktop (MCP)**|"Generate a listing" mid-conversation|Setup ↓|
 
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "semihbugrasezer/seerxo 星数(近 2 点)"
+    x-axis ["2026-12-28", "2026-12-29"]
+    y-axis "stars" 30 --> 32
+    line [31, 31]
+```
+
+2026-12-28 31 → 2026-12-29 31（+0）
+
 
 ---
 *卡片 v1 · prompt 1.4 · 生成 2026-12-27 · 置信度 high · 依据 README sha `05a605b847e4` · [字段定义](../../DATASET.md)*

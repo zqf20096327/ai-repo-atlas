@@ -41,6 +41,18 @@
 > L20: Luma runs very large mixture-of-experts (MoE) language models on a single workstation: one NVIDIA GPU, a large
 > L23: through OpenAI- and Anthropic-compatible APIs with a built-in monitoring dashboard.
 
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "joaosump/luma 星数(近 2 点)"
+    x-axis ["2026-12-28", "2026-12-29"]
+    y-axis "stars" 3 --> 5
+    line [4, 4]
+```
+
+2026-12-28 4 → 2026-12-29 4（+0）
+
 
 ---
 *卡片 v1 · prompt 1.4 · 生成 2026-12-27 · 置信度 mid · 依据 README sha `3dc36dc34f0e` · [字段定义](../../DATASET.md)*

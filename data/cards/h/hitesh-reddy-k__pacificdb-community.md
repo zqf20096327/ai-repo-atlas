@@ -44,13 +44,13 @@ PacificDB Community 是自托管的多模型数据库引擎，用 C++17 编写�
 
 ```mermaid
 xychart-beta
-    title "hitesh-reddy-k/pacificdb-community 星数(近 5 点)"
-    x-axis ["2026-11-29", "2026-11-30", "2026-12-10", "2026-12-16", "2026-12-28"]
-    y-axis "stars" 16 --> 20
-    line [17, 18, 19, 18, 18]
+    title "hitesh-reddy-k/pacificdb-community 星数(近 4 点)"
+    x-axis ["2026-11-30", "2026-12-10", "2026-12-16", "2026-12-29"]
+    y-axis "stars" 17 --> 20
+    line [18, 19, 18, 18]
 ```
 
-2026-11-29 17 → 2026-12-28 18（+1）
+2026-11-30 18 → 2026-12-29 18（+0）
 
 
 ---

@@ -40,6 +40,18 @@ llama.cpp 的分支，保留上游工具（llama-cli、llama-bench、llama-serve
 > L12: **SandRunes is a llama.cpp fork that runs local GGUF language, vision and audio models faster on the silicon you al
 > L51: Type `sandrunes` with no arguments for this starter card, or `sandrunes serve model.gguf --foreground` for an OpenA
 
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "KyaniteLabs/SandRunes 星数(近 2 点)"
+    x-axis ["2026-12-28", "2026-12-29"]
+    y-axis "stars" 7 --> 9
+    line [8, 8]
+```
+
+2026-12-28 8 → 2026-12-29 8（+0）
+
 
 ---
 *卡片 v1 · prompt 1.4 · 生成 2026-12-27 · 置信度 high · 依据 README sha `408ca74a58be` · [字段定义](../../DATASET.md)*

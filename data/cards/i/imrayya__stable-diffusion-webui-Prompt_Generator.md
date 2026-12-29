@@ -46,12 +46,12 @@ AUTOMATIC1111 Stable Diffusion WebUI 的扩展，安装后在 WebUI 中增加一
 ```mermaid
 xychart-beta
     title "imrayya/stable-diffusion-webui-Prompt_Generator 星数(近 2 点)"
-    x-axis ["2026-11-29", "2026-12-28"]
+    x-axis ["2026-11-30", "2026-12-29"]
     y-axis "stars" 242 --> 244
     line [243, 243]
 ```
 
-2026-11-29 243 → 2026-12-28 243（+0）
+2026-11-30 243 → 2026-12-29 243（+0）
 
 
 ---

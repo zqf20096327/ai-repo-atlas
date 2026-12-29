@@ -44,13 +44,13 @@
 
 ```mermaid
 xychart-beta
-    title "lu-cent/opencode-refusal-purge 星数(近 3 点)"
-    x-axis ["2026-12-26", "2026-12-27", "2026-12-28"]
+    title "lu-cent/opencode-refusal-purge 星数(近 4 点)"
+    x-axis ["2026-12-26", "2026-12-27", "2026-12-28", "2026-12-29"]
     y-axis "stars" 3 --> 8
-    line [4, 6, 7]
+    line [4, 6, 7, 7]
 ```
 
-2026-12-26 4 → 2026-12-28 7（+3）
+2026-12-26 4 → 2026-12-29 7（+3）
 
 
 ---

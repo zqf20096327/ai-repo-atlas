@@ -44,13 +44,13 @@ Manus 是一个自主 AI Agent，代替用户编写并执行脚本、控制浏�
 
 ```mermaid
 xychart-beta
-    title "Crystalvoroute/ai--manus 星数(近 3 点)"
-    x-axis ["2026-11-29", "2026-11-30", "2026-12-28"]
-    y-axis "stars" 29 --> 180
-    line [168, 41, 41]
+    title "Crystalvoroute/ai--manus 星数(近 2 点)"
+    x-axis ["2026-11-30", "2026-12-29"]
+    y-axis "stars" 40 --> 42
+    line [41, 41]
 ```
 
-2026-11-29 168 → 2026-12-28 41（-127）
+2026-11-30 41 → 2026-12-29 41（+0）
 
 
 ---

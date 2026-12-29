@@ -40,6 +40,18 @@ graphify 读取代码、PDF、markdown、截图、图表甚至白板照片，将
 > L18: graphify reads whatever you drop in — code, PDFs, markdown, screenshots, diagrams, even a photo of a whiteboard — a
 > L35: **Does it need a model?** — Only for the multimodal extraction pass.
 
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "hawerjamon/graphify 星数(近 2 点)"
+    x-axis ["2026-12-28", "2026-12-29"]
+    y-axis "stars" 12 --> 14
+    line [13, 13]
+```
+
+2026-12-28 13 → 2026-12-29 13（+0）
+
 
 ---
 *卡片 v1 · prompt 1.4 · 生成 2026-12-27 · 置信度 mid · 依据 README sha `877eb2e1e58f` · [字段定义](../../DATASET.md)*

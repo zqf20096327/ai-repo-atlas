@@ -44,13 +44,13 @@
 
 ```mermaid
 xychart-beta
-    title "MohammadHeydari/Awesome-Persian-LLM 星数(近 5 点)"
-    x-axis ["2026-11-29", "2026-11-30", "2026-12-05", "2026-12-15", "2026-12-28"]
-    y-axis "stars" 26 --> 31
-    line [27, 28, 29, 30, 30]
+    title "MohammadHeydari/Awesome-Persian-LLM 星数(近 4 点)"
+    x-axis ["2026-11-30", "2026-12-05", "2026-12-15", "2026-12-29"]
+    y-axis "stars" 27 --> 31
+    line [28, 29, 30, 30]
 ```
 
-2026-11-29 27 → 2026-12-28 30（+3）
+2026-11-30 28 → 2026-12-29 30（+2）
 
 
 ---

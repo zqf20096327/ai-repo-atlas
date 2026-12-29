@@ -45,13 +45,13 @@ ecotokens 通过 PreToolUse/PostToolUse 钩子拦截 shell 命令与 Read/Grep/G
 
 ```mermaid
 xychart-beta
-    title "hansipie/ecotokens 星数(近 6 点)"
-    x-axis ["2026-11-29", "2026-11-30", "2026-12-06", "2026-12-10", "2026-12-23", "2026-12-28"]
-    y-axis "stars" 21 --> 28
-    line [22, 23, 24, 26, 27, 27]
+    title "hansipie/ecotokens 星数(近 5 点)"
+    x-axis ["2026-11-30", "2026-12-06", "2026-12-10", "2026-12-23", "2026-12-29"]
+    y-axis "stars" 22 --> 28
+    line [23, 24, 26, 27, 27]
 ```
 
-2026-11-29 22 → 2026-12-28 27（+5）
+2026-11-30 23 → 2026-12-29 27（+4）
 
 
 ---

@@ -45,12 +45,12 @@ IntelliJ 平台插件，将本地 Ollama 模型接入编辑器内联补全：光
 ```mermaid
 xychart-beta
     title "DmitryNekrasov/ai-code-completion-idea-plugin 星数(近 2 点)"
-    x-axis ["2026-11-29", "2026-12-28"]
+    x-axis ["2026-11-30", "2026-12-29"]
     y-axis "stars" 18 --> 20
     line [19, 19]
 ```
 
-2026-11-29 19 → 2026-12-28 19（+0）
+2026-11-30 19 → 2026-12-29 19（+0）
 
 
 ---

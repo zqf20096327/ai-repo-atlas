@@ -41,6 +41,18 @@
 > L22: * **Provided Estimator**: `ElmRegressor`, `ElmClassifier`, `MhaElmRegressor`, `MhaElmClassifier`, `AutomatedMhaElmT
 > L26: * **Total Optimization-based ELM Regression**: > 200 Models
 
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "thieu1995/IntelELM 星数(近 2 点)"
+    x-axis ["2026-12-28", "2026-12-29"]
+    y-axis "stars" 22 --> 24
+    line [23, 23]
+```
+
+2026-12-28 23 → 2026-12-29 23（+0）
+
 
 ---
 *卡片 v1 · prompt 1.4 · 生成 2026-12-27 · 置信度 high · 依据 README sha `0e757d7ff994` · [字段定义](../../DATASET.md)*

@@ -2,9 +2,9 @@
 
 ⭐ 18 · C# · MIT · 推送 2026-12-19 · [GitHub](https://github.com/BieleckiLtd/IosScreenCaptureTool) · 组织维护
 
-**Windows 桌面工具：USB 镜像 iOS 屏幕并提供命令行截图**
+**通过 USB 在 Windows PC 上镜像与截取 iPhone/iPad 屏幕的工具**
 
-基于 USB 将 iPhone/iPad 屏幕实时镜像到 Windows PC 的托盘应用（1–60 fps 可选），支持一键或命令行截图、自动重连、开机自启。底层依赖 pymobiledevice3 与 Apple USB 驱动（需安装 iTunes），iOS 16+ 需开启开发者模式，首次运行自动安装 Python 3.12 与 pymobiledevice3，启动需管理员权限。--capture-frame 与 --self-test 命令让 AI agent（如 Copilot、Claude）能读取设备画面帧，用于 UI 验证与 CI 视觉回归，但应用须先手动运行。
+面向 Windows 的 iOS 屏幕镜像工具：设备经 USB 连接后提供最高 60 fps 的实时预览，支持托盘常驻、断线自动重连、开机自启动，并可由任意终端通过 --capture-frame 命令毫秒级保存截图、通过 --self-test 做连接健康检查。运行依赖 iTunes 提供的 Apple USB 驱动，iOS 16 及以上设备需开启 Developer Mode，首次启动需管理员权限并自动下载 Python 3.12 与 pymobiledevice3。提供免安装的 win-x64 zip，也可用 .NET 10 SDK 从源码运行。
 
 ## 筛选速览
 
@@ -20,38 +20,40 @@
 
 ## 能力要点
 
-- USB 镜像 iOS 屏幕，1/5/25/30/60 fps 可调，无需设备端安装软件
-- --capture-frame 单命令截图，供 AI agent 读取设备画面
-- --self-test 一次性连接健康检查，可用于 CI 流程起点
-- 托盘常驻、自动重连、可选开机自启
+- USB 连接的实时屏幕镜像，1/5/25/30/60 fps 可选
+- --capture-frame 命令行截图，供任意可执行进程并读文件的自动化工具调用
+- 托盘常驻、断线自动重连、可选开机自启动
+- --self-test 单命令验证设备连接，可用于 CI 流水线健康检查
 
 ## 适用场景
 
-- 在 Windows 上实时查看 iOS 设备屏幕并截图
-- 让 AI agent 在合并 PR 前核验设备上的 UI 是否正确
-- CI 中构建前后截图做视觉回归比对
+- 在 Windows 上实时查看 iOS 设备屏幕做调试
+- 让 AI agent 截取设备屏幕画面并判断 UI 是否渲染正确
+- 在 CI 中构建前后截图做视觉回归比较
+- 无人工值守的设备屏幕异常检查
 
 ## 场景标签
 
-`图像视频处理` · 领域:感知与多模态
+ · 领域:开发者工具/移动测试
 
 ## 证据(README 行号)
 
-> L9: - **See your iOS screen on your Windows PC** - live preview at up to 60 fps, just plug in the USB cable.
+> L3: Mirror your iPhone or iPad screen on your Windows PC over USB - no extra software on the device, no Wi-Fi needed.
 > L11: - **Let AI see your screen** - GitHub Copilot, Claude, Codex, or any automation can call one command to capture a f
+> L118: ## Using it with AI agents
 
 ## 星数曲线
 
 ```mermaid
 xychart-beta
     title "BieleckiLtd/IosScreenCaptureTool 星数(近 2 点)"
-    x-axis ["2026-11-29", "2026-12-28"]
+    x-axis ["2026-11-30", "2026-12-29"]
     y-axis "stars" 17 --> 19
     line [18, 18]
 ```
 
-2026-11-29 18 → 2026-12-28 18（+0）
+2026-11-30 18 → 2026-12-29 18（+0）
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-10-31 · 置信度 high · 依据 README sha `e4973ab88c84` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-29 · 置信度 high · 依据 README sha `f104b135d7e7` · [字段定义](../../DATASET.md)*

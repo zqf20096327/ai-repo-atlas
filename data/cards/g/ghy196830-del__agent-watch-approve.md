@@ -46,13 +46,13 @@
 
 ```mermaid
 xychart-beta
-    title "ghy196830-del/agent-watch-approve 星数(近 3 点)"
-    x-axis ["2026-11-29", "2026-11-30", "2026-12-28"]
-    y-axis "stars" 124 --> 127
-    line [125, 126, 126]
+    title "ghy196830-del/agent-watch-approve 星数(近 2 点)"
+    x-axis ["2026-11-30", "2026-12-29"]
+    y-axis "stars" 125 --> 127
+    line [126, 126]
 ```
 
-2026-11-29 125 → 2026-12-28 126（+1）
+2026-11-30 126 → 2026-12-29 126（+0）
 
 
 ---

@@ -45,13 +45,13 @@
 
 ```mermaid
 xychart-beta
-    title "diginno-net/grokbot-dsh-orchestrator-vn 星数(近 5 点)"
-    x-axis ["2026-11-29", "2026-11-30", "2026-12-06", "2026-12-22", "2026-12-28"]
-    y-axis "stars" 27 --> 32
-    line [28, 29, 30, 31, 31]
+    title "diginno-net/grokbot-dsh-orchestrator-vn 星数(近 4 点)"
+    x-axis ["2026-11-30", "2026-12-06", "2026-12-22", "2026-12-29"]
+    y-axis "stars" 28 --> 32
+    line [29, 30, 31, 31]
 ```
 
-2026-11-29 28 → 2026-12-28 31（+3）
+2026-11-30 29 → 2026-12-29 31（+2）
 
 
 ---

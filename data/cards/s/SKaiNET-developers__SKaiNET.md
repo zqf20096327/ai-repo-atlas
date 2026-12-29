@@ -46,12 +46,12 @@ SKaiNET Core 是 Kotlin Multiplatform 库，提供张量运算、神经网络 DS
 ```mermaid
 xychart-beta
     title "SKaiNET-developers/SKaiNET 星数(近 3 点)"
-    x-axis ["2026-11-29", "2026-12-17", "2026-12-28"]
+    x-axis ["2026-11-30", "2026-12-17", "2026-12-29"]
     y-axis "stars" 58 --> 61
     line [59, 60, 60]
 ```
 
-2026-11-29 59 → 2026-12-28 60（+1）
+2026-11-30 59 → 2026-12-29 60（+1）
 
 
 ---

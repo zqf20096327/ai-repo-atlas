@@ -46,13 +46,13 @@ Azure 官方示例模板，演示如何构建无服务器 RAG 聊天应用：前
 
 ```mermaid
 xychart-beta
-    title "Azure-Samples/serverless-chat-langchainjs 星数(近 4 点)"
-    x-axis ["2026-11-29", "2026-12-07", "2026-12-26", "2026-12-28"]
+    title "Azure-Samples/serverless-chat-langchainjs 星数(近 5 点)"
+    x-axis ["2026-11-30", "2026-12-07", "2026-12-26", "2026-12-28", "2026-12-29"]
     y-axis "stars" 868 --> 872
-    line [869, 870, 871, 870]
+    line [869, 870, 871, 870, 870]
 ```
 
-2026-11-29 869 → 2026-12-28 870（+1）
+2026-11-30 869 → 2026-12-29 870（+1）
 
 
 ---

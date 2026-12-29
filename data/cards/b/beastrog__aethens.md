@@ -45,13 +45,13 @@ Python CLI 与 GitHub Action，在 Docker 沙箱中运行 RL 环境和代码基�
 
 ```mermaid
 xychart-beta
-    title "beastrog/aethens 星数(近 5 点)"
-    x-axis ["2026-11-29", "2026-11-30", "2026-12-02", "2026-12-26", "2026-12-28"]
-    y-axis "stars" 4 --> 9
-    line [5, 6, 7, 8, 8]
+    title "beastrog/aethens 星数(近 4 点)"
+    x-axis ["2026-11-30", "2026-12-02", "2026-12-26", "2026-12-29"]
+    y-axis "stars" 5 --> 9
+    line [6, 7, 8, 8]
 ```
 
-2026-11-29 5 → 2026-12-28 8（+3）
+2026-11-30 6 → 2026-12-29 8（+2）
 
 
 ---

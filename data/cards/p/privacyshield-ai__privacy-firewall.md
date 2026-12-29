@@ -45,12 +45,12 @@ Chrome Manifest V3 扩展，在用户向 ChatGPT、Claude、Gemini 等 AI 聊天
 ```mermaid
 xychart-beta
     title "privacyshield-ai/privacy-firewall 星数(近 2 点)"
-    x-axis ["2026-11-29", "2026-12-28"]
+    x-axis ["2026-11-30", "2026-12-29"]
     y-axis "stars" 246 --> 248
     line [247, 247]
 ```
 
-2026-11-29 247 → 2026-12-28 247（+0）
+2026-11-30 247 → 2026-12-29 247（+0）
 
 
 ---

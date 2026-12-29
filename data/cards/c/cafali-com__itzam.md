@@ -42,6 +42,18 @@
 > L31: 1. **Select text** in any app and click the small Itzam button, or press ⌘ Shift G ( Ctrl Shift G on Windows, Super
 > L116: Already have GGUF files on disk? Itzam looks in the usual shared folders so you can skip a second download. It als
 
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "cafali-com/itzam 星数(近 2 点)"
+    x-axis ["2026-12-28", "2026-12-29"]
+    y-axis "stars" 4 --> 6
+    line [5, 5]
+```
+
+2026-12-28 5 → 2026-12-29 5（+0）
+
 
 ---
 *卡片 v1 · prompt 1.4 · 生成 2026-12-27 · 置信度 high · 依据 README sha `ffed69365eff` · [字段定义](../../DATASET.md)*

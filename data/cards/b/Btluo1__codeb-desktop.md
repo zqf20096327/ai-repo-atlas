@@ -41,6 +41,18 @@
 > L7: > **本仓库开源的是 Codeb 中转站的 PC 桌面客户端**：基于 Electron 构建，帮你把中转站的 Base URL 和密钥一键写入 20 种主流 AI 编程 CLI 并启动。你也可以不用桌面客户端，直接拿中转站密钥接
 > L253: 本仓库只开源 **Codeb 中转站的桌面客户端**。Codeb 的后端是一套独立部署在 Cloudflare Workers 上的 **大模型 API 中转站服务**（线上地址 <https://code.btluo.com>
 
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "Btluo1/codeb-desktop 星数(近 2 点)"
+    x-axis ["2026-12-28", "2026-12-29"]
+    y-axis "stars" 54 --> 56
+    line [55, 55]
+```
+
+2026-12-28 55 → 2026-12-29 55（+0）
+
 
 ---
 *卡片 v1 · prompt 1.4 · 生成 2026-12-27 · 置信度 mid · 依据 README sha `1ddffb94720a` · [字段定义](../../DATASET.md)*

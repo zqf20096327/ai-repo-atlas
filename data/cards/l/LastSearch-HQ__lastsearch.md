@@ -46,12 +46,12 @@ LastSearch 提供 agent 用的验证与检索基础设施：核心 verify 接口
 ```mermaid
 xychart-beta
     title "LastSearch-HQ/lastsearch 星数(近 2 点)"
-    x-axis ["2026-11-29", "2026-12-28"]
+    x-axis ["2026-11-30", "2026-12-29"]
     y-axis "stars" 19 --> 21
     line [20, 20]
 ```
 
-2026-11-29 20 → 2026-12-28 20（+0）
+2026-11-30 20 → 2026-12-29 20（+0）
 
 
 ---

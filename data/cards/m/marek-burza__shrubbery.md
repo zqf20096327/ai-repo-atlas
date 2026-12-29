@@ -2,9 +2,9 @@
 
 ⭐ 15 · Python · GPL-3.0 · 推送 2026-12-26 · [GitHub](https://github.com/marek-burza/shrubbery) · 个人维护
 
-**个人实验仓库：用机器学习模型参与 Numerai 量化竞赛并提交预测**
+**面向 Numerai 对冲基金锦标赛的 ML 与 AI agent 实验仓库**
 
-作者用于学习金融市场与 Numerai 的实验性代码库。核心是 Numerai 流水线（src/shrubbery/numerai/）：模型脚本定义 scikit-learn 接口的 ESTIMATOR，由 NumeraiRunner 统一负责数据下载、训练（--retrain）、artifact 持久化（cloudpickle 按值序列化）与锦标赛预测上传；支持 cron 定时执行、Docker 容器运行、GPU 加速（cuML/XGBoost GPU/PyTorch）。附带工具：numerai-scores 拉取赛事成绩、shrubbery-notes 加密笔记存储、financial-semantics 金融词汇与标识符查询。含市场中性化、VaR/CAPM 等独立金融实验脚本。
+作者个人的实验性仓库，将机器学习与 AI agent 应用于 Numerai 锦标赛（基于匿名金融数据众包预测的 hedge fund）。提供 numerai-run 流水线：从加密笔记存储读取模型脚本、训练 scikit-learn 兼容回归器（LightGBM/XGBoost/ResNet/FNN 等）、生成预测并上传至 Numerai，支持 hosted/local/none 三种诊断模式；含 numerai-scores 成绩查询工具、加密 SQLite 的 agent 记忆存储 shrubbery-notes，模型通过 Docker 容器每周二至周六由 cron 自动运行。
 
 ## 筛选速览
 
@@ -20,39 +20,38 @@
 
 ## 能力要点
 
-- ESTIMATOR 估计器接口 + 统一训练/推理/提交 harness 的模型管理流水线
-- era 感知处理与 cloudpickle 按值持久化（artifact 自带代码）
-- GPU-first：cuML、XGBoost GPU、PyTorch 加速
-- numerai-scores / shrubbery-notes（PyNaCl 加密）/ financial-semantics（FIBO、ISO 标准等）配套 CLI 工具
+- numerai-run 流水线：模型训练、推理、锦标赛提交与验证诊断
+- shrubbey-notes：PyNaCl 加密 SQLite 的 agent 记忆存储
+- numerai-scores 查询锦标赛成绩（CORR20v2/MMC/BMC 等指标）
+- era-aware 特征处理与 GPU-first（cuML/XGBoost GPU/PyTorch）
 
 ## 适用场景
 
-- 训练并定时提交 Numerai 锦标赛预测模型
-- 搭建自己的 Numerai 模型训练与提交流水线
-- 进行市场中性化、VaR/CAPM 等金融实验分析
+- 参与 Numerai 锦标赛的模型训练与自动提交
+- 用 AI 编码代理在容器内管理 Numerai 模型生命周期
+- 查询自己和公开模型的锦标赛成绩与分位数
 
 ## 场景标签
 
-`金融量化` · 领域:学习与行业
+`金融量化` `Agent 记忆` · 领域:Agent 开发
 
 ## 证据(README 行号)
 
-> L3: Shrubbery is a repo where I experiment with learning about financial markets and Numerai and how to apply machine le
-> L58: **Entry point**: `main.py` - `numerai-run --model <model>` hands the model name to `NumeraiRunner`, which derives b
-> L81: - **The estimator owns the prediction range.** Numerai validates an upload as: exactly a `pd.DataFrame`, non-empty,
+> L3: Shrubbery is a repo where I experiment with application of machine learning and AI agents to Numerai. Numerai is a h
+> L56: **Entry point**: `main.py` - `numerai-run --model <timestamp>` takes the 14 digits (`YYYYmmddHHMMSS`) of a model's 
 
 ## 星数曲线
 
 ```mermaid
 xychart-beta
     title "marek-burza/shrubbery 星数(近 2 点)"
-    x-axis ["2026-11-29", "2026-12-28"]
+    x-axis ["2026-11-30", "2026-12-29"]
     y-axis "stars" 14 --> 16
     line [15, 15]
 ```
 
-2026-11-29 15 → 2026-12-28 15（+0）
+2026-11-30 15 → 2026-12-29 15（+0）
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-10-30 · 置信度 high · 依据 README sha `3b2e0c2d8117` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-29 · 置信度 high · 依据 README sha `8800a781cfa5` · [字段定义](../../DATASET.md)*

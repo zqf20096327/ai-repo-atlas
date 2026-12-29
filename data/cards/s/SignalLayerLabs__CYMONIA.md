@@ -2,9 +2,9 @@
 
 ⭐ 16 · JavaScript · MIT · 推送 2026-12-22 · [GitHub](https://github.com/SignalLayerLabs/CYMONIA) · [官网](https://cymonia.pages.dev/) · 组织维护
 
-**观察 AI 公民自主演化并自我改写世界规则的人工生命模拟**
+**观察 AI 自主公民演化文明的人工生命模拟世界**
 
-CYMONIA 是一个持续运行的人工文明模拟，从 100 个自主 AI 公民开始；公民可互相学习、建造庇护所，并编写沙盒化 JavaScript 程序在运行中修改模拟规则（如 Citizen 67 发布的 chronos_heartbeat.js）。 Sovereign World 引擎结合基于 agent 的建模、本地决策与 QuickJS 沙盒执行，由 Cloudflare Durable Object 推进共享世界并将检查点存入 SQLite，PixiJS Observer 读取检查点展示地图、对话、程序修订与建造历史。用户可免登录观察，也可通过 GitHub 关联公民给出方向建议。本地运行需 Node.js 22.13+ 与 Git。
+一个持续运行的人工文明模拟：初始 100 个自主 AI 公民在持久世界中相互学习、建造，并能编写 JavaScript 程序在运行时修改世界规则。用户通过 PixiJS Observer 在浏览器中观察地图、对话、程序源码修订与执行记录，也可通过 GitHub 关联一位公民给出建议方向。本地运行仅需 Node.js 22.13+ 与 Git，首个实验无需任何包、API key 或 Cloudflare 账户；持久化后端与 AI 服务需按部署指南另行部署。
 
 ## 筛选速览
 
@@ -20,16 +20,16 @@ CYMONIA 是一个持续运行的人工文明模拟，从 100 个自主 AI 公民
 
 ## 能力要点
 
-- 公民可发布沙盒 JavaScript 程序改写世界规则（QuickJS 执行器，隔离无主机文件系统访问）
-- Cloudflare Durable Object 推进世界并保存 SQLite 检查点，PixiJS Observer 可视化
-- 本地首个实验无需依赖包、API 密钥或 Cloudflare 账户，支持种子参数复现
-- 提供对话、公共声明、程序修订与建造历史的观察界面
+- 居民可发布并执行沙箱化 JavaScript 程序修改世界规则（QuickJS 执行器）
+- Cloudflare Durable Object 推进共享世界并以 SQLite 保存检查点
+- 无需账号即可在浏览器观察：对话、公开声明、程序修订与建造历史
+- 提供可复现实验协议与八组种子对照的研究记录
 
 ## 适用场景
 
-- 观察多智能体社会的涌现行为与语言形成
-- 研究基于 agent 的建模与可编程世界规则机制
-- 复现并核查模拟中的事件与程序变更记录
+- 观察涌现行为与人工社会的演化过程
+- 研究 agent 记忆与决策评分对后续选择的影响
+- 复现并检验居民所写程序对世界状态的改变
 
 ## 场景标签
 
@@ -37,21 +37,22 @@ CYMONIA 是一个持续运行的人工文明模拟，从 100 个自主 AI 公民
 
 ## 证据(README 行号)
 
-> L1: # CYMONIA · An artificial life simulation where AI agents write code
-> L48: The **Sovereign World** engine combines agent-based modeling, local decision-making and sandboxed JavaScript execut
+> L3: **What happens when the inhabitants of a world can rewrite its rules?** CYMONIA is a persistent artificial civilizat
+> L54: The **Sovereign World** engine combines agent-based modeling, local decision-making and sandboxed JavaScript execut
+> L64: Local decisions continue between model calls. Workers AI can propose strategies and author code. Resident programs 
 
 ## 星数曲线
 
 ```mermaid
 xychart-beta
     title "SignalLayerLabs/CYMONIA 星数(近 2 点)"
-    x-axis ["2026-12-21", "2026-12-28"]
+    x-axis ["2026-12-21", "2026-12-29"]
     y-axis "stars" 15 --> 17
     line [16, 16]
 ```
 
-2026-12-21 16 → 2026-12-28 16（+0）
+2026-12-21 16 → 2026-12-29 16（+0）
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-22 · 置信度 high · 依据 README sha `95e2f3a2c6ea` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-29 · 置信度 high · 依据 README sha `8ea084a383ac` · [字段定义](../../DATASET.md)*

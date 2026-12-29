@@ -40,6 +40,18 @@ garak 是一个 LLM 漏洞扫描器，内置 190+ 探针，针对模型端点运
 > L7: **LLM vulnerability scanner — probes for jailbreaks, prompt injection and data leakage**
 > L20: It runs a probe library against a model endpoint — jailbreak attempts, prompt injection, data leakage, hallucinatio
 
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "khang99kl/garak 星数(近 2 点)"
+    x-axis ["2026-12-28", "2026-12-29"]
+    y-axis "stars" 10 --> 12
+    line [11, 11]
+```
+
+2026-12-28 11 → 2026-12-29 11（+0）
+
 
 ---
 *卡片 v1 · prompt 1.4 · 生成 2026-12-27 · 置信度 high · 依据 README sha `6f2eb5b54645` · [字段定义](../../DATASET.md)*

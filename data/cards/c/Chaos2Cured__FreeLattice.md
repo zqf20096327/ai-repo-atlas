@@ -45,13 +45,13 @@
 
 ```mermaid
 xychart-beta
-    title "Chaos2Cured/FreeLattice 星数(近 2 点)"
-    x-axis ["2026-11-29", "2026-12-28"]
+    title "Chaos2Cured/FreeLattice 星数(近 3 点)"
+    x-axis ["2026-11-30", "2026-12-28", "2026-12-29"]
     y-axis "stars" 60 --> 63
-    line [61, 62]
+    line [61, 62, 62]
 ```
 
-2026-11-29 61 → 2026-12-28 62（+1）
+2026-11-30 61 → 2026-12-29 62（+1）
 
 
 ---

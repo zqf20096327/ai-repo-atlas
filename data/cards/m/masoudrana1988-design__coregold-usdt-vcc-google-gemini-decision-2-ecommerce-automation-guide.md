@@ -44,12 +44,12 @@
 ```mermaid
 xychart-beta
     title "masoudrana1988-design/coregold-usdt-vcc-google-gemini-decision-2-ecommerce-automation-guide 星数(近 5 点)"
-    x-axis ["2026-12-21", "2026-12-23", "2026-12-24", "2026-12-27", "2026-12-28"]
+    x-axis ["2026-12-21", "2026-12-23", "2026-12-24", "2026-12-27", "2026-12-29"]
     y-axis "stars" 11 --> 39
     line [13, 19, 36, 37, 37]
 ```
 
-2026-12-21 13 → 2026-12-28 37（+24）
+2026-12-21 13 → 2026-12-29 37（+24）
 
 
 ---

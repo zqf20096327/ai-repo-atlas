@@ -44,13 +44,13 @@ Devinterview.io 维护的推荐系统面试准备资料库：以问答形式覆�
 
 ```mermaid
 xychart-beta
-    title "Devinterview-io/recommendation-systems-interview-questions 星数(近 4 点)"
-    x-axis ["2026-11-29", "2026-11-30", "2026-12-10", "2026-12-28"]
+    title "Devinterview-io/recommendation-systems-interview-questions 星数(近 3 点)"
+    x-axis ["2026-11-30", "2026-12-10", "2026-12-29"]
     y-axis "stars" 69 --> 72
-    line [71, 70, 71, 71]
+    line [70, 71, 71]
 ```
 
-2026-11-29 71 → 2026-12-28 71（+0）
+2026-11-30 70 → 2026-12-29 71（+1）
 
 
 ---

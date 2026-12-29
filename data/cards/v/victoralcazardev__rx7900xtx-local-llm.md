@@ -1,35 +1,35 @@
 # victoralcazardev/rx7900xtx-local-llm
 
-⭐ 15 · Python · NOASSERTION · 推送 2026-12-13 · [GitHub](https://github.com/victoralcazardev/rx7900xtx-local-llm) · [官网](https://victoralcazar.com) · 个人维护
+⭐ 15 · Python · NOASSERTION · 推送 2026-12-13 · [GitHub](https://github.com/victoralcazardev/rx7900xtx-local-llm) · [官网](https://victoralcazar.com) · 个人维护 · 中文 README
 
-**单卡 RX 7900 XTX 跑本地 LLM 的配置、启动器与基准文档集**
+**RX 7900 XTX 单卡跑 360K 上下文本地 LLM 的配置与启动器**
 
-针对单张 AMD Radeon RX 7900 XTX（24 GB, gfx1100）的本地 LLM 运行方案集合：提供经验证的 llama.cpp ROCm/HIP 配置、262K 长上下文档案（KV q8_0/q5_1 量化、MTP+n-gram 投机解码）、预编译 hip-kvmix 引擎二进制、Python 启动/校验脚本（仅标准库）以及可复现的基准数据与文档。限制：一次只服务一个引擎、占用几乎全部 24 GB 显存，明确不覆盖多卡、NVIDIA/CUDA、vLLM/Ollama。面向持有该型号显卡、想在本地跑大上下文 LLM 的用户。
+面向 AMD Radeon RX 7900 XTX（gfx1100, 24 GB）单卡的本地 LLM 部署仓库：提供经验证的配置文件、Python 启动脚本、预编译 Linux 推理引擎与可复现基准数据。默认方案为 Qwen4-35B-A3B SC117 GGUF 运行在自研 Rust+Vulkan RADV 的 amd-engine 上，360,448 上下文，272 W 功耗墙；附带 Avalon ROCm 回滚方案与 Inkling-2-Mini 备选。启动后暴露 OpenAI/Anthropic 兼容接口于 127.0.0.1:8080。限定单卡单服务器，非多卡、CUDA 或 vLLM/Ollama 指南。
 
 ## 筛选速览
 
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-ecosystem` | LLM/agent 周边工具 |
-| 许可风险 | `permissive` | NOASSERTION |
+| 许可风险 | `none` | NOASSERTION |
 | 部署形态 | `None` |  |
-| 模型依赖 | local-ok | 支持本地模型 |
+| 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |
 | 安装摩擦 | `medium` | 含编译或系统依赖之一 |
 | 成熟度 | — | 结构信号不足 |
 
 ## 能力要点
 
-- 单卡 24 GB 跑 262,144 token 原生上下文（KV q8_0/q5_1）
-- 预编译 hip-kvmix 引擎构建（含自研混合 KV FlashAttention 补丁）
-- Python 启动器与配置校验脚本（仅标准库，OpenAI 兼容端口 ：8080）
-- MTP n=3 + n-gram 草稿器的吞吐数据与全套可复现基准文档
+- amd-engine（Rust+Vulkan RADV）默认路径无需 ROCm runtime，Avalon ROCm 10.2 作为回滚
+- 360K q8 KV 上下文配合视觉流式加载，留 2.52 GiB 空余显存，160K 前缀缓存 0.46 s 恢复
+- launch.py 启动 OpenAI+Anthropic 兼容服务器，客户端/编码 agent 可直接接入
+- 附基准、测试、runbook 与决策记录文档
 
 ## 适用场景
 
-- 在 RX 7900 XTX 上复现这套单卡长上下文本地推理配置
-- 下载预编译 ROCm 引擎并用启动脚本一键起 llama-server
-- 查阅 ROCm 与 Vulkan、各量化与功耗上限的实测对比数据
+- 在 RX 7900 XTX 上本地运行长上下文 LLM 供编码 agent 使用
+- 复现或验证单卡 360K 上下文的吞吐与质量基准
+- 在 Vulkan RADV 与 ROCm 引擎方案间切换回退
 
 ## 场景标签
 
@@ -37,22 +37,21 @@
 
 ## 证据(README 行号)
 
-> L3: **262K-context local LLMs on a single AMD Radeon RX 7900 XTX (24 GB, gfx1100)**: validated configs,
-> L62: Requires **Python 3.11+** (`scripts/` use only the standard library) and the ROCm runtime.
-> L99: python3 scripts/launch.py              # serve on http://127.0.0.1:8080 (OpenAI-compatible)
+> L3: **360K-context local LLMs on one AMD Radeon RX 7900 XTX (24 GB, gfx1100).** Validated configs, a
+> L56: python3 scripts/launch.py              # OpenAI + Anthropic server on http://127.0.0.1:8080
 
 ## 星数曲线
 
 ```mermaid
 xychart-beta
     title "victoralcazardev/rx7900xtx-local-llm 星数(近 9 点)"
-    x-axis ["2026-11-06", "2026-11-08", "2026-12-02", "2026-12-04", "2026-12-14", "2026-12-15", "2026-12-16", "2026-12-21", "2026-12-28"]
+    x-axis ["2026-11-07", "2026-11-08", "2026-12-02", "2026-12-04", "2026-12-14", "2026-12-15", "2026-12-16", "2026-12-21", "2026-12-29"]
     y-axis "stars" 3 --> 16
     line [4, 6, 11, 12, 14, 15, 14, 15, 15]
 ```
 
-2026-11-06 4 → 2026-12-28 15（+11）
+2026-11-07 4 → 2026-12-29 15（+11）
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-02 · 置信度 high · 依据 README sha `47ade3ac873b` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-29 · 置信度 high · 依据 README sha `bbcefb02c155` · [字段定义](../../DATASET.md)*

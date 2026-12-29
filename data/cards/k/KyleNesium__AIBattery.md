@@ -44,13 +44,13 @@ macOS 菜单栏工具，聚合 Claude Code 与 OpenAI Codex 账号的速率限�
 
 ```mermaid
 xychart-beta
-    title "KyleNesium/AIBattery 星数(近 3 点)"
-    x-axis ["2026-11-29", "2026-11-30", "2026-12-28"]
-    y-axis "stars" 24 --> 27
-    line [25, 26, 26]
+    title "KyleNesium/AIBattery 星数(近 2 点)"
+    x-axis ["2026-11-30", "2026-12-29"]
+    y-axis "stars" 25 --> 27
+    line [26, 26]
 ```
 
-2026-11-29 25 → 2026-12-28 26（+1）
+2026-11-30 26 → 2026-12-29 26（+0）
 
 
 ---

@@ -2,57 +2,57 @@
 
 ⭐ 16 · Python · MIT · 推送 2026-12-02 · [GitHub](https://github.com/microsoft/CoworkDashboard) · [官网](https://aka.ms/CoworkDashboard) · 组织维护
 
-**Copilot Cowork 技能对：把团队省时数据汇成匿名 ROI 报表**
+**给团队管理者量化 Copilot 使用 ROI 的 Cowork 技能对**
 
-由 Microsoft 组织发布的两个 Copilot Cowork 技能（team-member 技能与 manager 技能），通过一个启用了邮件的 Teams 频道协同：成员技能将个人 Copilot 使用情况生成去标识摘要（省时小时数、价值、工作类型与产出）并邮件到频道，发送前成员可剔除会话；manager 技能读取频道汇总为自包含的匿名 HTML 仪表盘，邮件发送需确认与批准。配套 Installer Studio 网页在浏览器本地生成预填频道信息的技能 zip。声明非官方 Cowork 技能，可自行定制。
+由两个 Microsoft Copilot Cowork 技能组成：成员技能把个人 Copilot 活动转为去标识化摘要（节省小时数、时间价值、工作类型）并邮件发送到共享 Teams 频道；管理技能读取频道，将全员汇总为匿名化的自包含 HTML 仪表盘（Overview、Impact & Value、How Cowork is used 三个页签），发送需确认与批准。配套 Installer Studio 网页在浏览器本地生成预填频道信息的技能 zip。要求 Teams 频道开启邮件功能；发送前成员可删除不想包含的会话。
 
 ## 筛选速览
 
 | 维度 | 判定 | 备注 |
 |---|---|---|
-| AI 角色 | `ai-enhanced` | 去掉 AI 部分产品仍成立 |
+| AI 角色 | `ai-native` | 本体是模型或模型工具 |
 | 许可风险 | `permissive` | MIT |
 | 部署形态 | `desktop` | 安装包/桌面程序 |
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |
 | 安装摩擦 | `low` | 无编译、无系统依赖或容器化 |
-| 成熟度 | — | 结构信号不足 |
+| 成熟度 | `idea` | |
 
 ## 能力要点
 
-- 成员技能产出去标识摘要：省时小时数、时间价值、工作类型与产出
-- 发送前强制隐私审查，成员可剔除会话且剔除项不参与计算
-- manager 技能生成自包含匿名 HTML 仪表盘，无需服务器
-- Installer Studio 在浏览器本地构建安装包，频道信息不上传服务器
+- 成员/管理两个技能通过共享 Teams 频道协作
+- 成员发送前可逐条审查并移除会话，移除内容不参与计算
+- 生成自包含 HTML 仪表盘，无需服务器
+- Installer Studio 网页在本地构建预配置下载，无外部网络调用
 
 ## 适用场景
 
-- 团队负责人查看 Copilot 使用带来的省时与价值汇总
-- 以匿名、可审查方式收集成员的 Copilot 使用报表
-- 通过 Teams 频道邮件通道自动汇总并定期生成团队报告
+- 为团队生成 Copilot 采用与工时节省的 ROI 报告
+- 管理者本地审阅并分发匿名化的团队生产力仪表盘
+- 定制技能以适配团队自有汇报流程
 
 ## 场景标签
 
-`数据分析` · 领域:效率与自动化
+ · 领域:办公协作/效率分析
 
 ## 证据(README 行号)
 
 > L6: **Cowork Team Report** is a two-part Microsoft Copilot **Cowork** solution that shows a team the **ROI**
+> L11: - **Cowork Team Report — Team Member skill**. Every teammate runs it on their own work. It turns
 > L18: - **Cowork Team Report — Team Dashboard skill** (the manager skill). The manager/lead runs it. It reads the shared
-> L107: The manager skill builds **`output/team-dashboard/team-dashboard-report.html`**, a self-contained
 
 ## 星数曲线
 
 ```mermaid
 xychart-beta
     title "microsoft/CoworkDashboard 星数(近 4 点)"
-    x-axis ["2026-11-29", "2026-12-02", "2026-12-19", "2026-12-28"]
+    x-axis ["2026-11-30", "2026-12-02", "2026-12-19", "2026-12-29"]
     y-axis "stars" 13 --> 17
     line [14, 15, 16, 16]
 ```
 
-2026-11-29 14 → 2026-12-28 16（+2）
+2026-11-30 14 → 2026-12-29 16（+2）
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-10-31 · 置信度 high · 依据 README sha `2fe5678d22a6` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-29 · 置信度 high · 依据 README sha `39164195e53c` · [字段定义](../../DATASET.md)*

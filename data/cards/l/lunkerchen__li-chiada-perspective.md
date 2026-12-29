@@ -42,6 +42,18 @@
 > L25: ├── SKILL.md                    # Core skill (21KB) — role-playing + 5 models + 78 habits integration
 > L34: - Hermes Agent installed
 
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "lunkerchen/li-chiada-perspective 星数(近 2 点)"
+    x-axis ["2026-12-28", "2026-12-29"]
+    y-axis "stars" 9 --> 11
+    line [10, 10]
+```
+
+2026-12-28 10 → 2026-12-29 10（+0）
+
 
 ---
 *卡片 v1 · prompt 1.4 · 生成 2026-12-27 · 置信度 high · 依据 README sha `8fe95ec51ecb` · [字段定义](../../DATASET.md)*

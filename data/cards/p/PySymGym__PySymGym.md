@@ -2,17 +2,17 @@
 
 ⭐ 16 · Python · MIT · 推送 2026-12-25 · [GitHub](https://github.com/PySymGym/PySymGym) · [官网](https://pysymgym.github.io/PySymGym/) · 组织维护
 
-**训练符号执行引擎路径选择器的 Python 基础设施**
+**训练符号执行路径选择器模型的 Python 基础设施**
 
-面向符号执行引擎的机器学习训练基础设施：构建 SVM 与映射数据、运行训练流程并进行 Python 测试与 lint。项目使用 git 子模块组织源码，通过 poetry（指定版本 2.2.1）安装环境；GPU 使用需按宿主设备手动安装对应版本的 torch 与 torch_geometric。文档覆盖架构、用法、集成、数据集与 API 参考。主题标签涉及图神经网络与符号执行。
+面向符号执行引擎的路径选择器训练基础设施：提供数据集构建、基于 SVM 与图结构的地图构建、模型训练运行及 Python 测试流程。仓库以 git 子模块方式组织多个组件，通过 uv 管理环境；工具链要求 Python 3.14、.NET SDK、JDK，另提供 GPU 安装说明，配套架构、使用、集成、数据集等文档。主要面向程序分析与机器学习交叉方向的研究者。
 
 ## 筛选速览
 
 | 维度 | 判定 | 备注 |
 |---|---|---|
-| AI 角色 | `ai-ecosystem` | LLM/agent 周边工具 |
+| AI 角色 | `ai-native` | 本体是模型或模型工具 |
 | 许可风险 | `permissive` | MIT |
-| 部署形态 | `library` | 以包/库形式分发 |
+| 部署形态 | `None` |  |
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |
 | 安装摩擦 | `low` | 无编译、无系统依赖或容器化 |
@@ -20,16 +20,16 @@
 
 ## 能力要点
 
-- 构建 SVM 与映射数据并运行训练
-- 源码以 git 子模块形式组织，poetry 管理依赖
-- GPU 路径需手动安装匹配宿主设备的 torch/torch_geometric
-- 文档包含架构、集成、数据集与开发者指南
+- 提供符号执行路径选择器的训练流程
+- 支持 SVM 与地图构建及训练运行
+- 以 git 子模块组织，uv 管理环境
+- 提供架构、数据集、集成、API 等文档
 
 ## 适用场景
 
-- 为符号执行引擎训练路径选择模型
-- 复用其数据集与训练流程做路径选择研究
-- 集成到已有符号执行工具中作为选择组件
+- 为符号执行引擎训练机器学习路径选择器
+- 复现路径选择相关的实验研究
+- 构建符号执行路径的数据集
 
 ## 场景标签
 
@@ -37,21 +37,21 @@
 
 ## 证据(README 行号)
 
-> L4: Build SVM-s and maps, and run training
 > L7: Python infrastructure to train path selectors for symbolic execution engines.
+> L25: For toolchain prerequisites (Python 3.14, .NET SDK, JDK), GPU installation,
 
 ## 星数曲线
 
 ```mermaid
 xychart-beta
     title "PySymGym/PySymGym 星数(近 2 点)"
-    x-axis ["2026-11-29", "2026-12-28"]
+    x-axis ["2026-11-30", "2026-12-29"]
     y-axis "stars" 15 --> 17
     line [16, 16]
 ```
 
-2026-11-29 16 → 2026-12-28 16（+0）
+2026-11-30 16 → 2026-12-29 16（+0）
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-10-30 · 置信度 low · 依据 README sha `93b6100ae32e` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-29 · 置信度 mid · 依据 README sha `90dfafdb51ff` · [字段定义](../../DATASET.md)*

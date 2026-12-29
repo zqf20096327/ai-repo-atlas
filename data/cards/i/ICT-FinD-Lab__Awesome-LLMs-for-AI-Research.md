@@ -45,12 +45,12 @@ AI4AIR 综述（Preprints.org 预印本，DOI 10.20944/preprints202612.0018.v1�
 ```mermaid
 xychart-beta
     title "ICT-FinD-Lab/Awesome-LLMs-for-AI-Research 星数(近 2 点)"
-    x-axis ["2026-11-29", "2026-12-28"]
+    x-axis ["2026-11-30", "2026-12-29"]
     y-axis "stars" 20 --> 22
     line [21, 21]
 ```
 
-2026-11-29 21 → 2026-12-28 21（+0）
+2026-11-30 21 → 2026-12-29 21（+0）
 
 
 ---

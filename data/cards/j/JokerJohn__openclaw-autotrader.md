@@ -45,13 +45,13 @@
 
 ```mermaid
 xychart-beta
-    title "JokerJohn/openclaw-autotrader 星数(近 3 点)"
-    x-axis ["2026-11-29", "2026-12-16", "2026-12-28"]
+    title "JokerJohn/openclaw-autotrader 星数(近 4 点)"
+    x-axis ["2026-11-30", "2026-12-16", "2026-12-28", "2026-12-29"]
     y-axis "stars" 46 --> 50
-    line [47, 48, 49]
+    line [47, 48, 49, 49]
 ```
 
-2026-11-29 47 → 2026-12-28 49（+2）
+2026-11-30 47 → 2026-12-29 49（+2）
 
 
 ---

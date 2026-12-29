@@ -44,12 +44,12 @@
 ```mermaid
 xychart-beta
     title "PointCloudYC/Deep-Learning-On-Point-Clouds 星数(近 2 点)"
-    x-axis ["2026-12-26", "2026-12-28"]
+    x-axis ["2026-12-26", "2026-12-29"]
     y-axis "stars" 62 --> 64
     line [63, 63]
 ```
 
-2026-12-26 63 → 2026-12-28 63（+0）
+2026-12-26 63 → 2026-12-29 63（+0）
 
 
 ---

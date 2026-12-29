@@ -46,12 +46,12 @@ learnship 是一个安装在 AI 编程 agent（Claude Code、Cursor、Windsurf�
 ```mermaid
 xychart-beta
     title "FavioVazquez/learnship 星数(近 4 点)"
-    x-axis ["2026-11-29", "2026-12-13", "2026-12-24", "2026-12-28"]
+    x-axis ["2026-11-30", "2026-12-13", "2026-12-24", "2026-12-29"]
     y-axis "stars" 61 --> 64
     line [62, 63, 62, 62]
 ```
 
-2026-11-29 62 → 2026-12-28 62（+0）
+2026-11-30 62 → 2026-12-29 62（+0）
 
 
 ---

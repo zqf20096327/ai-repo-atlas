@@ -1,10 +1,10 @@
 # llmsyscore/llm-systems-manager
 
-⭐ 15 · Python · AGPL-3.0 · 推送 2026-12-27 · [GitHub](https://github.com/llmsyscore/llm-systems-manager) · 组织维护
+⭐ 15 · Python · AGPL-3.0 · 推送 2026-12-27 · [GitHub](https://github.com/llmsyscore/llm-systems-manager) · 个人维护
 
-**自托管面板：监控、控制与调优运行本地 LLM 的机器**
+**自托管仪表盘：监控与控制多台本地 LLM 服务器**
 
-面向本地 LLM 部署的自托管监控与控制面板：通过在 Linux/macOS 主机上部署 agent，实时查看 GPU、功耗、token 吞吐、KV 缓存等指标，支持基准测试与 Autotune 参数调优、模型自动调度（Model Autopilot）、远程控制（启停服务/换模型/开终端）、告警与 OpenAI 兼容网关。兼容 llama.cpp、vLLM、LM Studio，支持 NVIDIA/AMD/Apple Silicon。提供安装脚本、Docker Compose、.deb/.rpm 与 Homebrew 安装，Windows 不支持。
+自托管的多机监控与控制平台，面向运维本地 LLM 推理服务的管理者：通过在一台 Linux 主机安装 dashboard、在各被管机器部署 agent，实时采集 slots、tokens/s、KV cache、GPU 功耗温度等指标并触发邮件/webhook/Discord 告警；提供自然语言 Tower 助手（提议动作需人工批准）、Benchmark/Autotune、Model Autopilot、能耗成本核算，以及一个将请求路由到对应机器的 OpenAI 兼容端点。支持脚本一键安装、Docker Compose、deb/rpm 包与 Homebrew，Windows 不支持。
 
 ## 筛选速览
 
@@ -20,39 +20,38 @@
 
 ## 能力要点
 
-- OpenAI 兼容端点按模型路由请求到各机器
-- Benchmark/Autotune 调优上下文、KV 缓存、投机解码等参数
-- Model Autopilot 按资源保持模型加载并在机器宕机时迁移
-- 兼容 llama.cpp、vLLM、LM Studio，支持 NVIDIA/AMD/Apple Silicon
+- 多机 agent 架构：远程启停服务器、切换模型、编辑配置、读取日志与开终端
+- OpenAI 兼容网关端点，按模型路由到对应机器
+- Benchmark 与 Autotune：调节 context、KV cache、threads、speculative decoding
+- Forecast 提前预警磁盘/内存/温度/吞吐异常，并核算每百万 token 推理成本
 
 ## 适用场景
 
-- 多台机器跑本地 LLM 时统一监控与远程控制
-- 对推理服务做基准测试与参数调优
-- 统计推理成本与能耗并接收告警
-- 用一个兼容 OpenAI 的端点统一访问各机器上的模型
+- 统一监控多台跑 llama.cpp / vLLM 的本地推理机器
+- 从浏览器远程切换模型、重启服务器与调参
+- 对比各 GPU 机器的标准基准成绩与能耗成本
 
 ## 场景标签
 
-`模型网关` `LLM 可观测性` · 领域:Agent 开发
+`模型网关` · 领域:Agent 开发
 
 ## 证据(README 行号)
 
 > L3: One self-hosted dashboard to monitor, control, benchmark and tune every machine that runs your local LLMs.
-> L78: - **One API for every machine.** An OpenAI-compatible endpoint that routes each request to a machine serving that m
+> L76: - **One API for every machine.** An OpenAI-compatible endpoint that routes each request to a machine serving that m
 
 ## 星数曲线
 
 ```mermaid
 xychart-beta
     title "llmsyscore/llm-systems-manager 星数(近 4 点)"
-    x-axis ["2026-11-29", "2026-12-03", "2026-12-05", "2026-12-28"]
+    x-axis ["2026-11-30", "2026-12-03", "2026-12-05", "2026-12-29"]
     y-axis "stars" 11 --> 16
     line [12, 14, 15, 15]
 ```
 
-2026-11-29 12 → 2026-12-28 15（+3）
+2026-11-30 12 → 2026-12-29 15（+3）
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-11-01 · 置信度 high · 依据 README sha `72e90ec50466` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-29 · 置信度 high · 依据 README sha `02021fdeb954` · [字段定义](../../DATASET.md)*

@@ -44,13 +44,13 @@ README 描述 Manus 为可在沙盒环境中运行工具与操作的通用 AI Ag
 
 ```mermaid
 xychart-beta
-    title "DolphinTeach/ai--manus 星数(近 3 点)"
-    x-axis ["2026-11-29", "2026-11-30", "2026-12-28"]
-    y-axis "stars" 24 --> 161
-    line [150, 35, 35]
+    title "DolphinTeach/ai--manus 星数(近 2 点)"
+    x-axis ["2026-11-30", "2026-12-29"]
+    y-axis "stars" 34 --> 36
+    line [35, 35]
 ```
 
-2026-11-29 150 → 2026-12-28 35（-115）
+2026-11-30 35 → 2026-12-29 35（+0）
 
 
 ---

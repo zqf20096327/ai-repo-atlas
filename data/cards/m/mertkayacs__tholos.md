@@ -41,6 +41,18 @@ Tholos 是运行在本地的一个 Python 进程加 SQLite 数据库的应用，
 > L47: |**Your rules**|Every tool call is checked against allow, ask or deny rules for an agent, a tool and a target such 
 > L120: You need Python 3.11 or newer, uv and a model server. For the default Tholos-2B model, install Ollama first, then 
 
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "mertkayacs/tholos 星数(近 2 点)"
+    x-axis ["2026-12-28", "2026-12-29"]
+    y-axis "stars" 10 --> 12
+    line [11, 11]
+```
+
+2026-12-28 11 → 2026-12-29 11（+0）
+
 
 ---
 *卡片 v1 · prompt 1.4 · 生成 2026-12-27 · 置信度 high · 依据 README sha `cde92a2e763c` · [字段定义](../../DATASET.md)*

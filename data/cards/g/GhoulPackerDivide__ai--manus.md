@@ -44,13 +44,13 @@ Manus 是一个自主 AI agent，按用户指令自行编写并执行脚本、�
 
 ```mermaid
 xychart-beta
-    title "GhoulPackerDivide/ai--manus 星数(近 3 点)"
-    x-axis ["2026-11-29", "2026-11-30", "2026-12-28"]
-    y-axis "stars" 19 --> 115
-    line [107, 27, 27]
+    title "GhoulPackerDivide/ai--manus 星数(近 2 点)"
+    x-axis ["2026-11-30", "2026-12-29"]
+    y-axis "stars" 26 --> 28
+    line [27, 27]
 ```
 
-2026-11-29 107 → 2026-12-28 27（-80）
+2026-11-30 27 → 2026-12-29 27（+0）
 
 
 ---

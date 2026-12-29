@@ -45,13 +45,13 @@
 
 ```mermaid
 xychart-beta
-    title "deep-fingerprinting/df 星数(近 2 点)"
-    x-axis ["2026-12-16", "2026-12-28"]
+    title "deep-fingerprinting/df 星数(近 3 点)"
+    x-axis ["2026-12-16", "2026-12-28", "2026-12-29"]
     y-axis "stars" 205 --> 208
-    line [207, 206]
+    line [207, 206, 206]
 ```
 
-2026-12-16 207 → 2026-12-28 206（-1）
+2026-12-16 207 → 2026-12-29 206（-1）
 
 
 ---

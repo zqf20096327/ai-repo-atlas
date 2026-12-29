@@ -2,9 +2,9 @@
 
 ⭐ 17 · JavaScript · MIT · 推送 2026-12-27 · [GitHub](https://github.com/j9t/html-minifier) · [官网](https://htmlminifier.org/) · 个人维护
 
-**面向前端开发者的可配置 HTML/CSS/JS/SVG 压缩工具**
+**面向前端开发者的可配置 HTML/CSS/JS/SVG 页面压缩工具**
 
-JavaScript 编写的 HTML 压缩器，支持内联 CSS、JavaScript 与 SVG 的一并压缩，以 CLI（npx）与 Node.js 库两种方式使用。提供 conservative/comprehensive 预设、JSON 或 JS 模块配置文件、配置向导、多线程批处理、--dry 预览与 --tokens 统计（按 OpenAI o200k_base 估算 LLM token 节省）。ESM-only，要求 Node.js ≥22.13；由原作者是 kangax，5 版起由 Jens Oliver Meiert 维护。
+JavaScript 编写的 HTML 压缩器，同时处理文档内 CSS、JavaScript 与 SVG 的压缩。提供 CLI 与 Node.js API 两种使用方式，支持单文件、目录批量（多 worker 线程）、原地 --zero 模式、配置向导与 JSON/JS 配置文件，内置 conservative 与 comprehensive 两个预设，并可将 LLM token 节省量（按 OpenAI o200k_base）加入统计。ESM-only，要求 Node.js ≥22.13。原作 Juriy “kangax” Zaytsev，5 起由 Jens Oliver Meiert 维护。
 
 ## 筛选速览
 
@@ -20,20 +20,20 @@ JavaScript 编写的 HTML 压缩器，支持内联 CSS、JavaScript 与 SVG 的�
 
 ## 能力要点
 
-- CLI 与 Node.js API 双形态，支持 npx 零安装使用
-- 内置 conservative/comprehensive 预设与配置向导（--zero/--setup）
-- 压缩 HTML 时一并处理内联 CSS、JavaScript 与 SVG
-- --tokens 按 o200k_base 统计 LLM token 节省量
+- CLI 与 Node.js API 双入口，支持多 worker 线程批量处理
+- --zero 零配置原地压缩目录内 HTML，含 --dry 预览
+- conservative/comprehensive 预设与 JSON/JS 配置文件、JSON Schema 编辑器支持
+- --tokens 按 o200k_base 报告 LLM token 节省量
 
 ## 适用场景
 
-- 上线前压缩站点 HTML 以减小文件体积
-- 批量压缩目录下所有 HTML 文件并查看统计
-- 按项目需求自定义压缩规则配置文件
+- 构建流程中压缩 HTML 页面与模板产物
+- 零配置一键压缩现有站点目录
+- 为接入 LLM 的页面内容减少 token 消耗
 
 ## 场景标签
 
- · 领域:Web 开发/前端优化
+ · 领域:前端/网页优化
 
 ## 证据(README 行号)
 
@@ -46,13 +46,13 @@ JavaScript 编写的 HTML 压缩器，支持内联 CSS、JavaScript 与 SVG 的�
 ```mermaid
 xychart-beta
     title "j9t/html-minifier 星数(近 6 点)"
-    x-axis ["2026-11-29", "2026-12-09", "2026-12-14", "2026-12-16", "2026-12-21", "2026-12-28"]
+    x-axis ["2026-11-30", "2026-12-09", "2026-12-14", "2026-12-16", "2026-12-21", "2026-12-29"]
     y-axis "stars" 10 --> 18
     line [11, 12, 13, 15, 17, 17]
 ```
 
-2026-11-29 11 → 2026-12-28 17（+6）
+2026-11-30 11 → 2026-12-29 17（+6）
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-27 · 置信度 high · 依据 README sha `50a8b9d4337e` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-29 · 置信度 high · 依据 README sha `ebdf84e4ae22` · [字段定义](../../DATASET.md)*

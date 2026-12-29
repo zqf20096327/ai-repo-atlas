@@ -41,6 +41,18 @@
 > L61: |[Generate or stream a reply][chat]|`ctx.models.chat()`|`models.chat`|
 > L64: |[Run a turn or create an agent][agents]|`ctx.agent.run_turn()`, `ctx.agent.create()`|`agent.run`|
 
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "AstrBotDevs/astrbot-plugin-sdk 星数(近 2 点)"
+    x-axis ["2026-12-28", "2026-12-29"]
+    y-axis "stars" 18 --> 20
+    line [19, 19]
+```
+
+2026-12-28 19 → 2026-12-29 19（+0）
+
 
 ---
 *卡片 v1 · prompt 1.4 · 生成 2026-12-27 · 置信度 high · 依据 README sha `245110c2ebd4` · [字段定义](../../DATASET.md)*

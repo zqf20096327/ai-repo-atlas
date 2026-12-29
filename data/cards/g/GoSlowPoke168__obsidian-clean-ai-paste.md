@@ -2,9 +2,9 @@
 
 ⭐ 16 · JavaScript · MIT · 推送 2026-12-11 · [GitHub](https://github.com/GoSlowPoke168/obsidian-clean-ai-paste) · 个人维护
 
-**Obsidian 插件：自动清理粘贴自 AI 聊天界面的杂乱文本**
+**Obsidian 插件：自动清理 AI 聊天粘贴文本为规范 Markdown**
 
-Obsidian 社区插件，拦截外部粘贴事件，将剪贴板 HTML 转换为原生 Markdown，并应用可配置的格式化规则：空行规范化、去除表情与链接跟踪参数、去粗体标题、LaTeX 分隔符转换、代码块智能处理（语言标签绑定、单行转行内代码）等。支持 Ctrl+Shift+V 绕过格式化、调试预览三面板、跟踪签名标记 AI 内容。兼容 Obsidian 0.15.0+ 桌面与移动端，可从社区插件商店安装。已知限制：部分 AI 界面复制的代码丢失 HTML 结构时无法识别为代码块。
+面向 Obsidian 用户的插件，拦截粘贴事件，将剪贴板 HTML 转为原生 Markdown 并按可定制规则清理 AI 聊天界面（ChatGPT、Claude、Gemini 等）复制的内容。处理空白行归一化、去 emoji、去除追踪参数、标题去加粗与降级、LaTeX 定界符转换、代码块语言标签识别与修复、表格与引用填充等；支持旁路粘贴（Ctrl+Shift+V）保留原始文本、Debug 三面板预览、AI 隐藏签名标记。安装来自社区插件商店或手动放置文件，兼容 Obsidian 0.15.0+ 桌面与移动端。
 
 ## 筛选速览
 
@@ -20,39 +20,39 @@ Obsidian 社区插件，拦截外部粘贴事件，将剪贴板 HTML 转换为�
 
 ## 能力要点
 
-- 拦截外部粘贴并执行 HTML→Markdown 转换与可配置格式化规则
-- 代码块智能处理：语言标签绑定、单行块转行内代码、重复标签去除
-- 去除表情（含白名单）与 URL 跟踪参数（utm_source 等）
-- Ctrl+Shift+V 绕过格式化与三面板调试预览模式
+- 拦截粘贴事件并调用 Obsidian 内置引擎做 HTML→Markdown 转换
+- LaTeX 定界符转换与 KaTeX/MathML 已渲染数学重建为 $/$$
+- 代码块智能修复：浮动语言标签绑定、重复标签去除、XML/HTML 自动围栏
+- Debug/Preview 三面板（plain/html/格式化输出）辅助排障与反馈
 
 ## 适用场景
 
-- 把 ChatGPT/Claude 等对话内容整理成干净的 Markdown 笔记
-- 去除 AI 输出中的多余空行、表情和链接跟踪参数
-- 粘贴时保留 ASCII 表格与对齐内容的原始格式
+- 把 ChatGPT/Claude 对话内容整理成 Obsidian 笔记
+- 批量去除 AI 文本中的 emoji、多余空行与追踪链接参数
+- 修复 AI 回复里损坏的代码块与数学公式格式
 
 ## 场景标签
 
- · 领域:笔记/文本处理工具
+`知识库管理` · 领域:知识与检索
 
 ## 证据(README 行号)
 
 > L7: **Clean AI Paste** is an Obsidian plugin designed to automatically clean up and format text pasted from AI chatbots 
 > L9: When you copy text from an AI web interface, the result in Obsidian is often cluttered with excessive blank lines, m
-> L86: 3. **HTML → Markdown conversion** — Reads `text/html` from the clipboard and converts it to native Markdown using O
+> L87: 3. **HTML → Markdown conversion** — Reads `text/html` from the clipboard and converts it to native Markdown using O
 
 ## 星数曲线
 
 ```mermaid
 xychart-beta
     title "GoSlowPoke168/obsidian-clean-ai-paste 星数(近 2 点)"
-    x-axis ["2026-11-29", "2026-12-28"]
+    x-axis ["2026-11-30", "2026-12-29"]
     y-axis "stars" 15 --> 17
     line [16, 16]
 ```
 
-2026-11-29 16 → 2026-12-28 16（+0）
+2026-11-30 16 → 2026-12-29 16（+0）
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-10-31 · 置信度 high · 依据 README sha `035a4af25f45` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-29 · 置信度 high · 依据 README sha `028d8792218b` · [字段定义](../../DATASET.md)*

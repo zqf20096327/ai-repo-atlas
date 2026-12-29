@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "Galileo-Galilei/kedro-mlflow-tutorial 星数(近 2 点)"
-    x-axis ["2026-12-20", "2026-12-28"]
+    x-axis ["2026-12-20", "2026-12-29"]
     y-axis "stars" 40 --> 42
     line [41, 41]
 ```
 
-2026-12-20 41 → 2026-12-28 41（+0）
+2026-12-20 41 → 2026-12-29 41（+0）
 
 
 ---

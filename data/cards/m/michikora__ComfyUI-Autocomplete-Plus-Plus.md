@@ -1,10 +1,10 @@
 # michikora/ComfyUI-Autocomplete-Plus-Plus
 
-⭐ 18 · JavaScript · MIT · 推送 2026-12-27 · [GitHub](https://github.com/michikora/ComfyUI-Autocomplete-Plus-Plus) · 个人维护 · 中文 README
+⭐ 18 · JavaScript · MIT · 推送 2026-12-27 · [GitHub](https://github.com/michikora/ComfyUI-Autocomplete-Plus-Plus) · 个人维护
 
-**ComfyUI 提示词输入的自动补全与动态扩展扩展**
+**ComfyUI 提示词输入辅助扩展：补全、格式化与动态展开**
 
-ComfyUI 自定义节点扩展：为文本输入框提供 Danbooru/e621 标签补全（含别名与翻译）、LoRA/embedding 建议、通配符与动态提示词展开（Follow Seed/Keep Last Choice/Sequential 三种采样模式）、提示词自动格式化、权重调整与标签换位等编辑快捷键，以及标签使用频率收藏。可通过 ComfyUI-Manager 或手动克隆到 custom_nodes 目录安装，支持 ComfyUI Node 2.0 与经典 LiteGraph UI，可与 ComfyUI-Lora-Manager 集成。项目由 ComfyUI-Autocomplete-Plus 重构而来。
+作为 ComfyUI 的 custom node 扩展运行，为文本输入框提供 Danbooru/e621 标签实时搜索与补全、LoRA/embedding 建议及预览缩略图、wildcard 文件导航；支持动态提示词与 wildcard 展开，可跟随生成种子、顺序循环或多轮采样保持选项一致；提供失焦自动格式化、标签权重增减与换位等快捷键，以及标签使用频率记录与收藏。通过 ComfyUI-Manager 或手动 clone 安装，同时兼容 Node 2.0 与 LiteGraph 界面。
 
 ## 筛选速览
 
@@ -16,42 +16,44 @@ ComfyUI 自定义节点扩展：为文本输入框提供 Danbooru/e621 标签补
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |
 | 安装摩擦 | `low` | 无编译、无系统依赖或容器化 |
-| 成熟度 | `idea` | |
+| 成熟度 | — | 结构信号不足 |
 
 ## 能力要点
 
-- Danbooru/e621 标签、别名与翻译实时补全，含类别颜色与 wiki 链接
-- 动态提示词与通配符展开：Follow Seed、Keep Last Choice、Sequential 三种模式，多 pass 保持一致采样
-- Ctrl+Up/Down 标签与 LoRA 权重调整、逐标签光标导航与标签换位
-- PNG 导入时恢复动态提示词选择（实验性）
+- 跨 Danbooru/e621 标签、别名与翻译的实时搜索，含分类颜色与过滤器语法
+- 动态提示词与 wildcard 展开支持 Follow Seed、Sequential、Keep Last Choice 模式
+- Ctrl+方向键调整标签/LoRA 权重、Alt+方向键换位、自动闭合花括号
+- 可选联动 ComfyUI-Lora-Manager 提供 trigger words 与 LoRA 详情视图
 
 ## 适用场景
 
-- 在 ComfyUI 中快速输入和查找 Danbooru/e621 标签
-- 用通配符和动态提示词语法批量生成可复现的提示词组合
-- 细粒度调整 LoRA/嵌入权重并管理常用标签
+- 在 ComfyUI 写提示词时快速检索并插入标签与 LoRA 语法
+- 用 wildcard 与动态提示词批量生成多样化的提示组合
+- 多轮采样（Hires.fix/ADetailer）时保持同一组 wildcard 选择
+- 整理与规范化已写好的提示词文本
 
 ## 场景标签
 
-`提示工程` · 领域:Agent 开发
+`提示工程` `图像生成` · 领域:Agent 开发
 
 ## 证据(README 行号)
 
 > L5: Tag autocomplete, prompt formatting, and dynamic prompt expansion extension for ComfyUI.
 > L11: **Autocomplete++** provides tag autocomplete, LoRA/embedding suggestions, dynamic prompt and wildcard expansion, au
+> L13: This project is built upon and refactored from ComfyUI-Autocomplete-Plus by newtextdoc1111.
 
 ## 星数曲线
 
 ```mermaid
 xychart-beta
     title "michikora/ComfyUI-Autocomplete-Plus-Plus 星数(近 3 点)"
-    x-axis ["2026-11-29", "2026-12-10", "2026-12-28"]
+    x-axis ["2026-11-30", "2026-12-10", "2026-12-29"]
     y-axis "stars" 16 --> 19
     line [17, 18, 18]
 ```
 
-2026-11-29 17 → 2026-12-28 18（+1）
+2026-11-30 17 → 2026-12-29 18（+1）
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-11-18 · 置信度 high · 依据 README sha `beede1a1e3dd` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-29 · 置信度 high · 依据 README sha `ebd3d86c3d58` · [字段定义](../../DATASET.md)*

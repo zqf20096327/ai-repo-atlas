@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "taylanates24/object_detection_and_tracking 星数(近 2 点)"
-    x-axis ["2026-12-24", "2026-12-28"]
+    x-axis ["2026-12-24", "2026-12-29"]
     y-axis "stars" 10 --> 12
     line [11, 11]
 ```
 
-2026-12-24 11 → 2026-12-28 11（+0）
+2026-12-24 11 → 2026-12-29 11（+0）
 
 
 ---

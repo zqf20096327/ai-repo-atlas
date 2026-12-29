@@ -42,13 +42,13 @@
 
 ```mermaid
 xychart-beta
-    title "MHKhan50/kaggle-playground-series 星数(近 2 点)"
-    x-axis ["2026-12-26", "2026-12-28"]
+    title "MHKhan50/kaggle-playground-series 星数(近 3 点)"
+    x-axis ["2026-12-26", "2026-12-28", "2026-12-29"]
     y-axis "stars" 5 --> 9
-    line [6, 8]
+    line [6, 8, 8]
 ```
 
-2026-12-26 6 → 2026-12-28 8（+2）
+2026-12-26 6 → 2026-12-29 8（+2）
 
 
 ---

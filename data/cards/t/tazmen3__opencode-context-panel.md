@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "tazmen3/opencode-context-panel 星数(近 2 点)"
-    x-axis ["2026-12-24", "2026-12-28"]
+    x-axis ["2026-12-24", "2026-12-29"]
     y-axis "stars" 4 --> 6
     line [5, 5]
 ```
 
-2026-12-24 5 → 2026-12-28 5（+0）
+2026-12-24 5 → 2026-12-29 5（+0）
 
 
 ---

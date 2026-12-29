@@ -2,9 +2,9 @@
 
 ⭐ 46 · Python · Apache-2.0 · 推送 2026-12-26 · [GitHub](https://github.com/ProprietaryLegal/Volta-8X-AmPLIfy-DeepSeek-V4.1-Flash-1214-EXL3-8xV100-SXM2-PP2xTP4) · [官网](https://huggingface.co/ProprietaryLegal/Volta-8X-AmPLIfy-DeepSeek-V4.1-Flash-1214-EXL3-8xV100-SXM2-PP2xTP4) · 个人维护
 
-**在 8 张 V100 上运行 DeepSeek-V4.1-Flash 的量化推理部署方案**
+**在 8 张 V100 上本地运行 DeepSeek-V4.1-Flash 量化版**
 
-将 DeepSeek-V4.1-Flash-1214 部署在八张 Tesla V100-SXM2 32GB 卡上的完整构建：混合 4-bit 原版与 EXL3（平均 2.4bpw）的 15,360 个路由专家全部放入显存，采用 PP2xTP4 流水线布局、DSpark 投机解码、4×524K 上下文槽，通过 vLLM 的 SM70 分支（1Cat-vLLM）提供 OpenAI 兼容 API。脚本从 Ubuntu 24.04 起自动安装编译器、Python 包、模型文件并运行冒烟测试；README 附速度表、显存占用与与全精度模型的逐位置 token 一致性对比数据。
+一套脚本与量化模型组合：将 DeepSeek-V4.1-Flash-1214 以自制的 4-bit 与 EXL3 混合量化放入八张 V100-SXM2 32GB 显卡（PP2×TP4），通过 vLLM 的 SM70 分支引擎与 OpenAI 兼容 API 提供服务，支持 524K 上下文与四路并发对话，附投机解码、读入/写出速度与量化保真度对比数据。面向拥有 V100 集群硬件的用户，一条安装脚本完成校验、编译、拉取模型与冒烟测试。
 
 ## 筛选速览
 
@@ -16,20 +16,20 @@
 | 模型依赖 | local-ok | 支持本地模型 |
 | 硬件要求 | — | 无带数字的原话,不猜 |
 | 安装摩擦 | `high` | 编译与系统依赖俱全 |
-| 成熟度 | `idea` | |
+| 成熟度 | — | 结构信号不足 |
 
 ## 能力要点
 
-- 7,449 个专家保留原版 4-bit、7,911 个重编码为 EXL3，按使用频率与误差分配形式
-- 支持 524,288 token 上下文的 4 个并发槽位与显存借用机制
-- vLLM 的 SM70 分支与 79 个自建内核随仓库附带完整源码
-- 提供与全专家原格式模型的 KL 散度与首选 token 一致性量化对比
+- 混合量化：7,449 专家保持原 4-bit，7,911 个以 EXL3 平均 2.4 bit 存储
+- 为 Volta sm_70 编写内核，量化输出与全模型同 token 率均值 95.2%
+- 四个 524,288 token 对话槽位，内存借用机制
+- 提供 speed/quality 测量表格与复现条件说明
 
 ## 适用场景
 
-- 在旧款 V100 服务器上本地运行长上下文大模型
-- 通过 OpenAI 兼容 API 在局域网内提供多路并发对话服务
-- 法律文本场景下的本地化长文档处理（评测含法条与法律问答）
+- 在没有 Hopper/Ampere 新卡的 V100 服务器上本地部署 DeepSeek 长上下文模型
+- 法律文本处理场景下运行本地量化推理服务
+- 复现或研究 EXL3 混合量化与流水线/张量并行部署方案
 
 ## 场景标签
 
@@ -37,22 +37,22 @@
 
 ## 证据(README 行号)
 
-> L1: # Volta 8X AmPLIfy: DeepSeek-V4.1-Flash-1214 on eight V100-SXM2 32 GB cards, every routed expert on the cards (PP2 x
-> L6: experts in card memory (7,449 in the model's own 4-bit format, 7,911 in EXL3 at 2.4 bits a weight on average), four 
-> L127: - Eight V100-SXM2 32 GB cards as two NVLink boards of four. Tensor parallelism stays inside a board; the one pipel
+> L5: DeepSeek-V4.1-Flash-1214 on eight Tesla V100 cards: two pipeline stages of four tensor-parallel cards, all 15,360 ro
+> L7: OpenAI-compatible API. It writes at about 240 tokens a second and reads a 128,000-token prompt in about 11 seconds.
+> L13: The engine is PLI Labs' copy of 1Cat-vLLM, the SM70 fork of vLLM; its whole source
 
 ## 星数曲线
 
 ```mermaid
 xychart-beta
-    title "ProprietaryLegal/Volta-8X-AmPLIfy-DeepSeek-V4.1-Flash-1214-EXL3-8xV100-SXM2-PP2xTP4 星数(近 2 点)"
-    x-axis ["2026-12-27", "2026-12-28"]
+    title "ProprietaryLegal/Volta-8X-AmPLIfy-DeepSeek-V4.1-Flash-1214-EXL3-8xV100-SXM2-PP2xTP4 星数(近 3 点)"
+    x-axis ["2026-12-27", "2026-12-28", "2026-12-29"]
     y-axis "stars" 42 --> 47
-    line [43, 46]
+    line [43, 46, 46]
 ```
 
-2026-12-27 43 → 2026-12-28 46（+3）
+2026-12-27 43 → 2026-12-29 46（+3）
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-26 · 置信度 high · 依据 README sha `074aa6fbbf25` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-29 · 置信度 high · 依据 README sha `3aeedcb214f6` · [字段定义](../../DATASET.md)*

@@ -2,9 +2,9 @@
 
 ⭐ 16 · C# · MIT · 推送 2026-11-18 · [GitHub](https://github.com/elbruno/ElBruno.VibeVoiceTTS) · 个人维护
 
-**.NET 文本转语音库：纯 C# ONNX 推理运行 VibeVoice 模型**
+**.NET 开发者的 C# 本地文本转语音库**
 
-基于 Microsoft VibeVoice-Realtime-0.5B 模型的 .NET 文本转语音库：通过 ONNX Runtime 做纯 C# 推理，运行时无 Python 依赖。支持 GPU 加速（DirectML 适配任意 Windows GPU、CUDA 适配 NVIDIA）并自动回退 CPU；模型与 6 个英文声音预设从 HuggingFace 自动下载（另有实验性多语言支持）。提供流式 PCM 分块输出、依赖注入集成和 Microsoft.Extensions.AI ITextToSpeechClient 适配器。限制：流式输出非渐进生成（SupportsProgressiveGeneration 为 false），长句可能产生伪影，非英语效果不定。
+基于微软 VibeVoice-Realtime-0.5B 的 .NET 文本转语音库，通过 ONNX Runtime 进行原生 C# 推理，运行时无需 Python。支持 DirectML/CUDA GPU 加速并自动回退 CPU，首次使用时从 HuggingFace 自动下载 ONNX 模型与语音预设，提供流式 PCM 分块 API、依赖注入集成及 Microsoft.Extensions.AI ITextToSpeechClient 适配器。限制：模型以英语为主、多语言为实验性；单请求默认限 500 字符；流式接口需先生成完整波形再按序分块输出。
 
 ## 筛选速览
 
@@ -20,16 +20,16 @@
 
 ## 能力要点
 
-- ONNX Runtime 纯 C# 推理，运行时零 Python 依赖
-- DirectML/CUDA GPU 加速，不可用时自动回退 CPU
-- 模型与 6 个声音预设从 HuggingFace 自动下载
-- Microsoft.Extensions.AI ITextToSpeechClient 适配器与流式 PCM 分块 API
+- 纯 C# ONNX Runtime 推理，运行时零 Python 依赖
+- DirectML/CUDA GPU 加速与自动 CPU 回退
+- HuggingFace 模型与 6 个语音预设按需自动下载
+- 流式 PCM 分块 API 与依赖注入/ITextToSpeechClient 集成
 
 ## 适用场景
 
-- 在 .NET 应用中本地生成英文语音，无需 Python 或云服务
-- 通过 Microsoft.Extensions.AI 接口统一接入 TTS 能力
-- Blazor/MAUI 跨平台应用内置离线语音合成
+- 在 .NET 应用中为文本生成语音朗读
+- MAUI 跨平台移动应用内嵌本地 TTS
+- 通过 Blazor/WebAPI 搭建语音合成服务
 
 ## 场景标签
 
@@ -38,21 +38,21 @@
 ## 证据(README 行号)
 
 > L11: A .NET library for text-to-speech synthesis using Microsoft's VibeVoice-Realtime-0.5B — native C# inference via ONN
-> L15: - 🔊 **Natural Text-to-Speech** — High-quality speech synthesis powered by VibeVoice-Realtime-0.5B
 > L17: - 🤖 **Pure C# Inference** — ONNX Runtime, zero Python dependency at runtime
+> L18: - 🚀 **GPU Acceleration** — DirectML (any Windows GPU) and CUDA (NVIDIA) support with automatic CPU fallback
 
 ## 星数曲线
 
 ```mermaid
 xychart-beta
     title "elbruno/ElBruno.VibeVoiceTTS 星数(近 2 点)"
-    x-axis ["2026-11-29", "2026-12-28"]
+    x-axis ["2026-11-30", "2026-12-29"]
     y-axis "stars" 15 --> 17
     line [16, 16]
 ```
 
-2026-11-29 16 → 2026-12-28 16（+0）
+2026-11-30 16 → 2026-12-29 16（+0）
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-10-30 · 置信度 high · 依据 README sha `d06e27dd8f92` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-29 · 置信度 high · 依据 README sha `30a2eb207496` · [字段定义](../../DATASET.md)*

@@ -46,13 +46,13 @@
 
 ```mermaid
 xychart-beta
-    title "marcuslong0618/JarvisAI-public 星数(近 2 点)"
-    x-axis ["2026-12-10", "2026-12-28"]
+    title "marcuslong0618/JarvisAI-public 星数(近 3 点)"
+    x-axis ["2026-12-10", "2026-12-28", "2026-12-29"]
     y-axis "stars" 3 --> 6
-    line [4, 5]
+    line [4, 5, 5]
 ```
 
-2026-12-10 4 → 2026-12-28 5（+1）
+2026-12-10 4 → 2026-12-29 5（+1）
 
 
 ---

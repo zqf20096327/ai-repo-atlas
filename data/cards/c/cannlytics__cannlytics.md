@@ -46,13 +46,13 @@
 
 ```mermaid
 xychart-beta
-    title "cannlytics/cannlytics 星数(近 2 点)"
-    x-axis ["2026-11-29", "2026-12-28"]
+    title "cannlytics/cannlytics 星数(近 3 点)"
+    x-axis ["2026-11-30", "2026-12-28", "2026-12-29"]
     y-axis "stars" 84 --> 87
-    line [85, 86]
+    line [85, 86, 86]
 ```
 
-2026-11-29 85 → 2026-12-28 86（+1）
+2026-11-30 85 → 2026-12-29 86（+1）
 
 
 ---

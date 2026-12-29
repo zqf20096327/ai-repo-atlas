@@ -44,13 +44,13 @@
 
 ```mermaid
 xychart-beta
-    title "Amey-Thakur/DEEPFAKE-AUDIO 星数(近 4 点)"
-    x-axis ["2026-11-29", "2026-11-30", "2026-12-03", "2026-12-28"]
-    y-axis "stars" 76 --> 81
-    line [77, 79, 80, 80]
+    title "Amey-Thakur/DEEPFAKE-AUDIO 星数(近 3 点)"
+    x-axis ["2026-11-30", "2026-12-03", "2026-12-29"]
+    y-axis "stars" 78 --> 81
+    line [79, 80, 80]
 ```
 
-2026-11-29 77 → 2026-12-28 80（+3）
+2026-11-30 79 → 2026-12-29 80（+1）
 
 
 ---

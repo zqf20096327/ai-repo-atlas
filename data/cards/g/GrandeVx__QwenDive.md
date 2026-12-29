@@ -41,6 +41,18 @@ C++/CUDA 编写的实验性推理运行时，面向 NVIDIA GB10（DGX Spark）�
 > L7: Mac capture and SSH transport feed separate speech and vision encoders, then one ordered decoder on GB10.
 > L17: The client, transport and replay tools can carry over to another model. The encoder graphs, token conventions and d
 
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "GrandeVx/QwenDive 星数(近 2 点)"
+    x-axis ["2026-12-28", "2026-12-29"]
+    y-axis "stars" 3 --> 5
+    line [4, 4]
+```
+
+2026-12-28 4 → 2026-12-29 4（+0）
+
 
 ---
 *卡片 v1 · prompt 1.4 · 生成 2026-12-27 · 置信度 high · 依据 README sha `55bc2e1075c0` · [字段定义](../../DATASET.md)*

@@ -42,6 +42,18 @@ Mote 是在 Windows 10/11 与 Linux x64 上全离线运行的桌面应用，单�
 > L6: Chat, study and code with local models, ask about images, talk with your voice, and create pictures and speech, all 
 > L49: - Tap the mic or press Ctrl+M and speak. The built-in Whisper model transcribes on your PC, with voice commands suc
 
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "zamin-naqvi/mote 星数(近 2 点)"
+    x-axis ["2026-12-28", "2026-12-29"]
+    y-axis "stars" 2 --> 4
+    line [3, 3]
+```
+
+2026-12-28 3 → 2026-12-29 3（+0）
+
 
 ---
 *卡片 v1 · prompt 1.4 · 生成 2026-12-27 · 置信度 high · 依据 README sha `af00f08b6e2f` · [字段定义](../../DATASET.md)*

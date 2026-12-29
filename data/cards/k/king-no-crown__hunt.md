@@ -40,6 +40,18 @@
 > L6: **hunt-skill is a Claude Code skill for reproducing and localizing device-feature bugs on firewall / gateway applian
 > L35: ## 3. Gates: 1 archive frontier + 4 state-machine gates (hard gates)
 
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "king-no-crown/hunt 星数(近 2 点)"
+    x-axis ["2026-12-28", "2026-12-29"]
+    y-axis "stars" 6 --> 8
+    line [7, 7]
+```
+
+2026-12-28 7 → 2026-12-29 7（+0）
+
 
 ---
 *卡片 v1 · prompt 1.4 · 生成 2026-12-27 · 置信度 high · 依据 README sha `0059a3e02b19` · [字段定义](../../DATASET.md)*

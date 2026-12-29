@@ -41,6 +41,18 @@ Node.js 24 零依赖的本地回环代理（默认 127.0.0.1:4141），将 OpenA
 > L23: - **Automatic cooldown, circuit breaker & hedging** — when Provider 1 returns `429`/`5xx`, times out, or fails befo
 > L71: |`openrouter`|Remote|OpenAI|`OPENROUTER_API_KEY`|openrouter.ai/keys|Enforces `:free` slug and numeric zero pricing|
 
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "AryanPatelx/free-model-aggregator 星数(近 2 点)"
+    x-axis ["2026-12-28", "2026-12-29"]
+    y-axis "stars" 32 --> 34
+    line [33, 33]
+```
+
+2026-12-28 33 → 2026-12-29 33（+0）
+
 
 ---
 *卡片 v1 · prompt 1.4 · 生成 2026-12-27 · 置信度 high · 依据 README sha `9ac5682e897d` · [字段定义](../../DATASET.md)*

@@ -41,6 +41,18 @@
 > L114: Holm v1.3.0 turns your local Mac app into a zero-network native UI surface for external AI coding agents:
 > L119: - **Strict 15-Tool Whitelist & Official MCP Registry (`server.json`)**: `holm mcp` exposes **15 tools** (6 read-on
 
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "tony-sha/holm 星数(近 2 点)"
+    x-axis ["2026-12-28", "2026-12-29"]
+    y-axis "stars" 3 --> 5
+    line [4, 4]
+```
+
+2026-12-28 4 → 2026-12-29 4（+0）
+
 
 ---
 *卡片 v1 · prompt 1.4 · 生成 2026-12-27 · 置信度 mid · 依据 README sha `3dfda71b0b81` · [字段定义](../../DATASET.md)*

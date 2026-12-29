@@ -46,12 +46,12 @@ UH 是本地运行的 agent harness，包含 agent 循环（run_turn 执行模�
 ```mermaid
 xychart-beta
     title "Antoine-Thomas/UH-Universal-Harness 星数(近 3 点)"
-    x-axis ["2026-11-29", "2026-12-15", "2026-12-28"]
+    x-axis ["2026-11-30", "2026-12-15", "2026-12-29"]
     y-axis "stars" 20 --> 24
     line [21, 23, 23]
 ```
 
-2026-11-29 21 → 2026-12-28 23（+2）
+2026-11-30 21 → 2026-12-29 23（+2）
 
 
 ---

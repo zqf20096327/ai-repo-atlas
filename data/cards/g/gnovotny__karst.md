@@ -42,6 +42,18 @@ Karst 是一个实验性 AI 构建器与平台，用于构建全栈 Web 应用�
 > L20: With Karst, you continuously reshape the application while it runs. Agents author TypeScript and Solid 2.0 through 
 > L43: - **Browser sandbox:** the entire builder runs in your browser, with no installation or
 
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "gnovotny/karst 星数(近 2 点)"
+    x-axis ["2026-12-28", "2026-12-29"]
+    y-axis "stars" 2 --> 4
+    line [3, 3]
+```
+
+2026-12-28 3 → 2026-12-29 3（+0）
+
 
 ---
 *卡片 v1 · prompt 1.4 · 生成 2026-12-27 · 置信度 high · 依据 README sha `7d3e656b4d90` · [字段定义](../../DATASET.md)*

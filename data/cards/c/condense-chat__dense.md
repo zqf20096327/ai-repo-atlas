@@ -2,9 +2,9 @@
 
 ⭐ 16 · Rust · MIT · 推送 2026-12-21 · [GitHub](https://github.com/condense-chat/dense) · [官网](https://condense.chat) · 组织维护
 
-**压缩编码 agent 上下文的 CLI 代理：为 Claude Code 等省 token**
+**给 Claude Code/Codex 等 coding agent 压缩上下文、省 token 的 CLI 代理**
 
-dense 是 Condense 的开源 CLI：启动 Claude Code、Codex 或 OpenCode 编码 agent，并将其模型请求路由到 Condense 托管的压缩代理，压缩会话中重复的文件读取、diff 与测试日志等上下文。支持按需启动（dense claude 等）或持久接管（dense persist）惯用启动命令；提供 dense info/usage 查看每会话及累计的 token 与成本节省。工作依赖 Condense 托管代理并需登录，请求内容默认闲置 7 天后删除。
+开源 CLI，启动用户已有的 coding agent（Claude Code、Codex、OpenCode、Kimchi），并把模型请求经 Condense 托管压缩代理路由，合并重复发送的文件读取、diff 与测试日志，按会话展示 token 节省与费用估算。安装器自动检测已装 agent 并可同时接管 Claude Desktop 与 Codex 桌面应用；提供 dense info/usage/doctor 等命令查看节省与诊断；依赖浏览器登录 Condense 账号，默认会话内容七天不活跃后删除。
 
 ## 筛选速览
 
@@ -20,16 +20,16 @@ dense 是 Condense 的开源 CLI：启动 Claude Code、Codex 或 OpenCode 编�
 
 ## 能力要点
 
-- 通过托管压缩代理路由编码 agent 的模型请求
-- 支持 Claude Code、Codex、OpenCode 三种 agent
-- dense info/usage 输出每会话与累计 token 节省及成本估算
-- 提供离线 benchmark 回放脚本（minmax-bench）
+- 通过托管压缩代理路由 Claude Code/Codex/OpenCode/Kimchi 的模型请求
+- 基准重放：11,712 轮会话输入 token 减少 72.7%，估算成本 $861.28→$312.20
+- dense persist 可让常用启动命令默认走压缩路由，并可卸载恢复
+- /dense:info 与 dense info 查看会话及累计 token 节省与费用估算
 
 ## 适用场景
 
-- 长调试会话中减少重复上下文发送以节省 token
-- 在 Claude 订阅额度内查看压缩带来的用量差异
-- 按需或持久地让既有编码 agent 走压缩代理
+- 长时间调试会话中减少重复上下文发送、降低模型开销
+- 在 Claude 订阅额度内完成更多工作量并查看估算节省
+- 复现离线基准重放报告，比较压缩前后的 token 计费
 
 ## 场景标签
 
@@ -37,21 +37,22 @@ dense 是 Condense 的开源 CLI：启动 Claude Code、Codex 或 OpenCode 编�
 
 ## 证据(README 行号)
 
-> L5: **Use fewer tokens in Claude Code, Codex, and OpenCode.** A long debugging session can send the same file reads, dif
-> L37: Try a task you can verify. For example, open a project with a failing test and ask the agent to find the cause, fix
+> L5: **Use fewer tokens in Claude Code, Codex, OpenCode, and Kimchi.** A long debugging session can send the same file re
+> L43: `dense kimchi` routes any OpenAI- or Anthropic-compatible provider Kimchi has, for that one process. That includes 
+> L45: - **Not routed:** native Gemini and Vertex, AWS Bedrock, the ChatGPT subscription rows, and local or `http` endpoin
 
 ## 星数曲线
 
 ```mermaid
 xychart-beta
     title "condense-chat/dense 星数(近 2 点)"
-    x-axis ["2026-11-29", "2026-12-28"]
+    x-axis ["2026-11-30", "2026-12-29"]
     y-axis "stars" 15 --> 17
     line [16, 16]
 ```
 
-2026-11-29 16 → 2026-12-28 16（+0）
+2026-11-30 16 → 2026-12-29 16（+0）
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-11-18 · 置信度 high · 依据 README sha `9701521a876c` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-29 · 置信度 high · 依据 README sha `a84b0e7398bf` · [字段定义](../../DATASET.md)*

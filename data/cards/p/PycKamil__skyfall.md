@@ -41,6 +41,18 @@
 > L40: run on the Apple Neural Engine through LiteRT-LM and Gemma 4 E2B; vision
 > L51:  reject hosted inference.
 
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "PycKamil/skyfall 星数(近 2 点)"
+    x-axis ["2026-12-28", "2026-12-29"]
+    y-axis "stars" 3135 --> 3137
+    line [3136, 3136]
+```
+
+2026-12-28 3,136 → 2026-12-29 3,136（+0）
+
 
 ---
 *卡片 v1 · prompt 1.4 · 生成 2026-12-27 · 置信度 mid · 依据 README sha `0187278daf69` · [字段定义](../../DATASET.md)*

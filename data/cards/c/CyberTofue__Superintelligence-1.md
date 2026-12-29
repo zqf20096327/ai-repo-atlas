@@ -44,13 +44,13 @@
 
 ```mermaid
 xychart-beta
-    title "CyberTofue/Superintelligence-1 星数(近 2 点)"
-    x-axis ["2026-12-27", "2026-12-28"]
+    title "CyberTofue/Superintelligence-1 星数(近 3 点)"
+    x-axis ["2026-12-27", "2026-12-28", "2026-12-29"]
     y-axis "stars" 110 --> 297
-    line [125, 282]
+    line [125, 282, 282]
 ```
 
-2026-12-27 125 → 2026-12-28 282（+157）
+2026-12-27 125 → 2026-12-29 282（+157）
 
 
 ---

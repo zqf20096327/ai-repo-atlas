@@ -45,13 +45,13 @@
 
 ```mermaid
 xychart-beta
-    title "topapothecarycanal/ai--manus2.0 星数(近 3 点)"
-    x-axis ["2026-11-29", "2026-11-30", "2026-12-28"]
-    y-axis "stars" 206 --> 381
-    line [367, 220, 220]
+    title "topapothecarycanal/ai--manus2.0 星数(近 2 点)"
+    x-axis ["2026-11-30", "2026-12-29"]
+    y-axis "stars" 219 --> 221
+    line [220, 220]
 ```
 
-2026-11-29 367 → 2026-12-28 220（-147）
+2026-11-30 220 → 2026-12-29 220（+0）
 
 
 ---

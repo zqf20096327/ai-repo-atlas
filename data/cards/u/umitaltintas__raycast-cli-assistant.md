@@ -47,12 +47,12 @@ Raycast 扩展，把用户的请求转发到本机已安装并登录的 Claude C
 ```mermaid
 xychart-beta
     title "umitaltintas/raycast-cli-assistant 星数(近 2 点)"
-    x-axis ["2026-11-29", "2026-12-28"]
+    x-axis ["2026-11-30", "2026-12-29"]
     y-axis "stars" 23 --> 25
     line [24, 24]
 ```
 
-2026-11-29 24 → 2026-12-28 24（+0）
+2026-11-30 24 → 2026-12-29 24（+0）
 
 
 ---

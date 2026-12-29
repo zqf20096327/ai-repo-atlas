@@ -40,6 +40,18 @@
 > L6: Aethra is an AI-powered document assistant built with Python, Streamlit, Sentence Transformers, and Groq. It allows 
 > L43: |LLM Inference|Groq API|
 
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "Tarikh792/Aethra 星数(近 2 点)"
+    x-axis ["2026-12-28", "2026-12-29"]
+    y-axis "stars" 2 --> 4
+    line [3, 3]
+```
+
+2026-12-28 3 → 2026-12-29 3（+0）
+
 
 ---
 *卡片 v1 · prompt 1.4 · 生成 2026-12-27 · 置信度 high · 依据 README sha `a87455405a56` · [字段定义](../../DATASET.md)*

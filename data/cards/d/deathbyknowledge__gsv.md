@@ -46,13 +46,13 @@ Ship 是开源个人 AI agent，用户通过 web 应用、Desktop、gsv CLI 或�
 
 ```mermaid
 xychart-beta
-    title "deathbyknowledge/gsv 星数(近 4 点)"
-    x-axis ["2026-11-29", "2026-11-30", "2026-12-10", "2026-12-28"]
-    y-axis "stars" 133 --> 137
-    line [134, 135, 136, 136]
+    title "deathbyknowledge/gsv 星数(近 3 点)"
+    x-axis ["2026-11-30", "2026-12-10", "2026-12-29"]
+    y-axis "stars" 134 --> 137
+    line [135, 136, 136]
 ```
 
-2026-11-29 134 → 2026-12-28 136（+2）
+2026-11-30 135 → 2026-12-29 136（+1）
 
 
 ---

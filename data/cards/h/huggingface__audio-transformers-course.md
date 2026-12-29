@@ -43,13 +43,13 @@ Hugging Face 官方维护的音频 Transformers 课程内容仓库：讲解将 T
 
 ```mermaid
 xychart-beta
-    title "huggingface/audio-transformers-course 星数(近 6 点)"
-    x-axis ["2026-11-29", "2026-11-30", "2026-12-09", "2026-12-13", "2026-12-18", "2026-12-28"]
-    y-axis "stars" 537 --> 543
-    line [538, 539, 540, 541, 542, 542]
+    title "huggingface/audio-transformers-course 星数(近 5 点)"
+    x-axis ["2026-11-30", "2026-12-09", "2026-12-13", "2026-12-18", "2026-12-29"]
+    y-axis "stars" 538 --> 543
+    line [539, 540, 541, 542, 542]
 ```
 
-2026-11-29 538 → 2026-12-28 542（+4）
+2026-11-30 539 → 2026-12-29 542（+3）
 
 
 ---

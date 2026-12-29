@@ -2,9 +2,9 @@
 
 ⭐ 16 · TypeScript · MIT · 推送 2026-12-19 · [GitHub](https://github.com/Borys520/gpt-image-2-mcp) · 个人维护
 
-**把 OpenAI gpt-image-2 图像生成/编辑暴露给 MCP 客户端的服务器**
+**将 OpenAI GPT 图像模型经 MCP 暴露给客户端的服务器**
 
-TypeScript 编写的 MCP server，向 Claude Desktop、Claude Code、Cursor 等 MCP 客户端提供六个工具：单次文生图、最多 8 张参考图（可带 mask）的单次编辑，以及多轮迭代编辑会话（上一轮输出自动作为下一轮输入）。每次生成保存到磁盘并以内联 ImageContent 返回给调用方模型，同时输出 token 用量与估算费用。需要 Node.js ≥ 22 和有 gpt-image-2 权限的 OpenAI API key；编辑走 /v1/images/edits，保留 Responses API 回退路由；会话仅存内存、重启即失；无硬性消费限额。
+一个 MCP 服务器，把 OpenAI 的 GPT Image 系列模型接入任意 MCP 客户端。提供 6 个工具：文生图、带参考图（最多 8 张）的图像编辑、多轮迭代编辑会话管理等；每次调用可指定模型版本，生成结果保存到磁盘并内联返回，附带 token 用量与成本估算。要求 Node.js ≥ 22 与 OpenAI API key；编辑请求默认走 /v1/images/edits 端点，失败时自动回退到 Responses API 路由。编辑会话仅存内存，服务器重启即失效。
 
 ## 筛选速览
 
@@ -20,16 +20,16 @@ TypeScript 编写的 MCP server，向 Claude Desktop、Claude Code、Cursor 等 
 
 ## 能力要点
 
-- 六工具：generate/edit_image 与多轮迭代编辑会话（start/continue/end/list）
-- 生成图保存磁盘并以 ImageContent 内联返回，附 token 用量与费用估算
-- 支持透明背景、自定义尺寸（16 倍数、≤3840px 边、1:3 宽高比）并前置校验
-- 编辑调用直连 /v1/images/edits，保留 Responses API 自动回退（可强制固定）
+- 6 个工具覆盖文生图、参考图编辑与多轮迭代编辑会话
+- 生成图像落盘保存并内联返回，附带用量与成本估算
+- 编辑请求带回退路由机制，端点 400 时自动切到 Responses API
+- 支持透明背景、自定义尺寸校验（调用前本地检查避免无效请求）
 
 ## 适用场景
 
-- 在 Claude Desktop/Cursor 等客户端里直接调用 gpt-image-2 生成图片
-- 基于参考图做多轮迭代式图像精修
-- 在 MCP Inspector 中交互测试图像生成工具
+- 在 Claude Desktop / Cursor 等客户端里直接生成图像
+- 对草图或参考图做多轮迭代式修改
+- 团队需要统一管理生成图像的落盘目录与项目隔离
 
 ## 场景标签
 
@@ -37,22 +37,21 @@ TypeScript 编写的 MCP server，向 Claude Desktop、Claude Code、Cursor 等 
 
 ## 证据(README 行号)
 
-> L3: An MCP server that exposes OpenAI's **gpt-image-2** (released 2026-04-21) to any MCP client — Claude Desktop, Claude
-> L9: |`generate_image`|text → image|
-> L20: - Node.js ≥ 22 (required by `openai` v7)
+> L3: An MCP server that exposes OpenAI's **GPT Image** models to any MCP client — Claude Desktop, Claude Code, Cursor, MC
+> L25: Six tools:
 
 ## 星数曲线
 
 ```mermaid
 xychart-beta
     title "Borys520/gpt-image-2-mcp 星数(近 4 点)"
-    x-axis ["2026-11-29", "2026-12-04", "2026-12-22", "2026-12-28"]
+    x-axis ["2026-11-30", "2026-12-04", "2026-12-22", "2026-12-29"]
     y-axis "stars" 13 --> 17
     line [14, 15, 16, 16]
 ```
 
-2026-11-29 14 → 2026-12-28 16（+2）
+2026-11-30 14 → 2026-12-29 16（+2）
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-10-31 · 置信度 mid · 依据 README sha `387f897b7a2d` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-29 · 置信度 high · 依据 README sha `182e4e8da90e` · [字段定义](../../DATASET.md)*

@@ -42,6 +42,18 @@
 > L11: built on LangGraph
 > L67: tempergraph is an opinionated Python engine on LangGraph that builds the practices of careful AI engineering into t
 
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "dbr0vskyi/tempergraph 星数(近 2 点)"
+    x-axis ["2026-12-28", "2026-12-29"]
+    y-axis "stars" 2 --> 4
+    line [3, 3]
+```
+
+2026-12-28 3 → 2026-12-29 3（+0）
+
 
 ---
 *卡片 v1 · prompt 1.4 · 生成 2026-12-27 · 置信度 high · 依据 README sha `62ffc1fe0247` · [字段定义](../../DATASET.md)*

@@ -2,9 +2,9 @@
 
 ⭐ 15 · TypeScript · MIT · 推送 2026-12-24 · [GitHub](https://github.com/lacymorrow/paperclip-plugin-agent-usage) · [官网](https://www.npmjs.com/package/paperclip-plugin-agent-usage) · 个人维护
 
-**Paperclip 插件：追踪 Claude 用量配额，供 agent 自查余量**
+**Paperclip 插件：追踪 AI 提供商用量配额并暴露给 agent**
 
-Paperclip（AI agent 平台）的插件，通过 OAuth usage API 与 CLI 回退定时轮询 Claude（Anthropic）配额数据，提供仪表盘组件、用量详情页与重置时间展示。向 agent 暴露 get-usage / get-usage-summary 两个工具，使其在执行高消耗操作前可自查剩余额度并自行节流。OAuth 凭据从 ~/.claude 或 macOS Keychain 自动检测，令牌生命周期由 Paperclip 管理。安装经 Paperclip 插件管理器 UI 或 REST API；目前仅支持 Claude，其他 provider 在规划中。
+面向 Paperclip 平台的插件，追踪 AI 提供商的用量配额，在仪表盘以色条展示会话/每周/按模型的用量，提供详细用量页与按 agent 的 token 消耗排名。向 agent 暴露 get-usage 等工具供其在发起开销前查询剩余容量。每 15 分钟轮询，自动从 ~/.claude 或 macOS Keychain 检测 OAuth 令牌，API 失败时可回退到 CLI 读取。通过 Paperclip 插件管理器或 REST API 安装，以 npm 包分发。
 
 ## 筛选速览
 
@@ -20,16 +20,16 @@ Paperclip（AI agent 平台）的插件，通过 OAuth usage API 与 CLI 回退�
 
 ## 能力要点
 
-- 仪表盘组件与用量详情页，含按模型配额条与重置时间
-- get-usage / get-usage-summary agent 工具，支持 agent 自节流
-- 每 15 分钟可配置的定时轮询
-- OAuth 凭据自动检测（~/.claude 或 macOS Keychain）
+- 仪表盘用量条形图与详细用量页、配额重置时间
+- get-usage / get-usage-summary / get-agent-usage 三个 agent 工具
+- 按 agent 的 token 用量排名，读取宿主 core 表但不自存数据
+- OAuth 令牌自动检测（~/.claude、Keychain、密钥引用）与 CLI 回退
 
 ## 适用场景
 
-- 在 agent 执行高消耗调用前查询剩余配额
-- 在仪表盘中查看 Claude 会话/每周/按模型用量
-- 追踪各配额窗口的重置时间
+- agent 在执行昂贵调用前自查剩余配额
+- 管理多个 agent 时查看谁消耗了订阅额度
+- 在仪表盘上监控配额窗口重置时间
 
 ## 场景标签
 
@@ -38,20 +38,20 @@ Paperclip（AI agent 平台）的插件，通过 OAuth usage API 与 CLI 回退�
 ## 证据(README 行号)
 
 > L17: A Paperclip plugin that tracks AI provider usage quotas and exposes real-time data to your agents and the dashboard
-> L23: - **Agent tools** — `get-usage` and `get-usage-summary` so agents can self-throttle
+> L191: - Paperclip — the AI agent platform this plugin extends.
 
 ## 星数曲线
 
 ```mermaid
 xychart-beta
     title "lacymorrow/paperclip-plugin-agent-usage 星数(近 3 点)"
-    x-axis ["2026-11-29", "2026-12-16", "2026-12-28"]
+    x-axis ["2026-11-30", "2026-12-16", "2026-12-29"]
     y-axis "stars" 13 --> 16
     line [14, 15, 15]
 ```
 
-2026-11-29 14 → 2026-12-28 15（+1）
+2026-11-30 14 → 2026-12-29 15（+1）
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-11-01 · 置信度 mid · 依据 README sha `76995fe06b60` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-29 · 置信度 high · 依据 README sha `3fe56ba2e99b` · [字段定义](../../DATASET.md)*

@@ -41,6 +41,18 @@
 > L23: Callback is an app for your own Mac, Windows or Linux computer. It finds jobs on companies' own hiring pages, reads
 > L57: - **A paid Claude plan.** Callback does its thinking with Claude Code, signed in as you. It uses your plan's limits
 
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "getcallback/callback 星数(近 2 点)"
+    x-axis ["2026-12-28", "2026-12-29"]
+    y-axis "stars" 2 --> 4
+    line [3, 3]
+```
+
+2026-12-28 3 → 2026-12-29 3（+0）
+
 
 ---
 *卡片 v1 · prompt 1.4 · 生成 2026-12-27 · 置信度 high · 依据 README sha `cfa594cb31be` · [字段定义](../../DATASET.md)*

@@ -41,6 +41,18 @@
 > L54: - 🔌 **20 LLM providers** — OpenAI, Anthropic, Gemini, Groq, local Ollama/LM Studio/vLLM, … with an **install-time k
 > L65: A headset **shell** (rendering + input) and an AI **brain** (reasoning) are fully decoupled across one
 
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "sumitaich1998/jarvisvr 星数(近 2 点)"
+    x-axis ["2026-12-28", "2026-12-29"]
+    y-axis "stars" 9 --> 11
+    line [10, 10]
+```
+
+2026-12-28 10 → 2026-12-29 10（+0）
+
 
 ---
 *卡片 v1 · prompt 1.4 · 生成 2026-12-27 · 置信度 high · 依据 README sha `9c98c7e677fa` · [字段定义](../../DATASET.md)*

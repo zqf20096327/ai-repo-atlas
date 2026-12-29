@@ -42,6 +42,18 @@ pi-basalt 是 Pi 编码代理的扩展包，将 Pi 连接到本地或远程 Basa
 > L22: You need Pi, Node.js **22.18 or later**, and a running Basalt server. The extension has no external runtime depende
 > L27: pi install npm:pi-basalt
 
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "PierpaoloPernici/pi-basalt 星数(近 2 点)"
+    x-axis ["2026-12-28", "2026-12-29"]
+    y-axis "stars" 5 --> 7
+    line [6, 6]
+```
+
+2026-12-28 6 → 2026-12-29 6（+0）
+
 
 ---
 *卡片 v1 · prompt 1.4 · 生成 2026-12-27 · 置信度 high · 依据 README sha `22ae92e90135` · [字段定义](../../DATASET.md)*

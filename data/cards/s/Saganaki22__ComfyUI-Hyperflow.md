@@ -45,12 +45,12 @@ ComfyUI 自定义节点包，将 HyperFlow（Video Rebirth 的 8 步 MiniMax-H3 
 ```mermaid
 xychart-beta
     title "Saganaki22/ComfyUI-Hyperflow 星数(近 4 点)"
-    x-axis ["2026-11-29", "2026-12-05", "2026-12-27", "2026-12-28"]
+    x-axis ["2026-11-30", "2026-12-05", "2026-12-27", "2026-12-29"]
     y-axis "stars" 68 --> 71
     line [70, 69, 70, 70]
 ```
 
-2026-11-29 70 → 2026-12-28 70（+0）
+2026-11-30 70 → 2026-12-29 70（+0）
 
 
 ---

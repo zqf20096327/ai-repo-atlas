@@ -41,6 +41,18 @@
 > L36: |`nba_predictor/models.py`|All model types behind one interface|
 > L38: |`nba_predictor/player_models.py`|Models that see only the expected players, including a graph network|
 
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "RohanPankaj/NBA-Prediction 星数(近 2 点)"
+    x-axis ["2026-12-28", "2026-12-29"]
+    y-axis "stars" 12 --> 14
+    line [13, 13]
+```
+
+2026-12-28 13 → 2026-12-29 13（+0）
+
 
 ---
 *卡片 v1 · prompt 1.4 · 生成 2026-12-27 · 置信度 high · 依据 README sha `5ee7916a06f1` · [字段定义](../../DATASET.md)*

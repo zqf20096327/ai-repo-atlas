@@ -2,9 +2,9 @@
 
 ⭐ 19 · TypeScript · NOASSERTION · 推送 2026-12-27 · [GitHub](https://github.com/AgenticFlowX/agenticflowx) · [官网](https://agenticflowx.github.io) · 组织维护
 
-**VS Code 内的 AI 编码扩展：聊天优先，需要时可加规格化流程**
+**面向开发者的 VS Code AI 编码工作流扩展，带规格驱动开发**
 
-一个 VS Code 扩展，以普通聊天助手形态起步，提供文件上下文引用、右键编辑器操作（解释、审查、生成测试等）与模型切换；当工作需要留痕时，切换到 Spec 模式进行规格驱动开发，按 Dash/Sprint/Full spec 三种规模生成带稳定 ID（FR-N、DES-*）的 spec/design/tasks/journal 文档，含审批门与可追溯链接。另提供可搜索的会话历史、实验性项目画布（Blueprint，默认关闭）与带质量提示的 Markdown 预览。支持 VS Code、VSCodium、Windsurf 等编辑器。
+AgenticFlowX 是一个 VS Code 扩展，以聊天方式为入口进行 AI 编码：默认提供文件上下文、右键编辑器操作、模型切换与追问；当变更需要可追溯性时，切换到 Spec 模式，在仓库内维护需求、设计、任务、审批、日志等规格文件，支持 Dash/Sprint/Full spec 三种规格形态与 ID 锚点（FR-N、DES-*）。支持 Code/Explore/Spec 三种模式、实验性项目画布（默认关闭）与 SDD Studio 看板。通过 VS Code Marketplace 或 Open VSX 安装，支持 VS Code、VSCodium、Windsurf 等分支。
 
 ## 筛选速览
 
@@ -20,20 +20,20 @@
 
 ## 能力要点
 
-- Code/Explore/Spec 三模式共享同一聊天框，Explore 强制只读
-- 规格文档带稳定 ID 与 @see 回链，支持按序审批与降级机制
-- Dash/Sprint/Full spec 三种规格规模可向上拆分（graduate）
-- 历史会话可搜索、导出，可复制 recap 移交其他 agent
+- Code/Explore/Spec 三模式聊天，Explore 为强制只读
+- 规格驱动开发：Dash/Sprint/Full spec 三种形态与稳定 ID 锚点
+- AFX Previewer 提供 Quality Pulse 文档质量检查与精修建议
+- SDD Studio 看板展示规格、审批与工作会话证据
 
 ## 适用场景
 
-- 在 VS Code 里用聊天方式完成日常编码、解释与测试生成
-- 为需要留痕的改动生成规格、设计与任务文档并走审批
-- 把会话 recap 移交给另一个 agent 或新窗口继续工作
+- 在 VS Code 中用对话方式实现、调试和评审代码
+- 为需要留痕的功能生成需求/设计/任务规格文档
+- 跨会话追踪 AI 编码的审批与实现证据
 
 ## 场景标签
 
-`AI 助手` `代码生成` `代码审查` · 领域:编码与开发
+`编码 Agent` `代码审查` · 领域:编码与开发
 
 ## 证据(README 行号)
 
@@ -45,13 +45,13 @@
 ```mermaid
 xychart-beta
     title "AgenticFlowX/agenticflowx 星数(近 2 点)"
-    x-axis ["2026-11-29", "2026-12-28"]
+    x-axis ["2026-11-30", "2026-12-29"]
     y-axis "stars" 18 --> 20
     line [19, 19]
 ```
 
-2026-11-29 19 → 2026-12-28 19（+0）
+2026-11-30 19 → 2026-12-29 19（+0）
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-21 · 置信度 mid · 依据 README sha `42985d88f645` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-29 · 置信度 mid · 依据 README sha `b5dfda5b58b8` · [字段定义](../../DATASET.md)*

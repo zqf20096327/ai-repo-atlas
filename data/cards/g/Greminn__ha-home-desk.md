@@ -2,9 +2,9 @@
 
 ⭐ 16 · Python · MIT · 推送 2026-11-21 · [GitHub](https://github.com/Greminn/ha-home-desk) · [官网](https://greminn.github.io/ha-home-desk/) · 个人维护
 
-**Home Assistant 内的家庭工单系统，AI 可选辅助**
+**Home Assistant 内的家务工单系统，AI 可辅助处理**
 
-以 Home Assistant 自定义集成形式提供的家庭事务工单/helpdesk 系统：家庭成员、AI agent 与 Home Assistant 自身（如 Repairs）可发起工单，覆盖 Inbox/Working/Ideas/Completed 生命周期、优先级、类别、标签与照片/语音报告（语音转写由 Home Assistant 的 speech-to-text 完成）。AI 为可选功能：Review With AI 让所选 AI 给出建议但不能改动任何内容，Queue 可将工单交给用户自运行的 AI agent，设置中有总开关可完全关闭 AI。通过 HACS 自定义仓库或手动复制 custom_components 安装，前端构建产物已提交、无需编译。作者声明为 pre-release，界面可能变动。
+运行在 Home Assistant 内部的 helpdesk/工单集成：家庭成员、AI agent、Home Assistant 自动化均可提交工单，按 New/In Progress/Resolved/Closed 生命周期流转，支持 GitHub 风格标签、分类、优先级与搜索排序。Home Assistant Repairs 会自动生成并自动关闭工单；家庭成员可通过带照片和语音的表单报告（语音经 HA 语音转文字）。AI 功能可选且有总开关：Review With AI 仅给建议不可改动，Queue 交给用户自运行的 AI agent。服务返回真实数据供自动化调用。
 
 ## 筛选速览
 
@@ -16,42 +16,43 @@
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |
 | 安装摩擦 | `low` | 无编译、无系统依赖或容器化 |
-| 成熟度 | `idea` | |
+| 成熟度 | — | 结构信号不足 |
 
 ## 能力要点
 
-- Home Assistant Repairs 自动转为工单并在修复后自动关闭
-- AI 仅建议不改动（Review With AI），且可通过总开关完全关闭
-- 家庭成员可用照片与语音报告问题，语音由 Home Assistant speech-to-text 转写
-- 提供 home_desk.list_tickets 等服务供助手/自动化读取与处理工单
+- 工单生命周期自动流转，Repairs 工单自动生成并随修复自动关闭
+- 家庭成员报告表单支持照片与语音（经 Home Assistant 语音转文字）
+- AI 可选且有总开关：Review With AI 仅建议，Queue 交给自运行 agent
+- 服务接口返回数据，供 AI 助手与自动化读写工单
 
 ## 适用场景
 
-- 把家里坏掉的东西和家庭成员的请求记录成带完整历史的工单
-- 让 AI 对工单给出第二意见或接手排队处理
-- 工单变化时通过事件触发手机通知自动化
+- 把家里待修的东西、家人的请求和以后的想法统一记录成工单跟进
+- 让家庭 AI 助手读取和处理家务工单
+- 将 Home Assistant Repairs 自动转为可跟踪的工单
+- 让不会操作 HA 的家人通过简单表单提交带照片语音的报告
 
 ## 场景标签
 
- · 领域:智能家居/家庭自动化
+ · 领域:智能家居/工单管理
 
 ## 证据(README 行号)
 
-> L19: - **AI that advises first.** **Review With AI** asks the AI you chose in Settings to look at a ticket and say what 
-> L20: - **AI is optional and has a master switch.** Turn off **Use AI** in Settings and every AI control disappears and H
+> L17: - **AI that advises first.** **Review With AI** asks the AI you chose in Settings to look at a ticket and say what 
+> L18: - **AI is optional and has a master switch.** Turn off **Use AI** in Settings and every AI control disappears and H
 
 ## 星数曲线
 
 ```mermaid
 xychart-beta
     title "Greminn/ha-home-desk 星数(近 4 点)"
-    x-axis ["2026-11-29", "2026-12-22", "2026-12-24", "2026-12-28"]
+    x-axis ["2026-11-30", "2026-12-22", "2026-12-24", "2026-12-29"]
     y-axis "stars" 13 --> 17
     line [14, 15, 16, 16]
 ```
 
-2026-11-29 14 → 2026-12-28 16（+2）
+2026-11-30 14 → 2026-12-29 16（+2）
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-10-31 · 置信度 high · 依据 README sha `024f5251cf97` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-29 · 置信度 high · 依据 README sha `9c9db7445418` · [字段定义](../../DATASET.md)*

@@ -41,6 +41,18 @@
 > L21: Tools, game-side code and documented recipes that let an AI coding agent work with **Unreal Tournament 99**: play a
 > L23: designed to be driven by **Claude Code** (open the folder, describe what you want),
 
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "bustacell/ut99-ai-toolkit 星数(近 2 点)"
+    x-axis ["2026-12-28", "2026-12-29"]
+    y-axis "stars" 2 --> 4
+    line [3, 3]
+```
+
+2026-12-28 3 → 2026-12-29 3（+0）
+
 
 ---
 *卡片 v1 · prompt 1.4 · 生成 2026-12-27 · 置信度 mid · 依据 README sha `43bbc76484ea` · [字段定义](../../DATASET.md)*

@@ -2,9 +2,9 @@
 
 ⭐ 15 · Python · MIT · 推送 2026-12-25 · [GitHub](https://github.com/techgniouss/pdagent) · [官网](https://pypi.org/project/pocket-desk-agent/) · 个人维护 · 中文 README
 
-**自托管的 Telegram 机器人：远程控制 Windows PC，可选 Gemini AI**
+**自托管 Telegram bot：手机远程控制 Windows PC 与其上的编码 agent**
 
-运行在 Windows PC 上的本地进程，通过 Telegram 出站长轮询接收指令，实现文件浏览（沙箱限定目录）、截屏、快捷键、剪贴板、OCR 文本点击（Tesseract）与元素检测（OpenCV）、宏录制、任务调度、React Native APK 构建，以及经 cloudflared 隧道的浏览器实时远程桌面。零 AI 配置即可运行；添加 Google Gemini 凭据后解锁多轮对话与 agentic 计算机操作（破坏性操作需 Telegram 按钮确认）。macOS/Linux 仅支持文件、AI 聊天与调度功能。
+运行在用户 Windows PC 上的自托管 Telegram bot，通过出站长轮询连接 Telegram，无需开放端口。核心功能分三类：将 Claude Code、Codex、Antigravity 等 coding agent 的审批请求转为手机上的 Approve/Decline 按钮；浏览器或 Telegram 内的实时远程桌面（仅传输屏幕变化部分、支持 Cloudflare/Tailscale 隧道）；桌面控制、文件管理、定时任务与宏录制。AI 聊天与自然语言 PC 控制为可选功能，支持 Gemini/OpenAI/Claude/OpenRouter/NVIDIA 或 Ollama、LM Studio 等本地模型，通过 /aimodel 配置。基础功能（文件、AI 聊天、调度）兼容 macOS/Linux，UI 自动化与远程桌面仅限 Windows。
 
 ## 筛选速览
 
@@ -13,46 +13,47 @@
 | AI 角色 | `ai-enhanced` | 去掉 AI 部分产品仍成立 |
 | 许可风险 | `permissive` | MIT |
 | 部署形态 | `desktop` | 安装包/桌面程序 |
-| 模型依赖 | — | README 未给出锁定关系 |
+| 模型依赖 | local-ok | 支持本地模型 |
 | 硬件要求 | — | 无带数字的原话,不猜 |
 | 安装摩擦 | `low` | 无编译、无系统依赖或容器化 |
 | 成熟度 | — | 结构信号不足 |
 
 ## 能力要点
 
-- 出站长轮询连接 Telegram，无需开放入站端口或路由器配置
-- OCR 点击、元素检测、宏录制与宏回放的 UI 自动化
-- 浏览器实时远程桌面（cloudflared 隧道自动安装）
-- 可选 Gemini agentic 计算机操作，破坏性操作需人工确认
+- coding agent 审批转 Telegram 按钮，15 分钟无响应视为 Decline
+- 实时远程桌面经私有 HTTPS 隧道，仅传输屏幕变化部分
+- 基于 Windows UI Automation 与 OCR 的任意应用按钮/文本操作
+- ai_router 按用户配置顺序尝试多个 AI 提供方，支持本地模型
 
 ## 适用场景
 
-- 出差时用手机远程操作家中或办公 PC，无需配置端口转发
-- 远程触发构建、取回 APK、驱动 Claude Desktop 或 VS Code
-- 用截屏+OCR+宏自动化无 API 的桌面操作
+- 离开电脑时在手机上审批 coding agent 的命令执行请求
+- 通过 Telegram 远程查看屏幕、传输文件、控制应用
+- 设置定时/重复任务和屏幕文字监视
+- 离线环境下用本地模型进行 AI 聊天与 PC 控制
 
 ## 场景标签
 
-`GUI 自动化` `聊天机器人` · 领域:效率与自动化
+`GUI 自动化` `AI 助手` · 领域:效率与自动化
 
 ## 证据(README 行号)
 
-> L35: Out of the box, with zero AI setup:
-> L44: Add **Google Gemini** credentials to unlock:
-> L72: - **AI Chat & Computer Use**: Google Gemini with multi-turn conversation, image analysis, and full agentic tool-cal
+> L10:  A self-hosted Telegram bot for your Windows PC: screen, files, apps and a live remote desktop, plus Claude Code, C
+> L39: - **Self-hosted:** it runs on your PC and connects out to Telegram. No account, no open ports, no subscription.
+> L67: - **AI chat and computer use:** chat, image analysis and natural-language PC control, with a confirmation button be
 
 ## 星数曲线
 
 ```mermaid
 xychart-beta
     title "techgniouss/pdagent 星数(近 2 点)"
-    x-axis ["2026-11-29", "2026-12-28"]
+    x-axis ["2026-11-30", "2026-12-29"]
     y-axis "stars" 14 --> 16
     line [15, 15]
 ```
 
-2026-11-29 15 → 2026-12-28 15（+0）
+2026-11-30 15 → 2026-12-29 15（+0）
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-10-30 · 置信度 high · 依据 README sha `ccfb935be03d` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-29 · 置信度 mid · 依据 README sha `ebaeef72bd93` · [字段定义](../../DATASET.md)*

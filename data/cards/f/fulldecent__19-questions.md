@@ -2,9 +2,9 @@
 
 ⭐ 16 · PHP · MIT · 推送 2026-11-11 · [GitHub](https://github.com/fulldecent/19-questions) · 个人维护
 
-**通过问答进行贝叶斯推断猜测对象的游戏网站**
+**贝叶斯推理游戏：19 个问题猜出你心中所想的对象**
 
-PHP 实现的网页版“20 个问题”猜物游戏：从历史玩家的问答记录中估计对象与谓词之间的关联，用无偏最大似然估计计算每个候选对象的似然并估计熵，选择期望最小化熵的问题继续提问，在 19 问内猜中即获胜。安装方式为用 SCHEMA.sql 建 SQL 数据库、配置 config.php、上传文件到服务器；可运行 harvestfrom20q 从其他服务器采集初始数据。面向想自部署该游戏的用户，提供在线 demo。
+一个 PHP 实现的机器学习/贝叶斯推断引擎，以网页问答游戏形式运行：玩家心中想一个对象，程序通过提问并在 19 个问题内猜出答案。系统记录历史玩家的问答数据作为证据，用无偏最大似然估计计算每个已知对象为答案的似然，再估计熵并选择预期使熵最小的问题；熵足够低时直接给出猜测。数据存于 SQL 数据库，需手动录入初始数据或从另一服务器采集。提供在线 demo 站点。
 
 ## 筛选速览
 
@@ -20,16 +20,16 @@ PHP 实现的网页版“20 个问题”猜物游戏：从历史玩家的问答�
 
 ## 能力要点
 
-- 基于玩家历史回答的无偏最大似然估计对象似然
-- 以熵最小化为准则选择下一个问题
-- 支持从其他 20q 服务器采集初始数据（harvestfrom20q）
-- 提供 SCHEMA.sql 建库与 PHP 配置文件的自部署流程
+- 基于最大似然估计与熵最小化的提问策略
+- 利用历史玩家交互数据持续积累证据
+- 可从其他服务器采集数据初始化（harvestfrom20q）
+- 提供在线 demo 站点
 
 ## 适用场景
 
-- 自部署一个网页版猜物问答游戏
-- 研究熵最小化提问策略的贝叶斯推断实现
-- 通过在线 demo 直接游玩
+- 体验基于贝叶斯推断的猜物问答游戏
+- 学习熵与最大似然估计在提问决策中的应用
+- 部署自己的问答推断服务
 
 ## 场景标签
 
@@ -37,21 +37,22 @@ PHP 实现的网页版“20 个问题”猜物游戏：从历史玩家的问答�
 
 ## 证据(README 行号)
 
+> L3: A machine learning model and game which asks you questions to learn what object you are thinking about.
+> L19: This program documents experiences from past player interaction and uses this as evidence to assume connections bet
 > L21: The program uses statistical inference to estimate which object you are thinking of based on answers you provide. T
-> L27: The player’s history of answers are compared against other player’s past responses to questions. We use an unbiased
 
 ## 星数曲线
 
 ```mermaid
 xychart-beta
     title "fulldecent/19-questions 星数(近 2 点)"
-    x-axis ["2026-11-29", "2026-12-28"]
+    x-axis ["2026-11-30", "2026-12-29"]
     y-axis "stars" 15 --> 17
     line [16, 16]
 ```
 
-2026-11-29 16 → 2026-12-28 16（+0）
+2026-11-30 16 → 2026-12-29 16（+0）
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-10-30 · 置信度 high · 依据 README sha `a472606d3ce5` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-29 · 置信度 high · 依据 README sha `ba932b85457e` · [字段定义](../../DATASET.md)*

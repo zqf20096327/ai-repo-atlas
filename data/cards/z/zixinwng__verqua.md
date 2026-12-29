@@ -42,6 +42,18 @@
 > L46: - **引擎中立的质量治理层**：架在 **Elasticsearch**、**OpenSearch** 或任意 **REST JSON** 搜索引擎之上，无需重写底层引擎或锁定厂商。
 > L47: - **完整五步搜索质量闭环**：打通「离线评估 → Badcase 诊断治理 → 规则/管线/LTR/AI 回答迭代 → 线上 A/B 实验 → 在线接管」，全链路可追溯。
 
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "zixinwng/verqua 星数(近 2 点)"
+    x-axis ["2026-12-28", "2026-12-29"]
+    y-axis "stars" 32 --> 34
+    line [33, 33]
+```
+
+2026-12-28 33 → 2026-12-29 33（+0）
+
 
 ---
 *卡片 v1 · prompt 1.4 · 生成 2026-12-27 · 置信度 low · 依据 README sha `ca0ef9ea059e` · [字段定义](../../DATASET.md)*

@@ -2,9 +2,9 @@
 
 ⭐ 15 · Python · MIT · 推送 2026-10-31 · [GitHub](https://github.com/sanjin587/info-collector) · 个人维护 · 中文 README
 
-**把 X 帖文和抖音/小红书视频转为 Markdown 逐字稿并归档的工作流**
+**给创作者/研究者：把社媒帖文和视频转成 Markdown 与逐字稿并归档**
 
-本地优先的内容采集工作流：输入可访问的 X/抖音/小红书链接或本地音视频，通过 Whisper（本地离线，CPU/GPU）或 Paraformer（在线 API）转录为带来源的 Markdown 逐字稿，并可写入飞书多维表格或 Obsidian 知识库。搜索与批量采集依赖可选上游组件 agent-reach 与 MediaCrawler，本仓库提供统一入口 collector.py、降级链与归档自动化。面向整理内容素材的创作者和研究者；平台可获取性受上游工具、登录状态与平台规则影响。
+一个以 `scripts/collector.py` 为统一入口的采集工作流：将 X（Twitter）帖文转 Markdown，将抖音/小红书/视频号等平台的视频或本地音视频转为带来源的逐字稿，并可归档到 Obsidian 或配置凭证后同步飞书。搜索与批量采集通过可选上游组件 agent-reach、MediaCrawler 提供，本仓库负责入口、转录、降级策略与自动化；平台可用性取决于上游工具、登录状态和平台规则。同时可作为 Claude Code Skill 加载。
 
 ## 筛选速览
 
@@ -20,39 +20,40 @@
 
 ## 能力要点
 
-- X 帖文转 Markdown（依赖 FxTwitter），抖音/小红书视频转带来源逐字稿
-- Whisper 本地离线转录（CPU/GPU）+ Paraformer 在线转录可选
-- 飞书多维表格同步与 Obsidian 归档，按 URL 去重
-- 同时作为 Claude Code Skill，对话中说“信息采集官”自动加载三层能力
+- X 帖文/长推文/Article 转 Markdown，输出 article.md 与原始 tweet_data.json
+- 本地离线 Whisper 转录（支持 CPU/GPU），十余种音视频格式，另可选 Paraformer 在线 API
+- 三层架构：可选接入 agent-reach 搜索与 MediaCrawler 批量采集，统一入口做链接识别、转录、降级与归档
+- 支持写入飞书多维表格与 Obsidian 知识库，按 URL 去重
 
 ## 适用场景
 
-- 把一条可访问的视频链接整理成可检查的逐字稿
-- 将本地 MP4/MP3 转成可搜索文字并归档到 Obsidian
-- 自行配置凭证后把采集资料同步到飞书多维表格
+- 把抖音/B站/小红书视频整理成可检索的逐字稿素材
+- 将 X 上的帖子与长文保存为 Markdown 归档
+- 把本地 MP4/MP3 文件转成可搜索文字
+- 将采集的结构化资料同步到飞书多维表格或 Obsidian
 
 ## 场景标签
 
-`工作流自动化` `语音识别` `网页抓取` · 领域:效率与自动化
+`工作流自动化` `语音识别` · 领域:效率与自动化
 
 ## 证据(README 行号)
 
 > L3: **X 帖文转 Markdown、抖音/小红书视频转逐字稿的开源工具工作流。** 输入可访问的链接或你已取得的本地媒体，生成带来源、可检查的文字，再按需归档到 Obsidian 或同步到飞书；也可接入外部搜索和批量采集工具。
-> L146: - **Whisper** — 模型文件准备好后可在本地离线转录，支持 CPU/GPU
-> L45: |将可获取的音视频转为逐字稿并本地保存|`pipeline` / `transcribe`|转录依赖、可访问的媒体；部分平台可能要求登录|
+> L57: 🏭 加工层   → AI 转录 + 飞书入库 + Obsidian 归档
+> L147: - **Whisper** — 模型文件准备好后可在本地离线转录，支持 CPU/GPU
 
 ## 星数曲线
 
 ```mermaid
 xychart-beta
     title "sanjin587/info-collector 星数(近 4 点)"
-    x-axis ["2026-11-29", "2026-12-04", "2026-12-19", "2026-12-28"]
+    x-axis ["2026-11-30", "2026-12-04", "2026-12-19", "2026-12-29"]
     y-axis "stars" 12 --> 16
     line [13, 14, 15, 15]
 ```
 
-2026-11-29 13 → 2026-12-28 15（+2）
+2026-11-30 13 → 2026-12-29 15（+2）
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-10-31 · 置信度 high · 依据 README sha `9091187a62a2` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-29 · 置信度 high · 依据 README sha `15ffc1104564` · [字段定义](../../DATASET.md)*

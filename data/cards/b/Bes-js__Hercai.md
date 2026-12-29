@@ -42,6 +42,18 @@
 > L40: Hercai runs a native **Observe → Reason → Act → Verify** loop directly on macOS — combining zero-image Accessibilit
 > L61: - **12 Isolated AI Providers + Warm Subscriptions + Dual-Model Router**
 
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "Bes-js/Hercai 星数(近 2 点)"
+    x-axis ["2026-12-28", "2026-12-29"]
+    y-axis "stars" 83 --> 85
+    line [84, 84]
+```
+
+2026-12-28 84 → 2026-12-29 84（+0）
+
 
 ---
 *卡片 v1 · prompt 1.4 · 生成 2026-12-27 · 置信度 high · 依据 README sha `10f7dd3159fd` · [字段定义](../../DATASET.md)*

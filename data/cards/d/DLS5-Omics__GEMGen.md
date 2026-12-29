@@ -45,12 +45,12 @@ GEMGen（Gene Expression-guided Molecular Generator）面向扰动生物学的�
 ```mermaid
 xychart-beta
     title "DLS5-Omics/GEMGen 星数(近 2 点)"
-    x-axis ["2026-11-29", "2026-12-28"]
+    x-axis ["2026-11-30", "2026-12-29"]
     y-axis "stars" 10 --> 12
     line [11, 11]
 ```
 
-2026-11-29 11 → 2026-12-28 11（+0）
+2026-11-30 11 → 2026-12-29 11（+0）
 
 
 ---

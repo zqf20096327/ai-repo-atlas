@@ -45,13 +45,13 @@
 
 ```mermaid
 xychart-beta
-    title "albertocubeddu/extensionOS 星数(近 3 点)"
-    x-axis ["2026-11-29", "2026-11-30", "2026-12-28"]
-    y-axis "stars" 135 --> 138
-    line [136, 137, 137]
+    title "albertocubeddu/extensionOS 星数(近 2 点)"
+    x-axis ["2026-11-30", "2026-12-29"]
+    y-axis "stars" 136 --> 138
+    line [137, 137]
 ```
 
-2026-11-29 136 → 2026-12-28 137（+1）
+2026-11-30 137 → 2026-12-29 137（+0）
 
 
 ---

@@ -40,6 +40,18 @@
 > L5: Research on machine learning for film restoration. What survives in the film is treated as evidence and kept. The mo
 > L11: 1. **Faded Colour Recovery**: the original colour of faded film, from balanced and unbalanced scans. Examples: *Obs
 
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "fabiocolor/experimental-film-restoration-ml 星数(近 2 点)"
+    x-axis ["2026-12-28", "2026-12-29"]
+    y-axis "stars" 13 --> 15
+    line [14, 14]
+```
+
+2026-12-28 14 → 2026-12-29 14（+0）
+
 
 ---
 *卡片 v1 · prompt 1.4 · 生成 2026-12-27 · 置信度 mid · 依据 README sha `566a401ad6a9` · [字段定义](../../DATASET.md)*

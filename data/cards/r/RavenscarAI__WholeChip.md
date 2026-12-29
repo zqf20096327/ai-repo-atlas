@@ -41,6 +41,18 @@
 > L87: - **`HybridEngine`:** Native runtime-compiled Metal 4.1 (`0x40001`) FP8 `E4M3` NAX + Direct-Device FlashAttention-2
 > L17: 1. **Zero-Dependency Swift Metal 4.1 FP8 (`E4M3`) NAX + Direct-Device FlashAttention-2 Training (`2.09×–2.40×` Comp
 
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "RavenscarAI/WholeChip 星数(近 2 点)"
+    x-axis ["2026-12-28", "2026-12-29"]
+    y-axis "stars" 11 --> 13
+    line [12, 12]
+```
+
+2026-12-28 12 → 2026-12-29 12（+0）
+
 
 ---
 *卡片 v1 · prompt 1.4 · 生成 2026-12-27 · 置信度 high · 依据 README sha `b0636e35c210` · [字段定义](../../DATASET.md)*

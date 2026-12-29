@@ -42,6 +42,18 @@
 > L18: > 打通 **外部信号感知 → 0-Token 去重与价值裁判 → 主动简报与 IM 推送 → AG-UI / IM 对话唤醒 → 高危工具 HITL 挂起审批 → 多员工防自审 DAG 协同** 完整生产闭环。
 > L33: - 🔔 **主动式事件感知引擎**：内置 `SignalWatcher`（RSS / Atom、Git Releases & Commits、Web 页面 Diff、签名 Webhook）与 `Cron / Once` 定时调度器
 
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "XiLingNote/waker-java 星数(近 2 点)"
+    x-axis ["2026-12-28", "2026-12-29"]
+    y-axis "stars" 6 --> 8
+    line [7, 7]
+```
+
+2026-12-28 7 → 2026-12-29 7（+0）
+
 
 ---
 *卡片 v1 · prompt 1.4 · 生成 2026-12-27 · 置信度 high · 依据 README sha `339bf8b5986e` · [字段定义](../../DATASET.md)*

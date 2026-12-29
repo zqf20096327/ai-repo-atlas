@@ -1,16 +1,16 @@
 # RandomNest/aivideo-production-skills
 
-⭐ 16 · Python · MIT · 推送 2026-12-25 · [GitHub](https://github.com/RandomNest/aivideo-production-skills) · 个人维护
+⭐ 16 · Python · MIT · 推送 2026-12-25 · [GitHub](https://github.com/RandomNest/aivideo-production-skills) · 组织维护
 
-**AI 影视叙事生产的门控式技能框架：连续性控制与成本治理**
+**面向影视创作团队的 AI 制片工作流与 34 项技能集**
 
-面向 AI 电影/剧集生产的模型无关框架，以 SKILL 形式提供叙事、验证、连续性、生产、治理、可观测六层能力：角色/场景/声音防漂移锁、世界状态追踪、叙事红队、QC 评分、regen 学习循环、成本路由与预算门控。全部连续性外置为版本化工件，门控不通过则循环回退，禁止只前进模式。模型按吞吐/判断/研究/视觉四档分层，优先用最廉价可用档。非提示词合集，定位为生产基础设施；需先阅读运行文档并初始化锁与世界状态后才能开始生成。
+来自 Artificial Human Films 电影工作室的制片流程系统：围绕开发、场景测试、制作三个阶段组织 34 项技能目录，覆盖剧本、分镜、声音、剪辑与连续性控制。本地 Python 检查器生成起始文件、回放已审变更、校验镜头区间与文件哈希、计算资源限制；预算治理与模型选择以声明文件形式读取。仅用标准库，无需账号、GPU 或媒体文件。可人工使用，也可将编码 agent 指向本仓库或复制技能目录到宿主位置。
 
 ## 筛选速览
 
 | 维度 | 判定 | 备注 |
 |---|---|---|
-| AI 角色 | `ai-ecosystem` | LLM/agent 周边工具 |
+| AI 角色 | `ai-knowledge` | 知识聚合/清单类 |
 | 许可风险 | `permissive` | MIT |
 | 部署形态 | `None` |  |
 | 模型依赖 | — | README 未给出锁定关系 |
@@ -20,39 +20,39 @@
 
 ## 能力要点
 
-- 六层架构：叙事/验证/连续性/生产/治理/可观测，含 20+ 技能模块
-- 工件化记忆：版本化锁、append-only 日志、世界状态 diff
-- 闭环工作流：QC 与 regen 失败循环回退，无只前进模式
-- 模型分层路由（吞吐/判断/研究/视觉）与预算门控
+- 34 项制片技能按部门索引组织，可按需取用
+- 本地检查器校验镜头区间、线索顺序与文件哈希
+- 基于声明文件的预算与模型选择治理
+- Python 3.9+ 标准库实现，无外部依赖
 
 ## 适用场景
 
-- 制作 50+ 场景的长篇 AI 影视并保持角色与世界观连续性
-- 为 AI 生成管线设置成本上限与模型升级策略
-- 对生成内容做红队审查、合理性审计与 QC 评分
+- 以 AI agent 辅助剧本开发与场景实验
+- 在多镜头制作中维护叙事连续性并追溯素材
+- 为 AI 视频制作流程建立预算与审核记录
 
 ## 场景标签
 
-`多智能体` `工作流自动化` `视频生成` · 领域:Agent 开发
+`工作流自动化` `AI 写作` · 领域:效率与自动化
 
 ## 证据(README 行号)
 
-> L31: AI Video Production Skills is a model-agnostic, production-grade framework for building AI-assisted films and serie
-> L83: ### 4. Model-Agnostic Routing
-> L267: This is production infrastructure.
+> L3: A filmmaking workflow for writers, directors, editors and the agents working with them. Start with a creative questi
+> L25: Read the run guide before using a workflow. The department index links all 34 skills. Open only the assignments you
+> L31: The local checker creates starter files, replays reviewed changes, checks selected take ranges, scores supplied obs
 
 ## 星数曲线
 
 ```mermaid
 xychart-beta
     title "RandomNest/aivideo-production-skills 星数(近 2 点)"
-    x-axis ["2026-11-29", "2026-12-28"]
+    x-axis ["2026-11-30", "2026-12-29"]
     y-axis "stars" 15 --> 17
     line [16, 16]
 ```
 
-2026-11-29 16 → 2026-12-28 16（+0）
+2026-11-30 16 → 2026-12-29 16（+0）
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-10-30 · 置信度 mid · 依据 README sha `4c3ff6ba43d5` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-29 · 置信度 mid · 依据 README sha `ef938e49c77e` · [字段定义](../../DATASET.md)*

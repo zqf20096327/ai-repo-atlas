@@ -45,13 +45,13 @@ SUPERSTACK 是一个 Claude Code 插件（另支持 Google Antigravity 与 DeepS
 
 ```mermaid
 xychart-beta
-    title "edvardgrishin27/superstack-plugin 星数(近 6 点)"
-    x-axis ["2026-11-29", "2026-12-18", "2026-12-19", "2026-12-21", "2026-12-22", "2026-12-28"]
+    title "edvardgrishin27/superstack-plugin 星数(近 7 点)"
+    x-axis ["2026-11-30", "2026-12-18", "2026-12-19", "2026-12-21", "2026-12-22", "2026-12-28", "2026-12-29"]
     y-axis "stars" 17 --> 26
-    line [18, 21, 22, 23, 24, 25]
+    line [18, 21, 22, 23, 24, 25, 25]
 ```
 
-2026-11-29 18 → 2026-12-28 25（+7）
+2026-11-30 18 → 2026-12-29 25（+7）
 
 
 ---

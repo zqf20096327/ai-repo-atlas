@@ -46,12 +46,12 @@ marimo-flow 以 pydantic-ai/pydantic-graph 构建的 9 节点多智能体团队�
 ```mermaid
 xychart-beta
     title "synapticore-io/marimo-flow 星数(近 3 点)"
-    x-axis ["2026-11-29", "2026-12-06", "2026-12-28"]
+    x-axis ["2026-11-30", "2026-12-06", "2026-12-29"]
     y-axis "stars" 15 --> 18
     line [16, 17, 17]
 ```
 
-2026-11-29 16 → 2026-12-28 17（+1）
+2026-11-30 16 → 2026-12-29 17（+1）
 
 
 ---

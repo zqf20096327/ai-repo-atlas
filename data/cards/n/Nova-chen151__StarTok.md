@@ -45,12 +45,12 @@ StarTok 通过 GitHub Actions 定期拉取用户的 GitHub Stars，生成单一 
 ```mermaid
 xychart-beta
     title "Nova-chen151/StarTok 星数(近 2 点)"
-    x-axis ["2026-12-27", "2026-12-28"]
+    x-axis ["2026-12-27", "2026-12-29"]
     y-axis "stars" 2 --> 4
     line [3, 3]
 ```
 
-2026-12-27 3 → 2026-12-28 3（+0）
+2026-12-27 3 → 2026-12-29 3（+0）
 
 
 ---

@@ -44,13 +44,13 @@
 
 ```mermaid
 xychart-beta
-    title "Thefrizzy1/The_frizzy1-Workflows 星数(近 2 点)"
-    x-axis ["2026-12-27", "2026-12-28"]
+    title "Thefrizzy1/The_frizzy1-Workflows 星数(近 3 点)"
+    x-axis ["2026-12-27", "2026-12-28", "2026-12-29"]
     y-axis "stars" 181 --> 189
-    line [182, 188]
+    line [182, 188, 188]
 ```
 
-2026-12-27 182 → 2026-12-28 188（+6）
+2026-12-27 182 → 2026-12-29 188（+6）
 
 
 ---

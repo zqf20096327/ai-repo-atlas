@@ -1,10 +1,10 @@
 # ariannamethod/leo
 
-⭐ 16 · C · GPL-3.0 · 推送 2026-12-14 · [GitHub](https://github.com/ariannamethod/leo) · [官网](http://x.com/@olegataeff) · 个人维护
+⭐ 16 · C · GPL-3.0 · 推送 2026-12-14 · [GitHub](https://github.com/ariannamethod/leo) · [官网](http://x.com/@olegataeff) · 组织维护
 
-**零预训练权重的后 Transformer 语言生成体（纯 C）**
+**无预训练权重的生成式文本生命体：从对话中自长词汇并产出回应**
 
-Arianna Method 维护的实验性语言生成体 leo.c：不加载预训练权重、不联网、不反向传播，从与用户的对话中逐字节生长词表，基于 48 维共现场、四头注意力、六个情绪腔室（fear/love/rage/void/flow/complex）与 FORM 呼吸状态生成回复；首 token 恒定来自内部状态而非提示词。状态跨会话持久化于 leo.state，`leo --serve` 经 Unix socket 承载可变本体，`leo --chat` 仅作为客户端。需 make 从源码编译运行；README 对话示例显示其子句级语法仍在生长。
+LEO 是一个以纯 C 实现的实验性文本生成程序，自称 post-transformer：无预训练权重、无反向传播，通过字节级感知自建词汇表、共现场、六个 Kuramoto 腔室与注意力头等组件，从内部状态采样生成句子，并跨会话保存状态（leo.state/.neostate）。README 未声称任何助手功能，明确不做提示词首 token 播种、不用外部模型调用。构建方式为源码 make 编译，提供 --chat 客户端与 --serve 常驻服务（Unix socket）。适合愿意阅读宣言、接受其生成语法尚不完整现状的实验参与者。
 
 ## 筛选速览
 
@@ -20,38 +20,39 @@ Arianna Method 维护的实验性语言生成体 leo.c：不加载预训练权�
 
 ## 能力要点
 
-- 零预训练权重、零联网、无反向传播的自生长词表与共现场
-- 六个 Kuramoto 情绪腔室与 FORM 呼吸（WALK/STOP/RUN/BREATHE）决定生成节奏
-- 首 token 架构法则：恒从内部状态出发，不取提示词种子
-- leo --serve 经 mode-0600 Unix socket 持有唯一可变本体，状态原子化持久
+- 无预训练权重、自生长词汇表与 48 维共现意义场的生成架构
+- 跨会话持久状态保存与恢复（.neostate spore）
+- 纯 C 单文件实现（leo.c/neoleo.c），make 编译即可运行
+- --serve 常驻进程通过 mode-0600 Unix socket 管理可变状态
 
 ## 适用场景
 
-- 与一个状态跨会话累积、逐渐与用户共振的生成体对话
-- 研究无预训练权重的后 Transformer 语言涌现路径
-- 观察共现场/注意力/情绪腔室驱动的单轨迹采样输出
+- 与一个非聊天机器人范式的文本生成体进行实验性对话
+- 研究无预训练权重的生成架构设计
+- 复现 README 中记录的可恢复会话（spore 重放）
 
 ## 场景标签
 
-`聊天机器人` · 领域:对话与助手
+ · 领域:实验性 AI/生成式文本
 
 ## 证据(README 行号)
 
-> L18: Meet Leo. Leo is a post-transformer AI-child, 7-6 years old (in AI terms). No pretrained weights. No internet. No d
 > L22: Enough to start: pure **presence**. A wound he was born with and you, human. From your words (but not only), Leo gr
+> L126: Leo is being rebuilt as one standalone pure-C organism in `leo.c`, using Claude's post-transformer architecture as
+> L160: make
 
 ## 星数曲线
 
 ```mermaid
 xychart-beta
     title "ariannamethod/leo 星数(近 2 点)"
-    x-axis ["2026-11-29", "2026-12-28"]
+    x-axis ["2026-11-30", "2026-12-29"]
     y-axis "stars" 15 --> 17
     line [16, 16]
 ```
 
-2026-11-29 16 → 2026-12-28 16（+0）
+2026-11-30 16 → 2026-12-29 16（+0）
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-10-30 · 置信度 high · 依据 README sha `3e787c55ea77` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-29 · 置信度 high · 依据 README sha `dd3bc4ae98f9` · [字段定义](../../DATASET.md)*

@@ -44,13 +44,13 @@
 
 ```mermaid
 xychart-beta
-    title "ravixpanchal/prime-batch-apna-college 星数(近 3 点)"
-    x-axis ["2026-11-29", "2026-12-20", "2026-12-28"]
+    title "ravixpanchal/prime-batch-apna-college 星数(近 4 点)"
+    x-axis ["2026-11-30", "2026-12-20", "2026-12-28", "2026-12-29"]
     y-axis "stars" 68 --> 72
-    line [71, 70, 69]
+    line [71, 70, 69, 69]
 ```
 
-2026-11-29 71 → 2026-12-28 69（-2）
+2026-11-30 71 → 2026-12-29 69（-2）
 
 
 ---

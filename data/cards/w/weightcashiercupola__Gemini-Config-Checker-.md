@@ -44,13 +44,13 @@
 
 ```mermaid
 xychart-beta
-    title "weightcashiercupola/Gemini-Config-Checker- 星数(近 5 点)"
-    x-axis ["2026-11-29", "2026-11-30", "2026-12-05", "2026-12-24", "2026-12-28"]
-    y-axis "stars" 233 --> 473
-    line [453, 255, 254, 253, 253]
+    title "weightcashiercupola/Gemini-Config-Checker- 星数(近 4 点)"
+    x-axis ["2026-11-30", "2026-12-05", "2026-12-24", "2026-12-29"]
+    y-axis "stars" 252 --> 256
+    line [255, 254, 253, 253]
 ```
 
-2026-11-29 453 → 2026-12-28 253（-200）
+2026-11-30 255 → 2026-12-29 253（-2）
 
 
 ---

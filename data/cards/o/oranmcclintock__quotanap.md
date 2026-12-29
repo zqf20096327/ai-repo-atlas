@@ -46,12 +46,12 @@ quotanap 是一个面向 Antigravity（agy/IDE/App）用户的单二进制 Rust 
 ```mermaid
 xychart-beta
     title "oranmcclintock/quotanap 星数(近 2 点)"
-    x-axis ["2026-12-26", "2026-12-28"]
+    x-axis ["2026-12-26", "2026-12-29"]
     y-axis "stars" 3 --> 5
     line [4, 4]
 ```
 
-2026-12-26 4 → 2026-12-28 4（+0）
+2026-12-26 4 → 2026-12-29 4（+0）
 
 
 ---

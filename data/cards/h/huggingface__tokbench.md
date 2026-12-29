@@ -2,9 +2,9 @@
 
 ⭐ 16 · Rust · Apache-2.0 · 推送 2026-11-24 · [GitHub](https://github.com/huggingface/tokbench) · 组织维护
 
-**分词器实现的公平基准测试框架，含 id 校验门**
+**分词器实现的公平基准测试框架，统一计时并校验输出**
 
-Hugging Face 维护的分词器（tokenizer）性能基准：一个引擎一个适配器，测量 encode/decode/延迟/线程扩展/内存/包体积等 6 类指标；通过 FNV-1a 哈希校验输出 ids 与参考引擎一致，不一致标记 differ 并排除排名；加载不计入编码计时，语料可控制 pretoken 重复率以区分缓存收益。覆盖 hf-tokenizers、pipeline、tiktoken、sentencepiece、llama.cpp 等约 13 个引擎，Rust 编写，支持 Hugging Face Jobs 云上可复现运行与单文件 dashboard，Apache-2.0 许可。
+对多种 tokenizer 实现做统一测量的基准框架：每引擎一个适配器目录，同一计时循环分方向测量 encode/decode/latency/scaling/memory/crate-size 六类指标，输出 JSON 并附单文件 dashboard。机制上以 FNV-1a 哈希校验各引擎 id 是否与参考一致，不一致标记 differ 且不参与排名；词表加载不计时、默认单线程、额外开销需披露。语料库公开于 Hugging Face，可经 hf-jobs 在云端复现运行。以 Apache-2.0 许可发布，各引擎保留自身许可。
 
 ## 筛选速览
 
@@ -20,16 +20,16 @@ Hugging Face 维护的分词器（tokenizer）性能基准：一个引擎一个�
 
 ## 能力要点
 
-- ids 哈希校验门：结果不一致的引擎不参与排名
-- 6 类测量矩阵：encode/decode/latency/scaling/memory/crate-size
-- 语料重采样控制 pretoken 重复率，区分缓存带来的吞吐差异
-- 通过实现两个 trait 即可添加新引擎
+- id 校验门：哈希不一致的引擎结果标记 differ 且不排名
+- 六类测量族：encode/decode/latency/scaling/memory/crate-size
+- 控制 pretoken 重复率的 recurrence 测量，揭示缓存对吞吐的影响
+- hf-jobs 固定数据版本的可复现云端运行
 
 ## 适用场景
 
-- 对比各分词器引擎在真实语料上的吞吐与内存
-- 为自己的分词器引擎做可复现的性能测量
-- 评估缓存、线程数对分词性能的影响
+- 为自研分词器实现获取与其他引擎可比的吞吐/延迟数据
+- 按语料重复率评估分词器缓存带来的真实收益
+- 校验多个分词器对同一模型产出一致的 token id
 
 ## 场景标签
 
@@ -38,21 +38,21 @@ Hugging Face 维护的分词器（tokenizer）性能基准：一个引擎一个�
 ## 证据(README 行号)
 
 > L10: A fair benchmark of tokenizer implementations. One folder per engine, one
-> L16: driver/        the binary: runs the matrix, verifies, writes JSON
-> L162: |hf-tokenizers|Rust|native|reference and oracle, `tokenizers` 0.23.1|
+> L83: `tokbench` runs the full matrix; `tokbench measure <family>` runs one.
+> L183: `hf-jobs/` runs the benchmark in an immutable container against a
 
 ## 星数曲线
 
 ```mermaid
 xychart-beta
     title "huggingface/tokbench 星数(近 3 点)"
-    x-axis ["2026-11-29", "2026-12-18", "2026-12-28"]
+    x-axis ["2026-11-30", "2026-12-18", "2026-12-29"]
     y-axis "stars" 14 --> 17
     line [15, 16, 16]
 ```
 
-2026-11-29 15 → 2026-12-28 16（+1）
+2026-11-30 15 → 2026-12-29 16（+1）
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-11-02 · 置信度 high · 依据 README sha `c667b9fffe88` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-29 · 置信度 high · 依据 README sha `5189eb26c371` · [字段定义](../../DATASET.md)*

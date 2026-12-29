@@ -2,9 +2,9 @@
 
 ⭐ 16 · Python · 推送 2026-12-02 · [GitHub](https://github.com/hamzashafiq28/CardioState-Jepa) · [官网](https://hamzashafiq28.github.io/projects/cardiostate-jepa/) · 个人维护
 
-**为心血管研究者提供跨 ECG/PPG/PCG 的共享预训练编码器**
+**面向心血管研究者的 ECG/PPG/PCG 多模态自监督基础模型**
 
-基于 JEPA 的心脏基础模型：用单个共享 Transformer 编码器将 ECG、PPG、PCG 三种波形映射到公共 token 空间，通过延迟对齐器处理模态间生理时差，并以预测掩码潜在状态的方式预训练。训练分两阶段：先从大量单模态数据学习模态内结构，再用配对数据在潜在心脏时间轴上对齐。仓库发布预训练编码器权重（ViT-B，约 360 MB）与线性探针评估框架，支持以冻结编码器方式复现 25 个下游任务的结果，权重兼容 Hugging Face transformers 接口加载。
+CardioState-JEPA 是一个自监督多模态心脏基础模型：以延迟感知的联合嵌入预测架构（JEPA）在 ECG、PPG、PCG 三种生理波形上学习共享表征，采用两阶段训练（单模态预训练后跨模态对齐）以应对同步记录稀缺问题。仓库发布预训练的 ViT-B 共享编码器（约 360 MB checkpoint）、Hugging Face 权重及冻结线性探针评估代码，覆盖 25 个下游任务，输出 768 维池化表征。面向科研人员复现论文结果与提取心脏表征。
 
 ## 筛选速览
 
@@ -20,39 +20,39 @@
 
 ## 能力要点
 
-- 单一共享 Transformer 编码器联合处理 ECG/PPG/PCG 三模态
-- 延迟感知跨模态预测与两阶段预训练课程
-- 发布约 360 MB 纯权重 checkpoint 并兼容 transformers AutoModel 加载
-- 附带冻结编码器线性探针评估框架，覆盖 25 个下游任务
+- 单个共享 Transformer 编码器独立处理 ECG、PPG、PCG 三种模态
+- 延迟感知跨模态预测与两阶段自监督训练
+- 发布冻结编码器与 25 个下游任务的线性探针评估流程
+- 提供 transformers 兼容接口（AutoModel.from_pretrained 加载）
 
 ## 适用场景
 
-- 在 ECG/PPG/PCG 分类或回归任务上提取冻结编码特征做下游评估
-- 复现论文中 25 个下游基准任务的线性探针结果
-- 基于共享心脏表征开展跨模态生理信号研究
+- 从可穿戴 PPG、12 导联 ECG 或心音信号提取心脏表征
+- 复现论文中的 PPG/ECG/PCG 下游任务评估结果
+- 在心脏信号分类与生理回归任务上做线性探针实验
 
 ## 场景标签
 
-`模型训练` `模型评测` · 领域:评测与运维
+`科研工具` `模型训练` `多模态` · 领域:学习与行业
 
 ## 证据(README 行号)
 
-> L14: **CardioState-JEPA** is a cardiac foundation model that learns **one shared representation
-> L35: This repository releases the **pretrained shared encoder** and a **linear-probe evaluation
-> L29: Evaluated as a **frozen encoder** across **25 downstream tasks** spanning ECG, PPG, and PCG,
+> L5: **A self-supervised cardiac foundation model for ECG, PPG and PCG waveform representation learning.**
+> L19: CardioState-JEPA learns a shared cardiac representation from electrocardiography (ECG), photoplethysmography (PPG),
+> L60: This repository releases the **pretrained shared encoder** and a **linear-probe evaluation
 
 ## 星数曲线
 
 ```mermaid
 xychart-beta
     title "hamzashafiq28/CardioState-Jepa 星数(近 6 点)"
-    x-axis ["2026-11-29", "2026-12-02", "2026-12-03", "2026-12-19", "2026-12-26", "2026-12-28"]
+    x-axis ["2026-11-30", "2026-12-02", "2026-12-03", "2026-12-19", "2026-12-26", "2026-12-29"]
     y-axis "stars" 11 --> 17
     line [12, 13, 14, 15, 16, 16]
 ```
 
-2026-11-29 12 → 2026-12-28 16（+4）
+2026-11-30 12 → 2026-12-29 16（+4）
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-11-18 · 置信度 high · 依据 README sha `7091d2616b3c` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-29 · 置信度 high · 依据 README sha `4b680195619c` · [字段定义](../../DATASET.md)*

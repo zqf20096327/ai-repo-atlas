@@ -44,13 +44,13 @@
 
 ```mermaid
 xychart-beta
-    title "CodingLucasLi/Clawome 星数(近 3 点)"
-    x-axis ["2026-11-29", "2026-11-30", "2026-12-28"]
-    y-axis "stars" 95 --> 98
-    line [96, 97, 97]
+    title "CodingLucasLi/Clawome 星数(近 2 点)"
+    x-axis ["2026-11-30", "2026-12-29"]
+    y-axis "stars" 96 --> 98
+    line [97, 97]
 ```
 
-2026-11-29 96 → 2026-12-28 97（+1）
+2026-11-30 97 → 2026-12-29 97（+0）
 
 
 ---

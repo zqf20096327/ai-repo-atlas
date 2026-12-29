@@ -42,6 +42,18 @@
 > L15: `agy-bili` solves all three with a **Transcript First, On-Demand Vision** architecture inspired by `dsh-bilibili`, 
 > L71: ## Using with Any Standard MCP Client (Claude Code / Codex / Cursor)
 
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "HFZL4444/agy-bili 星数(近 2 点)"
+    x-axis ["2026-12-28", "2026-12-29"]
+    y-axis "stars" 20 --> 22
+    line [21, 21]
+```
+
+2026-12-28 21 → 2026-12-29 21（+0）
+
 
 ---
 *卡片 v1 · prompt 1.4 · 生成 2026-12-27 · 置信度 high · 依据 README sha `11bdbc3adf3e` · [字段定义](../../DATASET.md)*

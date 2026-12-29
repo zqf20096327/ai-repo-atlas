@@ -47,12 +47,12 @@ Python 编排工具：监控 GitHub/Linear/Jira/Asana 中带 pilot 标签的工�
 ```mermaid
 xychart-beta
     title "peterhoang1103991-cmd/pilot-ai-ticket-shipper 星数(近 2 点)"
-    x-axis ["2026-11-29", "2026-12-28"]
+    x-axis ["2026-11-30", "2026-12-29"]
     y-axis "stars" 57 --> 59
     line [58, 58]
 ```
 
-2026-11-29 58 → 2026-12-28 58（+0）
+2026-11-30 58 → 2026-12-29 58（+0）
 
 
 ---

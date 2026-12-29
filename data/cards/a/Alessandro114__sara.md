@@ -46,12 +46,12 @@ SARA 是可自托管的 WhatsApp AI agent，通过 WAHA 连接 WhatsApp，提供
 ```mermaid
 xychart-beta
     title "Alessandro114/sara 星数(近 2 点)"
-    x-axis ["2026-11-29", "2026-12-28"]
+    x-axis ["2026-11-30", "2026-12-29"]
     y-axis "stars" 10 --> 12
     line [11, 11]
 ```
 
-2026-11-29 11 → 2026-12-28 11（+0）
+2026-11-30 11 → 2026-12-29 11（+0）
 
 
 ---

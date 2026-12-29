@@ -45,13 +45,13 @@
 
 ```mermaid
 xychart-beta
-    title "paipiange2/ai-minigame-publisher 星数(近 2 点)"
-    x-axis ["2026-12-27", "2026-12-28"]
+    title "paipiange2/ai-minigame-publisher 星数(近 3 点)"
+    x-axis ["2026-12-27", "2026-12-28", "2026-12-29"]
     y-axis "stars" 0 --> 134
-    line [8, 123]
+    line [8, 123, 123]
 ```
 
-2026-12-27 8 → 2026-12-28 123（+115）
+2026-12-27 8 → 2026-12-29 123（+115）
 
 
 ---

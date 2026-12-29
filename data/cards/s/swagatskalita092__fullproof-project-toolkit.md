@@ -2,15 +2,15 @@
 
 ⭐ 15 · Python · MIT · 推送 2026-12-26 · [GitHub](https://github.com/swagatskalita092/fullproof-project-toolkit) · 个人维护
 
-**为求职者自动构建并验证作品集项目的 Claude agent**
+**为开发者用 Claude 构建/审计面试作品集项目的技能包**
 
-以 Claude Code skills 形式运行的 agent 工具包：通过提问或检索选定项目创意，先写下不可变式与风险，再分阶段构建、故意制造损坏版本、在第二环境独立复跑验证、并输出含真实 bug 记录的文档。包含 15 个可单独导入的 SKILL.md、7 步流程文档，以及两个由该 agent 端到端构建的示例项目（OpsGate、Leaseward）。需具备文件、shell、git 访问能力的 Claude Code 环境；纯聊天中可使用但无法代跑代码。
+一组面向 Claude Code 的 15 个技能插件：autopilot 技能通过几轮提问确定项目想法后自动构建项目、做对抗性测试、验证并撰写文档，全程三次暂停供用户确认；project-self-audit 技能以陌生攻击者视角对已有项目做漏洞审计，每条发现附真实请求与输出。另含风险命名、分阶段构建、验证清单、案例撰写等七步流程文档。仅通过插件方式在本地副本上运行，审计对象须为用户自有或获授权的项目。
 
 ## 筛选速览
 
 | 维度 | 判定 | 备注 |
 |---|---|---|
-| AI 角色 | `ai-ecosystem` | LLM/agent 周边工具 |
+| AI 角色 | `ai-native` | 本体是模型或模型工具 |
 | 许可风险 | `permissive` | MIT |
 | 部署形态 | `None` |  |
 | 模型依赖 | locked-api |  |
@@ -20,39 +20,39 @@
 
 ## 能力要点
 
-- 15 个自包含 SKILL.md，可整体 autopilot 或逐步使用
-- 构建后故意破坏并用真实输出验证的对抗性测试流程
-- 第二环境复跑与独立 agent 审计的验证机制
-- 仓库内含两个端到端构建的真实示例项目与测试
+- 15 个自包含 SKILL.md 技能，可整体安装或按需复制单个技能
+- project-self-audit 对已有项目做对抗性审计，每条发现附真实请求输出
+- fullproof-autopilot 自动完成选idea、构建、攻击、验证、文档化并三次征求确认
+- 附两个由 agent 构建并经人工复审的完整项目（OpsGate、Leaseward）作参考
 
 ## 适用场景
 
-- 为面试准备经过验证的portfolio项目
-- 对已有项目做诚实的差距自检
-- 面试前用 defend-your-project 演练提问
-- 为 LLM 功能设计对抗性测试场景
+- 为求职准备经过对抗性验证、附工程日志的作品集项目
+- 对已通过测试的个人项目做漏洞自查
+- 按七步流程逐步完成从想法到简历条目的工程实践
 
 ## 场景标签
 
-`编码 Agent` · 领域:编码与开发
+`编码 Agent` `代码审查` · 领域:编码与开发
 
 ## 证据(README 行号)
 
-> L13: **A Claude agent that builds interview-ready projects for you.** Answer a few questions, or let it research your do
-> L48: You need Claude Code (or any Claude setup that reads skills) with real file, shell and git access.
+> L13: **Finds the bugs your passing tests miss.** Claude skills that start your project, attack it the way a stranger wou
+> L55: claude plugin marketplace add swagatskalita092/fullproof-project-toolkit
+> L143: |`fullproof-autopilot`|You want a project picked, built, broken, verified, documented and committed, with three ch
 
 ## 星数曲线
 
 ```mermaid
 xychart-beta
     title "swagatskalita092/fullproof-project-toolkit 星数(近 5 点)"
-    x-axis ["2026-12-21", "2026-12-23", "2026-12-24", "2026-12-25", "2026-12-28"]
+    x-axis ["2026-12-21", "2026-12-23", "2026-12-24", "2026-12-25", "2026-12-29"]
     y-axis "stars" 5 --> 16
     line [6, 12, 14, 15, 15]
 ```
 
-2026-12-21 6 → 2026-12-28 15（+9）
+2026-12-21 6 → 2026-12-29 15（+9）
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-22 · 置信度 high · 依据 README sha `52908b8d0401` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-29 · 置信度 high · 依据 README sha `0f638dd731c7` · [字段定义](../../DATASET.md)*

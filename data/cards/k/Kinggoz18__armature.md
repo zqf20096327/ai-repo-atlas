@@ -41,6 +41,18 @@ Armature 为语言模型提供构建 three.js 三维场景的执行与校验环�
 > L7: It is made for models that struggle to do this alone, such as small hosted models and models on your own computer. I
 > L62: To use it from an MCP client such as Claude Code, have the client start `node /path/to/armature/bin/armature.ts mcp
 
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "Kinggoz18/armature 星数(近 2 点)"
+    x-axis ["2026-12-28", "2026-12-29"]
+    y-axis "stars" 7 --> 9
+    line [8, 8]
+```
+
+2026-12-28 8 → 2026-12-29 8（+0）
+
 
 ---
 *卡片 v1 · prompt 1.4 · 生成 2026-12-27 · 置信度 high · 依据 README sha `0916b70ae59f` · [字段定义](../../DATASET.md)*

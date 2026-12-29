@@ -45,12 +45,12 @@ AAMF（Autonomous Agent Migration Framework）是一个面向大规模代码语�
 ```mermaid
 xychart-beta
     title "jafreck/AAMF 星数(近 2 点)"
-    x-axis ["2026-12-27", "2026-12-28"]
+    x-axis ["2026-12-27", "2026-12-29"]
     y-axis "stars" 12 --> 14
     line [13, 13]
 ```
 
-2026-12-27 13 → 2026-12-28 13（+0）
+2026-12-27 13 → 2026-12-29 13（+0）
 
 
 ---

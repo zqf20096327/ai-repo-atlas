@@ -46,12 +46,12 @@ TypeScript monorepo，核心为协议无关的能力路由器（CapabilityRouter
 ```mermaid
 xychart-beta
     title "zaber-dev/free-ai-gateway 星数(近 3 点)"
-    x-axis ["2026-11-29", "2026-12-07", "2026-12-28"]
+    x-axis ["2026-11-30", "2026-12-07", "2026-12-29"]
     y-axis "stars" 15 --> 18
     line [16, 17, 17]
 ```
 
-2026-11-29 16 → 2026-12-28 17（+1）
+2026-11-30 16 → 2026-12-29 17（+1）
 
 
 ---

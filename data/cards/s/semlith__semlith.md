@@ -2,9 +2,9 @@
 
 ⭐ 15 · Rust · Apache-2.0 · 推送 2026-12-26 · [GitHub](https://github.com/semlith/semlith) · [官网](https://semlith.com) · 个人维护
 
-**为 AI agent 提供本地代码与文档搜索的 MCP 服务**
+**为 AI Agent 提供本地代码与文档搜索的 MCP 索引服务**
 
-单二进制工具，将代码仓库、PDF、Office 文档、笔记本和 Markdown 索引为本地搜索库，通过 MCP 协议（stdio 与 HTTP）向 agent 客户端提供 16 个检索工具。查询同时走向量索引与关键词索引并融合排序，同一次解析建立符号调用图；文件保存时由 watcher 重新嵌入。默认仅绑定 127.0.0.1，无查询时网络请求，支持 --airgap；嵌入模型约 52 MB 经 ONNX Runtime 运行，Apple silicon 与 GPU 可作加速通道。
+单一二进制的本地检索工具：为代码仓库、PDF、Office 文档、notebook 和 Markdown 建立向量与关键词混合索引，并在同一遍扫描中构建代码调用图（定义、调用、导入边，覆盖 46 种语言）。通过 MCP server 向 Agent 客户端提供 16 个检索工具，文件保存时由守护进程自动重嵌入，查询无需 API key 与网络。本地搜索索引以服务形式供 Agent 接入，部署途径为官方安装脚本、cargo install 或发布归档；要求 64 位平台，Linux 需 glibc 2.34+。
 
 ## 筛选速览
 
@@ -13,24 +13,23 @@
 | AI 角色 | `ai-ecosystem` | LLM/agent 周边工具 |
 | 许可风险 | `permissive` | Apache-2.0 |
 | 部署形态 | `desktop` | 安装包/桌面程序 |
-| 模型依赖 | local-ok | 支持本地模型 |
+| 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |
 | 安装摩擦 | `medium` | 含编译或系统依赖之一 |
 | 成熟度 | — | 结构信号不足 |
 
 ## 能力要点
 
-- 混合检索：向量索引与关键词索引融合排序，命中标注来源列表
-- 同一遍解析构建代码图：定义/调用/导入为节点与边，46 种语言带边
-- MCP 服务器提供 8-16 个工具，semlith setup 自动注册到 agent 客户端
-- 本地优先：查询时无网络、无 API key，门户仅绑定 127.0.0.1 并支持 --airgap
+- 混合检索：向量索引与关键词索引（FTS5）融合排序
+- 代码图：调用、导入、re-export 边并标注支持程度，46 种语言
+- MCP server 默认列出 8 个工具、共 16 个，支持 4 个 MCP 协议版本
+- 本地优先：查询无 API key 无网络，--airgap 拒绝所有出站请求
 
 ## 适用场景
 
-- 让 coding agent 在大型代码库中定位相关代码片段而非整文件阅读
-- 把 PDF、Word 等文档纳入 agent 可检索的知识范围
-- 查询符号的调用者、影响面与两符号间的连接路径
-- 离线/隔离环境下为 agent 提供本地检索服务
+- 让 Agent 在大型代码库中定位回答问题所需的代码片段
+- 为 Agent 索引 PDF/Word 等文档以供检索问答
+- 查询函数调用关系与变更影响范围
 
 ## 场景标签
 
@@ -38,22 +37,22 @@
 
 ## 证据(README 行号)
 
-> L42: - **Made for agents.** An MCP server with eight tools listed by default and
-> L157: `semlith setup` registers the MCP server at user scope in each installed client
-> L166: `semlith mcp` serves MCP over stdio, and the daemon serves the same tools over
+> L6: **Local search over your code and documents for AI agents.**
+> L43: - **Made for agents.** An MCP server with eight tools listed by default and
+> L167: `semlith mcp` serves MCP over stdio, and the daemon serves the same tools over
 
 ## 星数曲线
 
 ```mermaid
 xychart-beta
     title "semlith/semlith 星数(近 4 点)"
-    x-axis ["2026-11-29", "2026-12-02", "2026-12-25", "2026-12-28"]
+    x-axis ["2026-11-30", "2026-12-02", "2026-12-25", "2026-12-29"]
     y-axis "stars" 12 --> 16
     line [13, 14, 15, 15]
 ```
 
-2026-11-29 13 → 2026-12-28 15（+2）
+2026-11-30 13 → 2026-12-29 15（+2）
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-11-18 · 置信度 high · 依据 README sha `95d7cdc87e09` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-29 · 置信度 high · 依据 README sha `8206d365ca95` · [字段定义](../../DATASET.md)*

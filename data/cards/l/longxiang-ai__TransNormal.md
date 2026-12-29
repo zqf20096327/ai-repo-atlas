@@ -45,13 +45,13 @@ ICML 2026 论文 TransNormal 的官方实现：基于单步扩散模型，从单
 
 ```mermaid
 xychart-beta
-    title "longxiang-ai/TransNormal 星数(近 3 点)"
-    x-axis ["2026-11-29", "2026-11-30", "2026-12-28"]
-    y-axis "stars" 22 --> 25
-    line [23, 24, 24]
+    title "longxiang-ai/TransNormal 星数(近 2 点)"
+    x-axis ["2026-11-30", "2026-12-29"]
+    y-axis "stars" 23 --> 25
+    line [24, 24]
 ```
 
-2026-11-29 23 → 2026-12-28 24（+1）
+2026-11-30 24 → 2026-12-29 24（+0）
 
 
 ---

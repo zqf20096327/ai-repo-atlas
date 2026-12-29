@@ -44,13 +44,13 @@ MCP 服务器，向 AI 代理提供 Unity API 文档查询：按关键词检索�
 
 ```mermaid
 xychart-beta
-    title "fuatcankoseoglu/unity-api-mcp 星数(近 2 点)"
-    x-axis ["2026-12-27", "2026-12-28"]
+    title "fuatcankoseoglu/unity-api-mcp 星数(近 3 点)"
+    x-axis ["2026-12-27", "2026-12-28", "2026-12-29"]
     y-axis "stars" 63 --> 66
-    line [65, 64]
+    line [65, 64, 64]
 ```
 
-2026-12-27 65 → 2026-12-28 64（-1）
+2026-12-27 65 → 2026-12-29 64（-1）
 
 
 ---

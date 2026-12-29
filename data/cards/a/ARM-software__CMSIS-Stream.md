@@ -45,12 +45,12 @@ ARM 维护的 CMSIS-Stream 框架，将视频、音频、DSP 与 AI 组件统一
 ```mermaid
 xychart-beta
     title "ARM-software/CMSIS-Stream 星数(近 2 点)"
-    x-axis ["2026-11-29", "2026-12-28"]
+    x-axis ["2026-11-30", "2026-12-29"]
     y-axis "stars" 40 --> 42
     line [41, 41]
 ```
 
-2026-11-29 41 → 2026-12-28 41（+0）
+2026-11-30 41 → 2026-12-29 41（+0）
 
 
 ---

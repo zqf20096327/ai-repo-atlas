@@ -42,6 +42,18 @@
 > L29: 这不是提示词优化问题，而是**系统工程问题**。PlotPilot 的答案是：构建一套完整的剧情状态管理基础设施，让 LLM 只做它最擅长的事——在结构化上下文中生成高质量叙事片段。
 > L134: |AI 接入|OpenAI 兼容协议 / Anthropic Claude / 火山方舟 Doubao|统一接口抽象，模型切换不改业务代码|
 
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "shenminglinyi/PlotPilot 星数(近 2 点)"
+    x-axis ["2026-12-28", "2026-12-29"]
+    y-axis "stars" 1497 --> 1499
+    line [1498, 1498]
+```
+
+2026-12-28 1,498 → 2026-12-29 1,498（+0）
+
 
 ---
 *卡片 v1 · prompt 1.4 · 生成 2026-12-27 · 置信度 high · 依据 README sha `988f771409d4` · [字段定义](../../DATASET.md)*

@@ -45,13 +45,13 @@
 
 ```mermaid
 xychart-beta
-    title "yufanwang07/provenance-browser 星数(近 3 点)"
-    x-axis ["2026-12-14", "2026-12-16", "2026-12-28"]
+    title "yufanwang07/provenance-browser 星数(近 4 点)"
+    x-axis ["2026-12-14", "2026-12-16", "2026-12-28", "2026-12-29"]
     y-axis "stars" 4 --> 13
-    line [5, 9, 12]
+    line [5, 9, 12, 12]
 ```
 
-2026-12-14 5 → 2026-12-28 12（+7）
+2026-12-14 5 → 2026-12-29 12（+7）
 
 
 ---

@@ -45,13 +45,13 @@
 
 ```mermaid
 xychart-beta
-    title "TheBrainLab/Spikingformer 星数(近 3 点)"
-    x-axis ["2026-11-29", "2026-11-30", "2026-12-28"]
-    y-axis "stars" 155 --> 158
-    line [156, 157, 157]
+    title "TheBrainLab/Spikingformer 星数(近 2 点)"
+    x-axis ["2026-11-30", "2026-12-29"]
+    y-axis "stars" 156 --> 158
+    line [157, 157]
 ```
 
-2026-11-29 156 → 2026-12-28 157（+1）
+2026-11-30 157 → 2026-12-29 157（+0）
 
 
 ---

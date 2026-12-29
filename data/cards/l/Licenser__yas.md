@@ -41,6 +41,18 @@ YAS 是 Rust 编写的自调优 LLM 推理引擎，面向想在单机 VRAM 与�
 > L23: to be self tuning.
 > L152: Then open <http://localhost:4242>, or point any OpenAI client at `http://localhost:4242/v1`.
 
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "Licenser/yas 星数(近 2 点)"
+    x-axis ["2026-12-28", "2026-12-29"]
+    y-axis "stars" 2 --> 4
+    line [3, 3]
+```
+
+2026-12-28 3 → 2026-12-29 3（+0）
+
 
 ---
 *卡片 v1 · prompt 1.4 · 生成 2026-12-27 · 置信度 high · 依据 README sha `82dc512d259a` · [字段定义](../../DATASET.md)*

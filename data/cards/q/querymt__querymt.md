@@ -2,9 +2,9 @@
 
 ⭐ 15 · Rust · MIT · 推送 2026-12-26 · [GitHub](https://github.com/querymt/querymt) · [官网](https://query.mt) · 组织维护
 
-**面向开发者的统一 LLM 接口框架与插件式 provider 架构**
+**开发者可配置文件的编码 agent 工作区，接云端或本地模型**
 
-QueryMaTe 是以 Rust 编写的 LLM 统一接口库与 agent 运行时：通过基于插件的架构（含 WASM/Extism 加载器）接入多种 LLM provider，以 providers.toml 配置。核心 crate querymt 提供 LLMBuilder/ChatMessage 等构建 API，querymt-agent 是高层 agent 运行时，支持 ACP stdio/WebSocket、API（含 SFT 导出）、内嵌 Svelte dashboard 四种互斥传输模式。安装方式为安装脚本（curl/PowerShell）或 Cargo 依赖引入；dashboard 源码构建需 Node.js 与 npm，macOS Silicon 发布版需清除 quarantine 标记。
+QueryMT 是一个开源的编码 agent 工作区：通过配置文件定义 agent，让 agent 读代码、运行测试、生成 diff 并等待用户接受变更。可在同一会话切换云端与本地模型，也可为同一任务的不同 agent 分配不同模型。提供 Desktop 应用与 qmtcode/qmt/qmacp/qmcp 等命令行工具，支持 TOML 配置复用、多机共享模型（Mesh）、MCP 工具与 ACP 协议，附带 Rust 库与 Python 接入示例。
 
 ## 筛选速览
 
@@ -13,44 +13,47 @@ QueryMaTe 是以 Rust 编写的 LLM 统一接口库与 agent 运行时：通过�
 | AI 角色 | `ai-ecosystem` | LLM/agent 周边工具 |
 | 许可风险 | `permissive` | MIT |
 | 部署形态 | `None` |  |
-| 模型依赖 | — | README 未给出锁定关系 |
+| 模型依赖 | local-ok | 支持本地模型 |
 | 硬件要求 | — | 无带数字的原话,不猜 |
 | 安装摩擦 | `low` | 无编译、无系统依赖或容器化 |
 | 成熟度 | — | 结构信号不足 |
 
 ## 能力要点
 
-- 插件式架构统一多种 LLM provider 接口（Extism/WASM 加载）
-- querymt-agent 高层 agent 运行时，TOML 配置加载
-- 四种传输模式：ACP stdio、ACP WebSocket、API（含 SFT 导出）、内嵌 dashboard
+- 配置驱动的 agent 定义：TOML 保存模型、工具与指令
+- 本地（Ollama/llama.cpp）与云端模型可在同一会话切换
+- Coder Team 多 agent 协作：explorer/coder/reviewer 分工与 Git worktree
+- QueryMT Mesh 在多台机器间共享模型 provider
 
 ## 适用场景
 
-- 在 Rust 项目中用统一 API 调用不同 LLM provider
-- 以 ACP 协议接入工具链运行 agent
-- 通过内嵌 dashboard 与 agent 交互并导出 SFT 数据
+- 让 agent 追踪 bug、运行测试并审查代码变更
+- 编码 agent 与审查 agent 使用不同模型协作
+- 在笔记本上调用工作站的 GPU 模型
+- 用脚本通过 ACP 驱动多个 agent 工作流
 
 ## 场景标签
 
-`模型网关` `Agent 框架` · 领域:Agent 开发
+`编码 Agent` `Agent 框架` `多智能体` · 领域:Agent 开发
 
 ## 证据(README 行号)
 
-> L7: A unified interface for Large Language Models (LLMs) with support for various providers via a plugin-based architect
-> L63: The `querymt-agent` crate (in `crates/agent`) is the high-level agent runtime for QueryMaTe.
+> L11: QueryMT is an open-source workspace for coding agents. Ask an agent to trace a bug,
+> L26: You can use Codex, Claude Code (Anthropic), xAI or Kimi Code, add an API key
+> L48: **Reuse your setup.** Save the model, tools and instructions for a task in
 
 ## 星数曲线
 
 ```mermaid
 xychart-beta
     title "querymt/querymt 星数(近 3 点)"
-    x-axis ["2026-11-29", "2026-12-25", "2026-12-28"]
+    x-axis ["2026-11-30", "2026-12-25", "2026-12-29"]
     y-axis "stars" 13 --> 16
     line [14, 15, 15]
 ```
 
-2026-11-29 14 → 2026-12-28 15（+1）
+2026-11-30 14 → 2026-12-29 15（+1）
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-10-31 · 置信度 high · 依据 README sha `d747c4fb7a36` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-29 · 置信度 high · 依据 README sha `990caf81ebdd` · [字段定义](../../DATASET.md)*

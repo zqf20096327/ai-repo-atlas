@@ -45,13 +45,13 @@
 
 ```mermaid
 xychart-beta
-    title "outhsics/openfang-auto-clip 星数(近 4 点)"
-    x-axis ["2026-11-29", "2026-11-30", "2026-12-19", "2026-12-28"]
-    y-axis "stars" 37 --> 41
-    line [38, 39, 40, 40]
+    title "outhsics/openfang-auto-clip 星数(近 3 点)"
+    x-axis ["2026-11-30", "2026-12-19", "2026-12-29"]
+    y-axis "stars" 38 --> 41
+    line [39, 40, 40]
 ```
 
-2026-11-29 38 → 2026-12-28 40（+2）
+2026-11-30 39 → 2026-12-29 40（+1）
 
 
 ---

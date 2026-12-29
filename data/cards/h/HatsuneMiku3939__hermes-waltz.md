@@ -41,6 +41,18 @@
 > L13: Hermes provides the reasoning, tools, connectors, and approval policy. Your workspace provides memory and skills. W
 > L32: - Hermes Agent `>= 0.22.6` (Python 3.11+)
 
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "HatsuneMiku3939/hermes-waltz 星数(近 2 点)"
+    x-axis ["2026-12-28", "2026-12-29"]
+    y-axis "stars" 27 --> 29
+    line [28, 28]
+```
+
+2026-12-28 28 → 2026-12-29 28（+0）
+
 
 ---
 *卡片 v1 · prompt 1.4 · 生成 2026-12-27 · 置信度 high · 依据 README sha `75b4eb9efc4d` · [字段定义](../../DATASET.md)*

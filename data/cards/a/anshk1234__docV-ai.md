@@ -46,12 +46,12 @@ docV.ai 是 ALGOTHON 26 参赛项目：摄取 PDF（pypdf）、图像（Gemini V
 ```mermaid
 xychart-beta
     title "anshk1234/docV-ai 星数(近 2 点)"
-    x-axis ["2026-11-29", "2026-12-28"]
+    x-axis ["2026-11-30", "2026-12-29"]
     y-axis "stars" 23 --> 25
     line [24, 24]
 ```
 
-2026-11-29 24 → 2026-12-28 24（+0）
+2026-11-30 24 → 2026-12-29 24（+0）
 
 
 ---

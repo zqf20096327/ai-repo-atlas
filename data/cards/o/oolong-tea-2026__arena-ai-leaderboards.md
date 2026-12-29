@@ -44,13 +44,13 @@ Arena AI（原 LMSYS Chatbot Arena）不提供公开 API，本仓库通过 GitHu
 
 ```mermaid
 xychart-beta
-    title "oolong-tea-2026/arena-ai-leaderboards 星数(近 4 点)"
-    x-axis ["2026-11-29", "2026-11-30", "2026-12-19", "2026-12-28"]
-    y-axis "stars" 42 --> 46
-    line [43, 44, 45, 45]
+    title "oolong-tea-2026/arena-ai-leaderboards 星数(近 3 点)"
+    x-axis ["2026-11-30", "2026-12-19", "2026-12-29"]
+    y-axis "stars" 43 --> 46
+    line [44, 45, 45]
 ```
 
-2026-11-29 43 → 2026-12-28 45（+2）
+2026-11-30 44 → 2026-12-29 45（+1）
 
 
 ---

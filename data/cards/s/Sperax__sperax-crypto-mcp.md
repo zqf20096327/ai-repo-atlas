@@ -2,9 +2,9 @@
 
 ⭐ 16 · TypeScript · MIT · 推送 2026-12-26 · [GitHub](https://github.com/Sperax/sperax-crypto-mcp) · 组织维护
 
-**Sperax DeFi 生态的 MCP 服务器：让 AI agent 查询链上协议数据**
+**让 AI agent 通过 MCP 访问 Sperax DeFi 协议数据的服务器**
 
-面向 Sperax 协议（Arbitrum/BNB Chain/Ethereum）的 Model Context Protocol 服务器与插件，使 Claude Desktop、Cursor 等 AI agent 能查询 USDs 稳定币、SPA/veSPA/xSPA 质押、Demeter 收益农场、Vault 抵押、预言机价格与治理提案等数据。提供 57 个工具与 11 个文档资源，支持 stdio 与 HTTP 两种运行模式及自定义 RPC 端点。以 Node.js 18+ 源码方式构建运行，收录于 Anthropic 官方 MCP Registry。
+Sperax 协议的 Model Context Protocol 服务器：向 AI agent 暴露 60 余个工具，覆盖 USDs 稳定币、Vault 抵押品、SPA/veSPA 质押、Demeter 农场、Dripper、Chainlink 预言机、协议分析、治理与收益储备等链上数据读取与模拟计算，另提供 11 个协议文档资源。支持 Claude Desktop、Cursor/VS Code 的 MCP 配置接入，可运行 stdio 或 HTTP 服务器模式，推荐搭配自定义 Arbitrum RPC 端点。面向希望在 AI 工作区内使用加密与 DeFi 工具的开发者。
 
 ## 筛选速览
 
@@ -13,23 +13,24 @@
 | AI 角色 | `ai-ecosystem` | LLM/agent 周边工具 |
 | 许可风险 | `permissive` | MIT |
 | 部署形态 | `None` |  |
-| 模型依赖 | locked-api |  |
+| 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |
 | 安装摩擦 | `medium` | 含编译或系统依赖之一 |
 | 成熟度 | — | 结构信号不足 |
 
 ## 能力要点
 
-- 57 个工具覆盖 USDs/Vault/SPA 质押/Demeter 农场/预言机/治理等 8 类查询
-- 支持 stdio（Claude Desktop/Cursor/VS Code）与 HTTP 服务器两种模式
-- 提供 11 个协议文档资源与 15 个示例 Prompt
-- 支持自定义 Arbitrum RPC 端点
+- 60+ MCP 工具覆盖 USDs、SPA/veSPA、Demeter、预言机、治理等 9 个模块
+- 提供 11 个 sperax:// 协议文档资源与示例对话/提示词
+- 支持 stdio 与 HTTP 两种服务器模式，可配置自定义 RPC
+- 已列入 Anthropic 官方 MCP Registry
 
 ## 适用场景
 
-- 在 Claude Desktop 中查询 USDs 余额、APY 与收益估算
-- 让 AI agent 比较 Demeter 农场 APR 并计算质押投票权
-- 获取 Sperax 协议健康度与治理提案概况
+- 在 Claude Desktop 中查询 USDs 收益与再基准状态
+- 通过对话筛选高 APR 的 Demeter 农场并计算收益
+- 检查预言机价格新鲜度与锚定偏差
+- 计算 veSPA 锁仓投票权与协议健康度
 
 ## 场景标签
 
@@ -39,20 +40,20 @@
 
 > L3:  Model Context Protocol Server for Sperax DeFi Ecosystem
 > L9:  Enable AI agents to interact with USDs (auto-yield stablecoin), SPA governance, veSPA staking, and Demeter yield fa
-> L57: ### Claude Desktop
+> L112: ## 🛠️ Available Tools
 
 ## 星数曲线
 
 ```mermaid
 xychart-beta
     title "Sperax/sperax-crypto-mcp 星数(近 2 点)"
-    x-axis ["2026-11-29", "2026-12-28"]
+    x-axis ["2026-11-30", "2026-12-29"]
     y-axis "stars" 15 --> 17
     line [16, 16]
 ```
 
-2026-11-29 16 → 2026-12-28 16（+0）
+2026-11-30 16 → 2026-12-29 16（+0）
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-10-30 · 置信度 high · 依据 README sha `9ab65e185606` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-29 · 置信度 high · 依据 README sha `21e6c48009c0` · [字段定义](../../DATASET.md)*

@@ -45,13 +45,13 @@
 
 ```mermaid
 xychart-beta
-    title "JasonYANG170/oshw-readme-skill 星数(近 4 点)"
-    x-axis ["2026-11-29", "2026-11-30", "2026-12-10", "2026-12-28"]
-    y-axis "stars" 20 --> 24
-    line [21, 22, 23, 23]
+    title "JasonYANG170/oshw-readme-skill 星数(近 3 点)"
+    x-axis ["2026-11-30", "2026-12-10", "2026-12-29"]
+    y-axis "stars" 21 --> 24
+    line [22, 23, 23]
 ```
 
-2026-11-29 21 → 2026-12-28 23（+2）
+2026-11-30 22 → 2026-12-29 23（+1）
 
 
 ---

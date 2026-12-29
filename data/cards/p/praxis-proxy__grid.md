@@ -2,9 +2,9 @@
 
 ⭐ 15 · Rust · Apache-2.0 · 推送 2026-12-26 · [GitHub](https://github.com/praxis-proxy/grid) · 组织维护
 
-**跨 Kubernetes 集群连接推理提供方的路由网络操作器**
+**跨 Kubernetes 集群连接推理服务提供方的路由控制面**
 
-AI Grid Network (AGN) 是一个 Rust 编写的 Kubernetes 操作器，跨集群、云服务与外部 API 发现并跟踪推理提供方，通过 SWIM 协议交换成员与提供方状态，并以 ConfigMap 形式向 Praxis AI 网关发布路由 overlay；网关基于本地快照为每个请求选择提供方。提供 GridNetwork/GridSite/InferenceProvider 等自定义资源，支持 noMetrics/queueDepth/kvCachePressure 三种评分策略。面向自建多站点推理路由的运维/开发者；项目处于 technical preview，不部署模型、不做迁移兼容承诺，用户需自备集群、后端、凭据与网关部署。
+AGN 通过 Kubernetes operator 发现参与站点、跟踪推理提供方可用性，并经 SWIM 协议在 peer operator 间交换成员与状态，为网关发布路由 overlay（ConfigMap），网关据此为每个请求选择提供方。提供三种入门路径：本地单集群资格测试（kind）、既有集群 Helm 安装、外部 API 声明示例。当前为 technical preview，不提供模型部署或租户目录，站点需自备集群、凭据与网络连通。
 
 ## 筛选速览
 
@@ -20,16 +20,16 @@ AI Grid Network (AGN) 是一个 Rust 编写的 Kubernetes 操作器，跨集群�
 
 ## 能力要点
 
-- 操作器经 SWIM 与对端交换成员与提供方状态，不在请求路径上
-- 以 ConfigMap overlay 发布路由状态，网关可在不重启情况下重载
-- 三种提供方评分策略（noMetrics/queueDepth/kvCachePressure）
-- 提供 Go API 类型模块与 Helm/Kustomize 部署方式
+- operator 经 SWIM 与 peer 交换成员与提供方状态，网关从本地快照路由
+- 提供 noMetrics/queueDepth/kvCachePressure 三种打分策略选择提供方池
+- 工具发现经 MCP endpoint 探测 tools/list，模型发现基于提供方声明容量
+- 提供 grid-gateway operand 与 praxis-gateway chart 两种网关形态
 
 ## 适用场景
 
-- 跨多个 Kubernetes 集群组网并路由推理请求
-- 为 Praxis AI 网关发布可热重载的路由 overlay
-- 按队列深度或 KV 缓存压力选择提供方池
+- 在多个 Kubernetes 集群/云服务间统一管理推理提供方路由
+- 为 AI 网关维护可热重载的本地路由快照
+- 搭建单集群环境验证跨站点路由与提供方故障恢复行为
 
 ## 场景标签
 
@@ -37,22 +37,22 @@ AI Grid Network (AGN) 是一个 Rust 编写的 Kubernetes 操作器，跨集群�
 
 ## 证据(README 行号)
 
-> L3: AI Grid Network (AGN) connects inference providers across Kubernetes clusters,
-> L5: tracks provider availability, and publishes routing state for [Praxis AI]
-> L15: provider state with peer operators over SWIM. For Praxis AI gateways, it
+> L4: inference providers across Kubernetes clusters, cloud services, and external
+> L5: APIs. Its operator discovers participating sites, tracks provider availability,
+> L15: The operator watches Kubernetes custom resources and exchanges membership and
 
 ## 星数曲线
 
 ```mermaid
 xychart-beta
     title "praxis-proxy/grid 星数(近 2 点)"
-    x-axis ["2026-11-29", "2026-12-28"]
+    x-axis ["2026-11-30", "2026-12-29"]
     y-axis "stars" 14 --> 16
     line [15, 15]
 ```
 
-2026-11-29 15 → 2026-12-28 15（+0）
+2026-11-30 15 → 2026-12-29 15（+0）
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-11-01 · 置信度 high · 依据 README sha `345095079ee8` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-29 · 置信度 high · 依据 README sha `94503212a14f` · [字段定义](../../DATASET.md)*

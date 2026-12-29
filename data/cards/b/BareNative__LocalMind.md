@@ -42,6 +42,18 @@ C++23 编写的本地 LLM 推理引擎：通过实测机器的内存、PCIe 与 
 > L30: - **Drop-in API**: OpenAI-compatible, with streaming, separate reasoning and function calling.
 > L66: |OpenAI-compatible HTTP API (streaming, separate reasoning, function calling)|works locally; tested with OpenAI's P
 
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "BareNative/LocalMind 星数(近 2 点)"
+    x-axis ["2026-12-28", "2026-12-29"]
+    y-axis "stars" 2 --> 4
+    line [3, 3]
+```
+
+2026-12-28 3 → 2026-12-29 3（+0）
+
 
 ---
 *卡片 v1 · prompt 1.4 · 生成 2026-12-27 · 置信度 high · 依据 README sha `b767cf0d4508` · [字段定义](../../DATASET.md)*

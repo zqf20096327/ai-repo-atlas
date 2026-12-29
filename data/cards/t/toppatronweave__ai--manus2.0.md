@@ -44,13 +44,13 @@ Manus 定位为自主 AI Agent，可在用户授权下编写并执行脚本、�
 
 ```mermaid
 xychart-beta
-    title "toppatronweave/ai--manus2.0 星数(近 3 点)"
-    x-axis ["2026-11-29", "2026-11-30", "2026-12-28"]
-    y-axis "stars" 205 --> 379
-    line [365, 219, 219]
+    title "toppatronweave/ai--manus2.0 星数(近 2 点)"
+    x-axis ["2026-11-30", "2026-12-29"]
+    y-axis "stars" 218 --> 220
+    line [219, 219]
 ```
 
-2026-11-29 365 → 2026-12-28 219（-146）
+2026-11-30 219 → 2026-12-29 219（+0）
 
 
 ---

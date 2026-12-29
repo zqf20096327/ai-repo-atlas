@@ -2,15 +2,15 @@
 
 ⭐ 17 · TypeScript · Apache-2.0 · 推送 2026-12-27 · [GitHub](https://github.com/Dirgha-AI/dirgha) · [官网](https://dirgha.ai) · 组织维护
 
-**本地运行的终端/桌面编码代理：每次工具调用前置规则与签收**
+**本地运行的编码 agent：每次工具调用有规则、审批与可离线验证的回执**
 
-运行于本机的编码代理，对每次 shell、文件、git、MCP 调用在执行前经确定性策略门控检查人类编写的规则，审批绑定动作摘要，执行在沙箱中，每个动作产出可离线验证的 Ed25519 签名回执，支出受合同上限约束。以 npm 包分发，需 Node.js 22+，桌面客户端基于 Tauri。治理分 developer/safe-dev/team/enterprise/robotics 五档配置文件逐级收紧，限制包括单机控制平面、安装包为未签名的预览版。
+Dirgha 是运行在终端与桌面的完整编码 agent，核心机制为五个顺序执行的环节：工具调用前的确定性策略门（Dirgha Guard）、绑定动作摘要的审批、沙箱执行、可离线验证的 Ed25519 签名回执链（Merkle 检查点），以及以合同形式设定的支出上限。通过 developer/safe-dev/team/enterprise/robotics 五档 profile 渐进治理，组织策略可用只读文件锁定；另提供 loopback 网关，供既有编码 agent 的调用经同一门检查。控制平面当前为单主机 SQLite。
 
 ## 筛选速览
 
 | 维度 | 判定 | 备注 |
 |---|---|---|
-| AI 角色 | `ai-ecosystem` | LLM/agent 周边工具 |
+| AI 角色 | `ai-native` | 本体是模型或模型工具 |
 | 许可风险 | `permissive` | Apache-2.0 |
 | 部署形态 | `desktop` | 安装包/桌面程序 |
 | 模型依赖 | local-ok | 支持本地模型 |
@@ -20,39 +20,38 @@
 
 ## 能力要点
 
-- 每次工具调用前经确定性策略门控检查人类编写规则
-- 每个动作产出可离线验证的签名回执（Ed25519、Merkle 检查点）
-- 五种治理配置文件从无门控到强制执行逐级切换
-- 本地回环网关让已有编码代理的调用经过同一门控
+- 每次工具调用前经确定性策略门检查，拒绝时指明命中的规则
+- 每个动作生成 Ed25519 签名回执，dirgha evidence verify 可离线验证
+- 审批绑定动作摘要，静默即拒绝，请求 45 秒过期
+- loopback 网关让 Anthropic-wire/OpenAI-wire 编码 agent 的调用经同一门
 
 ## 适用场景
 
-- 在本地或气隙环境运行有策略控制的编码代理
-- 团队对共享仓库中的代理操作实施强制门控与可验证追溯
-- 为机器人/物理 AI 流水线接入人工审批门控
+- 对 shell、文件写入、git push 与 MCP 调用执行代码级边界而非提示词约束
+- 在无网络/隔离环境中配合本地模型运行编码 agent
+- 团队共享仓库中对高风险动作强制审批并留存可验证记录
 
 ## 场景标签
 
-`多智能体` `编码 Agent` `LLM 可观测性` `网络安全` · 领域:Agent 开发
+`编码 Agent` · 领域:编码与开发
 
 ## 证据(README 行号)
 
 > L7: A complete coding agent for the terminal and desktop, against any model provider you hold a key for or a local model
 > L9: Five mechanisms run in order: a deterministic policy gate checks a human-authored rule (Dirgha Guard, the `lokahi` m
-> L97: |**Dirgha** (this repository)|Coding agent, loopback gateway, digest-bound approvals, signed receipts, desktop clie
 
 ## 星数曲线
 
 ```mermaid
 xychart-beta
     title "Dirgha-AI/dirgha 星数(近 3 点)"
-    x-axis ["2026-11-29", "2026-12-14", "2026-12-28"]
+    x-axis ["2026-11-30", "2026-12-14", "2026-12-29"]
     y-axis "stars" 15 --> 18
     line [16, 17, 17]
 ```
 
-2026-11-29 16 → 2026-12-28 17（+1）
+2026-11-30 16 → 2026-12-29 17（+1）
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-27 · 置信度 high · 依据 README sha `64b5b2028d23` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-29 · 置信度 high · 依据 README sha `10debec0f1fb` · [字段定义](../../DATASET.md)*

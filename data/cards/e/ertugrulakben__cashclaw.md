@@ -46,12 +46,12 @@ CashClaw 是一组 OpenClaw 技能，将接入的 AI agent 变为可出售、交
 ```mermaid
 xychart-beta
     title "ertugrulakben/cashclaw 星数(近 2 点)"
-    x-axis ["2026-11-29", "2026-12-28"]
+    x-axis ["2026-11-30", "2026-12-29"]
     y-axis "stars" 309 --> 311
     line [310, 310]
 ```
 
-2026-11-29 310 → 2026-12-28 310（+0）
+2026-11-30 310 → 2026-12-29 310（+0）
 
 
 ---

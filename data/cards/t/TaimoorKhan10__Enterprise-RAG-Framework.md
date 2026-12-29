@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "TaimoorKhan10/Enterprise-RAG-Framework 星数(近 2 点)"
-    x-axis ["2026-12-26", "2026-12-28"]
+    x-axis ["2026-12-26", "2026-12-29"]
     y-axis "stars" 18 --> 20
     line [19, 19]
 ```
 
-2026-12-26 19 → 2026-12-28 19（+0）
+2026-12-26 19 → 2026-12-29 19（+0）
 
 
 ---

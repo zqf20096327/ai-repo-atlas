@@ -45,13 +45,13 @@
 
 ```mermaid
 xychart-beta
-    title "WAINAO-Haaper/talos-plugin 星数(近 4 点)"
-    x-axis ["2026-11-29", "2026-11-30", "2026-12-18", "2026-12-28"]
-    y-axis "stars" 25 --> 31
-    line [26, 29, 30, 30]
+    title "WAINAO-Haaper/talos-plugin 星数(近 3 点)"
+    x-axis ["2026-11-30", "2026-12-18", "2026-12-29"]
+    y-axis "stars" 28 --> 31
+    line [29, 30, 30]
 ```
 
-2026-11-29 26 → 2026-12-28 30（+4）
+2026-11-30 29 → 2026-12-29 30（+1）
 
 
 ---

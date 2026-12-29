@@ -2,9 +2,9 @@
 
 ⭐ 25 · Python · MIT · 推送 2026-12-27 · [GitHub](https://github.com/Skull-boy/scyvera) · [官网](https://skull-boy.github.io/scyvera/) · 个人维护
 
-**AI agent 运行时治理层：声明、执行并证明 agent 权限边界**
+**为 AI agent 声明并运行时强制执行权限边界的治理层**
 
-以契约文件定义 AI agent 可做什么、需人审批什么、绝不能做什么，在运行时强制执行而非仅写入文档。工作流为扫描环境生成契约草稿、校验 lint、两级强制（容器边界与进程内 gate，未声明动作默认拒绝），并提供哈希链注册表与评估追踪以事后证明。提供通用容器镜像与 Python/TypeScript/Rust 三个运行时，通过共享 59 向量一致性测试集验证；MCP 服务器暴露五个工具供 agent 主机调用；Rust 运行时的 agent 间委派为实验特性。
+Scyvera 为 AI agent 提供运行时治理：以 contract.yaml 契约文件声明 agent 可做什么、需人工审批什么、禁止做什么，并在运行时强制执行而非仅文档记录。工作流为扫描（audit 生成 Blast Radius 评分）、起草契约、验证、强制（容器边界或进程内拦截，未声明动作默认拒绝）、证明（哈希链注册表与追踪）。提供通用 Docker 镜像及 Python/TypeScript/Rust 三个运行时包，支持 MCP 服务器暴露五个工具，Rust 运行时实验性支持代理间签名委托令牌。
 
 ## 筛选速览
 
@@ -20,25 +20,24 @@
 
 ## 能力要点
 
-- 契约文件为唯一工件，三个原生运行时与通用镜像读取同一字节并执行
-- 两级强制：容器边界（只读 rootfs、默认拒网）与进程内默认拒绝 gate
-- MCP 服务器（serve-mcp）与 Agent Skill 供 Claude Code、Codex、OpenCode、Antigravity 等主机接入
-- 哈希链注册表与时间回溯查询，可证明哪个契约治理了哪次运行
+- 契约文件运行时强制执行，未声明动作默认拒绝（fail closed）
+- 容器边界：只读根文件系统、丢弃能力、默认拒绝网络
+- Python/TypeScript/Rust 三运行时通过同一 59 向量验收语料
+- 经 MCP 五工具或 Agent Skill 接入 Claude Code/Codex/OpenCode/Antigravity
 
 ## 适用场景
 
-- 上线 agent 前声明权限边界并要求人工审批敏感操作
-- 用审计扫描了解代码库中 agent 实际可触达的能力
-- 在 CI 中对 agent 行为设置准入检查与审计追踪
-- 多 agent 委派场景下限制子 agent 权限不超出父级
+- 为 agent 项目声明权限边界并在运行时拦截越权调用
+- 在 CI 中设置审计评分下限并保留治理痕迹
+- 限制子 agent 权限不高于父 agent 并共享副作用预算
 
 ## 场景标签
 
- · 领域:AI agent 基础设施/治理
+`Agent 框架` · 领域:Agent 开发
 
 ## 证据(README 行号)
 
-> L11: MCP and A2A standardize how agents talk to tools and to each other. Scyvera defines the layer above
+> L7: Operational contracts for AI agents: what a system can do, what it can access, and what it must never do — enforced 
 > L156: - **Enforce** is default-deny at two depths: undeclared calls raise in-process, and the container
 
 ## 星数曲线
@@ -46,13 +45,13 @@
 ```mermaid
 xychart-beta
     title "Skull-boy/scyvera 星数(近 2 点)"
-    x-axis ["2026-11-29", "2026-12-28"]
+    x-axis ["2026-11-30", "2026-12-29"]
     y-axis "stars" 24 --> 26
     line [25, 25]
 ```
 
-2026-11-29 25 → 2026-12-28 25（+0）
+2026-11-30 25 → 2026-12-29 25（+0）
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-21 · 置信度 high · 依据 README sha `e8b163e24e1a` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-29 · 置信度 high · 依据 README sha `b3071253987f` · [字段定义](../../DATASET.md)*

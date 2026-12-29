@@ -2,9 +2,9 @@
 
 ⭐ 15 · Python · MPL-2.0 · 推送 2026-12-27 · [GitHub](https://github.com/supervaize/supervaizer) · [官网](https://runwaize.com) · 组织维护
 
-**把 AI agent 接入 Supervaize Studio 的 Python 控制器 SDK（A2A/A2UI）**
+**向 Supervaize Studio 暴露 AI agent 的 Python 控制器 SDK**
 
-Python 控制器 SDK，实现 A2A 协议的发现、Agent Card、JSON-RPC 控制调用与 SSE 事件，将用户自建 AI agent 的资源、UI Surface、Action 与 Artifact 声明暴露给 Supervaize Studio，由 Studio 渲染为通用运维界面。SDK 本身不含 agent 业务逻辑。提供 CLI（supervaizer start/scaffold/deploy）、内置 Hello World 示例、本地模式与 Docker/云部署（Cloud Run、App Runner、DigitalOcean）。声明处于 Beta 阶段，协议版本固定于注册契约中。Mozilla Public License 2.0。
+Python 控制器 SDK，实现 Google 的 Agent-to-Agent（A2A）协议，供开发者把已有的 Python agent 接入 Supervaize Studio。SDK 本身不含 agent 业务逻辑，agent 通过声明式契约注册 Job、Case、Step、Resource、Surface、Action 等对象，Studio 据此生成通用操作界面；传输层基于 A2A JSON-RPC 与 SSE 事件流，界面文档用 A2UI 描述。提供 CLI（scaffold/start/migrate/login）、本地模式与内置 Hello World 参考实现。当前处于 Beta，2.0 移除了旧的 V2 前缀 API。
 
 ## 筛选速览
 
@@ -20,16 +20,16 @@ Python 控制器 SDK，实现 A2A 协议的发现、Agent Card、JSON-RPC 控制
 
 ## 能力要点
 
-- 实现 A2A 协议：发现、Agent Card、JSON-RPC 调用、SSE 事件
-- v2 操作契约：Jobs/Cases/Steps/Resources/Surfaces/Actions/Artifacts 与 job.sync 收敛
-- 内置 Hello World 示例 agent 与 supervaizer scaffold 脚手架
-- deploy CLI 支持构建镜像并部署到 Cloud Run/App Runner/DigitalOcean
+- 实现 A2A 协议的发现、Agent Card、JSON-RPC 调用与 SSE 事件
+- 声明式操作契约：Jobs/Cases/Steps/Resources/Surfaces/Actions
+- 提供 scaffold、migrate、login、start 等 CLI 命令
+- 本地模式（127.0.0.1 绑定）与内置 Hello World 参考实现
 
 ## 适用场景
 
-- 把自己的 AI agent 通过 A2A 协议暴露给 Supervaize Studio 统一运营
-- 为 agent 声明 UI Surface 与 Action，生成可操作界面
-- 本地模式快速验证 v2 控制器行为后部署上云
+- 把已有的 Python agent 接入 Supervaize Studio 进行管理
+- 构建跨系统可发现、可交互的多 agent 工作流
+- 为 agent 声明可被 Studio 渲染的操作界面与人工审核步骤
 
 ## 场景标签
 
@@ -37,21 +37,22 @@ Python 控制器 SDK，实现 A2A 协议的发现、Agent Card、JSON-RPC 控制
 
 ## 证据(README 行号)
 
-> L6: Supervaizer is the Python controller SDK for exposing AI agents to Supervaize Studio through the Supervaizer v2 oper
+> L6: Supervaizer is the Python controller SDK for exposing AI agents to Supervaize Studio through the Supervaizer operati
 > L10: - A2A for discovery, Agent Cards, JSON-RPC controller calls, and SSE events
+> L14: Supervaizer does not contain agent business logic. Agents declare their resources, surfaces, actions, and artifacts
 
 ## 星数曲线
 
 ```mermaid
 xychart-beta
     title "supervaize/supervaizer 星数(近 2 点)"
-    x-axis ["2026-11-29", "2026-12-28"]
+    x-axis ["2026-11-30", "2026-12-29"]
     y-axis "stars" 14 --> 16
     line [15, 15]
 ```
 
-2026-11-29 15 → 2026-12-28 15（+0）
+2026-11-30 15 → 2026-12-29 15（+0）
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-10-30 · 置信度 high · 依据 README sha `7174f4587dc1` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-29 · 置信度 high · 依据 README sha `43c0c8bb31bd` · [字段定义](../../DATASET.md)*

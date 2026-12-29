@@ -43,13 +43,13 @@ Manus 是面向家庭、学习与轻量办公场景的自主 AI Agent：用户�
 
 ```mermaid
 xychart-beta
-    title "FuseShield51/ai--manus 星数(近 3 点)"
-    x-axis ["2026-11-29", "2026-11-30", "2026-12-28"]
-    y-axis "stars" 19 --> 122
-    line [114, 27, 27]
+    title "FuseShield51/ai--manus 星数(近 2 点)"
+    x-axis ["2026-11-30", "2026-12-29"]
+    y-axis "stars" 26 --> 28
+    line [27, 27]
 ```
 
-2026-11-29 114 → 2026-12-28 27（-87）
+2026-11-30 27 → 2026-12-29 27（+0）
 
 
 ---

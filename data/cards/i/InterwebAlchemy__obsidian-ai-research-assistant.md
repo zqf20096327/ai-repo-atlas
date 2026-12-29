@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "InterwebAlchemy/obsidian-ai-research-assistant 星数(近 2 点)"
-    x-axis ["2026-11-29", "2026-12-28"]
+    x-axis ["2026-11-30", "2026-12-29"]
     y-axis "stars" 131 --> 133
     line [132, 132]
 ```
 
-2026-11-29 132 → 2026-12-28 132（+0）
+2026-11-30 132 → 2026-12-29 132（+0）
 
 
 ---

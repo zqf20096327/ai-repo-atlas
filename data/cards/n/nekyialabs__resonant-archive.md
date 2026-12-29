@@ -2,9 +2,9 @@
 
 ⭐ 15 · Python · Apache-2.0 · 推送 2026-12-12 · [GitHub](https://github.com/nekyialabs/resonant-archive) · 组织维护
 
-**本地优先的 AI 对话历史语义归档与检索工具（CLI+MCP）**
+**给 Claude Code 用户的本地会话存档检索与上下文压缩工具**
 
-面向每天使用 Claude Code 的用户，由两部分组成：chronicle 模组通过 hooks 干预上下文压缩，让 AI 以自定义口吻写压缩摘要、保留近期原文并镜像每条消息到磁盘；archive 部分将 Claude Code 会话、ChatGPT/claude.ai 导出、Markdown 笔记导入本地 Postgres，结合全文、本地嵌入向量和精确锚点做 rank-fused 混合检索。提供只读 MCP 服务器供 Claude Code/Claude Desktop 调用。限制：仅 Linux/macOS，归档需要 Postgres 15+ 与 pgvector，hooks 属早期访问特性，原始 ChatGPT/claude.ai 导出需先经 Nexus 转换。
+面向每天使用 Claude Code 的人，包含两部分：chronicle 压缩 mod（通过 Claude Code hooks，让 AI 自己按设定语气写压缩摘要、保留精确标识符与未完线索、近期对话逐字保留、/squish 手动触发与 75%/90% 上下文水位提示）和 resonant-archive 存档（把 Claude Code 会话、chronicle 镜像、经 Obsidian 转换的 ChatGPT/claude.ai 导出、笔记文件夹导入本机 Postgres，融合全文、向量与精确匹配检索），AI 经 MCP 只读访问。需 Python 3.11+ 与 Docker 或自备 Postgres 15+；ChatGPT/claude.ai 原始导出暂不可直接导入，须经 Nexus 插件转换。
 
 ## 筛选速览
 
@@ -12,7 +12,7 @@
 |---|---|---|
 | AI 角色 | `ai-ecosystem` | LLM/agent 周边工具 |
 | 许可风险 | `permissive` | Apache-2.0 |
-| 部署形态 | `library` | 以包/库形式分发 |
+| 部署形态 | `desktop` | 安装包/桌面程序 |
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |
 | 安装摩擦 | `low` | 无编译、无系统依赖或容器化 |
@@ -20,38 +20,39 @@
 
 ## 能力要点
 
-- chronicle 模组：自定义口吻压缩、近期对话逐字保留、/squish 手动触发与 75%/90% 上下文计量
-- 混合检索：全文+本地嵌入向量+精确锚点 rank-fused，无 API key 全程本机运行
-- 只读 stdio MCP 服务器（search/around/overview/associate/stats 等 6 个工具）
-- 导入器插件化，支持 chronicle 镜像、Claude Code 转录、Nexus Markdown、笔记文件夹
+- chronicle mod：AI 自写压缩摘要、近期对话逐字保留、/squish 手动触发与上下文水位提示
+- 存档融合全文、向量与精确匹配三种检索并做 rank-fused
+- MCP 只读服务器提供 search/around/overview/associate/stats 等工具
+- 本地运行：数据存本机 Postgres，无遥测、无账号、无 API key，凭据导入前做模式化脱敏
 
 ## 适用场景
 
-- 把 Claude Code、ChatGPT 等历史对话汇成可语义检索的本地档案
-- 压缩后通过 recall 找回被摘要掉的原句与标识符
-- 让 Claude Code/Desktop 通过 MCP 检索我的全部对话历史
+- 压缩后找回被摘要掉的文件路径、id 等精确细节
+- 把散落的 Claude Code、ChatGPT 历史会话统一成可检索存档
+- 让 AI 通过 MCP 搜索自己过去的对话与笔记
 
 ## 场景标签
 
-`语义搜索` `Agent 记忆` · 领域:Agent 开发
+`知识库管理` `RAG` `Agent 记忆` · 领域:Agent 开发
 
 ## 证据(README 行号)
 
+> L10: Built for people who use Claude Code every day. Everything runs on your machine.
+> L41: The archive is the other half. It turns every conversation you've had (Claude Code sessions, the chronicle mirror, 
 > L47: Your AI reaches it through MCP (`search`, `around`, `overview`, `associate`, `stats`). The chronicle mod reaches it
-> L123: `resonant-archive mcp` is a read-only stdio MCP server. It does not need a daemon running; if the embed server (`r
 
 ## 星数曲线
 
 ```mermaid
 xychart-beta
     title "nekyialabs/resonant-archive 星数(近 2 点)"
-    x-axis ["2026-11-29", "2026-12-28"]
+    x-axis ["2026-11-30", "2026-12-29"]
     y-axis "stars" 14 --> 16
     line [15, 15]
 ```
 
-2026-11-29 15 → 2026-12-28 15（+0）
+2026-11-30 15 → 2026-12-29 15（+0）
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-10-31 · 置信度 high · 依据 README sha `b029616fbd7a` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-29 · 置信度 high · 依据 README sha `fc3cc704948d` · [字段定义](../../DATASET.md)*

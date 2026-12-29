@@ -45,13 +45,13 @@ DSH（DeepSeek Harness）宿主的插件包，将中枢任务调度（SQLite 任
 
 ```mermaid
 xychart-beta
-    title "sssjjy/dsh-agent-cockpit 星数(近 3 点)"
-    x-axis ["2026-12-26", "2026-12-27", "2026-12-28"]
+    title "sssjjy/dsh-agent-cockpit 星数(近 4 点)"
+    x-axis ["2026-12-26", "2026-12-27", "2026-12-28", "2026-12-29"]
     y-axis "stars" 3 --> 8
-    line [4, 5, 7]
+    line [4, 5, 7, 7]
 ```
 
-2026-12-26 4 → 2026-12-28 7（+3）
+2026-12-26 4 → 2026-12-29 7（+3）
 
 
 ---

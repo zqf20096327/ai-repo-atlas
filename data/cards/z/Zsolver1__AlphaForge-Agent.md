@@ -45,13 +45,13 @@
 
 ```mermaid
 xychart-beta
-    title "Zsolver1/AlphaForge-Agent 星数(近 2 点)"
-    x-axis ["2026-12-27", "2026-12-28"]
+    title "Zsolver1/AlphaForge-Agent 星数(近 3 点)"
+    x-axis ["2026-12-27", "2026-12-28", "2026-12-29"]
     y-axis "stars" 3 --> 14
-    line [4, 13]
+    line [4, 13, 13]
 ```
 
-2026-12-27 4 → 2026-12-28 13（+9）
+2026-12-27 4 → 2026-12-29 13（+9）
 
 
 ---

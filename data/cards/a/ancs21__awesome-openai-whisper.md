@@ -44,13 +44,13 @@
 
 ```mermaid
 xychart-beta
-    title "ancs21/awesome-openai-whisper 星数(近 3 点)"
-    x-axis ["2026-11-29", "2026-11-30", "2026-12-28"]
-    y-axis "stars" 108 --> 111
-    line [109, 110, 110]
+    title "ancs21/awesome-openai-whisper 星数(近 2 点)"
+    x-axis ["2026-11-30", "2026-12-29"]
+    y-axis "stars" 109 --> 111
+    line [110, 110]
 ```
 
-2026-11-29 109 → 2026-12-28 110（+1）
+2026-11-30 110 → 2026-12-29 110（+0）
 
 
 ---

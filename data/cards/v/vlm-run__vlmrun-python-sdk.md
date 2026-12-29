@@ -2,9 +2,9 @@
 
 ⭐ 15 · Python · Apache-2.0 · 推送 2026-12-23 · [GitHub](https://github.com/vlm-run/vlmrun-python-sdk) · [官网](https://docs.vlm.run/sdk-reference/getting-started) · 组织维护
 
-**VLM Run 平台的官方 Python SDK 与 CLI，接入其视觉语言模型 API**
+**VLM Run API 平台的官方 Python SDK 与 CLI**
 
-面向 VLM Run REST API 平台的官方 Python SDK，提供 pip 安装包与 CLI（vlmrun）。功能包括：基础图像调用、OpenAI 兼容的 chat completions（含异步）、System One 类型化决策路由（对文本/JSON/图像/PDF/视频按命名问题输出带置信度的答案，支持视频逐帧读取、HTTP 与 websocket 两种传输、并发与计费控制）、本地 SKILL.md 技能目录内联发送及服务端技能上传。需 API key，URL 可通过环境变量指向其他部署。给开发者用，依赖 VLM Run 云端服务。
+为 VLM Run 云端 API 平台提供的官方 Python SDK：封装 REST 调用，提供实时视频流会话（每帧返回检测/分割/姿态/OCR/嵌入结果）、System One 类型化判定（单步读取、校准概率、不可越 schema）、OpenAI 兼容的 chat completions 端点，以及带 skills 的 CLI 聊天。按需可选安装 video/doc/realtime/typesafe 等扩展。使用需从 app.vlm.run 获取 API key，属于接入云端模型的客户端工具。
 
 ## 筛选速览
 
@@ -20,40 +20,39 @@
 
 ## 能力要点
 
-- System One 类型化决策：命名问题+校准概率，视频逐帧独立读取
-- OpenAI 兼容 chat completions 端点（同步与异步）
-- CLI 支持 SKILL.md 本地技能目录内联发送与服务端技能上传
-- websocket 会话传输（单 socket 流水线、max_inflight 协商）
+- 实时 API：摄像头/视频/流 URL 每帧返回回复，输出归一化框、点、多边形
+- OpenAI 兼容 chat completions 端点与 `vlmrun chat` CLI（支持内联 SKILL.md 技能）
+- System One 类型化判定：单步读取生成校准概率答案，支持 --gate 出口码
+- websocket 会话传输（transport="ws"），单 socket 管道化多帧读取
 
 ## 适用场景
 
-- 在 Python 应用中调用 VLM Run 的视觉语言模型处理图像与文档
-- 对视频逐帧做类型化决策（如门是否开着）并构建时间线
-- 通过 CLI 会话加载领域技能与 VLM Run 模型对话
-- 在 Claude Code 中以插件形式安装 VLM Run CLI 技能
+- 在 Python 项目中调用 VLM Run API 做图像/视频检测、OCR、转录
+- 对视频逐帧做结构化判定并控制每秒帧数与并发成本
+- 通过 Claude Code 插件安装 vlmrun CLI 技能
+- 用 OpenAI 兼容接口接入 VLM Run 的视觉语言模型
 
 ## 场景标签
 
-`多模态` · 领域:感知与多模态
+`OCR` `目标检测` · 领域:感知与多模态
 
 ## 证据(README 行号)
 
 > L13: The VLM Run Python SDK is the official Python SDK for VLM Run API platform, providing a convenient way to interact 
-> L210: ### OpenAI-Compatible Chat Completions
-> L232: The `vlmrun chat` command supports **skills** — local directories containing a `SKILL.md` and optional assets that
+> L268: The VLM Run SDK provides OpenAI-compatible chat completions through the agent endpoint. This allows you to use the
 
 ## 星数曲线
 
 ```mermaid
 xychart-beta
     title "vlm-run/vlmrun-python-sdk 星数(近 2 点)"
-    x-axis ["2026-11-29", "2026-12-28"]
+    x-axis ["2026-11-30", "2026-12-29"]
     y-axis "stars" 14 --> 16
     line [15, 15]
 ```
 
-2026-11-29 15 → 2026-12-28 15（+0）
+2026-11-30 15 → 2026-12-29 15（+0）
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-10-30 · 置信度 high · 依据 README sha `b788f1c42e05` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-29 · 置信度 high · 依据 README sha `a064fd3d2bab` · [字段定义](../../DATASET.md)*

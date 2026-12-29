@@ -2,9 +2,9 @@
 
 ⭐ 19 · JavaScript · 推送 2026-12-27 · [GitHub](https://github.com/HackerChi-Hub/localbrain-releases) · [官网](https://hyphentech.top/localbrain-local-ai-box/) · 组织维护 · 中文 README
 
-**面向个人用户的 Mac/Win/Linux 本地 AI 桌面工作台**
+**面向普通用户的本地 AI 桌面工作台：运行本地大模型并处理文件与媒体**
 
-黑粉科技开发的本地 AI 工作台：在桌面应用中整合大语言模型下载、导入、启停、流式对话、附件与工具调用，并覆盖语音转写、配音、图像生成/编辑等媒体任务，支持 MCP 与智能体。Mac（Apple Silicon）使用 MLX、Metal llama.cpp、Splash 与 Prism 集成，Windows 使用适配的 llama.cpp/Prism，Linux 为预览支持。提供 DMG/EXE/DEB/AppImage 安装包，Mac 包未经 Apple 公证，Windows/Linux 部分版本未做实体显卡推理实测。
+黑粉科技开发的本地 AI 工作台桌面应用，整合本地大语言模型的下载、导入、启停、流式对话、附件与工具调用，并覆盖语音识别、配音、生图改图、视频后端等媒体生成任务。内置智能体内核（DeepSeek Harness）与多个受管推理运行时（llama.cpp、mlx-serve、Splash、Prism 等），应用内更新使用 Tauri 签名。Mac 使用 MLX/Metal，Windows 支持 CUDA/Vulkan，Linux 为预览支持，多个 Linux 推理路径标注未实测；Mac 安装包为本地临时签名、未经 Apple 公证。
 
 ## 筛选速览
 
@@ -20,38 +20,38 @@
 
 ## 能力要点
 
-- 本地模型下载、导入、启停、流式对话与工具调用
-- 语音识别、配音（Drama 3 分段修改）、图像生成/编辑等媒体工具
-- 支持 MCP 与桌面操控引擎 HyphenControl
-- 三平台独立维护运行环境，提供 SHA-256 校验
+- 整合本地模型下载/导入/启停与流式对话、附件和工具调用
+- 内置智能体内核 DeepSeek Harness 与多个受管推理运行时（llama.cpp、mlx-serve、Splash、Prism）
+- 提供语音识别、配音、生图改图等本地媒体工具
+- 提供 Mac DMG、Windows EXE、Linux DEB/AppImage 三平台安装包与 SHA-256 校验值
 
 ## 适用场景
 
-- 在个人电脑上离线运行本地大模型进行对话与文件处理
-- 本地转写、配音、生图改图等多媒体任务
-- 通过 MCP 与智能体执行桌面自动化任务
+- 在本地电脑离线运行大语言模型进行对话与文件处理
+- 本地生成和编辑图片、配音长稿、转写语音
+- 通过技能卡和 MCP 管理个人记忆与智能体任务
 
 ## 场景标签
 
-`AI 助手` `推理引擎` `语音识别` `图像生成` · 领域:对话与助手
+`聊天机器人` `语音识别` `推理引擎` · 领域:对话与助手
 
 ## 证据(README 行号)
 
+> L3: # 方寸智匣 LocalBrain · 本地 AI 大模型与文件、媒体工作台
 > L7: 方寸智匣是黑粉科技开发的本地 AI 工作台，面向希望在电脑上运行大语言模型、处理文件和管理语音、图片、视频、音乐任务的用户。它整合模型下载、导入、启停、流式对话、附件和工具调用；模型规划任务，程序保留真实执行回执。Apple Sil
-> L5: **把本地大模型、文件工具和媒体生成放进一个桌面应用，按自己的授权范围完成任务。**
 
 ## 星数曲线
 
 ```mermaid
 xychart-beta
     title "HackerChi-Hub/localbrain-releases 星数(近 5 点)"
-    x-axis ["2026-11-29", "2026-12-16", "2026-12-17", "2026-12-26", "2026-12-28"]
+    x-axis ["2026-11-30", "2026-12-16", "2026-12-17", "2026-12-26", "2026-12-29"]
     y-axis "stars" 15 --> 20
     line [16, 17, 18, 19, 19]
 ```
 
-2026-11-29 16 → 2026-12-28 19（+3）
+2026-11-30 16 → 2026-12-29 19（+3）
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-27 · 置信度 high · 依据 README sha `d7107a16b6fe` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-29 · 置信度 high · 依据 README sha `28de375ef325` · [字段定义](../../DATASET.md)*

@@ -46,12 +46,12 @@ VERNIER 是一款面向 Windows 的本地桌面编程工作台（Electron/Svelte
 ```mermaid
 xychart-beta
     title "Apageoflove/vernier 星数(近 2 点)"
-    x-axis ["2026-12-25", "2026-12-28"]
+    x-axis ["2026-12-25", "2026-12-29"]
     y-axis "stars" 2 --> 4
     line [3, 3]
 ```
 
-2026-12-25 3 → 2026-12-28 3（+0）
+2026-12-25 3 → 2026-12-29 3（+0）
 
 
 ---

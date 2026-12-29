@@ -2,9 +2,9 @@
 
 ⭐ 18 · Python · 推送 2026-12-24 · [GitHub](https://github.com/PSPDFKit-labs/nutrient-skills) · [官网](https://www.nutrient.io/) · 组织维护
 
-**面向 AI agent 的 Nutrient 文档处理技能包：转换/OCR/解析 PDF**
+**让 AI agent 使用 Nutrient 文档 API/SDK 的技能包**
 
-Nutrient（原 PSPDFKit）官方实验室维护的 agent 技能仓库：提供十余个 SKILL.md 技能，让 Claude Code、Codex、Cursor、Gemini CLI、Pi 等 agent 通过本地 Nutrient CLI 调用文档 API，覆盖 PDF 转换、OCR、结构化提取、PDF/UA 修复、PDF 生成、带溯源信息的 RAG 分块及查看器会话等。标准转换免费无需账号；Vision 模式需账号/API key/许可证。CLI 在本地处理文件，不上传文档内容，运行于 macOS 13+/Apple Silicon、glibc 2.38+ Linux 与 Windows。
+为 AI agent 提供 Nutrient 文档处理能力的技能集合，覆盖文档生成/转换/OCR/签名、数据提取、RAG 摄入（带溯源 JSONL 分块）、无障碍 PDF 标签化、PDF 转 Markdown/文本与关键词检索，以及 14 个 Web/移动/服务端 SDK 技能。部分技能（转 Markdown/文本/查询）通过本地 CLI 运行，标准转换免费无需账号；Vision 模式需 Nutrient 账号或 API key。提供 npx、插件市场、Pi 与手动克隆四种安装途径，兼容 Claude Code、Codex、Cursor、Gemini CLI 等 agent。
 
 ## 筛选速览
 
@@ -20,16 +20,16 @@ Nutrient（原 PSPDFKit）官方实验室维护的 agent 技能仓库：提供�
 
 ## 能力要点
 
-- 十余个文档处理技能：转换、OCR、提取、签名、修复、PDF 生成
-- grounded-rag-ingestion 技能输出带页码/bbox/置信度的 JSONL 分块
-- 标准转换免费且 CLI 本地处理，不上传 PDF 内容
-- 支持 npx skills、插件市场、Codex MCP、Pi 等多种安装方式
+- grounded-rag-ingestion 技能输出带溯源信息的 JSONL 分块（元素类型、页码、bbox、置信度）
+- 本地 CLI 转换不上传 PDF 与输出文件，标准转换免费且可在容器/CI 使用
+- 支持 npx skills、Claude Code/Codex 插件市场、Pi 及手动克隆安装
+- 同一技能包兼容 Claude Code、Codex、Cursor、Gemini CLI 等 35+ agent
 
 ## 适用场景
 
-- 让 Claude Code/Codex 等 agent 在本机完成 PDF 转换与 OCR
-- 为 RAG 管道生成可溯源的结构化文档分块
-- 用 agent 生成符合 PDF/UA、PDF/A 标准的 PDF
+- 在对话式 agent 中处理 PDF：转换、OCR、签名、脱敏
+- 为 RAG 管道批量摄入文档并保留溯源
+- 在自研应用中按 Nutrient SDK 技能开发文档处理功能
 
 ## 场景标签
 
@@ -38,21 +38,21 @@ Nutrient（原 PSPDFKit）官方实验室维护的 agent 技能仓库：提供�
 ## 证据(README 行号)
 
 > L3: AI agent skills for Nutrient APIs and SDKs. Works with Claude Code, Codex, Pi, Cursor, Gemini CLI, and other agents.
-> L24: |`nutrient-dws-mcp`|`nutrient-dws-mcp`|MCP-only Codex plugin for converting, OCRing, signing, redacting, parsing, a
-> L44: npx skills add pspdfkit-labs/nutrient-skills --skill document-processor-api
+> L26: |`nutrient-dws`|`document-processor-api`|Generate, convert, assemble, OCR, redact, sign, archive, and optimize docu
+> L36: |`nutrient-sdk-dev`|14 SDK skills|Build with Nutrient SDKs — Web Viewer, Document Authoring, mobile (iOS/Android/Re
 
 ## 星数曲线
 
 ```mermaid
 xychart-beta
     title "PSPDFKit-labs/nutrient-skills 星数(近 2 点)"
-    x-axis ["2026-11-29", "2026-12-28"]
+    x-axis ["2026-11-30", "2026-12-29"]
     y-axis "stars" 17 --> 19
     line [18, 18]
 ```
 
-2026-11-29 18 → 2026-12-28 18（+0）
+2026-11-30 18 → 2026-12-29 18（+0）
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-10-29 · 置信度 high · 依据 README sha `fbbed6dff8b0` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-29 · 置信度 high · 依据 README sha `c4c98daf7c1b` · [字段定义](../../DATASET.md)*

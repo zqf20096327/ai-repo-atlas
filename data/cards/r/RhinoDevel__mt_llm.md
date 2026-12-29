@@ -2,9 +2,9 @@
 
 ⭐ 16 · C++ · MIT · 推送 2026-11-18 · [GitHub](https://github.com/RhinoDevel/mt_llm) · 个人维护
 
-**封装 llama.cpp 的纯 C 接口库，用于单用户 LLM 推理**
+**纯 C 接口封装 llama.cpp 的单用户 LLM 推理库**
 
-C++ 编写、对外提供纯 C 接口的库，封装 llama.cpp 推理引擎，面向 Linux 与 Windows 上的单用户 LLM 推理。提供简化配置、init/query/reset/deinit 函数、嵌入向量生成、重排序打分、基于 RAM 的状态快照、回调控制推理停止与获取数字 token 概率、自动处理提示模板的整段对话插入等能力，读取 GGUF 模型文件。Linux 下用脚本/Makefile 从源码构建，Windows 需 Visual Studio 编译静态库并链接，CUDA 为可选构建路径。附带 STT→LLM→TTS 流水线 C 示例。
+面向 Linux 与 Windows 的 C++ 库，提供纯 C 接口调用 llama.cpp 推理引擎，面向单用户 LLM 推理场景。通过简化配置参数和简单的 init/query/reset/deinit 函数降低使用门槛，支持嵌入向量生成、重排序打分、token 回调与停止控制、基于 RAM 的状态快照、数字 0-9 的下一 token 概率获取（忽略采样，用于分类），并自动处理含系统提示的聊天模板。通过 git clone 获取源码，Windows 需用 Visual Studio 编译静态库，可选 CUDA 构建。
 
 ## 筛选速览
 
@@ -20,20 +20,21 @@ C++ 编写、对外提供纯 C 接口的库，封装 llama.cpp 推理引擎，�
 
 ## 能力要点
 
-- 纯 C 接口封装 llama.cpp，简化配置参数
-- 嵌入向量生成与重排序打分接口
-- 基于 RAM 的 LLM 状态快照（存储/更新/重置）
-- 自动处理提示模板，支持插入完整对话与回调控制推理
+- 纯 C 接口封装 llama.cpp，提供简化配置与 init/query/reset/deinit 函数
+- 支持嵌入向量、重排序打分、LLM 状态快照（RAM）
+- 回调机制控制推理停止并可获取 0-9 数字 token 概率用于分类
+- 自动处理聊天提示模板，支持整段对话插入上下文
 
 ## 适用场景
 
-- 在自己的 C/C++ 程序中集成单用户 LLM 推理
-- 通过嵌入模型生成向量或用重排序模型打分
-- 构建语音到语音的 STT-LLM-TTS 流水线
+- 在 C 项目中集成单用户本地 LLM 推理
+- 用嵌入模型生成向量或用重排序模型打分
+- 通过数字 token 概率做简单分类任务
+- 搭建 STT -> LLM -> TTS 语音对话流水线
 
 ## 场景标签
 
-`推理引擎` `RAG` · 领域:知识与检索
+`推理引擎` · 领域:训练与推理
 
 ## 证据(README 行号)
 
@@ -45,13 +46,13 @@ C++ 编写、对外提供纯 C 接口的库，封装 llama.cpp 推理引擎，�
 ```mermaid
 xychart-beta
     title "RhinoDevel/mt_llm 星数(近 2 点)"
-    x-axis ["2026-11-29", "2026-12-28"]
+    x-axis ["2026-11-30", "2026-12-29"]
     y-axis "stars" 15 --> 17
     line [16, 16]
 ```
 
-2026-11-29 16 → 2026-12-28 16（+0）
+2026-11-30 16 → 2026-12-29 16（+0）
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-10-30 · 置信度 high · 依据 README sha `9acd3cc2d00f` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-29 · 置信度 high · 依据 README sha `7b5212382aa4` · [字段定义](../../DATASET.md)*

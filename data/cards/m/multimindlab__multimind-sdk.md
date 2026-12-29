@@ -47,12 +47,12 @@ MultiMind SDK 是一个 Python AI agent 框架，以单一异步接口接入 Ope
 ```mermaid
 xychart-beta
     title "multimindlab/multimind-sdk 星数(近 2 点)"
-    x-axis ["2026-11-29", "2026-12-28"]
+    x-axis ["2026-11-30", "2026-12-29"]
     y-axis "stars" 97 --> 99
     line [98, 98]
 ```
 
-2026-11-29 98 → 2026-12-28 98（+0）
+2026-11-30 98 → 2026-12-29 98（+0）
 
 
 ---

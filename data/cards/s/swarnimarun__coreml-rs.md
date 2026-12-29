@@ -2,9 +2,9 @@
 
 ⭐ 16 · Rust · MIT · 推送 2026-12-19 · [GitHub](https://github.com/swarnimarun/coreml-rs) · [官网](https://crates.io/crates/coreml-rs) · 个人维护
 
-**Apple Core ML 的 Rust 绑定库：加载模型并在 CPU/GPU/ANE 上推理**
+**为 Rust 开发者提供加载与运行 Apple Core ML 模型的绑定**
 
-基于 swift-bridge 封装 Apple Core ML 框架的 Rust 库，面向在 macOS 上进行本地模型推理的 Rust 开发者。支持从文件路径、原始字节或预编译缓存加载 .mlmodel/.mlpackage 模型，可单条或批量推理，并可选择 CPU、CPU+GPU 或 CPU+Apple Neural Engine 计算平台。另提供内存管理（加载/卸载/重载、缓冲持久化）、可配置退避重试与模型结构内省（输入输出形状、描述）。要求 macOS、Xcode 及 Command Line Tools，运行时需可找到 libswift_Concurrency.dylib。
+基于 objc2 直接绑定 Apple Objective-C 框架的 Rust 库（未构建 Swift bridge），用于在 macOS 上加载 .mlmodel/.mlpackage 文件并执行推理。机制上提供线程安全的 CoreMLModel（Clone + Send + Sync）、ModelPool 并发槽位控制、零拷贝缓冲与批处理、持久化 CompiledCache（flock + LRU 剪枝）、超时与 FallbackPolicy 降级、以及 p50/p95/p99 延迟指标等可观测能力。要求 macOS 12.3+ 与 Rust 1.88+，部分功能需更高 macOS 版本；MIT 许可。
 
 ## 筛选速览
 
@@ -20,38 +20,38 @@
 
 ## 能力要点
 
-- 加载 .mlmodel/.mlpackage，支持单条与批量推理
-- 计算平台可选 CPU、CPU+GPU、CPU+Apple Neural Engine
-- 内存管理与可配置退避重试
-- 模型内省（输入/输出形状与描述），支持 f32/f16/i32 输入
+- 线程安全模型运行时，支持并发预测与 ModelPool 槽位控制
+- 零拷贝缓冲区、动态批处理与批处理错误策略
+- 持久化编译缓存（flock、LRU 剪枝）与内存内 idle eviction
+- 推理超时、FallbackPolicy 降级与 p50/p95/p99 延迟指标
 
 ## 适用场景
 
-- 在 Rust 项目中加载并运行 Core ML 模型做推理
-- 指定 Neural Engine 或 GPU 加速 macOS 本地推理
-- 内省模型输入输出结构以集成到应用
+- 在 Rust 应用中加载 Core ML 模型做本地推理
+- 在 Apple 芯片上通过 CPU/GPU/Neural Engine 运行模型
+- 构建并发推理服务并控制缓存与超时行为
 
 ## 场景标签
 
-`推理引擎` · 领域:训练与推理
+ · 领域:机器学习推理基础设施
 
 ## 证据(README 行号)
 
-> L3: Rust bindings for Apple's Core ML framework using swift-bridge.
-> L4: Load `.mlmodel` / `.mlpackage` files and run inference on macOS — with CPU, GPU, or Apple Neural Engine.
+> L3: Rust-first Core ML bindings for macOS built directly on Apple's Objective-C frameworks via `objc2`. No Swift bridge 
+> L14: - **Thread-safe runtime**: `CoreMLModel` is `Clone + Send + Sync` (serving concurrent `&self` predictions); `ModelP
 
 ## 星数曲线
 
 ```mermaid
 xychart-beta
     title "swarnimarun/coreml-rs 星数(近 2 点)"
-    x-axis ["2026-11-29", "2026-12-28"]
+    x-axis ["2026-11-30", "2026-12-29"]
     y-axis "stars" 15 --> 17
     line [16, 16]
 ```
 
-2026-11-29 16 → 2026-12-28 16（+0）
+2026-11-30 16 → 2026-12-29 16（+0）
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-10-30 · 置信度 high · 依据 README sha `c39aaa832cb0` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-29 · 置信度 high · 依据 README sha `a8d44c3fb2f0` · [字段定义](../../DATASET.md)*

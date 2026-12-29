@@ -44,13 +44,13 @@ searchthearxiv.com 网站的实现代码，对 arXiv 上超过 50 万篇机器�
 
 ```mermaid
 xychart-beta
-    title "augustwester/searchthearxiv 星数(近 3 点)"
-    x-axis ["2026-11-29", "2026-12-21", "2026-12-28"]
+    title "augustwester/searchthearxiv 星数(近 4 点)"
+    x-axis ["2026-11-30", "2026-12-21", "2026-12-28", "2026-12-29"]
     y-axis "stars" 176 --> 180
-    line [178, 179, 177]
+    line [178, 179, 177, 177]
 ```
 
-2026-11-29 178 → 2026-12-28 177（-1）
+2026-11-30 178 → 2026-12-29 177（-1）
 
 
 ---

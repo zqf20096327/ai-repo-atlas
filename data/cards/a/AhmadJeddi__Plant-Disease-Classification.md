@@ -45,13 +45,13 @@
 
 ```mermaid
 xychart-beta
-    title "AhmadJeddi/Plant-Disease-Classification 星数(近 5 点)"
-    x-axis ["2026-11-29", "2026-11-30", "2026-12-23", "2026-12-26", "2026-12-28"]
-    y-axis "stars" 48 --> 54
-    line [49, 50, 52, 53, 53]
+    title "AhmadJeddi/Plant-Disease-Classification 星数(近 4 点)"
+    x-axis ["2026-11-30", "2026-12-23", "2026-12-26", "2026-12-29"]
+    y-axis "stars" 49 --> 54
+    line [50, 52, 53, 53]
 ```
 
-2026-11-29 49 → 2026-12-28 53（+4）
+2026-11-30 50 → 2026-12-29 53（+3）
 
 
 ---

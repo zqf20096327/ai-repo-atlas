@@ -47,13 +47,13 @@
 
 ```mermaid
 xychart-beta
-    title "0xkernveil/BloodTriage 星数(近 2 点)"
-    x-axis ["2026-12-26", "2026-12-28"]
+    title "0xkernveil/BloodTriage 星数(近 3 点)"
+    x-axis ["2026-12-26", "2026-12-28", "2026-12-29"]
     y-axis "stars" 2 --> 5
-    line [3, 4]
+    line [3, 4, 4]
 ```
 
-2026-12-26 3 → 2026-12-28 4（+1）
+2026-12-26 3 → 2026-12-29 4（+1）
 
 
 ---

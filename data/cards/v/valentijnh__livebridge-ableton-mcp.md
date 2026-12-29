@@ -45,12 +45,12 @@ Model Context Protocol 服务器，把 Claude（Claude Code、Claude Desktop 或
 ```mermaid
 xychart-beta
     title "valentijnh/livebridge-ableton-mcp 星数(近 5 点)"
-    x-axis ["2026-11-29", "2026-12-15", "2026-12-18", "2026-12-26", "2026-12-28"]
+    x-axis ["2026-11-30", "2026-12-15", "2026-12-18", "2026-12-26", "2026-12-29"]
     y-axis "stars" 16 --> 22
     line [17, 18, 20, 21, 21]
 ```
 
-2026-11-29 17 → 2026-12-28 21（+4）
+2026-11-30 17 → 2026-12-29 21（+4）
 
 
 ---

@@ -45,12 +45,12 @@ CVIU2019 论文配套的 Exclusively Dark (ExDark) 数据集，收录 7,363 张�
 ```mermaid
 xychart-beta
     title "cs-chan/Exclusively-Dark-Image-Dataset 星数(近 3 点)"
-    x-axis ["2026-11-29", "2026-12-16", "2026-12-28"]
+    x-axis ["2026-11-30", "2026-12-16", "2026-12-29"]
     y-axis "stars" 656 --> 659
     line [657, 658, 658]
 ```
 
-2026-11-29 657 → 2026-12-28 658（+1）
+2026-11-30 657 → 2026-12-29 658（+1）
 
 
 ---

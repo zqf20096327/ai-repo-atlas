@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "beombeim-alt/coregold-anthropic-rattle-sandbox-idle-card-cleanup-guide 星数(近 2 点)"
-    x-axis ["2026-12-27", "2026-12-28"]
+    x-axis ["2026-12-27", "2026-12-29"]
     y-axis "stars" 5 --> 7
     line [6, 6]
 ```
 
-2026-12-27 6 → 2026-12-28 6（+0）
+2026-12-27 6 → 2026-12-29 6（+0）
 
 
 ---

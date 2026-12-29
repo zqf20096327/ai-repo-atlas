@@ -46,13 +46,13 @@
 
 ```mermaid
 xychart-beta
-    title "VisionAIx/agentrypoint 星数(近 2 点)"
-    x-axis ["2026-12-27", "2026-12-28"]
+    title "VisionAIx/agentrypoint 星数(近 3 点)"
+    x-axis ["2026-12-27", "2026-12-28", "2026-12-29"]
     y-axis "stars" 11 --> 17
-    line [12, 16]
+    line [12, 16, 16]
 ```
 
-2026-12-27 12 → 2026-12-28 16（+4）
+2026-12-27 12 → 2026-12-29 16（+4）
 
 
 ---

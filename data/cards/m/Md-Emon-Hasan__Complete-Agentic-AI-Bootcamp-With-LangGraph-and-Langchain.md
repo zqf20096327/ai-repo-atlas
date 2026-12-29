@@ -41,6 +41,18 @@
 > L20: The project is structured as a practical engineering bootcamp where modern AI concepts are implemented through real
 > L22: It serves as a strong foundation for becoming an industry-grade Agentic AI Engineer capable of designing scalable, 
 
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "Md-Emon-Hasan/Complete-Agentic-AI-Bootcamp-With-LangGraph-and-Langchain 星数(近 2 点)"
+    x-axis ["2026-12-28", "2026-12-29"]
+    y-axis "stars" 9 --> 11
+    line [10, 10]
+```
+
+2026-12-28 10 → 2026-12-29 10（+0）
+
 
 ---
 *卡片 v1 · prompt 1.4 · 生成 2026-12-27 · 置信度 high · 依据 README sha `95099ab439dc` · [字段定义](../../DATASET.md)*

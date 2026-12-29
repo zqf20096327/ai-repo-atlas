@@ -44,13 +44,13 @@ Manning 出版书籍 Build AI Drug Discovery Pipelines 的官方配套仓库，�
 
 ```mermaid
 xychart-beta
-    title "nrflynn2/ml-drug-discovery 星数(近 5 点)"
-    x-axis ["2026-11-29", "2026-11-30", "2026-12-02", "2026-12-16", "2026-12-28"]
-    y-axis "stars" 123 --> 128
-    line [124, 125, 126, 127, 127]
+    title "nrflynn2/ml-drug-discovery 星数(近 4 点)"
+    x-axis ["2026-11-30", "2026-12-02", "2026-12-16", "2026-12-29"]
+    y-axis "stars" 124 --> 128
+    line [125, 126, 127, 127]
 ```
 
-2026-11-29 124 → 2026-12-28 127（+3）
+2026-11-30 125 → 2026-12-29 127（+2）
 
 
 ---

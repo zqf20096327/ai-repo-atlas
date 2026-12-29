@@ -45,13 +45,13 @@
 
 ```mermaid
 xychart-beta
-    title "ashleykleynhans/stable-diffusion-docker 星数(近 2 点)"
-    x-axis ["2026-11-29", "2026-12-28"]
+    title "ashleykleynhans/stable-diffusion-docker 星数(近 3 点)"
+    x-axis ["2026-11-30", "2026-12-28", "2026-12-29"]
     y-axis "stars" 74 --> 77
-    line [76, 75]
+    line [76, 75, 75]
 ```
 
-2026-11-29 76 → 2026-12-28 75（-1）
+2026-11-30 76 → 2026-12-29 75（-1）
 
 
 ---

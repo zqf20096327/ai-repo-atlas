@@ -45,12 +45,12 @@ vLLM JAX（原 tpu-inference）是 vLLM 的硬件插件，用于在 TPU 上提�
 ```mermaid
 xychart-beta
     title "vllm-project/vllm-jax 星数(近 2 点)"
-    x-axis ["2026-12-27", "2026-12-28"]
+    x-axis ["2026-12-27", "2026-12-29"]
     y-axis "stars" 9 --> 11
     line [10, 10]
 ```
 
-2026-12-27 10 → 2026-12-28 10（+0）
+2026-12-27 10 → 2026-12-29 10（+0）
 
 
 ---

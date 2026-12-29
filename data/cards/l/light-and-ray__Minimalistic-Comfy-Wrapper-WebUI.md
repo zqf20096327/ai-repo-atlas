@@ -44,13 +44,13 @@
 
 ```mermaid
 xychart-beta
-    title "light-and-ray/Minimalistic-Comfy-Wrapper-WebUI 星数(近 5 点)"
-    x-axis ["2026-11-29", "2026-11-30", "2026-12-03", "2026-12-22", "2026-12-28"]
-    y-axis "stars" 148 --> 152
-    line [149, 150, 151, 150, 150]
+    title "light-and-ray/Minimalistic-Comfy-Wrapper-WebUI 星数(近 4 点)"
+    x-axis ["2026-11-30", "2026-12-03", "2026-12-22", "2026-12-29"]
+    y-axis "stars" 149 --> 152
+    line [150, 151, 150, 150]
 ```
 
-2026-11-29 149 → 2026-12-28 150（+1）
+2026-11-30 150 → 2026-12-29 150（+0）
 
 
 ---

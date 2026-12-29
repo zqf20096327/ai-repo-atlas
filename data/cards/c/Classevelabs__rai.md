@@ -2,9 +2,9 @@
 
 ⭐ 17 · Rust · Apache-2.0 · 推送 2026-11-17 · [GitHub](https://github.com/Classevelabs/rai) · [官网](https://classeve.com/public/rai) · 组织维护
 
-**纯 Rust 的 CPU-only LLM 推理引擎，4-bit 量化，自带 HTTP/MCP 服务**
+**纯 CPU 本地运行语言模型的推理引擎，附聊天页与 API**
 
-面向开发者的 CPU-only LLM 推理引擎：以 Rust 编写，用手写 AVX2/FMA/F16C 内核运行 4-bit 量化模型，不依赖 GPU、CUDA、Python 运行时、PyTorch、GGML 或 BLAS。支持将 Llama/Mistral/Qwen/Gemma/Phi-3/OLMo/MoE 等 .safetensors 检查点转换为自有 .raimodel 格式（rai convert，流式读取，峰值内存不随模型增长），支持投机解码（draft-model 与 prompt-lookup 两种模式）与测试时计算策略。提供 rai run CLI 与 rai serve 本地 HTTP 聊天服务（内置 Web UI），以及 REST+MCP 服务供 Claude Desktop/Claude Code 等 agent 工具接入。限制：不支持的架构在转换时按名拒绝（如 Falcon、GPT-NeoX、MPT、GPT-2、Phi-2）；pytorch_model.bin 不读取；MoE 之外的 Llama 形之外的模块树不支持。构建需 Rust 1.87+，通过 cargo 构建或取预编译二进制。
+用 Rust 编写的本地 LLM 推理工具：在无显卡的电脑 CPU 上运行 4-bit 量化模型，提供 Windows/macOS/Linux 一键安装脚本与 .deb/.rpm 包，附浏览器聊天界面 RAI Studio 与聊天 API。rai-get-model 从 Hugging Face 按固定版本下载并校验指纹、转换为 .raimodel 格式；支持 Qwen、Llama、Mistral、Gemma、Phi-3 等模型家族。程序默认不联网、无账号无遥测。也可从源码构建，引擎发布于 crates.io。
 
 ## 筛选速览
 
@@ -12,25 +12,24 @@
 |---|---|---|
 | AI 角色 | `ai-ecosystem` | LLM/agent 周边工具 |
 | 许可风险 | `permissive` | Apache-2.0 |
-| 部署形态 | `self-host` | docker 或自建部署 |
+| 部署形态 | `desktop` | 安装包/桌面程序 |
 | 模型依赖 | — | README 未给出锁定关系 |
-| 硬件要求 | `cpu-ok` | |
-| 安装摩擦 | `low` | 无编译、无系统依赖或容器化 |
+| 硬件要求 | — | 无带数字的原话,不猜 |
+| 安装摩擦 | `medium` | 含编译或系统依赖之一 |
 | 成熟度 | — | 结构信号不足 |
 
 ## 能力要点
 
-- 纯 Rust 实现，无 GPU/CUDA/Python 运行时/PyTorch/GGML/BLAS 依赖
-- 手写 AVX2+FMA+F16C 内核，4-bit 权重在寄存器内反量化，无 fp32 权重副本
-- 投机解码双模式：draft-model 与 prompt-lookup，均以目标模型分布验证
-- rai serve 提供内置 Web UI 的 HTTP 聊天服务及 REST+MCP 接口
+- CPU-only 推理，无需显卡与 Python，一行脚本安装
+- rai-get-model 下载、校验指纹并转换模型为 .raimodel
+- rai serve 启动本地聊天页与 API（localhost:8090）
+- 引擎作为库发布于 crates.io（classeve-rai-infer）
 
 ## 适用场景
 
-- 在无 GPU 的 x86-64 机器上本地运行量化 LLM
-- 把 HuggingFace .safetensors 检查点转换为单一 .raimodel 文件并生成文本
-- 通过 MCP 让 Claude Desktop/Claude Code 等 agent 工具把 RAI 用作推理后端
-- 在低内存设备上流式转换大模型（7B 模型在 16 GB 笔记本上可转换）
+- 在没有显卡的笔记本上本地运行对话模型
+- 数据不出本机的私有化聊天与 API 服务
+- 将 Hugging Face 模型转换为本地量化格式离线使用
 
 ## 场景标签
 
@@ -38,22 +37,22 @@
 
 ## 证据(README 行号)
 
-> L5: **A CPU-only LLM inference engine written in Rust.** RAI runs 4-bit quantized
-> L127: |`rai-infer`|The inference engine: `.raimodel` loader and writer, AVX2 W4A8 GEMM kernels, transformer layers (RMSN
-> L119: - **Local serving.** An HTTP chat server with a built-in web UI, plus a REST +
+> L5: RAI runs language models on your own computer, on the processor alone. There
+> L127: |`rai serve <model>`|Starts the chat page and the chat API|
+> L145: The engine is also a library on crates.io,
 
 ## 星数曲线
 
 ```mermaid
 xychart-beta
     title "Classevelabs/rai 星数(近 3 点)"
-    x-axis ["2026-11-29", "2026-12-20", "2026-12-28"]
+    x-axis ["2026-11-30", "2026-12-20", "2026-12-29"]
     y-axis "stars" 15 --> 18
     line [16, 17, 17]
 ```
 
-2026-11-29 16 → 2026-12-28 17（+1）
+2026-11-30 16 → 2026-12-29 17（+1）
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-10-31 · 置信度 high · 依据 README sha `27ee95e57fe9` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-29 · 置信度 high · 依据 README sha `3ab55f15f34d` · [字段定义](../../DATASET.md)*

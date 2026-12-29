@@ -2,9 +2,9 @@
 
 ⭐ 15 · Dart · Apache-2.0 · 推送 2026-12-25 · [GitHub](https://github.com/leancodepl/tandem) · [官网](https://pub.dev/packages/tandem) · 组织维护
 
-**Flutter 包：让 AI agent 与用户在同一屏幕协作操作应用**
+**让 AI agent 与用户协作操作既有 Flutter 界面的 Flutter 包**
 
-tandem 是一个 Flutter/Dart 包，开发者在状态类上声明 agent 可读取的数据与可调用的方法（.sees/.calls/.callsWithApproval），经 build_runner 生成代码，通过 AG-UI 协议连接 agent 后端，或经 TandemBridge 在 debug 构建中让编码 agent 直接调用应用方法。带审批标记的方法需用户在应用内确认后执行。可另加 TandemView 让 agent 用应用自有组件绘制界面。API 未到 1.0，README 标注为实验性。
+Tandem 是一个 Flutter 包：开发者在屏幕状态类中声明 agent 可读取的数据与可调用的方法，包仅发送清单内容并只运行清单方法，标记需审批的调用会等待用户确认。agent 可通过自建后端经 AG-UI 协议连接，或通过 Firebase AI Logic 连接 Gemini；无后端时可用编码 agent（如 Claude Code）经调试桥接入。通过 GenUI，agent 以 A2UI 组件绘制由开发者 widget 目录构成的视图。要求 Dart 3.13/Flutter 3.47 以上，当前为 0.x 版本。
 
 ## 筛选速览
 
@@ -20,16 +20,16 @@ tandem 是一个 Flutter/Dart 包，开发者在状态类上声明 agent 可读�
 
 ## 能力要点
 
-- 通过 AgentCapability 列表声明 agent 可见数据与可调用方法，复用按钮同一验证逻辑
-- .callsWithApproval 方法须用户在应用内批准后运行
-- 经 AG-UI 协议连接后端，README 称已与 Google ADK、LangGraph、Pydantic AI 核验
-- TandemView 支持 agent 用应用自有 widget（@TandemCatalog 声明）绘制界面
+- 屏幕状态类声明 agent 可见数据与可调用方法，未列出的内容不暴露
+- 标记审批的调用等待用户确认，依赖值变化会使审批请求失效
+- agent 经 AG-UI 协议连自建后端，或经 Firebase AI Logic 连 Gemini
+- agent 以 A2UI 组件绘制开发者 widget 目录中的视图，显示前经校验
 
 ## 适用场景
 
-- 在运行中的 Flutter 应用里让编码 agent 代为填写表单
-- 为应用内用户添加可调用屏幕方法的聊天 agent
-- 下单等敏感操作要求用户逐一审批 agent 调用
+- 在银行 App 的转账表单上让 agent 代填并等用户审批
+- 用编码 agent 在调试时对现有屏幕执行自然语言操作
+- 为 App 用户在聊天或按钮后接入应用内 agent
 
 ## 场景标签
 
@@ -37,21 +37,21 @@ tandem 是一个 Flutter/Dart 包，开发者在状态类上声明 agent 可读�
 
 ## 证据(README 行号)
 
-> L20: Pick a screen. Its state class lists the data an AI agent can read and the methods it can call. Those methods use t
-> L28: With a remote agent, your backend calls the model and keeps the API key. The app talks to the backend over AG-UI, a
+> L12: Tandem lets an AI agent work with the user on a screen of your Flutter app. The screen's state class lists the data
+> L18: The agent runs on your backend, which keeps the model's API key, and the app talks to it over AG-UI, an open protoc
 
 ## 星数曲线
 
 ```mermaid
 xychart-beta
     title "leancodepl/tandem 星数(近 6 点)"
-    x-axis ["2026-11-29", "2026-12-02", "2026-12-03", "2026-12-05", "2026-12-16", "2026-12-28"]
+    x-axis ["2026-11-30", "2026-12-02", "2026-12-03", "2026-12-05", "2026-12-16", "2026-12-29"]
     y-axis "stars" 10 --> 16
     line [11, 12, 13, 14, 15, 15]
 ```
 
-2026-11-29 11 → 2026-12-28 15（+4）
+2026-11-30 11 → 2026-12-29 15（+4）
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-11-20 · 置信度 high · 依据 README sha `605c7a3b52fa` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-29 · 置信度 high · 依据 README sha `0d833c749d2a` · [字段定义](../../DATASET.md)*

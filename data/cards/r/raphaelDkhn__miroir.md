@@ -45,13 +45,13 @@ Miroir 将产品的 Docker 镜像转换为 Harbor RL 环境：通过 bake 在构
 
 ```mermaid
 xychart-beta
-    title "raphaelDkhn/miroir 星数(近 4 点)"
-    x-axis ["2026-11-29", "2026-11-30", "2026-12-05", "2026-12-28"]
-    y-axis "stars" 41 --> 45
-    line [42, 43, 44, 44]
+    title "raphaelDkhn/miroir 星数(近 3 点)"
+    x-axis ["2026-11-30", "2026-12-05", "2026-12-29"]
+    y-axis "stars" 42 --> 45
+    line [43, 44, 44]
 ```
 
-2026-11-29 42 → 2026-12-28 44（+2）
+2026-11-30 43 → 2026-12-29 44（+1）
 
 
 ---

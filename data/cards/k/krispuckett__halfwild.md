@@ -40,6 +40,18 @@ Halfwild 是开源 iOS 应用（MIT 许可），通过 SwiftUl 构建界面，�
 > L3: Halfwild is open source, and it lets you connect the agent of your choice to a beautiful iOS app.
 > L35: - **An agent.** Claude Code with a Claude plan, Codex with a ChatGPT plan, a Gemini key, a model on your Mac, or an
 
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "krispuckett/halfwild 星数(近 2 点)"
+    x-axis ["2026-12-28", "2026-12-29"]
+    y-axis "stars" 19 --> 21
+    line [20, 20]
+```
+
+2026-12-28 20 → 2026-12-29 20（+0）
+
 
 ---
 *卡片 v1 · prompt 1.4 · 生成 2026-12-27 · 置信度 high · 依据 README sha `2ebedd9ee43f` · [字段定义](../../DATASET.md)*

@@ -2,9 +2,9 @@
 
 ⭐ 19 · Rust · MIT · 推送 2026-12-27 · [GitHub](https://github.com/KarpelesLab/oxinfer) · [官网](https://karpeleslab.github.io/oxinfer/) · 组织维护
 
-**纯 Rust 本地推理引擎：在任意设备上运行语言/视觉/图像/语音/嵌入模型**
+**纯 Rust 本地推理运行时：跑语言/视觉/语音/嵌入模型**
 
-oxinfer 用纯 Rust 实现本地推理，无需 BLAS 或机器学习框架，直接从 checkpoint（safetensors、GGUF、MLX）读取权重，用手写 SIMD 内核与自有线程池实现全部运算。支持聊天与视觉语言模型（含 MoE、超大模型从存储流式加载）、图像生成与编辑、视频、语音转文本、语音合成与嵌入。CPU 路径为基线且处处可用，Metal/CUDA/Vulkan/WebGPU 在运行时检测，超出内存的模型可从存储流式读权重。提供 OpenAI 与 Anthropic 兼容 API、浏览器内 WebAssembly 构建、Web GUI 与模型目录。版本为 0.0.x，API 与文件格式可能变动。
+以纯 Rust 实现的本地推理运行时，直接从 safetensors/GGUF/MLX 权重文件读取并自行实现矩阵乘、注意力、RoPE 等运算，不依赖 BLAS 或 ML 框架；支持 CPU SIMD 路径与 Metal/CUDA/Vulkan/WebGPU 运行时检测，并提供浏览器 WebAssembly 构建。内置 `oxinfer web` 浏览器界面（模型目录、下载、聊天、生图、转录、TTS），同时暴露 OpenAI 兼容与 Anthropic 兼容 API。当前版本为 0.0.x，API 与文件格式可能变动。
 
 ## 筛选速览
 
@@ -13,47 +13,47 @@ oxinfer 用纯 Rust 实现本地推理，无需 BLAS 或机器学习框架，直
 | AI 角色 | `ai-ecosystem` | LLM/agent 周边工具 |
 | 许可风险 | `permissive` | MIT |
 | 部署形态 | `library` | 以包/库形式分发 |
-| 模型依赖 | local-ok | 支持本地模型 |
+| 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |
 | 安装摩擦 | `high` | 编译与系统依赖俱全 |
 | 成熟度 | `idea` | |
 
 ## 能力要点
 
-- 纯 Rust 实现，无 BLAS/无 ML 框架，手写 SIMD 内核（NEON、AVX2、wasm simd128）
-- CPU 路径为参考实现，GPU（Metal/CUDA/Vulkan/WebGPU）运行时检测、构建期零链接
-- 超大模型（至 1TB+）从存储流式加载，可在低于权重大小的内存上运行
-- 提供 OpenAI 兼容 /v1 与 Anthropic 兼容 /v1/messages API 及浏览器 WebGPU 运行
+- 无 BLAS、无 ML 框架，权重直接读自 safetensors/GGUF/MLX 并手写 SIMD 内核
+- 支持 Metal/CUDA/Vulkan/WebGPU 运行时检测，构建期无需链接 GPU 库
+- 提供 OpenAI 兼容与 Anthropic 兼容 API 及浏览器内 WebGPU 运行
+- 超大模型可从存储流式读取权重（无主节点集群、模型切分）
 
 ## 适用场景
 
-- 在没有 GPU 或内存不足的设备上运行大模型
-- 本地起一个 OpenAI 兼容服务器给 opencode/Claude Code/Aider 等客户端使用
-- 在浏览器标签页内直接运行小模型（WebGPU）
-- 本地进行图像生成、OCR、语音转写与 TTS/语音克隆
+- 在没有 GPU 的机器或浏览器标签页中运行语言模型
+- 为 opencode/Claude Code/Aider 等应用提供本地 OpenAI 兼容接口
+- 本地执行文生图、语音转文字、文本转语音与嵌入计算
+- 以 Rust/C API 将推理嵌入自有程序
 
 ## 场景标签
 
-`推理引擎` `图像生成` `语音合成` `语音识别` · 领域:内容生成
+`推理引擎` `图像生成` `语音合成` `模型量化` · 领域:内容生成
 
 ## 证据(README 行号)
 
 > L8: Local inference in pure Rust for language, vision, image, speech and embedding models: run
-> L61: Supported models. No BLAS, no ML framework: weights are read straight out of
 > L34: The same address serves an OpenAI-compatible API (`/v1`) and Anthropic's (`/v1/messages`). The
+> L61: Supported models. No BLAS, no ML framework: weights are read straight out of
 
 ## 星数曲线
 
 ```mermaid
 xychart-beta
-    title "KarpelesLab/oxinfer 星数(近 7 点)"
-    x-axis ["2026-11-26", "2026-11-27", "2026-11-28", "2026-12-04", "2026-12-05", "2026-12-20", "2026-12-28"]
+    title "KarpelesLab/oxinfer 星数(近 8 点)"
+    x-axis ["2026-11-26", "2026-11-27", "2026-11-28", "2026-12-04", "2026-12-05", "2026-12-20", "2026-12-28", "2026-12-29"]
     y-axis "stars" 2 --> 20
-    line [3, 4, 5, 6, 7, 10, 19]
+    line [3, 4, 5, 6, 7, 10, 19, 19]
 ```
 
-2026-11-26 3 → 2026-12-28 19（+16）
+2026-11-26 3 → 2026-12-29 19（+16）
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-11-26 · 置信度 high · 依据 README sha `aafa769024b4` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-29 · 置信度 high · 依据 README sha `259df13fc09f` · [字段定义](../../DATASET.md)*

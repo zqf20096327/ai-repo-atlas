@@ -44,13 +44,13 @@ README 描述的自主 AI 代理系统，定位为个人助手：自行编写并
 
 ```mermaid
 xychart-beta
-    title "flintrobinchant/ai--manus 星数(近 3 点)"
-    x-axis ["2026-11-29", "2026-11-30", "2026-12-28"]
-    y-axis "stars" 18 --> 133
-    line [124, 27, 27]
+    title "flintrobinchant/ai--manus 星数(近 2 点)"
+    x-axis ["2026-11-30", "2026-12-29"]
+    y-axis "stars" 26 --> 28
+    line [27, 27]
 ```
 
-2026-11-29 124 → 2026-12-28 27（-97）
+2026-11-30 27 → 2026-12-29 27（+0）
 
 
 ---

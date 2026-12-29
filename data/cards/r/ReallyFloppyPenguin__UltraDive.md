@@ -45,13 +45,13 @@
 
 ```mermaid
 xychart-beta
-    title "ReallyFloppyPenguin/UltraDive 星数(近 4 点)"
-    x-axis ["2026-12-21", "2026-12-25", "2026-12-26", "2026-12-28"]
+    title "ReallyFloppyPenguin/UltraDive 星数(近 5 点)"
+    x-axis ["2026-12-21", "2026-12-25", "2026-12-26", "2026-12-28", "2026-12-29"]
     y-axis "stars" 5 --> 10
-    line [6, 7, 8, 9]
+    line [6, 7, 8, 9, 9]
 ```
 
-2026-12-21 6 → 2026-12-28 9（+3）
+2026-12-21 6 → 2026-12-29 9（+3）
 
 
 ---

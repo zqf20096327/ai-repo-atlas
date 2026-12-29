@@ -47,12 +47,12 @@ RunAPI MCP Server 将 MCP 兼容的编码工具连接到 RunAPI：助手可浏�
 ```mermaid
 xychart-beta
     title "runapi-ai/mcp 星数(近 2 点)"
-    x-axis ["2026-11-29", "2026-12-28"]
+    x-axis ["2026-11-30", "2026-12-29"]
     y-axis "stars" 57 --> 59
     line [58, 58]
 ```
 
-2026-11-29 58 → 2026-12-28 58（+0）
+2026-11-30 58 → 2026-12-29 58（+0）
 
 
 ---

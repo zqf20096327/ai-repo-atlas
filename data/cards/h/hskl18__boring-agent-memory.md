@@ -2,9 +2,9 @@
 
 ⭐ 16 · Python · MIT · 推送 2026-11-13 · [GitHub](https://github.com/hskl18/boring-agent-memory) · 个人维护
 
-**给 AI agent 的本地文件 BM25 记忆召回层，附来源引用**
+**为 AI agent 提供基于 BM25 的本地文件记忆检索库**
 
-面向 agent 工作流的本地记忆召回基础设施：索引用户显式指定的可信文件（文档、runbook、ADR、bug 日志等），用 SQLite FTS5/BM25 排序，通过 memory_query() Python API、CLI 与 JSON-lines stdio 接口返回 source_path、行号引用与片段。支持哈希增量更新、秘密模式脱敏、过期检测与确定性评测夹具。不自动捕获对话，不依赖托管服务或嵌入 API；语义检索仅作为可选适配器。
+对用户指定的可信文件（文档、runbook、bug 日志、ADR 等）建 SQLite FTS5 索引，通过 CLI、Python API 或 JSON-lines stdio 提供 BM25 检索，返回源文件路径、行区间与片段引用，并要求 agent 读取引用文件后再行动。索引更新采用哈希比对，bam inspect 可检测索引与文件是否一致。无需托管服务、嵌入 API、向量数据库或账户。索引仅是召回缓存而非事实来源。当前为 alpha 状态，CLI/API 与索引 schema 在 1.0 前可能变更。
 
 ## 筛选速览
 
@@ -16,20 +16,20 @@
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |
 | 安装摩擦 | `low` | 无编译、无系统依赖或容器化 |
-| 成熟度 | — | 结构信号不足 |
+| 成熟度 | `idea` | |
 
 ## 能力要点
 
-- SQLite FTS5/BM25 索引可信本地文件，返回来源路径与行级引用
-- 哈希增量更新与 dry-run 预览，索引变更可复现
-- 索引前脱敏常见密钥模式并默认跳过 .env、密钥文件等路径
-- 提供 CLI、Python API、JSON-lines stdio 三种接口与确定性评测夹具
+- 本地 BM25 检索，返回源路径、行区间与片段引用
+- bam inspect 基于内容哈希检测索引与源文件是否一致
+- 提供 --strict 模式：无匹配文件时拒绝返回结果
+- 含 secret 路径跳过与常见 secret 模式脱敏
 
 ## 适用场景
 
-- 让编码 agent 召回项目规范与 ADR 决策
-- 运维 agent 从本地 runbook 查规则而不全部载入上下文
-- 把用户偏好与工作流规则放在版本控制的文档里供 agent 检索
+- 让 agent 在我指定的可信文档中检索 runbook 与操作规程
+- 希望记忆检索全程本地运行、不发送数据到外部服务
+- 需要每次检索结果都能定位到具体文件和行
 
 ## 场景标签
 
@@ -37,21 +37,22 @@
 
 ## 证据(README 行号)
 
-> L11: It indexes canonical docs, skills, runbooks, bug logs, ADRs, ledgers, and sanitized reports with SQLite FTS5/BM25, 
-> L65: - Provides CLI, Python API, and JSON-lines stdio interfaces.
+> L5: Local BM25 recall over the files your agent already trusts, with line citations and a check that each source still m
+> L87: Other processes can use `bam serve --stdio`, which speaks JSON lines. See the CLI reference.
+> L93:  Trusted files go through ingest (include globs, path filters, secret redaction) and chunking (heading-aware for Ma
 
 ## 星数曲线
 
 ```mermaid
 xychart-beta
     title "hskl18/boring-agent-memory 星数(近 3 点)"
-    x-axis ["2026-11-29", "2026-12-16", "2026-12-28"]
+    x-axis ["2026-11-30", "2026-12-16", "2026-12-29"]
     y-axis "stars" 15 --> 21
     line [20, 16, 16]
 ```
 
-2026-11-29 20 → 2026-12-28 16（-4）
+2026-11-30 20 → 2026-12-29 16（-4）
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-10-28 · 置信度 high · 依据 README sha `5db948331864` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-29 · 置信度 high · 依据 README sha `8c5c9a23566e` · [字段定义](../../DATASET.md)*

@@ -44,13 +44,13 @@
 
 ```mermaid
 xychart-beta
-    title "PerryLink/dsh-composer-history 星数(近 2 点)"
-    x-axis ["2026-11-29", "2026-12-28"]
+    title "PerryLink/dsh-composer-history 星数(近 3 点)"
+    x-axis ["2026-11-30", "2026-12-28", "2026-12-29"]
     y-axis "stars" 21 --> 24
-    line [22, 23]
+    line [22, 23, 23]
 ```
 
-2026-11-29 22 → 2026-12-28 23（+1）
+2026-11-30 22 → 2026-12-29 23（+1）
 
 
 ---

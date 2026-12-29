@@ -40,6 +40,18 @@
 > L3: 面向 **U校园 5.0 / AI 版**（`ucloud.unipus.cn` + `ucontent.unipus.cn`）的多线程计时上报与任务点批量完成工具。
 > L13: - **计分任务点自动作答**：官方答案接口优先，缺失部分由 OpenAI 兼容模型补答，按播放器真实协议提交
 
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "sorrow404Null/FuckUcampus 星数(近 2 点)"
+    x-axis ["2026-12-28", "2026-12-29"]
+    y-axis "stars" 2 --> 4
+    line [3, 3]
+```
+
+2026-12-28 3 → 2026-12-29 3（+0）
+
 
 ---
 *卡片 v1 · prompt 1.4 · 生成 2026-12-28 · 置信度 mid · 依据 README sha `4c3e31c15766` · [字段定义](../../DATASET.md)*

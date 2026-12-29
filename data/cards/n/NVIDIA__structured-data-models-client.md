@@ -2,9 +2,9 @@
 
 ⭐ 18 · Rust · Apache-2.0 · 推送 2026-12-27 · [GitHub](https://github.com/NVIDIA/structured-data-models-client) · [官网](https://github.com/NVIDIA/structured-data-models-client) · 组织维护
 
-**面向 NVIDIA 表格/关系型基础模型的预测查询 Python 客户端**
+**调用 NVIDIA 结构化数据基础模型对表格做预测的 Python 客户端**
 
-该客户端向 NVIDIA 结构化数据基础模型发送预测查询：用户提供带标签的行和待打分行，模型单次上下文推理返回 PredictionResult，可转 pandas DataFrame，无需逐数据集训练。客户端本身不含权重、不要求 GPU，推理在 NIM 推理端点完成，也可通过 SDMClient.in_process() 在本地 Python 进程内运行。提供 kumo-tabular（单表）与 kumo-relational（多表关系图）两种模型入口及 Predictive Query Language。
+面向 NVIDIA 结构化数据基础模型的 Python 客户端：用户提供带标注的行与待打分行，模型以 in-context 方式一次给出预测，无需训练循环与超参搜索。客户端负责构建请求、发送到 NIM 推理端点并返回 PredictionResult（可转 pandas DataFrame）。支持单表（kumo-tabular）与多表关系图（kumo-relational）两种模型；提供 in-process 本地运行模式（Python 3.11+，可选 extra）。推理在 NIM 侧运行，本包不下载权重、无需 GPU。含 SQLite/DuckDB/PostgreSQL/Snowflake 等数据源读取器。
 
 ## 筛选速览
 
@@ -20,16 +20,16 @@
 
 ## 能力要点
 
-- 单表（kumo-tabular）与关系图多表（kumo-relational）两种预测模型入口
-- in-context 预测：无训练循环、无超参搜索、无逐数据集产物
-- 客户端不下载权重、无需 GPU，推理在 NIM 端点或 in-process 运行
-- 连接器读取 SQLite/DuckDB/PostgreSQL/Snowflake/Databricks/S3 源表
+- 单表与关系型 schema 两类预测模型，统一调用接口
+- 推理运行在 NIM 端点，客户端不下载权重、无需 GPU
+- 支持 in-process 本地模型运行（Python 3.11+）
+- 内置 SQLite/DuckDB/PostgreSQL/Snowflake/Databricks/S3 数据源读取
 
 ## 适用场景
 
-- 对单张表格直接提出预测问题并获得打分结果
-- 跨多张关联表（关系型数据库模式）做预测查询
-- 不训练模型的情况下对仓库/数仓数据做预测分析
+- 对单张标注表格直接提问预测问题
+- 对多张关联表的关系型 schema 做跨表预测
+- 从数据仓库读取表并生成预测结果
 
 ## 场景标签
 
@@ -37,21 +37,22 @@
 
 ## 证据(README 行号)
 
+> L11: **Ask a predictive question of one table, or of a whole relational schema, and
 > L20: Structured-data foundation models predict in context. You give the model
-> L26: inference endpoint, and gives you back a `PredictionResult`, which
+> L25: This client talks to those models. It builds the request, sends it to a NIM
 
 ## 星数曲线
 
 ```mermaid
 xychart-beta
     title "NVIDIA/structured-data-models-client 星数(近 5 点)"
-    x-axis ["2026-11-29", "2026-12-03", "2026-12-12", "2026-12-22", "2026-12-28"]
+    x-axis ["2026-11-30", "2026-12-03", "2026-12-12", "2026-12-22", "2026-12-29"]
     y-axis "stars" 13 --> 19
     line [14, 16, 17, 18, 18]
 ```
 
-2026-11-29 14 → 2026-12-28 18（+4）
+2026-11-30 14 → 2026-12-29 18（+4）
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-11-18 · 置信度 high · 依据 README sha `383ea6856fd4` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-29 · 置信度 high · 依据 README sha `27336c83867b` · [字段定义](../../DATASET.md)*

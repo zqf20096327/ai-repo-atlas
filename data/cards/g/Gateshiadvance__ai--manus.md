@@ -44,13 +44,13 @@ README 宣称为自主 AI Agent 系统，可在沙箱环境中运行工具与操
 
 ```mermaid
 xychart-beta
-    title "Gateshiadvance/ai--manus 星数(近 3 点)"
-    x-axis ["2026-11-29", "2026-11-30", "2026-12-28"]
-    y-axis "stars" 20 --> 112
-    line [105, 27, 27]
+    title "Gateshiadvance/ai--manus 星数(近 2 点)"
+    x-axis ["2026-11-30", "2026-12-29"]
+    y-axis "stars" 26 --> 28
+    line [27, 27]
 ```
 
-2026-11-29 105 → 2026-12-28 27（-78）
+2026-11-30 27 → 2026-12-29 27（+0）
 
 
 ---

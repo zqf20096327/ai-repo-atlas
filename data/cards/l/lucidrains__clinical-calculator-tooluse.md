@@ -45,12 +45,12 @@ lucidrains 发布的研究性代码库：以 GRPO / S-GRPO 强化学习及进化
 ```mermaid
 xychart-beta
     title "lucidrains/clinical-calculator-tooluse 星数(近 3 点)"
-    x-axis ["2026-11-29", "2026-12-25", "2026-12-28"]
+    x-axis ["2026-11-30", "2026-12-25", "2026-12-29"]
     y-axis "stars" 315 --> 318
     line [316, 317, 317]
 ```
 
-2026-11-29 316 → 2026-12-28 317（+1）
+2026-11-30 316 → 2026-12-29 317（+1）
 
 
 ---

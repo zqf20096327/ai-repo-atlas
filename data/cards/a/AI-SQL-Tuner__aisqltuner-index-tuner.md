@@ -45,13 +45,13 @@
 
 ```mermaid
 xychart-beta
-    title "AI-SQL-Tuner/aisqltuner-index-tuner 星数(近 3 点)"
-    x-axis ["2026-11-29", "2026-12-03", "2026-12-28"]
+    title "AI-SQL-Tuner/aisqltuner-index-tuner 星数(近 4 点)"
+    x-axis ["2026-11-30", "2026-12-03", "2026-12-28", "2026-12-29"]
     y-axis "stars" 9 --> 14
-    line [10, 12, 13]
+    line [10, 12, 13, 13]
 ```
 
-2026-11-29 10 → 2026-12-28 13（+3）
+2026-11-30 10 → 2026-12-29 13（+3）
 
 
 ---

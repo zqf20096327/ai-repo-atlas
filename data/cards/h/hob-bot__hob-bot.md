@@ -42,6 +42,18 @@ Hob 是一个 24/7 运行的个人 AI agent 团队系统，可在 Hob Cloud 使�
 > L35: Every assistant has its own browser on a cloud desktop. It signs in, pages through, fills in forms and downloads fi
 > L91: More than 300 plugins connect Gmail, Slack, Notion, Google Calendar, GitHub, Stripe and others. Install one, sign i
 
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "hob-bot/hob-bot 星数(近 2 点)"
+    x-axis ["2026-12-28", "2026-12-29"]
+    y-axis "stars" 177 --> 179
+    line [178, 178]
+```
+
+2026-12-28 178 → 2026-12-29 178（+0）
+
 
 ---
 *卡片 v1 · prompt 1.4 · 生成 2026-12-27 · 置信度 high · 依据 README sha `146a5f59a146` · [字段定义](../../DATASET.md)*

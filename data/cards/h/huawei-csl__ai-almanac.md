@@ -44,13 +44,13 @@ The AI Almanac 是一个周更的 AI 研究追踪站点，收集 arXiv 上的新
 
 ```mermaid
 xychart-beta
-    title "huawei-csl/ai-almanac 星数(近 3 点)"
-    x-axis ["2026-11-14", "2026-11-30", "2026-12-28"]
-    y-axis "stars" 7 --> 11
-    line [8, 10, 10]
+    title "huawei-csl/ai-almanac 星数(近 2 点)"
+    x-axis ["2026-11-30", "2026-12-29"]
+    y-axis "stars" 9 --> 11
+    line [10, 10]
 ```
 
-2026-11-14 8 → 2026-12-28 10（+2）
+2026-11-30 10 → 2026-12-29 10（+0）
 
 
 ---

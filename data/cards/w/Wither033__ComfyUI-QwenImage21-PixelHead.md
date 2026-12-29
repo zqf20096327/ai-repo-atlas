@@ -44,13 +44,13 @@
 
 ```mermaid
 xychart-beta
-    title "Wither033/ComfyUI-QwenImage21-PixelHead 星数(近 5 点)"
-    x-axis ["2026-11-29", "2026-11-30", "2026-12-03", "2026-12-10", "2026-12-28"]
+    title "Wither033/ComfyUI-QwenImage21-PixelHead 星数(近 4 点)"
+    x-axis ["2026-11-30", "2026-12-03", "2026-12-10", "2026-12-29"]
     y-axis "stars" 7 --> 10
-    line [8, 9, 8, 9, 9]
+    line [9, 8, 9, 9]
 ```
 
-2026-11-29 8 → 2026-12-28 9（+1）
+2026-11-30 9 → 2026-12-29 9（+0）
 
 
 ---

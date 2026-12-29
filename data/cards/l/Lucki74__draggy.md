@@ -2,9 +2,9 @@
 
 ⭐ 18 · Rust · Apache-2.0 · 推送 2026-12-27 · [GitHub](https://github.com/Lucki74/draggy) · [官网](https://draggy.org) · 个人维护
 
-**本地运行的桌面 AI 助手与编码代理，覆盖三大系统**
+**本地运行的桌面 AI 助手与编码 agent，无需账号**
 
-Draggy 是运行于 Windows/macOS/Linux 的桌面应用，在本机运行 AI 模型并将其用作编码代理：打开项目文件夹后，代理读取代码、编辑文件并执行命令，每次编辑以可撤销的 diff 呈现。模型经由内嵌 llama.cpp 运行 GGUF 权重，按硬件自动推荐并下载；代理命令默认在沙箱（WSL 容器或 Debian 虚拟机）中执行且默认无网络。同一应用还提供聊天、网页搜索、语音、图像生成等功能，支持接入已有的 ChatGPT/Claude 计划或 Ollama 等外部服务。
+Draggy 是一个桌面应用，在本机运行 AI 模型并将其用作编码 agent：打开项目文件夹后，agent 读取代码、编辑文件并执行命令，每次编辑以可撤销的 diff 呈现。同一应用还支持聊天、网页浏览、语音和图像生成。模型通过内嵌 llama.cpp 运行 GGUF 权重，支持 CUDA/Metal/Vulkan 加速，也可接入已有 API key、ChatGPT/Claude 订阅或 Ollama、LM Studio 服务器。除 YOLO 模式外，agent 命令在沙箱中运行（Windows 用 WSL 容器，macOS/Linux 用 Debian 虚拟机），提供五种权限模式。提供 Windows/macOS/Linux 安装包，也可用 Node 24 从源码构建。
 
 ## 筛选速览
 
@@ -20,17 +20,16 @@ Draggy 是运行于 Windows/macOS/Linux 的桌面应用，在本机运行 AI 模
 
 ## 能力要点
 
-- 内嵌 llama.cpp 运行本地 GGUF 模型，支持 CUDA/Metal/Vulkan 加速
-- 代理命令默认在沙箱内执行，五级权限模式，编辑以可撤销 diff 呈现
-- 提供 572 个内置技能、MCP 服务器支持及定时 Routines
-- 无账户、无遥测；draggy acp 可接入 Zed 等 ACP 编辑器
+- 内嵌 llama.cpp 运行本地 GGUF 模型，自动按硬件推荐并下载模型
+- agent 命令默认在沙箱运行（WSL 容器或 Debian 虚拟机），可撤销 diff
+- 572 个内置技能，MCP 服务器，可从 Claude Code 和 Codex 导入技能与配置
+- draggy acp 可在 Zed 等支持 ACP 的编辑器中运行同一 agent
 
 ## 适用场景
 
-- 在本地模型上运行编码代理修改项目代码
-- 通过聊天、深度研究与文档生成完成日常任务
-- 让代理命令在沙箱中安全执行以保护项目与系统
-- 在 Zed 等编辑器中通过 ACP 调用同一代理
+- 在本机用本地模型做代码修改和项目维护
+- 不依赖云端、无账号地使用聊天与图像生成
+- 在 Zed 等编辑器中接入本地编码 agent
 
 ## 场景标签
 
@@ -40,20 +39,20 @@ Draggy 是运行于 Windows/macOS/Linux 的桌面应用，在本机运行 AI 模
 
 > L15: Draggy is a desktop app that runs AI models on your own computer and uses them as a coding agent. You open a projec
 > L21: - Local models need no setup. Draggy suggests a GGUF model that fits your hardware, downloads it and runs it throug
-> L24: - You can still use a ChatGPT or Claude plan you already pay for, an API key, or a server you already run such as O
+> L108: You can get installers for Windows (`.exe`), macOS (`.zip`, Apple silicon only) and Linux (`.deb`, `.rpm`, AppImag
 
 ## 星数曲线
 
 ```mermaid
 xychart-beta
-    title "Lucki74/draggy 星数(近 9 点)"
-    x-axis ["2026-11-22", "2026-12-02", "2026-12-03", "2026-12-04", "2026-12-10", "2026-12-12", "2026-12-20", "2026-12-25", "2026-12-28"]
+    title "Lucki74/draggy 星数(近 10 点)"
+    x-axis ["2026-11-23", "2026-12-02", "2026-12-03", "2026-12-04", "2026-12-10", "2026-12-12", "2026-12-20", "2026-12-25", "2026-12-28", "2026-12-29"]
     y-axis "stars" 6 --> 19
-    line [7, 10, 11, 13, 14, 15, 16, 17, 18]
+    line [7, 10, 11, 13, 14, 15, 16, 17, 18, 18]
 ```
 
-2026-11-22 7 → 2026-12-28 18（+11）
+2026-11-23 7 → 2026-12-29 18（+11）
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-27 · 置信度 high · 依据 README sha `c644c42167be` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-29 · 置信度 high · 依据 README sha `bff3e392763b` · [字段定义](../../DATASET.md)*

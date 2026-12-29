@@ -45,12 +45,12 @@ Google 发布的 Abstraction and Reasoning Corpus（ARC）仿生程序化基准�
 ```mermaid
 xychart-beta
     title "google/ARC-GEN 星数(近 3 点)"
-    x-axis ["2026-11-29", "2026-12-05", "2026-12-28"]
+    x-axis ["2026-11-30", "2026-12-05", "2026-12-29"]
     y-axis "stars" 57 --> 60
     line [58, 59, 59]
 ```
 
-2026-11-29 58 → 2026-12-28 59（+1）
+2026-11-30 58 → 2026-12-29 59（+1）
 
 
 ---

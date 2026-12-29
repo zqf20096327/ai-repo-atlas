@@ -45,13 +45,13 @@ Vesper 是运行在终端（附带 Electron 桌面应用）的 AI 编码代理�
 
 ```mermaid
 xychart-beta
-    title "Kernel-Hunter/vesper 星数(近 2 点)"
-    x-axis ["2026-12-10", "2026-12-28"]
+    title "Kernel-Hunter/vesper 星数(近 3 点)"
+    x-axis ["2026-12-10", "2026-12-28", "2026-12-29"]
     y-axis "stars" 5 --> 14
-    line [6, 13]
+    line [6, 13, 13]
 ```
 
-2026-12-10 6 → 2026-12-28 13（+7）
+2026-12-10 6 → 2026-12-29 13（+7）
 
 
 ---

@@ -44,13 +44,13 @@
 
 ```mermaid
 xychart-beta
-    title "erfnzdeh/MCI-LLM-Security-Hackathon 星数(近 4 点)"
-    x-axis ["2026-11-29", "2026-11-30", "2026-12-21", "2026-12-28"]
-    y-axis "stars" 98 --> 102
-    line [99, 100, 101, 101]
+    title "erfnzdeh/MCI-LLM-Security-Hackathon 星数(近 3 点)"
+    x-axis ["2026-11-30", "2026-12-21", "2026-12-29"]
+    y-axis "stars" 99 --> 102
+    line [100, 101, 101]
 ```
 
-2026-11-29 99 → 2026-12-28 101（+2）
+2026-11-30 100 → 2026-12-29 101（+1）
 
 
 ---

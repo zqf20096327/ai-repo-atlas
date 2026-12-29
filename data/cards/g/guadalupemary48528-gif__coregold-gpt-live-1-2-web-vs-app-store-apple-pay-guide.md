@@ -43,12 +43,12 @@
 ```mermaid
 xychart-beta
     title "guadalupemary48528-gif/coregold-gpt-live-1-2-web-vs-app-store-apple-pay-guide 星数(近 3 点)"
-    x-axis ["2026-12-24", "2026-12-27", "2026-12-28"]
+    x-axis ["2026-12-24", "2026-12-27", "2026-12-29"]
     y-axis "stars" 8 --> 13
     line [9, 12, 12]
 ```
 
-2026-12-24 9 → 2026-12-28 12（+3）
+2026-12-24 9 → 2026-12-29 12（+3）
 
 
 ---

@@ -2,15 +2,15 @@
 
 ⭐ 15 · TypeScript · AGPL-3.0 · 推送 2026-12-25 · [GitHub](https://github.com/mabdullahb/Locus) · [官网](https://cloudzcomputing.com/software-products) · 个人维护
 
-**自托管 Google Maps 商户线索抓取与 AI 邮件富集工具**
+**自托管 Google Maps 商户线索抓取与 AI 邮箱核实工具**
 
-基于 Next.js + Prisma + Postgres + BullMQ/Redis 的自托管流水线：按地点与类别抓取 Google Maps 商户列表，经 LLM 富集步骤从商户网站寻找并核验联系邮箱，再做 MX 查询与 SMTP 握手的真实邮箱验证；结果表支持筛选、排序、CSV/Excel/JSON 导出、webhook 与 HubSpot/Salesforce 连接器。要求自备搜索 API key（SerpApi/Serper.dev/Google Places）与 AI key（Gemini/OpenAI/Anthropic/OpenRouter），无托管版，完全自行部署。README 提示抓取 Google Maps 违反其服务条款，仅供研究教育用途。
+以流水线方式运行：按地点与类别搜索 Google Maps 商户列表，再对每条记录执行 AI 富化步骤，从其网站尝试查找并核实联系邮箱，最后经 MX 查询与 SMTP 握手做真实邮箱验证。结果表支持过滤、排序、CSV/Excel/JSON 导出、webhook 与 HubSpot/Salesforce CRM 连接器。基于 Next.js、Prisma/Postgres、NextAuth、BullMQ 与 Redis，采用自带密钥（BYOK）模式，无托管版本，README 注明抓取 Google Maps 数据违反其服务条款，仅供研究与教育用途。
 
 ## 筛选速览
 
 | 维度 | 判定 | 备注 |
 |---|---|---|
-| AI 角色 | `ai-enhanced` | 去掉 AI 部分产品仍成立 |
+| AI 角色 | `ai-native` | 本体是模型或模型工具 |
 | 许可风险 | `viral` | AGPL-3.0 |
 | 部署形态 | `self-host` | docker 或自建部署 |
 | 模型依赖 | — | README 未给出锁定关系 |
@@ -20,16 +20,16 @@
 
 ## 能力要点
 
-- 按地点/类别/半径抓取 Google Maps 商户并经 WebSocket 实时显示进度
-- LLM 邮箱富集 + MX/SMTP 真实验证，可选 Hunter.io 前置查询
-- CSV 批量任务（单次最多 50 组查询）与跨会话商户去重合并
-- Docker Compose 一键栈（app/worker/Postgres/Redis），历史会话快照与对比
+- LLM 富化步骤支持 Gemini、OpenAI、Anthropic、OpenRouter 四个提供商
+- SMTP 真实邮箱验证（MX 查询 + 握手，不发送邮件）
+- 跨会话商户匹配合并，避免重复线索
+- CSV 批量搜索一次排队最多 50 个查询
 
 ## 适用场景
 
-- 为销售团队按区域和行业批量收集商户线索
-- 抓取联系邮箱并验证后导入 HubSpot/Salesforce CRM
-- 自托管环境下的本地线索挖掘与多次搜索结果对比
+- 按地区和行业批量抓取商户线索用于销售开发
+- 核实潜在线索的真实联系邮箱再发邮件
+- 把验证后的线索导出或推送到 CRM
 
 ## 场景标签
 
@@ -45,14 +45,14 @@
 
 ```mermaid
 xychart-beta
-    title "mabdullahb/Locus 星数(近 5 点)"
-    x-axis ["2026-11-29", "2026-12-09", "2026-12-18", "2026-12-21", "2026-12-28"]
+    title "mabdullahb/Locus 星数(近 6 点)"
+    x-axis ["2026-11-30", "2026-12-09", "2026-12-18", "2026-12-21", "2026-12-28", "2026-12-29"]
     y-axis "stars" 10 --> 16
-    line [11, 12, 13, 14, 15]
+    line [11, 12, 13, 14, 15, 15]
 ```
 
-2026-11-29 11 → 2026-12-28 15（+4）
+2026-11-30 11 → 2026-12-29 15（+4）
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-11-18 · 置信度 high · 依据 README sha `968d75066b5d` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-29 · 置信度 high · 依据 README sha `0c2c2be6a99a` · [字段定义](../../DATASET.md)*

@@ -45,13 +45,13 @@
 
 ```mermaid
 xychart-beta
-    title "VaibhavGovindwar/ai_nutrition_analysis 星数(近 2 点)"
-    x-axis ["2026-11-29", "2026-12-28"]
+    title "VaibhavGovindwar/ai_nutrition_analysis 星数(近 3 点)"
+    x-axis ["2026-11-30", "2026-12-28", "2026-12-29"]
     y-axis "stars" 2 --> 5
-    line [3, 4]
+    line [3, 4, 4]
 ```
 
-2026-11-29 3 → 2026-12-28 4（+1）
+2026-11-30 3 → 2026-12-29 4（+1）
 
 
 ---

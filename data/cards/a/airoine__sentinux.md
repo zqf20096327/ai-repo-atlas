@@ -42,6 +42,18 @@
 > L61:  - Checks SSH configuration, real inbound host firewall filtering (including Docker-only chain detection and IPv4-v
 > L74: - **Pluggable Local or Cloud AI + Dynamic Model Discovery**:
 
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "airoine/sentinux 星数(近 2 点)"
+    x-axis ["2026-12-28", "2026-12-29"]
+    y-axis "stars" 3 --> 5
+    line [4, 4]
+```
+
+2026-12-28 4 → 2026-12-29 4（+0）
+
 
 ---
 *卡片 v1 · prompt 1.4 · 生成 2026-12-27 · 置信度 high · 依据 README sha `f9288f1a76a9` · [字段定义](../../DATASET.md)*

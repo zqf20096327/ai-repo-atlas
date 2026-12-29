@@ -41,6 +41,18 @@ Junyir 以 Claude Code 插件形式提供：裁剪新会话从不使用的工具
 > L5: Claude starts many subagents. For independent questions it can send a batch in one request, check each answer and re
 > L71: For independent questions, Junyir can send a batch in
 
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "nmayp/junyir 星数(近 2 点)"
+    x-axis ["2026-12-28", "2026-12-29"]
+    y-axis "stars" 7 --> 9
+    line [8, 8]
+```
+
+2026-12-28 8 → 2026-12-29 8（+0）
+
 
 ---
 *卡片 v1 · prompt 1.4 · 生成 2026-12-27 · 置信度 high · 依据 README sha `befb292c7b8d` · [字段定义](../../DATASET.md)*

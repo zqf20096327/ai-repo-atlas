@@ -4,7 +4,7 @@
 
 **6个月从零到 AI 工程师的学习路线图与项目仓库**
 
-按月组织的学习路线图仓库：覆盖数学与 Python 基础、经典机器学习、深度学习（PyTorch/CNN/RNN）、LLM 与生成式 AI（Transformer/RAG/向量数据库）、MLOps（Docker/FastAPI/K8s/CI/CD）到生产级 AI 工程实践。包含 6 个阶段的学习主题与资源链接（Andrew Ng、CS229 等课程）、目录化的笔记与代码实现，以及表格 ML 管线、RAG 问答机器人、生产级 AI 助手等 5 个毕业项目。面向想系统学习 AI 工程的学习者。
+面向自学者的 6 个月阶段性课程仓库，按月划分为基础（Python/数学）、机器学习、深度学习、LLM 与生成式 AI、MLOps、实战项目六个阶段，每个阶段对应一个目录，含笔记、代码实现与 capstone 项目（表格 ML 管线、PyTorch 模型、RAG 问答、容器化模型 API、AI Agent）。路线中引用公开课程与书籍资源，并提供环境搭建指南；仓库声明为个人学习用途，支持 fork 跟踪进度。
 
 ## 筛选速览
 
@@ -20,16 +20,16 @@
 
 ## 能力要点
 
-- 6 个月分阶段路线图：基础→ML→深度学习→LLM→MLOps→生产实践
-- 按月目录组织笔记、代码实现与学习资源链接
-- 5 个毕业项目（RAG 问答、容器化模型 API、生产级 Agent 等）
-- 引用 Andrew Ng、CS229/CS230 等公开课程资源
+- 6 个月分阶段路线：基础→ML→深度学习→LLM→MLOps→生产
+- 5 个 capstone 项目（含 RAG 问答与 AI Agent）
+- 按月组织的目录结构与进度追踪表
+- 配套公开课程/书籍资源与环境搭建指南
 
 ## 适用场景
 
-- 按路线图系统学习 AI 工程各阶段知识
-- fork 后跟踪自己的学习进度
-- 通过毕业项目积累作品集并准备面试
+- 按路线图系统自学 AI 工程师技能
+- fork 后跟踪个人学习进度
+- 完成 5 个阶段性实战项目构建作品集
 
 ## 场景标签
 
@@ -38,20 +38,20 @@
 ## 证据(README 行号)
 
 > L5: > A structured, hands-on 6-month curriculum and project repository covering the full spectrum of AI Engineering: fro
-> L9: |Phase|Focus Area|Key Topics & Resources|Status|
+> L45: Personal learning repository inspired by the **"Zero → AI Engineer in 6 Months"** roadmap. Feel free to fork and tr
 
 ## 星数曲线
 
 ```mermaid
 xychart-beta
-    title "JawherKl/ai-engineer-roadmap 星数(近 4 点)"
-    x-axis ["2026-12-17", "2026-12-18", "2026-12-21", "2026-12-28"]
+    title "JawherKl/ai-engineer-roadmap 星数(近 5 点)"
+    x-axis ["2026-12-17", "2026-12-18", "2026-12-21", "2026-12-28", "2026-12-29"]
     y-axis "stars" 7 --> 19
-    line [8, 12, 15, 18]
+    line [8, 12, 15, 18, 18]
 ```
 
-2026-12-17 8 → 2026-12-28 18（+10）
+2026-12-17 8 → 2026-12-29 18（+10）
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-16 · 置信度 high · 依据 README sha `49143a0d464a` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-29 · 置信度 high · 依据 README sha `b6933774c7b4` · [字段定义](../../DATASET.md)*

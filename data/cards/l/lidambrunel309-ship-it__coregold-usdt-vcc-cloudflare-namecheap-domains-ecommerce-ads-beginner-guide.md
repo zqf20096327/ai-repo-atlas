@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "lidambrunel309-ship-it/coregold-usdt-vcc-cloudflare-namecheap-domains-ecommerce-ads-beginner-guide 星数(近 6 点)"
-    x-axis ["2026-12-19", "2026-12-22", "2026-12-23", "2026-12-24", "2026-12-27", "2026-12-28"]
+    x-axis ["2026-12-19", "2026-12-22", "2026-12-23", "2026-12-24", "2026-12-27", "2026-12-29"]
     y-axis "stars" 2 --> 35
     line [4, 14, 20, 32, 33, 33]
 ```
 
-2026-12-19 4 → 2026-12-28 33（+29）
+2026-12-19 4 → 2026-12-29 33（+29）
 
 
 ---

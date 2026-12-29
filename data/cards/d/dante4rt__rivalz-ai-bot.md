@@ -44,13 +44,13 @@ Node.js 编写的命令行机器人，面向参与 Rivalz 测试网空投的用�
 
 ```mermaid
 xychart-beta
-    title "dante4rt/rivalz-ai-bot 星数(近 3 点)"
-    x-axis ["2026-11-29", "2026-11-30", "2026-12-28"]
-    y-axis "stars" 46 --> 49
-    line [47, 48, 48]
+    title "dante4rt/rivalz-ai-bot 星数(近 2 点)"
+    x-axis ["2026-11-30", "2026-12-29"]
+    y-axis "stars" 47 --> 49
+    line [48, 48]
 ```
 
-2026-11-29 47 → 2026-12-28 48（+1）
+2026-11-30 48 → 2026-12-29 48（+0）
 
 
 ---

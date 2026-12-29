@@ -46,12 +46,12 @@ CX Linux 提供 cx-terminal 智能终端与 CLI，让 Ubuntu/Debian 用户以自
 ```mermaid
 xychart-beta
     title "cxlinux-ai/cx-core 星数(近 3 点)"
-    x-axis ["2026-11-29", "2026-12-05", "2026-12-28"]
+    x-axis ["2026-11-30", "2026-12-05", "2026-12-29"]
     y-axis "stars" 84 --> 87
     line [85, 86, 86]
 ```
 
-2026-11-29 85 → 2026-12-28 86（+1）
+2026-11-30 85 → 2026-12-29 86（+1）
 
 
 ---

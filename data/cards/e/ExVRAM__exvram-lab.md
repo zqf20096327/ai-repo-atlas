@@ -45,13 +45,13 @@
 
 ```mermaid
 xychart-beta
-    title "ExVRAM/exvram-lab 星数(近 3 点)"
-    x-axis ["2026-11-29", "2026-11-30", "2026-12-28"]
-    y-axis "stars" 33 --> 36
-    line [34, 35, 35]
+    title "ExVRAM/exvram-lab 星数(近 2 点)"
+    x-axis ["2026-11-30", "2026-12-29"]
+    y-axis "stars" 34 --> 36
+    line [35, 35]
 ```
 
-2026-11-29 34 → 2026-12-28 35（+1）
+2026-11-30 35 → 2026-12-29 35（+0）
 
 
 ---

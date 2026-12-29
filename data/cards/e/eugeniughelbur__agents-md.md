@@ -2,9 +2,9 @@
 
 ⭐ 16 · JavaScript · MIT · 推送 2026-11-29 · [GitHub](https://github.com/eugeniughelbur/agents-md) · [官网](https://eugeniughelbur.github.io/agents-md/) · 个人维护
 
-**为仓库生成并安全维护跨工具 AGENTS.md 的 CLI 工具**
+**为仓库生成并安全维护 AI 编码代理读取的 AGENTS.md**
 
-面向开发者的命令行工具，扫描仓库（manifests、脚本、Makefile、git 历史、CI、.env.example）生成约 200 行的 AGENTS.md——供 Cursor、Copilot、Codex、Claude Code 等 AI 编码代理读取的跨工具标准文件，并将 CLAUDE.md 符号链接到同一文件。生成区块用 HTML 注释标记包裹，重跑只刷新自身区块；无法检测的内容留为待填 stub 而非编造。CLI 零依赖、无需 API key、不发网络请求；另有 LLM 驱动的 Claude Code skill 形式，可生成更深入内容。
+一个 CLI 与 Claude Code 技能：读取仓库中的 manifests、脚本、Makefile、git 历史、CI 与 .env.example 等事实来源，生成含命令、测试、代码风格、Git 工作流与三级 Boundaries 的 AGENTS.md，并可将 CLAUDE.md 符号链接到它。重运行只刷新 HTML 注释标记包裹且未被编辑的区块，无法探测到的事实留为存根而不编造。提供 --check/--scan/--fix-claude 检测并修复 Claude Code 跳过 AGENTS.md 的情况，可退出码 1 接入 CI。CLI 零依赖、无网络调用、无需 API key。
 
 ## 筛选速览
 
@@ -20,39 +20,39 @@
 
 ## 能力要点
 
-- 生成跨工具 AGENTS.md 并 symlink CLAUDE.md，多工具共用单文件
-- 标记契约实现非破坏性重跑，手写内容不被覆盖
-- 事实仅来自仓库读取，未检出内容留 stub 不编造
-- 三层边界区（✅/⚠️/🚫）+ CLI 零依赖无网络调用
+- 非破坏性重运行：仅刷新标记区块，手写内容永久保留
+- 从不编造：探测不到的事实留为清晰存根
+- symlink CLAUDE.md 到 AGENTS.md，一份文件被多工具读取
+- --check/--scan 检测 Claude Code 静默跳过并以退出码接入 CI
 
 ## 适用场景
 
-- 为使用多个 AI 编码代理的仓库维护单份指令文件
-- 初始化项目时快速生成含命令、结构与边界的 AGENTS.md
-- 在已有手写 AGENTS.md 上安全刷新生成部分
+- 给新仓库一键生成符合跨工具标准的代理指令文件
+- 排查 Claude Code 不读取 AGENTS.md 的原因并自动修复
+- 在 CI 中批量扫描多个仓库的 AGENTS.md 覆盖情况
 
 ## 场景标签
 
- · 领域:开发者工具/AI 代理配置
+`代码生成` · 领域:编码与开发
 
 ## 证据(README 行号)
 
-> L1: agents-md: generate and safely maintain an AGENTS.md, the cross-tool standard read by Cursor, GitHub Copilot, Codex,
-> L20: One `AGENTS.md` works across Codex, Cursor, GitHub Copilot, Gemini CLI, Aider, Windsurf, Zed, Devin, and more. `CLA
-> L61: **As a Claude Code skill (LLM-powered, richer):**
+> L5:  Generate and safely maintain an AGENTS.md for any repo. The cross-tool standard that AI coding agents read.
+> L20: One `AGENTS.md` works across Codex, Cursor, GitHub Copilot, Gemini CLI, Aider, Windsurf, Zed, Devin, and more. Clau
+> L51: **As a CLI (any repo, no API key, zero dependencies):**
 
 ## 星数曲线
 
 ```mermaid
 xychart-beta
     title "eugeniughelbur/agents-md 星数(近 5 点)"
-    x-axis ["2026-11-29", "2026-12-02", "2026-12-04", "2026-12-27", "2026-12-28"]
+    x-axis ["2026-11-30", "2026-12-02", "2026-12-04", "2026-12-27", "2026-12-29"]
     y-axis "stars" 12 --> 17
     line [13, 14, 15, 16, 16]
 ```
 
-2026-11-29 13 → 2026-12-28 16（+3）
+2026-11-30 13 → 2026-12-29 16（+3）
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-11-02 · 置信度 high · 依据 README sha `5ce7fcd13e20` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-29 · 置信度 high · 依据 README sha `89b7b509999d` · [字段定义](../../DATASET.md)*

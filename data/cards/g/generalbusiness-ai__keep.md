@@ -46,13 +46,13 @@ keep 是一个面向 AI agent 的记忆系统：将笔记、文件、URL、音�
 
 ```mermaid
 xychart-beta
-    title "generalbusiness-ai/keep 星数(近 3 点)"
-    x-axis ["2026-11-29", "2026-11-30", "2026-12-28"]
-    y-axis "stars" 39 --> 42
-    line [40, 41, 41]
+    title "generalbusiness-ai/keep 星数(近 2 点)"
+    x-axis ["2026-11-30", "2026-12-29"]
+    y-axis "stars" 40 --> 42
+    line [41, 41]
 ```
 
-2026-11-29 40 → 2026-12-28 41（+1）
+2026-11-30 41 → 2026-12-29 41（+0）
 
 
 ---

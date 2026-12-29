@@ -2,9 +2,9 @@
 
 ⭐ 16 · JavaScript · MIT · 推送 2026-12-27 · [GitHub](https://github.com/dhaupin/vant) · [官网](https://vant.creadev.org) · 个人维护
 
-**面向长期运行 agent 的记忆优先操作系统与运行时**
+**面向长期自主 agent 的记忆优先 OS：文件化记忆+MCP 接入**
 
-Vant 是一个用 Node.js 编写的 agent OS：将 agent 的身份、目标、经验与错误以纯 markdown 文件存放在用户自己的 git 仓库中，唤醒时读取、休眠时写回，git 历史即记忆谱系。围绕大脑提供键值记忆库（TTL、沙箱门控）、语义检索（可插拔嵌入提供方）、多脑/多 agent 分支工作流、世代继承、MCP/REST/Web 接口、写前日志崩溃安全、加密脑备份（嵌入图像）、Webhook 中继与 React 仪表盘。通过 git clone 安装，明确声明不在 npm 上。当前版本 v0.8.6。
+以 Markdown 文件为记忆载体的 agent 运行层：agent 唤醒时读取 models/ 下的身份、目标与教训，休眠时写回，git 历史即记忆谱系。提供键值记忆存储、带 rerank 的语义检索、git 背书的引用、写前日志与原子写入的崩溃安全、沙箱能力与 escrow 审批的安全链。通过 MCP 服务器（端口 3457）向任意 MCP 客户端暴露工具，支持多 brain、多 agent 与代际继承。npm 全局安装或 Docker 运行，附带 React 仪表盘。
 
 ## 筛选速览
 
@@ -12,7 +12,7 @@ Vant 是一个用 Node.js 编写的 agent OS：将 agent 的身份、目标、�
 |---|---|---|
 | AI 角色 | `ai-ecosystem` | LLM/agent 周边工具 |
 | 许可风险 | `permissive` | MIT |
-| 部署形态 | `None` |  |
+| 部署形态 | `self-host` | docker 或自建部署 |
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |
 | 安装摩擦 | `low` | 无编译、无系统依赖或容器化 |
@@ -20,40 +20,39 @@ Vant 是一个用 Node.js 编写的 agent OS：将 agent 的身份、目标、�
 
 ## 能力要点
 
-- markdown 大脑文件存于用户仓库，git 历史构成记忆谱系，可用 cat 直接读取
-- MCP 服务器（127.0.0.1:3457）自动将模块暴露为工具，任意 MCP 客户端可接入
-- 键值记忆库（TTL/沙箱门控）、语义检索与 rerank、git 背书的引用回执
-- 写前日志+原子写保证崩溃不产生撕裂记忆；Horcrux 将整个加密脑嵌入图像可随处恢复
+- 记忆为纯 Markdown 文件，git 历史构成记忆谱系，脱离后仍可用 cat 读取
+- MCP 服务器自动将模块面暴露为工具，任意 MCP 客户端可接入
+- 三套记忆系统：brain 文件、带 TTL 的键值存储、带 rerank 的语义检索
+- 写前日志+原子写入的崩溃安全与 fail-closed 安全链
 
 ## 适用场景
 
-- 让跨会话的长期自主 agent 保留身份、目标与经验记忆
-- 多 agent 团队按分支协作并受配额与治理约束
-- 通过 MCP 通道为任意栈上的 agent 提供记忆与工具接口
-- 在不同机器间经 GitHub API 同步与中继脑状态
+- 让长期运行的自主 agent 在会话间保留与继承记忆
+- 通过 MCP 给任意 agent 客户端接入记忆/存储/检索工具
+- 用 git 同步在多台机器间迁移 agent 记忆状态
 
 ## 场景标签
 
-`Agent 框架` `多智能体` `Agent 记忆` · 领域:Agent 开发
+`Agent 记忆` `多智能体` · 领域:Agent 开发
 
 ## 证据(README 行号)
 
 > L11: Vant is the memory-first agent OS. The soul is a brain: memory files the agent reads when it wakes and writes when 
-> L13: Think of it as: **your soul that reincarnates with full memories.** In practice: on wake, the agent loads identity,
-> L69: |**MCP Server**|Auto-wired JSON-RPC tools for any MCP client (optional)|
+> L61: The server listens on `127.0.0.1:3457` and auto-wires the module surface into tools: brain read and write, memory s
+> L78: |**MCP Server**|Auto-wired JSON-RPC tools for any MCP client (optional)|
 
 ## 星数曲线
 
 ```mermaid
 xychart-beta
     title "dhaupin/vant 星数(近 2 点)"
-    x-axis ["2026-11-29", "2026-12-28"]
+    x-axis ["2026-11-30", "2026-12-29"]
     y-axis "stars" 15 --> 17
     line [16, 16]
 ```
 
-2026-11-29 16 → 2026-12-28 16（+0）
+2026-11-30 16 → 2026-12-29 16（+0）
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-10-31 · 置信度 high · 依据 README sha `4f46cbc3975b` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-29 · 置信度 high · 依据 README sha `b9567db0d5a6` · [字段定义](../../DATASET.md)*

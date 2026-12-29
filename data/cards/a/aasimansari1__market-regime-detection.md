@@ -41,6 +41,18 @@
 > L59: and needs MSVC build tools. src/ghmm.py implements the Gaussian
 > L60: HMM (Baum-Welch, scaled forward–backward) in ~90 lines of numpy, with
 
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "aasimansari1/market-regime-detection 星数(近 2 点)"
+    x-axis ["2026-12-28", "2026-12-29"]
+    y-axis "stars" 71 --> 73
+    line [72, 72]
+```
+
+2026-12-28 72 → 2026-12-29 72（+0）
+
 
 ---
 *卡片 v1 · prompt 1.4 · 生成 2026-12-27 · 置信度 high · 依据 README sha `ba9aca732a0e` · [字段定义](../../DATASET.md)*

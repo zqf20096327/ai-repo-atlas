@@ -41,6 +41,18 @@
 > L121: You can point other apps at the model you've loaded. Turn on **Inspector → Local API
 > L122: server → Serve OpenAI & Anthropic API**. It only listens on your Mac, and it doesn't
 
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "blaneart/chatporteur 星数(近 2 点)"
+    x-axis ["2026-12-28", "2026-12-29"]
+    y-axis "stars" 2 --> 4
+    line [3, 3]
+```
+
+2026-12-28 3 → 2026-12-29 3（+0）
+
 
 ---
 *卡片 v1 · prompt 1.4 · 生成 2026-12-27 · 置信度 high · 依据 README sha `3e1f22491bac` · [字段定义](../../DATASET.md)*

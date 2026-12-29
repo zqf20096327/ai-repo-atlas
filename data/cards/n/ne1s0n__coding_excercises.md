@@ -45,12 +45,12 @@ Physalia 课程《Introduction to deep learning for biologists》的公开配套
 ```mermaid
 xychart-beta
     title "ne1s0n/coding_excercises 星数(近 3 点)"
-    x-axis ["2026-11-29", "2026-12-23", "2026-12-28"]
+    x-axis ["2026-11-30", "2026-12-23", "2026-12-29"]
     y-axis "stars" 26 --> 29
     line [27, 28, 28]
 ```
 
-2026-11-29 27 → 2026-12-28 28（+1）
+2026-11-30 27 → 2026-12-29 28（+1）
 
 
 ---

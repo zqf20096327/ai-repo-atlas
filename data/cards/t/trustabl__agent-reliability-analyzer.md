@@ -46,12 +46,12 @@ Trustabl 开源的命令行扫描器，用确定性静态分析（不联网、�
 ```mermaid
 xychart-beta
     title "trustabl/agent-reliability-analyzer 星数(近 2 点)"
-    x-axis ["2026-11-29", "2026-12-28"]
+    x-axis ["2026-11-30", "2026-12-29"]
     y-axis "stars" 93 --> 95
     line [94, 94]
 ```
 
-2026-11-29 94 → 2026-12-28 94（+0）
+2026-11-30 94 → 2026-12-29 94（+0）
 
 
 ---

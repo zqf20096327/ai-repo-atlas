@@ -2,9 +2,9 @@
 
 ⭐ 18 · JavaScript · MIT · 推送 2026-12-27 · [GitHub](https://github.com/LeonTing1010/tap) · [官网](https://taprun.dev/) · 个人维护 · 中文 README
 
-**浏览器自动化 MCP：AI 编译一次任务，之后零 token 确定性重放**
+**面向 MCP agent 的本地浏览器自动化：一次 AI 捕获，零 token 确定性重放**
 
-面向 Claude Code、Cursor 等 MCP 宿主的本地优先浏览器自动化工具：AI 检查页面一次，将 URL×自然语言意图编译为 .flow.json 确定性程序（18 操作封闭词表），此后每次执行为纯数据分发、零 LLM token。在用户已登录的真实 Chrome（扩展桥接）或 Playwright 上运行，凭据留在本机。支持 tap verify 快照等价性校验检测页面漂移，提供 Playwright/Puppeteer/Stagehand 适配器转换既有脚本，forge 阶段可 BYOK Claude/OpenAI/DeepSeek 或本地 Ollama。注意引擎为闭源专有，仅 spec 与适配器包开源。
+以 MCP 服务器与 CLI 形式提供的浏览器自动化工具：AI 仅在首次捕获时检查页面并编译出确定性的 .flow.json 程序（18 个封闭操作），此后重放为纯数据分发，不再消耗 LLM token。运行于用户真实登录的 Chrome（凭据不离开本机），或以 Playwright 无头模式运行；提供 tap verify 检测页面漂移与失效诊断。通过插件或 npx 接入 Claude Code、Cursor 等 MCP host，另提供 Playwright/Puppeteer/Stagehand 脚本转换适配器。引擎非开源，协议 spec 包公开。
 
 ## 筛选速览
 
@@ -13,23 +13,24 @@
 | AI 角色 | `ai-ecosystem` | LLM/agent 周边工具 |
 | 许可风险 | `permissive` | MIT |
 | 部署形态 | `desktop` | 安装包/桌面程序 |
-| 模型依赖 | local-ok | 支持本地模型 |
+| 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |
 | 安装摩擦 | `low` | 无编译、无系统依赖或容器化 |
 | 成熟度 | — | 结构信号不足 |
 
 ## 能力要点
 
-- 一次 AI 编译为 .flow.json，后续重放零 token 且结果确定
-- 复用本机已登录 Chrome 会话，凭据不出本机
-- tap verify 快照等价谓词 + 多臂判定检测页面漂移
-- Playwright/Puppeteer/Stagehand 脚本转换适配器
+- 一次捕获编译 .flow.json，重放零 LLM token 且结果确定
+- 复用真实 Chrome 登录态，凭据留在本机
+- tap verify 检测读步骤漂移并给出变更 diff
+- 提供 Playwright/Puppeteer/Stagehand 脚本转 .flow.json 的适配器
 
 ## 适用场景
 
-- 让编码 agent 抓取登录墙后的网站数据而不反复烧 token
-- 把一次性编写的浏览器操作转为可 cron 调度的确定性任务
-- 监控网页变更并在漂移时获得精确 diff 报告
+- 让 agent 操作需登录的站点（银行/内部后台/小红书/知乎）
+- 定时抓取网站数据而不重复消耗 LLM token
+- 将已有 Playwright/Puppeteer 脚本转为可验证的确定性计划
+- CI/CD 中以无头浏览器执行数据提取任务
 
 ## 场景标签
 
@@ -37,22 +38,22 @@
 
 ## 证据(README 行号)
 
-> L27: Works with Claude Code, CodeBuddy, Cursor, Cline, Windsurf, and any MCP host — install straight from the chat windo
-> L25: Every other browser agent re-runs a live LLM — and re-burns tokens — on every execution. Taprun's AI agent inspects
-> L214:                         ┌─ Chrome extension  (your real browser sessions)
+> L21: **Your agent's closed-loop action layer for the browser — the login-gated, exception-heavy, compliance-critical las
+> L27: Works with Codex, Claude Code, CodeBuddy, Cursor, Cline, Windsurf and other MCP hosts. Inspect a URL, review the re
+> L81: > **Using a coding agent that isn't in that list?** `tap embed` targets are *data, not code*: drop a row into `~/.t
 
 ## 星数曲线
 
 ```mermaid
 xychart-beta
     title "LeonTing1010/tap 星数(近 4 点)"
-    x-axis ["2026-11-29", "2026-12-09", "2026-12-24", "2026-12-28"]
+    x-axis ["2026-11-30", "2026-12-09", "2026-12-24", "2026-12-29"]
     y-axis "stars" 17 --> 20
     line [18, 19, 18, 18]
 ```
 
-2026-11-29 18 → 2026-12-28 18（+0）
+2026-11-30 18 → 2026-12-29 18（+0）
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-10-29 · 置信度 high · 依据 README sha `4f16a6b449c6` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-29 · 置信度 high · 依据 README sha `187720b35840` · [字段定义](../../DATASET.md)*

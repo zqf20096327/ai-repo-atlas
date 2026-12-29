@@ -44,12 +44,12 @@ Log-linear Sparse Attention 的官方 PyTorch 实现，提供 Triton/torch 算�
 ```mermaid
 xychart-beta
     title "SingleZombie/LLSA 星数(近 4 点)"
-    x-axis ["2026-11-29", "2026-12-02", "2026-12-04", "2026-12-28"]
+    x-axis ["2026-11-30", "2026-12-02", "2026-12-04", "2026-12-29"]
     y-axis "stars" 92 --> 96
     line [95, 94, 93, 93]
 ```
 
-2026-11-29 95 → 2026-12-28 93（-2）
+2026-11-30 95 → 2026-12-29 93（-2）
 
 
 ---

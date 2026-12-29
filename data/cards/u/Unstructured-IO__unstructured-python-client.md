@@ -45,12 +45,12 @@ Unstructured Platform API 的 HTTP 客户端 SDK，以 Python 库形式提供，
 ```mermaid
 xychart-beta
     title "Unstructured-IO/unstructured-python-client 星数(近 2 点)"
-    x-axis ["2026-11-29", "2026-12-28"]
+    x-axis ["2026-11-30", "2026-12-29"]
     y-axis "stars" 120 --> 122
     line [121, 121]
 ```
 
-2026-11-29 121 → 2026-12-28 121（+0）
+2026-11-30 121 → 2026-12-29 121（+0）
 
 
 ---

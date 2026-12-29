@@ -2,9 +2,9 @@
 
 ⭐ 15 · TypeScript · Apache-2.0 · 推送 2026-12-27 · [GitHub](https://github.com/mshobeyri/multimeter) · [官网](https://mmt.dev) · 个人维护
 
-**给 API 开发者：VS Code 内 Git 原生的 REST 客户端与 API 测试工具**
+**Git 原生的 VS Code API 测试工具，AI 可生成并运行测试**
 
-以 YAML .mmt 文件为中心的 API 测试工具：请求、测试套件、Mock 服务器、文档、报告均以文件形式存于 Git 仓库，本地与 CI 使用同一套文件。支持 HTTP、WebSocket、GraphQL、gRPC，通过 testlight CLI 与 GitHub Action 运行 CI。AI 部分：经 MCP（mmt-mcp）让 Cursor、Copilot、Claude 生成并运行 .mmt 测试文件，AI Judge 用语义相似度或开放式判据评估 API 回复，可接入自带模型（Ollama 或云端）。以 VS Code 扩展形式安装，CLI 经 npm 分发。
+Multimeter 是面向 VS Code 与 CI 的 REST 客户端和 API 测试工具：API 测试以 YAML .mmt 文件形式存于 Git 仓库，可在 VS Code 扩展中编写、运行并查看结果，也支持多步测试、套件、Mock 服务器、文档生成与报告。协议覆盖 HTTP、WebSocket、GraphQL 与 gRPC。AI 相关机制包括：通过 MCP（mmt-mcp）向 AI 提供 scaffold_test/validate/format/run 工具；测试中的 Judge 步骤用模型对 API 回答做语义相似度或开放式评判，可接入 Ollama 或云端模型；另提供 testlight CLI 与 GitHub Action 用于流水线。声明无需账号、无云锁定，采用 Apache 2.0 许可。
 
 ## 筛选速览
 
@@ -20,16 +20,17 @@
 
 ## 能力要点
 
-- 请求/测试/Mock/文档/报告统一为 Git 中的 YAML .mmt 文件
-- 支持 HTTP、WebSocket、GraphQL、gRPC 与多步骤测试流程
-- MCP 提供 scaffold_test、validate、format、run 工具供 AI 编辑器生成测试
-- AI Judge 评估 API 回复，支持自带模型（Ollama 或云端）
+- API 测试以 YAML .mmt 文件存于 Git，支持 PR 审查与版本管理
+- MCP 工具（scaffold_test/validate/format/run）供 AI 生成并运行测试
+- Judge 步骤用模型评判 API 回答，支持 Ollama 或云端模型
+- 支持 HTTP、WebSocket、GraphQL、gRPC 协议
 
 ## 适用场景
 
-- 在 VS Code 里以文件形式编写和运行 API 请求与测试
-- 用 AI 编辑器从 API 或描述生成测试并纳入版本控制
-- 在 CI 中用 testlight 或 GitHub Action 运行同一套 .mmt 文件
+- 把 API 测试放进仓库随代码一起做 PR 审查
+- 让 AI 助手根据 API 描述自动生成测试文件
+- 在 GitHub Actions 流水线跑 API 测试并产出 JUnit 报告
+- 用本地 Ollama 模型评判 API 回答质量
 
 ## 场景标签
 
@@ -37,22 +38,22 @@
 
 ## 证据(README 行号)
 
-> L39: **Multimeter** is Git-native API testing in VS Code. Requests, tests, mocks, and docs are YAML `.mmt` files in your
-> L67: - ✅ Generate tests from an API or a description (Cursor, Copilot, Claude via MCP)
-> L133: **Judge** an API answer in the same test. Compare semantic similarity to an expected reply, or check something ope
+> L44: **Multimeter** brings your API tests into the repo as a set of YAML `.mmt` files. That can be as simple as one HTTP
+> L110: Cursor, Copilot, and Claude write and run the same `.mmt` files you edit in VS Code. MCP (`mmt-mcp`) gives them `s
+> L112: **Judge** an API answer in the same test. Compare semantic similarity to an expected reply, or check something ope
 
 ## 星数曲线
 
 ```mermaid
 xychart-beta
     title "mshobeyri/multimeter 星数(近 3 点)"
-    x-axis ["2026-11-29", "2026-12-12", "2026-12-28"]
+    x-axis ["2026-11-30", "2026-12-12", "2026-12-29"]
     y-axis "stars" 13 --> 16
     line [14, 15, 15]
 ```
 
-2026-11-29 14 → 2026-12-28 15（+1）
+2026-11-30 14 → 2026-12-29 15（+1）
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-11-01 · 置信度 high · 依据 README sha `e481ee6f167f` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-29 · 置信度 high · 依据 README sha `b062170f305a` · [字段定义](../../DATASET.md)*

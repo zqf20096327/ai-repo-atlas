@@ -45,12 +45,12 @@ SafeVerify 的 Mistral AI（Leanstral）分支，用于代码 agent 训练与评
 ```mermaid
 xychart-beta
     title "mistralai/LeanstralSafeVerify 星数(近 2 点)"
-    x-axis ["2026-11-29", "2026-12-28"]
+    x-axis ["2026-11-30", "2026-12-29"]
     y-axis "stars" 40 --> 42
     line [41, 41]
 ```
 
-2026-11-29 41 → 2026-12-28 41（+0）
+2026-11-30 41 → 2026-12-29 41（+0）
 
 
 ---

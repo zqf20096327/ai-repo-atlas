@@ -46,13 +46,13 @@ ATRI 首先提供可本地运行的多 Provider Agent Runtime：OpenAI 兼容 / 
 
 ```mermaid
 xychart-beta
-    title "Tz-WIND/ATRI_AGENT 星数(近 3 点)"
-    x-axis ["2026-11-29", "2026-11-30", "2026-12-28"]
-    y-axis "stars" 33 --> 36
-    line [34, 35, 35]
+    title "Tz-WIND/ATRI_AGENT 星数(近 2 点)"
+    x-axis ["2026-11-30", "2026-12-29"]
+    y-axis "stars" 34 --> 36
+    line [35, 35]
 ```
 
-2026-11-29 34 → 2026-12-28 35（+1）
+2026-11-30 35 → 2026-12-29 35（+0）
 
 
 ---

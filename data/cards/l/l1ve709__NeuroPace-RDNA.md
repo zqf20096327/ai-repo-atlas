@@ -2,9 +2,9 @@
 
 ⭐ 15 · Python · MIT · 推送 2026-12-25 · [GitHub](https://github.com/l1ve709/NeuroPace-RDNA) · 个人维护
 
-**面向 AMD RDNA 显卡的预测性延迟管理工具，缓解游戏卡顿**
+**AMD RDNA 显卡的 DPC 延迟采集与进程调度调整工具**
 
-运行于 Windows 用户态（Ring-3）的系统优化软件，面向 AMD RDNA 架构显卡玩家：以 100Hz 采集 ETW 内核事件与 ADLX 硬件遥测（28 维特征、ONNX 推理）预测下一帧卡顿风险，通过线程迁移、GPU 调度优先级、中断队列重排与功耗/热限制调整进行预先缓解，并提供实时 Web 仪表盘。不读写游戏内存、不装内核驱动，声称兼容主流反作弊平台。支持 RDNA 1-3（ADLX SDK 兼容）显卡，Windows 64 位发布包可直接运行，需 Admin 权限以访问 ETW。
+面向 AMD Radeon Windows 系统的遥测与调度工具集：C++ 采集器读取 ETW DPC/ISR 时长与 ADLX 指标，Python 端运行 28 特征 ONNX 分类器并通过命名管道输出，附带本地 Node/Vue 仪表盘展示遥测、日志与模块控制；实验性的进程亲和性与线程优先级调整带定时回滚。模型用合成数据训练，官方声明预测准确性与游戏性能改进未经可复现录像验证；GPU 功耗控制功能已禁用。
 
 ## 筛选速览
 
@@ -15,42 +15,44 @@
 | 部署形态 | `desktop` | 安装包/桌面程序 |
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |
-| 安装摩擦 | `low` | 无编译、无系统依赖或容器化 |
-| 成熟度 | — | 结构信号不足 |
+| 安装摩擦 | `medium` | 含编译或系统依赖之一 |
+| 成熟度 | `idea` | |
 
 ## 能力要点
 
-- ETW + ADLX 遥测融合，28 维特征 ONNX 推理预测卡顿风险
-- 预emptive 缓解措施：线程迁移、GPU 优先级、中断重排、帧节奏平滑
-- 纯用户态运行，零游戏内存访问、零内核驱动，决策留有审计日志
-- 提供实时 Web 仪表盘与发布包 SHA-256 校验
+- ETW DPC/ISR 时长与 AMD ADLX 指标采集（ADLX 可选）
+- 28 特征 ONNX 分类器推理，命名管道输出
+- 进程亲和性与线程优先级调整（实验性，带定时回滚）
+- 本地 Node/Vue 仪表盘与 frametime CSV 离线分析
 
 ## 适用场景
 
-- 高帧率电竞游戏中消除周期性微卡顿
-- 降低 AMD 显卡的温控降频与时钟波动
-- 在兼容反作弊的前提下优化输入延迟与帧生成稳定性
+- 排查 AMD 显卡系统上的 DPC 延迟尖峰
+- 本地仪表盘查看 GPU 遥测与模块运行状态
+- 对实测 frametime CSV 做离线卡顿分析
 
 ## 场景标签
 
- · 领域:游戏/系统优化
+ · 领域:系统工具/性能监控
 
 ## 证据(README 行号)
 
-> L142: |**Prediction Engine**|Python/ONNX|28-feature inference, sub-ms latency, rolling window analysis|
+> L5: NeuroPace collects ETW DPC/ISR durations and AMD ADLX metrics, runs a 28-feature ONNX classifier, and exposes a loca
+> L11: - Experimental process affinity and thread priority adjustments with timed rollback.
+> L15: GPU power control is currently unavailable. The former implementation passed watts to an ADLX API that expects perc
 
 ## 星数曲线
 
 ```mermaid
 xychart-beta
     title "l1ve709/NeuroPace-RDNA 星数(近 2 点)"
-    x-axis ["2026-11-29", "2026-12-28"]
+    x-axis ["2026-11-30", "2026-12-29"]
     y-axis "stars" 14 --> 16
     line [15, 15]
 ```
 
-2026-11-29 15 → 2026-12-28 15（+0）
+2026-11-30 15 → 2026-12-29 15（+0）
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-10-30 · 置信度 high · 依据 README sha `c7bee2026a36` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-29 · 置信度 high · 依据 README sha `36b234ba3bea` · [字段定义](../../DATASET.md)*

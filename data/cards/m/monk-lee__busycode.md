@@ -2,9 +2,9 @@
 
 ⭐ 16 · TypeScript · MIT · 推送 2026-12-27 · [GitHub](https://github.com/monk-lee/busycode) · [官网](https://busycode.monklabs.dev/) · 个人维护
 
-**让屏幕看起来像 AI 编码代理在工作的终端模拟器**
+**在浏览器中模拟编程 agent CLI 画面的演示工具**
 
-BusyCode 是一个模拟 AI agent CLI 的网页应用：在终端界面中重现探索、思考、编辑、验证代码库的操作画面，实际不执行任何编码任务。以 Vite + React 静态站点形式构建，部署为 Cloudflare Workers Static Assets，从 dist/ 目录提供静态资源、无需应用服务器。提供在线演示站点；README 声明不收集用户数据、不从浏览器调用外部 provider，且不发布 npm 包或签名发布产物。
+BusyCode 是一个在浏览器中模拟 Claude Code、Codex、Gemini CLI、OpenCode 四种编程 agent 界面的工具：用户输入任务后播放预设的提示、diff、命令与 token 计数画面，模拟器不执行所显示的命令，全部内容保持在本地。提供键盘快捷操作（选择会话、暂停/恢复、回到启动器）、80 条滚动历史与示例切换，支持通过 pnpm 本地开发，并可部署为 Cloudflare Workers 静态资源。
 
 ## 筛选速览
 
@@ -20,37 +20,38 @@ BusyCode 是一个模拟 AI agent CLI 的网页应用：在终端界面中重现
 
 ## 能力要点
 
-- 模拟终端 agent 的探索/思考/编辑/验证操作画面
-- 以 Cloudflare Workers Static Assets 部署静态资源，无需应用服务器
-- 不收集用户数据、不从浏览器调用外部 provider
-- 提供在线演示站点
+- 模拟 4 种编程 agent CLI 界面，不执行所显示的命令
+- 所有提示、diff、命令与 token 计数保存在本地，不从浏览器调用外部服务
+- 支持键盘快捷键控制会话与启动器，保留最近 80 条输出
+- 部署为 Cloudflare Workers Static Assets，无需应用服务器
 
 ## 适用场景
 
-- 演示或录制时让终端呈现 agent 工作画面
-- 娱乐/展示用途的终端动效
+- 录屏或演示时展示编程 agent 的工作画面
+- 在浏览器中浏览模拟的 agent 输出与 diff 内容
+- 本地开发自定义模拟场景（添加标题、编辑、检查与结尾）
 
 ## 场景标签
 
- · 领域:演示/娱乐工具
+ · 领域:开发工具/界面模拟
 
 ## 证据(README 行号)
 
-> L3: BusyCode is a fake AI agent CLI simulator. It recreates the feel of familiar terminal agents and immediately looks l
-> L26: BusyCode is deployed as Cloudflare Workers Static Assets. Static assets are served from `dist/` without an applicat
+> L3: BusyCode simulates Claude Code, Codex, Gemini CLI, and OpenCode in the browser. All prompts, diffs, commands, and to
+> L13: - Press ? with an empty prompt or open **•••** for shortcuts. Modes and usage indicators are decorative.
 
 ## 星数曲线
 
 ```mermaid
 xychart-beta
     title "monk-lee/busycode 星数(近 2 点)"
-    x-axis ["2026-11-29", "2026-12-28"]
+    x-axis ["2026-11-30", "2026-12-29"]
     y-axis "stars" 15 --> 17
     line [16, 16]
 ```
 
-2026-11-29 16 → 2026-12-28 16（+0）
+2026-11-30 16 → 2026-12-29 16（+0）
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-10-30 · 置信度 low · 依据 README sha `c1a5723047ea` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-29 · 置信度 low · 依据 README sha `0fd21af6bf4c` · [字段定义](../../DATASET.md)*

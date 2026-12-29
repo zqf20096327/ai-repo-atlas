@@ -45,12 +45,12 @@ SimpleAudit 是由 Simula/SimulaMet 与挪威卫生局合作开发的轻量级 A
 ```mermaid
 xychart-beta
     title "SimulaMet/SimpleAudit 星数(近 3 点)"
-    x-axis ["2026-11-29", "2026-12-03", "2026-12-28"]
+    x-axis ["2026-11-30", "2026-12-03", "2026-12-29"]
     y-axis "stars" 33 --> 36
     line [34, 35, 35]
 ```
 
-2026-11-29 34 → 2026-12-28 35（+1）
+2026-11-30 34 → 2026-12-29 35（+1）
 
 
 ---

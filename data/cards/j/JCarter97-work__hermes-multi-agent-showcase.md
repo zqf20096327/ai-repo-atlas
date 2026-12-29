@@ -41,6 +41,18 @@
 > L64: Each bot still has a chain: Gemini (spread ids) → Grok via xAI OAuth → local Qwen. Retries stay at 1 so a 429 **swi
 > L176: - Hermes Agent
 
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "JCarter97-work/hermes-multi-agent-showcase 星数(近 2 点)"
+    x-axis ["2026-12-28", "2026-12-29"]
+    y-axis "stars" 2 --> 4
+    line [3, 3]
+```
+
+2026-12-28 3 → 2026-12-29 3（+0）
+
 
 ---
 *卡片 v1 · prompt 1.4 · 生成 2026-12-27 · 置信度 high · 依据 README sha `f8cbecf4081e` · [字段定义](../../DATASET.md)*

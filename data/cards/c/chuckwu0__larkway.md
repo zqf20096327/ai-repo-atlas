@@ -2,9 +2,9 @@
 
 ⭐ 18 · TypeScript · MIT · 推送 2026-12-27 · [GitHub](https://github.com/chuckwu0/larkway) · [官网](https://larkway.dev) · 个人维护 · 中文 README
 
-**把本地 Claude Code/Codex 订阅接入飞书，供团队 @ 提问**
+**把本地 Claude Code/Codex 订阅接入飞书的团队 @ 机器人**
 
-Larkway 是连接飞书消息与本地编码 agent 运行时的桥接器：团队成员在飞书线程中 @ 机器人，程序在本机以子进程方式运行 Claude Code、Codex、pi 或 Antigravity CLI，读取真实代码库、执行命令并将流式输出以卡片形式回帖。支持 thread→session 映射续接上下文、空闲会话回收、多机器人共存、Web UI 管理面板，并可通过 launchd/systemd 注册为常驻服务。README 明确其边界：不做 Git API 调用、不创建 worktree、不做编排逻辑，这些由 agent 自行决定。
+在飞书群线程与本机编码 agent 运行时之间架设桥接：用户在飞书 @ 机器人，Larkway 以子进程方式在本机启动已登录的 Claude Code、Codex、pi 或 Antigravity CLI，让其读取真实代码库、执行命令、提交 MR，并以飞书卡片流式回传结果。核心机制包括飞书长连接事件订阅、thread→session 上下文续接、空闲会话回收、launchd/systemd 守护进程，以及 Web UI 管理台。README 用大篇幅声明其安全边界：agent 子进程不被沙箱隔离，默认 bypassPermissions 下以宿主用户权限全权执行，且存在提示注入风险。
 
 ## 筛选速览
 
@@ -20,16 +20,16 @@ Larkway 是连接飞书消息与本地编码 agent 运行时的桥接器：团�
 
 ## 能力要点
 
-- 将 Claude Code/Codex/pi/Antigravity 四种后端 CLI 以子进程方式桥接到飞书
-- thread_id→session_id 映射实现会话连续性，跟进消息恢复上下文
-- larkway doctor 环境自检与 --fix 自动安装缺失依赖
-- launchd/systemd 服务化守护与本地 Web UI 管理面板
+- 支持 Claude Code/Codex/pi/Antigravity 四种后端，复用既有订阅登录与凭据
+- 飞书线程映射持久 session_id，跟进消息续接上下文
+- larkway start 注册为系统服务（launchd/systemd），Web UI 本地管理
+- 群 ID 白名单 chats: 控制触发范围，文档声明无沙箱与提示注入风险
 
 ## 适用场景
 
-- 团队成员在飞书群里 @ 机器人询问代码库实现细节
-- 数据分析师/PM/QA 自助查询指标口径、API 端点与 bug 复现
-- 将飞书话题转为任务，由机器人认领并同步生命周期
+- 团队成员在飞书群里 @ 机器人查询代码库实现细节
+- 让 coding agent 读取真实仓库并代为开 MR、复现 bug
+- 数据分析师/PM 无需找工程师即可自助提问 API 与指标口径
 
 ## 场景标签
 
@@ -37,22 +37,21 @@ Larkway 是连接飞书消息与本地编码 agent 运行时的桥接器：团�
 
 ## 证据(README 行号)
 
-> L7: You @ the bot in a Feishu thread. It runs on your machine — reading your real codebase, executing commands, opening 
 > L36: - Feishu long-connection subscriber (inbound events)
-> L42: **What Larkway does NOT do** — the agent decides everything else:
+> L70: |**Claude Code**|`claude`|Local subscription login (`~/.claude/.credentials.json`)|Your existing Claude subscriptio
 
 ## 星数曲线
 
 ```mermaid
 xychart-beta
     title "chuckwu0/larkway 星数(近 3 点)"
-    x-axis ["2026-11-29", "2026-12-12", "2026-12-28"]
+    x-axis ["2026-11-30", "2026-12-12", "2026-12-29"]
     y-axis "stars" 16 --> 19
     line [17, 18, 18]
 ```
 
-2026-11-29 17 → 2026-12-28 18（+1）
+2026-11-30 17 → 2026-12-29 18（+1）
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-27 · 置信度 high · 依据 README sha `4a38a3b89dbb` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-29 · 置信度 high · 依据 README sha `91000b2c50f6` · [字段定义](../../DATASET.md)*

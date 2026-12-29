@@ -41,6 +41,18 @@
 > L91: 🤖 AI 加载后能用陈汉升的语气和你对话，不是分析报告，是角色附体
 > L299: 本仓库为 **6 种主流 AI 智能体**提供了开箱即用的配置，每个工具的配置文件都放在 `configs/` 目录下：
 
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "yan-stone-computer/awesome-chenhansheng-skill 星数(近 2 点)"
+    x-axis ["2026-12-28", "2026-12-29"]
+    y-axis "stars" 23 --> 25
+    line [24, 24]
+```
+
+2026-12-28 24 → 2026-12-29 24（+0）
+
 
 ---
 *卡片 v1 · prompt 1.4 · 生成 2026-12-27 · 置信度 high · 依据 README sha `e1a8691ac130` · [字段定义](../../DATASET.md)*

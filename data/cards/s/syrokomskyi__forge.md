@@ -2,9 +2,9 @@
 
 ⭐ 15 · TypeScript · Apache-2.0 · 推送 2026-12-27 · [GitHub](https://github.com/syrokomskyi/forge) · [官网](https://warpgogol.com) · 个人维护
 
-**为 AI 辅助开发提供仓库内治理机制与 CLI 的平台**
+**面向 AI 辅助开发项目的可移植治理层：规则随仓库走**
 
-Forge 是面向 AI 辅助软件开发的治理平台，以 monorepo 形式组织：核心包提供运行时、CLI 与插件 SDK，另有 TypeScript 栈、Astro 栈、独立仓库提取和多产品协调等插件。机制包括项目契约、RFC/ADR 流程、agent skills、命名规范与 spec vendoring，合并到 main 的变更通过确定性验证门而非仅凭 agent 自述完成确认。包经 npm trusted publishing（OIDC）独立发版，仓库自托管，要求 Node.js 24+，v10 与 v9 不向后兼容。
+以仓库内文件（forge.yaml、AGENTS.md、RFC、ADR、skills）承载工程规则的控制层，与执行工作的 agent、模型、IDE 解耦。提供 RFC/ADR 工作流、命名校验、spec vendoring、43 个技能、会话审计与确定性验证门，可通过 CI 强制执行；兼容 Devin、Windsurf、Cursor、Claude Code、Codex CLI 等 agent 读取同一套项目契约。以 npm 包形式发布，含 CLI；运行环境要求 Node.js 24.x 与 pnpm，agent 需具备文件系统与命令执行权限。
 
 ## 筛选速览
 
@@ -12,7 +12,7 @@ Forge 是面向 AI 辅助软件开发的治理平台，以 monorepo 形式组织
 |---|---|---|
 | AI 角色 | `ai-ecosystem` | LLM/agent 周边工具 |
 | 许可风险 | `permissive` | Apache-2.0 |
-| 部署形态 | `library` | 以包/库形式分发 |
+| 部署形态 | `None` |  |
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |
 | 安装摩擦 | `low` | 无编译、无系统依赖或容器化 |
@@ -20,38 +20,39 @@ Forge 是面向 AI 辅助软件开发的治理平台，以 monorepo 形式组织
 
 ## 能力要点
 
-- 提供 RFC/ADR 工作流、项目契约与命名规范等治理机制
-- 核心包含运行时、CLI 与插件 SDK，另有 4 个栈/协调插件
-- 合并前经确定性验证门校验变更
-- 通过 npm trusted publishing（OIDC）独立版本发布
+- 规则存于仓库文件，与 agent/模型/IDE 解耦，无按厂商的插件
+- RFC/ADR 工作流与确定性验证门（Doctor、validators、gate probes）
+- 会话审计检测绕过、阻塞欺骗与虚假完成声明
+- 策略面的 SHA-256 digest 证明与 CI 外部强制执行
 
 ## 适用场景
 
-- 为 AI agent 参与的仓库建立合并验证门
-- 用 RFC/ADR 流程管理 AI 辅助开发的技术决策
-- 多产品仓库间的协调治理
+- 用多个 AI agent 开发同一项目时保持规则与决策不丢失
+- 在 CI 中对 agent 产出的变更做确定性验证门
+- 为 agent 辅助的新项目按技术栈 profile 脚手架起步
 
 ## 场景标签
 
- · 领域:软件开发工具/工程方法
+ · 领域:开发者工具/项目管理
 
 ## 证据(README 行号)
 
-> L3: **Repository-native governance for AI-assisted software development** — project contracts, RFCs, ADRs, agent skills,
-> L9: |`packages/forge`|`@warpgogol/forge`|core runtime, CLI, plugin SDK|
+> L43: Forge stores engineering rules in portable repository files — `forge.yaml`, `AGENTS.md`, RFCs, skills. Compatible a
+> L125: - A repository-native governance layer
+> L151: - **43 skills** — the full idea → RFC → plan → implement → review → fix pipeline, grilling, preferences, skill aut
 
 ## 星数曲线
 
 ```mermaid
 xychart-beta
     title "syrokomskyi/forge 星数(近 5 点)"
-    x-axis ["2026-12-23", "2026-12-24", "2026-12-25", "2026-12-26", "2026-12-28"]
+    x-axis ["2026-12-23", "2026-12-24", "2026-12-25", "2026-12-26", "2026-12-29"]
     y-axis "stars" 12 --> 17
     line [13, 15, 16, 15, 15]
 ```
 
-2026-12-23 13 → 2026-12-28 15（+2）
+2026-12-23 13 → 2026-12-29 15（+2）
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-23 · 置信度 high · 依据 README sha `fbada55a76ee` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-29 · 置信度 high · 依据 README sha `7774681ae270` · [字段定义](../../DATASET.md)*

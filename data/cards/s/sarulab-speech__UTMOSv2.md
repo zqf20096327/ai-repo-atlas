@@ -45,13 +45,13 @@ UTokyo-SaruLab 的 MOS（平均意见分）预测系统官方实现，VoiceMOS C
 
 ```mermaid
 xychart-beta
-    title "sarulab-speech/UTMOSv2 星数(近 4 点)"
-    x-axis ["2026-11-29", "2026-11-30", "2026-12-14", "2026-12-28"]
-    y-axis "stars" 382 --> 386
-    line [383, 384, 385, 385]
+    title "sarulab-speech/UTMOSv2 星数(近 3 点)"
+    x-axis ["2026-11-30", "2026-12-14", "2026-12-29"]
+    y-axis "stars" 383 --> 386
+    line [384, 385, 385]
 ```
 
-2026-11-29 383 → 2026-12-28 385（+2）
+2026-11-30 384 → 2026-12-29 385（+1）
 
 
 ---

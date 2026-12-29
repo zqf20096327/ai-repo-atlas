@@ -40,6 +40,18 @@ audioreconstruction 提供三种使用方式：PyPI 包 audioreconstructor 在�
 > L12: Pick a track you haven’t played in years. `audioreconstruction` uses a trained model to estimate detail lost during
 > L134: |**1. CLI (pip)**|Anyone who wants to run it locally|`pip install audioreconstructor` → runs a downloaded ONNX mod
 
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "rohan-prasen/audioreconstruction 星数(近 2 点)"
+    x-axis ["2026-12-28", "2026-12-29"]
+    y-axis "stars" 37 --> 39
+    line [38, 38]
+```
+
+2026-12-28 38 → 2026-12-29 38（+0）
+
 
 ---
 *卡片 v1 · prompt 1.4 · 生成 2026-12-27 · 置信度 high · 依据 README sha `7e4e49522747` · [字段定义](../../DATASET.md)*

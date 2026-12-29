@@ -2,9 +2,9 @@
 
 ⭐ 15 · Python · MIT · 推送 2026-12-27 · [GitHub](https://github.com/omarTBakr/notebookllm-minus) · 个人维护
 
-**本地优先的开源 NotebookLM 替代：带精确引用的文档问答**
+**本地优先的开源 NotebookLM 替代品：多格式文档问答并逐条引用出处**
 
-基于 FastAPI 的 RAG 应用：添加 PDF、文章、YouTube 视频、公开 Google Sheet 或 CSV/XLSX 作为来源，问答回答附引用并可定位到页、视频时刻或表格行；另生成思维导图、闪卡和测验并各自打开出处。UI 支持英语与阿拉伯语，针对阿拉伯语文本提供模型修复与可选 OCR。生成、嵌入、文档库、向量库后端均可从 .env 切换，可用本地 Ollama 离线运行，也支持 OpenRouter、OpenAI、Anthropic、Google、NVIDIA、Cohere。通过 Docker Compose 或 uv 启动。
+基于 FastAPI 的 RAG 后端与英/阿双语 Web UI，用户可添加 PDF、Word、PowerPoint、epub、表格、图片及链接（含 YouTube）作为来源，通过打字或语音提问，获得带精确出处（页码、行、幻灯片、视频时刻）的回答，并支持网络搜索补充。聊天/嵌入模型、文档库、向量库均可从 .env 切换，可全栈离线运行于本地 Ollama。内置 Studio 生成思维导图、报告、闪卡、测验、幻灯片等，附 Celery 摄取队列、Langfuse/Prometheus 可观测性与护栏开关。
 
 ## 筛选速览
 
@@ -20,39 +20,40 @@
 
 ## 能力要点
 
-- 引用可打开 PDF 页并高亮、视频定位到时刻、表格定位到行
-- 表格按行分块，引用格式如 Sheet1 · row 12
-- 阿拉伯语文本抽取损伤的模型修复流程与可选 qalam/Tesseract OCR
-- 生成/嵌入/文档库/向量库后端均可从 .env 切换，支持本地 Ollama 离线运行
+- 回答逐条引用来源的精确位置（页、行、幻灯片、视频时刻）
+- 所有后端可从 .env 切换，支持完全离线的本地 Ollama 运行
+- 阿拉伯语与英语语音对话（Whisper/Piper/Kokoro 本地实现）
+- Studio 从笔记本内容生成思维导图、报告、闪卡、测验、幻灯片与信息图
 
 ## 适用场景
 
-- 把自己的 PDF、文章、视频放进笔记本做带出处的问答
-- 学习时生成闪卡、测验和思维导图并核对其来源
-- 阿拉伯语文档的检索与问答
-- 不依赖云端 API、用本地 Ollama 离线运行整套问答栈
+- 把 PDF、表格、幻灯片等资料汇入笔记本并提问核对出处
+- 阿拉伯语文献的检索问答与语音交互
+- 从笔记自动生成思维导图、闪卡和学习测验
+- 离线环境下自托管基于本地模型的文档问答服务
 
 ## 场景标签
 
-`文档问答` · 领域:知识与检索
+`文档问答` `RAG` `语音 Agent` · 领域:对话与助手
 
 ## 证据(README 行号)
 
-> L13: Add documents or links (PDFs, articles, YouTube videos, public Google Sheets), ask questions, get
-> L18: store — and the whole stack runs **offline against a local Ollama** if you want it to. Models
+> L16: want, the web — with citations back to the page or moment they came from. A small, deliberately readable RAG backen
+> L19: Every backend is swappable from `.env` — chat model, embedding model, document store, vector
+> L20: store — and the whole stack runs **offline against a local Ollama** if you want it to. Models
 
 ## 星数曲线
 
 ```mermaid
 xychart-beta
     title "omarTBakr/notebookllm-minus 星数(近 2 点)"
-    x-axis ["2026-11-29", "2026-12-28"]
+    x-axis ["2026-11-30", "2026-12-29"]
     y-axis "stars" 14 --> 16
     line [15, 15]
 ```
 
-2026-11-29 15 → 2026-12-28 15（+0）
+2026-11-30 15 → 2026-12-29 15（+0）
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-10-31 · 置信度 high · 依据 README sha `23a251e55c7e` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-29 · 置信度 high · 依据 README sha `90013da38a70` · [字段定义](../../DATASET.md)*

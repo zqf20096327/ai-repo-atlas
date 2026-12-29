@@ -41,6 +41,18 @@
 > L59: - **Any model.** Anthropic, OpenAI, Gemini, DeepSeek, OpenRouter, Ollama, LM Studio, and every provider on models.d
 > L66: - **Automation.** Read a prompt from stdin, stream JSON events or connect an editor over ACP v1 or v2.
 
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "miantiao-me/ada 星数(近 2 点)"
+    x-axis ["2026-12-28", "2026-12-29"]
+    y-axis "stars" 377 --> 379
+    line [378, 378]
+```
+
+2026-12-28 378 → 2026-12-29 378（+0）
+
 
 ---
 *卡片 v1 · prompt 1.4 · 生成 2026-12-27 · 置信度 high · 依据 README sha `74f336914a6f` · [字段定义](../../DATASET.md)*

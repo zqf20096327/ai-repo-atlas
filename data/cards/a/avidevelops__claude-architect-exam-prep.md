@@ -44,13 +44,13 @@
 
 ```mermaid
 xychart-beta
-    title "avidevelops/claude-architect-exam-prep 星数(近 5 点)"
-    x-axis ["2026-11-29", "2026-11-30", "2026-12-02", "2026-12-17", "2026-12-28"]
-    y-axis "stars" 601 --> 606
-    line [602, 603, 604, 605, 605]
+    title "avidevelops/claude-architect-exam-prep 星数(近 4 点)"
+    x-axis ["2026-11-30", "2026-12-02", "2026-12-17", "2026-12-29"]
+    y-axis "stars" 602 --> 606
+    line [603, 604, 605, 605]
 ```
 
-2026-11-29 602 → 2026-12-28 605（+3）
+2026-11-30 603 → 2026-12-29 605（+2）
 
 
 ---

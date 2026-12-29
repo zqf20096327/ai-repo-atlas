@@ -45,13 +45,13 @@
 
 ```mermaid
 xychart-beta
-    title "audi0417/agent-engineering-roadmap 星数(近 2 点)"
-    x-axis ["2026-11-29", "2026-12-28"]
+    title "audi0417/agent-engineering-roadmap 星数(近 3 点)"
+    x-axis ["2026-11-30", "2026-12-28", "2026-12-29"]
     y-axis "stars" 26 --> 30
-    line [27, 29]
+    line [27, 29, 29]
 ```
 
-2026-11-29 27 → 2026-12-28 29（+2）
+2026-11-30 27 → 2026-12-29 29（+2）
 
 
 ---

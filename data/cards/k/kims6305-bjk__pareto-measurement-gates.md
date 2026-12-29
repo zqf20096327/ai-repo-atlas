@@ -2,16 +2,16 @@
 
 ⭐ 16 · Python · Apache-2.0 · 推送 2026-12-24 · [GitHub](https://github.com/kims6305-bjk/pareto-measurement-gates) · 个人维护
 
-**判断是否采纳 AI 自改进候选的帕累托门控与测量纪律技能**
+**为 LLM/Agent 管线的改进层提供帕累托采纳判定门**
 
-以 SKILL.md 形式提供的采纳判定门控：将验证/重试/reviewer/safety filter 等层在质量与运营成本两轴上做 OFF/ON 实测，输出 KEEP/REMOVE/UNRESOLVED 等判定，配套预注册、盲评、McNemar 检验与仪器检定（instrument check）等测量纪律。作者用引用 QA 流水线实测，主探针 P1 被自身门控判废，门控流程的 4 阶段失败记录亦公开。提供 Python 脚本（harness_diet.py 等）可命令行运行，判定前需用户批准才移除层。
+以帕累托支配判定是否采纳（或移除）验证、重试、审查等 harness 层：在质量与运行成本两轴上对当前系统与候选做 ON/OFF 实测，输出 KEEP/REMOVE/UNRESOLVED 等六种判定，配套预注册、盲评、仪器检定（检出的回收率 81.8%）等测量纪律。含本地网页版 Pareto Frontier Lab，仅用 Python 标准库、纯本机运行；其自研主探针 P1 在自家门控中被判废弃，仓库复用价值在判定流程本身。
 
 ## 筛选速览
 
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-ecosystem` | LLM/agent 周边工具 |
-| 许可风险 | `none` | Apache-2.0 |
+| 许可风险 | `permissive` | Apache-2.0 |
 | 部署形态 | `None` |  |
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |
@@ -20,16 +20,16 @@
 
 ## 能力要点
 
-- 帕累托前沿 OFF/ON 实测，输出 KEEP/REMOVE/TEST_THIN/UNRESOLVED 等七种判定
-- 预注册→盲评→McNemar 的可复现判定流程，预注册文档执行前提交
-- 仪器检定机制：改动测量工具前先验证其检出率（实测 81.8%）
-- SKILL.md 供 agent 加载，触发条件重叠时建议组合实测但不自动删除
+- 帕累托支配判定门：KEEP/REMOVE/TEST_THIN/UNRESOLVED 等六种裁决
+- 本地网页版 Pareto Frontier Lab，四象限地图加 95% 置信区间判定
+- 测量纪律：预注册题集、盲评 LLM judge、三判多数决与仪器检定
+- 主探针 P1 被自家门控判废弃，公开 A/B 原始数据可复现
 
 ## 适用场景
 
-- 评估是否给 LLM 流水线再叠加一层验证/reviewer/重试
-- 对评测结论做预注册与仪器校验以避免伪改进
-- 诊断单次 LLM 评测数字不可复现的原因
+- 决定是否给 Agent/LLM 管线新增验证或重试层
+- 评估关闭既有 harness 层是否会降低质量
+- 以固定评测集与置信区间比较提示词或技能改动
 
 ## 场景标签
 
@@ -37,22 +37,21 @@
 
 ## 证据(README 行号)
 
-> L3: > **EN:** A gate that decides whether to adopt a self-improvement candidate by its Pareto front (quality vs. cost), 
-> L45: 이 `SKILL.md`를 로드한 에이전트는 먼저 활성 하네스의 `trigger / failure_domain / action / cost / evidence`를
-> L66: ```
+> L10: > 대상: 에이전트·LLM 파이프라인에 하네스 레이어를 더 쌓기 전에 실측으로 채택 여부를 가리고 싶은 사람.
+> L29: **도메인 독립 하네스 다이어트 게이트**입니다. validator·retry·reviewer·safety filter·
 
 ## 星数曲线
 
 ```mermaid
 xychart-beta
     title "kims6305-bjk/pareto-measurement-gates 星数(近 3 点)"
-    x-axis ["2026-12-05", "2026-12-06", "2026-12-28"]
+    x-axis ["2026-12-05", "2026-12-06", "2026-12-29"]
     y-axis "stars" 14 --> 17
     line [15, 16, 16]
 ```
 
-2026-12-05 15 → 2026-12-28 16（+1）
+2026-12-05 15 → 2026-12-29 16（+1）
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-05 · 置信度 mid · 依据 README sha `4a6a18beb316` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-29 · 置信度 high · 依据 README sha `20b9b5b6986f` · [字段定义](../../DATASET.md)*

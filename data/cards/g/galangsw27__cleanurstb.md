@@ -44,13 +44,13 @@
 
 ```mermaid
 xychart-beta
-    title "galangsw27/cleanurstb 星数(近 2 点)"
-    x-axis ["2026-12-27", "2026-12-28"]
+    title "galangsw27/cleanurstb 星数(近 3 点)"
+    x-axis ["2026-12-27", "2026-12-28", "2026-12-29"]
     y-axis "stars" 7 --> 13
-    line [8, 12]
+    line [8, 12, 12]
 ```
 
-2026-12-27 8 → 2026-12-28 12（+4）
+2026-12-27 8 → 2026-12-29 12（+4）
 
 
 ---

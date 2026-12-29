@@ -45,13 +45,13 @@
 
 ```mermaid
 xychart-beta
-    title "AhmadHassan-BTed/MyAgentIsSchizophrenic 星数(近 3 点)"
-    x-axis ["2026-12-19", "2026-12-22", "2026-12-28"]
+    title "AhmadHassan-BTed/MyAgentIsSchizophrenic 星数(近 4 点)"
+    x-axis ["2026-12-19", "2026-12-22", "2026-12-28", "2026-12-29"]
     y-axis "stars" 1384 --> 1389
-    line [1388, 1386, 1385]
+    line [1388, 1386, 1385, 1385]
 ```
 
-2026-12-19 1,388 → 2026-12-28 1,385（-3）
+2026-12-19 1,388 → 2026-12-29 1,385（-3）
 
 
 ---

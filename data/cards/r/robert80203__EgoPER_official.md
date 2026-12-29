@@ -45,12 +45,12 @@ CVPR 论文 Error Detection in Egocentric Procedural Task Videos 的官方代码
 ```mermaid
 xychart-beta
     title "robert80203/EgoPER_official 星数(近 2 点)"
-    x-axis ["2026-11-29", "2026-12-28"]
+    x-axis ["2026-11-30", "2026-12-29"]
     y-axis "stars" 45 --> 47
     line [46, 46]
 ```
 
-2026-11-29 46 → 2026-12-28 46（+0）
+2026-11-30 46 → 2026-12-29 46（+0）
 
 
 ---

@@ -45,13 +45,13 @@
 
 ```mermaid
 xychart-beta
-    title "xiangzhang1015/Deep-Learning-for-BCI 星数(近 3 点)"
-    x-axis ["2026-11-29", "2026-11-30", "2026-12-28"]
-    y-axis "stars" 303 --> 306
-    line [304, 305, 305]
+    title "xiangzhang1015/Deep-Learning-for-BCI 星数(近 2 点)"
+    x-axis ["2026-11-30", "2026-12-29"]
+    y-axis "stars" 304 --> 306
+    line [305, 305]
 ```
 
-2026-11-29 304 → 2026-12-28 305（+1）
+2026-11-30 305 → 2026-12-29 305（+0）
 
 
 ---

@@ -2,16 +2,16 @@
 
 ⭐ 16 · JavaScript · NOASSERTION · 推送 2026-12-20 · [GitHub](https://github.com/alloevil/AgentXRay) · [官网](https://alloevil.github.io/AgentXRay/) · 个人维护 · 中文 README
 
-**本地查看 AI Agent 会话日志、追溯执行证据的 Web 面板**
+**本地查看 AI 编码 Agent 会话日志的 Web 面板，关联执行证据**
 
-读取本地已有会话日志的 Web 面板与 CLI 工具：把工具调用、后台进程退出、编辑后的检查等记录并排关联到原始记录，无需插桩、模型调用或人工标注；明确声明不做根因推断、修复或完成度判定。兼容 OpenClaw、Codex、Claude Code、DeepSeek Harness 等七种平台日志格式；离线 inspect 命令不联网、不执行日志中的命令。以 npm 包形式提供，需 Node.js ≥ 22.13，另有在线演示（合成数据）。
+本地读取已有 AI 编码 Agent 会话日志的工具：Web 仪表盘支持 OpenClaw、Codex、Claude Code 等 7 个平台适配器，将工具调用、后台进程退出与编辑后的检查相互关联并链接到原始记录；另有离线 inspect CLI 输出结构化 JSON 报告，供 Agent、脚本或 CI 使用。不依赖埋点、模型调用或人工标注，核心浏览不发日志出本机。明确定位为证据查看器而非任务完成判定，排除根因推断与自动修复。以 npm 包分发，要求 Node.js ≥ 22.13。
 
 ## 筛选速览
 
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-ecosystem` | LLM/agent 周边工具 |
-| 许可风险 | `permissive` | NOASSERTION |
+| 许可风险 | `none` | NOASSERTION |
 | 部署形态 | `library` | 以包/库形式分发 |
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |
@@ -20,16 +20,16 @@
 
 ## 能力要点
 
-- 将测试/编辑/检查记录并排关联到原始调用记录，无需插桩
-- 支持 7 种 agent 平台日志（OpenClaw/Codex/Claude Code/DeepSeek Harness 等）
-- 离线 inspect CLI 生成 JSON 报告，不做网络或模型调用
-- 默认本地运行，可选的提示词功能需自配端点并可能外联
+- 读取本地会话日志，无需埋点、模型调用或人工标注
+- 关联编辑与前后检查记录、后台进程 launch→poll→exit 链
+- 离线 inspect CLI 输出带哈希校验的结构化 JSON 报告
+- 支持 7 个平台适配器（OpenClaw/Codex/Claude Code/Hermes/OMP/DeepSeek Harness/Gemini CLI）
 
 ## 适用场景
 
-- 调试编码 agent 的会话日志，查看工具调用与检查记录的关联
-- 在 CI 中对单个日志文件生成 JSON 检查报告
-- 审查编辑后是否缺失后续检查等未完成证据
+- 排查编码 Agent 会话中编辑后缺少后续检查的情况
+- 在 CI 脚本中离线检查单个会话日志文件并获取 JSON 报告
+- 浏览跨平台的工具调用、子 Agent、token 用量与成本记录
 
 ## 场景标签
 
@@ -38,20 +38,20 @@
 ## 证据(README 行号)
 
 > L5: Read existing session logs locally. Connect tool calls, background exits and checks after edits to their original re
-> L105: **Dashboard:** OpenClaw, Codex, Claude Code, Hermes, OMP, DeepSeek Harness and Gemini CLI. Hermes uses SQLite; the
+> L111: **Dashboard:** OpenClaw, Codex, Claude Code, Hermes, OMP, DeepSeek Harness and Gemini CLI. Hermes uses SQLite; the
 
 ## 星数曲线
 
 ```mermaid
 xychart-beta
     title "alloevil/AgentXRay 星数(近 2 点)"
-    x-axis ["2026-11-29", "2026-12-28"]
+    x-axis ["2026-11-30", "2026-12-29"]
     y-axis "stars" 15 --> 17
     line [16, 16]
 ```
 
-2026-11-29 16 → 2026-12-28 16（+0）
+2026-11-30 16 → 2026-12-29 16（+0）
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-10-30 · 置信度 high · 依据 README sha `86698b66e6b2` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-29 · 置信度 high · 依据 README sha `435a18c2c24e` · [字段定义](../../DATASET.md)*

@@ -40,6 +40,18 @@
 > L14: This repository provides a fully reproducible, end-to-end physics-informed policy optimization and multi-fidelity v
 > L17: 2. **Stage II — Physics-Informed Differentiable Policy Optimization (`PI-DPG`, `pirl_control_and_validation.py`)**
 
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "xiankuiwu/PIRL-4BEL 星数(近 2 点)"
+    x-axis ["2026-12-28", "2026-12-29"]
+    y-axis "stars" 9 --> 11
+    line [10, 10]
+```
+
+2026-12-28 10 → 2026-12-29 10（+0）
+
 
 ---
 *卡片 v1 · prompt 1.4 · 生成 2026-12-27 · 置信度 high · 依据 README sha `6d3fa0c4e756` · [字段定义](../../DATASET.md)*

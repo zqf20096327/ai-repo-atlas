@@ -41,6 +41,18 @@
 > L11: Autoeval is an open-source CLI and MCP server for evaluating LLM and agent behavior. Powered by Plumloom's hosted E
 > L88: The CLI and local MCP server submit evaluations to Plumloom's hosted EvalEngine, which runs and scores them. The CL
 
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "AlchemyInCode/plumloom-autoeval-oss 星数(近 2 点)"
+    x-axis ["2026-12-28", "2026-12-29"]
+    y-axis "stars" 32 --> 34
+    line [33, 33]
+```
+
+2026-12-28 33 → 2026-12-29 33（+0）
+
 
 ---
 *卡片 v1 · prompt 1.4 · 生成 2026-12-27 · 置信度 high · 依据 README sha `378c3917192e` · [字段定义](../../DATASET.md)*

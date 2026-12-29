@@ -40,6 +40,18 @@
 > L40: A browser extension plus a tiny program on your PC. The AI writes a command in the chat, your PC runs it, the resul
 > L42: Meanwhile AI companies are out here charging $200 a month for an "agent" that opens a browser, clicks the wrong but
 
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "PlayzAe/pc-bridge 星数(近 2 点)"
+    x-axis ["2026-12-28", "2026-12-29"]
+    y-axis "stars" 2 --> 4
+    line [3, 3]
+```
+
+2026-12-28 3 → 2026-12-29 3（+0）
+
 
 ---
 *卡片 v1 · prompt 1.4 · 生成 2026-12-27 · 置信度 mid · 依据 README sha `73068c04f8a9` · [字段定义](../../DATASET.md)*

@@ -44,13 +44,13 @@ Web 应用，接受粘贴转录文本、浏览器录音或上传音频，输出�
 
 ```mermaid
 xychart-beta
-    title "arielshakaramiro/meetmind.ai 星数(近 2 点)"
-    x-axis ["2026-12-25", "2026-12-28"]
+    title "arielshakaramiro/meetmind.ai 星数(近 3 点)"
+    x-axis ["2026-12-25", "2026-12-28", "2026-12-29"]
     y-axis "stars" 64 --> 67
-    line [65, 66]
+    line [65, 66, 66]
 ```
 
-2026-12-25 65 → 2026-12-28 66（+1）
+2026-12-25 65 → 2026-12-29 66（+1）
 
 
 ---

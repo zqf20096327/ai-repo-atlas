@@ -2,9 +2,9 @@
 
 ⭐ 16 · TypeScript · MIT · 推送 2026-12-08 · [GitHub](https://github.com/Decodo/cli) · [官网](https://decodo.com/scraping/web) · 组织维护
 
-**终端网页抓取 CLI，供脚本与 AI agent 调用获取网页数据**
+**开发者用 CLI：在终端抓取网页与搜索数据供自动化与 AI agent 调用**
 
-封装 Decodo Web Data API 的命令行抓取工具：将每个 API 目标包装为子命令，支持网页抓取、搜索、站点映射、爬取与截图，输出 JSON、NDJSON、Markdown 与 PNG。服务端处理 JavaScript 渲染、反爬绕过与 CAPTCHA。面向 shell 脚本、CI/CD 流水线与编码 agent，提供管道友好输出与明确退出码。需 Decodo 账号与 API key，按订阅计费，免费额度 10K 请求。
+Decodo Web Data API 的官方命令行客户端：把 scrape、search、map、crawl、screenshot 等 API 目标封装为子命令，由服务端处理代理轮换、JavaScript 渲染、反爬绕过与 CAPTCHA。输出 JSON/NDJSON/Markdown/PNG，适配 shell 管道、CI/CD 与编码代理子进程调用，提供显式退出码、凭证优先级与异步任务轮询。使用需在 dashboard 注册获取 API key，依赖 Node.js 22+。
 
 ## 筛选速览
 
@@ -20,17 +20,17 @@
 
 ## 能力要点
 
-- scrape/search/map/crawl/screenshot 一级命令及 Google、Amazon、TikTok 等模式化目标子命令
-- JSON/NDJSON/Markdown/PNG 输出，TTY 与管道模式自动切换，退出码区分认证/校验/限流错误
-- crawl --wait 支持启动后轮询收取结果，适配 agent 异步工作流
-- 依赖 115M+ 住宅 IP 代理基础设施与地理定向
+- 每个 API 目标封装为子命令，可用 decodo targets 枚举
+- NDJSON 输出与 TTY/管道自适应，便于脚本与 agent 子进程解析
+- 异步 crawl/task 支持 --wait 轮询与超时/退出码约定
+- 提供凭证优先级（flag→env→config）与 whoami/reset 管理命令
 
 ## 适用场景
 
-- 在 shell 脚本和 CI/CD 中抓取或搜索网页数据
-- 让 Cursor、Claude Code 等编码 agent 以子进程方式调用抓取
-- 从终端查询 Amazon/Walmart/Target 等电商数据
-- 监控 Google/Bing 搜索结果页（SERP）
+- 在 shell 脚本、cron 与 GitHub Actions 中抓取或搜索网页
+- 让编码代理以子进程方式调用 decodo search/scrape
+- 从终端查询 Amazon/Walmart/Target 等电商目标数据
+- 以地理位置参数程序化监测 Google/Bing 搜索结果
 
 ## 场景标签
 
@@ -38,22 +38,22 @@
 
 ## 证据(README 行号)
 
-> L5: A web scraping CLI for the Decodo Web Data API.
+> L7: Scrape websites, search engines, eCommerce platforms, and social media from your terminal without building proxy rot
 > L20: It wraps every API target as a subcommand and provides shell-native output modes for structured data extraction, sc
-> L234: The Decodo CLI is built for AI agent web scraping and agentic workflows. Coding agents such as Cursor, Claude Code
+> L30: - **Coding agents**. Invoke scraping as a subprocess from Cursor, Claude Code, Codex, Gemini CLI, or Windsurf.
 
 ## 星数曲线
 
 ```mermaid
 xychart-beta
     title "Decodo/cli 星数(近 5 点)"
-    x-axis ["2026-11-29", "2026-12-02", "2026-12-10", "2026-12-20", "2026-12-28"]
+    x-axis ["2026-11-30", "2026-12-02", "2026-12-10", "2026-12-20", "2026-12-29"]
     y-axis "stars" 12 --> 17
     line [13, 14, 15, 16, 16]
 ```
 
-2026-11-29 13 → 2026-12-28 16（+3）
+2026-11-30 13 → 2026-12-29 16（+3）
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-11-19 · 置信度 high · 依据 README sha `3a5ad9d29729` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-29 · 置信度 high · 依据 README sha `c9ac78c76be6` · [字段定义](../../DATASET.md)*

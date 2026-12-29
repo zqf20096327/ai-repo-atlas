@@ -40,6 +40,18 @@ Tavern Harness 是一个以角色扮演和桌面 RPG 游戏为核心的应用，
 > L80: 1. **Add a provider**: enter a name, Base URL, and API Key. Any OpenAI-compatible `chat/completions` API is support
 > L111: The tavern is designed around AI assistance to make creating and playing games easier.
 
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "Rannichan/Tavern-Harness 星数(近 2 点)"
+    x-axis ["2026-12-28", "2026-12-29"]
+    y-axis "stars" 46 --> 48
+    line [47, 47]
+```
+
+2026-12-28 47 → 2026-12-29 47（+0）
+
 
 ---
 *卡片 v1 · prompt 1.4 · 生成 2026-12-27 · 置信度 high · 依据 README sha `fc411978dc35` · [字段定义](../../DATASET.md)*

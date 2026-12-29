@@ -46,13 +46,13 @@
 
 ```mermaid
 xychart-beta
-    title "matheusmongarde/pomboflow 星数(近 3 点)"
-    x-axis ["2026-12-26", "2026-12-27", "2026-12-28"]
+    title "matheusmongarde/pomboflow 星数(近 4 点)"
+    x-axis ["2026-12-26", "2026-12-27", "2026-12-28", "2026-12-29"]
     y-axis "stars" 6 --> 11
-    line [7, 9, 10]
+    line [7, 9, 10, 10]
 ```
 
-2026-12-26 7 → 2026-12-28 10（+3）
+2026-12-26 7 → 2026-12-29 10（+3）
 
 
 ---

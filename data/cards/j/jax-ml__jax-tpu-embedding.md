@@ -46,12 +46,12 @@ JAX SparseCore（jax-tpu-embedding）使 JAX 用户能调用 TPU v5p 及之后�
 ```mermaid
 xychart-beta
     title "jax-ml/jax-tpu-embedding 星数(近 3 点)"
-    x-axis ["2026-11-29", "2026-12-05", "2026-12-28"]
+    x-axis ["2026-11-30", "2026-12-05", "2026-12-29"]
     y-axis "stars" 40 --> 43
     line [41, 42, 42]
 ```
 
-2026-11-29 41 → 2026-12-28 42（+1）
+2026-11-30 41 → 2026-12-29 42（+1）
 
 
 ---

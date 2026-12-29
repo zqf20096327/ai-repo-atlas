@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "Michael-OvO/obsidian-knowledge-agent 星数(近 2 点)"
-    x-axis ["2026-11-29", "2026-12-28"]
+    x-axis ["2026-11-30", "2026-12-29"]
     y-axis "stars" 202 --> 204
     line [203, 203]
 ```
 
-2026-11-29 203 → 2026-12-28 203（+0）
+2026-11-30 203 → 2026-12-29 203（+0）
 
 
 ---

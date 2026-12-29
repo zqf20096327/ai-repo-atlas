@@ -41,6 +41,18 @@
 > L3: Zero-dependency pure-Ruby decision tree learning, C4.5-style rule post-pruning, and bootstrap bagging for discrete, 
 > L8: - **Selectable split criteria** — Information Gain (`:entropy`, ID3 default), Gain Ratio (`:gain_ratio`, C4.5), and 
 
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "igrigorik/decisiontree 星数(近 2 点)"
+    x-axis ["2026-12-28", "2026-12-29"]
+    y-axis "stars" 1504 --> 1506
+    line [1505, 1505]
+```
+
+2026-12-28 1,505 → 2026-12-29 1,505（+0）
+
 
 ---
 *卡片 v1 · prompt 1.4 · 生成 2026-12-27 · 置信度 high · 依据 README sha `7b4857ba112b` · [字段定义](../../DATASET.md)*

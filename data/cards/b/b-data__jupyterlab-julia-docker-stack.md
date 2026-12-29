@@ -2,9 +2,9 @@
 
 ⭐ 16 · Dockerfile · NOASSERTION · 推送 2026-12-20 · [GitHub](https://github.com/b-data/jupyterlab-julia-docker-stack) · [官网](https://gitlab.com/b-data/jupyterlab/julia/docker-stack) · 组织维护
 
-**面向 Julia 数据科学的 JupyterLab 多架构 Docker 镜像栈**
+**多架构 JupyterLab Julia Docker 镜像栈，供数据/技术计算环境部署**
 
-b-data GmbH 维护的 JupyterLab Julia Docker 镜像系列，覆盖 linux/amd64 与 linux/arm64/v8 双架构（可在 Apple M 系列上经 Docker Desktop 运行），Julia 版本 ≥1.7.3 视为稳定。镜像内置 JupyterLab、code-server（浏览器版 Code - OSS）、Git/Git LFS、Python、Pandoc、Quarto、Zsh 等工具，pubtools 子镜像额外含 TinyTeX；提供 devtools/docker 等子标签及若干 code-server 扩展。使用需自行安装 Docker，支持 Podman rootless 运行；另有基于 CUDA 的 GPU 镜像栈另行发布。
+b-data 维护的 JupyterLab Julia Docker 镜像集，支持 linux/amd64 与 linux/arm64/v8 双架构，提供 base、ver、pubtools 等镜像及 root/devtools/docker 等子标签。镜像内置 JupyterLab、code-server（浏览器版 Code - OSS）、Git/Git LFS、Julia、Python、Pandoc、Quarto、TinyTeX、Zsh 等工具，并预装一组 code-server 扩展。README 覆盖镜像构建、容器运行（docker/podman/Docker Desktop）、Pluto 与 marimo 集成；CUDA 加速版本在独立仓库中提供。Julia 版本 ≥1.7.3 的镜像被视为稳定。
 
 ## 筛选速览
 
@@ -20,39 +20,39 @@ b-data GmbH 维护的 JupyterLab Julia Docker 镜像系列，覆盖 linux/amd64 
 
 ## 能力要点
 
-- linux/amd64 与 linux/arm64/v8 双架构镜像
-- 内置 JupyterLab 与 code-server（Code - OSS）双 IDE
-- devtools/docker 等 subtag 组合及预装 code-server 扩展
+- 多架构镜像：linux/amd64 与 linux/arm64/v8，可运行于 Apple M 系列
+- 内置 code-server（浏览器中的 Code - OSS）与 JupyterLab 双 IDE
+- 提供 root/devtools/docker 多种子标签变体
 - 支持 Podman rootless 模式运行（1.9.4+）
 
 ## 适用场景
 
-- 在容器中开箱获得 Julia + JupyterLab 的数据科学环境
-- 在浏览器中使用 VS Code 风格 IDE 编写 Julia 代码
-- 在 Apple M 系列或 arm64 设备上运行 Julia 开发环境
+- 为 Julia 技术计算搭建开箱即用的 JupyterLab 环境
+- 在 Apple Silicon 等 ARM 设备上通过 Docker 运行 Julia 开发环境
+- 通过 Pluto 或 marimo 笔记本扩展 JupyterLab 工作流
 
 ## 场景标签
 
- · 领域:数据科学/开发环境
+ · 领域:开发环境/数据科学基础设施
 
 ## 证据(README 行号)
 
-> L8: Multi-arch (`linux/amd64`, `linux/arm64/v8`) docker images:
 > L29: * **JupyterLab**: A web-based interactive development environment for Jupyter
 > L36:  * **Julia**: A high-level, high-performance dynamic language for technical
+> L283: * jupyter/docker-stacks
 
 ## 星数曲线
 
 ```mermaid
 xychart-beta
     title "b-data/jupyterlab-julia-docker-stack 星数(近 3 点)"
-    x-axis ["2026-11-29", "2026-12-05", "2026-12-28"]
+    x-axis ["2026-11-30", "2026-12-05", "2026-12-29"]
     y-axis "stars" 14 --> 17
     line [15, 16, 16]
 ```
 
-2026-11-29 15 → 2026-12-28 16（+1）
+2026-11-30 15 → 2026-12-29 16（+1）
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-10-31 · 置信度 low · 依据 README sha `5e3a0de0273d` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-29 · 置信度 low · 依据 README sha `75b97de7e0df` · [字段定义](../../DATASET.md)*

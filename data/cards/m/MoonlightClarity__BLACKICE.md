@@ -2,9 +2,9 @@
 
 ⭐ 19 · JavaScript · Apache-2.0 · 推送 2026-12-27 · [GitHub](https://github.com/MoonlightClarity/BLACKICE) · [官网](https://moonlightclarity.github.io/BLACKICE/) · 个人维护
 
-**Windows 桌面 AI agent：浏览器+文件+shell 工具与双向 MCP**
+**Windows 桌面 AI agent：让各模型经 MCP 操控浏览器/文件/shell**
 
-基于 Electron 与 Node.js 的 64 位 Windows 桌面 AI agent，为模型配备内置 Chromium 浏览器、本地文件访问、shell 命令执行、文档工具与持久聊天记录。支持跨轮次的自主 Goals（可设目标、完成标准、轮数上限与停止时间），并提供双向 MCP：可接入外部 MCP 服务器，也可把桌面工具暴露给 ChatGPT、Claude、Gemini 等 MCP 客户端。模型路由涵盖 Codex/Claude Code 账号、云 API、本地 llama.cpp/Ollama/LM Studio 与 Colab 远程 GPU。
+运行于 64 位 Windows 的开源 AI agent（Apache-2.0），以 MCP 服务器形式向 Gemini、ChatGPT、Claude 等外部助手提供内置 Chromium 浏览器、本地文件与 shell 三类工具；也可脱离外部助手自行驱动（Codex/Claude Code 账号、各家 API key 或本地模型）。支持后台浏览器代理不抢占焦点、带完成标准的过夜长任务，动作记录可查看，指令/技能/工具描述可编辑。README 明确不触碰屏幕、物理鼠标、键盘与已打开的桌面应用。
 
 ## 筛选速览
 
@@ -12,7 +12,7 @@
 |---|---|---|
 | AI 角色 | `ai-native` | 本体是模型或模型工具 |
 | 许可风险 | `permissive` | Apache-2.0 |
-| 部署形态 | `None` |  |
+| 部署形态 | `desktop` | 安装包/桌面程序 |
 | 模型依赖 | local-ok | 支持本地模型 |
 | 硬件要求 | — | 无带数字的原话,不猜 |
 | 安装摩擦 | `low` | 无编译、无系统依赖或容器化 |
@@ -20,39 +20,39 @@
 
 ## 能力要点
 
-- 人与 agent 共享同一浏览器会话，可带登录态交接标签页
-- 双向 MCP：客户端接入外部服务器，服务端暴露桌面工具
-- 自主 Goals 支持轮数上限、停止时间与 Windows 防睡眠
-- Runtime 内可编辑技能、指令与工具描述并留存指令审计
+- 作为 MCP 服务器向 Gemini/ChatGPT/Claude 等客户端提供浏览器、文件、shell 工具
+- 内置 Chromium 后台浏览器代理，登录状态与表单内容可在人工接管后交还
+- 带完成标准、轮次上限与停止时间的过夜自主目标
+- 支持 API key、Codex/Claude Code 账号及本地 llama.cpp/Ollama/LM Studio 模型
 
 ## 适用场景
 
-- 让 agent 在浏览器与文件系统上代为执行授权任务
-- 把 Windows 桌面工具接入 ChatGPT/Claude 等 MCP 客户端
-- 本地运行 llama.cpp/Ollama 模型驱动桌面自动化
-- 夜间挂起长任务，靠 Goals 跨轮持续推进
+- 让 Gemini/Claude 在我工作时后台操作浏览器完成任务
+- 把自己的 Windows PC 作为 MCP 服务器接入外部助手
+- 用本地模型在自有机器上跑 agent 长任务
 
 ## 场景标签
 
-`AI 助手` `浏览器自动化` `模型网关` · 领域:Agent 开发
+`浏览器自动化` `Agent 框架` · 领域:Agent 开发
 
 ## 证据(README 行号)
 
-> L12: BLACKICE is an open-source **AI desktop agent for 64-bit Windows** built with Electron and Node.js. It equips AI mo
-> L23: - **Flexible model & GPU support:** Run **local LLMs** (bundled `llama.cpp`, Ollama, LM Studio), **remote Google Co
+> L3: **BLACKICE is an open-source Windows AI agent. It lets Gemini, ChatGPT, or Claude use your PC's browser, files, and 
+> L34: BLACKICE connects to outside assistants over **MCP (Model Context Protocol)**, an open protocol that lets one progr
+> L38: - **Bring the model you already use.** Signed-in Codex or Claude Code accounts, API keys for OpenAI, Anthropic, Gem
 
 ## 星数曲线
 
 ```mermaid
 xychart-beta
-    title "MoonlightClarity/BLACKICE 星数(近 4 点)"
-    x-axis ["2026-12-18", "2026-12-19", "2026-12-22", "2026-12-28"]
+    title "MoonlightClarity/BLACKICE 星数(近 5 点)"
+    x-axis ["2026-12-18", "2026-12-19", "2026-12-22", "2026-12-28", "2026-12-29"]
     y-axis "stars" 10 --> 20
-    line [11, 13, 18, 19]
+    line [11, 13, 18, 19, 19]
 ```
 
-2026-12-18 11 → 2026-12-28 19（+8）
+2026-12-18 11 → 2026-12-29 19（+8）
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-18 · 置信度 high · 依据 README sha `c1686f4deaee` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-29 · 置信度 mid · 依据 README sha `cdbcf7c21966` · [字段定义](../../DATASET.md)*

@@ -2,9 +2,9 @@
 
 ⭐ 15 · TypeScript · Apache-2.0 · 推送 2026-12-27 · [GitHub](https://github.com/samthaka/matchcv) · 个人维护
 
-**面向求职者的简历构建与职位描述匹配平台**
+**求职者简历构建与职位描述匹配平台**
 
-npm workspaces 单仓项目，含 React 前端与 Express API。提供邮箱注册登录（JWT、速率限制）、简历文件解析（PDF/DOCX，Gemini 生成结构化草稿）、ATS 检查、模板管理与可选文本 PDF 导出。职位匹配流程由 Groq 做首轮需求抽取与加权覆盖评分，低置信时转交 Gemini 生成关键词缺口与要点改写建议，并生成含重算分数的定制简历预览。需本地 MongoDB、Gemini/Groq API key；暂无 Redis 缓存与分析功能。
+npm workspaces 单仓项目，含 React 前端与 Express API。核心功能：解析上传的 PDF/DOCX 简历并经 Gemini 生成结构化草稿；内置模板与 ATS 检查的简历编辑器，支持导出可选择文本的 PDF；职位匹配由 Groq 做首轮需求抽取与加权覆盖打分，低置信时转 Gemini 生成改写建议，输出 matchScore 与拟议简历。运行需 Node 20.19+、本地 MongoDB 与 Redis，并配置 GEMINI/GROQ API key；上传文件在内存处理不落盘。
 
 ## 筛选速览
 
@@ -20,16 +20,16 @@ npm workspaces 单仓项目，含 React 前端与 Express API。提供邮箱注�
 
 ## 能力要点
 
-- Groq 首轮评分 + Gemini 二阶段建议的双模型匹配流程
-- 解析 PDF/DOCX 简历并由 Gemini 生成结构化草稿，文件不落盘
-- 内置 O*NET 派生技术技能分类及幂等同步脚本
-- 支持定制模板与可选文本 PDF 导出
+- PDF/DOCX 简历解析，Gemini 生成结构化草稿，文件内存处理不存储
+- Groq 首轮 + Gemini 兜底的两段式职位匹配与加权覆盖率打分
+- 内置模板、ATS 检查与可选择文本 PDF 导出
+- O*NET 派生技能分类库及幂等同步脚本，Groq 可自动补充条目
 
 ## 适用场景
 
-- 生成 ATS 友好格式的简历 PDF
-- 将简历与职位描述比对，找出缺失关键词
-- 基于 AI 改写要点生成针对岗位的定制简历版本
+- 将简历与职位描述对比，找出缺失关键词并改写要点
+- 用模板编辑并导出 ATS 友好的简历 PDF
+- 聚合公开招聘数据查看热门技能趋势
 
 ## 场景标签
 
@@ -38,21 +38,21 @@ npm workspaces 单仓项目，含 React 前端与 Express API。提供邮箱注�
 ## 证据(README 行号)
 
 > L3: MatchCV is an AI-powered resume matching and analytics platform. This repository
-> L118: saved `resumeId` and raw `jobDescriptionText`. Groq performs the first pass:
-> L44: Resume parsing also requires a Google AI Studio Gemini API key in
+> L85: PDF is recommended for ATS-friendly sharing. The API extracts text, sends it to
+> L122: saved `resumeId` and raw `jobDescriptionText`. Groq performs the first pass:
 
 ## 星数曲线
 
 ```mermaid
 xychart-beta
     title "samthaka/matchcv 星数(近 2 点)"
-    x-axis ["2026-12-05", "2026-12-28"]
+    x-axis ["2026-12-05", "2026-12-29"]
     y-axis "stars" 14 --> 16
     line [15, 15]
 ```
 
-2026-12-05 15 → 2026-12-28 15（+0）
+2026-12-05 15 → 2026-12-29 15（+0）
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-05 · 置信度 high · 依据 README sha `0e95c724cf94` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-29 · 置信度 high · 依据 README sha `4c82636a7f42` · [字段定义](../../DATASET.md)*

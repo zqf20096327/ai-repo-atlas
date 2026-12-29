@@ -46,12 +46,12 @@ Kompass 是 EMOS（Embodied Operating System）的导航层，面向真实环境
 ```mermaid
 xychart-beta
     title "automatika-robotics/kompass 星数(近 2 点)"
-    x-axis ["2026-11-29", "2026-12-28"]
+    x-axis ["2026-11-30", "2026-12-29"]
     y-axis "stars" 38 --> 40
     line [39, 39]
 ```
 
-2026-11-29 39 → 2026-12-28 39（+0）
+2026-11-30 39 → 2026-12-29 39（+0）
 
 
 ---

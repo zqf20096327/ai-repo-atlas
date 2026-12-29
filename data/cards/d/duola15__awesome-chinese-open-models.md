@@ -45,13 +45,13 @@ OpenModelMap 维护的开源模型索引清单，自动从 HuggingFace、ModelSc
 
 ```mermaid
 xychart-beta
-    title "duola15/awesome-chinese-open-models 星数(近 5 点)"
-    x-axis ["2026-11-29", "2026-11-30", "2026-12-10", "2026-12-21", "2026-12-28"]
-    y-axis "stars" 22 --> 27
-    line [23, 24, 25, 26, 26]
+    title "duola15/awesome-chinese-open-models 星数(近 4 点)"
+    x-axis ["2026-11-30", "2026-12-10", "2026-12-21", "2026-12-29"]
+    y-axis "stars" 23 --> 27
+    line [24, 25, 26, 26]
 ```
 
-2026-11-29 23 → 2026-12-28 26（+3）
+2026-11-30 24 → 2026-12-29 26（+2）
 
 
 ---

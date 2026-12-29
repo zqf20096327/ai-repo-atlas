@@ -2,9 +2,9 @@
 
 ⭐ 16 · C# · Apache-2.0 · 推送 2026-12-23 · [GitHub](https://github.com/Novior-dev/MentorAgent) · [官网](https://mentoragent.net/) · 组织维护
 
-**为 .NET 应用接入 AI agent 的框架：方法变工具并带权限与人工确认**
+**.NET 库：把 C# 方法变成带角色与人工确认的 AI 工具**
 
-基于 Microsoft Agent Framework 的 .NET 库，将应用中的方法注册为 agent 可调用的工具，附带角色权限检查与用户在聊天组件中确认后执行的人工介入机制。提供 Blazor/MAUI 现成聊天组件，也可通过 SignalR、SSE、MCP 或 A2A 接入任意前端；支持任何实现 IChatClient 的提供方（Azure OpenAI、OpenAI、Ollama 等），并可用 YAML 声明式定义专家 agent。以 NuGet 包分发，Apache-2.0 许可。
+MentorAgent 是一个开源 .NET 库，将应用中的 C# 方法注册为 AI agent 可调用的工具，并在每个方法上声明允许的角色与是否需用户确认，校验在应用层而非提示词中执行。内置 Blazor/MAUI 聊天组件，其他前端可经 SignalR、SSE 接入，外部 agent 经 MCP、A2A 访问同一工具并受相同规则约束；确认类操作对 MCP/A2A 调用方不开放。许可与拒绝决策可通过 IMentorActionObserver 记录用于审计。基于 Microsoft Agent Framework 构建，要求 .NET 10 与 IChatClient 模型后端。
 
 ## 筛选速览
 
@@ -20,16 +20,16 @@
 
 ## 能力要点
 
-- 方法→工具注册，带角色检查与人工确认（human-in-the-loop）
-- Blazor/MAUI 现成聊天组件，SignalR/SSE/MCP/A2A 接任意前端
-- 兼容任何 IChatClient 提供方（Azure OpenAI/OpenAI/Ollama 等）
-- YAML 声明式定义专家 agent 的独立包
+- C# 方法经 [MentorAction] 声明变为 agent 工具，附带角色与确认规则
+- 角色双重校验：工具仅向持有角色的登录用户提供，调用前再校验一次
+- 写操作默认等待用户在聊天中确认；MCP/A2A 调用方无法确认则不暴露
+- 同一 AddMentorAgent() 配置多 agent 团队、RAG、记忆与成本控制
 
 ## 适用场景
 
-- 在 Blazor 或 MAUI 应用里加一个能调用业务方法的 AI 助手
-- 让敏感操作（如取消订单）只对特定角色开放并需用户确认
-- 把现有 Web API 或后端封装为 MCP server 或 A2A agent
+- 在企业 .NET 应用中让 AI 助手按用户角色操作业务方法
+- 对 AI 会改数据的操作要求人工确认并留存审计记录
+- 用同一套工具同时服务内嵌聊天组件与外部 agent（MCP/A2A）
 
 ## 场景标签
 
@@ -37,21 +37,22 @@
 
 ## 证据(README 行号)
 
-> L7: Add AI agents to your .NET app: your methods become tools with role checks and human confirmation.
-> L9: Built on Microsoft Agent Framework, with any provider that offers an `IChatClient`: Azure OpenAI, OpenAI, Ollama and
+> L13: MentorAgent is an open-source .NET library that puts AI agents inside your applications, under your rules: your C#
+> L42: MentorAgent is built on Microsoft Agent Framework, which gives agents, workflows and the protocols. MentorAgent add
+> L64: dotnet add package Novior.MentorAgent
 
 ## 星数曲线
 
 ```mermaid
 xychart-beta
     title "Novior-dev/MentorAgent 星数(近 2 点)"
-    x-axis ["2026-11-29", "2026-12-28"]
+    x-axis ["2026-11-30", "2026-12-29"]
     y-axis "stars" 15 --> 17
     line [16, 16]
 ```
 
-2026-11-29 16 → 2026-12-28 16（+0）
+2026-11-30 16 → 2026-12-29 16（+0）
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-11-01 · 置信度 high · 依据 README sha `4fee90a09eb1` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-29 · 置信度 high · 依据 README sha `43e85cf02a42` · [字段定义](../../DATASET.md)*

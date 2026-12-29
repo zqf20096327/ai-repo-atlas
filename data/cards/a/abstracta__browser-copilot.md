@@ -44,13 +44,13 @@
 
 ```mermaid
 xychart-beta
-    title "abstracta/browser-copilot 星数(近 2 点)"
-    x-axis ["2026-12-17", "2026-12-28"]
+    title "abstracta/browser-copilot 星数(近 3 点)"
+    x-axis ["2026-12-17", "2026-12-28", "2026-12-29"]
     y-axis "stars" 147 --> 150
-    line [148, 149]
+    line [148, 149, 149]
 ```
 
-2026-12-17 148 → 2026-12-28 149（+1）
+2026-12-17 148 → 2026-12-29 149（+1）
 
 
 ---

@@ -2,9 +2,9 @@
 
 ⭐ 16 · Python · MIT · 推送 2026-12-22 · [GitHub](https://github.com/Raff-dev/goose) · 个人维护
 
-**LLM agent 测试调试库：会话场景测试+追踪+实时聊天**
+**面向开发者的 LLM agent 对话式测试与调试库**
 
-以 Python 库、CLI 和 Web 仪表盘三种形式提供的 LLM agent 测试与调试工具：通过 goose init 生成 gooseapp 脚手架，接入用户真实的 query 函数，用 goose.case 编写自然语言期望与工具调用断言的测试用例，记录完整执行轨迹（消息、工具调用、输出、校验结果）。框架无关为默认路径，另提供 LangChain/LangGraph 集成文档；仪表盘支持实时对话调试与热重载。pip 安装，浏览器 UI 需另装 npm 包。MIT 许可。
+Goose 是 Python 库、CLI 与 Web 仪表盘的组合，用于测试和调试 LLM agent：用户将 Goose 指向自己的 query 函数，用 goose.case(...) 编写测试，通过自然语言期望描述验证 agent 行为，断言工具调用结果，并检查消息、工具调用、工具输出与验证结果的完整执行轨迹。仪表盘支持运行与排队测试、调用工具、与 agent 实时聊天，提供热重载。提供框架无关路径与 LangChain/LangGraph 集成两种路径。
 
 ## 筛选速览
 
@@ -20,20 +20,21 @@
 
 ## 能力要点
 
-- 自然语言期望描述与工具调用断言两类校验
-- 完整执行轨迹记录（消息/工具调用/输出/校验结果）
-- 仪表盘实时对话与热重载
-- 框架无关接入，另提供 LangChain/LangGraph 集成
+- 自然语言期望描述用于验证 agent 行为
+- 工具调用断言与完整执行轨迹检查
+- 仪表盘内实时聊天与热重载
+- 提供 goose init 脚手架生成 gooseapp/ 目录结构
 
 ## 适用场景
 
-- 为已有 LLM agent 写可重复的会话场景测试
-- 调试时在仪表盘中实时对话并热重载迭代 agent
-- 校验 agent 的工具调用行为而非仅回复文本
+- 为 LLM agent 编写可重复的对话式测试用例
+- 开发过程中在仪表盘与 agent 实时对话迭代
+- 检查 agent 实际调用了哪些工具及其输出
+- 在既有 Python 应用或 LangChain agent 上集成测试
 
 ## 场景标签
 
-`模型评测` `LLM 可观测性` · 领域:评测与运维
+`模型评测` · 领域:评测与运维
 
 ## 证据(README 行号)
 
@@ -45,13 +46,13 @@
 ```mermaid
 xychart-beta
     title "Raff-dev/goose 星数(近 2 点)"
-    x-axis ["2026-11-29", "2026-12-28"]
+    x-axis ["2026-11-30", "2026-12-29"]
     y-axis "stars" 15 --> 17
     line [16, 16]
 ```
 
-2026-11-29 16 → 2026-12-28 16（+0）
+2026-11-30 16 → 2026-12-29 16（+0）
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-10-30 · 置信度 mid · 依据 README sha `e3c18bd6946a` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-29 · 置信度 high · 依据 README sha `73411d419253` · [字段定义](../../DATASET.md)*

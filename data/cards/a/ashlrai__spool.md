@@ -42,6 +42,18 @@ Spool 是一个本地优先的开源工具（Rust 编写，Tauri 桌面应用）
 > L147: |Agents|Claude Code, Codex, Grok Build, Devin and Antigravity. By their name also Muse Code, Grok Build's former C
 > L151: |Models at home|Ollama, and anything that speaks the OpenAI protocol, such as LM Studio or vLLM|
 
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "ashlrai/spool 星数(近 2 点)"
+    x-axis ["2026-12-28", "2026-12-29"]
+    y-axis "stars" 7 --> 9
+    line [8, 8]
+```
+
+2026-12-28 8 → 2026-12-29 8（+0）
+
 
 ---
 *卡片 v1 · prompt 1.4 · 生成 2026-12-27 · 置信度 high · 依据 README sha `627d03a2a08b` · [字段定义](../../DATASET.md)*

@@ -2,9 +2,9 @@
 
 ⭐ 16 · TypeScript · MIT · 推送 2026-12-23 · [GitHub](https://github.com/AliceLJY/recallnest) · [官网](https://aliceljy.github.io/recallnest/) · 个人维护 · 中文 README
 
-**给各类 AI 客户端共享的本地长期记忆层**
+**MCP 客户端共享本地记忆层：跨终端存取可复用上下文**
 
-基于 LanceDB 的本地优先共享记忆系统：通过 MCP(stdio) 与 HTTP API 两种通道，让 Claude Code、Codex、Kimi、Antigravity 等编码 agent 读写同一份记忆库。提供 6 通道混合检索（向量+BM25+多层折叠+知识图谱，默认仅向量）、会话 checkpoint/resume、三层会话蒸馏、记忆衰减与演进、4 级隐私分层、写入门控与记忆 lint。图像仅存可寻址引用不入库；HTTP API 默认仅绑 127.0.0.1，跨机经 SSH 或只读网关共享。以 Claude Code 插件或 npm/源码方式安装。
+本地优先的记忆系统，以 LanceDB 为存储，将分散在各编码代理窗口中的对话上下文转为可复用知识，供所有支持 MCP 的客户端共享读写。提供 MCP（stdio）与 HTTP API 双接口，内置 6 通道混合检索（默认仅向量）、会话检查点恢复、三层压缩蒸馏、记忆演化与 4 级隐私分层。默认配置下对话转录不再入库，原始会话需另行索引或交给专用会话搜索工具；HTTP API 仅绑定本地，跨机访问需通过只读网关与隧道。
 
 ## 筛选速览
 
@@ -13,47 +13,47 @@
 | AI 角色 | `ai-ecosystem` | LLM/agent 周边工具 |
 | 许可风险 | `permissive` | MIT |
 | 部署形态 | `library` | 以包/库形式分发 |
-| 模型依赖 | locked-api |  |
+| 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |
 | 安装摩擦 | `low` | 无编译、无系统依赖或容器化 |
 | 成熟度 | — | 结构信号不足 |
 
 ## 能力要点
 
-- 单份 LanceDB 存储被多个终端/机器上的 MCP 客户端共享读写
-- 6 通道混合检索（向量/BM25/L0-L2 多向量/知识图谱 PPR），默认向量模式
-- 记忆生命周期管理：Weibull 衰减、证据晋升、矛盾/重复检测、离线整理(dream)
-- 4 级隐私分层与级联遗忘；图像只存可寻址引用，不产生模型调用与向量存储
+- LanceDB 共享索引，MCP（stdio）+ HTTP API 双接口
+- 6 通道混合检索：向量 + BM25 + 多向量 + 知识图谱 PPR（BM25/图默认关闭）
+- 记忆演化：衰减评分、晋升门控、冲突合并与 4 级隐私分层
+- CC 插件一条命令接入 Claude Code，支持 ssh 共享远程存储
 
 ## 适用场景
 
-- 让多个编码 agent 跨窗口、跨机器共享同一份项目记忆
-- 会话退出时 checkpoint、重启时恢复上下文
-- 手机端 AI 应用经只读网关查询同一记忆库
-- 从 Claude Code/ChatGPT/Slack 等导入历史对话并索引
+- 让 Claude Code 与 Codex、Kimi 等多个编码代理共享同一份项目记忆
+- 跨窗口/跨机器恢复上次会话的调试决策与项目配置
+- 把多个来源的对话历史导入并整理为可检索的长期记忆
+- 手机端 AI 应用通过只读网关读取本地记忆
 
 ## 场景标签
 
-`Agent 记忆` · 领域:Agent 开发
+`Agent 记忆` `RAG` · 领域:Agent 开发
 
 ## 证据(README 行号)
 
-> L3: **Shared Memory Layer for Every AI Client — CLI agents, desktop apps, your own scripts**
-> L64: |**Shared Index**|One LanceDB store shared by every terminal that speaks MCP|
-> L146: |Run a local command (CLI agent)|**MCP over stdio**|Claude Code, Codex, Kimi, Antigravity|
+> L7: A local-first memory system backed by LanceDB that turns scattered conversation history into reusable knowledge — sh
+> L23: RecallNest is **one LanceDB-backed memory layer that all of them read and write**. Context stored in one window is 
+> L65: |**Dual Interface**|MCP (stdio) for CLI tools + HTTP API for custom agents|
 
 ## 星数曲线
 
 ```mermaid
 xychart-beta
     title "AliceLJY/recallnest 星数(近 3 点)"
-    x-axis ["2026-11-29", "2026-12-18", "2026-12-28"]
+    x-axis ["2026-11-30", "2026-12-18", "2026-12-29"]
     y-axis "stars" 14 --> 17
     line [15, 16, 16]
 ```
 
-2026-11-29 15 → 2026-12-28 16（+1）
+2026-11-30 15 → 2026-12-29 16（+1）
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-10-31 · 置信度 high · 依据 README sha `eedf8761cf82` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-29 · 置信度 high · 依据 README sha `4a3e7fd19b52` · [字段定义](../../DATASET.md)*

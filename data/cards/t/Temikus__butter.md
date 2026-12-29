@@ -2,9 +2,9 @@
 
 ⭐ 16 · Go · Apache-2.0 · 推送 2026-12-25 · [GitHub](https://github.com/Temikus/butter) · [官网](https://butterproxy.org/) · 个人维护
 
-**Go 编写的 AI 代理网关：统一 OpenAI 兼容 API 接入多家供应商**
+**为应用接入多家 AI 供应商的 OpenAI 兼容代理网关**
 
-用 Go 实现的 AI 代理网关，部署在应用与 AI 供应商之间，提供统一的 OpenAI 兼容 API，支持 11 家供应商（OpenAI、Anthropic、AWS Bedrock、Azure OpenAI、Gemini、OpenRouter、Groq、Mistral、Together.ai、Fireworks、Perplexity），并做 Anthropic/Gemini 格式互转。功能包括多供应商路由与优先级/轮询策略、加权密钥轮换、自动故障转移与指数退避重试、响应缓存、配置热重载，以及通过 WASM 沙箱插件机制（Extism/wazero）扩展限流、请求日志、Prometheus 指标、分布式追踪和提示注入防护。通过 GitHub Releases 二进制或源码构建安装，Apache 2.0 许可。
+Go 编写的 AI 代理网关，部署在应用与 AI 供应商之间，提供统一的 OpenAI 兼容 API（chat/completions、embeddings、models）及 Anthropic Messages API。支持 12 家供应商的多路由、加权密钥轮换、故障转移与指数退避重试；通过 Extism/wazero 加载 WASM 插件沙箱，内置提示注入防护插件、限流、日志、Prometheus 指标与分布式追踪；支持配置热重载、应用级密钥的用量追踪与按密钥限流。需 Go 1.26+ 从源码构建或下载发布二进制。
 
 ## 筛选速览
 
@@ -20,17 +20,17 @@
 
 ## 能力要点
 
-- 11 家 AI 供应商的统一 OpenAI 兼容 API 与格式互转
-- 多供应商路由、加权密钥轮换、自动故障转移与重试
-- WASM 沙箱插件系统（Extism/wazero，零 CGo），内置限流/日志/指标/追踪/提示注入防护插件
-- 应用密钥体系：按密钥用量追踪、撤销/轮换/过期与作用域限制
+- 统一 OpenAI 兼容 API 接入 12 家供应商，支持优先级/轮询路由与故障转移
+- WASM 插件沙箱（Extism/wazero，零 CGo），内置约 60 类提示注入模式防护插件
+- 应用密钥（btr_ 前缀）实现按密钥用量追踪、限流、作用域与审计日志
+- 配置热重载（mtime 轮询、原子切换）与响应缓存（LRU 或 Redis）
 
 ## 适用场景
 
-- 在多个 AI 供应商之间做统一接入与故障转移
-- 管理多把 API 密钥并按权重轮换与限额
-- 通过插件对请求做提示注入防护、限流与审计
-- 让现有 OpenAI SDK 客户端换 base URL 即切换后端
+- 为应用统一接入多家 LLM 供应商并做密钥管理与故障转移
+- 在网关层拦截提示注入请求并记录审计日志
+- 追踪各应用密钥的请求与 token 消耗
+- 在负载均衡后按 IP 限流并配置可信代理
 
 ## 场景标签
 
@@ -39,21 +39,20 @@
 ## 证据(README 行号)
 
 > L7: A blazingly fast AI proxy gateway written in Go. Butter sits between your application and AI providers, offering a u
-> L12: Your App ──▶ Butter ──▶ OpenAI / Anthropic / Bedrock / Gemini / Groq / Mistral / ...
-> L14:                 ├── Unified OpenAI-compatible API
+> L24: - **12 providers**: OpenAI, Anthropic, AWS Bedrock, Azure OpenAI, Gemini, Google Cloud Vertex AI, OpenRouter, Groq,
 
 ## 星数曲线
 
 ```mermaid
 xychart-beta
     title "Temikus/butter 星数(近 2 点)"
-    x-axis ["2026-11-29", "2026-12-28"]
+    x-axis ["2026-11-30", "2026-12-29"]
     y-axis "stars" 15 --> 17
     line [16, 16]
 ```
 
-2026-11-29 16 → 2026-12-28 16（+0）
+2026-11-30 16 → 2026-12-29 16（+0）
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-10-30 · 置信度 high · 依据 README sha `4efe8cdb6065` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-29 · 置信度 high · 依据 README sha `ddc31a6db0f8` · [字段定义](../../DATASET.md)*

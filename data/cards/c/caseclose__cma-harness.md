@@ -2,9 +2,9 @@
 
 ⭐ 16 · Python · 推送 2026-11-18 · [GitHub](https://github.com/caseclose/cma-harness) · [官网](https://caseclose.github.io/cma-harness/) · 组织维护 · 中文 README
 
-**面向长程多模态理解/生成/编辑的记忆中心 agent 及其基准**
+**面向多模态长程任务的记忆型 Agent 及其评测基准**
 
-研究项目：提出以记忆为中心的多模态 agent（CMA），将视觉历史外化为情景视觉记忆（EVM），由 CoRE 引擎做跨轮选择性检索，由多模态执行控制器（MEC）路由理解/生成/编辑/组合/纯对话等任务，并以统一场景引擎生成带检索标注的多轮对话支持 SFT/RL 训练。同一认知结构实例化为工具增强的多会话部署 harness。附带 M2CA-Bench 基准（100 会话×20 轮共 2,000 轮，4 个难度层）。README 阶段代码与数据集尚未发布，仅含论文/演示链接与结果表格。来自北京大学与腾讯微信视觉团队，部分架构已在微信小微 Agent 灰测。
+北大与腾讯微信视觉合作的学术项目：将视觉历史外化为情景视觉记忆（EVM），由认知检索引擎（CoRE）按当前对话轮选择性检索视觉片段，多模态执行控制器（MEC）判定每轮任务类型并路由到理解、生成、编辑或组合。配套 M2CA-Bench 基准（100 会话×20 轮、8 领域、4 难度层级、含难负样本设计）与 Unified Scenario Engine 训练数据管线。已发布研究代码（训练启动器、奖励函数、推理服务、评测脚本）；基准、训练数据与模型检查点声明待论文接收后公开。部分架构已上线微信小微 Agent 灰测。
 
 ## 筛选速览
 
@@ -20,39 +20,39 @@
 
 ## 能力要点
 
-- 情景视觉记忆（EVM）外化视觉历史并做选择性跨轮检索
-- MEC 控制器按轮次路由理解/生成/编辑/组合/对话任务
-- M2CA-Bench：100 会话×20 轮（2,000 轮）、8 领域、4 难度层
-- 统一场景引擎生成带检索标注的多轮对话，支持 SFT 与 RL
+- 情景视觉记忆（EVM）+ 选择性跨轮检索降低视觉 token 开销
+- MEC 控制器按轮判定理解/生成/编辑/组合任务并路由
+- M2CA-Bench：2,000 轮评测集，含难负样本与三档子集
+- 研究代码含训练启动器、奖励函数、推理服务与评测脚本
 
 ## 适用场景
 
-- 长程多模态对话中做跨轮一致的图像生成与编辑
-- 评估多模态 agent 的长程检索与 grounding 能力
-- 参考其记忆外化与选择性检索机制构建自己的多模态 agent
+- 构建带视觉记忆的多轮多模态对话/编辑会话
+- 评测 Agent 的长程多模态检索与跨轮一致性
+- 复现/扩展多轮对话数据生成与 RL 训练流程
 
 ## 场景标签
 
-`模型评测` `图像生成` `多模态` `Agent 记忆` · 领域:Agent 开发
+`模型评测` `多模态` `图像生成` `强化学习` · 领域:评测与运维
 
 ## 证据(README 行号)
 
-> L45: We introduce a **memory-centric multimodal agent** that externalizes visual history into **Episodic Visual Memory (
-> L102: - **Structured visual memory** — incoming and generated images are compressed into captions, tags, thumbnails, and
-> L104: - **Executive task control** — the *Multimodal Executive Controller (MEC)* infers whether a turn requires understa
+> L47: We introduce a **memory-centric multimodal agent** that externalizes visual history into **Episodic Visual Memory (
+> L105: - **Selective cross-turn retrieval** — the *Cognitive Retrieval Engine (CoRE)* selects only the visual episodes re
+> L111: The **Multi-turn Context Agent Benchmark (M2CA-Bench)** is a held-out evaluation set of **100 sessions × 20 turns 
 
 ## 星数曲线
 
 ```mermaid
 xychart-beta
     title "caseclose/cma-harness 星数(近 2 点)"
-    x-axis ["2026-11-29", "2026-12-28"]
+    x-axis ["2026-11-30", "2026-12-29"]
     y-axis "stars" 15 --> 17
     line [16, 16]
 ```
 
-2026-11-29 16 → 2026-12-28 16（+0）
+2026-11-30 16 → 2026-12-29 16（+0）
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-10-31 · 置信度 mid · 依据 README sha `bd0cf6ccf764` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-29 · 置信度 high · 依据 README sha `acfc9a7b252a` · [字段定义](../../DATASET.md)*

@@ -44,13 +44,13 @@
 
 ```mermaid
 xychart-beta
-    title "cahya-wirawan/rwkv-tokenizer 星数(近 2 点)"
-    x-axis ["2026-11-29", "2026-12-28"]
+    title "cahya-wirawan/rwkv-tokenizer 星数(近 3 点)"
+    x-axis ["2026-11-30", "2026-12-28", "2026-12-29"]
     y-axis "stars" 54 --> 57
-    line [55, 56]
+    line [55, 56, 56]
 ```
 
-2026-11-29 55 → 2026-12-28 56（+1）
+2026-11-30 55 → 2026-12-29 56（+1）
 
 
 ---

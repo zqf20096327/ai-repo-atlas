@@ -45,13 +45,13 @@ omp.nvim 是连接 Neovim 编辑器与 Oh My Pi (OMP) 编码 agent 的集成桥�
 
 ```mermaid
 xychart-beta
-    title "rauls-kjarners/omp.nvim 星数(近 3 点)"
-    x-axis ["2026-11-29", "2026-11-30", "2026-12-28"]
-    y-axis "stars" 26 --> 29
-    line [27, 28, 28]
+    title "rauls-kjarners/omp.nvim 星数(近 2 点)"
+    x-axis ["2026-11-30", "2026-12-29"]
+    y-axis "stars" 27 --> 29
+    line [28, 28]
 ```
 
-2026-11-29 27 → 2026-12-28 28（+1）
+2026-11-30 28 → 2026-12-29 28（+0）
 
 
 ---

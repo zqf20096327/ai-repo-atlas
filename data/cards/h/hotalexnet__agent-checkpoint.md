@@ -1,10 +1,10 @@
 # hotalexnet/agent-checkpoint
 
-⭐ 15 · Python · MIT · 推送 2026-12-16 · [GitHub](https://github.com/hotalexnet/agent-checkpoint) · 个人维护 · 中文 README
+⭐ 15 · Python · MIT · 推送 2026-12-16 · [GitHub](https://github.com/hotalexnet/agent-checkpoint) · 个人维护
 
-**给编程 agent 用的仓库级会话检查点与交接工具**
+**让编码 agent 在会话/机器/模型间交接工作的检查点工具**
 
-提供两个自包含技能 repo-checkpoint 与 repo-resume：会话结束时在 .agents/checkpoints/ 下生成 Markdown 交接文档（目标、决策、当前状态、验证、下一步），下次会话读取该文档、Git 状态与分支并恢复工作线。格式与工具无关，Codex、Claude Code、opencode 等可读写 Markdown 的 agent 均可跨会话、跨机器、跨模型交接。内置 30 天过期、活跃通道原子更新、常见凭据脱敏、结构校验（可拒绝未填 TODO）。要求 Python 3、Git 与 Bash，限制：脚手架不自动总结对话，交接质量取决于填写内容。
+为 Git 仓库内的编码 agent 提供本地检查点与恢复能力：save_checkpoint.py 生成带分支与 commit 记录的 Markdown 交接文件到 .agents/checkpoints/，resume_snapshot.py 读取当前交接、Git 状态与近期提交并做结构/过期/凭据校验。脚本仅需 Python 标准库，不调用模型 API、不自动总结对话。支持按 lane 分隔、每 lane 锁防冲突、30 天默认过期、常见凭据脱敏与原子写入，交接文件为普通 Markdown，可纳入正常 Git 工作流。
 
 ## 筛选速览
 
@@ -20,39 +20,38 @@
 
 ## 能力要点
 
-- 生成 Markdown 交接文档，跨 agent、跨会话、跨机器、跨模型恢复
-- 活跃通道 --current 原子更新，恢复时优先读取
-- 常见密码/令牌/API key/私钥等凭据脱敏
-- validate/--strict 校验 frontmatter、过期与未填 TODO，prune 清理快照
+- 纯 Markdown 交接文件，跨 Codex/Claude Code/OpenCode 等工具与跨机器可用
+- 脚本只用 Python 标准库，不调用模型 API
+- validate 校验 frontmatter、凭据、过期与 commit，publish 原子替换并保留 .bak 备份
+- per-lane 锁串行化写入，冲突时以退出码 2 拒绝发布
 
 ## 适用场景
 
-- 中断的编程会话下次继续同一工作线
-- 换模型或换 agent 工具后恢复上下文
-- 多机器间通过 Git 提交交接文档续做任务
-- 团队共享或通过 .gitignore 私有化交接文档
+- 在 Codex 中结束会话后由 Claude Code 接续同一仓库工作
+- 在另一台机器上克隆仓库后恢复上一个 agent 的交接记录
+- 多任务并行时用 lane 分隔不同交接内容
 
 ## 场景标签
 
-`Agent 记忆` · 领域:Agent 开发
+`编码 Agent` · 领域:编码与开发
 
 ## 证据(README 行号)
 
-> L9: Repo-local continuity skills for coding agents. Save the goal, decisions, files,
-> L13: The checkpoint format is shared across Codex/OpenAI CLI, Claude Code, opencode,
+> L10: Codex, then pick up in Claude Code, Pi, OpenCode, or any tool that reads
+> L16: model API and do not summarize chats, plan tasks, or sync data.
 
 ## 星数曲线
 
 ```mermaid
 xychart-beta
     title "hotalexnet/agent-checkpoint 星数(近 3 点)"
-    x-axis ["2026-11-29", "2026-12-18", "2026-12-28"]
+    x-axis ["2026-11-30", "2026-12-18", "2026-12-29"]
     y-axis "stars" 13 --> 16
     line [14, 15, 15]
 ```
 
-2026-11-29 14 → 2026-12-28 15（+1）
+2026-11-30 14 → 2026-12-29 15（+1）
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-10-31 · 置信度 high · 依据 README sha `3b206e55839e` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-29 · 置信度 high · 依据 README sha `bcf30e0667b5` · [字段定义](../../DATASET.md)*

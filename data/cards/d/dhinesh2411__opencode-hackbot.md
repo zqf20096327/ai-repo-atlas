@@ -41,6 +41,18 @@
 > L27: |`agents/`|`bugbounty` playbook + `autonomous` + `bounty-{discover,testcase,exploit,advisor}`|
 > L49: - Linux/macOS (tested on Kali), `git`, `python3`, `node` + `npx`
 
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "dhinesh2411/opencode-hackbot 星数(近 2 点)"
+    x-axis ["2026-12-28", "2026-12-29"]
+    y-axis "stars" 2 --> 4
+    line [3, 3]
+```
+
+2026-12-28 3 → 2026-12-29 3（+0）
+
 
 ---
 *卡片 v1 · prompt 1.4 · 生成 2026-12-28 · 置信度 mid · 依据 README sha `93a08304b775` · [字段定义](../../DATASET.md)*

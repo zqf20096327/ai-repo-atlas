@@ -41,6 +41,18 @@
 > L62: - OpenAI-compatible server with chat, completions, embeddings, streaming and JSON schema.
 > L74: - macOS on Apple silicon is the only supported platform. Vulkan, CUDA and Windows are work in progress. The builds 
 
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "oy-ai/konyok 星数(近 2 点)"
+    x-axis ["2026-12-28", "2026-12-29"]
+    y-axis "stars" 12 --> 14
+    line [13, 13]
+```
+
+2026-12-28 13 → 2026-12-29 13（+0）
+
 
 ---
 *卡片 v1 · prompt 1.4 · 生成 2026-12-27 · 置信度 high · 依据 README sha `8cd2b4360b74` · [字段定义](../../DATASET.md)*

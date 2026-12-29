@@ -41,6 +41,18 @@
 > L29: AI-based analytical model and presents estimated next-number
 > L41: |Number Prediction|Generates estimated next-number signals based on available input data|
 
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "OutpostFinder/RobRun-Casino-Analyzer-AI-Roulette-Predictor 星数(近 2 点)"
+    x-axis ["2026-12-28", "2026-12-29"]
+    y-axis "stars" 33 --> 35
+    line [34, 34]
+```
+
+2026-12-28 34 → 2026-12-29 34（+0）
+
 
 ---
 *卡片 v1 · prompt 1.4 · 生成 2026-12-27 · 置信度 high · 依据 README sha `f0108838e098` · [字段定义](../../DATASET.md)*

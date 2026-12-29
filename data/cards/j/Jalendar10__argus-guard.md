@@ -41,6 +41,18 @@
 > L12: It is fine-tuned from an open 4B model under Apache-2.0 (see NOTICE) and runs on your own computer.
 > L82: result = check(text_from_user_or_tool)
 
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "Jalendar10/argus-guard 星数(近 2 点)"
+    x-axis ["2026-12-28", "2026-12-29"]
+    y-axis "stars" 4 --> 6
+    line [5, 5]
+```
+
+2026-12-28 5 → 2026-12-29 5（+0）
+
 
 ---
 *卡片 v1 · prompt 1.4 · 生成 2026-12-27 · 置信度 mid · 依据 README sha `4ad793ab5395` · [字段定义](../../DATASET.md)*

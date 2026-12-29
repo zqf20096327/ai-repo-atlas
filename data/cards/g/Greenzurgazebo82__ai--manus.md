@@ -44,13 +44,13 @@ README 描述 Manus 为一个自主 AI agent，以用户名义编写并执行脚
 
 ```mermaid
 xychart-beta
-    title "Greenzurgazebo82/ai--manus 星数(近 3 点)"
-    x-axis ["2026-11-29", "2026-11-30", "2026-12-28"]
-    y-axis "stars" 21 --> 97
-    line [91, 27, 27]
+    title "Greenzurgazebo82/ai--manus 星数(近 2 点)"
+    x-axis ["2026-11-30", "2026-12-29"]
+    y-axis "stars" 26 --> 28
+    line [27, 27]
 ```
 
-2026-11-29 91 → 2026-12-28 27（-64）
+2026-11-30 27 → 2026-12-29 27（+0）
 
 
 ---

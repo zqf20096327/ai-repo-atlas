@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "nagnitin/RIS_Channel_Estimation_MIMO 星数(近 2 点)"
-    x-axis ["2026-12-27", "2026-12-28"]
+    x-axis ["2026-12-27", "2026-12-29"]
     y-axis "stars" 3 --> 5
     line [4, 4]
 ```
 
-2026-12-27 4 → 2026-12-28 4（+0）
+2026-12-27 4 → 2026-12-29 4（+0）
 
 
 ---

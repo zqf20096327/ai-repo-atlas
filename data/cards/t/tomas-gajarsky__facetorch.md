@@ -44,13 +44,13 @@ facetorch 是一个用于人脸检测与分析的 Python 库，将社区开源�
 
 ```mermaid
 xychart-beta
-    title "tomas-gajarsky/facetorch 星数(近 3 点)"
-    x-axis ["2026-11-29", "2026-11-30", "2026-12-28"]
-    y-axis "stars" 613 --> 616
-    line [614, 615, 615]
+    title "tomas-gajarsky/facetorch 星数(近 2 点)"
+    x-axis ["2026-11-30", "2026-12-29"]
+    y-axis "stars" 614 --> 616
+    line [615, 615]
 ```
 
-2026-11-29 614 → 2026-12-28 615（+1）
+2026-11-30 615 → 2026-12-29 615（+0）
 
 
 ---

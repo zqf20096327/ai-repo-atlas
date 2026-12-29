@@ -44,13 +44,13 @@
 
 ```mermaid
 xychart-beta
-    title "grawwww-studio/comfyui-minimax-h3-sparse-attention 星数(近 3 点)"
-    x-axis ["2026-12-26", "2026-12-27", "2026-12-28"]
+    title "grawwww-studio/comfyui-minimax-h3-sparse-attention 星数(近 4 点)"
+    x-axis ["2026-12-26", "2026-12-27", "2026-12-28", "2026-12-29"]
     y-axis "stars" 4 --> 8
-    line [5, 6, 7]
+    line [5, 6, 7, 7]
 ```
 
-2026-12-26 5 → 2026-12-28 7（+2）
+2026-12-26 5 → 2026-12-29 7（+2）
 
 
 ---

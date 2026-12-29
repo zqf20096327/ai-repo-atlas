@@ -44,13 +44,13 @@
 
 ```mermaid
 xychart-beta
-    title "jfpereirasantos4-arch/ai-manus 星数(近 3 点)"
-    x-axis ["2026-11-29", "2026-11-30", "2026-12-28"]
-    y-axis "stars" 89 --> 146
-    line [142, 93, 93]
+    title "jfpereirasantos4-arch/ai-manus 星数(近 2 点)"
+    x-axis ["2026-11-30", "2026-12-29"]
+    y-axis "stars" 92 --> 94
+    line [93, 93]
 ```
 
-2026-11-29 142 → 2026-12-28 93（-49）
+2026-11-30 93 → 2026-12-29 93（+0）
 
 
 ---

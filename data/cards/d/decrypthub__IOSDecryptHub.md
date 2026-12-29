@@ -41,6 +41,18 @@ iOS 越狱环境下的运行时分析工具：手机端装 .deb 整包并勾选�
 > L18: - **专为 AI 设计**：`idh mcp` 暴露 **21 个稳定工具**（12 个设备/轨迹/技能工具 + 9 个共享 PC 侧 VMP 静态/反汇编/Unicorn 仿真/Oracle 验真 `vmp_*` 工具；底层覆
 > L66: idh status --json                                   # 查看连接与在线进程
 
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "decrypthub/IOSDecryptHub 星数(近 2 点)"
+    x-axis ["2026-12-28", "2026-12-29"]
+    y-axis "stars" 138 --> 140
+    line [139, 139]
+```
+
+2026-12-28 139 → 2026-12-29 139（+0）
+
 
 ---
 *卡片 v1 · prompt 1.4 · 生成 2026-12-27 · 置信度 high · 依据 README sha `17db5bec15e0` · [字段定义](../../DATASET.md)*

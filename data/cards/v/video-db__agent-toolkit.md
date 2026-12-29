@@ -46,12 +46,12 @@ video-db 面向 agent 的早期版本仓库，工作已转移至 VideoDB skills�
 ```mermaid
 xychart-beta
     title "video-db/agent-toolkit 星数(近 2 点)"
-    x-axis ["2026-11-29", "2026-12-28"]
+    x-axis ["2026-11-30", "2026-12-29"]
     y-axis "stars" 49 --> 51
     line [50, 50]
 ```
 
-2026-11-29 50 → 2026-12-28 50（+0）
+2026-11-30 50 → 2026-12-29 50（+0）
 
 
 ---

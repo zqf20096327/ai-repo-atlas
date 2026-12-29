@@ -46,12 +46,12 @@ Hugging Face 官方仓库，把 OpenClaw agent 以受保护的 Docker Space 形�
 ```mermaid
 xychart-beta
     title "huggingface/mlclaw 星数(近 2 点)"
-    x-axis ["2026-11-29", "2026-12-28"]
+    x-axis ["2026-11-30", "2026-12-29"]
     y-axis "stars" 11 --> 13
     line [12, 12]
 ```
 
-2026-11-29 12 → 2026-12-28 12（+0）
+2026-11-30 12 → 2026-12-29 12（+0）
 
 
 ---

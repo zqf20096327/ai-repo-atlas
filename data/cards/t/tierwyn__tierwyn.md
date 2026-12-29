@@ -42,6 +42,18 @@ Tierwyn 是一个面向个人的自托管 Web UI，驱动用户已安装并登�
 > L9: Tierwyn drives the agent CLIs you have installed and signed in to, so every model call goes through that CLI. It str
 > L20: **Fifteen CLI agents behind one picker:** Claude Code, Codex, Cursor, Grok Build, Qwen Code, Kimi Code, OpenCode, H
 
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "tierwyn/tierwyn 星数(近 2 点)"
+    x-axis ["2026-12-28", "2026-12-29"]
+    y-axis "stars" 2 --> 4
+    line [3, 3]
+```
+
+2026-12-28 3 → 2026-12-29 3（+0）
+
 
 ---
 *卡片 v1 · prompt 1.4 · 生成 2026-12-27 · 置信度 high · 依据 README sha `f3d140b25fa2` · [字段定义](../../DATASET.md)*

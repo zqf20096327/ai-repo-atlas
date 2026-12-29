@@ -45,12 +45,12 @@ optimi 提供 9 种现代优化器的 PyTorch 实现（AdamW、Lion、StableAdam
 ```mermaid
 xychart-beta
     title "warner-benjamin/optimi 星数(近 2 点)"
-    x-axis ["2026-11-29", "2026-12-28"]
+    x-axis ["2026-11-30", "2026-12-29"]
     y-axis "stars" 130 --> 132
     line [131, 131]
 ```
 
-2026-11-29 131 → 2026-12-28 131（+0）
+2026-11-30 131 → 2026-12-29 131（+0）
 
 
 ---

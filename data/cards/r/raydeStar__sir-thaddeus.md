@@ -2,9 +2,9 @@
 
 ⭐ 15 · C# · Apache-2.0 · 推送 2026-12-09 · [GitHub](https://github.com/raydeStar/sir-thaddeus) · [官网](https://github.com/raydeStar/sir-thaddeus/releases/latest) · 个人维护
 
-**Windows 本地优先 AI 助手工作区：自带模型、权限与记忆**
+**Windows 本地优先 AI 助手：给本地模型权限化工具与私有知识库**
 
-面向 Windows 个人用户的开源本地 AI 助手与 LLM agent 工作区，C#/.NET 运行时绑定 127.0.0.1，UI 与运行时间以轮换 bearer token 鉴权。接入 LM Studio、Ollama 或任意 OpenAI 兼容 /v1 端点；提供线程对话、带权限分组的 MCP 工具（Off/Ask/Always，Wiki 变更强制单次授权）、持久记忆、Markdown wiki、例程与逐轮 trace，支持急停。项目以可证伪实验方法度量 harness 对固定小模型的增益，发布含基准结果的研究报告。
+面向 Windows 的开源本地优先 AI 助手与工作区：接入 LM Studio、Ollama 或任意 OpenAI 兼容 /v1 端点，为本地模型提供 MCP 工具（按 Off/Ask/Always 策略审批）、持久记忆、Markdown wiki、例程与每轮 trace；敏感操作在执行前暂停并展示工具与参数供批准，运行时仅绑定 127.0.0.1 并轮换 bearer token，工具执行经独立 MCP 进程边界。项目同时内置 agent-harness 基准协议，用固定模型对比有/无 harness 的可验证任务得分。提供 Windows x64 ZIP 发布包，仅支持 Windows 10/11。
 
 ## 筛选速览
 
@@ -20,38 +20,40 @@
 
 ## 能力要点
 
-- 权限分组 Off/Ask/Always，Wiki 状态变更每次需新授权
-- 持久记忆 + Markdown wiki（版本历史、导入导出、AI 编辑）
-- 接入 LM Studio / Ollama / OpenAI 兼容端点，可完全离线运行
-- 注册式顺序实验协议与可复现的本地 agent harness 基准
+- MCP 工具按 Off/Ask/Always 分组审批，Wiki 变更强制逐次批准
+- 来源卡片展示标题、域名、片段并提供本地 trace 留痕
+- 每轮 trace、审计事件、诊断与紧急停止机制
+- 内置 agent-harness 基准：同一 1.2B 模型 4/20 raw → 15/20 harness
 
 ## 适用场景
 
-- 在 Windows 上运行本地模型并保留私有记忆与知识库
-- 在敏感工具（文件/网络/屏幕）执行前逐项审批
-- 复现小模型 + harness 的工程实验证据
+- 在本地离线运行带工具调用的私人 AI 助手
+- 对文件读取、联网搜索等敏感操作逐一审批
+- 建立带修订与检索的本地 Markdown 知识库
+- 在自己的机器上复现 agent harness 基准评测
 
 ## 场景标签
 
-`AI 助手` `模型评测` `Agent 记忆` · 领域:Agent 开发
+`AI 助手` `模型评测` · 领域:对话与助手
 
 ## 证据(README 行号)
 
-> L31: **Sir Thaddeus is an open-source, local-first AI assistant and local LLM agent
-> L34: give your model a private workspace: threaded chat, permissioned MCP tools,
+> L49: **Sir Thaddeus is an open-source, local-first AI assistant and local LLM agent
+> L52: give your model a private workspace: threaded chat, permissioned MCP tools,
+> L64: Sir Thaddeus tests a specific claim: **a fixed small model can complete more useful everyday work when it is given 
 
 ## 星数曲线
 
 ```mermaid
 xychart-beta
     title "raydeStar/sir-thaddeus 星数(近 2 点)"
-    x-axis ["2026-11-29", "2026-12-28"]
+    x-axis ["2026-11-30", "2026-12-29"]
     y-axis "stars" 14 --> 16
     line [15, 15]
 ```
 
-2026-11-29 15 → 2026-12-28 15（+0）
+2026-11-30 15 → 2026-12-29 15（+0）
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-10-30 · 置信度 high · 依据 README sha `9683ea5680d9` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-29 · 置信度 high · 依据 README sha `8c70147b2d4c` · [字段定义](../../DATASET.md)*

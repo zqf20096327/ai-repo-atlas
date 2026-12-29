@@ -41,6 +41,18 @@
 > L16: **With:** the memory files you choose are collected into one SQLite store, scanned before storing, and searchable t
 > L120: - SQLite with sqlite-vec holds text, vectors, provenance and tags.
 
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "aunysillyme-dev/shared-agent-memory 星数(近 2 点)"
+    x-axis ["2026-12-28", "2026-12-29"]
+    y-axis "stars" 4 --> 6
+    line [5, 5]
+```
+
+2026-12-28 5 → 2026-12-29 5（+0）
+
 
 ---
 *卡片 v1 · prompt 1.4 · 生成 2026-12-27 · 置信度 high · 依据 README sha `887ff8026ba5` · [字段定义](../../DATASET.md)*

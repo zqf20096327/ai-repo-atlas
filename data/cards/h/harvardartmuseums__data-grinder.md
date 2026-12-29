@@ -2,9 +2,9 @@
 
 ⭐ 17 · Python · 推送 2026-12-20 · [GitHub](https://github.com/harvardartmuseums/data-grinder) · 组织维护
 
-**将图像并行送入多个第三方视觉/LLM 服务提取元数据的脚本与 API 服务**
+**把图片批量送入多家视觉服务提取标签/人脸/文本/向量**
 
-哈佛艺术博物馆维护的 Python 脚本与 Flask 本地服务：输入 IIIF 兼容图像 URL，可选调用 HAM 颜色服务、哈希计算及 Clarifai、Imagga、Google Vision、Microsoft、AWS Rekognition 等视觉服务，加上 OpenAI/Anthropic/Google/Mistral/Qwen 等数十个 LLM 与视觉模型并行生成描述；ThreadPoolExecutor 并行调度，响应时间约等于最慢的单个模型。图像按尺寸分层缓存于本地或 S3。测试全部 mock 外部调用，无需凭据。
+Harvard Art Museums 提供的 Python 脚本与服务，将图像依次交给第三方计算机视觉服务处理，提取颜色、哈希、人脸、文本、标签、描述与图像嵌入；接入 Clarifai、Imagga、Google Vision、Microsoft Cognitive Services、AWS Rekognition 及多家 Bedrock/Gemini/Mistral 等模型。LLM 调用用 ThreadPoolExecutor 并行派发，嵌入结果以 base64 float32 返回，并按 token 配额做令牌桶限速。需配置各服务的 API key，部分列出的服务已标注弃用日期。
 
 ## 筛选速览
 
@@ -20,39 +20,39 @@
 
 ## 能力要点
 
-- 单一请求并行调用多个视觉服务与 LLM，含请求预算与超时控制
-- 图像分层缓存（本地目录或 S3 共享后端）
-- 支持 40+ 个服务/模型，涵盖面孔、文本、颜色、标签与图像描述
-- 单元测试全程 mock，外部 API 与 S3 调用不依赖凭据
+- 一次性接入约 40 个视觉/多模态服务，输出标签、人脸、文本、颜色与描述
+- 多个模型并行派发（ThreadPoolExecutor），响应时间约等于最慢模型
+- 图像缓存支持本地与 S3 双后端，多尺寸层级避免重复下载
+- 图像嵌入以 base64 float32 返回，并按 token/分钟配额自整定限速
 
 ## 适用场景
 
-- 馆藏图像批量提取颜色、标签、面孔与描述元数据
-- 同一图像对比多个 LLM/视觉模型的输出
-- 作为本地 Flask 服务集成到图像处理流水线
+- 为博物馆藏品图像批量生成标签、颜色与描述元数据
+- 用图像嵌入向量做相似检索与自然语言图片搜索
+- 对比多家视觉服务对同一图像的输出结果
 
 ## 场景标签
 
-`图像视频处理` · 领域:感知与多模态
+`语义搜索` · 领域:知识与检索
 
 ## 证据(README 行号)
 
 > L3: A simple script and service for running an image through third party computer vision services that extract faces, te
-> L75: ## Services Implemented
-> L123: ## LLM Dispatch
+> L100: HAM Color Service: extract colors
+> L178: Embedding models return a vector describing an image rather than text about it, for similarity search and, with a 
 
 ## 星数曲线
 
 ```mermaid
 xychart-beta
     title "harvardartmuseums/data-grinder 星数(近 2 点)"
-    x-axis ["2026-11-29", "2026-12-28"]
+    x-axis ["2026-11-30", "2026-12-29"]
     y-axis "stars" 16 --> 18
     line [17, 17]
 ```
 
-2026-11-29 17 → 2026-12-28 17（+0）
+2026-11-30 17 → 2026-12-29 17（+0）
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-10-29 · 置信度 mid · 依据 README sha `89d30333a5dc` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-29 · 置信度 high · 依据 README sha `db6aa0e08046` · [字段定义](../../DATASET.md)*

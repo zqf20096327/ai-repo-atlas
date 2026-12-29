@@ -45,12 +45,12 @@ Jan Server 是以 Docker Compose 部署的微服务 LLM API 平台，面向需�
 ```mermaid
 xychart-beta
     title "janhq/server 星数(近 2 点)"
-    x-axis ["2026-11-29", "2026-12-28"]
+    x-axis ["2026-11-30", "2026-12-29"]
     y-axis "stars" 80 --> 82
     line [81, 81]
 ```
 
-2026-11-29 81 → 2026-12-28 81（+0）
+2026-11-30 81 → 2026-12-29 81（+0）
 
 
 ---

@@ -45,13 +45,13 @@ Bun/TypeScript 编写的 Telegram bot 与 Codex CLI 之间的桥：以子进程�
 
 ```mermaid
 xychart-beta
-    title "qwwiwi/codex-cli-telegram-plugin 星数(近 4 点)"
-    x-axis ["2026-11-29", "2026-11-30", "2026-12-02", "2026-12-28"]
-    y-axis "stars" 5 --> 9
-    line [6, 7, 8, 8]
+    title "qwwiwi/codex-cli-telegram-plugin 星数(近 3 点)"
+    x-axis ["2026-11-30", "2026-12-02", "2026-12-29"]
+    y-axis "stars" 6 --> 9
+    line [7, 8, 8]
 ```
 
-2026-11-29 6 → 2026-12-28 8（+2）
+2026-11-30 7 → 2026-12-29 8（+1）
 
 
 ---

@@ -41,6 +41,18 @@
 > L58: - **Same-prompt A/B head-to-head comparisons** across Claude, Gemini, GPT, Kimi, and more — testing single-pass spa
 > L119: ├── specimens/              # All 46 topics (86 clean source builds + per-topic README & prompts)
 
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "finiking/model-lab 星数(近 2 点)"
+    x-axis ["2026-12-28", "2026-12-29"]
+    y-axis "stars" 14 --> 16
+    line [15, 15]
+```
+
+2026-12-28 15 → 2026-12-29 15（+0）
+
 
 ---
 *卡片 v1 · prompt 1.4 · 生成 2026-12-27 · 置信度 high · 依据 README sha `c0cc98c89e7a` · [字段定义](../../DATASET.md)*

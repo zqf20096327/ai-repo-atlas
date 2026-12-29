@@ -2,9 +2,9 @@
 
 ⭐ 15 · Astro · MIT · 推送 2026-12-26 · [GitHub](https://github.com/kingabzpro/Writing-Portfolio) · [官网](https://abid.work/) · 个人维护
 
-**个人技术写作作品集网站（Astro 静态站）的源码仓库**
+**AI/数据科学写作者的博客作品集静态站点**
 
-驱动 abid.work 的写作作品集网站源码：内容涵盖 AI、数据科学、机器学习与工程资源（博客、教程、速查表、书籍等）。技术栈为 Astro 静态站点生成，Bun 作包管理器与任务运行器，Python 脚本生成搜索索引与最新文章数据，支持 Docker 本地容器化开发，通过 GitHub Actions 部署至 GitHub Pages。面向个人作品展示，非软件产品。
+该仓库驱动 abid.work 网站，收录作者在数据分析、机器学习、SQL、Python、NLP、LLM、MLOps 及职业指导方向的博客、教程、速查表与指南。技术栈为 Astro 静态站点生成 + Bun 包管理，内容由 pages/*.md 维护；Python 脚本生成 search.json 搜索索引与 latest.json 最新文章数据；支持 Docker 本地开发与 GitHub Pages 自动部署。属于内容集合与站点工程，非软件工具。
 
 ## 筛选速览
 
@@ -20,37 +20,38 @@
 
 ## 能力要点
 
-- Astro 静态站点生成，内容源为 pages/*.md
-- Python 脚本生成 search.json 与 latest.json 数据管道
-- Docker + docker-compose 本地容器化开发
-- GitHub Actions 自动部署至 GitHub Pages
+- Astro + Bun 静态站点，Markdown 为内容源
+- Python 脚本生成搜索索引与最新文章数据
+- Docker Compose 本地容器化开发
+- GitHub Actions 自动部署到 GitHub Pages
 
 ## 适用场景
 
-- 展示个人技术写作与作品
-- 作为 Astro 作品集站点的搭建参考
-- 本地容器化预览与修改站点内容
+- 浏览作者的 AI/数据科学技术文章与教程
+- 复用此站点模板搭建个人写作作品集
+- 参考 Markdown 内容 + 静态生成的发布流程
 
 ## 场景标签
 
- · 领域:个人网站/内容展示
+`教程课程` · 领域:学习与行业
 
 ## 证据(README 行号)
 
 > L3: This repository powers abid.work, a writing portfolio focused on AI, data science, machine learning, and engineering
+> L9: - Python (`update_search.py` for `search.json` and `latest.json` generation)
 
 ## 星数曲线
 
 ```mermaid
 xychart-beta
     title "kingabzpro/Writing-Portfolio 星数(近 2 点)"
-    x-axis ["2026-11-29", "2026-12-28"]
+    x-axis ["2026-11-30", "2026-12-29"]
     y-axis "stars" 14 --> 16
     line [15, 15]
 ```
 
-2026-11-29 15 → 2026-12-28 15（+0）
+2026-11-30 15 → 2026-12-29 15（+0）
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-10-30 · 置信度 mid · 依据 README sha `b6f64423075a` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-29 · 置信度 high · 依据 README sha `62c48734bbc0` · [字段定义](../../DATASET.md)*

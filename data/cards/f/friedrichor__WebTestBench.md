@@ -45,12 +45,12 @@ WebTestBench 是一个评测基准：考察 agent 能否决定测什么并检出
 ```mermaid
 xychart-beta
     title "friedrichor/WebTestBench 星数(近 2 点)"
-    x-axis ["2026-12-27", "2026-12-28"]
+    x-axis ["2026-12-27", "2026-12-29"]
     y-axis "stars" 12 --> 14
     line [13, 13]
 ```
 
-2026-12-27 13 → 2026-12-28 13（+0）
+2026-12-27 13 → 2026-12-29 13（+0）
 
 
 ---

@@ -45,13 +45,13 @@
 
 ```mermaid
 xychart-beta
-    title "Grandbusta/tinio 星数(近 3 点)"
-    x-axis ["2026-11-29", "2026-11-30", "2026-12-28"]
-    y-axis "stars" 10 --> 13
-    line [12, 11, 11]
+    title "Grandbusta/tinio 星数(近 2 点)"
+    x-axis ["2026-11-30", "2026-12-29"]
+    y-axis "stars" 10 --> 12
+    line [11, 11]
 ```
 
-2026-11-29 12 → 2026-12-28 11（-1）
+2026-11-30 11 → 2026-12-29 11（+0）
 
 
 ---

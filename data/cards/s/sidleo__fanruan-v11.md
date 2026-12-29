@@ -42,6 +42,18 @@
 > L10: `fanruan_v11` 提供独立命令行工具 **`frcli11`** 和 Agent skill **`fanruan-v11`**，面向报表开发、运维自动化与 Agent 工作流；使用独立的 `~/.frcli11/` 配
 > L48: 已有依赖时也可直接 `PYTHONPATH=src python3 -m frcli11 ...`；内置启动入口是 `references/frcli11` / `references/run.py`。skill 安装入口为 `~
 
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "sidleo/fanruan-v11 星数(近 2 点)"
+    x-axis ["2026-12-28", "2026-12-29"]
+    y-axis "stars" 2 --> 4
+    line [3, 3]
+```
+
+2026-12-28 3 → 2026-12-29 3（+0）
+
 
 ---
 *卡片 v1 · prompt 1.4 · 生成 2026-12-27 · 置信度 mid · 依据 README sha `0b33548e200d` · [字段定义](../../DATASET.md)*

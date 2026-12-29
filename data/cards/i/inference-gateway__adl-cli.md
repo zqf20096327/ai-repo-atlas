@@ -2,9 +2,9 @@
 
 ⭐ 16 · Go · Apache-2.0 · 推送 2026-12-25 · [GitHub](https://github.com/inference-gateway/adl-cli) · [官网](https://github.com/inference-gateway) · 组织维护
 
-**从 YAML 定义生成 A2A 协议 Agent 服务端脚手架的 CLI**
+**从 ADL YAML 文件生成与管理 A2A 协议 AI Agent 项目的 CLI 脚手架**
 
-基于 Go 的命令行工具，从 YAML 格式的 Agent Definition Language (ADL) 文件生成完整的企业级 A2A (Agent-to-Agent) 服务端项目脚手架，支持 Go/Rust/TypeScript 三种目标语言。生成的项目包含多 AI 提供商接入（OpenAI、Anthropic、Google、Groq、DeepSeek、Ollama 等 13 家）、认证、审计日志、OpenTelemetry 观测、MCP 客户端、MinIO 制品存储，并可生成 GitHub Actions CI/CD 工作流与 Kubernetes/Cloud Run 等部署配置。提供 npx、安装脚本、go install、Nix 等多种安装方式。项目自述处于早期开发阶段，预期存在破坏性变更。
+Go 编写的命令行工具，读取 YAML 格式的 Agent Definition Language 文件，生成基于 A2A（Agent-to-Agent）协议的完整项目脚手架，支持 Go/Rust/TypeScript 三种语言。提供 init 交互式向导、generate 代码生成、validate schema 校验三个命令；生成的项目含认证、审计日志、OpenTelemetry 遥测、CI/CD 工作流（GitHub Actions + semantic-release）、DevContainer/Flox 沙箱环境，并可配置 Kubernetes/Cloud Run/Vercel/Cloudflare 部署。声明处于早期开发阶段，生产使用需谨慎。
 
 ## 筛选速览
 
@@ -20,16 +20,16 @@
 
 ## 能力要点
 
-- 从 YAML ADL 文件生成 A2A 服务端项目（Go/Rust/TypeScript）
-- 生成项目内置 13 家 AI 提供商接入支持
-- 自动生成 GitHub Actions CI/CD 与 semantic-release 发布流水线
-- 生成项目包含认证、审计日志、OpenTelemetry、MCP 客户端等企业特性
+- 从 YAML ADL 文件生成完整项目脚手架，支持 Go/Rust/TypeScript
+- 内置 ADL schema 校验与 .adl-ignore 实现保护
+- 生成 GitHub Actions CI/CD 流水线与 semantic-release 发布配置
+- 多 AI 提供商配置与 OpenTelemetry 遥测、MCP 客户端接入
 
 ## 适用场景
 
-- 快速搭建符合 A2A 协议的企业级 Agent 服务端
-- 用声明式 YAML 统一团队 Agent 项目的结构与配置模式
-- 为 Agent 项目自动生成 CI/CD 与容器化部署配置
+- 为企业内部快速初始化符合 A2A 协议的 agent 项目
+- 统一团队 agent 项目的代码结构与工程规范
+- 从声明式清单生成 CI/CD 与部署配置
 
 ## 场景标签
 
@@ -37,7 +37,6 @@
 
 ## 证据(README 行号)
 
-> L3: _A command-line interface for generating enterprise-ready A2A (Agent-to-Agent) servers from Agent Definition Languag
 > L17: The ADL CLI helps you build enterprise-ready A2A agents quickly by generating complete project scaffolding from YAM
 > L33: - 🤖 **Multi-Provider AI** - OpenAI, Anthropic, Google, Groq, Mistral, DeepSeek, Cohere, Cloudflare, Moonshot, Ollam
 
@@ -46,13 +45,13 @@
 ```mermaid
 xychart-beta
     title "inference-gateway/adl-cli 星数(近 2 点)"
-    x-axis ["2026-11-29", "2026-12-28"]
+    x-axis ["2026-11-30", "2026-12-29"]
     y-axis "stars" 15 --> 17
     line [16, 16]
 ```
 
-2026-11-29 16 → 2026-12-28 16（+0）
+2026-11-30 16 → 2026-12-29 16（+0）
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-10-30 · 置信度 mid · 依据 README sha `ed4830523fb9` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-29 · 置信度 mid · 依据 README sha `5c5555461778` · [字段定义](../../DATASET.md)*

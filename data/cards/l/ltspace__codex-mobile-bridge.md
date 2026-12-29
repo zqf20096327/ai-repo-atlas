@@ -45,13 +45,13 @@
 
 ```mermaid
 xychart-beta
-    title "ltspace/codex-mobile-bridge 星数(近 2 点)"
-    x-axis ["2026-10-18", "2026-12-28"]
+    title "ltspace/codex-mobile-bridge 星数(近 3 点)"
+    x-axis ["2026-10-18", "2026-12-28", "2026-12-29"]
     y-axis "stars" 2 --> 12
-    line [3, 11]
+    line [3, 11, 11]
 ```
 
-2026-10-18 3 → 2026-12-28 11（+8）
+2026-10-18 3 → 2026-12-29 11（+8）
 
 
 ---

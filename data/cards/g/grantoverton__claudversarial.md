@@ -40,6 +40,18 @@
 > L5: Claudversarial is a read-only code audit skill that catches hidden sabotage, silent capability caps, fake-success ha
 > L61: 1. **Phase 0 (60-day attribution triage + Scoped Diff Mode):** Scans `git log` and GitHub PRs from the last 60 days
 
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "grantoverton/claudversarial 星数(近 2 点)"
+    x-axis ["2026-12-28", "2026-12-29"]
+    y-axis "stars" 43 --> 45
+    line [44, 44]
+```
+
+2026-12-28 44 → 2026-12-29 44（+0）
+
 
 ---
 *卡片 v1 · prompt 1.4 · 生成 2026-12-27 · 置信度 high · 依据 README sha `42a0994d4c71` · [字段定义](../../DATASET.md)*

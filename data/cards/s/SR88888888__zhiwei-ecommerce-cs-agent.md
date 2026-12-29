@@ -45,13 +45,13 @@
 
 ```mermaid
 xychart-beta
-    title "SR88888888/zhiwei-ecommerce-cs-agent 星数(近 2 点)"
-    x-axis ["2026-11-29", "2026-12-28"]
+    title "SR88888888/zhiwei-ecommerce-cs-agent 星数(近 3 点)"
+    x-axis ["2026-11-30", "2026-12-28", "2026-12-29"]
     y-axis "stars" 19 --> 22
-    line [20, 21]
+    line [20, 21, 21]
 ```
 
-2026-11-29 20 → 2026-12-28 21（+1）
+2026-11-30 20 → 2026-12-29 21（+1）
 
 
 ---

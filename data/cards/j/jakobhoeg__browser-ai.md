@@ -44,13 +44,13 @@ TypeScript 库集合，为 Vercel AI SDK 提供浏览器内 AI 模型的 provide
 
 ```mermaid
 xychart-beta
-    title "jakobhoeg/browser-ai 星数(近 3 点)"
-    x-axis ["2026-11-29", "2026-12-22", "2026-12-28"]
+    title "jakobhoeg/browser-ai 星数(近 4 点)"
+    x-axis ["2026-11-30", "2026-12-22", "2026-12-28", "2026-12-29"]
     y-axis "stars" 209 --> 213
-    line [210, 211, 212]
+    line [210, 211, 212, 212]
 ```
 
-2026-11-29 210 → 2026-12-28 212（+2）
+2026-11-30 210 → 2026-12-29 212（+2）
 
 
 ---

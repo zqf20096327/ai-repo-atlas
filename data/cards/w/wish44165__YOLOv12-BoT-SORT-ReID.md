@@ -45,12 +45,12 @@ CVPR 2025 第 4 届 Anti-UAV Workshop & Challenge Track 3 季军方案：以 YOL
 ```mermaid
 xychart-beta
     title "wish44165/YOLOv12-BoT-SORT-ReID 星数(近 3 点)"
-    x-axis ["2026-11-29", "2026-12-12", "2026-12-28"]
+    x-axis ["2026-11-30", "2026-12-12", "2026-12-29"]
     y-axis "stars" 217 --> 220
     line [218, 219, 219]
 ```
 
-2026-11-29 218 → 2026-12-28 219（+1）
+2026-11-30 218 → 2026-12-29 219（+1）
 
 
 ---

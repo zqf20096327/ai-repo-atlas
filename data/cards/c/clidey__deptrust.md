@@ -48,12 +48,12 @@ deptrust 是一个本地运行的 CLI 与 MCP 服务器，检查 npm、PyPI、cr
 ```mermaid
 xychart-beta
     title "clidey/deptrust 星数(近 2 点)"
-    x-axis ["2026-11-29", "2026-12-28"]
+    x-axis ["2026-11-30", "2026-12-29"]
     y-axis "stars" 61 --> 63
     line [62, 62]
 ```
 
-2026-11-29 62 → 2026-12-28 62（+0）
+2026-11-30 62 → 2026-12-29 62（+0）
 
 
 ---

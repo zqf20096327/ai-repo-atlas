@@ -2,9 +2,9 @@
 
 ⭐ 16 · C++ · Apache-2.0 · 推送 2026-10-31 · [GitHub](https://github.com/andrei-borcea/liyab) · 个人维护
 
-**手机端运行超大 GGUF 模型的 C++ 推理引擎与本地助手**
+**在手机上流式运行超内存 GGUF 大模型的 C++ 推理引擎**
 
-C++20 编写的 GGUF 推理引擎，支持稠密、MoE、循环与稀疏注意力架构，可从闪存流式加载超过内存容量的模型权重，并按设备温度预测调节生成节奏。覆盖 Android/iOS/macOS/Linux，计算后端含 ARM NEON/AVX2/Metal/Vulkan。附带 Flutter 私有端侧助手（聊天、工具、模型下载）与本地 OpenAI/Anthropic/gRPC API。iOS/Linux/Windows 平台仍标注未完成验证，需从源码编译构建。
+C++20 编写的 GGUF 推理引擎，支持 Android、iOS、macOS 与 Linux，核心机制是从存储流式读取权重以运行超过 RAM 容量的模型，并按设备温度预测进行 token 调速。支持 27 种权重格式、MoE/循环/稀疏注意力路径、投机解码、JSON/schema 约束与工具调用，提供 OpenAI/Anthropic Messages/gRPC 本地 API（默认关闭）。附带 Flutter 助手应用与 CLI；Windows 为未编译移植态，Linux 桌面应用与原生验证尚待完成。
 
 ## 筛选速览
 
@@ -16,43 +16,44 @@ C++20 编写的 GGUF 推理引擎，支持稠密、MoE、循环与稀疏注意�
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |
 | 安装摩擦 | `high` | 编译与系统依赖俱全 |
-| 成熟度 | `idea` | |
+| 成熟度 | — | 结构信号不足 |
 
 ## 能力要点
 
-- 超过 RAM 的模型通过闪存流式加载（稠密块流水线 + MoE 专家缓存）
-- 温度感知的 token 调速与性能/均衡/低功耗档位
-- 本地 OpenAI / Anthropic Messages / gRPC API，默认关闭、仅回环监听
-- 66 个架构测试配方，覆盖 Llama/Qwen/MoE/Mamba/DeepSeek 等家族
+- 权重流式读取支持运行超过 RAM 的模型，MoE 专家缓存带预取与直接 I/O
+- 按首段时间自动选择 CPU/GPU 后端（Metal/Vulkan/NEON/AVX2）
+- 提供 OpenAI、Anthropic Messages 与 gRPC 本地 API，回环地址加令牌认证，默认关闭
+- 内置 `liyab-cli --doctor` 输出模型适配性与解码上限报告
 
 ## 适用场景
 
-- 在手机上运行超过设备内存的大模型且保持隐私本地推理
-- 把手机上的模型通过本地 API 提供给其他应用调用
-- 嵌入/重排/LoRA 适配等本地推理任务
+- 在手机上本地运行 GGUF 大模型进行私密对话
+- 在内存有限的设备上流式运行超过 RAM 的模型
+- 本地部署兼容 OpenAI API 的推理服务
+- 为设备构建私有离线助手应用
 
 ## 场景标签
 
-`推理引擎` `AI 助手` · 领域:对话与助手
+`推理引擎` · 领域:训练与推理
 
 ## 证据(README 行号)
 
 > L11: C++20 inference engine for GGUF models, with a Flutter assistant for Android and macOS.
-> L22: |Inference|GGUF v2/v3, split files, 26 weight formats; dense, MoE, recurrent and latent/sparse attention paths|
-> L29: |Local API|OpenAI, Anthropic Messages and gRPC; loopback, token authentication, off by default|
+> L22: |Inference|GGUF v2/v3, split files, 27 weight formats; dense, MoE, recurrent and latent/sparse attention paths|
+> L30: |Local API|OpenAI, Anthropic Messages and gRPC; loopback, token authentication, off by default|
 
 ## 星数曲线
 
 ```mermaid
 xychart-beta
     title "andrei-borcea/liyab 星数(近 2 点)"
-    x-axis ["2026-11-29", "2026-12-28"]
+    x-axis ["2026-11-30", "2026-12-29"]
     y-axis "stars" 15 --> 17
     line [16, 16]
 ```
 
-2026-11-29 16 → 2026-12-28 16（+0）
+2026-11-30 16 → 2026-12-29 16（+0）
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-10-31 · 置信度 high · 依据 README sha `1b55407aae65` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-29 · 置信度 high · 依据 README sha `223421de09a8` · [字段定义](../../DATASET.md)*

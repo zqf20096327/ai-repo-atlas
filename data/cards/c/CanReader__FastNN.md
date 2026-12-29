@@ -2,9 +2,9 @@
 
 ⭐ 16 · Rust · MIT · 推送 2026-12-20 · [GitHub](https://github.com/CanReader/FastNN) · 个人维护
 
-**为 Rust 开发者提供内置 CUDA 加速的神经网络训练库**
+**Rust 单 crate 深度学习库：张量、autograd、训练与 CUDA 推理训练**
 
-FastNN 是一个以 Rust 编写、单 crate 交付的深度学习库：提供带自动微分的张量、MLP/CNN/RNN/transformer 所需的层与优化器、数据加载及可恢复训练的 checkpoint。CPU 构建仅需 cargo，启用 cuda feature 后编译仓库内 kernel 并经 cuBLAS 执行 matmul（Turing 至 Hopper，compute capability 7.5–9.0）。计算仅支持 f32，版本 0.x API 可能变动；LSTM/GRU 由普通 op 逐门逐时间步构建，适合短序列。
+用 Rust 编写的深度学习库，提供带自动微分的张量、MLP/CNN/RNN/Transformer 所需的层与优化器、数据加载和可恢复的 checkpoint。CPU 开箱即用，加一个 feature flag 即编译 CUDA kernel 并经 cuBLAS 路由 matmul。通过 PyO3/maturin 提供 Python 绑定；每个反向规则用有限差分校验，每个 CUDA kernel 与 CPU 路径做一致性测试。当前为 0.x 版本，API 可能变动，计算仅支持 f32。
 
 ## 筛选速览
 
@@ -20,39 +20,40 @@ FastNN 是一个以 Rust 编写、单 crate 交付的深度学习库：提供带
 
 ## 能力要点
 
-- 无 tape 的反向模式 autograd：删除 loss 即释放计算图
-- 一个 feature flag 启用 CUDA kernel，matmul 路由经 cuBLAS
-- transformer 端到端支持：多头注意力、KV cache、温度/top-k/top-p/beam search
-- Safetensors 读写 checkpoint，携带优化器状态与步数供恢复训练
+- 无 tape 的 autograd：丢掉 loss 即释放计算图，无 requires_grad 与全局状态
+- --features cuda 一键启用 GPU，CPU 构建只需 cargo
+- Transformer 端到端：KV cache、temperature/top-k/top-p 采样与 beam search
+- Safetensors 读写，F16/BF16 载入时加宽；checkpoint 含优化器状态
 
 ## 适用场景
 
-- 用 Rust 从零训练 MLP/CNN 等神经网络
-- 训练小型 GPT 字符语言模型
-- 在 NVIDIA GPU 上运行训练循环
+- 在 Rust 中从零训练 MLP/CNN 等网络并保存可恢复的 checkpoint
+- 从头训练小型 GPT 字符语言模型
+- 用 Python 绑定做张量运算与训练实验
+- 阅读单 crate 源码理解从 backward 到 kernel 的完整链路
 
 ## 场景标签
 
-`模型训练` · 领域:训练与推理
+`模型训练` `推理引擎` · 领域:训练与推理
 
 ## 证据(README 行号)
 
 > L13: FastNN trains neural networks in Rust. It has tensors with automatic
+> L16: the CPU out of the box and on NVIDIA GPUs with one feature flag.
 > L35: - **GPU with one flag.** `--features cuda` compiles the kernels in this
-> L146: |Layers|`Linear`, `Conv1d`, `Conv2d` (dilation, groups, depthwise), `ConvTranspose1d/2d`, pooling, `BatchNorm2d`, 
 
 ## 星数曲线
 
 ```mermaid
 xychart-beta
     title "CanReader/FastNN 星数(近 4 点)"
-    x-axis ["2026-11-29", "2026-12-02", "2026-12-05", "2026-12-28"]
+    x-axis ["2026-11-30", "2026-12-02", "2026-12-05", "2026-12-29"]
     y-axis "stars" 11 --> 17
     line [12, 13, 16, 16]
 ```
 
-2026-11-29 12 → 2026-12-28 16（+4）
+2026-11-30 12 → 2026-12-29 16（+4）
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-11-18 · 置信度 high · 依据 README sha `70c92382836e` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-29 · 置信度 mid · 依据 README sha `fcaeeff436e5` · [字段定义](../../DATASET.md)*

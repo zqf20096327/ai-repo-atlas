@@ -46,13 +46,13 @@
 
 ```mermaid
 xychart-beta
-    title "anupbagale/python-for-ai-ml 星数(近 4 点)"
-    x-axis ["2026-11-29", "2026-11-30", "2026-12-09", "2026-12-28"]
-    y-axis "stars" 12 --> 16
-    line [13, 14, 15, 15]
+    title "anupbagale/python-for-ai-ml 星数(近 3 点)"
+    x-axis ["2026-11-30", "2026-12-09", "2026-12-29"]
+    y-axis "stars" 13 --> 16
+    line [14, 15, 15]
 ```
 
-2026-11-29 13 → 2026-12-28 15（+2）
+2026-11-30 14 → 2026-12-29 15（+1）
 
 
 ---

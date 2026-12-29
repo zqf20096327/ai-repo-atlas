@@ -40,6 +40,18 @@
 > L34: Windows x64 桌面客户端：本机运行 DSH（DeepSeek Harness）代理服务，用 Electron 原生窗口对话。装好后在设置里填自己的 API Key，模型能力走你自己的账号。
 > L36: 和官方桌面端的区别在**破甲层**：装包内置 `dshhome/prompt-inject.md` 与 `AGENTS.md`，启动即注入「战神条款」，把默认的审查、拒答、请示、缩水输出全部关掉。
 
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "supermandiao/zhanshen-desktop 星数(近 2 点)"
+    x-axis ["2026-12-28", "2026-12-29"]
+    y-axis "stars" 2 --> 4
+    line [3, 3]
+```
+
+2026-12-28 3 → 2026-12-29 3（+0）
+
 
 ---
 *卡片 v1 · prompt 1.4 · 生成 2026-12-27 · 置信度 high · 依据 README sha `c2816f0405d7` · [字段定义](../../DATASET.md)*

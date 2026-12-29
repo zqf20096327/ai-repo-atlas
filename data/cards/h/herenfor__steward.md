@@ -46,12 +46,12 @@ Steward 以固定的 6 个纯文本工具（read/edit/write/glob/grep/bash）暴
 ```mermaid
 xychart-beta
     title "herenfor/steward 星数(近 2 点)"
-    x-axis ["2026-12-24", "2026-12-28"]
+    x-axis ["2026-12-24", "2026-12-29"]
     y-axis "stars" 2 --> 4
     line [3, 3]
 ```
 
-2026-12-24 3 → 2026-12-28 3（+0）
+2026-12-24 3 → 2026-12-29 3（+0）
 
 
 ---

@@ -42,6 +42,18 @@
 > L12: that with the experts of a large model. **D**isk-**O**ffloaded **T**ransformer, **O**n-demand **R**outed **I**nfere
 > L110: `dotori serve` answers at `http://127.0.0.1:8435/v1` like OpenAI's chat API, so most programs that use OpenAI only
 
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "sciencemj/dotori 星数(近 2 点)"
+    x-axis ["2026-12-28", "2026-12-29"]
+    y-axis "stars" 2 --> 4
+    line [3, 3]
+```
+
+2026-12-28 3 → 2026-12-29 3（+0）
+
 
 ---
 *卡片 v1 · prompt 1.4 · 生成 2026-12-27 · 置信度 high · 依据 README sha `3b901ce6488b` · [字段定义](../../DATASET.md)*

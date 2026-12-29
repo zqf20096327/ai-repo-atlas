@@ -2,9 +2,9 @@
 
 ⭐ 16 · TypeScript · MIT · 推送 2026-12-23 · [GitHub](https://github.com/yehuoshun/yuque-ai-mcp) · 个人维护 · 中文 README
 
-**给 AI Agent 提供语雀全功能操作的 MCP Server**
+**面向 AI 客户端的语雀 MCP Server，65 个工具覆盖全功能**
 
-基于 Model Context Protocol 构建的语雀 MCP 服务器，提供 65 个细粒度工具，覆盖文档 CRUD、知识库管理、目录、搜索、回收站、上传、画板、统计、小记、用户/团队管理 13 个域；其中 45 个走语雀 OpenAPI（Token 认证），20 个为 Web API 工具（需浏览器 Cookie + csrf token）。支持 stdio 与 HTTP SSE 双传输、config.json 配置、统一错误处理（429 自动重试、book_full 自动扩库），另附 67 篇面向 AI Agent 的使用指南。Node/npm 构建运行。
+基于 Model Context Protocol 构建的语雀（Yuque）MCP Server，提供 65 个细粒度工具，分布于文档、知识库、目录、搜索、统计、小记、回收站、上传、画板、书架等 13 个域；其中 45 个走语雀 OpenAPI（Token 鉴权），20 个走 Web API（Cookie + csrf 鉴权）。支持 stdio 与 HTTP SSE 双传输，HTTP 模式强制要求共享访问令牌；导出默认沙箱限制在工作目录内，网页导入仅接受公开 URL。附 67 篇 agent 使用指南的技能层，npm 发布，需 Node 运行。
 
 ## 筛选速览
 
@@ -20,40 +20,40 @@
 
 ## 能力要点
 
-- 65 个工具覆盖 13 个域，含回收站/上传/统计/画板等官方 MCP 未覆盖的功能
-- stdio + HTTP SSE 双传输，共享注册表
-- OpenAPI Token 与浏览器 Cookie 双认证通道
-- 附 67 篇面向 AI Agent 的技能使用指南
+- 65 个工具覆盖 13 个域（45 OpenAPI + 20 Web API）
+- stdio + HTTP SSE 双传输，共享工具注册表
+- 导出默认沙箱化，仅可写当前工作目录且不覆盖已有 Markdown
+- 附 67 篇面向 AI agent 的使用指南（技能层）
 
 ## 适用场景
 
-- 让 Claude 等 MCP 客户端代为管理和编辑语雀知识库文档
-- 通过 RAG 增强搜索检索语雀文档内容
-- 批量导出知识库为 Markdown 并按目录结构组织
-- 管理团队知识库的成员、统计与回收站
+- 让 MCP 客户端读写和管理语雀文档与知识库
+- 批量导出知识库为按目录结构组织的 Markdown
+- 对团队/成员/知识库/文档做统计数据查询
+- 通过回收站工具恢复或彻底删除语雀内容
 
 ## 场景标签
 
- · 领域:LLM 基础设施/工具集成
+`知识库管理` · 领域:知识与检索
 
 ## 证据(README 行号)
 
 > L13: A full-featured Yuque (语雀) MCP Server built on the Model Context Protocol. Provides 65 fine-grained tools across 13
-> L21: - **Skill layer** — 67 usage guides for AI agents
 > L18: - **Dual transport** — stdio + HTTP SSE, shared registry, zero downtime on reload
+> L100: **Auth split**: 45 tools use the OpenAPI (`X-Auth-Token`); 20 are Web API requiring Cookie + `x-csrf-token` — `web
 
 ## 星数曲线
 
 ```mermaid
 xychart-beta
-    title "yehuoshun/yuque-ai-mcp 星数(近 5 点)"
-    x-axis ["2026-11-29", "2026-12-06", "2026-12-15", "2026-12-21", "2026-12-28"]
+    title "yehuoshun/yuque-ai-mcp 星数(近 6 点)"
+    x-axis ["2026-11-30", "2026-12-06", "2026-12-15", "2026-12-21", "2026-12-28", "2026-12-29"]
     y-axis "stars" 9 --> 17
-    line [10, 11, 14, 15, 16]
+    line [10, 11, 14, 15, 16, 16]
 ```
 
-2026-11-29 10 → 2026-12-28 16（+6）
+2026-11-30 10 → 2026-12-29 16（+6）
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-11-19 · 置信度 high · 依据 README sha `50073d5e4025` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-29 · 置信度 high · 依据 README sha `ca5f07046284` · [字段定义](../../DATASET.md)*

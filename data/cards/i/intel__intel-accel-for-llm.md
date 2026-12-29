@@ -45,12 +45,12 @@ iaxl（intel-accel-for-llm）利用 Intel QAT/IAA 硬件压缩器与 DSA+GDRCopy
 ```mermaid
 xychart-beta
     title "intel/intel-accel-for-llm 星数(近 3 点)"
-    x-axis ["2026-11-29", "2026-12-20", "2026-12-28"]
+    x-axis ["2026-11-30", "2026-12-20", "2026-12-29"]
     y-axis "stars" 19 --> 22
     line [20, 21, 21]
 ```
 
-2026-11-29 20 → 2026-12-28 21（+1）
+2026-11-30 20 → 2026-12-29 21（+1）
 
 
 ---

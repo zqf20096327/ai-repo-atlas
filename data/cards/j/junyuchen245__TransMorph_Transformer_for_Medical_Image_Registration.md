@@ -42,6 +42,18 @@
 > L23: 1. ***TransMorph:*** A hybrid Transformer-ConvNet network for image registration.
 > L36: TransMorph supports both **mono-** and **multi-modal** registration. We provided the following loss functions for *
 
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "junyuchen245/TransMorph_Transformer_for_Medical_Image_Registration 星数(近 2 点)"
+    x-axis ["2026-12-28", "2026-12-29"]
+    y-axis "stars" 639 --> 641
+    line [640, 640]
+```
+
+2026-12-28 640 → 2026-12-29 640（+0）
+
 
 ---
 *卡片 v1 · prompt 1.4 · 生成 2026-12-27 · 置信度 high · 依据 README sha `72c01936f0d8` · [字段定义](../../DATASET.md)*

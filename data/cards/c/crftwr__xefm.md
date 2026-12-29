@@ -2,9 +2,9 @@
 
 ⭐ 17 · Python · NOASSERTION · 推送 2026-12-25 · [GitHub](https://github.com/crftwr/xefm) · [官网](https://crftwr.github.io/xefm/) · 个人维护
 
-**键盘驱动的双栏文件管理器，桌面端与终端端皆可运行**
+**键盘驱动的双栏文件管理器，内置 AI agent 会话**
 
-XeFM 是跨平台双栏文件管理器：Windows/macOS 提供原生桌面应用（Microsoft Store、winget、dmg、Homebrew cask），Windows/macOS/Linux 提供终端 TUI 应用（PyPI、Homebrew，需 Python 3.10+）。SSH、S3、SMB/WebDAV 与 ZIP/TAR 等归档可作为虚拟目录直接浏览；内置语法高亮文本、图像、Markdown、JSON、CSV 查看器，目录比较与同步、相似文件查找、OS 索引搜索、Migego 日文检索。功能可通过 Python 扩展包定制，并提供 XeFM skill 让 AI coding agent 编写扩展与修改配置。
+XeFM 是一个键盘驱动的双栏文件管理器，以桌面应用（Windows、macOS）和终端 TUI（Windows、macOS、Linux）两种形态运行。核心功能包括 SSH/SFTP、S3、归档当作目录浏览、目录对比同步、重复文件查找、内置查看器与 19 种界面语言。AI 部分：可在标签页中打开 Claude Code、Codex、GitHub Copilot CLI 或 Antigravity CLI，agent 能读取当前选中的文件、搜索远程位置；所有复制/移动/删除操作需用户确认，且硬性禁止 rm/mv。重复请求可保存为 skill 绑定按键。终端版通过 pipx/brew 安装，需 Python 3.11+；桌面版自带 Python。
 
 ## 筛选速览
 
@@ -20,40 +20,39 @@ XeFM 是跨平台双栏文件管理器：Windows/macOS 提供原生桌面应用�
 
 ## 能力要点
 
-- 桌面应用（Windows/macOS）与终端 TUI（含 Linux）双形态，共享 ~/.xefm/ 设置
-- SSH/S3/SMB/WebDAV 与归档以虚拟目录形式直接浏览
-- 四种键位预设（AFX/Orthodox/OS 原生/Vim）与命令面板
-- 提供 XeFM skill 供 AI coding agent 编写扩展、编辑配置
+- 内置 AI agent 会话：Claude Code/Codex/GitHub Copilot CLI/Antigravity CLI 在标签页中打开并可读取选中文件
+- 硬性安全限制：agent 的每个文件操作需确认，shell 禁止 rm/mv，删除操作被拒绝
+- SSH 服务器、S3 桶与压缩归档可像文件夹一样打开
+- AI 生成的 skill 落在 ~/.xefm/skills/，可绑定按键一键运行
 
 ## 适用场景
 
-- 用键盘高效完成双栏文件操作与跨窗格传输
-- 直接浏览远程 SSH/S3 目录和压缩包内文件，无需解压
-- 让 AI agent 帮我写扩展或改配置
-- 目录比较、镜像同步与相似文件（重编码媒体）查找
+- 在文件管理器中直接与 AI agent 对话处理选中的文件
+- 通过 SSH/S3 管理远程服务器和云存储文件
+- 用 Python 扩展或让 AI agent 代写扩展来定制文件管理器
+- 双栏键盘流方式的本地与远程文件对比同步
 
 ## 场景标签
 
- · 领域:系统工具/文件管理
+ · 领域:桌面工具/文件管理
 
 ## 证据(README 行号)
 
 > L5: XeFM — short for *Xenolith File Manager* — is a keyboard-driven dual-pane file manager that runs as a native desktop
-> L45: - **Extensions** - Install packages that add actions, themes, filters, syntax highlighting and more — browse the li
-> L177: - **The XeFM Skill for AI Agents** - Let an AI coding agent edit your configuration and write extensions
+> L7: **An AI coding agent works right beside the panes.** Claude Code, Codex, GitHub Copilot CLI or Antigravity CLI opens
 
 ## 星数曲线
 
 ```mermaid
 xychart-beta
-    title "crftwr/xefm 星数(近 3 点)"
-    x-axis ["2026-11-29", "2026-12-23", "2026-12-28"]
+    title "crftwr/xefm 星数(近 4 点)"
+    x-axis ["2026-11-30", "2026-12-23", "2026-12-28", "2026-12-29"]
     y-axis "stars" 14 --> 18
-    line [15, 16, 17]
+    line [15, 16, 17, 17]
 ```
 
-2026-11-29 15 → 2026-12-28 17（+2）
+2026-11-30 15 → 2026-12-29 17（+2）
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-10-31 · 置信度 high · 依据 README sha `18710a3ac19a` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-29 · 置信度 high · 依据 README sha `586dc2013e22` · [字段定义](../../DATASET.md)*

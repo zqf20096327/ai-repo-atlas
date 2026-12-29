@@ -2,9 +2,9 @@
 
 ⭐ 16 · JavaScript · AGPL-3.0 · 推送 2026-12-24 · [GitHub](https://github.com/MadPonyInteractive/Cubric-Studio) · [官网](https://cubric.studio) · 组织维护
 
-**本地 PC 上生成图像/视频/音频的桌面应用，仓库为最终免费版**
+**本地运行 ComfyUI 的桌面 AI 图像/视频/音频生成工作台**
 
-Cubric Studio 是在自家电脑上生成图像、视频与声音的桌面工作台，内嵌 ComfyUI 引擎并提供精选模型与调好的工作流，无需接线节点；可用提示词生成，也可通过内置 agent（Cosmo）用自然语言驱动模型选择与生成，并含遮罩编辑、放大、视频工具、GIF、Flows 任务流程与项目管理。仓库停留在 2.1.4 的 AGPL-3.0 免费版，不再维护；2.2 起转为闭源付费应用，在 Gumroad 销售，可选 DeepInfra 云模型与 RunPod 租用 GPU。
+基于 ComfyUI 引擎的桌面应用，用户输入提示词或用内置 Agent 对话即可生成图像、视频与音频，无需手动编排节点。内置精选模型与调好的工作流，支持遮罩编辑、放大、视频剪辑、GIF 制作、LoRA 挂载，以及 17 个一站式 Flow。本地生成离线可用，云模型与远程 GPU 需自备 API key 或租用计费。仓库止于 2.1.4（AGPL-3.0），2.2 起转为 Gumroad 付费闭源，本仓库不再维护。
 
 ## 筛选速览
 
@@ -20,40 +20,39 @@ Cubric Studio 是在自家电脑上生成图像、视频与声音的桌面工作
 
 ## 能力要点
 
-- 内嵌 ComfyUI 引擎，免节点图的图像/视频/音频本地生成
-- 内置 agent（Cosmo）自然语言选模型并执行生成与 Flows
-- 支持自有 DeepInfra key 使用云端模型、RunPod 远程 GPU
-- 17 个内置 Flows 一站式任务（绘画转照片、加拟音、转写等）
+- 以 ComfyUI 为引擎的免节点桌面生成工作台，一键安装引擎与模型
+- 内置 Agent（Cosmo）用自然语言选模型、跑生成、执行 Flows
+- 文本/图像到视频生成，部分模型带声音与首末帧引导
+- 提供 MCP 接口，可被 Claude 等外部 AI agent 驱动
 
 ## 适用场景
 
-- 在自己电脑上用提示词本地生成图像和视频
-- 用自然语言让内置 agent 代为选模型并完成生成
-- 对生成结果做遮罩修复、放大、剪辑和 GIF 制作
-- 在低配机器上用租用 GPU 或云模型跑重模型
+- 在自己的电脑上生成图像、视频和配音，不需拼 ComfyUI 节点图
+- 用对话式 Agent 完成一整套生成与编辑任务
+- GPU 不足时用自有 key 走云模型或租 RunPod GPU 渲染
 
 ## 场景标签
 
-`图像生成` `视频生成` · 领域:内容生成
+`图像生成` `视频生成` `语音合成` · 领域:内容生成
 
 ## 证据(README 行号)
 
 > L33: Cubric Studio is a desktop workspace for making images, video and sound on your
 > L34: own machine. It runs ComfyUI as its engine, with curated models and tuned
-> L61: - **An agent inside the app**: ask for what you want in plain words and it
+> L117: agent runs on your own DeepInfra, OpenRouter or OpenAI key, or free on Ollama.
 
 ## 星数曲线
 
 ```mermaid
 xychart-beta
     title "MadPonyInteractive/Cubric-Studio 星数(近 2 点)"
-    x-axis ["2026-11-30", "2026-12-28"]
+    x-axis ["2026-11-30", "2026-12-29"]
     y-axis "stars" 15 --> 17
     line [16, 16]
 ```
 
-2026-11-30 16 → 2026-12-28 16（+0）
+2026-11-30 16 → 2026-12-29 16（+0）
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-11-30 · 置信度 high · 依据 README sha `cdd0d46bf7cc` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-29 · 置信度 high · 依据 README sha `39a60b8f1362` · [字段定义](../../DATASET.md)*

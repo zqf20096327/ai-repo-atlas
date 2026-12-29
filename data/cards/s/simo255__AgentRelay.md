@@ -46,12 +46,12 @@ AgentRelay 是一个自托管的消息路由服务：用户在 OpenMausBot 或 O
 ```mermaid
 xychart-beta
     title "simo255/AgentRelay 星数(近 2 点)"
-    x-axis ["2026-12-27", "2026-12-28"]
+    x-axis ["2026-12-27", "2026-12-29"]
     y-axis "stars" 2 --> 4
     line [3, 3]
 ```
 
-2026-12-27 3 → 2026-12-28 3（+0）
+2026-12-27 3 → 2026-12-29 3（+0）
 
 
 ---

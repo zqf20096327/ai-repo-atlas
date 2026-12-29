@@ -40,6 +40,18 @@ Deepfacelive 的便携式 Windows 打包发行：免安装、解压即用，配�
 > L107: `ai` · `onnx` · `windows` · `utility` · `insightface` · `x64` · `deepfacelive-portable` · `deepfacelive-setup` · `
 > L7: > 🔧 **Portable Windows build** for clean installs, local profiles and side-by-side version folders.
 
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "AshNodeInlet/deepfacelive 星数(近 2 点)"
+    x-axis ["2026-12-28", "2026-12-29"]
+    y-axis "stars" 19 --> 21
+    line [20, 20]
+```
+
+2026-12-28 20 → 2026-12-29 20（+0）
+
 
 ---
 *卡片 v1 · prompt 1.4 · 生成 2026-12-27 · 置信度 mid · 依据 README sha `786d87a21e87` · [字段定义](../../DATASET.md)*

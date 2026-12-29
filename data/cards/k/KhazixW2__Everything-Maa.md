@@ -45,13 +45,13 @@ Everything Maa 提供面向 MaaFramework 项目的 AI skills 集合，覆盖意�
 
 ```mermaid
 xychart-beta
-    title "KhazixW2/Everything-Maa 星数(近 4 点)"
-    x-axis ["2026-11-29", "2026-12-05", "2026-12-12", "2026-12-28"]
+    title "KhazixW2/Everything-Maa 星数(近 5 点)"
+    x-axis ["2026-11-30", "2026-12-05", "2026-12-12", "2026-12-28", "2026-12-29"]
     y-axis "stars" 18 --> 23
-    line [19, 20, 21, 22]
+    line [19, 20, 21, 22, 22]
 ```
 
-2026-11-29 19 → 2026-12-28 22（+3）
+2026-11-30 19 → 2026-12-29 22（+3）
 
 
 ---

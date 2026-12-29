@@ -2,9 +2,9 @@
 
 ⭐ 15 · TypeScript · NOASSERTION · 推送 2026-12-19 · [GitHub](https://github.com/nishant9083/shell-ai) · [官网](https://www.npmjs.com/package/@shell-ai/cli) · 个人维护
 
-**终端里的本地模型编码助手：读改代码、执行命令**
+**基于本地模型的终端 AI 编码助手 CLI**
 
-基于 Ollama 或任意 OpenAI 兼容服务器的终端编码助手，可读取和编辑代码、运行 shell 命令、处理多步任务；每次改动前需用户确认并展示 diff，破坏性命令强制拦截，支持 /undo 回退。针对本地小模型做了适配：修复畸形工具调用、为无原生工具支持的模型提供文本工具格式、上下文窗口受限时自动摘要历史轮次。支持 MCP 服务器、自定义命令与 hooks，提供无头模式 JSON 输出用于脚本与 CI。
+面向终端的 agentic 编码助手，通过 Ollama 或任意 OpenAI 兼容服务器在本地/自控服务器上运行模型，代码不出本机。功能包括读取与编辑文件、执行 shell 命令、多步骤任务清单、ripgrep 搜索、仓库地图、上下文自动摘要、MCP 服务器与自定义命令扩展，以及无头模式的 JSON 输出。每次编辑与命令均需用户批准，破坏性命令被阻断，支持 /undo 回滚。通过 npm 全局安装，2.0 版本目前处于预览状态。
 
 ## 筛选速览
 
@@ -20,16 +20,17 @@
 
 ## 能力要点
 
-- 每次编辑与命令需用户批准，破坏性命令强制拦截，/undo 可回退
-- 针对本地小模型：修复畸形工具调用、文本工具格式、上下文自动摘要
-- 支持 MCP 服务器、自定义命令、hooks、子代理与技能扩展
-- 无头模式（sai -p）输出 JSON，可用于脚本和 CI
+- 为本地小模型设计：畸形工具调用修复、无原生工具支持的模型用文本工具格式
+- 内置编码工具集：读/精确编辑/glob/grep(ripgrep)/shell 命令/web fetch/子代理
+- 安全机制：逐次批准、diff 预览、破坏性命令阻断、/undo 回滚
+- 可扩展：MCP 服务器、自定义斜杠命令、hooks、子代理与技能
 
 ## 适用场景
 
-- 在本地机器上用开源模型完成代码修复与重构任务
-- 让助手分析失败测试并给出修改，逐条确认后应用
-- 在脚本或 CI 中以无头模式调用模型处理代码任务
+- 在终端用本地模型修复测试失败或重构代码
+- 敏感代码库中离线使用 AI 编码助手，代码不出本机
+- 用无头模式在脚本和 CI 中批量执行提示
+- 通过自带基准比较不同本地模型的表现
 
 ## 场景标签
 
@@ -38,20 +39,20 @@
 ## 证据(README 行号)
 
 > L3: An agentic coding assistant for your terminal that runs on **local models**. Shell AI reads and edits your code, run
-> L48: ollama pull qwen3.5:9b
+> L15: - **Built for local models.**
 
 ## 星数曲线
 
 ```mermaid
 xychart-beta
     title "nishant9083/shell-ai 星数(近 2 点)"
-    x-axis ["2026-12-07", "2026-12-28"]
+    x-axis ["2026-12-07", "2026-12-29"]
     y-axis "stars" 14 --> 16
     line [15, 15]
 ```
 
-2026-12-07 15 → 2026-12-28 15（+0）
+2026-12-07 15 → 2026-12-29 15（+0）
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-07 · 置信度 high · 依据 README sha `1fa759d5604c` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-29 · 置信度 high · 依据 README sha `2ab3ac78331b` · [字段定义](../../DATASET.md)*

@@ -41,6 +41,18 @@
 > L14: - **每个 Agent 被授予什么，是产品核心**：能力授予（工具白名单 / 数据范围 / 读写权限 / 预算 / 有效期）由服务端网关强制校验，默认拒绝，越权零下游调用。
 > L40: - 后端：Python + FastAPI；LangGraph 状态机编排（确认 / 暂停 / 恢复 / 重试）
 
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "xiyangsuna/StaffOS 星数(近 2 点)"
+    x-axis ["2026-12-28", "2026-12-29"]
+    y-axis "stars" 2 --> 4
+    line [3, 3]
+```
+
+2026-12-28 3 → 2026-12-29 3（+0）
+
 
 ---
 *卡片 v1 · prompt 1.4 · 生成 2026-12-27 · 置信度 mid · 依据 README sha `34cad5ea619c` · [字段定义](../../DATASET.md)*

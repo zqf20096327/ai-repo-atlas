@@ -2,9 +2,9 @@
 
 ⭐ 18 · Python · Apache-2.0 · 推送 2026-12-27 · [GitHub](https://github.com/OpenAgentHQ/openagent-eval) · [官网](https://openagenthq.github.io/openagent-eval/) · 组织维护
 
-**本地优先的 RAG 与 AI Agent 评测框架，CLI + SDK**
+**本地优先的 RAG 与 AI Agent 评测框架：CLI+SDK**
 
-面向 RAG 系统与 AI Agent 的开源评测框架，以 pip 安装的 Python 包提供，可通过 oaeval CLI 或 SDK 使用。提供 18+ 指标，覆盖检索（Precision@K、MRR、NDCG）、生成（NLI 忠实度、幻觉检测、LLM-as-Judge）与性能成本（延迟、token、费用估算）。框架无关，兼容 LangChain/LlamaIndex 及多种 LLM 与向量库提供方；本地优先，无需云端服务，内置 mock provider 可离线运行完整流程。另含语料健康审计、失败归因诊断与合成测试数据生成。
+面向 RAG 系统与 AI Agent 的本地评测框架，以 CLI（oaeval）与 Python SDK 两种方式使用。提供 22 个内置指标覆盖检索、生成、安全、Agent 工具调用、性能与成本，支持框架无关接入 LangChain/LlamaIndex 或自定义流水线。本地运行无需云服务或登录，内置 mock provider 可离线完成完整评测流程；扩展点包括自定义指标、provider 与报告生成器。内置语料健康审计、失败归因诊断与合成测试数据生成，支持 CI 阈值检查。
 
 ## 筛选速览
 
@@ -12,25 +12,25 @@
 |---|---|---|
 | AI 角色 | `ai-ecosystem` | LLM/agent 周边工具 |
 | 许可风险 | `permissive` | Apache-2.0 |
-| 部署形态 | `library` | 以包/库形式分发 |
-| 模型依赖 | — | README 未给出锁定关系 |
+| 部署形态 | `self-host` | docker 或自建部署 |
+| 模型依赖 | local-ok | 支持本地模型 |
 | 硬件要求 | — | 无带数字的原话,不猜 |
 | 安装摩擦 | `low` | 无编译、无系统依赖或容器化 |
 | 成熟度 | — | 结构信号不足 |
 
 ## 能力要点
 
-- 18+ 评测指标：检索、生成（NLI 忠实度/幻觉检测/LLM-as-Judge）、性能与成本
-- 本地优先，内置 mock provider 无需 API key 即可离线跑通全流程
-- 语料健康审计、失败归因（检索/生成/分块）与合成测试数据生成
-- 插件化扩展：自定义指标、提供方与报告生成器
+- 22 个内置指标：检索、生成、安全、Agent 工具调用、性能与成本
+- 内置 mock provider，无需 API key 即可离线跑通评测流程
+- 组件归因诊断：区分检索、生成与分块的责任
+- oaeval test 支持 CI 阈值检查（如 faithfulness>=0.8）
 
 ## 适用场景
 
-- 为我的 RAG 问答系统做检索与忠实度评测
-- 在本地离线验证评测流程后再接入真实模型
-- 诊断评测失败应归因于检索还是生成环节
-- 从自有知识库自动生成测试用例
+- 在 CI 中为 RAG 系统设置指标阈值做回归检查
+- 评估前审计知识库语料的矛盾、过时与重复内容
+- 对比两次实验的评测结果定位指标变化
+- 从知识库自动生成合成测试用例
 
 ## 场景标签
 
@@ -39,21 +39,21 @@
 ## 证据(README 行号)
 
 > L3: **The open-source evaluation framework for RAG systems and AI Agents.**
-> L22: Evaluating RAG systems shouldn't require a PhD or a cloud account. OpenAgent Eval brings **pytest-level simplicity*
-> L26: - **18+ metrics** — Retrieval, generation, faithfulness, relevancy, performance, and cost
+> L25: - **Local-first** — No cloud services, dashboards, or authentication required
+> L179: |**CLI + SDK**|Use via command line or import as a Python library|
 
 ## 星数曲线
 
 ```mermaid
 xychart-beta
-    title "OpenAgentHQ/openagent-eval 星数(近 4 点)"
-    x-axis ["2026-11-29", "2026-12-04", "2026-12-18", "2026-12-28"]
+    title "OpenAgentHQ/openagent-eval 星数(近 5 点)"
+    x-axis ["2026-11-30", "2026-12-04", "2026-12-18", "2026-12-28", "2026-12-29"]
     y-axis "stars" 15 --> 19
-    line [16, 17, 16, 18]
+    line [16, 17, 16, 18, 18]
 ```
 
-2026-11-29 16 → 2026-12-28 18（+2）
+2026-11-30 16 → 2026-12-29 18（+2）
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-10-30 · 置信度 high · 依据 README sha `2380d3279087` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-29 · 置信度 high · 依据 README sha `67f3aab93ddc` · [字段定义](../../DATASET.md)*

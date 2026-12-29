@@ -45,12 +45,12 @@ CST Pilot 是面向计算机维护现场的便携式 Windows 诊断工具，基�
 ```mermaid
 xychart-beta
     title "SCAU-Computer-Serving-Team/cst-pilot 星数(近 2 点)"
-    x-axis ["2026-12-12", "2026-12-28"]
+    x-axis ["2026-12-12", "2026-12-29"]
     y-axis "stars" 17 --> 19
     line [18, 18]
 ```
 
-2026-12-12 18 → 2026-12-28 18（+0）
+2026-12-12 18 → 2026-12-29 18（+0）
 
 
 ---

@@ -46,12 +46,12 @@ Python 编写的命令行工具，用于监控网站在 Google、Google AI Overv
 ```mermaid
 xychart-beta
     title "alexpospekhov/searchstack-aeo 星数(近 3 点)"
-    x-axis ["2026-11-29", "2026-12-21", "2026-12-28"]
+    x-axis ["2026-11-30", "2026-12-21", "2026-12-29"]
     y-axis "stars" 114 --> 117
     line [115, 116, 116]
 ```
 
-2026-11-29 115 → 2026-12-28 116（+1）
+2026-11-30 115 → 2026-12-29 116（+1）
 
 
 ---

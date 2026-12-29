@@ -42,13 +42,13 @@
 
 ```mermaid
 xychart-beta
-    title "langchain-ai/langchain-elastic 星数(近 3 点)"
-    x-axis ["2026-11-29", "2026-11-30", "2026-12-28"]
-    y-axis "stars" 77 --> 80
-    line [78, 79, 79]
+    title "langchain-ai/langchain-elastic 星数(近 2 点)"
+    x-axis ["2026-11-30", "2026-12-29"]
+    y-axis "stars" 78 --> 80
+    line [79, 79]
 ```
 
-2026-11-29 78 → 2026-12-28 79（+1）
+2026-11-30 79 → 2026-12-29 79（+0）
 
 
 ---

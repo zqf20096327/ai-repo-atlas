@@ -2,9 +2,9 @@
 
 ⭐ 16 · Jupyter Notebook · NOASSERTION · 推送 2026-12-11 · [GitHub](https://github.com/kardaneh/IPSL-AID) · [官网](https://kardaneh.github.io/IPSL-AID/index.html) · 组织维护
 
-**面向 GPU 集群/HPC 的气候数据降尺度扩散模型研究框架**
+**科研用扩散模型气候降尺度框架，面向 GPU 集群**
 
-IPSL-AID 是基于扩散模型的气候数据降尺度研究框架，面向 GPU 集群与 HPC 系统设计，由 CNRS 开发（2026 年）。本体为生成式扩散模型实现，将全球尺度气候数据降尺度至区域尺度。README 未给出安装或运行命令，安装信息位于外部文档（readthedocs）。采用 CC BY-NC-SA 4.0 许可，禁止商用，商业授权需联系作者。有 arXiv 预印本（2604.03275）与 CI、文档徽章。
+面向气候研究者的降尺度框架：基于扩散模型，将粗分辨率气候场（如全球模式输出）重建为高分辨率场，目标复现 ERA5 等参考数据集的细尺度空间变率。支持两步流程：先以 AID-BC（分位数映射或最优传输）做偏差校正，再分块生成细尺度结构并拼装为全球场。为大规模分布式训练与推理设计，覆盖全球/区域域与长时间序列，适用于 CMIP7 等气候预估。CNRS 于 2025 年开发，提供 readthedocs 文档与 BibTeX 引用。
 
 ## 筛选速览
 
@@ -20,16 +20,16 @@ IPSL-AID 是基于扩散模型的气候数据降尺度研究框架，面向 GPU 
 
 ## 能力要点
 
-- 基于扩散模型的气候数据降尺度（全球到区域尺度）
-- 面向 GPU 集群与 HPC 系统设计
-- 提供 arXiv 预印本与 readthedocs 文档
-- 由 CNRS 开发，Grantham 基金会项目资助
+- 扩散模型驱动的气候数据降尺度（如近地表温度、风分量、降水）
+- AID-BC 偏差校正支持分位数映射或最优传输
+- 分块生成并拼装全球场，支持分布式训练与推理
+- 支持全球与区域域及长时间序列
 
 ## 适用场景
 
-- 在全球气候模式输出上做区域高分辨率降尺度
-- 科研团队在 HPC 集群上训练/评估扩散降尺度模型
-- 气候科学研究中引用与复现生成式降尺度方法
+- 把粗分辨率全球气候模式输出降尺度到区域高分辨率
+- 对气候模式预估（如 CMIP7）做偏差校正后生成细尺度结构
+- 在 GPU 集群/HPC 上训练和推理降尺度模型
 
 ## 场景标签
 
@@ -37,22 +37,20 @@ IPSL-AID 是基于扩散模型的气候数据降尺度研究框架，面向 GPU 
 
 ## 证据(README 行号)
 
-> L9: **IPSL-AID** is a high-performance research framework for **climate data downscaling**
-> L10: based on **diffusion models**, designed for **GPU clusters and HPC systems**.
-> L76:  title={IPSL-AID: Generative Diffusion Models for Climate Downscaling from Global to Regional Scales},
+> L10: **IPSL-AID** is a high-performance research framework for **climate data downscaling** based on **diffusion models*
 
 ## 星数曲线
 
 ```mermaid
 xychart-beta
     title "kardaneh/IPSL-AID 星数(近 2 点)"
-    x-axis ["2026-11-29", "2026-12-28"]
+    x-axis ["2026-11-30", "2026-12-29"]
     y-axis "stars" 15 --> 17
     line [16, 16]
 ```
 
-2026-11-29 16 → 2026-12-28 16（+0）
+2026-11-30 16 → 2026-12-29 16（+0）
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-10-30 · 置信度 high · 依据 README sha `3be1ad8c5330` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-29 · 置信度 high · 依据 README sha `53f52942ab19` · [字段定义](../../DATASET.md)*

@@ -44,13 +44,13 @@
 
 ```mermaid
 xychart-beta
-    title "ronnieops/pi-search-hub 星数(近 3 点)"
-    x-axis ["2026-11-29", "2026-11-30", "2026-12-28"]
-    y-axis "stars" 51 --> 54
-    line [52, 53, 53]
+    title "ronnieops/pi-search-hub 星数(近 2 点)"
+    x-axis ["2026-11-30", "2026-12-29"]
+    y-axis "stars" 52 --> 54
+    line [53, 53]
 ```
 
-2026-11-29 52 → 2026-12-28 53（+1）
+2026-11-30 53 → 2026-12-29 53（+0）
 
 
 ---

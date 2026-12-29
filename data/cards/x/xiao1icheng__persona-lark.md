@@ -42,6 +42,18 @@ Go 编写的飞书/Lark 桥接服务，把群聊消息转为 AI 编程工具任�
 > L13: 用 **Codex 或 Claude Code** 就能独立运行。接入 **Persona Hub** 后，可以让开发、测试和审核分头工作。飞书机器人使用长连接，无需公网服务器。
 > L146: 项目将聊天渠道、任务执行器与状态存储分开实现。目前接入的聊天平台为飞书和 Lark。更多细节见工程架构。
 
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "xiao1icheng/persona-lark 星数(近 2 点)"
+    x-axis ["2026-12-28", "2026-12-29"]
+    y-axis "stars" 3 --> 5
+    line [4, 4]
+```
+
+2026-12-28 4 → 2026-12-29 4（+0）
+
 
 ---
 *卡片 v1 · prompt 1.4 · 生成 2026-12-27 · 置信度 high · 依据 README sha `cb9161ee024e` · [字段定义](../../DATASET.md)*

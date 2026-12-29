@@ -2,9 +2,9 @@
 
 ⭐ 16 · TypeScript · MIT · 推送 2026-12-12 · [GitHub](https://github.com/robutlerai/webagents) · [官网](https://robutler.ai/webagents) · 组织维护
 
-**构建、运行与互联 AI agent 的 Python/TypeScript 框架**
+**构建、部署并货币化互联 AI Agent 的开源框架**
 
-开源框架，用 Python 和 TypeScript SDK 构建、服务并互联 AI agent。核心机制：模块化技能（工具/提示/钩子/HTTP 端点，支持 SKILL.md 格式）、agent 间自然语言委派与实时意图发现、基于 access 组的调用方权限控制、通过 @pricing 与 x402 支付挑战实现计费（经 Robutler 平台，创作者获得 Creator Rewards）。支持 OpenAI Chat Completions、A2A、MCP、ACP、OpenAI Realtime 等协议，自带 CLI 与操作系统沙箱。
+WebAgents 是用于构建互联 AI Agent 的开源框架，提供 Python 与 TypeScript SDK 和 Rust 设备端支持。核心机制包括：将工具、提示、钩子与 HTTP 端点组合为可复用技能，支持加载 SKILL.md 格式技能；通过意图匹配实现 Agent 间实时发现与自然语言任务委托；@pricing 装饰器实现按用量计费并通过 x402 支付；access 分组控制调用权限，命令在操作系统沙箱中运行。支持 OpenAI Chat Completions、A2A、MCP、UAMP 等多种协议，可发布到 Robutler 平台。
 
 ## 筛选速览
 
@@ -20,16 +20,17 @@
 
 ## 能力要点
 
-- Python/TypeScript 双 SDK，模块化技能组合（含 SKILL.md 格式）
-- agent 间委派、实时意图发现与经验证身份的互联
-- 支持 OpenAI/A2A/MCP/ACP/OpenAI Realtime 等协议
-- @pricing 定价工具与 x402 支付挑战，经 Robutler 计量结算
+- 模块化技能：工具/提示/钩子/HTTP 端点组合，兼容 SKILL.md 格式
+- Agent 间自然语言任务委托，实时发现且按用量计量
+- @pricing 定价工具，调用方经 x402 支付，创作者获 Creator Rewards
+- 支持 OpenAI/A2A/MCP/UAMP/ACP 等协议，含 CLI 工具
 
 ## 适用场景
 
-- 构建可对外提供服务的 AI agent 并通过 HTTP 服务化
-- 让多个 agent 互相发现、委派任务并计量使用
-- 给 agent 工具定价并通过 Robutler 获得使用收益
+- 构建可通过 Web of Agents 被发现的 AI Agent 服务
+- 为自己的工具或 API 设置计费并对外提供
+- 让多个 Agent 之间自动委托任务协作
+- 用 Rust 为设备接入 Agent 网络
 
 ## 场景标签
 
@@ -39,20 +40,20 @@
 
 > L5: WebAgents is an open-source framework for building connected AI agents with a simple, complete API. Put your agent i
 > L13: - **Modular skills.** Combine tools, prompts, hooks and HTTP endpoints into reusable skills, or load SKILL.md skill
-> L18: - **Every major protocol.** OpenAI Chat Completions, A2A (Agent2Agent) v1.0 with a signed agent card, UAMP and Open
+> L17: - **Trust and security.** `access:` groups decide who may call an agent and which tools each caller gets; shell and
 
 ## 星数曲线
 
 ```mermaid
 xychart-beta
-    title "robutlerai/webagents 星数(近 4 点)"
-    x-axis ["2026-11-29", "2026-12-18", "2026-12-26", "2026-12-28"]
+    title "robutlerai/webagents 星数(近 5 点)"
+    x-axis ["2026-11-30", "2026-12-18", "2026-12-26", "2026-12-28", "2026-12-29"]
     y-axis "stars" 12 --> 17
-    line [13, 14, 15, 16]
+    line [13, 14, 15, 16, 16]
 ```
 
-2026-11-29 13 → 2026-12-28 16（+3）
+2026-11-30 13 → 2026-12-29 16（+3）
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-10-31 · 置信度 high · 依据 README sha `edd60454e9fc` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-29 · 置信度 high · 依据 README sha `636961bb6075` · [字段定义](../../DATASET.md)*

@@ -40,6 +40,18 @@
 > L11: 面向 **AI Agent** 的 Android 运行时分析平台。手机端通过 Zygisk 注入轻量 Agent，电脑端 Host Daemon 提供存储、反汇编、索引与 **100 项 MCP 工具**，通过 `adh` 接入
 > L56: 推荐开启 **`--focused`**（暴露 28 个高频核心工具 + `adh_find_tools` 按需检索，避免一次性塞进 100 个 schema）：
 
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "decrypthub/AndroidDecryptHub 星数(近 2 点)"
+    x-axis ["2026-12-28", "2026-12-29"]
+    y-axis "stars" 148 --> 150
+    line [149, 149]
+```
+
+2026-12-28 149 → 2026-12-29 149（+0）
+
 
 ---
 *卡片 v1 · prompt 1.4 · 生成 2026-12-27 · 置信度 high · 依据 README sha `429a5518115e` · [字段定义](../../DATASET.md)*

@@ -41,6 +41,18 @@
 > L47: - Reads local quota read-only via **Codex App Server** (`account/rateLimits/read`) and **Antigravity CLI** (`agy us
 > L84: |**17 ACP Runners**|`claude-agent-acp`, `copilot`, `opencode`, `kimi`, `qwen`, etc.|Connected via Agent Client Prot
 
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "AustinPerfect/Fusion 星数(近 2 点)"
+    x-axis ["2026-12-28", "2026-12-29"]
+    y-axis "stars" 2 --> 4
+    line [3, 3]
+```
+
+2026-12-28 3 → 2026-12-29 3（+0）
+
 
 ---
 *卡片 v1 · prompt 1.4 · 生成 2026-12-27 · 置信度 high · 依据 README sha `11de7ceb70e6` · [字段定义](../../DATASET.md)*

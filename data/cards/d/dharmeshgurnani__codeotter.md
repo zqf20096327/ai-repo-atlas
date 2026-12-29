@@ -1,10 +1,10 @@
 # dharmeshgurnani/codeotter
 
-⭐ 18 · TypeScript · AGPL-3.0 · 推送 2026-12-27 · [GitHub](https://github.com/dharmeshgurnani/codeotter) · [官网](https://codeotter.io) · 个人维护 · 中文 README
+⭐ 18 · TypeScript · AGPL-3.0 · 推送 2026-12-27 · [GitHub](https://github.com/dharmeshgurnani/codeotter) · [官网](https://codeotter.io) · 个人维护
 
-**自托管 AI 代码审查工具：对 PR 生成评分与合并门禁**
+**自托管的 AI 代码评审工具：本地模型打分并设合并门槛**
 
-自托管的 AI 拉取请求审查工具：通过 CLI、Web 面板、GitHub Action 与 MCP 服务器对 diff 生成审查意见、6 项 0-100 评分和 9 项合并门禁，可按 AGENTS.md/CLAUDE.md 团队规范执行并内联提交修复。支持 GitHub、GitLab、Gitea、Forgejo 等 git 平台；可用 Anthropic/OpenAI 等托管 API key，也可经 Ollama 或本地 GGUF 端点运行开源模型实现离线审查。npm 提供 CLI/TUI/MCP，Web 应用经 Docker 或源码运行，AGPL-3.0 许可，声明零遥测。
+CodeOtter 是一个自托管的 AI 代码评审系统：对 pull request 或本地未提交改动运行模型评审，输出 6 项 0-100 分评分和 9 个合并门槛判定，并按 AGENTS.md/CLAUDE.md 团队约定给出内联修复建议。支持 GitHub、GitLab、Gitea、Forgejo、Bitbucket、Azure DevOps 等平台（部分为 stub 测试状态）。可用本地 GGUF 模型离线运行、代码不出本机，也可接入 Anthropic、OpenAI、Sarvam 等托管 API。以 npm 包提供 CLI/TUI/MCP server，Web 应用可 Docker 部署或源码运行，需 Node 22.18+。许可证为 AGPL-3.0。
 
 ## 筛选速览
 
@@ -20,17 +20,17 @@
 
 ## 能力要点
 
-- 6 项 0-100 评分与 9 项合并门禁，由 System 1 模型单次通过产出
-- 支持本地开源模型（Ollama、GGUF）与多种托管 API 提供商混搭
-- 提供 CLI、终端 UI、MCP 服务器与 GitHub Action（standalone/server 两种）
-- 一键从 Hugging Face 下载 GGUF 与 CodeT5 模型，识别 GPU
+- 6 项 0-100 评分与 9 个 yes/no 合并门槛，由 System 1 模型一次回答
+- 本地 GGUF/CodeT5 模型一键下载，离线运行且无遥测
+- 支持 GitHub/GitLab/Gitea/Forgejo/Bitbucket/Azure DevOps 多平台
+- 提供 GitHub Action、CLI、终端 UI 与 MCP server 多种入口
 
 ## 适用场景
 
-- 在 CI 中对每个 PR 自动留评分卡评论并按门禁拦截
-- 内网/离线环境下用本地模型做代码审查
-- 通过 Claude Code、Cursor 等 MCP 客户端调用审查工具
-- 接入 GitHub/Gitea/Forgejo 等多种 git 平台的 PR 流程
+- 用本地模型在 air-gapped 环境做 PR 代码评审
+- 在 CI 中对每个 pull request 自动更新评分卡评论
+- 按团队 AGENTS.md 约定执行合并前门槛检查
+- 通过 MCP 客户端（如 Claude Code）调用评审工具
 
 ## 场景标签
 
@@ -39,21 +39,21 @@
 ## 证据(README 行号)
 
 > L5: ### AI pull request review that runs on a local model. No API key, no per-seat bill.
-> L160: A System 1 model answers 6 scored rubrics and 9 yes/no merge gates in one pass. Typed answers, not numbers guessed
-> L195: Works with **any local open-weight model or hosted API** — mix and match System 1 and System 2 engines freely.
+> L7: **Self-hosted · GitHub, GitLab, Gitea, Forgejo, Bitbucket, Azure DevOps · 6 scores from 0 to 100 · 9 merge gates**
+> L117: |Scores|Prose opinions|**6 scores from 0 to 100 + 9 merge gates from a System 1 model**|
 
 ## 星数曲线
 
 ```mermaid
 xychart-beta
-    title "dharmeshgurnani/codeotter 星数(近 10 点)"
-    x-axis ["2026-11-11", "2026-11-30", "2026-12-03", "2026-12-04", "2026-12-06", "2026-12-09", "2026-12-13", "2026-12-23", "2026-12-24", "2026-12-28"]
-    y-axis "stars" 2 --> 19
-    line [3, 10, 11, 13, 14, 15, 16, 17, 18, 18]
+    title "dharmeshgurnani/codeotter 星数(近 9 点)"
+    x-axis ["2026-11-30", "2026-12-03", "2026-12-04", "2026-12-06", "2026-12-09", "2026-12-13", "2026-12-23", "2026-12-24", "2026-12-29"]
+    y-axis "stars" 9 --> 19
+    line [10, 11, 13, 14, 15, 16, 17, 18, 18]
 ```
 
-2026-11-11 3 → 2026-12-28 18（+15）
+2026-11-30 10 → 2026-12-29 18（+8）
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-25 · 置信度 high · 依据 README sha `e29a9d96519f` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-29 · 置信度 mid · 依据 README sha `ad86076f9dcb` · [字段定义](../../DATASET.md)*

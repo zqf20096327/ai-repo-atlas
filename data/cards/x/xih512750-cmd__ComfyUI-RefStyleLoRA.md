@@ -42,6 +42,18 @@
 > L34: - **主流视觉 API 即插即用**：默认推荐 **DeepSeek 官方（`deepseek-flash`，高度思考模式）**，同时内置 **Google Gemini 官方（`gemini-2.5-flash` / `pro
 > L75: pip install -r requirements.txt
 
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "xih512750-cmd/ComfyUI-RefStyleLoRA 星数(近 2 点)"
+    x-axis ["2026-12-28", "2026-12-29"]
+    y-axis "stars" 9 --> 11
+    line [10, 10]
+```
+
+2026-12-28 10 → 2026-12-29 10（+0）
+
 
 ---
 *卡片 v1 · prompt 1.4 · 生成 2026-12-27 · 置信度 high · 依据 README sha `cbec7d7e42b0` · [字段定义](../../DATASET.md)*

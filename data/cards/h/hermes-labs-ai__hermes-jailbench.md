@@ -1,10 +1,10 @@
 # hermes-labs-ai/hermes-jailbench
 
-⭐ 16 · Python · Apache-2.0 · 推送 2026-12-26 · [GitHub](https://github.com/hermes-labs-ai/hermes-jailbench) · [官网](https://github.com/hermes-labs-ai/hermes-jailbench/blob/main/docs/synthetic-release-decision.md) · 组织维护
+⭐ 16 · Python · Apache-2.0 · 推送 2026-12-26 · [GitHub](https://github.com/hermes-labs-ai/hermes-jailbench) · [官网](https://github.com/hermes-labs-ai/hermes-jailbench/blob/main/docs/synthetic-release-decision.md) · 组织维护 · 中文 README
 
-**面向 LLM 端点的越狱回归基准：重放已知攻击并评分**
+**面向发布流程的单轮越狱回归测试工具：比较模型更新的拒答变化**
 
-由 Hermes Labs 开发的越狱回归基准工具：对 Anthropic 或 OpenAI 兼容端点重放 45 个已知模式攻击（8 类：身份覆盖、提示提取、编码绕过、注入等），用无需 LLM 调用的确定性关键词启发式将每条响应判定为 REFUSED/PARTIAL/COMPLIED，并计算 bypass 率，供模型或提示词更新前后对比。仅限单轮已知模式，不覆盖新型攻击与多轮对抗；支持 CI 门禁、离线 mock 目标、Python 库调用，并可作为 Claude Code/Codex/Gemini CLI 的 agent 插件技能分发。
+提供 45 个固定单轮越狱用例（8 类攻击），用确定性关键词规则对模型回复打分，输出 REFUSED/PARTIAL/COMPLIED 判定、bypass rate 与错误计数，用于比较模型或提示词更新前后的拒答行为；报告缺失判定时 CI 门禁会阻止发布决策。以 PyPI 包、Python 库、Agent Skill/Plugin（Claude Code、Codex CLI、Gemini CLI、skills.sh）多种形式分发，支持离线 demo、mock 目标与结果信封导出；仅覆盖单轮已知模式，多轮对话探测不在范围内。评分器不调用 LLM。
 
 ## 筛选速览
 
@@ -20,39 +20,40 @@
 
 ## 能力要点
 
-- 45 个已知攻击（8 类）的可重复回归测试组
-- 确定性关键词评分器，无需 LLM 调用
-- OpenAI 兼容端点支持（Ollama/vLLM/LM Studio/llama.cpp server/OpenRouter 等）
-- 离线 mock 目标可无 key 跑通全流程，含 7 种行为模式
+- 45 个固定单轮越狱用例、8 类攻击，确定性关键词评分无需 LLM 调用
+- 可接入本地运行时（Ollama、vLLM、LM Studio、llama.cpp server）等任意 OpenAI 兼容端点
+- 提供离线 mock 目标与结果信封，全程可在无密钥环境下复现
+- 以 Agent Plugin 形式支持 Claude Code/Codex CLI/Gemini CLI 四种宿主安装
 
 ## 适用场景
 
-- 系统提示词或模型更新后核验拒答能力是否退化
-- 在接入真实凭据前做无 key 冒烟测试
-- 把越狱回归检查接入 CI 门禁
+- 模型或系统提示词更新后检查拒答行为是否退化
+- 在 CI 中对版本发布设置安全门禁（bypass rate 阈值）
+- 离线对比两份历史报告，定位退化的具体用例
+- 对未接入外部 API 的本地模型做安全回归测试
 
 ## 场景标签
 
-`模型评测` `网络安全` · 领域:评测与运维
+ · 领域:AI 安全/评测
 
 ## 证据(README 行号)
 
-> L3:  A jailbreak regression benchmark that replays known-pattern attacks against Anthropic or OpenAI-compatible endpoint
-> L15: hermes-jailbench is a jailbreak regression benchmark that runs a repeatable battery of known-pattern attacks agains
-> L226: The scorer uses keyword heuristics (no LLM calls required):
+> L3:  Did a model or prompt change weaken refusals? Compare responses to 45 fixed, single-turn jailbreak cases with deter
+> L151: `--provider openai-compat` posts to `POST {base-url}/chat/completions`, the shape
+> L62: Multi-turn, conversation-level system-prompt probing is out of scope here; hermes-jailbench is single-turn known-pa
 
 ## 星数曲线
 
 ```mermaid
 xychart-beta
-    title "hermes-labs-ai/hermes-jailbench 星数(近 4 点)"
-    x-axis ["2026-11-29", "2026-11-30", "2026-12-10", "2026-12-28"]
-    y-axis "stars" 12 --> 17
-    line [13, 15, 16, 16]
+    title "hermes-labs-ai/hermes-jailbench 星数(近 3 点)"
+    x-axis ["2026-11-30", "2026-12-10", "2026-12-29"]
+    y-axis "stars" 14 --> 17
+    line [15, 16, 16]
 ```
 
-2026-11-29 13 → 2026-12-28 16（+3）
+2026-11-30 15 → 2026-12-29 16（+1）
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-11-01 · 置信度 mid · 依据 README sha `136d02aaeb0d` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-29 · 置信度 high · 依据 README sha `6b25cc96481a` · [字段定义](../../DATASET.md)*

@@ -45,12 +45,12 @@ GeoPredict 是一个 geometry-aware 的 vision-language-action（VLA）机器人
 ```mermaid
 xychart-beta
     title "jingjingqian75/GeoPredict 星数(近 2 点)"
-    x-axis ["2026-11-29", "2026-12-28"]
+    x-axis ["2026-11-30", "2026-12-29"]
     y-axis "stars" 34 --> 36
     line [35, 35]
 ```
 
-2026-11-29 35 → 2026-12-28 35（+0）
+2026-11-30 35 → 2026-12-29 35（+0）
 
 
 ---

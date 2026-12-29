@@ -44,13 +44,13 @@ DSH-Code 是构建在官方 @deepseek-ai/dsh-base 之上的 out-of-tree 终端�
 
 ```mermaid
 xychart-beta
-    title "UNLINEARITY/dsh-code 星数(近 5 点)"
-    x-axis ["2026-11-29", "2026-11-30", "2026-12-17", "2026-12-26", "2026-12-28"]
-    y-axis "stars" 47 --> 52
-    line [51, 50, 49, 48, 48]
+    title "UNLINEARITY/dsh-code 星数(近 4 点)"
+    x-axis ["2026-11-30", "2026-12-17", "2026-12-26", "2026-12-29"]
+    y-axis "stars" 47 --> 51
+    line [50, 49, 48, 48]
 ```
 
-2026-11-29 51 → 2026-12-28 48（-3）
+2026-11-30 50 → 2026-12-29 48（-2）
 
 
 ---

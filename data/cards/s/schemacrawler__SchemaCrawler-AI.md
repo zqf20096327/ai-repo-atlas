@@ -1,10 +1,10 @@
 # schemacrawler/SchemaCrawler-AI
 
-⭐ 15 · Java · NOASSERTION · 推送 2026-12-27 · [GitHub](https://github.com/schemacrawler/SchemaCrawler-AI) · 组织维护
+⭐ 15 · Java · NOASSERTION · 推送 2026-12-27 · [GitHub](https://github.com/schemacrawler/SchemaCrawler-AI) · 个人维护
 
-**让 AI agent 通过 MCP 交互查询数据库 schema 元数据的 MCP 服务器**
+**为 AI agent 提供 MCP 服务器以查询数据库 schema 元数据**
 
-基于 SchemaCrawler 的 MCP 服务器，为 AI agent 提供交互式读取数据库 schema 元数据的通道，底层复用 SchemaCrawler 的数据库结构与元数据发现能力。面向需要让 AI 助手理解数据库结构的开发者和企业用户。采用 BUSL-1.1 许可：可自由阅读、修改和再分发源码，但生产或商业用途需另行商业授权；随附的 JDBC 驱动等第三方组件按各自许可分发。提供 Docker 镜像。
+SchemaCrawler AI 提供一个 MCP Server，让 AI agent 以交互方式查询数据库的 schema 元数据；基于 SchemaCrawler（数据库 schema 发现与理解工具）构建，主题标签覆盖元数据抽取与逆向工程。采用 MCP Server 形式交付，供 agent 接入使用。许可为 Business Source License 1.1：源码可读取、修改与再分发，但生产与商业使用受限，需另行商业协议。
 
 ## 筛选速览
 
@@ -20,37 +20,36 @@
 
 ## 能力要点
 
-- 以 MCP 服务器形式向 AI agent 暴露数据库 schema 元数据
-- 基于 SchemaCrawler 的数据库结构发现能力
-- 提供 Docker 镜像与 Docker MCP 镜像
+- 提供 MCP Server，供 AI agent 交互式查询数据库 schema 元数据
+- 基于 SchemaCrawler 数据库 schema 发现与理解工具构建
+- 源码可读取、修改、再分发（BUSL-1.1）
 
 ## 适用场景
 
-- 让 AI 编程助手在写 SQL 前查询表结构与元数据
-- 通过 MCP 协议向 agent 提供数据库 schema 上下文
-- 数据库逆向理解与文档化的 AI 辅助场景
+- 让 AI agent 通过 MCP 查询和理解数据库表结构与元数据
+- 为数据库文档生成或逆向工程提供元数据来源
 
 ## 场景标签
 
- · 领域:数据库工具/AI 基础设施
+ · 领域:数据库工具/AI 工具集成
 
 ## 证据(README 行号)
 
-> L16: **SchemaCrawler AI** provides an MCP Server to allow AI agents to have an interactive way to interrogate your datab
-> L20: **SchemaCrawler AI** is licensed under the Business Source License 1.1 (BUSL-1.1) license.
+> L15: **SchemaCrawler AI** provides an MCP Server to allow AI agents to have an interactive way to interrogate your datab
+> L19: **SchemaCrawler AI** is licensed under the Business Source License 1.1 (BUSL-1.1) license.
 
 ## 星数曲线
 
 ```mermaid
 xychart-beta
     title "schemacrawler/SchemaCrawler-AI 星数(近 3 点)"
-    x-axis ["2026-11-29", "2026-12-18", "2026-12-28"]
+    x-axis ["2026-11-30", "2026-12-18", "2026-12-29"]
     y-axis "stars" 13 --> 16
     line [14, 15, 15]
 ```
 
-2026-11-29 14 → 2026-12-28 15（+1）
+2026-11-30 14 → 2026-12-29 15（+1）
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-10-31 · 置信度 mid · 依据 README sha `2f1793d7ca1c` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-29 · 置信度 mid · 依据 README sha `8a4a1e312fe7` · [字段定义](../../DATASET.md)*

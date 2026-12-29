@@ -2,9 +2,9 @@
 
 ⭐ 16 · Go · AGPL-3.0 · 推送 2026-11-14 · [GitHub](https://github.com/helloxz/zlite) · [官网](https://note.xiaoz.top/doc/zlite) · 个人维护 · 中文 README
 
-**轻量命令行 AI agent：对话、写代码、自然语言管理服务器**
+**轻量 CLI AI agent：对话、写代码并用自然语言管理服务器**
 
-单文件二进制的 CLI AI agent，体积小于 12MB、内存占用约 20MB，支持 Linux/macOS/Windows。面向日常对话与轻量编码用户，也可作为服务器管理的 agent 大脑，通过自然语言操作 nginx 等服务。可接入任意 OpenAI 或 Anthropic 兼容模型并随时切换，提供 TUI 界面、内置文件/Shell/网页工具、MCP 与 ACP 协议支持、上下文自动压缩与危险操作人工确认机制。通过脚本安装，也可用 Go 1.25+ 从源码构建。
+单文件二进制的终端 AI agent，体积 <12MB、内存约 20MB，下载即可运行。提供 TUI 界面，内置读写文件、搜索、执行 shell 命令、抓取网页等工具，支持 MCP 服务器工具调用、项目级与全局 skills、会话持久化与恢复、长对话上下文压缩，危险操作需人工确认。可作为 ACP 客户端（Zed 等）的 agent 使用，也可通过自然语言操作 nginx 等服务器软件。
 
 ## 筛选速览
 
@@ -20,20 +20,20 @@
 
 ## 能力要点
 
-- 单文件二进制，<12MB 体积、≈20MB 内存占用
-- 兼容任意 OpenAI/Anthropic 兼容模型，多供应商随时切换
-- 内置文件读写、Shell 命令、网页抓取/搜索等工具
-- MCP、ACP 协议支持与危险操作人工确认
+- 单文件二进制 <12MB、约 20MB 内存，下载即用
+- 兼容 OpenAI/Anthropic 格式的多模型配置与切换
+- 内置文件读写、shell 执行、网页抓取与搜索工具，支持 MCP 与 skills
+- ACP 协议可作为 Zed 等客户端的 agent
 
 ## 适用场景
 
-- 在终端里做日常对话与轻量编码
-- 通过自然语言让 agent 操作和排查服务器软件
-- 作为 ACP 客户端（如 Zed）的 agent 后端
+- 在终端里进行日常对话和轻量编码
+- 用自然语言操作和管理服务器上的 nginx 等服务
+- 在 Zed 等 ACP 客户端中接入该 agent
 
 ## 场景标签
 
-`编码 Agent` `AI 助手` · 领域:编码与开发
+`编码 Agent` · 领域:编码与开发
 
 ## 证据(README 行号)
 
@@ -45,13 +45,13 @@
 ```mermaid
 xychart-beta
     title "helloxz/zlite 星数(近 2 点)"
-    x-axis ["2026-11-29", "2026-12-28"]
+    x-axis ["2026-11-30", "2026-12-29"]
     y-axis "stars" 15 --> 17
     line [16, 16]
 ```
 
-2026-11-29 16 → 2026-12-28 16（+0）
+2026-11-30 16 → 2026-12-29 16（+0）
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-10-31 · 置信度 high · 依据 README sha `54c8f9f5d35a` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-29 · 置信度 high · 依据 README sha `0bb7499c90dc` · [字段定义](../../DATASET.md)*

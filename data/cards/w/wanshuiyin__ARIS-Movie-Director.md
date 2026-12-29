@@ -45,13 +45,13 @@
 
 ```mermaid
 xychart-beta
-    title "wanshuiyin/ARIS-Movie-Director 星数(近 4 点)"
-    x-axis ["2026-11-29", "2026-11-30", "2026-12-10", "2026-12-28"]
-    y-axis "stars" 79 --> 85
-    line [80, 82, 84, 84]
+    title "wanshuiyin/ARIS-Movie-Director 星数(近 3 点)"
+    x-axis ["2026-11-30", "2026-12-10", "2026-12-29"]
+    y-axis "stars" 81 --> 85
+    line [82, 84, 84]
 ```
 
-2026-11-29 80 → 2026-12-28 84（+4）
+2026-11-30 82 → 2026-12-29 84（+2）
 
 
 ---

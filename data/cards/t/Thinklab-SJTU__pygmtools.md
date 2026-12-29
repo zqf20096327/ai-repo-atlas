@@ -45,13 +45,13 @@
 
 ```mermaid
 xychart-beta
-    title "Thinklab-SJTU/pygmtools 星数(近 2 点)"
-    x-axis ["2026-11-29", "2026-12-28"]
+    title "Thinklab-SJTU/pygmtools 星数(近 3 点)"
+    x-axis ["2026-11-30", "2026-12-28", "2026-12-29"]
     y-axis "stars" 351 --> 354
-    line [352, 353]
+    line [352, 353, 353]
 ```
 
-2026-11-29 352 → 2026-12-28 353（+1）
+2026-11-30 352 → 2026-12-29 353（+1）
 
 
 ---

@@ -2,9 +2,9 @@
 
 ⭐ 16 · Python · GPL-3.0 · 推送 2026-11-03 · [GitHub](https://github.com/42Ar/jaxon) · 个人维护
 
-**Python 库：将 pytree 结构高效存取为 HDF5 文件**
+**面向 JAX/NumPy 用户的 pytree 到 HDF5 序列化库**
 
-面向机器学习与科学计算场景的 Python 序列化库，功能限定为保存与加载任意嵌套 pytree（列表/元组/字典/集合/dataclass/NumPy/JAX 数组等）到自描述的 HDF5 文件，可用 h5dump、HDFView 等标准工具检视。机制上保存足够的类型信息以精确重建原对象与引用同一性，支持 schema 演化选项、to_jaxon/from_jaxon 自定义类型接口、marshaler 函数、dill 兜底（需显式开启）及 load_filter 部分加载。需 Python ≥ 3.10，pip 安装。与 Equinox 等 dataclass/JAX 生态兼容。
+Python 库，提供 save/load 两个 API，把任意嵌套的 pytree（dict/list/dataclass/NamedTuple/NumPy 数组/JAX Array 等）写入 HDF5 文件并在读取时还原原始 Python 类型与对象引用身份。存储格式自描述，可用 h5dump、HDFView 等标准工具检查。针对 dataclass 结构变化提供 schema evolution 选项，支持自定义类型 marshaler、可选的 dill 序列化兜底，以及按路径过滤的部分加载。要求 Python ≥ 3.10，通过 pip 安装。
 
 ## 筛选速览
 
@@ -20,39 +20,39 @@
 
 ## 能力要点
 
-- 精确还原类型与引用同一性（同一对象多处出现加载后仍为同一对象）
-- 自定义类型接口：to_jaxon/from_jaxon、marshaler 函数、dill 兜底
-- load_filter 支持大型 pytree 部分加载
-- 输出格式自描述，可被标准 HDF5 工具读取
+- save/load API 将 pytree 存为自描述 HDF5 文件，可脱离原代码读取
+- 跨 save/load 保留对象引用身份与精确 Python 数值类型
+- dataclass 字段增删时的 schema evolution 加载选项
+- load_filter 按路径部分加载大型 pytree
 
 ## 适用场景
 
-- 保存/加载 Equinox 等 JAX 模型参数与嵌套 dataclass
-- 以可检视的 HDF5 格式长期保存科学计算数据
-- 只加载大型 pytree 中需要的部分节点
+- 保存和恢复 JAX/Equinox 训练中的模型参数 pytree
+- 将含 NumPy 数组与 dataclass 的科学计算结果存档为可长期检查的 HDF5
+- 大文件中只加载所需子树，跳过无关分支
 
 ## 场景标签
 
- · 领域:科学计算/数据序列化
+ · 领域:机器学习/科学计算工具
 
 ## 证据(README 行号)
 
-> L6: Jaxon is a focused Python library for saving and loading arbitrary nested data structures
 > L14: Jaxon is well suited for machine learning and scientific computing. It is especially
 > L16: JAX, such as Equinox.
+> L25: pip install jaxon
 
 ## 星数曲线
 
 ```mermaid
 xychart-beta
     title "42Ar/jaxon 星数(近 2 点)"
-    x-axis ["2026-11-29", "2026-12-28"]
+    x-axis ["2026-11-30", "2026-12-29"]
     y-axis "stars" 15 --> 17
     line [16, 16]
 ```
 
-2026-11-29 16 → 2026-12-28 16（+0）
+2026-11-30 16 → 2026-12-29 16（+0）
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-10-31 · 置信度 high · 依据 README sha `bcc6a8d4db59` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-29 · 置信度 mid · 依据 README sha `33c29d47a1d6` · [字段定义](../../DATASET.md)*

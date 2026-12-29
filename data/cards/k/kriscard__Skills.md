@@ -2,9 +2,9 @@
 
 ⭐ 16 · JavaScript · MIT · 推送 2026-12-17 · [GitHub](https://github.com/kriscard/Skills) · 个人维护
 
-**覆盖开发/写作/生产力/知识管理的 agent 技能合集**
+**按领域组织的 agent 技能集：覆盖开发/写作/效率/知识管理**
 
-由个人维护的 agent 技能（skills）集合，按 Development（17 个）、Obsidian（13 个）、Writing（4 个）、Productivity（4 个）、Dotfiles（3 个）、Learning（2 个）六类组织。每个技能含 SKILL.md 与可选 references 目录，供 agent 会话中按请求自动加载或按名称调用（如 /daily、/standup）。通过 Skills CLI（npx skills@latest add）全局安装与更新，开发本仓库需 Node.js 18+ 与 pnpm 9+。README 记录了 code-review 取代 review/pr-review 的迁移说明。
+一组以 SKILL.md 形式组织的 agent 技能集合，按产品工程、开发、Obsidian、写作、效率、dotfiles、学习七个领域编目，含 kstack/orchestrate 等工作流协调技能。技能依赖宿主 agent 的工具与认证运行，不随本仓库附带独立运行时；提供 Skills CLI 全局安装命令，本地开发需 Node.js 18+ 与 pnpm 9+，并用 pnpm run validate 校验结构。README 说明 code-review 替代旧 review/pr-review 技能的迁移事项。MIT 许可。
 
 ## 筛选速览
 
@@ -20,39 +20,39 @@
 
 ## 能力要点
 
-- 六类共 43 个技能：开发、Obsidian、写作、生产力、Dotfiles、学习
-- 每个技能由 SKILL.md 与可选 references/ 目录构成
-- npx skills CLI 全局安装并支持后续 update 更新
-- pnpm run validate 校验技能结构、frontmatter 与引用
+- 七个领域共 50+ 个 SKILL.md 技能（开发、Obsidian、写作等）
+- kstack/orchestrate 工作流协调技能，复用宿主工具与认证
+- npx skills CLI 全局安装与更新
+- pnpm validate 校验技能结构、frontmatter 与引用
 
 ## 适用场景
 
-- 为 agent 会话添加代码审查、调试、提交、PR 等开发技能
-- 在 Obsidian 知识库中做笔记分类、周回顾与会议导入
-- 生成博客、文档、站会汇报等技术写作内容
+- 让 coding agent 按技能执行调试、code review、重构等工程任务
+- 在 Obsidian 笔记库中用 agent 做笔记分类、周回顾与知识召回
+- 为团队沉淀可复用的 agent 工作流与验证清单
 
 ## 场景标签
 
-`代码审查` `知识库管理` `AI 写作` · 领域:编码与开发
+`代码审查` `编码 Agent` `知识库管理` `Agent 框架` · 领域:Agent 开发
 
 ## 证据(README 行号)
 
-> L3: Agent skills for software development, Obsidian workflows, writing, productivity, dotfiles, and learning.
-> L39: ### Development
-> L115: skills/<category>/<name>/
+> L3: Portable agent skills for product engineering, software development, Obsidian, writing, productivity, dotfiles, and 
+> L43: ## Skill catalog
+> L145: Every skill has a `SKILL.md` with frontmatter and instructions. Larger skills use `references/` for progressive di
 
 ## 星数曲线
 
 ```mermaid
 xychart-beta
     title "kriscard/Skills 星数(近 2 点)"
-    x-axis ["2026-11-29", "2026-12-28"]
+    x-axis ["2026-11-30", "2026-12-29"]
     y-axis "stars" 15 --> 17
     line [16, 16]
 ```
 
-2026-11-29 16 → 2026-12-28 16（+0）
+2026-11-30 16 → 2026-12-29 16（+0）
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-10-30 · 置信度 high · 依据 README sha `38c3315349fe` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-29 · 置信度 high · 依据 README sha `7ebfc62d4254` · [字段定义](../../DATASET.md)*

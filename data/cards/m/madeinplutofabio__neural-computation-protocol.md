@@ -2,9 +2,9 @@
 
 ⭐ 15 · Rust · Apache-2.0 · 推送 2026-11-06 · [GitHub](https://github.com/madeinplutofabio/neural-computation-protocol) · [官网](https://crates.io/crates/ncp-runtime) · 个人维护
 
-**把 agent 例行任务改为确定性 WASM 计算的开源协议与运行时**
+**为 agent 开发者提供可复用沙箱化 WASM 工作流，替代不必要的 LLM 调用**
 
-面向平台/AI 工程师与 SRE 团队的 agent 基础设施：定义 NCP 协议（v0.2.3），将无文件系统、无网络、默认确定性的纯函数 WASM 计算单元（Brick）连成有类型边与路由策略的有向图，由 Rust 参考运行时（Wasmtime 43）沙箱执行并强制资源上限、产出可回放 trace。通过 ncp-mcp-server 接入 MCP 兼容宿主，通过 ncp-langgraph 作为 LangGraph 节点使用，从而减少 LLM 调用量与延迟。协议不自动识别或替换 LLM 调用，需开发者自行拆分快慢路径；提供 JSON Schema、验证器与一致性向量，Phase 3 集成分发阶段进行中。
+NCP 是面向 AI agent 的工作流执行协议与运行时：将确定性业务逻辑封装为 WebAssembly Brick 组成的图，打包成带 SHA-256 校验的版本化工作流包，供多个 agent 通过 Python SDK、MCP 或 LangGraph 安装与调用，从而让语言模型只处理需要智能的任务。参考运行时基于 Wasmtime，默认不向 Brick 暴露文件系统、网络或 WASI，并有内存与输出限制；工作流可多版本并存，本地运行无需中央注册表或托管服务。
 
 ## 筛选速览
 
@@ -12,7 +12,7 @@
 |---|---|---|
 | AI 角色 | `ai-ecosystem` | LLM/agent 周边工具 |
 | 许可风险 | `permissive` | Apache-2.0 |
-| 部署形态 | `self-host` | docker 或自建部署 |
+| 部署形态 | `library` | 以包/库形式分发 |
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |
 | 安装摩擦 | `low` | 无编译、无系统依赖或容器化 |
@@ -20,17 +20,16 @@
 
 ## 能力要点
 
-- Brick 为沙箱化 WASM 纯函数：无文件系统/网络、默认确定性
-- 图执行带类型边、路由策略、阈值门控与资源上限，产出可回放 trace
-- MCP 适配器（每个 graph 暴露为一个 MCP 工具）与 LangGraph 节点封装包
-- 协议含规范、JSON Schema、验证器与一致性测试向量
+- WASM Brick 组成可复用、可审计、可重放的执行图
+- 工作流打包为版本化 archive，跨 agent 与框架安装复用
+- Wasmtime 沙箱执行：默认无文件系统/网络/WASI 暴露，含内存与输出限制
+- 提供 Python SDK、MCP server 与 LangGraph 三种集成
 
 ## 适用场景
 
-- 把高频 agent 工作流中的确定性任务移出 LLM 调用以降低成本与延迟
-- 为支持工单分流等混合场景构建确定性快路径加 LLM 升级路径
-- 以可回放 trace 审计与复现 agent 决策过程
-- 通过 MCP 或 LangGraph 在既有 agent 栈中调用 NCP 图
+- 将多个 AI agent 共用的确定性规则逻辑实现一次并分发复用
+- 减少 agent 中可用普通软件处理的 LLM 调用以降低 token 开销
+- 在自有基础设施上本地运行沙箱化的可追溯工作流
 
 ## 场景标签
 
@@ -38,21 +37,22 @@
 
 ## 证据(README 行号)
 
-> L36: NCP is an open protocol + reference implementation for building **agentic systems from small, sandboxed WASM functi
-> L17: NCP works alongside your existing agent stack through MCP and LangGraph.
+> L13: NCP lets developers move that work into **reusable, sandboxed WebAssembly workflows**, keeping AI models for the ta
+> L81: NCP doesn't replace language models, agent frameworks, or general-purpose programming. It gives them a reusable exe
+> L127: - **Framework integration:** Reuse installed workflows through Python, MCP, and LangGraph.
 
 ## 星数曲线
 
 ```mermaid
 xychart-beta
     title "madeinplutofabio/neural-computation-protocol 星数(近 4 点)"
-    x-axis ["2026-11-29", "2026-12-06", "2026-12-20", "2026-12-28"]
+    x-axis ["2026-11-30", "2026-12-06", "2026-12-20", "2026-12-29"]
     y-axis "stars" 13 --> 16
     line [15, 14, 15, 15]
 ```
 
-2026-11-29 15 → 2026-12-28 15（+0）
+2026-11-30 15 → 2026-12-29 15（+0）
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-10-30 · 置信度 mid · 依据 README sha `e5edad90fbfd` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-29 · 置信度 high · 依据 README sha `e72b81a5acd2` · [字段定义](../../DATASET.md)*

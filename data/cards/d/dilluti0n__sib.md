@@ -40,6 +40,18 @@ Sib 是构建在 Git 之上的 AI 客户端：用户通过 `sib ask` 等命令�
 > L3: An AI client built on Git.
 > L16: Sib can run bash commands too. [Any executable can be a
 
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "dilluti0n/sib 星数(近 2 点)"
+    x-axis ["2026-12-28", "2026-12-29"]
+    y-axis "stars" 10 --> 12
+    line [11, 11]
+```
+
+2026-12-28 11 → 2026-12-29 11（+0）
+
 
 ---
 *卡片 v1 · prompt 1.4 · 生成 2026-12-27 · 置信度 high · 依据 README sha `f7fb93489c58` · [字段定义](../../DATASET.md)*

@@ -46,12 +46,12 @@ AWS 官方 samples 仓库下的参考实现：以 Amazon Bedrock 托管基础模
 ```mermaid
 xychart-beta
     title "aws-samples/rag-with-amazon-bedrock-and-opensearch 星数(近 3 点)"
-    x-axis ["2026-11-29", "2026-12-25", "2026-12-28"]
+    x-axis ["2026-11-30", "2026-12-25", "2026-12-29"]
     y-axis "stars" 59 --> 62
     line [60, 61, 61]
 ```
 
-2026-11-29 60 → 2026-12-28 61（+1）
+2026-11-30 60 → 2026-12-29 61（+1）
 
 
 ---

@@ -45,13 +45,13 @@
 
 ```mermaid
 xychart-beta
-    title "emiliioaguirre/youtube-live-tts 星数(近 4 点)"
-    x-axis ["2026-11-29", "2026-11-30", "2026-12-02", "2026-12-28"]
-    y-axis "stars" 55 --> 59
-    line [56, 58, 57, 57]
+    title "emiliioaguirre/youtube-live-tts 星数(近 3 点)"
+    x-axis ["2026-11-30", "2026-12-02", "2026-12-29"]
+    y-axis "stars" 56 --> 59
+    line [58, 57, 57]
 ```
 
-2026-11-29 56 → 2026-12-28 57（+1）
+2026-11-30 58 → 2026-12-29 57（-1）
 
 
 ---

@@ -44,13 +44,13 @@ PolyglotLite 是用于训练和运行 100M-500M 参数多语言语言模型的 P
 
 ```mermaid
 xychart-beta
-    title "IIIDman/polyglotlite 星数(近 3 点)"
-    x-axis ["2026-11-29", "2026-11-30", "2026-12-28"]
-    y-axis "stars" 45 --> 48
-    line [47, 46, 46]
+    title "IIIDman/polyglotlite 星数(近 2 点)"
+    x-axis ["2026-11-30", "2026-12-29"]
+    y-axis "stars" 45 --> 47
+    line [46, 46]
 ```
 
-2026-11-29 47 → 2026-12-28 46（-1）
+2026-11-30 46 → 2026-12-29 46（+0）
 
 
 ---

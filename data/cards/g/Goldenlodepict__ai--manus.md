@@ -44,13 +44,13 @@ Manus 是一个自主 AI 代理，宣称可在用户授权下自行编写并执�
 
 ```mermaid
 xychart-beta
-    title "Goldenlodepict/ai--manus 星数(近 3 点)"
-    x-axis ["2026-11-29", "2026-11-30", "2026-12-28"]
-    y-axis "stars" 20 --> 107
-    line [100, 27, 27]
+    title "Goldenlodepict/ai--manus 星数(近 2 点)"
+    x-axis ["2026-11-30", "2026-12-29"]
+    y-axis "stars" 26 --> 28
+    line [27, 27]
 ```
 
-2026-11-29 100 → 2026-12-28 27（-73）
+2026-11-30 27 → 2026-12-29 27（+0）
 
 
 ---

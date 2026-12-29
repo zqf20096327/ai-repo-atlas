@@ -2,9 +2,9 @@
 
 ⭐ 16 · HTML · 推送 2026-12-17 · [GitHub](https://github.com/Android-PowerUser/ScreenOperator) · 个人维护
 
-**Android 应用：用视觉 LLM 的指令操作手机屏幕**
+**Android 无屏操作 agent 应用：用视觉 LLM 执行屏幕操作**
 
-Android 端应用，接收视觉 LLM 下发的指令并执行屏幕操作，可通过 API 在 Termux 中直接执行命令；每次更新后需点击 Restore System Message 获取新工具。以 APK 安装包分发（GitHub 版本更新快于 Play Store），并支持用户分享自定义 Skill Set。README 提示 Google 账号若被识别为未满 18 岁将无法获取 API key，可用 Freedom 订阅作为替代方案。
+一款 Android 应用，通过视觉 LLM 的指令自动操作手机屏幕，形成 AI Agent 流程。可通过 API 在 Termux 中直接执行命令，并支持与 OpenClaw 集成；每次更新后需点击 Restore System Message 获取新工具。用户可分享自己的 Skill Set。以 APK 形式分发，GitHub 更新快于 Play Store；未满 18 岁的 Google 账号无法获取 API key，README 提示可用 Freedom subscription 绕过。
 
 ## 筛选速览
 
@@ -16,20 +16,20 @@ Android 端应用，接收视觉 LLM 下发的指令并执行屏幕操作，可�
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |
 | 安装摩擦 | `low` | 无编译、无系统依赖或容器化 |
-| 成熟度 | — | 结构信号不足 |
+| 成熟度 | `idea` | |
 
 ## 能力要点
 
-- 视觉 LLM 指令驱动的 Android 屏幕操作应用
+- 以视觉 LLM 指令驱动 Android 屏幕操作
 - 支持通过 API 在 Termux 中直接执行命令
-- 提供 Skill Set 分享机制
-- 以 APK 形式分发，GitHub 版本更新频率高于 Play Store
+- 用户可自建并分享 Skill Set
+- 提供 APK 下载，功能不受 Play Store 政策限制
 
 ## 适用场景
 
-- 在 Android 手机上用 AI agent 执行屏幕操作
-- 在 Termux 中调用命令执行工具
-- 分享和复用自定义 Skill Set
+- 让 AI agent 自动完成手机上的屏幕操作任务
+- 在 Termux 中用自然语言指令执行命令
+- 分享与复用他人发布的 Skill Set
 
 ## 场景标签
 
@@ -37,21 +37,21 @@ Android 端应用，接收视觉 LLM 下发的指令并执行屏幕操作，可�
 
 ## 证据(README 行号)
 
-> L2: ### Operates the screen with AI
-> L3: This Android app operates the screen with commands from vision LLMs.
+> L3: This Android app operates the screen with commands from vision LLMs (AI Agent).
+> L6: It can now execute commands directly in Termux via API. After each update, click "Restore System Message" to access 
 
 ## 星数曲线
 
 ```mermaid
 xychart-beta
     title "Android-PowerUser/ScreenOperator 星数(近 2 点)"
-    x-axis ["2026-11-29", "2026-12-28"]
+    x-axis ["2026-11-30", "2026-12-29"]
     y-axis "stars" 15 --> 17
     line [16, 16]
 ```
 
-2026-11-29 16 → 2026-12-28 16（+0）
+2026-11-30 16 → 2026-12-29 16（+0）
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-10-31 · 置信度 high · 依据 README sha `1afb4affbf3d` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-29 · 置信度 mid · 依据 README sha `dc5afa334acd` · [字段定义](../../DATASET.md)*

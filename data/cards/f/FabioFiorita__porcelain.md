@@ -2,9 +2,9 @@
 
 ⭐ 16 · TypeScript · MIT · 推送 2026-12-27 · [GitHub](https://github.com/FabioFiorita/porcelain) · [官网](https://porcelain.fabiofiorita.com) · 个人维护
 
-**审阅编码 agent 改动的桌面/Web 工具：按决策走查 diff 并回复评论**
+**由新 agent 逐行走读代码变更的开发者代码评审工具**
 
-面向使用编码 agent 的开发者：不运行 agent，而是与其并排工作，通过 MCP 协议让 agent 发布逐项决策简报，用户按停靠点阅读 diff，可就文件或行评论，agent 在同一线程回答。未解释的改动有独立停靠点，检查运行结果与截图保留在审阅中，并标注代码事后变更。支持大仓库（置顶/隐藏文件、commit 图浏览、推拉操作），可在每台存仓库的机器上跑 server，从一处访问全部。提供 Mac 应用（Apple silicon）与 npx 运行的服务器+浏览器模式；无账户、不上传代码。iPhone/iPad 版标注即将推出。
+Porcelain 将编码 agent 完成的变更交给一个未接触过该工作的 agent，由其读取并生成逐步的 Walkthrough：说明改了什么、为何改动，并在代码旁留下需要用户决策的问题；用户提问后可将答案并入评审草稿，手动发布为 pull request 评论或 Markdown。它本身不运行编码 agent，而是配合已有的 agent 使用；走读 agent 只读运行、不编辑代码。提供 Mac 应用、浏览器/服务器模式及移动端，无账号、代码留在本机，走读通过用户自己的 Claude Code 或 Codex 登录生成。
 
 ## 筛选速览
 
@@ -20,16 +20,16 @@
 
 ## 能力要点
 
-- 通过 MCP 让 agent 发布逐决策审阅简报，用户评论、agent 同线程回复
-- 未解释的改动单独设停靠点，reviewed 标记统计剩余项
-- 审阅中保留 agent 跑的检查与截图，并检测其后代码是否再变
-- 多机各跑 server、单一入口访问所有仓库
+- 新 agent 生成逐步 Walkthrough，代码行旁附注释与待决策项
+- 读步骤即标记文件已评审，未覆盖文件在末尾列出
+- 走读 agent 只读运行，不编辑代码、不伪造证据
+- 支持 Mac 应用、浏览器/服务器与 iOS/Android 客户端
 
 ## 适用场景
 
-- 让编码 agent 交付后按顺序走查每个改动再决定保留
-- 在文件或行级别向 agent 提问并跟踪回复
-- 在本地/内网环境下不外传代码地审阅 agent 工作
+- 评审自己未曾逐行阅读的 agent 生成代码
+- 在代码旁就架构与产品决策向 agent 提问
+- 将评审结果发布为 pull request 评论或交给编码 agent 的 Markdown
 
 ## 场景标签
 
@@ -37,22 +37,22 @@
 
 ## 证据(README 行号)
 
-> L13: I started building my own agent harness and then watched T3 Code do it better than I could. So Porcelain does not r
-> L21: - **Comment back.** Ask on a file or a line. The agent answers in the same thread over MCP.
-> L50: Porcelain talks to agents over MCP. Add it to your agent's MCP configuration and start the agent from a repository 
+> L5: Porcelain hands a change to an agent that has never seen it. That agent reads the work and writes a **Walkthrough**:
+> L17: Porcelain does not run your coding agent. It sits beside the one you already use, in the terminal, the desktop app 
+> L54: Porcelain writes walkthroughs through the Claude Code (`claude`) or Codex (`codex`) CLI on the machine that runs th
 
 ## 星数曲线
 
 ```mermaid
 xychart-beta
     title "FabioFiorita/porcelain 星数(近 4 点)"
-    x-axis ["2026-11-29", "2026-12-05", "2026-12-16", "2026-12-28"]
+    x-axis ["2026-11-30", "2026-12-05", "2026-12-16", "2026-12-29"]
     y-axis "stars" 13 --> 17
     line [14, 15, 16, 16]
 ```
 
-2026-11-29 14 → 2026-12-28 16（+2）
+2026-11-30 14 → 2026-12-29 16（+2）
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-10-31 · 置信度 high · 依据 README sha `ec44ce412116` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-29 · 置信度 high · 依据 README sha `f89d66075491` · [字段定义](../../DATASET.md)*

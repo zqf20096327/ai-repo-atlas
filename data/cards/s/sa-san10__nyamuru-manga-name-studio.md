@@ -44,13 +44,13 @@
 
 ```mermaid
 xychart-beta
-    title "sa-san10/nyamuru-manga-name-studio 星数(近 2 点)"
-    x-axis ["2026-11-29", "2026-12-28"]
+    title "sa-san10/nyamuru-manga-name-studio 星数(近 3 点)"
+    x-axis ["2026-11-30", "2026-12-28", "2026-12-29"]
     y-axis "stars" 39 --> 42
-    line [40, 41]
+    line [40, 41, 41]
 ```
 
-2026-11-29 40 → 2026-12-28 41（+1）
+2026-11-30 40 → 2026-12-29 41（+1）
 
 
 ---

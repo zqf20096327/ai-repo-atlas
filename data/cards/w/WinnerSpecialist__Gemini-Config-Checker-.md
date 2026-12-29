@@ -45,13 +45,13 @@
 
 ```mermaid
 xychart-beta
-    title "WinnerSpecialist/Gemini-Config-Checker- 星数(近 5 点)"
-    x-axis ["2026-11-29", "2026-11-30", "2026-12-05", "2026-12-24", "2026-12-28"]
-    y-axis "stars" 231 --> 471
-    line [451, 253, 252, 251, 251]
+    title "WinnerSpecialist/Gemini-Config-Checker- 星数(近 4 点)"
+    x-axis ["2026-11-30", "2026-12-05", "2026-12-24", "2026-12-29"]
+    y-axis "stars" 250 --> 254
+    line [253, 252, 251, 251]
 ```
 
-2026-11-29 451 → 2026-12-28 251（-200）
+2026-11-30 253 → 2026-12-29 251（-2）
 
 
 ---

@@ -44,13 +44,13 @@
 
 ```mermaid
 xychart-beta
-    title "alpine-docker/ollama 星数(近 3 点)"
-    x-axis ["2026-11-29", "2026-11-30", "2026-12-28"]
-    y-axis "stars" 61 --> 65
-    line [62, 64, 64]
+    title "alpine-docker/ollama 星数(近 2 点)"
+    x-axis ["2026-11-30", "2026-12-29"]
+    y-axis "stars" 63 --> 65
+    line [64, 64]
 ```
 
-2026-11-29 62 → 2026-12-28 64（+2）
+2026-11-30 64 → 2026-12-29 64（+0）
 
 
 ---

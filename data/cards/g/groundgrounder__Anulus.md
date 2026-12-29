@@ -41,6 +41,18 @@ Anulus 是运行于 macOS 26.0+ 与 Linux 的原生桌面与终端宿主，通�
 > L12: As a single-user local interactive client, Anulus launches unmodified official CLI binaries directly over their pub
 > L97: Anulus connects to local ACP tools and native Codex `app-server` CLIs, with 13 built-in presets (Antigravity, Oh My
 
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "groundgrounder/Anulus 星数(近 2 点)"
+    x-axis ["2026-12-28", "2026-12-29"]
+    y-axis "stars" 2 --> 4
+    line [3, 3]
+```
+
+2026-12-28 3 → 2026-12-29 3（+0）
+
 
 ---
 *卡片 v1 · prompt 1.4 · 生成 2026-12-27 · 置信度 high · 依据 README sha `a1058e168097` · [字段定义](../../DATASET.md)*

@@ -41,6 +41,18 @@
 > L5: Instead of immediately writing a prompt from a one-line request, this skill acts as a **Senior Prompt Architect**: i
 > L24: **Claude Code** — copy the skill into your personal skills directory:
 
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "Noop-P/prompt-generation-skill 星数(近 2 点)"
+    x-axis ["2026-12-28", "2026-12-29"]
+    y-axis "stars" 2 --> 4
+    line [3, 3]
+```
+
+2026-12-28 3 → 2026-12-29 3（+0）
+
 
 ---
 *卡片 v1 · prompt 1.4 · 生成 2026-12-27 · 置信度 high · 依据 README sha `b9ddddad31e5` · [字段定义](../../DATASET.md)*

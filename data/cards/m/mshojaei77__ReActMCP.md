@@ -40,6 +40,18 @@ ReActor 是本地优先的开源个人 AI 助手，核心引擎 ReActMCP 用 Pyt
 > L24: ReActor is designed to help people turn a request into work they can review. Its Python engine, **ReActMCP**, conne
 > L39: |Local and hosted models|Available|Use OpenAI, OpenRouter, Ollama, vLLM or a custom OpenAI-compatible endpoint. Too
 
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "mshojaei77/ReActMCP 星数(近 2 点)"
+    x-axis ["2026-12-28", "2026-12-29"]
+    y-axis "stars" 143 --> 145
+    line [144, 144]
+```
+
+2026-12-28 144 → 2026-12-29 144（+0）
+
 
 ---
 *卡片 v1 · prompt 1.4 · 生成 2026-12-27 · 置信度 high · 依据 README sha `0f2192feabcb` · [字段定义](../../DATASET.md)*

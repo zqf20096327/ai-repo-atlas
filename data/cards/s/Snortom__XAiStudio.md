@@ -42,6 +42,18 @@
 > L130: AI 已深度融入 API 调试、数据库、SSH、笔记、待办与项目管理等日常开发环节，无需切换到其他聊天工具，在当前位置即可获得帮助。
 > L134: - 支持 OpenAI 兼容接口、Anthropic Claude、DeepSeek、通义千问、Kimi、Gemini、Ollama 本地模型，以及系统代理与 one-api 类自建网关。
 
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "Snortom/XAiStudio 星数(近 2 点)"
+    x-axis ["2026-12-28", "2026-12-29"]
+    y-axis "stars" 2 --> 4
+    line [3, 3]
+```
+
+2026-12-28 3 → 2026-12-29 3（+0）
+
 
 ---
 *卡片 v1 · prompt 1.4 · 生成 2026-12-27 · 置信度 high · 依据 README sha `211f24ea8e1d` · [字段定义](../../DATASET.md)*

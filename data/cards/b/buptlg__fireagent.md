@@ -44,13 +44,13 @@
 
 ```mermaid
 xychart-beta
-    title "buptlg/fireagent 星数(近 3 点)"
-    x-axis ["2026-11-29", "2026-11-30", "2026-12-28"]
-    y-axis "stars" 73 --> 76
-    line [74, 75, 75]
+    title "buptlg/fireagent 星数(近 2 点)"
+    x-axis ["2026-11-30", "2026-12-29"]
+    y-axis "stars" 74 --> 76
+    line [75, 75]
 ```
 
-2026-11-29 74 → 2026-12-28 75（+1）
+2026-11-30 75 → 2026-12-29 75（+0）
 
 
 ---

@@ -2,9 +2,9 @@
 
 ⭐ 16 · Python · MIT · 推送 2026-12-22 · [GitHub](https://github.com/ToucanDB/ToucanDB) · [官网](https://PierreHenry.Dev) · 个人维护
 
-**嵌入式本地向量数据库引擎，面向 RAG 与语义搜索**
+**本地嵌入型向量数据库引擎，服务 RAG 与语义检索开发者**
 
-以 Python 库形式提供的嵌入式、本地优先向量数据库：用 SQLite WAL 做原子持久化、FAISS 做向量索引（flat/HNSW/IVF），无需独立数据库服务器。内置无模型依赖的 RAG 管线（分块、命名空间隔离、来源归因、可注入生成器），并提供 Sentence Transformers/OpenAI 嵌入适配器。定位为嵌入组件而非分布式服务：单进程独占数据库目录，不自带 HTTP/认证/多租户；自述为 beta 阶段。适用桌面工具、本地 agent、私有 RAG 等。
+以 Python 库形式嵌入应用的向量数据库，用 SQLite 做持久化、FAISS 做向量检索，无需独立数据库服务器。支持余弦/点积/欧氏相似度、flat 精确检索与 HNSW/IVF 近似索引、原子批量写入、崩溃后索引重建、可选加密和 LRU 缓存预算。内置无依赖的 RAG 管道（分块、命名空间隔离、来源归因、注入生成器），提供 Sentence Transformers 与 OpenAI 的懒加载嵌入适配器。限制：单进程拥有数据库目录，非分布式，不自带 HTTP/认证/多租户，当前为 beta。
 
 ## 筛选速览
 
@@ -20,16 +20,17 @@
 
 ## 能力要点
 
-- SQLite 原子持久化 + FAISS 索引（flat/HNSW/IVF），无独立服务器
-- 核心包内置 RAG 管线，不引入模型或框架依赖
-- 可选认证加密与崩溃后确定性索引重建
-- 异步 API 与数据库级 LRU 缓存预算
+- SQLite 持久化 + FAISS 检索，单进程嵌入运行，无需后端服务器
+- flat/HNSW/IVF 三种索引与三种相似度度量
+- 崩溃后按 generation 检查确定性重建索引快照
+- 核心包内置零依赖 RAG 管道，含来源归因与检索评估
 
 ## 适用场景
 
-- 桌面工具或本地 agent 中嵌入语义搜索能力
-- 私有 RAG 场景下存储与检索向量，无需部署服务端
-- 评测管线中做本地向量检索
+- 为桌面工具或本地 agent 加语义检索与应用记忆
+- 搭建私有化 RAG 应用，数据不出本机
+- 在自有应用进程内嵌向量检索，避免部署独立数据库服务
+- 对嵌入检索做 recall/MRR 评估与管道追踪
 
 ## 场景标签
 
@@ -38,21 +39,21 @@
 ## 证据(README 行号)
 
 > L3: **Store, index, and search high-dimensional vector embeddings. Built for RAG systems, semantic search, and LLM appli
-> L11: An embedded, local-first vector database for semantic search, RAG, and
-> L12: application memory. ToucanDB combines atomic SQLite persistence with FAISS
+> L9: An embedded, local-first vector database for semantic search, RAG, and
+> L30: - A dependency-free RAG pipeline with chunking, namespace isolation, pruning,
 
 ## 星数曲线
 
 ```mermaid
 xychart-beta
     title "ToucanDB/ToucanDB 星数(近 2 点)"
-    x-axis ["2026-11-29", "2026-12-28"]
+    x-axis ["2026-11-30", "2026-12-29"]
     y-axis "stars" 15 --> 17
     line [16, 16]
 ```
 
-2026-11-29 16 → 2026-12-28 16（+0）
+2026-11-30 16 → 2026-12-29 16（+0）
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-10-30 · 置信度 high · 依据 README sha `9bda1788ecad` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-29 · 置信度 high · 依据 README sha `6b084ccc9ab4` · [字段定义](../../DATASET.md)*

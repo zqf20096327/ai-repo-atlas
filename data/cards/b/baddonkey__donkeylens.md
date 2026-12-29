@@ -40,6 +40,18 @@
 > L19: - **Search by image meaning:** Find photos by visual content with local AI search after its model is available. See
 > L26: - **Keep the index local:** Password-protected databases encrypt the index and supported thumbnail, preview, and AI
 
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "baddonkey/donkeylens 星数(近 2 点)"
+    x-axis ["2026-12-28", "2026-12-29"]
+    y-axis "stars" 12 --> 14
+    line [13, 13]
+```
+
+2026-12-28 13 → 2026-12-29 13（+0）
+
 
 ---
 *卡片 v1 · prompt 1.4 · 生成 2026-12-27 · 置信度 high · 依据 README sha `9906a6fde615` · [字段定义](../../DATASET.md)*

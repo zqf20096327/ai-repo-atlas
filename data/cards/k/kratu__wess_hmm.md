@@ -2,9 +2,9 @@
 
 ⭐ 15 · Python · Apache-2.0 · 推送 2026-12-07 · [GitHub](https://github.com/kratu/wess_hmm) · 个人维护
 
-**量化研究者用 HMM+Wasserstein 混合模型做市场状态识别**
+**量化研究者的 HMM+Wasserstein 市场状态检测框架**
 
-将高斯 HMM 的时间概率推断与基于 Wasserstein 距离的分布聚类结合，把实时行情划分为 Trending/Range/Choppy/Transitional 四类状态。离线阶段用动量、波动率、ATR、滚动收益等特征无监督训练，产物以 joblib 持久化；在线阶段通过 OpenAlgo API 拉取分钟级行情并输出带置信度与熵诊断的状态标签和可视化。供量化研究与算法实验使用，作者声明其并非生产级交易信号生成器，且对特征漂移敏感需定期重校准。
+将高斯 HMM 与 Wasserstein 距离聚类结合的市场机制推断框架，对实时行情特征（动量、波动率、ATR 归一化、滚动收益）输出 Trending/Range/Choppy/Transitional 四类状态标签。含离线训练模块、在线推理模块、多尺度平滑与熵-置信度门控逻辑、持久性治理器，以及诊断可视化脚本。需配置 OpenAlgo API key 获取实时数据，提供预训练模型文件，声明用于量化研究与教学，非生产交易信号生成器。
 
 ## 筛选速览
 
@@ -20,16 +20,16 @@
 
 ## 能力要点
 
-- HMM 后验概率与 Wasserstein 距离加权融合的门控判定逻辑
-- 多尺度平滑与熵-置信度过滤减少状态抖动
-- 提供预训练 .p 模型文件与诊断可视化脚本
-- 通过 OpenAlgo API 获取实盘/近期数据并输出实时状态标签
+- HMM 时序概率推断 + Wasserstein 分布聚类的混合架构
+- 熵-置信度门控与持久性治理器减少状态误翻转
+- 预训练模型随仓库附带，含训练与推理完整脚本
+- 提供 repo 级方法论论文与引用条目
 
 ## 适用场景
 
-- 研究趋势/震荡/混乱行情的状态识别方法
-- 为算法交易实验提供 regime-aware 的市场结构标注
-- 教学场景演示 HMM 与分布聚类混合建模
+- 对日内行情做实时市场状态分段检测
+- 量化研究中探索机制感知的交易策略
+- 教学场景演示 HMM 与分布聚类的混合建模
 
 ## 场景标签
 
@@ -38,20 +38,21 @@
 ## 证据(README 行号)
 
 > L7: This repository implements a **hybrid market regime inference system** combining **Hidden Markov Models (HMM)** with
-> L189: This repository is meant for **quantitative research, algorithmic experimentation, and educational use**.
+> L9: It is designed for **real-time regime detection** and **quantitative market structure analysis** using compact, inte
+> L209: This repository is meant for **quantitative research, algorithmic experimentation, and educational use**.
 
 ## 星数曲线
 
 ```mermaid
 xychart-beta
     title "kratu/wess_hmm 星数(近 2 点)"
-    x-axis ["2026-11-29", "2026-12-28"]
+    x-axis ["2026-11-30", "2026-12-29"]
     y-axis "stars" 14 --> 16
     line [15, 15]
 ```
 
-2026-11-29 15 → 2026-12-28 15（+0）
+2026-11-30 15 → 2026-12-29 15（+0）
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-10-30 · 置信度 mid · 依据 README sha `f8cd6cc5dfd4` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-29 · 置信度 high · 依据 README sha `6718b860d1e1` · [字段定义](../../DATASET.md)*

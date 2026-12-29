@@ -44,13 +44,13 @@
 
 ```mermaid
 xychart-beta
-    title "THU-WingTecher/LSPRAG 星数(近 3 点)"
-    x-axis ["2026-11-29", "2026-11-30", "2026-12-28"]
-    y-axis "stars" 42 --> 45
-    line [43, 44, 44]
+    title "THU-WingTecher/LSPRAG 星数(近 2 点)"
+    x-axis ["2026-11-30", "2026-12-29"]
+    y-axis "stars" 43 --> 45
+    line [44, 44]
 ```
 
-2026-11-29 43 → 2026-12-28 44（+1）
+2026-11-30 44 → 2026-12-29 44（+0）
 
 
 ---

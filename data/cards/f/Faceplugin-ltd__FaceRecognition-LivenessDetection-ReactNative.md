@@ -46,12 +46,12 @@ FacePlugin 提供的 React Native 插件，在设备本地运行人脸检测、1
 ```mermaid
 xychart-beta
     title "Faceplugin-ltd/FaceRecognition-LivenessDetection-ReactNative 星数(近 3 点)"
-    x-axis ["2026-11-29", "2026-12-09", "2026-12-28"]
+    x-axis ["2026-11-30", "2026-12-09", "2026-12-29"]
     y-axis "stars" 23 --> 26
     line [24, 25, 25]
 ```
 
-2026-11-29 24 → 2026-12-28 25（+1）
+2026-11-30 24 → 2026-12-29 25（+1）
 
 
 ---

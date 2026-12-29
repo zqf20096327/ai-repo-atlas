@@ -40,6 +40,18 @@ DeepTutor 是一个面向学习者的 AI 导师工具：维护学习者画像（
 > L18: A lifelong, personalised tutor. DeepTutor keeps a profile of what you already know and where the gaps are, then ser
 > L20: It runs locally against your own model endpoint, so a course built this week is still there next month.
 
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "casoukmilert/deeptutor 星数(近 2 点)"
+    x-axis ["2026-12-28", "2026-12-29"]
+    y-axis "stars" 11 --> 13
+    line [12, 12]
+```
+
+2026-12-28 12 → 2026-12-29 12（+0）
+
 
 ---
 *卡片 v1 · prompt 1.4 · 生成 2026-12-27 · 置信度 high · 依据 README sha `649901fe36fc` · [字段定义](../../DATASET.md)*

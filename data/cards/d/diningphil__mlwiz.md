@@ -2,9 +2,9 @@
 
 ⭐ 16 · Python · BSD-3-Clause · 推送 2026-12-27 · [GitHub](https://github.com/diningphil/mlwiz) · 个人维护
 
-**ML 研究实验框架：用 YAML 配置复现模型选择与风险评估**
+**用两份 YAML 运行可复现机器学习实验的科研工具**
 
-面向机器学习研究者的实验编排框架：通过两个 YAML（数据+划分、实验+搜索空间）驱动全流程——`mlwiz-data` 生成数据集与 hold-out/嵌套 CV 划分，`mlwiz-exp` 基于 Ray 在 CPU/GPU 或集群并行执行超参搜索（网格/随机/贝叶斯）、内层模型选择与外层风险评估，输出结构化结果到 `RESULTS/`。附带本地只读可视化仪表盘，可将图表导出为 Matplotlib+tueplots 代码，并支持生成 `.mlwiz` 共享文件。支持向量、图像、时序与图数据，是 PyDGN 的泛化版本。
+MLWiz 从数据配置与实验配置两份 YAML 出发，自动完成数据集准备、留出/嵌套交叉验证划分生成、超参搜索空间展开（网格/随机/贝叶斯），并用 Ray 在 CPU、GPU 或集群上并行运行模型选择与风险评估。结果按固定目录结构记录指标历史与检查点，可在本地仪表板中浏览，并从结果生成论文图表。支持断点续跑、实验进程管理，提供 Python 工具加载结果、过滤配置、写 LaTeX 表格与做显著性检验。
 
 ## 筛选速览
 
@@ -20,39 +20,39 @@
 
 ## 能力要点
 
-- YAML 配置驱动：数据划分、搜索空间与实验执行分离
-- Ray 并行执行嵌套模型选择（内层）与风险评估（外层）
-- 本地只读仪表盘，图表可导出为可复现的 Matplotlib+tueplots Python 代码
-- Hydra 风格模块化配置组合与点路径引用自定义代码
+- 两份 YAML 定义端到端实验流程（数据划分+超参搜索+风险评估）
+- 通过 Ray 在 CPU、GPU 或集群并行运行实验
+- 本地仪表板浏览运行状态与生成 Matplotlib 论文图表
+- 支持 Ctrl-C 中断后从检查点续跑，并可用 mlwiz-ps/mlwiz-stop 管理进程
 
 ## 适用场景
 
-- 研究者以最小样板运行可复现的 ML 实验
-- 对多种超参配置做嵌套模型选择与性能评估
-- 浏览与对比实验运行历史并导出论文级图表
+- 批量运行模型选择与风险评估实验并保持可复现
+- 从实验结果直接生成论文用的图表与 LaTeX 表格
+- 在集群或 GPU 上并行做超参数搜索
+- 与同行共享实验结果文件供其离线浏览
 
 ## 场景标签
 
-`MLOps` `科研工具` · 领域:学习与行业
+`模型评测` `MLOps` `科研工具` · 领域:评测与运维
 
 ## 证据(README 行号)
 
-> L4: _Machine Learning Research Wizard — reproducible experiments from YAML (model selection + risk assessment) for vecto
-> L27: - ⚡ Run model selection + risk assessment in parallel with Ray (CPU/GPU or cluster)
-> L39: |Automatic and Robust Evaluation|Nested model selection (inner folds) + risk assessment (outer folds)|
+> L15: MLWiz runs end-to-end research experiments from two YAML files:
+> L19: - ⚡ runs model selection and risk assessment in parallel with Ray (CPU, GPU or cluster)
 
 ## 星数曲线
 
 ```mermaid
 xychart-beta
     title "diningphil/mlwiz 星数(近 2 点)"
-    x-axis ["2026-11-29", "2026-12-28"]
+    x-axis ["2026-11-30", "2026-12-29"]
     y-axis "stars" 15 --> 17
     line [16, 16]
 ```
 
-2026-11-29 16 → 2026-12-28 16（+0）
+2026-11-30 16 → 2026-12-29 16（+0）
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-10-30 · 置信度 high · 依据 README sha `5f7e541d839c` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-29 · 置信度 high · 依据 README sha `5c60376d459b` · [字段定义](../../DATASET.md)*

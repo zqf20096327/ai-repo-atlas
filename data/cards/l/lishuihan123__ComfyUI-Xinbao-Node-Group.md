@@ -46,13 +46,13 @@
 
 ```mermaid
 xychart-beta
-    title "lishuihan123/ComfyUI-Xinbao-Node-Group 星数(近 3 点)"
-    x-axis ["2026-11-29", "2026-11-30", "2026-12-28"]
-    y-axis "stars" 10 --> 14
-    line [11, 13, 13]
+    title "lishuihan123/ComfyUI-Xinbao-Node-Group 星数(近 2 点)"
+    x-axis ["2026-11-30", "2026-12-29"]
+    y-axis "stars" 12 --> 14
+    line [13, 13]
 ```
 
-2026-11-29 11 → 2026-12-28 13（+2）
+2026-11-30 13 → 2026-12-29 13（+0）
 
 
 ---

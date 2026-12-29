@@ -43,12 +43,12 @@ torch-population（wip 状态）是围绕 torch 的封装库，用于支持基�
 ```mermaid
 xychart-beta
     title "lucidrains/torch-population 星数(近 2 点)"
-    x-axis ["2026-11-29", "2026-12-28"]
+    x-axis ["2026-11-30", "2026-12-29"]
     y-axis "stars" 3 --> 5
     line [4, 4]
 ```
 
-2026-11-29 4 → 2026-12-28 4（+0）
+2026-11-30 4 → 2026-12-29 4（+0）
 
 
 ---

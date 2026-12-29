@@ -46,12 +46,12 @@ Isaacus 发布的 MLEB（Massive Legal Embedding Benchmark）评测代码仓库�
 ```mermaid
 xychart-beta
     title "isaacus-dev/mleb 星数(近 3 点)"
-    x-axis ["2026-11-29", "2026-12-10", "2026-12-28"]
+    x-axis ["2026-11-30", "2026-12-10", "2026-12-29"]
     y-axis "stars" 40 --> 43
     line [41, 42, 42]
 ```
 
-2026-11-29 41 → 2026-12-28 42（+1）
+2026-11-30 41 → 2026-12-29 42（+1）
 
 
 ---

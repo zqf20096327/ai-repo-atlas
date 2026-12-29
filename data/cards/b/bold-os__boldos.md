@@ -41,6 +41,18 @@
 > L17: - **It keeps your things running.** Local models with Ollama, and any command of yours, such as an agent
 > L21: - **You decide the risky things.** An agent can run BoldOS, but it cannot approve its own risky change unless you l
 
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "bold-os/boldos 星数(近 2 点)"
+    x-axis ["2026-12-28", "2026-12-29"]
+    y-axis "stars" 2 --> 4
+    line [3, 3]
+```
+
+2026-12-28 3 → 2026-12-29 3（+0）
+
 
 ---
 *卡片 v1 · prompt 1.4 · 生成 2026-12-27 · 置信度 high · 依据 README sha `a860751c9c4a` · [字段定义](../../DATASET.md)*

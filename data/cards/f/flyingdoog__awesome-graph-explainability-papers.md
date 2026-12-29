@@ -44,13 +44,13 @@
 
 ```mermaid
 xychart-beta
-    title "flyingdoog/awesome-graph-explainability-papers 星数(近 6 点)"
-    x-axis ["2026-11-29", "2026-11-30", "2026-12-03", "2026-12-06", "2026-12-10", "2026-12-28"]
-    y-axis "stars" 820 --> 824
-    line [821, 822, 823, 822, 823, 823]
+    title "flyingdoog/awesome-graph-explainability-papers 星数(近 5 点)"
+    x-axis ["2026-11-30", "2026-12-03", "2026-12-06", "2026-12-10", "2026-12-29"]
+    y-axis "stars" 821 --> 824
+    line [822, 823, 822, 823, 823]
 ```
 
-2026-11-29 821 → 2026-12-28 823（+2）
+2026-11-30 822 → 2026-12-29 823（+1）
 
 
 ---

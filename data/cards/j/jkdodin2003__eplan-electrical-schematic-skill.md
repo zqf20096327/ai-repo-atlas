@@ -45,13 +45,13 @@
 
 ```mermaid
 xychart-beta
-    title "jkdodin2003/eplan-electrical-schematic-skill 星数(近 2 点)"
-    x-axis ["2026-12-27", "2026-12-28"]
+    title "jkdodin2003/eplan-electrical-schematic-skill 星数(近 3 点)"
+    x-axis ["2026-12-27", "2026-12-28", "2026-12-29"]
     y-axis "stars" 39 --> 47
-    line [40, 46]
+    line [40, 46, 46]
 ```
 
-2026-12-27 40 → 2026-12-28 46（+6）
+2026-12-27 40 → 2026-12-29 46（+6）
 
 
 ---

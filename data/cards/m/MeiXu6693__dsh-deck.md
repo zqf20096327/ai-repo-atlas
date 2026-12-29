@@ -44,13 +44,13 @@ DSH Deck 是一个 Android 应用，在手机的 Linux 沙箱中运行 DeepSeek 
 
 ```mermaid
 xychart-beta
-    title "MeiXu6693/dsh-deck 星数(近 2 点)"
-    x-axis ["2026-12-27", "2026-12-28"]
+    title "MeiXu6693/dsh-deck 星数(近 3 点)"
+    x-axis ["2026-12-27", "2026-12-28", "2026-12-29"]
     y-axis "stars" 2 --> 5
-    line [3, 4]
+    line [3, 4, 4]
 ```
 
-2026-12-27 3 → 2026-12-28 4（+1）
+2026-12-27 3 → 2026-12-29 4（+1）
 
 
 ---

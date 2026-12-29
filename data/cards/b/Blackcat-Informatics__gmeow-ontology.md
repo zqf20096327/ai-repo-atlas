@@ -2,9 +2,9 @@
 
 ⭐ 18 · Rust · AGPL-3.0 · 推送 2026-12-27 · [GitHub](https://github.com/Blackcat-Informatics/gmeow-ontology) · [官网](https://blackcatinformatics.ca/gmeow) · 组织维护
 
-**面向 agent 记忆的溯源声明本体引擎：LLM 输出即声明而非事实**
+**把 LLM 输出落为带出处声明的本体引擎与 agent 记忆库**
 
-GMEOW 是一个以 RDF 1.2 为底层的本体引擎与词汇表，把 LLM/RAG 输出、传感器读数与人类断言统一建模为带出处、置信度、时间范围的声明，支持立场索引的争议事实共存与'抑制不删除'的信念修订。旗舰用途是 grounded agent memory，通过 MCP server 提供 store_claim / recall / revise_belief 工具调用，并以 GTS 单文件 ai-package 形式提供跨会话可移植记忆。对 OWL、SHACL、JSON-LD、schema.org 等做有损投影，对 gUFO、BFO 等 85 个外部词汇表做对齐。本体 CC BY 4.0、工具链 AGPL-3.0 双许可，由 Blackcat Informatics 公司维护。
+GMEOW 是一个以 RDF 1.2 为原生逻辑的本体引擎，将每条事实建模为带持有者、置信度、证据与可修订状态的'声明'而非真理，冲突以并存立场保留而非覆盖。围绕同一引擎提供三个产品：Rust CLI（检查本体、验证 bundle、转译 RDF、运行 MCP server）、Grounded-memory MCP server（store_claim/recall/revise_belief 三个工具调用）、GTS ai-package 单文件 agent 记忆格式。术语对齐 85 个外部词表并向 OWL/SHACL/schema.org 等做有损投影。工具层 AGPL-3.0，词表层 CC BY 4。
 
 ## 筛选速览
 
@@ -20,16 +20,16 @@ GMEOW 是一个以 RDF 1.2 为底层的本体引擎与词汇表，把 LLM/RAG �
 
 ## 能力要点
 
-- 统一 claim 构造：LLM 输出、传感器读数、人类断言为同一 reified 结构，带出处与置信度
-- MCP server 提供 store_claim / recall / revise_belief 三件套与本体工具链
-- 信念修订为抑制而非删除，保留完整审计轨迹
-- 投影到 OWL/SHACL/JSON-LD 等 15+ 词汇表，对齐 85 个外部词汇表
+- 声明级溯源建模：持有者/证据/置信度/时间域齐备，含 confabulation 标志
+- Grounded-memory MCP server 提供 store_claim/recall/revise_belief 工具
+- GTS ai-package：内容寻址、只追加、可签名的单文件 agent 记忆
+- 单一声明构造向 OWL/SHACL/JSON-LD/schema.org 等 15+ 词表投影并对齐 85 个外部词表
 
 ## 适用场景
 
-- 为 LLM agent 建立可区分回忆与虚构的落地记忆存储
-- 记录两个模型对同一事实的分歧并保留双方立场
-- 把知识图谱事实连同出处、置信度、时间范围发布到 linked-data 生态
+- 为 agent 提供可区分'记得的事实'与'模型编造'的记忆层
+- 知识工程中记录互相冲突的断言而不强行裁决
+- 需要签名验证与审计追踪的 agent 记忆分发
 
 ## 场景标签
 
@@ -39,20 +39,20 @@ GMEOW 是一个以 RDF 1.2 为底层的本体引擎与词汇表，把 LLM/RAG �
 
 > L17: whether it has since been defeated.** Its flagship use is **grounded agent memory** — store
 > L54: |**Grounded-memory MCP server**|`store_claim` / `recall` / `revise_belief` tool-calls for agents, backed by the cla
-> L81: **Why does this exist?** Because LLM and RAG outputs are stored as *truth* — no provenance,
+> L46: - **Friendly front, rigorous engine.** Flat JSON / Pydantic / MCP tools are the front door
 
 ## 星数曲线
 
 ```mermaid
 xychart-beta
     title "Blackcat-Informatics/gmeow-ontology 星数(近 3 点)"
-    x-axis ["2026-11-29", "2026-12-02", "2026-12-28"]
+    x-axis ["2026-11-30", "2026-12-02", "2026-12-29"]
     y-axis "stars" 15 --> 19
     line [16, 18, 18]
 ```
 
-2026-11-29 16 → 2026-12-28 18（+2）
+2026-11-30 16 → 2026-12-29 18（+2）
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-10-31 · 置信度 mid · 依据 README sha `a22162cc08d4` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-29 · 置信度 high · 依据 README sha `4b4b40fcde87` · [字段定义](../../DATASET.md)*

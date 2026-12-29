@@ -2,15 +2,15 @@
 
 ⭐ 17 · TypeScript · MIT · 推送 2026-12-27 · [GitHub](https://github.com/xingkaixin/yomitomo) · [官网](https://yomitomo.app) · 个人维护 · 中文 README
 
-**本地优先的 AI 阅读伴侣桌面应用：标注、问答与本地阅读记忆**
+**本地优先的 PDF/EPUB/网页 AI 阅读伴侣桌面应用**
 
-基于 Electron 的本地优先阅读应用，支持导入网页文章、EPUB/AZW3/MOBI 电子书与 PDF，提供高亮、批注、讨论评论、蒸馏笔记、阅读器问答与微信读书同步。AI 部分：用户在 Providers 页配置 base URL、API key 与模型，或经 Ollama 本地推理；@assistant 触发助手回复并引用对应原文；本地多语言嵌入模型索引标注构建可检索的阅读记忆。数据存于本地 SQLite，API key 存系统 keyring。提供 macOS 与 Windows 安装包，项目处于 early alpha。
+面向读者的桌面阅读应用，支持网页文章、EPUB/AZW3/MOBI 电子书与 PDF 导入，提供阅读库、高亮、笔记、讨论评论、蒸馏摘录、阅读器问答与微信读书同步。AI 部分通过可配置的 LLM Provider（API key 或本地 Ollama）驱动 @assistant 阅读助手，回复附引用并跳回原文；本地多语言嵌入模型为高亮与笔记建立阅读记忆索引。数据存于 SQLite，API key 存系统钥匙串，处于 early alpha 阶段。
 
 ## 筛选速览
 
 | 维度 | 判定 | 备注 |
 |---|---|---|
-| AI 角色 | `ai-native` | 本体是模型或模型工具 |
+| AI 角色 | `ai-enhanced` | 去掉 AI 部分产品仍成立 |
 | 许可风险 | `permissive` | MIT |
 | 部署形态 | `desktop` | 安装包/桌面程序 |
 | 模型依赖 | — | README 未给出锁定关系 |
@@ -20,17 +20,17 @@
 
 ## 能力要点
 
-- 支持网页文章、EPUB/AZW3/MOBI 与 PDF 导入及阅读
-- @assistant 助手回复引用原文并可跳转对应段落
-- 本地嵌入模型索引标注，构建多语言阅读记忆
-- 阅读数据与 API key 本地存储，匿名遥测可关闭
+- 支持网页文章、EPUB/AZW3/MOBI、PDF 三类导入与阅读
+- @assistant 阅读助手回复附引用并跳回来源文本
+- 本地嵌入模型建立阅读记忆，全文可检索
+- 数据本地存储，API key 存系统钥匙串
 
 ## 适用场景
 
-- 集中管理网页文章、电子书与 PDF 的批注笔记
-- 阅读时与 AI 讨论并让回答锚定原文段落
-- 在本地检索过去的高亮与判断记录
-- 同步微信读书笔记与阅读统计
+- 在桌面端集中管理电子书、PDF 与网页文章的阅读笔记
+- 阅读中通过 @assistant 与 AI 讨论段落内容
+- 跨库搜索过往高亮与判断记录
+- 同步并汇总微信读书的笔记与阅读统计
 
 ## 场景标签
 
@@ -38,22 +38,22 @@
 
 ## 证据(README 行号)
 
-> L5: Yomitomo is a local-first AI reading companion desktop app. The Electron desktop app handles web article, EPUB/AZW3/
+> L5: Yomitomo is a local-first AI reading companion desktop app. The desktop app handles web article, EPUB/AZW3/MOBI eboo
 > L16: - Reading assistants: mention `@assistant` in a discussion, ask an assistant to add a thought under a highlight, or
-> L20: - Reading memory: a local multilingual embedding model indexes highlights, thoughts, discussions, and published dis
+> L129: 2. Create an LLM provider on the Providers page, then enter the base URL, API key, and model name.
 
 ## 星数曲线
 
 ```mermaid
 xychart-beta
     title "xingkaixin/yomitomo 星数(近 4 点)"
-    x-axis ["2026-11-29", "2026-12-13", "2026-12-18", "2026-12-28"]
+    x-axis ["2026-11-30", "2026-12-13", "2026-12-18", "2026-12-29"]
     y-axis "stars" 14 --> 18
     line [15, 16, 17, 17]
 ```
 
-2026-11-29 15 → 2026-12-28 17（+2）
+2026-11-30 15 → 2026-12-29 17（+2）
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-11-26 · 置信度 high · 依据 README sha `c5c21ef4a4e2` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-29 · 置信度 mid · 依据 README sha `efda6fb6827e` · [字段定义](../../DATASET.md)*

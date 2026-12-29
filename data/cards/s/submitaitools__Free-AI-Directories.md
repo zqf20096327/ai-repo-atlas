@@ -44,12 +44,12 @@
 ```mermaid
 xychart-beta
     title "submitaitools/Free-AI-Directories 星数(近 2 点)"
-    x-axis ["2026-11-29", "2026-12-28"]
+    x-axis ["2026-11-30", "2026-12-29"]
     y-axis "stars" 84 --> 86
     line [85, 85]
 ```
 
-2026-11-29 85 → 2026-12-28 85（+0）
+2026-11-30 85 → 2026-12-29 85（+0）
 
 
 ---

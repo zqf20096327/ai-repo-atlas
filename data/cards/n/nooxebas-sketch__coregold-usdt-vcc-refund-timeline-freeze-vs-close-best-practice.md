@@ -44,12 +44,12 @@
 ```mermaid
 xychart-beta
     title "nooxebas-sketch/coregold-usdt-vcc-refund-timeline-freeze-vs-close-best-practice 星数(近 4 点)"
-    x-axis ["2026-12-23", "2026-12-24", "2026-12-27", "2026-12-28"]
+    x-axis ["2026-12-23", "2026-12-24", "2026-12-27", "2026-12-29"]
     y-axis "stars" 9 --> 28
     line [10, 26, 27, 27]
 ```
 
-2026-12-23 10 → 2026-12-28 27（+17）
+2026-12-23 10 → 2026-12-29 27（+17）
 
 
 ---

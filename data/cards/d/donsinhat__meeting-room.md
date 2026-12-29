@@ -41,6 +41,18 @@
 > L9: Meeting Room is a free Windows app that starts the official command line tools you already have, Claude Code, OpenAI
 > L86: The page in `web/client` is plain JavaScript that `web/build.cjs` puts into one HTML file, and the program embeds i
 
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "donsinhat/meeting-room 星数(近 2 点)"
+    x-axis ["2026-12-28", "2026-12-29"]
+    y-axis "stars" 7 --> 9
+    line [8, 8]
+```
+
+2026-12-28 8 → 2026-12-29 8（+0）
+
 
 ---
 *卡片 v1 · prompt 1.4 · 生成 2026-12-27 · 置信度 high · 依据 README sha `91a45a9bc56d` · [字段定义](../../DATASET.md)*

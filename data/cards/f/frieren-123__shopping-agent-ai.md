@@ -44,13 +44,13 @@
 
 ```mermaid
 xychart-beta
-    title "frieren-123/shopping-agent-ai 星数(近 2 点)"
-    x-axis ["2026-11-13", "2026-12-28"]
+    title "frieren-123/shopping-agent-ai 星数(近 3 点)"
+    x-axis ["2026-11-14", "2026-12-28", "2026-12-29"]
     y-axis "stars" 24 --> 27
-    line [25, 26]
+    line [25, 26, 26]
 ```
 
-2026-11-13 25 → 2026-12-28 26（+1）
+2026-11-14 25 → 2026-12-29 26（+1）
 
 
 ---

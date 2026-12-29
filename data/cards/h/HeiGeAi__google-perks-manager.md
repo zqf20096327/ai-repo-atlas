@@ -2,9 +2,9 @@
 
 ⭐ 18 · Python · NOASSERTION · 推送 2026-12-23 · [GitHub](https://github.com/HeiGeAi/google-perks-manager) · [官网](https://www.heigeai.com/) · 个人维护 · 中文 README
 
-**多账号 Google AI 订阅权益与 Colab 算力的本地桌面管理工具**
+**给 Google 订阅用户的本地权益核对与 Colab 算力桌面工作台**
 
-本地运行的跨平台桌面应用（macOS Apple 芯片 / Windows x64），面向订阅 Google One（AI Pro/Ultra）、学生优惠或 Google Developer Program 的用户，集中核对 40 项官方权益额度与领取入口。支持多账号 OAuth/官方 Colab CLI 授权隔离存储，按账号查看 Colab 算力余额与实例，一键在 A100/H100 等 GPU 上部署 ComfyUI、MiniMax H3、Wan2.2、Breeze TTS 2 并自动取回生成文件；提供本地 --agent CLI 供终端 Agent 调用，消耗算力的命令需 --confirm 显式确认。凭证与作品仅存本机，无中心化服务器。
+本地运行的跨平台桌面应用，内置 46 项 Google 官方权益额度目录（Cloud 抵用金、Colab CU、Flow 积分、YouTube 会员等）与官方领取核验入口，按账号隔离管理多个 Google 账号的授权凭证与核验状态。可在 Colab 实例上一键部署 ComfyUI、MiniMax H3、Wan2.2、Breeze TTS 2 等应用并自动取回生成作品，作品可按项目归档至 Google Drive。提供 `GoogleManagerService --agent` 本地 CLI 供终端 Agent 读取状态，消耗算力的命令需显式 `--confirm`。仅提供安装包与源码构建，v0.10.7 起源码许可为 MITNC-1.0。
 
 ## 筛选速览
 
@@ -20,26 +20,26 @@
 
 ## 能力要点
 
-- 内置 40 项 Google 官方权益额度表与直达核验入口，按账号本地记录核验状态
-- 多账号隔离授权（官方 google-colab-cli / 桌面 OAuth），凭证仅存本地
-- 一键在 Colab GPU（T4/L4/A100/H100/G4）部署 ComfyUI、MiniMax H3、Wan2.2、Breeze TTS 2、Qwen3 0.6B 并自动校验取回作品
-- 内置 --agent 本地 CLI 供 Claude Code 等终端 Agent 读取权益目录与账号状态
+- 内置 46 项 Google 官方权益额度表与直达核验入口，本地按账号记录状态
+- 多 Google 账号隔离管理，凭证仅保存在本机
+- 在 Colab 实例（A100/H100/G4/L4/T4/TPU）一键部署 ComfyUI 与音视频生成应用
+- 本地 `--agent` CLI 供终端 Agent 读取权益目录与账号状态
 
 ## 适用场景
 
-- 多 Google 账号的订阅权益逐项核对与领取状态记录
-- 用 Colab GPU 算力一键部署私有 ComfyUI 生成 AI 短片与配音
-- 避免浏览器多账号切换导致的额度漏领与串号
-- 把生成的作品按项目目录归档到 Google Drive 同步文件夹
+- 逐项核对并领取 Google One / AI Pro / Ultra 套餐中容易漏领的权益
+- 多 Google 账号的 Colab 算力余额与实例统一在一台电脑管理
+- 用 Colab GPU 一键部署私有 ComfyUI 生成带音轨短视频
+- 把权益与算力状态接入本机运行的终端 AI Agent
 
 ## 场景标签
 
-`图像生成` `语音合成` `视频生成` · 领域:内容生成
+`图像生成` `视频生成` `语音合成` · 领域:内容生成
 
 ## 证据(README 行号)
 
-> L10: **谷歌羊毛管理器（Google Perks Manager）** 是由 HeiGeAi 开源的本地跨平台桌面应用（支持 macOS Apple 芯片与 Windows x64，MIT 许可证，当前版本 v0.10.3）。
 > L29: Google 订阅会员（Google One / Google AI Pro / Google AI Ultra）与开发者计划包含大量分散在不同域名的隐藏权益（Cloud 结算抵用金、Colab 算力单位、Flow 创作点数、No
+> L34: |46 项官方权益核对|横向对比 Google AI Pro、Ultra 5x、Ultra 20x 与独立免费资格的官方额度、地区要求和试用限制，直达 Google 官方领取与核验页，并在本地按账号记录核验状态。|
 > L36: |一键部署与音视频创作|在指定账号的 Colab 实例上一键部署私有 ComfyUI、MiniMax H3（带音轨视频）、Wan2.2 TI2V 5B、Breeze TTS 2 配音或 Qwen3 0.6B，生成后自动校验拉回本机
 
 ## 星数曲线
@@ -47,13 +47,13 @@
 ```mermaid
 xychart-beta
     title "HeiGeAi/google-perks-manager 星数(近 8 点)"
-    x-axis ["2026-12-10", "2026-12-12", "2026-12-13", "2026-12-15", "2026-12-16", "2026-12-17", "2026-12-21", "2026-12-28"]
+    x-axis ["2026-12-10", "2026-12-12", "2026-12-13", "2026-12-15", "2026-12-16", "2026-12-17", "2026-12-21", "2026-12-29"]
     y-axis "stars" 7 --> 19
     line [8, 11, 13, 14, 15, 17, 18, 18]
 ```
 
-2026-12-10 8 → 2026-12-28 18（+10）
+2026-12-10 8 → 2026-12-29 18（+10）
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-10 · 置信度 mid · 依据 README sha `948bedce8a43` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-29 · 置信度 mid · 依据 README sha `c70226897cef` · [字段定义](../../DATASET.md)*

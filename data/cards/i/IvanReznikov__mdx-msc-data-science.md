@@ -42,12 +42,12 @@ Middlesex University Dubai 数据科学硕士课程（建模、回归与机器�
 ```mermaid
 xychart-beta
     title "IvanReznikov/mdx-msc-data-science 星数(近 2 点)"
-    x-axis ["2026-11-29", "2026-12-28"]
+    x-axis ["2026-11-30", "2026-12-29"]
     y-axis "stars" 84 --> 86
     line [85, 85]
 ```
 
-2026-11-29 85 → 2026-12-28 85（+0）
+2026-11-30 85 → 2026-12-29 85（+0）
 
 
 ---

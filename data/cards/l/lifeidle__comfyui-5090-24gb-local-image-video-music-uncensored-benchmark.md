@@ -41,6 +41,18 @@
 > L11: ## 🎯 Pick from three charts
 > L68: |`data/`|Benchmark tables, coverage audits, download manifests, licence notes|
 
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "lifeidle/comfyui-5090-24gb-local-image-video-music-uncensored-benchmark 星数(近 2 点)"
+    x-axis ["2026-12-28", "2026-12-29"]
+    y-axis "stars" 35 --> 37
+    line [36, 36]
+```
+
+2026-12-28 36 → 2026-12-29 36（+0）
+
 
 ---
 *卡片 v1 · prompt 1.4 · 生成 2026-12-27 · 置信度 high · 依据 README sha `8963a896f0c0` · [字段定义](../../DATASET.md)*

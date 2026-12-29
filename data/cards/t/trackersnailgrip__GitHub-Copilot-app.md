@@ -45,13 +45,13 @@ GitHub 官方仓库发布的桌面应用，用于在本地与云端管理 GitHub
 
 ```mermaid
 xychart-beta
-    title "trackersnailgrip/GitHub-Copilot-app 星数(近 3 点)"
-    x-axis ["2026-11-29", "2026-11-30", "2026-12-28"]
-    y-axis "stars" 211 --> 385
-    line [371, 225, 225]
+    title "trackersnailgrip/GitHub-Copilot-app 星数(近 2 点)"
+    x-axis ["2026-11-30", "2026-12-29"]
+    y-axis "stars" 224 --> 226
+    line [225, 225]
 ```
 
-2026-11-29 371 → 2026-12-28 225（-146）
+2026-11-30 225 → 2026-12-29 225（+0）
 
 
 ---

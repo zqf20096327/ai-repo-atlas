@@ -46,12 +46,12 @@ LinguaCryptum 是一个将未知文字视为语音记录而非字母密码的推
 ```mermaid
 xychart-beta
     title "okesipoke/manuscript-phoneme-decipher 星数(近 2 点)"
-    x-axis ["2026-11-29", "2026-12-28"]
+    x-axis ["2026-11-30", "2026-12-29"]
     y-axis "stars" 116 --> 118
     line [117, 117]
 ```
 
-2026-11-29 117 → 2026-12-28 117（+0）
+2026-11-30 117 → 2026-12-29 117（+0）
 
 
 ---

@@ -44,13 +44,13 @@ DNA-Diffusion 是基于扩散概率模型的调控 DNA 序列生成工具：生�
 
 ```mermaid
 xychart-beta
-    title "pinellolab/DNA-Diffusion 星数(近 3 点)"
-    x-axis ["2026-11-29", "2026-11-30", "2026-12-28"]
-    y-axis "stars" 491 --> 494
-    line [492, 493, 493]
+    title "pinellolab/DNA-Diffusion 星数(近 2 点)"
+    x-axis ["2026-11-30", "2026-12-29"]
+    y-axis "stars" 492 --> 494
+    line [493, 493]
 ```
 
-2026-11-29 492 → 2026-12-28 493（+1）
+2026-11-30 493 → 2026-12-29 493（+0）
 
 
 ---

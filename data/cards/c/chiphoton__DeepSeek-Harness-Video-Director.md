@@ -45,13 +45,13 @@
 
 ```mermaid
 xychart-beta
-    title "chiphoton/DeepSeek-Harness-Video-Director 星数(近 5 点)"
-    x-axis ["2026-11-29", "2026-11-30", "2026-12-03", "2026-12-16", "2026-12-28"]
-    y-axis "stars" 71 --> 76
-    line [72, 73, 74, 75, 75]
+    title "chiphoton/DeepSeek-Harness-Video-Director 星数(近 4 点)"
+    x-axis ["2026-11-30", "2026-12-03", "2026-12-16", "2026-12-29"]
+    y-axis "stars" 72 --> 76
+    line [73, 74, 75, 75]
 ```
 
-2026-11-29 72 → 2026-12-28 75（+3）
+2026-11-30 73 → 2026-12-29 75（+2）
 
 
 ---

@@ -45,13 +45,13 @@
 
 ```mermaid
 xychart-beta
-    title "jingedawang/TutorialLLM 星数(近 3 点)"
-    x-axis ["2026-11-29", "2026-11-30", "2026-12-28"]
-    y-axis "stars" 90 --> 93
-    line [92, 91, 91]
+    title "jingedawang/TutorialLLM 星数(近 2 点)"
+    x-axis ["2026-11-30", "2026-12-29"]
+    y-axis "stars" 90 --> 92
+    line [91, 91]
 ```
 
-2026-11-29 92 → 2026-12-28 91（-1）
+2026-11-30 91 → 2026-12-29 91（+0）
 
 
 ---

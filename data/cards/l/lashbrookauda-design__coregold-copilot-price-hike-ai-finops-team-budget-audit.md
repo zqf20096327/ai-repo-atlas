@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "lashbrookauda-design/coregold-copilot-price-hike-ai-finops-team-budget-audit 星数(近 3 点)"
-    x-axis ["2026-12-24", "2026-12-27", "2026-12-28"]
+    x-axis ["2026-12-24", "2026-12-27", "2026-12-29"]
     y-axis "stars" 10 --> 16
     line [11, 15, 15]
 ```
 
-2026-12-24 11 → 2026-12-28 15（+4）
+2026-12-24 11 → 2026-12-29 15（+4）
 
 
 ---

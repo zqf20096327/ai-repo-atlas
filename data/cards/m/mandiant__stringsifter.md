@@ -45,12 +45,12 @@ Mandiant（FireEye）开源的排序工具：内置 flarestrings 从二进制中
 ```mermaid
 xychart-beta
     title "mandiant/stringsifter 星数(近 2 点)"
-    x-axis ["2026-11-29", "2026-12-28"]
+    x-axis ["2026-11-30", "2026-12-29"]
     y-axis "stars" 766 --> 768
     line [767, 767]
 ```
 
-2026-11-29 767 → 2026-12-28 767（+0）
+2026-11-30 767 → 2026-12-29 767（+0）
 
 
 ---

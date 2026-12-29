@@ -41,6 +41,18 @@
 > L5: This project turns Qwen3-1.7B, with thinking mode and an 8K context, into a chip design
 > L118: The target is the **AMD Kria KR260** (`xck26-sfvc784-2LV-c`): 117,120 LUTs, 1,248 DSPs, 144 block RAMs, 64 UltraRA
 
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "chris-ch/openllm-clash 星数(近 2 点)"
+    x-axis ["2026-12-28", "2026-12-29"]
+    y-axis "stars" 3 --> 5
+    line [4, 4]
+```
+
+2026-12-28 4 → 2026-12-29 4（+0）
+
 
 ---
 *卡片 v1 · prompt 1.4 · 生成 2026-12-27 · 置信度 high · 依据 README sha `727203ab1028` · [字段定义](../../DATASET.md)*

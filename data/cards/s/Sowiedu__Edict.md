@@ -2,9 +2,9 @@
 
 ⭐ 16 · TypeScript · MIT · 推送 2026-12-27 · [GitHub](https://github.com/Sowiedu/Edict) · 个人维护
 
-**面向 AI agent 的编程语言：agent 直接生成 JSON AST 并经 MCP 编译执行**
+**供 AI agent 直接生成并执行的 JSON AST 编程语言**
 
-Edict 是一种静态类型、带效果追踪的编程语言，其程序格式为 JSON AST 而非文本代码，供 AI agent 通过 MCP 工具调用直接编写、验证与执行程序。编译管线含校验、类型检查、效果检查与基于 Z3 的契约验证（失败时返回具体反例），验证后编译为 WASM 在沙箱 VM 中运行，能力访问须经 EdictHostAdapter 显式授权。提供 23 个 MCP 工具、Docker 镜像、浏览器与 QuickJS 两种嵌入形态。
+Edict 是一门以 JSON AST 为规范程序格式的静态类型编程语言，省去文本解析环节，让 agent 通过 MCP 工具调用直接产出 AST。编译管线包含结构校验、名称解析、类型检查、效果追踪（pure/reads/writes/io/fails），并用 Z3 在编译期验证前后置契约，失败时返回具体反例供 agent 自修复。验证后的程序编译为 WASM，可在 Node.js、浏览器、Cloudflare Workers 或独立 WASI 二进制中沙箱运行。运行需 Node.js 或 Docker，MIT 许可。
 
 ## 筛选速览
 
@@ -20,16 +20,16 @@ Edict 是一种静态类型、带效果追踪的编程语言，其程序格式�
 
 ## 能力要点
 
-- 无解析器：程序即 JSON AST，agent 经 MCP 工具调用直接提交
-- 编译期用 Z3 验证前置/后置契约，失败返回具体反例
-- 效果系统（pure/reads/writes/io/fails）编译期强制与运行时限额
-- 编译到 WASM 沙箱执行，能力须经 host adapter 显式授予
+- agent 经 MCP 工具调用直接产出 JSON AST，无解析器
+- 效果追踪 + Z3 编译期契约验证，错误带结构化上下文支持自修复
+- 编译为 WASM 沙箱执行，宿主能力经 EdictHostAdapter 显式授予
+- 提供 browser/quickjs 版本与 24 个 MCP 工具
 
 ## 适用场景
 
-- 让 LLM agent 以结构化方式生成并自修复可验证程序
-- 对 agent 生成代码做编译期类型/效果/契约检查后再沙箱执行
-- 在浏览器或 QuickJS 等无文件系统环境内嵌编译器
+- 让 LLM agent 通过 MCP 直接编写并执行经过验证的程序
+- 在沙箱中运行不可信的 agent 生成代码
+- 为 agent 代码生成流程引入编译期契约与效果检查
 
 ## 场景标签
 
@@ -39,19 +39,20 @@ Edict 是一种静态类型、带效果追踪的编程语言，其程序格式�
 
 > L8: **A programming language designed for AI agents.** No parser. No syntax. Agents produce AST directly as JSON.
 > L27: - **MCP interface** — All tools exposed via Model Context Protocol for direct agent integration.
+> L45: The fastest way to use Edict is through the **MCP server** — it exposes the entire compiler pipeline as tool calls:
 
 ## 星数曲线
 
 ```mermaid
 xychart-beta
     title "Sowiedu/Edict 星数(近 4 点)"
-    x-axis ["2026-11-29", "2026-12-16", "2026-12-25", "2026-12-28"]
+    x-axis ["2026-11-30", "2026-12-16", "2026-12-25", "2026-12-29"]
     y-axis "stars" 13 --> 17
     line [14, 15, 16, 16]
 ```
 
-2026-11-29 14 → 2026-12-28 16（+2）
+2026-11-30 14 → 2026-12-29 16（+2）
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-10-31 · 置信度 high · 依据 README sha `dcb5f187933b` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-29 · 置信度 high · 依据 README sha `ab3b7d4f6ebd` · [字段定义](../../DATASET.md)*

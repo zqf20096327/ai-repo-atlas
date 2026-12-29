@@ -45,13 +45,13 @@ Next.js + Express + MongoDB 的全栈垃圾回收平台，按客户、操作员�
 
 ```mermaid
 xychart-beta
-    title "mah11-dot-ui/B14-A1-waste-collecting-platform 星数(近 3 点)"
-    x-axis ["2026-12-26", "2026-12-27", "2026-12-28"]
+    title "mah11-dot-ui/B14-A1-waste-collecting-platform 星数(近 4 点)"
+    x-axis ["2026-12-26", "2026-12-27", "2026-12-28", "2026-12-29"]
     y-axis "stars" 11 --> 36
-    line [13, 30, 34]
+    line [13, 30, 34, 34]
 ```
 
-2026-12-26 13 → 2026-12-28 34（+21）
+2026-12-26 13 → 2026-12-29 34（+21）
 
 
 ---

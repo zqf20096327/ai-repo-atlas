@@ -2,9 +2,9 @@
 
 ⭐ 16 · QML · NOASSERTION · 推送 2026-12-26 · [GitHub](https://github.com/racstan/KDE-AI-Chat) · [官网](https://kdeaichat.racstan.dev) · 个人维护
 
-**KDE Plasma 6 桌面 AI 聊天小组件，接入云端与本地模型**
+**KDE Plasma 6 桌面面板上的 AI 聊天小组件，支持多种云端与本地模型**
 
-运行在 KDE Plasma 6 面板上的聊天组件：支持 OpenAI、Anthropic、Gemini、OpenRouter、Groq、Mistral 等云端服务及 Ollama、LM Studio 本地模型，可自动发现本地服务器。功能包括 MCP 工具、网页搜索、文件读写工具（每次需确认）、OpenCode/Pi 编码代理、项目组织、全历史搜索、记忆与人格、定时消息、语音听写与朗读（需 Speech Note）、KRunner/Dolphin 桌面集成、月度预算页与回退模型。API 密钥存于 KDE Wallet，聊天保存在本地文件。安装方式包括 KDE Store、.plasmoid 包或源码脚本。
+运行在 KDE Plasma 6 桌面面板上的聊天小组件，用户选择云端服务（OpenAI、Anthropic、Gemini、OpenRouter、Groq、Mistral 等）或本地程序（Ollama、LM Studio）作为对话后端。功能包括文件投递、项目化聊天、全聊天搜索、定时消息、MCP 工具与子代理、内置 OpenCode/Pi 编码代理、/image 生图、语音输入与朗读、KRunner/Dolphin 桌面集成。API 密钥存于 KDE Wallet，聊天保存在本地文件。新功能默认关闭，翻译仅完成约 15%。
 
 ## 筛选速览
 
@@ -20,39 +20,39 @@
 
 ## 能力要点
 
-- 支持多家云端服务与 Ollama/LM Studio 本地模型，可自动发现本地服务器
-- MCP 服务器、网页搜索与文件读写工具，每次工具调用需用户确认
-- API 密钥存于 KDE Wallet，聊天保存在本地私有文件
-- KRunner、Dolphin 与任意应用选中文本的桌面集成入口
+- 支持多家云服务商与本地程序（Ollama、LM Studio），可自动发现本地服务器
+- 直接聊天中支持 MCP 服务器、网页搜索、skills、子代理与读写聊天目录文件的代理工具
+- 内置 OpenCode 与 Pi 编码代理，ACP/AG-UI 接入其他代理为 beta 功能
+- 定时消息、月度预算花费页面、后备模型切换与 prompt caching
 
 ## 适用场景
 
-- 在 KDE Plasma 桌面直接与云端或本地模型对话
-- 通过 OpenCode/Pi 编码代理让 AI 协助写代码
-- 在任意应用中对选中文本发起提问
+- 在 KDE 桌面上直接与云端或本地模型对话
+- 把文件拖入聊天让 AI 帮忙处理代码
+- 用 Ollama 或 LM Studio 在本机运行模型而不上传数据
+- 通过 KRunner 或 Dolphin 随时发起提问
 
 ## 场景标签
 
-`聊天机器人` `编码 Agent` · 领域:编码与开发
+`聊天机器人` `AI 助手` · 领域:对话与助手
 
 ## 证据(README 行号)
 
 > L5: A chat assistant that lives on your **KDE Plasma 6** desktop. Talk to the AI service of your choice, or to a model r
 > L26: - **Many AI providers.** OpenAI, Anthropic, Google Gemini, OpenRouter, Groq, Mistral and more, plus local programs 
-> L28: - **Ways to chat.** Directly to a provider, through the OpenCode coding agent, or through the Pi coding agent, each
 
 ## 星数曲线
 
 ```mermaid
 xychart-beta
-    title "racstan/KDE-AI-Chat 星数(近 7 点)"
-    x-axis ["2026-12-10", "2026-12-18", "2026-12-20", "2026-12-23", "2026-12-25", "2026-12-26", "2026-12-28"]
+    title "racstan/KDE-AI-Chat 星数(近 8 点)"
+    x-axis ["2026-12-10", "2026-12-18", "2026-12-20", "2026-12-23", "2026-12-25", "2026-12-26", "2026-12-28", "2026-12-29"]
     y-axis "stars" 9 --> 17
-    line [10, 11, 12, 13, 14, 15, 16]
+    line [10, 11, 12, 13, 14, 15, 16, 16]
 ```
 
-2026-12-10 10 → 2026-12-28 16（+6）
+2026-12-10 10 → 2026-12-29 16（+6）
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-10 · 置信度 high · 依据 README sha `43ee1c0177dd` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-29 · 置信度 high · 依据 README sha `061cb5f15b91` · [字段定义](../../DATASET.md)*

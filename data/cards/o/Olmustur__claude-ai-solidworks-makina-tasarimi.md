@@ -40,6 +40,18 @@
 > L7: Saatte 7200 şişe hedefiyle tasarlanmış, sürekli döner bir makina. 24 dolum istasyonu ve 8 kapatma başlığı var. Bütün
 > L13: 3B modelleri yapay zekâ asistanı Claude, SolidWorks'ün programlama arayüzü (COM API) üzerinden betiklerle yaptı. İs
 
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "Olmustur/claude-ai-solidworks-makina-tasarimi 星数(近 2 点)"
+    x-axis ["2026-12-28", "2026-12-29"]
+    y-axis "stars" 2 --> 4
+    line [3, 3]
+```
+
+2026-12-28 3 → 2026-12-29 3（+0）
+
 
 ---
 *卡片 v1 · prompt 1.4 · 生成 2026-12-27 · 置信度 high · 依据 README sha `750c55be6882` · [字段定义](../../DATASET.md)*

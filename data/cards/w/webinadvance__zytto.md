@@ -40,6 +40,18 @@
 > L5: Zytto masks private data on your computer before Claude Code, Antigravity CLI and Codex CLI send it.
 > L6: The AI works with placeholders. You see the real values.
 
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "webinadvance/zytto 星数(近 2 点)"
+    x-axis ["2026-12-28", "2026-12-29"]
+    y-axis "stars" 2 --> 4
+    line [3, 3]
+```
+
+2026-12-28 3 → 2026-12-29 3（+0）
+
 
 ---
 *卡片 v1 · prompt 1.4 · 生成 2026-12-27 · 置信度 mid · 依据 README sha `b0ea67334049` · [字段定义](../../DATASET.md)*

@@ -43,13 +43,13 @@ Google DeepMind 联合世界资源研究所等伙伴发布的森林研究资源�
 
 ```mermaid
 xychart-beta
-    title "google-deepmind/forest_typology 星数(近 3 点)"
-    x-axis ["2026-11-29", "2026-11-30", "2026-12-28"]
-    y-axis "stars" 119 --> 122
-    line [120, 121, 121]
+    title "google-deepmind/forest_typology 星数(近 2 点)"
+    x-axis ["2026-11-30", "2026-12-29"]
+    y-axis "stars" 120 --> 122
+    line [121, 121]
 ```
 
-2026-11-29 120 → 2026-12-28 121（+1）
+2026-11-30 121 → 2026-12-29 121（+0）
 
 
 ---

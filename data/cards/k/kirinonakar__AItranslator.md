@@ -2,9 +2,9 @@
 
 ⭐ 15 · TypeScript · MIT · 推送 2026-12-11 · [GitHub](https://github.com/kirinonakar/AItranslator) · 个人维护
 
-**桌面端文本翻译与摘要应用，接入本地/云端 LLM**
+**桌面翻译与摘要应用：调用本地或云端 LLM 生成译文**
 
-基于 Tauri、Rust 与 React 构建的桌面应用，提供流式文本翻译、文本摘要与 UTF-8 文本文件翻译，支持长文本自动分块、源语言自动检测、温度与分块大小调节、任务停止控制及结果复制保存。模型接入走 OpenAI 兼容 chat completion API，本地支持 LM Studio 与 Ollama，云端支持 Google Gemini、Cerebras、Ollama Cloud 与 Unsloth Desktop，API key 存于 Windows Credential Manager。可从 Releases 页下载安装包，或以 Node.js 20.19+/Rust 1.90+ 环境自行构建。
+基于 Tauri 2（Rust + React/TypeScript）构建的桌面应用，提供流式文本翻译与摘要、UTF-8 文本文件翻译、长文本自动分块，源语言可自动检测，支持 9 种目标语言。通过 OpenAI 兼容 chat completion API 接入本地提供方（LM Studio、Ollama）与云端提供方（Google Gemini、Cerebras、Ollama Cloud、OpenRouter 等），云密钥经 Windows Credential Manager 存储。Rust 后端负责 API 调用、流解析、分块与取消，结果保存至 ./output 并自动递增命名。
 
 ## 筛选速览
 
@@ -20,39 +20,40 @@
 
 ## 能力要点
 
-- 流式文本翻译与摘要，支持长文本自动分块
-- 本地（LM Studio/Ollama）与云端（Gemini/Cerebras 等）多供应商接入
-- UTF-8 文本文件批量翻译，输出自动递增命名防覆盖
-- Rust 后端负责 API 调用与流式解析，经 Tauri 事件推送给前端
+- 流式输出文本翻译与摘要，支持 UTF-8 文件翻译与长文本自动分块
+- 接入本地提供方（LM Studio、Ollama）与多家云端 OpenAI 兼容 API
+- 模型列表自动同步，云 API 密钥存于 Windows Credential Manager
+- 任务可停止/取消，译文自动命名保存到 output 目录
 
 ## 适用场景
 
-- 日常翻译或摘要文本与代码类文件
-- 使用本地模型离线完成翻译任务
-- 翻译长文时自动分块并保留结果到 output 目录
+- 长文档或代码文件的整篇翻译
+- 不联网调用本地模型翻译文本以处理敏感内容
+- 网页/技术文档多语言摘要
+- 在多种语言（韩/日/中/英/欧语）间互译
 
 ## 场景标签
 
-`AI 写作` · 领域:内容生成
+ · 领域:翻译/文本处理工具
 
 ## 证据(README 行号)
 
 > L3: AI Universal Translator is a desktop translation and summarization app built with Tauri, Rust, TypeScript, and React
 > L11: - Text translation with streaming output
-> L15: - Multiple provider support: Local (LM Studio, Ollama) & Cloud (Google Gemini, Cerebras, Ollama Cloud)
+> L12: - Text summarization with streaming output
 
 ## 星数曲线
 
 ```mermaid
 xychart-beta
     title "kirinonakar/AItranslator 星数(近 2 点)"
-    x-axis ["2026-11-29", "2026-12-28"]
+    x-axis ["2026-11-30", "2026-12-29"]
     y-axis "stars" 14 --> 16
     line [15, 15]
 ```
 
-2026-11-29 15 → 2026-12-28 15（+0）
+2026-11-30 15 → 2026-12-29 15（+0）
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-10-30 · 置信度 high · 依据 README sha `b2e5c26c8856` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-29 · 置信度 high · 依据 README sha `76aaf3f500bd` · [字段定义](../../DATASET.md)*

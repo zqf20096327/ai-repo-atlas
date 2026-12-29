@@ -42,6 +42,18 @@
 > L74: **3. Use it.** Chat right there, or point your tools at `http://127.0.0.1:8080/v1`. It speaks the OpenAI API, so co
 > L100: - **Works with your tools.** An OpenAI-compatible port, a free plugin for OpenCode, and a Connect page with the li
 
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "poisonxa16/pxa 星数(近 2 点)"
+    x-axis ["2026-12-28", "2026-12-29"]
+    y-axis "stars" 143 --> 145
+    line [144, 144]
+```
+
+2026-12-28 144 → 2026-12-29 144（+0）
+
 
 ---
 *卡片 v1 · prompt 1.4 · 生成 2026-12-27 · 置信度 high · 依据 README sha `67e7fc30ee08` · [字段定义](../../DATASET.md)*

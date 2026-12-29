@@ -42,6 +42,18 @@
 > L6: - **Automatic LLM engine selection.** The app chooses among installed QEmac, PolyStrata-mc, and llama-mc (llama.cpp)
 > L21: |Local LLM inference|The dynamic engine loader, which starts llama-mc (the CUDA and Metal build of llama.cpp), Poly
 
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "buyddy/ToshLLM-MC 星数(近 2 点)"
+    x-axis ["2026-12-28", "2026-12-29"]
+    y-axis "stars" 2 --> 4
+    line [3, 3]
+```
+
+2026-12-28 3 → 2026-12-29 3（+0）
+
 
 ---
 *卡片 v1 · prompt 1.4 · 生成 2026-12-27 · 置信度 high · 依据 README sha `b893456518f4` · [字段定义](../../DATASET.md)*

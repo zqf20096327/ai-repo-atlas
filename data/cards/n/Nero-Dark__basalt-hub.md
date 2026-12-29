@@ -42,6 +42,18 @@ Basalt 本地推理引擎的桌面伴侣应用：一键安装引擎（含 uv 与
 > L79: - **Full server control** — start/stop `basalt serve`, state indicator (starting → loading model → ready), live ser
 > L138: 1. `engine:install` fetches `basalt-vX.Y.Z-<platform>` from the Basalt GitHub releases, unpacks it into the engine
 
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "Nero-Dark/basalt-hub 星数(近 2 点)"
+    x-axis ["2026-12-28", "2026-12-29"]
+    y-axis "stars" 2 --> 4
+    line [3, 3]
+```
+
+2026-12-28 3 → 2026-12-29 3（+0）
+
 
 ---
 *卡片 v1 · prompt 1.4 · 生成 2026-12-27 · 置信度 high · 依据 README sha `66c4d63ea784` · [字段定义](../../DATASET.md)*

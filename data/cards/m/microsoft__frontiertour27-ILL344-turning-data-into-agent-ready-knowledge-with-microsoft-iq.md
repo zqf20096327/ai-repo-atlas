@@ -2,9 +2,9 @@
 
 ⭐ 16 · Python · MIT · 推送 2026-12-10 · [GitHub](https://github.com/microsoft/frontiertour27-ILL344-turning-data-into-agent-ready-knowledge-with-microsoft-iq) · 组织维护
 
-**微软 Frontier Tour 实验：用 IQ 服务构建 agent 就绪知识库**
+**面向参会者的 Microsoft IQ agent 知识接入动手实验教程**
 
-微软 Frontier Tour 2027 课程 ILL344 的动手实验仓库：引导学习者用 Foundry IQ（Azure AI Search）agentic 检索构建多源企业知识库，用 Fabric IQ 从 OneLake 获取结构化数据，用 Work IQ 引入组织上下文，并用 Microsoft Agent Framework 编写以该知识库为答案依据的 Python agent。提供 5 个按序完成的 Jupyter notebook，支持现场引导或自学两种模式（自学需克隆仓库并自行部署资源）。
+Microsoft Frontier Tour 2027 会话 ILL344 的动手实验仓库：指导学习者通过 Web IQ（经 MCP 接入实时网页内容）、Fabric IQ（本体与 data agent 查询 OneLake 结构化数据）、Work IQ（读写 Microsoft 365 工作上下文）为 agent 提供上下文，并用 Foundry IQ（Azure AI Search）对索引企业文档构建 agentic retrieval 知识库。提供 4 个 Jupyter notebook 与 instructions 指南，支持现场引导环境或自行 clone 并部署资源两种学习路径。
 
 ## 筛选速览
 
@@ -13,23 +13,23 @@
 | AI 角色 | `ai-knowledge` | 知识聚合/清单类 |
 | 许可风险 | `permissive` | MIT |
 | 部署形态 | `None` |  |
-| 模型依赖 | — | README 未给出锁定关系 |
+| 模型依赖 | locked-api |  |
 | 硬件要求 | — | 无带数字的原话,不猜 |
 | 安装摩擦 | `low` | 无编译、无系统依赖或容器化 |
 | 成熟度 | — | 结构信号不足 |
 
 ## 能力要点
 
-- 五个按序完成的 Jupyter notebook 实验流程
-- 覆盖 Foundry IQ / Fabric IQ / Work IQ 三类知识源
-- 用 Microsoft Agent Framework 构建答案有据可依的 agent
-- 附讲师交付材料（讲义、录制、演示指引）
+- 覆盖 Web IQ、Fabric IQ、Work IQ、Foundry IQ 四类知识接入路径
+- 含 4 个 notebook，每步核验证据来源（check which source supports each claim）
+- 提供现场环境与自行部署（self-deployment guide）两种路径
+- 附讲义、录像、Microsoft Learn 文档等延伸学习资源
 
 ## 适用场景
 
-- 跟着实验学习搭建多源 agent 知识库
-- 了解 agentic retrieval 索引设计方法
-- 讲师或合作方复用材料再交付该课程
+- 学习如何用 agentic retrieval 为企业 agent 构建知识库
+- 通过 MCP 将实时网页内容接入 agent 回答
+- 在实验室环境中演练 Fabric IQ 与 Work IQ 的数据查询流程
 
 ## 场景标签
 
@@ -37,21 +37,22 @@
 
 ## 证据(README 行号)
 
-> L9: Use Foundry IQ to build a multi-source knowledge base with agentic retrieval, Fabric IQ to retrieve structured data 
-> L33: - Build a multi-source knowledge base over indexed enterprise content using Foundry IQ (Azure AI Search) agentic re
+> L5: ## 🔥 ILL344: Turning data into agent-ready knowledge with Microsoft IQ
+> L9: Give agents context with Microsoft IQ. Use Web IQ to ground answers in real-time web content, Fabric IQ to query str
+> L29: ### 🎯 Learning outcomes
 
 ## 星数曲线
 
 ```mermaid
 xychart-beta
     title "microsoft/frontiertour27-ILL344-turning-data-into-agent-ready-knowledge-with-microsoft-iq 星数(近 2 点)"
-    x-axis ["2026-11-29", "2026-12-28"]
+    x-axis ["2026-11-30", "2026-12-29"]
     y-axis "stars" 15 --> 17
     line [16, 16]
 ```
 
-2026-11-29 16 → 2026-12-28 16（+0）
+2026-11-30 16 → 2026-12-29 16（+0）
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-10-30 · 置信度 high · 依据 README sha `44e8cb197672` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-29 · 置信度 high · 依据 README sha `34809f56ca36` · [字段定义](../../DATASET.md)*

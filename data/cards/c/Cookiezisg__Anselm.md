@@ -47,12 +47,12 @@ Flutter 桌面应用 + Go sidecar + SQLite 的本地运行时：用户用自然�
 ```mermaid
 xychart-beta
     title "Cookiezisg/Anselm 星数(近 2 点)"
-    x-axis ["2026-11-29", "2026-12-28"]
+    x-axis ["2026-11-30", "2026-12-29"]
     y-axis "stars" 11 --> 13
     line [12, 12]
 ```
 
-2026-11-29 12 → 2026-12-28 12（+0）
+2026-11-30 12 → 2026-12-29 12（+0）
 
 
 ---

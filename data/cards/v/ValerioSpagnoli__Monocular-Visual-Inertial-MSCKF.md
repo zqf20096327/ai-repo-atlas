@@ -45,13 +45,13 @@
 
 ```mermaid
 xychart-beta
-    title "ValerioSpagnoli/Monocular-Visual-Inertial-MSCKF 星数(近 4 点)"
-    x-axis ["2026-10-18", "2026-12-14", "2026-12-22", "2026-12-28"]
+    title "ValerioSpagnoli/Monocular-Visual-Inertial-MSCKF 星数(近 5 点)"
+    x-axis ["2026-10-18", "2026-12-14", "2026-12-22", "2026-12-28", "2026-12-29"]
     y-axis "stars" 18 --> 23
-    line [19, 20, 21, 22]
+    line [19, 20, 21, 22, 22]
 ```
 
-2026-10-18 19 → 2026-12-28 22（+3）
+2026-10-18 19 → 2026-12-29 22（+3）
 
 
 ---

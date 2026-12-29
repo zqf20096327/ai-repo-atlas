@@ -42,6 +42,18 @@ ForgeLM 将经校验的 YAML 配置转换为微调运行、保存的模型和审
 > L33: |Move beyond a single SFT run|**SFT · DPO · SimPO · KTO · ORPO · GRPO** (SimPO and ORPO use experimental TRL APIs),
 > L39: ForgeLM fine-tunes existing Hugging Face models. Serving is handed off to tools such
 
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "HodeTech/ForgeLM 星数(近 2 点)"
+    x-axis ["2026-12-28", "2026-12-29"]
+    y-axis "stars" 9 --> 11
+    line [10, 10]
+```
+
+2026-12-28 10 → 2026-12-29 10（+0）
+
 
 ---
 *卡片 v1 · prompt 1.4 · 生成 2026-12-27 · 置信度 high · 依据 README sha `194a8e5e204b` · [字段定义](../../DATASET.md)*

@@ -40,6 +40,18 @@ MAFESE 是一个专注特征选择（FS）问题的开源 Python 库，使用元
 > L17: **MAFESE (Metaheuristic Algorithms for FEature SElection)** is the **largest open-source Python library** dedicated
 > L18: the feature selection (FS) problem using metaheuristic algorithms. It contains filter, wrapper, embedded, and unsup
 
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "thieu1995/mafese 星数(近 2 点)"
+    x-axis ["2026-12-28", "2026-12-29"]
+    y-axis "stars" 95 --> 97
+    line [96, 96]
+```
+
+2026-12-28 96 → 2026-12-29 96（+0）
+
 
 ---
 *卡片 v1 · prompt 1.4 · 生成 2026-12-27 · 置信度 high · 依据 README sha `6b8aa344195e` · [字段定义](../../DATASET.md)*

@@ -2,9 +2,9 @@
 
 ⭐ 18 · Swift · MIT · 推送 2026-12-23 · [GitHub](https://github.com/Tuteliq/swift) · [官网](https://tuteliq.ai) · 组织维护
 
-**Tuteliq 儿童安全检测 API 的官方 Swift SDK**
+**为 Apple 平台开发者提供儿童安全 AI 检测 API 的 Swift SDK**
 
-面向 iOS/macOS/tvOS/watchOS/visionOS 开发者的原生 Swift 客户端库，无第三方依赖，采用 async/await 与 Codable 模型。调用 Tuteliq 托管 API 检测文本、语音、图像、视频与 PDF 中的诱骗、霸凌、自残、欺诈与激进化等内容，支持多轮会话风险分析（continuationToken/trajectoryRisk）、合成内容与 deepfake 检测、年龄身份验证会话、webhook、策略规则与审计等平台功能。内置重试退避、类型化错误与 Keychain 存储 API key。通过 Swift Package Manager 安装，需 Swift 5.9+ 与 Tuteliq API key。
+Tuteliq API 的官方 Swift 原生客户端，覆盖 iOS/macOS/tvOS/watchOS/visionOS。调用远端 API 完成文本、语音、图像、视频、文档中的欺凌、诱导（grooming）、自伤、欺诈等危害检测，以及 AI 生成内容识别与年龄/身份验证会话。SDK 本身无第三方依赖，提供 async/await 接口、Codable 模型、Keychain 密钥存储、自动重试与分级处置建议（recommendedAction）。检测能力由服务端执行，需 API key 与账号配额。
 
 ## 筛选速览
 
@@ -20,38 +20,40 @@
 
 ## 能力要点
 
-- 文本/语音/图像/视频/PDF 多模态危害检测（诱骗、霸凌、欺诈、激进化等）
-- 多轮会话 continuationToken 与 trajectoryRisk 风险分析
-- 合成内容与 deepfake 检测，年龄/身份验证会话
-- 自动重试、类型化错误、Keychain 存储 API key，无第三方依赖
+- 多模态危害检测：文本/语音/图像/视频/PDF 中的欺凌、grooming、自伤、欺诈等类别
+- 多轮对话风险（trajectoryRisk）与 AI 生成/深度伪造内容检测
+- 年龄与身份验证会话，另提供含 NFC 芯片读取的 SwiftUI 原式验证包
+- Keychain 密钥存储、指数退避重试、typed errors、verdictOnly 快速模式
 
 ## 适用场景
 
-- 在社交或儿童向 App 中接入霸凌与诱骗内容检测
-- 对多轮会话做持续风险评级并按 recommendedAction 分级处置
-- 检测 AI 生成内容与 deepfake，核验用户年龄身份
+- 在面向未成年人的聊天/社区 App 中检测欺凌与诱导信息
+- 接入年龄与身份验证流程满足未成年人合规要求
+- 对用户上传的图片、视频、文档做内容安全审核
+- 标记内容接入人工审核与 webhook 自动化处置流程
 
 ## 场景标签
 
-`多模态` `网络安全` · 领域:学习与行业
+`多模态` · 领域:感知与多模态
 
 ## 证据(README 行号)
 
 > L5:  Official Swift SDK for the Tuteliq API
 > L20: Tuteliq detects grooming, bullying, self-harm, fraud, radicalisation and other harms in text, voice, images, video 
+> L32: ## Installation
 
 ## 星数曲线
 
 ```mermaid
 xychart-beta
     title "Tuteliq/swift 星数(近 2 点)"
-    x-axis ["2026-11-29", "2026-12-28"]
+    x-axis ["2026-11-30", "2026-12-29"]
     y-axis "stars" 17 --> 19
     line [18, 18]
 ```
 
-2026-11-29 18 → 2026-12-28 18（+0）
+2026-11-30 18 → 2026-12-29 18（+0）
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-10-29 · 置信度 high · 依据 README sha `a826aed62951` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-29 · 置信度 high · 依据 README sha `50f2f93f4023` · [字段定义](../../DATASET.md)*

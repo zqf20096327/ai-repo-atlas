@@ -40,6 +40,18 @@
 > L33: - **It fits what you already use.** Point your app at HelloWorld instead of Ollama, LM Studio, llama.cpp or vLLM. N
 > L86: |**Editor or chat app**|Run `helloworld serve --check --vote`, then change the app's model address to `http://127.0
 
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "trishan9/HelloWorld 星数(近 2 点)"
+    x-axis ["2026-12-28", "2026-12-29"]
+    y-axis "stars" 11 --> 13
+    line [12, 12]
+```
+
+2026-12-28 12 → 2026-12-29 12（+0）
+
 
 ---
 *卡片 v1 · prompt 1.4 · 生成 2026-12-27 · 置信度 high · 依据 README sha `e5d2bce5fbb9` · [字段定义](../../DATASET.md)*

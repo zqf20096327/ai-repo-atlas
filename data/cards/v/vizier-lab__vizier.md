@@ -46,13 +46,13 @@
 
 ```mermaid
 xychart-beta
-    title "vizier-lab/vizier 星数(近 3 点)"
-    x-axis ["2026-11-29", "2026-11-30", "2026-12-28"]
-    y-axis "stars" 28 --> 32
-    line [31, 29, 29]
+    title "vizier-lab/vizier 星数(近 2 点)"
+    x-axis ["2026-11-30", "2026-12-29"]
+    y-axis "stars" 28 --> 30
+    line [29, 29]
 ```
 
-2026-11-29 31 → 2026-12-28 29（-2）
+2026-11-30 29 → 2026-12-29 29（+0）
 
 
 ---

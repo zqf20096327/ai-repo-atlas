@@ -45,13 +45,13 @@
 
 ```mermaid
 xychart-beta
-    title "OnestarQQ/amazon-visual-architect-skill 星数(近 5 点)"
-    x-axis ["2026-11-29", "2026-11-30", "2026-12-03", "2026-12-26", "2026-12-28"]
+    title "OnestarQQ/amazon-visual-architect-skill 星数(近 4 点)"
+    x-axis ["2026-11-30", "2026-12-03", "2026-12-26", "2026-12-29"]
     y-axis "stars" 14 --> 18
-    line [16, 15, 16, 17, 17]
+    line [15, 16, 17, 17]
 ```
 
-2026-11-29 16 → 2026-12-28 17（+1）
+2026-11-30 15 → 2026-12-29 17（+2）
 
 
 ---

@@ -2,9 +2,9 @@
 
 ⭐ 15 · Vue · MIT · 推送 2026-12-10 · [GitHub](https://github.com/leopiney/wolfbud) · 个人维护
 
-**macOS 菜单栏语音转文字与文字转语音应用**
+**macOS 菜单栏应用：全局快捷键语音转文字与文字转语音**
 
-基于 Tauri 的 macOS 菜单栏应用，通过 ElevenLabs Scribe v2 实时模型与用户自备的 API key 提供语音转文字（快捷键 ⌘ShiftSpace 录音，转录结果粘贴到当前应用）和文字转语音（朗读剪贴板文本，使用 ElevenLabs 声音）。功能包括浮动覆盖层实时显示转录、录音时自动压低系统音量。项目声明与 ElevenLabs 无关联。通过 Releases 页面下载 .dmg 安装，也可用 Rust/Node.js/pnpm 本地构建。
+基于 Tauri（Rust + Node.js）构建的 macOS 菜单栏应用，通过用户自备的 ElevenLabs API key 调用 Scribe v3 Live 模型实现全局语音转文字，转写文本直接粘贴到当前应用；说话时的关键术语会内联高亮并收集为 chips 存入历史。另支持调用 ElevenLabs 语音与 Eleven v4 Turbo 模型朗读剪贴板文本。提供悬浮实时转写窗口、录音时自动压低系统音量。安装走 Releases 页 .dmg，或本地用 Rust/Node/pnpm 构建；须授予辅助功能与麦克风权限。README 声明与 ElevenLabs 无关联。
 
 ## 筛选速览
 
@@ -20,16 +20,16 @@
 
 ## 能力要点
 
-- 快捷键触发的语音转文字，转录直接粘贴到当前应用
-- 使用 ElevenLabs Scribe v2 实时模型，需自备 API key
-- 浮动覆盖层实时显示转录，录音时自动压低系统音量
-- 剪贴板文本用 ElevenLabs 声音朗读
+- ⌘⇧Space 全局快捷键录音，转写结果直接粘贴到当前应用
+- 说话时关键术语内联高亮并收集为 chips 保存到历史
+- 调用 ElevenLabs Scribe v3 Live 与 Eleven v4 Turbo 模型，需自备 API key
+- 悬浮窗实时转写，录音时自动压低系统音量
 
 ## 适用场景
 
-- 在任意 Mac 应用中通过快捷键做语音输入
-- 朗读剪贴板中的文本内容
-- 实时查看自己说话的转录内容
+- 在 Mac 任意应用中按快捷键口述输入文字
+- 把剪贴板里的文本朗读出来
+- 口述时自动记录人名、文件名等关键术语
 
 ## 场景标签
 
@@ -39,19 +39,20 @@
 
 > L7: Wolfbud is a macOS menubar app that gives you **speech-to-text** and **text-to-speech** from anywhere on your Mac. I
 > L9: - **Speech-to-Text** — Press **⌘ Shift Space** to start recording, speak, then press **⌘ Shift Space** again to stop
+> L17: - Requires an ElevenLabs API key
 
 ## 星数曲线
 
 ```mermaid
 xychart-beta
     title "leopiney/wolfbud 星数(近 2 点)"
-    x-axis ["2026-11-29", "2026-12-28"]
+    x-axis ["2026-11-30", "2026-12-29"]
     y-axis "stars" 14 --> 16
     line [15, 15]
 ```
 
-2026-11-29 15 → 2026-12-28 15（+0）
+2026-11-30 15 → 2026-12-29 15（+0）
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-10-30 · 置信度 mid · 依据 README sha `725fbe5624e6` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-29 · 置信度 mid · 依据 README sha `556f8868a69e` · [字段定义](../../DATASET.md)*

@@ -47,12 +47,12 @@ OfficeAgent.NET 提供 .NET 库、Python 库（PyPI 包 officeagent）与 MCP se
 ```mermaid
 xychart-beta
     title "ilia-sokolov/OfficeAgent.NET 星数(近 3 点)"
-    x-axis ["2026-12-06", "2026-12-13", "2026-12-28"]
+    x-axis ["2026-12-06", "2026-12-13", "2026-12-29"]
     y-axis "stars" 30 --> 33
     line [31, 32, 32]
 ```
 
-2026-12-06 31 → 2026-12-28 32（+1）
+2026-12-06 31 → 2026-12-29 32（+1）
 
 
 ---

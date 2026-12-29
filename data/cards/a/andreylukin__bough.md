@@ -41,6 +41,18 @@ Go 编写的终端编码 agent，核心机制为 code mode：模型在 JavaScrip
 > L15: - **Code mode.** The model acts by writing JavaScript in a ```` ```js ```` block, which bough runs; what it prints 
 > L82: bough is closest to Claude Code, opencode and pi, and borrows their conventions on purpose: `AGENTS.md`/`CLAUDE.md`
 
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "andreylukin/bough 星数(近 2 点)"
+    x-axis ["2026-12-28", "2026-12-29"]
+    y-axis "stars" 9 --> 11
+    line [10, 10]
+```
+
+2026-12-28 10 → 2026-12-29 10（+0）
+
 
 ---
 *卡片 v1 · prompt 1.4 · 生成 2026-12-27 · 置信度 mid · 依据 README sha `483af238a911` · [字段定义](../../DATASET.md)*

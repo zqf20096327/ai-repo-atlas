@@ -45,12 +45,12 @@ aws-samples 组织维护的示例仓库，演示如何用 AWS Generative AI CDK 
 ```mermaid
 xychart-beta
     title "aws-samples/generative-ai-cdk-constructs-samples 星数(近 2 点)"
-    x-axis ["2026-11-29", "2026-12-28"]
+    x-axis ["2026-11-30", "2026-12-29"]
     y-axis "stars" 174 --> 176
     line [175, 175]
 ```
 
-2026-11-29 175 → 2026-12-28 175（+0）
+2026-11-30 175 → 2026-12-29 175（+0）
 
 
 ---

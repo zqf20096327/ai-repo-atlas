@@ -45,12 +45,12 @@ ICLR 2026 论文 TFPI 的官方代码，来自腾讯混元与港科大、港大�
 ```mermaid
 xychart-beta
     title "Tencent-Hunyuan/Thinking-Free_Policy_Initialization 星数(近 2 点)"
-    x-axis ["2026-11-29", "2026-12-28"]
+    x-axis ["2026-11-30", "2026-12-29"]
     y-axis "stars" 102 --> 104
     line [103, 103]
 ```
 
-2026-11-29 103 → 2026-12-28 103（+0）
+2026-11-30 103 → 2026-12-29 103（+0）
 
 
 ---

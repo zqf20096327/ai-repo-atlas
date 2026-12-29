@@ -2,9 +2,9 @@
 
 ⭐ 16 · Kotlin · GPL-3.0 · 推送 2026-11-03 · [GitHub](https://github.com/Onion99/Agro) · [官网](https://github.com/Onion99/Agro/releases) · 个人维护 · 中文 README
 
-**跨平台本地 LLM 与 Agent 聊天客户端，数据全程在设备上**
+**跨平台本地 LLM 与 Agent 聊天客户端，数据不出设备**
 
-面向终端用户的本地大模型对话与自主 Agent 应用，覆盖 Android、iOS、macOS、Windows、Linux 五端，基于 Kotlin Multiplatform 与 Compose Multiplatform 构建。推理引擎为 Google LiteRT-LM C++ 运行时，支持 Metal/WebGPU/DirectX/Vulkan/OpenCL 硬件加速，GPU 出错时自动回退 CPU。内置工具调用循环（本地 JavaScript 执行、Bing 网页搜索、URL 内容分析，默认最多 10 轮迭代），支持流式对话、上下文预算与历史裁剪，可下载 Ministral-3-3B 与 Gemma 4 4B 模型。GPL-3.0 许可。
+基于 Kotlin Multiplatform 与 Compose 的本地大模型聊天应用，覆盖 Android/iOS/macOS/Windows/Linux。推理通过 Google LiteRT-LM C++ 运行时在设备上完成，支持 Metal/WebGPU/DirectX/Vulkan/OpenCL 加速及 GPU 出错后 CPU 回退。加载 .litertlm 模型包，内置 Ministral-3-3B 与 Gemma 4 4B 一键下载并支持自定义模型。带工具调用 Agent 循环（默认最多 10 轮）、本地 JavaScript 执行、Bing 网页搜索与 URL 内容分析，并可实时生成渲染 SVG、8-bit 音频与 Lottie 动画。会话由 Room KMP+SQLite 本地持久化；对话与推理数据不发送云端。
 
 ## 筛选速览
 
@@ -20,16 +20,16 @@
 
 ## 能力要点
 
-- 五平台预编译发布包（apk/ipa/exe/dmg/AppImage 等）
-- LiteRT-LM 本地推理，Metal/WebGPU/DirectX/Vulkan/OpenCL 加速，GPU 失败自动回退 CPU
-- Agent 工具循环：本地 JS 执行、searchWeb、analyzeUrl，默认最多 10 轮迭代
-- 多模态结构化生成：SVG 矢量图、8-bit 音频、Lottie 动画在端上渲染
+- LiteRT-LM 本地推理，多 GPU 后端加速与 CPU 自动回退
+- Agent 工具调用循环（本地 JS 执行、网页搜索、URL 分析）
+- 实时生成 SVG 矢量图、8-bit 音频与 Lottie 动画
+- 全平台预编译安装包（apk/ipa/exe/msi/dmg/AppImage/deb/rpm）
 
 ## 适用场景
 
-- 在不联网的设备上与本地 LLM 对话，数据不出本机
-- 通过内置工具循环让模型执行搜索与网页分析任务
-- 在手机和桌面使用同一应用进行本地模型对话与创意生成
+- 在手机或桌面上离线运行本地大模型对话
+- 让本地 Agent 执行网页搜索与 URL 内容分析
+- 在无网络环境生成矢量图形与小段音频动画
 
 ## 场景标签
 
@@ -39,19 +39,20 @@
 
 > L27: **Agro** is a pure on-device, multi-platform (Android, iOS, macOS, Windows, Linux) **local Large Language Model (LL
 > L29: Unlike conventional AI tools that depend on remote cloud APIs, Agro brings the entire inference engine, context sch
+> L42: |**Local LLMs**|Loads LiteRT-LM compatible `.litertlm` bundles. Built-in one-click downloads for Ministral-3-3B & G
 
 ## 星数曲线
 
 ```mermaid
 xychart-beta
     title "Onion99/Agro 星数(近 2 点)"
-    x-axis ["2026-11-29", "2026-12-28"]
+    x-axis ["2026-11-30", "2026-12-29"]
     y-axis "stars" 15 --> 17
     line [16, 16]
 ```
 
-2026-11-29 16 → 2026-12-28 16（+0）
+2026-11-30 16 → 2026-12-29 16（+0）
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-10-30 · 置信度 high · 依据 README sha `ec64c13c76e4` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-29 · 置信度 high · 依据 README sha `2425997a02e3` · [字段定义](../../DATASET.md)*

@@ -2,9 +2,9 @@
 
 ⭐ 17 · C · 推送 2026-12-27 · [GitHub](https://github.com/igor-suhorukov/pg_vexec) · [官网](https://igor-suhorukov.github.io/blog/2026/10/07/vectorized-postgresql-extension/) · 个人维护
 
-**PostgreSQL 19 向量化查询执行扩展，加速 OLAP 分析**
+**为 PostgreSQL 19 提供向量化查询执行的分析加速扩展**
 
-以 PostgreSQL 钩子扩展形式实现的向量化查询计划器与执行器，无需 fork PostgreSQL，按批次处理行以加速既有表上的分析 SQL，SQL 与驱动保持不变。通过 vexec.mode 在 auto/off 间切换，EXPLAIN 可查看 Vec Seq Scan/Vec Aggregate 批处理步骤。可选镜像变体加入 Parquet/Iceberg/Lance 读取、向量聚类、SPARQL 知识图谱、PL/Python 机器学习评分及 PostGIS/MobilityDB 支持。提供 Docker 镜像（AMD64/ARM64）安装。README 主体为基准测试数据。
+以扩展形式为 PostgreSQL 19 增加向量化（按批处理行）的执行器与代价模型查询路径，通过预加载与 `vexec.mode` 配置按连接启用，无需分叉内核；普通表扫描、连接与聚合在批处理下运行，另提供 Parquet/Iceberg/lakeFS 数据湖读取、pgvector 近邻搜索、HDBSCAN/K-means 聚类、scikit-learn 批量推理与 SPARQL 知识图谱查询等实验模块，AI assistant 可经 MCP 以只读角色访问报告。标注实验性功能包括 ASOF join、聚类与批推理函数。
 
 ## 筛选速览
 
@@ -20,17 +20,17 @@
 
 ## 能力要点
 
-- 基于 PostgreSQL 钩子的扩展实现，无需 fork
-- 支持 Parquet、Iceberg、Lance 数据源的湖仓分析
-- vexec_parquet/vexec_cluster/pg_knowledge_base 等可选扩展
-- 提供五种 Docker 镜像变体（base/parquet/full/mobilitydb/ml）
+- 向量化扫描、连接与聚合，通过 shared_preload_libraries 启用，保留既有 SQL 与 BI 工具
+- 读取 S3 上的 Parquet 文件、Iceberg 表与 lakeFS 导出，可经 Lakekeeper REST 目录与临时凭证访问
+- 模块覆盖 pgvector 语义搜索、HDBSCAN/K-means 聚类、scikit-learn 推理、PostGIS/MobilityDB、SPARQL 图查询
+- 提供五种 Docker 镜像标签（base/parquet/full/mobilitydb/ml），支持 AMD64 与 ARM64
 
 ## 适用场景
 
-- 在现有 PostgreSQL 表上跑报表与看板分析查询
-- SQL 直接 join S3 上的 Parquet/Iceberg 数据
-- 用 PostGIS/MobilityDB 加速空间与轨迹分析
-- 把 RDF 知识图谱查询结果与 SQL 表关联
+- 在不改动 SQL 与 BI 工具的前提下加速报表类分析查询
+- 直接查询 S3 上 Parquet/Iceberg 存档数据并与在线表连接
+- 在 SQL 中对客户/评论向量做搜索、聚类与分群
+- 通过 MCP 让 AI agent 以只读方式查询已批准的报表数据
 
 ## 场景标签
 
@@ -38,22 +38,22 @@
 
 ## 证据(README 行号)
 
-> L5: pg_vexec speeds up analytical SQL on standard PostgreSQL by processing rows
-> L8: and Lance, cluster embeddings, and query an RDF knowledge graph from SQL.
-> L35: - **AI agents.** Give an agent [a count and an example for each recurring
+> L5: pg_vexec is an open-source extension that adds vectorized execution
+> L99: - **Prioritize customers for follow-up.** Apply a trained churn model to
+> L118: - **Give an agent access to approved reports.** Connect an AI assistant
 
 ## 星数曲线
 
 ```mermaid
 xychart-beta
-    title "igor-suhorukov/pg_vexec 星数(近 3 点)"
-    x-axis ["2026-12-21", "2026-12-23", "2026-12-28"]
+    title "igor-suhorukov/pg_vexec 星数(近 4 点)"
+    x-axis ["2026-12-21", "2026-12-23", "2026-12-28", "2026-12-29"]
     y-axis "stars" 14 --> 18
-    line [15, 16, 17]
+    line [15, 16, 17, 17]
 ```
 
-2026-12-21 15 → 2026-12-28 17（+2）
+2026-12-21 15 → 2026-12-29 17（+2）
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-22 · 置信度 high · 依据 README sha `5b737b98f8df` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-29 · 置信度 high · 依据 README sha `13fea0da772b` · [字段定义](../../DATASET.md)*

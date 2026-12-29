@@ -44,12 +44,12 @@ SMU 课程 CS5324/CS7324《Neural Networks I》的教学仓库，前身课程名
 ```mermaid
 xychart-beta
     title "eclarson/MachineLearningNotebooks 星数(近 2 点)"
-    x-axis ["2026-11-29", "2026-12-28"]
+    x-axis ["2026-11-30", "2026-12-29"]
     y-axis "stars" 171 --> 173
     line [172, 172]
 ```
 
-2026-11-29 172 → 2026-12-28 172（+0）
+2026-11-30 172 → 2026-12-29 172（+0）
 
 
 ---

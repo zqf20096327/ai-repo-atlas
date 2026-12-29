@@ -44,13 +44,13 @@
 
 ```mermaid
 xychart-beta
-    title "Aatricks/llmedge 星数(近 3 点)"
-    x-axis ["2026-11-29", "2026-11-30", "2026-12-28"]
-    y-axis "stars" 72 --> 75
-    line [73, 74, 74]
+    title "Aatricks/llmedge 星数(近 2 点)"
+    x-axis ["2026-11-30", "2026-12-29"]
+    y-axis "stars" 73 --> 75
+    line [74, 74]
 ```
 
-2026-11-29 73 → 2026-12-28 74（+1）
+2026-11-30 74 → 2026-12-29 74（+0）
 
 
 ---

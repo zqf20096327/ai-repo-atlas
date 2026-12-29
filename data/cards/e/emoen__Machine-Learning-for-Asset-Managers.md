@@ -44,12 +44,12 @@ Python 库，逐章实现 Marcos López de Prado《Machine Learning for Asset Ma
 ```mermaid
 xychart-beta
     title "emoen/Machine-Learning-for-Asset-Managers 星数(近 5 点)"
-    x-axis ["2026-11-29", "2026-12-07", "2026-12-18", "2026-12-27", "2026-12-28"]
+    x-axis ["2026-11-30", "2026-12-07", "2026-12-18", "2026-12-27", "2026-12-29"]
     y-axis "stars" 681 --> 686
     line [682, 683, 684, 685, 685]
 ```
 
-2026-11-29 682 → 2026-12-28 685（+3）
+2026-11-30 682 → 2026-12-29 685（+3）
 
 
 ---

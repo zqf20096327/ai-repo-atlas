@@ -45,13 +45,13 @@ Corebrum Synapse（前身为 AgenticROS）是一个面向 ROS 2 机器人的 AI 
 
 ```mermaid
 xychart-beta
-    title "Corebrum/corebrum-synapse 星数(近 5 点)"
-    x-axis ["2026-11-29", "2026-11-30", "2026-12-04", "2026-12-10", "2026-12-28"]
+    title "Corebrum/corebrum-synapse 星数(近 4 点)"
+    x-axis ["2026-11-30", "2026-12-04", "2026-12-10", "2026-12-29"]
     y-axis "stars" 180 --> 183
-    line [182, 181, 182, 181, 181]
+    line [181, 182, 181, 181]
 ```
 
-2026-11-29 182 → 2026-12-28 181（-1）
+2026-11-30 181 → 2026-12-29 181（+0）
 
 
 ---

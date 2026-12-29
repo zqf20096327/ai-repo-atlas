@@ -2,9 +2,9 @@
 
 ⭐ 16 · 推送 2026-12-26 · [GitHub](https://github.com/rtrelease/Jetson-Symbolics-Neuromorphics) · 个人维护
 
-**Jetson 边缘实验室的符号 AI 与神经形态建模实验笔记集**
+**Jetson 边缘实验室的符号 AI 与神经形态建模实验笔记合集**
 
-面向使用 Nvidia Jetson、DGX Spark 与 GPU 系统的边缘研究实验室，提供一系列 AI 实验笔记与软件构建指引：将 CLIPS 符号编程（含 GraalVM/grCUDA 加速）接入深度神经网络开发环境，覆盖神经形态建模、本体集成、微控制器电路建模、医学影像（MONAI）与本地 LLM 运行等内容。形式为编号条目的实验记录集合，附截图与开源软件链接，无统一安装包。
+面向使用 Nvidia Jetson/DGX Spark 的边缘研究实验室，以系列实验笔记（60+ 篇）形式记录：在 Jetson 深度神经网络开发系统上加入 CLIPS 符号 AI 编程、用 GraalVM 与 grCUDA 提速、结合 MONAI 影像与本体做神经符号融合、神经形态微电路建模（含 Arduino/模拟混合计算）、ACT-R 认知建模，以及 Ollama/vLLM 本地运行开源 LLM 的实验。内容偏教程/研究札记与开源工具链接汇编，未提供统一的安装脚本。
 
 ## 筛选速览
 
@@ -20,17 +20,16 @@
 
 ## 能力要点
 
-- CLIPS 符号 AI 编程的 Jetson/AGX Orin 构建与 GraalVM 二进制更新
-- Ollama 在 AGX Orin 上运行开源权重 LLM 并用于计算解剖任务
-- MONAI 影像、ACT-R、Nengo、Owlready2 等工具的集成笔记
-- Arduino/Circuit Python 微控制器与模拟神经形态硬件控制
+- CLIPS 符号 AI 与 Jetson DNN 环境的结合（提供 aarch64 Linux 的 CLIPS 二进制）
+- 神经符号融合：MONAI 影像、Owlready2/CLIPSPY 本体与符号编程
+- 神经形态与模拟混合计算建模（Arduino 微控制器、Spiking 微电路）
+- 本地 LLM 运行实验：Ollama Server 在 AGX Orin 上运行开源权重模型
 
 ## 适用场景
 
-- 在 Jetson 边缘设备上搭建神经符号 AI 实验环境
-- 为高中 AI/CV 与机器人教学配置低成本实验工作站
-- 结合本体与深度网络做脑部 MRI 神经解剖结构识别实验
-- 在边缘设备本地运行开源 LLM 并做能力对比
+- 在教学边缘实验室搭建神经符号 AI 与物理计算实验
+- 为神经解剖影像分析实验配置本体与 DNN 工作流
+- 在 Jetson 设备上运行和比较本地开源 LLM
 
 ## 场景标签
 
@@ -39,21 +38,20 @@
 ## 证据(README 行号)
 
 > L9:  1. Adding symbolic AI programming to Jetson deep neural network development systems
-> L26:  18. **Updates 2025** - Latest Jetson CLIPS binaries - - - GraalVM for Linux aarch64
-> L45:  37. **Ollama Server** runs most available open weights LLMs on AGX Orin - Comparing models' operational capabiliti
+> L12:  4. Research Reviews -- Neuro-Symbolic Artificial Intelligence: The State of the Art, IOS Press, 2021. Compendium o
 
 ## 星数曲线
 
 ```mermaid
 xychart-beta
     title "rtrelease/Jetson-Symbolics-Neuromorphics 星数(近 2 点)"
-    x-axis ["2026-11-29", "2026-12-28"]
+    x-axis ["2026-11-30", "2026-12-29"]
     y-axis "stars" 15 --> 17
     line [16, 16]
 ```
 
-2026-11-29 16 → 2026-12-28 16（+0）
+2026-11-30 16 → 2026-12-29 16（+0）
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-27 · 置信度 mid · 依据 README sha `a64d6ca58748` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-29 · 置信度 high · 依据 README sha `a7d0975c038b` · [字段定义](../../DATASET.md)*

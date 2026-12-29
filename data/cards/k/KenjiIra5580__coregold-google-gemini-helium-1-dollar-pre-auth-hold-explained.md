@@ -44,12 +44,12 @@
 ```mermaid
 xychart-beta
     title "KenjiIra5580/coregold-google-gemini-helium-1-dollar-pre-auth-hold-explained 星数(近 3 点)"
-    x-axis ["2026-12-24", "2026-12-27", "2026-12-28"]
+    x-axis ["2026-12-24", "2026-12-27", "2026-12-29"]
     y-axis "stars" 12 --> 15
     line [13, 14, 14]
 ```
 
-2026-12-24 13 → 2026-12-28 14（+1）
+2026-12-24 13 → 2026-12-29 14（+1）
 
 
 ---

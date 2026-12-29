@@ -45,12 +45,12 @@ sglang-kernel-xpu 是 SGLang 框架面向 Intel XPU 平台的官方内核库，�
 ```mermaid
 xychart-beta
     title "sgl-project/sgl-kernel-xpu 星数(近 3 点)"
-    x-axis ["2026-11-29", "2026-12-05", "2026-12-28"]
+    x-axis ["2026-11-30", "2026-12-05", "2026-12-29"]
     y-axis "stars" 39 --> 42
     line [40, 41, 41]
 ```
 
-2026-11-29 40 → 2026-12-28 41（+1）
+2026-11-30 40 → 2026-12-29 41（+1）
 
 
 ---

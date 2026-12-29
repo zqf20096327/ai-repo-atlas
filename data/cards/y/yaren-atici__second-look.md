@@ -41,6 +41,18 @@ Second Look 对已有的 SQL 查询做二次核查：先在真实数据上运行
 > L30: It is a RAG pipeline with two model roles, a judge and a writer, and plain Python checks around them. Both roles ru
 > L46: |Ways to use it|browser page, terminal, MCP server|`web.py`, `cli.py`, `server.py`|
 
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "yaren-atici/second-look 星数(近 2 点)"
+    x-axis ["2026-12-28", "2026-12-29"]
+    y-axis "stars" 3 --> 5
+    line [4, 4]
+```
+
+2026-12-28 4 → 2026-12-29 4（+0）
+
 
 ---
 *卡片 v1 · prompt 1.4 · 生成 2026-12-27 · 置信度 high · 依据 README sha `6b4bce7f4ff7` · [字段定义](../../DATASET.md)*

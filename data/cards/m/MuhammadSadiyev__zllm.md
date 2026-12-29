@@ -40,6 +40,18 @@
 > L17: It saves compressed document memory directly on your SSD (answering questions over long files **15x to 21x faster**
 > L37: For maximum CPU or CUDA GPU speed (`18.4x` CPU / `15.5x` GPU speedup), pass any local GGUF model with `--backend ll
 
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "MuhammadSadiyev/zllm 星数(近 2 点)"
+    x-axis ["2026-12-28", "2026-12-29"]
+    y-axis "stars" 30 --> 32
+    line [31, 31]
+```
+
+2026-12-28 31 → 2026-12-29 31（+0）
+
 
 ---
 *卡片 v1 · prompt 1.4 · 生成 2026-12-27 · 置信度 high · 依据 README sha `e6356334cf1c` · [字段定义](../../DATASET.md)*

@@ -45,13 +45,13 @@ GitHub 官方维护的 agent 桌面应用，用于管理从想法到拉取请求
 
 ```mermaid
 xychart-beta
-    title "TurquoiseConsultant/GitHub-Copilot-app 星数(近 3 点)"
-    x-axis ["2026-11-29", "2026-11-30", "2026-12-28"]
-    y-axis "stars" 205 --> 378
-    line [364, 219, 219]
+    title "TurquoiseConsultant/GitHub-Copilot-app 星数(近 2 点)"
+    x-axis ["2026-11-30", "2026-12-29"]
+    y-axis "stars" 218 --> 220
+    line [219, 219]
 ```
 
-2026-11-29 364 → 2026-12-28 219（-145）
+2026-11-30 219 → 2026-12-29 219（+0）
 
 
 ---

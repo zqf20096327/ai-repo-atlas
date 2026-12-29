@@ -45,13 +45,13 @@ Python 编写的文档站点下载工具：通过插件式提取器（Mintlify/V
 
 ```mermaid
 xychart-beta
-    title "Amal-David/gitbook-downloader 星数(近 4 点)"
-    x-axis ["2026-11-29", "2026-11-30", "2026-12-03", "2026-12-28"]
-    y-axis "stars" 158 --> 162
-    line [159, 160, 161, 161]
+    title "Amal-David/gitbook-downloader 星数(近 3 点)"
+    x-axis ["2026-11-30", "2026-12-03", "2026-12-29"]
+    y-axis "stars" 159 --> 162
+    line [160, 161, 161]
 ```
 
-2026-11-29 159 → 2026-12-28 161（+2）
+2026-11-30 160 → 2026-12-29 161（+1）
 
 
 ---

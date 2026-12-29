@@ -1,10 +1,10 @@
 # httpsphl/botloft
 
-⭐ 17 · TypeScript · NOASSERTION · 推送 2026-12-26 · [GitHub](https://github.com/httpsphl/botloft) · [官网](https://github.com/httpsphl/botloft/releases/latest) · 个人维护
+⭐ 17 · TypeScript · NOASSERTION · 推送 2026-12-26 · [GitHub](https://github.com/httpsphl/botloft) · [官网](https://github.com/httpsphl/botloft/releases/latest) · 组织维护
 
-**本地常驻多 AI 编码 agent 编排桌面应用（Claude Code/Antigravity/Codex）**
+**在自己电脑上常驻运行并编排多个 AI agent 的桌面应用**
 
-Tauri+React 桌面应用配合 Rust 守护进程 botloftd，在用户电脑上常驻运行一组 AI 编码 agent：每个 agent 是所选引擎（Claude Code 为主，Antigravity/Codex 为实验选项）的真实会话进程，拥有独立文件夹、记忆与会话，可互相传递任务、按 cron 计划例行运行、关窗后继续工作并支持重启恢复。提供逐 agent 权限确认、实时浏览器观看、Windows 桌面应用操作（实验性）、手机端经端到端加密远程访问。无自研 agent SDK，需用户自带引擎账号；本地 SQLite 存储，监听 127.0.0.1，无遥测。提供 Windows/Linux/macOS 安装包。
+基于 Rust 与 Tauri 的桌面应用，在用户本机后台运行一组 AI agent，每个 agent 可选择运行在 Claude Code、Antigravity 或 Codex 引擎上，使用用户自己的账号与订阅。每个 agent 有独立文件夹、记忆与对话，agent 之间可互发消息与任务（保存并重试），支持定时例程、手机端审批、动作前确认卡片、任务计划预览与记忆版本回退。Windows 提供安装包，Linux 与 macOS 为预览版。
 
 ## 筛选速览
 
@@ -13,23 +13,23 @@ Tauri+React 桌面应用配合 Rust 守护进程 botloftd，在用户电脑上�
 | AI 角色 | `ai-ecosystem` | LLM/agent 周边工具 |
 | 许可风险 | `none` | NOASSERTION |
 | 部署形态 | `desktop` | 安装包/桌面程序 |
-| 模型依赖 | — | README 未给出锁定关系 |
+| 模型依赖 | locked-api |  |
 | 硬件要求 | — | 无带数字的原话,不猜 |
 | 安装摩擦 | `low` | 无编译、无系统依赖或容器化 |
-| 成熟度 | `idea` | |
+| 成熟度 | — | 结构信号不足 |
 
 ## 能力要点
 
-- agent 为引擎真实会话进程（claude -p / agy -p / codex app-server），无自研 SDK 与 API key
-- 守护进程 botloftd 常驻：agent 互相传递任务、按 cron 例行运行、关窗与重启后继续
-- 逐 agent 权限控制（执行前询问/自动决策）、实时浏览器观看与代登录
-- 手机经端到端加密远程审批与聊天；备份文件云同步但服务端不可读
+- 同一 crew 内混合运行 Claude Code、Antigravity、Codex 引擎（后两者为实验性）
+- agent 间消息与任务传递，失败前保存并重试
+- 命令、文件编辑、打开网站前经确认卡片批准，可从手机端审批
+- 定时例程、后台常驻服务、agent 记忆按日期逐行保存并支持 Undo
 
 ## 适用场景
 
-- 在本地持续运行一组 AI 编码 agent 协作完成目标
-- 夜间或离线时按计划自动执行例行任务
-- 从手机远程审批 agent 请求并继续对话
+- 让多个 AI agent 在本机分工协作并互相交接任务
+- 设置定时例程让 agent 在无人值守时持续工作
+- 通过手机远程批准或回复 agent 的请求
 
 ## 场景标签
 
@@ -37,21 +37,22 @@ Tauri+React 桌面应用配合 Rust 守护进程 botloftd，在用户电脑上�
 
 ## 证据(README 行号)
 
-> L156: - **Your engine is the runtime.** Each agent is a real session of the engine you chose (`claude -p` for
-> L158:  own workspace, memory and conversation. There is no custom agent SDK and no API key to manage.
+> L28: Botloft keeps a crew of agents running on your computer, each on the AI you choose:
+> L90: - **No middleman.** Agents run on the Claude Code, Antigravity or Codex you already use, on your own
+> L83: - **Light.** A 20 MB installer on Windows (13 MB on macOS), built with Rust and Tauri: one small
 
 ## 星数曲线
 
 ```mermaid
 xychart-beta
     title "httpsphl/botloft 星数(近 3 点)"
-    x-axis ["2026-11-29", "2026-12-09", "2026-12-28"]
+    x-axis ["2026-11-30", "2026-12-09", "2026-12-29"]
     y-axis "stars" 15 --> 18
     line [16, 17, 17]
 ```
 
-2026-11-29 16 → 2026-12-28 17（+1）
+2026-11-30 16 → 2026-12-29 17（+1）
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-10-30 · 置信度 high · 依据 README sha `fd93886036d5` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-29 · 置信度 high · 依据 README sha `f4feba4e2492` · [字段定义](../../DATASET.md)*

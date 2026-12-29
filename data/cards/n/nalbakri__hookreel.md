@@ -42,6 +42,18 @@
 > L24: - AI-powered release selection (pluggable model -- DeepSeek, Ollama, any
 > L43: - The arr stack already running (Prowlarr, qBittorrent via Gluetun)
 
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "nalbakri/hookreel 星数(近 2 点)"
+    x-axis ["2026-12-28", "2026-12-29"]
+    y-axis "stars" 9 --> 11
+    line [10, 10]
+```
+
+2026-12-28 10 → 2026-12-29 10（+0）
+
 
 ---
 *卡片 v1 · prompt 1.4 · 生成 2026-12-27 · 置信度 high · 依据 README sha `758e597073a5` · [字段定义](../../DATASET.md)*

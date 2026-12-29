@@ -2,9 +2,9 @@
 
 ⭐ 16 · Python · MIT · 推送 2026-12-23 · [GitHub](https://github.com/jkitchin/crucible) · [官网](http://kitchingroup.cheme.cmu.edu/crucible/) · 个人维护
 
-**科研人员用 LLM 将论文、笔记、数据蒸馏成互联 org-mode 知识库**
+**把论文与数据经 LLM 编译成可检索 org-mode 知识库**
 
-面向个人与研究组的个人知识库系统：通过 CLI（crucible ingest/sync/embed/search 等）摄入论文 PDF、网页剪藏、实验笔记与数据，由 Claude（经 Claude Code 技能）阅读源材料、提出并在批准后写入结构化 org-mode wiki 文章。SQLite 图数据库跟踪来源、文章、概念与链接；混合检索结合 FTS5 关键词与 ollama 向量嵌入（倒数排序融合）。设计上区分受版权保护的原始来源与可共享的蒸馏内容，多实例可 peer 互联跨库查询，derivation chain 追踪文章派生历史。以 Python 包（pip）安装，另含 Agent Skills 规范技能文件，可经 knowhow/npx skills 安装到 Claude Code、Cursor 等多种 agent。语义搜索需本机运行 ollama 嵌入模型。
+Crucible 是一个个人知识库系统：将论文、notebook、实验数据等一手资料摄取后由 LLM 蒸馏为相互链接的 org-mode wiki，并用 SQLite 图数据库追踪来源、文章、概念与链接关系。检索采用 FTS5 关键词与 ollama 向量嵌入的混合方式，经倒数秩融合合并。用户主要通过 Claude Code 与知识库对话，由 agent 读写和维护 wiki；提供 Python CLI，支持 merge/clone/pull、MCP 服务及 HTML 发布。
 
 ## 筛选速览
 
@@ -20,40 +20,39 @@
 
 ## 能力要点
 
-- LLM 蒸馏循环：摄入源材料后由 Claude 提出并写入 wiki 文章
-- SQLite 图数据库跟踪来源/文章/概念/链接关系
-- FTS5 关键词 + ollama 向量嵌入的混合检索（倒数排序融合）
-- 多实例 peer 互联跨库查询；derivation chain 追踪文章派生历史
+- LLM 蒸馏一手资料为 org-mode wiki，附带 SQLite 图数据库结构化查询
+- FTS5 关键词 + ollama 嵌入的混合检索，倒数秩融合排序
+- 提供 Agent Skills 规范的 crucible skill，可装进 Claude Code 等多个 agent
+- 支持跨 crucible 的 merge/clone/pull、全局注册表与 MCP 服务
 
 ## 适用场景
 
-- 为基金申请或综述批量消化论文并沉淀为可检索的结构化知识库
-- 实验笔记本入知识库，随时间发现跨实验关联与矛盾
-- 课题组各成员维护独立实例，PI 跨库检索并了解学生研究进展
+- 为基金申请书或综述批量摄取论文并生成跨文献比较文章
+- 把实验记录沉淀为随时间积累、可追溯推导链的知识库
+- 研究组成员各自维护实例并由 PI 汇总交叉查看
 
 ## 场景标签
 
-`知识库管理` `科研工具` · 领域:知识与检索
+`科研工具` `知识库管理` · 领域:知识与检索
 
 ## 证据(README 行号)
 
-> L9: Crucible is a personal knowledge base system where primary sources (papers,
-> L10: notebooks, data) are ingested and distilled by an LLM into a structured,
-> L12: directly. Instead, you converse with Claude, and it reads, writes, and
-> L16: that raw data from various sources is collected, then compiled by an LLM into
+> L13: Crucible is a personal knowledge base system where primary sources (papers,
+> L34: - *Hybrid search*: combines FTS5 keyword search with ollama vector embeddings
+> L202: Crucible is designed to be used through [[https://claude.com/claude-code][Claude Code]]. After
 
 ## 星数曲线
 
 ```mermaid
 xychart-beta
     title "jkitchin/crucible 星数(近 6 点)"
-    x-axis ["2026-11-29", "2026-12-02", "2026-12-03", "2026-12-04", "2026-12-24", "2026-12-28"]
+    x-axis ["2026-11-30", "2026-12-02", "2026-12-03", "2026-12-04", "2026-12-24", "2026-12-29"]
     y-axis "stars" 11 --> 17
     line [12, 13, 14, 15, 16, 16]
 ```
 
-2026-11-29 12 → 2026-12-28 16（+4）
+2026-11-30 12 → 2026-12-29 16（+4）
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-11-01 · 置信度 mid · 依据 README sha `ce6c9f22abdd` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-29 · 置信度 high · 依据 README sha `7451f98f87df` · [字段定义](../../DATASET.md)*

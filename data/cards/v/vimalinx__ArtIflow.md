@@ -45,13 +45,13 @@ Kotlin + Jetpack Compose 编写的 Android 学习应用：拍照/相册上传题
 
 ```mermaid
 xychart-beta
-    title "vimalinx/ArtIflow 星数(近 2 点)"
-    x-axis ["2026-11-29", "2026-12-28"]
+    title "vimalinx/ArtIflow 星数(近 3 点)"
+    x-axis ["2026-11-30", "2026-12-28", "2026-12-29"]
     y-axis "stars" 48 --> 51
-    line [49, 50]
+    line [49, 50, 50]
 ```
 
-2026-11-29 49 → 2026-12-28 50（+1）
+2026-11-30 49 → 2026-12-29 50（+1）
 
 
 ---

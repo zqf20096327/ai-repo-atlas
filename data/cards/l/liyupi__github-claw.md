@@ -44,13 +44,13 @@
 
 ```mermaid
 xychart-beta
-    title "liyupi/github-claw 星数(近 3 点)"
-    x-axis ["2026-11-29", "2026-11-30", "2026-12-28"]
-    y-axis "stars" 68 --> 71
-    line [69, 70, 70]
+    title "liyupi/github-claw 星数(近 2 点)"
+    x-axis ["2026-11-30", "2026-12-29"]
+    y-axis "stars" 69 --> 71
+    line [70, 70]
 ```
 
-2026-11-29 69 → 2026-12-28 70（+1）
+2026-11-30 70 → 2026-12-29 70（+0）
 
 
 ---

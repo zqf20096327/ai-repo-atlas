@@ -40,6 +40,18 @@
 > L3: > Security research methodology for AI agents — attack patterns, decision trees, techniques, and payloads organized 
 > L41: 12 Claude Code skill definitions in `skills/` route AI agents to the right documentation based on attack surface si
 
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "JesusConwellpy/ai-security-methodology 星数(近 2 点)"
+    x-axis ["2026-12-28", "2026-12-29"]
+    y-axis "stars" 9 --> 11
+    line [10, 10]
+```
+
+2026-12-28 10 → 2026-12-29 10（+0）
+
 
 ---
 *卡片 v1 · prompt 1.4 · 生成 2026-12-27 · 置信度 high · 依据 README sha `7ce20eb798af` · [字段定义](../../DATASET.md)*

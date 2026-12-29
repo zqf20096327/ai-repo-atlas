@@ -45,12 +45,12 @@ Carpentries 风格的英文机器学习入门课程，内容覆盖回归、分�
 ```mermaid
 xychart-beta
     title "carpentries-incubator/machine-learning-novice-sklearn 星数(近 2 点)"
-    x-axis ["2026-11-29", "2026-12-28"]
+    x-axis ["2026-11-30", "2026-12-29"]
     y-axis "stars" 31 --> 33
     line [32, 32]
 ```
 
-2026-11-29 32 → 2026-12-28 32（+0）
+2026-11-30 32 → 2026-12-29 32（+0）
 
 
 ---

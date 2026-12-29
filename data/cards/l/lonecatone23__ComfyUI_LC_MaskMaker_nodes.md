@@ -47,12 +47,12 @@ lonecatone23 发布的 ComfyUI 自定义节点包（v0.30.5，34 个 Python 节�
 ```mermaid
 xychart-beta
     title "lonecatone23/ComfyUI_LC_MaskMaker_nodes 星数(近 2 点)"
-    x-axis ["2026-12-26", "2026-12-28"]
+    x-axis ["2026-12-26", "2026-12-29"]
     y-axis "stars" 31 --> 33
     line [32, 32]
 ```
 
-2026-12-26 32 → 2026-12-28 32（+0）
+2026-12-26 32 → 2026-12-29 32（+0）
 
 
 ---

@@ -41,6 +41,18 @@
 > L11: The project layout keeps media assets, profiles and logs in separate folders under the install root. Hot-reload con
 > L101: `utility` · `webcam` · `face-swap` · `gpu` · `open-source` · `videocall` · `cuda` · `streaming` · `realtime` · `ai
 
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "AncientShadowSpiral/deep-live-cam 星数(近 2 点)"
+    x-axis ["2026-12-28", "2026-12-29"]
+    y-axis "stars" 19 --> 21
+    line [20, 20]
+```
+
+2026-12-28 20 → 2026-12-29 20（+0）
+
 
 ---
 *卡片 v1 · prompt 1.4 · 生成 2026-12-27 · 置信度 mid · 依据 README sha `3debf0ed07ed` · [字段定义](../../DATASET.md)*

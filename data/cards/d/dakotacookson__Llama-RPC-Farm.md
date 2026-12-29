@@ -2,56 +2,58 @@
 
 ⭐ 16 · Python · AGPL-3.0 · 推送 2026-12-23 · [GitHub](https://github.com/dakotacookson/Llama-RPC-Farm) · [官网](https://github.com/dakotacookson/Llama-RPC-Farm/blob/main/README.md) · 个人维护
 
-**把家用多台机器聚合成 llama.cpp 集群的 Web 管理面板**
+**家用多机 GPU 池化跑 llama.cpp 的统一管理面板**
 
-面向在家有多台不同系统、不同显卡机器的用户：通过 Web 面板将各机器以 llama.cpp RPC 组成集群，池化 GPU 与内存，并经 llama-swap 按需启停多个模型、对外提供单一 OpenAI 兼容端点。提供 Flow Visualizer 实时展示逐 tensor 的设备分配、模型编辑器、Hugging Face 浏览下载、按用户模型授权与 API key。仅限局域网/VPN 使用；不做公共多租户、不引入新推理运行时。提供 Linux/macOS/Windows 安装包及源码安装脚本。
+将家中多台机器的 GPU/RAM 通过 llama.cpp RPC 池化为一个集群，通过 llama-swap 按需启停多个模型进程，对外暴露统一的 OpenAI 与 Anthropic 兼容端点；支持 Linux/Windows/macOS 混合组网、流量可视化、模型下载与存储同步、按用户访问密钥与请求限额、OIDC 单点登录。附带 Harness 聊天应用、MCP/Skills/RAG 等扩展。定位为本地/局域网使用，明示不支持公网多租户服务，RPC 端口需保持在可信网络内。
 
 ## 筛选速览
 
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-ecosystem` | LLM/agent 周边工具 |
-| 许可风险 | `permissive` | AGPL-3.0 |
+| 许可风险 | `viral` | AGPL-3.0 |
 | 部署形态 | `desktop` | 安装包/桌面程序 |
 | 模型依赖 | local-ok | 支持本地模型 |
 | 硬件要求 | `cpu-ok` | |
-| 安装摩擦 | `medium` | 含编译或系统依赖之一 |
+| 安装摩擦 | `low` | 无编译、无系统依赖或容器化 |
 | 成熟度 | — | 结构信号不足 |
 
 ## 能力要点
 
-- 通过 llama.cpp RPC 将多台异构机器池化为一个端点
-- llama-swap 按需启停模型并释放 GPU，支持分组策略
-- Flow Visualizer 实时展示逐 tensor 的设备分配
-- 内置 Hugging Face 浏览器，按 GGUF 量化过滤并下载
+- 多机 RPC GPU/RAM 池化与 per-tensor 设备分配可视化
+- llama-swap 按需启停多模型并释放显存
+- 统一 OpenAI/Anthropic 兼容网关（:8090）与按用户密钥/限额/OIDC
+- 内置 Hugging Face GGUF 浏览下载与模型同步
 
 ## 适用场景
 
-- 把家里闲置 GPU 机器合并成一个大模型可跑的集群
-- 在本地通过 OpenAI 兼容端点按需调用多个 GGUF 模型
-- 混用 Linux/Windows/macOS 机器组成统一推理入口
+- 把家里几台不同显卡的电脑合并成一个推理端点
+- 单卡跑不下的大模型跨多台机器切分运行
+- 给家庭成员或小团队分配各自的模型访问权限
+- 在局域网内按需切换服务多个本地模型
 
 ## 场景标签
 
-`推理引擎` · 领域:训练与推理
+`推理引擎` `模型网关` · 领域:Agent 开发
 
 ## 证据(README 行号)
 
-> L241: This project is an orchestration layer only — the engines are the real
-> L26:  or automatic device discovery with its own scheduler. The farm drives
+> L25: - **Not the goal:** public multi-tenant serving, a new inference runtime,
+> L43: - **Serve many models on demand** — llama-swap starts and stops each model's
+> L236: Point any OpenAI- or Anthropic-compatible client at the **gateway (`:8090`)**.
 
 ## 星数曲线
 
 ```mermaid
 xychart-beta
     title "dakotacookson/Llama-RPC-Farm 星数(近 3 点)"
-    x-axis ["2026-11-29", "2026-12-16", "2026-12-28"]
+    x-axis ["2026-11-30", "2026-12-16", "2026-12-29"]
     y-axis "stars" 14 --> 17
     line [15, 16, 16]
 ```
 
-2026-11-29 15 → 2026-12-28 16（+1）
+2026-11-30 15 → 2026-12-29 16（+1）
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-11-18 · 置信度 high · 依据 README sha `3140d5018494` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-29 · 置信度 high · 依据 README sha `73c003e51db0` · [字段定义](../../DATASET.md)*

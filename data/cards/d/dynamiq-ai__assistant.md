@@ -45,12 +45,12 @@ dynamiq-assistant 是面向 React 与原生 JavaScript 的聊天挂件库，用�
 ```mermaid
 xychart-beta
     title "dynamiq-ai/assistant 星数(近 2 点)"
-    x-axis ["2026-11-29", "2026-12-28"]
+    x-axis ["2026-11-30", "2026-12-29"]
     y-axis "stars" 17 --> 19
     line [18, 18]
 ```
 
-2026-11-29 18 → 2026-12-28 18（+0）
+2026-11-30 18 → 2026-12-29 18（+0）
 
 
 ---

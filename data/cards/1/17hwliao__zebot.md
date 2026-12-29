@@ -40,6 +40,18 @@
 > L10: Zenbot（Zebot）是一款面向个人 Windows 桌面的轻量单机 Electron AI 桌宠：集成 19 分件 WebGL 桌宠（15 动作 · 19 表情 · 7 套皮肤热切换）、352×488 抽象漫画分镜袖珍聊天窗
 > L29: |10+ 国产大模型自动填址与分步指引|内置 DeepSeek、智谱 GLM、通义千问（阿里云百炼）、Kimi、豆包（火山方舟 Ark）、硅基流动、MiniMax、腾讯混元、百度千帆、阶跃星辰；切换即自动填入官方地址与推荐模型，展
 
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "17hwliao/zebot 星数(近 2 点)"
+    x-axis ["2026-12-28", "2026-12-29"]
+    y-axis "stars" 2 --> 4
+    line [3, 3]
+```
+
+2026-12-28 3 → 2026-12-29 3（+0）
+
 
 ---
 *卡片 v1 · prompt 1.4 · 生成 2026-12-27 · 置信度 high · 依据 README sha `38c2aa7187a0` · [字段定义](../../DATASET.md)*

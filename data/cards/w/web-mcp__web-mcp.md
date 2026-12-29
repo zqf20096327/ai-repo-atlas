@@ -40,6 +40,18 @@
 > L7: Activate MCP (Model Context Protocol) for your browser instantly -
 > L26: ▸ Relays MCP messages with SSE MCP compliance
 
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "web-mcp/web-mcp 星数(近 2 点)"
+    x-axis ["2026-12-28", "2026-12-29"]
+    y-axis "stars" 53 --> 55
+    line [54, 54]
+```
+
+2026-12-28 54 → 2026-12-29 54（+0）
+
 
 ---
 *卡片 v1 · prompt 1.4 · 生成 2026-12-27 · 置信度 mid · 依据 README sha `fcf2bc168b51` · [字段定义](../../DATASET.md)*

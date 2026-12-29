@@ -2,9 +2,9 @@
 
 ⭐ 15 · Python · MIT · 推送 2026-12-26 · [GitHub](https://github.com/hwl668/Scientific-learning-skills-) · 个人维护 · 中文 README
 
-**面向学生的 Agent 技能包：让 AI 先诊断卡点再讲解**
+**给 Claude/Codex 等 Agent 用的诊断式学习教学 Skill 集**
 
-一套 9 个 Agent Skill（结构化 Markdown 指令集），加载到 Claude Code、Codex、Cursor 等宿主后，让 AI 以“先诊断再讲解”的方式辅导学习：识别 6 类学习卡点、零基础讲解、错因归类、单词全息词典、SM-2 风格间隔复习记忆等。另含可独立运行的实验性 CLI 模块（路由、诊断、记忆调度、评测、Prompt 编译）与 TF-IDF learned-router 基线。README 明确标注示例为手工编写、未提供真实用户研究证据，模块尚未串联为端到端产品。
+面向 Agent 宿主（Claude Code、Codex 等）的结构化 Markdown Skill 集合，共 9 个子 Skill 加 1 个总入口，覆盖代码学习、零基础、模糊理解、深化、解题、错题、单词、背诵与学习计划。核心流程为诊断→干预→验证→迁移，附本地 Python 运行时提供路由、SM-2 风格复习调度、可选 SQLite 记忆库与静态结构评分工具。基础功能仅需 Python 3.10+ 标准库、无需模型密钥；README 明确声明尚未提供真实用户学习效果证据。
 
 ## 筛选速览
 
@@ -20,38 +20,40 @@
 
 ## 能力要点
 
-- 9 个 Skill 覆盖零基础入门、卡点诊断、错题复习、背诵、学习规划等 9 类任务
-- SM-2 风格记忆调度与跨会话薄弱点追踪（依赖可写 memory/ 目录）
-- 可独立运行的 CLI 模块：路由、认知诊断、评测运行器、Prompt 编译器
-- TF-IDF + Logistic Regression 的 learned-router 路由基线（合成数据训练）
+- 9 个子 Skill + 总入口，覆盖诊断→干预→验证→迁移流程
+- SM-2 风格间隔复习调度与可选 SQLite 记忆库
+- Prompt Compiler 可为不支持 Skill 的平台合成指令
+- 内置 eval.py 静态结构评分与回归样例
 
 ## 适用场景
 
-- 在 Claude Code 等宿主中加载 Skill，获得先诊断再讲解的学习辅导
-- 背单词、背政治大题时自动存入记忆并按间隔复习
-- 用 CLI 模块单独运行路由、诊断与静态结构回归评测
+- 让 Claude Code/Codex 带我读一个代码仓库并出练习
+- 自己做题总卡住，想让 AI 先诊断哪里没懂再讲
+- 背单词、背大题，按间隔复习法安排到期复习
+- 两个月学完线性代数，拆阶段排任务
 
 ## 场景标签
 
-`提示工程` · 领域:Agent 开发
+`教程课程` · 领域:学习与行业
 
 ## 证据(README 行号)
 
-> L3: > A student-facing Agent Skills prototype for diagnosis-before-explanation tutoring.
-> L45: |"我不想选，直接用一个大的学习入口"|`scientific-learning` — 总入口，先路由再调用子 skill|
+> L47: 同一个问题，「讲得多」和「教得好」是两回事。本项目把**诊断 → 干预 → 验证 → 迁移**做成可组合的 Agent Skills，让模型先判断学习者卡在哪，再决定说什么：
+> L91: |"带我学这个代码仓库，讲框架、练关键代码、检查掌握"|`code-learning` — Codex agent + 本地工具 + 可追溯学习会话|
+> L248: Skills 本质是结构化 Markdown 指令集。在支持 Agent Skills 的宿主中可以加载 Skill 目录；其他平台可用 Prompt Compiler 合成指令。加载方式、模型能力与工具权限都会影响实际遵循效果
 
 ## 星数曲线
 
 ```mermaid
 xychart-beta
     title "hwl668/Scientific-learning-skills- 星数(近 2 点)"
-    x-axis ["2026-11-29", "2026-12-28"]
+    x-axis ["2026-11-30", "2026-12-29"]
     y-axis "stars" 14 --> 16
     line [15, 15]
 ```
 
-2026-11-29 15 → 2026-12-28 15（+0）
+2026-11-30 15 → 2026-12-29 15（+0）
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-10-30 · 置信度 high · 依据 README sha `3602e7d2cd01` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-29 · 置信度 mid · 依据 README sha `c39e327cb35b` · [字段定义](../../DATASET.md)*

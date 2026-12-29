@@ -2,9 +2,9 @@
 
 ⭐ 15 · LLVM · MIT · 推送 2026-12-27 · [GitHub](https://github.com/strict-lang/Strict) · [官网](https://strict-lang.org) · 组织维护
 
-**面向 AI 编写的低级编程语言：自举、强校验、原生代码生成**
+**面向人类与 AI 可读写的自举编程语言**
 
-Strict 是一门定位为'AI 能可靠读、写、修改'的小型低级编程语言：每个类型一个文件、每个方法自带内联测试、值不可变、每个问题只有一种解法，`strict check` 与测试可在数秒内验证生成代码。仓库内含编译器、Strict VM、标准库与基于 MLIR/LLVM 的原生代码生成，支持 SIMD、多核、NVIDIA GPU kernel（无需 CUDA 工具链）、HIP、Metal（实验性）与 WebAssembly；已用 Strict 实现 GPT-2 与 Qwen3 推理、神经网络训练等负载。面向开发者，需 LLVM 22 工具链（缺失时可自动安装），非通用语言，网站/数据库等需外部代码互操作。
+Strict 是一门可自举的编程语言：编译器能编译自身，VM 运行嵌入在方法中的测试，原生编译器基于 MLIR 和 LLVM 构建。语言设计目标是人与 AI 都能读写和修改代码。支持跨 CPU 核心或 GPU 运行循环，面向桌面、移动与 Web 应用。标准库提供 Number、Text、List、Dictionary、File、Error 等基础类型，包覆盖数学、图像、神经网络、机器学习、JSON、网络等。
 
 ## 筛选速览
 
@@ -12,24 +12,24 @@ Strict 是一门定位为'AI 能可靠读、写、修改'的小型低级编程�
 |---|---|---|
 | AI 角色 | `ai-ecosystem` | LLM/agent 周边工具 |
 | 许可风险 | `permissive` | MIT |
-| 部署形态 | `desktop` | 安装包/桌面程序 |
+| 部署形态 | `None` |  |
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |
-| 安装摩擦 | `medium` | 含编译或系统依赖之一 |
+| 安装摩擦 | `low` | 无编译、无系统依赖或容器化 |
 | 成熟度 | — | 结构信号不足 |
 
 ## 能力要点
 
-- 自举：解析器、类型推断、VM、MLIR/LLVM 原生代码生成器均用 Strict 编写
-- 每方法自带内联测试，`strict check` 数秒内校验生成代码
-- 原生代码生成支持 SIMD、多核、NVIDIA GPU（无需 CUDA 工具链）、HIP、WebAssembly
-- 已用 Strict 实现 GPT-2 与 Qwen3 推理及神经网络训练
+- 自举编译器，VM 运行方法内嵌测试，原生编译器基于 MLIR/LLVM
+- 循环可跨 CPU 核心或 GPU 运行，目标平台覆盖桌面/移动/Web
+- 设计目标为人类与 AI 均可读、改、写代码
+- 标准库含神经网络与机器学习等包
 
 ## 适用场景
 
-- 让 AI 生成可被测试与校验快速验证的低层代码
-- 编写高性能数值/GPU kernel 并编译到原生代码或 WebAssembly
-- 作为程序的可验证'DNA'底层，上层语言在其上生成与演化代码
+- 希望 AI 直接读写和修改代码库的开发场景
+- 开发桌面、移动或 Web 应用程序
+- 编写带有内嵌测试验证的语言代码
 
 ## 场景标签
 
@@ -37,21 +37,22 @@ Strict 是一门定位为'AI 能可靠读、写、修改'的小型低级编程�
 
 ## 证据(README 行号)
 
-> L11: Strict is a small programming language that AI can write, read and change as reliably as people can. Every type is 
-> L16: - **Self-hosted**: parser, type inference, validators, the Strict VM and the native code generator (MLIR and LLVM) 
+> L1: # Strict
+> L3: Strict compiles itself. The VM runs tests embedded in methods. The native compiler uses MLIR and LLVM.
+> L4: Strict can run loops across CPU cores or on a GPU. It targets desktop, mobile and web applications.
 
 ## 星数曲线
 
 ```mermaid
 xychart-beta
     title "strict-lang/Strict 星数(近 2 点)"
-    x-axis ["2026-11-29", "2026-12-28"]
+    x-axis ["2026-11-30", "2026-12-29"]
     y-axis "stars" 14 --> 16
     line [15, 15]
 ```
 
-2026-11-29 15 → 2026-12-28 15（+0）
+2026-11-30 15 → 2026-12-29 15（+0）
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-10-30 · 置信度 high · 依据 README sha `6bfc3207e517` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-29 · 置信度 mid · 依据 README sha `3a8f8e7a41d5` · [字段定义](../../DATASET.md)*

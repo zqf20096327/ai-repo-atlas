@@ -45,12 +45,12 @@ Cosmic 是一个带管理面板的无头 CMS，本包为其官方 TypeScript 客
 ```mermaid
 xychart-beta
     title "cosmicjs/cosmic-sdk-js 星数(近 2 点)"
-    x-axis ["2026-11-29", "2026-12-28"]
+    x-axis ["2026-11-30", "2026-12-29"]
     y-axis "stars" 17 --> 19
     line [18, 18]
 ```
 
-2026-11-29 18 → 2026-12-28 18（+0）
+2026-11-30 18 → 2026-12-29 18（+0）
 
 
 ---

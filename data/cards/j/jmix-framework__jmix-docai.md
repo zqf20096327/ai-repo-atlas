@@ -2,9 +2,9 @@
 
 ⭐ 15 · Java · Apache-2.0 · 推送 2026-12-08 · [GitHub](https://github.com/jmix-framework/jmix-docai) · [官网](https://demo.jmix.io/docai/) · 组织维护
 
-**面向开发者的 Jmix 文档管理示例应用，含语义搜索与 RAG 助手**
+**面向开发者的 Jmix 文档管理系统参考应用，内置 AI 功能**
 
-基于 Jmix 3.1 构建的参考级文档管理系统演示应用：提供文件夹树、版本、权限继承、状态流转、标签、回收站等文档管理功能，以及全文搜索与按语义搜索。AI 部分基于 Spring AI 实现，默认接 OpenAI：从文件自动填充文档卡片字段、单文档与多文档讨论聊天、以及基于 RAG 的全库 AI 助手。构建运行需 Java 21、Docker Compose（OpenSearch）和 Jmix Enterprise 订阅凭证（用于 AI Chat 附加组件），提供英文/俄文演示数据，无 OpenAI key 时 AI 功能全部隐藏。
+基于 Jmix 3.1 构建的参考级文档管理系统，演示如何在 Jmix 上开发文档管理并加入 AI 功能：文件夹树与权限继承、版本与预览、全文检索与按语义检索（向量索引由 OpenSearch 2.17 提供）。AI 功能经 Spring AI 接入，默认 OpenAI，涵盖从文件自动填写文档卡片、单文档问答、跨文档讨论、全库 RAG 助手与语义搜索。需 Java 21 与 Docker，AI 功能另需 OpenAI 密钥及 Jmix Enterprise 订阅凭据方可构建。
 
 ## 筛选速览
 
@@ -13,23 +13,23 @@
 | AI 角色 | `ai-native` | 本体是模型或模型工具 |
 | 许可风险 | `permissive` | Apache-2.0 |
 | 部署形态 | `self-host` | docker 或自建部署 |
-| 模型依赖 | — | README 未给出锁定关系 |
+| 模型依赖 | local-ok | 支持本地模型 |
 | 硬件要求 | — | 无带数字的原话,不猜 |
 | 安装摩擦 | `low` | 无编译、无系统依赖或容器化 |
 | 成熟度 | — | 结构信号不足 |
 
 ## 能力要点
 
-- 从文档文件自动填充类型、字段、日期与标签（Fill with AI）
-- 基于语义检索（RAG）回答全库问题的 AI 助手，回答带引用与链接
-- AI 按提问者权限工作，无权打开的文档不会被读取或展示
-- 可替换为 Anthropic/Azure OpenAI/Gemini/Mistral/Ollama 等 Spring AI 供应商
+- Fill with AI：从文件读取并填写文档类型、字段、日期与标签
+- AI assistant 基于语义检索（RAG）回答全库问题并附引用与链接
+- 语义搜索与全文检索（PDF/DOC/XLS 等格式文本）并存
+- AI 以提问者权限运行，无权文档不读取不展示
 
 ## 适用场景
 
-- 在 Jmix 上构建企业文档管理系统时参考其实现
-- 搭建带语义搜索与文档问答的内部知识库
-- 评估文档入库成本与 AI 功能的文本外发范围
+- 作为示例克隆学习如何在 Jmix 上构建企业文档系统
+- 评估在文档管理中加入 AI 填卡、问答与语义搜索的实现方式
+- 本地运行多语言演示数据体验 RAG 助手与语义检索
 
 ## 场景标签
 
@@ -37,22 +37,22 @@
 
 ## 证据(README 行号)
 
-> L3: Jmix DocAI is a reference document management system with AI, built on Jmix 3.1. It shows developers how to build a 
-> L46: The AI features run on Spring AI, with OpenAI by default, and work with the rights of the person who asks: the AI n
-> L134: - Credentials of the Jmix premium repository, for the AI Chat add-on: they come with a Jmix Enterprise subscriptio
+> L11: Jmix DocAI is a reference document management system with AI, built on Jmix 3.1. It shows developers how to build a
+> L44: - The AI assistant in the main menu: questions about all documents, with retrieval by meaning (RAG)
+> L55: The AI features run on Spring AI, with OpenAI by default, and work with the rights of the person who asks: the AI n
 
 ## 星数曲线
 
 ```mermaid
 xychart-beta
     title "jmix-framework/jmix-docai 星数(近 4 点)"
-    x-axis ["2026-11-29", "2026-12-02", "2026-12-06", "2026-12-28"]
+    x-axis ["2026-11-30", "2026-12-02", "2026-12-06", "2026-12-29"]
     y-axis "stars" 12 --> 16
     line [13, 14, 15, 15]
 ```
 
-2026-11-29 13 → 2026-12-28 15（+2）
+2026-11-30 13 → 2026-12-29 15（+2）
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-11-19 · 置信度 high · 依据 README sha `d27ec613ea86` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-29 · 置信度 high · 依据 README sha `1b34f3418ec8` · [字段定义](../../DATASET.md)*

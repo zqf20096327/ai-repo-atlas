@@ -46,13 +46,13 @@
 
 ```mermaid
 xychart-beta
-    title "rayyume/RayNews-Reader 星数(近 2 点)"
-    x-axis ["2026-12-25", "2026-12-28"]
+    title "rayyume/RayNews-Reader 星数(近 3 点)"
+    x-axis ["2026-12-25", "2026-12-28", "2026-12-29"]
     y-axis "stars" 22 --> 25
-    line [23, 24]
+    line [23, 24, 24]
 ```
 
-2026-12-25 23 → 2026-12-28 24（+1）
+2026-12-25 23 → 2026-12-29 24（+1）
 
 
 ---

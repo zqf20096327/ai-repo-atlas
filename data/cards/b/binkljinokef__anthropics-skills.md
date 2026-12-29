@@ -39,6 +39,18 @@
 > L7: **Agent Skills collection following the SKILL.md specification**
 > L20: This repository collects SKILL.md implementations that follow the open Agent Skills standard: a name, a description
 
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "binkljinokef/anthropics-skills 星数(近 2 点)"
+    x-axis ["2026-12-28", "2026-12-29"]
+    y-axis "stars" 10 --> 12
+    line [11, 11]
+```
+
+2026-12-28 11 → 2026-12-29 11（+0）
+
 
 ---
 *卡片 v1 · prompt 1.4 · 生成 2026-12-27 · 置信度 high · 依据 README sha `11c8a878c1ff` · [字段定义](../../DATASET.md)*

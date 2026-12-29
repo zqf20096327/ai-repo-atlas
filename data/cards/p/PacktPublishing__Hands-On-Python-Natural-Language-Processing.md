@@ -43,12 +43,12 @@ Packt Publishing 出版图书 Hands-On Python Natural Language Processing 的代
 ```mermaid
 xychart-beta
     title "PacktPublishing/Hands-On-Python-Natural-Language-Processing 星数(近 3 点)"
-    x-axis ["2026-11-29", "2026-12-12", "2026-12-28"]
+    x-axis ["2026-11-30", "2026-12-12", "2026-12-29"]
     y-axis "stars" 90 --> 93
     line [92, 91, 91]
 ```
 
-2026-11-29 92 → 2026-12-28 91（-1）
+2026-11-30 92 → 2026-12-29 91（-1）
 
 
 ---

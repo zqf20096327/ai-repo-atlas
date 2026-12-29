@@ -42,6 +42,18 @@
 > L13: - **MCP server and API** (`app/`): stores memories in PostgreSQL with pgvector and searches by meaning and by text 
 > L55: In the dashboard's **Install** tab, use **Copy request** and paste the text into Claude Code, Codex or Antigravity.
 
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "iosaka-co/hipocampo 星数(近 2 点)"
+    x-axis ["2026-12-28", "2026-12-29"]
+    y-axis "stars" 2 --> 4
+    line [3, 3]
+```
+
+2026-12-28 3 → 2026-12-29 3（+0）
+
 
 ---
 *卡片 v1 · prompt 1.4 · 生成 2026-12-27 · 置信度 mid · 依据 README sha `71dcbb0636f9` · [字段定义](../../DATASET.md)*

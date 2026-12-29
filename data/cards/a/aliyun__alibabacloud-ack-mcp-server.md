@@ -44,13 +44,13 @@
 
 ```mermaid
 xychart-beta
-    title "aliyun/alibabacloud-ack-mcp-server 星数(近 4 点)"
-    x-axis ["2026-11-29", "2026-11-30", "2026-12-22", "2026-12-28"]
-    y-axis "stars" 119 --> 123
-    line [120, 121, 122, 122]
+    title "aliyun/alibabacloud-ack-mcp-server 星数(近 3 点)"
+    x-axis ["2026-11-30", "2026-12-22", "2026-12-29"]
+    y-axis "stars" 120 --> 123
+    line [121, 122, 122]
 ```
 
-2026-11-29 120 → 2026-12-28 122（+2）
+2026-11-30 121 → 2026-12-29 122（+1）
 
 
 ---

@@ -44,12 +44,12 @@ mangopy/Deep-Research-Survey 是一篇 Deep Research（深度研究系统）系�
 ```mermaid
 xychart-beta
     title "mangopy/Deep-Research-Survey 星数(近 3 点)"
-    x-axis ["2026-11-29", "2026-12-02", "2026-12-28"]
+    x-axis ["2026-11-30", "2026-12-02", "2026-12-29"]
     y-axis "stars" 322 --> 325
     line [324, 323, 323]
 ```
 
-2026-11-29 324 → 2026-12-28 323（-1）
+2026-11-30 324 → 2026-12-29 323（-1）
 
 
 ---
