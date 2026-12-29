@@ -2,9 +2,9 @@
 
 ⭐ 13 · C++ · MIT · 推送 2026-12-09 · [GitHub](https://github.com/Rolaand-Jayz/AMD-VE) · 个人维护
 
-**面向 AMD GPU 的 Linux AI 视频修复与超分应用**
+**面向 AMD GPU 的 Linux 视频增强/超分应用**
 
-基于 C++20 的视频增强应用，通过 ROCm/MiGraphX/HIP/Vulkan 与 FFmpeg 管线在 AMD GPU 上对视频做修复、去噪与放大，提供 CLI 与可选 Qt GUI。后端按 MiGraphX → ONNX Runtime → Vulkan Compute → NCNN → FFmpeg 顺序自动选择。项目同时记录了对 MiGraphX 的 GPU 优化工作并提交至上游。验证环境限定于单一参考系统，作者声明为实验性 beta，不作为生产就绪软件提供。
+C++20 原生视频增强应用，围绕 AMD 技术栈（ROCm、MiGraphX、HIP、Vulkan、FFmpeg）构建，对视频执行去噪、去压缩伪影和放大等处理。提供 CLI 与可选 Qt GUI，内置流水线规划器与模型管理器；推理后端按 MiGraphX → ONNX Runtime(ROCm/HIP) → Vulkan Compute → NCNN → FFmpeg 顺序回退。目前为 v0.1.0-beta.1 实验性版本，主验证系统为 Arch Linux + RX 7900 GRE；打包版自带 ffmpeg，源码构建需 FFmpeg、ROCm/HIP、MiGraphX 等依赖，必须用显式后端开关进行 CMake 配置。
 
 ## 筛选速览
 
@@ -20,16 +20,16 @@
 
 ## 能力要点
 
-- MiGraphX 优先的多后端推理路径，含三条回退后端
-- 内置模型管理器：下载、编译、校验并复用模型工件
-- 确定性管线规划器负责阶段排序
-- 打包为 portable bundle 与原生 Linux 包
+- MiGraphX 优先的多级推理后端回退链（含 ONNX Runtime、Vulkan Compute、NCNN、FFmpeg）
+- 模型管理器负责下载、编译、校验和复用模型工件
+- GPU 编码支持 VAAPI 与 AMF，源准备支持裁剪/去隔行/稳像
+- 捆绑定制 MiGraphX 工具链，相关优化已向上游提交 PR
 
 ## 适用场景
 
-- 修复老录像的模糊、噪点与压缩损伤
-- 对低分辨率素材进行放大处理
-- 在 AMD GPU 上运行 AI 视频增强而不用 CUDA
+- 在 AMD GPU 上对旧视频进行去噪、清理与放大
+- 修复低质量或受压缩损伤的存档影像素材
+- 在无 NVIDIA/CUDA 依赖的 Linux 环境运行 AI 视频增强
 
 ## 场景标签
 
@@ -37,9 +37,9 @@
 
 ## 证据(README 行号)
 
-> L5: AMD-VE is a native C++ video-enhancement application for AMD GPUs. It combines ROCm, MiGraphX, HIP, Vulkan, and FFmp
-> L31: AMD Video Enhancer is a Linux-first video enhancer that uses ML and AI models to restore, clean, and upscale footag
-> L109: - a **MiGraphX-first** inference path
+> L5: AMD-VE is a native C++20 video-enhancement application for AMD GPUs. It combines ROCm, MiGraphX, HIP, Vulkan, and FF
+> L113: 6. FFmpeg stays underneath the whole thing as the media spine for probing, frame flow, filters, and final encode
+> L115: When `--backend auto` is used, the current backend order is:
 
 ## 星数曲线
 
@@ -55,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-11-20 · 置信度 high · 依据 README sha `fadad6bf506e` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-29 · 置信度 high · 依据 README sha `3b3d932eeb92` · [字段定义](../../DATASET.md)*

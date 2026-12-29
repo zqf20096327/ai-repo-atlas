@@ -2,9 +2,9 @@
 
 ⭐ 13 · Python · Apache-2.0 · 推送 2026-11-04 · [GitHub](https://github.com/AlexandruGirlea/precommiteu) · [官网](https://precommit.eu) · 个人维护
 
-**本地 LLM 静态扫描器：在 PR 时检测代码中的欧盟法规违规**
+**本地离线扫描代码是否违反八部欧盟法规的 AI 工具**
 
-纯 Python 扫描器，针对 GDPR、欧盟 AI 法案、NIS2、DORA、CRA、DSA、DMA 与 Data Act 八项法规，在本地 llama-server 进程上运行基础 GGUF 模型与按法规训练的检测 LoRA 适配器，零数据外传。检测器提出候选，验证器须在源文件中逐字定位证据，确认项引用行号并可阻断构建；未确认项仅作标注提示。提供 CLI、Python API、本地 Web UI 与 GitHub Actions 集成，支持增量扫描与 SARIF 报告。作者声明输出为合规信号而非法律意见。
+precommitEU 使用生成式 AI 审查源码、跨文件追踪引用，输出附引文证据的欧盟法规（GDPR、EU AI Act、NIS2、DORA 等 8 部）潜在违规报告。扫描器以 Python wheel 发布，模型权重经 Hugging Face 单独下载；下载后可在包括气隙环境在内的本地运行，无外部 LLM API 与密钥。检测器提出候选，验证器须在文件中逐字定位引文才确认为发现，未通过者标记为 advisory。要求 32 GB 内存与约 23 GB 模型文件；提供本地 Web UI、CLI 与 GitHub Actions CI 部署（自托管 runner）。README 声明合规扫描不构成合规签字。
 
 ## 筛选速览
 
@@ -20,16 +20,16 @@
 
 ## 能力要点
 
-- 检测器+验证器两级机制：候选须逐字定位证据，确认发现引用行号
-- 本地 llama-server 运行 GGUF 基础模型+按法规 LoRA 适配器，无网络外传
-- 六种适配器包覆盖八项欧盟法规，按需下载
-- 支持 CI 门禁（--ci --fail-on-findings）、增量扫描与本地 Web UI
+- 8 部欧盟法规对应 6 个适配器包，按 --regulations 选择运行
+- 验证器逐字定位引文方可确认为发现，未过验证的候选降级为 advisory
+- 安装后完全离线运行，支持气隙环境；代码不出本机
+- 增量扫描：已完成文件记录缓存，仅分析变更文件
 
 ## 适用场景
 
-- 在 PR 阶段拦截代码中的 GDPR/AI 法案等欧盟法规违规
-- 合规团队在本地扫描代码库并生成 SARIF 报告
-- 企业为出口欧盟的产品做持续合规信号检查
+- 在气隙环境中对私有代码做欧盟法规合规扫描
+- 在 CI 中扫描 PR 变更文件并以退出码门禁合并
+- 通过本地 Web UI 观察扫描进度与发现结果
 
 ## 场景标签
 
@@ -37,9 +37,9 @@
 
 ## 证据(README 行号)
 
-> L8:  One local scanner, eight EU regulations: GDPR, the EU AI Act, NIS2, DORA, the
-> L138: - **Your code never leaves your machine.** All analysis runs on local
-> L142:  then has to locate the quoted evidence verbatim in your file, or the
+> L29: precommitEU uses generative AI to review source code, follow relevant code
+> L33: the scanner, llama.cpp runtime and model bundle once; every model then runs
+> L176: - **Your code never leaves your machine.** All analysis runs on local
 
 ## 星数曲线
 
@@ -55,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-10-31 · 置信度 high · 依据 README sha `3fe9cadffd22` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-29 · 置信度 high · 依据 README sha `50c57d3ca956` · [字段定义](../../DATASET.md)*

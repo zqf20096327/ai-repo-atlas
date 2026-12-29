@@ -2,9 +2,9 @@
 
 ⭐ 13 · JavaScript · MIT · 推送 2026-12-25 · [GitHub](https://github.com/huangguang1999/paseo-skins) · [官网](https://huangguang1999.github.io/paseo-skins/) · 个人维护 · 中文 README
 
-**面向 macOS Paseo 的主题皮肤画廊、构建器与 CDP 加载器**
+**给 Paseo 用户换主题皮肤：画廊、本地生成器与 macOS CDP 加载器**
 
-为 macOS 上的 Paseo 应用提供换肤能力：静态网页画廊收录 259 套 DreamSkin 热门主题的适配版本（保留原作者、许可证与哈希，浏览器本地生成校验 ZIP），浏览器端 Theme Studio 可从一张本地图片自动取色生成 Theme v2 主题。CLI 通过绑定 127.0.0.1 的 Chrome DevTools Protocol 向 paseo://app/ 渲染窗口注入样式，不 patch 官方文件，支持持久模式与开机自启（launchd LaunchAgents），可随时 pause/reset 恢复原生 UI。另提供标准 Agent Skill，可被 Codex、Claude Code、Cursor 等支持 Skill 的工具调用。要求 macOS、/Applications/Paseo.app 与 Node.js 22+，Node 原生实现无运行时第三方依赖。
+面向 Paseo 桌面应用的非官方主题生态项目：静态网站提供 259 套主题画廊与浏览器端 Studio，从一张本地图片自动取色生成 Theme v2；CLI 通过 127.0.0.1 上的 Chrome DevTools Protocol 向 paseo://app/ 渲染窗口注入样式，不 patch 官方文件，提供 doctor/verify/pause/reset 等安全与恢复命令，支持 macOS 登录代理持久应用。另提供标准 Agent Skill，可由 Codex、Claude Code、Cursor 等工具调用完成换肤流程。
 
 ## 筛选速览
 
@@ -20,28 +20,26 @@
 
 ## 能力要点
 
-- CDP 仅绑定 127.0.0.1 注入样式，不 patch Paseo、不覆盖官方文件
-- 浏览器本地从 PNG/JPEG/WebP 取色生成 Theme v2 主题，图片不上传
-- 主题加载前校验图片类型、SHA-256、字节数与尺寸，公开 JSON Schema
-- 提供 Agent Skill（npx skills add），可被 Codex/Claude Code/Cursor 调用
-- 持久模式安装 launchd 登录代理，重启后自动恢复主题，可随时卸载
+- Theme v2 JSON Schema，加载前校验图片类型、SHA-256、尺寸与像素数
+- CDP 固定绑定回环地址并校验 page target，pause/reset 可恢复原生 UI
+- 浏览器端从一张 PNG/JPEG/WebP 自动取色生成主题，图片不上传
+- 标准 Agent Skill，支持 Codex、Claude Code、Cursor 调用换肤
 
 ## 适用场景
 
-- 给 macOS 上的 Paseo 应用更换背景主题并随时恢复原生界面
-- 在浏览器里用一张图片自动生成可校验的自定义主题
-- 让 AI agent 通过 Skill 接管主题选择与验收流程
-- 浏览和下载带来源与许可证记录的主题画廊
+- 给 Paseo 换背景主题并可随时恢复原生界面
+- 从一张本地图片生成可校验的 Paseo 主题
+- 让 AI 编码工具代理完成换肤与验收流程
+- 在 GitHub Pages 上离线浏览与下载主题 ZIP
 
 ## 场景标签
 
- · 领域:桌面定制/开发工具
+ · 领域:桌面定制/工具
 
 ## 证据(README 行号)
 
-> L9: **Open-source Paseo themes and skins, a browser-based theme builder Studio, a live simulator, a standard Agent Skill
+> L11: 一个面向 Paseo 的非官方开源主题皮肤画廊、Agent Skill 与本地加载器。网页负责主题预览和主题包直下；Skill 负责安全工作流，CLI 负责校验声明式主题，并通过 `127.0.0.1` 上的 Chrome Dev
 > L69: 安装后可直接对支持 Agent Skills 的 Codex、Claude Code、Cursor 等工具说“使用 `$paseo-skins` 换成晨雾山水”。Skill 源码位于 `skills/paseo-skins/`，网
-> L61: ## Agent Skill 接入
 
 ## 星数曲线
 
@@ -57,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-10-31 · 置信度 high · 依据 README sha `6e3810561076` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-29 · 置信度 high · 依据 README sha `89c7adac433f` · [字段定义](../../DATASET.md)*

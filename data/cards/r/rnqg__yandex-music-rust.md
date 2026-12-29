@@ -2,9 +2,9 @@
 
 ⭐ 13 · Rust · GPL-3.0 · 推送 2026-12-25 · [GitHub](https://github.com/rnqg/yandex-music-rust) · 个人维护
 
-**非官方 Yandex Music 桌面播放器，带节奏混音与本地音轨分离**
+**第三方 Yandex Music 桌面播放器，支持本地 AI 混音与歌词**
 
-用 Rust 和 Slint 编写的非官方 Yandex Music 播放器，覆盖 Windows/macOS/Linux 三平台，提供播放队列、收藏、10 段均衡器、歌词同步、迷你播放器、Discord 状态与 FLAC 下载等基础功能。特色机制包括：AutoMix 混音（默认 Standard 无需模型；Studio 模式首次启用时下载 Beat This!、HTDemucs、YAMNet、Open-Unmix 共约 441MB，在设备端完成节拍分析与声乐/贝斯/鼓分离）、反审查曲目目录（2,619 首歌，四个来源）、以及可定制的"我的波浪"推荐流。完整播放需要 Yandex Plus 订阅，登录通过 ya.ru/device 设备码验证完成。
+用 Rust 编写的非官方 Yandex Music 跨平台桌面播放器，覆盖 Windows/macOS/Linux。核心功能：AutoMix 自动混音（Standard 无模型；Studio 下载 Beat This!、HTDemucs、YAMNet、Open-Unmix 等约 441 MB 模型在设备端做节奏分析与人声/贝斯/鼓分离）、反审查曲目目录（2,619 首、四来源）、歌词时间轴、'我的波浪'推荐流、十段均衡器、迷你播放器与快捷搜索。登录走设备码，完整曲目需 Yandex Plus；macOS 构建本地签名需手动放行。
 
 ## 筛选速览
 
@@ -20,17 +20,16 @@
 
 ## 能力要点
 
-- AutoMix Studio 在本地下载约 441MB 模型（Beat This!/HTDemucs/YAMNet/Open-Unmix）做节奏匹配混音与音轨分离
-- 反审查目录收录 2,619 首歌、四个来源，恢复被隐藏的原始曲目
-- 10 段均衡器（频率/增益/Q 值可调）与歌词时间轴同步
-- Ctrl/⌘+K 快速搜索菜单、迷你置顶播放器、Discord 状态集成
+- AutoMix Studio 下载约 441 MB 模型在设备端完成混音与人声/贝斯/鼓分离
+- 反审查目录从四个来源恢复被隐藏曲目，默认开启
+- 变速 0.75×–2× 且保持音高，支持 FLAC 下载
+- 提供 Windows ZIP/EXE、macOS DMG、Linux AppImage 三类安装包
 
 ## 适用场景
 
-- 在 Windows/macOS/Linux 桌面听 Yandex Music，不依赖官方客户端
-- 歌曲之间做 BPM 匹配的平滑混音过渡
-- 恢复被平台隐藏的 18+ 曲目并显示原文歌词
-- 离线下载 FLAC 格式曲目并管理本地收藏
+- 在 Linux/macOS 上收听 Yandex Music 并管理下载
+- 歌单之间做节奏对齐的平滑过渡混音
+- 恢复被平台隐藏的原始曲目与歌词
 
 ## 场景标签
 
@@ -38,8 +37,9 @@
 
 ## 证据(README 行号)
 
-> L3:  Яндекс Музыка Rust. Независимый плеер для Windows, macOS и Linux.
-> L43: **AutoMix Studio** включается отдельно. При первом включении плеер загружает Beat This!, HTDemucs, YAMNet и Open-Un
+> L15: Независимый плеер для **Windows, macOS и Linux**. Сводит треки в такт, ищет оригинальные записи и тексты, позволяет
+> L51: **AutoMix Studio** включается отдельно. При первом включении плеер загружает Beat This!, HTDemucs, YAMNet и Open-Un
+> L202: Независимый некоммерческий проект. Яндекс Музыка и её товарные знаки принадлежат правообладателям.
 
 ## 星数曲线
 
@@ -55,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-16 · 置信度 high · 依据 README sha `b7eb56b98498` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-29 · 置信度 high · 依据 README sha `46b0b6d564e8` · [字段定义](../../DATASET.md)*

@@ -2,9 +2,9 @@
 
 ⭐ 13 · Python · MIT · 推送 2026-12-21 · [GitHub](https://github.com/ModernOps888/the-forge) · [官网](https://infinitytechstack.uk/the-forge) · 个人维护
 
-**多 LLM 竞争+进化育种生成代码的平台，编译器做裁判**
+**多 LLM 竞争进化生成代码的多智能体代码演化平台**
 
-多智能体代码进化平台：多个 LLM（支持 OpenRouter/Anthropic/OpenAI/Google/DeepSeek，可选 Ollama 本地推理）针对同一编程任务生成解决方案，经 Vitalis JIT 编译器的 7 道门（词法/解析/类型/Lint/能力/编译/执行）裁决，再以遗传算法（交叉、变异、6 种选择策略）按 6 维适应度（正确性 30%、性能 25% 等）迭代数百代。含 Agent Factory（18 种产物类型）、自改进引擎（带 AST 干跑、备份、质量下限等安全层）、SHA-256 溯源链、预算追踪与本地 Dashboard。面向在自己的机器上运行的开发者，明确声明为本地工具而非公共服务；需至少一个厂商 API key，Vitalis 编译器为可选（可回退到 Python）。
+以 Python 编排的多智能体代码演化平台：让多个 LLM 对同一编码挑战生成解法，经 Vitalis JIT 编译器 7 道门（词法/解析/类型检查/编译/执行等）判定，再用交叉、变异、选择等进化算子繁殖数百代。提供 Agent Factory 按工件类型（agent、MCP server、API、CLI、Rust 库等 18 种）生成并部署代码、六维适应度评分、三层记忆、自我改进引擎，附带 CLI、Web 仪表盘与安全层（认证、预算上限、默认禁用 shell 执行）。运行需 Python 3.12+ 与至少一个厂商 API key，定位为本机使用工具。
 
 ## 筛选速览
 
@@ -20,16 +20,16 @@
 
 ## 能力要点
 
-- 多 LLM 竞赛 + JIT 编译器 7 道门裁决 + 遗传进化（交叉/变异/6 种选择算法）
-- Agent Factory 生成 18 种产物类型（agent、MCP server、Rust 库、Lean 4 证明等）并自动布署
-- 自改进引擎可修改自身源码，带 6 层安全机制（JSON 修复、AST 干跑、质量下限、自动备份等）
-- SHA-256 哈希链溯源、PolicyEngine 治理、预算硬上限与按厂商成本追踪
+- 4 个 LLM 竞争生成代码，Vitalis JIT 编译器作为中立裁判（7 道门）
+- 进化引擎含 6 种选择算法、3 种交叉算子、5 种变异算子与六维适应度评分
+- Agent Factory 支持 18 种工件类型生成并附带部署文件
+- 安全层：loopback 绑定、预算门、路径监禁、默认禁用 shell/自我改进
 
 ## 适用场景
 
-- 让多个模型竞争解决我的编程任务并进化出更优代码
-- 批量生成并部署 agent、API、CLI、MCP server 等工程脚手架
-- 追踪多厂商 LLM 调用成本并设置预算上限
+- 让多个 LLM 生成同一功能的实现并按适应度演化择优
+- 批量生成并部署 MCP server、API、CLI 等工件脚手架
+- 在本地预算受限环境下运行带成本上限的代码生成实验
 
 ## 场景标签
 
@@ -37,9 +37,9 @@
 
 ## 证据(README 行号)
 
-> L12: **Multiple LLMs compete to solve coding challenges.
-> L24: The Forge takes solutions from multiple LLMs, compiles them through a real JIT compiler (Vitalis), benchmarks them 
-> L48: |**API Key**|Any vendor|At least one: OpenRouter, Anthropic, OpenAI, Google, or DeepSeek|
+> L3: ### Multi-Agent Code Evolution Platform
+> L25: The Forge takes solutions from multiple LLMs, compiles them through a real JIT compiler (Vitalis), benchmarks them 
+> L49: |**API Key**|Any vendor|At least one: OpenRouter, Anthropic, OpenAI, Google, or DeepSeek|
 
 ## 星数曲线
 
@@ -55,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-10-31 · 置信度 mid · 依据 README sha `b1a8d4741215` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-29 · 置信度 mid · 依据 README sha `4807c13c49bb` · [字段定义](../../DATASET.md)*

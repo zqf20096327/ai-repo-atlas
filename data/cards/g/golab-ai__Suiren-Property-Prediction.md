@@ -2,9 +2,9 @@
 
 ⭐ 13 · Python · NOASSERTION · 推送 2026-12-10 · [GitHub](https://github.com/golab-ai/Suiren-Property-Prediction) · 组织维护 · 中文 README
 
-**面向计算化学研究者的分子性质预测微调框架**
+**对 Suiren 分子预训练模型做微调以预测分子性质**
 
-基于 PyTorch 的微调框架，将 Suiren 预训练分子模型适配到回归与分类两类下游性质预测任务（密度、溶解度、ADMET 等）。要求输入含 SMILES 与 value 两列的 CSV 数据集，支持三种数据划分模式、多 GPU 分布式训练与 EMA 权重保存，提供单条 SMILES 与 CSV 批量推理脚本，训练时自动完成预处理并缓存。权重需从 Hugging Face 或 Modelscope 手动下载，Python 3.8+ 与 PyTorch 2.0+ 为必需依赖。
+基于 PyTorch 的微调框架，将 Suiren 预训练分子模型（含学习构象平均特征的 Suiren-ConfAvg 变体）适配到下游性质预测任务，支持回归（密度、溶解度）与分类（ADMET）两类任务。数据以含 SMILES 与 value 两列的 CSV 输入，提供随机划分与预定义划分三种数据组织方式；训练用 torch.distributed 多 GPU 启动，微调后可用 inference.py 对单条 SMILES 或 CSV 批量预测。权重发布在 Hugging Face 与 ModelScope。
 
 ## 筛选速览
 
@@ -20,16 +20,16 @@
 
 ## 能力要点
 
-- 支持回归与分类两类分子性质预测任务的微调训练
-- Suiren-ConfAvg 嵌入需在加氢环境（Chem.AddHs）下使用
-- torch.distributed 多 GPU 训练与 EMA checkpoint 输出
-- 权重同时在 Hugging Face 与 Modelscope 提供
+- 支持回归与分类两类分子性质预测微调任务
+- torch.distributed 多 GPU 训练，训练参数（epochs/batch-size/lr 等）可配置
+- inference.py 支持单条 SMILES 交互式预测与 CSV 批量预测
+- 预训练权重提供 Hugging Face 与 ModelScope 下载渠道
 
 ## 适用场景
 
-- 在自己的分子数据上微调预训练模型预测密度、熔点等宏观性质
-- 小样本数据场景下微调 Suiren-ConfAvg 做性质回归
-- 用训练好的 checkpoint 对 CSV 中的 SMILES 批量预测 ADMET 指标
+- 用自有数据微调分子基础模型预测密度、溶解度等性质
+- 小样本条件下做 ADMET 类分类任务
+- 对 SMILES 列表批量补全性质预测列
 
 ## 场景标签
 
@@ -38,8 +38,8 @@
 ## 证据(README 行号)
 
 > L10: A PyTorch-based fine-tuning framework for adapting Suiren pre-trained molecular models to various downstream proper
+> L24: This project provides tools to fine-tune pre-trained molecular encoders for two types of tasks:
 > L25: - **Regression**: Predicting continuous molecular properties (e.g., density, solubility)
-> L178: python inference.py {property_name}
 
 ## 星数曲线
 
@@ -55,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-11-18 · 置信度 mid · 依据 README sha `ad2b26c5007c` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-29 · 置信度 mid · 依据 README sha `eb08707ffcc5` · [字段定义](../../DATASET.md)*

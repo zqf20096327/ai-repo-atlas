@@ -2,9 +2,9 @@
 
 ⭐ 14 · Python · MIT · 推送 2026-12-27 · [GitHub](https://github.com/Cloto-dev/CPersona) · [官网](https://cpersona.cloto.dev/) · 组织维护 · 中文 README
 
-**MCP 服务器：为 AI agent 提供本地 SQLite 长期记忆**
+**MCP 服务器：为 AI agent 提供单文件 SQLite 本地长期记忆**
 
-CPersona 是一个 MCP 服务器，供 Claude Code、Codex、Claude Desktop、Cursor、VS Code 等 MCP 客户端在会话间持久保存与读取记忆。数据存于用户本地的单个 SQLite 文件，检索同时运行向量、全文与关键词三路搜索；存储与召回过程不调用生成式模型，摘要由 agent 自己写入。无嵌入服务器时退化为关键词搜索并在每次召回时如实提示。提供只读 dashboard 查看存储内容，按 agent/project_id/channel 隔离数据。MIT 许可，文档含日文版。
+以 MCP 服务器形式运行，供 Claude Code、Codex、Claude Desktop、Cursor、VS Code 等客户端跨会话读写记忆。存储于单个本地 SQLite 文件，无需账号、云或外部数据库；不调用生成式模型，由 agent 写入摘要、CPersona 负责保存与检索。检索层并置向量、全文与关键词搜索以覆盖精确标识符，无嵌入服务器时降级为关键词搜索并在每次召回时声明。提供只读 dashboard 查看存储内容，支持从 ChatGPT/Gemini/Obsidian 等迁移既有记忆。
 
 ## 筛选速览
 
@@ -20,16 +20,16 @@ CPersona 是一个 MCP 服务器，供 Claude Code、Codex、Claude Desktop、Cu
 
 ## 能力要点
 
-- 单 SQLite 文件本地存储，无账号无云端，可用 sqlite3 .backup 备份
-- 向量 + 全文 + 关键词混合检索，覆盖日文等无空格文字
-- reconstruct 工具引用存储记录，答案可溯源
-- 嵌入服务器缺失时降级为关键词搜索并明确提示
+- 单个 SQLite 文件本地存储，sqlite3 .backup 即可备份
+- 不内置生成式模型；reconstruct 引用支撑每条答案的存储记录
+- 向量 + 全文 + 关键词三路检索，支持日文等无空格文字
+- 内置只读 dashboard；嵌入服务缺失时显式报告降级
 
 ## 适用场景
 
-- 让编码 agent 跨会话记住决策与上下文
-- 多个 agent 与项目共享一套记忆库而不混淆
-- 本地化保存 agent 记忆数据以便备份与审查
+- 让编码 agent 跨会话记住决策原因与上次结果
+- 多个 agent/项目通过 project_id 与 channel 共享一套记忆库
+- 把散落在 ChatGPT 记忆、MEMORY.md、Obsidian 里的既有记忆迁入本地
 
 ## 场景标签
 
@@ -39,7 +39,7 @@ CPersona 是一个 MCP 服务器，供 Claude Code、Codex、Claude Desktop、Cu
 
 > L5: CPersona is an MCP server that lets Claude Code, Codex, Claude Desktop, Cursor, VS Code
 > L23: - **No language model inside.** CPersona never calls a generative model to store or recall.
-> L27: - **Search that catches what vectors miss.** Vector search runs beside full-text and keyword
+> L78: Memories are kept per agent, and `project_id` and `channel` let several agents and projects share
 
 ## 星数曲线
 
@@ -55,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-11-26 · 置信度 high · 依据 README sha `f665a7356d15` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-29 · 置信度 high · 依据 README sha `968a67017051` · [字段定义](../../DATASET.md)*

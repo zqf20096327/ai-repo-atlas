@@ -1,10 +1,10 @@
 # IonDen/mlx-taef
 
-⭐ 13 · Python · MIT · 推送 2026-12-26 · [GitHub](https://github.com/IonDen/mlx-taef) · 个人维护
+⭐ 13 · Python · MIT · 推送 2026-12-26 · [GitHub](https://github.com/IonDen/mlx-taef) · 个人维护 · 中文 README
 
-**Apple Silicon 上的微型扩散 VAE 解码器库：毫秒级潜空间预览与低内存解码**
+**Apple Silicon 上的扩散模型潜空间微型解码器库，实时预览生成图**
 
-TAESD 家族的纯 MLX 移植，覆盖 TAESD/TAESDXL/TAEF1/TAEF2/Z-Image/Qwen-Image 等变体，用几 MB 的蒸馏微型自编码器替代数 GB 完整 VAE，将扩散潜变量毫秒级解码为 RGB，支持编码与解码两个方向。面向 Mac 上的 FLUX/SD 生成用户：提供 mflux LivePreviewCallback 每步实时预览、16 GB 机型上完整 VAE OOM 时的低内存回退路径（TAEF2 峰值约 0.59 GB），及 notebook 中的潜空间检查。限制：需 Python ≥3.11 与 Apple Silicon（mlx 仅支持该平台）；mflux extra 会引入 PyTorch。基准数据与复现脚本见 COMPARISON.md。
+将 madebyollin 的 TAESD 系列微型自编码器移植到 MLX，并提供 taew2.1 移植版，把 mflux 等图像生成过程中间潜空间解码为可查看图片。提供 7 个变体对应 SD1.x、SDXL、FLUX.1、FLUX.2 Klein、Z-Image、Qwen-Image、Krea 2，解码耗时约 30 ms、内存占用为完整 VAE 的一小部分。通过 LivePreviewCallback 接入 mflux 每若干步保存预览；首次调用下载并转换权重后缓存复用。仅运行于 Apple Silicon，需 Python 3.11+。
 
 ## 筛选速览
 
@@ -20,26 +20,26 @@ TAESD 家族的纯 MLX 移植，覆盖 TAESD/TAESDXL/TAEF1/TAEF2/Z-Image/Qwen-Im
 
 ## 能力要点
 
-- TAEF1/TAEF2 解码在 M1 Max 上约 30 ms，完整 VAE 约 0.3 s
-- mflux LivePreviewCallback 每步实时预览集成
-- 7 个变体共享一套 API，覆盖 SD1.x/SDXL/FLUX.1/FLUX.2 Klein/Z-Image/Qwen-Image/Krea 2
-- 权重加载严格校验，错误形状/通道输入抛出明确异常
+- 7 个解码变体覆盖 SD1.x/SDXL/FLUX.1/FLUX.2 Klein/Z-Image/Qwen-Image/Krea 2
+- 解码约 30 ms，对比完整 VAE 约 0.3 s（M1 Max, 512×512）
+- LivePreviewCallback 集成 mflux，按步数间隔保存预览图
+- 直接调用小解码器实现低内存解码（decode_flux_latent.py）
 
 ## 适用场景
 
-- Mac 上跑 FLUX 生成时逐步查看实时预览
-- 16 GB 内存机型完整 VAE 解码 OOM 时的低内存替代
-- notebook 与 ML 研究中快速检查潜空间解码结果
+- 用 mflux 生成图像时逐步查看图像成形过程
+- 内存受限时用小解码器替代完整 VAE 解码
+- 为多个扩散模型家族复用统一解码 API
 
 ## 场景标签
 
-`图像视频处理` · 领域:感知与多模态
+`图像生成` · 领域:内容生成
 
 ## 证据(README 行号)
 
-> L11: `mlx-taef` is the first MLX port of the TAESD family — TAESD (SD1.x), TAESDXL (SDXL), TAEF1 (FLUX.1), TAEF2 (FLUX.2
-> L14: - **Live previews** during long generations on Mac — the decode step itself takes ~30 ms for both TAEF1 and TAEF2 o
-> L24: img_uint8 = taef.decode_image(latents)      # uint8 NHWC ready for PIL
+> L9: Image models such as FLUX show nothing until the last of many steps. `mlx-taef` is a set of tiny decoders, written f
+> L96: mlx-taef ports madebyollin's TAESD family of tiny autoencoders to MLX, plus a port of taew2.1 for Qwen-Image and Kr
+> L100: |`TAESD`|4|Stable Diffusion 1.x|madebyollin/taesd|
 
 ## 星数曲线
 
@@ -55,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-10-31 · 置信度 high · 依据 README sha `8576e6174cd9` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-29 · 置信度 high · 依据 README sha `69b24c91b94c` · [字段定义](../../DATASET.md)*

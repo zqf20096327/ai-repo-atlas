@@ -4,7 +4,7 @@
 
 **在 SQL Server 内运行的 AI 索引调优存储过程**
 
-以单个 T-SQL 存储过程（sp_AIIndexTuner）形式部署在用户数据库内：收集缺失索引、冗余索引、非 SARGable 谓词、Query Store 查询等诊断数据，通过 sp_invoke_external_rest_endpoint 调用用户自有的 Azure OpenAI 部署，将建议按类别、优先级、置信度、预估存储变化存入表，并可在 CREATE 模式下应用已验证的新索引。需 SQL Server 2025 或对应更新策略的 Azure SQL 平台，仅支持 OpenAI 模型，MIT 许可。
+以 T-SQL 存储过程形式部署在用户数据库内：收集缺失索引、索引重叠、非 SARGable 谓词、Query Store 等诊断数据，发送到用户自有的 Azure OpenAI 部署，将建议（优先级、置信度、理由、脚本、大小估算）存入表，并在校验通过后按 CREATE 模式创建或删除索引，受变更控制与阈值约束。面向 DBA。需 SQL Server 2025 或对应 Azure/Fabric 数据库（依赖 sp_invoke_external_rest_endpoint），仅支持 OpenAI 模型，数据载荷含查询文本与部分列值，安装与卸载均通过 SQL 脚本完成。
 
 ## 筛选速览
 
@@ -20,26 +20,25 @@
 
 ## 能力要点
 
-- 一条存储过程完成诊断收集、模型调用、建议存储与索引创建
-- 内置变更控制：允许/禁止 Columnstore、删索引、新索引数量上限与置信度阈值
-- 后台响应轮询失败按 Retry-After 重试，放弃时取消响应以停止消耗 token
-- 与商业版 AI SQL Tuner Studio 的功能对照表
+- 单存储过程收集索引诊断并调用 Azure OpenAI 生成建议
+- 可存表审查或在验证后安全应用（创建/删除索引，含变更控制）
+- 支持按模式/表过滤、最低优先级与置信度阈值
+- 可由 SQL Server Agent 定时调度
 
 ## 适用场景
 
-- 为 SQL Server 数据库自动生成并应用缺失索引建议
-- 识别冗余与重复索引以回收存储
-- 从 Query Store 中发现参数敏感查询并获取改写建议
+- 为 SQL Server 数据库收集并生成索引优化建议
+- 让 AI 建议经过校验后自动创建新索引
+- 定期调度运行以持续跟踪工作负载变化
 
 ## 场景标签
 
- · 领域:数据库/性能调优
+ · 领域:数据库性能调优
 
 ## 证据(README 行号)
 
 > L3: AI-assisted index tuning that runs entirely inside SQL Server. One stored procedure collects the
-> L39:  a managed identity with the *Cognitive Services OpenAI User* role. Only OpenAI models are
-> L63: |Applies recommendations|Yes: creates verified new indexes and, when allowed, drops indexes, within the change cont
+> L77: - An Azure OpenAI (or Microsoft Foundry) resource with a deployed OpenAI model, and its API key or
 
 ## 星数曲线
 
@@ -55,4 +54,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-11-20 · 置信度 high · 依据 README sha `fdabc66cee2b` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-29 · 置信度 high · 依据 README sha `6786fdc3360c` · [字段定义](../../DATASET.md)*

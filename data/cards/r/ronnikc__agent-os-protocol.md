@@ -2,9 +2,9 @@
 
 ⭐ 12 · TypeScript · Apache-2.0 · 推送 2026-12-27 · [GitHub](https://github.com/ronnikc/agent-os-protocol) · [官网](https://agent-os-protocol.com) · 个人维护
 
-**AI 编码 agent 编队的本地编排控制层**
+**协调多个 AI 编码 agent 的本地控制平面与协议层**
 
-一个用于协调多支 AI 编码 agent 编队的协调层：提供本地浏览器控制面板（Agent OS Panel）以启动、监控、审批 agent 任务，agent 经 lobby 通过 boss agent、floor control、任务交接与共享内存协同，配备 141 个专业 agent、141 个技能与 31 个团队预设。通过适配器驱动 Claude Code、Codex、Gemini CLI 或直连 Anthropic/OpenAI/Gemini API，本地优先、provider 中立、Apache-2.0。附 Git worktree 隔离、SQLite WAL 持久化、运行追踪与成本归因。
+定位为用 AI 编码 agent 舰队构建软件的协调层：提供本地浏览器控制平面（Panel）启动/监控 agent，通过 lobby 的 boss agent、floor control、任务移交与共享记忆实现 agent 间协作；内置 142 个专家 agent、142 个技能、31 个团队预设，经适配器驱动 Claude Code / Codex / Gemini CLI 或直接调用 Anthropic / OpenAI / Gemini API（自带 key，带故障转移）。含 Git worktree 隔离、SQLite WAL 持久化、成本归因与 A/B 评测。桌面版捆绑 Node 22，无需 Docker；Apache-2.0。
 
 ## 筛选速览
 
@@ -20,20 +20,21 @@
 
 ## 能力要点
 
-- 141 个专业 agent、141 个技能、31 个团队预设的编队目录
-- 经 lobby 协议实现 boss agent、floor control、任务交接与共享内存
-- 适配 Claude Code / Codex / Gemini CLI 及直连 API，带故障转移
-- 每任务 Git worktree 隔离、Task DAG、Run Trace 与成本归因
+- 142 个专家 agent 与 31 个团队预设，支持 /train 自定义领域专家
+- 通过适配器驱动 Claude Code / Codex / Gemini CLI，并支持 Anthropic/OpenAI/Gemini API 直连与故障转移
+- per-task Git worktree 隔离、结构化 Task DAG 与运行追踪/成本归因
+- Tauri v2 桌面安装器捆绑 Node 22，零 Docker 零 CLI
 
 ## 适用场景
 
-- 用多个专业 agent 并行完成前后端与测试任务
-- 本地自托管一个多 agent 协作的 lobby
-- 用面板查看 agent 进度、审批请求并归因成本
+- 用多个专门 agent 并行处理后端/前端/测试/安全等编码任务
+- 自托管 lobby 跨机器协调 agent 舰队开发
+- 在浏览器面板中规划、审查和接管 agent 的编码工作
+- 通过 MCP 服务器让外部运行时调用 lobby 工具
 
 ## 场景标签
 
-`多智能体` `编码 Agent` `Agent 框架` · 领域:Agent 开发
+`编码 Agent` `多智能体` · 领域:Agent 开发
 
 ## 证据(README 行号)
 
@@ -55,4 +56,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-19 · 置信度 high · 依据 README sha `649690defa28` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-29 · 置信度 high · 依据 README sha `ccc8430064b6` · [字段定义](../../DATASET.md)*

@@ -2,9 +2,9 @@
 
 ⭐ 13 · R · NOASSERTION · 推送 2026-12-27 · [GitHub](https://github.com/jlmelville/snedata) · [官网](http://jlmelville.github.io/snedata/) · 个人维护
 
-**R 包：生成/获取降维方法用的模拟与经典数据集**
+**为 t-SNE 等降维方法生成仿真与常用示例数据的 R 包**
 
-面向使用 t-SNE 等降维方法的研究者与开发者，snedata 提供 R 函数生成简单模拟数据集，并包含 How to use t-SNE Effectively 文章所用数据集、Frey/Olivetti 人脸辅助函数、MNIST 类数据集、CIFAR-10、Small NORB、猛犸象点云、20 Newsgroups、COIL、历史 Isomap 数据集等降维论文常用示例。通过 pak 从 GitHub 安装，MIT 许可，附带 pkgdown 站点文档。
+面向 R 用户的降维实验数据工具包：提供六个仿真数据集（网格、螺旋线、S 曲线、三叶结等）的生成函数，并收录/辅助获取 Distill 'How to use t-SNE Effectively' 数据、MNIST 类数据、CIFAR-10、Small NORB、Frey/Olivetti 人脸、20 Newsgroups、COIL、猛犸点云及历史 Isomap 数据集。安装依赖 pak，从 GitHub 发布标签安装；部分示例需 R.matlab 与 png 附加包。
 
 ## 筛选速览
 
@@ -20,24 +20,26 @@
 
 ## 能力要点
 
-- 生成 SNE/降维研究用模拟数据集的函数集合
-- 收录 t-SNE 降维论文常用的经典数据集（MNIST 类、CIFAR-10、Isomap 等）
-- 提供 pkgdown 站点数据集总表与示例
+- 六个仿真数据集的本地生成函数
+- 收录 MNIST、CIFAR-10、Small NORB、20 Newsgroups、COIL、猛犸点云等降维常用数据
+- 含 How to use t-SNE Effectively 文章数据集与历史 Isomap 数据集
+- 提供 pkgdown 站点数据集文章与长示例
 
 ## 适用场景
 
-- t-SNE 等降维算法实验需要基准数据集
-- 复现降维论文中的示例数据
-- 生成球面、高斯等模拟点云测试嵌入效果
+- 为 t-SNE 或其他降维算法准备可控结构的测试数据
+- 复现降维论文中的经典示例数据集
+- 教学中演示嵌入方法在不同形态数据上的表现
 
 ## 场景标签
 
- · 领域:机器学习/降维
+ · 领域:机器学习/数据集
 
 ## 证据(README 行号)
 
 > L8: This package provides functions for generating simple simulation datasets for use in Stochastic
-> L14: The package includes simulation datasets, the datasets from
+> L20: The package includes simulation datasets, the datasets from
+> L24: dimensionality reduction papers.
 
 ## 星数曲线
 
@@ -53,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-11-01 · 置信度 high · 依据 README sha `4823613254ad` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-29 · 置信度 high · 依据 README sha `7d31ac2a5111` · [字段定义](../../DATASET.md)*

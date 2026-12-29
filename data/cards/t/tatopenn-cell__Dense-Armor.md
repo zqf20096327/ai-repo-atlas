@@ -2,9 +2,9 @@
 
 ⭐ 13 · Python · AGPL-3.0 · 推送 2026-12-21 · [GitHub](https://github.com/tatopenn-cell/Dense-Armor) · [官网](https://tatopenn-cell.github.io/Dense-Armor/) · 个人维护
 
-**给流式数据开发者的在线学习/信号防护原语库**
+**面向流式数据的在线/深度学习原语工具库**
 
-Python 工具库，提供三层原语：在线学习（逐样本 learn_one/score_one 契约）、深度学习组件（层、注意力、卷积/循环块、EWC/GEM/A-GEM 持续学习）与批量机器学习类。覆盖异常检测、漂移检测、时间序列、金融预交易风控与哈希链决策日志、机器人指令限界等。所有估计器经 JAX 后端运行，面向逐样本到达、需边运行边学习或保持稳定的数据管道开发者。需 Python 3.10+。
+Python 编写的低层学习工具库，按在线学习、深度学习、批式机器学习三层组织算法原语：线性模型、决策树与森林、漂移与异常检测、时间序列（AR/VAR/Kalman/GARCH）、持续学习（EWC/GEM/A-GEM）、注意力与卷积模块、音频与视觉处理、机器人控制约束（速率限制、CBF）与金融 pre-trade 检查及哈希链决策日志。估计器统一遵循 learn_one/predict_one 等单样本契约，经 JAX 在 CPU 或 GPU 运行。面向逐样本处理数据流的 Python 开发者，pip 安装，含预编译窗口与树模块。
 
 ## 筛选速览
 
@@ -20,17 +20,17 @@ Python 工具库，提供三层原语：在线学习（逐样本 learn_one/score
 
 ## 能力要点
 
-- 统一的 learn_one/predict_one/score_one 逐样本接口，CPU 或 GPU 经 JAX 运行
-- 持续学习（EWC、GEM、A-GEM）与流式训练的深度学习组件
-- 金融预交易风控与可验证的哈希链决策日志
-- 机器人控制限界（速率限制、CBF）与 NaN/尖峰运行时屏蔽
+- 统一 learn_one/predict_one/score_one 单样本估计器契约
+- 覆盖异常/漂移检测、持续学习、时间序列、金融 pre-trade 与防篡改决策日志
+- 经 JAX 在 CPU 或 GPU 运行，含 ADWIN/HalfSpaceTrees 预编译版本
+- 提供 scikit-learn、PyTorch、TensorFlow 桥接与 LLM bridge
 
 ## 适用场景
 
-- 给无人机/机械臂传感器流做在线异常与漂移检测
-- 交易流水线做预交易风控并留下可审计的决策日志
-- 神经网络训练循环中做持续学习而不遗忘旧任务
-- 监控已部署 ML 模型的输入漂移与数值异常
+- 对股票、加密货币逐 tick 流做 pre-trade 风险检查与漂移监测
+- 在无人机/机械臂传感器流上做执行器故障与异常检测
+- 神经网络在不中断训练循环的情况下持续学习
+- 对已部署 ML 模型做输入漂移检测与 NaN/尖峰清理
 
 ## 场景标签
 
@@ -38,8 +38,8 @@ Python 工具库，提供三层原语：在线学习（逐样本 learn_one/score
 
 ## 证据(README 行号)
 
-> L17:  Composable, low-level primitives for real-time signal processing, physical sensor protection, and continuous learn
-> L60: Dense-Armor is a low-level learning toolkit on three levels: online learning, deep learning and machine learning. E
+> L70: Dense-Armor is a low-level learning toolkit on three levels: online learning, deep learning and machine learning. E
+> L54: No specific model. Any estimator that follows the same contract: `learn_one(x, y)` updates the model from one sampl
 
 ## 星数曲线
 
@@ -55,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-11-18 · 置信度 high · 依据 README sha `6f4bef771d58` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-29 · 置信度 high · 依据 README sha `c3105c49013f` · [字段定义](../../DATASET.md)*

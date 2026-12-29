@@ -2,9 +2,9 @@
 
 ⭐ 13 · Python · MIT · 推送 2026-12-18 · [GitHub](https://github.com/dominikamann/ha-machine-learning-based-pv-forecast) · 个人维护
 
-**从自有发电历史学习的 Home Assistant 光伏发电量预测集成**
+**让 Home Assistant 用自家历史学习光伏发电预测的集成**
 
-以 Home Assistant 集成（HACS）形式运行的光伏预测组件：读取 recorder 中用户已有的发电传感器历史，结合 Open-Meteo 多个气象模型的数据，按电站训练 histogram gradient boosting 分位数模型，输出 30 分钟至 72 小时的 P10/P50/P90 预测，接入 Energy dashboard 并提供 evcc 格式端点。每夜做误差校正与区间校准，每周日重训并在四种模型变体间自动选择；因 Home Assistant OS 无法安装 scikit-learn，boosting 采用 numpy 自实现，依赖 scipy。
+Home Assistant 集成：读取用户已有的产量传感器历史（recorder 长期统计），结合 Open-Meteo 多个气象模型（DWD ICON、ECMWF、NOAA GFS 等）数据，为每个电厂训练直方图梯度提升分位数模型，输出 30 分钟至 72 小时、P10/P50/P90 三档的发电预测。无需倾角、方位角、kWp 参数或 API key。每夜做误差校正，每周日重训并按提升门槛切换模型变体；预测可接入 Energy dashboard 并提供 evcc 端点。依赖 HA 2025.3+，最低依赖为 scipy。
 
 ## 筛选速览
 
@@ -20,27 +20,27 @@
 
 ## 能力要点
 
-- 逐电站训练的 histogram gradient boosting 分位数模型（P10/P50/P90），无需倾角、方位角或 kWp 参数
-- 读取 5 个气象模型（Open-Meteo、DWD ICON、Météo-France、ECMWF、NOAA GFS）并输出区间宽度随模型分歧变化
-- 每夜误差校正与每周重训练，新模型仅在度量更优时替换旧模型
-- 提供 Energy dashboard 展示与 evcc 格式 API 端点
+- 逐电厂训练分位数梯度提升模型，输出 P10/P50/P90 三档预测
+- 每夜误差归档与短期实况修正，每周日重训四种模型变体并按提升门槛切换
+- 预测可显示在 Home Assistant Energy dashboard 并提供 evcc 端点
+- 无需倾角/方位角/kWp 参数与 API key，仅依赖 scipy
 
 ## 适用场景
 
-- 为家庭光伏电站生成未来 30 分钟至 72 小时的发电量预测
-- 在 Home Assistant Energy dashboard 中展示太阳能预测曲线
-- 为 evcc 提供本地光伏预测数据以配合充电调度
+- 为家用光伏系统生成未来 72 小时的发电预测
+- 把预测接入 Home Assistant Energy dashboard 的太阳能面板来源
+- 通过 evcc 端点为充电调度提供发电预测数据
+- 评估历史预测误差并观察模型随数据积累的改进
 
 ## 场景标签
 
- · 领域:智能家居/能源预测
+`数据分析` · 领域:效率与自动化
 
 ## 证据(README 行号)
 
 > L12: **A PV forecast for Home Assistant that learns from your own history: no tilt, no azimuth, no kWp,
+> L25: - Forecasts for the **next 30 minutes, next hour, next 6 hours, today, today remaining, tomorrow and
 > L61: - **Model**: histogram gradient boosting per plant with quantile outputs (P10/P50/P90); recent
-> L64:  The boosting is a small numpy implementation of the algorithm behind scikit-learn's
-> L66:  Home Assistant OS. The only extra dependency is scipy.
 
 ## 星数曲线
 
@@ -56,4 +56,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-11-20 · 置信度 high · 依据 README sha `2ed64ad3fc27` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-29 · 置信度 high · 依据 README sha `c69cec03b8ca` · [字段定义](../../DATASET.md)*

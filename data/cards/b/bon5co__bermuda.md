@@ -2,9 +2,9 @@
 
 ⭐ 13 · Go · MIT · 推送 2026-12-22 · [GitHub](https://github.com/bon5co/bermuda) · [官网](https://github.com/bon5co/bermuda#readme) · 个人维护
 
-**herdr 上的 agent 编排插件：流程、定时任务、资源租约与共享记录**
+**给 Claude Code 类 agent 提供流程编排、定时任务与共享记录的调度层**
 
-Bermuda 是运行在 herdr 上的调度与编排层，非 agent 本体。提供 flows（每步独立 agent 进程、失败停止并可 resume、overwatch 决策 retry/goto/park/abort）、jobs（cron 定时运行 prompt 或 flow）、threads（append-only 共享记录）与 claims（TTL 资源租约），另有 A.LOG 更新卡片、IMPROVE 经验卡、forum 检索与本地 memory。安装需 Go 工具链，支持 Linux/macOS/Windows，状态存于 ~/.bermuda。
+Bermuda 自述不是 agent，而是运行在 Herdr 应用之下的编排层：flows 将步骤拆为独立 agent 进程使跳步不可行，jobs 按 cron 无人值守运行提示与流程并在需要人工时挂起，claims 以租约避免资源争用，threads 记录变更事实，overwatch 在步骤失败时读取整个运行并决定 retry/goto/park/abort/continue。状态存于 ~/.bermuda 目录的普通 Markdown 文件，无配置文件与系统服务。安装需 Go 工具链与 Herdr 的 hc 命令。
 
 ## 筛选速览
 
@@ -20,27 +20,27 @@ Bermuda 是运行在 herdr 上的调度与编排层，非 agent 本体。提供 
 
 ## 能力要点
 
-- flows 将步骤移出 agent，每步独立进程且失败可 resume
-- overwatch 读取整个 run 决策 retry/goto/park/abort，skip 默认不允许
-- jobs 以 cron 定时运行，等待人工时 parked 而非丢弃
-- claims 以 TTL 租约独占资源并告知持有者
-- A.LOG/IMPROVE/forum 以 Markdown 卡片记录更新、经验与可检索答案
+- flows 将序列外置，每步为独立 agent 进程，支持断点恢复与有界重试
+- jobs 按 cron 无人值守运行，需人工回答的运行被 park 而非丢弃
+- A.LOG/IMPROVE/forum 以 Markdown 文件记录 agent 更新、错误与恢复经验
+- overwatch 由独立模型读取整个运行状态做出失败处置决策，预算与超时可限
 
 ## 适用场景
 
-- 多步骤任务强制按序执行，防止 agent 跳步
-- 定时无人值守运行 agent 任务并在需人工时挂起
-- 多 agent 共享机器时对浏览器等资源做排他租约
-- 沉淀 agent 的发现与解法供后续任务检索
+- 让多个 agent 顺序执行任务且不可跳步、失败可恢复
+- 夜间定时运行提示或流程无人值守
+- 多 agent 共享浏览器等资源时的租约协调
+- 沉淀 agent 的错误与恢复经验供后续任务检索
 
 ## 场景标签
 
-`Agent 框架` `多智能体` · 领域:Agent 开发
+`多智能体` `工作流自动化` `Agent 框架` · 领域:Agent 开发
 
 ## 证据(README 行号)
 
 > L75: Bermuda is not an agent. It is the layer beneath whatever agent you already run
-> L76: on herdr: a scheduler, a sequencer, and a shared record. A
+> L76: in the Herdr app (herdr.dev): a scheduler, a sequencer, and a
+> L90: - **The Herdr app**, with its `hc` command on your `PATH`. `hc` is herdr-core,
 
 ## 星数曲线
 
@@ -56,4 +56,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-10-31 · 置信度 mid · 依据 README sha `cca823a7fa9f` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-29 · 置信度 high · 依据 README sha `528652bd6ff9` · [字段定义](../../DATASET.md)*

@@ -2,9 +2,9 @@
 
 ⭐ 13 · Python · NOASSERTION · 推送 2026-12-13 · [GitHub](https://github.com/hwdsl2/whisper-install) · 个人维护
 
-**Linux 一键安装 Whisper 语音转写 API 服务器脚本**
+**一键在 Linux 上装 Whisper 语音转写 API 服务器**
 
-Bash 安装脚本，在 Ubuntu/Debian/AlmaLinux/Rocky/CentOS/RHEL/Fedora 上自动部署基于 faster-whisper 的自托管语音转写服务器，提供 OpenAI 兼容的 /v1/audio/transcriptions 与 /v1/audio/translations 端点。脚本自动安装 Python 环境与依赖、创建系统用户、生成 API key 并配置 systemd 服务。支持词级时间戳、JSON/SRT/VTT 输出、SSE 流式返回，可离线运行预缓存模型；OpenAI 专属参数（如 diarize）不支持并返回 400。
+一个 Bash 安装脚本，在 Ubuntu/Debian/AlmaLinux/Rocky/CentOS/RHEL/Fedora 上自动部署基于 faster-whisper 的自托管语音转写 API 服务器，提供 OpenAI 兼容的 /v1/audio/transcriptions 与 /v1/audio/translations 端点。支持自动或交互式安装、systemd 服务、API key 认证、SSE 流式返回、词级时间戳、JSON/SRT/VTT 多种输出格式，以及用预缓存模型离线运行；音频保留在本机服务器处理。
 
 ## 筛选速览
 
@@ -20,17 +20,17 @@ Bash 安装脚本，在 Ubuntu/Debian/AlmaLinux/Rocky/CentOS/RHEL/Fedora 上自�
 
 ## 能力要点
 
-- OpenAI 兼容的转写与翻译 API 端点，OpenAI SDK 客户端可直接接入
-- 支持全部 Whisper 模型与 INT8 量化，词级时间戳与置信度输出
-- SSE 流式返回解码片段，输出格式含 json/text/srt/vtt
-- API key 认证、systemd 服务与离线模式（WHISPER_LOCAL_ONLY）
+- OpenAI 兼容的转写与翻译 API（OpenAI SDK 客户端可直接接入）
+- SSE 流式返回与词级时间戳/置信度输出
+- WHISPER_LOCAL_ONLY 预缓存模型离线运行
+- 自动安装脚本配置 systemd 服务并生成 API key
 
 ## 适用场景
 
-- 在自己的 Linux 服务器上本地转写音频，数据不出服务器
-- 为支持 OpenAI 音频 API 的现有应用接入自托管转写后端
-- 批量生成 SRT/VTT 字幕文件
-- 无外网环境下使用预缓存模型离线转写
+- 在自有服务器上部署音频转写服务，音频不出内网
+- 让现有支持 OpenAI audio API 的应用切换到自托管后端
+- 离线环境下用预缓存模型做语音识别
+- 为视频批量生成 SRT/VTT 字幕
 
 ## 场景标签
 
@@ -38,9 +38,8 @@ Bash 安装脚本，在 Ubuntu/Debian/AlmaLinux/Rocky/CentOS/RHEL/Fedora 上自�
 
 ## 证据(README 行号)
 
-> L7: Whisper speech-to-text server installer for Ubuntu, Debian, AlmaLinux, Rocky Linux, CentOS, RHEL and Fedora.
 > L9: This script installs and configures a self-hosted Whisper speech-to-text API server powered by faster-whisper, provi
-> L15: - **OpenAI-compatible API:** `POST /v1/audio/transcriptions` and `POST /v1/audio/translations` for compatible OpenA
+> L90: 4. Installs `faster-whisper`, `fastapi`, `uvicorn`, and `python-multipart`
 
 ## 星数曲线
 
@@ -56,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-11-18 · 置信度 mid · 依据 README sha `1e24e5e9849f` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-29 · 置信度 mid · 依据 README sha `cf07ad6ee9d6` · [字段定义](../../DATASET.md)*

@@ -4,7 +4,7 @@
 
 **omp 编码 agent 的跨平台 GUI 客户端，支持本地与 SSH/Tailscale 远程**
 
-为 oh-my-pi（omp）编码 agent 提供图形客户端，覆盖本机与经 SSH、跳板链、Tailscale 连接的远程机器，主机上无需守护进程。提供流式会话转录、工具调用卡片与内联审批、会话树与分支、多设备同会话、目标/循环模式，以及 Agent Hub、文件面板与终端标签。覆盖 macOS、Windows、Linux、iOS、Android 五平台，同一 Web UI 配 Go 核心；远程会话脱离设备继续运行，推送通知经中继端到端加密。构建需 Bun、Go 及各平台工具链。
+为 oh-my-pi（omp）编码 agent 提供图形客户端，覆盖 macOS、Windows、Linux、iOS、Android 五端，一份 Web UI 加 Go 核心。连接本机、SSH 主机、跳板链与 Tailscale 对端，主机上无需常驻守护进程；会话在机器上分离运行，断线后重连续跑。功能含流式转录、工具审批卡片、会话树与分支、多设备同会话、端到端加密推送通知、MCP/插件/技能管理。要求所连机器装有 omp 18.3.1+，应用可代为安装。
 
 ## 筛选速览
 
@@ -20,16 +20,16 @@
 
 ## 能力要点
 
-- 无需守护进程：经 SSH/跳板/Tailscale 运行远端 omp，会话脱离设备继续执行
-- 工具卡片与内联审批、Agent Hub 子代理管理、会话树与分支
-- iOS/Android 推送通知经中继端到端加密
-- 一套代码覆盖 macOS/Windows/Linux/iOS/Android，Web UI + Go 核心
+- 连接本机、SSH 主机、跳板链与 Tailscale 对端，主机无守护进程
+- 会话分离运行：断线/锁屏/关应用不中断回合，重连后追赶进度
+- 多设备同会话实时同步，端到端加密推送通知
+- 管理 omp 的 providers、MCP 服务器、插件与 skills
 
 ## 适用场景
 
-- 在手机上查看并继续电脑上运行的编码 agent 会话
-- 通过 SSH/Tailscale 管理多台机器上的 omp 会话
-- 为子代理、目标与循环任务集中监控 token 与成本
+- 在手机上查看并操控家里或服务器上运行的编码 agent 会话
+- 通过 SSH/Tailscale 管理多台机器上的 omp 会话与用量
+- 需要带工具审批、diff 与会话分支的图形化 agent 界面
 
 ## 场景标签
 
@@ -38,8 +38,8 @@
 ## 证据(README 行号)
 
 > L4: A GUI client for omp, the oh-my-pi coding agent, on this computer and on remote machines over SSH, jump hosts and Ta
-> L54: - Tool cards for bash, read, edit and write with word-level diffs, eval, todo, task subagents, web search and fetch
-> L111: - One codebase for macOS, Windows, Linux, iOS and Android: a web UI in each platform's own webview, on a Go core
+> L76: - No daemon: the app runs stock omp and uploads a small companion extension for what omp's RPC lacks
+> L99: - Providers: OAuth login (the callback port is forwarded from remote machines), API keys, logout, and pinning an ac
 
 ## 星数曲线
 
@@ -55,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-11-23 · 置信度 high · 依据 README sha `5f3b58f0dbdf` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-29 · 置信度 high · 依据 README sha `dfd55110c06a` · [字段定义](../../DATASET.md)*

@@ -2,9 +2,9 @@
 
 ⭐ 13 · TypeScript · MIT · 推送 2026-11-30 · [GitHub](https://github.com/backant-io/jevelry) · 组织维护
 
-**让代码与编程 Agent 调用 Jev 决策模型并追踪决策对错的 CLI 库**
+**让代码与编码 Agent 以结构化决策调用 Jev 决策模型并追踪对错的 CLI/库**
 
-jevelry 以 CLI、TUI 与 npm 库形式提供：把『工单是否紧急、该分给哪个团队』等小决策写成 jevel 文件，向 TypeSafe 托管的 Jev 决策模型或本机 Jev 兼容模型提问，返回带置信度的 act/mark/fall_back 三态决策，并持久化记录每次决策供事后复核与阈值调优。本地模式按机器内存列出可运行模型，经 llama.cpp 的 llama-server 提供服务，状态不出本机。限制：早期开发，1.0 前格式可能变动；本地模型需下载 1-30 GB。面向开发者和编程 Agent（Claude Code/Codex/Cursor/opencode/pi）。
+jevelry 提供 CLI、TypeScript 库与 TUI，把「工单分诊、bug 是否重复、测试失败归因」等小决策写成 jevel 文件，向 TypeSafe 托管的 Jev 或本地 Jev 兼容模型提问，返回带置信度的 act/mark/fall_back 三档类型化决策，并将每次提问写入本地日志供复核与阈值调优。内置 18 个现成 jevel，附带 agent skill 一次安装到多个编码 Agent。决策服务不可用时返回 fall_back 保持原路径。处于早期开发，格式与命令可能在 1.0 前变化。
 
 ## 筛选速览
 
@@ -20,25 +20,26 @@ jevelry 以 CLI、TUI 与 npm 库形式提供：把『工单是否紧急、该�
 
 ## 能力要点
 
-- 17 个内置 jevel 覆盖工单、issue、PR、日志、告警、失败测试等决策
-- act/mark/fall_back 三态决策，附带置信度，可由人工复核并调阈值
-- 本地模式：按机器内存排名可选模型，经 llama.cpp llama-server 运行，无 key 且状态留本机
-- 一次安装为 Claude Code、Codex、Cursor、opencode、pi 装入 agent skill
+- jevel 文件定义问题，返回 act/mark/fall_back 三档类型化决策与置信度
+- 本地 Jev 兼容模型运行：按机器内存列出可选模型并经 llama-server 启动
+- 决策持久日志、仪表盘与 Review 复核，可按真实结果调阈值
+- 一次安装即成 Claude Code、Codex、Cursor、opencode、pi 的 agent skill
 
 ## 适用场景
 
-- 把工单分派、紧急度判断等重复小决策交给决策模型并留痕追踪
-- 让编程 Agent 编写 jevel 并把决策接入项目代码
-- 在本机离线运行 Jev 兼容决策模型，不外发数据
+- 让支持工单按团队与紧急度自动分诊，不确定时标记人工
+- 在 CI 里判断测试失败是代码问题还是环境问题
+- 编码 Agent 在流程中调用结构化决策并保留审计记录
 
 ## 场景标签
 
-`Agent 框架` · 领域:Agent 开发
+ · 领域:开发工具/决策自动化
 
 ## 证据(README 行号)
 
 > L25: jevelry lets your code and your coding agent ask Jev, the decision model from TypeSafe, a small typed question and 
-> L31: With jevelry you ask each of those questions to Jev with one command. A question lives in a small file called a jev
+> L117:  "team": { "choice": "billing", "confidence": 1.0, "decision": "act" }
+> L43: - **Typed decisions in code**: Load a jevel once and get a typed decision wherever your code asks
 
 ## 星数曲线
 
@@ -54,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-11-01 · 置信度 high · 依据 README sha `a9d6af6ca456` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-29 · 置信度 high · 依据 README sha `7efa140e3383` · [字段定义](../../DATASET.md)*

@@ -2,9 +2,9 @@
 
 ⭐ 12 · Go · MIT · 推送 2026-12-26 · [GitHub](https://github.com/ziuus/goroute) · [官网](https://goroute-website.vercel.app/) · 个人维护
 
-**面向编码代理的单二进制 LLM 网关与多账户路由器**
+**面向编码 Agent 的单二进制 LLM 网关与多账号路由器**
 
-Go 编写的单二进制 LLM 网关，部署在开发工具/编码代理与上游模型之间：聚合多个实验室与推理平台的账户，做流量均衡、协议转换（OpenAI Chat Completions、Anthropic Messages、Gemini 格式互桥）与自动故障转移；支持递归嵌套的 Combo 级联与 OAuth 账户池轮询。内嵌 Web 控制台（go:embed）提供提供商管理、级联编排与聊天测试。提供 npm、安装脚本、Homebrew、Go install、AUR 五种安装方式，声称零外部依赖。作者给出的基准数据（内存、延迟）为自测结果，采用时需自行验证。
+以 Go 单二进制（内嵌 Rust SIMD 加速与 Web 面板）形式运行的 LLM 网关，部署在开发者工具、编码 Agent 与上游模型之间；聚合多家平台的多账号连接，做轮询与优先级故障转移、协议转换（OpenAI/Anthropic/Gemini 格式互桥），并提供递归级联组合（combos）配置。通过 Web 面板或 CLI 管理服务商，支持一条命令为多个开发工具生成配置。无需 Docker/Python/Node.js，默认监听 8128 端口；性能数据为 README 自述基准。
 
 ## 筛选速览
 
@@ -20,16 +20,16 @@ Go 编写的单二进制 LLM 网关，部署在开发工具/编码代理与上�
 
 ## 能力要点
 
-- 单静态二进制，README 声称 <5 MB 空闲内存、零外部依赖
-- 桥接 OpenAI / Anthropic / Gemini 三种协议格式
-- 多账户 OAuth 池与 HTTP 429/宕机自动故障转移的 Combo 级联
-- 一条命令为 Claude Code、Cursor、Codex、OpenCode 等 35 个工具生成配置
+- 单二进制运行，无 Docker/Python/Node.js 外部依赖
+- OpenAI/Anthropic/Gemini 协议透明互转（/v1/chat/completions、/v1/messages）
+- 多账号 OAuth 池化轮询与自动故障转移级联
+- 一条命令为 Claude Code、Cursor、Codex、OpenCode 等 35 个工具自动生成配置
 
 ## 适用场景
 
-- 为多个编码代理统一配置本地网关接入点
-- 聚合多个上游账户做轮询与限流兜底
-- 从 OmniRoute 迁移已有的账户池与级联配置
+- 让多个编码 Agent 共享一组上游模型账号并自动切换故障
+- 在配置文件里定义主备级联，遇限流自动切到备用服务
+- 用本地面板统一管理数十家服务商的 API key 与优先级
 
 ## 场景标签
 
@@ -39,7 +39,6 @@ Go 编写的单二进制 LLM 网关，部署在开发工具/编码代理与上�
 
 > L36: GoRoute is a single-binary LLM gateway engineered to sit between your developer tools, coding agents, and upstream 
 > L44: - **Universal Protocol Translation**: Transparently bridges OpenAI Chat Completions, Anthropic Messages (`/v1/messa
-> L174: goroute setup all        # Auto-configures all 35 supported developer tools
 
 ## 星数曲线
 
@@ -55,4 +54,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-11-20 · 置信度 high · 依据 README sha `536596077e16` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-29 · 置信度 high · 依据 README sha `05ce886c8cc1` · [字段定义](../../DATASET.md)*

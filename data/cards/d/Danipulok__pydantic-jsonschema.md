@@ -2,9 +2,9 @@
 
 ⭐ 14 · Python · MIT · 推送 2026-12-26 · [GitHub](https://github.com/Danipulok/pydantic-jsonschema) · [官网](https://danipulok.github.io/pydantic-jsonschema/) · 个人维护
 
-**将 JSON Schema 转换为 Pydantic 模型并做运行时校验的 Python 库**
+**把 JSON Schema 转成 Pydantic 模型并做运行时校验的库**
 
-做 Pydantic 反向转换的 Python 库：读取已有的 JSON Schema（含 $ref/$defs 解析），生成 Pydantic 模型，从而用 Pydantic 的运行时校验检查数据。面向 schema 先行的场景：API 契约、配置文件、工具定义、按固定结构校验 LLM 输出。包含四个组件：Schema/Reference 模型、转换器（支持 anyOf/oneOf/allOf 映射与判别联合）、内置 format 类型（email/uri/uuid 等，零额外依赖）、按类型/路径/谓词匹配的输入输出转换规则。要求 Python 3.12+，MIT 许可。
+Pydantic 官方方向是从模型生成 JSON Schema，本库做反向转换：读取已有 JSON Schema 并生成带完整运行时校验的 Pydantic 模型，面向 schema 先行的场景（API 契约、配置文件、工具定义、LLM 输出校验）。内部由四个模块构成：Schema/Reference 解析模型、SchemaConverter 转换器（处理 $ref/$defs、anyOf/oneOf/allOf 及各类约束）、JSON Schema 全部内置 format 类型映射、按类型/JSON Pointer/谓词匹配的输入输出 Rule 规则。要求 Python 3.12+，MIT 许可，可选安装校验器库。
 
 ## 筛选速览
 
@@ -20,16 +20,16 @@
 
 ## 能力要点
 
-- JSON Schema → Pydantic 模型转换，$ref/$defs 解析
-- anyOf/oneOf/allOf（含判别联合）映射到 Python 类型
-- 内置全部 JSON Schema format 类型，零额外依赖
-- Rule 机制支持按类型/JSON Pointer 路径/谓词做输入强制转换与输出序列化
+- SchemaConverter 解析 $ref/$defs，映射 anyOf/oneOf（含 discriminated unions）/allOf
+- 内置 JSON Schema 规范所有 format 类型，零额外依赖，支持自定义格式映射
+- Rule 规则支持按类型/路径/谓词做输入强制转换与输出序列化
+- Schema 模型可对 JSON Schema 本身做类型安全的解析、检查与序列化
 
 ## 适用场景
 
-- 按 API 契约或配置文件的 schema 校验数据
-- 将 LLM 输出校验为固定结构
-- 为已有的 JSON Schema 生成带类型提示的 Pydantic 模型
+- 已有 API 契约 schema，需要生成带校验的 Pydantic 模型
+- 校验 LLM 输出是否符合固定结构
+- 用 Pydantic 校验配置文件是否符合既有 schema
 
 ## 场景标签
 
@@ -37,8 +37,8 @@
 
 ## 证据(README 行号)
 
-> L14: **Pydantic turns models into JSON Schema. This library does the reverse** — it turns a
-> L19: or validating LLM output against a fixed shape.
+> L14: **Pydantic turns models into JSON Schema. This library does the reverse**: it turns a
+> L18: Reach for it when the schema comes first: API contracts, config files, tool definitions,
 
 ## 星数曲线
 
@@ -54,4 +54,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-10-31 · 置信度 mid · 依据 README sha `6b5099fb5992` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-29 · 置信度 high · 依据 README sha `938867d08a2d` · [字段定义](../../DATASET.md)*

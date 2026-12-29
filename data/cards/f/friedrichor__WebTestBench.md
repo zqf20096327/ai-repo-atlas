@@ -2,9 +2,9 @@
 
 ⭐ 13 · Apache-2.0 · 推送 2026-12-27 · [GitHub](https://github.com/friedrichor/WebTestBench) · [官网](https://friedrichor.github.io/WebTestBench/) · 个人维护
 
-**评估 LLM agent 能否完成端到端 Web 测试的基准**
+**评测 LLM agent 能否端到端做 Web 测试的基准**
 
-WebTestBench 是一个评测基准：考察 agent 能否决定测什么并检出 Web 应用缺陷。任务流程为读取开发需求与源码、探索网站、编写检查清单（Rubric Writing），再在浏览器中执行检查并记录步骤、观察与 Pass/Fail 判定（Defect Detection）。数据集含 100 个应用、7 个领域、1,750 条验证检查，分 Completeness/Correctness/Constraint 三维度，其中 448 条对应开发中自然出现的缺陷。README 提供 22 个模型 × 每模型 300 次试验的评测结果表与排行榜、项目页链接，引用信息尚未发布。
+WebTestBench 是一个 Web 测试评测基准：以 100 个 Web 应用、7 个领域、1,750 条验证检查（含 448 条自然产生缺陷的检查）构成数据集，每个实例打包为 Harbor 任务。评测对象为 agent 在浏览器中自主决定测试内容并检出缺陷的能力，流程分为清单编写（rubric）与浏览器中的缺陷检测两个环节。附带的排行榜给出 22 个模型各 300 次试验的覆盖率、精确率、召回率与缺陷 F1 结果。项目页与排行榜已上线，旧代码库在 v0.0 分支。
 
 ## 筛选速览
 
@@ -20,25 +20,26 @@ WebTestBench 是一个评测基准：考察 agent 能否决定测什么并检出
 
 ## 能力要点
 
-- 100 个 Web 应用、7 个领域、1,750 条验证检查的数据集
-- Rubric 生成 + 浏览器内缺陷检测的两阶段评测流程
-- 提供 22 个模型的评测结果表与在线排行榜
+- 100 个 Web 应用、7 领域、1,750 条验证检查的评测数据集
+- 清单编写 + 浏览器缺陷检测两环节的端到端评测流程
+- 22 个模型 × 300 次试验的排行榜（Coverage/Precision/Recall/F1）
+- 实例以 Harbor 任务格式打包，产出 checklist.json 与 test_results.json
 
 ## 适用场景
 
-- 评测 agent 在真实 Web 应用上的测试与缺陷检出能力
-- 对比不同 LLM 在 Web 测试任务上的覆盖与 F1 表现
-- 研究 Rubric 自动生成与验证检查设计
+- 评估 agent 在 Web 应用上自主发现缺陷的能力
+- 对比不同 LLM 在端到端 Web 测试任务上的表现
+- 获取带金标准标注的 Web 测试检查数据用于研究
 
 ## 场景标签
 
-`模型评测` `浏览器自动化` · 领域:效率与自动化
+`模型评测` · 领域:评测与运维
 
 ## 证据(README 行号)
 
 > L18: WebTestBench evaluates whether agents can decide **what to test** and **detect defects** in interactive web applica
-> L20:  An agent reads the development request and source code, explores the website, writes checks, and verifies them in 
 > L60: WebTestBench spans **100 web applications** across **7 domains**. Its **1,750 verification checks** cover three dim
+> L86: Each of the 100 WebTestBench instances is packaged as a Harbor task with the following structure.
 
 ## 星数曲线
 
@@ -54,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-26 · 置信度 high · 依据 README sha `19967671672e` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-29 · 置信度 high · 依据 README sha `40d4764c3114` · [字段定义](../../DATASET.md)*

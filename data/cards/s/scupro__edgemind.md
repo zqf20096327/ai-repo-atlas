@@ -2,9 +2,9 @@
 
 ⭐ 12 · TypeScript · MIT · 推送 2026-12-27 · [GitHub](https://github.com/scupro/edgemind) · 个人维护 · 中文 README
 
-**自托管单用户 serverless AI agent 工作台：聊天/RAG/记忆/技能一体化**
+**单用户自托管 serverless AI agent 工作区网页应用**
 
-面向个人自托管部署的 AI agent Web 应用，功能覆盖流式对话、项目与知识库（浏览器端解析分块 + pgvector 混合检索）、三层记忆、Agent Skills（兼容 SKILL.md 格式）、远程 MCP、代码执行、定时任务与用量仪表盘。模型与搜索提供商在 UI 内配置，API 密钥加密存于自有数据库。主打 Netlify Functions 部署，也可部署到 Cloudflare Pages、Vercel 或以 Node/Docker 长驻运行，数据存于 Neon Postgres 与 S3 兼容对象存储。
+EdgeMind 是部署在 Netlify/Cloudflare Pages/Vercel 或 Node/Docker 上的单用户自托管 agent 应用，功能覆盖流式对话、项目空间、文件管理、知识库（RAG）、三层记忆、Skills、远程 MCP、联网搜索、代码执行、定时任务与多 agent 控制台。Agent 循环支持并行工具调用、步骤持久化、五级权限模式与审计日志；规划与四类守卫（先读后写、截断检查、重复失败阻断、变更验证）约束有状态操作。所有模型与搜索 provider 在 UI 中配置，API key 加密存于自有数据库。
 
 ## 筛选速览
 
@@ -12,28 +12,29 @@
 |---|---|---|
 | AI 角色 | `ai-native` | 本体是模型或模型工具 |
 | 许可风险 | `permissive` | MIT |
-| 部署形态 | `library` | 以包/库形式分发 |
-| 模型依赖 | — | README 未给出锁定关系 |
+| 部署形态 | `self-host` | docker 或自建部署 |
+| 模型依赖 | locked-api |  |
 | 硬件要求 | — | 无带数字的原话,不猜 |
 | 安装摩擦 | `low` | 无编译、无系统依赖或容器化 |
 | 成熟度 | — | 结构信号不足 |
 
 ## 能力要点
 
-- Agent 循环支持并行工具调用、五级权限模式与全程审计日志
-- 知识库 RAG：浏览器端解析分块，pgvector + 全文检索 RRF 融合
-- 兼容 Agent Skills 格式与远程 MCP（含 OAuth 2.1 认证）
-- Console 多智能体：任务委派、群聊协作与 A2A 协议互通
+- Agent 循环含并行工具调用、步骤持久化与断线恢复，前台模式按约 50 秒检查点续跑以适配 serverless 时限
+- 规划与守卫机制：todo 计划门控、先读后写、截断守卫、重复失败阻断、变更后验证，五级权限模式与工具调用审计日志
+- 知识库在浏览器端解析分块，pgvector 向量 + CJK bigram 全文检索经 RRF 融合，可选 Jina/Cohere/Voyage 重排
+- 多 agent 控制台：任务派发与相互委派、群聊 @mention、审批收件箱，支持开放 A2A 协议对接外部 agent
 
 ## 适用场景
 
-- 在自有 serverless 平台上部署一个私人 ChatGPT 式工作台
-- 为个人项目搭建带引用的知识库问答与长期记忆
-- 通过 Console 管理多个 agent 并按计划自动执行任务
+- 自托管一个不依赖单一厂商的 ChatGPT/Claude 式个人 agent 工作区
+- 为个人项目建立带文件、知识库与记忆的项目空间并运行长任务
+- 通过控制台调度多个 agent 协作完成任务并集中审批工具调用
+- 让模型按 cron 定时执行带审批的自动化任务并跟踪 token 花费
 
 ## 场景标签
 
-`Agent 记忆` `多智能体` `文档问答` `RAG` · 领域:Agent 开发
+`多智能体` `RAG` `聊天机器人` · 领域:Agent 开发
 
 ## 证据(README 行号)
 
@@ -54,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-19 · 置信度 high · 依据 README sha `1c5d9148c902` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-29 · 置信度 high · 依据 README sha `af66da988ca6` · [字段定义](../../DATASET.md)*

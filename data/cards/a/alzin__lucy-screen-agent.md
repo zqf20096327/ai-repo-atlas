@@ -2,9 +2,9 @@
 
 ⭐ 14 · Dart · MIT · 推送 2026-12-05 · [GitHub](https://github.com/alzin/lucy-screen-agent) · [官网](https://github.com/alzin/lucy-screen-agent/releases/latest/download/lucy-latest.apk) · 个人维护
 
-**Android 屏幕感知语音 agent：看屏理解并代你点击输入**
+**给普通/不便动手的 Android 用户的屏幕感知语音操作 Agent**
 
-Flutter/Kotlin 编写的 Android 应用，通过语音指令驱动 GUI 自动化：语音转文字后截取屏幕，读取无障碍树（含每个元素的像素边界），将截图与 UI 树一并发给 Google Gemini，模型返回按元素 ID 的单个动作，经无障碍服务执行真实点击/输入，循环最多 50 步直至任务完成，再以 TTS 播报结果。按元素 ID 而非猜测坐标点击。需屏幕捕获与无障碍两项高敏感权限，自备 Gemini API key 存于本机；README 自述为实验性研究项目，无 iOS 版本。
+Android 应用：语音输入转文本后，截取当前屏幕截图并读取无障碍树，将两者发送给 Gemini，模型返回单个下一步动作（tap/type/swipe/open_app 等），通过无障碍服务真实执行，循环最多 50 步，并以语音回复结果。点按按元素 ID 而非坐标。需屏幕录制与无障碍服务两项权限，API key 存于本机。仅支持 Android，提供 APK 安装或 Flutter 源码构建两种途径。
 
 ## 筛选速览
 
@@ -20,25 +20,23 @@ Flutter/Kotlin 编写的 Android 应用，通过语音指令驱动 GUI 自动化
 
 ## 能力要点
 
-- 截图+无障碍树双输入，Gemini 返回按 ID 的动作避免坐标猜测
-- Observe→decide→act→re-observe 代理循环，单命令最多 50 步
-- 支持英/日/阿三语，含语音语言检测与匹配的 TTS/STT
-- BYOK：API key 仅存本机，无后端无遥测
+- 截图 + 无障碍树双输入，模型按元素 ID 点按而非坐标
+- 观察→决策→执行→再观察的 agentic 循环，每命令最多 50 步
+- 英/日/阿三语支持，自动检测语言并切换 TTS/STT
+- 自备 Gemini API key，无后端、无遥测、无账号
 
 ## 适用场景
 
-- 驾驶时语音完成回消息、切歌、导航等操作
-- 手部不便（震颤/关节炎/打石膏）场景代为操作手机
-- 双手被占用（做饭/园艺/抱孩子）时免手操作
-- 将跨多个应用的多步操作压缩成一句话指令
+- 开车时用语音回消息、切歌、导航
+- 手部活动不便时让 AI 代为操作手机
+- 替代无 API 的多步骤跨应用操作
 
 ## 场景标签
 
-`GUI 自动化` `语音 Agent` · 领域:效率与自动化
+`GUI 自动化` · 领域:效率与自动化
 
 ## 证据(README 行号)
 
-> L5: **Lucy sees your screen, understands what's on it, and taps, types and swipes for you — all from a voice command.**
 > L47: 4. 🤖 Send the screenshot **and** the UI tree to Google Gemini, which replies with a single next action
 > L80: |🔄 **Agentic loop**|Observe → decide → act → re-observe, up to 50 steps per command.|
 
@@ -56,4 +54,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-11-18 · 置信度 high · 依据 README sha `d2a8e5dd5591` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-29 · 置信度 high · 依据 README sha `b32f5b30fb0e` · [字段定义](../../DATASET.md)*

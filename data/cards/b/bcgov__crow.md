@@ -2,9 +2,9 @@
 
 ⭐ 13 · PowerShell · MIT · 推送 2026-12-23 · [GitHub](https://github.com/bcgov/crow) · 组织维护
 
-**面向开发者的 agentic 软件开发 agents/skills 软件包**
+**面向开发者的 agentic 软件开发 agent 与技能包**
 
-CROW（Continuous Remediation & Optimization Workflows）是 bcgov（不列颠哥伦比亚省政府）发布的 agents 与 skills 集合，覆盖 Java/.NET/PHP CI 流水线、框架与依赖维护、无障碍政府 UX、分析设计、安全审查与修复、数据建模、代码审查、测试等软件开发环节。通过 APM（Agent Package Manager）分发，支持安装到 Copilot、Claude、Codex、Cursor 等客户端，并提供 Getting Started Agent 引导按需选择能力；Raven Setup Agent 可配置 MCP 服务器。输出经宿主客户端执行，本地提示引导不依赖 Raven。
+CROW（Continuous Remediation & Optimization Workflows）是一组面向 agentic 软件开发的 agents 与 skills 公共包，覆盖棕地架构、Java/.NET/PHP CI（GitHub Actions、Azure Pipelines、Jenkins）、框架与依赖维护、B.C. 政府 UX、分析设计、测试与安全审查修复等能力。通过 APM（Agent Package Manager）或 Copilot CLI 插件分发，支持 copilot/claude/codex/cursor 等客户端目标；提供 Getting Started Agent 引导选择能力，Raven Setup Agent 负责 MCP 服务器与凭据的引导式配置。README 声明其仅提供指导，不执行任务。
 
 ## 筛选速览
 
@@ -20,27 +20,27 @@ CROW（Continuous Remediation & Optimization Workflows）是 bcgov（不列颠�
 
 ## 能力要点
 
-- 包含约 20 个 agents 与 20+ skills，覆盖 CI、架构、安全、测试、数据建模等开发环节
-- 通过 APM 安装，一条命令切换 copilot/claude/codex/cursor 等目标客户端
-- Getting Started Agent 面谈式选择能力并生成可复制提示词
-- #stable 与精确版本标签两种更新锚定方式
+- 通过 APM 分发，支持 copilot/claude/codex/cursor 四种客户端目标
+- 含 20 余个 agents（CI 流水线、安全审查、遗留现代化、数据架构等）与配套 skills
+- Raven Setup Agent 引导配置 MCP 服务器、凭据存储与版本验证
+- Getting Started Agent 仅生成可复制提示词，不执行任务
 
 ## 适用场景
 
-- 为 Java/.NET/PHP 项目搭建或评估 GitHub Actions/Azure Pipelines/Jenkins CI
-- 对遗留系统做现代化改造与安全依赖审查
-- 按 B.C. Design System 与 WCAG 2.2 AA 做无障碍 UX 设计
-- 为数据模型编写带 B.C. 分类的文档与验证
+- 为 Java/.NET/PHP 项目评估与搭建多平台 CI 流水线
+- 组织多 agent 协作完成安全修复或遗留系统现代化
+- 按 B.C. Design System 与 WCAG 2.2 AA 规范做 UX 设计
+- 为 Oracle/SQL Server/PostgreSQL 等做数据架构文档与建模
 
 ## 场景标签
 
-`Agent 框架` `代码审查` · 领域:Agent 开发
+`Agent 框架` `多智能体` `编码 Agent` · 领域:Agent 开发
 
 ## 证据(README 行号)
 
 > L3: CROW is a public package of agents and skills for agentic software
 > L10: Crow is distributed through the [Agent Package Manager (APM)][APM] and as a
-> L105: - Claude Code or Cursor: select the `crow-getting-started` skill with `/`.
+> L41: Replace `copilot` with `claude`, `codex`, or `cursor` for another client.
 
 ## 星数曲线
 
@@ -56,4 +56,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-11-18 · 置信度 mid · 依据 README sha `e6f96a8c4bdd` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-29 · 置信度 mid · 依据 README sha `bff0e086a990` · [字段定义](../../DATASET.md)*

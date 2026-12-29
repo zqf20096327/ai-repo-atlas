@@ -2,9 +2,9 @@
 
 ⭐ 15 · Go · MIT · 推送 2026-12-22 · [GitHub](https://github.com/freema/codeforge) · [官网](https://codeforge.tomasgrasl.cz) · 个人维护
 
-**自托管后端编排器：在 git 仓库上运行 AI CLI 会话与自动 PR 审查**
+**自托管编排后端：在 git 仓库上远程运行 AI CLI 会话并开 PR**
 
-CodeForge 是用 Go + React 构建的 AI 代码工作编排后端：以会话为单位克隆仓库、运行 AI CLI（Claude Code / Codex / Cursor）、SSE 实时流式输出工具调用与成本、保留工作区供后续追问与开 PR。提供 Server（队列 + worker + API + UI）与 CI Action（GitHub Action / GitLab CI 步骤，用于自动 PR 审查）两种模式，含蓝图模板、定时会话、成本配额与 Prometheus 指标。安全上会话与服务器同容器运行，尚无每会话沙箱隔离。
+面向 git 仓库的 AI 代码工作编排后端：会话机制负责克隆仓库、运行所选 AI CLI（Claude Code / Codex / Cursor）、经 SSE 流式输出工具调用与每轮 token/费用，保留工作区支持追问、审查与手动创建 PR。提供 Server 模式（Redis 队列 + worker + API + React UI）与 CI 模式（GitHub Action / GitLab CI 步骤做自动 PR 审查）。README 明确说明当前无会话间沙箱隔离，安全责任由部署者承担。
 
 ## 筛选速览
 
@@ -13,33 +13,32 @@ CodeForge 是用 Go + React 构建的 AI 代码工作编排后端：以会话为
 | AI 角色 | `ai-ecosystem` | LLM/agent 周边工具 |
 | 许可风险 | `permissive` | MIT |
 | 部署形态 | `self-host` | docker 或自建部署 |
-| 模型依赖 | — | README 未给出锁定关系 |
+| 模型依赖 | locked-api |  |
 | 硬件要求 | — | 无带数字的原话,不猜 |
 | 安装摩擦 | `low` | 无编译、无系统依赖或容器化 |
 | 成熟度 | — | 结构信号不足 |
 
 ## 能力要点
 
-- 多轮会话支持原生对话恢复（claude --resume）
-- 实时流式输出工具调用、计划进度与每轮 token/美元成本（SSE）
-- Blueprints 可复用会话模板与 cron 定时会话
-- 内置 PR 审查，可由 GitHub/GitLab webhook 自动触发
+- 多轮会话支持原生恢复（claude --resume），保留完整上下文
+- SSE 实时流式输出工具调用、计划进度与每轮 token/费用
+- PR 仅在显式操作后创建，内置代码审查与 webhook 触发的 PR 审查
+- 会话模板（Blueprints）与 cron 定时任务，按会话/租户的费用与配额跟踪
 
 ## 适用场景
 
-- 在自托管环境中批量运行 AI 编码会话并人工审查 diff 后再开 PR
-- 通过 webhook 自动化 PR 审查流程
-- 按计划周期性执行仓库审查与知识文档更新
+- 远程运行 AI CLI 处理我的仓库代码并实时查看进度与 diff
+- 通过 GitHub/GitLab webhook 对 PR 自动触发 AI 代码审查
+- 用定时任务定期做整库审查和文档更新
 
 ## 场景标签
 
-`代码审查` `编码 Agent` · 领域:编码与开发
+`编码 Agent` `代码审查` · 领域:编码与开发
 
 ## 证据(README 行号)
 
 > L13: CodeForge is a backend orchestrator for AI-powered code work over git repositories. A **session** is a stateful wor
 > L15: **Two modes:** Server (queue + workers + API + UI) or **CI Action** (self-contained GitHub Action / GitLab CI step 
-> L27: - **Multi-CLI** (Claude Code, Codex, Cursor) selectable per session, plus MCP tool integration
 
 ## 星数曲线
 
@@ -55,4 +54,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-10-30 · 置信度 high · 依据 README sha `11b8e5516936` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-29 · 置信度 high · 依据 README sha `113592e9c4c1` · [字段定义](../../DATASET.md)*

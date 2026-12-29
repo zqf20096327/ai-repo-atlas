@@ -2,9 +2,9 @@
 
 ⭐ 15 · Python · MIT · 推送 2026-12-08 · [GitHub](https://github.com/SeBL4RD/SeBL4RD-Stable_Craft) · 个人维护
 
-**PhotoCraft 套索编辑伴侣：经 ComfyUI 本地生成图像到新图层**
+**PhotoCraft 套索 AI 图像编辑伴侣应用，本地 ComfyUI 驱动**
 
-StableCraft 是 PhotoCraft 的伴侣应用：在 PhotoCraft 中用套索选中区域、输入描述，经 ComfyUI 在本地 GPU 上生成编辑结果，以带遮罩的新图层插回。支持 EDIT/T2I 两种模式、每图层持久画廊、批量 16 张、XYZ 参数网格、LoRA 管理与按需模型下载器。通过 PhotoCraft 本地控制通道与 ComfyUI HTTP 接口驱动，两应用保持独立。仅支持 NVIDIA GPU，验证配置为 12 GB VRAM 与 32 GB RAM。
+面向 PhotoCraft 用户的本地图像编辑伴侣：在 PhotoCraft 中绘制套索选区并输入描述，StableCraft 通过其本地控制通道读取选区、插入带蒙版与羽化的新图层；生成由 ComfyUI 通过 HTTP 驱动，全部本地运行，不修改或分叉 PhotoCraft。支持 EDIT/T2I/IMG2IMG 三种模式、按层持久画廊、批量 16 张、XYZ plot、本地打标（image→prompt）、OpenPose 姿态控制与 LoRA 管理，内置按需模型定位/下载管理器。提供 Windows 一键安装脚本与 Linux venv 安装脚本，支持英/法双语界面。
 
 ## 筛选速览
 
@@ -15,31 +15,31 @@ StableCraft 是 PhotoCraft 的伴侣应用：在 PhotoCraft 中用套索选中�
 | 部署形态 | `desktop` | 安装包/桌面程序 |
 | 模型依赖 | local-ok | 支持本地模型 |
 | 硬件要求 | — | 无带数字的原话,不猜 |
-| 安装摩擦 | `low` | 无编译、无系统依赖或容器化 |
+| 安装摩擦 | `medium` | 含编译或系统依赖之一 |
 | 成熟度 | — | 结构信号不足 |
 
 ## 能力要点
 
-- 套索→提示词→编辑→作为带遮罩羽化的新图层插入 PhotoCraft
-- 6 个模型配置档案（FLUX.3/FLUX.2 Klein、Krea 2、Qwen Image 2.1、MOSS-Image），权重按需定位/下载
-- XYZ plot 参数网格工具与每图层持久画廊、批量生成
-- Windows .bat 安装器与 Linux install.sh（本地 venv）双平台安装
+- 套索选区→prompt→编辑结果以带蒙版羽化的新图层回插 PhotoCraft
+- 6 个模型家族配置（FLUX.3/2、Krea 2、Qwen Image 2.1、MOSS-Image、MiniMax H3），含 GGUF 量化档案
+- 本地打标（Florence-2/CapRL/JoyCaption）、元数据查看器与 2D OpenPose 骨骼编辑器
+- 按需模型 Locate/Download 管理器与 custom nodes 自动检查
 
 ## 适用场景
 
-- 在图像编辑器中对选区做局部重绘、物体移除、换背景
-- 纯文本生图后自动遮罩插入图层（T2I 模式）
-- 本地管理 LoRA 并批量对比采样参数（XYZ plot）
+- 在 PhotoCraft 里用套索圈选区域做局部重绘或物体移除
+- 纯文本生图并以图层形式插入现有作品
+- 用本地视觉模型给图片自动生成 prompt
 
 ## 场景标签
 
-`图像生成` `图像视频处理` · 领域:内容生成
+`图像生成` · 领域:内容生成
 
 ## 证据(README 行号)
 
 > L3: **Stable.art's lasso editing, inside PhotoCraft, powered by ComfyUI.**
+> L5: StableCraft is a companion app for PhotoCraft: draw a lasso around an area, describe
 > L7: on your own GPU, with ComfyUI as the generation engine.
-> L24: - **two modes**: EDIT (source image) or T2I (text only), EDIT by default;
 
 ## 星数曲线
 
@@ -55,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-11-20 · 置信度 high · 依据 README sha `d63fe7560279` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-29 · 置信度 high · 依据 README sha `3a2d74abb4b0` · [字段定义](../../DATASET.md)*

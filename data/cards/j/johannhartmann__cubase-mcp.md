@@ -1,46 +1,45 @@
 # johannhartmann/cubase-mcp
 
-⭐ 13 · C++ · Apache-2.0 · 推送 2026-12-27 · [GitHub](https://github.com/johannhartmann/cubase-mcp) · 个人维护
+⭐ 13 · C++ · Apache-2.0 · 推送 2026-12-27 · [GitHub](https://github.com/johannhartmann/cubase-mcp) · 组织维护
 
-**运行在 Cubase Pro 16 内的 MCP server，让助手实时编辑音乐项目**
+**让 AI 助手直接编辑 Cubase 工程的 MCP 扩展**
 
-以 VST3 扩展形式加载进 Cubase Pro 16 的 MCP server，通过逆向工程获得的内部接口直接读写打开的项目：MIDI 音符、轨道、混音器、插入效果、自动化、速度/拍号、时间线编辑等约 50 个工具。支持渲染选区为音频供助手试听、变更分组与选择性回滚（基于 Cubase undo 或精确恢复调用）。提供 HTTP 与 stdio 两种传输，带菜单栏伴侣应用。需 macOS 15+ 的 Apple Silicon Mac 与 Cubase Pro 16；内部接口未文档化，随 Cubase 更新可能失效。
+运行于 Cubase Pro 16 内部的 VST3 扩展，通过 MCP 协议（127.0.0.1:7720）接入本机已装的 AI 助手（Claude、ChatGPT、Gemini、Codex 等）。助手可读写 MIDI 音符、编辑轨道与时间线、渲染片段供回听、执行撤销，改动实时作用于打开的工程。菜单栏应用/托盘伴生程序记录每项改动的范围并支持回退，权限设置分只听/可回退改动/全部三档并可暂停。实现基于对 Cubase 内部函数的逆向工程，官方未记录的内部接口可能随版本更新失效，与 Steinberg 无官方关联。
 
 ## 筛选速览
 
 | 维度 | 判定 | 备注 |
 |---|---|---|
-| AI 角色 | `ai-ecosystem` | LLM/agent 周边工具 |
+| AI 角色 | `ai-native` | 本体是模型或模型工具 |
 | 许可风险 | `permissive` | Apache-2.0 |
 | 部署形态 | `desktop` | 安装包/桌面程序 |
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |
-| 安装摩擦 | `medium` | 含编译或系统依赖之一 |
+| 安装摩擦 | `low` | 无编译、无系统依赖或容器化 |
 | 成熟度 | — | 结构信号不足 |
 
 ## 能力要点
 
-- 约 50 个工具覆盖音符、轨道、混音、插件、自动化与编曲编辑
-- 渲染选区到音频供助手试听，支持 A/B 对比与响度分析
-- 变更集（change sets）机制：命名分组、按人列出变更、选择性回滚
-- 支持 MCP Streamable HTTP 与 stdio 两种传输及多协议版本
+- 助手实时读写 MIDI、轨道、混音与自动化，改动可用伴生程序回退
+- 32 个内置 skills 教助手按制作人方式工作（混音判断、低音线写作等）
+- 权限分级（only listen / change with a way back / everything）与一键暂停
+- 支持渲染片段回听与盲听对比，导出混音、stems、MIDI 与响度检查
 
 ## 适用场景
 
-- 在对话中让助手迭代改进编曲：改一段→渲染试听→对比→保留或回滚
-- 让助手批量量化/人性化 MIDI 音符或对齐音频轨道节奏
-- 让助手分析混音的响度、频段与立体声像并做调整
-- 多人/多客户端编辑项目后按变更集撤销 AI 的改动
+- 用自然语言让助手在打开的 Cubase 工程里写旋律、编排、混音
+- 对多个编曲/混音版本做盲听对比并让助手执行选择
+- 导出混音、分轨与发行文件前做响度检查
 
 ## 场景标签
 
- · 领域:音乐制作/AI 工具集成
+ · 领域:音乐制作/AI 工具
 
 ## 证据(README 行号)
 
-> L3: An MCP server that runs **inside Cubase Pro 16** and edits the open project
-> L44: cubase-mcp is a VST3 plug-in that Cubase loads as an extension. It drives Cubase's own internal project and
-> L37:  `claude mcp add --scope user --transport http cubase-mcp http://127.0.0.1:7720/mcp`.
+> L9: Cubase MCP is an extension that runs inside Cubase 16. It works with the assistants you already use on your computer
+> L26: - **Cubase 16** — Pro, Artist or Elements (Expression Maps need Pro). Cubase 15 is
+> L169: Cubase MCP is a VST3 extension that Cubase loads as a Project Plug-in. It uses Cubase's own internal project and e
 
 ## 星数曲线
 
@@ -56,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-16 · 置信度 high · 依据 README sha `6a0835e724db` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-29 · 置信度 high · 依据 README sha `22f1e2b26da9` · [字段定义](../../DATASET.md)*

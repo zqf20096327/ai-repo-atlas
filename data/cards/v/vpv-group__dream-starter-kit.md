@@ -2,9 +2,9 @@
 
 ⭐ 12 · TypeScript · Apache-2.0 · 推送 2026-12-27 · [GitHub](https://github.com/vpv-group/dream-starter-kit) · [官网](https://meetdream.com/) · 组织维护
 
-**全栈 Web+iOS/Android 应用起步模板：认证、CMS、支付、推送、AI 助手一体**
+**全栈应用起步套件：Next.js+Expo 共用 Supabase 后端**
 
-基于 Turborepo 的 monorepo 起步模板，包含 Next.js Web 应用与 Expo 移动应用，共享一个 Supabase 后端（Postgres、Auth、行级安全、Storage、Edge Functions）。预置 Payload CMS 内容后台、Stripe 订阅支付（单一 Pro 计划）、Expo 推送通知、提醒 CRUD 参考实现，以及经 Vercel AI Gateway 调用 Claude 的 AI 助手（带鉴权、限流、token 上限）和远程 MCP 服务器（OAuth 2.1、仅员工可用）。需 Node 22 + pnpm 10 + Supabase CLI + Docker 本地运行，一键部署到 Vercel；自述为 BETA。
+一个 Turborepo monorepo 形式的 clone-and-ship 起步套件，包含共享同一 Supabase 后端（Postgres、Auth、RLS、Storage、Edge Functions）的 Next.js 网页应用与 Expo 移动应用。内置认证（邮箱/OAuth）、提醒 CRUD 参考实现、Payload CMS v3 内容后台、Stripe 计费核心、经 Vercel AI Gateway 接入 Claude 的限流 AI 助手、Expo 推送，以及一个远程 MCP 服务器用于以自然语言管理 CMS 和推送。提供一键部署到 Vercel、npm create 脚手架与模块安装命令，CI 覆盖 typecheck/lint/Vitest/Playwright 等质量门。
 
 ## 筛选速览
 
@@ -20,25 +20,26 @@
 
 ## 能力要点
 
-- Web 与移动端共享一套 Supabase 后端与 react-query 数据层
-- AI 助手经 Vercel AI Gateway 调用 Claude，模型 id 可在配置包中替换
-- 远程 MCP 服务器支持 Claude/ChatGPT/Cursor 等客户端自然语言管理 CMS 与推送
-- CI 中含类型检查、Vitest、RLS 隔离回归与 Playwright e2e 质量门禁
+- 一套 react-query hooks 同时驱动 web 与 native 的数据层
+- Stripe 计费核心（计划/优惠券/权益/幂等 webhook）预装
+- 远程 MCP 服务器：OAuth 2.1、staff-only，供 Claude/ChatGPT/Cursor 管理 CMS 与推送
+- pnpm mod add 一条命令安装可插拔模块
 
 ## 适用场景
 
-- 克隆后快速搭建带认证和支付的 SaaS 产品
-- 为内容型应用同时提供 Web 与 iOS/Android 客户端
-- 通过 AI 编码助手按 CLAUDE.md 中的流程逐功能扩展代码库
+- 快速起步一个带订阅计费的 SaaS 产品
+- 一套代码同时产出网页端和 iOS/Android 应用
+- 用 AI 编码助手按 CLAUDE.md 配方逐个添加功能
 
 ## 场景标签
 
- · 领域:全栈应用开发/SaaS 模板
+ · 领域:软件开发/应用脚手架
 
 ## 证据(README 行号)
 
-> L37: - **AI assistant** — Vercel AI SDK v6 → Claude through the AI Gateway, behind an
-> L41: - **A remote MCP server** — connect Claude, ChatGPT, Cursor, or any MCP client to
+> L5: A clone-and-ship starter: one **Turborepo** monorepo shipping a **Next.js web app**
+> L46: - **AI assistant** — Vercel AI SDK v6 → Claude through the AI Gateway, behind an
+> L50: - **A remote MCP server** — connect Claude, ChatGPT, Cursor, or any MCP client to
 
 ## 星数曲线
 
@@ -54,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-11-01 · 置信度 mid · 依据 README sha `5a445ead1859` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-29 · 置信度 high · 依据 README sha `0dc200a7e582` · [字段定义](../../DATASET.md)*

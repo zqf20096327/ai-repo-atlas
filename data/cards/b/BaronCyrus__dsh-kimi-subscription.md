@@ -2,9 +2,9 @@
 
 ⭐ 13 · JavaScript · MIT · 推送 2026-12-27 · [GitHub](https://github.com/BaronCyrus/dsh-kimi-subscription) · 个人维护 · 中文 README
 
-**DSH 插件：用 Kimi Code 订阅接入 DeepSeek Harness 并查看额度**
+**在 DeepSeek Harness 中接入 Kimi Code 订阅的社区插件**
 
-DeepSeek Harness（DSH）的社区插件，通过订阅 API Key 或设备登录（OAuth 自动刷新）连接 Kimi Code 订阅，在模型选择器中提供独立的 Kimi subscription 分组，不覆盖已有配置；支持国内站 kimi.com 与国际站 kimi.ai 两种站点、订阅网页搜索接管，并在设置页与输入框显示用量、重置时间与加量包余额。凭据由 DSH Host 管理，不通过浏览器 RPC 返回。需先安装 DeepSeek Harness 与有效的 Kimi Code 订阅。
+面向 DeepSeek Harness（DSH）桌面应用的插件，通过订阅 API Key 或设备登录（OAuth 自动刷新）连接 Kimi Code，把模型选择、订阅网页搜索与额度查询集成到 DSH 界面；凭据由 DSH Host 保管，订阅失败不切换到其他付费路由。以插件页填包名安装，也可经 GitHub Releases 下载 .tgz 离线安装或 git clone 本地开发；要求 DSH 0.4.0-rc.1 以上并搭配有效 Kimi Code 订阅，与 DeepSeek、Moonshot AI 无隶属关系。
 
 ## 筛选速览
 
@@ -20,16 +20,16 @@ DeepSeek Harness（DSH）的社区插件，通过订阅 API Key 或设备登录�
 
 ## 能力要点
 
-- 订阅 API Key 与 OAuth 设备登录两种连接方式，凭据由 DSH Host 管理
-- 独立 Kimi subscription 模型分组，不覆盖已有 kimi-coding 或 Open Platform 配置
-- 设置页与输入框展示额度、重置时间与加量包余额
-- 支持国内站 kimi.com 与国际站 kimi.ai 站点选择
+- 两种连接方式：订阅 API Key 或设备登录，OAuth 支持自动刷新
+- 区分国内站 kimi.com 与国际站 kimi.ai，凭据由 DSH Host 管理
+- 输入框显示 5h/7d/月度剩余额度，设置页展示用量与加量包余额
+- 独立分组选择模型，不覆盖已有 kimi-coding 或 Open Platform 配置
 
 ## 适用场景
 
-- 已有 Kimi Code 订阅，想在 DSH 里直接用订阅模型写代码
-- 在 DSH 输入框随时查看订阅额度余量
-- 在 DSH 中接管或路由网页搜索到 Kimi 搜索
+- 已有 Kimi Code 订阅，想在 DSH 里直接用该订阅写代码、查资料
+- 在 DSH 界面查看订阅额度与重置时间
+- 订阅与按量计费密钥分开管理，避免凭据混用
 
 ## 场景标签
 
@@ -39,7 +39,7 @@ DeepSeek Harness（DSH）的社区插件，通过订阅 API Key 或设备登录�
 
 > L7: **用 Kimi Code 订阅，在 DSH 里写代码、查资料、看额度。**
 > L10: 模型选择、网页搜索和额度查询集成在 DeepSeek Harness，无需另配 Open Platform 按量计费密钥。
-> L25: |**两种连接方式**|使用 Kimi Code 订阅 API Key，或在设置页发起设备登录；OAuth 支持自动刷新|
+> L114: 本项目是社区插件，与 DeepSeek、Moonshot AI 无隶属或背书关系。项目面向本人交互式使用；订阅适用范围请参阅 Kimi Code Community Guidelines。
 
 ## 星数曲线
 
@@ -55,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-11-20 · 置信度 high · 依据 README sha `3cd708e41200` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-29 · 置信度 mid · 依据 README sha `bbde6cc13f3c` · [字段定义](../../DATASET.md)*

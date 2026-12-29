@@ -2,9 +2,9 @@
 
 ⭐ 13 · Python · MIT · 推送 2026-12-27 · [GitHub](https://github.com/arielshakaramiro/hf-model-watcher) · 个人维护
 
-**每日自动收录 Hugging Face 新模型的目录：视觉/语音/印尼语 LLM**
+**为追踪 HF 新模型的人提供每日自动更新的分类模型目录**
 
-一个由 GitHub Actions 每日自动更新的 Hugging Face Hub 新模型目录仓库：按 Vision、Speech、LLM Indonesia 三个类别查询 Hub API，经过名称噪声过滤与早期热度过滤（3 赞或 500 下载）后追加到 CSV 目录，生成按点赞排序的每日报告并自动提交；目录含 model_id、任务、参数量、许可证、base_model、语言等字段，可直接以 pandas 读取原始 CSV；分类与过滤阈值可在 config.json 中自定义。不含模型推理功能，仅供检索与追踪。
+一个由 GitHub Actions 每日自动运行的 Hugging Face Hub 模型目录仓库：按 Vision、Speech、LLM Indonesia 三个类别查询 Hub API，经噪声过滤（名称正则、30 天时效、热度阈值）后将新模型追加到 CSV 目录，生成每日报告并自动提交。目录含 model_id、任务、参数量、许可证等字段，可通过 config.json 自定义类别与过滤阈值。使用方式为 fork 仓库或本地运行 Python 脚本。
 
 ## 筛选速览
 
@@ -20,16 +20,16 @@
 
 ## 能力要点
 
-- GitHub Actions 每日自动查询、过滤、追加 CSV 并自动提交
-- 三个类别：Vision、Speech、印尼语 LLM（按语言标签 id 全量收录）
-- CSV 目录含参数量/许可证/base_model/语言等结构化字段
-- config.json 可自定义分类、热度阈值、时效与排除正则
+- GitHub Actions 每日自动查询 Hub、过滤噪声、提交目录与报告
+- 三个类别：Vision、Speech、LLM Indonesia（按语言标签 id 全量收录）
+- CSV 目录字段含参数量、许可证、base_model、first_seen 等
+- config.json 可自定义类别、热度阈值、时效与排除正则
 
 ## 适用场景
 
-- 每日追踪 Hugging Face 上视觉、语音领域的新发布模型
-- 全量跟踪印尼语 NLP 生态的新模型发布
-- 用 pandas 读取 CSV 做模型生态的数据分析
+- 每日了解视觉/语音领域获得关注的新模型
+- 全量追踪带印尼语标签的新语言模型发布
+- 用 pandas 直接读取 CSV 做模型生态分析
 
 ## 场景标签
 
@@ -55,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-15 · 置信度 high · 依据 README sha `be274c49ce22` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-29 · 置信度 high · 依据 README sha `5c7a0d697ee1` · [字段定义](../../DATASET.md)*

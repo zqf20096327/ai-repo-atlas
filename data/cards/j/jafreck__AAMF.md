@@ -2,9 +2,9 @@
 
 ⭐ 13 · TypeScript · MIT · 推送 2026-12-27 · [GitHub](https://github.com/jafreck/AAMF) · 个人维护
 
-**协调多个编码 agent 完成大规模语言迁移的编排框架**
+**用自主编码 Agent 跨语言迁移遗留代码库的编排框架**
 
-AAMF（Autonomous Agent Migration Framework）是一个面向大规模代码语言迁移（如 C 到 Rust、Python 到 TypeScript）的 agent 编排框架，供需要迁移超出单个 agent 处理能力的代码库的团队使用。其机制包括：用 Lore（SCIP）对源码做结构化索引、在规划阶段构建 Unit 与 Task DAG、以独占文件写锁持续调度任务、对每个任务做语义审计，单元级运行 build/lint/test 并修复失败，全部检查点与发现记录在 14 表 SQLite 账本中，支持暂停、恢复、回退与重试。迁移结果不自动落到用户分支，需显式 export 发布。
+TypeScript 编写的代码库跨语言迁移编排工具：以加权 DAG 调度规划任务，planner/worker/reviewer 三角色 Agent 执行翻译，每个任务与修复以 Git 提交（结构化 trailer）落盘，9 表 SQLite 记录计划、遥测与检查点；支持选择性 undo/rewind/retry/replan，用 SCIP 索引与 MCP 符号检索定位代码，21 个内置语言适配器在 OS 受限沙箱中运行目标工具链并直接校验退出码。需要 Node.js ≥26、Git ≥2.38、各语言 SCIP 索引器及 Agent runtime CLI，也可用 replay 模式离线确定性重放。面向需要大规模语言迁移存量代码的开发团队。
 
 ## 筛选速览
 
@@ -12,33 +12,34 @@ AAMF（Autonomous Agent Migration Framework）是一个面向大规模代码语�
 |---|---|---|
 | AI 角色 | `ai-ecosystem` | LLM/agent 周边工具 |
 | 许可风险 | `permissive` | MIT |
-| 部署形态 | `desktop` | 安装包/桌面程序 |
+| 部署形态 | `library` | 以包/库形式分发 |
 | 模型依赖 | locked-api |  |
 | 硬件要求 | — | 无带数字的原话,不猜 |
-| 安装摩擦 | `low` | 无编译、无系统依赖或容器化 |
+| 安装摩擦 | `medium` | 含编译或系统依赖之一 |
 | 成熟度 | — | 结构信号不足 |
 
 ## 能力要点
 
-- 基于 SCIP 结构化索引与 Unit/Task DAG 的迁移规划与调度
-- 任务仅写代码，单元级 build/lint/test 验证与并行修复 agent 分区
-- 14 表 SQLite 账本记录检查点、门禁运行与越界编辑，支持 resume/rewind/retry
-- 已迁移 SQLite、zstd、lz4 三个 C 项目到 Rust，并附测试数与输出一致性数据
+- 确定性 DAG 编排：写锁与串行合并协调并发任务
+- Git 原生状态管理：undo/rewind 基于原生提交回放，保留兄弟提交
+- 21 个内置语言适配器，在 OS 受限沙箱内校验工具链退出码
+- React Flow 实时仪表盘与 SQLite 账本提供运行可观测性
 
 ## 适用场景
 
-- 把超出单个 agent 处理能力的大型 C 代码库迁移到 Rust
-- 在迁移过程中保留人工审查与接受控制
-- 迁移中断后从检查点恢复或回退到指定阶段
+- 把 TypeScript/Scala/Java 等遗留代码库批量迁移到目标语言
+- 迁移中断后从检查点恢复、选择性撤销某个任务或单元
+- 通过持久化 guidance 约束迁移策略并控制 token 预算
 
 ## 场景标签
 
-`多智能体` `编码 Agent` `Agent 框架` · 领域:Agent 开发
+`编码 Agent` `Agent 框架` · 领域:Agent 开发
 
 ## 证据(README 行号)
 
-> L13: AAMF is an agent orchestration framework for large-scale language migrations, such as C to Rust or Python to TypeSc
-> L64: - One supported provider runtime: **Copilot CLI** (`copilot`, the default), **Claude Code CLI** (`claude-code`), **
+> L3: AAMF migrates codebases between programming languages with deterministic orchestration, Git-native state management,
+> L9: - **3-role agents:** Only `planner`, `worker`, and `reviewer` roles exist, driven by one prompt builder (`buildPromp
+> L29: - **Agent runtime CLI** (`copilot`, `claude`, `dsh`, or `agy`), or `"runtime": "replay"` for deterministic offline 
 
 ## 星数曲线
 
@@ -54,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-26 · 置信度 high · 依据 README sha `982fd0e1ea16` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-29 · 置信度 high · 依据 README sha `0fe05f6755f7` · [字段定义](../../DATASET.md)*

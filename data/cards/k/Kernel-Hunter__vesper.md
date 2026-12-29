@@ -2,9 +2,9 @@
 
 ⭐ 13 · Python · MIT · 推送 2026-12-25 · [GitHub](https://github.com/Kernel-Hunter/vesper) · 个人维护 · 中文 README
 
-**终端与桌面的 AI 编码代理：计划、改码、自检、可撤销**
+**终端与桌面的开源编程 agent：读项目、改代码、跑测试、可撤销**
 
-Vesper 是运行在终端（附带 Electron 桌面应用）的 AI 编码代理：读取、搜索并编辑文件，经允许后运行命令，可在项目间移动会话。关键机制包括：先计划后执行的 plan 模式、多步任务的任务清单、编辑前备份支持 /undo 与 /checkpoints 回滚、/git 自动逐轮提交与 worktree 隔离并行会话、每次编辑后运行用户配置的检查命令（失败自动重试至三次）、跨会话记忆、会话保存与恢复。支持 17 个模型供应商或经 Ollama 使用本地模型。安装脚本自动带 uv 与 Python，无需管理员权限，支持每日自动更新。
+提供桌面应用与终端命令两种形态的编程 agent：读取项目、编辑文件、运行测试，每次改动前先请求确认，一条 undo 可回退变更并覆盖 git 仓库中的命令效果。支持 14 个云厂商（自带 key，含免费模型）与本地模型（Ollama、LM Studio 等），要求模型能调用工具。提供 diff 审查、规则与 auto-edit 沙箱模式（macOS/Linux bubblewrap）、上下文占用视图、插件与 MCP 支持，且兼容为 Claude Code 制作的插件。
 
 ## 筛选速览
 
@@ -12,7 +12,7 @@ Vesper 是运行在终端（附带 Electron 桌面应用）的 AI 编码代理�
 |---|---|---|
 | AI 角色 | `ai-native` | 本体是模型或模型工具 |
 | 许可风险 | `permissive` | MIT |
-| 部署形态 | `desktop` | 安装包/桌面程序 |
+| 部署形态 | `None` |  |
 | 模型依赖 | local-ok | 支持本地模型 |
 | 硬件要求 | — | 无带数字的原话,不猜 |
 | 安装摩擦 | `low` | 无编译、无系统依赖或容器化 |
@@ -20,17 +20,17 @@ Vesper 是运行在终端（附带 Electron 桌面应用）的 AI 编码代理�
 
 ## 能力要点
 
-- plan 模式 + 任务清单 + /undo、/rewind、/checkpoints 多层回滚
-- /git auto 每轮自动提交与 /git worktree 隔离并行会话
-- 每次编辑后运行检查命令，失败自动修复重试至三次
-- 17 个模型供应商，或经 Ollama 本地运行
+- 每次改动先确认，一条 undo 回退文件与命令变更
+- 14 个云厂商自带 key + Ollama/LM Studio 本地模型
+- auto-edit 模式下命令在沙箱运行（macOS/Linux bubblewrap）
+- 为 Claude Code 制作的插件、agents 与 MCP 服务器可在此使用
 
 ## 适用场景
 
-- 在终端里让 AI 定位并修复失败的测试
-- 并行开启多个会话改同一仓库且互不干扰
-- 让 AI 改完代码后自动跑测试并自我修复
-- 用本地模型离线进行编码辅助
+- 让 agent 定位并修复失败的测试
+- 从改动直接生成提交并开 pull request
+- 用本地模型在终端跑编程 agent
+- 从 Telegram、编辑器或定时任务调用 agent
 
 ## 场景标签
 
@@ -38,8 +38,9 @@ Vesper 是运行在终端（附带 Electron 桌面应用）的 AI 编码代理�
 
 ## 证据(README 行号)
 
-> L7: **An AI coding agent for your terminal, with a desktop app.**
-> L12: and see exactly what the agent did. Use it with 17 model providers, or local models through Ollama.
+> L7: **An open source coding agent for your desktop and your terminal, with any model you like.**
+> L9: Vesper reads your project, edits files and runs your tests. It asks before every change unless
+> L83: |OpenAI, Claude, Gemini, DeepSeek, Mistral, Groq, OpenRouter, Grok, Together AI, Fireworks AI, Cerebras, NVIDIA NIM
 
 ## 星数曲线
 
@@ -55,4 +56,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-10 · 置信度 mid · 依据 README sha `653ae4a11d64` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-29 · 置信度 high · 依据 README sha `5ae486b98b10` · [字段定义](../../DATASET.md)*

@@ -2,9 +2,9 @@
 
 ⭐ 13 · Rust · Apache-2.0 · 推送 2026-12-24 · [GitHub](https://github.com/arkavo-org/arkavo-edge) · 组织维护
 
-**本地优先的 Rust AI agent 编排工具：启动、组网、监控 agent**
+**给个人与小团队的本地优先 AI agent 组网与编排 CLI**
 
-面向个人与小团队的命令行 AI agent 运行时，Rust 编写。单命令零配置启动 agent，本机与局域网内 agent 经 mDNS 自动发现并组成 mesh；首次运行按设备下载本地模型（Gemma 4 E2B 路由 + 更大推理模型）。支持多供应商路由（OpenAI/Anthropic/Gemini/Kimi/DeepSeek/本地模型），本地推理经 llama.cpp。提供 SwarmKit 声明式多 agent 套件（每角色 TDF 属性释放策略）、硬预算控制、OpenTDF 端到端加密、MCP 工具集（代码搜索、安全扫描、测试运行、浏览器自动化）。RPC 端点暂未鉴权，需在可信网络运行或绑定 127.0.0.1；Windows 构建无本地推理后端。
+以 Rust 编写的命令行工具，用于在本地与局域网内启动、发现、连接和监控 AI agent：零配置运行后通过 mDNS 自动组网，提供 SwarmKit 声明式多角色套件（每角色独立 TDF 属性释放策略）、QR 码授权（DID:key）、预算控制与成本感知模型路由。首次运行按设备下载本地模型（经 llama.cpp），也可接云端 API。提供 macOS/Linux 安装包、Homebrew、deb、tar.gz 与 Windows zip；示例套件需克隆仓库使用。RPC 端点目前未做认证，需在可信网络运行。
 
 ## 筛选速览
 
@@ -20,26 +20,26 @@
 
 ## 能力要点
 
-- mDNS 自动发现组成本地 agent mesh，零配置启动
-- SwarmKit 声明式多 agent 套件，每角色独立 TDF 属性释放策略
-- 多供应商路由（OpenAI/Anthropic/Gemini/Kimi/DeepSeek）+ llama.cpp 本地模型
-- 内置 MCP 编码工具集：ripgrep 搜索、Semgrep/OSV/SBOM 扫描、多语言测试运行
+- mDNS 自动发现并在本地网络形成 agent mesh
+- SwarmKit 声明式多角色套件，逐角色 TDF 属性释放策略
+- 多 provider 路由（OpenAI、Anthropic、Gemini、Kimi、DeepSeek、本地模型）
+- 经 llama.cpp 运行本地边缘模型，含按设备选型与成本估算
 
 ## 适用场景
 
-- 在本机和局域网设备上快速跑起互相协作的 AI agent
-- 用声明式 kit 定义多角色 agent 流程并控制数据访问边界
-- 离线用本地 Gemma/Ministral 模型做 chat 与代码任务
+- 在本地多台设备间组网运行协作的多 agent 工作流
+- 用 SwarmKit 套件做代码评审、合规等角色分工任务
+- 离线或低预算环境下用本地模型跑 agent
 
 ## 场景标签
 
-`Agent 框架` `多智能体` · 领域:Agent 开发
+`模型网关` `多智能体` · 领域:Agent 开发
 
 ## 证据(README 行号)
 
 > L3: Instant, secure orchestration for AI agents—launch, mesh, and monitor in real time.
-> L83: - **Zero config:** Just run `arkavo`. Auto-naming, auto-routing, and auto-discovery between agents on the same mach
-> L89: Declarative multi-agent kits where each role declares its own TDF Attribute Release Policy. The orchestrator constr
+> L47: That's it. No configuration files, no setup. Agents on the local network auto-discover via mDNS and form a mesh.
+> L106: - Multi-provider routing (OpenAI, Anthropic, Gemini, Kimi, DeepSeek, local models)
 
 ## 星数曲线
 
@@ -55,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-11-01 · 置信度 high · 依据 README sha `b65dda010a98` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-29 · 置信度 high · 依据 README sha `5cdecee23581` · [字段定义](../../DATASET.md)*

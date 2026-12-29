@@ -2,9 +2,9 @@
 
 ⭐ 13 · Python · MIT · 推送 2026-12-26 · [GitHub](https://github.com/xiaomaozjj666/web-crawler) · [官网](https://xiaomaozjj666.github.io/web-crawler/) · 个人维护 · 中文 README
 
-**面向开发者的隐身网页采集与授权安全测试工具集**
+**给开发者的隐身网页采集库：自适应选择器、TLS 隐身与 JS 逆向**
 
-Scrapling 风格的 Python 爬虫库，核心能力包括：基于 lxml 的自适应选择器（站点改版后可凭指纹重定位元素）、curl_cffi 重放浏览器 TLS/JA3 指纹的隐身 HTTP、Playwright JS 渲染、回调式 Spider 框架（重试、去重、robots、限速、缓存、管道）。AI 部分提供 AIExtractor 自然语言转选择器、DeepSeek 驱动的 JS 逆向 Agent、图片验证码识别与 pentest 侦察子包。默认拒绝私网目标以防 SSRF，仅限授权用途。经 PyPI 以 stealth-web-crawler 安装。
+面向开发者的 Python 网页采集与安全研究工具集。核心为基于 lxml 的自适应解析器（站点改版后按元素指纹重新定位）、curl_cffi 的 TLS/JA3 指纹隐身 HTTP、Playwright/Chromium JS 渲染，以及回调式 Spider 框架（去重、重试、robots.txt、AIMD 自适应并发）。AI 部分包括自然语言转 CSS 选择器的 AIExtractor、基于 Camoufox 与 DeepSeek 的 JS 逆向 Agent、图片验证码求解链（ddddocr→模板匹配→视觉 LLM）。提供本地 Web UI、Windows 桌面程序、MCP 服务与 Docker 接入；默认全入口 SSRF 防护，仅限授权用途。
 
 ## 筛选速览
 
@@ -12,34 +12,35 @@ Scrapling 风格的 Python 爬虫库，核心能力包括：基于 lxml 的自�
 |---|---|---|
 | AI 角色 | `ai-enhanced` | 去掉 AI 部分产品仍成立 |
 | 许可风险 | `permissive` | MIT |
-| 部署形态 | `self-host` | docker 或自建部署 |
-| 模型依赖 | locked-api |  |
+| 部署形态 | `desktop` | 安装包/桌面程序 |
+| 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |
 | 安装摩擦 | `low` | 无编译、无系统依赖或容器化 |
 | 成熟度 | — | 结构信号不足 |
 
 ## 能力要点
 
-- 自适应选择器：指纹保存与结构相似度重定位
-- curl_cffi 重放 TLS/JA3 指纹，缺失时降级 httpx
-- JS 逆向 Agent：观察-思考-行动循环 + MCP/Web UI/CLI 三入口
-- 默认 SSRF 防护：拒绝私网/环回/云元数据目标
+- lxml 自适应选择器：站点改版后按保存的指纹重新定位元素
+- curl_cffi 重放浏览器 TLS/JA3 指纹，缺失时降级 httpx
+- JS 逆向 Agent：观察-思考-行动循环注入 JS Hook 并由 LLM 反混淆签名算法
+- 验证码求解按 ddddocr→numpy 模板匹配→LLM Vision 降级，处理 hCaptcha/reCAPTCHA/GeeTest
 
 ## 适用场景
 
-- 对已授权目标做反爬环境下的数据采集与字段提取
-- 逆向研究目标站点的前端加密与签名逻辑
-- 对自有资产做端口/路径/子域等授权渗透侦察
+- 对自己拥有或已授权的站点做隐身数据采集
+- 站点改版后无需重写选择器，靠指纹自动重定位
+- 逆向目标站点的加密参数与签名算法
+- 把网页正文提取为 Markdown 作为 LLM 输入
 
 ## 场景标签
 
-`网页抓取` `网络安全` · 领域:效率与自动化
+`网页抓取` `浏览器自动化` · 领域:效率与自动化
 
 ## 证据(README 行号)
 
-> L12: Scrapling 风格的隐身网页爬虫库：**自适应选择器**、**TLS 指纹隐身 HTTP**、**JS 渲染**与**回调式 Spider 框架**，另附一套应用层资源下载器与本地 Web UI。
-> L82: - **JS 逆向 Agent** — `ReverseAgent` 通过 **观察 → 思考 → 行动** 循环（`CamoufoxFetcher` + DeepSeek-V4.1-Flash）逆向目标站点的加密逻辑：注入 JS
-> L102: 本库是**面向开发者的隐身网页采集与安全研究工具集**，把两套能力放在同一个包里，方便做端到端的研究与自动化：
+> L13: Scrapling 风格的隐身网页爬虫库：**自适应选择器**、**TLS 指纹隐身 HTTP**、**JS 渲染**与**回调式 Spider 框架**，另附一套应用层资源下载器与本地 Web UI。
+> L124: 本库是**面向开发者的隐身网页采集与安全研究工具集**，把两套能力放在同一个包里，方便做端到端的研究与自动化：
+> L104: - **JS 逆向 Agent** — `ReverseAgent` 通过 **观察 → 思考 → 行动** 循环（`CamoufoxFetcher` + DeepSeek-V4.1-Flash）逆向目标站点的加密逻辑：注入 J
 
 ## 星数曲线
 
@@ -55,4 +56,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-11-18 · 置信度 mid · 依据 README sha `7aaaf15d558a` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-29 · 置信度 mid · 依据 README sha `9c49318c085e` · [字段定义](../../DATASET.md)*

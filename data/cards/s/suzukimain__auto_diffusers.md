@@ -2,9 +2,9 @@
 
 ⭐ 12 · Python · Apache-2.0 · 推送 2026-11-17 · [GitHub](https://github.com/suzukimain/auto_diffusers) · 个人维护
 
-**给开发者的 diffusers 增强库：按关键词搜索并加载 HF/Civitai 模型**
+**为 diffusers 增加从 Hugging Face 与 Civitai 搜索下载模型的能力**
 
-在 Hugging Face diffusers 之上封装的 Python 库，提供 EasyPipelineForText2Image 等接口：按关键词、URL 或本地路径搜索 Hugging Face 与 Civitai 上的 Checkpoint、LoRA、TextualInversion、Controlnet 等模型，支持按 base_model 标签（SD 1.5/SD 3.5/SDXL）过滤，自动下载并加载进 pipeline，也可单独调用 search_civitai/search_huggingface 检索元数据；可自动加载 LoRA 与 TextualInversion。README 记录了 Civitai API 规格变更导致的检索精度下降问题及临时规避措施，部分模型可能搜不到。以 pip 包分发，Apache-2.0 许可。
+一个 Python 库，扩展 diffusers 的功能：通过关键词、URL 或本地路径在 Hugging Face 与 Civitai 上搜索模型（Checkpoint、LoRA、TextualInversion、ControlNet 等类型），下载并直接加载到 pipeline，如 EasyPipelineForText2Image 与 auto_load_lora_weights。支持缓存目录、断点续传、dtype 覆盖与 API token 认证。以 pip 安装，Apache-2.0 许可，被列入 Hugging Face Diffusers Community Projects 文档。
 
 ## 筛选速览
 
@@ -20,16 +20,16 @@
 
 ## 能力要点
 
-- EasyPipeline 按关键词/URL/路径搜索并加载 Hugging Face 与 Civitai 模型
-- 支持 Checkpoint、LoRA、TextualInversion、Controlnet 等模型类型与 base_model 过滤
-- auto_load_lora_weights / auto_load_textual_inversion 自动加载组件
-- 搜索 API 出错时可通过 token 认证与 skip_error 规避
+- 从 Hugging Face 与 Civitai 按关键词/URL/路径搜索模型
+- 搜索结果直接加载为 pipeline 并可自动加载 LoRA 与 TextualInversion
+- 支持缓存、断点续传、force_download 与 token 认证
+- 被列入 Hugging Face Diffusers Community Projects 文档
 
 ## 适用场景
 
-- 在文生图脚本里按模型名关键词直接搜索并加载权重
-- 从 Civitai 检索 LoRA 或负面提示词嵌入并自动挂载到 pipeline
-- 按 SD 1.5/SDXL 等底模标签筛选兼容的模型资源
+- 为文生图 pipeline 快速查找并加载 Civitai 上的 LoRA
+- 按模型类型与基础模型标签（SD 1.5/SDXL）过滤搜索结果
+- 在代码中以编程方式下载 diffusers 格式或单文件 checkpoint
 
 ## 场景标签
 
@@ -54,4 +54,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-10-31 · 置信度 high · 依据 README sha `eed0adeb66aa` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-29 · 置信度 high · 依据 README sha `f21c0927b7f0` · [字段定义](../../DATASET.md)*

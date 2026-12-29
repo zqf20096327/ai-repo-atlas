@@ -2,9 +2,9 @@
 
 ⭐ 12 · C++ · GPL-3.0 · 推送 2026-12-15 · [GitHub](https://github.com/yak1234/toska) · 个人维护
 
-**给画师的内置 AI Agent 绘画工具（Krita 分支）**
+**给数字绘画者的 Krita 分支：AI 画师逐步代笔作画**
 
-基于 Krita master（Qt 6）的独立分支，把一个 AI 画手嵌入面板对话中：Agent 每次画一笔实质性的笔触（可整层撤销），用户逐条保留或纠错；规划器读参考图拆分步骤，画手与准备工人并行推进，审阅者在独立会话中对照计划评判结果，另有快速视觉模型即时检查每轮笔触。支持命名区域限位绘制、参考图任务标注、可选的 AI 生成素材。另提供 MCP 服务器供编码 agent 驱动。当前为 pre-alpha，仅支持 Apple silicon macOS，需 API key。
+基于 Krita master（Qt 6）的分叉，内置 AI 画师：用户在面板中对话，Agent 每次在可撤销图层上落一笔实质性画步，由用户决定保留或改正；规划器分解参考图为步骤，画师逐步执行，视觉模型逐笔检查、评审者以新会话对照计划评审。引擎层增加笔压/倾斜、背景笔画任务与命名区域。当前为 pre-alpha，构建与运行环境为 macOS Apple silicon，需所选画师模型的 API key，从 Releases 下载签名安装包或自行源码编译。
 
 ## 筛选速览
 
@@ -20,16 +20,17 @@
 
 ## 能力要点
 
-- Ask/Plan/Agent/Autopilot 四档交互，每步可整体撤销
-- 带任务标注的参考图系统（构图/配色/人物相似度等）
-- 审阅者+快速视觉模型双重自检，可撤销变差的笔触
-- MCP 服务器让 Claude Code 等编码 agent 以同样方式驱动
+- Ask/Plan/Agent/Autopilot 四种模式，每步画笔可整体撤销
+- 参考图按用途分类（构图/角色相似度/配色等）参与规划
+- 视觉模型逐笔自检，评审会话对照计划给出证据
+- MCP 服务器允许 Claude Code 等编程 Agent 驱动
 
 ## 适用场景
 
-- 在 Krita 流程中让 AI 分步画到指定区域
-- 用参考图约束人物相似度与配色逐步成画
-- 让编码 agent 通过 MCP 驱动画布操作
+- 与 AI 画师协作，逐笔决定保留或修正来创作数字绘画
+- 给参考图指定用途（构图/角色相似度/配色），让 Agent 按计划分步作画
+- 限定只在天空中作画等区域化绘制任务
+- 通过 MCP 让编程 Agent 自动驱动绘画流程做测试
 
 ## 场景标签
 
@@ -38,7 +39,8 @@
 ## 证据(README 行号)
 
 > L5: **Agentic painting inside Krita.** Toska is a fork of Krita (master, Qt 6) with an AI painter built in.
-> L26: - **It checks its own work.** A vision model looks at each pass as it lands and undoes one that made the painting w
+> L20: - **Ask, Plan, Agent and Autopilot.** Ask and Plan only talk. Agent makes one substantial move per message (a whole
+> L48: The agents run beside it in a companion app built on Agent Pi, an open-source agent framework. Each chat has a stud
 
 ## 星数曲线
 
@@ -54,4 +56,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-11-19 · 置信度 high · 依据 README sha `7467297e804f` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-29 · 置信度 high · 依据 README sha `09dc56dffe04` · [字段定义](../../DATASET.md)*

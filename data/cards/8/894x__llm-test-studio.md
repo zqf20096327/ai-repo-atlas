@@ -2,9 +2,9 @@
 
 ⭐ 14 · Go · Apache-2.0 · 推送 2026-12-21 · [GitHub](https://github.com/894x/llm-test-studio) · 个人维护 · 中文 README
 
-**LLM API 测试与基准工具：验证兼容性、压测并对比渠道**
+**面向开发者的 LLM API 测试与基准工具：验证网关与渠道**
 
-开源的 LLM API 测试与基准工具，含桌面应用与 Go CLI 两种形态。功能覆盖 OpenAI 兼容 Chat Completions 的兼容性校验（SSE 流式、tool calls、结构化输出、多模态输入、token 用量与错误）、固定并发与开环负载压测（TTFT/TPOT/吞吐/SLA 指标）、同一逻辑模型跨渠道的报告对比（2–16 份报告对基线），以及基于 Inspect AI 的 GSM8K/AIME/MMLU-Pro 数据集评测。测试用例以文件形式组织，运行报告存于本地 SQLite，渠道密钥存于操作系统凭据库。Windows/macOS 提供安装包，CLI 支持自动化回归输出 JSON/JSONL。
+提供桌面应用与 Go CLI 两种形态的 LLM API 测试工具：验证 OpenAI 兼容接口的请求参数、SSE 流式、工具调用、结构化输出与错误处理；支持固定并发与开环负载测试，测量 TTFT、TPOT、吞吐与 SLA；可将同一逻辑模型映射到多个渠道并对 2-16 份报告做基线对比；内置 Seedance、Wan、MiniMax 视频 API 测试套件；数据评测依赖 Inspect AI 与 uv 准备的 Python 环境。报告支持 JSON/HTML/PNG/PDF 导出，运行历史存于本地 SQLite。
 
 ## 筛选速览
 
@@ -20,16 +20,17 @@
 
 ## 能力要点
 
-- OpenAI 兼容 API 兼容性校验：SSE、tool calls、结构化输出、多模态、token 用量
-- 负载测试输出 TTFT、TPOT、吞吐与 SLA 失败指标
-- 同一逻辑模型跨渠道的报告对比与基线比对
-- 基于 Inspect AI 的本地数据集评测（GSM8K、AIME、MMLU-Pro）
+- OpenAI 兼容 API 兼容性验证：SSE、工具调用、多模态、token 用量
+- 负载测试测量 TTFT/TPOT/吞吐并支持 SLA 阈值判定
+- 多渠道同模型的功能与性能报告对比（2-16 份对基线）
+- 桌面与 CLI 共享 Go 运行时，Case/Suite/Plan 文件化管理
 
 ## 适用场景
 
-- 为自建或第三方 LLM 网关做 API 兼容性回归检查
-- 对同一模型的不同供应商渠道做延迟与吞吐对比
-- 压测端点并检查 TTFT 与 SLA 违约情况
+- 测试自定义 Base URL 的 OpenAI 兼容网关连通性与功能
+- 对比多个渠道服务同一逻辑模型的表现差异
+- 用 CLI 做 API 自动化回归检查
+- 跑 GSM8K/MMLU-Pro 等数据集评测并查看逐样本分数
 
 ## 场景标签
 
@@ -38,8 +39,8 @@
 ## 证据(README 行号)
 
 > L5:  Open-source LLM API testing and benchmarking.
-> L7:  and compare performance across AI gateways, model providers, and self-hosted endpoints.
-> L30: - **LLM dataset evaluation.** Run local Inspect AI evaluations on datasets such as GSM8K, AIME, and MMLU-Pro. Read 
+> L27: - **LLM load testing.** Run single requests, fixed concurrency, or open-loop requests per second. Measure end-to-en
+> L28: - **AI gateway and provider comparison.** Run the same test plan for one logical model across channels, then compar
 
 ## 星数曲线
 
@@ -55,4 +56,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-08 · 置信度 high · 依据 README sha `f3436e873df2` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-29 · 置信度 high · 依据 README sha `6ea1228934b6` · [字段定义](../../DATASET.md)*

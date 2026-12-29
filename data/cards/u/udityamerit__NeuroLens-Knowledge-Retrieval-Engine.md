@@ -2,9 +2,9 @@
 
 ⭐ 12 · Python · MIT · 推送 2026-12-04 · [GitHub](https://github.com/udityamerit/NeuroLens-Knowledge-Retrieval-Engine) · [官网](https://udityamerit.github.io/NeuroLens-Knowledge-Retrieval-Engine/) · 个人维护
 
-**双架构文档 RAG 问答平台：浏览器端或 FastAPI+FAISS 后端**
+**多组织私有知识库 RAG 平台：传文档提问并返回带引用的回答**
 
-Document RAG 问答应用，提供两种执行模式：零后端的浏览器端独立模式（PDF.js 解析、Mammoth DOCX 提取、BM25 多文档公平轮转检索、IndexedDB 持久化，可部署到 GitHub Pages），以及 FastAPI + SentenceTransformers(all-MiniLM-L6-v2) + FAISS 的全栈模式做稠密语义检索。LLM 接入 Groq 免费模型（默认 qwen）、OpenAI、Hugging Face 端点；支持 KaTeX 数学渲染、语音输入输出（ElevenLabs/Web Speech）、摄像头 OCR。API key 存储于浏览器本地。
+由 FastAPI 后端与 React 前端组成的多组织 RAG 平台：团队可上传 PDF、DOCX、PPTX、图片、音视频及网页构建私有知识库，提问时检索相关段落交给 LLM，返回带引用来源的回答。检索采用 FAISS 向量与 BM25 混合搜索加 RRF 融合，并设相关性门槛。内置多租户隔离、OAuth SSO、角色管理、提示注入防护与配额限制。部署需 Python 3.12 与 Node.js 20+，LLM 密钥需自备。
 
 ## 筛选速览
 
@@ -12,34 +12,33 @@ Document RAG 问答应用，提供两种执行模式：零后端的浏览器端�
 |---|---|---|
 | AI 角色 | `ai-native` | 本体是模型或模型工具 |
 | 许可风险 | `permissive` | MIT |
-| 部署形态 | `library` | 以包/库形式分发 |
-| 模型依赖 | locked-api |  |
+| 部署形态 | `self-host` | docker 或自建部署 |
+| 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |
 | 安装摩擦 | `low` | 无编译、无系统依赖或容器化 |
 | 成熟度 | — | 结构信号不足 |
 
 ## 能力要点
 
-- 浏览器端零后端模式：PDF/DOCX 解析、BM25 检索、IndexedDB 持久化全在客户端
-- 多文档公平轮转检索与动态上下文配额，避免长文档淹没短文档
-- KaTeX 完整 LaTeX 数学渲染（含文档预览内公式）
-- 双 TTS 引擎（ElevenLabs + Web Speech 回退）与摄像头 OCR
+- FAISS 向量 + BM25 混合检索，RRF 融合并设相关性门槛
+- 回答仅展示答案实际引用的文档来源
+- 支持扫描 PDF 与图片的视觉模型 OCR、音视频 Whisper 转录
+- 多组织数据隔离、SSO 登录与提示注入防护
 
 ## 适用场景
 
-- 上传多个 PDF/DOCX 文档做跨文档问答与摘要对比
-- 无后端静态托管（GitHub Pages）下运行本地知识库问答
-- 含数学公式的学术文档问答与朗读
+- 团队内部文档问答，回答附引用来源
+- 为不同客户/部门搭建互相隔离的知识库
+- 将扫描件、音视频和网页一并纳入可检索库
 
 ## 场景标签
 
-`文档问答` · 领域:知识与检索
+`文档问答` `RAG` `知识库管理` · 领域:知识与检索
 
 ## 证据(README 行号)
 
-> L19: **NeuroLens** is a high-performance Document Retrieval-Augmented Generation (RAG) platform designed to ingest, inde
-> L22: 1. **Zero-Backend Standalone Mode (Browser-Native)**: Runs 100% inside your web browser (ideal for GitHub Pages / s
-> L23: 2. **Full-Stack Hybrid Mode (FastAPI + FAISS)**: High-throughput Python server leveraging SentenceTransformers (`al
+> L17: NeuroLens lets a team build a private knowledge base and chat with it. Each **organisation** has its own library of
+> L20: **cites the documents it used**.
 
 ## 星数曲线
 
@@ -55,4 +54,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-10-31 · 置信度 high · 依据 README sha `1ceaf8ddc684` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-29 · 置信度 mid · 依据 README sha `a5d3542ccca1` · [字段定义](../../DATASET.md)*

@@ -1,10 +1,10 @@
 # tacshi/Leaflet
 
-⭐ 13 · Go · MIT · 推送 2026-12-26 · [GitHub](https://github.com/tacshi/Leaflet) · [官网](https://leaflet.capyvibe.app) · 个人维护
+⭐ 13 · Go · MIT · 推送 2026-12-26 · [GitHub](https://github.com/tacshi/Leaflet) · [官网](https://leaflet.capyvibe.app) · 个人维护 · 中文 README
 
-**人们与 AI agent 共同编辑文档的原生多端笔记应用**
+**人与 AI agent 共写文档的原生跨平台笔记应用**
 
-以块为单位的笔记应用，覆盖 macOS、Windows、iPhone 和 iPad，将笔记、规格说明与会议记录存为块页面。AI 方面：内置 inline/选区/侧栏/评论四种方式调用 agent，编辑以经过校验的工具调用流式写入页面并作为一步撤销；支持 OpenAI 兼容端点、云与本地模型，外部 agent 通过 `leaflet mcp` 服务器读写页面。数据先存本机 SQLite，经 iCloud Drive 或 Supabase 同步，离线可用。以 MIT 许可开源，App Store 同时分发 iOS 版。
+以块为单位组织笔记、规格与会议记录的本地优先应用，覆盖 Mac、Windows、iPhone 与 iPad，数据先存本地 SQLite，经 iCloud Drive 或 Supabase 服务器同步。AI 部分：可在行内、选中、侧栏或评论中唤起 agent，编辑以经验证的 `read_page`/`insert_blocks` 等工具调用形式流式写入并合并为一步撤销；支持工作区级 agent、视频字幕读取、网页搜索，并可经 `leaflet mcp` 让 Claude Code、Codex 等外部 agent 操作页面。离线可用本地模型服务器运行 agent。
 
 ## 筛选速览
 
@@ -20,17 +20,17 @@
 
 ## 能力要点
 
-- agent 编辑以 validated tool call 形式流式写入，作为单步撤销
-- 支持 OpenAI 兼容端点及 Ollama/LM Studio/llama.cpp/vLLM 本地服务器，可离线运行 agent
-- `leaflet mcp` stdio 服务器与 `leaflet` CLI 供外部 agent 和脚本读写页面
-- 离线优先：本地 SQLite 存储，iCloud Drive 或 Supabase 同步，块级合并
+- agent 编辑以验证工具调用流式写入，合并为单步可撤销操作
+- OpenAI 兼容提供商预设与本地服务器（Ollama/LM Studio/llama.cpp/vLLM）
+- 经 MCP 向 Claude Code、Codex、Cursor 等外部 agent 开放页面
+- 离线优先：本地 SQLite 存储，iCloud Drive 或 Supabase 同步
 
 ## 适用场景
 
-- 在笔记页面中让 AI agent 读取并编辑文档，且可整体撤销
-- 用 Claude Code/Codex 等外部 agent 通过 MCP 管理我的页面
-- 无网络或无 API key 环境下用本地模型运行 agent
-- 会议录音转写为带时间戳的笔记并与音频联动播放
+- 与 AI 协作撰写规格文档与会议记录
+- 让外部 agent 通过 MCP 读写我的笔记页面
+- 无网络时用本地模型继续编辑与运行 agent
+- 录音转写并逐行命名说话人
 
 ## 场景标签
 
@@ -38,9 +38,9 @@
 
 ## 证据(README 行号)
 
-> L5:  A native app for Mac, Windows, iPhone and iPad where people and AI agents write living documents together.
 > L23: Leaflet keeps your notes, specs and meeting records as pages of blocks, and
-> L97: - Any OpenAI-compatible provider: presets for OpenAI, Claude, xAI,
+> L84: - Ask an agent inline with `@agent`, from a selection, in the side chat or
+> L126: - Agents outside the app, such as Claude Code, Codex and Cursor, work on
 
 ## 星数曲线
 
@@ -56,4 +56,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-11-20 · 置信度 high · 依据 README sha `adad09d6b8da` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-29 · 置信度 high · 依据 README sha `cae8e7f8957e` · [字段定义](../../DATASET.md)*

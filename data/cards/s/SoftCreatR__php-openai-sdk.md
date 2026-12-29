@@ -1,10 +1,10 @@
 # SoftCreatR/php-openai-sdk
 
-⭐ 13 · PHP · ISC · 推送 2026-12-04 · [GitHub](https://github.com/SoftCreatR/php-openai-sdk) · [官网](https://packagist.org/packages/softcreatr/php-openai-sdk) · 个人维护
+⭐ 13 · PHP · ISC · 推送 2026-12-04 · [GitHub](https://github.com/SoftCreatR/php-openai-sdk) · [官网](https://packagist.org/packages/softcreatr/php-openai-sdk) · 组织维护
 
-**PHP 开发者的 OpenAI API 客户端 SDK**
+**为 PHP 开发者提供的 OpenAI API 接入 SDK**
 
-基于 PSR-17/PSR-18 接口的 OpenAI API PHP 客户端，仅依赖 PSR 接口，可搭配 Guzzle 等任何合规实现。覆盖 Responses API、beta Agents API、SSE 流式（支持分块/CRLF/注释/[DONE]）、流式 multipart 上传、结构化异常（保留原始响应、状态码与 x-request-id）、webhook 签名验证（支持密钥轮换期间多签名）。提供每个 SDK 方法的 PHP 示例与庞大的方法目录（含组织/项目管理端点），需 PHP 8.1+ 与 JSON 扩展，通过 composer 安装。
+基于 PSR-17/PSR-18 接口的轻量 PHP 客户端库，用于接入 OpenAI API。要求 PHP 8.1+、PSR-17 工厂与 PSR-18 HTTP 客户端（默认示例用 Guzzle）。提供 Responses API、Agents API 等全部端点方法的封装，支持 SSE 流式回调、流式 multipart 上传、结构化错误（OpenAIException 保留状态码与 x-request-id）、PSR-7 原始响应与可选 DTO 包装（ModelResponse/JsonResponse）、webhook 签名校验（含密钥轮换多签名与 300 秒重放容差）。方法目录跟随当前 OpenAI API 参考，已移除部分遗留 beta 路由。
 
 ## 筛选速览
 
@@ -20,25 +20,27 @@
 
 ## 能力要点
 
-- 仅依赖 PSR-17/PSR-18 接口，HTTP 实现可替换
-- SSE 流式解码支持任意分块、CRLF/LF、注释与 [DONE]
-- webhook 签名验证支持密钥轮换的多 v1 签名
-- 每个暴露的 SDK 方法均附带可运行示例
+- 覆盖当前 OpenAI API 参考的端点方法目录，自动附加 Agents beta 头
+- SSE 流式解码支持任意分块、CRLF/LF 分隔与 [DONE] 帧
+- 可选 ResponseContract 包装：toArray/getRawBody/getRequestId 与 DTO
+- webhook 签名校验支持密钥轮换期间的多个 v1 签名
 
 ## 适用场景
 
-- 在 PHP 项目中接入 OpenAI Responses/Agents API
-- 处理 SSE 流式输出与 multipart 文件上传
-- 验证 OpenAI webhook 请求签名
+- 在 PHP 项目中调用 GPT、嵌入、文件上传等 OpenAI 端点
+- 用 SSE 回调实现流式输出到 PHP 应用
+- 在服务端校验 OpenAI webhook 请求签名
+- 通过 Agents API 管理会话、artifacts 与定时自动化
 
 ## 场景标签
 
- · 领域:LLM 基础设施/API 客户端
+ · 领域:AI 开发工具/SDK
 
 ## 证据(README 行号)
 
 > L8: A lightweight, underrated PSR-17/PSR-18 client for the current OpenAI API, with
-> L42: The Responses API is the default interface for direct model requests, built-in tools, and stateful workflows.
+> L20: Guzzle is used below because it provides both the PSR-17 factories and PSR-18 client implementation. The SDK itself
+> L246: The catalog follows the current OpenAI API reference. Evals and
 
 ## 星数曲线
 
@@ -54,4 +56,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-10-31 · 置信度 high · 依据 README sha `4b9442d3051c` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-29 · 置信度 high · 依据 README sha `3fc740f8fa5b` · [字段定义](../../DATASET.md)*

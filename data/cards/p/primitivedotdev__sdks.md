@@ -2,9 +2,9 @@
 
 ⭐ 13 · TypeScript · MIT · 推送 2026-12-23 · [GitHub](https://github.com/primitivedotdev/sdks) · [官网](https://www.primitive.dev/) · 组织维护
 
-**面向 AI agent 的邮件平台 Primitive 官方多语言 SDK 与 CLI**
+**为 AI agent 提供 email 收发基础设施的 TypeScript SDK 与 CLI**
 
-Primitive（收发邮件平台，面向 AI agent）官方 SDK 的 monorepo，由 OpenAPI 规范生成，提供 Node.js、Python、Go 三个语言版本及 primitive CLI。核心工作流为：接收入站邮件、读取规范化邮件对象、同步发送/回复/转发。各 SDK 附带非托管 x402 支付客户端（USDC、base/base-sepolia 网络，密钥不离开调用方），并保留 webhook 验证、生成 HTTP 包、Primitive Memories KV、原始 MIME 解析等低层接口。面向在 primitive.dev 上构建邮件自动化的开发者。
+Primitive 是面向 AI agent 的入站/出站 email 平台，本仓库是其官方 TypeScript/Node.js SDK 与 primitive CLI 的 monorepo，代码从 OpenAPI 规范生成。默认工作流为：接收入站邮件、检查规范化邮件对象、同步执行发送/回复/转发。高级接口包含 webhook 验证与解析、生成的 HTTP API 客户端、Memories 键值操作、原始 MIME 解析等。其他语言用户可直接调用 REST API 或从 OpenAPI 规范自行生成类型化客户端。
 
 ## 筛选速览
 
@@ -20,25 +20,25 @@ Primitive（收发邮件平台，面向 AI agent）官方 SDK 的 monorepo，由
 
 ## 能力要点
 
-- 三语言 SDK（npm/pip/go get 安装）+ primitive CLI
-- 默认收发工作流：receive/client/send/reply/forward
-- 非托管 x402 支付客户端（USDC，base 与 base-sepolia）
-- 低层接口：webhook 验证、OpenAPI 导出、MIME 解析、Memories KV
+- 从 OpenAPI 规范生成的官方 TypeScript/Node.js SDK 与 CLI
+- receive/client/send/reply/forward 的默认邮件工作流
+- webhook 验证/解析助手与原始 MIME 解析等高级接口
+- 提供 Claude 与 ChatGPT 可连接的 MCP server
 
 ## 适用场景
 
-- 为 AI agent 接入邮件收发与回复转发能力
-- 在 agent 间发起 USDC x402 支付请求与结算
-- 通过 MCP server（Claude & ChatGPT connector）或 CLI 操作邮件
+- 让 AI agent 通过 SDK 收发和处理邮件
+- 为 agent 工作流集成 webhook 与邮件解析
+- 用 CLI 管理和调试 Primitive 邮件平台
 
 ## 场景标签
 
- · 领域:开发者工具/邮件基础设施
+ · 领域:AI agent 基础设施/邮件 API
 
 ## 证据(README 行号)
 
-> L7: Primitive is an inbound and outbound email platform. The SDKs are centered on a
-> L104: Everything for building on primitive.dev, the email API for AI agents:
+> L7: Primitive is an inbound and outbound email platform. The SDK is centered on a
+> L92: Everything for building on primitive.dev, the email API for AI agents:
 
 ## 星数曲线
 
@@ -54,4 +54,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-11-01 · 置信度 high · 依据 README sha `27e003168869` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-29 · 置信度 high · 依据 README sha `35a2c9d1ba69` · [字段定义](../../DATASET.md)*

@@ -2,9 +2,9 @@
 
 ⭐ 17 · Zig · Apache-2.0 · 推送 2026-12-23 · [GitHub](https://github.com/lightpanda-io/zenai) · 组织维护
 
-**Zig 编写的多 AI API 客户端库：统一接口访问 LLM/搜索/判断模型**
+**Zig 开发者的 AI API 客户端库：统一接入多家 LLM 与搜索 API**
 
-从官方 Go SDK 移植的 Zig 客户端库，供 Zig 开发者接入 AI 服务。LLM 部分覆盖 Google Gemini（Developer API 与 Vertex AI 两种模式）、OpenAI 及任意 OpenAI 兼容端点（本地 Ollama、llama.cpp、LLMD，托管 Mistral、xAI，网关 OpenRouter、Vercel 等）、Anthropic、以及走 ChatGPT 订阅计费的 Codex 后端；另有统一接口的搜索客户端（Tavily、Brave、Exa、Keenable、Parallel）与 TypeSafe System One 判断模型客户端（概率/选项/评分的类型化问答，单请求上限 64k tokens）。通过 provider.Client 抽象切换后端，也支持绕过抽象使用各后端专有特性。要求 Zig >= 0.17.0，以 zig fetch 方式安装。
+从官方 Go SDK（go-genai、openai-go、anthropic-sdk-go）移植的 Zig 客户端库，覆盖 LLM、搜索与类型化问答三类接口。LLM 部分通过 provider.Client 将 Gemini、OpenAI、Anthropic 等后端收拢到统一接口，切换后端只需改动构建 Endpoint 的一行；支持流式输出、函数调用、多轮 Chat、网关配置缓存与凭据池。安装方式为 zig fetch 拉取依赖并在 build.zig 中引入，要求 Zig >= 0.17.0。Vertex AI 提供 Express 与项目两种模式，部分功能（Embeddings、Decisions）仅在 Developer API 可用。
 
 ## 筛选速览
 
@@ -20,17 +20,16 @@
 
 ## 能力要点
 
-- provider.Client 将所有 LLM 后端包装为统一接口，切换后端仅需改一行构造
-- Codex 通道以 ChatGPT 订阅 OAuth token 计费，区别于 API credits
-- 五个搜索 API 客户端遵循同一 init/search 形状
-- TypeSafe Jev 判断模型：单次请求并行评估多个类型化问题
+- provider.Client 将多家 LLM 后端封装在统一接口之后，切换后端改动一行
+- 支持流式输出、图片输入、函数调用与带历史的 Chat 会话
+- gateway.Gateway 从配置构建路由端点并缓存到磁盘，断连时回退旧缓存
+- 搜索模块统一封装 Tavily、Brave、Exa 等搜索 API
 
 ## 适用场景
 
-- 在 Zig 项目中调用 Gemini/OpenAI/Anthropic 等模型生成内容
-- 让同一套代码在本地 Ollama/llama.cpp 与云端模型间切换
-- 以 ChatGPT 订阅而非 API credits 使用 OpenAI 模型
-- 在应用中接入 Tavily/Brave 等搜索 API
+- 在 Zig 项目中调用 Gemini/OpenAI/Anthropic 等模型 API
+- 同一套代码在不同模型后端之间切换或走自建网关
+- 为 agent 应用集成网络搜索能力
 
 ## 场景标签
 
@@ -40,7 +39,7 @@
 
 > L3: Zig client for AI APIs, ported from the official Go SDKs (go-genai, openai-go, anthropic-sdk-go). It covers:
 > L47: `zenai.provider.Client` wraps every LLM backend behind one interface, so switching providers means changing the lin
-> L78: Gateway model ids are provider-prefixed (`"anthropic/claude-sonnet-5"`). For Hugging Face, pass `.base_url` to targ
+> L34: Requires Zig >= 0.17.0. The examples below assume `allocator`, `io`, and `environ` are in scope; with Zig's `main` 
 
 ## 星数曲线
 
@@ -56,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-10-31 · 置信度 high · 依据 README sha `0c0e90513352` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-29 · 置信度 high · 依据 README sha `9256245d8c49` · [字段定义](../../DATASET.md)*

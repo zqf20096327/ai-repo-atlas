@@ -2,9 +2,9 @@
 
 ⭐ 14 · Python · 推送 2026-12-15 · [GitHub](https://github.com/Golden0Voyager/kimi-code-usage) · 个人维护 · 中文 README
 
-**Kimi Coding Plan 用量配额追踪工具链：CLI + MCP 服务器 + VS Code 扩展**
+**为 Kimi Coding Plan 用户追踪 API 用量配额的工具链**
 
-面向 Kimi Code（Coding Plan 会员）用户的用量配额追踪工具链，含三个组件：Python CLI（Rich 面板、JSON/纯文本输出、交互模式）、向 MCP 兼容 Agent 暴露 get_kimi_usage 的 MCP 服务器、以及 VS Code 状态栏扩展（周/5 小时配额百分比、低额度阈值告警、速率指示）。需 sk-kimi-xxx 格式的 Kimi Code 控制台 API Key，与 Kimi 开放平台 Key 不互通。另支持读取本地 Codex 认证文件查询 ChatGPT Plus 用量，附 5 个月实测数据的成本分析文档。
+由三个组件组成的用量查询工具链：Rich 渲染的终端 CLI（支持 JSON/plain 输出）、向 MCP 兼容 Agent 暴露 get_kimi_usage 工具的 MCP Server、VS Code 状态栏扩展（可配置刷新间隔与低配额阈值）。前置条件是 Kimi Code 控制台创建的 sk-kimi-xxx 格式 API Key。可选开启月度会员用量抓取，需 WebBridge 与浏览器扩展配合；另支持读取本地 Codex 认证文件查询 ChatGPT Plus 用量。附 5 个月实际用量的成本分析数据。
 
 ## 筛选速览
 
@@ -20,16 +20,16 @@
 
 ## 能力要点
 
-- CLI 提供 Rich 面板、JSON、纯文本与交互模式
-- MCP 服务器向 Claude Code、Cursor、Windsurf 等 Agent 暴露 get_kimi_usage
-- VS Code 状态栏显示周/5 小时配额与低额度阈值告警、速率指示
-- 附 5 个月重度使用的 token 构成与包月/按量计费对比分析
+- CLI/MCP Server/VS Code 扩展三组件共享同一查询能力
+- MCP Server 可接入 Claude Code、Cursor、Windsurf 等 MCP 兼容 Agent
+- VS Code 状态栏显示周/5 小时配额，支持阈值告警与 pace 指示
+- 附 5 个月约 3,152M tokens 的实际用量与成本对比数据
 
 ## 适用场景
 
-- 在终端查看 Kimi Coding Plan 的剩余配额
-- 让 Claude Code / Cursor 等 Agent 通过 MCP 查询我的 Kimi 配额
-- 在 VS Code 状态栏实时监控配额消耗并在低额度时告警
+- 在终端随时查看 Kimi Coding Plan 的周/5 小时配额
+- 让 MCP Agent 直接回答我的 Kimi 配额还剩多少
+- 在 VS Code 状态栏监控配额并在低额时变色提醒
 
 ## 场景标签
 
@@ -37,8 +37,8 @@
 
 ## 证据(README 行号)
 
-> L14: **Manifesting your AI quota with aesthetic precision across CLI, MCP, and VS Code.**
-> L86: |`kimiCodeUsage.apiKey`|API key (or reads `KIMI_CODING_API_KEY`/`KIMI_API_KEY` env)|`""`|
+> L21: In the era of "Vibecoding," transparency of resources is a prerequisite for flow. **Kimi Code Usage** is a meticulo
+> L57: > Exposes `get_kimi_usage` to any MCP-compatible AI Agent.
 
 ## 星数曲线
 
@@ -54,4 +54,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-10-30 · 置信度 high · 依据 README sha `bff3f9e24689` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-29 · 置信度 high · 依据 README sha `3512f832e9c1` · [字段定义](../../DATASET.md)*

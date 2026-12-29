@@ -1,10 +1,10 @@
 # quant-scraper/AI-ML-Internships-New-Grad-2027
 
-⭐ 13 · 推送 2026-12-27 · [GitHub](https://github.com/quant-scraper/AI-ML-Internships-New-Grad-2027) · [官网](https://quant-scraper.com/ai?for=students) · 组织维护
+⭐ 13 · 推送 2026-12-27 · [GitHub](https://github.com/quant-scraper/AI-ML-Internships-New-Grad-2027) · [官网](https://quant-scraper.com/ai?for=students) · 个人维护
 
-**面向求职学生的 31 家 AI 公司实习与应届岗位清单**
+**面向求职学生的 2027 AI/ML 实习与应届岗位清单**
 
-由 QuantScraper 维护的 2027 年 AI/ML 实习与应届生岗位汇总清单，每六小时从 31 家 AI 实验室与机器学习公司的招聘页面抓取更新，共收录 31 个实习与 28 个应届岗位。按学科（研究/工程技术）与地区（美洲/EMEA/亚太）组织表格，字段含公司、职位、地点、方向与美元年薪；数据由 quant-scraper.com 每次采集后自动生成，链接指向各公司原始招聘页。
+每 6 小时从 31 家 AI 公司、57 家量化机构与 59 家大型科技公司官网招聘页读取的岗位聚合清单，共收录 498 个实习岗位与 236 个应届生岗位。岗位按学科方向再按工作地点排序，列出城市与以美元计的年薪（以招聘页公示的底薪为准）。README 以表格形式呈现岗位，并指向配套的 QuantScraper 站点提供按城市、公司、方向过滤的功能。
 
 ## 筛选速览
 
@@ -15,21 +15,21 @@
 | 部署形态 | `None` |  |
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |
-| 安装摩擦 | `low` | 无编译、无系统依赖或容器化 |
+| 安装摩擦 | `medium` | 含编译或系统依赖之一 |
 | 成熟度 | — | 结构信号不足 |
 
 ## 能力要点
 
-- 每六小时从 31 家公司官方招聘页抓取更新
-- 按学科与地区双维度组织岗位表格
-- 标注薪资（美元年薪）与发布日期
-- 与 Quant/Big Tech 两个姊妹岗位清单关联
+- 每 6 小时从各公司官方招聘页读取更新
+- 收录 31 家 AI 公司、57 家量化机构、59 家大型科技公司的 AI/ML 岗位
+- 按学科与地点组织，标注城市与美元年薪
+- 498 个实习岗位与 236 个应届生岗位
 
 ## 适用场景
 
-- 查找 2027 年 AI 方向的实习与应届岗位
-- 按研究方向或地区筛选目标公司的招聘信息
-- 了解各 AI 实验室应届岗位的薪资水平
+- 查找 2027 年 AI/ML 实习或应届岗位
+- 按公司和地区浏览量化机构与大厂的 ML 岗位
+- 了解各公司实习岗位的公示薪资水平
 
 ## 场景标签
 
@@ -37,8 +37,8 @@
 
 ## 证据(README 行号)
 
-> L3: Every open internship and graduate role at 31 AI labs and AI & machine learning companies, read from each firm's own
-> L103:  Generated from quant-scraper.com after every ingest. Links go to each firm's own posting. Spotted a mistake? Use 
+> L1: # 2027 AI/ML Internships & Graduate Roles
+> L3: Every open internship and graduate role at 31 AI labs and AI & machine learning companies, and every AI and machine 
 
 ## 星数曲线
 
@@ -54,4 +54,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-11-20 · 置信度 high · 依据 README sha `681711dc9c3e` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-29 · 置信度 high · 依据 README sha `b83d398965e1` · [字段定义](../../DATASET.md)*

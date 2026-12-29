@@ -1,10 +1,10 @@
 # Blue-B/pisesh
 
-⭐ 13 · JavaScript · MIT · 推送 2026-12-08 · [GitHub](https://github.com/Blue-B/pisesh) · [官网](https://www.npmjs.com/package/pisesh) · 个人维护
+⭐ 13 · JavaScript · MIT · 推送 2026-12-08 · [GitHub](https://github.com/Blue-B/pisesh) · [官网](https://www.npmjs.com/package/pisesh) · 个人维护 · 中文 README
 
-**为 pi coding-agent 会话提供书签、搜索与恢复的终端 TUI**
+**给 pi coding-agent 用户做会话收藏、搜索与恢复的 TUI 工具**
 
-针对 pi 编码代理内置 `--resume` 列表缺少排序与标注的问题，提供键盘驱动的 TUI：收藏（⭐）、Tab 切换 Today/Here/All 标签页、`/` 按 id/项目/首条用户提示/自定义标题搜索、`e` 重命名、`p` 通过目录浏览器改写恢复时的 cwd、`[NOW]` 标记当前会话。单文件 Node 脚本，约 1,600 行、零依赖、无构建步骤；可作为 pi 扩展（`/sesh`，调用 ctx.switchSession()）或独立 CLI 运行。`g` 可调用所选模型生成会话标题，会产生 provider 费用；重命名与 cwd 覆盖存于旁路 JSON，不改写会话文件。
+单文件 Node 脚本（约 1,600 行、零依赖）构建的键盘驱动 TUI，管理 pi coding-agent 的历史会话：支持星标收藏（存于全局 JSON）、按 id/项目/首条用户提示/自定义标题搜索、Tab 切换 Today/Here/All 标签、[NOW] 徽标标记当前会话。可通过 `e` 手动重命名、`g` 调用所选模型生成标题（最多发送 16 KB 会话文本，可能产生 provider 费用）、`p` 修改恢复时的工作目录。既可作为 pi 扩展（/sesh 命令，经 ctx.switchSession() 切换），也可作为独立 CLI 运行，需 Node.js ≥ 18。
 
 ## 筛选速览
 
@@ -20,16 +20,17 @@
 
 ## 能力要点
 
-- 单文件 Node 脚本，零依赖、无构建步骤、无原生二进制
-- 收藏/自定义标题/cwd 覆盖持久化到旁路 JSON，不触碰会话记录
-- 支持在 pi 内通过 /sesh 调用官方 ctx.switchSession() 切换会话
-- CJK 显示宽度感知的列对齐渲染
+- 星标收藏、即时搜索与 [NOW] 徽标的键盘驱动 TUI
+- 可作为 pi 扩展（/sesh）或独立 CLI 两种运行方式
+- 单文件零依赖，无构建步骤、无原生模块，支持 Node 18+
+- CJK 感知的显示宽度计算，中韩日标题列对齐
 
 ## 适用场景
 
-- 管理数周积累的几十个 pi 会话并快速找回目标线程
-- 按当前项目目录过滤仅显示该项目相关会话
-- 用脚本（--list/--json/--star）自动化收藏的会话
+- pi 会话积累数十条后快速找到并恢复目标会话
+- 按当前项目目录过滤只看本项目的会话线程
+- 为常用会话手动命名或用模型自动生成标题
+- 脚本中批量列出/星标会话（--list/--json/--star）
 
 ## 场景标签
 
@@ -55,4 +56,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-11-19 · 置信度 high · 依据 README sha `e6ed5997bc8a` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-29 · 置信度 high · 依据 README sha `96e7eb463c06` · [字段定义](../../DATASET.md)*

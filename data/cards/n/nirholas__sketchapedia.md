@@ -2,9 +2,9 @@
 
 ⭐ 13 · TypeScript · NOASSERTION · 推送 2026-12-26 · [GitHub](https://github.com/nirholas/sketchapedia) · [官网](https://nirholas.github.io/sketchapedia/) · 个人维护
 
-**用生成模型渲染 UI 像素、叠加隐形可访问逻辑层的 TS SDK**
+**面向开发者的生成式模型渲染 UI SDK（实验阶段）**
 
-实验性 TypeScript SDK，提出 Model-as-a-Renderer 架构：LLM 生成布局与 hitmap，图像模型（FLUX + ControlNet）渲染关键帧，视频模型（LTX-Video）渲染过渡动画，绘制到 canvas；其上覆盖隐形 DOM 层（真实 input/button、ARIA 标签、屏幕阅读器、键盘导航），由平台处理输入与可访问性。像素内容寻址并经 CDN 缓存，GPU 仅在新的状态转换时消耗。面向前端开发者；仓库根目录保留原型 sketch，正式 SDK 按分阶段 prompts 构建，未见成品发布。
+实验性 TypeScript monorepo，提出 Model-as-a-Renderer 架构：LLM 生成布局与 hitmap，FLUX+ControlNet 渲染关键帧，LTX-Video 渲染转场并绘制到 canvas；其上叠加不可见的真实 DOM 元素层（input/button/ARIA），由浏览器平台处理输入、IME、密码管理器与屏幕Reader 可达性。目前多数包为脚手架占位，仅有 Florence-2/Grounding DINO 视觉服务、JWT 校验等少量代码落地，未发布 npm，许可证为 All rights reserved 且与子包 Apache-2.0 声明矛盾。
 
 ## 筛选速览
 
@@ -20,25 +20,25 @@
 
 ## 能力要点
 
-- LLM 生成布局+hitmap，FLUX/ControlNet 渲染关键帧，LTX-Video 渲染过渡
-- 隐形 DOM 逻辑层保留输入、IME、密码管理器、屏幕阅读器支持
-- 内容寻址像素经 CDN 缓存，GPU 仅在新的状态转换时消耗
-- 提供 AGENTS.md / llms.txt 供编码 agent 直接读取
+- 像素层+不可见 DOM 覆盖层的双层 MaaR 架构
+- Florence-2 与 Grounding DINO 服务用于校正 LLM 生成的 hitmap
+- 帧内容寻址并 CDN 缓存，仅在新增状态转移时消耗 GPU
+- 提供 AGENTS.md 与 llms.txt 供编码 agent 读取仓库上下文
 
 ## 适用场景
 
-- 探索非矩形、AI 渲染的前端界面构建方式
-- 在保留可访问性与表单能力的前提下实验生成式 UI
-- 让 AI agent 直接读取仓库上下文进行协作开发
+- 构建非矩形、流体形态的 AI 渲染界面原型
+- 研究生成式模型作为 UI 渲染器的架构方案
+- 在图像化 UI 上保留键盘导航与屏幕Reader 可达性
 
 ## 场景标签
 
- · 领域:前端/生成式 UI
+`图像生成` `视频生成` · 领域:内容生成
 
 ## 证据(README 行号)
 
-> L7: Sketchapedia is *Model-as-a-Renderer* (MaaR) — replacing the DOM/CSS/JS rendering pipeline with a generative image/v
-> L17: 1. **Generative pixel layer.** An LLM emits a layout + hitmap; an image model (FLUX + ControlNet) renders keyframes
+> L5: Sketchapedia is an experimental TypeScript monorepo for a *Model-as-a-Renderer* (MaaR) SDK: a generative image and v
+> L66: The build plan names an LLM for layout and hitmap generation, FLUX with ControlNet for keyframes, LTX-Video for tra
 
 ## 星数曲线
 
@@ -54,4 +54,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-10-31 · 置信度 mid · 依据 README sha `ddcc5cc00b0a` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-29 · 置信度 mid · 依据 README sha `8f263def12ec` · [字段定义](../../DATASET.md)*

@@ -2,9 +2,9 @@
 
 ⭐ 12 · Python · Apache-2.0 · 推送 2026-12-27 · [GitHub](https://github.com/sattyamjjain/agent-audit-kit) · [官网](https://auditkit.sattyamjjain.in) · 个人维护
 
-**MCP 连接的 AI agent 管道静态安全扫描器**
+**给 AI agent/MCP 流水线做离线安全扫描的 CLI 工具**
 
-面向接入 MCP 的 AI agent 流水线的静态安全扫描工具，含 438 条规则、14 个安全类别，覆盖 OWASP Agentic Top 10 与 MCP Top 10。检测 MCP 配置缺失认证、硬编码密钥、工具投毒、rug pull、污染数据流等问题，支持 11 个 agent 平台。完全离线运行，无模型参与，输出 SARIF、PDF 合规证据包（映射 14 个框架）、SBOM 与 OpenVEX。提供 pip 安装、CLI、pre-commit 钩子与 GitHub Action；机械修复配方仅覆盖 11 条规则，其余保持建议性。
+面向 MCP 连接的 AI agent 流水线的静态安全扫描器：内置 863 条规则（427 条检测规则、436 条按 CVE 的版本钉死），覆盖 MCP 配置、供应链、工具投毒、密钥暴露、污点分析等 14 类；发现项映射到 18 个合规框架及 OWASP Agentic/MCP Top 10，输出 SARIF、PDF、SBOM 与 OpenVEX。通过 uvx/pipx/pip/Docker 提供，支持 pre-commit 钩子、GitHub Action 与六款编码助手的插件集成。完全离线运行、无遥测、无模型参与；`--llm-scan` 为可选模式且仅对 MCP 工具描述测过。
 
 ## 筛选速览
 
@@ -20,16 +20,16 @@
 
 ## 能力要点
 
-- 438 条规则 / 14 类检测，覆盖 OWASP Agentic 与 MCP Top 10
-- 完全离线与确定性输出（20/20 次运行零差异），无 LLM 参与
-- SARIF + PDF 证据包映射 14 个合规框架，含 CycloneDX/SPDX SBOM 与 OpenVEX
-- pin/verify 指纹核验工具面，GitHub Action 与 pre-commit 钩子
+- 863 条规则/14 类，发现项映射 18 个合规框架与 OWASP Agentic Top 10
+- 完全离线运行，同一输入产出确定性结果（20/20 一致）
+- 提供 pre-commit 钩子、GitHub Action（SARIF）与浏览器 playground
+- pin/verify 机制检测工具表面在批准后被更改
 
 ## 适用场景
 
-- 在 CI 中扫描 MCP 配置与 agent 项目的安全隐患
-- 为审计生成映射 EU AI Act 等框架的合规证据包
-- 用 SARIF 输出接入 GitHub Security tab 呈现发现
+- CI 中扫描仓库内 MCP 配置与 agent 指令文件的安全隐患
+- 生成映射 EU AI Act 等框架条款的合规证据报告
+- 提交前拦截硬编码密钥与高危 MCP server 配置
 
 ## 场景标签
 
@@ -37,8 +37,9 @@
 
 ## 证据(README 行号)
 
-> L15: Static security scanner for MCP-connected AI agent pipelines. It finds
-> L17: violations and tainted data flows across **11 agent platforms** — and emits the
+> L19: Static security scanner for MCP-connected AI agent pipelines. It finds
+> L24: It runs fully offline on Linux, macOS and Windows. No account, no telemetry, no
+> L25: model in the loop.
 
 ## 星数曲线
 
@@ -54,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-11-01 · 置信度 mid · 依据 README sha `29e7cb5997a3` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-29 · 置信度 high · 依据 README sha `d364191fdaa2` · [字段定义](../../DATASET.md)*

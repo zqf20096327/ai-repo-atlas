@@ -2,9 +2,9 @@
 
 ⭐ 13 · Python · MIT · 推送 2026-12-23 · [GitHub](https://github.com/gogi2305/PDF2MD) · 个人维护 · 中文 README
 
-**桌面应用：批量把文档转 Markdown 并检索问答（带引用）**
+**批量把 PDF/扫描件/压缩包转 Markdown 并检测 OCR 丢文的桌面工具**
 
-基于 Tkinter 的桌面应用（Windows/Linux/macOS），将 PDF、扫描件、TIFF、照片及 ZIP/RAR/7z 归档批量转为 Markdown：数字 PDF 走文本层，扫描件通过 LlamaParse、Gemini、Mistral OCR 或 GLM-OCR 做 OCR，办公文件经 MarkItDown 转换。转换后生成质量报告（缺失页、乱码、双引擎交叉核验），并对 Markdown 分块建本地向量索引，问答仅基于检索分块并给出处。Windows 提供免 Python 的 exe，其他平台从源码运行，需 API key（Ollama 本地回答免 key）。
+Tkinter 桌面应用（Windows/Linux/macOS），将 PDF、扫描件、照片、Office 文件及 ZIP/RAR/7z 压缩包批量转为 Markdown；OCR 可走 LlamaParse/Gemini/Mistral/GLM 云服务，也可用 RapidOCR/Windows OCR 本地离线识别。生成质量报告，标注疑似丢页、乱码与双引擎分歧。Search 标签页用 Gemini embedding 建本地向量索引，以检索片段回答问题并列出来源；回答可由 Gemini 或 Ollama 生成，但索引构建需将文本发送至 Gemini。
 
 ## 筛选速览
 
@@ -20,27 +20,26 @@
 
 ## 能力要点
 
-- 支持文件夹与嵌套 ZIP/RAR/7z 归档的批量转换，OCR 结果缓存
-- 质量报告标记丢失页、乱码与双 OCR 引擎分歧，附页数核对
-- 本地向量索引 + 基于检索分块的问答，答案带来源引用
-- 四种 OCR 服务可选：LlamaParse / Gemini / Mistral / GLM-OCR
+- 批量转换混合来源（文件夹/嵌套压缩包/多页 TIFF/Office），带去重与断点续转
+- 质量报告：丢页检测、乱码标记、第二 OCR 引擎交叉比对 diff
+- 本地离线识别路径：RapidOCR（PP-OCRv5）或 Windows 内置 OCR，无需 API key
+- RAG 问答仅基于检索片段并附来源引用，OCR 结果有缓存
 
 ## 适用场景
 
-- 把成堆扫描件、PDF 和归档批量转成 Markdown 存档
-- 检查 OCR 转换是否丢了页或产生乱码
-- 对转换后的文档提问并获得带来源引用的回答
+- 把整柜扫描件和归档批量转成 Markdown 并找出可能丢文的页
+- 在本地离线识别涉密扫描件（仅识别环节不上传）
+- 对已转换文档做带出处的问答检索
 
 ## 场景标签
 
-`文档解析` `文档问答` · 领域:知识与检索
+`OCR` `文档解析` `文档问答` · 领域:知识与检索
 
 ## 证据(README 行号)
 
 > L7: Desktop app (Tkinter, Windows / Linux / macOS) that turns PDFs, scans, photos and
-> L22:  - Scanned PDFs, TIFF scans and photos (JPG/PNG/WEBP) — via OCR: LlamaParse, Google Gemini, Mistral OCR or GLM-OCR
-> L26: 3. **Indexes** the Markdown chunks into a local vector index
-> L27: 4. **Answers questions** using only the retrieved chunks, with source citations
+> L28:  - Scanned PDFs, TIFF scans and photos (JPG/PNG/WEBP) — via OCR: LlamaParse, Google Gemini, Mistral OCR or GLM-OCR,
+> L148: - Answered by Gemini (cloud) or Ollama (local)
 
 ## 星数曲线
 
@@ -56,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-11-02 · 置信度 mid · 依据 README sha `dc2f5e0f37de` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-29 · 置信度 mid · 依据 README sha `3432d1aea095` · [字段定义](../../DATASET.md)*

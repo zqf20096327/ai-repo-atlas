@@ -2,9 +2,9 @@
 
 ⭐ 13 · Go · Apache-2.0 · 推送 2026-12-20 · [GitHub](https://github.com/InftyAI/Nebula) · 组织维护
 
-**GPUaaS 控制平面：跨 NeoCloud/超大规模云统一供给 GPU Pod**
+**跨云 GPU 资源调度控制面：把外部 GPU 容量接入 Kubernetes**
 
-Kubernetes operator 形式的 GPU 容量控制平面：通过 NodePool/NodeClaim 两级 API（Karpenter 风格）把外部 GPU 云（Modal、RunPod、AWS）的容量转化为普通 Pod 可调度的虚拟节点。工作负载以标签接入后，由 mutating webhook 注入调度门、placement 控制器按成本/可用性选厂商，per-provider 虚拟 kubelet 拉起真实实例，NodeClaim 用 finalizer 保证回收。面向在多云环境运行 GPU 工作负载的平台/集群运维开发者。
+Go 编写的 GPUaaS 控制面，通过单个 Kubernetes API 在 NeoCloud、超大规模云和自有基础设施上运行 GPU 负载。机制：外部 GPU 容量以普通 Pod 形式暴露，采用 Karpenter 式 NodePool（策略：允许的 provider、成本/可用性选择、故障转移）与 NodeClaim（实例生命周期，finalizer 防止付费实例泄漏）拆分；Pod 通过 label 选择加入，webhook 注入调度门控，placement 控制器选 provider，虚拟 kubelet 启动真实实例。安装依赖 kubectl 部署到集群，Apache-2.0 许可。
 
 ## 筛选速览
 
@@ -20,25 +20,26 @@ Kubernetes operator 形式的 GPU 容量控制平面：通过 NodePool/NodeClaim
 
 ## 能力要点
 
-- NodePool/NodeClaim Karpenter 风格 API，跨厂商单池 failover
-- 支持 Modal、RunPod、AWS 三家 GPU 云供给
-- 按成本/可用性/区域的策略化调度与网络出口策略
-- per-instance 成本追踪与调度/供给/生命周期指标日志
+- 现有 Deployment/Job 通过 label 加入，无新工作负载类型
+- 多 provider 支持：Modal、RunPod、AWS、自有 Kubernetes 集群
+- NodeClaim + finalizer 保证付费实例回收，防止泄漏
+- 内置仪表盘与按实例成本跟踪
 
 ## 适用场景
 
-- 让现有 Deployment/Job 加标签即可用上外部 GPU 云
-- 按成本和可用性在多家 GPU 云之间选厂商并 failover
-- 跟踪每个 GPU 实例的开支并保证实例回收不泄漏
+- 在多个 GPU 云供应商间按成本/可用性调度训练或推理负载
+- 跨云故障转移，避免单一供应商容量不足时中断
+- 用 Kubernetes API 统一管理自有集群与外部 GPU 实例
 
 ## 场景标签
 
- · 领域:云计算/Kubernetes 基础设施
+ · 领域:AI 基础设施/GPU 云编排
 
 ## 证据(README 行号)
 
+> L3: **The Control Plane for GPUaaS**
 > L10: Run GPU workloads on any NeoCloud or hyperscaler or your own infrastructure through one Kubernetes API.
-> L26: - **Multi-provider support.** Modal, RunPod and AWS today, with more providers coming soon.
+> L26: - **Multi-provider support.** Modal, RunPod, AWS, and your own Kubernetes clusters, with more providers coming soon
 
 ## 星数曲线
 
@@ -54,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-10-31 · 置信度 high · 依据 README sha `1e4f444b9016` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-29 · 置信度 high · 依据 README sha `54d4b4d55d5c` · [字段定义](../../DATASET.md)*

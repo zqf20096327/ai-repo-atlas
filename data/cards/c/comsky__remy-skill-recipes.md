@@ -1,10 +1,10 @@
 # comsky/remy-skill-recipes
 
-⭐ 13 · Python · MIT · 推送 2026-12-23 · [GitHub](https://github.com/comsky/remy-skill-recipes) · [官网](https://skills.sh/comsky/remy-skill-recipes) · 个人维护
+⭐ 13 · Python · MIT · 推送 2026-12-23 · [GitHub](https://github.com/comsky/remy-skill-recipes) · [官网](https://skills.sh/comsky/remy-skill-recipes) · 个人维护 · 中文 README
 
-**面向软件工程的 SKILL.md 技能配方集：12 个结构化 LLM 工作流**
+**面向 LLM agent 的软件工程 SKILL.md 结构化工作流配方集**
 
-遵循 SKILL.md 开放标准的可复用技能合集，收录 12 个面向软件工程任务的结构化提示词工作流，覆盖代码审查、变更复审、架构文档生成、竞品功能对比、文档定稿提交、GitHub PR 自动化、Notion 格式化等。分为单次运行的 Execution Skill 与持久化/自动化导向的 System Skill 两类，每个技能含输入要求、输出格式、流程、护栏与失败模式章节，并标注 Draft/Stable/Production 成熟度。兼容 Cursor、Claude Code、VS Code + Copilot、Codex、Gemini CLI 等 agent。
+按 SKILL.md 开放标准组织的可复用提示词工作流集合，覆盖代码审查、PR 审查与合并、提交前清理、多 agent 会话拆分与交接、架构文档生成、竞品与开源对比、CJK 排版诊断等场景。每条技能分 Execution（单次运行）与 System（持久/自动化）两类，规定必需输入、输出格式、守则与失败模式；技能声明模型无关，仅要求具备推理能力的 LLM 与长上下文。通过 skills.sh 市场批量或单个安装，也可手动复制到各 agent 目录。
 
 ## 筛选速览
 
@@ -20,25 +20,26 @@
 
 ## 能力要点
 
-- 12 个 SKILL.md 格式技能，分 Execution 与 System 两类
-- 每技能含 Purpose/Inputs/Guardrails/Failure Patterns 结构化章节
-- 通过 npx skills add 一键安装，或手动复制单个技能
-- 技能声明模型无关，要求推理型 LLM 与结构化输入
+- 技能遵循 SKILL.md 开放标准，兼容多款 agent 工具
+- 区分 Execution 与 System 两类技能并规定统一结构（输入/输出/守则/失败模式）
+- 多 agent 会话拆分、远程交接与完成归档工作流
+- 发现阶段仅读取 name/description（约 100 tokens），激活时才加载全文
 
 ## 适用场景
 
-- 给 Cursor/Claude Code 等 agent 添加代码审查与变更复审工作流
-- 生成带风险分级的架构文档
-- 自动化推送分支、注册 PR、处理 review 意见并合并
+- 让编码 agent 按固定流程审查 PR 并在 CI 通过后合并
+- 把未完成任务拆分到多个并行 agent 会话并交接给其他机器
+- 生成带风险分级的架构文档并沉淀前端决策记录
 
 ## 场景标签
 
-`提示工程` `代码审查` · 领域:Agent 开发
+`提示工程` `代码审查` `编码 Agent` `多智能体` · 领域:Agent 开发
 
 ## 证据(README 行号)
 
 > L5: This repository is a curated collection of reusable, structured prompt workflows
 > L9: Each skill follows the SKILL.md open standard —
+> L233: This repository is primarily maintained for personal reuse,
 
 ## 星数曲线
 
@@ -54,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-10-31 · 置信度 high · 依据 README sha `6e400350ba6c` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-29 · 置信度 high · 依据 README sha `7b0d117f4997` · [字段定义](../../DATASET.md)*

@@ -2,9 +2,9 @@
 
 ⭐ 13 · Python · Apache-2.0 · 推送 2026-12-06 · [GitHub](https://github.com/druide67/asiai) · 个人维护
 
-**Apple Silicon 多推理引擎 LLM 基准测试与监控 CLI**
+**给 Mac 用户的 LLM 推理引擎基准测试与监控 CLI**
 
-面向 Mac（Apple Silicon）用户的命令行工具：在同一模型上跨多个本地推理引擎（Ollama、LM Studio、mlx-lm、llama.cpp 等 9 种）运行标准化基准，报告 tok/s、TTFT、功耗与能效，并对引擎稳定性分类。提供确定性质量模式（工具调用可靠性、指令遵循、语言保持）、前缀缓存复用测量、系统监控（SQLite 存储 + launchd 守护进程）、Web 仪表盘、多机 fleet 管理与 MCP 服务器（14 工具）。社区功能含结果分享、排行榜与按硬件的引擎推荐。经 pipx/brew/pip 安装，Web 与 TUI 为可选额外依赖。
+面向 Apple Silicon Mac 的多引擎 LLM 基准与监控 CLI：跨 Ollama、LM Studio、mlx-lm、llama.cpp 等引擎对同一模型做标准化压测，报告 tok/s、TTFT、功耗与稳定性；提供引擎自动探测、系统监控（SQLite 存储）、launchd 后台守护、Web 仪表盘、多机 fleet 管理、社区排行榜与引擎推荐。含工具调用可靠性、指令遵循与语言保持等质量模式，以及 MCP server（14 个工具）供 AI agent 集成。安装依赖已装好的本地推理引擎，仅支持 macOS/Apple Silicon。
 
 ## 筛选速览
 
@@ -20,25 +20,26 @@
 
 ## 能力要点
 
-- 跨 9 种本地推理引擎的标准化基准（tok/s/TTFT/功耗/能效）
-- 确定性质量模式：工具调用有效性、IFEval 式指令遵循、语言保持
-- 系统与推理监控：SQLite 存储、launchd 守护进程、Web 仪表盘
-- MCP 服务器（14 工具）供 Claude Code/Cursor 等 AI agent 接入
+- 跨引擎标准化基准（tok/s、TTFT、功耗、稳定性，SPEC 中位数）
+- Agentic 模式测量 prefix cache 复用；质量模式测工具调用可靠性与指令遵循
+- 系统监控守护进程、Web 仪表盘与多机 fleet 管理（Bearer 认证 + 审计日志）
+- MCP server 提供 14 个工具供 Claude Code/Cursor 等 agent 接入
 
 ## 适用场景
 
-- 在我的 Mac 上对比 Ollama 与 LM Studio 谁跑同一模型更快
-- 监控多台 Mac 组成的本地推理集群状态
-- 生成可分享的基准测试卡片并与社区结果对比
+- 在多台 Mac 上对比不同推理引擎跑同一模型的速度与功耗
+- 为多轮 agent 工作负载挑选 prefix cache 复用表现好的引擎
+- 长期监控本机推理指标并生成可分享的基准卡片
+- 管理多台 Mac 组成的推理节点集群与引擎版本升级
 
 ## 场景标签
 
-`模型评测` `LLM 可观测性` · 领域:评测与运维
+`模型评测` · 领域:评测与运维
 
 ## 证据(README 行号)
 
+> L5:  Apple Silicon AI — Multi-engine LLM benchmark & monitoring CLI
 > L21: **asiai** compares inference engines side-by-side on your Mac. Load the same model on Ollama and LM Studio, run `as
-> L358: |Engine|Port|Install|API|
 
 ## 星数曲线
 
@@ -54,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-11-01 · 置信度 high · 依据 README sha `17c967e1593f` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-29 · 置信度 high · 依据 README sha `5223ae484510` · [字段定义](../../DATASET.md)*

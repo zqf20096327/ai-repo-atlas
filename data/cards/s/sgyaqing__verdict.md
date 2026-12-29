@@ -2,9 +2,9 @@
 
 ⭐ 13 · Rust · Apache-2.0 · 推送 2026-11-10 · [GitHub](https://github.com/sgyaqing/verdict) · 个人维护 · 中文 README
 
-**面向开发者的 System One 决策模型推理服务引擎**
+**System One 决策模型的高性能推理服务引擎**
 
-Verdict 是一个为 System One 决策模型提供的高性能推理服务引擎，以 Docker 或 CLI（verdict serve）方式运行，支持 OneJev1.6、decider-2b、von、laya-multilingual、laya 五个模型包（含变体家族 :variant 选尺寸）。提供 /v1/systemone、OpenAI Decisions 协议的 /v1/decisions、单问题端点（choice/score/noul）以及 OpenAI 兼容的 /v1/chat/completions 层，支持文本、图像与视频输入（视频仅 /v1/systemone），并输出 Prometheus 指标。模型可从 Hugging Face 或 ModelScope 拉取。README 限制：性能对比基于作者自有服务器数据；GPU 用于基准测试环境。
+面向 System One 决策模型的推理服务引擎：提供五类 Verdict-ready 模型包的一键服务、变体家族选择、以及 laya/von 家族检查点的一次性转换工具。暴露 /v1/systemone、/v1/decisions、单问题端点及 OpenAI 兼容层等 API，支持文本、图像与视频输入（依模型能力），附带 /health、Prometheus /metrics 与 CUDA graph 覆盖报告。通过 Docker 或 verdict serve 命令运行，模型可从 Hugging Face 或 ModelScope 获取。
 
 ## 筛选速览
 
@@ -20,16 +20,16 @@ Verdict 是一个为 System One 决策模型提供的高性能推理服务引擎
 
 ## 能力要点
 
-- 一条命令 serve 五个决策模型包，支持 :variant 变体家族选尺寸
-- 同时提供 System One 原生 API、OpenAI Decisions 协议与 OpenAI 兼容层
-- 支持文本/图像/视频输入与 Prometheus /metrics 端点
-- 模型源可在 Hugging Face 与 ModelScope 间切换（VERDICT_USE_MODELSCOPE=1）
+- 五类决策模型包的 verdict serve 一键服务与 :variant 变体选择
+- verdict convert/download 将 laya、von 家族检查点转为可服务包
+- 同时提供 SystemOne 原生 API 与 OpenAI Decisions 协议及 chat/completions 兼容层
+- Prometheus 指标、/health 健康检查与 CUDA graph 覆盖报告
 
 ## 适用场景
 
-- 本地或私有环境部署 System One 决策模型推理服务
-- 用现有 OpenAI SDK 直接调用决策端点
-- 为决策类模型服务接入 Prometheus 监控
+- 为决策模型（选择/评分/断言核验）搭建高吞吐推理服务
+- 用 OpenAI SDK 指向本地端点调用决策类接口
+- 将微调后的 laya/von 检查点转换为可部署的服务包
 
 ## 场景标签
 
@@ -38,8 +38,8 @@ Verdict 是一个为 System One 决策模型提供的高性能推理服务引擎
 ## 证据(README 行号)
 
 > L3: Verdict is a high-performance serving engine for System One decision models.
-> L65: docker run --rm --gpus all -p 8080:8080 \
-> L120: The System One category's native API, defined by Jev and implemented by Laya's runtime, Ollama, LiteLLM, and more.
+> L139: The System One category's native API, defined by Jev and implemented by Laya's runtime, Ollama, LiteLLM, and more.
+> L247: `GET /health` answers `{"status":"ok","version":"0.4.0"}` once every engine replica is serving, and a 503 with `{"
 
 ## 星数曲线
 
@@ -55,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-10-31 · 置信度 high · 依据 README sha `8d34c636ee54` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-29 · 置信度 high · 依据 README sha `514203eb511a` · [字段定义](../../DATASET.md)*

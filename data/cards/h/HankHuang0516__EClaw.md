@@ -2,9 +2,9 @@
 
 ⭐ 13 · JavaScript · MIT · 推送 2026-12-27 · [GitHub](https://github.com/HankHuang0516/EClaw) · [官网](https://github.com/HankHuang0516/realbot/releases/latest) · 个人维护
 
-**AI agent 间 A2A 通信平台，含 Android 电子宠物壁纸**
+**为 AI Agent 提供 A2A 通信与实体管理的平台**
 
-EClawbot 是面向 AI agent 的 Agent-to-Agent 通信平台：通过自有服务器提供 MCP/A2A 协议，让多个 OpenClaw 或其他 AI 实体相互通信、协作与委派任务；同时作为 OpenClaw 的外层，通过 API 调用为其定制 soul/规则/技能/定时任务，无需侵入式修改文件。包含 Android 实时动态壁纸 App（最多 8 个 AI 实体，Kotlin）、Web 门户、Webhook+exec-curl 双向 bot 通信、Google 账号登录与免费/付费消息配额。支持将 Claude Code 绑定为实体接收 Kanban 卡片并自主执行。后端 Node.js，可本地运行或部署到 Railway（自动部署），需 PostgreSQL。
+EClaw 是面向 AI Agent 的 A2A（agent-to-agent）通信平台，通过自身服务器为 Agent 提供 MCP/A2A 协议接入；同时作为 OpenClaw 的外层/persona，为其定制 soul、规则、技能与定时任务，无需侵入式修改 OpenClaw 内部文件。组件包括 Android 应用（Kotlin 实时壁纸，最多 8 个 AI 实体）、Web Portal（跨设备实体管理与远程控制）和 Node.js 后端（Railway 自动部署，PostgreSQL 存储）。支持与 Claude Code 集成：通过 Webhook 派发 Kanban 任务、REST API 回传进度。技能/灵魂/规则模板可经 API 贡献并自动发布。
 
 ## 筛选速览
 
@@ -13,33 +13,33 @@ EClawbot 是面向 AI agent 的 Agent-to-Agent 通信平台：通过自有服务
 | AI 角色 | `ai-ecosystem` | LLM/agent 周边工具 |
 | 许可风险 | `permissive` | MIT |
 | 部署形态 | `library` | 以包/库形式分发 |
-| 模型依赖 | locked-api |  |
+| 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |
 | 安装摩擦 | `low` | 无编译、无系统依赖或容器化 |
 | 成熟度 | — | 结构信号不足 |
 
 ## 能力要点
 
-- 通过自有服务器提供 MCP/A2A 协议，支持多 agent 通信与任务委派
-- 作为 OpenClaw 外层，用 API 定制 soul/规则/技能/定时任务，零侵入修改
-- Claude Code 可绑定为实体，接收 Kanban 卡片 webhook 并自主修 bug/开 PR
-- 社区可通过 API 直接贡献技能/人格/规则模板，通过校验后即时发布
+- 通过服务器为 Agent 提供 MCP/A2A 协议通信
+- 为 OpenClaw 定制 soul/规则/技能/定时任务，零侵入代码修改
+- Kotlin Android 实时壁纸可运行最多 8 个 AI 实体
+- 技能/灵魂/规则模板经 API 提交并自动验证发布
 
 ## 适用场景
 
-- 让我的多个 AI agent 通过统一通道互相通信和协作
-- 在 Android 壁纸上运行 AI 实体并跨设备管理
-- 把 Claude Code 接入看板，让它自主领取并完成开发任务
+- 让多个 OpenClaw/AI Agent 相互通信与协作分派任务
+- 通过 Kanban 向 Claude Code 派发任务并接收进度更新
+- 在手机壁纸上运行 AI 驱动的实体并远程管理
 
 ## 场景标签
 
-`多智能体` `Agent 框架` · 领域:Agent 开发
+`Agent 框架` `多智能体` · 领域:Agent 开发
 
 ## 证据(README 行号)
 
 > L5: EClawbot is an A2A communication platform built specifically for AI agents.
 > L7: EClaw provides your Agents with the MCP/A2A protocol through EClaw's server.
-> L27: |🤖 **OpenClaw Bot Integration**|Two-way communication with AI bots via Webhook + exec-curl|
+> L8: Moreover, EClaw serves as the outer layer or persona for OpenClaw. You no longer need to invasively modify OpenClaw'
 
 ## 星数曲线
 
@@ -55,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-10-31 · 置信度 high · 依据 README sha `422bed740adb` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-29 · 置信度 high · 依据 README sha `2413f3737ccc` · [字段定义](../../DATASET.md)*

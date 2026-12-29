@@ -2,9 +2,9 @@
 
 ⭐ 12 · Go · Apache-2.0 · 推送 2026-12-15 · [GitHub](https://github.com/zybuu-ai/abhed) · [官网](https://zybuu.com/abhed/) · 组织维护
 
-**面向数据不出域场景的本地化 agent 运行平台（Go 单二进制）**
+**本地化部署的 agent 运行框架：数据不出内网的深度代理平台**
 
-以静态 Go 二进制分发的 on-prem agent 平台（deep agent harness），提供 CLI、Web 控制台与 REST/SSE API 三种入口。核心机制：provider 抽象层对接任意 OpenAI 兼容端点，策略引擎对每次工具调用做允许/拒绝/确认裁决，执行沙箱（Seatbelt/bubblewrap/OCI/gVisor）隔离命令，事件溯源记录全部动作并支持会话回放。需要用户自行配置模型端点与工作区信任；离线签名包校验与部分企业功能归入 Enterprise Edition。
+单文件 Go 二进制的 on-prem、可气隙部署 agent 平台，提供 CLI、Web 控制台与 REST/SSE API。内置工具调用（读/写/编辑/bash 等）、有序策略引擎、Seatbelt/bubblewrap/OCI/gVisor 执行沙箱、子代理、MCP 网关、BM25+向量混合检索、事件溯源会话与审计回放。模型不可知：通过 OpenAI 兼容适配器指向任意端点（vLLM、llama.cpp、Ollama、托管 API 等），API key 经环境变量解析不落盘。气隙离线签名包属企业版。
 
 ## 筛选速览
 
@@ -20,25 +20,25 @@
 
 ## 能力要点
 
-- 事件溯源执行循环，8 种终止原因，支持回放、fork 与导出
-- 策略引擎：deny 绝对生效，破坏性命令始终需确认
-- 沙箱支持 Seatbelt/bubblewrap/OCI/gVisor，24 项对抗攻击测试
-- MCP 网关含工具投毒防御，混合检索（符号/BM25/向量）
+- 单静态 Go 二进制，默认零外联，仅访问配置的模型端点
+- 执行沙箱支持 Seatbelt/bubblewrap/OCI/gVisor 并经 24 项对抗测试
+- 有序策略引擎：deny 绝对生效、破坏性操作逐次确认
+- MCP 网关含工具投毒防御，所有不可信内容入站打标
 
 ## 适用场景
 
-- 在内网或隔离环境中运行能修改代码、执行命令的编程 agent
-- 对 agent 每次工具调用做策略管控并留存审计记录
-- 通过 vLLM/Ollama 等本地推理栈驱动 agent 而数据不外发
+- 在内网/隔离环境中运行代码类 agent 任务
+- 企业对 agent 工具调用做策略管控与全量审计
+- 用自托管开源模型端点驱动编程代理
 
 ## 场景标签
 
-`Agent 框架` `编码 Agent` `模型网关` · 领域:Agent 开发
+`Agent 框架` `编码 Agent` · 领域:Agent 开发
 
 ## 证据(README 行号)
 
 > L16: An on-prem, air-gap-capable deep agent platform. Model-agnostic by construction:
-> L130: |OpenAI-compatible adapter, streaming, reasoning-token stripping|✅ tested|
+> L67: Point it at anything OpenAI-compatible — vLLM, SGLang, TensorRT-LLM, llama.cpp,
 > L151: Control   Orchestrator → Context → Policy → Tool router    ← the harness
 
 ## 星数曲线
@@ -55,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-11-18 · 置信度 high · 依据 README sha `361a7cf87cf2` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-29 · 置信度 high · 依据 README sha `2a701e0cc0a2` · [字段定义](../../DATASET.md)*

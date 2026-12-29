@@ -2,9 +2,9 @@
 
 ⭐ 13 · Python · MIT · 推送 2026-12-23 · [GitHub](https://github.com/cohere-ai/cohere-compass-sdk) · 组织维护
 
-**对接 Compass 文档解析与索引的 Python SDK**
+**操作 Compass 索引与文档解析服务的 Python SDK**
 
-Cohere 官方维护的 Python SDK，包含 CompassParserClient 与 CompassClient 两类客户端：前者调用 Compass Parser REST API 解析单文件、多文件及整个文件夹，支持 pdf/docx/json/csv 等多种格式与本地、S3、GCS 等文件系统；后者对接 Compass API 服务器，对索引中的文档执行创建、删除与检索操作。需自备托管 Compass 服务器。v2.0 引入破坏性变更与异步客户端，运行依赖通过 pip/poetry/uv 安装。
+Compass SDK 是一个 Python 库，通过 CompassParserClient 调用 Compass Parser API（RESTful）解析 pdf/docx/json/csv 等多格式文件，支持本地、S3、GCS 等文件系统，需托管 Compass 服务器；CompassClient 用于对 Compass 索引执行文档创建、删除与搜索。提供 uploads 扩展批量上传目录并支持断点续传（SQLite/文件/内存三种 job store）、prune 与 dry_run；v2.0 引入异步客户端与异常式错误处理。通过 pip/poetry/uv 安装，开发者用 Poetry 管理环境、pytest 测试。
 
 ## 筛选速览
 
@@ -13,31 +13,32 @@ Cohere 官方维护的 Python SDK，包含 CompassParserClient 与 CompassClient
 | AI 角色 | `ai-ecosystem` | LLM/agent 周边工具 |
 | 许可风险 | `permissive` | MIT |
 | 部署形态 | `library` | 以包/库形式分发 |
-| 模型依赖 | locked-api |  |
+| 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |
 | 安装摩擦 | `low` | 无编译、无系统依赖或容器化 |
 | 成熟度 | — | 结构信号不足 |
 
 ## 能力要点
 
-- CompassParserClient 解析单/多文件与整个文件夹
-- 支持 pdf/docx/json/csv 等格式及本地/S3/GCS 等文件系统
-- CompassClient 支持索引文档的创建、删除与搜索
-- v2.0 新增异步客户端（CompassAsyncClient）
+- CompassParserClient 支持单/多文件与整目录解析，覆盖 pdf、docx、json、csv 等格式及本地/S3/GCS 文件系统
+- uploads 扩展支持断点续传（SQLite/JSON 文件/内存三种 job store）、prune 同步删除与 dry_run 预演
+- v2.0 支持异步客户端（CompassAsyncClient），错误处理改为异常抛出
+- pip/poetry/uv 三种安装途径，可选 extras 安装扩展依赖
 
 ## 适用场景
 
-- 在 Python 代码中批量解析文档并写入 Compass 索引
-- 构建基于 Compass 的检索应用
-- 需要异步接入 Compass API 的服务端开发
+- 将本地或云存储中的文档批量解析并插入 Compass 索引
+- 在 Python 应用中以编程方式创建、删除、搜索 Compass 索引文档
+- 大目录上传需要可中断恢复与按 include/exclude 模式同步的场景
 
 ## 场景标签
 
-`文档解析` `语义搜索` · 领域:知识与检索
+`文档解析` · 领域:知识与检索
 
 ## 证据(README 行号)
 
 > L5: The Compass SDK is a Python library that allows you to parse documents and insert them
+> L8: In order to parse documents, the Compass SDK relies on the Compass Parser API, which is
 > L18: To insert parsed documents into a `Compass` index, the Compass SDK provides a
 
 ## 星数曲线
@@ -54,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-10-31 · 置信度 high · 依据 README sha `db206461d7a9` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-29 · 置信度 high · 依据 README sha `26e42d695285` · [字段定义](../../DATASET.md)*

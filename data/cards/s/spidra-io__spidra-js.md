@@ -2,9 +2,9 @@
 
 ⭐ 13 · TypeScript · MIT · 推送 2026-12-03 · [GitHub](https://github.com/spidra-io/spidra-js) · [官网](https://spidra.io/) · 组织维护
 
-**Spidra 网页抓取/搜索服务的官方 Node.js SDK**
+**Spidra 官方 Node.js SDK：搜索、抓取与爬取网页为 LLM 就绪数据**
 
-面向 Node.js/TypeScript 开发者的官方 SDK，封装 Spidra API：网页搜索（web/news/images/videos/research/developer 六种来源）、单页抓取（最多 3 URL 并行）、浏览器动作序列（click/type/scroll/evaluate 等 13 种）、批量处理与整站爬取。抓取结果返回 markdown 或按 JSON Schema/Zod schema 约束的结构化 JSON，支持 geo 代理路由、cookie 认证页面与全页截图。需在 app.spidra.io 获取 API key 使用。
+面向 Node.js 开发者的 Spidra 官方 SDK，封装网页搜索、页面抓取、浏览器操作、批量处理与整站爬取五类能力，结果以结构化数据或干净 markdown 返回，可直接进入 LLM 管道。搜索支持 web/news/images/videos/research/developer 六类来源，抓取支持 JSON Schema 或 Zod 约束的 AI 提取、截图、地理代理与登录会话。服务为云端 API，需在 app.spidra.io 获取 API key，按 credits 计费。
 
 ## 筛选速览
 
@@ -20,17 +20,16 @@
 
 ## 能力要点
 
-- 六种来源搜索（含 arXiv/PubMed 论文与 GitHub issues）
-- prompt + JSON Schema/Zod schema 的 AI 结构化抽取，缺失字段返回 null
-- 13 种浏览器动作（click/type/scrollUntilEnd/evaluate/forEach 等）
-- geo 代理路由（40+ 国家）、cookie 认证页面抓取
+- 六类搜索来源（含 arXiv/PubMed 学术源与 GitHub 开发者源）
+- JSON Schema/Zod 约束的结构化 AI 提取，缺失字段返回 null
+- 支持整页截图、地理代理路由与 cookie 登录态抓取
+- search/scrape 均提供 start*/get* 手动作业轮询控制
 
 ## 适用场景
 
-- 为 LLM 管线准备干净的 markdown 语料
-- 按 schema 抽取网页数据为结构化 JSON
-- 对登录后或地区限制页面做抓取
-- 在抓取前自动执行点击、滚动等浏览器操作
+- 为 RAG 或 LLM 管道批量抓取网页并转成 markdown
+- 按 Schema 从商品页、招聘页提取结构化字段
+- 聚合搜索新闻、学术论文与 GitHub issue
 
 ## 场景标签
 
@@ -55,4 +54,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-11-01 · 置信度 high · 依据 README sha `3558f4c14fcf` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-29 · 置信度 mid · 依据 README sha `920c0035be78` · [字段定义](../../DATASET.md)*

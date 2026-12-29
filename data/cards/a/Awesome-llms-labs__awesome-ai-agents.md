@@ -2,16 +2,16 @@
 
 ⭐ 13 · Python · CC0-1.0 · 推送 2026-12-23 · [GitHub](https://github.com/Awesome-llms-labs/awesome-ai-agents) · 组织维护
 
-**AI agent 生态目录：框架、平台、协议、评测等分类收录**
+**面向开发者的 AI Agent 生态目录清单**
 
-以 awesome-list 形式维护的 AI agent 生态目录，按 Agent 框架与 SDK、托管开发平台、自主编码 agent、计算机/GUI 操作 agent、多 agent 编排、通信协议（MCP/A2A 等）、评测基准等类别组织条目，截至 2026 年 9 月更新，并提供 data/agents.json 机器可读副本。条目带状态标签（beta/legacy/archived/deprecated/sunsetting/maintenance）标注产品生命周期；README 声明其范围侧重生态广度，多 agent 协调深度由两个姊妹清单分担。
+一份以 awesome-list 形式维护的 AI agent 生态目录，按 Agent 框架与 SDK、托管开发平台、自主编码 agent、计算机/GUI agent、多 agent 编排等类别组织条目，并涵盖协议、评测、记忆、可观测性、市场、安全与沙箱等支撑层。每条附来源标注（OSS/厂商）与状态标签（beta/legacy/archived/deprecated/sunsetting/maintenance），并提供 data/agents.json 机器可读版本，数据截至 2026 年 12 月。定位为广度型入口清单，多 agent 编排的深度内容由两个姊妹清单分担。
 
 ## 筛选速览
 
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-knowledge` | 知识聚合/清单类 |
-| 许可风险 | `permissive` | CC0-1.0 |
+| 许可风险 | `viral` | CC0-1.0 |
 | 部署形态 | `None` |  |
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |
@@ -20,16 +20,16 @@
 
 ## 能力要点
 
-- 按框架/平台/编码 agent/GUI agent/编排/协议/评测等类别组织的条目清单
-- 条目带 beta/legacy/archived/deprecated/sunsetting/maintenance 状态标签
+- 覆盖框架/SDK、平台、编码 agent、GUI agent、编排、协议评测记忆观测等生态层
+- 条目带状态标签系统：beta/legacy/archived/deprecated/sunsetting/maintenance
 - 提供 data/agents.json 机器可读副本
-- 声明与 awesome-AI-agent-orchestration、awesome-multi-agents-workflow 两个姊妹清单分工
+- 与两个姊妹清单（orchestration、multi-agents-workflow）分工覆盖深度内容
 
 ## 适用场景
 
-- 选型时按类别浏览 AI agent 框架与托管平台
-- 查看某 agent 产品是否已被归档、弃用或进入维护模式
-- 以 JSON 数据形式在程序中读取 agent 生态条目
+- 为项目选型时查找可用的 agent 框架或托管平台
+- 了解 coding agent 与 computer-use agent 生态的整体格局
+- 通过状态标签避免采用已废弃或维护模式的项目
 
 ## 场景标签
 
@@ -38,8 +38,8 @@
 ## 证据(README 行号)
 
 > L1: # Awesome AI Agents Awesome
-> L5: This list tracks every notable product in the space as of **September 2026**. A machine-readable copy lives in `data
-> L9: **Status tags:** `(beta)` = public beta/preview · `(legacy)` = superseded but still around · `(archived)` = repo arc
+> L3: > AI agents are software systems that use large language models to plan, call tools, and carry out multi-step tasks 
+> L5: This list tracks every notable product in the space as of **December 2026**. A machine-readable copy lives in `data/
 
 ## 星数曲线
 
@@ -55,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-07 · 置信度 mid · 依据 README sha `86ae73ca367c` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-29 · 置信度 mid · 依据 README sha `dcc28358b713` · [字段定义](../../DATASET.md)*

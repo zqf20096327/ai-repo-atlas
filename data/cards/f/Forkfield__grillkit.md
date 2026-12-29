@@ -1,10 +1,10 @@
 # Forkfield/grillkit
 
-⭐ 13 · Python · NOASSERTION · 推送 2026-11-24 · [GitHub](https://github.com/Forkfield/grillkit) · 个人维护
+⭐ 13 · Python · NOASSERTION · 推送 2026-11-24 · [GitHub](https://github.com/Forkfield/grillkit) · 组织维护
 
-**自托管 AI 技术面试训练器：语音作答与实时评分**
+**自托管语音技术面试训练器：理论问答+编程实练+实时评分**
 
-面向求职者的技术面试训练器：从 YAML 题库（Python、Kafka、系统设计等）生成结构化面试会话，覆盖理论问答、编程题或两者组合，提供 1–5 分 AI 评分、每题最多 2 个追问、Monaco 编辑器编码练习（需 Judge0）、离线 Whisper 语音听写与可选 Piper 朗读。数据自托管于本地 SQLite，支持 Docker Compose 部署，模型接入任意 OpenAI 兼容 API（云端或本地），API key 与历史留在本机。
+FastAPI/Python 3.12 编写的自托管面试练习平台：从内置 YAML 题库（Python、Kafka、系统设计等轨道，分 junior/middle/senior 级别）生成会话，支持仅理论、仅编程或组合模式；理论题经 AI 打 1–5 分并最多追问 2 次，编程题用 Monaco 编辑器经 Judge0 运行公开测试、提交隐藏测试并获 AI 点评。语音为离线 Whisper 听写、可选 Piper TTS 读题、模型支持时可录 WAV 音频回答。数据存本地 SQLite 与 data/ 目录，通过 Docker Compose 部署，LLM 走任意 OpenAI 兼容 API（云或本地）。
 
 ## 筛选速览
 
@@ -20,26 +20,27 @@
 
 ## 能力要点
 
-- 理论问答与编程题双模式会话，AI 评分 1–5 分并支持追问
-- 离线 Whisper 听写、可选 Piper TTS 朗读、支持音频作答
-- 编码练习基于 Monaco 编辑器，Run/Submit 分别跑公开与隐藏测试（需 Judge0）
-- 本地 Dashboard 记录历史会话与逐题回顾页面
+- 结构化会话：轨道/级别/选题规划，逐题 1–5 评分与最多 2 次追问
+- 编程模式集成 Judge0：公开测试 Run、隐藏测试 Submit 加 AI 反馈
+- 离线 Whisper 听写与可选 Piper TTS 读题、音频回答
+- 会话历史 Dashboard、已知题标记与排除、每轮可选计时器
 
 ## 适用场景
 
-- 求职前按技术栈和级别进行结构化模拟面试
-- 用语音作答练习口头表达技术问题
-- 在本地部署中练习编码题并获得 AI 反馈
-- 标记已掌握题目并在后续会话中排除
+- 求职前按题库做模拟技术面试并查看逐题评分复盘
+- 用本地模型离线练习，面试记录不出本机
+- 标记已掌握的题目，后续会话自动排除
+- 开启计时器模拟真实面试的时间压力
 
 ## 场景标签
 
-`AI 助手` · 领域:对话与助手
+ · 领域:教育/求职训练工具
 
 ## 证据(README 行号)
 
 > L7: Open-source AI technical interview trainer. Practice **theory Q&A**, **live coding**, or **both in one session** fro
 > L24: |Where data lives|Vendor cloud|**Self-hosted**: SQLite + `data/` on your machine; use **Ollama**, vLLM, or any Open
+> L68: - **Theory** — WebSocket Q&A, AI scoring 1–5, up to 2 follow-ups per question
 
 ## 星数曲线
 
@@ -55,4 +56,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-11-18 · 置信度 high · 依据 README sha `2fb774871695` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-29 · 置信度 high · 依据 README sha `582b22464929` · [字段定义](../../DATASET.md)*

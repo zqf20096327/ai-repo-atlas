@@ -1,10 +1,10 @@
 # yyu0310/cc-to-grok-bridge
 
-⭐ 12 · Python · MIT · 推送 2026-12-02 · [GitHub](https://github.com/yyu0310/cc-to-grok-bridge) · 个人维护 · 中文 README
+⭐ 12 · Python · MIT · 推送 2026-12-02 · [GitHub](https://github.com/yyu0310/cc-to-grok-bridge) · 个人维护
 
-**把 Claude Code 配置桥接到 Grok Build 的适配层**
+**把 Claude Code 的规则/技能/hooks 桥接复用到 Grok Build**
 
-面向已用 Claude Code 的开发者，将其 rules/skills/hooks/memory 迁移复用到 Grok Build：系统提示指向同一 CLAUDE.md，复用 ~/.claude/commands 技能，通过 hook_adapter.py 翻译 Grok 与 CC 的 stdin 字段名和 deny 协议以保留安全硬阻断，另有 CC→Grok 内存同步（可选受限回推）与按类型重装 MCP 的指引。兼容性按 System Prompt/skill/Memory 高、Hooks/MCP 中、Plugins 低给出矩阵。要求 macOS/Linux + Python 3.10 + 双方 CLI 已就绪，桥接脚本本身无需 API key，git clone 源码安装。
+一套桥接脚本：将 Claude Code 工作区配置迁移到 Grok Build——系统提示指向同一 CLAUDE.md、复用 ~/.claude/commands 技能、经 hook_adapter.py 把现有 CC 安全脚本翻译成 Grok 的 deny 协议实现硬拦截，另有 memory_sync 的单向内存拉取与可选推送。附 ccgrok.sh 研究助手包装器，以只读标志运行 grok -p。要求 macOS/Linux、Python 3.10+，且需已装好 Claude Code 与 Grok Build CLI；脚本本身不复制任何密钥。
 
 ## 筛选速览
 
@@ -20,20 +20,20 @@
 
 ## 能力要点
 
-- hook 适配器翻译 Grok/CC 的 payload 与 deny 协议，复用既有 CC 安全脚本实现硬阻断
-- 复用同一 CLAUDE.md 系统提示与 ~/.claude/commands 技能集（含 symlink）
-- CC→Grok 内存拉取 + 三区隔离，可选受限回推 general/
-- 按兼容性矩阵（提示/技能/内存高、Hooks/MCP 中、插件低）列明各域差距
+- hook 适配器翻译 payload 字段与 deny 协议，实现工具调用硬拦截
+- 复用 CLAUDE.md 与 ~/.claude/commands 技能（含符号链接）
+- CC→Grok 内存拉取 + 三区隔离 + rules 指针，可选受限推送
+- ccgrok.sh 以只读标志驱动 grok -p 做干净目录的研究查询
 
 ## 适用场景
 
-- 把现有 Claude Code 的规则、技能与安全 hook 带到 Grok Build 上继续使用
-- 在同一工作区内让 Grok 沿用 CC 的敏感文件读取阻断策略
-- 统一管理双 CLI 的记忆与 MCP 配置迁移
+- 把已有的 Claude Code hooks 安全策略原样套用到 Grok Build
+- 在 Grok 会话中复用 Claude Code 的技能与项目规则
+- 用只读包装器跑带来源标注的纯研究查询
 
 ## 场景标签
 
- · 领域:AI 编码工具/开发者工具
+`编码 Agent` · 领域:编码与开发
 
 ## 证据(README 行号)
 
@@ -55,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-11-01 · 置信度 high · 依据 README sha `721a0fdf1cd9` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-29 · 置信度 high · 依据 README sha `6037fafb3d96` · [字段定义](../../DATASET.md)*

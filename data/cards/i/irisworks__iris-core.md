@@ -1,10 +1,10 @@
 # irisworks/iris-core
 
-⭐ 13 · TypeScript · Apache-2.0 · 推送 2026-12-23 · [GitHub](https://github.com/irisworks/iris-core) · [官网](https://irisflow.dev) · 组织维护
+⭐ 13 · TypeScript · Apache-2.0 · 推送 2026-12-23 · [GitHub](https://github.com/irisworks/iris-core) · [官网](https://irisflow.dev) · 个人维护
 
-**自托管 Slack/Telegram AI agent：运行时自我扩展技能与子agent**
+**自托管 Slack/Telegram AI 运维代理，可运行时自我扩展技能**
 
-可自托管的 AI 操作型 agent：通过 Slack、Telegram 或内置 Web UI 对话下达任务，它执行命令、在运行时编写并热重载自己的技能（SKILL.md 目录+脚本）、按需生成子 agent 队列（Docker 或 Firecracker microVM 隔离，含 KVM 硬件边界/jailer/seccomp 多层防护）。支持 Anthropic、OpenAI、Azure AI Foundry、AWS Bedrock 多供应商切换，MCP 服务器经 meta/mcp.json 热加载接入，GitHub 作为技能长期记忆源。一条 curl|bash 命令在 Ubuntu 22.04 上以 systemd 服务方式安装。限制：面向 Linux 服务器自托管，Firecracker/KVM 与 Azure Key Vault 为可选加固项。
+部署在自有 Linux 机器上的 AI 代理：通过 Slack、Telegram 或内置 Web UI 接收指令，执行命令、编写并热加载自身技能、按需派生子代理（可隔离在 Docker 或 Firecracker microVM 中）。技能以 SKILL.md 目录组织，热更新无需重启；渠道行为按 channels.json 配置（dm/admin/thread/leads/passthrough 等模式）；机密支持本地加密存储、注入代理或 Azure Key Vault；LLM 调用带重试、退避与上下文自动压缩；GitHub 作为技能与配置的持久化来源。安装为一条 curl 脚本，注册为 systemd 服务。
 
 ## 筛选速览
 
@@ -20,20 +20,21 @@
 
 ## 能力要点
 
-- 运行时自写技能并热重载，无需重新部署
-- 子 agent 队列：Docker 默认，可选 Firecracker microVM（KVM+jailer+seccomp）隔离
-- Slack/Telegram/Web UI 三种传输通道共用一个引擎，通道行为按 channels.json 五种模式配置
-- MCP 服务器热加载接入，LLM 供应商经环境变量切换
+- 运行时编写并热加载自身技能，无需重新部署
+- 子代理按需派生，可选 Docker 或 Firecracker microVM（KVM 硬件隔离、jailer、seccomp）
+- 三种传输通道：Slack、Telegram、可选内置 Web UI
+- 五种 bash 沙箱隔离级别（host/bwrap/docker/firecracker 静态/动态池）
 
 ## 适用场景
 
-- 在 Slack/Telegram 里让 AI 队友执行命令、处理文件与自动化任务
-- 运维场景中让 agent 自扩展现场技能并提交回私有 GitHub 仓库沉淀
-- 需要强隔离的多人/多频道 agent 服务，每频道独立 microVM
+- 在 Slack/Telegram 里让 AI 代理代为执行运维命令与搭建工作流
+- 需要子代理运行在 microVM 隔离边界内的自托管部署
+- 让代理把自写技能提交到私有 GitHub 仓库作为长期记忆
+- 通过 passthrough 模式把消息转发到外部 HTTP 端点
 
 ## 场景标签
 
-`Agent 框架` `多智能体` · 领域:Agent 开发
+`AI 助手` · 领域:对话与助手
 
 ## 证据(README 行号)
 
@@ -55,4 +56,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-10-31 · 置信度 mid · 依据 README sha `2c6bef05c62e` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-29 · 置信度 mid · 依据 README sha `c0ea21eb289f` · [字段定义](../../DATASET.md)*

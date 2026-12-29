@@ -2,9 +2,9 @@
 
 ⭐ 13 · Kotlin · Apache-2.0 · 推送 2026-11-17 · [GitHub](https://github.com/ochornenko/virtual-background-android) · 个人维护
 
-**Android 实时虚拟背景示例应用：人像分割后替换背景**
+**Android 实时虚拟背景示例应用，用 TLite 人体分割换背景**
 
-Android 示例应用，用 TensorFlow Lite 的 selfie_segmenter.tflite 模型做人像分割，配合 OpenGL ES 着色器将摄像头画面中的人像与虚拟背景实时混合渲染。相机采集走 Camera2 API，经 SurfaceTexture 外部纹理进入 GPU 处理管线；分割输入缩放至 256x256，输出的概率掩码用于前景/背景混合。仓库附带四种 CPU 架构的预编译 libtensorflowlite.so，需先运行脚本克隆 TensorFlow/FlatBuffers 头文件，再在 Android Studio 中打开构建。
+基于 TensorFlow Lite 人体分割（selfie_segmenter.tflite）的 Android 示例应用，通过 Camera2 采集、OpenGL ES 三纹理管线渲染，将分割掩码与自定义背景纹理混合实现实时虚拟背景，掩码用 smoothstep(0.3,0.7) 软化边缘。使用 Kotlin 与 C++（NDK）实现，仓库内置四种 CPU 架构的预编译 libtensorflowlite.so；如需重编译 TFLite 库，提供基于 Docker 的 Bazel 构建脚本。适用于视频会议或直播场景。
 
 ## 筛选速览
 
@@ -20,16 +20,16 @@ Android 示例应用，用 TensorFlow Lite 的 selfie_segmenter.tflite 模型做
 
 ## 能力要点
 
-- TensorFlow Lite selfie_segmenter 模型实时人像分割
-- OpenGL ES 着色器完成掩码混合与比例校正渲染
-- 预编译四种架构（arm64-v8a/armeabi-v7a/x86/x86_64）的 libtensorflowlite.so
-- 可选 Docker 流水线重建 TensorFlow Lite 库
+- TensorFlow Lite selfie_segmenter 模型实时人体分割
+- OpenGL ES 三纹理管线（输入/输出/背景）混合渲染
+- 内置 arm64-v8a/armeabi-v7a/x86/x86_64 预编译 libtensorflowlite.so
+- 提供 Docker 化的 TFLite 库重构建脚本（pinned 版本）
 
 ## 适用场景
 
-- 在 Android 应用中实现视频会议或直播的实时虚拟背景
-- 参考 Camera2 + OpenGL ES + TFLite 的端侧推理渲染管线
-- 学习 C++/Kotlin 混合的移动端实时视频处理实现
+- 视频会议中替换摄像头背景
+- 直播推流时应用自定义虚拟背景
+- 参考 Android 端分割模型与 GPU 渲染集成实现
 
 ## 场景标签
 
@@ -54,4 +54,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-10-31 · 置信度 mid · 依据 README sha `058e4f7068d0` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-29 · 置信度 mid · 依据 README sha `ec37ad001aec` · [字段定义](../../DATASET.md)*

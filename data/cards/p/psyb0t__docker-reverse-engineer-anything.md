@@ -2,9 +2,9 @@
 
 ⭐ 13 · TypeScript · WTFPL · 推送 2026-11-27 · [GitHub](https://github.com/psyb0t/docker-reverse-engineer-anything) · 个人维护
 
-**把 APK 逆向工具打包成 Docker，供 AI agent 通过 MCP 调用**
+**把 APK 逆向工具打包为 Docker 镜像，供 AI Agent 经 MCP 调用**
 
-将 morluto 的 REA（MCP server + CLI）打包为 Docker 镜像：内置 rea-agents 6.4.0（170 个 MCP 工具）、OpenJDK 21、JADX、Apktool 3.0.3、adb 与 Node.js 24，支持 amd64/arm64。通过 token 鉴权的 Streamable HTTP MCP 端点（默认 bridge 模式）暴露，也可运行原生 stdio MCP 或直接调用 REA CLI。支持反编译 APK、追踪引用、读取资源、经 adb 操作设备，以及 Electron、.NET、Go、Rust、WASM、SQLite 等静态分析；Ghidra 原生反编译为按需下载的可选项（amd64，校验 SHA-256）。README 强调容器即安全边界，工具不做权限检查，仅用于自有或获授权的软件。
+morluto/rea（rea-agents npm 包）的非官方 Docker 封装：镜像内预装 REA 6.4.0（170 个 MCP 工具）、OpenJDK 21、jadx-headless-mcp、Apktool 3.0.3、adb 与 Node.js 24，支持 linux/amd64 与 arm64，免去上游要求用户自装 JDK/JADX/Apktool 的步骤。暴露三种运行方式：默认的 Streamable HTTP MCP 端点（8080 端口，bearer token 鉴权）、stdio MCP、以及 REA CLI。Ghidra 原生反编译不在镜像内，通过 REA_INSTALL=ghidra 首次启动拉取并校验 SHA-256（仅 amd64）。README 明确容器本身不做权限检查，安全靠容器边界与加固标志。仓库代码 WTFPL 许可，REA 本体 MIT。
 
 ## 筛选速览
 
@@ -20,16 +20,17 @@
 
 ## 能力要点
 
-- 镜像内置 170 个 MCP 工具与 OpenJDK 21、JADX、Apktool、adb，APK 开箱即用
-- 三种运行模式：HTTP bridge（token 鉴权）、stdio MCP、REA CLI
-- Ghidra 按需下载（约 900 MB，固定 SHA-256 校验），另支持自带 IDA/JEB
-- 提供 Claude Code/Codex/OpenClaw 的技能与插件集成
+- 镜像内置 170 个 MCP 工具与 JDK/JADX/Apktool/adb，APK 分析开箱即用
+- 三种运行模式：HTTP MCP bridge（token 鉴权）、stdio MCP、REA CLI
+- Ghidra 按需安装并做固定 SHA-256 校验，另支持自带 IDA/JEB
+- 提供 Claude Code/Codex/OpenClaw 的 agent skill 与 OpenClaw 插件
 
 ## 适用场景
 
-- 让 AI agent 反编译并分析无源码的 Android APK
-- 通过 MCP 端点让 agent 读取资源、追踪引用、操作 adb 设备
-- 对 Electron、.NET、Go、Rust 二进制做静态检查
+- 让 AI Agent 反编译 APK 并追踪引用、读取资源
+- 免手工安装 JDK/JADX/Apktool，用 Docker 一条命令起逆向环境
+- 通过 adb 与真实设备交互做动态分析
+- 分析 Electron 包、.NET 程序集、Go/Rust 二进制
 
 ## 场景标签
 
@@ -55,4 +56,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-11-20 · 置信度 high · 依据 README sha `bd228d1b23d2` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-29 · 置信度 high · 依据 README sha `ed623090a245` · [字段定义](../../DATASET.md)*

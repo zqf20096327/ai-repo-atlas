@@ -2,44 +2,45 @@
 
 ⭐ 14 · Go · MIT · 推送 2026-12-27 · [GitHub](https://github.com/EndoTheDev/omega) · 个人维护
 
-**自托管 AI agent 平台：单二进制 CLI+WebUI，多 LLM 路由**
+**自托管 AI 助手：读文件、执行命令、编辑代码，多形态交付**
 
-以 Go 编写的自托管 AI agent 平台：读取文件、运行命令、编辑代码，向 Ollama/OpenAI/Anthropic 等 LLM 提供方流式请求。单二进制提供两种形态：CLI agent 循环（首次运行进入设置向导）与 `omega serve` 启动的 WebUI，后者含持久会话、上下文压缩、VS Code 风格可拖拽面板、文件管理器、终端、审批门、看板与多命名 agent 并行运行。对话可分支（每次重试为可切换变体），agent 可通过判定卡中途询问。注意：shell 工具无沙箱执行 LLM 生成的命令，敏感场景建议用本地 Ollama。
+Go 编写的自托管 AI 助手，读取文件、运行命令并编辑代码，对接 LLM 提供方并实时流式输出；单一二进制提供三种形态：CLI agent 循环（首-run 引导设置向导）、`omega serve` 提供的 webui（VS Code 式可拖拽面板、会话管理、终端、文件管理器、审批门、看板）以及 Windows/macOS 原生桌面应用。对话可分支，风险 shell 命令需过审批门，多个命名 agent 并行运行，会话可仅存内存。README 明确警告 shell 工具执行 LLM 生成的命令且无沙箱。
 
 ## 筛选速览
 
 | 维度 | 判定 | 备注 |
 |---|---|---|
-| AI 角色 | `ai-ecosystem` | LLM/agent 周边工具 |
+| AI 角色 | `ai-native` | 本体是模型或模型工具 |
 | 许可风险 | `permissive` | MIT |
-| 部署形态 | `library` | 以包/库形式分发 |
+| 部署形态 | `desktop` | 安装包/桌面程序 |
 | 模型依赖 | local-ok | 支持本地模型 |
 | 硬件要求 | — | 无带数字的原话,不猜 |
 | 安装摩擦 | `low` | 无编译、无系统依赖或容器化 |
-| 成熟度 | `idea` | |
+| 成熟度 | — | 结构信号不足 |
 
 ## 能力要点
 
-- 单二进制含 CLI agent 与嵌入式 WebUI 两种形态
-- 多提供方 LLM 流式路由：Ollama + OpenAI + Anthropic
-- 对话分支、判定卡交互、风险命令审批门、临时会话
-- 进程内 Go 模块系统与多命名 agent 并行
+- 单一二进制三种形态：CLI、webui、Windows/macOS 桌面应用
+- webui 内嵌终端、文件管理器、浏览器、审批门与看板，无需独立前端
+- 对话分支：每次重试生成可切换的兄弟变体
+- 风险 shell 命令审批门，聊天可设为仅内存的临时会话
 
 ## 适用场景
 
-- 自托管一个可读写文件、执行命令的终端 agent
-- 在浏览器中管理多会话与多 agent 的 LLM 工作台
-- 敏感数据场景下用本地 Ollama 避免内容上云
+- 自托管环境中运行可读写文件、执行命令的终端 AI 助手
+- 通过浏览器或桌面应用管理多个持久化 agent 会话
+- 对 LLM 生成的 shell 命令做审批把关
+- 多实例部署后在桌面端切换连接不同 omega 实例
 
 ## 场景标签
 
-`编码 Agent` `AI 助手` · 领域:编码与开发
+`AI 助手` `编码 Agent` · 领域:编码与开发
 
 ## 证据(README 行号)
 
 > L9: omega is an AI assistant that reads files, runs
-> L10: commands, and edits code. It talks to LLM providers (Ollama, OpenAI,
-> L76: HTTP channel -> agent (loop + tools) -> llm (provider streaming)
+> L12: faces: a plain CLI agent loop (first run walks you through setup), a
+> L13: served webui, and a native desktop app for Windows and macOS - persistent
 
 ## 星数曲线
 
@@ -55,4 +56,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-11-20 · 置信度 high · 依据 README sha `bb550d44abb3` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-29 · 置信度 high · 依据 README sha `cfe7792382fa` · [字段定义](../../DATASET.md)*

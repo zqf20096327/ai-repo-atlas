@@ -2,9 +2,9 @@
 
 ⭐ 13 · TypeScript · MIT · 推送 2026-12-23 · [GitHub](https://github.com/zs-andy/lms-cli) · 个人维护 · 中文 README
 
-**面向学生与 AI agent 的多平台 LMS 终端查询与只读 MCP 服务器**
+**面向学生与 AI agent 的多校 LMS 命令行与 MCP 服务器**
 
-终端 CLI 与只读 MCP 服务器，统一查询 Canvas、Blackboard、Moodle 三类学校 LMS 的课程、公告、作业、成绩、文件与日历。以 profile 隔离多校凭据，会话经 OS keychain 加密；工具明确只读，不提交作业、不发起考试。为 Codex 与 Claude Code 提供插件，并为任意 MCP 客户端提供 stdio 接入。安装脚本自包含 Node.js，支持 Homebrew/Scoop/Winget 清单，内置带校验与回滚的更新机制。后台静默重登录为默认关闭的可选功能，且无显示服务器的 headless Linux 不支持。
+统一的终端工具，跨 Canvas、Blackboard、Moodle 查询课程、公告、作业、成绩、文件与日历；同时提供默认只读的 MCP 服务器，供 Codex、Claude Code 等 agent 调用。默认 profile 为只读，可按 profile 分级开启写入（草稿/标准），写入带 --dry-run SHA-256 预检并需显式确认，测验与原始 HTTP 永久禁用。会话经 OS keychain 加密，安装器自带 Node.js，无需管理员权限。
 
 ## 筛选速览
 
@@ -20,16 +20,17 @@
 
 ## 能力要点
 
-- 一个终端接口查询 Canvas/Blackboard/Moodle，多校 profile 隔离凭据与缓存
-- 只读 MCP 服务器：显式工具白名单与 JSON Schema 校验，不改写 LMS 数据
-- 为 Codex 与 Claude Code 提供插件，另支持任意 MCP 客户端 stdio 接入
-- SHA-256 校验的独立发行包与支持回滚的自更新；本地 todo 可导出 .ics 日历
+- 单一 CLI 跨 Canvas/Blackboard/Moodle 查询课程、成绩、公告与文件
+- 默认只读 MCP 服务器，写入需逐 profile 开启并带审计与 --confirm
+- 粘贴任意学校/课程 URL 自动检测平台并配置，支持 Moodle 子路径
+- 本地待办导出 .ics 日历，会话经 OS keychain 加密
 
 ## 适用场景
 
-- 在终端查课程、截止日期、成绩并下载课件
-- 让 Codex/Claude Code 等 agent 只读访问学校 LMS 数据
-- 跟踪公告中的日程变动并把待办导出为日历
+- 在终端一站式查询多所学校的课程、截止日期与成绩
+- 让 Claude Code/Codex 等 agent 通过 MCP 只读读取学校 LMS 数据
+- 跟踪公告中的日程变动并导出到本地日历
+- 在国内或英文界面环境下使用中英双语登录窗口完成 SSO 认证
 
 ## 场景标签
 
@@ -37,9 +38,8 @@
 
 ## 证据(README 行号)
 
-> L5: **Multi-school Canvas, Blackboard & Moodle CLI and read-only MCP server for Codex, Claude Code, and terminal workflo
-> L22: - **Agent-ready via MCP**: First-class plugins for **Codex** (`plugins/lms-cli/`) and **Claude Code** (`plugins/lms
-> L23: - **Strictly read-only by design**: Explicit tool allowlist and JSON Schema validation — never submits assignments,
+> L5: **Multi-school Canvas, Blackboard & Moodle CLI and default-read-only MCP server (with opt-in, audited upload & write
+> L21: - **CLI-first & harness-agnostic (zero plugin required)**: Any shell-capable third-party agent harness (OpenCode, C
 
 ## 星数曲线
 
@@ -55,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-11-27 · 置信度 high · 依据 README sha `fcd035b97c47` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-29 · 置信度 high · 依据 README sha `610eda28edcf` · [字段定义](../../DATASET.md)*

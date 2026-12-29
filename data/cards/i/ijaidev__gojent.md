@@ -2,9 +2,9 @@
 
 ⭐ 14 · Go · Apache-2.0 · 推送 2026-12-25 · [GitHub](https://github.com/ijaidev/gojent) · [官网](gojent.com) · 个人维护
 
-**Go 开发者的强类型 agent 运行时库**
+**Go 开发者的轻量 AI agent 运行时：流式循环、类型化工具、多模型适配**
 
-面向 Go 开发者的 agent 运行时库，核心由 agent、llm、tool、session 四个包组成，根模块无第三方依赖。提供单一流式优先的执行循环、基于 Go 类型的工具定义（自动生成并校验 JSON Schema）、provider 无关的消息模型，以及仅含 Load/Append 两个方法的持久化契约。OpenAI、Anthropic、Gemini 适配器与 SQLite/PostgreSQL 存储以独立模块提供；附带的 codjent 示例编码 agent 仅为参考实现，无认证与部署方案。要求 Go 1.25.5 及以上。
+为 Go 开发者提供的 AI agent 运行时库：单一流式优先执行循环，工具以 Go 类型定义并由 JSON Schema 生成与校验，另含会话管理、子 agent、结构化输出与上下文压缩等模块。核心模块零第三方依赖，OpenAI/Anthropic/Gemini 适配器、持久化会话存储、MCP 客户端与 OpenTelemetry 遥测均为独立可选模块。要求 Go 1.25.5+，当前处于 v0.x 阶段，次版本可能含破坏性变更。附示例 coding agent 应用 codjent。
 
 ## 筛选速览
 
@@ -12,35 +12,34 @@
 |---|---|---|
 | AI 角色 | `ai-ecosystem` | LLM/agent 周边工具 |
 | 许可风险 | `permissive` | Apache-2.0 |
-| 部署形态 | `library` | 以包/库形式分发 |
+| 部署形态 | `None` |  |
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |
 | 安装摩擦 | `low` | 无编译、无系统依赖或容器化 |
-| 成熟度 | — | 结构信号不足 |
+| 成熟度 | `idea` | |
 
 ## 能力要点
 
-- 四个包组成的核心，根模块零第三方依赖
-- 工具输入输出为 Go 类型，自动生成并校验 JSON Schema
-- OpenAI/Anthropic/Gemini 适配器位于统一 llm.Model 接口后的独立模块
-- 策略与审批机制：未识别决策按拒绝处理，审批不可被模型跳过
+- 核心模块零第三方依赖，四包结构（agent/llm/tool/session）
+- 类型化工具：JSON Schema 自动生成并在 handler 前校验
+- OpenAI、Anthropic、Gemini 适配器统一于一个 llm.Model 接口
+- 内置 MCP 客户端与 OpenTelemetry GenAI 遥测（独立模块）
 
 ## 适用场景
 
-- 在 Go 项目中构建调用工具的 LLM agent
-- 为 agent 运行接入 OpenAI/Anthropic/Gemini 模型并按需切换
-- 需要对工具调用做策略控制与人工审批的场景
-- 需要会话记录持久化到 SQLite/PostgreSQL 的 agent 应用
+- 用 Go 构建带工具调用能力的 LLM agent 应用
+- 在无第三方依赖约束的 Go 项目中接入 agent 运行时
+- 通过 OpenTelemetry 对 agent 调用链做遥测追踪
 
 ## 场景标签
 
-`Agent 框架` · 领域:Agent 开发
+`Agent 框架` `编码 Agent` · 领域:Agent 开发
 
 ## 证据(README 行号)
 
-> L7: **A small, strongly typed agent runtime for Go.**
-> L19: - **Provider neutral.** OpenAI, Anthropic, and Gemini adapters live in separate
-> L24: The repository also ships codjent, a sample coding
+> L8: **Gojent is a small, strongly typed AI agent runtime for Go (Golang).** One
+> L20: - **Small core.** Four packages: `agent`, `llm`, `tool`, and `session`.
+> L25: - **Provider neutral.** OpenAI, Anthropic, and Gemini adapters live in separate
 
 ## 星数曲线
 
@@ -56,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-11-20 · 置信度 high · 依据 README sha `15300080f2e6` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-29 · 置信度 high · 依据 README sha `7d7da8cc7016` · [字段定义](../../DATASET.md)*

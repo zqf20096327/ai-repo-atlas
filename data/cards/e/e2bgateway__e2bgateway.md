@@ -1,10 +1,10 @@
 # e2bgateway/e2bgateway
 
-⭐ 13 · Go · Apache-2.0 · 推送 2026-12-22 · [GitHub](https://github.com/e2bgateway/e2bgateway) · [官网](https://deepwiki.com/e2bgateway/e2bgateway) · 组织维护
+⭐ 13 · Go · Apache-2.0 · 推送 2026-12-22 · [GitHub](https://github.com/e2bgateway/e2bgateway) · [官网](https://deepwiki.com/e2bgateway/e2bgateway) · 组织维护 · 中文 README
 
-**给 AI agent 沙箱用的统一网关：兼容 E2B API 接多后端**
+**面向 AI agent 的 E2B 兼容沙箱网关：一套 API 接多个后端**
 
-一个 AI agent 沙箱抽象网关层，实现与官方 E2B 客户端协议完全兼容的接口，将请求透明路由到不同底层运行时（E2B Cloud、agent-sandbox、OpenSandbox，另有 CubeSandbox 等规划中后端）。提供沙箱生命周期、代码执行、Shell 命令、文件系统、端口转发与模板管理的 REST API 及 WebSocket 流式通道，内置认证、限流、审计日志与 OpenTelemetry 可观测性。Go 语言实现，提供 make build 构建方式与 YAML 配置文件，支持 HTTPS 监听。
+作为 AI agent 沙箱的抽象网关层，提供与官方 E2B 客户端协议兼容的接口，将请求透明路由到 agent-sandbox、OpenSandbox 等后端运行时。实现完整的 E2B REST API（沙箱生命周期、代码执行、命令、文件操作、端口转发、模板管理）与流式 WebSocket 通道。内置认证、限流、审计日志与 OpenTelemetry 可观测性，支持多后端动态路由、负载均衡与故障转移。Go 实现，HTTPS 证书支持热更新。
 
 ## 筛选速览
 
@@ -20,25 +20,26 @@
 
 ## 能力要点
 
-- 实现完整 E2B REST API，现有 E2B SDK 用户仅改 URL 即可接入
-- 多后端动态路由、负载均衡与故障转移
-- 内置认证、限流、审计日志与 OpenTelemetry
-- 支持 Kubernetes CRD（SandboxClaim）与容器型沙箱后端
+- 实现完整 E2B REST API 与 WebSocket 流式通道，E2B SDK 仅改 URL 即可接入
+- 多后端路由：E2B Cloud 透传、agent-sandbox（K8s CRD）、OpenSandbox（容器）
+- 内置认证、限流、审计日志与 OpenTelemetry 可观测性
+- HTTPS 证书启动加载与定期热重载，证书状态导出为指标
 
 ## 适用场景
 
-- 在不更换沙箱后端的前提下迁移或混用多个沙箱运行时
-- 在 Kubernetes 集群中为 agent 提供统一的沙箱 API 入口
-- 为多沙箱集群做路由、负载均衡与故障转移
+- 已有 E2B SDK 代码需迁移到自托管沙箱后端，避免厂商锁定
+- 在 Kubernetes 上通过 agent-sandbox CRD 运行沙箱集群
+- 多个沙箱集群间做动态路由、负载均衡与故障转移
 
 ## 场景标签
 
- · 领域:AI agent 基础设施/沙箱网关
+ · 领域:AI agent 基础设施/沙箱运行时
 
 ## 证据(README 行号)
 
+> L25:  The E2B-compatible gateway for AI agent sandboxes — one API, any backend.
 > L27: E2BGateway acts as an abstraction gateway layer for AI agent sandboxes. It provides a fully compatible interface al
-> L33: - **Multi-backend routing** — Dynamic routing, load balancing, and failover between sandbox clusters
+> L66: E2BGateway implements the complete E2B REST API:
 
 ## 星数曲线
 
@@ -54,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-11-19 · 置信度 high · 依据 README sha `65761a0acd46` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-29 · 置信度 high · 依据 README sha `ae016dead0cb` · [字段定义](../../DATASET.md)*

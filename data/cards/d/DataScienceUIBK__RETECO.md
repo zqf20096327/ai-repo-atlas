@@ -2,9 +2,9 @@
 
 ⭐ 13 · Python · 推送 2026-12-24 · [GitHub](https://github.com/DataScienceUIBK/RETECO) · [官网](https://datascienceuibk.github.io/RETECO/) · 组织维护
 
-**SemEval-2027 推理型检索评测任务的数据与基线套件**
+**SemEval-2027 推理导向检索共享任务的数据与基线工具包**
 
-RETECO 是被 SemEval-2027 接纳的共享任务（Task 1），面向需要推理证据适用时序与对话已确立内容的检索。发布 24 个领域、约 216 万文档的训练/开发数据（Hugging Face），含 TREC qrels；分两个赛道：时序检索（TEMPO，13 领域）与会话检索（RECOR，11 领域）。提供 starter kit：BM25 基线、pytrec_eval 评分器、提交格式检查器与确定性构建脚本，本地评分用与排行榜相同的 nDCG@10 指标。最终测试集不公开。
+SemEval-2027 Task 1 的官方仓库，提供面向时间与对话推理的检索评测：24 个领域、216 万文档的检索语料，划分为时间检索（Track 1）与对话检索（Track 2）等 5 个子赛道。数据经 Hugging Face 分发（v1.1 约 3.2 GB），附带 BM25 基线、pytrec_eval 评分器、提交格式检查器与确定性构建脚本。语料源自 TEMPO 与 RECOR 两个上游基准；测试集单独保留不公开。
 
 ## 筛选速览
 
@@ -20,16 +20,16 @@ RETECO 是被 SemEval-2027 接纳的共享任务（Task 1），面向需要推�
 
 ## 能力要点
 
-- 2.16M 文档、24 领域的 train/dev 数据与 gold judgments 一次下载
-- 5 个子赛道：时序、逐步、会话、gold-passage 生成、完整会话 RAG
-- starter kit 含 BM25 基线、官方 pytrec_eval 评分器与格式检查器
-- 数据按文本（CC BY-SA 4.0）与标注（CC BY 4.0）双许可发布
+- 24 个领域、2.16M 文档的训练/开发数据，70/30 固定种子划分并附带 gold qrels
+- 5 个子赛道（时间检索、步进检索、对话检索、gold-passage 生成、完整 RAG）
+- starter_kit 提供 BM25 基线、官方评分器、格式检查与数据构建脚本
+- 样例数据包展示记录与提交格式，并锚定上游数据集版本
 
 ## 适用场景
 
-- 为 SemEval-2027 Task 1 构建并本地评分检索系统
-- 用 BM25 基线对照自己的推理型检索方法
-- 研究时序敏感与多轮会话检索的数据集需求
+- 报名参加 SemEval-2027 推理检索任务并本地复现官方指标
+- 为时间约束与多轮对话场景构建和评测检索系统
+- 基于 TEMPO/RECOR 语料开展检索与 RAG 研究
 
 ## 场景标签
 
@@ -37,9 +37,8 @@ RETECO 是被 SemEval-2027 接纳的共享任务（Task 1），面向需要推�
 
 ## 证据(README 行号)
 
-> L5: ### A SemEval-2027 Shared Task on Reasoning-Oriented Retrieval
 > L10: SemEval-2027 Task 1
-> L36: |**30 Aug 2026**|🚀|**Training and development data released.** All 24 domains, 2.16M documents, 70/30 train/dev spl
+> L76: The official train/dev release is on Hugging Face:
 
 ## 星数曲线
 
@@ -55,4 +54,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-05 · 置信度 high · 依据 README sha `c25e95ee1208` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-29 · 置信度 high · 依据 README sha `c336dceafa2a` · [字段定义](../../DATASET.md)*

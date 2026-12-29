@@ -2,9 +2,9 @@
 
 ⭐ 13 · NOASSERTION · 推送 2026-12-06 · [GitHub](https://github.com/justin-marian/awesome-medical-rag) · 个人维护
 
-**医学 QA/RAG 论文与数据集策展清单（250+ 条）**
+**医学 QA/RAG 研究论文与数据集策展清单（352 条）**
 
-Markdown 编写的医学 AI 研究资源清单：收录 250+ 篇论文、数据集与基准，覆盖医学 RAG、GraphRAG/知识图谱、临床/EHR 检索增强、多语言医学 LLM（中/日/法/西/越/葡等）与安全评估方向。条目按方法与领域分类组织，附研究路线图（Research Map）给出各方向的推荐起点论文与理由；面向医学 NLP 与临床 AI 方向的研究者与开发者。以纯文档形式提供，CC BY 4.0 许可，通过 PR 接收贡献。
+收录 352 篇论文、数据集与基准，覆盖医学检索增强生成（RAG）、多语言问答、知识图谱与临床 LLM。条目按方法（GraphRAG、PEFT、视觉 QA）、领域（心理健康、放射学等）与主题（临床/EHR 检索、安全评估、检索优化）组织，并提供医学 RAG 阅读路径指引。以 awesome 清单形式维护，接受社区 PR 贡献，目录以 CC BY 4.0 许可发布。
 
 ## 筛选速览
 
@@ -20,16 +20,16 @@ Markdown 编写的医学 AI 研究资源清单：收录 250+ 篇论文、数据�
 
 ## 能力要点
 
-- 收录 250+ 医学 RAG/临床 LLM 论文、数据集与基准
-- 按 Medical RAG/GraphRAG/临床 EHR/安全/多语言等主题组织
-- Research Map 给出各研究方向推荐起点论文
-- 覆盖中/日/法/西/越/葡等多语言医学模型条目
+- 352 篇论文、数据集与基准，按方法/领域/主题多维组织
+- 覆盖 GraphRAG、临床 EHR 检索、多语言 QA、安全与可靠性评估等子方向
+- 提供医学 RAG 推荐阅读路径
+- 接受社区贡献并以 CC BY 4.0 许可
 
 ## 适用场景
 
-- 查找医学 RAG 与临床 LLM 的入门综述与基准论文
-- 按语言（中/日/法/西等）检索医学领域模型研究
-- 调研 GraphRAG 与知识图谱增强的医学 QA 方案
+- 为医学 RAG 研究快速定位综述、基准与工具包
+- 查找多语言临床问答的评估数据集
+- 了解医疗 AI 安全与可靠性研究方向
 
 ## 场景标签
 
@@ -37,8 +37,9 @@ Markdown 编写的医学 AI 研究资源清单：收录 250+ 篇论文、数据�
 
 ## 证据(README 行号)
 
-> L14: > **The Definitive Knowledge Hub for Medical AI**
-> L16: > Welcome to a meticulously curated collection of **250+** research papers, datasets, and benchmarks. This reposito
+> L3: **352 papers, datasets, and benchmarks** on retrieval-augmented generation (RAG) and multilingual question answering
+> L5: Awesome GitHub stars CC BY 4.0 PRs welcome
+> L24: ## 📜 Table of Contents
 
 ## 星数曲线
 
@@ -54,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-11-02 · 置信度 high · 依据 README sha `3642e7c54f44` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-29 · 置信度 high · 依据 README sha `69c14f0905a3` · [字段定义](../../DATASET.md)*

@@ -1,45 +1,45 @@
 # airtaxi/LidGuard
 
-⭐ 13 · C# · MIT · 推送 2026-12-24 · [GitHub](https://github.com/airtaxi/LidGuard) · [官网](https://www.nuget.org/packages/lidguard) · 个人维护 · 中文 README
+⭐ 13 · C# · MIT · 推送 2026-12-24 · [GitHub](https://github.com/airtaxi/LidGuard) · [官网](https://www.nuget.org/packages/lidguard) · 个人维护
 
-**让本地 AI 编程 agent 在合盖后继续运行的电源管理工具**
+**合盖后让本地 AI 编码 agent 会话继续运行并按时休眠的工具**
 
-以 .NET 10 NativeAOT 全局工具（dotnet tool）分发的跨平台电源管理助手：跟踪 Codex、Claude Code、GitHub Copilot CLI、OpenCode 的会话，在受保护工作进行中临时阻止闲置睡眠与合盖睡眠，结束后恢复原系统电源策略，并可配置自动 Sleep/Hibernate。提供 hooks/MCP 安装命令、WSL 集成、Provider MCP 兜底通道、ask-before-sleep 回复与 Web Push 通知伴随服务器、高温紧急休眠等安全控制。支持 Windows、systemd/logind Linux、macOS；官方测试目前仅覆盖 Windows 上的 Codex，其余平台与 provider 的实际验证仍在进行。以韩国语/英语双语 README 发布。
+LidGuard 是一个电源管理 CLI（.NET NativeAOT 全局工具），面向本地运行的 AI 编码 agent：追踪 Codex、Claude Code、GitHub Copilot CLI、OpenCode 的会话，在受保护工作期间临时阻止空闲睡眠与合盖睡眠，结束后自动恢复原系统电源策略或转入睡眠/休眠。提供 hook 与 MCP 集成、WSL 内 provider 回调 Windows 运行时的通道、Web Push 通知服务器，以及 SoftLock、非活动超时、高温紧急休眠等安全控制。
 
 ## 筛选速览
 
 | 维度 | 判定 | 备注 |
 |---|---|---|
-| AI 角色 | `ai-ecosystem` | LLM/agent 周边工具 |
+| AI 角色 | `ai-enhanced` | 去掉 AI 部分产品仍成立 |
 | 许可风险 | `permissive` | MIT |
 | 部署形态 | `desktop` | 安装包/桌面程序 |
-| 模型依赖 | — | README 未给出锁定关系 |
+| 模型依赖 | locked-api |  |
 | 硬件要求 | — | 无带数字的原话,不猜 |
 | 安装摩擦 | `medium` | 含编译或系统依赖之一 |
 | 成熟度 | `idea` | |
 
 ## 能力要点
 
-- 面向 AI 编程 agent 会话（Codex/Claude Code/Copilot CLI/OpenCode）的睡眠阻止与合盖保护
-- 会话结束后自动 Sleep/Hibernate 并恢复原 OS 电源策略
-- WSL hook/MCP 安装与面向其他 agent 的 Provider MCP 通道
-- ask-before-sleep 回复、高温紧急休眠、SoftLock 等安全控制与 Web Push 通知服务器
+- 追踪四个 provider（Codex/Claude Code/Copilot CLI/OpenCode）的会话并做 agent 感知的防睡眠
+- 合盖保护结束后自动恢复原 OS 电源策略，可配置睡眠/休眠
+- Windows-WSL hook/MCP 安装，WSL 内 provider 无需重复安装
+- ask-before-sleep：可通过手机/浏览器回复以延续会话
 
 ## 适用场景
 
-- 合上笔记本盖子让本地编程 agent 继续长任务
-- agent 完成后自动让机器休眠以省电
-- 合盖期间通过手机/浏览器回复 agent 的追问
+- 合上笔记本让长时间编码 agent 任务继续跑
+- 任务结束后自动睡眠/休眠避免耗电
+- 从手机回复 agent 的最后追问而不开盖
 
 ## 场景标签
 
- · 领域:开发者工具/电源管理
+ · 领域:开发工具/电源管理
 
 ## 证据(README 行号)
 
 > L10: LidGuard lets long-running local AI coding agents keep working after you close your laptop lid. It tracks Codex, Cl
-> L20: - Windows-to-WSL hook and MCP setup, so providers running inside WSL can call the Windows LidGuard runtime without 
-> L114: - Provider integration: Codex, Claude Code, GitHub Copilot CLI, and OpenCode hooks/plugins; hook install/status/re
+> L28: Generic keep-awake tools are good at preventing idle sleep, but they are not built around the moment you want to cl
+> L135: LidGuard is a power-management helper, not a guarantee that a laptop is safe to leave unattended in every environm
 
 ## 星数曲线
 
@@ -55,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-10-31 · 置信度 high · 依据 README sha `3423adf17a52` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-29 · 置信度 high · 依据 README sha `fd4c4b9b8c78` · [字段定义](../../DATASET.md)*

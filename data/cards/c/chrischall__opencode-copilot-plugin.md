@@ -2,9 +2,9 @@
 
 ⭐ 16 · TypeScript · MIT · 推送 2026-12-25 · [GitHub](https://github.com/chrischall/opencode-copilot-plugin) · 个人维护
 
-**让 opencode 以组织 M365 Copilot 作为模型后端的插件**
+**把组织的 M365 Copilot 作为 opencode 模型后端的插件**
 
-实现 Microsoft 365 Copilot 的未公开 SignalR-over-WebSocket 协议，封装为 OpenAI 兼容代理，并以 opencode 插件形式在进程内启动代理、注册 provider 与模型列表。核心工作是裁剪 opencode 发出的工具集与系统提示（默认保留 shell/read/grep/编辑工具），使其满足 M365 对工具数量的限制；另通过容错解析器、一次性追问、会话路由头与本地回答会话标题等机制维持工具调用。需要 opencode 2 与 M365 账号，无官方开发者 API。
+无官方开发者 API 的 M365 Copilot 走未公开的 SignalR-over-WebSocket 协议（substrate.office.com），该包实现该协议，封装为 OpenAI 兼容代理，并以 opencode 插件形式在进程内启动代理、注册为 provider。核心工作是裁剪 opencode 发给 M365 的工具与提示（默认开启 lean），将工具调用以 fenced 块契约实现，自动配置 Copilot Studio 声明式 agent，支持 MCP 工具代理搜索。需要 opencode 2 与组织内 M365 Copilot 授权。
 
 ## 筛选速览
 
@@ -20,26 +20,25 @@
 
 ## 能力要点
 
-- 逆向 M365 Copilot 的 SignalR-over-WebSocket 协议并封装为 OpenAI 兼容代理
-- 默认裁剪 opencode 工具与系统提示以规避 M365 的 Disengaged 过滤
-- 以 fenced 块协议实现无原生 tool_calls 的工具调用，带容错解析
-- 本地回答会话标题以减少会话数消耗
+- 实现未公开的 SignalR/WS 协议并封装为 OpenAI 兼容代理
+- 默认裁剪工具集与系统提示以避开 M365 Disengaged 过滤
+- 基于 fenced 块的容错工具调用解析与一次性重试提示
+- 可选 mcpProxy 模式以单一 mcp 工具代理全部 MCP 工具
 
 ## 适用场景
 
-- 在已有 M365 Copilot 许可的组织内将其接入 opencode 编码代理
-- 让 opencode 的模型列表出现 m365/* 系列模型
-- 在代理层强制裁剪工具与提示以适配 M365 限制
+- 让团队在 opencode 中使用组织已付费的 M365 Copilot 作为编码模型
+- 在无原生 tool_calls 的模型上运行编码 agent 工具调用
+- 在 opencode 中通过代理访问 MCP 工具
 
 ## 场景标签
 
-`模型网关` · 领域:Agent 开发
+`编码 Agent` · 领域:编码与开发
 
 ## 证据(README 行号)
 
 > L13: package implements that protocol, wraps it in an OpenAI-compatible proxy, and ships an
 > L14: opencode plugin that starts the proxy in-process and registers it as a provider.
-> L25: npm install -g opencode-m365-copilot
 
 ## 星数曲线
 
@@ -55,4 +54,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-11-19 · 置信度 high · 依据 README sha `d2edf7568a77` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-29 · 置信度 high · 依据 README sha `7f1b56e9e392` · [字段定义](../../DATASET.md)*

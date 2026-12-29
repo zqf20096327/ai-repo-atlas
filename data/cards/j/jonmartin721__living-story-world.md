@@ -2,9 +2,9 @@
 
 ⭐ 13 · Python · MIT · 推送 2026-12-27 · [GitHub](https://github.com/jonmartin721/living-story-world) · 个人维护
 
-**生成带插图的互动式连载故事的 AI 叙事引擎，供个人用户使用**
+**用本地 AI 模型写故事并生成插图的个人互动小说应用**
 
-基于 Python/FastAPI 的持久叙事宇宙生成器：逐章生成带插图的文本，通过实体知识图谱与分层上下文注入（记忆、作者注、章节摘要等）维持跨章节的角色/地点记忆，并在关键节点提供分支选项。文本生成支持 Ollama、本地 OpenAI 兼容服务器、OpenAI、Groq、Together AI、HuggingFace、OpenRouter、Gemini；图像生成支持 ComfyUI、AI Horde、Replicate、Pollinations、fal.ai 等。新装默认使用 Ollama 本地生成（关闭插图），无需付费 API。提供 Web、TUI、CLI 三种界面，Releases 提供预构建可执行文件。世界状态以 JSON 文件持久化。
+在本地运行的开源应用：逐章生成插图书故事，用户在每章末尾的三个选项中决定走向，或自行改写；角色配有肖像，后续插图据其生成以保持面孔一致。上下文机制拼接近期章节全文、旧章摘要与角色位置，并按模型读取长度裁剪。支持 EPUB/网页导出、12 种插画风格与 12 种故事类型、语音朗读、库与 Ctrl+K 全文检索。需自行运行模型服务器（24GB 显存可跑推荐写作模型），插图需 ComfyUI（约 13GB 显存），朗读用 Kokoro。
 
 ## 筛选速览
 
@@ -12,7 +12,7 @@
 |---|---|---|
 | AI 角色 | `ai-native` | 本体是模型或模型工具 |
 | 许可风险 | `permissive` | MIT |
-| 部署形态 | `library` | 以包/库形式分发 |
+| 部署形态 | `self-host` | docker 或自建部署 |
 | 模型依赖 | local-ok | 支持本地模型 |
 | 硬件要求 | — | 无带数字的原话,不猜 |
 | 安装摩擦 | `low` | 无编译、无系统依赖或容器化 |
@@ -20,16 +20,16 @@
 
 ## 能力要点
 
-- 跨章节实体知识图谱持久记忆（角色/地点/情节线）
-- 多文本与图像 provider 可切换（Ollama/本地 OpenAI 兼容/云服务）
-- NovelAI 风格的分层上下文注入系统
-- 8 种插画风格与 12 种叙事类型预设
+- 角色肖像驱动的插画一致性机制
+- 章节记忆：近期全文+旧章摘要+角色位置拼接进上下文
+- 本地优先：写作/插图/朗读均可不联网完成，托管服务仅可选
+- 支持 OpenAI 兼容服务器与自定义 ComfyUI 工作流
 
 ## 适用场景
 
-- 生成有持续记忆的连载互动小说并做分支选择
-- 用本地模型（Ollama/ComfyUI）离线生成带插图的故事
-- 对比不同 AI provider 的叙事输出
+- 在自己电脑上写有插图的互动故事
+- 让角色和剧情在多章节间保持连续
+- 导出 EPUB 或网页版图故事书
 
 ## 场景标签
 
@@ -37,8 +37,9 @@
 
 ## 证据(README 行号)
 
-> L12: An AI storytelling engine that writes illustrated chapters while maintaining memory. Characters remember past event
-> L93: - **Persistent Memory** - Stories remember characters and locations across chapters (entity graph tracks continuity
+> L19: Living Storyworld writes an illustrated story one chapter at a time. You decide what happens next, the app remember
+> L84: |**Writing**|Ollama, LM Studio, llama.cpp, vLLM, KoboldCpp or any other OpenAI-compatible server|OpenAI, Gemini, Op
+> L85: |**Illustrations**|ComfyUI, with FLUX.2 klein built in or your own workflow|AI Horde, OpenAI|
 
 ## 星数曲线
 
@@ -54,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-10-31 · 置信度 mid · 依据 README sha `c2704268d34b` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-29 · 置信度 mid · 依据 README sha `764bf5563aaf` · [字段定义](../../DATASET.md)*

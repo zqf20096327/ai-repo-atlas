@@ -2,9 +2,9 @@
 
 ⭐ 13 · Python · MIT · 推送 2026-12-15 · [GitHub](https://github.com/abcabc354/zhongzhuancha-relay-audit) · [官网](https://zhongzhuancha.com/) · 个人维护 · 中文 README
 
-**给 AI 中转站做可用性与协议面审计的 Python CLI 工具**
+**AI 中转站可用性审计 CLI：检测协议面是否可用**
 
-中转查（zhongzhuancha.com）的 audit-only 工具仓库：对 OpenAI 兼容中转站执行体检，回答 /responses 或 Chat 接口是否可用、流式/工具/结构化/视觉是否正常、协议参数与错误码是否像官方等。评分机制上主分只看稳定性、对话、能力、目录四项，协议契约与错误码放在附录作为证据不扣主分；先探测 /responses，不支持则自动回退 Chat-only。仓库不含 API key 与真实报告，不认证底层型号身份。
+面向 OpenAI 兼容中转站的审计工具（Python 3.11+，MIT，public alpha），是「中转查」导航评测站的 audit-only 工具。工作流为探测 /responses 端点，不支持则回退 Chat-only；主分考察稳定性、对话、能力、目录四个维度，协议契约、错误码与包装写入附录作证据。明确边界：不认证底层型号身份、不排除同门型号替换、不采集 API key 与真实报告。支持 PyPI 安装与源码安装，保留旧 relay-audit 系列命令并推荐新的 zzc-* 命令。
 
 ## 筛选速览
 
@@ -20,15 +20,16 @@
 
 ## 能力要点
 
-- 探测 /responses 并自动回退 Chat-only 的审计流程
-- 主分与协议附录分离的评分口径（协议面只作证据不扣主分）
-- PyPI 安装 + 源码安装两种途径，保留旧版 relay-audit/compare/trend/inspect 兼容命令
+- 探测 /responses 端点，不支持时自动回退 Chat-only
+- 主分四维（稳定性/对话/能力/目录），协议证据分离到附录
+- 不写入 API key、证据或真实报告的 audit-only 设计
+- 保留旧 relay-audit/relay-inspect 等命令兼容
 
 ## 适用场景
 
-- 在充值使用某个 AI 中转站前先检查其接口是否可用
-- 检查中转站的流式、工具调用、结构化输出、视觉是否正常工作
-- 对比中转站协议面（参数、错误码）与官方 API 的一致性
+- 接入中转站前检查 Responses/Chat 接口是否可用
+- 检测流式、工具调用、结构化输出、视觉是否正常
+- 核查目录中列出的型号能否真实调用
 
 ## 场景标签
 
@@ -38,7 +39,7 @@
 
 > L7:  给 OpenAI 兼容中转做一次“能不能用、协议面是否像官方”的体检。
 > L29: 这个仓库是它的 **clean audit-only** 工具：只回答“能不能用、协议面是否像官方”，不认证型号身份。
-> L42: |Responses / Chat 面是否可用|底层权重是不是某个具体型号|
+> L32: - 主分只看稳定性、对话、能力、目录；
 
 ## 星数曲线
 
@@ -54,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-11-18 · 置信度 high · 依据 README sha `a64740f16f8b` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-29 · 置信度 high · 依据 README sha `018ab89e9e99` · [字段定义](../../DATASET.md)*

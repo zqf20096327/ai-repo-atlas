@@ -2,9 +2,9 @@
 
 ⭐ 13 · Python · Apache-2.0 · 推送 2026-12-27 · [GitHub](https://github.com/hanzoai/python-sdk) · [官网](https://hanzo.ai) · 组织维护
 
-**Hanzo AI 云平台的 Python SDK：代理、MCP、IAM、KMS 等工具集**
+**面向开发者的 Hanzo API Python 客户端与配套工具包**
 
-由 Hanzo API 的 OpenAPI 文档生成的 Python 客户端，覆盖全部 /v1 路由；在生成的客户端之上提供六个能力面（budget、policy、audit、search、kb、graph），并实现 IAM client_credentials 认证、短时效令牌自动重铸、Ok/Denied/Held 三态应答与 401 单次重放。同一仓库还发布 hanzo-mcp、hanzo-memory、hanzo-network 等 20 余个 PyPI 包，另含多租户 as_ 作用域客户端与按流程组织的示例目录。需 Python 3.12+。
+从 Hanzo API OpenAPI 文档生成的 Python 客户端，覆盖全部 /v1 路由，附带手写的高层能力：budget、policy、audit、search、kb、graph 六个模块。认证走 IAM client_credentials 流程，拒绝与人工审批以 Ok/Denied/Held 三态返回。仓库同时发布 hanzo-mcp、hanzo-memory、hanzo-tools、hanzo-train 等多个 PyPI 包。要求 Python 3.12+，导入耗时 15-35 秒，包体积 68 MB。
 
 ## 筛选速览
 
@@ -20,27 +20,26 @@
 
 ## 能力要点
 
-- 从 OpenAPI 文档生成，覆盖全部 /v1 路由并保持与 Go/TypeScript SDK 命名一致
-- Ok/Denied/Held 三态应答与审计事件 x-request-id 关联
-- IAM 唯一授权：短时效令牌自动兑换与 401 单次重铸，多租户 as_ 作用域绑定
-- 同仓库发布 MCP server、memory、IAM、KMS、agent 网络等 20+ 个包
+- 由 OpenAPI 文档生成，覆盖全部 /v1 路由
+- Ok/Denied/Held 三态应答与 401 一次性重铸令牌
+- 同仓库发布 MCP server、内存服务、工具包等多个 PyPI 包
+- 支持租户绑定（as_）以受限主体身份调用
 
 ## 适用场景
 
-- 在 Hanzo 云上调用模型目录、预算与策略网关
-- 为多个终端客户构建多租户代理服务
-- 用 MCP 工具包与 memory 服务搭建 agent 应用
-- 对 API 调用做审计追踪与权限核验
+- 在 Python 应用中接入 Hanzo API 的预算、策略与审计能力
+- 为多租户产品以客户身份代理调用 Hanzo 服务
+- 部署 hanzo-mcp 提供 MCP 工具服务
 
 ## 场景标签
 
-`模型网关` `Agent 记忆` · 领域:Agent 开发
+ · 领域:AI 基础设施/SDK
 
 ## 证据(README 行号)
 
-> L3: `hanzoai` is the Python client for the Hanzo API, generated from the API's own
-> L52: `budget`, `policy`, `audit`, `search`, `kb` and `graph` hang off the client and
-> L113: IAM is the only authority. The client holds its own application's `clientId` and
+> L5: `hanzoai` is the Python client for the Hanzo API, generated from the API's own
+> L212: |`six`|budget, policy, search, kb, graph and audit in one flow|`/v1/allowance`, `/v1/billing/balance`, `/v1/entitl
+> L251: |`hanzo-mcp`|`hanzo_mcp`|3.12+|MCP server, command `hanzo-mcp`|
 
 ## 星数曲线
 
@@ -56,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-11-21 · 置信度 high · 依据 README sha `71f71653a418` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-29 · 置信度 high · 依据 README sha `a8f1c8dad3fc` · [字段定义](../../DATASET.md)*

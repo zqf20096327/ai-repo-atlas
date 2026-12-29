@@ -2,15 +2,15 @@
 
 ⭐ 13 · Rust · MIT · 推送 2026-12-27 · [GitHub](https://github.com/TseringYuu/potto) · [官网](https://potto.aiware.store) · 个人维护
 
-**无 Node 依赖的跨平台应用构建器与运行时，面向 AI 代理工作流**
+**供 AI agent 驱动构建跨平台应用的最小构建器与运行时**
 
-以 Rust + WebView 实现的最小化应用构建器与运行时，支持从同一代码库打包 macOS、Windows 与静态 Web 应用，无需 Node.js 与 node_modules。提供 headless 预览、契约校验（potto verify：静态 AST/CSP/权限检查与 seeded fuzzing）、GPU 截图与自动回滚，使 Claude Code、Cursor 等 AI 代理可自主完成构建、验证与打包。安装方式含 Homebrew、shell/PowerShell 脚本，并支持 Agent Skills、Claude Code 插件与 MCP。
+面向 macOS、Windows 与 Web 的应用构建器与运行时，设计为由 AI agent（如 Claude Code）直接驱动：内置无头预览、契约校验（potto verify）、GPU 截图与自动回滚，通过 CLI 与 14 个 MCP 工具让 agent 完成构建-验证-打包闭环。内置 Rust OXC 转译器镜像所导入的 npm 包并离线锁定，无需 Node.js；`potto:sys` 沙箱提供文件系统、SQLite、PTY 终端、多窗口等原生能力。提供 brew/install.sh/install.ps1 手动安装路径，文档以 llms.txt 提供。
 
 ## 筛选速览
 
 | 维度 | 判定 | 备注 |
 |---|---|---|
-| AI 角色 | `ai-enhanced` | 去掉 AI 部分产品仍成立 |
+| AI 角色 | `ai-ecosystem` | LLM/agent 周边工具 |
 | 许可风险 | `permissive` | MIT |
 | 部署形态 | `desktop` | 安装包/桌面程序 |
 | 模型依赖 | — | README 未给出锁定关系 |
@@ -20,26 +20,26 @@
 
 ## 能力要点
 
-- 契约优先校验 potto verify：静态 AST/CSP/权限检查 + UI 不变量 + seeded fuzzing
-- 同一代码库打包签名 .app、单文件 .exe 与静态 Web
-- 提供 potto migrate 迁移 Node.js + Vite 项目及 Agent Skill 辅助迁移
-- 通过 potto:sys 提供沙箱化文件系统、SQLite、对话框、剪贴板与网络能力
+- CLI 与 14 个 MCP 工具构成 agent 驱动的构建-验证-打包闭环
+- 内置无头 eval、potto verify 契约校验与自动回滚
+- 零 Node.js：Rust OXC 转译器镜像并离线锁定所导入的 npm 包
+- 同一代码库打包 macOS .app、Windows .exe 与静态 Web
 
 ## 适用场景
 
-- 让 AI 代理从零构建并打包本地优先的桌面/Web 工具
-- 迁移现有 Electron/Tauri/Vite 项目以去除 Node 依赖
-- 重构遗留应用并大幅缩减体积
-- 将参考应用复刻为离线本地工具
+- 通过对话让 AI agent 从零构建桌面/Web 应用并完成跨平台打包
+- 把现有 Vite/Electron 项目迁移为无 Node.js 的 potto 应用
+- 用 potto verify 对应用核心流程做契约校验后发布
 
 ## 场景标签
 
- · 领域:开发工具/应用构建
+`编码 Agent` · 领域:编码与开发
 
 ## 证据(README 行号)
 
-> L18: Build macOS, Windows, and Web apps with web tech like Electron or Tauri — **without `Node.js`, without `node_module
-> L22: - **End-to-end autonomous AI workflow**: Built-in headless preview, contract-first verification (`potto verify` wit
+> L3: **An agent-native app builder and runtime for macOS, Windows, and Web — zero `Node.js`, zero `node_modules`, millise
+> L20: - **Agent-native end-to-end**: Built-in headless preview, deterministic contract verification (`potto verify`), rea
+> L27: `potto` is designed to be driven directly by your AI agent (Claude Code, Codex, Cursor, Windsurf, Antigravity).
 
 ## 星数曲线
 
@@ -55,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-26 · 置信度 mid · 依据 README sha `716e5ddd268b` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-29 · 置信度 high · 依据 README sha `a168bcde7f55` · [字段定义](../../DATASET.md)*

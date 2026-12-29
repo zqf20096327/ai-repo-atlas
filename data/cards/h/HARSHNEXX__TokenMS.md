@@ -2,9 +2,9 @@
 
 ⭐ 14 · Python · NOASSERTION · 推送 2026-12-04 · [GitHub](https://github.com/HARSHNEXX/TokenMS) · 个人维护
 
-**给 AI 编码代理提供本地代码检索与压缩上下文的 MCP 服务**
+**本地 MCP 服务器：为 AI 编码代理压缩代码上下文、省 token**
 
-以 Model Context Protocol 服务形式本地运行的代码上下文管理工具：通过 Tree-sitter 将仓库解析为 AST 符号图并映射跨模块关系，用 BM25 词法搜索、Personalized PageRank 图遍历与本地 Model2Vec 嵌入混合检索，再以 Knapsack 优化在给定 token 预算内组装任务所需符号。全程在本地 CPU 与 SQLite（WAL）上运行，无需 API key 或云依赖。提供 11 个 MCP 工具（上下文解析、查询、AST 校验编辑、批量编辑、大纲、基准测试等），README 给出基于 17 个任务的自测基准数据，支持 Python 3.11+。
+以 Model Context Protocol 服务形式在本地运行，将代码仓库解析为 Tree-sitter AST 符号图并映射跨模块关系，用 Knapsack 优化在 token 预算内组装任务所需的类、函数与接口。检索融合 SQLite FTS5（BM25）、短语邻近 n-gram、Personalized PageRank 与本地 Model2Vec 向量嵌入，全程本地 CPU 运行，无需 API key 或云端依赖。提供 git clone 源码安装，通过配置 MCP 客户端（Cursor、Claude Desktop）接入，暴露 7 个核心工具及 outline/read 独立 CLI。支持 Python、TypeScript/JavaScript、Rust、Dart。
 
 ## 筛选速览
 
@@ -20,16 +20,16 @@
 
 ## 能力要点
 
-- 基于 Tree-sitter 的多语言 AST 解析（Python/TypeScript/JavaScript/Rust/Dart）
-- BM25+PPR 图遍历+本地 Model2Vec 嵌入的混合检索与 Knapsack 预算控制
-- 支持事务性 AST 编辑、两阶段预检/回滚的批量编辑
-- 完全本地运行，无需外部 API key 或云依赖
+- 多语言 AST 解析与跨模块关系图谱（Tree-sitter）
+- 混合检索：BM25 + PPR 图遍历 + 本地 CPU 向量嵌入
+- 本地运行无需 API key，嵌入模型首次运行后完全离线
+- 7 工具核心 MCP 接口与事务性 AST 批量编辑
 
 ## 适用场景
 
-- 为 Cursor/Claude Desktop 等 MCP 客户端提供精简代码上下文
-- 降低 AI 编码代理在大型代码库中的探索性 token 消耗
-- monorepo 中追踪跨模块依赖与 schema 演进
+- 为编码代理提供按预算裁剪的任务上下文，减少整文件读取
+- 在 Cursor / Claude Desktop 中接入本地代码检索服务
+- 大型代码库中追踪跨模块依赖与 schema 变更
 
 ## 场景标签
 
@@ -38,8 +38,8 @@
 ## 证据(README 行号)
 
 > L9: Protocol: MCP
-> L36: **TMS** runs locally alongside your editor as a Model Context Protocol (MCP) service. It parses your repository int
-> L46: * **Local-First & Zero Cloud Cost:** Runs entirely on your CPU using SQLite with Write-Ahead Logging (WAL) and loca
+> L39: **TMS** runs locally alongside your editor as a Model Context Protocol (MCP) service. It parses your repository int
+> L83: ### Step 3: Configure your MCP client
 
 ## 星数曲线
 
@@ -55,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-11-26 · 置信度 high · 依据 README sha `654f72795db9` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-29 · 置信度 high · 依据 README sha `aca8c6584655` · [字段定义](../../DATASET.md)*

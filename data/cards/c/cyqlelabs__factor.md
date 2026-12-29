@@ -2,9 +2,9 @@
 
 ⭐ 13 · Go · MIT · 推送 2026-12-19 · [GitHub](https://github.com/cyqlelabs/factor) · [官网](https://fctr.app) · 组织维护
 
-**运行在本机、可接电话的 AI 智能体（记忆+桌面+语音）**
+**驻留本机、可接电话的持久记忆 AI agent（Go 单二进制）**
 
-Factor 是单个静态 Go 二进制的本地 AI agent：通过终端、Telegram、电话和本机语音与同一 agent 对话，共享同一记忆（smrti 长期记忆，做整合与优先级衰减）与工具集。它能驱动浏览器（CDP 接管 Chrome/Chromium/Brave 或托管 Camofox）、操作桌面（窗口/鼠标/键盘/截图/网格视觉）、后台运行长任务并在完成时来电或短信通知。支持 OpenAI 兼容提供商（OpenRouter/Ollama/LM Studio/Groq/llama.cpp 等）与原生 Anthropic，带故障转移、费用计量与预算上限；本地运行 322M 的 Laya 决策模型（onnxruntime，低配机用蒸馏学生模型）。限制：Laya 需 AVX2 与约 4 GB RAM；安全护栏非沙箱。面向个人用户，Windows 提供 MSI 安装包，其他平台 go install 或发布二进制。
+用 Go 编写的单文件静态二进制 AI agent：同一 agent 可通过终端、Telegram、电话语音或本机语音交互，共享工具与长期记忆（smrti，做记忆整合与衰减而非日志式存储）。支持驱动真实浏览器（CDP/防指纹 Firefox）、操作桌面（键鼠/截图/剪贴板，X11/Wayland/macOS/Windows）、后台长任务与来电/短信通知；多机可通过 A2A 加密配对协作。提供本地 322M 决策模型 Laya 做 typed decisions，含费用计量、prompt 前缀缓存、provider 故障转移与安全约束。
 
 ## 筛选速览
 
@@ -20,26 +20,27 @@ Factor 是单个静态 Go 二进制的本地 AI agent：通过终端、Telegram�
 
 ## 能力要点
 
-- smrti 长期记忆：显著性排序召回、整合衰减、remember/recall/forget/reflect 工具
-- 多通道接入（终端/Telegram/电话/本机语音），同一 agent 同一记忆
-- OpenAI 兼容提供商链 + 原生 Anthropic，故障转移与每调用计费、预算上限
-- 本地 Laya 决策模型（onnxruntime，~350MB）与网格视觉桌面操作
+- 单静态 Go 二进制，多渠道（终端/Telegram/电话/语音）同一 agent 与记忆
+- smrti 记忆引擎：显著性排序召回、整合衰减、remember/recall/forget/reflect 工具
+- OpenAI 兼容与原生 Anthropic 的 provider 故障转移，按会话计量与限额
+- 本地 onnxruntime 上的 322M Laya 决策模型，支持 browser_run 单调用页内操作
 
 ## 适用场景
 
-- 让一个本机 agent 帮我操作浏览器和桌面完成长任务
-- 出差时通过电话/短信与自己的 agent 对话并接收任务完成通知
-- 跨终端、Telegram、语音共享同一个带长期记忆的助手
+- 让 agent 替我接听电话并转达结果
+- 在桌面和浏览器上执行网页与系统操作任务
+- 多台机器组成协作组，互相委派任务
+- 本地离线语音/记忆方案，控制 API 花费
 
 ## 场景标签
 
-`Agent 记忆` `AI 助手` `语音 Agent` `浏览器自动化` · 领域:Agent 开发
+`AI 助手` `Agent 记忆` `GUI 自动化` · 领域:Agent 开发
 
 ## 证据(README 行号)
 
 > L11: **A fast, lightweight AI agent that lives on your machine — with hands on your
-> L14: Factor is a single static Go binary. Talk to it in the terminal, on Telegram, over
-> L29: |🔁 **Provider failover**|OpenAI-compatible (OpenRouter, Ollama, LM Studio, Groq, llama.cpp, …) and native Anthropic
+> L31: |🧠 **Memory as the soul**|Salience-ranked recall every turn, consolidation that decays and prunes, plus `remember` 
+> L35: |🔁 **Provider failover**|OpenAI-compatible (OpenRouter, Ollama, LM Studio, Groq, llama.cpp, …) and native Anthropic
 
 ## 星数曲线
 
@@ -55,4 +56,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-10-27 · 置信度 mid · 依据 README sha `9a61bf43c023` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-29 · 置信度 mid · 依据 README sha `8ddb8b6493f1` · [字段定义](../../DATASET.md)*

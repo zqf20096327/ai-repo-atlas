@@ -2,9 +2,9 @@
 
 ⭐ 13 · TypeScript · MIT · 推送 2026-12-15 · [GitHub](https://github.com/fullstackhouse/cerber) · [官网](https://fullstack.house/blog/cerber) · 组织维护
 
-**本地优先的 AI 代码评审驾驶舱：Claude 起草，人来决定发送**
+**本地优先的 AI 代码评审驾驶舱：人工把关后再发送 GitHub**
 
-面向开发者的人审环 AI 代码评审工具：调用已登录的 claude CLI 为 GitHub PR 生成摘要、分章变更走读、内联草稿评论与带置信度的裁决，产物为本地 JSON 文件，在本地 Web 驾驶舱中阅读、改写或丢弃。审阅过程 100% 本地只读，三种写回 GitHub 的途径均由人触发。硬性依赖 Claude Code 付费订阅、Node 22+、gh 与 git；仅支持 GitHub，通知仅 macOS/Linux。
+cerber 以 CLI 加本地 Web 驾驶舱的形式运行：调用已登录的 Claude Code 对 GitHub PR 起草评审，产出的 JSON 工件（摘要、分章走读、行内草稿评论、带 0–100 置信度的判定）存于本地 `~/.cerber/`，在浏览器中逐条保留/改写/丢弃，经人工点击 Send 才以用户账号发布。评审过程完全本地且只读；仅支持 GitHub，依赖 Claude Code 付费订阅，无 API key 通路；通知仅限 macOS 与 Linux。
 
 ## 筛选速览
 
@@ -20,16 +20,16 @@
 
 ## 能力要点
 
-- 评审产物为 ~/.cerber/reviews/ 下的纯 JSON（摘要/章节/草稿评论/裁决与置信度）
-- 审阅 100% 本地只读，发送需人工点击，无 API key 路径
-- cerber serve 轮询 GitHub 自动起草待审 PR，配合桌面通知与键盘导航
-- 支持就 diff 某一行向评审者追问并让其修订自身评论
+- 评审工件为纯 JSON，可 cat、编辑或管道处理
+- 默认全部本地只读，仅 Send 按钮/自选自动发送/转交三种人工操作可写入 GitHub
+- 草稿评论按 blocker/minor/nit 分级，判定附 0–100 置信度
+- 队列轮询 GitHub 待审 PR 并预生成草稿，支持逐行向评审者提问
 
 ## 适用场景
 
-- 在本地驾驶舱中批量处理待审 PR，只发送自己认可的评论
-- 用 Claude 起草 PR 评审后逐条取舍再发布到 GitHub
-- 对自己的 PR 按 r 键发起自我评审
+- 维护者批量预审收件箱里的 PR 草稿后再发送
+- 担心评审机器人擅自发布评论、要求人工把关的团队
+- 以自己的账号发布 AI 起草的评审评论
 
 ## 场景标签
 
@@ -38,6 +38,7 @@
 ## 证据(README 行号)
 
 > L7: **AI code-review cockpit.** Claude reviews your pull requests into local
+> L13: **Nothing reaches GitHub until you explicitly say so.** Reviewing is 100% local
 > L60: **Claude Code is a hard requirement, and a paid one.** Cerber drafts reviews by
 
 ## 星数曲线
@@ -54,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-10-31 · 置信度 high · 依据 README sha `88193734d550` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-29 · 置信度 high · 依据 README sha `1f7f8eae903f` · [字段定义](../../DATASET.md)*

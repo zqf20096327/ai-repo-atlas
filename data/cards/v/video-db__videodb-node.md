@@ -2,9 +2,9 @@
 
 ⭐ 16 · TypeScript · Apache-2.0 · 推送 2026-12-26 · [GitHub](https://github.com/video-db/videodb-node) · [官网](https://www.npmjs.com/package/videodb) · 组织维护
 
-**VideoDB 云视频数据库的 Node.js SDK：上传索引并语义搜索视频**
+**给 AI 应用开发者的视频数据库 Node.js SDK**
 
-VideoDB 官方 Node.js SDK，用于连接其 serverless 视频数据库服务：通过 API key 连接后，可从 YouTube、公开 URL、S3 或本地文件上传视频，生成可播放流与片段剪辑，对视频建立语音转写索引或视觉场景索引，并在单视频或整个集合上执行 semantic/keyword/scene 三种搜索，返回可流式播放的命中片段。还提供 Timeline/Asset API 程序化合成带音频、图片、文字叠加的编译流，以及字幕叠加、缩略图、转写获取等功能。依赖云端服务，前 50 次上传免费；场景索引功能当前仅对 beta 用户开放。
+VideoDB 的官方 Node.js/TypeScript SDK，提供视频/音频/图像的上传与流式播放、理解与索引、跨索引搜索、向视频提问、时间线编辑剪辑，以及调用 heygen 等模型生成数字人视频。通过远程 MCP 服务器接入 Claude、ChatGPT、Cursor 等 agent 客户端，让 agent 可观看、搜索和剪辑视频。使用需从 VideoDB 控制台获取 API key；npm 安装时会附带下载桌面 Capture 二进制（可用环境变量跳过）。
 
 ## 筛选速览
 
@@ -16,28 +16,30 @@ VideoDB 官方 Node.js SDK，用于连接其 serverless 视频数据库服务：
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |
 | 安装摩擦 | `low` | 无编译、无系统依赖或容器化 |
-| 成熟度 | `idea` | |
+| 成熟度 | — | 结构信号不足 |
 
 ## 能力要点
 
-- 上传后建立语音/场景索引，支持 semantic、keyword、scene 三种视频内搜索
-- 集合级多视频语义搜索（RAG 式），返回可流式播放的命中片段流
-- Timeline/Asset API 合成带音频、图片、文字叠加的编译流
-- 支持字幕叠加（可自定义样式）、转写获取、缩略图生成
+- uploadURL/uploadFile 上传并返回 Video/Audio/Image 对象
+- understand 理解通道（语音转录、VLM 画面分析）后建索引再搜索
+- video.ask 对单个视频或整个集合提问
+- 远程 MCP 服务器 mcp.videodb.io 供 Claude/Cursor 等 agent 客户端接入
 
 ## 适用场景
 
-- 在应用中对视频库做语义搜索并直接流式播放命中片段
-- 为播客、课程、新闻等口播视频建立可检索的转写索引
-- 程序化剪辑与合成视频片段用于播放或嵌入网站
+- 为 AI 应用添加视频上传、索引与语义搜索能力
+- 让 Claude Code/Cursor 等 agent 通过 MCP 搜索和剪辑视频
+- 用时间线编辑器做视频剪辑与后期效果
+- 调用外部模型生成说话数字人视频
 
 ## 场景标签
 
-`语义搜索` `图像视频处理` · 领域:知识与检索
+`RAG` `语义搜索` `多模态` · 领域:知识与检索
 
 ## 证据(README 行号)
 
-> L22: VideoDB Node.js SDK allows you to interact with the VideoDB serverless database. Manage videos as intelligent data,
+> L22: The VideoDB Node.js SDK lets you upload, understand, search, and edit video from Node.js and TypeScript. Full guide
+> L26: VideoDB lets an AI agent watch, search and clip video.
 
 ## 星数曲线
 
@@ -53,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-10-30 · 置信度 high · 依据 README sha `6b275224aa34` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-29 · 置信度 high · 依据 README sha `093c7bd534c8` · [字段定义](../../DATASET.md)*

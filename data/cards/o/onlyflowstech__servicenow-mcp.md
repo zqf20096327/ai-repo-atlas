@@ -2,9 +2,9 @@
 
 ⭐ 13 · TypeScript · MIT · 推送 2026-12-07 · [GitHub](https://github.com/onlyflowstech/servicenow-mcp) · [官网](https://onlyflows.tech) · 组织维护
 
-**面向 ServiceNow 的 MCP 服务器：19 个工具覆盖 CRUD、CMDB 与 ATF**
+**给 AI 客户端接入 ServiceNow 实例的 MCP 服务器**
 
-以 npm 包分发的 ServiceNow MCP 服务器，通过 stdio 被各 MCP 客户端按需拉起，提供 19 个工具覆盖表记录 CRUD、追加式事件日志、CMDB 关系图遍历、后台脚本与 ATF 测试。配套 servicenenow-mcp-setup 向导生成认证材料、校验凭据、配置多实例命名 profile（dev/test/prod/PDI）并按表白名单授权；默认拒绝未配置的表访问，凭据以加密信封或 secret 引用存于 owner-only 目录，客户端不持有凭据。自动注册 Codex 与 Claude Code，支持 Cursor、VS Code、Claude Desktop、Windsurf 等文件配置接入。
+一个以 stdio 通信的 ServiceNow MCP 服务器，让 Claude Code、Cursor 等 MCP 客户端按配置的权限读取和修改 ServiceNow 记录。提供表/字段白名单（默认拒绝）、破坏性操作确认标志、批量操作默认 dry run 与上限、stderr 活动事件等治理机制；凭据在本机隐藏提示输入并加密存储在 ~/.servicenow-mcp，不写入客户端配置。通过 npm 全局安装，附带向导式 setup 工具完成连接配置与客户端注册。README 说明其控制不能防御拥有 shell 权限的客户端。
 
 ## 筛选速览
 
@@ -20,26 +20,26 @@
 
 ## 能力要点
 
-- 19 个工具：CRUD、追加式事件日志、CMDB 图遍历、后台脚本、ATF 测试
-- 多实例命名 profile，每次工具调用显式指定，无默认 profile 回退
-- 默认拒绝的表白名单授权模型，凭据加密（AES-256-GCM）或 secret 引用
-- servicenow-mcp-setup 一条命令完成引导、客户端注册与诊断（doctor）
+- 按 profile 配置表与字段读写白名单，默认拒绝全部访问
+- sn_delete/sn_batch 需 confirm:true，批量默认 dry run、单次上限 10,000 条记录
+- 凭据隐藏提示输入、加密存储于 owner-only 目录，不进入客户端配置
+- servicenow-mcp-setup 向导完成凭据校验、授权与客户端自动注册
 
 ## 适用场景
 
-- 让 Claude Code / Codex / Cursor 等 MCP 客户端直接操作 ServiceNow 实例
-- 管理 dev/test/prod 多实例凭据并按表做最小权限授权
-- 在 MCP 会话中查询事件、遍历 CMDB 关系、执行 ATF 测试
+- 在 Claude Code/Cursor 中用自然语言查询和汇总 ServiceNow 工单
+- 以最小权限白名单让 AI 助手安全地操作 CMDB/ITSM 记录
+- 通过脚本化 setup 在 CI 中预配置 ServiceNow 连接 profile
 
 ## 场景标签
 
- · 领域:企业 IT 服务管理（ITSM/ITOM）/MCP 集成
+ · 领域:IT 服务管理/AI 工具集成
 
 ## 证据(README 行号)
 
-> L3: **The most comprehensive ServiceNow MCP server.** 19 tools for full CRUD, append-only incident journals, CMDB graph 
-> L33: There is nothing to start. The server speaks **stdio**: each registered client
-> L147: - `servicenow-mcp` — the MCP server itself, spawned by a client over stdio
+> L3: A governed ServiceNow MCP server: it lets an AI client read and change records on your instances, within limits you 
+> L12: The server exposes 26 tools over stdio. Every call runs inside controls that
+> L58: (see Connecting a client). Requires Node.js 20 or newer.
 
 ## 星数曲线
 
@@ -55,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-10-31 · 置信度 high · 依据 README sha `dea0a2ed8254` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-29 · 置信度 high · 依据 README sha `5cc7863840c4` · [字段定义](../../DATASET.md)*

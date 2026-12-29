@@ -2,9 +2,9 @@
 
 ⭐ 13 · PHP · AGPL-3.0 · 推送 2026-12-26 · [GitHub](https://github.com/Dricle/eveil) · [官网](https://eveil.cloud) · 个人维护
 
-**自托管的 B2B 冷触达营销 agent：读产品站、找线索、写序列并经自有邮箱发送**
+**自托管 B2B 冷启动营销 agent：输入产品网址自动找客户并发信**
 
-面向中小企业/独立开发者的自托管营销自动化应用（PHP 8.4/Laravel，AGPL-3.0，Docker 部署）：输入产品网址后，它分析站点并读取 GitHub 仓库，用两个内置搜索引擎加 OpenStreetMap 自行发现公司与联系人并打分，生成邮件序列，经用户自己的 SMTP 邮箱发送、经 IMAP 读取并串联回复；同时生成 LinkedIn/X/Bluesky/Instagram 帖子、Reddit 回复草稿、SEO 文章与产品短视频（Chromium+ffmpeg 本地渲染）。带聊天助手、API、MCP server 与 CRM webhook；云版按量计费，功能与自托管一致。
+以 Laravel/PHP 构建的 self-hosted 营销自动化应用：读取产品网站生成知识库，驱动冷邮件（自行发现公司与联系人、撰写序列、经自有邮箱 SMTP 发送并经 IMAP 读取回复）、LinkedIn/X/Bluesky/Instagram 社媒帖、SEO 文章、Reddit 回复建议、发布渠道清单与付费广告管理。内置聊天面板可调用同一批 agent，提供 API、MCP server 与 CRM webhook。AGPL-3.0，Docker 四容器部署，免费版不限邮箱与线索数；另有托管云版按量计费。
 
 ## 筛选速览
 
@@ -20,27 +20,27 @@
 
 ## 能力要点
 
-- 自带两个搜索引擎加 OpenStreetMap 做线索发现，不需付费数据 API 即可启动
-- 从用户自有邮箱经 SMTP/IMAP 发送并读取回复，按 Message-ID 串联线程
-- 帖子、SEO 文章与短视频生成（含导演 agent、本地渲染配音配乐）
-- 提供 API、MCP server 与面向 HubSpot/Pipedrive 的双向 webhook
+- 读取产品网站与 GitHub 仓库自动建立知识库，全渠道共用
+- 自带两个搜索引擎加 OpenStreetMap 的线索发现，无需付费数据 API
+- 经自有邮箱 SMTP 发送并按 Message-ID 归组 IMAP 回复，含每邮箱退信熔断
+- 提供 API 与 MCP server，webhook 对接 n8n/HubSpot/Pipedrive
 
 ## 适用场景
 
-- B2B 团队自动发现目标公司并从自有邮箱发冷邮件
-- 为 LinkedIn/X/Bluesky/Instagram 排队生成待审核的社媒帖子
-- 为博客生成基于真实调研的 SEO 文章
-- 通过 n8n/CRM webhook 把回复与商机状态接入现有销售流程
+- 小团队无人手逐个查找和联系 B2B 潜在客户
+- 统一管理多渠道内容发布并保持口径一致
+- 用自有域名邮箱发冷邮件而不依赖共享发件池
+- 自动生成社交媒体短帖与产品演示短视频草稿
 
 ## 场景标签
 
-`工作流自动化` `视频生成` `AI 写作` · 领域:效率与自动化
+`工作流自动化` · 领域:效率与自动化
 
 ## 证据(README 行号)
 
 > L12: Enter your product's website. Eveil reads it, works out who buys it, then
-> L60: - **Finds the companies and the people, on its own.** Segments, search terms,
-> L112: - **Self-hosted and AGPL-3.0.** Four containers, five minutes, your data never
+> L15: - **Cold email**, the core: finds the companies and the people at them, writes
+> L122: - **Self-hosted and AGPL-3.0.** Four containers, five minutes, your data never
 
 ## 星数曲线
 
@@ -56,4 +56,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-11-19 · 置信度 high · 依据 README sha `5c038c8a717a` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-29 · 置信度 high · 依据 README sha `0442023c5800` · [字段定义](../../DATASET.md)*

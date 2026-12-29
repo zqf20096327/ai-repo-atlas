@@ -2,9 +2,9 @@
 
 ⭐ 13 · Python · MIT · 推送 2026-12-05 · [GitHub](https://github.com/AlirezaShamsoshoara/RL-from-zero) · 个人维护
 
-**从零实现 13 种强化学习算法的 PyTorch 学习项目**
+**从零实现的强化学习算法合集，供开发者练习与研究**
 
-以教学与练习为目的的强化学习算法合集，覆盖表格法（Q-learning、Nash Q-learning）、值方法（DQN）、策略梯度（PPO、TRPO）、Actor-Critic（A3C、SAC、TD3、DDPG）、离线 RL（IQL）与多智能体方法（MAPPO、MADDPG）。每个算法为独立包，共享 Fire CLI（train/demo）、YAML 配置与可选 W&B 实验跟踪，checkpoint 保存于各算法目录。环境基于 Gymnasium 与 PettingZoo，通过 uv 管理依赖，各算法配有 pytest 测试套件。
+将 13 种强化学习算法（表格型 Q-learning、DQN、PPO、SAC、TD3、TRPO、A3C、DDPG、IQL 及多智能体 MAPPO/MADDPG 等）各自实现为独立的自包含包，共享统一的 Fire 命令行接口（train/demo 两命令）、YAML 配置与可选 Weights & Biases 实验记录，基于 PyTorch 与 Gymnasium/PettingZoo 环境，配套各算法的 pytest 测试套件。面向需要复习 RL 基础、进行快速实验或扩展智能体的开发者。
 
 ## 筛选速览
 
@@ -20,16 +20,17 @@
 
 ## 能力要点
 
-- 13 种算法覆盖表格、值方法、策略梯度、Actor-Critic、离线 RL 与多智能体六类
-- 统一的两命令 CLI（train/demo）与 YAML 配置驱动，算法间布局一致
-- 可选 Weights & Biases 实验跟踪（CLI 参数、配置或环境变量三种认证方式）
-- 各算法独立包并附带覆盖 TD 更新、GAE、checkpoint 等的测试套件
+- 13 种算法独立成包，共享统一 CLI 与 YAML 配置结构
+- 覆盖离散/连续控制、离线 RL 与多智能体（PettingZoo）场景
+- 可选 W&B 实验跟踪与 best.pt 检查点保存
+- 各算法附 pytest 测试套件（GAE、回放、检查点恢复等）
 
 ## 适用场景
 
-- 按一致的项目布局对比表格法、值方法与策略梯度算法
-- 改一个 YAML 配置快速跑强化学习实验并查看 checkpoint 与指标
-- 在此基础上扩展自己的 agent 或接入新环境
+- 从头复习并对比表格型、价值与策略梯度类 RL 算法
+- 改 YAML 配置快速跑通单条训练命令做实验
+- 在此代码基础上扩展自己的智能体与环境
+- 配合 PettingZoo 环境研究多智能体 RL
 
 ## 场景标签
 
@@ -54,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-11-21 · 置信度 high · 依据 README sha `aa42d2dc965b` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-29 · 置信度 high · 依据 README sha `280d49dab9d0` · [字段定义](../../DATASET.md)*

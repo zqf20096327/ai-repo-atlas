@@ -2,9 +2,9 @@
 
 ⭐ 13 · Python · Apache-2.0 · 推送 2026-12-02 · [GitHub](https://github.com/nclabteam/FedEasy) · [官网](https://fedeasy.readthedocs.io/) · 组织维护
 
-**供科研人员的联邦学习实验框架：单机模拟多客户端训练**
+**面向研究者与开发者的联邦学习实验框架**
 
-基于 Flower 与 PyTorch 构建的联邦学习实验框架，面向研究人员与开发者，用于简化联邦学习实验的搭建与运行。通过 config.yaml 分 common/server/client 三段配置，支持 7 种聚合策略（FedAvg、FedProx、FedAdam 等）、多种数据分布（IID、Dirichlet 非 IID）、多个数据集与 19 种模型架构，可在单机上以 Flower 模拟模式扩展到数百客户端，输出保存至 out 目录。代码在 Ubuntu 上编写测试，Windows 用户可能需要调整步骤；发表在 SoftwareX 期刊。
+基于 Flower 与 PyTorch 构建的联邦学习框架，通过 YAML 配置文件定义实验：支持 iid/dirichlet_niid 数据分布、6 个内置数据集、17 种模型架构与 15 种联邦策略（FedAvg、FedProx、FedCSGA 等），可在单机上以 Flower 仿真模式扩展到数百个客户端，训练输出保存至 out 目录。代码在 Ubuntu 上编写并测试，Windows 用户可能需调整步骤。论文发表于 SoftwareX 期刊（Elsevier）。
 
 ## 筛选速览
 
@@ -20,20 +20,20 @@
 
 ## 能力要点
 
-- 单机模拟模式下可扩展到数百客户端
-- 支持 7 种联邦学习策略（FedAvg/FedProx/FedAdam/FedLaw 等）
-- config.yaml 统一配置数据分布、模型、优化器与资源分配
-- 内置 19 种模型架构与 6 个数据集支持
+- YAML 配置驱动的联邦学习实验，划分 common/server/client 三段
+- 内置 15 种联邦聚合策略与 17 种模型架构
+- Flower 仿真模式可在单机运行数百客户端
+- 经同行评审发表于 SoftwareX 期刊
 
 ## 适用场景
 
-- 在单机上运行和对比联邦学习实验
-- 研究非 IID 数据分布（Dirichlet）对联邦训练的影响
-- 复现或扩展多种联邦聚合策略的实验
+- 快速搭建并运行联邦学习对比实验
+- 在教学或研究中复现多种联邦聚合策略
+- 单机模拟大规模客户端参与训练
 
 ## 场景标签
 
-`科研工具` · 领域:学习与行业
+`模型训练` `科研工具` · 领域:学习与行业
 
 ## 证据(README 行号)
 
@@ -55,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-10-31 · 置信度 mid · 依据 README sha `3d6e2a56b487` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-29 · 置信度 mid · 依据 README sha `358308b11661` · [字段定义](../../DATASET.md)*

@@ -2,9 +2,9 @@
 
 ⭐ 13 · HTML · 推送 2026-12-27 · [GitHub](https://github.com/BikramGole/Bikram) · [官网](https://bikramgole.com.np) · 个人维护
 
-**个人作品集网站：多页导航、多主题与互动终端小游戏**
+**个人网站：AI 见解、Linux 与编程内容的静态展示站**
 
-面向访问者展示作者个人品牌的静态网站，部署在 GitHub Pages。功能包括 Home/About/Contact 多页导航、含主题持久化的动态主题引擎（Liquid Glass、Black Flag Uprising 等多种视觉风格）、可交互的迷你命令行终端、Persona 测验游戏、经 GitHub API 实时拉取的仓库卡片以及彩蛋等动态效果。技术栈为 HTML/CSS/原生 JavaScript，本地运行通过 git clone 后以 python -m http.server 提供服务。项目声明为 unlicense。
+Bikram Gole 的个人网站，采用统一的 Cosmic Drift 深空编辑风格（青色与紫罗兰色点缀）。页面包含作品展示、个人介绍、AI Constellation、终端模拟、问答游戏、GitHub 数据展示、媒体归档（书籍/电影/游戏/动漫）与联系页。纯静态 HTML/CSS/JavaScript，托管于 GitHub Pages，内置 Sentry 错误监控，配有 Playwright 端到端测试覆盖 277px 至 1920px 的响应式宽度。无主题切换等额外交互。
 
 ## 筛选速览
 
@@ -20,15 +20,16 @@
 
 ## 能力要点
 
-- 多视觉风格的动态主题引擎，跨页面持久化
-- 交互式迷你终端与 Persona 测验游戏
-- GitHub API 实时拉取并展示仓库卡片
-- 主题状态经 URL 参数与 localStorage 管理
+- 纯静态 HTML/CSS/JS，GitHub Pages 托管
+- 终端模拟、问答游戏、GitHub 数据等交互功能
+- 媒体归档支持筛选、收藏、备注与自定义条目
+- Playwright 端到端测试覆盖多种响应式宽度
 
 ## 适用场景
 
-- 浏览作者的个人介绍、项目与技术展示
-- 作为 GitHub Pages 静态个人网站的实现参考
+- 作为个人作品集网站的参考实现
+- 学习静态站点的终端/问答等前端交互写法
+- 复用其 Playwright 响应式测试方案
 
 ## 场景标签
 
@@ -36,7 +37,8 @@
 
 ## 证据(README 行号)
 
-> L1: # Bikram Gole - The Aura Website
+> L3: A responsive personal website for Bikram Gole, also known as Aura Farmer. The site uses one permanent visual identit
+> L37: The site is static HTML, CSS, and JavaScript, hosted with GitHub Pages. `.nojekyll` is included. Sentry is initiali
 
 ## 星数曲线
 
@@ -52,4 +54,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-11-01 · 置信度 low · 依据 README sha `8d9fcfda2e3c` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-29 · 置信度 high · 依据 README sha `c657072a000a` · [字段定义](../../DATASET.md)*

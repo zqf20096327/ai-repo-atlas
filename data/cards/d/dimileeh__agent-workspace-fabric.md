@@ -2,9 +2,9 @@
 
 ⭐ 13 · Python · Apache-2.0 · 推送 2026-12-26 · [GitHub](https://github.com/dimileeh/agent-workspace-fabric) · [官网](https://aira.pro/awf) · 个人维护
 
-**编排 AI 编码 agent 的控制平面：隔离工作区+PR 全生命周期管理**
+**为 AI 编码 agent 提供隔离工作区与 PR 生命周期的控制平面**
 
-AI 编码 agent 的本地控制平面（alpha）：为 Codex、Claude Code、Cursor、Antigravity、OpenCode、Grok 等提供适配器，将每个任务置于隔离 git worktree 与专属 Docker Compose 栈中，执行 profile 驱动的 setup 与验证后创建 PR，并由 PR monitor 循环处理评审评论、CI 修复、基线同步，过门禁后可选自动合并。提供 FastAPI REST API、Typer CLI、MCP 工具与本地操作台。当前为本地单机 Core，多节点、云端与多租户为未来层。
+AWF 是一个本地控制平面，把 Codex、Claude Code、Cursor 等编码 agent 纳入可复用的工程化流程：每个任务在独立 git worktree 与专属 Docker Compose 栈中运行，按 profile 执行验证阶段，创建 PR 后进入监控循环（处理评审意见、修复 CI、同步基分支、按策略自动合并），结束时清理或保留失败工作区供检查。提供 FastAPI REST API、Typer CLI、MCP 工具与本地操作台。当前为 alpha 状态，仅支持本地单机部署，多节点调度、云托管与多租户授权尚未实现。
 
 ## 筛选速览
 
@@ -20,26 +20,26 @@ AI 编码 agent 的本地控制平面（alpha）：为 Codex、Claude Code、Cur
 
 ## 能力要点
 
-- 每任务隔离 git worktree + 独立 Docker Compose 栈
-- 6 种编码 agent 适配器（Codex/Claude Code/Cursor/Antigravity/OpenCode/Grok）
-- PR monitor 循环：评论处理、CI 修复、基线同步、门禁后自动合并（默认关闭）
-- REST/CLI/MCP 三种客户端接口与本地操作台
+- 每任务独立 git worktree + Docker Compose 栈隔离，profile 驱动验证
+- PR 监控循环：评审意见处理、CI 修复、基分支同步与可选自动合并（默认关闭）
+- 提供 REST/CLI/MCP 三种客户端接口与本地操作台
+- 供应链防护：对 agent 的依赖安装行为发出警告或阻断
 
 ## 适用场景
 
-- 并行运行多个 AI 编码 agent 互不冲突地开发同一仓库
-- 自动看管 agent 创建的 PR 直到合并
-- 让 planner 或人工操作员通过 MCP 驱动 agent 执行任务
+- 多个编码 agent 并行开发同一代码库时避免状态与端口冲突
+- 让 PR 评审意见和 CI 失败由 agent 自动跟进而非人工盯守
+- 用统一生命周期管理 Python/Node/Go 等不同技术栈仓库的 agent 任务
 
 ## 场景标签
 
-`编码 Agent` `代码审查` `多智能体` · 领域:Agent 开发
+`工作流自动化` · 领域:效率与自动化
 
 ## 证据(README 行号)
 
-> L21: It gives Codex, Claude Code, Antigravity, and future coding agents a repeatable way
-> L98: - Codex, Claude Code, Cursor, Antigravity, OpenCode, and Grok adapters.
-> L65: 6. Optionally run AWF-owned Plan -> Execute -> Compare iterations.
+> L9: AWF — one control plane conducting an orchestra of AI coding agents, each in its own isolated workspace, producing m
+> L27: AWF is not a chatbot and not a product-planning brain. It is the execution
+> L66: 7. Run the selected coding agent inside the workspace container.
 
 ## 星数曲线
 
@@ -55,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-10-31 · 置信度 mid · 依据 README sha `4bfed4e2bf83` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-29 · 置信度 high · 依据 README sha `31b315ecac65` · [字段定义](../../DATASET.md)*

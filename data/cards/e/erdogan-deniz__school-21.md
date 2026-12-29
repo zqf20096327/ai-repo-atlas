@@ -2,9 +2,9 @@
 
 ⭐ 13 · Jupyter Notebook · NOASSERTION · 推送 2026-11-30 · [GitHub](https://github.com/erdogan-deniz/school-21) · [官网](https://21-school.ru) · 个人维护
 
-**School 21（42 网络）已完成课程项目集合：C/C++/Python/ML/DevOps**
+**School 21（42 学校）完整课程项目的个人作品集仓库**
 
-个人在 School 21 免费数字技术学校（42 网络体系）完成的课程项目集合仓库：按语言/方向分为 algorithms、c、cpp、python、machine_learning、devops、sql、qa 等 12 个目录，共 38 个子项目。README 同时记录作者的平台账户信息（等级 12、技能分、徽章）与同学互评数据。仓库配置 13 个 CI 工作流、lint 门槛、密钥泄露防护栈（gitleaks/bandit/pip-audit），并有 STATUS.md 生产就绪矩阵与 Doxygen+Sphinx 生成的文档站点。
+收录作者在 School 21（42 Network 的莫斯科校区）完成的全部学习项目，按 C、C++、Python、SQL、DevOps、机器学习、数据科学、算法等方向分为 38 个子项目。仓库内容包括源码、Makefile 开发快捷命令、13 个 CI 工作流、Doxygen/Sphinx 生成的文档站点，并附作者平台账号信息、技能积分表、同伴评价与学习徽章。作者自称正在进行生产级重构，仓库以 MIT 许可发布。
 
 ## 筛选速览
 
@@ -20,20 +20,19 @@
 
 ## 能力要点
 
-- 12 个语言/方向目录下的 38 个已完成子项目
-- 13 个 CI 工作流覆盖 lint、构建、密钥检测与发布
-- 三层密钥泄露防护（gitleaks pre-commit + secrets CI + bandit/pip-audit）
-- STATUS.md 生产就绪矩阵与自动生成的文档站点
+- 38 个子项目覆盖 C/C++/Python/SQL/DevOps/ML 等方向
+- 13 个 CI 工作流与 per-language lint 门禁（make lint-*）
+- Doxygen + Sphinx 生成的文档站点
+- STATUS.md 生产就绪矩阵记录全部子项目状态
 
 ## 适用场景
 
-- 查阅 School 21/42 网络课程各阶段项目的实现参考
-- 了解该校课程体系覆盖的技能方向
-- 参考多语言仓库的 CI 与 lint 配置组织方式
+- 了解 School 21 / 42 Network 课程项目的实现方式
+- 参考 C/C++/Python/DevOps 学习项目的代码组织与 CI 配置
 
 ## 场景标签
 
- · 领域:编程教育/作品集
+ · 领域:教育/编程学习
 
 ## 证据(README 行号)
 
@@ -54,4 +53,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-10-31 · 置信度 mid · 依据 README sha `d64bec0d99d8` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-29 · 置信度 high · 依据 README sha `93bf3c66eab1` · [字段定义](../../DATASET.md)*

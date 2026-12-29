@@ -2,9 +2,9 @@
 
 ⭐ 13 · CC0-1.0 · 推送 2026-12-11 · [GitHub](https://github.com/V01dMur10c/awesome-agent-rl-environments) · 个人维护
 
-**LLM/VLM 智能体训练与评估环境策展清单（周更）**
+**面向 LLM/VLM agent 研究者的 RL 训练与评测环境清单**
 
-面向训练、评估或构建 LLM 智能体的开发者与研究者，收录多轮强化学习时代的"智能体 Gym"类项目：GEM、RAGEN、AgentGym、SWE-Gym、WebArena、OSWorld 等。收录标准为满足交互环境、RL 训练设计或 gym 式统一 API 三者之一，排除经典 RL 基准与单轮评测榜单。按编程、Web 浏览器、操作系统/移动端、工具调用、科研五类组织，每条附已验证的 GitHub 链接与论文链接，每周更新。
+以 awesome list 形式收录面向 LLM/VLM 智能体的训练与评测环境，聚焦多轮强化学习时代的项目。收录标准为：提供交互式环境（动作-观测-奖励）、明确用于 RL 训练、或以统一 API 封装多环境的 gym 式框架；明确排除 Atari/MuJoCo 等经典 RL 基准与单轮评测基准。按编码、网页/浏览器、操作系统/桌面/移动、工具调用、科研等场景分类组织，每个条目附已验证的 GitHub 链接，每周更新并接受 PR 补充。
 
 ## 筛选速览
 
@@ -20,25 +20,24 @@
 
 ## 能力要点
 
-- 收录标准明确：交互环境、RL 训练设计、gym 式统一 API 三者满足其一
-- 按编码、Web、OS/移动、工具、科研五类组织条目
-- 每条附已验证 GitHub 链接与论文链接
-- 提供框架速查表（RL 算法、原生环境、仓库对照）
+- 按编码/浏览器/OS/工具/科研等场景分类组织环境条目
+- 提供框架对照表（Best for / RL 算法 / 原生环境）辅助选择
+- 明确收录与排除标准，条目链接经过验证
+- 每周更新并接受社区 PR 维护
 
 ## 适用场景
 
-- 为多轮 RL 训练 LLM 智能体挑选环境框架
-- 查找浏览器/桌面/工具调用类智能体的评测基准
-- 跟踪智能体强化学习领域新项目的更新
+- 为智能体 RL 训练挑选合适的 gym 式环境框架
+- 查找代码修复、网页操作、工具调用等任务的评测基准
+- 调研 agent 环境领域的项目版图
 
 ## 场景标签
 
-`精选清单` `模型评测` `强化学习` · 领域:评测与运维
+`精选清单` `强化学习` `模型评测` · 领域:评测与运维
 
 ## 证据(README 行号)
 
 > L3: > A curated list of **training and evaluation environments for LLM / VLM agents**, with a focus on the era of multi-
-> L7: **Scope.** We only include projects that satisfy at least one of:
 > L15: **Every entry below has a verified GitHub link.** PRs that add a missing project, fix a broken link, or report a be
 
 ## 星数曲线
@@ -55,4 +54,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-11-18 · 置信度 high · 依据 README sha `e0be96661ddb` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-29 · 置信度 high · 依据 README sha `d56f4793be31` · [字段定义](../../DATASET.md)*

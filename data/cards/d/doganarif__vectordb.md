@@ -2,9 +2,9 @@
 
 ⭐ 13 · Python · 推送 2026-12-13 · [GitHub](https://github.com/doganarif/vectordb) · 个人维护
 
-**内存向量数据库：可插拔索引、元数据过滤、FastAPI REST 接口**
+**为开发者提供内存向量检索的数据库，带 REST API 与 Python SDK**
 
-纯内存向量数据库服务，提供 Linear/KD-Tree/LSH 三种可插拔索引算法、Cosine 与欧氏距离度量、元数据过滤、快照持久化与恢复、读写锁并发控制，通过 FastAPI 暴露全量 CRUD 与搜索 REST API，并附带 Python SDK。面向需要自托管向量检索后端的开发者。限制：默认仓库按进程存储，多 worker 部署下数据会分裂，需单 worker 或外接持久化存储；/embeddings 端点依赖 Cohere API key，无 key 返回 503。提供 Docker 部署方式与测试套件。
+以内存存储实现的向量数据库，数据按 Library→Document→Chunk 层级组织；支持 Linear、KD-Tree、LSH 三种可插拔索引算法，余弦相似度与欧氏距离两种度量，以及按元数据过滤搜索结果。通过 FastAPI 提供 CRUD、索引、搜索、快照持久化与嵌入生成的 REST 接口，附带 Python SDK、Docker 部署与健康检查。限制：默认内存仓库为每进程独立，不适用于多 worker 部署，生产环境需自行接入文件、PostgreSQL 或 Redis 等共享存储。
 
 ## 筛选速览
 
@@ -20,16 +20,16 @@
 
 ## 能力要点
 
-- 三种索引算法（Linear/KD-Tree/LSH）与两种相似度度量可选组合
-- Library→Document→Chunk 三层数据模型与元数据过滤
-- 快照持久化/恢复与自定义读写锁并发控制
-- FastAPI REST API 全量端点 + Python SDK + Docker 部署
+- Linear/KD-Tree/LSH 三种可插拔索引算法，支持余弦与欧氏距离（各有组合限制）
+- FastAPI REST API 覆盖 CRUD、搜索、快照备份恢复与嵌入生成
+- 自带 Python SDK 客户端库与 Postman collection
+- 自定义读写锁实现线程安全的并发操作
 
 ## 适用场景
 
-- 为 RAG 应用自托管一个轻量向量检索后端
-- 比较 Linear/KD-Tree/LSH 索引算法在不同数据上的表现
-- 通过 REST API 或 Python SDK 管理向量库并执行相似度搜索
+- 为 RAG 应用自建向量检索后端
+- 本地或内网部署轻量向量搜索服务
+- 学习对比不同向量索引算法的复杂度与适用度量
 
 ## 场景标签
 
@@ -37,8 +37,9 @@
 
 ## 证据(README 行号)
 
-> L3: In-memory vector database with pluggable indexing algorithms, metadata filtering, and a FastAPI-based REST API.
-> L179: |POST|`/libraries/{id}/chunks/search`|Search vectors|
+> L5: In-memory vector database with pluggable indexing algorithms, metadata filtering, and a FastAPI-based REST API.
+> L19: - RESTful API: Full CRUD operations via FastAPI
+> L113: The default in-memory repository is **per-process** and not suitable for multi-worker deployments. When running wi
 
 ## 星数曲线
 
@@ -54,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-11-01 · 置信度 high · 依据 README sha `0139c1bf8dda` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-29 · 置信度 high · 依据 README sha `836a898b98b4` · [字段定义](../../DATASET.md)*

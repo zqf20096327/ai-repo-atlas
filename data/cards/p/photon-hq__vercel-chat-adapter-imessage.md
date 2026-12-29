@@ -2,9 +2,9 @@
 
 ⭐ 13 · TypeScript · Apache-2.0 · 推送 2026-12-25 · [GitHub](https://github.com/photon-hq/vercel-chat-adapter-imessage) · 组织维护
 
-**Chat SDK 的 iMessage 适配器：让聊天机器人接入 iMessage**
+**为 Chat SDK 提供接入 iMessage 的适配器，支持云与自托管**
 
-基于 spectrum-ts 构建的 Chat SDK 社区适配器，面向在 iMessage 上部署聊天机器人的开发者。提供 Cloud（Spectrum Cloud，项目 ID+密钥）与自托管（连接 @photon-ai/advanced-imessage gRPC 端点）两种模式，环境变量自动检测。支持 DM、tapback 反应、消息编辑/撤回、动效、语音、mini-app 卡片、聊天背景等；入站消息经 Webhook 或 Gateway 监听接收。限制：不支持消息历史、流式回复与临时消息，Modals 仅映射为投票。
+Chat SDK 的 iMessage 社区适配器，基于 Photon 的统一消息 SDK spectrum-ts 构建。提供两种模式：Cloud 模式通过 project ID + secret 连接 Spectrum Cloud；自托管模式连接用户自己的 @photon-ai/advanced-imessage gRPC 端点，模式由环境变量自动检测。消息接收支持签名 JSON 的 webhook（serverless 推荐）与 gateway listener 实时流。支持发送、撤回、编辑、tapback 反应、消息特效、mini-app 卡片、语音消息、聊天背景等；消息历史与线程信息查询不支持。
 
 ## 筛选速览
 
@@ -20,16 +20,16 @@
 
 ## 能力要点
 
-- Cloud 与自托管 gRPC 双模式，环境变量自动检测
-- Webhook 签名验证（HMAC、拒绝超 5 分钟过期请求）与 Gateway 监听两种入站方式
-- iMessage 特性支持：tapback、消息动效、mini-app 卡片、语音、聊天背景
-- Modals 映射为 iMessage 原生投票（仅 Select，2-10 选项）
+- 双模式：Spectrum Cloud 托管与自托管 gRPC 端点，环境变量自动检测
+- webhook 签名验证（HMAC，拒绝未签名/过期 >5 分钟请求）与 at-least-once 投递
+- 支持 tapback 反应映射、消息特效、mini-app 卡片、聊天背景、语音消息等 iMessage 特性
+- 支持 DM/group 线程重建回复，多号码客户端配置
 
 ## 适用场景
 
-- 在 iMessage 上部署客服或聊天机器人
-- 通过 Vercel Cron 在 serverless 环境维持 Gateway 连接
-- 向 iMessage 用户发送富卡片、投票与消息动效
+- 让聊天机器人通过 iMessage 与用户对话
+- 在 Vercel 等 serverless 环境用 webhook + cron 接收 iMessage 消息
+- 自托管 iMessage 服务器的多号码消息接入
 
 ## 场景标签
 
@@ -39,6 +39,7 @@
 
 > L1: # @photon-ai/chat-adapter-imessage
 > L3: iMessage community adapter for Chat SDK. Built on spectrum-ts, Photon's unified messaging SDK. Supports **cloud** (S
+> L15: - **Cloud** (recommended) — connects to Spectrum Cloud with a project ID + secret. Runs anywhere.
 
 ## 星数曲线
 
@@ -54,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-10-31 · 置信度 high · 依据 README sha `2742d997f48c` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-29 · 置信度 high · 依据 README sha `889f7f8e5625` · [字段定义](../../DATASET.md)*

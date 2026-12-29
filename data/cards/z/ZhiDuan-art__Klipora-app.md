@@ -2,9 +2,9 @@
 
 ⭐ 13 · 推送 2026-12-23 · [GitHub](https://github.com/ZhiDuan-art/Klipora-app) · 个人维护 · 中文 README
 
-**Apple Silicon Mac 上的一体化本地 AI 创作工作站**
+**Apple Silicon Mac 本地 AI 创作工作站：生成、配音与多轨剪辑一体**
 
-面向 Apple Silicon macOS 的本地 AI 创作应用，将 AI Agent 项目创建、图像/视频生成、本地神经语音（BreezyVoice、Kokoro 82M、Qwen3-TTS）、离线 ASR 字幕与多轨视频剪辑整合在同一 SwiftUI 工作流中。Agent 可直接向时间线追加片段、配音、音乐与字幕；自 v1.3.0 起转为闭源二进制发行，仓库公开源码停留在 v1.2.7，最新版本经 GitHub Releases 以 .dmg 免费下载。按统一内存分 16GB 标准、24–64GB Pro、Colab 云混合三档硬件要求。
+面向 Apple Silicon Mac 的原生 SwiftUI 应用，将 AI Agent、图像/视频生成、本地神经语音与多轨视频剪辑整合到单一工作流：通过本地 Antigravity/Claude Code/Codex CLI agent 驱动项目创建并可非破坏性写入时间线，内置 60 风格视觉库、BreezyVoice/Kokoro/Qwen3-TTS 本地语音与 Breeze-ASR 离线字幕，支持 58 种 FFmpeg 转场与 -14 LUFS 广播级音频母带导出，另提供 Google Colab 云端 GPU 桥与可选 OpenAI/Gemini 图像 API。模型权重不随仓库分发。
 
 ## 筛选速览
 
@@ -20,26 +20,26 @@
 
 ## 能力要点
 
-- AI Agent 直接操控多轨时间线（追加视频/配音/音乐/字幕）
-- 本地神经语音：BreezyVoice、Kokoro 82M、Qwen3-TTS 与离线 Breeze-ASR-26 字幕
-- 58 种 FFmpeg xfade 转场与一键视觉自动剪辑
-- Google Colab L4/G4/A100 云混合工作流及可选 OpenAI/Gemini 图像 API
+- 本地 agent（Antigravity/Claude Code/Codex CLI）直接操控多轨时间线
+- 本地神经语音：BreezyVoice、Kokoro 82M、Qwen3-TTS 与离线 Breeze-ASR 字幕
+- 多轨剪辑器支持全部 58 种 FFmpeg xfade 转场与 10-bit HEVC/H.264 导出
+- Google Colab OAuth 桥接 L4/G4/A100 云端生成与 GPU Keep-Warm
 
 ## 适用场景
 
-- 在一台 Mac 上完成从生成图像视频到剪辑配音的整条创作流程
-- 用本地 TTS 为视频生成中文/英文旁白与自动字幕
-- 通过提示词让 Agent 自动编排叙事剪辑
+- 在单台 Mac 上完成提示词到成片的图像/视频生成与剪辑
+- 用本地 TTS 为视频配音并自动生成字幕
+- 通过 AI agent 自动编排时间线剪辑
 
 ## 场景标签
 
-`图像生成` `视频生成` `语音合成` `语音识别` · 领域:内容生成
+`图像生成` `语音合成` `视频生成` `语音识别` · 领域:内容生成
 
 ## 证据(README 行号)
 
 > L5: **All-in-One Local AI Agent Studio, Image/Video Generator, Neural Voice & Multitrack Video Editor for Apple Silicon*
-> L17: > **Notice / 閉源發行公告（2026-12-05）：** Starting from **`v1.3.0`**, Klipora transitions to **closed-source binary distri
-> L62:  - **`MediaTek BreezyVoice` (Default Taiwanese Mandarin)** with Apple Silicon MPS acceleration & 258-entry Taiwan p
+> L61: - **"Create" AI Agent Home & Local Skills Hub**:
+> L68: - **Local Neural Voice Studio (`BreezyVoice` + `Kokoro 82M` + `Qwen3-TTS VoiceDesign`)**:
 
 ## 星数曲线
 
@@ -55,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-07 · 置信度 high · 依据 README sha `bbad1a48107c` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-29 · 置信度 high · 依据 README sha `6f7b7e2ca8d5` · [字段定义](../../DATASET.md)*

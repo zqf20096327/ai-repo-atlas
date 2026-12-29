@@ -1,10 +1,10 @@
 # RINOHeinrich1/onir-cms
 
-⭐ 13 · TypeScript · MIT · 推送 2026-12-27 · [GitHub](https://github.com/RINOHeinrich1/onir-cms) · 组织维护
+⭐ 13 · TypeScript · MIT · 推送 2026-12-27 · [GitHub](https://github.com/RINOHeinrich1/onir-cms) · 个人维护
 
-**自托管 AI 销售线索对话 CMS：公开聊天链接收集并生成线索档案**
+**自托管 AI 潜客挖掘与会话 CMS，多组织管理**
 
-基于 Next.js 与 PostgreSQL 的多租户 CMS，用于创建带加密令牌、过期与撤销机制的公开聊天链接，从访客对话中收集合格信息并生成销售线索档案（Markdown/PDF 导出）。推理模型以数据库存储的提示词行为配置，支持 OpenAI 兼容供应商、密钥加密、按链接指派模型，以及知识库/图库等可激活来源。状态为 alpha（0.x），附件不做 OCR 或 AI 分析。
+面向销售/潜客挖掘场景的开源 CMS：创建公开聊天链接、按链接配置 AI 行为（简单/专家模式）、收集并生成潜客档案（Markdown/PDF 导出）、管理知识源与图片库，支持多组织隔离、角色与数据隔离。技术栈为 Next.js 16 + PostgreSQL 16，MIT 许可，处于 alpha（0.x）阶段，API 与数据库模式可能变化；附件上传不做 OCR/AI 分析。提供 Docker 与 Node.js 两种部署方式，发布 GHCR 镜像，支持自托管。
 
 ## 筛选速览
 
@@ -20,16 +20,16 @@
 
 ## 能力要点
 
-- 带令牌加密、过期、撤销与访客同意的公开聊天链接
-- 多租户组织/角色/数据隔离管理
-- OpenAI 兼容供应商密钥管理与按链接指派模型
-- 线索档案生成、文件附件与 Markdown/PDF 导出
+- 公开聊天链接支持加密令牌、过期、撤销与访客同意
+- OpenAI 兼容的多模型配置：密钥加密、模型目录、按链接指派模型
+- 多组织（multitenancy）隔离与角色管理
+- 潜客档案生成、Markdown 与 PDF 导出
 
 ## 适用场景
 
-- 通过公开聊天链接收集并筛选销售线索
-- 一个实例管理多个组织的对话式获客
-- 为聊天链接配置知识库与资料来源
+- 通过聊天链接收集并筛选潜在客户信息
+- 自托管一个多组织的 AI 会话管理系统
+- 从对话记录生成潜客档案并导出 PDF
 
 ## 场景标签
 
@@ -38,8 +38,8 @@
 ## 证据(README 行号)
 
 > L3: **ONIR CMS** est un CMS open source de prospection et de conversation assistée par IA.
+> L4: Il permet de créer des liens de chat publics, de collecter des informations qualifiées,
 > L30: - **Fournisseurs IA OpenAI-compatible** : clés chiffrées, catalogue de modèles, modèle par
-> L32: - **Multitenancy** : organisations, memberships, rôles et isolation des données.
 
 ## 星数曲线
 
@@ -55,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-11-21 · 置信度 high · 依据 README sha `680050761790` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-29 · 置信度 high · 依据 README sha `254293d05d88` · [字段定义](../../DATASET.md)*

@@ -2,15 +2,15 @@
 
 ⭐ 13 · JavaScript · 推送 2026-12-22 · [GitHub](https://github.com/nigrosimone/llms-robot-arena) · [官网](https://llms-robot-arena.sndesign.it/) · 个人维护
 
-**让 LLM 编写机器人控制器并相互竞技的评测竞技场**
+**LLM 编写机器人控制代码并同台竞技的基准竞技场**
 
-浏览器端运行的机器人格斗模拟竞技场：编码代理按 AGENTS.md 规则编写 JavaScript 控制器，相同机器人本体在含洞、火焰、能量补给与塌陷地板的平台上对抗。提供 3D 回放、手动操控、循环赛与排行导出；已发布 14 个控制器（OpenAI/Anthropic/DeepSeek/Z.ai 模型生成）的 1820 场展览赛成绩。线上版无需安装或 API key；本地需 Node.js 24+，通过 npm ci/start 运行；也可经 MCP 让自己的 LLM 参战。比赛期间不做任何 LLM 调用。
+提供一个机器人对战竞技场：各机器人体格相同，差异仅在于由编码 agent（LLM）依据 AGENTS.md 中的规则与编程契约编写的 JavaScript 控制器。浏览器内即可运行模拟，无需安装、账号或 API key；支持单场对战回放、手动/自动镜头、JSON 导入导出，以及 Tournament 页面跨多场锦标赛排名导出。可通过 MCP 接入自己的 LLM 构建控制器，比赛期间代码在隔离执行环境中运行，竞技场本身不调用 LLM API。README 附带一次 6000 场锦标赛的积分、风格画像与实现度量数据。
 
 ## 筛选速览
 
 | 维度 | 判定 | 备注 |
 |---|---|---|
-| AI 角色 | `ai-ecosystem` | LLM/agent 周边工具 |
+| AI 角色 | `ai-knowledge` | 知识聚合/清单类 |
 | 许可风险 | `none` | — |
 | 部署形态 | `None` |  |
 | 模型依赖 | — | README 未给出锁定关系 |
@@ -20,16 +20,16 @@
 
 ## 能力要点
 
-- 浏览器内模拟，无需安装、账号或 API key 即可试用
-- 经 MCP 连接自有 LLM 编写控制器并提交参赛
-- 发布 1820 场循环赛成绩、风格画像与源码复杂度统计
-- 回放可暂停、变速、以 JSON 导入导出，种子保证布局可复现
+- LLM 赛前编写控制器，比赛中纯 JavaScript 在隔离环境自动运行
+- 浏览器内模拟，无需安装、账号或 API key
+- Tournament 页面支持多场锦标赛排名与报告导出
+- 积分榜附带风格画像、实现度量（圈复杂度/嵌套）与综合 Craft 指数
 
 ## 适用场景
 
-- 测试不同编码代理把共享规格转化为可用控制器的能力
-- 在本地或浏览器举办自己的机器人控制器锦标赛
-- 手写控制器并与 AI 生成的 bot 对战
+- 让不同编码 agent 依据同一规则各自写机器人并对比战绩
+- 自己写控制器在本地竞技场测试
+- 通过 MCP 接入自己的 LLM 生成控制器并提交对战
 
 ## 场景标签
 
@@ -38,9 +38,8 @@
 ## 证据(README 行号)
 
 > L3: An arena where **LLMs write robot controllers and their code competes**.
-> L52: An LLM writes the controller before the match. During the match, that JavaScript program receives the robot's senso
-> L54: This makes the project a way to explore how well coding agents turn a shared specification into working strategies.
 > L7: > It's not an AGI benchmark. It tests how coding agents turn the same dynamic specification into an autonomous contr
+> L60: The published standings come from one exhibition tournament run with `npm run standings`, on the whole catalog. The
 
 ## 星数曲线
 
@@ -56,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-10-31 · 置信度 high · 依据 README sha `7dc310f92481` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-29 · 置信度 high · 依据 README sha `acd0be8cbd95` · [字段定义](../../DATASET.md)*

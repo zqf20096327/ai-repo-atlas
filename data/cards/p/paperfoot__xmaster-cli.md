@@ -2,9 +2,9 @@
 
 ⭐ 13 · Rust · MIT · 推送 2026-11-01 · [GitHub](https://github.com/paperfoot/xmaster-cli) · 个人维护
 
-**让 AI agent 通过浏览器会话读写 X 的 Rust CLI 工具**
+**让 AI agent 通过浏览器会话读写 X (Twitter) 的 CLI 工具**
 
-单个 Rust 二进制的 X (Twitter) 命令行工具：通过用户已登录的浏览器会话执行读帖、回复、发帖、点赞、关注等操作，日常命令不走付费 API；无会话时回退到 X API v2、FxTwitter、xAI 等路由。面向运行 Claude Code / Codex / Gemini 的用户与需要 JSON 输出的开发者：提供约 7KB 的 agent-info 清单、统一 JSON 错误格式（含 retryable/retry_after_secs）、分级退出码、只读与命令白名单环境变量，以及可选 JEV key 驱动的回复目标挑选与草稿检查。安装支持 Homebrew、cargo 与安装脚本。
+单个 Rust 二进制的 X 命令行工具：通过用户已登录的浏览器会话执行读取（帖子、线程、搜索、时间线）与写入（发帖、回复、点赞、关注），日常命令不走付费 X API。面向运行 Claude Code、Codex、Gemini 的用户与需要在 shell 中操作 X 的开发者。为 agent 提供 JSON 输出、结构化错误、退出码与约 7 KB 的 agent-info 清单；支持 --dry-run 草稿检查、每日限额与动作间隔限速，并提供只读环境变量护栏。
 
 ## 筛选速览
 
@@ -20,26 +20,26 @@
 
 ## 能力要点
 
-- 经浏览器会话读帖/回复/发帖/点赞/关注，日常命令无 API 费用
-- agent 适配：JSON 输出、agent-info 清单、统一错误格式与 5 级退出码
-- XMASTER_READ_ONLY 与命令白名单/黑名单环境变量做无人值守防护
-- xmaster skill install 为 Claude Code、Codex、Gemini CLI 安装技能
+- 通过浏览器会话执行读写，日常读取与发帖免费
+- 管道输出 JSON、统一错误格式含 retryable 字段、5 类退出码
+- skill install 命令为 Claude Code/Codex/Gemini CLI 安装技能
+- XMASTER_READ_ONLY 等环境变量为无人值守 agent 提供护栏
 
 ## 适用场景
 
-- 让 Claude Code / Codex / Gemini 等 agent 代管 X 账号的读写操作
-- 在 shell 中以 JSON 输出批量读取 X 帖子、会话与搜索结果
-- 用 --dry-run 与草稿检查在发送前预检回复内容
+- 让 AI agent 用自然语言读推文并回复任意线程
+- 在 shell 中以 JSON 形式读取和检索 X 内容
+- 避开 X API 按条计费执行日常点赞关注等操作
 
 ## 场景标签
 
-`浏览器自动化` `网页抓取` · 领域:效率与自动化
+`网页抓取` · 领域:效率与自动化
 
 ## 证据(README 行号)
 
+> L3: **Let your AI agent use X the way you do: read anything, reply to any thread, post, like and follow through your own
 > L15: For people who run Claude Code, Codex or Gemini on their X account, and for developers who want X in the shell with
 > L42: - **Made for agents.** Compact JSON when piped, one error format with `retryable` and `retry_after_secs`, exit code
-> L99: xmaster skill install        # installs the skill for Claude Code, Codex, Gemini CLI and ~/.agents
 
 ## 星数曲线
 
@@ -55,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-10-31 · 置信度 high · 依据 README sha `65d3f7521fc8` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-29 · 置信度 high · 依据 README sha `39ace8eac862` · [字段定义](../../DATASET.md)*

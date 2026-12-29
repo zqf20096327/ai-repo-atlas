@@ -2,9 +2,9 @@
 
 ⭐ 15 · Python · MIT · 推送 2026-12-18 · [GitHub](https://github.com/digitalocean/langchain-gradient) · [官网](https://pypi.org/project/langchain-gradient/) · 组织维护
 
-**LangChain 接入 DigitalOcean Gradient 推理的集成包**
+**接入 DigitalOcean Gradient 推理服务的 LangChain 集成包**
 
-提供 ChatGradient 聊天模型类，使 LangChain 应用可调用 DigitalOcean Gradient Serverless Inference 上托管的模型（示例使用 llama3.3-70b-instruct），支持 invoke 与流式输出，通过 DIGITALOCEAN_INFERENCE_KEY 环境变量配置访问凭据。1.0.0 版本以 pydo 替换已弃用的 gradient SDK（Gradient SDK 将于 2026-08-15 退役），timeout 参数改为 HTTP 连接/读取空闲超时（正整数，默认 120）。面向使用 Python 与 LangChain 的开发者，经 pip 安装。
+LangChain 与 DigitalOcean Gradient Serverless Inference 的集成包，以 ChatGradient 聊天模型类接入 Gradient 托管的模型（如 llama3.3-70b-instruct），支持调用与流式输出。凭据通过 DIGITALOCEAN_INFERENCE_KEY 环境变量配置，密钥在 DigitalOcean 云控制台的 Serverless Inference 页面创建。1.0.0 起以 pydo 替代已弃用的 gradient SDK，要求 Python 3.11+。面向使用 LangChain 并需要调用 Gradient 托管模型的开发者。
 
 ## 筛选速览
 
@@ -20,23 +20,26 @@
 
 ## 能力要点
 
-- ChatGradient 模型类接入 DigitalOcean Gradient Serverless Inference
-- 支持 invoke 调用与流式输出
-- 1.0.0 迁移至 pydo SDK（原 gradient SDK 弃用）
+- 提供 ChatGradient 聊天模型类，支持 invoke 与 stream 流式输出
+- 通过 DIGITALOCEAN_INFERENCE_KEY 环境变量配置凭据
+- 1.0.0 迁移到 pydo SDK，gradient SDK 将于 2026-08-15 退役
+- 要求 Python 3.11+，超时参数默认 120 秒
 
 ## 适用场景
 
-- 在 LangChain 应用中调用 DigitalOcean 托管的聊天模型
-- 为已有 LangChain 代码接入云端推理服务
+- 在 LangChain 应用中调用 DigitalOcean Gradient 上的模型
+- 用流式输出逐块返回聊天结果
+- 将现有 gradient SDK 项目迁移到 pydo
 
 ## 场景标签
 
- · 领域:LLM 基础设施/集成库
+ · 领域:LLM 基础设施/推理接入
 
 ## 证据(README 行号)
 
 > L4: This package contains the LangChain integration with DigitalOcean Gradient Serverless Inference.
-> L37: from langchain_gradient import ChatGradient
+> L36: ```python
+> L43: llm = ChatGradient(
 
 ## 星数曲线
 
@@ -52,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-10-30 · 置信度 high · 依据 README sha `828741fa3983` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-29 · 置信度 high · 依据 README sha `1b7de2c34f80` · [字段定义](../../DATASET.md)*

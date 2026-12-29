@@ -1,45 +1,44 @@
 # pasekahq/paseka
 
-⭐ 13 · Rust · AGPL-3.0 · 推送 2026-12-27 · [GitHub](https://github.com/pasekahq/paseka) · 个人维护
+⭐ 13 · Rust · AGPL-3.0 · 推送 2026-12-27 · [GitHub](https://github.com/pasekahq/paseka) · 组织维护 · 中文 README
 
-**个人 AI 助手的 agent 生态 Rust 工作区：自管 agent 循环**
+**自托管在私人服务器、经 Telegram 对话的个人 AI 助手**
 
-一个 Rust cargo 工作区，构建围绕个人 AI 助手的基础设施：自有 agent 循环（paseka-engine，模型仅经 qb 模型网关调用）、Telegram 通道（paseka-channels）、主人收件箱（paseka-core）、归档存储守护进程（paseka-memory）等模块，模块间仅通过 JSON Schema/OpenAPI 契约在线通信。现有 Python hive 负责任务卡与调度，待 Rust 版替换。状态为 alpha/预发布，提供静态 x86_64 musl 二进制，作者声明面向能跟随 runbook 的测试者，非一般用途。
+运行在自己服务器上的个人 AI 助手，通过 Telegram 与用户对话，提供记忆档案、事实花园（含向量检索）、密钥保管（助手可使用但不读取）、任务 hive 与插件（饮食记录、财务、运动、Garmin）。Rust 编写，生成小型静态二进制，空闲时不唤醒守护进程。通过 bootstrap 脚本安装在 Ubuntu 24.04 主机上，配套 Ansible 加固 playbook、Web 仪表盘、每日备份与 systemd 单元；另支持由 AI agent 代为完成安装。当前为 alpha 状态，面向能按 runbook 操作的测试者。
 
 ## 筛选速览
 
 | 维度 | 判定 | 备注 |
 |---|---|---|
-| AI 角色 | `ai-ecosystem` | LLM/agent 周边工具 |
+| AI 角色 | `ai-native` | 本体是模型或模型工具 |
 | 许可风险 | `viral` | AGPL-3.0 |
-| 部署形态 | `desktop` | 安装包/桌面程序 |
-| 模型依赖 | — | README 未给出锁定关系 |
+| 部署形态 | `None` |  |
+| 模型依赖 | locked-api |  |
 | 硬件要求 | — | 无带数字的原话,不猜 |
 | 安装摩擦 | `low` | 无编译、无系统依赖或容器化 |
 | 成熟度 | `idea` | |
 
 ## 能力要点
 
-- 自有 agent 循环（paseka-engine），模型仅通过 qb 网关调用
-- 语言中立契约：JSON Schema 2020-12 / OpenAPI 3.1 文件配合 golden fixtures
-- 源连接器运行器：systemd 用户级瞬态服务、seccomp 限制、网络 broker 地址过滤
-- paseka status 探测各守护进程并按退出码报告状态
+- Telegram 机器人 + Web 仪表盘双入口，密钥可存取但不进入模型上下文
+- 记忆档案与事实花园含向量检索与夜间整理任务
+- bootstrap.sh 一键安装，含 Ansible 服务器加固 playbook 与 systemd 服务
+- 支持 AI agent 通过 ssh 与设备码登录代为安装
 
 ## 适用场景
 
-- 自托管一套以 Telegram 为主通道的个人助手系统
-- 以契约驱动的方式组合多语言组件构建 agent 基础设施
-- 按计划调度并沙箱化运行源连接器同步任务
+- 在自有服务器上运行一个记得自己生活上下文的私人助手
+- 通过 Telegram 随时与助手交互并保存密码等秘密
+- 用插件记录饮食热量、财务与运动数据
 
 ## 场景标签
 
-`模型网关` `AI 助手` `聊天机器人` · 领域:Agent 开发
+`AI 助手` · 领域:对话与助手
 
 ## 证据(README 行号)
 
-> L7: `paseka` is the home of a personal agent ecosystem: the pieces around an AI assistant that
-> L32: |`paseka-engine`|own agent loop: tools, sessions; models only through the qb gateway|
-> L46: Python in `hive-py/` until the Rust hive of step P6 replaces it
+> L9: A personal AI assistant that runs on your own server and talks to you in Telegram. It remembers
+> L87: agent loop, the Telegram channel, the owner inbox, the memory archive and the garden of facts
 
 ## 星数曲线
 
@@ -55,4 +54,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-11-30 · 置信度 high · 依据 README sha `3816a6c71498` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-29 · 置信度 high · 依据 README sha `4b2e77996ee8` · [字段定义](../../DATASET.md)*

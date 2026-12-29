@@ -2,9 +2,9 @@
 
 ⭐ 13 · HTML · MIT · 推送 2026-12-11 · [GitHub](https://github.com/fabriziosalmi/nginx-waf-ai) · 个人维护
 
-**用机器学习检测 HTTP 威胁并自动生成部署 nginx WAF 规则的系统**
+**用机器学习检测 HTTP 威胁并为 nginx 自动生成部署 WAF 规则**
 
-面向 nginx 部署的 WAF 规则生成系统：采集节点 HTTP 流量并提取特征，用 scikit-learn 的 Isolation Forest 做异常检测、Random Forest 做已知攻击类型（SQL 注入/XSS/暴力破解）分类，将预测结果转换为 nginx deny/allow 规则，经 SSH 部署到多节点并支持失败回滚。提供 FastAPI REST API（JWT + 角色控制）、Web 控制面板、CLI 与 Prometheus/Grafana 监控栈。README 自述为早期阶段，部分端点未完成，登录端点在源码中被注释，需用默认凭据或 /auth/users 建用户；规则回滚依赖 SSH 访问。
+面向 nginx 运维团队的 Web 应用防火墙自动化系统：采集 nginx 节点 HTTP 流量并提取安全特征（URL 模式、SQL 注入/XSS 标志等），用 scikit-learn 的 Isolation Forest 做未知威胁异常检测、Random Forest 做已知攻击分类，将预测转换为 nginx deny/allow 规则，并通过 SSH 部署到多节点（失败时配置回滚）。以 FastAPI REST API（JWT+RBAC）、网页控制面板与 CLI 提供，Docker Compose 一键起含 Prometheus/Grafana/Loki 的全栈。README 明确声明项目处于早期阶段，部分 API 端点未实现或被注释。
 
 ## 筛选速览
 
@@ -20,25 +20,26 @@
 
 ## 能力要点
 
-- Isolation Forest 异常检测 + Random Forest 已知攻击分类
-- ML 预测转换为 nginx deny/allow 规则，SSH 多节点部署与失败回滚
-- FastAPI REST API（JWT + RBAC）、Web 控制面板与 CLI
-- Prometheus 指标端点与可选 Grafana/Loki 监控栈（Docker Compose）
+- Isolation Forest（未知威胁）+ Random Forest（SQL 注入/XSS/暴力破解分类）双模型检测
+- ML 预测自动转换为 nginx 规则并经 SSH 多节点部署、失败回滚
+- FastAPI + JWT/RBAC 的 REST API、网页控制面板与 CLI 三种操作方式
+- Prometheus 指标端点及可选 Grafana/Loki 监控栈
 
 ## 适用场景
 
-- 自动分析 nginx 流量并生成防护规则
-- 对 SQL 注入、XSS、暴力破解等攻击做 ML 检测
-- 集中管理多个 nginx 节点的 WAF 规则并监控威胁统计
+- 为多台 nginx 节点自动化生成和下发封禁规则
+- 从访问日志中检测 SQL 注入、XSS、暴力破解等攻击
+- 搭建带 Prometheus/Grafana 的 WAF 监控体系
 
 ## 场景标签
 
-`网络安全` · 领域:学习与行业
+`网络安全` `工作流自动化` · 领域:效率与自动化
 
 ## 证据(README 行号)
 
 > L14: Nginx WAF AI analyzes HTTP traffic patterns, detects threats using machine learning, and generates protective WAF r
 > L21: - **ML-based Threat Detection** - Uses scikit-learn Isolation Forest (anomaly detection) and Random Forest (classif
+> L22: - **WAF Rule Generation** - Converts ML predictions into nginx `deny`/`allow` rules
 
 ## 星数曲线
 
@@ -54,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-11-01 · 置信度 mid · 依据 README sha `46fdea7b5129` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-29 · 置信度 mid · 依据 README sha `20c4a48eb38f` · [字段定义](../../DATASET.md)*

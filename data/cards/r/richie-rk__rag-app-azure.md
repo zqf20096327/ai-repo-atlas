@@ -2,9 +2,9 @@
 
 ⭐ 13 · Python · MIT · 推送 2026-11-16 · [GitHub](https://github.com/richie-rk/rag-app-azure) · 个人维护
 
-**构建在 Azure 上的企业级 RAG 问答应用**
+**面向企业的 Azure 文档问答 RAG 应用，答案带页码引用**
 
-面向企业部署的检索增强问答应用：用户上传 PDF/DOCX/PPTX 等文档，经 Azure Durable Functions 管道摄取入库，通过 Azure AI Search 的向量+BM25+语义重排混合检索，由 Azure OpenAI 生成带引用的流式回答（NDJSON）。支持项目级多租户隔离（每项目独立索引、系统提示与访问列表）、Microsoft Entra ID SSO 与访客魔法链接登录。技术栈为 React+Fluent UI 9 前端与 FastAPI + Azure Functions 后端，用 Bicep 模板做基础设施即代码。README 声明仍在开发中、尚未达到生产可用。
+DocChat 是一个部署在 Azure 上的检索增强生成（RAG）Web 应用：管理员上传 PDF/DOCX/PPTX 文档，组织内用户以自然语言提问，获得仅基于已上传文档、带编号页码引用的流式回答。检索通过 Azure AI Search 单次混合查询合并关键词、向量与语义排序；文档经 Azure Durable Functions 管道摄入，支持按页与版面感知两种分块方式。架构为 FastAPI API、React 19 前端、Azure Functions 摄入，配合 Entra ID 单租户 SSO、项目/索引隔离、审计操作 CLI 与 Bicep 基础设施即代码。部署限每实例一个 Entra ID 租户。
 
 ## 筛选速览
 
@@ -12,7 +12,7 @@
 |---|---|---|
 | AI 角色 | `ai-native` | 本体是模型或模型工具 |
 | 许可风险 | `permissive` | MIT |
-| 部署形态 | `library` | 以包/库形式分发 |
+| 部署形态 | `self-host` | docker 或自建部署 |
 | 模型依赖 | locked-api |  |
 | 硬件要求 | — | 无带数字的原话,不猜 |
 | 安装摩擦 | `low` | 无编译、无系统依赖或容器化 |
@@ -20,16 +20,16 @@
 
 ## 能力要点
 
-- 向量+BM25+语义重排的单查询混合检索
-- 项目级多租户隔离（独立索引/系统提示/访问列表）
-- NDJSON 流式回答并附引用与追问建议
-- Bicep + PowerShell 的 Azure 资源编排脚本
+- 单次 Azure AI Search 混合查询合并关键词、向量与语义排序
+- 编号引用可打开引用页面的 PDF 渲染视图
+- Azure Durable Functions 摄入管道，含恶意软件扫描与两种分块策略
+- 项目/索引隔离与默认拒绝访问，运维操作经 docchat-ops 审计
 
 ## 适用场景
 
-- 在企业内为不同部门/团队部署隔离的文档问答系统
-- 对私有文档做带引用溯源的自然语言问答
-- 需要 SSO 与角色权限管理的企业知识库场景
+- 企业内部文档库的自然语言问答
+- 多个团队各自维护独立文档集合的检索问答
+- 要求答案可溯源到具体页面并留存审计记录的组织
 
 ## 场景标签
 
@@ -37,9 +37,9 @@
 
 ## 证据(README 行号)
 
-> L3: A Retrieval-Augmented Generation (RAG) app built on Azure. Upload documents and ask questions about them in natural 
-> L16: The purpose of this project is to build an enterprise RAG application on Azure. It lets you upload documents and as
-> L84: - **Hybrid retrieval** that combines vector search, BM25 keyword matching, and a semantic reranker in one Azure AI 
+> L3: A Retrieval-Augmented Generation (RAG) app built on Azure. Administrators upload documents, and the people of one or
+> L16: DocChat is a web application in which the people of one organisation ask questions in plain language and get stream
+> L193: Sign in with a Microsoft Entra ID account that holds the `User` or `Admin` app role. An administrator creates a pr
 
 ## 星数曲线
 
@@ -55,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-10-31 · 置信度 mid · 依据 README sha `06e00f341a70` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-29 · 置信度 high · 依据 README sha `9bbbe4ee3ac6` · [字段定义](../../DATASET.md)*

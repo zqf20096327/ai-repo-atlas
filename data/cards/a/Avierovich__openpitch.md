@@ -2,9 +2,9 @@
 
 ⭐ 15 · Python · MIT · 推送 2026-12-27 · [GitHub](https://github.com/Avierovich/openpitch) · [官网](https://avierovich.github.io/openpitch/) · 个人维护
 
-**给投资人与 agent 使用的开源 AI 创业公司情报数据源**
+**给 AI agent 读取的开源 AI 初创公司实时情报数据库**
 
-提供 AI 初创公司的公开来源情报：每日 pipeline 抓取播客、新闻、SEC EDGAR、网页，转录提取融资与 ARR 等指标，经冲突调和、来源评分后以 git 提交作为数据库发布。接口为只读 MCP server、静态 dashboard、JSONL 事件流与 A2A agent card，每个数字附带来源、置信度与版本历史。数据为概率性估计，不做尽调级核验，明确声明非投资建议。MIT 许可，无需 API key。
+开源的 AI 初创公司情报数据集与 MCP 服务器：每日管道从播客、新闻、SEC EDGAR、网络抓取数据，经转写、抽取、冲突调和与来源置信度打分后以 git 提交发布，每个数字附带来源、置信度分数与版本历史。数据为只读提交内容，无服务器需运行；用户通过 MCP server 在 Claude Code/Codex 等 agent 中查询，另有静态 dashboard、JSONL 事件流与 A2A agent card。README 明示数据是概率性公开来源情报，非投资建议，覆盖广度有限。
 
 ## 筛选速览
 
@@ -16,30 +16,30 @@
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |
 | 安装摩擦 | `low` | 无编译、无系统依赖或容器化 |
-| 成熟度 | — | 结构信号不足 |
+| 成熟度 | `idea` | |
 
 ## 能力要点
 
-- 每个数字带来源链接、置信度分数与 git 版本历史
-- MCP server 可被 Claude Code/Codex 等 agent 直接调用
-- 每日 pipeline 自动抓取、调和冲突并发布
-- 支持订阅 typed events 的组合式接入与 A2A 发现
+- MCP 服务器读取已提交数据，无需 API key、无需注册，uvx 零安装运行
+- 每个数字带来源链接、置信度评分与随时间衰减机制
+- 多源冲突时输出共识区间加矛盾标记，git 历史即审计日志
+- 发布类型化事件供其他 agent 订阅（新闻稿、融资提醒等）
 
 ## 适用场景
 
-- 向 agent 询问某 AI 公司估值/融资并要求给出处
-- 搭建简报或 PR agent 订阅其事件流
-- 投资前先看免费的公开来源初查信息
+- 让编码 agent 查询某 AI 初创公司的估值/ARR 并获得带来源的回答
+- 为 newsletter 或融资监控 agent 订阅置信度过滤后的事件流
+- 在查看付费尽调报告前先做免费、新鲜的公开来源初查
 
 ## 场景标签
 
-`金融量化` · 领域:学习与行业
+ · 领域:风险投资/AI 初创公司情报
 
 ## 证据(README 行号)
 
-> L121: The git repo **is** the database. There's no server to run. See the FRD for the full design.
-> L53: - 🕒 **Version-tracked** — the git history *is* the audit log. See exactly how a company's reported ARR evolved.
-> L153: **Global AI startups** — **140+ profiled** across 12 sectors (including Chinese AI labs and European names Western
+> L5: **The open, real-time intelligence layer for AI startups — that any agent can build on.**
+> L65: **No API key. No signup. No cost.** The data is already built and committed; the MCP server just reads it, and *you
+> L157: **Global AI startups** — **140+ profiled** across 12 sectors (including Chinese AI labs and European names Western
 
 ## 星数曲线
 
@@ -55,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-11-19 · 置信度 high · 依据 README sha `6de673d87252` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-29 · 置信度 high · 依据 README sha `1bf852f9ba7e` · [字段定义](../../DATASET.md)*

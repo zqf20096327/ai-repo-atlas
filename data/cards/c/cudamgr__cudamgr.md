@@ -1,10 +1,10 @@
 # cudamgr/cudamgr
 
-⭐ 13 · Rust · Apache-2.0 · 推送 2026-12-26 · [GitHub](https://github.com/cudamgr/cudamgr) · [官网](https://cudamgr.github.io) · 个人维护
+⭐ 13 · Rust · Apache-2.0 · 推送 2026-12-26 · [GitHub](https://github.com/cudamgr/cudamgr) · [官网](https://cudamgr.github.io) · 组织维护
 
-**免 root 安装、固定与切换多个 CUDA toolkit 版本的命令行工具**
+**免 root 安装、固定与切换 CUDA toolkit 版本的命令行工具**
 
-面向需要在同一台机器上维护不同 CUDA 版本的开发者：从 NVIDIA 官方 redistributable 下载指定版本的 toolkit，解包到 ~/.cudamgr/versions 下，通过 shell hook 在 cd 时按目录的 .cuda-version 文件自动切换 CUDA_HOME/PATH 等环境变量。全程无需 root、不写入系统目录，每次下载做 SHA256 校验，提供 doctor 命令在下载前检查 GPU 与驱动兼容性，支持 Windows 与 Linux x86_64，发布为单一静态二进制（Rust 编写）。另支持向 toolkit 安装 cuDNN，以及 --json 机器可读输出供 CI 使用。
+CudaMgr 从 NVIDIA 官方渠道下载 CUDA redistributables，解包到用户目录 ~/.cudamgr/versions，支持按 shell 或按项目目录（.cuda-version）切换版本，全程无需 root。提供 doctor 驱动预检、SHA256 与签名校验、cuDNN 与 TensorRT 安装子命令、--json 机器可读输出及 GitHub CI 集成。Windows 与 Linux 双平台单二进制分发，静态 musl 构建，安装脚本无需 Rust 工具链。
 
 ## 筛选速览
 
@@ -12,34 +12,34 @@
 |---|---|---|
 | AI 角色 | `ai-ecosystem` | LLM/agent 周边工具 |
 | 许可风险 | `permissive` | Apache-2.0 |
-| 部署形态 | `None` |  |
+| 部署形态 | `self-host` | docker 或自建部署 |
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |
-| 安装摩擦 | `medium` | 含编译或系统依赖之一 |
+| 安装摩擦 | `low` | 无编译、无系统依赖或容器化 |
 | 成熟度 | — | 结构信号不足 |
 
 ## 能力要点
 
-- 免 root、单目录安装，按项目用 .cuda-version 固定版本
-- doctor 命令在下载前检查驱动支持的最高 CUDA 版本
-- 每次下载对照 NVIDIA manifest 做 SHA256 校验
-- cuDNN 安装子命令与 --json 机器可读输出
+- 免 root 安装与按项目 .cuda-version 固定切换
+- 下载经 SHA256 校验，0.7.0 起发布签名可自行验证
+- doctor 命令在下载前报告驱动支持的 CUDA 上限
+- 子命令管理 cuDNN 与 TensorRT 的安装、移除与清单
 
 ## 适用场景
 
-- 两个项目分别依赖 CUDA 11.8 和 12.6，需要随时切换
-- 没有 sudo 权限的服务器上安装 CUDA toolkit
-- CI 流水线中按脚本自动安装指定 CUDA 版本
+- 多个项目依赖不同 CUDA 版本时逐目录切换
+- 在 CI 中用 --json 和 env --shell github 固定工具链
+- 无法使用 sudo 或系统安装器的机器上配置 nvcc
 
 ## 场景标签
 
- · 领域:开发工具/GPU 环境管理
+`MLOps` · 领域:训练与推理
 
 ## 证据(README 行号)
 
-> L9: Your machine has one `nvcc`. Your projects want different ones. CudaMgr downloads NVIDIA's official
-> L61: |`cudamgr doctor`|Check GPU, driver, compiler and disk; tells you the newest CUDA your driver supports|
-> L92: PyTorch, TensorFlow and JAX all need cuDNN, and NVIDIA ships it outside the CUDA
+> L3: **Install and switch between CUDA toolkit versions, no sudo, no 4.4 GB system installer, nothing installed outside y
+> L10: Your machine has one `nvcc`. Your projects want different ones. CudaMgr downloads NVIDIA's official
+> L109: |`cudamgr doctor`|Check GPU, driver, compiler and disk; tells you the newest CUDA your driver supports, and which 
 
 ## 星数曲线
 
@@ -55,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-20 · 置信度 high · 依据 README sha `45a2c71d2772` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-29 · 置信度 low · 依据 README sha `41037936271c` · [字段定义](../../DATASET.md)*

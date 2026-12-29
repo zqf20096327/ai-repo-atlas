@@ -2,9 +2,9 @@
 
 ⭐ 13 · TypeScript · MIT · 推送 2026-12-21 · [GitHub](https://github.com/takleb3rry/zitadel-mcp) · 个人维护
 
-**让 AI 工具用自然语言管理 Zitadel 身份平台的 MCP 服务器**
+**让 AI 工具经 MCP 管理 Zitadel 身份与权限**
 
-一个 MCP (Model Context Protocol) 服务器，向 Claude Code 等 AI 客户端暴露 37 个工具，覆盖 Zitadel 的用户、项目、OIDC 应用、角色、组织管理员、服务账号与登录策略管理。实现标准化两角色 RBAC（admin/standard）与无超级管理员模式，提供原子幂等的用户开通/离职工具。通过服务账号 JSON 密钥认证，角色授权优先走 v2 AuthorizationService 并回退 v1。安全机制包括：客户端密钥不进入对话、私钥写入 600 权限文件、PII 日志脱敏；要求服务账号具备 Org Owner 级权限。安装方式为 git clone 后 npm 构建。
+一个 MCP 服务器，将 Zitadel 身份管理操作暴露为 39 个工具，覆盖用户、项目、OIDC 应用、角色授权、组织管理员、服务账户、登录策略与登录/通知文本的管理。工具由 Claude Code 等 MCP 客户端经自然语言调用。内置 RBAC 两角色模型（admin/standard）、无 Super Admin 模式、v2 授权 API 及 v1 回退；敏感输出（client secret、私钥）写入文件而非返回对话，PII 从调试日志脱敏。需 TypeScript 构建，经 git clone 安装。
 
 ## 筛选速览
 
@@ -20,25 +20,26 @@
 
 ## 能力要点
 
-- 37 个工具覆盖用户/项目/应用/角色/服务账号/登录策略管理
-- 标准化两角色模型（admin/standard）+ ORG_USER_MANAGER 的无超级管理员模式
-- 幂等的原子开通（provision）与离职（offboard）工具
-- 客户端密钥与私钥不进入 AI 对话，PII 日志脱敏
+- 39 个 MCP 工具覆盖用户/项目/应用/角色/服务账户管理
+- 原子化用户开通工具（创建+授权+管理员授予，幂等）
+- 私钥与 client secret 不进入 AI 对话，写入文件并脱敏日志
+- 支持 v2 AuthorizationService 并自动回退 v1 user-grants
 
 ## 适用场景
 
-- 让开发者通过自然语言在 Zitadel 中开通/离职用户并分配角色
-- 在 AI 工具里创建和配置 OIDC 应用与项目
-- 覆盖 Login V2 的本地化登录文案
+- 通过 Claude Code 用自然语言开通和停用 Zitadel 用户
+- 为应用创建 OIDC 应用并管理角色授权
+- 批量管理组织管理员授予并保护最后一名 ORG_OWNER
 
 ## 场景标签
 
- · 领域:身份与访问管理（IAM）/AI 工具集成
+`工作流自动化` `网络安全` · 领域:效率与自动化
 
 ## 证据(README 行号)
 
 > L3: An MCP (Model Context Protocol) server for Zitadel identity management. Manage users, projects, applications, roles,
-> L105: - **Global** (all projects): `~/.claude.json` under the `"mcpServers"` key
+> L8: ## Tools (39)
+> L96: ```bash
 
 ## 星数曲线
 
@@ -54,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-11-01 · 置信度 high · 依据 README sha `b3b40368ddac` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-29 · 置信度 high · 依据 README sha `3eaee9180052` · [字段定义](../../DATASET.md)*

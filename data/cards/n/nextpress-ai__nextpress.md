@@ -1,10 +1,10 @@
 # nextpress-ai/nextpress
 
-⭐ 13 · TypeScript · 推送 2026-12-14 · [GitHub](https://github.com/nextpress-ai/nextpress) · [官网](https://nextpress.ai) · 组织维护
+⭐ 13 · TypeScript · 推送 2026-12-14 · [GitHub](https://github.com/nextpress-ai/nextpress) · [官网](https://nextpress.ai) · 个人维护
 
-**自托管的 WordPress 兼容 CMS，以 JavaScript/TypeScript 实现**
+**自托管的 WordPress 兼容发布平台：建站、文档、博客与团队工作流**
 
-用 JavaScript/TypeScript 构建的 WordPress 兼容内容管理系统，可自托管于任何支持 Docker 的环境。提供 39 种区块的可视化页面构建器、多站点管理、WordPress 内容导入、WordPress 兼容 REST API、模板系统与 SEO 工具。以 monorepo 形式发布 npm 包：TypeScript SDK 与供 Cursor/Claude 等 agent 编辑内容的 MCP server，开发重点包含基于 SDK 与 MCP 的 AI 辅助编辑。开发环境用 PGlite 嵌入式 PostgreSQL，生产环境支持完整 PostgreSQL，一键脚本安装。
+可在自己服务器与域名上运行的发布平台，覆盖网站、文档站、博客、表单与团队工作流；提供 60+ 可视化区块编辑器、多站点管理、主题编辑器、SEO、表单收集与 WordPress 风格的 REST API。内置 AI 助手（页面编辑器对话、AI 管理主题），需用户自备 AI 服务与密钥，并提供官方 SDK 与 MCP server 供脚本和 AI agent 操作内容。支持 PGlite 本地开发与 Docker 自托管部署。
 
 ## 筛选速览
 
@@ -20,27 +20,27 @@
 
 ## 能力要点
 
-- 39 种区块的可视化页面构建器（拖拽编辑、多设备预览、自动保存）
-- WordPress 兼容 REST API 与 WordPress 内容导入
-- @nextpress-org/sdk 与 @nextpress-org/mcp（供 Cursor/Claude 等 agent 编辑内容）
-- 单次安装运行多站点，自动配置各站点域名与 HTTPS
+- 60+ 可视化区块的拖拽页面构建器与多站点管理
+- WordPress 内容导入与 WordPress 风格 REST API
+- 内置 AI 助手，自带密钥接入（多 provider 支持），SDK 与 MCP server 供 agent 操作内容
+- 一键安装脚本、CLI 升级与导出/导入工具
 
 ## 适用场景
 
-- 自托管一个 WordPress 兼容的网站并用可视化编辑器建页
-- 从现有 WordPress 站点迁移文章与页面
-- 让 AI agent（Cursor/Claude）通过 MCP 直接编辑站点内容
-- 通过 REST API/SDK 做无头 CMS 使用
+- 在自己的服务器上搭建并管理多个博客与官网
+- 从现有 WordPress 站点迁移内容
+- 发布带导航与搜索的产品文档站
+- 让 AI agent 通过 MCP/SDK 管理站点内容与主题
 
 ## 场景标签
 
- · 领域:内容管理/CMS
+`AI 助手` `AI 写作` · 领域:对话与助手
 
 ## 证据(README 行号)
 
-> L3: A self-hostable WordPress-compatible CMS built in JavaScript/TypeScript.
-> L12: |**MCP**|`@nextpress-org/mcp`|MCP server for Cursor and Claude — agents edit content through the SDK|`packages/mcp/
-> L255: |**AI-powered features**|Assisted editing and automation on SDK and MCP|
+> L3: A self-hostable publishing platform: websites, documentation sites, blogs, forms and team workflows on your own serv
+> L56: - **Built for people and agents.** A visual editor for humans, plus a REST API, official SDK and MCP server so scri
+> L57: - **AI included.** A page assistant and AI-managed themes, using an AI service and key you provide.
 
 ## 星数曲线
 
@@ -56,4 +56,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-10-31 · 置信度 high · 依据 README sha `0bf7ce91ff02` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-29 · 置信度 high · 依据 README sha `076189bf89d2` · [字段定义](../../DATASET.md)*

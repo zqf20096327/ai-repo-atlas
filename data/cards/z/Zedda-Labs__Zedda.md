@@ -2,9 +2,9 @@
 
 ⭐ 13 · Python · MIT · 推送 2026-12-21 · [GitHub](https://github.com/Zedda-Labs/Zedda) · [官网](https://zedda-labs.github.io/Zedda-Documentation/) · 组织维护
 
-**Python EDA/数据清洗引擎，C++ 内核流式单遍扫描数据集**
+**面向 Python 数据工作者的 C++17 流式数据画像/校验/清洗库**
 
-以 C++17 编写核心的 Python 数据剖析与清洗库：一次调用即可完成 profile、clean、validate、scan，流式处理保持常数内存，从 900 行 CSV 到 TB 级 Parquet 用法一致。清洗操作确定性且原子化：自动备份、输出审计 JSON、支持一键回滚；ID 列/零方差/离群点/多重共线性按单遍统计规则判定。可接受文件路径或 pandas DataFrame，提供 CLI 与自包含 HTML 报告（无外部网络调用）。AI 问答（zd.ask）为可选 extra，接 Groq/OpenAI。
+Zedda 是基于多线程 C++17 流式核心的数据画像、契约校验、漂移检测与事务性清洗库，通过 nanobind 提供 Python 绑定。以 mmap 与 Arrow C Data Interface 单遍扫描 CSV/Parquet/Arrow IPC/Feather/pandas/polars 输入，使用 Welford 矩、HyperLogLog 与压缩 Pearson 累加器保持 O(columns) 内存。每个指标标注 EXACT/APPROXIMATE/SAMPLED 等来源属性。功能覆盖终端 EDA、三态数据契约校验、PSI/KS/Wasserstein 漂移比较、ML 就绪评分、dry-run 优先的清洗与 SHA-256 回滚、离线 HTML 报告。需 Python >=3.10,<3.15。
 
 ## 筛选速览
 
@@ -12,35 +12,35 @@
 |---|---|---|
 | AI 角色 | `ai-enhanced` | 去掉 AI 部分产品仍成立 |
 | 许可风险 | `permissive` | MIT |
-| 部署形态 | `library` | 以包/库形式分发 |
+| 部署形态 | `self-host` | docker 或自建部署 |
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |
-| 安装摩擦 | `medium` | 含编译或系统依赖之一 |
+| 安装摩擦 | `low` | 无编译、无系统依赖或容器化 |
 | 成熟度 | — | 结构信号不足 |
 
 ## 能力要点
 
-- C++17 内核流式单遍扫描，常数内存处理 TB 级数据
-- zd.clean() 自动备份 + 审计 JSON + 回滚（zd.clean.undo）
-- 预编译 wheel 覆盖 Linux/macOS/Windows 主流架构（x86_64 与 ARM64）
-- 自包含 HTML 报告（零 CDN/零追踪），可离线合规环境使用
+- C++17 流式核心：mmap + AVX-512/AVX2 SIMD 分隔符扫描，单遍统计
+- HyperLogLog/单遍 Welford 实现 O(columns) 常量内存
+- 三态（PASS/FAIL/INDETERMINATE）证据感知数据契约校验
+- dry-run 优先的事务性清洗，原子写入 + 备份 + 审计 + SHA-256 回滚
 
 ## 适用场景
 
-- 对大型 CSV/Parquet 数据集做单遍探索性分析（EDA）
-- 在数据接入流水线中自动化清洗并保留审计记录
-- 在 CI/CD 中用 CLI 输出结构化 JSON 做数据质量检查
-- 银行/医疗等隔离网络环境生成离线数据质量报告
+- 对多 GB CSV 快速做单遍 EDA 画像而不占满内存
+- 在 CI/CD 中对数据集执行契约校验并可选 exit(1)
+- 比较训练/测试集漂移（PSI/KS/Wasserstein）评估能否训练
+- 安全地自动清洗数据并保留可回滚的审计记录
 
 ## 场景标签
 
-`数据分析` · 领域:效率与自动化
+`数据分析` `模型评测` `MLOps` · 领域:效率与自动化
 
 ## 证据(README 行号)
 
-> L7: C++17-powered EDA and data cleaning engine for Python.
-> L23: Zedda profiles, cleans, and validates datasets from a single Python call.
-> L35: pip install "zedda[ai]"                    # adds AI Q&A (zd.ask with Groq/OpenAI)
+> L24: **Zedda** is a data profiling, contract validation, drift-detection, and safe data-cleaning library built on a mult
+> L34: - **Full Data-Quality Lifecycle:** Go from instant terminal EDA (`profile`), CI/CD data contracts (`validate`), tra
+> L168: |**Natural-Language Q&A**|`zd.ask(path, question)`|Offline rule patterns + optional LLM fallback|Optional `[ai]` (
 
 ## 星数曲线
 
@@ -56,4 +56,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-10-31 · 置信度 high · 依据 README sha `e3c1e2d2caa5` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-29 · 置信度 high · 依据 README sha `f012851af063` · [字段定义](../../DATASET.md)*

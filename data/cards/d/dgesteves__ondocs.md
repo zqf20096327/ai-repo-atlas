@@ -2,43 +2,45 @@
 
 ⭐ 13 · TypeScript · MIT · 推送 2026-12-22 · [GitHub](https://github.com/dgesteves/ondocs) · [官网](https://ondocs.vercel.app) · 个人维护
 
-**给自有文档站加带引用的 Ask AI 与 MCP 服务，自托管**
+**为自托管文档站点生成带引用的 Ask AI 与 MCP 服务**
 
-面向自建开发者文档（Starlight/Docusaurus/VitePress/Next.js 等）的开源方案：站点构建时生成单一静态索引 ask-index.json，驱动面向读者的 ⌘I 问答框（流式回答、编号引用定位到章节）、面向编码代理的 MCP 服务（search/fetch/list_pages），并输出 llms.txt 与 .md 页面副本。模型密钥归用户，通过 AI SDK 支持 OpenAI/Anthropic/Gemini/xAI/Workers AI 等；检索为内存中 BM25+向量、倒数排序融合，默认关键词检索不调模型。提供 npm 包、插件、脚本标签与 CLI（npx ondocs init/index/dev），可部署到 Vercel/Netlify/Cloudflare/GitHub Pages。需 Node.js 22.12+ 与 AI SDK 7。
+从 Starlight/Docusaurus/VitePress/Next.js 等站点构建静态索引 ask-index.json，派生三个产物：⌘I 问答框（流式答案+编号引用）、面向 coding agents 的 MCP 服务器（search/fetch/list_pages）、以及 llms.txt 与每页 .md 副本。检索在单个部署函数内运行，BM25 与向量经倒数排名融合合并，关键词检索默认不调用模型；多数离题问题在调用模型前返回“我不知道”。用户自带模型 key，无厂商账户、无向量数据库，限流与预算默认开启。
 
 ## 筛选速览
 
 | 维度 | 判定 | 备注 |
 |---|---|---|
-| AI 角色 | `ai-native` | 本体是模型或模型工具 |
+| AI 角色 | `ai-ecosystem` | LLM/agent 周边工具 |
 | 许可风险 | `permissive` | MIT |
 | 部署形态 | `library` | 以包/库形式分发 |
-| 模型依赖 | locked-api |  |
+| 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |
 | 安装摩擦 | `low` | 无编译、无系统依赖或容器化 |
 | 成熟度 | — | 结构信号不足 |
 
 ## 能力要点
 
-- 一个静态索引同时驱动读者问答框、agent MCP 服务与 llms.txt 输出
-- 自托管、自备模型密钥，无厂商账户、无向量数据库
-- BM25 与向量检索经倒数排序融合，默认关键词检索不调用模型
-- 默认开启限流、预算上限、回答缓存与 Turnstile 人机校验
+- 一个静态索引同时驱动 Ask 框、MCP 服务器与 llms.txt
+- BM25+向量倒数排名融合，关键词检索不调用模型
+- 使用 OpenAI/Anthropic/Gemini/Grok/Workers AI 等任意 AI SDK 提供商的自有 key
+- 默认限流、每日预算、缓存与文本-only 输出等安全默认
 
 ## 适用场景
 
-- 给自己的 Starlight/Docusaurus/VitePress 文档站添加带引用的 Ask AI
-- 为 Cursor/VS Code/Claude Code 等编码代理提供本站文档 MCP 服务
-- 随构建自动生成 llms.txt 和 Markdown 版页面
+- 给自己的产品/API 文档站加上带引用的 Ask AI，而不托管助手
+- 让 Cursor/Claude Code 等 agent 通过 MCP 检索你的文档
+- 为站点生成 llms.txt 和 Markdown 页面供 agent 消费
+- GitHub Pages 静态站点用 Workers AI 部署免 key 端点
 
 ## 场景标签
 
-`RAG` `语义搜索` `文档问答` · 领域:知识与检索
+`RAG` `文档问答` · 领域:知识与检索
 
 ## 证据(README 行号)
 
 > L3: **Open-source Ask AI for your docs.** Cited answers on your own model key, and an MCP server for coding agents, from
-> L43: - **An Ask box for people.** A ⌘I dialog that streams a short answer from your model, with numbered citations to th
+> L44: - **An MCP server for agents.** `search`, `fetch` and `list_pages` over the same index, for coding agents and ChatG
+> L121: The same index, served to agents with `createMcpHandler`:
 
 ## 星数曲线
 
@@ -54,4 +56,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-10-30 · 置信度 high · 依据 README sha `6f9be15fb5f5` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-29 · 置信度 high · 依据 README sha `67c3a0bb0640` · [字段定义](../../DATASET.md)*

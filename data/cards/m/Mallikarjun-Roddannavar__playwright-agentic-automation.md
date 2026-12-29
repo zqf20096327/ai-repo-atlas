@@ -2,15 +2,15 @@
 
 ⭐ 13 · TypeScript · MIT · 推送 2026-11-24 · [GitHub](https://github.com/Mallikarjun-Roddannavar/playwright-agentic-automation) · 个人维护
 
-**将 AI 编码代理纳入 QA 纪律的 Playwright 测试框架与知识模式**
+**让 AI 编码代理按纪律做 Playwright QA 测试的规则与知识框架**
 
-面向使用 Codex、Claude Code 等编码代理的开发者：提供本地 Markdown 形式的代码库 second brain、AGENTS.md 项目规则与 SKILL.md 任务技能三类构件，使代理在理解功能、规划测试、诊断失败与安全修复时遵循证据驱动流程。内含一个完整的 Playwright + TypeScript UI/API 示例框架（Page Objects、fixtures、多角色会话、日志与报告），通过 npm 安装运行。无模型密钥、SDK、向量库或托管服务依赖；笔记为纯 Markdown，无自动新鲜度检查。
+面向 AI 编码代理（如 Codex、Claude Code）的上下文工程仓库：通过本地 Markdown 知识库（codebase second brain）、AGENTS.md 项目规则和 SKILL.md 任务技能三类构件，引导代理理解功能、规划测试、按证据诊断失败并区分测试错误/应用缺陷/环境问题。附一套完整的 Playwright UI/API 示例框架，含 Page Objects、fixtures、可复用服务与 React/FastAPI 示例应用。无需模型密钥、向量库或托管服务；仓库本身的知识无自动新鲜度检查。
 
 ## 筛选速览
 
 | 维度 | 判定 | 备注 |
 |---|---|---|
-| AI 角色 | `ai-ecosystem` | LLM/agent 周边工具 |
+| AI 角色 | `ai-knowledge` | 知识聚合/清单类 |
 | 许可风险 | `permissive` | MIT |
 | 部署形态 | `library` | 以包/库形式分发 |
 | 模型依赖 | — | README 未给出锁定关系 |
@@ -20,26 +20,25 @@
 
 ## 能力要点
 
-- 本地 Markdown second brain + AGENTS.md 规则 + SKILL.md 技能三构件模式
-- 完整 Playwright UI/API 示例框架（Page Objects、API services、日志、报告）
-- 失败诊断策略：先判定测试错误/应用缺陷/环境问题再决定是否允许修复
-- 无需模型密钥、向量库或托管 AI 平台
+- 三类构件：本地知识库、AGENTS.md 规则、SKILL.md 任务技能
+- qa-safe-healing 技能约束失败诊断：保留证据后才允许修复测试
+- 内置完整 Playwright UI/API 示例框架（Page Objects、fixtures、报告）
+- 纯本地 Markdown，无需模型密钥、SDK 或托管服务
 
 ## 适用场景
 
-- 让我的编码代理先理解项目再改测试代码
-- 为 Playwright 项目建立代理可遵循的测试纪律与规则
-- 让代理分析失败并给出证据分类而非直接改测试
-- 作为模式模板移植到自己项目的 AGENTS.md/SKILL.md 体系
+- 让编码代理理解现有项目功能并评估测试覆盖缺口
+- 测试失败时让代理先分类原因再决定是否修复断言
+- 在自己的项目中套用 AGENTS.md/SKILL.md 知识沉淀模式
 
 ## 场景标签
 
-`浏览器自动化` `提示工程` · 领域:Agent 开发
+`编码 Agent` `知识库管理` · 领域:编码与开发
 
 ## 证据(README 行号)
 
 > L11: `playwright-agentic-automation` turns AI coding agents, such as Codex and Claude Code, into evidence-driven Playwri
-> L13: A real Playwright UI/API framework puts the pattern into practice. Playwright provides browser and test capability.
+> L34: |**Local second brain**|Saved explanations of features, architecture, tests, and decisions.|Understand a feature wi
 
 ## 星数曲线
 
@@ -55,4 +54,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-10-31 · 置信度 high · 依据 README sha `ecc3c7762c96` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-29 · 置信度 mid · 依据 README sha `55c7ed126795` · [字段定义](../../DATASET.md)*

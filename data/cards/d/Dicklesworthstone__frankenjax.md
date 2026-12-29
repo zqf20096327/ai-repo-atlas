@@ -2,34 +2,35 @@
 
 ⭐ 14 · Rust · NOASSERTION · 推送 2026-12-21 · [GitHub](https://github.com/Dicklesworthstone/frankenjax) · 个人维护
 
-**JAX 变换语义（jit/grad/vmap）的 Rust 净室参考实现**
+**为需要无 Python 自动微分的 Rust 开发者重实现 JAX 变换语义**
 
-以 Rust 从零重实现 JAX 的变换组合语义：提供 157 个 V1 本地原语的求值与完整 VJP/JVP/符号微分，配套类 JAXPR 规范 IR、Trace Transform Ledger 审计证据、E-graph 等式饱和优化器与 861 条对真实 JAX oracle 的差分一致性测试。共 17 个 workspace crate，含 C FFI 与 PyO3 绑定，无 Python/XLA 运行时依赖。面向编译器研究者、需要无 Python 自动微分的 Rust 开发者与验证工程师；作者声明其为参考实现而非生产 ML 训练替代品，pmap 集体通信在无多设备上下文时 fail closed。
+以 clean-room 方式用 Rust 重实现 JAX 的 jit/grad/vmap 变换语义，提供 JAXPR 式中间表示、157 个 V1 本地原语的正反向自动微分与符号化 grad_to_jaxpr、变换组合、E-graph 等价饱和优化器，以及用 861 个 JAX oracle fixture 做差分一致性验证的测试装置，并带 Trace Transform Ledger 记录变换证据。README 明确其定位是参考实现：嵌入 Rust 应用、作验证 oracle 或学习用途，非生产训练用的 JAX 替代品。支持 Rust 库、C FFI 与 PyO3 Python 绑定三种接入方式。
 
 ## 筛选速览
 
 | 维度 | 判定 | 备注 |
 |---|---|---|
-| AI 角色 | `ai-ecosystem` | LLM/agent 周边工具 |
+| AI 角色 | `ai-native` | 本体是模型或模型工具 |
 | 许可风险 | `none` | NOASSERTION |
 | 部署形态 | `library` | 以包/库形式分发 |
 | 模型依赖 | — | README 未给出锁定关系 |
-| 硬件要求 | — | 无带数字的原话,不猜 |
+| 硬件要求 | `cpu-ok` | |
 | 安装摩擦 | `medium` | 含编译或系统依赖之一 |
 | 成熟度 | — | 结构信号不足 |
 
 ## 能力要点
 
-- 157 个 V1 原语全部具备 VJP/JVP 与符号 grad_to_jaxpr 微分规则
-- 861 条 JAX 0.9.2 oracle fixture 差分一致性验证
-- Trace Transform Ledger 产出可审计的变换组合证据链
-- 无 Python/XLA 运行时依赖，提供 C FFI 与 PyO3 绑定
+- 157 个 V1 本地原语支持 VJP/JVP 与符号 grad_to_jaxpr 自动微分
+- 861 个 JAX oracle fixture 的差分一致性验证装置
+- E-graph 等价饱和优化器（30 条 IEEE-754 安全规则 + 61 条 opt-in）
+- Rust 库、C FFI、PyO3 Python 绑定三种嵌入方式
 
 ## 适用场景
 
-- 在 Rust 应用中嵌入 jit/grad/vmap 自动微分而无需 Python
-- 研究 jit/grad/vmap 等变换的组合语义与 IR 设计
-- 作为验证 oracle 或教学材料理解可组合变换
+- 在 Rust 项目里做自动微分而不引入 Python 依赖
+- 研究 jit/grad/vmap 的组合语义与 IR 设计
+- 用 JAX oracle fixture 做数值实现的差分验证
+- 教学中演示函数式变换与自动微分原理
 
 ## 场景标签
 
@@ -55,4 +56,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-10-31 · 置信度 mid · 依据 README sha `a8aa56aba203` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-29 · 置信度 high · 依据 README sha `cec99284e744` · [字段定义](../../DATASET.md)*

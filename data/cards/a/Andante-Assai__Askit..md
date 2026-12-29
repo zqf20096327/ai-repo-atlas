@@ -2,45 +2,42 @@
 
 ⭐ 14 · Python · GPL-3.0 · 推送 2026-12-21 · [GitHub](https://github.com/Andante-Assai/Askit.) · 个人维护 · 中文 README
 
-**AI 驱动的交互式数学/物理动画教学软件**
+**Agent 生成 ManimGL 场景的本地可视化显示窗口**
 
-Askit 是一款面向学习与教学场景的交互式数学动画软件：内置基于 OLMo-thinking 架构的微调模型（托管于 HuggingFace），提供空间理解、物理建模（可调用 PhysicsBridge API）与竞赛级（CPhO/IMO）问题优化能力；用户也可通过配置 API（如 OpenRouter 接入 Claude 模型）使用。软件含 C++ 物理引擎（刚体碰撞、SPH 流体、ODE/PDE 求解器）、逐帧快照记录、OpenGL 实时渲染、时间线与交互控件。限制：README 未给出安装命令，微调模型云服务尚未部署。
+Askit. 是一个本地桌面显示器，用于呈现外部 agent 生成的 ManimGL 场景。外部 agent 通过 MCP 服务器（stdio，提供 scene_health/scene_state/execute_scene_code 工具）或本机 HTTP API（127.0.0.1:8765，Bearer token 鉴权）提交场景代码，窗口保留相机、时间线、播放与交互控制。README 明确不含内置聊天或模型供应方，依赖上游 ManimGL；Bullet 物理集成需另行获取仓库中未包含的 askit_physics_py 原生模块，LaTeX 内容需本地 LaTeX 安装。Windows 提供启动脚本，需 Python 3.11。
 
 ## 筛选速览
 
 | 维度 | 判定 | 备注 |
 |---|---|---|
-| AI 角色 | `ai-native` | 本体是模型或模型工具 |
+| AI 角色 | `ai-ecosystem` | LLM/agent 周边工具 |
 | 许可风险 | `viral` | GPL-3.0 |
-| 部署形态 | `None` |  |
+| 部署形态 | `desktop` | 安装包/桌面程序 |
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |
 | 安装摩擦 | `low` | 无编译、无系统依赖或容器化 |
-| 成熟度 | `idea` | |
+| 成熟度 | — | 结构信号不足 |
 
 ## 能力要点
 
-- 基于 OLMo-thinking 架构、针对物理/数学问题微调的专属模型
-- C++ 物理引擎：刚体碰撞、SPH 流体、Euler/RK4/RK45 等 ODE/PDE 求解器
-- 逐帧快照让 AI 读取并理解动画场景状态
-- OpenGL 实时渲染、时间线控制与滑块/按钮等交互控件
+- 通过 MCP（stdio）或本机 HTTP API 接收 agent 提交的场景代码
+- 桌面窗口保留相机、时间线、播放与交互控制
+- Bearer token 鉴权，HTTP 服务绑定 localhost
 
 ## 适用场景
 
-- 竞赛级（CPhO/IMO）物理与数学问题的可视化讲解
-- 课堂教学中生成高质量交互式动画演示
-- 通过交互控件实时调参观察物理过程变化
-- 需要精确物理建模的科研模拟展示
+- 让 MCP 客户端（如 AI agent）生成并在窗口中实时呈现数学/物理场景
+- 通过 HTTP API 以脚本方式向场景添加对象并查询场景状态
 
 ## 场景标签
 
- · 领域:教育/数理可视化
+ · 领域:开发工具/可视化
 
 ## 证据(README 行号)
 
-> L5: ### 🚀 AI-Powered Interactive Math Animation Teaching Software
-> L19: Welcome to Askit. - AI-Powered Interactive Math Animation Teaching Software!
-> L29: The **fine-tuned model** is an AI model custom-optimized for Askit., built on the OLMo-thinking architecture. Train
+> L10: Askit. is a local visual display for agent-generated ManimGL scenes. An external agent supplies code through MCP or
+> L34: The included MCP server uses stdio and connects to a **running** Askit display. Set the same token and port in both
+> L50: Tools: `scene_health`, `scene_state`, and `execute_scene_code(code)`. For example, `self.add(Circle())` adds a circ
 
 ## 星数曲线
 
@@ -56,4 +53,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-11-01 · 置信度 mid · 依据 README sha `2d44e5fdf02a` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-29 · 置信度 high · 依据 README sha `dc041435d8da` · [字段定义](../../DATASET.md)*

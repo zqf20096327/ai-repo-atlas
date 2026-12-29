@@ -2,9 +2,9 @@
 
 ⭐ 12 · TypeScript · MIT · 推送 2026-12-26 · [GitHub](https://github.com/ztcs-software/loach) · [官网](https://loach.dev) · 组织维护
 
-**面向桌面用户的本地优先 AI 工作区，管理本地与远程 LLM 对话**
+**给桌面用户的本地优先 AI 工作区，接 Ollama 与 OpenAI 兼容 API**
 
-基于 Tauri 2 + React 19 的原生桌面 AI 工作区，支持连接本地 Ollama 服务器及任意 OpenAI 兼容端点。功能覆盖模型管理（拉取/复制/删除）、Spaces 项目分组、库与数据集附件检索（关键词与可选嵌入模型）、全局记忆、MCP 服务器注册与工具调用审批、本地工具集、代码画布与附件预览。无遥测，API key 存于系统凭据管理器。三平台提供预构建安装包，macOS 版仅限 Apple Silicon。
+基于 Tauri 2 + React 19 的原生桌面 AI 工作区：通过 Ollama 运行本地模型，或连接任意 OpenAI 兼容端点。提供 Agents（可调用子代理）、项目 Spaces、文档库（关键词与可选嵌入检索）、记忆、内置工具调用、MCP 服务器接入、文件夹沙箱读写、代码画布、私密会话等。无遥测、无账号、可离线运行，MIT 许可。提供 Windows/Linux/macOS 预构建包，也可用 Node.js 与 Rust 从源码构建。
 
 ## 筛选速览
 
@@ -20,26 +20,26 @@
 
 ## 能力要点
 
-- 同时连接 Ollama 本地模型与任意 OpenAI 兼容端点（llama.cpp、LM Studio、vLLM、LiteLLM）
-- MCP 支持：Streamable HTTP 或本地 stdio 进程，工具调用逐次审批
-- Library 数据集检索增强，回复标注引用来源，支持关键词与嵌入两种检索
-- 无遥测，可选 API key 存于 OS 凭据管理器，支持私密聊天不落盘
+- 本地模型（Ollama）与 OpenAI 兼容端点并排切换
+- MCP（Streamable HTTP / stdio）接入与开放 Agent Skills 格式
+- 文档库支持 SQLite FTS5 关键词与可选嵌入的混合检索
+- 数据存本地 SQLite，API 密钥存入系统凭据管理器
 
 ## 适用场景
 
-- 在桌面端统一管理本地模型的对话与项目资料
-- 接入自建的 OpenAI 兼容推理端点进行日常对话
-- 让模型在沙盒文件夹中读写项目文件并调用 MCP 工具
+- 离线环境下用本地模型聊天并管理项目文档
+- 为不同工作任务保存 Agent 配置与技能组合
+- 通过 MCP 与内置工具让模型调用计算、文件读写等能力
 
 ## 场景标签
 
-`RAG` `AI 助手` · 领域:对话与助手
+`AI 助手` `知识库管理` · 领域:对话与助手
 
 ## 证据(README 行号)
 
 > L3: **A native, local-first AI workspace for desktops**
-> L21: Loach is an all-in-one desktop AI workspace built around a single idea: talking to an LLM should feel effortless. S
-> L65: - **MCP support** - register Model Context Protocol servers over Streamable HTTP or as local stdio processes (`npx`
+> L21: Loach is a desktop app for working with language models. It runs local models through Ollama and connects to any Op
+> L138: Loach doesn't provide built-in models, so it needs a provider: Ollama or an OpenAI-compatible endpoint.
 
 ## 星数曲线
 
@@ -55,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-11-19 · 置信度 high · 依据 README sha `325ac10678a0` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-29 · 置信度 high · 依据 README sha `d1f336f1d8d8` · [字段定义](../../DATASET.md)*

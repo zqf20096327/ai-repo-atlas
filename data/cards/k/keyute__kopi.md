@@ -2,9 +2,9 @@
 
 ⭐ 13 · Go · MIT · 推送 2026-12-27 · [GitHub](https://github.com/keyute/kopi) · [官网](https://blow.sg/blog/kopi) · 个人维护
 
-**Go 编写的终端编码 agent：单二进制，沙箱内审批执行**
+**开发者在终端运行的 Go 单二进制编码 Agent**
 
-Kopi 是一个基于 PiG 构建的终端编码 agent，以单个二进制文件分发；PiG 负责agent 循环、会话、providers、上下文压缩、MCP 客户端与技能解析，Kopi 自身提供界面、工具、subagents、工作流、权限与 OS 沙箱。默认从 plan 模式启动，沙箱外操作前请求用户批准。提供全屏 TUI 与 print 两种模式，支持通过 `kopi login` 登录多个 provider、配置默认模型。构建需 Go 与 Task，运行时无其他依赖，覆盖 macOS/Linux/Windows。
+Kopi 是一个用 Go 编写、单二进制分发的终端编码 Agent，基于 PiG 构建，提供 subagents、workflows、权限规则与操作系统级 sandbox。启动后先选择模型提供方登录（检测到环境中的 API key 可跳过），会话默认进入 plan 模式，Shift+Tab 或 /execute 切换到 execute 模式；执行 Bash 前有审批对话框与分类器。支持 print 模式单次执行提示词（如 kopi -p），可配置 config.json、键绑定、主题、MCP 服务器、AGENTS.md 与技能。macOS/Linux 可通过 Homebrew 安装或源码构建。
 
 ## 筛选速览
 
@@ -20,16 +20,16 @@ Kopi 是一个基于 PiG 构建的终端编码 agent，以单个二进制文件�
 
 ## 能力要点
 
-- 单二进制文件，运行时无额外依赖
-- 默认 plan 模式，沙箱外操作前请求批准
-- 内置 OS 沙箱（macOS Seatbelt / Linux bwrap）与权限规则
-- 支持 MCP 服务器、skills、subagents 与 workflows
+- 单二进制 Go 终端编码 Agent，默认 plan 模式、动作前审批
+- OS 级 sandbox 沙箱执行 Bash（macOS/Linux 策略分别源自 Codex 与 Anthropic sandbox-runtime）
+- 支持 subagents、workflows、MCP 服务器与 AGENTS.md 信任规则
+- print 模式（kopi -p）支持管道输入单次执行
 
 ## 适用场景
 
-- 在终端里以对话方式解释或修改代码
-- 通过管道把 git diff 交给 agent 做代码审查
-- 需要审批控制的自动化编码任务执行
+- 在终端中让 Agent 规划并执行代码修改，逐步审批
+- 通过管道将 git diff 交给 Agent 做代码审查
+- 需要沙箱隔离与权限规则控制的自动化编码任务
 
 ## 场景标签
 
@@ -37,7 +37,7 @@ Kopi 是一个基于 PiG 构建的终端编码 agent，以单个二进制文件�
 
 ## 证据(README 行号)
 
-> L9: Kopi is a terminal coding agent in Go, one binary, built on PiG. PiG runs the agent loop, sessions, providers, compa
+> L9: Kopi is a terminal coding agent in Go, one binary, built on PiG, with subagents, workflows, permission rules and an 
 > L10: It starts in plan mode and asks before acting outside the sandbox.
 
 ## 星数曲线
@@ -54,4 +54,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-03 · 置信度 high · 依据 README sha `123bcf767cd2` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-29 · 置信度 high · 依据 README sha `85ad1ae9c4cf` · [字段定义](../../DATASET.md)*

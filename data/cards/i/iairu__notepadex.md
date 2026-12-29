@@ -2,9 +2,9 @@
 
 ⭐ 13 · Rust · NOASSERTION · 推送 2026-12-27 · [GitHub](https://github.com/iairu/notepadex) · [官网](https://www.notepadex.com) · 个人维护
 
-**Rust 编写的开源代码编辑器与 Notepad++ 替代品，跨四平台**
+**开源 Rust 代码编辑器，为 Notepad++ 用户提供跨平台替代**
 
-用 Rust 构建的源码编辑器，定位为 Notepad++ 的开源替代品，支持 Windows、macOS、Linux 与浏览器。单窗口内置文件浏览器、draw.io/Excalidraw 图表、实时 Markdown 笔记与关系图视图、大日志查看器，并带语言服务器、git、调试器、终端与数据库工具。AI 功能为可选：本机 Ollama 模型的 agent 面板与补全，以及供 Claude 等助手调用的 MCP 服务器，默认关闭。提供各平台安装包；项目处于早期开发阶段，衍生自 Notepad++ 与 Zed，采用 GPL-3.0。
+用 Rust 编写的源码编辑器，覆盖 Windows、macOS、Linux 和浏览器，定位为 Notepad++ 的开源替代（GPL-3.0，派生自 Notepad++ 与 Zed）。内置功能包括 draw.io/Excalidraw 图表编辑、实时渲染 Markdown 笔记与图谱、大日志查看器、语言服务器、git、终端、调试器、数据库与命令面板。AI 方面支持接入用户自己的 Ollama 模型做 agent 面板与补全、内置离线小模型补全，并提供可关闭的 MCP server。README 声明项目处于早期开发阶段，安装包尚未签名。
 
 ## 筛选速览
 
@@ -20,26 +20,27 @@
 
 ## 能力要点
 
-- 单窗口集成 draw.io、Excalidraw、实时 Markdown 与日志查看器
-- 本机 Ollama 模型的 agent 面板与代码补全（默认关闭）
-- 内置 MCP 服务器，可供 Claude 等助手调用
-- 兼容 Notepad++ 插件、Zed 扩展与 Lua 脚本
+- 支持打开并编辑 .drawio 与 .excalidraw 文件（形状库、页面、图层）
+- Markdown 即时渲染与笔记链接图谱视图
+- 日志查看器支持大文件级别统计、过滤、跳转与合并
+- 接入用户自有 Ollama 模型的 agent 面板与补全，及内置离线小模型补全与 MCP server
 
 ## 适用场景
 
-- 替代 Notepad++ 在 Windows/macOS/Linux 上编辑代码
-- 在一个窗口里写笔记、画图表并查看大日志文件
-- 用本地 Ollama 模型获得补全与 agent 辅助
-- 通过 MCP 让 Claude 等助手访问编辑器
+- 在 Windows/macOS/Linux 上寻找 Notepad++ 的跨平台替代编辑器
+- 在编辑器内直接查看和过滤大型日志文件
+- 用本地 Ollama 模型获得代码补全与 agent 辅助
+- 在一个窗口里同时编辑代码、维护 Markdown 笔记和图表
 
 ## 场景标签
 
- · 领域:开发工具/编辑器
+`代码生成` · 领域:编码与开发
 
 ## 证据(README 行号)
 
-> L48: - **AI on your terms:** an agent panel and completions on your own Ollama models, and an MCP server for Claude and 
 > L5:  A fast, native source code editor with familiar menus, dialogs and shortcuts.
+> L57: - **AI on your terms:** an agent panel and completions on your own Ollama models, completions from a small model th
+> L121: NotepadEX is free software under the GNU General Public License, version 3 or later. It derives from Notepad++ and
 
 ## 星数曲线
 
@@ -55,4 +56,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-24 · 置信度 high · 依据 README sha `8f9519e93134` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-29 · 置信度 high · 依据 README sha `654d58c60d66` · [字段定义](../../DATASET.md)*

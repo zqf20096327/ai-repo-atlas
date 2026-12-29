@@ -2,9 +2,9 @@
 
 ⭐ 15 · MIT · 推送 2026-12-18 · [GitHub](https://github.com/Epistates/awesome-mcp-devtools) · 个人维护
 
-**MCP 开发者工具策展清单：SDK、框架、测试与网关等 100+ 条目**
+**面向 MCP 开发者的 100+ 工具与 SDK 策展清单**
 
-围绕 Model Context Protocol（MCP）的开发者工具聚合清单，按 SDK（覆盖 JavaScript/TypeScript、Python、Java、Go、Rust、Kotlin、C#/.NET、Scala、Dart、Ruby、Elixir、C/C++、Swift、Bash、Common Lisp 共 15 类语言）、框架、测试工具（含授权测试与安全扫描）、代码库和实用工具（代理与网关）组织条目，部分标注官方资源与代码语言徽标，SDK 按 GitHub stars 排序。面向构建 MCP 服务器/客户端的开发者，本身不含可运行代码，仅提供条目索引。
+一份围绕 Model Context Protocol (MCP) 的开发者资源清单，收录 100 余条条目，按 SDK（15 种编程语言）、框架、测试工具、安全扫描、代理、网关、托管与模板分类组织，并区分官方资源与各语言代码库标记。条目按 GitHub star 排序。它本身不是软件，而是帮助开发者构建 MCP server 与 client 时查找工具的目录。
 
 ## 筛选速览
 
@@ -20,15 +20,16 @@
 
 ## 能力要点
 
-- SDK 条目覆盖 15 种编程语言并按 GitHub stars 排序
-- 条目类型含框架、测试/安全扫描、代理网关、托管与模板
-- 标注官方 MCP 资源（🎖️）与代码库语言徽标
+- 收录覆盖 15 种编程语言的 MCP SDK
+- 区分官方 MCP 资源（🎖️）标记
+- 包含测试、安全扫描、evals 与 CI 集成类工具分类
+- 条目按 GitHub star 热度排序
 
 ## 适用场景
 
-- 为选定语言查找 MCP 官方或社区 SDK
-- 寻找 MCP 服务器的测试、调试与安全扫描工具
-- 了解代理、网关与注册中心类 MCP 基础设施项目
+- 为某语言寻找构建 MCP server 的 SDK 或框架
+- 查找 MCP server 的测试、调试与安全扫描工具
+- 了解 MCP 开发者工具生态的组成
 
 ## 场景标签
 
@@ -38,7 +39,6 @@
 
 > L5: A curated list of developer tools, SDKs, libraries, utilities, and resources for working with **Model Context Protoc
 > L31: ## SDKs
-> L143: ## Testing Tools
 
 ## 星数曲线
 
@@ -54,4 +54,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-10-31 · 置信度 mid · 依据 README sha `df7eb342f487` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-29 · 置信度 mid · 依据 README sha `54a0d3d7e45b` · [字段定义](../../DATASET.md)*

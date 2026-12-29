@@ -2,16 +2,16 @@
 
 ⭐ 13 · TypeScript · NOASSERTION · 推送 2026-12-27 · [GitHub](https://github.com/fuzzifikation/vLLM-Copilot) · 个人维护
 
-**把 vLLM 自托管模型接入 GitHub Copilot 的 VS Code 扩展**
+**VS Code 扩展：在 GitHub Copilot 中直接使用自建 vLLM 模型服务**
 
-面向在自有 vLLM 服务器上为多用户运行模型的团队，本扩展将模型接入 GitHub Copilot 聊天与 VS Code Agents 窗口：提供多服务器多用户管理、每模型独立的端点/鉴权/采样/令牌预算、model modes 命名配置切换、vLLM 可观测性仪表盘（KV-cache、TTFT、吞吐、成本追踪）。请求不发送到 GitHub Copilot 或 GitHub。同时兼容 OpenRouter（约 415 个云模型）、llama.cpp、LM Studio 和 Ollama。声明不提供安全护栏，许可为 MIT 源码 + BUSL-1.1 扩展双许可。
+一个 VS Code/VSCodium 扩展，把用户自有服务器上的模型（以 vLLM 为主后端）接入 GitHub Copilot 聊天与 Agents 窗口的模型选择器。为 vLLM 提供专属请求参数、每请求服务端指标与 Deep-Dive 视图；OpenRouter 作为托管远端，llama.cpp/LM Studio/Ollama 获得核心功能集。可选的 DeepSeek Harness 在独立 agent 标签页运行同样模型，无需 Copilot 登录。Dashboard 汇总用量与成本；扩展自身无订阅、无中心服务、无遥测。
 
 ## 筛选速览
 
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-ecosystem` | LLM/agent 周边工具 |
-| 许可风险 | `permissive` | NOASSERTION |
+| 许可风险 | `none` | NOASSERTION |
 | 部署形态 | `None` |  |
 | 模型依赖 | local-ok | 支持本地模型 |
 | 硬件要求 | — | 无带数字的原话,不猜 |
@@ -20,26 +20,27 @@
 
 ## 能力要点
 
-- 在 Copilot 与 Agents 窗口中使用自托管 vLLM 模型，多服务器多用户
-- 实时仪表盘：服务器可用性、队列、KV-cache、TTFT、吞吐与成本追踪
-- model modes 支持任意 vLLM 请求参数与高级采样参数按模式切换
-- 兼容 OpenRouter / llama.cpp / LM Studio / Ollama 后端
+- 在 Copilot 模型选择器中注册自有模型，保留端点、凭证、采样参数与命名模式
+- vLLM 专属：请求参数、每请求服务端指标（KV cache、吞吐、TTFT、队列）与 Deep-Dive 视图
+- 可选 DeepSeek Harness：独立 agent 循环，可在无 Copilot 的 VSCodium 中运行
+- 声明无订阅、无中心服务、无自带遥测，并提供数据流出标志面板
 
 ## 适用场景
 
-- 团队用自有 vLLM 基础设施替换 Copilot 的模型来源，代码不经第三方
-- 运维通过仪表盘监控多服务器模型使用量与成本
-- 在 Copilot 内按模式切换推理/精确编码/创作等不同模型配置
+- 让 GitHub Copilot 使用自托管 vLLM 服务器上的模型
+- 通过 OpenRouter 在 Copilot 中调用线上模型目录
+- 在没有 Copilot 的编辑器中用 Harness 标签页运行 agent 会话
+- 查看各模型 token 用量与成本统计
 
 ## 场景标签
 
-`LLM 可观测性` `模型网关` · 领域:Agent 开发
+`推理引擎` · 领域:训练与推理
 
 ## 证据(README 行号)
 
-> L8: **Your vLLM-served models inside GitHub Copilot and the VS Code Agents window.**
-> L32: For teams running AI on their own vLLM servers for many users, this gives you the Copilot integration:
-> L65: **Requirements:** GitHub Copilot Chat (you need a GitHub account, but no subscription), plus either a running model
+> L9: Run models from your own servers, or from OpenRouter, inside GitHub Copilot and the VS Code Agents window. The optio
+> L11: vLLM is the primary backend and gets its request parameters, per-request server metrics, and Deep-Dive view. OpenRo
+> L73: |vLLM|Primary. Full feature set, including vLLM-specific request parameters, per-request server metrics, and Deep-D
 
 ## 星数曲线
 
@@ -55,4 +56,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-11-02 · 置信度 high · 依据 README sha `2399ad77bbfe` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-29 · 置信度 high · 依据 README sha `6607b9b850dd` · [字段定义](../../DATASET.md)*

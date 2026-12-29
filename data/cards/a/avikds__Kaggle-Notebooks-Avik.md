@@ -2,9 +2,9 @@
 
 ⭐ 14 · Jupyter Notebook · 推送 2026-12-26 · [GitHub](https://github.com/avikds/Kaggle-Notebooks-Avik) · [官网](https://www.kaggle.com/avikdas567/code) · 个人维护
 
-**面向科研与竞赛者的 Kaggle 笔记本合集（数据科学与 ML/DL 项目）**
+**个人 Kaggle 笔记本合集：物理与机器学习的竞赛与数据集分析**
 
-作者个人 Kaggle 笔记本合集，按研究方向、黑客松、竞赛三类组织，覆盖高能物理、天体物理、材料信息学、电池健康、气候、金融、NLP 等主题，内容为端到端数据分析、特征工程、预测建模与竞赛解题过程。README 以目录列表形式呈现条目，未包含安装步骤、运行说明或代码使用指引，使用需跳转 Kaggle 平台查看对应笔记本。
+作者将自己全部 Kaggle 笔记本汇总于此，涵盖竞赛解法、黑客松 writeup 与端到端数据集分析，主题横跨物理、机器学习与深度学习。内容按主线与黑客松两组组织，条目以一行标题链接形式列出，覆盖高能物理、材料信息学、天体物理、地球科学、金融与 NLP 等方向的分析笔记本。README 仅提供索引列表，未包含安装、运行说明或许可声明。
 
 ## 筛选速览
 
@@ -20,26 +20,24 @@
 
 ## 能力要点
 
-- 收集数百个覆盖 AI/ML/深度学习主题的 Kaggle 笔记本
-- 按研究方向、黑客松、竞赛三类组织条目
-- 主题横跨物理、材料、地球科学、金融、NLP 等领域
-- 多条黑客松条目附带 Writeup 文档
+- 汇总全部个人 Kaggle 竞赛与黑客松笔记本
+- 主题覆盖物理、ML、DL 多领域（高能物理、材料、天体、地球科学等）
+- 黑客松条目附 writeup 说明
 
 ## 适用场景
 
-- 查找物理或材料类数据科学项目的分析思路参考
-- 学习 Kaggle 竞赛的端到端解题流程
-- 浏览特定行业（能源、房地产、电商）的预测建模案例
+- 查找物理与 ML 交叉领域的 Kaggle 分析思路
+- 参考竞赛解法与黑客松 writeup 写法
+- 按数据集检索端到端 EDA 与建模示例
 
 ## 场景标签
 
-`科研工具` `教程课程` `精选清单` · 领域:学习与行业
+`数据分析` `教程课程` · 领域:效率与自动化
 
 ## 证据(README 行号)
 
 > L1: # Kaggle Notebooks
-> L3: - Jet Flavour Identification on LHC: Deep Attentive Architectures for Multi-Class Hadron Tagging
-> L144: # Hackathon Notebooks
+> L3: - Global Radiative Energy Budget, Cloud-Aerosol Forcing & Surrogate Modeling of NASA GEOS-FP Single-Level Diagnostic
 
 ## 星数曲线
 
@@ -55,4 +53,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-11-19 · 置信度 mid · 依据 README sha `d0227ccfb0ef` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-29 · 置信度 mid · 依据 README sha `9ae67461a927` · [字段定义](../../DATASET.md)*

@@ -1,10 +1,10 @@
 # TienNHM/TienNHM
 
-⭐ 13 · JavaScript · 推送 2026-12-16 · [GitHub](https://github.com/TienNHM/TienNHM) · [官网](http://tiennhm.io.vn/TienNHM/) · 个人维护 · 中文 README
+⭐ 13 · JavaScript · 推送 2026-12-16 · [GitHub](https://github.com/TienNHM/TienNHM) · [官网](http://tiennhm.io.vn/TienNHM/) · 个人维护
 
-**越南后端开发者的个人 GitHub 主页（.NET 方向）**
+**越南后端开发者的 GitHub 个人主页 README**
 
-个人 profile README，非软件项目：介绍作者为越南后端开发者（FPT 旗下 Utop），撰写 .NET、数据库与系统设计的越南语技术博客，并提供名为「.NET Backend: Zero to Senior」的五阶段免费课程。列出近期博客文章（涉及 MCP Agent、AI-DLC、TDD 等）、工作中的技术栈（.NET、C#、TypeScript、Angular、多种数据库、Docker 等）、联系方式与 MATLAB/Coursera/Kaggle 证书。无安装、运行或构建内容。
+个人资料页 README：介绍作者为越南后端开发者（FPT/Utop），列出技术栈（.NET/C#/TypeScript/Angular、多种数据库、Docker/Nginx 等）、越南语技术博客链接与免费 .NET 后端课程介绍、近期博文列表（含 Cloudflare security-audit-skill、1MCP Agent、Diagram Design 等 AI 相关主题）、证书清单与社交媒体联系方式。无软件功能、无安装说明。
 
 ## 筛选速览
 
@@ -20,25 +20,24 @@
 
 ## 能力要点
 
-- 越南语技术博客与五阶段 .NET 免费课程入口
-- 列出 .NET/C#/TypeScript/Angular/多种数据库等技术栈
-- 近期文章涉及 MCP Agent、AI-DLC、TDD 等主题
+- 列出后端技术栈与数据库工具清单
+- 链接越南语技术博客与免费 .NET 后端课程
+- 收录 Coursera/Kaggle/MATLAB 证书清单
 
 ## 适用场景
 
-- 了解作者的技术方向与博客内容
-- 跟随其 .NET 后端学习课程
-- 通过列出的渠道联系作者
+- 了解该开发者的技术背景与写作内容
+- 通过博客阅读 .NET 与系统设计相关文章
 
 ## 场景标签
 
- · 领域:开发者个人主页
+ · 领域:开发者个人资料
 
 ## 证据(README 行号)
 
 > L1: Hi 👋, I'm TienNHM
+> L2:  Backend developer from Vietnam 🇻🇳
 > L4: > ✍ Software developer at Utop @ FPT. I write about .NET, databases and
-> L25: ## 🛠 Working with
 
 ## 星数曲线
 
@@ -54,4 +53,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-10-31 · 置信度 low · 依据 README sha `2574c56f835c` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-29 · 置信度 high · 依据 README sha `87f98001e66c` · [字段定义](../../DATASET.md)*

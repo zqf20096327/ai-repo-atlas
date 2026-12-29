@@ -2,9 +2,9 @@
 
 ⭐ 13 · TypeScript · AGPL-3.0 · 推送 2026-12-24 · [GitHub](https://github.com/karrolcia/hippocampus) · 个人维护
 
-**自托管 MCP 记忆服务器：让各 AI 平台共享同一持久记忆**
+**自托管 MCP 记忆服务器：让 AI 跨平台共享记忆**
 
-开源的自托管远程 MCP 记忆服务器，通过 Streamable HTTP 暴露 remember、recall、forget 等 12 个记忆工具，任何支持 MCP 的 AI 客户端（Claude/ChatGPT/Gemini/Cursor 等）都可连接并共享同一记忆库。数据模型为知识图（实体/观察/关系），语义检索基于本地嵌入模型（约 80MB，首次运行自动下载），整库经 SQLCipher（AES-256）静态加密。部署方式覆盖 VPS+Docker、Fly.io、家庭服务器+Cloudflare Tunnel。
+自托管的远程 MCP 记忆服务器，通过 Streamable HTTP 暴露 remember/recall/forget 等 11 个记忆工具，任何支持 MCP 的 AI 客户端均可接入。数据模型为知识图谱（实体/观察/关系），语义检索基于本地嵌入模型（首次运行自动下载约 80MB），全库经 SQLCipher 以 AES-256 加密，支持 OAuth 登录。提供 git clone + npm 本地运行，以及 VPS+Caddy、Fly.io、Cloudflare Tunnel 三种服务器部署路径。
 
 ## 筛选速览
 
@@ -20,20 +20,20 @@
 
 ## 能力要点
 
-- 12 个记忆工具：remember/recall/forget/merge/consolidate/export 等
-- 跨平台共享：Claude、ChatGPT、Gemini、Cursor、Perplexity 等经 MCP 连接同一记忆库
-- SQLCipher（AES-256）整库加密，含嵌入向量
-- 扩散激活检索与纯嵌入计算的矛盾检测，无需 LLM 调用
+- 11 个 MCP 记忆工具，含 merge/consolidate/export/onboard
+- 知识图谱数据模型 + 本地嵌入语义检索
+- SQLCipher AES-256 全库加密（含嵌入向量）
+- 导出为 CLAUDE.md、markdown、JSON、Obsidian vault 等格式
 
 ## 适用场景
 
-- 让 Claude Code 里记录的项目决策在 ChatGPT、Gemini 中也能被召回
-- 自建一个所有 AI 工具共用的加密长期记忆服务
-- 整理与清理 AI 记忆：合并重复观察、检测矛盾、安全删除
+- 在 Claude、ChatGPT、Gemini、Cursor 等工具间共享同一份记忆
+- 让 AI 记住个人偏好与项目决策并在新会话中召回
+- 自托管部署以满足数据隐私与管辖要求（如 EU/GDPR）
 
 ## 场景标签
 
-`Agent 记忆` · 领域:Agent 开发
+`知识图谱` `语义搜索` `Agent 记忆` · 领域:Agent 开发
 
 ## 证据(README 行号)
 
@@ -55,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-10-31 · 置信度 high · 依据 README sha `54a9ed7b6e31` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-29 · 置信度 high · 依据 README sha `f6da46869def` · [字段定义](../../DATASET.md)*

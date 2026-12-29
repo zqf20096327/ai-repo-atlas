@@ -2,15 +2,15 @@
 
 ⭐ 13 · TypeScript · AGPL-3.0 · 推送 2026-12-26 · [GitHub](https://github.com/withvibe/withvibe) · [官网](https://withvibe.dev) · 组织维护
 
-**研发团队自托管的共享 AI 编码环境平台**
+**研发团队自托管的共享 AI 工作区，隔离沙箱协作开发**
 
-面向研发团队的自托管服务器栈：成员一键启动带现有代码的隔离环境，在环境中以 AI 为主要协作者进行编码，团队共享同一 AI 会话；合并前由专项 agent（安全、代码审查、测试、策略）作为自动闸门运行。仓库为 pnpm monorepo，含 Next.js 前端与 NestJS API，通过 npm 发布的 CLI 安装运行整个栈，依赖 Node 20+、Docker 24+ 与 PostgreSQL。
+自托管的开源 AI 工作区：为产品、设计、QA、支持与工程团队提供隔离沙箱环境，克隆真实仓库到独立分支并生成运行预览，团队成员共享同一 AI 会话共同引导 agent。合并前由安全、代码评审、测试与策略等自动化 agent 门禁检查每个 pull request。通过 Docker Compose 在笔记本或单主机部署，也可在 workspace 设置中指向 AWS Fargate 运行环境；使用 Claude 模型与 Anthropic API key，仓库从 GitHub 克隆。
 
 ## 筛选速览
 
 | 维度 | 判定 | 备注 |
 |---|---|---|
-| AI 角色 | `ai-ecosystem` | LLM/agent 周边工具 |
+| AI 角色 | `ai-native` | 本体是模型或模型工具 |
 | 许可风险 | `dual` | AGPL-3.0 |
 | 部署形态 | `self-host` | docker 或自建部署 |
 | 模型依赖 | locked-api |  |
@@ -20,16 +20,16 @@
 
 ## 能力要点
 
-- 一键启动预置现有代码的隔离开发环境
-- 团队共享同一 AI 会话，无需各自 fork
-- 合并前安全/代码审查/测试/策略 agent 自动闸门
-- 支持插件扩展（MCP 服务器驱动的看板等）
+- 一键将真实仓库克隆为带独立分支、服务与实时预览的隔离沙箱
+- 全团队共享同一 AI 会话共同引导 agent，无需各自 fork 部署
+- 合并前的自动化 agent 门禁：安全、代码评审、QA、策略检查
+- 评审工作流存于 Postgres，由管理员在 workspace 设置中编排
 
 ## 适用场景
 
-- 研发团队内部自托管共享的 AI 编码环境
-- 用专项 agent 在合并前做自动化质量闸门
-- 多人协作同一个 AI 会话进行 vibe coding
+- 研发团队自托管共享 AI 编码环境，代码保留在自己可控的基础设施上
+- 非工程角色（产品/设计/QA）与工程师在同一沙箱中协作引导 agent 改代码
+- 为团队的每个 pull request 自动化执行安全与 QA 检查门禁
 
 ## 场景标签
 
@@ -37,9 +37,9 @@
 
 ## 证据(README 行号)
 
-> L3: **A self-hosted, shared AI environment for R&D teams.**
-> L42: - **Vibecode with AI.** The AI is the primary collaborator inside the env.
-> L44: - **Automated gate before prod.** Once humans approve, specialist agents (security, code review, tests, policy) run
+> L3: **The open-source AI workspace where your whole product team ships to your codebase.**
+> L5: Product, design, QA, support, and engineering build together in isolated sandboxes with shared AI agents. Automated 
+> L37: 2. **Build together.** Product, design, QA, support, and engineering share the same AI session and steer the agent 
 
 ## 星数曲线
 
@@ -55,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-11-19 · 置信度 high · 依据 README sha `57e63b98c507` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-29 · 置信度 mid · 依据 README sha `f53b3128f11f` · [字段定义](../../DATASET.md)*

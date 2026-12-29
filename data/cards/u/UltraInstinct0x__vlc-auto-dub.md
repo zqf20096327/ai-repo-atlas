@@ -2,9 +2,9 @@
 
 ⭐ 13 · Python · MIT · 推送 2026-12-13 · [GitHub](https://github.com/UltraInstinct0x/vlc-auto-dub) · 个人维护
 
-**VLC 扩展：本地为视频生成翻译配音音轨与字幕**
+**VLC 场景的本地 AI 视频配音与转录工具**
 
-以 Python CLI 为核心、VLC Lua 扩展为入口的视频配音管线：提取音频→faster-whisper 转写（词级时间戳）→可选 argostranslate/NLLB 翻译→piper/espeak-ng 合成语音→按时长槽位对齐→封装为新音轨，同时输出 SRT 字幕。默认全本地运行、无 API key、无遥测；`--in-place` 以原子替换方式将音轨/字幕写入原文件并保留全部原始轨道。AudioSet 分类器可在字幕中标注笑声、音乐等声音标签。默认假设单说话人，无说话人分离。
+端到端视频配音流水线：提取音频→faster-whisper 转录（STT）→可选 NLLB-200 翻译→piper/espeak-ng 语音合成→按时间段对齐→合成新音轨并复用容器，默认不改动原文件，--in-place 以原子替换方式追加音轨。全流程本地运行，无 API key、无遥测；默认 CPU、tiny/large-v3 模型可选，Apple Silicon 经 mlx-whisper 走 GPU；可复用内嵌字幕跳过转录，Argos 打包按需安装，LibreTranslate HTTP 后端为未测试代码路径。
 
 ## 筛选速览
 
@@ -20,25 +20,26 @@
 
 ## 能力要点
 
-- 转写+翻译+TTS+对齐+封装的端到端本地配音管线
-- --in-place 原子替换，保留全部原始轨道且失败不损原文件
-- STT/TTS/翻译均为可插拔 provider（含 fake 测试替身）
-- Apple Silicon 经 mlx-whisper 走 GPU，其余走 CPU
+- 本地 STT+翻译+TTS 全流程配音，无需 API key，媒体不外传
+- 可复用内嵌文本字幕跳过转录（示例从约 2 分钟降至约 12 秒）
+- --in-place 原子替换，保留全部原始轨道并按 ISO 639-2 标注语言
+- AudioSet 分类器（MIT AST）在语音间隙写入 [laughter]/[music] 等声音标签
 
 ## 适用场景
 
-- 给视频生成另一语言的配音音轨与字幕
-- 仅为视频批量转写生成 SRT 字幕
-- 离线环境处理视频语音，不上传媒体文件
+- 把外语视频本地配音成目标语言并生成 SRT 字幕
+- 为已有字幕的文件快速生成配音而无需重新转录
+- 纪录片式保留原声的画外音混音（--original-volume）
 
 ## 场景标签
 
-`语音合成` `语音识别` · 领域:内容生成
+`语音合成` `语音识别` `视频生成` · 领域:内容生成
 
 ## 证据(README 行号)
 
 > L7: Dubs a video file end to end: extract audio → transcribe (STT) → **optional
 > L13: Everything runs locally. The default path is **fully local and
+> L23: - **Transcription** with `faster-whisper`
 
 ## 星数曲线
 
@@ -54,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-11-20 · 置信度 mid · 依据 README sha `2f9c377b4098` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-29 · 置信度 low · 依据 README sha `cb26b90a7103` · [字段定义](../../DATASET.md)*

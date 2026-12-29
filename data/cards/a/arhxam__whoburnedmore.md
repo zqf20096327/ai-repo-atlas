@@ -2,9 +2,9 @@
 
 ⭐ 13 · TypeScript · MIT · 推送 2026-12-24 · [GitHub](https://github.com/arhxam/whoburnedmore) · [官网](https://whoburnedmore.com) · 个人维护
 
-**统计 AI 编码代理 token 消耗并提交公共排行榜的 CLI**
+**汇总多款 AI 编码代理的 token 用量与成本，提交公共排行榜**
 
-通过 ccusage 读取本地 AI 编码工具（Claude Code、Codex、Gemini CLI、Copilot、Cursor 等）的使用记录，汇总 token 数与估算成本，并每日提交到 whoburnedmore.com 公共排行榜，生成可分享的仪表盘；仅上传聚合数字，不上传提示词、代码或文件路径。首次运行通过浏览器授权码登录并绑定机器；支持 --local 全离线模式、组织看板、每 15 分钟后台同步（Windows 依赖 Script Host/PowerShell）。另含 macOS 菜单栏应用 BurnBar 的源码。
+以 npm CLI 形式发布的用量统计工具：读取本机各 AI 编码代理留下的日志与数据库（自研读取器及 ccusage、tokscale），按天累加 token 与估算成本，提交到 whoburnedmore.com 的公共、好友或团队/组织排行榜并生成分享仪表盘；可用 --local 纯离线生成 HTML 报告。首次运行扫码绑定账号，之后由 15 分钟一次的后台同步保持数据新鲜。仅统计本地可读记录，不估算仅存在于厂商云端或无模型拆分的用量，不上传提示词与代码内容。
 
 ## 筛选速览
 
@@ -20,25 +20,26 @@
 
 ## 能力要点
 
-- 聚合多个 AI 编码工具的 token 用量与估算成本
-- 提交每日聚合数字到公共排行榜（不含提示词/代码/文件路径）
-- --local 全离线模式，本地生成 HTML 仪表盘不上传
-- 随附 macOS 菜单栏应用 BurnBar 源码
+- 读取 40+ 编码代理的本地日志与数据库，含 ccusage/tokscale 读取器
+- 公共/好友/组织三种排行榜与分享仪表盘
+- --local 离线模式生成 HTML 报告，无网络调用
+- 声明不读取、不上传提示词、代码、文件内容与路径
 
 ## 适用场景
 
-- 统计并对比各 AI 编码工具的 token 消耗与成本
-- 与朋友或组织成员在排行榜上比较用量
-- 仅本地查看用量报告而不上传任何数据
+- 对比自己和朋友的 AI 编码 token 消耗
+- 公司或黑客松团队汇总成员的 AI 用量排行
+- 离线查看本机各编码代理的成本报表
 
 ## 场景标签
 
-`LLM 可观测性` · 领域:评测与运维
+ · 领域:开发者工具/AI 编码用量监控
 
 ## 证据(README 行号)
 
 > L15: `whoburnedmore` reads your local AI coding-agent usage (Claude Code, Codex, Gemini CLI,
-> L17: the tokens and estimated cost, and **submits your daily totals to the whoburnedmore.com
+> L18: the tokens and estimated cost, and **submits your daily totals to the whoburnedmore.com
+> L19: server** so you land on the public leaderboard and get a shareable dashboard.
 
 ## 星数曲线
 
@@ -54,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-10-30 · 置信度 high · 依据 README sha `b9d342e2baa3` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-29 · 置信度 high · 依据 README sha `cfec64d82115` · [字段定义](../../DATASET.md)*

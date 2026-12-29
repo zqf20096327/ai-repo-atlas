@@ -2,9 +2,9 @@
 
 ⭐ 13 · Python · MIT · 推送 2026-12-21 · [GitHub](https://github.com/jedld/natural_20.py) · 个人维护
 
-**D&D 5e 规则引擎+Gymnasium 环境，供 AI 研究**
+**D&D 5e 规则引擎与 Gymnasium 环境，用于 AI 研究，含网页 VTT 与 LLM DM/NPC**
 
-D&D 5e 模拟引擎，提供 Gymnasium 兼容的强化学习/LLM agent 环境、完整 Web 虚拟桌面（Flask 实时多人、角色构建、物品管理）及 LLM 驱动的 DM/NPC 对话与战斗决策。覆盖 12 个职业、视线/掩护/回合制战斗等 SRD 规则，仅含 SRD 内容，付费扩展包不入公开仓库。仓库用 git submodule 拆分引擎与 VTT，需 Python 3.10+、Node.js 18+、Git LFS。
+面向 AI 研究的 D&D 5e 模拟引擎：提供完整规则模拟（地图渲染、视线、掩体、回合制战斗、12 个职业与种族/法术系统）、Gymnasium 强化学习环境，以及带实时多人、角色构建器、DM 控制台的 Flask 网页虚拟桌面与 Three.js 3D 客户端。LLM 集成支持多提供商，用于 DM 对话、NPC 交互与战斗决策；含种子骰子撤销回放、蒙特卡洛遭遇模拟与 TTS 语音。仓库使用 git 子模块分离引擎与 VTT/战役内容，仅含 SRD 内容。
 
 ## 筛选速览
 
@@ -20,26 +20,27 @@ D&D 5e 模拟引擎，提供 Gymnasium 兼容的强化学习/LLM agent 环境、
 
 ## 能力要点
 
-- Gymnasium 兼容的 RL 与 LLM agent 研究环境，附 DQN/LLM 对战示例
-- 多 provider LLM 集成：OpenAI、Anthropic、Ollama、llama.cpp
-- Web VTT 支持实时多人、角色构建、视觉特效与 TTS 语音
-- 带种子的 Monte Carlo 遭遇模拟报告
+- Gymnasium 兼容强化学习环境与 DQN/LLM 对战示例脚本
+- 多提供商 LLM 集成（OpenAI、Anthropic、Ollama、llama.cpp 等）用于 DM/NPC 对话与战斗决策
+- 完整 SRD 规则模拟：视线、掩体、地形高差、回合制战斗、传奇动作与反应窗口
+- 带实时多人物的网页 VTT 与 Three.js 3D 客户端，含 AI 设置面板
 
 ## 适用场景
 
-- 训练强化学习 agent 与规则型 AI 或 LLM 对战
-- 在线跑团时用 LLM 扮演 DM 和 NPC
-- 对固定队伍与怪物做可复现的遭遇模拟
+- 用 Gymnasium 环境训练 RL 智能体对抗规则 AI
+- 运行 LLM vs LLM 或 LLM vs 规则 AI 的 D&D 对战实验
+- 跑团时使用带 LLM NPC 的网页虚拟桌面
+- 对固定队伍与怪物做种子化蒙特卡洛遭遇模拟
 
 ## 场景标签
 
-`强化学习` · 领域:训练与推理
+ · 领域:游戏/AI 研究平台
 
 ## 证据(README 行号)
 
+> L3: A Dungeons and Dragons 5th edition game engine that can be used for AI-related research.
 > L5: This project provides a complete Gymnasium compatible environment for performing AI research on the Dungeons and Dra
 > L16: - **AI research**: Gymnasium-compatible environments for reinforcement learning and LLM agents
-> L18: - **LLM Integration**: Multi-provider LLM support (OpenAI, Anthropic, Ollama, llama.cpp) for DM conversations, NPC 
 
 ## 星数曲线
 
@@ -55,4 +56,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-03 · 置信度 mid · 依据 README sha `1cd25a70a9d1` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-29 · 置信度 mid · 依据 README sha `e1f96463a7e1` · [字段定义](../../DATASET.md)*

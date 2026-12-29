@@ -2,9 +2,9 @@
 
 ⭐ 13 · TypeScript · MIT · 推送 2026-12-25 · [GitHub](https://github.com/devag7/linkedin-mcp) · [官网](https://devshipit.com/work/linkedin-mcp/) · 个人维护
 
-**让 AI 助手通过 LinkedIn API 结构化读写资料的 MCP 服务器**
+**让 Claude/Cursor 等 MCP 客户端读取与操作 LinkedIn 的服务器**
 
-面向 MCP 客户端（Claude Desktop、Cursor、VS Code）的 LinkedIn 集成服务器：用 Patchright 维持一个持久的 Google Chrome 登录会话，发送 Voyager 请求，把档案、职位、公司、收件箱等数据以 JSON 返回。提供 24 个工具，写入类操作（connect/message/post/react/comment）默认禁用，启用时需确认令牌并消耗保守预算。非官方集成，账号可能被限制；本地 stdio 为主，HTTP 仅限 loopback。
+一个 MCP 服务器，通过用户本地已登录的 Chrome 会话调用 LinkedIn 内部 Voyager JSON 接口，将档案、职位、公司、动态与消息以结构化 JSON 返回给 MCP 客户端。提供 24 个工具，读取默认开启，五类写操作需环境变量与确认参数双重开启，并内置每日配额、节奏控制与熔断器等安全层。README 明示该自动化违反 LinkedIn 用户协议、可能导致账号受限。通过 npx 运行，支持 stdio 与本地回环 HTTP。
 
 ## 筛选速览
 
@@ -12,34 +12,34 @@
 |---|---|---|
 | AI 角色 | `ai-ecosystem` | LLM/agent 周边工具 |
 | 许可风险 | `permissive` | MIT |
-| 部署形态 | `self-host` | docker 或自建部署 |
+| 部署形态 | `desktop` | 安装包/桌面程序 |
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |
 | 安装摩擦 | `low` | 无编译、无系统依赖或容器化 |
-| 成熟度 | `idea` | |
+| 成熟度 | — | 结构信号不足 |
 
 ## 能力要点
 
-- 基于 Patchright 持久 Chrome 会话读取 LinkedIn 数据并输出结构化 JSON
-- 24 个工具，写入操作默认禁用且需显式确认与预算控制
-- 离线 setup 诊断生成客户端配置，不联系 LinkedIn
-- 本地 HTTP 模式仅限 loopback 且需 Bearer token
+- 24 个工具覆盖档案、职位、公司、动态、收件箱读取
+- 写操作需 LINKEDIN_ENABLE_WRITES=true 与 confirm:true 双重确认
+- 内置每日配额、人速节奏、warmup 与持久化熔断器
+- 本地运行，无托管服务，数据经自有浏览器会话获取
 
 ## 适用场景
 
-- 让 Claude/Cursor 等 MCP 客户端读取 LinkedIn 档案、职位与公司信息
-- 求职场景中做资料调研与收件箱整理
-- 在显式确认下让 AI 助手发送消息或建立连接
+- 在 Claude 或 Cursor 中查询候选人/公司档案做调研
+- 让 AI 助手整理收件箱与待处理邀请
+- 本地准备职位申请材料并导出跟踪记录
 
 ## 场景标签
 
-`网页抓取` · 领域:效率与自动化
+`网页抓取` `AI 助手` · 领域:效率与自动化
 
 ## 证据(README 行号)
 
-> L12: **Structured LinkedIn reads for MCP clients — profiles, jobs, companies and inbox data, with guided offline setup a
-> L83: The server uses Patchright to open a persistent Google Chrome profile and makes
-> L84: Voyager requests from its authenticated page. Results are shaped into JSON for
+> L3: ### Let Claude, Cursor or any MCP client read LinkedIn and, if you allow it, act on it, through your own logged-in b
+> L84: The server opens a persistent Chrome profile with Patchright and makes Voyager requests from the
+> L95: 24 registered tools. Native contract version 1 returns structuredContent and identical JSON text, with fetchedAt, s
 
 ## 星数曲线
 
@@ -55,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-11-01 · 置信度 mid · 依据 README sha `b1ac19ed8814` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-29 · 置信度 high · 依据 README sha `c2eb6c62ec33` · [字段定义](../../DATASET.md)*

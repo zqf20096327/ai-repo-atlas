@@ -2,9 +2,9 @@
 
 ⭐ 13 · 推送 2026-11-28 · [GitHub](https://github.com/Sandeepbedia/PhoneIDE) · [官网](https://t.me/phoneide) · 个人维护
 
-**在手机上运行的完整开发环境：编辑器+构建+终端+AI Agent**
+**Android 手机上的完整 IDE：写码、构建、终端与 AI 助手**
 
-PhoneIDE 是一个完全在手机上运行的开发环境，README 声明其包含代码编辑器、构建系统、终端与 AI Agent 等组件，定位为无需 PC 的移动端开发工具。可见 README 内容较少，仅有项目名称、一句话描述和 Telegram 社区链接，未展示安装方式、支持平台、语言支持范围等细节，具体功能与限制需参考仓库其他文档。
+PhoneIDE 是运行在 Android 设备上的移动开发环境，提供代码编辑、Gradle 构建与 APK 安装、内置终端、LSP 补全（Kotlin/Java/XML/Flutter）、Flutter 与 Web 项目支持、Git/GitHub 集成（Beta）等。AI 部分包括项目感知的编码助手（代码生成、调试与构建错误辅助、逐项目记忆与聊天历史）以及集成 Claude CLI、OpenAI Codex CLI、OpenCode CLI 等 AI 命令行工具。README 未给出安装命令，仅有发布历史与 Telegram/GitHub 链接。
 
 ## 筛选速览
 
@@ -20,22 +20,26 @@ PhoneIDE 是一个完全在手机上运行的开发环境，README 声明其包�
 
 ## 能力要点
 
-- 完全运行在手机上的开发环境
-- 包含代码编辑器、构建系统与终端
-- 内置 AI Agent 组件
+- Kotlin/Java/XML/Flutter/Web 多语言编辑与 LSP 支持
+- Gradle 构建、APK 安装与内置终端
+- 项目感知 AI 助手：代码生成、调试辅助、逐项目记忆
+- 集成 Claude CLI / OpenAI Codex CLI / OpenCode CLI 等 AI 命令行工具
 
 ## 适用场景
 
-- 没有 PC 时在手机上编写和构建代码
-- 在移动设备上使用 AI 辅助编程
+- 没有电脑时在手机上创建并构建 Android 项目
+- 在移动端进行 Flutter 或 Web 开发与实时预览
+- 通过 AI 助手在手机上生成代码、排查构建错误
 
 ## 场景标签
 
-`编码 Agent` `代码生成` · 领域:编码与开发
+`代码生成` `AI 助手` · 领域:编码与开发
 
 ## 证据(README 行号)
 
-> L5:  A powerful development environment right in your pocket.
+> L15: PhoneIDE is a mobile development environment designed to bring powerful coding, project management, AI assistance a
+> L77: ## 🤖 6. Advanced AI Agent
+> L101: - Claude CLI
 
 ## 星数曲线
 
@@ -51,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-11-21 · 置信度 low · 依据 README sha `25baf2172875` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-29 · 置信度 high · 依据 README sha `36ee029dcbdf` · [字段定义](../../DATASET.md)*

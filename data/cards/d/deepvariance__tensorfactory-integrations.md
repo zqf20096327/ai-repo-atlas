@@ -2,9 +2,9 @@
 
 ⭐ 15 · Python · MIT · 推送 2026-12-27 · [GitHub](https://github.com/deepvariance/tensorfactory-integrations) · [官网](https://tensorfactory.ai/docs/) · 组织维护
 
-**一条命令把 TensorFactory 模型接入各编程 Agent 工具**
+**将 TensorFactory 模型端点一键配置到编码工具的 CLI 安装器**
 
-TensorFactory 通过 OpenAI 兼容端点提供 DeepSeek、Qwen、Kimi、GLM 等开源模型，本仓库提供连接该端点与本地编程工具的 tf CLI。安装脚本自动查找机器上的编程工具、完成登录并为每个工具写入 TensorFactory 模型配置，改动前备份文件，支持 doctor 检查修复与 uninstall 还原。另提供隔离 microVM 沙箱（内置 OpenCode、可限制出站流量、按小时计费）。支持 macOS/Linux（Windows 需 WSL/Git Bash），沙箱命令支持 Windows CI 测试。
+TensorFactory 通过 OpenAI 兼容端点提供 DeepSeek、Qwen、Kimi、GLM 等开放模型；本仓库的 tf CLI（npm 包）负责把该端点接入用户已有的编码工具：安装脚本自动发现本机工具、登录、写入配置并备份文件，支持 doctor 检查与 uninstall 回滚。另提供云端微虚拟机沙箱（内置 OpenCode，默认仅可访问指定主机、不放入 API key，按运行时长计费）。支持 Windows/macOS/Linux，提供安装脚本校验与 SDK/指南。
 
 ## 筛选速览
 
@@ -20,16 +20,16 @@ TensorFactory 通过 OpenAI 兼容端点提供 DeepSeek、Qwen、Kimi、GLM 等�
 
 ## 能力要点
 
-- 一条命令查找并配置多个编程工具接入 TensorFactory 端点
-- 配置文件改动前自动备份，支持 doctor 修复与 uninstall 还原
-- 基于 microVM 的云沙箱，出站流量白名单控制且不保存用户 API key
-- 提供 12 个编程 Agent 指南、10 个 SDK 与 6 个聊天应用指南
+- 一条命令发现并配置本机编码工具，改动前自动备份
+- doctor/uninstall/remove 子命令支持检查与回滚
+- microVM 云沙箱内置 OpenCode，默认仅允许访问白名单主机
+- install.sh 可校验 SHA256 后再执行
 
 ## 适用场景
 
-- 为本地多个编程 Agent 工具批量配置模型接入
-- 在隔离沙箱中运行代码审查等 Agent 任务
-- 用 doctor 命令检查和修复工具配置状态
+- 给多个编码代理统一配置 TensorFactory 模型端点
+- 在云端隔离沙箱中运行编码代理处理任务
+- 配置出错时检查并还原工具的原有设置
 
 ## 场景标签
 
@@ -37,9 +37,9 @@ TensorFactory 通过 OpenAI 兼容端点提供 DeepSeek、Qwen、Kimi、GLM 等�
 
 ## 证据(README 行号)
 
+> L3:  Use TensorFactory models in your coding tools. One command sets them up.
 > L5:  TensorFactory serves open models such as DeepSeek, Qwen, Kimi and GLM behind an OpenAI-compatible
 > L11:  The setup command finds the coding tools on a computer, signs in, sets each one up, then shows their status
-> L67: A sandbox is an isolated microVM with its own kernel and OpenCode inside, set up to use TensorFactory models.
 
 ## 星数曲线
 
@@ -55,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-16 · 置信度 mid · 依据 README sha `6beec246ca84` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-29 · 置信度 mid · 依据 README sha `e74b5579cea0` · [字段定义](../../DATASET.md)*

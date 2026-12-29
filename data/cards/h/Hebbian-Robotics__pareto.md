@@ -2,15 +2,15 @@
 
 ⭐ 13 · Rust · Apache-2.0 · 推送 2026-12-11 · [GitHub](https://github.com/Hebbian-Robotics/pareto) · 组织维护
 
-**为机器人团队从演示数据中筛选训练样本的数据策展系统**
+**机器人演示数据质量策展工具：索引、检索并导出训练子集**
 
-面向机器人模仿学习/VLA 训练的数据质量系统：上传 LeRobot 数据集后进行索引，计算视觉/轨迹/端点一致性指标，用 HDBSCAN 聚类行为，检测近似重复与异常片段，支持文本检索到帧级证据，并可导出精选子集数据集。CLI 由 Rust 编写，二进制内不含 ML 运行时，嵌入由外部 SigLIP 2 服务提供（无该服务时可用离线 mock provider）。服务器模式需要 Postgres；社区版可自托管，托管版由公司提供。
+面向机器人团队的 LeRobot 数据集质量策展系统（社区版，可自托管）。上传 LeRobot 数据集后，Pareto 计算一致性指标并定位异常片段、用 HDBSCAN 聚类行为、检测近重复并探查条件覆盖、支持按文本检索片段级证据帧，最终导出可直接用于 VLA 训练的新数据集。核心为 Rust CLI 与 axum HTTP API，帧嵌入由外部 SigLIP 2 服务提供，服务器模式需 Postgres 与 Temporal。多租户隔离尚在建设期，互不信任的浏览器用户需分开部署。
 
 ## 筛选速览
 
 | 维度 | 判定 | 备注 |
 |---|---|---|
-| AI 角色 | `ai-native` | 本体是模型或模型工具 |
+| AI 角色 | `ai-ecosystem` | LLM/agent 周边工具 |
 | 许可风险 | `permissive` | Apache-2.0 |
 | 部署形态 | `self-host` | docker 或自建部署 |
 | 模型依赖 | — | README 未给出锁定关系 |
@@ -20,26 +20,27 @@
 
 ## 能力要点
 
-- 索引→测量→聚类→检视→选择→导出的完整数据策展流程
-- 文本查询返回剧集排序与匹配帧证据（LanceDB 存储）
-- 无内嵌 ML 运行时：嵌入经外部 SigLIP 2 服务，含离线 mock provider
-- 可被 coding agent 通过 --json CLI 驱动进行数据集审计
+- 一致性指标排序与片段内异常定位
+- HDBSCAN 行为聚类与近重复/条件覆盖检测
+- 文本查询返回排序片段及匹配帧证据
+- 导出训练就绪的 LeRobot 数据子集
 
 ## 适用场景
 
-- 从大量演示录制中挑选进入下一轮 VLA 训练的剧集
-- 检索并定位数据集中特定物体或条件出现的帧
-- 对比 rollout 失败与训练数据的覆盖情况
+- 从大量演示中筛选进入下一轮训练的片段
+- 排查数据采集行为漂移与异常
+- 按语义检索并核对多机位证据帧
+- 将 rollout 失败与训练数据对比做诊断
 
 ## 场景标签
 
-`语义搜索` `数据分析` · 领域:效率与自动化
+`语义搜索` · 领域:知识与检索
 
 ## 证据(README 行号)
 
-> L20: LeRobot dataset and Pareto indexes
-> L153: - **No ML runtime in the binary.** Frames are embedded by an external service
-> L161:  LanceDB with episode/camera/time metadata; text queries rank episodes by
+> L16: Pareto helps teams find their best training samples and evaluate data
+> L30: core indexing, analysis, search, API, and UI so robotics teams can inspect the
+> L161: - **The HTTP API is the product surface.** axum + OpenAPI 3.1 (`/openapi.json`);
 
 ## 星数曲线
 
@@ -55,4 +56,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-11-18 · 置信度 low · 依据 README sha `1bd2b6657032` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-29 · 置信度 mid · 依据 README sha `bcbba4d6075f` · [字段定义](../../DATASET.md)*

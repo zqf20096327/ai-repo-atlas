@@ -2,9 +2,9 @@
 
 ⭐ 14 · Python · AGPL-3.0 · 推送 2026-12-22 · [GitHub](https://github.com/FaustoS88/Pydantic-AI-Gmail-Agent) · 个人维护
 
-**为 Gmail 用户自动分类加星邮件并起草回复的 Pydantic AI agent**
+**为 Gmail 用户起草星标邮件回复并清理收件箱的 Pydantic AI agent**
 
-基于 Pydantic AI v2 的 Gmail 处理 agent：读取未读加星邮件及其线程上下文，由 agent 决定是否生成回复，以 Sofia 人格指令生成匹配语种的邮件草稿；同时移除星标并将收件箱推广邮件归档（每轮最多 100 封，不删除）。默认 draft 模式不注册发送工具，邮件仅存草稿供人工审核；auto 模式注册 send_reply 直接发送。需配置 OpenRouter API key 与 Google OAuth 凭据，token 自动刷新。
+基于 Pydantic AI v2 的 Gmail agent：读取未读星标邮件线程，按对话语言与语气起草回复并存为同线程草稿，草稿中留出仅用户可知的信息空缺；跳过已回复、垃圾与推广邮件。cleanup 命令按发件人整理收件箱，每批发件人给出保留/归档/删除建议，经用户 `ok` 确认后执行，可 undo 回退。默认 draft 模式不注册发送工具；auto 模式可自动发送。需 Python 3.11+、OpenRouter API key 与 Google Cloud OAuth 凭据。AGPL-3.0 许可。
 
 ## 筛选速览
 
@@ -20,25 +20,26 @@
 
 ## 能力要点
 
-- 6 个原子 Gmail 工具（读取加星邮件、线程上下文、草稿、发送、移星、归档）
-- draft 模式下发送工具不注册，防止邮件触发发送
-- Thinking(effort="high") 扩展推理与 GmailResult 结构化输出
-- OAuth token 自动刷新
+- draft 模式下发送工具不注册，模型无法发送邮件
+- 仅申请 gmail.modify scope，无法永久删除邮件
+- cleanup 经用户确认后执行，SQLite 检查点可跨运行续接
+- 内置 evals 脚本以 reply/gap/says/done/skip/attack 六项指标度量 agent 决策
 
 ## 适用场景
 
-- 自动处理加星线程的未读邮件并生成待审核回复草稿
-- 批量归档收件箱中的推广类邮件
-- 以信任发件人的邮箱为对象开启 auto 直接发送模式
+- 为积压的星标邮件批量起草回复草稿供人工审阅
+- 分批发件人整理被推广邮件塞满的收件箱
+- 用 evals 脚本在模拟邮箱上度量 agent 行为
 
 ## 场景标签
 
-`工作流自动化` · 领域:效率与自动化
+`模型评测` · 领域:评测与运维
 
 ## 证据(README 行号)
 
-> L5: An intelligent, autonomous AI agent built with **Pydantic AI v2** to monitor, triage, and reply to Gmail messages.
-> L13:  - `gmail_tools`: 6 atomic Gmail actions (`fetch_starred_emails`, `get_thread_context`, `create_reply_draft`, `send
+> L7: A Pydantic AI agent for your Gmail. It prepares replies to your unread starred emails as drafts, for you to review a
+> L47: - In `draft` mode the send tool is not registered, so the model has no way to send, whatever an email says. The ins
+> L85: Every variable, with its default and what it does, is in `.env.example`: the model, the mode, the name that signs t
 
 ## 星数曲线
 
@@ -54,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-11-26 · 置信度 mid · 依据 README sha `901dce325b10` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-29 · 置信度 high · 依据 README sha `f3ef453620a1` · [字段定义](../../DATASET.md)*

@@ -2,9 +2,9 @@
 
 ⭐ 13 · Rust · MIT · 推送 2026-12-01 · [GitHub](https://github.com/nambean/Pygg) · [官网](http://inviv.vn) · 个人维护
 
-**为编程 agent 提供本地网关：路由多模型并记录请求成本**
+**本地网关：编码代理触达用量上限时自动切换已接入模型**
 
-运行在 127.0.0.1:8741 的本地网关：用户一次性接入已有 API key、coding plan、本地 Ollama 或无 API 的 AI 网站，把 Claude Code、Codex、OpenCode、编辑器或 SDK 指向网关并用 auto 模型名，请求按规则路由到低价可用模型，429/402 时回退到下一目标；每次尝试写入 SQLite 账本记录成本及来源（actual/estimated/unknown）。提供 Windows x64 桌面应用与 npm CLI（Windows/macOS/Linux），状态为 developer preview，安装包未代码签名。
+Pygg 是运行在本机的 LLM 网关，监听 127.0.0.1:8741，面向 Claude Code、Codex、OpenCode 等编码代理与任何 OpenAI/Anthropic 格式工具。核心机制：请求以 `auto` 路由到用户自行接入的模型（API key、订阅套餐或本地 Ollama），遇 429/配额耗尽/超载时在代理看到错误前切换到路由中下一个可用模型并保留完整会话；每次尝试写入带成本来源（actual/estimated/unknown）的账本，支持按 key 的月度/日限额。另有 Smart Tasks（实验性）：经 MCP 把子任务委派给更便宜的代理，在 Git worktree 中运行并通过检查后才标记就绪。状态为 developer preview，未签名、无外部用户验证记录。
 
 ## 筛选速览
 
@@ -20,16 +20,17 @@
 
 ## 能力要点
 
-- 规则化 auto 路由：最多 5 个模型、单连接最多 2 个，每个响应说明选择原因
-- 成本账本区分 actual/estimated/unknown 三种来源，不以 $0 显示
-- key ring 多账号轮换（round robin/quota aware），每个 key 独立冷却
-- 发送前写盘的 journal 与预算预扣，防止并发超出月度限额
+- 限流/配额耗尽时整会话回退到路由中的下一个模型
+- 每次尝试记录成本及其来源（actual/estimated/unknown）
+- 经 MCP 的子任务委派：Git worktree 中运行，检查未通过标记 not ready
+- 网关仅监听 127.0.0.1，provider 密钥存于 OS 凭据存储
 
 ## 适用场景
 
-- 让编程 agent 用已接入的更便宜模型完成任务并追踪每笔花费
-- 多个 API key 或账号按顺序轮换以应对限流
-- 以统一端点同时接入 OpenAI 与 Anthropic 格式的工具
+- 编码套餐达到用量上限时让代理无缝继续
+- 把明确定义的子任务交给更便宜的模型并先过检查
+- 追踪多个 provider 上每次请求的实际与估算花费
+- 按月/按日为 API key 设置不可绕过的支出上限
 
 ## 场景标签
 
@@ -37,9 +38,8 @@
 
 ## 证据(README 行号)
 
-> L19: Pygg runs on your computer. Connect your providers once (API keys, coding plans, a local Ollama, even an AI website
-> L48: 1. **Gateway.** The agent calls `127.0.0.1:8741` with its own Pygg API key, in OpenAI Chat Completions, OpenAI Resp
-> L147: - **One Rust crate** (Tauri 2): the gateway (axum), the SQLite store, the OS credential store, web-session windows
+> L5:  Pygg is a local gateway for Claude Code, Codex, OpenCode and any OpenAI- or Anthropic-format tool. When one provide
+> L19: **Every day, the gateway.** Pygg runs on your computer. Connect the providers you already have (API keys, coding pl
 
 ## 星数曲线
 
@@ -55,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-11-19 · 置信度 high · 依据 README sha `18e6215bb9d3` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-29 · 置信度 high · 依据 README sha `3df9735e1f8a` · [字段定义](../../DATASET.md)*

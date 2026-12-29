@@ -2,9 +2,9 @@
 
 ⭐ 13 · Python · NOASSERTION · 推送 2026-12-20 · [GitHub](https://github.com/Jolanoff/goated-prompter) · 个人维护
 
-**本地提示词工作台：为图像/视频模型生成可复制提示词**
+**本地图像/视频模型提示词生成工作室**
 
-由 React 前端与 Python 后端组成的本地提示词生成工具，配合 llama.cpp 或 OpenAI 兼容端点的语言/视觉模型运行。提供 Prompt Builder（文本加最多四张参考图）、Refine、MiniMax H3 视频提示词（含符号引用与输出校验）、面向 LoRA 训练的数据集批量生成（1-25 条，TXT/JSON 导出）、提示词库与保存管理。针对 FLUX.2 Klein、Qwen Image、Krea 2、Ideogram、LTX 2.5 等目标模型适配输出结构与语法。应用只产出提示词文本，不生成图像或视频，模型权重需另行下载。
+React + Tailwind 前端配合 Python 后端与语言/视觉模型的本地提示词工具：应用本身只写提示词，不生成图像或视频。支持从文本与最多四张参考图构建面向目标模型的提示词、变体批量生成、MiniMax H3 视频提示词（4–15 秒片段、符号引用、输出校验）与保存的提示词库。推理引擎为本地 llama.cpp 的 llama-server 或 OpenAI 兼容端点，模型权重需另行下载，示例模型文件约 6.6 GB。
 
 ## 筛选速览
 
@@ -20,16 +20,17 @@
 
 ## 能力要点
 
-- 面向多目标模型的适配器：按各自文档化格式输出（如 Anima 标签顺序、Ideogram caption schema）
-- MiniMax H3 工作流：符号引用 token、clip 时长、输出分节/帧对齐校验与一次修复
-- 数据集工作流：一次请求生成 1-25 条变体提示词用于 LoRA 训练，支持种子与词表包
-- 本地 llama.cpp 或 OpenAI 兼容端点双推理路径，支持任务取消
+- 面向多个图像/视频目标模型的目标适配器（格式、语法、密度包络）
+- Prompt Builder 支持最多四张参考图，可混合不同图像的脸、姿态与光照
+- MiniMax H3 工作流含符号引用 token、引用角色分析与输出校验修复
+- 支持本地 llama.cpp（llama-server）或 OpenAI 兼容端点，任务可取消
 
 ## 适用场景
 
-- 为 FLUX/Qwen/Krea 等图像模型编写结构合规的提示词
-- 为 LoRA 训练批量生成图像描述数据集
-- 撰写 MiniMax H3 视频提示词并校验引用格式
+- 为 FLUX、Qwen Image 等图像模型生成格式匹配的提示词
+- 从参考图组合人脸、姿态与光照构建新图像提示词
+- 为 MiniMax H3 编写带图像/视频/音频引用的视频提示词
+- 将一条参考提示词批量扩展为多个变体并逐行导出
 
 ## 场景标签
 
@@ -37,9 +38,9 @@
 
 ## 证据(README 行号)
 
-> L5: A local prompt studio for image and video workflows.
 > L15: Goated Prompter pairs a **React + Tailwind interface** with a **Python backend** and a language/vision model. Contr
 > L18: > **This app writes prompts, not images or videos.** Copy the output into your preferred generation tool. Model wei
+> L32: - **Your inference setup:** managed local **llama.cpp** or an **OpenAI-compatible endpoint**, with shared generatio
 
 ## 星数曲线
 
@@ -55,4 +56,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-11-18 · 置信度 high · 依据 README sha `4dd49ab04ed1` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-29 · 置信度 high · 依据 README sha `af25d7713b35` · [字段定义](../../DATASET.md)*

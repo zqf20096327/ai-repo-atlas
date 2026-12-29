@@ -2,16 +2,16 @@
 
 ⭐ 13 · Clojure · MIT · 推送 2026-11-29 · [GitHub](https://github.com/BetterThanTomorrow/awesome-backseat-driver) · 个人维护
 
-**面向 VS Code Copilot/Cursor 的 Clojure AI 插件市场（agents/skills）**
+**为 Clojure REPL 优先开发提供 AI agent 插件的市场仓库**
 
-为 GitHub Copilot 与 Cursor 提供的插件市场仓库，内容为 Clojure REPL-first 编程的 agents、skills 与 instructions，围绕 Calva Backseat Driver 的结构化编辑工具构建。含 5 个插件（babashka、clojure、clojure-editor、epupp、squint），插件采用懒加载，仅在被需要时进入上下文。Copilot 清单为源，Cursor 清单由 bb 命令生成。安装方式是将仓库 URL 交给 agent 处理；仓库自述仍处早期原始状态。
+该仓库是一个插件市场（marketplace），面向在 VS Code Copilot、Cursor 与 Claude Code 中进行 Clojure 开发的用户，收录 agents、skills 与 workflows 内容，配合 Calva Backseat Driver 实现 REPL 优先的交互式编程。插件包含 agent 与 skill 两类内容，由 agent 惰性加载以控制上下文占用。仓库以 Copilot 清单为源文件，通过 babashka 脚本生成 Cursor 与 Claude Code 清单，并提供 validate/publish 命令做结构校验与发布。仓库自述尚处早期（WIP）。
 
 ## 筛选速览
 
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-knowledge` | 知识聚合/清单类 |
-| 许可风险 | `none` | MIT |
+| 许可风险 | `permissive` | MIT |
 | 部署形态 | `None` |  |
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |
@@ -20,25 +20,25 @@
 
 ## 能力要点
 
-- 5 个插件覆盖 Clojure、babashka、squint、浏览器脚本等场景
-- 插件内容由 agent 懒加载，不占用上下文窗口
-- 双清单工作流：Copilot 清单为源，Cursor 清单自动生成
-- 提供 bb validate/publish 校验与发布命令
+- 收录约 10 个插件与 1 条 instruction，覆盖 babashka、shadow-cljs、squint 等 Clojure 生态
+- 插件内容由 agent 惰性加载，仅添加加载提示描述
+- 以 Copilot 清单为源，用 bb 脚本生成 Cursor 与 Claude Code 清单
+- 提供 bb validate 校验三种平台插件结构，CI 运行
 
 ## 适用场景
 
-- 为 Copilot/Cursor 补充 Clojure 开发的 agent 与技能
-- 通过 Backseat Driver 做 REPL-first 的安全编辑委托
-- 为 Clojure 项目配置 AI 辅助编辑环境
+- 在 Copilot/Cursor/Claude Code 中安装 Clojure 开发相关 agent 与 skill
+- 为 ClojureScript 项目（squint/shadow-cljs）配置 REPL 工作流
+- 维护自己的插件并发布到该市场
 
 ## 场景标签
 
-`精选清单` `编码 Agent` · 领域:编码与开发
+`编码 Agent` `精选清单` · 领域:编码与开发
 
 ## 证据(README 行号)
 
-> L3: *Plugin marketplace for Clojure AI context in VS Code Copilot and Cursor*: agents, skills, and workflows for REPL-fi
-> L6: > Plugins contain agents and skills. Both types of content are lazy loaded by the agent, so they will not hurt your 
+> L3: *Plugin marketplace for Clojure AI context in VS Code Copilot, Cursor, and Claude Code*: agents, skills, and workflo
+> L10: ## Plugins
 
 ## 星数曲线
 
@@ -54,4 +54,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-10-31 · 置信度 high · 依据 README sha `0e28efda2c9e` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-29 · 置信度 high · 依据 README sha `befb051bc3ad` · [字段定义](../../DATASET.md)*

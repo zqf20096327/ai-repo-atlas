@@ -2,15 +2,15 @@
 
 ⭐ 13 · Python · Apache-2.0 · 推送 2026-12-27 · [GitHub](https://github.com/AIPMAndy/soskill) · 个人维护 · 中文 README
 
-**OpenClaw Skill 搜索与推荐工具：按查询匹配开源 Skill**
+**面向 AI Agent 用户的 OpenClaw Skill 搜索聚合工具**
 
-面向 AI Agent 技能选型的搜索聚合工具：从 GitHub/ClawHub 抓取 2700+ 条 Skill 元数据，基于关键词匹配与多维度评分做推荐排序，支持中英文查询、Top-K 输出、匹配阈值调整与 JSON 格式输出，另提供 Streamlit Web UI（本地运行）。内置安全过滤机制，自动过滤高风险 Skill。作者为个人开发者（前腾讯/百度 AI 产品专家），Apache 2.0 许可。
+一个开源 Skill 搜索与聚合工具：从 GitHub/ClawHub 抓取 Skill 元数据，聚合 2700+ 开源 Skill，通过关键词匹配加多维度评分进行推荐排序，返回 Top-K 结果及安装命令。带安全过滤机制自动剔除高风险 Skill。使用方式为 Python CLI 脚本，支持中文/英文查询、可调匹配阈值、JSON 输出用于脚本集成，另提供本地 Streamlit Web UI（标注即将上线）。面向需要查找和安装 agent Skill 的开发者与用户。
 
 ## 筛选速览
 
 | 维度 | 判定 | 备注 |
 |---|---|---|
-| AI 角色 | `ai-knowledge` | 知识聚合/清单类 |
+| AI 角色 | `ai-ecosystem` | LLM/agent 周边工具 |
 | 许可风险 | `permissive` | Apache-2.0 |
 | 部署形态 | `None` |  |
 | 模型依赖 | — | README 未给出锁定关系 |
@@ -20,26 +20,27 @@
 
 ## 能力要点
 
-- 聚合 2700+ 开源 Skill 元数据（GitHub/ClawHub）
-- 关键词匹配 + 多维度评分，支持中英文查询与 Top-K 推荐
-- 自动过滤高风险 Skill
-- 提供 CLI 与 Streamlit Web UI 两种使用方式
+- 聚合 2700+ 开源 Skill 并返回 Top-K 匹配结果
+- 自动过滤高风险 Skill 的安全机制
+- CLI 支持 JSON 输出便于脚本集成
+- 抓取来源为 GitHub/ClawHub 的 Skill 元数据
 
 ## 适用场景
 
-- 为 OpenClaw 类 Agent 查找并安装所需 Skill
-- 用中英文自然查询快速定位相关 Skill
-- 在安装前获得匹配度排序与安全过滤
+- 输入中文需求描述查找对应的 Skill
+- 安装前筛除危险命令/提示注入等高风险 Skill
+- 脚本中通过 JSON 输出集成 Skill 推荐
+- 本地运行 Web UI 浏览和搜索 Skill
 
 ## 场景标签
 
- · 领域:AI Agent 工具链/技能检索
+`推荐系统` · 领域:学习与行业
 
 ## 证据(README 行号)
 
-> L3: AI Skill 搜索引擎 - 3 秒找到你需要的 OpenClaw Skill
-> L88: 1. **数据聚合**：从 GitHub/ClawHub 抓取 Skill 元数据
-> L89: 2. **智能匹配**：基于关键词匹配 + 多维度评分
+> L108: 1. **数据聚合**：从 GitHub/ClawHub 抓取 Skill 元数据
+> L109: 2. **智能匹配**：基于关键词匹配 + 多维度评分
+> L47: |🔒 **安全**|自动过滤高风险 Skill|
 
 ## 星数曲线
 
@@ -55,4 +56,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-11-01 · 置信度 high · 依据 README sha `b145d5c3c583` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-29 · 置信度 high · 依据 README sha `bf51db5f76a2` · [字段定义](../../DATASET.md)*

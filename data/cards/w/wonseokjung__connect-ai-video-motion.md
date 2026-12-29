@@ -2,15 +2,15 @@
 
 ⭐ 13 · JavaScript · NOASSERTION · 推送 2026-12-26 · [GitHub](https://github.com/wonseokjung/connect-ai-video-motion) · [官网](https://wonseokjung.github.io/connect-ai-video-motion/) · 个人维护
 
-**给编码 Agent 的视频动效技能包：在人像视频上叠加动态图形**
+**给电商与知识类视频叠加动态图形的 AI 自动化工具包**
 
-通过 npx 安装到 Claude Code/Codex/Antigravity 等编码 Agent 的技能包，让 Agent 对用户视频执行分析、规划、校验、渲染流程，叠加 80 种动效图形。底层以 plan.json 每行调用 Remotion 包、HyperFrames 块、Lottie 文件与自定义组件；默认通过面部/身体/手部检测（15 次/秒）避让人脸放置图形。运行需 Node.js 18+，面部检测在 macOS 用 Vision，Windows/Linux 自动换用 MediaPipe。
+面向电商与知识内容创作者的视频动效工具包：基于 Remotion 运行，把 80 种动态图形（身体感知、文字、标签、图表、转场等）通过 plan.json 单行描述叠加到用户自己的视频上。默认图形避开人脸、身体与手部（每秒 15 次检测），定位机制在 macOS 用 Vision、其他平台自动切换 MediaPipe。通过 npx 命令向 Claude Code/Codex/Antigravity 等编程 agent 安装技能后可由 agent 驱动分析、规划、检查、渲染流程。
 
 ## 筛选速览
 
 | 维度 | 判定 | 备注 |
 |---|---|---|
-| AI 角色 | `ai-enhanced` | 去掉 AI 部分产品仍成立 |
+| AI 角色 | `ai-native` | 本体是模型或模型工具 |
 | 许可风险 | `none` | NOASSERTION |
 | 部署形态 | `library` | 以包/库形式分发 |
 | 模型依赖 | — | README 未给出锁定关系 |
@@ -20,25 +20,25 @@
 
 ## 能力要点
 
-- 80 种动效图形，每种对应一行 plan.json
-- 融合 Remotion、HyperFrames、Lottie、GSAP 的统一调用层
-- 默认避让人脸/身体/手部（每秒 15 次检测）的放置机制
-- npx install-skill 一条命令接入编码 Agent
+- 80 种动效图形目录，每种对应一行 plan.json 描述
+- 默认避让人脸/身体/手部（15 次/秒检测），不改原画面像素
+- 统一层接入 Remotion 包、HyperFrames 块、Lottie 文件与自定义组件
+- 提供 install-skill 命令向编程 agent 安装技能
 
 ## 适用场景
 
-- 给口播带货或知识类视频添加动态图形
-- 让编码 Agent 按自然语言指令完成视频动效剪辑
-- 在无人出镜的画面区域叠加标注、图表与转场
+- 给自己的口播视频叠加动效字幕、图表与标签
+- 用编程 agent 对话式驱动视频分析到渲染流程
+- 电商或知识内容批量制作动效视频
 
 ## 场景标签
 
-`图像视频处理` · 领域:感知与多模态
+`视频生成` `图像视频处理` `工作流自动化` · 领域:效率与自动化
 
 ## 证据(README 行号)
 
-> L3: **Open source by CONNECT AI LAB · AI education for everyone.** An AI content employee for commerce and knowledge con
-> L9: One line. It gives your coding agent (Claude Code, Codex, Antigravity) the skill:
+> L3: **Open source by CONNECT AI LAB · AI education for everyone.** An AI content automation agent for commerce and knowl
+> L102: **It never changes a pixel of you.** By default every graphic avoids your face, your body and your hands (measured
 > L123: You need Node.js 18 or newer. No Python. The ffmpeg inside Remotion is used.
 
 ## 星数曲线
@@ -55,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-11-26 · 置信度 high · 依据 README sha `4652cb91c3f1` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-29 · 置信度 high · 依据 README sha `444426c67e86` · [字段定义](../../DATASET.md)*

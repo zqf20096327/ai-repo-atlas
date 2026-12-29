@@ -2,9 +2,9 @@
 
 ⭐ 14 · Python · NOASSERTION · 推送 2026-11-16 · [GitHub](https://github.com/Correia-jpv/fucking-awesome-aws) · 个人维护
 
-**AWS 资源策展清单：SDK、CLI、开源项目与指南聚合**
+**AWS 开发者的资源清单：收录库、SDK、指南与博客**
 
-面向 AWS 开发者与运维人员的 awesome 类资源清单：按语言收录官方与社区 SDK（Python/Java/Go/JavaScript/Ruby/Rust 等）、命令行工具、IDE 工具包，并按 AWS 服务（CLI、CloudFormation、API Gateway 等）分组收录开源仓库，每条带 star/fork 数。用「Fiery Meter of AWSome」按 star 数分级标注；配套 Python 模块 awesome-aws 定期扫描清单仓库以维持分级准确性。
+AWS 资源聚合清单，收录开源库、各语言 SDK 与示例、命令行工具、IDE 工具包及按 AWS 服务组织的社区仓库，条目附带 star/fork 数并以 Fiery Meter 火焰标记区分热度等级。附带一个 awesome-aws Python 模块，定期扫描清单内仓库以维护 Fiery Meter 的准确性。条目按 SDK 语言（Android/C++/Go/Java/Python 等）与服务（CLI、CloudFormation、DynamoDB、Elastic Beanstalk 等）两类索引组织。
 
 ## 筛选速览
 
@@ -20,15 +20,16 @@
 
 ## 能力要点
 
-- 按语言与 AWS 服务双维度组织条目
-- 条目附 star/fork 数与火焰分级
-- 配套 awesome-aws Python 模块定期扫描维护分级
+- 覆盖十余种语言的 AWS SDK 与示例链接
+- 按 AWS 服务分组的开源仓库索引，含 star/fork 数据
+- Fiery Meter 火焰标记按 star 数分级
+- awesome-aws Python 模块定期扫描维护计量表
 
 ## 适用场景
 
-- 按语言查找 AWS SDK 与示例仓库
-- 按服务（CLI、CloudFormation 等）发现社区开源工具
-- 评估 AWS 生态各仓库的热度与活跃度
+- 开发 AWS 应用时查找某语言的 SDK 与示例
+- 为特定 AWS 服务寻找社区工具与开源项目
+- 了解某类 AWS 资源仓库的热度情况
 
 ## 场景标签
 
@@ -37,8 +38,7 @@
 ## 证据(README 行号)
 
 > L3: A curated list of awesome AWS libraries, open source repos, guides, blogs, and other resources.
-> L29: ## SDKs and Samples
-> L252: *AWS and community open source projects, grouped by service. See A Note on Repo AWSomeness for more details.*
+> L21: The Python module `awesome-aws` regularly scans repos on Awesome AWS to maintain the accuracy of the `Fiery Meter o
 
 ## 星数曲线
 
@@ -54,4 +54,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-10-31 · 置信度 mid · 依据 README sha `fb28f0124d2b` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-29 · 置信度 mid · 依据 README sha `085dc7ef5976` · [字段定义](../../DATASET.md)*

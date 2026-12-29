@@ -2,9 +2,9 @@
 
 ⭐ 13 · MDX · 推送 2026-12-27 · [GitHub](https://github.com/chainstack/dev-portal) · [官网](https://docs.chainstack.com) · 组织维护
 
-**Chainstack 区块链开发者文档门户，含托管 MCP 服务**
+**Chainstack 云与自托管产品的文档站源码，供开发者与 AI agent 读取**
 
-Chainstack 公司的官方开发者文档仓库，基于 Mintlify 构建，覆盖 Cloud（托管区块链基础设施）与 Self-Hosted 两个产品线，含交互式 RPC 节点 API 参考。面向 AI/LLM 使用场景提供多种访问方式：公开仓库可直接摄取、自动生成 llms-full.txt 与 skill.md、任意页面可加 .md 后缀获取 markdown、以及部署在 docs.chainstack.com/mcp 的 streamable HTTP 托管 MCP 服务器，支持 Claude Code、Cursor、VS Code、Windsurf 接入。该 MCP 为文档服务，区别于在建的 RPC 节点 MCP。
+Chainstack Developer Portal 的源码仓库，文档运行在 Mintlify 上，覆盖 Chainstack Cloud（托管区块链基础设施）与 Self-Hosted（自托管部署）两条产品线。除普通文档浏览与可交互 RPC API 调试外，面向 AI agent 提供多种接入方式：Chainstack MCP server（检索文档、部署节点、领取测试网资金、查询价格与平台状态）、llms.txt 索引、skill.md、页面 .md 后缀、页面菜单跳转各聊天工具，以及公开的 MDX 源码。贡献流程围绕 release notes 编写与 mint CLI 本地预览展开。
 
 ## 筛选速览
 
@@ -20,26 +20,27 @@ Chainstack 公司的官方开发者文档仓库，基于 Mintlify 构建，覆�
 
 ## 能力要点
 
-- 托管 MCP 服务器（streamable HTTP），供 AI 模型搜索和浏览全部 Chainstack 文档
-- llms-full.txt 与 skill.md 每次变更自动生成发布
-- 任意文档页可加 .md 后缀获取 markdown 版本
-- node-options-master-list.json 维护全部节点选项，可交给 LLM 生成自定义表格
+- Chainstack MCP server 支持检索文档并部署节点、领取测试网资金、查询价格与平台状态
+- 提供 llms.txt/llms-full.txt、skill.md 与页面 .md 后缀供 agent 读取
+- 交互式 RPC 节点 API 参考，可在浏览器内直接发送调用
+- 提供 node-options 与 self-hosted deployments 两份 JSON 主清单用于生成表格
 
 ## 适用场景
 
-- 查阅 Chainstack 区块链节点服务的使用文档与 API 参考
-- 让 Claude Code/Cursor 等 AI 工具通过 MCP 直接检索 Chainstack 文档
-- 用 LLM 从节点选项主列表生成自定义对比表格
+- 查阅 Chainstack Cloud 与 Self-Hosted 的部署文档与 release notes
+- 让 AI agent 通过 MCP 检索 Chainstack 文档并执行节点部署等操作
+- 本地预览并贡献文档改动、添加 release notes
+- 基于 JSON 主清单生成自定义节点选项表格
 
 ## 场景标签
 
-`教程课程` · 领域:学习与行业
+ · 领域:开发者文档/区块链基础设施
 
 ## 证据(README 行号)
 
-> L23: The Chainstack Developer Portal provides a hosted MCP (Model Context Protocol) server at `https://docs.chainstack.c
-> L25: This is a **streamable HTTP** MCP server (not SSE). It provides AI models with access to search and navigate throug
-> L14: * llms-full.txt is automatically generated and published on every change.
+> L3: This is the source for the Chainstack Developer Portal, the documentation for Chainstack Cloud and Chainstack Self-H
+> L11: * Chainstack MCP server — `https://mcp.chainstack.com/mcp`. Searches the docs and also deploys nodes, requests test
+> L12: * llms.txt — an index of the docs with a nested index per section. llms-full.txt has the full text of every page.
 
 ## 星数曲线
 
@@ -55,4 +56,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-10-30 · 置信度 mid · 依据 README sha `153bd1cafa72` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-29 · 置信度 high · 依据 README sha `00ebba03cd91` · [字段定义](../../DATASET.md)*

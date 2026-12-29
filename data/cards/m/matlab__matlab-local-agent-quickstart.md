@@ -2,9 +2,9 @@
 
 ⭐ 13 · MATLAB · BSD-3-Clause · 推送 2026-12-14 · [GitHub](https://github.com/matlab/matlab-local-agent-quickstart) · [官网](https://mathworks.com/matlabcentral/discussions/ai) · 组织维护
 
-**让本地 LLM 编码代理在离线状态下操作 MATLAB 的快速上手指南**
+**在本地运行 AI 编码代理操作 MATLAB 的快速起步指南**
 
-该仓库将本地 LLM 运行时、OpenCode 编码代理与 MATLAB MCP Server 三者连接，针对本地模型调整配置，并以五个演示验证整套流程。提供 MATLAB 就绪检查脚本，检测内存、GPU、MATLAB 版本等并划分 Small/Medium 两档硬件层级，输出推荐模型、量化方式与上下文窗口；setup/configs 提供各组件配置模板，verifySetup 逐项验证运行端点、模型加载与上下文预算。要求 MATLAB R2025a+、Git、Node.js，演示均不依赖额外工具箱。
+该仓库将本地 LLM 运行时（Ollama/LM Studio/llama.cpp）、OpenCode 编码代理与 MATLAB MCP Server 三者组合，提供面向本地模型的调优配置，并通过就绪检查脚本 checkLocalAI 检测内存、GPU、软件版本，划分硬件档位并给出推荐模型、量化格式与上下文窗口。附五个演示（修错、代码现代化、补测试、提速、传感数据分析）覆盖真实 MATLAB 任务，全部依赖均可留在本机运行，模型与提示不发送到云端。要求 MATLAB R2025a 及以上。
 
 ## 筛选速览
 
@@ -20,16 +20,16 @@
 
 ## 能力要点
 
-- checkLocalAI 就绪检查：自动分层并推荐模型/量化/上下文窗口
-- 支持 Ollama、LM Studio、llama.cpp 三种本地运行时
-- verifySetup 验证运行端点、模型加载与上下文预算
-- 五个带验证脚本的演示（修复错误、代码现代化、补测试、提速、传感数据分析）
+- 组合本地 LLM 运行时 + OpenCode 代理 + MATLAB MCP Server 三件套
+- checkLocalAI 检测硬件与软件并分档推荐模型、量化与上下文窗口
+- 五个含验证脚本的演示任务，均在基础 MATLAB 上运行
+- 强调本地上下文窗口设置以避免代理静默遗忘
 
 ## 适用场景
 
-- 在不外发代码和提示词的前提下让 AI 代理修改 MATLAB 代码
-- 为本地模型配置合适的上下文窗口并验证部署
-- 用本地 LLM 为遗留 MATLAB 工具函数补测试套件
+- 在本机搭建不外发代码的 MATLAB AI 编码助手
+- 让代理修复、测试、优化既有 MATLAB 代码库
+- 按硬件档位选择合适的本地模型与运行时
 
 ## 场景标签
 
@@ -37,8 +37,9 @@
 
 ## 证据(README 行号)
 
-> L5: This repository connects three pieces: a local LLM runtime, the
-> L15: - One local LLM runtime: Ollama, LM Studio, or llama.cpp
+> L5: This repository connects three pieces with settings tuned for local models: a
+> L6: local LLM runtime, the OpenCode coding agent, and the
+> L7: MATLAB MCP Server. Five demos
 
 ## 星数曲线
 
@@ -54,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-08 · 置信度 high · 依据 README sha `8d8c44f46010` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-29 · 置信度 high · 依据 README sha `6e4fe25dce73` · [字段定义](../../DATASET.md)*

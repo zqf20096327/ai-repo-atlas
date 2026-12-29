@@ -2,9 +2,9 @@
 
 ⭐ 12 · Go · MIT · 推送 2026-12-17 · [GitHub](https://github.com/tonquoc0407/capybara) · [官网](https://getcapybara.tonquoc1412.workers.dev/) · 个人维护
 
-**终端里的 AI agent 追踪调试器：记录并定位 agent 出错环节**
+**AI agent 的终端 trace 调试器：记录并检视失败、工具调用与成本**
 
-Go 编写的终端 TUI 工具，用于调试 AI agent：通过 OTLP 监听（4317/4318）、tail Claude Code 本地日志、导入 JSONL 追踪文件三种方式接收 span，写入本地 capybara.db。读取 OpenTelemetry gen_ai.*、OpenInference、OpenLLMetry、Vercel AI SDK legacy 四种属性约定。提供 span 树浏览、成本瀑布图、双 run diff、上下文视图、CPU/内存/GPU 资源监控，以及 19 类 findings（16 类确定性被动检测如 improvised/drift/tool_error/prompt_injection/secret_leak，3 类可选 LLM 判定）。发现默认只记录不拦截，仅 findings --fail-on 时以非零退出供 CI 使用。
+本地运行的 CLI/TUI 工具，将 agent 运行 trace 存入 SQLite，可通过 OTLP、HTTP JSON 事件、Python/Node SDK、Claude Code 会话文件或 JSONL 导入采集；在 TUI 或只读本地 Web 视图中检视失败步骤、工具调用与成本，支持运行对比、回归 fixture 导出、CI 门禁（findings --fail-on）。内置 19 类 findings 检查（16 类确定性被动、3 类需自建端点的 judge），可选 hub 提供项目 token 与共享 Web 工作区。Go 编写，单文件无 CGo 与运行时依赖。
 
 ## 筛选速览
 
@@ -20,16 +20,17 @@ Go 编写的终端 TUI 工具，用于调试 AI agent：通过 OTLP 监听（431
 
 ## 能力要点
 
-- 三种接入方式：OTLP 监听、tail Claude Code 日志、导入 JSONL/其他平台导出
-- 读取 4 种追踪属性约定（gen_ai.*、OpenInference、OpenLLMetry、Vercel ai.*）
-- 19 类 findings，含 improvised、drift、prompt_injection、secret_leak、orphaned_span 等
-- 3 个可选 LLM judge（faithfulness/toolcheck/relevance），默认关闭且数据外发需自担
+- 五种采集途径：OTLP、HTTP JSON 事件、SDK、Claude Code 会话监听、文件导入
+- TUI 提供成本瀑布图、上下文视图、资源监控与 pytest 用例导出
+- 19 类 findings 检查，可转 CI 非零退出做回归门禁
+- 读取 gen_ai.*、OpenInference、OpenLLMetry、Vercel AI SDK 遥测属性
 
 ## 适用场景
 
-- agent 上线失败后本地回放追踪，定位是哪一步出错
-- 在 CI 中用 --fail-on 把 findings 转为非零退出
-- 把 Langfuse/Phoenix/LangSmith/Weave 上的生产 run 拉到本地调试
+- 排查 agent 运行中工具调用失败后的异常回答
+- 在 CI 中用 golden fixture 门禁 agent 回归
+- 按成本瀑布图定位消耗 token 的回合
+- 回放本地 Claude Code 会话日志做失败检视
 
 ## 场景标签
 
@@ -38,8 +39,7 @@ Go 编写的终端 TUI 工具，用于调试 AI agent：通过 OTLP 监听（431
 ## 证据(README 行号)
 
 > L5:  A terminal trace debugger for AI agents.
-> L27: Run it with no arguments. It opens the TUI, listens for OTLP on `127.0.0.1:4318` and `127.0.0.1:4317`, and tails `~
-> L120: Findings are recorded, never enforced — analysis touches nothing outside the database, and only `findings --fail-o
+> L17: Capybara runs locally and stores traces in SQLite. Capture them with OTLP, HTTP JSON events, an SDK, a Claude Code 
 
 ## 星数曲线
 
@@ -55,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-10-31 · 置信度 high · 依据 README sha `b5ee0c61b7d8` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-29 · 置信度 high · 依据 README sha `620d2728b45b` · [字段定义](../../DATASET.md)*

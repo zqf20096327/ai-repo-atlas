@@ -2,9 +2,9 @@
 
 ⭐ 13 · NOASSERTION · 推送 2026-12-27 · [GitHub](https://github.com/cubxxw/cubxxw) · [官网](https://cubxxw.com/) · 个人维护 · 中文 README
 
-**个人开发者主页 README：展示 AI 产品、开源贡献与写作**
+**熊鑫伟个人主页：AI Agent 与个人工具项目、写作索引**
 
-这是 Xinwei Xiong（cubxxw）的 GitHub 个人主页配置仓库，README 展示其身份（AI 产品构建者、OpenIM 核心贡献者、数字游民）、正在构建的四个产品（Telepace 语音 AI 客户调研基础设施、Apply Agent 求职副驾、Solo Compass、DayPage）、开源贡献、双语博客文章列表与联系方式。仓库本身为个人主页 markdown 配置，不提供可安装的软件。
+GitHub 个人档案页，展示作者作为独立开发者的 AI 产品项目清单（16 个），覆盖 Agent 工作空间、语音笔记、旅行地图、阅读工具等；同时列出开源贡献（OpenIM、Sealos）、学习笔记资源与中英文博客文章索引。提供社交联系方式（X、知乎、B 站等）。页面为中英文双语，定位是个人品牌与项目入口，非可安装运行的软件仓库。
 
 ## 筛选速览
 
@@ -12,7 +12,7 @@
 |---|---|---|
 | AI 角色 | `ai-knowledge` | 知识聚合/清单类 |
 | 许可风险 | `none` | NOASSERTION |
-| 部署形态 | `self-host` | docker 或自建部署 |
+| 部署形态 | `None` |  |
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |
 | 安装摩擦 | `low` | 无编译、无系统依赖或容器化 |
@@ -20,24 +20,25 @@
 
 ## 能力要点
 
-- 展示 4 个公开构建中的 AI 产品（Telepace/Apply Agent/Solo Compass/DayPage）
-- OpenIM 核心贡献者与 Sealos 贡献者身份展示
-- 双语（英文/中文）博客文章与 RSS 更新列表
+- 列出 16 个 AI 项目：Agent 工作空间、个人记忆、语音笔记、旅行工具等
+- 开源贡献：OpenIM 核心贡献者、Sealos 贡献者
+- 中英文双语写作：Agent 架构拆解与评测实践文章
+- Agent Kit：跨 Codex/Claude Code/OpenCode/Pi 同步 agent 技能
 
 ## 适用场景
 
-- 了解 cubxxw 的 AI 产品与项目动态
-- 通过链接联系或求职（Telepace 招聘信息）
-- 追踪其开源贡献与写作
+- 了解作者的 AI Agent 项目与产品实践
+- 查找个人记忆/旅行/阅读类工具的入口
+- 阅读 Agent 评测与架构相关的中英文文章
 
 ## 场景标签
 
- · 领域:个人主页/README Profile
+ · 领域:个人档案/项目索引
 
 ## 证据(README 行号)
 
-> L1: Xinwei Xiong (cubxxw) — AI Builder, Open Source Contributor, Digital Nomad
-> L8: **Xinwei Xiong** (熊鑫伟, aka **cubxxw**, b. 2001) is an AI product builder and open-source contributor from China, run
+> L3: I’m **cubxxw**. I build AI tools for working with agents, keeping track of what matters, and making everyday decisio
+> L9: ## Featured projects
 
 ## 星数曲线
 
@@ -53,4 +54,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-10-31 · 置信度 mid · 依据 README sha `849c6e3a9e1d` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-29 · 置信度 high · 依据 README sha `2a29802a98ef` · [字段定义](../../DATASET.md)*

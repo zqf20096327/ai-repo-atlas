@@ -2,9 +2,9 @@
 
 ⭐ 13 · TypeScript · MIT · 推送 2026-12-23 · [GitHub](https://github.com/NicoGenti/opencode-orchestrator-kit) · [官网](https://nicogenti.github.io/opencode-orchestrator-kit/) · 个人维护
 
-**给 OpenCode CLI 用户的多智能体编排插件：按成本路由任务并保存计划**
+**面向 OpenCode CLI 的多 Agent 任务编排插件套件**
 
-面向 OpenCode 2 的 npm 插件，将编码工作拆分为只路由不写代码的 orchestrator 与多个专项 agent（explorer/planner/developer-fixer/test-engineer/security 等），按五层模型分层把任务分配到更低价的模型，计划以 plan/ 看板文件形式存于仓库使工作可恢复。会话记忆为要点式并在约 3k token 后归档，profiler 首次运行检测技术栈并生成 300 行预算内的 repo map。需要用户自行配置至少一个 provider/model 映射，默认 profile 中的 provider ID 为占位。
+以 OpenCode 2 插件（npm 包）形式安装的编排套件：由一个只做路由、不写代码的 orchestrator agent 将请求委派给 explorer/planner/developer-fixer/test-engineer/security 等专职 agent，每步使用 9 段式任务规范。模型按五个 tier（ROUTER/REASONING/CODE/FAST/REVIEW）映射，便宜或本地模型承担探索类任务。计划以看板文件形式存放在仓库 plan/ 目录中，配合 .context 会话分片记忆，支持跨会话续作。面向长周期、多阶段的编码工作，单文件小任务被明确排除。
 
 ## 筛选速览
 
@@ -20,16 +20,16 @@
 
 ## 能力要点
 
-- 路由与执行分离：orchestrator 仅分类与委派，不能编辑代码或运行测试
-- 五层模型分层（TIER_ROUTER/REASONING/CODE/FAST/REVIEW），换 provider 只改一处配置
-- 计划看板为仓库内文件（draft/in-progress/qa/complete），可在 Git 中审查与恢复
-- 插件以 npm 包发布，运行时注册 16 个 agent、5 个命令、11 个 skill
+- 路由层与专职 agent 分离：orchestrator 只分类与委派，不编辑应用代码
+- 五级模型 tier 映射，按任务成本选择模型，用户需自配 provider 映射
+- 计划看板（draft/in-progress/qa/complete）与 .context 会话分片记忆存于 Git 仓库
+- 以 OpenCode 2 插件运行时注册 16 个 agent、5 个命令、11 个 skill
 
 ## 适用场景
 
-- 在 OpenCode CLI 中按成本将探索/实现/评审分配到不同价位的模型
-- 多步骤编码任务中断后从 Git 看板恢复继续
-- 对认证/加密等安全敏感变更强制走专项 security 评审
+- 跨多天、多阶段的大型改动需要可续作的计划看板
+- 想让不同强度的模型按任务成本分工协作
+- 涉及认证/加密等改动需要独立安全审查环节
 
 ## 场景标签
 
@@ -38,8 +38,8 @@
 ## 证据(README 行号)
 
 > L5: **A cost-aware, multi-agent workflow for OpenCode: one router agent that never writes code, and specialists that eac
-> L49: - **Logical model tiers instead of hardcoded IDs.** Agents reference `{{TIER_ROUTER}}`, `{{TIER_REASONING}}`, `{{TI
-> L86: `opencode-orchestrator-kit` is published on npm (`1.4.0`; later releases follow the steps in `CONTRIBUTING.md`). Op
+> L25: On **OpenCode 2** the kit is the `opencode-orchestrator-kit` plugin, published on npm: agents, commands and skills 
+> L63: ## Install on OpenCode 2 (plugin — recommended)
 
 ## 星数曲线
 
@@ -55,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-04 · 置信度 mid · 依据 README sha `5c4d0db33a3a` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-29 · 置信度 mid · 依据 README sha `82ae65bc93b3` · [字段定义](../../DATASET.md)*

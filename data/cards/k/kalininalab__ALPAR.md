@@ -1,10 +1,10 @@
 # kalininalab/ALPAR
 
-⭐ 13 · Python · MIT · 推送 2026-12-16 · [GitHub](https://github.com/kalininalab/ALPAR) · [官网](https://alpar.readthedocs.io) · 组织维护
+⭐ 13 · Python · MIT · 推送 2026-12-16 · [GitHub](https://github.com/kalininalab/ALPAR) · [官网](https://alpar.readthedocs.io) · 个人维护
 
-**抗菌素耐药性（AMR）自动化机器学习流水线，供基因组学研究者使用**
+**给研究者用的抗菌药物耐药性基因组学机器学习自动化流水线**
 
-ALPAR 是面向抗菌素耐药性研究的命令行流水线：从细菌基因组文件生成二进制突变与表型表格，支持阈值过滤、构建系统发育树（比对无关或基于比对）、GWAS 分析、PRPS 评分（区分与系统发育相关的突变），并用 Random Forest、SVM、Gradient Boosting 训练分类模型，可做参数优化与特征重要性分析，用 DataSAIL 划分训练/测试集以防止信息泄漏。外部工具各自运行在独立 conda 环境中，首次使用时自动创建；主环境需 Python 3.12/3.13 与 conda 24.11。配套 Bioinformatics 论文。
+ALPAR 是一个自动化学习流水线，从基因组文件出发依次完成：生成二元突变与表型表、阈值过滤、构建系统发育树、GWAS 分析、PRPS 评分，并针对给定抗生素训练机器学习分类模型（Random Forest / SVM / Gradient Boosting），附带特征重要性分析与通过 DataSAIL 防信息泄漏的数据划分。每个外部工具（snippy、prokka、bakta、panaroo 等）在各自独立 conda 环境中自动创建并运行，版本固定以保证结果可复现。主环境要求 Python 3.12 或 3.13，需通过 mamba 从 conda 渠道安装。
 
 ## 筛选速览
 
@@ -20,16 +20,17 @@ ALPAR 是面向抗菌素耐药性研究的命令行流水线：从细菌基因�
 
 ## 能力要点
 
-- 从基因组 fasta 到突变表、表型表、系统发育树、GWAS、ML 训练的一体化流水线
-- 三种分类算法（RF/SVM/GB）与特征重要性分析
-- PRPS 评分区分与系统发育相关的突变
-- 外部工具自动隔离在独立 conda 环境，版本固定保证可复现
+- 从基因组文件到 ML 模型的端到端自动化流水线（automatix 命令）
+- 分类与回归（MIC 值）双任务支持，可选 autosklearn 参数优化
+- 外部工具独立 conda 环境自动创建，版本固定可复现
+- DataSAIL 防信息泄漏的 train/val/test 数据划分
 
 ## 适用场景
 
-- 我有按抗生素分组的耐药/敏感菌株基因组，想训练耐药预测模型
-- 想对大量菌株基因组做变异检测与 GWAS 分析定位耐药突变
-- 希望按防信息泄漏策略划分数据集并评估模型特征重要性
+- 对测序基因组做抗菌药物耐药性预测建模
+- 对突变-表型数据做 GWAS 与特征重要性分析
+- 构建系统发育树并计算 PRPS 评分排除系统发育混淆因素
+- 按 MIC 值训练回归模型
 
 ## 场景标签
 
@@ -37,7 +38,9 @@ ALPAR 是面向抗菌素耐药性研究的命令行流水线：从细菌基因�
 
 ## 证据(README 行号)
 
+> L3: Automated Learning Pipeline for Antimicrobial Resistance
 > L57: From genomic files, creates binary mutation and phenotype tables, applies thresholds, creates phylogenetic tree, co
+> L193: Trains machine learning models with classification algorithms on the data and optimizes.
 
 ## 星数曲线
 
@@ -53,4 +56,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-10-31 · 置信度 high · 依据 README sha `2a85d9c3a7dc` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-29 · 置信度 high · 依据 README sha `ce3cfaa3c9fd` · [字段定义](../../DATASET.md)*

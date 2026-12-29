@@ -2,9 +2,9 @@
 
 ⭐ 13 · TypeScript · GPL-3.0 · 推送 2026-12-27 · [GitHub](https://github.com/TravnikovDev/Minecraft-GPT) · [官网](https://minecraft-gpt.com) · 个人维护
 
-**Minecraft 里的自主 AI 玩家：自己玩全流程并接受主人聊天指令**
+**Minecraft Java 版的自主 AI 伴侣：自己玩 Minecraft 并听主人指令**
 
-基于 Mineflayer 与 Bun/TypeScript 的 Minecraft Java Edition 机器人，以玩家身份加入服务器。无人指令时按里程碑自主游玩：木工具→挖矿→下界要塞获取烈焰棒，自行设计并建造房屋、修路、种田。主人聊天指令经模型解析为内置命令；所有动作由手写代码执行，模型仅选择动作，strict 工具参数用 Zod 校验。仅接入 OpenAI，设月度消费上限，超限后停止模型调用。需 Bun 1.3+、Minecraft Java 服务器（1.8–26.1）与 OpenAI API key。
+以 mineflayer 为基础的 Minecraft 机器人，以玩家身份加入服务器：自主模式下从木器工具起步，建造村庄、挖矿、进入下界并讨伐末影龙；同时只听 `OWNER_USERNAME` 玩家的聊天指令。模型通过读取机器人日记制定每日计划并处理普通聊天请求，代码负责移动、建造与战斗等具体动作。模型输出经 Zod schema 校验（strict 工具调用），并设有月度预算上限 `LLM_MONTHLY_CAP_USD`。需 Bun 1.3+、Minecraft Java 服务器与 OpenAI API key，不支持 Node.js 之外的运行时说明未提供。
 
 ## 筛选速览
 
@@ -20,26 +20,26 @@
 
 ## 能力要点
 
-- 自主游玩进度：从木工具到下界要塞取烈焰棒，可自行设计与建造建筑
-- 模型只选命令、代码执行动作，工具参数经 strict 模式与 Zod 模式校验
-- 月度消费上限 LLM_MONTHLY_CAP_USD，超限后不再调用模型
-- 少量指令（stop/come/follow me 等）由代码直接响应，不经模型
+- 自主完成从木器工具到击败末影龙的游戏进程
+- 模型读日记做每日计划，无计划或预算耗尽时按里程碑自主行动
+- 条件反射机制处理苦力怕、溺水、落砂与战斗，无需等待模型回复
+- 通过 Chat Completions 与 Responses API 进行工具调用，Zod strict 校验
 
 ## 适用场景
 
-- 让 AI 机器人在自己服务器里自主生存游玩
-- 聊天下达指令让机器人随行、守卫、种田、挖矿
-- 观察 LLM 工具调用在长周期游戏任务中的运行方式
+- 在我的世界里养一个会自己干活、能听指挥的 AI 玩家
+- 让机器人陪玩：当护卫、农夫、矿工或搬运工
+- 在允许机器人的服务器上观察自主游戏行为
 
 ## 场景标签
 
- · 领域:游戏/AI Agent
+`AI 助手` · 领域:对话与助手
 
 ## 证据(README 行号)
 
-> L3: Minecraft-GPT is an autonomous AI companion for Minecraft Java Edition. The bot joins your server as a player, plays
-> L36: Any other message goes to the model. The model picks one of the bot's commands and fills in its arguments. The comm
-> L70: - OpenAI is the one AI provider (see AI model and providers).
+> L3: Minecraft-GPT is an autonomous AI companion for Minecraft Java Edition. It joins your server as a player and takes o
+> L76: The model reads the bot's diary to plan each day. Once a game week it writes down what the bot has learned. When th
+> L98: - OpenAI is the one AI provider (see AI model and providers).
 
 ## 星数曲线
 
@@ -55,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-10 · 置信度 high · 依据 README sha `b6ef99b74bed` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-29 · 置信度 high · 依据 README sha `fb5b12b7c8e9` · [字段定义](../../DATASET.md)*

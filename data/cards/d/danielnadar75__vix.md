@@ -2,9 +2,9 @@
 
 ⭐ 13 · Rust · MIT · 推送 2026-12-18 · [GitHub](https://github.com/danielnadar75/vix) · 个人维护
 
-**面向 AI 时代的 Rust 编写终端 Vim 编辑器**
+**面向 AI 工作流的 Rust 终端 Vim 编辑器**
 
-用 Rust 从零编写的终端 TUI 编辑器，实现 Vim 操作语法（motions、text objects、operators、寄存器、搜索替换），基于 ratatui 渲染，内置 Tree-sitter 语法高亮（11 种语言）、PTY 终端缓冲、统一全局搜索与 5 套配色主题。架构分为 vix-core（serde Command 总线）、vix-tui、CLI 三层。面向希望在终端中同时编辑代码并管理 AI Agent CLI 会话的用户，支持 macOS/Linux 预编译二进制与 Cargo 源码安装。
+用 Rust 从零构建的终端 Vim 编辑器，基于 ratatui 渲染，提供 Vim 模式操作、Tree-sitter 语法高亮（11 种内置语言）、LSP 与格式化接入、PTY 终端缓冲、统一全局搜索（rg）与寄存器/剪贴板（OSC 52）等编辑器功能。面向 AI 工作流的部分：可将已知 agent CLI（claude、aider、codex 等）的 PTY 会话标记为 Agent 缓冲，通过左侧边栏统一管理，全局搜索可覆盖 agent 与终端回滚。默认零 LSP 后台进程，补全/重命名等为明确非目标。
 
 ## 筛选速览
 
@@ -20,25 +20,26 @@
 
 ## 能力要点
 
-- Vim 操作语法：motions/text objects/operators/寄存器/搜索替换
-- Tree-sitter 语法高亮，内置 11 种语言
-- :agent 打开标记为 AI Agent 的 PTY 会话，自动识别 claude/aider/codex 等 CLI
-- 跨文件、缓冲与 Agent/Terminal 滚动回放的统一全局搜索
+- `:agent` 打开并自动识别已知 AI agent CLI 的 PTY 会话，`:Agents` 侧边栏统一管理
+- Tree-sitter 语法高亮覆盖 11 种内置语言，支持运行时切换与语言覆盖
+- 统一全局搜索覆盖项目文件、打开缓冲、agent 与终端回滚，支持正则/大小写切换
+- 内建 `:perf` 实时性能遥测分屏（p50/p95/p99 延迟、慢帧计数）
 
 ## 适用场景
 
-- 在终端里用 Vim 键位编辑多文件项目
-- 同时管理多个 AI Agent CLI 会话并搜索其输出
-- 查看编辑器的渲染延迟性能遥测
+- 在终端里用 Vim 操作编辑代码并查看 Tree-sitter 高亮
+- 在同一 TUI 中并行运行 claude/aider 等 agent CLI 并统一管理会话
+- 跨项目文件、缓冲与 agent 输出做统一搜索定位
 
 ## 场景标签
 
- · 领域:开发者工具/终端编辑器
+ · 领域:开发工具/终端编辑器
 
 ## 证据(README 行号)
 
 > L3: A scratch-built Rust Vim-native TUI for the AI era. `vix` leverages the native Ghostty/Kitty Keyboard Protocol, feat
-> L218: |`:agent [cmd]`|Open a PTY session tagged as an AI Agent (known CLIs like `claude`, `agy`, `codex`, `aider`, `open
+> L231: |`:agent [cmd]`|Open a PTY session tagged as an AI Agent (known CLIs like `claude`, `agy`, `codex`, `aider`, `open
+> L235: |`:Agents`|Toggle unified `Agents & Terminals` left-dock sidebar (`:Agent` / `:agents` aliases)|
 
 ## 星数曲线
 
@@ -54,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-17 · 置信度 high · 依据 README sha `497a8a2e38af` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-29 · 置信度 high · 依据 README sha `478916165ab4` · [字段定义](../../DATASET.md)*

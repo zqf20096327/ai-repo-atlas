@@ -2,9 +2,9 @@
 
 ⭐ 14 · Rust · MIT · 推送 2026-12-27 · [GitHub](https://github.com/Cognilogical/NeuroStrata) · 个人维护
 
-**为 AI 编码代理提供统一记忆、任务与工作流的 MCP 系统**
+**给 AI 编码代理提供持久记忆、任务与工作流管理的 MCP 服务器**
 
-以单个 Rust 二进制与一个 MCP 接口运行的代理认知层：嵌入 LadybugDB 向量与属性图数据库、六语言 Tree-sitter AST 图、W3C RDF/SPARQL/SHACL 语义层、三种确定性检索面（HNSW 向量/Tantivy 全文/自研 BM25）、数字孪生状态版本化与二进制任务门禁。自动安装各 CLI 工具的插件与 git hooks，向子代理注入上下文，用 pre-push 任务门禁阻止未完成工作。安装需经 scripts/build.sh 编译，podman 沙箱为可选安全功能。
+以单一 Rust 二进制实现的 MCP 服务器，为编码代理提供六类能力：三检索面记忆（LadybugDB HNSW 向量、Tantivy 全文、自研 BM25）、六语言 Tree-sitter AST 软件图、W3C RDF/SPARQL/SHACL 语义层、带三重软锁的任务执行生命周期（快照强制、done 前知识提取、pre-push git 门禁）、子代理上下文自动注入，以及数字孪生与 rootless podman 沙箱预检。面向使用 OpenCode、Claude Code、Codex CLI 等编码代理的开发者，通过 scripts/build.sh 构建后由代理一句指令完成项目初始化。
 
 ## 筛选速览
 
@@ -20,17 +20,17 @@
 
 ## 能力要点
 
-- 一个 MCP 接口提供六类思考能力：记忆、结构、语义、执行、子代理、沙箱
-- 三种检索面（HNSW 向量、Tantivy 全文、自研 BM25）+ 1-2 跳图扩展
-- 三重软锁：零动作启动、完成强制记忆提取、pre-push 任务门禁
-- 为 OpenCode/Claude Code/Hermes/Codex CLI/Copilot CLI/OpenClaw 自动装插件
+- 三检索面记忆：HNSW 向量、Tantivy 全文、自研 BM25，互不融合
+- 六语言 AST 图与 SPARQL 1.1 精确查询，编辑前查询影响半径
+- 三重软锁任务门禁：含 pre-push 阻塞未完成任务
+- 为 OpenCode/Claude Code/Hermes/Codex CLI 等自动安装并注入子代理上下文插件
 
 ## 适用场景
 
 - 让编码代理跨会话记住规则、失败尝试与架构约束
-- 编辑前查询调用图与影响范围，避免破坏远端调用方
-- 用 git push 门禁阻止半成品任务被合入
-- 向子代理自动注入目标、规则与 AST 上下文
+- 在编辑代码前查询调用图与上下游影响范围
+- 用 git push 门禁强制任务收尾并沉淀经验
+- 多代理协作时自动向子代理传递任务上下文
 
 ## 场景标签
 
@@ -39,8 +39,8 @@
 ## 证据(README 行号)
 
 > L13: Through **one unified MCP interface**, NeuroStrata gives your coding agents **six distinct ways to think, remember,
-> L93: # 1. Build and install the single Rust binary (includes embedded LadybugDB + Tantivy + FastEmbed ONNX)
-> L58: - **Zero-Dependency Harness Interception:** Embedded plugins for **OpenCode**, **Claude Code**, **Hermes Agent**, *
+> L104: # 1. Build and install the single Rust binary (includes embedded LadybugDB + Tantivy + FastEmbed ONNX)
+> L120: 2. Auto-detects your active CLI/terminal harness (**OpenCode**, **Claude Code**, **Hermes**, **Codex CLI**, **GitH
 
 ## 星数曲线
 
@@ -56,4 +56,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-04 · 置信度 mid · 依据 README sha `2da4fd0ff82e` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-29 · 置信度 mid · 依据 README sha `72f361756051` · [字段定义](../../DATASET.md)*

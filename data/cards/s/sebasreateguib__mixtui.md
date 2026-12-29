@@ -2,9 +2,9 @@
 
 ⭐ 12 · Go · MIT · 推送 2026-12-20 · [GitHub](https://github.com/sebasreateguib/mixtui) · 个人维护
 
-**macOS 终端音乐播放器：管理 Apple Music/YouTube/电台并带 AI DJ 选歌**
+**macOS 终端播放器，AI DJ 从你的曲库编排歌单**
 
-用 Go 编写的 macOS 终端播放器，依赖系统 Music 应用（经 AppleScript 控制），提供三种模式：浏览与播放 Apple Music 曲库、在终端内搜索并观看最高 1080p 的 YouTube 视频（Kitty 图形协议）、收听 Radio Browser 的全球电台。可视化效果经 cava 读取系统音频驱动。Super DJ 功能通过本机已登录的 Claude Code 或 Codex CLI，根据对话请求从用户自有曲库中生成歌单。在 Ghostty 与 Kitty 下功能完整，安装需 Go 1.24+ 源码构建。
+用 Go 编写的 macOS 终端播放器，三种模式：通过 AppleScript 控制 Music 应用的 Apple Music 模式（曲库浏览、封面、歌词、可视化）、终端内搜索播放 YouTube 视频（最高 1080p，依赖 yt-dlp/ffmpeg）、以及来自 Radio Browser 的全球电台。Super DJ 功能通过本地已登录的 Claude Code 或 Codex，从用户自己的 Apple Music 曲库中选择歌曲生成歌单，AI 仅在用户请求时调用且无工具权限。仅在 macOS 可用，经 Ghostty 与 Kitty 测试。
 
 ## 筛选速览
 
@@ -16,30 +16,31 @@
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |
 | 安装摩擦 | `medium` | 含编译或系统依赖之一 |
-| 成熟度 | `idea` | |
+| 成熟度 | — | 结构信号不足 |
 
 ## 能力要点
 
-- Apple Music 曲库浏览、Up Next 队列管理与断点续播
-- YouTube 视频在终端内渲染（Ghostty/Kitty，最高 1080p）
-- Super DJ 用本地 Claude Code/Codex 从自有曲库生成歌单
-- cava 驱动的 9 种可视化样式与多主题
+- Apple Music/YouTube/电台三种模式，键位切换
+- Super DJ 通过 Claude Code 或 Codex 从本地曲库编排歌单，无需 API key
+- cava 驱动的 60fps 音频可视化（九种样式）与真实专辑封面/动画封面
+- 歌词来自 LRCLIB，支持同步歌词高亮
 
 ## 适用场景
 
-- 在终端里统一控制 Apple Music、YouTube 和网络电台
-- 用对话让 AI 从自己的曲库中挑歌组一套歌单
-- 边听歌边看可视化效果和同步歌词
+- 在终端里管理并播放本地 Apple Music 曲库
+- 让 AI 根据心情或年代从自己的曲库出歌单
+- 在 Ghostty/Kitty 里直接看 YouTube 音乐视频
+- 收听并收藏全球网络电台
 
 ## 场景标签
 
- · 领域:桌面工具/音乐播放
+ · 领域:音乐播放/桌面工具
 
 ## 证据(README 行号)
 
 > L7: A terminal player for macOS, built with Go, with three modes: **Apple Music**, to browse your library and control pl
-> L120: - **Uses the AI you already have** — Claude Code or Codex, with your own account and no API key. It asks which one
-> L134: - **macOS** with the **Music** app (controlled through AppleScript). There is no version for Linux or Windows
+> L129: - **Uses the AI you already have** — Claude Code or Codex, with your own account and no API key. It asks which one
+> L144: - **macOS**, whose **Music** app is controlled through AppleScript. There is no version for Linux or Windows. Appl
 
 ## 星数曲线
 
@@ -55,4 +56,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-19 · 置信度 high · 依据 README sha `6e0376f78f49` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-29 · 置信度 high · 依据 README sha `9328ac019bd7` · [字段定义](../../DATASET.md)*

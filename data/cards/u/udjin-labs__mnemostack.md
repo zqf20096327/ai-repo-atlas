@@ -2,9 +2,9 @@
 
 ⭐ 12 · Python · Apache-2.0 · 推送 2026-12-27 · [GitHub](https://github.com/udjin-labs/mnemostack) · 个人维护
 
-**为 AI agent 提供持久化混合记忆与检索后端**
+**面向 agent 与应用的自托管混合记忆检索后端**
 
-mnemostack 是一个自托管的 agent 记忆与检索层：摄取笔记、消息、文档或应用事件，通过向量、词法、时间与可选图检索的组合混合召回，支持 RRF 融合、重排序、token 预算、事实失效与 as_of 有效性读取，并提供服务密钥、租户隔离、配额与导出等运维控制。通过 Python SDK、CLI、HTTP API 与 MCP server 四种接口暴露同一后端；agent 集成自行决定何时捕获或召回上下文。3.0 起要求 Qdrant 1.20+ 并改为服务端 BM25。
+mnemostack 为跨会话保存上下文并提供检索证据：摄取笔记、消息、文档或应用事件后，用可配置的向量、词法、时间与可选图检索源生成融合排序结果，附带来源引用、失效与 as_of 有效性控制、逐阶段 trace 与降级标记。同一套记忆组件经 Python SDK、CLI、HTTP API 与 MCP server 四种接口暴露；服务端提供租户隔离、服务密钥鉴权、配额与计量等运维控制。部署依赖 Qdrant 1.20+，Memgraph 可选，README 未附安装命令于可见范围之外的部分不可断言。
 
 ## 筛选速览
 
@@ -20,26 +20,27 @@ mnemostack 是一个自托管的 agent 记忆与检索层：摄取笔记、消�
 
 ## 能力要点
 
-- 向量 + BM25 + 时间 + 可选图的混合检索，RRF 融合与重排序
-- 记忆生命周期控制：失效、有效区间、as_of 读取、引用解析
-- 四种接口：Python SDK、CLI、HTTP API、MCP server
-- 服务化运维：租户隔离、配额、计量、导出与下线
+- 向量 + BM25 + 时间 + 可选图的混合检索与 RRF 融合排序
+- Python SDK / CLI / HTTP API / MCP 四种接口共享同一记忆后端
+- 事实生命周期控制：失效标记、as_of 读取、来源引用解析
+- 服务运维能力：租户隔离、服务密钥、配额、计量与导出
 
 ## 适用场景
 
-- 让 agent 在重启后保留并检索跨会话上下文
-- 为多个应用或 agent 提供租户隔离的共享记忆服务
-- 基于文档做有出处的 RAG 回答
-- 对个人消息归档建立多客户端可查询的知识库
+- 让 agent 在重启后仍能检索此前摄取的上下文
+- 为多应用/多 agent 提供租户隔离的记忆服务
+- 对文档做基于检索证据的回答（RAG）
+- 个人档案库被多个客户端共享查询
 
 ## 场景标签
 
-`Agent 记忆` `RAG` `知识库管理` · 领域:Agent 开发
+`Agent 记忆` `RAG` · 领域:Agent 开发
 
 ## 证据(README 行号)
 
 > L12: The Python SDK, CLI, HTTP API, and MCP server are interfaces to the same memory and retrieval components. Agent int
-> L85: mnemostack is an independent memory and retrieval layer. You can embed its components in an application, expose the
+> L65: |MCP|An agent client needs memory tools in its existing tool protocol|MCP guide, host integrations|
+> L75: Your application or agent keeps its current working context. mnemostack keeps the corpus you explicitly ingest and 
 
 ## 星数曲线
 
@@ -55,4 +56,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-11-20 · 置信度 high · 依据 README sha `1e8e59ffff86` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-29 · 置信度 high · 依据 README sha `ad40bb10c95a` · [字段定义](../../DATASET.md)*

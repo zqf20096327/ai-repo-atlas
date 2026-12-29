@@ -2,9 +2,9 @@
 
 ⭐ 13 · Rust · MIT · 推送 2026-12-17 · [GitHub](https://github.com/clay-good/enklayve-ai) · 个人维护
 
-**本地运行 AI 模型的隐私文档问答桌面应用**
+**本地运行 AI 模型的桌面应用：对自有文档提问**
 
-基于 Tauri/Rust/React 的跨平台桌面应用：用户拖入 PDF、DOCX、TXT、MD 文档，由完全在本机运行的 AI 模型进行问答，可选联网搜索（仅发送问题、不发送文档）。数据加密存储于应用自身文件夹，无账号、无遥测、无 API key。首次运行时自动按硬件挑选并下载模型。提供 macOS/Windows/Linux 安装包，也可用 Rust 与 Node.js 20+ 从源码构建，MIT 许可。
+隐私优先的桌面应用，本地运行 LLM，对用户添加的 PDF、Word、Excel、文本、网页与文档照片提问，回答标注来源文件。可选开启联网搜索（仅发送问题），每个聊天独立管理文件与联网设置，支持密码锁定。无账户、无 API key、离线可用。首次启动按硬件推荐模型（下载约 1-9 GB）。提供 Mac/Windows/Linux 安装包，可从源码构建。
 
 ## 筛选速览
 
@@ -16,29 +16,29 @@
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |
 | 安装摩擦 | `low` | 无编译、无系统依赖或容器化 |
-| 成熟度 | — | 结构信号不足 |
+| 成熟度 | `idea` | |
 
 ## 能力要点
 
-- AI 模型 100% 本机运行，文档不离设备
-- 支持 PDF/DOCX/TXT/MD 文档问答，数据静态加密存储
-- 首次运行自动按硬件挑选并下载模型
-- 可选 web 搜索且仅上传问题文本
+- 本地运行模型，文件与对话留在本机，离线可用
+- 回答指向来源文件；可选联网搜索仅发送问题
+- 首次启动按硬件检测推荐并下载适配模型
+- 提供 macOS/Windows/Linux 安装包与源码构建方式
 
 ## 适用场景
 
-- 在不联网、不出本机的前提下问答自己的文档
-- 无账号无订阅地建立本地文档知识库对话
-- 对隐私敏感的笔记和文件做本地 AI 检索问答
+- 在本地对 PDF、Word、Excel 等文档集提问
+- 不上传云端的前提下与敏感资料对话
+- 需要离线使用、不注册账户的文档问答
 
 ## 场景标签
 
-`文档问答` `知识库管理` · 领域:知识与检索
+`文档问答` · 领域:知识与检索
 
 ## 证据(README 行号)
 
-> L11: Enklayve runs a capable AI model entirely on your own machine. Ask questions,
-> L13: search the web — your files never leave your device. Everything you do is saved
+> L3: **A private AI assistant that runs on your own computer.**
+> L13: - **Ask about your files.** Add PDFs, Word and Excel files, text, web pages, or photos of documents to a chat. Answ
 
 ## 星数曲线
 
@@ -54,4 +54,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-11-02 · 置信度 mid · 依据 README sha `3db7bcf23e00` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-29 · 置信度 high · 依据 README sha `4315ba99e111` · [字段定义](../../DATASET.md)*

@@ -2,9 +2,9 @@
 
 ⭐ 13 · Java · Apache-2.0 · 推送 2026-12-20 · [GitHub](https://github.com/raydac/nano-vllm-java) · 个人维护
 
-**供 Java 应用在 CPU 上本地运行预训练模型推理的库**
+**纯 Java 21+ 的 CPU 端 LLM 推理引擎库**
 
-以 Maven/Gradle 依赖形式发布的纯 Java 21+ 推理库：加载用户已有的模型文件（Hugging Face 目录、.gguf、ONNX、fastText bin）并在 CPU 上运行推理，全程留在 JVM 内、无 Python 进程与 PyTorch。支持聊天、句向量、语音转写、语音合成、语言标注、图像检测/分割/姿态/深度等任务，内置 RAG 问答与 Java 函数工具调用机制，附带交互式示例工程与模型下载脚本。不训练模型，单引擎一次执行一个调用。
+以 Maven 依赖形式发布的 Java 推理引擎：在 JVM 内加载本地模型文件并推理，无需 Python 进程、CUDA 或 PyTorch，仅 CPU 运行，不做训练。支持聊天、Java 函数工具调用、句向量、语音转写与合成、语言识别、图像检测/分割/深度估计，以及基于标签概率的决策接口（Jev）。模型格式接受 Hugging Face safetensors、.gguf 与 ONNX；单一 LLM 实例同一时刻只处理一个调用，并发需共享已加载的 LlmModel。
 
 ## 筛选速览
 
@@ -20,27 +20,27 @@
 
 ## 能力要点
 
-- 支持 Qwen3、Gemma 3、Llama、LFM2、BERT、Whisper、Piper、fastText、YOLO26 等模型家族
-- Jev 机制：基于 next-token 概率读取选项/是/否/打分类决策，不解析生成文本
-- 聊天轮次可调用注册的 Java 函数（工具调用，最多执行次数可配）
-- 内置 RAG：可引用用户磁盘上的笔记作答
+- JVM 内推理，无 Python/CUDA/PyTorch 依赖
+- 支持工具调用、RAG、嵌入、Whisper 转写、Piper 合成、YOLO26 检测等多种调用
+- 接受 safetensors、.gguf、ONNX、fastText 等模型文件
+- Jev 接口基于下一 token 概率返回选项及各选项概率
 
 ## 适用场景
 
-- 在 Java 应用里加一个本地小模型的聊天回复或句向量检索
-- 对 WAV 音频做本地语音转写或合成语音
-- 用 YOLO26 ONNX 在 JVM 内做目标检测/分割/姿态估计
-- 给固定选项列表的场景做带概率的决策输出
+- 在纯 Java 后端中本地运行 Qwen3/Llama 等模型做对话与工具调用
+- 为 Java 应用加入句子向量、语音转写与合成能力
+- 用 CPU 环境运行 YOLO26 做图像检测与深度估计
+- 对固定选项问题用 Jev 返回概率化决策结果
 
 ## 场景标签
 
-`RAG` `语音识别` `语音合成` `目标检测` · 领域:内容生成
+`推理引擎` `语音识别` · 领域:感知与多模态
 
 ## 证据(README 行号)
 
-> L11: A Java library that runs a pretrained model on the CPU and returns an answer. You add a Maven or Gradle dependency 
-> L13: It does not train models. It loads files you already have and runs inference.
-> L50: One `LLM` runs one call at a time. Share the loaded `LlmModel` across engines when calls should overlap. The rules 
+> L10: A Java library that loads a model you already have and runs it on the CPU. The call stays in the JVM: no Python pro
+> L27: Attach `com.igormaznitsa:nano-vllm-java:1.5.0` on JDK 21+. The calls start at Calls. Every other sample is under Sa
+> L49: `LlmModelFactory.make(path)` accepts a Hugging Face folder, a `.gguf` file, a YOLO26 `*.onnx`, or a fastText `*.bin
 
 ## 星数曲线
 
@@ -56,4 +56,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-11-18 · 置信度 high · 依据 README sha `e908814501b8` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-29 · 置信度 high · 依据 README sha `31a31866d1b6` · [字段定义](../../DATASET.md)*

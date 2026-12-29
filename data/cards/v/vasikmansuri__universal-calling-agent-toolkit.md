@@ -2,9 +2,9 @@
 
 ⭐ 13 · Python · Apache-2.0 · 推送 2026-12-19 · [GitHub](https://github.com/vasikmansuri/universal-calling-agent-toolkit) · 个人维护
 
-**语音通话 agent 的提供商中立工具包：电话适配、音频管线、邮箱捕获、STT 与 RAG**
+**为既有 AI 电话呼叫代理提供电话适配、音频管线、邮箱采集与 RAG 组件**
 
-面向已有 AI 通话 agent 开发者的工具库，提供 Twilio/Plivo/Telnyx/Vonage 电话适配器及 RTP/SIP、WebSocket、WAV 输入，统一音频管线（G.711 解码、重采样、可插拔降噪）、防误拼写的邮箱捕获、STT 转写事件整合（含 Deepgram 适配器）与带租户/ACL 控制的 RAG 组件。TypeScript 与 Python 双实现共享 JSON Schema 契约，声明零运行时依赖。尚未发布到 npm/PyPI，需从仓库安装；电话适配器为 fixture 测试，未对真实账户验证。
+一组 TypeScript + Python 双语言的组件库，位于电话服务与用户已有的语音代理之间：提供 Twilio/Plivo/Telnyx/Vonage 适配器及通用 WebSocket、RTP、WAV 输入，统一的音频管线（G.711 解码、重采样、20ms 分帧、可插拔降噪链），口述邮箱地址的结构化采集，STT 转写去重（含 Deepgram 实时适配器），以及带租户/ACL 校验和引用的 RAG 集成。零运行时依赖，通过 JSON Schema 契约保证两语言行为一致；尚未发布到 npm/PyPI，需从仓库构建。
 
 ## 筛选速览
 
@@ -20,21 +20,21 @@
 
 ## 能力要点
 
-- 4 家电话提供商适配器 + RTP/SIP/WebSocket/WAV 多种输入
-- TypeScript 与 Python 双实现共享 JSON Schema 契约与测试夹具
-- STT 转写整合（Deepgram 适配器）与安全 RAG（租户/ACL、引用、超时）
-- 邮箱捕获支持拼写、逐字母、拒绝后补录等状态机处理
+- 四种电话服务商适配器，外加通用 JSON WebSocket、RTP/SIP 与 WAV 批处理输入
+- 统一音频管线，STT 接收经处理的音频流
+- 邮箱口述地址采集，支持逐字母拼读与澄清追问
+- 带租户与 ACL 强制、引用的 RAG，可对接 LangChain/LlamaIndex
 
 ## 适用场景
 
-- 给已有的 LLM 语音通话 agent 接入电话提供商而不更换技术栈
-- 统一多家电话平台的音频处理与转写事件流
-- 在通话中可靠捕获并确认客户邮箱地址
-- 为语音 agent 添加带访问控制的 RAG 问答
+- 给已有电话语音代理接入统一的电话服务商适配层
+- 在呼叫流程中可靠采集来电者邮箱地址
+- 为电话音频搭建 STT 前处理与转写事件去重
+- 在多租户呼叫代理中加权限受控的 RAG 问答
 
 ## 场景标签
 
-`语音 Agent` `RAG` `语音识别` · 领域:对话与助手
+`Agent 框架` `RAG` `语音识别` · 领域:Agent 开发
 
 ## 证据(README 行号)
 
@@ -56,4 +56,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-10-31 · 置信度 mid · 依据 README sha `6c7f95e4f09f` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-29 · 置信度 mid · 依据 README sha `b544c1bd2994` · [字段定义](../../DATASET.md)*

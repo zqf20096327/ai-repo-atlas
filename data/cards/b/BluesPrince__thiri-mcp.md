@@ -1,10 +1,10 @@
 # BluesPrince/thiri-mcp
 
-⭐ 14 · JavaScript · NOASSERTION · 推送 2026-12-08 · [GitHub](https://github.com/BluesPrince/thiri-mcp) · [官网](https://mcp.thiri.ai) · 组织维护
+⭐ 14 · JavaScript · NOASSERTION · 推送 2026-12-08 · [GitHub](https://github.com/BluesPrince/thiri-mcp) · [官网](https://mcp.thiri.ai) · 个人维护
 
-**确定性音乐理论 MCP 服务器与 API：为 AI agent 提供和弦分析/重配**
+**为 AI 代理提供确定性音乐理论计算的 MCP 服务器与 API**
 
-面向 AI 构建者的托管式音乐理论 MCP 服务器与 REST API：基于音级集合理论（ℤ/12）的确定性引擎，提供和弦分析（根音/音质/罗马数字/和声功能）、和弦解析、多种排列法配 voicing 与声部进行评分、8 种技法重配和弦，以及自然语言乐队指挥（conduct_band）。支持 Claude/Cursor 等 MCP 客户端经托管连接器或 npx 本地接入，亦可直接调用 REST API。桌面端附加本地 conductor/composition MCP 二进制可服务端渲染音频。License 为 PolyForm Noncommercial 1.0.0，非商业免费。
+THIRI MCP 将确定性和弦理论引擎（基于 ℤ/12 的音级集合理论）封装为托管的 MCP 服务器和 REST API，供 Claude、Cursor 等 AI 代理调用。提供 5 个工具：和弦分析、罗马数字分析、voicing 生成与 voice-leading 评分、8 种技巧的重新和声化、自然语言乐队指挥生成 MIDI。核心卖点是结果计算得出而非 LLM 猜测（如 Coltrane changes 输出确定）。免费 API key 经 build.thiri.ai/keys 获取，托管方式免安装，也可通过 npx 本地运行；另有本地 conductor/composition 伴生 MCP 服务器支持服务端 Csound 渲染为 WAV。许可证为 PolyForm Noncommercial 1.0.0，仅限非商业使用。
 
 ## 筛选速览
 
@@ -20,25 +20,25 @@
 
 ## 能力要点
 
-- 确定性引擎输出罗马数字分析、拼写正确的和弦音与 voicing（每次结果一致）
-- reharmonize 提供 8 种重配技法（tritone_sub、coltrane_changes 等）
-- 托管连接器一键接入，或 npx 本地运行，另提供 5 个 REST 端点
-- 本地 conductor MCP 支持服务端 Csound 渲染 WAV 并本地播放
+- 5 个 MCP 工具：analyze_chord / resolve_chord / generate_voicing / reharmonize / conduct_band
+- reharmonize 支持 8 种技巧，包括 Coltrane changes、tritone sub、backdoor 等
+- 同一引擎提供 REST API（/v2/analyze 等五个端点），无需 MCP 即可用
+- 本地 conductor MCP 支持服务端渲染音频（v0.5.0 起无需本地装 Csound）
 
 ## 适用场景
 
-- 让 Claude/Cursor 等 agent 准确分析爵士和弦进行与罗马数字
-- 对生成器（如 Suno/Udio）输出的和弦做确定性校验与重配
-- 通过对话指挥虚拟乐队并渲染音频
+- 让 Claude/Cursor 代理分析和弦进行并输出罗马数字和声分析
+- 对 Suno/Udio 等生成结果做和弦校验与重新和声化
+- 通过自然语言指挥生成乐队编排与 MIDI/Audio
 
 ## 场景标签
 
- · 领域:音乐/Agent 工具
+ · 领域:音乐/创意工具
 
 ## 证据(README 行号)
 
-> L10: **Give your AI real music theory.** THIRI is the deterministic **music theory MCP server + API** for AI builders — 
-> L12: LLMs hallucinate music theory: wrong notes, fake roman numerals, voicings that don't voice-lead. THIRI is a **deter
+> L12: **Give your AI real music theory.** THIRI is the deterministic **music theory MCP server + API** for AI builders — 
+> L14: LLMs hallucinate music theory: wrong notes, fake roman numerals, voicings that don't voice-lead. THIRI is a **deter
 
 ## 星数曲线
 
@@ -54,4 +54,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-11-01 · 置信度 high · 依据 README sha `3878f681fbe8` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-29 · 置信度 high · 依据 README sha `23b644c88cc7` · [字段定义](../../DATASET.md)*

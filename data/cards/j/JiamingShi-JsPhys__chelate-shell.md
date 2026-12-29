@@ -1,10 +1,10 @@
 # JiamingShi-JsPhys/chelate-shell
 
-⭐ 13 · Python · MIT · 推送 2026-12-02 · [GitHub](https://github.com/JiamingShi-JsPhys/chelate-shell) · 个人维护 · 中文 README
+⭐ 13 · Python · MIT · 推送 2026-12-02 · [GitHub](https://github.com/JiamingShi-JsPhys/chelate-shell) · 个人维护
 
-**把 25 个本地 agent 技能编排为确定性流水线的研究/工程插件**
+**把本地 agent 技能编排为确定性流水线的插件（25 个技能）**
 
-以插件形式安装到 Claude Code、Codex、Cursor 等 agent 宿主的一套技能集合与编排器：25 个技能各自实现具体算法（SymPy 公式校验、RDKit 化学配平、R 统计、OpenCV 视频跟踪、scikit-learn 数据审计等），core/router.py 按固定阶段顺序路由，每次调用写入带类型的 gate 结果，首个 FAIL 停止流水线。唯一的不可逆步骤（process/ 提升到 results/）需人工审批，签名密钥存于工作区之外。MIT 许可，Python 3.10+。
+以单个插件形式分发 25 个科研与工程技能，由 core/router.py 按固定阶段顺序路由，每次调用写入带类型的 gate 结果，首个 FAIL 终止流水线；唯一不可逆步骤（将 process/ 提升到 results/）需要人工针对具体清单签发的批准，密钥存于工作区之外。技能算法在代码中实现（SymPy/pint/RDKit/R/scikit-learn/OpenCV 等，为可选依赖）。面向使用 Claude Code、Codex 等宿主的科研与工程用户，支持聊天命令、注册 subagent 和无头 CLI 三种使用方式。
 
 ## 筛选速览
 
@@ -20,26 +20,26 @@
 
 ## 能力要点
 
-- 25 个技能按确定性阶段顺序路由，同一输入产生同一计划
-- 每次调用写入 gate 结果，首个 FAIL 终止并锁定 process/
-- 提升到 results/ 需绑定 SHA-256 与 15 分钟有效期的人工审批
-- 支持聊天框 / 命令行 / 双注册子 agent 三种调用方式
+- 25 个技能按固定阶段顺序确定性路由，同输入产出同计划
+- 每次调用写入 GateResult，首个 FAIL 停止流水线并锁定 process/
+- 不可逆的提升步骤需人工签发的批准，签名密钥在工作区之外
+- 以插件形式安装到 Claude Code、Codex、dsh、CodeBuddy 等宿主
 
 ## 适用场景
 
-- 为科研写作流程串联公式校验、文献审计与 LaTeX 导出
-- 在 CI 中以无头模式批量运行数据画像与图表生成
-- 需要每次调用留痕、失败即停的可审计 agent 工作流
+- 校验公式与单位、审核 DOI 与文献引用一致性
+- 检测标注数据集的泄漏与标签错误
+- 把图表、报告组装为可编译的 LaTeX 输出
+- 在 CI 或脚本中无头运行科研辅助流水线
 
 ## 场景标签
 
-`工作流自动化` `科研工具` · 领域:效率与自动化
+`科研工具` `工作流自动化` · 领域:效率与自动化
 
 ## 证据(README 行号)
 
-> L5: Each skill solves a single problem. The hard part is what runs first, and where the output lands — Chelate Shell put
-> L20: - **The orchestrator guarantees what a lone skill cannot.** `core/router.py` breaks the task down, enforces the fou
-> L46: Claude Code, Codex, dsh and CodeBuddy install with a one-line plugin command; Cursor, Windsurf, Cline, Continue, Ro
+> L26: - **The orchestrator does the part a single skill cannot.** `core/router.py` breaks the task down, enforces the fou
+> L52: Claude Code, Codex, dsh and CodeBuddy install with a one-line plugin command; Cursor, Windsurf, Cline, Continue, Ro
 
 ## 星数曲线
 
@@ -55,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-11-19 · 置信度 high · 依据 README sha `b5d3c09d46eb` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-29 · 置信度 high · 依据 README sha `107a43ab1ccd` · [字段定义](../../DATASET.md)*

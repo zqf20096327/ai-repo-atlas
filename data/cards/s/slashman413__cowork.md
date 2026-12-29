@@ -2,9 +2,9 @@
 
 ⭐ 12 · TypeScript · MIT · 推送 2026-12-27 · [GitHub](https://github.com/slashman413/cowork) · [官网](https://slashmantools.us/) · 个人维护
 
-**给多 agent CLI 用户的自托管任务队列与 MCP 控制面**
+**自托管多 agent 任务队列与 MCP 控制平面，统一分发编码 agent 任务**
 
-自托管的 MCP 服务器与 Web 仪表盘，把 Claude Code、Codex、Gemini CLI、Hermes 等编码 agent 接入统一任务收件箱。核心机制包括配额超限时按链自动移交任务的 fallback 路由、远程机器通过 remote-agent-client 认领任务的集群模式、纯 JSON/Markdown 磁盘存储（无数据库），以及 285+ 内置角色 persona 与按部门的路由。仪表盘提供 CPU/GPU/内存遥测、任务卡片、日历例程与工件下载。MIT 许可，声明与 Anthropic 无关联。
+自托管 MCP 服务器加 Web 仪表盘，将 Claude Code、Codex、Gemini CLI、Hermes 等编码 agent 接入统一任务收件箱。核心机制：任务以 JSON/Markdown 文件存储（无数据库），dispatcher 按两级路由（部门→persona）沿 agent fallback 链执行，配额耗尽时原子交接给下一 agent 并保留状态。支持远程 worker 机器认领任务、285+ 内置专家 persona、CPU/GPU/内存遥测仪表盘。提供 Docker 镜像与源码脚本两种部署方式；另有 US$19/月的可选 Pro 模板层。
 
 ## 筛选速览
 
@@ -16,21 +16,21 @@
 | 模型依赖 | local-ok | 支持本地模型 |
 | 硬件要求 | — | 无带数字的原话,不猜 |
 | 安装摩擦 | `low` | 无编译、无系统依赖或容器化 |
-| 成熟度 | — | 结构信号不足 |
+| 成熟度 | `idea` | |
 
 ## 能力要点
 
-- 配额/限流超限时按 fallback chain 自动移交任务（如 Claude Code→Hermes→Gemini→Ollama）
+- agent fallback 链：配额/限流时保留状态并原子交接下一 agent
 - 零数据库存储：纯 JSON 与 Markdown 文件
-- 一行命令接入远程机器作 worker，任务认领为原子操作
 - 285+ 内置专家 persona，覆盖 19 个部门路由
+- 一条命令接入远程 worker 机器组成集群
 
 ## 适用场景
 
-- Claude Code 配额用尽后任务自动落到其他 agent 不丢上下文
-- 把多台电脑的 GPU/模型组成本地 agent 车队
-- 用 Web 仪表盘统一查看任务、worker 状态与硬件遥测
-- 通过日历与 Recipes 管理定时与重复任务
+- 多个编码 CLI agent 之间统一分发与排队开发任务
+- API 限流时自动切换到备用 agent 而不丢失任务上下文
+- 用多台机器（笔记本/Mac Studio/云主机）组成远程执行集群
+- 通过仪表盘监控 agent 运行状态与硬件指标
 
 ## 场景标签
 
@@ -38,9 +38,9 @@
 
 ## 证据(README 行号)
 
-> L36: **Cowork solves this in one command.** It is an open-source control plane that connects all your coding agents into
-> L4: **Self-hosted MCP server & Web Dashboard with auto-fallback chains, remote fleet execution, and zero-database storag
-> L120: One self-hosted **Cowork hub** (MCP server + dark web dashboard + task inbox, plain
+> L89: **Cowork solves this in one command.** It is an open-source control plane that connects all your coding agents into
+> L91: - 🔀 **Smart Fallback Chains:** Route tasks from Claude Code ➔ Hermes ➔ Gemini ➔ Ollama. When an API limits out, Cow
+> L157: One self-hosted **Cowork hub** (MCP server + dark web dashboard + task inbox, plain
 
 ## 星数曲线
 
@@ -56,4 +56,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-03 · 置信度 high · 依据 README sha `cb5bda352c25` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-29 · 置信度 high · 依据 README sha `01d39943764d` · [字段定义](../../DATASET.md)*

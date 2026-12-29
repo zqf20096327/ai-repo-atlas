@@ -2,9 +2,9 @@
 
 ⭐ 13 · Cuda · MIT · 推送 2026-12-26 · [GitHub](https://github.com/ken2425pm/mi-scream) · 个人维护
 
-**在 AMD MI-25/MI-50 旧卡上运行 MoE 大模型的双卡分片推理引擎**
+**在 AMD MI-25/MI-50 老卡上双卡分片运行 MoE 大模型的推理引擎**
 
-Scream-P100 双卡分片引擎的 HIP 移植：每层拆分到两张卡、专家权重驻留 HBM、跨卡求和经 pinned host memory 完成，使 2017 年的 AMD 服务器卡能运行 Qwen4-35B-A3B 与 Flash-Next 177B。README 给出 2x MI-25 的吞吐与功耗实测数据、GSM8K/MMLU 正确性对照（与 llama.cpp 同卡同量化对比），并附内核耗时分析。gfx900 路径已验证，gfx906 为计划目标；每几何参数对应一个二进制，需从源码构建。
+Scream-P100 双卡分片引擎向 AMD Instinct MI-25 (gfx900) 的 HIP 移植版：每层拆分到两张卡、专家权重驻留 HBM、跨卡求和经 pinned 主存完成。当前在 2× MI-25 16 GB 上以 125/150 W 功耗墙运行 Qwen4-35B-A3B 与 Qwen3.8 Flash-Next 177B 两个模型（27B 几何未支持），附带完整的 prefill 测量协议、GSM8K/MMLU 正确性评分和内核级性能剖析文档。状态标注为实验性，仅在一台机器上验证。
 
 ## 筛选速览
 
@@ -16,20 +16,20 @@ Scream-P100 双卡分片引擎的 HIP 移植：每层拆分到两张卡、专家
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |
 | 安装摩擦 | `medium` | 含编译或系统依赖之一 |
-| 成熟度 | — | 结构信号不足 |
+| 成熟度 | `idea` | |
 
 ## 能力要点
 
-- 双卡分片 MoE 引擎：层拆分+专家驻留 HBM+pinned host 内存求和
-- 2x MI-25 实测 Qwen4-35B-A3B decode 79.3 tok/s @ 125 W
-- 基于 500 题 GSM8K 与 MMLU 数据集的正确性对照与内核耗时剖析
-- AMD 相关改动隔离于 FNX_HIP，上游 CUDA/P100 构建保持不变
+- 双卡分片 MoE：每层跨两张卡、专家驻留 HBM、pinned 主存汇合
+- 仅支持两个模型：Qwen4-35B-A3B（Q35=1）与 Flash-Next（Q35=0）
+- 附 NIAH 标准 prompt 的 prefill 测量协议与 125 W 阶梯数据（4k–524k）
+- 以数据集 key 全量 500 题 GSM8K/MMLU 评分并与 llama.cpp 对照
 
 ## 适用场景
 
-- 手头有 MI-25/MI-50 旧卡想本地跑 MoE 大模型
-- 对旧代 AMD 卡上的推理吞吐与功耗做调优实验
-- 需要与 llama.cpp 同条件对照验证模型输出正确性
+- 在二手 MI-25/MI-50 服务器卡上本地运行 35B 级 MoE 模型
+- 对 ROCm 官方支持边缘化的 gfx900/gfx906 卡做 LLM 推理
+- 在受限功耗墙下复现并核对引擎的吞吐与正确性基准
 
 ## 场景标签
 
@@ -38,8 +38,8 @@ Scream-P100 双卡分片引擎的 HIP 移植：每层拆分到两张卡、专家
 ## 证据(README 行号)
 
 > L3: **Scream's split MoE engine for AMD Radeon Instinct MI-25 (gfx900) and MI-50 (gfx906).**
-> L5: A HIP port of Scream-P100's two-card split engine: every layer split
 > L6: across two cards, the experts resident in HBM, the cards' sums meeting in pinned host memory. It runs
+> L79: - **gfx900 (MI-25): verified.** Two MI-25 16 GB, TheRock ROCm 10.3, on PER720.
 
 ## 星数曲线
 
@@ -55,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-11 · 置信度 high · 依据 README sha `623b9bafc117` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-29 · 置信度 high · 依据 README sha `7f20915c4e5b` · [字段定义](../../DATASET.md)*

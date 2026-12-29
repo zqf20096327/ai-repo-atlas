@@ -2,17 +2,17 @@
 
 ⭐ 13 · Rust · MIT · 推送 2026-12-11 · [GitHub](https://github.com/Anon4You/Laudacode) · [官网](https://termuxvoid.github.io/tool.html?name=laudacode) · 个人维护
 
-**面向终端的 Rust 编码代理，专为 Termux/Android 优化**
+**为 Android Termux 打造的轻量终端 AI 编码代理**
 
-以单个 Rust 二进制分发的终端编码代理：读取/编辑/搜索代码、运行命令、查询语言服务器、抓取网页，全部改动经可配置审批规则约束。无 Node.js 运行时与 OpenSSL 依赖，走 rustls，连接任意 OpenAI 兼容 API，内置免密钥预设。支持三种审批模式、逐工具权限、工作区越界防护、多轮回滚、MCP/LSP 集成与 JSONL 结构化日志。提供 TUI、exec 单任务模式与 JSON 事件输出，覆盖 Termux/Android、Linux 与 macOS。
+Rust 编写的终端原生 AI 编码代理，Android 优先，单个约 7 MB 二进制，不依赖 Node.js、Electron 与 OpenSSL。支持多步工具循环、并行只读调用、文件编辑、grep/glob 搜索、shell 命令、web 搜索、Git、五个专家子代理、MCP 工具与 LSP 诊断。安全方面提供 PLAN/BUILD/FULL AUTO 三种审批模式、工具级 glob 规则、文件夹信任与 token/成本预算。通过 TermuxVoid 仓库 pkg 安装或安装脚本部署，Linux 有预编译二进制，macOS 需从源码构建（Rust 1.75+）。默认 keyless aitopia 预设即可开跑，可用 OpenAI 兼容环境变量接入自选供应商。
 
 ## 筛选速览
 
 | 维度 | 判定 | 备注 |
 |---|---|---|
-| AI 角色 | `ai-native` | 本体是模型或模型工具 |
+| AI 角色 | `ai-ecosystem` | LLM/agent 周边工具 |
 | 许可风险 | `permissive` | MIT |
-| 部署形态 | `library` | 以包/库形式分发 |
+| 部署形态 | `None` |  |
 | 模型依赖 | local-ok | 支持本地模型 |
 | 硬件要求 | — | 无带数字的原话,不猜 |
 | 安装摩擦 | `medium` | 含编译或系统依赖之一 |
@@ -20,16 +20,16 @@
 
 ## 能力要点
 
-- 三档审批模式（suggest/auto-edit/full-auto）与逐工具 glob 权限规则
-- 接入任意 stdio MCP 服务器与 LSP 语言服务器
-- 子代理机制：planner/researcher/coder/reviewer/tester 隔离上下文分工
-- 免密钥预设 powerbrain 与 aitopia，装完即可用
+- 单个约 7 MB Rust 二进制，无 Node.js 与 OpenSSL
+- 多步工具循环与 planner/researcher/coder/reviewer/tester 子代理
+- PLAN/BUILD/FULL AUTO 三级审批与 per-tool allow/ask/deny 规则
+- MCP 工具、LSP 诊断、会话检查点/分支/恢复
 
 ## 适用场景
 
-- 在 Android/Termux 上进行终端内 AI 辅助编码
-- 对文件编辑和 shell 命令执行保留人工审批的代码生成流程
-- 通过 MCP 扩展工具并集成自有语言服务器诊断
+- 在 Android 手机 Termux 上直接跑 AI 编码会话
+- 手机或桌面对项目做架构讲解、修测试、提交评审
+- 接入自有 OpenAI 兼容供应商（OpenRouter/Ollama 等）在终端写代码
 
 ## 场景标签
 
@@ -37,9 +37,9 @@
 
 ## 证据(README 行号)
 
-> L3: **A terminal-native AI coding agent built in Rust.**
-> L17: Laudacode is a coding agent that runs entirely in your terminal. It reads the
-> L22: It is distributed as a single Rust binary. There is no Node.js runtime, no
+> L5: **A tiny, fast AI coding agent for Termux on Android.**
+> L25: Laudacode is a terminal-native AI coding agent built for **Termux on Android**.
+> L132: OpenRouter, OpenAI, Groq, DeepSeek, Together, Mistral, xAI, Ollama, LM Studio,
 
 ## 星数曲线
 
@@ -55,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-07 · 置信度 high · 依据 README sha `e80d92257c04` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-29 · 置信度 high · 依据 README sha `bee34802ed94` · [字段定义](../../DATASET.md)*

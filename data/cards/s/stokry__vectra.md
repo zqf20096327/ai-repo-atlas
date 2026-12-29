@@ -2,9 +2,9 @@
 
 ⭐ 13 · Ruby · MIT · 推送 2026-11-03 · [GitHub](https://github.com/stokry/vectra) · [官网](https://vectra-docs.netlify.app/) · 个人维护
 
-**统一 Ruby 向量数据库客户端：一次编写，多后端切换**
+**向量数据库的统一 Ruby 客户端：一次编写切换后端**
 
-面向 Ruby/Rails 开发者的向量数据库统一客户端库，以 gem（vectra-client）发布。支持 Pinecone、Qdrant、Weaviate、pgvector 四种后端及内存测试后端，提供统一 API 的 upsert/查询/混合检索。内置中间件系统（重试、限流、PII 脱敏、成本追踪等）与 7 种生产模式（熔断、连接池、缓存、健康检查），并通过 ActiveRecord 集成、Rails 生成器与向量迁移工具降低接入成本。要求 Ruby 3.2+。
+面向 Ruby/Rails 开发者的向量数据库客户端，提供统一 API 覆盖 Pinecone、Qdrant、Weaviate、pgvector 与内存后端，一行配置即可切换。内置断路器、限流、指数退避重试、连接池、LRU 缓存与四套可观测性后端；提供 ActiveRecord `has_vector` DSL、`vectra:index` 生成器、跨提供商标迁移工具与 Rack 风格中间件系统（含日志、PII 脱敏、成本追踪）。要求 Ruby 3.2+，通过 Gem 安装。
 
 ## 筛选速览
 
@@ -20,27 +20,26 @@
 
 ## 能力要点
 
-- 统一 API 覆盖 Pinecone/Qdrant/Weaviate/pgvector 四种后端
-- Rack 风格中间件系统（Logging/Retry/PIIRedaction/CostTracker 等 7 种内置）
-- ActiveRecord `has_vector` DSL 与 `rails generate vectra:index` 生成器
-- 向量跨后端迁移工具与混合检索（语义+关键词）
+- 统一 API 覆盖 5 个向量库后端，一行切换
+- Rails ActiveRecord 集成与 `vectra:index` 生成器
+- 内置断路器、限流、重试、缓存等可靠性模式
+- Rack 风格中间件系统（日志/重试/PII 脱敏/成本追踪）
 
 ## 适用场景
 
-- Rails 应用为模型添加向量检索与语义搜索
-- 在不同向量数据库后端之间迁移而无需重写业务代码
-- 构建 RAG 聊天机器人时做上下文检索
-- 多租户 SaaS 中按命名空间隔离向量数据
+- Rails 应用中为模型添加向量检索能力
+- 跨向量数据库复制与迁移数据
+- 电商语义搜索与 RAG 上下文检索场景接入向量库
 
 ## 场景标签
 
-`向量数据库` `语义搜索` · 领域:知识与检索
+`向量数据库` · 领域:知识与检索
 
 ## 证据(README 行号)
 
 > L18:  A unified Ruby client for vector databases.
-> L25: |Provider|Type|Status|
-> L72: - **🔌 Provider Agnostic** - Switch between 5 providers with one line change
+> L23: ## Supported Providers
+> L76: - **🏗️ Rails Ready** - ActiveRecord integration with `has_vector` DSL
 
 ## 星数曲线
 
@@ -56,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-10-31 · 置信度 high · 依据 README sha `766cf74ab1d6` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-29 · 置信度 high · 依据 README sha `5c61baf45a4a` · [字段定义](../../DATASET.md)*

@@ -2,9 +2,9 @@
 
 ⭐ 13 · TypeScript · MIT · 推送 2026-12-26 · [GitHub](https://github.com/ttpears/gitlab-mcp) · [官网](https://www.npmjs.com/package/@ttpears/gitlab-mcp-server) · 个人维护
 
-**社区版 GitLab MCP Server：让 MCP 客户端操作任意 GitLab 版本**
+**连接 AI 客户端与 GitLab 的 MCP 服务器，提供搜索/读仓/MR 等工具**
 
-面向 GitLab 的社区 MCP 服务器，支持 Free/Premium/Ultimate 各版本，无需 GitLab Duo。以 PAT 认证，提供 stdio 与 streamable HTTP 两种传输；支持 Claude Code、Claude Desktop、LibreChat 等客户端接入。提供约 40 个工具：项目/Issue/MR 搜索与读写、CI/CD 流水线管理、GraphQL schema 内省与自定义查询、仓库浏览、时间跟踪、成就管理等。部署形式包括 npx、npm 全局安装、MCPB 安装包与 Docker 容器；多用户场景支持服务账号只读、严格按用户 PAT、以及代理式 OAuth 2.1（RFC 9728/8414/7591，dual-PKCE）。
+社区维护的 Model Context Protocol 服务器，让 AI 客户端搜索 GitLab 项目/群组/用户/issue/MR、浏览仓库与代码、审阅合并请求及其 CI 结果、创建和更新 issue、汇总团队活动。支持 GitLab.com 与自托管 GitLab，通过 stdio 与 Streamable HTTP 两种方式运行；暴露 72 个工具与 9 个工作流 prompt，支持 GraphQL schema 能力发现、每请求用户凭据（PAT/OAuth）与共享回退 token 两种凭据模式。需 Node.js 22+，独立于 GitLab Inc.，不要求 GitLab Duo。
 
 ## 筛选速览
 
@@ -20,25 +20,25 @@
 
 ## 能力要点
 
-- 支持 Free/Premium/Ultimate 全部 GitLab 版本，无需 Duo
-- GraphQL schema 内省与自定义查询（execute_custom_query）
-- stdio + streamable HTTP 传输，PAT/服务账号/逐用户 PAT/代理 OAuth 2.1 多种认证模式
-- 覆盖搜索、Issue/MR 读写、CI/CD、时间跟踪、成就管理等约 40 个工具
+- 暴露 72 个工具与 9 个工作流 prompt
+- 支持 stdio 与 Streamable HTTP 两种传输方式
+- 支持 GitLab.com 与自托管实例，任意 GitLab 版本层级可用
+- GraphQL schema 能力发现（get_available_queries/get_type_fields）
 
 ## 适用场景
 
-- 在 Claude Code 等 IDE 中用 AI 操作 GitLab 仓库与 Issue/MR
-- LibreChat 团队部署：服务账号只读 + 用户自带 PAT 写入
-- 公开托管实例下让用户以自身 GitLab 身份经 OAuth 免配置 token 接入
+- 在 Claude Code/LibreChat 等客户端中用自然语言检索和审阅 GitLab 仓库与 MR
+- 让 AI 客户端协助分诊和更新 issue
+- 汇总群组活动与代码评审瓶颈
 
 ## 场景标签
 
- · 领域:开发者工具/MCP 服务器
+`代码审查` · 领域:编码与开发
 
 ## 证据(README 行号)
 
-> L11: A community MCP server for GitLab — works with **any GitLab tier** (Free, Premium, Ultimate), no GitLab Duo require
-> L21: |You're running|Go to|
+> L7: A community Model Context Protocol server that lets AI clients search GitLab, read repositories, review merge reques
+> L53: The server exposes **72 tools** and **9 workflow prompts**. The tool reference lists every tool, its input paramete
 
 ## 星数曲线
 
@@ -54,4 +54,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-10-31 · 置信度 high · 依据 README sha `f25a48b453f3` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-29 · 置信度 high · 依据 README sha `49394044aab4` · [字段定义](../../DATASET.md)*

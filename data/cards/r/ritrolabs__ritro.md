@@ -1,10 +1,10 @@
 # ritrolabs/ritro
 
-⭐ 13 · TypeScript · AGPL-3.0 · 推送 2026-12-17 · [GitHub](https://github.com/ritrolabs/ritro) · [官网](https://ritro.vercel.app) · 组织维护
+⭐ 13 · TypeScript · AGPL-3.0 · 推送 2026-12-17 · [GitHub](https://github.com/ritrolabs/ritro) · [官网](https://ritro.vercel.app) · 个人维护
 
-**个人书签归档工具：AI 自动打标签并每日回送旧收藏**
+**个人链接存档工具：AI 自动打标签并定时把存档推回给你**
 
-面向个人用户的全栈书签管理应用：通过网站、Chrome 扩展或 bookmarklet 一键保存链接，系统读取页面标题、描述与预览图，异步调用 Gemini 生成 3-5 个标签，支持集合整理与跨标题/描述/标签的搜索。每日定时任务将最多 5 条历史收藏邮件回送给用户，仪表盘提供随机取回功能。技术栈为 Next.js 16 + Supabase/PostgreSQL + Upstash 队列，部署于 Vercel。可在线使用，也可本地运行（需 Node.js 20+、Supabase、Gemini API key、Upstash Redis），AGPL-3.0 许可，支持 JSON 导出与账号删除。
+面向个人用户的链接存档服务：保存即返回、读取页面标题/描述/预览图后由 Gemini 异步添加 3-5 个标签，支持标签/集合筛选与全文搜索；核心回访机制是每日邮件推送最多 5 条存档与随机 Surprise me。技术栈为 Next.js+Supabase Postgres+QStash 队列+Resend 邮件，托管在 Vercel；提供 Chrome 扩展（暂需 Load unpacked）与 bookmarklet。安全机制含链接公网校验、重定向复查、行级安全与签名回调。
 
 ## 筛选速览
 
@@ -20,16 +20,16 @@
 
 ## 能力要点
 
-- 保存后由 Gemini 生成 3-5 个标签，经 QStash 队列异步处理并带重试与补打标签任务
-- 每日 08:00 定时邮件回送最多 5 条历史收藏，另有随机取回功能
-- Chrome 扩展（Alt+Shift+S 快捷键）、bookmarklet 与网站三种保存入口
-- 保存前校验链接为公网地址（含重定向复查），行级安全策略隔离数据
+- 保存与 AI 打标签异步解耦，保存即时完成不等待 AI
+- Gemini 生成 3-5 个标签，失败任务经 QStash 重试与每日补队
+- 每日邮件摘要推送最多 5 条存档，支持 JSON 全量导出
+- 链接保存前做公网校验、重定向逐跳复查并拒绝私有 IP
 
 ## 适用场景
 
-- 把想回头看的链接一键存档，不依赖手动整理
-- 每天收邮件重温被遗忘的收藏
-- 按记得的关键词或标签/集合筛选查找旧链接
+- 保存稍后想读的链接并自动归类打标
+- 每天通过邮件回顾积压存档、找回遗忘内容
+- 跨浏览器（扩展/bookmarklet）一键收藏当前页面
 
 ## 场景标签
 
@@ -37,7 +37,8 @@
 
 ## 证据(README 行号)
 
-> L22: - **It files itself.** Ritro reads each page's title, description and preview image, and a few seconds later Gemini
+> L6: Save in a second, let AI tag it, and Ritro brings it back once you've forgotten it.
+> L18: Most bookmarks are saved once and never opened again. Ritro is built around the part other tools leave out: **getti
 > L96: Without them, bookmarks still save; they just don't get AI tags.
 
 ## 星数曲线
@@ -54,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-11-01 · 置信度 high · 依据 README sha `44b2ca6450c3` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-29 · 置信度 high · 依据 README sha `aa1e15e0ed84` · [字段定义](../../DATASET.md)*

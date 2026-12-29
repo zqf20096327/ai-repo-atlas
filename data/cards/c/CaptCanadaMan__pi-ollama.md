@@ -2,9 +2,9 @@
 
 ⭐ 14 · TypeScript · MIT · 推送 2026-12-13 · [GitHub](https://github.com/CaptCanadaMan/pi-ollama) · 个人维护
 
-**为 pi 编码代理提供 Ollama 本地模型原生接入的扩展**
+**为 pi 编码代理提供 Ollama 本地模型的一等接入扩展**
 
-pi-ollama 是 pi coding agent 的 TypeScript 扩展，直接对接 Ollama 原生 /api/chat API 并自行构建请求，弥补 pi 内置 Ollama 路由（经 OpenAI 兼容端点）无法传递部分设置的问题。功能包括：每请求携带 num_ctx 上下文长度并可会话内修改、禁用 Ollama 静默截断历史并在溢出时让 pi 压缩重试、按模型控制的 thinking 级别、会话启动预热以缩短首轮响应、自动拉起本地 Ollama 进程、保留模型采样默认值、远程 Ollama 代理的 API key 支持，以及流式失败防护与 tok/s 遥测。提供 9 个 slash 命令与多个环境变量，需 Ollama 0.12.5+ 才能生效截断控制。
+以 pi 扩展形式运行的 Ollama 原生 provider：直连 Ollama /api/chat，处理流式输出、工具调用、num_ctx 上下文管理与溢出报告、模型级 thinking 控制、模型预加载与驻留策略，以及 tokens/秒遥测。面向在自己硬件上通过 pi 编码代理运行本地/自托管模型的用户，无需修改 pi 核心。依赖 pi、Ollama 0.12.5+（溢出检测）与 Node.js 22.19+；不负责下载模型或配置 GPU。
 
 ## 筛选速览
 
@@ -12,11 +12,11 @@ pi-ollama 是 pi coding agent 的 TypeScript 扩展，直接对接 Ollama 原生
 |---|---|---|
 | AI 角色 | `ai-ecosystem` | LLM/agent 周边工具 |
 | 许可风险 | `permissive` | MIT |
-| 部署形态 | `library` | 以包/库形式分发 |
+| 部署形态 | `None` |  |
 | 模型依赖 | local-ok | 支持本地模型 |
 | 硬件要求 | — | 无带数字的原话,不猜 |
 | 安装摩擦 | `low` | 无编译、无系统依赖或容器化 |
-| 成熟度 | `idea` | |
+| 成熟度 | — | 结构信号不足 |
 
 ## 动量与使用信号
 
@@ -24,25 +24,25 @@ pi-ollama 是 pi coding agent 的 TypeScript 扩展，直接对接 Ollama 原生
 
 ## 能力要点
 
-- 每请求发送 num_ctx，上下文长度可控且与 pi 计数一致
-- truncate: false 禁止 Ollama 静默丢弃历史，溢出时报错并触发 pi 压缩
-- 会话预热使首轮响应从约 57 秒降至 3 秒（12B 模型实测）
-- 9 个 slash 命令与 10 个环境变量用于配置与遥测
+- 直连 Ollama 原生 /api/chat，支持流式与工具调用
+- 每请求显式 num_ctx，0.12.5+ 可检测上下文溢出而非静默丢弃
+- 模型感知 thinking 控制与后台 warm-up 预加载
+-  tokens/秒遥测与命名服务器、bearer-token 自托管配置
 
 ## 适用场景
 
-- 在 pi 编码代理中使用 Ollama 本地模型并精确控制上下文窗口
-- 本地/远程 Ollama 服务器的工具调用与流式调试
-- 长时间会话中避免历史被静默截断导致模型失忆
+- 让 pi 编码代理通过本地 Ollama 模型运行工具调用任务
+- 在自托管 Ollama 服务器上管理多模型与上下文长度
+- 排查本地编码代理的流式失败与上下文溢出问题
 
 ## 场景标签
 
- · 领域:LLM 基础设施/编码代理
+`编码 Agent` · 领域:编码与开发
 
 ## 证据(README 行号)
 
-> L3: Native Ollama provider extension for the pi coding agent.
-> L5: pi-ollama connects pi to Ollama's native `/api/chat` API and builds every request itself. That's what the features b
+> L7: pi-ollama is a native Ollama provider for pi. It connects directly to Ollama's `/api/chat` API and handles the thing
+> L9: It runs as a pi extension. No pi core changes, hosted account, or separate service are required. Use Ollama on the s
 
 ## 星数曲线
 
@@ -58,4 +58,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-10-18 · 置信度 high · 依据 README sha `c9f0b5940b4e` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-29 · 置信度 high · 依据 README sha `bffab9de6503` · [字段定义](../../DATASET.md)*

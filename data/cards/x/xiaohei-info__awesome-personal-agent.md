@@ -2,9 +2,9 @@
 
 ⭐ 13 · Go · MIT · 推送 2026-12-25 · [GitHub](https://github.com/xiaohei-info/awesome-personal-agent) · [官网](https://xiaohei-info.github.io/awesome-personal-agent/) · 个人维护 · 中文 README
 
-**自托管的个人 Agent 工作台：跟踪事项、待决问题与权限**
+**自托管的个人 Agent 工作台：跟踪事项与决策队列**
 
-APA（Awesome Personal Agent）是一个自托管的 Go 单二进制工作台，运行在用户的 Agent（Hermes、Alma、Claude Code、Codex CLI 等命令行 harness）之后：以 SQLite 台账记录项目、事项、讨论与决策，监听消息与到期时间，通过内核强制每个 Agent 的权限卡片，仅在需要用户决策时提出一个具体问题。它不替代既有 Agent 与模型，保留用户原有工具链。Web 控制台、CLI 与频道共享同一状态；行动类规则默认以观察模式启动。
+APA（Awesome Personal Agent）是一个开源自托管工作台，作为 CLI Agent（Hermes、Alma、Claude Code、Codex CLI 等）背后的账本与决策队列。它以单个 Go 二进制运行，监听 127.0.0.1:7777，用 SQLite 记录项目、事项与决定，监视到期项与来源消息，仅在需要用户决策时提出具体问题。权限由内核强制的每-Agent 权限卡控制，规则可先以观察模式运行；提供 Web 控制台、CLI 与 Telegram 扩展。需 macOS/Linux amd64/arm64。
 
 ## 筛选速览
 
@@ -20,26 +20,25 @@ APA（Awesome Personal Agent）是一个自托管的 Go 单二进制工作台，
 
 ## 能力要点
 
-- 单 Go 二进制，含内核、CLI、Web 控制台与内置能力包，默认监听 127.0.0.1:7777
-- SQLite 台账跨 Agent 保存项目、事项、决策与偏好规则，支持搜索与逐步下钻
-- 内核强制执行的权限卡片：十组操作，新 Agent 默认仅开放前三组，决策须显式开启且可撤回
-- 决策队列一次呈现一个具体问题，提醒遵循静默时段、合并与阈值
+- 单个 Go 二进制，含内核、CLI、Web 控制台与内置能力包，SQLite 账本
+- 内核强制的每-Agent 权限卡（十个动作组），外部内容仅作材料不作指令
+- 决策队列一次一个问题，规则可先以观察模式（Trial）运行
+- apa why 可回放每步决策的来源、规则与判断
 
 ## 适用场景
 
-- 多个 CLI Agent 并行工作时集中接收待决问题，避免逐个终端切换
-- 让 Agent 跟踪到期事项、待回复消息与委派任务，会话结束后继续推进
-- 通过权限卡片限制 Agent 可执行的操作范围并保留每步审计（apa why）
+- 多终端多 Agent 工作时统一跟踪待办与到期项
+- 让 Agent 在会话结束后继续推进委托工作并在需要时来询问
+- 审计 Agent 的每一步决策来源与权限依据
 
 ## 场景标签
 
-`Agent 记忆` · 领域:Agent 开发
+`AI 助手` · 领域:对话与助手
 
 ## 证据(README 行号)
 
 > L11: APA (Awesome Personal Agent) is an open-source, self-hosted workbench behind your Agent (Hermes, Alma, Claude Code,
-> L12: Codex CLI, Pi, or any CLI harness). It watches incoming messages and due dates, keeps projects and work in one SQLi
-> L165: These rules are enforced by the APA kernel, not written into prompts for the agent to obey.
+> L22: > Single Go binary (kernel, CLI, Web console, built-in capability packs), listening on `127.0.0.1:7777` by default.
 
 ## 星数曲线
 
@@ -55,4 +54,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-03 · 置信度 high · 依据 README sha `bab5025db535` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-29 · 置信度 high · 依据 README sha `e759ad45bde3` · [字段定义](../../DATASET.md)*

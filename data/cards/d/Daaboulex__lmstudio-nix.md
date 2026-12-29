@@ -2,9 +2,9 @@
 
 ⭐ 13 · Nix · NOASSERTION · 推送 2026-12-27 · [GitHub](https://github.com/Daaboulex/lmstudio-nix) · 个人维护
 
-**为 NixOS 打包 LM Studio：本地 LLM 推理的桌面应用与无头服务器**
+**把 LM Studio 打包进 NixOS 的 flake：桌面应用与无头推理服务**
 
-将 LM Studio 打包为 Nix flake，提供桌面应用（stable/beta 通道）、Bionic agent 桌面应用以及带 `lms` CLI 的无头服务器，运行于 x86-64 与 arm64 Linux。提供 NixOS module（systemd 服务、`lmstudio` 用户/组）与 Home Manager module，支持 OpenAI 兼容 API 服务与模型管理。LM Studio 自行下载 llama.cpp 引擎，打包负责注入 CUDA/ROCm/Vulkan 库与驱动路径。已知限制包括 arm64 无 ROCm、CI 不加载模型或使用 GPU。
+第三方 Nix 打包项目，提供四个包：stable/beta 桌面应用、Bionic agent 应用、含 lms CLI 的无头服务端（OpenAI 兼容 API）。附带 NixOS 系统服务模块（systemd 守护进程、lmstudio 用户/组、端口/防火墙/数据目录选项）与 Home Manager 模块。包基于上游未修改的二进制，仅注入库与 GPU 驱动路径；引擎由 LM Studio 自行下载，支持 CUDA/ROCm/Vulkan 运行时。CI 仅验证包构建与服务启动，未加载模型或使用 GPU。
 
 ## 筛选速览
 
@@ -20,16 +20,16 @@
 
 ## 能力要点
 
-- Nix flake 打包四个包：stable/beta 桌面应用、Bionic、无头服务器+`lms` CLI
-- NixOS module 以 systemd daemon 方式运行服务并创建专用用户/组
-- Home Manager module 为单用户安装桌面应用
-- GPU 支持通过注入 CUDA/ROCm/Vulkan 库与驱动路径实现
+- Nix flake 提供 lmstudio/lmstudio-beta/lmstudio-bionic/lmstudio-server 四个包
+- NixOS 模块将服务端运行为系统守护进程（systemd 服务与独立用户）
+- Home Manager 模块按用户安装桌面应用
+- 注入 GPU 驱动路径，支持 CUDA/ROCm/Vulkan 引擎下载
 
 ## 适用场景
 
-- 在 NixOS 上以声明式方式安装与管理 LM Studio 桌面应用
-- 在多用户机器或服务器上以 daemon 方式运行本地 LLM API 服务
-- 声明式配置 NVIDIA/AMD GPU 上的本地推理运行时
+- 在 NixOS 上声明式安装并运行 LM Studio 本地推理
+- 多用户机器或服务器上以守护进程方式提供 OpenAI 兼容 API
+- 用 Home Manager 为单个用户管理 LM Studio 桌面端
 
 ## 场景标签
 
@@ -38,6 +38,7 @@
 ## 证据(README 行号)
 
 > L5: headless server with its `lms` CLI. It is for running local LLM inference on
+> L18: - `lmstudio-server` is the headless `llmster` daemon and the `lms` CLI, for
 > L100: LM Studio downloads its own llama.cpp engines. The packages supply the
 
 ## 星数曲线
@@ -54,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-11-19 · 置信度 high · 依据 README sha `645f47e22941` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-29 · 置信度 high · 依据 README sha `d0867fba7348` · [字段定义](../../DATASET.md)*

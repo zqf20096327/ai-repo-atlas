@@ -2,9 +2,9 @@
 
 ⭐ 13 · Go · MIT · 推送 2026-12-25 · [GitHub](https://github.com/ankit373/hydra) · [官网](https://hydra.uvansa.com/) · 个人维护
 
-**面向开发者的 LLM 路由控制平面：按能力与成本分发并校验回答**
+**开发者的本地模型路由与答案校验控制平面**
 
-用 Go 编写的 CLI/桌面工具，发现本机已有的托管 API、本地模型服务与 CLI agent，按任务类型（writing/summary/extraction/classification/translation/answer/analysis/agent/code）的历史通过率路由到最低成本的可用模型，并维护回退链。提供 `--check` 校验器（schema、标签集、grounded 校对、任意命令）、`--confidence` 置信升级、成本与预算记录、PII/本地隐私策略，以及 OpenAI 兼容的 loopback 端点（hyctl serve）。通过 brew/npm/pip/安装脚本分发预编译二进制，另有桌面应用。
+Hydra 是一个终端 CLI（hyctl）与桌面应用形式的 AI 路由控制平面：自动发现本机的 API、本地模型服务器与 CLI agent，按各任务类型的历史通过记录与成本排序分发请求，并提供答案校验机制（ground 逐句溯源、JSON Schema、标签集匹配、模型一致度），失败时回退到更强的模型。每次请求记录 token 与估算成本，支持预算调节。以预编译二进制分发，支持 macOS/Linux/Windows 六个目标，MIT 许可。
 
 ## 筛选速览
 
@@ -20,27 +20,26 @@
 
 ## 能力要点
 
-- 自动发现本机模型（API key、本地服务、CLI agent），按实测通过率路由
-- 内置多种回答校验机制：JSON Schema、标签匹配、ground 校对、模型一致
-- 记录每次请求的模型、token 与估算成本，预算调节器随用量降档
-- PII 策略与本地模式：敏感文件与含个人数据的 prompt 只发给本地模型
+- 自动发现 API key、本地模型服务器与 CLI agent，无需配置
+- 按任务类型（writing/summary/extraction 等 9 类）的实测记录路由
+- --check 支持 ground 溯源、JSON Schema、标签匹配等校验并可升级重试
+- 每次请求记录 token 与估算成本，预算自动降档
 
 ## 适用场景
 
-- 让简单任务走低成本模型、失败时自动升级到更强模型
-- 工单分类和发票字段抽取等输出需要校验的流水线
-- 统一管理多个模型供应商的支出与预算
-- 只允许本地模型处理含个人数据的 prompt
+- 用低成本模型起草/抽取，自动校验后不达标再升级到更强模型
+- 对摘要做逐句溯源检查，拦截数字/日期不在原文中的内容
+- 本地模型上做工单分类，数据不出机器
+- 统计各模型花费与通过率并设置预算降档
 
 ## 场景标签
 
-`模型网关` `推理引擎` `LLM 可观测性` · 领域:Agent 开发
+`模型网关` · 领域:Agent 开发
 
 ## 证据(README 行号)
 
-> L27: You probably have several models to hand: hosted APIs (OpenAI, Anthropic, Gemini, Bedrock, Mistral and others), loc
-> L152: **Routing.** Hydra finds your models in about two seconds and sends each request to the lowest-cost one measured g
-> L160: **Serve.** `hyctl serve` puts the router behind an OpenAI-compatible endpoint on loopback, so any tool that speaks
+> L29: You probably have several models to hand: hosted APIs (OpenAI, Anthropic, Gemini, Bedrock, Mistral and others), loc
+> L158: **Routing.** Hydra finds your models in about two seconds and sends each request to the lowest-cost one measured g
 
 ## 星数曲线
 
@@ -56,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-11-18 · 置信度 high · 依据 README sha `705da13350df` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-29 · 置信度 high · 依据 README sha `aa461323caac` · [字段定义](../../DATASET.md)*

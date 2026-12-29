@@ -2,9 +2,9 @@
 
 ⭐ 13 · TypeScript · MIT · 推送 2026-12-26 · [GitHub](https://github.com/electron-stagewright/electron-stagewright) · [官网](https://electron-stagewright.github.io/electron-stagewright/) · 组织维护
 
-**让 AI agent 通过 MCP 驱动真实 Electron 应用的测试服务器**
+**给 AI agent 提供 MCP 服务器以驱动真实 Electron 应用做测试**
 
-面向 Electron 桌面应用的 MCP（Model Context Protocol）服务器，供 Claude Code、Codex、Cursor、Cline、Aider 等 MCP 兼容 agent 启动/附加到真实 Electron 应用，基于无障碍树（ARIA 角色而非 CSS 选择器）进行检查、交互与断言。为 agent 会话设计：错误自带提示、每次响应报告 token 成本、单次 get_state 返回完整状态、expect_* 断言带重试、快照差异可增量返回。支持附加运行中的主进程、可确定性重放并带 token 预算的会话 trace、以及签名/公证包的端到端校验。需 Node.js 24+，Linux 上需显示环境；默认经 Playwright 与 Electron 运行时启动。
+Electron Stagewright 是一个 Model Context Protocol (MCP) 服务器，让 Claude Code、Codex、Cursor、Cline、Aider 等 MCP 兼容 agent 操作真实 Electron 应用：启动或附加到应用、读取 accessibility 树、通过稳定 ref 交互、用带重试的 expect 断言行为、捕获诊断信息。工具返回带恢复提示的错误、单次调用返回完整状态、支持快照差量与紧凑文本编码以降低 token 消耗，并提供带确定性回放的 session trace。需 Node.js 26.15.0+，Linux 下需显示服务器或 xvfb。通过 pnpm/npx 安装，支持配置写入多种 MCP 宿主。
 
 ## 筛选速览
 
@@ -20,17 +20,17 @@
 
 ## 能力要点
 
-- 基于无障碍树语义查询（electron_find），不依赖 CSS/XPath
-- agent 优先设计：错误带恢复提示、响应自报 token 成本、expect_* 断言单次调用
-- 支持附加运行中的主进程（Node Inspector 注入）与打包签名 .app 的端到端校验
-- 会话 trace 可确定性重放，支持 per-tool token 预算
+- 以 MCP 服务器形式让 agent 启动、附加、注入到真实 Electron 应用
+- accessibility 树语义查询与稳定 ref 交互，支持快照差量与紧凑文本编码
+- expect_* 系列断言替代读取-比较-重试链，响应报告 token 成本
+- session trace 支持确定性回放与 per-tool token 预算
 
 ## 适用场景
 
-- 用 Claude Code/Cursor 等 agent 对自己的 Electron 应用做 E2E 测试
-- 对已运行的开发服务器附加会话，不重启应用
-- 校验签名、公证后的发布包（codesign/Gatekeeper/autoUpdater）
-- 为 agent 回放会话 trace 并控制 token 预算
+- 对 Electron 桌面应用做 agent 驱动的 E2E 测试
+- 验证签名打包后的 .app 产物（codesign、autoUpdater 等）
+- 附加到运行中的 dev server 而不重启应用
+- 从 CLI 以 shell 方式驱动 Electron 应用并导出 Playwright 测试
 
 ## 场景标签
 
@@ -40,7 +40,7 @@
 
 > L10: Electron Stagewright is a Model Context Protocol (MCP) server that lets Claude Code, Codex, Cursor,
 > L11: Cline, Aider, and any MCP-compatible agent operate real Electron applications. Launch or attach,
-> L66: claude mcp add electron-stagewright -- \
+> L47: Requires **Node.js 26.15.0 or newer** (`node -v`); on Linux the server also needs a display (`DISPLAY`,
 
 ## 星数曲线
 
@@ -56,4 +56,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-11-01 · 置信度 high · 依据 README sha `9f8bb63660c3` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-29 · 置信度 high · 依据 README sha `2206d8944f2b` · [字段定义](../../DATASET.md)*

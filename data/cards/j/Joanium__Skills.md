@@ -2,9 +2,9 @@
 
 ⭐ 13 · Apache-2.0 · 推送 2026-12-18 · [GitHub](https://github.com/Joanium/Skills) · [官网](https://www.joanium.com/marketplace) · 个人维护
 
-**Joanium 桌面助手的可复用技能仓库，聚合开发与自动化技能**
+**AI 桌面助手 Joanium 的技能仓库，提供 50 个日常技能**
 
-Joanium Skills 是围绕 Joanium 桌面 AI 助手构建的大规模技能仓库，定位为可复用、实用技能的中心库，涵盖开发者工具、AI agent 动作、自动化工作流、API 集成、生产力工具、数据处理与创作者工作流等类别。面向开发者、创作者等构建者，通过 GitHub 仓库与 Joanium Marketplace 网站浏览技能，接受社区贡献。README 未给出技能的安装命令或具体条目数量，MIT 许可。
+Joanium Skills 是为 Joanium AI 桌面助手（Electron 应用，支持多模型聊天、定时自动化、后台 agent、MCP 与真实集成）配套的大规模技能仓库。仓库内收录 50 个日常生活类技能，按餐食家务、账单购物、家庭出行、时间学习求职、沟通记录五个类别组织，每个技能采用两字段格式编写，并附技能写作指南供贡献者遵循。另提供网页版 Marketplace 浏览，仓库本身以 MIT 许可发布。README 未给出仓库的安装命令，技能通过 Joanium 桌面助手使用。
 
 ## 筛选速览
 
@@ -20,24 +20,26 @@ Joanium Skills 是围绕 Joanium 桌面 AI 助手构建的大规模技能仓库�
 
 ## 能力要点
 
-- 技能类别覆盖开发者工具、AI agent 动作、自动化工作流、API 集成等
-- 配套 Joanium Marketplace 网站可视化浏览
-- 开放社区贡献技能
+- 50 个日常生活技能，分 5 类组织（家务、账单、出行、学习求职、沟通记录）
+- 为 Joanium AI 桌面助手（多模型聊天、定时自动化、后台 agent、MCP）提供技能
+- 提供技能写作指南与两字段格式的贡献规范
+- 配套网页 Marketplace 浏览界面
 
 ## 适用场景
 
-- 为 Joanium 桌面助手查找可复用的自动化与 AI 技能
-- 贡献自己的技能到 Joanium 生态
-- 浏览各类生产力与数据处理技能
+- 为 Joanium 桌面助手添加日常任务技能，如食材配餐、差旅分账
+- 按类别浏览可复用的个人效率技能清单
+- 按写作指南向仓库贡献自己的技能
 
 ## 场景标签
 
-`工作流自动化` · 领域:效率与自动化
+`AI 助手` · 领域:对话与助手
 
 ## 证据(README 行号)
 
-> L29: **Joanium Skills** is a large-scale skills repository built to help people move faster, build smarter, and unlock m
-> L53: This repository is meant to hold a huge variety of skills, including:
+> L23: **Joanium Skills** is a large-scale skills repository built to help people move faster, build smarter, and unlock m
+> L62: ## 50 everyday skills
+> L174: This project is licensed under the **MIT License**.
 
 ## 星数曲线
 
@@ -53,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-10-31 · 置信度 high · 依据 README sha `a9b1de6b2f70` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-29 · 置信度 mid · 依据 README sha `78e1d860b79d` · [字段定义](../../DATASET.md)*

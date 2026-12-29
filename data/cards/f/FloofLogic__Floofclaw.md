@@ -1,10 +1,10 @@
 # FloofLogic/Floofclaw
 
-⭐ 13 · C · Apache-2.0 · 推送 2026-12-07 · [GitHub](https://github.com/FloofLogic/Floofclaw) · [官网](https://floofclaw.com/) · 组织维护
+⭐ 13 · C · Apache-2.0 · 推送 2026-12-07 · [GitHub](https://github.com/FloofLogic/Floofclaw) · [官网](https://floofclaw.com/) · 个人维护
 
-**C11 编写的持久化 AI agent 运行时，事件驱动、可重启恢复**
+**轻量 C11 持久化 AI agent 运行时：事件驱动、可重启、可审计**
 
-纯 C 实现的本地 agent 运行时引擎：将消息、定时器、API 调用与 worker 结果组织为可检视的事件驱动 run，事件日志追加写、状态文件可重建，崩溃后可重放。以文件系统为持久层，不依赖数据库。所有 CLI 命令默认输出 JSON/JSONL，供 agent 与脚本组合使用；模型调用的请求、响应、token 与缓存均可审计。支持 macOS/Linux/Android ARM64 源码构建，v0.30.0 起提供 macOS arm64 原生归档。真实 HTTP 提供商需可选 libcurl，TLS 通道需 OpenSSL 3。
+以 C11 编写的 agent 运行时，将消息、定时器、API 调用与 worker 结果组织为可检查的事件驱动循环（floop），混合确定性脚本步骤与 LLM 步骤，基于追加式事件日志实现重启恢复与重放。支持 SSE 流式输出、工具调用与渐进式工具发现、外部策略门控，内置 WS/Discord/IRC/Telegram 适配器，可通过 MCP 配置接入工具。源码构建约 577 KiB，支持 macOS、Linux 与 Android ARM64，提供预编译二进制。Apache 2.0 许可。
 
 ## 筛选速览
 
@@ -13,24 +13,24 @@
 | AI 角色 | `ai-ecosystem` | LLM/agent 周边工具 |
 | 许可风险 | `permissive` | Apache-2.0 |
 | 部署形态 | `None` |  |
-| 模型依赖 | — | README 未给出锁定关系 |
+| 模型依赖 | local-ok | 支持本地模型 |
 | 硬件要求 | — | 无带数字的原话,不猜 |
 | 安装摩擦 | `medium` | 含编译或系统依赖之一 |
 | 成熟度 | — | 结构信号不足 |
 
 ## 能力要点
 
-- 纯 C 内核，release-small 构建约 560 KiB，无 Node/Python/JVM 运行时
-- 文件系统即数据库：追加式事件日志为事实源，run 崩溃后可重放
-- 从 MCP 服务器目录生成普通 action（fclaw mcp sync），不内嵌 MCP 客户端
-- Discord/Telegram/IRC/WS 四种原生适配器
+- 事件驱动 floop 循环：确定性脚本与 LLM 步骤可任意组合
+- 追加式 event_log.jsonl 作为持久状态，支持重启恢复与重放
+- 原生 SSE 流式输出、工具调用与渐进式工具发现
+- 通用外部策略门控（allow/deny/defer，fail-closed）
 
 ## 适用场景
 
-- 运行需要跨重启持续工作的长期 agent 任务
-- 审计每次模型调用的请求、成本与缓存边界
-- 在 Discord/Telegram 频道上接收文本与多媒体文件驱动 agent
-- 以脚本/agent 方式组合操作运行时的全部命令
+- 在本地持久运行后台 AI agent 任务，重启后从中断处继续
+- 对 agent 的每次执行做事件级审计与重放
+- 通过策略门控在执行前拦截或放行 agent 动作
+- 在资源受限设备上运行本地 agent 工作流
 
 ## 场景标签
 
@@ -38,8 +38,9 @@
 
 ## 证据(README 行号)
 
-> L13: **FloofClaw is a tiny C runtime for durable AI agents.** It turns messages,
-> L78: > FloofClaw is not another chatbot framework. It is the engine agents run
+> L14: **FloofClaw is a tiny C11 runtime for durable AI workflows.** It turns messages,
+> L65: > FloofClaw is not another chatbot framework. It is a tiny event-driven engine
+> L111: A **floop** is a declarative bundle of ordered, event-gated steps. The C kernel
 
 ## 星数曲线
 
@@ -55,4 +56,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-10-31 · 置信度 high · 依据 README sha `b2e8bc91e95a` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-29 · 置信度 high · 依据 README sha `163671fdc0dc` · [字段定义](../../DATASET.md)*

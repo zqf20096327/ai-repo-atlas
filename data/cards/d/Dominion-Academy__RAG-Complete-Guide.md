@@ -1,10 +1,10 @@
 # Dominion-Academy/RAG-Complete-Guide
 
-⭐ 14 · Python · 推送 2026-12-15 · [GitHub](https://github.com/Dominion-Academy/RAG-Complete-Guide) · 组织维护
+⭐ 14 · Python · 推送 2026-12-15 · [GitHub](https://github.com/Dominion-Academy/RAG-Complete-Guide) · 个人维护
 
-**面向 LLM 应用开发者的 RAG 多路线教学课程仓库**
+**面向开发者的 RAG 多路径实战教程课程**
 
-一个以代码示例为主的 RAG 课程仓库，覆盖向量检索 RAG、GraphRAG、SQL RAG、多模态 RAG、Agentic RAG 与 Web Search RAG 等主题。向量部分演示 FAISS、SQLite+sqlite-vec、pgvector、Qdrant、Chroma、Milvus 等多种后端，并含检索前改写、混合检索、检索后融合等完整流水线示例；评测部分使用 RAGAS、DeepEval、MLflow。使用 uv 创建 Python 3.12 虚拟环境并同步依赖运行。给希望系统学习各类 RAG 实现方式的开发者使用。
+一套以代码示例组织的 RAG 课程仓库，覆盖向量检索 RAG、GraphRAG、SQL RAG、Web RAG 等多类方法，每类提供可运行的示例工程。安装使用 uv 管理 Python 3.12 虚拟环境与依赖，另附 ruff 格式化与检查脚本。主题按模块划分：向量库（FAISS/Qdrant/Chroma/Milvus 等）、检索与重写策略、评估工具（RAGAS/DeepEval/MLflow）、图数据库与 Text2SQL。面向希望动手实践 RAG 各类方案的学习者。
 
 ## 筛选速览
 
@@ -20,25 +20,24 @@
 
 ## 能力要点
 
-- 覆盖向量、图、SQL、多模态、Agentic、Web Search 等多种 RAG 路线
-- 示例覆盖 FAISS/Qdrant/Chroma/Milvus/pgvector/sqlite-vec 等多种向量后端
-- 含 RAGAS/DeepEval/MLflow 的 RAG 评测模块
-- 含检索前改写、混合检索、检索后融合的完整流水线示例
+- 按模块组织的 RAG 全流程示例：数据处理、检索、评估
+- 覆盖 FAISS/Qdrant/Chroma/Milvus/SQLite-vec/pgvector 等多种向量后端
+- 包含 GraphRAG（Neo4j/Memgraph）与 SQL RAG（Text2SQL）模块
+- 提供 RAGAS/DeepEval/MLflow 三种评估工具的实验示例
 
 ## 适用场景
 
-- 系统学习从 ngram 到 GraphRAG 的各种 RAG 实现方式
-- 对比不同向量数据库后端的 RAG 示例代码
-- 为 RAG 项目搭建评测流程时参考课程示例
+- 我想系统学习 RAG 的各种检索与生成方案
+- 我想对比不同向量数据库在 RAG 中的用法
+- 我想给 RAG 流水线搭建评估实验
 
 ## 场景标签
 
-`教程课程` `RAG` · 领域:知识与检索
+`RAG` `教程课程` · 领域:知识与检索
 
 ## 证据(README 行号)
 
 > L1: # RAG Complete Guide
-> L5: ## Main topics
 > L25: |Module|Topic|Examples|
 
 ## 星数曲线
@@ -55,4 +54,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-11-01 · 置信度 high · 依据 README sha `3a1e6f0bf7f1` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-29 · 置信度 high · 依据 README sha `84e07ae5fb50` · [字段定义](../../DATASET.md)*

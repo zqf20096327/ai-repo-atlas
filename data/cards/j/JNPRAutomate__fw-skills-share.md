@@ -2,9 +2,9 @@
 
 ⭐ 13 · Python · MIT · 推送 2026-12-26 · [GitHub](https://github.com/JNPRAutomate/fw-skills-share) · 组织维护
 
-**为防火墙工程师提供 34 个 agent 技能：解析、审计、转换配置与合规映射**
+**面向网络与安全工程师的 36 个防火墙 agent 技能集**
 
-面向网络与安全工程师的 agent 技能集合，覆盖五个家族：Cisco/Fortinet/Palo Alto/Juniper SRX 四厂商配置解析（统一中间 schema）、SRX 运维手册（NAT、VPN、MNHA 高可用等）、跨厂商审计/转换/diff 工具、七个 NGFW 合规框架映射（PCI DSS、HIPAA、CMMC 等），以及 Security Director On-Prem 与 ClearPass 部署技能。技能遵循 agentskills.io 规范，通过 install.sh 安装到 Claude Code、Codex 或 Hermes。README 声明合规技能仅为审查辅助，非合规审计。
+为网络与安全工程师提供 36 个可装入 AI agent（Claude Code、Codex、Hermes）的技能包，按解析、SRX 运维手册、跨厂商工具、合规映射、虚拟化部署五个家族组织。核心机制：七家厂商配置解析到统一中间 schema，转换技能基于该 schema 生成目标配置并附逐节保真度报告；敏感字段（预共享密钥、证书、管理密码）以占位符替代。限制：21/36 个包通过独立技术评审，Check Point、SonicWall、OPNsense 解析器为未测试草稿；输出为草稿，需人工复核，不提交到设备。
 
 ## 筛选速览
 
@@ -20,25 +20,26 @@
 
 ## 能力要点
 
-- 34 个技能分五个家族，统一四厂商配置 schema
-- 七个合规框架的配置到控制项映射（声明为审查辅助非审计）
-- 安装器校验 CHECKSUMS.sha256 且仅从 release tag 运行
-- 26/34 技能通过独立技术审查
+- 七厂商配置解析到共享 schema（Cisco/Fortinet/Palo Alto/Juniper/Check Point/SonicWall/OPNsense）
+- 跨厂商配置迁移与逐节保真度报告（converted/converted-with-caveats/manual-not-converted）
+- 21 个 SRX 运维手册覆盖 NAT、IPsec、ADVPN、AutoVPN、MNHA 等
+- 合规映射技能覆盖 PCI DSS、HIPAA、CMMC、CIS、ISO 27001、SOC 2、DISA STIG
 
 ## 适用场景
 
-- 让 agent 解析和审计多厂商防火墙配置
-- 迁移防火墙配置时做跨厂商转换与语义 diff
-- 为合规评估整理防火墙配置的证据映射
+- Palo Alto Expedition 停止支持后把配置迁移到 PAN-OS/FortiGate/ASA/SRX
+- 审计防火墙规则库的 any-any、影子规则与日志缺失
+- 把防火墙配置映射到合规控制项并整理证据
+- 在 Proxmox/KVM 上部署 Security Director On-Prem、ClearPass、vSRX/cSRX
 
 ## 场景标签
 
-`网络安全` `文档解析` · 领域:知识与检索
+`网络安全` · 领域:学习与行业
 
 ## 证据(README 行号)
 
 > L10: Agent skills for real firewall work: parsing, auditing, converting, running Juniper SRX, and deploying Security Dir
-> L31: **34 skills** across five families, all model-invoked. Call one explicitly with `/srx-nat` (Claude Code, Hermes) or
+> L59: **36 skills** across five families, all model-invoked. Call one explicitly with `/srx-nat` (Claude Code, Hermes) or
 
 ## 星数曲线
 
@@ -54,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-08 · 置信度 high · 依据 README sha `b32da87c9097` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-29 · 置信度 high · 依据 README sha `050114b1e2a8` · [字段定义](../../DATASET.md)*

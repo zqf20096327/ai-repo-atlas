@@ -2,9 +2,9 @@
 
 ⭐ 13 · JavaScript · Apache-2.0 · 推送 2026-12-16 · [GitHub](https://github.com/yjh051108/dsh-advisor) · [官网](https://github.com/yjh051108/dsh-advisor#readme) · 个人维护 · 中文 README
 
-**给 DeepSeek Harness 加第二模型审校的插件**
+**给 DeepSeek Harness 加第二模型审阅的顾问插件**
 
-面向 DeepSeek Harness（DSH）的开源 advisor 插件：主工作模型之外引入第二个模型，读取同一会话上下文（系统提示、消息、工具调用与结果），在按需调用、每 N 步定期、交付前三类时机暂停主模型并回传审校意见；意见由主模型执行，advisor 自身不编辑文件。支持模型选择器、跟随主模型选项、可编辑提示词预设、视觉模型图像块、Timeline 快照读取；超时与错误时回退主模型。经 git clone 源码安装，Apache 2.0 许可。
+为 DeepSeek Harness（DSH）编写的开源插件：在主工作模型之外引入第二个模型，以相同上下文审阅主模型的产出，并回传改进建议；advisor 本身不编辑文件。支持按需调用（advisor 工具）、每 N 步周期性审阅与交付前审阅三种触发方式；可指定固定顾问模型或跟随主模型，支持推理力度选择、视觉模型图像输入、提示词预设编辑与 DSH Timeline 快照。失败时回退主模型。预编译 lib/ 随仓库分发，npm 注册表发布尚待完成，目前提供源码安装脚本。工作流设计借鉴 MiniMax Code 的 Expert Mode，声明与 MiniMax/DeepSeek 无隶属关系。
 
 ## 筛选速览
 
@@ -20,16 +20,16 @@
 
 ## 能力要点
 
-- 三类审校时机：按需工具调用、定期审查（1–1000 步可调）、交付前检查
-- 默认 advisor 模型或跟随主模型两种选择，支持会话级覆盖与 reasoning effort 设置
-- 声明图像输入的模型接收原生图像块，纯文本 advisor 收到省略说明
-- 确定性头/尾选取将完整转录适配审阅模型上下文窗口，含转义与不可信数据处理
+- 三种审阅时机：按需 advisor 工具、每 N 步周期审阅、交付前审阅
+- 顾问模型可选固定默认或跟随主模型，含推理力度与逐会话覆盖
+- 视觉感知：图像输入模型接收原生图像块，纯文本模型获得省略说明
+- 可编辑提示词预设与 Timeline 只读快照集成，失败回退主模型
 
 ## 适用场景
 
-- 给 DSH 编码会话增加第二模型独立复核，抓住主模型遗漏的证据
-- 在每次交付前自动检查界面细节等“几乎完成”的问题
-- 编辑审校提示词预设以定制审查重点
+- 在 DSH 编码会话中让第二个模型复核主模型的改动方向
+- 设置周期性审阅以发现被主模型忽略的日志证据
+- 交付前让视觉顾问模型检查界面成品的细节问题
 
 ## 场景标签
 
@@ -38,8 +38,8 @@
 ## 证据(README 行号)
 
 > L7: An independent, open-source advisor plugin for DeepSeek Harness (DSH): a second model watches the working agent, cat
-> L51:  - **On demand (`tool`)** — the main model calls the zero-argument `advisor` tool when it wants a second opinion.
-> L59: - **Native DSH surfaces, light and dark.** Settings, model-menu entry and pane, advisor tool row, composer activity
+> L65: **Requirements:** DeepSeek Harness `0.3.0-rc.2` (other versions unverified), Node.js ≥ 22.12 for the local installe
+> L106: When Advisor runs, the current session transcript — system prompt, messages, tool calls/results, and kept images f
 
 ## 星数曲线
 
@@ -55,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-16 · 置信度 high · 依据 README sha `a3fbbac6d2a3` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-29 · 置信度 high · 依据 README sha `9daf6c73c4a3` · [字段定义](../../DATASET.md)*

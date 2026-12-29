@@ -2,15 +2,15 @@
 
 ⭐ 13 · Python · MIT · 推送 2026-12-26 · [GitHub](https://github.com/mechubsec/fwskillsshare) · [官网](https://mechub.org/projects/fwskillsshare/) · 组织维护
 
-**面向防火墙/网络安全工程师的 34 个 agent 技能合集**
+**面向网络与安全工程师的 36 个防火墙 agent 技能集**
 
-为编码 agent 提供的防火墙与网络安全技能合集，覆盖 Juniper SRX 策略/NAT/VPN/MNHA 运维手册、Cisco/Fortinet/Palo Alto/SRX 四厂商配置解析（统一中间 schema）、跨厂商审计/转换/diff 工具，以及 PCI/HIPAA/CMMC/CIS/ISO 27001/SOC 2/DISA STIG 的控制项到证据映射。安装脚本对技能文件做 SHA256 校验且仅接受 release tag；技能可装入 Claude Code、Codex 或 Hermes，由模型按关键词自动调用或显式 /skill 调用；26/34 包已完成两阶段评审，其余标记为 draft。
+面向防火墙与网络运维场景的 agent 技能集合，共 36 个，分五族：七厂商配置解析（Cisco/Fortinet/Palo Alto/Juniper/Check Point/SonicWall/OPNsense 归一为共享 schema）、Juniper SRX 运维手册（NAT/VPN/MNHA/远程接入）、跨厂商审计与 diff、PCI/HIPAA/CMMC 等合规映射（仅辅助审查、非审计）、Proxmox/KVM 上的 Security Director/ClearPass/vSRX 部署。技能以指令形式被 Claude Code/Codex/Hermes 等代理调用，转换输出为待人工复核的草稿，不直接提交到设备。安装脚本校验 SHA256 并仅从 release tag 运行。
 
 ## 筛选速览
 
 | 维度 | 判定 | 备注 |
 |---|---|---|
-| AI 角色 | `ai-knowledge` | 知识聚合/清单类 |
+| AI 角色 | `ai-native` | 本体是模型或模型工具 |
 | 许可风险 | `permissive` | MIT |
 | 部署形态 | `None` |  |
 | 模型依赖 | — | README 未给出锁定关系 |
@@ -20,16 +20,17 @@
 
 ## 能力要点
 
-- 34 个技能分五族：四厂商解析器、SRX 运维手册、跨厂商工具、合规手册、安全管理/NAC 部署
-- 统一中间 schema 支持跨厂商配置转换与语义级 diff
-- install.sh 逐文件校验 SHA256，拒绝在非 release tag 上运行
-- 设备写入操作带逐阶段审批门与 confirmed commit 机制（手册内描述）
+- 36 个技能分五族：解析、SRX 手册、跨厂商工具、合规、部署
+- 七厂商配置归一为共享 schema，转换输出带逐节保真报告与 # CAVEAT 标注
+- 输出永不直接提交设备，预共享密钥/证书以占位符替代并生成手动补录项
+- 安装器按 CHECKSUMS.sha256 校验且仅从 release tag 运行
 
 ## 适用场景
 
-- 让编码 agent 按厂商正确语法解析、审计、转换防火墙配置
-- SRX 高可用（MNHA）/IPsec VPN 的分阶段部署与割接
-- 为防火墙配置生成 PCI/HIPAA 等合规审计证据
+- Palo Alto Expedition 停止支持后把多厂商配置迁移到 PAN-OS/FortiGate/ASA/SRX
+- 对现网防火墙规则做 any-any、影子规则等基线审计
+- 把防火墙配置映射到 PCI DSS/HIPAA/CMMC 控制项并整理证据
+- 在 Proxmox 上部署 Security Director On-Prem 或 ClearPass
 
 ## 场景标签
 
@@ -37,8 +38,8 @@
 
 ## 证据(README 行号)
 
-> L13: Agent skills for the firewall work you actually do — parsing, auditing, converting, running Juniper SRX, and deploy
-> L59: **34 skills** across five families. All of them are **model-invoked** — the agent reaches for them automatically wh
+> L13: Agent skills for real firewall work: parsing, auditing, converting, running Juniper SRX, and deploying Security Dir
+> L62: **36 skills** across five families, all model-invoked. Call one explicitly with `/srx-nat` (Claude Code, Hermes) or
 
 ## 星数曲线
 
@@ -54,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-11-18 · 置信度 high · 依据 README sha `4187f2f0fc14` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-29 · 置信度 high · 依据 README sha `0915c8239c1d` · [字段定义](../../DATASET.md)*

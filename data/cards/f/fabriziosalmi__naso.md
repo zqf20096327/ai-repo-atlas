@@ -2,9 +2,9 @@
 
 ⭐ 13 · Python · AGPL-3.0 · 推送 2026-12-21 · [GitHub](https://github.com/fabriziosalmi/naso) · [官网](https://fabriziosalmi.github.io/naso/) · 个人维护
 
-**自托管的数据泄露与暗网暴露监控平台，本地 LLM 协助分诊**
+**自托管数据泄露与暗网暴露监控平台，本地 LLM 辅助分诊**
 
-NASO 监控泄露语料、Paste 站点、公开 GitHub、Telegram 频道与 onion 服务中组织的暴露信息，将发现关联为身份，并用自运行的本地 LLM 分诊。全部组件（数据库、搜索索引、对象存储、LLM）在自有 Docker Compose 栈内运行。技术栈为 FastAPI + Celery/RabbitMQ 异步摄入、PostgreSQL、Redis、Elasticsearch、MinIO、Tor 集群与 React 前端；提供身份合并聚类、风险评分、VIP 身份 elevated 监控、防篡改审计账本。README 明确仅供授权防御性使用，部署者承担 GDPR 数据控制者责任。
+面向组织自身暴露面监控的自托管平台：接入泄露语料、paste 站点、公开 GitHub、Telegram 频道与 onion 服务数据，经 RabbitMQ/Celery 异步流水线处理，将命中项聚类关联为身份并按广度、深度、时新性计算风险评分。LLM 组件以本地端点形式部署，结果按租户缓存于 Redis；另提供身份图谱、Tor 集群暗网侦察、防篡改审计账本与 SOAR webhook。提供 demo 视频与合成数据种子命令。作者强调仅限授权防御用途，部署方作为 GDPR 数据控制者承担合规责任。
 
 ## 筛选速览
 
@@ -20,16 +20,16 @@ NASO 监控泄露语料、Paste 站点、公开 GitHub、Telegram 频道与 onio
 
 ## 能力要点
 
-- 泄露摄入 API 经 RabbitMQ 解耦，Celery 双 worker 池分别处理逐条与批量任务
-- 本地 LLM 分诊，答案按会话历史与租户 ID 缓存于 Redis，SSE 流式返回
-- 身份关联引擎跨泄露源合并指标并按广度/深度/时效计算风险评分
-- 加固容器基线：非 root uid、cap_drop ALL、只读根文件系统、EdDSA 会话与 JTI 黑名单
+- 接入泄露语料、paste 站点、GitHub、Telegram 与 onion 服务并做身份聚类关联
+- 本地 LLM 分诊，按会话历史+租户 ID 的 SHA-256 键缓存于 Redis
+- RabbitMQ/Celery 双工作池：逐条处理并发 4，批量 dump 并发 1
+- 硬编码容器基线（cap_drop ALL、只读根文件系统、EdDSA 会话与 JTI 黑名单）
 
 ## 适用场景
 
-- 监控自己组织的凭据与数据在泄露库和暗网中的暴露情况
-- 事件响应中关联多源泄露指标并生成分诊结论
-- 在自有基础设施内处理泄露数据以满足合规约束
+- 监控本组织凭据在泄露语料中的暴露情况
+- 事件响应中关联多源泄露数据到具体身份
+- 对 VIP/受保护身份做持续风险评分与升级监控
 
 ## 场景标签
 
@@ -37,10 +37,9 @@ NASO 监控泄露语料、Paste 站点、公开 GitHub、Telegram 频道与 onio
 
 ## 证据(README 行号)
 
-> L4:  Breach and dark-web exposure monitoring, self-hosted
-> L5:  Ingest, correlate identities, and triage with a local LLM — on infrastructure you control.
+> L50: **🧠 Local AI with Response Caching**
+> L80: |AI|Local LLM via SSE (Ollama / LM Studio compatible)|
 > L13: identities, and triages it with a language model you run yourself. Every
-> L141: |`AI_ENDPOINT`|Local LLM endpoint (e.g. `http://host.docker.internal:1234/v1`)|
 
 ## 星数曲线
 
@@ -56,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-11-19 · 置信度 high · 依据 README sha `0e83845799e2` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-29 · 置信度 high · 依据 README sha `5db4eb28f856` · [字段定义](../../DATASET.md)*

@@ -2,9 +2,9 @@
 
 ⭐ 13 · Python · MIT · 推送 2026-12-23 · [GitHub](https://github.com/liamsmith86/talaria-webui) · [官网](https://fly.withtalaria.com/) · 个人维护
 
-**自托管 Web 界面：远程连接并使用 Hermes Agent**
+**自托管的 Hermes Agent 网页聊天界面**
 
-Talaria WebUI 是一个轻量的 Web 前端，通过 Hermes Agent 的 API server 功能远程连接用户的 agent，无需与 agent 安装在同一服务器；安装时需输入 API key 完成连接。可选安装 Hermes Agent 插件以扩展 API 返回的信息。提供流式回复、Markdown/代码渲染、会话管理（搜索/置顶/分支/编辑）、多配置切换、7 种界面语言与明暗主题。安装方式包括脚本、Docker 镜像和源码构建，MIT 许可。
+Talaria WebUI 是一个轻量级 Web 应用，通过 Hermes Agent 的 API 服务器功能与已部署的 agent 远程连接，安装时需填入 API key，不要求与 agent 同机部署。界面提供流式回复（含推理与工具活动展示）、Markdown 与代码高亮、图片/文本附件、会话搜索/分支/重命名、消息编辑与重生成、token 计数、Hermes 配置切换等。可选在 Hermes Agent 侧安装 Talaria 插件以扩展 API 返回信息；部分功能依赖该插件。支持脚本、Docker、源码构建三种安装方式，MIT 许可，支持 12 种界面语言。
 
 ## 筛选速览
 
@@ -20,16 +20,16 @@ Talaria WebUI 是一个轻量的 Web 前端，通过 Hermes Agent 的 API server
 
 ## 能力要点
 
-- 通过 Hermes Agent API server 远程连接，不要求同机部署
-- 流式回复展示推理与工具活动，支持中途停止或追加指引
-- 会话搜索、置顶、分支、编辑与转录下载等管理功能
-- 可选 Hermes 插件扩展 UI 可展示的信息
+- 通过 Hermes Agent API 远程连接，可部署在不同服务器
+- 流式回复展示推理过程与工具活动，支持运行中插话引导
+- 可选 Hermes 插件扩展 API 能力与界面信息量
+- 12 种界面语言、移动/桌面双布局、亮暗主题
 
 ## 适用场景
 
-- 自托管场景下为 Hermes Agent 提供浏览器聊天界面
-- 在移动设备上通过 home screen 访问 agent 会话
-- 管理多个 Hermes 配置并在其间切换
+- 为已部署的 Hermes Agent 配一个自托管网页聊天入口
+- 在手机浏览器上远程访问和管理 agent 会话
+- 查看 agent 回复的推理、工具调用与 token 用量细节
 
 ## 场景标签
 
@@ -54,4 +54,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-11-19 · 置信度 high · 依据 README sha `1d0136b982ea` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-29 · 置信度 high · 依据 README sha `137ac50e7c17` · [字段定义](../../DATASET.md)*

@@ -2,9 +2,9 @@
 
 ⭐ 13 · Python · MIT · 推送 2026-11-21 · [GitHub](https://github.com/zzzaib/ondago-editor) · [官网](www.zaan.tech) · 个人维护
 
-**离线 AI 视频剪辑桌面应用：录屏素材一键产出 YouTube 视频与 Reels**
+**本地离线 AI 视频剪辑器：原始录像一键产出成片与 Reel**
 
-面向 Windows 与 macOS（Apple Silicon 及 Intel）的桌面应用，读取原始录制视频，自动执行静默/口头填充词/重录片段删除、逐词动态字幕（英文与 Hinglish）、B-roll 插入、变焦、音效、缩略图、标题与描述生成，输出 16:9 YouTube 视频与 9:16 Reels 并支持上传。AI 全部本地运行：通过内置便携 Ollama 运行 Qwen 模型作为编辑决策，Whisper 转录，SigLIP 检索本地 B-roll 素材库，另支持从手机浏览器远程操控剪辑。提供 Releases 安装包，安装器按 GPU 自动选择 CUDA 版 PyTorch。
+面向 Windows 与 macOS 的桌面应用，将原始录像自动剪辑为 YouTube 16:9 视频与 9:16 Instagram Reel：删除静音、口头填充词与重复段落，逐词动画字幕（含印地英语 Hinglish 模型）、B-roll、涂鸦动效、缩放、音效、缩略图与元数据，并可一键上传。所有 AI 推理在本机 GPU 上运行（Windows 需 NVIDIA，Mac 用 Apple Silicon），v2 起支持手机端远程操控剪辑。
 
 ## 筛选速览
 
@@ -20,26 +20,26 @@
 
 ## 能力要点
 
-- 一键完成剪切、字幕、B-roll、缩略图到 YouTube/Instagram 双格式输出
-- Hinglish 字幕：专用印地语→罗马字转写模型
-- 全流程本地推理：内置 Ollama + Qwen + Whisper + SigLIP 等模型
-- v2 支持从手机（浏览器/PWA）远程操控剪辑与发布
+- 本地推理完成剪辑、字幕、B-roll 筛选与 AI 图像生成（SigLIP/Qwen VL/FLUX）
+- Hinglish 专用语音模型生成罗马字母字幕
+- 支持从 3 小时长视频/直播流中按评分截取最佳片段
+- 手机浏览器远程操控剪辑，经 Tailscale 或 Cloudflare 链接免公网 IP
 
 ## 适用场景
 
-- 把原始录制一键剪辑成 YouTube 视频和 Instagram Reels
-- 为印地英语口音的视频生成罗马字 Hinglish 字幕
-- 无网络/无云端环境下本地完成 AI 剪辑
-- 用手机远程提交素材并监控剪辑进度
+- 把原始录像一键剪成 YouTube 视频和 Instagram Reel
+- 从直播回放或长视频中批量截取适合发 Reel 的片段
+- 无网络或不愿上传素材的环境下离线剪辑
 
 ## 场景标签
 
-`图像视频处理` · 领域:感知与多模态
+`图像生成` `语音识别` `图像视频处理` · 领域:内容生成
 
 ## 证据(README 行号)
 
+> L3: **Offline AI video editor for YouTube & Instagram Reels. Raw recording in, finished edit out, on your own GPU.**
 > L5: OnDaGo Editor is a one-click desktop app for **Windows and macOS** (Apple Silicon M1/M2/M3/M4 and Intel Macs). It cu
-> L95: |**RTX 20 / 30 / 40 / 50 series** (e.g. 2060 Super, 3060, 3070 Ti, 4060, 4070, 5070)|8 GB+|**Everything**, includin
+> L120: - **GPU:** NVIDIA with **8 GB VRAM** recommended (6 GB works, see above), driver **560 or newer**
 
 ## 星数曲线
 
@@ -55,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-11-20 · 置信度 high · 依据 README sha `fe8f7abadd4f` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-29 · 置信度 high · 依据 README sha `05947ab90328` · [字段定义](../../DATASET.md)*

@@ -2,35 +2,35 @@
 
 ⭐ 13 · Rust · GPL-3.0 · 推送 2026-12-27 · [GitHub](https://github.com/GooDAnDReaDY/VoiceDeck) · [官网](https://voicedeck.dev) · 个人维护
 
-**Windows/Linux 离线语音输入工具：本地识别、翻译与文本润色**
+**Windows/Linux 离线语音输入工具：本地识别+翻译+润色，数据不出机**
 
-基于 Rust、Tauri 2 与 transcribe.cpp 的桌面应用，按全局快捷键将语音转为文本并粘贴到任意应用的光标处，支持麦克风与系统音频采集转录、本地翻译（OPUS-MT/M2M100/NLLB）和 llama.cpp 文本润色。内置 80 个 ASR 模型目录并可加载自定义 GGUF。音频与文本默认不出本机，无强制账号。Windows 为主要平台，Linux X11 可用、Wayland 受组合器快捷键限制，暂无 macOS 版本，安装包未签名。
+基于 Rust 与 Tauri 2 的开源离线语音打字应用：按住全局快捷键说话，文字直接落到任意应用的光标处，另支持系统音频转录、本地翻译（OPUS-MT/M2M100/NLLB）与 llama.cpp 助手文本编辑。内置 90 个 ASR 模型目录（transcribe.cpp/ggml），可按 URL 引入自定义 GGUF。音频与转录默认留在本机，无遥测；远程后处理需显式配置后才启用。Windows x64 为主要平台，Linux 支持 X11 与 Wayland，macOS 为实验性构建。
 
 ## 筛选速览
 
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-native` | 本体是模型或模型工具 |
-| 许可风险 | `permissive` | GPL-3.0 |
+| 许可风险 | `viral` | GPL-3.0 |
 | 部署形态 | `desktop` | 安装包/桌面程序 |
 | 模型依赖 | local-ok | 支持本地模型 |
-| 硬件要求 | `cpu-ok` | |
+| 硬件要求 | — | 无带数字的原话,不猜 |
 | 安装摩擦 | `medium` | 含编译或系统依赖之一 |
 | 成熟度 | — | 结构信号不足 |
 
 ## 能力要点
 
-- 80 个 ASR 模型目录 + 自定义 GGUF 加载（SHA-256 校验）
-- 本地转录、翻译与 llama.cpp 文本编辑，音频不出本机
-- 系统音频采集转录与 Silero VAD 长音频分段
-- LAN 加密同步（AES-256-GCM）与 CLI/PowerToys Run 命令
+- 90 个 ASR 模型目录 + 自定义 GGUF（SHA-256 校验）引入
+- 全局快捷键听写，光标处直接输出；系统音频捕获与转录
+- 本地翻译与 llama.cpp 文本润色，回环服务器 bearer token 保护
+- 历史记录 2000 条与 MD/JSON/TXT 导出，AES-256-GCM LAN 同步
 
 ## 适用场景
 
-- 在任意应用中按键说话即输出文字，离线听写
-- 录制会议或窗口音频并转录成文字
-- 离线翻译和 AI 润色听写文本
-- 本地化处理语音数据、不上传云端
+- 在 Telegram、编辑器或 IDE 中用语音替代打字
+- 不想让语音数据上云的隐私敏感用户
+- 转录窗口内播放的音频内容
+- 对听写文本做本地翻译或二次润色
 
 ## 场景标签
 
@@ -38,8 +38,9 @@
 
 ## 证据(README 行号)
 
-> L27: **VoiceDeck — an open-source, offline alternative to Wispr Flow for Windows and Linux.** Dictate into any app, tran
-> L39: |Local recognition on transcribe.cpp (ggml)|Speech and text stay on your computer by default, no mandatory cloud ac
+> L28: **VoiceDeck — open-source offline voice typing for Windows and Linux.** Dictate into any app, transcribe system aud
+> L40: |Local recognition on transcribe.cpp (ggml)|Speech and text stay on your computer by default, no mandatory cloud ac
+> L46: |Local OPUS-MT / M2M100 / NLLB and llama.cpp assistant|Local translation and editing run on a loopback server with 
 
 ## 星数曲线
 
@@ -55,4 +56,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-15 · 置信度 high · 依据 README sha `18b6d2f56401` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-29 · 置信度 high · 依据 README sha `e08383cb638c` · [字段定义](../../DATASET.md)*

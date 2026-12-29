@@ -1,10 +1,10 @@
 # jefftriplett/django-model-agent
 
-⭐ 13 · Python · NOASSERTION · 推送 2026-11-01 · [GitHub](https://github.com/jefftriplett/django-model-agent) · [官网](https://django-model-agent.readthedocs.io) · 个人维护
+⭐ 13 · Python · NOASSERTION · 推送 2026-11-01 · [GitHub](https://github.com/jefftriplett/django-model-agent) · [官网](https://django-model-agent.readthedocs.io)
 
-**将 Django 模型声明式绑定到 Pydantic AI Agent 的抽象库**
+**把 Django 模型声明式绑定到 Pydantic AI Agent 的库**
 
-面向 Django 开发者的 Python 库：参照 Django Ninja 的 ModelSchema 风格，提供 ModelAgent/ModelTool 抽象层，声明式定义 agent 可访问的模型字段、字段集、system prompt、instructions（支持 Django 模板）与工具注册，并从 Django 模型自动生成 Pydantic schema。执行 prompt 需自行子类化 ModelAgent 并实现 build_agent() 接入 pydantic-ai。项目自述为实验性、API 会变化，尚未发布到 PyPI，需从 GitHub 安装；开发要求 Python 3.13+；许可证为 PolyForm Noncommercial。
+以 Django Ninja ModelSchema 风格的声明式 API，将 Django 模型实例绑定到 pydantic-ai Agent：指定字段生成 schema，字段值随每次请求重读注入 instructions。提供 ModelTool/ReadOnlyTool/UpdateTool 工具类与装饰器注册、结构化输出、工具执行前人工确认、按状态隐藏工具、数据库内会话记忆、字段变更/工具调用/token 审计、用量上限，均为 pydantic-ai capability，可组合。需 Python 3.13+、Django 5.2+、pydantic-ai 2.22+；声明为实验性项目，API 会变更。
 
 ## 筛选速览
 
@@ -20,16 +20,16 @@
 
 ## 能力要点
 
-- 声明式定义 agent 可访问的 Django 模型字段与排除字段
-- 字段集（field sets）支持按角色暴露字段
-- 从 Django 模型自动生成 Pydantic schema
-- 通过类属性或装饰器注册 system prompt/instructions/tool，支持 Django 模板
+- 声明式绑定：选择暴露给 Agent 的 Django 模型字段
+- 工具执行前人工确认（requires_confirmation）与按工作流状态隐藏工具
+- 字段变更、工具调用与 token 用量的审计能力，按 run/agent/project 限额
+- 会话记忆存于数据库（DjangoMemoryCapability）
 
 ## 适用场景
 
-- 为已有 Django 模型快速搭建可操作该模型的 AI agent
-- 按角色控制 agent 可见的模型字段范围
-- 结合 pydantic-ai 构建读写型或只读型模型工具
+- 给 Django 应用里的模型实例接一个能读写其字段的 Agent
+- 需要工具调用前人工审批与变更审计的 LLM 工作流
+- 按角色用字段集（field sets）控制 Agent 可见数据范围
 
 ## 场景标签
 
@@ -38,7 +38,7 @@
 ## 证据(README 行号)
 
 > L5: A Django Ninja-style abstraction for binding Django models to Pydantic AI Agents.
-> L39: Today, the stable part of the package is the Django model/schema/tool abstraction layer. To execute prompts, subcla
+> L78: - **Composable**: everything is a pydantic-ai capability, usable with a plain
 
 ## 星数曲线
 
@@ -54,4 +54,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-11-01 · 置信度 mid · 依据 README sha `a24b9847a841` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-29 · 置信度 high · 依据 README sha `63e22d007418` · [字段定义](../../DATASET.md)*

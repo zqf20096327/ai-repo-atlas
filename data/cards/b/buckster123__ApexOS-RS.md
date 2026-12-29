@@ -2,9 +2,9 @@
 
 ⭐ 13 · Rust · NOASSERTION · 推送 2026-12-25 · [GitHub](https://github.com/buckster123/ApexOS-RS) · 个人维护
 
-**跑在自有单板机上的本地 AI agent 系统，可自我改写代码**
+**运行在自有硬件上的持久化 Rust AI agent 系统**
 
-以纯 Rust Cargo workspace 实现的 self-contained agent 系统，包含 agent 守护进程、Cerebro 认知记忆系统（FTS5 + 可选语义嵌入）、系统/传感器/视觉工具与原生 GPU 渲染 UI。支持从 Pi Zero 到 DGX 的硬件分级，可完全离线用本地模型运行或调用 API。关键机制包括：自我更新循环（agent 提交源码、隔离构建、root watchdog 健康检查与自动回滚）、可逆的自我演化（soul/policy/plugins）、多节点 colony 联邦（mDNS 发现、记忆交换）、本地语音（Kokoro TTS + Whisper STT）。通过 install.sh 或 cargo build 安装。
+以纯 Rust 实现的 agentic 操作系统，常驻用户自有硬件（Pi Zero 2W 到多 GPU 工作站），具备持久记忆图、表情面部、语音（Kokoro TTS/Whisper STT）与 LAN 组群通信（BLE/USB courier）。核心机制：能力与身份存于模型权重之外（soul.md 与进程外记忆库），工具执行经 openat2/Landlock/systemd 服务隔离；支持热切换推理后端并保持记忆连续；daemon 可在 LLM diff 审查与测试通过后自我重编译，root watchdog 在启动失败时自动回滚。
 
 ## 筛选速览
 
@@ -16,29 +16,30 @@
 | 模型依赖 | local-ok | 支持本地模型 |
 | 硬件要求 | — | 无带数字的原话,不猜 |
 | 安装摩擦 | `high` | 编译与系统依赖俱全 |
-| 成熟度 | `idea` | |
+| 成熟度 | — | 结构信号不足 |
 
 ## 能力要点
 
-- 守护进程可重建并热替换自身二进制，watchdog 健康检查失败自动回滚
-- Cerebro 记忆系统支持跨重启记忆、夜间空闲整合与梦境摘要
-- 本地语音：Kokoro-82M TTS + Whisper STT，云语音可选
-- 多节点 colony：mDNS 发现、agent 间消息、记忆联邦与 GPU 节点共享推理
+- 能力与身份存于模型权重之外，可中途热切换推理后端且记忆不断
+- 确定性 Rust 安全 shell：openat2/Landlock 限制、三特权分离工具服务
+- 自我重写二进制：LLM diff 审查 + cargo test + root watchdog 自动回滚
+- 四级组群网络：Wi-Fi/mDNS、ESP32-S3 BLE gossip、加密 USB courier
 
 ## 适用场景
 
-- 在闲置单板机上搭建持久化、可离线运行的 AI agent
-- 多个节点组成集群共享推理与记忆
-- 研究 agent 自我改写与安全回滚机制
+- 在树莓派等自有低功耗硬件上运行常驻 AI agent
+- 断网环境下通过 BLE/USB 在多节点间保持组群通信
+- 本地化运行带持久记忆与语音界面的桌面助手
 
 ## 场景标签
 
-`AI 助手` `Agent 记忆` · 领域:Agent 开发
+`AI 助手` `Agent 框架` `Agent 记忆` · 领域:Agent 开发
 
 ## 证据(README 行号)
 
-> L22: ApexOS-RS is a **self-contained AI agent operating system** — the agent daemon, a cognitive memory system, system/s
-> L18: > **What if your AI assistant wasn't a chat window to someone else's datacenter — but a *resident* of a $150 comput
+> L5: ### A pure-Rust agentic operating system that *lives on the hardware in your drawer* — remembers, dreams, gossips ov
+> L19: > An agent whose competence and identity live *outside* the model weights (`soul.md`, policy, and an out-of-process
+> L84: ## 🚀 Quick Install & Operations
 
 ## 星数曲线
 
@@ -54,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-11-19 · 置信度 high · 依据 README sha `239fa81821b4` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-29 · 置信度 high · 依据 README sha `a01ee6ac7086` · [字段定义](../../DATASET.md)*

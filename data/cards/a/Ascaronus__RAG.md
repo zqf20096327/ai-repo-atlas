@@ -1,10 +1,10 @@
 # Ascaronus/RAG
 
-⭐ 14 · Python · Apache-2.0 · 推送 2026-12-27 · [GitHub](https://github.com/Ascaronus/RAG) · [官网](https://ragengine.dev/) · 个人维护
+⭐ 14 · Python · Apache-2.0 · 推送 2026-12-27 · [GitHub](https://github.com/Ascaronus/RAG) · [官网](https://ragengine.dev/) · 组织维护
 
-**面向开发者的本地检索式知识库：对代码/任务/用例做语义搜索**
+**自托管检索服务：为 AI 助手与开发者统一检索项目知识**
 
-基于 Qdrant 的自托管检索栈：索引 GitHub/GitLab 仓库、YouTrack/Jira 工单、TCMS 测试用例、Confluence、日志与网页，通过 REST API 或 MCP 服务器返回相关片段。严格只做检索不含 LLM，采用稠密向量+BM25 混合搜索经 RRF 融合，每 5 分钟增量索引，含去重、自适应分块、查询缓存、2048 token 响应预算、HMAC webhook 通知、Prometheus 指标与备份脚本。五个服务经 docker compose 部署，纯 CPU 运行。
+自托管的检索服务，连接 GitHub/GitLab、Jira/Confluence、测试管理工具、日志、存储与消息平台等来源，构建自动更新的可搜索索引；检索采用 BM25 与语义嵌入的混合排序（RRF），返回带来源链接的片段而非生成答案，不依赖生成式 LLM。通过 REST API、MCP 服务器（19 个工具）与 Python/TypeScript SDK 供人或 AI agent 查询，支持多知识库、API key 权限范围、零停机重建索引等机制。CPU 运行，提供 Docker 部署。
 
 ## 筛选速览
 
@@ -20,16 +20,17 @@
 
 ## 能力要点
 
-- 混合检索：稠密向量+BM25 经 RRF 融合，附带路径匹配加分
-- 内置 MCP 服务器，供 OpenCode、Claude、Cursor 等 MCP 客户端接入
-- 可插拔数据源：git、YouTrack、Jira、Kiwi TCMS、Confluence、日志、网页
-- 增量索引与指纹去重，仅重建 sha256 变化的文件
+- 混合检索：BM25 + 嵌入语义匹配 + RRF 融合，含精确标识符加权
+- MCP 服务器暴露 19 个工具，附 Python/TypeScript SDK 与 REST API
+- 支持 9 类数据源的配置化接入与自定义 JSON 连接器
+- 零停机重建索引（blue-green）与多嵌入模型并行索引
 
 ## 适用场景
 
-- 让编码 agent 通过 MCP 检索公司代码库与工单上下文
-- 自托管语义搜索团队代码、issue 与测试用例
-- 只取可溯源片段、不引入 LLM 生成的知识库场景
+- 为 AI agent 提供项目代码与文档的检索上下文
+- 在团队分散的 Jira/Confluence/GitHub 资料中统一搜索
+- QA 检索覆盖特定故障的测试用例
+- 事故排查时搜索已知问题与相关日志
 
 ## 场景标签
 
@@ -37,9 +38,9 @@
 
 ## 证据(README 行号)
 
-> L9: Vector search over indexed sources. **Strictly retrieval-only, no LLM**: it only returns relevant fragments from you
-> L36: - **Two access protocols** — REST API (`POST /search`, `POST /status`, `GET /metrics`) and an MCP server for agents
-> L25: The stack indexes your code (GitHub/GitLab), tracker issues (YouTrack, Jira), TCMS test cases, Confluence, log file
+> L30: Use it as a standalone search API or as a knowledge retrieval layer for your favorite AI assistant. **You choose th
+> L65: 3. **Search:** a person, application or AI agent submits a query via REST or MCP.
+> L108: |REST, MCP and SDKs|Connect AI agents and custom applications: the MCP server exposes 19 tools, 2 resources and 2 
 
 ## 星数曲线
 
@@ -55,4 +56,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-11 · 置信度 mid · 依据 README sha `e8ffc1f07d97` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-29 · 置信度 high · 依据 README sha `4a465712760f` · [字段定义](../../DATASET.md)*

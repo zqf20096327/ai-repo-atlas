@@ -2,9 +2,9 @@
 
 ⭐ 13 · TypeScript · MIT · 推送 2026-12-18 · [GitHub](https://github.com/waynegakuo/nova-reel) · [官网](https://nova-reels.web.app/) · 个人维护
 
-**AI 驱动的影视浏览与个性化推荐 Web 应用**
+**面向影迷的 Angular 影视发现应用，AI 生成个性化推荐**
 
-基于 Angular 的影视浏览与发现应用，数据来自 TMDB API，用 Firebase（Authentication/Firestore/Functions）做认证、存储与无服务器后端，通过 Google Genkit 框架调用 Gemini 3 Pro 提供 AI 功能：自然语言影视推荐、基于收藏的个性化推荐、截图识别影片、AI 生成的问答挑战与影评对话聊天。面向影视爱好者，需自行配置 Firebase 项目（Blaze 付费计划、Cloud Functions、Firestore）并部署运行。
+基于 Angular 20 SSR、Firebase 与 Google Genkit 的全栈影视发现应用，数据来源为 TMDB。核心功能包括目录浏览与搜索、收藏与可分享片单，以及四个 Genkit AI 流程：基于收藏的推荐、自然语言智能推荐、上传截图识别影视（Gemini 多模态视觉 + TMDB 验证）、基于真实评论的问答与限时问答游戏。AI 逻辑经 Cloud Functions v2 暴露，推荐结果在返回前逐条对照 TMDB 验证，前端用 Firestore 缓存并后台刷新。部署需 Firebase Blaze 计划、TMDB token 与 Gemini API key。
 
 ## 筛选速览
 
@@ -20,27 +20,27 @@
 
 ## 能力要点
 
-- 自然语言查询生成影视推荐并附推荐理由
-- 基于用户收藏（Firestore）的个性化推荐
-- 截图识别影片并结合 TMDB API 校验与补全信息
-- 详情页内嵌影评问答聊天与 AI 生成的问答挑战
+- 四个 Genkit AI 流程：推荐、自然语言搜索、截图识片、评论问答
+- Gemini 多模态视觉识别截图并经 TMDB 验证标题与置信度
+- 推荐结果经 TMDB 校验并用 Firestore 缓存加后台刷新
+- Angular 20 SSR 与预渲染，支持 Open Graph 元标签注入
 
 ## 适用场景
 
-- 用自然语言描述想看的影片类型获取推荐
-- 上传电影截图识别出自哪部影片
-- 管理影视收藏与愿望清单并生成分享链接
-- 就某部影片的影评与口碑与 AI 对话
+- 根据收藏获得个性化影视推荐
+- 上传截图识别忘记片名的电影
+- 用自然语言描述心情主题找片
+- 在详情页向 AI 提问影片评价
 
 ## 场景标签
 
-`推荐系统` `聊天机器人` · 领域:对话与助手
+ · 领域:消费应用/影视娱乐
 
 ## 证据(README 行号)
 
-> L27: - 🤖 **Smart Recommendations**: Natural language queries
-> L29: - 🎬 **Guess the Movie**: Screenshot identification
-> L31: - 💬 **AI Review Chat**: Chat with AI about reviews
+> L10: Nova Reel is a full-stack Angular SSR movie and TV discovery application powered by **The Movie Database (TMDB)**, 
+> L42: ### Genkit AI Experiences
+> L83: ### 2. The 4 Genkit AI Flows
 
 ## 星数曲线
 
@@ -56,4 +56,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-10-31 · 置信度 high · 依据 README sha `79ae6354a7f5` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-29 · 置信度 high · 依据 README sha `e27bb9a07fea` · [字段定义](../../DATASET.md)*

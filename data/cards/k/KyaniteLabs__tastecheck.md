@@ -2,9 +2,9 @@
 
 ⭐ 15 · JavaScript · MIT · 推送 2026-12-26 · [GitHub](https://github.com/KyaniteLabs/tastecheck) · [官网](https://kyanitelabs.github.io/tastecheck/) · 组织维护
 
-**给 AI 编码 agent 的前端设计技能包与发布门禁工具集**
+**给 AI 编码代理用的前端设计审查与发布门禁工具包**
 
-TasteCheck 以 Markdown 形式的 20 个技能（skills）供编码 agent 读取使用：设计访谈（/designsystem）生成 DESIGN-SYSTEM.md，deslop 流程移除 AI 生成 UI 的特征样式，/tastecheckpass 作为发布门禁加载真实渲染页面并输出 SHIP 或 HOLD 及逐项证据。门禁含浏览器证据驱动脚本（Node 22+ 与本地 Chrome，仅用于该驱动），带 17 例标注语料与 CI 校验。README 声明尚未验证其能产生更好的界面。通过 git clone 加 install.sh 安装，MIT 许可。
+TasteCheck 是面向编码代理的 20 个 Markdown 技能集：通过设计访谈生成设计系统文档，执行 deslop 清理 AI 生成的通用 UI 特征，并以浏览器审计作为发布门禁输出 SHIP/HOLD 判定。门禁通过 CDP 驱动本地 Chrome 运行 18 个命名探针（键盘可达性、对比度、缩放回流、泄漏密钥、模板 slop 等），fail-closed 并写 evidence.json 与 report.html。技能无需 Node，CLI 审计需 Node 22+ 与本地 Chrome；另有 Hermes 原生插件可在任务完成前强制过门禁。
 
 ## 筛选速览
 
@@ -12,24 +12,24 @@ TasteCheck 以 Markdown 形式的 20 个技能（skills）供编码 agent 读取
 |---|---|---|
 | AI 角色 | `ai-ecosystem` | LLM/agent 周边工具 |
 | 许可风险 | `permissive` | MIT |
-| 部署形态 | `None` |  |
+| 部署形态 | `library` | 以包/库形式分发 |
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |
 | 安装摩擦 | `low` | 无编译、无系统依赖或容器化 |
-| 成熟度 | `idea` | |
+| 成熟度 | — | 结构信号不足 |
 
 ## 能力要点
 
-- 20 个 Markdown 技能：设计访谈、deslop、无障碍（WCAG 2.2 AA）、主题、响应式等
-- 发布门禁 /tastecheckpass 输出 SHIP/HOLD 并要求每项检查附证据
-- 17 例标注语料（12 TP/1 FN/4 TN/0 FP），CI 阻止误报变差的改动
-- 安装器将技能链接到 ~/.agents/skills/ 及检测到的 agent 技能目录
+- 20 个 Markdown 技能，任何能读文件的代理均可使用
+- CDP 驱动本地 Chrome 的 18 探针审计，fail-closed 输出 SHIP/HOLD
+- 每个检查须给出证据（选择器/URL/数值/控制台行）方可计为通过
+- 带标注测试语料与 CI 回归门禁，并公开声明有效性验证状态为 BLOCKED
 
 ## 适用场景
 
-- 让编码 agent 生成的前端界面去除 AI 默认风格
-- 发布前对页面做键盘、对比度、缩放、泄漏等检查
-- 在 agent 写代码前确定显式的设计方向与 token 体系
+- AI 生成的 UI 看起来千篇一律，需要去除模板化特征
+- 发布前对页面做可访问性与布局回归检查
+- 为团队固定一套设计方向并让代理遵循
 
 ## 场景标签
 
@@ -37,9 +37,8 @@ TasteCheck 以 Markdown 形式的 20 个技能（skills）供编码 agent 读取
 
 ## 证据(README 行号)
 
-> L5: **Your AI-built UI stops looking AI-built.** TasteCheck is a set of skills for coding agents. A short design intervi
-> L14: 1. Install: `git clone https://github.com/KyaniteLabs/tastecheck && ./tastecheck/install.sh`
-> L18: Skills are plain Markdown, so any agent that can read files can use them. Slash commands are for Claude Code.
+> L7: **Your AI-built UI stops looking AI-built.** TasteCheck is a set of skills for coding agents. A short design intervi
+> L20: Skills are plain Markdown, so any agent that can read files can use them. Slash commands are for Claude Code.
 
 ## 星数曲线
 
@@ -55,4 +54,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-11-18 · 置信度 high · 依据 README sha `ca1dfec3ebbd` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-29 · 置信度 high · 依据 README sha `aff00e5390dd` · [字段定义](../../DATASET.md)*

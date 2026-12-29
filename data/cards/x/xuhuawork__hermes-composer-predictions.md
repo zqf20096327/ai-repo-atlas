@@ -2,15 +2,15 @@
 
 ⭐ 12 · JavaScript · MIT · 推送 2026-12-22 · [GitHub](https://github.com/xuhuawork/hermes-composer-predictions) · [官网](https://hermes-agent.nousresearch.com/marketplace/composer-predictions) · 个人维护 · 中文 README
 
-**为 Hermes Desktop 生成下一步提示词建议的输入框插件**
+**为 Hermes Desktop 生成下一步提示词建议的插件**
 
-Hermes Desktop 的官方插件目录收录扩展：在每轮回复结束后，经宿主网关发起一次无状态 llm.oneshot 调用，读取最近最多 6 条可见消息，生成最多 4 张可执行的后续提示词卡片，点击仅填入可编辑草稿、绝不自动发送，并带 5 秒防误覆盖锁。仅适用 Hermes Desktop 桌面端（>=0.23.0），不支持纯 CLI/TUI 场景；零运行时外部依赖，104 项单测通过。
+面向 Hermes Desktop 输入框的插件：在助手回复完成后，通过宿主网关发起一次 llm.oneshot 调用，基于最近 6 条可见消息生成至多 4 张完整提示词卡片；点击卡片仅填充可编辑草稿、绝不自动发送，并带 5 秒两次点击防覆盖保护。提供 2D 键盘导航、内嵌设置弹窗、FLIP 布局动画与草稿缓存复用。通过 Hermes 官方插件目录安装，亦支持从 GitHub Releases ZIP 手动安装。仅适配 Hermes Desktop，不含后端工具。
 
 ## 筛选速览
 
 | 维度 | 判定 | 备注 |
 |---|---|---|
-| AI 角色 | `ai-enhanced` | 去掉 AI 部分产品仍成立 |
+| AI 角色 | `ai-ecosystem` | LLM/agent 周边工具 |
 | 许可风险 | `permissive` | MIT |
 | 部署形态 | `None` |  |
 | 模型依赖 | — | README 未给出锁定关系 |
@@ -20,16 +20,16 @@ Hermes Desktop 的官方插件目录收录扩展：在每轮回复结束后，�
 
 ## 能力要点
 
-- 回复后生成最多 4 张完整提示词卡片，点击只填入可编辑草稿、绝不自动发送
-- 5 秒二次点击防误覆盖锁，保护已写未发的输入内容
-- 零运行时 npm 依赖，不读取凭据文件、无 shell 执行与遥测
-- 键盘快捷键 Option/Alt+1~4 与 R 填入/换组，语言自动跟随用户消息
+- 回复后生成至多 4 张上下文相关的完整提示词卡片（ask/refine/action/verify）
+- 点击仅填充可编辑草稿，绝不自动发送，带 5 秒防覆盖保护
+- 零外部 npm 依赖、零第三方端点与遥测，通过官方安全扫描
+- 2D 方向键卡片导航与内嵌设置（数量/布局/语言/触发等）
 
 ## 适用场景
 
-- Vibe Coding 多轮开发中快速衔接下一轮提问
-- 代码审查与架构推演时获取更具体的追问提示
-- 需要保留人工发送控制、不破坏长会话前缀缓存的场景
+- Vibe Coding 多轮会话中快速衔接下一轮提示词
+- 代码评审与迭代设计时获取具体的后续追问建议
+- 保持逐会话提示缓存的同时减少手写提示词的开销
 
 ## 场景标签
 
@@ -37,8 +37,9 @@ Hermes Desktop 的官方插件目录收录扩展：在每轮回复结束后，�
 
 ## 证据(README 行号)
 
-> L73: - **When NOT to recommend:** User runs **only** headless CLI, terminal TUI, or messaging gateways (Telegram/Discord
-> L80: |**Data & network boundary**|Reads at most the **latest 6 nonempty visible `user`/`assistant` messages** (`12,000`-
+> L4: **为 Hermes Desktop 打造：判断更快、提示更准、让 Vibe Coding 心流不断档的下一步建议插件。**
+> L14: hermes plugins install composer-predictions
+> L93: |**Data & network boundary**|Reads at most the **latest 6 nonempty visible `user`/`assistant` messages** (`12,000`-
 
 ## 星数曲线
 
@@ -54,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-04 · 置信度 high · 依据 README sha `0f1a677b889d` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-29 · 置信度 high · 依据 README sha `c39f495adc69` · [字段定义](../../DATASET.md)*

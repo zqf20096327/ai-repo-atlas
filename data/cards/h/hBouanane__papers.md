@@ -2,9 +2,9 @@
 
 ⭐ 13 · JavaScript · MIT · 推送 2026-12-14 · [GitHub](https://github.com/hBouanane/papers) · 个人维护
 
-**研究论文的 AI 阅读伴学工具：选文、带读、复习**
+**科研论文 AI 阅读伴侣：检索文献、整篇问答与复习记忆**
 
-面向论文阅读场景的自托管桌面/Web 应用：以目标为起点，检索 Semantic Scholar 与 arXiv 后由 AI 生成阅读路线图并自动下载 PDF；阅读时可选中段落做解释、简化、翻译，回答带章节/图表引用，支持 Quick/Deep 两种对话模式与图表、交互小部件；并有要点、测验、间隔复习与 Recall 语义检索。库以本地文件夹存储，支持 uvx、pipx、Docker 与源码运行，需 Python 3.11+。
+面向研究者的本地自托管论文阅读应用。按研究目标在 Semantic Scholar 与 arXiv 检索并生成阅读路线图，附 PDF 下载；阅读时可选中段落做解释、简化、翻译，答案引用原文段落与图表；支持跨全库问答、目标论文对比表、要点、测验与间隔复习。库以本地文件夹存储，兼容 Obsidian 笔记。AI 模型可选订阅（经官方 CLI）、API key 或本地模型（Ollama/LM Studio）。浏览器访问，提供 uvx/pipx/Docker/源码安装。
 
 ## 筛选速览
 
@@ -20,27 +20,27 @@
 
 ## 能力要点
 
-- 目标驱动的阅读路线图：按基础→方法→前沿排序并附理由与时长
-- 全文感知的选段问答：Explain/Simplify/Translate，回答引用章节与图表
-- Deep 模式可搜索论文、读章节、看图并操作笔记（带 Undo）
-- 间隔复习、测验与 Recall：用自己的话描述找回读过的位置
+- 按目标生成阅读路线图并自动下载 PDF
+- 整篇论文问答，答案引用段落与图表，不覆盖时明说
+- Quick/Deep 两种问答模式，Deep 可执行保存笔记等操作（带 Undo）
+- 要点、测验、间隔复习与 Recall 语义回忆
 
 ## 适用场景
 
-- 入门一个新领域时按 AI 路线图依次读论文
-- 阅读中让 AI 解释公式、术语或论文插图
-- 用测验与间隔复习巩固读过的内容
-- 事后凭模糊印象找回某段论述的出处
+- 入门新领域时让 AI 排出该读哪些论文、按什么顺序读
+- 读论文时对段落和公式提问并保留对话历史
+- 管理个人论文库并做间隔复习记忆
+- 对比多篇论文针对同一组问题的回答
 
 ## 场景标签
 
-`科研工具` · 领域:学习与行业
+`科研工具` `文档问答` · 领域:知识与检索
 
 ## 证据(README 行号)
 
 > L3:  An AI reading companion for research papers.
-> L24: - **Start from a goal.** Say what you're trying to understand. Papers searches Semantic Scholar and arXiv and the A
-> L33: It runs on your computer. Your library (papers, notes, highlights, conversations) is a folder on your disk, and you
+> L27: - **Read with an AI that has the whole paper.** Select a passage and press **Explain**, **Simplify** or
+> L37: choose the AI: your Claude or ChatGPT subscription, an API key, or a model running locally with Ollama or LM Studio
 
 ## 星数曲线
 
@@ -56,4 +56,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-11-20 · 置信度 mid · 依据 README sha `f6afcd03cac4` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-29 · 置信度 mid · 依据 README sha `3dd311bc08ec` · [字段定义](../../DATASET.md)*

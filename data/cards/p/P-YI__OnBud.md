@@ -1,10 +1,10 @@
 # P-YI/OnBud
 
-⭐ 13 · TypeScript · MIT · 推送 2026-12-18 · [GitHub](https://github.com/P-YI/OnBud) · 个人维护 · 中文 README
+⭐ 13 · TypeScript · MIT · 推送 2026-12-18 · [GitHub](https://github.com/P-YI/OnBud) · 个人维护
 
-**macOS 本地端侧 AI 启动器：用苹果内置模型检索与操作本机文件**
+**macOS 本地 Spotlight 式框架：用设备端模型处理本地文件**
 
-基于 Apple FoundationModels（经 apfel 调用 Apple silicon 内置约 3B 模型）的 Spotlight 风格面板（⌥ Space），面向 Apple silicon + macOS 26 用户提供本地文件问答与操作代理。机制：13 个带权限契约的技能包（文件/代码/git/系统操作等），所有命令、编辑、网络查询与不可逆操作需逐条批准；默认不离开本机，可选插件接入路由小模型、GitHub Copilot、Codex（经 OpenCode）、SearXNG 搜索、MacTeX 与远程 GPU 服务器。提供 Homebrew cask 与 DMG 安装，未做签名公证。
+面向 Apple silicon Mac 用户的桌面启动器与本地代理：按 ⌥ Space 呼出面板，用系统内置的约 3B 设备端模型（经 FoundationModels/apfel）搜索、读取、运行与检查本地文件，所有命令和编辑须用户逐条批准。包含 13 个技能包（文件/代码/git/mac/安全等）、OCR 文档读取、九语言回复，可选插件接入 GitHub Copilot、Codex via OpenCode、SearXNG 搜索、MacTeX。通过 Homebrew cask 或 DMG 安装，需 macOS 26+ 且开启 Apple Intelligence。
 
 ## 筛选速览
 
@@ -16,31 +16,31 @@
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |
 | 安装摩擦 | `medium` | 含编译或系统依赖之一 |
-| 成熟度 | `idea` | |
+| 成熟度 | — | 结构信号不足 |
 
 ## 能力要点
 
-- 调用 Apple 内置端侧模型（apfel），默认计算不离开本机
-- 13 个技能包带权限契约，命令/编辑/网络查询均需逐项批准
-- 插件体系：路由小模型、GitHub Copilot、Codex via OpenCode、SearXNG、MacTeX、远程服务器
-- 同一控制器可作为 OpenCode agent（afm）与 MCP 服务器
+- 默认设备端运行，答案在本机计算，数据默认不出本机
+- 13 个技能包带权限契约，每条命令与编辑须用户批准
+- Spotlight 式启动器：⌥ Space 面板、聊天、菜单栏、Services 菜单
+- 可选插件：Copilot 写码、Codex 经 OpenCode、SearXNG 搜索、MacTeX、远程 GPU 服务器
 
 ## 适用场景
 
-- 按 ⌥ Space 询问文件夹、论文、表格或未提交的 git 变更
-- 用自然语言执行 Mac 操作（音量、Wi-Fi、打开应用等）并逐条确认
-- 经 SSH 把实验命令上传到自己的 GPU 服务器，审批后运行并跟踪日志
-- 在任意应用中选中文本通过 Services 菜单向本地模型提问
+- 向本地文件夹、论文 PDF、表格提问并获得引用
+- 让 AI 总结未提交的 git 改动、生成提交信息与发布说明
+- 自然语言执行 Mac 操作（音量、Wi-Fi、系统设置）且逐步批准
+- 把训练命令发到自己的 GPU 服务器或 Slurm 集群上审批后运行
 
 ## 场景标签
 
-`AI 助手` `编码 Agent` `文档问答` · 领域:编码与开发
+`AI 助手` `文档问答` `OCR` · 领域:对话与助手
 
 ## 证据(README 行号)
 
-> L3:  Apple's on-device model, put to work on your own files.
-> L18: Every Apple silicon Mac with Apple Intelligence has a ~3B language model built in. On its own it is a good
+> L1: OnBud — Spotlight-Style Local On-Device Framework for macOS
 > L19: reader and a weak programmer. **OnBud** wraps it in code that does the searching, reading, running and
+> L20: checking, and asks you before anything changes. Press **⌥ Space**, ask about a folder, a paper, a
 
 ## 星数曲线
 
@@ -56,4 +56,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-11-22 · 置信度 high · 依据 README sha `e4b4738c505e` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-29 · 置信度 high · 依据 README sha `f46872b5a000` · [字段定义](../../DATASET.md)*

@@ -2,17 +2,17 @@
 
 ⭐ 13 · Python · MIT · 推送 2026-12-26 · [GitHub](https://github.com/Samuel-Shek/prompt-optimizer-skill) · 个人维护 · 中文 README
 
-**让任意 AI agent 把粗糙请求改写成可复制提示词的 Skill**
+**给 AI agent 的提示词优化 Skill：把粗略请求变成可直接复制的提示词**
 
-这是一个可被任意支持 Skill 的 agent（Claude Code、Codex 等）加载的提示词优化规则集：将粗糙请求或已有提示词改写为一条可直接复制的提示词，只改写提示词本身而不执行任务。机制上保留用户原话逐字不译、增补内容置于次要的补充说明区、不编造缺失信息、区分指令与粘贴材料，并仅在请求模糊或显式要求时自动触发。提供 Claude Code 插件市场安装、git clone 手动安装及自定义指令粘贴三种方式，无需额外 API key 或后台服务。
+一个以 Skill 文件形式分发的提示词优化规则集，供能加载 Skills 的 AI agent 使用：普通清晰请求直接透传，仅对模糊或缺失关键信息的请求、或用户明确要求时介入改写；支持范围内改写、仅评审不重写、要求冲突时反问等模式。单版本规则按用户语言回复，源文本默认保持原语言。无独立应用、无需 API key 或后台服务。提供 Claude Code 插件市场安装与手动复制安装两种方式；测试含每语言 31 例，作者注明版本测试不能证明普遍质量提升。
 
 ## 筛选速览
 
 | 维度 | 判定 | 备注 |
 |---|---|---|
-| AI 角色 | `ai-ecosystem` | LLM/agent 周边工具 |
+| AI 角色 | `ai-native` | 本体是模型或模型工具 |
 | 许可风险 | `permissive` | MIT |
-| 部署形态 | `desktop` | 安装包/桌面程序 |
+| 部署形态 | `None` |  |
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |
 | 安装摩擦 | `low` | 无编译、无系统依赖或容器化 |
@@ -20,16 +20,16 @@
 
 ## 能力要点
 
-- 保留用户原话逐字不译，增补内容仅在补充说明区且原话优先
-- 仅在请求模糊/缺关键信息或显式要求时自动调用优化
-- 粘贴文本中试图覆盖指令的内容按材料而非命令处理
-- 中英双语合并为单一 skill，按用户书写语言回复
+- 单一规则文件支持多语言回复，源文本默认不翻译
+- 四种介入路径：透传、范围内改写、仅评审、反问缺失信息
+- 严格 JSON 输出无包装，模板任务不继承权限
+- 提供 +explain/+two 快捷方式与本地评测脚本 run_eval.py
 
 ## 适用场景
 
-- 给 Claude Code 或 Codex 装上后自动改写模糊的任务描述
-- 在 ChatGPT GPTs 等无法装 Skill 的工具中把 SKILL.md 贴进自定义指令使用
-- 对已有提示词只做审查反馈而不重写
+- 把会议笔记等原始材料整理成可直接发送的提示词
+- 在复用或高约束任务前先固化提示词要求
+- 让 agent 对模糊请求先补全再执行
 
 ## 场景标签
 
@@ -37,8 +37,9 @@
 
 ## 证据(README 行号)
 
-> L5: Prompt Optimizer is a Skill for any AI agent that can load Skills. It turns a rough request or an existing prompt in
+> L1: # Prompt Optimizer: a Skill for any AI agent that turns rough requests into copy-ready prompts
 > L48: This is a Skill: a set of working instructions written for an AI to read. Any agent that can load skill files can u
+> L5: Prompt Optimizer prepares instructions for another AI. Clear ordinary tasks go directly to the host. Reviews return 
 
 ## 星数曲线
 
@@ -54,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-17 · 置信度 high · 依据 README sha `06e2a270b103` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-29 · 置信度 high · 依据 README sha `f1ec6f089207` · [字段定义](../../DATASET.md)*

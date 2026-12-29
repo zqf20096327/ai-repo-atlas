@@ -2,9 +2,9 @@
 
 ⭐ 13 · TypeScript · MIT · 推送 2026-12-24 · [GitHub](https://github.com/ChloeVPin/Wat) · [官网](https://ohwat.vercel.app) · 个人维护
 
-**终端命令失败时输入 wat，生成手绘修复面板并一键修复**
+**终端开发者的报错解释与一键修复面板工具**
 
-一个基于 Electron 的终端应用：命令失败后输入 `wat`，模型根据命令、退出码与输出尾部生成一张 OpenUI Lang 格式的手绘修复画面，任何修改都需二次点击确认，模型不获得 shell 权限。可作为独立终端（支持 zsh/bash/fish 钩子与浮动面板）安装，也可通过 hook 接入现有终端，另含长命令完成通知、可点击输出、标签页，以及拦截编码 agent 危险命令的 guard 功能。秘密发送前脱敏，文件内容不上传。
+一个桌面终端应用（Electron/React/TypeScript）：当命令执行失败时，输入 `wat`，旁边面板会给出失败原因和修复按钮，点击前不做任何更改。示例场景如端口占用时提供停止进程、换端口或查看占用者的操作按钮。模型接入需用户自己的 API key 或已登录的编码 agent（如 Claude Code 或 Codex）；部分功能（`wat run this`、`wat what changed`）无需模型即可使用。支持 macOS 13+ 和 Linux，通过下载安装包安装，未做 macOS 公证需手动放行。
 
 ## 筛选速览
 
@@ -13,33 +13,32 @@
 | AI 角色 | `ai-native` | 本体是模型或模型工具 |
 | 许可风险 | `permissive` | MIT |
 | 部署形态 | `desktop` | 安装包/桌面程序 |
-| 模型依赖 | local-ok | 支持本地模型 |
+| 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |
 | 安装摩擦 | `low` | 无编译、无系统依赖或容器化 |
 | 成熟度 | — | 结构信号不足 |
 
 ## 能力要点
 
-- 模型生成手绘面板解释失败原因，仅按钮点击可触发 Mutation 工具
-- 流式渲染时逐句校验，失败画面自动修复一轮后走安全兜底
-- 破坏性操作先询问并具名（进程 PID、回收站、git 备份 ref），支持 Ctrl+Z 撤销
-- guard 功能为 Claude Code 等编码 agent 添加 PreToolUse 拦截钩子
+- 命令失败后输入 `wat` 打开解释面板，含可点击的修复按钮
+- 修复需经用户点击确认，点击前不做更改
+- 支持自有 API key 或已登录的编码 agent（Claude Code/Codex）作为模型来源
+- 提供浏览器版 demo 可先行试用
 
 ## 适用场景
 
-- 命令报错时一键修复并顺便学习该命令的正确用法
-- 在任意终端里输入 wat 诊断端口占用、磁盘空间等故障
-- 给编码 agent 的 git push --force、rm -rf 等命令加一道确认闸门
+- npm run dev 等开发命令报错时查看原因并选择修复动作
+- 排查端口占用等常见本地开发环境问题
+- 在安装前通过浏览器 demo 体验功能
 
 ## 场景标签
 
-`AI 助手` · 领域:对话与助手
+ · 领域:开发者工具/终端
 
 ## 证据(README 行号)
 
-> L3: **A command fails. You type `wat`. One hand-drawn screen fixes it, with real buttons. Not a chat.**
-> L127: 1. `wat` sends the model what failed: the command, its exit code, the last lines of output and a few
-> L131: 3. `Query(...)` reads the machine; `Mutation(...)` names a typed tool, and only a button's action can
+> L5: A terminal that explains what just failed, with buttons that fix it.
+> L9: **You need a model for that**: your own API key, or a coding agent you are already signed into, such as Claude Code 
 
 ## 星数曲线
 
@@ -55,4 +54,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-14 · 置信度 mid · 依据 README sha `368d3297b4f8` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-29 · 置信度 high · 依据 README sha `06200aa35446` · [字段定义](../../DATASET.md)*

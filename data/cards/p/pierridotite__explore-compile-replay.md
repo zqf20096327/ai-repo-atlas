@@ -1,10 +1,10 @@
 # pierridotite/explore-compile-replay
 
-⭐ 13 · TypeScript · Apache-2.0 · 推送 2026-12-21 · [GitHub](https://github.com/pierridotite/explore-compile-replay) · [官网](https://pierridotite.github.io/explore-compile-replay/) · 个人维护
+⭐ 13 · TypeScript · Apache-2.0 · 推送 2026-12-21 · [GitHub](https://github.com/pierridotite/explore-compile-replay) · [官网](https://pierridotite.github.io/explore-compile-replay/) · 个人维护 · 中文 README
 
-**AI agent 探索一次、编译为标准测试、在 CI 无模型回放的工具**
+**把 agent 的一次探索编译成无模型 CI 回放的测试模式与契约**
 
-ECR 是一个确定性的 agent 测试模式与开放契约：agent 按角色探索应用一次，动作与断言记录为类型化 trace，再编译为普通测试文件（当前为移动端 Maestro flow），在 CI 中无模型、无 token 地回放，每次判定相同。应用变更时由有界 repair 修补失效步骤且不弱化检查。附 trace 格式 JSON Schema、适配器契约、七条法则与一致性检查套件。当前在玩具系统与 demo 移动应用上端到端可跑，尚无 npm 包，iOS 未支持。
+ECR 是一个确定性 agent 测试模式与开放契约：agent 按角色探索应用一次，动作与检查被记录为类型化 trace，编译为标准测试文件（当前移动端编译为 Maestro flow），在 CI 中无模型、无 token 回放且判定确定。应用变更时由 agent 提议修补动作，有界 repair 只允许改定位方式、不允许削弱检查。附带 ecr 命令（validate/compile/replay/repair/diff/conformance）、参考适配器、JSON Schema 规范与合规性检查套件。需 Node 22.18+ 与 pnpm，从源码克隆运行，尚无 npm 包，暂不支持 iOS。
 
 ## 筛选速览
 
@@ -20,16 +20,16 @@ ECR 是一个确定性的 agent 测试模式与开放契约：agent 按角色探
 
 ## 能力要点
 
-- trace 编译为可独立运行的测试文件，编译与回放均不调用模型
-- 有界 repair：补丁只作用于失败步骤，不改变测试断言
-- 七条法则（确定性/忠实性/可追溯/无模型等）与逐条一致性检查套件
-- 规范以 JSON Schema 发布，定位为任何人可实现的标准
+- trace 编译为独立运行的标准测试文件，回放不调用模型
+- 七条法则（确定性、保真、可溯源、无模型等）与逐条合规检查套件
+- 有界修复：只改失败步骤的定位，不移除或削弱任何检查
+- 规范含 JSON Schema 格式的 trace 格式与适配器契约，可被第三方实现
 
 ## 适用场景
 
-- 把 agent 探索发现的行为固化为 CI 中可重复运行的测试
-- 对移动应用做无模型的确定性回放测试
-- 按契约实现自己的适配器并通过一致性套件验证
+- 把 agent 探索发现的行为回归固化为 CI 中可重复运行的测试
+- 在应用文本或结构变更后对既有测试做受约束的自动修补
+- 为自研应用编写安全类回归测试（越权访问、未付费页面等）
 
 ## 场景标签
 
@@ -37,9 +37,9 @@ ECR 是一个确定性的 agent 测试模式与开放契约：agent 按角色探
 
 ## 证据(README 行号)
 
-> L18:  Explore once with an agent. The trace is compiled to a test file that runs without ECR and is replayed in CI with 
-> L76: ECR is meant to be a standard that anyone can implement, not one tool.
-> L97: - **Works today:** the `ecr` command (`validate`, `compile`, `replay`, `repair`, `conformance`), a reference adapte
+> L21:  Explore once with an agent. The trace is compiled to a test file that runs without ECR and is replayed in CI with 
+> L92: ECR is meant to be a standard that anyone can implement, not one tool.
+> L106: |L4|No model|Compiling and replaying call no model|
 
 ## 星数曲线
 
@@ -55,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-11-26 · 置信度 mid · 依据 README sha `d868cb3c23d1` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-29 · 置信度 mid · 依据 README sha `6a93823d98ff` · [字段定义](../../DATASET.md)*

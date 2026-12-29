@@ -2,9 +2,9 @@
 
 ⭐ 13 · Python · Unlicense · 推送 2026-11-27 · [GitHub](https://github.com/R3DRUN3/reconai) · 个人维护
 
-**给安全团队用 LLM agent 驱动的授权侦察扫描 API 服务**
+**容器化侦察扫描 API：LLM 代理调用授权工具并生成报告**
 
-一个内含 LLM agent 的 Kali 容器，以 REST API 形式提供：POST 提交目标后，agent 按白名单运行 nuclei、gobuster、wpscan、nmap 等非侵入工具，返回 JSON 结果与 Markdown 报告。与给予 LLM shell 的进攻型 agent 框架不同，它只允许清单内工具、单 agent、调用次数受限（默认 30 次）、范围在代码层强制执行，支持批量最多 50 个并发扫描，定位为快速发现低危暴露面的自动化侦察。通过 docker 运行，需配置 OpenAI 兼容 API。
+reconai 是一个带 API 与 LLM agent 的 Kali 容器：用户 POST 目标，agent 按白名单对目标运行允许的非侵入工具（默认 nuclei/gobuster/wpscan/nmap），返回 JSON 结果与 Markdown 报告。范围校验在代码层强制执行，禁止 shell 访问、多 agent 循环与漏洞利用；每次扫描限 30 次 LLM 调用，支持批量最多 50 个并发扫描。部署方式为 Docker，配置经 .env 环境变量完成。
 
 ## 筛选速览
 
@@ -20,16 +20,17 @@
 
 ## 能力要点
 
-- 单一 HTTP API 提交扫描并获取 Markdown 报告，支持批量 50 个并发
-- 工具白名单与非侵入参数，scope 在代码层强制校验
+- 单一 agent + 工具白名单，非侵入 flag 运行，范围在每个调用中代码强制
+- REST API 支持单次与批量（≤50）扫描，输出 Markdown 报告
 - 兼容任何支持 tool calling 的 OpenAI 兼容 API（OpenAI、Azure、vLLM、Ollama、LiteLLM）
-- 每次扫描输出工具运行的精确命令、状态与输出（tool_runs）
+- SCOPE_ALLOWLIST 域名/CIDR 白名单与并发数、步数、超时配置
 
 ## 适用场景
 
-- 用 cron 或 CI 每晚对自己的域名做边界检查并对比报告
-- 新子域名上线后快速查看实际暴露面
-- 批量提交域名做程序化轻量扫描
+- 每晚用 cron 或 CI 对自有域名做持续边界检查并对比报告
+- 新子域名上线后快速确认实际暴露面
+- 一次 HTTP 调用替代多个工具封装做轻量扫描
+- 批量提交多个授权目标并行侦察
 
 ## 场景标签
 
@@ -55,4 +56,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-11-27 · 置信度 high · 依据 README sha `9320b7036eba` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-29 · 置信度 high · 依据 README sha `dd1f4c6b5d63` · [字段定义](../../DATASET.md)*

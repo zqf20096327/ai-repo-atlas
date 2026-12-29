@@ -2,44 +2,44 @@
 
 ⭐ 13 · Python · MIT · 推送 2026-12-22 · [GitHub](https://github.com/negativexq/agentic-customer-service-platform) · [官网](https://omerfkoc.dev/projects/agentic-customer-service-platform) · 个人维护
 
-**生产导向的客服 AI agent 控制平面：LLM 提议、确定性软件裁决执行**
+**面向客服运营的 Agentic AI 平台：LLM 提议、确定性控制面执行**
 
-面向客服运营的参考实现平台：回答政策/FAQ 问题（混合检索+溯源校验），并执行订单查询、退款、取消、建单、人工升级等受控操作。核心机制是权限边界：LLM 只产出语义提议，认证、目标解析、策略、确认、幂等与执行由服务端确定性代码持有，RAG 证据不授予变更权限。技术栈为 LangGraph+PostgreSQL 检查点、FastAPI、Qdrant 混合检索、React 操作台、OpenTelemetry/Jaeger 可观测性，通过 Docker Compose 本地运行。声明的评估证据为参考部署级别，非无限制生产认证。
+以 LangGraph 工作流为核心的客服运营平台参考实现，覆盖订单查询、退款、取消、工单创建与人工转接。关键机制是权限边界：LLM 仅输出语义提议，认证、范围解析、策略、确认、重验证、幂等与执行均由服务端确定性代码控制；RAG 使用混合检索与 grounding 校验，证据不授予权限。附带 AgentOps 运营台（监控、接管、审计、知识编辑），README 给出以 Docker 为主的本地部署路径，并声明当前证据状态为 READY WITH WARNINGS。
 
 ## 筛选速览
 
 | 维度 | 判定 | 备注 |
 |---|---|---|
-| AI 角色 | `ai-ecosystem` | LLM/agent 周边工具 |
+| AI 角色 | `ai-native` | 本体是模型或模型工具 |
 | 许可风险 | `permissive` | MIT |
 | 部署形态 | `self-host` | docker 或自建部署 |
-| 模型依赖 | — | README 未给出锁定关系 |
+| 模型依赖 | local-ok | 支持本地模型 |
 | 硬件要求 | — | 无带数字的原话,不猜 |
 | 安装摩擦 | `low` | 无编译、无系统依赖或容器化 |
 | 成熟度 | — | 结构信号不足 |
 
 ## 能力要点
 
-- LLM 语义提议与确定性执行权限分离（编译、策略、确认、再校验、幂等）
-- 混合 dense/BM25 检索与溯源校验，证据不足时拒答
-- 跨重启的工作流挂起/恢复与幂等写入防重复业务效果
-- 只读操作台串联 Request→Evidence→Outcome 全链路审计
+- LLM 仅生成语义提议，执行权威由确定性控制面持有
+- LangGraph 有状态工作流：确认边界、挂起恢复、幂等防重复
+- 混合 dense/BM25 检索与 grounding 校验，证据不足时拒答
+- AgentOps 运营台：接管会话、逐 run 审计、版本化知识/指引管理
 
 ## 适用场景
 
-- 搭建带受控退款/取消操作的客服 agent 系统
-- 研究 LLM 不直接持有工具调用权限的架构模式
-- 为客服工作流引入确认边界、再校验与操作员审计
+- 搭建有退款/取消等敏感操作的客服助手并保留人工确认
+- 需要审计每条 AI 决策从提议到执行的客服团队
+- 作为 LLM 权限边界设计的参考实现来研究部署
 
 ## 场景标签
 
-`Agent 框架` `RAG` `聊天机器人` · 领域:Agent 开发
+`LLM 可观测性` `RAG` · 领域:评测与运维
 
 ## 证据(README 行号)
 
-> L7: Unlike a typical tool-calling chatbot, the LLM never receives direct mutation authority. It produces a semantic prop
-> L202: |Agent orchestration|LangGraph + PostgreSQL checkpoints|
-> L220: Open <http://localhost:5173>. Setup applies migrations, seeds records, and loads the bundled knowledge base; stop 
+> L5: **A production-oriented Agentic AI Control Plane for reliable customer-support workflows.**
+> L7: This reference implementation answers knowledge questions and performs controlled actions such as order lookup, refu
+> L9: Unlike a typical tool-calling chatbot, the LLM never receives direct mutation authority. It produces a semantic prop
 
 ## 星数曲线
 
@@ -55,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-11-01 · 置信度 mid · 依据 README sha `c53e99c6efe4` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-29 · 置信度 mid · 依据 README sha `e06a759c46c0` · [字段定义](../../DATASET.md)*

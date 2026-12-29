@@ -2,44 +2,45 @@
 
 ⭐ 13 · Python · MIT · 推送 2026-12-27 · [GitHub](https://github.com/raffaelefarinaro/ciaobot) · [官网](https://www.raffaelefarinaro.com/ciaobot/) · 个人维护
 
-**围绕 Claude Code/OpenCode 的个人助理与第二大脑工作区**
+**为 Claude Code/OpenCode 等 agent 提供持久工作区的个人助手**
 
-面向个人用户的持久工作区应用：调用已登录的 Claude Code 或 OpenCode CLI 执行任务，在其上添加项目、持久记忆、文件与定时任务，按 workspace→project→chat 组织。聊天归档时将有价值内容以 Markdown 存入用户自选文件夹；记忆支持提案、撤销与夜间整理。云端或本地模型均可，通过 OpenCode 可接入 OpenAI、OpenRouter、Ollama 等提供商。macOS（Apple Silicon）提供安装脚本，Windows 11 为预览版。
+Ciaobot 是围绕已有 agent CLI（Claude Code、Codex、Antigravity CLI、OpenCode）构建的持久个人工作区：按 workspace→project→chat 组织工作，提供持久记忆、Markdown 笔记、文档附件、定时任务与可复核的记忆入库流程（记忆变更进 Git 历史，可回滚）。它本身不托管模型，登录与模型选择来自本机已安装的 agent CLI；macOS 提供 DMG 应用，Linux 通过安装脚本以 uv 部署并运行 systemd 服务，另有 iPhone/iPad 客户端与浏览器访问。
 
 ## 筛选速览
 
 | 维度 | 判定 | 备注 |
 |---|---|---|
-| AI 角色 | `ai-native` | 本体是模型或模型工具 |
+| AI 角色 | `ai-ecosystem` | LLM/agent 周边工具 |
 | 许可风险 | `permissive` | MIT |
-| 部署形态 | `library` | 以包/库形式分发 |
-| 模型依赖 | local-ok | 支持本地模型 |
+| 部署形态 | `None` |  |
+| 模型依赖 | locked-api |  |
 | 硬件要求 | — | 无带数字的原话,不猜 |
 | 安装摩擦 | `low` | 无编译、无系统依赖或容器化 |
-| 成熟度 | `idea` | |
+| 成熟度 | — | 结构信号不足 |
 
 ## 能力要点
 
-- 驱动 Claude Code/OpenCode CLI，自身无模型账号
-- 归档聊天生成 Markdown 笔记，文件夹归用户所有
-- 可审查的记忆系统：提案、撤销、夜间整理
-- 项目可关联 git 仓库并提供代码模式
+- 为 agent 对话提供项目上下文、持久记忆与可复核的记忆队列
+- 笔记为自有 Markdown 文件，工作区带私有 Git 备份与历史回滚
+- 项目可关联 Git 仓库进入 code mode，读取 AGENTS.md 与技能
+- Artifacts 仪表盘支持定时刷新（如每周一 08:00 更新）
 
 ## 适用场景
 
-- 让多个 AI 代理共享同一份项目背景与持久记忆
-- 把每周重复任务设为定时自动化并查看结果
-- 在聊天旁管理、批注自己的 Markdown 笔记
+- 让 Claude Code/OpenCode 的对话积累并记住项目背景
+- 每周自动跑重复任务并留下可检查的结果
+- 把 agent 产出整理为可审阅、可回滚的 Markdown 知识库
+- 通过手机浏览器或 App 远程访问本机 agent
 
 ## 场景标签
 
-`编码 Agent` `AI 助手` `知识库管理` · 领域:编码与开发
+`AI 助手` `知识库管理` · 领域:对话与助手
 
 ## 证据(README 行号)
 
 > L5: Ciaobot is your **second brain and personal assistant**: a persistent personal workspace for the agents you already 
-> L7: **Your agents do the work. Ciaobot keeps the context.** Claude Code and OpenCode handle models and tools; Ciaobot ad
-> L41: - **Claude:** install Claude Code (`curl -fsSL https://claude.ai/install.sh | bash`) and run `claude auth login`. I
+> L7: **Your agents do the work. Ciaobot remembers.** The agents handle models and tools; Ciaobot adds projects, durable m
+> L33: Ciaobot drives the agent CLI installed on the computer running Ciaobot. Your login and model choices come from that
 
 ## 星数曲线
 
@@ -55,4 +56,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-11-01 · 置信度 mid · 依据 README sha `13facdbe3153` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-29 · 置信度 high · 依据 README sha `1dcf045e80d4` · [字段定义](../../DATASET.md)*

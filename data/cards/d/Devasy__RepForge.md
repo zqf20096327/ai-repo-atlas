@@ -2,9 +2,9 @@
 
 ⭐ 13 · Dart · Apache-2.0 · 推送 2026-12-25 · [GitHub](https://github.com/Devasy/RepForge) · 个人维护
 
-**开源 Android 健身记录应用，可选接入 Gemini AI 教练分析训练数据**
+**面向健身者的离线训练记录 Android 应用，带可查自身数据的 AI 教练**
 
-基于 Flutter 的开源 Android 健身日志应用，支持离线记录组数/重量/休息、例行计划、多周训练程序、估计 1RM 与肌肉群训练量分析，可连接 Android Health Connect 获取睡眠和心率数据。可选的 Gemini AI 教练通过只读、限定范围的 schema-aware SQL 检索本地训练记录，生成解释、图表与训练计划（写入需显式批准）；AI 功能需用户自备 API key。仓库同时提供可复用的 Dart agent 编排包（未发布 pub.dev，仅本地 path 依赖）与 GenUI 生成界面模块。
+开源 Android 健身日志应用：记录组数/次数/重量/休息，跟踪趋势、估算 1RM 与个人记录，支持 Health Connect 数据与本地备份导出。AI 教练为可选功能，使用用户自备的 Gemini API key，通过 schema-aware SQL 只读查询训练与健康数据并生成图表；程序写入需显式批准。仓库同时提供可复用的 Dart agent 编排包（工作流图、检查点、审批、GenUI、Langfuse 追踪），作为 Flutter AI 应用参考实现。安装方式为 F-Droid、Google Play 或 APK；源码构建需 Flutter 3.50.0 与 Android 工具。
 
 ## 筛选速览
 
@@ -20,17 +20,16 @@
 
 ## 能力要点
 
-- 离线优先：记录、例行与分析无需账号即可本地使用
-- Gemini 教练以只读、限流的 schema-aware SQL 查询本地训练数据，支持图表等结构化输出
-- 可复用四个私有 Dart 编排包：模型/工具循环、SQLite 检查点、Flutter 集成、Gemini 适配器
-- GenUI 模块将模型输出的 JSON 渲染为本地注册组件（图表/卡片等），不执行模型生成的 Dart
+- 可选 Gemini AI 教练：schema-aware SQL 只读查询训练数据并生成结构化视图
+- MCP 配对桌面助手（Codex/Claude Code/Antigravity），写入需手机端批准
+- 可复用 ai_orchestration 编排包：检查点、审批、执行预算、工具授权
+- GenUI 组件注册表：将模型 JSON 渲染为本地图表与卡片
 
 ## 适用场景
 
-- 离线记录健身房训练并追踪进步与个人记录
-- 向 AI 教练提问自己三个月内的深蹲进展等趋势问题
-- 把 agent 编排或生成式 UI 模块复用到其他 Flutter 应用
-- 通过 Health Connect 将睡眠/心率数据与训练结合查看
+- 离线记录健身房训练并查看进度趋势
+- 让 AI 教练基于自己的训练史生成多周计划
+- 把桌面 AI 编码助手接入手机训练数据做分析
 
 ## 场景标签
 
@@ -39,8 +38,8 @@
 ## 证据(README 行号)
 
 > L18: RepForge helps you record what you did, see what changed, and decide what to do next. Log a gym session, follow a r
-> L26: |Understand your own records|Ask the optional Gemini coach to retrieve training history, investigate a trend, and p
-> L141: Workout logging, routines, and standard analytics work locally. The optional AI coach and AI planning features sen
+> L27: |Keep control of your data|Store records on-device and export/import backups. The optional built-in Coach uses your
+> L149: Workout logging, routines, and standard analytics work locally. The optional AI coach and AI planning features sen
 
 ## 星数曲线
 
@@ -56,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-11-20 · 置信度 high · 依据 README sha `6e7bc17ea5d7` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-29 · 置信度 high · 依据 README sha `32965ac37864` · [字段定义](../../DATASET.md)*

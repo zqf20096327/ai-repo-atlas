@@ -2,9 +2,9 @@
 
 ⭐ 13 · Emacs Lisp · GPL-3.0 · 推送 2026-12-27 · [GitHub](https://github.com/smyrgeorge/agent-workspace) · 个人维护
 
-**让多个编码 agent 以团队形式协作一个项目的 Emacs 应用**
+** Emacs 中多编码 agent 协同工作的编排应用**
 
-一个 Emacs 包，把多个编码 agent 组织为同一项目上的 crew：每个 agent 有名字、角色、颜色与状态，在各自的 git worktree 与分支上工作，互不干扰用户的检出。角色以 Markdown 文件定义（含权限、模型、接单范围），issue 来自 Beads（bd），agent 自主领取任务并通过 issue 交接。界面包含 issue 列表、每 agent 一个窗格的舞台与 crew 聊天室，支持合并审查、举手审批、事件收件箱与 JSON 命令行。要求 Emacs 29.1+、agent-shell、git 与 bd；目前 issue 跟踪仅支持 Beads，包尚未上架 MELPA。
+Emacs 包：将多个编码 agent 组成 crew 在同一项目上协作，每个 agent 有名称、角色、颜色与状态，在独立 git worktree 与分支中工作。提供 issue 面板、agent 舞台、Activity 聊天面板的统一界面；角色以 Markdown 文件定义（权限、模型、指令）；支持自动领取 issue 的循环、流程（flow）定义、监控器与合并分支视图。依赖 Emacs 29.1+、agent-shell、git 与 Beads 的 bd，目前 issue 跟踪仅支持 Beads。
 
 ## 筛选速览
 
@@ -20,16 +20,16 @@
 
 ## 能力要点
 
-- 每 agent 独立 git worktree 与分支，按 issue 命名
-- 角色与 crew 均为 Markdown 文件，内置 12 个角色与 3 个 crew
-- 支持 agent-shell 可运行的多种编码 agent（默认 Claude Code）
-- bin/agent-workspace 命令行以 JSON 驱动全部操作
+- 每个 agent 独立 git worktree 与分支，互不干扰
+- 角色与 crew 以 Markdown 文件定义，内置 12 个角色与 3 个 crew
+- agent 自动领取 issue 并通过 issue 交接工作
+- 提供 pulse 统计、minimap 与监控器（停滞提醒等）
 
 ## 适用场景
 
-- 让多个编码 agent 并行处理项目 issue 并逐分支审查合并
-- 按角色组建 builder/tester/reviewer 协作流水线
-- 从脚本或 CI 向 agent 投递事件
+- 在 Emacs 中让多个 agent 分工处理项目 issue
+- 让 builder/tester/reviewer 角色组成自动流转的开发流程
+- 从手机经 Telegram 扩展查看和指挥 agent crew
 
 ## 场景标签
 
@@ -38,8 +38,8 @@
 ## 证据(README 行号)
 
 > L3: **A crew of coding agents on one project, run from one app in Emacs.**
-> L28: - **Any agent agent-shell runs**: Claude Code by default; Codex, Gemini CLI, OpenCode, Qwen Code, Copilot, Goose an
-> L168: Emacs runs each agent as an agent-shell session in its own worktree, `.agent-shell/worktrees/ROLE-NAME`, and follo
+> L30: - **Any agent agent-shell runs**: Claude Code by default; Codex, Gemini CLI, OpenCode, Qwen Code, Copilot, Goose an
+> L143: - agent-shell, installed as a dependency.
 
 ## 星数曲线
 
@@ -55,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-07 · 置信度 high · 依据 README sha `322eaa91fe95` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-29 · 置信度 high · 依据 README sha `b6cbbb57934f` · [字段定义](../../DATASET.md)*

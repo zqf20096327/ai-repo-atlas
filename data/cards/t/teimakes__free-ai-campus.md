@@ -2,9 +2,9 @@
 
 ⭐ 13 · Unlicense · 推送 2026-11-23 · [GitHub](https://github.com/teimakes/free-ai-campus) · 个人维护
 
-**面向韩国学习者的 ML/DL·LLM·Agent 免费公开课策展清单**
+**面向学习者的 ML/DL·LLM·Agent 免费公开课与资料韩英策展清单**
 
-一个韩语/英语的 ML·DL·LLM·AI Agent 公开讲座与实资料聚合仓库：收录韩国高校（首尔大、高丽大、KAIST）、韩国企业（Upstage、AIFactory）与海外高校（Stanford、MIT、CMU、Berkeley）及企业（OpenAI、Anthropic、Hugging Face、Microsoft）的课程链接，按
+聚合免费公开的机器学习、深度学习、LLM 与 AI Agent 讲座、讲义和代码资源的目录仓库：按三条 from scratch 学习路径（ML/DL、LLM、AI Agent）编排大学课程顺序，提供目的导向的韩语学习指南，分栏收录韩国高校与企业公开课、海外大学课程（Stanford/MIT/CMU 等）及 YouTube 频道资源，并标注各课程的韩语翻译可用状态。面向韩语学习者，贡献指南开放。
 
 ## 筛选速览
 
@@ -20,16 +20,17 @@
 
 ## 能力要点
 
-- 三条 from scratch 学习路径，各配 9 门大学公开课顺序与动手任务
-- 韩语/英语双语的课程·笔记·代码资源目录
-- 为部分资料提供韩语学习指南（前置知识、实目标）
-- YouTube 频道专栏收录 Karpathy、Raschka 等 from scratch 实教程
+- 三条 from scratch 学习路径各含 9 个大学公开课序列
+- 按学习目的组织的韩语指南（深度学习实现、LLM 微调、强化学习、Agent 开发）
+- 收录韩国高校（首尔大/高丽大/KAIST）与企业公开课及频道链接
+- 逐条标注课程视频、讲义与韩语翻译版本的公开状态
 
 ## 适用场景
 
-- 为 ML/DL 或 LLM 从零学习挑选大学公开课顺序
-- 找带韩语指南的强化学习、Agent 实课程
-- 检索韩国高校与韩国 AI 企业的公开讲座资源
+- 我想找从零开始学 LLM 的大学课程顺序
+- 我需要韩语讲解的强化学习或深度学习学习资料
+- 我想了解斯坦福/CMU 最新 AI Agent 课程的公开讲义
+- 我想为韩语学习者推荐公开的 ML/DL 实践课程
 
 ## 场景标签
 
@@ -54,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-11-18 · 置信度 high · 依据 README sha `d03449054051` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-29 · 置信度 high · 依据 README sha `82102e4ec69d` · [字段定义](../../DATASET.md)*

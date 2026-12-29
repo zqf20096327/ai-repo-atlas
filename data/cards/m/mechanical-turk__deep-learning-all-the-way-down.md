@@ -1,10 +1,10 @@
 # mechanical-turk/deep-learning-all-the-way-down
 
-⭐ 13 · C++ · 推送 2026-11-16 · [GitHub](https://github.com/mechanical-turk/deep-learning-all-the-way-down) · [官网](https://www.youtube.com/playlist?list=PLZSg76FHvdTw) · 组织维护
+⭐ 13 · C++ · 推送 2026-11-16 · [GitHub](https://github.com/mechanical-turk/deep-learning-all-the-way-down) · [官网](https://www.youtube.com/playlist?list=PLZSg76FHvdTw) · 个人维护
 
-**用现代 C++ 从第一性原理构建深度学习的教学代码系列**
+**用现代 C++ 从零构建深度学习基础的教学系列**
 
-配合 YouTube 视频系列的 code-first 教学仓库：每集对应一个 Git commit，从张量存储、逐元素运算、广播、矩阵乘法，逐步构建反向模式自动微分、神经网络层（Linear/Tanh/ReLU/Residual/Sequence），直到用 softmax 与交叉熵在 MNIST 上训练多层感知机。代码为 C++23，仅依赖标准库，可用 Clang 或 GCC 编译运行，每集程序用断言自检。README 明确声明这是教学实现，不是生产框架，也不试图替代 PyTorch；GPU 编程与 CUDA 内核为后续规划章节。
+一个配套 YouTube 视频的代码优先教学系列：从张量存储与反向模式自动微分出发，逐集构建到神经网络、MNIST 训练、性能工程、GPU 编程与自定义 CUDA 内核。每集以一个 Git commit 保存屏幕上的代码，代码自包含、仅依赖 C++ 标准库，用断言验证行为。README 明确说明这是教育性实现，而非生产框架。适合想理解深度学习框架内部数学与数据结构的学习者。
 
 ## 筛选速览
 
@@ -20,16 +20,16 @@
 
 ## 能力要点
 
-- 每集以 Git commit 保存屏幕上编写的代码，可检出历史版本
-- 实现张量运算、NumPy 风格广播与反向模式自动微分（标量与张量两级）
-- 可组合的 Layer 接口与 Sequence 容器，支持残差连接与嵌套
-- C++23 单文件程序，仅依赖标准库，MNIST 示例含脚本下载数据
+- 15 集课程，每集对应可检出的 Git commit 代码检查点
+- 单文件 C++23 实现：张量、广播、反向模式 autograd、Linear/ReLU/Tanh 层
+- 内置梯度下降、动量与 Adam 优化器及 MNIST 小批量训练示例
+- 仅依赖 C++ 标准库，用 Clang 或 GCC 即可编译运行
 
 ## 适用场景
 
-- 想理解 PyTorch 等框架内部数学与数据结构的开发者按集学习
-- 对照 commit 逐步阅读并运行每集的自包含代码
-- 作为 C++ 实现张量、autograd 与训练循环的参考代码
+- 系统学习张量、计算图与反向传播的底层实现
+- 配合视频系列逐集跟随代码并检出对应 commit 复现
+- 了解框架内部的数学推导与 C++ 数据结构设计
 
 ## 场景标签
 
@@ -37,9 +37,9 @@
 
 ## 证据(README 行号)
 
-> L5: Build the foundations of deep learning from first principles in modern C++.
-> L15: Each episode ends with a Git commit that preserves the code written on screen.
-> L48: This is an educational implementation, not a production framework or an
+> L1: Deep Learning, All the Way Down: deep learning from first principles in modern C++
+> L7: This code-first series starts with tensor storage and automatic differentiation,
+> L49: This is an educational implementation, not a production framework or an
 
 ## 星数曲线
 
@@ -55,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-11-01 · 置信度 high · 依据 README sha `92ab45617012` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-29 · 置信度 high · 依据 README sha `e14caf6590cc` · [字段定义](../../DATASET.md)*

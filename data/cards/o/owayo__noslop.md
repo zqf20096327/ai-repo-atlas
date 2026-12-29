@@ -1,10 +1,10 @@
 # owayo/noslop
 
-⭐ 13 · Rust · MIT · 推送 2026-12-26 · [GitHub](https://github.com/owayo/noslop) · 个人维护 · 中文 README
+⭐ 13 · Rust · MIT · 推送 2026-12-26 · [GitHub](https://github.com/owayo/noslop) · 个人维护
 
-**检测日语文章中 AI 写作惯用痕迹的 Rust Linter**
+**检测日语文本与代码注释中 AI 写作痕迹的 Rust linter**
 
-面向日语写作者与开发者的 Rust 命令行 Linter：用固定规则与文字统计检测 LLM 生成文本中常见的定型句、反复对比、单调节奏等『AI 臭さ』痕迹，另设可读性检查通道；通过内置 IPAdic 形态素词典判定品词规则，单个二进制运行、并行处理文件。可解析 Markdown 与 tree-sitter 提取的 19 种语言代码注释/静态文案。提供 MCP 服务器与 Claude Code 钩子，让 AI agent 写完后自行复查；也可用 `noslop calibrate` 在自有语料上校准规则。README 明确声明它不判定文章是否由 AI 写作。
+noslop 是一个 Rust 编写的 linter，针对日语文档、代码注释、静态字符串与 JSX/HTML 文案，按固定规则指认 LLM 生成文本的常见特征：定型句式、对比句重复、句长过于整齐的节奏、教科书式排版等。判定基于字种、词句模式与句长统计，词性类规则使用内置形态素解析词典。输出区分 slop 与 readability 两条通道，并标注线索强度（强/中/弱）与严重度；明确定位为提示可疑位置而非判定作者。提供 MCP 服务器、Claude Code 钩子、技能安装等入口，可将修订指示以 Markdown/JSON/TOON 交给 AI agent 复查。
 
 ## 筛选速览
 
@@ -20,21 +20,21 @@
 
 ## 能力要点
 
-- 基于规则与统计检测 AI 写作痕迹，为每条指摘标注手挂かり强度（强/中/弱）
-- 内置 IPAdic 词典的单文件二进制，无需安装配置即可并行处理大仓库
-- 提供 MCP 服务器、Claude Code 钩子与技能安装，供 AI agent 自查改稿
-- 支持 19 种编程语言代码注释与静态文案检查，输出 text/JSON/TOON/GitHub 注解
+- 内置形态素解析词典的单一二进制文件，无需安装与配置即可运行
+- 每条指摘附带线索强度（强/中/弱）与严重度，不汇总为分数
+- 支持 MCP 服务器与 Claude Code 钩子，让写作的 AI 自行复查修订
+- 支持 git diff 增量检查、修订前后对比与本地语料校准（calibrate）
 
 ## 适用场景
 
-- 检查并修订 LLM 生成的日语文档与代码注释
-- 在 CI（GitHub Actions）中检查提交文案的 AI 痕迹
-- 通过 Claude Code 钩子让 AI 写完即自查改稿
-- 对比改稿前后指摘变化、数字与固有名词是否消失
+- 在 CI 中检查提交的日语文档与代码注释
+- 通过 Claude Code 钩子在写入 Google 文档等平台前自动复查文本
+- 用 noslop diff 核对修订后是否丢失数字或固有名词
+- 以 Rust 库形式嵌入其他应用做 Markdown/文本检查
 
 ## 场景标签
 
- · 领域:文本质量/NLP 工具
+ · 领域:开发工具/文本检查
 
 ## 证据(README 行号)
 
@@ -55,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-11-01 · 置信度 high · 依据 README sha `14a0423ec2da` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-29 · 置信度 mid · 依据 README sha `26ae25d6e3e3` · [字段定义](../../DATASET.md)*

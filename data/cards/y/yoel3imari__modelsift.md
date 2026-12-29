@@ -2,9 +2,9 @@
 
 ⭐ 12 · TypeScript · GPL-3.0 · 推送 2026-12-27 · [GitHub](https://github.com/yoel3imari/modelsift) · 个人维护
 
-**本地开源权重 LLM 选型与运行桌面工具：先算显存再下载**
+**按本机硬件预算匹配可运行开源 LLM 的桌面应用与网关**
 
-基于 Tauri 2 / Rust / React 19 的跨平台桌面应用，面向想在本地运行开源权重 LLM 的用户。它读取本机硬件（Apple Silicon 统一内存、NVIDIA/AMD GPU 或 CPU RAM），按权重+KV cache+开销计算模型是否放得下，给出 Fits/Tight Fit/Exceeds Limits 判定；随后从 HuggingFace Hub 下载经 SHA-256 与 GGUF 头校验的文件，托管 llama-server sidecar，并通过 OpenAI 兼容 API（127.0.0.1:13370/v1）对外提供聊天与 embedding 服务。预构建安装器要求 Linux glibc 2.39+ / macOS 15+，旧系统需源码构建。
+ModelSift 是本地模型选型与运行桌面工具（Tauri 2 + Rust + React 19）：读取 Apple Silicon 统一内存、NVIDIA/AMD GPU 或 CPU RAM，按权重+KV cache+开销做内存测算，给出 Fits/Tight Fit/Exceeds Limits 判定，再从 HuggingFace 拉取校验过的 GGUF 文件并管理 llama-server sidecar 运行。内置 140 个预验证模型目录、双模型并排对比与基准评分。提供 OpenAI 兼容本地网关（127.0.0.1:13370/v1）供开发工具接入，另附 modelsift CLI。预装包要求 Linux glibc 2.39+/macOS 15+，旧系统需源码构建。
 
 ## 筛选速览
 
@@ -20,16 +20,17 @@
 
 ## 能力要点
 
-- GQA KV cache 实时内存适配计算（2K–32K+ 上下文、GPU offload 层数）
-- HuggingFace Hub 多流断点续传下载 + SHA-256 与 GGUF 头校验
-- 托管 llama-server sidecar 并暴露 OpenAI 兼容网关（chat + embeddings）
-- macOS(Metal)/Linux(AVX2)/Windows 跨平台，核心二进制约 13 MB
+- 基于 GQA KV cache 量化与上下文窗口的实时硬件适配测算
+- 140 个预验证模型目录，含 OCR/VLM、嵌入与对话模型
+- OpenAI 兼容本地网关，供 Cursor/Cline/Aider/SDK 接入
+- 零下载头探测：仅读 GGUF 头即得层数/量化信息
 
 ## 适用场景
 
-- 下载前确认某模型能否在我这台机器上跑起来
-- 给 Cursor、Cline、Aider 等编码工具接一个本地 OpenAI 兼容端点
-- 本地同时运行聊天与 embedding 模型并通过 model 字段路由
+- 下载前判断某个开源 LLM 是否能在本机 VRAM/RAM 内运行
+- 给本地编码助手（Cursor/Cline/Aider）提供 OpenAI 兼容端点
+- 对已装模型做一键基准测试并保存 JSON 报告
+- 无头服务器上用 CLI 管理本地模型服务
 
 ## 场景标签
 
@@ -38,7 +39,8 @@
 ## 证据(README 行号)
 
 > L32: ModelSift exists to take that guesswork out. It's a small, fast desktop app built with **Tauri 2**, **Rust**, and *
-> L43: * **It manages the server for you:** Spawns and watches the `llama-server` sidecar, waits for it to become healthy,
+> L45: * **Works with the tools you already use:** A zero-buffering OpenAI gateway fixed at `http://127.0.0.1:13370/v1`. P
+> L47: * **It manages the server for you:** Spawns and watches the `llama-server` sidecar, waits for it to become healthy,
 
 ## 星数曲线
 
@@ -54,4 +56,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-10-31 · 置信度 mid · 依据 README sha `73e5eef510ce` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-29 · 置信度 mid · 依据 README sha `934a3e056887` · [字段定义](../../DATASET.md)*

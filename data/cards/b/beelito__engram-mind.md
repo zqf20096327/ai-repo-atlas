@@ -2,9 +2,9 @@
 
 ⭐ 13 · Python · MIT · 推送 2026-12-19 · [GitHub](https://github.com/beelito/engram-mind) · [官网](https://beelito.github.io/engram-mind/) · 个人维护
 
-**为 AI 编码 agent 提供本地长期记忆的 MCP 服务器与 Python 库**
+**给 AI 编码 agent 提供本地长期记忆的 MCP 服务器**
 
-Engram 是一个面向 AI agent 的长期记忆层：笔记按使用强度增强或衰减、相互关联，并保留全部历史版本，可按任意日期回溯过去状态。核心是 brain 风格的 Cortex 对象存储（shape+record 编码、位图索引、时间旅行、分支合并）。通过 engram-mcp 以 Model Context Protocol 对 Claude Code、Claude Desktop 等 MCP 客户端提供 Briefing 与 Recall 能力。检索默认 BM25，可选 fastembed 语义搜索与本地重排序模型。运行于本地，无必需依赖，Python 3.10+，MIT 许可，当前为原型（0.12.0）。
+基于 Python 的长期记忆存储，模拟大脑的强化/遗忘/关联机制：笔记随使用变强、闲置衰减，每次更新保留版本，可按历史日期回溯重建记录。通过 engram-mcp 以 Model Context Protocol 对外服务，供 Claude Code、Claude Desktop 等 MCP 客户端读写，记忆单元为带类型、状态与标签的 Note。提供 briefing、BM25 检索加可选语义搜索（fastembed）、压缩位图索引与 fork/merge 等能力。当前为原型阶段（0.14.0），文件格式可能变化。
 
 ## 筛选速览
 
@@ -20,17 +20,16 @@ Engram 是一个面向 AI agent 的长期记忆层：笔记按使用强度增强
 
 ## 能力要点
 
-- 基于 Cortex 存储的记忆增强/衰减与时间旅行（as_of 回溯任意历史版本）
-- 通过 engram-mcp 以 MCP 协议接入 Claude Code、Claude Desktop 等 MCP 客户端
-- 可选 fastembed（bge-small）语义搜索与本地重排序，无需云端调用
-- 附带 LongMemEval、LoCoMo、PersonaMem 基准测试脚本
+- 笔记随使用强化、闲置衰减（默认半衰期 30 天），所有变更保留版本并支持按时间回溯
+- 通过 MCP 服务记忆，接入 Claude Code、Claude Desktop 等 MCP 客户端
+- BM25 检索可混合可选语义搜索（bge-small/fastembed）与本地重排序
+- 纯 Python 运行，无可选加速器时结果一致；append-only 文件 + 内存映射存储
 
 ## 适用场景
 
-- 为编码 agent 提供跨会话的长期事实与决策记忆
-- 在 token 预算内为新会话生成上下文简报
-- 查询项目笔记在任一历史日期的状态
-- 本地运行记忆层而不依赖云端 embedding 服务
+- 为 Claude Code 等 MCP 客户端的项目会话提供跨会话长期记忆
+- 以约 1/12 的 token 量为 agent 提供项目笔记要点而非整文件阅读
+- 查询项目笔记在任意过去日期的状态（时间旅行回溯）
 
 ## 场景标签
 
@@ -38,9 +37,9 @@ Engram 是一个面向 AI agent 的长期记忆层：笔记按使用强度增强
 
 ## 证据(README 行号)
 
-> L213: `engram.Mind` is a long-term memory for AI assistants built on a cortex, and
-> L214: `engram-mcp` serves it over the Model Context Protocol (MCP), so any MCP
-> L7: dependencies, and plugs into Claude Code, Claude Desktop or any MCP client.
+> L216: `engram.Mind` is a long-term memory for AI assistants built on a cortex, and
+> L217: `engram-mcp` serves it over the Model Context Protocol (MCP), so any MCP
+> L156: A prototype (0.14.0): 369 tests pass, the file format may still change, and it
 
 ## 星数曲线
 
@@ -56,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-17 · 置信度 high · 依据 README sha `2d557924d150` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-29 · 置信度 high · 依据 README sha `0e75700d2920` · [字段定义](../../DATASET.md)*

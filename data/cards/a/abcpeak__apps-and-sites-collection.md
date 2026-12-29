@@ -2,9 +2,9 @@
 
 ⭐ 13 · JavaScript · MIT · 推送 2026-12-25 · [GitHub](https://github.com/abcpeak/apps-and-sites-collection) · [官网](https://github.com/abcpeak/apps-and-sites-collection) · 个人维护 · 中文 README
 
-**应用与网站推荐合集：跨平台软件、网站、工具的策展清单**
+**跨平台应用与网站推荐合集：按类别收录软件、网站与资源**
 
-一个 GitHub 上的资源收集仓库，按类别收录应用与网站条目，覆盖图书/PDF 工具、商务、开发者工具（IDE、终端、数据库、爬虫）、网站建设与托管、域名注册、CSS 框架、论坛框架、静态站点生成器、评论系统等。条目标注平台支持（Windows/macOS/Linux/iOS/Android/Web）、是否开源（GitHub Repo stars 标记）与语言描述，面向普通用户与开发者作导航用途；仓库本身为清单内容，无安装运行方式。
+一个以清单形式组织的应用与网站收录仓库，按图书、商务、开发工具、建站、域名注册、CSS 框架、论坛框架、SSG 等类别列出条目，每条附一句话说明，标注平台（Windows/macOS/Linux/iOS/Android/Web 等）与开源属性。覆盖 Web、Windows、Apple 全系、Android、Linux、ChromeOS 多平台及浏览器扩展。条目为外部产品链接汇总，仓库本身不提供安装流程或运行时；部分条目带中文注释与星标推荐。
 
 ## 筛选速览
 
@@ -20,15 +20,16 @@
 
 ## 能力要点
 
-- 按图书、开发工具、网站建设、域名注册等十余个类别组织条目
-- 条目标注跨平台支持与 GitHub 开源仓库 star 状态
-- 收录免费/开源软件、免费域名与 SSL 证书等资源
+- 按 10+ 类别组织的软件与网站条目清单
+- 覆盖 Web/桌面/移动/TV/手表多平台及浏览器扩展
+- 条目标注开源（FOSS）、免费、跨平台属性与中文说明
+- 包含域名注册商、SSL 证书、SEO 等建站周边资源汇总
 
 ## 适用场景
 
-- 查找各平台（Windows/macOS/Linux/iOS/Android）的软件替代品
-- 建站时查找托管平台、SSG 框架、域名注册商等资源
-- 寻找免费或开源的 PDF、电子书、开发类工具
+- 想找某类任务的软件或在线工具时按类别浏览候选
+- 搭建网站时查找托管平台、框架与域名注册服务
+- 为新设备寻找跨平台阅读、开发或效率类应用
 
 ## 场景标签
 
@@ -36,8 +37,8 @@
 
 ## 证据(README 行号)
 
-> L9: Welcome to the **Curated List of Best Awesome Apps & Sites Collection**!
-> L17: ## Table of Contents
+> L5: > 最佳最棒的APP与网站合集，最全面的应用和网站收集汇总，超赞软件和网站收集，最佳实用 App & 网站大全，优秀网站、网址导航、全球必看网站推荐，精选高质量很好用的软件及网址， Cross-Platform 跨平台软件、Free
+> L9: Multi-platform: Web, Windows, Apple (iOS/iPhone, macOS/Mac, iPadOS/iPad, tvOS/Apple TV, watchOS/Apple Watch, visionO
 
 ## 星数曲线
 
@@ -53,4 +54,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-11-01 · 置信度 mid · 依据 README sha `712946587457` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-29 · 置信度 mid · 依据 README sha `ba14f2e7845d` · [字段定义](../../DATASET.md)*

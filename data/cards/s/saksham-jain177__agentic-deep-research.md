@@ -2,9 +2,9 @@
 
 ⭐ 12 · Python · MIT · 推送 2026-12-24 · [GitHub](https://github.com/saksham-jain177/agentic-deep-research) · [官网](https://deep-research-ai-agent.streamlit.app/) · 个人维护
 
-**自动化网络调研并生成结构化报告的双 Agent 系统工具**
+**双 Agent 深度研究工具：联网检索并生成带引用评分的报告**
 
-通过 Tavily API 并行搜索网络来源（默认排除社交平台，交叉编码器重排）、ChromaDB 向量缓存、证据表提炼与 LLM 起草，自动完成主题调研并生成可下载为 PDF/Word/Markdown/BibTeX 的结构化报告。报告含 LLM-as-a-Judge 验证摘要与冲突证据检测，失败章节仅局部重试。LLM 推理经 OpenRouter 接入，支持多级模型回退链。以 Streamlit 界面提供，需 Python 3.8+ 与 Tavily/OpenRouter API key，从源码运行。自动引用需人工核验，非事实核查引擎。
+自动化研究工作流的工具：Tavily 检索来源（并行变体查询+交叉编码器重排、过滤社媒域名），ChromaDB 缓存，将来源蒸馏为证据表后由 LLM 分节起草结构化报告；内置 LLM-as-a-Judge 验证（supported/partially_supported/unsupported）、冲突证据标注、40-query 金标集评测与 PR 回放。提供 Streamlit 网页、CLI 与 MCP 服务器三种入口，支持成本上限与 mock 离线演示。需 Tavily 与 OpenRouter 的 API key。
 
 ## 筛选速览
 
@@ -20,26 +20,27 @@
 
 ## 能力要点
 
-- Tavily 并行变体搜索 + 交叉编码器重排与领域过滤
-- 证据表支撑分节起草与内联 [n] 引用校验
-- LLM-as-a-Judge 验证摘要与冲突证据分级披露
-- 章节级失败重试与 OpenRouter 模型回退链
+- 引用三级评分：链接可达→页面切题→页面支撑该声明
+- 40-query 金标集评测含 abstention 与消融/校准工具
+- 分节重试与模型回退链，成本上限 MAX_RUN_COST_USD
+- MCP 服务器使 Claude Desktop/Cursor 可将其作为工具调用
 
 ## 适用场景
 
-- 输入任意主题自动调研并生成带引用的研究报告
-- 按学术/商务/技术等风格定制报告输出
-- 对比多来源信息并获知冲突证据
+- 围绕任一主题自动生成带引用的结构化研究报告
+- 导出 PDF/Word/Markdown/BibTeX 格式的文献综述
+- 让本地 agent 通过 MCP 发起研究任务并读取报告
+- 无 API key 时用 --mock 体验流程
 
 ## 场景标签
 
-`科研工具` · 领域:学习与行业
+`科研工具` `模型评测` · 领域:评测与运维
 
 ## 证据(README 行号)
 
 > L3: Generate comprehensive research reports on any topic using AI-powered web search and synthesis.
-> L21: 4. **Synthesize** — LLM drafts structured reports in your chosen style; only failed sections are retried, not the w
-> L72: |`OPENROUTER_API_KEY`|openrouter.ai|LLM inference|
+> L26: This tool automates the research workflow:
+> L158: |`deep_research(query, deep, target_word_count, mock, out)`|Runs the pipeline and returns the full Markdown report
 
 ## 星数曲线
 
@@ -55,4 +56,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-11-01 · 置信度 high · 依据 README sha `f93fcf3b24ca` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-29 · 置信度 high · 依据 README sha `15dcd5b233cb` · [字段定义](../../DATASET.md)*

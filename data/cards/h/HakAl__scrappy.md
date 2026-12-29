@@ -2,44 +2,43 @@
 
 ⭐ 13 · Python · MIT · 推送 2026-12-20 · [GitHub](https://github.com/HakAl/scrappy) · [官网](https://pypi.org/project/scrappy-ai/) · 个人维护
 
-**免费 LLM 编排的代码库感知 AI 编程助手（CLI）**
+**面向开发者的终端编码助手：本地代码索引+多 Provider 免费额度切换**
 
-Python CLI 编程助手，将 Cerebras、Groq、Gemini 三家免费额度 LLM 提供商编排起来，配合本地 BGE-small 嵌入（33MB）与 LanceDB 索引实现代码库语义检索，回答针对用户代码的提问。提供上下文感知聊天、带逐步人工确认的 /agent 多步任务模式、diff 预览、基于 Git 的检查点回滚、供应商限流自动故障切换、会话持久化。面向学生、付费受限地区开发者等用户，需 Python 3.11+、Git 与至少一个免费 API key；聊天需联网，索引与搜索在首次模型下载后可离线运行。
+运行于终端的编码助手：通过本地语义索引实现上下文感知对话，/agent 模式执行编码任务并对文件写入与命令请求人工批准；请求在多个已配置 Provider 之间切换以在额度耗尽时继续可用。索引与检索在本地运行，嵌入模型（BGE-small）需从 Hugging Face 下载。配置至少一个 Provider API key 并联网使用，Git 用于基于检查点的撤销。MIT 许可，经 PyPI 分发。
 
 ## 筛选速览
 
 | 维度 | 判定 | 备注 |
 |---|---|---|
-| AI 角色 | `ai-ecosystem` | LLM/agent 周边工具 |
+| AI 角色 | `ai-native` | 本体是模型或模型工具 |
 | 许可风险 | `permissive` | MIT |
 | 部署形态 | `library` | 以包/库形式分发 |
-| 模型依赖 | locked-api |  |
+| 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |
 | 安装摩擦 | `low` | 无编译、无系统依赖或容器化 |
 | 成熟度 | — | 结构信号不足 |
 
 ## 能力要点
 
-- 本地 BGE-small 嵌入 + LanceDB 代码库索引，语义检索离线运行
-- /agent 多步任务模式，每步 diff 预览并需人工批准
-- 多供应商限流自动故障切换（宣称每日 23,000+ 免费请求）
-- Git 检查点与回滚、会话自动保存
+- 本地语义索引支撑的上下文感知对话与代码搜索
+- 多 Provider 间 failover，额度耗尽时自动切换
+- /agent 模式带文件写入与命令的人工批准，Git 检查点可回滚
+- 会话持久化与撤销点管理（undo/undo-list/undo-gc）
 
 ## 适用场景
 
-- 不付订阅费，用免费额度 AI 助手理解并修改我的代码库
-- 让 agent 逐步执行重构、写测试等多步编码任务并逐 diff 审核
-- 在支付受限地区获得可用的 AI 编程助手
+- 在终端内基于代码库上下文进行问答与编码任务
+- 利用多家 Provider 的免费额度连续使用 AI 编码助手
+- 通过批准与回滚机制安全地让 agent 修改代码
 
 ## 场景标签
 
-`AI 助手` `编码 Agent` · 领域:编码与开发
+`编码 Agent` · 领域:编码与开发
 
 ## 证据(README 行号)
 
-> L9: Scrappy orchestrates free-tier LLM providers (Cerebras, Groq, Gemini) into a context-aware coding assistant that und
-> L117: 1. **Indexing**: BGE-small embeddings (33MB, runs locally) index your codebase into LanceDB
-> L119: 3. **Orchestration**: Scrappy routes requests across providers, handling rate limits automatically
+> L7: Scrappy is a terminal coding assistant that combines local codebase search with multiple LLM providers. Its purpose 
+> L15: - **Agent mode** - Use `/agent` for coding tasks with approval for file writes and commands.
 
 ## 星数曲线
 
@@ -55,4 +54,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-10-31 · 置信度 high · 依据 README sha `3389d954e676` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-29 · 置信度 high · 依据 README sha `e1880dbcf331` · [字段定义](../../DATASET.md)*

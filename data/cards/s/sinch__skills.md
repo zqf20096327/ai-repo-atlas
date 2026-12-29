@@ -2,9 +2,9 @@
 
 ⭐ 12 · JavaScript · Apache-2.0 · 推送 2026-12-23 · [GitHub](https://github.com/sinch/skills) · [官网](https://sinch.com/) · 组织维护
 
-**Sinch 通信 API 的 AI agent 技能集，供编码助手调用**
+**为 AI 编码 agent 提供 Sinch 通信 API 的技能指南集**
 
-Sinch 官方维护的 AI agent 技能库：以 SKILL.md 文件为载体，向 AI 编码助手提供 Sinch 通信 API 的入门指引、最佳实践与常见陷阱，覆盖认证、SDK 初始化、短信/WhatsApp/RCS、语音、号码管理、验证、Mailgun 邮件、CLI 与 Functions 等 20 余个技能，每个技能含概览、关键概念与参考链接等结构化章节。通过 npx skills add sinch/skills 安装，也可经 Sinch Plugins 安装；使用需有效 Sinch 账户并受其服务条款约束，Apache-2.0 许可。
+由 Sinch 维护的 agent 技能仓库，以 SKILL.md 形式封装其通信 API（短信、MMS、RCS、WhatsApp、语音、邮件、号码管理、验证、传真、CLI 与 Functions 等 30 余个技能）的使用指南，内容覆盖入门、认证、SDK 初始化、常见模式与陷阱。技能通过 npx 命令或 Sinch Plugins 安装到 Claude Code、Copilot、Gemini 等 AI 编码工具中；使用 Sinch 服务需有效账号并受其服务条款约束。许可证为 Apache-2.0。
 
 ## 筛选速览
 
@@ -20,16 +20,15 @@ Sinch 官方维护的 AI agent 技能库：以 SKILL.md 文件为载体，向 AI
 
 ## 能力要点
 
-- 20 余个按 Core/Messaging/Voice/Numbers 等类别组织的 Sinch API 技能
-- SKILL.md 结构：YAML frontmatter + Overview/Getting Started/Gotchas 等章节
-- 可含 scripts、references、assets 辅助文件
-- 支持 npx skills add 一条命令安装
+- 30+ 个按产品分类的 SKILL.md 技能，覆盖消息、语音、邮件、号码、验证等类别
+- 通过 npx skills add 或 Sinch Plugins 安装到 AI 编码 agent
+- 技能含 Overview、Getting Started、Gotchas & Best Practices 等章节与可选脚本/参考材料
 
 ## 适用场景
 
-- 在 AI 编码助手中集成 Sinch SMS/WhatsApp/语音等 API 开发知识
-- 开发多渠道消息或语音应用时让 agent 提示正确调用方式与陷阱
-- 团队为 Sinch 相关项目提供统一的技能参考
+- 在 Claude Code 等 AI 编码工具中获取 Sinch API 接入指导
+- 为项目快速配置 Sinch 认证与 SDK 初始化
+- 编写 Sinch Functions 的语音/消息处理代码时查阅模式与陷阱
 
 ## 场景标签
 
@@ -38,6 +37,7 @@ Sinch 官方维护的 AI agent 技能库：以 SKILL.md 文件为载体，向 AI
 ## 证据(README 行号)
 
 > L3: AI agent skills for Sinch communication APIs. Get expert guidance on getting started, best practices, and gotchas --
+> L15: |Skill|Version|Category|Description|
 
 ## 星数曲线
 
@@ -53,4 +53,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-11-01 · 置信度 high · 依据 README sha `160d3465b120` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-29 · 置信度 high · 依据 README sha `d66c8768ff90` · [字段定义](../../DATASET.md)*

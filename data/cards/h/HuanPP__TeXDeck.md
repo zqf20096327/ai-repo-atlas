@@ -2,17 +2,17 @@
 
 ⭐ 13 · Python · NOASSERTION · 推送 2026-11-21 · [GitHub](https://github.com/HuanPP/TeXDeck) · 个人维护 · 中文 README
 
-**把 PDF 论文自动生成 LaTeX Beamer 幻灯片的应用**
+**将 PDF 转为溯源学习笔记、模拟考卷与 Beamer 幻灯片**
 
-面向需要做学术演示的用户：上传论文 PDF（最多 10 个文件、合计 200 页）或粘贴文本，由视觉模型逐页读取页面图像，按所选模板生成完整 main.tex，再经 XeLaTeX 编译为 PDF 幻灯片，约 30-60 秒产出 PDF、.tex 源码及可直接导入 Overleaf 的 zip。内置 7 套模板，模板中的 main.tex 本身即是提示词，模型模仿其示例布局生成；提供单页编辑与全稿修改，失败时返回真实错误、无降级输出。支持任意 OpenAI 兼容端点，推荐 Gemini，亦兼容 Moonshot Kimi 视觉模型；文本模型与 kimi-k2.6/k3 系列不可用。
+面向学生与研究者的 LaTeX 学习工具：从 PDF 或粘贴文本生成带页码溯源的学习笔记（双击互跳源页与笔记）、依据弱项出题的模拟考试（浏览器内逐题作答、按主题计算掌握度）、PDF 转 Beamer 幻灯片（七套模板、可导出 PPTX），以及带 coding agent 的 LaTeX 写作工作区。模型侧依赖用户已有的 ChatGPT、Claude 或 Antigravity 订阅，或任意 OpenAI 兼容视觉模型 API key；页面以图像送入模型，纯文本模型不可用。桌面版自带 TeX 引擎，无需另装。
 
 ## 筛选速览
 
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-native` | 本体是模型或模型工具 |
-| 许可风险 | `permissive` | NOASSERTION |
-| 部署形态 | `library` | 以包/库形式分发 |
+| 许可风险 | `none` | NOASSERTION |
+| 部署形态 | `self-host` | docker 或自建部署 |
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |
 | 安装摩擦 | `low` | 无编译、无系统依赖或容器化 |
@@ -20,26 +20,27 @@
 
 ## 能力要点
 
-- 视觉模型逐页读取 PDF 页面图像，按模板生成 main.tex 并用 XeLaTeX 编译
-- 模板文件即提示词：模型模仿模板中的完整示例幻灯片生成
-- 7 套内置模板（collegeBeamer 衍生 5 套 + SimplePlus + Execushares），均支持中文
-- 单页编辑（经 synctex 定位）与全稿指令修改，编译失败自动回滚
+- 笔记标题记录来源页码，双击在笔记与源 PDF 间互跳
+- 模拟考卷按弱项主题生成，浏览器内逐题批改并计掌握度
+- PDF 一键生成 Beamer 幻灯片，文本可编辑导出 PPTX
+- 无需 API key，直接复用 ChatGPT/Claude/Antigravity 订阅
 
 ## 适用场景
 
-- 把论文快速转成组会或学术会议的 Beamer 幻灯片
-- 把季度报告等 PDF 文档整理成演示文稿
-- 导出 .tex 与 zip 直接放入 Overleaf 继续编辑
+- 把课程讲义 PDF 整理成可回溯原文的复习笔记
+- 针对自己薄弱知识点生成整套模拟卷并逐题练习
+- 把论文或报告转成 Beamer 演示幻灯片
+- 与 coding agent 协作撰写 LaTeX 论文并在 Overleaf 打开
 
 ## 场景标签
 
- · 领域:学术工具/文档生成
+`编码 Agent` · 领域:编码与开发
 
 ## 证据(README 行号)
 
-> L5:  TeXDeck — point it at a PDF, get back a finished Beamer deck
-> L13: You upload a paper — or several PDFs that read in order as one pack — or just paste text, pick a template, and a vi
-> L58: You need Python 3.12+, Node 20+, a TeX Live install with XeLaTeX (`synctex` too, if you want per-slide editing), an
+> L6:  Study notes linked to the source, mock exams that adapt to your weak topics, Beamer decks, and a LaTeX workspace wh
+> L48: Create a notebook from one or more PDFs, or pasted text. The model reads the pages as images, so equations, tables 
+> L122: **No API key needed.** Click the model button in the top bar. It lists four ways to run the model; you can switch 
 
 ## 星数曲线
 
@@ -55,4 +56,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-11-01 · 置信度 high · 依据 README sha `4026af726cea` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-29 · 置信度 mid · 依据 README sha `01b6b542b77e` · [字段定义](../../DATASET.md)*

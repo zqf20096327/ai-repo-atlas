@@ -2,9 +2,9 @@
 
 ⭐ 13 · Python · MIT · 推送 2026-12-05 · [GitHub](https://github.com/memengine/memory-api) · [官网](https://memoryo.dev/) · 个人维护
 
-**为 AI agent 提供带来源追踪与更正历史的记忆服务**
+**面向 AI agent 的带来源追踪与更正历史的记忆 API**
 
-MemoryOS 是面向聊天机器人与 agent 开发者的记忆存储服务：保存对话与服务中提取的记录，每条记录携带来源与修订历史；当更正待审核时，应用可在使用相关上下文前感知该状态。提供 Python 与 TypeScript SDK、REST API 文档，附两来源冲突演示、无 key 本地模拟（mock 提取与嵌入）及 LangGraph 示例；Docker beta 需 OPENAI_API_KEY。MIT 许可，招募社区贡献。
+MemoryOS 提供开源记忆 API：保存来自对话与服务的信息更新，检索时附带来源与历史记录；当存在待审核的更正时，应用可检测被暂扣的上下文并返回 fallback 再调用模型。官方文档的自托管配置为本地开发者 beta，需 Git、Docker Compose 与 OPENAI_API_KEY（用于抽取与嵌入，可能产生费用）；另提供无需 key 的本地模拟脚本。面向将 agent 连接到跨服务变化信息的开发者，提供 Python 与 TypeScript SDK。
 
 ## 筛选速览
 
@@ -12,24 +12,24 @@ MemoryOS 是面向聊天机器人与 agent 开发者的记忆存储服务：保�
 |---|---|---|
 | AI 角色 | `ai-ecosystem` | LLM/agent 周边工具 |
 | 许可风险 | `permissive` | MIT |
-| 部署形态 | `None` |  |
+| 部署形态 | `self-host` | docker 或自建部署 |
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |
-| 安装摩擦 | `medium` | 含编译或系统依赖之一 |
-| 成熟度 | — | 结构信号不足 |
+| 安装摩擦 | `low` | 无编译、无系统依赖或容器化 |
+| 成熟度 | `idea` | |
 
 ## 能力要点
 
-- 每条记忆记录携带来源与修订历史，更正待审核状态可被应用读取
-- 提供 Python 与 TypeScript SDK 及 API 文档
-- 无 key 本地演示：mock 提取与嵌入，无需 API key、容器或付费调用
-- 提供 LangGraph 示例
+- 记录保存时追踪来源事件 ID，检索返回当前记录与历史
+- 更正待审核时可检测 visibility 并返回应用侧 fallback
+- 提供 Python 与 TypeScript SDK、LangGraph 示例与只读历史查看器
+- 无需 key 的本地模拟脚本与 Docker beta 快速上手路径
 
 ## 适用场景
 
-- 客服 agent 在计划信息被更正待审核时避免使用过时上下文
-- 为 chatbot 或 agent 保存并检索对话中的有效信息
-- 追踪记忆条目的来源以处理多来源冲突
+- 让支持/账户类工作流 agent 读取跨服务的最新账户信息
+- CRM 等服务间更新不一致时管理更正与审核流程
+- 自托管评估该记忆 API 对自有工作流的抽取质量
 
 ## 场景标签
 
@@ -37,9 +37,8 @@ MemoryOS 是面向聊天机器人与 agent 开发者的记忆存储服务：保�
 
 ## 证据(README 行号)
 
-> L3: **Memory for AI agents that tracks what changed and where it came from.**
-> L5: Building a chatbot or agent? Use MemoryOS to save useful information from conversations and services, then fetch the
-> L45: Start the API and save a memory with Python or TypeScript, then connect your agent. The Docker beta requires `OPENA
+> L7: MemoryOS is an open-source memory API for saving information from conversations and services, then retrieving curren
+> L63: The server-side handler demonstrates these checks and explains where to write service updates. The examples index i
 
 ## 星数曲线
 
@@ -55,4 +54,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-11-22 · 置信度 high · 依据 README sha `507e337fdf45` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-29 · 置信度 high · 依据 README sha `353434afa157` · [字段定义](../../DATASET.md)*

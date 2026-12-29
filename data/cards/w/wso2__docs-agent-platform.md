@@ -4,13 +4,13 @@
 
 **WSO2 Agent Manager 平台的文档源仓库**
 
-WSO2 Agent Manager Platform 文档站点的源代码仓库，以文档站形式提供。README 中未描述平台本身的功能、架构或使用方式，仅说明仓库使用 npm `overrides` 机制固定传递依赖的补丁版本，其中对 `mermaid` 依赖的 `katex` 版本设置了上限，原因是 KaTeX 0.18.5 及之后版本引入的 CLI 依赖要求 Node.js 22.12+，而该文档站支持 Node.js 20。
+本仓库存放 WSO2 Agent Manager Platform 文档站点的源码，基于 Docusaurus 构建，含 lunr 全文搜索插件。README 内容面向文档贡献者与站点构建者：声明 Node.js 20.19.0 及以上的版本要求（因 ESM-only 包经 require 加载），并说明 package.json 中通过 npm overrides 固定的两个传递依赖（mermaid→katex、docusaurus-lunr-search→parse5）的版本边界原因与升级条件。README 未展开平台自身功能细节。
 
 ## 筛选速览
 
 | 维度 | 判定 | 备注 |
 |---|---|---|
-| AI 角色 | `ai-knowledge` | 知识聚合/清单类 |
+| AI 角色 | `ai-ecosystem` | LLM/agent 周边工具 |
 | 许可风险 | `permissive` | Apache-2.0 |
 | 部署形态 | `None` |  |
 | 模型依赖 | — | README 未给出锁定关系 |
@@ -20,23 +20,23 @@ WSO2 Agent Manager Platform 文档站点的源代码仓库，以文档站形式�
 
 ## 能力要点
 
-- WSO2 Agent Manager Platform 文档站的源仓库
-- 使用 npm overrides 固定传递依赖补丁版本
-- 对 katex 设置版本上限以兼容 Node.js 20
+- 基于 Docusaurus 构建文档站点，含 docusaurus-lunr-search 搜索插件
+- 要求 Node.js 20.19.0 或更高版本
+- 通过 npm overrides 固定 katex 与 parse5 的传递依赖版本
 
 ## 适用场景
 
-- 查看或贡献 WSO2 Agent Manager 平台文档
-- 在 Node.js 20 环境下构建该文档站点
+- 查阅 WSO2 Agent Manager 平台的官方文档
+- 本地构建或参与编写该平台文档站点
 
 ## 场景标签
 
- · 领域:文档
+ · 领域:AI Agent 平台/技术文档
 
 ## 证据(README 行号)
 
 > L2: Source repository for WSO2 Agent Manager Platform documentation
-> L6: `package.json` uses npm `overrides` to pin patched versions of transitive dependencies. One of them is a deliberate 
+> L6: - Node.js 20.19.0 or later. The `open` and `flat` overrides resolve to ESM-only packages that Docusaurus and `webpac
 
 ## 星数曲线
 
@@ -52,4 +52,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-11-18 · 置信度 mid · 依据 README sha `f7e2c10f0cb2` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-29 · 置信度 mid · 依据 README sha `ebd160a07551` · [字段定义](../../DATASET.md)*

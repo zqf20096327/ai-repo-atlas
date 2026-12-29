@@ -2,9 +2,9 @@
 
 ⭐ 12 · JavaScript · MIT · 推送 2026-12-18 · [GitHub](https://github.com/x402agent/SolanaOS) · [官网](https://solanaos.net) · 组织维护
 
-**面向交易者与开发者的 Solana 本地自治代理运行时**
+**面向交易者/运营者/开发者的 Solana 本地自治代理运行时**
 
-以纯 Go 编写的本地优先 Solana 运行时，集成 OODA 交易循环、钱包连接、Telegram 控制、代理记忆（本地 vault 加 Honcho v3）与技能注册中心，支持 MCP 服务器接入 Claude Desktop/Cursor。单命令源码构建或 docker compose 启动网关、守护进程与 MCP 服务，也可一键部署到 Fly.io。含多模型聊天管线（AutoTune 采样参数自适应、EMA 反馈学习）与可选 Arduino 硬件层；要求配置 Helius RPC 与 LLM API key。
+以 Go 运行时为核心的 Solana 本地优先运行栈：包含 OODA 交易循环（现货/兑换/永续）、带本地金库学习与 Honcho 会话记忆的记忆栈、跨 Telegram/Chrome/macOS/Android/web 的控制面、面向技能与远程代理控制的 HTTP+SSE 网关，以及两个 MCP server（供 Claude Desktop/Cursor 接入）。安装提供源码 start.sh、Make、Docker Compose 与 Fly.io 部署脚本。仓库同时进行 Lean 4 重写，含控制 API 与风险门限的 Go↔Rust↔Lean 一致性检查；README 声明本地检查不构成完整运行时认证或链上部署证据。
 
 ## 筛选速览
 
@@ -16,31 +16,31 @@
 | 模型依赖 | local-ok | 支持本地模型 |
 | 硬件要求 | — | 无带数字的原话,不猜 |
 | 安装摩擦 | `low` | 无编译、无系统依赖或容器化 |
-| 成熟度 | — | 结构信号不足 |
+| 成熟度 | `idea` | |
 
 ## 能力要点
 
-- OODA 交易循环覆盖现货、swap 与永续（SolanaTracker/Jupiter/Hyperliquid/Aster）
-- 两个 MCP 服务器，可接入 Claude Desktop 与 Cursor
-- 源码、Make/npm、docker compose 与 Fly.io 多种启动部署路径
-- AutoTune 上下文自适应采样与 EMA 用户反馈在线学习
+- OODA 交易循环覆盖现货、兑换与永续（SolanaTracker/Jupiter/Hyperliquid/Aster）
+- 两个 MCP server 接入 Claude Desktop / Cursor（:3001/:3000）
+- Go 运行时之外提供 Lean 4 控制服务与风险门限一致性验证
+- 多控制面：Telegram、Chrome 扩展、macOS、Android、web，另有 Arduino Modulino 可选硬件层
 
 ## 适用场景
 
-- 本地运行自主 Solana 交易与研究代理
-- 通过 Telegram 或 Web 控制面板远程操作代理
-- 把可复用代理技能发布到公共 Hub 注册中心
-- 为代理生成独立钱包并通过 MCP 暴露
+- 本地运行自治 Solana 交易与研究代理
+- 给代理配置独立钱包并经 MCP 从 Claude Desktop/Cursor 控制
+- 在 Fly.io 上一键部署网关与守护进程
+- 将可复用代理技能发布到公开 Hub 注册表
 
 ## 场景标签
 
-`金融量化` · 领域:学习与行业
+`金融量化` `Agent 框架` · 领域:Agent 开发
 
 ## 证据(README 行号)
 
 > L18: Autonomous local-first runtime for Solana trading, research, wallets, automation, agent memory, Seeker/mobile contr
-> L95: |`solanaos daemon`|—|Autonomous OODA agent loop, Telegram bot, memory|
-> L147: - an OODA trading loop for spot, swaps, and perp workflows
+> L213: - an OODA trading loop for spot, swaps, and perp workflows
+> L156: |`solanaos gateway`|`:8080`|HTTP + SSE gateway — all tools over REST|
 
 ## 星数曲线
 
@@ -56,4 +56,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-11-18 · 置信度 low · 依据 README sha `f6e0805deae1` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-29 · 置信度 mid · 依据 README sha `24c7138a6237` · [字段定义](../../DATASET.md)*

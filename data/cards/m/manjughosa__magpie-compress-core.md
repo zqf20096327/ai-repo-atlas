@@ -2,9 +2,9 @@
 
 ⭐ 13 · JavaScript · MIT · 推送 2026-12-14 · [GitHub](https://github.com/manjughosa/magpie-compress-core) · 个人维护 · 中文 README
 
-**magpie 网关的上下文压缩插件：请求发出前改写 messages 降字节**
+**magpie 网关的上下文压缩插件：16 策略、四档预设**
 
-面向 magpie 网关的中间件插件，在请求离开本机前对 messages 做规则式改写：提供 16 个压缩策略（去重、内容寻址替换、工具输出裁剪、句子打分、摘要等）与关闭/稳妥/自定义/全开四档预设，附独立页面、设置面板与用量面板。ccr 策略将原文存本地 store，模型可通过 MCP retrieve 工具取回；门控在未识别取回能力时放弃压缩。默认对前缀做稳定改写以配合 prompt cache。依赖 magpie 网关运行，两个策略在插件宿主中不可用。
+magpie 网关的插件，在请求离开本机前改写 messages，去除重复、噪声与格式化内容。策略集移植自 OmniRoute（16 个），按 stackPriority 执行，每项可单独开关调参；提供关闭/稳妥/自定义/全开四档预设。ccr 策略以内容寻址引用替换大段文本，原文存本地 store，经零依赖 MCP server 按哈希取回，并带取回能力门控，无法取回时不压缩。提供独立页面、设置面板与用量视图，默认中文可切英文。LLMLingua-2 因需 ONNX 在插件宿主中不可用；LLM Compressor 为可选后端，需在面板配置 provider/model 才启用。
 
 ## 筛选速览
 
@@ -20,26 +20,26 @@
 
 ## 能力要点
 
-- 16 个策略按 stackPriority 执行，可单独开关与调参，四档预设
-- ccr 策略保留原文于本地 store，配套零依赖 MCP server 提供全文/头尾/行区间/grep 取回
-- 取回能力门控：三条路径均不成立时不压缩，原样放行
-- lite 策略严格前缀稳定改写，配合上游 prompt cache；页面与文档中英双语
+- 16 个压缩策略（移植自 OmniRoute），每个可单独开关与调参
+- ccr 策略原文不删除，经本地 MCP server 按哈希取回，带取回门控
+- 四档预设；lite 全量改写且严格前缀稳定以保护 prompt cache
+- 独立页面/面板/用量界面，默认中文，支持中英切换
 
 ## 适用场景
 
-- 给经过 magpie 网关的长对话请求减字节
-- 需要在压缩的同时让模型按需取回原文的工作流
-- 调试压缩策略对具体文本的实际改动
+- 为经 magpie 网关的 LLM 请求压缩上下文、节省 token
+- 需要压缩后原文仍可按需取回的场景
+- 在实验室试压台检验策略对具体文本的改写效果
 
 ## 场景标签
 
- · 领域:LLM 基础设施/网关中间件
+`提示工程` · 领域:Agent 开发
 
 ## 证据(README 行号)
 
 > L5: 给 magpie 网关用的上下文压缩插件。它在请求离开本机之前改写 `messages`，把重复的、噪声的、格式化的部分去掉，然后照原样交给上游。
-> L17: 装完 `magpie plugin list` 里应该能看到这个插件声明了 `middleware`、`hooks`、`page` 和一个 `usage` 面板。
-> L36: |`llmlingua`|LLMLingua-2|35|是|不可用|需要 ONNX 模型与 worker 线程，插件宿主里跑不了。|
+> L7: 这是 OmniRoute 压缩策略的完整移植：策略 id、名字、优先级、有损标记都跟那边一致，能搬的都搬了，搬不动的在表里标了原因。
+> L12: magpie plugin add magpie-compress-core                       # 从 npm 装
 
 ## 星数曲线
 
@@ -55,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-11-19 · 置信度 high · 依据 README sha `077f1d4ac982` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-29 · 置信度 high · 依据 README sha `c13698e2e2ee` · [字段定义](../../DATASET.md)*

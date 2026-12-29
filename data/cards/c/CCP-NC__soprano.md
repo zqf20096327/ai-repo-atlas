@@ -2,9 +2,9 @@
 
 ⭐ 13 · Python · LGPL-3.0 · 推送 2026-11-25 · [GitHub](https://github.com/CCP-NC/soprano) · [官网](https://ccp-nc.github.io/soprano/) · 组织维护
 
-**计算晶体学与 NMR 分析的 Python 库，面向晶体结构大数据集**
+**供晶体学科研人员批量生成、处理和分析晶体结构数据的 Python 库**
 
-由 CCP for NMR Crystallography 开发维护的 Python 库，帮助从事晶体学与模拟的科研人员生成、处理、计算和分析大规模晶体结构数据集，重点关注 AIRSS（从头随机结构搜索）输出。功能包括 AtomsCollection 批量结构处理、周期性边界的原子间距计算、.magres NMR 参数处理与粉末谱近似、基于 SciPy 层次聚类与 k-means 的结构分类（phylogen 模块），以及可向 HPC 队列系统提交计算的 Submitter 类。对称性分析需可选安装 spglib 或 moyopy 后端。
+由 CCP for NMR Crystallography 开发维护的 Python 库，面向晶体学与模拟研究人员，用于生成、操作、运行计算和分析大规模晶体结构数据集，尤其针对 AIRSS 随机结构搜索输出。核心机制包括：AtomsCollection 批量管理结构集合、周期性边界下最近原子距离算法、将 .magres NMR 参数转换为物理量并做粉末谱近似或对接 SIMPSON 仿真、基于 SciPy 层次聚类与 k-means 的结构分类，以及向 HPC 队列系统提交计算的 Submitter 类。对称性分析依赖可选的 moyo/spglib 后端，需 pip 自行选择安装。
 
 ## 筛选速览
 
@@ -20,17 +20,16 @@
 
 ## 能力要点
 
-- AtomsCollection 批量处理结构数据集并提取化学/结构属性
-- 读取 .magres NMR 参数并计算四极/偶极耦合与粉末谱近似
-- phylogen 模块用层次聚类与 k-means 分类结构集合
-- Submitter 类支持向远程 HPC 队列系统提交计算并回收结果
+- AtomsCollection 与 AtomProperty 批量处理结构数据集
+- 读取 .magres 并计算各向同性、四极与偶极耦合等 NMR 物理量
+- 对称性分析支持 moyo（Rust 实现）与 spglib 两种可选后端
+- 内置 AI Agent Skills（soprano-nmr / spin-systems / structures），可用 npx skills 安装
 
 ## 适用场景
 
-- 分析 AIRSS 搜索产出的候选晶体结构集合
-- 从 .magres 文件计算 NMR 参数并模拟粉末谱
-- 对大量结构做聚类以寻找多晶型或缺陷位点
-- 批量向 HPC 集群提交计算并自动回收结果
+- 分析 AIRSS 搜索产生的大量候选晶体结构并寻找多形体
+- 从 CASTEP 等输出的 .magres 文件提取化学位移与耦合参数并模拟粉末谱
+- 批量生成结构并向 HPC 集群自动提交计算任务
 
 ## 场景标签
 
@@ -39,8 +38,8 @@
 ## 证据(README 行号)
 
 > L9: Soprano is a Python library developed and maintained by the CCP for NMR Crystallography as a tool to help scientists
-> L130: ### Machine learning and phylogenetic analysis
-> L131: The `soprano.analyse.phylogen` module contains functionality to classify collections of structures based on releva
+> L117: ## AI Agent Skills
+> L146: ### Machine learning and phylogenetic analysis
 
 ## 星数曲线
 
@@ -56,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-10-31 · 置信度 high · 依据 README sha `8df9c0e4a49b` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-29 · 置信度 high · 依据 README sha `13e94204e71a` · [字段定义](../../DATASET.md)*

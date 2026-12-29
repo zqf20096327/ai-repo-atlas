@@ -2,9 +2,9 @@
 
 ⭐ 13 · Python · MIT · 推送 2026-12-23 · [GitHub](https://github.com/clay-good/anvilate) · 个人维护
 
-**本地优先的机械零件工程校核工具：生成参数化 CAD 文件与逐条引用规范的校核记分卡**
+**本地机械工程检查工具：经 MCP 供 AI agent 调用出 STEP/DXF**
 
-面向机械工程师的开源、纯本地工具：通过自有 AI agent（MCP 协议）或手写 YAML 规格与命令行描述零件，执行弯曲、挠度、屈曲、螺栓/焊接连接、公差叠加等闭式解析校核，输出逐条引用规范条款的 Pass/Fail/未评估记分卡，并生成可导入 SolidWorks、CATIA、NX 等的参数化 STEP/DXF 文件与 HTML 报告。自身不含语言模型、不联网、无账号。校核库含 249 个闭式模块；无法运行的检查标记为未评估、不计为通过。pre-alpha 阶段，几何目录、FEA 与语义 PMI 仍在开发中。
+Anvilate 是本地运行的机械工程筛查与绘图工具：对板、支架、法兰、轴、齿轮副等零件执行弯曲、挠度、屈曲、疲劳等解析检查，每项结论标注来源条款；生成四视图图样、单页 HTML 报告与 STEP/DXF/3MF/IFC 文件，供 SolidWorks、CATIA、NX 等 CAD 使用。通过 MCP server 接入 Claude Code、Codex 等 agent，由 agent 写 spec 后调用；也可脱离 agent 直接以 YAML spec 与 Python API 运行。自身不含语言模型、不联网。当前为 pre-alpha（v0.0.1），FEA 与语义 PMI 仍在开发。
 
 ## 筛选速览
 
@@ -20,26 +20,27 @@
 
 ## 能力要点
 
-- 249 个闭式解析校核模块（9,313 项测试），每项检查引用规范条款
-- 生成参数化 STEP/DXF/3MF 文件并写入 ./anvilate-out
-- 纯本地运行：无云、无 LLM、无账号，可完全脱离 agent 以 CLI/YAML 使用
-- 通过 MCP server 向 Claude Code、Codex 等 agent 暴露 12 项操作
+- 解析筛查库：260 个闭式模块、2,103 个公开符号、12,081 个测试
+- 每项检查标注来源条款，未运行的检查记为 not evaluated 不计通过
+- 生成 STEP/DXF/3MF/QIF/IFC 导出，仅在校验通过时写出否则标 UNVALIDATED
+- MCP server 一行接入 Claude Code / OpenAI Codex，无需账号或 API key
 
 ## 适用场景
 
-- 工程师用自然语言让自家 agent 生成并校核零件，拿到 STEP 文件进 CAD
-- 对已有 STEP/DXF/STL/3MF 文件做精确测量与首道工程校核
-- 输出航空航天式安全裕度表（CSV/XLSX）供评审使用
+- 让 AI agent 用自然语言生成并校验机械零件的 STEP 文件
+- 对 lifting lug、底板等结构件做带出处的强度筛查记分卡
+- 测量已有 STEP/DXF/STL/3MF 文件的精确尺寸
+- 打印一张含四视图与全部检查结果的 HTML 零件表
 
 ## 场景标签
 
- · 领域:机械工程/CAD 与工程校核
+ · 领域:机械工程/CAD 工具
 
 ## 证据(README 行号)
 
-> L81: You can also use it with no agent at all: write the spec yourself and run the commands
-> L82: below. Anvilate has no language model of its own, calls none, and sends nothing off your
-> L167: The goal is a plain-English request that compiles into the same validated scorecard *and* a parametric solid you c
+> L5: Anvilate runs the engineering checks you'd otherwise do by hand in a spreadsheet — bending, deflection, buckling, re
+> L25: claude mcp add anvilate -- "$(which anvilate-mcp)"   # Claude Code
+> L84: You can also use it with no agent at all: write the spec yourself and run the commands
 
 ## 星数曲线
 
@@ -55,4 +56,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-11-01 · 置信度 mid · 依据 README sha `297a64b2eb4c` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-29 · 置信度 high · 依据 README sha `13e5bef06a68` · [字段定义](../../DATASET.md)*

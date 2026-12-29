@@ -2,9 +2,9 @@
 
 ⭐ 13 · C++ · MIT · 推送 2026-12-08 · [GitHub](https://github.com/tiefeiyu/qt-commander) · 个人维护
 
-**给 AI agent 提供实时 Qt GUI 自动化的 MCP server**
+**让 AI agent 通过 MCP 实时自动化 Qt 应用的工具**
 
-将一个小型进程内运行时注入正在运行的 Qt 应用（QWidget 或 QML/QQuickWindow），通过本地 JSON-RPC 暴露其实时对象树，并以 MCP server 形式供 AI agent 调用：支持查询实时 UI 树、act/get/set/call 操作、截图与标注、QML 源码定位。注册 21 个 MCP 工具，支持链接模式与注入（Windows/Linux）两种接入方式， Qt 5.15.2 与 Qt 6.8.3 已验证，提供预构建 artifact 下载（无需 C++ 编译器）或本地构建。
+向运行中的 Qt 应用注入一个进程内运行时，通过本地 JSON-RPC 暴露实时对象树，并以 MCP server 形式供 AI agent 驱动：查询 UI 树、点击/输入/拖拽等操作、读写属性、调用 metaobject 方法、截屏标注、解析 QML 源码。支持 Qt 5.15.2 与 6.8.3（MinGW/MSVC/gcc），支持链接模式与原生注入两种接入方式；目标进程不需要 Python。README 说明首个 PyPI 版本尚在准备中，当前需从源码安装。
 
 ## 筛选速览
 
@@ -20,16 +20,17 @@
 
 ## 能力要点
 
-- 注入运行中的 Qt 进程并查询实时对象树，无快照文件与过期索引
-- 21 个 MCP 工具：query/act/get/set/call/screenshot/batch/source 等
-- 支持原生注入、启动时预加载与链接模式三种接入方式
-- 覆盖 QWidget 与 QML-only 应用，Windows/Linux 双平台
+- 注册 21 个 MCP 工具：status/attach/query/act/batch/screenshot/source 等
+- 支持链接模式、原生注入（Windows/Linux）与启动时预载（Linux/macOS）三种接入方式
+- 每次查询在目标进程内实时执行，无快照文件与过期索引
+- 覆盖 QWidget 与 QML/QQuickWindow，含 item-view 适配与自定义/代理模型
 
 ## 适用场景
 
-- 让 Claude Code/Cursor 等 MCP 客户端驱动并测试 Qt 桌面应用界面
-- 对运行中的 Qt 程序做实时 UI 检查与自动化操作
-- 为 GUI 自动化测试截图、标注并定位 QML 源码
+- 让 Claude Code/Cursor 等 agent 操作正在运行的 Qt 桌面应用
+- 对 QWidget/QML 界面做 AI 驱动的 GUI 测试与自动化
+- 查询运行中应用的实时对象树并解析 QML 源码位置
+- 对目标界面进行截屏与元素标注后交由 agent 分析
 
 ## 场景标签
 
@@ -39,7 +40,7 @@
 
 > L3: Live Qt UI introspection and automation for AI agents.
 > L5: qt-commander links a small in-process runtime into a Qt application, exposes
-> L7: an MCP server. Queries are evaluated in the target process every time; there
+> L111: - 21 MCP tools are registered. Working today:
 
 ## 星数曲线
 
@@ -55,4 +56,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-03 · 置信度 high · 依据 README sha `ccc7f0984f52` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-29 · 置信度 high · 依据 README sha `d10f66471063` · [字段定义](../../DATASET.md)*

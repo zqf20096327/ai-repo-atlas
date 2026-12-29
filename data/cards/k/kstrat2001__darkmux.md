@@ -2,9 +2,9 @@
 
 ⭐ 13 · Rust · MIT · 推送 2026-12-27 · [GitHub](https://github.com/kstrat2001/darkmux) · [官网](https://darkmux.com) · 个人维护
 
-**面向 Apple Silicon 的本地 AI 任务编排运行时：多机舰队执行任务图**
+**面向 Apple Silicon 的本地模型编排运行时：Mac 机群任务调度**
 
-darkmux 将一台或多台通过 tailnet 连接的 Mac 组成本地 AI 舰队：以配置定义 mission，由角色分工的模型组（coder/reviewer/judge 等）以任务图形式执行，关键步骤需人工签核，每次派发记录机器、模型与角色，可选 BLAKE3 哈希链审计日志。本地座位运行在 LMStudio 上，座位也可改用 OpenAI 兼容云端端点或 Claude（含提示缓存）；Docker 承载派发运行时。附 lab 模块在用户硬件上测量工作负载表现。单操作者设计，非多租户团队工具；Linux 可编译但未经日常验证。
+用 Rust 编写、经 Homebrew 分发的本地 AI 编排工具：在自有 Mac 上调度本地与托管模型的任务图，为不同角色分配不同引擎，管理统一内存中的模型加载与卸载，并提供遥测与可在桌面/手机查看的 viewer。内置 evals 基准、lab 测量与可选哈希链审计日志。代码在 macOS 沙箱中运行且需人工审阅 diff；无 Docker 依赖；单操作者定位，非多租户工具。
 
 ## 筛选速览
 
@@ -13,32 +13,33 @@ darkmux 将一台或多台通过 tailnet 连接的 Mac 组成本地 AI 舰队：
 | AI 角色 | `ai-ecosystem` | LLM/agent 周边工具 |
 | 许可风险 | `permissive` | MIT |
 | 部署形态 | `None` |  |
-| 模型依赖 | locked-api |  |
+| 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |
 | 安装摩擦 | `low` | 无编译、无系统依赖或容器化 |
-| 成熟度 | `idea` | |
+| 成熟度 | — | 结构信号不足 |
 
 ## 能力要点
 
-- 配置定义 mission，任务图执行，关键步骤人工签核门控
-- 角色化模型组（coder/reviewer/judge/crawler）按座位配置本地或托管模型
-- 每次派发输出结构化溯源记录，可选 BLAKE3 哈希链审计日志与完整性校验
-- lab 子命令在本地硬件上测量工作负载（wall clock、轨迹、验证结果）
+- 按角色为任务分配不同本地或托管模型的 crew 机制
+- 跨多台 Mac 的机群任务分发与统一遥测视图
+- 按引擎/量化/芯片对比通过率与速度的 evals
+- 模型加载卸载随统一内存预算自动管理
 
 ## 适用场景
 
-- 用本地模型对工作区 diff 做多座位 PR 审查
-- 把多台 Mac 组成可从手机监控的本地 AI 任务舰队
-- 在同一硬件上对模型配置做基线-变更-复测的调优实验
+- 在自有 Mac 上让本地模型完成编码、审查等工程任务
+- 通过 tailnet 把任务分发到机群中其他 Mac 并集中监控
+- 测量本地模型在真实任务上的通过率与速度
 
 ## 场景标签
 
-`Agent 框架` `代码审查` `模型评测` · 领域:Agent 开发
+`模型评测` · 领域:评测与运维
 
 ## 证据(README 行号)
 
-> L10: darkmux turns a Mac (or a few of them on a tailnet) into a working local-AI fleet: config-defined **missions** run 
-> L26: Local seats run on LMStudio (one downloaded model minimum). Any seat can instead be staffed by a hosted OpenAI-comp
+> L1: darkmux, the AI runtime built for Apple Silicon. A mission to fix a failing test goes into darkmux, a coder writes t
+> L40: |Put local models to work on your code|**darkmux** (this repo)|Missions, a crew of roles, a lab and a live view of 
+> L105: - **Managed engines: LM Studio, Tensorfold and Recursive's Flint.** darkmux loads, starts, stops and budgets memor
 
 ## 星数曲线
 
@@ -54,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-11-02 · 置信度 high · 依据 README sha `d6febf04a654` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-29 · 置信度 high · 依据 README sha `b5bb6692e647` · [字段定义](../../DATASET.md)*

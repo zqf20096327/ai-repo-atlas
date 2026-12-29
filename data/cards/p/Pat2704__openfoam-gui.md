@@ -2,9 +2,9 @@
 
 ⭐ 13 · TypeScript · MIT · 推送 2026-11-24 · [GitHub](https://github.com/Pat2704/openfoam-gui) · [官网](https://github.com/Pat2704/openfoam-gui/releases/latest) · 个人维护
 
-**WSL2 下运行 OpenFOAM CFD 的 Windows 桌面 GUI，内置 AI 助手**
+**在 Windows 上通过 WSL2 图形化运行 OpenFOAM CFD 的桌面工具**
 
-面向 Windows 用户的 OpenFOAM CFD 桌面应用，通过 WSL2 (Ubuntu) 驱动求解器：提供案例仪表盘、模板建案向导、带折叠/正则查找的字典文件编辑器、命令运行与实时日志监控、残差绘图、网格 3D 预览、后处理图表（读取 postProcessing/ 数据并统计收敛状态）、内嵌 ParaView 工作台与视频导出。内置三个 AI 组件：FOAMy 聊天副驾驶（读取案例文件并提议一键应用的修改，需 LLM API key）、Claude 与 Codex 智能体（直接读写运行案例，分别依赖 Claude 桌面应用与 Codex CLI，走用户自有订阅）。免安装、单 exe 便携运行。
+Electron 打包的单文件桌面 GUI，用于在 Windows 10/11 的 WSL2 Ubuntu 内运行 OpenFOAM CFD 仿真：提供案例浏览与容器分组、模板向导建案例、文件编辑器、命令执行与后台 Allrun、残差监测、网格 3D 查看、后处理数据绘图、内嵌 ParaView 工作台与视频导出。内置三个 AI 辅助：FOAMy 对话式副驾驶读取案例文件并提出可一键应用的修改，Claude 与 Codex 代理可直接代为读写和运行案例，分别依赖各自的订阅与 API key，均为可选。
 
 ## 筛选速览
 
@@ -13,23 +13,24 @@
 | AI 角色 | `ai-enhanced` | 去掉 AI 部分产品仍成立 |
 | 许可风险 | `permissive` | MIT |
 | 部署形态 | `desktop` | 安装包/桌面程序 |
-| 模型依赖 | — | README 未给出锁定关系 |
+| 模型依赖 | locked-api |  |
 | 硬件要求 | — | 无带数字的原话,不猜 |
 | 安装摩擦 | `low` | 无编译、无系统依赖或容器化 |
 | 成熟度 | — | 结构信号不足 |
 
 ## 能力要点
 
-- 单文件便携 exe，无安装器、不写注册表，无需 Node.js
-- 模板向导读取已装 OpenFOAM 版本并按其布局写案例、预先校验
-- 内置 ParaView 风格工作台（pvpython 后台会话）与 MP4/OGV 视频导出
-- FOAMy 副驾驶读取案例文件并提出一键应用的编辑建议
+- 免安装便携 exe，无安装器、不写注册表，Node.js 内置
+- 自动检测 WSL 内多版本 OpenFOAM 并可切换
+- 内嵌 pvpython 后台的 ParaView 工作台与 MP4/OGV 视频导出
+- FOAMy 副阅读案例文件并提出可一键应用的编辑
 
 ## 适用场景
 
-- 在 Windows 上图形化管理与运行 WSL2 内的 OpenFOAM 案例
-- 通过聊天让 AI 智能体代为修改并运行 CFD 案例
-- 在线监控求解残差并导出力系数、压降等后处理图表
+- 在 Windows 上图形化管理与运行 OpenFOAM 案例
+- 用模板向导快速创建腔体、管道、翼型等算例
+- 实时查看残差曲线并导出后处理图表与视频
+- 让 AI 副驾驶或代理代为修改和运行案例字典
 
 ## 场景标签
 
@@ -39,7 +40,6 @@
 
 > L7: A desktop GUI for running **OPENFOAM®** CFD simulations inside **WSL2 (Ubuntu)**
 > L8: on Windows, with three AI helpers built in: **FOAMy**, a copilot that proposes
-> L9: edits you apply, and **Claude** and **Codex**, agents that do the work themselves.
 > L205: - **FOAMy** — a chat copilot that reads your case files and proposes edits you
 
 ## 星数曲线
@@ -56,4 +56,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-11-18 · 置信度 high · 依据 README sha `8b7e16b80a9e` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-29 · 置信度 mid · 依据 README sha `8c2961a4df26` · [字段定义](../../DATASET.md)*

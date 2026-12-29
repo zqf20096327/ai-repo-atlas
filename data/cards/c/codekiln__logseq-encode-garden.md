@@ -2,9 +2,9 @@
 
 ⭐ 13 · Alloy · 推送 2026-12-27 · [GitHub](https://github.com/codekiln/logseq-encode-garden) · [官网](https://codekiln.github.io/logseq-encode-garden/) · 个人维护
 
-**个人 Logseq 知识库：可让 AI agent 基于其内容回答关于作者的问题**
+**个人知识园仓库：让 AI agent 基于笔记回答关于作者的问题**
 
-维护者个人的 Logseq 知识花园（页面与日志），配套 AI agent 问答能力：通过 mise 运行 ask-my-agent-anything-about-me，脚本询问用户使用哪个 agent（Claude Code、Codex、Cursor、GitHub Copilot 或其他 AGENTS.md 兼容工具），为其安装技能并启动，agent 依据库内页面回答问题并引用出处。无 mise 时可直接在上述工具中打开该文件夹提问，AI 配置随库附带。README 另提供从零安装的分步指南。
+这是维护者个人的知识花园（Knowledge Garden），以 Logseq 笔记仓库形式组织，包含页面与 journals。仓库内置各 AI 工具的配置文件与 Git hooks，通过 mise 脚本完成首次安装（安装固定的工具、生成各 AI 工具配置）。核心用法是克隆仓库后运行 ask-my-agent 技能，由用户自选的 agent（Claude Code/Codex/Cursor/Copilot 等兼容工具）读取园内页面回答并引用出处。GitHub Copilot 有免费层，其余工具需付费计划。
 
 ## 筛选速览
 
@@ -20,23 +20,24 @@
 
 ## 能力要点
 
-- 一键脚本为多种 AI agent 安装问答技能并启动
-- agent 回答基于库内页面与日志并引用来源
-- 支持 Claude Code/Codex/Cursor/Copilot 等 AGENTS.md 兼容工具
+- 内置 rulesync 配置，支持 Claude Code/Codex CLI/Cursor/Copilot 等 AGENTS.md 兼容 agent
+- ask-my-agent-anything-about-me 技能指导 agent 从园内页面回答并引用来源
+- mise run setup 一键安装固定工具与 Git hooks 并生成各 AI 工具配置，可重复执行
 
 ## 适用场景
 
-- 克隆仓库后向 agent 提问了解作者
-- 作为个人知识库加 agent 问答的参考实现
+- 克隆仓库后向作者的 agent 提问了解其知识园内容
+- 以 AGENTS.md 兼容 agent 浏览与检索个人笔记
+- 参考该仓库搭建自己的 AI 可问答知识花园
 
 ## 场景标签
 
-`知识库管理` `文档问答` · 领域:知识与检索
+`知识库管理` `编码 Agent` · 领域:编码与开发
 
 ## 证据(README 行号)
 
 > L3: My little Knowledge Garden
-> L22: `ask-my-agent-anything-about-me` skill that teaches the agent how to answer and
+> L11: answered from the garden's own pages and journals:
 
 ## 星数曲线
 
@@ -52,4 +53,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-11-02 · 置信度 mid · 依据 README sha `723ad76ceae2` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-29 · 置信度 mid · 依据 README sha `569488833531` · [字段定义](../../DATASET.md)*

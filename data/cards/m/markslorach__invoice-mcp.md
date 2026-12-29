@@ -2,9 +2,9 @@
 
 ⭐ 13 · TypeScript · MIT · 推送 2026-12-10 · [GitHub](https://github.com/markslorach/invoice-mcp) · 个人维护
 
-**用自然语言生成专业 PDF 发票的 MCP 服务器**
+**MCP 服务器：在 Claude 桌面端用自然语言生成 PDF 发票**
 
-基于 Model Context Protocol SDK 与 TypeScript 构建的 MCP 服务器，供 Claude Desktop 等 AI 客户端通过自然语言对话创建 PDF 发票（使用 React PDF 渲染）。支持可选 logo（需直链 JPG/PNG/WebP，不支持 SVG），生成前会引导确认或补充缺失信息；另带 Vite+React 19 预览应用可编辑发票模板。正在测试经 LM Studio 接本地模型，但作者声明本地模型可靠性低于 Claude 且可能报错；路线图中报价单生成与模板改进尚未完成。需 Node v18+，从源码克隆构建安装。
+基于 Model Context Protocol SDK 的 Node 服务器，接入 Claude Desktop 后可在对话中用自然语言指令生成 PDF 发票，支持简要或明细式提示、缺失信息补全确认，可附直链 JPG/PNG/WebP logo（不支持 SVG）。发票模板经 invoice-template.tsx 与 styles.ts 编辑，带本地预览应用（Vite，localhost:5173）。源码安装需 Node v18+。正在测试 LM Studio 本地模型兼容性，作者声明本地模型可能返回错误。
 
 ## 筛选速览
 
@@ -16,29 +16,30 @@
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |
 | 安装摩擦 | `low` | 无编译、无系统依赖或容器化 |
-| 成熟度 | `idea` | |
+| 成熟度 | — | 结构信号不足 |
 
 ## 能力要点
 
-- 自然语言驱动生成 PDF 发票（MCP 工具）
-- 可选 logo：需直链 JPG/PNG/WebP，不支持 SVG
-- React 预览应用实时编辑发票模板
-- 测试中支持 LM Studio 本地模型
+- 通过 MCP 协议接入 Claude Desktop，自然语言生成 PDF 发票
+- 发票模板可通过 TSX/样式文件编辑并本地预览
+- 提供预填业务信息的项目指令模板以保证输出一致性
+- 正在测试 LM Studio 本地模型兼容性
 
 ## 适用场景
 
-- 在 Claude Desktop 对话中直接创建 PDF 发票
-- 按预填业务信息批量、格式一致地开票
-- 需要报价或发票的 freelancer/小企业主快速出单
+- 自由职业者在 Claude Desktop 对话中给客户开发票
+- 按小时费率生成含多项服务明细的发票
+- 自定义发票模板样式后本地预览效果
 
 ## 场景标签
 
- · 领域:文档生成/办公自动化
+`代码生成` · 领域:编码与开发
 
 ## 证据(README 行号)
 
-> L5: A Model Context Protocol server for creating professional PDF invoices using natural language.
+> L5: A Model Context Protocol server for creating PDF invoices using natural language.
 > L125: - Model Context Protocol SDK
+> L28: Add the following json to your Claude Desktop config file -
 
 ## 星数曲线
 
@@ -54,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-11-01 · 置信度 mid · 依据 README sha `1fdb4159a153` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-29 · 置信度 high · 依据 README sha `e76295f46297` · [字段定义](../../DATASET.md)*

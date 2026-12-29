@@ -2,9 +2,9 @@
 
 ⭐ 13 · Rust · Apache-2.0 · 推送 2026-12-05 · [GitHub](https://github.com/daac-tools/rucrf) · 组织维护
 
-**纯 Rust 实现的 CRF 训练与估计库**
+**纯 Rust 实现的条件随机场（CRF）训练与预测库**
 
-rucrf 提供 Rust 语言编写的条件随机场（CRF）训练器与估计器，支持变长边的格结构、L1/L2 正则化，训练优化器默认为 L-BFGS（L1 时用 OWL-QN），可切换为 mini-batch SGD，并支持训练阶段多线程。L1 正则化在 SGD 下采用累积惩罚方法，训练出的模型是稀疏的。面向需要 CRF 序列建模的 Rust 开发者，通过 Crates.io 分发并附带文档与示例代码。
+rucrf 提供 CRF（条件随机场）的训练器与估计器，以 Rust crate 形式发布。训练支持可变长度边的格结构、L1/L2 正则化、L-BFGS（L1 时用 OWL-QN）与 mini-batch SGD 两种优化器，SGD 的 L1 正则采用累积惩罚方法使模型稀疏，训练过程支持多线程。适合需要在 Rust 生态中训练与使用 CRF 模型的开发者；README 未提供安装之外的部署说明，示例以代码片段形式给出。
 
 ## 筛选速览
 
@@ -20,20 +20,20 @@ rucrf 提供 Rust 语言编写的条件随机场（CRF）训练器与估计器�
 
 ## 能力要点
 
-- 纯 Rust 实现的 CRF 训练器与估计器
-- 支持 L1/L2 正则化与变长边格结构
-- 提供 L-BFGS 与 mini-batch SGD 两种优化器
-- 训练阶段支持多线程
+- 支持可变长度边的格（lattice）结构
+- L1/L2 正则化，L1 用 OWL-QN 或累积惩罚方法
+- L-BFGS 与 mini-batch SGD 两种优化器
+- 训练阶段多线程支持
 
 ## 适用场景
 
-- 在 Rust 项目中训练序列标注的 CRF 模型
-- 用训练好的模型做序列预测估计
-- 需要稀疏模型时使用 L1 正则化训练
+- 在 Rust 项目中训练序列标注 CRF 模型
+- 用训练好的模型做序列预测/估计
+- 需要稀疏模型时用 SGD + L1 正则化训练
 
 ## 场景标签
 
-`模型训练` · 领域:训练与推理
+ · 领域:机器学习库
 
 ## 证据(README 行号)
 
@@ -54,4 +54,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-11-29 · 置信度 high · 依据 README sha `39b76ec406d1` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-29 · 置信度 high · 依据 README sha `5523815bcbe0` · [字段定义](../../DATASET.md)*

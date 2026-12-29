@@ -2,9 +2,9 @@
 
 ⭐ 13 · Rust · MIT · 推送 2026-12-27 · [GitHub](https://github.com/fritzprix/libr-agent) · [官网](https://fritzprix.github.io/libr-agent/) · 个人维护 · 中文 README
 
-**本地优先的桌面 AI agent 运行环境：选模型、装工具、选编排模式**
+**本地优先的 agent 桌面运行环境：选模型、装工具、选协作模式**
 
-基于 Tauri（Rust/React/TypeScript）的桌面应用，作为本地 agent 运行环境：用户粘贴 OpenAI/Anthropic/Gemini/Groq API key 或连接本地 Ollama 选择模型；通过 Extensions 一键安装 MCP 工具预设（GitHub、Brave Search、Filesystem），或从 Cursor/VS Code/Claude Code/Windsurf 导入配置；以内置技能形式提供 pipeline、hub-spoke、divide-conquer 等多 agent 协作模式；产物保存为本地文件。含 15+ 内置 MCP 服务器、图式知识库与 BM25 检索、定时任务、HTTP API。提供 Windows/macOS/Linux 安装包，MIT 许可，也可从源码用 pnpm tauri 运行。
+基于 Tauri（Rust+React+TypeScript）构建的桌面应用，作为本地 agent 操作环境：以 MCP 为互操作层，提供一键安装扩展预设、从 Cursor/VS Code 等导入 MCP 配置、15+ 内置服务器（Workspace/Shell/Browser/Knowledge 等）、打包为技能的多智能体协作模式（pipeline、hub-and-spoke、divide-conquer 等）、定时任务与 HTTP API 远程控制。模型可接云端 API key 或本地 Ollama。提供 Windows/macOS/Linux 安装包及 Linux 无头 CLI。
 
 ## 筛选速览
 
@@ -20,26 +20,27 @@
 
 ## 能力要点
 
-- 一键安装 MCP 工具预设，支持从 Cursor/VS Code/Claude Code/Windsurf 导入配置
-- pipeline/hub-spoke/divide-conquer 等 8 类协作模式以内置技能形式提供
-- 15+ 内置 MCP 服务器（Workspace/Shell/Browser/Knowledge 等），工具按会话隔离并含路径与命令防护
-- 云 API key 与本地 Ollama 双通道，工作区/会话/技能默认留在本地
+- 以 MCP 为互操作层的桌面 agent 环境（stdio/HTTP/SSE/OAuth 2.1 传输）
+- 打包为技能的多种多智能体协作模式（teamwork/divide-conquer/consensus-delegation 等）
+- 支持云端 API key 与本地 Ollama 两种模型接入方式
+- 会话隔离、上下文压缩、循环防护与文件路径/命令防护
 
 ## 适用场景
 
-- 不写 JSON、不用终端，在桌面端搭建多 agent 工作流并生成文件交付物
-- 每日定时运行 Morning Briefing 等自动化工作流生成简报
-- 隐私敏感场景下接本地 Ollama 模型，全程零云端传输
+- 不想手写 JSON 配置文件来管理 MCP 工具的桌面使用
+- 在本地离线运行 agent，工作产出以文件形式留在本机
+- 用预设协作模式跑研究、起草、评审类的多智能体流程
+- 通过定时任务自动生成每日简报
 
 ## 场景标签
 
-`多智能体` `工作流自动化` `AI 助手` · 领域:Agent 开发
+`多智能体` `AI 助手` · 领域:Agent 开发
 
 ## 证据(README 行号)
 
 > L5: > **A local agent operating environment. Select your model, install tools with one click, and choose a coordination 
-> L30: |Assemble multi-agent systems from code|**Standard coordination patterns** as bundled skills (`pipeline`, `hub-spok
-> L58: - Cloud: Paste an API key for OpenAI, Anthropic, Gemini, or Groq.
+> L80: ## MCP platform (advanced capabilities)
+> L31: |Restricted to one provider model and toolset|**Choose your LLM** (API keys or local Ollama) and your tool stack wi
 
 ## 星数曲线
 
@@ -55,4 +56,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-11-02 · 置信度 mid · 依据 README sha `d5d88d746ead` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-29 · 置信度 mid · 依据 README sha `9e4ed16ffdbb` · [字段定义](../../DATASET.md)*

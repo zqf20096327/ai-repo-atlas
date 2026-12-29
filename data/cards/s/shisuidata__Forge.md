@@ -1,10 +1,10 @@
 # shisuidata/Forge
 
-⭐ 13 · Python · Apache-2.0 · 推送 2026-12-12 · [GitHub](https://github.com/shisuidata/Forge) · 组织维护 · 中文 README
+⭐ 13 · Python · Apache-2.0 · 推送 2026-12-12 · [GitHub](https://github.com/shisuidata/Forge) · 个人维护 · 中文 README
 
-**面向 AI 数据查询的可信中间层基础设施：受约束候选、确定性 SQL 编译、可审查执行**
+**介于 AI agent 与数据库间的可信数据查询中间层**
 
-Forge 位于上游 agent 与数据库之间：接收 Direct SQL 或受约束的 Forge JSON 候选，经 Registry 语义层、确定性 SQL 编译、只读与范围检查、人工审查、Evidence 与 Audit 后执行。LLM 只负责生成 Forge JSON（结构化输出），编译器负责 JSON→SQL 翻译，用户审查的 SQL 即实际执行的 SQL。提供 Evaluate/Enforce/Explain 等 API 与 CLI，支持 SQLite/PostgreSQL/MySQL 方言，内置两档 schema 检索器（RAG）。项目自述为早期阶段，不声明开放式 100% 准确率，真实生产环境与独立安全审计尚未验证。
+Forge 位于上游 agent 与数据库之间，接收 Direct SQL 或受限的 Forge JSON 候选，依次执行 Registry 语义约束、确定性 SQL 编译、只读与范围检查、人工审批、Evidence 与 Audit 流程。提供 Evaluate（非执行评测）、Enforce（Mandate 授权绑定）、Explain API/CLI 与两级 schema 检索器。项目自述处于早期阶段，需人工审批与只读凭证，未达到生产就绪或高可用。
 
 ## 筛选速览
 
@@ -20,25 +20,26 @@ Forge 位于上游 agent 与数据库之间：接收 Direct SQL 或受约束的 
 
 ## 能力要点
 
-- Forge JSON 中间表示 + 确定性 SQL 编译（同输入同输出）
-- QueryRun 审查流、只读 SQL、表/列范围、审批哈希、超时与结果上限
-- Enforce 治理 API：管理员签发可撤销 Mandate 约束 agent 的任务/数据源/表集
-- 版本化 Evaluate API/CLI（持久套件、回放、回归门禁）与 SQLGlot AST 别名扩展
+- 受限 Forge JSON 中间表示与确定性 SQL 编译（相同输入产出相同 SQL）
+- 只读 SQL、表/列范围、审批哈希、超时与结果行数限制
+- 支持 SQLite/PostgreSQL/MySQL 方言的自动兼容性检查
+- 可重放基准与回归门禁的 Evaluate API/CLI
 
 ## 适用场景
 
-- 在 AI 数据问答链路中加入人工审查与只读执行闸门
-- 跨团队统一指标语义（Registry 语义层）并使执行可审计
-- 对 Text-to-SQL 候选做可回放评测与回归验证
+- 为 Text-to-SQL agent 增加查询审批与审计环节
+- 在 Registry 语义层统一各团队的指标定义
+- 对 AI 生成查询做只读与范围控制后执行
 
 ## 场景标签
 
-`数据分析` `模型评测` · 领域:效率与自动化
+`数据分析` · 领域:效率与自动化
 
 ## 证据(README 行号)
 
 > L8: Forge sits between an upstream agent and a database. It accepts Direct SQL or constrained Forge JSON candidates, the
-> L25: - versioned, non-executing Evaluate API/CLI with persistent suites, manifests, replay, and regression gates;
+> L26: - governed Enforce API/CLI (v2) where an admin-issued, revocable Mandate bounds one agent to a task, datasource, an
+> L55: **Forge's core claim**: trustworthy AI data querying requires a constrained, reviewable, auditable middle layer. Be
 
 ## 星数曲线
 
@@ -54,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-10-31 · 置信度 high · 依据 README sha `0e5e2e2d34fa` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-29 · 置信度 mid · 依据 README sha `44139b7831cc` · [字段定义](../../DATASET.md)*

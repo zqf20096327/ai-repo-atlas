@@ -2,9 +2,9 @@
 
 ⭐ 14 · Python · MIT · 推送 2026-12-18 · [GitHub](https://github.com/AdilShamim8/RAG-Roadmap-with-Notes-and-Projects) · 个人维护
 
-**面向工程师的 RAG 端到端学习路线：从文档处理到 Agentic RAG 与生产部署**
+**工程师的 RAG 工程学习课程：笔记、代码与项目齐备**
 
-一个结构化的 RAG 学习课程仓库，按 10 个模块组织，覆盖文档加载与分块、嵌入模型选型、向量存储 CRUD、检索策略（MMR/混合检索）、RAG Fusion/HyDE/CRAG/Self-RAG/Graph RAG 等进阶模式、基于 LangGraph 的 Agentic RAG、RAGAS 评估与生产部署监控。要求读者先掌握 Python 基础、LangChain 与 LangGraph 基础。每个模块配有动手实验；多模态 RAG 与毕业项目标注为 coming soon。内容更新至 2026 年 6 月的生态版本。
+一套可运行的检索增强生成（RAG）工程课程仓库，包含 10 个模块的笔记、可运行示例与测验，覆盖文档摄取、嵌入、检索策略、GraphRAG、Agentic RAG、评估与生产部署；附 6 个递进项目、2 组实测基准（BM25 MRR、chunking 消融）、190+ 测试及多租户安全回归套件。面向希望可调试 RAG 的工程师，默认无需 API key，通过共享包 src/rag_engineering/ 复用代码，可选用 faiss/qdrant/ragas 等 extras。
 
 ## 筛选速览
 
@@ -12,7 +12,7 @@
 |---|---|---|
 | AI 角色 | `ai-knowledge` | 知识聚合/清单类 |
 | 许可风险 | `permissive` | MIT |
-| 部署形态 | `library` | 以包/库形式分发 |
+| 部署形态 | `None` |  |
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |
 | 安装摩擦 | `low` | 无编译、无系统依赖或容器化 |
@@ -20,26 +20,26 @@
 
 ## 能力要点
 
-- 10 模块课程覆盖从文档分块到 Agentic RAG 与生产部署
-- 覆盖 CRAG、Self-RAG、Graph RAG（Neo4j）等进阶模式
-- 附 RAGAS 评估指标与 chunk 尺寸/嵌入模型选型参考表
-- 每模块含动手实验（Hands-on/Lab）
+- 10 模块课程含可运行示例、练习与测验
+- 2 组实测基准与 50 题评估数据集
+- 190+ 测试含双租户隔离与提示注入防护
+- 6 个项目至 FastAPI+Docker 生产 capstone
 
 ## 适用场景
 
-- 系统学习 RAG 从基础到生产部署的完整路径
-- 选型时查阅分块策略、嵌入模型与向量库参考表
-- 为团队培训或自学搭建循序渐进的 RAG 课程
+- 系统学习 RAG 工程从原理到部署
+- 复用其评估套件与基准脚本做检索对比实验
+- 参考 capstone 学习多租户 RAG 服务的安全模式
 
 ## 场景标签
 
-`教程课程` `RAG` · 领域:知识与检索
+`RAG` `教程课程` · 领域:知识与检索
 
 ## 证据(README 行号)
 
-> L9: **A comprehensive, end-to-end learning path for Retrieval-Augmented Generation —**
-> L33: This repository provides a **structured, step-by-step curriculum** for mastering Retrieval-Augmented Generation (RA
-> L97: RAG Roadmap — 10 Modules
+> L9: **A complete, runnable curriculum for Retrieval-Augmented Generation engineering —**
+> L27: **Who it's for:** engineers who want RAG they can *debug*, not just prompt. Prerequisites: Python, basic linear alg
+> L42: ## 🗺️ Learning path (Modules 01–10)
 
 ## 星数曲线
 
@@ -55,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-11-01 · 置信度 mid · 依据 README sha `68fa06226222` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-29 · 置信度 high · 依据 README sha `e8072bde2df0` · [字段定义](../../DATASET.md)*

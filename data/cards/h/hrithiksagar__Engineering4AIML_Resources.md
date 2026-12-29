@@ -2,16 +2,16 @@
 
 ⭐ 13 · HTML · Apache-2.0 · 推送 2026-12-15 · [GitHub](https://github.com/hrithiksagar/Engineering4AIML_Resources) · 个人维护
 
-**机器学习学习资源合集：笔记、论文、书籍与专业建议**
+**ML/AI 工程个人学习资料库：笔记、论文、书籍按 30 天面试路线组织**
 
-个人维护的机器学习知识库仓库，按五类组织内容：PhD 导师与导师来源的专业建议（时间管理、论文写作、阅读技巧）、个人学习笔记（Transformers、DSPy、Flash Attention 等）、来自 IIIT Hyderabad 同伴的协作笔记、机器学习书籍清单以及带个人标注的研究论文合集。面向学生、研究者与从业者，通过浏览文件夹与提交 PR 方式使用与贡献，无安装或运行步骤。
+个人整理的机器学习与 AI 工程学习资料合集，收录手写笔记、存档文章、论文（多数带标注）、书籍与研究职业建议，2023-2026 年间收集。以面试准备为主线组织：前六个文件夹按 30 天计划从经典 ML 排到 LLM 与 VLM，另有论文、书籍、研究写作建议、链接索引等 12 个文件夹；每个子文件夹的 README 含逐文件深度描述（页数、主题、公式、来源、面试考点），并定义了统一的文件命名规范。Apache 2.0 许可仅覆盖原创笔记与结构，论文书籍归原作者。
 
 ## 筛选速览
 
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-knowledge` | 知识聚合/清单类 |
-| 许可风险 | `none` | Apache-2.0 |
+| 许可风险 | `permissive` | Apache-2.0 |
 | 部署形态 | `None` |  |
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |
@@ -20,24 +20,27 @@
 
 ## 能力要点
 
-- 五类内容结构：专业建议、个人笔记、协作资源、书籍、研究论文
-- 研究论文附带个人标注与重点标记
-- 接受社区通过 PR 与 issue 贡献资源
+- 按 30 天面试准备路线组织文件夹（经典 ML → LLM → VLM）
+- 20+ 份主题手写笔记扫描件，含逐页内容描述
+- 每份文件有描述性命名规范标注类型（手写/存档/标注版/干净版）
+- 论文按主题分组存放于 07_Research_Papers（49 份）
 
 ## 适用场景
 
-- 系统查找机器学习各主题的笔记与书籍
-- 获取论文写作、时间管理与阅读方法方面的研究建议
-- 浏览带标注的研究论文以辅助精读
+- 按 30 天计划系统复习 ML/AI 面试考点
+- 按顺序从零学习，从数学与经典 ML 到 LLM
+- 查找某主题（如 FlashAttention、量化、KV cache）的手写讲解笔记
+- 参考论文阅读清单与高亮标注版本
 
 ## 场景标签
 
-`精选清单` · 领域:学习与行业
+`教程课程` · 领域:学习与行业
 
 ## 证据(README 行号)
 
-> L3: A curated collection of notes, resources, advice, and research papers to help master Machine Learning and related do
-> L46: - **A learning resource**: For students, researchers, and professionals in Machine Learning.
+> L3: A personal study library for **ML and AI engineering**: handwritten notes, saved articles, papers (many highlighted)
+> L4: It started as *Research4AIML*, a shared notebook with peers at IIIT Hyderabad, and was reorganised in December 2026 
+> L27: |`07_Research_Papers`|Papers by theme, many highlighted|49|
 
 ## 星数曲线
 
@@ -53,4 +56,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-11-01 · 置信度 high · 依据 README sha `84661fd75b81` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-29 · 置信度 high · 依据 README sha `159491cedaf0` · [字段定义](../../DATASET.md)*

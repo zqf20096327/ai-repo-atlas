@@ -2,9 +2,9 @@
 
 ⭐ 13 · Python · GPL-3.0 · 推送 2026-11-17 · [GitHub](https://github.com/daniel-c-silva/Clanka) · [官网](https://clanka-eight.vercel.app) · 个人维护
 
-**语音控制的桌面 AI 机器人（Mistral 驱动，含情感表达）**
+**基于 Raspberry Pi 的表情 AI 机器人朋友项目**
 
-基于自制底盘的机器人项目：Arduino Nano（C++）控制 2x NEMA 17 步进电机与 A4988 驱动器，Raspberry Pi 3B 运行 Python/Flask 后端，前端为 Vite + React，通过串口/USB 桥接通信。AI 部分接入 Mistral API（需自备 API key），目标是可远程控制的带情感表达的 AI 伴侣。README 自述项目处于极早期（“beginning of the beginnings”），情感动画、唤醒词、整机组装仍在 TODO 中。提供底盘机械图纸与接线蓝图。
+一个处于早期阶段的机器人项目：在自设计底盘上构建可远程控制的 AI 伙伴，通过 Groq 驱动情感表达。README 提供机械设计图纸（链轮、底板、外壳）、接线图与扭矩计算，软件栈为 Raspberry Pi 上的 Flask 后端、Vite+React 前端、Arduino 控制步进电机。安装流程包括 pip 依赖、Groq API key 配置与 PostgreSQL 设置；待办事项显示动画表情、唤醒词与整机装配尚未完成。
 
 ## 筛选速览
 
@@ -13,31 +13,31 @@
 | AI 角色 | `ai-enhanced` | 去掉 AI 部分产品仍成立 |
 | 许可风险 | `viral` | GPL-3.0 |
 | 部署形态 | `library` | 以包/库形式分发 |
-| 模型依赖 | — | README 未给出锁定关系 |
+| 模型依赖 | locked-api |  |
 | 硬件要求 | — | 无带数字的原话,不猜 |
 | 安装摩擦 | `low` | 无编译、无系统依赖或容器化 |
 | 成熟度 | `idea` | |
 
 ## 能力要点
 
-- Arduino Nano + Raspberry Pi 3B 双板架构，串口/USB 桥接
-- 2x NEMA 17 步进电机 + A4988 驱动器，附底盘机械图纸与接线蓝图
-- 接入 Mistral API 的对话能力（需自建 .env 配置 key）
-- Vite + React 前端与 Flask + PostgreSQL 后端
+- 自设计底盘与接线图的机械设计文档
+- Arduino Nano + NEMA 17 步进电机的电机控制
+- Flask + PostgresSQL 后端与 Vite + React 前端
+- 提供 Vercel 上的在线演示链接
 
 ## 适用场景
 
-- 搭建可远程控制的桌面机器人朋友
-- 参考自制底盘、扭矩计算与双板接线方案
-- 在树莓派上实验接入 Mistral AI 的对话机器人
+- 搭建一台可远程控制并表达情绪的机器人
+- 复用其机械图纸与接线蓝图做自己的底盘
+- 作为 Raspberry Pi + Arduino 机器人项目参考
 
 ## 场景标签
 
-`聊天机器人` · 领域:对话与助手
+`AI 助手` · 领域:对话与助手
 
 ## 证据(README 行号)
 
-> L5: ## robot friend, still in the begining of the begginings but Clanka is supposed to be an ai friend powered by Mistra
+> L5: ## robot friend, still in the beginning of the begginings but Clanka is supposed to be an ai friend powered by Groq 
 > L47: * **Microcontroller:** Arduino Nano (C++) — may migrate to Uno
 > L48: * **SBC:** Raspberry Pi 3B (Python Backend)
 
@@ -55,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-10-31 · 置信度 high · 依据 README sha `e3c3142653ca` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-29 · 置信度 mid · 依据 README sha `22e3de30e1df` · [字段定义](../../DATASET.md)*

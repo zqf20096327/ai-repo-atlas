@@ -2,9 +2,9 @@
 
 ⭐ 14 · Python · MIT · 推送 2026-12-22 · [GitHub](https://github.com/GalieJJ/accounti) · 个人维护
 
-**面向德国中小企业的自托管开源会计记账自动化系统**
+**德国中小企业自托管 AI 记账自动化工具**
 
-面向德国中小企业本地部署（Self-Hosted）的开源记账系统：从邮件/文件夹/电子发票采集凭证，经 FinTS/CSV 自动获取银行流水，按 SKR03/SKR04 会计科目规则加 LLM 辅助自动分类（附置信度与理由），生成会计分录、BWA 报表与 DATEV 兼容导出文件；覆盖应收应付、SEPA 付款、催款、增值税预申报、固定资产折旧等功能。采用规则优先、LLM 辅助、人工审核模式：不确定项交人工复核，修正结果转化为规则形成学习闭环；所有操作以哈希链写入不可变日记账。需 Python 3.11+、PostgreSQL 15+ 与 LLM 接入（Anthropic/OpenAI/本地 Ollama），Java 21 与 Tesseract 为可选依赖。项目处于活跃开发期，Quickstart 描述的是目标形态。
+面向德国中小企业财务记账（Buchhaltung）的开源自托管工具：从邮件、文件夹、电子发票与银行接口（FinTS）收取凭证与流水，按 SKR03/SKR04 科目分类生成记账分录，支持增值税预申报、BWA 报表、固定资产与年度结算，并以 DATEV EXTF 格式导出。机制上以规则优先、LLM 辅助分类（带置信度与理由）、人工监督复核；包含不可篡改的哈希链日志与多角色权限。当前处于活跃开发中。
 
 ## 筛选速览
 
@@ -20,27 +20,27 @@
 
 ## 能力要点
 
-- SKR03/SKR04 科目分类采用规则引擎+可选 LLM，带置信度与理由，人工修正转为规则
-- 哈希链式不可变日记账，含角色、一次性密码与四眼原则审批
-- DATEV EXTF 格式凭证包与会计分录批量导出，另提供 /api/v1 REST API
-- docker compose 运行，含 PostgreSQL、加密备份与定期计划任务
+- SKR03/SKR04 科目分类：规则引擎 + LLM 辅助，输出置信度与理由
+- 电子发票（XRechnung/ZUGFeRD）接收与开具，DATEV EXTF 导出
+- FinTS 银行直连、SEPA 批量付款与哈希链不可篡改日志
+- 自托管运行：docker compose + PostgreSQL，界面支持德/英双语
 
 ## 适用场景
 
-- 德国中小企业在自有服务器上完成从凭证录入到期末报表的全流程记账
-- 自动分类银行流水并按 DATEV 格式导出给税务顾问
-- 电子发票（XRechnung/ZUGFeRD）合规校验与开具
-- 通过 REST API 从 ERP/外部系统批量递交凭证
+- 把每周手工凭证归类工作交给规则与 AI 预分类后人工复核
+- 在本地自己掌控财务数据并直接生成 DATEV 导出文件给税务顾问
+- 自动化银行流水与凭证的对账及开放项目管理
+- 按月生成增值税预申报数据与 BWA 经营分析
 
 ## 场景标签
 
- · 领域:财务/会计软件
+`工作流自动化` `文档解析` `数据分析` · 领域:效率与自动化
 
 ## 证据(README 行号)
 
-> L5:  KI-gestützte Buchhaltungsautomatisierung für deutsche Unternehmen
-> L18: **accounti** macht die laufende Buchhaltung kleiner und mittlerer Unternehmen in Deutschland im eigenen Haus möglic
-> L59: |✅|**KI-Kontierung**|SKR03/SKR04-Zuordnung per Regelwerk + LLM, mit Confidence und Begründung|
+> L19: **accounti** macht die laufende Buchhaltung kleiner und mittlerer Unternehmen in Deutschland im eigenen Haus möglic
+> L60: |✅|**KI-Kontierung**|SKR03/SKR04-Zuordnung per Regelwerk + LLM, mit Confidence und Begründung|
+> L121: - Ein LLM-Zugang (Anthropic API, OpenAI, oder lokales Modell via Ollama)
 
 ## 星数曲线
 
@@ -56,4 +56,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-11-01 · 置信度 mid · 依据 README sha `42bc6259f44d` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-29 · 置信度 high · 依据 README sha `6b769f1a527b` · [字段定义](../../DATASET.md)*

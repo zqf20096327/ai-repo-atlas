@@ -2,9 +2,9 @@
 
 ⭐ 13 · Python · 推送 2026-12-25 · [GitHub](https://github.com/betweentwomidnights/gary-localhost-installer) · [官网](https://thecollabagepatch.com) · 个人维护
 
-**一键安装并管理 7 个本地音乐生成模型的 Windows 控制中心**
+**本地运行 9 个音乐生成模型的桌面控制中心**
 
-gary4local 是基于 Tauri、Rust 和 Svelte 的 Windows 控制中心，用于在本地计算机上安装和运行 7 个音乐模型服务（MusicGen、MelodyFlow、ACE-Step、Stable Audio、Stable Audio 3、Foundation-1、YuE2），各服务以 localhost HTTP 端点提供，供 gary4juce 插件在 DAW 内或独立应用调用。稳定音频类服务正从 Python 后端迁移到共享的 C++ 运行时（sa3.cpp），可选择 CUDA 或 Vulkan 后端。支持 LoRA 训练、模型下载、托盘菜单、自动更新与自定义运行时存储位置。构建需 Node.js 20+、Rust 工具链与 WebView2。
+gary4local 是 gary4juce 的一键安装与控制中心，用 Tauri/Rust/Svelte 构建，管理在本地电脑上以原生 GGML 运行时（audiocraft.cpp、sa3.cpp、acestep.cpp 等）运行的 9 个音乐生成服务，如 MusicGen、MelodyFlow、ACE-Step、Stable Audio、YuE2、magenta realtime 等，各服务暴露在 localhost 端口。功能覆盖模型下载（含哈希校验）、运行时更新、运行时存储位置选择、LoRA 训练入口、应用内自动更新器。支持 Windows/macOS（Apple Silicon）/Linux，也可配合 gary4juce 在 DAW 内运行模型。Windows 安装包与 Linux 包未经操作系统厂商代码签名，macOS 应用已签名公证。
 
 ## 筛选速览
 
@@ -20,16 +20,17 @@ gary4local 是基于 Tauri、Rust 和 Svelte 的 Windows 控制中心，用于�
 
 ## 能力要点
 
-- 一键安装并管理 7 个本地音乐生成模型服务（localhost 端点）
-- stable audio 类服务可迁移到共享 C++ 运行时 sa3.cpp（CUDA/Vulkan 后端）
-- 内置 LoRA 本地训练入口与生成的 adapter 加载
-- 自定义运行时存储位置（可迁移到外部硬盘）
+- 管理 9 个本地音乐模型服务，各自以原生 GGML 运行时跑在 localhost 端口
+- 模型下载带哈希校验，原生路径无需安装 Python
+- 内置 ace-train 与 sa3-train 本地 LoRA 训练
+- 支持 CUDA/Vulkan 后端选择与应用内自动更新器
 
 ## 适用场景
 
-- 配合 gary4juce 插件在 DAW 内运行本地音乐生成模型
-- 用独立应用一键安装和管理多个音乐生成服务
-- 对音乐模型做本地 LoRA 微调并加载使用
+- 在 Windows 上一键安装并管理本地音乐生成模型服务
+- 配合 gary4juce 在 DAW 中调用本地音乐模型
+- 在本地为 ACE-Step 或 Stable Audio 训练 LoRA 适配器
+- 通过独立应用直接生成音乐而不进入 DAW
 
 ## 场景标签
 
@@ -37,12 +38,9 @@ gary4local 是基于 Tauri、Rust 和 Svelte 的 Windows 控制中心，用于�
 
 ## 证据(README 行号)
 
-> L3: this is a windows control center for running 7 music models directly on your
-> L74: - `gary` / MusicGen: `http://localhost:8000` via audiocraft
-> L75: - `terry` / MelodyFlow: `http://localhost:8002` via MelodyFlow
-> L76: - `carey` / ACE-Step: `http://localhost:8003` via ACE-Step 1.5 with localhost `lego`, `extract`, `complete`, and `c
-> L77: - `jerry` / Stable Audio: `http://localhost:8005` via sa3.cpp, running stable-audio-open-small and its kickbass and
-> L78: - `sa3` / Stable Audio 3: `http://localhost:8006` via sa3.cpp, running stable-audio-3
+> L3: this is a control center for running 9 music models directly on your
+> L69: every service runs on a native GGML runtime built in its own repo.
+> L73: - `gary` / MusicGen: `http://localhost:8000` via audiocraft.cpp, a port of Meta's audiocraft
 
 ## 星数曲线
 
@@ -58,4 +56,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-11-01 · 置信度 high · 依据 README sha `6387bf60c6b5` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-29 · 置信度 high · 依据 README sha `31bbeb2cc3ee` · [字段定义](../../DATASET.md)*

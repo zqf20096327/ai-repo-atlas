@@ -1,10 +1,10 @@
 # surus-lat/benchy
 
-⭐ 12 · Python · 推送 2026-12-12 · [GitHub](https://github.com/surus-lat/benchy) · [官网](https://benchy.lat/) · 个人维护
+⭐ 12 · Python · 推送 2026-12-12 · [GitHub](https://github.com/surus-lat/benchy) · [官网](https://benchy.lat/) · 组织维护
 
-**为 AI 系统创建并运行任务基准的评测引擎**
+**用 YAML 声明并执行 AI 基准测试的语义引擎**
 
-以 AI-system 为原语的基准测试引擎，用 YAML 定义程序、评分函数与数据集，编译为 JSON IR 后运行，输出各字段加权得分与 valid/invalid_output/execution_error 三种状态。内置 model 适配器支持 together/bedrock/openai，凭据走环境变量，支持请求缓存续跑与 AI 评分器（rubric）任务。依赖仅 PyYAML；不支持 audio/document 输入与 transcribe 任务，任务与域限定于封闭注册表。
+Benchy 是用于创建 AI 基准的语义语言与执行引擎：一个 YAML 文件声明程序、评分函数与数据集（B = P,S,D），编译为 JSON IR 后由引擎确定性执行，运行时通过统一的命名输入/输出契约绑定被测 AI-system。内置对 together/bedrock/openai 的模型适配器（需安装 providers extra），支持缓存重放、rubric 评分器与结构化诊断；拒绝隐式归一化、类型强转与默认值注入。依赖仅 PyYAML，以 Python 包形式安装。
 
 ## 筛选速览
 
@@ -20,16 +20,17 @@
 
 ## 能力要点
 
-- YAML 定义基准，确定性编译为 JSON IR 运行
-- 内置 together/bedrock/openai 适配器，BASE_URL 可指向 vLLM/Ollama
-- 按请求键控的答案缓存，中断后可续跑
-- rubric 评分器任务，支持 AI 或人工评分器绑定
+- YAML 声明基准 → 确定性编译为 JSON IR，引擎只消费 IR
+- 内置 together/bedrock/openai 适配器，BASE_URL 可指向 vLLM、LM Studio、Ollama 等端点
+- 请求级缓存重放，中断的运行可续跑；rubric 评分器与指纹记录
+- 严格校验：区分 valid/invalid_output/execution_error 三种状态，失败不并入得分
 
 ## 适用场景
 
-- 为发票抽取、分类等具体任务创建专属基准
-- 同一基准评测多个 AI 系统配置
-- 用 rubric 让模型对开放问答按评分标准打分
+- 为自己的问题创建 AI 基准并用同一基准对比不同模型/工作流
+- 对发票抽取、分类、翻译、问答等任务做字段级评分
+- 在接入真实模型前用离线替身跑通基准测试
+- 用 rubric 让模型评分器按加权标准给开放式回答打分
 
 ## 场景标签
 
@@ -38,8 +39,8 @@
 ## 证据(README 行号)
 
 > L3: A semantic language and execution engine for benchmarking AI programs.
-> L84: with a while-loop) lives on your side of that line. The engine has no provider
-> L137: A provider that is not taking requests — rate-limited, overloaded, down — is waited
+> L8: thing from outside — and its purpose is to help you *create* the benchmark that
+> L89: When `ai-system.type` is `model`, benchy selects a built-in adapter and `--adapter`
 
 ## 星数曲线
 
@@ -55,4 +56,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-11-18 · 置信度 high · 依据 README sha `dec44a1368a7` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-29 · 置信度 high · 依据 README sha `51e271fcd1ab` · [字段定义](../../DATASET.md)*

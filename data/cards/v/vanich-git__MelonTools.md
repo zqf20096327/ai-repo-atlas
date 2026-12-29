@@ -1,10 +1,10 @@
 # vanich-git/MelonTools
 
-⭐ 13 · Swift · MIT · 推送 2026-12-14 · [GitHub](https://github.com/vanich-git/MelonTools) · 个人维护 · 中文 README
+⭐ 13 · Swift · MIT · 推送 2026-12-14 · [GitHub](https://github.com/vanich-git/MelonTools) · 个人维护
 
-**本地桌面应用：管理 Codex 账户池、多模型网关与定时任务**
+**为 Codex 重度用户提供账户池、本地网关与定时任务的桌面应用**
 
-面向日常使用 Codex 的开发者：将 Codex 账户存入本地保险库，展示实时配额，并在 127.0.0.1:18317 运行一个 OpenAI 兼容的本地网关供 Codex 等工具使用；同时接入 Claude、Google Antigravity、OpenRouter 等第三方提供商，在 Codex 选择器中标注每个模型，自动处理容量类错误的重试，并支持按 cron 或间隔运行提示词任务。提供 SwiftUI（macOS）与 Tauri（Windows）两个原生应用，凭据与数据全部留在本机，网关仅监听回环地址。
+面向每天使用 Codex 的开发者，将 Codex 账户存入本地保管库，展示实时配额，并在 127.0.0.1:18317 运行 OpenAI 与 Anthropic 兼容的本地网关，供 Codex 等工具调用所配置的账户。支持接入第三方模型服务商、跨账户池路由请求、自动重试容量错误，以及按 cron 计划运行提示词任务。提供 macOS（SwiftUI 原生）与 Windows（Tauri）两个客户端，全部数据留在本机，网关仅监听回环地址。
 
 ## 筛选速览
 
@@ -20,26 +20,26 @@
 
 ## 能力要点
 
-- Codex 账户池与配额感知的自动暂停守卫
-- 本地 OpenAI 兼容网关（127.0.0.1:18317，带 API key、用量指标与审计日志）
-- 接入 Claude、Google Antigravity（OAuth）及 OpenRouter 等多家提供商
-- 基于 llama-server 的本地 GGUF 模型（127.0.0.1:18318）
+- Codex 账户池：本地保管库、配额刷新与跨池请求路由
+- 本地 OpenAI/Anthropic 兼容网关（127.0.0.1:18317），带 API key、用量指标与审计日志
+- 定时任务：按间隔或五字段 cron 运行提示词，含五种模板
+- 内置 llama-server 运行 GGUF 模型，经 127.0.0.1:18318 提供 OpenAI 兼容端点
 
 ## 适用场景
 
-- 管理多个 Codex 账户并在请求间路由分摊配额
-- 通过本地网关让多个工具共用已配置的账户
-- 按计划定时跑摘要、PR 审查、日志检查等提示词任务
+- 管理多个 Codex 账户并在配额耗尽时自动切换
+- 让本地或第三方工具通过统一的本地网关调用模型
+- 按计划定时运行摘要、PR 审查、日志检查等提示词任务
+- 在菜单栏/托盘随时查看 5 小时与每周配额余量
 
 ## 场景标签
 
-`模型网关` `代码审查` · 领域:Agent 开发
+`模型网关` · 领域:Agent 开发
 
 ## 证据(README 行号)
 
 > L25: Melon Tools is a desktop companion for people who work with Codex every day. It keeps your Codex accounts in a loca
-> L37: |**Local OpenAI-compatible gateway**|A loopback gateway on `127.0.0.1:18317` with an API key you control, usage met
-> L38: |**Model providers**|Claude and Google Antigravity use OAuth; OpenRouter, OpenCode, DeepInfra, Vercel AI Gateway an
+> L37: |**Local OpenAI- and Anthropic-compatible gateway**|A loopback gateway on `127.0.0.1:18317` with OpenAI Chat Comple
 
 ## 星数曲线
 
@@ -55,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-11-21 · 置信度 high · 依据 README sha `fa634d4875a5` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-29 · 置信度 high · 依据 README sha `9c0015109346` · [字段定义](../../DATASET.md)*

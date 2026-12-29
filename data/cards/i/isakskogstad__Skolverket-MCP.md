@@ -2,9 +2,9 @@
 
 ⭐ 14 · TypeScript · MIT · 推送 2026-12-01 · [GitHub](https://github.com/isakskogstad/Skolverket-MCP) · [官网](https://skolverket-mcp.onrender.com/) · 个人维护
 
-**瑞典教育署开放数据的 MCP 服务器：让 AI 助手查询课纲与学校数据**
+**让 AI 助手查询瑞典教育局公开数据的 MCP 服务器**
 
-面向瑞典国家教育署（Skolverket）三个公开 API 的 Model Context Protocol 服务器，通过 stdio 传输接入 Claude Desktop、Claude Code、OpenAI Codex、Gemini、Cursor 等 MCP 客户端。实现 41 个工具（覆盖 Läroplan 课纲 API、学校单位登记、职业教育计划 API）、4 个资源和 5 个提示模板，供教师、学生及研究者以自然语言检索、比较与分析瑞典教育数据。从源码安装（git clone + npm install + build），运行需 Node.js。
+连接瑞典国家教育局（Skolverket）三个公开 API 的 MCP 服务器，提供 31 个工具、5 个提示模板和 4 个资源，覆盖课程大纲、学校统计、招生分数、成人教育等数据的查询与解析。无需 API key 与账号，只读数据。提供公共托管地址可直接接入，也可本地通过 npx 运行，支持 Claude Code、Codex、Claude Desktop、Cursor、ChatGPT 等 MCP 客户端；本地运行需 Node.js 20+。
 
 ## 筛选速览
 
@@ -12,7 +12,7 @@
 |---|---|---|
 | AI 角色 | `ai-ecosystem` | LLM/agent 周边工具 |
 | 许可风险 | `permissive` | MIT |
-| 部署形态 | `library` | 以包/库形式分发 |
+| 部署形态 | `self-host` | docker 或自建部署 |
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |
 | 安装摩擦 | `low` | 无编译、无系统依赖或容器化 |
@@ -20,15 +20,16 @@
 
 ## 能力要点
 
-- 对接 Skolverket 三个公开 API，提供 41 个 MCP 工具
-- 支持 Claude Desktop/Code、Codex、Gemini、Cursor 等客户端的 stdio 接入配置
-- 含 4 个资源与 5 个提示模板（课程分析、版本比较、升学指导等）
+- 31 个工具覆盖 Skolverket 三个公开 API（Syllabus/Planned Educations/Skolenhetsregistret）
+- 提供公共托管服务器 URL，无需安装即可接入
+- 支持 Claude Code、Codex、Claude Desktop、Cursor 等多种 MCP 客户端
+- 5 个提示模板（分析课程、比较学校、查找教育项目等）
 
 ## 适用场景
 
-- 教师做课程规划与知识要求比较
-- 学生和家长比较高中项目与选课
-- 检索学校名录与课纲演变分析
+- 教师查询课程评分标准并请求评估任务建议
+- 学生和家长查找附近学校与专业录取分数
+- 调查员和记者检索学校运营方与全国统计数据
 
 ## 场景标签
 
@@ -36,8 +37,9 @@
 
 ## 证据(README 行号)
 
-> L9: En Model Context Protocol (MCP) server som ger AI-assistenter tillgång till **alla Skolverkets öppna API:er** – Läro
-> L13: Installera lokalt enligt guide nedan. Servern körs via stdio-transport och integreras sedan i din MCP-klient (Claud
+> L9: Ge din AI-assistent direkt tillgång till Skolverkets öppna data. Skolverket MCP är en MCP-server som låter Claude Co
+> L235: Servern har **31 verktyg**, 5 promptmallar och 4 resurser, fördelade på Skolverkets tre öppna API:er. Fullständig 
+> L80: Med en lokal server slipper du väntetiden när den publika servern har somnat, och du är inte beroende av att den är
 
 ## 星数曲线
 
@@ -53,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-10-31 · 置信度 high · 依据 README sha `f5f8ec4ed48f` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-29 · 置信度 high · 依据 README sha `b9f6eee4697c` · [字段定义](../../DATASET.md)*

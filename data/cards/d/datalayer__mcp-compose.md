@@ -2,9 +2,9 @@
 
 ⭐ 13 · Python · BSD-3-Clause · 推送 2026-11-21 · [GitHub](https://github.com/datalayer/mcp-compose) · [官网](https://mcp-compose.datalayer.tech) · 组织维护
 
-**MCP 服务器编排管理工具：统一启动、监控与组合多个 MCP 服务器**
+**统一编排管理多个 MCP 服务器，提供 REST API 与 Web UI**
 
-面向管理多个 Model Context Protocol (MCP) 服务器的编排工具，类比 Docker Compose：以 TOML 配置声明式管理 STDIO/SSE/HTTP/Streamable HTTP 多类 MCP 服务器的启动、停止、重启与自动重启；提供工具自动发现与冲突解决（前缀/后缀/覆盖）、STDIO 与 SSE 协议互译、32 个端点的 REST API、React Web UI、实时指标/日志监控、令牌认证与速率限制。支持 pip 安装、Docker 部署与 Python API 调用，另有 Prometheus/Grafana 资源与 Kubernetes 部署文档。
+类 Docker Compose 的 MCP 服务器编排工具：从单一界面启动、停止、监控多个 MCP 服务器，自动发现并组合工具与提示，支持命名冲突的前缀/后缀/覆盖策略；在 STDIO 与 SSE/HTTP/Streamable HTTP 协议间做透明转换。提供 32 个端点的 REST API、Python API、React Web UI（服务器管理、工具调用、日志流、指标图表），支持 Token 认证、限流与 Prometheus 指标导出，可经 PyPI 安装或以 docker-compose 部署。面向需要统一管理 MCP 基础设施的开发者与团队。
 
 ## 筛选速览
 
@@ -20,16 +20,17 @@
 
 ## 能力要点
 
-- TOML 配置编排多类 MCP 服务器（STDIO/SSE/HTTP/Streamable HTTP）
-- 工具自动发现、智能组合与命名冲突解决策略
-- 32 端点 REST API + React Web UI 实时监控
-- STDIO ↔ SSE 协议互译，无需改动既有服务器
+- 多 MCP 服务器生命周期管理与自动重启、配置热加载
+- STDIO ↔ SSE/HTTP/Streamable HTTP 协议转换桥接
+- 32 端点 REST API + Python API + 8 页面 React Web UI
+- Token 认证、限流与 Prometheus/WebSocket 监控
 
 ## 适用场景
 
-- 一条命令拉起本地多个 MCP 服务器用于 AI 开发环境
-- 把多个 MCP 服务器的工具组合成统一接口供 agent 调用
-- 团队统一 MCP 服务器的启动、监控与安全管控
+- 本地开发时一条命令拉起多个 MCP 服务器并实时查看状态
+- 把多个 MCP 服务器的工具聚合为统一接口供 AI Agent 调用
+- 让 STDIO 方式运行的旧 MCP 服务器经 SSE 暴露给客户端
+- 团队内以 Docker 与共享控制面标准化 MCP 服务器运维
 
 ## 场景标签
 
@@ -39,7 +40,7 @@
 
 > L14: > **Similar to Docker Compose - Orchestrate Model Context Protocol (MCP) servers with management capabilities, REST
 > L18: MCP Compose is a comprehensive solution for managing multiple MCP servers in a unified environment. It provides aut
-> L92: - Local AI development environments: Spin up multiple MCP servers (tools, data sources, agents) on your laptop with
+> L93: - Agent tool ecosystems: Compose and expose tools from multiple MCP servers into a single, unified interface for AI
 
 ## 星数曲线
 
@@ -55,4 +56,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-11-01 · 置信度 high · 依据 README sha `2c83d1a3e787` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-29 · 置信度 high · 依据 README sha `e2f1ded8dff2` · [字段定义](../../DATASET.md)*

@@ -1,10 +1,10 @@
 # teconomix/local-transcriber
 
-⭐ 13 · Swift · MIT · 推送 2026-12-13 · [GitHub](https://github.com/teconomix/local-transcriber) · [官网](https://transcriber.teconomix.net/en/?k=gh-home) · 个人维护
+⭐ 13 · Swift · MIT · 推送 2026-12-13 · [GitHub](https://github.com/teconomix/local-transcriber) · [官网](https://transcriber.teconomix.net/en/?k=gh-home) · 组织维护
 
-**macOS 菜单栏本地转录工具：会议录音转写与说话人识别**
+**macOS 菜单栏工具：本地转录会议/通话/口述并识别说话人**
 
-面向 Mac 用户的菜单栏应用：本地录制会议（麦克风与系统音频分轨）、用 Whisper large-v3-turbo（MLX，Apple Silicon GPU）转录、pyannote 结合学习型声音库识别说话人，支持按键全局听写。可检测 Teams/Zoom/Meet 等通话并自动启停录制，日历事件命名文件。可用本地模型（Ollama/LM Studio）或云端模型生成纪要摘要（默认仅在点击时执行，姓名替换为占位符）。要求 Apple Silicon（M1+）与 macOS 14+，16GB 内存推荐；提供 curl 安装脚本与 Homebrew cask，另含命令行与 MCP server。
+面向 macOS 的菜单栏应用，录制会议与通话（麦克风与系统音频分轨），用 mlx-whisper 在 Apple Silicon GPU 上转录，用 pyannote 做说话人识别并可学习已命名的声音，支持全局按键口述输入。可选本地模型（Ollama、LM Studio）或云端模型生成纪要与摘要，人名以占位符替换。附 MCP 服务器供 Claude 等 AI agent 调用转录、检索与纪要功能。要求 Apple Silicon 与 macOS 14+，转录输出纯文本/Markdown/JSON/SRT。
 
 ## 筛选速览
 
@@ -20,17 +20,17 @@
 
 ## 能力要点
 
-- Whisper large-v3-turbo（MLX）本地转录，1 小时音频含说话人识别约 3-4 分钟
-- pyannote 声纹库说话人识别：命名一次后自动识别
-- 按住按键在任意应用内听写
-- 提供命令行接口与 MCP server 供 AI agent 调用
+- mlx-whisper 本地转录，一小时音频含说话人识别约三到四分钟
+- pyannote 声纹学习：命名一次即可在后续录音中识别
+- MCP 服务器 transcriber-mcp 供 AI agent 调用转录与纪要功能
+- 检测结果集/评测基准/教程等本地知识库
 
 ## 适用场景
 
-- 在 Mac 上本地录制并转写会议，数据不出机器
-- 为播客或访谈生成带说话人标签的文字稿
-- 任意应用内按键听写代替键盘输入
-- 用本地模型生成会议纪要与行动项
+- 会后生成带行动项的会议纪要与摘要
+- 研究访谈与新闻采访的本地转录与说话人区分
+- 咨询等保密对话的离线记录
+- 将录音转成 Obsidian 笔记库中的文稿
 
 ## 场景标签
 
@@ -38,9 +38,9 @@
 
 ## 证据(README 行号)
 
-> L7: Local Transcriber (“Transcriber” for short in the menu bar) is a small menu bar tool for macOS: it records
-> L22: - **Transcribe** – Whisper large-v3-turbo on the Apple Silicon GPU (MLX): one hour of audio including speaker recog
-> L23: - **Recognize speakers** – pyannote with a learning voice database; name someone once, and they are recognized next
+> L8: conversations, transcribes them, recognizes who spoke, and lets you dictate anywhere at the press of a key. Everythi
+> L30: - **Transcribe** – Whisper large-v3-turbo on the Apple Silicon GPU (MLX): one hour of audio including speaker recog
+> L60: The installation includes an MCP server, `transcriber-mcp`. Your agent can then transcribe files, find and read
 
 ## 星数曲线
 
@@ -56,4 +56,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-11-01 · 置信度 high · 依据 README sha `88c94dea14e1` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-29 · 置信度 high · 依据 README sha `b6a2e80f2e07` · [字段定义](../../DATASET.md)*

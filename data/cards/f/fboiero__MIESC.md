@@ -2,9 +2,9 @@
 
 ⭐ 13 · Python · AGPL-3.0 · 推送 2026-12-25 · [GitHub](https://github.com/fboiero/MIESC) · [官网](https://fboiero.github.io/MIESC/) · 个人维护
 
-**智能合约多层安全评估工具：一条命令编排 50 个工具做预审计**
+**为以太坊智能合约提供多层安全审计与修复建议的 CLI 工具**
 
-面向以太坊/EVM 智能合约的预审计分诊 CLI：编排 Slither、Aderyn、Solhint 等 13 个外部安全工具与 16 个内部分析器（共 35 个分析模块、9 层防御），对跨工具结果去重、贝叶斯置信度打分、误报过滤并生成 PDF 审计报告；管道覆盖检测→自动修复→验证（SMT）→MiCA/DORA 合规映射。可选接入本地 Ollama 或前沿 API 做 LLM 分析，纯静态 LLM-free 配置也可运行。当前 EVM 路径为生产核心，非 EVM 链在路线图中。Python 3.12+，pip 安装。
+MIESC 是一个命令行智能合约安全审计工具，整合 13 个外部安全工具、6 个 LLM 分析模块与 16 个内置分析器，按 9 层防御技术（静态分析、动态测试、符号执行等）运行，输出去重后的统一报告。支持漏洞自动修补（fix/remediate）、SMT 验证、MiCA/DORA 合规映射与 PDF 审计报告，可通过 PyPI、GitHub Action 或 Docker 使用。EVM 路径为生产就绪核心，多链与 ZK 模块标注为实验性；Certora 需要 API key，其余工具开源；LLM 模块经本地 Ollama 运行，无 LLM 也能完成静态审计流程。
 
 ## 筛选速览
 
@@ -16,20 +16,21 @@
 | 模型依赖 | local-ok | 支持本地模型 |
 | 硬件要求 | — | 无带数字的原话,不猜 |
 | 安装摩擦 | `low` | 无编译、无系统依赖或容器化 |
-| 成熟度 | `idea` | |
+| 成熟度 | — | 结构信号不足 |
 
 ## 能力要点
 
-- 一条命令编排 13 个外部工具 + 16 个内部分析器，跨工具结果去重与置信度打分
-- 检测→自动补丁→SMT 验证→MiCA/DORA/ISO 27001 合规映射→PDF 报告的完整管道
-- LLM-free 静态配置可本地运行，也可选 Ollama 本地模型或前沿 API 增强召回
-- 提供 GitHub Action CI/CD 集成与 SARIF 输出
+- 一条命令编排 Slither/Aderyn/Solhint 等 13 个外部工具并去重汇总
+- 贝叶斯多工具一致性置信度打分与召回优先的误报过滤（上下文守卫仅标记不丢弃）
+- 生成可复制粘贴的 Solidity 补丁并支持重扫描与 SMT 验证
+- GitHub Action 集成，结果进入 Security 标签页与 PR 评论
 
 ## 适用场景
 
-- DeFi 项目部署前跑一次免费预审计分诊，再决定是否请正式审计
-- 在 CI 中对 PR 变更的合约文件自动扫描安全漏洞
-- 将扫描结果自动映射到 MiCA/DORA 合规要求并出报告
+- 发布前对 Solidity/Vyper 合约做预审计分诊扫描
+- CI/CD 中对每次 push 或 PR 自动运行合约安全检查
+- 将扫描结果映射到 MiCA/DORA/ISO 27001 合规要求并生成审计报告
+- 复现论文基准数据用于安全检测研究
 
 ## 场景标签
 
@@ -37,10 +38,9 @@
 
 ## 证据(README 行号)
 
-> L27: pip install miesc
-> L31: That's it. MIESC runs Slither + Aderyn + Solhint, deduplicates findings, and gives you a unified report with confid
-> L92: |Static layer only|82.5%|118/143|`paper1_ablation_l1_raw_20261015.json`|
-> L174: |**LLM analysis modules**|6|SmartLLM, GPTScan, PropertyGPT (via local Ollama)|
+> L60: Want the full 9-layer analysis with AI correlation?
+> L175: |**LLM analysis modules**|6|SmartLLM, GPTScan, PropertyGPT (via local Ollama)|
+> L223: Requirements: Python 3.12+. Slither installs automatically. Other tools are optional — MIESC uses whatever is avai
 
 ## 星数曲线
 
@@ -56,4 +56,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-10-31 · 置信度 mid · 依据 README sha `c4024dfeb486` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-29 · 置信度 mid · 依据 README sha `a5461744dc12` · [字段定义](../../DATASET.md)*

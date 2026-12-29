@@ -2,15 +2,15 @@
 
 ⭐ 13 · Python · MIT · 推送 2026-12-15 · [GitHub](https://github.com/AKzar1el/god-prompt) · [官网](https://tomiseregi.si/projects/god-prompt) · 个人维护
 
-**给 AI 编码助手的统一工程流程提示词与 Agent Skill**
+**面向 AI 编程助手的统一工程流程系统提示词与技能**
 
-GodPrompt 是一个 1,145 行的行为工作流提示词，以 Agent Skill 和系统提示词两种形式发布，面向使用 Codex、Claude Code、ChatGPT、Cursor 等编码代理的开发者。它将任务自动分类为 BUILD/DEBUG/REFACTOR 等 9 种类型并路由到对应协议，内置 TDD、四层调试防御与完成前验证门。安装方式覆盖粘贴到 CLAUDE.md、git clone 到技能目录、ChatGPT 插件/远程 MCP、Copilot 插件市场、Skills CLI 等；另提供 49 美元的付费 Agent Harness Review 服务，MIT 部分保持免费。
+一个约 1,145 行的行为式工作流提示词，以单文件或 Agent Skill 文件夹两种形态分发，安装到 Claude Code、ChatGPT、Codex、Copilot CLI、Gemini 等宿主后使用。任务经自动分类路由到 9 类协议（BUILD/DEBUG/REFACTOR 等），执行遵循三条铁律与渐进式披露的 references 文件，要求完成声明前提供验证证据。不自行运行模型，效果依赖宿主加载情况，README 还给出安装后的激活验证步骤。
 
 ## 筛选速览
 
 | 维度 | 判定 | 备注 |
 |---|---|---|
-| AI 角色 | `ai-knowledge` | 知识聚合/清单类 |
+| AI 角色 | `ai-ecosystem` | LLM/agent 周边工具 |
 | 许可风险 | `permissive` | MIT |
 | 部署形态 | `library` | 以包/库形式分发 |
 | 模型依赖 | — | README 未给出锁定关系 |
@@ -20,16 +20,16 @@ GodPrompt 是一个 1,145 行的行为工作流提示词，以 Agent Skill 和�
 
 ## 能力要点
 
-- 单文件 1,145 行提示词，自称合并 30+ 技能
-- 自动分类 9 种任务类型并路由到对应协议
-- 渐进式披露结构：SKILL.md 入口 + 按需加载 references 文件
-- 提供远程 MCP 端点，含 7 个只读工具
+- 单文件 GodPrompt.md（约 41KB）与渐进式披露的 SKILL.md + references 两种部署形态
+- 自动检测 9 类任务类型并路由到对应协议
+- 三条铁律与完成前验证门（THE GATE）机制
+- 支持 Claude Code/ChatGPT/Codex/Gemini/Copilot 等多种宿主的安装路径
 
 ## 适用场景
 
-- 给编码代理统一配置一套工程流程约束
-- 在 Claude Code/ChatGPT/Codex 等多个宿主间复用同一技能
-- 用验证门约束代理在声明完成前先验证代码
+- 给 Claude Code 装上统一的 TDD 与调试工作流
+- 在 ChatGPT 项目中复用同一套软件工程流程指令
+- 用一条技能替代多套分散的编码技能文件
 
 ## 场景标签
 
@@ -38,7 +38,8 @@ GodPrompt 是一个 1,145 行的行为工作流提示词，以 Agent Skill 和�
 ## 证据(README 行号)
 
 > L3: GodPrompt is a 1,145-line behavioral workflow prompt designed to push AI coding assistants toward a disciplined seni
-> L22: A single portable Agent Skill and system-prompt workflow that replaces 30+ individual skills with one unified syste
+> L20: **The solution:** GodPrompt is one workflow skill. Skill-capable agents can load it when the task matches its descr
+> L16: A single portable Agent Skill and system-prompt workflow that replaces 30+ individual skills with one unified syste
 
 ## 星数曲线
 
@@ -54,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-11-19 · 置信度 high · 依据 README sha `df9ded242ab6` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-29 · 置信度 high · 依据 README sha `b9594ca835fb` · [字段定义](../../DATASET.md)*

@@ -2,9 +2,9 @@
 
 ⭐ 13 · Python · MIT · 推送 2026-12-27 · [GitHub](https://github.com/indigokarasu/chronicle-agent-context-and-memory) · 个人维护
 
-**为 Hermes Agent 提供本地 SQLite 长期记忆与上下文压缩的插件**
+**为 Hermes 等 agent 提供本地持久化长期记忆与上下文压缩**
 
-Chronicle 是 Hermes Agent 的双槽位插件：作为 Memory Provider 持久捕获会话历史并跨会话检索相关事实，作为可选 Context Engine 在折叠消息前先将 span 归档，实现可逐字节还原的记忆感知压缩。记忆以事件溯源方式存储于本机 SQLite（~/.hermes/commons/db/chronicle/），含来源、历史、修正、遗忘与访问控制工具，约四十个工具暴露给 agent。无必需 Python 依赖与外部服务，全文检索不依赖 embedding 模型；可选本地 OpenAI 兼容 embedding 服务提升语义召回。要求 Python 3.9+，通过 hermes plugins 命令安装，MIT 许可。
+以 Hermes 插件形式提供的本地优先记忆组件，数据存于 SQLite，无需账号、API key 或托管服务。占据 memory provider 与 context engine 两个插槽：前者跨会话捕获并检索对话事实、情节与原始轮次，后者在压缩前将内容归档、可逐字节恢复。记忆采用事件溯源并带出处、更正、遗忘与访问控制工具；无嵌入模型时可回退全文检索，证据不足时选择弃答。另提供 MCP memory server 供 Claude Code 等其他 agent 共用。
 
 ## 筛选速览
 
@@ -20,16 +20,16 @@ Chronicle 是 Hermes Agent 的双槽位插件：作为 Memory Provider 持久捕
 
 ## 能力要点
 
-- 事件溯源记忆：来源、历史、修正、遗忘与访问控制工具
-- 上下文引擎在压缩折叠前归档 span，可逐字节还原
-- 无必需服务/API key/嵌入模型，全文检索可用
-- 本地 SQLite 存储，约四十个 agent 工具
+- 本地 SQLite 存储，无必需服务、账号或 API key
+- 压缩前先持久化 span，归档内容可逐字节恢复
+- 事件溯源记忆，带出处、历史、更正、遗忘与访问控制工具
+- MCP memory server 让 Claude Code、Muse 等多个 agent 共享同一记忆
 
 ## 适用场景
 
-- 让 agent 跨会话记住我的偏好、决定与项目进展
-- 长对话压缩后仍可找回被折叠的上下文
-- 在无外部服务的本机环境运行带持久记忆的 agent
+- 让 Hermes agent 在重启与长对话后仍记住用户偏好与决定
+- 避免上下文压缩丢失关键信息
+- 多个本地 agent 共享同一份长期记忆并分权限访问
 
 ## 场景标签
 
@@ -37,9 +37,9 @@ Chronicle 是 Hermes Agent 的双槽位插件：作为 Memory Provider 持久捕
 
 ## 证据(README 行号)
 
-> L5: ### Local-first memory for Hermes Agent that survives restarts, long chats, and context compression.
-> L70: |**Memory provider** (`ChronicleMemoryProvider`)|Durably captures conversation history and retrieves relevant facts
-> L65: Two Hermes plugin slots share one in-process core. Either slot can run without the
+> L15: Chronicle gives your Hermes agent durable long-term memory and safer working-memory
+> L17: your machine in SQLite; relevant memories come back when they are useful.
+> L65: Claude Code, Muse and any other agent that speaks MCP can use the same memory through the
 
 ## 星数曲线
 
@@ -55,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-11-02 · 置信度 high · 依据 README sha `f73d9264371d` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-29 · 置信度 high · 依据 README sha `b9f72137b10c` · [字段定义](../../DATASET.md)*

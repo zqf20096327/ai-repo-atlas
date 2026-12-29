@@ -2,9 +2,9 @@
 
 ⭐ 13 · Python · MIT · 推送 2026-12-14 · [GitHub](https://github.com/langchain-ai/sql-support-bot) · 组织维护
 
-**基于 DeepAgents 的 SQL 数据库客服聊天机器人示例**
+**基于 LangChain 的 Chinook 示例音乐商店 SQL 支持机器人**
 
-使用 DeepAgents 框架构建的客户支持聊天机器人，连接 Chinook 音乐商店 SQL 数据库，回答曲目、专辑、艺人与客户账户查询。Agent 依据查询自主决定调用 4 个工具（音乐搜索与客户信息查询）中的哪些；Chinook 数据库首次运行时自动下载。通过 uv 管理依赖，以 Python 脚本或 Jupyter Notebook 交互运行，需设置 OpenAI API key。README 末尾讨论了模糊输入鲁棒性与多步推理下工具调用正确性的评测方向。
+面向 Chinook 示例音乐商店数据库的支持型 Agent 示例：通过 LangChain 的 create_agent 提供目录搜索、销量/播放列表问答，并帮助演示客户完成购买、邮箱修改与退款请求等操作；工具仅执行有界的只读 SQLite 查询，敏感操作需用户明确批准，会话状态由 LangGraph checkpoints 保留。支持终端、Notebook 和 LangSmith Studio 三种运行方式，启动时从 GitHub 下载示例数据库。README 明确说明这是本地演示，不连接真实客户数据。
 
 ## 筛选速览
 
@@ -20,25 +20,26 @@
 
 ## 能力要点
 
-- DeepAgents 依据查询自主路由调用 4 个工具
-- 连接 Chinook 数据库（首次运行自动下载）
-- 提供 Python 脚本与 Jupyter Notebook 两种交互方式
-- README 给出模糊输入与多步工具调用的评测编写方向
+- 基于 LangChain create_agent 的目录搜索与销量/播放列表问答
+- 只读 SQLite 查询工具，退款/邮箱修改需明确批准
+- LangGraph checkpoints 保留会话与待审批状态
+- 支持终端、Jupyter Notebook 与 LangSmith Studio 三种运行方式
 
 ## 适用场景
 
-- 查询音乐目录中的歌曲、专辑与艺人
-- 查询客户账户信息（如客户邮箱）
-- 作为 DeepAgents 构建 SQL 问答 Agent 的参考实现
+- 以自然语言查询示例音乐商店的目录与销售数据
+- 学习如何用 LangChain/LangGraph 构建 SQL Agent
+- 演示带人工审批的敏感操作流程
 
 ## 场景标签
 
-`聊天机器人` `数据分析` · 领域:效率与自动化
+`数据分析` · 领域:效率与自动化
 
 ## 证据(README 行号)
 
-> L3: Customer support chatbot built with DeepAgents that interacts with a SQL database (Chinook music store) to answer qu
-> L11: The bot uses DeepAgents to autonomously decide which tools to use based on the customer's query.
+> L3: A LangChain support agent for the Chinook sample music store. It can search the catalog, answer questions about sale
+> L32: - LangChain's `create_agent` gives the model catalog shortcuts and tools to inspect tables and run bounded, read-on
+> L36: This is a local demo, not a production support service. It uses a fixed sample account, not real authentication. Do
 
 ## 星数曲线
 
@@ -54,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-10-31 · 置信度 high · 依据 README sha `dc65c1ddfed0` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-29 · 置信度 high · 依据 README sha `4dd1901d503f` · [字段定义](../../DATASET.md)*

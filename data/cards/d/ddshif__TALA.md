@@ -2,9 +2,9 @@
 
 ⭐ 14 · Python · Apache-2.0 · 推送 2026-12-27 · [GitHub](https://github.com/ddshif/TALA) · [官网](https://ddshif.github.io/TALA/) · 个人维护
 
-**科研用循环 Transformer 注意力架构：共享 token 潜变量压缩 KV 缓存**
+**面向研究人员和开发者的KV缓存压缩注意力架构，含训练/评估代码与预训练模型**
 
-TALA 是一种注意力机制与模型架构的实现及其配套训练/评测代码库：从 token 嵌入派生全栈共享的 KV Base 潜变量，配合紧凑的 Stage 潜变量在每层解码，跨层与递归复用。论文报告约 12× KV 缓存压缩与 28.4% 训练 FLOPs 降低（~450M 参数、20B tokens 设置）。仓库提供模型、训练、评测代码与论文配置，以 pip 可安装包形式发布，参考后端无需自定义 CUDA 扩展；校验环境为 Python 3.12、PyTorch 2.9.1、CUDA 13.0、NVIDIA A100 80GB。
+TALA（Token-Anchored Latent Attention）是一种注意力机制：每个token提供一个跨层共享的Base latent，每次层访问附加小型Stage，层通过专属投影组合二者生成各自KV。提供循环、非循环与滑窗（+SWA）三种变体的模型、训练与评估代码，含论文解析配置、FineWeb-Edu数据打包脚本与benchmark表格。提供1.2B与450M量级预训练checkpoint（Apache-2.0，托管于Hugging Face），可加载推理。运行环境指定Python 3.12、PyTorch 2.9.1+（FlexAttention需2.5+）、CUDA 13.0与A100 80GB。
 
 ## 筛选速览
 
@@ -20,26 +20,26 @@ TALA 是一种注意力机制与模型架构的实现及其配套训练/评测�
 
 ## 能力要点
 
-- 全栈共享 token-derived KV Base + 紧凑 Stage 的双潜变量注意力设计
-- ~12× KV 缓存压缩、28.4% 训练 FLOPs 降低（~450M/20B tokens）
-- 提供 92 个 scaling 端点的论文配置与图表再生脚本
-- 单模型单训练栈，由 resolved JSON 配置驱动全部实验
+- 跨层共享token派生KV latent，1.2B循环模型上KV存储降至55.6 KiB/token
+- 三种变体：循环全历史、非循环单遍、循环+64-token滑窗
+- 提供可复现训练栈：DDP多机多卡、BF16、WSD调度、原子checkpoint与续训
+- 提供已解析论文JSON配置、数据准备脚本与评估脚本
 
 ## 适用场景
 
-- 复现论文中的固定深度预训练与 scaling 实验
-- 以 TALA 配置训练自定义规模的语言模型
-- 对比非循环标准注意力基线（MHA/GQA/MLA 等）的 KV 压缩表现
+- 我想复现论文中循环Transformer的长上下文训练与评估
+- 我想下载预训练TALA checkpoint直接做文本生成推理
+- 我想在自建语料上按解析配置训练不同规模的TALA模型
 
 ## 场景标签
 
-`模型评测` `模型训练` · 领域:评测与运维
+`模型训练` · 领域:训练与推理
 
 ## 证据(README 行号)
 
-> L1: # TALA: Token-Anchored Latent Attention
-> L17: - **~12× KV cache compression, 28.4% fewer training FLOPs, and better quality** than vanilla looped Transformers (~
-> L113: The repository contains model, training, and evaluation code, result-free
+> L3:  Breaking the KV Cache Bottleneck in Looped Transformers with Shared Token Latents
+> L116: The repository contains model, training, and evaluation code, resolved
+> L127: The validated environment is Python 3.12, PyTorch 2.9.1, CUDA 13.0, and
 
 ## 星数曲线
 
@@ -55,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-05 · 置信度 high · 依据 README sha `74bb72ac283a` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-29 · 置信度 high · 依据 README sha `ad9981aa58ef` · [字段定义](../../DATASET.md)*

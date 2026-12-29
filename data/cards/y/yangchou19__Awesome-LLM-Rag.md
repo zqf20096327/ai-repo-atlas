@@ -2,9 +2,9 @@
 
 ⭐ 13 · 推送 2026-12-21 · [GitHub](https://github.com/yangchou19/Awesome-LLM-Rag) · 个人维护
 
-**RAG 领域论文与资源策展清单，面向 LLM 研究者与开发者**
+**面向 LLM 研究者的 RAG 论文与资源策展清单**
 
-面向 RAG（检索增强生成）方向的资源聚合仓库：收录按 Survey、Framework、Retrieval、Generation、Augmentation、Applications、Evaluation 分类的论文条目，每条含 arXiv 链接、日期、代码仓库与推荐星级；另整理 RAG 教程博客、9 个向量数据库与 8 个工具的对比表格（描述/优缺点）。面向希望系统了解 RAG 研究进展与实践工具的科研人员和开发者，条目通过社区 PR 持续更新，采用 CC0 许可。
+一个持续维护的 RAG（检索增强生成）资源清单：按 Survey、Framework、Retrieval、Generation、Augmentation、Applications、Evaluation 等类别收录 arXiv 论文及对应代码仓库链接，并附推荐标记；另整理教程博客、8 款向量数据库的对比表（含优缺点）以及 LangChain、LlamaIndex 等 RAG 工具列表。采用 CC0 许可，接受社区 PR 投稿，投稿需符合相关性、格式与去重要求。
 
 ## 筛选速览
 
@@ -20,25 +20,26 @@
 
 ## 能力要点
 
-- 按 7 个技术类别组织的 RAG 论文清单，含代码链接与推荐星级
-- 9 个向量数据库（ChromaDB/FAISS/Milvus 等）优缺点对比表
-- 8 个 RAG 相关工具（LangChain/LlamaIndex 等）对比表
-- 收录 Pinecone/DataStax/Databricks 等厂商的 RAG 教程与博客
+- 按 RAG 流水线环节（检索/生成/增强/评估等）分类的论文表
+- 部分条目附开源代码仓库链接与推荐标记
+- 8 款向量数据库的优缺点对比表
+- 收录 Pinecone、DataStax、Databricks 等厂商的 RAG 教程博客
 
 ## 适用场景
 
-- 系统查找 RAG 各技术环节的代表性论文与开源代码
-- 选型时对比向量数据库和 RAG 框架的优缺点
-- 入门 RAG 时按教程博客指引学习架构与最佳实践
+- 系统了解 RAG 各环节的研究论文脉络
+- 为 RAG 项目选型向量数据库时查阅对比表
+- 查找 RAG 评估相关的论文与基准资源
 
 ## 场景标签
 
-`精选清单` · 领域:学习与行业
+`精选清单` `教程课程` · 领域:学习与行业
 
 ## 证据(README 行号)
 
 > L5: A curated list of awesome resources for Retrieval-Augmented Generation (RAG) in Large Language Models. Each resource
 > L13: ## 📖 Papers
+> L82: ## 📚 Tutorials & Blogs
 
 ## 星数曲线
 
@@ -54,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-11-01 · 置信度 high · 依据 README sha `65ffa026b576` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-29 · 置信度 high · 依据 README sha `2dcb486dd7af` · [字段定义](../../DATASET.md)*

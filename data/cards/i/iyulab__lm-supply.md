@@ -2,9 +2,9 @@
 
 ⭐ 13 · C# · MIT · 推送 2026-12-27 · [GitHub](https://github.com/iyulab/lm-supply) · 组织维护
 
-**.NET 本地 AI 推理库：按需下载模型，零内置模型**
+**.NET 本地模型推理库：按需下载模型并按硬件选 GPU/CPU 运行**
 
-面向 .NET 开发者的本地模型推理库，以 NuGet 包族形式提供嵌入、重排、文本生成、图像描述、OCR、目标检测、分割、翻译、语音转写、语音合成、文生图与类型化决策等 10 余种任务接口。核心机制：零内置模型，模型/分词器/运行时组件首次请求时从 HuggingFace 下载并缓存；按平台矩阵自动选择 GGUF(llama.cpp)/ONNX 后端（CUDA/Vulkan/CPU/Metal，VRAM/RAM 感知）。生成器与嵌入器实现 Microsoft.Extensions.AI 的 IChatClient/IEmbeddingGenerator 标准契约。限制：ONNX 生成后端需手动注册；Decider 不支持算术与多步推理。
+面向 .NET 开发者的本地推理库，通过 NuGet 按功能拆分为 Embedder、Reranker、Generator、Translator、Transcriber、Synthesizer、OCR、Detector 等包。应用本身不捆绑模型：首次调用时从 HuggingFace 下载模型并缓存复用。加载时按平台矩阵自动选择后端（llama.cpp 的 CUDA/Vulkan/Metal/CPU 路径或 ONNX Runtime），并暴露 GGUF 模型能否在本机运行的评估接口。嵌入器与生成器兼容 Microsoft.Extensions.AI 标准接口。Decider 仅处理单步判定，多步推理不在范围内。
 
 ## 筛选速览
 
@@ -14,32 +14,33 @@
 | 许可风险 | `permissive` | MIT |
 | 部署形态 | `None` |  |
 | 模型依赖 | local-ok | 支持本地模型 |
-| 硬件要求 | `cpu-ok` | |
+| 硬件要求 | — | 无带数字的原话,不猜 |
 | 安装摩擦 | `medium` | 含编译或系统依赖之一 |
 | 成熟度 | — | 结构信号不足 |
 
 ## 能力要点
 
-- 零内置模型，首次请求时按需下载并缓存
-- 平台矩阵自动选择 llama.cpp GGUF/ONNX 后端（CUDA/Vulkan/CPU/Metal）
-- 14 个 NuGet 包覆盖嵌入/生成/视觉/音频等任务类型
-- 实现 Microsoft.Extensions.AI 的 IChatClient 与 IEmbeddingGenerator 契约
+- 13+ 个 NuGet 包覆盖嵌入、重排、生成、翻译、语音识别、语音合成、OCR、目标检测、图像分割、文生图
+- 零捆绑模型：首次调用按需下载并缓存，带下载进度报告（速度/ETA）
+- 按平台矩阵自动选择后端：Windows NVIDIA/AMD/Intel、macOS Metal、CPU 路径，VRAM/RAM 感知
+- 兼容 Microsoft.Extensions.AI 的 IEmbeddingGenerator 与 IChatClient，并管理 llama-server 的独立 API key
 
 ## 适用场景
 
-- 在 .NET 应用中两行代码获得本地文本嵌入或生成能力
-- 构建本地 RAG 的嵌入与重排组件
-- 离线运行 OCR、语音转写、图像描述等视觉/音频任务
+- 在 .NET 应用中嵌入本地文本向量化或语义重排，不依赖外部 API
+- 让桌面/服务端应用离线完成 OCR、翻译、语音转写或语音合成
+- 按目标机器的 GPU/内存条件自动选择可运行的本地模型
+- 在 Microsoft.Extensions.AI 管道中以本地模型替换云端 chat client
 
 ## 场景标签
 
-`推理引擎` `OCR` `语音识别` `语音合成` · 领域:内容生成
+`推理引擎` `语音识别` `语音合成` `OCR` · 领域:内容生成
 
 ## 证据(README 行号)
 
-> L25: Your application ships with **zero bundled models**. The base package is tiny. Models, tokenizers, and runtime comp
-> L29: First run:  LoadAsync("default") → Downloads model → Caches → Runs inference
-> L143: A loaded generator is also a Microsoft.Extensions.AI `IChatClient` (`generator.AsChatClient()`), so a pipeline bui
+> L3: **Local Model Supply for .NET — on-demand AI inference**
+> L53: |LMSupply.Embedder|Text → Vector embeddings (ONNX + GGUF; `Describe` — name, backend and licence of what an id load
+> L254: |Windows + NVIDIA|GGUF (llama.cpp CUDA)|Qwen3 via `gguf:auto` (VRAM-aware)|
 
 ## 星数曲线
 
@@ -55,4 +56,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-11-01 · 置信度 high · 依据 README sha `af6d19e1f018` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-29 · 置信度 high · 依据 README sha `37811a09ef0e` · [字段定义](../../DATASET.md)*

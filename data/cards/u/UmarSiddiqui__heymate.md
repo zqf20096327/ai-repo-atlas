@@ -2,9 +2,9 @@
 
 ⭐ 13 · Swift · MIT · 推送 2026-12-24 · [GitHub](https://github.com/UmarSiddiqui/heymate) · [官网](https://sayheymate.com) · 个人维护
 
-**给 Mac 用户的语音桌面 AI 助手**
+**macOS 开源 AI 桌面助手：语音问屏、听写、委派 AI 代理任务**
 
-开源 macOS 桌面 AI 助手：语音询问屏幕内容，获得语音讲解或桌面叠加显示的图示/3D 回答；向 Mac 应用语音听写；创建可执行任务的 AI mate（Agent），通过 Composio、MCP 服务器、CLI、Chrome 扩展连接应用。接入 Claude、ChatGPT (Codex) 或 Anthropic/OpenAI 兼容 API，听写与语音在支持的 Apple silicon 上本地运行。聊天与记忆存于本机，计算机控制需用户批准。
+面向 macOS 用户的本地优先 AI 助手：读取屏幕上下文回答问题并语音播报，在桌面叠加绘制图表/3D 图形，向任意 Mac 应用听写输入，并可创建带个性与工作区的"mate"代理执行任务与例行工作，操作发送/删除/支付前需确认。通过 Brain 设置接入 ChatGPT (Codex)、Claude 或自定义 API，支持 Anthropic/OpenAI 两种格式及本地兼容服务器；语音的 Parakeet 识别与 Phonon 合成本地运行于 Apple silicon。需要 macOS 14.2+，屏幕引导需视觉模型。
 
 ## 筛选速览
 
@@ -20,25 +20,26 @@
 
 ## 能力要点
 
-- 语音提问屏幕内容，支持桌面叠加图形/图示/3D 回答
-- mate（Agent）系统：AGENTS.md 记录习惯，支持任务与例行工作
-- Parakeet 听写与 Phonon 语音本地运行，可选 ElevenLabs
-- 接入 Anthropic/OpenAI 兼容格式及本地兼容服务器
+- 语音问屏：屏幕上下文 + 语音引导 + 桌面叠加图形回答
+- 创建 mate 代理执行任务，习惯存于 AGENTS.md，支持 Composio/MCP/Chrome 扩展连接
+- Parakeet 听写与 Phonon 语音本地运行于 Apple silicon
+- 支持 Anthropic/OpenAI 两种 API 格式与本地兼容服务器
 
 ## 适用场景
 
-- 让 AI 逐步讲解当前屏幕上的操作
-- 向 Mac 应用语音听写文字
-- 创建研究员/编辑/日程等 mate 执行任务与例行工作
+- 让 AI 逐步引导我完成当前屏幕上的软件操作
+- 创建研究员/编辑/日程助手等代理并交给它们例行任务
+- 在任意 Mac 应用里用语音听写输入
+- 桌面叠加展示图表、电路图等可视解答
 
 ## 场景标签
 
-`AI 助手` `语音 Agent` `GUI 自动化` · 领域:效率与自动化
+`AI 助手` · 领域:对话与助手
 
 ## 证据(README 行号)
 
 > L3:  HeyMate, an open-source AI assistant for Mac
-> L5: Ask about what’s on your screen. HeyMate can talk you through the next click, draw an answer over your desktop, or h
+> L17: 3. Connect your AI in **Brain**, then hold Control + Option and ask “What am I looking at?” Release the keys to hea
 > L62: Use **ChatGPT (Codex), Claude**, or **Custom API** with either format:
 
 ## 星数曲线
@@ -55,4 +56,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-06 · 置信度 high · 依据 README sha `5e735ba4f6eb` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-29 · 置信度 high · 依据 README sha `fe75a9647a15` · [字段定义](../../DATASET.md)*

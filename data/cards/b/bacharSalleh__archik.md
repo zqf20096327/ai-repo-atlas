@@ -2,9 +2,9 @@
 
 ⭐ 13 · TypeScript · MIT · 推送 2026-12-05 · [GitHub](https://github.com/bacharSalleh/archik) · [官网](https://www.npmjs.com/package/archik) · 个人维护
 
-**YAML 架构图即代码工具：CI 校验、浏览器渲染、供 AI 编辑器读取**
+**面向开发者：用 YAML 维护架构图并供 AI agent 读取**
 
-以纯 YAML 为架构图唯一事实来源的开发者工具：CLI 脚手架生成 `.archik` 文件，validator 在合并前拒绝漂移（schema + 跨文件完整性 + 治理约束），浏览器实时画布由 ELK 计算布局，无坐标存储。drift/smells/otel check 命令核验图与代码及生产流量的一致性；AI 部分：安装 Claude Code skill 与斜杠命令，并运行 MCP 服务器让任意 agent 通过 CLI 读写架构，用户在画布上批准每次结构变更。含决策记录、docker-compose/Mermaid 导入、GitHub Action 与 pre-commit 钩子。MIT 协议，需 Node.js ≥ 20。
+架构即代码工具：以纯 YAML 文件为唯一事实源，节点、边与嵌套存于一个模型文件；ELK 计算布局使 diff 保持小体积，浏览器 canvas 无状态投影。提供 CLI 脚手架、schema 校验、源码树与 import graph 的漂移检测、结构异味报告、无头 SVG 渲染、决策记录与 Git 语义合并驱动。AI 集成方面安装 Claude Code 技能与斜杠命令，并内置 stdio MCP 服务器供其他 agent 通过 CLI 查询与提交建议；每次结构变更需人工在 canvas 上批准。
 
 ## 筛选速览
 
@@ -13,32 +13,34 @@
 | AI 角色 | `ai-enhanced` | 去掉 AI 部分产品仍成立 |
 | 许可风险 | `permissive` | MIT |
 | 部署形态 | `library` | 以包/库形式分发 |
-| 模型依赖 | locked-api |  |
+| 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |
 | 安装摩擦 | `low` | 无编译、无系统依赖或容器化 |
 | 成熟度 | — | 结构信号不足 |
 
 ## 能力要点
 
-- YAML 为唯一事实来源，validator 拒绝漂移，画布为无状态投影
-- drift/smells/affected/otel check 核验图与代码及生产依赖一致
-- Claude Code skill + `/archik:*` 命令与 stdio MCP 服务器供任意 agent 读写
-- docker-compose/Mermaid 导入、语义合并驱动、GitHub Action CI 集成
+- 纯 YAML 架构模型，ELK 计算布局，diff 保持可读
+- drift/smells/otel check 校验图与代码、生产依赖图的一致性
+- Claude Code 技能 + stdio MCP 服务器，agent 仅经 CLI 读写
+- 决策记录机制：每次变更写入编号 markdown，含单向门审查流程
 
 ## 适用场景
 
-- 多组件项目的架构图维护与 CI 漂移拦截
-- 让 Claude Code 等 AI agent 基于架构图推理代码结构
-- 从现有 docker-compose 或 Mermaid 图迁移出可校验的架构模型
+- 在 CI 中校验 PR 是否引起架构漂移并自动评论 diff
+- 从已有 docker-compose 或 Mermaid 图导入生成初始模型
+- 让 Claude Code 等 agent 以结构图理解系统而非猜文件名
+- 团队用 owner 标注与治理约束管理服务边界
 
 ## 场景标签
 
- · 领域:软件开发/架构文档工具
+ · 领域:开发者工具/架构文档
 
 ## 证据(README 行号)
 
-> L18: Your architecture lives in **plain YAML**. You edit it through a **CLI**, a **validator** rejects drift before it m
-> L199: Reach for archik when a project has more than a handful of components, ships with an AI agent you want reasoning a
+> L5:  Architecture-as-code in plain YAML — validated in CI, rendered in the browser, and read directly by your AI editor.
+> L18: archik keeps your architecture in **plain YAML**. You edit it with a **CLI**. A **validator** rejects drift before 
+> L33: - **AI integration.** A Claude Code skill and slash commands, plus an MCP server for other agents.
 
 ## 星数曲线
 
@@ -54,4 +56,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-11-01 · 置信度 high · 依据 README sha `12db605204a7` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-29 · 置信度 high · 依据 README sha `2cda76ea3f4a` · [字段定义](../../DATASET.md)*

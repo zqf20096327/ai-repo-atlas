@@ -2,9 +2,9 @@
 
 ⭐ 13 · PHP · MIT · 推送 2026-12-17 · [GitHub](https://github.com/doofinder/doofinder-magento2) · [官网](https://www.doofinder.com/en/solutions/magento) · 组织维护
 
-**Magento 2 商店的 Doofinder AI 搜索集成插件**
+**Magento 2 商店的 Doofinder AI 搜索官方模块**
 
-Doofinder 官方维护的 Magento 2 搜索模块：将商店目录自动索引到 Doofinder 服务，提供 AI 助手对话导购、容错意图理解搜索、商品置顶/隐藏的 searchandising、个性化推荐与图片视觉搜索。安装经 Adobe Marketplace 或 Composer 完成，要求 PHP 7.3–8.4（不含 8.0）与 Magento 2.3.x/2.4.x；仓库附 Makefile + Docker 开发栈。搜索与推荐计算依赖 Doofinder 云端服务，非本地推理。
+Doofinder 官方 Magento 2 集成模块，将商店搜索接入 Doofinder 服务：提供 AI 智能搜索（意图理解、容错拼写与同义词）、AI 购物助手、以图搜物、个性化推荐、Searchandising 运营控制与商品目录自动索引同步。面向使用 Magento 2 的电商商家。支持 PHP 7.3–8.4 与 Magento 2.3.x/2.4.x；可通过 Adobe Marketplace 或 Composer 安装，仓库内置 Makefile 与 Docker 开发环境用于本地开发与测试。
 
 ## 筛选速览
 
@@ -20,24 +20,24 @@ Doofinder 官方维护的 Magento 2 搜索模块：将商店目录自动索引�
 
 ## 能力要点
 
-- 目录自动索引同步到 Doofinder
-- AI 助手对话导购、视觉搜索、个性化推荐
-- Searchandising 支持置顶/隐藏/提升商品
-- Composer 一键安装，兼容 Magento 2.3.x–2.4.x
+- AI Smart Search 支持意图理解、拼写容错与同义词匹配
+- AI Assistant 通过自然语言对话引导用户找商品
+- Visual Search 支持以图片查找商品
+- 目录自动索引同步与 Docker 开发栈（make init）
 
 ## 适用场景
 
-- 为我的 Magento 商店替换默认搜索为 AI 搜索
-- 通过对话助手帮顾客找商品
-- 运行商品置顶与隐藏的营销活动
+- 为 Magento 2 商店接入 AI 搜索与推荐
+- 让顾客通过对话或图片查找商品
+- 运营 Searchandising 活动调整商品排序曝光
 
 ## 场景标签
 
-`语义搜索` `推荐系统` `聊天机器人` · 领域:对话与助手
+`语义搜索` `推荐系统` · 领域:知识与检索
 
 ## 证据(README 行号)
 
-> L8: **Transform your Magento 2 search into a conversion machine.** Join thousands of merchants using AI-powered search t
+> L1: # Doofinder for Magento 2
 > L20: * **AI Assistant** — A smart shopping guide that helps customers find products through natural conversation.
 > L21: * **AI Smart Search** — Understands intent and handles typos or synonyms effortlessly.
 
@@ -55,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-10-31 · 置信度 high · 依据 README sha `29afd25019bf` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-29 · 置信度 high · 依据 README sha `8290f67c9e93` · [字段定义](../../DATASET.md)*

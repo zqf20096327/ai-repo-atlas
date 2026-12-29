@@ -2,15 +2,15 @@
 
 ⭐ 13 · Python · NOASSERTION · 推送 2026-12-21 · [GitHub](https://github.com/yanisZirem/prism-profiler) · [官网](https://prism-profiler.univ-lille.fr/) · 组织维护
 
-**本地离线运行的多组学数据分析桌面平台**
+**为质谱组学研究者提供的本地化组学分析桌面平台**
 
-Profiler 桌面版是完全离线运行的多组学数据交互分析平台：数据不出本机、无上传无账号。功能包括 GSEA 富集分析（对接 100+ 数据库）、含 ML 与 MLP 的连续目标回归建模、纵向数据混合效应模型、一键导出自包含 HTML 报告、以 _meta 结尾列作为临床协变量的元数据支持；支持 Spectronaut、FragPipe、DESeq2/edgeR、XCMS、MZmine 等多种格式。附带质谱成像预处理工具 MSI2Profiler（.imzML 转 CSV）。面向 Windows 10/11，通过 Conda 环境一键安装，软件本身为 APP 注册的专有许可，由 INSERM/里尔大学 PRISM 实验室开发。
+PRISM 实验室（Inserm U1192，里尔大学）开发的开放组学分析平台的桌面版：与 Web 版同一应用，完全在本地运行、无需上传，面向离线工作或敏感数据场景。功能覆盖表格数据与 mzML/mzXML 导入、预处理（归一化、ComBat 批次校正）、机器学习与深度学习建模（SMOTE 等折内类平衡）、生物标志物分析（SHAP/LIME）、ORA/GSEA 富集、生存分析、MS1 谱图脂质注释与一键 HTML 报告。Windows 提供 bat 脚本安装，macOS/Linux 以纯 Python 运行。
 
 ## 筛选速览
 
 | 维度 | 判定 | 备注 |
 |---|---|---|
-| AI 角色 | `ai-enhanced` | 去掉 AI 部分产品仍成立 |
+| AI 角色 | `ai-native` | 本体是模型或模型工具 |
 | 许可风险 | `none` | NOASSERTION |
 | 部署形态 | `desktop` | 安装包/桌面程序 |
 | 模型依赖 | — | README 未给出锁定关系 |
@@ -20,25 +20,26 @@ Profiler 桌面版是完全离线运行的多组学数据交互分析平台：�
 
 ## 能力要点
 
-- 完全本地离线运行，无上传与联网要求
-- GSEA/ORA 富集分析对接 100+ 数据库
-- ML 与 MLP 回归建模，含 R²、RMSE、交叉验证
-- MSI2Profiler 伴生工具处理 .imzML 质谱成像数据
+- 本地运行、无上传限制，适用于敏感数据
+- 机器学习（交叉验证）与深度学习（MLP/CNN/RNN）建模，折内 SMOTE/ADASYN 类平衡
+- MS1 谱图的脂质/代谢物注释（准确质量+同位素模式），v1.2.9 新增脂质通路富集
+- 监测文件夹的 RAW 转换与实时预测，一键 HTML 报告
 
 ## 适用场景
 
-- 在本地分析蛋白质组/代谢组等多组学数据，数据不出实验室
-- 对组学输出做 GSEA 富集与回归建模分析
-- 一键导出会话图表与指标为 HTML 报告
+- 在本地分析蛋白质组学/代谢组学/RNA-seq 数据而无需上传
+- 对组学特征做交叉验证的机器学习建模与 SHAP 特征解释
+- 对 MS1 谱图做脂质与代谢物的推定注释并导出矩阵
+- 对带随访数据做 Kaplan-Meier 与 Cox 生存分析
 
 ## 场景标签
 
-`数据分析` · 领域:效率与自动化
+`科研工具` · 领域:学习与行业
 
 ## 证据(README 行号)
 
-> L19: **Profiler Desktop v1.2** is the standalone, fully offline version of Profiler — an interactive platform for multi-
-> L34: - **Regression modeling** — ML and MLP for continuous targets; R², RMSE, residual plots, cross-validation
+> L16: **Profiler** is an open omics analysis platform developed at the PRISM Laboratory (Inserm U1192, Université de Lill
+> L30: |**AI Modeling**|Machine learning (cross-validated) and deep learning (MLP, CNN, RNN), class balancing inside each 
 
 ## 星数曲线
 
@@ -54,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-10-31 · 置信度 mid · 依据 README sha `16bd50db3a44` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-29 · 置信度 high · 依据 README sha `ad62f9638cdc` · [字段定义](../../DATASET.md)*

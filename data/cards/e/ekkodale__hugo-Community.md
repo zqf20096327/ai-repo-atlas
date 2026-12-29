@@ -2,15 +2,15 @@
 
 ⭐ 15 · Python · Apache-2.0 · 推送 2026-11-30 · [GitHub](https://github.com/ekkodale/hugo-Community) · [官网](https://hugo.ekkodale.com/) · 组织维护
 
-**企业本地化 AI 平台：整合 Open WebUI 与 LiteLLM 的私有部署栈**
+**自托管企业知识库 AI 助手，带引用回答文档问题**
 
-由 ekkodale GmbH 维护的本地化（on-premise）AI 集成平台，将 Open WebUI 前端与 LiteLLM 网关（支持 100+ AI 提供商）通过 Docker Compose 组合部署，面向关注数据主权的组织。功能包括文档上传与自然语言知识检索（PDF/Word/演示文稿）、LDAP/SSO/AD 认证集成、自定义 AI 管道与 CRM/ERP 等系统对接。提供多档硬件需求表（云端模型 2GB RAM 起步；本地自托管模型需 26GB RAM、12GB 显存、Nvidia Turing+ 与 CUDA），文档含英语与德语版本，另提供企业咨询与支持服务。
+hugo Community 是运行在自有基础设施上的企业知识 AI 助手部署栈：通过 Airflow 管道读取 SharePoint、BookStack 与本地 Markdown 文件，经 Docling 转换、嵌入后存入 Qdrant，形成可检索知识库；聊天基于 Open WebUI，回答附原始文档引用。模型访问经 LiteLLM 网关，由部署者决定数据流向；附带 Keycloak 登录、Langfuse 追踪、n8n 自动化与 hugoMCP 工具服务。需 Docker Compose v2 与模型供应商 API key；本地嵌入/重排模型需 GPU 或大内存（仅嵌入即超 20 GB）。Apache 2.0 许可。
 
 ## 筛选速览
 
 | 维度 | 判定 | 备注 |
 |---|---|---|
-| AI 角色 | `ai-ecosystem` | LLM/agent 周边工具 |
+| AI 角色 | `ai-native` | 本体是模型或模型工具 |
 | 许可风险 | `permissive` | Apache-2.0 |
 | 部署形态 | `self-host` | docker 或自建部署 |
 | 模型依赖 | — | README 未给出锁定关系 |
@@ -20,26 +20,27 @@
 
 ## 能力要点
 
-- Open WebUI + LiteLLM 的 Docker Compose 一体化私有部署
-- 支持 100+ AI 提供商的统一网关与模型切换
-- LDAP/SSO/Active Directory 认证与自定义 AI 管道集成
-- 支持气隙部署选项，架构声明兼容 GDPR 与 HIPAA
+- Airflow+Docling+Qdrant 文档摄取管道，支持 SharePoint/BookStack/Markdown
+- LiteLLM 网关前置 Azure OpenAI、Gemini 等供应商
+- hugoMCP 提供 search_knowledge 工具，可被任意 MCP 客户端调用
+- Keycloak 统一登录与 Langfuse 全链路模型调用追踪
 
 ## 适用场景
 
-- 在自有基础设施内搭建不外泄数据的组织知识问答系统
-- 对建筑规范、技术文档、员工手册等企业资料做语义检索
-- 通过统一网关管理多云或本地自托管模型并控制成本与限流
+- 在公司内网自托管一套带引用的知识问答助手
+- 把 SharePoint/BookStack 文档转成可检索知识库
+- 通过 LiteLLM 网关控制哪些供应商接触哪些数据
+- 向其他 MCP 客户端暴露知识库检索工具
 
 ## 场景标签
 
-`模型网关` `RAG` `文档问答` · 领域:Agent 开发
+`RAG` `AI 助手` `模型网关` · 领域:Agent 开发
 
 ## 证据(README 行号)
 
-> L38: **Open WebUI** - The world's fastest-growing AI platform:
-> L47: **LiteLLM** - Universal AI gateway supporting 100+ AI providers:
-> L76: Get your enterprise AI stack running in minutes:
+> L3: > An AI assistant for your company's knowledge that runs on your own infrastructure. Version 2026.07.
+> L9: hugo brings a chat interface and your documents together. It reads your sources (SharePoint, BookStack, Markdown fil
+> L17: |Data ingestion|Airflow pipelines for SharePoint, BookStack and local Markdown files: Docling converts documents, c
 
 ## 星数曲线
 
@@ -55,4 +56,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-10-30 · 置信度 high · 依据 README sha `efeeba5a7152` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-29 · 置信度 high · 依据 README sha `f9ffa0361ed0` · [字段定义](../../DATASET.md)*

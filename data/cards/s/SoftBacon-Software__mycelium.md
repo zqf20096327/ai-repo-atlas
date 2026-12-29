@@ -2,9 +2,9 @@
 
 ⭐ 15 · JavaScript · Apache-2.0 · 推送 2026-12-08 · [GitHub](https://github.com/SoftBacon-Software/mycelium) · [官网](https://mycelium.fyi/) · 组织维护
 
-**本地自托管的多智能体记忆与协调层，HTTP 皆可接入**
+**本地自托管的多智能体内存与协调层**
 
-单一 Node 进程加内嵌 SQLite 的本地服务器，让 AI agent、脚本、传感器、GPU 与人通过 HTTP 加入同一网络，共享任务、消息、审批、上下文存储与持久身份，无云端依赖。提供 MCP 服务器（79 个工具）、HTTP API、Node SDK 与无构建步骤的操作台；核心功能覆盖多级审批门、哈希链记忆审计、运行遥测与花费追踪、GPU 无人机队列与插件系统。安装支持一键脚本、Docker Compose 与源码运行，需 Node 20+。README 附成熟度声明：核心经测试，语音适配器等边缘部分无测试覆盖。
+一个以 Node 进程加嵌入式 SQLite 运行的服务器：任何能发 HTTP 请求的实体（AI agent、脚本、传感器、机器人、人）都可注册加入，共享任务队列、消息通道、审批门、版本化上下文存储、事件日志与跨会话持久身份。核心提供 agent 网络、计划/任务、spend 记账、GPU 作业队列与插件系统；提供 MCP server、HTTP API 与 SDK 三种接入方式，并带依赖-free 的运维控制台。需要 Node 20+，无预构建容器镜像，从源码或 docker compose 部署。
 
 ## 筛选速览
 
@@ -20,21 +20,21 @@
 
 ## 能力要点
 
-- 任何 HTTP 客户端可注册为 peer，硬件设备为一等公民
-- 风险分级的人工审批门与全局 kill switch
-- 哈希链式追加型记忆审计表，可校验篡改
-- 79 个 mycelium_* 工具的 MCP 服务器与插件系统
+- Agent/设备/人经 HTTP 注册为节点，带持久身份与会话状态恢复
+- 带依赖排序的任务/计划、审批门与 kill switch 管理工作流
+- 哈希链审计的内存写入日志与版本化上下文存储
+- MCP server（Claude Code）、HTTP API、SDK 三种接入面
 
 ## 适用场景
 
-- 在自有硬件上协调多个本地/云端模型 agent 的任务与消息
-- 为 Claude Code 等 MCP 客户端提供共享记忆与审批工作流
-- 让传感器、摄像头、GPU worker 与 agent 在同一网络协作
-- 对 agent 记忆读写做可验证的审计追踪
+- 在同一本地网络中协调多个 AI agent 分配任务
+- 为 agent 提供跨会话的共享记忆与身份
+- 把传感器、摄像头等硬件设备作为节点接入任务网络
+- 本地部署替代云端的多智能体协调基础设施
 
 ## 场景标签
 
-`Agent 记忆` `多智能体` `Agent 框架` · 领域:Agent 开发
+`多智能体` `Agent 记忆` · 领域:Agent 开发
 
 ## 证据(README 行号)
 
@@ -56,4 +56,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-10-30 · 置信度 mid · 依据 README sha `cd12fd096027` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-29 · 置信度 mid · 依据 README sha `e3f9f00cca2e` · [字段定义](../../DATASET.md)*

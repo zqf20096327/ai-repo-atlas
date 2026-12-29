@@ -2,9 +2,9 @@
 
 ⭐ 13 · Python · MIT · 推送 2026-12-21 · [GitHub](https://github.com/ssinder/ampml) · 个人维护
 
-**抗菌肽活性分类的可复现审计基准：6 模型+30 项核查**
+**抗菌肽分类的可复现基准：一套评估协议与审计管线**
 
-面向抗菌肽（AMP）活性预测的机器学习基准项目：2557 样本、4921 维特征、6 个模型（推荐 Gradient Boosting，测试集准确率 0.8646），使用训练中从未参与选择的 n=384 留出测试集评估。核心机制是五层验证审计（30 项数值核查）、SHAP 归因，以及对负样本分布偏差的量化研究（长度匹配后准确率下降约 2.8 点）。限制：负样本来自 UniProt 片段、无外部独立验证集、上游 MMseqs2 聚类参数未记录。
+面向抗菌肽（AMP）活性预测任务的可复现机器学习基准工程：提供 2,557 样本 × 4,921 维特征表、六个模型（梯度提升等）的对比结果、独立留出测试集，以及五层共 30 项数值校验的验证审计管线。核心产出是一次命令即可重跑全部数字的管线（run_all.sh）、SHAP 归因，以及对负样本分布偏差的量化分析。附 CLI：predict 可对新特征表打分，benchmark 输出指标，verify 运行审计。作者声明上游序列构建因 MMseqs2 参数未记录而不可复现。
 
 ## 筛选速览
 
@@ -20,26 +20,26 @@
 
 ## 能力要点
 
-- 五层独立验证审计覆盖 30 项数值核查（ampml verify）
-- 留出测试集（n=384）不参与特征与模型选择
-- 负样本偏差量化：长度匹配损失约 2.8 准确率点
-- 4921 维特征维度核算零差异（iFeature/PseKRAAC/modlamp）
+- 一条命令复现全部结果，五层审计重算 30 项数值
+- 留出测试集（n=384）不参与模型选择，测试集准确率 0.8646
+- 量化负样本分布偏差：长度均衡化后准确率下降约 2.8 点
+- SHAP 逐模型归因与特征维度精确对账（4921 维零差异）
 
 ## 适用场景
 
-- 运行抗菌肽活性预测并对特征表打分
-- 复现或审计一个带完整核查链的 ML 分类基准
-- 研究 AMP 分类任务中负样本构造对指标的影响
+- 复现并独立核验一个 AMP 分类的全部已发布数字
+- 评估不同负样本构造对肽分类模型指标的影响
+- 用 predict 命令对候选肽特征表生成预测标签与概率
 
 ## 场景标签
 
- · 领域:计算生物学/生物信息学
+`模型评测` `科研工具` · 领域:评测与运维
 
 ## 证据(README 行号)
 
-> L12: Antimicrobial peptide (AMP) activity prediction is a small-n, high-dimensional
-> L20: contribution**. It ships a complete, one-command reproduction pipeline, a
-> L60: |**Gradient Boosting** (recommended)|**0.8646**|0.8706|**0.9432**|12.06%|
+> L3: **A reproducible, independently audited machine learning benchmark for antimicrobial peptide classification**
+> L21: contribution**. It ships a complete, one-command reproduction pipeline, a
+> L155: `predict` scores a feature table with the Gradient Boosting model and writes
 
 ## 星数曲线
 
@@ -55,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-10-25 · 置信度 high · 依据 README sha `d0c66eb4f6a4` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-29 · 置信度 high · 依据 README sha `db7fd4d821e6` · [字段定义](../../DATASET.md)*

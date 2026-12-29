@@ -2,9 +2,9 @@
 
 ⭐ 13 · TypeScript · AGPL-3.0 · 推送 2026-12-15 · [GitHub](https://github.com/taoeffect/dez) · 个人维护
 
-**面向创作者的纯文本 AI 多媒体工作室：在可编辑文档中对话生成图文音视频**
+**明文 AI 多媒体创作工作室：文档对话中生成图像音视频**
 
-基于 Tauri (Rust) + Vue 3 的桌面应用（macOS/Linux），以可编辑纯文本文档为界面与 AI 对话，生成并编辑图片、视频、音乐与配音，支持脚本与小游戏等 mini-app，内置节拍匹配音乐视频制作流程。通过 Venice、OpenRouter、Kimi、GitHub Copilot 等多个服务接入模型，也可添加任意 OpenAI/Anthropic 兼容服务器作为自定义本地 provider。运行在沙箱内（macOS Seatbelt、Linux Landlock），对话历史保存在本机，可导出 Markdown。README 未提供安装命令，仅给出 Linux AppImage 与 macOS DMG 打包说明。
+基于 Tauri 的桌面应用，以可编辑明文文档为界面，通过对话让 AI 生成并编辑图像、视频、音乐与配音，内置音乐视频节拍匹配与字体叠加流程；脚本与小游戏等迷你应用以沙箱运行（macOS Seatbelt/Linux Landlock），文件路径不发送给服务商。支持多家云端服务商与任意 OpenAI/Anthropic 兼容本地服务器，会话历史保存在本设备，可导出 Markdown。提供 macOS 与 Linux 版本。
 
 ## 筛选速览
 
@@ -20,26 +20,27 @@
 
 ## 能力要点
 
-- 纯文本文档界面：对话、编辑任意消息（含 AI 回复）、多标签会话
-- 支持数百个模型生成与编辑图片、视频、音乐、配音
-- 沙箱运行并隐藏系统文件路径，文件路径不发送给 provider
-- 支持添加任意 OpenAI/Anthropic 兼容服务器作为自定义 provider
+- 明文文档界面中与 AI 对话生成图像、视频、音乐、配音
+- 脚本与迷你应用（游戏、视频特效、字幕、数学讲解视频）沙箱运行
+- 支持任意 OpenAI/Anthropic 兼容服务器作为自定义本地服务商
+- 隐藏系统文件路径、对话历史仅存本地的隐私机制
 
 ## 适用场景
 
-- 在一个纯文本文档里与 AI 协作生成音乐视频
-- 用 AI 制作小游戏和视频特效 mini-app
-- 在本地接入自有模型服务进行多媒体创作
+- 在对话文档里生成并迭代编辑多媒体素材
+- 制作节拍匹配的音乐视频
+- 接入本地模型在隐私环境下创作
+- 构建小游戏与讲解类迷你应用
 
 ## 场景标签
 
-`图像生成` `视频生成` `AI 助手` · 领域:对话与助手
+`图像生成` `视频生成` `语音合成` · 领域:内容生成
 
 ## 证据(README 行号)
 
 > L5: Talk with AI in a fully editable plaintext document.
-> L13: - 🎨 Create and edit images, video, music, and voice overs with hundreds of models
-> L16: - 🔒 Sandboxed: Dez won't harm your computer. (Seatbelt on macOS, Landlock on Linux)
+> L15: - 🎨 Create and edit images, video, music, and voice overs with hundreds of models
+> L34: - 💻 macOS and Linux
 
 ## 星数曲线
 
@@ -55,4 +56,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-16 · 置信度 high · 依据 README sha `5c1a845a1aa2` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-29 · 置信度 high · 依据 README sha `b68a5b2b859b` · [字段定义](../../DATASET.md)*

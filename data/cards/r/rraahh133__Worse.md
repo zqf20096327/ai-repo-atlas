@@ -2,9 +2,9 @@
 
 ⭐ 13 · Rust · Apache-2.0 · 推送 2026-12-24 · [GitHub](https://github.com/rraahh133/Worse) · [官网](https://rraahh133.github.io/Worse/) · 个人维护
 
-**在单一桌面应用中并排运行多个 AI 编码 agent 并管理配额切换**
+**在一个 Rust 桌面应用中并排运行多家 AI 编码 agent，配额耗尽自动切换**
 
-Rust 编写的原生桌面 GUI，通过 Agent Client Protocol (ACP) 驱动外部编码 agent CLI（Claude Code、Codex、Antigravity 等）及任意 OpenAI 兼容端点。核心机制：会话级 agent 选择、用量限额触发的自动 failover（保持对话记录连续）、本地 SQLite 统一存储对话记录、内置 MCP 服务器实现子 agent 委派。不内嵌 LLM 运行时。提供 Windows/macOS/Linux 安装包，界面用 Slint 构建，无 Electron/webview。
+以单一 Rust 可执行文件（Slint UI）运行 Claude Code、Codex、Antigravity 等外部 agent CLI：通过 ACP 协议在 stdio 上驱动它们，不内嵌 LLM 运行时；另带一个自带的 ACP agent 接任意 OpenAI 兼容 API。当 agent 触发用量上限时按回退顺序续接同一会话（transcript 完整），会话记录存于本地 SQLite，可搜索/恢复/分叉/导入。支持 subagent 委派（内置 MCP 服务器）、多账号/密钥池轮换、手机远程操控与可拖拽的 widget 布局。Windows/macOS/Linux 提供下载。
 
 ## 筛选速览
 
@@ -20,17 +20,17 @@ Rust 编写的原生桌面 GUI，通过 Agent Client Protocol (ACP) 驱动外部
 
 ## 能力要点
 
-- 用量限额时按可配置顺序自动切换到下一个 agent，对话记录保持完整
-- 所有 agent 对话统一存入本地 SQLite：搜索、恢复、分叉、导入
-- 内置 MCP 服务器支持子 agent 委派（每会话最多四个并发）
-- 通过 ACP over stdio 驱动外部 agent CLI，不内嵌 LLM 运行时
+- 用量上限触发时按回退顺序将同一会话移交下一个 agent 或账号
+- 通过 ACP 协议驱动外部 agent CLI，不内嵌 LLM 运行时
+- 内置 MCP 服务器支持 subagent 委派、共享记忆与 computer use
+- 会话记录统一存本地 SQLite，可搜索、恢复、分叉、导入
 
 ## 适用场景
 
-- 在多个编码 agent 之间切换工作并避免用量等待
-- 把多个 API key 组成池子轮流使用，限额的 key 自动跳过
-- 从手机远程查看和操控 agent 会话
-- 让廉价 API 模型作为子 agent 处理常规编辑任务
+- 同时使用多个编码 agent 并在它们之间切换而不等限额重置
+- 让一个 agent 把例行改动委派给更便宜的 API 模型
+- 用手机远程查看和操控正在运行的 agent 会话
+- 统一管理多个 API key / 多个 Claude 账号轮换使用
 
 ## 场景标签
 
@@ -38,8 +38,9 @@ Rust 编写的原生桌面 GUI，通过 Agent Client Protocol (ACP) 驱动外部
 
 ## 证据(README 行号)
 
-> L78: - **Agents talk a standard protocol.** Harness does not embed an LLM runtime. It drives external
-> L89: Harness does not replace the Claude Code, Codex or Antigravity CLIs: it runs them. What it adds is
+> L96: - **Agents talk a standard protocol.** Harness does not embed an LLM runtime. It drives external
+> L97:  agent CLIs over the Agent Client Protocol (ACP)
+> L107: Harness does not replace the Claude Code, Codex or Antigravity CLIs: it runs them. What it adds is
 
 ## 星数曲线
 
@@ -55,4 +56,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-11-22 · 置信度 mid · 依据 README sha `3c50341bd9f5` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-29 · 置信度 mid · 依据 README sha `65245268fde4` · [字段定义](../../DATASET.md)*

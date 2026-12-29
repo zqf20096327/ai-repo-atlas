@@ -2,34 +2,35 @@
 
 ⭐ 13 · TypeScript · Apache-2.0 · 推送 2026-12-27 · [GitHub](https://github.com/genclass-dev/GenClass) · [官网](https://genclass.dev) · 组织维护
 
-**浏览器内 10MB 模型：检测 Web 应用竞态与陈旧响应**
+**给 web 应用实时发现并自动修复前端 bug 的浏览器端脚本**
 
-浏览器端库（Apache-2.0），在 Web Worker 中经 WebGPU 或 WASM 运行约 10MB 的本地模型，实时报告 Web 应用中的竞态问题：陈旧响应覆盖新数据、重复请求（如重复提交）、状态不一致与失败风暴，每条报告附带证据。默认 observe 模式只报告不干预；guard 为可选干预模式，heal 为实验性。支持 React/Next.js/Vue/SvelteKit/Angular/Solid/纯 HTML。Pro 订阅（试用 3 天后每月 50 美元/开发者）提供 CLI、dashboard 与 agent 集成；免费层仅限网站功能。
+以 @genclass/runtime 浏览器库与配套 CLI 组成的前端运行时：在用户设备上以 JavaScript 运行小型决策模型，实时报告竞态类 bug（过期响应、重复提交、状态不一致、失败风暴），每条报告附带证据；默认只观察（observe），guard 模式需手动开启，heal 为实验性。提供会话回放、热力图（beta）与 bug 追踪；支持 React/Next.js/Vue/SvelteKit/Angular/Solid 与纯 HTML 应用，通过 npm/CDN/脚本标签接入，含免费账户起步的付费计划。
 
 ## 筛选速览
 
 | 维度 | 判定 | 备注 |
 |---|---|---|
-| AI 角色 | `ai-ecosystem` | LLM/agent 周边工具 |
+| AI 角色 | `ai-enhanced` | 去掉 AI 部分产品仍成立 |
 | 许可风险 | `permissive` | Apache-2.0 |
 | 部署形态 | `library` | 以包/库形式分发 |
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |
 | 安装摩擦 | `medium` | 含编译或系统依赖之一 |
-| 成熟度 | `idea` | |
+| 成熟度 | — | 结构信号不足 |
 
 ## 能力要点
 
-- 设备端模型（WebGPU/WASM Web Worker）检测竞态、陈旧响应、重复请求
-- 默认 observe 模式只报告，不持有、延迟或修改请求/响应/状态写入
-- @genclass/mcp MCP 服务器向 Claude Code 等编码 agent 提供点击/请求/检测数据并生成 Playwright 测试
-- 提供 npx CLI（init/dashboard/suggest/scan）与可视化检查
+- 设备端小型模型实时诊断竞态类 bug，报告附证据
+- observe/guard/heal 三级模式，默认不改动任何请求与状态
+- 自动发现 React/Redux/Zustand 状态，其余状态可手动注册
+- npx CLI 提供引导式安装、dashboard 与 suggest 命令，并与编码 agent 协作
 
 ## 适用场景
 
-- 检测 Web 应用中的双击重复提交与响应乱序竞态
-- 让编码 agent 复现时序相关 bug 并生成回归测试
-- 无侵入审计任意页面的可视化/CSS 缺陷
+- 上线后实时发现 web 应用的过期响应与重复提交问题
+- 通过 npx genclass scan 无侵入审计页面视觉 bug
+- 让 Claude Code 等 agent 接入安装与配置流程
+- 低性能预算项目使用 lite 安装按页面比例加载
 
 ## 场景标签
 
@@ -37,9 +38,9 @@
 
 ## 证据(README 行号)
 
-> L11: **GenClass Runtime (`@genclass/runtime`) is an open-source (Apache-2.0) browser library that reports race condition
-> L13: inconsistent state and failure storms.** A small model runs on the user's device, in a Web Worker on WebGPU or WASM
-> L172: `@genclass/mcp` (`0.2.0`, on npm since 2026-10-25) is an MCP server for Claude Code and other coding agents. Your
+> L16: **GenClass Runtime (`@genclass/runtime`) is an open-source (Apache-2.0) browser library that reports race condition
+> L19: once, and each report comes with its evidence. By default it only reports (`observe`): it never holds, delays or ch
+> L51: With a coding agent (Claude Code, Cursor, Codex), tell it to run `npx genclass status --json` and then
 
 ## 星数曲线
 
@@ -55,4 +56,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-11-18 · 置信度 high · 依据 README sha `c22e4eabe95c` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-29 · 置信度 mid · 依据 README sha `197ac57c14dc` · [字段定义](../../DATASET.md)*

@@ -2,9 +2,9 @@
 
 ⭐ 15 · Python · MIT · 推送 2026-12-27 · [GitHub](https://github.com/LavX/ai-subtitle-translator) · 个人维护
 
-**为 Bazarr 打造的 SRT 字幕 LLM 翻译 API 服务**
+**给 Bazarr 等字幕工作流提供 LLM 驱动的 SRT 翻译服务**
 
-自托管微服务：接收 SRT 字幕文件，通过 OpenRouter 调用 300+ 模型（Gemini/Claude/Llama/GPT/Mistral 等）完成翻译，输出 SRT。提供异步任务队列、实时进度、费用统计与 Web UI（可选开启）。支持 AES-256-GCM API key 加密与基于共享密钥的认证。面向 Bazarr+ 用户及自建应用的开发者。README 附字幕翻译基准与成本估算示例。
+自托管微服务与 Python 库：读取 SRT 字幕文件，经 OpenRouter 调用模型完成翻译后输出 SRT，含异步任务队列、批量提交、实时进度与成本上报。为 Bazarr+ 提供一键 Docker 安装脚本并自动检测容器网络；也可作库使用或启用可选 Web UI 做单文件/批量翻译。提供基于共享密钥的令牌认证与 API key 加密；OpenRouter 之外的 Gemini/OpenAI 兼容后端不能承诺数据不收集，相关 failover 受限制。
 
 ## 筛选速览
 
@@ -20,16 +20,16 @@
 
 ## 能力要点
 
-- 通过 OpenRouter 接入 300+ 模型，支持按请求选择 provider 路由与 SmartFast 过滤策略
-- 异步任务队列、实时进度与费用上报，可取消/恢复队列任务
-- AES-256-GCM 加密的 API key 传输与密钥派生认证
-- 可选 Web UI 支持批量 SRT 翻译、预览对比与 ZIP 打包下载
+- SRT 输入输出，支持从右向左语言
+- 经 OpenRouter 可选 300+ 模型并按请求配置 provider 路由与服务层级（:floor/:nitro/SmartFast）
+- 异步任务队列、进度跟踪与成本上报，任务可取消
+- 为 Bazarr+ 提供安装脚本，自动检测容器并配置网络与加密密钥
 
 ## 适用场景
 
-- 为 Bazarr/*arr 媒体库自动翻译剧集字幕
-- 自托管字幕翻译 API 供自有应用调用
-- 用 Web UI 批量翻译 SRT 并追踪成本
+- 为 Bazarr/Radarr/Sonarr 下载的影视字幕批量翻译成目标语言
+- 通过 Web UI 上传 SRT 文件做单文件或批量翻译并查看成本
+- 把字幕翻译能力作为 API 集成到自己的应用
 
 ## 场景标签
 
@@ -38,7 +38,8 @@
 ## 证据(README 行号)
 
 > L7: Translate SRT files and subtitle lines through OpenRouter. Run the service on your own machine, choose a model, and 
-> L14: - **Choose your model.** OpenRouter models with per-request provider routing.
+> L13: - **SRT in, SRT out.** Subtitle files and right-to-left language support.
+> L42: pip install lavx-ai-subtitle-translator            # the core and the built-in back ends
 
 ## 星数曲线
 
@@ -54,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-11-18 · 置信度 mid · 依据 README sha `581d1738cb1c` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-29 · 置信度 high · 依据 README sha `8d3b7e4aa73e` · [字段定义](../../DATASET.md)*

@@ -2,9 +2,9 @@
 
 ⭐ 13 · Go · MIT · 推送 2026-12-12 · [GitHub](https://github.com/blazux/prism) · 个人维护
 
-**自托管的自主 AI agent 仪表盘：本地/云端模型驱动个人助理**
+**自托管 AI 助手：用本地或云端模型操作应用、写码并自建界面**
 
-基于 Go 后端与原生 JS 前端的自托管 AI agent 平台，通过 Docker Compose 部署，支持 Ollama、OpenAI 兼容服务器（vLLM/SGLang/llama.cpp）或 Claude 作为模型后端。agent 在沙箱工作区运行代码、构建仪表盘小部件、按需启动 Docker 容器服务（Jupyter/Grafana 等）、连接 MCP 服务器、定义新工具，并集成邮件、日历、笔记、Telegram/Slack/Webex 等个人应用；支持 RAG 文档检索（pgvector）、webhook 触发与单用户/多用户两种模式。仅要求 Docker + Docker Compose 作为宿主依赖。
+通过 Docker Compose 部署的自托管助手平台，运行在用户自己的硬件上，可接本地模型或多家 API。代理在沙箱工作区中执行代码、创建可复用 Python 工具、连接远程 MCP 服务器、按嵌入索引检索私有文档，并能构建持久化小组件钉到仪表盘；支持定时任务与 webhook 触发、个人/共享两种部署模式，另可连接 PrismVox 提供电话能力。默认栈附带 PostgreSQL、SearXNG 与 Traefik，需占用 48080/48082/80 端口。
 
 ## 筛选速览
 
@@ -20,27 +20,27 @@
 
 ## 能力要点
 
-- agent 可在沙箱工作区运行代码、构建小部件并自定义新工具
-- 按需启动 Docker 容器服务并经 Traefik 以 *.localhost 子域嵌入仪表盘
-- 接入 Ollama/OpenAI 兼容服务器/Claude 等多种模型来源与嵌入模型
-- 邮件、日历、笔记（Obsidian/Logseq）、Telegram/Slack/Webex 集成与 webhook 触发
+- 代理在沙箱工作区写代码、创建工具并自建界面小组件
+- 支持连接远程 MCP 服务器扩展工具能力
+- 文档按嵌入模型索引，提供私有知识库检索
+- 定时任务、webhook 触发与 Telegram/Webex/Teams 通道
 
 ## 适用场景
 
-- 在自有硬件上运行一个可操作邮件、日历、笔记的个人 AI 助理
-- 通过对话让 agent 按需启动并管理 Jupyter、Grafana 等容器服务
-- 用 webhook 让 Grafana 告警、CI 事件等自动触发 agent 处理
-- 小团队/实验室以多用户模式共享一个 agent 平台
+- 把 CSV 变成可搜索、可编辑、可导出的持久化小应用
+- 让助手连接邮箱、日历、笔记并代为执行日常工作
+- 在共享模式下为团队提供个人与群组共用代理
+- 通过电话线路让代理执行外呼任务并归档记录
 
 ## 场景标签
 
-`AI 助手` `RAG` `工作流自动化` · 领域:效率与自动化
+`AI 助手` `文档问答` · 领域:对话与助手
 
 ## 证据(README 行号)
 
-> L9: Yes, another AI dashboard. Except this one runs on your own hardware, with local models or the AI providers you choo
+> L9: **A self-hosted assistant that uses your apps, writes code, automates work and builds the missing interface.**
 > L23: PRISM is built around a different premise: the agent has actual agency over its environment. It runs code in a sand
-> L73: 1. Select a source or click **+ Add a source**. Choose **OpenAI**, **Anthropic**, **Ollama** or **Other compatible*
+> L143: Use local models, Claude, OpenAI or compatible APIs, and switch between configured sources. Choose a sober theme f
 
 ## 星数曲线
 
@@ -56,4 +56,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-11-01 · 置信度 high · 依据 README sha `f2165ac1d89a` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-29 · 置信度 high · 依据 README sha `a6e7b7162d93` · [字段定义](../../DATASET.md)*
