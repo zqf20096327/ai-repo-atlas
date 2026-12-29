@@ -2,9 +2,9 @@
 
 ⭐ 17 · JavaScript · GPL-3.0 · 推送 2026-12-26 · [GitHub](https://github.com/bojrodev/Resolver-Stable-Diffusion-Client-for-android) · [官网](https://bojrodev.github.io/Resolver-Stable-Diffusion-Client-for-android/) · 个人维护
 
-**Android 端 Stable Diffusion 客户端：连 Forge Neo/ComfyUI 生图**
+**手机端控制 Forge Neo/ComfyUI 出图的 Android 客户端**
 
-开源的 Android 应用，作为 Stable Diffusion WebUI Forge Neo 与 ComfyUI 的远程客户端：模型在 PC 或托管 GPU 上运行，手机端提供提示词与采样参数编辑、批量队列（同 seed 最多 12 组对比）、工作流 JSON 导入与节点编辑、局部重绘/img2img/放大、按提示词检索的历史库、图片元数据读取与复用，以及 ControlNet/ADetailer 等扩展设置。支持局域网连接与 Cloudflare Tunnel/ngrok 远程接入，APK 分发，要求 Android 10+。
+开源 Android 客户端，连接 PC 或托管 GPU 上运行的 Stable Diffusion WebUI Forge Neo 与 ComfyUI，在手机上完成生成、排队、inpaint、img2img、放大、工作流导入与编辑、模型/图片历史管理等操作。支持后台生成与 Android 通知查看进度、同 seed 12 组参数对比、从图片读取生成参数复用。模型在 PC 端运行，手机不承担推理；连接方式分本地局域网与 Cloudflare Tunnel/ngrok 远程两种，需 Android 10+。
 
 ## 筛选速览
 
@@ -20,17 +20,17 @@
 
 ## 能力要点
 
-- 同时接入 Forge Neo 与 ComfyUI，支持工作流 JSON/API 导出导入与节点输入编辑
-- 批量队列最多 12 组设置同 seed 并排对比，后台模式经系统通知查看进度
-- 局部重绘画笔、img2img、放大与从图片读取生成参数一键复用
-- Magic Prompt 可接 LM Studio/Ollama 本地 LLM 或 OpenAI/Gemini/Claude/OpenRouter API
+- 同时支持 Forge Neo 与 ComfyUI 双后端，可导入标准 workflow JSON/API 导出
+- inpaint 画笔、img2img、放大、12 组同 seed 参数对比
+- 后台模式：锁屏后通过 Android 通知查看生成进度
+- Magic Prompt 可接 LM Studio/Ollama 或 API 扩写提示词
 
 ## 适用场景
 
-- 在手机上远程操控 PC 的 ComfyUI 工作流并排队生图
-- 躺床上改提示词跑批量出图，锁屏后靠通知看进度
-- 用手机给生成图涂 mask 做局部重绘
-- 从历史图按提示词/模型/日期检索并复用参数
+- 不想守在电脑前，在手机上排队和微调出图
+- 用画笔在手机上修补生成图的局部
+- 导入 ComfyUI 工作流并在手机上调整节点参数
+- 通过 Bridge 从 Civitai/Hugging Face 直接下载模型到 PC
 
 ## 场景标签
 
@@ -39,7 +39,8 @@
 ## 证据(README 行号)
 
 > L11: [Resolver][docs] is a free, open-source Android client for **Stable Diffusion WebUI Forge Neo** and **ComfyUI**. Yo
-> L11: [Resolver][docs] is a free, open-source Android client for **Stable Diffusion WebUI Forge Neo** and **ComfyUI**. Yo
+> L52: - **[Forge Neo][forge]** — Keep separate checkpoints, prompts and settings for SDXL, Anima, Qwen/Z-Image, Flux and 
+> L156: You can generate images with Forge Neo or ComfyUI alone.
 
 ## 星数曲线
 
@@ -55,4 +56,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-27 · 置信度 high · 依据 README sha `70ab59e89016` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-29 · 置信度 high · 依据 README sha `0c9319066c2b` · [字段定义](../../DATASET.md)*

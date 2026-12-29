@@ -2,9 +2,9 @@
 
 ⭐ 14 · Python · MIT · 推送 2026-12-14 · [GitHub](https://github.com/PythonicNinja/ColabLLM) · 个人维护
 
-**把 Colab GPU/TPU 上的开源 LLM 暴露为本地 OpenAI 兼容 API**
+**在 Google Colab GPU/TPU 上运行开源 LLM 并暴露本地 OpenAI 兼容 API**
 
-面向拥有 Google Colab 算力单位的用户，提供工作台：通过 google-colab-cli 申请 Colab GPU/TPU 虚拟机，在远程 VM 上以 vllm、sglang、exl3、llamacpp 等引擎运行开源权重模型，并在本地 127.0.0.1:3020 暴露固定的 OpenAI 兼容端点。关键机制包括多策略 VM 抢占（并行竞速/优先瀑布）、43 个预置配方、配方热切换与磁盘清理、实时遥测与 SSE 日志、空闲 20 分钟自动停机。计费由 Google Colab CU 直接结算，工具本身 MIT 许可。
+本地运行的工作台应用：连接用户的 Google Colab 账户后，按 46 个预置 recipe 在 8 个 GPU/TPU 档位上启动虚拟机，以内置引擎（exl3、vllm、sglang、llamacpp 等）运行开源权重模型，并通过固定本地端点 `http://127.0.0.1:3020/v1` 暴露 OpenAI 兼容 API。提供 Pareto 前沿图表选型、多策略 VM 请求（Parallel Race/Priority Waterfall）、热切换与磁盘清理、实时遥测与 SSE 日志、14 主题与 8 语言界面。使用时按 Colab 计费单元向 Google 付费，软件本身 MIT 许可、免费。
 
 ## 筛选速览
 
@@ -14,22 +14,22 @@
 | 许可风险 | `permissive` | MIT |
 | 部署形态 | `None` |  |
 | 模型依赖 | local-ok | 支持本地模型 |
-| 硬件要求 | `gpu-8g` | |
+| 硬件要求 | — | 无带数字的原话,不猜 |
 | 安装摩擦 | `low` | 无编译、无系统依赖或容器化 |
 | 成熟度 | — | 结构信号不足 |
 
 ## 能力要点
 
-- 本地固定 OpenAI 兼容端点（/v1/chat/completions 与 /v1/responses）
-- 多策略 VM 请求：并行 Race、优先 Waterfall、0–1000 次重试
-- 8 级 Colab GPU/TPU 档位、43 个预置配方，支持多引擎
-- 交互式 Pareto 启动器（智能/成本/解码速度）与 8 语言 UI
+- 固定本地 OpenAI 兼容端点，支持 /v1/chat/completions 与 /v1/responses
+- Pareto 前沿图表按智能/成本/解码速度筛选 46 个 GPU 与 TPU recipe
+- 多策略 VM 请求：Parallel Race 与 Priority Waterfall，含 0–1000 次重试
+- 一键将 provider 配置写入 pi / omp 客户端
 
 ## 适用场景
 
-- 在 Colab 上跑开源大模型并接入本地 OpenAI 客户端
-- 用 Codex、Open WebUI、SDK 等任意 OpenAI 兼容工具调用远程 VM
-- 自动化抢占稀缺的 Colab GPU/TPU 资源并控制计费
+- 用 Colab 算力在本机运行开源大模型并接入任意 OpenAI 兼容客户端
+- 在 GPU/TPU 资源紧张时自动竞争申请 Colab 虚拟机
+- 在运行的 VM 上不重建实例地切换模型或刷新磁盘缓存
 
 ## 场景标签
 
@@ -37,9 +37,9 @@
 
 ## 证据(README 行号)
 
-> L1: # ColabLLM — Colab GPU/TPU OpenAI-Compatible LLM Workbench
-> L120: While a VM is **Ready**, the local proxy exposes a fixed endpoint (so clients never need to track rotating Cloudfl
-> L129: - **Codex / ModelDock / Open WebUI / SDKs**: point any OpenAI-compatible client at `http://127.0.0.1:3020/v1`. Bot
+> L3: Run frontier open-weight LLMs (**Qwen4**, **Qwen3.8**, **Qwen3.5**, **Qwen3**, **Gemma 4**, **Nemotron 3.5**, **GLM-
+> L44: 3. Once status shows **Ready**, chat in the left pane or point your tools at `http://127.0.0.1:3020/v1`.
+> L63: 6. **8 Colab GPU & TPU tiers · 46 pinned recipes (12/2026)** — supports **T4-16G**, **L4-24G**, **A100-40G**, **A10
 
 ## 星数曲线
 
@@ -55,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-08 · 置信度 high · 依据 README sha `718ba34f5792` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-29 · 置信度 high · 依据 README sha `3419b88ff6e1` · [字段定义](../../DATASET.md)*

@@ -1,1 +1,76 @@
-{"fn": "irahardianto/pi-mcp-extension", "sha": "357f27b869b3", "source": "readme", "identity": {"one_liner": "为 Pi 编码代理接入 MCP 服务器的客户端扩展", "review": "Pi 编码代理的 MCP 客户端扩展，可替代其内置 builtin:mcp。支持 stdio、streamable-http 与旧版 sse 三种传输，提供 lazy/eager 生命周期、mcp_status/mcp_connect 等代理工具、/mcp 系列斜杠命令、OAuth 2.1（PKCE+DCR）认证、健康检查重连与脱敏诊断日志。配置文件支持 JSONC 注释，需 Node.js 22+ 与 Pi 编码代理，经 pi install 安装。", "highlights": ["支持 stdio、streamable-http 与旧版 sse 三种 MCP 传输", "OAuth 2.1 认证（PKCE + DCR）与按服务器隔离的令牌存储", "lazy/eager 生命周期与 mcp_status/mcp_connect 代理工具", "脱敏调试日志与确定性工具排序"], "use_cases": ["让 Pi 编码代理连接远程 Streamable HTTP MCP 服务器", "需要接入仅支持旧版 sse 传输的 MCP 服务器", "为多个 MCP 服务器配置 OAuth 认证与按需启停"]}, "filters": {"ai_role": "ai-ecosystem", "license_risk": "permissive", "deploy": null, "model_dep": null, "hardware": null, "install_friction": "low", "maturity": null}, "eval": {"target_user": "开发者", "paper_url": null, "demo_url": null, "self_declared_early": {"flag": false, "lines": []}}, "links": {"scenario_tags": ["MCP客户端", "编码代理扩展", "OAuth", "开发者工具"], "domain": "AI 开发工具/MCP 客户端", "alternative_to": [], "competitors_mentioned": [], "ecosystem_compat": []}, "intel": {"maintainer_type": "individual", "zh_origin": false, "zh_origin_signals": []}, "trust": {"confidence": "high", "evidence": ["L12: **Production-hardened Model Context Protocol (MCP) client extension for the Pi coding agent.** Connect Pi to `stdio`, `s", "L18: Pi 1.x ships a built-in MCP extension (`builtin:mcp`). `pi-mcp-extension` is a drop-in replacement focused on **reliabil"], "ver": 1, "prompt_ver": "1.4", "generated_at": "2026-12-29", "softened": null, "model_harness": {"model": "glm-5.3-flash", "thinking": "off", "max_tokens": 24000, "seed": null}}}
+{
+ "fn": "irahardianto/pi-mcp-extension",
+ "sha": "357f27b869b3",
+ "source": "readme",
+ "identity": {
+  "one_liner": "为 Pi 编码代理接入 MCP 服务器的客户端扩展",
+  "review": "Pi 编码代理的 MCP 客户端扩展，可替代其内置 builtin:mcp。支持 stdio、streamable-http 与旧版 sse 三种传输，提供 lazy/eager 生命周期、mcp_status/mcp_connect 等代理工具、/mcp 系列斜杠命令、OAuth 2.1（PKCE+DCR）认证、健康检查重连与脱敏诊断日志。配置文件支持 JSONC 注释，需 Node.js 22+ 与 Pi 编码代理，经 pi install 安装。",
+  "highlights": [
+   "支持 stdio、streamable-http 与旧版 sse 三种 MCP 传输",
+   "OAuth 2.1 认证（PKCE + DCR）与按服务器隔离的令牌存储",
+   "lazy/eager 生命周期与 mcp_status/mcp_connect 代理工具",
+   "脱敏调试日志与确定性工具排序"
+  ],
+  "use_cases": [
+   "让 Pi 编码代理连接远程 Streamable HTTP MCP 服务器",
+   "需要接入仅支持旧版 sse 传输的 MCP 服务器",
+   "为多个 MCP 服务器配置 OAuth 认证与按需启停"
+  ]
+ },
+ "filters": {
+  "ai_role": "ai-ecosystem",
+  "license_risk": "permissive",
+  "deploy": null,
+  "model_dep": null,
+  "hardware": null,
+  "install_friction": "low",
+  "maturity": null
+ },
+ "eval": {
+  "target_user": "开发者",
+  "paper_url": null,
+  "demo_url": null,
+  "self_declared_early": {
+   "flag": false,
+   "lines": []
+  }
+ },
+ "links": {
+  "scenario_tags": [
+   "MCP客户端",
+   "编码代理扩展",
+   "OAuth",
+   "开发者工具"
+  ],
+  "domain": "编码与开发",
+  "alternative_to": [],
+  "competitors_mentioned": [],
+  "ecosystem_compat": [],
+  "scenario_tags_v2": [
+   "coding-agent"
+  ]
+ },
+ "intel": {
+  "maintainer_type": "individual",
+  "zh_origin": false,
+  "zh_origin_signals": []
+ },
+ "trust": {
+  "confidence": "high",
+  "evidence": [
+   "L12: **Production-hardened Model Context Protocol (MCP) client extension for the Pi coding agent.** Connect Pi to `stdio`, `s",
+   "L18: Pi 1.x ships a built-in MCP extension (`builtin:mcp`). `pi-mcp-extension` is a drop-in replacement focused on **reliabil"
+  ],
+  "ver": 1,
+  "prompt_ver": "1.4",
+  "generated_at": "2026-12-29",
+  "softened": null,
+  "model_harness": {
+   "model": "glm-5.3-flash",
+   "thinking": "off",
+   "max_tokens": 24000,
+   "seed": null
+  },
+  "vocab_ver": "1.0"
+ }
+}

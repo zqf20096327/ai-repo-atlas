@@ -2,9 +2,9 @@
 
 ⭐ 14 · JavaScript · MIT · 推送 2026-12-18 · [GitHub](https://github.com/TheAlejo160/orchestra) · 个人维护
 
-**Claude Code 插件：多 CLI agent 任务分派与协调**
+**为多 AI 编码代理分配任务并协调协作的路由器**
 
-orchestra 是 Claude Code 的插件（mod），按任务类型、难度、上下文需求与成本把工作分派给 Claude 子代理或本机已安装的其他 CLI agent（Codex、Antigravity/Gemini、OpenCode、Copilot、Kimi）。机制包括：每会话读取各 CLI 当前可用模型、delegate 工具后台运行外部代理、共享 board、文件编辑守卫、Haiku 摘要中继、默认开启的 lean 模式，以及实时 pane 展示用量与各代理状态。mod 仅在 Claude Code 运行；SKILL.md 技能可单独装入其他 agent。
+orchestra 是一个多代理编排工具：按每个 CLI 当前可用的模型、上下文窗口、配额与近期拒绝情况为任务的各部分选择模型，后台运行外部代理并跟踪其活动，通过共享看板（.orchestra/）与文件声明防止冲突，配额耗尽时用 handoff 以最多 6 KB 交接上下文。提供三种形态：Claude Code 插件（含实时面板、Haiku relay、lean mode）、MCP server（适配 Codex/Copilot 等其他宿主）与仅规则技能。依赖用户自行登录各 CLI，不管理凭据。
 
 ## 筛选速览
 
@@ -20,16 +20,16 @@ orchestra 是 Claude Code 的插件（mod），按任务类型、难度、上下
 
 ## 能力要点
 
-- 按工作量/难度/成本动态选模型，免费模型优先、Claude 限额最后
-- delegate 工具后台运行外部 CLI agent 并实时跟踪、生成报告
-- board 消息板 + 文件守卫 + 编辑记录实现多 agent 协调
-- Haiku 中继压缩长报告，保留路径与标识符原文兜底
+- 按任务类型、难度、上下文与各计划剩余配额动态路由模型
+- 文件声明与守卫防止两个代理同时编辑同一文件
+- handoff 工具以最多 6 KB 跨宿主交接任务状态
+- refusal 记录与 feedback 使路由学习可用的模型
 
 ## 适用场景
 
-- 在 Claude Code 里把子任务分派给多个已登录的 CLI agent
-- 按配额成本规划各 agent 的使用顺序
-- 给 Codex/Copilot/Gemini 等安装效率技能文件
+- 同时持有多个编码 AI 计划时均匀消耗各家配额
+- 一个代理额度用完后在另一个代理里继续同一任务
+- 让多个代理在同一项目里协作并避免文件编辑冲突
 
 ## 场景标签
 
@@ -37,9 +37,8 @@ orchestra 是 Claude Code 的插件（mod），按任务类型、难度、上下
 
 ## 证据(README 行号)
 
-> L9: orchestra is a mod (plugin) for Claude Code. It hands each part of a task to the cheapest model that does that part 
-> L93: **The mod runs only in Claude Code,** because it is built on Claude Code's plugin API: the pane, the hooks and the 
-> L54: - **A recent Claude Code with mod support** (plugin hooks modules). Tested on 2.1.318.
+> L9: orchestra hands each part of a task to the cheapest model that does that part well, and makes the agents work togeth
+> L43: 1. **Routing by judgment, not by a fixed recipe.** Every session, orchestra reads the models each CLI offers your a
 
 ## 星数曲线
 
@@ -55,4 +54,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-11-20 · 置信度 high · 依据 README sha `20ab2296d0ed` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-29 · 置信度 high · 依据 README sha `f84ec35349e6` · [字段定义](../../DATASET.md)*

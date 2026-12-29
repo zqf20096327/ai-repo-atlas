@@ -2,15 +2,15 @@
 
 ⭐ 15 · JavaScript · NOASSERTION · 推送 2026-12-19 · [GitHub](https://github.com/VishalRaut2106/mitra) · [官网](https://bolomitra.vercel.app/) · 个人维护
 
-**语音控制 Windows/macOS/Linux 桌面的开源助手，支持印地语/英语**
+**语音控制桌面的开源桌面代理：印地语/英语/混语操作屏幕**
 
-基于 Electron 的桌面语音控制应用：通过唤醒词、本地命令或连接 AI 提供商，执行打开应用、搜索、输入、按编号点击、多步骤屏幕任务等操作。支持 Hindi/English/Hinglish（及 100+ 语言），AI 连接为可选（本地命令无需 API key），可选 Gemini Live、OpenAI Realtime、Ollama 或本地端侧模型（Qwen3-VL 2B + Whisper）。提供 Windows 安装包/便携版、macOS dmg、Linux AppImage，另含无头 CLI，API key 经 OS 凭证库加密，无遥测。
+基于 Electron 的桌面应用，用户通过语音或命令条控制 Windows/macOS/Linux：打开应用、搜索 YouTube/Google、点击编号控件、多步屏幕任务。本地命令离线运行无需 API key；完整视觉与语音需接入 Gemini Live、OpenAI Realtime、Ollama 或设备端 Qwen3-VL 2B + Whisper。带唤醒词、Dynamic Island 浮动条、可配置审批级别（敏感操作/逐步确认/免确认）、API 密钥 OS 级加密存储。提供安装包、便携版与 headless CLI，可从源码构建（需 Node.js 22.13+）。
 
 ## 筛选速览
 
 | 维度 | 判定 | 备注 |
 |---|---|---|
-| AI 角色 | `ai-enhanced` | 去掉 AI 部分产品仍成立 |
+| AI 角色 | `ai-native` | 本体是模型或模型工具 |
 | 许可风险 | `none` | NOASSERTION |
 | 部署形态 | `desktop` | 安装包/桌面程序 |
 | 模型依赖 | local-ok | 支持本地模型 |
@@ -20,17 +20,17 @@
 
 ## 能力要点
 
-- Hey Mitra 唤醒词与本地离线命令（Windows 本地语音识别）
-- 本地 Show numbers 模式：编号标签覆盖可点击控件，无需视觉模型
-- 可选接入 Gemini Live / OpenAI Realtime / Ollama / 端侧 Qwen3-VL 2B
-- API key 经 OS 凭证库加密，无遥测，移动鼠标自动暂停
+- 支持 Hindi、English、Hinglish 及 100+ 语言的桌面语音控制
+- 本地命令离线执行（应用启动、搜索、滚动、编号点击），无需 API key
+- 多种 AI 接入：Gemini Live、OpenAI Realtime、Ollama、设备端 Qwen3-VL 2B
+- 安全机制：最小急动曲线鼠标移动、屏幕变化校验、鼠标移动自动暂停
 
 ## 适用场景
 
-- 双手忙时用语音打开应用、搜索 YouTube/Google、输入文字
-- 印地语/Hinglish 用户以母语控制桌面
-- 通过 Ollama 或端侧模型在本地/私有环境运行屏幕控制
-- 终端自动化中用无头 CLI 执行单条指令
+- 双手离开键盘用语音操作 Windows/Mac 桌面应用
+- 用印地语或 Hinglish 命令搜索、打字、点击按钮
+- 本地模型环境下私密运行屏幕视觉代理
+- 终端自动化中用 headless CLI 执行截图等单条命令
 
 ## 场景标签
 
@@ -38,9 +38,8 @@
 
 ## 证据(README 行号)
 
-> L7: Control your desktop in **Hindi, English, or Hinglish** (plus 100+ languages). Ask Mitra to open apps, search YouTub
-> L58: 3. **Connect an AI (optional, for full screen vision & voice):**
-> L76: |**Built-in Local Commands**|No AI provider required|Offline app launching, browser searches, scrolling, tab switch
+> L7: Control your desktop in **Hindi, English, or Hinglish** (plus 100+ languages). Ask Mitra to open apps,search YouTube
+> L48: - **Sees your screen & Show numbers:** Connects to vision-capable AI models to find buttons, links, and inputs on y
 
 ## 星数曲线
 
@@ -56,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-18 · 置信度 high · 依据 README sha `fa8fe5d924d3` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-29 · 置信度 high · 依据 README sha `82f5f07f93c2` · [字段定义](../../DATASET.md)*

@@ -1,10 +1,10 @@
 # SoftCreatR/php-perplexity-ai-sdk
 
-⭐ 14 · PHP · ISC · 推送 2026-11-19 · [GitHub](https://github.com/SoftCreatR/php-perplexity-ai-sdk) · [官网](https://packagist.org/packages/softcreatr/php-perplexity-ai-sdk) · 个人维护
+⭐ 14 · PHP · ISC · 推送 2026-11-19 · [GitHub](https://github.com/SoftCreatR/php-perplexity-ai-sdk) · [官网](https://packagist.org/packages/softcreatr/php-perplexity-ai-sdk) · 组织维护
 
-**接入 Perplexity API 的 PHP SDK，覆盖 Agent/搜索/嵌入等端点**
+**为 PHP 开发者提供 Perplexity API 接入的 SDK**
 
-基于 PSR-17/PSR-18 接口的 Perplexity API PHP 客户端库，方法目录对齐 Perplexity API 参考：Agent、Search、Embeddings、Models、Orchestrator（限量预览）、Skills、Files、Batches 等。提供 SSE 流式解码（支持任意分块、CRLF/LF、[DONE]）、multipart 文件流式上传、结构化 PerplexityAIException（保留状态码、响应体、x-request-id）、可选响应包装与 ModelResponse DTO，以及独立的组织分析 API 认证。要求 PHP 8.2.35+/8.3.36+/8.4.27+/8.5.12+，依赖 PSR-17/PSR-18 实现（如 Guzzle）与 JSON 扩展，通过 composer 安装，每个 SDK 方法附示例。
+面向 Perplexity API 的轻量级 PSR-17/PSR-18 PHP 客户端库。为当前 Perplexity API 参考目录中的各端点提供 SDK 方法与示例，覆盖 Agent API、Search、Monitors、Context、Embeddings、Models、Orchestrator 等分组；支持 SSE 流式回调、multipart 文件上传（含 Skills ZIP 上传）、结构化错误（异常保留响应头与 x-request-id）以及可选的响应包装器（ModelResponse DTO、JsonResponse）。SDK 本身只依赖 PSR 接口，HTTP 客户端可替换为任何 PSR-18 实现。要求 PHP 8.2.35+ 等特定补丁版本，通过 Composer 安装。
 
 ## 筛选速览
 
@@ -20,26 +20,25 @@
 
 ## 能力要点
 
-- SSE 流式回调解码，支持任意分块、CRLF/LF、未终止帧与 [DONE]
-- multipart 上传流式传输原始字节而非 base64 编码
-- 结构化异常保留 API 错误、响应头、状态码与 x-request-id
-- 可选 ModelResponse DTO 与 JSONPayloadContract 载荷校验包装
+- 覆盖当前 Perplexity API 参考目录的端点方法（Agent/Search/Monitors/Context/Embeddings/Models/Orchestrator）
+- SSE 流式回调与 multipart 上传（不 base64 编码，流式写入临时 body）
+- 仅依赖 PSR-17/PSR-18 接口，可替换任意合规 HTTP 客户端实现
+- 可选响应包装器：ModelResponse DTO 与 JsonResponse/JSONPayloadContract 校验
 
 ## 适用场景
 
-- PHP 项目中调用 Perplexity 的 Agent API 与搜索端点
-- 为 Perplexity 组织分析 API 做单独认证集成
-- 通过 SDK 管理文件、技能与批处理任务
+- 在 PHP 项目中调用 Perplexity Agent API 生成回答
+- 通过 Embeddings 端点为文档与查询生成向量
+- 配置 Monitors 定时任务并接收 webhook 通知
 
 ## 场景标签
 
- · 领域:LLM API 客户端/开发库
+ · 领域:LLM 基础设施/API 接入
 
 ## 证据(README 行号)
 
 > L8: A lightweight PSR-17/PSR-18 client for the current Perplexity API, with
-> L27: composer require softcreatr/php-perplexity-ai-sdk guzzlehttp/guzzle
-> L234: The catalog follows the current Perplexity API reference.
+> L243: The catalog follows the current Perplexity API reference.
 
 ## 星数曲线
 
@@ -55,4 +54,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-10-31 · 置信度 high · 依据 README sha `895e8b8b6f6a` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-29 · 置信度 high · 依据 README sha `1fd66892ca11` · [字段定义](../../DATASET.md)*

@@ -1,10 +1,10 @@
 # HEGOM61ita/OffGallery
 
-⭐ 15 · Python · AGPL-3.0 · 推送 2026-12-27 · [GitHub](https://github.com/HEGOM61ita/OffGallery) · [官网](https://offgallery.app) · 个人维护 · 中文 README
+⭐ 15 · Python · AGPL-3.0 · 推送 2026-12-27 · [GitHub](https://github.com/HEGOM61ita/OffGallery) · [官网](https://offgallery.app) · 个人维护
 
-**摄影师的本地 AI 照片编目工具：离线打标、元数据与语义检索**
+**本地离线的摄影师照片 AI 编目工具，兼容 Lightroom 工作流**
 
-面向摄影师的桌面照片编目系统，全部 AI 模型本地运行、数据不出本机。核心能力：基于 SigLIP 的多语言语义搜索（自然语言查询 22000+ 张图仍可交互、可中断）、25+ RAW 格式支持、CLIP/DINOv2/BioCLIP2/LLM Vision 多模型分析、美学评分（0-10）、约 45 万物种识别、离线地理层级标注。LLM 后端可选 Ollama 或 LM Studio（插件自动发现、免重启切换）。与 Lightroom 通过 .lrcat 导入和 XMP 双向同步，兼容 Darktable/Capture One 等 XMP 标准软件。GUI、LLM 输出、标签查询三处语言独立配置（6 种语言），翻译用离线 Argostranslate。限制：首次启动需联网下载约 6.7 GB 模型，磁盘最少 14 GB；GPU 可选（NVIDIA/CUDA 或 Apple Silicon Metal），CPU 也可运行但较慢。
+面向摄影师的本地照片智能编目系统：用 SigLIP 做多语言语义搜索、视觉相似检索，LLM 视觉模型生成标签/描述/标题，BioCLIP2 识别约 45 万物种，并提供美学评分、GPS 离线地理分级与统计功能。全部模型本地运行、照片不出本机，安装后搜索无需联网。支持 19 种 RAW 格式，可导入 Lightroom .lrcat 目录并与 Lightroom、Darktable、digiKam 等软件双向同步 XMP 元数据。Windows/Linux 提供图形安装向导，macOS 用脚本安装；安装器要求至少 20 GB 可用空间（含自动标签为 25 GB）。
 
 ## 筛选速览
 
@@ -14,33 +14,32 @@
 | 许可风险 | `viral` | AGPL-3.0 |
 | 部署形态 | `desktop` | 安装包/桌面程序 |
 | 模型依赖 | local-ok | 支持本地模型 |
-| 硬件要求 | — | 无带数字的原话,不猜 |
+| 硬件要求 | `cpu-ok` | |
 | 安装摩擦 | `medium` | 含编译或系统依赖之一 |
 | 成熟度 | — | 结构信号不足 |
 
 ## 能力要点
 
-- SigLIP 多语言语义搜索，自然语言直接查询无需翻译
-- Lightroom .lrcat 导入与 XMP 双向同步，兼容 Darktable/Capture One 等
-- 多模型本地分析：CLIP/DINOv2/BioCLIP2/LLM Vision，逐模型分派 GPU/CPU
-- Windows/Linux 图形化一键安装器（含 Miniconda、模型、可选 Ollama）
+- SigLIP 多语言原生语义搜索（google/siglip-so400m），查询无需翻译
+- LLM 生成标签/描述/标题，支持 6 种界面与内容语言；Ollama 与 LM Studio 后端插件自动发现
+- BioCLIP2 物种识别（约 45 万种，7 级分类）与 DINOv2、美学/技术评分
+- 19 种 RAW 格式支持及与 Lightroom 等的 XMP 双向同步
 
 ## 适用场景
 
-- 离线给数万张 RAW 照片自动生成标签、描述与标题
-- 用自然语言（如"山间日落"）在本地照片库中检索
-- 与 Lightroom/Darktable 工作流互通，回写评分与元数据
-- 识别照片中的生物物种并自动补充地理层级信息
+- 不出本地电脑地用自然语言搜索数千张 RAW 照片
+- 为照片批量生成标签与描述并写回 XMP 供 Lightroom 使用
+- 野生动物摄影师离线识别照片中的物种并分级地理信息
 
 ## 场景标签
 
-`语义搜索` · 领域:知识与检索
+`语义搜索` `目标检测` · 领域:知识与检索
 
 ## 证据(README 行号)
 
 > L18:  Analisi semantica ed estetica delle tue foto con AI locale. Zero cloud. Zero compromessi.
-> L54: |**100% Offline**|Nessun dato lascia mai il tuo computer. Tutti i modelli AI girano localmente|
-> L90: |**Analisi AI**|CLIP · DINOv2 · BioCLIP2 · LLM Vision · Score Estetico · Score Tecnico · Geotag|
+> L96: |**Analisi AI**|CLIP · DINOv2 · BioCLIP2 · LLM Vision · Score Estetico · Score Tecnico · Geotag|
+> L97: |**Device per-modello**|Ogni modello AI assegnabile a GPU o CPU individualmente; auto-ottimizzazione con budget VRA
 
 ## 星数曲线
 
@@ -56,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-10-30 · 置信度 high · 依据 README sha `8d35ffc8516f` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-29 · 置信度 mid · 依据 README sha `aa4fe07abb55` · [字段定义](../../DATASET.md)*

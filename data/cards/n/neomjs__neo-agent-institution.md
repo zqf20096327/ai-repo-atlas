@@ -2,9 +2,9 @@
 
 ⭐ 14 · JavaScript · MIT · 推送 2026-12-27 · [GitHub](https://github.com/neomjs/neo-agent-institution) · [官网](https://neomjs.com/) · 组织维护
 
-**AI agent 团队的运营驾驶舱：查看与管控 agent 舰队**
+**为开发者提供多模型 AI 团队的运营驾驶舱与管理界面**
 
-Neo.mjs 组织的 Agent Institution 是面向操作员（operator）的 Web 应用，用于运营一支常设 AI agent 团队：展示成员名单、健康与生命周期状态、活动流、任务、记忆、邮箱与唤醒状态，支持实例/租户切换与 Overview/Focus/Review 视角，可停靠与弹出面板。生命周期控制通过 Fleet transport 连接的 neo-agent-brain 执行，UI 本身不含 Brain 实现。浏览器运行需 Git 与 Node.js 24+，另有可选 Electron 外壳；实时状态与操作需配置可达的 Brain 部署。
+Agent Institution 是 Neo.mjs 组织开源的 AI agent 团队运营应用：操作者可查看 agent 名册、健康与生命周期状态、任务、记忆、消息与唤醒状态，并通过 Fleet transport 连接的 Brain 服务执行生命周期控制。架构上依赖三个兄弟仓库：neo.mjs 引擎（固定版本包依赖）、neo-agent-brain（内存与协调运行时）、neo-agent-skills（共享工作规范）。浏览器可独立运行但无实际 fleet 状态；完整功能需配置 Brain 部署及各自的 GitHub token、MCP bearer 与 agent 身份。提供 Electron 桌面壳（可选，暂无自动更新）。
 
 ## 筛选速览
 
@@ -20,25 +20,26 @@ Neo.mjs 组织的 Agent Institution 是面向操作员（operator）的 Web 应�
 
 ## 能力要点
 
-- agent 舰队名单与健康、生命周期、唤醒状态展示
-- 记忆、邮箱、任务、活动流等操作界面
-- 基于 Neo.mjs 引擎的可停靠/弹出多窗口面板
-- 通过 Fleet transport 连接 Brain 服务执行生命周期控制
+- fleet 名册含 provider/family 身份、健康、新鲜度与生命周期状态
+- 多窗口停靠/弹出面板，基于 SharedWorker 拓扑
+- 浏览器 quickstart 需 Node.js 24+，可选 Electron 桌面壳
+- 实例/租户切换与带原因的连接状态管理
 
 ## 适用场景
 
-- 运营者监控和管理多模型 AI agent 团队的工作与状态
-- 为自有 agent 团队配置账号、凭据边界与实例切换
-- 在浏览器或 Electron 外壳中查看 agent 记忆与消息
+- 搭建自有跨模型家族的 AI 维护者团队并集中管理
+- 在驾驶舱中查看 agent 团队的健康、任务与记忆状态
+- 以人类合并门禁下运行跨家族代码评审流程
 
 ## 场景标签
 
-`LLM 可观测性` · 领域:评测与运维
+`Agent 框架` `多智能体` `代码审查` · 领域:Agent 开发
 
 ## 证据(README 行号)
 
-> L28: The **Institution** makes that team operable. Agent Institution is the application where an operator
-> L61: Lifecycle controls act through the connected Brain/Fleet service; the UI does not import or copy
+> L30: The **Institution** makes that team operable. Agent Institution is the application where an operator
+> L41: - `neomjs/neo` — **Body / Engine**: the multi-threaded application
+> L72:               ├─ operates   → neo-agent-brain over the Fleet transport
 
 ## 星数曲线
 
@@ -54,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-11-01 · 置信度 high · 依据 README sha `62b21ba80961` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-29 · 置信度 high · 依据 README sha `abc7f481f96e` · [字段定义](../../DATASET.md)*

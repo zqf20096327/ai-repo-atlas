@@ -2,9 +2,9 @@
 
 ⭐ 14 · Pascal · MIT · 推送 2026-12-24 · [GitHub](https://github.com/ikelaiah/mathlib-fp) · [官网](https://ikelaiah.github.io/mathlib-fp/) · 个人维护
 
-**Free Pascal 数值计算库：覆盖 13 个科学计算域，无第三方依赖**
+**Free Pascal 的科学统计与工程数学函数库**
 
-面向 Free Pascal 3.2.2+/Lazarus 4.8+ 的纯源码数学库，以 objfpc 模式编写，无第三方运行时依赖。涵盖 13 个领域：矩阵/线性代数、金融、统计、工程、数值方法、概率、组合、优化、时间序列（ARIMA、Kalman）、机器学习（PLS 回归、聚类/PCA/LDA/森林）、几何与模型持久化。安装方式为 git clone 或下载源码包后将 src/ 加入 FPC 单元路径编译，无包管理器安装步骤。提供 52 个可运行示例与自动化测试套件。
+面向 Free Pascal 3.2.2+ 的数值计算库，以单元（unit）形式提供 13 个领域：矩阵代数、统计推断、概率、组合、优化（LP/QP/SOCP）、常微分方程、时间序列（ARIMA/Kalman 滤波）、金融计算、信号处理、几何，以及包含 PLS 回归、聚类、PCA/LDA、随机森林的 MLLib。无第三方运行时依赖，按需引用单个单元；源码直接加入编译单元路径即可使用，另提供 53 个可运行示例、Lazarus 包与离线文档。
 
 ## 筛选速览
 
@@ -20,21 +20,20 @@
 
 ## 能力要点
 
-- 13 个独立可用的数学领域单元族
-- 无第三方运行时依赖，仅需 FPC 3.2.2+
-- MLLib 提供 PLS 回归、聚类/PCA/LDA/森林等
-- InterchangeLib 支持拟合模型的版本化保存/加载与回放
-- 52 个带注释的可运行示例
+- 13 个领域单元可独立使用，无第三方运行时依赖
+- MLLib 提供 PLS 回归、分类、聚类、PCA/LDA、森林与精确近邻
+- TimeSeriesLib 含 ARIMA、异常检测与多变量 Kalman 滤波
+- 53 个带注释的可运行示例与自动化测试套件
 
 ## 适用场景
 
-- 在 Free Pascal 项目中做矩阵运算、解方程与统计分析
-- 构建金融计算（NPV/IRR、期权）与工程单位换算功能
-- 在 Lazarus 应用中嵌入回归、聚类等机器学习与时间序列预测
+- 在 Lazarus/FPC 项目中做矩阵运算与方程求解
+- 为传感器数据做 Kalman 滤波与异常检测
+- 在无外部依赖约束环境下做统计与优化计算
 
 ## 场景标签
 
- · 领域:科学计算/数值库
+ · 领域:科学计算/开发库
 
 ## 证据(README 行号)
 
@@ -55,4 +54,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-11-01 · 置信度 high · 依据 README sha `283eb1edf77b` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-29 · 置信度 high · 依据 README sha `c2bd375cdcba` · [字段定义](../../DATASET.md)*

@@ -2,9 +2,9 @@
 
 ⭐ 14 · Go · MIT · 推送 2026-12-24 · [GitHub](https://github.com/eladser/mtop) · 个人维护
 
-**本地 LLM 服务的终端监控器：查看模型、VRAM、请求与 tok/s**
+**本地 LLM 终端监控器：显示模型、VRAM 与实时请求吞吐**
 
-面向本地运行模型服务器（Ollama、llama.cpp、LM Studio、vLLM、llama-swap、Lemonade、SGLang）的 TUI 监控工具，用 Go 编写。显示已加载模型及其 VRAM 占用、GPU 状态与流式请求的 tok/s；通过本地直通代理读取响应流提取逐请求数据；支持手动卸载模型、自动清理逾期未卸载的闲置模型、多模型 tok/s 对比、GPU 功耗与能效估算，并可输出 Prometheus 格式 /metrics 供 Grafana 读取。无遥测，仅与本地服务器通信。
+Go 编写的 TUI 工具，聚合本地推理服务器（Ollama、llama.cpp、LM Studio、vLLM、llama-swap、Lemonade、SGLang）的状态：已加载模型、VRAM 占用、GPU 指标及流式请求的 tok/s、首 token 时间。通过本地直通代理读取流式响应中的每请求数据，并以文字给出慢速原因（CPU offload、context 满、排队）。附 `mtop agent` 对模型做 14 个编码任务评测、`mtop compare` 对比模型速度、Prometheus /metrics 与 Grafana 面板、强制卸载模型等功能。面向本地跑 LLM 的用户，安装走 brew/scoop/winget/go install。
 
 ## 筛选速览
 
@@ -20,26 +20,27 @@
 
 ## 能力要点
 
-- TUI 实时展示模型、VRAM、GPU 与请求流 tok/s
-- 本地直通代理读取响应流，提供逐请求计时数据
-- 手动/自动卸载模型与慢速原因诊断（CPU offload、context 满、排队）
-- mtop compare 对比多个模型的 tok/s，支持 Prometheus /metrics 输出
+- 单终端窗口聚合多家本地推理服务器的模型、VRAM 与 GPU 状态
+- 本地直通代理读取流式请求的 tok/s、首 token 时间与工具调用循环
+- 按模型层级与空闲 VRAM 估算还能装下的 context 长度
+- mtop agent 提供沙盒化编码任务评测并输出对比表格
 
 ## 适用场景
 
-- 监控本地跑的 Ollama/llama.cpp 等服务的 GPU 占用与请求
-- 排查模型为什么慢：溢出到 CPU、上下文满、请求排队
-- 清理 Ollama 未按期卸载的闲置模型释放 VRAM
-- 对比几个模型在同一 GPU 上的生成速度
+- 排查本地模型为什么慢（CPU offload、context 满、请求排队)
+- 监控 homelab 上多台 Ollama 实例与流式请求吞吐
+- 评测本地模型能否在自己的 GPU 上胜任 coding agent 任务
+- 通过 Prometheus/Grafana 长期记录推理指标与能耗
 
 ## 场景标签
 
-`LLM 可观测性` · 领域:评测与运维
+`LLM 可观测性` `模型评测` · 领域:评测与运维
 
 ## 证据(README 行号)
 
 > L1: mtop - htop for your local AI
 > L9: One terminal window for whatever you're running locally (Ollama, llama.cpp, LM Studio, vLLM, llama-swap, Lemonade, S
+> L39: Most local servers don't expose per-request numbers anywhere. The data only exists in the response stream as it str
 
 ## 星数曲线
 
@@ -55,4 +56,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-11-18 · 置信度 high · 依据 README sha `4e263095bd29` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-29 · 置信度 high · 依据 README sha `cd694884216f` · [字段定义](../../DATASET.md)*

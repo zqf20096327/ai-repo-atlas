@@ -2,9 +2,9 @@
 
 ⭐ 14 · Python · Apache-2.0 · 推送 2026-12-05 · [GitHub](https://github.com/Kaspler/wavescribe) · [官网](https://wavescribe.org) · 个人维护
 
-**给需要收听广播的用户：离线转写翻译电台内容并可告警**
+**在本地转录并翻译广播电台内容，供听障、跨语言与 OSINT 用户使用**
 
-运行在 Apple Silicon Mac 上的本地语音工具：同时跟随多个电台（互联网电台或经 RTL-SDR 接收器的 FM 等），将语音转写为文本并翻译，全部内容可搜索；支持关键词、正则与自然语言规则的告警，可通过 webhook、JSON feed 与 MCP server 供自动化系统或 AI agent 使用。全部处理在本机完成，无云服务与账号。为早期 alpha，作者声明不可作为安全系统。
+一款 macOS（Apple Silicon）应用，通过 SDR 接收器或互联网电台接收 FM/网络广播，用本地模型做语音识别与翻译，可同时处理多个电台并按关键词或自然语言规则触发警报；文本与音频存于本地 SQLite，支持搜索、Ask 问答与摘要。通过 MCP 服务器、CLI（JSON 输出）和 HTTP API 供 AI agent 与其他程序读取。处于早期 alpha，未签名需绕过 macOS 首次打开提示，明确声明不可作为安全系统使用。
 
 ## 筛选速览
 
@@ -12,7 +12,7 @@
 |---|---|---|
 | AI 角色 | `ai-native` | 本体是模型或模型工具 |
 | 许可风险 | `permissive` | Apache-2.0 |
-| 部署形态 | `None` |  |
+| 部署形态 | `desktop` | 安装包/桌面程序 |
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |
 | 安装摩擦 | `medium` | 含编译或系统依赖之一 |
@@ -20,17 +20,17 @@
 
 ## 能力要点
 
-- 多电台同时转写与翻译，25 种欧洲语言（默认模型）
-- 关键词、regex 与 LLM 规则三类告警，支持 webhook 与 macOS 通知
-- MCP server 与 /feed/v1 文本feed 供 agent 与其他程序读取
-- FM 频段扫描、RDS 站名识别与频谱调谐
+- 本地运行语音识别与翻译，25 种欧洲语言（Whisper 约 100 种），配 SDR 接收器可完全离线
+- MCP 服务器、CLI 与 HTTP API 让 AI agent 搜索、提问、摘要并接收警报
+- 多电台同时转录，关键词规则与自然语言规则警报（ntfy、webhook、Meshtastic）
+- 本地 SQLite 全文搜索，原文与译文均可检索、回放
 
 ## 适用场景
 
-- 不懂当地语言时阅读本地新闻与官方广播并收到告警
-- 记者或 OSINT 分析员跟踪多语言电台并检索问答
-- 为聋哑及听障人士以文字逐句呈现电台内容
-- 无网络环境下（船只/露营）依靠接收器离线收听转写
+- 不懂当地语言时阅读本地电台的新闻与公告
+- 听障人士逐句阅读电台广播内容
+- 记者与 OSINT 分析员多语言跟踪并检索大量电台
+- 断网或灾害场景下用接收器离线获取广播信息
 
 ## 场景标签
 
@@ -38,9 +38,9 @@
 
 ## 证据(README 行号)
 
-> L6: and with FM and other radio through an inexpensive RTL-SDR receiver. Everything runs on your Mac,
-> L14: Early alpha, for macOS on Apple Silicon.
-> L145: - Transcribes speech in 25 European
+> L3: **Wavescribe transcribes and translates FM and internet radio locally, on your own computer.** For
+> L5: (SDR), and runs speech-to-text and translation with local models, for several stations at once. When
+> L57: - **An MCP server**, `wavescribe mcp`, offers the API's operations as tools. With a `read` token
 
 ## 星数曲线
 
@@ -56,4 +56,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-11-28 · 置信度 high · 依据 README sha `843c9ece4a23` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-29 · 置信度 high · 依据 README sha `5bb9e5191880` · [字段定义](../../DATASET.md)*

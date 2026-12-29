@@ -2,9 +2,9 @@
 
 ⭐ 15 · TypeScript · AGPL-3.0 · 推送 2026-12-25 · [GitHub](https://github.com/hanishrao/context-kit) · [官网](https://ck.collectiveai.tools) · 个人维护
 
-**为开发技术栈生成 AI 助手配置文件与 ADR 的 Web 工具**
+**扫描仓库并校验/修复 agent 上下文文件的开发者 CLI 工具**
 
-面向使用 AI 编程助手的开发者：在网页上选择所用技术栈与助手（Claude Code、Cursor、Windsurf、GitHub Copilot、Gemini CLI），下载 zip 包，内含主配置文件（CLAUDE.md、.cursorrules 等）、每工具的技能文件、预写好的架构决策记录（ADR）、.env.example 与 /plan、/adr 等 slash 命令文件。也可用 README 提供的提示词或手动步骤为既有项目生成。本地开发用 npm，AGPL-3.0 许可。
+读取仓库 manifest 与 lockfile，对 AGENTS.md/CLAUDE.md/Cursor rules 做确定性校验：输出 0-100 评分、过期版本/冲突命令/密钥泄漏等 findings，以 diff 形式预览并应用修复，生成带校验脚本的 setup 包，并经 GitHub Action 在 CI 中检测漂移。核心机制是确定性的 manifest 比对，README 声明不调用 LLM、不执行仓库命令；支持 JS/TS、Python、Go、Rust、Java、PHP、Ruby 七种生态与 monorepo。
 
 ## 筛选速览
 
@@ -20,26 +20,27 @@
 
 ## 能力要点
 
-- 按所选技术栈与助手生成主配置文件、技能文件与 ADR
-- 生成 /plan、/adr、/architecture、/code-review 等 slash 命令文件
-- /architecture 命令可重复运行以更新 ARCHITECTURE.md
-- 提供即贴提示词与手动分步设置两种替代路径
+- 基于 manifest 的确定性 doctor 评分与 red/green diff 修复预览
+- GitHub Action 在每个 PR 上发布评分并在漂移时使 CI 失败
+- 从 lockfile 读取精确版本，覆盖 7 种语言生态与 monorepo 子包
+- 10 个自带权限与 token 成本声明的 skills 清单
 
 ## 适用场景
 
-- 为新项目快速生成 AI 助手的上下文配置
-- 为既有代码库补齐 AI 配置文件与架构决策记录
-- 让团队通过 ADR 保留技术选型的决策上下文
+- 升级依赖后让 agent 上下文文件同步保持准确
+- 为 Claude Code/Cursor 生成基于本仓库真实命令的 AGENTS.md
+- 在 CI 中拦截上下文文件与 manifest 的漂移
+- 审计上下文文件中的过期命令与泄漏密钥
 
 ## 场景标签
 
-`提示工程` · 领域:Agent 开发
+ · 领域:开发者工具/AI agent 工作流
 
 ## 证据(README 行号)
 
-> L9: > Generate AI context for your dev stack — works with Claude Code, Cursor, Windsurf, GitHub Copilot, Gemini CLI, or 
-> L11: Pick your tools. Pick your AI assistant. Download a zip with:
-> L23: # 1. Go to context-kit, pick your stack and assistant, download the zip
+> L15: context-kit scans your real repo, doctors your existing agent context (`AGENTS.md` / `CLAUDE.md` / Cursor rules), s
+> L42: Agent context files rot silently. Versions move, scripts get renamed, commands disappear — and your agent confident
+> L115: Zero dependencies, Node ≥ 18, `--dir` / `--json` supported. Or add the Action and context can never silently go st
 
 ## 星数曲线
 
@@ -55,4 +56,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-10-30 · 置信度 high · 依据 README sha `1d6b645fd75c` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-29 · 置信度 high · 依据 README sha `a8480e410d0a` · [字段定义](../../DATASET.md)*

@@ -2,9 +2,9 @@
 
 ⭐ 15 · JavaScript · NOASSERTION · 推送 2026-12-27 · [GitHub](https://github.com/EthanSK/agent-bridge) · [官网](https://ethansk.github.io/agent-bridge/) · 个人维护
 
-**让多台机器上的 AI agent 会话通过 SSH 互通消息**
+**让多台机器上运行的 AI agent 会话通过 SSH 互发任务**
 
-agent-bridge 让运行中的 agent harness 会话（Claude Code、OpenClaw、Codex 等）跨机器点对点通信：通过 SSH 与本地 inbox 投递消息，无云端中继，配置、密钥与日志都留在用户自己的机器上。提供 MCP 工具（bridge_*）与各 harness 的 channel 插件，支持具名路由、远程 shell 诊断、macOS 通知推送，以及全机队共享的 learnings 上下文库（append-only NDJSON，SSH 复制、离线后双向 sync）。传输面仅依赖 bash/ssh 与 Node，明确不使用 Docker。
+agent-bridge 通过 SSH 与本地收件箱连接不同机器上正在运行的 AI agent harness 会话，支持推送任务并接收回复、显式按 persona/别名路由、跨机 shell 命令诊断，以及全网共享的 learnings 知识库（P2P 复制）。传输层仅为 bash/ssh 加 Node 的 MCP/channel 插件，无中心服务器或云中继，配置、密钥与日志均在本机。Claude Code 与 OpenClaw 已端到端验证，Codex 4.10.0+ 双向支持，Gemini CLI/Aider 仅提供手动轮询脚手架。macOS 提供 Apple silicon 签名应用（13.5+），含菜单栏仪表盘。
 
 ## 筛选速览
 
@@ -20,26 +20,26 @@ agent-bridge 让运行中的 agent harness 会话（Claude Code、OpenClaw、Cod
 
 ## 能力要点
 
-- 基于 SSH 的点对点通信，无中心服务器与云中继
-- MCP 共享工具（bridge_*）+ 各 harness 专属 channel 插件
-- 机队级共享 learnings 库：本地全量副本、SSH 推送、离线双向同步与按 id 去重
-- 支持 Claude Code、OpenClaw 端到端测试，Codex 4.10.0+ 一等端点
+- 基于 SSH 的点对点 agent 间消息推送，无云中继
+- 统一 MCP bridge_* 工具跨 harness 共享（Claude Code/OpenClaw/Codex）
+- fleet 级共享 learnings 存储，各机器 agent 可检索与写入
+- macOS 菜单栏应用：配对设备、投递与命令历史、收件箱状态查看
 
 ## 适用场景
 
-- 把任务推送给另一台笔记本上正在运行的 agent 并获得上下文内回复
-- 让常驻台式机执行诊断、查看日志或跑测试
-- 多台机器上的 agent 共享排障经验与修复配方
+- 把任务推给另一台笔记本上正在运行的 agent 并在其上下文中得到回复
+- 让常开的桌面机执行诊断、查看日志与一次性排障
+- 多台机器上的不同 harness 会话协调工作而不需人工复制粘贴
 
 ## 场景标签
 
-`多智能体` · 领域:Agent 开发
+`Agent 框架` `多智能体` · 领域:Agent 开发
 
 ## 证据(README 行号)
 
 > L5: agent-bridge connects running AI agent harness sessions across your own computers using SSH and local inboxes. Send 
 > L15: - **Works across harnesses** — Claude Code and OpenClaw are tested end-to-end, with the same bridge tools shared th
-> L70: - **Small transport surface** -- just bash/ssh for pairing and delivery, plus Node for the MCP/channel plugins; no 
+> L140: - **Small transport surface** -- just bash/ssh for pairing and delivery, plus Node for the MCP/channel plugins; no
 
 ## 星数曲线
 
@@ -55,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-11-18 · 置信度 high · 依据 README sha `5c0f6206ca6b` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-29 · 置信度 high · 依据 README sha `9d9d7e5b7bbb` · [字段定义](../../DATASET.md)*

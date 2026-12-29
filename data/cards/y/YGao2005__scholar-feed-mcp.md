@@ -2,9 +2,9 @@
 
 ⭐ 15 · TypeScript · MIT · 推送 2026-12-27 · [GitHub](https://github.com/YGao2005/scholar-feed-mcp) · [官网](https://www.scholarfeed.org) · 个人维护
 
-**MCP 论文检索服务器：60万+ CS/AI 论文搜索与引文图谱**
+**面向 LLM 用户的 CS/AI 论文检索 MCP 服务器：排名、引文图谱与全文**
 
-面向 Claude Code、Cursor 等任意 MCP 客户端的 stdio 服务器，提供 27 个工具：语义/关键词论文搜索（按相关性、被引数、趋势排序）、引文图谱（2200万+ 边、正向/反向溯源）、按章节读全文、BibTeX 导出、作者发现、领域定向报告、方法过时检查等。索引 60 万+ arXiv CS/AI 论文，每日更新，每篇含 LLM 生成的摘要与新颖度评分（0-1）。匿名可用（200 次/月），免费 key 提升至 500 次/月并解锁收藏夹、监控等账户功能；embed_text 与 find_gaps 为 Pro 专属。npx 一条命令安装，自动检测客户端写配置。
+以 MCP 服务器形式提供论文检索服务：收录 600k+ CS/AI/ML arXiv 论文并每日更新，支持按相关性、引用数、引用速度排序，提供 1100 万+ 边的引文图谱正向/反向追溯、按节读取全文、BibTeX 导出、768 维 Gemini 文本嵌入，共 28 个工具；另含保存/收藏/订阅监视等需 API key 的账户功能。本地经 npx 运行 stdio 服务器，或直接使用托管 URL；匿名额度 200 次/月，免费 key 500 次/月。
 
 ## 筛选速览
 
@@ -20,27 +20,27 @@
 
 ## 能力要点
 
-- 27 个工具：搜索、引文图谱、分章节全文、BibTeX、作者图谱、领域定向
-- 600k+ CS/AI 论文索引，每日更新，附 LLM 新颖度评分
-- 匿名可用（200 次/月），标准 stdio MCP 协议适配多种客户端
-- API key 解锁收藏夹、集合、每日评估的 saved search 与缺口分析
+- 28 个 MCP 工具：搜索、详情、引文图、全文、嵌入、账户库
+- 600k+ 论文每日更新，含 LLM 生成的摘要与新颖度评分
+- 引文图谱双向追溯与 check_drift 方法淘汰检查
+- 提供托管 Streamable HTTP 端点，无需安装即可接入
 
 ## 适用场景
 
-- 在 Claude Code/Cursor 里直接做文献综述与相似论文发现
-- 追踪某方向每周趋势与新增论文（watches 每日评估）
-- 通过引文图谱回溯某篇论文的方法源头
-- 按新颖度阈值过滤出领域内的实质性新工作
+- 在 Claude Code 或 Cursor 中检索并综述某方向近期论文
+- 从一篇 arXiv 论文出发追溯引文脉络并导出 BibTeX
+- 监视某研究领域每周新论文趋势
+- 为研究项目建立论文收藏与每日邮件摘要
 
 ## 场景标签
 
-`科研工具` `语义搜索` · 领域:知识与检索
+`语义搜索` `科研工具` · 领域:知识与检索
 
 ## 证据(README 行号)
 
-> L11: Research paper search with ranking and citation tracking, for LLM engineering and academic research, without leavin
-> L136: Scholar Feed is a standard stdio MCP server, so any other MCP-compatible client works with the standard block too.
-> L138: ## Available Tools (27)
+> L3: # Scholar Feed MCP Server
+> L10: Research paper search with ranking and citation tracking, for LLM engineering and academic research, without leavin
+> L151: Scholar Feed is a standard stdio MCP server, so any other MCP-compatible client works with the standard block too.
 
 ## 星数曲线
 
@@ -56,4 +56,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-10-31 · 置信度 high · 依据 README sha `0486a3863158` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-29 · 置信度 high · 依据 README sha `39167ec5f785` · [字段定义](../../DATASET.md)*

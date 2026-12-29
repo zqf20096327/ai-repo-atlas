@@ -1,10 +1,10 @@
 # sonjari/sonjari
 
-⭐ 14 · Python · Apache-2.0 · 推送 2026-12-22 · [GitHub](https://github.com/sonjari/sonjari) · [官网](https://sonjari.com) · 个人维护
+⭐ 14 · Python · Apache-2.0 · 推送 2026-12-22 · [GitHub](https://github.com/sonjari/sonjari) · [官网](https://sonjari.com) · 组织维护
 
-**Windows 本地 GPU 上运行的 AI 代理：浏览器研究与文档产出**
+**让 Claude 等 AI 把任务交到本机执行，本地 AI 代理**
 
-面向 Windows 用户的开源本地 AI 代理：在用户 GPU 上通过 Ollama 运行本地模型，操作用户已登录的 Chrome 完成网页浏览、数据读取并生成 Excel/Word 文件等任务。每个任务留下步骤、来源与结果出处，未获工具返回的数字会被标记，发送/支付等不可逆操作需用户审批。可作为 MCP 服务器接入 Claude Code、Codex、Cursor 等宿主，承接繁重阅读任务并只返回结果与凭据；也支持通过 Discord 从手机下发任务。限制：仅支持 Windows 与 NVIDIA GPU，速度慢于云端 AI。
+面向 Windows 与 Mac 的本地执行型子代理：通过 MCP 接收 Claude Code、Codex、Cursor 等主 AI 交来的整段任务，在本机的 Chrome、文件与显卡上完成并只回传结果、来源与操作回执，以节省主 AI 的上下文与用量额度。首次启动自动测量硬件并挑选合适的本地模型；浏览器操作在用户登录的 Chrome 内进行，遇登录、CAPTCHA、支付会交还人工。附加 3D/视频/歌曲等 Packs，部分采用 PolyForm 非商业许可，应用本体为 Apache-2.0。
 
 ## 筛选速览
 
@@ -20,27 +20,27 @@
 
 ## 能力要点
 
-- 在用户已登录的 Chrome 中执行浏览任务，遇到登录/CAPTCHA/支付停下交还用户
-- MCP 接口（sonjari_task）供 Claude Code/Codex/Cursor 委托本地阅读任务
-- 首次启动向导测量硬件并自动选择、下载适配的本地模型（4B/9B/27B）
-- 结果溯源：保留读取页面出处，标记无依据数字，不可逆操作需审批
+- 经 MCP 接收 Claude Code/Codex/Cursor 等 7 种主 AI 的整段任务，仅回传结果与来源
+- 在本机登录的 Chrome 中执行页面操作，遇登录/CAPTCHA/支付交还人工
+- 首次启动向导自动测量硬件并挑选模型与上下文大小
+- Packs 提供绘图转 3D 模型与打印文件、视频草剪、歌曲候选等本机生成
 
 ## 适用场景
 
-- 让本地代理自动整理网页信息并输出 Excel 表格
-- 把繁重的多页阅读任务从 Claude Code 委托给本地 GPU 执行
-- 通过家里电脑的 Discord 机器人远程下达任务并收取结果
-- 长时间编码会话后恢复被压缩丢失的决策上下文
+- 让 Claude Code 把读网页/翻页的慢任务交到家里电脑执行，省下订阅用量
+- 在本机浏览器中自动完成需要登录态的网页操作
+- 由一句话生成 3D 模型与 3D 打印文件
+- 在家通过 Discord 机器人给电脑派任务，审批留在本机
 
 ## 场景标签
 
-`浏览器自动化` `AI 助手` · 领域:效率与自动化
+`浏览器自动化` · 领域:效率与自动化
 
 ## 证据(README 行号)
 
-> L3:  An AI coworker that works in your own browser.
-> L30: One sentence in, an Excel file out. Sonjari opens GitHub Trending, reads the top three Python repositories and save
-> L51: Claude Code hands the research to Sonjari over MCP. Sonjari reads the release page on this PC and only the answer, 
+> L36:  Takes work from the AI you already use Claude Code, Claude Desktop, Codex, Cursor, Hermes, Gemini CLI and Antigrav
+> L83: The app installs in a few minutes. On first launch it picks a model that fits your machine and downloads it — sever
+> L125: The 3D, video and song packs are under PolyForm Noncommercial or PolyForm Small Business 1.0.0,
 
 ## 星数曲线
 
@@ -56,4 +56,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-11-21 · 置信度 high · 依据 README sha `58ec489bedc3` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-29 · 置信度 mid · 依据 README sha `f5be3a5fe5ab` · [字段定义](../../DATASET.md)*

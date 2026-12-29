@@ -1,10 +1,10 @@
 # KyaniteLabs/qwen38-27b-strix-halo
 
-⭐ 15 · Python · MIT · 推送 2026-12-11 · [GitHub](https://github.com/KyaniteLabs/qwen38-27b-strix-halo) · [官网](https://kyanitelabs.tech/blog/qwen-27b-strix-halo-complete) · 组织维护
+⭐ 15 · Python · MIT · 推送 2026-12-11 · [GitHub](https://github.com/KyaniteLabs/qwen38-27b-strix-halo) · [官网](https://kyanitelabs.tech/blog/qwen-27b-strix-halo-complete) · 个人维护
 
-**在 AMD Strix Halo 上运行 Qwen3.8-27B 的实测调优配置仓库**
+**AMD Strix Halo 上运行 Qwen3.8-27B 的调优服务配置与测量记录**
 
-面向本地推理运维者的配置与测量档案：给出在 Ryzen AI Max+ 395（Radeon 8060S，统一 LPDDR5X 64GB）上用 llama.cpp 服务 Qwen3.8-27B 的冻结配置（UD-Q4_K_XL 量化、262k 上下文、q4_0 KV cache、MTP+ngram 投机解码），并附完整测量方法：量化梯度对比、needle 检索、GSM8K 配对门控、time-per-task 工具与负面结果文档。提供环境脚本、ini 配置、bench 套件与启动命令。局限：结论绑定单一硬件与该模型。
+面向 AMD Strix Halo（Ryzen AI Max+ 395）的 llama.cpp 服务配置仓库：提供权重量化、KV cache 4-bit、262k 上下文、MTP+ngram 投机解码等冻结参数，附启动脚本、ROCm/HIP 环境文件、agent 前缀文档及基准测试套件（吞吐、GSM8K、needle 检索、time-per-task 电池）。README 以预注册门槛记录各配置的测量过程与负面结果，标注测量口径修正。限定于该 APU 硬件与该模型，需要自备 GGUF 权重与 llama.cpp b10435+ 运行时。
 
 ## 筛选速览
 
@@ -20,26 +20,26 @@
 
 ## 能力要点
 
-- 冻结配置：UD-Q4_K_XL @ 262,144 ctx，K+V q4_0 KV
-- 含 bench 套件：吞吐、质量、TTFT、深上下文 needle、time-per-task 工具
-- 负面结果文档（docs/findings.md）与预注册门控流程
-- 投机解码参数扫描：MTP n12 + ngram-mod 为该芯片模式
+- 冻结的最优服务配置：UD-Q4_K_XL、262,144 上下文、K+V q4_0 KV cache
+- MTP + ngram-mod 投机解码的完整 flag 组合与参数扫描记录
+- 262k 窗口下 needle 精确检索与视觉修复的验证记录
+- bench 套件与 time-per-task 测量工具随仓库提供
 
 ## 适用场景
 
-- 在 Strix Halo 同类 APU 上复现 27B 模型长上下文服务配置
-- 参考量化/KV cache 投机解码的实测取舍数据做选型
-- 用附带 bench 工具跑自己的 time-per-task 与质量门控
+- 在 Strix Halo APU 上按给定配置本地部署 Qwen3.8-27B
+- 复现或扩展该硬件上的推理吞吐与检索质量测试
+- 参考投机解码与 KV 量化参数的 A/B 实验方法
 
 ## 场景标签
 
- · 领域:本地 LLM 推理/硬件调优
+`模型评测` `推理引擎` · 领域:评测与运维
 
 ## 证据(README 行号)
 
-> L10: Fully measured configuration for serving **Qwen3.8-27B** (Apache-2.0, released 2026-08-14)
-> L12: **llama.cpp** — speculation-stacked to the practical frontier of this silicon.
-> L139: llama-server -m Qwen3.8-27B-UD-Q4_K_XL.gguf -ngl 99 -c 98304 \
+> L1: # Qwen3.8-27B on Strix Halo — tuned serving profile
+> L11: on **AMD Strix Halo** (Ryzen AI Max+ 395, Radeon 8060S, unified LPDDR5X, GTT 64GB) with
+> L145: 2. Serve with `components/qwen38-27b-halo-mtp.ini` flags on llama.cpp **b10435+**:
 
 ## 星数曲线
 
@@ -55,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-10-31 · 置信度 high · 依据 README sha `928f6090fc1d` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-29 · 置信度 high · 依据 README sha `8c49e53b62bb` · [字段定义](../../DATASET.md)*

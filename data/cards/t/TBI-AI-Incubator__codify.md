@@ -2,43 +2,43 @@
 
 ⭐ 16 · Python · Apache-2.0 · 推送 2026-12-23 · [GitHub](https://github.com/TBI-AI-Incubator/codify) · [官网](https://codify.centreai.global) · 组织维护
 
-**将法律文本转换为 Akoma Ntoso 结构化 XML 的文档处理工具**
+**把国家法规扫描件转成 Akoma Ntoso 结构化 XML 的流水线工具**
 
-Codify Core 接收 PDF、文本与已有 Akoma Ntoso XML，经 OCR/转录与锚点驱动的结构化处理，生成可检索、可比较的结构化法律文档，输出包含提取文本、覆盖统计与校验结果。提供 Python 库、CLI、本地 Web 应用、REST API 与 MCP 服务器五种接口。基于规则的锚点检测无需模型调用，条款文本填充需配置 OpenAI 兼容端点（示例用 Gemini）。存储与搜索依赖 PostgreSQL（pgvector/pg_textsearch），本地服务无内置鉴权，输出未逐次对完整 OASIS schema 校验，需人工复核。
+Codify 将一国立法文本转为结构化、可引用、机器可读的法律数据：读取扫描公报、PDF、纯文本和出版商 XML，输出 OASIS Akoma Ntoso XML 标准，并通过命令行、HTTP API、面向 AI agent 的 MCP 服务器和本地 Web 应用提供存储、检索与比对。按辖区配置的规则识别法律结构并生成条款标识符；扫描页需用户自选的视觉模型转录，每次运行保留证据（页面图像、转录文本、判定与评分）供人工核对。开源源码核心以 codify-core 发布于 PyPI（Apache 2.0），另有托管版 Codify Platform。
 
 ## 筛选速览
 
 | 维度 | 判定 | 备注 |
 |---|---|---|
-| AI 角色 | `ai-ecosystem` | LLM/agent 周边工具 |
+| AI 角色 | `ai-native` | 本体是模型或模型工具 |
 | 许可风险 | `permissive` | Apache-2.0 |
-| 部署形态 | `self-host` | docker 或自建部署 |
+| 部署形态 | `library` | 以包/库形式分发 |
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |
 | 安装摩擦 | `low` | 无编译、无系统依赖或容器化 |
-| 成熟度 | — | 结构信号不足 |
+| 成熟度 | `idea` | |
 
 ## 能力要点
 
-- 锚点驱动的结构检测，文本类文件可无模型调用离线扫描
-- 输出 Akoma Ntoso 3.0 XML 及校验发现、覆盖统计与来源保留
-- Python/CLI/Web 应用/REST/MCP 五种使用接口
-- 按辖区配置规则定义文档结构与编号模式
+- 支持扫描公报、PDF、纯文本、出版商 XML 多种输入，输出 Akoma Ntoso XML
+- 按辖区配置规则自动识别法律结构并生成条款标识符
+- 每次运行保留页面图像、转录文本与判定等证据以供核对
+- 同时提供 CLI、HTTP API、MCP 服务器与本地 Web 应用四种访问方式
 
 ## 适用场景
 
-- 把成文法 PDF 转成结构化 Akoma Ntoso XML 供程序使用
-- 按条款检索法律条文并与另一文档比较
-- 为 agent 提供已存储法律条文的 MCP 访问
+- 把纸质公报中的法律扫描件整理成结构化法律数据库
+- 为法律文本建立可引用的条款标识与检索服务
+- 通过 MCP 服务器让 AI agent 读取结构化法规
 
 ## 场景标签
 
-`文档解析` `OCR` · 领域:知识与检索
+`OCR` `文档解析` · 领域:知识与检索
 
 ## 证据(README 行号)
 
-> L9: Codify Core converts legal documents into structured data that you can inspect,
-> L22: Use Codify Core through Python, the command line, a local web app, REST or MCP.
+> L15: an identifier built from its place in the law. A model you choose reads scanned pages,
+> L53: - Scanned pages need a vision-capable model behind an OpenAI-compatible endpoint; there
 
 ## 星数曲线
 
@@ -54,4 +54,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-11-01 · 置信度 high · 依据 README sha `1e1956650fe9` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-29 · 置信度 high · 依据 README sha `0192f8ea39c5` · [字段定义](../../DATASET.md)*

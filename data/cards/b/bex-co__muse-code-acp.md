@@ -1,10 +1,10 @@
 # bex-co/muse-code-acp
 
-⭐ 15 · TypeScript · Apache-2.0 · 推送 2026-12-15 · [GitHub](https://github.com/bex-co/muse-code-acp) · 个人维护
+⭐ 15 · TypeScript · Apache-2.0 · 推送 2026-12-15 · [GitHub](https://github.com/bex-co/muse-code-acp) · 组织维护
 
-**将 Muse Code 接入 Zed 等 ACP 编辑器的非官方适配器**
+**让 Meta Muse Code 接入 Zed 等 ACP 编辑器的适配器**
 
-基于 TypeScript/Node 22+ 的命令行适配器，通过 ACP over stdio 把 Meta 的 Muse Code 编码代理连接到 Zed、VS Code（ACP 扩展）等 Agent Client Protocol 客户端。底层使用官方 Muse SDK（固定版本）与 muse serve（MSP）通信，提供流式回复、工具调用、会话列表/恢复/fork、Default/Read-only/Plan 模式、MCP 服务器、斜杠命令（/plan、/review、/goal 等）与权限审批路由。面向在编辑器内使用 Muse 的开发者；需另行安装 Muse 1.1.1 并通过浏览器登录或 META_API_KEY 认证。README 明确列出未实现的功能（reasoning 摘要、原生会话删除等）。
+非官方 ACP 适配器，通过 Agent Client Protocol over stdio 将 Muse Code 编码代理接入 Zed、VS Code 等 ACP 客户端。基于官方 Muse SDK，转换消息与工具调用为 ACP 更新、路由权限请求；支持流式输出、Default/Read-only/Plan 三种模式、会话列表/恢复/分叉、MCP 服务器接入、skills 斜杠命令与目标管理。Muse 需单独安装（验证版本 1.1.1-R2514.1，可用 MUSE_CODE_EXECUTABLE 指定），认证走浏览器登录或 META_API_KEY。部分 ACP 与 Muse 功能未实现，可用性取决于所用的 ACP 客户端。
 
 ## 筛选速览
 
@@ -20,16 +20,16 @@
 
 ## 能力要点
 
-- 通过 ACP over stdio 将 Muse Code 接入 Zed/VS Code 等 ACP 编辑器
-- 会话管理：分页列表、完整历史加载、无重放恢复、原生 fork
-- 客户端提供的 MCP 服务器（stdio + HTTP）与多阶段权限审批路由
-- Default/Read-only/Plan 三种模式与 /plan、/review、/goal 等斜杠命令
+- 将 Muse Code 的流式回复、工具调用与 diff 渲染进 ACP 编辑器
+- Default/Read-only/Plan 三模式，权限请求路由到客户端且取消即失败关闭
+- 会话管理：分页列表、完整历史加载、免重放恢复与原生分叉
+- 支持客户端 MCP 服务器（stdio+HTTP）、skills 斜杠命令与目标控制
 
 ## 适用场景
 
-- 在 Zed 或 VS Code 内直接使用 Muse Code 编码代理而不切换到终端
-- 在编辑器内以 Plan 模式做规划、执行 Git 审查与目标管理
-- 为 Muse 会话接入客户端侧 MCP 工具服务器
+- 在 Zed 的 Agent Panel 中直接使用 Muse Code 编写代码
+- 在 ACP 编辑器中通过 /plan 先规划再执行编码任务
+- 通过 /review、/goal、/skills 等斜杠命令管理编码工作流
 
 ## 场景标签
 
@@ -39,6 +39,7 @@
 
 > L5: **`muse-code-acp`** connects Muse Code to Agent Client Protocol (ACP) clients like **Zed** and **VS Code with an ACP
 > L119: muse-code-acp  (this adapter)
+> L124: The official Muse SDK communicates with `muse serve` over MSP. The adapter starts or resumes native sessions, tran
 
 ## 星数曲线
 
@@ -54,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-10-31 · 置信度 high · 依据 README sha `6964fe7946a0` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-29 · 置信度 high · 依据 README sha `6bbc5d567c67` · [字段定义](../../DATASET.md)*

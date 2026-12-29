@@ -2,9 +2,9 @@
 
 ⭐ 15 · Rust · MIT · 推送 2026-12-25 · [GitHub](https://github.com/Mai0313/VibeCodingTracker) · [官网](https://mai0313.github.io/VibeCodingTracker/) · 个人维护 · 中文 README
 
-**追踪 Claude Code/Codex 等 AI 编程助手用量与成本的 Rust CLI/TUI**
+**为开发者实时追踪多家 AI 编程助手的用量与成本**
 
-用 Rust 编写的轻量命令行/终端界面工具，自动扫描本机 Claude Code、Codex、Copilot、Gemini、OpenCode、Cursor、Hermes、Grok、DeepSeek Harness 的日志与数据库，生成 token 用量、按缓存类型拆分的成本、文件操作与工具调用统计；定价来自 LiteLLM 每日缓存。提供交互式 TUI、静态表格、纯文本与 JSON 四种输出，含各平台实时配额面板，并通过 ~/.vct/sessions/ 会话账本做增量扫描。面向使用多种 AI 编程助手的开发者，经 npm/PyPI/crates.io 安装。
+Rust 编写的 CLI/TUI 工具，读取本机 Claude Code、Codex、Copilot、Gemini、OpenCode、Cursor、Hermes、Grok、DeepSeek Harness、Antigravity 等工具的会话日志与数据库，统计 token 用量、按缓存类型的成本明细、文件操作与工具调用记录。定价数据来自 LiteLLM 的每日缓存，模型名模糊匹配跨供应商合并。TUI 约 60 MB 常驻内存，支持七种布局、配额面板，输出交互仪表盘、静态表格、纯文本与 JSON 四种形式，通过 npm/PyPI/crates.io 分发。
 
 ## 筛选速览
 
@@ -20,16 +20,16 @@
 
 ## 能力要点
 
-- 自动扫描 9 种 AI 编程助手本地日志，零配置
-- 基于 LiteLLM 定价缓存的成本计算与按模型/日期 token 统计
-- TUI/表格/文本/JSON 四种输出，含 Claude/Codex/Copilot/Cursor/Grok 实时配额面板
-- 每会话持久账本实现增量扫描，源日志被清理后统计仍保留
+- 自动扫描 10 种 AI 编程工具的本地日志目录，无需配置
+- 按模型/日期的 token 统计与缓存读写成本明细，LiteLLM 定价自动更新
+- TUI 约 60 MB RSS，会话级增量台账只解析新增或变更内容
+- 四种输出模式：交互 TUI、静态表格、纯文本、JSON
 
 ## 适用场景
 
-- 查看我在各家 AI 编程助手上花了多少钱、用了多少 token
-- 在终端仪表盘实时盯住 Claude/Codex 等订阅配额余量
-- 导出 JSON 精确成本数据用于记账或自动化脚本
+- 汇总多工具 AI 编程会话的花费做记账导出
+- 按模型和日期分析团队 token 消耗
+- 查看 Claude/Codex/Copilot 等的实时配额使用
 
 ## 场景标签
 
@@ -38,8 +38,8 @@
 ## 证据(README 行号)
 
 > L7: **Track your AI coding costs in real-time.** Vibe Coding Tracker is a lightweight, high-performance CLI tool built i
-> L34: Automatically detects and processes logs from Claude Code, Codex, Copilot, Gemini, OpenCode, Cursor, Hermes, Grok, 
-> L51: |**Dual Analysis**|Token/cost stats (`usage`) + code operation stats (`analysis`)|
+> L50: |**4 Display Modes**|Interactive TUI, static table, plain text, and JSON|
+> L52: |**Live Quota Panels**|Live quota usage for Claude, Codex, Copilot, Cursor, Grok, and Antigravity|
 
 ## 星数曲线
 
@@ -55,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-10-31 · 置信度 high · 依据 README sha `46f53436ddd3` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-29 · 置信度 high · 依据 README sha `ede1e72b8fb9` · [字段定义](../../DATASET.md)*

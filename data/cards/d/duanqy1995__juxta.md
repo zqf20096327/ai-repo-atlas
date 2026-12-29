@@ -2,43 +2,45 @@
 
 ⭐ 15 · TypeScript · MIT · 推送 2026-12-27 · [GitHub](https://github.com/duanqy1995/juxta) · [官网](https://chromewebstore.google.com/detail/anolamdhnhmfkkhoioapcgkliphnbdkh?utm_source=github&utm_medium=repo_about) · 个人维护 · 中文 README
 
-**BYOK 双语网页/字幕/PDF 翻译阅读 Chrome 扩展**
+**开源双语翻译 Chrome 扩展：网页/PDF/视频字幕/论文阅读**
 
-Chrome Manifest V3 浏览器扩展，提供三类翻译阅读能力：网页双语流式对照翻译（保留内联代码与公式、IndexedDB 缓存、按域策略）、YouTube/Netflix 双语字幕（被动读取原生字幕负载、播放头优先调度、可搜索侧栏与 SRT 导出）、原地双语 PDF 查看器（跨页句子拼接、导出 Markdown）。BYOK 模式：内置免费机翻开箱即用，配置 API key 后接入各家 LLM 协议；密钥本地存储于扩展 origin 的 IndexedDB。v0.1.0 需手动下载安装，未上架 Chrome 商店。
+Manifest V3 架构的 Chrome/Edge 浏览器扩展，提供网页双语对照翻译、本地与在线 PDF 并排双语视图、YouTube 与 Netflix 双语字幕（复用播放器已加载字幕并支持 SRT 导出），以及 arXiv HTML 论文的阅读钩子（章节摘要、表格 Markdown 分析、定理解释）与多模态图表解释。无需注册即可使用内置免费翻译引擎，接入自有 API key 或本地 Ollama 解锁 LLM 与视觉模型能力；API key 存储在绑定端点 origin 的 IndexedDB 中，无后端与遥测。安装途径包括应用商店、Releases 预构建 zip 或源码构建。
 
 ## 筛选速览
 
 | 维度 | 判定 | 备注 |
 |---|---|---|
-| AI 角色 | `ai-enhanced` | 去掉 AI 部分产品仍成立 |
+| AI 角色 | `ai-native` | 本体是模型或模型工具 |
 | 许可风险 | `permissive` | MIT |
 | 部署形态 | `desktop` | 安装包/桌面程序 |
 | 模型依赖 | local-ok | 支持本地模型 |
 | 硬件要求 | — | 无带数字的原话,不猜 |
 | 安装摩擦 | `low` | 无编译、无系统依赖或容器化 |
-| 成熟度 | `idea` | |
+| 成熟度 | — | 结构信号不足 |
 
 ## 能力要点
 
-- 网页双语流式翻译，保留内联代码、公式与链接，IndexedDB 缓存
-- YouTube/Netflix 字幕被动读取，24 条 cue 预取窗口避免多余 token 消耗
-- PDF 原地双语对照，跨页句子拼接与 Markdown 导出
-- BYOK 多协议接入：OpenRouter/DeepSeek/OpenAI/Claude/Gemini/Ollama/自定义网关
+- arXiv HTML 阅读钩子：章节摘要、表格 Markdown、定理/伪代码解释、多模态图表翻译
+- 本地 file:// 与在线 PDF 的并排双语视图，公式图表保留，支持 Markdown 导出
+- YouTube/Netflix 双语字幕复用已加载字幕，AI 分句、可搜索转写侧栏与 SRT 导出
+- 内置免费引擎 + BYOK 多协议接入（OpenRouter/DeepSeek/OpenAI/Claude/Gemini/本地 Ollama）
 
 ## 适用场景
 
-- 阅读英文技术文档网页时生成双语对照
-- 看 YouTube 或 Netflix 时显示双语字幕并导出 SRT
-- 翻译学术论文 PDF 并导出双语 Markdown
+- 阅读英文网页与 Hugging Face/GitHub 技术文档时做双语对照
+- 翻译本地或在线论文 PDF 并让 AI 解释图表
+- 观看 YouTube/Netflix 时显示双语字幕并导出 SRT
+- 用本地 Ollama 模型做离线翻译，数据不出本机
 
 ## 场景标签
 
- · 领域:翻译/浏览器工具
+`多模态` · 领域:感知与多模态
 
 ## 证据(README 行号)
 
-> L5: **Open-source BYOK bilingual translator & reader Chrome extension for Web Pages, YouTube & Netflix Subtitles, and PD
-> L15: Works out of the box with free machine translation, and unlocks full LLM capabilities with **OpenRouter, DeepSeek, 
+> L23: |🔬 **AI Paper Companion (Unique)**|Subtle inline hooks on `arxiv.org/html/*` to **summarize sections, analyze table
+> L27: |🔌 **Free Built-in + Universal BYOK / Gateways**|Instant free Microsoft / Google / Chrome offline engines + **12 au
+> L107: |Provider / Protocol|API Format|Vision Support|Key Required|Notes|
 
 ## 星数曲线
 
@@ -54,4 +56,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-05 · 置信度 high · 依据 README sha `776bfb8befe3` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-29 · 置信度 high · 依据 README sha `c6ba1170d85f` · [字段定义](../../DATASET.md)*

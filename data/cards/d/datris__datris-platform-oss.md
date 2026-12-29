@@ -2,9 +2,9 @@
 
 ⭐ 14 · Scala · Apache-2.0 · 推送 2026-12-23 · [GitHub](https://github.com/datris/datris-platform-oss) · [官网](https://datris.ai) · 组织维护
 
-**面向 AI agent 的自托管数据控制平面：MCP 接入数据获取、校验与落地**
+**为 AI Agent 提供受治理的数据获取、校验与落地控制平面**
 
-自托管的 AI agent 数据控制平面：通过单个 MCP server（88 个工具）暴露数据能力，Claude Desktop、Cursor 等 MCP 客户端可学习统一接口。提供凭据 Vault 代管、按 agent 的作用域密钥、审批门与审计日志；AI 功能包括自然语言生成 tap 采集脚本、校验/转换脚本、数据画像、错误解释、自然语言查 SQL 与 RAG 管道。管道含字段脱敏/加密等保护阶段，支持 CSV/JSON/PDF 等格式。基础设施 100% 开源（MinIO/PostgreSQL/MongoDB/Vault 等），Apache-2.0，无托管服务。全栈需约 8 GB Docker 内存，最小安装约 4 GB。
+自托管的开源数据控制平面：AI Agent 通过单一 MCP 服务器（90 个工具）请求和写入数据，平台负责采集（AI 生成 tap 脚本）、校验（自然语言规则）、落地到用户已有的存储并附带溯源信息。密钥由 Vault 托管，Agent 不持有密钥；按 Agent 粒度发放作用域 API key，配合审批门与审计日志（USE_AUDIT_LOG=true 开启）。运行依赖 Docker 编排的约十个容器（MinIO、PostgreSQL、MongoDB、Kafka、Vault 等），Apache-2.0 许可，无托管服务。
 
 ## 筛选速览
 
@@ -20,26 +20,26 @@
 
 ## 能力要点
 
-- 单个 MCP server 聚合 88 个数据工具供 AI agent 调用
-- Vault 代管凭据，agent 脚本在无密钥的隔离容器中运行
-- 作用域密钥、审批门与审计日志的治理机制
-- AI 生成 tap/校验/转换脚本、数据画像、自然语言查询与 RAG 管道
+- 单一 MCP 服务器暴露 90 个工具，供 Claude、Cursor 等 MCP 兼容客户端接入
+- Vault 托管凭证：Agent 按名引用密钥，AI 生成脚本在无密钥的隔离容器中运行
+- 作用域 key、审批门与审计日志构成治理机制
+- AI 生成 tap/校验/转换脚本，附溯源记录与版本化
 
 ## 适用场景
 
-- 让 Claude/Cursor 等 agent 通过统一 MCP 接口完成数据采集与加载
-- 在敏感字段进入 AI 阶段前做脱敏、掩码或加密
-- 自托管一套带审计与审批流程的 agent 数据管道平台
+- 让 AI Agent 在受控权限下采集和落地数据
+- 以自然语言规则对 Agent 写入的数据做校验
+- 自托管环境下对 Agent 数据操作做审计与审批
 
 ## 场景标签
 
-`RAG` `数据分析` · 领域:效率与自动化
+ · 领域:数据工程/LLM 基础设施
 
 ## 证据(README 行号)
 
-> L28: - **One MCP door** — 88 tools behind a single MCP server. Claude, Cursor, and any MCP-compatible agent learn one in
-> L12: Agents ask Datris for data. Datris finds it, acquires it, validates it, lands it in the stores you already run, and
-> L135: |**MCP Server**|88 tools for AI agents — pipeline CRUD, upload, query, search, profiling, taps, catalogs, provenan
+> L13: Agents ask Datris for data. Datris finds it, acquires it, validates it, lands it in the stores you already run, and
+> L29: - **One MCP door** — 90 tools behind a single MCP server. Claude, Cursor, and any MCP-compatible agent learn one in
+> L35: - **Self-host anywhere** — on-prem, any cloud, or your laptop; 100% open-source infrastructure (MinIO, PostgreSQL, 
 
 ## 星数曲线
 
@@ -55,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-10-31 · 置信度 mid · 依据 README sha `6e9a47a00670` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-29 · 置信度 mid · 依据 README sha `c01d15c409b9` · [字段定义](../../DATASET.md)*

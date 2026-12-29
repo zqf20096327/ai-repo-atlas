@@ -1,10 +1,10 @@
 # ariannamethod/microkarpathy
 
-⭐ 14 · HTML · AGPL-3.0 · 推送 2026-12-22 · [GitHub](https://github.com/ariannamethod/microkarpathy) · [官网](https://x.com/@olegataeff) · 个人维护
+⭐ 14 · HTML · AGPL-3.0 · 推送 2026-12-22 · [GitHub](https://github.com/ariannamethod/microkarpathy) · [官网](https://x.com/@olegataeff) · 组织维护
 
-**无依赖的提示词"解剖"文本生成引擎：变形词树拼装新文本**
+**无权重无依赖的 Python 教育脚本：对提示词做词级解剖与重组**
 
-单文件 Python 脚本加浏览器 HTML 页面：读取用户提示词，抽取核心词并生长递归变异树（FNV-1a 哈希嵌入 + 余弦相似度 + 词汇表共现），再用未训练的 ghost transformer、bigram、Hebbian 痕迹与 Kuramoto 振荡器温度组成的 Dario Equation 重新组装词句，并生成押韵双行 coda。无依赖、无联网、无梯度训练。浏览器版可整本吃入文本文件（texts/ 目录），按字符三元组共振拼接多书语句并支持点击溯源到原书位置。
+单文件 Python 脚本，无依赖、无网络、无自回归生成：输入提示词后去除停用词与标点，按长度/稀有度/位置选核心词，用 FNV-1a 哈希嵌入与余弦相似度递归生成词义突变树，再经 Dario Equation（含未训练的 ghost transformer、bigram 亲和、Hebbian 痕迹、Kuramoto 振荡器调制温度）重组文本，末尾输出押韵双行 CODA。可读取任意文本文件作为词表，浏览器页面支持点击突变词回溯到原书句子。
 
 ## 筛选速览
 
@@ -20,26 +20,25 @@
 
 ## 能力要点
 
-- 哈希嵌入 + 共现词汇表的递归变异树生成
-- Dario Equation：未训练 ghost transformer + Hebbian/bigram/预言场/创伤项
-- 任意文本文件即词汇表，任意语言可运行
-- 浏览器版多书共振拼接与点击回溯到原书字符位置
+- 无依赖、无网络、无训练权重，首词会话确定性（seed 42）
+- hash-embedding 余弦相似度驱动递归词义突变树
+- 任意语言文本文件可直接充当词表（一行一词元）
+- 浏览器页面可点击片段回溯至原书具体位置
 
 ## 适用场景
 
-- 教学演示无训练条件下的文本组装机制
-- 把整本小说喂入生成混合多书风格的拼接文本
-- 在浏览器中交互浏览生成结果与原文出处
+- 教学演示提示词如何被逐步分解与变异
+- 用任意语言的文本文件构建词级或句级突变图谱
+- 在浏览器中交互式探索重组文本与原书的对应关系
 
 ## 场景标签
 
-`提示工程` `AI 写作` · 领域:Agent 开发
+`教程课程` · 领域:学习与行业
 
 ## 证据(README 行号)
 
-> L46: but what remain to 'microKarpathy' after all this? only the words that *matter* — or at least, the words that think
-> L52: now that we have a forest of mutated word-trees, it's time to play God. all leaves collected from all trees — the f
-> L71: the morgue remembers its clients. within one session the organs — destiny, trauma, prophecy, co-occurrence — persis
+> L6: ´microKarpathy' is an atomic Python scrypt which takes (for educational purposes) your innocent prompts, tears them 
+> L69: the ghost transformer is real — same architecture as Karpathy's microgpt (multi-head attention, RMSNorm, FFN). but 
 
 ## 星数曲线
 
@@ -55,4 +54,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-10-31 · 置信度 low · 依据 README sha `8f41a3eb99d7` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-29 · 置信度 low · 依据 README sha `35a36805b416` · [字段定义](../../DATASET.md)*

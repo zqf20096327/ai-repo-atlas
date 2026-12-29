@@ -2,9 +2,9 @@
 
 ⭐ 14 · TypeScript · MIT · 推送 2026-12-22 · [GitHub](https://github.com/askads/mcp-yandex-wordstat) · [官网](https://www.npmjs.com/package/mcp-yandex-wordstat) · 组织维护
 
-**把 Yandex Wordstat 搜索需求数据接入 AI 应用的 MCP 服务器**
+**连接 AI 应用与 Yandex Wordstat 搜索需求数据的 MCP 服务器**
 
-通过 MCP 协议向 Claude、Cursor、Codex、VS Code 等 AI 应用提供 Yandex Wordstat 数据的只读服务器，包含五个工具：热门与相似查询、需求动态、地区分布、地区目录及原始 API 请求。数据经 Yandex Cloud Search API v2 获取，不依赖广告账户 OAuth。需 Node.js 20+、Yandex Cloud API 密钥与目录 ID；单次调用仅处理一个短语，配额与云账户共享，默认发送匿名遥测，可用环境变量关闭。
+通过 MCP 协议向 Claude、Cursor、Codex、VS Code 等 AI 应用提供 Yandex Wordstat 数据：查询量、相关短语、按日/周/月的动态趋势、区域分布与区域目录，共五个只读工具。数据经 Yandex Cloud Search API 获取，无需 Direct 广告账户或 OAuth；本地通过 npx 运行，需要 Node.js 20+、Yandex Cloud API key 与 folder ID。单次调用只处理一个短语，API 配额按 key 共享。
 
 ## 筛选速览
 
@@ -20,16 +20,17 @@
 
 ## 能力要点
 
-- 五个只读工具：热门/相似查询、需求动态、地区分布、地区目录、原始 API 请求
-- 支持按日/周/月的季节性趋势与按地区、设备类型细分
-- 无需广告账户 OAuth，仅使用 Yandex Cloud Search API 密钥
-- 提供 Claude Code/Claude Desktop/Cursor/Codex/VS Code 五种客户端接入配置
+- 五个只读工具：相似查询、需求动态、区域分布、区域目录、raw_request
+- 经 Yandex Cloud Search API 读取数据，不依赖 Direct 广告账户
+- 提供 Codex/Claude Code CLI 添加命令与 Claude Desktop/Cursor/VS Code 的 JSON 配置说明
+- 内置 429/5xx 重试（最多 3 次）与区域目录缓存
 
 ## 适用场景
 
-- 查询关键词的月度搜索量并获取相似查询
-- 分析某个词一年内各月的需求季节性变化
-- 对比不同城市或设备上的搜索需求差异
+- 查询关键词的月搜索量并获取相似查询列表
+- 分析关键词按月/周的季节性趋势
+- 对比不同城市/地区对某主题的搜索需求
+- 区分设备类型对比查询动态
 
 ## 场景标签
 
@@ -38,8 +39,7 @@
 ## 证据(README 行号)
 
 > L8: **Яндекс Вордстат MCP** подключает AI-приложение к статистике поискового спроса Яндекса. Спросите, как часто ищут фр
-> L34: 1. Получите доступ и добавьте сервер в AI-приложение — инструкции для пяти приложений ниже.
-> L155: Сервер обращается к Yandex Cloud Search API v2. Старый отдельный Wordstat API с OAuth не используется. API-ключ хр
+> L129: Ничего в Яндекс Вордстате. Все пять инструментов (топ и похожие запросы, динамика спроса, распределение по региона
 
 ## 星数曲线
 
@@ -55,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-11-24 · 置信度 high · 依据 README sha `4e8705840967` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-29 · 置信度 high · 依据 README sha `2ccff0cbd848` · [字段定义](../../DATASET.md)*

@@ -2,9 +2,9 @@
 
 ⭐ 14 · PHP · AGPL-3.0 · 推送 2026-12-22 · [GitHub](https://github.com/espocrm/ext-mcp) · 组织维护
 
-**让 EspoCRM 充当 MCP 服务器的官方扩展**
+**让 EspoCRM 成为 MCP 服务器的官方扩展**
 
-EspoCRM 官方扩展包：安装后使 EspoCRM 实例作为 MCP server 运行，供 AI agent 读取与操作 CRM 数据。管理员可创建多个 MCP endpoint，逐个配置暴露的 feature（Find/Read/Create/Update/Delete/Record Stream/Create Post），并按字段级白名单与用户角色控制工具可见性；工具暴露同时受用户访问权限约束。支持 API Key 与 OAuth 2.0（EspoCRM v10.1 起）认证，开发者可经 metadata 定义自定义工具与字段 schema。仅支持 MCP 协议版本 2026-07-28。以扩展包下载后安装到 EspoCRM 实例的方式交付。
+EspoCRM 官方发布的 MCP 扩展，安装后使 EspoCRM 实例作为 MCP 服务器运行，供 AI agent 访问 CRM 数据并执行操作。管理员可创建多个 MCP 端点，按端点配置暴露的工具（Find/Read/Create/Update/Delete/Link/Record Stream/Create Post 八类 feature）、字段与过滤器，并可控制端点可连接的用户；工具可见性同时受用户访问权限约束。认证支持 API Key 与 OAuth 2.0（v10.1 起），仅支持 MCP 协议版本 2026-07-28，开发者可通过框架自定义工具。
 
 ## 筛选速览
 
@@ -20,25 +20,26 @@ EspoCRM 官方扩展包：安装后使 EspoCRM 实例作为 MCP server 运行，
 
 ## 能力要点
 
-- 多 MCP endpoint，每个作为独立 MCP server 运行
-- 7 种 feature 类型映射为 MCP 工具（CRUD/流/发帖）
-- 字段级白名单与用户权限双重控制工具暴露
-- 开发者可自定义 feature 与字段级 schema provider
+- 管理员可按端点配置暴露的工具、字段与过滤器
+- 工具可见性受用户角色与访问权限控制
+- 支持 API Key 与 OAuth 2.0 两种认证方式
+- 开发者可通过元数据框架添加自定义工具
 
 ## 适用场景
 
-- 让 AI agent 查询和更新 CRM 客户记录
-- 为客服团队配置仅暴露少量工具的受限 MCP endpoint
-- 在自托管 EspoCRM 上接入支持 MCP 的客户端
+- 让 AI agent 安全地查询和操作公司 CRM 数据
+- 为客服团队配置仅含必要工具白名单的 MCP 端点
+- 在 CRM 中通过 AI 执行建单、更新、关联记录等操作
 
 ## 场景标签
 
- · 领域:企业软件/CRM
+`工作流自动化` · 领域:效率与自动化
 
 ## 证据(README 行号)
 
-> L3: An official extension.
 > L5: With the extension installed, EspoCRM can act as an MCP server, allowing AI agents to access CRM data and perform op
+> L11: - **Configurable** – Admins can control which tools are exposed to MCP clients and tailor their behavior to their n
+> L21: An administrator can create multiple MCP endpoints, each will function as a separate MCP server. For an MCP endpoin
 
 ## 星数曲线
 
@@ -54,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-11-01 · 置信度 high · 依据 README sha `e0863c1aaa96` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-29 · 置信度 high · 依据 README sha `dbd11f79e790` · [字段定义](../../DATASET.md)*

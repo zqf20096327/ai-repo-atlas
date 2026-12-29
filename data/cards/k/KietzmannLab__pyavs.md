@@ -2,9 +2,9 @@
 
 ⭐ 14 · Python · MIT · 推送 2026-12-15 · [GitHub](https://github.com/KietzmannLab/pyavs) · [官网](https://www.kietzmannlab.uni-osnabrueck.de/avs/) · 组织维护
 
-**Active Visual Semantics 脑科学数据集的配套 Python 工具包**
+**神经科学数据集 AVS 的配套 Python 访问与处理库**
 
-为 AVS 数据集（5 名被试、MEG+眼动+结构 MRI，自由浏览 4,080 张自然场景）提供配套的加载与分析工具：AVSComposer 高层入口完成 MEG 读取、ICA、滤波、分段及眼动事件对齐；另含源重建、注视物体提取、BIDS 术语转换与命令行工具。数据子集可经 open_remote() 从 AWS S3 免凭证按需下载，完整版仍在增量上传。依赖 MNE-Python，FreeSurfer 仅源重建时可选。
+pyAVS 是 Active Visual Semantics (AVS) 数据集的配套 Python 包。AVS 数据集记录了 5 名参与者自由探索自然场景时的 MEG、眼动追踪与结构 MRI 数据。该包提供数据加载（pyavs.open_remote 按需从 AWS S3 下载子集）、MEG 预处理（ICA、滤波、Maxwell 滤波）、眼动事件处理、源重建等功能，含 AVSComposer 高层工作流、函数式 API 与命令行界面，并支持 BIDS 术语转换。仓库另附研究分析管线、示例与 pytest 测试。面向使用该数据集的神经科学研究者。未发布至 PyPI，需从 GitHub 安装。
 
 ## 筛选速览
 
@@ -16,30 +16,30 @@
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |
 | 安装摩擦 | `low` | 无编译、无系统依赖或容器化 |
-| 成熟度 | `idea` | |
+| 成熟度 | — | 结构信号不足 |
 
 ## 能力要点
 
-- AVSComposer 一站式 MEG+眼动融合预处理与分段
-- 200,000+ 注释 fixation/saccade 锁定 epoch 及逐注视 COCO 类别标签
-- pyavs.open_remote() 免账号从 AWS S3 按需下载数据子集
-- 涵盖源重建、RSA/encoding 分析脚本与 pytest 测试套件
+- AVSComposer 高层入口：MEG 与眼动数据融合、ICA、分块拼接、事件对齐与 epoch 构建
+- 数据子集可经 AWS S3 按需下载，无需账号或凭据
+- 提供源重建工具链（正演模型、beamformer、ROI 提取）
+- BIDS 术语与 AVS 约定之间的转换支持
 
 ## 适用场景
 
-- 加载并预处理 AVS 数据集的 MEG 与眼动数据
-- 做自由视觉条件下的脑编码或表征相似性分析
-- 直接下载现成 FreeSurfer SUBJECTS_DIR 做源重建
+- 加载与预处理 AVS 数据集的 MEG 与眼动数据
+- 构建注视锁定的 MEG epoch 并进行源重建分析
+- 运行编码模型、RSA 等神经数据分析管线
 
 ## 场景标签
 
- · 领域:神经科学/脑成像数据
+`科研工具` · 领域:学习与行业
 
 ## 证据(README 行号)
 
-> L8: **pyAVS** is the companion Python package for the **Active Visual Semantics (AVS) dataset**:
-> L9: MEG, eye tracking, and structural MRI recorded while participants freely explored natural
-> L23: |Stimuli|4,080 natural scenes from the Natural Scenes Dataset (NSD)|
+> L6: **pyAVS** is the companion Python package for the **Active Visual Semantics (AVS) dataset**:
+> L7: MEG, eye tracking, and structural MRI recorded while participants freely explored natural
+> L85: `AVSComposer` is the high-level entry point for MEG + eye-tracking fusion: it loads MEG
 
 ## 星数曲线
 
@@ -55,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-10-31 · 置信度 high · 依据 README sha `b0a258e67dc7` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-29 · 置信度 mid · 依据 README sha `3a71b0509c85` · [字段定义](../../DATASET.md)*

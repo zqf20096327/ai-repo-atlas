@@ -2,9 +2,9 @@
 
 ⭐ 14 · C · Apache-2.0 · 推送 2026-11-16 · [GitHub](https://github.com/Ryuk17/Aura) · 个人维护 · 中文 README
 
-**树莓派等 Linux SBC 上的全离线语音交互框架（骨架阶段）**
+**面向 Linux SBC 的端侧全离线语音 Agent 运行时**
 
-面向树莓派等 Linux 单板机的端侧全离线语音交互框架，链路为 mic → AFE → VAD → KWS → 声纹 → ASR → LLM/Agent → TTS → playback，推理统一走 MNN，云端仅作增强与兜底，不支持 RTOS。以 C++/CMake 工程提供，第三方依赖 MNN/TrickRoom 由 FetchContent 拉取，支持按模块裁剪编译，附 PC 端 host_sim 仿真。当前为 Phase 1 框架骨架：算法节点为 mock，真实模型实现在 Phase 3/4；模型权重不入库，需经 download.sh 获取。
+以 C11 编写的语音 Agent 运行时库，把麦克风采集、语音算法链（VAD/KWS/声纹/ASR）、对话生成、TTS 与播放串成低延迟流式管线，提供状态机、事件总线、有界队列、背压、打断（barge-in）等运行时能力。本体只做运行时，算法与模型权重在 soundproof 仓库，经纯 C ABI 接入。目标平台为树莓派等 Linux SBC，端侧离线为主，云端仅作增强。通过 CMake 构建，支持交叉编译，LLM 后端仍为 mock（Phase C2）。
 
 ## 筛选速览
 
@@ -20,16 +20,16 @@
 
 ## 能力要点
 
-- 全离线语音链路：AFE/VAD/KWS/声纹/ASR/LLM/TTS
-- 推理统一走 MNN，支持模块级 CMake 裁剪开关
-- PC 端 host_sim 全链路仿真（对话闭环、打断、错误注入）
-- CTest 8/8 通过，覆盖构建/OSAL/pipeline/事件总线/状态机
+- 纯 C 对外 API，C/C++/Rust/Android JNI 可直接调用
+- 可配置算法链语法，装配期校验算法名与参数
+- 对话状态机支持 barge-in 打断（停播+中止推理+取消当前 turn）
+- host_sim 在无硬件、无模型条件下跑通全链路仿真
 
 ## 适用场景
 
-- 在树莓派等 Linux SBC 上搭建离线语音助手骨架
-- 验证语音 pipeline 状态机与 barge-in 打断机制
-- 按需裁剪编入 KWS/声纹/ASR/LLM/TTS 模块
+- 在树莓派等 SBC 上搭建全离线语音助手
+- 为嵌入式设备集成低延迟语音对话管线
+- 以 C API 在自有应用中嵌入语音 Agent 能力
 
 ## 场景标签
 
@@ -37,8 +37,8 @@
 
 ## 证据(README 行号)
 
-> L7: 端侧全离线语音交互框架：`mic → AFE(3A/BSS) → VAD → KWS → 声纹 → ASR → LLM/Agent → TTS → playback`。
-> L10: **当前状态：Phase 1（框架骨架）完成** —— 构建/OSAL/pipeline/事件总线/状态机/推理封装已落地，
+> L17: **Aura 只做运行时**：音频 I/O、pipeline、事件总线、状态机、Agent 数据流中间件、
+> L3: > 面向 Linux SBC 的端侧 Voice Agent 运行时。
 
 ## 星数曲线
 
@@ -54,4 +54,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-10-30 · 置信度 high · 依据 README sha `4a8a04a11211` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-29 · 置信度 high · 依据 README sha `261cc4cde75b` · [字段定义](../../DATASET.md)*

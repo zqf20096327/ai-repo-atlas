@@ -2,9 +2,9 @@
 
 ⭐ 14 · Python · MIT · 推送 2026-12-22 · [GitHub](https://github.com/aivanelabs/ai-rpa) · [官网](https://aivane.net/) · 组织维护 · 中文 README
 
-**桌面或 AI agent 局域网控制 Android 手机的自动化工具（Beta）**
+**为 AI Agent 提供浏览器/桌面任务录制与回放的 RPA 工具**
 
-AIVane Android REPL Beta：手机端运行轻量 HTTP 服务，桌面 CLI（agent-android）通过局域网直连，实现 UI 检查、点击、输入、启动应用、截屏等 inspect-act-inspect 工作流；同时提供可安装的 agent-android skill，供 Codex、Claude Code、OpenClaw 等编码 agent 驱动手机。含 Python 客户端、模板与模板 linter、示例和协议文档。限制：仅限 LAN、不支持 iOS、非云手机农场。
+Record & Replay 是面向 AI Agent 的自动化工具：用户在 Chrome/Edge 或 Windows/macOS 桌面应用中手工完成一次任务，之后由 Claude Code、Codex 或 Cursor 通过 skills/MCP 触发回放，回放步骤本身不消耗 AI token。提供三条路径：本地桌面录制回放、通过 AIVane Cloud MCP 从任意客户端运行已存自动化（抓取、表单、下载导出 CSV/Excel）、Android 手机自动化（beta，LAN CLI）。计划外功能（定时、webhook）需 AIVane 付费计划。
 
 ## 筛选速览
 
@@ -16,30 +16,31 @@ AIVane Android REPL Beta：手机端运行轻量 HTTP 服务，桌面 CLI（agen
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |
 | 安装摩擦 | `low` | 无编译、无系统依赖或容器化 |
-| 成熟度 | `idea` | |
+| 成熟度 | — | 结构信号不足 |
 
 ## 能力要点
 
-- 手机作为本地 HTTP 服务，桌面经 LAN 直连控制（UI 检查/点击/输入/截屏）
-- 面向人类的 REPL 与面向 AI agent 的 skill 双路径
-- 模板校验 linter（aivane-template-lint）与应用包（application bundle）执行机制
-- 上传与模板内 http.download/http.get 的文件同步能力
+- 一次录制、Agent 按需回放，回放步骤不消耗 token
+- AIVane Cloud MCP 服务器支持从任意 OS 客户端运行云端浏览器自动化
+- Android 手机自动化：Desktop 配对或 agent-android CLI over LAN
+- 技能与插件可通过 npx skills / Codex marketplace 安装
 
 ## 适用场景
 
-- 在桌面用 REPL 手动探索和操作 Android 手机
-- 让 Codex/Claude Code 等 agent 通过 skill 执行手机任务（如加日历、搜索）
-- 编写并 lint 模板化的手机自动化工作流
+- 录制供应商门户下载发票，让 Agent 每天定时执行
+- 从任意客户端连接 MCP 服务器做网页抓取并导出 Excel/Sheets
+- 录制手机上的日历添加等原生操作并回放
+- 网站改版时与 Agent 协作修复已保存的流程
 
 ## 场景标签
 
-`GUI 自动化` `工作流自动化` · 领域:效率与自动化
+`浏览器自动化` `GUI 自动化` `网页抓取` `工作流自动化` · 领域:效率与自动化
 
 ## 证据(README 行号)
 
-> L5: Control an Android phone from your desktop or AI agent in minutes: inspect UI, tap, type, launch apps, and capture s
-> L7: This repository is the public home for `aivanelabs/ai-rpa`. The current public surface is **AIVane Android REPL Beta
-> L72: Use the skill when you want Codex, Claude Code, or another coding agent to drive the phone:
+> L3: Record & Replay gives AI agents browser and desktop automation: record a task once in Chrome, Edge or a Windows or m
+> L45: |**① Record a task once and let my agent replay it** (Windows or macOS; Codex, Claude Code, Cursor)|`skills/record-
+> L133: |`skills/`|Installable agent skills: `record-replay/` (Record & Replay with AIVane Desktop), `computer-automation/
 
 ## 星数曲线
 
@@ -55,4 +56,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-10-31 · 置信度 high · 依据 README sha `df5c301b8174` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-29 · 置信度 high · 依据 README sha `90a5985f870a` · [字段定义](../../DATASET.md)*

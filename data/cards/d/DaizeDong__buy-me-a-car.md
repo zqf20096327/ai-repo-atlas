@@ -2,17 +2,17 @@
 
 ⭐ 15 · Python · MIT · 推送 2026-12-26 · [GitHub](https://github.com/DaizeDong/buy-me-a-car) · [官网](https://daizedong.github.io/projects/) · 个人维护 · 中文 README
 
-**面向 Claude 类 agent 的 16 项美国购车研究技能包**
+**面向美国购车者的 Claude Code 技能：比价、估算落地价、审报价**
 
-Claude Code Skill 形式的 agent 技能包：一个编排技能加 15 个专项技能，覆盖美国购车全流程，包括 OTD 落地价计算、州税费查询、CARFAX 报告审阅、置换估值、租赁对比、经销商还价草稿、收件箱分诊与买家报告 HTML/PDF 生成。依赖宿主提供的搜索、浏览器与邮箱工具，不自带调度或预订服务；真实数据存放在买家私有 Git 伴随仓库，安装需 Python 3.10+、Git 及 fleet-guards/fleet-style 检出，PDF 渲染用 Chromium 或 Edge。当前研究渲染器输出中文报告。
+一个安装在 Claude Code 中的购车技能（v1.4.1，MIT 许可），按预算与候选车型生成私密对比和中文买家报告（HTML/PDF），将标价、估算落地价（OTD）与书面报价分开标注；也支持审阅 CARFAX 报告、起草经销商回复等单项任务。数据覆盖 50 州与 DC，但经验证的税费计算档案范围较窄且会随证据过期失效；买家信息存放在独立的私有配套 Git 仓库中，联系经销商等操作需用户授权。
 
 ## 筛选速览
 
 | 维度 | 判定 | 备注 |
 |---|---|---|
-| AI 角色 | `ai-ecosystem` | LLM/agent 周边工具 |
+| AI 角色 | `ai-native` | 本体是模型或模型工具 |
 | 许可风险 | `permissive` | MIT |
-| 部署形态 | `None` |  |
+| 部署形态 | `library` | 以包/库形式分发 |
 | 模型依赖 | locked-api |  |
 | 硬件要求 | — | 无带数字的原话,不猜 |
 | 安装摩擦 | `low` | 无编译、无系统依赖或容器化 |
@@ -20,27 +20,26 @@ Claude Code Skill 形式的 agent 技能包：一个编排技能加 15 个专项
 
 ## 能力要点
 
-- 1 个编排技能 + 15 个专项技能覆盖购车全流程
-- OTD 落地价逐项计算与州税费规则核验
-- 证据可溯源：保留来源日期、原始工件与缺口
-- 私有伴随 Git 仓库存储真实需求、报价与报告
+- 生成私密对比报告与中文买家报告（HTML 与 PDF）
+- 分开标注标价、估算落地价与已确认书面报价
+- 买家数据仅存于私有配套 Git 仓库，敏感操作需授权
+- 支持审阅 CARFAX 报告、起草经销商邮件等单项技能
 
 ## 适用场景
 
-- 让 Claude 类 agent 规划从需求到成交的美国购车流程
-- 计算与核验 OTD 落地价、州税费与置换估值
-- 审阅 CARFAX 车辆历史报告并生成买家研究 HTML/PDF 报告
-- 起草授权范围内的经销商还价邮件并分诊回复
+- 在美国买车时比较多个在售车源与经销商报价
+- 估算含税费在内的落地总价
+- 请 AI 审读经销商书面报价并起草回复
+- 取车前按清单核对车辆与文件
 
 ## 场景标签
 
- · 领域:汽车/消费决策工具
+ · 领域:消费决策/生活工具
 
 ## 证据(README 行号)
 
-> L3: Research a US car purchase with 16 skills, from the first request to a compared shortlist, buyer report and closing 
-> L29: This is an agent skill package. It uses search, browser and mailbox tools supplied by the host; it does not install
-> L54: The installer previews first, then `--apply` registers all 16 skills under `~/.agents/skills`. Use `--target <skill
+> L5: A car-buying skill for Claude Code that helps US buyers compare listings, estimate out-the-door prices and review wr
+> L15: Start with your budget and the cars you’re considering. After the first round of research, you get a private compar
 
 ## 星数曲线
 
@@ -56,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-11-01 · 置信度 high · 依据 README sha `5f3df746e7c2` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-29 · 置信度 high · 依据 README sha `0e9410b7cf78` · [字段定义](../../DATASET.md)*

@@ -1,10 +1,10 @@
 # IvanBBaev/servicenow-mcp-ai
 
-⭐ 14 · JavaScript · GPL-3.0 · 推送 2026-12-25 · [GitHub](https://github.com/IvanBBaev/servicenow-mcp-ai) · [官网](https://ivanbbaev.github.io/servicenow-mcp-ai/)
+⭐ 14 · JavaScript · GPL-3.0 · 推送 2026-12-25 · [GitHub](https://github.com/IvanBBaev/servicenow-mcp-ai) · [官网](https://ivanbbaev.github.io/servicenow-mcp-ai/) · 个人维护
 
-**连接 MCP 客户端与 ServiceNow 实例的 MCP 服务器，提供安全 AI 写入**
+**面向 MCP 客户端的 ServiceNow 服务器：安全写入、溯源与漂移检查**
 
-一个 MCP 服务器，通过 ServiceNow REST API 将 Claude Desktop、Claude Code、VS Code Copilot Chat、Cursor 等 MCP 客户端连接到 ServiceNow 实例。每次写入先预览，破坏性操作需一次性 plan token，记录写入进入日志并可回退；同时提供字段使用查找、保存时执行链追踪、实例间漂移对比等代码智能功能。共 100 个工具分 28 个包，默认加载 20 个，通过 SN_TOOL_PACKAGES 控制其余；凭证保存在本地 env 文件，支持 Basic 与 OAuth 2.0 认证。
+一个 MCP server，通过 ServiceNow REST API 将 Claude Desktop、Claude Code、VS Code Copilot Chat、Cursor 等 MCP 客户端接入 ServiceNow 实例。写操作先返回预览，破坏性操作需一次性 plan token，记录写入进入本地日志并可回滚；同时提供 find usages、保存链路追踪、实例间 drift 对比等代码级智能。100 个工具分 28 个包，默认加载 20 个，可用 SN_TOOL_PACKAGES 调整。支持 Basic/OAuth 2.0、表允许/拒绝列表与全局只读模式。需要 Node.js 22.12+，通过 npx 运行或源码构建。
 
 ## 筛选速览
 
@@ -20,20 +20,21 @@
 
 ## 能力要点
 
-- 写入预览、破坏性操作单次 plan token、本地日志与回退机制
-- 100 个工具分 28 个包，默认加载 20 个以控制 token 占用
-- find usages、保存链追踪、dev/prod 漂移 diff（带 CI 退出码）
-- 支持 VS Code、Claude Code/Desktop、Cursor 等 11 种客户端配置
+- 写操作预览 + 一次性 plan token + 日志回滚的安全写入流程
+- find usages、保存时执行链追踪、实例间 drift 检查
+- 100 个工具分 28 个工具包，按需加载以控制 token 占用
+- 支持 Table/Aggregate/Attachment/Import Set/Batch/CMDB/Catalog/Change/Knowledge 等 API
 
 ## 适用场景
 
-- 通过对话让 AI 助手安全地管理 ServiceNow 工单与 CMDB 记录
-- 在 CI 流水线中检测 dev 与 prod 实例间的配置漂移并阻断部署
-- 查找 ServiceNow 字段/脚本被哪些业务规则、ACL 引用
+- 在 Claude Code 或 Cursor 中用自然语言操作 ServiceNow 工单与 CMDB
+- 写操作前预览变更并通过日志回滚误操作
+- 对比 dev 与 prod 实例配置漂移并在 CI 中拦截高风险部署
+- 追踪某字段被哪些脚本、业务规则、ACL 引用
 
 ## 场景标签
 
- · 领域:MCP 服务器/ITSM 集成
+ · 领域:ITSM/开发者工具集成
 
 ## 证据(README 行号)
 
@@ -55,4 +56,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-11-18 · 置信度 mid · 依据 README sha `fd7d210c3e7f` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-29 · 置信度 mid · 依据 README sha `2e16673393d7` · [字段定义](../../DATASET.md)*

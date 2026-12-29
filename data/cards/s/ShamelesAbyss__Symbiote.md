@@ -2,44 +2,44 @@
 
 ⭐ 14 · Rust · MIT · 推送 2026-12-11 · [GitHub](https://github.com/ShamelesAbyss/Symbiote) · 个人维护
 
-**Rust 编写的终端人工生命生态系统模拟器**
+**Rust 终端人工生命生态模拟器，可持久演化**
 
-纯 Rust 实现的实时终端渲染人工生命模拟：生物经生存、繁殖、迁移与生态压力演化出 11 种生态原型（Grazer/Hunter/Parasite 等），并包含 PatternField 生态记忆场、B3/S23 Conway 风格基质自动机、公理格架演化层、领地强化、根系基础设施生长与长期种群遥测等系统。面向人工生命与涌现行为爱好者，从源码以 Cargo 构建运行，非传统游戏，无脚本化玩法。
+Symbiote 是一个用 Rust 编写的持久人工生命模拟，粒子携带基因组并与变化的底质、生态记忆场和 Conway 启发的遗传格相互作用。群体组织、迁徙通道强化、根系化为地形、谱系随环境适应演化。以原生终端界面运行（Ratatui，Braille 光栅渲染），支持 Morphogenesis、Symbiosis、Gaia 气候等可选实验层，提供快照存档、并行种子实验与 CSV/JSON 指标导出。无需浏览器、桌面框架或 GPU。
 
 ## 筛选速览
 
 | 维度 | 判定 | 备注 |
 |---|---|---|
-| AI 角色 | `ai-enhanced` | 去掉 AI 部分产品仍成立 |
+| AI 角色 | `ai-native` | 本体是模型或模型工具 |
 | 许可风险 | `permissive` | MIT |
 | 部署形态 | `None` |  |
 | 模型依赖 | — | README 未给出锁定关系 |
-| 硬件要求 | — | 无带数字的原话,不猜 |
-| 安装摩擦 | `medium` | 含编译或系统依赖之一 |
+| 硬件要求 | `cpu-ok` | |
+| 安装摩擦 | `low` | 无编译、无系统依赖或容器化 |
 | 成熟度 | — | 结构信号不足 |
 
 ## 能力要点
 
-- PatternField 持久生态记忆场影响迁移与领地形成
-- B3/S23 Conway 风格基质自动机与公理格架演化层
-- 11 种生态原型与谱系继承、灭绝追踪遥测
-- 根系层作为地形/墙体类的持久生态基础设施
+- 粒子、底质、PatternField、Axiom 格耦合的人工生态，非脚本化故事
+- 十一个基因组衍生的行为原型与谱系继承、灭绝追踪
+- Chronicle 版本化快照与命名存档，启动时恢复既有世界
+- 并行种子实验、气候扫描与 CSV/JSON 指标导出
 
 ## 适用场景
 
-- 长时间运行观察涌现的生态结构与物种兴衰
-- 研究元胞自动机与生态压力驱动的人工生命系统
-- 终端内观看行为优先渲染的生态可视化
+- 在终端观察人工生态的涌现与谱系演化
+- 以不同种子并行运行对照实验并导出指标
+- 持久世界中长期追踪生态痕迹与灭绝事件
 
 ## 场景标签
 
- · 领域:人工生命/模拟
+ · 领域:人工生命/模拟仿真
 
 ## 证据(README 行号)
 
-> L5:  Rust Powered Terminal Artificial Life SIM
-> L130: Symbiote includes Conway-inspired propagation systems integrated directly into substrate ecology.
-> L288: ### Artificial Life Simulation
+> L5: **A living artificial ecosystem, written in Rust.**
+> L22: Symbiote is a persistent artificial-life simulation where genome-bearing particles develop relationships with one a
+> L26: No browser, desktop framework or required GPU. Just a native Rust terminal observatory.
 
 ## 星数曲线
 
@@ -55,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-10-31 · 置信度 mid · 依据 README sha `06ebacbf8f26` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-29 · 置信度 high · 依据 README sha `8ef8ec4628d5` · [字段定义](../../DATASET.md)*

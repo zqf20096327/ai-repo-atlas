@@ -2,9 +2,9 @@
 
 ⭐ 17 · Python · MIT · 推送 2026-12-27 · [GitHub](https://github.com/sanand0/llmpricing) · [官网](https://sanand0.github.io/llmpricing/) · 个人维护
 
-**按成本与质量对比 LLM 的帕累托前沿图表**
+**面向开发者的 LLM 成本与质量对比图表，识别 Pareto 前沿模型**
 
-以每百万 token 的代表性 API 输入价格作为成本估计，以 LMSYS Leaderboard 的 ELO 分数作为质量估计，绘制各 LLM 的成本-质量散点图并标出帕累托前沿（绿色）与帕累托劣势（红色）模型。数据以 elo.csv 形式保留历史模型的价格与截止元数据，带月份滑块查看模型生命周期内的对比。价格仅取一方/主流供应商的稳定定价，排除促销与极低价路由。
+一个 LLM 定价与质量可视化页面：以代表性 API 输入单价（每百万 token）估算成本，以 LMSYS Leaderboard ELO 分数估算质量，绘制各模型的价格-质量散点图，并按 Pareto 前沿标注绿色（最优）与红色（双差）模型，支持时间滑块观察前沿随时间的演变。数据以 elo.csv 保留 GPT-3 Davinci 等前 Arena 模型的历史价格元数据。定价策略偏向第一方与主流供应商的标准价格，排除促销与 Flex/Batch 阶梯价。
 
 ## 筛选速览
 
@@ -20,16 +20,16 @@
 
 ## 能力要点
 
-- 成本（API 输入价/百万 token）与质量（LMSYS ELO）双维度对比
-- 识别帕累托最优（无更便宜且更强的模型）与帕累托劣势模型
-- 月份滑块展示模型生命周期内的历史对比
-- 历史模型（如 GPT-3 Davinci）保留价格元数据、Elo 留空以免混用基准
+- 按 LMSYS ELO 与 API 输入单价计算 Pareto 前沿模型
+- 时间滑块展示模型成本-质量前沿的历史演变
+- elo.csv 保留含历史价格与下线日期的前 Arena 模型数据
+- 明确的主流供应商定价口径（排除促销/Flex/Batch 价）
 
 ## 适用场景
 
-- 选型时找出没有更便宜且更强替代的模型
-- 查看某历史模型的定价与生命周期元数据
-- 了解 LLM 成本与质量随时间的变化趋势
+- 选模型前查看哪些模型在成本与质量上同时未被支配
+- 查看 LLM 定价随时间下降、质量上升的趋势
+- 识别当前价格与质量双差的模型以避免选用
 
 ## 场景标签
 
@@ -37,9 +37,9 @@
 
 ## 证据(README 行号)
 
-> L5: A rough estimate of the **cost of an LLM** is a representative API input price per million tokens.
 > L12: the ELO score on the LMSYS Leaderboard.
 > L16: This chart shows the cost and quality of each LLM.
+> L18: Some LLMs are "pareto optimal", i.e. there is no LLM better in both cost and quality.
 
 ## 星数曲线
 
@@ -55,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-27 · 置信度 mid · 依据 README sha `17ad96835c4a` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-29 · 置信度 high · 依据 README sha `b34c4b1e1253` · [字段定义](../../DATASET.md)*

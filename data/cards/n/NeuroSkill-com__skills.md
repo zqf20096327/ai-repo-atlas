@@ -2,9 +2,9 @@
 
 ⭐ 14 · NOASSERTION · 推送 2026-12-24 · [GitHub](https://github.com/NeuroSkill-com/skills) · [官网](https://neuroskill.com) · 组织维护
 
-**NeuroLoop 生物信号 AI 伴侣的 EXG 技能文档集合**
+**为 NeuroLoop 生物识别 AI 伴侣提供的 EXG 技能 markdown 集合**
 
-一个 npm 包形式的 markdown 技能集合，为 NeuroLoop——由实时 EXG 设备（Muse 或 OpenBCI）驱动的生物特征 AI 伴侣——提供技能文件。技能分三类：EXG 数据与 API（状态快照、会话指标、睡眠分期、标签语义检索、流式事件、截图-EEG 交叉检索等）、LLM 与 AI（设备端 LLM 推理服务器，OpenAI 兼容 API）、协议与干预（专注/压力/情绪/睡眠等 11 个领域子技能）。加载机制为 harness 按用户消息领域匹配后把技能文件注入系统提示词，并附 8 个 agent 工具说明。安装通过 npx skills add 完成。
+NeuroSkill-com 发布的 npm 技能包，收录面向 NeuroLoop™ 生物识别 AI 伴侣的 markdown 技能文件。技能按 EXG 数据与 API、LLM、协议干预等类别组织，覆盖状态查询、会话检索、睡眠分期、标注、截图跨模态搜索、设备端 LLM 推理服务器及专注/压力/睡眠等干预协议。运行机制：harness 在每条用户消息上注入实时 EXG 快照，按领域信号加载对应 SKILL.md，并向 agent 暴露 8 个工具。需配合 Muse 或 OpenBCI 实时 EXG 设备使用。
 
 ## 筛选速览
 
@@ -20,26 +20,25 @@
 
 ## 能力要点
 
-- 三类技能：EXG 数据/API、LLM 推理、11 领域协议框架
-- 上下文加载：按消息领域信号将技能文件注入系统提示词
-- 覆盖睡眠分期、UMAP 投影、跨模态 EEG↔截图检索等命令文档
-- 以 npm 包分发，npx skills add 安装
+- 约 30 个技能文件按 EXG 数据、LLM、协议干预三类组织
+- 上下文加载机制：按用户消息领域信号注入对应 SKILL.md
+- 向 agent 提供 8 个工具（命令执行、标注、协议执行、记忆读写、网页搜索）
+- 内置 OpenAI 兼容 API 的设备端 LLM 推理服务器技能
 
 ## 适用场景
 
-- 为 NeuroLoop 伴侣 agent 添加 EXG 数据读取与协议干预技能
-- 查阅 EXG 指标字段参考与脚本化配方
-- 了解 harness 如何按领域动态注入技能
+- 为我的 Muse/OpenBCI 设备的 NeuroLoop 配置 EXG 查询与标注技能
+- 让 agent 依据脑电状态执行专注、压力、睡眠干预协议
+- 通过技能文件扩展 agent 对睡眠、会话历史数据的分析能力
 
 ## 场景标签
 
-`提示工程` · 领域:Agent 开发
+`Agent 框架` `提示工程` · 领域:Agent 开发
 
 ## 证据(README 行号)
 
 > L8: A collection of NeuroSkill EXG skills for NeuroLoop™️ — a biometric AI companion powered by a real-time EXG device (
-> L62: ## How Contextual Loading Works
-> L64: On every user message the harness:
+> L10: ## Skills
 
 ## 星数曲线
 
@@ -55,4 +54,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-10-31 · 置信度 high · 依据 README sha `79fb8e878dfc` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-29 · 置信度 mid · 依据 README sha `299f4703eeeb` · [字段定义](../../DATASET.md)*

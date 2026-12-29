@@ -2,9 +2,9 @@
 
 ⭐ 16 · Python · Apache-2.0 · 推送 2026-12-27 · [GitHub](https://github.com/StarkChristian/StarkLLM) · [官网](https://www.starkllm.com) · 个人维护
 
-**Windows 本地文档问答助手，模型经 Ollama 在本机运行**
+**本地运行的文档问答助手：读写PDF/信件并保护隐私**
 
-面向 Windows 的开源桌面助手（Electron 应用，Apache 2.0），读取本地 PDF、Word、EPUB、演示文稿、照片与扫描件，回答问题并标注答案所在页码，从信件中提取类型、发件人、金额与截止日期并支持提醒和 .ics 导出。AI 模型经 Ollama 在本机运行，文件与对话默认留在本地，联网功能（DuckDuckGo 搜索、云模型商、YouTube/GitHub 导入等）需手动开启，提供
+StarkLLM 是一款面向 Windows 和 Mac 的开源桌面文档助手，用户可对本地文档提问并获得页码出处，应用可从 PDF 表格提取数据、汇总书籍、识别信件中的金额与截止日期并导出日历事件。AI 模型通过 Ollama 在用户本地运行，文档与聊天记录保留在本机；网络搜索、云端模型等在线功能需用户手动开启。提供 Windows 安装包、Mac arm64 dmg、脚本安装与源码运行方式，代码经签名与公证。
 
 ## 筛选速览
 
@@ -20,25 +20,26 @@
 
 ## 能力要点
 
-- 文档问答附页码出处，引用不在文档中的句子会被标记
-- 信件收件箱：逐字提取发件人、金额、截止日期并提示可疑诈骗信
-- 模型经 Ollama 本机运行，应用可完全离线且无遥测
-- 支持 NVIDIA、AMD Radeon、Intel Arc 显卡，安装器自带引擎无需 Docker
+- 文档问答附带页码与行号出处，引用不在文档中的内容会被标记
+- PDF 表格可查看并保存为 CSV/Excel，答案标注单元格位置
+- 本地运行 AI 模型，默认不联网，提供完全离线开关与加密备份
+- 支持 14 种语言界面与语音听写、朗读
 
 ## 适用场景
 
-- 对本地 PDF、电子书、演示文稿提问并获取页码出处
-- 整理信件中的截止日期、金额并导出日历提醒
-- 在无网络环境下处理隐私敏感文档
+- 对本地 PDF、Word、电子书提问并追溯出处
+- 整理信件中的金额、截止日期并设置提醒
+- 离线环境下处理敏感文档与聊天记录
+- 为多语言用户提供语音听写与文档朗读
 
 ## 场景标签
 
-`文档问答` · 领域:知识与检索
+`文档问答` `文档解析` · 领域:知识与检索
 
 ## 证据(README 行号)
 
-> L9: **StarkLLM** is a free, open source assistant for your own documents and letters on Windows. It runs in its own desk
-> L12: through Ollama.
+> L9: **StarkLLM** is a free, open source assistant for your own documents and letters on Windows and on Mac. It runs in i
+> L12: The AI models run on your computer through Ollama.
 > L21: - 📄 **Questions about your documents** with the page and line each answer comes from; quotations that are not in yo
 
 ## 星数曲线
@@ -55,4 +56,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-11-20 · 置信度 high · 依据 README sha `679066ddb07d` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-29 · 置信度 high · 依据 README sha `cbf0bd9a0426` · [字段定义](../../DATASET.md)*

@@ -2,9 +2,9 @@
 
 ⭐ 14 · TypeScript · MIT · 推送 2026-11-23 · [GitHub](https://github.com/rnoro/tithon) · [官网](https://rnoro.github.io/tithon/) · 个人维护
 
-**让 Jupyter 内核与输出在客户端断开后存活的守护进程工具**
+**面向 AI agent 的 Python notebook：纯文本单元格与持久内核**
 
-由主机上长驻 daemon 接管 ipykernel 会话：内核以 setsid 脱离运行，全部 iopub/shell 消息逐字写入 SQLite/WAL 日志并折叠为快照，图片等富输出按哈希存为文件，客户端重连后凭序号续流，无需重启。配套 VS Code 扩展提供 .pynb 笔记本编辑器（磁盘格式为纯 percent .py），CLI 支持提交代码、附加事件流与 .ipynb 导入导出。面向远程 GPU 主机上跑长任务的开发者。要求 Python 3.11+ 与 Unix-like 主机（Windows 需 WSL），自述处于 alpha 阶段。
+Tithon 是一个 Python notebook 工具：notebook 文件为 percent 格式纯文本（# %% 单元格），输出存放在旁路 .tithon/ 目录而非文件内，模型读取时 token 量低于 .ipynb。架构上内核为标准 ipykernel 且与守护进程分离，守护进程可崩溃或升级而内核继续运行；重连客户端可取回断开期间的输出并继续流式接收。提供 pip 安装的 daemon+CLI 与 VS Code 扩展，支持 Remote-SSH/Tunnel，提供 .ipynb 导入导出。当前为 alpha 状态，仅支持 Linux/macOS（Windows 走 WSL）。
 
 ## 筛选速览
 
@@ -20,25 +20,26 @@
 
 ## 能力要点
 
-- 内核 detached 运行，daemon 崩溃/重启后内核存活并可重连续流
-- 消息逐字 journal 到 SQLite/WAL，重连获得快照+无缝增量流
-- 富输出按哈希存为真实文件而非 base64 内嵌，ipywidgets 状态镜像可恢复
-- VS Code 扩展的 .pynb 格式为纯 percent .py，输出与源码分离
+- .pynb 为纯文本 percent 格式，agent 可用常规补丁工具编辑单元格
+- 内核与守护进程分离，断开/崩溃后输出保留并继续流式
+- tithon run FILE --cells N 仅重跑被编辑的单元格，保留已加载变量
+- 提供 agent skill 安装（npx skills add rnoro/tithon）
 
 ## 适用场景
 
-- SSH 到远程 GPU 机跑长任务，关掉编辑器后回来继续查看实时输出
-- 同一会话从第二客户端打开并恢复流式输出
-- 让 AI agent 以纯 .py 和真实图片文件形式消费 notebook 源码与输出
+- 在远程 GPU 主机上启动长任务，换机器后继续查看内核输出
+- 让 AI agent 以纯文本方式编辑并逐格重跑 notebook
+- 通过 Git 提交 .tithon/ 目录与他人共享带输出的 notebook
 
 ## 场景标签
 
- · 领域:开发工具/交互式计算
+`编码 Agent` · 领域:编码与开发
 
 ## 证据(README 行号)
 
-> L36: > And in the era of AI agents, one more: a `.ipynb` is JSON bloat — the same
-> L40: > model burns thousands of tokens on and still can't read. **Don't feed your AI
+> L3:  The Python notebook built for AI agents. No JSON, no dead kernels.
+> L28: ## Built for AI agents
+> L129: - The kernel is standard `ipykernel`, started detached from the daemon, so the
 
 ## 星数曲线
 
@@ -54,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-10-31 · 置信度 mid · 依据 README sha `c40af70c844d` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-29 · 置信度 high · 依据 README sha `81836ce15989` · [字段定义](../../DATASET.md)*

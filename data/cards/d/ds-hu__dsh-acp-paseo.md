@@ -2,9 +2,9 @@
 
 ⭐ 14 · TypeScript · MIT · 推送 2026-12-02 · [GitHub](https://github.com/ds-hu/dsh-acp-paseo) · 个人维护 · 中文 README
 
-**将 DeepSeek Harness 接入 Paseo 的 ACP 插件**
+**将 DeepSeek Harness 接入 Paseo 客户端的 ACP 插件**
 
-基于 Agent Client Protocol 的 Paseo 插件，把 DeepSeek Harness（DSH）作为 agent provider 接入 Paseo：提供逐 token 实时流式输出与停止控制、从 DSH Profile 自动发现并动态切换模型、新建任务时选择 DSH 预设（Standard/PTC/Minimal/Creator）、跨 Profile 会话持久化（写入 DSH 全局会话库，与 DSH Web/TUI 共享）、原生交互式提问卡片与单次工具审批，并兼容 Paseo MCP 工具链。安装需先在 DSH acp-plus Profile 添加 @ds-hu/dsh-acp-plus 包，再经 npm 安装本插件并配置 config.json。
+该项目是一个插件，通过 Agent Client Protocol 把 DeepSeek Harness（DSH）作为 provider 接入 Paseo 客户端。功能包括逐 Token 流式输出与停止按钮、思考过程实时展示、跨 Profile 会话持久化与共享、应用内预设/模型/审批策略/沙箱切换，以及 DSH 交互式提问映射为 Paseo 原生问题卡片，并支持单次工具审批与 Paseo MCP 服务器。安装需在 DSH 的 acp-plus profile 添加 npm 包并安装 Paseo 插件，再在配置文件注册 provider。README 声明项目已停止维护，改用 dsh-tailcat-remote 插件。
 
 ## 筛选速览
 
@@ -20,16 +20,16 @@
 
 ## 能力要点
 
-- 逐 token 实时流式输出与思考过程展示，含即时停止按钮
-- 自动发现 DSH Profile 中的模型并支持界面内切换模型、审批策略、沙箱隔离
-- 会话写入 DSH 全局会话库，跨 Profile 与 DSH Web/TUI 共享
-- 原生交互式提问卡片与单次（Allow once）工具审批，兼容 Paseo MCP
+- 逐 Token 流式输出与即时停止控制
+- 跨 Profile 会话持久化，会话与 DSH Web/TUI 共享
+- 应用内切换模型、思考深度、审批策略、沙箱与计划模式
+- DSH 提问映射为 Paseo 原生问题卡片（单选/多选/自由输入）
 
 ## 适用场景
 
-- 在 Paseo 界面中使用 DeepSeek Harness 作为编码 agent
-- 跨设备/Profile 恢复与共享 DSH 会话
-- 通过原生卡片回答 agent 提问并按次审批敏感操作
+- 在 Paseo 客户端中使用 DeepSeek Harness 运行编码 agent
+- 重启后恢复跨 Profile 的 agent 会话
+- 对工作区外的敏感操作做单次审批授权
 
 ## 场景标签
 
@@ -38,7 +38,8 @@
 ## 证据(README 行号)
 
 > L3: **DeepSeek Harness in Paseo.** Connect DeepSeek Harness to Paseo with real-time token streaming, in-app DSH preset s
-> L69:    "deepseek-harness": { "command": ["dsh", "--profile", "acp-plus"] }
+> L20: This plugin delivers real-time token streaming, live reasoning inspection, cross-profile session persistence, in-ap
+> L10: > **This project is no longer maintained.** Use the Remote Access plugin (`@ds-hu/dsh-tailcat-remote`) instead: it 
 
 ## 星数曲线
 
@@ -54,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-10-31 · 置信度 high · 依据 README sha `580cc40a12bb` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-29 · 置信度 high · 依据 README sha `3b9e99e46ecb` · [字段定义](../../DATASET.md)*

@@ -2,9 +2,9 @@
 
 ⭐ 14 · Python · 推送 2026-12-26 · [GitHub](https://github.com/awelist/awesome-ai-benchmarks-evaluation) · [官网](https://lnktr.net/awesome) · 个人维护
 
-**AI 模型评测基准与工具的资源清单（awesome list）**
+**AI 模型评测基准与工具的策展清单**
 
-一份策展型清单，汇总用于评估模型性能的资源，覆盖通用 LLM 基准、推理数学、多模态、RAG、安全鲁棒性、评测框架、数据集与学习资源等类别；条目以名称加一句简介的形式列出（HELM、GSM8K、RAGAS、OpenAI Evals 等），并附相关 awesome 列表链接与贡献规范。面向需要选择评测基准或评测框架的研究者与开发者，本身不包含代码或可运行的评测工具，采用 CC0 许可。
+按主题分类整理模型性能评估资源：覆盖通用 LLM 基准、推理与数学、多模态、RAG、安全与鲁棒性、评测框架、数据集与学习资源等类目，每条以一句话说明用途与来源。面向需要为模型选择评估基准或工具的读者，提供导航式索引；通过 CONTRIBUTING.md 规范条目格式与类目归属，并以 CC0 许可发布。
 
 ## 筛选速览
 
@@ -20,25 +20,25 @@
 
 ## 能力要点
 
-- 按 8 个类别组织基准数据集、排行榜与评测框架条目
-- 覆盖 LLM、推理数学、多模态、RAG、安全鲁棒性等领域
-- 附学习资源（HELM 概览、HuggingFace 评测指南等）
-- 以 CONTRIBUTING.md 规范社区贡献流程
+- 覆盖推理、安全、鲁棒性、多模态、RAG、LLM 与传统 ML 等评测类目
+- 收录 HELM、LM Evaluation Harness、RAGAS、HarmBench 等基准与框架条目
+- 含评测学习资源专区与其他 Awesome 列表的关联链接
+- 以 CC0 许可发布
 
 ## 适用场景
 
-- 为我的模型选一套合适的评测基准
-- 查找 RAG 或安全性方向的评测数据集与框架
-- 了解模型评测领域的资源分布
+- 为模型选型寻找合适的评测基准数据集
+- 查找 LLM/RAG 应用的评估框架与可观测性工具
+- 了解模型安全与鲁棒性测试资源
 
 ## 场景标签
 
-`模型评测` `RAG` `精选清单` · 领域:评测与运维
+`精选清单` `模型评测` · 领域:评测与运维
 
 ## 证据(README 行号)
 
 > L12: > A curated list of evaluation tools, benchmark datasets, leaderboards, frameworks, and resources for assessing mod
-> L16: ## Contents
+> L18: ## General LLM Benchmarks
 
 ## 星数曲线
 
@@ -54,4 +54,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-11-19 · 置信度 high · 依据 README sha `2e86b7d12b7e` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-29 · 置信度 high · 依据 README sha `80201bbf1283` · [字段定义](../../DATASET.md)*

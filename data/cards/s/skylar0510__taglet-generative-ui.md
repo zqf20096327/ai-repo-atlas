@@ -2,9 +2,9 @@
 
 ⭐ 14 · JavaScript · MIT · 推送 2026-12-21 · [GitHub](https://github.com/skylar0510/taglet-generative-ui) · 个人维护 · 中文 README
 
-**给自建聊天前端用的 LLM 生成式 UI 组件包**
+**为自建聊天前端提供 LLM 生成式 UI 组件的插件包**
 
-一套聊天交互 UI 插件包，让大模型在对话中按需输出 `<option>` 单选卡、`<action>` 胶囊/确认卡与 `<widget>` 沙盒 HTML 小组件三类交互块，供自建的 React/PWA 与 SwiftUI 聊天前端直接引入或 Fork 修改。附带 Python 与 JS 双端零依赖流式解析器、离线沙盒与桥接机制、可选 SQLite 跨端状态同步，以及可复制改写的系统提示词模板。面向自建 AI 聊天应用（私人助手、伴侣、工具型对话）且不想引入重型 Agent 框架的开发者。
+一组可嵌入 React/PWA 与 SwiftUI 聊天前端的 UI 组件库：通过系统提示词让模型在回复中输出 <option>、<action>、<widget> 三类标签，由 Python 与 JS 零依赖解析器解析为结构化块并渲染为单选卡、确认卡与沙盒 HTML 小组件。处理流式防闪烁、CSP/frame-src 沙盒隔离、跨端状态同步（可选 SQLite 乐观锁）等细节，样式可通过 CSS 变量替换；MIT 协议，Playground 页面可本地静态打开。
 
 ## 筛选速览
 
@@ -20,26 +20,26 @@
 
 ## 能力要点
 
-- 三层交互标签协议：<option>/<action>/<widget>，JSON 流式解析防闪烁
-- widget 离线沙盒：禁外链、拦截跳转、window.Taglet 桥接与文本降级
-- Python/JS 零依赖解析器 + React 组件 + SwiftPM 包（iOS 17+/macOS 14+）
-- 附系统提示词模板与免构建本地 Playground 演示页
+- 三层标签协议：<option>/<action>/<widget>，Python 与 JS 双端零依赖解析器
+- <widget> 沙盒隔离：CSP 禁止联网、frame-src 'none'、来源校验与纯文本降级
+- React 组件与 SwiftUI（iOS 17+/macOS 14+）SwiftPM 包双端支持
+- 可选 SQLite 乐观锁跨端状态同步与可替换主题样式
 
 ## 适用场景
 
-- 给自己的 AI 聊天应用加选项卡与快捷追问按钮
-- 在对话里展示可交互的教学可视化小组件
-- Web 与 iOS/macOS 客户端之间同步组件状态
+- 给自己的 AI 聊天应用加选项卡与确认按钮
+- 在对话里展示 AI 生成的交互式教学演示或小游戏
+- Web 与 iOS/macOS 双端聊天客户端共用一套交互组件
 
 ## 场景标签
 
-`聊天机器人` · 领域:对话与助手
+ · 领域:AI 应用开发/UI 组件库
 
 ## 证据(README 行号)
 
 > L5: > 一套轻量、可自由魔改的聊天交互 UI 插件包：让大模型在普通对话里按需输出 `<option>`（单选卡）、`<action>`（追问胶囊 / 确认卡）和 `<widget>`（沙盒 HTML 小组件），可直接接入自建的 **R
 > L13: 这个仓库把一套已经跑通的三层交互组件拆了出来，你可以**直接当依赖引入**，也可以**直接 Fork 走改成自己的视觉风格**：
-> L56: JavaScript / TypeScript（纯前端即可解析，不强制依赖 Python 后端）：
+> L63: ### 3. 接入 React / PWA
 
 ## 星数曲线
 
@@ -55,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-20 · 置信度 high · 依据 README sha `e0cc424d3583` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-29 · 置信度 high · 依据 README sha `d5340ea81325` · [字段定义](../../DATASET.md)*

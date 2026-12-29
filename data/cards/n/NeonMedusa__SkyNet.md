@@ -2,9 +2,9 @@
 
 ⭐ 14 · Zig · Apache-2.0 · 推送 2026-12-20 · [GitHub](https://github.com/NeonMedusa/SkyNet) · 个人维护 · 中文 README
 
-**Zig 编写的终端 AI 编码助手，单静态二进制无运行时**
+**Zig 编写的单二进制 TUI AI 编码助手，内置 9 个工具**
 
-用 Zig 0.17 写的 TUI/CLI AI 编码代理，提供 read/write/edit/bash/grep/find/ls/cd/webfetch 共 9 个工具，支持流式对话、思考块、SQLite 持久化对话、上下文压缩与 prompt 缓存亲和。产物为单个约 4MB 静态二进制，平均内存占用 30MB 以内，Windows 日常验证、Linux（WSL2）已适配实测、macOS 未验证。明确声明无权限系统与沙箱、工具无确认环节；提供商仅实测 opencode-go 网关与 deepseek-v4.1-flash，其余 18 家内置预设为模板不保证可用。项目自述处于实验阶段，数据库结构随时可能变动。
+用 Zig 0.17 编写的终端 AI 编码助手，提供 read/write/edit/shell/grep/glob/ls/cd/webfetch 九个工具，支持流式对话、思考块、SQLite 会话持久化、工具输出折叠、上下文压缩与 prompt 缓存亲和；CLI 与 TUI 共用同一套 agent 逻辑。以单个静态二进制发布（ReleaseFast 约 4 MB），无需运行时；代理为显式启用模型，程序不自行注入代理环境。README 免责声明明确指出无工具权限系统与沙箱、以用户账号完整权限运行，且提供商与模型仅做过极有限实测。
 
 ## 筛选速览
 
@@ -20,16 +20,16 @@
 
 ## 能力要点
 
-- 单个约 4MB 静态二进制，无需运行时，平均内存 30MB 以内
-- 9 个工具（read/write/edit/bash/grep/find/ls/cd/webfetch），CLI 与 TUI 共用 agent 逻辑
-- SQLite 对话持久化、上下文压缩、prompt 缓存亲和、断流自动重试
-- 18 家内置提供商预设与编译进程序的模型能力表
+- 单个静态二进制约 4 MB，无需运行时，内存占用 30 MB 以内
+- 9 个工具（read/write/edit/shell/grep/glob/ls/cd/webfetch）与流式对话、思考块
+- SQLite 持久化、上下文压缩、prompt 缓存亲和
+- 18 家内置提供商预设，代理按次显式启用，程序剔除环境代理变量
 
 ## 适用场景
 
-- 在终端里让 AI 代为读写文件、执行命令、抓取网页完成编码任务
-- 以无界面 CLI 子命令（ask 等）单轮调用并按退出码集成脚本
-- 低资源环境运行轻量编码代理
+- 在终端用对话方式读写文件、执行 shell 命令完成编码任务
+- 通过 CLI 的 ask 子命令无界面发送一轮对话
+- 在 Windows/WSL 环境下使用便携式 AI 编码助手
 
 ## 场景标签
 
@@ -37,8 +37,8 @@
 
 ## 证据(README 行号)
 
-> L5: 用 Zig 0.17 写的 TUI AI 编码助手，仿照 pi 提供 9 个工具（read / write / edit / bash / grep / find / ls / cd / webfetch）：
-> L71: ./zig-out/bin/SkyNet.exe ask -new -title "随便聊聊" "你好"    # 无界面发送一轮对话
+> L5: 用 Zig 0.17 写的 TUI AI 编码助手，仿照 pi 提供 9 个工具（read / write / edit / shell / grep / glob / ls / cd / webfetch）：
+> L7: CLI 与 TUI 共用同一套 agent 逻辑。
 
 ## 星数曲线
 
@@ -54,4 +54,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-11-01 · 置信度 high · 依据 README sha `58e0f6e3dae3` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-29 · 置信度 high · 依据 README sha `405117a7ca1a` · [字段定义](../../DATASET.md)*

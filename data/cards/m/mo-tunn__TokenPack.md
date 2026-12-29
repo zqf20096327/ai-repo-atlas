@@ -2,9 +2,9 @@
 
 ⭐ 14 · Python · NOASSERTION · 推送 2026-12-02 · [GitHub](https://github.com/mo-tunn/TokenPack) · 个人维护
 
-**把长文档/代码库/PDF 打包为预算内紧凑 LLM 上下文的 CLI**
+**把长文档/代码库按 token 预算压缩成证据密集的 LLM 上下文**
 
-面向开发者的上下文打包工具：将文档、代码、PDF、表格或整个文件夹按标题/段落/语义切分，用本地嵌入模型（all-MiniLM-L6-v2）加证据评分对 chunk 排序，在 token 预算内贪心填充，输出 Markdown 上下文文件供任意 LLM 或 agent 使用；打包过程不调用 LLM，可选叠加 LLMLingua/LongLLMLingua 压缩。以 pip 包与 CLI 提供，支持本地 stdio MCP 服务器（pack_context / read_packed_context 两个工具），预算可手动或自动估算。实验数据自述为探索性试点，非统计确立结论。采用 Business Source License 1.1。
+本地运行的上下文打包 CLI/MCP 服务：将文档、代码、PDF、表格、文件夹做结构感知分块，用本地嵌入与证据混合评分排序，在 token 预算内贪心选取最高价值片段，输出 Markdown 上下文文件供任意 LLM/agent 使用。打包过程不调用 LLM，可选接入 LLMLingua/LongLLMLingua 做二级压缩。提供 MCP 工具 pack_context/read_packed_context，默认限制在 --workspace 内读写。README 附带 QASPER/LongBench v2 实验数据并声明其为探索性结果，许可为 Business Source License 1.1。
 
 ## 筛选速览
 
@@ -20,25 +20,26 @@
 
 ## 能力要点
 
-- 结构感知切分 + 证据混合评分 + 预算贪心打包，打包时不调用 LLM
-- 本地嵌入模型 all-MiniLM-L6-v2，支持 --offline-models
-- 可作为本地 stdio MCP 服务器供 agent 使用，默认限定 --workspace 读写
-- 支持 PDF/Office/代码/数据配置等多类输入（部分需安装 extras）
+- 结构感知分块 + 证据混合评分 + 预算贪心打包，过程不调用 LLM
+- 支持 txt/md/PDF/HTML/CSV/JSON/Office 及多语言代码文件
+- 可作本地 stdio MCP 服务器供 agent 调用（pack_context/read_packed_context）
+- 可选 LLMLingua/LongLLMLingua 二级压缩（需 compression extra）
 
 ## 适用场景
 
-- 把整篇论文或整个代码仓库压缩成能贴给 LLM 的上下文文件
-- 让 agent 通过 MCP 读取大型本地工作区而无需上传全部内容
-- 在固定 token 预算下保留与查询最相关的证据片段
+- 把论文 PDF 压缩到指定 token 预算再喂给聊天模型
+- 把整个代码仓库打包成单个上下文文件供 agent 阅读
+- 通过 MCP 让本地 agent 处理大型工作区而无需上传全部文件
 
 ## 场景标签
 
-`RAG` · 领域:知识与检索
+`RAG` `语义搜索` `文档解析` · 领域:知识与检索
 
 ## 证据(README 行号)
 
 > L14: TokenPack-RAG selects the most useful parts of documents, code, PDFs, tables, and folders under a strict token budg
 > L39: - Helps agents work with large local workspaces through MCP without uploading everything.
+> L169: Run TokenPack-RAG as a local stdio MCP server:
 
 ## 星数曲线
 
@@ -54,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-10-31 · 置信度 high · 依据 README sha `4059651d8c46` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-29 · 置信度 high · 依据 README sha `33820f903502` · [字段定义](../../DATASET.md)*

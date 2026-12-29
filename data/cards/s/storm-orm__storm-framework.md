@@ -2,9 +2,9 @@
 
 ⭐ 14 · Java · Apache-2.0 · 推送 2026-12-27 · [GitHub](https://github.com/storm-orm/storm-framework) · [官网](https://orm.st) · 组织维护
 
-**面向 Kotlin/Java 的类型安全 SQL-first ORM，支持编码 Agent 集成**
+**面向 Kotlin/Java 开发者的类型安全 SQL-first ORM**
 
-面向 Kotlin 2.0+ 与 Java 21 的 ORM 框架：以不可变 data class 实体与编译期元模型（User_/City_）提供类型安全 DSL，实体图单查询加载，无代理、无持久化上下文，无 N+1。模块化设计，通过 Gradle 插件或 BOM + Maven/Gradle 安装，提供 PostgreSQL/MySQL/Oracle/SQL Server/SQLite/H2 等 JDBC 方言。针对编码 Agent 设计：npx @storm-orm/cli init 为 Claude Code、Cursor、GitHub Copilot、Windsurf、Codex 安装规则与技能，可选部署只读 MCP server 供 Agent 读取 schema。限制：Java 路径使用 String Templates 预览特性，编译运行锁定在 JDK 21。
+面向 Kotlin 2.0+ 与 Java 21+ 的 ORM：实体为不可变 data class/record，编译期生成元模型与类型检查，查询以编译期 DSL 与 SQL 模板表达，无代理、无懒加载、无持久化上下文，实体图单查询加载。模块化发布，提供 Spring Boot/Ktor starter 与 Micrometer 集成，支持 7 种数据库方言及任何 JDBC 兼容库。特色是 Agentic Coding 支持：CLI 一条命令为编码 agent 安装规则与技能，可选启动本机只读 MCP server。
 
 ## 筛选速览
 
@@ -20,25 +20,27 @@
 
 ## 能力要点
 
-- 不可变实体 + 编译期元模型，查询类型错误在编译期暴露
-- 实体图单查询加载，无代理/懒加载/持久化上下文
-- npx @storm-orm/cli 为多种编码 Agent 安装规则与技能，可选只读 MCP server
-- 模块化方言包覆盖 PostgreSQL/MySQL/Oracle/SQL Server/SQLite/H2 等
+- 不可变 data class/record 实体，编译期元模型与类型安全查询
+- Agentic Coding：npx @storm-orm/cli init 为 Claude Code/Cursor 等安装规则、技能与可选只读 MCP server
+- 支持 PostgreSQL/MySQL/MariaDB/Oracle/SQL Server/SQLite/H2 方言及任意 JDBC 数据库
+- 提供 Spring Boot/Ktor starter、GraalVM native image 示例与 Flow/Stream 批量流式处理
 
 ## 适用场景
 
-- Kotlin/Java 项目替代传统 ORM 做类型安全数据访问
-- 让 Claude Code/Cursor 等编码 Agent 直接读懂并操作数据模型
-- 从 JPA/Hibernate 迁移到 SQL-first 的映射方案
+- Kotlin/Java 后端项目中做类型安全的数据库访问
+- 从 JPA/Hibernate 迁移到 SQL-first 的 ORM
+- 在 Spring Boot 或 Ktor 服务中集成 ORM 与指标追踪
+- 让编码 agent 基于项目 schema 生成并自校验数据库代码
 
 ## 场景标签
 
- · 领域:软件开发/数据访问
+ · 领域:开发工具/数据库访问
 
 ## 证据(README 行号)
 
-> L11: **Storm is the type-safe, SQL-first ORM for Kotlin 2.0+ and Java 21, built for agentic coding and performance.** Im
-> L153: It installs Storm's rules and skills for Claude Code, Cursor, GitHub Copilot, Windsurf and Codex. An existing `CLA
+> L11: **Storm is the type-safe, SQL-first ORM for Kotlin 2.0+ and Java 21+, built for agentic coding and performance.** I
+> L169: It installs Storm's rules and skills for Claude Code, Cursor, GitHub Copilot, Windsurf and Codex. An existing `CLA
+> L268: Storm targets Kotlin 2.0+ and Java 21+, and runs on JDK 21 or later. See String Templates for how SQL templates wo
 
 ## 星数曲线
 
@@ -54,4 +56,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-11-01 · 置信度 high · 依据 README sha `d39b74391a4b` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-29 · 置信度 high · 依据 README sha `5074ec103e3f` · [字段定义](../../DATASET.md)*

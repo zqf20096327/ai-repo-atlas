@@ -2,9 +2,9 @@
 
 ⭐ 15 · Go · MIT · 推送 2026-12-25 · [GitHub](https://github.com/ai-pivot/xbot) · [官网](https://ai-pivot.github.io/xbot/) · 组织维护 · 中文 README
 
-**自托管多渠道 AI Agent 服务器：浏览器/飞书/终端共用一个 Agent**
+**自托管多渠道 AI Agent 服务器，带 Web UI 与沙箱工具执行**
 
-用 Go 编写的自托管 AI Agent：以 Web UI 为主要界面（会话、实时流式进度、文件预览、Git 面板、内置终端、模型选择器），并支持飞书、终端渠道共用同一 Agent 与 LLM 配置，具备多账户/团队共享 LLM 配置、插件系统、技能包、SubAgents、多智能体群聊、全局与每会话 MCP 服务器（stdio+HTTP）以及 Shell/文件/网络/定时任务等内置工具。通过一条命令安装二进制与 Web UI（Linux/macOS/Windows 脚本，含 GFW 镜像脚本），xbot-cli serve 启动后经 http://localhost:8082 配置 LLM 订阅。
+以 Go 编写的自托管 AI Agent：用户在自己服务器上运行，通过 Web UI（主界面）、飞书或终端渠道驱动同一 agent。内置 Shell、文件读写、网页搜索、定时任务、子 agent、插件等工具，支持多轮会话、流式进度、模型选择器、git 面板与内置终端；插件系统提供视图/面板/工具/钩子/渠道扩展，支持全局与会话级 MCP 服务器，多租户共享管理员配置的同一 LLM。数据留在自有服务器。安装脚本一键部署二进制+Web UI+内置插件，支持 systemd 服务模式与国内 CDN 镜像。
 
 ## 筛选速览
 
@@ -20,26 +20,27 @@
 
 ## 能力要点
 
-- Web UI 为主界面：多轮会话、工具卡片、文件预览、内置终端、移动端自适应
-- 飞书/终端渠道与 Web 共享同一 Agent 与 LLM 配置，支持团队统一配置
-- 插件/技能/SubAgents/多智能体群聊与 MCP（stdio+HTTP）扩展机制
-- 内置 Shell、文件 I/O、Web 搜索、定时任务、SubAgent 等工具
+- Web UI 为主界面：会话、流式进度、文件预览、git 面板、内置 PTY 终端
+- 内置工具集：Shell/文件/Web 搜索/定时任务/子 agent/多模态图片输入
+- 飞书/终端/Web 多渠道共享同一 agent 与 LLM 配置
+- 扩展机制：Skills、SubAgents、群聊讨论、MCP（stdio+HTTP）、Hooks
 
 ## 适用场景
 
-- 在自己服务器上运行带 Web 界面的 AI Agent，数据不出服务器
-- 团队通过飞书或终端使用同一配置的 Agent
-- 用插件、技能包和 MCP 服务器扩展 Agent 能力
+- 团队自托管共享 LLM 配置的 agent 服务，数据不出服务器
+- 通过飞书机器人在工作流中调用带工具的 agent
+- 在浏览器中让 agent 执行 shell、读写文件、搜索网页等任务
+- 用插件与 MCP 按需扩展 agent 能力
 
 ## 场景标签
 
-`Agent 框架` `多智能体` `AI 助手` · 领域:Agent 开发
+`AI 助手` · 领域:对话与助手
 
 ## 证据(README 行号)
 
 > L20: **xbot** is a self-hosted AI agent you run on your own server and drive from the
-> L21: **browser**. It uses tools — Shell, file I/O, web search, scheduled tasks,
-> L105: 2. **Add your LLM** — gear icon (bottom-right) → **LLM** → add a subscription:
+> L25: The **Web UI is the primary surface**: sessions and live streaming, file
+> L192: - **MCP** — global and per-session MCP servers (stdio + HTTP), pooled across sessions
 
 ## 星数曲线
 
@@ -55,4 +56,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-10-30 · 置信度 high · 依据 README sha `754eb6fc759e` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-29 · 置信度 high · 依据 README sha `a49122d493f2` · [字段定义](../../DATASET.md)*

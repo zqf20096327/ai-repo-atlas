@@ -2,9 +2,9 @@
 
 ⭐ 15 · Python · Apache-2.0 · 推送 2026-12-10 · [GitHub](https://github.com/REIL-UConn/modular-ml) · [官网](https://modular-ml.readthedocs.io) · 组织维护
 
-**面向科研的模块化可复现 ML 实验框架**
+**面向科研 R&D 的模块化可复现 ML 实验框架**
 
-后端无关的机器学习实验框架，供研究场景设计、训练和评估 ML 流水线。核心抽象包括：FeatureSet 数据容器与视图、内置 splitters/samplers（支持分层、分组、三元组等批次策略）、包装 PyTorch/TensorFlow/scikit-learn 模型的后端包装器、以 DAG 组织的 ModelGraph（可混用后端）、绑定损失到节点的 AppliedLoss，以及 Train/Fit/Eval 三类实验阶段。所有主要类实现序列化，可导出为单一 .mml 文件实现复现与共享。需 Python >= 3.10。
+ModularML 是一个后端无关的 Python 机器学习框架，用于设计、训练和评估 ML pipeline，面向科研与科学工作流。核心机制包括：FeatureSet 数据容器与视图、可分层/分组/三元组采样的 sampler、统一封装 PyTorch/TensorFlow/scikit-learn 模型的后端包装器、DAG 形式的 ModelGraph 多分支模型图、多目标 AppliedLoss、Train/Fit/Eval 分阶段训练编排，以及基于配置序列化的可复现性——所有实验可导出为单个 .mml 文件共享。要求 Python >= 3.10，Apache 2.0 许可。
 
 ## 筛选速览
 
@@ -20,25 +20,26 @@
 
 ## 能力要点
 
-- Torch/TensorFlow/scikit-learn 后端包装器，DAG 中可混用后端
-- TrainPhase/FitPhase/EvalPhase 三类实验阶段，实验对象统一编排
-- 所有主要类支持序列化，可导出为单一 .mml 文件复现实验
-- 内置回调（EarlyStopping、评估等）与断点续训检查点
+- FeatureSet/FeatureSetView 结构化数据容器与命名数据划分
+- Torch/TensorFlow/scikit-learn 统一后端包装器与 DAG ModelGraph
+- TrainPhase/FitPhase/EvalPhase 分阶段训练编排与 Experiment 容器
+- 配置/状态序列化，实验可导出为单一 .mml 文件
 
 ## 适用场景
 
-- 科研项目中构建可复现的复杂多分支模型实验
-- 在统一接口下混用 PyTorch、TensorFlow 与 scikit-learn 组件
-- 跨折交叉验证等执行策略下重放同一实验计划
+- 搭建多分支、多后端模型的科学机器学习实验
+- 通过配置驱动的实验定义保证结果可复现并分享 .mml 文件
+- 对同一实验计划做交叉验证等跨折回放
+- 电池建模等科研领域的特征工程与训练流程管理
 
 ## 场景标签
 
-`科研工具` · 领域:学习与行业
+`科研工具` `MLOps` · 领域:学习与行业
 
 ## 证据(README 行号)
 
 > L11: ModularML is a flexible, backend-agnostic machine learning framework for designing, training, and evaluating machin
-> L14: > ModularML provides a plug-and-play ecosystem of interoperable components for data preprocessing, sampling, modeli
+> L31: - Use your own **PyTorch or TensorFlow models**, select from pre-existing templates, or wrap third-party estimators
 
 ## 星数曲线
 
@@ -54,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-10-31 · 置信度 high · 依据 README sha `39b76e800e3f` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-29 · 置信度 high · 依据 README sha `d5e2c22f94c8` · [字段定义](../../DATASET.md)*

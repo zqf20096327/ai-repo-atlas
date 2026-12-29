@@ -2,9 +2,9 @@
 
 ⭐ 14 · TypeScript · Apache-2.0 · 推送 2026-12-25 · [GitHub](https://github.com/giftsofprometheus/giftsofprometheus-cli) · [官网](https://giftsofprometheus.com/?utm_source=github&utm_medium=repo&utm_campaign=cli) · 组织维护
 
-**俄语 AI 知识目录 CLI：供开发者与其 AI 代理检索大会演讲转录**
+**俄语 AI 知识目录 CLI：为用户与 AI 代理检索会议演讲与转录**
 
-将 AI 大会演讲目录（含俄语标题、TL;DR、时间戳章节、演讲者简介、完整转录）开放给终端和 AI 代理：代理可按用户任务检索演讲、读取转录并保存收藏至网站账户。npm 全局安装，需 Node.js 22.12+；`ask`/转录/收藏/推荐等命令需免费账户，`talks search`/`list`/`get` 无需账户。仓库附带 agent skill，可通过 npx skills、Claude Code 插件或 AGENTS.md 安装；CLI 每日检查更新并比对已安装的 skill 副本哈希。目录代码为 Apache-2.0，目录内容归平台与演讲作者所有。
+面向终端与 AI 代理的俄语 AI 知识目录客户端：收录 AI 工程会议演讲的俄语标题、TL;DR、带时间戳章节、讲者档案与完整转录，主题覆盖编码代理、RAG、evals、MCP、代理架构等。提供 CLI（npm 安装，需 Node.js 22.12+）与免安装的远程 MCP 服务器（Streamable HTTP + OAuth）两种接入方式；代理可按任务挑选演讲、读取转录并保存收藏至网站账户，账号与站点通用。转录、收藏与个性化推荐需免费账号。
 
 ## 筛选速览
 
@@ -20,26 +20,26 @@
 
 ## 能力要点
 
-- 供终端与 Claude Code/Codex/Cursor 使用的 AI 演讲目录访问接口
-- 附带 agent skill，可通过 npx skills 或 Claude Code 插件安装
-- 使用 --json 输出以便代理调用，遇到 502/503/504 错误自动重试两次
-- skill 副本每日哈希检查，使用 doctor/update 命令管理
+- 提供 CLI 与远程 MCP 服务器两种接入路径，支持 Claude Code、Codex、Cursor 等
+- 仓库内置 skill 与 plugin 安装方式，指导代理何时及如何调用 CLI
+- 代理运行时自动输出紧凑 JSON，并以退出码区分机器续做/需人工介入
+- 目录含 AI Engineer、智源大会、云栖大会等会议演讲与主题分类表
 
 ## 适用场景
 
-- 让代理根据我当前任务推荐相关的 AI 大会演讲
-- 直接在终端搜索并阅读演讲的俄语转录，无需观看视频
-- 在网站账户和代理之间同步收藏与兴趣
+- 让 AI 代理按我的任务挑选相关 AI 工程演讲并解读转录
+- 在终端直接搜索会议演讲与转录片段
+- 为团队沉淀俄语版 AI 开发实践资料与会议日程
 
 ## 场景标签
 
- · 领域:AI 知识聚合/开发者工具
+ · 领域:AI 知识聚合/开发者知识库
 
 ## 证据(README 行号)
 
 > L5: **Дары Прометея** — мировые знания об ИИ на русском: доклады о разработке с AI-агентами, RAG, evals, MCP и AI-продук
-> L7: Этот CLI открывает каталог для терминала и AI-агентов: Claude Code, Codex, Cursor и других. Агент сам подберёт докла
-> L86: **Конференции:** AI Engineer World's Fair 2026, AI Engineer World's Fair 2025, AI Engineer Europe 2026, Agentic Dev
+> L7: Этот CLI открывает каталог для терминала и AI-агентов: Claude Code, Codex, Cursor и других. Для ChatGPT, Claude и ре
+> L69: В репозитории есть skill: он объясняет агенту, когда и как пользоваться CLI. Поставить его можно через skills:
 
 ## 星数曲线
 
@@ -55,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-11-21 · 置信度 high · 依据 README sha `268f1ee0eb5f` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-29 · 置信度 high · 依据 README sha `38dcb33ed1cf` · [字段定义](../../DATASET.md)*

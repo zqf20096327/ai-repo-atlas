@@ -2,15 +2,15 @@
 
 ⭐ 14 · Rust · MIT · 推送 2026-11-17 · [GitHub](https://github.com/ranjan-mohanty/logai) · 个人维护
 
-**AI 驱动的日志分析 CLI：解析、聚类错误并给出修复建议**
+**面向开发者的日志分析 CLI：解析、分组并用 AI 解释错误**
 
-Rust 编写的命令行日志分析工具：自动检测 JSON、纯文本、Apache、Nginx、Syslog 等格式，解析多行日志（堆栈、JSON 对象），按动态值归一化聚类相似错误并去重统计；可选调用 AI（OpenAI/Claude/Gemini/Ollama/AWS Bedrock）解释错误并给出修复建议，支持并行请求、指数退避重试与本地响应缓存。输出支持彩色终端、HTML 报告与 JSON 格式，支持 stdin 管道、TOML 配置文件与 MCP 协议接入外部工具，跨 Linux/macOS/Windows 平台。
+Rust 编写的命令行日志分析工具：自动识别 JSON、纯文本、Apache、Nginx、Syslog 等格式，按归一化动态值聚类相似错误并去重统计，可选接入 LLM 对错误组进行解释并给出修复建议。AI 分析支持并发控制、指数退避重试与本地响应缓存，输出终端报告、交互式 HTML 或机器可读 JSON。安装途径包括安装脚本、Homebrew、Cargo 与预编译二进制；日志分析与 AI 解释两个环节可分离使用（AI 为可选步骤）。
 
 ## 筛选速览
 
 | 维度 | 判定 | 备注 |
 |---|---|---|
-| AI 角色 | `ai-native` | 本体是模型或模型工具 |
+| AI 角色 | `ai-enhanced` | 去掉 AI 部分产品仍成立 |
 | 许可风险 | `permissive` | MIT |
 | 部署形态 | `library` | 以包/库形式分发 |
 | 模型依赖 | local-ok | 支持本地模型 |
@@ -20,25 +20,26 @@ Rust 编写的命令行日志分析工具：自动检测 JSON、纯文本、Apac
 
 ## 能力要点
 
-- 多格式日志解析与自动格式检测，多行日志与元数据提取
-- 基于动态值归一化的错误聚类与去重统计
-- 5 个 AI 提供商可选，并行分析、重试与响应缓存
-- 终端/HTML/JSON 三种输出，支持 MCP 集成与 CI/CD 退出码
+- 多格式日志自动识别与基于模式聚类的错误分组
+- 可选接入 OpenAI/Claude/Gemini/Ollama/AWS Bedrock 做错误解释
+- 并发 AI 分析（1-20 可配）、指数退避重试与响应缓存
+- 支持 MCP 连接外部工具与数据源
 
 ## 适用场景
 
-- 排查应用日志中反复出现的错误并获取修复建议
-- 在 CI/CD 中自动化分析日志并以 JSON/退出码集成
-- 配合本地 Ollama 免费分析日志，不产生 API 费用
+- 排查应用报错时让工具聚类并解释海量错误日志
+- CI/CD 流水线中以 JSON 输出与退出码做自动化日志检查
+- 本地用 Ollama 免费跑日志错误分析
+- 生成 HTML 报告用于分享排查结论
 
 ## 场景标签
 
- · 领域:开发运维/日志分析
+ · 领域:开发者工具/日志分析
 
 ## 证据(README 行号)
 
-> L13: **AI-powered log analysis** - Parse, group, and understand your logs with AI.
-> L400: 4. **Analyze** - Uses AI to explain errors and suggest fixes (optional)
+> L26: LogAI is a CLI tool that analyzes application logs, groups similar errors, and
+> L406: 4. **Analyze** - Uses AI to explain errors and suggest fixes (optional)
 
 ## 星数曲线
 
@@ -54,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-10-31 · 置信度 high · 依据 README sha `602e6d7ac0af` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-29 · 置信度 mid · 依据 README sha `2bb5642bcaa8` · [字段定义](../../DATASET.md)*

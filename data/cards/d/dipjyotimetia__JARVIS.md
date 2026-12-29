@@ -2,17 +2,17 @@
 
 ⭐ 14 · Go · MIT · 推送 2026-11-18 · [GitHub](https://github.com/dipjyotimetia/JARVIS) · 个人维护
 
-**面向开发测试者的 AI 驱动 API 测试与流量检查 CLI**
+**给 API 测试者的 GenAI CLI：生成测试数据/场景并分析失败**
 
-用 Go 编写的命令行工具，结合 OpenAI、Anthropic、Google Gemini 或本地 Ollama 模型，从 OpenAPI 规格生成测试数据、测试场景、Pact 契约，并对 API 失败做 AI 根因诊断。同时内置 HTTP/HTTPS 代理流量检查器（记录/回放/透传、TLS 与 mTLS、路径路由、实时 OpenAPI 校验、9090 端口 Web UI）、自签名证书生成、gRPC curl 命令生成与 Jira/Confluence 集成。通过 GitHub Releases 下载二进制安装，配置支持 flag/环境变量/配置文件三级优先。
+Go 编写的命令行 API 测试助手：从 OpenAPI 规范生成测试数据与测试场景，分析失败原因，并通过代理记录流量、检查 TLS 与 OpenAPI 校验。LLM 调用经统一的 pkg/engine/llm 通道，用 LLM_PROVIDER 在 openai、anthropic、google、ollama 间切换，支持 LLM_MODEL 覆盖默认模型、LLM_BASE_URL 指向自定义端点。安装方式为下载平台二进制或从源码构建。
 
 ## 筛选速览
 
 | 维度 | 判定 | 备注 |
 |---|---|---|
-| AI 角色 | `ai-enhanced` | 去掉 AI 部分产品仍成立 |
-| 许可风险 | `none` | MIT |
-| 部署形态 | `None` |  |
+| AI 角色 | `ai-native` | 本体是模型或模型工具 |
+| 许可风险 | `permissive` | MIT |
+| 部署形态 | `desktop` | 安装包/桌面程序 |
 | 模型依赖 | local-ok | 支持本地模型 |
 | 硬件要求 | — | 无带数字的原话,不猜 |
 | 安装摩擦 | `low` | 无编译、无系统依赖或容器化 |
@@ -20,27 +20,25 @@
 
 ## 能力要点
 
-- 从 OpenAPI 规格生成测试数据/场景/Pact 契约，含边界值与多 locale
-- AI 失败分析：根因识别、错误分类、修复建议
-- HTTP/HTTPS 代理流量检查：记录/回放/透传、mTLS、路径路由、Web UI
-- 四家 AI 提供商可选，支持 LLM_PROVIDER 切换与自动探测
+- 从 OpenAPI 规范生成测试数据（可指定数量）与测试场景
+- 失败分析命令按条数限制输出分析结果
+- 代理记录流量、TLS 证书生成与 OpenAPI 校验的流量检查
+- 多 LLM 提供商统一接入，支持自定义端点与本地 Ollama
 
 ## 适用场景
 
-- 从 OpenAPI 规格批量生成测试数据与测试代码
-- 在开发或 CI/CD 流水线中代理并校验 API 流量
-- API 失败后用 AI 生成根因分析报告
-- 本地用 Ollama 免费模型跑测试生成，云端模型做关键分析
+- 根据已有 OpenAPI 规范批量生成测试数据与测试场景
+- 测试失败后用 AI 分析失败原因
+- 录制并检查 API 流量，验证是否符合 OpenAPI 规范
 
 ## 场景标签
 
-`代码生成` · 领域:编码与开发
+ · 领域:软件测试/开发工具
 
 ## 证据(README 行号)
 
-> L3: An AI-powered CLI tool for intelligent API testing and traffic inspection
-> L9: Jarvis is a comprehensive CLI tool that leverages **multiple AI providers** (OpenAI, Anthropic, Google, Ollama) to r
-> L32: - **HTTP/HTTPS Proxy**: Record, replay, and analyze API traffic with TLS and mTLS support
+> L3: AI-powered CLI for API testing: generate test data and scenarios from OpenAPI, analyse failures, and inspect traffic
+> L33: Generation and failure analysis call one LLM through `pkg/engine/llm`. Set `LLM_PROVIDER` to `openai`, `anthropic`,
 
 ## 星数曲线
 
@@ -56,4 +54,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-10-31 · 置信度 high · 依据 README sha `4b980fb9ff80` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-29 · 置信度 high · 依据 README sha `f997e9760594` · [字段定义](../../DATASET.md)*

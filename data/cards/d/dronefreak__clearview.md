@@ -2,9 +2,9 @@
 
 ⭐ 15 · Python · Apache-2.0 · 推送 2026-11-25 · [GitHub](https://github.com/dronefreak/clearview) · [官网](https://huggingface.co/spaces/dronefreak/clearview-derain-demo) · 个人维护
 
-**PyTorch 图像去雨工具：单图/目录/视频去雨，含训练与评测**
+**给开发者的 PyTorch 图像去雨模型库与训练工具**
 
-基于 PyTorch 的神经图像去雨项目：提供 clearview-inference 命令行工具处理单图、图像目录与视频（视频逐帧处理、无时序一致性项），clearview-train / clearview-evaluate 用于训练与评测。含 10 种架构（Restormer、UNet、NAFNet Small/Mid/Large、ResNet-UNet、Histoformer 仅推理），权重托管于 Hugging Face；采用合成+真实混合数据训练（5 个数据源、真实域 2x 过采样）与混合验证指标选点。提供 HuggingFace 在线 demo，本地运行需 git clone 源码并 pip 安装。限制：视频处理可能存在帧间闪烁，roadmap 中时序一致性、移动端部署、雪雾去除尚未完成。
+提供图像去雨（image deraining）的完整 PyTorch 实现：包含 10 种架构（Restormer、NAFNet、UNet、ResNet-UNet 等）的训练与推理代码，在 5 个混合真实/合成雨数据集（共 34,264 对）上训练，并提供 PSNR/SSIM 基准结果。通过 clearview-inference/clearview-train/clearview-evaluate 三个 CLI 支持单图、目录、视频推理与单 GPU 训练、断点续训。权重发布在 Hugging Face，另有在线 Demo。视频去雨无时序一致性项，可能存在帧间闪烁。
 
 ## 筛选速览
 
@@ -20,16 +20,16 @@
 
 ## 能力要点
 
-- clearview-inference 支持单图/目录/视频三种输入自动匹配
-- 10 种去雨架构，9 种按统一混合域配方训练，权重托管 Hugging Face
-- 5 个数据源混合训练（34,264 对），真实域 2x 过采样
-- 提供 clearview-train / clearview-evaluate 训练与评测命令及混合验证选点机制
+- 10 种架构共享同一混合域训练配方与混合验证集选点
+- 支持单图/目录/视频三种输入的推理 CLI
+- 5 源混合训练数据，真实数据 2 倍过采样
+- 支持自定义 rainy/clean 图像对数据集与多源混合配置
 
 ## 适用场景
 
-- 对雨景照片或视频批量做去雨处理
-- 在自有雨数据集上训练或微调去雨模型
-- 对比不同去雨架构在合成/真实测试集上的 PSNR/SSIM
+- 去除单张照片中的雨痕
+- 批量处理一个文件夹的雨天图像
+- 在自己的雨数据集上训练去雨模型并评测
 
 ## 场景标签
 
@@ -37,8 +37,8 @@
 
 ## 证据(README 行号)
 
-> L58: clearview-inference --model unet --weights clearview-derain-unet.pth \
-> L142: |Test Set|Domain|Restormer|NAFNet (Large)|NAFNet (Mid)|UNet (Vanilla)|ResNet50-UNet|
+> L1: # 🌧️ ClearView: Neural Image Deraining
+> L43: `clearview-inference` handles a single image, a directory of images, or a video, matching input/output type automat
 
 ## 星数曲线
 
@@ -54,4 +54,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-10-31 · 置信度 mid · 依据 README sha `a6ab462649b5` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-29 · 置信度 high · 依据 README sha `225db38cfd0d` · [字段定义](../../DATASET.md)*

@@ -2,9 +2,9 @@
 
 ⭐ 15 · Lua · MIT · 推送 2026-12-22 · [GitHub](https://github.com/fadedDexofan/lightroom-agent) · [官网](https://www.npmjs.com/package/lightroom-agent) · 个人维护
 
-**让 AI agent 在 Lightroom Classic 中筛选、修图、蒙版并导出照片**
+**给摄影师用 AI agent 在 Lightroom Classic 中选片、修图、遮罩与导出**
 
-由 MCP 服务器与 Lightroom Classic 插件两部分组成，向 Claude Code、Codex CLI、Claude Desktop 等任何 MCP 客户端提供目录检索、Develop 滑块、蒙版、组织与导出工具；内置 skill 教会 agent 两轮筛选、逐光照情境先修样片再批量套用、检查蒙版边缘，并在 Lightroom 自身渲染上核验每次修改（含导出文件的裁切检查）。要求 macOS 与 Lightroom Classic 15.0+、Node.js 20+；工具会直接写入打开的目录，可用只读环境变量关闭写操作。
+由一个 MCP 服务器与一个 Lightroom Classic 插件组成：向 Claude Code、Codex 等 MCP 客户端提供目录检索、Develop 滑块、遮罩创建与导出等工具，并内置一份技能文件教 agent 按两遍筛选、先试调后批量、检查遮罩边缘与导出结果的工作流程；每次修改可在 Lightroom 自身渲染上核验。需要 macOS 上的 Lightroom Classic 15.0+ 与 Node.js 20+，通过 stdio 接入任意 MCP 客户端，写操作会直接修改打开的目录（提供只读环境变量开关）。
 
 ## 筛选速览
 
@@ -20,16 +20,16 @@
 
 ## 能力要点
 
-- MCP 服务器 + Lightroom Classic 插件，支持任意 stdio MCP 客户端
-- 工具覆盖筛选（cull）、Develop、AI/渐变/画笔蒙版、组织与 HDR JPEG/AVIF/JPEG XL 导出
-- 内置 skill：两轮筛选、代表性帧先行修图、导出后在 Lightroom 渲染上核验
-- 提供只读模式、本地令牌认证与详细计时日志
+- MCP 服务器 + Lightroom Classic 插件，提供选片、Develop、遮罩、整理、导出、后台任务六类工具
+- 内置 skill 教 agent 两遍选片、代表帧试调后批量复制、导出后核验
+- 在 Lightroom 自身渲染上检查每次修改，导出后可检测主体内裁切
+- 支持只读模式、令牌鉴权与 localhost 监听
 
 ## 适用场景
 
-- 让 agent 批量筛选连拍照片并给出拒选理由
-- 让 agent 按提示为照片做修图与天空蒙版并对比前后效果
-- 批量按星级整理关键词、收藏集并按预设导出社媒尺寸
+- 让 agent 批量筛选昨天的鸟类连拍并剔除糊片
+- 按风格描述批量修图并保留原快照
+- 把本周五星照片导出为 4:5 的 Instagram 用图
 
 ## 场景标签
 
@@ -38,7 +38,8 @@
 ## 证据(README 行号)
 
 > L14: lightroom-agent is an MCP server and a Lightroom Classic plug-in. It gives Claude Code, Codex or any other MCP clie
-> L27: > **Needs:** Lightroom Classic 15.0 or later on macOS (Windows is untested) and Node.js 20 or later.
+> L54: |**Cull**|Search the catalog by file type (including HEIC) and other filters, rank bird and portrait bursts by blur
+> L26: > **Works with:** Claude Code, Codex CLI, Claude Desktop and any other MCP client over stdio.
 
 ## 星数曲线
 
@@ -54,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-10 · 置信度 high · 依据 README sha `e0dca3fc15b8` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-29 · 置信度 high · 依据 README sha `2a2820d1fd8f` · [字段定义](../../DATASET.md)*

@@ -2,9 +2,9 @@
 
 ⭐ 14 · TypeScript · MIT · 推送 2026-11-27 · [GitHub](https://github.com/broxhq/qpilot) · [官网](https://brox.sh/) · 组织维护
 
-**AI agent：在真实浏览器中执行纯文本手工测试用例**
+**为手工测试用例编写者提供 AI agent 在真实 Chrome 中执行 E2E 测试**
 
-面向 QA 与测试人员的浏览器测试 agent：粘贴纯文本测试用例（无需代码、选择器或配置文件），agent 打开 Chrome 逐步执行，实时输出每步 pass/fail/warn 及引用页面证据与失败截图；遇到 OTP/验证码会暂停询问后继续。支持附件上传与 .md 文件夹批量运行。模型接入 Anthropic 或任意 OpenAI 兼容端点（需支持工具调用），本地运行，通过 npx qpilot 一键安装。需要 Node.js 20.12+ 与 Chrome。
+用户粘贴纯文本手工测试用例后，AI agent 在本地 Chrome 中逐步执行并输出每步 pass/fail/warn 判定，附期望/实际结果与截图。机制上通过 accessibility tree 读取页面、对每个通过步骤做独立二次核验、以像素和 RGB 度量尺寸颜色而非目测，支持请求 mock 与请求日志、OTP/captcha 暂停交人工。限制：模型须支持 tool calling，WebSocket 消息不记录，运行记录仅保存在内存中（最近 50 次）。提供 npm 命令行与 macOS/Windows 桌面应用两种形态。
 
 ## 筛选速览
 
@@ -12,24 +12,25 @@
 |---|---|---|
 | AI 角色 | `ai-native` | 本体是模型或模型工具 |
 | 许可风险 | `permissive` | MIT |
-| 部署形态 | `library` | 以包/库形式分发 |
-| 模型依赖 | local-ok | 支持本地模型 |
+| 部署形态 | `desktop` | 安装包/桌面程序 |
+| 模型依赖 | locked-api |  |
 | 硬件要求 | — | 无带数字的原话,不猜 |
 | 安装摩擦 | `low` | 无编译、无系统依赖或容器化 |
 | 成熟度 | — | 结构信号不足 |
 
 ## 能力要点
 
-- 纯文本测试用例驱动，无需测试代码与选择器
-- 逐步实时 pass/fail/warn 判定，含页面证据与失败截图
-- 遇 OTP/验证码暂停人工介入后继续
-- 支持任意 OpenAI 兼容端点（Qwen/vLLM/Ollama 等），需工具调用能力
+- 每个 pass 步骤经独立模型调用二次核验，可疑结果降级为 warn
+- 尺寸、位置、重叠与颜色从浏览器像素级测量而非模型目测
+- 请求 mock、请求日志与控制台错误归因到具体步骤
+- OTP/captcha 暂停询问用户，登录态可跨运行保留
 
 ## 适用场景
 
-- 把手写/Confluence 里的测试步骤变成可自动执行的浏览器测试
-- 改版后无需维护选择器地重跑回归用例
-- 对内网或 staging 环境做本地化测试执行
+- 把 Confluence 里的手工测试用例直接在浏览器中执行并出报告
+- 改版后无需维护测试脚本即可重跑回归用例
+- 验证页面发出的 API 请求体与响应内容
+- 批量运行文件夹中的 .md 测试用例
 
 ## 场景标签
 
@@ -37,8 +38,9 @@
 
 ## 证据(README 行号)
 
-> L3:  An AI agent that runs your manual test cases in a real browser.
-> L21: — or any OpenAI-compatible endpoint (Qwen, vLLM, Ollama, a corporate gateway).
+> L3:  Paste a manual test case. An AI agent runs it in real Chrome and tells you which step broke — with proof.
+> L21: **Needs:** Node.js 20.12+, Google Chrome, and an Anthropic API key
+> L74: 1. Paste a plain-text test case — the messy kind a PM writes in Confluence is fine.
 
 ## 星数曲线
 
@@ -54,4 +56,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-10-31 · 置信度 high · 依据 README sha `a8a8bbcead85` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-29 · 置信度 high · 依据 README sha `10853ea2fd55` · [字段定义](../../DATASET.md)*

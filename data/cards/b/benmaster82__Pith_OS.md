@@ -2,9 +2,9 @@
 
 ⭐ 15 · Assembly · MIT · 推送 2026-12-01 · [GitHub](https://github.com/benmaster82/Pith_OS) · 个人维护
 
-**在 Linux 与裸机 x86-64 汇编上运行 LiquidAI LFM 模型的推理引擎**
+**用 x86-64 汇编本地运行 LiquidAI LFM 模型的推理引擎**
 
-以 NASM x86-64 汇编实现的 LiquidAI LFM3-1.7B（Q4_K_M GGUF）与 LFM2.5-350M（BF16）推理运行时，无 libc、无 Python（Python 仅用于构建与验证）。提供两种形态：Linux 可执行文件与可从 BIOS/UEFI 引导的独立操作系统 ISO，启动后进入 Unicode 聊天控制台。实现 BPE 分词器、AVX2/FMA 内核、最多 16 线程并行、block prefill 与采样；输出经与 Transformers FP32 参考实现逐块核对。MIT 许可，构建需 NASM、GNU ld、GNU make 与 Python tokenizers 包。
+以 NASM x86-64 汇编实现的 LiquidAI LFM3-1.7B（Q4_K_M GGUF）与 LFM2.5-350M（BF16）推理运行时，无 libc、无 Python。既可在 Linux 上以可执行文件运行，也可构建 ISO 从 BIOS/UEFI 裸机启动进入 Unicode 聊天控制台。实现 BPE 分词器、AVX2/FMA 计算核、最多 16 线程并行、块预填充与采样；LFM3 另提供 OpenAI 兼容 HTTP API（Linux 或裸机经以太网）。需 AVX2/FMA/F16C CPU，裸机需禁用 Secure Boot；请求逐个串行处理且无 TLS。
 
 ## 筛选速览
 
@@ -20,16 +20,16 @@
 
 ## 能力要点
 
-- 无 libc、无 Python 运行时的 x86-64 NASM 推理引擎
-- 可从 BIOS/UEFI 引导为独立操作系统，进入 Unicode 聊天控制台
-- AVX2/FMA 内核，支持最多 16 CPU 并行与 32,768 位置上下文
-- 分词器与模型输出经 FP32 参考实现逐块验证
+- LFM3-1.7B 与 LFM2.5-350M 两个模型的汇编推理实现，输出经 Transformers FP32 参考验证
+- 可从 BIOS/UEFI 裸机启动的独立内核 ISO（约 1.13 GB），启动后完全在内存中运行
+- OpenAI 兼容 API：/v1/chat/completions 流式/非流式，官方 openai Python 客户端可直接连接
+- 13 种键盘布局、CJK 与彩色 emoji 显示、/think 推理模式与采样参数命令
 
 ## 适用场景
 
-- 在裸机 PC 上不装系统直接从 U 盘引导进行本地 LLM 对话
-- 在 Linux 终端运行 LiquidAI LFM 模型做文本生成实验
-- 研究 LLM 推理内核的汇编级实现与数值验证方法
+- 无操作系统环境下从 U 盘启动直接与 LLM 对话
+- 在 Linux 上以汇编运行时本地推理 LFM3-1.7B
+- 通过 OpenAI 兼容 API 把裸机或 Linux 端模型接入现有客户端
 
 ## 场景标签
 
@@ -38,8 +38,8 @@
 ## 证据(README 行号)
 
 > L3:  LiquidAI language models in x86-64 NASM, on Linux and as a standalone operating system.
-> L8:  Runs on Linux and on bare metal with BIOS or UEFI
-> L28: Pithos CORE runs LiquidAI LFM3-1.7B, the main model, from its Q4_K_M GGUF, and LFM2.5-350M, the compact model, from
+> L30: Pithos CORE runs LiquidAI LFM3-1.7B, the main model, from its Q4_K_M GGUF, and LFM2.5-350M, the compact model, from
+> L13:  OpenAI-compatible API, also on bare metal over Ethernet
 
 ## 星数曲线
 
@@ -55,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-11-28 · 置信度 high · 依据 README sha `471c7f8c855e` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-29 · 置信度 high · 依据 README sha `cd0ede3c0d8d` · [字段定义](../../DATASET.md)*

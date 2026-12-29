@@ -2,9 +2,9 @@
 
 ⭐ 14 · TypeScript · MIT · 推送 2026-12-21 · [GitHub](https://github.com/devteapot/slop) · [官网](https://slopai.dev) · 组织维护
 
-**让 AI 直接观察与操作应用状态的协议与 SDK 集合**
+**让 AI 直接观察并操作应用状态的协议及多语言 SDK**
 
-SLOP 定义了一个应用与 AI 之间的状态感知协议：应用发布语义状态树，AI 可订阅子树、按可变深度查询，并通过节点上的上下文化 affordance 执行动作；状态变化以 JSON Patch 增量推送，附带注意力提示。提供 TypeScript、Python、Go、Rust 多语言 SDK、Chrome 扩展、桌面应用、CLI 与 MCP Apps bridge，并附带 MCP 对照基准测试。README 声明 v0.2.0 仍有限制：服务器端提供者不区分多用户会话、无自动重连、无背压、无局域网发现。
+SLOP 定义了一个协议：应用暴露语义状态树，AI 可按深度订阅、接收 JSON Patch 增量更新，并通过挂在节点上的上下文 affordances 执行动作，辅以注意力提示与渐进披露控制上下文规模。仓库提供规范文档、TypeScript/Python/Go/Rust SDK、多框架适配器、Chrome 扩展、CLI、桌面示例，以及与 MCP 互操作的桥接指南和对比基准套件。README 自述版本 v0.2.0，并列出多用户、断线重连、背压、局域网发现等未实现限制。
 
 ## 筛选速览
 
@@ -20,26 +20,27 @@ SLOP 定义了一个应用与 AI 之间的状态感知协议：应用发布语�
 
 ## 能力要点
 
-- 语义状态树 + JSON Patch 增量订阅推送
-- 上下文化 affordance：动作附着于所影响的节点
-- TypeScript/Python/Go/Rust 多语言 SDK 与框架适配器
-- Chrome 扩展、桌面应用、CLI、MCP Apps bridge 与 OpenClaw 集成
+- 语义状态树订阅与 JSON Patch 增量推送，支持变深查询与渐进披露
+- 动作以 contextual affordances 形式挂在受影响节点上
+- 提供 TypeScript/Python/Go/Rust 多语言 SDK 与多框架适配器
+- 包含 MCP Apps 桥接指南与 SLOP vs MCP 对比基准套件
 
 ## 适用场景
 
-- 让 AI agent 感知应用当前状态后再执行操作
-- 把现有 Web/桌面应用封装为 AI 可观察的 SLOP 提供者
-- 对比 SLOP 与 MCP 在同一应用上的 agent 表现
+- 为前端应用接入 AI agent，让 agent 读取实时应用状态
+- 让 agent 在界面上下文中执行节点级动作而非盲调用工具
+- 在 VS Code / Claude 等宿主中通过 MCP Apps 桥渲染 SLOP provider
+- 跨语言验证同一 blueprint 的协议实现一致性
 
 ## 场景标签
 
- · 领域:AI Agent 基础设施/协议
+`Agent 框架` · 领域:Agent 开发
 
 ## 证据(README 行号)
 
-> L3: SLOP is a protocol that lets AI observe and interact with application state directly — no screenshots, no scraping, 
-> L5: Applications expose a **semantic state tree** that AI can subscribe to, query at variable depth, and act on through 
-> L80: - MCP Interoperability — MCP Apps bridge, proxy, discovery alignment
+> L3: SLOP is a protocol that lets AI observe and interact with application state directly, with no screenshots, no scrapi
+> L18: SLOP fills the gap: a standard way for apps to **publish what they are** so AI can **see before it acts**.
+> L110: ## SDKs
 
 ## 星数曲线
 
@@ -55,4 +56,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-10-31 · 置信度 high · 依据 README sha `496583ce095e` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-29 · 置信度 high · 依据 README sha `a640a53c179c` · [字段定义](../../DATASET.md)*

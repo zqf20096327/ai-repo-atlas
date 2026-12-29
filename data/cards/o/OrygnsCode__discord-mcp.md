@@ -1,10 +1,10 @@
 # OrygnsCode/discord-mcp
 
-⭐ 15 · TypeScript · Apache-2.0 · 推送 2026-12-24 · [GitHub](https://github.com/OrygnsCode/discord-mcp) · [官网](https://orygn.tech/products/discord-mcp) · 个人维护
+⭐ 15 · TypeScript · Apache-2.0 · 推送 2026-12-24 · [GitHub](https://github.com/OrygnsCode/discord-mcp) · [官网](https://orygn.tech/products/discord-mcp) · 组织维护
 
-**让 AI 客户端通过 MCP 管理 Discord 服务器的工具集**
+**让 AI 助手通过 MCP 管理 Discord 服务器的工具服务器**
 
-一个 Model Context Protocol 服务器，把 Discord 服务器的聊天、消息、审核、AutoMod、服务器搭建等 164 个工具暴露给 AI 客户端调用。本体内不含 LLM 和云服务，仅通过用户自己的 bot token 与 Discord 通信；破坏性操作经预览加单次确认 token 控制，支持 MCP elicitation 弹窗由人确认。Node 22+ 运行，npx 一条命令完成向导式安装并写入客户端配置，另有源码与 Docker 部署方式，支持 stdio 与 HTTP 两种传输。
+一个 Model Context Protocol 服务器，通过用户自己的 Discord bot 向 AI 客户端（Claude Desktop、Cursor 等）提供 160+ 个工具，覆盖消息收发、审核、管理、服务器搭建、备份、AutoMod、安全审计与诊断等。内置安全模型：破坏性操作先返回预览与一次性确认令牌，支持撤销，提供只读模式与允许服务器白名单。自身不含 LLM，bot token 存于本地。提供 npx 一键初始化向导、源码构建与托管版本 Orygn。
 
 ## 筛选速览
 
@@ -20,26 +20,26 @@
 
 ## 能力要点
 
-- 164 个工具覆盖服务器搭建、消息、审核、AutoMod、安全审计等
-- 破坏性操作需预览与单次确认 token，AI 无法代替用户回答弹窗
-- 向导自动检测并写入 Claude Desktop/Cursor/Windsurf/Claude Code 配置
-- 支持 stdio 与 HTTP 传输、多 bot 管理与操作撤销
+- 160+ 个 Discord 管理工具，覆盖聊天、审核、管理与整服务器搭建
+- 破坏性操作先预览并绑定一次性确认令牌，支持撤销
+- 支持只读模式（62 个工具）与 DISCORD_MCP_ALLOWED_SERVERS 服务器白名单
+- 向导自动检测并写入 Claude Desktop、Cursor、Windsurf、Claude Code 配置
 
 ## 适用场景
 
-- 用一段描述让 AI 生成并搭建完整的 Discord 社区服务器
-- 通过对话完成禁言、封禁、Bulk 操作等审核任务
-- 审计服务器权限配置，发现可提权角色与高危 bot
+- 用一句话让 AI 从简报搭建完整的 Discord 社区服务器
+- 通过 AI 助手执行审核、封禁、清理与突袭锁定
+- 定期备份服务器配置并在事故后恢复
+- 以攻击者视角审计服务器权限与安全配置
 
 ## 场景标签
 
- · 领域:AI 工具基础设施/MCP 服务器
+ · 领域:开发工具/MCP 生态
 
 ## 证据(README 行号)
 
 > L12: discord-mcp is a Model Context Protocol (MCP) server that gives your AI
-> L30: AI cannot answer for you. There is no LLM inside it and no cloud
-> L26: other MCP client) is the brain. discord-mcp is the hands: it talks to
+> L32: AI cannot answer for you. There is no LLM inside it, and nothing sits
 
 ## 星数曲线
 
@@ -55,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-11-18 · 置信度 high · 依据 README sha `3a43c4366aef` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-29 · 置信度 mid · 依据 README sha `9566e455df88` · [字段定义](../../DATASET.md)*

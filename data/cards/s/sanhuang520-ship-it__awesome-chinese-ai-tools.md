@@ -2,9 +2,9 @@
 
 ⭐ 14 · HTML · MIT · 推送 2026-12-21 · [GitHub](https://github.com/sanhuang520-ship-it/awesome-chinese-ai-tools) · [官网](https://sanhuang520-ship-it.github.io/awesome-chinese-ai-tools/) · 个人维护 · 中文 README
 
-**中文 Agent Skills 合集：212 条目、13 个原创、带可复现实测证据**
+**中文 Agent Skills 目录：212 条可安装条目，13 个原创带实测证据**
 
-中文 Agent Skills 聚合目录：收录 212 个 Skill 条目（85 个中文、19 个官方、13 个本站原创），来源为 164 个仓库，GitHub Actions 每周自动复检来源仓库存活性并重建清单。13 个原创 Skill 覆盖中文排版、周报、教案、电商文案、国风渲染等，每个声明「不做什么」边界。兼容性证据以分层实测记录：13 个在 Codex 任务级实测自动触发，Claude Code/Cursor 仅有安装核验或待测。通过 npx skills CLI 安装，附只读安装前安全审计器与结构化反馈表单。
+一个面向支持 Skills 机制客户端（Codex/Claude Code/Cursor）的中文 Agent Skills 合集：13 个自研中文 Skill（排版、拆书、教案、电商文案校样等）加 212 个来自 164 个来源仓库的条目。项目通过 Vercel Labs 的 skills CLI 安装，用 GitHub Actions 定期复检来源仓库并重建清单；对每个原创 Skill 记录发现、安装、自动触发与任务完成四层测试证据，失败记录公开保留。当前仅完成 Codex 端任务级实测，Claude Code 部分覆盖，Cursor 未测。
 
 ## 筛选速览
 
@@ -20,27 +20,28 @@
 
 ## 能力要点
 
-- 212 个 Skill 条目来自 164 个仓库，每周自动复检存活性
-- 13 个本站原创 Skill，Codex 13/13 自动触发实测且失败记录公开保留
-- 兼容性四层测试法：发现/安装/自动触发/任务完成分别记录
-- 只读安装前审计器：检查脚本、符号链接、联网、凭据词与高风险命令
+- 13 个自研中文 Skill，Codex 端 13/13 自动触发实测，失败记录公开
+- 212 个条目来自 164 个来源仓库，定期自动复检并公开运行日志
+- 提供兼容性四层测试法、不触发诊断树与只读安装前审计器
+- npx skills add 单项/批量安装，附 30 秒上手示例任务
 
 ## 适用场景
 
-- 为 Codex/Claude Code/Cursor 等客户端查找中文场景的 Agent Skill
-- 直接安装中文排版、周报、教案等开箱即用的中文 Skill
-- 查阅各客户端的 Skill 兼容性实测证据再决定选型
-- 按官方公告页直达链接追踪 AI 工具动态
+- 为 Codex/Claude Code 找中文场景的现成 Skill
+- 参考其四层测试法验证 Skill 是否真的自动触发
+- 想写自己的 SKILL.md 时借鉴其边界声明写法
+- 排查 Skill 装了但不触发的问题
 
 ## 场景标签
 
-`精选清单` `提示工程` · 领域:Agent 开发
+`精选清单` · 领域:学习与行业
 
 ## 证据(README 行号)
 
+> L3: # 中文 AI Skills 库
 > L7:  中文 Agent Skills 合集：可搜索、可安装、带实测证据 · Chinese Agent Skills / Chinese AI Skills directory with reproducible Codex evide
-> L208: |分类|数量|
-> L210: |🇨🇳 中文 Skill 条目|85|
+> L52: > ③ 212 个 Skill 条目来自 164 个仓库，来源仓库**定期复检**一次还在不在（最近 2026-12-21），不转述无法复核的 AI 新闻
+> L99: **Skills 是给 AI 助手加的「专业技能包」。**
 
 ## 星数曲线
 
@@ -56,4 +57,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-11-01 · 置信度 mid · 依据 README sha `f2aaed535998` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-29 · 置信度 mid · 依据 README sha `3bc8d7991a50` · [字段定义](../../DATASET.md)*

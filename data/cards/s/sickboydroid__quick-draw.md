@@ -2,9 +2,9 @@
 
 ⭐ 14 · Python · 推送 2026-12-25 · [GitHub](https://github.com/sickboydroid/quick-draw) · [官网](https://sickboydroid.github.io/quick-draw/) · 个人维护
 
-**浏览器实时涂鸦识别演示：手绘草图在线分类**
+**浏览器端实时涂鸦识别演示：手绘草图即时分类**
 
-基于 TensorFlow 训练的密集网络涂鸦分类器：输入 64×64 灰度草图，经三层 ReLU 密集层输出 11 类概率，训练采用 Adam、L2 正则与早停。浏览器演示用 JavaScript 实现矩阵乘法、ReLU 与 softmax，加载导出的二进制权重在本地运行，无需模型服务器。附带数据集下载脚本与训练 notebook，可自行训练并重新导出权重到网页演示。
+基于 Google Quick, Draw! 数据集（64×64 灰度图）的涂鸦分类项目，提供 11/20/200/345 类四组 CNN 模型，浏览器端通过 TensorFlow.js 与 WebAssembly 在设备本地推理，权重以 16 位紧凑格式下载后转回 float32。README 覆盖数据下载（venv + pip + Python 脚本）、训练（train.py 三参数配置或 notebook，保留最高验证准确率检查点）、本地演示（导出模型后 http.server 运行）与已发布检查点说明。
 
 ## 筛选速览
 
@@ -20,16 +20,16 @@
 
 ## 能力要点
 
-- 浏览器本地推理，权重以二进制文件加载，无需模型服务器
-- 训练数据来自 Google Quick, Draw! 数据集（30 类、约 462 万张图）
-- 提供数据下载脚本与 Jupyter 训练 notebook，可重训并导出到网页
-- 画布支持鼠标与触摸输入，实时更新前五预测类别
+- 浏览器端 TensorFlow.js + WebAssembly 设备本地推理
+- 四组按类别数划分的 CNN 模型可选（11/20/200/345 类）
+- 提供数据下载与训练脚本，自动保留最高验证准确率检查点
+- GitHub Pages 自动导出发布检查点
 
 ## 适用场景
 
-- 在浏览器中实时识别涂鸦并查看各类别概率
-- 作为 TensorFlow 训练到浏览器部署的学习项目参考
-- 复用下载脚本构建自定义类别的草图数据集
+- 在浏览器中实时体验神经网络识别手绘涂鸦
+- 本地训练自定义类别数与样本量的涂鸦分类模型
+- 浏览 345 类涂鸦数据集的示例图库
 
 ## 场景标签
 
@@ -37,8 +37,8 @@
 
 ## 证据(README 行号)
 
-> L9: I built this while learning neural networks with TensorFlow. The idea was to take a simple dense classifier beyond a
-> L17: - The browser demo uses the same trained weights, exported as a small binary file. Matrix multiplication, ReLU and 
+> L3: Draw a sketch and watch a neural network guess what it is in real time.
+> L11: The browser demo runs inference on the device using TensorFlow.js and WebAssembly. It downloads compact 16-bit brow
 
 ## 星数曲线
 
@@ -54,4 +54,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-19 · 置信度 high · 依据 README sha `7a7568305e87` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-29 · 置信度 high · 依据 README sha `26ab89acca22` · [字段定义](../../DATASET.md)*

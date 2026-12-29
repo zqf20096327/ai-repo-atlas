@@ -2,9 +2,9 @@
 
 ⭐ 14 · TypeScript · MIT · 推送 2026-12-27 · [GitHub](https://github.com/panzeyu2013/dsh-chamber) · [官网](https://github.com/panzeyu2013/dsh-chamber/releases) · 个人维护 · 中文 README
 
-**dsh（DeepSeek Harness）的桌面连接管理器：本地与远程实例统一管理**
+**DeepSeek Harness 桌面连接管理器：统一管理本地与远程 dsh 实例**
 
-macOS 原生桌面应用，用 Swift/AppKit 壳承载 Node sidecar 业务，页面 100% 复用 dsh 官方前端源码。核心职责是连接管理：本地 dsh 实例自动启动与守护；远程服务器经 SSH 隧道（自动建隧道、管理远端 systemd）或认证 Gateway 接入；多实例在同一窗口的 dsh 原生侧边栏按来源分组导航。另提供运行时版本热重载、Git Worktree 生命周期管理、桌面通知、托盘常驻与 Sparkle 应用内更新。服务器端 Gateway 经一键脚本部署，凭据以 0600 文件或系统密钥链保存。当前版本 0.4.x。
+面向 dsh（DeepSeek Harness）用户的桌面连接管理器：本地实例打开即自动托管，远程服务器经 SSH 隧道（应用自动建隧道并管理远端 systemd）或认证 Gateway 接入，多来源实例在同一窗口的 dsh 原生侧边栏统一导航。macOS 为 Swift/AppKit 原生壳（Apple Silicon），Windows 为 Electron 壳，页面复用 dsh 官方前端；控制面只做托管、反代与静态服务，凭据以 0600 文件本机保存。macOS/Linux Electron 已按用户裁决移除。
 
 ## 筛选速览
 
@@ -13,33 +13,33 @@ macOS 原生桌面应用，用 Swift/AppKit 壳承载 Node sidecar 业务，页�
 | AI 角色 | `ai-ecosystem` | LLM/agent 周边工具 |
 | 许可风险 | `permissive` | MIT |
 | 部署形态 | `desktop` | 安装包/桌面程序 |
-| 模型依赖 | locked-api |  |
+| 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |
 | 安装摩擦 | `low` | 无编译、无系统依赖或容器化 |
 | 成熟度 | — | 结构信号不足 |
 
 ## 能力要点
 
-- 远程实例经 SSH 隧道接入，应用自动建隧道并管理远端 systemd
-- 认证 Gateway 提供公网统一入口，一键脚本部署
-- 多实例同窗共存，统一 dsh 原生侧边栏按来源分组
-- macOS Swift/AppKit 原生壳，官方前端源码复用
+- 远程 SSH 隧道接入与认证 Gateway 两种服务器接入方式
+- 本地 + 远程多实例同窗统一导航（N-ctx）
+- macOS Swift/AppKit 原生壳，页面 100% 复用 dsh 官方前端
+- 运行时版本管理（热重载）与 Git Worktree 生命周期管理
 
 ## 适用场景
 
-- 在一个窗口里同时管理本机与多台服务器上的 dsh 实例
-- 通过认证 Gateway 把 dsh 以带认证的形态放到公网供团队使用
-- 在侧边栏闭环创建 Git worktree → workspace → session
+- 在多台服务器上运行 dsh 实例并从一个桌面窗口统一接入
+- 把 dsh 以认证形态部署到公网供团队访问
+- 本地开箱即用托管 dsh 且免命令行操作
 
 ## 场景标签
 
- · 领域:开发者工具/AI agent 运行管理
+`编码 Agent` · 领域:编码与开发
 
 ## 证据(README 行号)
 
 > L8: dsh（DeepSeek Harness）的桌面连接管理器：把本机与任意多台服务器的dsh实例收进一个原生窗口——本地打开即用，远程经SSH隧道或认证Gateway一键接入，全部来源共用同一条dsh原生侧边栏与官方前端。
-> L22: - **远程是一等来源** —— 本地实例只是第一个来源：远程服务器经SSH隧道接入（应用自动建隧道并管理远端systemd），公网/团队场景经认证Gateway接入；两者与本地实例在同一条dsh原生侧边栏里平等列出。
-> L91: - macOS Swift原生壳 — AppKit窗口+WKWebView；菜单/托盘/通知/角标/深链/文件对话框/隐藏恢复与应用内更新（Sparkle）均为原生实现；壳内不承载业务，页面100%复用官方前端
+> L10: macOS版本采用 **Swift/AppKit原生壳**：窗口、菜单、托盘、通知、Dock角标、深链、文件对话框、隐藏/恢复与Sparkle应用内更新都在Swift侧实现；业务由随包分发的Node sidecar承载；页面100
+> L24: - **远程是一等来源** —— 本地实例只是第一个来源：远程服务器经SSH隧道接入（应用自动建隧道并管理远端systemd），公网/团队场景经认证Gateway接入；两者与本地实例在同一条dsh原生侧边栏里平等列出。
 
 ## 星数曲线
 
@@ -55,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-10-31 · 置信度 high · 依据 README sha `fb471da396c0` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-29 · 置信度 high · 依据 README sha `0131843055f5` · [字段定义](../../DATASET.md)*

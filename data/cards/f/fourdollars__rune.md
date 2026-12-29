@@ -2,15 +2,15 @@
 
 ⭐ 15 · Rust · MIT · 推送 2026-12-26 · [GitHub](https://github.com/fourdollars/rune) · [官网](https://fourdollars.github.io/rune/) · 个人维护
 
-**Rust 单二进制 AI agent：CLI 助手、Concourse CI 资源与 Markdown 交换中心**
+**Rust 单二进制 AI Agent：CLI/TUI 助手、Markdown 协作与 CI 集成**
 
-用 Rust 编写的单一二进制程序，以三种模式运行：交互式 CLI AI 助手、Concourse CI 资源类型（check/in/out）、以及名为 Rune Notes 的 Markdown 数据交换中心（Web UI + MCP 端点 + REST API）。工具执行经过最多 5 层隔离（cgroups v2、网络命名空间/net-guard、Seccomp、Landlock、域名白名单），命令策略分 allowlist/confirm/unrestricted 三档。支持 GitHub Copilot、OpenRouter、Gemini、OpenAI 兼容与 Ollama 等提供方，内置 9 个工具、MCP 客户端/服务器、流式输出、并行工具调用，并可编译内嵌 Vim/Neovim 插件。限制：零信任沙箱为 best-effort，依赖运行环境可用性。
+以 Rust 编写、编译为单一二进制的 AI Agent，提供五种运行模式：交互/管道 CLI、全屏 TUI 工作区、协作式 Markdown MCP 中心（Rune Notes，含内置 AI 聊天）、Vim/Neovim 补全服务器以及 Concourse CI 资源类型。安全机制为 5 层零信任沙箱（cgroups v2、网络命名空间、Seccomp BPF、Landlock、域白名单）与 allowlist/confirm/unrestricted 三种策略模式。支持多 LLM 提供方、11 个内置工具、Skills 与 stdio/HTTP MCP，可通过源码编译或 Docker 镜像运行，需 Linux 内核 5.13+。
 
 ## 筛选速览
 
 | 维度 | 判定 | 备注 |
 |---|---|---|
-| AI 角色 | `ai-native` | 本体是模型或模型工具 |
+| AI 角色 | `ai-ecosystem` | LLM/agent 周边工具 |
 | 许可风险 | `permissive` | MIT |
 | 部署形态 | `self-host` | docker 或自建部署 |
 | 模型依赖 | local-ok | 支持本地模型 |
@@ -20,26 +20,26 @@
 
 ## 能力要点
 
-- 单一二进制三模式：CLI 助手 / Concourse CI 资源 / Rune Notes 服务
-- 工具执行经 5 层隔离（cgroups/网络/seccomp/Landlock/域名白名单）
-- 内置 MCP 客户端与 HTTP MCP 服务器端点
-- 内嵌零依赖 Vim/Neovim 插件（FIM 补全与 :RuneAsk 等命令）
+- 单一二进制支持 CLI、TUI、Notes、Vim 插件、Concourse CI 五种运行模式
+- 5 层零信任沙箱（cgroups v2/netns/Seccomp BPF/Landlock/域白名单）
+- 11 个内置工具与 Skills、stdio MCP 客户端、内置 Streamable HTTP MCP 服务器
+- 多提供方 LLM 接入，含 GitHub Copilot 自动令牌刷新与 OpenRouter ZDR 过滤
 
 ## 适用场景
 
-- 在终端用自然语言驱动沙箱化的 AI 助手执行任务
-- 在 Concourse CI 流水线中以资源类型调用 AI agent
-- 以 Markdown 文件为唯一事实源，连接外部 agent 与浏览器扩展做笔记同步
+- 在终端以管道或交互方式调用 AI Agent 执行文件与命令类任务
+- 为 Concourse CI 流水线接入 AI 资源类型
+- 用 Rune Notes 搭建带 AI 聊天的协作 Markdown 中心
+- 在 Vim/Neovim 中获得补全服务
 
 ## 场景标签
 
-`AI 助手` `知识库管理` · 领域:对话与助手
+`AI 助手` · 领域:对话与助手
 
 ## 证据(README 行号)
 
-> L3: A high-performance, zero-trust AI agent built in Rust. Single binary, triple mode: interactive CLI assistant, Concou
-> L13: - **Tool Calling** — 9 built-in tools (5 standard sandboxed tools + 4 serve-mode notes tools): `read_file`, `write_
-> L14: - **Rune Notes (Data Exchange Hub)** — AI-native Markdown hub served from the same single binary. Exposes Web UI, M
+> L3: A high-performance, zero-trust AI agent written in Rust. One single binary, multiple runtime modes: interactive/pipe
+> L10: - **Multi-provider LLM support** — GitHub Copilot (auto token refresh), OpenRouter (with optional ZDR filtering), G
 
 ## 星数曲线
 
@@ -55,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-10-31 · 置信度 high · 依据 README sha `6015433efeb5` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-29 · 置信度 high · 依据 README sha `80fec86c946f` · [字段定义](../../DATASET.md)*

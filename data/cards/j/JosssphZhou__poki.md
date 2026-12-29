@@ -1,10 +1,10 @@
 # JosssphZhou/poki
 
-⭐ 2,951 · Swift · AGPL-3.0 · 推送 2026-12-27 · [GitHub](https://github.com/JosssphZhou/poki) · [官网](https://poki.bot) · 个人维护 · 中文 README
+⭐ 2,951 · Swift · AGPL-3.0 · 推送 2026-12-27 · [GitHub](https://github.com/JosssphZhou/poki) · [官网](https://poki.bot) · 个人维护
 
-**在 iPhone 上直接操作的 GUI agent 应用，代用户点击输入滑动**
+**让 iPhone 替你操作手机的 iOS GUI Agent 应用**
 
-开源 iOS agent 应用，安装后独立运行在 iPhone 上，读取屏幕并在真实应用中执行点击、输入、滚动等操作，用于自动化点外卖、查天气、建笔记等日常任务。操作模型由用户自带账号（ChatGPT Plus/Pro 登录或各家 API key）。安装需从 Mac/Windows PC 通过编码 agent 或安装器一次性完成，并启用开发者模式、外部连接回环与 7 天签名续期；支付、删除、Wallet 等操作会暂停等待用户确认。许可证为 AGPL-3.0-only。
+运行在 iPhone 上的开源 agent 应用：读取屏幕内容，在真实应用中执行点击、输入、滑动等操作，完成点外卖、查天气、建备忘录等任务。支持聊天指令、Action Button、Siri 触发与保存的技能复用；支付、删除、钱包操作会暂停等待用户确认。安装需从 Mac/Windows 经 USB 完成一次部署，之后独立运行、无需连接电脑。模型侧使用用户自己的账号（ChatGPT 订阅登录或各家 API key）。
 
 ## 筛选速览
 
@@ -20,20 +20,20 @@
 
 ## 能力要点
 
-- 运行于 iPhone 本机，无需常驻电脑即可自动化真实应用
-- 支持 ChatGPT Plus/Pro 登录及 Anthropic/OpenAI/Gemini/DeepSeek/OpenRouter 等 API key
-- 支付、删除、Wallet 操作强制人工确认；支持保存技能一键/语音调用
-- 提供 macOS .dmg 与 Windows .exe 安装器，也可经 Xcode 源码构建签名
+- 直接在 iPhone 上运行，读取屏幕并执行点击/输入/滑动
+- 支付、删除、Wallet 操作强制等待用户确认
+- 支持保存技能从主屏一键复用，Dynamic Island 显示进度
+- 签名续期由 Poki Setup 自动完成（免费 7 天签名）
 
 ## 适用场景
 
-- 用聊天或 Siri 让 agent 代办手机上的日常任务
-- 把重复操作保存为技能，从主屏或语音一键启动
-- 免电脑在 iPhone 上跨应用查找信息、建笔记
+- 让 agent 代办 Uber Eats 等多步手机操作
+- 语音免持对话完成查询与建笔记
+- 把重复的日常手机流程保存为技能一键执行
 
 ## 场景标签
 
-`GUI 自动化` `AI 助手` · 领域:效率与自动化
+`GUI 自动化` `AI 助手` `语音 Agent` · 领域:效率与自动化
 
 ## 证据(README 行号)
 
@@ -54,4 +54,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-18 · 置信度 high · 依据 README sha `7efba525890e` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-29 · 置信度 high · 依据 README sha `78ce116fc7cf` · [字段定义](../../DATASET.md)*

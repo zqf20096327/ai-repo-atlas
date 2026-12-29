@@ -2,9 +2,9 @@
 
 ⭐ 15 · Python · MIT · 推送 2026-12-19 · [GitHub](https://github.com/FlippFuzz/ai-sub) · 个人维护
 
-**用 Gemini 生成视频双语字幕（原文+英译）的命令行工具**
+**为视频自动生成带翻译的英文字幕的 CLI 工具**
 
-命令行工具，调用 Google Gemini 模型对视频生成音频同步字幕：将视频切分为 5 分钟片段，可选压缩重编码后经 Gemini Files API 上传云端处理，以音频为时间基准、视觉为上下文生成字幕与英文翻译，最终拼合输出 SRT 文件。支持歌词网络搜索（Langsearch 或 DuckDuckGo）以提高歌曲转写准确率。需 Python 3.10+、Google AI Studio API key；已知限制包括时间戳偶有不准与模型幻觉。
+基于 Python 的命令行工具，调用 Google Gemini 对视频进行转录并翻译，生成时间轴同步的双语英文字幕。工作流将视频分块处理，生成 yaml 状态文件缓存各阶段结果，失败重试时按 FPS 降级回退（最终可退至纯音频）。支持通过 Tinyfish/DuckDuckGo/lrclib 做网络搜索与歌词查询，可注入自定义术语上下文，可生成 Jellyfin NFO 文件；另提供服务器/worker 分布式部署方案。需 Python 3.11+ 与 Gemini API Key。
 
 ## 筛选速览
 
@@ -20,16 +20,16 @@
 
 ## 能力要点
 
-- 生成原文+英文翻译的双语 SRT 字幕
-- 视频分片、可选重编码（如 1fps/360p）降低带宽后经 Gemini Files API 云端处理
-- 可选歌词网络搜索（Langsearch/DuckDuckGo）提升歌曲转写准确性
-- 分段状态文件机制，可只重跑指定片段的指定阶段
+- 调用 Gemini 对视频分块转录并生成时间轴同步的双语字幕
+- yaml 状态文件缓存与断点续跑，失败按 FPS 分级回退
+- 支持 Tinyfish/DuckDuckGo/lrclib 搜索工具与自定义术语上下文
+- 可生成 Jellyfin 兼容的 NFO 文件（plot/chapters）
 
 ## 适用场景
 
-- 为外语视频生成带英文翻译的双语字幕
-- 给含歌曲的视频做带歌词校正的字幕转写
-- 利用 Gemini 免费配额批量处理视频字幕
+- 给日语 VTuber 直播录像生成英文字幕
+- 为带演唱表演的视频生成歌词翻译字幕
+- 批量自动 ingest YouTube 视频并输出 Jellyfin 媒体库元数据
 
 ## 场景标签
 
@@ -37,8 +37,8 @@
 
 ## 证据(README 行号)
 
-> L10: **AI Sub** is a command-line tool that leverages Google's **Gemini** models to generate high-quality, audio-synchro
-> L24: 5. **Generation:** Generates synchronized subtitles and translations by using the audio as the ground truth for tim
+> L6: **AI Sub** uses Google's Gemini AI to automatically transcribe and translate videos into audio-synchronized, bilingu
+> L8: It handles fast Japanese speech, livestream banter, video game terms, and live singing performances with high timing
 
 ## 星数曲线
 
@@ -54,4 +54,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-10-30 · 置信度 high · 依据 README sha `ab6dd331b503` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-29 · 置信度 high · 依据 README sha `6f20a607ae67` · [字段定义](../../DATASET.md)*

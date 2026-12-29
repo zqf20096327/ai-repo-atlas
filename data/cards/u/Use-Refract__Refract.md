@@ -2,15 +2,15 @@
 
 ⭐ 14 · Go · MIT · 推送 2026-12-25 · [GitHub](https://github.com/Use-Refract/Refract) · 组织维护
 
-**自托管 LaTeX 工作区：AI 以 diff 提案方式协助写作**
+**桌面与自托管的 LaTeX 编辑器，AI 改稿逐条审阅**
 
-面向在自建服务器上写作 LaTeX 文档的用户：集成 CodeMirror 编辑器、Tectonic 编译与 SyncTeX 双向 PDF 预览，AI 助手在项目副本的 git worktree 中工作，所有改动以逐文件 diff 形式提交给用户接受或拒绝；引用检索 OpenAlex 与 arXiv，BibTeX 条目由 doi.org/arXiv 元数据生成而非模型撰写；每个项目即一个 git 仓库，版本历史完整可回滚；支持 ChatGPT 订阅、自有 API key 或本地 Ollama 模型。
+Refract 提供 LaTeX 写作环境：左侧编辑、右侧编译出 PDF，内置 Tectonic 编译器无需安装 TeX 发行版。AI 功能可选接入（ChatGPT 账号、各家 API key 或本地模型），助手以 diff 形式提出修改，用户逐条接受或拒绝；另支持从 OpenAlex 与 arXiv 检索真实文献生成 BibTeX、版本历史、模板、Git 同步与 .zip 导入导出。可单机运行，也可用 Docker 自托管供团队使用。MIT 许可，项目以本地文件夹形式存储。
 
 ## 筛选速览
 
 | 维度 | 判定 | 备注 |
 |---|---|---|
-| AI 角色 | `ai-native` | 本体是模型或模型工具 |
+| AI 角色 | `ai-enhanced` | 去掉 AI 部分产品仍成立 |
 | 许可风险 | `permissive` | MIT |
 | 部署形态 | `desktop` | 安装包/桌面程序 |
 | 模型依赖 | local-ok | 支持本地模型 |
@@ -20,16 +20,17 @@
 
 ## 能力要点
 
-- AI 改动以 diff 提案呈现，逐文件接受或拒绝
-- 引用元数据来自 OpenAlex/arXiv/doi.org，非模型生成
-- 助手在独立 git worktree 运行，可同时编译和自查错误
-- Tectonic 编译无需安装 TeX 发行版，错误条目附 Fix with AI
+- AI 修改以 diff 呈现，用户逐条接受或拒绝
+- 内置 Tectonic 编译，无需安装 TeX 发行版
+- 从 OpenAlex/arXiv 出版商记录构建 BibTeX 引用
+- macOS/Windows/Linux 安装包及 Docker 镜像，支持自托管多账户
 
 ## 适用场景
 
-- 在自己服务器上撰写论文并保留完整版本历史
-- 让 AI 助手起草修改，再逐文件审查接受
-- 为段落查找真实文献并生成 BibTeX 引用
+- 不用装 TeX 环境就能写论文并即时预览 PDF
+- 让 AI 助手改写段落、修复编译错误并逐条审阅改动
+- 实验室或班级自托管一个共享写作服务器
+- 把 Overleaf 或 Prism 的 .zip 项目导入本地继续写作
 
 ## 场景标签
 
@@ -37,8 +38,9 @@
 
 ## 证据(README 行号)
 
-> L3: A self-hosted LaTeX workspace with an AI assistant that proposes changes you review as diffs.
-> L31: - **Use the AI you already pay for.** Your ChatGPT plan, your own API keys (OpenAI, Anthropic, Gemini, OpenRouter a
+> L22: Refract is a place to write papers, theses, slides and letters in LaTeX. You type on the left and see the finished 
+> L126: Refract works without AI. To use the assistant, connect one of these in **Settings → Assistant**:
+> L166: No. Everything except the assistant, quick actions and paper suggestions works without one. If you have a ChatGPT 
 
 ## 星数曲线
 
@@ -54,4 +56,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-11-26 · 置信度 mid · 依据 README sha `f04dc94629f7` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-29 · 置信度 high · 依据 README sha `1bb6bc0885b7` · [字段定义](../../DATASET.md)*

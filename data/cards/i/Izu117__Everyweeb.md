@@ -1,10 +1,10 @@
 # Izu117/Everyweeb
 
-⭐ 14 · Python · GPL-3.0 · 推送 2026-12-16 · [GitHub](https://github.com/Izu117/Everyweeb) · 个人维护 · 中文 README
+⭐ 14 · Python · GPL-3.0 · 推送 2026-12-16 · [GitHub](https://github.com/Izu117/Everyweeb) · 个人维护
 
-**全本地漫画实时翻译工具：NVIDIA GPU 上读日中漫画**
+**面向 NVIDIA GPU 用户的本地漫画翻译工具，浏览器内实时翻译**
 
-面向 Chrome/Edge/Brave 用户的漫画翻译流水线：检测气泡（RT-DETR-v2 + Comic Text Detector）、OCR（Hayai OCR / ocr_ar_48px）、LaMa 修图、本地 LLM 翻译并重排字，全部在 127.0.0.1 回环运行、零云端调用。提供 MV3 浏览器扩展（5 页预取、章节预翻译、悬停查看原文的 Study Mode）与文件夹批量翻译 CLI。安装器按 GPU 架构与显存自动选择 PyTorch wheel、精度与 llama.cpp 后端（CUDA 或 Vulkan 回退）。README 仅描述 Windows 安装路径。
+完全本地运行的日文/中文漫画翻译工具，由 Windows 托盘程序、本地服务、MV3 浏览器扩展和文件夹批处理 CLI 组成。流程为 RT-DETR-v2 检测气泡、Hayai OCR 识别文本、白底气泡擦除与 LaMa 修补、本地 LLM 翻译并排字回填。翻译在 127.0.0.1 回环内完成，不调用云 API、不需 API key。内置 llama-server，也可指向 Ollama 或 LM Studio。支持 8 种目标语言、Study Mode 悬停查看原文，并按 GPU 架构和显存自动选择性能配置。仅支持 Windows 10/11 与 NVIDIA GPU。
 
 ## 筛选速览
 
@@ -20,26 +20,26 @@
 
 ## 能力要点
 
-- MV3 浏览器扩展实时翻译，支持长条懒加载与 canvas 阅读器
-- 内置 llama-server 或对接 Ollama / LM Studio（仅回环地址）
-- 8 种目标语言与逐系列章节术语表
-- 按 sm_61 至 sm_120 自动配置的 GPU 兼容矩阵
+- 检测、OCR、修补、翻译全流程在 127.0.0.1 本地完成，零云上传与 API key
+- 内置 llama-server，亦可连接本机 Ollama 或 LM Studio 端点
+- 按 GPU 架构（sm_61 至 sm_120）与显存自动选择 PyTorch CUDA wheel、精度与 llama.cpp 后端
+- MV3 扩展支持 5 页预取、后台整话翻译、章节词汇表与 Alt+V 切换
 
 ## 适用场景
 
-- 在浏览器里实时阅读日文/中文漫画并看译文
-- 离线批量翻译本地漫画章节文件夹为 PNG
-- 学习日语时用 Study Mode 对照原文与译文
+- 在 Chrome/Edge/Brave 中实时阅读翻译后的日文或中文漫画
+- 批量离线翻译整个章节文件夹并输出 PNG
+- 配合 Yomitan 悬停查看原文进行日语学习
 
 ## 场景标签
 
-`图像视频处理` · 领域:感知与多模态
+`OCR` `目标检测` · 领域:感知与多模态
 
 ## 证据(README 行号)
 
 > L9: **100% Local Live Manga Translator for NVIDIA GTX & RTX GPUs** — read Japanese and Chinese manga directly in Chrome,
-> L44: - **100% Local & Private**: Every OCR, inpainting, and LLM step runs strictly on `127.0.0.1` (loopback-only). Zero 
-> L48: - **GTX & RTX Auto-Profiles**: Automatically detects your NVIDIA GPU architecture (`sm_61` Pascal through `sm_120` 
+> L53: - **100% Local & Private**: Every OCR, inpainting, and LLM step runs strictly on `127.0.0.1` (loopback-only). Zero 
+> L57: - **GTX & RTX Auto-Profiles**: Automatically detects your NVIDIA GPU architecture (`sm_61` Pascal through `sm_120` 
 
 ## 星数曲线
 
@@ -55,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-08 · 置信度 high · 依据 README sha `bf55294f924b` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-29 · 置信度 high · 依据 README sha `8d219491751b` · [字段定义](../../DATASET.md)*

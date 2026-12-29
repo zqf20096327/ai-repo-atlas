@@ -2,15 +2,15 @@
 
 ⭐ 14 · Rust · NOASSERTION · 推送 2026-12-21 · [GitHub](https://github.com/coleleavitt/jsbeautify) · 个人维护
 
-**给 AI agent 用的 Rust JS 反混淆器**
+**面向 AI agent 的 JavaScript 反混淆 CLI，输出可读且行为等价的代码**
 
-基于 Oxc 的 Rust CLI 反混淆器：把压缩/打包/混淆的 JavaScript 转为可读且行为等价的代码。输出与日志按模型可读设计（JSON/DOT/阶段日志），scope/cfg/split-sources 命令支持 agent 不加载整个 bundle 即可查询。支持 webpack、Turbopack、esbuild、Bun、Angular、javascript-obfuscator、Akamai 等检测；--project 跨 chunk 统一命名；两次重解析检查点保证不输出非法 JS；附带 refinement loop 文档让 agent 自主修复本工具的缺陷。需 Rust 1.97+，经 cargo 安装。
+基于 Oxc 的 Rust 命令行工具，将压缩、打包或混淆的 JavaScript 转换为可读且运行行为一致的代码。设计上以模型为读者：输出、日志与检查命令（scope/cfg/split-sources）供 agent 查询，`-d` 在 stderr 输出逐阶段日志，双检查点重新解析以避免报告无效输出。`--project` 对整个 code-split 构建统一命名跨文件绑定。支持 webpack、Turbopack、esbuild、Bun、Angular、javascript-obfuscator、Akamai 等。仓库自带让 agent 修复自身 bug 的 refinement 循环文档。需 Rust 1.97+，经 cargo 安装。
 
 ## 筛选速览
 
 | 维度 | 判定 | 备注 |
 |---|---|---|
-| AI 角色 | `ai-ecosystem` | LLM/agent 周边工具 |
+| AI 角色 | `ai-enhanced` | 去掉 AI 部分产品仍成立 |
 | 许可风险 | `permissive` | NOASSERTION |
 | 部署形态 | `library` | 以包/库形式分发 |
 | 模型依赖 | — | README 未给出锁定关系 |
@@ -20,16 +20,16 @@
 
 ## 能力要点
 
-- --project 对整个 code-split build 的跨文件绑定统一命名
-- 输出/日志为模型可查询格式（JSON、DOT、阶段日志）
-- 两处检查点重解析，非法 JavaScript 不报成功
-- 仓库内含 AGENTS.md/CLAUDE.md 与 refinement loop 供 agent 改进工具自身
+- `--project` 对整个构建统一命名跨文件绑定（Claude Code Bun 构建示例：3,594 chunks，107,390 imports 链接 0 失败）
+- 输出与日志以 JSON/DOT/日志形式供模型查询，scope/cfg 命令无需加载整个文件
+- 每次重写检查符号同一性、遮蔽、求值顺序、eval 与 this，双检查点重新解析
+- 支持 webpack 4/5、Turbopack、esbuild、Bun、Angular、javascript-obfuscator、Akamai Bot Manager
 
 ## 适用场景
 
-- 恶意软件分析中还原混淆 JS 为可读代码
-- 让 Claude Code/Codex 等 agent 分析大型打包产物
-- 还原 webpack/esbuild 等打包器产物的原始命名
+- 让 Claude Code/Codex 等 agent 读取和分析混淆的生产环境 bundle
+- 恶意软件分析中还原 javascript-obfuscator/Akamai 混淆样本
+- 对 code-split 构建做全量反混淆并保持跨文件命名一致
 
 ## 场景标签
 
@@ -37,7 +37,6 @@
 
 ## 证据(README 行号)
 
-> L3:  The JavaScript deobfuscator built for AI agents, and refined by them.
 > L19: These days agents, not people, read most deobfuscated code. jsbeautify is
 > L112: 3. **Autonomous refinement.** Agents improve the tool they rely on. The repo
 
@@ -55,4 +54,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-11-26 · 置信度 high · 依据 README sha `8029f852d60c` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-29 · 置信度 mid · 依据 README sha `c0d1f76fcf49` · [字段定义](../../DATASET.md)*

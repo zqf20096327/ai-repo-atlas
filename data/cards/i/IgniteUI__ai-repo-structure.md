@@ -2,9 +2,9 @@
 
 ⭐ 15 · JavaScript · MIT · 推送 2026-12-18 · [GitHub](https://github.com/IgniteUI/ai-repo-structure) · [官网](https://igniteui.github.io/ai-repo-structure/) · 组织维护
 
-**面向开发者的 AI-ready 仓库结构指南与模板**
+**教开发者用 AGENTS.md 等文件组织 AI 就绪仓库的模板与教程**
 
-同时作为模板、参考实现和学习课程的仓库：展示如何为 AI 编码工具组织指令文件——AGENTS.md、CLAUDE.md、Copilot instructions、自定义 agent、skills 与 hooks 各自的职责与存放位置。提供三工具（Claude Code、GitHub Copilot、OpenAI Codex）的对照决策表、17 模块课程（LEARN.md）及可复制模板；skills 目录作为分发层，需手动复制到对应 skills 目录使用。MIT 许可。
+该仓库是关于 AI 编码工具仓库组织的参考模板与学习课程：以自身真实的 `.claude/`、`.github/`、`.codex/` 配置作为实例，讲解 `AGENTS.md`、`CLAUDE.md`、Copilot instructions、自定义 agent、skills 与 hooks 各自的职责划分与放置位置，并提供三种工具的对照表。附 17 模块的 LEARN.md 课程与可复制模板；采用方式为 git clone 后阅读或按最小配置（README.md + AGENTS.md）复制到自己的项目。
 
 ## 筛选速览
 
@@ -20,16 +20,16 @@
 
 ## 能力要点
 
-- AGENTS.md/CLAUDE.md/instructions/agents/skills/hooks 的职责对照决策表
-- Claude Code、Copilot、Codex 三工具层刻意镜像，便于横向比较
-- 17 模块课程 LEARN.md，每模块含可复制模板与本仓库真实示例
-- adopt-this-repo 技能可让编码 agent 生成 must-have/optional 分级的采纳计划
+- 同时是模板、参考实现与学习仓库，其自身 AI 配置即示例
+- 提供 Claude Code / GitHub Copilot / OpenAI Codex 的文件对照表
+- LEARN.md 含 17 个模块课程，每模块带可复制模板与示例
+- 内置 use-this-repo 与 adopt-this-repo 两个共享技能用于结构理解与迁移规划
 
 ## 适用场景
 
-- 为新项目搭建 AI 编码工具的仓库结构
-- 整理已有仓库中散乱的 AI 指令文件
-- 让编码 agent 基于该技能生成自家仓库的采纳计划
+- 从零搭建支持 AI 编码工具的新仓库
+- 整理已有仓库中混乱的 AI 指令文件
+- 让编码 agent 按 adopt-this-repo 技能生成迁移计划
 
 ## 场景标签
 
@@ -38,7 +38,7 @@
 ## 证据(README 行号)
 
 > L23: This repository shows a clean alternative. It is a **template**, a **reference implementation**, and a **learning r
-> L93: **1. Learn the structure.** Read LEARN.md. Each module explains one file type and gives you a template and a real e
+> L93: **1. Learn the structure.** Read LEARN.md. Each module explains one file type and gives you a template and an examp
 
 ## 星数曲线
 
@@ -54,4 +54,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-11-19 · 置信度 high · 依据 README sha `470accd789f6` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-29 · 置信度 high · 依据 README sha `a293a3217639` · [字段定义](../../DATASET.md)*

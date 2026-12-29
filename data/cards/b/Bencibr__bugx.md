@@ -1,10 +1,10 @@
 # Bencibr/bugx
 
-⭐ 15 · Python · NOASSERTION · 推送 2026-12-09 · [GitHub](https://github.com/Bencibr/bugx) · [官网](https://bugx.dev) · 个人维护 · 中文 README
+⭐ 15 · Python · NOASSERTION · 推送 2026-12-09 · [GitHub](https://github.com/Bencibr/bugx) · [官网](https://bugx.dev) · 组织维护 · 中文 README
 
-**装进 AI 编程助手的代码审计 Agent，输出可复现漏洞账本**
+**装进 AI 编程助手的代码审计 Agent：查 Bug 并复现验证**
 
-BugX 是通过 MCP 接入 Claude Code、Codex、Cline、OpenCode、ZCode 等宿主的代码审计 Agent，也可作独立 CLI 使用。它把项目拆成审计单元并维护覆盖清单（covered/blocked 状态），对每条漏洞要求两次攻击输入复现加一次正常输入零触发的验证，结论连同命令、退出码与产物哈希记入哈希链账本；支持断点续跑、并发 Worker、AAA 测试/PoC 生成与补丁包生成（默认 dry-run 不提交）。静态分析基于 tree-sitter，审计本地执行，云端同步为显式操作。需 Python ≥3.11。
+以 CLI 与插件形式安装到 Claude Code、Codex、Cline 等 AI 编程工具中的代码审计 Agent。工作流程为将项目拆分模块逐一检查，发现可疑问题后在本地沙箱运行复现脚本或测试，仅在可触发时上报，并附执行命令、退出码与输出指纹；按模块/文件维护覆盖账本，支持断点续跑与多设备分片。要求 Python 3.11+ 或 Node.js 18+，采用 Business Source License 1.1 许可。
 
 ## 筛选速览
 
@@ -20,17 +20,16 @@ BugX 是通过 MCP 接入 Claude Code、Codex、Cline、OpenCode、ZCode 等宿�
 
 ## 能力要点
 
-- 覆盖清单账本：审计单元状态只有 covered/blocked，跟踪已查与未查范围
-- 漏洞验证要求两正例一负对照三次执行，附复现命令与产物哈希
-- 通过 MCP 接入 Claude Code、Codex、Cline、OpenCode、ZCode 等宿主
-- 哈希链账本支持断点续跑与逐条复查，Web 报告实时预览
+- 沙箱 PoC 复现与编译型诊断证据，每条结论附执行命令、退出码与输出指纹
+- 按模块/文件的覆盖账本，支持断点续跑与多设备拓扑分片接力
+- 覆盖 17+ AI 编程宿主的官方插件与 MCP 一键装配（bugx install）
+- 本地 Web 报告看板（bugx report serve）查看漏洞详情与实时进度
 
 ## 适用场景
 
-- 让 AI 编程助手在提 PR 前对项目跑一遍安全审计
-- 要求每条漏洞都附亲手可复现命令的安全检查
-- 多项目长期积累错题集与审计经验并可跨设备同步
-- 对测试用例做变异验证，检验其能否真的抓住 Bug
+- 让 AI 编程助手对项目做安全审计并输出可复现 PoC
+- 审查分支改动中的并发安全漏洞或异常吞噬问题
+- 在本地 Web 工作台跟踪审计轮次、覆盖矩阵与预算消耗
 
 ## 场景标签
 
@@ -38,9 +37,8 @@ BugX 是通过 MCP 接入 Claude Code、Codex、Cline、OpenCode、ZCode 等宿�
 
 ## 证据(README 行号)
 
-> L7: BugX 是一款装在 AI 编程助手里的代码审计 Agent。**写完功能或提 PR 时让它跑一遍，它会自动完成审计，然后告诉你：查了哪些地方、哪些还没查、哪有漏洞——每个漏洞都附一条你能亲手复现的命令。** 目前已适配宿主：Cla
-> L175: 一款装进 AI 编程助手的自主代码审计 Agent：通过 MCP 在 Claude Code、Codex、Cline、OpenCode、ZCode 内运行，也可作为独立 CLI 使用；按单元跟踪审计覆盖，并对每条发现做真实执行验
-> L190: 基于 tree-sitter 的多语言静态与行为分析（Python、JavaScript/TypeScript、Java、Go、Rust 等），外加 native / Python / JVM / Electron / Andr
+> L7: BugX 可以装在你的 AI 编程工具或命令行里，专门用来**排查代码里的隐藏 Bug、自动补测试并跑通验证**。
+> L23: - 🔌 **主流 AI 编程工具开箱即用**：官方插件与 CLI 即装即用（缺 Python 3.11+ 自动配置独立运行时，首轮静默接线），适配 Antigravity、Claude Code、Codex、OpenCode、Cl
 
 ## 星数曲线
 
@@ -56,4 +54,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-11-22 · 置信度 high · 依据 README sha `bd440eb45287` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-29 · 置信度 high · 依据 README sha `dd5f78c29ea7` · [字段定义](../../DATASET.md)*

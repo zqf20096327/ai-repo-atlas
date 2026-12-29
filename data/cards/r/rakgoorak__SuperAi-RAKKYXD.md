@@ -1,10 +1,10 @@
 # rakgoorak/SuperAi-RAKKYXD
 
-⭐ 15 · TypeScript · MIT · 推送 2026-12-25 · [GitHub](https://github.com/rakgoorak/SuperAi-RAKKYXD) · [官网](https://rakgoorak.github.io/SuperAi-RAKKYXD/) · 个人维护 · 中文 README
+⭐ 15 · TypeScript · MIT · 推送 2026-12-25 · [GitHub](https://github.com/rakgoorak/SuperAi-RAKKYXD) · [官网](https://rakgoorak.github.io/SuperAi-RAKKYXD/) · 个人维护
 
-**统一多家 AI 编程助手的本地优先桌面工作区**
+**面向开发者的多 AI 编码助手统一桌面工作区**
 
-基于 Electron 的开源桌面应用，面向同时使用多个 AI 编程助手的开发者：将 Claude Code、Codex、Antigravity、OpenCode、Freebuff 及本地 Ollama 的会话、项目文件夹、终端与预览集成到一个工作区。提供 Agent（主代理加 1–6 个子代理）、Code（多 CLI/终端会话）与 Chat（1–5 个模型对比回答）三种模式，附带 Git worktree、本地 Whisper 泰/英听写、用量配额查看等工具。提供 Windows 与 macOS 安装包，也可从源码构建；不运营 AI 中继服务器，提示词由所选 provider/CLI 处理。
+基于 Electron（Node.js 构建）的开源桌面应用，将 Claude Code、Codex、Antigravity、OpenCode、Freebuff 及本地 Ollama 等 CLI 会话整合进同一工作区，结合项目文件夹、终端与预览。提供三种工作模式：主 Agent 派发任务给 1–6 个子代理的团队模式、多会话 Chat、以及向 1–5 个 Agent 同时提问并对比回答的 Multi-AI Chat。附带 Checkpoints 回滚、逐段审阅文件改动、Git worktree、内置浏览器/Computer use、本地 Whisper 听写、用量与配额查看等工具。不运行 AI 中继服务器，提示词由所选 provider 处理。Windows/macOS 提供安装包，需 Node.js 22+。
 
 ## 筛选速览
 
@@ -20,25 +20,27 @@
 
 ## 能力要点
 
-- 集成 Claude Code、Codex、Antigravity、OpenCode、Freebuff 与本地 Ollama 六类 provider
-- Agent/Code/Chat 三模式：子代理协作、多终端会话、多模型回答对比
-- Git worktree、本地 Whisper 泰/英听写、provider 用量配额查看
-- 本地优先：设置与对话历史存储在本机，不运营 AI 中继服务器
+- 三种模式：AI 团队（主 Agent + 1–6 子代理）、多会话 Chat、Multi-AI Chat 对比回答
+- Checkpoints 回滚项目文件与逐 hunk 审阅/撤销 AI 文件改动
+- 浏览器面板连接 Chrome/Edge，及带权限控制的 opt-in Computer use
+- 本地 Whisper 听写与 mcpServers JSON 跨多个 AI 粘贴
 
 ## 适用场景
 
-- 在单一窗口中并行使用多个 AI 编程助手
-- 让主代理拆解并分派任务给子代理完成项目工作
-- 同一提示词发给多个模型对比回答后合成结论
+- 在同一工作区管理多个 AI 编码 CLI 会话与项目文件夹
+- 把大任务派给主 Agent 并由多个子代理协作完成
+- 向多个 AI 同时提问并对比、合成回答
+- 通过本地 Ollama 在设备上运行模型会话
 
 ## 场景标签
 
-`编码 Agent` · 领域:编码与开发
+`编码 Agent` `浏览器自动化` · 领域:效率与自动化
 
 ## 证据(README 行号)
 
 > L24: SuperAi &amp; RAKKYXD is an open-source desktop workspace for people who work across several AI coding assistants. 
 > L26: It supports Claude Code, Codex, Antigravity (<code>agy</code>), OpenCode, Freebuff and local Ollama. Provider avail
+> L33: |**Chat**|Working across CLI and terminal sessions|Open multiple sessions for a project and choose the provider, mo
 
 ## 星数曲线
 
@@ -54,4 +56,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-11-18 · 置信度 mid · 依据 README sha `e05a95744bc4` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-29 · 置信度 high · 依据 README sha `74aa3bcb1f92` · [字段定义](../../DATASET.md)*

@@ -2,15 +2,15 @@
 
 ⭐ 16 · MIT · 推送 2026-11-02 · [GitHub](https://github.com/2389-research/simmer) · [官网](https://2389.ai/research/products/simmer/) · 组织维护
 
-**Claude Code 插件：用多评委迭代循环精炼任意工件或工作区**
+**Claude Code 插件：多轮判官迭代改进你的代码/文本工件**
 
-以 Claude Code 插件形式提供的技能，包含 Setup/Generator/Judge/Reflect 四个子技能：识别工件、引出 2-3 条质量标准，每轮由评委会按标准打分（1-10）并给出单点最高杠杆改进（ASI），生成器据此产出改进版本，反思环节追踪最佳候选防止回归。按复杂度自动选择单评委或三评委评审团，评委评分前会阅读评估脚本与配置。支持文档、代码、流水线等多种工件类型，工作区模式以 git 提交跟踪迭代。默认 3 轮一批，每批后询问是否继续。
+以 Claude Code 插件形式提供的迭代式工件改进工具：每轮由生成器按 ASI（最高杠杆修正）产出改进版本，判官按 2-3 条质量标准打分 1-10；复杂任务升级为三人判官团，判官先读取评估脚本、ground truth 与配置再评分。支持单文件与工作区两种模式，工作区迭代以 git commit 跟踪，reflect 子技能保留历史最优候选，默认每批 3 轮、可指定轮数或提前停止。
 
 ## 筛选速览
 
 | 维度 | 判定 | 备注 |
 |---|---|---|
-| AI 角色 | `ai-ecosystem` | LLM/agent 周边工具 |
+| AI 角色 | `ai-native` | 本体是模型或模型工具 |
 | 许可风险 | `permissive` | MIT |
 | 部署形态 | `None` |  |
 | 模型依赖 | — | README 未给出锁定关系 |
@@ -20,26 +20,26 @@
 
 ## 能力要点
 
-- 四子技能循环：设置/生成/评分/反思，ASI 单点改进策略
-- 按复杂度自动选择单评委或定制三评委评审团，评委先阅读评估脚本再打分
-- 回归安全：追踪最佳候选，result.md 始终输出最高分版本
-- 支持可运行评估脚本（judge-only/runnable/hybrid 三种模式）与 git 提交级工作区迭代
+- 五个子技能构成 Setup→Generator→Judge→Reflect 的迭代循环
+- 判官团按具体问题动态构建，先调查（读评估脚本/ground truth）再打分
+- 三种评估模式：仅判官打分、可运行脚本、混合
+- 回归安全机制：始终保留最高分候选于 result.md
 
 ## 适用场景
 
-- 让 AI 按我给出的质量标准多轮打磨一份文案或提示词
-- 对代码流水线工作区做迭代调优并对比每轮 git 差异
-- 让评委会阅读我的评估脚本，自动寻找更优的配置方案
+- 多轮迭代打磨 prompt 与指令文本
+- 优化 pipeline/配置并配合评估脚本自动打分
+- 改进 API 设计或规格文档
+- 工作区多文件改动按 git commit 追踪各轮差异
 
 ## 场景标签
 
- · 领域:开发工具/AI 编码
+`代码审查` `AI 写作` `模型评测` · 领域:编码与开发
 
 ## 证据(README 行号)
 
-> L12: /plugin marketplace add 2389-research/claude-plugins
-> L18: One skill (`simmer`) with four subskills that run the refinement loop:
-> L20: - **Setup** — identify the artifact (file or workspace), elicit 2-3 quality criteria, determine evaluation method
+> L3: You wrote a prompt. It works. But is it *good*? Simmer runs your artifact through multiple rounds of criteria-driven
+> L18: One skill (`simmer`) with five subskills that run the refinement loop:
 
 ## 星数曲线
 
@@ -55,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-10-30 · 置信度 high · 依据 README sha `a81e09b0b55c` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-29 · 置信度 high · 依据 README sha `d98ae83e29f9` · [字段定义](../../DATASET.md)*

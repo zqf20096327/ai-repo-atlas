@@ -2,9 +2,9 @@
 
 ⭐ 14 · Python · MIT · 推送 2026-12-22 · [GitHub](https://github.com/terencela/spacedive) · 个人维护
 
-**Mac 语音电脑操作代理：说一句话即跨应用执行任务**
+**macOS 语音控制的电脑操作 Agent：说话即执行任务**
 
-面向 Mac 用户的开源语音代理：按住 ⌃Space 说出任务，应用读取屏幕控件文本、选择最直接的入口（应用命令/菜单/快捷键/点击）并执行，跨任何应用与网站工作；高风险操作（发送/删除/支付）先请求确认，移动鼠标即接管，⌃Space/Esc 随时停止。模型可选 OpenRouter、Gemini、ChatGPT 计划或本机模型，Instant 命令完全跳过模型。以 DMG、一行脚本或源码方式安装，需 macOS 14 以上。
+面向 Mac 用户的开源语音 Agent：按住 ⌃Space 说出任务后，在任意应用中点击、输入、选菜单、按快捷键完成操作，并通过读取屏幕控件文本来理解界面。支持 OpenRouter、Gemini、ChatGPT 订阅或本地模型，无模型时仍可执行即时命令；发送、删除等风险步骤前会暂停等待确认。提供 DMG 安装包、终端一行安装脚本与源码构建，并可通过 MCP 供 Claude Code、Cursor 等外部 Agent 调用。
 
 ## 筛选速览
 
@@ -20,21 +20,21 @@
 
 ## 能力要点
 
-- 读屏幕为文本而非流式视频，截图仅作回退
-- 六种运行模式：Hands on/Hands off/Rehearse/Guide/Live/Local
-- Instant 命令（滚动/切标签/按键/开应用）无需模型与密钥
-- 高风险步骤先确认，密钥存于 macOS Keychain，无遥测
+- 按住 ⌃Space 语音下单，读取屏幕为文本以驱动任意 Mac 应用操作
+- 六种运行模式（Hands on/Hands off/Rehearse/Guide/Live/Local）
+- 风险步骤前暂停确认，⌃Space 或 Esc 随时停止
+- spacedive mcp 暴露 run_task/screenshot/controls 等工具供外部 Agent 调用
 
 ## 适用场景
 
-- 用语音在邮件、日历、提醒事项中完成收发与录入
-- 跨应用操作：打开 Safari/LinkedIn 并站内搜索
-- 让 Agent 指点软件用法而不代点（Guide 模式）
-- 全程本机模型运行、数据不出机（Local 模式）
+- 语音口令完成跨应用任务：归档邮件、查车次并短信告知
+- 不用鼠标让 Mac 按指令打开应用、搜索网站、写日程
+- 通过 Claude Code 或 Cursor 委派本机任务给 Spacedive
+- 完全本地模式（Ollama）执行不外发的语音任务
 
 ## 场景标签
 
-`GUI 自动化` · 领域:效率与自动化
+`GUI 自动化` `语音 Agent` · 领域:效率与自动化
 
 ## 证据(README 行号)
 
@@ -55,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-17 · 置信度 high · 依据 README sha `a6ff0b08e0c6` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-29 · 置信度 high · 依据 README sha `c0db783bcc14` · [字段定义](../../DATASET.md)*

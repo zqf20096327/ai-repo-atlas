@@ -2,9 +2,9 @@
 
 ⭐ 14 · TypeScript · Apache-2.0 · 推送 2026-11-16 · [GitHub](https://github.com/esseener/VesPi) · [官网](https://esseener.github.io/VesPi/) · 个人维护 · 中文 README
 
-**Windows 用户在桌面终端中运行 OMP 编码代理的外壳**
+**给 Windows 用户的 OMP coding agent 桌面客户端**
 
-Oh My Pi（OMP）的 Windows 桌面外壳：主交互面为内嵌 PTY 运行 `omp --profile vespi` TUI，GUI 只承担多工作区窗口管理、会话索引、设置写入（主题/符号/思考等级/模型，合并写入 config.yml）与中文显示层（等宽替换翻译 TUI 输出，非官方本地化）。内核 omp.exe（18.3.2）随安装包交付，不需预装 Node/Bun。安装包未做代码签名，附 SHA256 校验。给使用 OMP 编码代理的用户提供桌面入口。
+Oh My Pi（OMP）的 Windows 桌面外壳：Agent 交互在内嵌的 OMP TUI 终端中完成，GUI 只负责窗口管理、多工作区切换、会话索引与设置写入 OMP profile，并提供 TUI 英文界面的中文覆盖显示层。内核 omp.exe 随安装包交付，无需预装 Node/Bun。提供 Windows x64 安装包（未签名），也可从源码构建；会话与配置仅存本机。
 
 ## 筛选速览
 
@@ -20,16 +20,16 @@ Oh My Pi（OMP）的 Windows 桌面外壳：主交互面为内嵌 PTY 运行 `om
 
 ## 能力要点
 
-- 完整 PTY 内嵌 OMP TUI，工具/子代理/斜杠命令由 TUI 提供
-- GUI 设置合并写入 OMP profile（主题、思考等级、模型等）
-- 输出流上的中文显示层（等宽替换、词边界匹配）
-- 内核随安装包交付（omp.exe 18.3.2），无需预装运行时
+- 完整 PTY 内嵌 OMP TUI，Agent 能力由内核提供
+- 多工作区标签，切换即换 cwd 并重启 TUI
+- GUI 设置合并写入 OMP config.yml，与 TUI 共用配置
+- TUI 中文显示覆盖层（等宽替换，保留框线对齐）
 
 ## 适用场景
 
-- 在 Windows 桌面上以多工作区方式使用 OMP 编码代理
-- 通过 GUI 管理会话与 OMP 配置，实际交互在终端 TUI 完成
-- 以中文界面阅读 OMP TUI 输出
+- 在 Windows 桌面里使用 OMP 终端编码 agent
+- 多项目并行时按工作区管理 agent 会话
+- 希望以中文界面操作英文 TUI 工具
 
 ## 场景标签
 
@@ -55,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-10-31 · 置信度 mid · 依据 README sha `ed962b558647` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-29 · 置信度 high · 依据 README sha `f4b91a8d9712` · [字段定义](../../DATASET.md)*

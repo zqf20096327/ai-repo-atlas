@@ -2,9 +2,9 @@
 
 ⭐ 14 · Python · Apache-2.0 · 推送 2026-12-14 · [GitHub](https://github.com/SPEAR-UIC/LASSI) · 组织维护
 
-**面向 HPC 研究者的 LLM 驱动 CUDA/OpenMP 并行代码互译自校正流水线**
+**用 LLM 在 CUDA/OpenMP 间翻译并行科学代码并自纠错的流水线**
 
-LASSI 用大语言模型在 CUDA 与 OpenMP GPU offload 两种编程模型之间翻译科学计算代码，并将编译、运行环节纳入闭环：翻译结果被编译执行，编译器或运行时错误回传给 LLM 修正，直至代码可运行。默认配置复现论文实验，覆盖 HeCBench 基准套件中的 10 个应用。提供 notebook 与命令行两种前端，支持 Ollama、LM Studio 本地模型及任意 OpenAI 兼容 API 后端；CUDA 方向翻译与运行需要 NVIDIA GPU 与对应编译器，纯 CPU 模式仅支持朝 OpenMP 方向。
+面向 HPC 研究者的代码翻译流水线：调用 LLM 在 CUDA 与 OpenMP GPU offload 之间翻译科学代码，编译并运行生成结果，将编译器/运行时错误回传给 LLM 迭代修复直至可用。支持本地模型（Ollama、LM Studio）与任意 OpenAI 兼容 API 后端；附带可复现论文实验的 HeCBench 十个基准应用、LLM 等价性判官、多次计时与重复试验等可选开关。以 Jupyter notebook 与命令行两种前端提供，需 Linux、Python≥3.9 及相应编译工具链。
 
 ## 筛选速览
 
@@ -20,16 +20,17 @@ LASSI 用大语言模型在 CUDA 与 OpenMP GPU offload 两种编程模型之间
 
 ## 能力要点
 
-- 编译+运行双重自校正循环，错误自动回传 LLM 修复
-- 支持 Ollama、LM Studio、OpenAI 兼容 API、Argo 四种 LLM 后端
-- 内置 HeCBench 基准 10 个应用的 CUDA/OpenMP 源码与运行参数
-- 可选 LLM judge 功能等价判定、重复计时、pass@k 多次试验等扩展
+- 编译-运行-报错回传的自纠错循环，直至代码可运行
+- 多后端接入：Ollama/LM Studio/任意 OpenAI 兼容 API/Argo 网关
+- 内置 HeCBench 十个应用的 CUDA 与 OpenMP 源码与运行参数
+- 可选 LLM judge 等价性筛查、重复计时与 pass@k 重复试验
 
 ## 适用场景
 
-- 将现有 CUDA 科学计算代码迁移到 OpenMP GPU offload
-- 评估不同 LLM 在并行代码翻译任务上的成功率
-- 复现论文中 A100 上的翻译实验结果
+- 把现有 CUDA 应用迁移到 OpenMP GPU offload
+- 在 A100 等 NVIDIA GPU 上复现论文的翻译成功率实验
+- 在无 GPU 的 CPU 环境先验证 OpenMP 方向翻译的正确性
+- 批量评估多个本地/托管 LLM 的科学代码翻译能力
 
 ## 场景标签
 
@@ -37,9 +38,8 @@ LASSI 用大语言模型在 CUDA 与 OpenMP GPU offload 两种编程模型之间
 
 ## 证据(README 行号)
 
-> L7: LASSI translates parallel scientific GPU code between programming models with a large language model (LLM), and chec
-> L9: LASSI works with open models served locally (Ollama, LM Studio) and with hosted models through any OpenAI-compatible
-> L114: |`openai_compatible`|Anyone: OpenAI, vLLM, llama.cpp server, OpenRouter, an institutional gateway, ...|`openai_com
+> L9: LASSI translates parallel scientific GPU code between programming models with a large language model (LLM), and chec
+> L11: LASSI works with open models served locally (Ollama, LM Studio) and with hosted models through any OpenAI-compatibl
 
 ## 星数曲线
 
@@ -55,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-11-18 · 置信度 high · 依据 README sha `157d00de2624` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-29 · 置信度 high · 依据 README sha `d05ededcb0f0` · [字段定义](../../DATASET.md)*

@@ -2,9 +2,9 @@
 
 ⭐ 15 · Python · NOASSERTION · 推送 2026-12-22 · [GitHub](https://github.com/alvasafin-art/ComfyUI-AVS-Pixel-Perfect) · 个人维护
 
-**ComfyUI 节点：AI 局部编辑时保留原图像素，免画遮罩**
+**ComfyUI 免蒙版像素保真节点：局部编辑时保持原图像素**
 
-一对 ComfyUI 自定义节点（Prepare/Restore），用于图像编辑工作流：Prepare 将图像尺寸补齐至 32 的倍数并传递帧缓存，Restore 在 VAE 解码后去除补边、检测源图与生成图间的微小偏移，把判定为未变化区域的原始像素复制回去并对边缘做混合，恢复算法在 CPU 上运行。节点包与具体模型无关，只要编辑模型接受图像并按准备尺寸返回解码 RGB 图即可使用；README 提供连续多次编辑的前后对比示例。通过 git clone 到 custom_nodes 目录安装。
+由 Prepare 与 Restore 两个节点组成的 ComfyUI 自定义节点包，用于 AI 图像编辑流程中保持背景、纹理与细节稳定。Prepare 在编辑模型前将图像尺寸补齐到 32 的倍数，Restore 在 VAE Decode 后去除补边、用 SIFT 对齐修正偏移、检测编辑区域并在边界外精确复制参考像素，全程无需手绘蒙版。支持 continue_from_last 在上次结果上连续编辑。依赖 OpenCV（需含 cv2.SIFT_create）与 Numba，Restore 在 CPU 上运行。
 
 ## 筛选速览
 
@@ -20,26 +20,26 @@
 
 ## 能力要点
 
-- Prepare/Restore 双节点流程：尺寸补齐 + 原像素回写与边缘混合
-- 免遮罩的局部编辑像素保持，支持多次迭代编辑
-- 模型无关设计，自动检测适用于局部编辑场景
-- Restore 在 CPU 上运行，不依赖 GPU
+- 免蒙版自动检测并混合编辑区域，编辑区外像素精确保留
+- SIFT 对齐修正位移，估计色调漂移与纹理差异检测编辑区
+- continue_from_last 支持多轮连续编辑并逐像素传递先前编辑
+- 模型无关：适配返回解码 RGB 图像的图像编辑模型
 
 ## 适用场景
 
-- 多次迭代局部编辑时保持背景与纹理不漂移
-- 在 ComfyUI 工作流中为图像编辑节点包一层像素保护
-- 对比实验中用同一 Prepare 结果控制变量比较模型输出
+- 对图像做局部编辑时保持背景与纹理不变
+- 连续多轮编辑后防止背景和细节漂移
+- 人像、静物、风景等照片的迭代精修工作流
 
 ## 场景标签
 
-`图像生成` · 领域:内容生成
+`图像生成` `图像视频处理` · 领域:内容生成
 
 ## 证据(README 行号)
 
-> L13: 1. Add **AVS Pixel Perfect Prepare** from **AVS → Pixel Perfect**. Connect your source image to it and send its `im
-> L24: **Restore** removes the added border and checks for small shifts between the source and the generated image. It com
-> L26: The pack is model-agnostic. It works with image-editing models that accept an image and return a decoded RGB image 
+> L9: ## How to connect the nodes
+> L17: **AVS Pixel Perfect** helps preserve backgrounds and fine details across successive local edits. The two nodes dete
+> L25: The pack works with image-editing models that return a decoded RGB image at the prepared dimensions. The restored i
 
 ## 星数曲线
 
@@ -55,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-19 · 置信度 low · 依据 README sha `77a351234686` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-29 · 置信度 mid · 依据 README sha `966f6ed2efdf` · [字段定义](../../DATASET.md)*

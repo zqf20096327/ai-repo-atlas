@@ -1,10 +1,10 @@
 # SoySauceJYZ/NebuShell
 
-⭐ 14 · TypeScript · MIT · 推送 2026-12-10 · [GitHub](https://github.com/SoySauceJYZ/NebuShell) · [官网](https://soysaucejyz.github.io/NebuShell/) · 个人维护 · 中文 README
+⭐ 14 · TypeScript · MIT · 推送 2026-12-10 · [GitHub](https://github.com/SoySauceJYZ/NebuShell) · [官网](https://soysaucejyz.github.io/NebuShell/) · 组织维护 · 中文 README
 
-**给 DevOps 的 AI Agent 驱动 SSH 客户端：终端+SFTP+加密保险库**
+**给 DevOps 的 AI SSH 客户端：内置可确认执行的运维 Agent**
 
-基于 Electron + React 的跨平台桌面 SSH 客户端，内置 OpenAI 兼容的运维 Agent：Agent 可执行 run_command、transfer_file、read_command_output 等工具，先提出计划、经用户确认后再在多终端及本机执行。功能涵盖多标签终端与递归分屏、SFTP 双栏文件管理、Monaco 远程编辑器、主密码加密保险库、Docker 容器管理、监控中心、代理管理与内置 MCP 服务器。所有数据本地存储，无需云账号；另提供面向无桌面 Linux 服务器的 Web 版（Docker 或 systemd 部署）。
+基于 Electron + React 的跨平台桌面 SSH 客户端，提供多标签终端、递归分屏、SFTP 双栏文件管理、Monaco 编辑器、加密主机金库（主密码本地存储）、Docker 容器管理、代理管理与监控面板。内置 OpenAI 兼容的运维 Agent，支持 run_command/transfer_file 等工具调用，执行前须经过 plan-and-confirm 确认流程，可操作远程主机与本地机器。另提供无头 Linux 服务器的 Web 版（Docker 镜像或 systemd 部署）与内置 MCP 服务器供 Claude Code/Cursor 等调用。
 
 ## 筛选速览
 
@@ -20,21 +20,21 @@
 
 ## 能力要点
 
-- OpenAI 兼容运维 Agent，支持计划-确认工作流后才执行命令
-- 支持 MCP 服务器，Claude Code/Cursor 等 agent 可调用已保存主机
-- SFTP 双栏管理、Monaco 编辑器直存远程文件
-- Web 版可部署于无桌面 Linux 服务器，浏览器完整使用
+- OpenAI 兼容运维 Agent，工具调用前强制 plan-and-confirm 确认
+- 加密金库本地存储主机/密码/密钥，无云账号
+- Web 版支持无头 Linux 服务器，浏览器访问完整功能
+- 内置 MCP 服务器（Bearer 鉴权+审计日志）供外部 Agent 使用
 
 ## 适用场景
 
-- SSH 管理多台服务器并用 AI 协助执行运维命令
-- 双栏 SFTP 拖拽传输与远程文件在线编辑
-- 集中管理 Docker 容器、镜像、卷与网络
-- 局域网内通过 WebRTC 远程桌面控制 Windows 机器
+- 通过对话让 Agent 代为排查和运维多台服务器
+- 集中管理 SSH 主机、SFTP 文件与 Docker 容器
+- 在无桌面环境的服务器上用浏览器使用完整客户端
+- 把已保存的服务器暴露给 Claude Code/Cursor 经 MCP 操作
 
 ## 场景标签
 
-`AI 助手` · 领域:对话与助手
+ · 领域:开发运维/基础设施工具
 
 ## 证据(README 行号)
 
@@ -55,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-11-18 · 置信度 mid · 依据 README sha `24408dcd77ca` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-29 · 置信度 mid · 依据 README sha `b7d3e0133275` · [字段定义](../../DATASET.md)*

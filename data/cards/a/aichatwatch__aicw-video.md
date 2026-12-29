@@ -1,10 +1,10 @@
 # aichatwatch/aicw-video
 
-⭐ 14 · TypeScript · MIT · 推送 2026-11-13 · [GitHub](https://github.com/aichatwatch/aicw-video) · [官网](https://aichatwatch.com/aicw-video/?utm_source=github) · 组织维护
+⭐ 14 · TypeScript · MIT · 推送 2026-11-13 · [GitHub](https://github.com/aichatwatch/aicw-video) · [官网](https://aichatwatch.com/aicw-video/?utm_source=github) · 个人维护
 
-**把人物访谈视频剪成带字幕与隐私保护的社交媒体短片的本地 AI 应用**
+**将人物访谈视频处理为带字幕的隐私合规社交短片的本地工具**
 
-开源的独立视频剪辑应用与 MCP 工具：本地转录语音（whisper.cpp）生成字幕、本地 TensorFlow 检测人脸后打码或表情替换、用合成配音替换原声保护声音隐私、AI 场景分析推荐短片区间，并导出 TikTok/Reels/Shorts 等格式。可经浏览器 hub 单独运行，也可作为 stdio MCP server 接入 Claude Code、Claude Desktop、Codex。转录与人脸检测完全本地，场景分析可用云端 CLI 或本地 Ollama（当前仅文本）。仅支持 macOS，配音为 alpha，通过 Homebrew 或源码安装。
+开源 AI agent 与独立应用，把人工访谈视频编辑为带字幕、注重隐私的社交短片：本地转录语音生成字幕、检测人脸并模糊或 emoji 遮挡、用合成配音替换原声、生成侧边插图，并用 AI 场景分析推荐适合社交媒体的片段区间，可导出 TikTok/Reels/Shorts 等多种格式。核心处理在本地运行（whisper.cpp 转录、tensorflow 人脸检测），AI 场景分析可选接入 Claude Code、Codex 或本地 Ollama。目前仅支持 macOS，配音功能为 alpha 阶段。
 
 ## 筛选速览
 
@@ -20,16 +20,16 @@
 
 ## 能力要点
 
-- 本地 whisper.cpp 转录生成并渲染字幕
-- 本地人脸检测实现面部模糊/表情替换与合成配音
-- stdio MCP server + Claude Skill，接入 Claude Code / Desktop / Codex
-- AI 场景分析推荐短片区间，支持云端 CLI 或本地 Ollama 后备
+- 本地转录生成字幕并渲染进视频（whisper.cpp + ffmpeg/libass）
+- 本地人脸检测支持模糊或 emoji 遮挡，配合合成配音实现隐私保护
+- 提供本地 stdio MCP 服务器与打包 Claude Skill，可被 Claude Code/Codex/ChatGPT 调用
+- 导出 TikTok、Instagram Reels、YouTube Shorts、LinkedIn 等多种 MP4 格式
 
 ## 适用场景
 
-- 把访谈视频批量剪成 TikTok / Reels / Shorts 等社交短片
-- 发布前对面部和声音做隐私保护处理
-- 让 Claude Code 等 agent 通过自然语言完成剪片流程
+- 把访谈视频剪成社交平台短片并自动加字幕
+- 发布人物出镜视频前对人脸和原声做隐私处理
+- 用 AI 推荐的片段区间快速筛选适合短视频的高光时段
 
 ## 场景标签
 
@@ -37,9 +37,9 @@
 
 ## 证据(README 行号)
 
+> L3: AICW Video is an open-source AI agent and standalone app for editing human
 > L13: - **Auto-generate captions** Transcribes speech locally, previews captions, and renders them into the final video.
-> L14: - **Protects faces** Detects face regions locally, then blurs them or replaces them with emoji overlays.
-> L15: - **Protects voices** Replaces original speaking audio with computer-generated voice-over.
+> L183: AICW Video is processing **locally** the following:
 
 ## 星数曲线
 
@@ -55,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-10-31 · 置信度 high · 依据 README sha `f7736406d6b8` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-29 · 置信度 high · 依据 README sha `1975006514b8` · [字段定义](../../DATASET.md)*

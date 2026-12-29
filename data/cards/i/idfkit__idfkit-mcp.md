@@ -2,9 +2,9 @@
 
 ⭐ 14 · Python · MIT · 推送 2026-12-23 · [GitHub](https://github.com/idfkit/idfkit-mcp) · [官网](https://mcp.idfkit.com/) · 组织维护
 
-**让 AI 助手直接操作 EnergyPlus 建筑能耗模型的 MCP 服务器**
+**让 AI 助手编写、校验并运行 EnergyPlus 建筑能耗模拟的 MCP 服务器**
 
-基于 idfkit 构建的 Model Context Protocol 服务器，使 Claude、ChatGPT、Cursor 等 MCP 兼容客户端能通过自然语言创建、编辑、校验 EnergyPlus 建筑模型并运行仿真。提供 37 个工具（覆盖 schema 探索、模型读写、仿真运行、气象下载、版本迁移等 10 类）与 13 个只读 MCP 资源；支持 EnergyPlus 8.9–26.2 共 18 个版本，schema 编辑与校验开箱即用，运行仿真需本地安装 EnergyPlus（可通过 PATH 或环境变量自动发现），另提供内置 EnergyPlus 的 Docker 镜像。会话状态持久化到磁盘，便于客户端重启后恢复。
+基于 idfkit 构建的 Model Context Protocol 服务器，通过 39 个工具、10 个资源和 4 个资源模板，使 Claude Desktop、Cursor、ChatGPT 等 MCP 兼容客户端能以自然语言创建与编辑 IDF/epJSON 模型、运行 EnergyPlus 模拟并查询结果，另提供 schema 探索、文档全文搜索、气象文件下载、3D 几何查看等能力。支持 EnergyPlus 8.9–26.2 共 18 个版本；schema/编辑/校验开箱即用，运行模拟需本地安装 EnergyPlus。提供 stdio、SSE 与 Streamable HTTP 三种传输方式，支持会话状态持久化。
 
 ## 筛选速览
 
@@ -12,34 +12,35 @@
 |---|---|---|
 | AI 角色 | `ai-ecosystem` | LLM/agent 周边工具 |
 | 许可风险 | `permissive` | MIT |
-| 部署形态 | `library` | 以包/库形式分发 |
+| 部署形态 | `self-host` | docker 或自建部署 |
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |
-| 安装摩擦 | `medium` | 含编译或系统依赖之一 |
+| 安装摩擦 | `low` | 无编译、无系统依赖或容器化 |
 | 成熟度 | — | 结构信号不足 |
 
 ## 能力要点
 
-- 37 个工具 + 13 个 MCP 资源，覆盖模型构建/编辑/仿真/迁移全流程
-- 支持 EnergyPlus 8.9–26.2 共 18 个版本（内置 schema）
-- 交互式 3D 几何查看器与日程热图查看器（MCP Apps）
-- 气象站搜索与 EPW/DDY 下载、EnergyPlus 文档全文检索
+- 11 类共 39 个 MCP 工具，覆盖建模、校验、模拟、气象与文档搜索
+- 支持 EnergyPlus 8.9 至 26.2 共 18 个版本（内置 schema）
+- stdio/SSE/Streamable HTTP 三种传输方式，会话状态持久化到磁盘
+- 多数工具返回带输出 schema 的结构化 Pydantic 模型并附文档链接
 
 ## 适用场景
 
-- 用自然语言让 AI 助手从零搭建建筑能耗模型
-- 加载并修改现有 IDF/epJSON 模型后运行仿真、查询结果
-- 查询 EnergyPlus 对象字段约束并链接官方文档
+- 用自然语言从零描述建筑并生成含分区、围护结构与 HVAC 的模型
+- 在对话中加载现有 IDF 文件、修改参数并校验
+- 选择气象文件启动 EnergyPlus 模拟并导出时间序列结果
+- 查询 EnergyPlus 对象字段定义与官方文档
 
 ## 场景标签
 
- · 领域:建筑能耗仿真/LLM 工具生态
+ · 领域:建筑节能仿真/AI 工具链
 
 ## 证据(README 行号)
 
-> L8: An MCP server that lets AI assistants work directly with EnergyPlus building energy models. Connect it to Claude, Ch
-> L22: The server exposes **37 tools** across ten categories, plus **13 MCP resources** for read-only data access:
-> L16: Built on idfkit, it supports **EnergyPlus 8.9 through 26.2** (18 versions with bundled schemas). Schema exploration
+> L5: An MCP server that lets an AI assistant author, validate and simulate EnergyPlus models with idfkit.
+> L11: An MCP server that lets AI assistants work directly with EnergyPlus building energy models. Connect it to Claude, C
+> L19: Built on idfkit, it supports **EnergyPlus 8.9 through 26.2** (18 versions with bundled schemas). Schema exploration
 
 ## 星数曲线
 
@@ -55,4 +56,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-10-31 · 置信度 high · 依据 README sha `4b2269da9aa4` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-29 · 置信度 high · 依据 README sha `3885c97ccb5d` · [字段定义](../../DATASET.md)*

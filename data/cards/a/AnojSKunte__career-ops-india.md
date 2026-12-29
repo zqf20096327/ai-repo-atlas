@@ -4,7 +4,7 @@
 
 **面向印度求职者的 AI 求职流水线：扫描、评估、定制简历**
 
-为印度市场早期职业人群（数据、分析、产品岗位）构建的求职流水线：通过 Greenhouse/Lever/Ashby 的 ATS JSON API 扫描 230 家预配置印度公司（另支持 LinkedIn 公共接口与 Naukri 浏览器模拟），配合 Claude Code 或 Gemini CLI 使用斜杠命令完成职位 A–F 十维度评估、批量排序、按 JD 重写简历生成 PDF、申请追踪、面试准备与薪资谈判脚本。个人数据（CV、配置、报告）全部 gitignore 留在本地。需 Node.js 18+ 与至少一个 AI CLI。
+面向印度市场早期职业求职者的命令行求职流水线。扫描器直接查询 Greenhouse/Lever/Ashby 等 ATS JSON API 及 LinkedIn、Instahyre、Naukri 等来源，结果存入 SQLite；再在 Claude Code 或 Gemini CLI 中通过斜杠命令让 AI 按 10 维度 A–F 评分岗位、改写简历生成 PDF、跟踪申请、准备面试与薪资谈判。扫描无需 AI key，评估环节需至少一个 AI CLI；个人数据均 gitignored 留在本地。预配置 230 家印度公司。
 
 ## 筛选速览
 
@@ -20,26 +20,27 @@
 
 ## 能力要点
 
-- 直连 Greenhouse/Lever/Ashby ATS JSON API 扫描，无需爬虫或登录
-- 10 维度加权 A–F 职位评估（含幽灵职位检测）
-- 斜杠命令在 Claude Code 与 Gemini CLI 中行为一致（/evaluate /pdf /batch 等）
-- Naukri 来源需额外安装 Playwright 且其 ToS 禁止爬取，仅供个人求职
+- 多来源岗位扫描：ATS JSON API、LinkedIn 公开 guest API、Instahyre/Cutshort/Wellfound/Naukri
+- AI 按 10 维度（权重含技能匹配 25%、薪资 20% 等）给出 A–F 评分与幽灵岗位检测
+- /pdf 命令按 JD 注入关键词改写简历并生成 PDF，声明保持真实
+- /prep、/negotiate、/contact 覆盖面试准备与印度市场薪资谈判脚本
 
 ## 适用场景
 
-- 扫描印度公司 ATS 获取匹配职位并按契合度排序
-- 让 AI 按具体 JD 重写简历要点并生成定制 PDF
-- 追踪申请阶段、准备面试与撰写外联/谈判消息
+- 系统扫描印度数据/分析/产品岗并按匹配度排序
+- 针对具体 JD 生成定制简历 PDF
+- 跟踪投递进度并分析转化率
+- 面试前生成公司简介与 SQL/案例学习计划
 
 ## 场景标签
 
-`网页抓取` `AI 写作` · 领域:效率与自动化
+`AI 写作` `工作流自动化` · 领域:效率与自动化
 
 ## 证据(README 行号)
 
 > L5: **AI-powered job search pipeline for the Indian market**
-> L26: |`/pdf [job]`|Rewrites your resume for a specific job — injects JD keywords, reorders bullets, stays truthful.|
-> L53: Open Claude Code or Gemini CLI in this folder. The AI has already read your CV, your target salary, and your skills
+> L23: |`python main.py scan`|**Multi-tier scan across all sources**: ATS APIs, aggregator APIs, RSS feeds, and JobSpy. Pe
+> L59: Open Claude Code or Gemini CLI in this folder. The AI has already read your CV, your target salary, and your skills
 
 ## 星数曲线
 
@@ -55,4 +56,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-10-31 · 置信度 high · 依据 README sha `15ab620957d4` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-29 · 置信度 high · 依据 README sha `8f37b90004a4` · [字段定义](../../DATASET.md)*

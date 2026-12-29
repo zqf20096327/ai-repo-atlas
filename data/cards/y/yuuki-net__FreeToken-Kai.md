@@ -2,9 +2,9 @@
 
 ⭐ 14 · Python · Apache-2.0 · 推送 2026-12-26 · [GitHub](https://github.com/yuuki-net/FreeToken-Kai) · 个人维护 · 中文 README
 
-**FreeToken 非官方分支：消费级 GPU 本地跑大模型并自动调参**
+**本地 LLM 推理引擎 fork：消费级 GPU 自动调参跑大 MoE 模型**
 
-FlashML-org/FreeToken 的非官方分支（Apache-2.0，与上游无关联），面向想在自有 PC 上运行大模型但不想手工调参数的用户。核心机制是浏览器端 benchmark：先测量本机 PCIe/内存/SSD 与专家在 CPU/GPU 的吞吐，再逐项尝试 `ft serve` 各参数（KV 缓存、prefill、流水线切分、MTP、上下文长度），生成可一键启动的配置档。分支相对上游的改动包括双消费级 GPU 层切分（`--pp-size 2`，无需 NCCL/P2P）、Turing sm_75 卡修复、Q2_0 GGUF 专家读取、CPU 视觉塔、`ft mgr` Web 控制台与仪表盘。AMD ROCm 仍为上游进行中的实验性工作，本分支未在 AMD GPU 上运行验证。
+FlashML-org/FreeToken 的非官方 fork（Apache-2.0，未合并归属），核心是在上游推理引擎上加浏览器控制台与基准测试：对当前 PC 与模型逐一试参数（专家内核、KV cache、prefill、MTP、上下文长度等），将测得最快的配置存为启动 profile。改动覆盖双消费卡分层流水（无需 NCCL/P2P）、Q2_0 GGUF 专家读取、Turing（sm_75）修复、CPU 视觉塔与磁盘专家仓。从源码安装，CUDA 内核首次使用时 JIT 编译。
 
 ## 筛选速览
 
@@ -20,17 +20,17 @@ FlashML-org/FreeToken 的非官方分支（Apache-2.0，与上游无关联），
 
 ## 能力要点
 
-- 浏览器 benchmark 逐项试参并生成启动配置档，Recommended 按本机 GPU/RAM 提议参数
-- 双消费级 GPU 跑一个模型：层切分走 gloo，无需 NCCL 与 P2P
-- 支持 Turing（RTX 2060/20 系列，sm_75），给出六种报错症状的修复文档
-- Web 控制台提供仪表盘、专家命中率热图与逐层耗时分析
+- 浏览器基准逐项测参，一键生成启动 profile，免学 ft serve 旗标
+- 双消费级 GPU 分层运行，无需 NCCL 与 P2P（--pp-size 2）
+- Turing（sm_75，RTX 20 系）修复与支持
+- 控制台含仪表盘、专家路由热图与局域网远程查看
 
 ## 适用场景
 
-- 在单张 12 GB RTX 3060 上本地运行 gpt-oss-120b 或 125B MoE
-- 双 GPU 消费级主板上绕过 P2P 限制跑流水线切分
-- RTX 2060 等 Turing 卡上游报非法内存访问时寻找可用配置
-- 不想逐个学习 serve 参数、让基准测试自动选最优设置
+- 在单张 12 GB 显卡上运行 125B MoE 模型
+- 不想逐个学习推理引擎旗标、让基准自动选参
+- 在 RTX 20 系 Turing 卡上排查并修复上游报错
+- 通过网页控制台监控生成速度与显存占用
 
 ## 场景标签
 
@@ -38,9 +38,9 @@ FlashML-org/FreeToken 的非官方分支（Apache-2.0，与上游无关联），
 
 ## 证据(README 行号)
 
-> L11: > An unofficial fork of FlashML-org/FreeToken, merged
-> L152: **Benchmark** measures this PC with the model and picks the flags from the numbers. It first runs
-> L194: Upstream FreeToken serves one model on one GPU, on Ampere (RTX 30 series) or newer. Underneath the
+> L8: how they trade against each other on your card. Now a benchmark in the browser measures your PC
+> L154: **Benchmark** measures this PC with the model and picks the flags from the numbers. It first runs
+> L196: Upstream FreeToken serves one model on one GPU, on Ampere (RTX 30 series) or newer. Underneath the
 
 ## 星数曲线
 
@@ -56,4 +56,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-11-18 · 置信度 high · 依据 README sha `52c084ee0761` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-29 · 置信度 high · 依据 README sha `ab5918f6f938` · [字段定义](../../DATASET.md)*

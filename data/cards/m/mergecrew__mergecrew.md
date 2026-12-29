@@ -2,9 +2,9 @@
 
 ⭐ 14 · TypeScript · Apache-2.0 · 推送 2026-12-21 · [GitHub](https://github.com/mergecrew/mergecrew) · 组织维护
 
-**多智能体软件开发生命周期平台，按日产出 PR 并有人工生产闸门**
+**自托管 AI agent 团队平台：按计划为仓库写 PR，人工审批后才上生产**
 
-以多智能体团队形式运行完整 SDLC 循环：由 cron 定时触发 Planner/Coder/Reviewer 等角色，完成规格、编码、部署到 dev 环境、bug 扫描并生成待人工审批的 digest，任何变更进入生产前必须人工决定 Promote/Defer/Rollback。架构为 pnpm monorepo：四个 NestJS 服务加 Next.js 前端，Postgres（RLS 多租户）+ Redis/BullMQ + S3 兼容存储，Agent 以 LangGraph 状态图运行，LLM 提供方可插拔。当前为 alpha 状态，API 与数据库 schema 不保证稳定。
+Mergecrew 是一个可自托管的开源 agentic SDLC 平台：用户接入 GitHub 仓库、提供 LLM key 与开发环境后，它按日程自主运行 planner/coder/reviewer 三个 agent，从 backlog 取任务、打开 PR 并部署到 dev 环境；晋升到生产必须人工审批。内置护栏：月度消费上限、暂停按钮、爆炸半径限制与风险分门槛。每次运行输出可读的过程记录（计划、diff、审查、成本）。技术栈为 NestJS + Next.js + Postgres（行级安全多租户）+ Redis/BullMQ，agent 基于 LangGraph.js 构建，步骤在沙箱容器中执行。
 
 ## 筛选速览
 
@@ -20,25 +20,25 @@
 
 ## 能力要点
 
-- 定时 cron 驱动的完整生命周期：spec→设计→构建→部署 dev→bug 扫描→digest→人工审批
-- 多租户设计：每 org 独立 RLS 隔离、预算、provider key 与 runner 配置（BYO）
-- LLM 提供方可插拔：Anthropic、OpenAI、AWS Bedrock、本地 Ollama
-- Demo 模式以确定性 stub 运行全部多智能体流程，无需配置 LLM key
+- planner/coder/reviewer 多 agent 流水线按日程自动运行并产出 PR
+- 生产部署前的人工审批门与风险分门槛
+- 护栏机制：月度消费上限、暂停、爆炸半径限制、回滚
+- 支持 Anthropic/OpenAI/Bedrock/Ollama 模型与自带 runner
 
 ## 适用场景
 
-- 让 agent 团队每天对我的真实仓库自动产出变更并在 digest 中统一审批
-- 自托管一套多租户的 agent 开发平台并按 org 配置预算与 LLM key
-- 在生产部署前强制保留人工闸门的自动化编码流程
+- 让 agent 团队每天从 backlog 自动领任务提交 PR
+- 对 agent 产出的代码保持人工生产审批控制
+- 自托管一套带消费限额的 AI 编码流程
 
 ## 场景标签
 
-`多智能体` `编码 Agent` · 领域:Agent 开发
+`编码 Agent` `多智能体` · 领域:Agent 开发
 
 ## 证据(README 行号)
 
-> L13: Mergecrew is the open-source platform for running an **agentic software development lifecycle** — multi-agent produ
-> L94: - **Agent runtime.** LangGraph.js graph + LangChain.js provider integrations (Anthropic, OpenAI, AWS Bedrock, Ollam
+> L3: > A crew of AI agents that works on your repo every day — plans, codes, reviews, deploys to dev — and waits for you 
+> L15: Mergecrew is open source and self-hostable. You connect a GitHub repo, give it an LLM key and a dev environment, an
 
 ## 星数曲线
 
@@ -54,4 +54,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-11-19 · 置信度 mid · 依据 README sha `cc88570bb978` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-29 · 置信度 high · 依据 README sha `342100b42d29` · [字段定义](../../DATASET.md)*

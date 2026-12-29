@@ -2,9 +2,9 @@
 
 ⭐ 15 · Kotlin · MIT · 推送 2026-12-17 · [GitHub](https://github.com/asyncdargen/claude-proxy) · 个人维护
 
-**自托管多账号轮换代理：管理自己的 Anthropic 账号池**
+**自托管多账号轮换代理：为 Claude Code 和 Anthropic API 池化账号额度**
 
-自托管的 Anthropic 账号池代理基础设施：存储多个账号（OAuth 订阅与 API key），按优先级轮换并跟踪速率限制窗口，全部饱和时按 opt-in fallback 继续服务；同一账号池通过 Claude Code 数据路径与 OpenAI/Anthropic 兼容两个路由网关暴露，供 SDK、agent 框架、IDE 插件接入；提供每用户/每 token 统计、每日美元限额、AES-256-GCM 加密存储与 React 管理 UI。以 Docker Compose 多镜像栈分发（Kotlin 服务 + Go 网关 + nginx web）。README 提示与第三方共享访问可能违反 Anthropic 条款。
+自托管的账号池代理基础设施：存储多个 Anthropic 账号（OAuth 订阅和/或 API key），按优先级将请求路由到限流窗口仍有余量的账号，超阈值后切换；支持跨账号透明重试、流中故障转移、每用户每日美元限额与 AES-256-GCM 密钥加密。除 Claude Code 数据通路外，还暴露 OpenAI Chat Completions 与 Anthropic Messages 两个兼容网关，供 SDK、agent 框架等任意客户端接入。提供 React 管理界面展示费用、利用率与统计，以 Docker 镜像分发，组件含 Kotlin 服务、Go 数据面与 nginx web 容器。
 
 ## 筛选速览
 
@@ -20,25 +20,26 @@
 
 ## 能力要点
 
-- 按优先级轮换账号，基于 anthropic-ratelimit-unified 响应头做实时窗口跟踪
-- OpenAI Chat Completions 与 Anthropic Messages 两个兼容路由网关
-- 多用户角色权限、每用户每日美元限额、MCP 工具调用计数
-- 429/401/5xx 跨账号透明重试与流中 failover
+- 基于优先级的账号轮换与 opt-in fallback、跨账号透明重试与流中 failover
+- 从 anthropic-ratelimit-unified 响应头实时追踪 5h/7d 限流窗口
+- OpenAI/Anthropic 兼容双路由网关，支持每用户/每 token 限额与统计
+- React 管理 UI：费用、时间序列、MCP 工具调用计数、用户角色权限
 
 ## 适用场景
 
-- 将多个 Anthropic 账号汇成一个池供团队 Claude Code 使用
-- 为内部 OpenAI 兼容客户端提供统一 base_url 与独立限额
-- 跟踪每个用户/ token 的花费与速率窗口消耗
+- 团队池化多个 Claude 订阅账号供 Claude Code 使用
+- 把任意 OpenAI 兼容客户端接到自有账号池并设置个人限额
+- 跟踪账号限流窗口消耗与每用户花费
 
 ## 场景标签
 
- · 领域:LLM 基础设施/API 网关
+`模型网关` · 领域:Agent 开发
 
 ## 证据(README 行号)
 
+> L3: A self-hosted, multi-account rotating proxy for **Claude Code** and the Anthropic API.
 > L12: Beyond the Claude Code datapath, the same account pool is exposed through two **API routing
-> L13: gateways** — an OpenAI Chat Completions endpoint and a native Anthropic Messages endpoint — so
+> L17: > **Scope & responsibility.** This is infrastructure for routing *your own* accounts. Sharing
 
 ## 星数曲线
 
@@ -54,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-11-18 · 置信度 mid · 依据 README sha `f76edf33dc79` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-29 · 置信度 mid · 依据 README sha `c113a56f6d87` · [字段定义](../../DATASET.md)*

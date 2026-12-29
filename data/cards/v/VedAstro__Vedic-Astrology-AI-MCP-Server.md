@@ -2,44 +2,45 @@
 
 ⭐ 14 · TypeScript · MIT · 推送 2026-12-04 · [GitHub](https://github.com/VedAstro/Vedic-Astrology-AI-MCP-Server) · [官网](https://vedastro.org/MCPServerApp.html) · 组织维护
 
-**把吠陀占星计算通过 MCP 提供给 AI 助手的工具服务器**
+**把 AI 助手接入 Vedic 占星工具的 MCP 服务器适配器**
 
-基于 VedAstro 的瑞士星历表（Raman Ayanamsa）引擎构建的 MCP 服务器，托管在 https://mcp.vedastro.org/api/mcp，使用 Streamable HTTP 传输，基础设施为 Azure Functions v4 (Node.js)。提供 6 个工具：200+ 条人生预测的星盘解读、16 Kuta 因素的配对报告、Chaldean 数字命理、9 星 12 宫原始数据、24 项通用占星属性与 Ashtakvarga 图表。免费层每分钟 5 次请求，$1/月 API key 解除限制；用户将 URL 粘贴到 Claude Desktop、Cursor、ChatGPT、Gemini 等客户端即可使用。
+实现 MCP 协议的 Node.js 适配器，将 AI 客户端连接到 VedAstro API，提供星盘预测、Kuta 合盘、Chaldean 数字命理、行运、Dasa 周期、出生时间估计与占时问卜（horary）等 8 个工具。支持免费托管 URL（每 IP 每分钟 5 次调用）与本地运行（需 Node.js 22+，走 VedAstro 免费层 REST 配额，订阅者可设 API key），通过 Streamable HTTP 或 stdio 连接。
 
 ## 筛选速览
 
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-ecosystem` | LLM/agent 周边工具 |
-| 许可风险 | `none` | MIT |
-| 部署形态 | `library` | 以包/库形式分发 |
+| 许可风险 | `permissive` | MIT |
+| 部署形态 | `None` |  |
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |
 | 安装摩擦 | `low` | 无编译、无系统依赖或容器化 |
-| 成熟度 | `idea` | |
+| 成熟度 | — | 结构信号不足 |
 
 ## 能力要点
 
-- 6 个 MCP 工具覆盖星盘预测、配对、数字命理、行星/宫位数据
-- 单一 URL 接入，支持 URL 路径或 header 两种 API key 认证方式
-- 免费层每分钟 5 次请求，$1/月 API key 解除限制
-- 瑞士星历表引擎，无状态计算、声明不存储个人数据
+- 8 个 MCP 工具覆盖星盘预测、合盘、数字命理、行运、Dasa、出生时间估计与 horary
+- 提供免费托管 MCP URL，无需账号、密钥或下载
+- 支持 ChatGPT 自定义插件、Claude 连接器、VS Code mcp.json 三种客户端接入方式
+- 本地适配器通过 stdio 运行，可配置 VEDASTRO_API_KEY 订阅通道
 
 ## 适用场景
 
-- 在 Claude Desktop 里用自己的出生信息获取吠陀星盘预测
-- 比较两个人的星盘生成 16 Kuta 配对报告
-- 让 AI 客户端读取行星与宫位原始数据做详细分析
+- 在支持 MCP 的 AI 客户端中直接生成 Vedic 星盘解读与合盘报告
+- 通过对话让 AI 查询当前行运与 Dasa 周期
+- 为名字计算 Chaldean 数字命理
+- 用 horary 工具对具体问题做 Ashtamangala 问卜
 
 ## 场景标签
 
- · 领域:占星/娱乐内容服务
+ · 领域:占星/生活娱乐工具
 
 ## 证据(README 行号)
 
-> L11: **🔗 MCP Server Endpoint**
-> L29: VedAstro's MCP Server brings the full power of Vedic astrology — horoscope predictions, compatibility matching, num
-> L165: |**Transport**|Streamable HTTP|
+> L5: Connect an AI assistant to the VedAstro API for Vedic horoscope readings, Kuta compatibility, Chaldean numerology, p
+> L11: |🌐 Hosted free|Paste the public MCP URL into your AI client.|All tools. Five tool calls per minute per source IP. N
+> L87: For programmatic clients, connect using Streamable HTTP or stdio and call `tools/list` for the current input schema
 
 ## 星数曲线
 
@@ -55,4 +56,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-11-18 · 置信度 low · 依据 README sha `d42a0191227b` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-29 · 置信度 high · 依据 README sha `c68c9114157a` · [字段定义](../../DATASET.md)*

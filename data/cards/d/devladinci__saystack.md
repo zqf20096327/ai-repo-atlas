@@ -2,9 +2,9 @@
 
 ⭐ 14 · TypeScript · MIT · 推送 2026-11-23 · [GitHub](https://github.com/devladinci/saystack) · [官网](https://devladinci.github.io/saystack/) · 个人维护
 
-**给 LLM 聊天 UI 的语音输入输出库：朗读、跟读高亮与听写**
+**给 LLM 聊天界面加语音输入/朗读/声控光效的 React 库**
 
-面向 LLM 聊天界面的语音 I/O 组件集，非框架：核心包无运行时依赖、不绑定厂商，引擎通过 ISttAdapter/ITtsAdapter/ISttRealtimeAdapter 接口接入。功能包括把模型回复转可朗读文本并分块流式播放、逐词高亮跟读、实时听写写入输入框、语音反应频谱光晕 UI，以及用 OpenAI 兼容聊天模型改写不适合朗读的回复。提供 core/web/react/react-native/server 等分包及 OpenAI 兼容引擎包；端到端测试覆盖 oMLX 与 Speaches+Ollama。声明 pre-1.0，API 可能在次版本变化。
+面向 LLM 聊天界面的语音 I/O 组件集：把模型回复转为可朗读文本并分块流式播放，边读边高亮屏幕上的词，同时通过 WebSocket 或上传路径把用户语音流式录入输入框。朗读前由聊天模型改写数字、符号、代码为口语表达，录入后由模型做标点与语法清理。核心包无运行时依赖，引擎通过 ISttAdapter/ITtsAdapter 等接口接入任何 OpenAI 兼容 TTS/STT 服务。以多个 npm 包形式分发，pre-1.0，API 可能在次版本变化。
 
 ## 筛选速览
 
@@ -20,26 +20,26 @@
 
 ## 能力要点
 
-- 回复转可朗读文本并分块，音频可在回复完成前开始播放
-- 逐词高亮跟读（含引擎提供的词级时间戳）
-- 实时 WebSocket 听写与普通上传听写两条路径
-- 适配任意 OpenAI 兼容 /v1 服务器的 STT/TTS/Realtime 引擎包
+- 回复分块流式朗读并逐词高亮（read-along）
+- 流式听写录入与 LLM 驱动的录入清理
+- OpenAI 兼容引擎适配层，各端点可指向不同服务器
+- React Web 与 React Native 双端组件
 
 ## 适用场景
 
-- 给自己的 LLM 聊天应用加语音朗读与逐词高亮
-- 在 Web 或 React Native 应用中实现实时听写
-- 对含数字/链接/代码的回复先经 LLM 改写再朗读
+- 给自己的 LLM 聊天应用加语音听写和朗读
+- 让模型回复中的数字、代码在朗读时转为口语
+- 接入本地 OpenAI 兼容 TTS/STT 服务器搭建语音助手界面
 
 ## 场景标签
 
-`语音合成` `语音识别` · 领域:内容生成
+ · 领域:LLM 前端组件/语音交互
 
 ## 证据(README 行号)
 
+> L10: Voice I/O for LLM chat UIs. Turn model output into speakable text, chunk it so playback can start
 > L14: It is a set of small, separately installable pieces rather than a framework. `@saystack/core` has no
-> L39: - **Engines behind a seam.** `ISttAdapter`, `ITtsAdapter` and `ISttRealtimeAdapter` are the only things
-> L59: |`@saystack/engine-openai-compatible`|An engine for any OpenAI-compatible `/v1` server: STT, TTS, OpenAI Realtime l
+> L44: - **Engines behind a seam.** `ISttAdapter`, `ITtsAdapter` and `ISttRealtimeAdapter` are the only things
 
 ## 星数曲线
 
@@ -55,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-10-30 · 置信度 high · 依据 README sha `b38c26e3a0ab` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-29 · 置信度 high · 依据 README sha `8036d2ec9776` · [字段定义](../../DATASET.md)*

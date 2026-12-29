@@ -2,9 +2,9 @@
 
 ⭐ 15 · TypeScript · GPL-3.0 · 推送 2026-12-15 · [GitHub](https://github.com/ragnarok22/gsmart) · [官网](https://ragnarok22.github.io/gsmart/) · 个人维护
 
-**用 AI 从 Git diff 生成 Conventional Commit 消息的终端工具**
+**面向 Git 开发者：把 diff 生成 Conventional Commit 提交信息**
 
-面向使用 Git 的开发者的 CLI 工具：读取暂存 diff、分支名与项目约定（.gsmartrc.json、可导入 commitlint 规则），调用所选 AI 提供商生成 Conventional Commit 消息，用户可交互审查、编辑、要求修改、恢复历史候选后提交。支持 OpenAI/Anthropic/Gemini/Mistral/Fireworks/PlataformIA 六家托管提供商、ChatGPT 订阅登录，以及通过 OpenAI 兼容端点接入 Ollama/LM Studio 本地模型。提供 dry-run、JSON 输出、提交拆分规划、shell 补全等。需 Node.js 22.12.0+ 与 Git 2.25+，GPL-3.0 许可。
+终端工具：读取 Git 暂存 diff，调用所选 AI 提供商生成 Conventional Commit 格式的提交信息，用户可在终端内审阅、编辑、多轮反馈、恢复历史候选或直接提交。支持 OpenAI、Anthropic、Gemini、Mistral、Fireworks 等 6 个托管提供商，也可通过 OpenAI 兼容接口接 Ollama、LM Studio 等本地模型。通过 .gsmartrc.json 在仓库共享类型、scope 与写作规范，自动导入兼容的 commitlint 规则。需要 Node.js 22.12.0+ 与 Git 2.25+。
 
 ## 筛选速览
 
@@ -20,20 +20,20 @@
 
 ## 能力要点
 
-- 将 Git diff 生成 Conventional Commit 消息，支持编辑/优化/恢复候选
-- 六家托管提供商 + ChatGPT 订阅登录 + Ollama/LM Studio 本地模型
-- 团队约定通过 .gsmartrc.json 共享，兼容 commitlint 规则自动导入
-- 提供 dry-run、无提示 JSON 输出与混合变更的提交拆分规划
+- 6 个托管提供商 + ChatGPT 订阅登录 + OpenAI 兼容本地端点（Ollama/LM Studio）
+- 审阅流程：编辑、多轮反馈、恢复早期候选，保留最终决定权
+- .gsmartrc.json 团队规范共享与 commitlint 兼容规则自动导入
+- 提交拆分计划建议（plan）、机器可读输出（--output message/json）支持脚本与 Git hooks
 
 ## 适用场景
 
-- 日常提交时自动生成符合 Conventional Commits 的消息
-- 团队统一提交消息的类型、scope 与语言约定
-- 在脚本/Git hooks 中以 JSON 输出集成生成流程
+- 在终端为暂存变更生成符合 Conventional Commits 的提交信息
+- 把混杂的改动拆分成多个有条理的提交
+- 团队统一提交信息类型、scope 与语言规范
 
 ## 场景标签
 
-`AI 写作` · 领域:内容生成
+`代码生成` · 领域:编码与开发
 
 ## 证据(README 行号)
 
@@ -54,4 +54,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-10-30 · 置信度 high · 依据 README sha `4698009cf2ff` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-29 · 置信度 high · 依据 README sha `7c181bfb863f` · [字段定义](../../DATASET.md)*

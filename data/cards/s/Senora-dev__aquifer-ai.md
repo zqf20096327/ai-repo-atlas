@@ -2,9 +2,9 @@
 
 ⭐ 15 · Python · NOASSERTION · 推送 2026-11-13 · [GitHub](https://github.com/Senora-dev/aquifer-ai) · [官网](https://aquifer-ai.dev) · 组织维护
 
-**部署在自有 VPC 内的 AI Agent 上下文湖，聚合工程知识供检索**
+**给 AI 编码代理提供带出处的工程上下文的自托管 MCP 检索层**
 
-面向工程团队的开源基础设施：以无头服务形式将 GitHub 等工程上下文（issues、PR、README、讨论）摄取进 Amazon OpenSearch 向量库，摄取时通过模块化提示词抽取客观实体（如 service、jira_key）与事实关系并索引为可查询字段，通过五个 MCP 工具（search_context、find_related、list_entities 等）供 AI agent 直接检索。以单个 AWS CDK 栈部署在隔离 VPC 内，嵌入与抽取使用自有 Bedrock，数据不出网络。不做评分、排序或结论判断。无 UI；SSO/RBAC 等企业功能通过 Interceptor 接缝以后续包形式提供；许可为 BSL 1.1。
+自托管的检索层，通过 MCP 向编码代理暴露 5 个只读工具（语义搜索、实体关系、原文取回等），从 GitHub 仓库提取实体与依赖关系并附证据（仓库、路径、commit、行号）。确定性解析器产出 explicit_reference 事实，用户自己的 Bedrock LLM 从文档散文中抽取关系并标注为声明。可部署在用户 AWS 账户（约 $20/月小配置或 CDK 规模配置），也可完全本地运行（词汇嵌入、无 LLM）。单信任域，无按用户权限。
 
 ## 筛选速览
 
@@ -20,26 +20,26 @@
 
 ## 能力要点
 
-- GitHub 上下文摄取进 OpenSearch 向量库，提取实体与关系并索引
-- 五个 MCP 检索工具供 agent 语义搜索与关系遍历
-- 单 CDK 栈部署至隔离 VPC，无公网端点，数据不出网络
-- Interceptor 接缝设计，企业功能（SSO/RBAC/审计）作为独立包挂载
+- 通过 MCP 提供 5 个只读工具，每条结果附仓库/路径/commit/行号证据
+- 确定性解析 Terraform、docker-compose、Backstage 描述符，带精确行号
+- LLM 抽取的关系标注来源状态（claimed/removed/proposed 等），引用逐字核对
+- 数据全部留在用户基础设施，无运营后端与遥测
 
 ## 适用场景
 
-- 为 AI agent 提供自有 VPC 内的工程知识检索层
-- 部署前让 agent 汇聚与某服务相关的全部上下文
-- 对 GitHub issues/PR 做语义索引供 agent 查询
+- 让编码代理改动系统前查询真实依赖关系及出处
+- 基于 GitHub README、issue、PR 建立带溯源的工程知识索引
+- 本地无 AWS 演示代理上下文检索流程
 
 ## 场景标签
 
-`语义搜索` `知识图谱` · 领域:知识与检索
+`语义搜索` `知识图谱` `RAG` · 领域:知识与检索
 
 ## 证据(README 行号)
 
-> L5: An open-source, **in-VPC Context Lake** — neutral **infrastructure for AI agents**, not a
-> L7: context (GitHub first) into an OpenSearch vector store and exposes a standard **MCP API** that
-> L8: AI agents query directly. All inside your own VPC, deployable as a single CDK stack.
+> L7: Aquifer is a self-hosted, **source-available** retrieval layer that coding agents query over the
+> L8: **Model Context Protocol (MCP)**. It ingests engineering sources (GitHub today), extracts the
+> L54: Details: docs/concepts.md. Connecting Claude Code, Cursor or another MCP
 
 ## 星数曲线
 
@@ -55,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-10-31 · 置信度 mid · 依据 README sha `fc8bb88df4dc` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-29 · 置信度 high · 依据 README sha `61d5216d398e` · [字段定义](../../DATASET.md)*

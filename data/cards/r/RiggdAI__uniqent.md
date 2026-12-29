@@ -2,9 +2,9 @@
 
 ⭐ 15 · TypeScript · Apache-2.0 · 推送 2026-12-27 · [GitHub](https://github.com/RiggdAI/uniqent) · [官网](https://uniqent.ai) · 组织维护
 
-**AI agent "大脑"打包与跨框架安装的开放标准与工具链**
+**给 agent 开发者的「大脑」打包器：一处构建，装进任意框架**
 
-Uniqent 定义 .uniqent 开放捆绑包格式，把 agent 的 persona、MCP 栈、技能、记忆与配置打包为单个 Ed25519 签名文件（fail-closed 密钥扫描保证不含密钥），再通过各框架适配器安装到 Claude Code、Hermes、OpenClaw。提供 npx 一键试用 CLI、Tauri 桌面可视化构建器 Studio、Obsidian vault 导入与运行中 agent 导出。面向构建和分发可移植 agent 的开发者；项目自述为 pre-1.0 状态。
+Uniqent 将 AI agent 的 persona、MCP 栈、技能、记忆、配置打包为一个签名 .uniqent 文件（Ed25519 签名、打包时秘密扫描保证不带 API key），通过每框架一个的适配器把它翻译为目标框架的原生布局（Claude Code/Hermes/OpenClaw/Codex），安装时本地解析用户自己的凭据并做沙箱干跑。附带 npx 可用的 CLI 与本地优先的可视化构建器 Studio（Tauri 桌面应用，macOS），支持从运行中的 agent 或 Obsidian vault 导入。状态为 pre-1.0。
 
 ## 筛选速览
 
@@ -20,16 +20,16 @@ Uniqent 定义 .uniqent 开放捆绑包格式，把 agent 的 persona、MCP 栈�
 
 ## 能力要点
 
-- .uniqent 签名捆绑包格式（Ed25519 + 密钥扫描，不含密钥）
-- 适配器将大脑翻译为 Claude Code/Hermes/OpenClaw 原生布局并报告转换损失
-- Tauri 桌面可视化构建器 Studio 与记忆知识图谱
-- Obsidian vault 导入与 CLI（try/install/export/pack/sign）
+- 同一签名 .uniqent 包安装到 Claude Code/Codex/Hermes/OpenClaw 四个框架
+- 打包含 fail-closed 秘密扫描与 Ed25519 签名，凭据本地解析
+- Obsidian vault 导入与运行中 agent 导出（import-vault/export）
+- 本地优先可视化构建器 Studio，带交互式记忆知识图谱
 
 ## 适用场景
 
-- 把一个 agent 的完整配置打包分享给其他框架用户
-- 一键安装现成的 featured brain 到本地 agent
-- 把 Obsidian 第二大脑转为可携带的 agent 大脑
+- 把调好的 agent 大脑一键迁移到另一个框架
+- 把 Obsidian 第二大脑 vault 变成可用 agent
+- 团队间分享不含密钥的可运行 agent 配置
 
 ## 场景标签
 
@@ -37,9 +37,9 @@ Uniqent 定义 .uniqent 开放捆绑包格式，把 agent 的 persona、MCP 栈�
 
 ## 证据(README 行号)
 
-> L36: unit for "a whole agent." Uniqent makes that unit and the workflow around it: **build → package →
-> L39: secrets**. Anyone installs it into the framework they run; a per-framework **adapter** translates
-> L72: 4. **Install** it: the adapter verifies the signature, shows a permission sheet, resolves _your_
+> L16: > artifact you can install anywhere. Uniqent is the builder + packager + translator + installer — it
+> L63: - 🔁 **Install anywhere** — the same bundle installs into Claude Code, Codex, Hermes, or OpenClaw; the
+> L206: - **Install** — four adapters (Claude Code, Codex, Hermes, OpenClaw) + the CLI + Studio's Install button;
 
 ## 星数曲线
 
@@ -55,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-10-30 · 置信度 high · 依据 README sha `5b854cb89f10` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-29 · 置信度 high · 依据 README sha `19d712d81aa4` · [字段定义](../../DATASET.md)*

@@ -1,10 +1,10 @@
 # octog/octog
 
-⭐ 14 · Rust · Apache-2.0 · 推送 2026-12-27 · [GitHub](https://github.com/octog/octog) · 组织维护 · 中文 README
+⭐ 14 · Rust · Apache-2.0 · 推送 2026-12-27 · [GitHub](https://github.com/octog/octog) · 个人维护 · 中文 README
 
-**Rust 个人 Agent 运行时：管理执行生命周期、审批与崩溃恢复**
+**Rust 编写的个人 Agent 运行时：管理 agent 执行生命周期与恢复**
 
-以 Rust 实现的 Personal Agent Runtime，定位为非模型 SDK、非 Coding Agent 包装器，把 Agent 执行的安全与恢复作为核心问题：提供 ACP 与 ModelProvider 双引擎、Chat/Task 双 Lane 调度、确定性资源锁、审批票据、副作用账本与 SQLite 持久化恢复。采用分阶段（Phase 0～22）实施并要求顺序验收，架构由 archcheck 工具强制约束依赖方向，另提供进程 Supervisor 做单次受控回退。
+octog 是用 Rust 编写的 Agent Runtime，管理 agent 运行的执行生命周期、权限、资源锁、人工审批、状态持久化与崩溃恢复。能力来自可插拔引擎：ACP Engine（运行 Claude Code、Codex CLI 等外部 agent 进程）或直接调用模型的 ModelProviderEngine。状态存于 SQLite，任务通过状态机推进，提供 HTTP Task API、Watchdog SSE 流与 Inbox，附带 octog-supervisor 做有界升级与回滚。目前状态为 unreleased，无预编译二进制，需从源码构建。
 
 ## 筛选速览
 
@@ -12,7 +12,7 @@
 |---|---|---|
 | AI 角色 | `ai-ecosystem` | LLM/agent 周边工具 |
 | 许可风险 | `permissive` | Apache-2.0 |
-| 部署形态 | `None` |  |
+| 部署形态 | `desktop` | 安装包/桌面程序 |
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |
 | 安装摩擦 | `low` | 无编译、无系统依赖或容器化 |
@@ -20,16 +20,16 @@
 
 ## 能力要点
 
-- ACP Engine 与 ModelProviderEngine 双引擎，对上层暴露同一组 Ports
-- 人工审批与安全恢复：一次性票据、Worktree HEAD 校验、Executing 状态禁止自动重放
-- SQLite 同事务提交状态/事件/Outbox，至少一次投递与幂等消费
-- cargo 门禁与 archcheck 强制架构依赖规则
+- ACP Engine 与 ModelProviderEngine 暴露同一组 Ports，可互换切换
+- SQLite 持久化任务状态，崩溃后 Executing 记录交人工处理、不自动重试
+- 资源锁以 BEGIN IMMEDIATE 批量获取，WaitingApproval 时释放锁
+- octog-supervisor 提供有界升级运行与最多一次回滚
 
 ## 适用场景
 
-- 为外部 Agent 进程或直接模型调用提供统一的执行生命周期托管
-- 需要崩溃后安全对账与人工审批的长任务运行环境
-- 本地部署带进程监督与受控回退的 Agent 服务
+- 为 Claude Code / Codex CLI 等 agent 进程提供持久化执行与崩溃恢复
+- 需要人工审批与资源锁的 agent 任务编排
+- 通过 HTTP API 以任务生命周期方式管理后台 agent 运行
 
 ## 场景标签
 
@@ -37,9 +37,8 @@
 
 ## 证据(README 行号)
 
-> L5: > Rust 原生的 **Personal Agent Runtime**：管执行生命周期、权限、资源、审批、状态持久化与崩溃恢复，Agent 能力由可插拔 Engine 提供。
-> L7: octog 不是模型 SDK，也不是某个 Coding Agent 的包装器。它把「Agent 执行过程中的安全与恢复」当成第一等问题：状态机、资源锁、审批票据、副作用账本、崩溃对账都必须能被检查和测试，而不是只写在文档里的承诺。
-> L58: - **双引擎**：ACP Engine（外部 Agent 进程，官方 `agent-client-protocol` SDK）与 ModelProviderEngine（直接调用模型）。两者对上层暴露同一组 Ports。
+> L9: octog is an **Agent Runtime** written in Rust: it owns the execution lifecycle, permissions, resource locks, human a
+> L121: > The Task API is a **persistent lifecycle API**, not a chat entry point. `POST /api/tasks`
 
 ## 星数曲线
 
@@ -55,4 +54,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-20 · 置信度 high · 依据 README sha `e0f46f3168da` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-29 · 置信度 high · 依据 README sha `9b2d6900c2f3` · [字段定义](../../DATASET.md)*

@@ -2,9 +2,9 @@
 
 ⭐ 14 · Python · MIT · 推送 2026-12-16 · [GitHub](https://github.com/xmpuspus/kb-arena) · [官网](https://pypi.org/project/kb-arena/) · 个人维护
 
-**面向开发者：在自有文档上评测 19 种检索架构**
+**在自有文档上对比 19 种检索架构的评测工具**
 
-KB Arena 让同一语料与问题集通过 19 种内置检索策略（词法、稠密、图谱、混合、分层、重排等）运行，记录检索质量、回答质量、延迟、成本与运行产物，用于在选定检索架构前做依据充分的决策或作为回归实验室。提供 CLI、HTTP API、MCP server、GitHub Action 四种使用方式；BM25 路径无需 API key。支持本地 Ollama 与托管模型作为生成/嵌入后端，图谱类策略需 Neo4j。仓库附带 aws-compute 与 NIST SP 800-171 语料及历史评测数据。
+KB Arena 将同一语料与问题集跑过 19 种内置检索策略（词法、稠密、图、混合、分层、重排等），记录检索质量、答案质量、延迟、成本与运行产物，支持置信区间与 Wilcoxon 显著性检验，并通过 GitHub Action 做检索回归门禁。提供 CLI、HTTP API、MCP server 四种使用方式。结果仅适用于该次运行命名的语料、问题与模型，不提供通用排行榜；图与混合策略需 Neo4j，部分策略需可选依赖组。
 
 ## 筛选速览
 
@@ -20,26 +20,27 @@ KB Arena 让同一语料与问题集通过 19 种内置检索策略（词法、�
 
 ## 能力要点
 
-- 19 种内置检索策略（BM25、向量、图谱、RAPTOR、HyDE、SPLADE 等）
-- 报告 Recall@k/MRR/NDCG 等指标并附置信区间与 Wilcoxon 检验
-- pip 安装后 kb-arena demo 无需 API key 即可查看预计算结果
-- 提供 CLI / HTTP API / MCP server / GitHub Action 四种运行方式
+- 19 种内置检索策略对比，含配对统计检验与置信区间
+- 证据包（evidence bundle）可引用，记录运行产物
+- 四种运行方式：CLI、HTTP API、MCP server、GitHub Action 回归门禁
+- BM25 基线无需 API key，内置 NIST SP 800-171 公共语料
 
 ## 适用场景
 
-- 在搭建知识库前比较多种检索架构选型
-- 语料、分块或模型变更后做检索质量回归测试
-- 在自有文档上跑 BM25 基线做零成本评测
+- 在搭建 RAG 之前用自有文档决定选哪种检索架构
+- 语料、分块或模型变更后做检索质量回归检查
+- 按阈值门禁拦截检索指标下降的 pull request
 
 ## 场景标签
 
-`模型评测` `RAG` · 领域:评测与运维
+`模型评测` `RAG` `知识图谱` · 领域:评测与运维
 
 ## 证据(README 行号)
 
 > L11: KB Arena runs the same corpus and question set through 19 built-in retrieval strategies,
-> L16: Use it before you commit to a retrieval architecture, or as a regression lab after your corpus,
-> L210: kb-arena benchmark --corpus my-docs --top-k 5
+> L13: answer quality, latency, cost, and run artifacts, so you can decide which design fits your data
+> L83:  an MCP client such as Claude Code or Codex. See
+> L87:  ingests a corpus, builds an index, and fails a pull request when a named metric drops past a
 
 ## 星数曲线
 
@@ -55,4 +56,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-10-31 · 置信度 high · 依据 README sha `fcadb5c42130` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-29 · 置信度 high · 依据 README sha `2b7b9f404908` · [字段定义](../../DATASET.md)*

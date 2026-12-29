@@ -2,17 +2,17 @@
 
 ⭐ 15 · TypeScript · MIT · 推送 2026-12-25 · [GitHub](https://github.com/DeconBear/hadamard) · [官网](https://deconbear.github.io/hadamard/) · 个人维护 · 中文 README
 
-**多智能体 TypeScript SDK/运行时：多会话协作与 CLI 桥接**
+**面向工程与研究者的本地优先 AI 原生可视化画布与 agent 运行时**
 
-面向软件交付、AI4S 流水线与实验管理的多智能体框架：单一 TypeScript 运行时提供工具、技能、持久会话、记忆与 MCP，多个 agent 可跨 provider 并行交流、审查与调度；内置 bridge 将已安装的 agent CLI（Claude Code、Codex、Cursor 等）作为子进程管理。随附终端 UI 与 Electron 桌面 GUI，兼容 Anthropic/OpenAI 协议的 provider。要求 Node.js 22.13+ 或 24，以 npm 包 actoviq-agent-sdk 发布；可视化 Agent 图编辑器仍在迭代。
+Hadamard 仓库包含两个主要工具：Hadamard Canvas 是一个本地优先的可视化画布，人可通过直接操作编辑页面，agent 通过 JSON-first 的 CLI/HTTP 协议（稳定 ID、patch、revision、执行提案）读写同一份文档；功能覆盖 Git 侧栏、多种页面类型、导出（HTML/PDF/PPTX/DOCX）与中英文 UI。Hadamard Harness 提供 agent 运行时，含独立单 agent 产品（Read/Glob/Grep/Edit/Write/Bash 六工具、审批、任务恢复）与完整 TypeScript SDK。Windows/macOS/Linux 提供桌面安装包，另有 npm CLI 与源码构建路径。
 
 ## 筛选速览
 
 | 维度 | 判定 | 备注 |
 |---|---|---|
-| AI 角色 | `ai-ecosystem` | LLM/agent 周边工具 |
+| AI 角色 | `ai-enhanced` | 去掉 AI 部分产品仍成立 |
 | 许可风险 | `permissive` | MIT |
-| 部署形态 | `library` | 以包/库形式分发 |
+| 部署形态 | `desktop` | 安装包/桌面程序 |
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |
 | 安装摩擦 | `low` | 无编译、无系统依赖或容器化 |
@@ -20,25 +20,27 @@
 
 ## 能力要点
 
-- 单运行时提供工具、技能、持久会话、记忆与 MCP
-- bridge 将 7 种 agent CLI（Claude Code、Codex、Cursor 等）作为子进程管理
-- 支持任意 Anthropic 兼容或 OpenAI 兼容 provider
-- 随附终端 UI（hadamard-tui）与 Electron 桌面 GUI（hadamard-gui）
+- 人与 agent 共享同一份本地文档模型，无需导出第二格式
+- JSON-first CLI/HTTP 协议：read/apply/propose/compose/lint，带 revision 与提案审核
+- Agent Skill 写入 .agents/skills 约定路径，供后续 agent 会话发现
+- 导出 HTML/PDF/PNG/PPTX/DOCX，全屏演示与演讲者备注
 
 ## 适用场景
 
-- 在软件开发或科研实验中编排多个并行协作的 agent
-- 把已有的 agent CLI 作为子进程纳入统一会话管理
-- 通过终端 REPL 或桌面 GUI 与多 agent 团队对话
+- 让 agent 通过 CLI 直接读写与修补画布上的工程/研究文档
+- 本地管理含 Markdown、HTML、LaTeX 公式与图形的长文档与幻灯片
+- 在画布内完成 Git 分支、提交与语义化 diff 审查
+- 在无显示器服务器上通过 hcanvas serve 加 SSH 隧道远程访问工作区
 
 ## 场景标签
 
-`Agent 框架` `多智能体` · 领域:Agent 开发
+`Agent 框架` · 领域:Agent 开发
 
 ## 证据(README 行号)
 
-> L12: **Hadamard** exists to make agent engineering and research controllable. Multiple agents on different providers tal
-> L39: Put your provider settings at `~/.hadamard/settings.json` — any Anthropic-compatible or OpenAI-compatible provider 
+> L11: **Hadamard Canvas (Hcanvas)** is a local-first, AI-native canvas for engineering and research work. It is the stand
+> L21: Most visual tools end up either human-only or agent-only. Hcanvas keeps a single local document model:
+> L79: ### Agent-native by design
 
 ## 星数曲线
 
@@ -54,4 +56,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-10-31 · 置信度 high · 依据 README sha `31e4e7a6050c` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-29 · 置信度 mid · 依据 README sha `e394bc3d11b6` · [字段定义](../../DATASET.md)*

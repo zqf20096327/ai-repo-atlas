@@ -2,9 +2,9 @@
 
 ⭐ 15 · Go · MIT · 推送 2026-12-27 · [GitHub](https://github.com/airiclenz/apogee) · [官网](https://airiclenz.com) · 个人维护
 
-**面向本地 LLM 的终端 AI 编码 agent，Go 单二进制**
+**终端里的本地 LLM 编码 agent，支持沙箱自治与 MCP**
 
-一个在终端运行的 AI 编码 agent，指向本地模型服务器（llama.cpp、Ollama、LM Studio、vLLM）或任意 OpenAI 兼容端点即可工作，无需 API key、可离线运行。内置 36 个工具覆盖文件读写、git、终端、测试、网页搜索与子 agent 委派；为小模型提供七项常驻容错守卫（修复畸形工具调用、重试空回复等）；四种自治模式中 Auto 由操作系统机制（Linux landlock/bwrap、macOS seatbelt、Windows 受限 token）约束写入范围。提供 headless/daemon 模式与可嵌入的 Go 引擎，TUI 是其首个前端。
+以 Go 编写的单二进制终端 AI 编码 agent：读取代码、编辑文件、运行命令与测试、使用 git、网页搜索，并可派发并行子 agent。面向本地 LLM 设计（llama.cpp、Ollama、LM Studio、vLLM、Splash），也支持任何 OpenAI 兼容 API 与 Anthropic API。内置七项错误防护机制（修复工具调用、打破循环等）与四种自治模式，无监督 Auto 模式由操作系统沙箱（landlock/seatbelt/受限 token）限定写入范围。支持 MCP 服务器、技能文件、会话回滚与上下文压缩。提供 Homebrew/Scoop/预编译包/源码安装，MIT 许可。
 
 ## 筛选速览
 
@@ -20,17 +20,16 @@
 
 ## 能力要点
 
-- 七项常驻守卫提升小本地模型的工具调用可靠性
-- Auto 自治模式由 OS 级沙箱（landlock/seatbelt/受限 token）约束
-- 36 个内置工具、MCP 服务器、并行子 agent 与 workflow 技能
-- 跨 Windows/macOS/Linux 的静态单二进制，支持自更新与 SHA256 校验
+- 面向本地 LLM 的错误防护机制（工具调用修复、循环打破、空回复重试等）
+- 四种自治模式，Auto 模式由 OS 沙箱（landlock/seatbelt/Windows 受限 token）限定
+- 36 个内置工具、并行子 agent、MCP 服务器与技能系统
+- 单静态二进制，Windows/macOS/Linux，amd64/arm64，无运行时依赖
 
 ## 适用场景
 
-- 在本地模型上运行编码 agent，代码不出本机
-- 离线环境下完成修测试、改代码、跑 git 等开发任务
-- 用不同模型分别驱动主 agent 与子 agent 分工干活
-- 通过 skills 与 workflow 批量处理多条目任务
+- 离线环境下用本地模型完成代码修改与测试
+- 让子 agent 并行处理多个修复任务
+- 需要受控无人值守运行编码任务并事后回滚
 
 ## 场景标签
 
@@ -38,9 +37,8 @@
 
 ## 证据(README 行号)
 
-> L10: **apogee is an open-source AI coding agent that runs in your terminal and works with
-> L40:  from read-only Plan up to unsupervised Auto — and Auto is confined at the OS level on
-> L53: Under the hood apogee is an embeddable Go engine; the terminal UI is its first front-end,
+> L10: **apogee is a free, open-source AI coding agent that runs in your terminal.** You tell it
+> L23: |**What**|A terminal AI coding agent: reads, edits, runs, tests, uses git, searches the web, delegates to sub-agent
 
 ## 星数曲线
 
@@ -56,4 +54,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-11-18 · 置信度 high · 依据 README sha `5ad068251e08` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-29 · 置信度 high · 依据 README sha `d320910599ed` · [字段定义](../../DATASET.md)*

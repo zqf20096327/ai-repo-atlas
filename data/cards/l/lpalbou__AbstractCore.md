@@ -2,9 +2,9 @@
 
 ⭐ 14 · Python · MIT · 推送 2026-12-26 · [GitHub](https://github.com/lpalbou/AbstractCore) · [官网](https://www.abstractcore.ai) · 个人维护
 
-**Python 的跨提供商 LLM 抽象层：一套 API 接本地与云端模型**
+**面向 Python 开发者的统一 LLM 抽象层，屏蔽多家模型提供商差异**
 
-面向 Python 应用的 LLM 基础设施层：提供单一 create_llm(...) API，统一接入本地运行时（Ollama、LM Studio、MLX、HuggingFace/GGUF、vLLM）、云端 API 与 OpenAI 兼容网关，并可自身作为 /v1 网关服务器运行。支持流式、异步、通用工具调用、Pydantic 结构化输出、会话记忆与重试钩子，另有语音/视觉/音乐/3D 可选能力插件。本地运行采取 cache-first、不静默下载权重的策略；默认安装即含全部远程提供商，[apple]/[gpu] 扩展加装本地引擎。属 AbstractFramework 生态，为隐私敏感助手、本地工具与混合部署提供提供商无关的移植层。
+为 Python 应用提供单一 `create_llm(...)` 接口，统一对接本地运行时、自托管服务器、云 API 与 OpenAI 兼容网关，支持文本、图像、语音、音乐、视频与 3D 能力的生成与理解。核心机制包括通用工具调用（原生+提示语法）、Pydantic 结构化输出、会话记忆、策略驱动的媒体回退、模型显式下载（不静默下载权重）以及可选的 OpenAI 兼容 /v1 网关服务器。默认 pip 安装即可用云端提供商，本地引擎需额外 extras。
 
 ## 筛选速览
 
@@ -20,16 +20,16 @@
 
 ## 能力要点
 
-- 单一 create_llm API 覆盖本地运行时、云端 API 与 OpenAI 兼容网关
-- 可选 OpenAI 兼容 /v1 网关服务器，多提供商并支持 schema 结构化输出
-- 通用工具调用（原生+提示式）、Pydantic 结构化输出、会话记忆与重试钩子
-- 本地运行 cache-first，不静默下载模型权重，可完全离线
+- 单一 `create_llm(...)` API 覆盖本地/自托管/云/OpenAI 兼容后端
+- 提供通用 /v1 端点服务器与多提供商路由
+- 支持工具调用、结构化输出、会话记忆与媒体输入回退策略
+- 提供 agent skill（SKILL.md）与 llms.txt 供 AI 助手查询文档
 
 ## 适用场景
 
-- 让应用代码在 OpenAI、Anthropic、Ollama、vLLM 等后端间迁移而不改代码
-- 为已有 OpenAI API 客户端提供一个统一的本地/混合 /v1 网关
-- 构建可完全离线运行的隐私敏感助手或本地开发工具
+- 让同一份应用代码在离线本地模型与云端 API 之间切换
+- 为需要本地推理的隐私敏感助手与边缘部署提供基础层
+- 通过 /v1 网关为已有 OpenAI API 的应用接入多提供商
 
 ## 场景标签
 
@@ -37,9 +37,9 @@
 
 ## 证据(README 行号)
 
-> L21: AbstractCore is an offline-capable, open-source-first LLM infrastructure layer
-> L22: for Python applications. It gives you one `create_llm(...)` API across local
-> L23: runtimes, self-hosted servers, cloud APIs, and OpenAI-compatible gateways.
+> L36: AbstractCore is an offline-capable, open-source-first LLM infrastructure layer
+> L45: The goal is simple: put LLM capability at your fingertips without tying your
+> L51: The default install (`pip install abstractcore`) runs every remote provider with
 
 ## 星数曲线
 
@@ -55,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-11-02 · 置信度 high · 依据 README sha `a17d9e86cb53` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-29 · 置信度 high · 依据 README sha `4e8ef21b6858` · [字段定义](../../DATASET.md)*

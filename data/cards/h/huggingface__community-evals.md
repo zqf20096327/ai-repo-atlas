@@ -2,9 +2,9 @@
 
 ⭐ 14 · Python · Apache-2.0 · 推送 2026-12-15 · [GitHub](https://github.com/huggingface/community-evals) · 组织维护
 
-**社区工具：向 HF 模型仓库提交结构化评测结果 PR**
+**给社区提交开源模型评测结果到 HuggingFace Hub 的工具**
 
-Hugging Face 社区评测工具仓库：从模型卡 README 表格或 Artificial Analysis API 读取开源模型在 HLE、GPQA、MMLU-Pro、GSM8K 等基准上的分数，转为 .eval_results/ YAML 格式，通过 Pull Request 写入模型仓库，使结果出现在模型页与基准数据集排行榜。支持单模型添加与热门模型批量处理（含 dry run 预览），并附带 Claude Code skill 供 agent 自动化操作。需 HF_TOKEN 写权限，papers 来源标注未实现。
+为 HuggingFace Hub 上的开源模型仓库添加结构化评测结果的工具集：从模型卡表格提取分数、查询 Artificial Analysis API，以 `.eval_results/` YAML 格式写入，并通过 Pull Request 提交供社区复核。支持 HLE、GPQA、MMLU-Pro、GSM8K 四个基准，提供单模型添加、批量处理 Trending 模型的脚本，并附带 Claude Code 技能支持代理自动化操作。需 HF_TOKEN（PR 写权限），Artificial Analysis 源需 AA_API_KEY。
 
 ## 筛选速览
 
@@ -20,16 +20,16 @@ Hugging Face 社区评测工具仓库：从模型卡 README 表格或 Artificial
 
 ## 能力要点
 
-- 从模型卡/Artificial Analysis 提取分数生成 .eval_results/ YAML
-- 通过 PR 向模型仓库提交社区评测结果并登上排行榜
-- 支持热门模型批量处理与 dry run 预览
-- 内置 Claude Code skill 支持 agent 自动化工作流
+- 支持 HLE/GPQA/MMLU-Pro/GSM8K 四个基准的分数收录
+- 评测结果以 .eval_results/ YAML 结构化格式存储并经 PR 提交复核
+- 提供单模型与批量（Trending 模型）两种处理脚本
+- 附带 Claude Code 技能，支持自然语言驱动的代理化评测管理
 
 ## 适用场景
 
-- 为开源模型补充 HLE/GPQA 等基准的结构化评测结果
-- 批量处理热门模型并向其仓库提交评测 PR
-- 让 AI agent 自动完成评测提取与 PR 提交流程
+- 为某个模型页面补充基准评测分数
+- 批量给 Trending 模型创建评测结果 PR
+- 用 Claude Code 代理自动化管理评测提交流程
 
 ## 场景标签
 
@@ -38,8 +38,7 @@ Hugging Face 社区评测工具仓库：从模型卡 README 表格或 Artificial
 ## 证据(README 行号)
 
 > L3: A repository for community-driven evaluation results for open source models on HuggingFace Hub.
-> L5: This project adds structured evaluation results to model repositories using the new `.eval_results/` format, enablin
-> L13: ## Supported Benchmarks
+> L96: This repository includes a Claude Code skill at `.claude/skills/hugging-face-evaluation/` for automated evaluation 
 
 ## 星数曲线
 
@@ -55,4 +54,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-10-31 · 置信度 high · 依据 README sha `f0a4e505a6e1` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-29 · 置信度 high · 依据 README sha `d1872e4eea83` · [字段定义](../../DATASET.md)*

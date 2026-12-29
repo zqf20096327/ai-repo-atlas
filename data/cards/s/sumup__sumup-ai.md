@@ -2,9 +2,9 @@
 
 ⭐ 14 · Python · Apache-2.0 · 推送 2026-12-23 · [GitHub](https://github.com/sumup/sumup-ai) · [官网](https://developer.sumup.com/) · 组织维护
 
-**给 AI agent 接入 SumUp 支付 API 的插件与 MCP**
+**让 AI 助手接入 SumUp 支付 API 的技能包与托管 MCP 服务**
 
-SumUp 提供的官方集成包，包含 agent skills 和托管 MCP 服务器（mcp.sumup.com），使 AI 编码助手与 agent 客户端能调用 SumUp 账户工具。README 给出 Claude Code、Codex、Cursor、Gemini CLI、Grok Build、Google Antigravity、GitHub Copilot CLI 等多客户端的插件安装步骤，均通过 OAuth 登录 SumUp 账户；另可用 npx skills 独立安装技能，或直接配置 MCP 客户端连接托管服务器。
+SumUp 官方发布的 AI 集成资源包：提供 agent skills 与两个托管 MCP 连接（文档查询与 OAuth 登录后的账户工具调用）。README 给出 Claude Code、Codex、Cursor、Gemini CLI、Grok Build、Google Antigravity、GitHub Copilot CLI 等客户端的插件安装命令，也可用 npx skills 单独安装技能。账户工具需 SumUp 登录；docs 连接无需登录。
 
 ## 筛选速览
 
@@ -20,25 +20,25 @@ SumUp 提供的官方集成包，包含 agent skills 和托管 MCP 服务器（m
 
 ## 能力要点
 
-- 托管 MCP 服务器通过 OAuth 连接 SumUp 账户
-- 覆盖 Claude Code、Cursor、Gemini CLI 等 8+ 种客户端的插件安装路径
-- 可通过 npx skills 独立安装 agent skills
+- 两个托管 MCP 连接：sumup-docs（免登录读文档/OpenAPI schema）与 sumup（OAuth 后调用 SumUp API）
+- 覆盖 Claude Code、Codex、Cursor、Gemini CLI、Grok Build、Antigravity、Copilot CLI 等客户端的插件安装方式
+- npx skills add 命令可单独安装集成指导技能
 
 ## 适用场景
 
-- 让 Claude Code/Cursor 等 agent 客户端查询和管理 SumUp 商户账户
-- 在 AI 工作流中通过 MCP 调用 SumUp 支付功能
-- 为支持 Agent Plugins 的客户端安装 SumUp 技能
+- 让编码助手查阅 SumUp 开发者文档与 API schema
+- 登录后让助手代为调用 SumUp 账户工具
+- 为团队客户端统一导入 SumUp 插件市场
 
 ## 场景标签
 
- · 领域:支付/开发者工具
+ · 领域:支付/开发者集成
 
 ## 证据(README 行号)
 
 > L3: Agent skills and hosted MCP for SumUp integrations.
-> L57: Both installs bundle SumUp skills and connect to `https://mcp.sumup.com/mcp` through OAuth. To verify the connectio
-> L93: Connect your Model Context Protocol (MCP) client to the hosted SumUp server at `https://mcp.sumup.com/mcp` and sign
+> L95: The SumUp plugin configures two Model Context Protocol (MCP) connections over Streamable HTTP.
+> L97: - **`sumup-docs`** at `https://mcp.sumup.com/docs/mcp` lets your assistant search and read public developer documen
 
 ## 星数曲线
 
@@ -54,4 +54,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-10 · 置信度 high · 依据 README sha `b55843012836` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-29 · 置信度 high · 依据 README sha `e2e0f7a769b2` · [字段定义](../../DATASET.md)*

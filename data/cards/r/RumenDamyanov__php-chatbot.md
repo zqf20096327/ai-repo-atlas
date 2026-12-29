@@ -2,9 +2,9 @@
 
 ⭐ 15 · PHP · MIT · 推送 2026-12-11 · [GitHub](https://github.com/RumenDamyanov/php-chatbot) · 个人维护
 
-**PHP 聊天弹窗组件包：为 Web 应用接入多供应商 AI 对话**
+**给 Web 应用嵌入可定制 AI 聊天弹窗的 PHP 组件库**
 
-框架无关的 PHP Composer 包，用于向任意 Web 应用添加 AI 聊天弹窗，提供 Laravel 与 Symfony 适配器及最简前端。通过模型抽象契约接入 OpenAI、Anthropic、xAI、Google、Meta、DeepSeek、Ollama 等供应商，支持流式输出、token 与成本追踪、对话记忆（file/Redis/database）、限流、响应缓存与健康监控。安装方式为 composer require，属多语言 chatbot 库家族的 PHP 实现（另有 npm/go 版本）。
+框架无关的 PHP 包，用于在任何 Web 应用中集成 AI 聊天弹窗，通过适配器支持 Laravel 与 Symfony，模型层以契约抽象实现可替换。内置令牌与费用追踪、基于文件/Redis/数据库的会话记忆、流式输出、按用户/IP/会话的限流、响应缓存、健康检查与异常层级。通过 composer 安装，README 未给出最低 PHP 版本等运行环境要求。
 
 ## 筛选速览
 
@@ -20,16 +20,16 @@
 
 ## 能力要点
 
-- 模型抽象契约支持 OpenAI/Anthropic/xAI/Google/Meta/DeepSeek/Ollama，可换模型
-- 流式响应（SSE）与 token/成本追踪
-- 对话记忆、限流、响应缓存（memory/file/Redis）与健康监控
-- Laravel/Symfony 适配器与可自定义前端
+- 模型契约抽象，可在 OpenAI/Anthropic/Ollama 等实现间替换
+- 令牌与费用追踪、响应缓存、限流等运行配套机制
+- 流式输出支持 SSE，前端可经 EventSource 接入
+- Laravel/Symfony 适配器与服务提供者集成
 
 ## 适用场景
 
-- 为 Laravel/Symfony/原生 PHP 站点添加 AI 客服弹窗
-- 按用户/IP 做限流与成本控制地运行站点聊天机器人
-- 通过 Ollama 在本地无 API key 运行聊天弹窗
+- 给现有 PHP 网站快速加一个 AI 客服弹窗
+- 在 Laravel/Symfony 项目中接入多家大模型对话能力
+- 构建需要限流、缓存与费用统计的聊天接口
 
 ## 场景标签
 
@@ -38,7 +38,7 @@
 ## 证据(README 行号)
 
 > L12: **php-chatbot** is a modern, framework-agnostic PHP package for integrating an AI-powered chat popup into any web a
-> L43: - AI model abstraction via contracts (swap models easily)
+> L47: - AI model abstraction via contracts (swap models easily)
 
 ## 星数曲线
 
@@ -54,4 +54,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-10-30 · 置信度 mid · 依据 README sha `5124c2b618b7` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-29 · 置信度 mid · 依据 README sha `369ffb475a2b` · [字段定义](../../DATASET.md)*

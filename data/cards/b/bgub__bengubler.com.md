@@ -2,15 +2,15 @@
 
 ⭐ 14 · TypeScript · 推送 2026-12-21 · [GitHub](https://github.com/bgub/bengubler.com) · [官网](https://bengubler.com) · 个人维护
 
-**个人博客网站：基于 TanStack Start 与 React 构建**
+**基于 Fig 与 TanStack Start 构建的个人网站**
 
-bengubler.com 的个人网站源码，使用 TanStack Start + React 19、Tailwind CSS v4、TypeScript 与 Vite 构建开发及生产版本，UI 设计来自 v0.dev，内容管线为 fig-content + content-pipeline（Markdoc + Highlight.js），组件采用 shadcn/ui 与 Radix UI。功能包括暗色模式、视图过渡、Giscus 评论、RSS 订阅、阅读时长与自动目录、自定义内容标签校验。README 未展示具体的机器学习功能实现，仅在仓库主题标签中出现 machine-learning。
+bengubler.com 的源码仓库：使用 v0.dev 生成 UI 设计，技术栈为 TanStack Start + React 19、Tailwind CSS v4、TypeScript，内容管线基于 Markdoc 与 Highlight.js。提供暗色模式、视图过渡、Giscus 评论、RSS 订阅、阅读时间与自动目录、自定义内容标签校验等功能。README 另说明基于 General Translation（GT）v12 的翻译流程，含 pnpm 工作区别名适配器、标签模板消息写法，以及 `pnpm translate --dry-run` 和 `gt migrate` 的目录迁移命令。
 
 ## 筛选速览
 
 | 维度 | 判定 | 备注 |
 |---|---|---|
-| AI 角色 | `ai-enhanced` | 去掉 AI 部分产品仍成立 |
+| AI 角色 | `ai-knowledge` | 知识聚合/清单类 |
 | 许可风险 | `none` | — |
 | 部署形态 | `None` |  |
 | 模型依赖 | — | README 未给出锁定关系 |
@@ -20,22 +20,23 @@ bengubler.com 的个人网站源码，使用 TanStack Start + React 19、Tailwin
 
 ## 能力要点
 
-- TanStack Start + React 19 + Vite 的构建栈
-- Markdoc + Highlight.js 内容管线
-- 暗色模式、视图过渡、Giscus 评论、RSS 等站点功能
+- TanStack Start + React 19 + Tailwind CSS v4 技术栈
+- 暗色模式、视图过渡、Giscus 评论、RSS、自动目录等站点功能
+- GT v12 国际化流程：标签模板消息与 pnpm 目录迁移命令
 
 ## 适用场景
 
-- 查看个人博客网站的实现方式
-- 参考 TanStack Start 与 fig-content 内容管线的用法
+- 搭建带 Markdoc 内容管线的个人博客
+- 在 TanStack Start 项目中接入 General Translation 翻译流程
 
 ## 场景标签
 
- · 领域:个人网站/前端
+ · 领域:个人网站/博客
 
 ## 证据(README 行号)
 
-> L7: - https://v0.dev (UI design)
+> L1: # bengubler.com
+> L3: Welcome to my personal website!
 
 ## 星数曲线
 
@@ -51,4 +52,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-10-31 · 置信度 low · 依据 README sha `131f8a1e49dd` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-29 · 置信度 low · 依据 README sha `add0f70acb24` · [字段定义](../../DATASET.md)*

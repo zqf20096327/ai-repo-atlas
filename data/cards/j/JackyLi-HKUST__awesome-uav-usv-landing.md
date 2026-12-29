@@ -1,10 +1,10 @@
 # JackyLi-HKUST/awesome-uav-usv-landing
 
-⭐ 15 · CC0-1.0 · 推送 2026-11-28 · [GitHub](https://github.com/JackyLi-HKUST/awesome-uav-usv-landing) · 个人维护
+⭐ 15 · CC0-1.0 · 推送 2026-11-28 · [GitHub](https://github.com/JackyLi-HKUST/awesome-uav-usv-landing) · 组织维护
 
-**无人机在波浪中降落无人船的科研论文阅读清单**
+**科研人员快速梳理 UAV 在 USV 动平台上着陆研究的论文清单**
 
-面向研究者的 UAV–USV 降落论文策展清单，聚焦波浪、风力与开阔水域条件下移动无人船甲板降落问题，覆盖感知、估计、控制与学习四个方向。条目按分布式 MPC、抗风 MPC、强化学习等主题分组，每篇论文按 Setting/Sensing/Method/Assumptions/Validation 统一格式标注以便比较，并附优点与局限说明，部分条目给出代码链接。清单明确排除静态平台降落等非海事场景。
+面向无人机（UAV）在无人船（USV）上着陆这一研究方向的策展式阅读清单，覆盖波浪、风扰与开阔水域条件，聚焦感知、估计、控制与学习四条主线。每篇论文按统一图例条目化：设定、传感方式、方法（MPC/GP/RL 等）、假设、验证手段与局限说明，便于横向对比假设与查找基线、代码和开放问题。明确收录动平台着陆，排除静态停机坪与无海洋运动建模的场景。
 
 ## 筛选速览
 
@@ -20,16 +20,16 @@
 
 ## 能力要点
 
-- 论文条目按统一字段（设置/传感/方法/假设/验证）结构化标注
-- 覆盖分布式 MPC、抗风 MPC、强化学习等控制与学习方法
-- 每条注明主要贡献与关键局限，部分附代码仓库链接
-- 明确划定收录与排除范围（海事移动甲板降落）
+- 按设定/传感/方法/假设/验证五维图例条目化每篇论文，便于对比
+- 覆盖 MPC、分布式 MPC、GP、RL 等方法路线的着陆研究
+- 区分收录与排除标准（动平台海洋运动建模为收录前提）
+- 标注模拟/硬件/海试验证层级与关键局限
 
 ## 适用场景
 
-- 快速梳理 UAV–USV 降落领域的研究脉络与基线方法
-- 对比不同论文的传感、通信假设与验证方式（仿真/硬件/海试）
-- 为甲板降落项目查找可复用的 RL/MPC 基线代码
+- 调研无人机在移动船面上自主着陆的研究基线
+- 按传感配置或控制方法筛选相关论文
+- 为海况着陆课题寻找可复用代码与开放问题
 
 ## 场景标签
 
@@ -39,6 +39,7 @@
 
 > L4: A curated, research-oriented reading list for **unmanned aerial vehicle (UAV) landing on unmanned surface vehicle (U
 > L6: > Goal: help researchers quickly map the space, compare assumptions, and find practical baselines, code, and open pr
+> L24: Each paper entry is written to be *comparable*, not just a link.
 
 ## 星数曲线
 
@@ -54,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-10-31 · 置信度 high · 依据 README sha `4809580b4db7` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-29 · 置信度 high · 依据 README sha `152816893cbb` · [字段定义](../../DATASET.md)*

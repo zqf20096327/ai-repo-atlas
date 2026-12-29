@@ -2,9 +2,9 @@
 
 ⭐ 14 · TypeScript · MIT · 推送 2026-12-27 · [GitHub](https://github.com/powerset-co/github-coding-agent-tracker) · [官网](https://research.powerset.co/) · 组织维护
 
-**追踪公开 GitHub 提交中 AI 编程 agent 占比的数据集**
+**追踪公开 GitHub 提交中 AI 编码代理占比的可审计数据集**
 
-由 GitHub Action 每日自动运行，通过 GitHub Search API 按各编程 agent 的签名（如 Co-Authored-By 邮箱、bot 账号）统计公开仓库默认分支上的提交数，与总公开提交量对比得出百分比，结果以 CSV 形式（data/YYYY-MM-DD.csv）提交回本仓库并更新图表。README 列出方法学限制：仅覆盖公开仓库、仅检测留下签名的提交、仅默认分支。提供 DuckDB 查询示例与本地运行/回填命令（bun）。
+以公开仓库形式提供 AI 编码代理提交数量的时间序列日志：每日 GitHub Action 通过 GitHub Search API 统计带有各代理签名的公开提交，结果以 CSV 存入 data/ 目录并附图表。README 说明方法论局限：仅覆盖公开仓库、默认分支提交及留有签名（如 Co-Authored-By）的提交。支持用 DuckDB 直接查询 CSV，也可用 bun 在本地运行抓取脚本与回填历史数据。
 
 ## 筛选速览
 
@@ -20,25 +20,25 @@
 
 ## 能力要点
 
-- 每日 GitHub Action 自动采集 10 种编程 agent 的提交计数
-- 数据以平铺 CSV 存储在仓库内，可用 DuckDB 直接查询
-- 明确列出方法学限制（仅公开仓库、仅签名提交、仅默认分支）
-- 支持按日期范围回填历史数据（受 API 限速约 1 天/分钟）
+- 每日自动更新的公开提交中 AI 代理占比数据（10 日滚动平均）
+- 按 10 个编码代理签名定义 GitHub Search 检索查询
+- 数据以扁平 CSV 存储，可用 DuckDB 直接查询
+- 提供本地单日抓取与历史回填脚本（bun + GitHub token）
 
 ## 适用场景
 
-- 查看 AI 编程 agent 在公开提交中的占比趋势
-- 用 DuckDB 对历史 CSV 数据做自定义分析
-- 了解各 agent 的签名检测方式以复现统计
+- 查看公开 GitHub 上各编码代理的使用占比趋势
+- 下载 CSV 用 DuckDB 做自定义统计分析
+- 回填历史日期数据以补全时间序列
 
 ## 场景标签
 
-`数据分析` · 领域:效率与自动化
+ · 领域:开发者生态/数据追踪
 
 ## 证据(README 行号)
 
 > L3: A public, auditable log of AI coding agent commit counts on public GitHub repos over time.
-> L35: Results are stored as flat CSVs in `data/YYYY-MM-DD.csv` and committed back to this repo, along with an updated cha
+> L33: A daily GitHub Action uses the GitHub Search API to count new public commits matching each coding agent's signature
 
 ## 星数曲线
 
@@ -54,4 +54,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-10-31 · 置信度 high · 依据 README sha `3c1e94b4de35` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-29 · 置信度 high · 依据 README sha `d287f03ac325` · [字段定义](../../DATASET.md)*

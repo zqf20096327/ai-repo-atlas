@@ -2,43 +2,44 @@
 
 ⭐ 15 · TypeScript · MIT · 推送 2026-12-27 · [GitHub](https://github.com/chengzhiyi/pi-webapp) · [官网](https://pi.emath.top/) · 个人维护 · 中文 README
 
-**为 Pi 编码 agent 提供对话、文件、终端与 Git 一体的工作台**
+**本地优先的个人 Agent 工作台：插件化画布上与 AI 协作创作**
 
-pi-webapp 是围绕 Pi 编码 agent 的工作台界面：在同一工作区内并排提供 agent 会话、工作区文件浏览、交互式终端和 Git 审查（diff 查看、暂存、提交、分支与历史）。支持多项目独立会话、流式回复、推理与工具调用展示、token 用量与执行轨迹，可切换模型与思考级别。提供两条入口：浏览器内运行 npx 命令（需 Node.js 22.19+）或 Electron 桌面应用（内置 Node 与 Pi）。可选官方插件 Excalidraw 与 OpenPencil。界面复用 Pi 的会话存储、技能与扩展生态，本身不替换 agent 引擎。
+基于 Pi 构建的开源、本地优先个人 Agent 工作台，通过可选交互插件扩展：3D Stage（Three.js 场景编排与动画导出）、OpenPencil（UI 设计画布）、OpenFilm Studio（多轨视频时间线）、Excalidraw（架构图）、Sheets（Univer 公式表格）、Docs（Markdown 协作）以及文件/终端/Git。核心机制是人工优先：手动编辑自动锁定，Agent 变更以可审查的提案/diff 形式合并，不静默覆盖。支持 BYOK 自带模型密钥，Web 端可 npx 一键运行，桌面端提供未签名的测试构建安装包。
 
 ## 筛选速览
 
 | 维度 | 判定 | 备注 |
 |---|---|---|
-| AI 角色 | `ai-ecosystem` | LLM/agent 周边工具 |
+| AI 角色 | `ai-native` | 本体是模型或模型工具 |
 | 许可风险 | `permissive` | MIT |
 | 部署形态 | `library` | 以包/库形式分发 |
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |
 | 安装摩擦 | `low` | 无编译、无系统依赖或容器化 |
-| 成熟度 | `idea` | |
+| 成熟度 | — | 结构信号不足 |
 
 ## 能力要点
 
-- 同一工作区并排展示 agent 会话、文件、终端与 Git 审查
-- 多项目会话独立运行，切换界面不中断后台任务
-- 可选插件将对话转为可编辑的 Excalidraw 图表和 OpenPencil 设计稿
-- 浏览器与桌面（Electron，内置 Node/Pi）两种入口
+- 交互插件同时提供 Agent 动作与完整可视化工作区（3D/设计/视频/图表/表格/文档）
+- 人工编辑优先：Agent 变更走提案评审、diff 确认与冲突弹窗，不静默覆盖
+- 本地优先：MIT 许可，BYOK 模型密钥，文件保存在本地工作区
+- 3D Stage 支持拖入 .glb/.gltf/.obj/.stl 与 98 轨关键帧动画导出 PNG/MP4
 
 ## 适用场景
 
-- 在一个界面里跟踪编码 agent 的改动、跑命令并审查 diff
-- 同时推进多个项目的 agent 任务而不互相打断
-- 让 Pi 在对话中直接生成架构图或 UI 设计稿
+- 与 Agent 在真实画布上协作完成 3D 场景、UI 设计与视频剪辑
+- 让 Agent 基于本地仓库生成并迭代架构图
+- 本地管理财务/运营表格模型并保留手改单元格
 
 ## 场景标签
 
-`编码 Agent` · 领域:编码与开发
+`编码 Agent` `AI 助手` · 领域:编码与开发
 
 ## 证据(README 行号)
 
-> L26: - **Build on Pi, not around it.** Keep Pi's session storage, model choices, skills, and extension ecosystem. The in
-> L78: |**Models, skills, and plugins**|Configure providers and models, manage Pi packages/extensions/skills, and toggle b
+> L5: An open-source, local-first personal Agent workbench built on Pi. Add interactive plugins for the way you create—fro
+> L26: - **Local-first, yours to own.** MIT licensed, running locally in your browser or desktop app, with bring-your-own-
+> L30: Most Agent extensions only add headless tools behind a chat box. In **pi-webapp**, optional plugins bring **both Ag
 
 ## 星数曲线
 
@@ -54,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-04 · 置信度 high · 依据 README sha `995eafe5b65e` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-29 · 置信度 high · 依据 README sha `34b888b3eb4a` · [字段定义](../../DATASET.md)*

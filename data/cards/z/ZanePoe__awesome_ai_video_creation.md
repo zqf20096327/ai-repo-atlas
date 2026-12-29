@@ -1,10 +1,10 @@
 # ZanePoe/awesome_ai_video_creation
 
-⭐ 14 · Python · MIT · 推送 2026-12-27 · [GitHub](https://github.com/ZanePoe/awesome_ai_video_creation) · 个人维护
+⭐ 14 · Python · MIT · 推送 2026-12-27 · [GitHub](https://github.com/ZanePoe/awesome_ai_video_creation) · 个人维护 · 中文 README
 
-**AI 视频创作开源项目目录：按流水线环节分类收录**
+**面向视频创作者的开源 AI 视频生成与制作工具策展清单（127 项）**
 
-一份 awesome 清单，收录 113 个 AI 视频生成、剪辑、Agent 制片、代码转视频、数字人、ComfyUI 与媒体 CLI 相关的开源项目，按 11 个类别组织并附证据链接的项目描述。排名机制为维护状态分层后按 stars（40%）、90 天默认分支提交数（35%）与最近提交时间（25%）加权计算。README 声明首版不覆盖全部视频模型、商业 API 或传统 NLE 插件，另维护研究日志与贡献指南。
+按视频制作全流程组织的开源项目目录，覆盖视频编辑、Agent 自动化生产、知识短视频、代码转视频、数字人、ComfyUI 开源视频生成、媒体命令行工具与基准测试等 11 个类别。条目提供带证据链接的描述，按维护状态分层排序，排序混合 stars（40%）、90 天提交数（35%）与最近提交时间（25%）计算维护分数。README 明确声明不覆盖全部视频模型、商业 API 与传统剪辑插件。提供英、中、西、印地、法五种语言版本。
 
 ## 筛选速览
 
@@ -20,26 +20,26 @@
 
 ## 能力要点
 
-- 收录 113 个项目，按 11 个类别（剪辑工作台/Agent 制片/数字人/媒体 CLI 等）组织
-- 基于 stars、90 天提交数与提交时效加权的可复现维护度排名
-- 条目附证据链接描述与许可标注（License caution 标记受限许可项目）
-- 提供英文默认版及简体中文/西班牙语/印地语/法语多语言版本
+- 收录 127 个项目，按 11 个类别组织（编辑、Agent 生产、数字人、ComfyUI 生成等）
+- 带证据链接的条目描述与可复现的 GitHub 维护排名
+- 排序混合 stars/90 天提交/最近提交三个指标
+- 提供英文、中文、西班牙语、印地语、法语五种语言版本
 
 ## 适用场景
 
-- 为 AI 视频创作流程选型开源工具和模型
-- 了解视频 Agent 技能与 MCP 工具生态的覆盖情况
-- 按维护活跃度排名筛选候选项目
+- 为 AI 视频制作流程寻找开源剪辑、生成或 Agent 自动化工具
+- 按维护活跃度和许可证筛选可用的视频生成项目
+- 了解 Agent Skills、MCP 与视频工具结合的生态覆盖情况
 
 ## 场景标签
 
-`精选清单` `视频生成` `图像生成` · 领域:内容生成
+`精选清单` `视频生成` · 领域:内容生成
 
 ## 证据(README 行号)
 
 > L5: **Curated open-source AI video generation, editing, agentic production, code-to-video, digital presenters, ComfyUI w
-> L7: This directory covers the full pipeline: licensed media acquisition, script and shot planning, image/video generatio
-> L26: **113 projects, of which 22 are user-reference projects and 91 were added in this round.** Feature verification: 20
+> L26: **127 projects, of which 22 are user-reference projects and 105 were added in this round.** Feature verification: 2
+> L53: |Category|Count|Top projects by maintenance rank|
 
 ## 星数曲线
 
@@ -55,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-11-29 · 置信度 high · 依据 README sha `6d70c3e0a525` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-29 · 置信度 high · 依据 README sha `a318867c4c99` · [字段定义](../../DATASET.md)*

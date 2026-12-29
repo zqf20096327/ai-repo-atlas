@@ -2,9 +2,9 @@
 
 ⭐ 14 · TypeScript · Apache-2.0 · 推送 2026-12-24 · [GitHub](https://github.com/epam/ai-dial-admin-frontend) · [官网](https://dialx.ai) · 组织维护
 
-**AI DIAL 平台的管理面板 Web 前端**
+**AI DIAL 管理后台的 Web 前端，供管理员管理 DIAL 平台**
 
-EPAM AI DIAL 生态的管理端 UI：基于 Next.js 与 NX 构建的 Web 应用，供管理员通过界面管理 AI DIAL 平台，配置项覆盖部署管理、MCP Registry、HF 模型服务、评估、分析等模块开关。通过环境变量连接 AI DIAL Admin Backend 与 DIAL Core API，支持 Auth0、Azure AD、Keycloak、GitLab、Google、PingID 等多种身份提供方认证，也支持无认证模式。运行需 Node.js 20+ 与 npm，从源码 clone 构建运行，未在 README 中说明具体功能操作细节（指向 User Guide）。
+基于 Next.js（React 服务端渲染框架）构建的 Web 应用，作为 AI DIAL Admin Panel 的用户界面，通过 NX 管理项目结构。需要配置 DIAL_ADMIN_API_URL 与 DIAL_CORE_API_URL 等环境变量连接后端，支持 Auth0、Azure AD、GitLab、Google 等身份提供方集成，并提供主题配置、菜单隐藏、Grafana 链接、MCP Registry 与部署管理等可选开关。README 仅覆盖开发者环境搭建、构建、测试流程；功能详情需参阅 User Guide。
 
 ## 筛选速览
 
@@ -20,25 +20,25 @@ EPAM AI DIAL 生态的管理端 UI：基于 Next.js 与 NX 构建的 Web 应用�
 
 ## 能力要点
 
-- 基于 Next.js/NX 的管理面板前端，连接 AI DIAL Admin Backend 与 DIAL Core API
-- 支持 Auth0/Azure AD/Keycloak/GitLab/Google/PingID 多种认证提供方，也支持无认证模式
-- 通过环境变量启用部署管理、MCP Registry、HF Model Serving、Analytics 等模块
+- 基于 Next.js + NX 的管理后台前端，git clone 源码部署
+- 支持 Auth0、Azure AD、GitLab、Google 等身份提供方配置
+- 提供大量环境变量开关：主题、菜单、Grafana 链路、MCP Registry、部署管理器等
+- 提供生产模式构建（npm run build）与单元测试命令
 
 ## 适用场景
 
-- 部署并定制 AI DIAL 平台的管理界面
-- 企业内对接现有 IDP 做管理员认证
-- 按需开启部署管理与模型服务管理模块
+- 为 AI DIAL 平台部署管理后台界面
+- 配置管理员角色的身份认证与登录提供方
+- 通过环境变量定制管理界面的菜单与主题
 
 ## 场景标签
 
- · 领域:LLM 平台管理/企业软件
+ · 领域:LLM 基础设施/平台管理
 
 ## 证据(README 行号)
 
 > L5: This project is a web application built using Next.js, a React framework with server-rendering capabilities. It can 
 > L81: |`DIAL_ADMIN_API_URL`|Yes|AI DIAL Admin Backend API url. Refer to AI DIAL Admin Backend.|Any string||
-> L82: |`DIAL_CORE_API_URL`|Yes|DIAL Core API url. Required for Publications, which call DIAL Core directly (forwarding th
 
 ## 星数曲线
 
@@ -54,4 +54,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-10-31 · 置信度 mid · 依据 README sha `109bc6653ced` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-29 · 置信度 mid · 依据 README sha `bab188886c63` · [字段定义](../../DATASET.md)*

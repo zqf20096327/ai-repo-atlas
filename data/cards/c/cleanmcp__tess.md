@@ -1,10 +1,10 @@
 # cleanmcp/tess
 
-⭐ 15 · Python · MIT · 推送 2026-11-21 · [GitHub](https://github.com/cleanmcp/tess) · 组织维护
+⭐ 15 · Python · MIT · 推送 2026-11-21 · [GitHub](https://github.com/cleanmcp/tess) · 个人维护
 
-**macOS CLI：为多个 AI 编码代理分配独立 git worktree 并统一管理**
+**在隔离 worktree 中运行并管理多个 AI coding agent 的 CLI**
 
-面向 macOS 开发者的终端工具：每个任务创建隔离的 git worktree 并在其中派生 AI 编码代理，提供 spawn/status/tell/ship 六条核心命令查看与调度全部会话，ship 完成测试→推送→PR→清理流程。通过 tess wire 向 Claude Code、Cursor、Codex、Gemini、opencode 安装技能并拦截原生 git worktree。另含本地访问 Mac 信息/邮件/日历/通话等 12 个连接器，以及笔记/看板知识库。通过 git clone 加 install.sh 安装。
+面向开发者的终端工具：为每个任务创建独立 git worktree 并在其中启动一个 AI coding agent 会话，通过 tess status 查看全部会话状态（阻塞优先）、tess tell 中途干预、tess ship 执行测试→推送→建 PR→清理的流程。安装器通过 tess wire 向 Claude Code、Cursor、Codex、Gemini、opencode 写入 skills 并配置 hook 将 agent 的 worktree 操作重定向到 tess。还提供 Mac 本地消息/邮件/日历/音乐等 12 个连接器与笔记知识库，数据本地留存。仅支持 macOS。
 
 ## 筛选速览
 
@@ -20,27 +20,26 @@
 
 ## 能力要点
 
-- 每任务独立 git worktree + 独立代理与上下文
-- tess ship 一键完成测试→推送→PR→清理
-- 向 Claude Code/Cursor/Codex/Gemini/opencode 安装技能并拦截原生 git worktree
-- 本地访问 Messages/Mail/Calendar 等 12 个 Mac 连接器，数据不上传
+- 每个任务独立 git worktree + 独立 agent 会话的并行管理
+- tess ship 打通 diff→tests→push→PR→清理流程
+- tess wire 自动向 Claude Code/Cursor/Codex/Gemini/opencode 安装 skills 与 hook
+- 12 个 Mac 本地连接器（messages/mail/calendar/music/books 等），不上传数据
 
 ## 适用场景
 
-- 同时跑多个 AI 编码代理任务而不丢失追踪
-- 按任务隔离代码变更并在完成后自动建 PR
-- 让代理直接查询本机的邮件、日历与消息
+- 同时跑多个 AI coding agent 任务且互不串扰
+- 用一条命令监控全部 agent 会话并按阻塞优先处理
+- 让 agent 自动学会使用 tess 管理 worktree
+- 在终端统一操作 Mac 的消息、日历与笔记
 
 ## 场景标签
 
-`编码 Agent` `知识库管理` · 领域:编码与开发
+`编码 Agent` · 领域:编码与开发
 
 ## 证据(README 行号)
 
 > L2:  Run 10 AI coding agents without losing track of any of them.
-> L3:  Every task gets its own git worktree, its own agent, its own context. One command shows you all of them.
-> L16: git clone https://github.com/cleanmcp/tess.git && cd tess && ./install.sh
-> L19: Add `~/.local/bin` to your `PATH`, then type `tess`. macOS. Skip any optional step — nothing breaks.
+> L40: Installs skills into Claude Code, Cursor, Codex, Gemini and opencode, and a hook that **blocks raw `git worktree`**
 
 ## 星数曲线
 
@@ -56,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-10-30 · 置信度 high · 依据 README sha `3b02db113af3` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-29 · 置信度 high · 依据 README sha `32036892e596` · [字段定义](../../DATASET.md)*

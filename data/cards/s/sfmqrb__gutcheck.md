@@ -2,9 +2,9 @@
 
 ⭐ 14 · Rust · MIT · 推送 2026-11-13 · [GitHub](https://github.com/sfmqrb/gutcheck) · 个人维护
 
-**本地 CPU 语义 grep：用自然语言问题筛选日志、diff 与 JSON 行**
+**本地语义 grep CLI：用自然语言问题按语义筛选行与日志**
 
-单个 Rust 二进制的命令行工具：对每行、段落、JSON 记录或 diff hunk 提出英文问题（如是否 bug 报告、是否错误日志），通过本地 ONNX 模型打分并保留匹配行。保留 grep 习惯（-n/-v/-r/-C、退出码 0/1/2），提供 -i 实时视图（阈值滑动、重新提问）、--auto 自动阈值、@secret 等命名问题、日志行模糊去重（数字/时间戳/ID 归并以减少模型调用）。首次运行下载 1.3 GB 模型，仅 CPU，无需 API key。
+一个以单个 Rust 二进制分发的命令行工具，对文本的行、段落、JSON 记录或 diff 块回答自然语言问题并按相关度过滤/排序，用法与 grep 习惯对齐（-n -H -l -q -m -v -r -C 等标志与退出码 0/1/2 延续）。完全在本地 CPU 推理，不需要 API key，数据不出本机；首次运行下载 1.3 GB 模型（Apache-2.0 许可，运行时获取）。提供 install.sh、Homebrew tap 与 cargo 源码安装三种途径，Linux x86_64 与 macOS arm64 可用。
 
 ## 筛选速览
 
@@ -20,25 +20,26 @@
 
 ## 能力要点
 
-- 自然语言问题驱动的 grep 式行筛选，兼容 grep 标志与退出码
-- 三个内置模型（multilingual/english/typed），全部本地 CPU 运行
-- 日志行形状归并去重，相同形状只调用一次模型（附 Apache/HDFS/Linux 基准）
-- --estimate 在执行前预估模型调用次数；每次运行输出调用与耗时回执
+- 单 Rust 二进制，本地 CPU 推理，无 API key
+- grep 兼容的标志与退出码（-n -H -l -q -m -v -r -C）
+- 内置命名问题（@secret）与 diff/日志专用模式
+- 首次运行下载 1.3 GB Apache-2.0 模型
 
 ## 适用场景
 
-- 在大量日志中按语义筛选错误行而非靠正则匹配
-- 在代码库里扫描疑似凭据/PII/安全问题的行
-- 对 JSON 记录或 diff hunk 按自然语言条件批量过滤
+- 在日志里语义筛出描述错误或攻击的行
+- 检查 git diff 是否移除了安全检查
+- 检测源码目录中的密钥泄露
+- 对客服文本按 bug/billing/question 分类统计
 
 ## 场景标签
 
-`语义搜索` `网络安全` · 领域:知识与检索
+`语义搜索` · 领域:知识与检索
 
 ## 证据(README 行号)
 
-> L3: **`grep` for meaning.** Ask a plain-English question about every line, paragraph, JSON record or diff hunk, then exp
-> L13: The first run downloads a 1.3 GB model to `$XDG_CACHE_HOME/gutcheck`.
+> L3: **`grep` for meaning.** Ask a plain-English question about every line, paragraph, JSON record or diff hunk. Runs on 
+> L16: gutcheck -n "is this a bug report?" issues.txt                  # filter, grep-style
 
 ## 星数曲线
 
@@ -54,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-10-31 · 置信度 high · 依据 README sha `3560a06ffe35` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-29 · 置信度 high · 依据 README sha `684917899fbe` · [字段定义](../../DATASET.md)*

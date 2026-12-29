@@ -2,9 +2,9 @@
 
 ⭐ 16 · Rust · NOASSERTION · 推送 2026-12-25 · [GitHub](https://github.com/ashworks1706/piramid) · [官网](https://piramiddb.com) · 个人维护
 
-**面向开发者的 Rust 推理系统：让语言模型在计算中直接使用外部信息**
+**Rust 编写的 LLM 推理运行时与向量数据库组合库**
 
-Piramid 是一个 Rust 编写的 AI 推理系统项目，研究语言模型在计算过程中直接访问和使用外部信息的机制，涉及 GPU 内存管理、KV-cache 复用、检索感知执行与注意力层集成。长期目标是超越基于 prompt 的检索，将外部信息表示、保留并整合进 transformer 计算。提供 curl 安装脚本（预编译 CPU 版）与 cargo 构建（含 CUDA 特性），通过 piramid serve 启动 HTTP 服务（127.0.0.1:6333），另有 pip 安装的 Python 客户端。许可为专有（Proprietary）。
+Piramid 将 LLM 推理运行时与向量数据库合并：运行时执行支持的模型检查点，管理生成与 KV cache，并通过 HTTP 提供服务；数据库以持久化集合存储文档、嵌入与元数据，支持精确/IVF 向量搜索、范围搜索与元数据过滤，且在未加载生成模型时集合仍可搜索。支持 Qwen2/Qwen3 检查点（经 Candle）、CPU 或 CUDA 运行，附带 Python 客户端与 HTTP API。检索增强生成目前处于实验阶段，forward-pass hook 为 no-op，检索在 prefill 前完成。
 
 ## 筛选速览
 
@@ -20,25 +20,25 @@ Piramid 是一个 Rust 编写的 AI 推理系统项目，研究语言模型在�
 
 ## 能力要点
 
-- Rust 实现，研究模型原生知识集成（GPU 内存管理、KV-cache 复用、检索感知执行）
-- 提供预编译 CPU 安装脚本与 cargo 构建（含 CUDA 特性）两种安装方式
-- 通过 piramid serve 启动 HTTP API 服务
-- 提供 pip 安装的 Python 客户端 SDK
+- Rust 实现，运行时与向量数据库二合一
+- 精确与 IVF 向量搜索，CPU 或 CUDA 执行
+- 支持 Qwen2/Qwen3 检查点，KV cache 管理与批处理调度
+- 集合持久化，无生成模型加载时仍可搜索
 
 ## 适用场景
 
-- 研究者探索检索感知推理与 KV-cache 复用机制
-- 开发者本地运行带外部知识集成的小型语言模型服务
-- 基于其 HTTP API 与 Python SDK 构建应用
+- 部署本地 LLM 推理并同时管理嵌入向量集合
+- 对生成过程进行检索增强的实验
+- 构建基于 HTTP API 的自托管推理与检索服务
 
 ## 场景标签
 
-`推理引擎` · 领域:训练与推理
+`向量数据库` `推理引擎` · 领域:知识与检索
 
 ## 证据(README 行号)
 
-> L5: Piramid is a Rust-based AI inference systems project investigating how language models can access and use external i
-> L7: It combines low-level systems engineering with research into model-native knowledge integration, including GPU memor
+> L5: Piramid is written in Rust and combines an LLM inference runtime with a vector database.
+> L16:  and generation with supported Qwen2 and Qwen3 checkpoints through Candle.
 
 ## 星数曲线
 
@@ -54,4 +54,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-10-30 · 置信度 low · 依据 README sha `d4303bcc7c13` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-29 · 置信度 high · 依据 README sha `f0afecf9e7ad` · [字段定义](../../DATASET.md)*

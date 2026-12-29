@@ -2,9 +2,9 @@
 
 ⭐ 15 · TypeScript · MIT · 推送 2026-12-24 · [GitHub](https://github.com/codercops/chatcops) · [官网](https://chat.codercops.com) · 组织维护
 
-**网站可嵌入的通用 AI 聊天挂件，一行 script 接入多模型**
+**给开发者的可嵌入 AI 聊天挂件：一段 script 接入任意网站**
 
-以单个 script 标签向任意网站添加 AI 助手挂件的产品，分三个 npm 包：widget（零依赖 Shadow DOM 挂件，约 13KB gzip）、core（多模型抽象、工具、知识库、i18n）、server（Express/Vercel/Cloudflare Workers 适配器）。支持 Claude/OpenAI/Gemini 切换、SSE 流式输出、线索收集、知识库、会话持久化与分析。面向需要在自有网站部署 AI 对话能力的开发者与站点运营者，MIT 许可。
+由 @chatcops/widget、@chatcops/core、@chatcops/server 三个 npm 包组成的嵌入式聊天组件方案：网站通过一个 script 标签加载挂件（Shadow DOM 隔离，加载器小于 5 kB gzip），服务端以 Express 中间件或 Vercel/Cloudflare 适配器对接。核心包提供 AI 提供商抽象、工具、知识库与 i18n，支持 Claude/OpenAI/Gemini 单配置切换、SSE 流式输出、线索采集（含 webhook）、会话持久化与统计。MIT 许可，维护方声明不出售托管版。
 
 ## 筛选速览
 
@@ -20,25 +20,27 @@
 
 ## 能力要点
 
-- 单个 script 标签嵌入，Shadow DOM 隔离，约 13KB gzip
-- Claude/OpenAI/Gemini 多模型，一次配置切换
-- 内置线索收集（webhook）、知识库（文本块/FAQ）
+- 一个 script 标签嵌入，Shadow DOM 隔离、加载器小于 5 kB gzip，聊天面板按需加载
+- 多提供商抽象：Claude/OpenAI/Gemini 单配置切换，SSE 流式输出
+- 内置线索采集工具（webhook）、知识库（文本块/FAQ 对）、会话持久化与统计
 - 提供 Express、Vercel、Cloudflare Workers 三种服务端适配器
 
 ## 适用场景
 
-- 给公司官网添加 AI 客服/助手挂件
-- 在网站对话中收集访客联系方式并推送 webhook
-- 基于自有 FAQ/文本资料构建上下文相关回答
+- 给自己的网站快速挂一个 AI 客服/助手入口
+- 在聊天中采集访客联系信息并推送到 webhook
+- 用 FAQ/文本块做站点知识的上下文问答
+- 把聊天后端部署到 Express/Vercel/Cloudflare Workers
 
 ## 场景标签
 
-`聊天机器人` · 领域:对话与助手
+`聊天机器人` `文档问答` · 领域:对话与助手
 
 ## 证据(README 行号)
 
 > L9: Universal, embeddable AI chatbot widget. Add an AI assistant to any website with a single `<script>` tag.
-> L42: - **Multi-provider** - Claude, OpenAI, Gemini. Switch with one config change.
+> L44: - **Multi-provider** - Claude, OpenAI, Gemini. Switch with one config change.
+> L59: |`@chatcops/core`|AI provider abstraction, tools, knowledge base, i18n|
 
 ## 星数曲线
 
@@ -54,4 +56,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-10-30 · 置信度 high · 依据 README sha `6a57591aba8a` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-29 · 置信度 high · 依据 README sha `0f6dba3c4f14` · [字段定义](../../DATASET.md)*

@@ -1,10 +1,10 @@
 # jan3dev/a1echos
 
-⭐ 16 · TypeScript · MIT · 推送 2026-11-23 · [GitHub](https://github.com/jan3dev/a1echos) · [官网](https://www.a1lab.com/echos) · 组织维护 · 中文 README
+⭐ 16 · TypeScript · MIT · 推送 2026-11-23 · [GitHub](https://github.com/jan3dev/a1echos) · [官网](https://www.a1lab.com/echos) · 组织维护
 
-**端侧 AI 语音记录与转录应用**
+**移动端本地语音转录应用，录音转文字不出设备**
 
-基于 Expo / React Native 构建的端侧语音笔记应用：通过 sherpa-onnx 在本地完成实时流式与基于文件的转录，会话与转录文本本地存储，音频以 AES-GCM 加密。内置 Whisper Tiny 模型，其余模型（Whisper Base/Small、NeMo Parakeet V3、Qwen3 ASR）按需从 HuggingFace 下载。含主题、语言、ASR 模型选择与无痕模式等设置。需自行开发构建（Expo Go 不可用），支持 iOS/Android。
+基于 Expo / React Native 的移动端应用，提供实时流式与文件两种语音转录方式，推理通过 sherpa-onnx 在设备本地运行。会话与转录文本本地存储，音频以 AES-GCM 加密落盘，支持主题、语言、ASR 模型选择、隐身模式等设置。内置 Whisper Base 模型，其余模型（Whisper Small、NeMo Parakeet V3、Qwen3 ASR）按需从 HuggingFace 下载。因使用原生模块，需开发构建，不支持 Expo Go。
 
 ## 筛选速览
 
@@ -20,16 +20,16 @@
 
 ## 能力要点
 
-- sherpa-onnx 端侧实时流式与文件转录
-- 本地存储，音频 AES-GCM 加密
-- 内置 Whisper Tiny，其余模型按需下载（含 Qwen3 ASR 支持 22 种中文方言）
-- 无痕模式、按模型语言设置等选项
+- 实时流式与文件转录，经 sherpa-onnx 全程设备端运行
+- 内置 Whisper Base，可按需下载 Small / NeMo Parakeet V3 / Qwen3 ASR
+- 会话与转录本地存储，音频 AES-GCM 加密
+- 隐身模式与每模型语言设置
 
 ## 适用场景
 
-- 在手机上离线录音并实时转录为文字
-- 管理语音笔记与转录文本且数据不出设备
-- 按需切换不同语言的 ASR 模型
+- 手机上离线录音并转成文字笔记
+- 在设备本地处理语音而不上传音频
+- 在多种 ASR 模型间切换以覆盖不同语言
 
 ## 场景标签
 
@@ -37,8 +37,9 @@
 
 ## 证据(README 行号)
 
+> L6: On-device voice notes + transcription built with Expo / React Native.
 > L10: - **Record + transcribe**: real-time streaming and file-based transcription via sherpa-onnx
-> L42: Transcription runs on-device via sherpa-onnx. Only Whisper Tiny is bundled; the rest are downloaded on demand from 
+> L45: Transcription runs on-device via sherpa-onnx. Only Whisper Base is bundled; the rest are downloaded on demand from 
 
 ## 星数曲线
 
@@ -54,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-10-31 · 置信度 high · 依据 README sha `dcd43ce32a9b` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-29 · 置信度 high · 依据 README sha `4c663812fadc` · [字段定义](../../DATASET.md)*

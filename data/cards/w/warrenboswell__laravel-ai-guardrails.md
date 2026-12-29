@@ -2,9 +2,9 @@
 
 ⭐ 14 · PHP · MIT · 推送 2026-12-21 · [GitHub](https://github.com/warrenboswell/laravel-ai-guardrails) · [官网](https://boswell.dev/laravel-ai-guardrails) · 个人维护
 
-**面向 Laravel 开发者的确定性 AI 输入输出防护 PHP 包**
+**为 Laravel AI/LLM 工作流提供确定性 PHP 校验与安全护栏的库**
 
-围绕 Laravel 应用中 AI 调用的纯 PHP 防护层：调用前做 PII/密钥脱敏与提示边界标签清洗，调用后校验发票算术、数据库 ID 真实性、目录过滤约束、引用逐字存在、URL/SSRF 风险与状态机迁移合法性，并提供 retry 自纠错循环与 Laravel 验证规则。要求 PHP 8.2+ 与 Laravel 11–13，通过 Composer 安装，全部防护为确定性 PHP 实现，无需 AI API key 即可运行。
+面向 Laravel 的 PHP 安全层，围绕 AI 调用部署 9 个护栏：发送前遮蔽 PII 与密钥、清洗提示词边界标签、校验发票算术、剔除幻觉数据库 ID、强制目录过滤边界、锁定费率报价、审计外链与 SSRF、校验 RAG 引用逐字出现、约束状态机转移。与 laravel/ai、prism-php/prism、openai-php/laravel 或原始 HTTP 搭配使用，纯 PHP 运行无需 AI API key，检测失败时可生成重试提示或返回 422。要求 PHP 8.2+ 与 Laravel 11/12/13。
 
 ## 筛选速览
 
@@ -20,26 +20,26 @@
 
 ## 能力要点
 
-- 9 个确定性 guard：PII 脱敏、提示边界清洗、算术审计、DB 落地、引用逐字校验等
-- 可逆脱敏 token（[EMAIL_1] 等）支持调用后字符串/JSON 还原
-- UrlGuard 拦截 Markdown 外泄信标、危险 scheme 与云元数据 SSRF 端点
-- AiGuardrails::retry() 适配 laravel/ai、prism-php/prism、openai-php/laravel 或自定义闭包
+- 9 个确定性护栏覆盖出站脱敏、算术审计、URL/SSRF 防火墙与引用校验
+- PII 遮蔽生成可逆占位符，支持 US/EU 多国证件格式与自定义正则检测器
+- 可选自托管 NER/GLiNER 二次 PII 检测，默认纯 PHP 本地运行零网络 I/O
+- 失败输出可经 ->toRetryPrompt() 自我纠正
 
 ## 适用场景
 
-- 调用外部 LLM 前脱敏邮件、电话、银行卡与 API 密钥以满足 GDPR/PCI 要求
-- 审计 AI 提取的美式/欧式发票金额与行项算术
-- 校验 RAG 引用的 source_id 存在且引文逐字出现在源文档
-- 限制 Agent 工具调用的状态迁移与退款金额上限
+- 调用外部 LLM 前遮蔽邮件、银行卡、API 密钥等敏感信息
+- 校验 AI 抽取的发票与收据金额算术是否一致
+- 防止 RAG 引用出现编造的来源 ID 或非逐字引文
+- 为 AI 生成的 Markdown 回复拦截 SSRF 与外泄链接
 
 ## 场景标签
 
- · 领域:LLM 基础设施/安全防护
+`网络安全` · 领域:学习与行业
 
 ## 证据(README 行号)
 
-> L10: **Deterministic PHP verification & security guardrails for Laravel AI & LLM workflows.**
-> L14: `warrenboswell/laravel-ai-guardrails` is a **zero-bloat, provider-agnostic PHP safety layer** that sits around your
+> L11: **Deterministic PHP verification & security guardrails for Laravel AI & LLM workflows.**
+> L15: `warrenboswell/laravel-ai-guardrails` is a **zero-bloat, provider-agnostic PHP safety layer** that sits around your
 
 ## 星数曲线
 
@@ -55,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-06 · 置信度 high · 依据 README sha `aaed3ae327a2` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-29 · 置信度 high · 依据 README sha `524bb9529be0` · [字段定义](../../DATASET.md)*

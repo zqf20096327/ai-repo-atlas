@@ -2,44 +2,45 @@
 
 ⭐ 14 · Python · MIT · 推送 2026-12-21 · [GitHub](https://github.com/justjavac/convert-anything) · 个人维护 · 中文 README
 
-**面向 AI Agent 的本地文件格式转换技能：1000+ 输入→98 种输出**
+**给 AI Agent 用的本地文件格式转换技能：98 类格式互转、不上传**
 
-以 Skill 形式分发的本地格式转换工具：识别 1,000+ 输入格式名，路由到 98 种规范输出格式（27 个转换器），覆盖文本/图像/音频/视频/文档/字幕/压缩包，必要时自动链接中间格式。Agent 通过自然语言触发，流程为检测→路由→转换→校验输出。本地运行、不上传数据；不内置语音识别或合成模型。支持 Windows/macOS/Linux，可通过 npx 或 install.py 安装到多种 Agent 的 skills 目录，另提供独立 CLI 与 Python API。跨域转换可能经过有损中间步骤，实际解码依赖 Pillow/ffmpeg 等本地依赖。
+一个面向 AI Agent 的格式转换 Skill：识别 1,631 种输入格式名（扩展名、编解码、容器、别名），路由到 386 种规范输出格式，经 248 个转换器执行，支持多步中间格式链接（96.2% 有序格式对可达）。用户以自然语言描述转换需求，Agent 负责检测输入、规划转换链、执行并验证结果。全部在本地运行，不联网上传。依赖 Python 3.10+，核心外部依赖为 Pillow 与 ffmpeg；OCR、PDF 渲染、HEIC 等为可选依赖，由 doctor 命令检测并给出平台安装提示。
 
 ## 筛选速览
 
 | 维度 | 判定 | 备注 |
 |---|---|---|
-| AI 角色 | `ai-enhanced` | 去掉 AI 部分产品仍成立 |
+| AI 角色 | `ai-ecosystem` | LLM/agent 周边工具 |
 | 许可风险 | `permissive` | MIT |
 | 部署形态 | `desktop` | 安装包/桌面程序 |
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |
-| 安装摩擦 | `medium` | 含编译或系统依赖之一 |
+| 安装摩擦 | `low` | 无编译、无系统依赖或容器化 |
 | 成熟度 | — | 结构信号不足 |
 
 ## 能力要点
 
-- 1,000+ 输入格式别名归一化到 98 种规范输出格式、27 个转换器
-- 跨域桥接：文本→图像/PDF、PDF→图像、视频→音频/GIF、音频→波形、目录↔压缩包
-- doctor 命令检查依赖并按平台给出 winget/brew/apt 安装命令
-- 支持 Claude Code、Codex、Cursor、workbuddy 等 Agent 的 skills 目录安装
+- 1,631 种可识别输入格式，386 种规范输出，9,915 条直接转换对
+- 跨域桥接：文本→图像/PDF、PDF→图像、视频→音频/GIF、OCR 等
+- 跨平台运行于 Windows/macOS/Linux，自动定位 ffmpeg/Tesseract 并支持 CJK 字体
+- 通过 npx skills add 或 install.py 安装到 workbuddy/claude-code/codex/cursor 等 Agent
 
 ## 适用场景
 
-- 在 Claude Code 等编码 Agent 里用自然语言转换项目内文件格式
-- 批量把 CSV 转 JSON 并保留目录结构
-- 从视频提取音轨或生成波形图、GIF
+- 把 SVG 批量转成指定尺寸的 PNG 并保留透明背景
+- 从视频提取音轨为 mp3 或生成波形图
+- 批量把目录下的 CSV 转 JSON 且保留子目录结构
+- 从 PDF/DOCX/EPUB 等文档提取纯文本
 
 ## 场景标签
 
- · 领域:开发工具/文件处理
+`文档解析` · 领域:知识与检索
 
 ## 证据(README 行号)
 
 > L12:  Any format → any format. A format-conversion Skill for AI Agents.
-> L37: - **Recognition scope**: 1,000+ real extensions, codec names and container formats (including ffmpeg demuxer names)
-> L198: - No speech synthesis or recognition models are included; archive extraction rejects path traversal and never exec
+> L14:  Recognizes 1,631 formats, extensions and container names across text, images, audio, video and archives, and route
+> L96: Skills use progressive loading: the Agent sees only `SKILL.md` metadata first,
 
 ## 星数曲线
 
@@ -55,4 +56,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-10 · 置信度 high · 依据 README sha `2bbd98d90caf` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-29 · 置信度 mid · 依据 README sha `f7570c5a56c4` · [字段定义](../../DATASET.md)*

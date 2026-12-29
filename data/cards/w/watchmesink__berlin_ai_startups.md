@@ -2,9 +2,9 @@
 
 ⭐ 14 · Python · NOASSERTION · 推送 2026-12-27 · [GitHub](https://github.com/watchmesink/berlin_ai_startups) · [官网](https://watchmesink.github.io/berlin_ai_startups/) · 个人维护
 
-**柏林活跃 AI/ML 公司目录：245 家，按行业组织含融资与招聘**
+**柏林及欧洲 AI 产品岗位与招聘公司目录**
 
-由个人维护的人工核验清单，收录 245 家在柏林设有总部、办公室或运营团队的活跃 AI/ML 公司，按 12 个行业类别组织。每个条目包含公司业务描述、团队规模、最新披露融资轮次与在招职位链接。排除纯 pre-seed、已停业、被收购及咨询类公司，且移除原因公开说明。条目逐条人工核验并标注核验日期，另附带一份德国 AI 产品经理职位追踪文件（83 个职位）。
+一个追踪柏林、德国其他地区及欧洲远程 AI 产品岗位的目录网站：收录在欧有在招职位的 AI 公司（涵盖模型、算力基础设施、开发者工具、agent 与应用类，及大企业内的 AI 团队），职位聚焦产品经理与产品负责人等角色。提供搜索、筛选、收藏与求职状态跟踪（数据存于浏览器本地，可导出 CSV）。每日通过 GitHub Actions 工作流抓取招聘板、验证后发布到 GitHub Pages。本地运行仅需 Python 3.11+ 标准库，无 API key。
 
 ## 筛选速览
 
@@ -20,16 +20,16 @@
 
 ## 能力要点
 
-- 245 家柏林活跃 AI/ML 公司，按 12 个行业类别组织
-- 条目含团队规模、最新披露融资与在招职位链接
-- 排除规则与移除原因公开说明，条目人工核验并标注核验日期
-- 附带德国 AI PM 职位追踪文件（83 个职位、57 家公司）
+- 按公司维度收录，含融资阶段与团队规模筛选（2026 年 12 月存档数据）
+- 区分一般产品岗与标注 Explicit AI work 的直接 AI 职责岗位
+- 每日定时抓取并验证招聘板数据，异常或大范围故障时停止发布
+- 求职状态跟踪数据保存在浏览器本地，可导出 CSV
 
 ## 适用场景
 
-- 在柏林寻找 AI 公司的求职机会与在招职位
-- 进行合作、竞品或投资标的地域调研
-- 了解柏林 AI 创业生态的行业分布
+- 在柏林或欧洲远程找 AI 公司的产品类岗位
+- 按融资阶段筛选感兴趣的在招 AI 公司
+- 维护个人求职 shortlist 并跟踪申请进度
 
 ## 场景标签
 
@@ -37,8 +37,8 @@
 
 ## 证据(README 行号)
 
-> L3: **A verified directory of 245 active AI/ML companies with a headquarters, office, or substantial operating team in B
-> L45: A working directory for people who need to know who is actually building AI in Berlin: for job hunting, partnership
+> L9: **Companies** can be headquartered anywhere and at any funding stage. Each has a current vacancy in Europe in at lea
+> L26: The Check directory workflow checks the date daily at 06:17 UTC. Once two UTC calendar days have passed, it reads t
 
 ## 星数曲线
 
@@ -54,4 +54,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-10-31 · 置信度 high · 依据 README sha `3157c773f293` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-29 · 置信度 high · 依据 README sha `b3ac0630f5dd` · [字段定义](../../DATASET.md)*

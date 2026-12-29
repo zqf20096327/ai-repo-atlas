@@ -2,9 +2,9 @@
 
 ⭐ 15 · Go · Apache-2.0 · 推送 2026-11-21 · [GitHub](https://github.com/henomis/packtrail) · [官网](https://simonevellei.com/packtrail) · 个人维护
 
-**基于 NATS JetStream 的持久化工作流引擎（Go）**
+**仅依赖 NATS JetStream 的 Go 持久化工作流引擎**
 
-面向 Go 开发者的 workflow-as-data 引擎：以 YAML 或 Go 结构体声明任务图（任务、分支、fan-out/join、人工等待、子流程、失败补偿路由），引擎解释执行。每次执行是独立 subject 上的有序事件日志，快照、可见性索引、定时任务均由事件派生，支持时间旅行、fork、重放与审计。核心不依赖数据库或额外协调器，仅用 NATS（≥2.12）JetStream 实现；核心无 agent/LLM 概念，agent 即普通 worker，worker 可用任意语言经版本化 JSON 协议接入。提供 Go SDK、CLI 与调试仪表盘。投递为 at-least-once，副作用需幂等或启用结果缓存。
+以 NATS JetStream 为唯一基础设施的持久化工作流引擎，采用 workflow-as-data 模式：用 YAML 或 Go 结构体声明任务图（选择、fan-out/join、人工等待、动态映射、子流程、失败补偿路由），引擎解释执行。事件溯源：每次执行是有序事件日志，支持时间回溯、fork、重放与审计；定时器、cron、KV 与对象存储均由 NATS 提供，无需数据库或额外协调器。核心不含 agent/LLM 概念，任何语言可通过 JSON 协议编写 worker，附带 CLI 与调试 dashboard。需 Go 1.26+ 与 NATS 2.12+。
 
 ## 筛选速览
 
@@ -20,16 +20,17 @@
 
 ## 能力要点
 
-- 事件溯源：每次执行为独立 subject 上的事件日志，派生快照/索引/定时器
-- 仅依赖 NATS JetStream（≥2.12），无数据库、无额外协调器
-- 声明式任务图：fan-out/join、人工等待、子流程、失败补偿、带 reducer 的类型化状态通道
-- 任意语言 worker 经版本化 JSON 协议接入；附 Go SDK、CLI 与调试仪表盘
+- 事件溯源日志，免费获得 time travel、fork、重放与审计
+- 声明式任务图：choices、fan-out/join、human-in-the-loop、subflows、on_failure 补偿
+- 任何语言编写 worker，仅需实现版本化 JSON 协议
+- 仅依赖 NATS：durable timers、KV/object stores、副本复制，无数据库
 
 ## 适用场景
 
-- 搭建需要可审计、可重放、可时间旅行的持久化工作流
-- 编排含人工环节与失败补偿的多步骤业务流程
-- 为 agent/tool 循环类任务提供调度与事件日志基础设施
+- 编排带人工审批节点的长时间业务流程
+- 构建 agent 式工具循环等可持久化、可重放的智能体工作流
+- 在仅有 NATS 的基础设施上运行分布式工作流，不引入额外数据库
+- 需要失败补偿、故障注入测试与执行历史审计的后台任务系统
 
 ## 场景标签
 
@@ -37,8 +38,9 @@
 
 ## 证据(README 行号)
 
+> L5: A durable workflow engine built only on NATS JetStream.
 > L20: - **Agnostic.** No agents, LLMs or tokens in the core. Budgets are generic
-> L21:  counters; an "agent" is just a worker.
+> L27: **What it is, and is not.** packtrail is a *workflow-as-data* engine: you
 
 ## 星数曲线
 
@@ -54,4 +56,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-10-31 · 置信度 low · 依据 README sha `dec112bb06a8` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-29 · 置信度 low · 依据 README sha `2fb3a7be1dd2` · [字段定义](../../DATASET.md)*

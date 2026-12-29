@@ -1,10 +1,10 @@
 # GUntilB/Anima-Prompt-Generator
 
-⭐ 15 · Python · GPL-3.0 · 推送 2026-11-24 · [GitHub](https://github.com/GUntilB/Anima-Prompt-Generator) · [官网](https://registry.comfy.org/nodes/anima-prompt-generator) · 个人维护
+⭐ 15 · Python · GPL-3.0 · 推送 2026-11-24 · [GitHub](https://github.com/GUntilB/Anima-Prompt-Generator) · [官网](https://registry.comfy.org/nodes/anima-prompt-generator) · 个人维护 · 中文 README
 
-**给 ComfyUI 用户把简短创意转成经校验的 Anima Danbooru 标签提示词**
+**ComfyUI 节点：本地 LLM 把想法转成经校验的 Anima Danbooru 提示词**
 
-一套 ComfyUI 自定义节点，包含两个部分：LM Studio 节点把任意语言的短句发给本地 LLM，生成 character/action/description 等分行内容；Prompt Builder 节点对照约 33,800 条 Danbooru 标签与约 7,500 条别名字典校验每个标签，修正名称顺序、连字符与近似标签，按固定分组顺序拼装提示词并输出修改报告。支持 sfw/nsfw/custom 三种提示词配置、LLM 结果缓存、按需加载并在回答后卸载模型以释放显存。安装方式为放入 ComfyUI custom_nodes 目录或经 ComfyUI Registry；需运行 LM Studio 本地服务器，无额外 Python 依赖。
+一组 ComfyUI 自定义节点，含两个核心组件：LM Studio 节点把任意语言的想法发给本地 LLM 生成 Danbooru 标签与短描述；Prompt Builder 节点对照约 8 万条 Danbooru 标签与 1.7 万别名的字典检查每个标签，修正人名顺序、连字符、别名，删除不存在的标签与角色已有的发色瞳色，并按固定分组顺序拼装最终提示词。支持 sfw/nsfw/custom 三种配置、答案缓存、按需加载与卸载模型以释放显存，提供从 Danbooru 更新字典的节点与命令行工具。
 
 ## 筛选速览
 
@@ -12,7 +12,7 @@
 |---|---|---|
 | AI 角色 | `ai-native` | 本体是模型或模型工具 |
 | 许可风险 | `viral` | GPL-3.0 |
-| 部署形态 | `None` |  |
+| 部署形态 | `desktop` | 安装包/桌面程序 |
 | 模型依赖 | local-ok | 支持本地模型 |
 | 硬件要求 | — | 无带数字的原话,不猜 |
 | 安装摩擦 | `low` | 无编译、无系统依赖或容器化 |
@@ -20,16 +20,16 @@
 
 ## 能力要点
 
-- 对照约 33,800 Danbooru 标签与 7,500 别名字典逐标签校验并自动修正
-- LLM 回答缓存与按需加载/卸载模型以释放显存
-- sfw / nsfw / custom 三种提示词配置，系统提示词文件可即时编辑
-- 支持俄语界面与文档，status/report 输出跟随 ComfyUI 界面语言
+- 约 80,000 标签与 17,000 别名字典自动校验与修正，输出变更报告
+- 本地 LLM（LM Studio 服务器）生成提示词，支持缓存与按需加载/卸载释放显存
+- sfw/nsfw/custom 三种提示词配置，系统提示词文件可随时编辑
+- 内置 23 个 LLM 用例的模型基准表与 Danbooru 字典更新工具
 
 ## 适用场景
 
-- 在 ComfyUI 中为 Anima 文生图工作流快速生成规范提示词
-- 自动修正 LLM 写错的标签顺序、别名与角色发色等常见问题
-- 在显存有限的显卡上切换加载 LLM 与图像模型
+- 为 Anima 图像模型从一句话生成结构正确的 Danbooru 提示词
+- 修正 LLM 写出的错误标签（人名顺序、别名、不存在的标签）
+- 在 ComfyUI 工作流中按 sfw/nsfw 配置批量生成提示词
 
 ## 场景标签
 
@@ -39,7 +39,7 @@
 
 > L5: Write a short idea in any language. A local LLM turns it into Danbooru tags and a short description, and a builder c
 > L19: 1. **Anima LM Studio (prompt LLM)** sends your idea and a system prompt to a local LM Studio server and gets back l
-> L74: - ComfyUI with the Anima model files (see the note inside the example workflow).
+> L75: - LM Studio with its local server enabled. Only LM Studio has been tested. Servers that offer `/v1/models` and `/v1
 
 ## 星数曲线
 
@@ -55,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-11-18 · 置信度 high · 依据 README sha `9f2968b294fc` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-29 · 置信度 mid · 依据 README sha `276d72a242d4` · [字段定义](../../DATASET.md)*

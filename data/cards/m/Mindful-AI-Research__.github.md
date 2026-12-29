@@ -2,16 +2,16 @@
 
 ⭐ 14 · HTML · NOASSERTION · 推送 2026-12-27 · [GitHub](https://github.com/Mindful-AI-Research/.github) · [官网](https://mindful-ai-research.github.io/.github/) · 组织维护
 
-**Mindful AI 组织简介：面向企业的 AI 助手/Agent 与治理知识库**
+**开源 AI 组织主页：面向企业介绍 AI 助手与治理方案**
 
-开源组织 Mindful-AI-Research 的 .github 组织主页 README，由创始人 Fabiana Campanari 与 42+ 贡献者维护。内容为组织介绍：使命（人本 AI）、AI 治理与 GRC 合规框架（对齐巴西 AI 战略、EU AI Act、LGPD/GDPR）、声称提供 Copilots、Agents、Bots 与预测分析等解决方案方向，并附监督/无监督机器学习算法对比表和 AI 知识链接（Google 提示工程指南、Stanford AI 等）。无安装或运行说明，不构成可安装产品。
+Mindful AI 组织的 GitHub 主页，介绍其开源组织定位：由 Fabiana Campanari 创立，42+ 贡献者，围绕以人为本 AI、伦理治理与合规（对齐巴西 AI 战略、EU AI Act、LGPD/GDPR 原则）展开。内容列出其技术方向（生成式 AI、预测性 AI、自适应 Agent）、提供的产品形态（助手、Bots、Agents、自动化系统），并附监督/无监督机器学习算法对比表。README 以介绍性内容与学习资源链接为主，无安装或运行说明。
 
 ## 筛选速览
 
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-knowledge` | 知识聚合/清单类 |
-| 许可风险 | `permissive` | NOASSERTION |
+| 许可风险 | `none` | NOASSERTION |
 | 部署形态 | `None` |  |
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |
@@ -20,25 +20,25 @@
 
 ## 能力要点
 
-- 组织主页 README，声明 AI 治理与 GRC 合规框架（EU AI Act/LGPD/GDPR 对齐）
-- 列举 Copilots、Agents、Bots、预测分析等技术方向
-- 附监督与无监督机器学习算法对比表（决策树/SVM/kNN/XGBoost/K-Means 等）
-- 策展外部 AI 知识链接（提示工程指南、AGI 定义、AI 网络安全指南等）
+- 组织介绍页：列出核心技术方向（生成式 AI、预测性 AI、自适应 Agent）
+- 内置监督/无监督机器学习算法对比表（决策树、SVM、XGBoost、聚类等）
+- 治理与合规章节：对齐 EU AI Act、巴西 AI 战略、LGPD/GDPR 原则
 
 ## 适用场景
 
-- 了解 Mindful AI 组织的使命、治理框架与技术方向
-- 查阅常见机器学习算法的对比表
-- 寻找 AI 治理与负责任 AI 的参考框架表述
+- 了解该组织及其开源项目的定位与治理理念
+- 查阅常见机器学习算法的对比参考表
+- 参与社区贡献或联系组织合作
 
 ## 场景标签
 
- · 领域:AI 组织介绍/知识聚合
+ · 领域:AI 组织介绍/AI 治理
 
 ## 证据(README 行号)
 
-> L117: ###### 𖤐 *Curated AI Knowledge, Learning & Perspectives* 𖤐
-> L342: ## Overview and Comparison of Common ***Supervised*** Machine Learning Algorithms (Part 1)
+> L128: ###### 𖤐 *Curated AI Knowledge, Learning & Perspectives* 𖤐
+> L159: ## About Us
+> L234:  Mindful AI Assistants provides a complete ecosystem of AI solutions designed to:
 
 ## 星数曲线
 
@@ -54,4 +54,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-10-31 · 置信度 mid · 依据 README sha `3c085f41f125` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-29 · 置信度 mid · 依据 README sha `3f32c99c5cec` · [字段定义](../../DATASET.md)*

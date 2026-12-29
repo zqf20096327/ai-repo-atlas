@@ -2,9 +2,9 @@
 
 ⭐ 15 · Python · MIT · 推送 2026-12-27 · [GitHub](https://github.com/Amey-Thakur/Amey-Thakur) · [官网](https://amey-thakur.github.io/) · 个人维护
 
-**个人 GitHub 主页 README：展示项目、论文与社交链接**
+**AI/ML 工程师 Amey Thakur 的个人主页仓库**
 
-Amey Thakur 的 GitHub 个人主页配置仓库：README 以链接列表形式汇集其工程项目演示、研究论文、成果认证，以及 LinkedIn、HuggingFace、Kaggle、Google Scholar 等外部账号入口。内容为个人介绍与导航，不含可安装运行的软件、工具或数据集，无构建说明。
+GitHub 个人资料页仓库，展示 Amey Thakur 的身份信息与链接聚合：AI 工程、计算机工程与 MEng 学习经历、项目集、论文列表、成就认证，以及 LinkedIn、GitHub、HuggingFace、Kaggle、Google Scholar、arXiv 等十余个社交与学术平台的入口。内容为静态链接页与简介文案，不含可运行的代码、安装步骤或功能说明。
 
 ## 筛选速览
 
@@ -20,23 +20,23 @@ Amey Thakur 的 GitHub 个人主页配置仓库：README 以链接列表形式�
 
 ## 能力要点
 
-- 汇集工程项目演示与已发表论文的入口链接
-- 列出 Kaggle/HuggingFace/Scholar 等平台账号
-- 属 GitHub Profile README 形式的个人主页
+- 聚合十余个社交与学术平台链接
+- 列出项目集与研究论文入口
 
 ## 适用场景
 
-- 了解该作者的开源项目与研究产出
-- 跳转到其论文与各平台主页
+- 了解该作者的公开主页与联系方式
+- 查找其论文与项目集入口
 
 ## 场景标签
 
- · 领域:个人主页/资料聚合
+ · 领域:个人主页
 
 ## 证据(README 行号)
 
-> L3: 💭 **Amey's Arc** ⟶ Advancing Ideas & Projects
-> L7: 📁 **Projects** ⟶ Curated Collection
+> L1: Profile Views
+> L9: 📁 **Projects** ⟶ Curated Collection
+> L13: 📝 **Research Papers** ⟶ Published Work
 
 ## 星数曲线
 
@@ -52,4 +52,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-10-31 · 置信度 low · 依据 README sha `4be7fed4f403` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-29 · 置信度 high · 依据 README sha `64932b5ace84` · [字段定义](../../DATASET.md)*

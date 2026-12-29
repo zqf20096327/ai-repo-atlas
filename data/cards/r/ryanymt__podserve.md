@@ -2,9 +2,9 @@
 
 ⭐ 63 · Go · Apache-2.0 · 推送 2026-12-27 · [GitHub](https://github.com/ryanymt/podserve) · 组织维护
 
-**在 GKE 上一条命令部署 Hugging Face 模型并提供 OpenAI 兼容 API**
+**面向 GKE 的一键部署 Hugging Face 模型服务栈**
 
-面向自有 GCP 项目的开源部署栈：将 Hugging Face Hub 上的模型部署到 GKE Autopilot，由 vLLM 提供 OpenAI 兼容的 /v1 推理端点。部署前用零 GPU 规划器读取模型配置、校验架构支持并计算 GPU 数量与并行度；权重按 commit SHA 缓存到 Cloud Storage，集群内 operator 通过 ModelService 自定义资源协调每个模型，支持自动扩缩容、缩至零、视觉/嵌入/重排/量化模型与工具调用，并内置 Cloud Monitoring 观测仪表盘。当前仅支持 NVIDIA L4（规划器可建模 A100/H100），端点仅限 VPC 内部，API key、LoRA、语音/图像生成尚未支持。
+podserve 是部署在用户自有 GCP 项目中的开源自托管栈：指向 Hugging Face Hub 上的模型后，先在不占用 GPU 的情况下计算硬件规格与引擎参数，将权重按 commit SHA 缓存到 Cloud Storage，按需开通 GKE Autopilot GPU 节点，并通过 GKE Inference Gateway 在 VPC 内提供统一的 OpenAI 兼容 /v1 端点。提供 CLI（init/plan/deploy/list/status/caches/delete/port-forward）与集群内 operator（kubectl apply ModelService 亦可）。支持文本/视觉/嵌入/重排模型、量化权重、工具调用与 LoRA 多适配器共载；含自动扩缩容、缩容到零、GPU 配额检查与 Cloud Monitoring 仪表盘。限制：端点仅限 VPC 内部，尚无 API key 与外部入口；唤醒需等待节点 2-4 分钟；不支持语音/视频/图像生成。
 
 ## 筛选速览
 
@@ -20,17 +20,16 @@
 
 ## 能力要点
 
-- podserve plan 零 GPU 计算硬件规格与引擎参数，配额不足时拒绝部署
-- in-cluster operator 调和 ModelService CR，kubectl apply 即可上模型
-- 一个 OpenAI 兼容 /v1 端点按 model 字段路由多模型，含流式
-- 支持文本、视觉、嵌入、reranker、AWQ/GPTQ/FP8 量化与工具调用
+- podserve plan 在调度 GPU 前读取模型配置，计算 GPU 数量、张量并行与 KV cache 容量
+- 单一 OpenAI 兼容 /v1 端点按 model 字段路由多模型，/v1/models 列出全部
+- LoRA 适配器热插拔：增删适配器不重启 pod、不中断进行中的回答
+- 集群内 operator 调谐 ModelService CRD，失败时保留原因并释放 GPU 节点
 
 ## 适用场景
 
-- 在自己的 GCP 项目里私有部署 Hugging Face 开源模型
-- 为多个 LLM 提供统一的 OpenAI 兼容推理端点
-- 需要缩至零与自动扩缩容的低频推理服务
-- 在共享项目中按标签独立核算 GPU 推理成本
+- 在自己的 GCP 项目里部署 Hugging Face 上的开源模型并提供 API
+- 在单张 GPU 上以 LoRA 服务多个微调版本
+- 对推理服务做扩缩容、缩容到零与成本归属管理
 
 ## 场景标签
 
@@ -40,7 +39,7 @@
 
 > L3: **podserve** is an open-source stack for deploying and serving Hugging Face models on Google Kubernetes Engine (GKE)
 > L5: Point podserve at a model on the Hugging Face Hub and it computes the hardware sizing and engine settings before any
-> L37: - **Operator (v0.2, `podserve-operator`):** reconciles each `ModelService` custom resource (`podserve.dev/v1alpha1`
+> L38: - **Operator (v0.2, `podserve-operator`):** reconciles each `ModelService` custom resource (`podserve.dev/v1alpha1`
 
 ## 星数曲线
 
@@ -56,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-27 · 置信度 high · 依据 README sha `7930cce953d4` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-29 · 置信度 high · 依据 README sha `b46ebc50313e` · [字段定义](../../DATASET.md)*

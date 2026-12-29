@@ -2,9 +2,9 @@
 
 ⭐ 15 · Python · MIT · 推送 2026-11-13 · [GitHub](https://github.com/AEON-7/aeon-movie-maker) · 个人维护
 
-**基于 LTX 2.3 22B 的电影级视频生成 CLI 工具**
+**面向创作者的 LTX 2.3 文本/图片生成电影级视频 CLI**
 
-Python CLI 工具，通过 HTTP 向 ComfyUI 发送 LTX 2.3 22B（fp8）工作流生成视频。提供三个子命令：clip 渲染单镜头、screenplay 按 JSON 剧本渲染多镜头影片（末帧前传保持角色/场景连续性）、stitch 将对白+音乐+音效做侧链闪避混音合成成片。支持 T2V/I2V、Prompt Relay 联合音视频（模型生成对白+口型同步）、按风格标签路由 LoRA。前提：本地或远程 ComfyUI、Python 3.10+、ffmpeg，约 80GB 磁盘存放模型。
+基于 LTX 2.3 22B（distilled fp8）视频模型的 Python CLI，通过 HTTP 向 ComfyUI 发送工作流指令生成视频。提供三个子命令：clip 渲染单镜头、screenplay 按结构化 JSON 渲染多镜头影片（末帧承接保持角色/场景连续性）、stitch 将对白+音乐+音效以侧链闪避混音成片。支持 T2V/I2V、Prompt Relay 单次前向联合生成音视频与口型同步、按角色的种子偏移与按场景 LoRA 路由。依赖外部 ComfyUI 服务、ffmpeg，约 80 GB 磁盘存放模型检查点。
 
 ## 筛选速览
 
@@ -20,16 +20,17 @@ Python CLI 工具，通过 HTTP 向 ComfyUI 发送 LTX 2.3 22B（fp8）工作流
 
 ## 能力要点
 
-- 三个子命令：clip / screenplay / stitch，覆盖单镜头到成片
-- 末帧前传 + 角色种子偏移，维持跨镜头角色一致性
-- Prompt Relay 联合音视频：同一前向生成视频与带口型同步的对白
-- stitch 侧链闪避混音并对白下压约 12dB 后 loudnorm 归一
+- 三个子命令：clip / screenplay / stitch 覆盖单镜头到成片混音
+- 末帧承接与按角色种子偏移实现跨镜头角色一致性
+- Prompt Relay 流程单次前向联合生成视频+对白+口型同步
+- stitch 阶段侧链闪避混音（音乐在人声下压 ~12 dB）
 
 ## 适用场景
 
-- 从结构化 JSON 剧本生成带角色连续性的多镜头短片
-- 单镜头文生视频/图生视频渲染
-- 将渲染片段与自配音乐、对白、音效混流为成片
+- 从文本提示渲染单个电影感视频片段
+- 用结构化剧本 JSON 生成角色连贯的多镜头短片
+- 把渲染片段与对白、配乐、音效合成为成片
+- 为 AI agent 提供可复制的视频生产 runbook（AGENTS.md）
 
 ## 场景标签
 
@@ -39,7 +40,7 @@ Python CLI 工具，通过 HTTP 向 ComfyUI 发送 LTX 2.3 22B（fp8）工作流
 
 > L4: > Fast cinematic video generation built around LTX 2.3 22B (distilled fp8). Three subcommands: render a single clip,
 > L32: |**ComfyUI**|The model-serving program that actually generates the pixels. This tool sends it workflow instructions
-> L65: python scripts/movie_maker_fast.py clip \
+> L222: - Python 3.10+, ffmpeg + ffprobe
 
 ## 星数曲线
 
@@ -55,4 +56,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-10-31 · 置信度 high · 依据 README sha `e48fdc77503d` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-29 · 置信度 high · 依据 README sha `12ee3c622fb0` · [字段定义](../../DATASET.md)*

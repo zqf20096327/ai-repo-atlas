@@ -2,9 +2,9 @@
 
 ⭐ 15 · Python · MIT · 推送 2026-11-29 · [GitHub](https://github.com/MatinAfzal/IRIS-GUI) · 个人维护
 
-**用 scikit-learn 对鸢尾花数据做分类预测的 tkinter 图形程序**
+**交互式鸢尾花分类预测的图形化机器学习程序**
 
-基于 tkinter 与 scikit-learn 编写的桌面图形程序：用户输入鸢尾花萼片与花瓣的长宽，选择不同的机器学习模型来预测花的种类（Setosa/Versicolour/Virginica 三类）。数据来自经典的 iris 数据集，程序以 Python 源码形式提供，通过 git clone 克隆仓库、pip 安装依赖后运行单个脚本启动，面向希望以图形界面方式体验分类模型的用户。
+基于 tkinter 与 scikit-learn 构建的图形界面程序：用户输入鸢尾花的花萼与花瓣长宽，选择不同的机器学习模型预测鸢尾花属于 Setosa、Versicolour 或 Virginica 三类中的哪一类。README 说明鸢尾花数据集背景，安装方式为 git clone 仓库后用 pip 安装 requirements.txt 依赖，以 Python 脚本运行，并提供 Demo 链接。
 
 ## 筛选速览
 
@@ -20,18 +20,18 @@
 
 ## 能力要点
 
-- tkinter 图形界面输入萼片/花瓣的长宽数值
-- 支持选择不同机器学习模型进行预测
-- 基于经典 iris 数据集的三分类（Setosa/Versicolour/Virginica）
+- 图形界面输入花萼/花瓣尺寸并输出分类预测
+- 支持在多种 scikit-learn 机器学习模型间选择
+- 提供在线 Demo 演示
 
 ## 适用场景
 
-- 通过图形界面体验鸢尾花分类模型
-- 学习 scikit-learn 分类算法的演示工具
+- 机器学习入门者通过图形界面体验分类预测
+- 教学中演示不同模型对鸢尾花数据集的分类效果
 
 ## 场景标签
 
- · 领域:机器学习/桌面应用
+ · 领域:机器学习/教学演示
 
 ## 证据(README 行号)
 
@@ -52,4 +52,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-10-31 · 置信度 mid · 依据 README sha `dd9cac00cbdd` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-29 · 置信度 high · 依据 README sha `a3edaf34273e` · [字段定义](../../DATASET.md)*

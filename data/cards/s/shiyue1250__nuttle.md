@@ -2,9 +2,9 @@
 
 ⭐ 14 · Rust · AGPL-3.0 · 推送 2026-12-27 · [GitHub](https://github.com/shiyue1250/nuttle) · [官网](https://nuttle.dev/en/) · 个人维护 · 中文 README
 
-**本地优先的上下文收集与任务执行桌面应用，通过 MCP 接入 AI**
+**把群聊与浏览内容存成本地知识库并经 MCP 供 AI 客户端使用的桌面应用**
 
-Tauri 桌面应用：收集用户浏览、群聊、视频、邮件与本地文件，构建本地可检索资料库；内置 Bot 将请求拆解为清单并逐项执行，产出带原文引用的输出，无法匹配的引用会被丢弃。应用以本地 MCP 服务器（streamable HTTP，仅 localhost）暴露工具，供 Claude Code、Codex、Cursor 等客户端接入；支持手机配对批准、加密同步与最多三人的团队协作。桌面应用 AGPL-3.0 开源，移动端与服务器不开源。
+跨平台收集你浏览、聊天、观看的内容（帖子、群聊、带转写的视频、邮件、本地文件）存为本地可检索库，并运行本地 MCP 服务器（仅 localhost）供 Claude Code、Codex、Cursor 等客户端读写这些上下文。内置 Bot 可将请求拆为清单并逐步执行，输出带原文引用；支持项目绑定、定时任务、逐步审批权限、手机端配对审批与加密同步。桌面端 AGPL-3.0 开源，移动端与服务器不开源。
 
 ## 筛选速览
 
@@ -13,34 +13,32 @@ Tauri 桌面应用：收集用户浏览、群聊、视频、邮件与本地文�
 | AI 角色 | `ai-ecosystem` | LLM/agent 周边工具 |
 | 许可风险 | `viral` | AGPL-3.0 |
 | 部署形态 | `self-host` | docker 或自建部署 |
-| 模型依赖 | locked-api |  |
+| 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |
 | 安装摩擦 | `low` | 无编译、无系统依赖或容器化 |
 | 成熟度 | — | 结构信号不足 |
 
 ## 能力要点
 
-- 本地 MCP 服务器（127.0.0.1:8787），可接入 Claude Code/Codex/Cursor 等客户端
-- 输出带原文引用溯源，无法匹配的引用自动丢弃
-- 语音转文字可在本地模型上运行，核心应用无需登录
-- docker 方式以 stdio 提供无窗口、无抓取的 MCP 服务
+- 本地 MCP 服务器（streamable HTTP）供任意 MCP 客户端接入
+- 内置 Bot 拆解请求为清单，输出带原文引用，无法匹配的引述被丢弃
+- 语音转写可运行本地模型，库数据可导出为开放格式
+- 桌面端 AGPL-3.0 开源，支持从源码构建与 Docker 运行无窗口模式
 
 ## 适用场景
 
-- 把群聊里的需求和反馈整理成项目任务清单
-- 让 AI 总结我读过的帖子评论区并归类为功能需求
-- 手机上批准 AI 执行步骤并查看结果
-- 自建站点的数据通过映射卡片接入资料库
+- 让 Claude Code 检索我今天看过的帖子并整理功能需求清单
+- 在手机上批准 AI 任务的执行步骤并查看结果
+- 把群聊中的反馈沉淀为可检索的项目知识库
 
 ## 场景标签
 
-`知识库管理` `AI 助手` · 领域:对话与助手
+`知识库管理` · 领域:知识与检索
 
 ## 证据(README 行号)
 
 > L10:  shiyue1250/nuttle MCP server Listed on mcpservers.org
 > L43: Nuttle runs a local MCP server (streamable HTTP, localhost only) while the app is open:
-> L41: ## Use it with Claude Code or any MCP client
 
 ## 星数曲线
 
@@ -56,4 +54,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-16 · 置信度 high · 依据 README sha `5b009e9da6dd` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-29 · 置信度 mid · 依据 README sha `22578296c910` · [字段定义](../../DATASET.md)*

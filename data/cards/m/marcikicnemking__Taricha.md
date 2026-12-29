@@ -2,9 +2,9 @@
 
 ⭐ 14 · Rust · MIT · 推送 2026-12-27 · [GitHub](https://github.com/marcikicnemking/Taricha) · 个人维护
 
-**本地运行的桌面工作室：整合工程、设计与媒体应用**
+**本地工程/设计/媒体应用整合桌面工作室**
 
-在用户自己电脑上运行的免费桌面应用，通过 Bridges 连接 74 个应用（如 Blender、FreeCAD、KiCad、QGIS、Krita、VS Code），在同一工作区内并排展示真实窗口并同步文件改动；提供带单位与 116 种材料的公式表、17 个领域的技能包、文件浏览器/时间线/源码管理。可选 AI 助手使用本地模型或用户自备 key，且不点击不改动。安装提供 macOS/Linux 的 shell 脚本与 Windows PowerShell 脚本，应用未签名会触发系统警告。
+用 Rust/Tauri 构建的免费桌面工作室，将 74 个工程、设计与媒体应用（Blender、FreeCAD、KiCad、QGIS、VS Code 等）通过桥接链接到同一工作区：内嵌窗口并排、跨应用文件连接、带单位与材料库的公式表、17 领域技能包、文件管理器与时间线。内置 AI 助手，可用本地免费模型（如 Ollama）或自备 API key，且任何改动需用户点击确认。提供 Windows/macOS 安装包与脚本安装。
 
 ## 筛选速览
 
@@ -20,16 +20,16 @@
 
 ## 能力要点
 
-- Bridges 连接 74 个应用并在工作区内并排窗口
-- 应用间文件改动互通（Connections）
-- 带单位与 116 种材料的共享公式表与 17 个领域技能包
-- AI 助手支持本地模型或自备 API key，需确认后才执行
+- 通过桥接链接 74 个应用：Blender、FreeCAD、KiCad、QGIS 等
+- 一个工作区内嵌真实应用窗口（Windows）
+- AI 助手可用本地免费模型或自备 API key，改动需用户确认
+- 公式表含 116 种材料与单位，17 个领域技能包
 
 ## 适用场景
 
-- 在同一工作区内并排使用 CAD、GIS、三维与设计工具
-- 在多个工程/设计应用之间同步保存与改动
-- 本地运行 AI 助手辅助工作而不上传数据
+- 在同一工作区中并排使用 CAD、电子、仿真与设计工具
+- 跨应用同步文件内容变更
+- 用本地模型驱动的 AI 助手辅助工程与设计工作
 
 ## 场景标签
 
@@ -37,7 +37,7 @@
 
 ## 证据(README 行号)
 
-> L22: |**Bridges**|Links 74 apps, such as Blender, FreeCAD, KiCad, QGIS, Krita and VS Code|
+> L22: |**Bridges**|Links 74 apps and tools, such as Blender, FreeCAD and KiCad: the whole list|
 > L27: |**AI assistant**|With a free model on your computer, or your own key. It changes nothing without your click|
 
 ## 星数曲线
@@ -54,4 +54,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-26 · 置信度 high · 依据 README sha `a28b5e90694f` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-29 · 置信度 high · 依据 README sha `bc24dfdf7c51` · [字段定义](../../DATASET.md)*

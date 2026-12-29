@@ -2,9 +2,9 @@
 
 ⭐ 15 · MIT · 推送 2026-11-03 · [GitHub](https://github.com/ai-infra-curriculum/ai-infra-architect-learning) · 组织维护
 
-**AI 基础设施架构师免费课程（10 模块 5 项目，600 小时）**
+**面向资深工程师的企业级 AI 基础设施架构师课程（600 学时）**
 
-AI Career Curriculum 生态的 Level 3 学习仓库，面向具备 5-8 年经验的资深 AI/ML 基础设施工程师，培养企业级 AI 架构师能力。内容含 10 个模块（TOGAF 企业架构、多云/混合架构、安全合规、FinOps、高可用/DR、MLOps 平台、数据架构、LLM 与 RAG 平台、架构沟通、新兴技术）与 5 个实践项目，合计约 600 小时。以课程文档与项目作业形式提供，通过 git clone 获取，建议准备 AWS/GCP/Azure 云账号与 Kubernetes 集群等工具。
+AI Career Curriculum 生态中的第 3 级（Architect 级）学习仓库，MIT 许可。内容为 10 个模块共 600 学时与 5 个项目共 425 学时，覆盖企业架构（TOGAF）、多云与混合部署、安全合规（GDPR/HIPAA/SOC2）、FinOps、高可用与容灾、MLOps 平台、数据架构、LLM 平台与 RAG 架构及沟通领导力。前提条件要求完成高级工程师级或 5-8 年相关经验。学习方式为阅读模块、完成项目、参加测评；需要自备 AWS/GCP/Azure 账号与 Kubernetes 集群等工具。
 
 ## 筛选速览
 
@@ -20,16 +20,16 @@ AI Career Curriculum 生态的 Level 3 学习仓库，面向具备 5-8 年经验
 
 ## 能力要点
 
-- 10 个模块覆盖企业架构、多云、安全合规、FinOps、MLOps、LLM/RAG 等主题
-- 5 个实践项目（合计 425 小时）产出架构文档、ADR 与治理框架
-- 明确先修要求：5-8 年资深工程师经验、高级 Kubernetes、CUDA、分布式训练
-- MIT 许可，属免费开源 AI Career Curriculum 生态
+- 10 个模块与 5 个项目，总时长 600 学时，含课程路线图
+- 模块覆盖 TOGAF 企业架构、多云、安全合规、FinOps、HA/DR、MLOps、LLM/RAG 平台架构
+- 提供环境搭建指引（git clone、云账号、Kubernetes 集群、架构绘图工具）
+- 通过 GitHub Discussions、Issues、Slack/Discord 提供社区支持
 
 ## 适用场景
 
-- 资深 AI 基础设施工程师向架构师方向进阶学习
-- 系统学习企业级 AI 平台与多云架构设计方法
-- 通过 5 个项目构建架构作品集
+- 按路线图系统学习企业级 AI 基础设施架构技能
+- 准备 AI 基础设施架构师岗位所需的架构设计与治理知识
+- 通过 5 个实战项目构建架构作品集
 
 ## 场景标签
 
@@ -37,8 +37,10 @@ AI Career Curriculum 生态的 Level 3 学习仓库，面向具备 5-8 年经验
 
 ## 证据(README 行号)
 
+> L1: # AI Infrastructure Architect - Learning Repository
 > L13: Welcome to the **AI Infrastructure Architect Learning Repository**! This comprehensive curriculum is designed to de
 > L54: ├── lessons/                 # 10 comprehensive modules
+> L64: ### Module Overview (10 modules)
 
 ## 星数曲线
 
@@ -54,4 +56,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-10-31 · 置信度 high · 依据 README sha `c3ee2072bbaa` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-29 · 置信度 high · 依据 README sha `92cfb08cdcca` · [字段定义](../../DATASET.md)*

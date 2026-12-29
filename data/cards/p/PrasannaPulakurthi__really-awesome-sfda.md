@@ -2,9 +2,9 @@
 
 ⭐ 15 · Python · NOASSERTION · 推送 2026-12-18 · [GitHub](https://github.com/PrasannaPulakurthi/really-awesome-sfda) · 个人维护
 
-**面向研究者的源Free域适应论文清单：收录论文/代码/基准**
+**面向研究者的源自由域适应论文清单（含代码与基准）**
 
-收录 Source-Free Domain Adaptation 及相邻方向（test-time adaptation、open-set、持续与联邦设定）的论文列表，按时间倒序排列并标注会议与年份，存在代码的条目附链接。每条引用经 arXiv、Crossref 及 CVF/PMLR/NeurIPS/AAAI/IJCAI 会议记录机器核验，未通过核验的条目标记为 unverified。覆盖图像分类、目标检测、语义分割等应用场景。
+一份按时间倒序组织、覆盖源自由域适应（SFDA）及其邻近方向（测试时适应、开集与持续变体、联邦设定）的论文清单。每条引用经机器校验：pull request 将条目标识符与 arXiv、Crossref 及 CVF、PMLR、NeurIPS、AAAI、IJCAI 等出版方记录比对，校验会议、年份与代码链接，无法确认的条目标记为 unverified。条目标注会议与年份，存在代码的论文附链接，内容分类涵盖综述理论、图像分类等应用。
 
 ## 筛选速览
 
@@ -20,16 +20,16 @@
 
 ## 能力要点
 
-- 引用逐条对照出版方记录机器核验，venue/年份/代码链接不匹配即标记 unverified
-- 覆盖 SFDA 及 test-time adaptation、open-set、持续与联邦等相邻变体
-- 论文按时间倒序排列，标注 venue 与年份，有代码的条目附链接
-- 按应用（分类/检测/分割）与综述/理论分节组织
+- 覆盖 SFDA 及测试时适应、开集/持续、联邦等邻近变体
+- 每条引用经 arXiv/Crossref/出版方记录机器验证
+- 条目标注会议与年份，并链接可用代码
+- License 采用 CC0-1.0，接受 PR 贡献
 
 ## 适用场景
 
-- 调研源Free域适应方向的最新论文与代码实现
-- 为新研究寻找 SFDA 基线方法与数据集线索
-- 跟踪 test-time adaptation 等相邻方向进展
+- 查找源自由域适应方向的最新论文与代码实现
+- 调研测试时适应与域泛化的相关工作
+- 为论文相关工作章节检索按会议年份组织的文献
 
 ## 场景标签
 
@@ -39,7 +39,7 @@
 
 > L8: **Source-free domain adaptation** adapts a model to a new domain using only the
 > L14: **Every citation here is machine-verified.** Each pull request resolves the
-> L22: Papers are listed newest first, tagged with venue and year, and linked to code
+> L27: ## Surveys & Theory
 
 ## 星数曲线
 
@@ -55,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-11-18 · 置信度 high · 依据 README sha `d0af2648f551` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-29 · 置信度 high · 依据 README sha `5516c3b3b958` · [字段定义](../../DATASET.md)*

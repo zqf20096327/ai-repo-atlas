@@ -2,9 +2,9 @@
 
 ⭐ 15 · JavaScript · MIT · 推送 2026-12-11 · [GitHub](https://github.com/Merziller/heyang-pan-workbench) · [官网](https://github.com/Merziller/heyang-pan-workbench/releases/tag/v1.0.0) · 个人维护 · 中文 README
 
-**网盘资源聚合换链工作台：为多网盘用户提供搜源、加工与AI Agent调度**
+**多网盘聚合换链与洗白加工的 AI Agent 工作台**
 
-基于纯原生 Node.js（零第三方运行时依赖）的多网盘资源聚合工作台：支持多源并发搜盘、扫码登录加号池、云端转存换链、本地文件清洗加工上传、上传校验后自动删源腾空间的循环流水线，以及 8+1 号池 SWRR 调度与容量熔断。内置 AI Agent 驾驶舱（38 工具），默认直连本机 Magpie 端点，亦支持任意 OpenAI 兼容 BYOK 模型。提供 Windows 绿色版、源码与 Docker 三种启动方式，可部署于本机、笔记本、云服务器与 NAS。
+纯原生 Node.js（零第三方依赖，Node>=22.13）的多网盘工作台：聚合搜索源、扫码登录加号池、8+1 号池 SWRR 自动换链、本地文件清洗上传与传后删源腾空间。AI 部分包括 38 工具的 Agent 驾驶舱（SSE 展示工具调用、用户锁模）与 `auto_monetize_pipeline` 流水线。提供三壳多宿主接入（DSH / Antigravity MCP Apps / Claude Code 等），Windows 绿色版内置 Node/FFmpeg/rclone，支持 Docker 部署到云服务器与 NAS。
 
 ## 筛选速览
 
@@ -20,26 +20,26 @@
 
 ## 能力要点
 
-- 6 大国内网盘 HTTP 直传/转存/换链与 12+ 网盘免登录测活
-- 扫码登录自动提取凭据并 AES-256-GCM 加密入库
-- 上传校验 100% 通过后自动删源的四道防误删铁律
-- AI Agent 驾驶舱 38 工具，SSE 全链条透明展示
+- 7 盘扫码登录与 8+1 号池 SWRR 调度换链，12+ 网盘免登录测活
+- 通道双分：云端零占盘转存换链 / 本地洗白上传并校验后删源腾空间
+- 38 工具 AI Agent 驾驶舱与 DSH 28 工具 / MCP 35 工具多宿主接入
+- Win64 免安装绿色版（内置 Node、FFmpeg、rclone、零黑窗启动器）
 
 ## 适用场景
 
-- 把外部搜索源的分享链接批量换为自有账号的链接
-- 旧笔记本挂机做 24 小时上传加工节点并循环腾空间
-- 在 NAS 上自动监听热文件夹加工并上传网盘
-- 通过 MCP 客户端对话方式调度网盘号池操作
+- 把外部分享链接批量转存到自有多个网盘账号并换链
+- 用旧笔记本/NAS 挂机，边下载边上传网盘并自动删本地源腾空间
+- 在 DSH 或 Claude Code 等宿主里用自然语言操作网盘号池
 
 ## 场景标签
 
-`工作流自动化` · 领域:效率与自动化
+`Agent 框架` `工作流自动化` · 领域:Agent 开发
 
 ## 证据(README 行号)
 
 > L3: > **一套零第三方运行时依赖的纯原生 Node.js 多网盘资源聚合、洗白加工、8+1 号池自动换链与真 AI Agent 领航工作台。**
-> L91: 6. **真 AI Agent 领航驾驶舱（38 工具含 `auto_monetize_pipeline`）+ 50GB 双模跨盘 + 12 层递归检索**
+> L94: 6. **真 AI Agent 领航驾驶舱（38 工具 · 严格用户锁模）+ 50GB 双模与自有网盘跨盘转存 + 12 层递归检索**
+> L76: 1. **全品类多网盘资源聚合进货 & 商用合规守门员（通道 1 · 零占盘）**
 
 ## 星数曲线
 
@@ -55,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-06 · 置信度 high · 依据 README sha `e34c0029feaa` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-29 · 置信度 mid · 依据 README sha `746e427bec97` · [字段定义](../../DATASET.md)*

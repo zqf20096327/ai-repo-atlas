@@ -2,9 +2,9 @@
 
 ⭐ 14 · Java · Apache-2.0 · 推送 2026-12-27 · [GitHub](https://github.com/shravan606756/ASTra) · 个人维护
 
-**Java 代码库 AST 解析+语义索引问答服务，自然语言查代码**
+**为大规模 Java 代码库提供内存受限 AST 索引与混合图检索**
 
-基于 Spring Boot 的 REST 服务：用 JavaParser 在 AST 层解析 Java 代码库，按类/方法边界切块，经 Ollama 生成向量存入 PostgreSQL/pgvector，查询时做 ANN 检索并交给 LLM 产出带精确类/文件/行号引用的回答。提供 9 种查询命令（class/method/architecture/workflow/dependencies 等）、内置检索质量基准端点和 Windows 原生 CLI 伴侣。面向需要理解陌生大型 Java 代码库的开发者；限 Java 语言、需本地 Ollama 与 Groq API key。
+面向大型多模块 Java 仓库的代码检索系统：摄入管线按 AST 感知分块，通过堆压力背压控制内存占用，并独立构建图索引；检索端融合向量、BM25 与图三种方式，按仓库规模自适应调整。向量嵌入由本地 Ollama（nomic-embed-text）生成，存储于 PostgreSQL + pgvector，LLM 对话补全使用 Groq 或 OpenAI API key。以 Spring Boot 后端（REST API、Swagger UI）加交互式 CLI shell 形式提供，README 称已在 Ghidra 代码库上端到端验证，单机运行、无需分布式基础设施。
 
 ## 筛选速览
 
@@ -20,26 +20,25 @@
 
 ## 能力要点
 
-- AST 级解析与符号表解析，保留类层级与交叉引用
-- pgvector 向量检索 + LLM 回答，附精确源码引用
-- 多线程自适应批处理索引（示例代码库 1,700+ 类约 7.5 分钟）
-- 内置检索质量基准：准确率与延迟指标可自行复现
+- 内存受限摄入：AST 感知分块 + 堆压力背压
+- 向量、BM25、图三种检索方式混合并按仓库规模自适应
+- 本地 Ollama 生成嵌入，pgvector 存储向量
+- 提供 REST API（含 Swagger UI/OpenAPI）与交互式 CLI shell
 
 ## 适用场景
 
-- 接手陌生 Java 项目时用自然语言追问类、方法与架构
-- 追踪某方法的所有调用方或端到端工作流
-- 对已索引仓库运行检索质量基准验证效果
+- 在单机上索引和检索超大规模多模块 Java 代码库
+- 在受限内存环境下替代高内存占用的 AST/图索引方案
+- 通过 CLI 交互式 shell 或 API 查询代码结构与意图
 
 ## 场景标签
 
-`RAG` `语义搜索` · 领域:知识与检索
+`RAG` · 领域:知识与检索
 
 ## 证据(README 行号)
 
-> L17: ASTra parses Java codebases at the AST level and turns them into a searchable, semantic index you can query in plai
-> L71: |`POST`|`/api/v1/chat`|Ask a natural-language question and get a grounded, source-referenced answer|
-> L114: - **Natural language Q&A** - Top-K retrieved code context feeds an LLM under a strict token budget, with provider 
+> L5:  Memory-bounded AST indexing and hybrid graph retrieval for large, multi-module Java repositories.
+> L17: **ASTra takes a different approach.** A scale-adaptive, memory-bounded ingestion pipeline combines AST-aware chunki
 
 ## 星数曲线
 
@@ -55,4 +54,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-11-01 · 置信度 high · 依据 README sha `7cb8ba562baa` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-29 · 置信度 mid · 依据 README sha `2a7cc66de30a` · [字段定义](../../DATASET.md)*

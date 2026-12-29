@@ -1,10 +1,10 @@
 # anolilab/neore
 
-⭐ 15 · TypeScript · NOASSERTION · 推送 2026-12-27 · [GitHub](https://github.com/anolilab/neore) · 个人维护
+⭐ 15 · TypeScript · NOASSERTION · 推送 2026-12-27 · [GitHub](https://github.com/anolilab/neore) · 组织维护
 
-**多模型 AI 聊天应用：网页端+浏览器扩展，自托管部署**
+**面向个人用户的多模型聊天与本地代理审批应用**
 
-基于 TanStack Start（React 19）与 Lunora 后端（Cloudflare Workers，D1/R2/Durable Objects）的 AI 聊天应用，支持多模型对话、文档与图片处理，含浏览器扩展；文档解析、浏览器渲染、内容审核与嵌入由 Hono/Rust Workers 承担，多个 AI 供应商经 LLM gateway 路由。面向自托管开发者：需 Node.js 22.22、pnpm 12 与 Rust 工具链（首次构建 document-parser Worker），并需至少一个 AI 供应商 key。许可为 FSL-1.1-ALv2（source-available，非 OSI 开源），部署经 Alchemy 在 CI 中执行，本地部署仅限维护者。
+一个可部署在 Cloudflare Workers 上的聊天应用，支持 Web、桌面（Electron）、手机、浏览器扩展、消息平台（Telegram/Slack/Discord）、终端与公共 API 多端使用。用户可为每个会话选择 12 家厂商的模型并自带 API key；桌面端代理可读取共享文件夹、执行 shell 命令、调用 MCP 服务器，执行前需在本地窗口逐项审批，并支持手机端 Approve/Deny 推送。还提供定时/webhook 触发的自主运行、worktree 隔离、检查点恢复、知识库检索、内存与共享协作。从源码运行需 Node.js、pnpm 12 与 Rust 工具链，许可为 FSL-1.1-ALv2。
 
 ## 筛选速览
 
@@ -16,29 +16,31 @@
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |
 | 安装摩擦 | `low` | 无编译、无系统依赖或容器化 |
-| 成熟度 | — | 结构信号不足 |
+| 成熟度 | `idea` | |
 
 ## 能力要点
 
-- 多供应商模型路由，经自建 LLM gateway 接入
-- 文档/图片处理由 Hono 与 Rust Workers 服务承担
-- monorepo 结构，pnpm workspaces + vis 任务运行器
-- 含浏览器扩展（CRXJS + React）
+- 支持 12 家模型厂商，用户可添加自己的 API key
+- 本地代理执行 shell/MCP 前需审批，网页与服务器无法代答
+- 定时、webhook、网页变化等触发器驱动的自主代理会话
+- 聊天级 worktree 隔离、检查点回滚与跨设备续聊
 
 ## 适用场景
 
-- 自托管一个支持多模型的 AI 聊天服务
-- 在浏览器中通过扩展使用聊天功能
-- 在对话中处理文档与图片
+- 在统一界面管理多个厂商模型的日常对话
+- 让代理在本机文件夹中执行编码任务并逐条审批命令
+- 通过手机推送远程批准或拒绝代理的操作
+- 上传 PDF/DOCX 等文件作为回答时的检索知识库
 
 ## 场景标签
 
-`聊天机器人` · 领域:对话与助手
+`聊天机器人` `AI 助手` `编码 Agent` `RAG` · 领域:编码与开发
 
 ## 证据(README 行号)
 
-> L3: An AI chat application: multi-model conversations, tools, document and image
-> L113: - **AI**: Multiple providers routed through the LLM gateway
+> L5: A chat app for many AI models, with agents that can work on your own computer and ask before they act.
+> L34: Choose a model when you start a chat, and a different one for the next. Twelve makers are in the list, and you can 
+> L41: With the desktop app, the assistant can use the folders you share, run shell commands and call MCP servers on
 
 ## 星数曲线
 
@@ -54,4 +56,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-10-31 · 置信度 mid · 依据 README sha `a56ba7c68f2d` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-29 · 置信度 mid · 依据 README sha `b41d84e86c8a` · [字段定义](../../DATASET.md)*

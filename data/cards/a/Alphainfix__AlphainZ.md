@@ -2,9 +2,9 @@
 
 ⭐ 15 · TypeScript · AGPL-3.0 · 推送 2026-12-26 · [GitHub](https://github.com/Alphainfix/AlphainZ) · [官网](https://alphain.app/z/) · 个人维护 · 中文 README
 
-**Zotero 内的文献研究助手，用你自己的模型与 API key**
+**Zotero 内的文献研究助手：用自己的模型和 API key 问答与语义检索**
 
-Zotero 7 插件形态的研究助手：将库内 PDF 切分为段落并嵌入，支持云模型（Gemini/OpenAI）或本地 Ollama（EmbeddingGemma 2）嵌入，提供全文语义检索、图片语义检索、句级定位引用并跳转高亮、选中段落问答并把问答写入高亮批注、通过 OpenAlex 检索文献、MCP Server 供其他客户端访问库。模型直连供应商，无中间服务器；自带 6 篇合成论文加 249 篇真实库的检索基准数据。需 Zotero 7+，安装 .xpi 文件。
+以 Zotero 7 插件形式安装的文献研究助手。将库中 PDF 分段嵌入建立向量索引，支持全文与插图的语义检索、选中段落/图表后提问，答案以卡片形式存入高亮批注并随 Zotero 同步；可写入高亮、笔记与标签，经 OpenAlex 检索文献，并通过 MCP 服务器向 Claude Desktop 等客户端开放库检索。模型经用户自备 API key 直连提供商或经 Ollama 本地运行，无中间服务器与账号。前端部分 fork 自 Beaver。
 
 ## 筛选速览
 
@@ -20,27 +20,27 @@ Zotero 7 插件形态的研究助手：将库内 PDF 切分为段落并嵌入，
 
 ## 能力要点
 
-- 全文与图片的双语义检索，跨语言匹配（英文段落命中中文问题）
-- 答案句级定位，点击打开 PDF 并高亮，问答随高亮保存同步
-- 内置 DeepSeek/OpenRouter/Zhipu/Gemini/OpenAI/Ollama，兼容 OpenAI API 端点
-- MCP Server 以 stdio 服务供 Claude Desktop 等客户端检索文献库
+- 全文与插图的语义检索：PDF 分段嵌入，支持跨语言匹配（EmbeddingGemma 2 本地或 Gemini/OpenAI 云端）
+- 答案精确到句子引用，点击定位到 PDF 并高亮；答案保存在高亮批注中随设备同步
+- 内置 DeepSeek、OpenRouter、Zhipu、Gemini、OpenAI、Ollama，并可手动添加任意 OpenAI 兼容端点
+- MCP 服务器桥接：其他客户端可检索库、按描述找图、读论文与笔记
 
 ## 适用场景
 
-- 在自己的文献库中做跨语言语义检索
-- 阅读时选中段落提问并把答案留在高亮处
-- 在 MacBook 上本地嵌入索引而零成本
-- 让其他 agent 客户端检索我的 Zotero 库
+- 在自己的文献库里用语义搜索找相关段落和图表
+- 选中论文段落或表格直接提问，答案留存在高亮处
+- 让 AI 将高亮、笔记、标签写入 Zotero 并整理条目
+- 通过 MCP 让 Claude Desktop 等客户端检索我的文献库
 
 ## 场景标签
 
-`语义搜索` `科研工具` `文档问答` · 领域:知识与检索
+`语义搜索` `科研工具` · 领域:知识与检索
 
 ## 证据(README 行号)
 
 > L14: **Free and open source. Customize it your way.** AlphainZ is a research assistant inside Zotero. You chat
-> L110: Built in: DeepSeek, OpenRouter, Zhipu (BigModel), Google Gemini, OpenAI, and Ollama on your own computer.
-> L138: 1. Download the `.xpi` file from the latest release.
+> L27: - **A vector index of your full texts.** Every PDF is split into passages and embedded, either by a cloud
+> L114: Built in: DeepSeek, OpenRouter, Zhipu (BigModel), Google Gemini, OpenAI, and Ollama on your own computer.
 
 ## 星数曲线
 
@@ -56,4 +56,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-11-19 · 置信度 high · 依据 README sha `4fb8c31c2472` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-29 · 置信度 high · 依据 README sha `64cccda86ee9` · [字段定义](../../DATASET.md)*

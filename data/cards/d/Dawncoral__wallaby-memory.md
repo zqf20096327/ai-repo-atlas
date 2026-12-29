@@ -1,10 +1,10 @@
 # Dawncoral/wallaby-memory
 
-⭐ 15 · Python · Apache-2.0 · 推送 2026-12-27 · [GitHub](https://github.com/Dawncoral/wallaby-memory) · 个人维护 · 中文 README
+⭐ 15 · Python · Apache-2.0 · 推送 2026-12-27 · [GitHub](https://github.com/Dawncoral/wallaby-memory) · 组织维护 · 中文 README
 
-**为 AI 编码代理建立基于 Markdown 文件的长期记忆系统**
+**给 AI 编码 agent 的文件式长期记忆与项目索引系统**
 
-通过一条 init 命令为编码代理搭建文件化长期记忆：生成 MEMORY.md（事实/决策/规则）、NOW.md（进行中工作）、INDEX.md（项目地图），将 Memory MCP 服务器写入 Claude Code、Cursor、VS Code、Codex、Gemini CLI 等 13+ 客户端的项目级配置。附零依赖治理 CLI，提供 doctor 健康检查、weekly reconcile 审计、变更传导（route/verify）、前提检查与矛盾历史。健康检查离线运行，无需模型与 API key；README 报告 LongMemEval-S 上 96.0% 的自测成绩。
+一条 init 命令为 AI 编码 agent 搭建基于 Markdown 文件的长期记忆：MEMORY.md 存事实与决策、NOW.md 存进行中工作、INDEX.md 作项目地图，每条事实带日期与来源。同时把 Memory MCP server 写入检测到的各客户端项目级配置，附带零依赖治理 CLI 做 doctor 健康检查、每周对账与前提校验。读取端按词匹配而非嵌入，规则靠指令约束、检查事后执行；每仓库信任校验，仅基准套件调用模型。
 
 ## 筛选速览
 
@@ -16,30 +16,29 @@
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |
 | 安装摩擦 | `low` | 无编译、无系统依赖或容器化 |
-| 成熟度 | — | 结构信号不足 |
+| 成熟度 | `idea` | |
 
 ## 能力要点
 
-- 一条 uvx/npx init 命令同时创建记忆文件、MCP 服务器与各客户端项目配置
-- doctor/reconcile 等检查离线运行，无模型、无 API key、无网络
-- 信任建立模式：前两周新记忆先提议、经批准后写入
-- 治理 CLI 提供变更传导、前提检查、追加式矛盾历史与影响回执
+- MEMORY.md/NOW.md/INDEX.md 三文件记忆结构，事实带日期与来源
+- 一条命令写入 13+ 客户端的项目级 MCP 配置
+- doctor/健康检查/每周对账离线运行，无需 API key
+- LongMemEval-S 500 题读取端基准，附原始文件可复现
 
 ## 适用场景
 
-- 让编码代理跨会话记住项目决策、规则与当前进度
-- 多客户端（Claude Code + Cursor 等）共用一套统一记忆源
-- 用 agent 可执行检查替代口头交接，管理记忆文件的漂移与过期
+- 让编码 agent 跨会话记住项目决策与规则，不再重复交代
+- 新会话直接查询历史决策及其来源条目
+- 每周自动体检项目根目录杂物与索引漂移
 
 ## 场景标签
 
-`Agent 记忆` `编码 Agent` · 领域:Agent 开发
+`Agent 记忆` · 领域:Agent 开发
 
 ## 证据(README 行号)
 
 > L3: **AI remembers, you find.** Long-term memory for your coding agent in plain Markdown files, and a map of the project
-> L17: - **One server in every client the project uses**: Claude Code, Cursor, VS Code, Codex, Gemini CLI and eight more, 
-> L18: - **Checks that need no model**: `doctor`, the health check and the weekly reconcile run offline, with no API key.
+> L20: - **One server in every client the project uses**: Claude Code, Cursor, VS Code, Codex, Gemini CLI and eight more, 
 
 ## 星数曲线
 
@@ -55,4 +54,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-11 · 置信度 high · 依据 README sha `021939b1b8d8` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-29 · 置信度 high · 依据 README sha `3360a016c7a8` · [字段定义](../../DATASET.md)*

@@ -2,9 +2,9 @@
 
 ⭐ 14 · Rust · Apache-2.0 · 推送 2026-12-26 · [GitHub](https://github.com/hibuka-labs/phi-agent) · [官网](https://docs.phiagent.dev) · 组织维护
 
-**Rust AI Agent 运行时框架：自带编排/会话/流式，工具由用户定义**
+**Rust AI Agent 框架：提供运行时与编排，工具由开发者自备**
 
-以三个 crate 组成的 Rust AI Agent 框架：agent-base 提供运行时内核（LLM 客户端、Tool trait、事件流），agent-works 提供 MCP/Skills 等工具箱，phi-agent 提供完整框架与 CLI。产品本身不携带任何应用工具（无搜索/数据库/代码执行），文件 I/O、shell、子代理等内核工具经 feature flags 按需启用，file 与 MCP 默认开启。每次 LLM 调用与工具执行记录为 JSONL，会话可快照。经 cargo 安装为单一二进制，含 REPL 模式。
+以 Rust crate 形式分发的 Agent 运行时框架，内置 agent loop、会话管理、流式事件、工具路由与审批钩子，本身不带任何应用工具，文件工具与 MCP 默认开启，shell、多 Agent、浏览器等经 feature flag 按需启用；每次 LLM 调用与工具执行记录为 JSONL，支持会话快照。编译为单一二进制，提供 CLI 与 REPL 模式，基于 agent-base 与 agent-works 两个 crate 构建。
 
 ## 筛选速览
 
@@ -20,16 +20,17 @@
 
 ## 能力要点
 
-- 三 crate 生态：agent-base 内核 / agent-works 工具箱 / phi-agent 完整框架
-- 零应用工具设计，内核工具经 feature flags 按需启用（file、MCP 默认开启）
-- MCP 协议支持与多代理编排（multi-agent 为 opt-in）
-- 全步骤 JSONL 审计记录与会话快照
+- 零内置应用工具，工具集由用户自定义，内核工具经 feature flag 选择启用
+- 每次 LLM 调用与工具执行记录 JSONL，会话可快照、可追溯
+- 编译为单一二进制，提供 CLI 与 REPL 模式
+- 生态分三个 crate：agent-base（内核）、agent-works（MCP/Skills）、phi-agent（完整框架）
 
 ## 适用场景
 
-- 在 Rust 项目中构建自带工具集的 LLM Agent
-- 需要可审计、可回放会话的 agent 部署
-- 通过 CLI/REPL 快速运行单二进制 agent
+- 用 Rust 构建带自定义工具的 AI Agent 应用
+- 通过 MCP 协议接入外部工具服务器
+- 以单二进制 CLI/REPL 形式在本地运行 Agent
+- 需要审计每步 LLM 调用与工具执行的场景
 
 ## 场景标签
 
@@ -38,8 +39,7 @@
 ## 证据(README 行号)
 
 > L13: Rust AI Agent runtime framework — orchestration, sessions, streaming all built-in. You only define tools, prompts, 
-> L15: > **phi-agent ships with zero application tools.** No web search, no database connector, no code executor — just a 
-> L23: |`agent-base`|Crates.io|Lightweight runtime kernel — LLM clients, Tool trait, event stream|
+> L63: **Your domain, your rules.** Agent loop, session management, streaming events, tool routing, approval hooks — the f
 
 ## 星数曲线
 
@@ -55,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-10-31 · 置信度 mid · 依据 README sha `da1588e7ec01` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-29 · 置信度 mid · 依据 README sha `741581bae2c3` · [字段定义](../../DATASET.md)*

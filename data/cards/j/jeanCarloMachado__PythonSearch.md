@@ -2,9 +2,9 @@
 
 ⭐ 14 · Python · Apache-2.0 · 推送 2026-12-27 · [GitHub](https://github.com/jeanCarloMachado/PythonSearch) · 个人维护
 
-**以 Python 代码存储条目的开发者生产力搜索引擎**
+**个人启动器：以 Python 代码存储并秒级检索链接、命令、代码片段与文件**
 
-用 Python 字典收集命令、脚本、提示词、代码片段、URL 和文件等条目，通过终端 UI 或全局快捷键检索并执行，条目本身是代码因此可重构、复用和自动化。提供主 CLI（python_search 等一系列控制台脚本）和第二个前端：Rust 编写的 Spotlight 风格原生启动器 ps_ui，由常驻守护进程在内存中做模糊匹配与排序（约 0.1–2 ms），运行条目仍通过 run_key 调用 Python。支持 macOS 与 Linux，pip 安装主功能，Rust 前端需 cargo 1.82+ 自行构建。
+一个面向个人生产力工具链的启动器与搜索引擎：把链接、命令、脚本、提示词、代码片段和文件作为 Python 字典条目存储，借助 git 保存历史，可像普通代码一样重构和复用。检索由 Rust 编写的原生窗口完成，结合模糊匹配、BM25 与使用频率/新近度排序，1 万条目检索在毫秒级；条目可绑定全局快捷键。条目运行逻辑留在 Python 侧，通过 pip 安装包并需克隆仓库、以 Rust 1.82+ 工具链构建 UI 二进制，支持 macOS 与 Linux。
 
 ## 筛选速览
 
@@ -20,25 +20,26 @@
 
 ## 能力要点
 
-- 条目以 Python 字典存储，可检索、执行、重构与自动化
-- Rust 原生启动器 ps_ui：常驻守护进程、内存内模糊匹配与排序
-- 条目可绑定全局快捷键（macOS/GNOME/XFCE 统一定义）
-- pip 安装附带约 14 个控制台脚本（CLI、剪贴板、通知、浏览器等）
+- 条目以 Python 字典+git 历史形式存储，可重构、复用与生成
+- 模糊匹配+BM25+使用频率/新近度组合排序，检索毫秒级
+- Rust 原生窗口（ps_ui 启动器、register_new_rust 注册表单）
+- 任意条目可定义全局快捷键，兼容 Karabiner/GNOME/XFCE
 
 ## 适用场景
 
-- 把常用命令、脚本和提示词集中管理并快速检索执行
-- 通过全局快捷键直接打开 URL 或运行条目
-- 像 Spotlight 一样用原生启动器快速调起工作流
+- 用几个按键快速查找并运行链接、命令和代码片段
+- 把剪贴板内容一键登记为可复用的启动条目
+- 将日常生产力动作沉淀为带 git 历史的代码库
 
 ## 场景标签
 
- · 领域:开发者工具/桌面效率
+ · 领域:生产力工具/桌面启动器
 
 ## 证据(README 行号)
 
-> L3: Python search is a minimal search engine writting in python for developers productivity.
-> L74: A resident daemon holds the entries in memory and ranks them in-process, so searching never starts
+> L3: **A search engine for your links, commands, snippets and files, stored as Python code.**
+> L31: The windows are native and written in Rust, so they open fast. Your entries and everything they run
+> L36: Shown at the top of this page. `ps_ui` keeps all entries in memory and ranks them as you type,
 
 ## 星数曲线
 
@@ -54,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-10-31 · 置信度 low · 依据 README sha `23c0ca93926a` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-29 · 置信度 high · 依据 README sha `b54491f02e2a` · [字段定义](../../DATASET.md)*

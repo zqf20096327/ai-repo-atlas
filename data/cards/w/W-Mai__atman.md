@@ -2,9 +2,9 @@
 
 ⭐ 15 · Rust · Apache-2.0 · 推送 2026-12-18 · [GitHub](https://github.com/W-Mai/atman) · [官网](https://atman.run) · 个人维护
 
-**为开发者提供流驱动的 AI 编码 Agent 运行时与 .at 工作流 DSL**
+**给开发者的流驱动 AI 编码 agent 运行时与 .at DSL**
 
-atman 是一个以 Rust 编写的终端 TUI 应用与运行时，用户用 .at DSL 编写编码 agent 工作流，将 LLM 调用、工具、审批与子 agent 编排为可复现的流；每次运行产生可回放、审计与监控的类型化事件轨迹。提供持久化 Session/Flow 实例、浮动窗口、快速提问、项目会话管理、历史恢复与分支等 TUI 功能，并通过 daemon 与回环 RPC 支持后台执行与跨主机会话转移。API key 经环境变量或 config.toml 配置。
+atman 将编码 agent 工作流写成 .at DSL 流程，由运行时编排 LLM 调用、工具、审批与子 agent，每次运行输出可回放、审计的类型化事件轨迹。提供 TUI 终端界面（浮动窗口、Quick Ask、推理强度选择）、守护进程模式与本地 Web 工作台（项目/会话管理、审批、日志、回退分支）。安装方式含 shell 安装脚本、Homebrew 与 Cargo，MIT/Apache-2.0 双许可，要求 Rust 1.85+。
 
 ## 筛选速览
 
@@ -20,17 +20,16 @@ atman 是一个以 Rust 编写的终端 TUI 应用与运行时，用户用 .at D
 
 ## 能力要点
 
-- .at DSL 编排 LLM 调用、工具、审批与子 agent，Turing-complete
-- 每次运行生成可回放与审计的类型化事件轨迹
-- macOS/Linux/Windows 一行 shell 安装，支持 Homebrew 与 Cargo 安装
-- 持久化 Session/Flow、分支保留、历史索引恢复与 daemon 后台执行
+- .at DSL 编排 LLM 调用、工具、审批与子 agent，LLM 仅是其中一个节点
+- 每次运行生成类型化事件轨迹，可回放、审计与监控
+- TUI 支持多浮动窗口、Quick Ask 与会话级模型/推理/权限设置
+- 守护进程与本地 Web 工作台支持会话迁移、审批与执行恢复
 
 ## 适用场景
 
-- 用确定性工作流替代单一聊天式 agent 决策
-- 需要回放与审计每次 agent 运行轨迹的团队
-- 在终端中管理多项目多会话的编码 agent 任务
-- 在 daemon 上后台运行并跨主机转移会话
+- 用确定性流程替代单一聊天式编码 agent
+- 需要可回放、可审计轨迹的 agent 工作流开发
+- 在终端与 Web 工作台间管理多个编码会话
 
 ## 场景标签
 
@@ -39,7 +38,7 @@ atman 是一个以 Rust 编写的终端 TUI 应用与运行时，用户用 .at D
 ## 证据(README 行号)
 
 > L47: `atman` turns coding-agent workflows into reproducible flows written in the `.at` language — atman's own DSL for wi
-> L49: The managed agent template lives at `examples/agent.at`. It demonstrates a bounded recursive loop around `llm.call`
+> L49: `examples/agent.at` is a standalone example of the managed agent loop. It demonstrates `llm.call`, session context,
 
 ## 星数曲线
 
@@ -55,4 +54,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-11-18 · 置信度 high · 依据 README sha `581e410d451e` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-29 · 置信度 high · 依据 README sha `1a9e1b43b6fa` · [字段定义](../../DATASET.md)*

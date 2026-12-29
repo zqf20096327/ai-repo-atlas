@@ -2,9 +2,9 @@
 
 ⭐ 14 · Python · CC0-1.0 · 推送 2026-12-11 · [GitHub](https://github.com/OliverHennhoefer/awesome-ts-anomaly-detection-datasets) · [官网](https://oliverhennhoefer.github.io/awesome-ts-anomaly-detection-datasets/) · 个人维护
 
-**时间序列异常检测公开数据集策展清单**
+**时间序列异常检测数据集策展清单（65 条，含基准缺陷标注）**
 
-由个人维护的 awesome 类清单，收录面向时间序列异常检测、事件检测与故障检测的可公开获取或研究可申请的数据集。按单变量与多变量组织，条目覆盖 Yahoo S5、NASA SMAP/MSL、ESA-ADB、SWaT/WADI、风电 SCADA、水网攻击等约 30 个来源，逐条给出获取方式（Zenodo/UCI/GitHub/申请）、领域与关联论文。清单专设基准质量章节，采用 Wu and Keogh 的四项筛查标准，对存在已知问题的数据集附 Benchmark caveat 说明限制。清单本身不提供代码或安装，仅链接外部资源。
+面向时间序列异常检测研究的公开与研究可及数据集清单，覆盖单变量、多变量、基准集合与相关领域四类共 65 个条目。每个条目标注领域、模态、异常来源（Real/Induced/Synthetic 等）、获取方式与 Benchmark caveat；另设基准质量章节，引述 Wu 与 Keogh 的四条筛查标准及点调整 F1 膨胀等评估方法论问题，并配套文档站点提供逐数据集详情页。
 
 ## 筛选速览
 
@@ -12,7 +12,7 @@
 |---|---|---|
 | AI 角色 | `ai-knowledge` | 知识聚合/清单类 |
 | 许可风险 | `viral` | CC0-1.0 |
-| 部署形态 | `None` |  |
+| 部署形态 | `library` | 以包/库形式分发 |
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |
 | 安装摩擦 | `low` | 无编译、无系统依赖或容器化 |
@@ -20,16 +20,16 @@
 
 ## 能力要点
 
-- 收录单变量与多变量两类时间序列异常检测数据集
-- 每个条目标注获取方式、领域与关联论文
-- 专设基准质量章节，引用 Wu and Keogh 四项筛查标准
-- 对有已知缺陷的数据集附 Benchmark caveat
+- 65 个数据集/基准套件按领域、模态、异常来源、访问方式索引
+- 为存在已知问题的条目标注 Benchmark caveat
+- 记录点调整 F1 膨胀、单变量主导等评估方法论陷阱
+- 配套文档站点提供来源、标签、格式、引用与数据预览
 
 ## 适用场景
 
-- 为异常检测模型寻找可获取的公开数据集
-- 评估常用基准数据集的标签与质量风险
-- 按领域（工业控制、卫星遥测、水网、IoT）定位数据
+- 为异常检测研究挑选合适的数据集
+- 评估常用基准的标签质量与适用性
+- 了解各数据集的获取途径与许可限制
 
 ## 场景标签
 
@@ -38,7 +38,7 @@
 ## 证据(README 行号)
 
 > L3: A curated list of public and research-accessible datasets for time-series anomaly detection, event detection, fault 
-> L14: Dataset availability and benchmark suitability are different questions. Four useful screening criteria identified b
+> L10: > **Benchmark quality matters.** Widely used time-series anomaly datasets can contain trivial anomalies, unrealisti
 
 ## 星数曲线
 
@@ -54,4 +54,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-11-01 · 置信度 high · 依据 README sha `3d84675a2da2` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-29 · 置信度 mid · 依据 README sha `e2f8e9bed76f` · [字段定义](../../DATASET.md)*

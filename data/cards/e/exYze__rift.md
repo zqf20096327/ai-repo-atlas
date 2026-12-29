@@ -2,9 +2,9 @@
 
 ⭐ 14 · Rust · NOASSERTION · 推送 2026-12-25 · [GitHub](https://github.com/exYze/rift) · 个人维护
 
-**为本地模型打造的 Rust 终端编码 agent，单二进制无 Node/Python**
+**面向本地模型的 Rust 终端编程 agent**
 
-以 Rust 编写的终端 TUI 编码 agent，将 Ollama 原生 /api/chat 协议与 OpenAI 兼容服务器（vLLM、LM Studio、llama.cpp）作为一等接入目标，云厂商（Anthropic、OpenAI、OpenRouter）为可选项。面向开发者，提供 diff 应用、上下文压缩、工具调用恢复、LSP 诊断回注、插件与 MCP 扩展、GitHub Actions 集成、VS Code 扩展与 Tauri 桌面壳。限制：面向本地模型场景设计，README 未提及 Windows 之外的静态链接细节以外的运行环境要求。
+以 Rust 编写的终端编程 agent，单一约 14MB 二进制，不依赖 Node 或 Python。优先对接本地模型运行时（Ollama 原生 API 与 OpenAI 兼容服务器），云提供商可选。针对本地模型的滚动流式 UX、上下文膨胀、工具调用脆弱性提供机制，并支持并行探索、MCP 接入、插件、LSP 诊断、GitHub Actions 集成、VS Code 扩展与桌面应用。提供 Homebrew、脚本、scoop、cargo 源码及预编译二进制多种安装方式。
 
 ## 筛选速览
 
@@ -20,16 +20,17 @@
 
 ## 能力要点
 
-- 单文件 ~14MB 二进制，无需 Node 或 Python 运行时
-- 针对本地模型的三项机制：滚动流式 UX、num_ctx 显式上下文控制与两段式压缩、原生 /api/chat 工具调用恢复
-- WarpDrive 在隔离 git worktree 中并行运行多个 agent 并合并 diff
-- 通过 /mcp add 接入 stdio 与远程 streamable-HTTP MCP 服务器
+- 单一 Rust 二进制，无 Node/Python 依赖，支持 macOS/Linux/Windows 预编译产物
+- Ollama 原生 /api/chat 协议与 OpenAI 兼容服务器（vLLM、LM Studio、llama.cpp）作为一等目标
+- WarpDrive 在隔离 git worktree 中并行运行 agent 并合并差异
+- 支持 MCP 服务器接入与让 agent 自建 skill/MCP 扩展
 
 ## 适用场景
 
-- 在本地机器上用 Ollama/vLLM 模型进行终端内的代码修改与验证
-- 让多个本地模型在同一任务上竞赛并合并最优 diff
-- 通过自托管 GitHub Actions workflow 以 /rift 评论触发 issue/PR 任务处理
+- 在终端里用本地模型完成修 bug、改代码、验证的任务
+- 在自托管模型服务器上以 headless 方式处理 issue/PR
+- 多模型并行竞速选优并合并结果
+- 在 VS Code 侧边栏或桌面应用中使用同一 agent
 
 ## 场景标签
 
@@ -39,7 +40,6 @@
 
 > L5: A fast, flicker-free terminal coding agent built in Rust for **local models** — Ollama's native API and OpenAI-compa
 > L19: Rift is a ground-up Rust answer to opencode/Crush-style agents, designed around the three failure modes that plague
-> L194: |`/skills new [--global] <desc>` · `/mcp new [--global] <desc>`|the agent builds its own extensions: writes a skil
 
 ## 星数曲线
 
@@ -55,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-24 · 置信度 mid · 依据 README sha `91b198381660` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-29 · 置信度 mid · 依据 README sha `14c15d414ca1` · [字段定义](../../DATASET.md)*

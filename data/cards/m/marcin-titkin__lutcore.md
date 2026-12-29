@@ -2,9 +2,9 @@
 
 ⭐ 14 · C++ · AGPL-3.0 · 推送 2026-12-26 · [GitHub](https://github.com/marcin-titkin/lutcore) · [官网](https://lutcore.titkin.com) · 个人维护
 
-**在 6W CPU 上运行 20B–30B 三值 MoE 模型的 C++ 推理引擎**
+**在低功耗 CPU 上运行 20B–30B 三值 MoE 模型的 C++ 推理引擎**
 
-原生 C++20 Vec-LUT 2b 推理引擎，面向三值 MoE GGUF 模型（Ternary-Nemotron-3.5-Lightning-30B、deepgrove/maple-preview），针对带 AVX2+F16C 的单通道 DDR4 x86-64 CPU 优化，零第三方运行时依赖。内置 GPT-2/Qwen2 字节级 BPE 分词器，提供 CLI 交互聊天、prompt 评测、困惑度计算与持续运行计时模式，并开放 OpenAI 兼容 API 与离线 Web UI（标题所述）。提供 install.sh 一键安装与 make 构建。AGPL-3.0 许可，另有商业授权渠道。
+面向 x86-64 AVX2+F16C 单通道内存 CPU（实测 Intel N100）的 C++20 本地推理引擎，加载 8.81 GiB/5.49 GiB 的三值 MoE GGUF 模型，零第三方运行时依赖；提供 --chat 交互与 --serve 模式，内置 PL/EN 离线 Web UI（BM25+RRF 混合 RAG，读取 PDF/DOCX/TXT/MD）与 OpenAI 兼容 API（chat/completions、embeddings、models、health），支持 Bearer API key 与 DNS-rebinding 防护。README 附作者基准测试、复现命令与验证脚本。
 
 ## 筛选速览
 
@@ -15,31 +15,31 @@
 | 部署形态 | `None` |  |
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |
-| 安装摩擦 | `low` | 无编译、无系统依赖或容器化 |
+| 安装摩擦 | `medium` | 含编译或系统依赖之一 |
 | 成熟度 | — | 结构信号不足 |
 
 ## 能力要点
 
-- 针对 AVX2+F16C x86-64 CPU 的 Vec-LUT 2b 6-bit 查表内核
-- 零第三方运行时依赖，读取 GGUF 并按 general.architecture 自动分发
-- 内置 GPT-2/Qwen2 BPE 分词器与 --chat/--prompt/--eval-ppl 等 CLI 模式
-- zero-swap 加载器：加载时驱逐原始 GGUF 页缓存，报告 VmSwap 0.0 MiB
+- 支持 Ternary-Nemotron-30B-A3B 与 Maple-Preview-20B-A1B 两种三值 MoE 架构，自动按 GGUF 元数据分发
+- 内置离线 Web UI（PL/EN）与 OpenAI 兼容 HTTP API，零第三方运行时依赖
+- 零交换（zero-swap）加载器与 1-bit lm_head Sieve 采样，支持 temperature/top_k/top_p/min_p 等参数
+- 内置 Qwen3-0.6B 1.58-bit 嵌入运行时与 GPT-2/Qwen2 字节级 BPE 分词器
 
 ## 适用场景
 
-- 在无 GPU 的迷你主机/低功耗 CPU 上本地运行三值 MoE 模型
-- 复现作者在 Intel N100 上的解码吞吐基准测试
-- 通过 OpenAI 兼容 API 在本地接入模型服务
+- 在没有 GPU 的迷你 PC 上本地运行 20B–30B 级别 LLM
+- 离线部署带 PDF/DOCX 检索问答的本地 RAG 服务
+- 为现有应用提供 OpenAI 兼容的本地推理 API 端点
 
 ## 场景标签
 
-`推理引擎` `模型评测` · 领域:评测与运维
+`RAG` `推理引擎` · 领域:知识与检索
 
 ## 证据(README 行号)
 
-> L7: Native C++20 `Vec-LUT 2b` inference engine for ternary MoE models — **`Ternary-Nemotron-3.5-Lightning-30B-A3B-GGUF`*
-> L54: - **Built-in GPT-2 / Qwen2 byte-level BPE tokenizer**: `--chat`, `--prompt`, `--prompt-file`, `--ctx`, `--eval-ppl`
-> L61: ## Usage
+> L7: Native C++20 `Vec-LUT 2b` inference engine for **`Ternary-Nemotron-3.5-Lightning-30B-A3B-GGUF`** (`8.81 GiB`, 100% R
+> L13: > lutcore --serve
+> L55: - **Zero-dependency HTTP server & offline Web UI (`--serve`)**: built-in local Web UI (src/web_ui.html embedded at 
 
 ## 星数曲线
 
@@ -55,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-26 · 置信度 high · 依据 README sha `27db63a918f1` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-29 · 置信度 high · 依据 README sha `6457da0a19e1` · [字段定义](../../DATASET.md)*

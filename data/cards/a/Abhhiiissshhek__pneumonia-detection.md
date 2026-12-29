@@ -2,17 +2,17 @@
 
 ⭐ 15 · Python · MIT · 推送 2026-11-24 · [GitHub](https://github.com/Abhhiiissshhek/pneumonia-detection) · 个人维护
 
-**用 ResNet18 从胸片 X 光图像分类是否患肺炎的深度学习应用**
+**从胸部 X 光片分类正常/肺炎的深度学习检测项目**
 
-端到端深度学习项目：基于 PyTorch 对 ImageNet 预训练的 ResNet18 做迁移学习，微调最后的分类层，将胸片 X 光图像二分类为 Normal 或 Pneumonia，报告准确率约 95%、Pneumonia 召回约 96%。训练与评估以独立 Python 脚本执行，推理通过 Streamlit 网页上传图像实时完成。数据集使用 Kaggle 的 Chest X-ray Pneumonia Dataset，需自行下载；训练好的 .pth 权重文件未包含在仓库中，需用户自行训练复现。
+基于 PyTorch 与 ImageNet 预训练 ResNet18 迁移学习的肺炎检测项目：输入 X 光图像，输出 Normal/Pneumonia 分类与置信度，并以 Grad-CAM 热力图解释预测依据。训练侧处理约 3:1 的类别不平衡（反频率加权损失），并采用召回优先阈值策略（默认验证召回 95%）。提供可安装包、CLI、Python API、Streamlit Web 应用、19 个 pytest 测试、GitHub Actions CI 与 Dockerfile。数据为 Kaggle 约 5,800 张广州某医院 1–5 岁儿童胸片，作者声明为教学项目、非医疗器械。
 
 ## 筛选速览
 
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-native` | 本体是模型或模型工具 |
-| 许可风险 | `none` | MIT |
-| 部署形态 | `library` | 以包/库形式分发 |
+| 许可风险 | `permissive` | MIT |
+| 部署形态 | `self-host` | docker 或自建部署 |
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |
 | 安装摩擦 | `low` | 无编译、无系统依赖或容器化 |
@@ -20,24 +20,26 @@
 
 ## 能力要点
 
-- ResNet18 迁移学习微调分类层，PyTorch 实现
-- Streamlit 网页界面上传 X 光图像实时推理
-- 独立训练与评估脚本（准确率、召回、混淆矩阵）
+- ResNet18 迁移学习，支持 head/layer4/all 三种微调模式
+- Grad-CAM 热力图可视化（PyTorch hooks 从零实现）
+- 召回优先阈值：降至验证召回 ≥ 95% 并存入 checkpoint
+- 19 个 pytest 测试、GitHub Actions CI 与 Dockerfile
 
 ## 适用场景
 
-- 上传胸片 X 光图像获得 Normal/Pneumonia 分类结果
-- 学习迁移学习与医学图像分类的完整流程
-- 复现并评估肺炎检测模型的训练实验
+- 对胸部 X 光图像做肺炎/正常二分类预测
+- 学习医学影像分类的完整 ML 流水线
+- 在教学场景演示类别不平衡与可解释性处理
 
 ## 场景标签
 
-`目标检测` · 领域:感知与多模态
+`微调` · 领域:训练与推理
 
 ## 证据(README 行号)
 
-> L3: An end-to-end deep learning application for detecting **Pneumonia** from chest X-ray images using a fine-tuned **Res
-> L7: Pneumonia is a potentially life-threatening lung infection where early diagnosis is critical. This project leverages
+> L10: An end-to-end deep learning project that classifies chest X-rays as **Normal** or **Pneumonia** using transfer lear
+> L12: It covers the whole ML lifecycle: a reproducible data pipeline, class-imbalance-aware training, honest evaluation o
+> L143: - This is an educational project, **not a medical device**.
 
 ## 星数曲线
 
@@ -53,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-10-31 · 置信度 mid · 依据 README sha `22b6090bc073` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-29 · 置信度 high · 依据 README sha `016be66aa0fa` · [字段定义](../../DATASET.md)*

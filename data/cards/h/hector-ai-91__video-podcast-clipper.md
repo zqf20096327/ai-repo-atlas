@@ -2,9 +2,9 @@
 
 ⭐ 15 · Python · MIT · 推送 2026-12-24 · [GitHub](https://github.com/hector-ai-91/video-podcast-clipper) · 个人维护
 
-**将长视频转为竖屏短视频的本地流水线：AI 评分选段+人脸跟踪裁剪+动画字幕**
+**把长视频自动切成竖屏短片的本地剪辑流水线，供创作者与 AI agent 调用**
 
-面向播客主、内容营销机构与独立创作者的本地视频剪辑流水线：faster-whisper 做词级转录，8 维度神经参与度评分（65 分阈值）筛选候选片段，MediaPipe FaceLandmarker（468 点）逐帧跟踪人脸生成 9:16 智能裁剪，Remotion 渲染逐词动画字幕，并输出 YouTube Shorts/TikTok/Reels 三平台编码预设。可用单条 agent 提示词驱动（Claude Code/Cursor/Codex/Hermes），也可逐脚本手动运行；全流程本地运行无 API 费用，需 Python 3.8+ 与 ffmpeg。
+本地运行的 Python 脚本流水线：先用 faster-whisper 转录，再按 8 维度评分表（最低 65/100）选取片段，用 MediaPipe FaceLandmarker 逐帧人脸追踪实现 9:16 智能裁切，经 Remotion 渲染逐词动画字幕，最后按 YouTube Shorts/TikTok/Instagram Reels 的编码参数导出。附带静态 HTML 审阅页收集带时间戳的评论。全部本地执行、无 API 费用；可作为 Claude Code、Cursor、Codex 等 agent 的技能加载，也可独立按脚本分步运行。
 
 ## 筛选速览
 
@@ -16,20 +16,21 @@
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |
 | 安装摩擦 | `medium` | 含编译或系统依赖之一 |
-| 成熟度 | `idea` | |
+| 成熟度 | — | 结构信号不足 |
 
 ## 能力要点
 
-- 8 维度评分体系（钩子强度、情绪弧线、跨模态同步等），65/100 最低阈值
-- MediaPipe 468 点人脸跟踪驱动的 9:16 竖屏智能裁剪，自动处理分屏
-- Remotion 三种风格动画字幕，自动去除填充词
-- YouTube Shorts / TikTok / Instagram Reels 三平台导出预设，支持 NVENC 加速
+- 8 维度评分表选段（阈值 65/100）及 v2 短视频矩阵
+- MediaPipe 468 点人脸网格驱动的逐帧竖屏裁切，自动处理分屏
+- Remotion 渲染三种动画字幕风格，自动剔除填充词
+- 审阅页支持锚定到秒的评论并以 JSON 回传
 
 ## 适用场景
 
-- 把 60 分钟播客长视频转成 8-12 条平台可发布的竖屏短片
-- 让 AI coding agent 用一条提示词跑完整条剪辑流水线
-- 不依赖云服务、在本地零 API 费用地批量剪辑客户视频
+- 把 60 分钟播客自动产出 8-12 条竖屏短片
+- 内容营销机构批量为客户视频切片
+- 让 AI 编码 agent 代跑整个切片流水线
+- 团队通过审阅页标注需要修改的精确秒数
 
 ## 场景标签
 
@@ -37,9 +38,9 @@
 
 ## 证据(README 行号)
 
-> L14: Video Podcast Clipper scores every segment the way a brain does — using an 8-dimension model informed by Meta's Tri
-> L40: - **Face-tracked vertical crop** — MediaPipe FaceLandmarker (468-point mesh) follows the speaker's face frame by fr
-> L93: ### 1. Transcribe
+> L3: **Turn long-form video into viral vertical clips.** Face-tracked smart crop follows the speaker. An 8-dimension neur
+> L15: Video Podcast Clipper scores every segment the way a brain does — using an 8-dimension model informed by Meta's Tri
+> L17: Then it tracks the speaker's face with MediaPipe so the vertical crop follows them — no manual repositioning. Capti
 
 ## 星数曲线
 
@@ -55,4 +56,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-11-01 · 置信度 mid · 依据 README sha `9cce82e6b496` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-29 · 置信度 mid · 依据 README sha `151d2a98b9c7` · [字段定义](../../DATASET.md)*

@@ -2,9 +2,9 @@
 
 ⭐ 15 · TypeScript · MIT · 推送 2026-11-07 · [GitHub](https://github.com/Ice-Hazymoon/jevwright) · [官网](https://www.npmjs.com/package/@hazymoon/jevwright) · 个人维护
 
-**面向业务流程的浏览器端到端测试框架：AI 定位控件一次，录制回放零成本**
+**以用户操作步骤编写的浏览器业务流 E2E 测试工具**
 
-基于 Playwright 的 E2E 测试框架：测试以用户操作步骤的文字编写，无需选择器或页面对象；首次运行时由 TypeSafe Jev 模型在真实页面上定位每步对应控件并录制为语义目标，之后通过 --mode replay 确定性回放，不再调用模型。判定通过与否由开发者代码决定：声明的请求、verify 回调读取数据库或 API、不变量与页面监控。失败按 product/agent/environment/model/timeout 五类归因并附证据。需要 Node.js 22+、Playwright 1.63+，AI 运行需 OpenRouter 或 Vercel AI Gateway 密钥，回放模式无需密钥。
+jevwright 在 Chromium 中运行浏览器测试：测试以自然语言步骤编写，AI（TypeSafe Jev）在首跑时定位每步对应的页面控件并录制语义目标；后续回放不再调用模型，CI 中确定性运行且零成本。测试通过与否由代码判定（声明的请求、verify 回调读取数据库/API、不变量检查），失败按 product/agent/environment/model/timeout 归因并附截图与 Playwright trace。需 Node.js 22+ 与 Playwright 1.63+，AI 运行需 OpenRouter 或 Vercel AI Gateway key。
 
 ## 筛选速览
 
@@ -20,17 +20,17 @@
 
 ## 能力要点
 
-- 步骤以用户意图文字编写，无需选择器；模型定位一次后录制回放，replay 模式不调用模型
-- 测试通过与否由代码决定：声明请求、verify 回调（数据库/API）、不变量
-- 失败归因为 product/agent/environment/model/timeout 五类，附截图、请求与 Playwright trace
-- 每步隐式检查：未捕获异常、5xx/意外 4xx、控制台错误、hydration 不匹配、undefined/NaN 等文本
+- 首跑录制语义控件目标，replay 模式无模型调用、零成本运行于 CI
+- 通过与否由代码判定：声明请求、verify 回调、不变量与页面监视
+- 失败五类归因（product/agent/environment/model/timeout）并附证据与 trace
+- 每步隐式检查：异常、5xx、控制台错误、hydration 失配等
 
 ## 适用场景
 
-- 用业务语言编写端到端测试，UI 重构不破坏测试
-- CI 中以零模型成本的 replay 模式运行回归
-- 通过数据库/API 校验业务事实而非只看页面
-- 按证据归因测试失败，区分产品缺陷与 agent 失误
+- 为 Web 应用的业务流程编写自然语言 E2E 测试
+- 在 CI 中以零模型成本回放测试作为合并门禁
+- 页面改版后自动修复（heal）过期的录制路径
+- 区分产品缺陷与 AI 操作失误的失败排查
 
 ## 场景标签
 
@@ -39,8 +39,7 @@
 ## 证据(README 行号)
 
 > L9: jevwright opens your app in Chromium and hands one step at a time to TypeSafe's Jev, which picks the control the ste
-> L22: - **Recorded once, replayed for free.** The first run records each step as a semantic target (role, name, nearby te
-> L70:    npx jevwright run --mode replay   # recordings only: no key, no model calls (CI)
+> L21: - **The model finds controls; code decides the verdict.** A step is done when the request you declared succeeds, no
 
 ## 星数曲线
 
@@ -56,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-10-31 · 置信度 high · 依据 README sha `e28d3e3f1069` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-29 · 置信度 high · 依据 README sha `9f4c2534dbea` · [字段定义](../../DATASET.md)*

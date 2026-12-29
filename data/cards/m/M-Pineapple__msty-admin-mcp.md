@@ -2,9 +2,9 @@
 
 ⭐ 15 · Python · MIT · 推送 2026-12-25 · [GitHub](https://github.com/M-Pineapple/msty-admin-mcp) · [官网](https://glama.ai/mcp/servers/M-Pineapple/msty-admin-mcp) · 个人维护
 
-**管理 Msty Studio Desktop 的 MCP 服务器，含 56 个管理工具**
+**让已用的 AI 应用管理 Msty Studio 本地模型的 MCP 服务器**
 
-面向 Msty Studio Desktop 2.9+ 的 Python MCP 服务器，提供 56 个工具、分 9 个阶段：自动检测 Studio 安装路径与 SQLite 数据库（只读打开）、清点 personas/知识栈/工作区等实体、读取 insights 分析指标、检测并查询本地推理服务（Ollama/MLX/llama.cpp/Nexus）、基于 Anthropic Bloom 的行为评测（谄媚/幻觉等），以及将本地模型无法回答的问题转发给本机 Cursor agent 的 handoff 机制。以 pip 安装，支持 stdio 与 HTTP 两种传输，需 Python 3.10+；数据库写入默认拒绝，导入走 Toolbox JSON。
+面向 Msty Studio 用户的 MCP 服务器，提供 54 个工具：读取芯片与内存后推荐适配的本地模型、在 Studio 的 Local AI 中安装并制作调参副本、并排对比模型与运行 Bloom 行为评估、查看健康/用量/成本统计，以及把 persona 与 prompt 写入 Studio。默认只读，写入需确认、开启环境变量、Studio 关闭并先备份。非官方社区项目，Windows/Linux 上 persona 写入暂被拒绝。
 
 ## 筛选速览
 
@@ -13,23 +13,24 @@
 | AI 角色 | `ai-ecosystem` | LLM/agent 周边工具 |
 | 许可风险 | `permissive` | MIT |
 | 部署形态 | `library` | 以包/库形式分发 |
-| 模型依赖 | local-ok | 支持本地模型 |
+| 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |
 | 安装摩擦 | `low` | 无编译、无系统依赖或容器化 |
 | 成熟度 | — | 结构信号不足 |
 
 ## 能力要点
 
-- 56 个 MCP 工具覆盖安装检测、清单、分析、校准、Bloom 评测与 Nexus 桥接
-- 只读打开 Studio SQLite，SQL 查询中凭证类列强制返回 NULL
-- 本地模型到 Cursor agent 的 ask_frontier 单工具转发机制
-- 支持 Ollama/MLX/llama.cpp/Nexus 多后端本地模型查询
+- 54 个 MCP 工具覆盖模型推荐、安装、调参、评估与用量统计
+- 写入默认关闭：需 confirm、环境变量开关、Studio 关闭且先备份
+- 本地模型可将难题移交 Cursor、Grok 或 Claude 并在同一聊天中返回答案
+- 凭据列恒读 NULL，密钥对 AI 隐藏
 
 ## 适用场景
 
-- 用自然语言管理 Msty Studio 的安装、健康状态与实体清单
-- 查看本地模型性能指标并做 Bloom 行为评测
-- 让本地模型把难题转交给 Cursor agent 并在 Msty 对话中返回答案
+- 让 Claude Desktop 或 Cursor 用自然语言帮我挑选和安装本地模型
+- 对比多个本地模型在同一提示下的表现
+- 把 persona 和 prompt 安全导入 Msty Studio
+- 查看各模型近 7 天的用量、速度与成本
 
 ## 场景标签
 
@@ -37,9 +38,9 @@
 
 ## 证据(README 行号)
 
-> L12: Comprehensive MCP server for administering **Msty Studio Desktop 2.9+** with **56 tools** across 9 phases: real Stu
-> L86: Once the server is registered with Msty Studio (or another MCP host), ask in natural language. The host maps your w
-> L149: ├── Local AI (Ollama) → port 11964
+> L28: Msty Studio lets you run AI models privately on your own Mac. Msty Admin MCP lets the AI app you already use, such 
+> L80: Once the server is added to your AI app, ask as you normally would. You never need to name a tool, because the AI p
+> L159: Msty Studio users who want their usual AI app to help choose, test and organise their local models, and who want l
 
 ## 星数曲线
 
@@ -55,4 +56,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-10-31 · 置信度 high · 依据 README sha `53d2390f0e08` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-29 · 置信度 high · 依据 README sha `8ed51da83a99` · [字段定义](../../DATASET.md)*

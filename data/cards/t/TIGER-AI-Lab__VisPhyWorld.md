@@ -2,9 +2,9 @@
 
 ⭐ 15 · Python · MIT · 推送 2026-12-27 · [GitHub](https://github.com/TIGER-AI-Lab/VisPhyWorld) · [官网](https://tiger-ai-lab.github.io/VisPhyWorld/) · 组织维护
 
-**评测 MLLM 物理推理的代码驱动视频重建框架与基准**
+**评测 MLLM 物理推理的代码驱动视频重建基准框架**
 
-面向多模态大模型物理推理评测的执行式框架：给定视频观测，要求模型生成可执行的仿真代码，在固定物理引擎中重新仿真并预测未来运动，与真值对比衡量模型是否真正掌握动力学。配套 VisPhyBench 基准，含 209 个评测场景（源自 108 个物理模板）、2D 与 3D 场景、首帧检测 JSON 结构化标注及多族诊断指标。运行需 Python 3.10 conda 环境、FFmpeg、Node.js 18（Puppeteer 渲染管线）与 Hugging Face 数据集，提供单样本运行与批量评测 HTML 生成脚本。
+VisPhyWorld 是一套执行式物理推理评测框架：给定视频观测，被测 LLM/MLLM 需生成可运行的仿真代码，在固定物理引擎（Three.js/P5.js/SVG 管线）下重模拟预测未来运动，再与真值对比。配套 VisPhyBench 含 209 个评测场景（来自 108 个物理模板），每个样本附首帧检测 JSON（物体、颜色、位置、bbox）用于锚定代码生成，支持重建、运动、整体/LLM 类多族指标。渲染依赖 FFmpeg 与 Node.js/Puppeteer。面向研究 MLLM 物理理解能力的科研人员。
 
 ## 筛选速览
 
@@ -20,25 +20,26 @@
 
 ## 能力要点
 
-- 模型输出可运行仿真代码，推理过程可检查、可编辑、可证伪
-- VisPhyBench：209 个场景、108 个物理模板，含 2D/3D 场景
-- 多族诊断指标（重建、运动、整体/LLM 评分等）
-- 每样本附带首帧检测 JSON（物体、颜色、位置、bbox、尺寸）
+- 代码驱动重模拟协议：模型输出可执行仿真代码，失败可归因到显式动力学
+- VisPhyBench 含 209 个场景（2D + 透视渲染 3D），覆盖接触/遮挡与深度交互
+- 多族诊断指标：重建、运动、整体/LLM-based 等
+- 每样本附首帧检测 JSON（物体/颜色/位置/bbox/尺寸）锚定代码生成
 
 ## 适用场景
 
-- 评测多模态大模型的物理推理与动力学预测能力
-- 对比不同 LLM 在 2D/3D 物理场景下的重建表现
-- 通过可执行仿真代码诊断模型物理参数推断的失败原因
+- 评测 MLLM 是否真正推断物理参数与动力学
+- 对模型在 2D/3D 场景的物理推理做可诊断的差距分析
+- 可视化对比不同模型/引擎下的重建视频（GT vs generated）
 
 ## 场景标签
 
-`模型评测` `多模态` · 领域:评测与运维
+`模型评测` · 领域:评测与运维
 
 ## 证据(README 行号)
 
 > L11: VisPhyWorld evaluates physical reasoning by turning a model's prediction into an **executable hypothesis**: given v
 > L24: Most existing benchmarks rely on recognition-style protocols such as Visual Question Answering (VQA) and Violation 
+> L44: ### 2) Install runtime tools (FFmpeg + Node.js)
 
 ## 星数曲线
 
@@ -54,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-10-30 · 置信度 mid · 依据 README sha `10bf1fee402b` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-29 · 置信度 high · 依据 README sha `0b2444eb5673` · [字段定义](../../DATASET.md)*

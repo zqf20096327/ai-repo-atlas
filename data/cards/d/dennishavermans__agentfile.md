@@ -2,9 +2,9 @@
 
 ⭐ 14 · TypeScript · MIT · 推送 2026-12-11 · [GitHub](https://github.com/dennishavermans/agentfile) · [官网](https://www.npmjs.com/package/@agentfile/cli) · 个人维护
 
-**CLI 工具：检测仓库中 AI agent 配置的漂移与风险**
+**审计仓库已有的 AI agent 配置文件，找出其中问题**
 
-面向使用多种 AI 编码工具（Claude Code、Copilot、Cursor、Codex）的团队，agentfile 以 npm CLI 形式读取仓库中既有的 AGENTS.md、CLAUDE.md、.cursor/rules、.mcp.json 等配置文件，归一化为单一模型后做诊断：跨平台规则漂移、上下文 token 成本估算、MCP 服务器静默失败、hooks 与权限规则过宽等安全审计。全部流程确定性执行，无模型调用、无网络请求、不执行任何被发现的脚本。提供 doctor/adopt/compile/validate/lint/audit 等命令，可接入 pre-commit 与 CI。
+读取仓库中已存在的 AI agent 配置（AGENTS.md、CLAUDE.md、.claude/、.cursor/、copilot-instructions、.mcp.json 等），归一化为带来源的统一模型后进行诊断：检查规则漂移与重复、引用失效、MCP 服务器加载失败、权限过度、上下文开销等，共九个子命令分项覆盖（doctor/context/audit/adopt/check/validate/lint/compile/eval）。全程确定性运行：无模型、无网络、不执行发现的任何内容；输出带稳定诊断码，支持文件内注释式豁免，可在 CI 与 pre-commit 钩子中作门禁。需 Node.js >=22。
 
 ## 筛选速览
 
@@ -20,17 +20,17 @@
 
 ## 能力要点
 
-- doctor 一条命令扫描多平台 agent 配置并输出稳定诊断码
-- audit 对 hooks/skills/MCP/权限规则做静态安全分析，不执行任何发现物
-- adopt/compile 支持以 AGENTS.md 为单一来源生成其他平台文件
-- check 全量运行约 140ms，适配 pre-commit 与 CI
+- 九个子命令覆盖配置盘点、影响范围追踪、安全审计、单一来源迁移与一致性校验
+- 确定性运行：无模型、无网络、不执行发现的 hooks/skills/MCP 配置
+- check 全量运行约 140 ms，可作 pre-commit 钩子
+- check 退出码非零可门禁 CI，doctor 支持 JSON 输出
 
 ## 适用场景
 
-- 团队同时用多个 AI 编码工具时排查配置互相矛盾
-- 控制每会话加载的上下文 token 成本
-- 在 CI 中严格校验 agent 配置与 SKILL.md 规范
-- 审计 hooks 和 MCP 服务器是否授予超出预期的权限
+- 多平台 AI 编码工具共存时检查规则文件是否漂移或互相矛盾
+- 在 CI 中校验 agent 配置、SKILL.md 与 MCP 服务器声明
+- 审计 hooks、skills 与权限规则是否授予超出预期的能力
+- 将多份配置合并为单一来源并生成其余平台文件
 
 ## 场景标签
 
@@ -38,8 +38,9 @@
 
 ## 证据(README 行号)
 
-> L35: npx @agentfile/cli audit               # what a hook, skill or MCP server could do
-> L229: ### `npx @agentfile/cli audit`
+> L3: > Find what is wrong with the AI agent configuration your repository already has.
+> L7: `agentfile` reads them as they are and tells you what is wrong.
+> L49: Everything is deterministic: no model, no network, same tree in, same findings out. Every finding carries a stable 
 
 ## 星数曲线
 
@@ -55,4 +56,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-11-02 · 置信度 high · 依据 README sha `d78bf2f06a18` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-29 · 置信度 high · 依据 README sha `78f1c062ec59` · [字段定义](../../DATASET.md)*

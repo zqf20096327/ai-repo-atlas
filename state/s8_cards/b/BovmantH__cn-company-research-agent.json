@@ -1,1 +1,86 @@
-{"fn": "BovmantH/cn-company-research-agent", "sha": "c08117098ff0", "source": "readme", "identity": {"one_liner": "面向中国公司的中文多 Agent 深度调研 Web 服务", "review": "基于 LangGraph 编排 10 节点 DAG 的公司调研工具：输入公司名后由 4 个并行 Researcher（公司、行业、财务、新闻）采集公开信息，经 Curator 相关性过滤（阈值 0.4）与 Enricher 补全，再由 Briefing 与 Editor 三段式 LLM 生成带来源引用的调研报告。后端 FastAPI + SSE 进度流，前端 React，支持用户自带 Key（BYOK）与服务端配置两种模式，任务默认驻留内存、MongoDB 可选持久化。运行要求 Python 3.11+ 与 Node.js 18+；工商司法专业数据为默认关闭的预览能力。", "highlights": ["10 节点 DAG 调研流水线：4 并行 Researcher + 串行后处理合成终稿", "三段式 LLM 角色（Researcher/Briefing/Editor）按角色绑定模型", "服务端支持 DeepSeek、Kimi、Qwen、GLM、MiniMax、MiMo 直连与 OpenRouter/OpenAI 兼容入口", "用户自带 Key 任务级注入：不持久化、不写日志，支持事件游标重放的 SSE"], "use_cases": ["投资尽调前快速生成目标公司的中文调研报告", "BD 团队收集合作方业务、融资与新闻背景", "竞品分析场景下按来源引用整理公开信息"]}, "filters": {"ai_role": "ai-native", "license_risk": "permissive", "deploy": "self-host", "model_dep": "locked-api", "hardware": null, "install_friction": "low", "maturity": null}, "eval": {"target_user": "企业", "paper_url": null, "demo_url": "companyresearcher.tavily.com", "self_declared_early": {"flag": false, "lines": []}}, "links": {"scenario_tags": ["公司调研", "多Agent", "DeepResearch", "国产大模型接入", "Web服务"], "domain": "企业信息调研/Agent 应用", "alternative_to": [], "competitors_mentioned": [], "ecosystem_compat": ["deepseek", "openrouter"]}, "intel": {"maintainer_type": "individual", "zh_origin": true, "zh_origin_signals": ["全中文 README", "面向中国公司的中文 Prompt/UI/报告", "国产原厂直连与国内网络适配说明"]}, "trust": {"confidence": "mid", "evidence": ["L21: 一个**多 Agent 架构**的中文公司调研工具：输入公司名称，自动产出面向投资、BD 和竞品分析场景的调研报告。项目基于 LangGraph 编排多个 AI 节点，按流水线采集、过滤并合成公开信息。", "L47: |AI 编排|LangGraph、LangChain、langchain-openai|十节点调研流水线、角色模型调用与任务级依赖注入|", "L93: 10 个节点的有向无环图（DAG），采用并行与串行混合编排："], "ver": 1, "prompt_ver": "1.4", "generated_at": "2026-12-29", "softened": null, "model_harness": {"model": "glm-5.3-flash", "thinking": "off", "max_tokens": 24000, "seed": null}}}
+{
+ "fn": "BovmantH/cn-company-research-agent",
+ "sha": "c08117098ff0",
+ "source": "readme",
+ "identity": {
+  "one_liner": "面向中国公司的中文多 Agent 深度调研 Web 服务",
+  "review": "基于 LangGraph 编排 10 节点 DAG 的公司调研工具：输入公司名后由 4 个并行 Researcher（公司、行业、财务、新闻）采集公开信息，经 Curator 相关性过滤（阈值 0.4）与 Enricher 补全，再由 Briefing 与 Editor 三段式 LLM 生成带来源引用的调研报告。后端 FastAPI + SSE 进度流，前端 React，支持用户自带 Key（BYOK）与服务端配置两种模式，任务默认驻留内存、MongoDB 可选持久化。运行要求 Python 3.11+ 与 Node.js 18+；工商司法专业数据为默认关闭的预览能力。",
+  "highlights": [
+   "10 节点 DAG 调研流水线：4 并行 Researcher + 串行后处理合成终稿",
+   "三段式 LLM 角色（Researcher/Briefing/Editor）按角色绑定模型",
+   "服务端支持 DeepSeek、Kimi、Qwen、GLM、MiniMax、MiMo 直连与 OpenRouter/OpenAI 兼容入口",
+   "用户自带 Key 任务级注入：不持久化、不写日志，支持事件游标重放的 SSE"
+  ],
+  "use_cases": [
+   "投资尽调前快速生成目标公司的中文调研报告",
+   "BD 团队收集合作方业务、融资与新闻背景",
+   "竞品分析场景下按来源引用整理公开信息"
+  ]
+ },
+ "filters": {
+  "ai_role": "ai-native",
+  "license_risk": "permissive",
+  "deploy": "self-host",
+  "model_dep": "locked-api",
+  "hardware": null,
+  "install_friction": "low",
+  "maturity": null
+ },
+ "eval": {
+  "target_user": "企业",
+  "paper_url": null,
+  "demo_url": "companyresearcher.tavily.com",
+  "self_declared_early": {
+   "flag": false,
+   "lines": []
+  }
+ },
+ "links": {
+  "scenario_tags": [
+   "公司调研",
+   "多Agent",
+   "DeepResearch",
+   "国产大模型接入",
+   "Web服务"
+  ],
+  "domain": "Agent 开发",
+  "alternative_to": [],
+  "competitors_mentioned": [],
+  "ecosystem_compat": [
+   "deepseek",
+   "openrouter"
+  ],
+  "scenario_tags_v2": [
+   "multi-agent",
+   "quant-finance"
+  ]
+ },
+ "intel": {
+  "maintainer_type": "individual",
+  "zh_origin": true,
+  "zh_origin_signals": [
+   "全中文 README",
+   "面向中国公司的中文 Prompt/UI/报告",
+   "国产原厂直连与国内网络适配说明"
+  ]
+ },
+ "trust": {
+  "confidence": "mid",
+  "evidence": [
+   "L21: 一个**多 Agent 架构**的中文公司调研工具：输入公司名称，自动产出面向投资、BD 和竞品分析场景的调研报告。项目基于 LangGraph 编排多个 AI 节点，按流水线采集、过滤并合成公开信息。",
+   "L47: |AI 编排|LangGraph、LangChain、langchain-openai|十节点调研流水线、角色模型调用与任务级依赖注入|",
+   "L93: 10 个节点的有向无环图（DAG），采用并行与串行混合编排："
+  ],
+  "ver": 1,
+  "prompt_ver": "1.4",
+  "generated_at": "2026-12-29",
+  "softened": null,
+  "model_harness": {
+   "model": "glm-5.3-flash",
+   "thinking": "off",
+   "max_tokens": 24000,
+   "seed": null
+  },
+  "vocab_ver": "1.0"
+ }
+}

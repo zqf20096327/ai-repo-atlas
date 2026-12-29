@@ -2,34 +2,35 @@
 
 ⭐ 15 · Python · NOASSERTION · 推送 2026-12-21 · [GitHub](https://github.com/elliejayliquid/pulse) · 个人维护
 
-**本地/云端 AI 陪伴对象的常驻守护进程，经 Telegram 对话**
+**给 AI 伴侣提供心跳循环、记忆与 Telegram 聊天的后台守护进程**
 
-面向终端用户的后台守护进程，为 AI 陪伴角色提供周期性自主思考（心跳循环）、Telegram 双向聊天与工具调用、基于 SQLite 的持久记忆与语义检索、日记、自排程提醒、语音转写（本地 whisper.cpp）、语音合成（Qwen3-TTS）、文档阅读与 MCP 服务器接入。模型侧支持本地 llama.cpp 管理 llama-server，或切换 OpenAI/OpenRouter/Anthropic/AWS Bedrock 等云端 API；支持多 persona 各自独立模型与数据。README 自述处于活跃开发期，核心可用但存在粗糙边缘；Telegram 目前为必需渠道。
+一个面向个人 AI 伴侣（companion）的后台守护进程：以心跳循环让伴侣自主决定主动联系、保持安静、写日记或安排后续任务；通过 Telegram 双向聊天，支持工具调用、语义记忆（每人格一个 SQLite 库）、自我排期提醒、日记、写作台、贴纸与语音消息（whisper.cpp 本地转录、Qwen3-TTS 回语音）。可本地运行 llama.cpp 的 GGUF 模型或接入 OpenAI 兼容云 API，并导入 ChatGPT/Claude/Grok 等历史对话为可检索档案。Telegram 频道当前为必需项，状态为开发中、接口常变。
 
 ## 筛选速览
 
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-native` | 本体是模型或模型工具 |
-| 许可风险 | `permissive` | NOASSERTION |
+| 许可风险 | `none` | NOASSERTION |
 | 部署形态 | `desktop` | 安装包/桌面程序 |
 | 模型依赖 | local-ok | 支持本地模型 |
-| 硬件要求 | `cpu-ok` | |
+| 硬件要求 | — | 无带数字的原话,不猜 |
 | 安装摩擦 | `medium` | 含编译或系统依赖之一 |
 | 成熟度 | `idea` | |
 
 ## 能力要点
 
-- 心跳循环让陪伴对象自主决定联系、沉默、写日记或排程
-- per-persona SQLite 数据库存储记忆/日记/任务，支持语义检索
-- 本地 llama.cpp 自动管理 llama-server，或切换云端 API
-- 本地 whisper.cpp 语音转写与 Qwen3-TTS 语音回复
+- 心跳循环：伴侣按周期自主决定联系、写日记或排期任务
+- Telegram 双向聊天 + 动态加载工具（约 10 个核心工具，50+ 按需语义检索）
+- 本地 GGUF（llama.cpp 自动管理）或云 API 双路径，Anthropic 提示缓存结构化
+- 导入 ChatGPT/Claude/Grok 等导出并做本地嵌入的语义检索档案
 
 ## 适用场景
 
-- 让 AI 陪伴角色在 Telegram 上主动保持联系并记住对话
-- 导入 ChatGPT/Claude 等历史对话供陪伴对象检索引用
-- 本地 GGUF 模型离线运行或按 persona 切换不同云端模型
+- 让我的 AI 伴侣在后台按自己的节奏主动找我聊天
+- 把以前 ChatGPT/Claude 的聊天记录导入成可搜索的记忆
+- 在本地跑 GGUF 模型或不联网云端 API 之间自由切换
+- 通过 Telegram 给伴侣发语音、发文档并收到回复
 
 ## 场景标签
 
@@ -39,7 +40,6 @@
 
 > L5: Pulse gives your AI companion a life of their own. It runs in the background, letting your companion think on their 
 > L13: - **Heartbeat loop** — Your companion gets periodic "free-think" ticks where they can decide to reach out, stay qui
-> L14: - **Telegram chat** — Bidirectional messaging with tool use (your companion can save memories, set reminders, searc
 
 ## 星数曲线
 
@@ -55,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-11-01 · 置信度 mid · 依据 README sha `e2814e8cc49b` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-29 · 置信度 mid · 依据 README sha `9459f936363a` · [字段定义](../../DATASET.md)*

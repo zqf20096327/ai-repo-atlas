@@ -2,9 +2,9 @@
 
 ⭐ 15 · Zig · MIT · 推送 2026-12-23 · [GitHub](https://github.com/Lommix/blitzdenk) · [官网](https://blitzdenk.com) · 个人维护
 
-**用 Lua 编写的可自我改写的极简编码 agent harness**
+**用 Lua 配置和扩展的极简编程 Agent 运行框架**
 
-面向 POSIX 系统的自改进编码代理工具：单二进制（<2MB），内置 vendored Lua，宣称运行内存低于 99MB，无外部依赖。通过 OpenAI/Anthropic 兼容 schema 接入多家模型提供商（含本地 AI），支持 MCP、技能系统、多代理会话持久化、SSH 隧道在远程主机执行工具、热重载代理自我扩展。默认配置含 /plan、/review、/team 等命令。提供 install.sh 安装脚本与预编译二进制，也可用 zig 自行构建。
+面向 POSIX 的极简 coding harness，以单个小于 2MB 的二进制发布，内置 vendored Lua、无外部依赖。核心机制包括持久化多 agent 会话与恢复、MCP 与 Skill 支持（含 OAuth 远程 MCP）、热重载、基于 Git 仓库与 LSP 的类 Neovim 插件 API，以及从 Lua 渲染自定义 widget 的 TUI。配置通过 blitz.lua 完成，需至少设置一个 provider 的密钥环境变量。版本更新通过 blitz update 拉取 GitHub release 二进制。
 
 ## 筛选速览
 
@@ -20,25 +20,26 @@
 
 ## 能力要点
 
-- 单二进制 <2MB，vendored Lua，无依赖
-- 支持任意 OpenAI/Anthropic chat/response schema 提供商，含本地 AI
-- MCP 与 Skill 支持，Lua 渲染自定义 widget
-- 可选 SSH 隧道层，工具在远程主机运行
+- 单二进制分发（<2MB、内存占用低于 99MB），无外部依赖
+- 持久化多 agent 会话，blitz continue 恢复、blitz sessions 列出
+- 类 Neovim 的 Lua 插件 API，插件即 Git 仓库并受 LSP 支持
+- MCP 与 Skill 支持，含 OAuth 远程 MCP
 
 ## 适用场景
 
-- 在终端里运行多代理编码任务并随时恢复会话
-- 通过 /improve 命令让代理审查并改进 harness 自身
-- 用 Lua 配置自定义命令与 widget 扩展代理行为
+- 在终端 TUI 中运行多 agent 编程会话并可随时恢复
+- 用 Lua 插件自定义 agent 工具与界面 widget
+- 通过 MCP/Skill 接入远程工具与领域技能
 
 ## 场景标签
 
-`编码 Agent` `多智能体` · 领域:Agent 开发
+`编码 Agent` · 领域:编码与开发
 
 ## 证据(README 行号)
 
-> L3: A minimal self improving coding harness for POSIX. No dependencies, vendored Lua.
-> L21: - Multi-provider: any OpenAI or Anthropic chat/response schema supported, including local AI.
+> L3: A minimal coding harness for POSIX. No dependencies, vendored Lua.
+> L19: - MCP and Skill support (including remote mcp with oauth)
+> L20: - Multi-provider: any OpenAI or Anthropic chat/response schema supported, including local AI.
 
 ## 星数曲线
 
@@ -54,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-10-31 · 置信度 high · 依据 README sha `d3d24e5d1262` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-29 · 置信度 high · 依据 README sha `1095a59003f1` · [字段定义](../../DATASET.md)*

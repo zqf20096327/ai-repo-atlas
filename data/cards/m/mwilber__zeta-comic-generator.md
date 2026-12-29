@@ -2,9 +2,9 @@
 
 ⭐ 14 · PHP · GPL-3.0 · 推送 2026-12-06 · [GitHub](https://github.com/mwilber/zeta-comic-generator) · [官网](https://comicgenerator.greenzeta.com/) · 个人维护
 
-**用 AI 生成三格漫画的实验项目，提供在线站与 MCP 服务**
+**AI 生成三格漫画的实验项目，含 MCP 服务器**
 
-用户输入一两句漫画前提，由 GPT 等多个 AI 模型生成含对白、背景与角色动作的三格漫画脚本，背景文本送图像生成器出图，角色动作从预绘角色素材库选取，最终由 JavaScript 渲染合成漫画。提供公开 MCP 服务器（Streamable HTTP，无需认证），支持 openai/xai/google 三种生成工作流与 8 个工具（生成、浏览、保存、系列查询等），生成受每日配额限制。仓库代码为示例性质，不含 PHP/MySQL 服务端搭建说明；其中的 ComicRenderer/DialogBalloon/CharacterAction 类可独立复用于其他项目。
+用户输入一两句前提描述，GPT 等模型据此生成三格漫画的对话、背景描述与角色动作；背景文本送图像生成器产出背景图，角色动作从预绘制的 Alpha Zeta 角色素材中选取，最终合并为漫画。仓库提供远程 MCP 服务器（无需认证）供 AI 助手调用 generate_comic、save_comic 等 8 个工具，另有 JavaScript 的 ComicRenderer 模块可独立复用。代码定位为示例，不含 PHP/MySQL 服务器搭建说明。
 
 ## 筛选速览
 
@@ -20,16 +20,15 @@
 
 ## 能力要点
 
-- 多模型工作流生成三格漫画脚本并合成成图
-- 公开远程 MCP 服务器，8 个工具支持生成/浏览/保存/系列查询
-- ComicRenderer 等渲染类可独立复制到其他项目使用
-- 生成受网站每日配额限制，浏览不受限
+- LLM 生成三格漫画脚本，图像生成器产出背景图，与预绘角色素材合成漫画
+- 公开 MCP 服务器提供 8 个工具（生成/浏览/收藏/系列查询），支持 openai/xai/google 三种 workflow
+- ComicRenderer、DialogBalloon、CharacterAction 类可独立复制到其他项目使用
 
 ## 适用场景
 
-- 输入一句话前提快速生成三格漫画
-- 通过 AI 助手（MCP 客户端）内联生成和浏览漫画
-- 把 ComicRenderer 复用到自己的漫画渲染项目中
+- 通过支持 MCP 的 AI 助手生成并保存三格漫画
+- 参考各公共 AI API 的调用方式来构建自己的项目
+- 复用 ComicRenderer 模块在网页中渲染漫画分镜
 
 ## 场景标签
 
@@ -37,7 +36,6 @@
 
 ## 证据(README 行号)
 
-> L3: An experiment in AI and art to create dynamic comic strips.
 > L11: Write a sentence or two describing a premise for the comic strip. GPT, and variaous other AI models, take the premi
 > L17: Create and browse Zeta comics from an AI assistant by adding a remote MCP (Model Context Protocol) server with the 
 
@@ -55,4 +53,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-10-31 · 置信度 high · 依据 README sha `315f0d0ec2a0` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-29 · 置信度 high · 依据 README sha `ef65b87b177f` · [字段定义](../../DATASET.md)*

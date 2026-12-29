@@ -2,9 +2,9 @@
 
 ⭐ 14 · TypeScript · MIT · 推送 2026-12-25 · [GitHub](https://github.com/clivedsouza1010/rudra-js) · [官网](https://rudrajs.com) · 个人维护
 
-**让 LLM 设计推荐文案、以目录校验防编造的电商 React 推荐库**
+**给电商开发者：LLM 生成商品推荐块并对照目录校验渲染**
 
-TypeScript 库（MIT，多包组成）：LLM 仅输出受限的 spec（无价格/商品名/图片/链接字段，命名须用给定 SKU），@rudra-js/react 从目录读取真实数据渲染为服务端 HTML，无需客户端 JS。对模型文字做三道检查（价格/折扣模式、数字来源校验、无数字声明清单），未通过的字符段被丢弃。README 自述三道检查存在绕过缺口，结构约束才是主要防线。无 provider 时 core 可自行生成。0.9.1 早期版本，API 可能变动。
+TypeScript 库（MIT），用于生成商品页动态推荐块。工作方式：传入追踪输入后，库将其发送给已配置的 LLM provider，模型只返回库定义的字段规格（不写 HTML、不含价格/名称/链接），库将规格对照商品目录校验，由 React 从目录取真实商品数据渲染。附带四项文案检查（价格/数字/无数字声明/行为描述）。无 provider 时由 core 自行构建相同输入的固定推荐块。不含 A/B 测试、行为学习或点击报表功能。
 
 ## 筛选速览
 
@@ -13,23 +13,23 @@ TypeScript 库（MIT，多包组成）：LLM 仅输出受限的 spec（无价格
 | AI 角色 | `ai-native` | 本体是模型或模型工具 |
 | 许可风险 | `permissive` | MIT |
 | 部署形态 | `library` | 以包/库形式分发 |
-| 模型依赖 | locked-api |  |
+| 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |
 | 安装摩擦 | `low` | 无编译、无系统依赖或容器化 |
-| 成熟度 | `idea` | |
+| 成熟度 | — | 结构信号不足 |
 
 ## 能力要点
 
-- 模型只写受限 spec，商品、价格、图片一律来自商家目录
-- 三道输出校验（价格模式/数字来源/无数字声明），失败字段直接丢弃
-- 默认模式每 1,000 页面浏览约 460 次模型调用（cohort 缓存）
-- 推荐块在首个 HTML 响应内，不依赖客户端 JavaScript
+- 模型只输出受控字段规格，商品数据始终来自商家目录
+- 四项模型文案检查：价格模式、数字一致性、声明列表、无信号行为描述
+- 提供 core/react/anthropic/openai/attested/a2ui 六个包
+- 服务端渲染使推荐块进入首屏 HTML，爬虫可读
 
 ## 适用场景
 
-- 给自己的 Next.js 商店商品页生成个性化推荐块
-- 防止 LLM 在推荐位编造价格或不存在的商品
-- 构建 SEO 友好、爬虫可直接读取的推荐内容
+- 为商品页生成个性化的推荐区块与文案
+- 避免自研推荐 UI 时模型直接写 HTML 引发假价格
+- 在 Next.js 应用中服务端渲染推荐内容
 
 ## 场景标签
 
@@ -38,8 +38,8 @@ TypeScript 库（MIT，多包组成）：LLM 仅输出受限的 spec（无价格
 ## 证据(README 行号)
 
 > L3: rudra-js is an open-source TypeScript library for generating dynamic product recommendations.
-> L13: return a spec instead: a short description of the block, made up only of fields rudra-js defines. It
-> L63: You will need React 18 or 19, but not Server Components. `@rudra-js/react` is just plain React with
+> L9: - rudra-js checks all of it against your catalog, then React renders it.
+> L11: The point of all this is to stop the model from writing the HTML itself, since that can lead to fake prices or to p
 
 ## 星数曲线
 
@@ -55,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-11-18 · 置信度 high · 依据 README sha `104ee2036f22` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-29 · 置信度 high · 依据 README sha `3802dc4076a0` · [字段定义](../../DATASET.md)*

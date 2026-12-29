@@ -2,9 +2,9 @@
 
 ⭐ 15 · Python · MIT · 推送 2026-12-07 · [GitHub](https://github.com/Ammar-1993/Face-Crypt-Cloud-Arabic) · [官网](https://face-crypt-cloud-184918603595.us-central1.run.app) · 个人维护
 
-**基于人脸识别的无密码云端身份认证系统（阿拉伯语/英语）**
+**用面部识别替代密码的云登录系统，面向阿拉伯语/英语用户**
 
-高级工程毕业设计项目：以 Flask 为后端、Firebase（Firestore/Storage）为云端的生物识别认证系统。通过摄像头采集人脸，用 dlib/face_recognition 提取 128 维编码，经 Fernet（AES-128 + HMAC-SHA256）加密后存储；登录匹配仅在服务器内存中完成，不存储任何人脸图像。含多层活体检测（Laplacian 模糊分析、MediaPipe 浏览器端几何挑战、MiniFASNetV2 ONNX 反欺诈）、速率限制与账户锁定、防枚举、审计日志、WebAuthn passkey 及 AR/EN 双语界面。提供 Docker 与本地 venv 两种部署方式，34 个 pytest 测试。限制：明确声明不防御实时 deepfake 操控攻击。
+基于 Flask 的云端无密码生物识别认证系统：通过摄像头采集人脸，用 dlib 提取 128 维特征编码，经 Fernet（AES-128+HMAC-SHA256）加密后存入 Firestore，匹配在服务器内存完成且不存储原始图像。含三层活体检测（拉普拉斯模糊分析、MediaPipe 主动挑战、MiniFASNetV2 ONNX 反欺骗）、限流锁定、防枚举、管理员仪表盘、审计日志、WebAuthn/Passkey、AR/EN 双语界面。作为毕业设计项目提供，Docker 与本地 venv 两种部署方式，需自备 Firebase 服务账号。
 
 ## 筛选速览
 
@@ -20,16 +20,16 @@
 
 ## 能力要点
 
-- dlib 人脸编码 + Fernet 加密存储，零图像持久化，匹配仅在内存中进行
-- 三层活体检测：Laplacian 静态照片检测、MediaPipe 活动挑战、MiniFASNetV2 AI 反欺诈
-- 速率限制、3 次失败软封锁/5 次永久封锁、防枚举（统一 403 响应）与防时序攻击
-- 管理后台：实时用户管理、安全统计、动态匹配阈值与审计日志分页
+- dlib 128 维人脸编码 + Fernet 加密存储，不保留原始图像
+- 三层活体检测：静态照片/重放/3D 面具欺骗分别对应不同防御层
+- Flask-Limiter 限流、账户软/硬锁定与统一 403 防枚举响应
+- 34 个 pytest 测试覆盖认证流、活体、审计分页与 WebAuthn
 
 ## 适用场景
 
-- 用面部识别替代密码完成网站登录认证
-- 为需要生物识别登录的应用提供带活体检测的参考实现
-- 需要完整审计追踪与账户封锁策略的认证场景学习/演示
+- 为 Web 应用接入无密码人脸登录
+- 需要审计追踪与账户锁定策略的身份认证场景
+- 阿拉伯语/英语双语用户的生物识别门户
 
 ## 场景标签
 
@@ -55,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-11-01 · 置信度 high · 依据 README sha `0b9e4ee89769` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-29 · 置信度 high · 依据 README sha `a9f900e05bb3` · [字段定义](../../DATASET.md)*

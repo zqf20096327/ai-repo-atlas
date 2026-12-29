@@ -2,9 +2,9 @@
 
 ⭐ 14 · Go · MIT · 推送 2026-12-05 · [GitHub](https://github.com/fzxbl/terminal-mcp) · 个人维护 · 中文 README
 
-**给 LLM agent 提供真实 PTY 终端的 MCP 服务器，支持人类接管**
+**给 LLM Agent 提供可观察、可人工接管的真实 PTY 终端的 MCP 服务器**
 
-用 Go 编写的 Model Context Protocol 服务器，向 LLM agent 提供持久伪终端（PTY）会话，可驱动 gdb、python、ssh、vim 等交互式程序。每个会话附带实时 Web 终端 URL，人类可观看 agent 操作并随时接管同一会话，释放后 agent 以 [rc=n] $ command 形式获得人类操作记录继续执行。附带哨兵提示符判定命令边界、跨 shell 切换自动重注入 ulimit 资源上限、append-only 会话日志与 JSON 审计、会话级路由支持负载均衡后水平扩展。单二进制分发，可嵌入既有 MCP 服务器作库使用。限制：非完全无状态，PTY 会话固定于创建节点不可迁移；ulimit 无法约束提权至 root 的进程。
+Go 编写的 Model Context Protocol 服务器，为 Agent 提供持久 PTY 会话（非一次性 exec），支持交互式程序、SSH 与本地模式。核心机制：每个会话带实时 web 终端 URL 供人观看；take over/release 让人接管同一会话，人工输入以 [rc=n] $ cmd 形式回传给 Agent 续跑；会话启动时注入模型不可见的 ulimit 资源护栏并在 shell 切换时重注入；sentinel 标记命令边界，输出剥离 ANSI、超长结果以 output_ref 按需探查；工具调用与原始字节流留档审计，可经 LB 横向扩展。
 
 ## 筛选速览
 
@@ -20,16 +20,17 @@
 
 ## 能力要点
 
-- 真实 PTY 持久会话，支持交互式与全屏程序（gdb/vim/top 等）
-- 人类实时观看并可接管同一会话，释放后 agent 获得完整操作上下文
-- 模型不可见的 ulimit 资源上限，跨 ssh/su/容器切换重注入
-- session_id 内嵌属主节点地址实现跨节点反向代理与水平扩展
+- 人与 Agent 共享同一持久 PTY 会话，take over 后人工命令回传给 Agent 保持上下文
+- 会话级 ulimit 资源护栏，跨 ssh/su/docker exec 自动重注入
+- sentinel 命令边界检测与 ANSI 剥离的 LLM 友好输出，超长结果 output_ref 按需读取
+- 全量审计日志与会话回放，session-level routing 支持 LB 后多节点部署
 
 ## 适用场景
 
-- 让编码 agent 在真实终端里 ssh 到服务器排障、tail 日志
-- agent 执行危险操作时我随时接管输密码或纠正，再交还
-- 多用户/多 agent 并发跑终端会话并审计全部工具调用
+- 让 AI 编码助手的 Agent 在真实终端里 ssh 排查远程服务问题
+- 人实时观看 Agent 终端操作并在其跑偏时立即接管修复
+- 为自主 Agent 设置统一的 ulimit 安全上限
+- 在既有 MCP 服务器上以库形式挂载终端工具
 
 ## 场景标签
 
@@ -54,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-10-31 · 置信度 high · 依据 README sha `cc524d6b110c` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-29 · 置信度 high · 依据 README sha `f0bb893d45df` · [字段定义](../../DATASET.md)*

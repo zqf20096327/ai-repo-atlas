@@ -1,10 +1,10 @@
 # itallstartedwithaidea/MiniAgent
 
-⭐ 14 · Python · NOASSERTION · 推送 2026-12-22 · [GitHub](https://github.com/itallstartedwithaidea/MiniAgent) · [官网](https://itallstartedwithaidea.com/work/advertising-hub/) · 个人维护
+⭐ 14 · Python · NOASSERTION · 推送 2026-12-22 · [GitHub](https://github.com/itallstartedwithaidea/MiniAgent) · [官网](https://itallstartedwithaidea.com/work/advertising-hub/) · 个人维护 · 中文 README
 
-**广告领域可训练 LLM + 14 广告平台 MCP 服务器 + agent 技能**
+**可从零训练的广告领域小模型，附 14 平台 MCP 模板与 agent 技能**
 
-三合一仓库：①基于 minimind 的可从零训练的广告领域 LLM（26M-494M 参数，官方给出 2 小时单卡约 $0.40 的训练流程，含预训练/SFT/DPO/蒸馏数据集）；②14 个广告平台（Google、Meta、TikTok 等）的 MCP 服务器共 80+ 工具，pip 可装，接入 Claude Code、Cursor、LangChain 等；③适配 Claude Code/Codex/Gemini CLI 的 SKILL.md 技能。作者为 15 年企业付费投放从业者。README 自述 104M 模型为 v0.1 概念验证，输出连贯性受模型规模与数据量限制。
+一个仓库包含三部分：基于 minimind fork 从零或微调训练的广告领域小型语言模型（26M-104M 参数，可在单 GPU 约 2 小时完成训练，作者声明 v0.1 概念验证阶段输出连贯性有限）；14 个广告平台的 MCP server 模板（多数工具为占位符，尚未接入真实平台）；以及兼容 Claude Code/Codex/Gemini CLI 的 SKILL.md 格式技能集。提供预训练权重下载、训练数据集、广告领域评测基准与一键安装脚本。面向付费媒体从业者。
 
 ## 筛选速览
 
@@ -20,26 +20,26 @@
 
 ## 能力要点
 
-- minimind 基座广告域重训，单卡 2 小时/约 $0.40 可从零训练
-- 14 广告平台 MCP 服务器（80+ 工具），pip extras 安装
-- Claude Code/Codex/Gemini CLI 兼容的 agent 技能（SKILL.md 标准）
-- 含 Ad-Bench/GAQL-Eval 等 5 个广告领域评测基准
+- 26M-104M 参数广告领域模型，单 GPU 约 2 小时可从零训练
+- 14 个广告平台 MCP server 模板（作者声明多为占位符）
+- 5 个 SKILL.md 技能：账户审计、PPC 计算、安全写入（CEP 协议）
+- 自带 Ad-Bench、GAQL-Eval 等广告领域评测基准
 
 ## 适用场景
 
-- 我想要一个能自己训练的广告投放领域小模型
-- 让 Claude Code/Cursor 通过 MCP 读写我的 Google Ads/Meta 账户
-- 获取 PPC 审计、GAQL 生成、预算计算等广告 agent 技能
+- 训练一个懂 GAQL 和 PPC 术语的自有领域小模型
+- 为 Claude Code / Cursor 等配置广告分析类 MCP 工具与技能
+- 用自带基准评测模型对广告知识的掌握程度
 
 ## 场景标签
 
-`Agent 框架` `模型训练` `微调` · 领域:Agent 开发
+`模型训练` `微调` `模型评测` · 领域:评测与运维
 
 ## 证据(README 行号)
 
 > L24: 1. **A trainable advertising AI** — Fork of minimind (Apache 2.0, 42k stars) retrained on advertising domain data. 
-> L26: 2. **A production MCP server ecosystem** — 14 ad platform connectors (Google, Meta, Microsoft, Amazon, Reddit, Trad
 > L28: 3. **An agent skills platform** — Claude Code skills, Codex skills, Gemini CLI skills for advertising analysis, aud
+> L59: > **Current quality**: The model has absorbed advertising vocabulary and concepts (CPA, ROAS, GAQL, impression shar
 
 ## 星数曲线
 
@@ -55,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-11-01 · 置信度 high · 依据 README sha `203fb29623e5` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-29 · 置信度 high · 依据 README sha `a3d3ea62419d` · [字段定义](../../DATASET.md)*

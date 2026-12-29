@@ -2,9 +2,9 @@
 
 ⭐ 14 · Go · Apache-2.0 · 推送 2026-12-18 · [GitHub](https://github.com/asta-nguyen/kamehadb) · [官网](https://kamehadb.astalife.co) · 个人维护
 
-**连接 10 种数据库的本地优先桌面 GUI，含 AI 对话与 MCP 服务**
+**本地优先的跨平台数据库桌面客户端，可用自然语言对话生成查询**
 
-基于 Wails（Go 内嵌后端 + React 19 前端）的跨平台数据库工作台，支持 PostgreSQL、MySQL、SQLite、MongoDB、Redis 等 10 种引擎的浏览、查询、图表与 ER 图。AI 功能包括读取真实 DDL 上下文的多供应商聊天（OpenAI/Ollama 本地与云端/DeepSeek/Gemini/9Router），生成 SQL 但不由聊天流程执行；另内置只读 MCP 服务器，供 Claude Code、Codex 等客户端经 bearer token 在 127.0.0.1 端点执行受限查询。元数据存本地 SQLite，无遥测。从源码用 pnpm 构建运行，无签名 macOS 构建需处理 Gatekeeper。
+基于 Wails（Go 后端 + React 前端）的桌面数据库工作台，支持 PostgreSQL、MySQL、MariaDB、SQLite、SQL Server、Oracle、ClickHouse、DuckDB、MongoDB、Redis 共 10 种引擎的连接、模式浏览、查询、图表与历史记录。AI 部分：多供应商聊天（Ollama 本地/云、OpenAI、9Router、DeepSeek、Gemini）读取实际 DDL、索引与约束后生成 SQL、MongoDB pipeline 与 Redis 命令，生成结果仅展示待确认、不自动执行；另提供只读 MCP 服务器供 Codex/Claude Code 等客户端查询 schema。元数据存本地 SQLite，无遥测。
 
 ## 筛选速览
 
@@ -12,7 +12,7 @@
 |---|---|---|
 | AI 角色 | `ai-enhanced` | 去掉 AI 部分产品仍成立 |
 | 许可风险 | `permissive` | Apache-2.0 |
-| 部署形态 | `library` | 以包/库形式分发 |
+| 部署形态 | `desktop` | 安装包/桌面程序 |
 | 模型依赖 | local-ok | 支持本地模型 |
 | 硬件要求 | — | 无带数字的原话,不猜 |
 | 安装摩擦 | `low` | 无编译、无系统依赖或容器化 |
@@ -20,17 +20,17 @@
 
 ## 能力要点
 
-- 单一 Go 二进制内嵌后端，本地 SQLite 存元数据、无遥测
-- AI 聊天读取实际 DDL/索引/约束生成 SQL、Mongo 管道与 Redis 命令
-- 只读 MCP 服务器（127.0.0.1 + bearer token），拒绝写语句与 $out/$merge
-- Schema 快照时间线、diff 与自动生成迁移 DDL
+- 10 种数据库引擎在同一桌面应用中管理
+- 多供应商 AI 聊天读取真实 schema 上下文生成 SQL/Mongo pipeline/Redis 命令
+- 生成 SQL 仅展示待审，不经聊天流程执行
+- 内置只读 MCP 服务器（loopback + bearer token）供本地 AI 客户端调用
 
 ## 适用场景
 
-- 在一个桌面应用里同时管理多种 SQL/文档/缓存数据库
-- 让 AI 基于真实 schema 生成并审阅 SQL，不自动执行
-- 让 Claude Code 等 AI 客户端经 MCP 只读检查库结构
-- 对比 schema 快照并生成迁移 DDL
+- 在一个客户端里跨多种数据库浏览 schema 和执行查询
+- 用自然语言对话生成 SQL 并人工确认后使用
+- 让 Codex/Claude Code 等客户端通过 MCP 只读检查数据库 schema
+- 捕获 schema 快照并自动生成迁移 DDL
 
 ## 场景标签
 
@@ -40,7 +40,6 @@
 
 > L7: **KamehaDB** is a local-first, cross-platform desktop database workspace that connects to PostgreSQL, MySQL, MariaDB
 > L14: - **AI with real schema context** — multi-provider chat (OpenAI, Ollama local + cloud, 9Router, DeepSeek, Gemini) r
-> L15: - **Read-only MCP server** — let Codex, Claude Code, Devin CLI, and OpenCode inspect schemas and run read-only SQL/
 
 ## 星数曲线
 
@@ -56,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-10-31 · 置信度 high · 依据 README sha `0566525e9e90` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-29 · 置信度 mid · 依据 README sha `801acf92af5f` · [字段定义](../../DATASET.md)*

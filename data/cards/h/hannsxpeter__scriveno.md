@@ -2,9 +2,9 @@
 
 ⭐ 14 · JavaScript · MIT · 推送 2026-12-19 · [GitHub](https://github.com/hannsxpeter/scriveno) · [官网](https://www.npmjs.com/package/@hxp-tools/scriveno) · 个人维护
 
-**面向 AI 编程代理的长篇写作/出版/翻译命令系统**
+**写作者的 AI 写作工作室：大纲、续写、审校到出版全流程**
 
-运行于 AI 编程代理（Claude Code、Cursor、Gemini CLI 等）内部的命令系统，将代理转变为长篇写作工具：通过 Voice DNA 建立写作者风格档案（15+ 维度，存为 STYLE-GUIDE.md），逐单元在新鲜上下文中起草，再进入润色、出版（KDP/IngramSpark/EPUB/PDF 等）与翻译流程。支持 50 种工作类型与 127 条写作命令，含自动驾驶模式与作家/开发者双模式。安装经 npm/npx 完成。
+以命令集形式运行在用户已有的 AI 应用（Claude Code、Codex、OpenCode 等）内部的写作工具，通过 npx 安装后提供 slash 命令：从想法出发生成大纲、按记录个人风格的 STYLE-GUIDE.md 起草、跨章追踪细节连续性、三视角编辑评审（Critic/Advocate/Editor）、多语言翻译与回译校验、导出 docx/epub 并准备印刷与电子书出版文件。全部稿件与编辑决策保存在本地文件夹，默认含 36 条核心命令，完整档案含 130 条命令、覆盖 50 种写作类型。
 
 ## 筛选速览
 
@@ -20,16 +20,17 @@
 
 ## 能力要点
 
-- Voice DNA 风格档案加载到每次起草，逐单元新鲜上下文写作
-- 覆盖 50 种工作类型（小说、剧本、经文注释等）与 127 条命令
-- 出版输出含 KDP/IngramSpark 包、EPUB、PDF、Fountain、Final Draft、LaTeX
-- 只读状态引擎给出候选代理/本地辅助/人工门禁三类下一步建议
+- 36 条核心命令、完整档案 130 条命令覆盖 50 种写作类型
+- Style DNA：以 STYLE-GUIDE.md 记录并复现个人文风
+- 三视角 Council 评审与连续性/文风检查命令
+- 翻译术语表、回译校验与 docx/epub 导出、出版准备
 
 ## 适用场景
 
-- 让 Claude Code 等代理按我的文风逐章完成整本小说
-- 从初稿一路处理到 KDP/EPUB 出版打包
-- 多语言同步翻译出版并管理术语表
+- 从一个想法或半成品草稿开始规划并起草长篇作品
+- 让多个编辑视角分别点评同一稿章再决定修改
+- 翻译整本书并核对语义偏移
+- 导出并整理印刷版与电子书出版文件
 
 ## 场景标签
 
@@ -37,8 +38,9 @@
 
 ## 证据(README 行号)
 
-> L38: Scriveno is a command system that turns your AI coding agent into a voice-preserving writing studio. Lead with one 
-> L86: Scriveno's core insight: drafted prose should sound like *you*, not like an AI. Before drafting begins, `/scr:profi
+> L3: **Scriveno is an AI writing studio for books, scripts, essays and guides.** Bring a single idea, a folder of notes o
+> L5: It works inside an AI app you already use, such as Claude Code, Codex or OpenCode. Your drafts, notes and editorial 
+> L11: Install Node.js and open a terminal in your writing folder. We recommend Node.js 24 for a new setup. Run this line,
 
 ## 星数曲线
 
@@ -54,4 +56,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-11-02 · 置信度 high · 依据 README sha `f947b43dbb78` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-29 · 置信度 high · 依据 README sha `6bbd2653645e` · [字段定义](../../DATASET.md)*

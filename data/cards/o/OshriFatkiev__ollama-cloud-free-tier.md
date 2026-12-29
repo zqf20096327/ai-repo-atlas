@@ -2,9 +2,9 @@
 
 ⭐ 15 · Python · MIT · 推送 2026-11-24 · [GitHub](https://github.com/OshriFatkiev/ollama-cloud-free-tier) · 个人维护
 
-**追踪 Ollama Cloud 模型在免费层可用性的探测清单**
+**Ollama 云端模型免费额度可用性追踪清单**
 
-非官方追踪仓库：通过最小 prompt 探测 Ollama 云端模型能否从免费 Ollama 账户调用，以表格记录每个模型的可用状态（✅ 免费 / 🔒 需订阅 / ⚠️ 探测失败）与 Ollama 报告的用量等级。探测脚本用 Python/uv 运行，仅记录模型名、状态、HTTP 状态、检查时间与错误摘要；状态基于免费账户观察，可能随时间变化，未测试的已发现模型不展示。附带手动触发的 GitHub Action 工作流。
+追踪 Ollama Cloud 各模型在 Free 账户下是否可用的非官方清单仓库。以最小 prompt（要求回复 OK）探测每个云端模型，记录模型名、状态、HTTP 状态码、探测时间与脱敏错误摘要，并将结果以表格形式渲染进 README，历史结果存入 data/history.jsonl。提供 uv 管理的 Python 脚本用于发现候选模型、逐个或批量探测，以及 GitHub Actions 手动触发的工作流。README 警告：自 2026-11-24 起免费层已失效，全部 23 个被测模型返回 HTTP 402。
 
 ## 筛选速览
 
@@ -20,26 +20,26 @@
 
 ## 能力要点
 
-- 以最小 prompt 逐模型探测免费层可用性并生成状态表
-- 记录模型名、状态、HTTP 状态、检查时间与脱敏错误摘要
-- 提供 discover/probe/render_readme 脚本与手动触发的 GitHub Action
-- MIT 许可，探测需设置 OLLAMA_API_KEY
+- 23 个 Ollama 云端模型的 Free 账户可用性探测结果表
+- 历史探测结果保存于 data/history.jsonl（追溯至 2026 年 5 月）
+- 提供 discover/probe/render 三个 uv 管理的 Python 脚本
+- GitHub Actions 手动触发工作流，secret 配置 API key
 
 ## 适用场景
 
-- 我想知道哪些 Ollama 云模型现在免费账户能用
-- 选择免费层可用的云端模型做开发测试
-- 跟踪某模型免费可用状态的变化
+- 查询某个 Ollama 云端模型当前是否可用免费账户访问
+- 回溯历史上哪些模型曾在免费层可用
+- 自行运行探测脚本检查最新模型状态
 
 ## 场景标签
 
-`精选清单` · 领域:学习与行业
+ · 领域:LLM 生态/模型可用性追踪
 
 ## 证据(README 行号)
 
-> L3: Unofficial tracker for Ollama cloud models that work on the Free Ollama Cloud tier.
-> L5: This repo checks whether Ollama cloud models can be used from a Free Ollama account.
-> L9: > Can this Ollama cloud model run on Free right now?
+> L8: Unofficial tracker for Ollama cloud models that worked on the Free Ollama Cloud tier.
+> L27: |Model|Free?|
+> L55: Each model is tested with a minimal prompt:
 
 ## 星数曲线
 
@@ -55,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-10-31 · 置信度 high · 依据 README sha `0cab38823d7b` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-29 · 置信度 high · 依据 README sha `8915c9013e58` · [字段定义](../../DATASET.md)*

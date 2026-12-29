@@ -2,9 +2,9 @@
 
 ⭐ 14 · JavaScript · MIT · 推送 2026-12-24 · [GitHub](https://github.com/unytics/bi-components) · [官网](https://unytics.io/bi-components/) · 组织维护
 
-**可嵌入的仪表盘 HTML 标签库，供 LLM 安全生成仪表盘**
+**让应用、开发者和 LLM 以 HTML 标签写嵌入式仪表盘的组件库**
 
-BI Components 以标准 Web Components 形式提供 `<score-card>`、`<bar-chart>`、`<data-table>` 等仪表盘标签。主用途是让语言模型按系统提示词生成简短 HTML 仪表盘，应用将其置于沙框 iframe 中显示，无网络访问，且每条查询由宿主应用校验访问权限与行级安全。同一套标签也可脱离模型独立运行，用 DuckDB-WASM 在浏览器查询 Parquet/CSV/JSON 文件。无构建步骤、vanilla ES 模块实现，图表用 Apache ECharts，MIT 许可，由 Unytics 维护。
+BI Components 是一组仪表盘 HTML 标签（`<score-card>`、`<bar-chart>` 等 28 个标签），嵌入在已有应用（Streamlit、内部门户、Claude/ChatGPT 的 MCP Apps）中运行，而非独立 BI 工具。每个标签以业务名提问，由用户自带的引擎（浏览器内 DuckDB-WASM、自有服务器、Supabase/Cube 等托管引擎）执行查询并应用查看者权限。为 LLM 提供带校验器回环的密封沙箱，模型输出只能请求数值。同一页面可经 output 标签渲染为邮件、Teams/Slack 卡片、Excel 或图片。
 
 ## 筛选速览
 
@@ -20,16 +20,17 @@ BI Components 以标准 Web Components 形式提供 `<score-card>`、`<bar-chart
 
 ## 能力要点
 
-- 十余个声明式 HTML 标签构成模型可稳定输出的仪表盘语法
-- 生成代码运行在 `iframe sandbox` 内，无网络访问，不可读取宿主页面
-- 查询经宿主应用校验并应用查看者行级权限
-- 支持语义层度量名或直接 SQL 表达式两种写法
+- 28 个仪表盘 HTML 标签，由开发者、应用或 LLM 书写
+- 密封沙箱内运行 LLM 写入的标签，校验错误回传给模型
+- 自带引擎接入：DuckDB-WASM 浏览器内查询、自有 API、Supabase/Cube
+- 同一页面可输出为邮件、Slack/Teams 卡片、Excel、PNG
 
 ## 适用场景
 
-- 在产品内嵌 LLM 生成的用户级仪表盘并保证权限隔离
-- 把静态 HTML 页面变成可交互的仪表盘，无需后端
-- 为生成式 AI 应用提供受限的数据展示输出格式
+- 在现有业务应用或内部门户中嵌入仪表盘
+- 让 LLM 通过密封沙箱生成只能查询数值的仪表盘
+- 用 DuckDB-WASM 对 CSV/Parquet 文件做无服务器查询展示
+- 将仪表盘定时渲染为邮件或 Slack 卡片发送
 
 ## 场景标签
 
@@ -37,8 +38,9 @@ BI Components 以标准 Web Components 形式提供 `<score-card>`、`<bar-chart
 
 ## 证据(README 行号)
 
-> L13: 1. **Let a language model build dashboards for your users, safely.** A dashboard is a few lines of plain HTML, simp
-> L47: The same components run on their own, with DuckDB-WASM querying files in the browser. No backend, no build step:
+> L11: **BI Components** are HTML tags for dashboards (`<score-card>`, `<bar-chart>`, `<data-table>`…) that your apps, you
+> L13: It is not a BI tool. It puts dashboards **inside the apps you already have**: Streamlit, an internal portal, a busi
+> L16: - **Made for LLMs.** 28 tags a model writes well, a validator whose errors go back to the model, and a sealed frame
 
 ## 星数曲线
 
@@ -54,4 +56,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-04 · 置信度 mid · 依据 README sha `659e89e451f3` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-29 · 置信度 high · 依据 README sha `3d5f7af7ee99` · [字段定义](../../DATASET.md)*

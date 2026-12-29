@@ -2,9 +2,9 @@
 
 ⭐ 14 · Python · MPL-2.0 · 推送 2026-12-17 · [GitHub](https://github.com/dermatologist/genomic-tokenizer) · [官网](https://www.biorxiv.org/content/10.1101/2025.04.02.646836v1) · 个人维护
 
-**面向 DNA 序列的生物驱动分词器，供预训练 Transformer 模型**
+**面向 DNA 序列的生物学驱动分词器（Python 库）**
 
-以 Python 包提供的 DNA 序列分词器，将分子生物学中心法则的流程编码进 HuggingFace transformers 的标准 tokenizer 接口，用于在 DNA 序列上预训练基础 Transformer 模型。分词机制：定位首个起始密码子 ATG，从其起按长度 3 切分密码子，同义密码子映射为同一 token，终止密码子转为 [SEP] token；Fasta 头部信息被忽略。面向基因组学与生物信息学研究者，作者附有预印本与引用条目，请求使用者在研究中引用。
+为 DNA 序列提供符合分子生物学中心法则的分词器，以标准 tokenizer 接口嵌入 HuggingFace transformer 生态。算法流程：识别起始密码子 ATG，从其开始按 3 个碱基切分密码子，同义密码子归并为同一 token，终止密码子转为 [SEP]。可用于在 DNA 序列上预训练 transformer 基础模型。通过 PyPI 安装，也可从仓库安装最新版本，作者请求使用者引用并附预印本。
 
 ## 筛选速览
 
@@ -20,20 +20,19 @@
 
 ## 能力要点
 
-- 按中心法则流程切分：从首个 ATG 起按密码子（长度 3）分词
-- 同义密码子映射为同一 token，终止密码子输出 [SEP]
-- 兼容 HuggingFace transformers 标准分词器接口
-- 支持直接读取 Fasta 序列（头部忽略）
+- 从 ATG 起始密码子按密码子（3 碱基）切分序列
+- 同义密码子归并为同一 token，终止密码子转为 [SEP]
+- 输出兼容 HuggingFace transformer 的标准 tokenizer 接口
+- 可用于在 DNA 序列上预训练基础 transformer 模型
 
 ## 适用场景
 
-- 在 DNA 序列语料上预训练基础 Transformer 模型
-- 以密码子/同义性为单位做基因组序列的 token 化
-- 接入 HuggingFace 流水线处理 Fasta 输入
+- 为 DNA 大语言模型的预训练准备生物学驱动的分词
+- 在生物信息学流程中把 DNA 序列转成模型输入 token
 
 ## 场景标签
 
- · 领域:生物信息学/NLP 工具
+ · 领域:生物信息学/基因组学
 
 ## 证据(README 行号)
 
@@ -54,4 +53,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-10-31 · 置信度 high · 依据 README sha `f1d431993e1f` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-29 · 置信度 mid · 依据 README sha `9b7154d1d6b6` · [字段定义](../../DATASET.md)*

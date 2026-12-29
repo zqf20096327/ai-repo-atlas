@@ -2,9 +2,9 @@
 
 ⭐ 15 · Go · MIT · 推送 2026-12-22 · [GitHub](https://github.com/DesmondSanctity/pinax) · [官网](https://pinax.dev) · 个人维护
 
-**把任意公开文档站点变成本地 MCP 服务的 Go CLI**
+**把公开文档站点变成本地 MCP 服务器的 Go CLI**
 
-单二进制 Go 命令行工具：抓取公开文档站点，经 llms.txt、sitemap 或有界 BFS 爬取发现页面并索引结构，以 stdio MCP 服务形式向 Claude Desktop、Cursor、Windsurf、Copilot 等客户端暴露 list_sections、search_pages（BM25）、get_section_pages、get_page 四个工具；get_page 按需实时抓取并返回 Markdown，配合 SQLite 持久缓存。内置 Stripe、React 等编目，支持多个 manifest 统一服务。JS 渲染站点需自备 Jina Reader API key 或关闭渲染器；不支持私有文档认证，无定时重爬。
+Go 编写的命令行工具：爬取公开文档站点、建立本地全文索引，并通过 MCP 协议向客户端（Claude Code、Cursor、OpenCode 等）暴露六个工具（列出文档、列章节、全文搜索、取章节、实时取页、变更对比）。搜索在本地文本索引上进行，页面实时从源站抓取并缓存于 SQLite；无嵌入模型、无云端依赖，单个静态二进制运行。渲染 JS 站点需配置 Jina Reader 的 API key。
 
 ## 筛选速览
 
@@ -20,26 +20,27 @@
 
 ## 能力要点
 
-- llms.txt → sitemap → BFS 的页面发现链路
-- 四工具 MCP 接口：list_sections / search_pages（BM25）/ get_section_pages / get_page
-- get_page 实时抓取返回 Markdown，附 SQLite 页面缓存
-- JS SPA 站点可选 Jina Reader 渲染（自备 key，可 --renderer=off 关闭）
+- 公开文档站点一键索引为本地 MCP server
+- 六个 MCP 工具：搜索、章节浏览、实时取页、变更对比
+- 全文搜索本地运行，无嵌入模型与云端依赖
+- 单静态二进制，支持 Homebrew、预编译包与源码构建
 
 ## 适用场景
 
-- 给编码 agent 接入目标框架的最新文档，避免训练截止导致的过期 API
-- 在一个 MCP 服务里跨多个已索引文档站统一搜索
-- 查看 agent 正在调用哪些文档工具的日志 UI
+- 让编码 agent 查询项目所用版本的真实文档
+- 避免 agent 因训练数据过时而引用已废弃 API
+- 本地索引多个文档站并跨站全文搜索
+- 对比文档站两次刷新之间的变更
 
 ## 场景标签
 
-`网页抓取` · 领域:效率与自动化
+`RAG` · 领域:知识与检索
 
 ## 证据(README 行号)
 
-> L17: Pinax is a small Go CLI that crawls a public documentation site, indexes its
-> L18: structure, and exposes it to any Model Context Protocol
-> L19: client (Claude Desktop, Cursor, Windsurf, Copilot, custom agents) as four
+> L16: Pinax is a small Go CLI that crawls a public documentation site, indexes its
+> L17: text, and exposes it to any Model Context Protocol
+> L112: `pinax init` connects Claude Code, Cursor and OpenCode for one project. To
 
 ## 星数曲线
 
@@ -55,4 +56,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-10-31 · 置信度 high · 依据 README sha `53a01ed879ed` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-29 · 置信度 high · 依据 README sha `ef1fd63129e5` · [字段定义](../../DATASET.md)*

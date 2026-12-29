@@ -2,9 +2,9 @@
 
 ⭐ 15 · Rust · MIT · 推送 2026-11-15 · [GitHub](https://github.com/leehuwuj/refiner) · 个人维护
 
-**用 LLM 翻译或润色文本的桌面应用（macOS/Windows）**
+**菜单栏 AI 文本翻译/润色工具，macOS/Windows 桌面应用**
 
-基于 Tauri 的 AI 文本处理桌面应用：读取输入文本，调用 LLM 进行翻译（目标语言）或按自定义提示词润色，支持通过快捷键 Cmd+E 快速翻译选中文本。提供商支持 OpenAI、Ollama（本地离线模式）、Gemini、Groq，使用 OpenAI 需配置 API key。macOS 从 Release 页下载 .dmg 安装，快捷键功能需授予辅助功能权限；Linux 尚未支持。
+运行在菜单栏/系统托盘的桌面应用，提供翻译、纠错与润色三种文本处理操作。通过全局快捷键（macOS ⌘E / Windows Ctrl+E）读取任意应用中选中的文本，在主窗口或光标旁的紧凑弹窗中处理；支持选择按钮图标触发。LLM 后端支持 Ollama（本地离线）、OpenAI 及 OpenAI 兼容服务器、Gemini、Groq，各模式可自定义 prompt。附带语言分析功能，可选记录输入并生成 CEFR 水平 HTML 报告。需 Rust 1.92+ 从源码构建；macOS 需辅助功能权限，Windows 依赖 UI Automation。
 
 ## 筛选速览
 
@@ -20,15 +20,16 @@
 
 ## 能力要点
 
-- 文本翻译与自定义提示词润色
-- 支持 OpenAI、Ollama、Gemini、Groq 四种提供商，Ollama 可本地离线运行
-- Cmd+E 快捷键快速翻译选中文本
+- 全局快捷键读取任意应用选中文本并就地弹出处理结果
+- 支持 Ollama 本地离线推理与 OpenAI/Gemini/Groq 后端
+- 按模式自定义 prompt，支持语言变量占位符
+- 可选语言分析报告（CEFR 估计、常见错误、学习计划）
 
 ## 适用场景
 
-- 日常阅读或写作时快速翻译选中的文本
-- 用本地 Ollama 离线翻译，不外发数据
-- 用自定义提示词按不同风格润色文本
+- 在任意应用中快捷翻译或润色选中的文本
+- 无网络环境下用本地 Ollama 离线处理文本
+- 记录自己的输入并让模型生成语言学习分析报告
 
 ## 场景标签
 
@@ -36,8 +37,9 @@
 
 ## 证据(README 行号)
 
-> L5:  Refiner : A simple AI-powered application for translating or refining text.
-> L8:  - [x] Translation: Translate inputted text to a target language.
+> L3: A small AI-powered app for translating, correcting and refining text. It
+> L10: - **Translate / Correct / Refine** in the main window, side by side.
+> L18: - **Providers**: Ollama (local / offline), OpenAI and OpenAI-compatible
 
 ## 星数曲线
 
@@ -53,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-10-30 · 置信度 high · 依据 README sha `ccc032c337fc` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-29 · 置信度 high · 依据 README sha `3b5cf575deb0` · [字段定义](../../DATASET.md)*

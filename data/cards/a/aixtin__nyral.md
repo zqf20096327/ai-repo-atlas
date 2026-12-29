@@ -2,9 +2,9 @@
 
 ⭐ 14 · Kotlin · MIT · 推送 2026-12-27 · [GitHub](https://github.com/aixtin/nyral) · [官网](https://atin.asia/nyral/) · 个人维护 · 中文 README
 
-**运行在 Android 手机上的开源个人 AI Agent，本地记忆+自带模型密钥**
+**Android 本地个人 AI 代理：长期记忆+自写日记+25+工具**
 
-一款面向 Android 的个人 Agent 应用：LLM 对话、端上长期记忆（bge-small ONNX 向量 + SQLite）、SSH 远程操作、Agent 自驱浏览器与语音/附件多模态集成在单一 App 中。推理不发生在手机端，需要用户自备任意 OpenAI 兼容端点的 Base URL + API Key；聊天、记忆与文件默认存于本地 SQLite，无账号、无遥测。内置 32 个工具（13 组能力），工具调用上限 40 轮，支持 MCP 客户端与服务端、危险操作二次确认与 SSRF 防护。安装靠 APK 或源码构建（JDK 17 + Android SDK）。
+运行在 Android 手机上的个人 AI 代理：对话与长期记忆存于本地 SQLite，按语义检索；后台“史官”每天把内容归档成可翻页的日记本；内置 25+ 工具（网页、浏览器、文件、SSH、shell、MCP、定时任务），可在执行时请求权限并可拒绝操作；通过桥接已有 Termux 获得工具链（root 走身份桥接，非 root 走 RUN_COMMAND）。无账号，数据留在设备，需自带模型 API key，支持任意 OpenAI 兼容端点。以 APK 分发，Android 12+ arm64。
 
 ## 筛选速览
 
@@ -12,35 +12,34 @@
 |---|---|---|
 | AI 角色 | `ai-native` | 本体是模型或模型工具 |
 | 许可风险 | `permissive` | MIT |
-| 部署形态 | `desktop` | 安装包/桌面程序 |
-| 模型依赖 | — | README 未给出锁定关系 |
+| 部署形态 | `None` |  |
+| 模型依赖 | locked-api |  |
 | 硬件要求 | — | 无带数字的原话,不猜 |
-| 安装摩擦 | `medium` | 含编译或系统依赖之一 |
+| 安装摩擦 | `low` | 无编译、无系统依赖或容器化 |
 | 成熟度 | — | 结构信号不足 |
 
 ## 能力要点
 
-- 端上长期记忆：bge-small ONNX 向量 + 关键词双路检索，SQLite 存储
-- 32 个内置工具覆盖网络/SSH/浏览器/设备控制/定时任务
-- MCP 双向：可接 Streamable HTTP MCP 服务器，自身也是只读 MCP 服务器
-- 危险操作确认门、SSRF 校验、js_run 沙箱与危险命令拦截
+- 本地 SQLite 长期记忆与知识库，按语义召回
+- 后台史官每日归档生成日记本书
+- 25+ 内置工具与 MCP，权限在工作时逐次请求
+- 桥接已有 Termux 提供工具链，非 root 用 RUN_COMMAND
 
 ## 适用场景
 
-- 在手机上拥有一个带长期记忆的个人 AI 助手，数据不出设备
-- 通过对话让 Agent 操作 SSH 远程主机和第三方 App
-- 让 Agent 自主浏览网页、填表单并完成多步任务
-- 用桌面 Agent 通过 MCP 查询手机状态与本地记忆
+- 在手机上运行一个有长期记忆的个人 AI 助手
+- 让代理通过 SSH/Termux 执行远程与本地运维操作
+- 自带 key 接任意 OpenAI 兼容模型端点，数据不出设备
 
 ## 场景标签
 
-`AI 助手` `Agent 记忆` `浏览器自动化` · 领域:Agent 开发
+`AI 助手` `Agent 记忆` · 领域:Agent 开发
 
 ## 证据(README 行号)
 
-> L14: ### An open-source personal agent that lives on your Android phone
-> L37: > Nyral does not run a multi-GB LLM on your phone. Chats, memory and files stay in a local SQLite database; inferen
-> L65: Nyral is an open-source personal agent for Android: LLM chat, long-term local memory, SSH remote operations, web to
+> L3: **A personal AI agent that lives on your Android phone — with memory, a diary, and hands.**
+> L30: - **Hands, with a gate.** 25+ built-in tools: web, browser, files, SSH, shell, MCP, scheduled tasks. Permissions ar
+> L37: 2. Pick a provider (DeepSeek / GLM / MiMo built in, or any OpenAI-compatible endpoint) and paste your key.
 
 ## 星数曲线
 
@@ -56,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-11-26 · 置信度 high · 依据 README sha `b27ea07d8dbe` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-29 · 置信度 high · 依据 README sha `36e51618b578` · [字段定义](../../DATASET.md)*

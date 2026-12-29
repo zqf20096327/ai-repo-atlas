@@ -2,9 +2,9 @@
 
 ⭐ 14 · TypeScript · NOASSERTION · 推送 2026-12-27 · [GitHub](https://github.com/Jeremy8776/AIModelDB) · 个人维护
 
-**桌面端 AI 模型聚合目录：多源同步、检索与元数据校验**
+**AI 模型目录桌面应用：聚合多源模型元数据并校验**
 
-基于 Electron + React 的桌面应用，将 Hugging Face、Civitai、OpenModelDB、Artificial Analysis 等来源的模型元数据聚合到本地统一数据库，支持按领域、许可证、商用标签过滤，手动编辑在重新同步后保留。可调用 OpenAI/Anthropic/Google/DeepSeek API 校验并富化模型元数据，CJK 来源模型同步时经 Google Translate 自动译为英文。API 密钥本地加密存储；提供 Windows/macOS/Linux 安装包与源码构建流程。属 DataCert AI 三仓库本地栈的注册层。
+基于 Electron/React 的桌面应用，将 Hugging Face、Civitai、OpenModelDB、OpenRouter 等 30 余个来源的模型、MCP 服务器与技能元数据聚合为本地数据库，支持按领域、许可证、商用条款等过滤，同步时保留手工编辑。可选启用 LLM 填补空白字段（OpenAI、Anthropic、Google、DeepSeek 或本地 Ollama）。内置本地 MCP 服务器，可让 Claude Code、Cursor 等 agent 检索、补全与校验记录，写入走审查队列与访问级别控制。三平台提供安装包，自动更新，API key 经系统密钥库加密。
 
 ## 筛选速览
 
@@ -13,32 +13,33 @@
 | AI 角色 | `ai-ecosystem` | LLM/agent 周边工具 |
 | 许可风险 | `none` | NOASSERTION |
 | 部署形态 | `desktop` | 安装包/桌面程序 |
-| 模型依赖 | — | README 未给出锁定关系 |
+| 模型依赖 | local-ok | 支持本地模型 |
 | 硬件要求 | — | 无带数字的原话,不猜 |
 | 安装摩擦 | `low` | 无编译、无系统依赖或容器化 |
 | 成熟度 | — | 结构信号不足 |
 
 ## 能力要点
 
-- 聚合 Hugging Face、Civitai、OpenModelDB 等多源模型元数据到统一数据库
-- 可选调用 OpenAI/Anthropic/Google/DeepSeek 校验并富化模型元数据
-- 手动编辑在同步后保留，API 密钥本地加密
-- CJK 来源模型同步时经 Google Translate 自动译为英文，无需 API key
+- 聚合 30 余来源的模型/MCP/技能元数据为单一数据库
+- LLM 填补空白字段且不覆盖已有值，支持本地 Ollama
+- 本地 MCP 服务器供 agent 检索、补全与校验记录
+- agent 写入审查队列、只读连接与 OAuth 2.1+PKCE 登录
 
 ## 适用场景
 
-- 在一个桌面应用里统一浏览多个模型站的模型目录
-- 按许可证、商用许可、领域等条件筛选查找模型
-- 对模型元数据做 AI 校验与人工整理
+- 集中管理跨 Hugging Face、Civitai 等来源的模型目录
+- 批量筛选支持商用许可证的模型
+- 让本地 agent 自动补全并校验模型元数据记录
 
 ## 场景标签
 
- · 领域:AI 模型管理/桌面工具
+ · 领域:AI 开发工具/模型管理
 
 ## 证据(README 行号)
 
-> L27: |**AI Model DB**|Registry and directory for models, providers, capabilities, MCP servers, skills, and install metad
-> L38:  Aggregate AI models from Hugging Face, Civitai, and more into one unified database.
+> L5:  The registry and directory for AI models, providers, capabilities, and ecosystem metadata
+> L36: |**AI Model DB**|Registry and directory for models, providers, capabilities, MCP servers, skills, and install metad
+> L155: Your own AI agents can read the database and fill its gaps. Turn it on in **Settings > Agent Access**. The app the
 
 ## 星数曲线
 
@@ -54,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-11-01 · 置信度 high · 依据 README sha `f997ad90590f` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-29 · 置信度 mid · 依据 README sha `8fed711b928e` · [字段定义](../../DATASET.md)*

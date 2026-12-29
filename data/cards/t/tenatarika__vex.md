@@ -2,15 +2,15 @@
 
 ⭐ 14 · Rust · MIT · 推送 2026-12-23 · [GitHub](https://github.com/tenatarika/vex) · 个人维护
 
-**面向 AI agent 的混合代码检索工具（结构+语义）**
+**为 AI agent 提供快速混合代码搜索的 Rust CLI/MCP 工具**
 
-Rust 编写的单二进制代码索引与检索工具：用 tree-sitter 对 20 种语言建索引，提供符号存在性检查、类体提取、binder 级引用查找、调用图查询等命令。检索为三通道混合：结构 FST + BM25 + 语义 HNSW 嵌入（可插拔 embedder），经 RRF 融合，号称索引后查询约 4-5ms。语义搜索为可选（--semantic），结构搜索无需模型下载。自带 MCP server 供 Claude Code 等 agent 集成。非 LSP 替代，无重构与依赖内跳转；动态分发、类级装饰器等不可见（LIMITATIONS.md）。macOS/Linux/Windows 提供预编译二进制。
+单二进制代码搜索工具：索引时构建 FST + BM25 + 调用图 + 类型层级 + 三跳索引，查询时以三通道混合（结构 FST 名称、BM25 稀有词、语义 HNSW 嵌入）经 RRF 融合返回排序结果，符号查询约 4-5ms。支持 20 种语言（tree-sitter），8 种语言提供 binder 级严格引用解析，提供 vex callers/callees/show/usages 等命令。通过 vex-mcp 提供 MCP 服务器接入 agent 工作流，输出紧凑以节省 token。作者明确列出局限：非 LSP 替代、无动态派发可见性、Python 框架模式覆盖有缺口。
 
 ## 筛选速览
 
 | 维度 | 判定 | 备注 |
 |---|---|---|
-| AI 角色 | `ai-enhanced` | 去掉 AI 部分产品仍成立 |
+| AI 角色 | `ai-ecosystem` | LLM/agent 周边工具 |
 | 许可风险 | `permissive` | MIT |
 | 部署形态 | `desktop` | 安装包/桌面程序 |
 | 模型依赖 | — | README 未给出锁定关系 |
@@ -20,16 +20,16 @@ Rust 编写的单二进制代码索引与检索工具：用 tree-sitter 对 20 �
 
 ## 能力要点
 
-- 结构 FST + BM25 + 语义 HNSW 三通道检索，RRF 融合
-- 持久化调用图：vex callers/callees 毫秒级查询
-- tree-sitter 索引 20 种语言，8 种语言支持 type-aware --strict usages
-- 单二进制、零配置、无 Docker/LSP，附带 MCP server
+- FST+BM25+HNSW 三通道混合搜索，RRF 融合，预建索引后约 4-5ms 查询
+- tree-sitter 索引 20 种语言，8 种支持 --strict binder 级引用解析
+- vex-mcp MCP 服务器接入 agent 工作流，紧凑输出平均省约 6x token
+- 单二进制零配置，无需 LSP 服务器、数据库或 Docker
 
 ## 适用场景
 
-- AI agent 编码工作流中做 token 高效的符号检索
-- 大型代码库中按名称或语义查找符号与提取类体
-- 分析谁调用了某符号（callers/callees）
+- 在 Claude Code 等 agent 会话中做快速符号搜索与调用图查询
+- 不记得确切符号名时按语义找代码，同时避免纯语义搜索的噪声
+- 从压缩后的 JS/CSS 中提取符号体以节省上下文 token
 
 ## 场景标签
 
@@ -37,9 +37,9 @@ Rust 编写的单二进制代码索引与检索工具：用 tree-sitter 对 20 �
 
 ## 证据(README 行号)
 
-> L10: Fast hybrid structural + semantic code search. **V**ector + ind**ex**.
-> L26: - **3-channel hybrid search** — structural FST (names) + BM25 (rare body terms) + semantic HNSW (meaning), fused vi
-> L82: - The first `vex index --semantic` downloads the ~86 MB embedding model; structural search needs no download.
+> L21: **Pick the right tool**: `vex check` for "does `Foo` exist?", `vex search` for "find me something about retries". `
+> L63: **Best for**: fast symbol search in AI agent workflows where token efficiency matters. Not a replacement for LSP-ba
+> L83: - `vex-search-mcp` only installs the MCP server. It runs the `vex` CLI, so install `vex-search` too and keep `vex` 
 
 ## 星数曲线
 
@@ -55,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-10-31 · 置信度 high · 依据 README sha `5535a353d6fb` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-29 · 置信度 mid · 依据 README sha `552a110a179d` · [字段定义](../../DATASET.md)*

@@ -2,43 +2,43 @@
 
 ⭐ 14 · Python · Apache-2.0 · 推送 2026-11-19 · [GitHub](https://github.com/MacPaw/Fast-dLLM-mlx) · 组织维护
 
-**Apple Silicon 上扩散语言模型的 MLX 推理加速实现**
+**在 Apple Silicon 上以 MLX 运行扩散语言模型的推理引擎**
 
-MacPaw 发布的 MLX 推理实现，将 NVLabs/Fast-dLLM 的免训练加速思路移植到 Apple Silicon，面向 Dream 风格扩散语言模型（如 DiffuCoder）与 DiffusionGemma。提供双缓存解码、带概率阈值的并行 token 生成，并附带多个基准脚本与 mlx-vlm 等路径的对比。基准提示集来自 prompts/ 目录的有限样本，结果定位为方向性参考；需 uv 或 pip 从源码安装，运行于 MLX 环境。
+NVLabs/Fast-dLLM 思路在 MLX 上的实现，面向 Apple Silicon 上的 Dream 式扩散语言模型，提供免训练的推理加速：Dream 架构推理、双缓存解码、按概率阈值并行生成 token，并新增 DiffusionGemma 推理路径与模板填充锚点功能。附带多个基准脚本（Fast-dLLM、Dream、Qwen mlx_lm），输出 CSV/JSON 摘要；README 说明样本有限、结果仅具方向性参考价值。安装通过 uv sync 或 pip install -e . 从源码完成。
 
 ## 筛选速览
 
 | 维度 | 判定 | 备注 |
 |---|---|---|
-| AI 角色 | `ai-native` | 本体是模型或模型工具 |
+| AI 角色 | `ai-ecosystem` | LLM/agent 周边工具 |
 | 许可风险 | `permissive` | Apache-2.0 |
 | 部署形态 | `library` | 以包/库形式分发 |
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |
 | 安装摩擦 | `low` | 无编译、无系统依赖或容器化 |
-| 成熟度 | `idea` | |
+| 成熟度 | — | 结构信号不足 |
 
 ## 能力要点
 
-- Dream 架构在 MLX 上的推理实现
-- Fast-dLLM 免训练加速思路的 MLX 版本（双缓存解码、并行 token 生成）
-- 含 DiffusionGemma 推理与 Fast DiffusionGemma 路径
-- 多组基准脚本输出 CSV/JSON 汇总
+- Dream 架构扩散语言模型的 MLX 推理实现
+- 双缓存解码与概率阈值并行 token 生成
+- DiffusionGemma 推理路径与模板填充（固定锚点去噪）
+- 基准脚本输出 CSV/JSON 摘要并支持自定义提示集
 
 ## 适用场景
 
-- 在 Mac 上运行 Dream 风格扩散语言模型并加速推理
-- 对比 MLX 各变体与 Qwen mlx_lm 基线的生成性能
-- 研究块扩散生成在 Apple Silicon 上的表现
+- 在 Mac 上本地运行和加速 Dream/DiffuCoder 等扩散语言模型
+- 对比 Fast-dLLM MLX 变体与 mlx-vlm、mlx_lm 基线的生成速度
+- 对扩散模型输出做模板锚点结构控制
 
 ## 场景标签
 
-`推理引擎` · 领域:训练与推理
+`推理引擎` `模型评测` · 领域:评测与运维
 
 ## 证据(README 行号)
 
 > L5: `Fast-dLLM-mlx` implements Dream architecture inference in MLX for Apple Silicon.
-> L9: Dream-style diffusion language models. The focus here is training-free
+> L10: inference speedups for Dream models running on MLX.
 > L16: - Dream architecture inference in MLX
 
 ## 星数曲线
@@ -55,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-11-02 · 置信度 mid · 依据 README sha `44549947649d` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-29 · 置信度 high · 依据 README sha `ea26b8b1dd90` · [字段定义](../../DATASET.md)*

@@ -2,9 +2,9 @@
 
 ⭐ 14 · TypeScript · MIT · 推送 2026-11-02 · [GitHub](https://github.com/vasikmansuri/devmemory) · [官网](https://www.npmjs.com/package/@vasikmansuri/devmemory) · 个人维护
 
-**给 AI 编程 agent 的本地持久记忆：MCP 服务器 + CLI**
+**给 AI 编码 agent 提供本地持久化项目记忆的 MCP 服务器与 CLI**
 
-面向 Claude Code、Cursor 等 MCP 客户端的本地优先记忆层：把项目决策、架构、调试经验、约定等存入 ~/.devmemory 下的单个 SQLite 文件，跨会话自动检索。提供 9 个 MCP 工具（stdio）与 15 个 CLI 命令；搜索基于 SQLite FTS5 关键词检索加 BM25 排序（按重要性/置信度/新近度加权），非语义搜索，改述问题可能漏检。存储前对 API key、token 等做密钥脱敏，项目间隔离，检索内容按不可信数据处理。需 Node.js ≥ 22.12，npm 全局安装或源码构建；Cursor 集成端到端未验证。
+以 MCP 服务器（stdio，9 个工具）和 15 条命令 CLI 的形式，为 Claude Code、Cursor 等 MCP 客户端提供跨会话的项目记忆：记录决策、架构、调试教训与约定，用 SQLite FTS5 做关键词检索并按重要性/置信度/时间加权排序，每条记忆带来源与生命周期管理。数据全部存于本机单个 SQLite 文件，写入前做密钥脱敏，项目间相互隔离。要求 Node.js ≥ 22.12；目前仅关键词检索，不支持语义检索，Cursor 集成未经验证。
 
 ## 筛选速览
 
@@ -20,16 +20,16 @@
 
 ## 能力要点
 
-- 9 个 MCP 工具（stdio）+ 15 个 CLI 命令，JSON 输出与语义化退出码
-- SQLite FTS5 + BM25 关键词检索，结果附评分解释；非语义搜索
-- 存储前密钥脱敏、项目隔离、检索内容按不可信数据包装
-- 本地单文件存储，无遥测、无网络监听；JSON 导入导出
+- 9 个 MCP 工具与 15 条 CLI 命令，支持 JSON 输出与明确退出码
+- SQLite FTS5 关键词检索，BM25 排序并按重要性、置信度、时间加权
+- 存储前密钥脱敏，检索结果按不可信数据处理以防提示注入
+- 项目级记忆隔离，支持去重、冲突提示、可逆归档与导入导出
 
 ## 适用场景
 
-- 让 Claude Code 记住项目决策与调试经验，新会话免重复解释
-- 团队通过 .mcp.json 共享 MCP 记忆服务器配置
-- 用 CLI 在脚本/自动化中检索与管理系统记忆
+- 让 Claude Code 跨会话记住项目架构与技术决策
+- 团队通过 .mcp.json 共享同一套项目记忆配置
+- 用 CLI 在自动化脚本中写入和检索项目知识
 
 ## 场景标签
 
@@ -38,8 +38,8 @@
 ## 证据(README 行号)
 
 > L3: ### Persistent, local-first memory for AI coding agents. An MCP server and CLI for Claude Code, Cursor and other MCP
+> L22: **DevMemory gives your AI agent long-term project memory** through the Model Context Protocol (MCP):
 > L34: - 🔌 **MCP server.** 9 tools over stdio, verified with **Claude Code**. Works with any MCP client.
-> L88: claude mcp add --transport stdio devmemory -- devmemory mcp
 
 ## 星数曲线
 
@@ -55,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-10-31 · 置信度 high · 依据 README sha `61d754671640` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-29 · 置信度 high · 依据 README sha `0f82407c3df1` · [字段定义](../../DATASET.md)*

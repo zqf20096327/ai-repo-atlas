@@ -2,9 +2,9 @@
 
 ⭐ 14 · Nix · 推送 2026-12-26 · [GitHub](https://github.com/Hy4ri/antigravity-flake) · [官网](https://antigravity.google/) · 个人维护
 
-**用 Nix flake 安装 Google Antigravity 全家桶的工具**
+**在 Nix 系统上安装 Google Antigravity CLI/Hub/IDE/SDK 的 flake**
 
-面向使用 NixOS、Home Manager、nix-darwin 或任意 Nix 系统的用户，提供 Google Antigravity 系列 5 个包的安装：CLI（agy 命令）、桌面 Hub、桌面 IDE（含 Linux FHS 变体）与 Python SDK（已对捆绑二进制做 Nix 修补）。提供 nix run 免安装试用、overlay 与直接包两种安装路径，支持 Linux x86_64/aarch64 与 macOS Intel/Apple Silicon。由 GitHub Action 每日自动检查新版并提交更新，flake 本身只下载打包官方发布物，标记为 unfree。
+一个 Nix flake，用于在 NixOS、Home Manager、nix-darwin 及任何带 Nix 的系统上安装并运行 Google Antigravity 工具集，包含五个包：CLI（agy）、桌面 Hub、桌面 IDE（含 FHS 变体，仅 Linux）与 Python SDK。flake 由 GitHub Action 每日自动检查新版本并提交更新。支持 overlay 与 direct package 两种安装方式，另含 Linux 上修复 Antigravity 内置终端沙箱与 Nix 路径冲突的启动时辅助脚本。Antigravity 应用本体为 Google 专有软件（unfree），SDK 为 Apache-2.0。
 
 ## 筛选速览
 
@@ -20,26 +20,26 @@
 
 ## 能力要点
 
-- 提供 CLI、桌面 Hub、桌面 IDE、FHS 变体与 Python SDK 共 5 个包
-- 支持 NixOS、Home Manager、nix-darwin 及任意 Nix 系统
-- overlay 与 direct package 两种安装方式可选
-- GitHub Action 每日自动检测新版本并测试构建
+- 提供 CLI、桌面 Hub、桌面 IDE、Python SDK 共 5 个 Nix 包
+- 每日自动检查并提交新版本（GitHub Action）
+- Linux 启动辅助脚本自动为 Nix 路径注入沙箱 read_file 权限规则
+- overlay 与 direct package 两种安装方式，支持 NixOS/Home Manager/nix-darwin
 
 ## 适用场景
 
-- 在 NixOS 上以声明式方式安装并管理 Antigravity IDE 与 CLI
-- 在 Home Manager 配置中为多用户统一部署 Antigravity 工具
-- 通过 nix run 免安装试用桌面 IDE
-- 在 Nix dev shell 中引入 Antigravity Python SDK
+- 在 NixOS 上以声明式方式管理 Antigravity 工具的安装与更新
+- 通过 nix run 免安装试用 Antigravity CLI 或 IDE
+- 在项目 dev shell 中引入 Antigravity Python SDK
 
 ## 场景标签
 
- · 领域:开发工具/Nix 打包
+ · 领域:开发工具/包管理
 
 ## 证据(README 行号)
 
 > L8: Run and install the Google Antigravity tools on NixOS, Home Manager, nix-darwin, or any system with Nix: the CLI, th
-> L117: The Antigravity apps are proprietary software by Google, under the Google Antigravity license terms; Nix marks the
+> L16: |`antigravity-cli` (default)|Command-line tool|`agy`|
+> L135: The Antigravity apps are proprietary software by Google, under the Google Antigravity license terms; Nix marks the
 
 ## 星数曲线
 
@@ -55,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-11-22 · 置信度 mid · 依据 README sha `26a5aa03dde6` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-29 · 置信度 high · 依据 README sha `8a63d4533785` · [字段定义](../../DATASET.md)*

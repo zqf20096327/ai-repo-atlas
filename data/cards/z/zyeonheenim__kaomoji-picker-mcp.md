@@ -2,9 +2,9 @@
 
 ⭐ 14 · JavaScript · MIT · 推送 2026-12-26 · [GitHub](https://github.com/zyeonheenim/kaomoji-picker-mcp) · [官网](https://github.com/zyeonheenim/kaomoji-picker-mcp) · 个人维护 · 中文 README
 
-**给 MCP 客户端按情绪挑颜文字的服务器**
+**给 MCP 客户端按情绪挑颜文字的服务器（23,670 条/44 类）**
 
-一个零依赖的 MCP 服务器，内置 22,364 条颜文字、38 个中文情绪分类，提供 pick_kaomoji、decorate、search_kaomoji、list_categories 四个工具；每条数据带 clean/fancy/heavy 质量分档，默认只返回不依赖特殊字体的 clean 档。桌面端经 npx 以 stdio 运行，手机端可一键部署到 Vercel/Render 拿远程地址，也支持 Docker 与源码运行，可设 MCP_TOKEN 做访问控制。附带写给 AI 的 SKILL.md 使用手册。
+一个 MCP 服务器，向 Claude Desktop、Cursor 等支持 MCP 的客户端提供四个工具：pick_kaomoji 按心情描述返回 3-5 条候选、decorate 判断整句情绪并配好成品、search_kaomoji 按关键词或符号搜索、list_categories 列出分类。数据为 23,670 条颜文字、44 个情绪分类（含猫/狗/熊等动物独立分类），支持中英日韩情绪词路由，每条按 clean/fancy/heavy 打质量分，默认只返回不依赖特殊字体的 clean 档。零运行时依赖，支持 npx 本机 stdio、Vercel/Render 一键远程部署、Docker、Cloudflare Workers 四种跑法，可设 MCP_TOKEN 令牌做访问控制。
 
 ## 筛选速览
 
@@ -20,25 +20,25 @@
 
 ## 能力要点
 
-- 22,364 条颜文字 / 38 个情绪分类，零依赖
-- 四个 MCP 工具：按心情取候选、整句判情绪加料、关键词搜索、列分类
-- clean/fancy/heavy 质量分档，默认仅返回不糊的 clean 档
-- 支持 stdio、Streamable HTTP、SSE 三种传输，多平台部署路径
+- 四个 MCP 工具：按心情挑选/整句 decorate/关键词搜索/列分类
+- 23,670 条颜文字、44 个分类，动物各有独立分类（猫 661 条、狗 509 条等）
+- 中英日韩情绪词手写映射路由到同一分类
+- 质量分三档（clean 14,185 条），默认只返回不糊的 clean 档
 
 ## 适用场景
 
-- 让 Claude Desktop / Cursor 等客户端在回复里贴上贴合情绪的颜文字
-- 手机客户端连自部署的远程 MCP 实例使用
-- 把颜文字库 fork 后改分类、塞私有数据自用
+- 让聊天 AI 在回复句尾贴一条贴合情绪的颜文字
+- 给支持 MCP 的桌面或手机客户端添加颜文字能力
+- Fork 后自定义分类或增删颜文字数据
 
 ## 场景标签
 
- · 领域:AI 工具/趣味实用
+ · 领域:AI 工具/MCP 生态
 
 ## 证据(README 行号)
 
-> L7: **给 AI 一个「按心情挑颜文字」的能力。22,364 条颜文字，38 个情绪分类，零依赖。**
-> L41: 把整个库塞进上下文是不现实的。所以这里的做法反过来：**AI 说心情，服务端秒回 3-5 条候选**，AI 挑一条贴到句尾。
+> L11: **给 AI 一个「按心情挑颜文字」的能力。23,670 条颜文字，44 个情绪分类，零依赖。**
+> L225: ## Tools（四个工具）
 
 ## 星数曲线
 
@@ -54,4 +54,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-03 · 置信度 high · 依据 README sha `e675530d39f0` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-29 · 置信度 high · 依据 README sha `de17121f57a2` · [字段定义](../../DATASET.md)*

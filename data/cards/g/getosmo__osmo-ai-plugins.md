@@ -2,34 +2,35 @@
 
 ⭐ 15 · MIT · 推送 2026-12-25 · [GitHub](https://github.com/getosmo/osmo-ai-plugins) · [官网](https://getosmo.app/ai-calls/mcp-phone-calls-for-agents) · 组织维护
 
-**让 ChatGPT/Claude 等 AI 客户代打电话并接听的 MCP 服务**
+**让 ChatGPT、Claude 等 AI 代打真实电话并提供 AI 电话前台的 MCP 服务**
 
-OsmO 是托管式 MCP 服务器（URL api.getosmo.app/mcp），让用户的 AI 应用代拨真实电话：向商店、诊所、餐厅咨询营业时间/库存/预约，返回结果、摘要、录音与转录；同时可作为 AI 电话前台接听来电、过滤骚扰并留言。README 给出 ChatGPT、Claude、Cursor、Codex、Gemini CLI、Grok、Perplexity 等 15+ 客户端的逐步接入配置，并提供 Claude Code/Codex 插件与 OpenClaw 技能包。本机无需安装任何程序，浏览器一次登录即可；免费额度 50 credits，接通电话每通 3 credits，联系人外呼与预约需付费 app 计划。
+OsmO 通过托管的 MCP 服务器（Streamable HTTP + OAuth）为 ChatGPT、Claude、Cursor、Codex、Gemini CLI、Grok 等 MCP 客户端提供两项能力：一是代打真实电话，返回结果、摘要、录音与转录；二是 AI 电话前台，接听用户号码来电、筛选骚扰、记录留言与预约。本机无需安装或运行任何程序，浏览器中用手机号和一次性码登录，无 API key。新用户获 50 免费额度，每通接通电话计 3 额度；来电筛选与联系人同步需移动 App 计划。语音支持英语、西班牙语、印地语，不能拨打紧急电话或发送短信。
 
 ## 筛选速览
 
 | 维度 | 判定 | 备注 |
 |---|---|---|
-| AI 角色 | `ai-native` | 本体是模型或模型工具 |
+| AI 角色 | `ai-enhanced` | 去掉 AI 部分产品仍成立 |
 | 许可风险 | `permissive` | MIT |
 | 部署形态 | `None` |  |
-| 模型依赖 | locked-api |  |
+| 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |
 | 安装摩擦 | `low` | 无编译、无系统依赖或容器化 |
 | 成熟度 | — | 结构信号不足 |
 
 ## 能力要点
 
-- 托管 MCP 服务器，本机零安装，27 个工具含 place_call/get_call_status
-- 支持最多 5 通并发外呼，每次来电前返回预览需用户确认
-- AI 电话前台：接听、过滤骚扰、留言与预约（需 app 计划）
-- 语音 AI 支持 English/Spanish/Hindi，Claude/ChatGPT 显示实时通话卡片
+- 托管 MCP 服务器，本机无需安装运行，手机号+一次性码登录，无 API key
+- 代拨真实电话并回报结果、摘要、录音链接与转录，单次最多并发 5 通
+- AI 电话前台：接听来电、筛选骚扰、记录留言与预订，支持 VIP/黑名单规则
+- 在 Claude 与 ChatGPT 中以实时呼叫卡片展示通话状态与录音
 
 ## 适用场景
 
-- 让 AI 打电话问药店营业时间或查库存
-- 打电话改约牙医预约、订餐厅桌位
-- 用 AI 前台代接来电并过滤骚扰电话
+- 让 AI 打电话问药店营业时间、商店库存或改约牙医预约
+- 拨打航空公司客服电话并穿过语音菜单咨询退款
+- 用 AI 前台接听自己的号码、筛掉骚扰电话并代为记录预订
+- 一次让 AI 同时给多家餐厅打电话订位
 
 ## 场景标签
 
@@ -37,9 +38,8 @@ OsmO 是托管式 MCP 服务器（URL api.getosmo.app/mcp），让用户的 AI �
 
 ## 证据(README 行号)
 
-> L5:  Let your AI make real phone calls for you.
-> L65: There is nothing to install or run on your machine. Your AI app connects to OsmO's hosted MCP server.
-> L70: Every app uses the same server URL: **`https://api.getosmo.app/mcp`** (Streamable HTTP, OAuth).
+> L98: There is nothing to install or run on your machine. Your AI app connects to OsmO's hosted MCP server.
+> L103: Every app uses the same server URL: **`https://api.getosmo.app/mcp`** (Streamable HTTP, OAuth).
 
 ## 星数曲线
 
@@ -55,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-11-23 · 置信度 high · 依据 README sha `7db16fea2874` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-29 · 置信度 high · 依据 README sha `abb07d5dc7b2` · [字段定义](../../DATASET.md)*

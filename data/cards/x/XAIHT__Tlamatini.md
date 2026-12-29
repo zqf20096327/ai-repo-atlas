@@ -2,9 +2,9 @@
 
 ⭐ 16 · Python · MIT · 推送 2026-12-27 · [GitHub](https://github.com/XAIHT/Tlamatini) · [官网](https://xaiht.org) · 个人维护
 
-**Windows 本地优先的 AI 开发与自动化工作台，覆盖代码/3D/硬件**
+**Windows 本地 AI 开发自动化环境：语音+Agent 编码/3D/硬件**
 
-面向 Windows 10/11 的本地优先 AI 开发与自动化环境（MIT 开源，v1.91.1）：提供语音输入、可编辑画布与实时教学（Interactor）、真实终端命令执行（Terminater）、86 个可视化工作流代理与 110 个内置工具，集成 Unreal Engine、Blender MCP、STM32/ESP32/Arduino/ESPHome 硬件、FAISS+BM25 混合检索与外部 MCP 客户端（最多五个服务器）。本地运行控制配合云端推理；README 声明完整体验需另行购买 Ollama Pro 订阅，各外部集成需自备对应工具链与硬件。
+面向 Windows 的本地优先 AI 开发与自动化环境，将语音对话、编辑器伴学、工作流 Agent 与工具调用组合在一起：内含 94 个工作流 Agent、118 个内置工具，覆盖代码、Unreal/Blender 3D、STM32/ESP32 固件编译上传、后量子加密文件、Canvas 文档与 Voice Mode。MIT 开源，但完整体验需要 Ollama Pro 订阅提供的云端容量；语音可由 NVIDIA GPU 本地识别。
 
 ## 筛选速览
 
@@ -20,25 +20,27 @@
 
 ## 能力要点
 
-- 86 个工作流代理（67 个可从聊天调用）与 110 个内置工具
-- Interactor 实时编辑器教学与 Terminater 逐键终端执行
-- Unreal/Blender/STM32/ESP32/Arduino/ESPHome 集成
-- 外部 MCP 客户端支持 stdio/HTTP/SSE/WebSocket，最多五个服务器
+- 94 个工作流 Agent、118 个内置工具（含 75 个聊天封装）
+- 语音输入本地识别，NVIDIA 显卡加速最长 3 分钟长请求
+- 四个硬件 Agent 分别报告 STM32/ESP32 的编译、上传与设备输出
+- 六个 Kyber 后量子加密 Agent（密钥/加解密/签名/证书）
 
 ## 适用场景
 
-- 通过对话与可视化工作流编写代码、操作项目与 Git
-- 在聊天中操作 Unreal、Blender 场景与嵌入式硬件烧录
-- 用语音输入想法并让代理在真实终端中执行命令
+- 在 Windows 上用语音驱动编码与工具执行工作流
+- 通过可视化流程串接多个专用 Agent 自动化任务
+- 让 Agent 辅助 ESP32/STM32 固件的编译与烧录
+- 在编辑器里获得实时伴学式辅导
 
 ## 场景标签
 
-`Agent 框架` `多智能体` `工作流自动化` `编码 Agent` · 领域:Agent 开发
+`多智能体` `工作流自动化` `AI 助手` `编码 Agent` · 领域:Agent 开发
 
 ## 证据(README 行号)
 
 > L6:  Tlamatini is a local-first AI development and automation environment for Windows.
-> L23:  86 workflow agents &nbsp;·&nbsp; 67 agents callable from chat &nbsp;·&nbsp; 110 built-in tools
+> L26:  94 workflow agents &nbsp;·&nbsp; 75 agents callable from chat &nbsp;·&nbsp; 118 built-in tools
+> L24: > **FULL POWER STARTS WITH OLLAMA PRO.** An active **Ollama Pro subscription or higher** is a prerequisite for Tlam
 
 ## 星数曲线
 
@@ -54,4 +56,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-10-30 · 置信度 mid · 依据 README sha `2c88b50b2931` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-29 · 置信度 mid · 依据 README sha `457af12ea631` · [字段定义](../../DATASET.md)*

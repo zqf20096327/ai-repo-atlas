@@ -2,9 +2,9 @@
 
 ⭐ 14 · JavaScript · GPL-3.0 · 推送 2026-12-20 · [GitHub](https://github.com/pscly/dsh-api) · [官网](https://www.npmjs.com/package/dsh-apis) · 个人维护 · 中文 README
 
-**DSH 插件：一次登录把 New API 中转站接入为本地模型入口**
+**DSH 插件：接入 New API 中转站管理模型、价格与用量**
 
-作为 DSH 宿主的插件运行：用 New API 站点账号密码登录一次，即自动通过 `/api/token/:id/key` 签发明文令牌、从 `/api/pricing` 推导模型价格与上下文窗口并同步进选择器。控制台聚合额度（按站点货币显示）、近 14 天用量、充值入口与七项链路诊断。控制面用 15 分钟 JWT + 30 天刷新 cookie 自动续期。要求 New API v1.0.0+、DSH 0.2.2-rc.1 至 0.3.0、Node ≥22；密码不落盘，令牌存 DSH 凭据库。
+DeepSeek Harness（DSH）的插件，包名 dsh-apis，通过 dsh plugin 命令安装到指定 profile。用户以 New API 站点账号登录（可选作者运营的 SVP AI 或自建站），在面板中选模型、查看分组价格、核对额度、查看最近用量明细并按需充值；登录后复用或创建名为 dsh 的令牌。同步目录与诊断不发送模型推理请求，计费由所选站点规则决定。要求 Node >=22 与特定版本区间的 DSH 宿主，站点需支持访问令牌与刷新 Cookie 的 New API。
 
 ## 筛选速览
 
@@ -12,7 +12,7 @@
 |---|---|---|
 | AI 角色 | `ai-ecosystem` | LLM/agent 周边工具 |
 | 许可风险 | `viral` | GPL-3.0 |
-| 部署形态 | `library` | 以包/库形式分发 |
+| 部署形态 | `None` |  |
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |
 | 安装摩擦 | `low` | 无编译、无系统依赖或容器化 |
@@ -20,16 +20,16 @@
 
 ## 能力要点
 
-- 一次登录完成令牌签发、模型目录/价格同步、额度与用量面板
-- 从 /api/pricing 的 model_ratio/completion_ratio/tags 推导价格与上下文窗口
-- 七项自检诊断与真实连通性探测（max_tokens=1 请求）
-- 密码单次使用不落盘，令牌存 DSH 凭据库（0600，按 profile 隔离）
+- 以 New API 站点账号登录 DSH 并在对话中选择模型
+- 查看分组价格、额度与最近 30 条用量明细，支持本机核对单次运行的模型请求
+- 支持自建站：面板设置或写入 profile 的 cordas.patch.yml（apiBase）
+- 内置离线版本检查脚本，只读本机安装清单不联网
 
 ## 适用场景
 
-- 在 DSH 中接入 New API 中转站而不用手动建令牌、抄模型列表
-- 在一个面板里核对额度、用量与充值，不用开网页对账
-- 排查中转站接入失败的原因（登录/令牌/密钥/额度/连通性分项检查）
+- 在 DSH 中切换多个 New API 中转站的模型与账号
+- 核对一次提问在站点侧产生的多笔用量记录
+- 自建 New API 站点接入 DSH 对话环境
 
 ## 场景标签
 
@@ -37,9 +37,9 @@
 
 ## 证据(README 行号)
 
-> L1: # dsh-api · AI 网关
-> L8: 把任意 OpenAI 兼容中转站变成 **DeepSeek Harness 的原生模型入口**。
-> L74: |New API 服务端|**v1.0.0 及以上**（控制面用 Bearer JWT + 刷新 cookie）。更早的 cookie + `New-Api-User` 版本不支持|
+> L1: # AI 网关 · dsh-apis
+> L5: 在 DeepSeek Harness 里用 **New API** 站点账号登录、选模型、看价格和用量。可选作者运营的 SVP AI，也可接自己的站。登录后会复用或创建名为 `dsh` 的令牌。
+> L89: - 插件要求 Node `>=22`、DSH `>=0.2.2-rc.1 <0.3.0`。同时满足所装 DSH 自身的 Node 要求。已在 0.2.2-rc.1、0.2.2-rc.5、0.2.3-alpha.4、0.3.0-rc
 
 ## 星数曲线
 
@@ -55,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-12 · 置信度 high · 依据 README sha `81b481e98c59` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-29 · 置信度 high · 依据 README sha `03fed21782b3` · [字段定义](../../DATASET.md)*

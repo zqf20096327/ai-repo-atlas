@@ -2,44 +2,44 @@
 
 ⭐ 16 · TypeScript · Apache-2.0 · 推送 2026-12-26 · [GitHub](https://github.com/frankxai/agentic-creator-os) · [官网](https://frankx.ai/products/agentic-creator-os) · 个人维护
 
-**面向创作者工作流的可复用 AI 技能/命令/代理目录与本地安装工具**
+**为创作者工作流提供可本地安装的 AI agent 编排技能与安全工具集**
 
-ACOS 是一个可本地安装的开源 AI 工作流仓库：包含 176 个技能模块、85 个斜杠命令、81 个代理配置、9 个 shell hook 与 32 条激活规则，通过 install.sh 复制到 CLAUDE_HOME 或生成 Cursor/Windsurf/Gemini/Grok 等平台的适配文件，也可作为 Claude Code marketplace 插件安装 creator-os-core（含五个实践技能与 /acos 命令）。另含九个“Generals”代理模板编译脚本与本地实践回执检查器（HTTP/MCP）。自述为实验性状态，需操作者与外部 harness 才能运行，非托管服务。
+ACOS 是一个公开源码仓库，包含 182 个技能模块、85 个斜杠命令、83 个 agent 配置、9 个 shell 钩子与 32 条激活规则，通过仓库安装脚本部署到 Claude 配置目录（默认 ~/.claude）。安装器支持 --dry-run 预览、逐文件校验以避免覆盖既有配置，目前无自动卸载/回滚。另提供 creator-os-core 插件（五个技能与 /acos 命令）作为最小安装路径，并包含无依赖 Node 脚本的 Nine Generals agent 编译与本地 receipt 校验服务。仓库处于 Wave 0（实验/开发）阶段。
 
 ## 筛选速览
 
 | 维度 | 判定 | 备注 |
 |---|---|---|
-| AI 角色 | `ai-knowledge` | 知识聚合/清单类 |
+| AI 角色 | `ai-ecosystem` | LLM/agent 周边工具 |
 | 许可风险 | `permissive` | Apache-2.0 |
 | 部署形态 | `library` | 以包/库形式分发 |
-| 模型依赖 | — | README 未给出锁定关系 |
+| 模型依赖 | locked-api |  |
 | 硬件要求 | — | 无带数字的原话,不猜 |
 | 安装摩擦 | `low` | 无编译、无系统依赖或容器化 |
 | 成熟度 | `idea` | |
 
 ## 能力要点
 
-- 176 个技能模块 + 85 个命令 + 81 个代理配置，install.sh 一键安装到 Claude 配置目录
-- 支持 claude/cursor/windsurf/gemini/grok 等多平台 flag 生成适配文件
-- creator-os-core 插件提供五个实践技能与 /acos 命令
-- 本地回执检查器提供 HTTP 与 MCP 两种接口（127.0.0.1:8787）
+- 182 个 SKILL.md 技能模块、85 个命令、83 个 agent 配置，数量由 npm run verify:public-surface 从目录树自动校验
+- 支持 claude/cursor/windsurf/gemini/grok/antigravity/generic 等平台的安装脚本
+- creator-os-core 插件提供五个实践与 /acos 入口命令
+- 本地 receipt 校验服务，支持 POST /check 与 MCP tools/call
 
 ## 适用场景
 
-- 为 Claude Code 等 harness 批量安装技能、命令与代理配置
-- 以插件形式引入五个创作者实践（安全启动、diff 审查、检查运行等）
-- 基于模板编译自己的多代理（Generals）实例
+- 为 Claude Code 一键安装成套的创作者技能与命令
+- 用 /acos 命令执行安全启动、diff 审查、运行检查等实践
+- 搭建九个管理角色式的 agent 编排与每日 CI 漂移检查
 
 ## 场景标签
 
-`多智能体` `精选清单` · 领域:Agent 开发
+`多智能体` `Agent 框架` · 领域:Agent 开发
 
 ## 证据(README 行号)
 
-> L26: |Non-empty skill modules|176|Non-empty `.claude/skills/**/SKILL.md` files|
-> L29: |Top-level agent profiles|81|`.claude/agents/*.{md,json}`, excluding the directory context file|
-> L62: The Claude path copies the repository's skill groups, top-level commands, agent profiles, shell hooks, hook configu
+> L10: Verified surface: 176 skill modules, 85 slash commands, 83 agent profiles, 9 shell hooks, 32 activation rules, 7 in
+> L14: ACOS is a public source repository of AI workflows that you can install locally.
+> L76: The Claude path copies the repository's skill groups, top-level commands, agent profiles, shell hooks, hook configu
 
 ## 星数曲线
 
@@ -55,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-10-31 · 置信度 mid · 依据 README sha `bad7bd14ef43` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-29 · 置信度 high · 依据 README sha `34b2a0e2cf71` · [字段定义](../../DATASET.md)*

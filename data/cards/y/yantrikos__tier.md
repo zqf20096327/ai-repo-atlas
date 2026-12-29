@@ -2,9 +2,9 @@
 
 ⭐ 14 · Python · MIT · 推送 2026-12-16 · [GitHub](https://github.com/yantrikos/tier) · [官网](https://zenodo.org/records/19228710) · 个人维护
 
-**按模型规模自适应路由工具的 Python SDK，提升小模型工具调用准确率**
+**按模型规模自适应呈现工具列表的 agent 工具路由 SDK**
 
-面向 AI agent 开发者的工具路由 SDK：将工具按模型参数规模分为 S/M/L/XL 四档，自动检测模型 tier 并以不同粒度呈现工具定义——小模型用 Hybrid 策略（少量详细+其余仅名称，省 97% token），大模型用相关性重排，超大模型呈现全量。工具导出为 OpenAI/Ollama 原生格式，注册时校验各档描述与参数完整性。基准基于 Ollama /api/chat 的 1,000+ 次原生工具调用（4 模型、80 工具）；另以 OpenClaw 插件形式提供生产集成。
+Tier 是一个 Python SDK，用于按模型参数规模（S/M/L/XL 四档）调整向模型呈现工具的方式：小模型看到少量详细描述加名称列表（Hybrid），中等模型按语义相关性重排并加类别提示（Reorder），超大模型获得完整描述（Full）。工具通过 @register 装饰器注册并按档位声明描述与参数，可导出为 OpenAI/Ollama 原生工具格式。基准基于 1,000+ 次 Ollama /api/chat 原生工具调用推理。另有 ClawHub 上的 OpenClaw 插件集成其网关。提供白皮书与基准复现脚本。
 
 ## 筛选速览
 
@@ -16,20 +16,20 @@
 | 模型依赖 | local-ok | 支持本地模型 |
 | 硬件要求 | — | 无带数字的原话,不猜 |
 | 安装摩擦 | `low` | 无编译、无系统依赖或容器化 |
-| 成熟度 | — | 结构信号不足 |
+| 成熟度 | `idea` | |
 
 ## 能力要点
 
-- 按模型规模分四档（S/M/L/XL）自适应工具呈现策略
-- Hybrid 策略在小模型上减少 97% 工具 token
-- 工具导出为 OpenAI/Ollama 原生格式，适配 /api/chat
-- ClawHub 提供 OpenClaw 网关集成插件
+- 按模型档位（<4B 到 35B+）自适应工具呈现策略（Hybrid/Reorder/Full）
+- 基于模型名称自动检测档位（detect_tier/TierRouter）
+- 工具按档位声明描述与参数，注册时校验合法性
+- 导出 OpenAI/Ollama 原生工具格式，并提供 OpenClaw 网关插件
 
 ## 适用场景
 
 - 在小参数模型上运行多工具 agent 时降低工具 token 消耗
-- 同一套工具定义适配从 0.8B 到 35B+ 的异构模型
-- 复现工具路由基准（80 工具、50 提示、4 模型）
+- 为不同规模模型维护同一套工具定义的差异化呈现
+- 复现工具路由基准以评估不同呈现策略
 
 ## 场景标签
 
@@ -37,9 +37,9 @@
 
 ## 证据(README 行号)
 
-> L59: **Adapt the interface, not the model.** Different model sizes get different tool presentations:
-> L165: The `TierRouter` selects the best strategy per tier:
-> L215: The Tier plugin is available on ClawHub as a code plugin. It integrates the SDK with OpenClaw's gateway, automatic
+> L2:  Adaptive tool routing for AI agents of any size.
+> L68: |**Strategy**|Hybrid|Reorder + hint|Full|
+> L157: Tools export as OpenAI/Ollama native format — ready for `/api/chat`:
 
 ## 星数曲线
 
@@ -55,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-10-31 · 置信度 high · 依据 README sha `49ef2db9a7e5` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-29 · 置信度 high · 依据 README sha `4f7ea9aa0951` · [字段定义](../../DATASET.md)*

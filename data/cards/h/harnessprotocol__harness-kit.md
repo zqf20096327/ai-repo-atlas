@@ -2,9 +2,9 @@
 
 ⭐ 15 · TypeScript · Apache-2.0 · 推送 2026-12-21 · [GitHub](https://github.com/harnessprotocol/harness-kit) · [官网](https://harnesskit.ai) · 组织维护
 
-**AI 编码工具配置的打包与同步工具：一份配置应用到多端**
+**为开发者统一管理各 AI 编码工具配置的桌面应用与 CLI**
 
-将 AI 编码工具的插件、技能、MCP 服务器、hooks、约定打包为单一 harness.yaml 配置，支持捕获现有配置、按目标工具编译为原生格式、在 8 个支持目标间同步，并提供漂移检测的 CI 检查。分发形态包括 Claude Code 插件市场、brew 安装的 CLI 与 npm 包，以及读取本地文件的 Tauri 桌面应用。默认本地运行不上传源码，组织级工作流处于 release preview 阶段。
+读取机器上各 AI 编码工具的 MCP 服务器、技能、指令文件与权限设置，在网格中显示差异与缺口，并以 harness.yaml 作为单一配置源，编译写回各工具的原生格式。提供复制缺失配置、漂移检查与 CI 集成（GitHub Action）、capture/apply/rollback 迁移、17 个 Claude Code 插件市场。分发形式包括 macOS/Linux 桌面应用与 CLI（npm、brew、安装脚本、发布包），CLI 需 Node.js 24+。Hooks 与 subagents 尚未编译。
 
 ## 筛选速览
 
@@ -20,16 +20,17 @@
 
 ## 能力要点
 
-- 一份 harness.yaml 编译到 8 个支持工具的原生配置
-- capture/reconcile/apply/rollback 的配置迁移流程与漂移检测 CI
-- 17 个插件包括 explain、research、review、lineage、rubber-ducky
-- Tauri 桌面应用跨工具查看、复制配置并支持 Comparator 对照运行
+- 17 个 AI 编码工具的配置读取与编译写回
+- harness.yaml 单一配置源，支持 capture/apply/rollback
+- 漂移检查 CLI（harness check）与 GitHub Action CI 集成
+- 17 个 Claude Code 插件的应用内浏览与安装
 
 ## 适用场景
 
-- 团队统一管理各成员的 AI 编码工具配置并检测漂移
-- 把现有 Claude Code 配置迁移到 Cursor、Codex 等其他工具
-- 在 CI 中拦截编译配置与 harness.yaml 不一致的 PR
+- 为多个 AI 编码工具统一维护 MCP 服务器与技能配置
+- 团队通过项目内 harness.yaml 作为共享基线并防漂移
+- 把已有工具配置迁移到另一工具或新机器
+- 在 CI 中校验编译后的配置文件是否与配置源一致
 
 ## 场景标签
 
@@ -37,9 +38,9 @@
 
 ## 证据(README 行号)
 
-> L3: Portable configuration for AI coding tools.
-> L16: Your AI coding setup — plugins, skills, MCP servers, hooks, conventions — packaged into a single config you can app
-> L103: Capture the native configuration you already use, reconcile it with personal, project, session, and organization p
+> L5: **One setup for every AI coding tool.**
+> L7: See the MCP servers, skills and instructions each tool on your machine has, copy what one is missing, and keep them 
+> L24: **harness-kit reads them all, shows what differs, and writes one setup back to each tool in its own format.**
 
 ## 星数曲线
 
@@ -55,4 +56,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-11-18 · 置信度 high · 依据 README sha `e4d4efdf2433` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-29 · 置信度 high · 依据 README sha `b1605181d49b` · [字段定义](../../DATASET.md)*

@@ -2,9 +2,9 @@
 
 ⭐ 14 · TypeScript · NOASSERTION · 推送 2026-11-19 · [GitHub](https://github.com/ProWorksCorporation/TinyMCE-Umbraco) · 组织维护
 
-**为 Umbraco CMS 16+ 恢复 TinyMCE 富文本编辑器**
+**为 Umbraco CMS 16+ 恢复 TinyMCE 富文本编辑器的包**
 
-一个 Umbraco CMS 包，把 TinyMCE 富文本编辑器带回 Umbraco 16 及以上版本（本版本要求 Umbraco 18.3.0+），支持配置 RTE Data Type、通过 appsettings.json 进行 JSON 配置，并可阻止 Umbraco 默认 TipTap 编辑器转换。持有 Tiny 订阅可启用 Premium 插件；配置 openAiApikey 后提供编辑器内 AI 助手，请求经服务端代理转发 OpenAI，密钥不进浏览器。默认捆绑 TinyMCE 6.8.x 核心，README 列出其已知 XSS 公告与升级到 7/8 的步骤。
+NuGet 形式分发的 Umbraco CMS 属性编辑器包，将 TinyMCE 富文本编辑器带回 Umbraco 16/17/18（18.3.0+），并阻止 Umbraco 迁移到默认 TipTap 编辑器。通过 appsettings.json 或环境变量提供集中配置（插件、toolbar、CustomConfig 与 Data Type 设置合并规则），支持 TinyMCE Premium 插件（需订阅）。可配置 OpenAI key 启用编辑器 AI 助手，key 仅存于服务端，请求经后端代理端点转发并记录日志。默认捆绑 TinyMCE 6.8.x，README 列出相关 XSS 公告及升级到 7/8 的指引。
 
 ## 筛选速览
 
@@ -20,28 +20,28 @@
 
 ## 能力要点
 
-- 通过 appsettings.json/.NET 配置直接管理 RTE Data Type 与插件
-- openAiApikey 配置后启用编辑器内 AI 助手，API key 保留在服务端
-- 支持 Tiny Cloud 或自托管 TinyMCE 库 URL，并可切换 TinyMCE 7/8
-- 列出捆绑 TinyMCE 6.8.x 已知 XSS 安全公告及对应修复版本
+- 支持 Umbraco 16/17/18 的 TinyMCE RTE 属性编辑器
+- appsettings.json 集中配置，CustomConfig 与 Data Type 设置定义合并/覆盖规则
+- AI 助手经服务端代理调用 OpenAI，key 不下发浏览器并记录请求日志
+- 文档化捆绑 TinyMCE 6.8.x 的已知安全公告与升级到 7/8 的路径
 
 ## 适用场景
 
-- Umbraco 16+ 站点恢复 TinyMCE 富文本编辑器
-- 从 Umbraco 15 升级时阻止转换为 TipTap 编辑器
-- 在编辑器中启用 OpenAI 驱动的 AI 助手且密钥不出服务器
-- 通过 JSON 配置统一管理全站编辑器插件与工具栏
+- 将 Umbraco 15/17 站点迁移到 16/18 时保留 TinyMCE 富文本编辑器
+- 集中管理全站 TinyMCE 插件、toolbar 与合法 HTML 元素配置
+- 在编辑器中启用带订阅的 TinyMCE Premium 插件
+- 让后台编辑人员使用服务端托管 key 的 AI 辅助写作
 
 ## 场景标签
 
- · 领域:CMS/内容编辑工具
+`AI 写作` · 领域:内容生成
 
 ## 证据(README 行号)
 
 > L7: This package brings the TinyMCE Rich Text Editor (RTE) back to Umbraco CMS. This version requires Umbraco 18.3.0 or 
 > L9: It also supports the use of TinyMCE Premium plugins with a valid subscription. Additional features include streamlin
-> L119: |openAiApikey|key string|None|The ChatGPT API Key found in your account. This will enable a default implementation
-> L161: **The OpenAI key stays on the server.** The AI assistant sends each request to this package's own back-office endp
+> L122: |openAiApikey|key string|None|The ChatGPT API Key found in your account. This will enable a default implementation
+> L164: **The OpenAI key stays on the server.** The AI assistant sends each request to this package's own back-office endp
 
 ## 星数曲线
 
@@ -57,4 +57,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-11-18 · 置信度 mid · 依据 README sha `3ee2c7bf3065` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-29 · 置信度 mid · 依据 README sha `3b0b26b3ac3d` · [字段定义](../../DATASET.md)*

@@ -2,9 +2,9 @@
 
 ⭐ 15 · Python · 推送 2026-11-28 · [GitHub](https://github.com/Kaiohz/mcp-raganything) · 个人维护
 
-**为 RAGAnything/LightRAG 提供 REST API 与 MCP 服务的多模态 RAG 服务**
+**面向 agent 的多模态 RAG 服务：REST API + MCP 服务器**
 
-基于 RAGAnything 与 LightRAG 的多模态 RAG 服务，暴露 REST API 与 MCP server：从 MinIO 拉取文档（PDF/Office/HTML/Markdown/图片等）索引到 PostgreSQL 知识图谱，支持 LightRAG 图管道与经典 RAG（多查询生成 + LLM-as-judge）两条检索路径，按 working_dir 隔离项目。另含 MCP server 注册表，可从 OpenAPI 文档即时生成新 MCP server。支持 JWT(Logto) 与每用户 API key 双重认证、每用户 LLM 凭据与 RAG 数据隔离；旧版 master API_KEY 与 OPEN_ROUTER_API_KEY 已标记废弃。生产经 Docker Compose 部署，本地开发需 Python 3.13+ 与 uv。
+将 RagAnything 与 LightRAG 封装为提供 REST API 与 MCP 服务器（FastAPI）的多模态 RAG 服务，支持图检索与经典 RAG（多查询生成 + LLM-as-judge 评分）两条路径；文件存取走 MinIO，索引进 PostgreSQL/pgvector，按项目用独立 working_dir 隔离。同时托管 MCP 服务器注册表（CRUD 及从 OpenAPI/Swagger 动态生成 MCP 服务器），并实现 JWT/Logto 与按用户 API key 的双认证、行级安全与按用户 LLM 凭据解密。依赖 composable-agents 共享表；生产部署依赖配套 compose 栈。
 
 ## 筛选速览
 
@@ -20,16 +20,16 @@
 
 ## 能力要点
 
-- 双检索路径：LightRAG 图管道 + 经典 RAG（多查询生成/LLM-as-judge）
-- MCP server 注册表：CRUD 注册外部 server 并可从 OpenAPI 文档生成新 server
-- 双重认证（JWT/OIDC + 每用户 API key）与每用户 LLM 凭据、RAG 数据隔离
-- 自动检测并索引 PDF/Office/HTML/Markdown/图片等多模态格式
+- 双检索路径：LightRAG 图检索与经典 RAG（多查询 + LLM-as-judge）
+- MCP 服务器注册表：注册外部 MCP 服务器并从 OpenAPI/Swagger 动态生成
+- 双认证（Logto JWT / 按用户 API key）+ 行级安全 + 按用户 RAG 隔离
+- 按用户 LLM 凭据（Fernet 解密 user_llm_settings 表）与 agent scope 隔离
 
 ## 适用场景
 
-- 把文档库（MinIO 中的 PDF/Office/图片）变成可查询的知识库服务
-- 让 MCP 客户端（如 Claude）通过统一端点发现和使用 RAG 与外部 MCP server
-- 多用户场景下按用户隔离 LLM 凭据与检索数据
+- 让支持 MCP 的 agent（如 composable-agents）调用多模态 RAG 能力
+- 多用户环境下按用户隔离文档索引与 LLM 凭据
+- 通过注册表让 agent 动态发现并生成新的 MCP 服务器
 
 ## 场景标签
 
@@ -54,4 +54,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-11-18 · 置信度 high · 依据 README sha `e52dc66a0fce` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-29 · 置信度 high · 依据 README sha `f4753584f75b` · [字段定义](../../DATASET.md)*

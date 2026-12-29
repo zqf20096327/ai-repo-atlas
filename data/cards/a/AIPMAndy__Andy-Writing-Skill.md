@@ -2,9 +2,9 @@
 
 ⭐ 15 · Python · MIT · 推送 2026-11-27 · [GitHub](https://github.com/AIPMAndy/Andy-Writing-Skill) · [官网](https://github.com/AIPMAndy/Andy-Writing-Skill) · 个人维护 · 中文 README
 
-**一个入口智能调度 19 个场景 AI 写作技能的 Agent Skill 集合**
+**给内容创作者的 AI 写作技能路由器，按平台自动调度写作流水线**
 
-面向中文内容创作者的写作技能编排器：以零第三方依赖的 Python 路由 CLI 识别任务与平台，将 Threads、X 长文、公众号、小红书、口播稿、商业文案等需求路由到 19 个写作场景，组合 16 个自有 Skill 与 5 个外部 Skill 的提示词流水线。分类与提示词合成离线完成，可选配置 OpenAI Chat Completions 兼容服务调用大模型生成。支持 Claude Code、Codex 等读取 SKILL.md 的 Agent 接入；公众号主笔模块以 MIT 许可固定版本随包保存并做哈希校验，其余外部 Skill 保留来源链接需另行安装验证。不自动发布、不绕过平台审核。
+以 Python CLI 与 SKILL.md Agent 入口两种方式提供写作技能调度：识别用户需求所属平台与任务（Threads、X 长文、公众号、小红书、口播稿、商业文案等），路由到 19 个场景之一并按需叠加信息密度、去 AI 味、风险检查等模块。路由与提示词合成完全离线，零第三方依赖；配置兼容 OpenAI Chat Completions 的 HTTPS 服务后可调用模型生成文案。整合 16 个自有与 5 个外部 Skill，其中公众号两项以固定版本快照内置并校验哈希，其余保持来源链接；不自动下载或执行远程代码，输出需人工事实审核。
 
 ## 筛选速览
 
@@ -20,26 +20,26 @@
 
 ## 能力要点
 
-- 19 个写作场景的自动路由与辅助 Skill 按需叠加
-- 分类与提示词合成离线可用，零第三方 Python 依赖
+- 单入口路由 19 个写作场景，支持模块叠加组合
+- 离线可用：分类与提示词合成无需 API、零 Python 依赖
 - 可选接入 OpenAI Chat Completions 兼容服务生成文案
-- 公众号两个官方写作模块以 MIT 许可固定版本随包保存并校验哈希
+- 外部 Skill 保留来源与许可，公众号原版以固定快照内置并做哈希校验
 
 ## 适用场景
 
-- 在 Claude Code / Codex 里用一句话调度不同平台的内容写作
-- 离线生成各平台写作提示词，按需组合信息密度、真人化等模块
-- 公众号长文按卡兹克原版流程出稿并做活人感二遍编辑
+- 为公众号、小红书、Threads 等平台批量产出选题与文案初稿
+- 公众号商单流程中核实品牌 Brief、报价与合规标识
+- 在 Claude Code / Codex 会话中直接对话调用写作技能
+- 本地检查稿件中的硬性文字错误与平台违规风险
 
 ## 场景标签
 
-`AI 写作` `提示工程` · 领域:Agent 开发
+`AI 写作` · 领域:内容生成
 
 ## 证据(README 行号)
 
 > L3: **一个入口，智能调度 AI 写作技能。**
-> L5: Threads、X 长文、公众号、小红书、口播稿、商业文案……说出需求，自动匹配写作流水线。
-> L35: > AI 酋长 Andy / AIPMAndy 开源项目。自然表达、原创观点、可验证事实。支持 Claude Code、Codex 等读取 `SKILL.md` 的 Agent，以及独立 Python CLI。
+> L232: Andy Writing Skill is a source-aware writing orchestrator and optional LLM-powered CLI. It classifies social, long
 
 ## 星数曲线
 
@@ -55,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-11-18 · 置信度 high · 依据 README sha `9d0f0fd145ab` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-29 · 置信度 high · 依据 README sha `7799ea27ec2c` · [字段定义](../../DATASET.md)*

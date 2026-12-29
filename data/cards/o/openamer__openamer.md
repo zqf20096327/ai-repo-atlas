@@ -1,16 +1,16 @@
 # openamer/openamer
 
-⭐ 14 · Python · Apache-2.0 · 推送 2026-12-27 · [GitHub](https://github.com/openamer/openamer) · [官网](https://openamer.com/) · 组织维护
+⭐ 14 · Python · Apache-2.0 · 推送 2026-12-27 · [GitHub](https://github.com/openamer/openamer) · [官网](https://openamer.com/) · 组织维护 · 中文 README
 
-**自托管 AI agent：持久记忆、可扩展工具与后台桌面控制**
+**自托管 AI Agent：持久记忆、可扩展工具与后台桌面控制**
 
-面向开发者的自托管 AI agent，可通过终端 CLI/TUI、桌面应用、Web 界面或消息网关运行；用户自行选择模型提供商（托管或兼容的本地推理），并配置工具后端。功能覆盖终端/文件/Python 执行、浏览器自动化（CDP）、后台 computer-use 录制与回放、持久记忆与技能、多 agent 委派协调、插件/MCP 扩展、智能家居集成及 A2A mesh 网络组件。部分运行时衍生自上游开源项目（见 NOTICE），许可证为 Apache-2.0；README 明确说明模型端点与相关凭据需自备。
+通过终端、桌面应用、Web 界面或消息网关运行的自托管 AI Agent，支持自选模型提供商或兼容的本地推理服务器。功能表覆盖 CLI/TUI/桌面/Web 四类界面、编码与研究工具、浏览器自动化、后台桌面操作录制与回放、持久记忆与技能体系、多 Agent 协作（委派/crew/swarm/Kanban）、插件/MCP/hooks 扩展、A2A 消息与 mesh 学习、以及电视与 Home Assistant 智能家居控制。本地 profile 保存会话与凭据；README 明确区分公开代码、本地配置与发布产物，并逐项列出前提条件与安全注意事项。
 
 ## 筛选速览
 
 | 维度 | 判定 | 备注 |
 |---|---|---|
-| AI 角色 | `ai-native` | 本体是模型或模型工具 |
+| AI 角色 | `ai-ecosystem` | LLM/agent 周边工具 |
 | 许可风险 | `permissive` | Apache-2.0 |
 | 部署形态 | `None` |  |
 | 模型依赖 | — | README 未给出锁定关系 |
@@ -20,26 +20,27 @@
 
 ## 能力要点
 
-- CLI/桌面/Web/消息网关四种运行界面，本地 profile 保存会话与知识
-- 后台 computer-use 支持录制与回放（openamer computer-use record/play）
-- 持久记忆、捆绑技能与 Skills Hub，支持插件、MCP 与钩子扩展
-- 多 agent 委派、crews/swarm/Kanban 协调与 A2A mesh 守护进程
+- CLI/TUI/桌面/Web 四类界面，配套 setup/model/tools/doctor 等命令
+- 后台 computer-use 集成：录制、回放与诊断命令
+- 187 个语言目录，README 用脚本校验翻译覆盖率数据
+- A2A 消息、mesh-learning 代码与 Go mesh daemon
 
 ## 适用场景
 
-- 让 agent 在 Windows 桌面上执行自动化操作并录制回放任务
-- 接入自有模型端点搭建带持久记忆的个人助手
-- 通过插件/MCP 扩展工具并与多个 agent 实例协同工作
+- 在 Windows/Linux/macOS 本地部署一个可配置模型的个人 Agent
+- 通过录制回放自动化重复的桌面操作
+- 用多个 Agent 委派与看板协作处理任务
+- 接入 Home Assistant 等设备做智能家居控制
 
 ## 场景标签
 
-`多智能体` `浏览器自动化` `GUI 自动化` `AI 助手` · 领域:Agent 开发
+`Agent 框架` `多智能体` `浏览器自动化` `GUI 自动化` · 领域:Agent 开发
 
 ## 证据(README 行号)
 
 > L5: **A self-hosted AI agent with persistent memory, extensible tools, and background desktop control.**
-> L7: OpenAmer runs through a terminal, a desktop app, a web interface, or a messaging
-> L51: A model endpoint is required. You can use a supported hosted provider or a
+> L69: A model endpoint is required. You can use a supported hosted provider or a
+> L96: |Multi-agent work|Delegation, crews, swarm, and Kanban coordination|Models, profiles and workers appropriate to the
 
 ## 星数曲线
 
@@ -55,4 +56,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-11-26 · 置信度 high · 依据 README sha `acc3933c1bbb` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-29 · 置信度 mid · 依据 README sha `259c937a942e` · [字段定义](../../DATASET.md)*

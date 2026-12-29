@@ -2,9 +2,9 @@
 
 ⭐ 14 · Rust · GPL-3.0 · 推送 2026-12-23 · [GitHub](https://github.com/franzos/tku) · 个人维护
 
-**本地 CLI：统计 Claude Code 等 AI 编码代理的用量与花费**
+**为 AI 编码 agent 统计 token 用量、成本与切换账号的 CLI**
 
-Rust 编写的本地优先 CLI，扫描本地会话文件并获取实时定价，为 Claude Code、Codex、Gemini CLI 等 AI 编码代理提供 token 用量与美元成本的聚合报告：按日/月/会话/模型统计、燃烧速率、实时花费监控（watch）、内联图表、Claude Max/Pro 订阅用量概览与升降级建议、多账户切换（account add/use/exec）及会话文件密钥擦除。订阅概览需 Claude Code OAuth 登录，目前仅支持 Claude 账户。
+本地优先的 CLI 工具：扫描 Claude Code、Codex 等 AI 编码 agent 的本地会话文件，抓取实时定价，按日/月/会话/模型聚合 token 用量与美元成本；提供实时花费监控 watch、模型消耗率 model-burn、终端柱状图 plot、Claude Max/Pro 订阅用量概览（经 Anthropic OAuth API 取利用率）与套餐升降级建议；支持多 Claude 账号暂存与切换（含 Keychain 读写）。订阅功能仅支持 Claude Code 登录。
 
 ## 筛选速览
 
@@ -13,33 +13,34 @@ Rust 编写的本地优先 CLI，扫描本地会话文件并获取实时定价�
 | AI 角色 | `ai-ecosystem` | LLM/agent 周边工具 |
 | 许可风险 | `viral` | GPL-3.0 |
 | 部署形态 | `desktop` | 安装包/桌面程序 |
-| 模型依赖 | — | README 未给出锁定关系 |
+| 模型依赖 | locked-api |  |
 | 硬件要求 | — | 无带数字的原话,不猜 |
 | 安装摩擦 | `medium` | 含编译或系统依赖之一 |
 | 成熟度 | — | 结构信号不足 |
 
 ## 能力要点
 
-- 扫描本地会话文件并获取实时定价（litellm/openrouter/llmprices 三种定价源）计算美元成本
-- watch 实时花费监控（基于 inotify/FSEvents/kqueue 文件变更刷新）
-- Claude Max/Pro 订阅用量概览与升降级建议（--plan）
-- 多 Claude 账户暂存与切换（account add/use/exec，隔离单次会话运行）
+- 按日/月/会话/模型聚合 token 用量与实时定价成本
+- watch 实时花费监控与 model-burn 活跃/日历两种消耗率
+- Claude 多账号暂存切换（Linux 凭证文件与 macOS Keychain）
+- 订阅用量概览与基于历史周期的套餐升降级建议
 
 ## 适用场景
 
-- 查看我各 AI 编码工具的 token 用量与真实美元花费
-- 实时监控今日花费避免超预算
-- 管理并按需切换个人与工作多个 Claude 账户
-- 决定 Claude 订阅该升级还是降级
+- 统计我在 Claude Code/Codex 上的 token 花费与订阅额度用量
+- 多 Claude 账号（个人+工作）之间切换登录
+- 实时监控当天 agent 花费并按模型查看消耗速率
+- 判断该留在原套餐还是升降级 Max 订阅
 
 ## 场景标签
 
-`LLM 可观测性` · 领域:评测与运维
+ · 领域:开发者工具/LLM 用量与成本管理
 
 ## 证据(README 行号)
 
 > L3: A local-first CLI for Claude Code, Codex and other AI coding agents: token usage, real dollar cost (live pricing), s
-> L41: |`watch`|Live-updating cost monitor (default: compact single line, today only)|
+> L142: `tku sub` shows a 4-week overview of your Claude Max/Pro subscription usage. It fetches live utilization % from th
+> L192: If you use Claude Code with more than one account (personal + work, say), `tku account` keeps a labeled copy of ea
 
 ## 星数曲线
 
@@ -55,4 +56,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-11-01 · 置信度 high · 依据 README sha `50dec8e4c802` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-29 · 置信度 high · 依据 README sha `927561719dd5` · [字段定义](../../DATASET.md)*

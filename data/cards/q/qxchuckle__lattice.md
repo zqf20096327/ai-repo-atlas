@@ -2,9 +2,9 @@
 
 ⭐ 14 · TypeScript · MIT · 推送 2026-12-01 · [GitHub](https://github.com/qxchuckle/lattice) · [官网](https://lattice.qcqx.cn/) · 个人维护 · 中文 README
 
-**本地优先的研发记忆与工作流层，供 AI 辅助开发复用**
+**本地优先的 AI 辅助研发记忆与工作流层：跨项目跨会话复用**
 
-Lattice 是本地优先的工程记忆与工作流层，把规格、任务、决策、项目关系与经验存入 ~/.lattice，成为结构化、可搜索、可版本化的工程资产，通过 CLI、VS Code 扩展与 Web 工作台供人和 AI agent 使用。提供分层规格级联、任务与检查点、基于指纹的项目注册表、本地嵌入 RAG 检索、双轨同步（origin 单仓多机 / domains 多人协作）。`ltc init` 可将工作流注入 Cursor / Claude Code / Qoder / Trae。无遥测，数据仅在本机，同步只触及用户配置的 Git remote。
+Lattice 将规范、任务、决策与经验等通常散落在各仓库与会话之间的研发资产，结构化存于本地 `~/.lattice`，通过 CLI、VS Code 扩展与 Web 工作台三种形态供人和 AI 使用。核心机制包括分层规范级联覆盖、11 类检查点的任务生命周期、指纹识别的项目注册与跨仓库关系、本地嵌入加全文索引的 RAG 检索，以及向 Cursor / Claude Code 等注入读写记忆工作流。数据全部留在本机，无遥测。
 
 ## 筛选速览
 
@@ -20,26 +20,25 @@ Lattice 是本地优先的工程记忆与工作流层，把规格、任务、决
 
 ## 能力要点
 
-- 全局/用户/项目分层规格，自动级联覆盖
-- `ltc context` 一次性组装当前仓库的规格、活动任务与相关记忆
+- 分层规范（全局/用户/项目）自动级联覆盖
+- 11 类检查点记录任务上下文、决策与转折
+- 本地嵌入 + 全文索引的 RAG 检索
 - `ltc init` 向 Cursor / Claude Code / Qoder / Trae 注入工作流
-- 本地嵌入 + 全文索引的 RAG 搜索与 Cytoscape 知识图谱
 
 ## 适用场景
 
-- 跨项目、跨会话、跨 agent 复用规格与决策记录
-- 进入陌生仓库前先读取其约定与活动任务
-- 为 AI agent 提供启动读记忆、工作中记录、归档时提炼的工作流
+- 进入陌生仓库前获取其约定、活跃任务与项目关系
+- 跨项目复用规范、决策与历史经验
+- 让 AI agent 在工作开始读取记忆、过程中记录、归档时提炼
 
 ## 场景标签
 
-`Agent 记忆` `知识图谱` · 领域:Agent 开发
+`RAG` `Agent 记忆` · 领域:Agent 开发
 
 ## 证据(README 行号)
 
-> L22: Lattice is a local-first **engineering memory and workflow layer**. It turns specs, tasks, decisions, project relat
-> L51: |**Workflow injection**|`ltc init` injects the Lattice workflow into Cursor / Claude Code / Qoder / Trae — read mem
-> L100: - Everything lives in `~/.lattice` on your machine — projects, specs, tasks, checkpoints, the search index.
+> L18: Lattice is a local-first **engineering memory and workflow layer**. It turns specs, tasks, decisions, project relat
+> L47: |**Workflow injection**|`ltc init` injects the Lattice workflow into Cursor / Claude Code / Qoder / Trae — read mem
 
 ## 星数曲线
 
@@ -55,4 +54,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-11-02 · 置信度 high · 依据 README sha `f4eb98aee00b` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-29 · 置信度 high · 依据 README sha `896c8e3b7e4e` · [字段定义](../../DATASET.md)*

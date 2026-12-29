@@ -2,9 +2,9 @@
 
 ⭐ 15 · JavaScript · MIT · 推送 2026-12-22 · [GitHub](https://github.com/NoblerWorks-HQ/minecraft-agentic) · [官网](https://noblerworks.com/) · 组织维护
 
-**多智能体 LLM 驱动 Minecraft 机器人协作建造，浏览器观看**
+**多 agent LLM 团队在 Minecraft 中按一句提示自动建造，浏览器观看**
 
-开源多智能体 Minecraft 建造器：LLM 将一句话描述转为建造计划，四个 Mineflayer 机器人按角色分工（石匠/木匠/装饰/景观）逐块放置方块，过程流式传输到浏览器 3D 视图，无需 Minecraft 账号。默认使用内置免费程序化生成库（无 API key），可配置 Gemini/Claude/OpenAI/Ollama 后端支持任意自定义提示。内置两轮自检：重读世界补放缺失方块，可选视觉模型从三个角度拍照打分并修复。要求 Docker 与 Node.js 22+，npm 安装运行。
+开源的 Minecraft 自动建造工具：输入一句描述（或选预设），LLM 生成建造计划，四个 Mineflayer 机器人分工逐块搭建，画面流到浏览器内的 3D 观看器。默认使用免费内置程序化建筑库，无需 API key 与 Minecraft 账号；可选接入 Gemini/Claude/OpenAI/Ollama。内置世界校验（读取游戏世界补漏块）与可选的视觉模型评审。要求 Docker 与 Node.js 22+，MIT 许可。
 
 ## 筛选速览
 
@@ -20,17 +20,16 @@
 
 ## 能力要点
 
-- 一句话生成建造计划，四个角色化 Mineflayer 机器人分工施工
-- 内置免费程序化建造库，无 API key 即可运行
-- ops 原语层：walls/door/window 等操作展开为数百方块，并按 1.20.1 注册表校验方块名
-- 两轮自检：游戏世界验证补块，可选视觉模型照片评审与修复
+- 四个 Mineflayer 机器人按角色分工协作建造（石匠/木匠/装饰/景观）
+- 默认内置免费建筑库，无需 API key 与 Minecraft 账号
+- 建造后自动重读世界补齐缺失方块，可选视觉模型评审打分
+- ops 原语层将模型输出压缩为形状指令并校验方块名
 
 ## 适用场景
 
-- 在浏览器里看 AI 机器人逐步建造城堡
-- 没有 Minecraft 账号也能观看建造过程
-- 用自然语言描述建筑并放置在指定位置
-- 本地离线运行（Ollama）生成建造
+- 不拥有 Minecraft 也能在浏览器看 AI 建造城堡
+- 输入自定义描述生成专属建筑
+- 教育/演示场景展示多 agent 协作
 
 ## 场景标签
 
@@ -40,7 +39,7 @@
 
 > L19: *An open-source multi-agent AI Minecraft builder: an LLM (Claude, Gemini, GPT, Ollama - or a
 > L41: Type one line - *"a haunted mansion with a graveyard"* - and an AI turns it into a build
-> L126: |**Ollama**|none|Free|Fully local/offline. Needs a real GPU. `LLM_PROVIDER=ollama`.|
+> L54: You need **Docker** and **Node.js 22+** (24 recommended, see `.nvmrc`).
 
 ## 星数曲线
 
@@ -56,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-11-18 · 置信度 high · 依据 README sha `5368852b5263` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-29 · 置信度 high · 依据 README sha `068e0dfc8145` · [字段定义](../../DATASET.md)*

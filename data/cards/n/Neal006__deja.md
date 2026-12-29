@@ -2,9 +2,9 @@
 
 ⭐ 14 · TypeScript · MIT · 推送 2026-12-14 · [GitHub](https://github.com/Neal006/deja) · [官网](https://www.npmjs.com/package/dejactx) · 个人维护
 
-**给编码 agent 的本地代理：去重旧上下文并按成本模型逐出，降低 token 账单**
+**给 coding agent 降输入费用的本地代理：去重与缓存感知上下文衰减**
 
-运行在编码 agent 与 LLM API 之间的本地代理（通过 ANTHROPIC_BASE_URL / OPENAI_BASE_URL 接入）。两个引擎：一是 LZ77 式回引用去重，对已出现在对话中的重复工具输出仅发送变更行，且消息 k 的改写是消息 0..k 的纯函数，保持前缀字节一致以维持 prompt cache 命中；二是 ski-rental 成本模型决定何时把陈旧工具输出替换为可重建的存根。README 报告 51 个真实 Claude Code 会话回放中输入账单下降约 30.7%。支持 Anthropic 与 OpenAI 兼容格式（aider、Cline、Ollama、vLLM 等），可作代理或通过 dejaFetch 嵌入自有 agent，运行时零依赖，需 Node 20+。
+deja 是位于编码 agent 与 LLM API 之间的本地代理（npm 包名 dejactx），通过 LZ77 式反向引用去重重复的工具输出，并用 ski-rental 成本模型决定何时将陈旧内容替换为可恢复的 stub，同时保持 prompt cache 前缀命中。在 51 个 Claude Code 会话回放中输入费用减少约 30%。提供 audit/stats/statusline 等命令，支持 Anthropic 与 OpenAI 兼容格式，零运行时依赖，需 Node 20+。
 
 ## 筛选速览
 
@@ -20,20 +20,21 @@
 
 ## 能力要点
 
-- 回引用去重保持 prompt cache 前缀命中（线上 API 验证）
-- ski-rental 成本模型决定陈旧输出逐出时机
-- audit 命令从本地历史生成节省对比表，不发送任何内容
-- 兼容 OpenAI Chat Completions 格式（Cline/aider/Ollama/vLLM 等）并可嵌入自有 agent
+- LZ77 式去重：以会话为字典生成反向引用，不破坏 prompt cache 前缀
+- ski-rental 成本模型的缓存感知上下文衰减（decay/eviction）
+- npx dejactx audit 基于本地历史估算各策略费用
+- 支持 Anthropic API 与 OpenAI 兼容格式，可作库（dejaFetch）内嵌使用
 
 ## 适用场景
 
-- 让 Claude Code 等 coding agent 复跑时减少重复 token 支出
-- 审计本地会话历史估算上下文成本节省
-- 在自有 agent 内以 SDK 方式复用去重/逐出引擎
+- 降低 Claude Code 等编码 agent 的 API 输入 token 费用
+- 审计本地历史会话中陈旧上下文造成的成本
+- 包装 OpenAI 兼容 agent（aider/Cline/Codex 等）做上下文压缩
+- 在自有 agent 中以 dejaFetch 进程内改写请求
 
 ## 场景标签
 
-`模型网关` · 领域:Agent 开发
+ · 领域:LLM 基础设施/上下文与成本优化
 
 ## 证据(README 行号)
 
@@ -54,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-11-18 · 置信度 high · 依据 README sha `b7d5cd56f74a` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-29 · 置信度 high · 依据 README sha `e86b2fcf25d1` · [字段定义](../../DATASET.md)*

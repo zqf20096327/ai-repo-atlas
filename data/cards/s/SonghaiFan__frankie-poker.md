@@ -2,44 +2,44 @@
 
 ⭐ 15 · TypeScript · MIT · 推送 2026-12-15 · [GitHub](https://github.com/SonghaiFan/frankie-poker) · [官网](https://poker.songhai.site) · 个人维护 · 中文 README
 
-**与 LLM 对打德州扑克的开源网页游乐场**
+**让大语言模型同桌打德州扑克的本地实验场**
 
-开源 No-Limit Texas Hold'em 浏览器应用：用户与语言模型对局，可自选对手模型、编辑其系统提示与打法风格，并在翻前/翻牌/转牌/河牌四条街的样例局面预览模型收到的请求内容。模型调用经 OpenRouter 计费（也可在浏览器填自己的 key，密钥不存服务器）；支持 OpenAI 兼容模式接入自定义 provider。提供无 API key 的本地练习模式（规则型对手）。README 声明这是实验性游乐场，不是 GTO 求解器或受控基准。技术栈为 React/Vite，需 Node.js 22+。
+基于 React 19/TypeScript/Vite 6 构建的无限注德州扑克网页应用：提供六个牌室共享虚拟资金，Local Practice 模式离线免 API key 用规则机器人练习；填入自己的 OpenRouter key 后可让 GPT、Claude、Gemini、DeepSeek、Grok、Kimi 等模型同桌对弈。支持按座位用实时牌局变量（成牌、听牌、牌面、胜率）编辑策略指令、逐街预览提示词，牌局日志记录 VPIP/PFR/AF 与行动解释，另提供无头 CLI 锦标赛脚本。
 
 ## 筛选速览
 
 | 维度 | 判定 | 备注 |
 |---|---|---|
-| AI 角色 | `ai-native` | 本体是模型或模型工具 |
+| AI 角色 | `ai-enhanced` | 去掉 AI 部分产品仍成立 |
 | 许可风险 | `permissive` | MIT |
-| 部署形态 | `library` | 以包/库形式分发 |
+| 部署形态 | `None` |  |
 | 模型依赖 | locked-api |  |
 | 硬件要求 | — | 无带数字的原话,不猜 |
 | 安装摩擦 | `low` | 无编译、无系统依赖或容器化 |
-| 成熟度 | `idea` | |
+| 成熟度 | — | 结构信号不足 |
 
 ## 能力要点
 
-- 对局对手覆盖 JEV、Gemini、Claude、GPT、Grok、DeepSeek、Kimi（经 OpenRouter）
-- 逐街预览模型实际收到的提示、变量值与原始请求
-- 通过 plugins/variables.json 与注册插件扩展派生扑克变量
-- 自带脚本化模型对模型锦标赛 harness（npm run tournament）
+- 六个牌室共享虚拟资金，Local Practice 离线免 key 运行
+- 通过 OpenRouter key 接入多个主流大模型作为对手
+- 按座位编辑策略指令并逐街预览完整提示词
+- 牌局日志记录各座位 VPIP/PFR/AF 与决策解释
 
 ## 适用场景
 
-- 和不同 LLM 打德州扑克并观察其决策
-- 编写和调试各对手的策略提示词
-- 用模型对模型锦标赛脚本观察不同模型/策略对局
-- 无 API key 的本地练习模式熟悉界面与牌局流程
+- 免登录离线练习无限注德州扑克
+- 给不同模型配置不同策略并观察其出牌差异
+- 本地运行无头 CLI 锦标赛对比模型表现
 
 ## 场景标签
 
-`提示工程` · 领域:Agent 开发
+`模型评测` · 领域:评测与运维
 
 ## 证据(README 行号)
 
-> L5: An open-source No-Limit Texas Hold'em playground for people who want to play against AI and experiment with how it m
-> L23: - Play against JEV, Gemini, Claude, GPT, Grok, DeepSeek, and Kimi through OpenRouter. Available models depend on th
+> L13: No-Limit Texas Hold'em against live language models or offline local bots, with one shared virtual bankroll across 
+> L15: 无限注德州扑克实验场，可免密钥离线练习，也可接入真实大模型同桌对弈：
+> L18: - **Live LLM opponents / 真实大模型同桌对弈**：Configure your own OpenRouter key in **AI connection** to seat GPT, Claude, Ge
 
 ## 星数曲线
 
@@ -55,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-10-31 · 置信度 mid · 依据 README sha `606769bd72fa` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-29 · 置信度 high · 依据 README sha `8807d5083749` · [字段定义](../../DATASET.md)*

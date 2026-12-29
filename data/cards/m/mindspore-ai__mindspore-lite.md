@@ -2,9 +2,9 @@
 
 ⭐ 14 · C++ · Apache-2.0 · 推送 2026-12-25 · [GitHub](https://github.com/mindspore-ai/mindspore-lite) · 组织维护 · 中文 README
 
-**面向端边云的轻量级 AI 推理引擎，支持多硬件部署**
+**面向开发者的端云一体轻量 AI 推理引擎**
 
-MindSpore Lite 为不同硬件设备提供轻量级推理加速：将 MindSpore/ONNX/TF 等框架模型转换为 .mindir（云端 Ascend/CPU）或 .ms（端侧 Kirin NPU/Arm CPU）格式，通过 Python/C++/Java API 执行推理。内置 NNACL 算子库与模型压缩、训练后量化能力，另提供 MindSpore Lite Micro 超轻量方案用于手表、耳机等场景及云侧 Lite Boost 加速组件。面向算法工程师与数据科学家，需从源码编译动态库或 wheel 包使用。
+MindSpore Lite 为不同硬件设备提供轻量级 AI 推理加速能力：支持将 MindSpore、ONNX、TF 等框架导出的模型转换为 .mindir（云端，适配昇腾与 X86/Arm CPU）或 .ms（端侧，适配麒麟 NPU 与 Arm CPU）格式，并提供 Python、C++、Java 三套 API 与对应用例。编译需通过选项或交叉编译工具链构建动态库/Python wheel 包。内置 NNACL 内核库，支持模型压缩、训练后量化及 Micro 极轻量部署方案。
 
 ## 筛选速览
 
@@ -20,16 +20,16 @@ MindSpore Lite 为不同硬件设备提供轻量级推理加速：将 MindSpore/
 
 ## 能力要点
 
-- 模型转换工具：MindSpore/ONNX/TF 模型转 .mindir 或 .ms 格式
-- Python/C++/Java 三种推理 API，覆盖端侧与云侧
-- 内置 NNACL 算子库，支持 CPU、NNRt、华为 Ascend 等硬件
-- MindSpore Lite Micro 超轻量方案面向智能手表、耳机等设备
+- 端云一体推理：统一 IR 实现设备与云端 AI 应用整合
+- 支持 MindSpore/ONNX/TF 等框架模型转换为 .mindir/.ms 格式
+- 提供 Python、C++、Java 三套推理 API
+- MindSpore Lite Micro 面向手表耳机等极限环境的超轻量部署
 
 ## 适用场景
 
-- 在华为 Ascend 或 X86/Arm CPU 上部署 LLM、视觉等模型推理
-- 将训练模型转换后在手机（HarmonyOS/Android）端侧运行
-- 在手表、耳机等极端资源受限设备上做超轻量推理
+- 在华为昇腾卡与 X86/Arm 服务器上部署云端推理
+- 将模型部署到手机与麒麟 NPU 等端侧设备
+- 为智能手表、耳机等资源受限设备做微型推理部署
 
 ## 场景标签
 
@@ -55,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-11-18 · 置信度 high · 依据 README sha `23c9bae3b7e5` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-29 · 置信度 high · 依据 README sha `9c6634860c72` · [字段定义](../../DATASET.md)*

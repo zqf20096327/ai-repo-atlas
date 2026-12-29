@@ -2,9 +2,9 @@
 
 ⭐ 14 · TypeScript · Apache-2.0 · 推送 2026-12-27 · [GitHub](https://github.com/agentfront/mcp-from-openapi) · [官网](https://www.npmjs.com/package/mcp-from-openapi) · 组织维护
 
-**把 OpenAPI/Swagger 规范转换为 MCP 工具定义的 TypeScript 库**
+**面向开发者的 OpenAPI 规格转 MCP 工具定义库**
 
-将 Swagger 2.0 与 OpenAPI 3.0/3.1/3.2 规范转换为 MCP 工具定义的 TypeScript 库。核心机制包括：自动解决 path/query/body 间的同名参数冲突并生成显式请求映射器；内置 buildHttpRequest() 按完整 OpenAPI 序列化表组装 HTTP 请求；按 claude/openai/gemini/strict 四种目标输出各客户端可接受的 schema；另提供 token 预算估算、Overlay 应用、lint、x-mcp 扩展及 SSRF 防护。以 npm 包发布，要求 Node.js >= 22.19.0 与 zod@4 peer 依赖。
+TypeScript 库，将 Swagger 2.0 与 OpenAPI 3.0/3.1/3.2 规格转换为 MCP（Model Context Protocol）工具定义。核心机制包括参数冲突自动消解与显式请求构建器（buildHttpRequest 按 OpenAPI 序列化规则组装请求）、按 Claude/OpenAI/Gemini 客户端输出各自可接受的 schema、token 预算报告与工具集评分，以及 $ref 解析时的 SSRF 防护。要求 Node.js >= 22.19，通过 npm/yarn/pnpm 安装，Apache 2.0 许可。未包含运行界面，以库形式供集成使用。
 
 ## 筛选速览
 
@@ -20,20 +20,20 @@
 
 ## 能力要点
 
-- Swagger 2.0 与 OpenAPI 3.0/3.1/3.2 规范转 MCP 工具，含参数冲突自动解决
-- buildHttpRequest() 按完整 OpenAPI 序列化表组装请求
-- 四种客户端兼容目标（claude/openai/gemini/strict）生成各自接受的 schema
-- $ref 解析默认阻止内网 IP、localhost 与云元数据端点
+- 支持 Swagger 2.0 与 OpenAPI 3.0/3.1/3.2 规格转换，含版本规则校验与诊断记录
+- 按 claude/openai/gemini/strict 四种目标输出客户端兼容的 schema
+- 内置请求构建器，覆盖 OpenAPI 完整参数序列化规则
+- $ref 解析默认屏蔽内网 IP、localhost 与云元数据端点的 SSRF 风险
 
 ## 适用场景
 
-- 把已有 REST API 的 OpenAPI 规范暴露为 MCP 工具供 agent 调用
-- 针对不同 LLM 客户端生成各自兼容的工具 schema
-- 在加载不可信 API 规范时防护 SSRF 风险
+- 把已有 REST API 的 OpenAPI 规格批量暴露为 MCP 工具供 agent 调用
+- 为不同 LLM 客户端生成各自可接受的工具 schema
+- 转换不受信任的第三方 OpenAPI 规格时启用安全默认配置
 
 ## 场景标签
 
- · 领域:LLM 基础设施/MCP 工具链
+`Agent 框架` · 领域:Agent 开发
 
 ## 证据(README 行号)
 
@@ -54,4 +54,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-11-26 · 置信度 high · 依据 README sha `e3103b53c4a9` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-29 · 置信度 high · 依据 README sha `06aea0f5d323` · [字段定义](../../DATASET.md)*

@@ -2,9 +2,9 @@
 
 ⭐ 15 · Python · MIT · 推送 2026-12-27 · [GitHub](https://github.com/Pick-Your-AI/pick-your-ai-research) · [官网](https://github.com/orgs/Pick-Your-AI/projects/1) · 组织维护
 
-**AI 系统选型规划工具的研究与数据契约仓库（类 PCPartPicker）**
+**为 Pick Your AI 系统搭建器收集数据契约与组件目录的研究仓库**
 
-Pick Your AI 组织的研究工作区：为仿 PCPartPicker 的 AI 系统搭建器提供组件目录、兼容性规则、定价与证据数据。以 schema 契约 1.0.0 组织 T0–T6 技术工作流（配置、模型选型、基础设施、检索、Agent、训练、运维）与 MR-01~12 市场研究流，另含 Android/Apple 客户端交付规划与贡献者排行榜计划。面向研究贡献者，提交经 PR 与 issue 验收流程，仓库声明不含已交付产品。
+该仓库是 Pick Your AI（受 PCPartPicker 启发的 AI 系统配置器）的研究与共享数据层：冻结的 contracts/v1 提供 15 个 JSON Schema、组件注册表、兼容性规则、OpenAPI 与 SQL 参考实现，并附带校验脚本、双向契约兼容性检查与证据清单规范。面向贡献者和下游客户端（网站、Android/Apple 应用等姊妹仓库）提供统一数据契约；README 明示示例数据为合成数据，校验通过不代表厂商声明或生产可用性。
 
 ## 筛选速览
 
@@ -20,25 +20,26 @@ Pick Your AI 组织的研究工作区：为仿 PCPartPicker 的 AI 系统搭建�
 
 ## 能力要点
 
-- 统一契约 1.0.0（schema、组件类型注册表、issue 映射）
-- T0–T6 七条技术工作流与依赖关系图研究
-- 12 条市场研究工作流（竞品、定价、MVP 范围等）
-- 贡献需运行 Python 3.12 单元测试与结构校验
+- 冻结的 contracts/v1 基线：15 个 JSON Schema、组件注册表、OpenAPI 与 Postgres 参考
+- 离线双向契约兼容性检查脚本与兼容性语料
+- T0–T6 技术工作流（配置、模型选择、基础设施、检索、Agent、训练、部署）与市场研究工作流
+- 证据清单 schema 与 fail-Open 政策相反的 fail-closed 数据质量规则（未知兼容性不视为兼容）
 
 ## 适用场景
 
-- 为 AI 组件选型工具贡献组件目录与定价数据
-- 查阅 AI 技术栈各层的兼容性规则与选型研究
-- 按模板提交技术与市场研究并跟踪验收状态
+- 作为下游客户端接入冻结数据契约以读取组件目录与兼容性规则
+- 参与整理 AI 组件目录、价格表与兼容性规则的研究贡献
+- 按证据清单规范记录组件选型的来源与校验和
 
 ## 场景标签
 
- · 领域:AI 基础设施/选型研究
+ · 领域:AI 基础设施/选型数据
 
 ## 证据(README 行号)
 
-> L11: **Research and shared data contracts for Pick Your AI: component catalogs, compatibility rules, pricing, and eviden
-> L17: Research for an AI system builder inspired by PCPartPicker: choose compatible AI components, compare costs and trad
+> L11: **Collect shared v1 data contracts, component catalogs, compatibility rules, pricing, and evidence for Pick Your AI
+> L72: - **Canonical schemas:** `contracts/v1/schemas/` (15 JSON Schemas plus `component-registry.json`) and issue-to-kind
+> L15: Research and shared data contracts for **Pick Your AI** (a volunteer project that is being set up as a non-profit),
 
 ## 星数曲线
 
@@ -54,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-10-31 · 置信度 high · 依据 README sha `320b45a65a2f` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-29 · 置信度 high · 依据 README sha `c5c190f8ab83` · [字段定义](../../DATASET.md)*

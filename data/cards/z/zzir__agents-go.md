@@ -2,9 +2,9 @@
 
 ⭐ 14 · Go · MIT · 推送 2026-12-27 · [GitHub](https://github.com/zzir/agents-go) · 个人维护
 
-**本地单二进制的多 agent 开发工作台：查看、重放、分叉 agent 会话**
+**本地单二进制的 Agent 运行与调试工作台（Go）**
 
-Go 语言实现的 agent 工作台与 agents 运行时包：下载单个二进制 agents-server 即可本地运行，无需账号与 Docker，使用用户自备的模型 provider key。提供会话树 Transcript、查看模型实际收到的 Context、带 token 与延迟的 Traces、可改提示词/模型重放并 diff 的 Replay、任意回合分叉的 Fork，以及逐次工具调用审批机制。支持 MCP 服务器、Agent Skills、可选 Docker/E2B 沙箱与团队模式。底层 agents 包可通过 go get 嵌入自研程序，API 处于 pre-1.0。
+Go 编写的 agent 工作台与运行时：以单个二进制本地运行，无账号，使用用户自有的模型 API key。核心机制包括 Traces（查看模型调用、工具、handoff、guardrail 的时序与 token 用量）、Replay（编辑提示词后重放对比）、Fork/Regenerate、工具调用审批（Approvals）、Docker/E2B 沙箱执行，以及 MCP、Agent Skills、后台任务、Slack 集成。同一 runner 可通过 go get 作为 Go SDK 嵌入自研程序。API 为 pre-1.0，升级前建议固定版本并备份数据库。
 
 ## 筛选速览
 
@@ -20,26 +20,27 @@ Go 语言实现的 agent 工作台与 agents 运行时包：下载单个二进�
 
 ## 能力要点
 
-- 单二进制本地运行，自备 provider key，无需 Docker
-- Traces 展示模型/工具/handoff/guardrail 各 span 的 token、延迟与错误
-- Replay 可换提示词/模型/工具重跑并 diff，Fork 可在任意回合分支会话
-- 逐 agent 粒度的工具调用审批策略；agents Go 包可嵌入自研程序
+- Traces 展示模型调用、工具、handoffs、guardrails 的时序、token 用量与错误
+- Replay 编辑单个模型调用并与原结果对比，工具保持空闲
+- Approvals 支持审核工具调用并按次或按会话授予信任
+- 同一 runner 可作为 Go SDK 嵌入（go get github.com/zzir/agents-go）
 
 ## 适用场景
 
-- 调试 agent 运行：查看模型实际收到的上下文与每步调用开销
-- 改提示词或模型重放某次生成并对比结果
-- 按需分叉会话做分支实验，父会话保留
+- 排查 agent 运行异常时查看模型实际所见并重放
+- 本地搭建多 agent 会话工作台并接入自有模型 key
+- 在 Go 程序中嵌入 agent 运行时
+- 通过审批与沙箱机制控制 agent 的工具调用与命令执行
 
 ## 场景标签
 
-`多智能体` `Agent 框架` `LLM 可观测性` · 领域:Agent 开发
+`Agent 框架` `多智能体` · 领域:Agent 开发
 
 ## 证据(README 行号)
 
-> L3: **Agent went wrong? See what the model saw, replay it, fork it.**
-> L55: The workbench is a Go program on top of the `agents` package; anything it does, your own program can do. Nothing ab
-> L42: - **Traces**: model, tool, handoff and guardrail spans with tokens, latency and errors. No backend to run.
+> L41: - **Traces** show model calls, tools, handoffs and guardrails with timing, token usage and errors.
+> L57: Use the same runner in your Go program independently of the workbench.
+> L63: One SDK version covers the runner, model providers, MCP, sandboxes, SQL
 
 ## 星数曲线
 
@@ -55,4 +56,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-10-31 · 置信度 high · 依据 README sha `8194e8f2e02a` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-29 · 置信度 high · 依据 README sha `1ed7c5c02b6a` · [字段定义](../../DATASET.md)*

@@ -2,9 +2,9 @@
 
 ⭐ 14 · JavaScript · Apache-2.0 · 推送 2026-12-27 · [GitHub](https://github.com/PicadoLabs/build-with-ai) · [官网](https://picadolabs.me) · 组织维护
 
-**分阶段引导 AI 构建软件项目的 CLI 与 MCP 服务器**
+**本地 CLI/MCP 工具：分阶段引导任意 AI 按工程步骤构建项目**
 
-一个本地运行的 Node.js CLI，将应用开发拆分为结构化的顺序工程阶段：init 选择模板、next 生成注入上下文的提示词、done 记录架构决策到 context.json、export 生成文档并同步编辑器规则文件。内置 11 个工作流模板（Web/SaaS/API/移动端/桌面/扩展/AI Agent 等），支持非交互初始化、CI 运行、BYOK 自主模式（调用模型 API 直接写文件并可闭环验证），以及原生 MCP stdio 服务器。面向使用 AI 工具（网页 UI、IDE 编辑器或本地模型）构建完整软件项目的开发者。
+一个在终端本地运行的确定性提示引擎，将应用开发拆分为结构化顺序阶段：init 选择模板、next 生成注入上下文的提示并复制到剪贴板、done 记录架构决策到 context.json、export 生成文档并同步编辑器规则。状态保存在 .buildwithai/ 目录，通过 {{decisions.key}} 将决策注入后续提示以缓解上下文漂移。支持 12 个内置模板与自定义/远程模板，自带 MCP stdio 服务器与 BYOK 自主模式（含 --verify 闭环验证）。需 Node >= 22，默认零 API key 运行。
 
 ## 筛选速览
 
@@ -20,26 +20,26 @@
 
 ## 能力要点
 
-- 11 个内置工作流模板，覆盖 Web、SaaS、API、移动、桌面、AI Agent 等技术栈
-- 决策记录于本地 context.json 并自动注入下游提示词（{{decisions.key}}）
+- 持久化决策记忆：context.json 存储决策并自动注入下游提示
+- 12 个内置工作流模板，支持本地文件/HTTPS URL 自定义模板
 - 原生 MCP 服务器与编辑器规则同步（.cursorrules、CLAUDE.md 等）
-- BYOK 自主模式：支持 openai/anthropic/gemini/deepseek/groq/together/ollama，可带 --verify 闭环重试
+- BYOK 自主模式支持 7 个 provider 及 --verify 闭环验证
 
 ## 适用场景
 
-- 用 AI 从零搭建一个完整应用时按阶段推进而非一次性提示
-- 长会话开发中保留数据库设计、鉴权模型等早期决策不被遗忘
-- 团队把自有工程流程封装为自定义/远程模板供成员复用
-- 在 CI 或 coding agent 中以无交互方式初始化与推进工作流
+- 用 ChatGPT/Claude 网页版分阶段开发完整应用而不丢失早期决策
+- 在 CI 中无交互初始化项目工作流
+- 让团队模板通过 URL 分发并离线复用
+- 为 AI 编辑器自动同步项目架构规则文件
 
 ## 场景标签
 
-`提示工程` `编码 Agent` · 领域:Agent 开发
+`提示工程` `工作流自动化` · 领域:Agent 开发
 
 ## 证据(README 行号)
 
-> L3: **Deterministic, context-aware prompt engine for building complete software projects with any AI.**
 > L29: `build-with-ai` solves this by breaking application development into structured, sequential engineering phases. It 
+> L33: - **Zero API Keys & Zero Cost**: Runs 100% locally in your terminal. Works out of the box with web UIs (ChatGPT, Cl
 > L36: - **AI Editor Ready**: Ships with a native Model Context Protocol (MCP) server and automatic editor rules synchroni
 
 ## 星数曲线
@@ -56,4 +56,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-11 · 置信度 high · 依据 README sha `953659f8fcde` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-29 · 置信度 high · 依据 README sha `1780df60dc7b` · [字段定义](../../DATASET.md)*

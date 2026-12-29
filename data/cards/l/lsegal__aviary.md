@@ -2,15 +2,15 @@
 
 ⭐ 14 · Go · MIT · 推送 2026-12-27 · [GitHub](https://github.com/lsegal/aviary) · [官网](https://aviary.bot) · 个人维护
 
-**将 AI 模型接入聊天平台并执行定时任务的助手平台**
+**自托管 AI agent 平台：接入聊天渠道并调度任务**
 
-Aviary 是一个 AI 助手平台：把用户的 AI 模型连接到 Slack、Signal、Discord 等聊天渠道进行对话，支持 cron 与文件监听两类定时任务，代理可在服务端执行工作（Docker 镜像内置 Chrome/Chromium，浏览器任务可无头运行）。管理方式包括 CLI 和 Web 控制面板（默认 https://localhost:16677），配置通过 aviary.yaml 定义 providers、agents、channels、tasks，并支持 MCP 工具。安装途径覆盖 Homebrew、cURL 脚本、Scoop、PowerShell 脚本、Docker、二进制与 go install。
+Aviary 是一个自托管的 AI 助手/agent 平台：将 AI agent 接入 Slack、Signal、Discord 等聊天渠道，支持文本与语音对话、cron 与文件监视的定时任务、把对话转为工作流，并提供 MCP 工具与浏览器任务能力（Docker 镜像内置 Chromium）。提供终端 CLI 与浏览器控制面板（默认端口 16677）两种使用方式。安装途径覆盖 Homebrew/Scoop/cURL 脚本/二进制/Docker/go install；skills 安装步骤需 Node.js 的 npx。
 
 ## 筛选速览
 
 | 维度 | 判定 | 备注 |
 |---|---|---|
-| AI 角色 | `ai-native` | 本体是模型或模型工具 |
+| AI 角色 | `ai-ecosystem` | LLM/agent 周边工具 |
 | 许可风险 | `permissive` | MIT |
 | 部署形态 | `desktop` | 安装包/桌面程序 |
 | 模型依赖 | — | README 未给出锁定关系 |
@@ -20,25 +20,25 @@ Aviary 是一个 AI 助手平台：把用户的 AI 模型连接到 Slack、Signa
 
 ## 能力要点
 
-- 接入 Slack/Signal/Discord 等多聊天渠道与模型对话
-- cron 与文件监听两类定时任务调度
-- CLI 与 Web 控制面板双管理入口
-- Docker 镜像内置 Chrome/Chromium，浏览器任务开箱即无头运行
+- 接入 Slack、Signal、Discord 等渠道，支持文本与语音对话
+- cron 与文件监视两类定时任务，对话可转为工作流
+- Docker 镜像内置 Chromium、whisper.cpp 与 ffmpeg，开箱即用
+- 提供 MCP 工具集与 Web 控制面板、CLI 双入口
 
 ## 适用场景
 
-- 把自己的 AI 模型接到 Slack 或 Discord 上对话
-- 让代理按 cron 计划自动执行任务
-- 通过 Web 面板集中管理多个 agent 与渠道配置
+- 把自有的 AI 模型接入 Slack/Discord 与团队对话
+- 让 agent 定时执行周期性任务（如盯 GitHub issue 修复）
+- 在终端或浏览器里统一管理多个 agent
 
 ## 场景标签
 
-`AI 助手` `浏览器自动化` · 领域:效率与自动化
+`工作流自动化` `AI 助手` · 领域:效率与自动化
 
 ## 证据(README 行号)
 
-> L9: Aviary is a full AI assistant platform. Connect your AI models to Slack, Signal, Discord, and more. Have conversatio
-> L105: |Configuration|`aviary.yaml` walkthrough — providers, agents, channels, tasks|
+> L11: Aviary is where your AI agents live. Hook them up to Slack, Signal, or Discord. Talk by text or voice, give them re
+> L109: |Configuration|`aviary.yaml` walkthrough — providers, agents, channels, tasks|
 
 ## 星数曲线
 
@@ -54,4 +54,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-11-01 · 置信度 high · 依据 README sha `1f873b6272ba` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-29 · 置信度 high · 依据 README sha `e7b88aefec30` · [字段定义](../../DATASET.md)*

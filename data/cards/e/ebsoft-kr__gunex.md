@@ -2,9 +2,9 @@
 
 ⭐ 15 · 推送 2026-12-22 · [GitHub](https://github.com/ebsoft-kr/gunex) · 组织维护
 
-**Windows 上的本地 LLM 办公自动化 AI 工作代理**
+**Windows 桌面 AI 办公代理：连接自有 LLM 自动化个人与办公任务**
 
-EBSoft 开发的 AI 工作代理，在用户 PC 上运行，将用户请求转化为结果：覆盖开发任务（代码编写、审查、服务器检查、部署支持）、文档工作（报告、数字化、Office/HWP 自动化）以及重复任务自动化（定时任务、RPA、MCP 工具集成）。支持通过 Ollama、vLLM 或兼容 OpenAI 的 API 连接的本地模型运行，支持离线使用。以免费的 Windows 安装程序分发，无需注册；仅限个人使用，LLM API 成本另行产生。该安装程序的分发和商业用途可能受到限制，需联系 EBSoft。
+EBSoft 开发的 Windows 桌面 AI 工作代理，面向需要自动化日常工作的个人与企业用户。通过直连方式配置 Ollama、vLLM 等本地模型或任意 OpenAI Compatible API 后，在聊天界面下达任务；功能覆盖代码编写与审查、服务器检查、部署支持、报告整理与 Office/HWP 文档自动化、计划任务、RPA 与 MCP 工具集成。个人与公司内使用免费，仅需承担 LLM API 费用；安装包再分发与商用可能受限，另有企业版渠道。
 
 ## 筛选速览
 
@@ -20,26 +20,26 @@ EBSoft 开发的 AI 工作代理，在用户 PC 上运行，将用户请求转�
 
 ## 能力要点
 
-- AI 工作代理在用户 PC 上执行代码/服务器/文档/自动化任务
-- 通过 Ollama、vLLM 或兼容 OpenAI 的 API 支持本地 LLM，支持离线运行
-- 支持定时任务、RPA 链接和 MCP 工具集成
-- Office/HWP 文档自动化
+- 直连 Ollama、vLLM 等本地模型或 OpenAI Compatible API，可离线运行
+- 办公自动化：Office/HWP 文档处理、报告整理、文档数字化
+- 计划任务、RPA 连接与 MCP 工具集成
+- Windows 安装包，无需注册即可免费使用
 
 ## 适用场景
 
-- 用本地 LLM 离线自动化日常工作
-- AI 辅助编写、审查代码及检查服务器
-- 数字化报告和 Office/HWP 文档处理
-- 通过定时任务和 RPA 连接自动化重复工作
+- 用本地 LLM 在离线环境下自动化日常办公任务
+- 让 AI 代理协助代码编写、服务器检查与部署
+- 批量整理报告与自动化 HWP/Office 文档处理
 
 ## 场景标签
 
-`工作流自动化` `AI 助手` · 领域:效率与自动化
+`AI 助手` `工作流自动化` `AI 写作` · 领域:效率与自动化
 
 ## 证据(README 行号)
 
 > L8: 코드 작성부터 서버 점검, 문서 작업, 반복 업무 자동화까지 — GunEx는 개인의 요청을 실행하는 AI 업무 에이전트입니다.
-> L23: - **내장 LLM 지원** — Ollama, vLLM 등 로컬 모델로 오프라인 실행 가능
+> L30: GunEx를 처음 실행하면 사용할 LLM을 연결해야 합니다. **직접 연결**로 Ollama, vLLM 등 로컬 모델이나 OpenAI Compatible API를 바로 연결할 수 있습니다.
+> L42: - **반복 업무 자동화** — 스케줄 작업, RPA 연결, MCP 도구 연동
 
 ## 星数曲线
 
@@ -55,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-16 · 置信度 high · 依据 README sha `691d9371e603` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-29 · 置信度 high · 依据 README sha `e94da1a7fe46` · [字段定义](../../DATASET.md)*

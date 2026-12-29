@@ -1,10 +1,10 @@
 # visoire/workcraft
 
-⭐ 14 · TypeScript · NOASSERTION · 推送 2026-12-26 · [GitHub](https://github.com/visoire/workcraft) · [官网](https://workcraft.cc/) · 组织维护
+⭐ 14 · TypeScript · NOASSERTION · 推送 2026-12-26 · [GitHub](https://github.com/visoire/workcraft) · [官网](https://workcraft.cc/) · 组织维护 · 中文 README
 
-**本地优先的统一工作区，内置可私有的 AI 助手**
+**本地优先的文档/表格/幻灯/PDF 一体化工作台，内置可私有部署的 AI 助手**
 
-WorkCraft 是一个本地优先的单窗口工作区，整合文档、表格、演示、PDF 及照片、视频、音频、3D、CAD 等 44 个开源应用（WebAssembly 运行），文件保存在用户自有文件夹，支持 Windows/macOS/Linux/iPadOS。内置 AI 助手可读取和编辑各应用中的文件，通过 MCP 调用工具，每步操作可检查和撤销；支持 Ollama 本地模型或自备 API key，可切换单人/团队多 agent 模式，并可作为 MCP 服务端供 Cursor、Claude Code 等客户端使用。当前为 alpha 阶段（0.1.0-alpha.5），无稳定版，设置与数据格式可能在版本间变动。
+单窗口工作台，将文档（.docx/.odt/.md）、表格（.xlsx/.csv）、幻灯（.pptx）、PDF 与照片、视频、音频、3D/CAD 等 44 个开源应用组织为多个工作区，文件存于用户自有文件夹，应用以 WebAssembly 在浏览器或本地运行。AI 助手通过 MCP 读写文件、执行步骤可检查可撤销，模型可走 Ollama 本地运行或自带 API key，支持 Team 多智能体模式、本地审计日志与语音输入。当前为 alpha（0.1.0-alpha.7），无稳定版，设置与数据格式可能变动。
 
 ## 筛选速览
 
@@ -20,17 +20,17 @@ WorkCraft 是一个本地优先的单窗口工作区，整合文档、表格、�
 
 ## 能力要点
 
-- 44 个开源应用集成于同一单窗口工作区，支持分屏与面板布局
-- AI 助手经 MCP 读写文件，每步可检查、可撤销
-- 支持 Ollama 本地模型与 12+ 云端服务商自备 key，Local-only 模式屏蔽所有云服务商
-- 双 MCP 方向：既是 MCP 服务端也是客户端，支持 Team 模式多 agent 协作
+- AI 助手经 MCP 读写表格/文档/幻灯/PDF，每步可检查、可撤销
+- 支持 Ollama 本地模型与 Local-only 模式，无账号、无遥测、无 CDN
+- 自带 key 可接 Claude、ChatGPT、Gemini、DeepSeek、Groq、OpenRouter 等 OpenAI 兼容端点
+- Team 模式下 supervisor/worker 多智能体协作，支持 human in the loop
 
 ## 适用场景
 
-- 在本地一个窗口里完成文档、表格、演示、PDF 混合项目
-- 不希望文件上传云端、用本地模型驱动的 AI 助手处理文件
-- 让多个 AI agent 分工协作处理项目任务并逐步审批
-- 用 Cursor、Claude Code 等 MCP 客户端操作本地项目文件
+- 在单一本地工作区里写报告、做表格、改幻灯并处理 PDF
+- 不希望文件离开本机，用 Ollama 本地模型驱动 AI 助手
+- 让多个 agent 分工协作处理同一项目的文件
+- 让 Cursor、Claude Code 等 MCP 客户端直接操作自己的项目文件
 
 ## 场景标签
 
@@ -40,6 +40,7 @@ WorkCraft 是一个本地优先的单窗口工作区，整合文档、表格、�
 
 > L31: Developers have long had editors where code, a terminal and the file tree sit side by side in one window. Everyone 
 > L38: |**AI built in**|An assistant that reads and edits your files in every app of the workspace (it has a specialist fo
+> L76: The four office panels are the open-source apps WordCraft, GridCraft, DeckCraft and PdfCraft, running as WebAssembl
 
 ## 星数曲线
 
@@ -55,4 +56,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-11-21 · 置信度 high · 依据 README sha `d6da411a8ab8` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-29 · 置信度 high · 依据 README sha `a04b90c1467e` · [字段定义](../../DATASET.md)*

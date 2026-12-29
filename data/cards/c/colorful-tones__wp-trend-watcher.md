@@ -2,15 +2,15 @@
 
 ⭐ 15 · HTML · MIT · 推送 2026-12-21 · [GitHub](https://github.com/colorful-tones/wp-trend-watcher) · [官网](https://colorful-tones.github.io/wp-trend-watcher/) · 组织维护
 
-**为 WordPress 开发者生成 AI 辅助、人工审阅的周报工作流**
+**给 WordPress 开发者的 AI 周报工作流：RSS 采集+本地 LLM 摘要+人工审核**
 
-基于 Node.js/pnpm 的开源工作流：从 6 个 RSS 源（4 个一级 + 2 个二级）抓取 WordPress 生态文章，调用本地 LLM（LM Studio、Ollama 或任意 OpenAI 兼容端点）生成摘要并合成周报，再经本地审阅服务器（127.0.0.1:3001）人工复核后产出 Markdown/HTML 报告，部署到 GitHub Pages 并提供 RSS 订阅。面向自由职业与代理商 WordPress 开发者。收集、诊断与审阅步骤无需 LLM，仅摘要步骤需要；需 Unix 环境（macOS/Linux/WSL2）。
+面向自由职业与机构 WordPress 开发者的开源工作流：通过 pnpm 脚本从配置的 RSS 源采集文章存为 JSON，调用本地 LLM（LM Studio/Ollama/OpenAI 兼容端点）生成摘要并合成周报，输出 Markdown 与 HTML，经人工审核页确认后自动生成 SEO 描述，发布到 GitHub Pages 并重建 RSS 订阅源。强调人工审核原则，LLM 不可用时的保存流程仍可完成并回退到通用描述。要求 Node.js 24、pnpm 11 与类 Unix 环境。
 
 ## 筛选速览
 
 | 维度 | 判定 | 备注 |
 |---|---|---|
-| AI 角色 | `ai-native` | 本体是模型或模型工具 |
+| AI 角色 | `ai-enhanced` | 去掉 AI 部分产品仍成立 |
 | 许可风险 | `permissive` | MIT |
 | 部署形态 | `desktop` | 安装包/桌面程序 |
 | 模型依赖 | local-ok | 支持本地模型 |
@@ -20,26 +20,25 @@
 
 ## 能力要点
 
-- pnpm weekly 单命令串联 doctor/collect/summarize/review 全流程
-- 本地 LLM 摘要（LM Studio/Ollama/OpenAI 兼容端点），Provider 无关
-- 本地审阅服务器支持人工批注后自动生成 SEO 描述并重建 HTML
-- 报告含 RSS feed、分页存档与多主题（Light/Dark/System）呈现
+- pnpm weekly 单命令串联 doctor/collect/summarize/review 并启动本地审核服务器
+- 本地 LLM 摘要，支持 LM Studio、Ollama 与任意 OpenAI 兼容端点
+- 人工审核页保存后由 LLM 生成 SEO 描述，生成失败有安全回退
+- 报告发布到 GitHub Pages 并自动重建 feed.xml RSS 源
 
 ## 适用场景
 
-- 每周自动汇总 WordPress 生态动态并人工审阅后发布
-- 不逐篇阅读 Make 博客与开发者博客也能跟进生态变化
-- 通过 RSS 订阅历史与最新周报存档
+- 每周追踪 WordPress 生态更新而不必逐篇阅读 Make 博客
+- 在个人或代理机构内维护一份可订阅的 WordPress 周报
+- 用本地模型做摘要以控制 API 成本
 
 ## 场景标签
 
-`工作流自动化` `网页抓取` · 领域:效率与自动化
+`工作流自动化` `AI 写作` · 领域:效率与自动化
 
 ## 证据(README 行号)
 
-> L5: WP Trend Watcher is a lightweight, open-source workflow for helping WordPress developers stay informed about changes
 > L25: - **A local LLM provider** for summarization: LM Studio, Ollama, or any OpenAI-compatible endpoint. Collection, doc
-> L42: pnpm collect         # Fetch RSS feeds from 6 sources (4 Tier 1 + 2 Tier 2), store articles as JSON
+> L42: pnpm collect         # Fetch RSS feeds from the configured sources (7 in `sources.example.yaml`: 4 Tier 1 + 3 Tier 
 > L43: pnpm summarize       # Fetch article content, generate summaries, synthesize the weekly report, and build HTML + in
 
 ## 星数曲线
@@ -56,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-10-30 · 置信度 mid · 依据 README sha `a8a9404b89b4` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-29 · 置信度 mid · 依据 README sha `8411f8fe47bc` · [字段定义](../../DATASET.md)*

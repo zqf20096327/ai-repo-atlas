@@ -2,9 +2,9 @@
 
 ⭐ 15 · Python · MIT · 推送 2026-12-27 · [GitHub](https://github.com/fathom-lab/styxx) · 组织维护
 
-**校验 AI agent 声明与代码字节是否一致的验证工具集**
+**核验 AI agent 自述与实际提交差异的工具集**
 
-面向 agent 时代的验证层，提供三层工具：VERIFY 层将 agent 写的 PR 摘要与实际 diff 对照并报告矛盾（diffgate 及 GitHub Action，默认仅报告不阻断，soft-fail: false 才阻断）；MEASURE 层测度模型间概念几何（islands 等）；SENSE 层处理感知通道。核心机制是预注册评估与留痕：外部审计 EXTERNAL-1 实测指控精度 0.23，低于预注册的 0.95 门槛，path 类指控已在代码中停用。以 pip 包、Python 模块与 GitHub Action 形式提供，给做 CI 代码审查与 agent 可靠性验证的开发者使用。
+styxx 将 agent 对自身工作的总结视为声明、将代码 diff 视为证据，提供 diff gate 逐条标记声明为 ok/CONTRADICTED/?；另含 OATH 文档数字核对、preflight 语气审计、sworn 收据复核、deletelog 工作区变更记录、MCP 服务器等组件。README 逐项公开精度测量结果与失败项（如 EXTERNAL-1 精度 0.23，路径类指控已从发布代码中撤下），并给出预注册标准、收据链接与外部复现脚本。面向开发 AI agent 并需审计其行为的团队。
 
 ## 筛选速览
 
@@ -16,30 +16,29 @@
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |
 | 安装摩擦 | `low` | 无编译、无系统依赖或容器化 |
-| 成熟度 | `idea` | |
+| 成熟度 | — | 结构信号不足 |
 
 ## 能力要点
 
-- diffgate 读取 PR 摘要并与 diff 对照，无需 checkout
-- GitHub Action 一行接入 CI，默认报告模式
-- 预注册（preregistration）与盲评 panel 的评估流程，附回执文件
-- 71,016 条 agent PR 上实测指控精度 0.23，path 类指控已停用（WITHHOLD_PATH_ACCUSATION = True）
+- diff gate 对 agent 总结与 diff 逐条比对并给出理由
+- 公开预注册精度下限与失败结果（EXTERNAL-1 精度 0.23）
+- 每条测量附收据（receipt），含 erratum 与外部复现账本
+- 提供 GitHub Action、commit-msg hook 与 MCP 服务器（14 工具）
 
 ## 适用场景
 
-- 在 CI 中核对 agent 生成的 PR 描述是否与实际改动相符
-- 审查 AI agent 的工作声明并获取可追溯的评估回执
-- 研究模型间概念几何的收敛与不可读性（islands/coupling）
+- 核查 agent 提交的 PR 总结是否与实际 diff 一致
+- 核对文档中的数字是否与已提交的结果文件匹配
+- 记录 agent 会话中 diff 之外的文件增删与隐藏编辑
 
 ## 场景标签
 
-`代码审查` · 领域:编码与开发
+`代码审查` `模型评测` · 领域:编码与开发
 
 ## 证据(README 行号)
 
-> L29: |**VERIFY**|does this claim match its evidence?|`certify` (OATH) · `protocol` · `seal` · `diffgate` + the GitHub Ac
-> L47: ```bash
-> L63: - uses: fathom-lab/styxx@main    # reports every agent PR body against its diff; blocks only with soft-fail: "false
+> L12: **An AI agent's summary of its own work is a claim. The diff is the evidence. styxx reads one against the other, an
+> L80: "Runs" means the command runs and does what it says. It does not mean the result is accurate: each item says whethe
 
 ## 星数曲线
 
@@ -55,4 +54,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-10-30 · 置信度 high · 依据 README sha `fa6f55a0227d` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-29 · 置信度 high · 依据 README sha `36124c6b4098` · [字段定义](../../DATASET.md)*

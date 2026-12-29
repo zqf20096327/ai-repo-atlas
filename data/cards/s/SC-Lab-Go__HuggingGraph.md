@@ -2,9 +2,9 @@
 
 ⭐ 15 · Python · 推送 2026-10-31 · [GitHub](https://github.com/SC-Lab-Go/HuggingGraph) · [官网](https://ai-supply-chain.github.io/) · 组织维护
 
-**LLM 生态供应链的有向异构图数据集与构建管线**
+**给研究者提供 Hugging Face 生态供应链关系图数据集**
 
-CIKM 2025 论文配套仓库，提供 Hugging Face 模型、数据集、Spaces、库、许可、任务、agent 框架与 GitHub 仓库之间供应链关系的 DOT 格式异构图（v3 含 17 类关系、766 万条边、311 万个节点），并附 17 个 Python 脚本的构建管线、NetworkX 加载示例与 Graphviz 可视化说明。面向研究者、审计者与政策制定者做来源追溯与继承性风险调查。完整 v3 图较大，建议流式解析或抽取子图加载。
+HuggingGraph 是一个有向异构图数据制品，描述 Hugging Face 模型、数据集、Space、库、许可证、任务、agent 框架与 GitHub 仓库之间的供应链关系。仓库发布 v0–v3 四个版本的 DOT 图文件，v3 基于 2026 年 10 月 2 日快照，含约 766 万条边、311 万个节点、17 类关系（如 finetune/quantized/trained_on 等）。同时提供构建该图的 17 个 Python 脚本源码管线、迁移兼容说明，以及 NetworkX/pydot 加载与 Graphviz 子图可视化示例。配套 CIKM 2025 论文，面向研究者、审计者与政策制定者，用于依赖的前向/后向溯源及安全、偏见、许可风险调查。
 
 ## 筛选速览
 
@@ -20,26 +20,27 @@ CIKM 2025 论文配套仓库，提供 Hugging Face 模型、数据集、Spaces�
 
 ## 能力要点
 
-- v3 图含 17 类关系、7,666,919 条边、3,117,399 个节点
-- 17 个 Python 脚本的图构建管线（模型谱系、数据集训练引用、Space 关系等）
-- 带类型前缀的节点 ID 防止同名模型/数据集坍缩
-- 提供 v0→v3 迁移兼容说明与 NetworkX/Graphviz 使用示例
+- v3 图含 7,666,919 条边、3,117,399 个节点、17 类关系
+- 发布 v0–v3 DOT 文件，旧版本保留用于可复现性
+- 提供 17 个图的构建脚本源码管线（source/ 目录）
+- 给出类型化节点 ID 前缀与 edge_type 边模式及迁移指南
 
 ## 适用场景
 
-- 追溯模型微调、量化、合并的上游来源
-- 审计模型/数据集继承的许可、安全与偏见风险
-- 研究 Hugging Face 生态中库、任务、GitHub 仓库的关联结构
+- 溯源某个模型的微调/量化/合并上游来源
+- 调查数据集到模型的训练数据声明关系
+- 审计生态中的许可证与安全、偏见继承风险
+- 以 NetworkX 加载子图做大规模图分析
 
 ## 场景标签
 
-`知识图谱` · 领域:知识与检索
+`知识图谱` `科研工具` · 领域:知识与检索
 
 ## 证据(README 行号)
 
 > L3: HuggingGraph is a directed, heterogeneous graph of supply-chain relationships
 > L12: This repository contains artifacts related to the CIKM 2025 paper:
-> L269: HuggingGraph supports forward and backward tracing of dependencies, helping
+> L254: HuggingGraph supports forward and backward tracing of dependencies, helping
 
 ## 星数曲线
 
@@ -55,4 +56,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-10-31 · 置信度 high · 依据 README sha `84e7b70138e4` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-29 · 置信度 high · 依据 README sha `9a58c0cf2b37` · [字段定义](../../DATASET.md)*

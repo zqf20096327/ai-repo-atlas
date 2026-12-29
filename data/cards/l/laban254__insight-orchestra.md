@@ -2,9 +2,9 @@
 
 ⭐ 14 · Python · Apache-2.0 · 推送 2026-12-24 · [GitHub](https://github.com/laban254/insight-orchestra) · [官网](https://insight-orchestra.vercel.app/) · 个人维护
 
-**可自托管的多智能体 AI 数据分析师，自然语言查询本地数据**
+**自托管的 AI 数据分析应用：自然语言查询数据并生成图表**
 
-开源、可自托管的数据分析应用：上传 CSV/Excel/JSON/Parquet 文件或连接 PostgreSQL/MySQL/SQLite/DuckDB（只读），五阶段多智能体流水线完成数据清洗、假设生成、LLM 评分辩论与 Plotly 可视化；NLQ 智能体在 RestrictedPython 沙箱中生成并执行 pandas 代码，或对数据库生成只读 SQL。支持 OpenAI/Anthropic/DeepSeek/Ollama 四种 LLM 提供商（默认 Ollama 本地运行，无需 API key），通过 Docker Compose 一键部署，提供认证、分享链接与多格式导出。Apache 2.0 许可。
+可自托管的开源 AI 数据分析师：上传 CSV/TSV/Excel/JSON/Parquet 文件或连接 PostgreSQL/MySQL/SQLite/DuckDB 数据库后，五阶段多智能体流水线清洗数据、生成证据支撑的假设、经 LLM 评分辩论选出最优、生成 Plotly 图表，随后可用自然语言追问（生成 pandas 代码在受限沙箱执行或只读 SQL）。支持 OpenAI/Anthropic/DeepSeek/Ollama 四种提供方，SSE 实时进度，Docker 一键部署，Apache 2.0 许可。
 
 ## 筛选速览
 
@@ -20,16 +20,16 @@
 
 ## 能力要点
 
-- 五阶段多智能体流水线：清洗→假设→辩论评分→可视化→总结
-- NLQ 智能体在沙箱执行 pandas 代码，或生成只读 SQL 直查数据库
-- 四种 LLM 提供商（OpenAI/Anthropic/DeepSeek/Ollama），运行时可切换
-- 工作区历史、只读分享链接（72h）与 HTML/PDF/Markdown 导出
+- 五智能体流水线：数据清洗→假设生成→LLM 辩论评分→可视化→总结
+- NLQ agent 生成 pandas 代码在 RestrictedPython 沙箱执行，或对数据库运行只读 SQL
+- 支持 Ollama 本地运行，数据不出本机；提供方可在运行时切换
+- 带 50 题评估基准与 43 个 Python/36 个 SQL 沙箱逃逸测试
 
 ## 适用场景
 
-- 把 CSV 或数据库丢给 AI 自动产出洞察与图表，再追问分析
-- 数据不出本机的前提下用本地 LLM 做隐私敏感的数据分析
-- 团队自托管一个带认证与审计日志的数据问答平台
+- 把自己的数据文件拖进去自动得到洞察报告和图表
+- 连接数据库后用自然语言直接提问做查询
+- 内网环境用 Ollama 本地模型分析敏感数据
 
 ## 场景标签
 
@@ -39,7 +39,7 @@
 
 > L7:  A self-hosted AI data analyst. Point it at a file or a database and a pipeline of specialist
 > L35: Insight Orchestra is an **open-source AI data analyst you can self-host** — think Julius AI or ChatGPT's data analy
-> L107: - **Natural Language Queries** — the NLQ agent generates pandas code, executes it in the RestrictedPython sandbox,
+> L146: - **Four LLM Providers** — OpenAI, Anthropic, DeepSeek, or Ollama (any locally-hosted model); switch provider/mode
 
 ## 星数曲线
 
@@ -55,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-10-31 · 置信度 high · 依据 README sha `18a4b017f3ff` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-29 · 置信度 high · 依据 README sha `3c7e54ed239a` · [字段定义](../../DATASET.md)*

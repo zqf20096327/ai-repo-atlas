@@ -2,9 +2,9 @@
 
 ⭐ 14 · Rust · MIT · 推送 2026-12-27 · [GitHub](https://github.com/metaspartan/RAD) · 个人维护
 
-**面向 AMD/NVIDIA GPU 的 Rust+ROCm/HIP LLM 推理引擎**
+**面向本地 GPU/CPU 的 Rust 多模态推理引擎与服务器**
 
-以 Rust 编写、基于 ROCm/HIP 与 CUDA 的多模态 LLM 推理引擎，原生运行 Inkling-2-Mini 与 DeepSeek-V4.1-Flash 等 MoE 模型，支持 DFlash 2/DSpark 投机解码、256K 长上下文与多用户连续批处理。提供兼容 OpenAI、Anthropic、vLLM、SGLang、llama.cpp 的 API 服务器（端口 6733），含 Prometheus /metrics、API 鉴权与数据并行路由。面向在 AMD Radeon AI PRO R9700 或 NVIDIA DGX Spark 硬件上进行单用户/多用户推理服务的用户。
+Rust 编写的原生推理引擎与服务器，零外部推理框架依赖，覆盖 LLM/VLM、图像与视频生成、3D 生成、TTS 与全双工实时语音、决策模型、LoRA 微调与基准测试。硬件后端包括 Apple Silicon (Metal+ANE)、AMD ROCm/HIP、NVIDIA CUDA、Tenstorrent Blackhole 与 AVX2/NEON CPU 回退。提供 OpenAI 兼容 API、Web UI、HuggingFace 模型下载器与 NVMe SSD 权重流式加载，通过 GitHub Releases 分发预编译二进制、.deb 包与 Docker 镜像。
 
 ## 筛选速览
 
@@ -12,33 +12,35 @@
 |---|---|---|
 | AI 角色 | `ai-ecosystem` | LLM/agent 周边工具 |
 | 许可风险 | `permissive` | MIT |
-| 部署形态 | `desktop` | 安装包/桌面程序 |
+| 部署形态 | `None` |  |
 | 模型依赖 | local-ok | 支持本地模型 |
-| 硬件要求 | — | 无带数字的原话,不猜 |
-| 安装摩擦 | `low` | 无编译、无系统依赖或容器化 |
+| 硬件要求 | `cpu-ok` | |
+| 安装摩擦 | `high` | 编译与系统依赖俱全 |
 | 成熟度 | — | 结构信号不足 |
 
 ## 能力要点
 
-- 原生 DFlash 2 与 DSpark 投机解码，声明 100% bit-exact 输出对齐
-- 兼容 OpenAI/Anthropic/vLLM/SGLang/llama.cpp 的 API 服务器，支持连续批处理与 Paged KV
-- 单卡 R9700 上 2K–256K 长上下文推理与多用户批处理服务
-- 内置 GPU Vision（mmproj-F16.gguf）与工具调用
+- 多模态引擎：LLM/VLM、图像/视频/3D 生成、TTS 与全双工实时语音、LoRA 微调
+- 硬件后端覆盖 Apple Silicon、AMD RDNA/CDNA、NVIDIA Ampere–Blackwell、Tenstorrent Blackhole 与 CPU 回退
+- 支持 GGUF、Radiance .rad、EXL3、Safetensors、MLX 等多种权重格式与 1M 上下文
+- OpenAI/Anthropic 兼容 API、零依赖 Web UI、模型一键下载与 LAN Fleet 多节点路由
 
 ## 适用场景
 
-- 在 AMD R9700 上部署本地 LLM 推理服务
-- 多用户并发的长上下文对话/代码服务
-- 需要 OpenAI 兼容 API 接入本地模型的场景
+- 在 Apple Silicon 或 AMD/NVIDIA GPU 上本地运行多模态推理服务
+- 通过 OpenAI 兼容 API 接入自有应用的文本、图像、语音生成
+- 低显存/纯 CPU 环境下用 SSD 流式加载运行大模型
+- 做多硬件平台的推理吞吐基准测试与 LoRA 微调
 
 ## 场景标签
 
-`推理引擎` · 领域:训练与推理
+`推理引擎` `图像生成` `视频生成` `微调` · 领域:内容生成
 
 ## 证据(README 行号)
 
-> L3: **RAD** is a high-performance, from-scratch multimodal LLM inference engine written in **Rust**, **ROCm/HIP**, and *
-> L15: - **Full OpenAI, Anthropic, vLLM, SGLang & llama.cpp API Server:** Continuous batching (`B<=128`), Paged KV, chunke
+> L3: **RAD** is a native multimodal LLM, VLM, image, video, 3D, audio (TTS, music & full-duplex realtime voice), decision
+> L26: - **Hardware:** Apple Silicon **M1–M6** (Metal 3 / 4.0 / 4.1 NAX + CoreML ANE), **AMD** RDNA 3/3.5/4 & CDNA 1–4 (Li
+> L32: - **Inference & Console Features:** Auto-enabled **`dStreamer`** diffusion speculative decoding (O(1) sink-preservi
 
 ## 星数曲线
 
@@ -54,4 +56,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-11-27 · 置信度 high · 依据 README sha `d1b3b64f7930` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-29 · 置信度 high · 依据 README sha `da2e154677a8` · [字段定义](../../DATASET.md)*

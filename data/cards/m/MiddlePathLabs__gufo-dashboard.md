@@ -2,9 +2,9 @@
 
 ⭐ 14 · Python · MIT · 推送 2026-12-23 · [GitHub](https://github.com/MiddlePathLabs/gufo-dashboard) · 个人维护
 
-**本地统计面板与代理，为 Gufo 推理服务器记录用量与延迟**
+**面向 Gufo 推理服务器的本地统计面板与 HTTP/SSE/WebSocket 代理**
 
-面向自托管 Gufo 推理服务器的本地仪表盘与 HTTP/SSE/WebSocket 代理：客户端经 8081 端口路由，面板按模型分别统计 token 用量、吞吐、首 token 时间、缓存命中与 speculative decoding 数据，存入 SQLite（可配置保留期与按日汇总）。支持 OpenAI 兼容端点与 Gufo 原生端点，可选内容捕获用于问答审计（默认关闭、独立保留期与删除控制），并展示 Linux CPU/RAM 与 AMD GPU 读数。需已运行的 Gufo 服务器；无内置认证与 TLS，仅适合可信本地或私有网络部署。
+为自托管 Gufo 推理服务器提供的本地监控面板与代理层：客户端经代理接入以记录 token 用量、吞吐、首 token 延迟、缓存命中与投机解码数据，按模型分别统计并做缓存命中对比分析；支持多后端按 model 字段路由、可选问答内容捕获（默认关闭）与 SQLite 存储及按日汇总。运行需已有 Gufo 服务器（推荐 0.5.0+），无内置认证与 TLS，部署范围限定可信本地/内网。
 
 ## 筛选速览
 
@@ -20,17 +20,17 @@
 
 ## 能力要点
 
-- HTTP/SSE/WebSocket 代理并按模型记录 token 用量、吞吐、首 token 时间、缓存命中
-- SQLite 存储、可配置保留期与按日汇总，支持数据清除与备份
-- 可选问答内容捕获（默认关闭）带独立保留期与删除控制
-- Live 视图显示引擎/主机读数与 Linux CPU、RAM、AMD GPU 利用率
+- 经代理统计 token 用量、吞吐、TTFT、缓存命中与投机解码，按模型分离
+- HTTP/SSE/WebSocket 全代理，支持多后端按 model 字段自动路由
+- 可选实验性 projection 端口与 LoRA/steering 别名路由
+- SQLite 存储与内容捕获的保留/删除控制，隐私边界文档化
 
 ## 适用场景
 
-- 自托管 Gufo 推理服务器后追踪各模型的 token 用量与延迟变化
-- 对比 prompt 缓存命中与未命中时的首 token 时间中位数
-- 对经过代理的问答流量做审计并按保留期自动清理
-- 在私有网络内代理 OpenAI 兼容客户端而不改动其模型与凭据配置
+- 自托管 Gufo 服务器时追踪各模型的吞吐与延迟
+- 通过代理评估 prompt 缓存对首 token 延迟的影响
+- 多台推理服务器经同一 OpenAI 兼容 URL 路由并监控
+- A/B 对比开启/关闭 projection 推理的请求表现
 
 ## 场景标签
 
@@ -39,8 +39,8 @@
 ## 证据(README 行号)
 
 > L3: A local statistics dashboard and HTTP, SSE, and WebSocket proxy for Gufo
-> L5: throughput, latency, cache hits, and speculative decoding over time.
-> L14: - Tracks requests across Chat Completions, Completions, Responses, Messages, and
+> L4: inference servers. Route clients through the dashboard to track token usage,
+> L16: - Proxies HTTP responses, SSE streams, and bidirectional WebSocket messages
 
 ## 星数曲线
 
@@ -56,4 +56,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-11-20 · 置信度 high · 依据 README sha `55b4bbfb7a96` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-29 · 置信度 high · 依据 README sha `86ee9c5aea8c` · [字段定义](../../DATASET.md)*

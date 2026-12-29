@@ -2,9 +2,9 @@
 
 ⭐ 14 · Python · Apache-2.0 · 推送 2026-11-23 · [GitHub](https://github.com/SamratDuttaOfficial/WaterSheep) · [官网](https://samratduttaofficial.github.io/WaterSheep/) · 个人维护
 
-**文本决策模型：对任意文本输出带概率的校准判定**
+**校准决策模型：为文本的是非/选择/评分/多标签问题给出带概率的答案**
 
-基于 ModernBERT-base 微调（加决策头）的分类模型，针对任意英文文本回答四类问题：yes/no、单选、评分量表与多标签，每个选项均输出概率，并按问题类型做温度校准（报告 ECE）。提供 transformers pipeline、Python 包、本地 HTTP 服务器（兼容 Jev 的 API，供 TypeSafe SDK 无改动调用）、浏览器端 JS（ONNX 量化模型）与 Hugging Face Inference Endpoint 多种使用方式。限制：仅英文、长输入被截断、评分量表准确率较低、不单独用于高风险决策。
+WaterSheep 是基于 ModernBERT 微调、加校准头的决策模型，对任意文本回答 yes/no、单选、评分和多标签四类问题，每个选项输出概率；支持按问题类型做温度校准（README 附 ECE 与基准表）。提供 Python 包、CLI、本地 HTTP 服务、浏览器端 JS 与 ONNX Runtime 用法，并自称是 Jev 的开源替代，兼容其 /v1/systemone 接口与 TypeSafe Python SDK。限制：仅英文、长输入截断、评分类准确率较低、不建议单独用于高风险决策。
 
 ## 筛选速览
 
@@ -20,26 +20,25 @@
 
 ## 能力要点
 
-- 支持 yes/no、单选、评分、多标签四类问题并输出每选项概率
-- 按问题类型做温度校准，报告 ECE 校准误差
-- 可本地服务器运行并兼容 Jev 的 /v1/systemone 请求
-- 提供浏览器端 ONNX 量化模型，无需安装
+- 四类问题（noul/choice/score/multi）均输出逐选项概率
+- 提供 transformers pipeline、Python 包、CLI、本地 HTTP 服务与浏览器 JS 多种用法
+- 提供 LangChain Runnable 与 LlamaIndex 节点后处理器集成
+- 支持从本地 NDJSON 决策记录热启动微调
 
 ## 适用场景
 
-- 客服工单自动分派到正确团队
-- 对文本做多标签分类并按置信度阈值过滤
-- 在浏览器或本地环境离线运行文本决策推理
+- 客服工单按问题自动路由到 billing/shipping/support 等团队
+- RAG 检索后过滤与查询无关的段落
+- 对文本批量做多标签分类并利用置信度阈值控制覆盖
 
 ## 场景标签
 
- · 领域:NLP/文本分类
+ · 领域:机器学习/文本决策模型
 
 ## 证据(README 行号)
 
-> L16: WaterSheep answers yes/no, single-choice, rating and multi-label questions about any text, with a
-> L28: ws = pipeline(model="samratduttaofficial/WaterSheep", trust_remote_code=True)
-> L179: - Base model: answerdotai/ModernBERT-base, fine-tuned with a decision head.
+> L17: WaterSheep answers yes/no, single-choice, rating and multi-label questions about any text, with a
+> L40: Every answer includes a probability for each option.
 
 ## 星数曲线
 
@@ -55,4 +54,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-10-31 · 置信度 mid · 依据 README sha `0ae9756c47d4` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-29 · 置信度 high · 依据 README sha `a0c0458e1063` · [字段定义](../../DATASET.md)*

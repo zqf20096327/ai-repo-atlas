@@ -2,9 +2,9 @@
 
 ⭐ 16 · Python · MIT · 推送 2026-12-15 · [GitHub](https://github.com/jonathanmr22/pact) · 个人维护
 
-**面向 AI 编码代理的治理框架：用钩子与检查点约束代理行为**
+**给 AI 编码代理提供治理基础设施的 Claude Code 插件框架**
 
-面向 Claude Code、Cursor、Copilot Workspace 等 AI 编码代理的模块化治理框架，由个人开发者维护、面向独立开发者。核心机制为三层执行：Shell 钩子机械拦截违规工具调用（如硬编码密钥、force-push）、行动前强制输出的八类结构化检查点、决策点自问的认知重定向。另提供本地向量记忆（numpy 回退后端，无需 API key）、多模型委托（Claude 编排、Arcee Trinity/MiniMax 执行）、实时仪表盘与项目分层治理。检测到已有记忆层或任务管理器时只补缺失部分。采用 MIT 许可，版本 0.14.0。
+PACT 是面向 AI 编码代理（Claude Code、Cursor、Copilot Workspace 等）的模块化治理框架，以 Claude Code 插件市场形式分发。核心机制分三层：shell hook 机械拦截可 grep 检测的违规（硬编码密钥、危险 git 操作等）；强制 checkpoint 要求代理在行动前输出结构化推理块；认知重定向以自问形式约束语义类决策。另提供基于本地嵌入的向量记忆（无需 API key）、任务委派路由、仪表盘与进度追踪。由单人开发者构建，面向独立开发者并可扩展至团队。
 
 ## 筛选速览
 
@@ -20,26 +20,28 @@
 
 ## 能力要点
 
-- 三层执行机制：机械钩子拦截 + 结构化检查点 + 认知重定向
-- 八类必需检查点（bug_fix/solution_compare/package_verify 等）
-- 本地向量记忆，numpy-only 后端可在受限主机运行，无需 API key
-- 多模型委托：按任务路由到低价 worker 模型，钩子校验所有输出
+- 三层执行机制：hooks 机械拦截、强制 checkpoint、认知重定向
+- 本地嵌入向量记忆，无需 API key 与云端
+- 多模型委派：路由低成本任务到 worker 模型，Claude 不可用时切换 Gemini
+- 6 大子系统按检测自动搭脚手架，可与其他工具共存
 
 ## 适用场景
 
-- 防止 AI 编码代理提交密钥、编辑未读文件等违规操作
-- 让代理在行动前输出结构化分析，减少推理失误
-- 独立开发者小团队缺少 code review 时获得治理保障
+- 拦截 AI 代理提交硬编码密钥或危险 git 操作
+- 单人项目让代理在声明完成前强制做 done_check 核验
+- 高成本任务自动委派给低成本 worker 模型
+- 跨会话延续任务上下文避免从头开始
 
 ## 场景标签
 
-`编码 Agent` `代码审查` `Agent 记忆` · 领域:Agent 开发
+`编码 Agent` `Agent 记忆` · 领域:Agent 开发
 
 ## 证据(README 行号)
 
+> L3: # PACT — Programmatic Agent Constraint Toolkit
+> L5: **A framework for governing AI coding agents through infrastructure instead of instructions.**
 > L29: PACT is a modular governance framework for AI coding agents (Claude Code, Cursor, Copilot Workspace, etc.). Use all
 > L34: 1. **Mechanical Enforcement** — Shell hooks that block violations before they land.
-> L43: - **Multi-Model Delegation** — Claude Opus costs $15/M input and $75/M output tokens. That's the right price for ar
 
 ## 星数曲线
 
@@ -55,4 +57,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-10-30 · 置信度 high · 依据 README sha `dd44f1321a97` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-29 · 置信度 high · 依据 README sha `d4920da4e662` · [字段定义](../../DATASET.md)*

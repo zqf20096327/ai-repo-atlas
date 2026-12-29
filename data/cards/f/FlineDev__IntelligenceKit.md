@@ -2,9 +2,9 @@
 
 ⭐ 15 · Swift · MIT · 推送 2026-12-08 · [GitHub](https://github.com/FlineDev/IntelligenceKit) · 个人维护
 
-**Swift 开发者接入 OpenAI API 的跨平台 SDK**
+**为 Swift 开发者封装 OpenAI API（含 GPT-5）的统一库**
 
-面向 Swift 开发者的 OpenAI API 集成库，以 Swift Package 形式提供，支持 iOS 18+/macOS 15+ 等 Apple 平台与 Linux 服务端。覆盖 GPT-5 系列（含 reasoning 努力等级）、GPT-4.1/o3/o4-mini 等模型，提供 Responses API、JSON Schema 结构化输出、多轮对话状态管理、DALL-E 图像生成、类型化错误处理与 token 用量及成本追踪。依赖 HandySwift 与 ErrorKit，由作者从其多个 Indie 应用中抽取而来。
+一个 Swift Package，封装 OpenAI API 调用，支持 GPT-5/GPT-5-mini/GPT-5-nano 及 GPT-4.1、o3、o4-mini 等旧模型。提供多档推理努力级别、Responses API、JSON Schema 结构化输出解析、多轮对话状态管理、DALL-E 3 图像生成，以及基于 ErrorKit 的类型化错误与本地化消息和内置 token 成本追踪。运行于 iOS 18+/macOS 15+ 等 Apple 平台，并支持 Linux 服务端部署，从作者的多个独立 App 中抽取而来。
 
 ## 筛选速览
 
@@ -20,26 +20,26 @@
 
 ## 能力要点
 
-- GPT-5/GPT-5-mini/GPT-5-nano 支持，含 4 档 reasoning 努力等级
-- JSON Schema 结构化输出与多轮对话状态管理
-- 内置 token 用量统计与成本追踪
-- Apple 平台与 Linux 服务端共用同一 API
+- 支持 GPT-5 系列模型与多档 reasoning effort 级别
+- JSON Schema 结构化响应解析与多轮对话状态管理
+- 内置 token 用量与成本追踪
+- 类型化 throws 错误处理并集成 ErrorKit 本地化消息
 
 ## 适用场景
 
-- 在 iOS/macOS 应用中接入 OpenAI 模型生成文本
-- 服务端 Swift 应用调用 GPT-5 完成推理任务
-- 从 GPT-4.1/o3 等旧模型迁移到 GPT-5 系列
+- 在 iOS/macOS 应用中接入 OpenAI API 做文本生成
+- 为 Swift 服务端（Linux）项目添加 GPT 调用能力
+- 用 JSON Schema 从模型输出中提取结构化数据
+- 跟踪并优化应用内 LLM 调用成本
 
 ## 场景标签
 
- · 领域:LLM 基础设施/SDK
+`图像生成` · 领域:内容生成
 
 ## 证据(README 行号)
 
 > L3: Unified Swift package for OpenAI API integration with GPT-5 support and advanced reasoning capabilities.
-> L12: - **OpenAI GPT-5 family**: GPT-5, GPT-5-mini, GPT-5-nano with reasoning capabilities
-> L16: - **Cross-platform compatibility**: Apple platforms + Linux server support
+> L28: let openAI = OpenAI(apiKey: "your-key")
 
 ## 星数曲线
 
@@ -55,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-10-30 · 置信度 high · 依据 README sha `983893de24bb` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-29 · 置信度 high · 依据 README sha `bba0514f10f3` · [字段定义](../../DATASET.md)*

@@ -2,9 +2,9 @@
 
 ⭐ 14 · Rust · Apache-2.0 · 推送 2026-12-27 · [GitHub](https://github.com/small-dream/AIProxy) · [官网](https://github.com/small-dream/AIProxy) · 个人维护 · 中文 README
 
-**给开发者的开源桌面抓包工具，支持 AI Agent 经 MCP 分析会话**
+**开发者的本地抓包代理调试工具，让 AI Agent 分析真实流量**
 
-基于 Tauri 2 + Rust 的跨平台抓包与代理调试桌面工具，覆盖 HTTP / HTTPS / HTTP/2 / WebSocket 捕获、MITM 解密、Protobuf / gRPC 解码、请求重放、Rewrite 规则、断点与弱网模拟，以及 HAR 导入导出与移动端证书引导。通过本地 MCP stdio sidecar 将会话交给 Codex、Claude Code、Cursor 等 Agent 做检索、对比与授权后的受控操作；数据保留本地，权限与脱敏可配置。另提供无界面 CLI 用于终端与 CI。面向开发者、测试工程师与平台团队。
+基于 Tauri 2 + Rust 的开源桌面抓包与代理调试工具，在本地完成 HTTP/HTTPS/HTTP/2/WebSocket 抓包、MITM 解密、Protobuf/gRPC 解码、请求重放、Rewrite 规则、断点与弱网模拟。通过本地 MCP stdio sidecar 将会话证据交给 Codex、Claude Code、Cursor 等编码 Agent 检索、对比与受控重放；读取默认脱敏，写入/控制默认关闭，审计仅记录元数据。另提供无界面 CLI 用于终端与 CI，支持 Windows/macOS/Linux 安装包与源码构建。
 
 ## 筛选速览
 
@@ -20,17 +20,17 @@
 
 ## 能力要点
 
-- 本地 MITM 解密 HTTPS，支持 HTTP/2、SSE、WebSocket 与 Protobuf / gRPC 解码
-- 内置 MCP stdio sidecar，供编码 Agent 检索、对比、重放会话
-- Rewrite / Map Local / Script（QuickJS）/ 断点 / 弱网注入
-- Windows / macOS / Linux 三平台安装包与 aiproxy-headless 无界面模式
+- 本地 MITM 抓包与 HTTP/2、WebSocket、Protobuf/gRPC 解码
+- 内置 MCP sidecar 让编码 Agent 检索会话、对比差异并受控重放
+- Rewrite/Map Local/Script(QuickJS)/断点/弱网等规则与故障注入
+- 数据留在本地，读取默认脱敏、控制默认关闭、审计仅记元数据
 
 ## 适用场景
 
-- 排查接口故障时让 AI Agent 直接读取真实会话证据
-- 移动端 App 的 HTTPS 流量抓包与证书安装
-- 用断点、改写与弱网模拟做接口联调
-- 在 CI 中以无界面方式抓包并接入 MCP 客户端
+- 调试移动端 App 的 HTTPS 与 gRPC 接口
+- 让 Claude Code/Codex/Cursor 基于真实抓包证据排障
+- 用断点、改写与弱网模拟做故障注入测试
+- 寻找 Charles/Proxyman/Whistle 的开源桌面替代
 
 ## 场景标签
 
@@ -56,4 +56,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-22 · 置信度 mid · 依据 README sha `4b3758161505` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-29 · 置信度 mid · 依据 README sha `8c5e087e5c26` · [字段定义](../../DATASET.md)*

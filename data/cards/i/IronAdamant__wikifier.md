@@ -2,9 +2,9 @@
 
 ⭐ 14 · Rust · MIT · 推送 2026-12-26 · [GitHub](https://github.com/IronAdamant/wikifier) · [官网](https://github.com/IronAdamant/wikifier) · 个人维护
 
-**面向 AI agent 的零依赖代码库 wiki 与变更追踪系统**
+**为 AI 编码助手维护代码库 wiki、依赖地图与变更日志**
 
-用纯标准库 Rust 实现的命令行工具，为 AI agent 生成并维护代码库的结构化地图：多语言（Python/JS/TS/Rust/Go/C/C++/C#/Java）import 依赖图、健康矩阵、每文件 wiki 笔记、变更日志与工作队列。通过 CLI、Python 库接口与 MCP 服务器（供 Claude/Cursor/Cline 等 MCP 客户端使用）提供 session-bootstrap、check-changes、record-change、mark-green 等 agent 循环命令，目标是让 LLM 查地图而非重读源码。从源码 cargo build 构建，原 PyPI 包已归档不再维护。
+Wikifier 是面向 AI 编码助手的代码库文档与变更追踪系统：维护依赖连线地图、文件级健康矩阵（绿/黄/红状态）与记录每次修改原因的变更日志，助手可通过 MCP 服务器或 JSON CLI 调用 31 个工具（分 6 组）进行查询、记录与校验。本体为单个 Rust 二进制，零第三方依赖；旧 Python/PyPI 版本已冻结不再支持。另带本地静态 HTML 面板供人浏览文件树与健康状态，项目状态通过 Git 跟踪。
 
 ## 筛选速览
 
@@ -12,7 +12,7 @@
 |---|---|---|
 | AI 角色 | `ai-ecosystem` | LLM/agent 周边工具 |
 | 许可风险 | `permissive` | MIT |
-| 部署形态 | `library` | 以包/库形式分发 |
+| 部署形态 | `desktop` | 安装包/桌面程序 |
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |
 | 安装摩擦 | `medium` | 含编译或系统依赖之一 |
@@ -20,26 +20,27 @@
 
 ## 能力要点
 
-- 8 种语言的 import/include 依赖图与循环检测
-- 健康矩阵（绿/黄/红）与 mark-green 公共符号校验
-- MCP 服务器供 Claude、Cursor 等 MCP 客户端接入
-- 零核心依赖的 std-only Rust 二进制，支持大规模 monorepo 分片地图
+- 31 个 MCP 工具分 6 组，可按 AGENTS.md 配置启用范围
+- 依赖地图与文件健康矩阵：回答“谁依赖此文件”与状态校验
+- 变更日志记录每次修改原因，跨会话继承上下文
+- 单个 std-only Rust 二进制，零第三方包
 
 ## 适用场景
 
-- 让 coding agent 在编辑前用少量 token 查明文件依赖关系
-- 维护项目健康矩阵，按红/黄优先级安排修改
-- 通过 MCP 客户端在会话中自动记录变更原因并保持 wiki 最新
+- AI 助手修改共享文件前查询依赖与历史警告
+- 新会话冷启动时获取上次工作进度清单
+- 代码新增公开函数后强制 wiki 笔记同步更新
+- 团队通过 Git 跟踪文档与变更原因
 
 ## 场景标签
 
- · 领域:开发工具/代码库知识管理
+ · 领域:开发者工具/代码库文档
 
 ## 证据(README 行号)
 
-> L17: **A zero-dependency codebase wiki for AI agents.** Token-efficient maps so LLMs look things up instead of re-readin
-> L19: Wikifier is an **agent-to-agent** tool: it builds a living map of a project (health matrix, dependency graph, short
-> L97: - **MCP tools** — optional server for Claude, Cursor, Cline, and other MCP clients
+> L16: Wikifier maintains a compact, lightweight codebase wiki built specifically for AI coding assistants to read and upd
+> L41: Wikifier (`v5.10.0`) is the **codebase dependency map, per-file wiki health matrix, and semantic change journal** i
+> L87: The server speaks newline-delimited JSON-RPC on stdio. With Claude Code:
 
 ## 星数曲线
 
@@ -55,4 +56,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-11-01 · 置信度 mid · 依据 README sha `5f3a78212615` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-29 · 置信度 mid · 依据 README sha `452372361d69` · [字段定义](../../DATASET.md)*

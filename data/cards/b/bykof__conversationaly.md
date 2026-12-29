@@ -2,9 +2,9 @@
 
 ⭐ 14 · Rust · MIT · 推送 2026-12-17 · [GitHub](https://github.com/bykof/conversationaly) · 个人维护
 
-**本地运行的 AI 会议助手：录音、实时转录与摘要不出机器**
+**本地优先的 AI 会议助手：录制、实时转写并生成会议纪要**
 
-基于 Tauri 的跨平台桌面应用，捕获麦克风与系统音频，会议进行中实时输出转录文本并生成摘要；转录模型与摘要 LLM 默认在本地运行，核心由 Rust 实现，转录使用 transcribe.cpp，内置 llama.cpp sidecar 直接运行 Gemma 4 做摘要，无需 Ollama。也可按功能逐项选择云端 STT 或云端 LLM（需自行配置）。数据存于本地 SQLite，无账号、无遥测；安装包未做代码签名。
+基于 Tauri 的桌面应用（Rust 核心 + Next.js 前端），捕获麦克风与系统音频，通过 transcribe.cpp 支持多家族共 87 个本地转写模型流式生成实时字幕，内置 llama.cpp sidecar 本地运行 Gemma 4 生成摘要，也可接入 Ollama、Claude、Groq、OpenRouter、OpenAI 等 OpenAI 兼容端点。支持自定义摘要模板、说话人分离（最多四路）、会议开始提醒。数据存于本地 SQLite。无账号、无遥测；云转写与云摘要为可选功能。预装包未签名，首次启动需放行。
 
 ## 筛选速览
 
@@ -20,26 +20,26 @@
 
 ## 能力要点
 
-- 16 个模型家族共 85 个本地转录模型按需下载，支持流式实时转录
-- 内置 llama-helper sidecar 本地运行 Gemma 4 生成摘要，亦可直接转录音频
-- GPU 加速覆盖 Metal、CUDA、Vulkan、ROCm
-- 录音、转录、摘要全流程本地完成，云端为可选逐项开启
+- 87 个本地转写模型可选，覆盖 Whisper、Parakeet、Nemotron、GigaAM、Canary、Qwen3-ASR 等家族
+- 内置 llama-helper sidecar 本地运行 Gemma 4 生成摘要，无需 Ollama
+- GPU 加速支持 Metal、CUDA、Vulkan、ROCm
+- 自定义摘要模板与最多四路说话人分离
 
 ## 适用场景
 
-- 会议中实时生成字幕与转录文本，会后自动写纪要
-- 隐私敏感场景下离线处理会议录音与摘要
-- 用不同模型重新转录已有音频文件或切换摘要语言
+- 会议时录制并实时生成转写与团队格式纪要
+- 对已有音频文件离线转写或换模型重转写
+- 在不联网/不上传音频的前提下做本地会议记录
 
 ## 场景标签
 
-`AI 助手` `语音识别` · 领域:对话与助手
+`语音识别` · 领域:感知与多模态
 
 ## 证据(README 行号)
 
-> L17: Conversationaly is a desktop app (macOS, Windows, Linux) that captures your microphone and system audio, transcribe
-> L25: - **Built-in AI, no Ollama required** — a bundled `llama-helper` sidecar runs Gemma 4 locally for summaries, and ca
-> L89: A single Tauri application: a Rust core (audio capture, transcription, storage, summary orchestration) and a Next.j
+> L5:  Live transcripts and meeting notes on your own computer
+> L51: - **Built-in AI, no Ollama required** — a bundled `llama-helper` sidecar runs Gemma 4 locally for summaries, and ca
+> L115: A single Tauri application: a Rust core (audio capture, transcription, storage, summary orchestration) and a Next.
 
 ## 星数曲线
 
@@ -55,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-11-19 · 置信度 high · 依据 README sha `96bed84e571c` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-29 · 置信度 high · 依据 README sha `a179a7721c1f` · [字段定义](../../DATASET.md)*

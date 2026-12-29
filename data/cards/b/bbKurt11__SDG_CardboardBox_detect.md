@@ -2,9 +2,9 @@
 
 ⭐ 14 · Python · MIT · 推送 2026-12-08 · [GitHub](https://github.com/bbKurt11/SDG_CardboardBox_detect) · [官网](https://www.youtube.com/watch?v=2sVSZpJezgQ) · 个人维护
 
-**Blender 合成数据+两阶段 YOLOv8 的纸箱缺陷检测研究项目**
+**用 Blender 合成数据训练 YOLOv8 检测纸箱缺陷的 Sim-to-Real 项目**
 
-单人 3 个月研究型仓库：用 Blender Cycles 渲染做域随机化合成数据生成（自动 YOLO 标注），训练两阶段 YOLOv8n（YOLO1 定位箱体、YOLO2 检测污渍/穿孔），实现实时摄像头推理，报告 93% 缺陷命中与 0% 误报。核心内容是四项消融发现（真实负样本锚点、epoch 早锁、双重增强破坏细粒度特征、Sim-to-Real 差距依特征而定），并与 NVIDIA SDG 方法对齐。限制：验证集仅 30 图、未做跨相机验证、管线绑定纸箱对象不可即插即用；Blender 场景文件不入库，需自备场景；推理脚本与预训练权重可独立运行。
+以纸箱缺陷检测为载体的合成数据生成（SDG）研究展示：在 Blender 场景中做域随机化渲染，经掩码通道自动生成 YOLO 标注，产出 6,000+ 张合成图，与 44 张真实图混合训练两阶段 YOLO 模型（YOLO1 定位纸箱、YOLO2 识别污渍/破洞），支持摄像头实时与视频文件推理。README 记录了六组消融实验与四项工程发现，包括真实干净负样本锚定、best.pt 早期锁定等问题；Blender 场景文件未纳入版本控制，完整复现需自备场景，推理脚本与预训练权重可独立运行。
 
 ## 筛选速览
 
@@ -20,16 +20,16 @@
 
 ## 能力要点
 
-- Blender 合成数据流水线（渲染+Mask 自动标注，6,000+ 图数据集）
-- 两阶段 YOLOv8n 实时摄像头推理，提供预训练权重
-- 5 组对照消融实验与 P001–P014 工程记录
-- 复现并对齐 NVIDIA SDG 方法，补充负样本锚点发现
+- Blender 域随机化渲染 + 掩码通道自动生成 YOLO 标注
+- 4,000 合成图 + 44 真实图混合训练的两阶段 YOLO 推理管线
+- 六组消融对比（real-only / 纯合成 / hybrid / 顺序微调）
+- 预训练权重支持实时摄像头与视频推理，无需 Blender
 
 ## 适用场景
 
-- 工业质检场景研究小样本合成数据训练方案
-- 参考其消融结论设计自己的 Sim-to-Real 混合训练
-- 用预训练权重直接运行纸箱缺陷实时检测演示
+- 小样本工业缺陷检测中用合成数据扩充训练集
+- 学习 Blender 合成数据到真实图像的迁移训练流程
+- 复现合成+真实混合训练的消融实验
 
 ## 场景标签
 
@@ -37,8 +37,9 @@
 
 ## 证据(README 行号)
 
-> L176: python 02_Scripts\11_realtime_demo.py
-> L141: Webcam frame (640×480)
+> L3: > **From 44 real labels to 13/14 defects caught with 0/26 false alarms** — Blender SDG + Two-Stage YOLO + Sim-to-Rea
+> L156: > **Note — This repository is a research showcase for Synthetic Data Generation (SDG).**
+> L166: - NVIDIA RTX 4050 Laptop (6 GB VRAM) / CUDA 12.1
 
 ## 星数曲线
 
@@ -54,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-10-31 · 置信度 high · 依据 README sha `7790ace66f9e` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-29 · 置信度 high · 依据 README sha `b5d612948c5b` · [字段定义](../../DATASET.md)*

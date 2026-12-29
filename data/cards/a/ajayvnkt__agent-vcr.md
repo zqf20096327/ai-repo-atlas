@@ -2,9 +2,9 @@
 
 ⭐ 15 · TypeScript · MIT · 推送 2026-12-23 · [GitHub](https://github.com/ajayvnkt/agent-vcr) · [官网](https://www.npmjs.com/package/agent-vcr) · 个人维护
 
-**LLM 工具调用的快照测试库：录制一次，CI 回放零 API 成本**
+**为 LLM agent 工具调用录制/回放快照的 Node.js 测试库**
 
-面向 LLM agent 开发者的 TypeScript/Node 测试库：用真实 LLM 录制工具调用序列生成 golden trace 提交 git，CI 中确定性回放，序列漂移即构建失败，无需 API key 与模型调用。核心机制包括 record.config.json 录制、ScriptedLlm 回放、四级可靠性套件（策略断言/多变体/多轮/gated judge）、compaction 稳定性与 token 归因分析。提供 OpenAI、Anthropic、Vercel AI、LangChain 的 SDK 适配器与 CLI。限制：不测试模型质量；录制阶段仍调用真实 API。
+将 HTTP 录制回放（VCR）思路应用到工具调用序列：录制一次 agent 的工具调用轨迹作为 golden trace 提交到 git，CI 中离线确定性回放，序列漂移即构建失败。提供 npm 库、CLI（record/init/check/init-check）、四层可靠性套件（策略断言、多路径变体、多轮场景、门控 LLM judge）与 assertTrace/matchVariants/runSuite 等 API，check 可读取 OpenTelemetry spans，无 judge 配置时零模型成本。
 
 ## 筛选速览
 
@@ -16,20 +16,21 @@
 | 模型依赖 | local-ok | 支持本地模型 |
 | 硬件要求 | — | 无带数字的原话,不猜 |
 | 安装摩擦 | `low` | 无编译、无系统依赖或容器化 |
-| 成熟度 | `idea` | |
+| 成熟度 | — | 结构信号不足 |
 
 ## 能力要点
 
-- 真实 LLM 录制 → golden trace → CI 零 API 成本确定性回放
-- 四级可靠性套件：策略断言、多变体路径、多轮场景、门控 LLM judge
-- requires/ordering 政策断言：检测 refund 前未 verify 的序列违规
-- compaction 一等公民事件与稳定性方差（双峰）分析
+- golden trace 录制 + CI 离线确定性回放，无 API key 也能跑
+- 四层断言体系：policy 断言、多路径变体、多轮场景、仅对已通过项启用的 LLM judge
+- requireStable 门控可拒绝 6/6 通过但行为双峰的运行
+- 提供 OpenAI/Anthropic/Vercel AI/LangChain 适配器与 OpenTelemetry spans 读取
 
 ## 适用场景
 
-- prompt 改动后在 CI 拦截工具调用序列回归
-- 为高风险工具链（转账/退款）固化调用顺序与参数校验
-- 长会话 agent 的 compaction 稳定性与多轮场景测试
+- 防止改 prompt 后 agent 工具调用序列悄悄回归
+- 在 CI 中以零模型成本运行 agent 测试套件
+- 用 check 命令对已有 OpenTelemetry 轨迹做策略门控
+- 给 PR 输出 markdown 格式的可靠性报告
 
 ## 场景标签
 
@@ -37,9 +38,8 @@
 
 ## 证据(README 行号)
 
-> L43: Agent VCR fixes this. It's **VCR for your tool calls** — the same idea as HTTP cassette recording, applied to `tool
-> L61: > **What it tests:** Tool dispatch logic, routing graphs, arg shapes, guard rails.
-> L249: The agent is injected. agent-vcr doesn't want to own your framework — you bring something that answers a user mess
+> L3:  Test what your AI agent actually does. Record tool calls, replay traces offline, and catch missing checks, wrong ar
+> L46: Agent VCR fixes this. It's **VCR for your tool calls** — the same idea as HTTP cassette recording, applied to `tool
 
 ## 星数曲线
 
@@ -55,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-10-30 · 置信度 high · 依据 README sha `53b2c3010044` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-29 · 置信度 high · 依据 README sha `c8214f8ee427` · [字段定义](../../DATASET.md)*

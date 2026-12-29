@@ -2,17 +2,17 @@
 
 ⭐ 14 · Python · MIT · 推送 2026-12-12 · [GitHub](https://github.com/kobelev-ai/yar) · 个人维护
 
-**给高管的生产力文件夹规则系统：让 AI 助手基于本地文件持续完成任务**
+**给高管用的文件夹式 AI 助理工作区，基于 Claude Code 等**
 
-以纯文件夹结构与 Markdown 规则构成的工作系统：将任务材料放入 tasks/，由 Claude Code、Codex 等文件夹型 AI 助手读取规则（CLAUDE.md/AGENTS.md）后执行任务、保存结果与续作指针，并提供 GTD 式行动清单（ops/gtd/todo.md）、收件箱路由、会议转录处理与带来源的记忆索引。数据留在用户本地文件夹，模型与应用可更换；Python 3.10+ 仅用于可选的初始化、演示与升级脚本。基于 Claude Code 构建，MIT 许可。
+一个可克隆的文件夹工作区：inbox/ 收材料、context/ 存项目与记忆，通过 CLAUDE.md/AGENTS.md 规则让 AI 助手（Claude Code、Codex/ChatGPT Desktop、Antigravity 等）按固定流程处理任务——移动文件夹、产出结果文件并维护状态 README。提供 /setup 引导、/task、/inbox、会议转录同步（Plaud MCP 或 IMAP 兜底）、简报与迁移脚本（SHA-256 备份+回滚）。需要外部 AI 助手订阅方可使用；数据需在 Git 之外单独备份。
 
 ## 筛选速览
 
 | 维度 | 判定 | 备注 |
 |---|---|---|
-| AI 角色 | `ai-ecosystem` | LLM/agent 周边工具 |
+| AI 角色 | `ai-native` | 本体是模型或模型工具 |
 | 许可风险 | `permissive` | MIT |
-| 部署形态 | `None` |  |
+| 部署形态 | `library` | 以包/库形式分发 |
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |
 | 安装摩擦 | `low` | 无编译、无系统依赖或容器化 |
@@ -20,26 +20,26 @@
 
 ## 能力要点
 
-- tasks/inbox/GTD 三层结构，任务结果保存在本地文件夹并支持续作
-- 兼容 Claude Code、Codex 及其他文件夹型助手（读取 AGENTS.md）
-- 带来源索引的记忆：原文与派生摘要并存，决策需人工确认
-- python3 scripts/yar_workspace.py 提供 init/demo/升级辅助
+- 3-folder 工作区结构与基于来源的记忆规则，结果与原始材料一同保存
+- 支持 Claude Code、Codex/ChatGPT Desktop、Antigravity 等多助手接入
+- Plaud MCP 原生同步会议转录，附 IMAP 邮件兜底与后台轮询脚本
+- 版本迁移脚本带 SHA-256 备份、冲突检查与回滚
 
 ## 适用场景
 
-- 把材料丢进文件夹，让 AI 助手产出对比、摘要等可续作的结果
-- 用 GTD 清单和收件箱路由管理待办与 incoming 文件
-- 处理会议转录并提取行动项与待确认事项
+- 把供应商提案丢进 inbox，让助手比较成本、范围与期限并保存建议
+- 同步会议录音转录并自动生成摘要与行动项
+- 定期向助手索取项目状态简报
 
 ## 场景标签
 
-`AI 助手` `知识库管理` · 领域:对话与助手
+`AI 助手` `知识库管理` `工作流自动化` · 领域:效率与自动化
 
 ## 证据(README 行号)
 
-> L38: - **Claude Code:** reads `CLAUDE.md`; workflows are in `.claude/skills/<name>/SKILL.md`.
-> L42: - **Other folder-enabled assistants:** give access to the folder and explicitly
-> L43:  ask them to read `AGENTS.md`. Check file/tool support and permissions first.
+> L3: Drop materials into `inbox/`, ask your assistant for a result, and continue from
+> L64: - **Claude Code:** reads `CLAUDE.md`; workflows live in `.claude/skills/<name>/SKILL.md`.
+> L70: Before a live onboarding session, check: up-to-date OS/app, active assistant
 
 ## 星数曲线
 
@@ -55,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-10-31 · 置信度 high · 依据 README sha `59c89dbc555d` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-29 · 置信度 mid · 依据 README sha `d947373d2465` · [字段定义](../../DATASET.md)*

@@ -2,45 +2,44 @@
 
 ⭐ 15 · TypeScript · MIT · 推送 2026-12-27 · [GitHub](https://github.com/grayslawson/exile-mcp) · [官网](https://exilemcp.com) · 个人维护
 
-**给任意 AI Agent 接入 PoE2 1.0 游戏知识引擎的 MCP 工具包**
+**为 PoE2 玩家提供 MCP server 与 CLI：制作计算、比价、词缀正则与配装数学**
 
-面向 AI Agent、IDE 与开发者的《流放之路 2》1.0 数据与计算引擎，以 MCP 服务、HTTP/OpenAPI REST、SDK 适配器与 CLI 多种形态提供。核心机制：零运行时 npm 依赖，仅用 Node 内置模块实现离线确定性计算（Bellman SSP MDP 打造规划、Pareto 升级路线、零误报正则编译、零配比定价），数据源为公开只读订阅源（poe.ninja、poe2scout、YouTube RSS、Reddit），不读游戏内存、不注入、不自动化输入。提供 31 个 MCP 工具、8 个资源与 6 个提示模板，并带 init 命令向 14 类客户端写入配置。
+面向 Path of Exile 2 1.0.1 玩家的 MCP server 与终端 CLI，提供确定性制作计算器、Trade2 实时比价、0 误报 waystone 正则编译、loot filter 修复与可选的无头 PoB2 LuaJIT DPS/EHP 数学。可通过 npx 一条命令接入 Claude Code、Cursor 等 15+ AI 客户端，core 配置暴露 10 个工具，full 配置暴露 68 工具与 13 资源；全部工具也可无 AI 直接在终端离线使用，无需 API key。所有本地安装依赖 Node.js 24+。
 
 ## 筛选速览
 
 | 维度 | 判定 | 备注 |
 |---|---|---|
-| AI 角色 | `ai-native` | 本体是模型或模型工具 |
+| AI 角色 | `ai-ecosystem` | LLM/agent 周边工具 |
 | 许可风险 | `permissive` | MIT |
-| 部署形态 | `self-host` | docker 或自建部署 |
+| 部署形态 | `library` | 以包/库形式分发 |
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |
-| 安装摩擦 | `low` | 无编译、无系统依赖或容器化 |
+| 安装摩擦 | `medium` | 含编译或系统依赖之一 |
 | 成熟度 | — | 结构信号不足 |
 
 ## 能力要点
 
-- 31 个 MCP 工具 + 8 资源 + 6 提示模板，支持 MCP 2026-07-28 规范
-- 零运行时依赖的离线确定性计算：SSP MDP 打造规划、零误报 Waystone 正则、零配比定价
-- 一条 init 命令向 Claude/Cursor/VS Code/Hermes/OpenClaw 等 14 类客户端写入配置
-- 提供 Docker 镜像、Nix Flake、Helm/Kustomize/Flux 等 Kubernetes 部署方式
+- MCP server + CLI 双形态，68 工具/13 资源（full profile）
+- 离线制作数学、正则编译与 filter 修复零 API key 可用
+- 一条 npx 命令接入 Claude Code/Cursor 等 15+ 客户端
+- 可选手头 PoB2 LuaJIT 引擎输出精确 DPS/EHP 增量
 
 ## 适用场景
 
-- 让 Claude Code 等 Agent 中途指导我的打造（craft）操作
-- 在 Trade2 无可比项时给稀有装备做定价评估
-- 为团队/家庭实验室部署共享的 MCP 游戏数据服务
-- 用 CLI 直接生成打造计划、交易链接与过滤正则
+- 制作装备前查看合法下一步与废件警告
+- 批量比对仓库物品的 Trade2 价格
+- 生成或修复 PoE2 掉落过滤器文件
+- 审计 PoB2 导出并寻找百件以内的升级路线
 
 ## 场景标签
 
- · 领域:游戏/AI Agent 工具
+ · 领域:游戏/工具
 
 ## 证据(README 行号)
 
-> L18: It gives any AI agent, IDE, bot, or developer exact Bellman SSP MDP crafting plans, mid-craft `Ctrl+C` guidance, Pa
-> L19: Connect over stdio MCP, hardened Streamable HTTP + OpenAPI 3.1.0 REST, OpenAI/Anthropic function adapters, cross-ag
-> L7:  MCP 31 Tools 8 Resources 6 Prompts
+> L7: An open-source Path of Exile 2 (`1.0.1`) **MCP server** and CLI combining a deterministic **crafting calculator**, l
+> L82: Configure a single client with flags like `init --claude`, `init --cursor`, `init --codex`, or `init --t3 --global`
 
 ## 星数曲线
 
@@ -56,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-14 · 置信度 high · 依据 README sha `217178b6e5d7` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-29 · 置信度 high · 依据 README sha `b1ca3eb6a0c0` · [字段定义](../../DATASET.md)*

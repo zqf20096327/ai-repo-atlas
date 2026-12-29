@@ -2,15 +2,15 @@
 
 ⭐ 15 · CC-BY-4.0 · 推送 2026-11-18 · [GitHub](https://github.com/andykear/FileMaker-XMLsnippet-Layout-Claude-Skill) · [官网](https://clockworkct.co.uk) · 个人维护
 
-**为 Claude 提供 FileMaker 布局 XML 格式逆向规范的技能包**
+**让 Claude 生成可粘贴 FileMaker 布局 XML 的逆向规格技能**
 
-一个 Claude Skill，包含对 FileMaker 未公开的布局剪贴板 XML 格式（fmxmlsnippet LayoutObjectList）的逆向工程规范：覆盖全部 18 种布局对象类型、标志位解码与元素顺序规则，全部通过往返粘贴测试验证。规范以 SKILL.md 与约 1800 行参考文档形式提供，安装到 Claude 组织技能库后，用户可让 AI 生成可直接粘贴进 FileMaker 布局模式的 XML，或审查现有 XML。设计上模型无关，但仅在 Claude 上测试过；需 Claude Pro/Team/Enterprise 且组织启用 Skills。整布局重主题化功能仍在开发中，不建议用于生产布局。
+由 Andrew Kear（Clockwork Creative Technology）以 CC BY 4.0 开源的 Claude 技能包，内含 SKILL.md 与约 1800 行规格文档。规格通过对剪贴板往返测试（生成→粘贴→另存→导出→diff）逆向得出，覆盖全部 18 种布局对象类型、主题/CSS 序列化模型、锚定规则与标志位，并记录了 FileMaker 静默丢弃元素的失败模式。安装方式为下载 Release zip 并上传至 Claude 组织的技能库；要求 Claude Pro/Team/Enterprise 且启用 Skills 支持。作者声明方法为模型无关设计，但仅对 Claude 做过测试。
 
 ## 筛选速览
 
 | 维度 | 判定 | 备注 |
 |---|---|---|
-| AI 角色 | `ai-knowledge` | 知识聚合/清单类 |
+| AI 角色 | `ai-native` | 本体是模型或模型工具 |
 | 许可风险 | `viral` | CC-BY-4.0 |
 | 部署形态 | `desktop` | 安装包/桌面程序 |
 | 模型依赖 | locked-api |  |
@@ -20,26 +20,26 @@
 
 ## 能力要点
 
-- 覆盖全部 18 种布局对象类型的经验性逆向规范（往返测试验证）
-- 识别并修复多对象 Text/Button 粘贴静默损坏问题（ExtendedAttributes 修复）
-- 安装后 Claude 自动应用，可读取 DDR/Save as XML 导出中的真实 schema
-- 许可为 CC BY 4.0，重用需署名
+- 覆盖全部 18 种布局对象类型的 fmxmlsnippet 规格文档（约 1800 行）
+- 全部结论经生成→粘贴→导出→diff 的往返测试验证
+- 记录多对象 Text/Button 粘贴拼接损坏 bug 的根因与修复方案
+- 整版重主题化（retheming）功能标注为未完成，不建议用于生产布局
 
 ## 适用场景
 
-- 让 Claude 生成可直接粘贴到 FileMaker 布局模式的布局 XML
-- 审查现有 fmxmlsnippet XML 的粘贴处理错误
-- 基于 DDR 导出的真实字段与关系名生成布局对象
+- 让 Claude 生成可直接粘贴进 FileMaker 布局模式的对象 XML
+- 检查现有 fmxmlsnippet 是否含粘贴处理错误
+- 结合 DDR 或 Save as XML 导出，用真实字段与关系名生成布局
 
 ## 场景标签
 
-`代码生成` `代码审查` · 领域:编码与开发
+`代码生成` · 领域:编码与开发
 
 ## 证据(README 行号)
 
 > L7: A Claude skill that gives AI models a deterministic, empirically verified foundation for generating and analysing Fi
-> L40: SKILL.md                                   Claude skill definition
-> L43:   filemaker_layout_xml_rules.md            Full specification (v2.5, ~1800 lines)
+> L48: Covers all 18 layout object types, the full theming/CSS serialization model, object anchoring, and a multi-object T
+> L67: **Generate layout objects:**
 
 ## 星数曲线
 
@@ -55,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-10-30 · 置信度 high · 依据 README sha `3f25e4bd62a0` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-29 · 置信度 high · 依据 README sha `5c4bafe12954` · [字段定义](../../DATASET.md)*

@@ -1,17 +1,17 @@
 # JerryLiu369/hermes-super-agent
 
-⭐ 14 · Python · NOASSERTION · 推送 2026-12-20 · [GitHub](https://github.com/JerryLiu369/hermes-super-agent) · [官网](https://hermes-agent.nousresearch.com/marketplace/super-agent) · 个人维护
+⭐ 14 · Python · NOASSERTION · 推送 2026-12-20 · [GitHub](https://github.com/JerryLiu369/hermes-super-agent) · [官网](https://hermes-agent.nousresearch.com/marketplace/super-agent) · 个人维护 · 中文 README
 
-**Hermes Agent 插件：把聊天助手调度成主 agent 加后台 subagents 团队**
+**Hermes Agent 插件：把聊天助手变成带后台子代理的秘书团队**
 
-面向 Hermes Agent 的插件，让一个聊天助手像秘书带工人一样运作：主 agent 在聊天中保持响应，后台 subagents 处理耗时工作。机制包括主 agent 回合时间预算（60 秒提醒、120 秒暂停编辑与命令）、delegation 简报注入（上下文长度检查、记忆文件复制、运行中任务摘要）、subagent 循环检测（同参数同结果第 3 次警告、第 5 次停止）与 needs_decision 结构化报告；结果需核验后交付并记录到 ledger.db。插件本身不调用模型、不直接写聊天消息，以 Python 实现，通过 hermes plugins install 安装。
+作为 Hermes Agent 的插件运行，将单个聊天助手组织为主代理加后台子代理的协作结构：主代理保持在对话中即时响应，慢任务通过 delegate_task 委派给子代理，任务结果经校验后送达用户并记录到本地 SQLite 任务账本（ledger.db）。插件以纯 Python hooks 与 tool_execution 中间件运行在 Hermes 进程内，无额外 LLM 调用、无外部守护进程；机制包括 60/120 秒回合时间预算、子代理结构化简报注入、重复调用 3 次警告/5 次停止、needs_decision 上报，以及平台白名单（默认仅 weixin）。从 0.2.0 起由 hermes-proactive-agent 改名而来。
 
 ## 筛选速览
 
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-ecosystem` | LLM/agent 周边工具 |
-| 许可风险 | `permissive` | NOASSERTION |
+| 许可风险 | `none` | NOASSERTION |
 | 部署形态 | `None` |  |
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |
@@ -20,16 +20,16 @@
 
 ## 能力要点
 
-- 主 agent 回合时间预算：60 秒提醒、120 秒暂停编辑与前台命令
-- subagent 简报注入：最近消息、USER.md/MEMORY.md、运行中任务与工作规则
-- 工具调用循环检测：同结果第 3 次警告、第 5 次停止并要求报 blocked
-- needs_decision 报告：subagent 遇非其权限决策时提问而非猜测
+- 主代理回合时间预算（60 秒提醒/120 秒暂停编辑与命令），保持聊天响应
+- 子代理任务附带结构化简报：最近 6 条消息、USER.md/MEMORY.md、运行中子代理与未完成任务记录
+- 跨全程追踪工具调用：同一调用第 3 次警告、第 5 次停止并要求 blocked 上报
+- 本地 SQLite 任务账本（ledger.db）持久化任务历史
 
 ## 适用场景
 
-- 在消息应用中与 Hermes 对话时保持聊天不因长任务而沉默
-- 多 subagent 并行修改文件时避免互相覆盖
-- 后台长任务的结果核验后按时送达聊天
+- 在微信等消息应用中使用 Hermes 聊天助手且不希望长任务阻塞回复
+- 委派构建/调试等慢任务给子代理并要求校验过的结果
+- 多个子代理并行修改文件时避免互相覆盖
 
 ## 场景标签
 
@@ -37,9 +37,8 @@
 
 ## 证据(README 行号)
 
-> L5: Hermes plugin
-> L11: A plugin for Hermes Agent that turns one chat assistant into a small team, like a good secretary with workers behin
-> L13: Built for talking to Hermes from a messaging app, the plugin runs as plain Python code. It makes no model calls of 
+> L13: **Hermes Super Agent (`super-agent`)** is a plugin for Hermes Agent that turns one chat assistant into a small team
+> L15: Built for talking to Hermes from a messaging app, the plugin runs as pure Python hooks and `tool_execution` middlew
 
 ## 星数曲线
 
@@ -55,4 +54,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-11-20 · 置信度 high · 依据 README sha `d41f41396160` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-29 · 置信度 high · 依据 README sha `6361df7adbf7` · [字段定义](../../DATASET.md)*

@@ -2,9 +2,9 @@
 
 ⭐ 14 · Go · MIT · 推送 2026-12-26 · [GitHub](https://github.com/nanbo0ne/O.R.C.A-for-Windows) · [官网](https://orca-agent.io) · 个人维护 · 中文 README
 
-**面向真实工作的开源 AI 工作区：对话、编程、研究与办公产物一体**
+**给 Windows 用户的本地 AI 工作区：对话、编程、自动化合一**
 
-基于 Wails 的桌面 AI 工作区，提供三种模式：ORCA Agent（会话派发与自动化）、助手（问答、调研、办公任务）、编程（Shell/Git/LSP/CodeGraph 等工程工具）。支持多 Provider（DeepSeek、OpenAI/Anthropic-compatible 自定义接入），内置 MCP、Skill、subagent、产物工具（DOCX/XLSX/PPTX/PDF）、记忆与权限策略。3.0.13 在所有平台暂时禁用托管 llama.cpp 本地 AI 与 Computer Use，外部本地服务仍可手动配置。Windows/macOS/Linux 提供安装包。
+用 Go + Wails 构建的跨平台桌面应用（MIT），把模型对话、助手、编程模式、文件/图片处理、MCP、Skill、机器人和自动化放在同一可暂停可恢复的界面里。提供 ORCA Agent / 助手 / 编程三种模式，内置 Shell、Git、LSP、CodeGraph 等工具与权限策略，默认接入 DeepSeek，也支持自定义 OpenAI/Anthropic-compatible 端点。注意：本版本托管 llama.cpp 本地 AI 与 Computer Use 功能在所有平台暂时禁用，仅保留外部 OpenAI-compatible 本地服务配置。
 
 ## 筛选速览
 
@@ -20,17 +20,17 @@
 
 ## 能力要点
 
-- 三种工作模式：ORCA Agent / 助手 / 编程，工具与记忆按模式隔离
-- MCP（stdio 与 Streamable HTTP）、Skill、subagent 与 QQ/微信/飞书机器人渠道
-- 面向 DOCX/XLSX/PPTX/PDF 的 artifact 工具链与结构化 sidecar
-- 托管 llama.cpp 本地 AI 与 Computer Use 在 3.0.13 全平台暂时禁用
+- 三种工作模式（ORCA Agent / 助手 / 编程），模式间保留历史并重建提示词与工具边界
+- 工具覆盖文件、Shell、Git、LSP、CodeGraph、MCP（stdio/HTTP）、SKILL.md 发现
+- 支持 DeepSeek 与自定义 OpenAI/Anthropic-compatible 端点，凭据本地保存
+- 产物工具面向 DOCX/XLSX/PPTX/PDF，带结构化 sidecar 与校验
 
 ## 适用场景
 
-- 在统一桌面应用里完成问答、调研与日常办公任务
-- 用编程模式进行仓库开发、调试与代码审查
-- 通过 MCP 与 Skill 扩展助手能力并接入机器人渠道
-- 生成并校验 Office/PDF 办公产物
+- 在桌面端一站完成问答、调研、写作与办公文件处理
+- 用编程模式做仓库开发、调试、重构与代码审查
+- 通过机器人渠道（QQ/微信/飞书）接入长期自动化任务
+- 配置外部 OpenAI-compatible 本地服务进行本地推理
 
 ## 场景标签
 
@@ -39,9 +39,8 @@
 ## 证据(README 行号)
 
 > L5: **O.R.C.A.**（**Open Reasoning & Computing Agent**）是面向真实工作的开源 AI 工作区：把模型对话、助手、编程、研究、文件与图片、工程工具、记忆和自动化放在同一个可暂停、可检查、可恢复
-> L30: |**ORCA Agent**|跨会话协调、机器人渠道、长期入口|处理会话派发、等待和自动化；不是普通文本子代理的替代品|
-> L31: |**助手**|问答、调研、写作、资料整理、办公文件和日常任务|使用联网/本地工具、助手记忆、计划、自动化和产物工具|
-> L32: |**编程**|仓库开发、调试、重构、测试、审查|使用 Shell、文件、Git、LSP、CodeGraph、检查点和工程验证|
+> L39: |**ORCA Agent**|跨会话协调、机器人渠道、长期入口|处理会话派发、等待和自动化；不是普通文本子代理的替代品|
+> L49: - 首次启动只需输入并验证 DeepSeek Key，也可以跳过。新安装默认使用 `deepseek/deepseek-flash`（DeepSeek V4.1 Flash）；未单独设置的普通子代理继承主模型。新增供应商入口保留 
 
 ## 星数曲线
 
@@ -57,4 +56,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-10-31 · 置信度 mid · 依据 README sha `3fe075b48dfb` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-29 · 置信度 high · 依据 README sha `6d1daf9a8e3b` · [字段定义](../../DATASET.md)*

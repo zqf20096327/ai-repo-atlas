@@ -2,15 +2,15 @@
 
 ⭐ 15 · TypeScript · MIT · 推送 2026-12-24 · [GitHub](https://github.com/JayDev-27/claude-desktop-ditto) · [官网](https://jaydev-27.github.io/claude-desktop-ditto/) · 个人维护
 
-**macOS 桌面工作区：本地/自有模型聊天并在项目中运行五种编码 Agent**
+**macOS 工作区应用：运行多种编程 Agent 并审阅其产出**
 
-基于 Tauri 2 + React + Rust 的开源 macOS 应用，把聊天与编码 Agent 会话放在一个工作区：支持 OpenCode、Claude Code、Codex、DeepSeek Harness、Ditto Code 五种 harness，可接 Ollama、LM Studio、OpenRouter、NVIDIA NIM、Gemini、DeepSeek 或自定义兼容端点；提供 diff 行级评论回传聊天、会话回溯、SSH/Codespace 远程会话与手机 Remote Control、语音听写和像素宠物。提供 Apple silicon 磁盘镜像下载，也可源码构建（需 Xcode CLI、Node.js 22.12+、Rust）；Windows 支持在开发中；首个构建未签名需手动放行。
+基于 Tauri 2（Rust + React/TypeScript）构建的开源 macOS 桌面应用，提供 Chat 与 Code 两种模式：Chat 支持流式回复、文件/图片附件、分支对话、artifacts 与 Mermaid 图渲染；Code 以五种编程 harness（OpenCode 默认、Claude Code、Codex、DeepSeek Harness、Ditto Code）在用户项目中运行编码 Agent，内置 diff 行级评论回传聊天、任务列表、权限模式与会话恢复，另含 SSH/Codespace 远程会话、手机端 Remote Control、语音听写与像素宠物。提供 Apple silicon 磁盘映像下载，源码构建需 Node.js 22.12+ 与 Rust。
 
 ## 筛选速览
 
 | 维度 | 判定 | 备注 |
 |---|---|---|
-| AI 角色 | `ai-native` | 本体是模型或模型工具 |
+| AI 角色 | `ai-ecosystem` | LLM/agent 周边工具 |
 | 许可风险 | `permissive` | MIT |
 | 部署形态 | `library` | 以包/库形式分发 |
 | 模型依赖 | local-ok | 支持本地模型 |
@@ -20,21 +20,21 @@
 
 ## 能力要点
 
-- 五种编码 harness 可选，每个会话记住所用 harness
-- 支持 Ollama、LM Studio、OpenRouter、Gemini、DeepSeek 等自有模型接入
-- diff 行级评论作为 review 发送聊天，可回滚到任意消息之前
-- SSH 服务器或 GitHub Codespace 上运行会话并从手机遥控
+- 五种编程 harness 接入：OpenCode（ACP 协议）、Claude Code、Codex、DeepSeek Harness、Ditto Code
+- 模型接入覆盖 Ollama、LM Studio、OpenRouter、NVIDIA NIM、Gemini、DeepSeek 及自定义兼容端点
+- diff 行级评论发送到聊天、可回滚到任意消息前的代码状态
+- SSH 服务器或 GitHub Codespace 上的远程 Code 会话与手机遥控
 
 ## 适用场景
 
-- 在一个桌面应用里同时使用本地模型和多种编码 Agent
-- 对自己的订阅/账号模型与本地 Ollama 模型统一管理
-- 在 SSH 服务器或 Codespace 上跑 Agent 并用手机跟进
-- 对 Agent 代码改动逐行评论并回传为 review
+- 在一个桌面应用里同时使用多个编程 Agent 并审阅其改动
+- 通过 Ollama 或 LM Studio 在本地运行模型聊天与编码任务
+- 在 SSH 服务器上跑 Code 会话并用手机遥控
+- 对 Agent 生成的 diff 逐行评论并回传给聊天继续迭代
 
 ## 场景标签
 
-`编码 Agent` `聊天机器人` · 领域:编码与开发
+`编码 Agent` · 领域:编码与开发
 
 ## 证据(README 行号)
 
@@ -56,4 +56,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-12 · 置信度 high · 依据 README sha `b9c14a861aa7` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-29 · 置信度 high · 依据 README sha `729c6d5ce554` · [字段定义](../../DATASET.md)*

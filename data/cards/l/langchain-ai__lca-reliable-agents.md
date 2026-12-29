@@ -2,9 +2,9 @@
 
 ⭐ 14 · Python · MIT · 推送 2026-11-24 · [GitHub](https://github.com/langchain-ai/lca-reliable-agents) · 组织维护
 
-**LangSmith Professional 课程材料：代理的 Python/TypeScript 实现**
+**LangSmith Professional 课程的配套代码教材（Python/TS）**
 
-LangChain 官方组织发布的 LangSmith Professional 课程配套代码仓库，提供 Python 与 TypeScript 两套镜像实现。内容包括 OfficeFlow 客服代理（Emma）的多版本实现，从无 tracing 的基线 agent 逐步演进，覆盖课程的实验与可观测性主题。供课程学员与使用 LangSmith 的开发者参考运行，无安装说明以外的独立产品形态。
+LangSmith Professional 课程的配套材料，包含 Python 与 TypeScript 两套等价实现，python/ 与 ts/ 目录结构互为镜像。内容以 OfficeFlow 客户支持 agent（Emma）为案例，按版本演进组织：从无追踪的基线 agent 开始，逐步引入 tracing 等可观测性实践。模型访问默认走 OpenAI 直连，另可选配置 LangSmith Gateway 聊天模型。适合跟随课程学习 LangSmith 的开发者。
 
 ## 筛选速览
 
@@ -20,15 +20,16 @@ LangChain 官方组织发布的 LangSmith Professional 课程配套代码仓库�
 
 ## 能力要点
 
-- Python 与 TypeScript 目录互为镜像的等价实现
-- OfficeFlow 客服代理（Emma）多版本演进示例
-- 包含无 tracing 的基线 agent 版本用于对照
+- 提供 Python 与 TypeScript 两套等价实现
+- 以 OfficeFlow 客户支持 agent 为贯穿案例
+- 展示从基线 agent 到引入 tracing 的演进过程
+- 默认 OpenAI 直连，可选 LangSmith Gateway
 
 ## 适用场景
 
-- 跟随 LangSmith Professional 课程动手实践
-- 参考客服代理的迭代实现方式
-- 对照 Python/TypeScript 两种语言的实现差异
+- 跟随 LangSmith Professional 课程做配套练习
+- 参考同一 agent 的 Python/TS 双语言实现
+- 学习如何为 agent 添加追踪与可观测性
 
 ## 场景标签
 
@@ -36,8 +37,8 @@ LangChain 官方组织发布的 LangSmith Professional 课程配套代码仓库�
 
 ## 证据(README 行号)
 
-> L1: # LCA LangSmith Professional
 > L3: Course materials for LangSmith Professional, with Python and TypeScript implementations.
+> L7: Both `python/` and `ts/` directories mirror each other with equivalent implementations.
 
 ## 星数曲线
 
@@ -53,4 +54,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-10-31 · 置信度 mid · 依据 README sha `de0e44d5c52e` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-29 · 置信度 high · 依据 README sha `68e64fa7c6c6` · [字段定义](../../DATASET.md)*

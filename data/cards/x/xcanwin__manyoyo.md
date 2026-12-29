@@ -2,9 +2,9 @@
 
 ⭐ 14 · JavaScript · Apache-2.0 · 推送 2026-11-25 · [GitHub](https://github.com/xcanwin/manyoyo) · [官网](https://xcanwin.github.io/manyoyo/) · 个人维护 · 中文 README
 
-**AI 编程智能体的 Docker/Podman 容器安全沙箱**
+**让 AI 编程智能体在容器沙箱内安全运行的工具**
 
-面向使用 Claude Code、Codex、Gemini CLI、OpenCode 等编程智能体的开发者，提供单一入口在 Docker/Podman 容器内以 YOLO 模式运行这些 Agent，实现容器隔离（Agent 仅可见指定工作目录）。提供浏览器网页界面（对话、看文件、开终端，手机可用），配置集中于 ~/.manyoyo/manyoyo.json。安装支持 curl 脚本或 npm 全局安装，默认镜像首次使用自动拉取，支持自定义构建。README 明确声明：主要隔离手段是容器而非虚拟机，不是绝对安全，YOLO/SOLO 模式仍可能执行危险命令。
+MANYOYO 将 Claude Code、Codex、Gemini CLI、OpenCode 等 AI 编程智能体放入 Docker/Podman 容器中运行，使其可在 YOLO 模式下执行操作而不直接影响宿主机。提供脚本安装与 npm 两种安装方式，支持网页界面（对话、文件浏览、终端，手机可用）、多 Agent 单入口、集中配置文件管理，并附安全须知说明容器隔离的边界与风险（如 sock 模式暴露 Docker socket、YOLO 模式仍可能执行危险命令）。面向需要在本地安全运行 AI 编程工具的开发者。
 
 ## 筛选速览
 
@@ -20,25 +20,24 @@
 
 ## 能力要点
 
-- 一个入口管理 claude/codex/gemini/opencode 四种 Agent
-- 基于 Docker/Podman 的容器隔离，Agent 仅可见指定工作目录
-- 浏览器网页界面：对话、文件浏览、终端，手机可用
-- 一条命令完成安装、升级、卸载，配置统一集中管理
+- 一个入口运行 claude/codex/gemini/opencode 四种 AI 编程智能体
+- 基于 Docker/Podman 容器隔离，Agent 仅可见指定工作目录
+- 网页界面支持浏览器对话、文件浏览与终端，手机可用
+- 一条命令安装/升级/卸载，配置集中于 ~/.manyoyo/manyoyo.json
 
 ## 适用场景
 
-- 让 AI 编程智能体以 YOLO 全自动模式跑在隔离沙箱里，保护宿主机
-- 在浏览器或手机上远程使用和监控多个 AI 编程 Agent
-- 把本机已有的多个 Agent 配置统一搬进一个沙箱环境管理
+- 放心以 YOLO 模式运行 Claude Code 等 AI 编程工具
+- 在浏览器或手机上操作沙箱内的编程智能体
+- 统一管理多个 AI Agent 的运行配置与挂载参数
 
 ## 场景标签
 
- · 领域:开发者工具/Agent 基础设施
+`编码 Agent` · 领域:编码与开发
 
 ## 证据(README 行号)
 
 > L4:  Open-source sandbox for AI coding agents: run Claude Code, Codex, Gemini CLI and OpenCode in YOLO mode safely insid
-> L52: - **多 Agent**：`claude`、`codex`、`gemini`、`opencode` 一个入口
 > L53: - **容器隔离**：基于 Docker / Podman，Agent 只能看到你给它的工作目录
 
 ## 星数曲线
@@ -55,4 +54,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-10-31 · 置信度 high · 依据 README sha `ec068c3555dc` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-29 · 置信度 high · 依据 README sha `c95dab5eedf0` · [字段定义](../../DATASET.md)*

@@ -1,10 +1,10 @@
 # InternLM/EMemBench
 
-⭐ 14 · Python · Apache-2.0 · 推送 2026-12-03 · [GitHub](https://github.com/InternLM/EMemBench) · 组织维护 · 中文 README
+⭐ 14 · Python · Apache-2.0 · 推送 2026-12-03 · [GitHub](https://github.com/InternLM/EMemBench) · 组织维护
 
-**评测 VLM Agent 情景记忆的交互式基准生成框架**
+**面向 VLM Agent 的情景记忆交互式基准评测框架**
 
-EMNLP 2026 Findings 论文的官方代码库，提供评测交互式 Agent 情景（经验）记忆的程序化基准框架：不使用固定静态问答集，而是从 Agent 自身与游戏环境的交互轨迹生成问题，并由底层游戏信号计算可验证的答案。端到端流水线覆盖文本游戏 Jericho 与视觉游戏 Crafter：运行 Agent、记录轨迹、生成带真值的 QA、作答并评分；支持 Query Horizon Control 限制证据窗口。运行器假定 OpenAI 兼容聊天 API。许可证为 CC BY-NC 4.0，仅限研究用途。
+EMemBench 是一个程序化基准框架，用于评测交互式 Agent 的情景记忆。它不使用固定 QA 集，而是从 Agent 自身的交互轨迹生成问题，并基于底层游戏信号计算可验证的标准答案。支持 Jericho 文字互动小说与 Crafter 视觉生存两类环境，提供「运行→记录→生成 QA→作答→评分」端到端流水线，通过 QHC 前缀窗口控制证据范围。提供者需配置 OpenAI 兼容 API，许可证限研究用途、禁止商用。
 
 ## 筛选速览
 
@@ -20,20 +20,20 @@ EMNLP 2026 Findings 论文的官方代码库，提供评测交互式 Agent 情�
 
 ## 能力要点
 
-- 从 Agent 自身交互轨迹生成轨迹条件化 QA
-- 由游戏信号/结构化日志程序化计算可验证真值
-- Query Horizon Control 限制证据选择与答案计算的前缀窗口
-- 覆盖 Jericho（文本）与 Crafter（视觉）两条端到端流水线
+- 轨迹条件化 QA：问题源自 Agent 自身交互轨迹
+- 基于游戏信号的程序化可验证标准答案
+- QHC 前缀窗口控制，降低回合长度差异干扰
+- 文字（Jericho）与视觉（Crafter）双环境流水线
 
 ## 适用场景
 
-- 评测我的 Agent 在交互环境中的情景记忆能力
-- 为自研 Agent 生成带可验证真值的记忆问答数据
-- 对比不同模型在变长情景下的记忆表现
+- 评测 VLM Agent 的情景记忆能力
+- 对 Agent 交互日志生成可验证问答集
+- 在 Jericho/Crafter 环境中批量跑评测实验
 
 ## 场景标签
 
-`模型评测` `Agent 记忆` · 领域:Agent 开发
+`模型评测` · 领域:评测与运维
 
 ## 证据(README 行号)
 
@@ -54,4 +54,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-11-01 · 置信度 high · 依据 README sha `bea9aa44744b` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-29 · 置信度 high · 依据 README sha `d5aa82255c55` · [字段定义](../../DATASET.md)*

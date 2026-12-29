@@ -2,9 +2,9 @@
 
 ⭐ 14 · Shell · MIT · 推送 2026-11-09 · [GitHub](https://github.com/amasu/dgx-spark-qwen38) · 个人维护
 
-**在 DGX Spark (GB10) 上用 Docker Compose 部署 Qwen3.8-27B 的推理服务配置集**
+**在 DGX Spark 上以 docker compose 部署 Qwen3.8-27B 服务的配置集**
 
-面向 NVIDIA DGX Spark (GB10) 设备的 Docker Compose 配置集合，用于部署 Qwen3.8-27B 模型推理服务。当前生产栈为 SGLang + NVFP4 量化 + DFlash2 块扩散投机解码（greedy 默认采样，262144 tokens 上下文，端口 8000 暴露 OpenAI 兼容端点）；另保留 vLLM+MTP、SGLang+DSpark、FP8 legacy 三套回滚栈。所有路径、端口、模型 id 通过环境变量参数化，无需主机专属配置。镜像 qwen38-dflash2:v1.2.2 不发布到 registry，需每台主机本地构建；附 bench-matrix.sh 基准脚本与 benchmarking.md A/B 实验记录。限制：DFlash2 不兼容 YaRN 上下文扩展；mem-fraction-static 需保持 0.50。
+提供一组 docker compose 配置，用于在 NVIDIA DGX Spark (GB10) 设备上部署 Qwen3.8-27B 模型服务：当前生产栈为 SGLang + NVFP4 + DFlash2，vLLM+MTP 与 SGLang+DSPARK 作为回滚栈，另有 FP8 legacy 栈。所有栈在 8000 端口暴露 OpenAI 兼容端点；仓库记录引擎×采样器 A/B 基准流程（benchmarking.md 与 bench-matrix.sh），并给出服务镜像的本地构建步骤（需先 git clone 并运行 install.sh 下载约 30 GB 权重）。仅在 DGX Spark 硬件上验证过。
 
 ## 筛选速览
 
@@ -20,16 +20,16 @@
 
 ## 能力要点
 
-- 当前生产栈 SGLang + NVFP4 + DFlash2 投机解码，262144 tokens 上下文
-- 三套备用回滚栈（vLLM+MTP、SGLang+DSpark、FP8 legacy）可即时切换
-- 全栈环境变量参数化，clean clone 约 7 分钟完成生产重部署
-- 附 bench-matrix.sh 跨引擎基准脚本与 tool-eval A/B 实验记录
+- SGLang+NVFP4+DFlash2 生产栈，另保留 vLLM+MTP、SGLang+DSPARK、FP8 legacy 三套 compose 回滚
+- 所有栈暴露 OpenAI 兼容端点（端口 8000），上下文 262144 tokens
+- bench-matrix.sh 对任意 OpenAI 兼容端点运行固定负载并输出 tok/s 与 JSON 基准记录
+- 服务镜像为本地构建标签（不发布到 registry），配置经 env 参数化
 
 ## 适用场景
 
-- 在 DGX Spark 上部署 OpenAI 兼容的 Qwen3.8-27B 推理端点
-- 在不同推理引擎/量化方案间做 A/B 对比与回滚
-- 对 GB10 上的 LLM 服务做可复现的吞吐基准测试
+- 在 DGX Spark 设备上部署本地 Qwen3.8-27B 推理服务
+- 需要 OpenAI 兼容本地端点供 agent/工具调用场景使用
+- 对同一模型不同推理引擎做可复现的吞吐基准对比
 
 ## 场景标签
 
@@ -37,8 +37,8 @@
 
 ## 证据(README 行号)
 
+> L1: # DGX Spark — Qwen3.8-27B serving (docker compose)
 > L3: Compose configs for serving **Qwen3.8-27B** on an NVIDIA DGX Spark (GB10) unit.
-> L102: Only one stack runs at a time; switch with `docker compose -f <file> up -d`
 > L103: after `docker compose down`. All stacks expose the OpenAI-compatible endpoint
 
 ## 星数曲线
@@ -55,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-10-31 · 置信度 high · 依据 README sha `18dd93511d79` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-29 · 置信度 high · 依据 README sha `895c610e2a16` · [字段定义](../../DATASET.md)*

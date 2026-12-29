@@ -2,9 +2,9 @@
 
 ⭐ 15 · TypeScript · MIT · 推送 2026-12-20 · [GitHub](https://github.com/YusufSizmaz/social-agent-ai) · 个人维护
 
-**自托管 AI 社媒自动化平台：Gemini 生成内容并多平台发布**
+**自托管 AI 社媒自动化平台：生成内容并多平台发布**
 
-基于 Node.js/TypeScript 与 PostgreSQL 的自托管社交媒体自动化平台：用 Google Gemini 生成平台适配文案、Imagen 4 生成配图、Edge TTS 与 FFmpeg 组装视频，再经平台适配器发布到 Twitter/Instagram/YouTube/TikTok；按 cron 调度，每 6 小时抓取互动数据，每周一自动调整语气、时间表与话题标签策略。提供 Web 仪表盘、REST API、WhatsApp 通知、插件系统与 Docker 部署。仪表盘 UI 当前为土耳其语；视频管线需 FFmpeg（可选）。面向内容创作者、代理机构与开发者。
+自托管的社交媒体自动化平台，基于 TypeScript/Node.js 与 PostgreSQL。Google Gemini 按平台限制生成文案（含语气、长度、标签约束），Imagen 4 生成图片，Edge TTS 与 FFmpeg 组装视频；发布至 Twitter、Instagram、YouTube、TikTok，按账户执行频率限制与重试。内置 cron 调度、PostgreSQL 任务队列、每 6 小时抓取互动数据、每日 WhatsApp 汇报，以及每周一自动调整语气/排期/标签策略的优化器。提供单页仪表盘（UI 为土耳其语）与 REST API，需 Basic Auth 保护。
 
 ## 筛选速览
 
@@ -20,24 +20,24 @@
 
 ## 能力要点
 
-- Gemini 文本生成 + Imagen 4 图像 + Edge TTS/FFmpeg 视频组装管线
-- Twitter/Instagram/YouTube/TikTok 适配器按凭据自动启用，含限流与重试
-- 每周策略优化器按 7 天数据自动调整语气、发布时间与话题标签
-- PostgreSQL 任务队列与 Docker 一体化部署（含数据库、Chromium、FFmpeg）
+- Gemini 生成平台适配文案 + Imagen 4/Pexels 图片 + Edge TTS/FFmpeg 视频流水线
+- 四大平台适配器按凭证自动注册，逐账户限速、指数退避重试
+- PostgreSQL 任务队列（SKIP LOCKED）与 cron 调度、定时发布、崩溃恢复
+- 每周策略优化器自动调整语气、cron 排期与标签策略
 
 ## 适用场景
 
-- 在自己的服务器上自动生成并多平台发布社媒内容
-- 管理多品牌社媒账号并自动汇总互动数据
-- 让系统按历史表现自动调整发布策略
+- 作为独立内容创作者自动化多平台发帖
+- 代理机构为多个品牌/项目分别管理账号与发布策略
+- 在自有服务器上运行不依赖 SaaS 的内容流水线
 
 ## 场景标签
 
-`AI 写作` `图像生成` `视频生成` · 领域:内容生成
+`AI 写作` `工作流自动化` · 领域:效率与自动化
 
 ## 证据(README 行号)
 
-> L3: **Self-hosted, AI-powered social media automation platform**
+> L5: Automate your entire social media workflow — from AI content generation to multi-platform publishing, performance an
 > L22: - **AI generates your content** — Google Gemini creates platform-optimized posts with the right tone, length, and h
 > L35: |**AI Text Generation**|Google Gemini (default `gemini-2.5-flash`) with structured JSON output — prompts include th
 
@@ -55,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-10-31 · 置信度 mid · 依据 README sha `b8698faa32c4` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-29 · 置信度 high · 依据 README sha `0a49ff167e48` · [字段定义](../../DATASET.md)*

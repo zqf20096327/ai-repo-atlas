@@ -2,9 +2,9 @@
 
 ⭐ 14 · Python · CC0-1.0 · 推送 2026-12-25 · [GitHub](https://github.com/JGalego/awesome-vericoding) · [官网](https://jgalego.github.io/awesome-vericoding) · 个人维护
 
-**形式化验证代码资源清单：人工与 AI 生成代码+证明**
+**形式化验证代码资源清单：覆盖人工与 AI 生成证明代码**
 
-以 CC0-1.0 许可发布的精选资源列表，围绕 vericoding——让代码附带满足规范的形式化证明并交由验证器检查。内容按经典验证（人工写证明）与 AI vericoding（模型/agent 在验证器反馈下生成代码与证明）两条线索组织，收录验证感知语言（Dafny、F*、SPARK 等）、主流语言验证器（C/Rust/Java/Go 等）、论文、教程与博客，并标注入门推荐与生产使用标记。
+该仓库收录形式化验证相关资源的精选清单，按 'vericoding'（带机器可检验证明的代码生成）主题组织，分为经典人工证明与 AI 辅助两条线。内容包含基础文献（Hoare 逻辑、分离逻辑等历史论文）、杂文、验证感知语言（Dafny、F*、SPARK 等）以及面向 C、Rust、Java、Go、Python 等主流语言的验证器条目，并附入门教程与学习路径。内容按论文与工具的发表会议/年份标注出处，以 CC0-1.0 许可发布，接受 PR 贡献。
 
 ## 筛选速览
 
@@ -20,16 +20,16 @@
 
 ## 能力要点
 
-- 覆盖经典与 AI 两类 vericoding 资源，含定义与分类对照表
-- 收录验证感知语言与 C/Rust/Java/Go/Python 等语言的验证器清单
-- 提供入门路径：Dafny 教程、Lean Natural Number Game、Let's Prove Leftpad
-- 条目带 ⭐/🏭/💰 标记区分入门、生产使用与付费资源
+- 覆盖经典与 AI 两条 vericoding 路线的资源编目
+- 收录 Dafny、F*、SPARK 等验证感知语言条目
+- 按语言（C/Rust/Java/Go/Python/EVM 等）组织主流语言验证器
+- 附零基础入门教程与首个验证程序学习路径
 
 ## 适用场景
 
-- 查找给 AI 生成代码做形式化验证的工具与论文
-- 从零学习 Dafny 或 Lean 等证明辅助工具
-- 对比不同语言的验证器以选择验证方案
+- 查找某门语言可用的形式化验证工具
+- 系统学习形式化方法的经典文献脉络
+- 了解 LLM 生成形式化验证代码的研究与工具现状
 
 ## 场景标签
 
@@ -55,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-11-19 · 置信度 high · 依据 README sha `af51c1a9d333` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-29 · 置信度 high · 依据 README sha `6d0b3d6196df` · [字段定义](../../DATASET.md)*

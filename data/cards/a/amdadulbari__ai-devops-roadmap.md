@@ -2,9 +2,9 @@
 
 ⭐ 16 · NOASSERTION · 推送 2026-11-16 · [GitHub](https://github.com/amdadulbari/ai-devops-roadmap) · 个人维护
 
-**面向 DevOps/SRE 的 AI 应用实践指南：分级信任+提示词库+安全护栏**
+**DevOps/SRE 工程师在运维工作中安全使用 AI 的路线图**
 
-一份人机协同的 AI for DevOps 实践路线图：按七个主题（AI 基础、日常运维、监控、告警事件、CI/CD 与 GitOps、自建助手、生产安全）组织为指南文档，配提示词库、可运行示例、工具目录与术语表。核心机制是 Assist/Gate/Auto 三级信任模型，要求 AI 只做阅读、起草与解释，变更须经过人工或策略检查；并给出最小权限、策略门控、审计日志、提示注入防范等护栏清单。面向 DevOps、平台、SRE 工程师与团队负责人，内容基于 Kubernetes、GitOps、policy as code 与可观测性实践，仓库以阅读文档方式使用，无需安装。
+一份面向 DevOps、平台工程与 SRE 工作的实践路线图，按七个主题组织（AI 基础、日常运维、监控、告警事件、CI/CD 与 GitOps、自建助手、生产安全），配套提示词库、可运行示例、工具目录与术语表。核心机制是 Assist/Gate/Auto 三级信任模型，要求人审与策略检查介入生产变更；以文档、提示词和示例形式提供，无可执行安装物。
 
 ## 筛选速览
 
@@ -20,24 +20,25 @@
 
 ## 能力要点
 
-- 七个主题指南：从 AI 基础到生产安全
-- Assist/Gate/Auto 三级信任模型贯穿全部场景
-- 提示词库、可运行示例、工具目录与术语表
-- 生产安全护栏清单：最小权限、策略门控、审计日志、kill switch
+- Assist/Gate/Auto 三级信任分级控制 AI 在生产中的权限
+- 按主题组织的提示词库与可运行示例（监控、告警、PR 审查等）
+- 涵盖 metrics/logs/traces 的 AI 辅助可观测性实践
+- k8sgpt、kubectl-ai、HolmesGPT 等工具目录并标注信任级别
 
 ## 适用场景
 
-- 作为团队引入 AI 到 DevOps 工作的路线图和检查清单
-- 直接取用提示词库处理 IaC、告警分诊、事后复盘等日常任务
-- 在设计 AI agent 接近生产环境前对照安全护栏评估
+- 作为平台/SRE 工程师查找 AI 辅助监控与排障的实践方法
+- 制定团队在生产环境中引入 AI 的安全边界与审批流程
+- 为告警分诊、事后复盘（postmortem）找现成的提示词模板
 
 ## 场景标签
 
-`提示工程` `教程课程` · 领域:Agent 开发
+`教程课程` · 领域:学习与行业
 
 ## 证据(README 行号)
 
-> L53: - topics: the seven topic guides, one folder each, from foundations to production safety.
+> L1: # AI for DevOps: A Practical Roadmap
+> L29: |7. Production safety|Least privilege, policy gating, audit, and cost|Secure|
 > L56: - tools: a curated catalog of AI-for-DevOps tools, each with a trust level.
 
 ## 星数曲线
@@ -54,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-10-30 · 置信度 high · 依据 README sha `f7694dd2dcaa` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-29 · 置信度 high · 依据 README sha `d5113151d608` · [字段定义](../../DATASET.md)*

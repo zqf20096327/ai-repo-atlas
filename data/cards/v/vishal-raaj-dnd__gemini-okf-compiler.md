@@ -2,9 +2,9 @@
 
 ⭐ 14 · Python · MIT · 推送 2026-11-26 · [GitHub](https://github.com/vishal-raaj-dnd/gemini-okf-compiler) · 个人维护
 
-**把企业文档编译为 RAG/Agent 用的跨链接知识图谱**
+**为 RAG 开发者把文档编译成结构化知识图谱的工具**
 
-命令行编译器，将 PDF/DOCX/XLSX/PPTX/HTML/Markdown 文档解析、按标题切分为原子概念文件（200-500 token），经 Gemini Flash 做语义标注后生成带相对 Markdown 链接的零数据库知识图谱（OKF bundle）与根索引 index.md，供 AI Agent 与 RAG 管线按需遍历。提供缓存增量编译与 Mermaid 图谱可视化，支持纯离线的启发式分类模式。安装需 Python 3.9+ 与 Gemini API Key。
+OmniOKF 是一个 Python CLI 工具，将 PDF、DOCX、XLSX、PPTX、HTML、Markdown 文档编译为 OKF bundle：由带 YAML 元数据、相对交叉链接和主索引的 Markdown 文件目录组成，供 AI agent 按需遍历而非整篇注入上下文。PDF 标题经 PyMuPDF 按字号比例推断；元数据提取默认调用 Gemini（gemini-2.0-flash），未设 API key 时可用 --offline 离线启发式模式。交叉链接基于 TF-IDF 生成，支持 MD5 增量缓存、过期文件清理与 GitHub Action 自动编译。
 
 ## 筛选速览
 
@@ -20,26 +20,26 @@
 
 ## 能力要点
 
-- 支持 pdf/docx/xlsx/pptx/html/md 六种格式解析与编译
-- 原子概念文件切分（200-500 token）与自动跨链接图谱
-- 内置启发式分类器可 100% 离线运行，无云端 API 调用
-- MD5 哈希缓存实现增量编译，未变更文件零 API 成本
+- 支持 .pdf/.docx/.xlsx/.pptx/.html/.md 六种格式原生解析
+- --offline 离线启发式模式可在零 API 调用下完成编译
+- TF-IDF 自动生成概念间相对交叉链接与 Mermaid 知识图谱
+- MD5 哈希增量缓存，未变更文件可跳过重编译
 
 ## 适用场景
 
-- 把杂乱的企业文档整理成 RAG 检索用的结构化知识库
-- 为 Claude Code 等 agent 准备可遍历的知识图谱目录
-- 通过 GitHub Action 在推送时自动编译文档库
+- 把散落的内部文档整理成 agent 可导航的知识库
+- 构建 RAG 管道前预处理与切分文档
+- 在无 API key 的离线环境中批量结构化文档
 
 ## 场景标签
 
-`文档解析` `知识图谱` `RAG` · 领域:知识与检索
+`知识图谱` `RAG` `文档解析` · 领域:知识与检索
 
 ## 证据(README 行号)
 
-> L5: > Turn unstructured document mess into clean, semantic, cross-linked Knowledge Graphs designed for AI Agents and RAG
-> L7: **OmniOKF** is a high-performance, zero-system-dependency compiler that transforms raw, fragmented enterprise docume
-> L9: By utilizing Microsoft's `markitdown` for in-memory document parsing and Gemini Flash for rapid semantic structuring
+> L11:  Turn messy PDFs, Word docs, spreadsheets, and HTML pages into clean, cross-linked
+> L24: OmniOKF compiles your documents into an **OKF bundle** — a directory of small, categorized Markdown files with YAML
+> L33: An AI agent reads `index.md`, picks the 2-3 concept files it needs, follows cross-links to related topics, and answ
 
 ## 星数曲线
 
@@ -55,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-10-31 · 置信度 mid · 依据 README sha `100ecadc3acc` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-29 · 置信度 high · 依据 README sha `10e45cceeba3` · [字段定义](../../DATASET.md)*

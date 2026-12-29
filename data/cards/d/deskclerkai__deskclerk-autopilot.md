@@ -2,9 +2,9 @@
 
 ⭐ 15 · Python · Apache-2.0 · 推送 2026-12-24 · [GitHub](https://github.com/deskclerkai/deskclerk-autopilot) · [官网](https://deskclerkai.com) · 组织维护 · 中文 README
 
-**自托管 WhatsApp CRM 与 AI 客服工位，供团队管理客户对话**
+**自托管 WhatsApp CRM 与共享收件箱，AI 客服支持**
 
-自托管的开源 WhatsApp CRM 与共享收件箱：将公司 WhatsApp 号码转化为可管理的客户运营渠道，提供会话归属、客户档案、公共池认领规则、生命周期分段与同意检查的活动营销。AI 接待支持三种模式（手动/AI 草稿/自动），回答带知识库引用、置信度与话题硬阻断，敏感话题转人工。数据存 SQLite，单 Docker 容器或小型服务器进程运行，基于官方 WhatsApp Cloud API，单租户设计。
+自托管的开源 WhatsApp CRM、共享收件箱与 AI 客服台，基于官方 WhatsApp Cloud API 构建。将公司 WhatsApp 号码转为可管理的客户运营渠道：每条会话有归属人、每个客户有档案、群发带同意检查；AI 基于知识库回答常见问题并附引用与置信度，风险话题转人工。Python 与原生 JavaScript 编写，数据存 SQLite，以单 Docker 容器或小型服务器进程运行。单租户设计，不含积分账本或外勤调度功能。
 
 ## 筛选速览
 
@@ -20,17 +20,17 @@
 
 ## 能力要点
 
-- AI 接待三模式：手动、AI 草稿、自动回复，可按工作区与会话切换
-- 带引用、相似度分数与话题阻断的知识型回答，敏感话题转人工
-- 共享收件箱含会话归属、公共池认领规则与每日配额
-- 12 个分析看板，按负责人、团队、号码、国家、分段等维度
+- 共享收件箱：会话分配、归属人制度、仅归属人可回复的严格模式
+- AI 基于知识库作答，带来源引用、置信度评分与硬性话题拦截
+- 公共池认领规则、保护期、每日配额与生命周期分段
+- 12 个分析看板，按归属人/团队/号码/国家/标签/阶段/活动统计
 
 ## 适用场景
 
-- B2B 外贸团队共享 WhatsApp 号码管理线索与跟进
-- B2C/DTC 品牌用 AI 回答售前重复问题并保留人工转接
-- 会员续费与复购的私域运营和生命周期分段管理
-- 本地服务的配送、安装、维保对话协调
+- B2B 外贸团队共享公司号码管理展会与网站线索的长期跟进
+- B2C/DTC 品牌用 WhatsApp 处理售前、订单与复购问题
+- 私域运营团队做会员续费提醒与生命周期分段触达
+- 售后团队让 AI 回答故障排查与备件问题，投诉转人工
 
 ## 场景标签
 
@@ -39,8 +39,7 @@
 ## 证据(README 行号)
 
 > L33: **DeskClerk AI Autopilot is a self-hosted, open-source WhatsApp CRM and shared inbox for teams.** It turns a compan
-> L89: |AI that cannot be trusted|A chatbot invents prices, promises delivery dates or answers without evidence|Knowledge-
-> L185: Three modes, switchable per workspace and per conversation:
+> L93: |AI that cannot be trusted|A chatbot invents prices, promises delivery dates or answers without evidence|Knowledge-
 
 ## 星数曲线
 
@@ -56,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-03 · 置信度 high · 依据 README sha `4e3c4aedcd8a` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-29 · 置信度 high · 依据 README sha `0a10e3504787` · [字段定义](../../DATASET.md)*

@@ -1,16 +1,16 @@
 # floorianmb/tidywise
 
-⭐ 14 · Swift · MIT · 推送 2026-12-22 · [GitHub](https://github.com/floorianmb/tidywise) · 个人维护 · 中文 README
+⭐ 14 · Swift · MIT · 推送 2026-12-22 · [GitHub](https://github.com/floorianmb/tidywise) · 个人维护
 
-**macOS 用户：用本地模型把散落文件自动归类到主题文件夹**
+**Mac 本地 AI 自动整理散落文件为主题文件夹**
 
-一款 macOS 菜单栏应用：扫描 Downloads、Documents、Desktop 中的散落文件，由本地运行的 Ollama 模型读取内容并建议主题分类，用户一键确认或开启自动移动；文件夹、项目与应用不动，每次移动可撤销。需要 Apple silicon、macOS 14+、Python 3.12+ 与 Ollama，模型一键下载（4–7 GB）。内置只读 MCP 服务器，可接入 Claude Code、Codex、OpenCode 等助手查询归档。数据仅在 127.0.0.1 本地通信，助手需应用开启时才可访问。
+一款 macOS 菜单栏应用：扫描 Downloads、Documents、Desktop 等目录中的散落文件，由本地模型读取内容给出主题建议，用户确认后移动（也可设置自动移动），所有操作可撤销。模型经 Ollama（默认）或 LM Studio/mlx-lm/llama.cpp 的本地服务器运行，数据不出本机。提供规则学习、重名建议、重复文件清理、最近文件检索，并内置 MCP 服务器供 Claude Code、Codex 等助手只读查询归档。需 Apple silicon、macOS 14+、8GB 内存，另需安装 Python 3.12+。
 
 ## 筛选速览
 
 | 维度 | 判定 | 备注 |
 |---|---|---|
-| AI 角色 | `ai-enhanced` | 去掉 AI 部分产品仍成立 |
+| AI 角色 | `ai-native` | 本体是模型或模型工具 |
 | 许可风险 | `permissive` | MIT |
 | 部署形态 | `desktop` | 安装包/桌面程序 |
 | 模型依赖 | local-ok | 支持本地模型 |
@@ -20,26 +20,26 @@
 
 ## 能力要点
 
-- 本地 Ollama 模型读取文件内容并建议主题分类，数据不出本机
-- 三种大小的模型一键下载，按 Mac 内存匹配
-- 内置只读 MCP 服务器，一键连接 Claude Code/Codex/OpenCode
-- 每次移动记录在 moves.jsonl 并可撤销，提供 tidywise 命令行
+- 本地模型分类文件，默认走 Ollama，可切换 LM Studio/mlx-lm/llama.cpp
+- 每次移动记录于 moves.jsonl 并可一键撤销
+- 内置 MCP 服务器，供 Claude Code/Codex/OpenCode 等只读检索归档
+- 根据用户纠正学习规则，连续三次同类选择后提议新规则或新主题
 
 ## 适用场景
 
-- 定期整理 Downloads/Desktop 里堆积的散落文件
-- 在离线/隐私敏感环境下用本地模型做文件分类
-- 通过 Claude Code 等助手用自然语言检索已归档文件
+- 自动整理 Downloads/Desktop 里堆积的散落文件
+- 让 AI 助手用自然语言检索已归档的文件
+- 无云端依赖的隐私文件分类流程
 
 ## 场景标签
 
- · 领域:桌面工具/文件管理
+ · 领域:效率工具/文件管理
 
 ## 证据(README 行号)
 
-> L5: Tidywise looks in folders like Downloads, Documents and Desktop for loose files, lets a
-> L6: local AI model read what each one is about, and suggests a topic. You confirm with one click (or let it move the
-> L134: - **Nothing leaves your Mac.** Tidywise only talks to Ollama on `127.0.0.1`. It needs the internet once:
+> L3: **Sorts the loose files on your Mac into topic folders – with an AI that runs only on your Mac.**
+> L177: - **Nothing leaves your Mac.** Tidywise only talks to a model server on this Mac (Ollama, or the server you
+> L225: Tidywise includes an MCP server, so an AI assistant can look things up in your archive: *"find the invoice from
 
 ## 星数曲线
 
@@ -55,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-11-26 · 置信度 high · 依据 README sha `c549454e6ee1` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-29 · 置信度 high · 依据 README sha `fd5eece48f62` · [字段定义](../../DATASET.md)*

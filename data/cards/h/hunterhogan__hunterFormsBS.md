@@ -2,9 +2,9 @@
 
 ⭐ 14 · Python · NOASSERTION · 推送 2026-12-27 · [GitHub](https://github.com/hunterhogan/hunterFormsBS) · 个人维护
 
-**统一频带切分音乐源分离模型库：单入口表达 BS/梅尔/自定义分带**
+**面向音乐源分离的通用频段切分 PyTorch 库**
 
-PyTorch 实现的频带切分式音乐源分离模型包：以 BandSplitRotator 为唯一公开的分离器类，将 BS-RoFormer 风格的非重叠分带、MelBand 风格的运行时自动梅尔分带、以及显式自定义 mask_filter_bank 布尔矩阵三种频带布局统一为一个模型家族的不同配置。注意力块支持 RoPE/PoPE 切换、PyTorch SDPA 与可选 SageAttention 加速（需手动安装），可选 HyperACE 分割式掩码估计分支。包内含多分辨率 STFT 损失助手与类型化配置记录，附大量文献引用与迁移说明。面向使用 PyTorch 的音频研究开发者。
+以单一 `BandSplitRotator` 类统一 BS 风格与 mel-band 两种频段布局，将两者视为同一核心设计的不同配置，支持非重叠、运行时自动构建 mel 频段与自定义 Boolean 滤波器组三种模式。基于 PyTorch 实现，含 STFT、注意力、掩码估计、损失计算等类型化构建块，支持 RoPE/PoPE 位置编码切换、可选 HyperACE 分割分支，以及可选的 SageAttention 加速（需手动安装）。面向需要源分离模型实现与迁移旧代码库的开发者与研究者。
 
 ## 筛选速览
 
@@ -20,26 +20,26 @@ PyTorch 实现的频带切分式音乐源分离模型包：以 BandSplitRotator 
 
 ## 能力要点
 
-- BandSplitRotator 单类统一 BS 式/梅尔式/自定义三种频带布局
-- RoPE/PoPE 位置编码切换，flash_attn 与可选 SageAttention 加速
-- use_hyperACE=True 时启用分割式掩码估计分支
-- 全类型标注（py.typed）并提供自上游代码库的迁移路径
+- 单一入口类统一 BS-style、mel-style、自定义频段布局
+- RoPE/PoPE 位置编码切换与可选 HyperACE 掩码估计分支
+- flash_attn 与 SageAttention 可选注意力加速路径
+- 完全类型化（py.typed），附带文献引用与迁移说明
 
 ## 适用场景
 
-- 把既有 BS-RoFormer 或 MelBandRoformer 代码迁移到统一入口
-- 研究自定义频带划分对源分离的影响
-- 加载旧 checkpoint 时修正 mask_estimator_depth 解决尺寸不匹配
+- 将人声/伴奏等音乐源分离模型切换到不同频段布局
+- 加载旧 BS-style 检查点并排查 mask_estimator_depth 尺寸不匹配
+- 研究自定义频段划分对源分离效果的影响
 
 ## 场景标签
 
- · 领域:音频/音乐源分离
+ · 领域:音频/机器学习
 
 ## 证据(README 行号)
 
 > L3: A flexible frequency-band splitter for music source separation, organized around a single separator family that can 
-> L39: - `hunterFormsBS.bandSplitRotator.BandSplitRotator` is the primary unified entry point and the only public separato
-> L153: `raw audio → STFT → band gathering → BandSplit → hierarchical attention → MaskEstimator → mask`
+> L10: Instead of treating BS-style and mel-band layouts as separate Python entry points, this package treats them as diff
+> L43: - `hunterFormsBS.bandSplitRotator.BandSplitRotator` is the primary unified entry point and the only public separato
 
 ## 星数曲线
 
@@ -55,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-10-31 · 置信度 high · 依据 README sha `56f578677f7d` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-29 · 置信度 high · 依据 README sha `4fed0343f583` · [字段定义](../../DATASET.md)*

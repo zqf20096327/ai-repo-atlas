@@ -2,9 +2,9 @@
 
 ⭐ 14 · Python · MIT · 推送 2026-12-26 · [GitHub](https://github.com/karlkfi/claude-bouncer) · 个人维护
 
-**为 Claude Code 提供 PreToolUse 钩子防护的插件市场**
+**为 Claude Code 提供五个 PreToolUse 命令守卫插件**
 
-由五个独立 PreToolUse 钩子插件组成的 Claude Code 插件市场：workspace-guard 拦截越出工作区的读写、branch-guard 阻止受保护分支上的提交推送、prod-guard 拦截指向生产环境的变更命令、exit-status-guard 识别被掩盖的退出状态、foreground-guard 防止主线程阻塞。判定基于命令字符串解析而非命令名，结果分放行/询问/拒绝三类；拒绝理由附带改写建议并回传给模型自动重试。本地解析、无网络与模型调用，Python 3.9 为下限，MIT 许可。
+面向 Claude Code 用户的插件集：以五个 PreToolUse 钩子读取命令参数而非命令名，分别拦截越界文件读写、受保护分支提交/推送、指向生产环境的 kubectl/helm/terraform 等变更命令、丢失退出码的管道命令、以及占用主线程的前台轮询。每个插件独立安装，支持以环境变量前缀声明理由的 override，拦截原因回传给模型并附带改写建议；判定完全基于命令字符串与本地配置，无网络与模型调用。Python 3.9 起步，经 marketplace 安装。
 
 ## 筛选速览
 
@@ -20,26 +20,27 @@
 
 ## 能力要点
 
-- 五个独立插件，可任意组合安装，各自带配置、override 与测试
-- 读取命令参数做判定：放行/询问/拒绝三档，拒绝理由附改写建议回传模型
-- 带理由的 override 机制，并留存在会话记录中
-- /friction-report 命令统计规则触发频率
+- 五个独立 PreToolUse 守卫插件：workspace/branch/prod/exit-status/foreground
+- deny 时将改写建议回传给模型，不打断操作者；ask 交由人工确认
+- 环境变量前缀式 override，理由记入会话记录；/friction-report 统计规则命中频率
+- 五插件共享一套 shell 解析器（vendored 副本 + CI drift 检查）
 
 ## 适用场景
 
-- 让 Claude Code 代理操作时防止误改生产环境配置
-- 阻止 agent 向 main 等受保护分支提交或推送
-- 拦截读取出工作区之外敏感文件的 grep/sed/cat 命令
-- 识别被管道或后台化掩盖的失败命令退出状态
+- 限制 Claude Code 只在当前工作区内读写文件
+- 阻止 agent 向受保护分支或生产环境执行变更命令
+- 修复命令管道中被吞掉的退出状态
+- 把慢命令自动转入后台以避免会话阻塞
 
 ## 场景标签
 
- · 领域:开发者工具/Agent 安全防护
+`编码 Agent` · 领域:编码与开发
 
 ## 证据(README 行号)
 
+> L3: 🛡️ **Guard rails for Claude Code: five `PreToolUse` guard plugins in one marketplace.**
 > L20: These five plugins are `PreToolUse` hooks that read the command arguments instead.
-> L32: /plugin marketplace add karlkfi/claude-bouncer
+> L204: **Will this slow my session down?** A guard runs once per tool call and answers from the command string plus local
 
 ## 星数曲线
 
@@ -55,4 +56,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-11-18 · 置信度 high · 依据 README sha `4e5ffc9367bc` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-29 · 置信度 high · 依据 README sha `61b6a535e51f` · [字段定义](../../DATASET.md)*

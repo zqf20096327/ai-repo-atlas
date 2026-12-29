@@ -2,9 +2,9 @@
 
 ⭐ 14 · Python · MIT · 推送 2026-12-20 · [GitHub](https://github.com/helgster77/serenecode) · [官网](https://pypi.org/project/serenecode) · 个人维护
 
-**面向 AI 编码助手的可验证开发框架：规范+契约+六级校验流水线**
+**给 Python 开发者的契约式验证框架，捕捉测试漏掉的缺陷**
 
-Python 工具包与工作流，供使用 AI 编码助手的团队约束与核验模型产出的代码：结构化规范（REQ-xxx/INT-xxx）、项目级 SERENECODE.md 编码约定、以 icontract 可执行契约表达输入约束，并通过 MCP 服务器（编辑中）或 CLI（CI/批量）驱动六级校验流水线：L1 AST 结构检查、L2 mypy --strict、L3 pytest 行/分支覆盖（默认 80%）、L4 Hypothesis 生成输入、L5 CrossHair/Z3 反例搜索（有预算限制）、L6 跨模块架构检查。输出定位到文件/行/符号的发现与建议修复。README 明确声明无对比基准、结果非正确性证明、非临床/监管认证。
+SereneCode 是面向 Python 的验证框架：开发者以可执行契约（icontract）或独立参考计算定义预期行为，框架运行测试、用 Hypothesis/CrossHair 生成新输入并搜索违反规则的样例，检查分为 L1-L6 六级（AST 分析、mypy、pytest 覆盖率、属性测试、符号搜索、架构结构）。可通过 pip 安装，提供 CLI 与 MCP 工具，能在编辑器与 CI 中运行同一套检查，并生成 pytest 回归测试文件。
 
 ## 筛选速览
 
@@ -20,25 +20,26 @@ Python 工具包与工作流，供使用 AI 编码助手的团队约束与核验
 
 ## 能力要点
 
-- 六级递进校验流水线（AST/mypy/pytest/Hypothesis/CrossHair/架构分析）
-- MCP 服务器将发现送入编辑循环，CLI 用于 CI 与全树批量运行
-- 契约可执行性检查（如 icontract 对 *args 前置条件不生效的识别）
-- Minimal/Default/Strict 三档预设控制规则与默认校验深度
+- 六级验证体系：AST 规范检查、严格类型检查、测试覆盖率、生成输入契约验证、CrossHair/Z3 反例搜索、跨模块架构检查
+- MCP 工具与文件级检查，可接入编辑器与 CI
+- 将反例保存为 pytest 回归测试，并标记对契约或参考计算的改动
+- weak_postcondition 提示过弱的后置条件，支持参考计算对照
 
 ## 适用场景
 
-- 团队用 AI 助手写代码时核验产出是否符合规范与契约
-- 在 CI 中运行全量校验流水线拦截不合格合并
-- 为编辑器内的编码助手提供即时定位的检查反馈
+- 让编码 agent 的修复经契约验证后再合并
+- 在 CI 中检查哪些需求缺少测试引用
+- 捕捉边界输入（如 1 克包裹）导致的舍入错误
 
 ## 场景标签
 
-`代码审查` · 领域:编码与开发
+ · 领域:软件开发工具/测试验证
 
 ## 证据(README 行号)
 
-> L5: SereneCode turns the question from "did the model ship code?" to "does it match the spec, the types, and the contrac
-> L42: 4. During editing, use the MCP file/function tools for focused findings. Choose L1–L2 for static feedback; executio
+> L11: SereneCode is a verification framework for Python. You define the expected
+> L160: 4. During editing, use the MCP file and function tools for focused findings. Choose L1–L2 for static feedback.
+> L55: For the published package, use `python -m pip install 'serenecode[mcp]'`
 
 ## 星数曲线
 
@@ -54,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-10-31 · 置信度 mid · 依据 README sha `8a0a6a5b4f55` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-29 · 置信度 high · 依据 README sha `4be927278d04` · [字段定义](../../DATASET.md)*

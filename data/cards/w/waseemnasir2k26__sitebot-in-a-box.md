@@ -2,9 +2,9 @@
 
 ⭐ 14 · Python · MIT · 推送 2026-12-24 · [GitHub](https://github.com/waseemnasir2k26/sitebot-in-a-box) · [官网](https://skynetjoe.com) · 个人维护
 
-**指向任一网站即生成只依据该站内容的带来源聊天组件**
+**面向小型企业销售演示的网站本地爬取问答聊天挂件**
 
-自托管的网站问答聊天组件：本地爬取目标网站、生成嵌入并构建检索，组件只依据站内页面回答，附来源链接，站内无答案时明确拒绝。回答分为 full/partial/correction/soft miss/refuse 五类，由基于必需词、意图词与单句覆盖的规则层决定；模型只负责措辞单句完整答案，partial 答案直接引用页面原句。默认离线 mock（哈希嵌入、无 key），可选 Groq/Gemini/Ollama 措辞，支持 fastembed 的 bge-small 嵌入，附评测集结果。
+爬取目标网站并构建本地索引，提供仅基于该站内容作答、附来源链接的聊天挂件；无法回答时明确拒绝。答案分五类（full/partial/correction/soft miss/refuse），默认离线哈希嵌入无需 API key，可用 Groq/Gemini/Ollama 润色单句答案。内置爬虫不执行 JavaScript，不支持 PDF/图片/登录页，定位为自托管演示服务器而非高流量托管服务。
 
 ## 筛选速览
 
@@ -20,25 +20,26 @@
 
 ## 能力要点
 
-- 五类回答规则层：full/partial/correction/soft miss/refuse
-- partial 答案引用页面原句，不将问题发给模型
-- 默认离线 mock 路径：内置哈希嵌入，无需 key 与下载
-- 拒绝拼接式回答：组合声明集要求 0 个 full 答案
+- 仅从站点页面作答并附来源链接，无法回答时明确拒绝
+- 五种答案类型判定：完整/部分/数字纠正/软缺失/拒绝
+- 默认离线哈希嵌入，无需 API key 与模型下载即可跑演示
+- 可选 crawl4ai 爬虫与 Groq/Gemini/Ollama 作为 LLM 后端
 
 ## 适用场景
 
-- 给潜在客户演示基于其自身网站内容的聊天机器人
-- 为自有网站部署只回答站内内容并附来源的问答组件
-- 在离线无 key 环境下快速跑通整条管线 demo
+- 在客户自己的内容上做聊天机器人销售演示
+- 小站主把站点问答索引保留在自己本地磁盘
+- 离线跑内置示例站点验证 RAG 流程
 
 ## 场景标签
 
-`聊天机器人` · 领域:对话与助手
+`聊天机器人` `RAG` · 领域:对话与助手
 
 ## 证据(README 行号)
 
-> L10: **The prospect says "show me a chatbot on my content" and your demo is a generic bot that makes things up. This cra
-> L49: **The keyless mock is a demo.** It picks the best matching sentences from the pages, so its wording is plain. With 
+> L3: sitebot-in-a-box crawls a website and serves a chat widget that answers only from that site's pages, links the sourc
+> L24: **What it does not do:** it has no conversation memory, the built-in crawler does not run JavaScript (use `--crawle
+> L61: **The keyless mock is a demo.** It picks the best matching sentences from the pages, so its wording is plain. With 
 
 ## 星数曲线
 
@@ -54,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-11-02 · 置信度 mid · 依据 README sha `e358353f751f` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-29 · 置信度 mid · 依据 README sha `bbae8a0541fd` · [字段定义](../../DATASET.md)*

@@ -2,9 +2,9 @@
 
 ⭐ 52 · C++ · AGPL-3.0 · 推送 2026-12-27 · [GitHub](https://github.com/Llaminar/llaminar) · [官网](https://llaminar.ai) · 组织维护
 
-**C++ 编写的 LLM 推理引擎，在 CPU/NVIDIA/AMD GPU 上运行 GGUF 模型**
+**C++ 编写的 LLM 推理引擎，在 CPU/GPU/混合硬件上运行 GGUF 模型**
 
-用 C++ 实现的 LLM 推理引擎，支持 x86-64/ARM64 CPU、NVIDIA（CUDA）与 AMD（ROCm）GPU 及混合部署，通过 per-layer megakernel 架构、自有量化 kernel 与 GPU graph 运行 GGUF 模型。给定模型和上下文长度后自动规划硬件布局，支持张量并行、流水线并行、MoE 专家放置与 MTP 投机解码。以 Docker 镜像（GHCR）分发，启动 OpenAI 兼容 HTTP 服务。README 声明项目处于 alpha 阶段。
+用 C++ 编写的 LLM 推理引擎，读取 GGUF 模型与上下文长度后由自动规划器决定硬件布局，提供 OpenAI 兼容 HTTP 服务。支持 x86-64（AVX512-VNNI/AVX2）与 ARM64 CPU、NVIDIA（CUDA）与 AMD（ROCm）GPU 及混合部署，提供张量/流水线并行、MoE expert 放置、MTP 投机解码。通过 Docker 镜像分发（alpha 阶段），发布镜像经 KLD 精度面板与基准测试认证；针对若干旗舰 GGUF 模型家族提供认证配置。
 
 ## 筛选速览
 
@@ -13,23 +13,23 @@
 | AI 角色 | `ai-ecosystem` | LLM/agent 周边工具 |
 | 许可风险 | `viral` | AGPL-3.0 |
 | 部署形态 | `desktop` | 安装包/桌面程序 |
-| 模型依赖 | locked-api |  |
+| 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | `cpu-ok` | |
 | 安装摩擦 | `low` | 无编译、无系统依赖或容器化 |
 | 成熟度 | `idea` | |
 
 ## 能力要点
 
-- 自动规划 CPU/GPU/多卡及混合厂商部署，支持 TP/PP 与 ExpertOverlay
-- 支持 CUDA（sm86/sm_121）与 ROCm（gfx906/gfx1100）及 CPU AVX512/AVX2/NEON 镜像
-- 启动 OpenAI 兼容 HTTP 服务，支持图像输入（vision 检查点）
-- MTP 动态投机解码与 Q8_1 Hadamard KV cache
+- 自动规划器按硬件生成并保存部署计划，支持 TP/PP 与混合 CPU/GPU 放置
+- 提供 OpenAI 兼容 HTTP 服务端，支持图像输入（--mmproj）
+- 覆盖 AVX512-VNNI/AVX2/ARM64(NEON) 三类 CPU 镜像及 CUDA/ROCm GPU
+- 发布镜像附 KLD 精度与吞吐基准测试证书
 
 ## 适用场景
 
-- 在自己的 CPU 或 NVIDIA/AMD GPU 上本地部署 GGUF 模型并提供 API 服务
-- 混合 NVIDIA 与 AMD 显卡的服务器上做多卡推理
-- 在无 GPU 的 Linux 服务器上用 CPU 跑模型
+- 在自有 CPU/GPU（含 AMD ROCm、混合 NVIDIA+AMD）服务器上本地运行 GGUF 模型
+- 以 OpenAI 兼容 API 形式对外提供推理服务
+- 多卡或 CPU+GPU 混合环境下对大模型做并行切分部署
 
 ## 场景标签
 
@@ -38,8 +38,8 @@
 ## 证据(README 行号)
 
 > L3: Llaminar runs large language models on CPUs, NVIDIA GPUs, AMD GPUs, or a mix of
+> L9: Give Llaminar a GGUF model and a context size, and its auto planner chooses how
 > L88: The three steps below start an OpenAI-compatible HTTP server. Run the setup
-> L196:   --name llaminar "$LLAMINAR_IMAGE" serve \
 
 ## 星数曲线
 
@@ -55,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-27 · 置信度 high · 依据 README sha `0a0a07cb2dfc` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-29 · 置信度 high · 依据 README sha `ca789a0bffd6` · [字段定义](../../DATASET.md)*

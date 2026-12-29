@@ -1,16 +1,16 @@
 # PersonalClaw/PersonalClaw
 
-⭐ 14 · Python · MIT · 推送 2026-12-27 · [GitHub](https://github.com/PersonalClaw/PersonalClaw) · [官网](https://personalclaw.dev) · 组织维护
+⭐ 14 · Python · MIT · 推送 2026-12-27 · [GitHub](https://github.com/PersonalClaw/PersonalClaw) · [官网](https://personalclaw.dev) · 个人维护
 
-**自托管单用户 AI agent 平台：聊天、记忆、知识库与自动化**
+**自托管的个人 AI agent 平台：聊天、目标循环、记忆与知识库**
 
-自托管的个人 AI agent 运行环境，聚合多会话工具调用聊天、目标自动循环、分层记忆、知识库摄取（PDF/DOCX/PPTX/HTML）、SKILL.md 技能市场、定时/ webhook 自动化与 MCP 双向连接。所有供应商（模型、搜索、语音、通道）均以可卸载应用形式经 Store 安装，状态集中在本机 ~/.personalclaw。当前为 v0.3.9 pre-1.0，0.x 升级可能破坏兼容且无自动迁移，仅支持单用户，无原生 Windows 安装。
+运行在自己电脑上的单用户个人 AI agent：提供多会话工具调用聊天、确定性监督下的自主目标循环、分层记忆、文档知识库（关键词检索始终可用，向量检索需绑定嵌入提供方）、SKILL.md 技能与应用商店、定时/钩子自动化，以及双向 MCP（可连接外部 MCP 服务器，也可对外暴露六个只读工具）。所有厂商能力均为可移除的应用，状态存于 ~/.personalclaw，核心功能可离线运行。v0.4.7 pre-1.0，声明可能有无迁移的破坏性更新。安装需 uv，模型可接本地 Ollama 或提供方。
 
 ## 筛选速览
 
 | 维度 | 判定 | 备注 |
 |---|---|---|
-| AI 角色 | `ai-ecosystem` | LLM/agent 周边工具 |
+| AI 角色 | `ai-native` | 本体是模型或模型工具 |
 | 许可风险 | `permissive` | MIT |
 | 部署形态 | `self-host` | docker 或自建部署 |
 | 模型依赖 | local-ok | 支持本地模型 |
@@ -20,26 +20,27 @@
 
 ## 能力要点
 
-- 目标自动循环：分类、规划并在可暂停的确定性监督下逐周期执行
-- 分层语义/情景/程序记忆，含纠正后学习与 Obsidian 兼容 vault
-- MCP 双向：可连出任意 MCP 服务器，并对外暴露六个只读工具
-- 权限门控应用平台：quarantine→scan→consent 安装流程与 HMAC 安全日志
+- 自主目标循环：目标分类、逐周期规划执行，可暂停/干预的确定性监督器
+- 分层语义+情景+程序化记忆，支持从纠正中学习与 Obsidian 兼容笔记库
+- 双向 MCP：连接外部 MCP 服务器，并对外暴露六个只读工具
+- 权限门控应用平台：隔离→扫描→同意生命周期，执行点强制安全控制
 
 ## 适用场景
 
-- 把个人任务交给 agent 自主循环推进
-- 在本机构建带引用的知识库问答
-- 通过 cron/webhook 让 agent 监听通道并起草回复
+- 在本机运行一个可长期记忆、可执行定时任务的个人助手
+- 让 agent 在监督下自主完成较长的目标任务
+- 把个人文档建为知识库并在聊天中带引用检索
+- 通过 MCP 把 agent 接入编辑器助手或外部工具服务器
 
 ## 场景标签
 
-`AI 助手` `RAG` `文档问答` · 领域:对话与助手
+`AI 助手` `Agent 记忆` `知识库管理` `RAG` · 领域:Agent 开发
 
 ## 证据(README 行号)
 
-> L5: **Your self-hosted personal AI agent — an agentic operating system for one person.**
-> L61: PersonalClaw runs AI agents that accomplish *your* work with a rich, user-assembled set
-> L63: runtimes — is a **removable app**, so nothing ties you to a single LLM vendor or service.
+> L5: A personal AI agent that runs on your own computer. It chats, remembers, works through longer goals and runs schedul
+> L44: ### 🗣️ Agentic chat
+> L128: |**MCP — both directions**|PersonalClaw **connects out to any MCP server** you configure in `~/.personalclaw/mcp.j
 
 ## 星数曲线
 
@@ -55,4 +56,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-11-20 · 置信度 high · 依据 README sha `9ac57634eb03` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-29 · 置信度 mid · 依据 README sha `8c561b05ef02` · [字段定义](../../DATASET.md)*

@@ -2,9 +2,9 @@
 
 ⭐ 14 · Python · MIT · 推送 2026-12-27 · [GitHub](https://github.com/mlnjsh/ai-research-radar) · 个人维护
 
-**自更新的 arXiv AI 论文追踪器，每 6 小时自动汇总分类**
+**自更新的 AI 论文追踪雷达：自动抓取并摘要 arXiv 新论文**
 
-由 GitHub Actions 驱动的论文追踪仓库：定时抓取 arXiv 多个类别（cs.AI、cs.LG、cs.CL、cs.CV 等）的新论文，自动分类并更新 README，生成趋势主题（近 7 日）、每周摘要（周一 00:00 UTC 生成）与启动以来统计。用户可 fork 仓库、配置 scripts/config.py 中的类别与优先关键词、可选添加 OPENAI_API_KEY 以启用 AI 摘要，并手动或自动触发 scan.yml 工作流。面向需要跟进 AI 研究动态的科研人员与开发者。
+基于 GitHub Actions 的 arXiv 论文追踪项目：每 6 小时自动抓取 cs.AI/cs.LG/cs.CL/cs.CV 等类目的新论文，自动摘要并按机器学习、LLM 与 Agent、计算机视觉、RAG 等主题分类写入 README，同时生成 24 小时趋势话题与每周一发布的周报。面向希望跟进 AI 研究动态的用户；可通过 fork 仓库、配置 Secrets（可选 AI 摘要）与编辑 config.py 自定义追踪类目、关键词和更新频率。
 
 ## 筛选速览
 
@@ -20,16 +20,16 @@
 
 ## 能力要点
 
-- GitHub Actions 每 6 小时自动抓取、汇总并更新论文列表
-- 按 8 个 arXiv 类别分类展示，支持自定义优先关键词
-- 自动生成趋势主题与每周摘要（200 篇/周量级扫描）
-- 可 fork 后自定义类别、关键词与更新频率
+- GitHub Actions 每 6 小时自动抓取、摘要并分类 arXiv 新论文
+- 生成 24 小时趋势话题与每周一自动生成的 Weekly Digest
+- 支持自定义 arXiv 类目、优先关键词、每类论文数与更新频率
+- 可选配置 OPENAI_API_KEY 启用 AI 摘要
 
 ## 适用场景
 
-- 我每天想快速浏览 arXiv 最新 AI 论文而不手动刷列表
-- 我想按自己的研究方向定制论文追踪类别与关键词
-- 我想每周收到一次所在领域的论文摘要
+- 每天了解 arXiv 上新发布的 AI 论文
+- 按自定义关键词追踪自己研究方向的论文
+- 每周查看 AI 研究趋势汇总
 
 ## 场景标签
 
@@ -37,8 +37,9 @@
 
 ## 证据(README 行号)
 
-> L10: **This README updates itself every 6 hours with the latest AI research papers from arXiv.**
+> L3: ### *Self-Updating AI Paper Tracker — Powered by GitHub Actions*
 > L12: No manual curation needed. GitHub Actions fetches, summarizes, and categorizes new papers automatically.
+> L25: ## 📰 Today's Papers
 
 ## 星数曲线
 
@@ -54,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-11-01 · 置信度 high · 依据 README sha `88f8c46d67cb` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-29 · 置信度 high · 依据 README sha `4219933c704b` · [字段定义](../../DATASET.md)*

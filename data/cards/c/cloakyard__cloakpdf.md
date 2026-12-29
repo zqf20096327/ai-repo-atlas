@@ -1,10 +1,10 @@
 # cloakyard/cloakpdf
 
-⭐ 16 · TypeScript · MIT · 推送 2026-12-22 · [GitHub](https://github.com/cloakyard/cloakpdf) · [官网](https://pdf.cloakyard.com) · 个人维护
+⭐ 16 · TypeScript · MIT · 推送 2026-12-22 · [GitHub](https://github.com/cloakyard/cloakpdf) · [官网](https://pdf.cloakyard.com) · 组织维护
 
-**完全在浏览器本地运行的隐私优先 PDF 编辑工具箱**
+**浏览器本地运行的隐私 PDF 工具箱，含文档问答 AI**
 
-纯客户端 Web/PDF 工具：单文档画布编辑器含 22 个编辑工具，覆盖批注签名、页面整理、涂黑脱敏、水印编号、OCR 等，另有合并转换、加密签证书、双文档对比等 7 个独立工具。隐私机制为无上传、无服务器、无追踪，PWA 可离线。AI 部分为 Ask your PDF：基于 Transformers.js 与 LangGraph 在浏览器内运行 RAG 问答，模型权重从 Hugging Face 下载一次后离线可用，无需 API key。技术栈 React 19 + TypeScript + Vite+。
+完全在浏览器端处理 PDF 的编辑与工具集，文件不上传服务器：单文档提供 Photoshop 式画布编辑器，含 22 个工具（标注签名、页面操作、涂抹加密、水印页码等）与 7 个独立工具（合并、转换、加密、证书签名、对比）。AI 部分为 Ask your PDF：在浏览器内运行检索增强问答管线，模型权重从 Hugging Face 下载一次后缓存、可离线，无需 API key。以 PWA 形式提供，支持部署到 Cloudflare Workers。
 
 ## 筛选速览
 
@@ -20,27 +20,26 @@
 
 ## 能力要点
 
-- 22 个编辑工具 + 7 个独立工具，覆盖批注、脱敏、OCR、Bates 编号等
-- 纯客户端运行：无上传、无服务器、无追踪，PWA 离线可用
-- Ask your PDF：浏览器内 RAG 问答，模型下载一次后离线运行，无需 API key
-- 压力感应手写签名（Apple Pencil/Wacom/S-Pen）与 ⌘K 命令面板
+- 22 个编辑器工具与 7 个独立工具覆盖标注、加密、合并、签名等
+- Ask your PDF 在浏览器内运行完整 RAG 问答管线，无需 API key 或服务器
+- 模型权重首次下载后缓存，可离线使用
+- 可安装 PWA，缓存工具离线可用
 
 ## 适用场景
 
-- 处理含敏感信息的 PDF 且不希望文件离开设备
-- 填写、签名并批注打印表单或合同
-- 涂黑脱敏、清理隐藏数据与元数据后交付文档
-- 离线向 PDF 文档提问获取回答
+- 不上传文件地编辑、签名、加密敏感 PDF
+- 离线向本地文档提问并检索答案
+- 合并多格式图片生成 PDF
 
 ## 场景标签
 
-`OCR` `文档问答` · 领域:知识与检索
+`文档问答` · 领域:知识与检索
 
 ## 证据(README 行号)
 
-> L14: Drop a PDF and it opens in a single, canvas-based **editor** — a Photoshop-like workspace for one document at a tim
-> L29: - **🤖 On-device AI** — _Ask your PDF_: chat with a document using a small model that runs entirely in your browser,
-> L33: Everything runs client-side — there is no server to upload to. No accounts, no analytics, no tracking. It's an inst
+> L15: A private PDF editor and toolkit that processes documents in your browser. Open a PDF to edit, annotate, redact and
+> L34: - **🤖 On-device AI** — _Ask your PDF_: chat with a document using a small model that runs entirely in your browser,
+> L51: **Ask your PDF** runs a full retrieval-augmented Q&A pipeline in the browser — the model weights download once from
 
 ## 星数曲线
 
@@ -56,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-10-30 · 置信度 mid · 依据 README sha `f504facc91b1` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-29 · 置信度 mid · 依据 README sha `5daf5ac3dc96` · [字段定义](../../DATASET.md)*

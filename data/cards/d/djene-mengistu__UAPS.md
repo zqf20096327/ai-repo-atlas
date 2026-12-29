@@ -2,9 +2,9 @@
 
 ⭐ 14 · Python · MIT · 推送 2026-11-23 · [GitHub](https://github.com/djene-mengistu/UAPS) · 个人维护
 
-**半监督缺陷分割研究代码：不确定性引导伪标签训练**
+**半监督工业缺陷分割的研究代码库：不确定性引导的伪标签训练**
 
-论文《Uncertainty-aware and dynamically-mixed pseudo-labels for semi-supervised defect segmentation》(Computers in Industry) 的官方实现。方法：基于共享编码器与多解码器，对编码器输出施加扰动生成多路预测，随机权重动态混合生成伪标签，以解码器预测与平均预测的 KL 距离作为不确定性，引导伪标签监督与一致性正则。支持 NEU-Seg、DAGM、MTiles、KolektorSDD2 四个数据集，提供各对比网络的训练与测试脚本，基线架构为 U-Net 加扰动模块。
+论文《Computers in Industry》(2023) 的官方实现：用共享编码器加多解码器结构，对编码器特征施加不同扰动得到多路预测，经动态混合生成未标注样本的伪标签，并以 KL 散度估计预测分歧作为不确定性信号指导监督与正则化。面向需要像素级标注但标注成本高的工业缺陷分割场景，在 NEU-Seg、DAGM、Magnetic Tiles、KolektorSDD2 四个公开数据集上评估。训练通过各数据集目录下的脚本配置，评估使用测试 notebook；README 未提供环境版本、预处理命令与 checkpoint 下载链接。
 
 ## 筛选速览
 
@@ -20,26 +20,26 @@
 
 ## 能力要点
 
-- 多解码器动态混合预测生成伪标签
-- KL 距离不确定性估计引导训练与正则
-- 覆盖 4 个公开缺陷分割数据集与多个对比方法实现
-- 基线为 U-Net 加扰动模块
+- 多解码器预测的随机权重动态混合生成伪标签
+- KL 散度估计预测分歧作为不确定性信号
+- 基于 U-Net 的共享编码器加特征扰动模块
+- 在 NEU-Seg、DAGM、Magnetic Tiles、KolektorSDD2 上验证
 
 ## 适用场景
 
-- 复现论文的半监督缺陷分割实验
-- 在钢材/磁瓦等工业缺陷数据上训练分割模型
-- 作为伪标签不确定性估计方法的参考实现
+- 在少量标注图像下训练钢材表面缺陷分割模型
+- 复现论文的半监督分割实验与消融分析
+- 对工业光学检测图像生成伪标签并评估不确定性图
 
 ## 场景标签
 
-`目标检测` · 领域:感知与多模态
+`目标检测` `科研工具` · 领域:学习与行业
 
 ## 证据(README 行号)
 
-> L1: # Uncertainty-aware and Dynamically-mixed Pseudo-labels for Semi-supervised Defect Segmentation (UAPS)
-> L3: In this study, we propose a novel uncertainty-aware pseudo labels, which are generated from dynamically mixed predic
-> L26: **Fig. 2:** Illustration of the overall framework of the UAPS using the unlabeled samples. We apply various perturb
+> L1: # UAPS: Uncertainty-Aware and Dynamically-Mixed Pseudo-Labels for Semi-Supervised Defect Segmentation
+> L15: UAPS employs a **shared encoder with multiple decoders**. Different perturbations of the encoder features produce d
+> L24: - **Experimental validation:** evaluates the method on NEU-Seg, DAGM, Magnetic Tiles, and KolektorSDD2, with ablati
 
 ## 星数曲线
 
@@ -55,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-10-31 · 置信度 high · 依据 README sha `3f90a5df4621` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-29 · 置信度 high · 依据 README sha `ac5d0535e67f` · [字段定义](../../DATASET.md)*

@@ -2,9 +2,9 @@
 
 ⭐ 15 · Python · MIT · 推送 2026-12-17 · [GitHub](https://github.com/LucasAlvarezS/soou) · 个人维护
 
-**给 AI agent 的本地第二大脑，附任务分类与编排**
+**为 AI agent 提供本地 Markdown 记忆库与任务编排**
 
-本地运行的 agent 上下文与编排工具，分两部分：大脑从磁盘收割 agent 会话记录，将转录蒸馏为相互链接的 Markdown 笔记，并通过 MCP server 在 agent 回答前提供上下文；harness 将任务按复杂度与风险分类为 trivial/contextual/complex 等级别，按成本路由到合适的 agent 与模型，写入操作在独立 git worktree 分支上执行且不自动合并。纯 Markdown 为源，仅用 Python 标准库，不绑定任何 AI 供应商；自动收割目前仅支持 Claude Code 与 Codex 两种客户端的转录格式。
+soou 由两部分组成：大脑从磁盘收割 agent 会话记录，蒸馏为互链的 Markdown 概念笔记并构成图谱，通过 MCP 服务器（JSON-RPC 2.0/stdio）在 agent 回答前提供上下文；harness 按复杂度与风险对任务分类，按成本路由到合适的 agent 与模型，在独立 git worktree/branch 上运行写入任务并向 agent 回传失败测试。笔记带来源与验证状态字段，替换链保留历史，冲突双列不静默取舍。零第三方依赖，本地运行，不绑定任何供应商。
 
 ## 筛选速览
 
@@ -20,16 +20,16 @@
 
 ## 能力要点
 
-- 通过 stdio 上的 JSON-RPC 2.0 提供 brain_recall/brain_query 等 MCP 工具
-- 两级蒸馏：Level A 无 AI 的确定性摘要与自动链接，Level B 调用可用写作 agent 做概念综合
-- 笔记带来源与有效性字段（supersedes 链、sin_verificar 等验证状态）
-- 四种接入方式：内置类型、15 种 CLI recipe、任意二进制、OpenAI 兼容 HTTP API
+- 会话蒸馏为互链 Markdown 笔记，wiki/ 目录为唯一事实源，soou.db 仅可重建索引
+- MCP 工具集：recall/query/note_write/capture/health/orchestrate
+- 按 trivial/contextual/complex/high-risk 分类路由任务到不同 agent 与模型
+- 写入在独立 git worktree/branch，基于起始 commit 校验，绝不自动合并
 
 ## 适用场景
 
-- 让多个 agent 会话之间共享积累的项目上下文
-- 按任务复杂度把简单活路由给低成本模型、复杂活给前沿模型
-- 约束 agent 写操作在独立分支上并保留验证状态标记
+- 让多个 AI 编码 agent 共享并延续跨会话的项目上下文
+- 按任务复杂度自动选择便宜或高阶的 agent/模型以控制成本
+- 对高风险 agent 写操作加分支隔离与验证门禁
 
 ## 场景标签
 
@@ -37,9 +37,9 @@
 
 ## 证据(README 行号)
 
-> L38: soou is a **brain** and a **harness**, and neither works well alone.
-> L115: The server speaks JSON-RPC 2.0 over `stdio`, written by hand on the standard
-> L182: soou belongs to no AI provider. It is the layer between you and whichever agents
+> L44: |Serves them over MCP before the agent answers|Runs writes on a separate git worktree and branch|
+> L116: The server speaks JSON-RPC 2.0 over `stdio`, written by hand on the standard
+> L199: soou belongs to no AI provider. It is the layer between you and whichever agents
 
 ## 星数曲线
 
@@ -55,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-11-20 · 置信度 mid · 依据 README sha `6535bc32de50` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-29 · 置信度 mid · 依据 README sha `9eced7e3fe1c` · [字段定义](../../DATASET.md)*

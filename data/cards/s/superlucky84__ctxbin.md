@@ -2,9 +2,9 @@
 
 ⭐ 14 · JavaScript · MIT · 推送 2026-12-23 · [GitHub](https://github.com/superlucky84/ctxbin) · [官网](https://superlucky84.github.io/ctxbin/) · 个人维护
 
-**用 Upstash Redis 存取 AI agent 上下文/技能/规则的 CLI**
+**CLI 工具：为 AI 编码 agent 存取复用项目上下文与技能**
 
-TypeScript 编写的命令行工具，把分支级上下文（ctx）、agent 角色与 skill 存入 Upstash Redis 哈希，供多个 AI 编码 agent 在同一仓库/分支间做交接；在 git 仓库内自动按仓库+分支推断键名。skill 支持纯文本、tar.gz+Base64 目录包（skillpack）和 GitHub 目录引用（skillref）三种形式；sync 命令可将远端技能与 agent 安装到本地 Claude Code 或 Codex，支持 dry-run 预览、prune 清理、原子性替换与回滚，并带 backup/restore 的 JSON 导出导入。硬性前提：需自建 Upstash Redis 数据库并配置 REST URL/token。通过 npx 免安装运行或 pnpm 全局安装。
+ctxbin 是一个 Node.js CLI，将分支级上下文、agent 规则与技能以 Markdown/skillpack/skillref 形式存入 Upstash Redis 哈希，供同一仓库分支上的多个 AI agent 交接复用。通过 `ctx save/load`、`agent save/load`、`skill save/load` 等子命令操作，键名可在 git 仓库内按分支自动推断；`sync` 与 `agents install` 可将远程技能与 agent 安装到本地 Claude Code、Codex、Antigravity 的技能目录，支持 dry-run 预览、选择器、prune 与回滚。运行前提是必须创建 Upstash Redis 数据库并配置 REST URL/token。
 
 ## 筛选速览
 
@@ -20,16 +20,16 @@ TypeScript 编写的命令行工具，把分支级上下文（ctx）、agent 角
 
 ## 能力要点
 
-- 分支作用域 ctx 键，git 仓库内自动推断
-- skill 三种存储形式：字符串 / skillpack 目录包 / skillref GitHub 引用
-- sync 将远端技能与 agent 安装到 Claude Code 与 Codex，含 dry-run、prune、回滚与安装跟踪（.ctxbin-sync.json）
-- backup/restore 导出全部 skill/agent 键值到版本化 JSON（不含凭据）
+- 基于 git 分支自动推断上下文键，支持 ctx/agent/skill 三类存储
+- sync 将远程技能与 agent 安装到 Claude Code/Codex/Antigravity 本地目录
+- skillpack（tar.gz+Base64）与 skillref（GitHub 目录引用）两种技能打包方式
+- 安装前 dry-run 校验、目标目录锁与失败回滚
 
 ## 适用场景
 
-- 多个 AI agent 在同一仓库/分支间交接工作时保存与加载上下文
-- 把团队共享的技能与 agent 规则集中存储并安装到本地 Claude Code/Codex
-- 对已安装的远端技能做备份与恢复
+- 多个 AI agent 在同一仓库分支间交接工作上下文
+- 把团队沉淀的技能和 agent 规则分发安装到本地 Claude Code/Codex
+- 保存和加载可复用的提示词与工作流
 
 ## 场景标签
 
@@ -39,6 +39,7 @@ TypeScript 编写的命令行工具，把分支级上下文（ctx）、agent 角
 
 > L3: Minimal, deterministic CLI to save and load **context**, **agents**, and **skills** in Upstash Redis hashes,
 > L5: It is designed for fast handoff between AI agents working on the same repo/branch,
+> L14: > ⚠️ **Prerequisite:** ctxbin requires Upstash Redis for storage.
 
 ## 星数曲线
 
@@ -54,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-10-31 · 置信度 high · 依据 README sha `bae31b5ad86b` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-29 · 置信度 high · 依据 README sha `69969c0e9755` · [字段定义](../../DATASET.md)*

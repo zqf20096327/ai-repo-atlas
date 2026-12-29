@@ -2,9 +2,9 @@
 
 ⭐ 15 · Python · NOASSERTION · 推送 2026-12-27 · [GitHub](https://github.com/MoriTranslates/rpgmaker-translator) · [官网](https://github.com/MoriTranslates/rpgmaker-translator/releases/latest) · 个人维护
 
-**用本地或云端 LLM 翻译 RPG Maker 等引擎日文游戏的桌面工具**
+**用本地或云端 LLM 翻译 RPG Maker 等日文游戏的 GUI 工具**
 
-GUI 桌面应用，支持 11 种游戏引擎（RPG Maker MV/MZ/VX Ace/2000/2003、Wolf RPG、Ren'Py、TyranoScript、SRPG Studio、Kirikiri、Crowd）的自动翻译，打开游戏文件夹即自动检测引擎。提供本地 LLM（Ollama）与云端 API 两条路径；核心机制包括代词性别系统、双层词汇表、按事件分组翻译、翻译记忆去重、每 25 条自动存档与断点续翻。Windows 提供免 Python 的 zip 包，其他平台需从源码运行。
+PyQt6 桌面应用：打开游戏文件夹即自动检测 11 种引擎（RPG Maker 全系、Wolf RPG、Ren'Py、TyranoScript、SRPG Studio、Kirikiri、Crowd），批量将日文文本翻译为可玩的本地化版本。支持本地 LLM（Ollama 运行 Sugoi/Qwen）或实验性云端 API；核心机制包括事件分组翻译与上下文历史、双层术语表、代词性别系统、翻译记忆去重、每 25 条自动存档与断点续翻，并可一键生成可在 RPG Maker 编辑器中 QA 的工作区。Windows 提供免 Python 的 zip 包；Linux/macOS 仅可从源码运行。
 
 ## 筛选速览
 
@@ -20,20 +20,21 @@ GUI 桌面应用，支持 11 种游戏引擎（RPG Maker MV/MZ/VX Ace/2000/2003�
 
 ## 能力要点
 
-- 支持 11 种引擎，打开文件夹自动检测
-- 代词性别系统与双层词汇表保证译名与人称一致
-- 翻译记忆去重与每 25 条自动存档、断点续翻
-- 一键在 RPG Maker 可视化编辑器中 QA 与试玩译文
+- 11 种游戏引擎自动检测，事件分组翻译并按发言者维护代词一致
+- 双层术语表：DB 译文自动入表，术语全篇保持一致
+- 本地 Ollama 运行 Sugoi/Qwen，数据不出本机；云端 API 实时统计 token 与美元成本
+- 按 GPU 显存（8/12/16GB+）给出模型拉取建议
 
 ## 适用场景
 
-- 把日文 RPG Maker 游戏批量翻译成可玩的中文/英文版本
-- 无 GPU 时用云端 API 按量付费翻译游戏文本
-- 译后在 RPG Maker 编辑器里校对并试玩
+- 把日文 RPG Maker 游戏翻译成中文/英文并获得可玩版本
+- 在无 GPU 的机器上用云端 API 批量翻译游戏文本
+- 在 RPG Maker 可视化编辑器中对译文进行 QA 与试玩
+- 术语表方式保持道具/技能名全篇译名统一
 
 ## 场景标签
 
- · 领域:游戏工具/机器翻译
+ · 领域:游戏/本地化工具
 
 ## 证据(README 行号)
 
@@ -55,4 +56,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-11-18 · 置信度 mid · 依据 README sha `208ccb29f355` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-29 · 置信度 mid · 依据 README sha `259be63765d3` · [字段定义](../../DATASET.md)*

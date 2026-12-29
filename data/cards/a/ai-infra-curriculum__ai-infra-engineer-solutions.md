@@ -2,9 +2,9 @@
 
 ⭐ 14 · Python · MIT · 推送 2026-12-05 · [GitHub](https://github.com/ai-infra-curriculum/ai-infra-engineer-solutions) · 组织维护
 
-**AI 基础设施工程师课程的 119 个项目参考答案仓库**
+**AI 基础设施工程师课程的参考解答集：119 道练习完整实现**
 
-AI Career Curriculum 生态中 Engineer 轨道的解决方案仓库：为 10 个模块（云计算、容器化、Kubernetes、MLOps、GPU、LLM 基础设施等）共 119 个练习提供可运行的参考实现，含完整代码、分步指南、Docker/Kubernetes 配置、测试套件与 Prometheus/Grafana 监控。面向自学者对照实现、讲师用作教材、招聘方用作技术评估基线。前置要求 Python 3.11+、Docker 24.0+、Kubernetes 集群。
+配套 AI 基础设施工程师学习路径的开源解答仓库，覆盖 10 个模块（mod-101 至 mod-110）共 119 道练习的完整参考实现，附分步指南、架构文档、Docker/Kubernetes 配置、测试套件、监控设置与 CI/CD 流水线。项目涉及模型服务、MLOps 流水线、LLM 部署平台等主题。供自学者对照实现、讲师作教学参考、招聘方作技术评估基线。MIT 许可，由 VeriSwarm.ai 维护。
 
 ## 筛选速览
 
@@ -20,16 +20,16 @@ AI Career Curriculum 生态中 Engineer 轨道的解决方案仓库：为 10 个
 
 ## 能力要点
 
-- 119 个练习 100% 覆盖参考解决方案（10 个模块）
-- 每个项目含 Docker 多阶段构建、Kubernetes 清单与 CI/CD 管道
-- 模块级 SOLUTION.md 设计理由文档与常见错误说明
-- CI 含 kubectl dry-run、terraform validate 等运行时校验门
+- 119 道练习全部提供参考解答，含工作代码/配置/清单
+- 每个项目附分步指南、架构文档与故障排查指南
+- 附 265+ 测验题与 100+ 工具版本说明、职业进阶指南
+- CI 含运行时校验门（kubectl dry-run、terraform validate）
 
 ## 适用场景
 
-- 自学者实现项目后对照参考答案与分步讲解
-- 讲师用作课程材料与演示范例
-- 招聘方将项目作为候选人技术评估基线
+- 自学 AI 基础设施后对照参考实现查漏补缺
+- 讲师将项目与解答用作课程材料与演示
+- 招聘经理以这些解答作为技术评估基线
 
 ## 场景标签
 
@@ -55,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-11-01 · 置信度 high · 依据 README sha `f49abab6a4c1` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-29 · 置信度 high · 依据 README sha `674b326d43f9` · [字段定义](../../DATASET.md)*

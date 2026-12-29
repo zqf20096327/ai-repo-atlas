@@ -2,9 +2,9 @@
 
 ⭐ 15 · HTML · MIT · 推送 2026-12-13 · [GitHub](https://github.com/Ganatra-Ruchir/skyrecon) · [官网](https://skyrecon-neon.vercel.app) · 个人维护
 
-**威胁情报与检测平台：加密库上做 IOC 提取、规则检测与异常发现**
+**给安全分析师与蓝队的威胁检测与 IOC 分析面板**
 
-面向安全分析师和蓝队的 Python(FastAPI)+React 威胁检测平台。从粘贴的威胁报告中提取 IOC（去重、剔除内网/文档段等误杀源），按 30 天半衰期做置信度衰减与富化评分，每步调整附解释语句；检测侧提供手写递归下降解析的规则表达式语言（无 eval/exec），以及 Isolation Forest（可选）/纯 Python z-score 的异常模型。数据库采用 AES-256-GCM 信封加密、哈希链审计日志、盲索引，并有测试验证磁盘文件不可恢复明文。支持 STIX 2.1/MISP/CSV 导出与 MITRE ATT&CK 映射。限制：单写者、限流器与异常模型持有进程内状态，横向扩展需先迁移限流到 Redis。
+Python (FastAPI) + React 的混合应用：粘贴威胁报告后提取并过滤 IOC（IPv4/域名/URL/哈希/邮箱/CVE），按来源信任度与 30 天半衰期计算置信度，用可读的规则表达式语言加 Isolation Forest 异常模型监控遥测数据。核心卖点是安全工程本身：字段级 AES-256-GCM 信封加密、盲索引、密钥轮换、Argon2id 密码、TOTP MFA、哈希链审计日志，并以读取原始数据库字节的测试证明加密有效。支持 STIX 2.1/MISP/CSV 导出与 MITRE ATT&CK 映射；单进程限流与异常模型状态是已声明的扩展限制。
 
 ## 筛选速览
 
@@ -20,17 +20,17 @@
 
 ## 能力要点
 
-- IOC 提取含去重与 RFC1918/CGN/文档段等排除逻辑
-- 检测规则经递归下降解析器执行，规则字符串无代码执行路径
-- Isolation Forest 或纯 Python z-score 异常模型捕获规则外事件
-- AES-256-GCM 信封加密 + 哈希链审计日志 + 密钥轮换，测试验证静态数据不可恢复
+- IOC 提取含 Refang、重叠去重与 RFC1918 等误报范围过滤
+- 置信度按来源信任封顶并随 30 天半衰期衰减
+- 规则表达式语言为手写解析器，无 eval/exec 路径
+- 字段级 AES-256-GCM 加密、盲索引与哈希链审计
 
 ## 适用场景
 
-- 粘贴威胁报告自动提取、评分并管理 IOC
-- 接入遥测事件，用可读规则与异常模型产生带解释的告警
-- 以 STIX/MISP/CSV 格式导出指标供其他安全工具使用
-- 隔离环境（air-gapped）下用单文件控制台离线分析报告
+- 从威胁报告中提取 IOC 并监控遥测命中
+- 对无规则可描述的流量异常（如大额外传）做检测
+- 在加密与审计合规要求下存储威胁情报数据
+- 将指标导出为 STIX/MISP 供既有情报流程使用
 
 ## 场景标签
 
@@ -38,9 +38,9 @@
 
 ## 证据(README 行号)
 
-> L58: **An anomaly model for what the rules miss.** Isolation Forest when scikit-learn is installed, a
-> L59: pure-Python z-score baseline when it is not, over six features of every event. In the seeded demo it
 > L32: You paste a threat report. SkyRecon pulls the indicators out of it, throws away the ones that would
+> L58: **An anomaly model for what the rules miss.** Isolation Forest when scikit-learn is installed, a
+> L70: **MITRE ATT&CK mapping and real export formats.** Alerts carry technique IDs, the overview shows
 
 ## 星数曲线
 
@@ -56,4 +56,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-10-31 · 置信度 mid · 依据 README sha `da6c2cad1c05` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-29 · 置信度 mid · 依据 README sha `5549688d6dec` · [字段定义](../../DATASET.md)*

@@ -1,16 +1,16 @@
 # OJamals/fi
 
-⭐ 15 · TypeScript · MIT · 推送 2026-12-27 · [GitHub](https://github.com/OJamals/fi) · [官网](https://github.com/OJamals/fi) · 组织维护
+⭐ 15 · TypeScript · MIT · 推送 2026-12-27 · [GitHub](https://github.com/OJamals/fi) · [官网](https://github.com/OJamals/fi) · 个人维护
 
-**将现有 AI 订阅账号接入一个开源编码工作区**
+**开发者用订阅账号驱动编码 agent 的跨平台桌面工作区**
 
-开源编码应用：将用户已有的 AI 订阅账号（Claude、ChatGPT/Codex、Grok、GitHub Copilot、Cursor 等）统一登录接入，在对话中逐条选择模型。内置编码 agent（文件工具、终端、规划、子 agent、持久会话），每个变更可审查与回滚，任务在受管 Git worktree 中隔离运行。支持 MCP 服务器与插件导入、内置网页搜索与图像生成。提供 macOS/Windows/Linux 桌面安装包，浏览器应用与 headless CLI 从源码运行。
+开源编码应用（macOS/Windows/Linux，Electron），核心功能是在同一会话中切换多个 AI 订阅账号下的模型，并让 agent 在代码、桌面应用与浏览器中执行任务。机制包括 Cordis agent harness（按任务动态组装工具与技能指令）、本地项目记忆检索（限额注入摘录）、Agent Teams 与自动化任务、插件系统（可导入 Claude Code/Codex 插件目录）、原生 Computer Use 与 Chrome 连接器。安装提供安装包或 Node.js/pnpm 源码构建。
 
 ## 筛选速览
 
 | 维度 | 判定 | 备注 |
 |---|---|---|
-| AI 角色 | `ai-native` | 本体是模型或模型工具 |
+| AI 角色 | `ai-ecosystem` | LLM/agent 周边工具 |
 | 许可风险 | `permissive` | MIT |
 | 部署形态 | `library` | 以包/库形式分发 |
 | 模型依赖 | local-ok | 支持本地模型 |
@@ -20,26 +20,27 @@
 
 ## 能力要点
 
-- 多个订阅账号统一登录，按对话选择模型，另支持 API key 与自定义端点
-- 完整编码 agent：文件工具、终端、规划、子 agent、持久会话
-- 变更审查与回滚，任务在受管 Git worktree 隔离运行
-- MCP/插件扩展，可导入 Claude Code 与 Codex 配置
+- 同一会话切换 Claude、ChatGPT、Grok、Copilot 等订阅模型
+- 本地运行的项目记忆检索，摘录注入上限 909 UTF-8 字节
+- 插件浏览/安装：Claude、Codex 与 fi 目录的技能、MCP server、hook
+- 原生 Computer Use 与 Chrome 3.0 连接器，附基准数据
 
 ## 适用场景
 
-- 在一个应用里切换使用已订阅的多家 AI 编码服务
-- 让编码 agent 在隔离 worktree 中执行任务并逐条审查文件变更
-- 通过 MCP 服务器和插件扩展工作区能力
+- 在多个 AI 订阅之间复用同一编码会话切换模型
+- 让 agent 跨桌面应用和 Chrome 标签页执行操作
+- 跨会话复用项目决策记忆
+- 导入并统一管理 Claude Code/Codex 插件
 
 ## 场景标签
 
-`编码 Agent` · 领域:编码与开发
+`编码 Agent` `GUI 自动化` · 领域:效率与自动化
 
 ## 证据(README 行号)
 
-> L5: Sign in with the AI plans you already have (Claude, ChatGPT/Codex, Grok, GitHub Copilot, Cursor, and more) and choos
-> L18: - **A full coding agent.** File tools, terminals, planning, subagents, and persistent conversations in your own pro
-> L24: - **Desktop, web, or CLI.** Desktop apps for macOS, Windows, and Linux with automatic updates; the browser app and 
+> L5: fi is an open-source coding app for macOS, Windows, and Linux. Switch models in the same chat and let agents work ac
+> L36: The Cordis agent harness combines your enabled tools and skills in one Automatic preset for Desktop and Web. You ch
+> L109: ## Supported providers
 
 ## 星数曲线
 
@@ -55,4 +56,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-11-21 · 置信度 high · 依据 README sha `d3efb6234b9a` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-29 · 置信度 mid · 依据 README sha `e23ddc690c4d` · [字段定义](../../DATASET.md)*

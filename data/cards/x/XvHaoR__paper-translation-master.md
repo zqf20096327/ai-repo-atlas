@@ -2,9 +2,9 @@
 
 ⭐ 15 · Python · AGPL-3.0 · 推送 2026-12-13 · [GitHub](https://github.com/XvHaoR/paper-translation-master) · 个人维护 · 中文 README
 
-**Zotero 论文阅读插件：OCR 识别与大模型翻译段落对照**
+**给 Zotero 用户提供 PDF 论文识别、翻译与双语对照阅读**
 
-以 Zotero 插件形式提供的论文阅读与翻译工具：解析 PDF 并支持本地 PaddleOCR-VL、RapidOCR、云端飞桨 OCR 三种识别方案，用户可编辑识别结果，并按需通过 OpenAI 兼容接口调用大模型做逐段双语翻译。识别结果与译文作为 Zotero 附件保存，可离线打开。融合预览版 0.7.1 将三种方案合并到单个插件，完整发布包面向 Windows x64，提供 GPU/CPU 一键安装方案。
+一个 Zotero 插件，将论文 PDF 解析为逐段原文与译文的双语对照视图，识别结果与译文作为 Zotero 附件保存。OCR 侧支持 PaddleOCR-VL 1.8（本地或飞桨云端）、RapidOCR 与 MinerU 自部署；翻译侧读取用户自行配置的兼容接口，支持 Chat Completions 与 OpenAI Responses API，可自定义术语与文风。识别块可校正排序与类型并按需补译，结果可导出 HTML、Markdown 与 Excel。Windows 与 Apple 芯片 macOS 提供完整安装包，本地 GPU OCR 需 NVIDIA 独显。
 
 ## 筛选速览
 
@@ -15,31 +15,31 @@
 | 部署形态 | `library` | 以包/库形式分发 |
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | `gpu-8g` | |
-| 安装摩擦 | `medium` | 含编译或系统依赖之一 |
+| 安装摩擦 | `low` | 无编译、无系统依赖或容器化 |
 | 成熟度 | — | 结构信号不足 |
 
 ## 能力要点
 
-- 三种识别方案可切换：直接解析 PDF、本地 OCR（PaddleOCR-VL/RapidOCR）、云端飞桨 OCR
-- HTML 对照原文阅读，支持双向滚动、点击定位、高亮，导出 HTML/Markdown/Excel，公式可复制 LaTeX
-- 翻译绑定识别快照，支持逐段双语或仅译文，批量任务后台运行
-- Windows x64 完整包一键安装，识别与译文离线保存为 Zotero 附件
+- PDF 逐段双语对照阅读，识别结果保存为 Zotero 附件离线可用
+- 多种 OCR 路径：本地 PaddleOCR-VL、RapidOCR、飞桨云端、MinerU 自部署
+- 翻译使用用户自配的兼容接口，支持上下文翻译与失败段落自动补译
+- 识别结果可导出 HTML、Markdown、Excel，公式可复制 LaTeX
 
 ## 适用场景
 
-- 在 Zotero 中对照原文阅读英文论文并生成段落对照译文
-- 扫描版 PDF 的 OCR 识别结果编辑与整理
-- 无外网或离线环境下回看已识别与翻译的论文
+- 在 Zotero 中并排阅读论文原文和中文译文
+- 扫描版论文的 OCR 识别与版面校正
+- 批量识别和翻译文献库中的多篇论文
+- 用中文描述找回读过的论文段落
 
 ## 场景标签
 
-`OCR` `文档解析` `科研工具` · 领域:知识与检索
+`科研工具` `OCR` `文档解析` · 领域:知识与检索
 
 ## 证据(README 行号)
 
-> L3: 在 Zotero 中识别 PDF、对照原文阅读、编辑识别结果，并按需使用大模型翻译。识别结果和译文保存为 Zotero 附件，可离线打开。
-> L5: **0.7.1 融合预览版**将直接解析 PDF、本地 OCR 和云端 OCR 合到一个插件。可在设置中选择默认方案，或在单篇阅读器和批量窗口临时切换。
-> L35: - 在「翻译服务」中填写 OpenAI 兼容接口、模型和 API Key。Temperature 留空使用模型默认值。
+> L5: 在 Zotero 里并排读论文原文和译文。选中段落可以回到 PDF，发现图注错位可以移回图下，记不清论文标题时可以用中文描述找回读过的段落。识别结果与译文保存为 Zotero 附件，下次打开可直接阅读。
+> L49: - **后台识别和翻译**。右键一篇文献可直接识别、翻译全文和标题，或连续执行两项。批量窗口可勾选多篇。翻译使用自己配置的兼容接口，Temperature 留空时使用模型默认值。
 
 ## 星数曲线
 
@@ -55,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-11-21 · 置信度 high · 依据 README sha `600b8b504452` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-29 · 置信度 mid · 依据 README sha `6dd1e1c025eb` · [字段定义](../../DATASET.md)*

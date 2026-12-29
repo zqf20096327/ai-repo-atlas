@@ -2,9 +2,9 @@
 
 ⭐ 14 · Shell · MIT · 推送 2026-12-27 · [GitHub](https://github.com/imagewize/ollama-opencode-setup) · 个人维护
 
-**Apple Silicon 上用本地 Ollama 模型运行 OpenCode CLI 的配置与文档集**
+**在 Apple Silicon Mac 上本地运行 Open Code CLI 的 Ollama 配置与文档集**
 
-面向使用 OpenCode CLI 的开发者的配置仓库：提供 opencode.json 配置、可复现的 Modelfile 上下文变体、工具调用测试脚本与测试套件，配套项目接入、模型选择、上下文窗口、GPU 内存调优等文档。在 M1 16GB 与 M4 Pro 24GB 上实测多款 Ollama 模型，标注各模型的工具调用能力（可写文件或只读）、大小、上下文与速度表现。不含模型本身，需自行安装 Ollama 与 OpenCode CLI 作为前置。
+为在 M 系列 Mac 上用本地 Ollama 模型驱动 Open Code CLI 提供配置文件、Modelfile、提示词示例与文档。包含 32k 上下文变体的构建方法、工具调用能力测试脚本与测试套件，并按硬件（M1 16GB、M4 24GB）列出实测的模型清单及工具调用支持情况。使用方式是拉取模型、通过 Modelfile 构建上下文变体，再将 opencode.json 链接或复制到项目中。MIT 许可。
 
 ## 筛选速览
 
@@ -20,25 +20,25 @@
 
 ## 能力要点
 
-- 提供 opencode.json 配置与可复现 Modelfile（32k/16k 上下文变体）
-- M1 16GB 与 M4 Pro 24GB 实测 17 个 Ollama 模型并标注工具调用能力
+- 提供 opencode.json 配置与可复现的 Modelfile（如 32k 上下文变体）
 - scripts/tool-call-test.sh 验证模型的工具调用能力
-- 示例含代码审查、重构、多文件分析、批处理提示词
+- 按 M1 16GB 与 M4 24GB 硬件列出实测模型清单与工具调用支持标记
+- 附带代码审查、重构、多文件分析等提示词示例与全套文档
 
 ## 适用场景
 
-- 在 Mac 上把 OpenCode CLI 接到本地 Ollama 模型
-- 按内存大小挑选支持工具调用的本地模型
-- 创建 32k 上下文的模型变体以扩大代码分析窗口
+- 在 M 系列 Mac 上离线运行 AI 编码助手
+- 为本地模型构建更大上下文窗口的变体
+- 筛选支持工具调用的本地模型
 
 ## 场景标签
 
- · 领域:开发者工具/本地 LLM 配置
+`编码 Agent` · 领域:编码与开发
 
 ## 证据(README 行号)
 
 > L3: Configuration and documentation for running Open Code CLI with local Ollama models on Apple Silicon (M-series) Macs.
-> L33: |`opencode.json`|Open Code configuration — all tested Ollama models|
+> L7: 1. **Install prerequisites:** Ollama and Open Code CLI
 
 ## 星数曲线
 
@@ -54,4 +54,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-10-31 · 置信度 high · 依据 README sha `385216382253` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-29 · 置信度 high · 依据 README sha `7c753577dfc7` · [字段定义](../../DATASET.md)*

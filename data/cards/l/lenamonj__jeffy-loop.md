@@ -2,9 +2,9 @@
 
 ⭐ 14 · Shell · MIT · 推送 2026-12-18 · [GitHub](https://github.com/lenamonj/jeffy-loop) · 个人维护
 
-**基于 Claude Code 的仓库找 bug、修复并验证的自动循环**
+**基于 Claude Code 的自动找 bug、修复并验证的循环工具**
 
-围绕 Claude Code 构建的验证 harness：在会话中输入 /jeffy 启动一次运行，审计代码库、修复发现的问题、用可运行的检查验证每个修复并本地提交，直到一次全新审计通过。完成标准为三重门：新审计无 High/Medium 发现、一个未参与运行的对抗性子代理复核签字、测试通过重跑。循环被规则约束为永不 push，修复破坏测试时回退。提供 pip/uv/源码三种安装方式，安装为 Claude Code skill 与一个 Stop hook。
+作为 Claude Code 的验证 harness 运行：输入 /jeffy 后审计代码库、发现问题、修复并在提交前逐项验证修复，直到新一轮审计通过。完成需满足三道门：新审计无 High/Medium 发现、一个未参与运行的独立 AI agent 对抗性复核签署、测试 shell 重跑通过；修复破坏测试则回滚，循环从不 push。以 pip/uv 包发布并安装为 Claude Code skill，另有 RSI 机制让其按周/月对自身流程做沙箱化评审，最终决定由人作出。
 
 ## 筛选速览
 
@@ -20,25 +20,25 @@
 
 ## 能力要点
 
-- 三重完成门：新审计、对抗性评估员签字、测试重跑通过
-- 修复需附可运行的证明检查，破坏测试即回退
-- 规则约束不 push，操作限定在会话权限内，/cancel-jeffy 可随时终止
-- 公开 132 个第三方项目的运行记录，含失败案例
+- 三道收敛门：新审计、独立对抗 evaluator 签署、测试重跑
+- 修复破坏测试即回滚，hook 与循环均被禁止 push
+- 以 Claude Code skill 形式安装，/jeffy 启动、/cancel-jeffy 随时终止
+- 公布 132 个开源项目的运行记录（含失败），85 个 PR 被上游合并
 
 ## 适用场景
 
-- 在自己的仓库持续找 bug 并获得经验证的本地修复提交
-- 为开源项目准备可提交上游的缺陷修复
-- 对代码库做一轮聚焦 High 级别问题的快速审计
+- 在本地仓库自动巡检并修复 bug，提交前逐项验证
+- 向第三方开源项目提交经过验证的修复 PR
+- 对代码库做一轮新的安全/缺陷审计
 
 ## 场景标签
 
-`代码审查` `编码 Agent` `代码生成` · 领域:编码与开发
+`编码 Agent` `代码审查` · 领域:编码与开发
 
 ## 证据(README 行号)
 
 > L13: The model writes the patch. The harness around it decides whether that patch can be trusted. Jeffy Loop is a verifi
-> L15: The harness is deliberately hard to fool. If a fix breaks your tests, the loop is told to revert it. The loop is to
+> L41: You need Claude Code, signed in once, and git. Each installer checks for everything else and asks before installing
 
 ## 星数曲线
 
@@ -54,4 +54,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-11-18 · 置信度 high · 依据 README sha `f3c8e15fa897` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-29 · 置信度 high · 依据 README sha `cde3b8ae2263` · [字段定义](../../DATASET.md)*

@@ -2,9 +2,9 @@
 
 ⭐ 14 · Python · MIT · 推送 2026-12-09 · [GitHub](https://github.com/SergiioB/b70-launcher) · [官网](https://xecores.com/match) · 个人维护
 
-**面向 Intel Arc Pro B70 的本地 LLM 推理启动器**
+**在 Intel Arc Pro B70 上运行本地 LLM 推理的 Linux 桌面启动器**
 
-Linux 桌面启动器，用于在 Intel Arc Pro B70 显卡上本地运行 LLM：从模型库选择模型，按配方选择推理引擎（vLLM XPU / llama.cpp SYCL / OpenVINO / EXL3），预览完整启动命令后启动并测试。纯 Python stdlib 实现，无 pip install、无捆绑二进制；支持多卡配方、会话存活重启接管、存储管理、每请求速度与能耗统计，可通过 CLI（b70 list/launch/stop 等）或桌面界面操作。
+面向 Intel Arc Pro B70 显卡的 Linux 本地推理启动器：内置模型库，按模型匹配引擎配方（vLLM XPU / llama.cpp SYCL / OpenVINO / EXL3），提供 dry-run 命令预览后启动并测试，可运行期间查看速度、tokens、显存与功耗。纯 Python 标准库实现，无 pip 依赖；所有容器引擎经 Docker 运行，镜像按 digest 锁定且下载需显式确认。支持多卡配方、会话在重启后被重新接管、用量按 agent 统计。限制：需要 B70 硬件与 xe 内核驱动、Docker 20.10+；EXL3 配方另需免密 sudo。
 
 ## 筛选速览
 
@@ -20,18 +20,16 @@ Linux 桌面启动器，用于在 Intel Arc Pro B70 显卡上本地运行 LLM：
 
 ## 能力要点
 
-- 配方化引擎选择：vLLM XPU / llama.cpp SYCL / OpenVINO / EXL3
-- dry-run 命令预览，启动前可查看完整命令
-- 存储管理器：按磁盘查看空间、模型删除进回收站
-- 每请求记录首 token 时间、解码速率与显卡功耗
-- 纯 Python stdlib，rootless，一条命令安装
+- 按模型自动匹配四种引擎配方（vLLM XPU / llama.cpp SYCL / OpenVINO / EXL3），dry-run 预览完整命令
+- 镜像按 digest 锁定，下载需确认并显示压缩/解压体积与磁盘余量检查
+- 运行会话跨重启存活并被重新接管；按 agent 统计请求与 tokens 用量
+- 可从启动器直接打开 DeepSeek、Codex、OMP 等 agent
 
 ## 适用场景
 
-- 在 Intel Arc Pro B70 上选择引擎配方并启动本地模型
-- 通过 CLI 或界面管理模型下载、存储与停止
-- 为本地模型打开 agent（pi/omp/droid/codex/deepseek）
-- 统计各 agent 的 token 用量与推理速度能耗
+- 在 Intel Arc Pro B70 上本地启动并测试开源大模型
+- 为本地模型接多个 coding agent 并分别统计用量
+- 多卡环境下避免占用驱动桌面的显卡做推理
 
 ## 场景标签
 
@@ -41,7 +39,6 @@ Linux 桌面启动器，用于在 Intel Arc Pro B70 显卡上本地运行 LLM：
 
 > L11: Local desktop launcher for LLM inference on the Intel Arc Pro B70. Model library → recipe pick (vLLM XPU / llama.cp
 > L34: **How it works:** pick a model → pick an engine recipe (vLLM XPU / llama.cpp SYCL / OpenVINO / EXL3) → inspect the 
-> L41: b70 launch qwen38-27b        # start a model and wait until it answers
 
 ## 星数曲线
 
@@ -57,4 +54,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-11-18 · 置信度 mid · 依据 README sha `3914d239b684` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-29 · 置信度 mid · 依据 README sha `dbd5b96d6ef2` · [字段定义](../../DATASET.md)*

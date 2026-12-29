@@ -2,15 +2,15 @@
 
 ⭐ 14 · CSS · 推送 2026-12-15 · [GitHub](https://github.com/HuckleR2003/HuckleR2003) · [官网](https://huckler2003.github.io/HuckleR2003/) · 个人维护
 
-**个人开发者主页：展示 PC Workman 等作品并承接 Python 业务**
+**波兰初级开发者的个人作品集主页：项目、经历与写作**
 
-Marcin Firmuga 的 GitHub 个人主页 README：自我介绍、求职意向与付费服务报价（自动化测试、文档撰写、Windows 桌面应用），并展示三个项目——已上架 Microsoft Store 的 Windows 系统监控器 PC Workman（内含离线 AI 助手 hck_GPT）、开发中的 AI 公司模拟游戏 Scaling Laws、以及将 PDF 手册转为二维码 AI 助手的 GuideAI。本仓库本身不含可安装代码，是个人履历与作品集页面。
+GitHub 个人主页 README，展示开发者 Marcin Firmuga 的个人介绍与作品：Windows 系统监控工具 PC Workman（含离线 AI 助手 hck_GPT，本地基线判断读数，无 API key）、模拟经营游戏 Scaling Laws、将 PDF 手册转为二维码 AI 助手的 GuideAI。附个人经历叙事、技术栈、社区写作渠道与关注数据。本质是个人简介页，不提供安装或运行方式。
 
 ## 筛选速览
 
 | 维度 | 判定 | 备注 |
 |---|---|---|
-| AI 角色 | `ai-enhanced` | 去掉 AI 部分产品仍成立 |
+| AI 角色 | `ai-knowledge` | 知识聚合/清单类 |
 | 许可风险 | `none` | — |
 | 部署形态 | `desktop` | 安装包/桌面程序 |
 | 模型依赖 | — | README 未给出锁定关系 |
@@ -20,25 +20,25 @@ Marcin Firmuga 的 GitHub 个人主页 README：自我介绍、求职意向与�
 
 ## 能力要点
 
-- 列出三项作品：PC Workman（含离线 AI 助手 hck_GPT）、Scaling Laws 游戏、GuideAI
-- 提供付费 Python 服务价目表（测试/文档/桌面应用）
-- 声明 PC Workman 已上架 Microsoft Store 并开源
+- PC Workman：Windows 系统监控，含离线 AI 助手 hck_GPT（119 个意图，波兰语/英语）
+- Scaling Laws：基于 Chinchilla 缩放律的 AI 公司模拟经营游戏
+- GuideAI：将 PDF 手册转为二维码 AI 助手
+- 附个人转行经历与每周技术写作系列
 
 ## 适用场景
 
-- 了解该开发者的项目与技能
-- 联系其承接 Python 开发或文档工作
-- 跳转到 PC Workman 与游戏源码仓库
+- 了解该开发者的项目与技术栈
+- 查看其公开分享的 Windows 故障排查指南
 
 ## 场景标签
 
- · 领域:个人作品集/开发者主页
+ · 领域:个人作品集
 
 ## 证据(README 行号)
 
 > L1: # Marcin "HCK" Firmuga
-> L48: **hck_GPT, a fully offline AI assistant.**
-> L111: **GuideAI:** React · Supabase · Claude API · Vercel · Google OAuth
+> L24: ### 1. PC Workman
+> L89: ## Writing: three series a week since March 2026
 
 ## 星数曲线
 
@@ -54,4 +54,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-10-31 · 置信度 high · 依据 README sha `eb7e7e76d3b3` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-29 · 置信度 high · 依据 README sha `a6d4fbcabfd9` · [字段定义](../../DATASET.md)*

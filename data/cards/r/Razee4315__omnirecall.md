@@ -2,9 +2,9 @@
 
 ⭐ 15 · TypeScript · NOASSERTION · 推送 2026-11-08 · [GitHub](https://github.com/Razee4315/omnirecall) · [官网](https://razee4315.github.io/omnirecall/) · 个人维护
 
-**桌面 AI 知识助手：快捷键唤起，基于本地文档问答**
+**光标处呼出的桌面 AI 问答应用，可基于本地文档作答**
 
-基于 Tauri（Node.js + Rust）构建的轻量级桌面应用，常驻后台，通过快捷键在光标处以 Spotlight 风格浮窗唤起 AI 对话。支持 Gemini、OpenAI、Claude、GLM、Ollama 等多种提供方；可将 PDF、文本、Markdown、代码文件加入本地持久存储并基于文档上下文问答，回答会列出引用的文档；设置 Gemini API key 后大文档会被索引用于搜索。提供 Windows/Linux 安装包，macOS 支持列为计划中。采用 Source Available 许可。
+用 Rust + Tauri 构建的桌面应用：按 Alt+Space 在光标处弹出聊天窗口，支持导入 PDF、Markdown、代码等文档并建立索引，回答基于相关段落生成并标注引用文件。提供五种模型供应商接入（含本地 Ollama）、单条消息切换或多模型对比，聊天/文档/API 密钥均保存在本地。通过 Releases 提供安装包，也可从源码构建；当前支持 Windows 与 Linux，macOS 尚在计划中。
 
 ## 筛选速览
 
@@ -20,26 +20,26 @@
 
 ## 能力要点
 
-- 光标处快捷键唤起的 Spotlight 式 AI 浮窗
-- 支持 Gemini、OpenAI、Claude、GLM、Ollama 五种提供方
-- PDF/TXT/Markdown/代码的本地持久存储与基于文档的问答
-- 隐私优先、本地优先设计，答案列出所引用文档
+- Alt+Space 从任意应用唤出光标位置聊天窗口
+- 文档索引检索相关段落，回答列出引用文件
+- Gemini/OpenAI/Claude/GLM/Ollama 五种接入，单提示对比最多四个模型
+- API 密钥存于操作系统凭据管理器
 
 ## 适用场景
 
-- 工作中不切浏览器，快捷键快速向 AI 提问
-- 把 PDF 或代码文档加入应用后基于其内容问答
-- 通过 Ollama 接入完全本地模型使用
+- 工作时随手提问不打断当前任务
+- 让 AI 基于自己的 PDF 和笔记回答问题
+- 本地运行模型做离线问答
 
 ## 场景标签
 
-`聊天机器人` `文档问答` `AI 助手` · 领域:对话与助手
+`聊天机器人` `文档问答` · 领域:对话与助手
 
 ## 证据(README 行号)
 
-> L5: **AI-powered desktop knowledge assistant**
-> L34: - Multiple AI providers: Gemini, OpenAI, Claude, GLM, Ollama
-> L35: - Document-based Q&A (PDF, TXT, Markdown, code)
+> L3:  An AI assistant that appears at your cursor, answers from your own files, and gets out of the way.
+> L28:  Drop in PDFs, notes, Markdown or code. Large documents are indexed so the relevant passages are found, and each an
+> L31:  Gemini, OpenAI, Claude, GLM, or fully local models through Ollama. Switch per message, or compare up to four model
 
 ## 星数曲线
 
@@ -55,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-11-01 · 置信度 mid · 依据 README sha `40f0c45812cc` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-29 · 置信度 high · 依据 README sha `6670e547ff53` · [字段定义](../../DATASET.md)*

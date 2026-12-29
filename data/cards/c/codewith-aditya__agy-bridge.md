@@ -2,9 +2,9 @@
 
 ⭐ 15 · Go · MIT · 推送 2026-11-18 · [GitHub](https://github.com/codewith-aditya/agy-bridge) · 个人维护
 
-**协议转换代理：让 Google Antigravity 接任意 OpenAI 兼容模型**
+**把 Google Antigravity 接到任意 OpenAI 兼容模型的协议转换代理**
 
-用 Go 编写的协议桥接代理：Antigravity CLI 走 Gemini v1beta、IDE/hub 走 Cloud Code v1internal，两者都支持端点覆盖；本工具在该覆盖点上把 Gemini 线格式翻译为 OpenAI /chat/completions，含流式 SSE 重组与 functionDeclarations↔tools 的 1:1 工具调用映射，并合成交互 ID 处理 functionResponse 缺失 call id 的问题。Cloud Code 路由仅重定向生成请求，登录/模型目录/配额仍透传给 Google。无第三方依赖，单二进制。
+Go 编写的单一静态二进制代理：利用 Antigravity CLI/IDE 的端点覆盖机制，将 Gemini v1beta 与 Cloud Code v1internal 请求翻译为 OpenAI /chat/completions 格式，支持流式 SSE 重组、1:1 工具调用映射与模型 ID 映射；Cloud Code 路由仅重定向生成请求，登录/目录/配额按原样转发给 Google。标准库实现、无第三方依赖。限制：IDE 仍需 Google 登录，附件仅支持内联图片，厂商专有字段被忽略。
 
 ## 筛选速览
 
@@ -20,20 +20,20 @@
 
 ## 能力要点
 
-- 双协议端点：Gemini v1beta（CLI）与 Cloud Code v1internal（IDE/hub）
-- 流式 SSE 重组与工具调用双向映射（含 call id 合成）
-- 选择性代理：非生成 RPC 仍以调用者令牌透传 Google
-- 纯标准库，单静态二进制，支持 Linux/macOS/Windows
+- 双协议转换：Gemini v1beta（CLI）与 Cloud Code v1internal（IDE/hub）→ OpenAI 兼容接口
+- 支持流式 SSE 重组与完整工具调用映射，含 functionResponse call id 合成
+- 选择性代理：登录、模型目录、配额调用按原样转发 Google
+- 单一静态二进制，覆盖 Linux/macOS/Windows，无第三方依赖
 
 ## 适用场景
 
-- 用 OpenRouter/Groq 或本地 vLLM、Ollama 的模型驱动 Antigravity
-- 让 Antigravity IDE 的模型选择器接入自建网关
-- 团队共享一个上游端点，各成员用各自 key 计费
+- 用自己的 API key 和模型配额运行 Antigravity CLI/IDE
+- 把 Antigravity 接入 OpenRouter/Groq 或本地 vLLM/Ollama 等自建网关
+- 通过 MODEL_MAP 把 Gemini 模型 ID 映射到任意上游模型
 
 ## 场景标签
 
-`模型网关` · 领域:Agent 开发
+ · 领域:LLM 基础设施/代理网关
 
 ## 证据(README 行号)
 
@@ -55,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-11-18 · 置信度 high · 依据 README sha `6aad2b54f934` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-29 · 置信度 high · 依据 README sha `2d502fa55ba8` · [字段定义](../../DATASET.md)*

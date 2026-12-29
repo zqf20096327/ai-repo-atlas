@@ -2,15 +2,15 @@
 
 ⭐ 14 · TypeScript · AGPL-3.0 · 推送 2026-12-19 · [GitHub](https://github.com/TarunTomar122/trace) · [官网](https://www.yourtrace.online) · 个人维护
 
-**自托管科技与 AI 新闻日报生成器，支持 MCP 接入 AI 助手**
+**自托管每日科技与 AI 新闻摘要：聚合 100+ 源生成五分钟邮件**
 
-Trace 每天从 100+ RSS/Atom、Hacker News、Reddit、Product Hunt、X 等来源抓取新闻，将同一事件的报道合并为单张卡片，按覆盖度、来源权重、时效和 LLM 编辑（OpenAI structured outputs）排序并生成摘要，以 Web feed、每日邮件、公共存档、Android 应用、Chrome 新标签页扩展等形式交付。提供只读远程 MCP 服务器（OAuth 2.1 + PKCE），AI 助手可经 Google 登录读取日报；支持 Docker Compose 一键自托管，AGPL-3.0 许可，登录依赖 Firebase Authentication。
+Trace 每天从 RSS/Atom、Hacker News、Reddit、Product Hunt、X 等一百多个来源抓取科技与 AI 新闻，将同一事件的多篇报道合并为一张卡片，按覆盖度、来源权重、时效与 LLM 编辑（OpenAI 结构化输出）排序并生成摘要。交付形态包括网页 feed、可定制的每日邮件、公开归档、Android 应用、Chrome 新标签页扩展，以及只读远程 MCP 服务器供 AI agent 读取。支持 Docker Compose 一键自托管或逐模块运行，部署需 OpenAI API key 与 Firebase 项目，排序/摘要成本按文章数而非读者数缓存控制。
 
 ## 筛选速览
 
 | 维度 | 判定 | 备注 |
 |---|---|---|
-| AI 角色 | `ai-native` | 本体是模型或模型工具 |
+| AI 角色 | `ai-enhanced` | 去掉 AI 部分产品仍成立 |
 | 许可风险 | `viral` | AGPL-3.0 |
 | 部署形态 | `library` | 以包/库形式分发 |
 | 模型依赖 | — | README 未给出锁定关系 |
@@ -20,27 +20,27 @@ Trace 每天从 100+ RSS/Atom、Hacker News、Reddit、Product Hunt、X 等来�
 
 ## 能力要点
 
-- 100+ 来源抓取，同一事件多源合并为单卡片并附全部出处
-- OpenAI structured outputs 参与排序与摘要，摘要按文章缓存控制成本
-- 只读远程 MCP 服务器：Claude/ChatGPT/Cursor/Codex/Gemini CLI 均可接入
-- Docker Compose 自托管栈（LocalDB + pipeline + Web 应用），无需 GPU
+- 同事件多源合并为单卡片，附全部来源
+- LLM 编辑（OpenAI structured outputs）参与排序与摘要，模型发布新闻 36 小时内独占槽位
+- 只读远程 MCP 服务器，OAuth 2.1+PKCE 授权，支持 Claude/ChatGPT/Cursor 等客户端接入
+- Docker Compose 自托管栈：LocalDB + pipeline + web app，2 核 2 GB 可运行
 
 ## 适用场景
 
-- 每天 5 分钟速览科技与 AI 要闻，少读重复报道
-- 定制主题与篇幅的每日邮件摘要
-- 让 Claude/ChatGPT 等 AI 助手通过 MCP 读取当天新闻简报
-- 在自有服务器上部署私有新闻聚合服务
+- 每天用一封邮件快速浏览科技与 AI 头条
+- 让 AI agent（Claude Code、Codex、Gemini CLI 等）读取每日简报
+- 自托管一套私人新闻聚合与摘要服务
+- 通过 JSON 配置添加或移除新闻源并调整权重
 
 ## 场景标签
 
- · 领域:新闻聚合/内容工具
+ · 领域:资讯聚合/内容工具
 
 ## 证据(README 行号)
 
-> L6: Trace reads tech and AI news from over a hundred sources every morning, groups
-> L32: Trace is a read-only remote MCP server at `https://www.yourtrace.online/api/mcp`.
-> L68:  structured outputs) decide what makes the cut and what is worth an email.
+> L30: Trace is a read-only remote MCP server at `https://www.yourtrace.online/api/mcp`.
+> L65: - **Ranking.** Coverage, source weight, recency and an LLM editor (OpenAI
+> L93: Prerequisites: Docker with Compose v2, an OpenAI API key, and a free Firebase
 
 ## 星数曲线
 
@@ -56,4 +56,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-11-24 · 置信度 high · 依据 README sha `f36df8f6c10a` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-29 · 置信度 mid · 依据 README sha `f5929d11a6c2` · [字段定义](../../DATASET.md)*

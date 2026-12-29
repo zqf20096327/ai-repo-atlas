@@ -2,9 +2,9 @@
 
 ⭐ 14 · JavaScript · MIT · 推送 2026-11-09 · [GitHub](https://github.com/caioimori/sinapse-ai) · [官网](https://www.npmjs.com/package/sinapse-ai) · 个人维护
 
-**为 Claude Code 与 Codex 安装治理型 agent 编排的框架**
+**为 Claude Code/Codex 项目安装 agent 编排框架（17 squads、172 agents）**
 
-面向软件交付的 agent 编排框架：通过 npx 将 172 个 agent、37 个 skills、规则与 hooks 安装到项目中，使 Claude Code 与 Codex 共用同一目录与工程流程，覆盖 briefing、路由、story、实现、QA 到交付。提供 11 篇治理条款、20 条 hooks 注册与 9 个 Codex 事件的 quality gates，以及四层所有权模型区分不可变核心与项目自有内容。要求 Node 18+、npm 9+ 和至少一个受支持的 CLI。
+通过 npm 安装的编排框架，向项目目录写入 agents、skills、规则与质量门，使 Claude Code 与 Codex 两类 CLI 共享同一目录、流程与角色权限。机制包括 11 条章程的治理规则、hooks 与校验器实现的质量门、按角色路由到专家 agent 的编排器（briefing→路由→story→实现→QA→交付）。要求 Node.js 18+、npm 9+ 及至少一个受支持的 CLI。重装可保留项目自有内容。
 
 ## 筛选速览
 
@@ -20,16 +20,17 @@
 
 ## 能力要点
 
-- 17 个 squad、172 个 agent、37 个 skills 安装至项目
-- Claude Code 与 Codex 双 CLI 对等，adapters 经漂移校验
-- 11 篇治理条款由 hooks 与验证器转为质量门禁
-- 分层所有权模型：核心不可变、项目内容不被重装覆盖
+- 17 个 squads、172 个 agents 的目录，生成 Claude Code 与 Codex 双原生界面
+- 11 条治理章程通过 hooks 与校验器转化为实际质量门
+- 两层 CLI 的适配器经一致性校验，更换 provider 不改工作契约
+- 四层所有权模型区分核心/模板/配置/项目资产
 
 ## 适用场景
 
-- 在 Claude Code 或 Codex 中以统一流程管理软件交付任务
-- 为存量项目做债务诊断、风险评估与增量计划
-- 安全场景下执行威胁建模、secrets 校验与 pre-deploy 审查
+- 新产品从 discovery 到实现与 QA 门的全流程协作
+- 存量代码库在改动前做债务与风险诊断
+- 安全场景下做威胁建模与 secrets 校验
+- 规范化 GitHub Flow、CI 与发布流程
 
 ## 场景标签
 
@@ -39,6 +40,7 @@
 
 > L25: SINAPSE AI é um framework de orquestração que instala agentes, skills, regras e
 > L29: Ele não substitui sua CLI ou sua LLM. Ele transforma uma sessão de IA em um
+> L84: O catálogo canônico gera superfícies nativas para as duas CLIs. Os adapters são
 
 ## 星数曲线
 
@@ -54,4 +56,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-10-31 · 置信度 high · 依据 README sha `c55b3a895d03` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-29 · 置信度 high · 依据 README sha `20b2179f7ba9` · [字段定义](../../DATASET.md)*

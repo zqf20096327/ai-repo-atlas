@@ -2,9 +2,9 @@
 
 ⭐ 15 · Python · NOASSERTION · 推送 2026-12-21 · [GitHub](https://github.com/Secure-Vector/securevector-ai-threat-monitor) · [官网](https://securevector.io) · 组织维护
 
-**AI Agent 安全与可观测平台：审计每次工具调用并执行允许/阻断策略**
+**给 AI Agent 提供本地工具调用审计与拦截的监控应用**
 
-本地优先（Apache 2.0、无遥测）的 agent 治理工具：通过插件接入 Claude Code、Codex、Copilot CLI、OpenCode 等编码 agent，或以 SDK/proxy/MCP 方式接入 LangChain、LangChain.js、CrewAI、Ollama 等；每次模型调用与工具调用按 allow/block/log-only 策略检查并记录在 SHA-256 哈希链日志中，含 108 条威胁规则（OWASP LLM Top 10、MITRE ATT&CK 映射）与可选离线 ML 模型、成本分析、SIEM 转发。提供 pip、npm、二进制安装包与 Terraform 自托管方式。连接器 fail-open。
+本地优先的 AI Agent 安全与可观测性工具：把每次模型调用与工具调用记录到统一时间线，按 allow/block/log_only 策略执行，覆盖 OWASP LLM Top 10 等 108 条规则并带可选离线 ML 检测层。以桌面/Web 应用（127.0.0.1:8741）提供，支持 pip、npm、二进制安装包与 Terraform 自托管；通过插件接入 Claude Code、Codex 等编码 agent，通过 SDK 接入 LangGraph/LangChain/CrewAI。所有连接器 fail-open，Apache 2.0，无遥测。
 
 ## 筛选速览
 
@@ -20,27 +20,27 @@
 
 ## 能力要点
 
-- 每次工具调用按 allow/block/log-only 策略即时判定，阻断可转为限时审批
-- 108 条威胁规则覆盖 OWASP LLM Top 10 与 MITRE ATT&CK 模式，含可选离线 ML 模型
-- SHA-256 哈希链日志与逐规则证据台账，本地链可显示篡改
-- 可在应用内启动 Claude Code/Codex 等会话并实时查看治理面板
+- SHA-256 哈希链审计日志，每条被拦截动作附证据清单
+- 108 条规则覆盖 OWASP LLM Top 10 与 MITRE ATT&CK 映射，加可选离线 ML 模型
+- 按工具 allow/block/log_only 策略，被拦截调用转为限时审批请求
+- 支持 OpenTelemetry OTLP 接入与 SIEM 转发
 
 ## 适用场景
 
-- 对编码 agent 的每次工具调用做允许/阻断审计
-- 团队评估 agent 的数据外泄与提示注入防护
-- 查看 agent 会话的调用轨迹、成本与外部主机访问记录
-- 将安全事件转发到 SIEM 做离机留存
+- 给 Claude Code 等编码 agent 的每次工具调用做审计与拦截
+- 在 Python/JS agent 中用 guard() 包装工具函数做策略检查
+- 本地分析 agent 会话的 token 成本构成
+- 满足团队的本地/离线合规审计要求
 
 ## 场景标签
 
-`网络安全` `LLM 可观测性` · 领域:评测与运维
+`LLM 可观测性` `网络安全` · 领域:评测与运维
 
 ## 证据(README 行号)
 
 > L3:  Security, Observability and Governance for AI Agents
-> L104: - **Catch it.** 108 rules covering the OWASP LLM Top 10, MITRE ATT&CK-mapped patterns and agent-attack chains, plu
-> L119: |**Anything that calls an OpenAI-compatible API** (Ollama, Groq, n8n, Dify, any HTTP client)|The LLM proxy: **Conn
+> L45: **LangGraph, LangChain or CrewAI:** use the SDK for your framework (it brings the app with it). It checks every too
+> L118: |**Anything that calls an OpenAI-compatible API** (Ollama, Groq, n8n, Dify, any HTTP client)|The LLM proxy: **Conn
 
 ## 星数曲线
 
@@ -56,4 +56,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-10-30 · 置信度 high · 依据 README sha `4dfb019edd57` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-29 · 置信度 high · 依据 README sha `b27ae40bece6` · [字段定义](../../DATASET.md)*

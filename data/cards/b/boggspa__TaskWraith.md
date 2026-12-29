@@ -1,10 +1,10 @@
 # boggspa/TaskWraith
 
-⭐ 15 · TypeScript · Apache-2.0 · 推送 2026-12-16 · [GitHub](https://github.com/boggspa/TaskWraith) · 组织维护
+⭐ 15 · TypeScript · Apache-2.0 · 推送 2026-12-16 · [GitHub](https://github.com/boggspa/TaskWraith) · 个人维护
 
-**本地优先的桌面控制台：统一运行与审查多家 AI 编码 agent**
+**本地优先桌面端编码 Agent 编排工作台**
 
-基于 Electron 的本地优先桌面应用，用于在用户自己的仓库上运行与审查多个 AI 编码 agent：可将 Codex、Claude Code、Cursor、Grok、Mistral、Pi 及本地 Ollama 模型接入同一界面，每个席位有独立角色、权限姿态与审批记录，支持多 agent Ensemble 在共享 transcript 中协作与互审，并提供 Diff Studio 审查、本地历史存储与 Multiview 工作区。不捆绑或绕过 provider 凭证，用户需自行安装并登录各 provider CLI。提供 macOS/Windows/Linux 安装包与 npm 源码构建方式，另有 TestFlight 测试中的 iOS 伴侣应用（非独立 AI 应用）。
+TaskWraith 是一个本地优先的桌面应用（Electron，macOS/Windows/Linux，Apache-2.0），用于在同一界面运行与审查多个编码 Agent：支持为每个 Agent 席位设置权限姿态与审批机制，多个 Agent 可在共享转录中协作（Ensemble），提供 diff 审查、工作区时间线与本地历史存储。需自行安装并登录各 provider 的 CLI 或账号，亦支持本地 Ollama 模型；可下载校验过的安装包或用 Node.js 22+ 从源码运行。
 
 ## 筛选速览
 
@@ -16,29 +16,30 @@
 | 模型依赖 | local-ok | 支持本地模型 |
 | 硬件要求 | — | 无带数字的原话,不猜 |
 | 安装摩擦 | `low` | 无编译、无系统依赖或容器化 |
-| 成熟度 | — | 结构信号不足 |
+| 成熟度 | `idea` | |
 
 ## 能力要点
 
-- 多家 provider 的编码 agent 汇入同一桌面应用与线程
-- 逐席位权限姿态与 TaskWraith 代理的审批、活动与 diff 审查
-- 多 agent Ensemble 在共享 transcript 中协作与互审
-- 工作区、本地历史与审批记录保存在本机
+- 多 provider 编码 Agent 在同一桌面应用与共享转录中协作
+- 每个 Agent 席位可配置权限与审批，改动经 diff 审查后落地
+- 本地历史与审批记录保存在用户机器上
+- 支持本地 Ollama 模型作为接入选项
 
 ## 适用场景
 
-- 在同一桌面应用中并行管理多家编码 agent 的工作
-- 以只读姿态起步、经审批后才让改动落盘
-- 在共享线程中组建多 agent 小组协作并互审 diff
+- 在同一个界面中并行运行多个编码 Agent 并统一审查其改动
+- 为不同 Agent 分配不同权限，先只读试用再逐步放开
+- 在本地保存工作区历史与审批记录
 
 ## 场景标签
 
-`多智能体` `编码 Agent` · 领域:Agent 开发
+`编码 Agent` `多智能体` · 领域:Agent 开发
 
 ## 证据(README 行号)
 
 > L7:  A local-first desktop workbench for running and reviewing AI coding agents
 > L26: TaskWraith coordinates coding agents from multiple providers in one desktop app.
+> L58:  authentication. Local Ollama models are supported too. Check the
 
 ## 星数曲线
 
@@ -54,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-10-30 · 置信度 high · 依据 README sha `c8008253cd1b` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-29 · 置信度 high · 依据 README sha `87b483fad6b8` · [字段定义](../../DATASET.md)*

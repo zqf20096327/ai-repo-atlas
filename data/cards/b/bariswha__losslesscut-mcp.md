@@ -2,9 +2,9 @@
 
 ⭐ 15 · JavaScript · MIT · 推送 2026-11-22 · [GitHub](https://github.com/bariswha/losslesscut-mcp) · [官网](https://github.com/bariswha/losslesscut-mcp) · 个人维护
 
-**MCP server：让 Claude 用 FFmpeg 看视频并用 LosslessCut 无损剪切**
+**让 Claude 等 AI 助手看视频并用 LosslessCut 无损剪辑的 MCP server**
 
-以 stdio MCP server 形式运行的 Node.js 程序：通过 FFmpeg/FFprobe 在本地分析媒体（帧网格、场景切换、静音、黑场、响度、关键帧），并通过 LosslessCut 3.70+ 的本地 HTTP API 控制打开文件、加载片段、导出等操作，剪切本身由 LosslessCut 无重编码完成。面向使用 Claude Desktop/Claude Code 或其他支持 stdio 的 MCP 客户端的用户。限制包括 HTTP API 无读取回传、无错误反馈、导出可能吸附到关键帧。
+一个 MCP server：用 FFmpeg 在本地分析媒体（帧、场景、静音、响度、关键帧），并通过 LosslessCut 的本地 HTTP API 控制其加载片段与无损导出，剪辑不经重编码。提供约 30 个 MCP 工具，包括接触表预览、场景/静音/黑场检测、SRT/VTT 字幕转片段、135 个白名单键盘动作及多文件批量导出。要求 LosslessCut 3.70+（以 --http-api 启动）、Node.js 20+、PATH 上的 FFmpeg/FFprobe 及支持 stdio 的 MCP 客户端。安全方面仅本机 127.0.0.1 通信、路径校验、动作白名单。
 
 ## 筛选速览
 
@@ -13,23 +13,24 @@
 | AI 角色 | `ai-ecosystem` | LLM/agent 周边工具 |
 | 许可风险 | `permissive` | MIT |
 | 部署形态 | `desktop` | 安装包/桌面程序 |
-| 模型依赖 | locked-api |  |
+| 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |
 | 安装摩擦 | `medium` | 含编译或系统依赖之一 |
 | 成熟度 | — | 结构信号不足 |
 
 ## 能力要点
 
-- 本地 FFmpeg 分析工具：contact_sheet、detect_scenes、detect_silence、audio_levels 等
-- 通过 LosslessCut HTTP API 控制 135 个白名单键盘动作
-- 安全措施：仅 127.0.0.1 通信、路径校验、动作白名单
-- 支持关闭帧图像发送（--no-frames）与按名禁用工具
+- FFmpeg 本地媒体分析：接触表、逐帧查看、场景/静音/黑场/响度检测
+- 通过 LosslessCut HTTP API 控制加载片段与无损导出，支持批量导出与字幕转片段
+- 135 个白名单键盘动作，危险动作被屏蔽
+- 仅本机通信、无遥测、路径绝对且校验、参数不经 shell
 
 ## 适用场景
 
-- 让 AI 助手分析视频场景切换并自动加载片段导出
-- 剪切视频中的静音停顿并导出为单个文件
-- 定位视频最响 moments 并围绕其生成片段
+- 用自然语言让助手找场景切换点并剪出片段
+- 批量去除视频中的静音停顿后导出
+- 按字幕内容定位台词并裁剪片段
+- 多个视频统一导出指定时间段
 
 ## 场景标签
 
@@ -37,9 +38,9 @@
 
 ## 证据(README 行号)
 
-> L3: **Let Claude and other AI assistants see your videos and cut them with LosslessCut.**
 > L5: An MCP server that looks at your media with FFmpeg (frames, scenes, silence, loudness, keyframes)
-> L54: - An MCP client: Claude Desktop, Claude Code, or any other client that supports stdio servers
+> L6: and drives LosslessCut through its local HTTP API. Ask *"keep the colour bars and the last 3 seconds and export them
+> L57: - An MCP client: Claude Desktop, Claude Code, or any other client that supports stdio servers
 
 ## 星数曲线
 
@@ -55,4 +56,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-11-18 · 置信度 high · 依据 README sha `c8424ea349d5` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-29 · 置信度 high · 依据 README sha `13c9cd878bf9` · [字段定义](../../DATASET.md)*

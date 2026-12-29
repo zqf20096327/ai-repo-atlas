@@ -2,9 +2,9 @@
 
 ⭐ 14 · Python · GPL-3.0 · 推送 2026-12-27 · [GitHub](https://github.com/ilostmypassword/Melissae-Honeypot-Framework) · [官网](https://melissae-documentation.readthedocs.io) · 个人维护
 
-**分布式蜜罐框架：容器化诱饵、规则评分与可选 AI 分析师**
+**给蓝队/安全团队的分布式蜜罐框架：诱捕、评分并解释攻击**
 
-Manager/agent 架构的分布式蜜罐框架：轻量 agent 部署各处，经 mTLS（ECDSA P-384、一次性令牌）与 Manager 通信。提供 7 种蜜罐模块（Web/SSH/FTP/Telnet/Modbus/MQTT 及 CVE 专项诱饵），14 条 YAML 规则对每个 IP 打 0-100 分并给出良性/可疑/恶意判定；实时仪表盘含拓扑、GeoIP 地图、杀伤链、日志搜索与 STIX 2.1 导出。AI 为可选功能：基于 AWS Bedrock + LangChain 的 Inspektor 威胁分析师，支持对话与 PDF 简报导出。经 git clone 后用 shell 脚本安装，依赖 Docker。
+分布式蜜罐框架：部署 12 类容器化诱饵（Web、SSH、FTP、Telnet、MySQL、Redis、Modbus/ICS、MQTT、MCP 服务器及 3 个 CVE 诱饵），通过 mTLS 与一次性注册令牌统一管理传感器集群。基于 52 条 YAML 规则按 IP 打分（0-100，良性/可疑/恶意），将共享载荷或凭据的 IP 聚类为攻击活动。提供 React 调查仪表板（会话回放、IOC、GeoIP 地图）、STIX 2.1 导出、只读 API 与可选的 Bedrock AI 分析师 Inspektor。传感器需部署在与生产环境隔离的专用服务器上。
 
 ## 筛选速览
 
@@ -12,24 +12,25 @@ Manager/agent 架构的分布式蜜罐框架：轻量 agent 部署各处，经 m
 |---|---|---|
 | AI 角色 | `ai-enhanced` | 去掉 AI 部分产品仍成立 |
 | 许可风险 | `viral` | GPL-3.0 |
-| 部署形态 | `None` |  |
-| 模型依赖 | locked-api |  |
+| 部署形态 | `self-host` | docker 或自建部署 |
+| 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |
 | 安装摩擦 | `low` | 无编译、无系统依赖或容器化 |
 | 成熟度 | — | 结构信号不足 |
 
 ## 能力要点
 
-- Manager/agent 架构，mTLS（ECDSA P-384）+ 一次性令牌接入
-- 14 条 YAML 规则对 IP 进行 0-100 威胁评分
-- 7 种蜜罐模块，含 Modbus/ICS、MQTT 与 CVE 专项诱饵
-- 可选 Inspektor AI 分析师（AWS Bedrock + LangChain），导出 PDF 简报
+- 12 类容器化诱饵，含面向 AI agent 的假 MCP 服务器与 3 个 CVE 诱饵
+- 52 条 YAML 规则的 IP 威胁评分（0-100）与攻击活动聚类
+- SSH/Telnet/FTP/MySQL/Redis/Web 登录凭据与投递文件（SHA-256）捕获
+- Inspektor AI 分析师（Amazon Bedrock）与 PDF 简报导出
 
 ## 适用场景
 
-- 部署蜜罐诱饵并集中管理多个 agent 节点
-- 对攻击 IP 进行规则评分并导出 STIX 2.1 情报
-- 让 AI 分析师解读攻击事件并生成 PDF 简报
+- 在企业网络外围部署诱饵传感器捕获攻击行为
+- 对扫描和爆破来源 IP 做自动化评分与聚类溯源
+- 通过 AI 分析师对话式调查蜜罐捕获的攻击活动
+- 将捕获指标以 STIX 2.1 导出对接威胁情报平台
 
 ## 场景标签
 
@@ -37,8 +38,8 @@ Manager/agent 架构的分布式蜜罐框架：轻量 agent 部署各处，经 m
 
 ## 证据(README 行号)
 
-> L26: Most honeypots give you a wall of logs. **Melissae gives you a fleet of decoys, a verdict on every attacker, and an
-> L31: - **Inspektor AI** : Optional threat analyst on AWS Bedrock + LangChain; chat with your hive, export PDF briefings.
+> L3:  A distributed honeypot framework that lures attackers, scores them, and tells you the story of the attack.
+> L38: - **Inspektor AI** : Optional analyst on Amazon Bedrock. Chat with your hive and export PDF briefings.
 
 ## 星数曲线
 
@@ -54,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-10-31 · 置信度 high · 依据 README sha `c5b8a367cbc3` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-29 · 置信度 mid · 依据 README sha `e0f113948728` · [字段定义](../../DATASET.md)*

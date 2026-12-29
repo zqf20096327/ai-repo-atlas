@@ -2,9 +2,9 @@
 
 ⭐ 14 · NOASSERTION · 推送 2026-12-21 · [GitHub](https://github.com/naftiko/fleet) · [官网](https://shipyard.naftiko.io/fleet/) · 组织维护
 
-**面向开发团队的 Spec 驱动 API 集成平台（三组件）**
+**企业将既有 API 治理为 agent 可用能力的平台**
 
-Naftiko Fleet 是面向开发者、团队和企业的 Spec-Driven Integration 平台，覆盖从编写能力（capability）到规模化运营治理的全流程。由三个可独立使用的组件组成：Crafter（VS Code 兼容 IDE 扩展，编辑并 lint Ikanos 规范）、Warden（Backstage 集成，负责编目、脚手架与交付）、Skipper（Kubernetes 集成，部署运营能力集群）。平台依赖的 Ikanos 与 Polychro 为 Apache 2.0 开源；提供无需安装的在线 Playground 教程。
+Naftiko Fleet 是面向业务自动化的 agentic 能力平台，提出 Spec-Driven Integration，将既有 API 与数据封装为围绕 agent 任务组织、可治理的 capabilities。由三个可独立采用的组件组成：Crafter（VS Code 扩展，编辑 Ikanos 规范并用 Polychro lint）、Warden（Backstage 集成，负责目录、脚手架与交付）、Skipper（Kubernetes 集成，部署与运维）。底层 Ikanos 与 Polychro 为 Apache 2.0 开源；文档在 Naftiko Shipyard，另有免安装的 Playground 教程。
 
 ## 筛选速览
 
@@ -20,25 +20,24 @@ Naftiko Fleet 是面向开发者、团队和企业的 Spec-Driven Integration �
 
 ## 能力要点
 
-- 三组件架构：Crafter/VS Code 扩展、Warden/Backstage 集成、Skipper/Kubernetes 集成
-- 各组件可独立采用，不要求互相依赖
-- 核心依赖 Ikanos 与 Polychro 均为 Apache 2.0 开源
-- 提供在线 Playground 三条教程轨道（上下文工程/API 复用/API 编排）
+- 三个组件分别覆盖编写、治理、部署运维环节，可独立采用
+- 基于 Ikanos 声明式 MCP 框架与 Polychro 规范 linter
+- 提供 Playground 交互式教程（上下文工程、API 复用、编排三条路线）
 
 ## 适用场景
 
-- 在 IDE 中编写并 lint Ikanos 规范以定义 API 能力
-- 通过 Backstage 编目、脚手架化并交付 API 能力
-- 在 Kubernetes 上部署并运营一组受治理的能力
+- 把公司现有 API 治理成供 agent 调用的能力目录
+- 在 Kubernetes 上批量部署与运维 agent 能力
+- 在 VS Code 中编写并校验能力规范
 
 ## 场景标签
 
-`代码生成` · 领域:编码与开发
+`Agent 框架` · 领域:Agent 开发
 
 ## 证据(README 行号)
 
-> L3: Welcome to the **Naftiko Fleet**, the Enterprise platform for Spec-Driven Integration — reinventing API integration 
-> L9: The Naftiko Fleet delivers Spec-Driven Integration **end to end**, from authoring a capability to operating and gove
+> L3: **Naftiko Fleet** is the agentic capability platform, for trusted business automation. It applies Spec-Driven Integr
+> L11:  - Crafter is an **extension for VS Code** compatible IDEs to edit Ikanos specs and lint them with Polychro,
 > L13:  - Skipper is a **Kubernetes integration** to deploy and operate a fleet of capabilities.
 
 ## 星数曲线
@@ -55,4 +54,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-10-31 · 置信度 mid · 依据 README sha `5253edf7ea7a` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-29 · 置信度 high · 依据 README sha `aee6f2f98864` · [字段定义](../../DATASET.md)*

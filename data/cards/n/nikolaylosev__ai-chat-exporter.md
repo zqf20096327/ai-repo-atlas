@@ -2,15 +2,15 @@
 
 ⭐ 14 · TypeScript · MIT · 推送 2026-12-27 · [GitHub](https://github.com/nikolaylosev/ai-chat-exporter) · 个人维护
 
-**把 Claude/Gemini/Grok/ChatGPT/DeepSeek 对话导出为 Markdown 的浏览器扩展**
+**把九个 AI 聊天平台的对话与附件导出为 Markdown 的 Chrome 扩展**
 
-Chrome 扩展，通过各平台网页版自身的内部接口读取会话，将对话连同上传与模型生成的文件导出到本地：支持 Markdown（含 YAML frontmatter）、HTML、JSON、docx 格式，支持单条、批量（搜索/日期过滤/勾选）、项目与 Gemini 笔记本导出，输出目录可直接作为 Obsidian vault 使用。内置本地归档全文搜索。声明为非官方独立项目，依赖未文档化内部接口，平台变更可能使其失效；无服务器、无遥测。
+Chrome 浏览器扩展，通过各平台网页端使用的内部接口读取用户自己的会话，将对话保存为 Markdown（含 YAML frontmatter、思考/搜索/工具调用的折叠块），并把聊天中的上传文件、生成图片、artifacts 等按原始格式存入独立文件夹；支持 Claude、Gemini、Grok、ChatGPT、DeepSeek、Qwen、Alice AI、GigaChat、Perplexity 九个平台，可导出项目与 Gemini 笔记本，输出可直接放入 Obsidian 仓库。扩展无服务器、无遥测，数据留在本机。README 声明项目仍在开发中，且各平台接口变更可能导致失效。
 
 ## 筛选速览
 
 | 维度 | 判定 | 备注 |
 |---|---|---|
-| AI 角色 | `ai-enhanced` | 去掉 AI 部分产品仍成立 |
+| AI 角色 | `ai-ecosystem` | LLM/agent 周边工具 |
 | 许可风险 | `permissive` | MIT |
 | 部署形态 | `desktop` | 安装包/桌面程序 |
 | 模型依赖 | — | README 未给出锁定关系 |
@@ -20,24 +20,25 @@ Chrome 扩展，通过各平台网页版自身的内部接口读取会话，将�
 
 ## 能力要点
 
-- 导出对话为 Markdown/HTML/JSON/docx，附件保留原格式
-- 支持单条、批量、项目与 Gemini 笔记本导出
-- 内置本地归档搜索（多语言词形、短语、多过滤条件）
-- 无服务器、无遥测，数据全部留在本机
+- 支持九个平台的对话批量导出（搜索、日期过滤、勾选）
+- Markdown/HTML/JSON/.docx 多种输出格式，含思考与引用的折叠块
+- 项目（Claude/ChatGPT/Grok/Qwen）与 Gemini 笔记本整体导出
+- 无服务器无遥测，可直写 Obsidian 仓库或通过 Local REST API 插件
 
 ## 适用场景
 
-- 把各家 AI 对话归档进 Obsidian 笔记库
-- 定期备份 Claude/ChatGPT 等平台的全部聊天记录
-- 本地全文检索历史 AI 对话与附件
+- 把我的 Claude/ChatGPT 聊天记录和附件定期备份到本地
+- 将 AI 对话整理进 Obsidian 知识库
+- 批量导出一个项目下的全部对话与文件
 
 ## 场景标签
 
-`知识库管理` · 领域:知识与检索
+ · 领域:效率工具/数据导出
 
 ## 证据(README 行号)
 
 > L9: A Chrome extension that saves your conversations from **claude.ai**, **gemini.google.com**, **grok.com**, **chatgpt.
+> L16: > The extension reads your conversations through the same undocumented internal interfaces that the claude.ai, gemi
 > L34: - Everything stays on your computer. The extension has no server, no analytics and no telemetry.
 
 ## 星数曲线
@@ -54,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-11-27 · 置信度 high · 依据 README sha `3e6486a9327b` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-29 · 置信度 high · 依据 README sha `61201e9e86f4` · [字段定义](../../DATASET.md)*

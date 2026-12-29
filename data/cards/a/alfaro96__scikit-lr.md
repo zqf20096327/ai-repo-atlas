@@ -2,9 +2,9 @@
 
 ⭐ 15 · Python · MIT · 推送 2026-12-21 · [GitHub](https://github.com/alfaro96/scikit-lr) · [官网](https://alfaro96.github.io/scikit-lr/) · 个人维护
 
-**scikit-learn 兼容的标签排序与偏标签排序机器学习库**
+**兼容 scikit-learn 的标签排序与部分标签排序 Python 库**
 
-基于 scikit-learn 构建的 Python 机器学习库，解决标签排序与偏标签排序问题：为每个样本预测一组标签的完整排序（偏标签排序允许并列）。提供最近邻与决策树排序器、将标签排序分解为标准学习问题的分解式排序器、dummy 排序器及配套评价指标，全部遵循 scikit-learn API，可配合管道、交叉验证与超参数搜索使用。2019 年起源于 Juan Carlos Alfaro Jiménez 的博士论文，MIT 许可发布。
+scikit-lr 是构建在 scikit-learn 之上的 Python 包，处理标签排序（label ranking）与带并列的部分标签排序（partial label ranking）两类学习任务：每个样本对应一组标签的排序而非单一类别，模型为新样本预测该排序。提供的估计器与评价指标遵循 scikit-learn API，可与 pipeline、交叉验证、超参数搜索等工具配合使用。要求 Python ≥3.13，通过 pip 安装，含 Cython 扩展，项目源于 2019 年的博士论文。
 
 ## 筛选速览
 
@@ -20,19 +20,20 @@
 
 ## 能力要点
 
-- 提供最近邻与决策树两类排序器，覆盖标签排序与偏标签排序
-- 遵循 scikit-learn API，可配合 pipeline、交叉验证、超参数搜索
-- 包含分解式标签排序器与 dummy 排序器及评价指标
+- 提供标签排序与部分标签排序的估计器和评价指标
+- 遵循 scikit-learn API，兼容 pipelines、交叉验证与超参数搜索
+- 含 Cython 扩展，发布 wheel 包
+- MIT 许可证分发
 
 ## 适用场景
 
-- 我在做偏好学习/标签排序任务，需要 sklearn 风格的估计器
-- 我想把标签排序模型纳入现有的 sklearn 流水线与调参流程
-- 需要用 dummy 排序器作为基线对比
+- 为每个样本预测一组标签的完整排序而非单分类
+- 处理预测结果允许并列的部分标签排序问题
+- 在 scikit-learn 工作流（pipeline、网格搜索）中使用排序学习模型
 
 ## 场景标签
 
- · 领域:机器学习/偏好学习
+ · 领域:机器学习/排序学习
 
 ## 证据(README 行号)
 
@@ -53,4 +54,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-10-30 · 置信度 high · 依据 README sha `f4efacc36aed` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-29 · 置信度 high · 依据 README sha `2aa81b480cfe` · [字段定义](../../DATASET.md)*

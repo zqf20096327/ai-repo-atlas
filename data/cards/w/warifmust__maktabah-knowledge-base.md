@@ -2,9 +2,9 @@
 
 ⭐ 14 · Python · MIT · 推送 2026-12-24 · [GitHub](https://github.com/warifmust/maktabah-knowledge-base) · 个人维护
 
-**即插即用的伊斯兰 RAG 知识库（圣训/祷词/教法/经注）向量数据**
+**即插即用的伊斯兰教 RAG 知识库集合，预计算向量可导入多种向量库**
 
-提供多套预计算向量嵌入的伊斯兰知识库，覆盖圣训、祷词、教法、经注类别，嵌入统一使用 openai/text-embedding-3-large（1024 维 Cosine），包含阿拉伯语与英语文本。数据以 .jsonl.gz 与 .snapshot 形式经 GitHub Releases 发布，附带导入脚本可直接导入 Qdrant、pgvector、ChromaDB、sqlite-vec 等，并给出向其他向量库迁移的通用格式说明。嵌入模型与维度绑定，跨模型使用需用包内原始文本重新嵌入。
+提供预计算向量嵌入的伊斯兰知识库（圣训、祈祷词、教法、经注），覆盖 Hisnul Muslim、Nawawi 40 Hadith 及 Sahih al-Bukhari 30 卷、Riyad as-Salihin 等合集，统一使用 openai/text-embedding-3-large（1024 维 Cosine）嵌入，可零重嵌入导入 Qdrant、pgvector、ChromaDB、sqlite-vec 等。每个 .jsonl.gz 包含清洗后的阿英双语文本与元数据，可用其他模型自行重嵌入。构建流程含来源校验、Vision OCR、结构感知分块与两层检索质量检查；脚本与 schema 为 MIT 许可，各知识库的版本归属记录在其 manifest 中。
 
 ## 筛选速览
 
@@ -20,16 +20,16 @@
 
 ## 能力要点
 
-- 预计算向量嵌入，导入向量库无需重新嵌入
-- 支持 Qdrant/pgvector/ChromaDB/sqlite-vec 及任意向量库的 .jsonl.gz 通用格式
-- 统一使用 text-embedding-3-large 1024 维嵌入，附 manifest.json 记录模型与维度
-- 构建流程含来源校验、Vision OCR、结构感知分块与双层检索 QA
+- 预计算向量嵌入，导入向量库零重嵌入
+- 支持 Qdrant/pgvector/ChromaDB/sqlite-vec 及任意向量库的导入脚本
+- .jsonl.gz 通用格式含清洁文本与元数据，可换模型重嵌入
+- 构建管线含来源校验、Vision OCR 与两层检索 QA
 
 ## 适用场景
 
-- 为伊斯兰知识问答 RAG 应用快速导入现成向量数据
-- 在 n8n/Dify 等无代码平台中挂载圣训或祷词知识库
-- 用 LangChain/LlamaIndex 等框架构建自定义检索应用
+- 为 n8n/Dify/AnythingLLM 等平台快速接入伊斯兰知识库做 RAG
+- 用 LangChain/LlamaIndex 构建圣训或教法问答应用
+- 在本地 SQLite（sqlite-vec）离线检索宗教文本
 
 ## 场景标签
 
@@ -38,7 +38,7 @@
 ## 证据(README 行号)
 
 > L3: Open-source, plug-and-play Islamic RAG knowledge bases (**Hadith, Dua, Fiqh, Tafsir**) with pre-computed vector embe
-> L7: All KBs use `openai/text-embedding-3-large` (`1024`-dim Cosine) with Arabic + English text unless noted otherwise.
+> L5: ## Available Knowledge Bases
 
 ## 星数曲线
 
@@ -54,4 +54,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-03 · 置信度 mid · 依据 README sha `c3088da57dc2` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-29 · 置信度 mid · 依据 README sha `f3ffccdd9974` · [字段定义](../../DATASET.md)*

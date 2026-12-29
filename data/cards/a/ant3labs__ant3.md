@@ -2,9 +2,9 @@
 
 ⭐ 15 · Rust · MIT · 推送 2026-12-27 · [GitHub](https://github.com/ant3labs/ant3) · [官网](https://github.com/ant3labs/ant3#quick-start) · 组织维护 · 中文 README
 
-**本地优先的 Rust 多智能体平台：agent 通过信息素协作**
+**本地优先的多智能体平台：agent 通过共享任务板协作**
 
-以 Rust 编写的本地优先多智能体平台，单一二进制，无需外部数据库或 Node 构建。用户在任务板上发布带验收标准的任务，对等 agent 自主认领、拆分与接力，通过信息素式痕迹场（30 分钟半衰期蒸发）、能量预算、CAS 冲突裁决和独立审查者验证来协调。控制面强制容量与预算约束；可选自选模式（ANT3_SELF_SELECT=1）由 agent 自行认领任务。模型/工具循环可作独立 crate 使用。状态为 pre-1.0，定位为可信环境的本地平台。
+用 Rust 编写的本地优先多智能体平台，agent 在共享任务板（SQLite 后端）上认领、拆分与合并工作，通过信息素痕迹场（30 分钟半衰期蒸发）、响应阈值分工、CAS 版本冲突裁决、预算即能量计费等蚁群机制实现自组织协调。人类设定验收标准并保留最终审核权，独立 reviewer 实例审计结果。提供 Server 归档包安装，含内置 Harness 与 CLI（ant3 board/ant3 debug），可配置模型或注册 ACP executor。
 
 ## 筛选速览
 
@@ -12,7 +12,7 @@
 |---|---|---|
 | AI 角色 | `ai-ecosystem` | LLM/agent 周边工具 |
 | 许可风险 | `permissive` | MIT |
-| 部署形态 | `None` |  |
+| 部署形态 | `desktop` | 安装包/桌面程序 |
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |
 | 安装摩擦 | `low` | 无编译、无系统依赖或容器化 |
@@ -20,16 +20,16 @@
 
 ## 能力要点
 
-- 信息素痕迹场协调（强化/蒸发 30 分钟半衰期）
-- 能量预算机制：调度预留、结算按实际用量、验收返还
-- 独立审查者实例对照验收标准自动验收或打回
-- 模型/工具循环可作独立 Rust crate 使用
+- 信息素痕迹场：浓度强化与蒸发机制引导任务分配
+- Root blackboard + 基于证据强度的冲突裁决
+- Budget-as-energy：调度预留能量、结算按实际用量计费
+- 独立验证：新 reviewer 实例按验收标准审计冻结结果
 
 ## 适用场景
 
-- 发布带验收标准的任务让 agent 群体自主完成
-- 在同一任务与预算下对比单 agent 与 swarm 的表现
-- 将模型/工具循环作为库嵌入自己的 Rust 程序
+- 让多个本地 agent 在共享任务板上协作完成可拆分的工作
+- 以验收标准与人工终审控制 agent 集群产出
+- 在无守护进程/模型凭据下运行 standalone runtime 体验机制
 
 ## 场景标签
 
@@ -37,8 +37,8 @@
 
 ## 证据(README 行号)
 
-> L14: **Ant³ (Ant3) is a local-first multi-agent platform built in Rust.** Publish a task with acceptance criteria, and p
-> L65: Ant³ speaks **OpenAI-compatible Chat Completions**, **OpenAI Responses**, and **Anthropic Messages**. Configuration
+> L13: Ant³ is a local-first platform for peer AI agents. Agents claim, split, and combine work on a shared task board. Th
+> L44: Configure a model or register an ACP executor before publishing tasks. Use `ant3 board` to manage tasks and `ant3 d
 
 ## 星数曲线
 
@@ -54,4 +54,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-03 · 置信度 high · 依据 README sha `4e58fad9fca2` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-29 · 置信度 high · 依据 README sha `612e9c28eab5` · [字段定义](../../DATASET.md)*

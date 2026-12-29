@@ -2,9 +2,9 @@
 
 ⭐ 14 · JavaScript · MIT · 推送 2026-12-13 · [GitHub](https://github.com/ashish7802/awesome-api-skills) · [官网](https://awesome-api-skills-6y6z.vercel.app) · 个人维护
 
-**给 AI 编码 agent 用的 API 技能清单（125 个 SKILL.md）**
+**为 AI 编码 agent 提供 141 个 API 集成技能规范的知识库**
 
-面向 Claude Code、Cursor、Codex CLI 等 AI 编码 agent 的技能库：提供 125 个经 schema 校验的 SKILL.md 上下文规范，覆盖 AI/LLM、支付、认证、数据库、部署等 15 类技术域，为 agent 注入 API 参数、防幻觉清单与代码模式，避免过期 SDK 用法、签名校验错误等缺陷。将技能目录复制到工作区即可使用，另提供 CLI 搜索校验工具与 React+Vite 交互式浏览应用，仓库含 169 项测试与 273 条知识图谱边的自动验证流程。
+仓库收录 141 个经 JSON Schema 校验的 API `SKILL.md` 规范与 555 个 UI/UX 前端技能，覆盖支付、认证、数据库、消息、云服务等类别，配套 323 边知识图谱与 @awesome-api-skills/validator 校验器。每条技能声明 verificationTier（官方维护/沙箱实测/文档核对等 6 级），README 说明全部 141 条为社区编写、official 标记均为 false。使用方式为浅克隆后直接复制到项目的 .claude/skills/ 并在提示中引用，或通过 npm 构建的 CLI 与 Web 应用浏览。MIT 许可。
 
 ## 筛选速览
 
@@ -20,26 +20,25 @@
 
 ## 能力要点
 
-- 125 个 schema 校验的 SKILL.md 技能，覆盖 15 个技术域
-- 复制到 .claude/skills/ 等目录即可使用，零依赖
-- CLI 支持搜索、校验与检视技能
-- 自动验证管线：schema 强制、169 项测试、273 条知识图谱边
+- 141 个 schema 校验的 API SKILL.md 与 555 个 UI/UX 技能，附验证分级元数据
+- 323 边知识图谱与倒排索引搜索、CLI 与交互式 Web 应用
+- npm run benchmark 提供本地可复现的解析/搜索/校验基准
+- 225 项 Vitest 测试覆盖 CLI 安全、契约/HMAC 离线测试等
 
 ## 适用场景
 
-- 给 Claude Code/Cursor 等 agent 注入 Stripe、Clerk 等 API 的正确用法
-- 避免 AI 生成代码中的过期 SDK 方法与限流问题
-- 浏览与检索可用的 API 技能目录
+- 让 Claude Code/Cursor 等 agent 依据 SKILL.md 生成正确的 API 集成代码
+- 查阅某 API 的常见 AI 生成误区与生产检查清单
+- 为编写新的 API 技能贡献提供校验与图谱构建工具链
 
 ## 场景标签
 
-`提示工程` `精选清单` · 领域:Agent 开发
+`精选清单` `提示工程` · 领域:Agent 开发
 
 ## 证据(README 行号)
 
-> L5: ### Production-ready, schema-validated `SKILL.md` context specifications that teach AI coding agents how to work wit
-> L27: `awesome-api-skills` resolves this by providing **125 curated, schema-validated `SKILL.md` context files**. Droppin
-> L71: Our catalog covers **125 verified skills** across 15 core technical domains:
+> L5: ### Structured, strictly schema-validated `SKILL.md` context specifications for AI coding agents — covering **141 AP
+> L29: `awesome-api-skills` provides **141 strictly schema-validated API `SKILL.md` specifications** (`skills/`) and **555
 
 ## 星数曲线
 
@@ -55,4 +54,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-10-31 · 置信度 high · 依据 README sha `623ce2ef3685` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-29 · 置信度 high · 依据 README sha `11dfda4c57a1` · [字段定义](../../DATASET.md)*

@@ -2,9 +2,9 @@
 
 ⭐ 15 · JavaScript · MIT · 推送 2026-12-21 · [GitHub](https://github.com/Gavri-dev/kAIhoot) · [官网](https://github.com/Gavri-dev/kAIhoot/releases) · 个人维护
 
-**Kahoot 实时答题的 AI Chrome 扩展，自动作答全题型**
+**Kahoot 实时自动答题助手：读题即调用 GPT 作答**
 
-Chrome MV3 浏览器扩展：加入 Kahoot 游戏后拦截浏览器与服务器间的 WebSocket 获取题目数据，调用用户自备的 OpenAI API（默认 gpt-5-mini，视觉题用 gpt-4.1）生成答案并通过 DOM 操作与 WS 提交自动作答。覆盖选择题、多选、地图 Pin-It、排序、滑条、开放题与图片题，支持答案延迟与静默模式。无后端、无遥测，API key 仅存本地；需房主开启设备端显示题目方能工作。基于 QuizGPT 扩展开发，声明仅供教育研究用途。
+Chrome 扩展（MV3）与 iOS/Android 油猴脚本：拦截浏览器与 Kahoot 服务器的 WebSocket 连接获取题目，发送至用户自备的 OpenAI API key，返回后高亮、点击或通过 DOM/WS 提交答案。支持选择题、判断、多选、Pin-It 地图/图片、排序、滑块数值、开放作答等全部题型，图片题自动回退到视觉模型。无服务器、无账号，key 存于本地。前提是房主开启“在玩家设备显示题目”选项；官方声明仅供教育与研究用途。
 
 ## 筛选速览
 
@@ -20,16 +20,15 @@ Chrome MV3 浏览器扩展：加入 Kahoot 游戏后拦截浏览器与服务器�
 
 ## 能力要点
 
-- 拦截 WebSocket 在题目渲染前获取数据并实时作答
-- 覆盖全部题型，含 Pin-It 地图坐标估算与视觉模型兜底
-- 自带 API key、无后端无遥测，key 存于 chrome.storage.local
-- 提供答案延迟（0-30 秒）与静默模式
+- 拦截 WebSocket 获取题目，加载动画期间即提交答案
+- 支持全部题型，含 Pin-It、排序、滑块与开放作答
+- 使用用户自己的 OpenAI key，无中间服务器与遥测
+- 答案带题目 id 校验，状态徽章区分 Answered/Rejected/未确认
 
 ## 适用场景
 
-- 在 Kahoot 实时游戏中自动作答
-- 处理含图片、代码、公式的题目
-- 延迟作答以控制答题节奏
+- 在 Kahoot 直播对局中实时获取各题型的 AI 答案
+- 研究浏览器扩展的 WebSocket 拦截与 DOM 操作方式
 
 ## 场景标签
 
@@ -38,6 +37,7 @@ Chrome MV3 浏览器扩展：加入 Kahoot 游戏后拦截浏览器与服务器�
 ## 证据(README 行号)
 
 > L5: ### AI-Powered Kahoot Bot Auto-Answer Chrome Extension
+> L27: kAIhoot works on **every** question type Kahoot offers, answers in real-time during live games, and runs entirely o
 > L138: When you join a Kahoot game, the extension intercepts the WebSocket connection between your browser and Kahoot's s
 
 ## 星数曲线
@@ -54,4 +54,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-10-31 · 置信度 high · 依据 README sha `3eeef21f70d8` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-29 · 置信度 high · 依据 README sha `dde04f3e011c` · [字段定义](../../DATASET.md)*

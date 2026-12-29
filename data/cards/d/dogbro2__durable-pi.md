@@ -2,9 +2,9 @@
 
 ⭐ 14 · TypeScript · MIT · 推送 2026-12-26 · [GitHub](https://github.com/dogbro2/durable-pi) · 个人维护 · 中文 README
 
-**自架多用户 AI 工作台：持久 agent + 知识库 + 可分享文件**
+**自架在 Cloudflare 免费套餐上的多用户 AI agent 工作台**
 
-部署到自己的 Cloudflare 账号的多用户 AI 工作台：单个 Worker 加每用户一个 Durable Object（SQLite 存储），无需外部数据库或 VPS。内置 agent 循环（pi-durable）支持任务持久化、cron 自动化、26 个工具（网页搜索、MCP、子 agent、QuickJS codemode）与工具审批；知识库用 FTS5 中文 bigram 分词与 bm25 检索；文件可一键生成自有域名上的只读分享页。模型通过设置中填入任意 OpenAI 兼容端点接入，无内置 provider。
+由一个 Cloudflare Worker 加每用户一个 Durable Object 构成的自托管工作台：agent 任务先持久化后执行，浏览器关闭后 cron 与 goal 模式继续运行；每用户独立空间（邀请码管理、数据隔离）、FTS5 中文 bigram 分词的知识库检索、自有域名下的只读分享页、12 个技能的审计门（拦截 Python/shell/未声明网络调用）、26 个内置工具（含 MCP、并行子代理、QuickJS 沙箱）。模型端点需用户自行配置，无内置 provider。
 
 ## 筛选速览
 
@@ -20,26 +20,27 @@
 
 ## 能力要点
 
-- 每用户独立 Durable Object：会话/文件/记忆/知识库/分享令牌隔离
-- 技能安装前确定性审计：Python/shell/二进制/未声明网络被阻止
-- FTS5 中文 bigram 分词知识库，可选 Workers AI + Vectorize 向量检索
-- 文件一键分享到自有域名的只读页面，带过期与撤销
+- 任务先持久化后执行，Durable Object 重启后继续运行
+- 每用户 FTS5 知识库，可选 Workers AI 或 OpenAI 兼容 embedding 做向量检索
+- 12 个技能装前确定性审计，阻止 Python/shell/二进制/未声明网络调用
+- 26 个内置工具：web 搜索、MCP、分享链接、并行子代理、QuickJS codemode
 
 ## 适用场景
 
-- 自建一个团队可用的多用户 AI 工作区
-- 把 AI 生成的报告以链接形式分享给他人
-- 为中文文档搭建可检索的知识库问答
+- 在自己的 Cloudflare 账号部署一个多用户 AI 工作台
+- 团队按邀请码隔离使用，各自拥有会话、文件与知识库
+- 把 agent 生成的报告一键发布为自有域名上的只读分享页
+- 导入 Markdown/文本/URL 构建中文优先的个人知识库
 
 ## 场景标签
 
-`文档问答` `AI 助手` · 领域:对话与助手
+`AI 助手` `知识库管理` · 领域:对话与助手
 
 ## 证据(README 行号)
 
 > L5: ### Your own multi-user AI workspace, on Cloudflare's free tier.
 > L43: - **A durable agent, not a chat shell.** Work is persisted before it runs. Restart the Durable Object and it contin
-> L61: Requirements: Node.js 22, a Cloudflare account (the free plan is enough), and an OpenAI-compatible model endpoint o
+> L46: - **A knowledge base that answers first.** Per-user FTS5 index with Chinese bigram tokenization and bm25. The top 3
 
 ## 星数曲线
 
@@ -55,4 +56,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-11-20 · 置信度 high · 依据 README sha `0d98c7929738` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-29 · 置信度 high · 依据 README sha `0feb342147d6` · [字段定义](../../DATASET.md)*

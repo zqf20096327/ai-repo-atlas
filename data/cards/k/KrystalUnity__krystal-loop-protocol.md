@@ -1,10 +1,10 @@
 # KrystalUnity/krystal-loop-protocol
 
-⭐ 14 · Python · NOASSERTION · 推送 2026-11-18 · [GitHub](https://github.com/KrystalUnity/krystal-loop-protocol) · [官网](https://krystalunity.com/krystal-loop) · 组织维护
+⭐ 14 · Python · NOASSERTION · 推送 2026-11-18 · [GitHub](https://github.com/KrystalUnity/krystal-loop-protocol) · [官网](https://krystalunity.com/krystal-loop) · 个人维护
 
-**廉价模型编码+前沿模型复核的 AI 编码循环运行器**
+**低成本模型写码+前沿模型审查的编码工作循环与一键运行器**
 
-提供一条命令的编码任务循环运行器：低成本低成本模型在仓库沙箱副本中构建改动，运行器执行用户声明的检查，另一模型家族的评审者读取任务、diff 与检查输出的紧凑包进行复核；每个阻断性发现附带探针测试，失败才触发有界修复，最终产出补丁、明文回执与决策。回执可重算验证，成本上限、步数上限与修复上限可配置。要求 Linux/WSL、Python 3.11+、Git 与 bubblewrap。
+KLP 是一个 AI 编码工作的循环协议与一键命令运行器：低成本模型在仓库沙箱副本中构建变更，运行器执行用户声明的检查，另一模型家族的审查者读取紧凑上下文包（任务、diff、检查输出）复核，发现项需附带失败探针测试才能确认并触发有界修复，最终输出补丁、可复算回执与决策。在 66 个公开基准任务上报告解决 59 个、单任务 $0.046；要求 Linux/WSL、Python 3.11+、Git 与 bubblewrap，许可证对个人和小企业免费。
 
 ## 筛选速览
 
@@ -20,26 +20,26 @@
 
 ## 能力要点
 
-- 低成本 worker 沙箱构建、独立 critic 复核确切结果的双模型循环
-- 每个阻断发现附带探针测试，以失败测试确认后才启动修复
-- 每次运行产出可重算的回执，附成本/步数/修复上限
-- Semio 协议以类型化消息承载多 agent 交接
+- worker/critic 双模型循环，回执中的数字可用 bench.verify 复算
+- 发现项须由失败的探针测试确认，非审查者意见即可触发修复
+- 一次 pipx 安装 + klp init/run 即可运行，支持任意 OpenAI 兼容端点
+- Semio 协议用类型化消息替代聊天协调多 agent 交接
 
 ## 适用场景
 
-- 在我的仓库上用一条命令跑编码任务并拿到可复算的回执
-- 为团队控制 AI 编码的每次改动成本与验收证据
-- 让多个 agent 协作处理互相冲突的功能补丁
-- 改动涉及安全或资金时对每次变更做能力门禁检查
+- 用低成本模型完成日常编码任务并用前沿模型把关结果
+- 复算或用自己的 API key 重跑基准验证成本数据
+- 在改动涉及安全、资金等关键能力时用 Critical 路径做能力门禁
 
 ## 场景标签
 
-`多智能体` `代码审查` `编码 Agent` · 领域:Agent 开发
+`多智能体` `编码 Agent` `代码审查` `模型评测` · 领域:Agent 开发
 
 ## 证据(README 行号)
 
 > L8: Krystal Loop Protocol (KLP) is a loop for AI coding work, with a one-command
-> L101: - **Requirements:** Linux or WSL, Python 3.11+, Git and bubblewrap.
+> L106: - **Models:** any OpenAI-compatible endpoint for the worker and the critic,
+> L206: Markdown, and add Semio when several agents share a project.
 
 ## 星数曲线
 
@@ -55,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-11-18 · 置信度 high · 依据 README sha `8e9d2ff92c5a` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-29 · 置信度 high · 依据 README sha `d33e145a225a` · [字段定义](../../DATASET.md)*

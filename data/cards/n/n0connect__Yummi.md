@@ -2,9 +2,9 @@
 
 ⭐ 14 · Go · Apache-2.0 · 推送 2026-12-26 · [GitHub](https://github.com/n0connect/Yummi) · 个人维护
 
-**AI 渗透测试指挥平台：自然语言驱动 Kali 沙箱红队作业**
+**给红队/渗透测试人员：自然语言驱动的自主渗透测试平台**
 
-面向渗透测试人员的自治红队平台：操作员给定目标与一句话目标，Go 编排器内的 agent（12 节点 Graph 状态机或 Eino ADK 后端）规划并在加固 Kali Linux 沙箱中执行，沙箱提供 MCP 工具目录、浏览器自动化、tmux 终端、Metasploit/Impacket 等工具与专科子 agent。独立 Rust 网关通过 nftables 实施 fail-closed 出口管控（四种模式，重启复位 block_all），策略变更以 SHA-256 哈希链审计。支持本地 Ollama 或 OpenRouter/OpenAI 兼容端点。以 Docker Compose 部署，Web UI 于 3000 端口管理；仅限 Linux/macOS/WSL2。
+Yummi 将自然语言目标转化为带工具取证记录的安全工作流，驱动一个 Kali Linux 沙箱工作台（含 MCP 工具、渗透技能与子 agent），并由独立 Rust 网关在模型之外通过 nftables 强制 fail-closed 包级网络策略。架构含五个组件：Go 编排器、Rust 网关、Kali 沙箱、docker-proxy 代理与 React Web UI（端口 3000）。支持本地模型（Ollama）或 OpenRouter/OpenAI 兼容云端推理，提供 Docker Compose 部署、出口流量四模式控制、SHA-256 防篡改审计链与多格式报告生成。仅支持 Linux/macOS/WSL2 环境。
 
 ## 筛选速览
 
@@ -20,25 +20,26 @@
 
 ## 能力要点
 
-- 自然语言转安全工作流，agent 在 Kali 沙箱内自治执行并记录工具证据
-- 独立 Rust 网关以 nftables 强制 fail-closed 出口策略，AI agent 不管理防火墙规则
-- 双 agent 后端（Graph 状态机 / Eino ADK），支持本地 Ollama 与 OpenAI 兼容端点
-- 资产图谱、代理流量摄取与 HackerOne/Bugcrowd 等多格式报告生成
+- fail-closed Rust 网关通过 nftables 强制包级网络策略，AI 不管理防火墙
+- Kali 沙箱 MCP 工具目录：渗透工具、Chromium 自动化、tmux 终端、沙箱内网络研究
+- 本地模型（gpt-oss/qwen3 via Ollama）与 OpenRouter/OpenAI 兼容云端端点可选
+- 证据规则：finding 仅在成功命令输出中存在引用时标记 verified
 
 ## 适用场景
 
-- 授权渗透测试中用自然语言描述目标并让 agent 执行
-- 在受控出口策略下运行红队作业并留存防篡改审计链
-- 对漏洞发现进行 Oracle 验证并输出多格式报告
+- 用一句话目标启动自主渗透测试或 CTF 任务
+- 需要严格出口管控的隔离红队演练环境
+- 从代理流量生成 HackerOne/Bugcrowd 格式报告
 
 ## 场景标签
 
-`网络安全` `Agent 框架` · 领域:Agent 开发
+`网络安全` · 领域:学习与行业
 
 ## 证据(README 行号)
 
 > L21: Yummi translates natural language into security workflows with recorded tool evidence while enforcing strict operat
-> L43: - **Dual Agent Backends** — An explicit 12-node Graph State Machine (closed tag protocol; model choices remain nond
+> L43: - **Agent Engine** — CloudWeGo's Eino ADK with native tool calling, for local models and optional configured OpenAI
+> L64: 1. **orchestrator (Go)** — AI conductor, agent engine, execution store, and REST/WebSocket API.
 
 ## 星数曲线
 
@@ -54,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-10-31 · 置信度 high · 依据 README sha `b17af85f7fe2` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-29 · 置信度 high · 依据 README sha `a1b90697ef29` · [字段定义](../../DATASET.md)*

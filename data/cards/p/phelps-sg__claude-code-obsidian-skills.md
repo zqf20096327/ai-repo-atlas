@@ -2,9 +2,9 @@
 
 ⭐ 14 · Python · 推送 2026-12-20 · [GitHub](https://github.com/phelps-sg/claude-code-obsidian-skills) · 个人维护
 
-**把 Obsidian 库变为人/AI 共享知识库的 Claude Code 技能集**
+**把 Obsidian 仓库变成人与 AI 共享知识库的 Claude Code 技能集**
 
-一组 Claude Code 技能（SKILL.md 格式），将 Obsidian 库用作软件开发项目中人与 AI 共享的知识库。包含四个技能：Vault Manager 定义库约定并指导 agent 在发现架构时写笔记；Vault Auditor 定期检查矛盾、断链与潜在交叉洞察；External Sync 将 Notion/Confluence 等外部知识源桥接入库（含去重与人工确认）；WIP Dashboard 从库、GitHub 与外部工具生成看板。安装方式为复制技能目录到 .claude/skills/ 并手动配置路径与标签体系，是博客文章的配套材料，需按自身技术栈定制。
+以 Claude Code 插件形式提供的五个技能与配套 pkm 命令行工具：为 Obsidian vault 定义笔记约定，每次会话修改以 commit 记录会话与模型来源，每条论断带固定版本的引用（vault 内笔记、git 文件、任意文件、网页），pkm stale 可判定引用是否失效。通过 Hooks 实现笔记认领与并发会话隔离，冲突以标注方式记录而非覆盖。附 Vault Auditor 周期审计、Notion/Confluence 同步和 Kanban 看板生成。要求 Claude Code 2.1.275+、git、Python 3.9+，仅支持 Linux/macOS。
 
 ## 筛选速览
 
@@ -13,24 +13,24 @@
 | AI 角色 | `ai-ecosystem` | LLM/agent 周边工具 |
 | 许可风险 | `none` | — |
 | 部署形态 | `None` |  |
-| 模型依赖 | locked-api |  |
+| 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |
 | 安装摩擦 | `low` | 无编译、无系统依赖或容器化 |
 | 成熟度 | — | 结构信号不足 |
 
 ## 能力要点
 
-- 4 个技能：库读写管理、定期审计、外部源同步、看板生成
-- Vault Auditor 检查矛盾、断链并挖掘图结构隐含洞察
-- 通过 CLAUDE.md 指令引导 agent 优先查库而非直接搜代码
-- 需定制库路径、标签体系与外部工具引用
+- 每次会话修改生成带会话/模型署名的 git commit，pkm blame 逐行归属
+- 引用钉住所读版本，pkm stale 计算 cited 行 intact/changed/moved/gone
+- Hooks 实现笔记认领、二次编辑拒绝、崩溃后 claim 过期回收
+- 冲突按 stale/contested/resolved 分类记录，审计按图结构报告
 
 ## 适用场景
 
-- 让 Claude Code 在开发中沉淀和复用项目知识到 Obsidian
-- 审计共享库中的矛盾与断链
-- 把 Notion/Confluence 中的知识同步进 Obsidian 库
-- 生成跨工具的进行中工作看板
+- 让 Claude Code 会话先查共享知识库再从头检索
+- 多人多会话同时向同一 vault 写笔记而不互相覆盖
+- 定期审计笔记中的矛盾、失效引用与无依据论断
+- 把 Notion/Confluence 外部知识同步进 vault 并记录版本
 
 ## 场景标签
 
@@ -38,8 +38,9 @@
 
 ## 证据(README 行号)
 
-> L3: A set of Claude Code skills that turn an Obsidian vault into a shared knowledge base for human and AI collaboration 
-> L11: |**Vault Manager**|`/pkm`|Core read/write skill. Defines vault conventions and instructs the agent to write notes w
+> L3: A Claude Code plugin that turns an Obsidian vault into a shared knowledge base for human and AI collaboration. The s
+> L22: Requires Claude Code 2.1.275 or later, git, Python 3.9 or later, and Linux or macOS.
+> L17: |**`pkm`**|a command on the Bash tool's `PATH`|Commits, citations, staleness checks, line-by-line authorship, per-n
 
 ## 星数曲线
 
@@ -55,4 +56,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-10-31 · 置信度 high · 依据 README sha `b62eacf4a732` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-29 · 置信度 high · 依据 README sha `435c412a54d5` · [字段定义](../../DATASET.md)*

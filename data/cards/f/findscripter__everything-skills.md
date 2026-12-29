@@ -2,15 +2,15 @@
 
 ⭐ 15 · Python · NOASSERTION · 推送 2026-12-27 · [GitHub](https://github.com/findscripter/everything-skills) · [官网](https://findscripter.github.io/everything-skills/) · 个人维护 · 中文 README
 
-**按任务查找/组合/安装 Agent Skills 的技能目录与索引工具**
+**为 agent 检索/组合/安装技能的目录与工具库**
 
-以目录形式聚合 1,115 个技能文件夹（1,094 个现行、21 个归档、1 个模板），按 11 个卷组织，含 6,797 条关系边；另收录 4,700 条外部技能仓库索引条目（不捆绑技能本体）。提供 CLI 本地搜索（search/why/compose/show 命令）、Claude Code 插件市场安装与 skills CLI 单技能安装两种途径；compose 仅返回组合计划不执行。README 要求阅读各技能自身的许可与运行时依赖，部分条目审查状态标记为 unknown/unreviewed。
+以目录形式组织 1115 个 agent 技能（1094 在册、21 归档、1 模板），覆盖 11 个分卷，配 6797 条关系边；另索引 7734 个外部技能仓库条目。用户按任务检索技能、通过 search/bundle/compose 获取元数据与组合方案，经由 Claude Code 插件市场、skills CLI 或 Node.js CLI（无第三方依赖）安装到自己的 agent 环境。README 强调条目的评审状态与许可需另行核验，未捆绑外部仓库的技能正文。
 
 ## 筛选速览
 
 | 维度 | 判定 | 备注 |
 |---|---|---|
-| AI 角色 | `ai-knowledge` | 知识聚合/清单类 |
+| AI 角色 | `ai-ecosystem` | LLM/agent 周边工具 |
 | 许可风险 | `none` | NOASSERTION |
 | 部署形态 | `self-host` | docker 或自建部署 |
 | 模型依赖 | — | README 未给出锁定关系 |
@@ -20,16 +20,16 @@
 
 ## 能力要点
 
-- 1,115 个捆绑技能按 11 卷分类，6,797 条关系边（requires/related/combines_with）
-- Node.js CLI 提供本地搜索与技能关联查询，无第三方依赖
-- 支持 Claude Code 插件安装与 skills CLI 按单技能安装（Codex/Cursor/Gemini CLI 可用导航文件）
-- 4,700 条外部技能仓库目录按 6 类组织，含许可与审查状态元数据
+- 1115 个技能分 11 卷，共 6797 条关系边、7734 条外部仓库索引
+- CLI 无第三方依赖，支持 search/bundle/compose/show 命令
+- 可通过 Claude Code 插件市场按卷安装或经 skills CLI 安装单个技能
+- 含可复现示例（如 Nix 技能包构建与分布修复案例）
 
 ## 适用场景
 
-- 按交付物（审查补丁、诊断报告）查找并组合可用的 agent 技能
-- 在 Claude Code 或 Codex 项目中按卷/按技能安装技能包
-- 浏览 4,700 条外部技能仓库索引了解生态覆盖
+- 接手陌生代码库时按任务检索并组合 onboarding 类技能
+- 让 Claude Code/Codex agent 按需加载评审、调试类技能
+- 查找并索引 GitHub 上的技能仓库与市场资源
 
 ## 场景标签
 
@@ -37,9 +37,9 @@
 
 ## 证据(README 行号)
 
-> L13:  1115 skills · 11 volumes · 6797 relation edges · 4700 indexed entries
 > L9:  Skill catalog · Knowledge graph · Skill repositories · Contributing
-> L139: **4700 external repository entries** provide discovery metadata for upstream projects. Their skill bodies are not 
+> L13:  1115 skills · 11 volumes · 6797 relation edges · 7734 indexed entries
+> L19: Use the library directly from GitHub: search by task, retrieve only the skills you select, and get composition plan
 
 ## 星数曲线
 
@@ -55,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-11-18 · 置信度 mid · 依据 README sha `263bf2ad5b34` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-29 · 置信度 mid · 依据 README sha `fdda6cddb38d` · [字段定义](../../DATASET.md)*

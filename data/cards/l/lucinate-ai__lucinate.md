@@ -2,15 +2,15 @@
 
 ⭐ 14 · Go · Apache-2.0 · 推送 2026-12-27 · [GitHub](https://github.com/lucinate-ai/lucinate) · [官网](https://lucinate.ai) · 组织维护
 
-**终端原生 AI 聊天客户端，接入 OpenClaw/Hermes/Ollama 等后端**
+**终端原生的 AI 聊天客户端：连接 OpenClaw/Hermes/Ollama 等后端对话**
 
-用 Go 编写的终端 TUI 聊天客户端，面向在终端中使用 AI agent 的用户。支持三类连接：OpenClaw 网关（WebSocket + Ed25519 设备配对）、任意 OpenAI 兼容端点（Ollama/vLLM/LM Studio/llamafile/OpenAI）、Hermes Agent profile。功能包括流式响应、markdown 渲染、消息队列、本地/远程 shell 命令、多步 routine 回放、本地技能目录（~/.agents/skills/）；cron 浏览、token/成本统计与思考级别控制仅限 OpenClaw 后端。安装提供 Homebrew、安装脚本、go install 与源码构建四种途径。
+基于终端 TUI 的聊天客户端，不提供模型本身，负责连接后端并呈现对话：支持 OpenClaw 网关（WebSocket + Ed25519 设备配对）、Hermes Agent 网关以及任意 OpenAI 兼容的 /v1/chat/completions 端点。提供流式响应、markdown 渲染、多 agent 管理、会话历史、消息队列、本地/远程 shell 命令（!/!!）、多步 routine 重放、Hermes 群聊房间（2-6 个 profile、最多 3 轮）等功能。安装覆盖 macOS/Linux/Windows，含 Homebrew、安装脚本与 Go 源码构建。
 
 ## 筛选速览
 
 | 维度 | 判定 | 备注 |
 |---|---|---|
-| AI 角色 | `ai-native` | 本体是模型或模型工具 |
+| AI 角色 | `ai-ecosystem` | LLM/agent 周边工具 |
 | 许可风险 | `permissive` | Apache-2.0 |
 | 部署形态 | `library` | 以包/库形式分发 |
 | 模型依赖 | local-ok | 支持本地模型 |
@@ -20,25 +20,26 @@
 
 ## 能力要点
 
-- 三类后端连接：OpenClaw 网关、OpenAI 兼容端点、Hermes profile
-- OpenClaw 下支持 Ed25519 设备配对、cron 浏览、token/成本统计、思考级别控制
-- 本地技能目录与多步 routine（客户端侧，全后端可用）
-- lucinate send 一次性发送消息并输出到 stdout，可管道/定时使用
+- 三种连接类型：OpenClaw 网关、Hermes 网关、任意 OpenAI 兼容端点
+- 工具调用卡片、token 统计与思考级别控制（OpenClaw）
+- 本地 agent skills（~/.agents/skills/）与多步 routine 重放
+- Hermes 托管群聊房间及可脚本化的 rooms 命令集
 
 ## 适用场景
 
-- 在终端与 OpenClaw agent 或本地 Ollama 模型对话
-- 把常用多步提示工作流保存为 routine 反复执行
-- 脚本中通过 lucinate send 单次调用并捕获回复
+- 在终端里连接本地 Ollama/vLLM 端点进行流式对话
+- 通过 OpenClaw 网关管理并与多个 agent 聊天
+- 用 Hermes 房间让多个 profile 进行有界的多轮讨论
+- 把重复的提示序列保存为 routine 一键重放
 
 ## 场景标签
 
-`聊天机器人` · 领域:对话与助手
+`聊天机器人` `多智能体` · 领域:Agent 开发
 
 ## 证据(README 行号)
 
 > L3:  lucinate — the terminal-native AI chat client
-> L5:  Chat with your OpenClaw agents, a Hermes profile, or any OpenAI-compatible endpoint (Ollama, vLLM, LM Studio, OpenA
+> L15: - **Multiple backends** — connect to an OpenClaw gateway, a Hermes Agent profile, or any OpenAI-compatible endpoint
 > L74: - **OpenAI-compatible** — Ollama, vLLM, LM Studio, llamafile, OpenAI - connect to any `/v1/chat/completions` endpoi
 
 ## 星数曲线
@@ -55,4 +56,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-11-01 · 置信度 high · 依据 README sha `454fa4954893` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-29 · 置信度 high · 依据 README sha `67c183bb2cc9` · [字段定义](../../DATASET.md)*

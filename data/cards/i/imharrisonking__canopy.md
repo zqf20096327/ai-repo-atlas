@@ -2,9 +2,9 @@
 
 ⭐ 14 · Python · MIT · 推送 2026-12-27 · [GitHub](https://github.com/imharrisonking/canopy) · 个人维护
 
-**卫星影像建筑物轮廓分割项目，附光伏筛查路线图**
+**卫星影像屋顶分割的训练与评估工具包**
 
-以建筑物轮廓分割为核心的地球观测研究项目：第一阶段在伦敦 Limehouse 82 张人工标注影像块上微调 ResNet34 骨干的 U-Net（PyTorch + fastai，渐进式缩放与加权 focal loss）；下一阶段使用 SpaceNet 2 数据集，随后开展基于面积的光伏筛查试点。提供 CLI（canopy prepare-spacenet2）完成影像-标签配对、重投影、掩膜栅格化、空间分块划分与 SHA-256 清单输出，用 uv 管理环境，历史实验以 legacy 笔记本形式保留供参考。
+面向 SpaceNet 2 卫星影像的数据准备与分割模型训练工具包：将 RGB GeoTIFF 与建筑物 GeoJSON 标签配对、重投影并栅格化为掩膜，按空间块分层划分 train/val/test，生成含 SHA-256 清单的可复现快照。提供 U-Net 基线及六种架构（ConvNeXt-Tiny、Swin-V2 等）的受控对比，支持 CPU 冒烟检查与 Modal 云端执行，输出 IoU/precision/recall/Dice 指标、阈值扫描与预测画廊。本地大规模运行设有 RAM/磁盘/CPU 预检门槛。
 
 ## 筛选速览
 
@@ -15,30 +15,31 @@
 | 部署形态 | `library` | 以包/库形式分发 |
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |
-| 安装摩擦 | `low` | 无编译、无系统依赖或容器化 |
-| 成熟度 | `idea` | |
+| 安装摩擦 | `medium` | 含编译或系统依赖之一 |
+| 成熟度 | — | 结构信号不足 |
 
 ## 能力要点
 
-- U-Net（ResNet34 骨干）屋顶分割实验及 82 张人工标注影像块
-- prepare-spacenet2 CLI：标签重投影、掩膜栅格化、空间分块划分与快照清单
-- 内置约 9.8 MB 巴黎真实影像/标签冒烟测试夹具，离线运行测试
-- 输出 split-map 与 label-gallery 预览及 SHA-256 校验清单
+- prepare-spacenet2 生成含 SHA-256 清单与空间分块划分的可复现快照
+- canopy CLI 支持 train/evaluate/compare，输出 IoU、Dice 与阈值扫描
+- canopy-workflow 提供本地 CPU/GPU 与 Modal 云端两种执行后端
+- 内置四张巴黎真实影像冒烟夹具，CI 可离线运行且无需 GPU
 
 ## 适用场景
 
-- 从卫星影像制备建筑物分割训练快照
-- 复现或扩展屋顶分割实验
-- 开展基于屋顶面积的太阳能光伏筛查研究
+- 在 SpaceNet 2 数据上训练建筑物/屋顶分割模型
+- 对比多种分割架构在同一测试切分上的 IoU 表现
+- 在低配机器上用内置夹具做 CPU 冒烟验证
+- 通过 Modal 云端跑完 prepare→train→validation 全流程
 
 ## 场景标签
 
-`目标检测` `科研工具` · 领域:学习与行业
+`目标检测` `模型训练` · 领域:感知与多模态
 
 ## 证据(README 行号)
 
-> L3: Canopy is a building footprint segmentation project with a roadmap for area-based solar PV screening. The next phase
-> L5: The original rooftop experiment fine-tuned a ResNet34-backed U-Net on an AWS EC2 GPU using PyTorch and fastai, with 
+> L3: Canopy prepares SpaceNet 2 satellite imagery and building labels, trains segmentation models, and is developing area
+> L84: The checked-in `configs/experiments/spacenet2-unet-baseline.toml` defines the four-level binary U-Net baseline (see
 
 ## 星数曲线
 
@@ -54,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-11 · 置信度 mid · 依据 README sha `c27fb8b0044b` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-29 · 置信度 high · 依据 README sha `ef4691df10ec` · [字段定义](../../DATASET.md)*

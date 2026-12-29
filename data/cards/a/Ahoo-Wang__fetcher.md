@@ -2,15 +2,15 @@
 
 ⭐ 15 · TypeScript · Apache-2.0 · 推送 2026-12-23 · [GitHub](https://github.com/Ahoo-Wang/fetcher) · [官网](https://fetcher.ahoo.me/) · 个人维护 · 中文 README
 
-**面向 TS 开发者的 HTTP 客户端生态，含 OpenAI 流式支持**
+**面向现代 Web 开发的 TypeScript HTTP 客户端生态，支持 LLM 流式 API**
 
-基于原生 fetch API 构建的 TypeScript HTTP 客户端生态系统，以 Axios 风格提供类型化请求、拦截器、超时与流式处理。按需组合子包：装饰器声明式服务、事件总线、SSE、OpenAI Chat Completions 封装、OpenAPI 类型生成、React hooks、存储与 CoSec 认证。要求 Node.js 18.20.8+。与 Wow 框架耦合的包已迁移至 Wow 仓库并随其版本化，fetcher 5.x 分支继续接收修复。
+基于平台原生 fetch API 构建的 TypeScript HTTP 客户端生态，提供类型化请求、拦截器、超时与流式支持；按需引入 React hooks、OpenAPI 类型、事件流、存储等包。其中 @ahoo-wang/fetcher-openai 包支持 OpenAI Chat Completions 调用。核心包通过 npm/pnpm 安装，要求 Node.js 18.20.8 或更新版本；部分包已迁移至 Wow 与 CoSec 仓库，fetcher 5.x 分支继续接收修复。采用 Apache 2.0 许可。
 
 ## 筛选速览
 
 | 维度 | 判定 | 备注 |
 |---|---|---|
-| AI 角色 | `ai-ecosystem` | LLM/agent 周边工具 |
+| AI 角色 | `ai-enhanced` | 去掉 AI 部分产品仍成立 |
 | 许可风险 | `permissive` | Apache-2.0 |
 | 部署形态 | `library` | 以包/库形式分发 |
 | 模型依赖 | — | README 未给出锁定关系 |
@@ -20,20 +20,21 @@
 
 ## 能力要点
 
-- 类型化请求、拦截器、超时与流式处理
-- fetcher-openai 子包封装 OpenAI Chat Completions
-- SSE（fetcher-eventstream）与 React hooks 子包
-- 按需选包的模块化生态，包体积小
+- 基于原生 fetch API，提供拦截器、超时与流式请求
+- 按职责拆分的可选包（decorator/eventbus/eventstream/openai/openapi/react/storage）
+- @ahoo-wang/fetcher-openai 包支持 OpenAI Chat Completions
+- 提供包级 agent Skills 与文档、Storybook
 
 ## 适用场景
 
-- 在 TS 项目中做带拦截器和类型的 HTTP 请求
-- 接入 OpenAI API 并处理流式响应
-- 为 React 应用提供请求 hooks 与 SSE 支持
+- 在 TypeScript 前端/Node 项目中做类型化 HTTP 请求
+- 以 SSE 流式方式调用 OpenAI Chat Completions 接口
+- 从 OpenAPI 规范生成 TypeScript 类型
+- 在 React 应用中以 hooks 形式发起请求
 
 ## 场景标签
 
- · 领域:Web 开发/HTTP 客户端库
+ · 领域:Web 开发/HTTP 客户端
 
 ## 证据(README 行号)
 
@@ -54,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-10-31 · 置信度 high · 依据 README sha `030eae9c7a1e` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-29 · 置信度 high · 依据 README sha `e98373c336e6` · [字段定义](../../DATASET.md)*

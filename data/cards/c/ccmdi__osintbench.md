@@ -2,9 +2,9 @@
 
 ⭐ 15 · Python · MIT · 推送 2026-12-02 · [GitHub](https://github.com/ccmdi/osintbench) · [官网](https://osintbench.org) · 个人维护
 
-**评估 LLM 执行 OSINT 任务的基准工具**
+**评测 LLM OSINT 能力的基准：定位/识别/时序/分析**
 
-一个用于评测大语言模型在开源情报（OSINT）任务上表现的基准工具，覆盖地理定位、信息识别、时间推理与通用分析四类任务。采用 git clone 获取源码、pip 安装依赖的运行方式；数据集需用户按给定 JSON schema 手动构建；通过命令行指定数据集与模型名运行测试，多数输出由 judge 模型评估，README 提醒需人工复核结果。
+面向语言模型的 OSINT 任务基准框架，任务分四类：地理定位、信息识别、时间推理与一般分析。用户需自行构建数据集（metadata.json 加可选图片），通过 uv 运行 vf-run 对指定模型跑评测，支持 openai/anthropic/gemini/xai/openrouter 配置档；评分含距离阈值与 LLM judge 判分，可生成 Markdown 报告（pass@k、成本、耗时）与 Streamlit 查看器。判定要求 judge 与被测模型不同家族，并支持人工标注校准 judge 一致性。
 
 ## 筛选速览
 
@@ -12,7 +12,7 @@
 |---|---|---|
 | AI 角色 | `ai-ecosystem` | LLM/agent 周边工具 |
 | 许可风险 | `permissive` | MIT |
-| 部署形态 | `library` | 以包/库形式分发 |
+| 部署形态 | `None` |  |
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |
 | 安装摩擦 | `low` | 无编译、无系统依赖或容器化 |
@@ -20,16 +20,16 @@
 
 ## 能力要点
 
-- 覆盖地理定位、识别、时间、分析四类 OSINT 任务
-- 命令行评测：python osintbench.py --dataset <名称> --model <模型名>
-- 模型以 models.py 中的类名调用（如 Gemini2_5Flash）
-- judge 模型评估输出，README 提示需人工复核
+- 四类 OSINT 任务：定位（500 m 通过阈值）、识别、时序、分析
+- 多 provider 配置档与 LLM judge 评分，要求跨家族 judge
+- 工具缓存与 replay 模式保证试验可复现、可离线
+- 报告含 pass^k/pass@k、token 成本折算与 Streamlit 运行浏览器
 
 ## 适用场景
 
-- 测试不同 LLM 在开源情报任务上的表现
-- 自建 OSINT 数据集来评测自己的模型
-- 为模型输出 OSINT 能力榜单（leaderboard）
+- 评估模型在图像定位等开源情报任务上的表现
+- 用 pass@k 与成本折算对比多个模型的评测结果
+- 校准 LLM judge 与人工标注的一致性
 
 ## 场景标签
 
@@ -38,8 +38,7 @@
 ## 证据(README 行号)
 
 > L1: OSINTbench is a benchmark for evaluating how well large language models can perform open-source intelligence (OSINT)
-> L35: ## Test a model
-> L40: python osintbench.py --dataset <test name> --model <model name>
+> L41: Pick a provider profile from `configs/` and pass the model id with `-m`:
 
 ## 星数曲线
 
@@ -55,4 +54,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-11-18 · 置信度 high · 依据 README sha `e2803b3ff4b0` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-29 · 置信度 high · 依据 README sha `edd20ae298c9` · [字段定义](../../DATASET.md)*

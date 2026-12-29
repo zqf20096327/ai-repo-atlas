@@ -2,44 +2,44 @@
 
 ⭐ 15 · Rust · MIT · 推送 2026-12-11 · [GitHub](https://github.com/Cashara-io/cupel) · [官网](https://www.buildpaperless.com.au/eunomia) · 组织维护
 
-**自托管的 AI agent 共享记忆库：通过 MCP/REST 供各 AI 应用查询**
+**自托管的 AI 应用共享记忆库，供多个 AI 应用经 MCP/REST 检索**
 
-自托管的服务，将人员、事实、决策与文档存入 vault（记忆空间），供已连接的 ChatGPT、Claude、Claude Code、Codex 等 AI 应用经 MCP 或 REST 读写与检索，支持语义、关键词与图搜索。提供 Web 界面、记忆空间共享与权限控制、文档上传、GitHub/Slack/Notion 等来源导入、审计日志与加密备份。AI 模型为可选：不配置也能用文本检索，配置 OpenAI 兼容端点后开启语义搜索、实体抽取与站内聊天。许可证为 PolyForm Noncommercial，商用需付费许可。
+自托管的开源服务（MIT），把人物、事实、决策与文档存入可共享的记忆空间（vault），供 ChatGPT、Claude、Claude Code、Codex 等已在使用中的 AI 应用通过 MCP 或 REST 查询与写入。提供语义/关键词/图谱检索、个人与共享空间权限体系、文件上传与 GitHub/Slack/Notion/Gmail 等数据源接入、审计日志、OIDC 单点登录与加密备份。AI 模型为可选配置，不配置时检索基于文本与链接。
 
 ## 筛选速览
 
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-ecosystem` | LLM/agent 周边工具 |
-| 许可风险 | `none` | MIT |
+| 许可风险 | `permissive` | MIT |
 | 部署形态 | `desktop` | 安装包/桌面程序 |
-| 模型依赖 | local-ok | 支持本地模型 |
+| 模型依赖 | locked-api |  |
 | 硬件要求 | — | 无带数字的原话,不猜 |
 | 安装摩擦 | `low` | 无编译、无系统依赖或容器化 |
 | 成熟度 | `idea` | |
 
 ## 能力要点
 
-- vault 记忆空间：个人/共享空间、跨实例加密同步、空间合并与复制
-- 经 MCP 或 REST 接入多个 AI 应用，支持语义、关键词与图搜索
-- 内置 GitHub、Slack、Notion、Gmail 等来源导入与文件上传检索
-- 审计日志、agent token 范围限制、夜间加密备份与 OIDC 单点登录
+- 多 AI 应用共享同一记忆，经 MCP 或 REST 读写
+- 语义/关键词/图谱三种检索方式
+- 个人/共享空间与组织间数据库隔离的权限体系
+- 内置 GitHub、Slack、Notion、Gmail 等数据源导入
 
 ## 适用场景
 
-- 让团队多个 AI 应用共享同一份人员与项目记忆
-- 把散落在 Slack/Notion/GitHub 的信息导入供 agent 检索
-- 自托管环境下控制哪些 agent 能读写哪些记忆空间
+- 让多个 AI 应用共享同一份人物与项目记忆
+- 团队共享空间中沉淀项目决策供 agent 检索
+- 把 GitHub/Slack/Notion 等已有数据接入 AI 应用可查的记忆库
 
 ## 场景标签
 
-`Agent 记忆` `语义搜索` `知识图谱` · 领域:Agent 开发
+`Agent 记忆` `知识图谱` `语义搜索` · 领域:Agent 开发
 
 ## 证据(README 行号)
 
 > L15: **Shared memory for the AI apps you already use.**
-> L245: **You don't need one.** Connected AI apps use their own model to read and write
-> L246: memories, and Cupel's search works on text and links. Adding an OpenAI-compatible
+> L19: you host and own, and lets ChatGPT, Claude, Claude Code, Codex and other AI apps
+> L248: **You don't need one.** Connected AI apps use their own model to read and write
 
 ## 星数曲线
 
@@ -55,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-11-26 · 置信度 high · 依据 README sha `c9d58a899bb1` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-29 · 置信度 high · 依据 README sha `539690a9c598` · [字段定义](../../DATASET.md)*

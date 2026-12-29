@@ -2,9 +2,9 @@
 
 ⭐ 14 · Rust · Apache-2.0 · 推送 2026-12-09 · [GitHub](https://github.com/vllm-project/vvm) · 组织维护
 
-**vLLM 版本管理器：用隔离 venv 管理多个 vLLM 安装并即时切换**
+**为 vLLM 用户管理多版本隔离环境并即时切换的版本管理器**
 
-面向 vLLM 使用者与开发者的命令行版本管理工具：每个版本（release、nightly、commit、branch、PR、git URL、本地 checkout）安装到独立 venv（~/.vvm/versions/），通过切换 symlink 更新 PATH/VIRTUAL_ENV 实现即时切换。默认从 wheels.vllm.ai 拉取预编译 wheel，缺 wheel 时回退源码编译；--path 模式将预编译 C++/CUDA 匹配到 fork 的 merge-base，--compile 模式在 csrc/cmake 无变化时复用内核。另提供别名、vvm exec、CUDA 变体选择及 flashinfer/DeepGEMM/DeepEP 等配套包安装（按活跃 vllm 的 pin）。单静态二进制，仅需 uv 与 python3，支持 Linux x86_64/aarch64。
+vvm 是 vLLM 的版本管理工具：为每个版本创建独立 Python venv（位于 ~/.vvm/versions/），支持按 release、nightly、commit、branch、PR、git URL 或本地仓库安装，通过符号链接与 PATH/VIRTUAL_ENV 更新实现切换。默认从 wheels.vllm.ai 拉取预编译 wheel，无可用 wheel 时提示从源码编译，支持 CUDA 变体选择与自动探测。以单个静态二进制分发，仅需 uv 与 python3。提供 install-extra 命令按 vllm 自身的 pin 安装 DeepGEMM、FlashInfer、DeepEP 等附加包。仅支持 Linux x86_64/aarch64。
 
 ## 筛选速览
 
@@ -20,26 +20,26 @@
 
 ## 能力要点
 
-- 按 release/commit/branch/PR/git URL/本地路径安装到隔离 venv 并即时切换
-- 默认拉取预编译 wheel，必要时回退源码编译；repeat --compile 复用内核
-- CUDA 变体自动检测（nvidia-smi/version.json/nvcc），可选 cu130/cu128/cpu
-- install-extra 按活跃 vllm 的 pin 安装 deepgemm/flashinfer/deepep 并验证
+- 每个版本独立 venv，切换通过符号链接与 PATH 更新完成
+- 支持 release/nightly/commit/branch/PR/git URL/本地仓库多种安装源
+- 预编译 wheel 优先，编译回退时检测 GPU 架构并复用未变更的内核
+- install-extra 按 vllm 的 pin 安装 DeepGEMM/FlashInfer/DeepEP
 
 ## 适用场景
 
-- 在同一台机器上并行测试 vLLM 的多个版本、分支或 PR
-- 为 vLLM fork 做可复现的本地开发安装（editable + 预编译 C++/CUDA）
-- 为指定 vLLM 版本安装匹配 pin 的 flashinfer/DeepGEMM/DeepEP 配套包
-- 在无 nvidia-smi 的登录节点上指定 CUDA 变体安装
+- 在同一台机器上并行使用多个 vLLM 版本做测试
+- 在分支或 PR 上验证未发布的 vLLM 改动
+- 按提交精确复现某次构建所需的 C++/CUDA 组合
+- 为本地 vLLM 开发提供可编辑安装与增量编译
 
 ## 场景标签
 
- · 领域:AI 基础设施工具
+ · 领域:AI 基础设施/版本管理工具
 
 ## 证据(README 行号)
 
-> L3: Manage multiple vLLM installations with isolated Python virtual environments. Switch between releases, commits, bran
-> L12: - **Isolated** — every version gets its own venv; no cross-version dependency conflicts.
+> L1: # vvm — vLLM Version Manager
+> L17: - **No runtime deps** — single static binary; needs only `uv` and `python3`.
 
 ## 星数曲线
 
@@ -55,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-10-31 · 置信度 mid · 依据 README sha `36881e728069` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-29 · 置信度 mid · 依据 README sha `43ecedbe63f6` · [字段定义](../../DATASET.md)*

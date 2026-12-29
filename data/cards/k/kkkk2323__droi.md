@@ -2,9 +2,9 @@
 
 ⭐ 15 · Go · NOASSERTION · 推送 2026-12-23 · [GitHub](https://github.com/kkkk2323/droi) · [官网](https://github.com/kkkk2323/droi/releases/latest) · 个人维护
 
-**Factory Droid 编码代理的 Mac/Windows/iPhone 原生客户端**
+**为 Factory Droid 编码 agent 提供的原生桌面与 iPhone 客户端**
 
-面向 Factory Droid CLI 用户的原生桌面与手机客户端：通过 droid-sdk-go 连接 droid daemon，在统一窗口中展示并驱动与 CLI 相同的 Sessions（转录、流式回复、工具调用、Prompts、Skills、MCP Servers）。Mac/Windows 提供安装包，iPhone 端经 Xcode 构建后通过 Gateway 配对远程访问；自带 Memory 会话摘要、多账号、自动更新与本地代理支持。本体不含代理逻辑，所有工作由 Droid 完成。
+Droi 是 Factory Droid 编码 agent 的原生客户端，本身不含 agent 运行时，所有文件、shell 与 Git 操作均在 `droid daemon` 内执行，Droi 负责监督进程并渲染会话。功能包括统一会话与 Git Worktree 管理、流式回复与工具调用展示、会话级模型与自主性控制、QR 码配对的 iPhone 远程访问、自动记忆摘要（通过自身 MCP Server 注入），并可用 Go 库构建自定义发行版。桌面端基于 Go/MyGo 原生 UI，无 Electron 与 Node 运行时；依赖已安装并登录的 Droid CLI。
 
 ## 筛选速览
 
@@ -20,16 +20,16 @@
 
 ## 能力要点
 
-- 与 droid CLI 共享登录与同一批 Sessions，桌面与手机可接力同一 Session
-- iPhone 经 Gateway 配对访问，Factory 凭据不离开 Mac
-- 按 Session 设置模型、推理力度、自主度与工具模式，可接入 Magpie 网关模型
-- Memory 机制：会话结束自动摘要，新会话以摘要开场
+- 跨设备与多主机：QR 码配对 iPhone，或连接另一台机器上的 `droi host`
+- 自动记忆：后台总结已完成会话并经 MCP Server 注入新会话
+- 原生 MyGo UI：无 Electron、无 webview、运行时无 Node
+- 可扩展 Go 库（pkg/droiapp、pkg/extension）支持自定义品牌与工具视图
 
 ## 适用场景
 
-- 在统一窗口中管理所有 Droid 编码代理会话，包括 CLI 启动的会话
-- 离开电脑后用 iPhone 继续操作并批准工具调用
-- 查看流式回复、推理过程与工具调用结果并排队下一条消息
+- 在一个窗口中集中查看和驱动 Factory Droid 的所有编码会话
+- 在 iPhone 上远程继续桌面上的 agent 会话
+- 在同一主机上管理多个 Factory 账号
 
 ## 场景标签
 
@@ -37,9 +37,8 @@
 
 ## 证据(README 行号)
 
-> L13: Droi is a Client of `droid daemon`, the Daemon in the Droid CLI. It shows and drives the same Sessions as the CLI, 
-> L84: Droi adds no agent of its own. All the work is done by Droid; Droi gives it a window.
-> L86: - **The Daemon**: Droi starts `droid daemon` from the Droid CLI and talks to it over the Daemon's own protocol thro
+> L11: A native macOS, Windows and iPhone client for the Factory Droid coding agent.
+> L58: Droi adds no agent runtime of its own. All file, shell and Git work happens inside `droid daemon`; Droi supervises 
 
 ## 星数曲线
 
@@ -55,4 +54,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-10-31 · 置信度 mid · 依据 README sha `6aa6cfbcdd57` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-29 · 置信度 mid · 依据 README sha `8f90152e63cf` · [字段定义](../../DATASET.md)*

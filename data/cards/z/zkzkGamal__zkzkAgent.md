@@ -2,16 +2,16 @@
 
 ⭐ 15 · Python · MIT · 推送 2026-12-27 · [GitHub](https://github.com/zkzkGamal/zkzkAgent) · 个人维护
 
-**给 Linux 用户的本地 AI 系统管理 agent，多节点路由架构**
+**Linux 本地 AI 代理系统管理器：25 个工具执行任务并带确认门**
 
-基于 LangGraph StateGraph 的本地 AI agent，面向 Linux（Ubuntu/Debian）用户管理系统：先经专用 classify 节点做意图分类，再按对话/直接执行/规划三条路径分流执行。内置 25 个工具（文件操作、进程管理、网络、部署等），危险操作有 yes/no 确认门。默认用 Ollama 完全本地推理（默认模型 qwen3:1.7b），也可设 MODEL_TYPE=NOSANA 将 LLM 调用发往 Nosana 去中心化 GPU（工具仍本地运行）；Nosana 模式会把提示、对话历史与工具输出发至远端。可选 Whisper 语音输入与 Coqui/Kokoro TTS。
+面向 Linux（Ubuntu/Debian）的 AI 代理，通过 LangGraph/StateGraph 运行时编排意图分类、多步规划与 25 个系统工具（文件操作、进程管理、网络检查、部署脚本等）。模型后端可切换：本地 Ollama、Nosana 去中心化 GPU 网络（API key 接入）或 HYBRID 混合模式（路由/聊天走本地、规划/工具调用走远端），远端中断时保留已完成步骤并允许 retry/continue。删除文件、装包、运行 shell 等危险操作需显式 yes/no 确认。需 Python 3.10+ 与较新版本 Ollama。
 
 ## 筛选速览
 
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-native` | 本体是模型或模型工具 |
-| 许可风险 | `none` | MIT |
+| 许可风险 | `permissive` | MIT |
 | 部署形态 | `self-host` | docker 或自建部署 |
 | 模型依赖 | local-ok | 支持本地模型 |
 | 硬件要求 | — | 无带数字的原话,不猜 |
@@ -20,25 +20,26 @@
 
 ## 能力要点
 
-- 专用 classify 节点做意图分类，条件边路由到对话/直接执行/规划三条路径
-- 25 个本地工具，危险操作（删除/装包等）需显式确认
-- 默认 Ollama 完全本地推理，可选 Nosana 去中心化 GPU 后端（27B 模型）
-- 可选 Whisper 语音输入与 Coqui/Kokoro TTS 语音回复
+- 25 个系统工具覆盖文件、进程、网络与部署操作，危险操作需确认门
+- 三种模型后端：本地 Ollama / Nosana GPU / HYBRID 混合，.env 单变量切换
+- Nosana 中断处理：保留已完成步骤，支持 retry/continue 与失败冷却
+- 可选 Whisper 语音输入与 Coqui TTS / Kokoro 语音输出
 
 ## 适用场景
 
-- 在 Linux 上通过对话执行文件、进程、网络等系统操作
-- 让 agent 规划并生成完整项目代码（含 FastAPI 前后端示例）
-- 本地无 API key 运行，或用 Nosana GPU 跑更大模型
+- 在 Linux 上用自然语言让代理执行文件与系统管理任务
+- 小内存笔记本通过 Nosana 远端 GPU 驱动 27B 模型跑多步规划
+- 需要危险命令逐项人工确认的自动化场景
 
 ## 场景标签
 
-`AI 助手` `编码 Agent` · 领域:编码与开发
+`AI 助手` · 领域:对话与助手
 
 ## 证据(README 行号)
 
-> L13: **A privacy-first AI agent for Linux that thinks before it acts — built with LangGraph's multi-node router architec
-> L199: > This is where zkzkAgent differs from a simple ReAct loop. Instead of feeding every request to a single LLM call,
+> L13: **zkzkAgent is an AI agent for Linux that runs tasks with 25 tools. It asks before it deletes files, installs or re
+> L64: - **Nosana Backend**: Set `MODEL_TYPE=NOSANA` to run the agent's LLM on Nosana's decentralized GPU network — bigger
+> L83: - **Confirmation Gates**: Destructive operations require explicit `yes/no` before execution; after `yes` the task c
 
 ## 星数曲线
 
@@ -54,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-10-31 · 置信度 mid · 依据 README sha `012cdb61d058` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-29 · 置信度 mid · 依据 README sha `864af1b2770a` · [字段定义](../../DATASET.md)*

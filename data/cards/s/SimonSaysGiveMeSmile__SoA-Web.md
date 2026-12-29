@@ -2,9 +2,9 @@
 
 ⭐ 14 · JavaScript · NOASSERTION · 推送 2026-12-25 · [GitHub](https://github.com/SimonSaysGiveMeSmile/SoA-Web) · [官网](https://soa-web-ten.vercel.app) · 个人维护
 
-**浏览器版远程终端：WebSocket 流式承载服务器端 PTY 会话**
+**自托管浏览器终端：远程运行和监控 AI 编码 agent**
 
-桌面应用 Son of Anton 的 Web 移植版：单个 Node 进程用 node-pty 在服务器上持有 shell 会话，通过 WebSocket 以 JSON 帧协议推送到浏览器 xterm.js 界面。面向自托管的开发者用户，支持共享密码认证、会话持久化与断线回放、Cloudflare Quick Tunnel 手机扫码接入，以及 Vercel 托管 SPA + 自建后端的分离部署。语音唤醒、托盘、自动更新等 Electron 专属功能未移植；无认证模式仅限回环地址。
+一个自托管的基于浏览器的终端，通过 WebSocket 在 node-pty 之上流式传输真实 PTY shell 会话，使开发者可以从浏览器或手机运行和监控 Claude Code、Codex 等 AI 编码 agent。功能包括：可在重启后恢复的持久化标签页（目录、scrollback、agent 会话落盘）、用于跟踪各 agent 状态的 fleet manager、本地 agent 间协调文件（soa-bus/soa-meet/soa-work）、token 用量面板与预算告警、共享密码认证与 Cloudflare Quick Tunnel 手机配对。需要 Node.js >= 18；Vercel 只承载 SPA，PTY 服务器须自托管。
 
 ## 筛选速览
 
@@ -20,25 +20,25 @@
 
 ## 能力要点
 
-- node-pty 运行于 Node 服务器，经 WebSocket 供浏览器访问任意 CLI（含 Claude Code）
-- 每标签页目录与滚动缓冲落盘，断线重连可恢复
-- Cloudflare Quick Tunnel 自动启动并以二维码供手机接入
-- Vercel SPA + 隧道自建后端的分离部署方案
+- node-pty + xterm.js 的真实 PTY 终端，支持 vim/ssh/claude 等交互式 CLI
+- 标签页持久化：重启后恢复目录、scrollback 与 agent 会话
+- fleet manager 跟踪 agent 状态、上下文占用与卡住/需输入状态
+- token 用量面板支持按会话/项目计费统计与预算节流
 
 ## 适用场景
 
-- 在自建服务器上通过浏览器使用终端并运行 Claude Code 等 CLI
-- 手机扫码远程接入同一组终端会话
-- 以受密码保护的 Web 终端替代桌面终端应用
+- 在浏览器或手机上远程运行和监控 Claude Code 等 AI 编码 agent
+- 单用户自托管部署管理多个 agent 会话组成的 fleet
+- 通过 manager agent 读取并驱动其他 agent 会话
 
 ## 场景标签
 
- · 领域:开发者工具/远程终端
+`编码 Agent` · 领域:编码与开发
 
 ## 证据(README 行号)
 
-> L27: - **Claude Code, etc.** Any CLI you want to use runs server-side inside the PTY. Install it on the host; your brows
-> L5: A browser-native terminal UI that streams real PTY sessions over WebSocket. No Electron, no installer, no auto-updat
+> L3: SoA-Web is a self-hosted, browser-based terminal that streams real shell (PTY) sessions over WebSocket, so developer
+> L20: - **Fleet manager for AI agents.** A supervisor tracks every tab's status, context use and stuck/needs-input state;
 
 ## 星数曲线
 
@@ -54,4 +54,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-10-31 · 置信度 mid · 依据 README sha `dd8b0bed1cf8` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-29 · 置信度 high · 依据 README sha `676972cac50a` · [字段定义](../../DATASET.md)*

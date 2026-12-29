@@ -2,9 +2,9 @@
 
 ⭐ 15 · Shell · MIT · 推送 2026-12-27 · [GitHub](https://github.com/chan4lk/specclaw) · [官网](https://chan4lk.github.io/specclaw/) · 个人维护
 
-**面向 Claude Code/Codex 的规格驱动开发插件工作流**
+**Claude Code/Codex 的规格驱动开发插件：从想法到合并 PR**
 
-以 Claude Code 与 Codex 插件形式提供的规格驱动开发（spec-driven development）工作流：用户说 "I have a proposal" 后，框架将想法依次推进 propose→plan→build→verify→pr 直至合并为可投产代码，并在仓库内保留变更轨迹。每次变更先生成可在浏览器打开的 HTML mock，代码编写前即可预览结果。同市场含四个插件（核心生命周期、遗留系统重建、GitHub/Jira/Azure DevOps 同步、附加工具），共享同一版本号。
+以 Claude Code 与 Codex 插件市场形式分发的规格驱动开发（SDD）工作流：用户说一句 "I have a proposal" 后按 propose、plan、build、verify、pr 五个阶段推进变更，每个变更先在浏览器中打开低保真 mock 再写代码，并在仓库留下 .specclaw/ 过程记录。提供 lean（默认）与 full 两种流程、可选的 specclaw-bf 存量系统重建、specclaw-sync（GitHub/Azure DevOps/Jira 同步）等附加插件，以及默认关闭的教学模式（逐步解释构建过程并生成学习计划）。要求 Claude Code v2.1 或更高版本。
 
 ## 筛选速览
 
@@ -13,33 +13,32 @@
 | AI 角色 | `ai-ecosystem` | LLM/agent 周边工具 |
 | 许可风险 | `permissive` | MIT |
 | 部署形态 | `None` |  |
-| 模型依赖 | locked-api |  |
+| 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |
 | 安装摩擦 | `low` | 无编译、无系统依赖或容器化 |
 | 成熟度 | — | 结构信号不足 |
 
 ## 能力要点
 
-- propose→plan→build→verify→pr 全自动 SDLC 流水线
-- 每次变更先产出可浏览器预览的 HTML mock
-- 四个可按需安装的插件共享同一版本
-- lean/full 两种流程，每变更单文件记录
+- 从想法到 PR 的五阶段生命周期（propose/plan/build/verify/pr）并在仓库保留记录
+- 每个变更先产出可在浏览器打开的 mock，再进入编码
+- 四个可按需安装的附加插件：重建、外部系统同步、扩展命令、仪表盘
+- 可选教学模式：评估技术水平、生成学习计划与教学大纲
 
 ## 适用场景
 
-- 用自然语言提案驱动从想法到 PR 的完整开发流程
-- 先看低保真 mock 再决定是否写代码
-- 把 GitHub issues/Jira/Azure DevOps 与开发流程同步
+- 用自然语言描述需求，让 agent 按流程生成规格与代码直到提交 PR
+- 对遗留应用做分析、基线记录与重建
+- 在团队 onboarding 或不熟悉的技术栈中边构建边学习
 
 ## 场景标签
 
-`代码生成` `编码 Agent` · 领域:编码与开发
+`编码 Agent` · 领域:编码与开发
 
 ## 证据(README 行号)
 
 > L5: **Spec-driven development for Claude Code and Codex.** Turn a plain-English idea into merged, production-ready code 
-> L22: Requires Claude Code v2.1 or later.
-> L33: |`specclaw`|The lifecycle: init, propose, plan, build, verify, pr, status, archive|`/plugin install specclaw@chan4l
+> L33: |`specclaw`|The lifecycle: init, propose, plan, build, verify, pr, status, archive. In Claude Code it also runs a m
 
 ## 星数曲线
 
@@ -55,4 +54,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-10-31 · 置信度 high · 依据 README sha `2cc47ea63bd9` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-29 · 置信度 high · 依据 README sha `47abf6ce5751` · [字段定义](../../DATASET.md)*

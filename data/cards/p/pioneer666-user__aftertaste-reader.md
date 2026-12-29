@@ -2,15 +2,15 @@
 
 ⭐ 14 · JavaScript · MIT · 推送 2026-12-05 · [GitHub](https://github.com/pioneer666-user/aftertaste-reader) · 个人维护 · 中文 README
 
-**面向读源码的开发者：把 AI 讲解与固定提交源码对照阅读**
+**开发者用 AI 生成可交互代码走读图，追踪一次输入的执行路径**
 
-回味是一个本机源码阅读工具：以 npm 打包分发，安装后由已读取其 Skill 的 AI 宿主为 Git 项目生成讲解与「闭环」路线图，阅读服务在本机运行，浏览器通过私密入口打开页面，将 AI 讲解、判断流程与固定 HEAD 提交中的源码逐行对照展示。依赖 Node.js 24 LTS、npm、Git 与一个能读取本机文件并运行终端命令的 AI 宿主；讲解生成本身依赖用户选择的 AI 及其设置，项目自身不含模型。
+将关于 Git 项目的一个问题转化为交互式代码走读（walkthrough）：由用户的 AI 阅读本地文件与运行终端命令生成节点图，读者沿一次输入跨文件、跨分支追踪，并在节点旁打开指向固定 commit 的源码行。以 npm 包分发，含 CLI 与内置 Marked 示例走读（中文文本）；走读与阅读记录存于项目内，读取器从锚定的 Git commit 加载源码。生成走读需另行配置能操作本地文件的 AI，源码在生成期间的处理方式由用户的 AI 宿主决定。
 
 ## 筛选速览
 
 | 维度 | 判定 | 备注 |
 |---|---|---|
-| AI 角色 | `ai-native` | 本体是模型或模型工具 |
+| AI 角色 | `ai-enhanced` | 去掉 AI 部分产品仍成立 |
 | 许可风险 | `permissive` | MIT |
 | 部署形态 | `None` |  |
 | 模型依赖 | — | README 未给出锁定关系 |
@@ -20,25 +20,25 @@
 
 ## 能力要点
 
-- 讲解、闭环与阅读记录保存在所读项目目录内，服务本机运行
-- 默认固定开始时的 HEAD 提交，可指定本地 Git 提交阅读其他版本
-- 断网时页面、字体与已有讲解由本机提供，源码从 Git 提交读取
-- 通过私密入口访问，服务停止后链接失效
+- AI 生成走读图，读者沿输入卡片逐步追踪到 br token 等结果
+- 源码引用指向固定 commit，读取器从 pinned commit 加载
+- 内置 Marked v15.0.12 双走读示例（主路径 + GFM 深入），文本为中文
+- 提供 SKILL.md 指令路径与可改写提示词，供自有项目生成走读
 
 ## 适用场景
 
-- 顺着一次请求读懂真实开源项目的数据流转
-- 按闭环路线从已有讲解对照源码逐段阅读
-- 离线回顾此前生成的讲解与阅读记录
+- 想知道同一请求提交两次时第二次是否写库，让 AI 生成走读来定位判定代码
+- 阅读 Markdown 解析器等库时沿具体输入逐步理解词法规则走向
+- 团队内以固定 commit 的走读图做代码讲解与分享
 
 ## 场景标签
 
-`代码审查` · 领域:编码与开发
+ · 领域:开发者工具/代码理解
 
 ## 证据(README 行号)
 
-> L3: 会写基本功能，想读懂真实项目？用回味把 AI 讲解和 Git 固定提交的源码放在一起，顺着一次请求看清数据怎样传递、何时写入、最后返回什么。
-> L40: 阅读服务在本机运行，讲解、闭环和个人阅读记录保存在所读项目里。生成讲解时，源码如何交给模型处理取决于你选择的 AI 宿主及其设置。
+> L5: Aftertaste turns a question about a Git project into an interactive code walkthrough. Your AI builds the graph. You 
+> L15: Have Node.js **24.x**, npm and Git **2.45 or later** on your PATH. The Marked example comes ready to read. To creat
 
 ## 星数曲线
 
@@ -54,4 +54,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-11-27 · 置信度 mid · 依据 README sha `c990d16d80ea` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-29 · 置信度 high · 依据 README sha `bd31cf0ff000` · [字段定义](../../DATASET.md)*

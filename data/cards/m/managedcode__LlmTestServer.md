@@ -2,9 +2,9 @@
 
 ⭐ 16 · C# · MIT · 推送 2026-12-23 · [GitHub](https://github.com/managedcode/LlmTestServer) · [官网](https://llmtest.managed-code.com) · 组织维护
 
-**给 .NET 及多语言应用的确定性 LLM API 模拟测试服务器**
+**本地 LLM API 模拟服务器：为测试提供确定性脚本化响应**
 
-本地运行的模拟服务器，以 OpenAI、Anthropic、Gemini 等十余家提供商的 API 形式响应请求，返回测试预脚本化的回复、流式输出、工具调用、限流与内容过滤，服务器本身不调用真实模型。应用保留官方 SDK，仅更改 base URL 指向对应命名空间。提供令牌用量分解、提示缓存命中统计的仪表盘，支持带条件分支的会话图 DSL、管理 API 与并行隔离测试会话。Docker 镜像供任意语言栈使用，.NET 侧提供 NuGet 包与 Aspire 集成。
+本地运行的测试服务器，以 OpenAI、Anthropic、Gemini 等 13 个 provider 命名空间模拟 LLM API，返回测试预先脚本化的响应；应用保留官方 SDK，仅更改 base URL。提供队列式回复、流式输出、工具调用、429 限流与内容过滤脚本、会话分支 DSL，并内置 token 计量与 prompt-cache 命中展示的 dashboard。服务器从不调用真实模型。通过 Docker 镜像或 .NET Aspire 集成启动，.NET 生态另有 4 个 NuGet 包，其他语言走 admin API。
 
 ## 筛选速览
 
@@ -20,25 +20,26 @@
 
 ## 能力要点
 
-- 脚本化回复、流式输出、工具调用、429 限流与内容过滤等故障模拟
-- 令牌用量按系统提示/工具模式/历史/工具结果分解并统计提示缓存读写
-- 带条件、分支与循环的会话图 DSL，按消息匹配选择下一回复
-- 请求检查器与流量图表仪表盘，请求日志可查询验证
+- 以固定脚本返回响应，多次运行结果一致
+- 会话分支 DSL：按条件、备选路径与循环选择下一回复
+- dashboard 分解 token 构成（system prompt/工具 schema/历史）与 prompt-cache 命中
+- 支持脚本化限流(429)、内容过滤、工具故障与多模态端点
 
 ## 适用场景
 
-- 在 CI 中为调用 LLM API 的应用编写确定性集成测试
-- 模拟限流与内容过滤验证应用的容错逻辑
-- 检查应用发送的提示构成与令牌开销
-- 为多轮对话应用测试分支路径（如退款/查询流程）
+- 为 .NET/Python/TS 应用编写不调用真实模型的集成测试
+- 在 CI 中复现限流、内容过滤与工具故障场景
+- 检查应用请求的 token 构成与 prompt-cache 使用情况
+- 并行测试中用隔离会话模拟多轮对话分支
 
 ## 场景标签
 
- · 领域:LLM 基础设施/测试
+ · 领域:开发者工具/LLM 测试
 
 ## 证据(README 行号)
 
 > L22: LLM Test Server is a local server that answers like an LLM provider — OpenAI, Anthropic, Gemini and ten more — but
+> L30: - **Any stack.** NuGet packages and an Aspire integration for .NET; one Docker image for everything else.
 > L268: The server never calls a real model, and nothing is hidden behind retries or randomness.
 
 ## 星数曲线
@@ -55,4 +56,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-11-18 · 置信度 mid · 依据 README sha `c24e15736f6a` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-29 · 置信度 mid · 依据 README sha `40e7559a12fa` · [字段定义](../../DATASET.md)*

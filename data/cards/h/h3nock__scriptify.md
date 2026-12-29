@@ -2,9 +2,9 @@
 
 ⭐ 14 · Python · 推送 2026-12-24 · [GitHub](https://github.com/h3nock/scriptify) · [官网](https://scriptify.h3nok.dev/) · 个人维护
 
-**基于 LSTM+attention 的手写合成端到端项目：训练到部署**
+**给开发者的手写笔迹生成模型：文本转笔尖轨迹序列**
 
-PyTorch 实现的手写序列生成系统，复现 Alex Graves 论文的 3 层 LSTM + soft attention + GMM 输出模型，在 IAM On-Line Handwriting 数据集上训练。覆盖完整流程：数据处理、单/多 GPU（DDP）可断点续训训练、模型打包、FastAPI 推理服务与 React 前端。训练需自行获取 IAM 数据集，推荐 CUDA GPU，通过 Conda 环境安装依赖，并提供 HuggingFace Space 部署模板。
+基于 Alex Graves 的 LSTM+注意力论文、在 IAM On-Line 手写数据库上训练的 PyTorch 模型，将文本生成为笔尖坐标序列。仓库分三部分：ml 训练管线（Conda 环境、支持多机多卡 DDP 训练、日志到 Weights & Biases）、FastAPI 推理服务（返回 [x,y,pen_up] 点列）、React+TypeScript 前端演示。仓库不含训练好的权重，需自行申请 IAM 数据集并训练；前端默认连接托管 API。
 
 ## 筛选速览
 
@@ -15,30 +15,30 @@ PyTorch 实现的手写序列生成系统，复现 Alex Graves 论文的 3 层 L
 | 部署形态 | `library` | 以包/库形式分发 |
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |
-| 安装摩擦 | `medium` | 含编译或系统依赖之一 |
+| 安装摩擦 | `low` | 无编译、无系统依赖或容器化 |
 | 成熟度 | — | 结构信号不足 |
 
 ## 能力要点
 
-- 3 层 LSTM + soft attention + GMM 输出的手写笔画生成模型
-- 多 GPU DDP 训练与可恢复检查点
-- FastAPI 推理服务与 React 前端
-- Weights & Biases 日志（可选）
+- 3 层 LSTM + 字符软注意力，每步输出 20 个高斯混合的笔尖偏移
+- 采样偏置参数控制书写工整程度（0.8–5）
+- 支持多 GPU/多机 DDP 分布式训练脚本
+- FastAPI 推理 API 提供 /docs 文档与 curl 示例
 
 ## 适用场景
 
-- 复现 Graves 手写生成论文并训练自己的手写模型
-- 搭建手写合成的训练与推理 API 服务
-- 通过 Web 前端体验手写生成效果
+- 把文本渲染成手写笔迹动画用于演示页面
+- 在自建集群上分布式训练序列生成模型
+- 通过 API 把手写生成集成到自己的应用
 
 ## 场景标签
 
-`图像生成` `模型训练` `推理引擎` · 领域:内容生成
+`图像生成` · 领域:内容生成
 
 ## 证据(README 行号)
 
-> L5: Built on PyTorch with an LSTM + attention model trained on the IAM On‑Line Handwriting Database. Based on Alex Grave
-> L9: - Train LSTM + attention with GMM output on IAM
+> L9: Scriptify generates handwriting from text as a sequence of pen strokes. The model is an LSTM with attention, trained
+> L33: - 3-layer LSTM with soft attention over the characters
 
 ## 星数曲线
 
@@ -54,4 +54,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-10-31 · 置信度 mid · 依据 README sha `2b0ccace115a` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-29 · 置信度 high · 依据 README sha `13770d291161` · [字段定义](../../DATASET.md)*
