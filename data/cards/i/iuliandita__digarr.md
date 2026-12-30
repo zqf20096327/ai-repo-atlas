@@ -2,9 +2,9 @@
 
 ⭐ 351 · TypeScript · MIT · 推送 2026-12-29 · [GitHub](https://github.com/iuliandita/digarr) · [官网](https://digarr.app) · 个人维护
 
-**自托管音乐发现工具：从听歌历史生成推荐并送入 Lidarr 等目标**
+**自托管音乐发现服务：为音乐库推荐艺人专辑并交付到 Lidarr**
 
-Digarr 是一个自托管的音乐发现应用：连接 ListenBrainz、Last.fm、Spotify、Plex、Jellyfin 等收听与库源后扫描，对艺人/专辑生成带评分的建议，用户预览、批准或拒绝后可发送到 Lidarr、slskd 或导出为 Spotify 及各媒体服务器的播放列表、M3U/XSPF 文件。AI 建议可接入 Anthropic、OpenAI、Gemini、Ollama 或 OpenAI 兼容端点，Lidarr 为可选。以单容器 Docker 方式运行，内置 PGlite 数据库，支持多用户、OIDC/SSO 与 15 种语言。不含下载器或完整播放器。
+Digarr 是一个自托管的音乐发现 Web 应用：连接 ListenBrainz、Last.fm、Spotify、Plex 等收听来源后扫描收听历史或按心情搜索，生成打分排序的专辑/艺人建议供用户试听、批准或拒绝，批准结果可发送到 Lidarr、slskd 或导出为 Spotify 与媒体服务器播放列表及 M3U/XSPF 文件。AI 建议部分支持自带 Anthropic、OpenAI、Gemini、Ollama 或任何 OpenAI 兼容端点；内嵌 PostgreSQL（PGlite）以单 Docker 容器运行，支持多用户、OIDC/SSO、15 种语言，Lidarr 为可选。
 
 ## 筛选速览
 
@@ -20,21 +20,20 @@ Digarr 是一个自托管的音乐发现应用：连接 ListenBrainz、Last.fm�
 
 ## 能力要点
 
-- 发现模式包括 Release Radar（新发行）与 Library Gap-Fill（缺失专辑）
-- AI 推荐支持 Anthropic、OpenAI、Gemini、Ollama 与 OpenAI 兼容端点
-- 内置 PGlite 数据库，单容器运行
-- 多用户实例，支持 OIDC/SSO、审批策略与 15 种语言
+- AI 推荐接入 Anthropic/OpenAI/Gemini/Ollama/OpenAI 兼容端点，本地模型可保持 AI 请求本地化
+- 收听来源覆盖 ListenBrainz、Last.fm、Spotify、Plex、Jellyfin、Emby、Subsonic、Discogs、Deezer
+- 批准建议可发送到 Lidarr/slskd，播放列表可导出至 Spotify 与多家媒体服务器
+- 内嵌 PGlite 数据库，单容器运行；支持多用户队列、OIDC/SSO 与 15 种语言
 
 ## 适用场景
 
-- 根据 ListenBrainz/Last.fm 听歌历史发现新专辑并补全音乐库
-- 把发现结果一键送入 Lidarr 或通过 slskd 获取
-- 从自有曲库和目录搜索生成并同步播放列表
-- 多用户共享一个音乐发现实例并分级审批
+- 根据我在 ListenBrainz/Last.fm 的收听历史发现缺失专辑并交给 Lidarr 抓取
+- 用本地 Ollama 模型在家庭服务器上跑不外传的音乐推荐
+- 为 Spotify 或自建 Jellyfin/Navidrome 库生成并定时刷新发现播放列表
 
 ## 场景标签
 
- · 领域:媒体/自托管工具
+`推荐系统` · 领域:学习与行业
 
 ## 证据(README 行号)
 
@@ -55,4 +54,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-27 · 置信度 high · 依据 README sha `359a5411a9fc` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-30 · 置信度 high · 依据 README sha `541b7c484970` · [字段定义](../../DATASET.md)*

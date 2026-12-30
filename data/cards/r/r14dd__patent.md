@@ -2,9 +2,9 @@
 
 ⭐ 570 · Rust · Apache-2.0 · 推送 2026-12-29 · [GitHub](https://github.com/r14dd/patent) · [官网](https://crates.io/crates/patent) · 个人维护
 
-**面向开发者的代码创意查重 CLI：检查开发工具是否已被实现**
+**给开发者查重代码工具创意的 CLI：判断是否已有同类实现**
 
-一个 Rust 编写的命令行/TUI 工具，输入一段自然语言描述的开发工具想法，并发检索 crates.io、npm、PyPI、Homebrew、GitHub、Hacker News 等 19 个来源，用 fastembed 在本地嵌入并以余弦相似度排序，最后由 LLM 将结果归纳为 Open/Crowded/Saturated 三级结论，且结论被相似度数据下限约束。支持 --fast 跳过 LLM、--json/--markdown 输出、退出码供 CI 使用，另可作为库 crate 复用。默认本地 Ollama 生成结论，或经 OpenAI 兼容接口调用远端模型。需 glibc 2.38+。
+Rust 编写的命令行工具，输入一段自然语言描述的开发工具创意，并行检索 19 个来源（crates.io、npm、PyPI、Homebrew、GitHub、Hacker News 等），用 fastembed 在本地嵌入并按余弦相似度排序，再由 LLM 将结果归纳为 Open/Crowded/Saturated 三级判定，判定以相似度数据为下限、且限定于实际检索到的来源。默认经本地 Ollama 出判定，`--fast` 可跳过 LLM。提供 TUI、JSON/Markdown 输出、库 crate 形式，并可作为 Claude Code 插件或 agent skill 安装。
 
 ## 筛选速览
 
@@ -20,16 +20,16 @@
 
 ## 能力要点
 
-- 一次查询并发检索 19 个来源，本地语义嵌入排序（fastembed + 余弦相似度）
-- LLM 结论被相似度数据下限约束，明确声明只能证明存在、不能证明不存在
-- 退出码映射三级结论，可用于脚本与 CI 门控
-- 提供 find-existing 技能供编码 agent 先检索再动手
+- 一次查询扇出到 19 个来源（包注册表+GitHub+Hacker News）
+- fastembed 本地嵌入、余弦相似度排序，匹配保留最近更新时间并标记 2 年以上未维护项
+- LLM 判定三级（Open/Crowded/Saturated），并可用 --fast 仅凭相似度得出
+- 退出码 0/1/2 对应判定，可用于脚本与 CI 门控
 
 ## 适用场景
 
-- 动手开发前检查类似的开发工具是否已存在
-- 在 CI 或脚本中按退出码判断某个工具赛道拥挤程度
-- 让编码 agent 在生成代码前先运行查重检索
+- 动手开发前检查我的工具创意是否已有现成实现
+- 在 CI 里用退出码拦截与现有工具重复的构建
+- 让编码 agent 在写新工具前先搜索最接近的已有项目
 
 ## 场景标签
 
@@ -55,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-28 · 置信度 mid · 依据 README sha `9987a47c797f` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-30 · 置信度 mid · 依据 README sha `e15a5cddbc10` · [字段定义](../../DATASET.md)*

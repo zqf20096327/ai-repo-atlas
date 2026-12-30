@@ -2,9 +2,9 @@
 
 ⭐ 1,161 · Go · Apache-2.0 · 推送 2026-12-29 · [GitHub](https://github.com/ccfos/huatuo) · [官网](https://huatuo.tech/) · 组织维护 · 中文 README
 
-**面向云原生/Linux 内核的 eBPF 可观测性平台**
+**基于 eBPF 的 Linux 内核可观测性工具，内置 MCP 服务器**
 
-滴滴开源、CCF 孵化的云原生操作系统可观测性项目，基于 kprobes、tracepoints、ftrace、eBPF 等内核动态追踪技术，提供内存、CPU 调度、网络、块 I/O 等内核级指标与运行时上下文自动捕获，覆盖 AutoTracing 与持续性能剖析，并可观测 GPU/NPU 等加速器。已在滴滴生产环境大规模部署。支持内核 4.18 及以上，通过 Docker 运行，与 Prometheus、Grafana、Elasticsearch 等栈集成，提供 Go 客户端。
+滴滴开源、CCF 孵化的云原生操作系统可观测性项目：集成 kprobes/tracepoints/ftrace/eBPF 等内核动态追踪技术，提供内存、CPU 调度、网络、块 I/O 等内核子系统的细粒度指标，性能开销低于 1%。核心机制包括事件驱动的运行时上下文捕获（Instant Observability）、自动快照保留的 AutoTracing 与覆盖 CPU/内存/I/O/锁的持续性能剖析。通过 MCP 协议向 LLM 客户端暴露内核遥测数据，支持异常排查与火焰图比对；与 Prometheus、Grafana、Pyroscope、Elasticsearch 集成，支持内核 4.18 及以上版本。
 
 ## 筛选速览
 
@@ -20,26 +20,27 @@
 
 ## 能力要点
 
-- eBPF 内核级观测，性能开销低于 1%
-- 事件驱动的运行时上下文捕获与 AutoTracing 快照留存
-- 覆盖 CPU/内存/I/O/锁的持续性能剖析
-- 与 Prometheus/Grafana/Pyroscope/Elasticsearch 集成并关联 K8s 容器标签
+- 基于 eBPF 的内核级观测，性能开销低于 1%
+- AutoTracing 自动快照定位 CPU idle 下降、I/O 骤增等异常
+- 内置 MCP 服务器，将内核遥测暴露给 LLM 客户端
+- 覆盖 CPU/内存/PCIe 互联/NIC/存储及 GPU、NPU 等异构硬件
 
 ## 适用场景
 
-- 排查云原生环境下的 CPU idle 下降、I/O 突增等性能抖动
-- 对操作系统和应用做持续性能剖析
-- 观测含 GPU/NPU 的异构计算基础设施
-- Kubernetes 集群的内核级监控与告警数据采集
+- 排查云原生环境下的系统故障与性能抖动
+- 通过 MCP 让 LLM 助手分析内核指标与事件上下文
+- 对操作系统与应用进行持续性能剖析
+- 监控包含 GPU/NPU 的 AI 基础设施主机
 
 ## 场景标签
 
- · 领域:基础设施/可观测性
+ · 领域:云原生/系统可观测性
 
 ## 证据(README 行号)
 
 > L24: **HUATUO**, named after Hua Tuo, a legendary physician in ancient China, is a cloud-native OS observability project
-> L34: - **Heterogeneous Computing Hardware**: Encompassing core system components such as CPUs, memory, PCIe interconnect
+> L37: ## MCP Support
+> L39: HUATUO exposes kernel telemetry through Model Context Protocol (MCP).
 
 ## 星数曲线
 
@@ -55,4 +56,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-11 · 置信度 mid · 依据 README sha `d1d6ffde99de` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-30 · 置信度 high · 依据 README sha `214ffb120290` · [字段定义](../../DATASET.md)*

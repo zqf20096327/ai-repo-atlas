@@ -1,10 +1,10 @@
 # Thiago-code-lab/aws-certified-ai-practitioner-brasil
 
-⭐ 467 · HTML · MIT · 推送 2026-12-29 · [GitHub](https://github.com/Thiago-code-lab/aws-certified-ai-practitioner-brasil) · [官网](https://www.cloudstudy.com.br/) · 个人维护
+⭐ 467 · HTML · MIT · 推送 2026-12-29 · [GitHub](https://github.com/Thiago-code-lab/aws-certified-ai-practitioner-brasil) · [官网](https://www.cloudstudy.com.br/) · 组织维护
 
-**备考 AWS AI Practitioner (AIF-C01) 的葡语开源学习资源库**
+**面向巴西考生的 AWS AI Practitioner (AIF-C01) 葡语开源学习指南**
 
-该仓库以模块化目录组织 AWS AI Practitioner (AIF-C01) 考试的阅读材料：18 个模块覆盖 AI/ML 基础、生成式 AI 与 LLM、Amazon Bedrock 与 SageMaker 等服务、负责任 AI 与安全治理、数据与提示工程、案例与模拟题，并附闪卡、速查表与词汇表。面向备考 AIF-C01 的葡语初学者，MIT 许可，另有 CloudStudy App 与 Udemy 课程引流，仓库本身为纯文本学习内容，不含可运行的软件。
+以葡萄牙语组织的 AWS AI Practitioner (AIF-C01) 考试学习资料库，将 AI/生成式 AI 基础按 18 个模块编排，涵盖 IA/ML 概念、LLM、Amazon Bedrock、SageMaker、负责任 AI 与治理等，并附模拟题、词汇表、cheatsheets 与 flashcards。提供渐进式学习路线图，MIT 许可，配套 CloudStudy 平台与 App；仓库本身为纯内容，无安装或运行环节。
 
 ## 筛选速览
 
@@ -20,15 +20,15 @@
 
 ## 能力要点
 
-- 18 个模块按学习路线组织 AIF-C01 考试范围
-- 含模拟题、闪卡、速查表与词汇表等复习资源
-- MIT 许可、PT-BR 内容的开源学习资料
+- 18 个模块覆盖 AIF-C01 考试范围（含 Bedrock、SageMaker、提示工程）
+- 提供模拟题、词汇表、flashcards 与学习路线图
+- 全内容 PT-BR 葡萄牙语，MIT 许可开源
 
 ## 适用场景
 
 - 备考 AWS AI Practitioner (AIF-C01) 认证
-- 按模块循序渐进学习 AWS 上的 AI/ML 基础
-- 用闪卡与模拟题做考前复习
+- 用葡萄牙语入门 AWS 上的 AI 与生成式 AI 概念
+- 结合模拟题与 flashcards 做考前复习
 
 ## 场景标签
 
@@ -36,9 +36,8 @@
 
 ## 证据(README 行号)
 
-> L55:  Base open source em PT-BR para fundamentos de IA na AWS com navegação premium e trilha de evolução.
 > L68: Este repositório organiza os fundamentos de IA e IA generativa na AWS em módulos objetivos, com foco em leitura pro
-> L85: ## Módulos
+> L87: |#|Tema|Link|
 
 ## 星数曲线
 
@@ -54,4 +53,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-11-25 · 置信度 high · 依据 README sha `b9e0677e8e31` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-30 · 置信度 high · 依据 README sha `8fd5f4fcab67` · [字段定义](../../DATASET.md)*

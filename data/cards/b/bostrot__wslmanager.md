@@ -1,10 +1,10 @@
 # bostrot/wslmanager
 
-⭐ 4,116 · Dart · NOASSERTION · 推送 2026-12-29 · [GitHub](https://github.com/bostrot/wslmanager) · [官网](https://wslmanager.com) · 个人维护 · 中文 README
+⭐ 4,116 · Dart · NOASSERTION · 推送 2026-12-29 · [GitHub](https://github.com/bostrot/wslmanager) · [官网](https://wslmanager.com) · 个人维护
 
-**WSL 发行版管理 GUI，附 AI 助手与 MCP 服务器**
+**管理 WSL 发行版的 GUI，另含 AI 助手与 MCP 服务器**
 
-基于 Flutter 的图形界面，用于安装、复制、重命名、迁移、备份和删除 WSL 发行版，无需记忆 wsl.exe 参数；支持从内置目录或自备 rootfs 安装、Docker 镜像转为实例、磁盘压缩与挂载、.wslconfig 编辑、SSH 远程管理，并在 macOS 上通过 Apple Virtualization 框架管理本地 VM。Pro 付费层提供带工具调用的 AI 助手、MCP 服务器（供 Claude Desktop/Claude Code 等客户端操作 WSL）、AI Workspace 沙箱与 Web 面板；AI 使用用户自带的 OpenAI 兼容 API key，产品本身不托管 AI 服务。
+免费开源的 Windows Subsystem for Linux 图形管理工具：内置目录安装发行版、备份/复制/移动/还原实例、编辑 .wslconfig、挂载磁盘、SSH 远程管理 WSL；在 macOS 上通过 Apple Virtualization 框架管理原生 Linux/macOS 虚拟机。Pro 付费层提供带工具调用的 AI 助手、MCP 服务器（供 Claude Desktop/Claude Code 等 MCP 客户端驱动 WSL）、沙箱 AI 与 Web 仪表盘；AI 功能使用用户自备的 OpenAI 兼容 API key，不托管任何 AI 服务。自 2021 年起为个人业余项目。
 
 ## 筛选速览
 
@@ -16,21 +16,21 @@
 | 模型依赖 | local-ok | 支持本地模型 |
 | 硬件要求 | — | 无带数字的原话,不猜 |
 | 安装摩擦 | `low` | 无编译、无系统依赖或容器化 |
-| 成熟度 | `idea` | |
+| 成熟度 | — | 结构信号不足 |
 
 ## 能力要点
 
-- 安装、备份、迁移与删除 WSL 发行版及 VM，无需 CLI 参数
-- AI 助手通过工具直接操作 WSL 实例（Pro）
-- MCP 服务器将 WSL 暴露给 Claude Desktop、Claude Code、opencode 等客户端（Pro）
-- 可将任意 Docker 镜像转为发行版实例，Docker 本身非必需
+- 免 CLI 完成 WSL 发行版的安装、备份、迁移与配置
+- MCP 服务器将 WSL 全生命周期工具暴露给外部 AI 客户端
+- 把任意 Docker 镜像转为发行版实例，无需安装 Docker
+- macOS 上通过 Virtualization 框架管理 Linux 与 macOS 虚拟机
 
 ## 适用场景
 
-- 在 GUI 里安装、备份与迁移 WSL 发行版
-- 让 AI 助手代为执行安装发行版、改配置、挂盘等操作
-- 通过 MCP 让外部 AI 客户端管理 WSL 环境
-- 在 macOS 上以同一应用管理 Linux/macOS 虚拟机
+- 用图形界面备份、迁移或还原多个 WSL 发行版
+- 让 Claude Desktop 等外部 AI 客户端通过 MCP 操作 WSL 环境
+- 在 Mac 上创建和管理 Linux/macOS 虚拟机
+- 把配置好的发行版打包为可移植 .wsl 文件分发
 
 ## 场景标签
 
@@ -39,8 +39,8 @@
 ## 证据(README 行号)
 
 > L26: > **WSL Distro Manager** is a free, open source GUI for the Windows Subsystem
-> L30: > editing, remote WSL over SSH, and an MCP server that lets AI agents drive
 > L91: - [x] **AI assistant with tools** — the built-in chat can actually *operate* your WSL: it lists and inspects distro
+> L106: > is free and stays free, and the whole app stays open source. Pro is the AI
 
 ## 星数曲线
 
@@ -56,4 +56,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-05 · 置信度 mid · 依据 README sha `299440e5171c` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-30 · 置信度 mid · 依据 README sha `e53c9c6417db` · [字段定义](../../DATASET.md)*

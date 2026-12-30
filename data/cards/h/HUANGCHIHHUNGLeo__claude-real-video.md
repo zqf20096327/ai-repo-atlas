@@ -2,9 +2,9 @@
 
 ⭐ 2,495 · Python · MIT · 推送 2026-12-29 · [GitHub](https://github.com/HUANGCHIHHUNGLeo/claude-real-video) · [官网](https://leoaido.com/crv-pro/) · 个人维护 · 中文 README
 
-**让 AI agent 真正读取视频内容：关键帧+逐字稿本地提取工具**
+**让 AI agent 本地读取视频：关键帧+时间戳逐字稿**
 
-面向 agent 与 LLM 的视频输入层：输入 YouTube/Reels/TikTok 链接或本地文件，用 ffmpeg 做场景感知关键帧抽取并去重，本地运行 Whisper 生成带时间戳的逐字稿，agent 可用 read/listen 回看任意片段并支持裁剪、说话人标注（diarization）。提供 CLI、Web 页面、MCP server 与 agent skill 安装方式；处理全程在本机进行，视频不上传；无 API key 要求。限制：ffmpeg 为必需系统依赖，无 [whisper] extra 则无语音转写。
+CRV 是供 AI agent 观看视频的工具：对 URL（YouTube/Reels/TikTok，经 yt-dlp）或本地文件做场景感知关键帧提取、滑动窗口去重，并用本地 Whisper 生成带时间戳的逐字稿；agent 可通过 read_video/listen_audio 回读任意时间段的帧与音频。提供 CLI（crv）、MCP server、本地网页界面（crv-web）与 agent skill 安装。处理全部在本机运行，视频不上传；转录需 ffmpeg，[whisper] 额外提供语音转文字。MIT 许可，无需 API key。
 
 ## 筛选速览
 
@@ -20,27 +20,27 @@
 
 ## 能力要点
 
-- 场景感知关键帧抽取+滑动窗口去重（对比固定 1fps 采样减少帧数）
-- 本地 Whisper/faster-whisper/mlx-whisper 三级转写，含 Silero VAD 防幻听门控
-- read/listen 支持任意时间段回看、裁剪与音频提取
-- 支持 skill 安装至 Claude Code、Cursor、Codex、Copilot、Gemini CLI 等宿主
+- 场景感知关键帧提取 + 滑动窗口去重，固定 1fps 采样 58 帧可压缩至 26 帧
+- 本地 Whisper 时间戳逐字稿，[fast] 额外切换 faster-whisper + Silero VAD，[mlx] 支持 Apple Silicon GPU 转录
+- 支持 --from/--to 时间窗分析、--crop 区域裁剪、--speakers 多说话人标注
+- 可通过 npx skills add 安装到 Claude Code、Cursor、Codex、Copilot、Gemini CLI 等 50+ agent 宿主
 
 ## 适用场景
 
-- 把视频链接贴给 agent，让它回答关于视频的问题
-- 长会议录像只分析指定时间窗（--from/--to）
-- 作为通用视频关键帧提取器使用（无需下载 ML 模型）
-- 观看带多说话人的访谈/播客并生成说话人标注逐字稿
+- 把 YouTube 视频链接贴进 agent，让它总结或回答视频内容
+- 从长会议录像截取时间窗并回读细节片段
+- 将讲座/演示视频转为关键帧+逐字稿供 LLM 阅读
+- 作为通用视频关键帧提取器（无 ML 模型下载）
 
 ## 场景标签
 
-`语音识别` · 领域:感知与多模态
+`语音识别` `多模态` · 领域:感知与多模态
 
 ## 证据(README 行号)
 
-> L5: Let your AI agent watch a video: see the frames, read what was said, rewind to any moment, hear the audio. Free, ope
-> L59: CRV gives an agent a first look at a video, then lets it rewind to verify a
-> L103: Not doing LLM work? It also works as a **general-purpose video keyframe extractor** —
+> L3: **CRV: the video intelligence engine for AI agents**
+> L31: |See the video|Scene-aware keyframes, near-duplicates dropped, every frame timestamped|
+> L32: |Know what was said|A timestamped transcript from Whisper, run locally|
 
 ## 星数曲线
 
@@ -56,4 +56,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-17 · 置信度 high · 依据 README sha `4e92a256438c` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-30 · 置信度 high · 依据 README sha `86e17418e096` · [字段定义](../../DATASET.md)*

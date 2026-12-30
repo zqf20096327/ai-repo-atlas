@@ -2,9 +2,9 @@
 
 ⭐ 110,741 · Jupyter Notebook · NOASSERTION · 推送 2026-12-29 · [GitHub](https://github.com/rasbt/LLMs-from-scratch) · [官网](https://amzn.to/4fqvn0D) · 个人维护
 
-**从零用 PyTorch 实现 GPT 类 LLM 的配套代码库（学习者用）**
+**配套书籍代码库：从零用 PyTorch 实现、预训练与微调 GPT 类 LLM**
 
-这是 Manning 图书《Build a Large Language Model (From Scratch)》的官方代码仓库，内容覆盖从文本数据处理、注意力机制、GPT 模型实现，到预训练、分类微调与指令微调的完整流程，各章含练习解答 notebook 与 170 页自测 PDF。附加材料包括 KV Cache、MoE、DPO、多种现代架构（Llama 3.2/Qwen3/Gemma 3 等）复现、基于 OpenAI API 与 Ollama 的评估，以及 17 小时视频课程。代码只用 PyTorch 从零实现，不依赖外部 LLM 库，设计为可在普通笔记本上运行。
+《Build a Large Language Model (From Scratch)》一书的官方代码仓库，按章节组织从文本数据处理、注意力机制、GPT 模型实现、预训练到分类与指令微调的完整代码与练习解答。全部代码基于 PyTorch 从零实现，不依赖外部 LLM 库。附加材料涵盖 KV Cache、MoE、Qwen3/Llama/Gemma 等架构复现、DPO 对齐与多种评测方法，并提供 Docker 环境配置与 17 小时视频课程。面向希望理解 LLM 内部原理的学习者，需要 Python 编程基础，主章节代码可在普通笔记本上运行。
 
 ## 筛选速览
 
@@ -26,16 +26,16 @@
 
 ## 能力要点
 
-- 从零实现 GPT 类模型：分词、注意力、预训练、指令微调全流程
-- 附加材料覆盖 KV Cache、MoE、DPO、Llama/Qwen3/Gemma 等架构复现
-- 各章练习解答 notebook 与 170 页自测 PDF
-- 自动在有 GPU 时使用 GPU，无专用硬件要求
+- 用 PyTorch 从零实现 GPT 类模型，不使用外部 LLM 库
+- 覆盖预训练、分类微调、指令微调与 DPO 对齐的完整章节代码
+- 附加材料含 Llama 3.2、Qwen3、Gemma 3、Olmo 3 等架构的从零实现
+- 每章附练习解答笔记本与 170 页自测 PDF
 
 ## 适用场景
 
-- 想从代码层面理解 LLM 内部原理的学习路径
-- 练习预训练与指令微调自己的小型模型
-- 参考 bonus 材料复现 Qwen3、Gemma 等现代架构
+- 系统学习 LLM 的内部实现原理
+- 在自己的代码中逐步搭建并微调一个小型语言模型
+- 参考附加材料理解 KV Cache、MoE 等架构变体
 
 ## 场景标签
 
@@ -44,8 +44,8 @@
 ## 证据(README 行号)
 
 > L3: This repository contains the code for developing, pretraining, and finetuning a GPT-like LLM and is the official cod
-> L5: In *Build a Large Language Model (From Scratch)*, you'll learn and understand how large language models (LLMs) work 
 > L32: This book uses PyTorch to implement the code from scratch without using any external LLM libraries. While proficien
+> L69: Several folders contain optional materials as a bonus for interested readers:
 
 ## 星数曲线
 
@@ -61,4 +61,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-11-22 · 置信度 high · 依据 README sha `420b21aa4f04` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-30 · 置信度 high · 依据 README sha `9b249bd2380b` · [字段定义](../../DATASET.md)*

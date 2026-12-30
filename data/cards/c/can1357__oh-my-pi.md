@@ -1,10 +1,10 @@
 # can1357/oh-my-pi
 
-⭐ 42,207 · TypeScript · MIT · 推送 2026-12-29 · [GitHub](https://github.com/can1357/oh-my-pi) · [官网](https://omp.sh) · 组织维护 · 中文 README
+⭐ 42,207 · TypeScript · MIT · 推送 2026-12-29 · [GitHub](https://github.com/can1357/oh-my-pi) · [官网](https://omp.sh) · 组织维护
 
-**把 IDE 能力接入的终端编码 agent CLI**
+**把 IDE 能力接入终端的编码 agent CLI，供开发者写代码**
 
-由 Stencil Labs 维护、基于 Mario Zechner 的 Pi 分叉的编码 agent 命令行工具，以 TUI 形式运行。内置 31 个工具、14 个 LSP 操作与 28 个 DAP 调试操作，核心约 8 万行 Rust。机制包括：代码执行内核（Python 与 Bun worker）通过 loopback 桥回调 agent 工具、LSP 贯穿写操作、驱动 lldb/dlv/debugpy 调试器、流中规则注入、子代理 fan-out、评审模型 advisor、会话协作链接、基于内容哈希的 Hashline 编辑格式，以及将 ripgrep/glob/bash 等以进程内内建方式链接进二进制。支持 macOS、Linux、Windows 原生运行。
+由 Stencil Labs 维护、基于 Pi 分叉的终端编码 agent（CLI/TUI）。核心机制：内置 60+ 模型提供商接入、31 个工具、LSP 操作（重命名/诊断走 workspace/willRenameFiles）、DAP 调试器驱动（lldb/dlv/debugpy）、基于内容哈希的 Hashline 编辑格式、子代理并行与 schema 校验结果、advisor 第二模型逐轮审阅、流中规则注入纠偏、/collab 会话共享、/review 代码评审输出 P0-P3 分级结论。支持 macOS/Linux/Windows 原生运行，安装脚本校验 SHA-256，内置 bash 5.3 引擎与 58 个命令行工具避免 fork-exec。
 
 ## 筛选速览
 
@@ -13,7 +13,7 @@
 | AI 角色 | `ai-native` | 本体是模型或模型工具 |
 | 许可风险 | `permissive` | MIT |
 | 部署形态 | `desktop` | 安装包/桌面程序 |
-| 模型依赖 | — | README 未给出锁定关系 |
+| 模型依赖 | local-ok | 支持本地模型 |
 | 硬件要求 | — | 无带数字的原话,不猜 |
 | 安装摩擦 | `medium` | 含编译或系统依赖之一 |
 | 成熟度 | — | 结构信号不足 |
@@ -27,16 +27,17 @@
 
 ## 能力要点
 
-- 60+ 模型提供商目录、31 个内置工具、14 个 LSP 操作
-- LSP 接入写操作与调试器驱动（lldb/dlv/debugpy）
-- 子代理 fan-out 到隔离 worktree 并返回 schema 校验结果
-- ripgrep/glob/bash 5.3 等 58 个工具进程内运行，无需 fork-exec
+- 内置 60+ 提供商接入、31 个工具、14 种 LSP 操作与 28 种 DAP 操作
+- Hashline：模型按内容哈希定位锚点编辑，过期文件锚点分歧时拒绝补丁
+- 子代理在隔离 worktree 中并行执行，返回 schema 校验的结构化结果
+- advisor 角色的第二模型逐轮审阅主 agent 行为并内联注入提示
 
 ## 适用场景
 
-- 在终端里让 agent 直接完成重命名、调试、代码评审等编码任务
-- 多个子代理并行处理分支级或全库范围的代码评审
-- 通过链接与队友共享或协作同一个 agent 会话
+- 在终端里让 agent 读写代码、跑 LSP 重命名、附加调试器排查崩溃
+- 用 /review 对分支、单个提交或未提交改动做分级评审
+- 多模型切换运行同一个编码 agent（Grok/Gemini/MiniMax 等格式适配）
+- 通过链接或二维码让队友加入同一 agent 会话协作
 
 ## 场景标签
 
@@ -46,7 +47,7 @@
 
 > L3:  A coding agent with the IDE wired in.
 > L21: **60+** providers · **31** built-in tools · **14** lsp ops · **28** dap ops · **~80k** lines of Rust core.
-> L50: bun install -g @oh-my-pi/pi-coding-agent
+> L125: - `lsp` : everything your IDE knows, the agent knows
 
 ## 星数曲线
 
@@ -62,4 +63,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-27 · 置信度 mid · 依据 README sha `8113e98a66bb` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-30 · 置信度 mid · 依据 README sha `3d93b388873d` · [字段定义](../../DATASET.md)*

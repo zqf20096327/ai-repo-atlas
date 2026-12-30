@@ -2,9 +2,9 @@
 
 ⭐ 20,986 · TypeScript · NOASSERTION · 推送 2026-12-29 · [GitHub](https://github.com/kortix-ai/CompanyOS) · [官网](https://kortix.com) · 组织维护
 
-**给企业团队托管运行 AI agent 的开源操作系统**
+**开源 AI 公司操作系统：连接数据源并编排团队 Agent**
 
-定位为 AI 原生公司的开源操作系统：把 agent、技能、记忆与连接器集中在一个自有的 Git 仓库中（company as code），用 kortix.yaml 声明。基于开源 agent harness pi 编写自定义 agent，由调度、签名 webhook、连接器事件触发；每个会话运行在独立云计算机上，空闲休眠、事件唤醒，支持数千 agent 并行的 swarm 与后台交接，独立 verifier 会话确认结果后经人审批合并。提供 web/桌面/移动端、Slack/Teams/email 与 MCP 入口，模型经 Kortix LLM 网关按预算与权限路由，支持 BYOK 任意模型与云托管或 VPC/on-prem 自托管（Docker Compose），含 SAML SSO、审计日志等安全控制。
+Kortix CompanyOS 定位为 AI 原生公司的开源操作系统：将 Agent、技能、公司记忆与连接器集中在一个自有的 Git 仓库中，以 company-as-code 方式管理。Agent 基于 pi 编写，由定时任务、webhook 与连接器事件触发，每个会话运行在独立的云计算机上，支持多 Agent 并行（swarms）、后台任务交接与独立验证会话确认结果。提供 Web/桌面/移动端、Slack/Teams、CLI、REST API 与 TypeScript SDK 入口，支持 Kortix Cloud 托管或 Docker Compose 自托管（VPC/本地），模型 BYOK 接入。
 
 ## 筛选速览
 
@@ -20,17 +20,16 @@
 
 ## 能力要点
 
-- agent、技能、记忆、连接器以文件形式存在一个自有 Git 仓库（company as code）
-- 每会话独立云计算机：空闲休眠、事件唤醒并保留完整历史
+- Agent、技能、记忆与连接器以文件形式存于单一 Git 仓库（company-as-code）
+- 事件驱动触发：定时、签名 webhook、连接器/App 事件启动 Agent
+- 每会话独立云计算机，空闲休眠、唤醒恢复完整历史
 - 3,000+ 应用连接器，另支持 MCP、OpenAPI、GraphQL 与原始 HTTP
-- kortix CLI、REST API、TypeScript SDK 与云/VPC/on-prem 自托管部署
 
 ## 适用场景
 
-- 让团队共享同一批 agent、技能与公司记忆协同工作
-- 用调度与 webhook 让 agent 7×24 自动执行长周期任务
-- 在自己的 VPC 或本地网络自托管整套 agent 平台
-- 通过变更请求机制人工审批 agent 产生的改动
+- 团队共享一套 Agent、技能与公司记忆协作办公
+- 用定时任务和 webhook 让 Agent 24/7 自动处理业务流程
+- 在自己的 VPC 或本地网络中自托管整套 Agent 平台
 
 ## 场景标签
 
@@ -38,9 +37,9 @@
 
 ## 证据(README 行号)
 
-> L5: **The open-source CompanyOS: the operating system for the AI-native company.**
-> L39: Kortix CompanyOS takes the session out of the person's hands. It is a **cloud-native agent harness**: you
-> L80: |**Models**|Kortix-managed models, your own provider keys, a ChatGPT subscription or a Claude subscription. Every r
+> L20: Connect your data and orchestrate agents across your team. Share agent skills, company memory and
+> L37: Kortix CompanyOS takes the session out of the person's hands. It is a **cloud-native agent harness**: you
+> L78: |**Models**|Kortix-managed models, your own provider keys, a ChatGPT subscription or a Claude subscription. Every r
 
 ## 星数曲线
 
@@ -56,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-27 · 置信度 high · 依据 README sha `403677237685` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-30 · 置信度 high · 依据 README sha `20a45911b8ad` · [字段定义](../../DATASET.md)*

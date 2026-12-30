@@ -2,9 +2,9 @@
 
 ⭐ 477 · Pascal · MPL-2.0 · 推送 2026-12-29 · [GitHub](https://github.com/URUWorks/TeroSubtitler) · [官网](https://uruworks.net) · 组织维护
 
-**开源跨平台字幕编辑软件，含自动转录与翻译**
+**跨平台开源字幕编辑软件，含自动转录与翻译功能**
 
-面向 Windows、macOS 和 Linux 的开源免费字幕编辑软件。功能覆盖 45+ 字幕格式的编辑与批量转换、SMPTE 与 Media 两种编辑模式、翻译记忆与术语库、波形时间线与内置镜头变化检测、配音、文字转语音导出音频、Blu-ray SUP 导入导出等。AI 相关能力以外部引擎接入：whisper.cpp/Faster-Whisper 自动语音转字幕、Google Translate 自动翻译、ElevenLabs TTS 配音。官方发布 Windows 安装包/便携版与 macOS、Linux 构建版本，也可按文档用 Lazarus/FPC 从源码编译。
+面向 Windows、macOS 与 Linux 的开源字幕编辑软件，支持 45+ 字幕格式的编辑、转换与校验，提供翻译记忆、波形时间线、镜头切换检测、蓝光 SUP 导入导出、压制字幕视频与配音等工具链。集成 whisper.cpp/Faster-Whisper 做音频自动转录、Google Translate 自动翻译、ElevenLabs 文本转语音。官方提供安装包下载；源码基于 Lazarus/FPC 构建。原仓库为 Subtitle Workshop 的后续项目。
 
 ## 筛选速览
 
@@ -20,17 +20,17 @@
 
 ## 能力要点
 
-- 支持 45+ 字幕格式（SubRip、WebVTT、ASS、TTML、EBU STL、Netflix TT 等）
-- 接入 whisper.cpp/Faster-Whisper 实现音频自动转录为字幕
-- 接入 Google Translate 自动翻译与 ElevenLabs TTS 配音
-- 时间线波形可视化与内置镜头变化检测，支持帧精确剪辑点
+- 支持 45+ 字幕格式（SRT、WebVTT、ASS、TTML、EBU STL、Netflix TT 等）
+- 内置 whisper.cpp/Faster-Whisper 自动转录音频生成字幕
+- 时间线波形显示与内置镜头切换检测（帧精确切点、溶解、淡入淡出）
+- 翻译记忆、术语库与自动翻译、TTS 配音输出
 
 ## 适用场景
 
-- 为影视内容制作和编辑多格式字幕
-- 用语音自动转录快速生成字幕初稿
-- 翻译字幕并利用翻译记忆与术语库保持一致性
-- 将字幕导出为音频或生成硬字幕视频
+- 为影视内容制作和校验符合行业规范的字幕
+- 将音视频自动转录并翻译成多语种字幕
+- 导入蓝光 SUP 字幕进行编辑或转格式
+- 批量转换字幕格式或压制硬字幕视频
 
 ## 场景标签
 
@@ -40,7 +40,7 @@
 
 > L12: Tero Subtitler is an open source, cross-platform, and free subtitle editing software for Windows, macOS and Linux.
 > L54: ### whisper.cpp / Faster-Whisper
-> L56: For the automatic transcription of audio to subtitles.
+> L31: - Tools for manipulation (frame/video rate conversion), formatting (fonts and alignment), quality control (spell ch
 
 ## 星数曲线
 
@@ -56,4 +56,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-17 · 置信度 high · 依据 README sha `40d5a7e560cc` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-30 · 置信度 high · 依据 README sha `04554381bf1a` · [字段定义](../../DATASET.md)*

@@ -1,10 +1,10 @@
 # rohitg00/agentmemory
 
-⭐ 31,184 · TypeScript · Apache-2.0 · 推送 2026-12-29 · [GitHub](https://github.com/rohitg00/agentmemory) · [官网](https://www.agent-memory.dev) · 个人维护
+⭐ 31,184 · TypeScript · Apache-2.0 · 推送 2026-12-29 · [GitHub](https://github.com/rohitg00/agentmemory) · [官网](https://www.agent-memory.dev) · 个人维护 · 中文 README
 
-**为 AI 编码 agent 提供本地持久化记忆的 MCP 服务器**
+**为 AI 编码代理提供本地持久化记忆存储与检索**
 
-AgentMemory 是一个本地优先的 agent 记忆服务器：通过 54 个 MCP 工具与 12 个自动 hook 捕获编码会话，将决策与修复记录保存为可检索记忆，供 Claude Code、Codex、GitHub Copilot CLI 等多个客户端共享调用。默认无外部数据库，关键词检索走 BM25 且无需 API key；配置本地嵌入模型后可启用语义检索，推理在本机运行。数据存储在平台数据目录，提供 live viewer 浏览、编辑与删除记忆，支持 REST API、多实例与 Docker Sandbox 套件。安装依赖 Node.js 20+，通过 npx 一键配置。
+以本地服务形式运行的记忆层：通过原生插件和 hooks 捕获编码会话，将决策与修复记录为可检索记忆，支持关键词（BM25，免 API key）与可选嵌入语义检索，并提供 54 个 MCP 工具、REST API 和实时查看器（浏览/编辑/导出/遗忘记忆）。默认数据留在本机，跨代理共享同一记忆库。需 Node.js 20+，通过 npx 完成安装与代理配置，提供 30+ 编码代理/客户端的接入指南。
 
 ## 筛选速览
 
@@ -27,17 +27,16 @@ AgentMemory 是一个本地优先的 agent 记忆服务器：通过 54 个 MCP �
 
 ## 能力要点
 
-- 54 个 MCP 工具 + 12 个自动 hook，本地优先、默认 0 外部数据库
-- 无 API key 的 BM25 关键词检索，可切换本地嵌入（Xenova/all-MiniLM-L6-v2）做语义检索
-- 支持 30+ 客户端接入（Claude Code/Codex/Copilot CLI/Devin/Zed/Aider 等）
-- 自带 live viewer 浏览/编辑/导出记忆，支持知识图谱构建与多实例
+- 54 个 MCP 工具与 12 个自动 hooks，无外部数据库依赖
+- keyless 模式下用 BM25 关键词检索，可选本地嵌入（Xenova/all-MiniLM-L6-v2）实现端上语义召回
+- 支持 30+ 编码代理与客户端接入（Claude Code、Codex CLI、GitHub Copilot CLI 等）
+- 实时查看器与知识图谱可视化，数据目录与实例可配置
 
 ## 适用场景
 
-- 让 Claude Code 保存的决策在 Codex 中继续召回
-- 多 agent 共享同一份项目历史与经验教训
-- 离线/无 API key 环境下对会话记录做可复现检索
-- 在沙箱中运行带记忆的编码 agent
+- 让 Claude Code 中保存的决策在 Codex 中被召回
+- 跨多个编码代理共享同一份项目记忆与经验教训
+- 本地保存会话历史并在更换工具后继续工作
 
 ## 场景标签
 
@@ -47,7 +46,7 @@ AgentMemory 是一个本地优先的 agent 记忆服务器：通过 54 个 MCP �
 
 > L18:  AgentMemory gives AI agents persistent, local-first memory.
 > L96: AgentMemory captures coding sessions, makes decisions and fixes searchable, and lets your agents recall them later.
-> L171: Browse agent and client setup guides or use the JSON catalog to find the right command and where to run it. The co
+> L286: One local server sits between your agents and your memory.
 
 ## 星数曲线
 
@@ -63,4 +62,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-27 · 置信度 mid · 依据 README sha `7f206594d2d2` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-30 · 置信度 mid · 依据 README sha `ab197a99613c` · [字段定义](../../DATASET.md)*

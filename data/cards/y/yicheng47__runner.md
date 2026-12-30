@@ -2,9 +2,9 @@
 
 ⭐ 695 · Rust · MIT · 推送 2026-12-29 · [GitHub](https://github.com/yicheng47/runner) · [官网](https://runnersh.dev/) · 个人维护 · 中文 README
 
-**让多个终端编码 Agent 在同一任务中协作的桌面多路复用器**
+**让多个终端编码 agent 在同一终端界面协作的桌面多路复用器**
 
-Runner 是面向编码 Agent 的终端多路复用器：把 Claude Code、Codex、Antigravity CLI、pi 等命令行 Agent 放进同一桌面应用，每个 Agent 保留自己的 TUI 与快捷键。提供可复用 crew（角色、提示词与模型配置）、mission 任务分发与共享问答流、聊天与任务联动、文件与 Git diff 审阅、后台会话（runnerd）与手机远程查看。桌面应用以 Rust/GPUI/libghostty-vt 构建，会话历史保存在本机；另提供 runner CLI 与 iOS/Android 配套应用，云中继为邀请制内测。
+面向编码 agent 的终端多路复用器：将 Claude Code、Codex 等命令行 agent 置于同一界面，每个 agent 保留自己的 TUI 与快捷键，通过 crews（可复用角色配置）与 missions（共享任务流）协调多个 agent 交接工作并回传问题。原生桌面应用以 Rust/GPUI/libghostty-vt 构建，提供 runner CLI（--json 输出）、MCP/skills 管理、后台会话（runnerd）、Git diff 审查与手机端远程连接（本地网络或 Tailscale 配对，可选托管中继）。一级支持的 agent 由维护方测试并跟踪上游变更。
 
 ## 筛选速览
 
@@ -20,16 +20,16 @@ Runner 是面向编码 Agent 的终端多路复用器：把 Claude Code、Codex�
 
 ## 能力要点
 
-- 一等支持的 Agent：Claude Code、Codex、Antigravity CLI、pi，另有社区与通用适配层级
-- crew/mission 机制：多 Agent 角色分工、交接工作并在共享信息流中提问
-- runner CLI 支持 --json 结构化输出，桌面应用关闭时仍可启动聊天与任务
-- iOS/Android 通过本地网络或 Tailscale 端到端加密配对，可查看实时终端
+- 一级 agent 集成（Claude Code、Codex、Antigravity CLI、pi）由团队测试并跟踪上游变更
+- crews/missions 机制：多 agent 共享指令、交接任务、在共享 feed 中提问
+- runner CLI 支持脚本化启动 chat/crew，--json 结构化输出
+- 后台服务 runnerd 保持会话存活，支持手机端端到端加密远程接入
 
 ## 适用场景
 
-- 让 coder/reviewer 两个 Agent 组队在测试仓库中迭代完成编码任务
-- 在桌面与手机之间跟进多个 Agent 会话与任务进度
-- 用 crew 模板批量管理开发、写作、视频制作等场景的 Agent 组合
+- 让编码与审查角色的 agent 组成 crew 完成一次配对编程任务
+- 在侧栏审查 agent 产生的 Git diff
+- 用手机查看/启动桌面上的 agent 会话
 
 ## 场景标签
 
@@ -38,6 +38,7 @@ Runner 是面向编码 Agent 的终端多路复用器：把 Claude Code、Codex�
 ## 证据(README 行号)
 
 > L17:  Runner is a modern terminal multiplexer for coding agents.
+> L81: - **Missions.** Give the crew one task. Agents hand off work and ask you questions in a shared feed. Open an agent’
 > L105: |First-tier|Claude Code, Codex, Antigravity CLI, pi|The Runner team tests these integrations and tracks upstream C
 
 ## 星数曲线
@@ -54,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-23 · 置信度 high · 依据 README sha `8c56be17a31b` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-30 · 置信度 high · 依据 README sha `ec7addceab13` · [字段定义](../../DATASET.md)*

@@ -2,21 +2,21 @@
 
 ⭐ 34,380 · C# · Apache-2.0 · 推送 2026-12-29 · [GitHub](https://github.com/iOfficeAI/OfficeCLI) · [官网](https://officecli.ai) · 组织维护 · 中文 README
 
-**让 AI Agent 读写并自动化 Word/Excel/PPT 的 CLI 套件**
+**面向 AI agent 的 Office 文件读写与自动化命令行工具**
 
-以单一二进制分发的命令行工具，供 AI Agent 创建、读取、修改与自动化 .docx/.xlsx/.pptx 文件，运行无需安装 Office。内置 HTML 渲染引擎可将文档渲染为 HTML 或逐页 PNG，供多模态 Agent 执行渲染-检查-修正循环；Excel 写入时自动求值 350+ 内置函数。officecli install 会将 skill 文件装入检测到的 AI 编码 Agent。自述以 skill 文件引导 Agent 一行命令完成安装。
+单一二进制的命令行工具，供 AI agent 与开发者读取、编辑、生成 Word/Excel/PowerPoint 文件，无需安装 Office。文档元素以路径寻址，通过 add/set/get/remove 四个动词操作，支持 batch 脚本与 dump 还原为指令。内置 HTML 渲染引擎，可将文档渲染为 HTML 或逐页 PNG，供多模态 agent 执行渲染-检查-修正循环，watch 模式提供本地 HTTP 实时预览。安装时自动将 officecli skill 写入检测到的 AI 编码 agent。
 
 ## 筛选速览
 
 | 维度 | 判定 | 备注 |
 |---|---|---|
-| AI 角色 | `ai-native` | 本体是模型或模型工具 |
+| AI 角色 | `ai-ecosystem` | LLM/agent 周边工具 |
 | 许可风险 | `permissive` | Apache-2.0 |
 | 部署形态 | `desktop` | 安装包/桌面程序 |
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |
 | 安装摩擦 | `medium` | 含编译或系统依赖之一 |
-| 成熟度 | `idea` | |
+| 成熟度 | — | 结构信号不足 |
 
 ## 动量与使用信号
 
@@ -27,17 +27,17 @@
 
 ## 能力要点
 
-- 单二进制内嵌 .NET 运行时，无需安装 Office 或管理依赖
-- 内置渲染引擎：view html / view screenshot / watch 三种模式，支持 PNG 截图供多模态 Agent 读取
-- Word/Excel/PPT 三类格式的读取、修改、创建能力矩阵
-- Excel 公式引擎：350+ 函数写入时自动求值，含动态数组与财务统计函数
+- 单二进制自包含，内嵌 .NET 运行时，无需安装 Office
+- 内置 HTML 渲染引擎，输出 HTML/PNG 供多模态 agent 查看渲染结果
+- docx/xlsx/pptx 三种格式均支持读取、修改、创建
+- 安装时自动向 Claude Code/Cursor/Windsurf/GitHub Copilot 等注入 skill
 
 ## 适用场景
 
-- 让 AI Agent 根据用户提示生成演示文稿
-- 在 CI/CD 或无显示器的容器环境中做无头 Office 文档自动化
-- 批量对文档做查找替换、样式更新等批处理
-- 从文档中抽取结构化数据为 JSON
+- 让 AI agent 根据提示生成演示文稿或报告
+- 从数据库或 API 数据自动生成文档并在 CI/CD 中运行
+- 批量处理文档（查找替换、样式更新）
+- 无显示器的 Docker/服务器环境中做无头 Office 自动化
 
 ## 场景标签
 
@@ -46,7 +46,7 @@
 ## 证据(README 行号)
 
 > L3: > **OfficeCLI is the world's first and the best Office suite designed for AI agents.**
-> L68: This copies the binary to your PATH and installs the **officecli skill** into every AI coding agent it detects — Cl
+> L70: This copies the binary to your PATH and installs the **officecli skill** into every AI coding agent it detects — Cl
 
 ## 星数曲线
 
@@ -62,4 +62,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-10-18 · 置信度 mid · 依据 README sha `7ac9e96a3d8d` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-30 · 置信度 mid · 依据 README sha `cc6bb2b3cf72` · [字段定义](../../DATASET.md)*

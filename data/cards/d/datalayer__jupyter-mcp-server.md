@@ -2,9 +2,9 @@
 
 ⭐ 1,353 · Python · BSD-3-Clause · 推送 2026-12-29 · [GitHub](https://github.com/datalayer/jupyter-mcp-server) · [官网](https://jupyter-mcp-server.datalayer.tech) · 组织维护
 
-**让 AI agent 实时连接和管理 Jupyter Notebook 的 MCP 服务器**
+**让 AI agent 实时连接与管理 Jupyter Notebook 的 MCP 服务器**
 
-由 Datalayer 开发的 MCP 服务器，使 MCP 客户端（如 Claude Desktop、Cursor 等）能够实时操作 Jupyter Notebook：提供文件系统浏览、内核管理、笔记本打开/编辑/切换、单元格读写与代码执行等工具，输出支持图片、图表等多模态内容。支持本地 Jupyter、JupyterHub 及 Datalayer 托管部署，代码沙箱可切换到 Kaggle、Colab、Modal、E2B 等后端。通过 uvx 或 Docker 运行，1.x 版本已弃用，需升级到 2.x；自 2.3.0 起默认使用 Loro 协作后端。
+由 Datalayer 开发维护的 MCP 服务器，供 AI agent 连接并实时管理 Jupyter Notebook。提供四组工具：服务器与代码沙箱管理、Notebook 打开/切换、单元格读写编辑、代码执行（多模态输出）。v2.3.0 起基于 Loro 房间实现共享 notebook，需 Jupyter Server 侧安装 jupyter-server-nbmodel 0.3.0+；支持 OAuth 2.1 鉴权与按范围授权（读/写/执行）。可通过 uvx 或 Docker 运行，也可使用 Datalayer 托管端点；1.x 已弃用。
 
 ## 筛选速览
 
@@ -20,26 +20,27 @@
 
 ## 能力要点
 
-- 提供笔记本、单元格、执行、沙箱四组 MCP 工具，支持多模态输出
+- 四组 MCP 工具：沙箱/Notebook/单元格/代码执行
 - 兼容任意 MCP 客户端（Claude Desktop、Cursor、Windsurf 等）
-- 代码沙箱支持 jupyter-server、datalayer、kaggle、colab、modal 等多种后端
-- 内置 OpenTelemetry 钩子系统追踪工具调用与内核执行
+- OAuth 2.1 鉴权与 notebooks:read/write、code:execute 等范围授权
+- 多沙箱后端变体：Jupyter Server、JupyterHub、Colab 等
 
 ## 适用场景
 
-- 让 AI 编程助手直接读写并运行我的 Jupyter Notebook 单元格
-- 在 JupyterLab 中通过 agent 自动执行和调试代码
-- 把 notebook 代码执行扩展到云端沙箱后端运行
+- 让 Claude Desktop/Cursor 等 MCP 客户端读写并运行我的 Notebook
+- 把代码沙箱从本地扩展到云端（Datalayer、Colab 等）后端
+- 团队通过 JupyterHub 部署下让 agent 操作共享 Notebook
+- 通过 OpenTelemetry 跟踪 agent 的工具调用与内核执行
 
 ## 场景标签
 
-`编码 Agent` · 领域:编码与开发
+ · 领域:LLM 基础设施/MCP 工具服务器
 
 ## 证据(README 行号)
 
 > L7: **An MCP server developed for AI to connect and manage Jupyter Notebooks in real-time — and scale your Code Sandbox 
-> L145: - 🤝 **MCP-compatible:** Works with any MCP client, such as Claude Desktop, Cursor, Windsurf, and more.
-> L163: - **Server and code sandbox** — browse the Jupyter file system, list kernels, connect to
+> L136: - 🤝 **MCP-compatible:** Works with any MCP client, such as Claude Desktop, Cursor, Windsurf, and more.
+> L154: - **Server and code sandbox** — browse the Jupyter file system, list kernels, connect to
 
 ## 星数曲线
 
@@ -55,4 +56,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-27 · 置信度 high · 依据 README sha `e8ab8947779a` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-30 · 置信度 high · 依据 README sha `555c2e70b841` · [字段定义](../../DATASET.md)*

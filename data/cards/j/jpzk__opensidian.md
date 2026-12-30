@@ -2,9 +2,9 @@
 
 ⭐ 535 · Rust · GPL-3.0 · 推送 2026-12-29 · [GitHub](https://github.com/jpzk/opensidian) · [官网](https://www.opensidian.org) · 个人维护
 
-**隐私优先的开源 Markdown 笔记应用，兼容 Obsidian 仓库**
+**开源隐私优先的 markdown 笔记应用，兼容 Obsidian 仓库**
 
-基于 Rust + Tauri v2 的跨平台 Markdown 笔记应用，GPLv3 开源、非营利，是 Obsidian 的 clean-room 功能复刻（不含其代码），可直接打开 Obsidian 仓库。提供图谱、画布与社区插件机制：插件默认关闭，每个仓库默认处于受限模式，插件运行程序前弹原生对话框要求授权，并按文件 sha256 记录授权状态。Linux（AppImage/Flatpak/RPM/DEB）、macOS（dmg/zip）、Windows（安装包/便携版）均提供预编译发布物，含 SHA256 与 GPG 签名、SLSA 构建来源证明。
+基于 Rust + Tauri v2 的跨平台 markdown 笔记应用，GPLv3 开源，支持 Obsidian vault 格式，功能覆盖知识图谱、canvas、Templater/Bases 核心插件、Vim 键绑定与社区插件（默认受限模式）。侧边栏提供可选的 Agent AI 聊天，使用用户自己的模型，修改笔记前需确认。提供 Linux/macOS/Windows 安装包及 SHA256 签名校验与 SLSA 构建 attestation。
 
 ## 筛选速览
 
@@ -20,25 +20,25 @@
 
 ## 能力要点
 
-- clean-room 复刻 Obsidian 行为，直接兼容 Obsidian 仓库与社区主题
-- 插件受限模式：默认不运行社区插件代码，程序启动前逐个授权并记录 sha256
-- 下载校验链：SHA256SUMS + GPG 签名 + GitHub artifact attestations（SLSA）
-- 支持 AppImage/Flatpak/RPM/DEB/dmg/安装包与 AUR、Nix flake 安装
+- 兼容 Obsidian vault 与多数社区主题，clean-room 重实现
+- 侧边栏 Agent AI 聊天，使用用户自有模型，改动笔记前询问
+- 社区插件默认受限模式，程序启动前弹出原生权限对话框并校验 sha256
+- 提供 SHA256 签名校验与 GitHub artifact attestation（SLSA）
 
 ## 适用场景
 
-- 在开源替代品中继续使用现有 Obsidian 仓库
-- 对笔记数据有隐私与本地化要求的桌面用户
-- 需要插件运行权限可控的笔记环境
+- 在开源应用中维护 Obsidian 格式的个人知识库
+- 用本地/自有模型在笔记侧边栏对话并代为编辑笔记
+- 对下载文件做签名与构建来源校验后安装笔记应用
 
 ## 场景标签
 
-`知识库管理` · 领域:知识与检索
+`知识库管理` `知识图谱` `AI 助手` · 领域:对话与助手
 
 ## 证据(README 行号)
 
 > L4: Open-source and non-profit under GPLv3, vault-compatible cross-platform markdown notes app. It's based on Rust + Tau
-> L223: ## Community plugins
+> L8: - **Agent** is a new AI chat in the sidebar that works with your own model. It is off by default and asks before it 
 
 ## 星数曲线
 
@@ -54,4 +54,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-19 · 置信度 mid · 依据 README sha `a8aaed78da98` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-30 · 置信度 high · 依据 README sha `9c3f9734d79b` · [字段定义](../../DATASET.md)*

@@ -2,9 +2,9 @@
 
 ⭐ 387 · Python · MIT · 推送 2026-12-28 · [GitHub](https://github.com/V3sr/chonk.cpp) · [官网](https://huggingface.co/collections/V3sr/chonkcpp-verified-single-gpu-moe-packs-6b2c3c4862fe30a887bae8be) · 个人维护
 
-**单卡 GPU 上运行稀疏 MoE GGUF 模型的本地推理引擎**
+**单卡运行 95B-560B MoE GGUF 模型的稀疏推理引擎**
 
-chonk.cpp 是面向单块 NVIDIA GPU（及 Vulkan 后端）的稀疏 MoE 推理引擎，读取标准 GGUF 模型文件：把高频专家常驻 VRAM，其余专家从系统内存或 NVMe 按需加载，并支持投机解码草稿模型。提供 Windows/Linux 预编译安装脚本与手动安装包，附带 chonk run/serve/doctor 启动器与 HTTP 服务（默认 8080 端口）。要求 64 位 Python 3.10+ 与支持 AVX2/FMA/F16C/BMI2 的 x86-64 CPU；Ling-3.3-flash 与 --engine 选项在二进制发布前需源码构建。
+面向单张 NVIDIA GPU 的稀疏 MoE 推理引擎，通过 RAM 或 NVMe 卸载在 64GB 级内存机器上运行 95B 到 560B 的 GGUF 模型。提供 Windows/Linux 安装脚本、`chonk run` 预设命令加载指定模型权重、OpenAI 兼容 API（端口 8080），以及 `chonk connect` 一键接入 Claude Code、Cursor、OpenClaw 等客户端；支持推测解码与 CPK4 快速加载。基于对 llama.cpp 基线 commit 打补丁构建，也可源码编译；附基准测试与方法论文档。
 
 ## 筛选速览
 
@@ -12,24 +12,24 @@ chonk.cpp 是面向单块 NVIDIA GPU（及 Vulkan 后端）的稀疏 MoE 推理�
 |---|---|---|
 | AI 角色 | `ai-ecosystem` | LLM/agent 周边工具 |
 | 许可风险 | `permissive` | MIT |
-| 部署形态 | `None` |  |
+| 部署形态 | `desktop` | 安装包/桌面程序 |
 | 模型依赖 | local-ok | 支持本地模型 |
 | 硬件要求 | — | 无带数字的原话,不猜 |
-| 安装摩擦 | `medium` | 含编译或系统依赖之一 |
+| 安装摩擦 | `low` | 无编译、无系统依赖或容器化 |
 | 成熟度 | — | 结构信号不足 |
 
 ## 能力要点
 
-- 稀疏 MoE 路由：高频专家驻留 VRAM，其余从系统内存或 NVMe 加载
-- 支持投机解码草稿（DFly2.1/MTP/DSpark/DFlash2），最多 16 个草稿槽位
-- CUDA 与 Vulkan 双后端，--engine 可选 native CUDA 或 llama 引擎
-- 预编译 Windows/Linux 安装器，含 SHA-256 校验与 chonk doctor 自检
+- 单 GPU 运行 95B-560B MoE GGUF 模型，支持 RAM/NVMe 卸载
+- OpenAI 兼容 API（127.0.0.1:8080/v1）
+- chonk connect 一键接入 Claude Code / Cursor / OpenClaw
+- 支持推测解码（DFly2.1、MTP-2）与 DSpark 可选组件
 
 ## 适用场景
 
-- 在单张消费级显卡上本地运行 220B 级稀疏 MoE 模型
-- 通过 HTTP 服务端口向客户端提供本地推理
-- 用 GGUF 量化与草稿模型调优本地解码速度
+- 在单张 RTX 3090/5090 上本地运行大参数 MoE 模型
+- 为本地编码助手提供 OpenAI 兼容的推理后端
+- NVMe 空间充足时以 SSD 卸载方式跑超大规模模型
 
 ## 场景标签
 
@@ -37,9 +37,9 @@ chonk.cpp 是面向单块 NVIDIA GPU（及 Vulkan 后端）的稀疏 MoE 推理�
 
 ## 证据(README 行号)
 
-> L1: chonk.cpp v2.4.1 measurements: sparse MoE inference on one NVIDIA GPU with standard GGUFs. Cold decode with unpruned
-> L3: chonk.cpp runs sparse MoE models on a single GPU. It keeps frequently used experts in VRAM and loads the rest from s
-> L46: `--engine auto|cuda-native|llama` selects the inference engine. The default, `auto`, routes all MoEs and all Vulkan
+> L1: chonk.cpp: sparse MoE inference on one NVIDIA GPU
+> L76: OpenAI-compatible API at `http://127.0.0.1:8080/v1`
+> L87: Apply patches/chonk-v2.4.patch to `llama.cpp` base `5090ef2882aa8c665218b633b840ef48afd186c0` for engine `2e9fb79bf
 
 ## 星数曲线
 
@@ -55,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-28 · 置信度 high · 依据 README sha `ea0419320d41` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-30 · 置信度 high · 依据 README sha `8b2b2a4d621f` · [字段定义](../../DATASET.md)*

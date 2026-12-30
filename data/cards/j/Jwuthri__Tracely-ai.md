@@ -2,9 +2,9 @@
 
 ⭐ 1,117 · Python · MIT · 推送 2026-12-29 · [GitHub](https://github.com/Jwuthri/Tracely-ai) · [官网](https://tracely-ai.com) · 个人维护
 
-**AI agent 的追踪、评测与 CI 回归门禁平台**
+**AI agent 追踪与评测 CI 工具：把生产失败固化为回归测试**
 
-Tracely 是面向 AI agent 的开源自托管平台：通过 OTLP/SDK 采集 agent 运行 trace，在时间线中检查多轮、多 agent 的每步调用；将生产失败固化为密封回归用例（记录模型与工具响应后可离线重放），在 CI 中通过 replay/simulate/gate 三种检查阻塞 PR 合并。内置基于规则的缺失工具与错误检查（无需模型 key），LLM judge、对抗场景与审计需配置 OpenRouter。支持 Docker Compose 部署、GitHub Actions 工作流、Slack 告警与本地 MCP 服务器，提供 Python SDK 与 CLI。
+面向 AI agent 的可自托管追踪、评测与 CI 平台：采集 agent 调用轨迹，自动聚类问题，将失败固化为密封回归用例，在 CI 中以录制回放方式重跑并阻断 PR。后端为 FastAPI，存储链路含 S3/MinIO、Redis、Celery、Postgres 与 ClickHouse，前端为 Next.js；提供 Python SDK（pip 包 tracely-ai）、OTLP/HTTP 接入、CLI 门禁命令、GitHub Actions workflow、Slack 告警及本地 MCP 服务器。基于模型的 judge/对抗场景需配置 OpenRouter；缺工具与执行错误检查无需模型 key。
 
 ## 筛选速览
 
@@ -13,24 +13,24 @@ Tracely 是面向 AI agent 的开源自托管平台：通过 OTLP/SDK 采集 age
 | AI 角色 | `ai-ecosystem` | LLM/agent 周边工具 |
 | 许可风险 | `permissive` | MIT |
 | 部署形态 | `self-host` | docker 或自建部署 |
-| 模型依赖 | — | README 未给出锁定关系 |
+| 模型依赖 | locked-api |  |
 | 硬件要求 | — | 无带数字的原话,不猜 |
 | 安装摩擦 | `low` | 无编译、无系统依赖或容器化 |
 | 成熟度 | — | 结构信号不足 |
 
 ## 能力要点
 
-- 生产失败捕获并固化为回归用例，CI 中重放阻塞 PR
-- 三种门禁方式：密封重放、多轮场景模拟、trace 评分
-- 内置无模型 key 的规则检查；judge/审计可配 OpenRouter
-- 自托管架构：FastAPI + ClickHouse/Postgres + Celery/Redis + Next.js
+- 生产失败自动固化为回归用例并在 PR 门禁中回放
+- 录制回放无需模型 key，严格模式报告 INCOMPLETE
+- replay/simulate/gate 三种门禁命令与 GitHub Actions 集成
+- 本地 MCP 服务器与 12 个工作区工作流（MCP prompts）
 
 ## 适用场景
 
-- 在 PR 合并前拦截 agent 行为回归
-- 排查客户反馈对应的 agent 失败 trace
-- 对比失败与通过运行，定位性能变化原因
-- 通过 MCP 在编辑器中查询失败并生成回归测试建议
+- 上线后持续收集 agent 生产失败并转入回归测试
+- 在 PR 阶段阻断 agent 行为退化（缺工具调用、执行报错）
+- 排查客户报告：按 trace 过滤输入、重试与多 agent 交接
+- 配置 judge、对抗场景与发布前审计
 
 ## 场景标签
 
@@ -39,7 +39,6 @@ Tracely 是面向 AI agent 的开源自托管平台：通过 OTLP/SDK 采集 age
 ## 证据(README 行号)
 
 > L5: Open-source tracing, evaluation and CI for AI agents. Self-host with Docker Compose.
-> L20: Tracely captures both calls, checks the run for errors and lets you turn a failure into a test for the next pull re
 > L133: Choose the check that matches how you run your agent. The CLI reads
 
 ## 星数曲线
@@ -56,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-27 · 置信度 high · 依据 README sha `00d4ac021fc3` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-30 · 置信度 mid · 依据 README sha `1f32168aa1c8` · [字段定义](../../DATASET.md)*

@@ -2,15 +2,15 @@
 
 ⭐ 1,027 · Go · Apache-2.0 · 推送 2026-12-29 · [GitHub](https://github.com/openeverest/openeverest) · [官网](https://openeverest.io/) · 组织维护
 
-**Kubernetes 上的数据库、存储与 LLM 供给管理平台**
+**面向开发者在 Kubernetes 上部署与管理数据库、存储与 LLM 的平台**
 
-面向开发者的云原生数据库平台：在 Kubernetes 集群上供给和管理数据库、存储与 LLM 工作负载，提供 Web UI 与 everestctl CLI 两种入口，支持 MongoDB/PostgreSQL/MySQL 等数据库 operator，具备实例创建、扩缩容、备份自动化、监控与密码哈希存储等机制。可通过 Helm chart 或 CLI 安装，需既有 K8s 集群；v2 尚未 GA，API 可能变动，v1.x 为当前 GA 版本。提供商业支持与社区支持渠道。
+OpenEverest 是一个运行在 Kubernetes 上的开源云原生数据库平台，支持通过 Web UI 或 everestctl CLI 以数步操作启动数据库实例，提供 PostgreSQL、MySQL、MongoDB 等 operator 的安装开关、无缝扩缩、自动化备份、监控优化与商业支持通道。当前 main 分支为 v2（接近 GA，API 仍可能变动，未达生产可用），v1.x 为现行 GA 版本，v2 GA 后 v1 还将获得 6 个月的 bug 与安全修复。安装支持 Helm chart（默认推荐，含 cosign 签名的 OCI chart）与 CLI 向导/无头模式两种方式。
 
 ## 筛选速览
 
 | 维度 | 判定 | 备注 |
 |---|---|---|
-| AI 角色 | `ai-enhanced` | 去掉 AI 部分产品仍成立 |
+| AI 角色 | `ai-ecosystem` | LLM/agent 周边工具 |
 | 许可风险 | `permissive` | Apache-2.0 |
 | 部署形态 | `library` | 以包/库形式分发 |
 | 模型依赖 | — | README 未给出锁定关系 |
@@ -20,26 +20,25 @@
 
 ## 能力要点
 
-- 支持 Helm 与 everestctl CLI（含 headless 模式）两种安装方式
-- 管理 MongoDB/PostgreSQL/MySQL 数据库 operator 与命名空间
-- 提供 Web UI、初始管理员密码生成与哈希存储机制
-- 可部署于云端或本地任意 Kubernetes 基础设施
+- Helm chart 安装（含 oci://ghcr.io 上 cosign 签名的 pinned 版本）
+- everestctl CLI 提供交互式向导与 --skip-wizard 无头安装
+- 安装时按 namespace 启用 mongodb/postgresql/mysql operator
+- Web UI 与 CLI 双入口，凭据以 hash 存储并通过 Secret 分发初始密码
 
 ## 适用场景
 
-- 在 K8s 集群上以几次点击的方式创建数据库实例
-- 为开发团队降低数据库管理开销并快速扩缩部署
-- 统一管理云端与本地环境的数据工作负载
+- 在云上或本地 Kubernetes 集群中一键拉起数据库实例
+- DBA 团队统一管理多个 namespace 的数据库 operator 与备份
+- 开发团队自建 DBaaS 以降低数据库运维开销
 
 ## 场景标签
 
- · 领域:云基础设施/数据库运维
+ · 领域:云原生/数据库基础设施
 
 ## 证据(README 行号)
 
-> L16: > This branch (`main`) carries OpenEverest v2, progressing toward GA — not yet for production. The architecture is 
 > L20: OpenEverest is an open source cloud-native database platform that helps developers deploy code faster, scale deploy
-> L162:    everestctl install --namespaces <namespace-name1>,<namespace-name2> --operator.mongodb=true --operator.postgres
+> L164:    everestctl install --namespaces <namespace-name1>,<namespace-name2> --operator.mongodb=true --operator.postgres
 
 ## 星数曲线
 
@@ -55,4 +54,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-27 · 置信度 high · 依据 README sha `72b60c74e3af` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-30 · 置信度 high · 依据 README sha `254b0ca7aa5e` · [字段定义](../../DATASET.md)*

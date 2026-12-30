@@ -2,9 +2,9 @@
 
 ⭐ 1,173 · Swift · AGPL-3.0 · 推送 2026-12-29 · [GitHub](https://github.com/FuJacob/cotabby) · [官网](https://cotabby.app) · 个人维护
 
-**为 macOS 全局文本框提供本地 AI 补全的菜单栏应用**
+**macOS 全局本地 AI 输入自动补全工具**
 
-macOS 菜单栏应用，在几乎所有文本框中输出灰色的行内 ghost-text 补全，Tab 逐词接受；另提供 emoji 补全、行内宏（数学/单位/货币换算）、一键纠错。默认引擎为 Apple Intelligence 与本地开源 GGUF 模型（经 llama.cpp 在进程内运行），可选连接 OpenAI 兼容端点；无账号与遥测，密码等安全输入框自动拦截生成。要求 macOS 14+，AGPL v3 许可，由两名学生维护。
+开源的 macOS 输入自动补全应用：在几乎所有文本框中以灰色内联建议呈现补全，按 Tab 逐词接受。提供三种引擎：macOS 26+ 自带的 Apple Intelligence、下载后完全本地运行的 GGUF 小模型（基于 llama.cpp），以及可自配端点的 OpenAI 兼容引擎（可指向本地 Ollama）。内置 4 个尺寸不同的模型可选，也支持放入任意 GGUF 自定义模型。默认引擎无需账号、无遥测，密码等安全输入框中自动停止生成。安装提供 Homebrew cask 与 DMG 手动下载。
 
 ## 筛选速览
 
@@ -20,16 +20,16 @@ macOS 菜单栏应用，在几乎所有文本框中输出灰色的行内 ghost-t
 
 ## 能力要点
 
-- 默认引擎在 Mac 本地运行，无账号与遥测
-- 本地 GGUF 基座模型经 llama.cpp 进程内推理，支持自带任意 GGUF 模型
-- 内置 4 档模型（约 0.8–5.0 GB），菜单栏内下载
-- 行内宏、emoji 补全与一键纠错
+- 三种引擎可选：Apple Intelligence、本地 GGUF 开源模型、自配 OpenAI 兼容端点
+- 内置 4 个模型（0.8–5.0 GB），菜单栏直接下载，支持自带任意 GGUF 模型
+- emoji 补全、/ 内联宏（数学/单位/汇率换算）、一键纠错
+- 默认引擎完全本地生成，无账号、无遥测、不写键入内容到磁盘
 
 ## 适用场景
 
-- 在任意应用输入时获得本地行内补全
-- 不希望键入内容上传云端的写作场景
-- 自建端点/Ollama 用户接入自有模型服务
+- 在任意 Mac 应用中获得本地输入补全而不上传文本
+- 低配 Mac 上用 nano 模型获得快速建议
+- 把补全端点指向局域网内自建的推理服务
 
 ## 场景标签
 
@@ -38,6 +38,7 @@ macOS 菜单栏应用，在几乎所有文本框中输出灰色的行内 ghost-t
 ## 证据(README 行号)
 
 > L7:  Open-source, local-first AI autocomplete for macOS.
+> L31: Cotabby adds AI autocomplete to almost any text field on your Mac. As you type, a gray suggestion appears inline ne
 > L88: Under the hood, the Open Source engine runs local GGUF *base* models in-process through llama.cpp (via CotabbyInfer
 
 ## 星数曲线
@@ -54,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-11 · 置信度 high · 依据 README sha `c6af2c850987` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-30 · 置信度 high · 依据 README sha `99c2133a42ba` · [字段定义](../../DATASET.md)*

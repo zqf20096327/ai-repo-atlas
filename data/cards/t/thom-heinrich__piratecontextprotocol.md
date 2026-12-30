@@ -2,9 +2,9 @@
 
 ⭐ 1,932 · Python · MIT · 推送 2026-12-29 · [GitHub](https://github.com/thom-heinrich/piratecontextprotocol) · [官网](https://pcp.cx/) · 个人维护
 
-**让用户用 HTTPS 链接向 AI agent 分享应用访问的开放协议**
+**给免费网页聊天机器人接入本机数据与操作的开源链接协议及桌面应用**
 
-PCP 是一个开放协议与参考服务器实现：应用所有者生成带权限范围的 HTTPS 链接，AI agent 通过 GET 请求打开链接读取数据或执行动作，服务器在每次调用时校验授权并返回带 NEXT/HELP 后续动作的结果，链接可随时撤销。提供 cockpit 仪表盘管理应用、创建链接、MCP 结果映射与设备文件分享，支持 Docker 与 Python 3.11+ 本地运行，含临时工作区快速体验。限制：GET 写操作与 HTTP safe-method 语义冲突，URL 默认限制 2,000 字节，泄露链接即泄露权限。
+包含两部分：PCP 开源协议与 Freebotter 桌面应用（macOS/Windows/Linux）。协议通过普通 HTTPS 链接将 AI agent 连到用户自己的应用、API 或服务器，聊天端无需插件或 API key；首页用 NEXT/HELP 等超媒体动作描述可用数据与操作，服务器在每次请求时校验权限，链接可随时撤销。桌面应用提供 Memory、Projects、Computer use、FileShare 等功能，支持 Docker 与源码安装，含参考服务器与 MCP 映射编辑器。
 
 ## 筛选速览
 
@@ -16,31 +16,29 @@ PCP 是一个开放协议与参考服务器实现：应用所有者生成带权�
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |
 | 安装摩擦 | `low` | 无编译、无系统依赖或容器化 |
-| 成熟度 | `idea` | |
+| 成熟度 | — | 结构信号不足 |
 
 ## 能力要点
 
-- 通过普通 HTTPS GET 链接让 agent 访问应用，无需插件、SDK 或厂商审批
-- 链接持有可撤销的权限范围，服务器在每次调用时校验授权
-- cockpit 仪表盘管理应用与 agent 链接，支持 MCP 结果字段映射与本地文件分享
-- 参考服务器实现 PCP 0.5 Basic、NBL 0.1 标准库与 PCP 0.4 兼容
+- 通过 HTTPS 链接接入，聊天端无需插件或 API key，免费账号甚至访客模式可用
+- 每次请求服务端校验权限，链接可随时撤销
+- 支持 MCP 结果映射与 MCP 中继（提案）
+- 原子本地批次写入、dry run、版本检查与回执
 
 ## 适用场景
 
-- 向网页型 agent 分享自有应用的数据读取与操作入口
-- 在不暴露 API 凭证的情况下让 agent 调用工具
-- 从本设备向 agent 临时分享文件（链接 10 分钟内过期）
-- 通过 MCP 映射让 agent 反复读取指定的字段
+- 让网页聊天机器人读取本机文件、内存笔记并执行命令
+- 把自有 API/服务器数据以受控链接暴露给 AI agent
+- 在多个网页聊天之间通过临时只读链接交接记录
 
 ## 场景标签
 
- · 领域:LLM 基础设施/agent 协议
+`GUI 自动化` `Agent 框架` · 领域:Agent 开发
 
 ## 证据(README 行号)
 
-> L10: **Pirate Context Protocol (PCP)** is an open protocol that lets AI agents use applications through ordinary HTTPS l
-> L92: **PCP** is for application owners who want to share access with a web-enabled agent. **Model Context Protocol (MCP)
-> L45: Installation guide · Docker · Server source · Temporary workspace source
+> L63: PCP is the open protocol behind Freebotter. You can use it to connect an AI agent to your own app, API or server th
+> L142: **PCP** is for application owners who want to share access with a web-enabled agent. **Model Context Protocol (MCP
 
 ## 星数曲线
 
@@ -56,4 +54,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-24 · 置信度 high · 依据 README sha `f1139693c089` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-30 · 置信度 high · 依据 README sha `1c84b53d7195` · [字段定义](../../DATASET.md)*

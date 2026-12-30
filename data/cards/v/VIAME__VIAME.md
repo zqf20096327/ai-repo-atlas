@@ -2,9 +2,9 @@
 
 ⭐ 351 · Python · NOASSERTION · 推送 2026-12-29 · [GitHub](https://github.com/VIAME/VIAME) · [官网](http://www.viametoolkit.org/) · 组织维护
 
-**面向 DIY 人工智能的计算机视觉应用套件，覆盖检测/跟踪/标注**
+**面向海洋/生态研究者的计算机视觉检测跟踪标注工具包**
 
-计算机视觉应用与工具集，最初面向海洋物种分析，现作为通用 CV 工具包使用。功能包括目标检测、目标跟踪、数据标注、多相机处理、尺寸测量、图像增强、快速模型生成、基于查询的检索、拼接与算法评估。核心是可连接 C++/Python 节点的多线程流水线框架，算法通过桌面 GUI、Web 界面、命令行与 Python 包（pypi，Python 3.10–3.14）多种形态交付。提供预构建二进制、Docker 镜像与源码构建路径；GPU 版需 NVIDIA 驱动 570.65 以上及 8GB 显存以上 GPU，macOS 不支持完整桌面版。
+VIAME 是一个计算机视觉应用，提供目标检测、目标跟踪、数据标注、多相机处理、尺寸测量、图像增强、快速模型生成、基于查询的检索、拼接与算法评估等功能，最初面向海洋物种分析，现可作为通用计算机视觉工具包使用。机制上以流水线框架连接 C++/Python 节点运行多种算法，并提供桌面 GUI（DIVE）、Web 平台、Python 包与命令行工具多种使用形态。限制包括：macOS 仅支持 Web/独立标注工具而非完整桌面版，完整安装需最多 8GB 磁盘空间。
 
 ## 筛选速览
 
@@ -20,17 +20,17 @@
 
 ## 能力要点
 
-- 目标检测/跟踪/标注/搜索/尺寸测量等功能的流水线框架，连接 C++/Python 节点
-- 多形态分发：桌面二进制、Docker 镜像、pypi Python 包、源码构建
-- GPU 版本依赖 NVIDIA 驱动（≥570.65）与 8GB+ VRAM 的 CUDA GPU
-- 附带 Model Zoo/add-ons 机制下载更大模型与附加包
+- 桌面、Web、CLI、Python 包多种使用形态
+- 流水线框架连接 C++/Python 节点并集成多种算法
+- 提供预训练模型下载与插件构建选项（PyTorch/ONNX/TensorRT/TensorFlow 等）
+- 开源标注存档与 Web 平台 viame.kitware.com
 
 ## 适用场景
 
-- 对水下/海洋物种影像做检测与跟踪分析
-- 对视频序列进行标注与训练检测器
-- 多相机影像处理与图像增强
-- 对检测/跟踪算法做评估比较
+- 标注视频/图像并训练自定义目标检测模型
+- 对海洋物种等影像做检测跟踪与尺寸测量
+- 搭建本地 Web 标注平台管理多相机影像
+- 以命令行流水线批量运行检测算法
 
 ## 场景标签
 
@@ -39,8 +39,7 @@
 ## 证据(README 行号)
 
 > L3: VIAME is a computer vision application designed for do-it-yourself artificial intelligence
-> L8: toolkit. It contains a number of tools for accomplishing the above, a pipeline framework
-> L110: VIAME is available on pypi (for Python 3.10 through 3.14), with wrappers around both
+> L11: integrated into both desktop and web user interfaces for deployments in different environments,
 
 ## 星数曲线
 
@@ -56,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-14 · 置信度 high · 依据 README sha `3c028ad224b8` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-30 · 置信度 high · 依据 README sha `874a5df03b5e` · [字段定义](../../DATASET.md)*

@@ -2,9 +2,9 @@
 
 ⭐ 2,552 · Python · MIT · 推送 2026-12-29 · [GitHub](https://github.com/ShenSeanChen/waku-agent) · [官网](https://waku.one/gh) · 个人维护 · 中文 README
 
-**本地可读源码的 AI agent 助手框架：loop/记忆/评测/常驻层**
+**可自有代码的本地优先个人 AI 助手框架：循环/记忆/评测/常驻**
 
-本地优先的个人 AI 助手与 agent harness：约 95 行 Python 的循环、SQLite 单文件记忆（语义+情景+程序性，含是否记忆的 gate 与保留整理）、确定性测试与 LLM-as-judge 双轨评测及发布门，以及由事件收件箱、定时器、审批、发件箱组成的常驻层，事件先落盘可崩溃恢复。pip 安装或克隆源码，终端/仪表盘/Telegram/Discord 等网关接入；记忆可连接跨 agent 共享的 Waku Memory（个人免费，团队空间为托管服务）。
+以 Python 包发布的开源 agent harness，五个支柱：Harness、约 95 行的 Loop、三类记忆（语义/情景/程序性，含记忆门槛与整合）、评测（确定性测试与 LLM-as-judge 加发布门）、常驻层（事件收件箱、定时器、审批、outbox）。本地优先，记忆为单个 SQLite 文件；终端、仪表盘、Telegram/Discord/WhatsApp 网关接入；托管版 agent.waku.one 为邀请制预览，代码置于 Elastic License 下。
 
 ## 筛选速览
 
@@ -20,27 +20,27 @@
 
 ## 能力要点
 
-- 约 95 行纯 Python 的 agent loop，白板图与文件一一对应
-- 单 SQLite 文件本地记忆：语义+情景+程序性，含记忆 gate 与整理 pass
-- 内置评测：确定性测试与 LLM-as-judge 并列，带发布门与每轮 trace
-- 常驻层：事件收件箱、定时器、人工审批（yes）、outbox，事件先落盘
+- 约 95 行纯 Python 的主循环，代码可逐步阅读
+- 语义+情景+程序性三类记忆，含是否记忆门槛与整合通道
+- 内置确定性测试与 LLM-as-judge 双评测及发布门
+- 事件先落盘的常驻层：waku serve 响应消息与定时器
 
 ## 适用场景
 
-- 在笔记本上运行属于自己的本地优先个人助手
-- 阅读可读源码学习 agent loop、记忆与评测的实现
-- 让 agent 通过 Telegram/Slack 等常驻响应消息与定时任务
-- 团队用共享记忆空间让多个 agent 读写同一份决策记录
+- 在笔记本上运行一个可读、可改的个人助手
+- 把团队记忆接入 Slack 中的共享 agent
+- 作为学习 agent 循环与记忆设计的代码教材
+- 为 agent 建立确定性+LLM 评审的评测流程
 
 ## 场景标签
 
-`Agent 框架` `AI 助手` `模型评测` `知识库管理` · 领域:Agent 开发
+`Agent 框架` `AI 助手` `模型评测` `Agent 记忆` · 领域:Agent 开发
 
 ## 证据(README 行号)
 
+> L7: Meet **Waku** — a local-first personal assistant that shows the five pillars behind every
 > L8: serious agent: **Harness · Loop · Memory · Eval/LLM-Ops · Always-on**. No frameworks hiding the good parts.
-> L118: **How is this different from ChatGPT or Claude Desktop?** Those are products you *use*. This is a
-> L112: |**Harness**|gateways (terminal, dashboard, voice, Telegram, Discord, WhatsApp) and tools around one loop|architec
+> L115: |**Eval / LLM-Ops**|deterministic tests and LLM-as-judge side by side, a release gate, a trace for every turn|eval
 
 ## 星数曲线
 
@@ -56,4 +56,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-11 · 置信度 high · 依据 README sha `9cb53a9546d1` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-30 · 置信度 high · 依据 README sha `0e660e20c354` · [字段定义](../../DATASET.md)*

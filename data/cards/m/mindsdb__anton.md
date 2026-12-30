@@ -2,9 +2,9 @@
 
 ⭐ 757 · Python · MIT · 推送 2026-12-29 · [GitHub](https://github.com/mindsdb/anton) · [官网](https://mindsdb.github.io/anton/) · 组织维护
 
-**开源自改进 agent，终端独立运行或作为 Cowork 默认 agent**
+**可独立运行的开源自改进 agent，交任务即交付结果**
 
-Anton 是驱动 MindsHub Cowork 的开源 agentic harness，也可在终端独立运行。用户描述目标结果，agent 自行规划并执行步骤：发送邮件、管理日历、自动报告、数据管道原型、系统管理等。核心机制包括凭证保险库（防止密钥暴露给 LLM）、隔离代码执行 scratchpad、多层记忆与持续学习（session/semantic/长期知识），以及 web_search/web_fetch 两个内置 web 工具，其执行方式取决于所配 LLM provider。提供 Web/macOS/Windows 应用与 CLI 安装脚本，MIT 许可，默认发送带安装 ID 的使用事件，可通过环境变量关闭。
+MindsHub 团队开源的 agent harness，既是 Cowork 工作区中的默认 agent，也可作为 CLI 独立在终端运行。用户描述目标后由 agent 自行规划步骤：发邮件、管理日历、定时报表、数据管道原型等；核心是一个可动态变成所需工具的执行暂存区，辅以凭证保险库（防止密钥暴露给 LLM）、隔离代码执行、多层记忆与持续学习。提供 web/桌面应用与 macOS/Linux/Windows 安装脚本，带数据源连接与匿名遥测开关。
 
 ## 筛选速览
 
@@ -12,34 +12,34 @@ Anton 是驱动 MindsHub Cowork 的开源 agentic harness，也可在终端独�
 |---|---|---|
 | AI 角色 | `ai-native` | 本体是模型或模型工具 |
 | 许可风险 | `permissive` | MIT |
-| 部署形态 | `desktop` | 安装包/桌面程序 |
-| 模型依赖 | local-ok | 支持本地模型 |
+| 部署形态 | `None` |  |
+| 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |
 | 安装摩擦 | `low` | 无编译、无系统依赖或容器化 |
 | 成熟度 | — | 结构信号不足 |
 
 ## 能力要点
 
-- 单一执行 scratchpad 动态承担 web/数据库/文件等任务，无需大量独立工具
-- 多层记忆：episodic 会话记忆、rules.md 行为规则、lessons.md/topic 事实知识
-- web_search/web_fetch 按 provider 路由：Anthropic/OpenAI 原生工具或 Exa/Brave 回退
-- 凭证保险库防止 secrets 暴露给 LLM，配合隔离代码执行环境
+- 单核 harness（执行暂存区）替代大量独立工具，动态变成任务所需工具
+- 凭证保险库隔离密钥，隔离式代码执行环境
+- 多层记忆与持续学习，随使用积累规则与经验（.anton/ 工作区）
+- 自带 web_search/web_fetch 工具，支持任意 OpenAI 兼容端点
 
 ## 适用场景
 
-- 用自然语言让 agent 完成邮件清理、日历管理、定时报告等实际事务
-- 连接 Gmail/Postgres 等数据源做查询与数据分析仪表盘
-- 让 agent 自己编写并部署 WhatsApp/Telegram 集成
-- 在终端作为独立 CLI agent 处理一次性或定时工作流
+- 把邮件清理、报表生成、日历管理这类事务交给 agent 处理
+- 连接数据库/Gmail 等数据源并提问、做数据管道原型
+- 在终端中独立运行一个可执行任务的个人 agent
 
 ## 场景标签
 
-`AI 助手` `数据分析` · 领域:效率与自动化
+`AI 助手` · 领域:对话与助手
 
 ## 证据(README 行号)
 
 > L14: Anton is the open-source agentic harness that powers **MindsHub Cowork** — a self-improving AI agent you can hand a
-> L88: - **Credential vault** — prevents secrets from being exposed to LLMs.
+> L88: - **Multi-layer memory & continuous learning** — session, semantic, and long-term knowledge. Anton remembers what i
+> L119: A big part of what makes Anton work is that it doesn't need a huge collection of separate tools for web, DB, files
 
 ## 星数曲线
 
@@ -55,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-17 · 置信度 mid · 依据 README sha `bb7817363ca9` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-30 · 置信度 high · 依据 README sha `42dc93c664fb` · [字段定义](../../DATASET.md)*

@@ -2,43 +2,44 @@
 
 ⭐ 2,014 · Python · MIT · 推送 2026-12-29 · [GitHub](https://github.com/he-yufeng/CoreCoder) · [官网](https://pypi.org/project/corecoder/) · 个人维护 · 中文 README
 
-**极简 Python 编码 agent 教学引擎：读懂原理后自行分叉**
+**约千行级可读的极简编码 agent，供学习与 fork**
 
-以约 2,655 行引擎（全包 31 文件 7,271 行纯 Python）实现编码 agent 的最小核心：模型循环加八个工具（bash、文件读写、glob、grep、todo、子 agent），支持三级上下文压缩、计划模式、变更前确认、token 与费用统计、MCP 扩展及工作区技能。面向想理解编码 agent 内部机制的开发者，配套中英双语八篇源码解读文章，并明确自身定位为学习底座而非与生产级工具竞争的产品。
+以极简 Python 实现的编码 agent，核心引擎约 2,694 行、全包 7,390 行，定位为通过阅读源码理解编码 agent 原理的可运行参考。提供 agent 循环、模型接口、上下文压缩、八种工具、子 agent、会话、MCP、plan mode 与 hooks；变更加写前需用户确认。通过环境变量对接 OpenAI/DeepSeek/Ollama 等提供方，可作 REPL、一次性命令或 Python 库使用。README 强调其非生产级助手定位，而是学习基础，配套 8 篇中英双语源码解读文章。
 
 ## 筛选速览
 
 | 维度 | 判定 | 备注 |
 |---|---|---|
-| AI 角色 | `ai-ecosystem` | LLM/agent 周边工具 |
+| AI 角色 | `ai-native` | 本体是模型或模型工具 |
 | 许可风险 | `permissive` | MIT |
 | 部署形态 | `library` | 以包/库形式分发 |
 | 模型依赖 | local-ok | 支持本地模型 |
 | 硬件要求 | — | 无带数字的原话,不猜 |
 | 安装摩擦 | `low` | 无编译、无系统依赖或容器化 |
-| 成熟度 | `idea` | |
+| 成熟度 | — | 结构信号不足 |
 
 ## 能力要点
 
-- 引擎 2,655 行纯 Python，可一次性通读并断点修改
-- 八个内置工具加可选 MCP 工具扩展
-- 三级上下文压缩（50%/70%/90% 阈值逐级处理）
-- 提供 PyPI 包、源码安装及 Python 库调用方式
+- 核心引擎约 2,694 行纯 Python，全部源码可在一下午读完
+- 八种工具（bash/读写文件/edit_file/glob/grep/todo/子 agent）与三级上下文压缩
+- 通过环境变量对接 OpenAI、DeepSeek、本地 Ollama 等，含 fallback 链与花费上限
+- 可作库使用（from corecoder import Agent, LLM），支持 MCP 扩展工具
 
 ## 适用场景
 
-- 理解编码 agent 的内部实现原理后自行分叉开发
-- 在本地通过 CLI 交互式或一次性模式执行编码任务
-- 通过 DeepSeek 或本地 Ollama 等自定义后端接入模型
+- 想理解编码 agent 内部实现原理并从源码学习
+- 以它为起点 fork 出自己的编码 agent
+- 在终端用一次性命令让模型完成代码修改或代码评审
 
 ## 场景标签
 
-`编码 Agent` · 领域:编码与开发
+`编码 Agent` `代码审查` · 领域:编码与开发
 
 ## 证据(README 行号)
 
-> L27: |What it's for|understand one, then fork your own|production coding assistant|terminal pair-programming|minimal GPT
 > L33: Strip a coding agent down and the core is a `while` loop around a model, plus a few tools that let it act. The hard
+> L35: The engine (loop, model interface, context, tools, sessions) is 2,694 lines once you drop blank lines and comments.
+> L55: |Local Ollama|`OPENAI_API_KEY=ollama OPENAI_BASE_URL=http://localhost:11434/v1 CORECODER_MODEL=qwen2.5-coder`|
 
 ## 星数曲线
 
@@ -54,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-27 · 置信度 high · 依据 README sha `c928b4429a23` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-30 · 置信度 high · 依据 README sha `1ece81d6a8c0` · [字段定义](../../DATASET.md)*

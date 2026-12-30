@@ -2,9 +2,9 @@
 
 ⭐ 1,409 · TypeScript · MIT · 推送 2026-12-29 · [GitHub](https://github.com/stenolabs/stenoai) · [官网](https://stenoai.co/) · 组织维护
 
-**面向机密会议的本地 AI 记事本，支持录音转录与摘要**
+**为机密会议提供的本地优先 AI 会议记录本，支持录、转写、摘要与问答**
 
-隐私优先的桌面 AI 记事本：默认用本地模型在设备上完成录音、实时转录、说话人分离与会议摘要，也可选配云端模型。支持会议自动检测录制、系统音频捕获、25 种语言的实时转录（Parakeet）与 99 种语言的会后转录（Whisper）、笔记问答与图表生成。通过内置 MCP 服务器让 Claude、Cursor 等工具只读访问会议记录；可连接 Linear/Notion/Jira 在批准后执行后续操作。提供 macOS/Windows/Linux 版本。
+面向政府与国防等机密对话场景的桌面应用（macOS/Windows/Linux），默认用设备端本地模型完成录音、实时转写（Parakeet/Whisper）、说话人分离、会议摘要与问答；可选用云模型。提供 MCP server 让 Claude/Cursor 等读取会议记录，支持 Linear/Notion/Jira 的审批式后续动作，笔记以可编辑 Markdown 保存并可同步至 Obsidian。提供安装包与技能（skill）集成。
 
 ## 筛选速览
 
@@ -20,26 +20,26 @@
 
 ## 能力要点
 
-- 默认本地 AI 处理录音、转录与摘要，云端可选
-- Parakeet 实时转录 25 种语言，Whisper 支持 99 种语言
-- 内置 MCP 服务器，Claude/Cursor 等可只读访问会议记录
-- 聊天问答支持笔记上下文与图表生成
+- 默认本地 AI 处理录音、转写与摘要，云端 provider 可选
+- Parakeet TDT v3 实时说话人标签（Apple Silicon MLX），Stop 即出转写与首版摘要
+- 内置只读 MCP server，供 Claude/Cursor/Claude Code/Codex 读取会议记录
+- 25 种语言实时转写，Whisper 后处理支持 99 种语言
 
 ## 适用场景
 
-- 政府/国防等机密会议的本地化记录与纪要生成
-- 录制并转录线上会议后向笔记提问、提取行动项
-- 让 AI agent 读取本地会议记录起草文档
+- 在政府或国防场合记录并总结机密会议
+- 会议结束立即获得可编辑的 Markdown 摘要与转写
+- 让本地 agent 读取我的会议记录来整理行动项或起草文档
 
 ## 场景标签
 
-`知识库管理` `语音识别` · 领域:知识与检索
+`语音识别` `文档问答` · 领域:知识与检索
 
 ## 证据(README 行号)
 
 > L15:  StenographAI is a privacy-first AI notepad for confidential conversations. Record, summarise, and query meetings w
 > L42: - **Privacy-first**: local AI processes your recordings, transcripts, and summaries on your device. External AI pro
-> L64: - **Bring your own cloud model** — Optional OpenRouter, OpenAI, Anthropic, AWS Bedrock (Claude — including applicat
+> L65: - **Bring your own cloud model** — Optional OpenRouter, OpenAI, Anthropic, your organisation's LiteLLM gateway, AWS
 
 ## 星数曲线
 
@@ -55,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-28 · 置信度 high · 依据 README sha `a7eb3a4a1f72` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-30 · 置信度 high · 依据 README sha `957b95c42fb0` · [字段定义](../../DATASET.md)*

@@ -1,10 +1,10 @@
 # Gloriaameng/Awesome-Agent-Harness
 
-⭐ 474 · Python · CC-BY-4.0 · 推送 2026-12-27 · [GitHub](https://github.com/Gloriaameng/Awesome-Agent-Harness) · 组织维护 · 中文 README
+⭐ 474 · Python · CC-BY-4.0 · 推送 2026-12-27 · [GitHub](https://github.com/Gloriaameng/Awesome-Agent-Harness) · 个人维护 · 中文 README
 
-**面向研究者的 LLM Agent Harness 综述：168 篇文献与 34 系统对比**
+**LLM Agent 运行时层的首份综述：定义、框架与 34 系统证据库**
 
-这是论文《Agent Harness for Large Language Model Agents: A Survey》的官方仓库，以论文为核心：定义 harness 研究对象，提出 ETCSLV 分析框架（执行、工具、上下文、状态、生命周期、评估六函数），梳理测试 harness、RL 环境到持久 agent 运行时的历史脉络，提供 Claude Code、Codex、DeepSeek Harness、OpenClaw 四个锚例的等深度分析、34 个系统的证据编码对比矩阵、30 条评估条目与 168 篇文献的研究库。仓库另维护资源索引以在论文版本间保持证据更新。
+这是一篇关于 LLM agent harness（模型外围运行时治理层）的学术论文官方仓库。论文提出 ETCSLV 分析框架（执行、工具、上下文、状态、生命周期、评估六个治理函数），梳理从测试 harness、RL 环境到 agent 运行时的历史脉络，以证据编码矩阵比较 34 个系统，并收录 168 篇文献与 30 条基准评测条目。仓库作为论文的证据索引持续维护，提供 Preprints.org v4 预印本与 BibTeX 引用，README 按论文论证顺序组织为概念框架、历史演化、系统版图、评估版图与研究文献库五个部分。
 
 ## 筛选速览
 
@@ -20,16 +20,16 @@
 
 ## 能力要点
 
-- 提出 ETCSLV 六组件分析框架（H = (E,T,C,S,L,V)）
-- 34 个系统的证据编码组件对比矩阵，覆盖持续更新
-- Claude Code、Codex、DeepSeek Harness、OpenClaw 四锚例深度分析
-- 168 篇文献按工程问题组织的研究库
+- ETCSLV 六函数分析框架：模型–harness–环境的联合分析单元
+- 34 个系统的证据编码组件矩阵与 4 个锚定案例（Claude Code、Codex、DeepSeek Harness、OpenClaw）
+- 168 篇文献按工程问题组织的研究文献库
+- 30 条直接针对 harness 的基准与评估条目
 
 ## 适用场景
 
-- 研究 agent 运行时架构时查找对比系统与文献
-- 为 harness 评测选择基准与任务环境
-- 了解 agent harness 从测试框架到持久运行时的演进脉络
+- 为 agent 运行时研究寻找概念框架与系统对比证据
+- 设计或评估 agent harness 时查阅相关基准与文献
+- 了解 harness 层从测试框架到持久化运行时的演化脉络
 
 ## 场景标签
 
@@ -38,7 +38,7 @@
 ## 证据(README 行号)
 
 > L22: This is the official repository for **_Agent Harness for Large Language Model Agents: A Survey_**. The paper is the
-> L46: 1. **A joint unit of analysis.** Agent behavior is studied at the **model–harness–environment** level, so results c
+> L47: 2. **A shared architectural lens.** **ETCSLV** organizes recurring harness functions into execution, tools, context
 > L70: |What evidence supports each engineering problem?|5. Research Library|168 papers, specifications, architecture note
 
 ## 星数曲线
@@ -55,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-26 · 置信度 high · 依据 README sha `08cf55333bd9` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-30 · 置信度 high · 依据 README sha `601de04a78e8` · [字段定义](../../DATASET.md)*

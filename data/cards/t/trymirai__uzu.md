@@ -2,9 +2,9 @@
 
 ⭐ 3,706 · Rust · MIT · 推送 2026-12-29 · [GitHub](https://github.com/trymirai/uzu) · [官网](https://trymirai.com) · 组织维护
 
-**面向 AI 模型的高性能推理引擎，覆盖多平台与多语言**
+**Rust 编写的 LLM 推理引擎，提供 CLI/服务器与多语言 SDK**
 
-uzu 是一个用 Rust 编写的推理引擎，提供 CLI（随 Mirai 应用通过 Homebrew 安装）、OpenAI 兼容的 HTTP 服务器，以及 Rust/Python/Swift/TypeScript/Kotlin 五种语言的 SDK 绑定。服务器暴露 chat completions 端点，支持流式输出与图像输入，并为决策模型提供 System One API。运行于 Apple Silicon（Metal）、Linux/Windows（Vulkan，实验性）、CPU 与 Android；自带 Mirai 量化格式，模型检查点托管在 Hugging Face。许可证为 MIT。
+以 Rust crate 为核心的推理引擎，提供 CLI 工具（随 Mirai app 经 Homebrew 安装）、OpenAI 兼容的 HTTP 服务器（chat/completions 与决策模型 System One API），以及 Swift、Kotlin、Python、TypeScript、Rust 五种语言的 SDK 绑定。自带 Mirai 量化格式，检查点经 lalamo 导出为 uzu 格式并发布在 Hugging Face。后端支持 Metal、Vulkan（实验性）与 CPU，覆盖 Apple Silicon、Linux、Windows 与 Android。限制：README 以 Apple 平台基准为主，Vulkan 后端被标注未达 Metal 的质量与稳定性。
 
 ## 筛选速览
 
@@ -20,16 +20,16 @@ uzu 是一个用 Rust 编写的推理引擎，提供 CLI（随 Mirai 应用通�
 
 ## 能力要点
 
-- OpenAI 兼容 HTTP 服务器，支持流式输出与 base64 图像输入
-- Rust/Python/Swift/TypeScript/Kotlin 五语言 SDK 绑定（uniffi-rs/pyo3/napi-rs）
-- 自研 Mirai 量化格式，检查点发布在 Hugging Face collections
-- 跨平台后端：Metal、Vulkan（实验性）、CPU、Android
+- OpenAI 兼容 HTTP 服务器，支持流式输出与图像输入
+- 决策模型 TypeSafe System One API（choice/noul/score 问题类型）
+- Rust/Swift/Kotlin/Python/TypeScript 五语言 SDK
+- Mirai 量化格式检查点，运行于 Metal/Vulkan/CPU
 
 ## 适用场景
 
-- 在 Apple Silicon Mac 上本地运行并对话开源模型
-- 通过 OpenAI 兼容端点把本地模型接入应用
-- 在 Android 设备上以 Kotlin SDK 集成端侧推理
+- 在 Apple Silicon Mac 上本地运行并对话 LLM
+- 为应用接入本地推理服务器（OpenAI 兼容端点）
+- 在 Android/桌面端通过 Kotlin/Swift SDK 集成推理引擎
 
 ## 场景标签
 
@@ -38,6 +38,7 @@ uzu 是一个用 Rust 编写的推理引擎，提供 CLI（随 Mirai 应用通�
 ## 证据(README 行号)
 
 > L3: A high-performance inference engine for AI models.
+> L44: `mirai server` runs an OpenAI-compatible HTTP server:
 > L242: `uzu` is a Rust crate with bindings for Swift and Kotlin (uniffi-rs), Python (pyo3) and TypeScript (napi-rs). It r
 
 ## 星数曲线
@@ -54,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-23 · 置信度 high · 依据 README sha `38b19b5d295f` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-30 · 置信度 mid · 依据 README sha `78558ec8dca8` · [字段定义](../../DATASET.md)*

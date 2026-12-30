@@ -2,9 +2,9 @@
 
 ⭐ 903 · Python · Apache-2.0 · 推送 2026-12-29 · [GitHub](https://github.com/Abilityai/trinity) · [官网](https://www.ability.ai/trinity) · 组织维护
 
-**给 AI 原生公司自托管的多智能体运行与治理平台**
+**自托管 AI Agent 平台：给 AI-native 公司持久化运行与治理智能体**
 
-Trinity 是一个开源自托管的 AI Agent 平台：将编码智能体（Claude Code、OpenAI Codex、Gemini CLI）编排为带部门、角色与汇报关系的团队，提供持久记忆、共享知识沉淀（Cornelius 架构）、git 仓库形态的智能体状态、审计日志、执行台账与人工审批门（Inbox 审批卡）。每个智能体运行在独立容器中，支持按会话切换运行时、成本限制与 kill switch；通过 Slack/Telegram/WhatsApp/语音/MCP/CLI 等通道接入。Apache 2.0 开源，另有企业版模块（SSO、RBAC、合规套件等）。
+Trinity 以 Docker 自托管方式运行持久化 agent：每个 agent 是用户持有的 git 仓库，配备审计日志、执行台账与人工审批门（Inbox 卡片式 Approve/Discuss/Reject）。agent 组织为部门、角色与汇报线，目标绑定可量化指标；Cornelius 认知架构把运行经验沉淀为仓库内文件形成知识。支持 Claude Code、OpenAI Codex、Gemini CLI 三种运行时与按聊天切换模型，open core 模式下 Enterprise 以可选私有子模块提供 SSO、RBAC、合规套件等。
 
 ## 筛选速览
 
@@ -20,27 +20,27 @@ Trinity 是一个开源自托管的 AI Agent 平台：将编码智能体（Claud
 
 ## 能力要点
 
-- 三个运行时（Claude Code、OpenAI Codex、Gemini CLI）与按会话的模型选择器
-- git 仓库形式的智能体状态与 append-only 审计日志（可选 SHA-256 哈希链）
-- gated skill 人工审批门、成本限制、循环预算与外呼 kill switch
-- 通过 Docker 一行命令安装，支持 DigitalOcean/AWS/Vultr 镜像部署
+- agent 以用户持有的 git 仓库存储，附 SHA-256 哈希链审计日志（可选项）
+- gated skill 审批流：请求冻结后由指定审批人在 Inbox 处理
+- 三种运行时（Claude Code/Codex/Gemini CLI）与按聊天的模型选择器
+- 通过 Slack、Telegram、WhatsApp、电话、MCP、REST、CLI 等渠道交互
 
 ## 适用场景
 
-- 自托管运行和管理一支带角色与汇报关系的智能体团队
-- 对智能体的不可逆操作设置人工审批门与审计留痕
-- 让智能体沉淀经验为可复用的指令与笔记（无需重训模型）
-- 在自有基础设施上接入 Slack/Telegram 等通道的智能体服务
+- 在公司自有服务器上自托管一支可治理的 agent 团队
+- 为不可逆操作配置人工审批门与成本限额
+- 把 agent 运行经验沉淀为可迁移的团队知识库
+- 通过审批卡与审计台账满足合规追溯需求
 
 ## 场景标签
 
-`多智能体` `编码 Agent` · 领域:Agent 开发
+`多智能体` `Agent 框架` · 领域:Agent 开发
 
 ## 证据(README 行号)
 
+> L21: **Trinity is the operating system for the AI-native company - that you own.**
 > L26: *Your coding agent writes the agent. Trinity runs it in production - with state, permissions and receipts.* It runs
-> L103: A chat per topic, a conversation rail, a live Work card while the agent runs, deliverables you can rate, files by 
-> L163: |**Open source - Apache 2.0, free**|**Enterprise adds**|
+> L119: Three runtimes - Claude Code, OpenAI Codex, Gemini CLI - and a model picker per chat. Each agent is its own contai
 
 ## 星数曲线
 
@@ -56,4 +56,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-26 · 置信度 mid · 依据 README sha `db11e9ff42f1` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-30 · 置信度 mid · 依据 README sha `2a2d56235c24` · [字段定义](../../DATASET.md)*

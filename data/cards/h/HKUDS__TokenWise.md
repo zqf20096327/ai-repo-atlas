@@ -2,9 +2,9 @@
 
 ⭐ 2,312 · TypeScript · MIT · 推送 2026-12-28 · [GitHub](https://github.com/HKUDS/TokenWise) · 组织维护 · 中文 README
 
-**为 AI agent 上下文瘦身以节省 token 的插件**
+**为 AI 编码代理压缩工具输出的 token 节省工具**
 
-以插件形式接入九种编码 agent（Claude Code、Codex、OpenCode、pi 等）及任意 shell：在工具输出进入模型前修剪冗余内容，支持压缩后的原文召回（recall）、按工作流自学习的过滤规则（learn/teach）、代码地图复用查找（lean），并在每次回答末尾展示节省的 token 数，提供 saved/dashboard/report 等统计命令。数据全部留在本机，原始输出 14 天后删除。支持 macOS 与 Linux，需 Node.js 22 与 pnpm 手动构建；不同 agent 的集成深度不同（in-process/hooks/MCP recall）。
+以插件/CLI 形式接入 nine 个编码 agent（Claude Code、Codex、OpenCode 等）与任意 shell：在工具输出进入模型前裁剪噪声、压缩上下文并支持 recall 找回原文；从实际工作流学习过滤规则，并在 agent 内展示每次响应的 token 节省统计。要求 Node.js 22 与 pnpm，支持 macOS 与 Linux，集成深度随 agent 而异；数据默认留在本机，学习轮次经由用户自己的 agent 模型提供方。
 
 ## 筛选速览
 
@@ -20,16 +20,16 @@
 
 ## 能力要点
 
-- 九个 agent 与任意 shell 的 drop-in 接入，含各 agent 适配器与 skill 命令
-- 修剪后的输出可凭 id 召回原文，支持按查询定位最后匹配
-- 从真实工作流学习过滤规则，规则可列出/开关/回滚
-- 每次响应实时展示节省量，提供 terminal 像素罐与浏览器 dashboard
+- 裁剪工具输出并支持 recall 找回被压缩的原文
+- 从真实工作流学习优化规则，可在 agent 间共享
+- 在 agent 回答末尾展示每次节省的 token 数与百分比
+- 覆盖 nine 个 agent 与任意 shell，MIT 许可
 
 ## 适用场景
 
-- 长周期软件工程中降低多模块代码库的上下文成本
-- 长文档与历史对话的深度问答场景压缩上下文
-- 统计并排查各 agent/会话的 token 花费与节省情况
+- 长周期软件工程中降低多模块代码库的上下文开销
+- 算法开发调试中减少重复日志与文件读取的 token
+- 统计并核查 agent 会话的 token 消耗明细
 
 ## 场景标签
 
@@ -37,9 +37,9 @@
 
 ## 证据(README 行号)
 
-> L64: ## 🤖 Drop-In Plugin for the Agents You Already Use
-> L52: - ✂️ **Read less. Keep what matters.**
-> L162: |Any agent or shell|`tokenwise run`, recall over MCP|`tokenwise learn`|
+> L68: ## 🤖 Drop-In Plugin for the Agents You Already Use
+> L112: ```
+> L116: Requirements: **Node.js 22** and **pnpm**.
 
 ## 星数曲线
 
@@ -55,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-26 · 置信度 high · 依据 README sha `3cde680a4326` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-30 · 置信度 high · 依据 README sha `500df1b35439` · [字段定义](../../DATASET.md)*

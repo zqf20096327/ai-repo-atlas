@@ -2,9 +2,9 @@
 
 ⭐ 1,968 · Rust · Apache-2.0 · 推送 2026-12-28 · [GitHub](https://github.com/gogoymh/ontology-anything) · [官网](https://goyodrive.com/) · 个人维护
 
-**把任意数据转成带出处的本体知识图谱的无状态 Rust CLI/服务**
+**把任意数据转成带出处的本体知识图谱的无状态 Rust 引擎**
 
-单一无状态 Rust 微服务，读取文本、PDF、Office、HWP、图片、音视频等文件，按用户 schema 抽取实体与关系并保留每条事实的来源（页码、单元格、时间戳等）。表格、代码、日志等由 Rust 直接解析、零模型调用；文本与媒体送 LLM，且仅保留能在原文中找到引文的模型输出，其余进入 held 并给出原因。提供 CLI、HTTP（:8080）与 gRPC（:50051）接口，输出 JSON/JSON-LD/Turtle/Neo4j/GraphML/Mermaid/MCP 记录，cargo 或 Docker 安装。
+提供 CLI、HTTP 与 gRPC 三种入口，读取文件/文件夹/URL，按用户 schema 抽取实体与关系，每条事实保留出处（PDF 页码、单元格、行号、视频帧、音频时间戳等）。表格、JSON、代码、聊天记录等由 Rust 自身零模型调用读取；文本、图像、音视频走 LLM，且仅在源文件中找到引文的事实才保留，其余进入 held 列表。输出支持 JSON-LD、Turtle、Neo4j、GraphML、Mermaid 等格式。安装需 Rust 工具链或下载二进制，视频处理需 PATH 中有 ffmpeg。
 
 ## 筛选速览
 
@@ -20,26 +20,27 @@
 
 ## 能力要点
 
-- 零模型调用路径：Rust 自读表格、嵌套 JSON、Parquet、代码、日历、媒体标签
-- 证据校验：模型事实须在源文中找到引文才输出，未支持的进入 held 并说明原因
-- 每个实体与关系携带出处：PDF 页、单元格、JSON Pointer、视频帧、音频时间戳
-- 输入、算法（17 种策略）、输出格式三部分可独立替换
+- 每条实体与关系保留源出处（页码/行号/时间戳等）
+- 未被源文件支持的事实进入 held 并给出原因，基准上 2,757 条输出事实 0 条无依据
+- 输入、算法（17 种内置策略）、输出格式三部分可各自替换
+- 支持 Ollama/vLLM/LM Studio/llama.cpp 本地运行时与 OpenRouter 托管模型
 
 ## 适用场景
 
-- 把文档与媒体整理成可查询的知识图谱供 RAG 使用
-- 为 AI agent 构建带引用出处的记忆库
-- 本地模型环境下离线抽取结构化数据，数据不出本机
+- 把文档、表格、音视频批量转成可查询的知识图谱
+- 为 RAG 与 agent 记忆提供带出处的事实图
+- 离线本地抽取，文档不出本机
+- 以 MCP 记录格式把抽取结果接入 agent 流程
 
 ## 场景标签
 
-`知识图谱` `RAG` `文档解析` · 领域:知识与检索
+`知识图谱` `文档解析` · 领域:知识与检索
 
 ## 证据(README 行号)
 
+> L7: Text, documents, images, audio, and video become schema-grounded entities and relations,
 > L52: An ontology gives a domain one shared model: what kinds of things exist, how they relate, and which rules they foll
 > L74: |**Proof before output**|A model's fact stays only if Rust finds its quote in the cited source. Anything else goes 
-> L77: |**Runs on your machine**|Point `--base-url` at Ollama, vLLM, LM Studio or any OpenAI-compatible server and extract
 
 ## 星数曲线
 
@@ -55,4 +56,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-23 · 置信度 high · 依据 README sha `120c69c6b7bd` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-30 · 置信度 high · 依据 README sha `81ec38fac802` · [字段定义](../../DATASET.md)*

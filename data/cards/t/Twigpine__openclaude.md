@@ -1,16 +1,16 @@
 # Twigpine/openclaude
 
-⭐ 34,901 · TypeScript · NOASSERTION · 推送 2026-12-29 · [GitHub](https://github.com/Twigpine/openclaude) · [官网](https://openclaude.twigpine.com) · 个人维护
+⭐ 34,901 · TypeScript · NOASSERTION · 推送 2026-12-29 · [GitHub](https://github.com/Twigpine/openclaude) · [官网](https://openclaude.twigpine.com) · 组织维护
 
-**接多家云/本地模型的终端编码代理 CLI**
+**面向开发者的多后端终端编码 Agent CLI**
 
-开源的编码代理命令行工具，支持通过 OpenAI 兼容 API、Gemini、GitHub Models、Codex OAuth、Ollama、Atomic Chat 等后端运行，统一终端工作流：提示词、bash/文件工具、grep/glob、子 agent、任务、MCP、斜杠命令与流式输出。通过 /provider 命令引导配置并保存供应商档案；支持会话恢复/分叉、后台会话管理（ps/wait/logs/kill/attach）与后台 agent 派发。需 Node.js >=24.22.1，npm 全局安装，另提供 VS Code 扩展与 AUR 包。
+OpenClaude 是开源的编码 Agent 命令行工具，统一接入云端 API 与本地模型后端，包括 OpenAI 兼容 API、Gemini、GitHub Models、Codex OAuth、Ollama、Atomic Chat 等。工作流涵盖提示、工具调用、子 Agent、MCP、斜杠命令与流式输出，内置 bash、文件工具、grep/glob、任务与 Web 搜索（默认 Exa）。通过 /provider 引导式配置并保存凭证档案，支持会话恢复/分叉、后台会话（--bg/ps/wait/logs/kill）与 headless 打印模式。运行需 Node.js >=24.22.1，npm 全局安装或 AUR 包安装。
 
 ## 筛选速览
 
 | 维度 | 判定 | 备注 |
 |---|---|---|
-| AI 角色 | `ai-ecosystem` | LLM/agent 周边工具 |
+| AI 角色 | `ai-native` | 本体是模型或模型工具 |
 | 许可风险 | `none` | NOASSERTION |
 | 部署形态 | `library` | 以包/库形式分发 |
 | 模型依赖 | local-ok | 支持本地模型 |
@@ -27,16 +27,16 @@
 
 ## 能力要点
 
-- 单一 CLI 跨云 API 与本地模型后端，/provider 引导配置并保存档案
-- 编码代理工具集：bash、文件工具、grep/glob、agents、tasks、MCP、web 工具
-- 会话恢复与分叉（--resume/--continue/--fork-session）及会话管理
-- 后台会话（--bg/ps/wait/logs/kill）与后台 agent 派发
+- 一个 CLI 覆盖云端 API 与本地模型后端，/provider 引导配置并保存档案
+- 编码 Agent 工作流集成 bash、文件工具、grep/glob、Agent、任务、MCP 与 Web 工具
+- 后台会话管理：--bg 运行、ps/wait/logs/kill 与退出码约定
+- 附带的 VS Code 扩展提供启动集成与主题支持
 
 ## 适用场景
 
-- 在终端用同一套工作流接入不同云/本地模型做编码代理
-- 用后台会话跑长时间代理任务并集成到 CI 脚本
-- 通过 MCP 与自定义 agent 配置扩展编码工作流
+- 在终端里用统一的编码 Agent 流程接不同模型后端写代码
+- 用 Ollama 等本地后端在无云端 API 的环境下运行 Agent
+- 用后台会话跑长任务并通过 wait/logs 管理与排查
 
 ## 场景标签
 
@@ -46,7 +46,7 @@
 
 > L7: OpenClaude is an open-source coding-agent CLI for cloud and local model providers.
 > L9: Use OpenAI-compatible APIs, Gemini, GitHub Models, Codex OAuth, Codex, Ollama, Atomic Chat, and other supported back
-> L101: - One CLI across cloud APIs and local model backends — no per-provider tooling
+> L103: - Coding-agent workflows in one place: bash, file tools, grep, glob, agents, tasks, MCP, and web tools
 
 ## 星数曲线
 
@@ -62,4 +62,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-26 · 置信度 high · 依据 README sha `ecacfef6a2d7` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-30 · 置信度 high · 依据 README sha `e3381533c3a9` · [字段定义](../../DATASET.md)*

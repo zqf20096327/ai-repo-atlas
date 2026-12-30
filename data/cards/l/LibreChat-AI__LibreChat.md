@@ -2,15 +2,15 @@
 
 ⭐ 48,744 · TypeScript · MIT · 推送 2026-12-29 · [GitHub](https://github.com/LibreChat-AI/LibreChat) · [官网](https://librechat.ai/) · 组织维护 · 中文 README
 
-**自托管 AI 聊天平台：统一接入多家模型与本地模型**
+**自托管多模型 AI 聊天平台：统一界面接入多家模型与 Agent**
 
-LibreChat 是自托管的开源 AI 聊天平台，在单一界面统一接入多家 AI 服务商及本地模型。功能覆盖多用户认证（OAuth2/LDAP/邮箱）、Agent 构建（无代码构建器、市场、子代理、SKILL.md 技能）、MCP 工具、Code Interpreter 沙箱执行、网络搜索、图像与语音生成、对话导入导出、管理面板等。部署支持 Docker、Railway、Sealos 等，配置经 librechat.yaml 管理，UI 支持 30+ 种语言。
+LibreChat 是自托管的开源 AI 聊天平台，在单一界面统一接入多家 AI 提供商与本地模型。支持 OpenAI 兼容自定义端点、Agent 构建器与市场、MCP 工具、SKILL.md 技能包、子 Agent、代码解释器（多语言沙箱执行）、网页搜索、图像生成与编辑、语音对话、多用户认证（OAuth2/LDAP/邮箱）及管理面板。可单机或 Redis 水平扩展部署，UI 支持简繁中文等多语言。
 
 ## 筛选速览
 
 | 维度 | 判定 | 备注 |
 |---|---|---|
-| AI 角色 | `ai-ecosystem` | LLM/agent 周边工具 |
+| AI 角色 | `ai-native` | 本体是模型或模型工具 |
 | 许可风险 | `permissive` | MIT |
 | 部署形态 | `desktop` | 安装包/桌面程序 |
 | 模型依赖 | local-ok | 支持本地模型 |
@@ -26,26 +26,27 @@ LibreChat 是自托管的开源 AI 聊天平台，在单一界面统一接入多
 
 ## 能力要点
 
-- 统一接入多家服务商与 OpenAI 兼容自定义端点及本地运行时（Ollama、koboldcpp 等）
-- Agent 体系：无代码构建器、市场、子代理、Skills、MCP 工具
-- Code Interpreter 沙箱执行支持 Python/Node.js/Go 等 9 种语言
-- 多用户安全认证（OAuth2、LDAP、Email）与管理面板
+- 统一界面接入 Anthropic/OpenAI/Google/AWS Bedrock 及 Ollama 等本地模型
+- No-Code Agent 构建器、Agent 市场、SKILL.md 技能与子 Agent 委派
+- 代码解释器沙箱支持 Python/Node.js/Go/C++/Java 等 9 种语言
+- 多用户认证（OAuth2/LDAP）与浏览器管理面板
 
 ## 适用场景
 
-- 自托管统一管理个人或团队的多模型对话
-- 为企业内部搭建带权限与审计的多用户 AI 网关
-- 用无代码方式构建并共享专用 Agent
-- 配合本地模型实现私有化 AI 部署
+- 团队私有部署一个统一入口使用多家大模型
+- 为组织构建和分享专属 AI Agent 与技能
+- 本地运行 Ollama 等模型并保持数据自控
+- 多用户场景下按角色管理权限与用量
 
 ## 场景标签
 
-`聊天机器人` · 领域:对话与助手
+`AI 助手` `多智能体` `图像生成` · 领域:Agent 开发
 
 ## 证据(README 行号)
 
-> L170: LibreChat is a self-hosted AI chat platform that unifies all major AI providers in a single, privacy-focused inter
-> L172: Beyond chat, LibreChat provides AI Agents, Model Context Protocol (MCP) support, Artifacts, Code Interpreter, cust
+> L64: - 🤖 **AI Model Selection**:
+> L174: LibreChat is a self-hosted AI chat platform that unifies all major AI providers in a single, privacy-focused inter
+> L176: Beyond chat, LibreChat provides AI Agents, Model Context Protocol (MCP) support, Artifacts, Code Interpreter, cust
 
 ## 星数曲线
 
@@ -61,4 +62,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-26 · 置信度 high · 依据 README sha `ca2dab33c63b` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-30 · 置信度 high · 依据 README sha `43b038e726fa` · [字段定义](../../DATASET.md)*

@@ -2,9 +2,9 @@
 
 ⭐ 658 · Python · MIT · 推送 2026-12-29 · [GitHub](https://github.com/ttlequals0/MinusPod) · [官网](https://minuspod.app) · 个人维护
 
-**自托管播客/YouTube 服务：播放前用 LLM 检测并切除广告**
+**自托管服务器：在播放前移除播客与 YouTube 广告**
 
-自托管媒体服务器：订阅 RSS 播客或 YouTube 频道/播放列表后，先转写音频、由 LLM 标记广告片段并用校验与边界复查确认，再由 FFmpeg 切除，重新生成 RSS 供播客客户端订阅。播客转写可用本地 faster-whisper/Parakeet 或远程 API；广告检测接 Anthropic、OpenRouter、Ollama 或任意 OpenAI 兼容端点。YouTube 路径用 yt-dlp 下载音频并按 SponsorBlock 标记切除，LLM 为可选。无 LLM 也可运行（有限制）；提供 Docker 镜像与 Apple Silicon Mac 应用。
+自托管服务器，处理用户添加的 RSS 源、YouTube 频道/播放列表/视频，输出可在播客客户端订阅的剪辑后源。流程为转写（本地 faster-whisper/Parakeet 或远程 API）→ LLM 标记广告段（复核与边界审查验证）→ FFmpeg 剪切 → Flask 重新发布 RSS。支持 Docker 部署（CPU/GPU 镜像）与 Apple Silicon Mac 应用；YouTube 路径依赖 yt-dlp 与 SponsorBlock 标记，LLM 为可选项。学习到的广告模式可按播客/网络/全局作用域共享。
 
 ## 筛选速览
 
@@ -20,26 +20,26 @@
 
 ## 能力要点
 
-- LLM 检测广告并带校验复查与边界复查，不确定切点进入人工审核队列
-- 本地转写（faster-whisper/Parakeet）或远程 API（whisper.cpp/Groq/OpenAI/OpenVINO）
-- 按播客/网络/全局作用域学习广告模式，并可通过 AdSieve（Beta）共享
-- 按 feed 重新生成 RSS、响度均衡、OPML 导入导出与 REST API
+- LLM 广告检测配验证与边界复查，不确定剪辑进入人工审核队列
+- 本地转写支持 faster-whisper/Parakeet，远程支持 whisper.cpp/Groq/OpenAI/OpenVINO
+- YouTube 经 yt-dlp 下载并以 SponsorBlock 标记剪辑，LLM 为可选补充
+- OPML 导入导出、REST API、定时备份、密码认证与加密密钥
 
 ## 适用场景
 
-- 在自己服务器上订阅播客，收听前自动去除广告
-- 把 YouTube 频道或播放列表转成无广告的播客 feed
-- 在多个播客客户端间同步收听进度与待播列表
+- 把播客 RSS 源变成自动去广告的订阅源
+- 将 YouTube 频道转为去广告的播客源
+- 在无公网入口的家庭服务器上通过 Culvert 中继对外提供源
 
 ## 场景标签
 
- · 领域:播客/媒体工具
+ · 领域:媒体工具/自托管服务
 
 ## 证据(README 行号)
 
 > L3: MinusPod removes ads from podcasts and YouTube videos on your own server. Add an RSS feed, YouTube channel, playlist
 > L5: For podcasts, transcribe locally with faster-whisper or Parakeet, or use a remote API. Choose Claude, Ollama, OpenRo
-> L41: - Cut community SponsorBlock marks, with the LLM as an optional addition.
+> L52: The transcriber turns the episode into text. An LLM marks the ad segments. FFmpeg cuts them, and Flask serves the m
 
 ## 星数曲线
 
@@ -55,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-27 · 置信度 high · 依据 README sha `d83ec40ddf01` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-30 · 置信度 high · 依据 README sha `c9c28fae54ef` · [字段定义](../../DATASET.md)*

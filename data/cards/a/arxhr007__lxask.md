@@ -2,9 +2,9 @@
 
 ⭐ 410 · Rust · MIT · 推送 2026-12-29 · [GitHub](https://github.com/arxhr007/lxask) · [官网](https://arxhr007.github.io/lxask/) · 个人维护
 
-**离线 Linux 命令助手：本地 1.5B 模型生成并核对命令**
+**本地离线的 Linux 命令行助手，回答命令并自检出处**
 
-在本地 CPU 上运行的 Linux 命令助手，基于 Qwen2.5-Coder-1.5B（LoRA 与强化学习微调），Rust 与 llama.cpp 实现，安装后约 1.1 GB 磁盘、峰值 1.3 GB 内存，无需网络、API key 或 root。生成的每条命令对照 man pages 与 tldr 文档核对并解析 shell 语法，标注无法确认的部分；支持 Ctrl+G 直接将请求行替换为命令、--explain 解释已有命令、--refine 修订上一次请求。可选 lxask sec 版本附带 177 个 Kali/Parrot 时代安全工具的离线文档，检测本机已有工具但从不运行任何工具。
+在本地 CPU 上运行的 Linux 命令助手：基于 Qwen2.5-Coder-1.5B 经 LoRA 与强化学习微调，用 Rust 与 llama.cpp/GGUF 实现，约 1 GB 磁盘、峰值约 1.3 GB 内存，无需 GPU。用户以自然语言提问，得到命令并可经 Ctrl+G 直接送入终端；每条回答对照 man pages 与 tldr 检查并标注不能确认的部分，不代为执行命令。可选 lxask sec 附带 177 个安全工具的离线文档目录。安装后离线工作，仅每日后台检查一次版本标签（可关闭）。
 
 ## 筛选速览
 
@@ -20,17 +20,17 @@
 
 ## 能力要点
 
-- 纯离线运行：CPU 推理，无需 GPU、网络、API key 或 root
-- 生成命令对照 man pages 与 tldr 核对，标注无法确认之处
-- 可选 lxask sec：177 个安全工具的离线文档与 PATH 检测
-- 支持 Ctrl+G 集成 shell、--explain、--refine、局域网 serve 模式
+- 微调后的 1.5B 模型本地 CPU 运行，无需 GPU，安装后离线使用
+- 回答对照 man pages 与 tldr 自检，标注无法确认的内容
+- Ctrl+G 将自然语言请求就地转为命令，不代用户执行
+- 可选 lxask sec 提供 177 个 Kali/Parrot 安全工具的离线文档
 
 ## 适用场景
 
-- 忘记命令时用自然语言问一句拿到可用命令
-- 无网络环境（air-gapped）下的 Linux 命令查询
-- 渗透测试场景查询安全工具用法与依赖包安装命令
-- 写脚本时用 --command-only 只取命令文本
+- 忘记某个 Linux 命令时用自然语言直接查询
+- 空气隔离（air-gapped）环境下获取命令建议
+- 渗透测试场景查询安全工具用法并检查工具是否已安装
+- 让助手解释已有命令的各部分含义
 
 ## 场景标签
 
@@ -39,8 +39,8 @@
 ## 证据(README 行号)
 
 > L6:  A Linux command assistant that runs on your own machine:
-> L19:  Qwen2.5-Coder-1.5B
-> L34: - ✅ **Checks its own work.** Commands are checked against the man pages and tldr and parsed for shell syntax, then 
+> L18:  llama.cpp, GGUF
+> L32: - 🔒 **Private and offline.** Everything runs locally on your CPU. Nothing you ask leaves your machine.
 
 ## 星数曲线
 
@@ -56,4 +56,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-26 · 置信度 high · 依据 README sha `aefa4dd7ddfd` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-30 · 置信度 high · 依据 README sha `ce4fe862db52` · [字段定义](../../DATASET.md)*

@@ -2,9 +2,9 @@
 
 ⭐ 3,182 · Python · AGPL-3.0 · 推送 2026-12-29 · [GitHub](https://github.com/NeptuneHub/AudioMuse-AI) · [官网](https://neptunehub.github.io/AudioMuse-AI/) · 个人维护
 
-**自托管音乐库声音分析与智能播放列表生成工具**
+**给自托管音乐库做声音分析与智能播放清单的工具**
 
-面向自托管媒体服务器用户的音乐库分析工具：通过声音分析（librosa、CLAP）对本地曲库做聚类、声纹指纹、歌曲路径与相似歌曲发现，生成播放列表并导出到 Navidrome、Jellyfin、LMS、Lyrion、Emby、Plex 等服务器；支持文本/歌词/录音片段搜索，不依赖元数据或外部 API。可经 Docker Compose、Kubernetes 或原生包部署，需 PostgreSQL v15，最低要求 4 核 AVX2 CPU、8 GB 内存与 NVMe SSD。
+自托管服务，对本地音乐库做声学分析（librosa、CLAP 类模型），支持聚类歌单、自然语言即时歌单、音乐地图、相似歌曲歌单、Sonic Fingerprint、Song Paths、文本/歌词/录音搜索等功能，结果写入 Navidrome、Jellyfin、LMS、Lyrion、Emby、Plex 等兼容 Subsonic API 的媒体服务器，不依赖元数据或外部 API。可多服务器接入一个部署并去重分析。部署方式包括 Docker Compose/Podman、Kubernetes（含 Helm Chart，AMD64/ARM64）以及 macOS/Windows/Linux 原生安装包（内嵌 PostgreSQL）。
 
 ## 筛选速览
 
@@ -16,29 +16,30 @@
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |
 | 安装摩擦 | `low` | 无编译、无系统依赖或容器化 |
-| 成熟度 | — | 结构信号不足 |
+| 成熟度 | `idea` | |
 
 ## 能力要点
 
-- 声音聚类与 Sonic Fingerprint 播放列表生成，仅分析本地曲库
-- 支持同时连接多个媒体服务器并做重复歌曲检测
-- 72 种语言的歌词语义搜索与 20 秒录音识曲
-- 提供 Docker、Helm Chart 与 macOS/Linux/Windows 原生安装包
+- 基于声音分析生成歌单，不依赖元数据与外部 API
+- 自然语言即时歌单与歌词语义搜索（支持 72 种语言）
+- 支持多个媒体服务器接入单一部署并自动去重分析
+- 提供 Docker、Kubernetes Helm 与 macOS/Windows/Linux 原生包
 
 ## 适用场景
 
-- 为 Navidrome/Jellyfin 曲库自动生成聚类与心情播放列表
-- 不联网、不依赖外部 API 的本地音乐发现
-- 在家庭服务器（含树莓派）上部署音乐分析服务
+- 为 Navidrome/Jellyfin 自建音乐库自动生成歌单
+- 用文字描述心情或场景让 AI 生成播放清单
+- 录 20 秒声音找出库里正在播放的歌
+- 在音乐地图里探索收藏的曲风分布
 
 ## 场景标签
 
- · 领域:音乐/媒体服务器工具
+`语义搜索` · 领域:知识与检索
 
 ## 证据(README 行号)
 
-> L29: AudioMuse-AI is an opensource and self-hosted tool that uses sonic analysis to rediscover forgotten songs in your m
-> L38: * **Instant Playlists**: Simply tell the AI what you want to hear-like "high-tempo, low-energy music" and it will i
+> L32: AudioMuse-AI is an opensource and self-hosted tool that uses sonic analysis to rediscover forgotten songs in your m
+> L41: * **Instant Playlists**: Simply tell the AI what you want to hear-like "high-tempo, low-energy music" and it will i
 
 ## 星数曲线
 
@@ -54,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-18 · 置信度 high · 依据 README sha `f9f7b4ec6175` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-30 · 置信度 high · 依据 README sha `30edf938e2d6` · [字段定义](../../DATASET.md)*

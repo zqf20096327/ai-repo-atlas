@@ -2,15 +2,15 @@
 
 ⭐ 635 · TypeScript · AGPL-3.0 · 推送 2026-12-28 · [GitHub](https://github.com/xixihhhh/hotclip) · [官网](https://xixihhhh.github.io/hotclip/) · 个人维护 · 中文 README
 
-**给内容创作者本地把长视频/直播回放切成竖屏短视频的工具**
+**面向创作者的本地优先 AI 视频切片与离线审片桌面工具**
 
-Electron 桌面应用（Win/macOS/Linux 安装包）加 CLI 与 14 工具 MCP 服务器：导入本地视频或 YouTube/Bilibili 等链接，本地词级转写（SenseVoice/Paraformer/FireRedASR2 等三档 CPU 引擎或 BYOK 云端）加 10 信号多模态证据（弹幕、直播聊天、响度、动作等）选出高光片段，输出 9:16 竖屏、动态字幕、封面与发布文案，支持导出剪映草稿、FCPXML、EDL。全程本地运行，不上传、无水印、无账号；AGPL-3.0。
+本地运行的视频切片应用，覆盖导入（本地文件或 YouTube/Bilibili/抖音等 URL）、字幕校对、切片候选评分与一键导出垂直 9:16 短视频。核心机制：10 信号多模态证据（ASR、直播弹幕/聊天、运动等）生成带热度分与理由的高光候选；本地 VAD 校验词级时间轴；剪点锁定式字幕修正需重新审批并生成离线 review.html；可导出 FCPXML、EDL、剪映草稿与 14 工具 MCP 服务。提供桌面安装包、CLI 与源码构建。
 
 ## 筛选速览
 
 | 维度 | 判定 | 备注 |
 |---|---|---|
-| AI 角色 | `ai-native` | 本体是模型或模型工具 |
+| AI 角色 | `ai-enhanced` | 去掉 AI 部分产品仍成立 |
 | 许可风险 | `viral` | AGPL-3.0 |
 | 部署形态 | `desktop` | 安装包/桌面程序 |
 | 模型依赖 | local-ok | 支持本地模型 |
@@ -20,17 +20,17 @@ Electron 桌面应用（Win/macOS/Linux 安装包）加 CLI 与 14 工具 MCP �
 
 ## 能力要点
 
-- 10 信号高光检测（ASR、直播聊天、B站/抖音弹幕导入、YouTube 热度）与非连续片段拼接
-- 本地词级转写与 12 种动态字幕模板，导出剪映草稿/FCPXML v1.10/CMX3600 EDL
-- 14 工具本地 MCP 服务器，可在 Claude Code/Claude Desktop/Cursor 中调用
-- 24/7 监视文件夹、任务队列、无头 CLI 支持
+- 10 信号多模态高光检测（ASR+弹幕+直播聊天+运动等），候选带热度分与理由
+- 剪点锁定字幕修正：修正后需重新审批，附离线 review.html 审片流程
+- 导出剪映/CapCut 草稿、FCPXML v1.10、CMX3600 EDL 与 shot-manifest.json
+- 本地词级转录（SenseVoice/Paraformer/FireRedASR2）与零克隆 14 工具 MCP 服务器
 
 ## 适用场景
 
-- 把播客、直播回放、网课批量切成竖屏短视频
-- 本地处理未发布素材，避免上传云端
-- 通过 MCP 让编码代理自动完成切片任务
-- 导出剪映/FCPXML 草稿做精修
+- 把播客、直播回放、网课长视频切成可发布的竖屏短视频
+- 校对字幕时保持剪辑点不变并按版本重新审批
+- 给剪辑代理（agent）提供 MCP 工具做无人值守切片
+- 导出剪映草稿或 FCPXML 交专业剪辑软件精修
 
 ## 场景标签
 
@@ -38,8 +38,9 @@ Electron 桌面应用（Win/macOS/Linux 安装包）加 CLI 与 14 工具 MCP �
 
 ## 证据(README 行号)
 
-> L96: 2. **Pick highlights**: Local word-level transcription (or import existing SRT/WebVTT) + 10-signal multimodal evide
-> L11: **A free, local-first Opus Clip alternative — no credits, no watermark, no uploads**
+> L9: # HotClip · Local video clipping and cut-locked caption review
+> L24: **10-signal AI highlight detection · 12 motion caption templates · FCPXML v1.10 & offline review · multi-cam podcas
+> L91: - **Automatic cuts listen for speech first**: A sub-1MB local VAD detector independently verifies the word timeline
 
 ## 星数曲线
 
@@ -55,4 +56,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-27 · 置信度 high · 依据 README sha `f7725ae77d1e` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-30 · 置信度 mid · 依据 README sha `e06a0bfdcbcb` · [字段定义](../../DATASET.md)*

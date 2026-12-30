@@ -2,9 +2,9 @@
 
 ⭐ 419 · Go · MIT · 推送 2026-12-28 · [GitHub](https://github.com/MiniMax-AI/OpenAgentCore) · [官网](https://openagentcore.dev/) · 组织维护 · 中文 README
 
-**自托管的开源 Managed Agents 运行时：定义一次、沙箱长会话运行**
+**在自有机器上运行 AI agent 的开源基础设施**
 
-以 Go 实现的开源 Managed Agents 基础设施：定义一次 agent，即可在自有机器上、使用自有模型的隔离沙箱中运行长会话，会话中调用工具、读写工作区文件。提供 Web Console 管理界面与 `oac` CLI，覆盖模型接入、agent/环境/会话管理、凭据管理、模板分发、权限控制，并支持与 Feishu/Lark 对接及多机部署模式。Linux 下经 Docker 安装脚本部署，也可从源码构建。
+以 Go 编写的自托管 agent 运行平台：定义一次 agent 后，在长会话中调用工具并在独立沙箱内工作。状态保存在事件日志中，runner 无状态可水平扩展；每个会话有独立 CPU/内存配置的沙箱；会话可拆分给多个 sub-agent 分布到不同节点执行。模型、harness、沙箱与 MCP server 均可插拔。提供 Console 控制台、oac 命令行客户端，文档覆盖凭证管理、模板、Feishu/Lark 集成、共享记忆 PowerContext 与多种部署模式。MIT 许可。
 
 ## 筛选速览
 
@@ -20,25 +20,26 @@
 
 ## 能力要点
 
-- agent 定义一次后在独立沙箱中运行长会话并调用工具
-- 提供 Console 网页界面与 oac CLI 两种使用方式
-- 支持凭据管理、模板分发、多机部署模式
-- 可对接 Feishu/Lark 与 agent 对话
+- 无状态 runner + 事件日志的会话状态设计，节点故障后可续跑
+- 每会话独立沙箱，CPU/内存按环境配置
+- 会话拆分给 sub-agent，跨节点分布式执行
+- 模型、harness、沙箱、MCP server 均可插拔
 
 ## 适用场景
 
-- 自托管运行调用工具完成任务的 agent
-- 让其他脚本或 agent 通过 CLI 调用 agent
-- 把可复用的 agent 配置打包成模板交给他人
+- 在自有服务器上自托管运行 AI agent
+- 为团队搭建可扩展的 agent 会话平台
+- 通过 oac CLI 或 Feishu/Lark 与 agent 交互
 
 ## 场景标签
 
-`Agent 框架` · 领域:Agent 开发
+`Agent 框架` `Agent 记忆` · 领域:Agent 开发
 
 ## 证据(README 行号)
 
-> L5: An open-source implementation of Managed Agents. Define an agent once, then run it in long sessions that call tools 
-> L21: Open the Console address it prints, create the account, and follow the three steps: connect a model, create an agen
+> L5: Open-source, scalable infrastructure to run AI agents on your own machines. Define an agent once, then run it in lon
+> L15: - **Scale out.** Runners are stateless: session state lives in one event log. Add nodes as load grows. When a runne
+> L18: - **Pluggable.** Bring any model, harness, sandbox or MCP server.
 
 ## 星数曲线
 
@@ -54,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-18 · 置信度 high · 依据 README sha `fc504bb25ef6` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-30 · 置信度 high · 依据 README sha `538e3d5ffe8d` · [字段定义](../../DATASET.md)*

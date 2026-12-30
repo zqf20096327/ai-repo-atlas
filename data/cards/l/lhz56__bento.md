@@ -2,15 +2,15 @@
 
 ⭐ 392 · JavaScript · MIT · 推送 2026-12-29 · [GitHub](https://github.com/lhz56/bento) · [官网](https://takeitapart.app) · 个人维护
 
-**面向学习者的代码拆解应用：粘贴 GitHub 仓库生成可运行课程**
+**在浏览器拆解日常技术原理、并以 AI 讲解任意代码库的教育应用**
 
-开源桌面应用（Electron）与网页版：用户提问后由本机已登录的 AI CLI 生成课程，代码在沙盒中运行并逐行解释。支持粘贴 GitHub 链接生成项目蓝图、走查 pull request、审查本地 Git 改动（部分功能可离线）。不使用 API key 与账号，直接调用用户已有订阅的 Claude/ChatGPT/Gemini/Copilot CLI，或指向 Ollama 等本地模型。提供 MCP 地址供 ChatGPT/Claude 等接入查询公开仓库。Mac 安装包已签名公证，Windows/Linux 为早期构建。
+桌面与浏览器端的教育应用：内置六个来自真实开源项目的交互拆解模型（歌曲识别、自动更正、二维码纠错等），可拉出层看系统如何工作；粘贴 GitHub 链接可把整个项目生成为一张平白语言注释的结构图，点击下钻到代码行。AI 部分复用用户已登录的 Claude/ChatGPT/Gemini/Copilot 桌面客户端或 Ollama 等本地模型，关闭其工具调用，只允许输出文本；附 34 道每日谜题与 32 个来自 Uber、Discord 等的案例讲解。本地沙箱运行，不分析用户数据。
 
 ## 筛选速览
 
 | 维度 | 判定 | 备注 |
 |---|---|---|
-| AI 角色 | `ai-native` | 本体是模型或模型工具 |
+| AI 角色 | `ai-enhanced` | 去掉 AI 部分产品仍成立 |
 | 许可风险 | `permissive` | MIT |
 | 部署形态 | `library` | 以包/库形式分发 |
 | 模型依赖 | local-ok | 支持本地模型 |
@@ -20,26 +20,27 @@
 
 ## 能力要点
 
-- 问题生成可运行课程：代码运行、动态图示、逐行英文解释
-- 拆解 30 个知名项目并核对真实文件路径，附 34 个算法谜题
-- Explain my changes 本地 Git 改动审查，可离线运行
-- 通过 MCP 地址接入 ChatGPT/Claude/Claude Code/Codex/Cursor 查询公开仓库
+- 六个真实开源项目的交互式拆解层（可拉出/放回观察）
+- 粘贴 GitHub 链接生成整项目结构图并下钻到代码行
+- 复用已登录的 AI 客户端或 Ollama，仅输出文本、禁用工具
+- 34 道每日谜题与本地沙箱运行
 
 ## 适用场景
 
-- 学习真实开源项目（React、SQLite、Redis 等）的内部结构
-- 让 AI 把算法问题变成可运行、可视化的课程
-- 审查 agent 或同事提交的代码改动并预测行为
-- 无需 API key，用已有 AI 订阅驱动代码学习
+- 学习歌曲识别、二维码纠错等日常技术的工作原理
+- 把陌生开源仓库生成为一张平白语言的结构图来阅读
+- 给代码学习材料配上可运行、逐行注释的示例
+- 向他人展示自己项目的结构与工作方式
 
 ## 场景标签
 
-`教程课程` `代码审查` `AI 助手` · 领域:编码与开发
+`教程课程` · 领域:学习与行业
 
 ## 证据(README 行号)
 
-> L39:  A question typed into Bento becomes a lesson that writes itself, runs its code, and explains every line in plain E
-> L51:  How it works: you ask, the AI already signed in on your Mac writes a lesson, Bento runs it in a sandbox. All on yo
+> L46: **Claude** (Pro or Max) · **ChatGPT** (Plus, Pro or Business) · **Gemini** (AI Pro, or a free API key) · **Copilot*
+> L48: Any one is enough, and taking things apart needs none. Bento runs the official tool already signed in on your compu
+> L61: - **Your code** runs on your computer, in a sandbox. Projects you take apart are only read, never run.
 
 ## 星数曲线
 
@@ -55,4 +56,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-24 · 置信度 high · 依据 README sha `a1a009bbaf06` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-30 · 置信度 high · 依据 README sha `856907fdb209` · [字段定义](../../DATASET.md)*

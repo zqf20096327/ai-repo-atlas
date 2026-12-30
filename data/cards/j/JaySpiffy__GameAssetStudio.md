@@ -2,9 +2,9 @@
 
 ⭐ 608 · Python · NOASSERTION · 推送 2026-12-29 · [GitHub](https://github.com/JaySpiffy/GameAssetStudio) · [官网](https://spiffyassetstudio.com) · 个人维护
 
-**本地 AI 生成 2D 游戏美术素材的桌面工作室**
+**本地运行的 2D 游戏美术生成工具：精灵图、动画、音效一站式**
 
-在本地 PC 上运行的 2D 游戏美术生成工具，覆盖文本生成精灵图、透明抠图、4/8 方向角色套件、关键帧动画与 Wan 2.2 视频、47-tile autotile 地形、UI 套件、法线/自发光贴图光照，以及音效、语音克隆与循环音乐。通过 Docker Compose 运行，Windows 提供安装向导 ZIP；本地神经生成需 NVIDIA GPU（12GB+ VRAM，动画建议 16GB+），macOS/AMD/低显存可连远程 ComfyUI 服务器。提供 127 个 MCP 工具供 Claude Code、Cursor 等 agent 驱动，导出 Godot 4 与 Unity 格式，MIT 许可。
+在本地 PC 上运行的 2D 游戏美术生产工具，覆盖文本生成精灵图、透明抠图、关键帧动画、Wan 2.2 视频动画、47-tile autotile 地形、UI/HUD 布局、法线/发光贴图光照，以及 SFX、语音克隆与循环音乐生成，支持 Godot 4 与 Unity 导出，并提供 127 个 stdio MCP 工具供 Claude Code、Cursor 等 agent 驱动。通过 Docker Compose 运行 ComfyUI 后端，本地生成需 Windows(WSL2) 或 Linux 加 NVIDIA GPU；低配或 macOS/AMD 可指向远程 ComfyUI 服务器。社区版以 ZIP 安装包发布，MIT 许可。
 
 ## 筛选速览
 
@@ -13,34 +13,34 @@
 | AI 角色 | `ai-native` | 本体是模型或模型工具 |
 | 许可风险 | `none` | NOASSERTION |
 | 部署形态 | `desktop` | 安装包/桌面程序 |
-| 模型依赖 | — | README 未给出锁定关系 |
+| 模型依赖 | local-ok | 支持本地模型 |
 | 硬件要求 | `gpu-24g` | |
 | 安装摩擦 | `low` | 无编译、无系统依赖或容器化 |
-| 成熟度 | — | 结构信号不足 |
+| 成熟度 | `idea` | |
 
 ## 能力要点
 
-- 文本生成精灵图、抠图、11 姿态角色套件与 2D 骨骼装配
-- Wan 2.2 视频动画、单帧重掷修复与 47-tile autotile 地形
-- 音频工作室：SFX、零样本语音克隆、循环音乐，VRAM 互斥加载
-- 127 个 Stdio MCP 工具，可被 Claude Code/Cursor 等驱动
+- 文本生成精灵图、4/8 方向 turnaround 与模块化 2D 骨骼绑定
+- Keyframe Sprite Mode 15 种动作与 Single-Frame Reroll 单帧修复
+- Audio Studio 提供 SFX、零样本语音克隆与循环音乐生成
+- 127 个 MCP 工具可由 agent 端到端驱动整个工作流
 
 ## 适用场景
 
-- 为独立游戏批量生成角色精灵与动画帧
-- 生成地形 autotile 与 UI 套件并导出到 Godot 4/Unity
-- 用 AI agent 通过 MCP 工具端到端驱动素材生产流程
-- 在本地 GPU 上生成带情感语音与音乐的过场内容
+- 为独立游戏生成像素风角色精灵与动画帧
+- 生成 autotile 地形图集并拼装可玩 2D 场景
+- 为游戏角色生成情绪语音与循环背景音乐
+- 导出适配 Godot 4 / Unity 的美术资源
 
 ## 场景标签
 
-`图像生成` `视频生成` `语音合成` · 领域:内容生成
+`图像生成` `语音合成` · 领域:内容生成
 
 ## 证据(README 行号)
 
-> L105: Most AI game-art scripts stop at generating raw square PNGs. **Spiffy Asset Studio** handles the entire production
-> L125: 7. **AI Agent Native (`127` Stdio MCP Tools + Bundled Skills)**
-> L139: > **Note:** Local neural generation requires **Windows (WSL2 Docker Desktop) or Linux** with NVIDIA Container Tool
+> L3:  Create sprites, animate characters and build 2D worlds on your own PC.
+> L115:  - Text-to-sprite (`Qwen-Image-2512`), GPU `BiRefNet` transparent RGBA cutouts, halo/matte cleanup, and OKLab pale
+> L132: 7. **AI Agent Native (`127` Stdio MCP Tools + Bundled Skills)**
 
 ## 星数曲线
 
@@ -56,4 +56,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-21 · 置信度 high · 依据 README sha `e3413022a5d1` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-30 · 置信度 high · 依据 README sha `59a85def79a5` · [字段定义](../../DATASET.md)*

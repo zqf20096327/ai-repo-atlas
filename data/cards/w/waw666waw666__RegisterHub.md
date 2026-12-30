@@ -2,9 +2,9 @@
 
 ⭐ 1,008 · TypeScript · Apache-2.0 · 推送 2026-12-29 · [GitHub](https://github.com/waw666waw666/RegisterHub) · [官网](https://waw666waw666.github.io/registerhub-demo/) · 个人维护 · 中文 README
 
-**账号自动化注册工作台：可视化面板+AI Agent 写适配器**
+**账号注册自动化框架：AI Agent 自动为各站点编写并运行注册适配器**
 
-纯 Python 标准库驱动的账号生命周期自动化框架，零 Docker、零 Node.js。提供本地 Web 工作台（默认端口 18886）、内置加密邮箱池与代理池、OpenCV 滑块求解与真机过盾取票流程。内置流式 AI Agent 支持 OpenAI/Anthropic/Gemini 原生 REST 协议，通过 29 项工具完成探测、写适配器、试跑与验活闭环；也可配合外部 AI IDE 按 AGENTS.md 规范生成适配器。主仓库零商业站点硬编码，附带 demo 离线靶场，另有 6 个独立实战派生仓库与 AutoRegister Pro 商业版。
+基于 Python 标准库与 Playwright 的账号生命周期自动化框架，提供零 Docker 的 Web 工作台（Studio）与 CLI。内置流式 AI Agent：用户粘贴目标注册 URL 后，Agent 按计划拆解、协议探测/HAR 分析、AST 校验写适配器、单线程实跑与核验的链路闭环生成 `sites/<name>.py`。配套内置加密邮箱池（Outlook OAuth2/iCloud/IMAP）与代理池（静态/住宅/API 提取）、OpenCV 滑块求解，以及 AGENTS.md/CLAUDE.md 供外部 AI IDE 配置环境。主仓库零商业站点硬编码，Apache 2.0 协议，另有商业版 Pro 提供并发调度与打码 API 集成。
 
 ## 筛选速览
 
@@ -20,17 +20,17 @@
 
 ## 能力要点
 
-- 零依赖 Web 工作台与 CLI 双入口，离线 demo 靶场可自测
-- 内置流式 AI Agent：29 项工具、HAR 录制分析、AST 校验写适配器与步级回滚
-- 内置 DPAPI 加密邮箱池（Outlook OAuth2/iCloud/IMAP）与代理池含出口 IP 打分
-- Turnstile/reCAPTCHA 真机取票后切回纯协议提交的混合流程
+- 内置 29 项工具的流式 AI Agent，支持 OpenAI/Anthropic/Gemini 原生 REST 四协议与多模态识图
+- 内置加密邮箱池（Outlook OAuth2/iCloud/IMAP）与代理池（含出口 IP 纯净度打分）
+- 纯 Python 标准库驱动，零 Docker/Node.js，Web 工作台一键启动
+- 配套 6 个独立开源实战派生仓库与离线靶场 demo
 
 ## 适用场景
 
-- 在授权环境下批量测试注册表单的自动化流程
-- 用 AI Agent 辅助为新站点编写并验收适配器
-- 统一管理注册用的邮箱池与代理池并测活打分
-- 对注册批次做耗时与成号率的体检统计
+- 在授权环境下为测试站点自动生成注册流程适配器
+- 统一管理注册用邮箱池与代理池并测活打分
+- 用 AI IDE 一句话完成环境探测、写站与验收
+- 通过 Web 看板追踪 LLM Token 消耗与调用日志
 
 ## 场景标签
 
@@ -38,9 +38,9 @@
 
 ## 证据(README 行号)
 
-> L3:  零依赖可视化 Web 工作台 · 全自主流式 AI Agent · 工业级账号自动化注册框架
-> L47: 传统自动化脚本往往只有命令行黑框、硬绑死单个网站、或者强依赖一整套 Docker / 第三方收费打码接码平台。**RegisterHub 开源社区版** 把整套生产级工作台做成**零 Docker、零 Node.js、纯 Pyth
-> L54: - **真能自主跑通新站的内置流式 AI Agent**：
+> L4:  A zero-dependency Studio workbench, autonomous streaming AI Agent, and deterministic automation framework for unive
+> L62: - **真能自主跑通新站的内置流式 AI Agent**：
+> L164: 主仓库保持 **100% 纯净（零商业站点硬编码）**，开箱自带 `demo`（离线 Base64 靶场）、`automation_exercise`（公开多步测试靶场）和 `_template` 标准模板。
 
 ## 星数曲线
 
@@ -56,4 +56,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-26 · 置信度 high · 依据 README sha `28b21cd0f339` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-30 · 置信度 high · 依据 README sha `b60f1be8c200` · [字段定义](../../DATASET.md)*

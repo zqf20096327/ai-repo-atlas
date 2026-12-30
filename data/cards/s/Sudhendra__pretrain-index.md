@@ -2,16 +2,16 @@
 
 ⭐ 1,841 · TypeScript · MIT · 推送 2026-12-28 · [GitHub](https://github.com/Sudhendra/pretrain-index) · [官网](https://pretrainindex.org) · 个人维护
 
-**面向 agent 的预训练技术知识库与轻量图（360 条规格）**
+**给研究者/工程师的基础模型预训练技术知识库与图谱**
 
-Markdown 优先的基础模型预训练技术索引与轻量图：收录 360 条技术规格、1,480 条类型化边、25 个前沿实验室档案、39 条端到端配方与 1,121 条经活体验证的一手来源，覆盖 8 大支柱、9 种模态与各规模区间。通过 SQLite FTS5 提供静态 JSON/JSONL、REST API、Scalar 文档、本地 CLI 及 stdio/远程 HTTP 双模式 MCP server（15 个只读工具）。声明分 T1–T5 证据等级，所有条目强制标注 source_url 与 locator。需 Node.js 22.12+，可部署至 Cloudflare Pages/Workers。面向从事预训练研究与工程实践者及 AI agent 检索使用。
+以 Markdown 为核心的基础模型预训练技术索引与轻量图谱，收录约 360 个技术条目、1,480 条类型化图边、25 个前沿实验室档案与 39 个端到端训练配方，覆盖 8 大支柱、9 种模态和从 <500M 到 100B+ 的规模区间。每条观察强制要求 source_url 与 locator，并按 T1–T5 认知层级区分证据强度；YAML 边表编译为 SQLite/ggraph.json 供冲突检查与谱系追溯。提供 REST API、Scalar 文档、CLI、MCP server（stdio 与远程 HTTP）与静态部署到 Cloudflare Pages。需 Node.js 22.12+，知识库内容为 CC0 1.0，软件贡献为 MIT。
 
 ## 筛选速览
 
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-knowledge` | 知识聚合/清单类 |
-| 许可风险 | `none` | MIT |
+| 许可风险 | `permissive` | MIT |
 | 部署形态 | `library` | 以包/库形式分发 |
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |
@@ -20,26 +20,26 @@ Markdown 优先的基础模型预训练技术索引与轻量图：收录 360 条
 
 ## 能力要点
 
-- 360 条技术规格全部引用可验证一手文献，观察值经 schema 强制溯源
-- T1–T5 证据等级区分复现消融与从业者经验
-- MCP server 提供 15 个只读工具，支持 stdio 与远程 Streamable HTTP
-- 四类 YAML 边表编译为 SQLite + graph.json，支持栈冲突检查与谱系追踪
+- 360 个技术条目均引用可验证一手来源（arXiv/DOI/开源代码库），共 1,121 条经在线验证的出处
+- T1–T5 证据分级区分受控消融、生产采用、经验之谈与未验证假设
+- MCP server 暴露 15 个只读工具（搜索/推荐/栈冲突检查/谱系追溯/症状诊断等）
+- 编译为单文件 edge bundle（约 506 KB gzipped），静态部署无外部数据库延迟
 
 ## 适用场景
 
-- 检索某模态/规模区间下可用的预训练技术及其消融证据
-- 让 MCP 客户端查询技术栈冲突与谱系
-- 排查训练症状（如 loss spike）时查诊断 playbook
-- 查阅各前沿实验室的加速器集群与互连拓扑资料
+- 为预训练实验前查找某技术在不同规模区间的适用性与已知冲突
+- 通过 MCP 让 AI agent 检索技术规格、诊断训练症状（如 loss spike）
+- 按实验室档案了解加速器集群与互连拓扑的公开信息
+- 引用 Zenodo DOI 作为可归档的技术综述资料源
 
 ## 场景标签
 
-`科研工具` `知识图谱` · 领域:知识与检索
+`知识图谱` `科研工具` · 领域:知识与检索
 
 ## 证据(README 行号)
 
 > L7: A Markdown-first, agent-optimized index and lite-graph of foundation model pre-training techniques—from classic foun
-> L26: - **Primary sources only:** Every technique (`360/360`), frontier lab dossier (`25/25`), and composed recipe cites 
+> L11: - **360** primary-source pre-training technique specs (clean-room prose, code-vs-paper gotchas, knobs, 100-step smo
 > L38: - **Agent-native speed:** Static `/api/v1/manifest.json`, `/api/v1/index.jsonl`, `/api/v1/graph.json`, `/llms.txt`,
 
 ## 星数曲线
@@ -56,4 +56,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-24 · 置信度 high · 依据 README sha `52e5d7ab6824` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-30 · 置信度 high · 依据 README sha `2c801d76ce33` · [字段定义](../../DATASET.md)*

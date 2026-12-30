@@ -2,9 +2,9 @@
 
 ⭐ 471 · Rust · MIT · 推送 2026-12-29 · [GitHub](https://github.com/bigfish1913/pi-rust) · [官网](https://rpi.bigfisharc.cn/) · 个人维护 · 中文 README
 
-**Rust 库优先的 coding-agent 运行时与终端 CLI，可嵌入或独立运行**
+**Rust 编写的编码 agent 运行时库与终端 CLI，可嵌入或直接运行**
 
-库优先的 Rust coding-agent 运行时，附带基于其上的终端 agent：11 个可组合 crate 覆盖 provider 适配器、崩溃可恢复的 agent 循环、可复用运行时、终端 UI 与稳定插件 ABI，同一实现可作嵌入式 SDK 或独立 `rpi` 命令使用。起源于 Pi TypeScript SDK 的 Rust 重写。会话以 JSONL 持久化并在崩溃后从最后提交帧恢复；支持 OpenAI/Anthropic 兼容网关的 models.json 配置与 per-model compat 标志；提供离线 faux provider 供无密钥演示与测试。内置 TUI 已宣布停止更新并将在未来版本移除。
+rpi 是一个 Rust 实现的 library-first 编码 agent 运行时，附带基于其上的终端 agent。由 11 个可组合 crate 组成，覆盖 provider 适配器、可崩溃恢复的 agent 循环、可复用运行时、终端 UI 与稳定插件 ABI；同一实现可作嵌入式 SDK 或独立 rpi 命令使用。项目起自对 Pi TypeScript SDK 的 Rust 重实现，提供 Web 服务器模式、宿主进程模式与 JSONL 持久会话（崩溃后从最近提交帧恢复）。安装途径含预编译脚本、npm、crates.io、Homebrew/Scoop 及源码构建。
 
 ## 筛选速览
 
@@ -20,16 +20,17 @@
 
 ## 能力要点
 
-- 11 个可组合 crate，库与 CLI 共享同一实现
-- 会话 JSONL 持久化，崩溃后从最后提交帧恢复
-- 支持 OpenAI/Anthropic 兼容网关与 per-model compat 标志
-- 稳定插件 ABI，工具/provider 可扩展每个会话
+- 11 个 crate 组成的库优先架构，含稳定插件 ABI，可作嵌入式 SDK 或 CLI
+- JSONL 持久会话，崩溃后从最近提交帧恢复，非重放整轮
+- 支持 OpenAI 兼容网关与 Anthropic 兼容网关，models.json 自定义 provider
+- 离线 faux provider 支持无 API key、无网络的确定性 agent 循环测试
 
 ## 适用场景
 
-- 在终端以 TUI 或 console 方式对项目运行 coding agent
-- 在自己的 Rust 进程中嵌入 agent 循环
-- 编写加载进全局 rpi 的工具或 provider 插件
+- 在终端中运行编码 agent 读取项目、执行读写工具调用
+- 在自己的 Rust 进程内嵌入 agent 循环与工具
+- 编写插件或自定义 provider 扩展每个 rpi 会话
+- 通过自定义网关接入自有模型端点
 
 ## 场景标签
 
@@ -37,9 +38,9 @@
 
 ## 证据(README 行号)
 
-> L17: `rpi` is a library-first coding-agent runtime written in Rust, plus a terminal
-> L18: agent built on top of it. Eleven composable crates span provider adapters, a
-> L20: stable plugin ABI — so the same code works as an embedded SDK or as a ready-to-run
+> L18: `rpi` is a library-first coding-agent runtime written in Rust, plus a terminal
+> L21: stable plugin ABI — so the same code works as an embedded SDK or as a ready-to-run
+> L284: Build an agent against a deterministic in-process provider — no API key, no
 
 ## 星数曲线
 
@@ -55,4 +56,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-28 · 置信度 high · 依据 README sha `4bf12220957a` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-30 · 置信度 high · 依据 README sha `e40741b1d04a` · [字段定义](../../DATASET.md)*

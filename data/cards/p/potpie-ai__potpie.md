@@ -2,9 +2,9 @@
 
 ⭐ 5,823 · Python · Apache-2.0 · 推送 2026-12-29 · [GitHub](https://github.com/potpie-ai/potpie) · [官网](https://potpie.ai) · 组织维护
 
-**为开发者提供本地代码上下文图的 CLI，供编码 agent 读写**
+**为编码 Agent 提供本地项目上下文图的 CLI**
 
-Potpie 是一个本地运行的 CLI：为每个项目在机器上维护一张上下文图（context graph），将代码与决策、历史修复、负责人、约定等事实关联，每条事实保留来源引用。安装时通过 setup 向导创建 `~/.potpie` 目录、内置图数据库与本地守护进程，并为编码 agent 安装 skills，使 Claude Code、Codex、Cursor、OpenCode 在任务前读取图、任务后记录所学。提供图浏览器 UI、resolve/search/record 等命令，以及 GitHub、Linear、Jira、Confluence 集成；本地使用无需账号，团队共享需配置托管主机。
+Potpie 是一个本地 CLI，为每个项目存储上下文图（context graph），把代码与其背后的决策、历史修复、负责人和约定链接起来，每条事实保留来源引用。工作流：运行 setup 选择编码 Agent（claude/codex/cursor/opencode），自动下载嵌入模型、启动守护进程、注册仓库并安装对应 skills；Agent 在任务前读取图、任务后记录所学。架构为两个原生程序（无需 Python），图存储在 ~/.potpie 下的 LMDB，本地使用无需账号，可通过托管主机共享图。
 
 ## 筛选速览
 
@@ -12,25 +12,24 @@ Potpie 是一个本地运行的 CLI：为每个项目在机器上维护一张上
 |---|---|---|
 | AI 角色 | `ai-ecosystem` | LLM/agent 周边工具 |
 | 许可风险 | `permissive` | Apache-2.0 |
-| 部署形态 | `library` | 以包/库形式分发 |
-| 模型依赖 | locked-api |  |
+| 部署形态 | `None` |  |
+| 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |
 | 安装摩擦 | `low` | 无编译、无系统依赖或容器化 |
 | 成熟度 | — | 结构信号不足 |
 
 ## 能力要点
 
-- 为每个项目在本地存储上下文图，事实条目带来源引用
-- 为 Claude Code、Codex、Cursor、OpenCode 安装 skills 并自动读写图
-- 提供 `potpie ui` 图浏览器与 resolve/search/record 等命令
-- 支持 GitHub、Linear、Jira、Confluence 集成，agent 可读取其数据
+- 本地上下文图：代码关联决策、修复历史、负责人与约定，每条事实带来源引用
+- 一条 setup 命令为 Claude Code/Codex/Cursor/OpenCode 安装 skills 并启动本地守护进程
+- graph explorer UI 浏览项目实体与链接，支持图快照导入导出
+- 集成 GitHub/Linear/Jira/Confluence 作为 Agent 可读的事实来源
 
 ## 适用场景
 
-- 让编码 agent 在动工前获取仓库决策、修复历史与约定
-- 沉淀项目知识供团队与 agent 后续任务复用
-- 浏览项目实体之间的关系图
-- 通过 agent 记录开发过程中的决策与偏好
+- 让编码 Agent 在动手前了解仓库的历史决策与约定
+- 团队共享项目知识图供多个 Agent 与成员读取
+- 记录并检索开发过程中的决定与修复经验
 
 ## 场景标签
 
@@ -39,8 +38,8 @@ Potpie 是一个本地运行的 CLI：为每个项目在机器上维护一张上
 ## 证据(README 行号)
 
 > L11: Potpie is a CLI that stores a context graph for each project on your machine. The graph links code to the decisions
-> L31: The wizard creates the Potpie home directory (`~/.potpie`), provisions the local graph database, and starts the dae
-> L103: ## Architecture
+> L37: Setup creates the Potpie home directory (`~/.potpie`), downloads the embedding model, and starts the daemon. It the
+> L107: People and coding agents use the same `potpie` commands. The CLI sends graph reads and writes to the local daemon 
 
 ## 星数曲线
 
@@ -56,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-16 · 置信度 high · 依据 README sha `813595845ecb` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-30 · 置信度 high · 依据 README sha `2615e0f09c1b` · [字段定义](../../DATASET.md)*

@@ -2,9 +2,9 @@
 
 ⭐ 88,716 · Python · MIT · 推送 2026-12-29 · [GitHub](https://github.com/mvanhorn/last30days-skill) · 个人维护
 
-**给 AI agent 用的社媒搜索技能：聚合 20+ 平台近 30 天舆情**
+**给 AI agent 用的社媒聚合搜索技能，生成近30天主题简报**
 
-以 Claude Code 插件 / Agent Skills 形式分发的搜索技能：对 Reddit、X、YouTube、TikTok、HN、Polymarket、GitHub 等 20+ 来源并行检索，按点赞、观看、押注赔率等真实互动数据打分，由 AI agent 汇总成一份简报。零配置即可用 Reddit/HN/Polymarket/GitHub，运行一次的设置向导解锁 X、YouTube、TikTok 等需凭证的来源；部分来源（arXiv、Techmeme 等）依赖对应 CLI 工具在 PATH 上。支持发现模式输出 5-10 个趋势话题。
+以 agent skill 形式分发的社交搜索工具：并行检索 Reddit、X、YouTube、TikTok、HN、Polymarket 等 15+ 平台，按互动数据（点赞、浏览、赔率）打分，再由 AI agent 综合为一份主题简报。零配置可用 Reddit/HN/Polymarket/GitHub，其余来源通过设置向导或 bring-your-own API key 解锁；部分来源依赖本地 CLI 工具或浏览器会话。可通过 Claude Code 插件市场或 npx skills 安装到 50+ agent 宿主。
 
 ## 筛选速览
 
@@ -20,26 +20,26 @@
 
 ## 能力要点
 
-- 并行搜索 20+ 社交与资讯来源，按真实互动数据打分排序
-- 零配置可用 Reddit、HN、Polymarket、GitHub、专利与招聘页
-- AI agent judge 将多源结果合成为单一简报
-- 支持小红书、掘金、V2EX、B站、抖音、微博、知乎等中文来源
+- 并行检索 20+ 信息源并按真实互动数据打分
+- AI agent judge 将多平台结果综合为单一简报
+- 支持 Claude Code 插件市场安装及 npx skills 适配 50+ 宿主
+- 含小红书/掘金/V2EX/B站/微博/知乎等中文来源的可选接入
 
 ## 适用场景
 
-- 见面前调研某人近 30 天的动态与言论
-- 公司调研：看其在建什么、招什么人、股价与专利动向
-- 发现即将爆发的 AI 话题并产出内容角度
+- 见面前调研某人近 30 天的动态与社区评价
+- 了解一家公司正在做什么（招聘、专利、股价）
+- 跟进 AI 社区最近讨论的实践与工具
 
 ## 场景标签
 
-`网页抓取` · 领域:效率与自动化
+`科研工具` · 领域:学习与行业
 
 ## 证据(README 行号)
 
-> L22: **The #1 agentic social search engine — scored by upvotes, likes, views, and real money, not editors.**
-> L42: Reddit upvotes. X likes. YouTube transcripts. TikTok engagement. Polymarket odds backed by real money and insider i
-> L40: Zero config. Reddit, HN, Polymarket, and GitHub work immediately, and so do patent filings and careers pages when y
+> L25: **The #1 agentic social search engine — scored by upvotes, likes, views, and real money, not editors.**
+> L45: Reddit upvotes. X likes. YouTube transcripts. TikTok engagement. Polymarket odds backed by real money and insider i
+> L37: npx skills add mvanhorn/last30days-skill -g
 
 ## 星数曲线
 
@@ -55,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-20 · 置信度 high · 依据 README sha `be6ff221f1a0` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-30 · 置信度 high · 依据 README sha `715974c60235` · [字段定义](../../DATASET.md)*

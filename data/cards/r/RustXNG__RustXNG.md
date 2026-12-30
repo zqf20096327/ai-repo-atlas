@@ -2,9 +2,9 @@
 
 ⭐ 1,772 · Rust · AGPL-3.0 · 推送 2026-12-29 · [GitHub](https://github.com/RustXNG/RustXNG) · [官网](https://xng.sahen.site/) · 个人维护
 
-**为 AI agent 提供自托管元搜索与网页抓取的 Rust 服务器**
+**基于 SearXNG 设计的自托管元搜索服务器，为 AI agent 提供搜索与网页抓取**
 
-基于 SearXNG 设计的 Rust 单二进制自托管元搜索服务器，提供 HTTP API、Web UI 与 MCP 三种接口。无需 API key 与外部索引即可运行（standard 档聚合 45 个免 key 来源；clean 档仅用本地索引，不发起外部搜索）。核心端点包括 /search（JSON/CSV/RSS/HTML）、/scrape（Markdown/链接/记录提取）、/research（多阶段检索，SSE/NDJSON 流式输出）。暴露 4 个只读 MCP 工具，支持 token 预算限制、重定向校验与 robots.txt 遵循。提供 Python/TypeScript SDK 与 Docker 镜像。
+用 Rust 实现的自托管元搜索与网页抽取服务器，单二进制内含 HTTP API、Web UI 与 MCP 服务。提供 /search（JSON/CSV/RSS/HTML 合并结果）、/scrape（Markdown 抓取）、/crawl、/extract 与多阶段 /research 端点，向外暴露 search、read_page、scrape_page、research 四个只读 MCP 工具。默认无需 API key 与外部索引，可选 BYOK 接入 Exa、Perplexity、Tavily 等付费搜索 API；抓取遵循 robots.txt 并校验重定向避免访问内网地址。安装支持 Release 二进制、Cargo 与 Docker；PDF 抽取依赖 Poppler，JS 渲染需可选 Firefox 渲染器。
 
 ## 筛选速览
 
@@ -20,27 +20,27 @@
 
 ## 能力要点
 
-- 单二进制集成 HTTP API、Web UI 与 MCP，无需 API key 或外部索引
-- 4 个只读 MCP 工具（search/read_page/scrape_page/research）
-- 三种来源 profile：standard/clean/full，clean 档零外部搜索请求
-- 内置 token 预算控制、非公网 IP 校验与 robots.txt 遵循
+- 单二进制提供 HTTP API、Web UI 与 MCP（Stdio 与 Streamable HTTP）
+- 四个只读 MCP 工具：search、read_page、scrape_page、research
+- 默认无 API key 运行，可选 BYOK 接入 Exa/Perplexity/Tavily 等搜索 API
+- 抓取遵循 robots.txt 并对重定向做非公网 IP 校验
 
 ## 适用场景
 
-- 为 AI agent 提供自托管的搜索与网页内容 grounding
-- 通过 MCP 给 Claude 等 agent 客户端接入搜索工具
-- 离线环境下用本地索引做检索增强（RAG）
-- 批量抓取网页并提取 Markdown/结构化记录
+- 给本地 AI agent 或 MCP 客户端提供搜索与网页读取工具
+- 为 RAG 流程抓取并抽取网页正文（Markdown/records）
+- 自托管隐私搜索，不向外部搜索服务发送请求（clean 档位）
 
 ## 场景标签
 
-`网页抓取` `RAG` `语义搜索` · 领域:效率与自动化
+`网页抓取` `RAG` · 领域:效率与自动化
 
 ## 证据(README 行号)
 
 > L3:  Self-hosted metasearch and web extraction server in Rust. HTTP API, web UI, and MCP in one binary.
-> L99: ## MCP
-> L110: Four read-only tools are exposed:
+> L111: ## MCP
+> L122: Four read-only tools are exposed:
+> L177: - **Default (`rustxng`)**: Shipped web engines, specialist developer/academic/reference APIs, built-in documentati
 
 ## 星数曲线
 
@@ -56,4 +56,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-27 · 置信度 high · 依据 README sha `cf07249450e4` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-30 · 置信度 high · 依据 README sha `37b55f90fb4f` · [字段定义](../../DATASET.md)*

@@ -1,10 +1,10 @@
 # DevDock-AI/claude-unlimited
 
-⭐ 443 · Python · MIT · 推送 2026-12-29 · [GitHub](https://github.com/DevDock-AI/claude-unlimited) · [官网](https://github.com/DevDock-AI/claude-unlimited#readme) · 组织维护
+⭐ 443 · Python · MIT · 推送 2026-12-29 · [GitHub](https://github.com/DevDock-AI/claude-unlimited) · [官网](https://github.com/DevDock-AI/claude-unlimited#readme) · 个人维护
 
-**在 Claude Code 内轮换多个订阅与 API key 的本地代理仪表盘**
+**Claude Code CLI 订阅/API 密钥池化轮换工具**
 
-本地运行的代理与账户池工具：将 Claude Pro/Max/Ultra、ChatGPT/Codex、Grok 订阅及 Anthropic/Gemini API key 汇成一个池，在请求间隙自动切换账户，使 Claude Code 会话不中断。请求被翻译为 Anthropic API 形状，支持模型映射、按模型限额、用量统计与成本追踪仪表盘。凭据存于 OS keystore，无遥测与云组件；安装脚本要求 Python 3.10+、git 与 claude CLI，主要在 macOS 上开发测试，Windows/Linux 为尽力支持。
+本地运行的代理与仪表盘：将 Claude Pro/Max/Ultra、ChatGPT/Codex、Grok 订阅及 Anthropic/Gemini API 密钥汇成供应池，接入 Claude Code CLI；账户达到用量上限后在请求间自动切换，无需中断会话。通过将其他模型响应转换为 Anthropic API 形状实现路由，带用量统计、成本追踪、HUD 与活动日志。凭据存于系统密钥环，100% 本地无云端组件。macOS 测试最充分，Windows/Linux 为尽力支持。
 
 ## 筛选速览
 
@@ -20,16 +20,16 @@
 
 ## 能力要点
 
-- 订阅与 API key 混合池，请求间无缝轮换，会话上下文不变
-- Codex/Grok/Gemini 账户被翻译为 Anthropic API 形状，含流式输出
-- 本地仪表盘：用量条、成本追踪、按项目归属、活动日志
-- 凭据存于 Keychain/Secret Service/DPAPI，支持加密导出导入
+- 多订阅与 API 密钥混合池化，达到限额后在请求间自动切换
+- Codex/Grok/Gemini 账户响应转换为 Anthropic API 形状，Claude Code 无感知
+- 100% 本地：无遥测、无云端组件，凭据存 OS 密钥环
+- 本地仪表盘：实时用量、成本追踪、按项目归属与活动日志
 
 ## 适用场景
 
-- 多账户轮换避免 Claude Code 会话因用量上限中断
-- 用 ChatGPT/Codex 或 Grok 订阅驱动 Claude Code
-- 本地追踪各账户、各项目的 token 消耗与成本
+- 多个 Claude 订阅轮换，避免会话因用量限额中断
+- 在 Claude Code 中使用 ChatGPT/Codex 账户的额度
+- 本地仪表盘查看各账户用量与成本
 
 ## 场景标签
 
@@ -37,9 +37,10 @@
 
 ## 证据(README 行号)
 
-> L5: Claude Unlimited pools your Claude (Pro · Max · Ultra), ChatGPT/Codex and Grok subscriptions, plus
-> L58: |🔄|**Seamless rotation** — the handover happens between requests. Your session never breaks, never prompts, never r
-> L83:    claude  (or any Anthropic-API client)
+> L6: Anthropic and Gemini API keys, into one continuous supply for Claude Code. When an account runs dry, the next one ta
+> L60: ||**Claude Code, powered by GPT** — a Codex account is translated to and from the Anthropic API shape, with real to
+> L89: **The rotation is invisible to Claude Code.** It sends one request, gets one answer. It is
+> L99: - **No account. No sign-up. No cloud component.** There is no Claude Unlimited server. It
 
 ## 星数曲线
 
@@ -55,4 +56,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-25 · 置信度 high · 依据 README sha `d846326f8713` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-30 · 置信度 mid · 依据 README sha `4682d1ae8b75` · [字段定义](../../DATASET.md)*

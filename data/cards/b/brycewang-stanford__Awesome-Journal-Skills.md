@@ -2,9 +2,9 @@
 
 ⭐ 1,666 · Stata · MIT · 推送 2026-12-29 · [GitHub](https://github.com/brycewang-stanford/Awesome-Journal-Skills) · [官网](https://brycewang-stanford.github.io/Awesome-Journal-Skills/) · 组织维护 · 中文 README
 
-**面向科研作者的按刊定制投稿前检查与审稿模拟技能包索引**
+**740 本期刊与会议的投稿 Skill 清单，供 AI Agent 调用**
 
-由 Stanford REAP 团队维护的期刊技能包聚合仓库：为 758 本期刊与会议提供 303 个 pack、4202 个 skill，覆盖选题、识别策略、表格规范、复制包准备与审稿回复等环节。通过 Claude Code 的 plugin marketplace 命令安装，附带确定性预检脚本（python3 tools/preflight.py）检查篇幅、匿名、引用对应等；选刊路由由 tools/match_venues.py 完成，公开了 1739 篇论文 gold set 上的 recall@10 评测结果。深度包含 9-13 个 skill，广度合集为每刊一个轻量 skill 加 router。
+按期刊与会议逐一编写投稿 Skill 的聚合仓库，覆盖 740 本刊/会，其中 293 本提供约含 12 个 skill 的完整流程包（选题、识别、写作、投稿、回复审稿），447 本提供单页指南。用户先安装 Claude Code，再通过 plugin 命令添加仓库并安装对应刊的 skill；另含跨刊工具包做选刊匹配与投稿前检查。实证跑数环节调用同团队的 StatsPAI 库。费用、篇幅等规则提醒以期刊官网为准。
 
 ## 筛选速览
 
@@ -12,7 +12,7 @@
 |---|---|---|
 | AI 角色 | `ai-knowledge` | 知识聚合/清单类 |
 | 许可风险 | `permissive` | MIT |
-| 部署形态 | `None` |  |
+| 部署形态 | `library` | 以包/库形式分发 |
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |
 | 安装摩擦 | `low` | 无编译、无系统依赖或容器化 |
@@ -20,16 +20,17 @@
 
 ## 能力要点
 
-- 覆盖 758 个期刊/会议 venue、303 个 pack、4202 个 skill，按 11 个学科板块组织
-- 确定性预检脚本检查篇幅、匿名、声明、引用对应、图表与残留问题
-- 选刊路由工具按 reach/match/safe 三档输出投稿阶梯并公开评测结果
-- 通过 /plugin marketplace add 一条命令添加为插件源
+- 740 本期刊与会议各有独立投稿 Skill，293 本含完整流程包
+- 跨刊工具包支持按标题摘要排出冲刺/匹配/保底三档选刊
+- 投稿前检查支持 .tex/.md/.docx/.pdf，完整流程包按该刊规则核对
+- README 附选刊与检查的自测结果表及核验来源
 
 ## 适用场景
 
-- 投稿前按目标期刊规则逐项检查稿件的格式与合规问题
-- 模拟目标期刊的审稿意见并打磨回复信
-- 根据标题和摘要从索引中筛选候选投稿期刊顺序
+- 投稿前让 Agent 评估稿件离目标期刊发表标准的差距
+- 不确定投哪本刊时，用摘要获取三档选刊与改投顺序
+- 按目标期刊规则做篇幅、匿名、引用等投稿前检查
+- 起草逐条回复审稿意见
 
 ## 场景标签
 
@@ -37,8 +38,8 @@
 
 ## 证据(README 行号)
 
-> L3:  Awesome Journal Skills (AJS)：4202 个 Agent Skill、303 个 Pack、758 个期刊与会议 venue
-> L302: 按**期刊与会议**组织的 Agent Skill 包索引——每个 skill 覆盖论文生命周期的一个环节：选题、定位核心进展、识别策略、表格与图件规范、复制包 / 数据可得性准备、投稿与修改回复。收录范围横跨以下 **11 个
+> L3:  Awesome Journal Skills：740 本期刊与会议，每一本都有自己的投稿 Skill
+> L15: 不同期刊看重的东西不一样：AER 常卡在识别策略，《管理世界》常卡在制度背景，《经济研究》常卡在理论贡献。这个仓库为每一本刊、每一个会单独写了投稿 Skill，供 Claude Code 等 AI Agent 调用。
 
 ## 星数曲线
 
@@ -54,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-27 · 置信度 high · 依据 README sha `0697f4a926e1` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-30 · 置信度 mid · 依据 README sha `2e08021a5f8b` · [字段定义](../../DATASET.md)*

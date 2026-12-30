@@ -2,9 +2,9 @@
 
 ⭐ 800 · C++ · LGPL-2.1 · 推送 2026-12-28 · [GitHub](https://github.com/nnstreamer/nnstreamer) · [官网](https://nnstreamer.ai) · 组织维护
 
-**为 GStreamer 开发者与神经网络开发者提供的神经网络流处理插件集**
+**GStreamer 插件集：让开发者用流管线运行神经网络模型**
 
-NNStreamer 是一组 GStreamer 插件，使 GStreamer 开发者可在流管道中接入神经网络模型，神经网络开发者可用流管道方式管理模型与过滤器。机制上把神经网络模型作为媒体过滤器/转换器，支持单管道多模型组合、多源多路径多模态流。官方发布覆盖 Tizen、Ubuntu、Android、Yocto、macOS，提供 C/C# API，并通过子插件接入多种硬件加速与推理运行时。
+NNStreamer 是一组 GStreamer 插件，让 GStreamer 开发者把神经网络模型作为普通媒体过滤器/转换节点接入流管线，让神经网络开发者方便地管理媒体流管线与过滤器；支持单管线中的多模型组合与多源多路径流。官方为 Tizen/Ubuntu/Android/Yocto/macOS 提供发布包与 CI 构建，提供 C/C#（官方）与 Java（Android）API，并通过多种子插件接入硬件加速。README 注明部分组件仍在设计阶段。
 
 ## 筛选速览
 
@@ -13,33 +13,33 @@ NNStreamer 是一组 GStreamer 插件，使 GStreamer 开发者可在流管道�
 | AI 角色 | `ai-ecosystem` | LLM/agent 周边工具 |
 | 许可风险 | `viral` | LGPL-2.1 |
 | 部署形态 | `None` |  |
-| 模型依赖 | — | README 未给出锁定关系 |
+| 模型依赖 | local-ok | 支持本地模型 |
 | 硬件要求 | — | 无带数字的原话,不猜 |
 | 安装摩擦 | `low` | 无编译、无系统依赖或容器化 |
 | 成熟度 | `idea` | |
 
 ## 能力要点
 
-- 神经网络模型可作为 GStreamer 媒体过滤器使用
-- 单管道组合多个模型，多源多路径多模态流
-- 提供 TensorRT/Edge-TPU/SNPE/QNN/ARMNN 等加速子插件
-- 覆盖 Tizen/Ubuntu/Android/Yocto/macOS 多平台发布
+- 将神经网络模型作为 GStreamer 媒体过滤器使用，支持多模型组合与多模态管线
+- Tizen/Ubuntu/Android/Yocto/macOS 多平台官方发布包与 CI 构建
+- 硬件加速子插件：TensorRT/Edge-TPU/OpenVINO/SNPE/QNN/ARMNN/Hailo 等
+- 提供 C/C#（官方）与 Java（Android）API，Android 交付 nnstreamer.aar
 
 ## 适用场景
 
-- 在媒体流管道中嵌入图像分类/姿态估计/目标检测模型
-- 构建设备端多模型组合的智能媒体处理管道
-- 在 Movidius/Edge-TPU/TensorRT 等硬件上运行神经网络流管道
+- 在 GStreamer 多媒体流管线中嵌入神经网络推理节点
+- 在 Tizen、嵌入式与 IoT 设备上部署流式 AI 应用
+- 以摄像头等多源流为输入构建姿态估计、图像分类、目标检测等示例应用
 
 ## 场景标签
 
-`目标检测` · 领域:感知与多模态
+`图像视频处理` · 领域:感知与多模态
 
 ## 证据(README 行号)
 
 > L14: NNStreamer is a set of Gstreamer plugins that allow
-> L15: Gstreamer developers to adopt neural network models easily and efficiently and
-> L47: - Provide neural network framework connectivities (e.g., tensorflow, caffe) for gstreamer streams.
+> L48: - Provide neural network framework connectivities (e.g., tensorflow, caffe) for gstreamer streams.
+> L127: Although a framework may accelerate transparently as Tensorflow-GPU does, nnstreamer provides various hardware acc
 
 ## 星数曲线
 
@@ -55,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-06 · 置信度 high · 依据 README sha `ab62d0a06a2a` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-30 · 置信度 high · 依据 README sha `bbd21eff0566` · [字段定义](../../DATASET.md)*

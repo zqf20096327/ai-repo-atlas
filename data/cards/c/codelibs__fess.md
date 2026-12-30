@@ -2,9 +2,9 @@
 
 ⭐ 1,172 · Java · Apache-2.0 · 推送 2026-12-29 · [GitHub](https://github.com/codelibs/fess) · [官网](https://fess.codelibs.org) · 组织维护
 
-**自托管企业搜索服务器：爬取多源数据，提供全文/语义搜索与 RAG 问答**
+**自托管企业搜索服务器：抓取多源内容并提供网页/REST 检索**
 
-基于 OpenSearch 构建的开源自托管搜索服务器，通过内置爬虫采集网站、文件系统（本地/SMB/FTP）、数据库与 SaaS 数据源，支持 Office/PDF 等多格式解析与 20+ 语言。检索通过 Web UI 与 REST API 交付，含分面、排序、建议与基于角色/权限的结果过滤。AI 功能（基于检索结果的 RAG 聊天回答、语义向量搜索）为实验性且默认关闭，需另行配置 LLM 提供商。提供 Docker、ZIP/RPM/DEB 包安装，需 Java 21 与独立部署的 OpenSearch。
+基于 OpenSearch 构建的开源自托管搜索服务器，内置爬虫采集网页、文件系统（本地/SMB/FTP）及通过数据存储插件接入数据库、云存储与 SaaS 应用，支持 Office/PDF 等多种文档格式，提供浏览器管理界面、REST API、基于角色权限的结果过滤、LDAP 与多种单点登录、20+ 语言的界面与分析。AI 功能（RAG 聊天式搜索、语义/向量搜索）为实验性且默认关闭，需通过插件配置 LLM 提供商。任何有 Java 运行时的平台可安装运行。
 
 ## 筛选速览
 
@@ -20,27 +20,26 @@
 
 ## 能力要点
 
-- 内置爬虫覆盖网站、文件系统、数据库、云存储与 18+ 种数据源插件
-- REST API 与浏览器管理 UI，配置无需 OpenSearch 基础知识
-- AI 搜索模式：基于搜索结果的 RAG 聊天回答（实验性，默认关闭）
-- MCP server 插件供 AI agent 调用，支持 20+ 语言
+- 内置爬虫采集网页、文件系统与数据库/云/SaaS 等数据源
+- 浏览器管理界面与 REST API，无需 OpenSearch 前置知识
+- 角色权限过滤、LDAP 与 OpenID Connect/SAML 等单点登录
+- 实验性 AI 功能：RAG 搜索模式与语义/向量搜索（默认关闭）
 
 ## 适用场景
 
-- 为企业内网网站、文件服务器和数据库搭建统一搜索入口
-- 在自有网站中嵌入站内搜索
-- 给搜索结果接上 LLM 生成聊天式回答
-- 通过 MCP 让 AI agent 查询企业内容
+- 给企业内部网站/文档库搭建自托管搜索
+- 聚合网页、文件服务器、数据库与 SaaS 内容做统一检索
+- 在自己的网站中嵌入站内搜索功能
 
 ## 场景标签
 
-`RAG` `语义搜索` · 领域:知识与检索
+`语义搜索` · 领域:知识与检索
 
 ## 证据(README 行号)
 
 > L9: Fess is an open-source search server you run yourself. It crawls web sites, file servers, databases and SaaS applica
+> L27: Fess is an enterprise search server that you can install and run on any platform with a Java runtime. It is built o
 > L45: The following AI features are experimental and disabled by default:
-> L47: - AI search mode: chat answers based on your search results (RAG), using Ollama, OpenAI, Google Gemini, or Amazon B
 
 ## 星数曲线
 
@@ -56,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-26 · 置信度 high · 依据 README sha `9b18e534287e` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-30 · 置信度 high · 依据 README sha `e80c73ed2bcc` · [字段定义](../../DATASET.md)*

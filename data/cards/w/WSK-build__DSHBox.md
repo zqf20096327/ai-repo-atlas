@@ -1,16 +1,16 @@
 # WSK-build/DSHBox
 
-⭐ 960 · Kotlin · GPL-3.0 · 推送 2026-12-27 · [GitHub](https://github.com/WSK-build/DSHBox) · [官网](https://wsk-build.github.io/DSHBox/) · 组织维护 · 中文 README
+⭐ 960 · Kotlin · GPL-3.0 · 推送 2026-12-27 · [GitHub](https://github.com/WSK-build/DSHBox) · [官网](https://wsk-build.github.io/DSHBox/) · 个人维护 · 中文 README
 
-**在安卓手机上本地或远程运行 DeepSeek Harness 的随身 AI 工作台**
+**在 Android 手机本地或远程运行 DeepSeek Harness 的工作台应用**
 
-面向 Android 平板与手机的 DeepSeek Harness（DSH）宿主应用：可在移动端通过 PRoot + Debian 沙箱本地装配并运行 DSH（Node.js 运行层），也可扫码/粘贴配对远程连接电脑或其他设备上的 DSH。配套终端、文件管理器、内嵌浏览器自动化（24 项工具）与手机操控（40 项能力，无障碍/Shizuku/平台直连三类通路）、插件市场与悬浮球面板。提供系统 WebView 与内置 GeckoView 两个 APK 变体，可覆盖切换；日常使用无需 Root 或 Termux。
+开源 Android 应用，为 DeepSeek Harness（DSH）提供移动端载体：通过 PRoot + Debian 沙箱在手机本地装配 DSH 运行层，也可扫码或粘贴链接远程连接其他设备上的 DSH。配套终端、文件管理器、浏览器自动化（24 项网页工具）、手机操控（40 项能力，带审批拦截）与插件市场；提供系统 WebView 与内置 GeckoView 两种渲染变体，无需 Root 与 Termux，支持多镜像源与离线导入安装运行层。
 
 ## 筛选速览
 
 | 维度 | 判定 | 备注 |
 |---|---|---|
-| AI 角色 | `ai-ecosystem` | LLM/agent 周边工具 |
+| AI 角色 | `ai-native` | 本体是模型或模型工具 |
 | 许可风险 | `viral` | GPL-3.0 |
 | 部署形态 | `None` |  |
 | 模型依赖 | locked-api |  |
@@ -20,17 +20,16 @@
 
 ## 能力要点
 
-- 移动端本地装配 PRoot + Debian + Node.js 运行层运行 DSH，支持多镜像源与离线导入
-- 浏览器自动化向 DSH 开放 24 项工具，手机操控提供 40 项受审批约束的能力
-- 远程连接支持扫码配对、代理/直连、多设备分组管理与会话保留
-- 系统 WebView 与内置 GeckoView 158 双渲染变体，同签名可覆盖安装保留数据
+- 本地装配 PRoot + Debian 沙箱运行 DSH，或扫码/粘贴链接远程连接
+- 内置浏览器自动化开放 24 项网页操作工具，手机操控提供 40 项受审批约束的能力
+- 系统 WebView 版与内置 GeckoView 版双 APK，同签名可覆盖安装保留数据
+- 插件市场内置实时数据源，支持崩溃修复辅助与应急修复实例
 
 ## 适用场景
 
-- 在手机上随身运行 DSH Agent 处理终端与文件任务
-- 用自然语言让 AI 操控手机应用与浏览器完成自动化操作
-- 远程连接并管理多台设备上的 DSH 实例
-- 在无 Root 条件下获得终端、文件、浏览器一体化的移动工作环境
+- 在 Android 手机上随身运行 DSH Agent 并操作网页与手机应用
+- 远程连接电脑上的 DSH 并在手机端管理多设备会话
+- 让 AI 在审批约束下操控手机应用或进行网页自动化
 
 ## 场景标签
 
@@ -40,7 +39,6 @@
 
 > L16: **DSHBox** is an open-source mobile app for **DeepSeek Harness (DSH)**. It can run DSH locally on your phone or tab
 > L27: |本地运行|在移动端装配 PRoot + Debian 沙箱，按引导依次获取 Debian / Node.js 运行层与独立 DSH 层，本地运行 DSH|
-> L87: 独立的内置浏览器工作区，通过随包 `browser-use` 插件与沙箱 CLI 向 DSH 开放 **24 项工具**。新用户默认装配，可在首页 Cordis 页签的「DSH浏览器自动化」开关中独立控制。
 
 ## 星数曲线
 
@@ -56,4 +54,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-22 · 置信度 mid · 依据 README sha `c59e1722012d` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-30 · 置信度 high · 依据 README sha `ad8be7b54dd6` · [字段定义](../../DATASET.md)*

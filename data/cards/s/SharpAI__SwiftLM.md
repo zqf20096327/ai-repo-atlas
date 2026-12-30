@@ -2,9 +2,9 @@
 
 ⭐ 817 · Swift · MIT · 推送 2026-12-29 · [GitHub](https://github.com/SharpAI/SwiftLM) · 组织维护
 
-**为 Apple Silicon 用户提供原生 Swift 的 MLX 模型推理服务**
+**Apple Silicon 上的原生 Swift LLM 推理服务器，OpenAI 兼容 API**
 
-以单个二进制发布的原生 Swift 推理服务器，运行 MLX 格式模型并暴露 OpenAI 兼容 API；不经 Python 运行时，预编译包内捆绑 mlx.metallib。支持 --stream-experts 从 NVMe SSD 流式读取超大 MoE 模型的专家层，提供 TurboQuant KV 缓存压缩（--turbo-kv）与 MTP 投机解码（--mtp），带 macOS 演示与 iOS 应用。README 用大量基准表给出不同 Apple Silicon 机型上的吞吐、TTFT 与显存占用数据，并注明部分历史测量结果曾出错后已修正；仅面向 Apple Silicon 硬件。
+用原生 Swift 编写的 MLX 模型推理服务器，编译为单一二进制，不依赖 Python 运行时。提供 OpenAI 兼容 API，支持 SSD 流式读取超大 MoE 模型专家层（--stream-experts）、TurboQuant KV 缓存压缩（--turbo-kv）、MTP 投机解码与 Metal 内核编译。可通过 Releases 下载预编译 tarball 或从源码构建，附带 iOS iPhone 应用（SwiftBuddy）。README 以大量基准表给出 Mac mini M6/M5 Pro 上各模型在不同上下文长度下的 tok/s、显存峰值与已知 bug 修复记录。
 
 ## 筛选速览
 
@@ -20,26 +20,25 @@
 
 ## 能力要点
 
-- OpenAI 兼容 API，单二进制发布，无需 Python 运行时
-- --stream-experts 从 SSD 流式读取 100B+ MoE 模型专家层
-- --turbo-kv KV 缓存压缩与 --mtp 投机解码
-- 提供预编译二进制、源码构建脚本与 iOS 应用
+- OpenAI 兼容 API 的原生 Swift 推理服务器，编译为单一自包含二进制
+- --stream-experts 从 NVMe SSD 流式读取 MoE 专家层，支持 100B+ 模型
+- TurboQuant KV 缓存压缩与 MTP 投机解码
+- 附带 iOS iPhone 应用 SwiftBuddy
 
 ## 适用场景
 
-- 在 Mac 上通过 OpenAI 兼容接口本地运行 MLX 模型
-- 在内存有限的 Apple Silicon 机器上用 SSD 流式跑超大 MoE 模型
-- 在 iPhone 上本地运行 LLM
+- 在 Mac（Apple Silicon）本地运行 OpenAI 兼容的 LLM 推理服务
+- 在 32GB 统一内存的 Mac 上运行超出内存的 MoE 大模型
+- 为 iOS 设备提供本地模型推理后端
 
 ## 场景标签
 
-`推理引擎` `模型量化` · 领域:训练与推理
+`推理引擎` · 领域:训练与推理
 
 ## 证据(README 行号)
 
 > L3: A blazingly fast, native Swift inference server that serves MLX models with a strict **OpenAI-compatible API**.
 > L20: ./SwiftLM --model mlx-community/Qwen2.5-3B-Instruct-4bit --port 5413
-> L46: *(Add `--stream-experts` when running oversized MoE models to bypass macOS virtual memory swapping and stream exper
 
 ## 星数曲线
 
@@ -55,4 +54,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-21 · 置信度 high · 依据 README sha `8a11ae11f558` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-30 · 置信度 high · 依据 README sha `fe1978f38ad5` · [字段定义](../../DATASET.md)*

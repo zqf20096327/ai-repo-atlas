@@ -2,9 +2,9 @@
 
 ⭐ 9,994 · JavaScript · MIT · 推送 2026-12-29 · [GitHub](https://github.com/HKUDS/Game-Anything) · [官网](https://agx.cool) · 组织维护 · 中文 README
 
-**用 AI 把想学的内容生成为可玩的浏览器游戏**
+**把想学的内容用 AI 生成互动游戏，寓教于乐**
 
-通过 CLI 初始化的工具与平台：用户描述想学的内容，由编码代理（MCP 工具与 38 个专门 Skills）生成可在浏览器游玩的交互式游戏，知识嵌入游戏规则中。附带 GameHub 资产库（22 个现成浏览器游戏、可复用代码组件）、多语言 README、AI 玩家测试与输入回放、跨 Godot 4/Unity 6/Unreal Engine 5 的开发测试 CLI。要求 Node.js 20.10+ 与 Python 3.10+，MIT 许可。
+Game-Anything 提供一个 agent 驱动的游戏生成平台：用户描述想学的内容或游戏创意，由编码 agent 借助 19 个工具、38 个专长 Skills 与 GameHub 可编辑组件库生成可在浏览器运行的互动游戏，覆盖数学、物理、化学、语言、经济等 22 个学科类别的 22 个示例游戏。提供 `ga` CLI 用于开发与测试 Godot 4、Unity 6、Unreal Engine 5 项目，支持 bug 复现回放、AI 试玩、在线联机与云端存档。要求 Node.js 20.10+ 与 Python 3.10+，MIT 许可。
 
 ## 筛选速览
 
@@ -20,26 +20,27 @@
 
 ## 能力要点
 
-- 一句话描述生成可玩浏览器游戏（v0.1.4，Native/Guided 两种模式）
-- GameHub 提供 22 个现成浏览器游戏与 30 个可编辑组件
-- 统一的 38 个游戏设计 Skills 库与原生 MCP 工具
-- ga CLI 支持 Godot 4、Unity 6、Unreal Engine 5 项目开发与测试
+- 通过 npx 一条命令初始化，从一句话描述生成可玩游戏
+- 统一 38 个专长 Skills 库与 19 个 MCP 工具的 agent 生成管线
+- ga CLI 支持编辑/回放/测试 Godot 4、Unity 6、Unreal Engine 5 项目
+- GameHub 提供可编辑组件与社区游戏资源库
 
 ## 适用场景
 
-- 把算法、乐理等概念变成课堂上的互动游戏
-- 让代理复用 GameHub 组件快速拼装新游戏
-- 在多人网络环境开设联机学习游戏
+- 把算法、乐理、法学等概念变成可玩的互动教学游戏
+- 让 AI 助手从零生成并试玩浏览器小游戏
+- 在现有 Godot/Unity/Unreal 项目上复现 bug 和回放输入
+- 向社区分享和改混（remix）可编辑游戏组件
 
 ## 场景标签
 
-`代码生成` `编码 Agent` · 领域:编码与开发
+`代码生成` · 领域:编码与开发
 
 ## 证据(README 行号)
 
 > L9:  Turn anything you want to learn into an interactive game—with AI.
-> L104: - **2026-12-21** 🚀 **Game-Anything v0.1.4 — From one sentence to a playable game.** We've rebuilt the game creatio
-> L17: [Node.js 20.10 or later][node-requirement] [Python 3.10 or later][python-requirement] [CI workflow][ci-workflow] [M
+> L118: - **2026-12-21** 🚀 **Game-Anything v0.1.4 — From one sentence to a playable game.** We've rebuilt the game creatio
+> L84: - **2026-12-27** 🧩 **Use one `ga` CLI to develop and test Godot 4, Unity 6 and Unreal Engine 5 projects.** Preview 
 
 ## 星数曲线
 
@@ -55,4 +56,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-27 · 置信度 low · 依据 README sha `ae080d0b39ab` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-30 · 置信度 mid · 依据 README sha `4272910032a7` · [字段定义](../../DATASET.md)*

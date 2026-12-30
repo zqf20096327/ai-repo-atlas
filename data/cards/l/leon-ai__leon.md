@@ -2,9 +2,9 @@
 
 ⭐ 17,803 · TypeScript · MIT · 推送 2026-12-29 · [GitHub](https://github.com/leon-ai/leon) · [官网](https://getleon.ai) · 个人维护 · 中文 README
 
-**开源个人 AI 助手：任务规划、工具执行与多层记忆**
+**开源个人 AI 助手：运行在自己机器上的日常助理**
 
-面向个人用户的开源 AI 助手，提供 Web 应用与处于 pre-alpha 阶段的桌面端。内置持续的 agent 循环、隔离 worker 中的工具执行、渐进式上下文管理与多层记忆（临时上下文、持久事实偏好、每日摘要、按档案隔离）。支持本地与远程模型，可在自己机器上运行；技能分为原生技能与 agent 技能两类，共用同一工具系统；上下文文件描述架构与能力。
+开源个人 AI 助手，自建 agent 循环：渐进式上下文管理、隔离 worker 中的工具执行、多层记忆（临时上下文/持久偏好/每日摘要），原生技能与 agent 技能共用同一工具系统。提供 Web 界面与桌面端，Aurora 组件库生成图表/表单等可视化回答。支持本地与远程模型，可在自己机器上运行。桌面端处于 pre-alpha，文档尚未写完，提供生成的上下文文件作为起点。
 
 ## 筛选速览
 
@@ -26,16 +26,16 @@
 
 ## 能力要点
 
-- 持续的 agent 循环：基于工具结果决策、检查结果并从失败恢复，独立工具调用可并发
-- 渐进式上下文管理与多层记忆，按档案隔离并可回查原始对话
-- 隔离 worker 中的工具执行，工具声明函数、设置、依赖与二进制
-- 桌面端提供 macOS/Windows/Linux 安装包，中国网络下自动选择中文镜像
+- 自建 agent 循环：工具结果驱动决策，可从失败恢复，独立调用并发执行
+- 多层记忆按 profile 隔离，可回查原始对话核实细节
+- Aurora 组件库在对话中呈现图表、表单与可视化答案
+- 支持本地与远程模型，可完全运行在自己机器上
 
 ## 适用场景
 
-- 日常事务中让助手记住偏好并代为执行任务
-- 在自己机器上运行开源助手并自选本地/远程模型
-- 生成式 UI 查看图表、表单等可视化回答
+- 用自然语言让助手代为执行日常任务并连接自己的工具
+- 在本地运行不依赖云端的个人助理
+- 让助手记录偏好与事实并跨会话记忆
 
 ## 场景标签
 
@@ -44,8 +44,8 @@
 ## 证据(README 行号)
 
 > L4:  Your open-source personal AI assistant.
-> L88: A good model matters. So does everything around it. Leon has its own continuous agent loop, tool execution in isola
-> L123: - **Personal AI should belong to you.** An assistant that knows you well will hold things that matter to you. That
+> L91: A good model matters. So does everything around it. Leon has its own continuous agent loop, tool execution in isola
+> L126: - **Personal AI should belong to you.** An assistant that knows you well will hold things that matter to you. That
 
 ## 星数曲线
 
@@ -61,4 +61,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-27 · 置信度 mid · 依据 README sha `0aed05c9c402` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-30 · 置信度 high · 依据 README sha `d5b858a6c903` · [字段定义](../../DATASET.md)*

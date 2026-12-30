@@ -2,9 +2,9 @@
 
 ⭐ 764 · Python · NOASSERTION · 推送 2026-12-29 · [GitHub](https://github.com/existence-master/Sentient) · [官网](https://existence.technology/sentient) · 组织维护
 
-**本地运行的个人 AI 助理：长任务、记忆、语音与设备配对**
+**本地运行的个人 AI 助手：长任务、记忆、语音与设备**
 
-运行在用户自己电脑上的个人助理应用：单个 agent 循环驱动聊天、长时任务（一次性/定时/事件触发，可断点重试）、夜间记忆整理（合并重复、解决矛盾）、唤醒词语音交互（本地语音识别）、手机与智能眼镜配对（开放协议，含参考眼镜固件）、技能学习与 diff 审批。模型可选本地（经 Ollama）或云端（Anthropic/OpenAI/Gemini key），无账号。数据存于单一 SQLite 文件。v3 处于 alpha，Windows 安装包需自行构建，也可从源码运行。
+运行在用户自己电脑上的个人 AI 助手：以自然语言描述任务，由应用规划并执行一次性、定时或触发式长任务，失败可断点重试；内置可修正的用户画像记忆并每晚自动合并整理；支持语音唤醒、Telegram 消息、手机与智能眼镜配对。模型可任意选择本地或云端（本地推荐 Ollama），无需账号，数据存于单一 SQLite 文件。提供 Windows/macOS/Linux 安装包，也可用 Python 3.12 + uv + Node 22 从源码运行。v3 处于 beta。
 
 ## 筛选速览
 
@@ -20,27 +20,27 @@
 
 ## 能力要点
 
-- 长时任务：一次性/定时/事件触发，保留实时日志与报告，失败可从断点重试
-- 夜间记忆整理与偏好画像，用户可确认或纠正
-- 开放设备协议：六位码配对手机/智能眼镜，含参考眼镜固件
-- 任何模型：本地 Ollama 与自有云 API key 可混用，按用途分别选模型
+- 长任务编排：定时/触发/并行 helper，实时日志与断点重试
+- 本地语音识别，语音包一次下载
+- 夜间记忆整理：合并重复、解决矛盾、写变更日志
+- 支持 Gmail、Slack、Home Assistant 及任意 MCP server
 
 ## 适用场景
 
-- 让 AI 在后台跑长任务并定时汇报，离开电脑也能继续
-- 用语音唤醒词与本地模型对话，数据不出机器
-- 把手机或智能眼镜配对为随身 AI 入口
-- 让助理接入 Gmail/日历/GitHub 等服务并主动提醒
+- 让助手定时盯价格或邮件变化并主动通知我
+- 本地模型下处理私人任务，数据不出电脑
+- 配对手机或智能眼镜随身使用语音助手
+- 整合 Gmail、日历、GitHub 等工具的自动化
 
 ## 场景标签
 
-`AI 助手` `语音 Agent` · 领域:对话与助手
+`AI 助手` `工作流自动化` · 领域:效率与自动化
 
 ## 证据(README 行号)
 
 > L3:  Your personal assistant, running on your own computer.
 > L4:  It runs long tasks for you, remembers what matters, notices things before you ask, and talks with you by voice.
-> L32:  Describe a job in plain words. Sentient plans it, asks you once, then runs it now, on a schedule, when an email
+> L128: The desktop app starts a local Python engine. One agent loop powers chat, tasks, helpers, proactivity and voice, a
 
 ## 星数曲线
 
@@ -56,4 +56,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-10-21 · 置信度 high · 依据 README sha `3d84dfd49a4a` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-30 · 置信度 high · 依据 README sha `fb71e5f37033` · [字段定义](../../DATASET.md)*

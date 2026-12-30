@@ -2,9 +2,9 @@
 
 ⭐ 418 · C++ · Apache-2.0 · 推送 2026-12-29 · [GitHub](https://github.com/dialectmaterial/extensa) · 个人维护
 
-**在 8 GB 显卡上本地运行 35B 模型并提供 OpenAI/Anthropic API 的推理引擎**
+**在 8GB 显卡上本地运行 35B 模型的推理引擎**
 
-单一 C++20/CUDA 二进制的本地推理服务器，直接读取 Hugging Face safetensors，无需 Python 运行时。通过三级内存层次（VRAM/主机内存/NVMe 流式读取）、DFlash2 投机解码与按需分页 KV 缓存，将 MoE 模型部署在 8 GB 级 GPU 上。同时提供 OpenAI /v1 与 Anthropic Messages 两种 API，并内置为 Pi、Oh My Pi、Claude Code、Codex CLI、OpenCode 写入配置的 setup 助手。限制：v1.0.0 一次只处理一个推理请求；GPU 数据来自单台笔记本测试机。
+Extensa 是一个 C++20/CUDA 单二进制 LLM 推理引擎，无需 Python 运行时，直接读取 Hugging Face safetensors 权重（Qwen4-35B-A3B），通过三级内存层次（VRAM/主机内存/NVMe 流式读取）和 DFlash2 投机解码，在 8 GB VRAM GPU 上运行约 36 GB 权重的模型。对外提供 OpenAI、Anthropic、Gemini 兼容 API，内置为 Pi、Oh My Pi、Claude Code、Codex CLI、OpenCode 等编码代理的配置助手。Linux 提供预编译二进制，Windows 需 MSVC 从源码构建；v1.0.0 同一时刻仅处理一个推理请求。
 
 ## 筛选速览
 
@@ -20,16 +20,16 @@
 
 ## 能力要点
 
-- 单一原生 C++20/CUDA 二进制，运行时零 Python 依赖
-- 同时提供 OpenAI /v1 与 Anthropic Messages 两种 API
-- 内置为 Pi/Oh My Pi/Claude Code/Codex CLI/OpenCode 写配置的 setup 助手
-- 三级内存层次：VRAM 内存 NVMe 经 io_uring 流式加载
+- 三级内存层次：VRAM + 主机 RAM + io_uring NVMe 流式读取（Windows 为 IOCP）
+- DFlash2 无损投机解码与 NVFP4 Tensor Core 专家计算
+- 对外提供 OpenAI (/v1)、Anthropic Messages、Gemini 三种 API
+- 内置零依赖 setup 命令为 5 种编码代理写配置
 
 ## 适用场景
 
-- 在 8 GB 显存的笔记本 GPU 上本地运行 35B MoE 模型
-- 为本地编码 agent 提供 OpenAI/Anthropic 兼容的本地推理端点
-- 长上下文（最高 1M）文档问答与检索任务
+- 在 8 GB 显存笔记本 GPU 上本地运行 35B 级 MoE 模型
+- 为 Claude Code / Codex 等 CLI 编码代理提供本地推理后端
+- 需要暴露 OpenAI/Anthropic/Gemini 兼容接口的本地推理服务
 
 ## 场景标签
 
@@ -38,7 +38,8 @@
 ## 证据(README 行号)
 
 > L10: **Extensa** runs **Qwen4-35B-A3B** (~36 GB of active weights) on an **8 GB laptop GPU** (200+ tok/s single-stream c
-> L88: Or connect any OpenAI (`/v1`) or Anthropic Messages client directly (these client env vars satisfy SDK key checks; 
+> L118: - **Three-tier memory hierarchy:** Packs dense layers, DFlash2, KV cache, and up to `3,411` hot MoE experts into `
+> L122: - **Cross-generation NVIDIA & native OS support:** Runs from Pascal (`sm_61`) through Blackwell (`sm_120a`/`sm_121
 
 ## 星数曲线
 
@@ -54,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-27 · 置信度 high · 依据 README sha `7bd03c70f2b5` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-30 · 置信度 high · 依据 README sha `f3b4af5d212d` · [字段定义](../../DATASET.md)*

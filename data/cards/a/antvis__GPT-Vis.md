@@ -2,15 +2,15 @@
 
 ⭐ 823 · TypeScript · MIT · 推送 2026-12-29 · [GitHub](https://github.com/antvis/GPT-Vis) · [官网](https://gpt-vis.antv.vision) · 组织维护 · 中文 README
 
-**为 AI agent 与应用把模型输出渲染成图表的可视化库**
+**为 AI Agent 应用渲染图表的开源可视化库**
 
-AntV 出品的开源可视化库：接受 JSON 对象或类 Markdown 的 DSL 语法输入，渲染统计图表、关系图与文本可视化，并提供 28 种分析标注（均值、阈值、排名、区间等，统计参考值由 SDK 计算）。输入支持流式部分渲染，可容错处理不完整或畸形的 AI 生成内容；主题以 ThemeSpec 形式跨图表复用。面向为 AI agent 和应用开发图表能力的前端开发者，另提供 Agent Skill 指导 AI 助手选图与配置。
+面向 AI agent 与应用的可视化库：以 JSON 或类 Markdown 的 DSL 语法渲染 28 种图表，原生支持模型流式输出边生成边渲染，容错处理不完整的生成内容，并提供 32 种分析标注、30 个分析场景与可复用主题（Theme Studio）。内置 Agent Skill 指导 AI 选用图表与配置。基于 G2、G6、T8 构建，支持 vanilla JS、React、Vue 等浏览器框架。
 
 ## 筛选速览
 
 | 维度 | 判定 | 备注 |
 |---|---|---|
-| AI 角色 | `ai-enhanced` | 去掉 AI 部分产品仍成立 |
+| AI 角色 | `ai-ecosystem` | LLM/agent 周边工具 |
 | 许可风险 | `permissive` | MIT |
 | 部署形态 | `library` | 以包/库形式分发 |
 | 模型依赖 | — | README 未给出锁定关系 |
@@ -20,26 +20,26 @@ AntV 出品的开源可视化库：接受 JSON 对象或类 Markdown 的 DSL 语
 
 ## 能力要点
 
-- JSON 与类 Markdown DSL 双输入格式，DSL 可由 LLM 直接生成
-- 支持流式部分输入渲染，容错不完整或畸形数据
-- 28 种分析标注能力，统计参考值由 SDK 计算
-- 基于 G2/G6/T8，兼容 vanilla JS、React、Vue 等框架
+- 支持 LLM 可直接生成的类 Markdown DSL 语法
+- 流式渲染：模型输出未完成即可逐步出图
+- 28 种图表类型与 32 种分析标注
+- Agent Skill 提供图表选型与主题创建指引
 
 ## 适用场景
 
-- 在 AI 对话应用中把模型回答实时渲染为图表
-- 为 agent 配置图表选择与配置的技能指引
-- 统计报表、网络关系图与表格/摘要的统一主题输出
+- 在 AI 聊天应用中将模型回答渲染为图表
+- 为 agent 生成的报告添加可视化与注释
+- 统一管理跨图表的品牌可视化主题
 
 ## 场景标签
 
- · 领域:前端可视化/AI 应用开发
+`数据分析` · 领域:效率与自动化
 
 ## 证据(README 行号)
 
 > L9: An open-source visualization library for AI agents and applications.
 > L25: - ✍️ **Markdown-like Syntax** — Simple syntax that LLMs can generate directly, easy to learn and use
-> L31: - **Agent Skill** — Give AI assistants guidance for chart selection, configuration, framework integration, and them
+> L26: - 🌊 **Streaming Rendering** — Native support for AI model streaming output, renders as it generates
 
 ## 星数曲线
 
@@ -55,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-24 · 置信度 mid · 依据 README sha `c69afbd4a0b5` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-30 · 置信度 high · 依据 README sha `c20bb156e680` · [字段定义](../../DATASET.md)*

@@ -2,9 +2,9 @@
 
 ⭐ 2,549 · TypeScript · MIT · 推送 2026-12-29 · [GitHub](https://github.com/kokonut-labs/kokonutui) · [官网](https://kokonutui.com) · 组织维护
 
-**供开发者构建 AI 聊天与 Agent 应用的 React 组件库**
+**给开发 AI 聊天与 agent 应用的开发者提供 shadcn/ui React 组件库**
 
-基于 Tailwind CSS、Motion 和 shadcn/ui 的开源 React 组件注册表（registry），收录 140+ 组件，覆盖 AI 聊天/Agent 界面（工具调用、工具审批、模型选择器、内联引用、语音）及输入、卡片、按钮、导航等配套组件。通过 shadcn CLI 将组件源码写入用户代码库的 components/kokonutui/ 目录，代码归用户所有。提供自有 MCP server，供 Claude、ChatGPT、Codex、Gemini CLI、Cursor、VS Code 等 agent 搜索并安装组件；另有付费的 Kokonut UI Pro 提供 250+ 组件与 Next.js 模板。
+Kokonut UI 是一个 shadcn/ui 格式的 React 组件注册表，收录 140+ 基于 Tailwind CSS、Motion 与 shadcn/ui 构建的组件，覆盖 AI（工具调用、审批、模型选择器、内联引用）、按钮、卡片、输入、导航等 9 个类别。通过 shadcn CLI 将组件源码写入用户代码库；另提供免费 MCP server，供 Claude、ChatGPT、Codex、Gemini CLI 等 agent 搜索并安装组件。另有付费的 Pro 版提供 250+ 组件与 Next.js 模板。
 
 ## 筛选速览
 
@@ -20,20 +20,20 @@
 
 ## 能力要点
 
-- 140+ 组件，含工具调用、工具审批、模型选择器等 AI 界面组件
-- 自有 MCP server，agent 可搜索并安装组件，免费无需账号
-- 通过 shadcn CLI 安装，组件源码写入用户代码库
-- 提供 rules 文件与 llms.txt 供 agent 使用
+- 140+ 组件经 shadcn CLI 安装，源码写入用户代码库
+- 自带 MCP server，agent 可搜索并安装组件，免账号
+- AI 类组件含工具调用、审批、Diff Review、模型选择器、语音等
+- 提供 rules 文件与 llms.txt 供 agent 读取文档
 
 ## 适用场景
 
-- 为 AI 聊天或 Agent 应用快速添加聊天界面组件
-- 通过 Claude Code/Cursor 等用自然语言安装 UI 组件
-- 在 Next.js 项目中搭建 AI 产品的界面
+- 为 AI 聊天应用添加工具调用、审批、引用展示等界面
+- 让 AI agent 用自然语言检索并安装 UI 组件
+- 快速搭建带 Next.js 模板的 AI 产品或 SaaS 前端
 
 ## 场景标签
 
-`聊天机器人` · 领域:对话与助手
+ · 领域:前端开发/UI 组件库
 
 ## 证据(README 行号)
 
@@ -54,4 +54,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-26 · 置信度 high · 依据 README sha `bb4ae4d16c8a` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-30 · 置信度 high · 依据 README sha `9c1e795ff67c` · [字段定义](../../DATASET.md)*

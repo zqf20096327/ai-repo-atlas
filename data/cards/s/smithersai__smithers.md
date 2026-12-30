@@ -2,9 +2,9 @@
 
 ⭐ 472 · TypeScript · MIT · 推送 2026-12-29 · [GitHub](https://github.com/smithersai/smithers) · [官网](https://smithers.sh) · 组织维护
 
-**TypeScript 编码代理流程的持久化执行引擎，带构建式缓存**
+**给开发者提供带构建缓存语义的持久化 TypeScript 编码代理工作流引擎**
 
-基于 Effect 4 的持久化工作流引擎，将编码代理流程定义为带类型的 flow：先以纯 schema 声明并构建可打印的步骤图，再运行；每个步骤可声明 idempotencyKey、fileBoundary、implementationVersion 等属性，下游键对上游输出字节做哈希，从而在修改流程或上游重跑输出不变时复用已完成步骤而非从头执行。提供 smthrs CLI、@smthrs/* SDK 与 smithers-ci 增量 CI 工具，面向在自有仓库中运行与编排编码代理（Claude Code、Codex 等）的开发者。
+基于 Effect 4 的 TypeScript 持久化工作流引擎，将编码代理任务声明为类型化 flow，先在内存中构建可打印的步骤图再执行；步骤通过 idempotencyKey、fileBoundary SHA-256 摘要、implementationVersion 等机制识别，输入未变化的已完成步骤在重跑或新增步骤时被复用。提供 smthrs CLI、@smthrs 平台与 flows 库、smithers-ci 增量 CI 工具，以及网页端 smithers.sh。需要 Node.js 22.19+ 与模型登录（Claude Code 或 Codex 账号）。面向希望在仓库中把 issue 转为可审查变更的开发者。
 
 ## 筛选速览
 
@@ -13,33 +13,33 @@
 | AI 角色 | `ai-ecosystem` | LLM/agent 周边工具 |
 | 许可风险 | `permissive` | MIT |
 | 部署形态 | `library` | 以包/库形式分发 |
-| 模型依赖 | — | README 未给出锁定关系 |
+| 模型依赖 | locked-api |  |
 | 硬件要求 | — | 无带数字的原话,不猜 |
 | 安装摩擦 | `low` | 无编译、无系统依赖或容器化 |
-| 成熟度 | `idea` | |
+| 成熟度 | — | 结构信号不足 |
 
 ## 能力要点
 
-- 以 Effect 4 类型化 flow 定义编码代理流程，运行前可打印步骤图
-- 步骤按输入/输出字节哈希判定缓存，改流程可保留已完成步骤
-- 附 smithers-ci：追踪文件输入复用未变更检查，按历史 PR 排序疑似失败项
-- Open Smithers 网页端支持浏览文件、审阅 diff 并经 BYOA MCP 接入自有代理
+- 步骤按读取内容哈希识别，输入未变的已完成步骤可复用
+- 先构建纯声明式步骤计划图，再执行，避免直接花费 token
+- 提供 smithers-ci：追踪文件输入复用未变更检查并按历史 PR 排序失败概率
+- 支持在 Claude Code/Codex 等代理上通过 BYOA MCP 接入
 
 ## 适用场景
 
-- 把 issue 转为带测试的代码变更供人工审阅
-- 重构代理流程时不重跑输入未变的步骤
-- 为 TypeScript 仓库做增量 CI，先跑可能失败的检查
+- 把仓库 issue 交给编码代理自动产出带测试的变更后人工审查
+- 编辑代理流程后仅重跑受影响的步骤而保留已完成工作
+- 为 TypeScript 仓库做增量 CI 并预测优先运行的检查
 
 ## 场景标签
 
-`编码 Agent` `Agent 框架` · 领域:Agent 开发
+`Agent 框架` `编码 Agent` · 领域:Agent 开发
 
 ## 证据(README 行号)
 
-> L21: Smithers maintains your codebase. It turns issues into tested changes for you to review. Flows beside your code def
-> L23: Smithers runs coding-agent backpressure as a typed **flow** on Effect 4 built around two choices:
-> L120: Smithers (`smithersai/smithers`, smithers.sh) is the general-purpose core of the `smithersai/*` ecosystem: durable
+> L22: Smithers runs coding-agent backpressure as a typed **flow** on Effect 4 built around two choices:
+> L45: Run a coding agent in a repository you already have. You need Node.js 26.15.1 or later and a model login.
+> L157: Smithers (`smithersai/smithers`, smithers.sh) is the general-purpose core of the `smithersai/*` ecosystem: durable
 
 ## 星数曲线
 
@@ -55,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-26 · 置信度 high · 依据 README sha `4e1f67200ab7` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-30 · 置信度 high · 依据 README sha `0d000c7829af` · [字段定义](../../DATASET.md)*

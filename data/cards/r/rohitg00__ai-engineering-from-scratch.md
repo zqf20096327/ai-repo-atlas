@@ -2,9 +2,9 @@
 
 ⭐ 84,638 · Python · MIT · 推送 2026-12-28 · [GitHub](https://github.com/rohitg00/ai-engineering-from-scratch) · [官网](https://aiengineeringfromscratch.com) · 个人维护
 
-**从零实现 AI 工程的免费开源课程（542 课、20 阶段）**
+**542 课时的 AI 工程从零实现课程，可作 coding agent 教程安装**
 
-开源 AI 工程课程，包含 542 课、20 个阶段，覆盖模型内部机制、检索管线与 agent 运行时的从零实现，支持 Python、TypeScript、Rust、Julia、Go 五种语言。每课按四步组织：提出问题、从零构建、对照生产工具、交付产物。提供三个带本地评分脚手的架项目、10 题定位测验生成学习计划，并可通过 npx skills 安装为编码代理的 AI 导师（支持 Codex、Claude Code 等宿主）。网站学习无需安装，本地运行需 python3，AI 导师需 Node.js 与 npx。
+开源 AI 工程课程与实验集：542 节课、20 个阶段，覆盖模型内部实现、检索管线、agent 循环、MCP 与 Agent Skills 等，示例用 Python/TypeScript/Rust 等语言从零实现小版本并对照生产工具。提供三种学习方式：网站阅读、通过 npx skills 安装为 coding agent（Codex/Claude Code 等）的 tutor skill、本地 clone 运行代码；含三个带本地评分器的项目和阶段测验。MIT 许可，tutor 路径需 Node.js、npx 与支持 skills 的宿主。
 
 ## 筛选速览
 
@@ -27,16 +27,16 @@
 
 ## 能力要点
 
-- 542 课、20 阶段，五语言（Python/TypeScript/Rust/Julia/Go）
-- 三个带分阶段起始代码与本地评分器的项目
-- npx skills 一条命令把编码代理配置为课程导师
-- 支持 Codex、Claude Code 等多种宿主的 SKILL.md 格式
+- 542 节课、20 个阶段，示例覆盖 Python/TypeScript/Rust/Julia/Go
+- npx skills add 一条命令把 coding agent 变为 tutor，含 placement quiz 与学习计划生成
+- 三个带分阶段 starter 与本地评分器的项目（检索评估、agent trace 调试、工具调用防火墙）
+- 提供 30 余种语言翻译版本
 
 ## 适用场景
 
-- 系统学习从零实现 LLM、检索与 agent 的底层机制
-- 用编码代理作为导师按个性化路径学习
-- 做检索评估、agent trace 调试、工具调用防火墙三个实战项目
+- 从零实现 ReAct 循环、检索评估等 AI 工程组件并理解生产工具对应实现
+- 在 Codex/Claude Code 等 agent 中跟随交互式课程学习并记录进度
+- 按职业路径选择起点，用阶段测验检查理解程度
 
 ## 场景标签
 
@@ -44,9 +44,9 @@
 
 ## 证据(README 行号)
 
-> L1: AI Engineering from Scratch
-> L7: Implement model internals, retrieval pipelines, and agent runtimes. Test them, inspect failures, and keep the code a
-> L11: Free, open source, MIT. Learn on the website, with a coding agent, or by running local code.
+> L11: Implement model internals, retrieval pipelines, and agent runtimes. Test them, inspect failures, and keep the code 
+> L17: > 542 lessons. 20 phases. Python, TypeScript, Rust, Julia, Go.
+> L15: Free, open source, MIT. Learn on the website, with a coding agent, or by running local code.
 
 ## 星数曲线
 
@@ -62,4 +62,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-06 · 置信度 high · 依据 README sha `b1785466bd8d` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-30 · 置信度 high · 依据 README sha `5c86f917b584` · [字段定义](../../DATASET.md)*

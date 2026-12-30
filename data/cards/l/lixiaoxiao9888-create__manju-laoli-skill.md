@@ -1,16 +1,16 @@
 # lixiaoxiao9888-create/manju-laoli-skill
 
-⭐ 4,255 · Python · MIT · 推送 2026-12-29 · [GitHub](https://github.com/lixiaoxiao9888-create/manju-laoli-skill) · 个人维护 · 中文 README
+⭐ 4,255 · Python · MIT · 推送 2026-12-29 · [GitHub](https://github.com/lixiaoxiao9888-create/manju-laoli-skill) · 组织维护 · 中文 README
 
-**给 AI 助手用的 AIGC 短剧全流程创作技能包**
+**给 AI 助手执行的 AIGC 短剧全流程工业化技能包**
 
-面向 AIGC 短剧创作者的 OpenClaw Skill/Agent 技能包：由 1 个总控（short-drama-director）加 10 个子技能组成，覆盖开场锁、剧本、资产锁定、分镜、投喂稿生成、机检 C1~C41 与迷你工作台出片。包含 55 份规则库、9 条 P0 硬红线代码级检查、Seedance 2.6/2.5/2.0 三档模型语法契约分流、动态指令编译（≤6000 字）与 board_studio.py 工作台（HTTP Range 播放、剪映草稿导出）。不持有图片，交付提示词与接线说明书。
+一套以 OpenClaw Skill / Agent 技能包形态交付的 AIGC 短剧创作规则库：1 个总控（short-drama-director）加 10 个子技能，覆盖开场锁、剧本、资产锁定、分镜、投喂稿、机检（C1~C41）与迷你工作台出片。视频模型线仅支持 Seedance 2.6/2.5/2.0 三档，语法契约按档分流。内置 9 条 P0 硬红线代码级 FAIL 门禁、动态指令编译与 Wiki 检索；不持有图片，交付提示词与接线说明书，生成图片/视频由外部工作台与模型渠道完成。
 
 ## 筛选速览
 
 | 维度 | 判定 | 备注 |
 |---|---|---|
-| AI 角色 | `ai-knowledge` | 知识聚合/清单类 |
+| AI 角色 | `ai-native` | 本体是模型或模型工具 |
 | 许可风险 | `permissive` | MIT |
 | 部署形态 | `None` |  |
 | 模型依赖 | — | README 未给出锁定关系 |
@@ -20,17 +20,16 @@
 
 ## 能力要点
 
-- 1 总控 + 10 子技能 + 55 份规则库的四层纵深架构
-- 机检 C1~C41 与 9 条 P0 硬红线代码级 FAIL 门禁
-- 支持 Seedance 2.6/2.5/2.0 三档视频模型语法契约
-- board_studio.py 迷你工作台：Range 点播、一键高光、剪映字幕轨草稿
+- 1 总控 + 10 子技能 + 55 份规则库，机检 C1~C41
+- 9 条 P0 红线以 exit 1 代码级 FAIL 在出稿前拦截
+- 支持 Seedance 2.6/2.5/2.0 三档模型语法契约分流
+- 迷你工作台支持 3D 白模预检、Range 点播、剪映字幕轨草稿导出
 
 ## 适用场景
 
-- 用 AI 助手把短剧想法跑成可投喂的分镜提示词
-- 管理角色/场景/道具资产避免跨镜漂移
-- 出稿前用机检拦截不合规的投喂稿
-- 在迷你工作台预览成片并导出剪映草稿
+- 用 AI 助手从想法跑到可投喂的分镜提示词
+- 多人短剧创作中锁定角色/场景/道具避免跨镜漂移
+- 出稿前用机检拦截字幕括号、越轴等生成问题
 
 ## 场景标签
 
@@ -38,8 +37,9 @@
 
 ## 证据(README 行号)
 
-> L79: 一套**给 AI 助手执行的 AIGC 全流程创作规则库**（OpenClaw Skill / Agent 技能包）：**1 个总控**（`short-drama-director`）+ **10 个子技能**（`sd-*-eng
-> L172: > **What it is**: an executable rulebase for AI agents (OpenClaw Skill / Agent Skill package) that turns a short-d
+> L82: 一套**给 AI 助手执行的 AIGC 全流程创作规则库**（OpenClaw Skill / Agent 技能包）：**1 个总控**（`short-drama-director`）+ **10 个子技能**（`sd-*-eng
+> L153: |**Agent 平台**|OpenClaw · WorkBuddy · 豆包智能体 / 扣子（Coze）· Dify · Claude Code · Cursor · Codex|
+> L176: > **What it is**: an executable rulebase for AI agents (OpenClaw Skill / Agent Skill package) that turns a short-d
 
 ## 星数曲线
 
@@ -55,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-26 · 置信度 high · 依据 README sha `b014b70446c0` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-30 · 置信度 mid · 依据 README sha `93cb98aeb918` · [字段定义](../../DATASET.md)*

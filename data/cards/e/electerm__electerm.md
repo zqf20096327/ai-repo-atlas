@@ -2,9 +2,9 @@
 
 ⭐ 16,006 · JavaScript · MIT · 推送 2026-12-29 · [GitHub](https://github.com/electerm/electerm) · [官网](https://electerm.org) · 个人维护 · 中文 README
 
-**开源多协议终端/SSH/SFTP/RDP/VNC 客户端，带 AI 助手**
+**开源多协议终端客户端：SSH/SFTP/RDP/VNC 等连接管理与 AI 助手**
 
-基于 Electron 的开源终端客户端，作为 ssh/sftp/ftp/telnet/serialport/RDP/VNC/Spice 客户端与文件管理器运行，覆盖 Linux/macOS/Windows/Android/HarmonyOS/iOS 六个平台。提供多语言界面、多种 SSH 认证方式（公钥/密码/agent/证书/OTP/PKCS#11）、Zmodem/Trzsz 传输、隧道与连接跳板、全局代理、书签同步（github gist/webdav/自定义服务器）。AI 集成支持 OpenAI Chat Completions、OpenAI Responses 与 Anthropic Messages 三种 API 格式，可做命令建议、脚本编写、终端内容解释及直接执行终端操作的 agent 模式，另提供 MCP 组件供外部工具接入。
+基于 Electron 的跨平台终端/远程连接客户端，支持 SSH、SFTP、FTP、Telnet、串口、RDP、VNC、Spice 协议，覆盖 Linux、macOS、Windows、Android、HarmonyOS、iOS。功能包括书签同步（GitHub/Gitee gist/WebDAV/自有服务器）、多种认证方式（公钥、密码、OTP、PKCS#11 智能卡）、Zmodem/Trzsz 传输、隧道与连接跳板、多语言界面。AI 方面内置助手（支持 OpenAI Chat Completions、OpenAI Responses、Anthropic Messages API 格式）用于命令建议、脚本编写、终端内容解释，并提供 MCP widget 供外部工具接入。
 
 ## 筛选速览
 
@@ -27,16 +27,17 @@
 
 ## 能力要点
 
-- 支持 SSH/SFTP/FTP/Telnet/串口/RDP/VNC/Spice 多协议连接
-- AI 助手兼容 OpenAI Chat Completions、Responses 与 Anthropic Messages API 格式，含 agent 模式执行终端操作
-- MCP 组件供 AI 助手与外部工具集成
-- 书签等数据同步至 gist/webdav/自定义服务器/electerm 云
+- SSH/SFTP/FTP/Telnet/串口/RDP/VNC/Spice 多协议客户端
+- AI 助手支持 OpenAI 与 Anthropic API 格式，含可直接执行终端操作的 agent 模式
+- MCP (Model Context Protocol) widget 供 AI 助手与外部工具集成
+- 书签与数据同步到 gist/WebDAV/electerm cloud 等多种后端
 
 ## 适用场景
 
-- 在多平台统一管理 SSH/SFTP 远程连接与文件传输
-- 让 AI 助手解释终端输出、生成命令与脚本
-- 需要 RDP/VNC/串口等多种远程访问方式合一的工具
+- 统一管理多台服务器的 SSH/SFTP 连接与文件传输
+- 让 AI 助手解释终端输出或代为执行命令操作
+- 需要 RDP/VNC 远程桌面与终端合一的工具
+- 在 Windows/macOS/Linux/Android/HarmonyOS/iOS 上使用同一终端工具
 
 ## 场景标签
 
@@ -45,7 +46,8 @@
 ## 证据(README 行号)
 
 > L13: electerm is an open-source terminal that supports SSH, SFTP, Telnet, serial connections, RDP, VNC, Spice, and FTP (
-> L65: - AI assistant integration (supporting multiple LLM API formats — OpenAI Chat Completions, OpenAI Responses, and An
+> L66: - AI assistant integration (supporting multiple LLM API formats — OpenAI Chat Completions, OpenAI Responses, and An
+> L67: - MCP (Model Context Protocol) widget for AI assistants and external tools integration - see MCP Widget Usage Guide
 
 ## 星数曲线
 
@@ -61,4 +63,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-26 · 置信度 high · 依据 README sha `3c2745fda036` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-30 · 置信度 high · 依据 README sha `ea45937b66e1` · [字段定义](../../DATASET.md)*

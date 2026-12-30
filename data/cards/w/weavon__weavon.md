@@ -2,9 +2,9 @@
 
 ⭐ 1,443 · Rust · Apache-2.0 · 推送 2026-12-29 · [GitHub](https://github.com/weavon/weavon) · [官网](https://weavon.org) · 组织维护
 
-**为文档转换用户提供 Pandoc 3.15 的单文件 Rust 替代实现**
+**单二进制的 Pandoc 3.15 替代品：67 入 86 出格式文档转换**
 
-用 Rust 编写的单二进制文档转换与发布工具，以 drop-in 方式替代 Pandoc 3.15：通过 conformance 测试 67,395/67,395，可经 `pandoc` 链接或 `--compat=pandoc` 进入兼容模式；以 `weavon` 名义运行时启用内置 PDF 引擎（无需 TeX）、RAG 分块、语义 diff、文档 lint、MCP/HTTP 服务器、Lua 5.4 与沙箱 WASM 过滤器等原生功能。原生模式读取 67 种、写出 86 种格式。提供 install.sh、brew、scoop、deb/rpm、cargo、Docker 镜像等多种安装途径；GNU 版本要求 GLIBC_2.35。
+Rust 编写的单二进制文档转换与发布工具，以 Pandoc 3.15 兼容模式运行（README 称通过全部 67,395 项一致性测试），可用 pandoc 命令名作为 drop-in 替代；以 weavon 运行时解锁原生功能：内置免 TeX 的 PDF 引擎、RAG 分块、语义 diff、Word 修订、MCP/HTTP 服务、Lua 5.4 与沙箱 WebAssembly 过滤器、文档中隐藏指令检查等。通过安装脚本、Homebrew、Scoop、mise、deb/rpm、cargo、容器镜像与 GitHub Actions 分发。
 
 ## 筛选速览
 
@@ -20,17 +20,17 @@
 
 ## 能力要点
 
-- 单文件 11.33 MB 二进制，替代 Pandoc 3.15 并通过其全部一致性测试
-- 读取 67 种、写出 86 种格式，内置无需 TeX 的 PDF 引擎
-- RAG 分块、语义 diff、文档 lint、MCP/HTTP 服务器等原生模式功能
-- 支持 Lua 5.4 过滤器与沙箱 WebAssembly 过滤器
+- 单二进制 11.33 MB，读取 67 种格式、输出 86 种
+- 内置 PDF 引擎，PDF 输出无需安装 TeX
+- 提供 RAG chunker、MCP 服务器、文档内 AI 提示注入检查
+- 支持 Lua 5.4、双向 1.22 JSON 过滤器与沙箱 WASM 过滤器
 
 ## 适用场景
 
-- 替代现有 Pandoc 工作流，转换 Markdown/Word/HTML/LaTeX/PDF
-- 不安装 TeX 的环境下生成 PDF
-- 为 RAG 管道对文档做分块
-- 在 CI 中以容器方式批量转换文档
+- 在原有 Pandoc/Quarto 工作流中无缝替换转换器
+- Markdown/Word/LaTeX/PDF 互转并直接生成 PDF/A
+- 为 RAG 流水线将文档切分为块并按 token 限制检索文档
+- 检查收到的文档中是否含有针对 AI 模型的隐藏指令
 
 ## 场景标签
 
@@ -39,8 +39,8 @@
 ## 证据(README 行号)
 
 > L20: Weavon is a fast, single-binary document converter and publishing tool written
+> L29: as `weavon` to unlock native features like a built-in PDF engine with no TeX,
 > L30: HTML books, RAG chunking, semantic diff and Word redlines, redaction, mail
-> L32: filters, and sandboxed WebAssembly filters. Weavon is an independent project
 
 ## 星数曲线
 
@@ -56,4 +56,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-27 · 置信度 mid · 依据 README sha `a3216b7bfec9` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-30 · 置信度 mid · 依据 README sha `bd2f2b05124e` · [字段定义](../../DATASET.md)*

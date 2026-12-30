@@ -2,9 +2,9 @@
 
 ⭐ 884 · 推送 2026-12-29 · [GitHub](https://github.com/uhub/awesome-llm) · 组织维护 · 中文 README
 
-**面向开发者的 LLM 框架、库与软件策展清单**
+**LLM 框架、库与软件的资源策展清单**
 
-以 awesome list 形式组织的 LLM 生态资源目录，按学习与参考、语言与工具、Web、数据与存储、机器学习与 AI、AI Agents、用户界面、安全、性能、商业领域等类别分级编排条目，每条附仓库与一句话说明。可见部分主要收录教程、书籍与实战课程（含大量中文资料如 datawhalechina 系列、LLMs-from-scratch 中文翻译等）。README 本身不含安装或运行说明，仅提供链接式条目列表。
+一个 awesome 类别的资源聚合仓库，按 Learning and Reference、Language and Tooling、Web、Data and Storage、Machine Learning and AI、AI Agents、User Interface、Security 等类别组织条目。可见部分为教程、书籍与练习资源，收录大量中英文 LLM/Agent/RAG 学习材料，条目以「仓库链接+一句话说明」格式呈现，内容覆盖从零训练大模型、推理系统、微调部署到面试资源等主题。作为清单本身不提供软件功能，无安装与运行说明。
 
 ## 筛选速览
 
@@ -20,19 +20,19 @@
 
 ## 能力要点
 
-- 按十余个类别分级组织的 LLM 资源目录结构
-- 收录教程、书籍、示例代码与练习等多种资源类型
-- 包含大量中文教程条目（datawhalechina 系列、中文翻译与中文原创指南）
+- 按十余个类别组织的 LLM 生态资源目录
+- 收录中英文教程、书籍、课程与代码仓库
+- 含 Datawhale 系列中文教程与从零训练大模型项目
 
 ## 适用场景
 
-- 查找 LLM 入门教程与系统学习路线
-- 按类别浏览 LLM 相关框架、库和软件资源
-- 寻找中文大模型学习资料与面试题库
+- 查找 LLM/Agent/RAG 方向的学习教程与书籍
+- 了解大模型生态各领域的开源仓库
+- 准备大模型算法岗面试时收集资料
 
 ## 场景标签
 
-`精选清单` · 领域:学习与行业
+`精选清单` `教程课程` · 领域:学习与行业
 
 ## 证据(README 行号)
 
@@ -54,4 +54,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-11-26 · 置信度 high · 依据 README sha `36c23f2c1b9c` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-30 · 置信度 high · 依据 README sha `677e6a165ac4` · [字段定义](../../DATASET.md)*

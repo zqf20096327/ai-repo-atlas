@@ -2,9 +2,9 @@
 
 ⭐ 2,151 · Java · MIT · 推送 2026-12-29 · [GitHub](https://github.com/langgraph4j/langgraph4j) · [官网](https://langgraph4j.github.io/langgraph4j/) · 个人维护
 
-**Java 开发者构建有状态多 Agent 图架构的编排库**
+**Java 版 LangGraph：构建有状态多 Agent 图工作流**
 
-受 Python LangGraph 启发的 Java 库，用于以图结构构建有状态的多 Agent 应用：通过 StateGraph 定义节点、普通/条件边与共享 AgentState，支持循环图、检查点持久化（内存/MySQL/Postgres/Redis/MongoDB/文件等 saver）、PlantUML/Mermaid 图可视化、异步与流式执行，并可嵌入 Studio Web UI 调试。要求 Java 17+，经 Maven 依赖引入，与 Langchain4j 和 Spring AI 集成。
+受 Python LangGraph 启发的 Java 库，用于在 Java 生态中构建有状态的 LLM 多 Agent 应用。核心机制：StateGraph 定义节点与边（含条件边、循环）、AgentState 共享状态与 reducer 更新策略、编译后以 invoke/stream 运行；提供检查点持久化（内存/MySQL/Postgres/Redis/MongoDB/文件）、PlantUML/Mermaid 图可视化、以及可嵌入的 Studio Web UI 调试运行。要求 Java 17+，通过 Maven 引入，1.8.x 为 LTS 维护线，1.9.x 为新特性线。
 
 ## 筛选速览
 
@@ -20,25 +20,27 @@
 
 ## 能力要点
 
-- 支持循环图与条件边，用于 Agent 控制流
-- 检查点持久化，提供 MySQL/Postgres/Redis/MongoDB/文件等 saver
-- Studio Web UI 可视化运行与调试图
+- 支持循环图与条件边，面向 Agent 架构的控制流
+- 检查点持久化：提供 MySQL/Postgres/Redis/MongoDB/文件等多种 saver 模块
+- Studio 可视化 Web UI 用于运行与调试图
 - 与 Langchain4j 和 Spring AI 集成
 
 ## 适用场景
 
-- 在 Java 项目中构建多 Agent 协作工作流
-- 长流程 Agent 任务的断点恢复与调试
-- 用 Studio 可视化检查 Agent 图结构
+- 在 Java/Spring 项目中构建有状态多 Agent 应用
+- 需要断点恢复或长时间运行的 Agent 工作流
+- 用条件路由实现 Agent 的重试与任务交接
+- 可视化调试复杂图结构
 
 ## 场景标签
 
-`Agent 框架` `多智能体` `工作流自动化` · 领域:Agent 开发
+`Agent 框架` · 领域:Agent 开发
 
 ## 证据(README 行号)
 
 > L7: LangGraph for Java is a library for Graph Engineering, designed to build sophisticated AI agentic architectures with
 > L33: LangGraph4j is a Java library for building stateful, multi-agent applications with Large Language Models (LLMs). It
+> L42: * **Cyclical Graphs:** Unlike traditional DAGs, LangGraph4j supports cycles, essential for agent-based architecture
 
 ## 星数曲线
 
@@ -54,4 +56,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-21 · 置信度 high · 依据 README sha `df69bc143f07` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-30 · 置信度 high · 依据 README sha `86c3879f9182` · [字段定义](../../DATASET.md)*

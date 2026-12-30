@@ -2,9 +2,9 @@
 
 ⭐ 480 · Python · MIT · 推送 2026-12-29 · [GitHub](https://github.com/DeHor-Labs/mcp-fiscal-brasil) · [官网](https://fiscal.dehor.dev) · 组织维护
 
-**面向 AI 助手的巴西税务数据 MCP 服务器（44 个工具）**
+**连接 AI 助手与巴西财税数据的 MCP 服务器**
 
-连接 AI 助手、ERP、CRM 与巴西财政体系的 MCP 服务器：提供 CNPJ/CPF 查询、Simples Nacional、NF-e 解析与校验、DANFE PDF 生成、XMLDSig 签名验证、SPED/eSocial 离线分析、税制比较与供应商风险评分等 44 个工具，含 6 个高层 agent 工具。多数工具无需 API 密钥，离线表格（NCM/CFOP/CNAE）内置，支持 2026 税改（IBS/CBS）；部分 SEFAZ 工具需本地 A1 证书（mTLS）。除 MCP 外提供 CLI、REST API 与 Node.js wrapper。
+面向巴西财税场景的 MCP 服务器，提供 44 个工具覆盖 CNPJ/CPF 查询、NF-e/NFC-e 解析校验、DANFE PDF 生成、SPED/eSocial 离线分析、Simples Nacional 查询及 2026 税改（IBS/CBS）内容；内嵌 NCM/CFOP/CNAE 离线参考表，多数工具无需注册或 API key。除 MCP 外提供 CLI、REST API 与 Web UI demo，供应商尽调、批量筛查、税制比较等 6 个高层 agent 工具；SEFAZ mTLS 相关操作需用户自备 A1 证书（可选）。
 
 ## 筛选速览
 
@@ -20,26 +20,26 @@
 
 ## 能力要点
 
-- 44 个工具覆盖 CNPJ、NF-e、SPED、eSocial、Simples Nacional 与 2026 税改
-- 离线解析：NF-e XML 解析、XSD 校验、DANFE PDF 生成、XMLDSig 签名验证
-- 多数工具零注册、无 API 密钥，SEFAZ 高级工具可选启用 A1 证书（mTLS 本地处理）
-- 多种接口：MCP 服务器、CLI、REST API（含 Web UI demo）与 Node.js wrapper 预览
+- 44 个财税工具，含 6 个高层 agent 工具（供应商风险评分、批量筛查、税制比较等）
+- NF-e XML 离线解析、XSD 校验、XMLDSig 签名校验与 DANFE PDF 生成
+- 内嵌 NCM/CFOP/CNAE 离线参考表，基础工具无需 API key
+- 多接口形态：MCP 服务器、CLI（mcp-fiscal）、REST API 与 Web UI demo
 
 ## 适用场景
 
-- 让 AI 助手用自然语言查询 CNPJ、供应商合规与 Simples Nacional 状态
-- 批量筛查供应商并生成 0-100 风险评分
-- 在对话中校验 NF-e 密钥、解析发票 XML 并生成 DANFE
-- 比较 MEI、Simples、Lucro Presumido 与 Lucro Real 税制场景
+- 在 Claude Desktop 中用自然语言查询 CNPJ、Simples Nacional 与 NF-e 状态
+- 采购前对供应商做合规筛查与风险评分
+- 将 NF-e/SPED 文件交给 AI 助手做解析与摘要
+- 为 ERP 或内部自动化接入巴西财税查询能力
 
 ## 场景标签
 
-`数据分析` · 领域:效率与自动化
+`文档解析` · 领域:知识与检索
 
 ## 证据(README 行号)
 
 > L68: `mcp-fiscal-brasil` conecta assistentes de IA, ERPs, CRMs e automações internas ao universo fiscal brasileiro: **CN
-> L3:  O único servidor MCP com suporte nativo a NF-e, NFS-e, SPED, eSocial, Simples Nacional e Reforma Tributária 2026 (I
+> L70: Ele não tenta ser um catálogo genérico de dados públicos. A proposta é ser uma vertical de produto: transformar con
 > L99: - **Múltiplas interfaces**: além do servidor MCP, agora CLI (`mcp-fiscal`), REST API (`mcp-fiscal-api`) com Web UI 
 
 ## 星数曲线
@@ -56,4 +56,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-24 · 置信度 mid · 依据 README sha `e3ad94aeef68` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-30 · 置信度 mid · 依据 README sha `6b5e73ca6ea4` · [字段定义](../../DATASET.md)*

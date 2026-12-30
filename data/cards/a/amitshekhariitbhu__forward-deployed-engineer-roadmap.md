@@ -2,9 +2,9 @@
 
 ⭐ 1,949 · Markdown · Apache-2.0 · 推送 2026-12-29 · [GitHub](https://github.com/amitshekhariitbhu/forward-deployed-engineer-roadmap) · [官网](https://outcomeschool.com/program/ai-and-machine-learning) · 个人维护
 
-**成为 AI Forward Deployed Engineer 的分步学习路线图**
+**面向想成为 AI 落地工程师者的分步学习路线图**
 
-由 Outcome School 创始人 Amit Shekhar 维护的职业学习路线图，按 FDE 参与客户项目的生命周期组织为 Step 0 至 Step 13，每步配免费博客与配套视频。内容覆盖机器学习基础、LLM 原理、模型选型、Prompt/Context Engineering、RAG、AI Agent、评测可观测、安全防护与系统部署等主题，声明将持续更新。无代码或安装内容，纯阅读材料，面向零 AI 背景的入门者。
+由 Outcome School 创始人维护的 Forward Deployed Engineer（FDE）学习路线图，按客户参与生命周期（发现、原型、验证、加固、部署）组织为 0-13 步，每步列出配套博客与视频链接，覆盖 ML 基础、LLM 原理、模型选型、提示/上下文工程、RAG、AI Agent、评测可观测、安全等内容。声明将持续更新，博客面向零基础读者免费开放。无代码与安装内容。
 
 ## 筛选速览
 
@@ -20,16 +20,16 @@
 
 ## 能力要点
 
-- 按 FDE 客户交付生命周期（发现→原型→验证→加固→部署）排序的学习路径
-- 每个主题配一篇免费博客，多数附配套视频
-- 覆盖 LLM、RAG、Agent、评测、安全、部署全链路主题清单
-- 声明持续更新路线图内容
+- 按 FDE 参与生命周期组织的分步路线（Step 0-13）
+- 每个主题配套免费博客，部分配有视频
+- 覆盖 RAG、Agent、MCP、评测、安全等 AI 工程主题
+- 声明会随新主题持续更新
 
 ## 适用场景
 
-- 我想转岗成为 AI 方向的 Forward Deployed Engineer
-- 为零 AI 背景的工程师找一条循序渐进的学习顺序
-- 面试 FDE 岗位前按主题清单查漏补缺
+- 想转做 AI 落地工程师的人按顺序自学
+- 面试 FDE 岗位前查漏补缺各主题
+- 为客户交付 AI 系统时参考各阶段所需知识
 
 ## 场景标签
 
@@ -38,8 +38,8 @@
 ## 证据(README 行号)
 
 > L5: > Forward Deployed Engineer Roadmap - A step-by-step roadmap to become a Forward Deployed Engineer (FDE) in AI, with
+> L46: Almost every FDE engagement follows the same path. This roadmap is ordered to match it.
 > L63: - Inside each step, read the blogs in the given order. Every blog explains one concept in simple words with example
-> L70: ### Step 0: Must Know
 
 ## 星数曲线
 
@@ -55,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-27 · 置信度 high · 依据 README sha `da458c4ae144` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-30 · 置信度 high · 依据 README sha `3d7ab154a18d` · [字段定义](../../DATASET.md)*

@@ -2,9 +2,9 @@
 
 ⭐ 42,414 · Python · GPL-3.0 · 推送 2026-12-29 · [GitHub](https://github.com/ahujasid/mcp-for-blender) · [官网](https://www.mcp-for-blender.com/) · 个人维护
 
-**用 MCP 把 Blender 3D 接入各类 LLM 客户端的插件**
+**用任意 LLM 通过 MCP 控制 Blender 进行 3D 建模**
 
-由 Blender 插件与 MCP 服务器两部分组成：插件在 Blender 内启动 socket 服务器接收并执行命令，MCP 服务器实现 Model Context Protocol 并与插件通信，使 Claude Desktop、Claude Code、Cursor、VS Code 等 MCP 客户端能操作 Blender。支持对象创建/修改/删除、材质控制、多视角截图供 AI 自检、AI 直接编写 Blender Python 代码，以及调用 Poly Haven、Sketchfab、Meshy、Tripo、Hunyuan3D 等资产与生成服务。提供一键安装脚本、uvx/pipx/py 手动路径与 Docker 运行方式。声明为第三方集成，非 Blender 官方出品，采用 GPL v3 许可。
+通过 MCP（Model Context Protocol）将 Blender 与 LLM 客户端连接的社区插件：Blender 插件内启动 socket 服务器，MCP 服务器对接 Claude Desktop、Cursor、Codex 等 AI 应用，使 AI 能创建/修改/删除 3D 对象、控制材质、执行 Blender Python 代码并进行多角度视觉自检。另可调用 Meshy、Tripo、Hyper3D Rodin、Hunyuan3D 等生成 3D 模型及图像/视频。提供 safe mode 校验脚本；socket 无鉴权，需保持 localhost。
 
 ## 筛选速览
 
@@ -27,26 +27,26 @@
 
 ## 能力要点
 
-- 插件（Blender 内 socket 服务器）+ MCP 服务器双组件架构
-- 对象操作、材质控制、多视角截图自检与 AI 直接编写 Blender Python
-- 接入 Poly Haven/Sketchfab 资产及 Meshy、Tripo、Hyper3D Rodin、Hunyuan3D、World Labs Atlas 生成服务
-- 一键安装脚本自动检测并配置多个 MCP 客户端，另支持 Docker 运行
+- Socket 服务器实现 Blender 与 MCP 客户端双向通信
+- AI 直接写并执行 Blender Python 代码，支持多角度渲染自检
+- 集成 Poly Haven/Sketchfab/Poly Pizza 资产及 Meshy、Tripo、Hyper3D Rodin、Hunyuan3D、World Labs Atlas 生成
+- Safe mode 校验脚本，阻止文件读写/网络访问等风险操作
 
 ## 适用场景
 
-- 用自然语言在 Blender 中创建和修改 3D 场景
-- 让 AI 通过截图检查并迭代自己的建模结果
-- 在 Blender 中生成 AI 3D 模型与视频
+- 用自然语言让 AI 建模并创建 3D 场景
+- AI 辅助修改材质、颜色与对象属性
+- 通过多角度视图让 AI 检查自己的建模结果
 
 ## 场景标签
 
- · 领域:3D建模/AI 工具集成
+`编码 Agent` · 领域:编码与开发
 
 ## 证据(README 行号)
 
 > L1: MCP for Blender — Connect Blender to any LLM
-> L126: |**Two-way communication**|Connect Claude AI to Blender through a socket-based server|
-> L143: 2. **MCP Server** (`src/blender_mcp/server.py`) — a Python server that implements the Model Context Protocol and c
+> L6: Prompt-assisted 3D modeling, scene creation, and manipulation, driven by AI.
+> L142: 1. **Blender Addon** (`addon.py`) — a Blender addon that creates a socket server within Blender to receive and exe
 
 ## 星数曲线
 
@@ -62,4 +62,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-22 · 置信度 high · 依据 README sha `0fbe95340819` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-30 · 置信度 high · 依据 README sha `a0c35c223ca2` · [字段定义](../../DATASET.md)*

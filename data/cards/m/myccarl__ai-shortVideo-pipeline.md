@@ -2,9 +2,9 @@
 
 ⭐ 854 · Python · MIT · 推送 2026-12-29 · [GitHub](https://github.com/myccarl/ai-shortVideo-pipeline) · [官网](https://myccarl.github.io/ai-shortVideo-pipeline/) · 个人维护 · 中文 README
 
-**自托管 AI 短视频工厂：一个想法进，成片出**
+**自托管 AI 短视频工作台：一个想法生成成片**
 
-自托管的全流程 AI 短视频生成系统：从主题出发经脚本、分镜、逐镜生成、配音字幕到成片，共七层流水线架构（主题/创意/视觉/音频/后期/分发/优化）。画布上将主角、场景、道具关联到每个镜头，支持局部重拍与 480p 草稿→1080p 成片。通过配置接入 Kling、Seedance、Atlas Cloud 等图像/视频后端，Java 网关聚合 DeepSeek/Qwen/GLM 并带故障转移与熔断；按条目计费、预算与月度限额，支持多客户工作区隔离。依赖 Docker 部署。
+自托管的短视频生成工作台：在画布上关联主角、场景与道具，逐镜头生成、审阅与局部重拍，可将产品照片转为带配音、字幕、价格卡的带货视频。流水线覆盖脚本撰写、事实收集、分镜、配音定时与逐镜头生成，支持按工作区隔离的多客户订单与移动端审阅。后端为 Python API 与 Java 网关，前端 Vue，通过 docker compose 一键启动；生成调用外部模型 API，需配置各家密钥；成本在生成前给出估算。
 
 ## 筛选速览
 
@@ -20,17 +20,16 @@
 
 ## 能力要点
 
-- 24 种效果模板（运镜、转场、产品镜头），单图或双图输入
-- 画布资产管理：主角/场景/道具跨镜头复用，变更只标记受影响镜头
-- 多模型故障转移与熔断：Resilience4j 保护，失败后端自动轮换
-- CLIP 文图一致性门控与音画同步四级自动修复
+- 画布关联主角/场景/道具，仅标记受影响镜头重拍
+- 24 个效果模板与支持时长/画幅估算
+- 模型可配置（Kling/Seedance 等），普通片段支持有序 fallback
+- 多客户工作区、逐条计费与月度限额
 
 ## 适用场景
 
-- 把商品照片和卖点做成 9:16 带货视频
-- 保持同一角色形象拍摄系列短视频
-- 按客户隔离工作区并设置月度生成预算
-- 本地零成本体验完整流程（WEB_FAKE_PIPELINE=1）
+- 把产品照片做成带配音字幕的竖屏带货视频
+- 用一致角色逐镜头生成短剧或解说片
+- 以订单流程管理客户视频的审阅与交付
 
 ## 场景标签
 
@@ -38,9 +37,9 @@
 
 ## 证据(README 行号)
 
-> L3:  Animate a photo or turn a single idea into a finished film.
-> L163: - **Seven-layer pipeline architecture**: Topic (L1) → Creative (L2) → Visual (L3) → Audio (L4) → Post-production (
-> L69: |🏢 **Multi-customer** Username/password sign-in, one workspace per customer, isolated data and separate limits.|🔌 *
+> L43:  Click a poster to play a three-shot sample. Each film combines Kling Image 4.0 keyframes, Kling 4.0 Flash clips, C
+> L112: |🏢 **Multi-customer** Username/password sign-in, one workspace per customer, isolated data and separate limits.|🔌 
+> L149: git clone https://github.com/myccarl/ai-shortVideo-pipeline.git
 
 ## 星数曲线
 
@@ -56,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-27 · 置信度 mid · 依据 README sha `93dd5e07b792` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-30 · 置信度 low · 依据 README sha `ba6f383114be` · [字段定义](../../DATASET.md)*

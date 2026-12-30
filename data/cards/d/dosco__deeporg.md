@@ -1,10 +1,10 @@
 # dosco/deeporg
 
-⭐ 3,268 · Go · Apache-2.0 · 推送 2026-12-29 · [GitHub](https://github.com/dosco/deeporg) · [官网](https://deeporg.io) · 组织维护
+⭐ 3,268 · Go · Apache-2.0 · 推送 2026-12-29 · [GitHub](https://github.com/dosco/deeporg) · [官网](https://deeporg.io) · 个人维护
 
-**让企业员工用自然语言查询和操作内部数据库/API/文件/代码的 AI agent**
+**面向企业的 AI agent，统一查询操作数据库、API、文件与代码**
 
-面向企业部署的 AI agent：连接公司已有的数据库、数仓、API、文件和源码，用户用自然语言提问，agent 自动定位相关表并生成查询，由底层 GraphJin 引擎编译为单条数据库查询执行。查询执行前会校验访问规则，变更操作默认等待人工批准。通过脚本/npm/brew/Windows 安装包/Docker 部署，要求 SQLite 或 PostgreSQL 作为存储，可经 MCP 接入 Claude Code 等客户端。v4 不支持从 v3 自动迁移。
+DeepORG（前身为 GraphJin）是一个 AI agent，用自然语言回答问题并对企业已有系统（数据库、数仓、API、文件、源码）执行变更。机制上不为每个系统手写工具，而是给 agent 一张可搜索的连接地图，由 agent 自行生成查询；底层 GraphJin 引擎把查询编译为单条数据库查询，并按用户访问规则校验，变更默认等待批准。提供安装脚本、npm、brew、Windows 包与 Docker 镜像，内置 SQLite/PostgreSQL/MySQL/MariaDB 元数据存储，可通过 MCP 接入 Claude Code 等客户端。
 
 ## 筛选速览
 
@@ -20,25 +20,27 @@
 
 ## 能力要点
 
-- 自动生成查询并经访问规则校验，无需逐个手写工具
-- 变更类操作默认等待用户批准
-- 提供基准测试与可评分的 agent 训练环境
-- 通过 MCP 端点供 Claude Code 等客户端调用
+- agent 自主生成查询，底层引擎编译为单条数据库查询
+- 按访问规则校验，变更默认等待批准
+- MCP 服务器接口，支持 Claude Code 客户端接入
+- 同一套机制可将组织系统转为带评分的 agent 训练环境
 
 ## 适用场景
 
-- 员工用自然语言查询公司数据库和数仓
-- 统一接入数据库、API、文件等多类数据源做问答
-- 在企业自有系统上评测或用强化学习训练 agent
+- 用自然语言直接查询公司数据库、数仓与文件
+- 让 agent 在访问规则约束下对系统执行变更并审批
+- 在自己的系统上对 agent 做基准测量或强化学习训练
+- 从 Claude Code 中调用组织内部数据能力
 
 ## 场景标签
 
-`数据分析` `模型评测` · 领域:效率与自动化
+`数据分析` · 领域:效率与自动化
 
 ## 证据(README 行号)
 
 > L11: DeepORG is an AI agent that answers questions and makes changes across the
-> L71: you ask a question. DeepORG 4 requires a fresh SQLite or PostgreSQL store and the same
+> L41: Underneath is GraphJin, the open-source engine that compiles each query into a
+> L88: claude mcp add --transport http --scope user deeporg http://127.0.0.1:8080/api/v1/mcp
 
 ## 星数曲线
 
@@ -54,4 +56,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-27 · 置信度 high · 依据 README sha `43a3c4809539` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-30 · 置信度 high · 依据 README sha `a11b20683c35` · [字段定义](../../DATASET.md)*

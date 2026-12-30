@@ -2,9 +2,9 @@
 
 ⭐ 407 · TypeScript · Apache-2.0 · 推送 2026-12-29 · [GitHub](https://github.com/spencermarx/open-code-review) · 个人维护
 
-**给 AI 辅助开发者的多智能体代码审查 CLI 与仪表盘**
+**面向 AI 辅助开发的多智能体代码评审 CLI 与仪表盘**
 
-一个 npm CLI 加浏览器仪表盘，为 AI 辅助开发流程提供多智能体代码审查：Tech Lead 智能体按 8 阶段流程编排最多 28 种审查者角色独立并行审查代码，审查者之间以 AGREE/CHALLENGE/CONNECT/SURFACE 结构化辩论后合成最终报告。支持按需求文件审查、多轮迭代、20+ 文件变更集的 Code Review Map、GitHub PR 发布与自定义审查者。前提条件为 Node.js ≥22.5、Git 与已安装的 AI 编码助手，需配合 Claude Code 或 OpenCode 运行。
+以 npm CLI 分发的代码评审编排工具：由 Tech Lead agent 按 8 阶段流程调度多个评审 agent 独立审查 git diff，随后进入结构化辩论（AGREE/CHALLENGE/CONNECT/SURFACE），最终合成去重排序的评审报告。内置 28 个评审 persona（含 Martin Fowler、Kent Beck 等命名角色），支持自定义与临时评审者。依赖已安装的 AI 编码助手（Claude Code 或 OpenCode），评审结果通过浏览器仪表盘管理，可发布到 GitHub PR。支持多轮评审与基于 spec 的需求核对。
 
 ## 筛选速览
 
@@ -20,17 +20,17 @@
 
 ## 能力要点
 
-- 8 阶段工作流中多个审查者智能体独立并行审查并聚合发现
-- 审查者间结构化辩论（AGREE/CHALLENGE/CONNECT/SURFACE）后再合成报告
-- 28 种内置审查者角色，支持持久化自定义与一次性内联审查者
-- 不同审查者可配置不同模型，仪表盘自动发现已装厂商可用模型
+- 多 agent 冗余评审 + 辩论式合成（8 阶段工作流）
+- 28 个内置评审 persona，支持持久/临时自定义角色
+- 基于 node:sqlite 的仪表盘：运行评审、分诊、发布 GitHub PR
+- 每个评审者可配置不同模型（多模型团队）
 
 ## 适用场景
 
-- 在合并前用多个 AI 审查者交叉审查大型变更集
-- 对照 spec/proposal/验收标准逐条核验代码是否满足需求
-- 把团队审查结果以团队口吻或单人自然口吻发布到 GitHub PR
-- 为大型重构生成 Code Review Map 并在仪表盘中分节浏览
+- 对大型 changeset 生成结构化导航与依赖图后再评审
+- 让多个评审 agent 对照 spec 验证需求落实情况
+- 将团队评审综合结果以人声风格发布到 GitHub PR
+- 在反馈修复后进行第二轮迭代评审
 
 ## 场景标签
 
@@ -39,8 +39,8 @@
 ## 证据(README 行号)
 
 > L3:  Customizable multi-agent code review for AI-assisted development
-> L25: `ocr init` detects your installed AI tools (Claude Code, Cursor, Windsurf, and 11 more) and configures each one aut
-> L175: OCR follows an 8-phase workflow orchestrated by a Tech Lead agent:
+> L39: - **Multi-agent redundancy** — Multiple reviewer instances examine your code independently. Different attention pat
+> L182: |4. Parallel Reviews|Each reviewer examines code independently based on your team config|
 
 ## 星数曲线
 
@@ -56,4 +56,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-11-25 · 置信度 high · 依据 README sha `e3ff8ceb066c` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-30 · 置信度 high · 依据 README sha `2104908e4bff` · [字段定义](../../DATASET.md)*

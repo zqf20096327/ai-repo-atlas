@@ -2,9 +2,9 @@
 
 ⭐ 4,329 · Python · MIT · 推送 2026-12-28 · [GitHub](https://github.com/ai-robots-txt/ai.robots.txt) · [官网](https://github.com/ai-robots-txt/ai.robots.txt/releases.atom) · 组织维护
 
-**给网站管理员提供封禁 AI 爬虫的清单与服务器配置**
+**屏蔽 AI 训练爬虫的 robots.txt 与服务器配置清单**
 
-收录各类 AI 相关爬虫的清单仓库，提供 robots.txt 以及 Apache (.htaccess)、Nginx、Caddy、HAProxy、lighttpd 五种 Web 服务器的拦截配置文件，站点管理员可直接部署以阻止列表中的 AI 爬虫访问。清单遵循 Robots Exclusion Protocol (RFC 9309)，通过 GitHub release 发版并支持 RSS/Atom 订阅更新；另收录 Traefik 插件、检测工具等第三方相关资源。许可部分提及通过 RSL 向 AI 公司授权内容的做法。
+维护一份用于排除 LLM 训练爬虫及 LLM 调用的 bot 的清单，仓库提供 robots.txt（实现 RFC 9309 Robots Exclusion Protocol）以及 Apache (.htaccess)、Nginx、Caddy、HAProxy、lighttpd 的拦截配置片段，站长可将其纳入自己的站点配置。不排除用于常规搜索索引的爬虫。通过 GitHub release 发布新版本，并提供 RSS/Atom 订阅更新，接受社区贡献新增 bot 条目。
 
 ## 筛选速览
 
@@ -20,26 +20,26 @@
 
 ## 能力要点
 
-- 提供 robots.txt 及 Nginx/Apache/Caddy/HAProxy/lighttpd 拦截配置文件
-- robots.txt 实现 Robots Exclusion Protocol (RFC 9309)
-- 通过 GitHub release 发版并支持 RSS/Atom 订阅更新
-- 收录 Traefik 插件、AI 爬虫检测工具等第三方资源
+- 提供 robots.txt 及 Apache/Nginx/Caddy/HAProxy/lighttpd 五种服务器拦截配置文件
+- robots.txt 实现 Robots Exclusion Protocol（RFC 9309）
+- 通过 GitHub release 发布并支持 RSS/Atom 订阅清单更新
+- 接受社区贡献新增 bot 条目，并有发布流程说明
 
 ## 适用场景
 
-- 为网站部署配置阻止 AI 爬虫抓取内容
-- 阻止爬虫数据被用于 AI 模型训练
-- 跟踪清单更新以应对新增 AI 爬虫
+- 给个人或企业网站屏蔽 AI 训练爬虫
+- 在 Nginx/HAProxy 等服务器配置中直接引入拦截规则
+- 订阅清单更新以跟进新增的 AI 爬虫
 
 ## 场景标签
 
- · 领域:Web运维/隐私保护
+ · 领域:网站运维/反爬虫
 
 ## 证据(README 行号)
 
-> L5: This list contains AI-related crawlers of all types, regardless of purpose. We encourage you to contribute to and im
-> L13: This repository provides the following files in the top-level directory[^root]:
-> L22: `robots.txt` implements the Robots Exclusion Protocol (RFC 9309).
+> L5: The goal of this project is to exclude robots ("bots") used to train AI Large Language Models (LLMs) and bots invoke
+> L15: This repository provides the following files in the top-level directory[^root]:
+> L24: `robots.txt` implements the Robots Exclusion Protocol (RFC 9309).
 
 ## 星数曲线
 
@@ -55,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-11-23 · 置信度 high · 依据 README sha `c82d1b7da0d0` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-30 · 置信度 high · 依据 README sha `cb593855a8ac` · [字段定义](../../DATASET.md)*

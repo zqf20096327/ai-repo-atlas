@@ -2,9 +2,9 @@
 
 ⭐ 1,140 · Rust · Apache-2.0 · 推送 2026-12-29 · [GitHub](https://github.com/CurvineIO/curvine) · [官网](https://curvineio.github.io) · 组织维护 · 中文 README
 
-**面向 AI 训练与推理的云原生分布式文件系统**
+**面向 AI 训练/推理/Agent 的云原生分布式缓存文件系统**
 
-用 Rust 编写的分布式文件系统，在对象存储之上提供完整 POSIX 语义，内置内存→SSD→HDD 多级分布式缓存。通过 FUSE、S3 网关、Hadoop FileSystem API、Java/Python/Rust SDK 与 Kubernetes CSI driver 提供访问；元数据经 Raft 复制，文件与对象路径 1:1 映射，缓存失效时数据仍可从对象存储直接读取。支持单集群 50 亿文件规模，提供 Docker 单节点脚本、Helm charts 与源码构建三种部署方式，为 CNCF Sandbox 项目。
+用 Rust 编写的分布式文件系统，在对象存储（S3 及兼容存储、HDFS 等）之上提供完整 POSIX 语义与内存→SSD→HDD 多级分布式缓存。通过 FUSE、S3 网关、Hadoop FileSystem API、Java/Python/Rust SDK 及 Kubernetes CSI 驱动接入，元数据经 Raft 复制。面向 AI 训练 I/O 加速、LLM 推理 KV 缓存、Agent 平台存储及 OLAP/大数据场景，为 CNCF Sandbox 项目，Apache 2.0 许可。
 
 ## 筛选速览
 
@@ -16,31 +16,31 @@
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |
 | 安装摩擦 | `low` | 无编译、无系统依赖或容器化 |
-| 成熟度 | `idea` | |
+| 成熟度 | — | 结构信号不足 |
 
 ## 能力要点
 
-- 对象存储之上的 POSIX 文件系统（FUSE 通过 1,129 项 LTP 测试）
-- 内存→SSD→HDD 多级缓存，自动热点提升与逐出
-- Kubernetes CSI driver 动态供给，卷创建仅是 mkdir
-- 文件与 S3 对象路径 1:1 映射，可脱离系统直接读取
+- 对象存储上的 POSIX 文件系统，文件与对象路径 1:1 映射
+- 内存→SSD→HDD 多级缓存，自动热数据提升与淘汰
+- Kubernetes CSI 驱动动态供应，Helm 部署
+- 单集群支持 50 亿文件，内置指标与 Web UI
 
 ## 适用场景
 
-- 为上万个有状态 agent pod 提供毫秒级 POSIX 工作区
-- 在 GPU 节点旁缓存训练数据集与 checkpoint
-- 通过缓存跨区域分发模型权重
-- 为 StarRocks 等存算分离引擎缓存热数据
+- 为 GPU 集群缓存训练数据集与 checkpoint
+- 给上万有状态 Agent Pod 提供毫秒级 POSIX 工作区
+- 跨区域分发模型权重
+- 为 StarRocks/Spark 等引擎缓存热数据或提供 shuffle 存储
 
 ## 场景标签
 
- · 领域:AI 基础设施/存储
+ · 领域:AI 基础设施/云原生存储
 
 ## 证据(README 行号)
 
-> L27:  The AI-native, cloud-native file system.
 > L28:  Full POSIX semantics on top of object storage, with a built-in multi-tier distributed cache.
-> L38: Object storage is cheap and durable, but AI workloads expect a fast local file system. Curvine sits between the two
+> L29:  Built in Rust for AI training, inference, and AI agent platforms.
+> L96: |**OLAP acceleration**|Caches hot data for compute-storage separated engines such as StarRocks.|
 
 ## 星数曲线
 
@@ -56,4 +56,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-16 · 置信度 high · 依据 README sha `d50086fc05a4` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-30 · 置信度 high · 依据 README sha `e899fe4fce79` · [字段定义](../../DATASET.md)*

@@ -1,10 +1,10 @@
 # Generated-Computers/GCPU
 
-⭐ 374 · Python · Apache-2.0 · 推送 2026-12-29 · [GitHub](https://github.com/Generated-Computers/GCPU) · [官网](https://generatedcomputers.com) · 组织维护
+⭐ 374 · Python · Apache-2.0 · 推送 2026-12-29 · [GitHub](https://github.com/Generated-Computers/GCPU) · [官网](https://generatedcomputers.com) · 个人维护
 
-**让 AI agent 的代码与沙箱全在 GPU 内运行的系统**
+**为 AI agent 提供完全运行在 GPU 内的沙箱与推理运行时**
 
-GCPU 将调度器、agent 记忆、文件系统、shell 和工具整体搬进 GPU：CPU 完成启动后即被停止，每个 agent 回合在一个常驻 CUDA graph 内循环执行（调度、推理、执行工具、恢复）。提供 GPU 内存中的 copy-on-write 工作区（fork 约 15 µs）、加密模式（明文仅存在于 GPU 显存）与策略校验的工具调用。可通过 MCP 接入 Claude Code/Cursor，提供 Python SDK 与 OpenAI 兼容 API 服务 Hugging Face 模型。要求 Linux x86-64、NVIDIA GPU、CUDA 12.8 工具链与 g++，构建默认针对 sm_80。
+GCPU 将调度器、agent 记忆、文件系统、shell 和工具全部重建在 GPU 内存中，通过一个持续运行的 CUDA 图执行每个 agent 回合，CPU 仅负责启动后即停止。支持加密模式使明文只存在于 GPU 内存，每个 agent 拥有可写时拷贝 fork 的工作区（bash/git/python3/sqlite3），并可拉起 Hugging Face 模型提供 OpenAI 兼容 API。要求 Linux x86-64、NVIDIA GPU 与 CUDA 12.8 工具链，默认针对 sm_80 构建。提供 MCP 服务器与 Python SDK 供外部 agent 接入。
 
 ## 筛选速览
 
@@ -20,17 +20,17 @@ GCPU 将调度器、agent 记忆、文件系统、shell 和工具整体搬进 GP
 
 ## 能力要点
 
-- CPU 启动后停止，agent 回合在单个 CUDA graph 内循环完成
-- GPU 内存中的文件系统与沙箱，支持微秒级 fork 与 128 分支并行验证
-- 加密模式：prompts/文件/代码仅在 GPU 显存解密，host 只持密文
-- 以 MCP 服务器形式接入 Claude Code/Cursor/Antigravity，另提供 Python SDK
+- 单一 CUDA 图内完成调度、推理与工具执行，启动后 CPU 使用为 0
+- GPU 内存文件系统上 fork 约 15µs，支持每条命令前存 checkpoint 回滚
+- 加密模式下提示词/文件/代码仅在 GPU 内存解密，宿主只持有密文
+- ./gcpu 可下载并运行 Hugging Face 模型，提供 OpenAI 兼容 API 与 MCP/Python SDK 接入
 
 ## 适用场景
 
-- 给现有 coding agent 换上 GPU 沙箱并支持回滚与分支验证
-- 多租户场景下在单卡 GPU 上跑带配额与密钥的 agent 服务
-- 处理受监管数据时让 agent 在加密 enclave 中工作
-- 本地运行 Hugging Face 模型并获得 OpenAI 兼容 API
+- 为编码 agent 提供 GPU 内沙箱，每条命令可回滚、只返回通过测试的 diff
+- 在同一 GPU 上并发测试 32–128 个候选补丁并保留通过者
+- 在受监管数据的隔离 enclave 中运行私有 agent
+- 把已有 Claude Code/Cursor agent 的工具执行接入 GPU 沙箱
 
 ## 场景标签
 
@@ -56,4 +56,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-26 · 置信度 mid · 依据 README sha `c2bf09cc1312` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-30 · 置信度 mid · 依据 README sha `5dc94fb0ff59` · [字段定义](../../DATASET.md)*

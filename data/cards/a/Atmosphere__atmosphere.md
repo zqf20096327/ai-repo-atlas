@@ -2,9 +2,9 @@
 
 ⭐ 3,846 · Java · Apache-2.0 · 推送 2026-12-29 · [GitHub](https://github.com/Atmosphere/atmosphere) · [官网](https://async-io.live) · 组织维护
 
-**面向 JVM 团队的实时 AI Agent 运行时框架**
+**JVM 上的 AI Agent 实时运行时框架：统一传输、治理与多适配器**
 
-为 JVM 平台提供 AI agent 的实时运行框架：一个 @Agent 类经 AgentRuntime SPI 分发到 Spring AI、LangChain4j、Anthropic、Cohere 等 12 个运行时适配器，令牌经可过滤的 broadcaster 通过 WebSocket、SSE、长轮询、gRPC（可选 WebTransport/HTTP3）流向客户端，并以 MCP、A2A、AG-UI 及 Slack/Telegram/Discord 等渠道暴露。内置治理（策略准入、人工审批、成本上限、PII 改写）、持久会话与恢复、血缘记录。框架本身不托管模型权重，编排由用户选择的主机容器负责。
+面向 JVM 的实时事件驱动 AI agent 框架：一个 @Agent 注解声明的 agent 通过统一广播管线在 WebSocket、SSE、长轮询、gRPC（可选 WebTransport/HTTP3）上流式输出，并提供策略准入、@AgentScope、人工审批（HITL）、成本上限、PII 改写、管理端 kill switch 等治理机制。通过 AgentRuntime SPI 提供 12 个运行时适配器（Spring AI、LangChain4j、Anthropic、Cohere、Google ADK、Koog 等），同一 agent 代码可切换适配器；以 MCP、A2A、AG-UI 协议及 Slack/Telegram/Discord 等渠道模块暴露。明确不托管模型权重，宿主容器负责计算与调度。
 
 ## 筛选速览
 
@@ -20,26 +20,26 @@
 
 ## 能力要点
 
-- 一个 @Agent 类经 SPI 在 12 个运行时适配器间可切换
-- WebSocket/SSE/长轮询/gRPC 统一 broadcaster 流式传输，支持 MCP/A2A/AG-UI 协议
-- 内置治理：人工审批（HITL）、策略准入、成本上限、PII 改写、管理员开关
-- 持久会话、检查点与重连安全的断点续跑
+- @Agent 注解默认携带完整 deep-agent 能力：记忆、write_todos 计划、虚拟文件系统、子 agent 委托
+- AgentRuntime SPI 12 个适配器，能力由契约测试钉定
+- 持久化 HITL 审批、可恢复会话、默认开启的 lineage 观测
+- MCP、A2A、AG-UI 协议端点与 Slack/Telegram/Discord/WhatsApp/Messenger 渠道适配
 
 ## 适用场景
 
-- 在已有 JVM/Spring 技术栈中构建带治理的 AI agent 服务
-- 同一 agent 通过 MCP、A2A、AG-UI 及聊天渠道多端暴露
-- 需要人工审批与审计血缘的 agent 生产部署
+- 在既有 JVM/Spring Boot 技术栈中接入受治理的多渠道 AI agent
+- 为 agent 对接 MCP/A2A/AG-UI 客户端与消息渠道
+- 需要人工审批与可恢复长任务的生产级 agent 工作流
 
 ## 场景标签
 
-`Agent 框架` · 领域:Agent 开发
+`Agent 框架` `多智能体` · 领域:Agent 开发
 
 ## 证据(README 行号)
 
 > L5:  The real-time engine for AI agents on the JVM. Tokens flow from the LLM runtime to the client through a broadcaster
+> L35: |Runtime dispatch|`atmosphere-ai` `AgentRuntime` SPI + 12 adapters with contract-tested capability flags|Model host
 > L130: `atmosphere-ai` ships the `AgentRuntime` SPI plus the Built-in OpenAI-compatible adapter. Eleven additional adapte
-> L132: Atmosphere does not replace these frameworks. You keep the native framework for what it does best — its models, to
 
 ## 星数曲线
 
@@ -55,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-05 · 置信度 high · 依据 README sha `2d217df95381` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-30 · 置信度 high · 依据 README sha `cd64d20bd4b2` · [字段定义](../../DATASET.md)*

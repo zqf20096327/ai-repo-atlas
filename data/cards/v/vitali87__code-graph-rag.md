@@ -2,15 +2,15 @@
 
 ⭐ 5,493 · Python · MIT · 推送 2026-12-29 · [GitHub](https://github.com/vitali87/code-graph-rag) · [官网](https://code-graph-rag.com) · 个人维护
 
-**为多语言代码库构建知识图谱，供 AI 助手查询与安全重构**
+**面向开发者：将多语言代码库构建为知识图谱并支持查询与重构**
 
-Code-Graph-RAG 用 Tree-sitter 解析多语言代码库（可选编译器级前端与运行时 trace），将函数、类、模块及其关系存入嵌入式 SQLite 图数据库，无需数据库服务器。通过 cgr CLI、Python SDK 与 MCP 服务器提供确定性图查询、语义搜索和图验证的 AST 重构（rename、change-signature 等），支持死代码检测与结构重复检测。可作为 MCP 服务器接入 Claude Code 等外部 AI 助手直接查询和编辑代码库。需 Python 3.12+ 与 ripgrep，仅支持特定平台的预编译原生扩展。
+Code-Graph-RAG 用 Tree-sitter 解析多语言代码库，将函数、类、模块及其关系写入嵌入式 SQLite 图数据库，并通过 CLI（cgr）、Python SDK 和 MCP 服务提供确定性图查询、语义检索与图校验的代码重构（rename/move/extract 等）。支持单仓库多语言统一图结构，可选 Memgraph/Neo4j 后端；可通过 MCP 供 Claude Code 等外部 AI 助手调用。运行需 Python 3.12+ 与 ripgrep，原生扩展仅支持特定平台。
 
 ## 筛选速览
 
 | 维度 | 判定 | 备注 |
 |---|---|---|
-| AI 角色 | `ai-ecosystem` | LLM/agent 周边工具 |
+| AI 角色 | `ai-enhanced` | 去掉 AI 部分产品仍成立 |
 | 许可风险 | `permissive` | MIT |
 | 部署形态 | `library` | 以包/库形式分发 |
 | 模型依赖 | — | README 未给出锁定关系 |
@@ -20,26 +20,27 @@ Code-Graph-RAG 用 Tree-sitter 解析多语言代码库（可选编译器级前�
 
 ## 能力要点
 
-- Tree-sitter 解析 + 嵌入式 SQLite 图数据库，无需服务器或 Docker
-- 提供 cgr CLI、Python SDK 与 MCP 服务器三种访问方式
-- 图验证的 AST 安全重构：rename、change-signature、move、extract 等
-- 支持运行时 trace（测试运行或 eBPF profile）合并动态调用边
+- Tree-sitter 解析多语言代码库并构建嵌入式知识图谱（SQLite，无需图数据库服务器）
+- 通过 CLI、Python SDK 与 MCP 服务提供图查询、语义检索与 AST 安全重构
+- 可选编译器级前端（libclang、go/types 等）与运行时 trace 合并调用关系
+- 通过 ast-grep 支持结构性 AST 模式搜索与重写
 
 ## 适用场景
 
-- 让 Claude Code 等 AI 助手通过 MCP 直接查询和编辑代码库
-- 在 monorepo 中按符号查询调用者、被调用者、实现与测试
-- 查找死代码与结构重复
-- 对多语言代码库做图验证的安全重构
+- 查询任意符号的调用者、被调用者、实现与导入关系
+- 在多语言 monorepo 中做结构化代码搜索与安全重构
+- 从入口点出发检测死代码与结构重复
+- 让 Claude Code 等 MCP 客户端直接查询和编辑代码库
 
 ## 场景标签
 
-`知识图谱` `RAG` · 领域:知识与检索
+`知识图谱` `RAG` `语义搜索` · 领域:知识与检索
 
 ## 证据(README 行号)
 
 > L32: Code-Graph-RAG parses a multi-language codebase with Tree-sitter, sharpened by compiler-grade frontends and runtime
-> L60: 2. **Query, refactoring, and MCP layer** (`codebase_rag/`). Serves deterministic Cypher and graph queries, semantic
+> L64: 2. **Query, refactoring, and MCP layer** (`codebase_rag/`). Serves deterministic Cypher and graph queries, semantic
+> L122: You also need Python 3.12+ and `ripgrep`. The graph lives in an embedded SQLite file by default, so there is no da
 
 ## 星数曲线
 
@@ -55,4 +56,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-26 · 置信度 high · 依据 README sha `ca8ff88e8b82` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-30 · 置信度 high · 依据 README sha `9b24e1ee77d0` · [字段定义](../../DATASET.md)*

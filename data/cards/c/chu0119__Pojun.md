@@ -2,9 +2,9 @@
 
 ⭐ 1,017 · Go · AGPL-3.0 · 推送 2026-12-29 · [GitHub](https://github.com/chu0119/Pojun) · [官网](https://github.com/chu0119/Pojun/releases) · 个人维护 · 中文 README
 
-**AI 自主渗透测试平台：从目标输入到漏洞报告交付**
+**面向授权渗透测试的多 Agent 自主推进红队平台**
 
-以 Go 单体后端 + Next.js 前端 + PostgreSQL 构成的红队作战平台：输入一句话目标与授权范围后，由 planner/worker/mainagent 多 Agent 体系拆解并推进任务，覆盖 Web、小程序、APK、云/K8s、AD 等攻击面。关键机制包括目标闸门（criteria 未全达成不落 done）、L1–L4 证据分级、双图架构、三层上下文压缩、多通道 LLM 轮询与预算闸门，交付 Word/Markdown 漏洞报告。依赖 PostgreSQL，LLM 需在 UI 内配置。
+Go 单体后端 + Next.js 前端 + PostgreSQL 的渗透测试平台：输入一句话目标与授权范围后，由 planner/worker/mainagent 多 Agent 拆解目标、派发意图并执行，通过目标闸门、L1–L4 证据分级、四类流量绑定与 finding 回归库保证结果可验收与可复现；支持微信小程序/APK/源码/云/AD/合约等多攻击面、原生 C2 与后渗透、多通道 LLM 轮询与预算闸门，交付 Word/Markdown 报告。面向红队与授权安全测试场景，提供 Linux/macOS 一键安装脚本与 Docker 部署。
 
 ## 筛选速览
 
@@ -20,17 +20,17 @@
 
 ## 能力要点
 
-- 多 Agent 事件驱动推进：planner 派意图、worker 执行、目标闸门判定收官
-- L1–L4 证据分级 + 四类流量绑定 + 可重放的 finding 回归库
-- 多通道 LLM 池：轮询、熔断、角色路由、任务级预算闸门
-- 35 Skill / 13 MCP 预设 / 92 工具 / 16 Playbook，UI 配置
+- planner 派意图、worker CAS 领取执行、目标 criteria + goal_met 闸门的多 Agent 架构
+- L1–L4 证据分级、baseline/proof/verification/supporting 四类流量绑定与可重放回归 spec
+- 多通道 LLM 轮询、熔断、角色路由、任务级 token/USD/分钟预算闸门
+- 漏洞情报运营（NVD/KEV/GHSA/PoC/EPSS）与原生 C2、Payload Lab
 
 ## 适用场景
 
-- 授权渗透测试项目的多 Agent 自主推进与漏洞交付
-- SRC/众测任务中按 Program Profile 约束范围执行
-- 微信小程序、APK、云/K8s 等多攻击面的安全评估
-- 漏洞情报运营与 finding 回归复测
+- 对授权目标执行无人值守的渗透测试任务并留存全程证据
+- 管理 SRC/众测项目的范围约束与出口回执
+- 对漏洞修复结果做确定性回归复测
+- 运营漏洞情报时间流并反查自有资产指纹
 
 ## 场景标签
 
@@ -40,7 +40,7 @@
 
 > L7: **AI 自主渗透测试平台 · 从一句话目标到可交付漏洞报告**
 > L18: **Go 单体后端** · **Next.js 内嵌前端** · **PostgreSQL** · **多 Agent 自主推进** · **全程证据留痕**
-> L96: **这四件事，友商大多交给提示词；破军把它们全部做成了代码级机制**——目标闸门、
+> L217: |1|多 Agent 自主推进|planner 派意图、worker 执行、mainagent 接管对话；图变更驱动闭环|
 
 ## 星数曲线
 
@@ -56,4 +56,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-17 · 置信度 mid · 依据 README sha `0b78dd33b306` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-30 · 置信度 mid · 依据 README sha `ed37f4e0dc82` · [字段定义](../../DATASET.md)*

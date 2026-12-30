@@ -2,9 +2,9 @@
 
 ⭐ 1,210 · TypeScript · Apache-2.0 · 推送 2026-12-29 · [GitHub](https://github.com/FranciscoMoretti/chat-js) · [官网](https://chatjs.dev) · 个人维护
 
-**构建 AI 应用的脚手架工具集：界面+Agent+工具**
+**AI 应用构建框架：选界面配 agent 加工具**
 
-提供构建 AI 应用的基础组件：选择界面、配置 Agent 并添加所需工具，生成的源代码可自行编辑。以 npm 包形式分发，通过 npx 命令创建项目，要求 Node.js 24+。1.0 版本处于 beta 阶段，API、配置与生成代码在稳定版发布前可能变更，许可证为 Apache 2.0。主题标签涉及多 provider、MCP、Electron、Next.js 等，但 README 可见部分未展开细节。
+用于构建 AI 应用的框架，提供 Chat 和 Board 两个参考应用；用户选择界面、配置 agent 并添加所需工具，生成代码可自行修改源码。通过 npx 脚手架命令创建项目，需 Node.js 24 以上版本，配置 providers 后运行。当前 1.0 处于 beta 阶段，需使用 @beta 标签安装，API、配置与生成代码在稳定版发布前可能变更。采用 Apache 2.0 许可证。
 
 ## 筛选速览
 
@@ -20,24 +20,25 @@
 
 ## 能力要点
 
-- npx create 命令一键生成 AI 应用项目
-- 生成代码归用户所有、可自行编辑
-- 支持选择界面、配置 Agent、按需添加工具
+- 提供 Chat 与 Board 两个参考应用，可自选界面并配置 agent 与工具
+- npx 脚手架一键创建项目
+- 生成代码开源可编辑
+- 主题标签显示支持多 provider 与 MCP
 
 ## 适用场景
 
-- 快速创建带聊天界面的 AI 应用
-- 搭建可自定义工具的 Agent 项目
+- 快速搭建自己的 AI 聊天应用
+- 基于框架定制 agent 与工具集成
+- 参考 Chat/Board 示例开发 AI 应用界面
 
 ## 场景标签
 
-`代码生成` · 领域:编码与开发
+`聊天机器人` `Agent 框架` · 领域:Agent 开发
 
 ## 证据(README 行号)
 
-> L1: ChatJS — The building blocks for your AI app
-> L5: **The building blocks for your AI app.**
-> L7: Choose an interface, configure your agent, and add the tools you need. The source is yours to edit.
+> L7: ChatJS is a framework for building AI applications. Chat and Board are its reference apps. Choose an interface, conf
+> L11: > **ChatJS 1.0 is in beta.** Use `chat-js@beta` to try it. APIs, configuration, and generated code may change befor
 
 ## 星数曲线
 
@@ -53,4 +54,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-24 · 置信度 mid · 依据 README sha `a3f36b57f4d5` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-30 · 置信度 mid · 依据 README sha `57ec0f7a8323` · [字段定义](../../DATASET.md)*

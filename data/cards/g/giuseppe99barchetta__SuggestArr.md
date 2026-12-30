@@ -2,9 +2,9 @@
 
 ⭐ 1,441 · Python · MIT · 推送 2026-12-29 · [GitHub](https://github.com/giuseppe99barchetta/SuggestArr) · [官网](https://giuseppe99barchetta.github.io/SuggestArr/) · 个人维护
 
-**媒体服务器用户的自动推荐请求工具：根据观看记录自动向 Radarr/Sonarr 发起下载请求**
+**根据 Jellyfin/Plex/Emby 观看记录自动发起影视下载请求**
 
-SuggestArr 读取 Jellyfin、Plex 或 Emby 的观看历史，通过 TMDb 或任意 OpenAI 兼容 LLM（OpenAI、Ollama、OpenRouter、LiteLLM 等）生成相似内容推荐，并经 Seer 或直接向 Radarr/Sonarr 自动发起请求。支持多用户与请求审批、公共列表导入、下架清理、下一季跟进、内容过滤等自动化流程，提供 Web 界面、REST API 与 Swagger UI。需 Docker 或 Python 3 运行，TMDb API key 为必需，LLM、Trakt、Simkl 等为可选配置。
+自托管的媒体自动化工具：读取媒体服务器观看历史，通过 TMDb 或 OpenAI 兼容 LLM 生成相似片推荐，并经 Seerr 或直接向 Radarr/Sonarr 自动发起下载请求。支持多用户与审批流、AI 搜索、定时任务、清理自动化、续季跟进、Telegram/Discord 评分提示，提供 Web 界面与 REST API。需 Docker 或 Python 3 与 TMDb API key，数据库可选 SQLite/PostgreSQL/MySQL。
 
 ## 筛选速览
 
@@ -20,26 +20,26 @@ SuggestArr 读取 Jellyfin、Plex 或 Emby 的观看历史，通过 TMDb 或任�
 
 ## 能力要点
 
-- 从 Jellyfin/Plex/Emby 观看历史生成推荐并自动发起下载请求
-- 推荐源可选 TMDb 或任意 OpenAI 兼容 LLM（含本地 Ollama）
-- AI Search：用自然语言描述想看的内容并一键请求
-- 可选的请求审批、过期请求自动拒绝与清理自动化（默认关闭/干跑）
+- 从 Jellyfin/Plex/Emby 观看历史生成推荐并自动请求下载
+- TMDb 或任意 OpenAI 兼容 LLM（Ollama/OpenRouter/LiteLLM）作为推荐来源
+- AI 搜索：自然语言描述想看的内容并一键请求
+- 可选审批流、待处理暂停、过期请求自动拒绝等请求控制
 
 ## 适用场景
 
-- 让家庭媒体服务器根据我看的剧自动补充相似内容
-- 给多个用户分别生成推荐并保留审批环节
-- 定期导入 MDBList 或 Trakt 公共列表
-- 在有人快看完当前季时自动请求下一季
+- 家庭媒体服务器根据观看记录自动补充相似影片
+- 多用户环境下先审批再向 Radarr/Sonarr 发起下载
+- 追剧到季末自动请求下一季
 
 ## 场景标签
 
-`推荐系统` · 领域:学习与行业
+`工作流自动化` `推荐系统` · 领域:效率与自动化
 
 ## 证据(README 行号)
 
 > L17: SuggestArr automates media recommendations and download requests based on what you watch on **Jellyfin**, **Plex** 
 > L23: - **TMDb or AI**: similar titles from TMDb, or from any OpenAI-compatible LLM, including a local one such as Ollama
+> L30: - **Recommendations** from TMDb, or from any OpenAI-compatible LLM (OpenAI, Ollama, OpenRouter, LiteLLM…) with a sh
 
 ## 星数曲线
 
@@ -55,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-21 · 置信度 high · 依据 README sha `0b59a459ac4d` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-30 · 置信度 high · 依据 README sha `5e192ff6ac0d` · [字段定义](../../DATASET.md)*

@@ -2,9 +2,9 @@
 
 ⭐ 749 · TypeScript · Unlicense · 推送 2026-12-29 · [GitHub](https://github.com/matiasbattocchia/open-bsp-api) · [官网](https://web.openbsp.dev) · 个人维护
 
-**为企业和开发者统一接入 WhatsApp/Instagram/TikTok 消息与发布**
+**为企业和 agent 提供统一的 WhatsApp/Instagram/TikTok 消息与发布 API**
 
-开源 Business Service Provider 平台，用 Deno 与 Postgres 构建、由 Supabase 托管，通过官方 WhatsApp 与 Instagram API 收发消息，支持发帖、评论回复、DM、分析、定时队列与自动评论转 DM。API 基于 PostgREST，每张表即端点；提供 webhook 事件推送（签名重试 12 小时）、CLI、n8n 节点、MCP server 与 Claude Code 插件。轻量 agents 支持内置 MCP/SQL/HTTP 工具，高级 agent（OpenAI SDK 等）需作为外部服务部署。另提供付费托管版（$0–$99/月按消息量计费）。
+多租户商业消息平台：通过官方 WhatsApp、Instagram API 收发消息，支持 Instagram/TikTok 发帖、评论回复、DM、定时任务与分析，数据存于 Supabase 数据库，API 即 PostgREST 表端点。交付形态包括 REST API、MCP server（Streamable HTTP，OAuth 2.1 或 API key 鉴权）、CLI（npx 安装）、n8n 社区节点与 Claude Code 插件。内置轻量 agent 可挂 MCP/SQL/HTTP 客户端与计算器工具，架构上要求高级 agent 以外部服务部署（chat-completions/responses 协议）。提供托管版（按消息量分四档收费）与自托管部署。
 
 ## 筛选速览
 
@@ -20,26 +20,26 @@
 
 ## 能力要点
 
-- 一个 API/MCP/CLI/UI 覆盖 WhatsApp、Instagram、TikTok 三渠道
-- PostgREST 架构：每张表即 REST 端点，兼容 Supabase SDK
-- 内置 MCP server 与 Claude Code 插件，agent 可读取并回复消息
-- 多租户架构与 webhook 签名重试投递
+- REST/MCP/CLI/n8n/Claude Code 插件五种接入方式
+- Webhook 按标准签名投递，失败重试 12 小时
+- 内置轻量 agent 支持 chat-completions/responses 协议与 MCP/SQL/HTTP 工具
+- 托管版与自托管同一代码库，免费档每月 5k 条消息
 
 ## 适用场景
 
-- 用 agent 自动回复 WhatsApp 客户消息
-- 统一管理 Instagram/TikTok 发帖与评论
-- 把社媒对话接入 n8n 自动化流程
+- 用统一 API 管理多个组织在三个社交平台的私信与评论
+- 让 Claude/ChatGPT/Cursor 通过 MCP 收发和查看消息
+- n8n 工作流里让 AI 节点带着完整会话上下文自动回复
+- 以 Meta Business Partner 方案向其他企业提供消息服务
 
 ## 场景标签
 
-`工作流自动化` `聊天机器人` `Agent 框架` · 领域:Agent 开发
+ · 领域:社交/消息平台集成
 
 ## 证据(README 行号)
 
-> L3:  A single API, MCP, CLI or UI for WhatsApp, Instagram and TikTok
 > L12:  Open-source Business Service Provider. Built with Deno 🦕 and Postgres 🐘, powered by Supabase ⚡.
-> L176: OpenBSP API is a multi-tenant platform that connects to the official WhatsApp
+> L229: The `mcp` Edge Function exposes an MCP server
 
 ## 星数曲线
 
@@ -55,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-27 · 置信度 mid · 依据 README sha `57f1cc21f9c3` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-30 · 置信度 high · 依据 README sha `437870d643cd` · [字段定义](../../DATASET.md)*

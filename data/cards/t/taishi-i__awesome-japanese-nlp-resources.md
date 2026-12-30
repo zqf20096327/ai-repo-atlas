@@ -2,9 +2,9 @@
 
 ⭐ 1,044 · CC0-1.0 · 推送 2026-12-29 · [GitHub](https://github.com/taishi-i/awesome-japanese-nlp-resources) · [官网](https://awesome-japanese-nlp.org) · 个人维护
 
-**日语 NLP 资源清单：Python 库、LLM、词典与语料检索**
+**日语 NLP 资源清单：931 个仓库与 Claude Code/Codex 检索技能**
 
-收录面向日语自然语言处理的资源清单，覆盖 922 个 GitHub 仓库、749 个 Hugging Face 模型与数据集，以及 176 个支持日语的多语种库，按形态分析、句法解析、字符转换、预处理、分句等任务分类，附下载量/星标表格；提供配套网站按任务、热度与时效浏览。另提供 Claude Code 与 Codex 插件，内置 1,450+ 条数据集，支持 search、discover、compare、research 四个技能，自动按查询语言回复。许可证为 CC0-1.0。
+收录日语自然语言处理资源的策展清单：931 个 GitHub 仓库、805 个 Hugging Face 模型与数据集、176 个多语种资源，按形态分析、句法分析、字符转换、预处理、分句等类别组织，并附下载量/星标数据。附 Claude Code 与 Codex 插件，内置 1,450+ 资源数据集，提供 search/discover/compare/research 四个技能，按查询语言自动选择中英日回复。许可证 CC0-1.0。
 
 ## 筛选速览
 
@@ -15,22 +15,21 @@
 | 部署形态 | `None` |  |
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |
-| 安装摩擦 | `medium` | 含编译或系统依赖之一 |
+| 安装摩擦 | `low` | 无编译、无系统依赖或容器化 |
 | 成熟度 | — | 结构信号不足 |
 
 ## 能力要点
 
-- 收录 922 个 GitHub 仓库与 749 个 Hugging Face 模型/数据集
-- 按形态分析、解析、转换、预处理、分句等 NLP 任务分类组织
-- Claude Code/Codex 插件含 search、discover、compare、research 四个技能
-- 配套网站按任务、流行度与更新时间浏览资源
+- 收录 931 个 GitHub 仓库与 805 个 Hugging Face 模型/数据集
+- Claude Code 与 Codex 共用同一套技能与捆绑数据（4 个技能）
+- 技能按查询语言自动切换回复语言
+- 资源条目附每周下载量、总下载量、星标与最近提交信息
 
 ## 适用场景
 
-- 为日语分词/解析等任务查找合适的 Python 库
-- 查找日语语料、词典与数据集
-- 通过 Claude Code 直接检索和对比日语 NLP 工具
-- 调研日语 LLM 资源的生态现状
+- 查找日语分词、形态分析或句法分析的 Python 库
+- 为日语 LLM 寻找基准测试与语料数据集
+- 在 Claude Code/Codex 中检索和比较日语 NLP 工具
 
 ## 场景标签
 
@@ -38,8 +37,9 @@
 
 ## 证据(README 行号)
 
-> L10: A curated list of resources dedicated to Python libraries, llms, dictionaries, and corpora of NLP for Japanese
-> L30: ## Claude Code & Codex Plugin
+> L8: A curated list of resources dedicated to Python libraries, llms, dictionaries, and corpora of NLP for Japanese
+> L41: Search, discover, and track Japanese NLP resources directly from Claude Code or Codex using the `awesome-japanese-n
+> L63: |`/awesome-japanese-nlp-resources:search <query>`|Search the bundled 1,450+ resource dataset|
 
 ## 星数曲线
 
@@ -55,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-27 · 置信度 high · 依据 README sha `7c6d55d8f2e2` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-30 · 置信度 high · 依据 README sha `307ff28d7ba6` · [字段定义](../../DATASET.md)*

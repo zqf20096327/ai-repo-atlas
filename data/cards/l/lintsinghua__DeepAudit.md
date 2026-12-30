@@ -2,9 +2,9 @@
 
 ⭐ 7,502 · Python · AGPL-3.0 · 推送 2026-12-29 · [GitHub](https://github.com/lintsinghua/DeepAudit) · 组织维护 · 中文 README
 
-**多 Agent 代码安全审计工具：自动化漏洞发现与沙箱验证**
+**面向开发者/安全人员的多智能体代码漏洞审计工具，自动发现并验证漏洞**
 
-DeepAudit 是一个基于 LLM 多 Agent 的代码安全审计系统，由 FastAPI 后端与 React 前端组成。用户导入 Git 仓库或 ZIP 后，系统用 Tree-sitter AST、SQLite FTS5、调用图构建确定性代码索引，运行 6 阶段对抗式多 Agent 流程（Baseline→Architect→Parallel Hunt→Critic→Verifier→Report），通过 HardGate 校验引用、沙箱运行 PoC 回归测试，导出 Markdown/JSON/HTML/PDF 报告。支持 GitHub/GitLab/Gitea 导入、可配置 20+ LLM 提供商与本地 Ollama，覆盖 10+ 编程语言。
+基于 FastAPI + React 的代码安全审计平台，将静态扫描信号与确定性代码智能（Tree-sitter AST、SQLite FTS5、调用图、按需 LSP，可选 Joern/CodeQL）结合，运行 6 阶段对抗式多智能体流程（Baseline→Architect→Parallel Hunt→Critic→Verifier→Report），并通过 HardGate 校验每条引用证据；Verifier 在沙箱中运行回归测试或构建跨文件证据链，支持 Markdown/JSON/HTML/PDF 报告导出、检查点续跑、GitHub/GitLab/Gitea 导入与 ZIP 上传，可配置 20+ LLM 提供商与本地 Ollama。提供 OWASP Benchmark 评测数据。闭源版另有 CVE 发现记录。
 
 ## 筛选速览
 
@@ -20,27 +20,27 @@ DeepAudit 是一个基于 LLM 多 Agent 的代码安全审计系统，由 FastAP
 
 ## 能力要点
 
-- 6 阶段对抗式多 Agent 审计引擎，Critic 与 Verifier 独立评审
-- 确定性代码索引（Tree-sitter AST、SQLite FTS5、调用图、按需 LSP）
-- Docker 沙箱运行离线 SAST 工具（Semgrep、Bandit、Gitleaks 等）
-- 支持 20+ LLM 提供商、本地 Ollama 与自定义 OpenAI 兼容中转
+- 6 阶段对抗式多智能体引擎（Hunt/Critic/Verifier 分离）与 HardGate 引用校验
+- 两层确定性代码智能：Tree-sitter AST、SQLite FTS5、调用图、按需 LSP，可选 Joern/CodeQL
+- 沙箱内运行 Semgrep/Bandit/Gitleaks 等 8 种离线 SAST 工具
+- 支持 20+ LLM 提供商、自定义中转与本地 Ollama，界面中英双语
 
 ## 适用场景
 
-- 对项目代码做全仓库安全审计并生成报告
-- 对静态扫描器信号做误报甄别与验证
-- 团队多项目管理与增量断点续审
-- 检测 SQL 注入、XSS、命令注入等 12 类漏洞
+- 对 Git 仓库或 ZIP 项目做全库安全审计并生成修复建议
+- 替代人工复核 SAST 扫描器的告警、过滤误报
+- 私有化部署下用 Ollama 对代码做漏洞检测
+- 按 OWASP Top 10 规则集批量检查代码质量与安全
 
 ## 场景标签
 
-`代码审查` `网络安全` `多智能体` · 领域:Agent 开发
+`多智能体` `代码审查` `网络安全` `模型评测` · 领域:Agent 开发
 
 ## 证据(README 行号)
 
+> L32: - **Ground-Up Architecture Rebuild (Replacing RAG with Deterministic Code Intelligence):** Fully retires the legacy
 > L167: **DeepAudit v4.0.0** connects static scanner signals to the exact files, symbols, and cross-file call paths that p
 > L172: |**6-Phase Adversarial Multi-Agent Engine**|HardGate validates every citation against actual source; Critic and Ve
-> L179: |**Runtime Configuration & Bilingual UI**|Configure 20+ LLM providers, custom relays, and local Ollama in the brow
 
 ## 星数曲线
 
@@ -56,4 +56,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-26 · 置信度 high · 依据 README sha `41b3e43d6ea0` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-30 · 置信度 high · 依据 README sha `43663ee5bb95` · [字段定义](../../DATASET.md)*

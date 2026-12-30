@@ -2,9 +2,9 @@
 
 ⭐ 1,756 · HTML · MIT · 推送 2026-12-29 · [GitHub](https://github.com/mohitagw15856/pm-claude-skills) · [官网](https://mohitagw15856.github.io/pm-claude-skills/) · 个人维护 · 中文 README
 
-**给 AI 助手用的 1,879 个职业技能 markdown 技能库**
+**面向职场人士的 1,882 个 markdown 格式 AI agent 技能清单库**
 
-开源（MIT）的 Agent Skills 库，每个技能是一个 SKILL.md 纯文本文件，内容为完成一项职业任务的框架、输出模板、质量检查与反模式，覆盖 PRD、postmortem、租约解读、双语合同核对、法律文书等场景。通过 npx 安装、Claude Code 插件目录、MCP 服务器或粘贴卡等三种途径进入 agent，另为无人值守 agent（Claude Duet）提供 21 个带审批门控规则的技能。维护者声明技能未经执业律师审阅。
+开源（MIT）的 Agent Skills 仓库：1,882 个技能，每个为单个 SKILL.md 文件，内容含任务框架、输出模板、质量检查与反模式，覆盖 PRD 撰写、事后复盘、租约解读、薪资核对等职业任务，按 237 个包、35 个职业组织。通过 npx 安装或在 Claude Code 插件目录获取，兼容 Claude、ChatGPT、Gemini、Cursor、Codex 等 35+ agent。CI 含 SkillCheck 结构检查、安全审计、注入测试套件；1,525 个技能带 eval 用例，399 个有模型评审分数，183 个高风险技能中 0 个有专业人员评审（README 自述）。
 
 ## 筛选速览
 
@@ -20,16 +20,17 @@
 
 ## 能力要点
 
-- 1,879 个单文件 markdown 技能，MIT 许可
-- 三种接入途径：技能文件夹、粘贴卡（含中文技能卡）、只读 MCP 服务器
-- 21 个面向无人值守 agent 的 Duet-ready 技能，内置发送/支付前审批规则
-- 支持离线 bundle 与 npmmirror 中国大陆镜像安装
+- 1,882 个纯 markdown 技能文件，按 237 个包/35 个职业组织
+- npx pm-claude-skills add 一行安装，支持中国大陆 npm 镜像
+- CI 门禁：SkillCheck 结构检查、安全审计、15 个提示注入测试文档
+- 1,525 个技能带 eval 用例，399 个有模型盲评分数（自述数据）
 
 ## 适用场景
 
-- 让 Claude/ChatGPT/Cursor 按资深标准产出 PRD、风险清单等交付物
-- 法律团队用本地模型在机器上核对双语合同
-- 为短信/iMessage/WhatsApp 上的 agent 配置口袋技能卡
+- 让 AI 助手按资深标准撰写 PRD、周报、会议纪要
+- 求职者用 AI 模拟面试与申请材料
+- 用技能让 AI 在付款前设置限额、解读合同/租约
+- 中文用户获取写周报、公务员面试模拟等入门技能
 
 ## 场景标签
 
@@ -37,8 +38,8 @@
 
 ## 证据(README 行号)
 
-> L52: **PM Skills is a free, open-source library of 1879 Agent Skills.** Each skill is one plain-markdown `SKILL.md` file
-> L160:  Three routes for a skill into an AI agent: a paste card for any agent with a chat box such as Meta Muse, ChatGPT 
+> L15: **PM Skills is a free, open-source library of 1882 Agent Skills.** Each skill is one plain-markdown `SKILL.md` file
+> L64: - **Checked on every change, in CI:** structure (SkillCheck, all 1,882 skills at the L3 gate), a security audit, a 
 
 ## 星数曲线
 
@@ -54,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-27 · 置信度 high · 依据 README sha `ce509991d9df` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-30 · 置信度 high · 依据 README sha `5225c4fb9458` · [字段定义](../../DATASET.md)*

@@ -2,9 +2,9 @@
 
 ⭐ 16,350 · Kotlin · Apache-2.0 · 推送 2026-12-29 · [GitHub](https://github.com/T8RIN/ImageToolbox) · 个人维护
 
-**Android 端高级图像编辑应用：裁剪、滤镜、OCR、去背景等**
+**Android 图片编辑器：裁剪滤镜抠图 OCR 等 AI 增强修图**
 
-基于 Kotlin 与 Jetpack Compose 的 Android 图像处理应用，功能覆盖批量处理、600+ 滤镜链、EXIF 编辑、OCR、文档扫描、背景移除等。提供 FOSS 与 Market 两种发行版：FOSS 版用 Zxing/OpenCV/LiteRT 等开源组件，Market 版部分功能改用 ML Kit 并含 Analytics 等谷歌依赖。通过 GitHub Releases、Google Play、F-Droid 等渠道分发 APK，也可从源码用 Gradle 构建。
+基于 Kotlin 与 Jetpack Compose 的 Android 图像编辑应用，功能覆盖裁剪、600+ 滤镜链、批量处理、EXIF 编辑、背景移除、文档扫描、OCR 等。提供 FOSS 与 Market 两种构建版本，两者在二维码扫描、背景移除、文档扫描等功能上使用不同的实现依赖（如 LiteRT、ML Kit、OpenCV）。用户可从 Releases、Google Play、F-Droid、Obtainium 获取 APK，也可从源码克隆并用 Gradle 构建。
 
 ## 筛选速览
 
@@ -26,27 +26,26 @@
 
 ## 能力要点
 
-- 600+ 滤镜并可组成滤镜链（色彩调整、模糊、抖动、LUT 等）
-- FOSS 与 Market 双发行版，功能组件对照明确
-- 自动背景移除（LiteRT / ML Kit）、OCR、文档扫描
-- 批量处理与 EXIF 元数据编辑
+- 600+ 滤镜组成的滤镜链与批量处理
+- FOSS 版与 Market 版双构建渠道，FOSS 版移除 Google 依赖与分析组件
+- 自动背景移除支持 LiteRT（FOSS）或 LiteRT + ML Kit（Market）
+- 从 Releases/Google Play/F-Droid/Obtainium 获取 APK，支持源码构建
 
 ## 适用场景
 
-- 在手机上批量裁剪、加水印、调色照片
-- 扫描文档并做透视矫正与去背景
-- 查看和编辑图片的 EXIF 元数据
-- 作为 F-Droid 用户安装无谷歌依赖的图片工具
+- 在 Android 手机上裁剪、调色和批量处理照片
+- 移除图片背景或扫描文档
+- 查看和编辑图片的 EXIF 数据
 
 ## 场景标签
 
-`图像视频处理` `OCR` · 领域:感知与多模态
+`OCR` `图像视频处理` · 领域:感知与多模态
 
 ## 证据(README 行号)
 
 > L42: ImageToolbox is a versatile image editing tool designed for efficient photo manipulation. It allows
 > L43: users to crop, apply filters, edit EXIF data, erase backgrounds, and even enhance images with AI.
-> L94: |Auto Background Remover|LiteRT|LiteRT, ML Kit|
+> L89: # ⚔️ FOSS vs MARKET
 
 ## 星数曲线
 
@@ -62,4 +61,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-27 · 置信度 high · 依据 README sha `72841a853937` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-30 · 置信度 mid · 依据 README sha `86fae8749a0c` · [字段定义](../../DATASET.md)*

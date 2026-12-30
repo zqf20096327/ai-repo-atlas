@@ -2,9 +2,9 @@
 
 ⭐ 356 · TypeScript · Apache-2.0 · 推送 2026-12-29 · [GitHub](https://github.com/mnardit/beetroot-releases) · [官网](https://max.nardit.com/beetroot) · 个人维护
 
-**给 Windows 用户的开源剪贴板管理器：可搜索历史、标签、OCR 与可选 AI**
+**Windows 剪贴板管理器：可搜索历史、标签、OCR 与自选 AI 转换**
 
-基于 Tauri/Rust 的 Windows 10/11 剪贴板管理器：保存可搜索的剪贴历史（重启后保留），支持模糊搜索、正则、按来源应用/标签过滤、片段合并粘贴、星标与自动清理（默认 500 条，可调至 1000 或不限）。内置离线文本工具（排序/去重）与 Windows OCR 提取截图文字；AI 功能需用户自备 API key（OpenAI/Gemini/Anthropic/DeepSeek）或本地模型（Ollama/LM Studio）。提供 26 种界面语言与 9 个主题，经 WinGet/安装包/Microsoft Store 分发，数据本地存储、不上传使用统计。
+面向 Windows 10/11 的免费开源剪贴板管理器，用 Rust/Tauri 构建。核心功能：跨重启保存的可搜索历史（支持模糊匹配、正则、按来源应用过滤）、标签系统（预置 4 个可改名标签）、离线文本转换（排序/去重）、调用 Windows OCR 的截图取词，以及可选 AI 转换（翻译/摘要/自定义提示词）。AI 部分需用户自带 API key（OpenAI/Gemini/Anthropic/DeepSeek）或本地模型（Ollama/LM Studio），密钥存于 Windows Credential Manager。历史默认上限 500 条，数据库本地存储且不加密，无遥测。提供 9 主题、26 种界面语言。
 
 ## 筛选速览
 
@@ -20,17 +20,17 @@
 
 ## 能力要点
 
-- 可搜索剪贴历史：容错搜索、正则、标签过滤、按来源应用过滤，重启后保留
-- 右键截图用 Windows OCR 离线提取文字，Alt+T 菜单提供离线文本变换
-- BYOK AI：OpenAI/Gemini/Anthropic/DeepSeek API key 或 Ollama/LM Studio 本地模型，支持图像理解
-- 密码掩码、按应用排除保存、本地不加密数据库存储，26 种语言 9 主题
+- 可搜索剪贴板历史：支持模糊匹配、正则、来源应用过滤，重启后保留
+- 标签系统与星标保护，自动清理不删除带标签/星标的剪贴项
+- 右键截图调用 Windows OCR 提取文本，安装语言包后可离线使用
+- 可选 AI 转换：自带 key（OpenAI/Gemini/Anthropic/DeepSeek）或本地模型（Ollama/LM Studio）
 
 ## 适用场景
 
 - 找回上周复制过的命令或文本片段并快速粘贴
-- 给剪贴内容打标签分类，按 #标签检索素材
-- 从截图离线提取文字，或离线排序/去重文本
-- 用自己的 API key 或本地模型翻译、总结剪贴内容
+- 多段文本合并粘贴与按标签整理剪贴内容
+- 从截图提取文字而无需联网
+- 用自选模型对剪贴文本做翻译或摘要
 
 ## 场景标签
 
@@ -55,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-18 · 置信度 high · 依据 README sha `437cf1d999e6` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-30 · 置信度 high · 依据 README sha `fc6c9f1bda9d` · [字段定义](../../DATASET.md)*

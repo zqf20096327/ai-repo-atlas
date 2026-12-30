@@ -2,9 +2,9 @@
 
 ⭐ 386 · TypeScript · Apache-2.0 · 推送 2026-12-29 · [GitHub](https://github.com/griddynamics/rosetta) · [官网](https://griddynamics.github.io/rosetta/) · 组织维护
 
-**为 AI 编码代理加载团队共享工程规范与工作流的治理框架**
+**为 AI 编码 agent 提供团队级工程治理与上下文的框架**
 
-以插件形式嵌入既有 AI 编码工具（Claude Code、Cursor、Copilot、Codex 等）的治理与上下文框架：把团队的共享指令、架构约定、技能与工作流在每次会话中加载给代理。核心机制为三要素——route（按任务规模选择轻量或完整流程）、tools（可单独调用的技能）、gates（需用户明确批准句的检查点）。所有内容以 Git 版本管理，可在企业自有边界内运行；不向外部服务器传输代码。
+Grid Dynamics 开源的工程治理与上下文框架：将团队的共享指令、架构规范、工作流与门控以 Git 版本化方式加载进 AI 编码 agent 的每个会话。核心机制为路线（有序阶段的工作流）、技能（可单独调用的知识点）与门控（agent 须等待用户显式批准句才继续）。以插件形式安装到 Claude Code、Cursor、Copilot、Codex 等既有工具，不引入专有 agent，代码不外传，Apache-2.0 许可。
 
 ## 筛选速览
 
@@ -20,26 +20,26 @@
 
 ## 能力要点
 
-- route/tools/gates 三机制：工作流分阶段、技能按需调用、显式批准门
-- 支持 Claude Code、Cursor、Copilot、Codex、Antigravity、OpenCode 等多种工具
-- 内容 Git 版本化，可完全在企业自有边界内运行，无代码外传
-- 自动将请求归类到十五种请求类型并匹配对应工作流
+- 路线/技能/门控三类机制组织团队工程规范
+- 以插件形式接入 Claude Code、Cursor、Copilot、Codex、Antigravity、OpenCode
+- 大型变更有三道人工审批门控，设计/计划先于代码批准
+- 全部内容 Git 版本化，可在自有边界内运行
 
 ## 适用场景
 
-- 让团队共享同一套工程规范而非各自维护提示词
-- 大型特性开发中在设计、计划、实现各阶段设置人工批准点
-- 在既有 AI 编码工具中引入可复用的技能与工作流
+- 团队统一 AI 编码 agent 的指令与架构约束
+- 大型功能开发中要求 agent 在设计、计划、实现各阶段经人工批准
+- 为组织定制共享的 agent 技能与工作流
 
 ## 场景标签
 
-`提示工程` · 领域:Agent 开发
+`提示工程` `工作流自动化` `Agent 框架` · 领域:Agent 开发
 
 ## 证据(README 行号)
 
 > L14: That's why we built Rosetta — open-source engineering governance and context for AI coding agents. It's not another
 > L22: Rosetta gives your agent a **route**, **tools** and **gates**.
-> L26: - **Gates.** Points where you decide. The agent stops until you reply with an explicit approval sentence; "ok" is n
+> L49: ```sh
 
 ## 星数曲线
 
@@ -55,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-25 · 置信度 high · 依据 README sha `76676874c3a6` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-30 · 置信度 high · 依据 README sha `52e9931f15db` · [字段定义](../../DATASET.md)*

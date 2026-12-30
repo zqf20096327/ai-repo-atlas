@@ -2,9 +2,9 @@
 
 ⭐ 27,885 · Python · Apache-2.0 · 推送 2026-12-29 · [GitHub](https://github.com/langbot-app/LangBot) · [官网](https://space.langbot.app/cloud) · 组织维护 · 中文 README
 
-**把 AI 机器人接入聊天平台的部署运行平台**
+**把 AI 助手接入聊天平台的机器人与 Agent 运行框架**
 
-将 AI 助手部署到 Slack、Discord、Telegram、微信、QQ、飞书等聊天应用的开源自托管平台，支持 Workflow、Agent、知识库与插件机制。提供 Web 仪表盘管理机器人、处理器与知识库，支持流式输出、工具调用、代码沙箱、限流与敏感词过滤。可接入云端模型或 Dify、Coze、n8n、Langflow 等既有应用，并内置 MCP Server、CLI（lbctl）等供 coding agent 部署管理的结构化接口。部署方式包括云服务、桌面应用、一键脚本、Docker Compose 等。
+自托管或云端的对话机器人框架：将大模型、Dify/Coze/n8n/Langflow 等已有 Agent 应用接入 Discord、Telegram、Slack、QQ、微信/企业微信、飞书、钉钉等聊天平台，用于社群问答、团队内部文档检索、定时任务工作流和客服应答。提供 Web 仪表盘管理工作流编辑器、知识库、插件/MCP/Skills 市场与监控；内置异常处理、限流、敏感词过滤、角色协作与 CSV 导出。支持 Cloud、桌面应用、一键脚本、Docker Compose 及 Sealos/Railway/Kubernetes 等部署方式，Apache 2.0 许可并提供企业支持。
 
 ## 筛选速览
 
@@ -26,17 +26,17 @@
 
 ## 能力要点
 
-- 官方维护 Discord/Telegram/Slack/LINE/QQ/微信/企业微信/飞书/钉钉共 9 类平台适配
-- 接入 OpenAI/Claude/Gemini/DeepSeek 等云端模型，或经 Ollama/LM Studio 运行本地模型
-- 可视化工作流画布与 n8n 流程对接，支持定时与事件触发
-- 内置 MCP Server、lbctl CLI、AGENTS.md 与 llms.txt，供 agent 自动化部署管理
+- 官方维护 8 个聊天平台适配，另有 KOOK、Matrix、WhatsApp 等社区适配
+- 可直连 Dify、Coze、n8n、Langflow 已有应用，或接入 OpenAI、DeepSeek、Gemini 等云模型及 Ollama、LM Studio 本地模型
+- 可视化工作流画布与知识库，Web 仪表盘统一管理多平台机器人
+- 内置 MCP Server、lbctl CLI、AGENTS.md 与 llms.txt 供 AI Agent 部署和管理实例
 
 ## 适用场景
 
-- 在社群群里部署回答问题、维护秩序的 AI 机器人
-- 让团队在 Slack/飞书里检索内部文档、总结讨论
-- 把产品 FAQ 与价格放入知识库做客服问答
-- 用可视化画布编排定时提醒与事件报名等工作流
+- 在 QQ/Discord 群里让机器人根据社区文档回答新成员问题
+- 接入 Slack/飞书/钉钉让同事在聊天里检索内部文档和总结讨论
+- 把产品指南与 FAQ 放入知识库做企微客服自动应答
+- 用定时/事件触发的工作流做提醒、报名与告警转发
 
 ## 场景标签
 
@@ -44,9 +44,8 @@
 
 ## 证据(README 行号)
 
-> L5:  Bring AI assistants into Slack, Discord, Telegram, WeChat, QQ, Lark and other chat apps to look after your communit
-> L121: Connect major cloud models including OpenAI, Anthropic Claude, Google Gemini, DeepSeek, Qwen / Alibaba Cloud Baili
-> L131: Conversations support multi-turn context, tool calling, images and files, streaming responses and an isolated code
+> L4:  Bring AI assistants into Slack, Discord, Telegram, WeChat, QQ, Lark and other chat apps to look after your communit
+> L120: Connect major cloud models including OpenAI, Anthropic Claude, Google Gemini, DeepSeek, Qwen / Alibaba Cloud Baili
 
 ## 星数曲线
 
@@ -62,4 +61,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-27 · 置信度 high · 依据 README sha `bed61486b03a` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-30 · 置信度 high · 依据 README sha `d478a58a545e` · [字段定义](../../DATASET.md)*

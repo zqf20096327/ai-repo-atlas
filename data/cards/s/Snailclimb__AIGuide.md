@@ -2,9 +2,9 @@
 
 ⭐ 820 · 推送 2026-12-28 · [GitHub](https://github.com/Snailclimb/AIGuide) · [官网](https://javaguide.cn/ai/) · 个人维护 · 中文 README
 
-**面向后端等开发者的 AI 应用开发与面试学习指南**
+**给后端开发者的 AI 应用开发与 AI 编程实战教程集**
 
-由 JavaGuide 作者维护的开源学习指南，内容按大模型基础、RAG、AI Agent、Java AI 框架（Spring AI）、AI 系统设计、AI 编程（Claude Code/Codex 等）与面试题等专题组织，提供在线阅读站点。文章覆盖 API 调用、评测体系、上下文工程、MCP、Skills、Trace 可观测等工程实践，并附带可安装的 Agent Skills（配图、编码规范）。内容持续更新，不含可运行的代码工程本身。
+由 JavaGuide 作者维护的中文知识库，整理 AI 应用开发与 AI 编程两个方向的学习资料：AI 应用开发覆盖大模型基础、Agent、RAG、应用框架（Spring AI/LangChain4j/LangChain 等）与 AI 系统设计，附面试题路线；AI 编程部分讲解 Claude Code、Codex 等工具的使用技巧、原理剖析与十余个实战案例。内容以文章目录与外链形式组织，持续更新。
 
 ## 筛选速览
 
@@ -12,7 +12,7 @@
 |---|---|---|
 | AI 角色 | `ai-knowledge` | 知识聚合/清单类 |
 | 许可风险 | `none` | — |
-| 部署形态 | `library` | 以包/库形式分发 |
+| 部署形态 | `None` |  |
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |
 | 安装摩擦 | `low` | 无编译、无系统依赖或容器化 |
@@ -20,15 +20,16 @@
 
 ## 能力要点
 
-- 按学习顺序组织的大模型/RAG/Agent/系统设计专题文章
-- 覆盖 AI 应用开发与 AI 编程两线的面试题体系
-- 提供 xg-tech-diagrams、java-coding-standards 等可通过 npx 安装的 Agent Skills
+- AI 应用开发路线：模型接入→RAG→Agent→上线检查的渐进式实战序列
+- Java 与 Python 双技术栈框架讲解（Spring AI/LangChain4j/LangChain/LangGraph/LlamaIndex 等）
+- Claude Code 与 Pi 的内部机制剖析（上下文管理、Hooks、多 Agent 协作等）
+- 十余个 AI 编程实战案例，覆盖多模型与多种编程工具组合
 
 ## 适用场景
 
-- 系统学习 AI 应用开发与工程化落地路径
-- 准备 AI 应用开发与 Agent 项目面试
-- 了解 Claude Code 等编程工具的配置与工作流
+- 后端开发者给现有项目接入大模型能力时找学习路径
+- 准备 AI 应用开发岗位的面试复习
+- 学习 Claude Code/Codex 等 AI 编程工具的进阶用法
 
 ## 场景标签
 
@@ -36,9 +37,8 @@
 
 ## 证据(README 行号)
 
-> L5: 这份开源指南写给所有想系统学习 **AI 应用开发与 AI 工程化落地** 的同学：后端、前端、测试、架构师、技术管理者、产品技术同学都可以看。你不需要先转算法岗，也不需要一上来就啃训练框架和论文公式；这里重点放在 LLM、Agen
-> L13: 目前每篇文章都会尽量配上真实工程场景、关键参数、踩坑点和图解。内容还在持续更新，有帮助的话欢迎 Star，也欢迎提 Issue 一起补充。
-> L57: ## 面试题
+> L3: 你好，我是 JavaGuide 的作者。这里整理了我做 AI 应用和用 AI 写代码时积累的实战经验、原理解析和面试题。想给现有项目接入大模型，或是想用 Claude Code、Codex 改好手头的项目，都可以从这里开始。
+> L8: ## 目录
 
 ## 星数曲线
 
@@ -54,4 +54,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-15 · 置信度 high · 依据 README sha `2a493851b508` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-30 · 置信度 high · 依据 README sha `cc77361028bf` · [字段定义](../../DATASET.md)*

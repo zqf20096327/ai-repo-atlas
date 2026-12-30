@@ -2,9 +2,9 @@
 
 ⭐ 565 · Go · MIT · 推送 2026-12-28 · [GitHub](https://github.com/kelindar/search) · 个人维护
 
-**Go 嵌入式向量检索库：Q8 索引+本地/云端嵌入**
+**Go 嵌入式向量检索库：余弦相似度搜索与本地/云端文本嵌入**
 
-面向中小数据集的 Go 向量索引库，按余弦相似度做 Q8 量化检索并支持持久化；核心模块无原生依赖，嵌入来源可选：llama 子模块通过 llama.cpp 加载 GGUF 模型本地生成嵌入（GPU 层数为零时走 CPU），openai 子模块经 OpenAI 兼容 API（含 OpenRouter）获取云端嵌入，两者都满足自定义 Embedder 接口。版本 2 文件格式与 v1 不兼容，升级需重建索引；使用本地嵌入需自行编译原生库并放置到平台搜索路径。
+Go 库，提供 Q8 量化的余弦相似度向量索引，面向中小规模数据集，支持持久化。分三个模块：核心 search 无原生依赖；llama 模块通过 llama.cpp 与 purego 从本地 GGUF 模型生成嵌入（示例含 MiniLM 模型）；openai 模块经标准库调用 OpenAI 兼容 API（含 OpenRouter）。核心库与嵌入模块通过 go.mod 隔离，支持自定义 Embedder 接口。使用本地嵌入需编译 llama.cpp 封装库，版本 2 索引文件格式需重建 v1 索引。
 
 ## 筛选速览
 
@@ -20,16 +20,16 @@
 
 ## 能力要点
 
-- Q8 量化向量索引，归一化后以点积近似余弦相似度检索
-- llama 子模块经 llama.cpp/purego 本地生成 GGUF 嵌入，可配 GPU 层数
-- openai 子模块支持 OpenAI 兼容 API 与 OpenRouter，仅用标准库
-- 任意返回 []float32 的函数可作为自定义嵌入提供者接入索引
+- Q8 量化向量索引，点积近似余弦相似度，支持持久化与并发查询
+- llama 模块读取 GGUF 模型本地生成嵌入，零 GPU 层时用 CPU 运行
+- openai 模块支持 OpenAI 兼容 API 与 OpenRouter，批量嵌入按输入顺序返回
+- 自定义 Embedder 接口：任何返回 []float32 的函数均可作为向量来源
 
 ## 适用场景
 
-- 在 Go 服务内为文档建向量索引并做语义搜索
-- 用本地 GGUF 模型离线生成文本嵌入
-- 通过 OpenAI/OpenRouter 云端嵌入配合自定义维度与请求头
+- 在 Go 应用内为文档生成嵌入并做语义搜索
+- 不依赖外部服务、用本地 GGUF 模型计算文本向量
+- 切换云端嵌入服务商（OpenAI/OpenRouter）或自研嵌入函数
 
 ## 场景标签
 
@@ -37,9 +37,9 @@
 
 ## 证据(README 行号)
 
-> L11: A Q8 vector index for cosine similarity search for small and medium datasets, with optional local and cloud embeddi
-> L15: |`github.com/kelindar/search`|Vector indexing, search, and persistence. No native library required.|
-> L16: |`github.com/kelindar/search/llama`|Local GGUF embeddings through llama.cpp and purego.|
+> L9: # Vector search and embeddings
+> L17: |`github.com/kelindar/search`|Vector indexing, search, and persistence. No native library required.|
+> L18: |`github.com/kelindar/search/llama`|Local GGUF embeddings through llama.cpp and purego.|
 
 ## 星数曲线
 
@@ -55,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-28 · 置信度 high · 依据 README sha `a4b570a50ad0` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-30 · 置信度 high · 依据 README sha `199f6fff7ea8` · [字段定义](../../DATASET.md)*

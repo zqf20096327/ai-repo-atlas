@@ -1,10 +1,10 @@
 # Ptero-ai/Ptero
 
-⭐ 1,561 · PHP · Apache-2.0 · 推送 2026-12-28 · [GitHub](https://github.com/Ptero-ai/Ptero) · [官网](https://ptero.pro/) · 组织维护
+⭐ 1,561 · PHP · Apache-2.0 · 推送 2026-12-28 · [GitHub](https://github.com/Ptero-ai/Ptero) · [官网](https://ptero.pro/) · 组织维护 · 中文 README
 
-**免费多模型 AI 聊天平台，无需注册即可对话**
+**免注册的多模型 AI 聊天平台，支持自托管与嵌入 WordPress**
 
-开源的 AI 聊天平台，用户通过单一界面访问多个语言模型，支持一键切换模型对比输出、项目化工作区组织会话、聊天内上传管理文件的媒体库。对话默认存储在浏览器本地，项目聊天存储在服务器端。可作为 WordPress 插件安装，通过短代码嵌入聊天界面；前端为 JavaScript/HTML/CSS，后端为 PHP 与 REST API。GPL v2 许可，支持自托管。
+开源（GPL v2）的多模型 AI 聊天平台，用户通过单一网页界面访问多个语言模型，无需注册；支持一键切换模型比较输出、按项目组织会话、在聊天中上传与管理文件。对话默认存储于浏览器本地，仅项目会话存于其服务器。终端用户直接访问官网使用；WordPress 站点可下载插件并用短代码嵌入完整聊天界面。前端为 JavaScript，后端 PHP 提供 REST API，可自托管。
 
 ## 筛选速览
 
@@ -20,27 +20,27 @@
 
 ## 能力要点
 
-- 单界面访问多个语言模型，一键切换对比输出
-- 项目化工作区组织会话，聊天内文件上传与管理
-- 对话本地存储于浏览器，提供隐私优先设计
-- WordPress 插件形式，短代码嵌入聊天界面
+- 多模型访问与一键切换模型比较输出
+- 按项目组织的会话工作区与聊天媒体库
+- 无注册使用，对话本地存储
+- WordPress 插件形式可用短代码嵌入站点
 
 ## 适用场景
 
-- 不注册账号直接与多个 AI 模型对话
-- 为不同任务或客户按项目整理聊天记录
-- 在 WordPress 站点页面中嵌入 AI 聊天功能
-- 自托管私有聊天平台
+- 不注册账号直接与多个 AI 模型聊天
+- 把 AI 聊天界面嵌入自己的 WordPress 站点
+- 按项目/客户分类管理不同的 AI 对话
+- 自托管一个开源 AI 聊天前端
 
 ## 场景标签
 
-`聊天机器人` · 领域:对话与助手
+`聊天机器人` `AI 助手` · 领域:对话与助手
 
 ## 证据(README 行号)
 
-> L10: **Ptero** is a free, open-source AI chat platform that gives you instant access to multiple powerful language model
-> L38: - **Access Multiple AI Models**
-> L54: Ptero can be easily added to any WordPress site as a plugin.
+> L11: **Ptero** is a free, open-source AI chat platform that gives you instant access to multiple powerful language model
+> L40: - **One-Click Model Switching**: Instantly switch between different AI models to compare responses and find the bes
+> L55: Ptero can be easily added to any WordPress site as a plugin.
 
 ## 星数曲线
 
@@ -56,4 +56,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-11-23 · 置信度 high · 依据 README sha `d184b97cfa6e` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-30 · 置信度 high · 依据 README sha `ba5fe7754ce3` · [字段定义](../../DATASET.md)*

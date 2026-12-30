@@ -2,9 +2,9 @@
 
 ⭐ 4,044 · Python · NOASSERTION · 推送 2026-12-29 · [GitHub](https://github.com/TarrySingh/Artificial-Intelligence-Deep-Learning-Machine-Learning-Tutorials) · [官网](https://synapsa.realai.eu) · 组织维护
 
-**面向学习者的免费 AI 实操课程集，笔记本可在云端与本地运行**
+**免费的动手式 AI 课程集：在 Colab/Jupyter 等环境边做边学**
 
-原教程仓库退役后重建的 Synapsa Commons 课程集：115 个带自动评分的实操笔记本课程，覆盖 EU AI Act 合规证据、文档抽取、预测性维护、模型风险验证、检索与 RAG、agent 与 MCP、模拟人形机器人等方向。每课在 Colab/Kaggle/Binder/Codespaces/本地 Jupyter 打开，练习随单元运行即时自检并给出提示；每课通过 14 项质量门与独立评审。本地运行需 Python 3.11/3.12，8 节 C/C++ 课另需 make 与编译器。
+由 Synapsa 团队维护的教学仓库，提供 122 个可自动判分的 notebook 课程，按入门、ML 工程师（Agents/MCP、RAG、推理系统、后训练、评测治理）与领域专家（EU AI Act 合规、模型风险、预测性维护、文档智能、蛋白质组学、仿真人形机器人）三条路径组织。每个课程在 Colab/Kaggle/Binder/Codespaces/本地 Jupyter 打开，练习自带检查、提示与进度板。8 个课程为 C/C++ 练习需编译器；PyTorch 为少数课程的可选安装；2025 年之前的旧教程已退役。
 
 ## 筛选速览
 
@@ -20,17 +20,17 @@
 
 ## 能力要点
 
-- 115 个课程笔记本，每个练习随单元格运行即时自动判分并给出两级提示
-- 笔记本可在 Colab、Kaggle、Binder、Codespaces 或本地 Jupyter 打开运行
-- 七个职业方向 programme：EU AI Act 合规、文档智能、预测性维护、模型风险等
-- 8 节 C/C++ 动手课（如 BPE 合并循环），另需 make 与 clang/gcc
+- 122 个课程，每个通过 QUALITY.md 的 14 道质量门并独立评审
+- 每个练习运行即自动判分，附两级提示与进度板
+- Colab/Kaggle/Binder/Codespaces/本地 Jupyter 五种打开方式
+- EU AI Act 合规证据、模型验证等行业课程（9/9、10/10 模块完成）
 
 ## 适用场景
 
-- 我想从零开始系统学习 Python 与机器学习基础
-- 我需要为 EU AI Act 合规准备可复跑的证据材料
-- 我想在笔记本上亲手实现 RAG、agent 循环和推理系统
-- 我从事风控/信审/蛋白质组学，想学 AI 在本领域的落地方法
+- 零基础按路径从 Python 开始逐课学习 AI
+- ML 工程师从零构建 agent loop、RAG、KV cache 等
+- 合规人员生成可复跑的 EU AI Act 证据包
+- 领域专家学习文档抽取、信用建模、蛋白质组分析
 
 ## 场景标签
 
@@ -38,9 +38,9 @@
 
 ## 证据(README 行号)
 
-> L3:  Free, hands-on AI courses that run anywhere , from the team building Synapsa, an AI-native learning platform.
-> L52: **115 lessons, every one passing all 14 gates in `QUALITY.md` and independently reviewed.** 8 are compiled C or C++
-> L111: Every lesson here is a notebook you *do*, not one you read. You fill in the exercises, and each
+> L1: Synapsa Commons: learn AI by building it
+> L52: **122 lessons, every one passing all 14 gates in `QUALITY.md` and independently reviewed.** 8 are compiled C or C++
+> L112: Every lesson here is a notebook you *do*, not one you read. You fill in the exercises, and each
 
 ## 星数曲线
 
@@ -56,4 +56,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-12 · 置信度 high · 依据 README sha `6fc0f974a00b` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-30 · 置信度 high · 依据 README sha `f6511d7dcc08` · [字段定义](../../DATASET.md)*

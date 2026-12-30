@@ -2,9 +2,9 @@
 
 ⭐ 760 · Go · MIT · 推送 2026-12-28 · [GitHub](https://github.com/ntthanh2603/gemini-web-to-api) · 个人维护
 
-**将 Gemini 网页版转为 OpenAI/Claude/Gemini 兼容 API 的本地服务器**
+**将 Gemini 网页版转为 OpenAI/Claude/Gemini 兼容的本地 REST API**
 
-用 Go 和 Fiber 实现的本地 API 服务器：以浏览器 Cookie 连接 Gemini 网页版，暴露 OpenAI/Claude/Gemini 三种协议的兼容端点，无需 API key。支持文本对话、图像生成与输入、视频与音乐生成、Canvas 文件读取、工具调用（prompt 桥接）与 JSON 输出清洗。内置 Cookie 自动轮换、并发限制与随机间隔等反封禁机制；token 用量为启发式估算，非计费级。声明仅限研究教育用途，可能违反 Google 服务条款。
+用 Go 与 Fiber 实现的本地 API 服务器：凭浏览器 Cookie 连接 Gemini 网页界面，暴露 OpenAI、Claude、Gemini 三种协议的兼容端点，供现有 SDK 直接接入。功能含文本对话、图像输入/生成、视频与音乐生成、Canvas、任务模式与工具调用桥接；自动轮换 Cookie 维持会话，提供并发上限、随机间隔、限流等规避上游封锁的配置。声明仅限研究与教育用途，非商业使用，且与 Google 无关联。
 
 ## 筛选速览
 
@@ -20,20 +20,21 @@
 
 ## 能力要点
 
-- 单服务器同时提供 OpenAI/Claude/Gemini 三种兼容协议端点
-- Cookie 自动轮换、并发上限与随机间隔降低封禁风险
-- 支持图像/视频/音乐生成与 Canvas 内容读取
-- 工具调用经 prompt 桥接，支持 agent 应用自带工具
+- 一个服务器同时暴露 OpenAI / Claude / Gemini 三种协议端点，兼容现有 SDK
+- Cookie 自动轮换与会话管理，含并发上限与随机间隔等防封锁配置
+- 支持图像生成/输入、视频生成、音乐生成、Canvas 与 Task 模式
+- OpenAI tools / Claude tools / Gemini functionDeclarations 经提示桥实现工具调用
 
 ## 适用场景
 
-- 无 API key 时在本地调用 Gemini 模型
-- 测试与 Gemini 的应用集成
-- 用现有 OpenAI/Claude SDK 接入 Gemini 模型
+- 本地测试与 Gemini 模型的集成而不申请 API key
+- 让基于 OpenAI/Claude SDK 的应用改用 Gemini 网页会话
+- 构建依赖 Gemini 最新模型的应用
+- 开发基于 Cookie 认证的集成场景
 
 ## 场景标签
 
-`模型网关` · 领域:Agent 开发
+`图像生成` `视频生成` `模型网关` · 领域:Agent 开发
 
 ## 证据(README 行号)
 
@@ -55,4 +56,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-24 · 置信度 mid · 依据 README sha `9fd93bcade06` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-30 · 置信度 mid · 依据 README sha `dccc5ffe51c5` · [字段定义](../../DATASET.md)*

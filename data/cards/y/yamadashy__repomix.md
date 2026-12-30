@@ -2,9 +2,9 @@
 
 ⭐ 30,215 · TypeScript · MIT · 推送 2026-12-29 · [GitHub](https://github.com/yamadashy/repomix) · [官网](https://repomix.com) · 个人维护
 
-**把整个仓库打包成单个 AI 友好文件的开发者 CLI 工具**
+**把整个仓库打包成单个 AI 友好文件供 LLM 使用**
 
-Repomix 是一个命令行工具，将整个代码库打包为一个文件，供粘贴给 LLM 或其他 AI 工具使用。机制包括：按 .gitignore/.repomixignore 过滤文件、Secretlint 检测并剔除凭据文件、Tree-sitter 压缩（--compress）提取关键代码结构以降低 token 数、统计每文件与全库 token 数。输出支持 XML（默认）、Markdown、JSON、纯文本四种格式，并可通过 --remote 打包远程仓库、--stdin 管道指定文件列表、--include-logs 附带 git 提交记录。提供 npm 安装、Docker 镜像、在线网站、Chrome/Firefox 扩展与 VSCode 扩展等使用途径。
+将代码库打包为单个 AI 友好格式文件的工具，输出支持 XML（默认）、Markdown、JSON、纯文本，附带文件级与全仓库 token 计数。内置 Secretlint 排除匹配已知凭证格式的文件，`--compress` 用 Tree-sitter 抽取关键代码元素降低 token 数。可通过 CLI（npx/npm 全局安装）、repomix.com 网页、Chrome/Firefox 浏览器扩展、社区 VSCode 扩展运行，支持打包远程仓库、stdin 文件列表、包含 git 日志，Docker 镜像可隔离运行。面向需将代码库交给 LLM 分析的开发者。
 
 ## 筛选速览
 
@@ -27,20 +27,20 @@ Repomix 是一个命令行工具，将整个代码库打包为一个文件，供
 
 ## 能力要点
 
-- 一条命令打包整个仓库为单个 AI 友好文件，支持远程仓库与 stdin 文件列表
-- Tree-sitter 代码压缩与逐文件 token 计数，适配 LLM 上下文限制
-- Secretlint 凭据检测，自动剔除匹配已知凭据格式的文件
-- 输出支持 XML/Markdown/JSON/纯文本四种格式，附面向 AI 的说明头部
+- 单命令打包整个仓库为 XML/Markdown/JSON/纯文本文件
+- 文件级与全仓库 token 计数，Tree-sitter 代码压缩选项
+- Secretlint 凭证格式检测并从输出中排除
+- 支持远程仓库打包、stdin 文件列表与 git 日志包含
 
 ## 适用场景
 
-- 把整个代码库发给 AI 助手做代码审查与重构建议
-- 让 AI 基于完整仓库生成文档或单元测试
-- 在线网站输入 GitHub 仓库名快速打包查看输出
+- 把代码库打包后交给 ChatGPT/Claude 做代码审查与重构建议
+- 基于全仓库上下文生成文档或测试用例
+- 在浏览器中直接打包 GitHub 仓库获取 AI 可读文件
 
 ## 场景标签
 
- · 领域:开发者工具/LLM 辅助编码
+ · 领域:开发者工具/AI 辅助编程
 
 ## 证据(README 行号)
 
@@ -62,4 +62,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-27 · 置信度 high · 依据 README sha `4730ace1ecac` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-30 · 置信度 high · 依据 README sha `c1fb4ef5d271` · [字段定义](../../DATASET.md)*

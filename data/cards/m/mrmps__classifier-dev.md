@@ -2,9 +2,9 @@
 
 ⭐ 445 · TypeScript · MIT · 推送 2026-12-29 · [GitHub](https://github.com/mrmps/classifier-dev) · [官网](https://classifier.dev) · 个人维护
 
-**无需 API key 的零样本文本分类 HTTP 服务、CLI 与 MCP 服务器**
+**HTTP 直调的零样本文本分类服务：免 API key 免注册**
 
-通过 Cloudflare Worker 提供零样本文本分类：输入纯文本，返回标签与校准置信度，单次请求最多 1,000 条文本，无需 key 或注册。上层 Classifier Long 支持对单份文档最多 10 个问题，需付费 workspace key。模型为 TypeSafe 的 Jev 决策模型，TypeSafe 不可用时回退到 LLM 链。仓库含可自行部署的 Worker 源码、npm 发布的 classify CLI 及后端推理服务部署说明。
+以 Cloudflare Worker 部署的零样文本分类服务，配套 CLI（classify 命令）与 MCP server，可对文本、媒体、文档打标签，并对 agent 会话轨迹提问。默认走 TypeSafe 的 Jev 决策模型（~150ms，返回校准概率），LLM 链作为上游不可用时的后备；批量一次请求可含上千条输入。标准 Fast 文本分类免费，付费功能需设置 CLASSIFY_API_KEY；证据服务可自托管（uvicorn 后端 + wrangler 部署）。
 
 ## 筛选速览
 
@@ -20,26 +20,27 @@
 
 ## 能力要点
 
-- 零样本分类 HTTP API，无需 key，单请求最多 1,000 条文本
-- Jev 决策模型返回校准置信度，约 150ms 响应
-- npm 发布 classifier-dev CLI（bin: classify），无依赖实现
-- 实现 feedback.now 协议（schema 1.1）接收 agent 反馈
+- CLI、Node/Python/Go 客户端与 MCP server 多形态接入
+- Jev 决策模型单请求批量上千条输入，LLM 链兜底
+- 低于置信度阈值时用推理模型重问并标记 escalated
+- 实现 feedback.now 协议接收结构化 agent 反馈
 
 ## 适用场景
 
-- 通过 curl 或 CLI 对文本做垃圾/情感/主题等标签分类
-- 批量对新闻标题等文本做单请求多输入分类
-- 让支持 feedback.now 协议的 agent 上报服务问题
+- 不用注册账号就对文本做零样本分类打标
+- 对照片、合同文档等文件做标签判断
+- 让 AI agent 通过 MCP 或 HTTP 接口调用分类能力
+- 自托管整套分类后端与证据服务
 
 ## 场景标签
 
- · 领域:文本分类/API 服务
+ · 领域:LLM 基础设施/分类 API
 
 ## 证据(README 行号)
 
-> L3: Zero-shot text classification. Plain text in, a label and a calibrated
-> L4: confidence out. Fast works without a key or signup and accepts up to 1,000
-> L65:  src/index.ts routing, validation, tiers, LLM fallback chain, analytics
+> L3: Use `classifier-auto` (the default) to label text, media and documents or
+> L169: Both tiers answer from TypeSafe's Jev, a decision
+> L170: model rather than a language model: it takes a state and typed questions and
 
 ## 星数曲线
 
@@ -55,4 +56,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-28 · 置信度 mid · 依据 README sha `f809a9c0ab68` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-30 · 置信度 high · 依据 README sha `602035b02655` · [字段定义](../../DATASET.md)*

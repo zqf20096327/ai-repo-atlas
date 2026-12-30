@@ -2,9 +2,9 @@
 
 ⭐ 4,481 · Python · Apache-2.0 · 推送 2026-12-29 · [GitHub](https://github.com/NVlabs/nanolize) · [官网](https://nvlabs.github.io/nanolize/) · 组织维护
 
-**面向编码 agent 的技能与仓库精简工具及代码生成影片流程**
+**让编码 agent 写精简代码并把文字简介生成影片的工具集**
 
-NVIDIA Labs 出品，含三部分：nano-skill 通用编码技能（指导 agent 写精简代码）、nano-code2video（多 agent 协调的流程，在 Slurm 集群上构建 Blender 场景并渲染影片）、nanolize（CLI 与插件，将已有仓库改写为精简版本，并在隔离 worktree 中运行行为校验）。支持 Claude Code、Codex、Gemini/Antigravity、Cursor 等 harness 的技能目录或插件安装，提供 MCP server。代码2视频完整流程需要一个四 GPU CUDA 节点与付费模型会话。
+面向编码 agent 的三个组成部分：nano-skill 提供通用精简编码规则，nanolize 将既有仓库重写为精简版本并在隔离 worktree 中验证保留行为（含 product=video 模式校验视频与音频）；nano-code2video harness 在 Slurm 集群上协调多个 agent 构建 Blender 场景并渲染影片。支持 Claude Code、Codex、Gemini/Antigravity、Cursor 的技能目录或插件安装。运行完整影片流程需要一个四 CUDA GPU 节点和付费模型会话，可先用 CPU 冒烟测试。README 披露成本数字为历史费率估算，且人工编辑参与成片。
 
 ## 筛选速览
 
@@ -20,26 +20,26 @@ NVIDIA Labs 出品，含三部分：nano-skill 通用编码技能（指导 agent
 
 ## 能力要点
 
-- nanolize 将现有仓库改写为精简版本并冻结行为校验（1,318/1,318 通过）
-- nano-code2video harness 协调多 agent 在 Slurm 集群构建 Blender 场景并渲染影片
-- 支持 Claude Code/Codex/Gemini/Cursor 的 skills 目录与插件安装
-- 提供 MCP server 与 nanolize doctor 预检命令
+- nano-skill 以 SKILL.md 形式装入多个 agent 框架的 skills 目录
+- nanolize CLI 在隔离 worktree 中重写仓库并通过冻结行为检查验证
+- Code2Video harness 在 Slurm 集群协调多 agent 渲染 Blender 影片
+- 提供 MCP server 与 Claude/Codex 插件安装方式
 
 ## 适用场景
 
-- 让编码 agent 从第一遍就写更省 token 的代码
-- 用文字简报生成程序化 3D 影片
-- 把已有仓库改写为更小的等价版本并保留行为
+- 让 agent 从第一遍就写出更精简的代码
+- 把已有仓库重写为 token 占用更少的版本并校验行为不变
+- 用 agent 集群从文字简介生成 Blender 渲染短片
 
 ## 场景标签
 
-`多智能体` `编码 Agent` · 领域:Agent 开发
+`编码 Agent` · 领域:编码与开发
 
 ## 证据(README 行号)
 
 > L29:  src="docs/assets/readme/repository-tree.svg" width="100%" align="top" alt="Repository tree. In nano-code2video/, h
-> L112: - ***nano-skill*** helps agents write lean code from the first pass with the general-purpose nano-coding skill.
-> L181: uv tool install --python 3.12 git+https://github.com/NVlabs/nanolize.git
+> L157: - ***nano-skill*** helps agents write lean code from the first pass with the general-purpose nano-coding skill.
+> L221: You need **Python 3.11+ and Git**. On Linux, Claude Code and Antigravity runners use bubblewrap (`bwrap`) by defau
 
 ## 星数曲线
 
@@ -55,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-27 · 置信度 mid · 依据 README sha `cf36f33cdad9` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-30 · 置信度 mid · 依据 README sha `2dd961b3dcfe` · [字段定义](../../DATASET.md)*

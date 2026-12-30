@@ -2,15 +2,15 @@
 
 ⭐ 11,818 · TypeScript · NOASSERTION · 推送 2026-12-28 · [GitHub](https://github.com/JOYCEQL/magic-resume) · [官网](https://magicv.art) · 个人维护 · 中文 README
 
-**在线 AI 简历编辑器：实时预览与自定义主题**
+**在线 AI 简历编辑器：AI 辅助写简历并导出 PDF**
 
-基于 TanStack Start 与 Framer Motion 构建的在线简历编辑器，提供实时预览、自定义主题、深色模式、PDF 导出、自动保存与本地存储；UI 支持中文、英文与阿拉伯语（RTL）。AI 部分包括 AI 辅助写作与自定义模型接入，可在 AI Providers 中选择 OrcaRouter 等提供商并填入 API key，部署时可通过 AI_PROXY_URL/HTTPS_PROXY 处理网络访问。源码为 Apache 2.0 附加非商业使用限制，禁止商用（含 SaaS 转售）。
+基于 TanStack Start 与 Framer Motion 的在线简历编辑器，提供实时预览、自定义主题、暗色模式、自动保存、本地存储与 PDF 导出，UI 支持中文、英文与阿拉伯语（RTL）。AI 部分包括 AI 辅助写作与自定义模型接入，可在 AI Providers 中选择 OrcaRouter 或自带 API key，连接测试与模型列表获取。部署支持 pnpm 构建、Docker Compose，并提供 Cloudflare Workers/Node.js 的代理配置。许可证为 Apache 2.0 附加非商业使用限制。
 
 ## 筛选速览
 
 | 维度 | 判定 | 备注 |
 |---|---|---|
-| AI 角色 | `ai-enhanced` | 去掉 AI 部分产品仍成立 |
+| AI 角色 | `ai-native` | 本体是模型或模型工具 |
 | 许可风险 | `none` | NOASSERTION |
 | 部署形态 | `self-host` | docker 或自建部署 |
 | 模型依赖 | — | README 未给出锁定关系 |
@@ -20,16 +20,16 @@
 
 ## 能力要点
 
-- 实时预览、自定义主题与 PDF 导出
-- AI 辅助写作与自定义模型接入
-- 多语言 UI（中/英/阿 RTL）
-- 支持 Docker Compose 部署
+- 实时预览、自定义主题与 PDF 导出的简历编辑
+- AI 辅助写作，支持自定义模型与多 AI Provider 接入
+- 多语言 UI（中文/英文/阿拉伯语 RTL）
+- Docker Compose 一键部署与网络代理配置
 
 ## 适用场景
 
-- 在线制作并导出个人简历 PDF
-- 借助 AI 辅助撰写简历内容
-- 自建私有部署的简历编辑服务（个人用途）
+- 在线创建并导出个人专业简历
+- 接入自有 API key 用 AI 辅助撰写简历内容
+- 自托管部署私有简历编辑服务
 
 ## 场景标签
 
@@ -54,4 +54,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-22 · 置信度 high · 依据 README sha `175a23eac09a` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-30 · 置信度 high · 依据 README sha `bc5e89de7b30` · [字段定义](../../DATASET.md)*

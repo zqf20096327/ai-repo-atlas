@@ -2,9 +2,9 @@
 
 ⭐ 432 · Python · MIT · 推送 2026-12-29 · [GitHub](https://github.com/aallan/vera) · [官网](https://veralang.dev/) · 个人维护
 
-**为 LLM 编写而设计的可验证编程语言与工具链**
+**为 LLM 编写而设计的可验证编程语言，编译为 WebAssembly**
 
-Vera 是一种面向大语言模型编写代码的编程语言：无变量名、以结构化引用（@Int.0 等）指代值，函数强制携带 requires/ensures 契约与显式类型化效果（Inference/Http 等），由 vera check/vera verify 借助 Z3 求解器静态证明或在运行时检查，编译目标为 WebAssembly，可在命令行、浏览器和 WASI 0.2 主机运行。诊断信息以面向模型的指令形式输出，含稳定错误码与 JSON 结构化输出。通过 PyPI 发行 veralang 包，源码安装含示例、规范与一致性套件。
+Vera 是一门为大型语言模型编写代码而设计的编程语言：无变量名（用 @Int.0 等结构化引用）、强制契约（requires/ensures 由 Z3 静态证明或转为运行时检查）、类型化代数效应（调用 LLM/HTTP 需在签名声明）、编译产物为 WebAssembly。编译诊断面向模型输出修复指令，并支持 LSP 供编辑器与 agent 集成。以 Python 包 veralang 分发，提供 vera check/verify/run 等命令；要求 Python 3.11+，部分老平台因 z3-solver wheel 缺失不受支持。
 
 ## 筛选速览
 
@@ -20,25 +20,24 @@ Vera 是一种面向大语言模型编写代码的编程语言：无变量名、
 
 ## 能力要点
 
-- 强制契约（requires/ensures）经 Z3 静态证明，未证项转为运行时检查
-- 无变量名设计，以结构化绑定引用替代命名
-- 类型化效果系统，LLM 推理与 HTTP 调用须在签名中声明
-- 诊断含修复代码示例与规范引用，支持 --json 输出
+- 强制契约机制：SMT 静态证明、不可证明项转为运行时检查并输出反例
+- 类型化代数效应行，调用 LLM 或 HTTP 需显式声明
+- SQL 注入形态在类型检查层不可编译（E207）
+- 编译为 WebAssembly，可在命令行、浏览器或 WASI 0.2 主机运行
 
 ## 适用场景
 
-- 让 LLM agent 生成带契约、可机器验证的程序
-- 以类型系统从源头阻止 SQL 注入类模式
-- 将验证过的程序编译为 WebAssembly 在多端运行
+- 让 LLM agent 在可验证语言中生成代码并自动修复诊断
+- 构建需要强制契约与效应隔离的小型命令行/Web 服务
+- 研究面向机器作者的语言设计与形式化验证结合
 
 ## 场景标签
 
-`代码生成` · 领域:编码与开发
+ · 领域:编程语言/形式化验证
 
 ## 证据(README 行号)
 
 > L10: **Vera** (v-ERR-a) is a programming language designed for large language models to write. The name comes from the L
-> L27: Vera addresses this by making everything explicit and verifiable. The model doesn't need to be right; it needs to b
 > L158: The workflow: an LLM agent writes Vera with mandatory contracts; vera check and vera verify check every type and p
 
 ## 星数曲线
@@ -55,4 +54,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-28 · 置信度 high · 依据 README sha `5abbdf34cfef` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-30 · 置信度 high · 依据 README sha `e591d4e656fd` · [字段定义](../../DATASET.md)*

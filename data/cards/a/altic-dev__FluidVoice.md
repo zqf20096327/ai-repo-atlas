@@ -2,9 +2,9 @@
 
 ⭐ 13,897 · Swift · GPL-3.0 · 推送 2026-12-29 · [GitHub](https://github.com/altic-dev/FluidVoice) · [官网](https://www.fluidvoice.com) · 组织维护
 
-**macOS 离线语音输入应用：本地转写+AI 润色**
+**macOS 离线听写应用：本地语音转文字与 AI 清理**
 
-macOS 语音转文字应用（GPLv3，macOS 15+），在任何 App 中按全局热键进行语音输入，全程离线运行：内置 Fluid Speech、Parakeet、Qwen3 ASR、Whisper 等本地语音模型负责识别，Fluid 1.1 本地模型可选执行去除填充词、列表格式化、按 App 应用写作风格的文本清理；另提供免机器人的本地会议转写（说话人标注、摘要、导出）与 fluidvoice CLI 供编码代理读取会议记录。可选接入 OpenAI/Groq 等云端 API。Intel Mac 仅支持 Whisper 与 Apple Speech。
+面向 macOS 用户的免费开源离线语音输入工具，可在任意 Mac 应用中听写，全部语音识别与文本清理在本地运行，无需云端。内置多款本地 STT 模型（Fluid Speech、Nemotron、Parakeet、Qwen3 ASR、Whisper 等），并可选本地 Fluid 1.1 模型做去填充词、格式化等清理，也可接入自己的云端 AI 提供商。另提供无 bot 的本地会议转录（说话人标注、摘要、导出）、语音控制 Mac 的 Command Mode、以及供编码 agent 读取会议记录的本地 CLI 与 SSE API。仓库本身为 macOS 应用（GPLv3，macOS 15+），iPhone/Windows/Linux 为 beta。
 
 ## 筛选速览
 
@@ -24,16 +24,17 @@ macOS 语音转文字应用（GPLv3，macOS 15+），在任何 App 中按全局�
 
 ## 能力要点
 
-- 100% 本地语音转文字，支持 Fluid Speech/Parakeet/Qwen3 ASR/Whisper 等 8 类模型
-- 本地 Fluid Intelligence 模型做文本清理，无需 API key
-- FluidMeet 本地会议转写：说话人标注、摘要、Markdown/JSON 导出
-- 语音命令模式控制 Mac，及供 Claude Code 等读取的本地 CLI/API
+- 多款本地语音识别模型内置可选（含 Whisper 支持 Intel Mac）
+- 本地 Fluid 1.1 模型做文本清理，可选自带 OpenAI/Groq 云端 API
+- 无 bot 本地会议转录：实时字幕、说话人标注、摘要与 Markdown/JSON 导出
+- 本地 CLI 与 SSE API 供 Claude Code 等编码 agent 读取会议记录
 
 ## 适用场景
 
-- 在任何 Mac 应用中用语音输入并自动润色文字
-- 离线录制并转写会议，生成带说话人的摘要
-- 为编码代理提供本地会议记录查询接口
+- 在任意 Mac 应用中用语音输入并自动清理文稿
+- 本地录制并转录会议，生成摘要与说话人记录
+- 通过语音命令启动应用、运行快捷指令
+- 让编码 agent 通过本地 API 读取会议转录内容
 
 ## 场景标签
 
@@ -43,6 +44,7 @@ macOS 语音转文字应用（GPLv3，macOS 15+），在任何 App 中按全局�
 
 > L12: **Free, open-source, offline voice-to-text dictation and local meeting transcription for macOS.** Dictate into any 
 > L50: - **100% Local Speech-to-Text** — Run Fluid Speech, Nemotron Speech 3.5, Parakeet, Qwen3 ASR, Cohere Transcribe, Ap
+> L54: - **Bot-Free Meeting Transcription (FluidMeet)** — Record online or in-person meetings locally with live captions, 
 
 ## 星数曲线
 
@@ -58,4 +60,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-27 · 置信度 high · 依据 README sha `082ac60a5176` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-30 · 置信度 high · 依据 README sha `6991c9c2fc14` · [字段定义](../../DATASET.md)*

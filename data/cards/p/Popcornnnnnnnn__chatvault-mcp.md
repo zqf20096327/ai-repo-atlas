@@ -2,15 +2,15 @@
 
 ⭐ 535 · Python · GPL-3.0 · 推送 2026-12-29 · [GitHub](https://github.com/Popcornnnnnnnn/chatvault-mcp) · 个人维护 · 中文 README
 
-**把桌面聊天 4.x 本地记录索引成 MCP 工具，供 AI 检索**
+**为桌面聊天 4.x 本地记录提供 MCP 检索与搜索的工具**
 
-在 macOS/Windows 本地为桌面聊天客户端 4.x 的加密数据库建立解密副本与索引，通过 MCP（默认 50 个工具）、REST API 和 CLI 提供搜索、语义搜索、时间线、防撤回、导出等功能。默认只读、本地解密与搜索、无遥测；发送/自动回复/通话助手等写操作需单独开启。SQLCipher 4 解密由内置纯 Python 实现。主要支持 macOS，Windows/Linux 处于测试阶段。
+非官方工具，为本机桌面聊天客户端 4.x 的 SQLCipher 4 本地数据库建立可读副本并索引，通过 MCP（默认 50 个工具，支持 stdio/HTTP/SSE）、REST API 与 CLI 提供搜索、时间线、未读整理、图片/语音/文件内容提取、导出（Obsidian/HTML/CSV/JSONL）等能力。数据留在本机，默认只读、无遥测；发送消息、防撤回等写功能需显式开启。主要支持 macOS，Windows/Linux 处于测试阶段。
 
 ## 筛选速览
 
 | 维度 | 判定 | 备注 |
 |---|---|---|
-| AI 角色 | `ai-enhanced` | 去掉 AI 部分产品仍成立 |
+| AI 角色 | `ai-ecosystem` | LLM/agent 周边工具 |
 | 许可风险 | `viral` | GPL-3.0 |
 | 部署形态 | `desktop` | 安装包/桌面程序 |
 | 模型依赖 | local-ok | 支持本地模型 |
@@ -20,27 +20,27 @@
 
 ## 能力要点
 
-- SQLCipher 4 纯 Python 本地解密与索引，无遥测
-- MCP 提供 50/40 个工具，支持 stdio/HTTP/SSE，另有 REST API
-- 语义搜索向量由本机 Ollama 或兼容服务生成
-- 多账号全链路隔离与防提示词注入机制
+- 读取本地 SQLCipher 4 数据库，索引与搜索在本机完成，无遥测，默认只读
+- 提供 50/40 个 MCP 工具，支持 stdio、HTTP、SSE，另有 REST API 与 CLI
+- 支持全局搜索、语义搜索（可由本机 Ollama 生成向量）、图片 OCR 与语音转写
+- 多账号隔离、脱敏、防提示词注入等隐私机制
 
 ## 适用场景
 
-- 让 Claude/Cursor 从聊天记录里找原话、总结群聊
-- 跨会话搜索并整理未读与待办事项
-- 导出聊天记录到 Obsidian/HTML/CSV
-- 本地保存被撤回的消息并检索
+- 让 Claude、Codex 或 Cursor 从聊天记录里找原话、整理群聊、列出待办
+- 用演示数据先体验 MCP 接入，无需提供真实记录
+- 跨会话检索历史消息并导出为 Obsidian/HTML/CSV/JSONL
+- 多账号分别配置独立的同步与 MCP 服务实例
 
 ## 场景标签
 
-`语义搜索` `文档问答` `知识库管理` · 领域:知识与检索
+`语义搜索` · 领域:知识与检索
 
 ## 证据(README 行号)
 
 > L11: **让 Claude、Codex 或 Cursor 从你的聊天记录里找原话、整理群聊、列出待办。** ChatVault 在你的电脑上为桌面聊天客户端 4.x 的记录建立索引。搜索在本机完成，没有遥测。你接入的 AI 能看到查询结
-> L130: |**MCP**|默认 50 个工具，`--core-only` 为 40 个。可按需选择工具集，另有 5 个固定资源、3 个资源模板和 4 个提示词。支持 stdio、HTTP 和 SSE|
-> L251: ChatVault 先把客户端的加密数据库同步成本机的解密副本，再在副本上搜索和建立索引，最后通过 MCP、REST 或命令行提供给你。解密由内置的纯 Python SQLCipher 4 实现完成。
+> L134: |**MCP**|默认 50 个工具，`--core-only` 为 40 个。可按需选择工具集，另有 5 个固定资源、3 个资源模板和 4 个提示词。支持 stdio、HTTP 和 SSE|
+> L255: ChatVault 先使用本机密钥读取客户端的本地 SQLCipher 4 数据库，同步成本机的可读副本，再在副本上搜索和建立索引，最后通过 MCP、REST 或命令行提供给你。读取使用内置的纯 Python SQLCipher
 
 ## 星数曲线
 
@@ -56,4 +56,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-28 · 置信度 high · 依据 README sha `d17557697dc6` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-30 · 置信度 high · 依据 README sha `0ec52c530098` · [字段定义](../../DATASET.md)*

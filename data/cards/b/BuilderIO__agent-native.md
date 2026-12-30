@@ -2,9 +2,9 @@
 
 ⭐ 7,900 · TypeScript · MIT · 推送 2026-12-29 · [GitHub](https://github.com/BuilderIO/agent-native) · [官网](https://www.agent-native.com) · 组织维护
 
-**让用户通过 agent 对话修改应用行为的应用平台与 React 框架**
+**让人与 agent 共用工具协同操作的桌面应用与框架**
 
-一个桌面应用平台与配套框架：用户从 Apps & Mods 安装开源应用，通过在侧边栏对 Claude 描述改动来修改应用界面与功能（如添加导出按钮），改动可在后续项目中保留；社区 mods 是可叠加、可卸载的功能变更。框架部分提供 npx 脚手架，用于构建人与 agent 使用相同工具与数据的应用。源码编辑目前仅支持 Apple silicon Mac 预览，Windows/Linux 为 waitlist，也可选择不连接 AI 账户仅使用 mods。
+提供可被 agent 修改的桌面应用（如 FigCraft）：用户在侧边栏用自然语言（Claude）描述改动，经源码编辑生成新按钮等功能，改动可预览、保留；改动还能打包为 mod，在 GitHub 分发、独立安装或组合到他人应用副本。同时提供 Agent-Native framework（React/TypeScript），开发者可用 npx 脚手架创建人机共用同一套工具与数据的应用。源码编辑目前限于 Apple silicon Mac 预览版，Windows/Linux 在候补名单。
 
 ## 筛选速览
 
@@ -20,16 +20,16 @@
 
 ## 能力要点
 
-- 通过对话描述即可修改应用 UI 并保留改动
-- mods 机制支持组合与独立移除（如 T3 Code 的 Simple Sidebar + Inbox）
-- @Claude 跨应用协作：修改一个应用内容并加入另一应用的幻灯片
-- npx @agent-native/core 脚手架创建框架项目
+- 自然语言描述改动并预览生效，改动可跨项目保留
+- mod 机制：组合、独立移除、以 ZIP 或 GitHub 分享单个改动
+- Agent-Native framework 支持 npx 脚手架创建应用
+- 跨应用 agent 场景演示（评论中 @agent 更新海报并加入幻灯片）
 
 ## 适用场景
 
-- 把重复的导出设置变成一键按钮
-- 为 Excalidraw、T3 Code 等应用安装社区 mods 调整界面
-- 构建人和 agent 共用同一套工具的应用
+- 重复性导出操作改为一键按钮
+- 安装他人发布的 mod 为应用添加功能
+- 用框架构建人和 agent 共同操作的应用
 
 ## 场景标签
 
@@ -54,4 +54,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-26 · 置信度 mid · 依据 README sha `b799fd80eaf5` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-30 · 置信度 high · 依据 README sha `0313c6e688dd` · [字段定义](../../DATASET.md)*

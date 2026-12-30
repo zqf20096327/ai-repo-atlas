@@ -1,10 +1,10 @@
 # wici-ai/inferssd
 
-⭐ 1,094 · C++ · Apache-2.0 · 推送 2026-12-29 · [GitHub](https://github.com/wici-ai/inferssd) · [官网](https://wici.ai/wici-infer) · 组织维护 · 中文 README
+⭐ 1,094 · C++ · Apache-2.0 · 推送 2026-12-29 · [GitHub](https://github.com/wici-ai/inferssd) · [官网](https://wici.ai/wici-infer) · 组织维护
 
-**从 SSD 流式加载超 RAM/显存 大小 MoE 模型的本地推理引擎**
+**本地 LLM 推理引擎：从 SSD 流式加载超内存的超大 MoE 模型**
 
-基于 llama.cpp 构建的本地推理引擎：以标准 GGUF 文件运行大型 MoE 模型，从 SSD 流式读取专家权重，从而在内存或显存不足时运行更大的模型。提供终端 CLI、浏览器 Web UI，以及 OpenAI 和 Anthropic 兼容 API，可接入 Codex、Claude Code 等编码 agent。支持 macOS (Metal)、Windows (CUDA/Vulkan)、Linux (CUDA/ROCm/Vulkan) 与 FreeBSD (Vulkan)，另有 macOS/Windows 桌面应用 WiCi Infer。API 无鉴权。
+基于 llama.cpp 构建的推理引擎，通过从 SSD 流式读取 MoE 专家权重，使超出内存/显存容量的 MoE 模型能在本地运行，读取标准 GGUF 文件。提供终端 CLI、浏览器 Web UI，以及 OpenAI 与 Anthropic 兼容 API，可接入 Codex、Claude Code 等编码 agent。支持 macOS (Metal)、Windows (CUDA/Vulkan)、Linux (CUDA/ROCm/Vulkan)、FreeBSD (Vulkan)；另有基于它的免费桌面应用 WiCi Infer（无终端操作）。Linux 安装需从源码构建，需 Git、Python 3.9+、C/C++ 编译器、systemd cgroup v2 及 GPU 工具链。
 
 ## 筛选速览
 
@@ -20,17 +20,16 @@
 
 ## 能力要点
 
-- 从 SSD 流式读取 MoE 专家权重，运行超出 RAM/VRAM 的模型
-- 提供 OpenAI 与 Anthropic 兼容 API，可接入编码 agent
-- CLI 聊天、Web UI 与本地服务三种使用方式
-- 支持 macOS (Metal)、Windows (CUDA/Vulkan)、Linux (CUDA/ROCm/Vulkan)、FreeBSD (Vulkan)
+- 从 SSD 流式读取 MoE 专家权重，运行超出 RAM/VRAM 的模型（GGUF 格式）
+- 提供 OpenAI 与 Anthropic 兼容 API，可接入 Codex/Claude Code 等 agent
+- CLI 聊天、Web UI、API 服务三种使用方式（inferssd cli / serve）
+- 支持 macOS Metal、CUDA、ROCm、Vulkan 多后端，覆盖四类操作系统
 
 ## 适用场景
 
-- 在没有大内存/显存的机器上本地运行超大 MoE 模型
-- 在终端或浏览器中与本地模型对话
-- 为 Codex/Claude Code 等编码 agent 提供本地模型后端
-- 在局域网内通过 0.0.0.0 暴露本地 API 供其他设备调用
+- 在内存有限的本地机器上运行超大 MoE 模型
+- 为本地编码 agent 提供 OpenAI/Anthropic 兼容 API
+- 通过浏览器 Web UI 在局域网内使用本地模型
 
 ## 场景标签
 
@@ -39,8 +38,7 @@
 ## 证据(README 行号)
 
 > L17: **Run models larger than your RAM or VRAM.** InferSSD builds on llama.cpp to run large mixture-of-experts (MoE) mod
-> L64: On macOS 15 or later on Apple silicon and on Windows 10 or 11 x64, the installer downloads the release's prebuilt m
-> L87: With `serve`, open `http://127.0.0.1:8080` in your browser, point an OpenAI-compatible client at `http://127.0.0.1:
+> L65: On macOS 15 or later on Apple silicon and on Windows 10 or 11 x64, the installer downloads the release's prebuilt m
 
 ## 星数曲线
 
@@ -56,4 +54,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-27 · 置信度 high · 依据 README sha `4044233add37` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-30 · 置信度 high · 依据 README sha `7ed80be1b7f1` · [字段定义](../../DATASET.md)*

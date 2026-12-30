@@ -2,35 +2,35 @@
 
 ⭐ 350 · TypeScript · MIT · 推送 2026-12-28 · [GitHub](https://github.com/Souravdey777/notchling) · [官网](https://notchling.souravdey.space) · 个人维护
 
-**住在 Mac 刘海里的开源桌面小生物：监控 AI 编码会话、代操作电脑并语音输入**
+**驻留 Mac 刘海区的开源桌面助手：盯 AI 编码会话、代操作电脑并语音听写**
 
-一个 Electron 编写的 macOS 刘海区（notch）应用，形象为一只小动物 Bob。通过 Claude Code 的 async hooks 及进程扫描接入 Codex、Cursor、OpenCode、Copilot CLI 会话，以方块图与八种状态展示会话进展；提供 computer-use 风格的代操作（自带光标、后果操作前弹 Allow/Cancel）、⇧⌘Space 免提对话与 Fn 按键听写（语音在本机转录）。聊天与听写清理走 Anthropic/Google API key 或本机 Ollama/LM Studio 模型。仅支持 macOS，推荐 Apple Silicon；应用尚未经 Apple 公证。
+一款 macOS Electron 应用，形象是住在刘海里的小生物 Bob：通过 Claude Code hooks 与进程扫描监视 Codex、Cursor agent、OpenCode、Copilot CLI 等编码会话，以刘海岛卡片展示状态；接受自然语言指令在 Mac 上代为操作，操作前弹 Allow/Cancel 确认；支持⇧⌘Space 语音对话与按住 Fn 的全局听写。模型可选 Claude/Gemini API key 或本机 Ollama/LM Studio（默认 qwen3-vl:8b-instruct），本机模式下数据不出 Mac。仅支持 macOS，建议 Apple Silicon，MIT 许可，提供 .dmg/Homebrew 安装，尚未通过 Apple 公证。
 
 ## 筛选速览
 
 | 维度 | 判定 | 备注 |
 |---|---|---|
-| AI 角色 | `ai-native` | 本体是模型或模型工具 |
+| AI 角色 | `ai-enhanced` | 去掉 AI 部分产品仍成立 |
 | 许可风险 | `permissive` | MIT |
 | 部署形态 | `desktop` | 安装包/桌面程序 |
 | 模型依赖 | local-ok | 支持本地模型 |
 | 硬件要求 | — | 无带数字的原话,不猜 |
 | 安装摩擦 | `low` | 无编译、无系统依赖或容器化 |
-| 成熟度 | `idea` | |
+| 成熟度 | — | 结构信号不足 |
 
 ## 能力要点
 
-- 经 Claude Code hooks 与进程扫描监控五类 AI 编码会话
-- 带 Allow/Cancel 确认的 Mac 代操作（computer-use）
-- 语音在本机转录，本地模型模式下数据不出机
-- 服务端仅绑定 127.0.0.1 且不落盘，命令中敏感参数脱敏
+- 通过 async hooks 与进程扫描监视多种 AI 编码会话，无需额外配置
+- 代操作 Mac 前弹出 Allow/Cancel 确认，简单操作（锁屏、暗色模式等）无需模型
+- 全局听写与语音对话，语音转写在本机完成
+- 模型可切换：Claude/Gemini API 或本机 Ollama/LM Studio，本机模式数据不出机
 
 ## 适用场景
 
-- 在刘海区一览 Claude Code / Codex 等会话的读写、运行与完成状态
-- 让小生物代我在 Mac 上执行锁屏、查端口、复制屏幕文字等操作
-- 在任何应用的光标处语音听写邮件、消息或提示词
-- 会话完成、PR 就绪、测试失败时在刘海处提醒我
+- 在刘海区一眼掌握 Claude Code 等编码会话的进度
+- 用自然语言让助手代我操作 Mac 并逐步确认
+- 在任何输入框按住 Fn 口述内容由 AI 清理后打出
+- 离线/隐私场景下用本机模型驱动全部功能
 
 ## 场景标签
 
@@ -38,9 +38,9 @@
 
 ## 证据(README 行号)
 
-> L12:  An open-source alternative to OpenAI's Skydive that lives in your notch and runs on the model you choose, includin
-> L19: - **Your AI coding sessions, at a glance.** Claude Code through its hooks; Codex, Cursor's agent, OpenCode and Copi
-> L22: - **Your model, your choice.** Speech is transcribed on your Mac. Chat, hands and dictation clean-up run on Claude 
+> L16: - **Your AI coding sessions, at a glance.** Claude Code through its hooks; Codex, Cursor's agent, OpenCode and Copi
+> L19: - **Your model, your choice.** Speech is transcribed on your Mac. Chat, hands and dictation clean-up run on Claude 
+> L143: |**Claude** (default)|`ANTHROPIC_API_KEY`|`claude-haiku-5-5` / `claude-sonnet-5-5`|
 
 ## 星数曲线
 
@@ -56,4 +56,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-24 · 置信度 mid · 依据 README sha `6c4804e2cd01` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-30 · 置信度 mid · 依据 README sha `8ff23abbc60e` · [字段定义](../../DATASET.md)*

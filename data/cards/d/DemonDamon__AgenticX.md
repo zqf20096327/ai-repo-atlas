@@ -1,10 +1,10 @@
 # DemonDamon/AgenticX
 
-⭐ 1,552 · Python · Apache-2.0 · 推送 2026-12-29 · [GitHub](https://github.com/DemonDamon/AgenticX) · [官网](https://www.agxbuilder.com/) · 组织维护 · 中文 README
+⭐ 1,552 · Python · Apache-2.0 · 推送 2026-12-29 · [GitHub](https://github.com/DemonDamon/AgenticX) · [官网](https://www.agxbuilder.com/) · 组织维护
 
-**面向开发者的统一多 Agent 平台：SDK、CLI、桌面工作区与企业网关**
+**开发者的统一多 Agent 技术栈：SDK、CLI 与桌面工作台**
 
-提供覆盖三层产品形态的 Agent 技术栈：Python SDK 与 agx CLI 构成核心运行时（编排、工具、MCP、记忆、知识库、Skills、沙箱、可观测性与评估）；Near Desktop 为 Electron 本地优先多 Agent 工作区，默认连接本地 agx serve；Enterprise 版提供门户、管理台与 Go AI Gateway（认证、策略、配额、审计）。支持 Meta-Agent 调度、15+ 模型提供方、A2A 协议、技能自演化与长期自主编码编排。核心包声明 32 个直接依赖，重依赖（torch、pandas 等）为可选 extras。
+AgenticX 提供一套统一的多 Agent 技术栈，包含三种产品形态：Python Agent Runtime（SDK 与 agx CLI）、Electron 桌面工作台 Near Desktop、面向企业的 Enterprise 版（Web Portal 与 Go AI Gateway）。核心能力覆盖 Agent 执行引擎、基于图的工作流编排、MCP Hub、分层记忆、知识库（含 GraphRAG）、技能生命周期管理、沙箱执行与可观测性评估。默认持久化使用 ~/.agenticx 文件树与 SQLite，知识库向量默认后端为 Chroma。
 
 ## 筛选速览
 
@@ -20,27 +20,25 @@
 
 ## 能力要点
 
-- Python SDK + agx CLI + Near Desktop + Enterprise 三形态共享能力核心
-- 15+ LLM 提供方接入，含响应缓存与 failover 路由
-- MCP Hub 多服务器聚合与沙箱内 MCP 网关
-- 分层记忆系统与 GraphRAG 知识库、多脑检索架构
+- 可嵌入的 ReActAgent SDK 原语，支持类型化 AgentEvent 流与并行工具执行
+- 15+ LLM 提供商接入，含响应缓存与故障转移路由
+- Meta-Agent CEO 调度器与多 Agent 团队协作模式
+- Docker/Microsandbox/Subprocess 等多种沙箱后端与安全管线
 
 ## 适用场景
 
-- 用 Python SDK 构建多 Agent 协作与工具调用应用
-- 在本地桌面工作区管理多 Agent 会话与知识库
-- 企业内部署带认证、配额与审计的模型网关
-- 运行长期自主编码任务的编排与状态管理
+- 用 Python SDK 构建多 Agent 编排应用
+- 在本地桌面端运行多 Agent 工作区与群聊
+- 企业部署带审计、配额与策略网关的 Agent 平台
 
 ## 场景标签
 
-`Agent 框架` `多智能体` `模型网关` `RAG` · 领域:Agent 开发
+`Agent 框架` `多智能体` `RAG` `LLM 可观测性` · 领域:Agent 开发
 
 ## 证据(README 行号)
 
 > L20: **AgenticX** provides a unified, scalable, production-ready agent technology stack. Developers can build directly w
 > L26: - **AgenticX Core / Runtime**: Python SDK, Studio Server, and Agent Runtime for orchestration, tools, MCP, memory, 
-> L43: - **LLM Providers**: 15+ providers — OpenAI, Anthropic, Ollama, Gemini, Kimi/Moonshot, MiniMax, Ark/VolcEngine, Zhi
 
 ## 星数曲线
 
@@ -56,4 +54,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-16 · 置信度 high · 依据 README sha `b18c2219bb2e` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-30 · 置信度 high · 依据 README sha `f9a9a2e5f41f` · [字段定义](../../DATASET.md)*

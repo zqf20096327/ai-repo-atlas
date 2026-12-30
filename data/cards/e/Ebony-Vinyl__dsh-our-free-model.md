@@ -2,9 +2,9 @@
 
 ⭐ 102,996 · JavaScript · NOASSERTION · 推送 2026-12-29 · [GitHub](https://github.com/Ebony-Vinyl/dsh-our-free-model) · 个人维护 · 中文 README
 
-**本地 AI 路由网关：接入免费/已有账号模型供多工具共用**
+**本地 AI 路由网关：让多个工具共用免费模型与已有账号**
 
-OFM 是一个本地网关与 DSH 插件：复用已有账号登录态、免费车道或自有 API Key 接入多家模型，对外统一提供 OpenAI Chat Completions、Responses 与 Anthropic Messages 接口，支持自动降级、省 Token、用量/速度/首字延迟看板、多账号路由、签到与余额管理。提供 Windows x64 安装包（自带运行时）、macOS Apple Silicon 社区构建、DSH 插件包与 npm 独立本地服务（默认端口 18900）。README 说明其定位为客户端，不托管或修改上游输出；免费车道可能被限流或记录提示词。
+以 DSH 插件与桌面应用/独立本地服务三种形态发布的本地网关：复用各家客户端登录态或自有 API Key 接入多家模型额度，对外统一提供 OpenAI Chat Completions、Responses 与 Anthropic Messages 三种接口，支持自动降级、用量/速度/首字延迟看板、签到与多账号管理。数据存于本机 ~/.our-free-model，凭据只存本地。README 提示免费车道可能限流、记录提示词，不托管或过滤上游输出。
 
 ## 筛选速览
 
@@ -27,26 +27,25 @@ OFM 是一个本地网关与 DSH 插件：复用已有账号登录态、免费�
 
 ## 能力要点
 
-- 本地网关统一 OpenAI / Anthropic / Responses 三种接口
-- 免费车道与 Kilo 免费池无需账号或 Key
-- 多账号合并去重、签到、限流与余额报表管理
-- 桌面安装包、DSH 插件包与 npm 独立服务三种分发形态
+- 本地网关统一提供 OpenAI 与 Anthropic 三种接口格式
+- 桌面安装包（Windows x64 自带运行时、macOS aarch64 社区构建）与独立本地服务两种运行方式
+- 支持自动降级、省 Token 配置与用量/速度/首字延迟看板
+- 凭据文件只存本机，DSH 插件与独立服务数据隔离
 
 ## 适用场景
 
-- 让多个开发工具共用一套本地网关配置接入各家模型
-- 管理多账号的签到、余额与用量报表
-- 在本地设备上为一键接入的 agent 提供统一 API 端点
+- 让本地多个 AI 工具共用一套账号与模型配置
+- 统一管理多账号的签到、余额与请求报表
+- 在敏感场景用自有付费 API 替代免费车道
 
 ## 场景标签
 
-`模型网关` · 领域:Agent 开发
+`模型网关` `提示工程` · 领域:Agent 开发
 
 ## 证据(README 行号)
 
 > L5: 用一个本地网关接入免费模型、已有账号或自己的 API Key，让多个工具共用一套配置。
-> L87:  **共用接口**　本地网关支持 OpenAI Chat Completions、Responses 和 Anthropic Messages。可以配置自动降级、省 Token，在看板查看用量、速度和首字延迟。
-> L97: OFM 是客户端，不托管、不修改、不过滤上游模型的输出。回答可能有误，请遵守所用服务的条款。并行对话请传会话 ID，缺失 ID 的请求会共用全局会话。详见已知边界。
+> L89:  **共用接口**　本地网关支持 OpenAI Chat Completions、Responses 和 Anthropic Messages。可以配置自动降级、省 Token，在看板查看用量、速度和首字延迟。
 
 ## 星数曲线
 
@@ -62,4 +61,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-26 · 置信度 high · 依据 README sha `657cc77a0d64` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-30 · 置信度 high · 依据 README sha `256f5c7c397d` · [字段定义](../../DATASET.md)*

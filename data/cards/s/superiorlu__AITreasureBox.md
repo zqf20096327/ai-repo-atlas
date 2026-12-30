@@ -2,9 +2,9 @@
 
 ⭐ 940 · Ruby · GPL-3.0 · 推送 2026-12-29 · [GitHub](https://github.com/superiorlu/AITreasureBox) · 个人维护 · 中文 README
 
-**自动更新的实用 AI 资源聚合清单：为找工具教程的人服务**
+**给 AI 使用者收录实用仓库、工具、网站、论文与教程的清单**
 
-由 GitHub Workflow 每 2 小时自动抓取并按 star 数重排序的 AI 资源目录，收录仓库、工具、网站、论文与教程，表格条目附更新日期、star 与增量数据；内容经 ChatGPT 翻译、Midjourney 配图，提供中英文双版本，本体不含安装或运行流程，仅作清单浏览。
+自动更新的 AI 资源聚合清单：通过 GitHub Workflow 每 2 小时抓取仓库数据并自动重排名，按目录分类收录仓库、工具、网站、论文和教程，条目附描述、星数与更新日期。中英双语版本，简介由 ChatGPT 翻译、配图来自 Midjourney。不提供安装或运行方式，内容为纯目录形式。
 
 ## 筛选速览
 
@@ -20,19 +20,19 @@
 
 ## 能力要点
 
-- GitHub Workflow 每 2 小时自动更新 star 数并重排序
-- 收录仓库/工具/网站/论文/教程五类资源
+- GitHub Workflow 每 2 小时自动更新仓库与星数并重排名
+- 按目录分类收录 repos/tools/websites/papers/tutorials
 - 提供英文与中文双语版本
 
 ## 适用场景
 
-- 查找热门 AI 开源仓库作为选型起点
-- 浏览 AI 学习教程与论文资源
-- 跟踪 AI 工具生态的 star 排名变化
+- 查找某个方向的 AI 开源仓库和工具
+- 浏览社区里受关注的 AI 编码 agent 与技能类项目
+- 收集 AI 教程和学习资源
 
 ## 场景标签
 
-`精选清单` · 领域:学习与行业
+`精选清单` `教程课程` · 领域:学习与行业
 
 ## 证据(README 行号)
 
@@ -53,4 +53,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-27 · 置信度 mid · 依据 README sha `bfb427ad6b2d` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-30 · 置信度 mid · 依据 README sha `aca81a5d29b5` · [字段定义](../../DATASET.md)*

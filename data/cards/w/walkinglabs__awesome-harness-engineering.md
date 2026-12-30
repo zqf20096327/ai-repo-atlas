@@ -2,9 +2,9 @@
 
 ⭐ 4,946 · CC0-1.0 · 推送 2026-12-29 · [GitHub](https://github.com/walkinglabs/awesome-harness-engineering) · 组织维护
 
-**面向 agent 开发者的 harness 工程工具与文章清单**
+**AI agent harness 工程的工具与指南策展清单**
 
-Awesome 类策展清单，聚焦 harness engineering——通过环境塑形使 AI agent 可靠工作的实践。条目按课程、基础文献、上下文与记忆系统、约束与安全自治、运行可靠性等主题组织，收录官方指南、实践手册、开源工具与数据集（如 1,256 个 harness 的 HARNESS-DB 数据库）。明确声明范围限定：泛用 agent 工具不入列，仅收录直接涉及 harness 设计、上下文管理、评测、运行时控制等可靠性原语的资源。
+面向构建可靠 AI agent 环境的开发者/研究者的策展清单（awesome-list）：收录课程、基础文章、上下文与记忆系统、护栏与安全自治、运维可靠性等类别的资源链接。每个条目附一句事实性说明，指向 Anthropic、OpenAI、LangChain 等来源的文章或开源仓库。范围限定于 harness 设计、上下文管理、评估、运行时控制等可靠性主题，通用 agent 工具被声明为范围外。README 未提供安装与运行说明，属纯资源列表。
 
 ## 筛选速览
 
@@ -20,16 +20,16 @@ Awesome 类策展清单，聚焦 harness engineering——通过环境塑形使 
 
 ## 能力要点
 
-- 按 Context/Memory、Guardrails、Operational Reliability 等主题分类组织
-- 收录 Anthropic、OpenAI、LangChain 等来源的 harness 工程文章
-- 包含开源工具条目（mcp-guardian、APort 等）与 HARNESS-DB 开放数据集
-- 明确声明收录范围：只收直接覆盖 harness 设计与可靠性原语的资源
+- 按课程/基础/上下文记忆/护栏安全/运维可靠性分类组织资源
+- 收录 HARNESS-DB 数据集：1,256 个 harness 在 38 个设计维度上的编码数据
+- 每条资源附事实性摘要说明
+- 声明收录范围限于 harness 可靠性相关主题
 
 ## 适用场景
 
-- 为长时间运行的 coding agent 查找上下文管理与评测资料
-- 调研 agent harness 的设计模式与安全自治方案
-- 查找 agent 循环、重试、熔断等可靠性工程实践文章
+- 查找关于 agent 上下文管理与记忆系统的参考资料
+- 为长时运行编码 agent 的护栏设计寻找实践指南
+- 调研 agent harness 的评估与安全自治方法
 
 ## 场景标签
 
@@ -37,7 +37,8 @@ Awesome 类策展清单，聚焦 harness engineering——通过环境塑形使 
 
 ## 证据(README 行号)
 
-> L3: > Harness engineering is the practice of shaping the environment around AI agents so they can work reliably.
+> L1: # Awesome Harness Engineering Awesome
+> L5: Harness engineering sits at the intersection of context engineering, evaluation, observability, orchestration, safe 
 > L7: Generic agent tooling is out of scope unless the page directly covers harness design, context management, evaluation
 
 ## 星数曲线
@@ -54,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-11-22 · 置信度 high · 依据 README sha `3fa53ab7f0e3` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-30 · 置信度 high · 依据 README sha `c34dcea8a9ed` · [字段定义](../../DATASET.md)*

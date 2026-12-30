@@ -2,9 +2,9 @@
 
 ⭐ 584 · Python · NOASSERTION · 推送 2026-12-29 · [GitHub](https://github.com/Kohaku-Lab/KohakuTerrarium) · [官网](https://terrarium.kohaku-lab.org/) · 组织维护 · 中文 README
 
-**面向开发者的多智能体团队框架：creature/terrarium 组织协作**
+**让 AI agent 团队独立运行的框架：生物、生态箱与宿主机**
 
-KohakuTerrarium (KT) 是构建 AI 智能体团队的框架，内置思考、工具使用、相互通信与断点续跑机制，用户只需编写差异化部分。核心概念为 creature（单个智能体）、terrarium（智能体团队图）与 laboratory（承载它们的计算机群），底层是支持 Python/TypeScript/Rust/C 的 Karyo 内核。智能体可在无窗口守护下长期运行，会话以文件形式保存可跨重启续跑，支持定时/消息唤醒，并提供桌面应用、终端、浏览器、VS Code、MCP 与 HTTP/WebSocket 等多种接入方式。基于修改版 Apache-2.0 许可，要求衍生作品保留名称来源标识。
+KT 在本地电脑、服务器或手机上运行单个或成队的 AI agent，每个 agent 称为 creature，拥有自己的工具、记忆、子 agent 和触发器；creature 之间通过 channel 协作、生成帮手、跨队加入。框架层面允许用配置文件、Python 或自然语言替换 creature 的每个组成部分。提供浏览器/终端/VS Code/桌面应用/Android 多种界面，安装脚本自动连接模型并开启首个会话，支持订阅、API key 或本地模型接入，内置沙箱、花费限额与审批机制。
 
 ## 筛选速览
 
@@ -12,25 +12,25 @@ KohakuTerrarium (KT) 是构建 AI 智能体团队的框架，内置思考、工�
 |---|---|---|
 | AI 角色 | `ai-ecosystem` | LLM/agent 周边工具 |
 | 许可风险 | `none` | NOASSERTION |
-| 部署形态 | `library` | 以包/库形式分发 |
-| 模型依赖 | — | README 未给出锁定关系 |
+| 部署形态 | `self-host` | docker 或自建部署 |
+| 模型依赖 | local-ok | 支持本地模型 |
 | 硬件要求 | — | 无带数字的原话,不猜 |
 | 安装摩擦 | `low` | 无编译、无系统依赖或容器化 |
 | 成熟度 | — | 结构信号不足 |
 
 ## 能力要点
 
-- creature/terrarium/laboratory 三层组织模型与运行时可变的团队图
-- 会话以文件保存，重启后续跑；定时器/计划/频道消息可唤醒智能体
-- 内置文件、shell、notebook、web、图片视频工具与子智能体，支持 100+ 模型
-- kt link 可将 Claude Code、Codex、agy 接入团队，兼容 MCP 服务器工具
+- creature/terrarium/laboratory 三层抽象：agent、团队与跨机分布
+- 本地模型接入：Ollama、LM Studio、vLLM、llama.cpp、SGLang 等
+- channels/output wires/spawning 组成可运行时变更的团队图
+- Karyo 内核以 Python/TypeScript/Rust/C 库形式提供 agent 循环
 
 ## 适用场景
 
-- 让一组智能体自主协作完成长时任务并跨天续跑
-- 把智能体部署到多台计算机分布式执行文件与命令操作
-- 通过 Discord/Telegram/QQ 在手机上与常驻智能体交互
-- 将智能体嵌入自己的 FastAPI 服务或程序
+- 多 agent 分工协作完成软件工程或研究任务
+- 把训练类任务放到带显卡的机器、写作任务放在笔记本，一队跨机运行
+- 用定时触发器让 agent 每日自动执行巡检
+- 以 MCP 服务器形式让 ChatGPT、Claude 在指定文件夹内工作
 
 ## 场景标签
 
@@ -38,8 +38,9 @@ KohakuTerrarium (KT) 是构建 AI 智能体团队的框架，内置思考、工�
 
 ## 证据(README 行号)
 
-> L21: KohakuTerrarium (KT) is a framework for teams of AI agents. How they think, use tools, talk to each other and pick 
-> L53: Under all of it is Karyo: the loop of an agent as a library, for Python, TypeScript, Rust and C. KT has decided the
+> L17: KohakuTerrarium (KT) runs AI agents, alone or as teams, on your computer, your server or your phone. Each agent is 
+> L19: KT is a framework as well: every part of a creature and every step of its turn can be replaced, by a config file, i
+> L127: - **On your own computer**: Ollama, LM Studio, vLLM, llama.cpp, SGLang, MLX LM and four others. KT finds the ones 
 
 ## 星数曲线
 
@@ -55,4 +56,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-28 · 置信度 high · 依据 README sha `608a13b0622b` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-30 · 置信度 high · 依据 README sha `962b4f9314cf` · [字段定义](../../DATASET.md)*

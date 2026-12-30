@@ -2,9 +2,9 @@
 
 ⭐ 1,186 · JavaScript · MIT · 推送 2026-12-29 · [GitHub](https://github.com/TencentCloudBase/CloudBase-AI-Toolkit) · [官网](https://docs.cloudbase.net/ai/cloudbase-ai-toolkit/) · 组织维护 · 中文 README
 
-**让 AI 编码工具接入 CloudBase 后端的 MCP/插件工具包**
+**让 AI 编码工具在对话中操作 CloudBase 后端的 MCP/插件工具集**
 
-面向 AI IDE（Cursor、Claude Code 等）的腾讯 CloudBase 集成层：Plugin 一次性安装 MCP Server、Agent Skills 与 Hooks，MCP 在对话中登录、查询/修改数据库、管理云函数与托管并部署，Skills 以场景技能约束代码写法。覆盖 PostgreSQL 与文档数据库、认证存储、函数与 Cloud Run、静态托管与小程序发布。需自备 CloudBase 环境与 Node.js v18.15.0+，支持远程 HTTP/OAuth/静态凭证/本地 npx 四种连接模式，敏感操作需人工确认。
+面向 Cursor、Claude Code 等 AI IDE 的腾讯云 CloudBase 接入层，由三部分组成：Plugin 一键安装 MCP Server、Skills 与 Hooks；Agent Skills 提供小程序/数据库/登录/云函数等场景约束；MCP 支持在对话中登录、读写数据、管理函数与托管部署。提供远程 HTTP、OAuth、静态密钥、本地 npx 四种连接方式，需自备 CloudBase 环境与 Node.js 18.15+。
 
 ## 筛选速览
 
@@ -20,27 +20,26 @@
 
 ## 能力要点
 
-- MCP Server 支持登录、数据库 CRUD、云函数与托管部署、日志查看
-- Plugin 一步安装 MCP + Skills + Hooks，适配 24+ 款 AI IDE/CLI
-- 远程 OAuth 免密钥配置，支持静态凭证用于 CI/CD，本地/自托管云模式可选
-- 提供 Supabase 迁移至 CloudBase PostgreSQL 的技能
+- MCP Server 支持数据库 CRUD、云函数部署调试、静态托管与小程序发布
+- 提供远程 HTTP、OAuth、静态密钥、本地 npx 四种连接模式
+- Plugin 一次安装 MCP Server、Skills 与 Hooks，减少逐 IDE 配置
+- v2.40 新增 auth_v4 用户管理与 Supabase 迁移到 CloudBase PostgreSQL 的 Skill
 
 ## 适用场景
 
-- 在对话中让 AI 直接建库、写云函数并部署上线
-- 开发 Web 或微信小程序时由 AI 代管数据库与认证
-- 从 Supabase 迁移数据到 CloudBase
+- 用 AI IDE 开发 Web 或微信小程序时直接部署后端
+- 在对话中管理数据库、权限规则与云函数
+- CI/自动化场景通过静态密钥接入 MCP
 
 ## 场景标签
 
-`编码 Agent` · 领域:编码与开发
+ · 领域:云计算/AI 开发工具链
 
 ## 证据(README 行号)
 
 > L7: The CloudBase integration layer for AI coding tools: Plugin installs the stack, Skills steer how code is written, MC
 > L43: CloudBase is Tencent Cloud’s AI-native all-in-one backend (database, storage, auth, cloud functions, Cloud Run, and
-> L47: |**Plugin**|Installs MCP Server, Agent Skills, and Hooks together—less per-IDE wiring|
-> L51: This repository ships the npm package `@cloudbase/cloudbase-mcp`, Skills, and AI plugins.
+> L49: |**MCP**|Login, query and change data, manage functions and hosting, read logs—from the conversation|
 
 ## 星数曲线
 
@@ -56,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-24 · 置信度 high · 依据 README sha `1419a61de3fb` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-30 · 置信度 high · 依据 README sha `88db02916360` · [字段定义](../../DATASET.md)*

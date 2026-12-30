@@ -2,9 +2,9 @@
 
 ⭐ 1,447 · Python · MIT · 推送 2026-12-28 · [GitHub](https://github.com/fancyboi999/ai-engineering-from-scratch-zh) · [官网](https://aieng-zh.cn) · 个人维护 · 中文 README
 
-**AI 工程中文课程：20 阶段 542 课，从零手写 Transformer/RAG/Agent**
+**AI 工程中文课程：20 阶段 542 课从零学习路径**
 
-Rohit Ghumare 等创建的 AI Engineering from Scratch 的简体中文衍生版，由 fancy 维护，MIT 许可。内容为 20 个阶段共 542 节课，覆盖数学基础、机器学习、深度学习、计算机视觉、LLM、Agent 工程（含 MCP、Agent Skills）与生产部署，课程代码使用 Python、TypeScript、Rust、Julia、Go。学习方式包括网站阅读（aieng-zh.cn）、本地 git clone 运行代码，以及通过 npx 安装技能把支持 skill 的 coding agent 变成导师，含定级测验与分阶段项目评分器。附三个带 starter、参考实现与本地评分器的项目。
+Rohit Ghumare 及社区 AI Engineering from Scratch 课程的简体中文衍生版，由 fancy 维护，MIT 许可。覆盖 20 个阶段、542 节课，从数学基础、机器学习、深度学习到 LLM、Agent 循环、MCP、Agent Skills 与生产部署，示例含 Python、TypeScript、Rust、Julia、Go 多语言实现。学习方式包括配套网站 aieng-zh.cn、本地克隆仓库运行代码，以及通过 npx skills 安装到 coding agent 的 AI 导师技能（定级测验、逐课教学、阶段测验）。三个项目提供 starter、参考实现与本地评分器。
 
 ## 筛选速览
 
@@ -20,17 +20,17 @@ Rohit Ghumare 等创建的 AI Engineering from Scratch 的简体中文衍生版�
 
 ## 能力要点
 
-- 20 阶段 542 节课，六卷结构从数学基础到生产部署
-- 三种学习方式：网站、AI 导师技能、本地运行课程代码
-- 三个项目提供分阶段 starter、参考实现与本地评分器
-- 入门示例仅用 Python 标准库，不需显卡或 API 密钥
+- 20 阶段 542 节课，覆盖数学、深度学习、LLM、Agent 到生产部署
+- AI 导师技能：定级测验、逐课教学循环与阶段测验，支持 Codex/Claude Code 等宿主
+- 三个分阶段项目，提供 starter、参考实现与本地评分器
+- 配套中文网站 aieng-zh.cn，无需配置环境即可阅读
 
 ## 适用场景
 
-- 我想从零打牢 AI 工程的数学与机器学习基础
-- 我想构建生产级 LLM 应用或自主 agent
-- 我想让 coding agent 作为导师按计划逐课学习
-- 我想专项学习 MCP 或 Agent Skills 开发
+- 我想系统学习 AI 工程，从数学基础到 Agent 生产部署
+- 我想用 coding agent 当导师，按我的水平定级并逐课学习
+- 我只想专项学习 MCP 或 Agent Skills 的构建路径
+- 我想亲手从零实现 Transformer、RAG 和 Agent 工具调用
 
 ## 场景标签
 
@@ -40,7 +40,7 @@ Rohit Ghumare 等创建的 AI Engineering from Scratch 的简体中文衍生版�
 
 > L3: AI 工程从零开始 · 简体中文版是一套免费开源的 AI 工程课程。你会手写 Transformer 自注意力、搭建 RAG 知识库、实现 Agent 工具调用，再用测试查出错在哪一步。
 > L9: > 542 节课，20 个阶段。Python、TypeScript、Rust、Julia、Go。
-> L278:  二十个阶段分为六卷，自下而上从基础到生产。第 1 卷 基础，阶段 0 至 2：向量、梯度与经典模型。第 2 卷 深度学习，阶段 3、4 和 6：从感知机到视觉与语音。第 3 卷 语言，阶段 5 和 7：亲手实现注意力与 tra
+> L32: > 本项目是 Rohit Ghumare 及社区创建的 AI Engineering from Scratch 的**简体中文衍生版**，由 fancy 维护。课程内容与结构跟随上游，中文翻译遵循 TRANSLATION.md。
 
 ## 星数曲线
 
@@ -56,4 +56,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-18 · 置信度 high · 依据 README sha `2b3c296741a8` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-30 · 置信度 high · 依据 README sha `6658c2ad3e89` · [字段定义](../../DATASET.md)*

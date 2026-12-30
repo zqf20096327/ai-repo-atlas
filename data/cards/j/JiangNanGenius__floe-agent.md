@@ -2,9 +2,9 @@
 
 ⭐ 624 · Swift · MPL-2.0 · 推送 2026-12-29 · [GitHub](https://github.com/JiangNanGenius/floe-agent) · [官网](https://www.floe-agent.com/) · 个人维护 · 中文 README
 
-**以 iPad 为核心的开源设备端 AI 工作台，用户自带模型生成并编辑文件**
+**面向 iPadOS 的设备端开源 AI 工作台：自带模型生成可编辑文件**
 
-Floe Agent 是跨 iOS/iPadOS、Android、Mac 与 Windows 预览版的开源 AI 工作区应用：连接支持工具调用的模型后，通过对话生成并编辑文件、运行 shell/Python/Node.js 命令与本地 web 服务器，依托设备端 Linux 运行时；还提供 Notes/Office 编辑、2D/3D 与 CAD、画布媒体、语音会议转录、Skill Hub 与 MCP 等工作区。采用 BYOK 模式，维护者不提供模型 API 或托管；各平台功能与版本存在差异，iOS GitHub 构建需自行签名。
+开源的设备端 AI Agent 工作台，覆盖 iOS/iPadOS、Android 与 Mac/Windows/Linux 桌面，主打 iPadOS 体验。连接自带 API key 的模型后，可在项目内对话生成文件、编辑代码、运行命令：iOS/iPadOS 提供设备端 Linux 运行时、Python/Node.js、终端与 Git，另有 Notes 标注、Office 文件编辑、2D/原生 3D 编辑、画布媒体、语音会议转录与 Skill Hub。基础文件编辑无需模型即可使用；维护者不提供模型 API 或托管，本地模型可用性受设备内存限制。
 
 ## 筛选速览
 
@@ -20,21 +20,21 @@ Floe Agent 是跨 iOS/iPadOS、Android、Mac 与 Windows 预览版的开源 AI �
 
 ## 能力要点
 
-- BYOK 接入自有云模型，iOS/iPadOS 另支持 Apple 系统模型与 Beta 本地模型端侧推理
-- 设备端 Linux 运行时内运行 shell、Python、Node.js 与本地 web 服务器
-- 2D 图纸与原生 3D/CAD 编辑、Notes PDF 批注、DOCX/XLSX/PPTX 编辑
-- Skill Hub 技能发现与 MCP/自动化服务接入，任务可按计划生成与续接
+- iOS/iPadOS 跨任务共享的设备端 Linux 运行时，支持 shell/Python/Node.js 与本地 Web 服务器
+- BYOK 接入自有云端模型，iOS/iPadOS 可用 Apple 系统模型或 Beta 本地模型
+- 原生 3D 编辑与 2D 图纸（iOS/iPadOS）、DOCX/XLSX/PPTX 工作区编辑
+- Skill Hub 管理技能依赖版本并连接 MCP 与自动化服务
 
 ## 适用场景
 
-- 在 iPad 上通过对话生成可离线打开编辑的网页与文档
-- 在设备端 Linux 环境中写代码、跑命令并预览结果
-- 用 Apple Pencil 批注 PDF 并就选区提问
-- 进行参数化 CAD、视频剪辑、远程开发与多智能体评审等工作流
+- 在 iPad 上通过对话生成并继续编辑离线网页、计划文档等项目文件
+- 在设备端 Linux 环境运行代码与命令完成开发任务
+- 用 Apple Pencil 标注 PDF 并就选中内容向文档助手提问
+- 组织画布素材，进行图像、视频、音频项目编辑与会议转录
 
 ## 场景标签
 
-`AI 助手` `编码 Agent` · 领域:编码与开发
+ · 领域:AI 工作台/生产力工具
 
 ## 证据(README 行号)
 
@@ -56,4 +56,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-25 · 置信度 high · 依据 README sha `c93f058c5362` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-30 · 置信度 high · 依据 README sha `80b063f9dc74` · [字段定义](../../DATASET.md)*

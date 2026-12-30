@@ -1,10 +1,10 @@
 # Gentleman-Programming/gentle-shell
 
-⭐ 3,590 · TypeScript · MIT · 推送 2026-12-29 · [GitHub](https://github.com/Gentleman-Programming/gentle-shell) · [官网](https://gentlemanprogramming.com/gentle-shell/) · 组织维护
+⭐ 3,590 · TypeScript · MIT · 推送 2026-12-29 · [GitHub](https://github.com/Gentleman-Programming/gentle-shell) · [官网](https://gentlemanprogramming.com/gentle-shell/) · 个人维护
 
-**面向 Pi 的编码 agent 终端工作区：并行子代理、审查与内存一体化**
+**面向开发者的终端编码 agent 工作区：编排、审查、并行任务**
 
-gentle-shell 是构建在 Pi 之上的编码 agent 工作区，以终端界面（npm 包形式分发）提供：父会话按比例路由将任务分派给只读探索者、并行写入者与独立验证者，并通过 Native review 提供风险定界的证据与 bounded correction path。配套组件包括 Gentle Changes（跨 worktree 的未提交变更视图）、Gentle Tower（127.0.0.1 本地 web 面板）与 Engram 持久内存。ODD 工作流可配置开关，宣称无投资者、无付费墙，靠 GitHub Sponsors 资助。
+gentle-shell 是为 Pi 构建的终端工作区，把编码 agent 纳入可控的开发流程：提供父子会话编排（只读探索者、并行写入者、独立验证者）、会话内未提交变更的 diff 视图、持久记忆（Engram）、权限控制，以及本地浏览器视图 Gentle Tower 按楼层展示各会话状态。内置 ODD（Organic Driven Development）工作流与按风险比例路由的任务分配规则，并给出本地基准数据。通过 npm 分发，MIT 许可，由 GitHub Sponsors 资助。
 
 ## 筛选速览
 
@@ -20,20 +20,20 @@ gentle-shell 是构建在 Pi 之上的编码 agent 工作区，以终端界面�
 
 ## 能力要点
 
-- 父会话+只读探索者/并行写入者/独立验证者的分派结构
-- Gentle Changes 聚合当前仓库与子代理 worktree 的未提交变更
-- Gentle Tower 本地 web 视图：按会话展示任务、消息与用量，仅监听 127.0.0.1 并带 per-launch token
-- README 给出与 Codex CLI 的内部基准对比数据（自述 n=1 本地基准）
+- 父子会话编排：只读探索、并行写入、独立验证并回传结果
+- Gentle Changes 查看本会话及子 agent 各 worktree 的未提交 diff
+- ODD 七步工作流与特征文档，中断后可跨会话恢复
+- Gentle Tower 本地 web 视图（仅监听 127.0.0.1，带一次性 token）
 
 ## 适用场景
 
-- 在同一终端里同时运行多个编码子代理并查看各自状态与 diff
-- 对高风险变更引入独立验证者并留存证据供人工审查
-- 中断后依赖 feature 文档与持久内存恢复跨会话工作
+- 在同一终端界面里并行运行多个编码 agent 并掌控其改动
+- 对高风险变更运行独立验证并审查证据
+- 在浏览器里查看每个 agent 会话的进度并向其发送消息
 
 ## 场景标签
 
-`编码 Agent` `代码审查` · 领域:编码与开发
+`编码 Agent` `代码审查` `多智能体` · 领域:Agent 开发
 
 ## 证据(README 行号)
 
@@ -54,4 +54,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-26 · 置信度 mid · 依据 README sha `cc7d0cbb6fbe` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-30 · 置信度 high · 依据 README sha `ca96e38e269a` · [字段定义](../../DATASET.md)*

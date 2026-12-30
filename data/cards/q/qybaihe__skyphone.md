@@ -1,10 +1,10 @@
 # qybaihe/skyphone
 
-⭐ 1,351 · Rust · MIT · 推送 2026-12-29 · [GitHub](https://github.com/qybaihe/skyphone) · [官网](https://skyphone.dev) · 个人维护 · 中文 README
+⭐ 1,351 · Rust · MIT · 推送 2026-12-29 · [GitHub](https://github.com/qybaihe/skyphone) · [官网](https://skyphone.dev) · 个人维护
 
-**用语音/文字指挥 AI 实时操控 Android 手机的 Rust CLI 与桌面应用**
+**用语音/文本让 ChatGPT 实时操控 Android 手机屏幕的 Rust 客户端**
 
-以单二进制 Rust CLI、macOS/Windows 桌面应用和 Android APK 三种形态提供：通过 scrcpy-server 在手机端硬件编码 H.264，经 WebRTC 将屏幕流推给 ChatGPT Skydive 实时引擎，由模型执行语音或文字指令。USB/无线 ADB/模拟器均支持，未登录时可本地预览屏幕（不耗配额）；语音与文字控制需付费 ChatGPT 订阅（Plus/Pro/ProMax）。另内置 SKILL.md 与 stdio MCP server（screenshot/tap/swipe/launch_app 等），供 Codex、Claude Code 等 agent 无 Skydive 直接操控设备。
+提供单二进制 Rust CLI、桌面应用与 Android APK 三种形态：CLI/桌面端通过 ADB（USB、无线或模拟器）捕获手机屏幕，经 WebRTC 推流到 ChatGPT 的 Skydive 实时端点，模型输出由本工具在手机上执行点按、滑动、启动应用等操作；Android 11+ 的独立 APK 可脱离电脑运行。内含 stdio MCP 服务器与 SKILL.md，可注册到 Codex/Claude 等 coding agent 中由其驱动手机。实时控制需付费 ChatGPT 订阅，作者注明非官方接口、后端变更可能导致失效；无确认弹窗与应用白名单，建议先在模拟器或备用设备上试用。
 
 ## 筛选速览
 
@@ -20,16 +20,16 @@
 
 ## 能力要点
 
-- 零转码 WebRTC：手机硬件编码后直接 RTP 打包，约 2% CPU、17–24 fps
-- 内置 MCP 工具集（screenshot/tap/swipe/tap_text/launch_app 等）不需 Skydive 登录
-- Android 13+ 独立 APK 可脱离电脑/USB/ADB 单独运行
-- skyphone skill install 可装进 ~/.codex/~/.claude 等 agent 目录，agent 可自诊断自修复
+- 屏幕流经 WebRTC 到 Skydive 端点，语音/文本实时控制手机
+- MCP 服务器提供 screenshot/tap/swipe/launch_app 等设备工具，可免登录使用
+- ADB 设备发现与本地预览不消耗 ChatGPT 配额
+- 提供桌面应用（macOS/Windows）、CLI 与独立 Android APK
 
 ## 适用场景
 
-- 用语音让 AI 帮我打开设置查电量、操作手机应用
-- 让 Codex/Claude Code 通过 MCP 工具自主诊断并操控我的手机
-- 调试时对模拟器屏幕发文字指令并自动执行点击滑动
+- 免手操作手机：说出指令让 AI 打开设置、查看电量
+- 把手机接入 coding agent，由 agent 自主诊断并操作设备
+- 在模拟器上做自动化手机操作测试
 
 ## 场景标签
 
@@ -38,8 +38,8 @@
 ## 证据(README 行号)
 
 > L7: **Set up on your computer in one sentence — control your Android phone by voice with ChatGPT Skydive**
-> L24: > **Plan requirement:** Live Skydive control requires an **active paid ChatGPT subscription (Plus, Pro, or ProMax)*
-> L192: ### Bundled MCP Tools (`skyphone mcp`, protocol `2024-11-05`)
+> L24: > **Endpoint & plan requirement:** Live Skydive control is a **third-party client connecting directly to ChatGPT's 
+> L185: Register the bundled `skyphone` skill and stdio MCP server once, then let your coding agent diagnose and drive you
 
 ## 星数曲线
 
@@ -55,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-26 · 置信度 high · 依据 README sha `fe8c4f51ff36` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-30 · 置信度 high · 依据 README sha `9c91ad4a12ab` · [字段定义](../../DATASET.md)*

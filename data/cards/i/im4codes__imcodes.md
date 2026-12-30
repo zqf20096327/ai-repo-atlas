@@ -2,9 +2,9 @@
 
 ⭐ 910 · TypeScript · NOASSERTION · 推送 2026-12-29 · [GitHub](https://github.com/im4codes/imcodes) · [官网](https://im.codes) · 个人维护 · 中文 README
 
-**自托管 AI Agent IM 工作台：多机多模型统一调度与远程操控**
+**自托管 AI Agent IM 工作台：多机管理并行项目与多个 AI 引擎**
 
-IM.codes 是一个自托管、源码可用、个人使用免费的 AI Agent 即时消息工作台，面向在多台机器上并行运行 5–10 个项目的开发者。通过原生 SDK 与 ACP 协议接入 18+ AI 引擎（Claude Code、Codex、Qwen、Copilot 等），提供主窗口/子窗口的任务分解与并行执行、跨供应商 Executor×Auditor 审查循环、7 天额度自动均衡与故障转移、基于 pgvector 的跨机共享记忆，以及手机端指挥中心、4K 远程桌面与 Remote Computer Use 自动化。目标设备通过 Rust 边缘二进制注册为受控节点，无需公网 IP 或端口转发。
+自托管、源码可得、个人免费的多窗口 AI Agent 即时通讯工作台，面向同时运行 5–10 个并行项目、跨多台机器的用户。核心机制：主窗口分解任务并派发共享记忆的子窗口；跨厂商 Executor×Auditor 审查循环；7 天配额自动均衡路由到低用量主机；pgvector 本地嵌入记忆跨机同步；Rust 边缘二进制注册受控节点实现免公网 IP 的远程控制与 4K 远程桌面；覆盖编码、服务器运维、Office 文档、定时任务与桌面自动化。声明无 SLA 与稳定性保证。
 
 ## 筛选速览
 
@@ -13,33 +13,33 @@ IM.codes 是一个自托管、源码可用、个人使用免费的 AI Agent 即�
 | AI 角色 | `ai-ecosystem` | LLM/agent 周边工具 |
 | 许可风险 | `none` | NOASSERTION |
 | 部署形态 | `desktop` | 安装包/桌面程序 |
-| 模型依赖 | — | README 未给出锁定关系 |
+| 模型依赖 | locked-api |  |
 | 硬件要求 | — | 无带数字的原话,不猜 |
 | 安装摩擦 | `low` | 无编译、无系统依赖或容器化 |
-| 成熟度 | — | 结构信号不足 |
+| 成熟度 | `idea` | |
 
 ## 能力要点
 
-- 原生 SDK/ACP 接入 18+ AI 引擎，一键切换供应商
-- 7 天额度跨服务器/账户自动均衡与执行池 failover
-- 跨供应商 Executor×Auditor 审查循环（git worktree 隔离）
-- 手机端完整功能对等，含 4K 远程桌面与 Apple Watch 支持
+- 经原生 SDK 与 ACP 协议接入 18+ 个 AI 引擎，可一键切换厂商
+- 跨厂商 Executor×Auditor 隔离审查循环（git worktree 配对）
+- 7 天配额跨服务器/账号自动均衡与执行池故障转移
+- 手机端完整功能对等：任务派发、语音审批、4K 远程桌面、Apple Watch 伴侣
 
 ## 适用场景
 
-- 在多台机器上并行管理多个编码/运维项目的 AI 会话
-- 多账户额度不均时自动分配任务到低用量主机
-- 离开工位后用手机派发任务、审批并远程操作电脑
-- 跨供应商交叉审查以发现代码中的 P0 缺陷
+- 同时在多台机器上并行推进多个编码项目并统一监控进度
+- 绕开单账号配额限制，把任务自动路由到低用量主机
+- 通过手机远程派发任务、审批决策并操控办公室电脑
+- 让不同厂商的模型互相审查代码直至测试通过
 
 ## 场景标签
 
-`多智能体` `GUI 自动化` `编码 Agent` · 领域:Agent 开发
+`多智能体` `编码 Agent` `GUI 自动化` `工作流自动化` · 领域:Agent 开发
 
 ## 证据(README 行号)
 
 > L13: IM.codes is a **self-hosted, source-available, completely free for personal use** **AI Agent IM** workbench built a
-> L41: ### 1. Running 5–10 parallel projects turns into 30 chaotic terminal and chat windows
+> L48: **Solution:** Native messaging connects both local and remote workflows: use **`imcodes send`** to dispatch to any 
 
 ## 星数曲线
 
@@ -55,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-27 · 置信度 mid · 依据 README sha `cdd9dda70816` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-30 · 置信度 mid · 依据 README sha `ab679f105fb8` · [字段定义](../../DATASET.md)*

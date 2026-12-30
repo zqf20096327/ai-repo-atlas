@@ -1,10 +1,10 @@
 # OpenByteInc/QuantDinger
 
-⭐ 14,739 · Python · Apache-2.0 · 推送 2026-12-29 · [GitHub](https://github.com/OpenByteInc/QuantDinger) · [官网](https://ai.quantdinger.com) · 组织维护
+⭐ 14,739 · Python · Apache-2.0 · 推送 2026-12-29 · [GitHub](https://github.com/OpenByteInc/QuantDinger) · [官网](https://ai.quantdinger.com) · 组织维护 · 中文 README
 
-**自托管的 AI 量化交易平台：研究、回测到实盘执行**
+**自托管 AI 量化交易 OS：研究、回测到实盘的一体化平台**
 
-面向独立交易者、Python 策略作者与小团队的开源自托管量化交易平台，流程覆盖 AI 研究分析、Python 指标与 Strategy API V2 开发、因子研究、参数优化回测、模拟与实盘多资产执行、风控与审计日志。通过 Docker Compose 部署，架构含 PostgreSQL、Redis、Kafka 及多个后端工作进程，策略沙箱以资源限制与内核隔离运行不可信代码；提供 Web、移动 H5、Human API、Agent Gateway 与 MCP 访问入口，并以 Apache 2.0 许可发布。
+面向独立交易者、Python 策略作者和小团队的开源自托管量化交易平台，覆盖 AI 研究分析、Python 指标与 Strategy API V2 开发、因子实验室（IC 保留、BH 多重检验校正）、参数进化优化（随机/网格/TPE）、回测与纸面/实盘多资产执行、风控与监控。架构上以 Docker Compose 编排多个后端进程，PostgreSQL 存状态、Kafka 传事件、Redis 分缓存与任务，策略沙箱以资源限制与内核隔离执行不受信代码。桌面/移动前端、AWS Marketplace 部署与多租户 SaaS 路径均可用。
 
 ## 筛选速览
 
@@ -20,16 +20,16 @@
 
 ## 能力要点
 
-- Factor Lab 支持 40 种技术/基本面/TA-Lib/Qlib 因子基准测试，含 BH 假发现控制与 PBO、Deflated Sharpe 等统计校验
-- 策略演化支持随机/网格/TPE 优化与 walk-forward 验证
-- 模拟与实盘执行覆盖加密交易所与传统券商
-- Web、移动 H5、Human API、Agent Gateway 与 MCP 多入口访问
+- Factor Lab 支持 40 种技术/基本面/TA-Lib/Qlib 因子基准，含 BH 假发现控制与盲样本外验证
+- 策略进化支持随机/网格/TPE 优化与 walk-forward 验证、PBO、Deflated Sharpe、蒙特卡洛压力测试
+- 纸面与实盘执行覆盖加密交易所与传统券商，另有信号-only 虚拟账户
+- 多提供商 AI 研究、Agent Gateway、MCP 与 CLI 多入口访问
 
 ## 适用场景
 
-- 在本地自托管环境完成策略研究、回测与模拟交易
-- 通过 Factor Lab 做因子挖掘与统计显著性检验
-- 接入加密交易所与传统券商执行实盘策略并保留审计日志
+- 自托管管理加密与券商账户的策略研究与实盘交易
+- Python 编写并回测、优化量化策略
+- 多租户 SaaS 形式向团队提供量化研究平台
 
 ## 场景标签
 
@@ -37,9 +37,9 @@
 
 ## 证据(README 行号)
 
-> L211: QuantDinger is an **open-source AI Trading OS** for independent traders, Python
-> L216: - multi-provider AI research, including conversational analysis, fundamentals, filings, and news;
-> L221: - web, mobile H5, human API, Agent Gateway, and MCP access;
+> L209: QuantDinger is an **open-source AI Trading OS** for independent traders, Python
+> L214: - multi-provider AI research, including conversational analysis, fundamentals, filings, and news;
+> L219: - web, mobile H5, human API, Agent Gateway, and MCP access;
 
 ## 星数曲线
 
@@ -55,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-26 · 置信度 mid · 依据 README sha `50c4bc6a6251` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-30 · 置信度 mid · 依据 README sha `62bfc1c76f76` · [字段定义](../../DATASET.md)*

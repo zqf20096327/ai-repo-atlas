@@ -2,9 +2,9 @@
 
 ⭐ 3,608 · Python · Apache-2.0 · 推送 2026-12-29 · [GitHub](https://github.com/vllm-project/vllm-ascend) · [官网](https://docs.vllm.ai/projects/ascend) · 组织维护 · 中文 README
 
-**在华为昇腾 NPU 上运行 vLLM 的社区硬件插件**
+**vLLM 的华为昇腾 NPU 硬件插件：让 LLM 在昇腾上运行**
 
-vLLM Ascend 是由社区维护的 vLLM 硬件插件，遵循 vLLM 的 Hardware Pluggable RFC，通过硬件可插拔接口解耦昇腾 NPU 与 vLLM 的集成。用户安装本插件并搭配对应版本的 vLLM、CANN、TorchNPU 后，可在 Atlas 系列 NPU 上运行 Transformer、MoE、Embedding 及多模态等开源模型。README 提供版本发布记录、支持矩阵链接、分支维护策略与每周例会信息；快速开始指向官方 QuickStart/Installation 文档。
+社区维护的 vLLM 硬件插件，遵循 vLLM Hardware pluggable RFC，提供解耦的硬件可插拔接口，使 vLLM 无需修改核心即可在华为昇腾 NPU 上运行。支持 Transformer、MoE、Embedding、多模态等开源模型在 Atlas 系列 NPU 上部署与推理。README 给出各版本（稳定版与 RC 版）的入门指引与 QuickStart/Installation 文档链接，要求 Linux、Python 3.12、CANN 9.2.1、TorchNPU 与同版本 vLLM。支持在线申请昇腾算力资源用于开发测试。Apache 2.0 许可。
 
 ## 筛选速览
 
@@ -20,16 +20,16 @@ vLLM Ascend 是由社区维护的 vLLM 硬件插件，遵循 vLLM 的 Hardware P
 
 ## 能力要点
 
-- 实现 vLLM Hardware Pluggable 接口，解耦昇腾 NPU 集成
+- 遵循 vLLM Hardware pluggable RFC 的硬件可插拔接口，与 vLLM 核心解耦
 - 支持 Transformer、MoE、Embedding、多模态 LLM 在昇腾 NPU 上运行
-- 提供 main 与 releases/vX.Y.Z 分支并配套 Ascend CI 质量监控
-- 附 DeepWiki 知识库与 Blog 工程实践文章
+- 提供 main/dev 分支与多版本维护线，配套昇腾 CI 质量监控
+- 提供 DeepWiki 知识库与 Blog 工程实践文章
 
 ## 适用场景
 
-- 在华为 Atlas 800I/950 系列等昇腾硬件上部署 vLLM 推理服务
-- 在昇腾 NPU 上运行 MoE 与多模态等开源大模型
-- 参与 vLLM 昇腾后端的开发与二次开发
+- 在华为 Atlas 系列硬件上部署 vLLM 推理服务
+- 将 LLM 微调/评估/强化学习流程接入昇腾算力
+- 在线申请昇腾 NPU 资源做开发与测试
 
 ## 场景标签
 
@@ -39,6 +39,8 @@ vLLM Ascend 是由社区维护的 vLLM 硬件插件，遵循 vLLM 的 Hardware P
 
 > L35: vLLM Ascend (`vllm-ascend`) is a community maintained hardware plugin for running vLLM seamlessly on the Huawei Asc
 > L37: It is the recommended approach for supporting the Ascend backend within the vLLM community. It adheres to the princ
+> L55: - Hardware: Atlas 800I A2 series, Atlas 800I A3 series, Atlas 300I Duo, 950PR&950DT Products
+> L57: - Software:
 
 ## 星数曲线
 
@@ -54,4 +56,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-27 · 置信度 high · 依据 README sha `13930c8b7d6d` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-30 · 置信度 high · 依据 README sha `140abacb86da` · [字段定义](../../DATASET.md)*

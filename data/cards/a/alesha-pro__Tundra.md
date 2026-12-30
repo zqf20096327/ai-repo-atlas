@@ -4,7 +4,7 @@
 
 **面向 Ampere GPU 的本地 LLM 推理引擎**
 
-针对 NVIDIA Ampere（sm_86/sm_80）GPU 调优的本地 LLM 推理引擎，读取标准 GGUF 权重，支持单卡及 2/4 卡张量并行，可通过 --offload ram/nvme 把专家权重流式放到内存或 NVMe 以运行超出显存的模型。提供内置 WebUI 与 OpenAI/Anthropic 兼容的 /v1 API，默认开启视觉、提示缓存、工具调用与思考，支持 --cvec 响应引导。提供 Linux/Windows 预编译包，MIT 许可。
+针对 NVIDIA Ampere（sm_86/sm_80）GPU 的 LLM 推理引擎，读取标准 GGUF 权重，提供内置 WebUI 聊天与 OpenAI/Anthropic 兼容的 /v1 API；支持张量并行跨 1-4 卡、RAM/NVMe 专家卸载以运行超出显存的模型、提示缓存、工具调用、视觉与 --cvec 响应引导。预构建包面向 Linux 与 Windows x86_64，Windows ZIP 内含 CUDA 12.8 运行时；A100 需用 ampere-80 预设自行构建。MIT 许可。
 
 ## 筛选速览
 
@@ -20,17 +20,16 @@
 
 ## 能力要点
 
-- CUDA 12.8 内核针对 sm_86/sm_80 编译，提供 Linux/Windows 预编译包
-- --offload ram/nvme 支持运行超出显存的模型，--tp 2/4 多卡张量并行
-- OpenAI/Anthropic 兼容 /v1 API 与内置 WebUI，视觉/提示缓存/工具调用/思考默认开启
-- --cvec 支持响应方向引导，附多个模型的 abliterated/uncensored 配置
+- CUDA 12.8 内核面向 sm_86/sm_80，支持 --tp 2/--tp 4 张量并行
+- --offload ram/nvme 将专家流式卸载，运行超出显存的模型
+- OpenAI/Anthropic 兼容 /v1 API，视觉、提示缓存、工具调用默认开启
+- Linux/Windows 预构建包，MIT 许可
 
 ## 适用场景
 
-- 在已有的 RTX 30 系/A6000/A100 上本地运行大模型
-- 显存不够时用内存或 NVMe offload 跑更大模型
-- 给 OpenAI 兼容客户端提供本地推理后端
-- 多卡（2/4 张 RTX 3090）并行推理大 MoE 模型
+- 在已有的 RTX 30 系/A6000/A100 上本地运行 GGUF 模型
+- 通过 OpenAI 兼容 API 接入现有客户端应用
+- 用多卡张量并行或 NVMe 卸载运行大参数 MoE 模型
 
 ## 场景标签
 
@@ -56,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-27 · 置信度 mid · 依据 README sha `cd67b58adadc` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-30 · 置信度 high · 依据 README sha `f66736a87773` · [字段定义](../../DATASET.md)*

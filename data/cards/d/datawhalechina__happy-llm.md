@@ -2,9 +2,9 @@
 
 ⭐ 35,516 · Jupyter Notebook · NOASSERTION · 推送 2026-12-28 · [GitHub](https://github.com/datawhalechina/happy-llm) · [官网](https://datawhalechina.github.io/happy-llm/) · 组织维护 · 中文 README
 
-**LLM 初学者的系统性教程：从原理到亲手搭建训练大模型**
+**Datawhale 免费课程：从零构建并训练大语言模型**
 
-Datawhale 出品的开源 LLM 学习教程，共 8 章：第 1-4 章讲解 NLP 基础、Transformer 架构、预训练语言模型与 LLM 原理；第 5-8 章为实践部分，基于 PyTorch 亲手实现 LLaMA2、训练 Tokenizer、执行预训练/SFT/LoRA-QLoRA 微调，并涵盖评测、RAG、Agent 与 Agentic-RL（GRPO、Search-R1、ReTool）。提供在线阅读、PDF 与 PPT 资源，附两个 215M 教学模型可在 ModelScope 下载与创空间体验。适合具备 Python 与深度学习基础的大学生、研究人员及爱好者。
+Datawhale 出品的开源实践课程，从分词、Transformer 实现到预训练/微调一个 215M 参数语言模型，后续章节覆盖 RAG、Agent 工具使用与强化学习（GRPO 等）。提供在线阅读版、分章代码、ModelScope 模型检查点下载与中文 PDF；依赖按章节不同，建议分环境运行；硬件有限者可从第 5 章小模型入手。英文版为中文原版的草稿翻译，部分图表与注释保留中文。
 
 ## 筛选速览
 
@@ -26,17 +26,16 @@ Datawhale 出品的开源 LLM 学习教程，共 8 章：第 1-4 章讲解 NLP �
 
 ## 能力要点
 
-- 8 章体系覆盖 NLP 基础到 Agentic-RL 的完整学习路径
-- 第 5 章基于 PyTorch 亲手搭建 LLaMA2 并完成预训练与微调全流程
-- 提供 Happy-LLM-Chapter5 两个 215M 教学模型下载与 ModelScope 创空间体验
-- PDF/PPT 教学资源开源免费，支持社区 PR 补充 Blog 章节
+- 从 tokenizer 到 Llama 2 架构小模型的逐步实现与训练
+- 覆盖预训练、LoRA/QLoRA 微调与偏好对齐实践章节
+- 第 7-8 章涉及 RAG 管线、Agent 工具与 GRPO/Search-R1 等强化学习
+- 提供 ModelScope 检查点、PDF 讲义与社区实验文章
 
 ## 适用场景
 
-- 系统学习 Transformer 与 LLM 的原理和训练过程
-- 动手复现一个 215M 小型 LLM 的预训练与微调
-- 了解 RAG、Agent 与 Agentic-RL 等应用与前沿方法
-- 教学场景获取配套 PPT 课件资源
+- 系统学习 Transformer 与大模型预训练/微调流程
+- 按章节搭建 Python 环境复现课程代码实验
+- 在有限算力下先跑通 215M 小模型再逐步深入
 
 ## 场景标签
 
@@ -44,9 +43,8 @@ Datawhale 出品的开源 LLM 学习教程，共 8 章：第 1-4 章讲解 NLP �
 
 ## 证据(README 行号)
 
-> L22: &emsp;&emsp;本项目是一个**系统性的 LLM 学习教程**，将从 NLP 的基本研究方法出发，根据 LLM 的思路及原理逐层深入，依次为读者剖析 LLM 的架构基础和训练过程。同时，我们会结合目前 LLM 领域最主流的
-> L44: |第五章 动手搭建大模型|实现 LLaMA2、训练 Tokenizer、预训练小型 LLM|✅|
-> L47: |第八章 Agentic-RL|GRPO、OPD、Search-R1、ReTool（Coding Agent-RL）|✅|
+> L20: **Happy-LLM** is a free, hands-on course from Datawhale. You’ll follow a piece of text from its first tokens to a m
+> L26: ## 📖 Chapters
 
 ## 星数曲线
 
@@ -62,4 +60,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-26 · 置信度 high · 依据 README sha `e7ca3330f99b` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-30 · 置信度 high · 依据 README sha `b490253074c7` · [字段定义](../../DATASET.md)*

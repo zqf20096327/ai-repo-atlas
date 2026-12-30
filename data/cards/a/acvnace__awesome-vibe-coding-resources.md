@@ -2,9 +2,9 @@
 
 ⭐ 462 · Python · MIT · 推送 2026-12-28 · [GitHub](https://github.com/acvnace/awesome-vibe-coding-resources) · [官网](https://yangmao.ai) · 个人维护
 
-**面向 AI 辅助开发者的 vibe coding 资源策展清单**
+**vibe coding 工具与资源的中立策展清单**
 
-收录与 vibe coding 相关的工具、资源与资讯的策展清单（awesome list），按浏览器工具、移动端工具、IDE 与代码编辑器等章节组织；条目为简短事实性描述，并附 vibe coding 概念定义（引用 Karpathy 的原始表述）。通过 PR 接受社区贡献，要求贡献者 star 仓库并披露利益关系，排除广告、返利链接与折扣码。清单本身不提供可安装的软件产物。
+按 Andrej Karpathy 提出的 vibe coding 概念组织的英文策展清单，收录基于提示词构建应用、移动优先工具等类别的产品条目，每条附简短事实性描述。面向想用 AI 辅助构建、测试、发布软件的人查找工具。README 定义了收录与投稿规则：需 Star 才能合并 PR，排除广告、联盟链接与折扣码，利益相关需在 PR 中披露。本身不安装运行，仅作为目录使用。
 
 ## 筛选速览
 
@@ -20,25 +20,23 @@
 
 ## 能力要点
 
-- 按浏览器工具/移动端工具/IDE 等章节组织的分类清单
-- 包含 vibe coding 概念的来源与定义（Karpathy 原文）
-- 社区 PR 贡献机制，要求 star 与利益关系披露
-- 收录大量自托管、开源的 agent 会话管理工具条目
+- 按 Browser-based / Mobile-first 等类别组织的工具条目清单
+- 明确收录规则：排除广告与联盟链接、利益相关需披露
+- 收录 vibe coding 概念来源（Karpathy 定义）及术语解释链接
 
 ## 适用场景
 
-- 查找基于提示词构建 Web/移动应用的工具
-- 了解 vibe coding 工具生态的覆盖范围
-- 寻找远程控制 Claude Code/Codex 会话的自托管方案
+- 查找适合用提示词构建网页或移动应用的工具
+- 了解 vibe coding 生态里有哪些工具和资源
+- 投稿或发现新的 AI 编码相关资源
 
 ## 场景标签
 
-`精选清单` `提示工程` `编码 Agent` · 领域:Agent 开发
+`精选清单` · 领域:学习与行业
 
 ## 证据(README 行号)
 
 > L3: > :clipboard: A curated list about vibe coding tools, resources and news
-> L13: ## Contents
 > L15: ## What is Vibe Coding
 
 ## 星数曲线
@@ -55,4 +53,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-14 · 置信度 mid · 依据 README sha `e34e79b262ff` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-30 · 置信度 mid · 依据 README sha `4ecd431e9468` · [字段定义](../../DATASET.md)*

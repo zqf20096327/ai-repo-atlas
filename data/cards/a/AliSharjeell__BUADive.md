@@ -2,34 +2,35 @@
 
 ⭐ 967 · Rust · MIT · 推送 2026-12-29 · [GitHub](https://github.com/AliSharjeell/BUADive) · 个人维护
 
-**Rust 编写的 Windows 桌面操作 Agent，可语音中途插话改指令**
+**给电脑用户一个用语音驱动、可中途改口的桌面自动化 Agent**
 
-面向 Windows x64 的计算机使用 Agent：用户以语音或文字下达桌面任务，本地点命令路由处理明确指令，模型决策部分通过已有的 CLI 订阅（Codex、Claude Code、Antigravity、Cursor、OpenCode 等）或 OpenAI/Anthropic/Gemini API key 接入。机制上用 Windows UI Automation 提供控件列表、本地 CV 循环做变化检测、每 10 轮后台预压缩上下文；语音识别本地运行（Moonshine/Silero VAD）。限制：仅支持 Windows，模型调用消耗用户已有订阅配额，安装包未签名。
+Rust 编写的 Computer Use Agent，支持 Windows/macOS/Linux。用户按 Alt+Shift+Space 语音或文字下达桌面任务，本地命令路由将可本地执行的指令不经模型处理；模型决策部分通过用户已有的 CLI 订阅（Codex、Claude Code 等）或 BYOK API 接入，语音识别与 VAD 在本地运行，界面提供 notch 状态展示与时间线回放。限制：Windows 安装包尚未发布（Releases 'when available'），部分 Provider（Freebuff）需单独 API 额度，API key 明文存本地配置需自行保管。
 
 ## 筛选速览
 
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-native` | 本体是模型或模型工具 |
-| 许可风险 | `none` | MIT |
+| 许可风险 | `permissive` | MIT |
 | 部署形态 | `desktop` | 安装包/桌面程序 |
-| 模型依赖 | locked-api |  |
+| 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |
-| 安装摩擦 | `low` | 无编译、无系统依赖或容器化 |
+| 安装摩擦 | `medium` | 含编译或系统依赖之一 |
 | 成熟度 | — | 结构信号不足 |
 
 ## 能力要点
 
-- 语音边说边改：约每三词发送部分转写，可中断、暂停、恢复嵌套任务
-- 本地命令路由与语义等待，减少模型调用轮次
-- 每 10 轮自动滚动到新会话并后台预压缩上下文
-- 本地语音识别（Moonshine Medium Streaming + Silero VAD），支持俄语 GigaAM v4
+- 语音边说边改：约每三个词发送部分转写，支持任务中断/暂停/恢复/作废
+- 本地命令路由、语义等待与本地 CV 变化检测，减少模型调用次数
+- 复用已有订阅：接入 Codex、Claude Code、Antigravity、Cursor、OpenCode、Grok、Kiro、Pi
+- 每 10 轮后台预热与预压缩会话上下文，长会话保持响应速度
 
 ## 适用场景
 
-- 语音口述让 Agent 打开应用、点按钮、填表单
-- 画图或操作 3D 视口等空间任务的中途修正
-- 长任务中插入临时指令后再回到原任务
+- 语音让电脑打开应用、点按钮、填表等日常桌面操作
+- 让 Agent 画图并在过程中说『改成红色』即时调整
+- 用已有的 ChatGPT/Claude 订阅驱动桌面 Agent 而不额外付费
+- 通过时间线检查每一步语音指令、UI 快照与工具调用记录
 
 ## 场景标签
 
@@ -37,9 +38,10 @@
 
 ## 证据(README 行号)
 
-> L3: **A Ultra Fast Computer Use Agent For Windows, built in RUST.**
-> L23: Already signed in to a supported CLI? Choose it under **Settings → Providers** and use the model access you already
-> L43: BUA Dive saves time by deciding which work Windows can do locally and which decisions need a model. Before the firs
+> L3: **A Ultra Fast Computer Use Agent for Windows, macOS and Linux, built in Rust.**
+> L7: Speak while it works. Change your mind mid-task. See every move.
+> L57: BUA Dive saves time by deciding which work Windows can do locally and which decisions need a model. Before the firs
+> L87: The design keeps the model’s job small. It chooses a target and a sequence of tools. Rust handles coordinate resolu
 
 ## 星数曲线
 
@@ -55,4 +57,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-28 · 置信度 high · 依据 README sha `86dc23e09e8b` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-30 · 置信度 mid · 依据 README sha `3101174a21d7` · [字段定义](../../DATASET.md)*

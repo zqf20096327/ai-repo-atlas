@@ -1,10 +1,10 @@
 # wecode-ai/Wegent
 
-⭐ 916 · Rust · Apache-2.0 · 推送 2026-12-29 · [GitHub](https://github.com/wecode-ai/Wegent) · [官网](https://wecode-ai.github.io/wegent-docs) · 组织维护 · 中文 README
+⭐ 916 · Rust · Apache-2.0 · 推送 2026-12-29 · [GitHub](https://github.com/wecode-ai/Wegent) · [官网](https://wecode-ai.github.io/wegent-docs) · 组织维护
 
-**可自托管的 AI 工作区：让个人与团队用 AI 执行编码任务**
+**自托管 AI 工作台：执行编码任务、协作委派与自动化**
 
-Wegent 提供桌面端 WeWork 工作区，用户在任务界面选择工作区、运行时与模型，AI 通过工具读取/编辑项目文件并执行命令，用户在同一会话中审阅 diff 并要求修改。支持将会话分享为 issue 引入队友、个人助理与项目 agent，助理可分派与跟进任务，并可连接钉钉、邮件、GitHub。支持远程访问、定时任务、监督模型、CI 失败续跑。提供 macOS/Windows/Linux 安装包与自托管团队协作方式。
+Wegent 以 WeWork 桌面应用形态提供开源、可自托管的 AI 工作区。用户在 My Tasks 中选择工作区、运行时与模型，AI 通过工具读写文件并执行命令，可在同一会话中审阅 diff 并要求修改；任务可跨设备委派、远程跟进。协作层面提供个人助理与助理团队、issue 共享、项目 agent、钉钉/邮件/GitHub 等外部应用接入，以及插件市场与技能系统。提供 macOS/Windows/Linux 安装包，本地任务无需登录 Wegent 账号。
 
 ## 筛选速览
 
@@ -20,27 +20,26 @@ Wegent 提供桌面端 WeWork 工作区，用户在任务界面选择工作区�
 
 ## 能力要点
 
-- AI 任务执行：编辑文件、运行命令、审阅 diff 并迭代修改
-- 最多四个模型并排对比同一提示与附件，各自独立跟进
-- 个人助理与助理团队：分派 issue、跨队友委派、工作日报
-- 远程访问、定时任务、监督模型与 GitHub PR/CI 失败续跑
+- AI 任务执行：读写文件、运行命令、diff 审阅与修订请求
+- 支持多运行时（Codex、Claude Code、OpenCode、Antigravity）与最多四模型并排对比
+- 个人助理与助理团队的任务委派，可通过 issue 跨成员协作
+- 远程访问、定时任务、supervisor 模型纠偏与 CI/PR 状态跟进
 
 ## 适用场景
 
-- 让 AI 在本地项目中修改代码并逐条审阅改动
-- 把会话分享为 issue，让队友与各自助理协作推进
-- 通过手机远程跟进电脑上运行中的任务
-- 为团队定义项目 agent 处理代码评审等固定职责
+- 在本地项目中让 AI 修改代码并审阅变更
+- 把任务委派给个人助理或助理团队分工执行
+- 将对话转为 issue 邀请队友与项目 agent 协作交付
+- 从手机远程跟进电脑上运行中的任务
 
 ## 场景标签
 
-`编码 Agent` `代码审查` `AI 助手` · 领域:编码与开发
+`编码 Agent` `AI 助手` `聊天机器人` `多智能体` · 领域:Agent 开发
 
 ## 证据(README 行号)
 
 > L7: **Wegent is an open-source, self-hostable AI workspace.** In My Tasks on **WeWork** desktop, ask AI to edit files an
 > L19: - **AI task execution (WeWork Harness)** — In **My Tasks**, choose a workspace, runtime and model. AI uses tools to
-> L143: 1. Download WeWork (Wegent Desktop). Choose the full installer starting with `WeWork_` for macOS, Windows, or Linu
 
 ## 星数曲线
 
@@ -56,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-27 · 置信度 low · 依据 README sha `1594062ca092` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-30 · 置信度 high · 依据 README sha `89e1eb49ff6a` · [字段定义](../../DATASET.md)*

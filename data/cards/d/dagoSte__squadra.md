@@ -2,9 +2,9 @@
 
 ⭐ 1,053 · Python · MIT · 推送 2026-12-29 · [GitHub](https://github.com/dagoSte/squadra) · 个人维护
 
-**协调多窗口编码 agent（Claude Code/Codex/Cursor）协作的本地团队编排工具**
+**协调多窗口编码 agent 的本地团队工作台与任务登记库**
 
-把多个编码 agent 窗口组织成一个团队：一个窗口协调、其他窗口实现，并由未参与写代码的窗口独立评审。通过 Skill 提供协调工作流、CLI 记录任务/消息/检查/决策、本地仪表盘展示进度与证据，任务须收件确认、证明绑定具体代码。基于 Python 标准库运行，无需账户，MIT 许可；可配置每窗口的模型与 effort 自动选择，本地统计各窗口 token 消耗。
+以技能+CLI+本地仪表盘三部分构成的协调层：让多个 Claude Code、Codex、Cursor 窗口在同一项目上分工协作，共享任务登记表，记录任务、消息、检查与决策。关键机制包括任务接收确认、执行前预检、并行测试、绑定到具体代码的证明（代码变更后证明失效）、由未编写代码的窗口做独立评审。运行时仅用 Python 标准库，数据全部留在本机，仅支持 macOS/POSIX 环境。
 
 ## 筛选速览
 
@@ -20,25 +20,26 @@
 
 ## 能力要点
 
-- 共享任务注册表：跨窗口记录任务、决策、检查与评审报告
-- 写代码与评审窗口分离，证明绑定精确代码版本
-- 本地仪表盘（英/意双语）跟踪进度、证据与待决策事项
-- 按窗口/模型/任务统计 token 消耗并给出任务分配建议
+- 写代码与评审代码由不同窗口分离执行
+- 证明与代码版本绑定，代码变更后证明失效
+- 按窗口/模型/任务统计 token 消耗并在本地计算建议
+- 提供意大利语/英语双语本地仪表盘
 
 ## 适用场景
 
-- 多个 agent 窗口分工处理同一项目且互不覆盖
-- 要求每次代码变更都有未参与编写窗口的独立评审
-- 本地跟踪 AI 编码任务的花费与进度
+- 多个 agent 会话分工完成同一项目并跟踪任务归属
+- 强制要求代码由未编写它的窗口评审
+- 本地查看各 agent 窗口的进度、证据与待决策项
 
 ## 场景标签
 
-`多智能体` `代码审查` · 领域:Agent 开发
+`多智能体` `编码 Agent` `代码审查` · 领域:Agent 开发
 
 ## 证据(README 行号)
 
 > L7: Coordinate Claude Code, Codex and Cursor with shared tasks, independent reviews and a local dashboard.
 > L23: Squadra helps several windows of coding agents work on one project as a team: one coordinates, others build, and a 
+> L30: |**CLI**|Records tasks, messages, checks and decisions.|
 
 ## 星数曲线
 
@@ -54,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-18 · 置信度 high · 依据 README sha `6c6a08ddde61` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-30 · 置信度 high · 依据 README sha `73b2f168d867` · [字段定义](../../DATASET.md)*

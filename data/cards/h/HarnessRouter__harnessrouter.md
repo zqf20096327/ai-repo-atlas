@@ -2,9 +2,9 @@
 
 ⭐ 4,849 · Python · Apache-2.0 · 推送 2026-12-29 · [GitHub](https://github.com/HarnessRouter/harnessrouter) · [官网](https://harnessrouter.ai/) · 组织维护
 
-**自托管的 agent harness 统一接口：一个 API 运行多种编码 agent**
+**自托管的 agent harness 统一接口：一个 API 运行多个编码 agent**
 
-面向在产品中集成 agent 能力的开发者，将 Codex、Claude Code 等现有 harness 转为可插拔的 agent 后端。实现 Unified Harness Protocol (UHP)，提供 OpenAI Responses 兼容 API，处理持久会话、流式进度、文件、任务取消、幂等重试与结构化失败。以 Docker 镜像自托管运行，自带 Console 与 API 网关；模型请求需用户自带 provider API key，产品本身不捆绑模型。README 列出 35 个受支持的 harness 基座，并提供幻灯片、表格、看板、视频四类入门套件。
+面向把 agent 能力集成进自己产品的开发者：将 Codex、Claude Code、Hermes、DeepSeek Harness 等 36 个 harness 封装为可插拔后端，通过 OpenAI Responses 兼容的单个 API 提供任务启动、会话保持、流式进度、文件传输、任务取消、幂等重试与结构化错误。实现 Unified Harness Protocol（UHP），支持 W3C Trace Context 追踪与 vault 密钥引用及脱敏。以 Docker 镜像自托管（Community Edition，Apache-2.0），需自带 provider API key，不捆绑模型。
 
 ## 筛选速览
 
@@ -20,21 +20,20 @@
 
 ## 能力要点
 
-- 实现 Unified Harness Protocol，提供 OpenAI Responses 兼容 API
-- 支持 35 个 harness 基座，通过 metadata.harness_id 切换
-- 持久会话、流式进度、文件传输、取消与幂等重试（Idempotency-Key）
-- W3C Trace Context 追踪与密钥引用脱敏机制
+- 36 个 agent harness 通过一个 OpenAI Responses 兼容 API 调用，metadata.harness_id 切换
+- 持久会话、SSE 流式进度、文件/产物、取消与幂等重试（Idempotency-Key）
+- W3C Trace Context 追踪串联与 vault 密钥引用脱敏
+- 实现 UHP 协议，Console 可视化控制台与自动 agent 配置生成
 
 ## 适用场景
 
-- 在我的产品后端接入多个编码 agent 而无需逐个适配
-- 自托管部署，用自己的模型 key 控制成本与基础设施
-- 同一任务在不同 harness 与模型配置间切换对比
-- 为知识型工作（内容生成、数据分析）集成 agent 功能
+- 产品后端通过一个 API 接入多个编码 agent harness 并按成本/延迟切换
+- 自托管环境用自己的模型 key 跑 agent 任务，数据留在自有基础设施
+- 为幻灯片、表格、仪表盘等知识工作功能提供可插拔 agent 后端
 
 ## 场景标签
 
-`Agent 框架` `编码 Agent` · 领域:Agent 开发
+`Agent 框架` `模型网关` · 领域:Agent 开发
 
 ## 证据(README 行号)
 
@@ -55,4 +54,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-27 · 置信度 high · 依据 README sha `3c144807224b` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-30 · 置信度 high · 依据 README sha `d5618c3920cd` · [字段定义](../../DATASET.md)*

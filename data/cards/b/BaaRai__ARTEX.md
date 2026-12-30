@@ -2,15 +2,15 @@
 
 ⭐ 58,039 · Go · AGPL-3.0 · 推送 2026-12-29 · [GitHub](https://github.com/BaaRai/ARTEX) · 个人维护
 
-**自托管 LLM 多智能体渗透测试平台，产出带证据的发现**
+**自托管的多智能体自动化渗透测试平台，发现附带证据**
 
-ARTEX 是自托管的 LLM 驱动渗透测试平台：planner 将目标分解为 intent，worker 调用真实工具执行并回写，构成事件驱动的闭环引擎。核心机制包括资产图与探索图双图架构（由 anchors 关联）、记录 MITM 代理与浏览器扩展捕获 HTTP 流量作为发现证据、人工审批门/scope 规则/token 预算等约束自治行为。单 Go 二进制内嵌 Next.js UI，依赖 PostgreSQL，通过 Docker Compose 三命令部署。社区延续自 Autumn-27/ARTEX，AGPL-3.0 许可。
+ARTEX 是一个自托管、LLM 驱动的渗透测试平台：planner 将目标分解为 intents，worker 调用真实工具执行并写回两个关联图（资产图与探索图），每个发现可绑定捕获的请求/响应作为证据。自主行为经过范围规则、人工审批门与 token/turn 预算约束。以 Go 单二进制内嵌 Next.js UI 交付，依赖 PostgreSQL，通过 Docker Compose 三命令部署，支持多 provider worker 轮换与本地 Ollama。
 
 ## 筛选速览
 
 | 维度 | 判定 | 备注 |
 |---|---|---|
-| AI 角色 | `ai-ecosystem` | LLM/agent 周边工具 |
+| AI 角色 | `ai-native` | 本体是模型或模型工具 |
 | 许可风险 | `viral` | AGPL-3.0 |
 | 部署形态 | `desktop` | 安装包/桌面程序 |
 | 模型依赖 | local-ok | 支持本地模型 |
@@ -20,16 +20,16 @@ ARTEX 是自托管的 LLM 驱动渗透测试平台：planner 将目标分解为 
 
 ## 能力要点
 
-- planner/worker 双角色闭环引擎，跨唤醒保留的 todolist 攻击链
-- 资产图+探索图双图架构，anchors 关联证据与资产
-- 记录型 MITM 代理与浏览器扩展捕获请求/响应证据
-- 多 LLM worker 轮换、故障转移与人工审批门
+- 双图架构：跨任务共享资产图 + 每任务探索图，锚点互链
+- 录制 MITM 代理与浏览器扩展将发现绑定到真实 HTTP 请求/响应
+- 人工审批、argv 前缀规则、范围/拒绝门、token 与回合预算等约束机制
+- 多 LLM provider worker 轮换与故障转移
 
 ## 适用场景
 
-- 对授权目标执行自治化渗透测试并保留证据链
-- 漏洞赏金项目中管理资产覆盖与测试进度
-- 需要人工审批与 scope 控制的红队自动化
+- 对授权范围内的目标执行自动化渗透测试
+- 对需要登录会话的 Web 应用捕获认证流量作为测试证据
+- 通过人工审批门控制在多步骤攻击链中的自主执行
 
 ## 场景标签
 
@@ -39,7 +39,6 @@ ARTEX 是自托管的 LLM 驱动渗透测试平台：planner 将目标分解为 
 
 > L22: ARTEX is a self-hosted, LLM-driven penetration testing platform. It is not a chat wrapper around
 > L36: - **Self-hosted and model-agnostic.** One Go binary with the Next.js UI embedded, PostgreSQL,
-> L159: The engine is event-driven: any graph change wakes the planner, workers claim and execute intents,
 
 ## 星数曲线
 
@@ -55,4 +54,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-27 · 置信度 high · 依据 README sha `376eac6770a1` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-30 · 置信度 high · 依据 README sha `d19e0ad78fea` · [字段定义](../../DATASET.md)*

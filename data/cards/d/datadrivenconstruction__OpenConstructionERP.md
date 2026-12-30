@@ -2,16 +2,16 @@
 
 ⭐ 1,774 · TypeScript · AGPL-3.0 · 推送 2026-12-29 · [GitHub](https://github.com/datadrivenconstruction/OpenConstructionERP) · [官网](https://openconstructionerp.com) · 组织维护
 
-**面向建筑估算与项目管理团队的开源建筑 ERP**
+**给建筑估算与项目管理人员的开源自托管 ERP**
 
-自托管的建筑行业 ERP 平台，覆盖工程量清单（BOQ）、IFC/Revit/DWG/PDF 模型与图纸算量、4D 排程、5D 成本与招投标。平台由 277 个以插件形式组织的模块构成，可自建、修改或移除模块；内置 12 万+ 造价条目、9 个造价数据库（40+ 市场）、30+ 地区标准（DIN 276、NRM、MasterFormat 等）与规则校验引擎。UI 支持 45 种语言，AGPL-3.0 许可，无按席位收费。AI 功能需外接 LLM 提供商方可使用估价、PDF 算量提取等能力。
+自托管的开源建筑工程 ERP：提供 BOQ 编制、IFC/Revit/DWG/PDF 工程量提取、4D 进度、5D 成本与招投标功能，内置 12 万+ 条 40+ 市场的造价数据，UI 支持 45 种语言，按 DIN 276、NRM、MasterFormat 等规则做校验评分。278 个后端模块以插件形式组合，可自建、改配置或移除模块。提供 Windows/macOS/Linux 桌面安装包、pip 安装与 Docker 方式，AGPL-3.0 许可。
 
 ## 筛选速览
 
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-enhanced` | 去掉 AI 部分产品仍成立 |
-| 许可风险 | `viral` | AGPL-3.0 |
+| 许可风险 | `dual` | AGPL-3.0 |
 | 部署形态 | `desktop` | 安装包/桌面程序 |
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |
@@ -20,17 +20,17 @@
 
 ## 能力要点
 
-- 从 IFC/Revit/DWG/PDF 提取工程量并关联到源元素
-- 120,000+ 造价条目覆盖 40+ 市场，含中国、土耳其、巴西等 8 国造价库
-- 277 个插件式模块可自建、修改或替换，附 293 个引导案例
-- 内置 DIN 276/NRM/MasterFormat 规则校验并输出质量评分
+- 从 IFC/Revit 模型与 DWG/PDF 图纸提取工程量并关联到构件
+- 12 万+ 造价条目覆盖 40+ 市场，含中国、土耳其、巴西等 8 个国家级造价库
+- AI 估算：文本/照片/PDF/表格生成带置信度评分的 BOQ，可接入多家 LLM 供应商
+- 278 个后端模块以插件清单形式自由组合与替换
 
 ## 适用场景
 
-- 从 BIM 模型或 PDF 图纸算量并生成报价清单
-- 用地区造价库把工程量一步转为计价条目
-- 在同一平台上做 4D 排程、成本控制与招投标管理
-- 上传照片、文本或表格让 AI 快速生成带置信度的估算 BOQ
+- 把 PDF 图纸或 BIM 模型的工程量直接提取进清单
+- 用内置地区造价库给工程量快速计价
+- 按 DIN 276 / NRM / MasterFormat 规则校验估算质量
+- 自托管管理项目财务、进度与招投标数据
 
 ## 场景标签
 
@@ -39,8 +39,7 @@
 ## 证据(README 行号)
 
 > L5: OpenConstructionERP: open-source construction ERP for BOQ, BIM takeoff, DWG/PDF quantification and 5D cost modeling,
-> L130: |**AI-powered**|Connect any LLM provider (Anthropic, OpenAI, Gemini, Mistral, Groq, DeepSeek) for smart estimation
-> L17: **Modular like a plugin system.** Pick modules from the marketplace, drop in your own, or replace ours. Same idea f
+> L132: |**AI-powered**|Connect any LLM provider (Anthropic, OpenAI, Gemini, Mistral, Groq, DeepSeek) for smart estimation
 
 ## 星数曲线
 
@@ -56,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-26 · 置信度 high · 依据 README sha `9d045118ee03` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-30 · 置信度 high · 依据 README sha `0d5535aa4caf` · [字段定义](../../DATASET.md)*

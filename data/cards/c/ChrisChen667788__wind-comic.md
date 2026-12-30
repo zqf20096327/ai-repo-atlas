@@ -2,9 +2,9 @@
 
 ⭐ 788 · TypeScript · MIT · 推送 2026-12-29 · [GitHub](https://github.com/ChrisChen667788/wind-comic) · [官网](https://github.com/ChrisChen667788/wind-comic/blob/main/docs/creator-guide.md) · 个人维护 · 中文 README
 
-**自托管 AI 视频工作台：一行文本生成带配音字幕的短剧成片**
+**自托管 AI 短剧/漫剧工作台：3D 排演、生成分镜成片**
 
-基于 Next.js 的自托管短剧/漫剧生产工作台：输入一行剧本，经 Writer、Director、Producer、Storyboard 等 8 角色多 agent 流水线产出剧本、角色设定、分镜、配音、BGM 与口型同步，最终导出带字幕的 MP4。提供 3D 布景排演（GLB 模型库、24 个内置白模）、镜头级重拍（Vision-Audit 重试与多引擎竞速）、实时多人协作时间线。LLM 网关支持 DeepSeek→MiniMax 降级，12+ 媒体引擎经统一路由接入；数据库双驱动 SQLite⇄PostgreSQL。未配置 API key 时可导入示例项目体验，实际生成会产生服务商费用。
+面向短剧与动态漫画创作者的自托管工作台：将剧本对白拆成分镜清单，在 3D 舞台与导演视角排演机位（焦距、构图、演员站位），再接入外部视频/语音 API 生成片段，重拍单镜并导出带 CJK 硬字幕的成片。本地试用无需 API key（MOCK_ENGINES 占位渲染），正式生成按 provider 计费，内置月预算控制。Docker Compose 部署，支持 NAS 自托管与 Yjs 多人时间线协作。
 
 ## 筛选速览
 
@@ -13,33 +13,34 @@
 | AI 角色 | `ai-native` | 本体是模型或模型工具 |
 | 许可风险 | `permissive` | MIT |
 | 部署形态 | `self-host` | docker 或自建部署 |
-| 模型依赖 | local-ok | 支持本地模型 |
+| 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | `cpu-ok` | |
 | 安装摩擦 | `low` | 无编译、无系统依赖或容器化 |
 | 成熟度 | — | 结构信号不足 |
 
 ## 能力要点
 
-- 8 角色多 agent 流水线，单行文本产出完整短剧成片
-- 3D 排演与可复用 GLB 模型库（含 24 个 Blender 脚本生成的白模，MIT 许可）
-- Vision-Audit 重试循环与 Seedance/Kling/Veo/Vidu 多引擎竞速
-- LLM 网关无代码改动降级（DeepSeek→MiniMax），双数据库驱动
+- 剧本→分镜拆分，3D 舞台预排机位后再付费生成
+- 逐镜角色/服装一致性检查，单镜重拍不破坏其余镜头
+- libass 硬字幕烧录与逐镜 TTS + 口型同步
+- Yjs CRDT 多人时间线与批量剧集渲染、失败恢复
 
 ## 适用场景
 
-- 把一句话剧本走完分镜、配音到成片的完整流程
-- 团队多人协作剪辑时间线并逐镜头重拍
-- 用 3D 模型库搭建场景后生成布局草图控制构图
+- 把对白剧本拆成分镜并在 3D 里预演走位再生成
+- 在 NAS/家庭服务器上自托管短剧制作工作流
+- 管理跨镜头角色与服装一致性并重拍单镜
+- 导出带中文字幕的竖屏短剧成片
 
 ## 场景标签
 
-`多智能体` `视频生成` `语音合成` · 领域:Agent 开发
+`语音合成` `视频生成` · 领域:内容生成
 
 ## 证据(README 行号)
 
-> L6:  Block the scene in 3D, reuse cast and props, review each shot, then export an MP4 with dialogue and subtitles.
-> L45: Most "AI video" tools give you a 5-second clip from a one-line prompt. **Wind Comic gives you a finished short-form
-> L62:  **System architecture** — five layers, top to bottom. The **Director** threads control across the seven pipeline a
+> L5:  A self-hosted AI film studio for directors who want to change one shot and keep the rest.
+> L6:  Turn dialogue into a shot list, rehearse in 3D and cut a subtitled film. Bring your own models.
+> L85: > The trial uses `MOCK_ENGINES=1` with placeholder images, solid-color clips and tones. To make a film with live mo
 
 ## 星数曲线
 
@@ -55,4 +56,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-27 · 置信度 high · 依据 README sha `eaca5659c924` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-30 · 置信度 high · 依据 README sha `99113e9948cd` · [字段定义](../../DATASET.md)*

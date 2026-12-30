@@ -1,10 +1,10 @@
 # EthanAlgoX/AIStock
 
-⭐ 367 · Python · MIT · 推送 2026-12-28 · [GitHub](https://github.com/EthanAlgoX/AIStock) · 个人维护 · 中文 README
+⭐ 367 · Python · MIT · 推送 2026-12-28 · [GitHub](https://github.com/EthanAlgoX/AIStock) · 个人维护
 
-**面向个人投资者的 AI 股票研究工作台：研究、筛选与模拟交易**
+**个人股票研究与持仓记录工作台，可接入本地或远程模型**
 
-自托管的股票研究 Web 应用，将行情数据、新闻与 AI 分析整合：提供研究助理对话、个股研究报告、多 AI 专家圆桌对比、策略筛选、模拟交易、组合跟踪与定时任务等模块。研究覆盖中国大陆、港、美、台、日、韩、英等 12 个市场，模拟交易支持前 6 个市场及 Binance 现货加密数据；不进行真实下单。技术栈为 Python 3.10+/FastAPI + React 19，用户需自行配置支持 tool calling 的模型 API key；也可用托管站点。
+面向个人投资者的研究工作台：在本地记录持仓与交易流水、设置价格阈值提醒、核对券商对账单（FIFO 读取持仓快照）、生成个股研究报告与每日简报。基础功能无需模型 key；需要对比研究或提问时可在工作台中接入本地 Codex CLI（ChatGPT 订阅）、Ollama 本地模型或其他 provider API。技术栈为 Python 3.12 后端加 Node.js 前端，本地以 git clone 源码方式运行，另提供桌面应用与在线 demo；main 分支多处功能标注为 development preview，仅用于研究模拟交易。
 
 ## 筛选速览
 
@@ -13,24 +13,23 @@
 | AI 角色 | `ai-native` | 本体是模型或模型工具 |
 | 许可风险 | `permissive` | MIT |
 | 部署形态 | `library` | 以包/库形式分发 |
-| 模型依赖 | — | README 未给出锁定关系 |
+| 模型依赖 | local-ok | 支持本地模型 |
 | 硬件要求 | — | 无带数字的原话,不猜 |
 | 安装摩擦 | `low` | 无编译、无系统依赖或容器化 |
 | 成熟度 | — | 结构信号不足 |
 
 ## 能力要点
 
-- 研究助理/个股研究/专家圆桌/策略筛选/模拟交易等模块化工作台
-- 研究覆盖 12 个市场，模拟交易支持前 6 个市场与 Binance 现货数据
-- Agent+Skill+Tools+MCP 的能力配置体系，支持自有模型 API
-- 支持本地部署（Python+Node 构建启动）或托管站点使用
+- 持仓记录、对账核对与价格阈值提醒无需模型 key
+- Research assistant 支持接入本地 Codex、Ollama 或其他 provider API
+- Portfolio Snapshot 工具以 FIFO 读取持仓数据供模型查询
+- 提供 Roundtable 模拟研究视角与第二模型复核机制
 
 ## 适用场景
 
-- 让我对某只股票生成带证据与风险提示的研究报告
-- 我想对比多个 AI 投资视角再做判断
-- 用模拟资金回测和跟踪我的选股策略
-- 设置定时任务自动化跟踪持仓与自选股
+- 记录并核对我的股票持仓与券商对账单
+- 为关注个股生成研究报告并检查证据缺口
+- 设置价格阈值提醒并在应用内收提醒
 
 ## 场景标签
 
@@ -38,9 +37,9 @@
 
 ## 证据(README 行号)
 
-> L19: AI Stock brings market data, news, calculations, and AI analysis into one website. Ask about a stock, read the evid
-> L45: |Study one stock|Stock research|A report with conclusions, evidence, and risks|
-> L65: 3. **AI applies the selected method.** It uses the supplied evidence and strategy instructions to form an analysis.
+> L5: **AI Stock** is a personal research workspace for following stocks you own or watch. Record trades and set price ale
+> L111: Open **Research assistant**. Choose **Connect local Codex** for an existing ChatGPT subscription, or **Configure m
+> L136: In **Workspace → Platform settings → Models & runtime**, configure a model with tool support, test the connection 
 
 ## 星数曲线
 
@@ -56,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-10-21 · 置信度 mid · 依据 README sha `a2cfa9005445` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-30 · 置信度 high · 依据 README sha `018981300c3b` · [字段定义](../../DATASET.md)*

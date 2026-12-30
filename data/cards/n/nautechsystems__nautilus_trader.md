@@ -2,15 +2,15 @@
 
 ⭐ 32,968 · Rust · LGPL-3.0 · 推送 2026-12-29 · [GitHub](https://github.com/nautechsystems/nautilus_trader) · [官网](https://nautilustrader.io) · 组织维护
 
-**面向交易者的多资产 Rust 原生算法交易引擎**
+**面向量化交易者的多资产多市场回测与实盘交易引擎**
 
-开源的 Rust 原生多资产、多场所交易系统引擎，同一事件驱动架构覆盖研究、确定性回测模拟与实盘执行；Python 作为策略逻辑、配置与编排的控制平面，也可完全用 Rust 编写交易系统。通过模块化 adapter 接入任何 REST API 或 WebSocket 数据源，已有加密货币 CEX/DEX、外汇、股票、期货、期权与博彩交易所等集成。支持 PyPI 预编译 wheel 安装（无需 Rust 工具链），项目处于 v2 迁移期，v1 仅接受关键安全补丁。
+以 Rust 为核心、Python 作为控制面（PyO3 绑定）的开源交易引擎，同一套策略与执行算法代码可在研究、确定性模拟与实盘执行间复用，减少部署偏差。通过模块化 adapter 接入任意 REST/WebSocket 交易所与数据源，已收录 Binance、Bybit、Interactive Brokers、Polymarket 等 20 余个集成。支持纳秒级历史数据的回测、高级订单类型与条件触发、Redis 状态持久化（可选），并可训练 AI 交易代理（RL/ES）。提供预编译 wheel，无需 Rust 工具链即可安装；项目处于 v2 过渡期，开发分支为 develop_v1。
 
 ## 筛选速览
 
 | 维度 | 判定 | 备注 |
 |---|---|---|
-| AI 角色 | `ai-ecosystem` | LLM/agent 周边工具 |
+| AI 角色 | `ai-enhanced` | 去掉 AI 部分产品仍成立 |
 | 许可风险 | `viral` | LGPL-3.0 |
 | 部署形态 | `desktop` | 安装包/桌面程序 |
 | 模型依赖 | — | README 未给出锁定关系 |
@@ -27,27 +27,27 @@
 
 ## 能力要点
 
-- Rust 核心 + PyO3 Python 绑定，研究/回测/实盘共用同一架构
-- 模块化 adapter 接入 20+ 交易所与数据提供商（Binance、Bybit、Interactive Brokers、Databento 等）
-- 纳秒级分辨率的回测：多场所、多策略同时运行，支持订单簿/tick/bar 数据
-- README 声明引擎可用于训练 AI 交易智能体（RL/ES）
+- Rust 原生确定性事件驱动运行时，Python 作控制面
+- 同一策略代码横跨回测与实盘，含纳秒级历史数据回测
+- 20+ 交易所/数据源模块化 adapter（CEX/DEX/传统市场/博彩）
+- 支持训练 AI 交易代理（RL/ES）与高精度 128-bit 价格类型
 
 ## 适用场景
 
-- 在同一套策略代码上完成回测研究与实盘部署
-- 跨多个交易所同时运行做市或跨所策略
-- 为 RL/ES 强化学习智能体训练提供快速回测环境
-- 接入加密货币、外汇、股票、期货、期权等多类资产
+- 在加密货币交易所部署做市与跨市场策略
+- 用历史 tick/订单簿数据做纳秒级确定性回测
+- 接入 Interactive Brokers 交易股票、期货、期权
+- 训练强化学习交易代理用于策略研究
 
 ## 场景标签
 
-`金融量化` · 领域:学习与行业
+`金融量化` `强化学习` · 领域:学习与行业
 
 ## 证据(README 行号)
 
 > L30: NautilusTrader is an open-source, production-grade, Rust-native engine for multi-asset,
-> L34: event-driven architecture, with Python serving as the control plane for strategy logic,
 > L63: - **AI Training**: Engine fast enough to train AI trading agents (RL/ES).
+> L88: No Rust toolchain is required to install prebuilt wheels.
 
 ## 星数曲线
 
@@ -63,4 +63,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-20 · 置信度 high · 依据 README sha `8c06e46dcb8d` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-30 · 置信度 high · 依据 README sha `43e5a35683b0` · [字段定义](../../DATASET.md)*

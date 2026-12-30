@@ -2,9 +2,9 @@
 
 ⭐ 402 · Go · Apache-2.0 · 推送 2026-12-28 · [GitHub](https://github.com/stubbi/openclaw-operator) · [官网](https://paperclip.inc/openclaw) · 组织维护
 
-**在 Kubernetes 上部署和管理 OpenClaw AI agent 实例的 operator**
+**在 Kubernetes 上自托管 OpenClaw AI agent 实例的运维 operator**
 
-Kubernetes operator，通过单个 OpenClawInstance 自定义资源将 OpenClaw agent 平台编排为 9+ 个 K8s 资源（StatefulSet、Service、RBAC、NetworkPolicy、PVC、Ingress 等）。提供默认安全加固（非 root、只读根文件系统、default-deny NetworkPolicy、webhook 校验）、Prometheus 指标、HPA 自动扩缩、S3 备份恢复、自动更新与失败回滚等生命周期管理。支持 agent 运行时通过 K8s API 自装技能/改配置，经 allowlist 策略校验。面向自托管 OpenClaw 的平台/运维团队，需 Kubernetes 1.28+ 与 Helm 3。
+面向 Kubernetes 集群管理员的 operator：通过单个 OpenClawInstance 自定义资源将 OpenClaw agent（跨 Telegram/Discord/WhatsApp/Signal 代理用户事务的 agent 平台）编排为 9+ 个 K8s 资源（StatefulSet、Service、RBAC、NetworkPolicy、PVC、PDB、Ingress 等）。提供非 root 加固与默认拒绝网络策略、Prometheus 指标、agent 通过 K8s API 的自配置（带 allowlist 校验）、S3 备份、HPA 自动伸缩、OCI registry 轮询自动更新与回滚。需 Kubernetes 1.28+ 与 Helm 3，另支持 Kustomize 安装。
 
 ## 筛选速览
 
@@ -13,31 +13,31 @@ Kubernetes operator，通过单个 OpenClawInstance 自定义资源将 OpenClaw 
 | AI 角色 | `ai-ecosystem` | LLM/agent 周边工具 |
 | 许可风险 | `permissive` | Apache-2.0 |
 | 部署形态 | `library` | 以包/库形式分发 |
-| 模型依赖 | local-ok | 支持本地模型 |
+| 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |
 | 安装摩擦 | `medium` | 含编译或系统依赖之一 |
 | 成熟度 | — | 结构信号不足 |
 
 ## 能力要点
 
-- 单 CRD 声明式定义完整 K8s 资源栈并自愈
-- agent 自配置机制：运行时安装技能/改配置，operator 按 allowlist 校验
-- S3 备份、OCI registry 自动更新与失败自动回滚、HPA 扩缩容
-- 可挂载 Ollama/Chromium/Tailscale 等 sidecar
+- 单 CRD 声明式定义整套编排资源，SHA-256 配置哈希自动滚动更新
+- agent 运行时自配置（安装技能/修改配置），每次请求经 allowlist 策略校验
+- S3 快照备份、HPA 自动伸缩、健康检查失败自动回滚
+- provider 无关配置，支持 Anthropic/OpenAI 等及 Ollama 本地 LLM sidecar
 
 ## 适用场景
 
-- 在自有集群上自托管 OpenClaw agent 平台
-- 多团队共享集群中按命名空间隔离部署 agent 实例
-- 需要备份、定时快照与自动回滚的 agent 生产运维
+- 在自己的 K8s 基础设施上自托管 OpenClaw agent 而不用托管服务
+- 为团队多实例 agent 提供隔离、备份与自动伸缩的统一管理
+- 气隙/国内区域通过 ClusterDefaults 减少重复镜像配置
 
 ## 场景标签
 
- · 领域:云原生/LLM 基础设施
+ · 领域:云原生/基础设施运维
 
 ## 证据(README 行号)
 
-> L13: OpenClaw is an AI agent platform that acts on your behalf across Telegram, Discord, WhatsApp, and Signal. It manage
+> L11: **Self-host OpenClaw AI agents on Kubernetes with production-grade security, observability, and lifecycle managemen
 > L17: Deploying AI agents to Kubernetes involves more than a Deployment and a Service. You need network isolation, secret
 > L59: |**Flexible**|Provider-agnostic config|Use any AI provider (Anthropic, OpenAI, or others) via environment variables
 
@@ -55,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-28 · 置信度 mid · 依据 README sha `8360c9a3e8d8` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-30 · 置信度 mid · 依据 README sha `803f1a29afad` · [字段定义](../../DATASET.md)*

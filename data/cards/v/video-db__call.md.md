@@ -2,9 +2,9 @@
 
 ⭐ 2,731 · JavaScript · MIT · 推送 2026-12-29 · [GitHub](https://github.com/video-db/call.md) · [官网](https://docs.videodb.io/examples-and-tutorials/ai-copilots/call-md) · 组织维护
 
-**会议录制与实时转录工具，会议内容接入 Claude/ChatGPT 查询**
+**一键录制会议并生成转录、笔记，接入 Claude/ChatGPT 查询**
 
-Call.md 是 VideoDB 出品的桌面应用（Mac/Windows/Linux 安装包），一键录制麦克风与系统声音，无需会议机器人加入；提供实时转录、实时教练提示（话轮、提问频率等），结束后在用户的 VideoDB 账户生成可分享的通话页面。通过 VideoDB 的连接器与远程 MCP 服务器，用户可在 Claude、ChatGPT、Cursor 等应用中查询会议记录；摘要可由 VideoDB 生成或交给 Claude Code/Codex。需登录 VideoDB 账户，新账户含免费额度。
+VideoDB 出品的桌面应用（Mac/Windows/Linux 安装包）：一键录制麦克风与系统音频，无 bot 加入通话，支持 Zoom/Google Meet/Teams 等任意通话应用；提供实时转录、实时教练提示，通话结束后在 VideoDB 账户生成私有页面（录像、转录、笔记）。通过 VideoDB 的 MCP 连接器，Claude/ChatGPT/Cursor 可读取账户中的会议记录进行问答与后续处理；摘要可由 VideoDB 或 Claude Code/Codex 生成，依赖 VideoDB 账户与额度。
 
 ## 筛选速览
 
@@ -20,16 +20,16 @@ Call.md 是 VideoDB 出品的桌面应用（Mac/Windows/Linux 安装包），一
 
 ## 能力要点
 
-- 一键录制麦克风与系统声音，无机器人加入通话
-- 实时转录与可自然语言引导的实时 AI 教练
-- 录制存入 VideoDB 账户，经 MCP 地址在 Claude/ChatGPT/Cursor 中检索会议内容
-- 支持选择 Claude Code 或 Codex 做应用内回答与通话摘要
+- 一键录制麦克风与系统音频，无需 bot 加入通话
+- 实时转录与可引导的 AI 教练提示
+- 通过 VideoDB MCP 服务器（mcp.videodb.io）接入 Claude/ChatGPT/Cursor
+- 支持屏幕/窗口录制（Mac/Windows），Linux 仅音频
 
 ## 适用场景
 
-- 在 Zoom/Meet/Teams 通话中边录边看转录、获得发言提示
-- 会后让 Claude 或 ChatGPT 查找某通电话的结论并起草跟进
-- 生成可分享的通话页面供他人观看录音与笔记
+- 开会时录制并获得实时转录和表达建议
+- 会后让 Claude 或 ChatGPT 检索通话内容、起草跟进
+- 与同事共享通话页面并查看转录与笔记
 
 ## 场景标签
 
@@ -39,7 +39,7 @@ Call.md 是 VideoDB 出品的桌面应用（Mac/Windows/Linux 安装包），一
 
 > L12:  Record your meetings with one click. A live transcript and coaching during the call, a page for every call after i
 > L42: - **Records with one click.** Floating controls at the bottom of your screen, or a keyboard shortcut. It records yo
-> L48: - **Your meetings in Claude and ChatGPT.** Connect VideoDB to ask about calls saved in your account.
+> L66: VideoDB is the common place between the two. Call.md writes each call into your VideoDB account. Claude and ChatGPT
 
 ## 星数曲线
 
@@ -55,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-24 · 置信度 high · 依据 README sha `f9419e203724` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-30 · 置信度 high · 依据 README sha `aaf13200b8db` · [字段定义](../../DATASET.md)*

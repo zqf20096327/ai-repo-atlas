@@ -2,9 +2,9 @@
 
 ⭐ 3,501 · Python · MIT · 推送 2026-12-29 · [GitHub](https://github.com/HarleyCoops/Math-To-Manim) · 个人维护
 
-**把数学论文转为 3D Manim 动画影片的 LLM 流水线**
+**把数学/物理论文转成 Manim 3D 动画电影的 LLM 流水线**
 
-以 Python 包形式提供的动画生成流水线：输入论文摘要、Lean 4 陈述或研究问题，经六个规划阶段生成场景规格，再由多个 agent 会话分幕编写 Manim 代码、渲染并检查帧画面，最终合成为最长约四分钟的影片；支持断点续跑，可附带走 LaTeX 论文与 Lean 4 文件。运行依赖 Claude 订阅（无需 API key）、Git、Python 3.11+、Node.js、FFmpeg 与 LaTeX。另含 Prime Intellect RL 环境，用 376 个定理族训练开源编码模型生成数学影片。
+面向数学与物理研究内容的可视化工具：将论文、Lean 4 陈述或研究问题经六阶段规划生成场景规格，由多个编码 agent 逐幕编写 Manim 代码、渲染并自检帧画面，最终合成为最长四分钟的 1080p 影片，输出包含 MP4、规划文件与运行记录。提供 Mythos（Claude Code 订阅登录，无需 API key）与 Astra（Codex）两条流水线，支持中断后按 run ID 恢复，并附带 Prime Intellect RL 环境用于训练开源编码模型。运行依赖 Git、Python 3.11+、Node.js 18+、FFmpeg 与 LaTeX。
 
 ## 筛选速览
 
@@ -20,25 +20,25 @@
 
 ## 能力要点
 
-- 六阶段规划 + 分幕编码/渲染/自查的影片流水线，输出 MP4 与 Manim 源码
-- 支持 --resume 断点续跑，保留已完成阶段与幕次
-- 可附加生成 LaTeX 论文与 Lean 4 文件（--companions paper,lean）
-- 附 Prime Intellect RL 环境与 Manim microVM 渲染奖励机制
+- 六阶段规划 prompt 将论文摘要转成场景规格，逐幕编码并检查渲染帧
+- 支持 --resume 按 run ID 恢复中断的渲染任务
+- 可选 --companions 同时产出 LaTeX 论文与 Lean 4 文件
+- 附带 Prime Intellect RL 环境（m2m-openai-math）训练开源编码模型
 
 ## 适用场景
 
-- 把一篇数学论文的可视化讲解做成几分钟的 3D 动画
-- 为数学/物理内容创作批量生成带 Manim 源码的影片
-- 用编译与探针奖励训练能写 Manim 代码的开源模型
+- 把一篇数学/物理论文的核心结论做成 3 分钟讲解动画
+- 为教学视频批量生成带运行记录的 Manim 场景代码
+- 用 RL 环境训练模型端到端生成数学动画
 
 ## 场景标签
 
-`代码生成` `强化学习` · 领域:编码与开发
+`编码 Agent` · 领域:编码与开发
 
 ## 证据(README 行号)
 
-> L37: Turn a new `openai/math` result into a 3D film of up to four minutes. This is the Mythos pipeline on Claude Fable 5
-> L100: **Math-To-Manim** turns frontier mathematical papers, Lean 4 statements, and research questions into verified 3D *
+> L62: Turn a new `openai/math` result into a 3D film of up to four minutes. This is the Mythos pipeline on Claude Fable 5
+> L134: **Math-To-Manim** turns frontier mathematical papers, Lean 4 statements, and research questions into verified 3D *
 
 ## 星数曲线
 
@@ -54,4 +54,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-28 · 置信度 mid · 依据 README sha `27756ca22cce` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-30 · 置信度 high · 依据 README sha `6b8f5d3a21ae` · [字段定义](../../DATASET.md)*

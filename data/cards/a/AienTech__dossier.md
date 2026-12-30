@@ -2,15 +2,15 @@
 
 ⭐ 6,398 · TypeScript · AGPL-3.0 · 推送 2026-12-29 · [GitHub](https://github.com/AienTech/dossier) · [官网](https://dossier.aien.me) · 组织维护
 
-**自托管求职应用：一份档案生成定制简历并跟踪投递**
+**自托管求职应用：一个档案生成定制简历与求职信并全程追踪**
 
-单用户自托管应用，把职业经历存在一个档案里，针对每个职位描述匹配档案并起草定制简历与求职信（仅用档案中的事实，缺口如实标注），可经聊天迭代修改并导出 PDF；同时提供看板/表格跟踪每份申请从草稿到录用。AI 模型可选本地（Ollama、LM Studio）或托管（OpenAI 兼容 API 等）。支持 Docker、Node.js、CapRover/Coolify/Dokploy 部署，另有 Windows/Linux 桌面包；仅限桌面浏览器、单用户、英文界面。
+自托管单人求职与简历构建应用：将职业经历存为单一档案，读取职位描述做匹配分析，仅用档案中的事实生成定制简历与求职信（缺失项显示为差距而非编造），可聊天修改、导出 PDF/Word，并以看板追踪从草稿到录用。支持 Docker、CapRover、Coolify 等部署，AI 模型可选本地（Ollama/LM Studio）或托管 API；仅限桌面浏览器，单用户无账号系统。
 
 ## 筛选速览
 
 | 维度 | 判定 | 备注 |
 |---|---|---|
-| AI 角色 | `ai-enhanced` | 去掉 AI 部分产品仍成立 |
+| AI 角色 | `ai-native` | 本体是模型或模型工具 |
 | 许可风险 | `viral` | AGPL-3.0 |
 | 部署形态 | `self-host` | docker 或自建部署 |
 | 模型依赖 | local-ok | 支持本地模型 |
@@ -20,17 +20,18 @@
 
 ## 能力要点
 
-- 定制文档只用档案事实，缺失项显示为 gap 不编造
-- AI 模型可选本地 Ollama/LM Studio 或任意 OpenAI 兼容托管 API
-- 职位聚合 JSearch/Adzuna/FreeHire/Bundesagentur，按档案评分排序
-- MCP 连接器可从 Claude 搜索、评分并保存草稿；文档永不自动发送
+- 简历与求职信仅使用档案内事实，缺失项标注为差距
+- AI 模型可选本地 Ollama/LM Studio 或 OpenAI 兼容/Anthropic/Mistral API
+- 职位聚合搜索（JSearch/Adzuna/FreeHire 等）与每日定时 Job agent
+- MCP 连接器支持从 Claude 搜索职位并保存草稿
+- 提供 Windows/Linux 桌面应用与 PostgreSQL/SQLite 两种数据存储
 
 ## 适用场景
 
-- 用一个档案为每个职位生成定制简历和求职信
-- 在自托管服务器上集中跟踪所有求职申请进度
-- 本地模型保证简历数据不出自己的机器
-- 从 Gmail 收雇主回复并让 AI 起草答复
+- 针对每个职位生成定制简历和求职信
+- 看板追踪每份申请从草稿到录用的进度
+- 本地运行模型让求职数据保留在自己服务器上
+- 通过 Claude 或 n8n 以 MCP 方式操作求职流程
 
 ## 场景标签
 
@@ -38,8 +39,8 @@
 
 ## 证据(README 行号)
 
-> L40: - **Track:** a board and a table of every application, the ones you only want to keep track of included (Just track
-> L38: - **MCP connector (optional):** use Dossier from Claude, on claude.ai, in the Desktop and mobile apps or in Claude'
+> L13: Dossier keeps your career history in one profile and turns it into a clean resume. For every job you apply to, it r
+> L15: It's for one person on a small server: one password, your data in your own PostgreSQL database (or a single SQLite 
 
 ## 星数曲线
 
@@ -55,4 +56,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-15 · 置信度 high · 依据 README sha `7bae46ba2996` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-30 · 置信度 high · 依据 README sha `e86bc73e375a` · [字段定义](../../DATASET.md)*

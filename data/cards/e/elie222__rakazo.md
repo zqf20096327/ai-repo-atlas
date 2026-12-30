@@ -2,44 +2,44 @@
 
 ⭐ 12,834 · TypeScript · Apache-2.0 · 推送 2026-12-29 · [GitHub](https://github.com/elie222/rakazo) · [官网](https://rakazo.com) · 个人维护
 
-**自托管的 AI 团队机器人平台，替代 Grok Bot**
+**自托管的 Grok Bot 替代品：每台机器上的 AI 智能体团队**
 
-开源、自托管的 AI 机器人平台：每个机器人拥有独立的记忆、例程、应用与沙盒化计算机（浏览器、终端、文件、桌面）。支持例程调度（定时/邮件/webhook 触发）、群聊协作与子代理委派、生成可分享的仪表盘与文档、语音通话，以及 Gmail/Slack/GitHub 等应用集成与 MCP/OpenAPI 工具接入。模型由用户自带 API key 自选。通过 Docker 镜像脚本安装，提供 Web、桌面（Electron）、iOS/Android 客户端连接同一服务器。
+开源、可自托管的智能体平台，用于运行具有特定任务、内存、例程、应用集成和沙箱化计算机环境的个人 AI 机器人。每个机器人都能获得浏览器、终端、文件和桌面环境；机器人可以组成群组进行协作和委托；例程可根据计划、邮件或 Webhook 触发。支持 Docker/云/本地沙箱，任何带有用户自有 key 的模型，提供数千种应用集成以及 MCP。可通过 Web、桌面（Electron）、iOS 和 Android 客户端访问同一个服务器。通过已发布镜像（Docker Compose）或源码 checkout 配合 Node/pnpm 安装。
 
 ## 筛选速览
 
 | 维度 | 判定 | 备注 |
 |---|---|---|
-| AI 角色 | `ai-native` | 本体是模型或模型工具 |
+| AI 角色 | `ai-ecosystem` | LLM/agent 周边工具 |
 | 许可风险 | `permissive` | Apache-2.0 |
 | 部署形态 | `desktop` | 安装包/桌面程序 |
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |
 | 安装摩擦 | `low` | 无编译、无系统依赖或容器化 |
-| 成熟度 | `idea` | |
+| 成熟度 | — | 结构信号不足 |
 
 ## 能力要点
 
-- 每个机器人配有独立沙盒计算机（浏览器/终端/文件/桌面），可旁观与接管
-- 例程支持定时、邮件、webhook 触发并保留运行历史
-- 群聊中 @mention 多机器人协作、互相检查并汇报
-- 沙盒可选本地 Docker、云端或远程 provider（e2b/daytona/railway 等）
+- 每个机器人都有独立的计算机：浏览器、终端、文件、完整桌面
+- 例程：可按计划、邮件或 Webhook 运行，并保留运行历史
+- 群聊、委托和子智能体：机器人拆分工作并相互检查
+- 任何模型均可使用用户自有 key；支持数千种应用集成及 MCP
 
 ## 适用场景
 
-- 在自己机器上运行承担日常任务的 AI 机器人
-- 用群聊让多个机器人分工完成一项工作
-- 定时或由邮件/webhook 触发自动化例程
+- 在自己拥有的机器上运行执行日常任务的自主智能体
+- 组建协作机器人群组来拆分和检查工作
+- 让机器人基于 Gmail/Slack/GitHub/Notion 等集成自动执行工作流
 
 ## 场景标签
 
-`AI 助手` `多智能体` `工作流自动化` · 领域:Agent 开发
+`工作流自动化` `AI 助手` · 领域:效率与自动化
 
 ## 证据(README 行号)
 
-> L10: Rakazo — AI teammates you actually own
 > L12: Rakazo is an open source, self-hosted alternative to Grok Bot.
 > L14: Give each AI bot a job. Each one has its own memory, routines, apps, and computer. Run it on your
+> L38: - Any model, with your own keys
 
 ## 星数曲线
 
@@ -55,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-27 · 置信度 high · 依据 README sha `1060e891d7a1` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-30 · 置信度 mid · 依据 README sha `f6ba9ba7b1fa` · [字段定义](../../DATASET.md)*

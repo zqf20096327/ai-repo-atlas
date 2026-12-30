@@ -2,9 +2,9 @@
 
 ⭐ 35,011 · Rust · Apache-2.0 · 推送 2026-12-29 · [GitHub](https://github.com/t8y2/dbx) · [官网](https://dbxio.com) · 组织维护 · 中文 README
 
-**给开发者的轻量跨平台数据库客户端，内置 AI 助手与 MCP**
+**给开发者的轻量数据库管理工具，内置 AI 助手生成 SQL**
 
-单二进制约 25 MB 的跨平台数据库管理工具，支持 MySQL、PostgreSQL、Redis、MongoDB、达梦等 100+ 数据库，并覆盖 Kafka、RocketMQ 等消息队列与中间件控制台。内置 AI SQL 助手：自然语言生成 SQL、解释查询、优化与纠错，AI 生成的 SQL 经内置安全检查后才执行；通过 MCP 协议让 Claude Code、Cursor 等 agent 复用已有连接查询数据库。提供桌面端、Docker 自托管与 CLI 形态，带签名沙箱插件系统与 Go/TypeScript 插件 SDK。
+单文件约 25 MB 的跨平台数据库客户端，声称支持 100+ 数据库（MySQL、PostgreSQL、SQLite、Redis、MongoDB、达梦等），无 JRE/Python/Chromium 依赖。核心机制包括查询编辑器（自动补全、格式化）、数据网格、模式工具（ER 图、模式 diff）、消息队列与中间件控制台、签名沙箱插件系统。AI 部分提供自然语言转 SQL、SQL 解释/优化/纠错，AI 生成的 SQL 经内置安全检查后执行；并作为 MCP Server 供 AI 编码代理查询数据库。提供桌面端、Docker 自托管、Web 与 CLI 形态。
 
 ## 筛选速览
 
@@ -27,27 +27,27 @@
 
 ## 能力要点
 
-- 100+ 数据库与消息队列/中间件控制台集成在约 25 MB 单二进制中
-- AI SQL 助手支持 Claude、OpenAI、本地模型及任意 OpenAI 兼容端点，带 SQL 安全检查
-- MCP Server 让 AI coding agent 通过已有连接查询数据库
-- 签名沙箱插件系统，提供 Go/TypeScript SDK 与插件商店
+- 单文件约 25 MB，无 JRE/Python/Chromium 运行时依赖
+- AI SQL 助手：自然语言生成 SQL，带执行前安全检查
+- 内置 MCP Server，供 Claude Code/Cursor 等代理查询已有数据库连接
+- 插件系统签名验证并沙箱运行，提供 Go/TypeScript SDK
 
 ## 适用场景
 
-- 用一个工具管理多种数据库与消息队列的日常查询运维
-- 用自然语言生成并检查 SQL，减少手工编写
-- 让 AI 编码 agent 安全访问团队已有数据库连接
-- Docker 自托管供团队通过浏览器访问
+- 用一个工具管理 100+ 种数据库的日常查询与 schema 变更
+- 高亮表结构后用自然语言生成并执行 SQL
+- 让 AI 编码代理通过 MCP 复用已配置的数据库连接
+- Docker 自托管供团队共用连接与功能
 
 ## 场景标签
 
-`数据分析` · 领域:效率与自动化
+`代码生成` · 领域:编码与开发
 
 ## 证据(README 行号)
 
 > L133:  🪶 25 MB, zero runtime bloat
-> L136:  🤖 AI that lives in your editor
-> L139:  🔌 MCP: your databases, AI-ready
+> L137:  Highlight a table, describe what you want, get SQL back — no copy-paste between tools. Works with Claude, OpenAI,
+> L163: Describe what you want in plain language — get SQL back. DBX can explain queries, optimize SQL, fix errors, and ru
 
 ## 星数曲线
 
@@ -63,4 +63,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-24 · 置信度 mid · 依据 README sha `23608caa804e` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-30 · 置信度 mid · 依据 README sha `d7ce99842dff` · [字段定义](../../DATASET.md)*

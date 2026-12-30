@@ -2,9 +2,9 @@
 
 ⭐ 1,742 · Python · MIT · 推送 2026-12-29 · [GitHub](https://github.com/Gradiated/grad) · [官网](https://gradiated.com/docs/training) · 组织维护
 
-**开发者用后训练栈：把生产数据训练成任务专用小模型**
+**面向开发者的开源后训练栈：训练、评估并部署任务专用小模型**
 
-开源后训练（post-training）工具栈，提供 CLI 与 Python/TypeScript/Go/Rust SDK 管理训练任务：导入 Hugging Face 数据集或 Langfuse/LangSmith/Braintrust/PostHog 等生产 trace，套用 SFT、Router、DecisionModel、Embedding 等预置 recipe，训练 100M-27B 参数的 LoRA 小模型，支持成本预估（--plan）、部署或下载适配器权重自行 serve。可本地运行（grad ui）、Kubernetes 自托管或使用托管服务；README 声明处于 beta，API、CLI 参数与 recipe 可能随版本变动。
+grad 是开源 post-training 栈，从生产 trace 数据训练 100M-27B 参数的任务专用小模型，用于模型路由、安全分类、决策模型、嵌入等场景。提供 CLI 管理训练任务，内置 SFT、路由、决策模型、嵌入等预置 recipe；支持 .jsonl/.parquet、Hugging Face 及 Langfuse/LangSmith/Braintrust/PostHog 等来源导入数据。可本地运行、Kubernetes 自托管（依赖 Postgres + S3）或使用托管服务；提供 Python/TypeScript/Go/Rust 四种 SDK，Trainer API 支持自定义训练循环与 GRPO 等方法。当前处于 Beta，API 可能变动。
 
 ## 筛选速览
 
@@ -20,21 +20,21 @@
 
 ## 能力要点
 
-- 预置训练 recipe：RouterRecipe、DecisionModelRecipe、SFTRecipe、EmbeddingRecipe 等，含成本预估（--plan）
-- 四语言 SDK（Python/TypeScript/Go/Rust）可自动化训练并在 CI 运行
-- Trainer API 支持自定义训练循环与 GRPO/DAPO/GKD/SDFT 等 RL 方法
-- 支持下载 LoRA 权重用 vLLM/SGLang 自行部署，数据与模型归用户所有
+- CLI + 8 种预置 recipe（Router/SFT/DPO/GRPO 等，部分开发中）
+- 从 Langfuse/LangSmith/Braintrust/PostHog 等导入生产 trace 数据
+- Python/TypeScript/Go/Rust 四语言 SDK，支持 CI 自动化训练
+- LoRA 权重可下载后用 vLLM/SGLang 自行部署
 
 ## 适用场景
 
-- 把生产日志 trace 训练成低成本的路由或决策小模型
-- 对 0.8B 级 Qwen 模型做 SFT 微调并在线观察 loss 曲线
-- 在 Kubernetes 集群自托管训练服务，或本地运行训练 UI
-- 用 Trainer API 在自有算力上跑自定义 RL 训练循环
+- 把生产日志数据微调成便宜的小模型用于生产环境
+- 训练一个按成本选模型的请求路由器
+- 用 GRPO 等 RL 方法做可验证奖励训练
+- 本地或 K8s 自托管训练平台管理团队模型
 
 ## 场景标签
 
-`微调` `强化学习` `MLOps` · 领域:训练与推理
+`微调` `强化学习` `模型评测` · 领域:评测与运维
 
 ## 证据(README 行号)
 
@@ -56,4 +56,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-28 · 置信度 mid · 依据 README sha `8345b338e5bc` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-30 · 置信度 mid · 依据 README sha `92146b6711fe` · [字段定义](../../DATASET.md)*

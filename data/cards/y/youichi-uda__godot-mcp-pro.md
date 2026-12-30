@@ -2,9 +2,9 @@
 
 ⭐ 663 · GDScript · NOASSERTION · 推送 2026-12-28 · [GitHub](https://github.com/youichi-uda/godot-mcp-pro) · [官网](https://godot-mcp.abyo.net/) · 个人维护
 
-**让 AI 助手在 Godot 4 编辑器内建场景、写脚本、跑游戏试玩**
+**让 AI 编程助手在 Godot 4 编辑器内建场景、写脚本并试玩游戏的 MCP 服务器**
 
-面向 Godot 4.4+ 的 MCP 服务器与编辑器插件：AI 客户端经 stdio 或本地 HTTP 连接服务器，插件再连到已打开的编辑器，提供 63 个工具覆盖场景、节点、脚本（GDScript/C#）、资源、tilemap、动画、运行中游戏与模拟输入；编辑器面板提供 History 检查点可逐文件回退 AI 改动。Windows 包内置 Node.js，macOS/Linux 安装脚本可下载；提供 setup.cmd/doctor/repair/undo 子命令做诊断与修复。免费版即本仓库，另有 209 工具的一次性付费完整版（bug 重放、测试、项目分析等）。
+由 MCP 服务器（server/）与 Godot 编辑器插件（addons/godot_mcp/）组成：AI 客户端通过 stdio 或 HTTP 连接服务器，服务器监听本地端口并与插件通信，从而操作场景树、节点属性、脚本、资源、tilemap、动画等；AI 可对运行中的游戏读取节点与变量、模拟键鼠输入、截屏并读取 Godot 的编译错误。免费版含 63 个工具，付费完整版（一次性 $15）另含 146 个工具，覆盖 bug 重放、测试、项目分析等。提供 Windows/macOS/Linux 安装脚本与源码构建两条路径。
 
 ## 筛选速览
 
@@ -20,26 +20,26 @@
 
 ## 能力要点
 
-- 63 个 MCP 工具覆盖场景/脚本/运行游戏/模拟输入/截图/错误读取
-- 编辑器内 History 检查点回退 AI 改动（存于 .godot_mcp/，Git 忽略）
-- check_connection 与 setup.cmd doctor 无 AI 也可诊断连接问题
-- 本地运行、无账号无遥测，支持十余种 MCP 客户端
+- 63 个 MCP 工具，覆盖场景、节点、脚本、输入模拟、运行中游戏读取与截图
+- 编辑器内 History 面板记录 AI 更改并支持逐文件回滚（带 .godot_mcp/ 检查点目录）
+- check_connection 与 setup.cmd doctor 用于无 AI 排查连接问题
+- 支持 Claude Code、Codex、Cursor 等 12 种以上 MCP 客户端
 
 ## 适用场景
 
-- 让 Claude Code/Cursor 等客户端直接操作 Godot 编辑器搭关卡、写脚本
-- AI 自动运行游戏、读报错并修复
-- 回退或审计 AI 对场景/脚本/项目设置做出的修改
+- 让 AI 助手在 Godot 项目里生成场景与 GDScript/C# 脚本
+- AI 通过模拟输入试玩游戏并读取报错后自行修复
+- 多个 AI 客户端同时连接同一编辑器协作开发
 
 ## 场景标签
 
-`编码 Agent` · 领域:编码与开发
+`编码 Agent` `AI 助手` · 领域:编码与开发
 
 ## 证据(README 行号)
 
 > L3: A free MCP server and editor plugin for Godot 4.4 and later. Your AI assistant works in the Godot editor you have op
-> L9: - Works with Claude Code, Codex, Claude Desktop, Cursor, VS Code, Antigravity, Gemini CLI, Windsurf, Junie, OpenCode
-> L12: This repository holds the **Free Edition**: the server in `server/` and the plugin in `addons/godot_mcp/`. There is
+> L11: - Works with Claude Code, Codex, Claude Desktop, Cursor, VS Code, Antigravity, Gemini CLI, Windsurf, Junie, OpenCod
+> L14: This repository holds the **Free Edition**: the server in `server/` and the plugin in `addons/godot_mcp/`. There is
 
 ## 星数曲线
 
@@ -55,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-27 · 置信度 mid · 依据 README sha `1f33f78e5b96` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-30 · 置信度 mid · 依据 README sha `e1cf2e0386b1` · [字段定义](../../DATASET.md)*

@@ -1,10 +1,10 @@
 # mahimairaja/voiceai
 
-⭐ 361 · Astro · MIT · 推送 2026-12-29 · [GitHub](https://github.com/mahimairaja/voiceai) · [官网](https://voiceai.mahimai.ca) · 个人维护 · 中文 README
+⭐ 361 · Astro · MIT · 推送 2026-12-29 · [GitHub](https://github.com/mahimairaja/voiceai) · [官网](https://voiceai.mahimai.ca) · 个人维护
 
-**实时语音 Agent 开发的学习资源策展清单**
+**面向开发者的实时语音 AI agent 学习资源清单**
 
-面向初学者到进阶开发者的语音 AI Agent 学习路径清单，按学习顺序组织：基础概念与三种架构（级联 STT-LLM-TTS、语音到语音、全双工前后端）、框架与编排平台、STT/TTS/LLM/VAD 等组件、电话传输层、评测与生产化。资源按 🟢/🟡/🔴 难度分级，标注作者商业利益，收录官方文档与厂商中立指南。另附作者撰写的付费配套书籍 Voice Agents Handbook（Kindle/纸质），README 内已作利益披露。
+按学习路径组织的实时语音 agent 资源策展清单：先讲流水线基础（STT→LLM→TTS 与延迟预算、三种架构对比），再分框架、组件、电话传输、评测与生产等章节收录链接，资源按初中高级标签分类。面向从入门到上线的语音 agent 开发者。维护者另有配套书籍 Voice Agents Handbook 与基于 LiveKit 的 ShipVoice 工具包，并在清单中披露了自身商业关联。
 
 ## 筛选速览
 
@@ -20,16 +20,16 @@
 
 ## 能力要点
 
-- 按 Foundations→Frameworks→Components→Transport→Production 顺序组织的学习路径
-- 资源标注 🟢/🟡/🔴 难度等级并披露作者商业利益
-- 覆盖三种语音 Agent 架构的对比说明（级联管线/语音到语音/全双工）
-- 提供中文版本链接
+- 资源按 Beginner/Intermediate/Advanced 三级标签分类
+- 覆盖级联流水线、speech-to-speech、全双工三种架构的对比讲解
+- 章节覆盖框架、STT/TTS/LLM/VAD、电话传输、评测与生产
+- 标注资源作者的商业利益关联
 
 ## 适用场景
 
-- 从零开始搭建第一个实时语音 Agent 时按路径找入门资料
-- 为语音 Agent 项目选型框架（LiveKit Agents/Pipecat 等）
-- 了解 STT/TTS/实时 API 等各层的可用方案
+- 从零开始学习构建实时语音 agent 的选型路径
+- 为语音 agent 项目挑选 STT/TTS/框架组件时查找对比资料
+- 了解语音 agent 生产化、评测与伦理相关资源
 
 ## 场景标签
 
@@ -37,9 +37,9 @@
 
 ## 证据(README 行号)
 
+> L1: Voice AI: a curated learning path for building real-time voice agents
 > L3: **A curated, developer-friendly learning path for building real-time voice AI agents, from your first STT call to sc
-> L16: Learning resources are tagged **🟢 Beginner**, **🟡 Intermediate**, or **🔴 Advanced** (blogs, podcasts, communities, 
-> L36: ## Table of contents
+> L28: Voice AI has moved from research demos into shipping product in under three years. **The modern stack is converging
 
 ## 星数曲线
 
@@ -55,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-22 · 置信度 mid · 依据 README sha `cc4b6e0d1d14` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-30 · 置信度 mid · 依据 README sha `e254a5a25546` · [字段定义](../../DATASET.md)*

@@ -2,9 +2,9 @@
 
 ⭐ 5,882 · C · MIT · 推送 2026-12-29 · [GitHub](https://github.com/memovai/mimiclaw) · [官网](https://mimiclaw.io) · 个人维护 · 中文 README
 
-**在 $5 ESP32-S3 芯片上运行的个人 AI 助手固件**
+**把 ESP32-S3 开发板变成经 Telegram 交互的个人 AI 助手固件**
 
-MimiClaw 将 ESP32-S3 开发板固件化为一个个人 AI 助手：Telegram/飞书/WebSocket 消息进入 FreeRTOS agent 循环，设备从 flash 选取上下文，调用远程 Anthropic/OpenAI/Gemini 模型，本地执行工具并返回回复。会话历史与记忆持久化在板载 SPIFFS/NVS 上，支持 Lua 技能、cron 任务、心跳任务表与查询排序的记忆选择。需 ESP-IDF v5.5+ 编译烧录，提供 Ubuntu/macOS 构建脚本与串口 CLI 运行时配置。
+纯 C 实现的 ESP32-S3 固件，将一块约 5 美元的开发板变为个人 AI 助手：Telegram/飞书/WebSocket 消息进入板端 FreeRTOS agent 循环，从 flash 选择上下文、调用远程 Anthropic/OpenAI/Gemini 模型、本地执行工具并回复。记忆（SOUL.md、MEMORY.md、profile.tsv 等）持久化在板上，支持 cron 定时任务、Lua 技能包、有保护的多步规划，0.5W USB 供电常驻。需先安装 ESP-IDF v5.5+ 并本地编译烧录，硬件要求 16MB flash / 8MB PSRAM。
 
 ## 筛选速览
 
@@ -20,16 +20,16 @@ MimiClaw 将 ESP32-S3 开发板固件化为一个个人 AI 助手：Telegram/飞
 
 ## 能力要点
 
-- 纯 C 实现，无 Linux/Node.js，0.5W USB 供电 24/7 运行
-- SOUL.md/USER.md/MEMORY.md 等文件构成可编辑人格与长期记忆
-- LLM 可通过 cron_add 自行创建持久化定时任务
-- 内置 τ-bench、PinchBench 等基准的测量数据章节
+- 纯 C 固件，无 Linux/Node.js 依赖，USB 供电 0.5W 可 24/7 运行
+- 板载记忆系统：profile 记录按查询排序并打包进字节预算
+- agent 本地分发工具：web_search（Tavily/Brave）、cron 任务、Lua 技能
+- 串口 CLI 运行时配置，改 WiFi/API key 无需重新编译
 
 ## 适用场景
 
-- 用 Telegram 随时给家中常驻的小设备助手发指令
-- 断电重启后仍保留记忆与日程的私人助理
-- 在无主机环境下定时执行摘要、提醒等自动化任务
+- 在低成本 ESP32-S3 板上常驻一个个人 AI 助手
+- 通过 Telegram 随时给家中设备上的助手派任务并让它自主执行定时任务
+- 在资源受限边缘设备上实验 agent 记忆选择与工具调用
 
 ## 场景标签
 
@@ -39,7 +39,6 @@ MimiClaw 将 ESP32-S3 开发板固件化为一个个人 AI 助手：Telegram/飞
 
 > L14: MimiClaw turns a tiny ESP32-S3 board into a personal AI assistant. Plug it into USB power, connect to WiFi, and tal
 > L26: Telegram, Feishu and WebSocket messages enter the same FreeRTOS agent loop. The ESP32-S3 selects context from flash
-> L240: The agent dispatches registered tools locally. File tools support paged reads. CSV operators scan data on flash an
 
 ## 星数曲线
 
@@ -55,4 +54,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-19 · 置信度 high · 依据 README sha `6708e09816a2` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-30 · 置信度 high · 依据 README sha `00229ee80f98` · [字段定义](../../DATASET.md)*

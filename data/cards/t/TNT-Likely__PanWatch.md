@@ -2,9 +2,9 @@
 
 ⭐ 2,746 · Python · MIT · 推送 2026-12-29 · [GitHub](https://github.com/TNT-Likely/PanWatch) · [官网](https://github.com/TNT-Likely/PanWatch#quick-start) · 个人维护 · 中文 README
 
-**自托管 AI 股票盯盘与持仓分析工具，覆盖A股/港股/美股**
+**自托管 AI 盯盘应用：A股/港股/美股持仓分析与实时提醒**
 
-自托管的股票监控 Web 应用：管理多个券商账户持仓与盈亏、AI 评分的机会列表、组合条件价格提醒、模拟交易、定时 agent（盘前/盘中/收盘工作流），以及基于 TradingAgents 的九 agent 深度分析（分析师角色→多空辩论→风控→基金经理决策备忘录）。通过 OpenAI 兼容接口或 Ollama 接入模型，通知支持 Telegram/企业微信/钉钉/飞书/Bark/Webhook，提供 /mcp 端点供 Claude Code、Cursor 等 MCP 客户端接入。以 Docker 镜像分发，镜像默认时区 Asia/Shanghai，需显式设置 TZ。
+以 Docker 自托管部署的股票监控平台，覆盖中国大陆、香港、美股三市场的持仓管理、报价与 K 线、多条件价格提醒与模拟交易；接入 TradingAgents 多 agent 流程，从持仓出发执行技术、情绪、新闻与基本面四类分析，经多空辩论、风险评审后输出投资经理决策备忘与推理轨迹。支持定时盘前/盘中/收盘 agent 任务，通过 Telegram、企业微信、钉钉、飞书、Bark 或 webhook 推送报告；提供 MCP 接入（24 读工具、10 可选写工具）供 Claude Code、Cursor 等客户端连接，并提供可安装的 PWA 与 iOS/Android 移动端。ETF 深度分析不含基金持仓、费率等结构化数据。
 
 ## 筛选速览
 
@@ -20,17 +20,17 @@
 
 ## 能力要点
 
-- TradingAgents 九 agent 深度分析：多空辩论、风控审查、基金经理决策与推理轨迹
-- 定时 agent：盘前展望、盘中监控、每日报告，自动过滤交易所节假日
-- MCP 接入：24 个读取工具、10 个可选写入工具、4 个内置 Prompt，配 PAT 鉴权
+- TradingAgents 九 agent 深度分析：四分析师角色+多空辩论+风险评审+PM 决策备忘
 - 价格提醒支持 AND/OR 组合条件、冷却、每日上限与多通知渠道
+- MCP 接入（24 读/10 写工具、内置 Prompts、审计日志）与官方 Agent Skill
+- 支持 OpenAI 兼容服务商或通过 Ollama 接本地模型
 
 ## 适用场景
 
-- 自托管监控我持有的 A股/港股/美股仓位并获得 AI 分析报告
-- 用 Telegram 或钉钉/飞书接收盘中价格提醒与每日复盘
-- 把持仓数据作为 MCP 后端接给 Claude Code 或 Cursor 查询
-- 用模拟交易跟踪信号策略的资金曲线
+- 统一管理多个券商账户的持仓与盈亏并设置价格提醒
+- 定时生成盘前展望、盘中监控与收盘日报
+- 对单只股票/ETF 做多 agent 深度研究并推送到消息应用
+- 通过 MCP 让 Claude Code/Cursor 查询与操作自己的投资数据
 
 ## 场景标签
 
@@ -39,8 +39,8 @@
 ## 证据(README 行号)
 
 > L1: PanWatch — Self-hosted AI stock monitoring
-> L5:  Monitor A-shares, Hong Kong, and U.S. stocks, manage your portfolios, and research ideas with TradingAgents. Self-h
-> L62: |**AI research**|Follow technical, sentiment, news, and fundamentals analysis through debate, risk review, and a po
+> L25: > 🧠 **Start from a portfolio holding → let a nine-agent TradingAgents research team analyze it → follow the bull/be
+> L71: |**MCP & AI Agents**|Connect Claude Code, Cursor, OpenClaw, or Cherry Studio to `/mcp` with scoped PATs (`mcp:read`
 
 ## 星数曲线
 
@@ -56,4 +56,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-22 · 置信度 mid · 依据 README sha `4bf13d856858` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-30 · 置信度 mid · 依据 README sha `318cc03b8790` · [字段定义](../../DATASET.md)*

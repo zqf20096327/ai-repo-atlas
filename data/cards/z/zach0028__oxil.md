@@ -2,9 +2,9 @@
 
 ⭐ 366 · Rust · Apache-2.0 · 推送 2026-12-29 · [GitHub](https://github.com/zach0028/oxil) · [官网](https://oxil.dev) · 个人维护
 
-**面向 Apple Silicon 的本地 LLM 推理引擎（Rust + Metal）**
+**给 Mac 用户的 Apple Silicon 本地 LLM 推理引擎**
 
-OXIL 是一个面向 Apple Silicon（M1–M6）Mac 的本地 LLM 推理引擎，用纯 Rust 编写并自带 Direct Metal 4 后端，支持 MLX safetensors、自研 FITQ/LDLQ、FP8 safetensors 与零拷贝 GGUF v3 等格式。它以独立二进制 oxil-server 运行，暴露 OpenAI /v1/chat/completions、/v1/responses 与 Anthropic /v1/messages 兼容 API，供本地编码 Agent（Claude Code、OpenCode 等）接入；另提供 oxil bench 评测、Leaderboard 上报与刘海屏遥测 HUD。硬件上针对 36–64 GB 统一内存的 Mac，完全离线运行。
+面向 Apple Silicon（M1–M6）Mac 的本地 LLM 推理引擎，以纯 Rust 实现并使用 Direct Metal 4 后端，支持 MLX safetensors、自有 FITQ/LDLQ 格式、FP8 safetensors 与零拷贝 GGUF v3 加载。针对长上下文编码 agent 场景提供 KV 缓存压缩、SSD 分层 MoE 卸载、MTP 投机解码、HotSessionPool 多 agent 批处理，并内置基于 Apple Neural Engine 的本地语音听写（14 种语言）。提供 OpenAI 兼容 API 服务器、CLI 与基准评测工具，需 Apple Silicon Mac 本机运行。
 
 ## 筛选速览
 
@@ -13,33 +13,34 @@ OXIL 是一个面向 Apple Silicon（M1–M6）Mac 的本地 LLM 推理引擎，
 | AI 角色 | `ai-ecosystem` | LLM/agent 周边工具 |
 | 许可风险 | `permissive` | Apache-2.0 |
 | 部署形态 | `None` |  |
-| 模型依赖 | — | README 未给出锁定关系 |
+| 模型依赖 | locked-api |  |
 | 硬件要求 | — | 无带数字的原话,不猜 |
 | 安装摩擦 | `high` | 编译与系统依赖俱全 |
 | 成熟度 | — | 结构信号不足 |
 
 ## 能力要点
 
-- 支持 MLX safetensors、FITQ/LDLQ、FP8 E4M3 与零拷贝 GGUF v3 多格式加载
-- 暴露 OpenAI 与 Anthropic 兼容 API，可接入 Claude Code / OpenCode 等本地编码 Agent
-- 零 Python 依赖的独立 oxil-server 二进制，完全离线运行
-- oxil bench --eval --share 评测与社区 Leaderboard 上报
+- Direct Metal 4 通用引擎支持 MLX、FITQ、FP8 与零拷贝 GGUF v3（19 种 GGML 量化类型）
+- HYPREX SSD 分层 MoE 卸载：95B MXFP4（57 GiB）可在 16.7 GiB RAM 中运行
+- 内置 OXIL Voice：Cohere Transcribe 2.0 Nano 跑在 Apple Neural Engine 的本地听写，支持 14 种语言
+- LoRA 适配器运行时加载（--adapter）与 oxil bench 基准评测/榜单提交
 
 ## 适用场景
 
-- 在 64 GB MacBook 上本地运行长上下文编码 Agent
-- 在 Mac 上离线加载 Mistral/Qwen/Llama 等量化模型做推理
-- 通过 OpenAI 兼容 API 给本地工具链提供模型服务
+- 在 64 GB MacBook 上本地运行长上下文编码 agent（OpenCode、Claude Code）
+- 在小内存 Mac 上通过 SSD 卸载运行大参数量 MoE 模型
+- 本地低延迟语音听写，与本地 LLM 同时运行且不占 GPU
+- 用 oxil bench 提交自己的 Mac 基准结果到榜单
 
 ## 场景标签
 
-`推理引擎` `模型量化` · 领域:训练与推理
+`推理引擎` `模型量化` `模型评测` · 领域:评测与运维
 
 ## 证据(README 行号)
 
 > L1: OXIL — Low-level LLM engine pushing Apple Silicon to its limits.
-> L33: > **Current scope (`v0.3.5` / `0.3.x` multi-format wave)**: OXIL runs **MLX safetensors**, **OXIL FITQ/LDLQ**, **FP
-> L37: > - **Stabilized MLX + FITQ + Universal Metal 4**: **`Mistral 5 Nano 95B`** (`26.0 GiB` `OXIL Lite`, `34.94 GiB` `Q
+> L5:  Pure Rust + Direct Metal 4 · MLX, OXIL FITQ &amp; Zero-Copy GGUF v3.
+> L33: > **Current scope (`v0.3.12` — OXIL Voice on Apple Neural Engine + Native Qwen 4 GGUF v3 + Gemma 4 + LoRA `oxil_zap
 
 ## 星数曲线
 
@@ -55,4 +56,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-28 · 置信度 high · 依据 README sha `c9a0f563264a` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-30 · 置信度 high · 依据 README sha `f433bc4cc9f7` · [字段定义](../../DATASET.md)*

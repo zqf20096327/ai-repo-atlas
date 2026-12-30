@@ -2,9 +2,9 @@
 
 ⭐ 1,352 · TypeScript · MIT · 推送 2026-12-29 · [GitHub](https://github.com/emonney/QuickApp) · [官网](https://www.ebenmonney.com/quickapp) · 个人维护
 
-**给开发者提供可被 AI 工具安全扩展的全栈项目基础架构**
+**给 AI 辅助开发者的 Angular/ASP.NET Core 安全全栈模板**
 
-Angular 22 + ASP.NET Core 10 的全栈项目模板，预置 OpenIddict/OAuth2 JWT 认证、基于角色与权限的授权、用户/角色管理界面、集中式错误处理与 EF Core 迁移等基础能力。其定位是让 ChatGPT、Copilot、Claude、Cursor 等 AI 编码工具在既有约束内填充业务功能：提供 ai-rules/AI_RULES.md 规则文件、BaseEntity/BaseApiController 等显式模式供提示词引用。限制：仅支持 SQL Server，Visual Studio 2022 无法构建。
+Angular 22 + ASP.NET Core 10 的项目模板：预置 OpenIddict/JWT 认证、角色与权限管理、集中错误处理与统一分层结构（BaseEntity/BaseApiController 等模式），并附带 ai-rules/AI_RULES.md 规则文件和提示词编写指南，供 ChatGPT、Copilot、Cursor 等 AI 工具在既有约定内扩展功能。安装需 .NET 10 SDK、Node.js 与 SQL Server；提供 git clone、Visual Studio 模板两种获取方式；另有同作者的 NetForge 模板可对比选择。
 
 ## 筛选速览
 
@@ -20,26 +20,26 @@ Angular 22 + ASP.NET Core 10 的全栈项目模板，预置 OpenIddict/OAuth2 JW
 
 ## 能力要点
 
-- 预置 OpenIddict/OAuth2 JWT 认证与刷新令牌处理
-- 完整用户/角色管理 UI 与基于策略的授权
-- 提供 ai-rules/AI_RULES.md 规则文件供 AI 提示词引用
-- git clone 与 Visual Studio 模板两种安装方式
+- 预置 OpenIddict/OAuth2 JWT 认证与角色权限管理体系
+- 提供 ai-rules/AI_RULES.md 供 AI 工具引用的规则文件与提示词指南
+- BaseEntity/BaseApiController/EndpointBase 等显式扩展模式
+- 内置用户/角色管理前后台界面与默认账号
 
 ## 适用场景
 
-- 用 AI 工具加速全栈开发但需预置认证与授权逻辑
-- 团队项目需要统一的架构约束与代码结构
-- 让 AI 在既有模式内填充 CRUD 与业务功能
+- 让 AI 工具在既有认证授权框架内生成 CRUD 功能
+- 快速搭建带用户权限管理的 Angular + .NET 管理类应用
+- 团队需要一个结构统一、便于 AI 提示词遵循的全栈起点
 
 ## 场景标签
 
- · 领域:Web 开发/项目模板
+ · 领域:Web 开发模板/脚手架
 
 ## 证据(README 行号)
 
-> L8: **A hardened full-stack foundation designed to be safely extended by AI.**
 > L10: QuickApp is an opinionated Angular 22 + ASP.NET Core 10 starter that solves the *boring, fragile, and security-sens
-> L136: - ✅ Guardrails instead of scaffolding
+> L160: ### Option 2: Visual Studio Template
+> L213: ```
 
 ## 星数曲线
 
@@ -55,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-27 · 置信度 high · 依据 README sha `83bf4a55ff32` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-30 · 置信度 high · 依据 README sha `99df5f11cb3f` · [字段定义](../../DATASET.md)*

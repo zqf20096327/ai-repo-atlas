@@ -4,7 +4,7 @@
 
 **把 Android 手机变成 OpenAI 兼容的本地 LLM 推理服务器**
 
-基于 Google LiteRT-LM 运行时的 Android 应用：在手机 GPU/CPU 上加载模型，通过局域网提供 OpenAI 与 Anthropic 兼容的 HTTP API。支持从 Hugging Face/ModelScope 下载模型或导入本地 .litertlm 文件，具备多模态（视觉/音频）、流式输出、实验性工具调用、内置基准测试、请求日志、Prometheus 指标与 Home Assistant REST API。限制：仅 arm64-v8a 设备、单模型单请求串行、不支持 GGUF、token 计数为估算值。提供 APK 安装包与源码构建说明。
+基于 Google LiteRT-LM 运行时的 Android 应用：在手机 GPU/CPU/NPU 上运行 .litertlm 格式模型，并以 OpenAI 兼容 HTTP API 与 Anthropic Messages API 在局域网提供服务。支持从 Hugging Face 与 ModelScope 搜索下载模型、内置基准测试、请求日志、Prometheus 指标与 Home Assistant REST API。限制：仅 arm64-v8a、单模型单请求、不支持 GGUF。通过 GitHub Release 提供 APK，可从源码构建。
 
 ## 筛选速览
 
@@ -20,20 +20,20 @@
 
 ## 能力要点
 
-- OpenAI 与 Anthropic 双兼容 API（chat/completions、messages 等 20+ 端点）
-- 多模态支持：视觉、音频、thinking、流式与实验性工具调用
-- 内置模型基准测试与请求/响应日志
-- Prometheus 指标端点与 Home Assistant 远程控制集成
+- OpenAI 与 Anthropic 兼容 API，支持流式、多模态与工具调用（实验性）
+- 支持 Google Tensor、Snapdragon、MediaTek Dimensity 部分芯片的 NPU 加速
+- Prometheus 指标与 Home Assistant REST API 远程监控与控制
+- 内置基准测试对比设备上的模型表现
 
 ## 适用场景
 
-- 在局域网内为 Open WebUI、Home Assistant 等客户端提供本地 LLM 后端
-- 用闲置手机替代常驻 GPU 服务器运行小模型
-- 在手机上测试对比不同模型的推理表现
+- 把闲置手机作为局域网内本地 LLM 服务器
+- 为 Home Assistant 提供本地语音与对话后端
+- 在手机上对比测试多个本地模型的推理表现
 
 ## 场景标签
 
-`模型评测` `推理引擎` · 领域:评测与运维
+`推理引擎` `模型评测` · 领域:评测与运维
 
 ## 证据(README 行号)
 
@@ -54,4 +54,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-27 · 置信度 high · 依据 README sha `7f7b4da8fa3d` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-30 · 置信度 high · 依据 README sha `e85972c048da` · [字段定义](../../DATASET.md)*

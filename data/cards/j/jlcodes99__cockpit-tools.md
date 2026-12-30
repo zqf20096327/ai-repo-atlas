@@ -2,9 +2,9 @@
 
 ⭐ 22,986 · Rust · 推送 2026-12-29 · [GitHub](https://github.com/jlcodes99/cockpit-tools) · [官网](https://github.com/jlcodes99/cockpit-tools#readme) · 个人维护 · 中文 README
 
-**AI IDE 多账号管理工具：切号、配额监控与多开**
+**集中管理多款 AI 编程工具账号、额度与多开的桌面工具**
 
-桌面端账号管理工具，覆盖 Antigravity、Codex、GitHub Copilot、Windsurf、Kiro、Cursor、Grok CLI、CodeBuddy（含 CN）、Qoder、Trae、Zed 等 20 个左右的 AI IDE/CLI 客户端。功能包括 OAuth/Token/JSON 导入账号、一键切号、按平台展示配额与套餐类型、定时唤醒任务、应用多实例并行运行与实例目录隔离。Codex 部分附带本地 API 服务（Rust 引擎），支持 Responses、Chat Completions、Claude、Gemini、Ollama 协议兼容与账号池轮转。支持 macOS/Windows/Linux 与 18 种界面语言。
+桌面应用（Electron/Tauri 风格分发），用于集中管理 Codex、Claude、Antigravity 等 AI 编程工具的账号：添加/授权账号、对比剩余额度与重置时间、查看会话 Token 用量趋势、为不同项目绑定账号并创建多开实例，另提供 Codex API 服务的本地接入地址与请求成功率查看。数据默认保存在本机。提供 macOS/Windows/Linux 安装包与 Homebrew 安装方式，许可证为 CC BY-NC-SA 4.0，商业用途需书面授权。
 
 ## 筛选速览
 
@@ -13,7 +13,7 @@
 | AI 角色 | `ai-ecosystem` | LLM/agent 周边工具 |
 | 许可风险 | `none` | — |
 | 部署形态 | `desktop` | 安装包/桌面程序 |
-| 模型依赖 | local-ok | 支持本地模型 |
+| 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |
 | 安装摩擦 | `low` | 无编译、无系统依赖或容器化 |
 | 成熟度 | — | 结构信号不足 |
@@ -26,25 +26,26 @@
 
 ## 能力要点
 
-- 覆盖约 20 个 AI IDE/CLI 的账号导入、切号与批量管理
-- 各平台配额监控、套餐识别与重置时间展示
-- 应用多开：独立账号、独立目录与启动参数隔离
-- Codex 本地 API 服务支持多协议兼容与账号池
+- 多账号切换与额度/重置时间并排对比
+- 按项目创建多开实例并分别绑定账号
+- Antigravity 会话用量按日查看，区分输入/输出/思考/缓存
+- Codex API 服务本地接入地址与成功率监控
 
 ## 适用场景
 
-- 同时使用多个 AI IDE 订阅账号并快速切换
-- 监控各平台配额剩余量与重置时间
-- 为不同项目并行运行多个绑定不同账号的 IDE 实例
+- 同时持有多个 AI 编程工具账号并切换使用
+- 对比不同账号的套餐额度与下次重置时间
+- 为多个项目分别配置账号与工作目录实例
 
 ## 场景标签
 
-`模型网关` · 领域:Agent 开发
+ · 领域:开发者工具/AI 编程工具辅助
 
 ## 证据(README 行号)
 
-> L10: 一款**通用的 AI IDE 账号管理工具**，目前支持 **Antigravity IDE**、**Codex**、**GitHub Copilot**、**Windsurf**、**Kiro**、**Cursor**、**Gr
-> L94: - **API 服务**：统一由宿主内的 Rust 引擎运行，支持 Responses HTTP/SSE/WebSocket、上下文压缩及 Chat Completions、Claude、Gemini、Ollama 协议兼容。旧 
+> L5:  集中管理 Codex、Claude、Antigravity 等 AI 编程工具的账号。 对比额度和重置时间，按项目启动实例。
+> L79: ## 支持的平台
+> L85: |编程助手|Codex · Antigravity / Antigravity IDE / agy · Claude Code / Claude Desktop · GitHub Copilot|
 
 ## 星数曲线
 
@@ -60,4 +61,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-27 · 置信度 low · 依据 README sha `4a4f2055ab90` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-30 · 置信度 high · 依据 README sha `9f6e1ff5ea23` · [字段定义](../../DATASET.md)*

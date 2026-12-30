@@ -2,9 +2,9 @@
 
 ⭐ 30,125 · Python · Apache-2.0 · 推送 2026-12-29 · [GitHub](https://github.com/BitterSecurity/Decepticon) · [官网](https://decepticon.red) · 组织维护
 
-**给红队人员的自主渗透测试 AI Agent**
+**面向红队的自主渗透测试 Agent，输出完整攻击链**
 
-Decepticon 是一个面向红队场景的自主 Agent，按杀伤链阶段组织 16 个专项 agent，执行侦察、利用、提权、横向移动、C2 等攻击链。所有命令在专用 Kali Linux 沙箱（sandbox-net）内经 tmux 持久会话运行，与管理层网络分离；采用 LiteLLM、PostgreSQL、Neo4j、LangGraph 组成常驻平面，专项负载按需启动。提供终端 CLI、MCP server 供 Claude Code/Codex 接入，以及 PyPI 客户端 SDK；模型经分级回退链配置。桌面应用与移动应用未发布。
+Decepticon 是一个终端 CLI 形式的自主红队 Agent：按杀链阶段组织 16 个专业 Agent（编排、侦察、利用、后渗透、漏洞研究等），读取 OPPLAN 并在操作员授权目标与 RoE 约束下执行攻击链。命令在 Kali Linux 沙箱（sandbox-net）持久 tmux 会话中运行，与 LiteLLM、PostgreSQL、LangGraph、Neo4j 构成的管理平面隔离，动态拉起 BloodHound CE、Sliver C2 等专用负载。README 标注 XBOW 基准 102/104 通过。桌面版未发布，仅提供 CLI 与 Docker Compose 栈，另可经 pip 安装客户端 SDK（需自行提供 LLM 代理与沙箱服务）。
 
 ## 筛选速览
 
@@ -20,26 +20,27 @@ Decepticon 是一个面向红队场景的自主 Agent，按杀伤链阶段组织
 
 ## 能力要点
 
-- 16 个按杀伤链阶段组织的专项 agent，每个目标使用独立上下文窗口
-- 命令在 Kali Linux 沙箱内经 tmux 持久会话运行，支持交互式工具提示检测
-- 分级 provider 回退链：eco/max/test 三档模型配置
-- 提供 CLI、MCP server 与 pip 客户端 SDK 三种使用形式
+- 16 个按杀链阶段组织的专业 Agent，每个目标独立上下文窗口
+- 命令在 Kali 沙箱持久 tmux 会话中运行，支持交互式工具
+- 双网络隔离设计（管理平面 decepticon-net / 沙箱平面 sandbox-net）
+- 按层级配置的模型回退链，支持订阅 OAuth 接入
 
 ## 适用场景
 
-- 在 operator 批准目标与 RoE 后执行自主红队攻击链
-- 通过 Claude Code 或 Codex 的 MCP 接入调用 Decepticon 能力
-- 基于 SDK 构建自定义编排器或研究集成
+- 在获书面授权的渗透测试中执行侦察、利用与横向移动
+- 以攻击链方式验证防御体系而非扫描器式核查
+- 通过 MCP 在 Claude Code / Codex 等编码代理中调用红队能力
+- 作为 Python SDK 构建自定义编排器或研究集成
 
 ## 场景标签
 
-`网络安全` · 领域:学习与行业
+`网络安全` `多智能体` · 领域:Agent 开发
 
 ## 证据(README 行号)
 
-> L250: **Decepticon is a professional autonomous Red Team agent.** It executes realistic attack chains — reconnaissance, 
-> L262: **Hardened sandbox isolation.** All commands run inside a Kali Linux sandbox on a dedicated operational network (`
-> L276: 16 specialist agents organized by kill chain phase, with a fresh context window per objective — no accumulated noi
+> L224: **Decepticon is a professional autonomous Red Team agent.** It executes realistic attack chains — reconnaissance, 
+> L236: **Hardened sandbox isolation.** All commands run inside a Kali Linux sandbox on a dedicated operational network (`
+> L250: 16 specialist agents organized by kill chain phase, with a fresh context window per objective — no accumulated noi
 
 ## 星数曲线
 
@@ -55,4 +56,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-27 · 置信度 high · 依据 README sha `d20e54ddeca0` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-30 · 置信度 high · 依据 README sha `d33fbfc1d996` · [字段定义](../../DATASET.md)*

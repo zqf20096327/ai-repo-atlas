@@ -2,9 +2,9 @@
 
 ⭐ 450 · TypeScript · AGPL-3.0 · 推送 2026-12-29 · [GitHub](https://github.com/hardisgroupcom/sfdx-hardis) · [官网](https://sfdx-hardis.cloudity.com) · 组织维护
 
-**Salesforce DevOps 工具箱：CI/CD、备份监控与 AI 文档生成**
+**Salesforce DevOps 工具箱：CI/CD 流水线、备份监控与 AI 文档**
 
-Cloudity 出品的 Salesforce CLI 插件与 VS Code 扩展套件，围绕 Salesforce 组织的交付与运维：提供 CI/CD 流水线定义（支持 GitHub/GitLab/Azure/Bitbucket）、每日元数据备份与监控（配 Grafana 面板）、AI 生成的项目文档，以及面向管理员和开发者的交互式向导命令。提供三种安装方式：VS Code 扩展、Salesforce CLI 插件、CI/CD 用的 Docker 镜像（含预装编码代理 CLI 的变体）。依赖 Node.js、Git 与 Salesforce CLI。
+Cloudity 出品的 Salesforce CLI 插件与 VS Code 扩展套件，提供交互式向导封装原生 Salesforce CLI 命令。支持定义完整 CI/CD 流水线、按日调度元数据备份与 org 监控（配合 Grafana）、AI 生成项目文档，并提供大量面向管理员与开发者的生产力命令。原生兼容多数 Git 平台、消息工具、工单系统与 AI 提供商。三种安装方式：VS Code 扩展、sf 插件（npm）、CI/CD 用的 Docker 镜像；附带免费 DevOps 课程与徽章。
 
 ## 筛选速览
 
@@ -20,27 +20,27 @@ Cloudity 出品的 Salesforce CLI 插件与 VS Code 扩展套件，围绕 Salesf
 
 ## 能力要点
 
-- 三种安装途径：VS Code 扩展、sf plugins install、CI/CD Docker 镜像
-- 元数据备份与组织监控，配合 Grafana 面板
-- AI 生成项目文档，原生兼容多种 Git 平台、消息工具与 AI 提供商（含 Agentforce）
-- with-agents 镜像预装 Claude Code、Codex、Gemini CLI、GitHub Copilot
+- 提供交互式向导与 VS Code 扩展，无需手敲命令
+- 支持完整 CI/CD 流水线与每日元数据备份/监控
+- AI 生成项目文档，原生兼容多种 AI 提供商（含 Agentforce）
+- 提供标准与预装 coding agent CLI 的两类 Docker 镜像
 
 ## 适用场景
 
-- 为 Salesforce 项目搭建完整 CI/CD 流水线
-- 每日自动备份组织元数据并监控变更
-- 用 AI 生成并维护项目文档
-- 通过免费课程动手学习 Salesforce DevOps
+- 为 Salesforce 项目搭建 GitHub/GitLab/Azure/Bitbucket 上的 CI/CD 流水线
+- 定时备份 Salesforce 元数据并监控 org 状态
+- 用 AI 自动生成项目文档
+- 通过交互式菜单完成日常管理员与开发者操作
 
 ## 场景标签
 
- · 领域:开发者工具/DevOps
+ · 领域:Salesforce 开发运维工具
 
 ## 证据(README 行号)
 
 > L18: Sfdx-hardis is a **CLI and visual productivity tools suite for Salesforce**, by **Cloudity** & friends, natively co
 > L32: - Generate your **Project Documentation** with AI
-> L69: |You are at ease with a terminal and only want the commands.|The sfdx-hardis plugin for Salesforce CLI|Yes|
+> L186: - **With-agents images** (`sfdx-hardis-with-agents`, `sfdx-hardis-ubuntu-with-agents`): Same as standard + coding 
 
 ## 星数曲线
 
@@ -56,4 +56,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-26 · 置信度 mid · 依据 README sha `777ab5951cf3` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-30 · 置信度 high · 依据 README sha `83bfe15e00fc` · [字段定义](../../DATASET.md)*

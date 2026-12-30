@@ -1,10 +1,10 @@
 # maziyarpanahi/openmed
 
-⭐ 6,331 · Python · Apache-2.0 · 推送 2026-12-29 · [GitHub](https://github.com/maziyarpanahi/openmed) · [官网](https://openmed.life/) · 个人维护 · 中文 README
+⭐ 6,331 · Python · Apache-2.0 · 推送 2026-12-29 · [GitHub](https://github.com/maziyarpanahi/openmed) · [官网](https://openmed.life/) · 个人维护
 
-**本地优先医疗 AI SDK：临床 NER 与 PII 去标识**
+**本地医疗文本 AI：临床实体识别与 PII 脱敏**
 
-面向医疗文本的本地优先 SDK：对临床文本做医学命名实体识别（疾病、药物、解剖、基因、PII 等）与去标识处理，覆盖 2,266 条模型清单条目、35 种语言的模型 PII 识别。运行时跨 Python、Apple MLX/Swift（OpenMedKit）、Android ONNX Runtime Mobile 与浏览器 Transformers.js，提供 REST 服务、批处理、MCP server 与 Agent Skills 安装器。核心运行时在模型工件就绪后本地处理；下载与远程适配器路径可用网络。SDK 为 Apache-2.0，模型与数据集许可各异，README 明示使用 SDK 不等于 HIPAA 合规。
+OpenMed 是一个本地优先的医疗健康 AI SDK：在本地硬件上对临床文本执行医学命名实体识别与 PII 检测/脱敏，支持面向 HIPAA Safe Harbor 的 18 类标识符处理。提供 Python 包、REST 服务、批处理、MLX/Swift（iOS）、Android/ONNX Runtime Mobile 与浏览器 Transformers.js 多端运行时，附带 2,266 个模型目录条目、Agent Skills 安装脚本与 MCP server。SDK 源码采用 Apache-2.0 许可，模型与数据集条款各异，使用 SDK 本身不构成 HIPAA 合规。
 
 ## 筛选速览
 
@@ -14,32 +14,32 @@
 | 许可风险 | `permissive` | Apache-2.0 |
 | 部署形态 | `self-host` | docker 或自建部署 |
 | 模型依赖 | — | README 未给出锁定关系 |
-| 硬件要求 | `cpu-ok` | |
+| 硬件要求 | — | 无带数字的原话,不猜 |
 | 安装摩擦 | `low` | 无编译、无系统依赖或容器化 |
 | 成熟度 | — | 结构信号不足 |
 
 ## 能力要点
 
-- 2,266 条模型清单与 35 种语言的模型 PII 识别
-- 多端运行时：Python、MLX/Swift、Android ONNX、浏览器 Transformers.js
-- REST 服务端点（/analyze、/pii/deidentify 等）与批处理接口
-- MCP server 与跨客户端 Agent Skills（Claude Code/Codex/OpenCode）
+- Python、MLX/Swift、Android/ONNX、浏览器 Transformers.js 多端本地运行时
+- PII 检测与脱敏支持 HIPAA/GDPR/research 策略配置与签名审计报告
+- 提供 REST 服务端点、批处理与 MCP server/工具注册表接口
+- 2,266 个模型目录条目，35 种模型支持的 PII 语言
 
 ## 适用场景
 
-- 在本地硬件上对临床笔记做医学实体抽取
-- 对含 PII 的患者文本做去标识与混淆替换
-- 在 Android 或浏览器端离线运行 PII 检测模型
+- 在本地硬件上对临床病历做实体抽取（疾病/药物/基因等）
+- 按 HIPAA 标识符类别对临床文档做 PII 脱敏
+- 在 iOS/Android 应用中集成本地医疗文本处理
+- 通过 REST 服务或批处理接入现有临床文本工作流
 
 ## 场景标签
 
- · 领域:医疗/临床 NLP
+ · 领域:医疗健康/NLP
 
 ## 证据(README 行号)
 
 > L5:  Turn clinical text into structured, de-identified insight on hardware you control.
-> L204: Rendered result: a local clinical-text pipeline that returns medical entities,
-> L344: A curated registry of specialized medical NER models; browse the full catalog.
+> L97: - **Supported execution paths**: CPU, CUDA, MLX, mobile, service, and browser adapters vary by environment and arti
 
 ## 星数曲线
 
@@ -55,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-24 · 置信度 high · 依据 README sha `885b72d99ba0` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-30 · 置信度 mid · 依据 README sha `f0edd011bccc` · [字段定义](../../DATASET.md)*

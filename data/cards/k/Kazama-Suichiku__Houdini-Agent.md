@@ -2,9 +2,9 @@
 
 ⭐ 390 · Python · MIT · 推送 2026-12-29 · [GitHub](https://github.com/Kazama-Suichiku/Houdini-Agent) · [官网](https://houdini-agent.com/) · 个人维护 · 中文 README
 
-**在 Houdini/UE 内按自然语言搭建节点网络的 AI agent**
+**在 Houdini/UE/Unity/Blender 中按描述搭建场景的 AI agent**
 
-运行于 SideFX Houdini 内部并可选驱动 Unreal Engine 编辑器的 AI agent：用户描述场景，它创建与连线节点、编写 VEX 与 Python、保存 HDA、后台渲染并通过截图和错误读取自检修改。提供 Agent/Ask/Plan 三种模式、撤销分组与检查点回滚、40+ 内置技能，支持 Agent Skills、hooks 与外部 MCP 扩展。除图形界面外附带 hagent 命令行工具，Windows 安装器安装，另有 Linux 版 CLI 与源码运行方式。
+运行于 Windows 桌面端与 CLI（hagent）的 AI agent，接入 SideFX Houdini、Unreal Engine、Unity 与 Blender 的运行中编辑器：根据自然语言描述创建节点网络、编写 VEX/Python、保存 HDA、渲染 ROP，并截取视口读取错误与 cook 时间后自行修正。内置 80+ 技能（其中 38 个面向 Houdini 21），通过 API key 或 ChatGPT/Claude/Google 订阅登录接入模型；场景变更以 Keep/Undo 分组并支持检查点回滚，默认拒绝危险 Python 与 shell 命令。可通过 hagent mcp 把同一套技能暴露给 Claude Code、Codex 等其他 agent。
 
 ## 筛选速览
 
@@ -20,25 +20,27 @@
 
 ## 能力要点
 
-- 创建/连线/编辑节点，编写 VEX 与 Python，保存 HDA，变更可撤销或保留
-- 驱动运行中的 UE 编辑器：landscapes、PCG、World Partition、Sequencer、Blueprints、Niagara
-- Plan 模式先提问并起草分步计划，确认后逐步执行
-- 40+ 内置技能（地形、scattering、FLIP、RBD、Karma、USD 等）
+- 四类 DCC/引擎内创建节点、写 VEX 与 Python、保存 HDAs，支持 Keep/Undo 与检查点回滚
+- 捕获视口、读取错误与 cook 时间并自动修正
+- 80+ 内置技能（38 个面向 Houdini 21），插件目录含 1000+ skill pack 与连接器
+- hagent mcp 可向 Claude Code/Codex 等外部 agent 提供 150+ 工具
 
 ## 适用场景
 
-- 用一句描述生成含地形、道路、村庄、水系等要素的程序化场景
-- 让非 Houdini 用户通过通俗滑杆和预设调整场景参数
-- 在终端用 hagent 查询或修改 Houdini 场景节点
+- 用一句话在 Houdini 里生成带地形、道路、村庄、水域的场景
+- 在 UE/Unity 中让 agent 编辑关卡、材质、Blueprint 或 C# 脚本
+- 把模型在 Houdini、Blender、UE、Unity 之间转换传输
+- 在 Claude Code/Codex 中调用 hagent 的 Houdini 工具
 
 ## 场景标签
 
-`代码生成` `图像生成` · 领域:编码与开发
+`编码 Agent` · 领域:编码与开发
 
 ## 证据(README 行号)
 
-> L5:  An AI agent that works inside SideFX Houdini — and Unreal Engine. Describe the scene you want. It builds the node n
-> L57: - **Models** — DeepSeek, OpenAI, OpenRouter, ChatGPT / Claude / Google subscriptions, or any OpenAI- or Anthropic-c
+> L5:  An AI agent that works inside SideFX Houdini, Unreal Engine, Unity and Blender. Describe the scene you want. It bui
+> L35:  Bring your own model Claude, GPT, Gemini, DeepSeek and more, by API key or by signing in to a subscription.
+> L100: - Houdini, Unreal Engine, Unity and Blender: 150+ tools for scenes, nodes, code, materials, rendering and viewport
 
 ## 星数曲线
 
@@ -54,4 +56,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-08 · 置信度 mid · 依据 README sha `01eb4c0cf372` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-30 · 置信度 high · 依据 README sha `ed3df36734f9` · [字段定义](../../DATASET.md)*

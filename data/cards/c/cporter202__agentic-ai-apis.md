@@ -2,9 +2,9 @@
 
 ⭐ 878 · JavaScript · 推送 2026-12-29 · [GitHub](https://github.com/cporter202/agentic-ai-apis) · 个人维护
 
-**为构建 AI Agent 的开发者策展的 API 目录（Agent/模型/MCP 三类）**
+**面向 agent 开发者的 API 分类目录：Agents、AI 模型、MCP 服务器**
 
-面向构建自主 AI 系统的 API 聚合目录，按 Agents、AI Models、MCP Servers 三个类别组织条目；每条目链接到供应商页面获取实现细节、定价与文档。目录由 GitHub Actions 工作流每日从 Apify 上游目录同步生成，仅在上游数据变化时提交；README 声明仅保留三个类别的范围。注意：README 的指标表与各类别计数均显示为 0 个 API，条目需通过子目录页面访问。链接保留上游数据的联盟追踪参数。
+一个按类别组织的 API 目录仓库，分 Agents、AI Models、MCP Servers 三类，每类提供子目录 README 列出 API 名称与描述，并链接到服务商页面查看实现细节、定价与文档。数据由 GitHub Actions 工作流每日从 Apify 目录同步，仅在上游数据变化时提交；API 链接保留上游数据的联盟推广跟踪参数。README 中的计数表格当前显示总数为 0，仓库仅收录上述三个类别的条目。
 
 ## 筛选速览
 
@@ -20,15 +20,16 @@
 
 ## 能力要点
 
-- 按 Agents、AI Models、MCP Servers 三类组织的 API 目录
-- GitHub Actions 每日同步 Apify 上游目录并按变更提交
-- 每类提供独立子目录 README，链接到供应商页面
+- 按 Agents / AI Models / MCP Servers 三类别组织条目
+- GitHub Actions 每日同步 Apify 目录，数据变化时自动提交
+- 条目链接至服务商页面（实现、定价、文档）
+- 声明仅保留三类别的范围约束（Scope Guarantee）
 
 ## 适用场景
 
-- 为自主助手或 copilot 项目寻找 API 供应商
-- 为 agent 查找 MCP 服务器工具集成
-- 快速浏览 agentic AI 基础设施供应商清单
+- 构建自主 agent 时寻找执行/编排类 API
+- 为 agent 挑选 MCP 服务器以接入外部工具与系统
+- 快速浏览模型服务层 API 并整理候选清单
 
 ## 场景标签
 
@@ -36,8 +37,8 @@
 
 ## 证据(README 行号)
 
-> L111: - **Agents** for execution, orchestration, planning, and autonomous workflows
-> L113: - **MCP Servers** for exposing tools and systems to AI assistants through MCP
+> L20: > The ultimate collection of APIs for building autonomous AI agents - **0 production-ready APIs** across **Agents**
+> L22: This repository is designed to feel like a launchpad, not a junk drawer. It is tightly scoped around the API layers
 > L121: - A GitHub Actions workflow now syncs the Apify catalog daily and commits only when upstream data actually changes
 
 ## 星数曲线
@@ -54,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-28 · 置信度 high · 依据 README sha `08121d8df3fd` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-30 · 置信度 high · 依据 README sha `d193a8643407` · [字段定义](../../DATASET.md)*

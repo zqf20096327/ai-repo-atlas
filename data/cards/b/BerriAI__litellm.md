@@ -2,9 +2,9 @@
 
 ⭐ 66,370 · Python · NOASSERTION · 推送 2026-12-29 · [GitHub](https://github.com/BerriAI/litellm) · [官网](https://docs.litellm.ai/docs/) · 组织维护
 
-**自托管 AI 网关：统一 OpenAI 格式调用 100+ 家 LLM 提供商**
+**给团队统一调用 100+ LLM 的开源 AI 网关与 Python SDK**
 
-LiteLLM 提供两种使用形态：Python SDK（litellm 包，直接在代码中调用 100+ 提供商）与可自托管的 AI Gateway 代理服务器（统一入口、虚拟密钥、花费追踪、guardrails、负载均衡与管理面板）。支持 /chat/completions、/responses、/embeddings、/images、/audio、/rerank 等端点；含 Auto Router 自动选型、A2A 协议代理、MCP 网关（可将 MCP 服务器接入任意 LLM）、Agent Harness（跑 Claude Code/Codex 等）与 agent 评测函数。README 另列出企业版与托管代理服务。
+LiteLLM 是开源 AI Gateway：通过 OpenAI 格式的统一接口调用 100+ LLM 提供商，可用作 Python SDK 直接集成，或部署为 Proxy Server 供团队集中使用。提供虚拟密钥、费用追踪、护栏、负载均衡与管理界面，并支持 /chat/completions、/embeddings、/images、/audio、/rerank 等端点，含自动路由、A2A Agent 调用与 MCP 网关功能。核心以 Rust 实现，Python SDK 有独立分发 litellm-core；从源码构建需 Git、uv 与 Rust 工具链。
 
 ## 筛选速览
 
@@ -27,17 +27,16 @@ LiteLLM 提供两种使用形态：Python SDK（litellm 包，直接在代码中
 
 ## 能力要点
 
-- Python SDK 与代理服务器两种形态，统一 OpenAI 格式调用 100+ 提供商
-- 代理服务器提供虚拟密钥、花费追踪、guardrails、负载均衡与管理面板
-- MCP Gateway：MCP 服务器可接入任意 LLM，兼容 Cursor IDE 配置
-- Auto Router 按提示自动选择模型；A2A 协议接入 LangGraph/Vertex AI Agent Engine 等
+- 统一 OpenAI 格式接口调用 100+ LLM 提供商
+- 虚拟密钥、费用追踪、护栏、负载均衡与管理界面
+- 支持 A2A Agent 协议与 MCP 工具接入
+- 自动路由按提示选择模型
 
 ## 适用场景
 
-- 为团队搭建统一的 LLM 调用入口，集中管理密钥与预算
-- 不重写代码即可在多个模型提供商之间切换
-- 通过网关把 MCP 工具与多家模型连接起来
-- 给 Claude Code、Codex 等 agent CLI 换接任意后端模型
+- 为团队部署统一的 LLM 网关并管理密钥与花费
+- 在多家模型提供商之间切换而不改代码
+- 将 MCP 服务器与 Agent 接入统一调用入口
 
 ## 场景标签
 
@@ -45,9 +44,9 @@ LiteLLM 提供两种使用形态：Python SDK（litellm 包，直接在代码中
 
 ## 证据(README 行号)
 
-> L43: LiteLLM is an open source AI Gateway that gives you a single, unified interface to call 100+ LLM providers — OpenAI
-> L56: - **Production-ready gateway** — virtual keys, spend tracking, guardrails, load balancing, and an admin dashboard o
-> L108: ### AI Gateway (Proxy Server)
+> L46: LiteLLM is an open source AI Gateway that gives you a single, unified interface to call 100+ LLM providers — OpenAI
+> L48: Use it as a **Python SDK** for direct library integration, or deploy the **AI Gateway (Proxy Server)** as a central
+> L59: - **Production-ready gateway** — virtual keys, spend tracking, guardrails, load balancing, and an admin dashboard o
 
 ## 星数曲线
 
@@ -63,4 +62,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-26 · 置信度 high · 依据 README sha `1816dd881404` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-30 · 置信度 high · 依据 README sha `6b180cb596f7` · [字段定义](../../DATASET.md)*

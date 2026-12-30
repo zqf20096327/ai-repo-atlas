@@ -2,9 +2,9 @@
 
 ⭐ 632 · Kotlin · MIT · 推送 2026-12-29 · [GitHub](https://github.com/apoorvdarshan/fud-ai) · [官网](https://fud-ai.app) · 个人维护
 
-**BYO Key 的开源 AI 卡路里与锻炼追踪应用，多端可用**
+**说/拍/扫/打字即可记录饮食的跨平台开源卡路里追踪应用**
 
-通过语音、拍照、扫码或文字记录饮食，由用户自选的 AI 模型估算克数与营养值，用户确认后才写入本地日记；应用本身无账号、无广告，支持 19 种语言。覆盖卡路里/宏量营养/维生素矿物质追踪、877 个动作的锻炼记录、体重趋势与预测、AI Coach 多轮问答。提供 iOS/Android 应用、Mac/Windows 桌面版、浏览器与终端（npx/brew/npm）多种形态，日记本地保存。AI 数值为估算，界面标注需人工核对。
+面向个人用户的开源卡路里与锻炼追踪应用，覆盖 iPhone/iPad、Android、Mac、Windows、Linux、Chrome 与终端。核心流程：用户通过语音、拍照、扫条形码或文字描述饮食，由 AI 计算克数与营养，用户核对修正后写入本机日记；另含 877 项动作库的锻炼记录、体重趋势与目标预测、微量营养素统计、可读取日记数据的 AI Coach 多轮对话。无账号无广告，支持 20 种语言，数据本地优先，AI 可用 18 家以上自带 key 的服务商或本机模型。
 
 ## 筛选速览
 
@@ -12,7 +12,7 @@
 |---|---|---|
 | AI 角色 | `ai-native` | 本体是模型或模型工具 |
 | 许可风险 | `permissive` | MIT |
-| 部署形态 | `library` | 以包/库形式分发 |
+| 部署形态 | `desktop` | 安装包/桌面程序 |
 | 模型依赖 | local-ok | 支持本地模型 |
 | 硬件要求 | — | 无带数字的原话,不猜 |
 | 安装摩擦 | `medium` | 含编译或系统依赖之一 |
@@ -20,27 +20,26 @@
 
 ## 能力要点
 
-- 语音/拍照/扫码/文字四种记录方式，AI 估算后需人工确认保存
-- Bring Your Own Key：18 个 provider 自选，支持备份模型自动切换
-- iPhone/Android/Mac/Windows/浏览器/终端多端，日记可跨设备同步
-- 本地可用 USDA 参考值与 Apple Intelligence/下载的 Gemma 模型，无需 key
+- 语音/拍照/条形码/文字四种方式录入饮食，AI 估算后需人工确认再入库
+- 支持 18+ 家 AI 服务商自带 key，含本机模型与备用模型链
+- AI Coach 多轮对话，可查询日记、体重、锻炼、饮水、步数等自身数据
+- 桌面（Mac/Windows/Linux）、浏览器扩展与终端 TUI 多形态，含 Apple Watch 应用
 
 ## 适用场景
 
-- 用一句话或一张照片快速记录每餐并核对营养数据
-- 记录健身房训练组数、重量并估算消耗
-- 用 AI Coach 查询自己的饮食、体重与训练进展
-- 在终端里用一行命令记录饮食
+- 不用手动搜索食物清单，说一句话或拍张照记录一餐
+- 自带 API key 让 AI 估算营养并追踪热量与宏量
+- 记录健身房训练组数、重量并计算消耗
+- 通过对话询问当日剩余热量、营养摄入与体重预测
 
 ## 场景标签
 
- · 领域:健康/健身消费级应用
+`AI 助手` `聊天机器人` · 领域:对话与助手
 
 ## 证据(README 行号)
 
-> L5:  A free, open-source calorie tracker for iPhone, Android, Mac and Windows.
+> L147: 2. **Your AI** works out the grams and nutrients.
 > L60: |**AI Models**|Use any of 18 providers with your own key, or a model on your phone. Add backups, and see the free o
-> L163: - **AI Access** — free Bring Your Own Key: pick provider, model, custom instructions, and speech language directly
 
 ## 星数曲线
 
@@ -56,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-27 · 置信度 high · 依据 README sha `8eac94b971c5` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-30 · 置信度 high · 依据 README sha `c08f7de16880` · [字段定义](../../DATASET.md)*

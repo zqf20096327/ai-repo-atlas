@@ -2,9 +2,9 @@
 
 ⭐ 3,616 · Python · Apache-2.0 · 推送 2026-12-29 · [GitHub](https://github.com/superlinked/sie) · [官网](https://superlinked.com) · 组织维护
 
-**给 agent 用的自托管推理服务器：一个集群跑全所需模型**
+**自托管推理服务器：一个集群跑 agent 所需的开放模型**
 
-SIE（Superlinked Inference Engine）是开源推理引擎，通过统一 API 服务 agent 所需的各任务模型：检索嵌入与重排、文档转 markdown、结构化输出、内容安全、agent 循环、翻译、转录与视觉。内置预配置模型目录，按需加载与 LRU 逐出，单集群可服务 100+ 模型。提供 OpenAI/Anthropic 兼容 API、Python/TypeScript SDK，附 Kubernetes/Helm 部署配置、KEDA 自动缩放与 Grafana 面板。各模型有各自许可证，部分不允许商用。
+SIE（Superlinked Inference Engine）是开源推理引擎，把 agent 任务背后的模型通过统一 API 运行：检索、文档转 markdown、结构化输出、内容安全、agent 循环、翻译/转录/视觉/语音等任务，每类任务下提供可替换的模型目录（100+ 模型，按需加载与 LRU 驱逐）。兼容 OpenAI 与 Anthropic Messages API 以便直接迁移，附带 Python/TypeScript SDK、Kubernetes/Helm 部署配置、KEDA 自动扩缩容与 Grafana 面板。各模型许可独立，部分不允许商用。
 
 ## 筛选速览
 
@@ -20,25 +20,26 @@ SIE（Superlinked Inference Engine）是开源推理引擎，通过统一 API �
 
 ## 能力要点
 
-- OpenAI 兼容 API（/v1/embeddings、/v1/chat/completions 等）与 Anthropic Messages 兼容端点
-- 多模型同时服务，按需加载与 LRU 逐出，预配置模型目录覆盖 10 类任务
-- 提供 Kubernetes/Helm 部署、KEDA 自动缩放、Grafana 面板与负载均衡网关
-- 集成 LangChain、LlamaIndex、Haystack、DSPy、CrewAI 等框架
+- 兼容 OpenAI API（embeddings/chat/completions/responses/moderations 等）与 Anthropic Messages API
+- 按任务组织的预配置模型目录：检索、OCR、结构化输出、分类、护栏、翻译、语音等
+- 多模型同集群运行，按需加载与 LRU 驱逐，含队列容错机制
+- 提供 Kubernetes/Helm、KEDA 扩缩容与 Grafana 仪表盘部署配置
 
 ## 适用场景
 
-- 为 agent 应用自托管全部模型推理，替代按任务分别部署的模型服务器
-- 统一暴露嵌入、重排、OCR、结构化抽取、内容安全等推理能力
-- 在 Kubernetes 上部署可自动缩放的多模型推理集群
+- 为多 agent 应用集中托管检索、OCR、生成等模型推理
+- 用兼容 OpenAI 的单一代替每任务独立部署的模型服务器
+- 在自有云/Kubernetes 集群上运行可扩缩的生产推理栈
 
 ## 场景标签
 
-`推理引擎` `模型网关` · 领域:Agent 开发
+`推理引擎` · 领域:训练与推理
 
 ## 证据(README 行号)
 
 > L34: SIE is an open-source inference engine that runs the models behind every agent task through one API: search and ret
 > L36: - OpenAI-compatible API for drop-in migration: `/v1/embeddings`, `/v1/chat/completions`, `/v1/completions`, `/v1/re
+> L40: - Ships Kubernetes and Helm deployment configs for the load-balancing gateway, KEDA autoscaling, and Grafana dashbo
 
 ## 星数曲线
 
@@ -54,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-26 · 置信度 high · 依据 README sha `3d3447201bdc` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-30 · 置信度 high · 依据 README sha `94c3134503af` · [字段定义](../../DATASET.md)*

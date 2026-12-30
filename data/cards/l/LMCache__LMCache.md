@@ -1,10 +1,10 @@
 # LMCache/LMCache
 
-⭐ 12,715 · Python · Apache-2.0 · 推送 2026-12-29 · [GitHub](https://github.com/LMCache/LMCache) · [官网](https://lmcache.ai/) · 组织维护
+⭐ 12,715 · Python · Apache-2.0 · 推送 2026-12-29 · [GitHub](https://github.com/LMCache/LMCache) · [官网](https://lmcache.ai/) · 组织维护 · 中文 README
 
-**为 LLM 推理提供 KV 缓存管理层，降低 TTFT 并提升吞吐**
+**为 LLM 推理提供 KV 缓存管理层的库**
 
-LMCache 是面向 LLM 推理的 KV 缓存管理层：将 KV cache 从临时状态变为可持久存储、跨 serving 引擎复用的缓存，提供分层卸载（CPU 内存/本地盘/远端后端）、非前缀 KV 复用（CacheBlend）、PD 分离与 KV 传输（NVLink/RDMA/TCP）、可插拔存储与 SERDE 接口，以及生产级缓存可观测性指标。以独立守护进程方式运行，与推理引擎解耦，已加入 PyTorch 基金会，pip 安装，Apache 2.0 许可。
+LMCache 是面向 LLM 推理的 KV 缓存管理层，将 KV 缓存持久化存储、跨服务引擎复用、监控并转换。它以独立守护进程运行，与推理引擎解耦，支持 GPU 显存向 CPU 内存、本地磁盘与远程后端的分层卸载，支持非前缀 KV 复用（CacheBlend）、PD 分离传输（NIXL/NVLink/RDMA/TCP）及可插拔压缩与序列化接口。通过 pip 安装，Apache 2.0 许可，已加入 PyTorch 基金会。
 
 ## 筛选速览
 
@@ -20,21 +20,21 @@ LMCache 是面向 LLM 推理的 KV 缓存管理层：将 KV cache 从临时状�
 
 ## 能力要点
 
-- 引擎独立的守护进程部署，KV cache 不与推理引擎共命运
-- 分层存储卸载：CPU 内存、本地 SSD、Redis/Valkey、Mooncake、S3 兼容对象存储等后端
-- 非前缀 KV 复用（CacheBlend 选择性重算恢复质量）
-- PD 分离与跨节点 KV 传输（NVLink/RDMA/TCP/NIXL）
+- 引擎独立的守护进程部署，避免与推理引擎共命运
+- 跨 CPU 内存/本地磁盘/远程后端（Redis、S3、Mooncake 等）的分层 KV 缓存卸载
+- 非前缀 KV 复用与 CacheBlend 选择性重算
+- KV 缓存可观测性指标与可插拔 SERDE/存储传输接口
 
 ## 适用场景
 
-- 长上下文、多轮对话与 RAG 场景降低 TTFT 和重复 prefill 计算
-- 跨多个 serving 引擎实例复用 KV cache
-- 生产环境监控 KV 缓存命中与生命周期指标
-- 研究 KV 压缩与序列化的可插拔实验平台
+- 长上下文多轮对话与 RAG 场景下降低 TTFT
+- 多服务引擎间复用已缓存的 KV 数据
+- PD 分离部署中跨节点传输 KV 缓存
+- 生产环境监控 KV 缓存命中率与使用情况
 
 ## 场景标签
 
- · 领域:LLM 基础设施/推理加速
+`推理引擎` · 领域:训练与推理
 
 ## 证据(README 行号)
 
@@ -56,4 +56,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-16 · 置信度 high · 依据 README sha `53699b02093c` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-30 · 置信度 high · 依据 README sha `6f83fdbaa636` · [字段定义](../../DATASET.md)*

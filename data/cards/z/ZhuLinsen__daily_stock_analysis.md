@@ -2,9 +2,9 @@
 
 ⭐ 78,946 · Python · MIT · 推送 2026-12-28 · [GitHub](https://github.com/ZhuLinsen/daily_stock_analysis) · [官网](https://dsa.zhulinsen.tech) · 个人维护 · 中文 README
 
-**面向个人投资者的 LLM 多市场股票每日分析推送系统**
+**给个人投资者的多市场股票 LLM 日报分析推送系统**
 
-基于 LLM 的自选股分析系统：聚合 A股/港股/美股/日韩台澳股及 ETF 的行情、K 线、技术指标、新闻与公告数据，生成含评分、买卖点位、风险警报的决策报告，并推送至企业微信/飞书/Telegram/Discord/Slack/邮箱。支持 GitHub Actions 零成本定时运行、本地/Docker 部署、Web 工作台（手动分析、回测、持仓管理）与多轮对话式策略问股（20 种内置策略），还可作为 Codex/Claude Code 的 Agent 插件及只读 MCP 接入。README 注明仅供学习研究，不构成投资建议。
+基于 LLM 的 A股/港股/美股/日股/韩股/台股/澳股自选股分析系统：聚合多源行情（AkShare/Tushare/YFinance 等）与新闻搜索（SerpAPI/Tavily 等），生成含结论、评分、买卖点位与风险警报的决策仪表盘，定时推送到企业微信/飞书/Telegram/Discord/Slack/邮箱。默认内置免费行情源可零配置运行，GitHub Actions 部署无需服务器；另提供 Web 工作台、Agent 策略问股（20 种内置策略）、桌面客户端与只读 MCP。README 声明仅供学习研究，不构成投资建议。
 
 ## 筛选速览
 
@@ -26,17 +26,16 @@
 
 ## 能力要点
 
-- 覆盖 7 个股票市场与 ETF 的多源数据聚合（AkShare/Baostock/YFinance 免费源可零配置运行）
-- 每日自动生成决策仪表盘并推送 6 类通知渠道
-- GitHub Actions 零成本定时运行，工作日 18:00（北京时间）默认调度
-- agent-agnostic 插件入口，支持 Codex/Claude Code 安装与 MCP 接入
+- GitHub Actions 定时运行，零成本无需服务器
+- 覆盖 7 个市场与 ETF 的行情、K 线、技术指标与新闻聚合
+- Agent 策略问股：20 种内置策略、多轮追问，覆盖 Web/Bot/API
+- 可作为 Codex/Claude Code 插件安装，并提供只读 MCP
 
 ## 适用场景
 
-- 每日自动分析自选股并推送到企业微信/飞书
-- 用 Web 工作台做多轮策略问股和回测
-- 在 GitHub Actions 上零成本跑定时股票分析
-- 把股票分析能力作为 Agent 插件接入 Codex/Claude Code
+- 每个工作日自动分析自选股并推送决策摘要到群聊或邮箱
+- 在 Web 工作台用自然语言按策略问股
+- 无服务器条件下零成本定时运行股票分析
 
 ## 场景标签
 
@@ -46,7 +45,7 @@
 
 > L18: > 🤖 基于 AI 大模型的 A股/港股/美股/日股/韩股/台股/澳股自选股智能分析系统，每日自动分析并推送「决策仪表盘」到企业微信/飞书/Telegram/Discord/Slack/邮箱
 > L42: |AI 决策报告|核心结论、评分、趋势、买卖点位、风险警报、催化因素、操作检查清单|
-> L45: |Agent 策略问股|多轮追问，支持均线、缠论、波浪、趋势、量化因子、热点、事件、成长、预期等 20 种内置策略，覆盖 Web/Bot/API|
+> L55: |AI 模型|Modelflare、x6.ai、Gemini、OpenAI 兼容、DeepSeek、通义千问、Claude、Ollama 本地模型等|
 
 ## 星数曲线
 
@@ -62,4 +61,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-15 · 置信度 high · 依据 README sha `98a3c76bcbfa` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-30 · 置信度 high · 依据 README sha `4d223db98b84` · [字段定义](../../DATASET.md)*

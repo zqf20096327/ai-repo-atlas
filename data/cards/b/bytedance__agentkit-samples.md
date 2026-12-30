@@ -2,9 +2,9 @@
 
 ⭐ 513 · Python · Apache-2.0 · 推送 2026-12-29 · [GitHub](https://github.com/bytedance/agentkit-samples) · 组织维护 · 中文 README
 
-**火山引擎 AgentKit 平台的 Agent 示例与教程合集**
+**火山引擎 AgentKit 平台的 Agent 示例与教程集**
 
-火山引擎 AgentKit 平台的官方示例库，提供从入门到进阶的 Agent 示例与教程，覆盖多智能体协作、RAG（VikingDB）、记忆管理、A2A 通信、MCP 集成、沙箱文件与代码执行、实时语音等场景，共 20 余个完整用例。面向使用 AgentKit 平台与 VeADK 的开发者。前置要求 Python 3.10+、veadk-python 与 agentkit-sdk-python，Docker 可选用于本地容器构建。
+字节跳动/火山引擎维护的 AgentKit 代码工坊，为该企业级 AI Agent 开发平台提供从入门到进阶的示例与教程，覆盖基础对话智能体、多智能体协作、RAG、记忆管理、MCP/A2A 集成、沙箱操作、实时语音等 20 余个完整用例。要求 Python 3.10+，依赖 veadk-python 与 agentkit-sdk-python，Docker 可选用于本地容器构建；Runtime 兼容 LangChain、LangGraph、Strands、Google ADK 等框架，并提供 agentkit migrate 迁移入口。Apache 2.0 许可。
 
 ## 筛选速览
 
@@ -20,17 +20,16 @@
 
 ## 能力要点
 
-- 20 余个完整 Agent 用例，含多智能体、RAG、记忆、语音、沙箱等场景
-- AgentKit Runtime 兼容 LangChain、LangGraph、Strands、Google ADK 等框架
-- 提供 agentkit migrate 迁移命令，将既有 Python/Workflow 项目转为可部署 veadk 项目
-- 另含 AI 编程助手、客服、旅行规划等业务场景样例
+- 20+ 个覆盖基础到进阶的 Agent 完整示例（多智能体、RAG、记忆、MCP、A2A、沙箱）
+- Runtime 兼容 LangChain、LangGraph、Strands、Google ADK，agentkit migrate 可生成部署入口
+- 包含混合云部署、企业技能中心等企业场景用例
+- 提供旅行规划、客户服务、电商营销视频等具体业务案例
 
 ## 适用场景
 
-- 快速上手火山引擎 AgentKit 平台的开发流程
-- 参考多智能体协作与 A2A 通信的实现样例
-- 基于 VikingDB 搭建文档知识库问答与记忆管理
-- 将已有智能体项目迁移到 AgentKit Runtime 部署
+- 快速上手火山引擎 AgentKit 平台开发智能体应用
+- 参考多智能体协作、RAG、记忆管理示例搭建业务智能体
+- 将现有 LangChain/LangGraph 项目迁移到 AgentKit Runtime
 
 ## 场景标签
 
@@ -40,6 +39,7 @@
 
 > L5: AgentKit 是火山引擎推出的企业级 AI Agent 开发平台，为开发者提供完整的 Agent 构建、部署和运维解决方案。平台通过标准化的开发工具链和云原生基础设施，显著降低复杂智能体应用的开发部署门槛。
 > L7: 本代码库包含了一系列示例和教程，帮助您理解、实现和集成 AgentKit 的各项功能到您的应用中。
+> L59: AgentKit Runtime 原生支持主流智能体框架，已兼容 LangChain、LangGraph、Strands、Google ADK，以及基于 Bedrock AgentCore Runtime 构建的项目。无需重写现有
 
 ## 星数曲线
 
@@ -55,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-17 · 置信度 high · 依据 README sha `d24239cfc63b` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-30 · 置信度 high · 依据 README sha `9a2fd52aeeac` · [字段定义](../../DATASET.md)*

@@ -2,9 +2,9 @@
 
 ⭐ 2,933 · Python · NOASSERTION · 推送 2026-12-29 · [GitHub](https://github.com/jgravelle/jcodemunch-mcp) · [官网](https://jcodemunch.com/) · 个人维护
 
-**为 AI agent 提供符号级代码检索的本地 MCP 服务器**
+**MCP 服务器：按符号检索代码，减少 agent 的 token 消耗**
 
-基于 tree-sitter AST 解析的 MCP 服务器：对代码库建一次本地索引，存储符号签名、类型、限定名与字节偏移等元数据，agent 通过 search_symbols、get_symbol_source、get_blast_radius 等工具按符号获取精确代码片段而非整个文件。README 提供 token 节省基准（对照 grep-and-read）、生产 A/B 测试数据与多客户端配置方法；个人使用免费，商用需购买许可。
+jCodeMunch 是一个 MCP 服务器，用 tree-sitter 解析代码库并建立本地符号索引（签名、类型、字节偏移等），agent 通过 search_symbols、get_symbol_source、get_call_hierarchy、get_blast_radius 等工具按符号精确取回代码而非整文件读取。本地运行、无需 API key 与账号。README 提供 token 消耗基准（tiktoken cl100k_base 计数）与 A/B 测试报告，支持 uv/uvx 安装及多客户端配置写入。非商业使用免费，商业需购买许可。
 
 ## 筛选速览
 
@@ -20,21 +20,20 @@
 
 ## 能力要点
 
-- tree-sitter AST 解析，按符号检索精确代码实现（字节级精度）
-- get_blast_radius/find_importers 等结构化查询工具
-- 本地索引运行，无需 API key 与账号
-- 默认六工具入口，支持自适应工具分层
+- tree-sitter AST 解析，本地符号索引，按符号取回源码
+- get_blast_radius/find_importers 等结构化查询
+- init 自动写入各客户端配置，支持 uv tool install/uvx
+- 默认六工具前置门面，可查看实际暴露的工具集
 
 ## 适用场景
 
-- 让 coding agent 按函数/类检索代码而不读整个文件
-- 评估改动某符号会影响哪些文件（blast radius）
-- 在 context window 有限的 agent 会话中降低 token 消耗
-- 为未克隆的框架安装预构建 starter pack 查询符号
+- 让 AI 编码助手只读取需要的函数而非整个文件
+- 改动前查询某符号的调用层级与影响范围
+- 为未克隆的框架用 starter pack 查询符号结构
 
 ## 场景标签
 
- · 领域:开发者工具/AI Coding
+`编码 Agent` · 领域:编码与开发
 
 ## 证据(README 行号)
 
@@ -56,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-28 · 置信度 high · 依据 README sha `237f4dea366a` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-30 · 置信度 high · 依据 README sha `a337316a9697` · [字段定义](../../DATASET.md)*

@@ -1,10 +1,10 @@
 # 3dneweraai/3d-new-era-ai
 
-⭐ 448 · Rust · Apache-2.0 · 推送 2026-12-29 · [GitHub](https://github.com/3dneweraai/3d-new-era-ai) · [官网](https://3dneweraai.github.io/3d-new-era-ai/) · 个人维护
+⭐ 448 · Rust · Apache-2.0 · 推送 2026-12-29 · [GitHub](https://github.com/3dneweraai/3d-new-era-ai) · [官网](https://3dneweraai.github.io/3d-new-era-ai/) · 组织维护
 
-**通过对话让 AI 帮你画户型、摆家具、渲染照片的开源家装编辑器**
+**对话驱动的开源家居设计与户型编辑器，内置 MCP 服务器**
 
-用 Rust 编写的开源家装与户型编辑器，提供桌面应用、浏览器版与内嵌 MCP 服务器三种使用方式；用户通过 Claude、ChatGPT 等客户端经 MCP 协议驱动编辑器画墙、布置家具、检查采光与动线、渲染照片，也可手绘并与人或 AI 同时编辑同一项目。功能含定制家具切割清单、按建筑规范的检查、建材用量清单、水电路规划，支持 PDF/SVG/DXF/GLB/OBJ 导出、多语言与协作，可打开 Sweet Home 3D 项目。内置助手默认按量计费，也可自备 API key 或接本地模型。
+Rust 编写的家居设计与户型编辑器，支持画墙、门窗、楼梯、多层与屋顶，按真实尺寸摆放家具，定制橱柜并输出切割清单，渲染照片、平面图与漫游视频，并按建筑规范检查通行、轮椅通道与采光。通过内置 MCP 服务器接入 Claude、ChatGPT 等客户端，由 AI 代理实时绘图与布置，也可手动编辑，提供桌面安装包、浏览器版与源码构建三种途径。
 
 ## 筛选速览
 
@@ -20,27 +20,27 @@
 
 ## 能力要点
 
-- 内置 MCP 服务器（本地 7878 端口与托管地址），AI 客户端可实时驱动编辑器
-- 扫描平面图自动识别墙体，可打开 Sweet Home 3D 项目
-- 按建筑规范检查轮椅通行、厨房布局与采光并给出修改建议
-- 输出家具切割清单、建材购物清单，支持多人与插件扩展（HTTP API）
+- 内置 MCP 服务器，AI 客户端可在本地编辑器上实时绘制与布置
+- 按建筑规范检查采光、通行与轮椅通道，并给出修正建议
+- 输出 PDF/SVG/PNG/DXF/GLB/OBJ 多种格式与材料购物清单
+- 支持多人协作、HTTP API 插件及版本对比
 
 ## 适用场景
 
-- 从平面图或零开始设计住宅并在 3D 中查看效果
-- 让 AI 对话式完成画墙、布置与渲染
-- 装修前估算油漆、瓷砖、砖块等建材用量
-- 按建筑规范核查房间采光与无障碍设计
+- 从扫描的户型图生成并布置整套住宅设计
+- 让 AI 代理代为画墙、摆家具并渲染效果图
+- 定制橱柜并生成施工所需的切割清单
+- 导出 DXF 给 CAD 工具继续深化设计
 
 ## 场景标签
 
- · 领域:家装/建筑设计与 CAD 工具
+ · 领域:建筑设计/桌面工具
 
 ## 证据(README 行号)
 
-> L18: Open the editor, connect the AI you already use (Claude, ChatGPT, Gemini, Cursor, Codex
 > L142: The editor has a Model Context Protocol server inside:
 > L236: No AI app? The editor has an assistant of its own, in the panel that opens with it (the
+> L25: it happens, and any of them goes back with Ctrl+Z. You can keep drawing by hand at the same
 
 ## 星数曲线
 
@@ -56,4 +56,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-13 · 置信度 high · 依据 README sha `73e07fb5c0b2` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-30 · 置信度 high · 依据 README sha `57e4b2e3cf6f` · [字段定义](../../DATASET.md)*

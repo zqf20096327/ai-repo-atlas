@@ -2,9 +2,9 @@
 
 ⭐ 1,720 · PHP · Apache-2.0 · 推送 2026-12-29 · [GitHub](https://github.com/metadist/synaplan) · [官网](https://www.synaplan.com) · 组织维护
 
-**自托管 AI 知识问答平台：文档问答并经多渠道回复**
+**自托管 AI 知识平台：本地/云模型接自有文档与多渠道**
 
-自托管的团队 AI 平台：文档接入知识库后以本地或云端模型回答，答案标注来源文件、模型与费用；回复渠道覆盖网站挂件、WhatsApp、Telegram、邮件、Outlook 与 API，邮件/工单经人工审批后发出。支持预置 Agent 模板、MCP 的消费/提供/桥接、agent 在沙箱 sidecar 容器中运行 Python/Node 程序、Jitsi/OpenTalk 实时字幕。Docker Compose 部署，Apache-2.0 许可，提供 Kubernetes Helm charts 与服务器安装脚本。
+自托管的开源 AI 平台，将自有文档接入本地或云端模型，在网页、WhatsApp、Telegram、邮件、Outlook 与网站组件等渠道作答，回答标注来源、模型与费用，邮件和工单可设人工审批后发出。支持按任务选模型（本地 Ollama 处理敏感内容）、RAG 知识文件夹、文件云内驻留（Nextcloud/OpenCloud/Dropbox）、MCP 消费/提供/桥接、agent 在一次性安全容器 sidecar 中运行短程序、Jitsi/OpenTalk 实时字幕。Docker Compose 部署需 8 GB 内存，另提供 Helm 图表与 Linux 安装脚本，Apache-2.0 许可，可配 Stripe 按用量计费。
 
 ## 筛选速览
 
@@ -20,27 +20,26 @@
 
 ## 能力要点
 
-- 本地模型（Ollama）与云端模型按任务并行选配，答案显示费用
-- 同一助手经网站挂件、WhatsApp、Telegram、邮件、Outlook、API 回复
-- MCP 三种角色：消费外部 MCP 服务器、作为 MCP 服务器、桥接已连接服务
-- agent 程序在一次性 sidecar 容器中运行：只读根文件系统、默认无网络、非 root
+- 本地与云模型并存，按任务分配模型并显示每条回答的费用
+- 多渠道应答：网站组件、WhatsApp、Telegram、邮件、Outlook、API
+- MCP 三合一：消费外部 server、作为 MCP server 提供知识、桥接聚合
+- agent 代码在只读、默认无网络的一次性容器 sidecar 中运行
 
 ## 适用场景
 
-- 团队基于自己文档搭建带来源引用的问答助手
-- 让 WhatsApp/邮件等渠道的咨询由 AI 回复并人工审批后发出
-- 敏感数据不出内网时用本地模型处理，其他走云端模型
-- 内网/气隙环境部署多渠道 AI 服务
+- 让团队基于自有文档在网站和 WhatsApp/邮件上回答客户问题
+- 敏感内容用本地 Ollama 模型处理，不出内网
+- 将多个 MCP 服务器桥接为一个入口统一调用
+- 为 Jitsi/OpenTalk 会议生成实时字幕与会记
 
 ## 场景标签
 
-`聊天机器人` `文档问答` `RAG` · 领域:对话与助手
+`聊天机器人` `RAG` `文档问答` · 领域:对话与助手
 
 ## 证据(README 行号)
 
 > L21:  Your documents flow into Synaplan. It answers with a local or a cloud model, shows the source and the cost, waits 
-> L90: **Own the stack.** On-prem, EU cloud, Kubernetes, or fully air-gapped. No training on your data, no forced telemetr
-> L161: Symfony and Vue, MariaDB VECTOR or Qdrant, Redis, Docker. The core is the app, the database and Redis. Local AI, o
+> L114: ||Synaplan|Open WebUI|LibreChat|Dify|
 
 ## 星数曲线
 
@@ -56,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-24 · 置信度 high · 依据 README sha `b6e399765442` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-30 · 置信度 high · 依据 README sha `f7bf479de39a` · [字段定义](../../DATASET.md)*

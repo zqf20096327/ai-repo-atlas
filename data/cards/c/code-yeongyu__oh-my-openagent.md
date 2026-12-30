@@ -1,10 +1,10 @@
 # code-yeongyu/oh-my-openagent
 
-⭐ 71,672 · TypeScript · NOASSERTION · 推送 2026-12-29 · [GitHub](https://github.com/code-yeongyu/oh-my-openagent) · [官网](https://omo.dev) · 个人维护 · 中文 README
+⭐ 71,672 · TypeScript · NOASSERTION · 推送 2026-12-29 · [GitHub](https://github.com/code-yeongyu/oh-my-openagent) · [官网](https://omo.dev) · 个人维护
 
-**单命令编码 Agent 工具：用关键词调度多智能体完成开发任务**
+**终端 AI 编码 Agent：一个命令完成研究、写码、验证**
 
-OmO 提供单一 `omo` 命令的终端 Agent，用于代码编写、研究与文档生成等开发任务。核心机制包括：`ultrawork`/`mass ulw` 关键词触发任务分解为多智能体图并行执行，每个子任务可使用不同模型；以 git 仓库中的 markdown 文件存放记忆系统；`/login` 支持 Claude、ChatGPT、Kimi、GLM 订阅登录，各模型内置定制系统提示词；技能按需加载；提供 `/resume`、`omo doctor` 迁移自 OpenCode 的配置。限制：官方未与所提模型项目关联。
+OmO 提供单一 `omo` 命令，将任务（调研、演示文稿、前后端与代码）交给内置 agent 引擎完成；运行在自研的 senpi（pi 的 fork）上。关键机制包括：`ultrawork` 关键词触发先读代码库再规划验证的流程，`mass ulw` 将任务拆为多 agent 有向图并行执行并按任务路由模型；记忆系统以 markdown 文件 git 仓库存储，由低成本模型旁路提醒主 agent；支持 /thinking、/resume、/sessions 等会话控制，并提供从 OpenCode 迁移的 `omo setup` 与 `omo doctor`。安装走官方安装脚本，npm 旧包停留在 5.1.164。
 
 ## 筛选速览
 
@@ -27,16 +27,17 @@ OmO 提供单一 `omo` 命令的终端 Agent，用于代码编写、研究与文
 
 ## 能力要点
 
-- `mass ulw` 关键词将任务分解为多智能体图并行执行，各部分选用适配模型
-- 记忆系统以 git 仓库 markdown 文件存储，由低成本模型辅助主 Agent 避免重复错误
-- `/login` 支持 Claude、ChatGPT、Kimi、GLM 订阅，模型自带调优系统提示词
-- 提供 `omo setup` 从 OpenCode 迁移 provider 密钥、MCP 服务器与技能
+- `mass ulw` 将任务拆为多 agent 图，按任务路由模型并行执行
+- 记忆系统以 markdown 文件 git 仓库存储，由低成本模型旁路提醒主 agent
+- /login 支持登录 Claude、ChatGPT、Kimi、GLM 订阅，每模型配套专属系统提示词
+- 从 OpenCode/LazyCodex 迁移：omo setup 迁移密钥、MCP 服务器与技能，omo doctor 检查可用性
 
 ## 适用场景
 
-- 在终端用自然语言描述任务让 Agent 规划并编写代码
-- 把复杂任务拆成多个子智能体并行执行并逐步校验
-- 从 OpenCode/LazyCodex 迁移已有 provider 配置与技能
+- 在项目目录用自然语言描述任务，让 agent 读码、规划并实现
+- 多源深度研究并产出报告或演示文稿
+- 不愿手工做的大型代码迁移拆给并行 agent 图
+- 复用已有 Claude/ChatGPT/Kimi/GLM 订阅驱动编码 agent
 
 ## 场景标签
 
@@ -61,4 +62,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-02 · 置信度 high · 依据 README sha `cd71df9fac93` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-30 · 置信度 low · 依据 README sha `f4ff6e54cf76` · [字段定义](../../DATASET.md)*

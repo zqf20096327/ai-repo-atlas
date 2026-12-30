@@ -1,10 +1,10 @@
 # lumtekvn/lumreels
 
-⭐ 1,054 · JavaScript · MIT · 推送 2026-12-28 · [GitHub](https://github.com/lumtekvn/lumreels) · [官网](https://reels.lumtek.net) · 组织维护 · 中文 README
+⭐ 1,054 · JavaScript · MIT · 推送 2026-12-28 · [GitHub](https://github.com/lumtekvn/lumreels) · [官网](https://reels.lumtek.net) · 组织维护
 
-**面向内容创作者的文生竖版视频工具：AI 编码场景渲染 MP4**
+**为内容创作者将文字生成 160+ 风格的 9:16 竖版视频**
 
-输入一段文字并选择 160+ 种风格之一，AI 为内容编写全新的 HTML/SVG/WebGL 动画场景，渲染为带音乐和英文/越南语配音的 9:16（或 16:9、4:3、3:4）MP4。音乐与音效在本机合成，配音由本地 Kokoro/VieNeu 模型生成，edge-tts 仅作回退；场景生成可用 Anthropic key、Claude Code 或本地模型（Ollama/LM Studio）。另支持剪自己拍的素材（beta，Whisper large-v3 转写）、4 小时内长视频切条、B-roll 建议，并提供 MCP server、CLI 与 REST 接口供 AI agent 调用。发布到 TikTok/YouTube 等经由合作方 Zernio（含联盟链接）。
+本地运行的文字转视频工具：AI 依据风格描述用 HTML/SVG/WebGL 为每段内容编写新场景，自检预览帧后渲染带音乐与英文/越南语配音的 MP4（默认 9:16，支持 16:9 等比例）。音乐与音效本地合成，语音由本地 Kokoro/VieNeu 模型生成。提供 MCP server、CLI 与 REST 接口供 AI agent 调用，另有自拍素材剪辑、长视频切条、B-roll 推荐等 beta 功能。发布到 TikTok/YouTube 等通过合作方 Zernio 进行，README 披露含联盟链接。
 
 ## 筛选速览
 
@@ -20,25 +20,26 @@
 
 ## 能力要点
 
-- AI 为每条内容编写全新 HTML/SVG/WebGL 场景并自检预览帧
-- 音乐、音效本地合成，英文/越南语配音本地模型生成
-- MCP server、CLI、REST 三种接口供 AI agent 调用
-- 长视频（最长 4 小时）转写后由 AI 挑选并评分切条
+- AI 为每段内容编写全新 HTML/SVG/WebGL 场景并自检预览帧
+- 音乐/音效本地合成，英语（Kokoro）与越南语（VieNeu）语音本地生成
+- 提供 MCP server、CLI 与 REST 三种接口，支持批量多风格渲染
+- 支持自拍素材剪辑、最长 4 小时长视频切条与 B-roll 建议
 
 ## 适用场景
 
-- 把文章或想法一键变成带配音的竖版短视频
-- 把播客或直播录像切成可独立观看的 reels
-- 为自己的口播素材自动剪辑、加字幕与动效
+- 把文字内容快速做成带配音的竖版短视频
+- 把播客或直播录像切成独立成篇的 reels
+- 为越南卖家生成商品图转短视频
 
 ## 场景标签
 
-`视频生成` `语音合成` `语音识别` · 领域:内容生成
+`视频生成` `语音合成` · 领域:内容生成
 
 ## 证据(README 行号)
 
+> L1: LumReels: type your content, pick a style, AI codes the scene and renders a 9:16 video
 > L12:  LumReels turns a piece of text into a video in one of 160+ styles: the AI codes a brand-new animated scene for you
-> L22: - **Local AI models if you want them.** Ollama or LM Studio can write the scenes instead of a paid API, alongside C
+> L45: No stock footage and no drag-and-drop templates. The AI reads a written description of the style and **codes a bran
 > L53: |🤖 **Built for AI agents**|MCP server, CLI and REST. Claude, Codex or any agent can create a video, submit a scene,
 
 ## 星数曲线
@@ -55,4 +56,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-23 · 置信度 mid · 依据 README sha `2b010db5ce65` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-30 · 置信度 mid · 依据 README sha `797892547834` · [字段定义](../../DATASET.md)*

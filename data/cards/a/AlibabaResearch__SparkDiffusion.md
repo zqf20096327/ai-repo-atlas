@@ -2,9 +2,9 @@
 
 ⭐ 582 · Python · Apache-2.0 · 推送 2026-12-29 · [GitHub](https://github.com/AlibabaResearch/SparkDiffusion) · [官网](https://sparkdiffusion.github.io/) · 组织维护 · 中文 README
 
-**视频与流式音视频生成的加速框架，供开发者加速 DiT 推理**
+**视频与流式音视频生成加速框架，含训练蒸馏与推理算子**
 
-包含两部分：SparkDiffusion 针对 Wan 2.1/2.2 视频 DiT 模型，组合 RoLa 稀疏低秩注意力、CrossDistill 少步蒸馏与自研算子，提供稀疏微调、蒸馏与 T2V/I2V 推理的端到端流程；SparkStreamer 在 MiniMax-H3 33B 基座上做分块自回归的视频+立体声音频流式生成，可作为 vLLM-Omni 插件部署。权重发布于 Hugging Face；运行需 Linux、CUDA GPU、Python 3.10+ 与 Triton/flash-attn；从源码 git clone 安装，无 Docker 方式。H3 适配器遵循 MiniMax H3 Community License 且基座需另行获取。
+面向 DiT 视频生成模型的加速框架，组合 RoLa 稀疏低秩注意力、CrossDistill 少步蒸馏与自研算子，针对 Wan 2.1/2.2 提供 T2V/I2V 的稀疏微调、蒸馏与推理完整流程，并发布加速后的 Hugging Face 权重。sparkstreamer/ 部分将同类方法扩展到 MiniMax-H3 33B 基座的块因果音视频流式生成，经 vLLM-Omni 插件服务化。运行需 Linux、CUDA GPU、Python 3.10+、Triton 与 flash-attn；训练需外部 SLA 检出。
 
 ## 筛选速览
 
@@ -20,27 +20,27 @@
 
 ## 能力要点
 
-- RoLa 稀疏注意力 + CrossDistill 少步蒸馏 + 自研算子的联合加速
-- 支持 Wan 2.1/2.2 的 T2V 与 I2V，密集/稀疏/蒸馏权重可用同一推理封装对比
-- SparkStreamer 分块因果生成带立体声的视频，可从单张 32 GB GPU 起服务
-- 可插拔稀疏注意力注册表，自定义注意力变体无需改动核心代码
+- RoLa 稀疏低秩注意力同时用于训练与推理
+- CrossDistill 少步蒸馏与自研无依赖推理算子（sparkdiffusion/ops/）
+- 支持 Wan 2.1/2.2 的 T2V/I2V，密集/稀疏/蒸馏权重经同一推理封装比较
+- SparkStreamer 经 vLLM-Omni 插件提供流式音视频解码与 KV offload
 
 ## 适用场景
 
-- 加速 Wan 2.1/2.2 视频扩散模型的推理生成
-- 在消费级 GPU 上分块流式生成带音频的长视频
-- 对视频 DiT 模型做稀疏微调与少步蒸馏训练
+- 加速 Wan 2.1/2.2 视频生成的推理与部署
+- 对视频扩散模型做稀疏注意力微调与少步蒸馏
+- 在消费级 GPU 上运行流式音视频生成（RTX 5090）
 - 通过 ComfyUI 节点在图形工作流中调用推理
 
 ## 场景标签
 
-`视频生成` `多模态` `微调` `推理引擎` · 领域:内容生成
+`视频生成` `微调` `推理引擎` · 领域:内容生成
 
 ## 证据(README 行号)
 
-> L21: **SparkDiffusion** is a video-generation acceleration framework for Diffusion
-> L25: The framework targets the Wan 2.1 and Wan 2.2 video diffusion models and provides
-> L92:  exactly at inference, and a vLLM-Omni serving path from one 32 GB GPU (with the released packed
+> L22: **SparkDiffusion** is a video-generation acceleration framework for Diffusion
+> L26: The framework targets the Wan 2.1 and Wan 2.2 video diffusion models and provides
+> L32: **SparkStreamer** (`sparkstreamer/`) extends the same ideas to
 
 ## 星数曲线
 
@@ -56,4 +56,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-23 · 置信度 high · 依据 README sha `d09e6535bc64` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-30 · 置信度 high · 依据 README sha `970ac5ac1622` · [字段定义](../../DATASET.md)*

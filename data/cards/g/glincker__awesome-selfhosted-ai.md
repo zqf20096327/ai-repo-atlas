@@ -1,10 +1,10 @@
 # glincker/awesome-selfhosted-ai
 
-⭐ 359 · JavaScript · CC0-1.0 · 推送 2026-12-28 · [GitHub](https://github.com/glincker/awesome-selfhosted-ai) · [官网](https://github.com/glincker/awesome-selfhosted-ai/blob/main/LIVE.md) · 个人维护
+⭐ 359 · JavaScript · CC0-1.0 · 推送 2026-12-28 · [GitHub](https://github.com/glincker/awesome-selfhosted-ai) · [官网](https://github.com/glincker/awesome-selfhosted-ai/blob/main/LIVE.md) · 组织维护
 
-**可自托管的开源 AI 项目精选清单（331 个，每周体检）**
+**自托管开源 AI 项目清单：331 个可自部署的本地 AI 工具**
 
-按类别组织的自托管开源 AI 项目目录，覆盖本地 LLM、聊天界面、Agent、MCP 服务器、RAG、语音与图像生成等 331 个项目。每周通过 GitHub API 对每个条目做健康检查，已归档、删除或超过一年无活动的项目自动移入 UNMAINTAINED.md，以保持清单不过期。收录条目附带简短功能描述，接受社区 PR 提交新项目。
+由 GLINR Studios 维护的 awesome 类清单，收录 331 个可在自有硬件或服务器上运行的开源 AI 项目，按 Agent 与自动化、聊天界面、编码助手、文档 AI 与 OCR、微调训练、家庭个人 AI 等类别组织。每周通过 GitHub API 检查所有条目，已归档、删除或超过一年无动静的项目自动移入 UNMAINTAINED.md，并展示活跃状态、Star 数与最近提交的健康表。
 
 ## 筛选速览
 
@@ -20,16 +20,16 @@
 
 ## 能力要点
 
-- 331 个项目覆盖本地 LLM、Agent、MCP、RAG、语音与图像生成等类别
-- 每周 GitHub API 健康检查，失效项目自动移入 UNMAINTAINED.md
-- 提供活跃/星标/维护状态等统计视图
-- 接受社区 PR 提交新项目
+- 331 个项目覆盖本地 LLM、聊天界面、Agent、MCP 服务器、RAG、语音与图像生成
+- 每周自动健康检查，失效项目移入 UNMAINTAINED.md
+- 提供活跃状态、Star 数、最近提交等实时健康表
+- 接受社区提交新项目
 
 ## 适用场景
 
-- 自托管服务器上挑选可本地运行的开源 AI 工具
-- 为 homelab 部署查找本地 LLM 与聊天界面项目
-- 跟踪某类开源 AI 项目的维护活跃度
+- 自托管服务器上挑选可本地部署的 AI 工具
+- 寻找本地 LLM 前端或编码 Agent 时浏览备选项
+- 跟踪某类自托管 AI 项目的活跃与维护状态
 
 ## 场景标签
 
@@ -37,8 +37,8 @@
 
 ## 证据(README 行号)
 
+> L9: Open-source AI you can run on your own hardware or server.
 > L22: 331 projects across local LLMs, chat interfaces, agents, MCP servers, RAG, speech and image generation. A weekly jo
-> L7: # Awesome Self-Hosted AI
 
 ## 星数曲线
 
@@ -54,4 +54,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-23 · 置信度 mid · 依据 README sha `0538ebf71a9c` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-30 · 置信度 mid · 依据 README sha `68cd0020ef63` · [字段定义](../../DATASET.md)*

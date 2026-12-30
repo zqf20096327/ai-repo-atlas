@@ -2,9 +2,9 @@
 
 ⭐ 1,453 · Python · Apache-2.0 · 推送 2026-12-29 · [GitHub](https://github.com/NVIDIA-NeMo/labs-molt) · [官网](https://nvidia-nemo.github.io/labs-molt/) · 组织维护
 
-**面向研究者的 Hugging Face 原生 agentic RL 训练框架**
+**面向研究者的 agentic RL 训练框架：Hugging Face 原生、可扩展**
 
-NVIDIA NeMo 下的 agentic 强化学习研究框架：以 Ray 编排进程、vLLM 生成 rollout、NeMo AutoModel + FSDP2 训练单一 actor，覆盖 SFT 与 RL 两条训练路径。奖励由用户在 Env 或 ChatAgent 中以 Python 编写，支持多轮工具调用、VLM 环境与 LLM-as-judge；通过 TP/EP/CP 与 Adam CPU offload 扩展到大规模 MoE，支持同卡轮流训练（colocation）。RL 代码约 9.2K 行，推荐以 Docker 容器运行，本地安装需 CUDA 13。
+Molt 是 NVIDIA NeMo 下的 agentic 强化学习研究框架，RL 路径约 9.2K 行。以 Ray 编排进程、vLLM 生成 rollout、NeMo AutoModel+FSDP2 训练单一 actor；模型保持 HF 布局的普通 PyTorch 模块，同一 checkpoint 目录同时供 vLLM 与训练器使用。支持 Env/ChatAgent 的 Python 奖励、多轮工具调用、VLM 环境与 LLM-as-judge。通过 TP/EP/CP 与 Adam CPU offload 扩展至 1T 级 MoE，并支持 colocated 训练以减半 GPU 需求。需 CUDA 13 环境，PyPI 包非受支持安装路径。
 
 ## 筛选速览
 
@@ -20,26 +20,27 @@ NVIDIA NeMo 下的 agentic 强化学习研究框架：以 Ray 编排进程、vLL
 
 ## 能力要点
 
-- Gymnasium 对齐的 Env.step()/ChatAgent.run() 接口，奖励为任意 Python 代码
-- Ray + vLLM + NeMo AutoModel/FSDP2 的全异步 rollout-训练流水线
-- TP/EP/CP 并行与 colocation 模式，同一入口覆盖 4B 到 753B MoE
-- 单检查点目录同时供 vLLM 与训练器使用，无需权重转换
+- Gymnasium 对齐的 agent API（Env.step()/ChatAgent.run()）覆盖 grader、多轮工具、VLM 环境
+- Ray+vLLM+AutoModel/FSDP2 的全异步运行时，rollout、训练与权重同步重叠
+- TP/EP/CP 单旗标扩展，同入口点训练 4B 至 753B+ MoE 模型
+- colocated 模式下 vLLM 与训练器共享 GPU，配合 sleep mode 零显存让出
 
 ## 适用场景
 
-- 为多轮工具调用 agent 训练做 RL/RLHF 实验
-- 在单机 4B 到多节点 753B MoE 上沿用同一套训练脚本
-- 用自写 Python 奖励函数（grader、LLM judge）做 RLVR 研究
+- 对 LLM/VLM 做多轮 agentic RL（RLHF/RLVR）训练实验
+- 在自有 Python 环境中定义奖励（grader、工具循环、LLM 评审）做策略优化
+- 从 4B 单节点实验扩展到大规模 MoE actor 的 Slurm 集群训练
+- 阅读和修改每一步梯度计算的 RL 框架源码
 
 ## 场景标签
 
-`强化学习` `微调` · 领域:训练与推理
+`强化学习` · 领域:训练与推理
 
 ## 证据(README 行号)
 
 > L3: **A Hugging Face-native, minimal, and scalable framework for agentic RL research.**
-> L38: Molt is **agentic-first**, **Hugging Face-native**, **minimal**, and **scalable**. The agent is the
 > L40: multi-turn tool loop, a VLM environment, or an LLM judge. Three components do the rest. **Ray**
+> L78: |🤖 **Agentic-first**|One Gymnasium-aligned API, `Env.step()` or `ChatAgent.run()`, covers graders, multi-turn tools
 
 ## 星数曲线
 
@@ -55,4 +56,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-19 · 置信度 mid · 依据 README sha `45f6ebbe428b` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-30 · 置信度 mid · 依据 README sha `7b1a558019a3` · [字段定义](../../DATASET.md)*

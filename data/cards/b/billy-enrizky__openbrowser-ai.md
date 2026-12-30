@@ -2,9 +2,9 @@
 
 ⭐ 465 · Python · MIT · 推送 2026-12-29 · [GitHub](https://github.com/billy-enrizky/openbrowser-ai) · [官网](https://openbrowser.me/) · 个人维护
 
-**面向开发者的 LLM 驱动浏览器自动化框架**
+**LLM 驱动的浏览器自动化框架，写代码操作网页**
 
-OpenBrowser 是一个浏览器自动化框架，结合直接 CDP 通信与 CodeAgent 架构：LLM 在持久化命名空间中编写并执行 Python 代码，自主完成网页导航、交互与信息提取。功能覆盖截图视觉理解、网络搜索、CAPTCHA 检测与人工/服务商交接、批量抓取、会话录制与导出、CLI 守护进程，并提供 MCP Server 供 Claude Desktop、Claude Code 等助手接入。支持 15 家 LLM 服务商，安装要求 Python 3.12+，通过 shell/PowerShell 脚本安装。
+基于 CDP（Chrome DevTools Protocol）与 CodeAgent 架构的浏览器自动化框架：LLM 在持久命名空间中编写 Python 代码，自主导航、交互并提取网页信息。支持 15 个 LLM 提供商、截图视觉理解、原生网页搜索、CAPTCHA 检测与移交、CLI 守护进程、批量抓取、会话录制导出为 Jupyter notebook 或爬虫代码，并提供 MCP Server 供 Claude Desktop 等助手接入。通过安装脚本部署，要求 Python 3.12+；托管云版（cookie 保存、定时任务）需加入 waitlist。
 
 ## 筛选速览
 
@@ -20,17 +20,17 @@ OpenBrowser 是一个浏览器自动化框架，结合直接 CDP 通信与 CodeA
 
 ## 能力要点
 
-- CodeAgent 架构：LLM 写 Python 代码在持久化命名空间执行
-- 直接 CDP 通信控制浏览器，支持附加到已运行的 Chrome
-- MCP Server 接入 Claude Desktop/Claude Code/Codex 等助手
-- CAPTCHA 检测与可选本地/远程求解，及求解交接机制
+- CodeAgent 架构：LLM 在持久 Jupyter 式命名空间中写 Python 代码操作浏览器
+- 直连 CDP 通信，并提供 Claude Code 插件与 8 个引导技能包
+- 本地 CAPTCHA 分类与移交，支持 2Captcha/CapSolver 或本地 Whisper 音频方案
+- 工作流录制可回放并导出为 Jupyter notebook 或 API 爬虫代码
 
 ## 适用场景
 
-- 自动抓取电商商品页面数据
-- 自动填写网页表单或预订流程
-- 为 AI 助手提供浏览器操作技能
-- 批量抓取多个 URL 并导出为爬虫代码
+- 让 LLM 自主完成网页表单填写与信息抓取
+- 批量并发抓取多个 URL，无需启动浏览器也可运行
+- 为 Claude Desktop/Claude Code 等助手提供浏览器操作 MCP 能力
+- 录制浏览器会话并导出为可复用的爬虫代码
 
 ## 场景标签
 
@@ -38,9 +38,8 @@ OpenBrowser 是一个浏览器自动化框架，结合直接 CDP 通信与 CodeA
 
 ## 证据(README 行号)
 
-> L38: OpenBrowser is a framework for intelligent browser automation. The framework combines direct CDP communication with
-> L48: - **CodeAgent Architecture** - LLM writes Python code in a persistent Jupyter-like namespace for browser automation
-> L52: - **15 LLM Providers** - OpenAI, Anthropic, Google, Groq, AWS Bedrock, Azure, Ollama, DeepSeek, Cerebras, OpenRoute
+> L44: OpenBrowser is a framework for intelligent browser automation. The framework combines direct CDP communication with
+> L58: - **15 LLM Providers** - OpenAI, Anthropic, Google, Groq, AWS Bedrock, Azure, Ollama, DeepSeek, Cerebras, OpenRoute
 
 ## 星数曲线
 
@@ -56,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-28 · 置信度 mid · 依据 README sha `58d75315ad82` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-30 · 置信度 mid · 依据 README sha `4801ef44f2e6` · [字段定义](../../DATASET.md)*

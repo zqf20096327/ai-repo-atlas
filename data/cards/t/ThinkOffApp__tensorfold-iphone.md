@@ -2,9 +2,9 @@
 
 ⭐ 470 · Swift · AGPL-3.0 · 推送 2026-12-29 · [GitHub](https://github.com/ThinkOffApp/tensorfold-iphone) · 组织维护
 
-**在 iPhone 上离线运行 Qwen4-35B 的语音文字聊天应用**
+**在 iPhone 上离线运行大模型语音/文本聊天的 iOS 应用**
 
-iOS 应用，在手机本地运行语音与文字聊天，提供五个可选模型（3.5 GB 至约 47 GB），最大支持 Qwen4-35B-A3B。推理由独立的 TensorFold Metal 引擎驱动，仅将激活的 MoE 专家从闪存流式载入内存缓存；语音链路使用 Apple 端上语音识别与合成，全程无服务器与云调用。支持图片问答、Canvas 生成网页、日历/提醒工具调用与 Gmail/Slack 桥接。仓库为 TestFlight beta 应用源码，从源码构建需 Xcode、Zig、开发者账号，且 iPhone 需 8 GB 内存与增内存权限。
+iOS 应用，在手机本地运行五个模型（最大 Qwen4-35B-A3B）实现离线语音与文本聊天，无服务器与云调用。语音链路基于 Apple 端上 SFSpeechRecognizer 与 AVSpeechSynthesizer；引擎通过 Metal 从闪存按需流式加载活跃路由专家。支持照片理解、Canvas 页面生成、日历/提醒/笔记工具及 Gmail/Drive/Slack 桥接。需 8 GB 内存 iPhone、付费开发者账号的内存提升 entitlement；Qwen4 约 47 GB 存储。应用 AGPL-3.0，引擎 Apache 2.0。
 
 ## 筛选速览
 
@@ -20,26 +20,25 @@ iOS 应用，在手机本地运行语音与文字聊天，提供五个可选模�
 
 ## 能力要点
 
-- 在 8 GB iPhone 上离线运行 Qwen4-35B-A3B（MoE 专家流式加载）
-- 端上语音识别与朗读的免提交谈流程
-- 模型文件 SHA-256 校验、可断点续传下载，或 USB 拷贝
-- 提供各机型实测 tok/s 与峰值内存数据
+- 35B MoE 模型在 8 GB iPhone 上离线运行，权重按需从闪存流式加载
+- 端上语音闭环：识别、逐句合成朗读、免提连续对话与打断
+- 模型经 SHA-256 校验的清单下载，支持断点续传与 USB 拷贝
+- 附带实测 tok/s、prefill、内存峰值等数据表
 
 ## 适用场景
 
-- 飞行模式下用手机离线语音对话
-- 在手机上读照片、生成小网页或游戏（Canvas）
-- 本地模型读取并操作 Gmail、日历、Slack（需确认）
+- 飞行模式下用语音与手机上的大模型对话
+- 在无网络环境进行本地文本问答与代码生成
+- 让本地模型读取 Gmail/Drive/Slack 中的个人内容
 
 ## 场景标签
 
-`语音 Agent` `AI 助手` · 领域:对话与助手
+`AI 助手` `语音 Agent` `代码生成` · 领域:编码与开发
 
 ## 证据(README 行号)
 
 > L7:  Offline voice and text chat on iPhone. Choose from five AI models, up to Qwen4-35B, all running on the phone
-> L77: No server and no cloud calls: the 35B language model, speech recognition, and spoken replies all run locally on you
-> L79: - **On-device voice chat (`Sources/Voice/`):** `SpeechCapture` streams microphone input through Apple's on-device `
+> L88: No server and no cloud calls: the 35B language model, speech recognition, and spoken replies all run locally on you
 
 ## 星数曲线
 
@@ -55,4 +54,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-28 · 置信度 high · 依据 README sha `227a7004390c` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-30 · 置信度 high · 依据 README sha `c5d112ade500` · [字段定义](../../DATASET.md)*

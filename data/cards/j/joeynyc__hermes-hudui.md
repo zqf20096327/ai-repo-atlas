@@ -2,9 +2,9 @@
 
 ⭐ 1,881 · Python · MIT · 推送 2026-12-28 · [GitHub](https://github.com/joeynyc/hermes-hudui) · 个人维护 · 中文 README
 
-**为 Hermes 记忆型 AI Agent 提供浏览器端监控仪表盘**
+**Hermes AI agent 的浏览器端监控仪表盘**
 
-Hermes Agent 的 Web UI 监控面板：读取 ~/.hermes/ 数据目录与 hermes CLI，以 19 个标签页展示健康诊断、记忆、技能、会话、成本、模型分析、网关路由与插件管理等；通过 WebSocket 实时更新，支持会话回放导出脱敏产物（JSON/Markdown/HTML/PNG）与可选远程发布。默认仅本机回环监听，拒绝跨站与非回环访问。需 Python 3.11+、Node.js 22.12+ 及运行中的 Hermes agent；支持中英文切换与五套主题。
+读取 Hermes agent 在 ~/.hermes/ 的持久化数据与 hermes CLI，以 19 个标签页在浏览器中展示 agent 的健康诊断、记忆、技能、会话、成本、模型用量、网关工具路由与插件状态；通过 WebSocket 实时更新。提供 Hermes Replay 功能，将 agent 运行导出为脱敏的 JSON/Markdown/HTML/PNG 分享物并带本地签名。默认仅本地回环监听，支持中英文界面与五套主题。
 
 ## 筛选速览
 
@@ -20,16 +20,16 @@ Hermes Agent 的 Web UI 监控面板：读取 ~/.hermes/ 数据目录与 hermes 
 
 ## 能力要点
 
-- 19 个标签页覆盖记忆、会话、成本、网关与插件等状态视图
-- WebSocket 实时更新，无需手动刷新
-- Replay 导出脱敏回放产物，含 Ed25519 本地签名
-- 默认 local-only，支持显式配置 LAN 绑定与来源白名单
+- 19 个标签页覆盖健康、记忆、会话、成本、模型分析与插件管理
+- Replay 导出脱敏分享物（JSON/Markdown/HTML/PNG，含 Ed25519 签名）
+- WebSocket 实时更新，默认仅本地监听并拒绝跨站请求
+- 英文/中文界面切换，五套主题与命令面板
 
 ## 适用场景
 
-- 查看运行中 Hermes agent 的记忆、会话与健康状态
-- 分析 agent 的模型用量与成本
-- 将 agent 运行记录导出为可分享的脱敏回放
+- 在浏览器中实时查看本地 Hermes agent 的记忆、会话与成本状况
+- 导出脱敏的 agent 运行回放用于 issue 或 PR 讨论
+- 检查网关托管工具的配置与路由状态
 
 ## 场景标签
 
@@ -38,8 +38,8 @@ Hermes Agent 的 Web UI 监控面板：读取 ~/.hermes/ 数据目录与 hermes 
 ## 证据(README 行号)
 
 > L3: A browser-based consciousness monitor for Hermes, the AI agent with persistent memory.
-> L30: **Verified against Hermes Agent v0.20.3** (state.db schema v26), with compatibility retained for schemas v16 and v2
 > L39: 19 tabs covering everything your agent knows about itself — executive dashboard, identity, memory, skills, sessions
+> L28: **Requirements:** Python 3.11+, Node.js 22.12+, a running Hermes agent with data in `~/.hermes/`
 
 ## 星数曲线
 
@@ -55,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-11-23 · 置信度 high · 依据 README sha `154a3d89c2a0` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-30 · 置信度 mid · 依据 README sha `17f8146c1680` · [字段定义](../../DATASET.md)*

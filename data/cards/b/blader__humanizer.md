@@ -2,9 +2,9 @@
 
 ⭐ 85,712 · MIT · 推送 2026-12-28 · [GitHub](https://github.com/blader/humanizer) · [官网](https://skills.sh/blader/humanizer) · 个人维护
 
-**给 AI agent 用的改写技能：把 AI 腔英文改得像人写的**
+**给 AI agent 用的技能：去除文本中的 AI 痕迹，改写得更像人写的**
 
-以 SKILL.md 形式分发的 agent 技能，读取用户草稿后按 26 种写作模式（源自 Wikipedia 的 AI 写作特征清单）重写英文散文，删除套话、夸饰与机器人式句式，保留事实细节；支持提供个人写作样本以匹配个人文风。可通过 npx skills 命令安装到 Claude Code、Codex、Cursor 等多种 agent，也可复制 SKILL.md 或在网页聊天中直接粘贴使用。README 声明其目标非绕过 AI 检测器，且可能在草稿外补充事实。
+以 agent skill 形式发布的文本改写工具：基于 Wikipedia「Signs of AI writing」的 26 种写作模式检查并改写英文草稿，删除套话、修整句式与格式习惯，并支持用用户自己的写作样本匹配个人文风。改写前读取全文，改写后核对引用、数字与结论保持不变。可通过 npx skills CLI、Claude Code 插件市场、Codex/Cursor 插件等多种方式安装，也可直接把 SKILL.md 提示词粘贴进聊天使用。注意：可能会添加草稿中不存在的事实，发布前需核对。
 
 ## 筛选速览
 
@@ -13,7 +13,7 @@
 | AI 角色 | `ai-native` | 本体是模型或模型工具 |
 | 许可风险 | `permissive` | MIT |
 | 部署形态 | `library` | 以包/库形式分发 |
-| 模型依赖 | locked-api |  |
+| 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |
 | 安装摩擦 | `low` | 无编译、无系统依赖或容器化 |
 | 成熟度 | — | 结构信号不足 |
@@ -26,26 +26,26 @@
 
 ## 能力要点
 
-- 基于 26 种 AI 写作特征模式（据 Wikipedia Signs of AI writing）进行改写
-- 支持粘贴个人写作样本匹配个人文风
-- 改写前读全文、改写后校验引语/数字/结论不变
-- 可安装到 Claude Code、Codex、Cursor、Gemini CLI 等多种 agent
+- 基于 26 种 AI 写作模式（源自 Wikipedia Signs of AI writing）改写文本
+- 支持粘贴个人写作样本匹配用户文风
+- 改写后核对引用、数字、结论保持完整，代码/数据/元数据不动
+- 支持 Claude Code、Codex、Cursor、Gemini CLI、Copilot 等多种 agent 安装
 
 ## 适用场景
 
-- 把 AI 生成的邮件、公告改写成自然的人类行文
-- 让 Claude Code / Cursor 直接改写文档中的英文散文
-- 用个人写作样本让通知类消息保持自己的语气
+- 发布前把 AI 生成的博客、发布说明改写成自然的人类文风
+- 用个人写作样本把消息和邮件改成自己的语气
+- 检查已有文本中的 AI 写作痕迹而不改写
 
 ## 场景标签
 
-`提示工程` `AI 写作` · 领域:Agent 开发
+`AI 写作` · 领域:内容生成
 
 ## 证据(README 行号)
 
 > L3: An agent skill that rewrites AI-sounding English prose so it reads like you wrote it.
+> L12: npx skills add blader/humanizer
 > L46: Humanizer checks 26 writing patterns drawn from Wikipedia's Signs of AI writing and edits to real drafts.
-> L82: In clients that support skill shortcuts, you can also run `/humanizer`. On files, Humanizer reads the whole file fi
 
 ## 星数曲线
 
@@ -61,4 +61,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-20 · 置信度 high · 依据 README sha `d80b429f95c1` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-30 · 置信度 high · 依据 README sha `141a0a0aa041` · [字段定义](../../DATASET.md)*

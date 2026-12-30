@@ -2,9 +2,9 @@
 
 ⭐ 13,331 · Python · MIT · 推送 2026-12-29 · [GitHub](https://github.com/CursorTouch/Windows-MCP) · 组织维护
 
-**让 AI agent 操控 Windows 的 MCP 服务器**
+**让 AI agent 操控 Windows 系统的 MCP 服务器**
 
-Windows-MCP 是一个开源 MCP 服务器，桥接 LLM 与 Windows 操作系统，向 AI agent 提供文件导航、应用控制、UI 交互、QA 测试等工具。基于 Windows UIA 与键鼠模拟实现，不依赖传统计算机视觉或微调模型，可配合任意 LLM 使用。通过 uvx 从 PyPI 运行，支持 stdio/SSE/streamable-http 传输，可注册为登录后台任务；README 给出在 Claude Desktop、Perplexity Desktop、Gemini CLI、Qwen Code、Codex、Claude Code 等客户端的配置方法。要求 Windows 10/11 与 Python 3.14+。
+一个 MCP 服务器，在 LLM 与 Windows 操作系统之间搭桥，供 AI agent 执行文件导航、应用控制、UI 交互、QA 测试等任务。不依赖传统计算机视觉或特定微调模型，可配合任意 LLM 使用，视觉能力可选。提供键盘/鼠标操作、窗口与 UI 状态捕获工具集，含面向浏览器自动化的 DOM 模式（支持 Chrome/Edge/Firefox 等）。可注册为登录后台任务，给出在 Claude Desktop、Gemini CLI、Codex 等多个客户端中的配置方式；要求 Windows 10/11 与 Python 3.14+。
 
 ## 筛选速览
 
@@ -20,16 +20,16 @@ Windows-MCP 是一个开源 MCP 服务器，桥接 LLM 与 Windows 操作系统�
 
 ## 能力要点
 
-- MCP 服务器形式，提供文件导航、应用控制、UI 交互、QA 测试等工具
-- 支持任意 LLM，可选视觉，动作延迟 0.2–0.5 秒
-- DOM 模式浏览器自动化，支持 Chrome/Edge/Firefox 等多种浏览器
-- 可通过 uvx 从 PyPI 运行，支持登录时后台启动
+- 通过 MCP 协议向 AI agent 暴露 Windows UI 自动化工具集
+- 可配合任意 LLM，不依赖视觉模型或 CV 技术
+- DOM 模式浏览器自动化，支持 Chrome/Edge/Firefox/Brave 等
+- 支持 uvx 从 PyPI 直接运行与登录时后台任务安装
 
 ## 适用场景
 
-- 让 AI agent 自动化操作 Windows 应用与界面
-- 用 LLM agent 执行 Windows 上的 QA 测试
-- 通过对话控制浏览器完成网页自动化任务
+- 让 Claude Desktop 等 MCP 客户端代为操作 Windows 应用与文件
+- 用 AI agent 做 Windows 应用的 QA 测试
+- 自动化浏览器页面操作
 
 ## 场景标签
 
@@ -38,7 +38,6 @@ Windows-MCP 是一个开源 MCP 服务器，桥接 LLM 与 Windows 操作系统�
 ## 证据(README 行号)
 
 > L24: **Windows-MCP** is a lightweight, open-source project that enables seamless integration between AI agents and the W
-> L31: - Windows-MCP is now available on PyPI (thus supports `uvx windows-mcp`)
 > L52: - **Use Any LLM (Vision Optional)**
 
 ## 星数曲线
@@ -55,4 +54,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-27 · 置信度 mid · 依据 README sha `4a1cae9593ad` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-30 · 置信度 mid · 依据 README sha `b9e8ac28c40c` · [字段定义](../../DATASET.md)*

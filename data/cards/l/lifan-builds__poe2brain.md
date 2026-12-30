@@ -2,9 +2,9 @@
 
 ⭐ 453 · Python · GPL-3.0 · 推送 2026-12-29 · [GitHub](https://github.com/lifan-builds/poe2brain) · [官网](https://poe2brain.clifan.com/) · 个人维护 · 中文 README
 
-**给 PoE2 玩家与其 AI 助手提供准确游戏数据与计算的 MCP/CLI 引擎**
+**为 AI 助手接入 PoE2 机制计算与数据的 MCP/CLI 引擎**
 
-面向 Path of Exile 2 玩家及其接入的 AI 客户端（Claude Code、Cursor 等）的情报引擎：以 Python 3.12+ 实现，暴露 64 个 MCP 工具与 148 条 CLI 命令。核心机制包括无头 LuaJIT 运行 PathOfBuilding-PoE2 做 DPS 审计、本地 SQLite+FTS5 离线数据库（921 条官方关键词弹窗、158 张机制卡、5,073 个天赋点等）、官方 trade2 定价与制作概率精确求解、带自校验的掉落过滤器编译器。零 POESESSID，采用本地 PoB2 同步与 GGG OAuth 2.1 PKCE；Windows 无需 C 编译器。
+面向 Path of Exile 2 玩家与其 AI 助手的情报引擎：通过无头 LuaJIT 运行 PathOfBuilding-PoE2 计算构筑 DPS/EHP，内置离线 SQLite+FTS5 游戏数据（机制卡、宝石、基底、天赋树）与官方 trade2 价格、制造概率求解器、战利品过滤器编译器。以 148 条 JSON CLI 命令与 64 个 MCP 工具暴露，供 Claude Code/Cursor 等客户端调用；无需 POESESSID，Windows 零编译，Python 3.12+，GPL-3.0。
 
 ## 筛选速览
 
@@ -20,26 +20,26 @@
 
 ## 能力要点
 
-- 64 个 MCP 工具 + 148 条 JSON-first CLI 命令，供 AI 客户端调用
-- 无头 LuaJIT PoB2 守护进程做可持续 Pinnacle DPS 审计与瓶颈诊断
-- 本地 SQLite+FTS5 离线数据库覆盖 PoE2 1.0 机制、宝石、基底与天赋
-- 自带的 22 题 75 项检查离线基准 PoE2Bench 可 1 秒确定性复算
+- 64 个 MCP 工具与 148 条 CLI 命令（--json 输出）
+- 无头 LuaJIT PathOfBuilding-PoE2 构筑审计与 what-if 沙盒
+- 离线 SQLite+FTS5 数据库：921 条官方关键词弹窗、158 张机制卡、中/俄/韩/日实体名
+- 战利品过滤器编译器与 Filter Doctor 校验，英文/中文语音提示
 
 ## 适用场景
 
-- 把仓库地址发给 AI 助手自动完成克隆、依赖安装与 MCP 接入
-- 用 AI 客户端查询 PoE2 机制、天赋与基底，避免 PoE1 混淆
-- 对比购买与自制的期望成本，做装备升级与套件联合验证
-- 生成并校验掉落过滤器规则与中英文语音提示
+- 让 AI 助手准确回答 PoE2 机制与构筑数值而非混入 PoE1 规则
+- 扫描 poe.ninja 梯队寻找被低估的构筑
+- 对比购买与自制的期望成本并组队升级装备
+- 生成适配实时物价的战利品过滤器
 
 ## 场景标签
 
- · 领域:游戏/数据与工具引擎
+`科研工具` · 领域:学习与行业
 
 ## 证据(README 行号)
 
 > L11:  Give Claude Code, Cursor, Antigravity, Codex, or Cherry Studio
-> L30: **`poe2brain`** replaces guesswork with a single typed Python 3.12+ engine exposing **64 MCP tools** (`poe2brain-mc
+> L34: **`poe2brain`** replaces guesswork with a single typed Python 3.12+ engine exposing **64 MCP tools** (`poe2brain-mc
 
 ## 星数曲线
 
@@ -55,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-28 · 置信度 mid · 依据 README sha `aae1463baa26` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-30 · 置信度 low · 依据 README sha `a0ce3b138e06` · [字段定义](../../DATASET.md)*

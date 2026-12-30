@@ -2,9 +2,9 @@
 
 ⭐ 2,675 · Rust · Apache-2.0 · 推送 2026-12-29 · [GitHub](https://github.com/pykeio/ort) · [官网](https://ort.pyke.io/) · 组织维护
 
-**Rust 的 ONNX Runtime 封装库：运行与训练 ONNX 模型**
+**在 Rust 中对 ONNX 模型执行硬件加速推理/训练的接口库**
 
-Rust 语言访问 ONNX Runtime 的接口库，支持对 ONNX 格式机器学习模型执行硬件加速的推理与训练，并可选用其他纯 Rust 运行时作为后端。项目基于已停止维护的 onnxruntime-rs crate，由 pykeio 团队维护，提供指南、API 参考与示例文档。README 列出 TEI、Magika、FastEmbed-rs 等多个使用该库的下游项目，覆盖嵌入、OCR、语音识别、目标检测等场景。
+`ort` 是 ONNX 格式机器学习模型在 Rust 中的接口，基于已停止维护的 `onnxruntime-rs` crate 构建，主要封装 Microsoft 的 ONNX Runtime 库，并支持其他纯 Rust 运行时。支持多种硬件加速器，可在用户设备端运行；README 声明可用于部署 PyTorch/TensorFlow/Keras/scikit-learn/PaddlePaddle 模型至设备端或数据中心。提供指南、API 参考、示例与 v1.x→v2.0 迁移文档，通过 Discord 与 GitHub Discussions 提供支持。
 
 ## 筛选速览
 
@@ -20,24 +20,26 @@ Rust 语言访问 ONNX Runtime 的接口库，支持对 ONNX 格式机器学习�
 
 ## 能力要点
 
-- 封装 Microsoft ONNX Runtime，支持硬件加速推理与训练
-- 支持其他纯 Rust ONNX 运行时作为后端
-- 可运行由 PyTorch/TensorFlow/Keras/scikit-learn/PaddlePaddle 导出的模型
+- 封装 Microsoft ONNX Runtime，另支持纯 Rust 运行时
+- 支持多种硬件加速器，可在用户设备端运行
+- 覆盖从 PyTorch/TensorFlow/Keras/scikit-learn/PaddlePaddle 导出模型的部署
+- 提供 API 参考、示例与 v2.0 迁移指南
 
 ## 适用场景
 
-- 在 Rust 应用中部署 ONNX 模型的推理或训练
-- 在设备端或数据中心运行深度学习模型
-- 为嵌入、OCR、目标检测等 Rust 工具提供推理后端
+- 在 Rust 应用中加载并运行 ONNX 格式的深度学习模型
+- 在桌面/移动等设备端部署本地推理
+- 在数据中心环境部署训练好的模型
 
 ## 场景标签
 
-`推理引擎` · 领域:训练与推理
+`推理引擎` `模型训练` · 领域:训练与推理
 
 ## 证据(README 行号)
 
 > L5: `ort` is a Rust interface for performing hardware-accelerated inference & training on machine learning models in the
 > L7: Based on the now-inactive `onnxruntime-rs` crate, `ort` is primarily a wrapper for Microsoft's ONNX Runtime library,
+> L9: `ort` with ONNX Runtime is super quick - and it supports almost any hardware accelerator you can think of. Even stil
 
 ## 星数曲线
 
@@ -53,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-10-21 · 置信度 high · 依据 README sha `5e61cf9efa51` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-30 · 置信度 high · 依据 README sha `eae730812b89` · [字段定义](../../DATASET.md)*

@@ -2,9 +2,9 @@
 
 ⭐ 579 · Rust · GPL-3.0 · 推送 2026-12-29 · [GitHub](https://github.com/DicSeek/gemlatch) · 个人维护 · 中文 README
 
-**把 Gemini 网页端接入编码 Agent 的 MCP 网关，节省主力模型额度**
+**把 Gemini 网页端变成编码子代理的 MCP 网关，节省主力代理额度**
 
-以单个 Rust 二进制提供的 MCP 网关：将 Gemini Web 开发者模式接入本地项目，使其可作为本地编码代理或作为宿主 Agent 的异步子代理运行。通过公网 HTTPS 隧道加密钥的方式供 Gemini 连接，写入操作触发 Gemini 原生允许/拒绝确认；支持最多 8 路并发 worker 与 DAG 批次、三角色工具权限矩阵、密文脱敏与沙盒回滚。要求个人 Google 账号、英文（美国）界面与公网隧道。
+以单个 Rust 二进制提供 MCP 网关，将 Gemini 网页端（开发者模式）接入本地编码流程：用户通过 ngrok/cloudflared 暴露 HTTPS 端点，在 gemini.google.com 开发者模式注册后，可在浏览器对话中让 Gemini 检查或编辑本地仓库，写入操作经 Gemini 原生 Allow/Deny 卡片确认。支持 --enable-delegate 后作为 Claude Code、Cursor、Codex、Antigravity 的异步子代理，Swarm 模式最多 8 路并发与 DAG 批处理。要求个人 Google 账号、英文(美国)界面与公网隧道。
 
 ## 筛选速览
 
@@ -20,25 +20,26 @@
 
 ## 能力要点
 
-- 单 Rust 二进制、零浏览器插件的官方 MCP 接入
-- 最多 8 路并行 worker 与 DAG 批次的 Swarm 模式
-- 沙盒化补丁与回滚、密文脱敏与恢复限制
-- 通过 install-rule 支持 Claude Code/Cursor/Codex/Antigravity 子代理委托
+- 官方 MCP 接入 Gemini 网页端开发者模式，单 Rust 二进制、无浏览器插件
+- 最多 8 路并行 worker 与 DAG 批处理的 Swarm 模式
+- 沙箱化补丁与回滚、allowlist.toml 权限矩阵与密钥脱敏
+- gemlatch doctor 一键自检与沙箱回滚机制
 
 ## 适用场景
 
-- 用 Gemini 网页端承担多文件编码任务以节省主力模型额度
-- 让 Claude Code 等宿主 Agent 把子任务异步委托给 Gemini
-- 本地仓库由 Gemini 检查与编辑并保留写操作确认
+- 用 Gemini 网页端额度分担 Claude Code/Cursor 的多文件任务
+- 让多个 Gemini worker 并行处理批量代码修改
+- 在浏览器中通过对话让 AI 检查或编辑本地仓库
 
 ## 场景标签
 
-`编码 Agent` · 领域:编码与开发
+`编码 Agent` `多智能体` `模型网关` · 领域:Agent 开发
 
 ## 证据(README 行号)
 
 > L11: Turn Gemini Web into your local coding agent — or an async subagent for **Claude Code**, **Cursor**, **Codex**, and
-> L33:  - **Subagent Delegation (optional)**: restart with `--enable-delegate`, launch Chrome with `--remote-debugging-por
+> L29:  Set your personal Google account language to **English (United States)**, enable **Gemini Apps Activity / History*
+> L40: All advanced features — **Swarm Mode** (up to 8 concurrent workers & DAG batches), **Web Lead Mode** (`v0.8.0` dual
 
 ## 星数曲线
 
@@ -54,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-28 · 置信度 high · 依据 README sha `0b8bdfed9ec8` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-30 · 置信度 high · 依据 README sha `074b8fd068e6` · [字段定义](../../DATASET.md)*

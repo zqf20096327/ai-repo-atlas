@@ -2,9 +2,9 @@
 
 ⭐ 1,506 · Go · MIT · 推送 2026-12-29 · [GitHub](https://github.com/ENTERPILOT/GoModel) · [官网](https://gomodel.enterpilot.io/?utm_source=github_desc) · 组织维护
 
-**面向 agent 的自托管 AI 网关：统一多厂商 API 接入与管理**
+**自托管 AI 网关：为 agent 统一多家模型 API 接入与管理**
 
-用 Go 编写的自托管 AI 网关，让应用与 SDK 通过同一端点接入多个 LLM 提供商；接受 OpenAI、Anthropic、Gemini 三种兼容请求格式，官方 SDK 无需改动即可使用。网关层提供按用户/团队/密钥的预算与限流、模型访问控制、精确与语义缓存、虚拟模型负载均衡、会话粘滞、故障转移与熔断、护栏、插件、MCP 聚合，以及 Prometheus/OpenTelemetry 可观测性与仪表盘。配置支持 config.yaml、.env 与仪表盘管理；另有含提示压缩、智能路由、OIDC SSO 的商业版 GoModel Pro。
+用 Go 编写的自托管 AI 网关：应用与 SDK 通过 OpenAI、Anthropic、Gemini 三种兼容端点访问多家 LLM 提供商，官方 SDK 无需改动只需改 base URL。提供按用户/密钥的预算、速率限制、模型访问控制、缓存、故障转移、会话保持、成本追踪，以及 Prometheus/OpenTelemetry 可观测性和仪表盘。含 MCP 网关聚合与插件机制；另有商业版 GoModel Pro 提供提示压缩、智能路由与 OIDC 单点登录。
 
 ## 筛选速览
 
@@ -20,26 +20,27 @@
 
 ## 能力要点
 
-- OpenAI/Anthropic/Gemini 三种兼容 API 格式，官方 SDK 直接可用
-- 按密钥的预算、限流、缓存、故障转移与模型访问控制
-- MCP 网关聚合与 Passthrough API
+- 三种兼容 API 格式（OpenAI/Anthropic/Gemini），官方 SDK 无需改动即可接入
+- 按密钥的预算、速率限制、模型访问控制与成本追踪
+- 故障转移、重试、断路器与会话保持路由
 - Prometheus 指标、OpenTelemetry 追踪与实时请求日志
 
 ## 适用场景
 
-- 为团队统一管理各 LLM 提供商的密钥、预算与用量
-- 给自建 agent 一个带故障转移和缓存的单一接入端点
-- 在网关层执行请求/响应护栏与访问控制
-- 通过仪表盘追踪 token 成本与实时请求
+- 为团队 agent 统一分配密钥、预算与模型权限
+- 多提供商间做故障转移与负载均衡
+- 追踪并分析各 agent 的 token 用量与成本
+- 把多个 MCP 服务器聚合到一个认证端点
 
 ## 场景标签
 
-`模型网关` `LLM 可观测性` · 领域:Agent 开发
+`模型网关` · 领域:Agent 开发
 
 ## 证据(README 行号)
 
 > L17:  Run coding agents like Claude Code, Codex, and T3 Code - and the agents you build yourself - through one self-host
-> L96: - OpenAI-compatible at `/v1`
+> L29: This year, enterprises use AI through agents more than through plain SDK calls - and that traffic is where the spen
+> L94: GoModel accepts requests in three compatible formats:
 
 ## 星数曲线
 
@@ -55,4 +56,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-24 · 置信度 mid · 依据 README sha `150d01abccc0` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-30 · 置信度 mid · 依据 README sha `7365b9ecefbe` · [字段定义](../../DATASET.md)*

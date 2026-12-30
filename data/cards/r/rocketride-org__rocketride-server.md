@@ -2,9 +2,9 @@
 
 ⭐ 19,772 · Python · MIT · 推送 2026-12-29 · [GitHub](https://github.com/rocketride-org/rocketride-server) · [官网](https://rocketride.ai) · 组织维护
 
-**构建、测试、部署生产级 AI Agent 的开源编排运行时平台**
+**C++ 运行时的 AI agent 编排引擎：构建、调试、部署生产级流水线**
 
-RocketRide 以 MIT 许可开源的 AI 元编排框架（meta-harness），覆盖构建、暂存、测试、发布与维护的开发全流程。核心机制：以 JSON 格式的 .pipe 文件定义 Agent 流水线，节点可连线组成单/多 Agent 工作流；引擎为独立进程，可本地、Docker 或 RocketRide Cloud 运行，通过内置 MCP 服务器接受 Claude Code、Cursor 等编码 Agent 操作，并提供 Python/TypeScript SDK、CLI 与 IDE 扩展。节点库包含模型提供方、向量数据库、OCR、NER、PII 匿名化等，可用 Python 扩展。README 说明部分 Agent 能力尚不支持引擎停止后恢复或人工暂停。
+RocketRide 是一个开源 AI meta-harness，覆盖 AI 开发生命周期的构建、暂存、测试、发布与维护。核心是 C++ 引擎进程，用户以 .pipe JSON 文件定义 agent 与流水线节点，通过 MCP 供编码 agent 调用、CLI、Python/TypeScript SDK 或 IDE 扩展（VS Code）驱动。节点库含 LLM 提供商、向量数据库、OCR、NER、PII 匿名化、分块等，Python 可扩展；内置 CrewAI、LangChain、LlamaIndex 多 agent 支持，提供可视化 Rocket Builder、token 用量与延迟观测。可自托管（Docker/源码）或用其云服务。限制：agent 尚不支持引擎停止后恢复或人工暂停；单次单模型调用无需引擎。
 
 ## 筛选速览
 
@@ -27,26 +27,28 @@ RocketRide 以 MIT 许可开源的 AI 元编排框架（meta-harness），覆盖
 
 ## 能力要点
 
-- 以可移植的 .pipe JSON 文件定义 Agent 与多 Agent 工作流，可版本控制与共享
-- 内置 MCP 服务器，编码 Agent（Claude Code/Cursor）经自然语言构建与部署流水线
-- C++ 引擎独立进程运行，支持本地、Docker 自托管或 RocketRide Cloud
-- 节点库覆盖 LLM 提供方、向量数据库、OCR、NER、PII 匿名化、分块策略，支持 Python 扩展
+- C++ 引擎运行时，支持 Docker/本地/云三种部署
+- .pipe JSON 流水线 + IDE 可视化 builder + 实时观测（token、延迟）
+- 内置 MCP server，Claude Code/Cursor 等编码 agent 可自然语言操作
+- 节点库覆盖 LLM、向量库、OCR、NER、PII 匿名化，Python 可扩展
 
 ## 适用场景
 
-- 用 .pipe 模板快速搭建带记忆与工具的 Agent 并从 Python/TS 代码调用
-- 在 IDE 可视化画布上编排多 Agent 工作流并追踪 token 用量与延迟
-- 本地模型跑文档处理流水线，对 PDF/图片做 PII 匿名化
-- 搭建对文档进行语义检索问答的 RAG 流水线（配 Qdrant）
+- 为多步骤 agent 流水线搭建可观测的生产运行时
+- 用编码 agent 通过 MCP 以自然语言构建和部署 AI 流水线
+- 文档 RAG 与 PII 匿名化等数据处理流水线
+- 团队以版本可控的 .pipe 文件协作维护 agent 工作流
 
 ## 场景标签
 
-`Agent 框架` `多智能体` `RAG` `工作流自动化` · 领域:Agent 开发
+`Agent 框架` `LLM 可观测性` `RAG` · 领域:Agent 开发
 
 ## 证据(README 行号)
 
-> L14:  RocketRide gives you one place to build, run, debug and deploy AI agents, alone or as multi-agent systems, from th
+> L5:  RocketRide is an open source AI meta-harness with an enterprise-grade runtime built on C++, for companies and pro-b
+> L14:  RocketRide gives you one place to build, run, debug and deploy AI agents from the tools you already use: your codi
 > L16:  Under the hood, RocketRide is an open source meta-harness spanning the full AI Development Lifecycle (AIDLC): buil
+> L64: |**Agents, MCP, CLI and SDKs**|`agent_rocketride` (experimental) plans, calls tools and calls other agents. Your co
 
 ## 星数曲线
 
@@ -62,4 +64,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-23 · 置信度 high · 依据 README sha `56439fba2fc3` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-30 · 置信度 high · 依据 README sha `1706f61cb5dc` · [字段定义](../../DATASET.md)*

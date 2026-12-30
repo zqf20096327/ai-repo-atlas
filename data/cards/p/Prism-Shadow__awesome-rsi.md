@@ -2,9 +2,9 @@
 
 ⭐ 759 · JavaScript · 推送 2026-12-28 · [GitHub](https://github.com/Prism-Shadow/awesome-rsi) · [官网](https://prism-shadow.github.io/awesome-rsi/) · 组织维护
 
-**递归自我改进（RSI）领域的论文与基准索引**
+**递归自我改进（RSI）领域的论文与基准索引清单**
 
-围绕递归自我改进（RSI）主题的论文集合：收录 175 篇方法论文、34 篇基准论文与 3 个系统，按「改进的工件」维度（模型参数、harness 代码、上下文、记忆、技能等）组织，并按发表时间排序、标注发表 venue。附带九维分类法综述、图文入门指南（中英文）、论文树状地图与引文图谱，另有配套网站提供多维筛选浏览。
+Awesome RSI 收录递归自我改进（Recursive Self-Improvement）相关的基准、方法与系统论文，按 RSI artifact（模型参数、Harness 代码、上下文、记忆、技能等）与 RSI mode 两个维度组织列表，共收录 176 篇方法论文、34 篇基准论文与 3 个系统。附有配套综述论文、九维分类法、图文入门指南（英/中）、引用关系图及提供筛选功能的配套网站，帮助研究者按维度检索相关工作。
 
 ## 筛选速览
 
@@ -20,25 +20,25 @@
 
 ## 能力要点
 
-- 175 篇方法论文、34 篇基准论文、3 个系统的结构化清单
-- 按 RSI artifact（模型参数/harness/上下文/记忆/技能）多维度组织
-- 提供中英文图文入门指南与论文树状地图、引文图谱
-- 配套网站支持多维度过滤与组合筛选
+- 收录 176 篇方法论文、34 篇基准论文与 3 个系统
+- 按 RSI artifact（模型参数/Harness 代码/上下文/记忆/技能）组织分类
+- 提供引用关系图与九维分类法
+- 配套网站支持多维度筛选检索
 
 ## 适用场景
 
-- 查找递归自我改进方向可借鉴的方法论文
-- 调研 RSI 基准与评测协议设计
-- 浏览论文之间的引文关系寻找研究切入点
+- 查找递归自我改进方向的相关论文与基准
+- 为构建自进化 agent 方法寻找可借鉴的工作
+- 浏览 RSI 领域论文间的引用关系
 
 ## 场景标签
 
-`精选清单` `教程课程` · 领域:学习与行业
+`精选清单` `编码 Agent` · 领域:编码与开发
 
 ## 证据(README 行号)
 
 > L29: Awesome RSI collects **benchmarks, methods, and systems for Recursive Self-Improvement**. We follow the loop: an ag
-> L31: **175 method papers · 34 benchmark papers · 3 systems**
+> L31: **176 method papers · 34 benchmark papers · 3 systems**
 
 ## 星数曲线
 
@@ -54,4 +54,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-24 · 置信度 high · 依据 README sha `b01b7757be3f` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-30 · 置信度 high · 依据 README sha `b367fb6b2866` · [字段定义](../../DATASET.md)*

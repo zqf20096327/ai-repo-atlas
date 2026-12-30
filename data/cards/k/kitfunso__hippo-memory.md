@@ -2,9 +2,9 @@
 
 ⭐ 811 · TypeScript · MIT · 推送 2026-12-29 · [GitHub](https://github.com/kitfunso/hippo-memory) · [官网](https://hippo-memory.com) · 个人维护
 
-**为多个编码 agent 提供仓库内共享记忆存储的工具**
+**为多个编码 agent 提供共享的本地记忆存储库**
 
-Hippo 把你纠正某个编码 agent 的经验写入仓库内的 SQLite 存储（附 markdown 镜像），其他 agent 读取同一存储，避免更换 agent 后重复纠错。捕获经会话结束 hook 与词模式匹配完成，默认路径存储记忆不需模型调用；召回支持关键词与本地 Transformers.js 嵌入的语义检索。依赖 Node.js 22.16+、零运行时依赖，通过 npm 全局安装，hippo init 完成项目初始化，hippo doctor 检查安装。README 提供预注册基准测试数据。
+在项目仓库内维护一个记忆存储（SQLite 加 markdown 镜像），把你在某个编码 agent 中纠正过的规则保存下来，其他 agent 在新会话中读取同一存储，规则在首条提示前加载。默认路径零 LLM 调用保存记忆；通过 hooks、插件或 MCP server 接入约 15 种编码工具；提供召回、弱化、取代、合并（sleep）、仪表盘等 CLI 命令。需 Node.js 22.16+，本地嵌入器约 480 MB，可选 API 嵌入器。
 
 ## 筛选速览
 
@@ -13,23 +13,23 @@ Hippo 把你纠正某个编码 agent 的经验写入仓库内的 SQLite 存储�
 | AI 角色 | `ai-ecosystem` | LLM/agent 周边工具 |
 | 许可风险 | `permissive` | MIT |
 | 部署形态 | `library` | 以包/库形式分发 |
-| 模型依赖 | locked-api |  |
+| 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |
 | 安装摩擦 | `low` | 无编译、无系统依赖或容器化 |
 | 成熟度 | — | 结构信号不足 |
 
 ## 能力要点
 
-- 一个存储被 Claude Code、Codex、Cursor、Gemini CLI 等多个 agent 读取
-- 默认存储路径零模型调用，markdown 镜像可 grep、提交与评审
-- 本地嵌入检索（可选 --no-embeddings 跳过），API 嵌入器为 opt-in
-- 提供 dashboard、sleep 合并、supersede 替换与 import 导入既有 agent 笔记
+- 多 agent 共读一个仓库内存储（SQLite + markdown 镜像可提交评审）
+- 默认路径零模型调用保存记忆；可选本地 Transformers.js 嵌入器按语义召回
+- MCP server 暴露 13 个记忆工具，支持任意 MCP 客户端
+- 自带 bench 数据对比内置记忆与手写规则的重复错误率
 
 ## 适用场景
 
-- 在 Claude Code 中纠正过的错误，换到 Cursor/Codex 后不再重复
-- 团队把 markdown 记忆提交进仓库，在 PR 中评审规则
-- 通过 dashboard 审查、固定或遗忘各项目的记忆
+- 在 Claude Code、Codex、Cursor 等工具间切换时保留已纠正的经验
+- 团队将 markdown 记忆提交到 pull request 共同评审规则
+- 用 `hippo outcome --bad` 弱化错误记忆、`supersede` 更新过时事实
 
 ## 场景标签
 
@@ -37,9 +37,9 @@ Hippo 把你纠正某个编码 agent 的经验写入仓库内的 SQLite 存储�
 
 ## 证据(README 行号)
 
-> L5: Inspired by the human hippocampus, hippo saves what you teach one coding agent in your repo, and your other agents r
-> L28: Storage:       SQLite with markdown mirrors you can read and commit
-> L187: |Any MCP client|`hippo mcp`, 13 tools|
+> L27: Works with:    Claude Code, Codex, Cursor, GitHub Copilot, Gemini CLI, Pi, OpenClaw, OpenCode,
+> L64: ### MCP server for Claude Code, Codex and Cursor
+> L105: |**Capture**|Rules and errors from each session, found by word patterns.|`SessionEnd` hook|
 
 ## 星数曲线
 
@@ -55,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-27 · 置信度 high · 依据 README sha `dfd61ba6da3b` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-30 · 置信度 high · 依据 README sha `ca1a76061732` · [字段定义](../../DATASET.md)*

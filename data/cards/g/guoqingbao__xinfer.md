@@ -2,9 +2,9 @@
 
 ⭐ 366 · Rust · MIT · 推送 2026-12-29 · [GitHub](https://github.com/guoqingbao/xinfer) · [官网](http://guoqingbao.github.io/xinfer/) · 个人维护 · 中文 README
 
-**纯 Rust 实现的 LLM 推理运行时，免 Python/PyTorch 依赖**
+**纯 Rust 实现的 LLM 推理服务器：无 Python 运行时即可本地部署**
 
-以纯 Rust 编写的 LLM 推理运行时，支持 CUDA（Linux/Windows）与 Metal（macOS）后端，提供 OpenAI/Anthropic 兼容 API、Chat UI、Agent 工作区、MCP 工具调用与结构化输出。内置 Flash Attention、连续批处理、前缀缓存、KV 缓存压缩（TurboQuant 2–4 bit）、投机解码（MTP/DFlash2）、MoE 专家卸载、多节点张量并行与 Prefill-Decode 分离。支持 Safetensors/GGUF/ISQ 量化格式，附代码示例覆盖从 HuggingFace 模型 ID 或本地路径加载运行。
+xInfer 是一个以 Rust 编写的 LLM 推理引擎与服务器，提供 OpenAI/Anthropic 兼容 API、Chat UI、编码 agent 工作区与服务器监控。核心机制包括 Flash Attention/FlashInfer/CUDA Graphs、连续批处理、prefix caching、TurboQuant 2–4 bit KV cache 压缩、MTP 与 DFlash2 投机解码、MoE expert offloading、ISQ 在线量化，支持 CUDA 与 Metal 后端。安装方式为安装脚本、npm 包、Python 包（PyO3）或 Cargo/Docker 源码构建；GPU 推理依赖 NVIDIA 驱动（CUDA 13）与 Visual C++ 运行库（Windows）。
 
 ## 筛选速览
 
@@ -20,26 +20,27 @@
 
 ## 能力要点
 
-- 纯 Rust 后端，无 Python/PyTorch 依赖，提供可选 PyO3 绑定
-- TurboQuant KV 缓存压缩（2–4 bit），支持 30B+ 模型跑在 24/32 GB 消费级 GPU
-- 支持多节点张量并行、PD 分离、MoE 专家卸载与投机解码
-- 提供 OpenAI/Anthropic 兼容 API 与内置 Chat/Agent UI
+- 纯 Rust 后端，运行不依赖 PyTorch 与 Python 运行时
+- TurboQuant 2–4 bit KV cache 压缩，扩展上下文长度
+- 支持 CUDA（Linux/Windows）与 Metal（macOS）后端
+- OpenAI/Anthropic 兼容 API 与 MCP 工具调用
 
 ## 适用场景
 
-- 在消费级 GPU 上本地运行 30B+ 大模型并延长上下文
-- 为应用提供 OpenAI/Anthropic 兼容的推理 API 服务
-- 跨多台机器分发大规模模型推理
-- 在 V100 等旧款 GPU 上以软件 FP4 方式运行新模型
+- 在没有 Python 环境的服务器上部署 LLM 推理服务
+- 在 24/32 GB 消费级 GPU 上运行 30B+ MoE 模型
+- 为编码 agent 提供本地推理 API 与工作区
+- 在 Apple Silicon 上做本地模型推理测试
 
 ## 场景标签
 
-`推理引擎` · 领域:训练与推理
+`推理引擎` `模型量化` · 领域:训练与推理
 
 ## 证据(README 行号)
 
 > L2:  Blazing-fast LLM inference in pure Rust. No PyTorch. No Python runtime. Just fast, portable, production-ready infer
 > L13: |**🏭**|Production-ready|OpenAI/Anthropic-compatible APIs, coding agent, chat and server monitoring, MCP tool callin
+> L223: The inference API binds to `0.0.0.0:8000` by default in all server modes. With `--agent`, Chat UI uses port 8001 a
 
 ## 星数曲线
 
@@ -55,4 +56,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-27 · 置信度 low · 依据 README sha `f134be9d1bd9` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-30 · 置信度 high · 依据 README sha `5508c9e2dda1` · [字段定义](../../DATASET.md)*

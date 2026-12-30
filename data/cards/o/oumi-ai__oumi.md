@@ -2,9 +2,9 @@
 
 ⭐ 9,457 · Python · Apache-2.0 · 推送 2026-12-29 · [GitHub](https://github.com/oumi-ai/oumi) · [官网](https://oumi.ai) · 组织维护
 
-**开源 LLM 全生命周期平台：微调、评估、部署一站完成**
+**开源基础模型全生命周期平台：微调、评测、部署**
 
-Oumi 是一个开源平台，覆盖基础模型从数据准备、训练微调（SFT/LoRA/QLoRA/DPO/GRPO）到评估与部署的完整流程；支持工具调用的 agentic 模型训练、可执行工具环境与基于 verl 的 GRPO 强化学习，以及数据合成与 LLM-as-a-Judge。可从笔记本运行到云端集群（AWS/Azure/GCP/Lambda/Slurm），通过 oumi CLI、Python API 与 oumi-mcp MCP 服务器使用。README 标注当前为 beta，处于活跃开发中。
+Oumi 是一个开源平台，覆盖基础模型的数据准备、训练、评估与部署流程。支持 SFT/LoRA/QLoRA/DPO/GRPO 等训练技术，可训练工具调用型 agent 模型（可执行工具环境 + verl GRPO 强化学习）；通过 vLLM/SGLang 引擎推理服务，或经 `oumi deploy` 部署到专用端点；提供基准评测与多准则 rubric 评审。提供 CLI、Python API 与 oumi-mcp 服务器，可通过 oumi launch 在 AWS/Azure/GCP/Lambda/Modal/Slurm 等平台远程运行任务。README 注明项目处于 beta 阶段。
 
 ## 筛选速览
 
@@ -20,17 +20,17 @@ Oumi 是一个开源平台，覆盖基础模型从数据准备、训练微调（
 
 ## 能力要点
 
-- 支持 SFT/LoRA/QLoRA/DPO/GRPO 等微调方法，模型规模 10M 至 400B+ 参数
-- agentic 模型训练：tool-calling SFT、可执行工具环境与 verl GRPO 强化学习
-- 支持文本与多模态模型（Llama、Gemma、Qwen、DeepSeek 等）
-- 提供 oumi deploy 端点部署与 oumi-mcp MCP 服务器
+- 训练/微调 10M 到 400B+ 参数模型（SFT、LoRA、QLoRA、DPO、GRPO）
+- 工具调用 SFT/DPO、可执行工具环境与基于 verl 的 GRPO 强化学习
+- CLI 覆盖 train/evaluate/infer/launch/deploy 全流程
+- 云平台远程任务启动（AWS/Azure/GCP/Lambda/Modal/Slurm）
 
 ## 适用场景
 
-- 为自有任务微调开源 LLM/VLM 并评估效果
-- 训练带工具调用能力的 agentic 模型
-- 在云平台批量启动和监控远程训练任务
-- 用 LLM-as-a-Judge 过滤和合成训练数据
+- 微调 Llama/Qwen/Gemma 等开源模型并生成可复现实验配置
+- 训练会调用工具的 agent 模型并用 GRPO 做强化学习
+- 用 LLM-as-a-Judge 合成与筛选训练数据
+- 在集群或云平台上启动和监控远程训练任务
 
 ## 场景标签
 
@@ -38,9 +38,9 @@ Oumi 是一个开源平台，覆盖基础模型从数据准备、训练微调（
 
 ## 证据(README 行号)
 
-> L62: Oumi is a fully open-source platform that streamlines the entire lifecycle of foundation models - from data prepara
-> L66: - 🚀 Train and fine-tune models from 10M to 400B+ parameters using state-of-the-art techniques (SFT, LoRA, QLoRA, DP
-> L153: **Note:** Oumi is in <ins>beta</ins> and under active development. The core features are stable, but some advanced
+> L65: Oumi is a fully open-source platform that streamlines the entire lifecycle of foundation models - from data prepara
+> L73: - ⚡️ Serve models efficiently with popular inference engines (vLLM, SGLang), or deploy to dedicated endpoints with 
+> L156: **Note:** Oumi is in <ins>beta</ins> and under active development. The core features are stable, but some advanced
 
 ## 星数曲线
 
@@ -56,4 +56,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-11-22 · 置信度 high · 依据 README sha `66eae6627228` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-30 · 置信度 high · 依据 README sha `2e1ba5d325c7` · [字段定义](../../DATASET.md)*

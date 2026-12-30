@@ -4,7 +4,7 @@
 
 **自托管 AI 语言学习平台：AI 导师、语音对话与间隔复习**
 
-以 Next.js 前端 + FastAPI 后端的单体仓库实现的语言学习平台，自带 A1–C2 结构化课程、自适应分级测验与 4–16 周学习计划。核心 AI 功能包括语音/文本导师 Lingu、AI 生成课程内容、50 个语音情景角色扮演、发音练习，以及 SM-2 闪卡与间隔复习。支持 20 种学习语言，LLM 可选 Ollama 本地运行或 OpenAI/Anthropic/DeepSeek 云端；TTS/STT 支持本地或云服务。部署走 Docker Compose，默认本地语音服务需 NVIDIA GPU。AGPL-3.0 开源，另有商业许可与托管云服务。
+FreeLingo 是开源语言学习平台，含 A1–C2 结构化课程、自适应分级测验、AI 生成课程内容、语音/文本 AI 导师 Lingu、SM-2 间隔复习卡片、50 个语音情景演练与学习游戏。Next.js 前端 + FastAPI 后端，经 Docker Compose 部署；LLM 支持 Ollama/OpenAI/Anthropic/DeepSeek，语音支持本地或云端 TTS/STT。自托管版为 AGPL-3.0，另提供云端托管服务与企业商业许可。
 
 ## 筛选速览
 
@@ -20,25 +20,26 @@
 
 ## 能力要点
 
-- AI 导师 Lingu 支持文本与语音对话，含用户可控记忆
-- SM-2 闪卡与间隔复习，附 XP/连续打卡等进度追踪
-- LLM 支持 Ollama 本地或 OpenAI/Anthropic/DeepSeek
-- 20 种语言的 A1–C2 课程与分级测验
+- 自适应分级测验与 4/8/12/16 周学习计划生成
+- 文本与语音 AI 导师 Lingu，含用户可控记忆
+- SM-2 间隔复习卡片与 50 个语音情景角色扮演
+- 20 种学习语言，各含 A1–C2 课程与分级测试
 
 ## 适用场景
 
-- 在家自托管一套私人语言学习平台
-- 不用云 API、用本地 Ollama 学习外语
-- 企业内部私有化部署语言培训工具
+- 自托管搭建个人语言学习平台
+- 用本地 Ollama 驱动离线 AI 导师对话练习
+- 按 CEFR 课程体系系统学习并跟踪进度
+- 团队/机构私有化部署语言培训环境
 
 ## 场景标签
 
-`聊天机器人` · 领域:对话与助手
+`语音 Agent` · 领域:对话与助手
 
 ## 证据(README 行号)
 
 > L18: FreeLingo is an open-source language learning platform with a structured A1–C2 curriculum and an AI
-> L100: The monorepo combines a **Next.js frontend** and a **FastAPI backend**, deployed with Docker Compose.
+> L27: 3. **Practise with Lingu.** Use text and voice tutoring with user-controlled memories. Completed
 > L132: - **LLM:** Ollama, OpenAI, Anthropic, or DeepSeek
 
 ## 星数曲线
@@ -55,4 +56,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-26 · 置信度 high · 依据 README sha `9cfc51827c4d` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-30 · 置信度 high · 依据 README sha `dc9e13f66569` · [字段定义](../../DATASET.md)*

@@ -2,9 +2,9 @@
 
 ⭐ 18,514 · Python · AGPL-3.0 · 推送 2026-12-29 · [GitHub](https://github.com/xming521/WeClone) · [官网](https://weclone.love) · 个人维护 · 中文 README
 
-**从聊天记录构建个人生活画像与 AI 分身的个人工具**
+**用聊天记录构建个人 AI 分身的开源基础设施**
 
-从 Telegram、WhatsApp 等聊天记录提取个人生活画像，按工作、家庭、健康等领域组织，每条事实可溯源、可审阅编辑，通过 MCP 或记忆导出供 Claude Code、Codex 等个人助手读取。保留原微调流程：make-dataset 构建训练数据（Microsoft Presidio 过滤个人信息）、LoRA 微调默认 Qwen2.5-7B-Instruct、启动 OpenAI 兼容 API，经 AstrBot/LangBot 部署到聊天平台。本地加密存储，每条事实带隐私级别。画像提取提示词目前为中文，英文聊天未测试。
+提供两条构建 AI 分身的路径：一是 WeClone Harness，通过 Codex 订阅或任意 OpenAI 兼容 API，从生活画像、说话风格、记忆与聊天记录生成回复，无需训练与 GPU；二是用 LoRA 在聊天记录上微调开源模型（默认 Qwen2.5-7B-Instruct，约 16GB 显存）。内置交互式生活画像（每条事实可溯源、可编辑）、179 项说话风格分析、MCP 接口供 Claude Code 等助手读取画像，默认加密本地存储并按隐私级别控制事实导出。经 AstrBot/LangBot 接入 Telegram、Discord、Slack、飞书等平台。
 
 ## 筛选速览
 
@@ -27,26 +27,27 @@
 
 ## 能力要点
 
-- 按领域组织的生活画像，事实逐条溯源与审阅
-- 通过 MCP 或记忆导出供个人助手使用，可控制领域与隐私级别
-- 10 类 179 项说话风格特征分析
-- 可选 LoRA 微调克隆，训练数据过滤个人信息
+- WeClone Harness：API 驱动的分身，无需训练或 GPU
+- 生活画像按领域与主题组织，每条事实可溯源并逐条审阅
+- 179 项说话风格特征分析（词汇、句法、语气、情感等十类）
+- 通过 MCP 向个人助手开放画像，支持按领域与隐私级别授权
 
 ## 适用场景
 
-- 把个人聊天记录整理成可审阅、可分享的生活画像
-- 让 Claude Code 等助手通过 MCP 读取自己的长期记忆
-- 用微调后的模型在 Telegram 等平台部署个人分身
+- 用我的聊天记录打造一个说话像我自己的 AI 分身
+- 让 Claude Code 等 AI 助手读取我的个人画像与记忆
+- 把微调后的分身部署到 Telegram 等聊天平台
+- 不训练模型、只用 API 就快速试出分身回复效果
 
 ## 场景标签
 
-`Agent 记忆` `AI 助手` `微调` `聊天机器人` · 领域:Agent 开发
+`AI 助手` `聊天机器人` `微调` · 领域:对话与助手
 
 ## 证据(README 行号)
 
-> L22: WeClone distills your identity, goals, preferences and current situation from your digital life into a life portrai
-> L32: - 🎭 **Your own AI clone**: fine-tune an LLM on your chat history for AI that feels more human. Deploy it to Telegra
-> L34: - 🧠 **Connect personal assistants**: Claude Code, Codex, dots, Muse, Grok Bot and other personal assistants use you
+> L23: **WeClone provides open-source infrastructure for building AI twins.** Use your chat history to fine-tune a languag
+> L33: - 🤖 **WeClone Harness**: an API-driven AI clone that needs no training or GPU. Using a Codex plan or any OpenAI-com
+> L36: - 🧠 **Connect personal assistants**: Claude Code, Codex, dots, Muse, Grok Bot and other personal assistants use you
 
 ## 星数曲线
 
@@ -62,4 +63,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-12 · 置信度 high · 依据 README sha `819543651065` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-30 · 置信度 high · 依据 README sha `fa1b1594ee83` · [字段定义](../../DATASET.md)*

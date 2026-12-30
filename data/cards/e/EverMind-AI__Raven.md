@@ -2,15 +2,15 @@
 
 ⭐ 6,512 · Python · Apache-2.0 · 推送 2026-12-29 · [GitHub](https://github.com/EverMind-AI/Raven) · [官网](https://raven.evermind.ai) · 组织维护 · 中文 README
 
-**多智能体编排与自进化框架：组织内置及第三方 agent 协作完成任务**
+**多智能体编排系统：生成 DAG 协调专门 agent 完成复杂任务**
 
-Raven 定位为多智能体编排系统（Host Agent），生成 DAG 并协调多个专用 agent 执行复杂任务。内置四个 agent（Research/Code/Design/Oncall）覆盖研究、编码、视觉设计与无人值守自动化；运行时将 agent 循环拆分为 Memory/Planning/Capability/Action 四个模块，由 Curator 迭代改写并通过验证后安装。支持通过 ACP、CLI 或 OpenAI 兼容 API 接入 17 个第三方 agent 预设；依赖 EverOS 跨会话保持记忆与上下文。安装脚本与 Docker 路径均需 Git。
+Raven 定位为多智能体编排的宿主（Host Agent），将任务拆解为 DAG 并调度内置 agent（Raven-Research/Code/Design/Oncall）覆盖研究、编码、视觉设计与无人值守工作流。支持通过 ACP、CLI 或 OpenAI 兼容 API 接入 17 种第三方 agent，并经 Mira 路由发现预设。内置 EverOS 跨会话保持记忆与上下文；运行时自进化由独立工具 Raven Evolver 驱动，其 Curator 组件处于实验阶段，随仓库而非安装包分发。提供 install.sh/PowerShell 安装脚本与 Docker Compose 部署方式。
 
 ## 筛选速览
 
 | 维度 | 判定 | 备注 |
 |---|---|---|
-| AI 角色 | `ai-ecosystem` | LLM/agent 周边工具 |
+| AI 角色 | `ai-native` | 本体是模型或模型工具 |
 | 许可风险 | `permissive` | Apache-2.0 |
 | 部署形态 | `self-host` | docker 或自建部署 |
 | 模型依赖 | — | README 未给出锁定关系 |
@@ -20,24 +20,25 @@ Raven 定位为多智能体编排系统（Host Agent），生成 DAG 并协调�
 
 ## 能力要点
 
-- 生成 DAG 并编排多个专用 agent 的多智能体工作流
-- 运行时自进化：Curator 改写四个策略模块，变更经验证后安装
-- 接入 17 个第三方 agent（ACP/CLI/OpenAI 兼容 API）
-- 提供多智能体编排基准与各 agent 的领域基准评测
+- 生成 DAG 编排多个专门 agent，内置四个开箱即用的 agent
+- 通过 ACP、CLI、OpenAI 兼容 API 接入 17 种第三方 agent 预设
+- 运行时自进化：Memory/Planning/Capability/Action 四模块可被 Curator 重写
+- EverOS 跨会话携带记忆与上下文
 
 ## 适用场景
 
-- 让多个专用 agent 按共享工作流协作完成复杂项目
-- 自动化实验、优化与持续监控的无人值守流程
-- 在一个界面统一接入和调度多个第三方 agent
+- 让 agent 团队从需求简报执行到交付完整项目成果
+- 复杂问题的自主深度研究与结构化报告产出
+- 数小时或整夜的无人值守实验与监控自动化
 
 ## 场景标签
 
-`多智能体` `模型评测` · 领域:Agent 开发
+`多智能体` `Agent 框架` · 领域:Agent 开发
 
 ## 证据(README 行号)
 
 > L23:  One Surface, All Agents: Raven generates DAGs and orchestrates multiple specialized agents for complex tasks.
+> L27: **Built-in Agents: Raven-Research**, **Raven-Code**, **Raven-Design**, and **Raven-Oncall** support research, codin
 > L153: Raven can connect to and orchestrate agents via ACP, CLI, or OpenAI-compatible APIs, with presets for 17 **third-p
 
 ## 星数曲线
@@ -54,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-12 · 置信度 high · 依据 README sha `9bd14718670c` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-30 · 置信度 mid · 依据 README sha `bd31f8b35f19` · [字段定义](../../DATASET.md)*

@@ -2,9 +2,9 @@
 
 ⭐ 668 · Python · Apache-2.0 · 推送 2026-12-29 · [GitHub](https://github.com/datagallery-ai/dataagent) · [官网](https://datagallery-ai.github.io/dataagent/) · 组织维护 · 中文 README
 
-**企业数据分析 AI agent 工作台：自然语言提问并保留执行痕迹**
+**企业数据分析 AI Agent 工作台：自然语言提问并留存结果**
 
-开源数据分析 AI 工作台，将数据源、知识、工具与 agent 运行时整合到一个可治理的工作区。用户以自然语言提问，agent 调用配置的工具分析输入（本地文件目录、NL2SQL 数据库、外部语义服务），生成的文件、会话结果与模型/工具调用日志和 trace 均保留在会话中，可恢复会话继续追问。支持自托管部署、服务器端按工具配置多模型。提供 Web 工作台与终端 TUI 两种界面，并可通过 REST、AG-UI、A2A 集成到自有应用。
+自托管的 AI 数据分析工作台，将数据源、知识、工具与 Agent 运行时整合到统一的可治理工作区。用户以自然语言提问，Agent 调用已配置的工具分析输入，生成的文件、结果与执行轨迹保存在会话中，可恢复会话继续追问。提供 Web 工作台与 Ink 终端 TUI 两种界面，均连接同一服务器；集成侧提供 REST、AG-UI、A2A 及插件与 MCP 扩展。需 Git、Node.js 22.12+ 与 uv，从源码部署，通过 OpenAI 兼容接口配置模型。
 
 ## 筛选速览
 
@@ -20,27 +20,27 @@
 
 ## 能力要点
 
-- 自托管部署，服务器配置中可为默认模型与各工具分别配置模型
-- NL2SQL 数据库问答与本地文件目录分析
-- 会话可恢复，保留生成文件与模型/工具调用日志 trace
-- Web 工作台、终端 TUI 双界面，REST/AG-UI/A2A 集成接口
+- 自托管部署，服务器配置中可设置默认模型与各工具独立模型
+- NL2SQL 数据库问答、本地目录文件分析、外部语义服务接入
+- 会话可恢复，输出文件与日志轨迹可查看模型和工具调用
+- Web 与 TUI 双界面，REST/AG-UI/A2A 供应用集成
 
 ## 适用场景
 
-- 用自然语言分析本地数据文件并留存输出
-- 对数据库提问做 NL2SQL 交互式分析
-- 通过 trace 审计模型的工具与调用过程
-- 将数据分析 agent 集成进自有应用
+- 用自然语言分析本地文件并取回生成的结果文件
+- 对数据库提问做 NL2SQL 分析
+- 通过 SSH 在终端中使用 TUI 执行数据分析
+- 把数据分析 Agent 集成进自己的应用
 
 ## 场景标签
 
-`数据分析` `Agent 框架` `AI 助手` · 领域:Agent 开发
+`数据分析` · 领域:效率与自动化
 
 ## 证据(README 行号)
 
 > L3:  An enterprise-grade data agent
 > L27: - **Self-hosted deployment and multi-model support.** Run DataAgent on your own machine or server. Configure the de
-> L50: 2. **Run the analysis.** The agent uses the available tools to analyze inputs and saves generated files in the sess
+> L51: 2. **Run the analysis.** The agent uses the available tools to analyze inputs and saves generated files in the sess
 
 ## 星数曲线
 
@@ -56,4 +56,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-26 · 置信度 high · 依据 README sha `5b2305444817` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-30 · 置信度 high · 依据 README sha `33fcfb7cd189` · [字段定义](../../DATASET.md)*

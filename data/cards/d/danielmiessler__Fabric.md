@@ -2,21 +2,21 @@
 
 ⭐ 45,047 · Go · MIT · 推送 2026-12-29 · [GitHub](https://github.com/danielmiessler/Fabric) · [官网](https://danielmiessler.com/p/fabric-origin-story) · 个人维护
 
-**为命令行用户组织和复用 AI 提示词（Patterns）的开源框架**
+**用众包提示词组织 AI 能力的命令行框架**
 
-Fabric 以提示词（Patterns）为基本单元，按真实任务组织众包提示词集合，用户可在自己惯用的工具中调用，也可通过 Fabric 自带的命令行界面直接使用。核心机制包括：多供应商接入（README 更新日志列出 71+ 个 provider）、REST API 服务器、模式工作流（YAML/JSON 链式组合）、网页搜索标志、YouTube 转录、语音转文字，以及 10 种语言的界面本地化。安装提供一键脚本、预编译二进制、Homebrew/AUR/Winget/Scoop 包管理器、Go 源码安装和 Docker 镜像。定位是解决 AI 功能集成进个人工作流的问题（README 自述 'integration problem'）。
+开源框架，将 AI 提示词（Patterns）按现实任务组织，供用户在不同工具中收集、管理与复用；命令行为主要界面，另提供 REST API、终端 UI 与 Web 界面。用户输入文本/YouTube 链接/PDF 等内容，经选定 pattern 调用后端模型获得摘要、改写、评分等输出。支持数十家模型提供商与 OpenAI 兼容后端、多种独立 web 搜索开关、10 种语言本地化，通过安装脚本、二进制包、go install 与 Docker 分发。
 
 ## 筛选速览
 
 | 维度 | 判定 | 备注 |
 |---|---|---|
-| AI 角色 | `ai-ecosystem` | LLM/agent 周边工具 |
+| AI 角色 | `ai-native` | 本体是模型或模型工具 |
 | 许可风险 | `permissive` | MIT |
 | 部署形态 | `self-host` | docker 或自建部署 |
 | 模型依赖 | local-ok | 支持本地模型 |
 | 硬件要求 | — | 无带数字的原话,不猜 |
 | 安装摩擦 | `low` | 无编译、无系统依赖或容器化 |
-| 成熟度 | `idea` | |
+| 成熟度 | — | 结构信号不足 |
 
 ## 动量与使用信号
 
@@ -27,21 +27,21 @@ Fabric 以提示词（Patterns）为基本单元，按真实任务组织众包�
 
 ## 能力要点
 
-- 按任务组织的众包提示词（Patterns）集合，支持自定义 Pattern
-- 接入大量 AI 供应商与本地运行时（llama.cpp、Ollama、Apple Foundation Models 等）
-- REST API 服务器与 Swagger 文档、工作流链式组合、代码块提取
-- 多语言本地化（含中文）与 ARM 平台二进制
+- 按任务组织的众包提示词库（Patterns），支持版本管理与自定义 pattern
+- CLI/REST API/终端 UI/Web 多种界面，输出可流式展示
+- 支持 OpenAI、Anthropic、Ollama、llama.cpp 等大量提供商与本地运行时
+- 提供 13 个独立 web 搜索开关与 YouTube 转录/播放列表处理
 
 ## 适用场景
 
-- 在终端里用统一的 CLI 调用不同 AI 供应商执行总结、写作、评分等任务
-- 收集和管理自己常用的高质量提示词并在多个工具间复用
-- 提取 YouTube 视频与播客的重点内容
-- 把长文档、论文转成摘要或可读说明
+- 在命令行中对任意文本套用 pattern 生成摘要或改写
+- 提取 YouTube 视频和播客中最有意思的片段
+- 把自己的常用提示词集中管理并在各工具间复用
+- 总结晦涩的学术论文
 
 ## 场景标签
 
-`提示工程` `AI 助手` · 领域:Agent 开发
+`提示工程` · 领域:Agent 开发
 
 ## 证据(README 行号)
 
@@ -63,4 +63,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-27 · 置信度 mid · 依据 README sha `c90d63113a13` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-30 · 置信度 mid · 依据 README sha `651e32fe17d1` · [字段定义](../../DATASET.md)*

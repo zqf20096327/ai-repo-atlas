@@ -2,9 +2,9 @@
 
 ⭐ 10,561 · Python · MIT · 推送 2026-12-29 · [GitHub](https://github.com/droidrun/mobilerun) · [官网](https://mobilerun.ai/framework) · 组织维护
 
-**给 AI agent 一部手机：Android/iOS 自动化框架**
+**给开发者用 Python/CLI/MCP 让 AI agent 控制 Android/iOS 手机**
 
-开源移动自动化框架，通过 Python SDK、CLI 或 MCP 服务器控制本地与云端的 Android 和 iOS 设备。支持自然语言目标驱动的 phone-use agent（本地 mobilerun-agents 插件与托管 agent 两种），也可不经 LLM 直接脚本化点击输入，或将录制操作保存为宏回放。云手机提供号码、邮箱、代理与凭据保管，可批量组建设备集群；云资源按额度计费。安装为 pip 包，需 Python 3.11–3.13。
+开源移动自动化框架：通过统一设备 API 控制本地与云端 Android/iOS 设备，支持点击、输入、滚动、截图、读取屏幕标签等操作。AI agent 接收自然语言目标后自行决定点击与输入；同一 API 也可脱离 LLM 直接脚本化操作，或将成功运行录制成宏并无 LLM 回放。提供 MCP server 供 Claude Code、Codex、Cursor 等客户端接入云端手机，云端手机可绑定电话号码、邮箱与代理 IP。安装需 Python 3.11–3.13，云端资源按额度计费。
 
 ## 筛选速览
 
@@ -20,27 +20,27 @@
 
 ## 能力要点
 
-- MCP 服务器接入 Claude Code/Codex/Cursor 等客户端控制手机
-- 本地与托管两种 agent 任务模式，支持自然语言目标
-- 宏回放与录制功能无需 LLM 与 token
-- 云手机带号码/邮箱/代理/凭据保管，可扩展为设备集群
+- 自然语言驱动的 phone use agent：打开应用、读屏、决定点击与输入
+- MCP server 支持 Claude Code、Codex、Cursor、OpenCode、ChatGPT 接入手机
+- 宏录制与回放无需 LLM 与 token
+- 云手机可绑定号码、邮箱接收验证码及地区代理 IP
 
 ## 适用场景
 
-- 让 AI agent 在真机或模拟器上完成应用内操作流程
-- 无 API 的应用数据采集与自动化测试
-- 批量运行基准测试并获取任务轨迹
-- 用 Python 脚本直接控制手机点击与输入
+- 无 API 的 App 端到端测试与流程自动化
+- 让 AI agent 代为完成注册、数据采集等手机操作
+- 跨多台云手机批量执行同一工作流
+- 通过聊天客户端远程控制 Android/iOS 设备
 
 ## 场景标签
 
-`GUI 自动化` `Agent 框架` `模型评测` · 领域:Agent 开发
+`Agent 框架` `GUI 自动化` · 领域:Agent 开发
 
 ## 证据(README 行号)
 
+> L5:  An open source mobile agent framework for local and cloud phones.
 > L31: Mobilerun is an open source framework for controlling real Android phones and iPhones, locally or in the cloud, bui
 > L49: ## MCP server for Android and iOS
-> L67: Add `--project` to install for one project only. The server runs phones in Mobilerun Cloud; phone and AI usage uses
 
 ## 星数曲线
 
@@ -56,4 +56,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-14 · 置信度 high · 依据 README sha `9fc7c92a7001` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-30 · 置信度 high · 依据 README sha `835460c8d300` · [字段定义](../../DATASET.md)*

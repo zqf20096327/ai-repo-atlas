@@ -2,9 +2,9 @@
 
 ⭐ 513 · Python · NOASSERTION · 推送 2026-12-29 · [GitHub](https://github.com/EpicStaff/EpicStaff) · [官网](https://www.epicstaff.com/) · 组织维护
 
-**自托管可视化 AI agent 流程编排平台，供运营团队拥有流程**
+**给运营团队自托管的 AI Agent 流程编排平台**
 
-基于 Django 后端的节点式可视化 AI agent 编排平台，部署模式为自托管、source-available。工程师通过 MCP 与 Python 接入内部系统，运营团队在可视化画布上查看、编辑、审计 agent 流程；内置状态持久化、会话账本、沙箱执行、按 agent 权限控制。RAG 依赖内置向量库，记忆存储于 PostgreSQL（pgvector）与 Redis。安装需 Git 与 Docker Desktop，脚本一键部署；许可证为 PolyForm Perimeter License 1.0.0。
+基于 Django 后端的节点式可视化 Agent 编排平台，自托管、源码可用。工程师通过 MCP 与 Python 接入内部系统，运营团队在可视化编辑器中查看、编辑、审批流程；提供会话记录、沙箱执行、按 Agent 的权限控制等治理机制。功能涵盖 RAG（内置向量库、Naive Vector Search/GraphRAG）、自定义 Python 工具、节点内代码执行、Webhook 触发、人工审批节点、双层持久记忆（PostgreSQL+pgvector 与 Redis）、语音交互与图像生成。许可为 PolyForm Perimeter License 1.0.0。
 
 ## 筛选速览
 
@@ -20,26 +20,26 @@
 
 ## 能力要点
 
-- 节点式可视化编辑器，流程对运营团队可读可改
-- LLM 与 Embedder 可切换 OpenAI、Anthropic 或本地自定义模型
-- RAG 支持文档上传与 Naive Vector Search / GraphRAG 索引策略
-- 双层 agent 记忆（短期窗口 + 长期状态），存于 PostgreSQL/pgvector 与 Redis
+- 节点式可视化编辑器运行在 Django 后端之上，节点可含自定义 Python 代码
+- 内置 RAG：文档上传、知识集合、Naive Vector Search 与 GraphRAG 索引策略
+- 人工审批节点：暂停会话等待布尔/选项/文本答案后恢复
+- 双层 Agent 记忆：短期窗口上下文加 PostgreSQL(pgvector)/Redis 长期状态
 
 ## 适用场景
 
-- 运营团队自建并审计多 agent 自动化流程
-- 工程师通过 MCP/Python 把内部系统接入 agent 编排
-- 上传文档构建知识库供 agent 检索
-- 通过 webhook 从外部系统触发流程执行
+- 运营团队自行搭建、修改和审计多 Agent 自动化流程
+- 工程师用 Python/MCP 把内部系统接入 Agent 流程
+- 在流程关键节点插入人工审批并留痕
+- 上传文档构建知识库供 Agent 检索增强
 
 ## 场景标签
 
-`多智能体` `工作流自动化` `RAG` `Agent 记忆` · 领域:Agent 开发
+`Agent 记忆` `多智能体` `工作流自动化` `图像生成` · 领域:Agent 开发
 
 ## 证据(README 行号)
 
 > L18:  EpicStaff is a platform for building AI agent flows that operations teams own.
-> L20: The deployment model is self-hosted and source-available. Engineers connect EpicStaff to your internal systems thro
+> L82: EpicStaff is built for engineers shipping multi-agent systems to production. A node-based visual editor sits over a
 > L87: |LLM & Embedder Providers|Native support for switching between major providers like OpenAI and Anthropic, or integr
 
 ## 星数曲线
@@ -56,4 +56,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-14 · 置信度 high · 依据 README sha `f7b81c9cc541` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-30 · 置信度 high · 依据 README sha `f4a81cd8ed6a` · [字段定义](../../DATASET.md)*

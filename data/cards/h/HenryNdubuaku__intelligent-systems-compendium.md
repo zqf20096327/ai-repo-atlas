@@ -2,9 +2,9 @@
 
 ⭐ 7,893 · Cuda · Apache-2.0 · 推送 2026-12-28 · [GitHub](https://github.com/HenryNdubuaku/intelligent-systems-compendium) · [官网](https://henryndubuaku.github.io/intelligent-systems-compendium/) · 个人维护
 
-**面向工程师/研究者的开源 AI-数学-计算教科书（26 章）**
+**面向 AI 研究技术人员的开源数学与智能系统教材**
 
-一本开源在线教科书，从数学基础（向量、矩阵、微积分、概率统计）到计算、机器学习、认知科学与神经科学，共 26 章，全部章节标注 Available。内容包括现代 LLM 架构、计算机视觉、语音处理、GNN、CUDA 编程、推理优化、ML 系统设计及 AI 在金融/分子设计/生物领域的应用。以在线阅读站点形式发布，README 提供 BibTeX 引用条目，未包含安装与运行说明。
+一本开放在线阅读的教科书，从线性代数、微积分、概率统计起步，覆盖 26 章：经典机器学习、深度学习、NLP 与现代 LLM 架构、计算机视觉、语音、神经科学交叉、多模态、GNN、CUDA/GPU 编程、推理优化、ML 系统设计及金融、分子设计、生物 AI 等应用领域。作者称笔记曾用于 DeepMind/OpenAI 等面试准备。提供在线阅读站点与 Kindle EPUB 构建指南，并给出 BibTeX 引用条目。
 
 ## 筛选速览
 
@@ -20,16 +20,16 @@
 
 ## 能力要点
 
-- 26 章覆盖数学、计算、ML、认知与神经科学
-- 含 CUDA 编程、推理优化、ML 系统设计等工程章节
-- 全部章节标注 Available，提供在线阅读站点
-- README 提供 BibTeX 引用条目
+- 26 章覆盖数学、计算与 AI，全部章节标记为 Available
+- 第 19 章含 19 个动手 CUDA 教程（向量、矩阵、attention、卷积等）
+- 提供在线阅读站点与 Kindle EPUB 构建说明
+- 附 BibTeX 引用条目
 
 ## 适用场景
 
-- 系统学习 AI 所需的数学与计算基础
-- 准备 AI/ML 岗位面试时查阅专题知识
-- 查阅 LLM 架构、CUDA、推理优化等工程专题
+- 系统学习 AI 研究所需的数学与计算基础
+- 准备 AI/ML 岗位面试时查阅概念直觉与背景
+- 了解现代 LLM、GNN、量子机器学习等专题的主题范围
 
 ## 场景标签
 
@@ -37,8 +37,8 @@
 
 ## 证据(README 行号)
 
-> L10: Most textbooks bury good ideas under dense notation, skip the intuition, assume you already know half the material,
-> L17: |#|Chapter|Summary|Status|
+> L12: Most textbooks bury good ideas under dense notation, skip the intuition, assume you already know half the material,
+> L19: |#|Chapter|Summary|Status|
 
 ## 星数曲线
 
@@ -54,4 +54,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-02 · 置信度 high · 依据 README sha `e4c36899e8b1` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-30 · 置信度 high · 依据 README sha `d22de52e4e43` · [字段定义](../../DATASET.md)*

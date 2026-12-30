@@ -2,9 +2,9 @@
 
 ⭐ 1,054 · Common Lisp · ISC · 推送 2026-12-29 · [GitHub](https://github.com/lambda-symbolics/autolith) · [官网](https://autolith.org) · 组织维护
 
-**运行在 Common Lisp 镜像中的自修改通用 AI agent**
+**可自我修改的 Common Lisp 终端 AI agent 运行环境**
 
-Autolith 是一个嵌入活动 Common Lisp 镜像的终端 agent：支持对自身代码与运行状态的实时检查与修改（带失败恢复机制）、持久记忆与符号推理以减少不必要的 LLM 调用、用递归语言模型（RLM）处理大规模数据以避免上下文溢出、经 World of Channels 协调多 agent 层级、按显式验证标准长程自主执行目标。能力经工具、技能、MCP 服务器与编辑器集成扩展，输入即带语法糖的 REPL。提供 Linux/macOS/BSD/Windows 二进制、Nix 包与源码构建。
+Autolith 是驻留在活 Common Lisp 镜像中的通用 AI agent：提示输入即带语法糖的 REPL，用户无需懂 Lisp。支持运行中检查并修改自身代码（含失败恢复）、持久记忆与符号推理以减少不必要的 LLM 调用、通过递归语言模型（RLM）处理大规模数据、多 agent 通过 Channel 世界协作，以及带验证标准与计划持久化的长时自主任务。可通过工具、技能、MCP 服务器扩展，提供 Linux/macOS/BSD 二进制与 Nix 包。
 
 ## 筛选速览
 
@@ -20,28 +20,27 @@ Autolith 是一个嵌入活动 Common Lisp 镜像的终端 agent：支持对自�
 
 ## 能力要点
 
-- 运行中对自身代码与状态的自修改及失败恢复机制
-- 持久记忆 + 符号推理 + RLM 大规模数据处理
-- World of Channels 多 agent 协调（多模型、多推理力度）
-- 工具/技能/MCP 服务器扩展，输入即 REPL
+- 活镜像内自我修改并带失败恢复机制
+- 持久记忆 + 符号推理减少不必要的 LLM 参与
+- 递归语言模型（RLM）处理超上下文窗口数据量
+- 经 World of Channels 协调多模型多 agent
 
 ## 适用场景
 
-- 在终端里让 agent 长程自主执行带验证标准的任务
-- 处理超出上下文窗口的大规模数据/代码分析
-- 以 MCP 与技能扩展定制个人 agent 工作流
-- 搭建持久化多 agent 协作通道
+- 在终端 REPL 中以对话方式执行长时自主任务
+- 让 agent 处理超出上下文窗口的大规模数据
+- 构建多个持久 agent 分工协作的工作流
+- 通过 MCP 服务器和技能扩展 agent 能力
 
 ## 场景标签
 
-`编码 Agent` `多智能体` · 领域:Agent 开发
+`多智能体` `Agent 框架` · 领域:Agent 开发
 
 ## 证据(README 行号)
 
 > L14: Autolith (or AL), is an agent plopped into a live [[https://en.wikipedia.org/wiki/Common_Lisp][Common Lisp]] image:
 > L16: - *Live self-modification:* Inspect, modify, and extend its own code and running state,
-> L20: - *Large-scale data processing:* Use [[https://arxiv.org/abs/2512.24601][Recursive Language Models (RLM)]] to proce
-> L68: Standalone binary releases are available for Linux, MacOS, the BSDs and Windows.
+> L37: Lisp evaluation, tool calls, and commands. Your prompt input is a [[https://en.wikipedia.org/wiki/Read%E2%80%93eval
 
 ## 星数曲线
 
@@ -57,4 +56,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-18 · 置信度 high · 依据 README sha `caf3a72c280a` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-30 · 置信度 high · 依据 README sha `b692700ab441` · [字段定义](../../DATASET.md)*

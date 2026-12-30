@@ -2,9 +2,9 @@
 
 ⭐ 949 · TypeScript · MIT · 推送 2026-12-29 · [GitHub](https://github.com/wkylin/pro-react-admin) · [官网](https://pro-react-admin.vercel.app/) · 个人维护 · 中文 README
 
-**可插拔的企业 React 后台底座，含租户权限与审计**
+**给前端团队的可插拔企业 React 后台底座**
 
-面向企业前端团队的单仓库底座：同一份源码支持 Vite 8 / Webpack 5 双构建，通过模块契约 v2、project-registry 和 route-policy 装配业务模块，支持 Module Federation 微前端门户组装。提供租户会话绑定、双人审批的权限变更、同事务写入与审计、SCIM/OIDC 接口位。数据侧支持本地 SQLite 演示或 Vercel API + Neon PostgreSQL。内置技术底座助手页面，模型密钥只放在 API 进程。要求 Node.js >=22.22.2 与 pnpm >=11，MIT 许可。
+一个企业级 React 后台工程模板：同一份源码通过 BUILD_TOOL 切换 Vite 8 或 Webpack 5，以模块契约 v2、project-registry 和 route-policy 组织入口、路由与权限；内置租户会话隔离、双人审批、同事务审计、微前端 Module Federation 与 Storybook。技术栈为 React 19、Ant Design 6、TypeScript，要求 Node.js 与 pnpm；提供 showcase/admin/shell 等多个入口与脚手架命令。内置技术底座助手页面，模型密钥仅放 API 进程；SQLite 仅限单实例，多实例需 PostgreSQL。MIT 许可。
 
 ## 筛选速览
 
@@ -20,26 +20,26 @@
 
 ## 能力要点
 
-- 同一份源码经 BUILD_TOOL 切换 Vite 8 / Webpack 5 构建
-- 21 个 workspace 项目与 Module Federation 微前端门户
-- 租户会话绑定、双人审批权限变更与同事务审计
-- pnpm run project:create 从预设生成企业入口
+- 同一份源码经 BUILD_TOOL 切换 Vite 8 / Webpack 5
+- 模块契约 v2 与 project-registry 管理入口、路由和 Provider
+- 租户会话隔离、双人审批权限变更、写入与审计同事务
+- Module Federation 微前端 Shell 按需加载子应用
 
 ## 适用场景
 
-- 为企业后台项目搭建带权限与审计的起步底座
-- 多团队独立发布模块、由门户 Shell 组装
-- 生成中英双语的企业级管理界面工程
+- 企业后台系统统一前端底座与权限审计
+- 多团队独立发布、门户组装的微前端工程
+- 从预设模板生成新业务工程起步
 
 ## 场景标签
 
- · 领域:前端工程/企业应用
+ · 领域:前端工程化/企业应用
 
 ## 证据(README 行号)
 
 > L5: **可插拔的企业 React 后台底座。** 同一份源码可选 Vite 或 Webpack；业务按模块契约装配；企业数据由独立 API 做租户隔离、服务端授权和事务审计。
-> L36: |交付|21 个 workspace 项目。应用默认 Vite 8，`BUILD_TOOL=webpack` 切到 Webpack 5。`ci:quality` 串联 19 项检查，含导入边界、路由契约和助手知识包。|
 > L52: 技术底座助手在 `admin` 真实模式和 `showcase` 中都有页面。模型密钥只放在 API 进程，不进入 `REACT_APP_*`。
+> L36: |交付|21 个 workspace 项目。应用默认 Vite 8，`BUILD_TOOL=webpack` 切到 Webpack 5。`ci:quality` 串联 19 项检查，含导入边界、路由契约和助手知识包。|
 
 ## 星数曲线
 
@@ -55,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-27 · 置信度 high · 依据 README sha `2a0102c1ec4f` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-30 · 置信度 high · 依据 README sha `7bcab3aec82c` · [字段定义](../../DATASET.md)*

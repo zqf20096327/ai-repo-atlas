@@ -2,9 +2,9 @@
 
 ⭐ 3,614 · JavaScript · AGPL-3.0 · 推送 2026-12-29 · [GitHub](https://github.com/FB208/OpenBidKit_Yibiao) · [官网](https://yibiao.pro) · 组织维护 · 中文 README
 
-**面向投标企业的开源免费 AI 标书编写与合规检查桌面工具**
+**面向投标人员的开源桌面 AI 标书编写与合规检查工具**
 
-基于 Electron + React 的本地桌面应用，覆盖招标文件解析（18 项解析、PDF 转 Word）、AI 生成技术标/商务标、图文配图（AI 生图/SVG/HTML 三引擎）、Word 实时排版预览，以及标书查重、废标项检查、明暗标识别与修复。支持 OpenAI 兼容 API 与 Ollama/LM Studio 本地模型，配置、密钥与工作区（SQLite）保存在本机。提供 Windows/macOS 安装包，源码开发需 Node.js 22 与 .NET 10 SDK。
+基于 Electron + React 19 的本地桌面应用，覆盖招标文件解析（支持本机离线与 MinerU）、AI 编写技术标/商务标/完整投标文件、Word 实时排版预览、标书查重、废标项检查与暗标合规修复。接入 OpenAI 兼容 API、官方通道或 Ollama/LM Studio 本地模型，API Key、文档与 SQLite 工作区均保存在本机。Windows 与 macOS 提供安装包，AGPL-3.0 开源。
 
 ## 筛选速览
 
@@ -20,17 +20,17 @@
 
 ## 能力要点
 
-- 招标文件解析、AI 编标、Word 实时排版预览一体化流程
-- 标书查重、废标项/错别字/逻辑检查与暗标合规修复
-- AI 生图、SVG、HTML 三引擎离线渲染配图
-- 支持 OpenAI 兼容云端模型与 Ollama/LM Studio 本地模型
+- 18 项招标文件解析、多标段自动识别与全文一致性审计
+- AI + SVG + HTML 三引擎配图，本地离线渲染嵌入 Word
+- 多份标书查重、废标项/错别字/逻辑检查与暗标一键修复
+- 支持 Ollama、LM Studio 本地模型，数据保存在本地工作区
 
 ## 适用场景
 
-- 投标团队编制技术标与完整投标文件
-- 投标前做废标项检查与多份标书查重
-- 利用本地知识库复用历史标书案例
-- 离线或低 Token 成本生成长篇技术方案
+- 生成技术标与完整投标文件并实时预览 Word 排版
+- 投标前对多份标书查重并检查废标项
+- 接入本地模型在离线环境处理招标文件
+- 管理企业资质、人员与业绩资信库复用历史标书
 
 ## 场景标签
 
@@ -39,8 +39,8 @@
 ## 证据(README 行号)
 
 > L26:  易标投标工具箱是一款面向招投标场景的开源免费桌面端 AI 标书制作与合规检查工具，覆盖 Windows 与 macOS。
-> L27:  支持 OpenAI 兼容模式的所有 AI API 与官方通道，也支持 Ollama、LM Studio 等接入本地模型。
-> L132:  支持所有 OpenAI 兼容协议的主流云端模型（DeepSeek、GPT、Claude、Gemini、Qwen、GLM、Kimi 等）及易标官方通道，同时支持 Ollama、LM Studio 等本地大模型。招标文件解析同时支
+> L33:  易标投标工具箱本地桌面工作区：支持招标文件解析、AI智能编标、图文并茂Word实时排版预览、全文一致性检查与合规检查一体化闭环
+> L149:  支持所有 OpenAI 兼容协议的主流云端模型（DeepSeek、GPT、Claude、Gemini、Qwen、GLM、Kimi 等）及易标官方通道，同时支持 Ollama、LM Studio 等本地大模型。招标文件解析同时支
 
 ## 星数曲线
 
@@ -56,4 +56,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-24 · 置信度 high · 依据 README sha `e086282084b3` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-30 · 置信度 high · 依据 README sha `3ab7c87cee54` · [字段定义](../../DATASET.md)*

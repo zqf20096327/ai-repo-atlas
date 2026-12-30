@@ -2,9 +2,9 @@
 
 ⭐ 562 · Python · Apache-2.0 · 推送 2026-12-29 · [GitHub](https://github.com/humanfia/humanize) · [官网](https://humanfia.ai/humanize/) · 个人维护
 
-**面向 coding agent 的流程调度基础设施：管理预算与环境**
+**给 coding agent 流程做调度与预算管理的运行时基础设施**
 
-Humanize (hmz) 定位为 agent 流程的运行基础设施：调度多个 nous（harness+账号+模型+努力档位），为本机、SSH、容器或集群中的每个 agent 提供工作环境，统一预算约束，并保留可恢复、可追踪的运行记录。自身不附带任何 flow，flow 由官方 flowverse 安装或用 Python + hmz.toml 自行编写。提供 Desktop（macOS dmg / Windows 安装包）与 CLI（uv 安装，需 Python 3.13+）两种形态，支持 TUI/Web 界面、TCP/P2P 远程连接器及可选 agent 后端扩展。
+自称 infrastructure 而非 flow：不规定向谁问什么，而是为 flow 调度多个 nous（harness+账号+模型+effort 组合），为本机、SSH、容器或集群中的每个 agent 提供工作环境，统一预算约束，并保留可恢复与可追溯的运行记录。默认安装含 CLI、Python SDK、守护进程与运行 agent 的 coganchor，提供 TUI/Web 界面与 DeepSeek、Kimi、litellm 等 agent 后端的可选扩展；本身不带 flow，需从 flowverse 安装或自写。
 
 ## 筛选速览
 
@@ -20,26 +20,26 @@ Humanize (hmz) 定位为 agent 流程的运行基础设施：调度多个 nous�
 
 ## 能力要点
 
-- 调度多个 nous 并支持重试与故障回退
-- 环境可分布于本机、SSH、Docker、Slurm 或集群
+- 调度多个 nous（harness+账号+模型+effort），支持重试与 fallback
+- 环境可分布在本机、SSH、Docker、Slurm 等驱动上
 - 统一预算约束（如 budget.cost）与可恢复的运行记录
-- 可选 TUI/Web 界面、TCP/P2P 连接器与 agent 后端扩展
+- 提供 TUI/Web 界面、守护进程服务与 hmz-connector 多机连接
 
 ## 适用场景
 
-- 用一个 flow 长时间驱动多个编码 agent 完成大型任务
-- 在多台机器/容器上分配 agent 运行环境并统一控制预算
-- 通过 hmz skill add 让 coding agent 学会调用 hmz 命令行
+- 让多个 coding agent 在多台机器上协作跑同一个任务
+- 给 agent 流程设置统一费用预算并追踪运行
+- 用 ralph_loop 等现成 flow 自动完成测试修复
 
 ## 场景标签
 
-`Agent 框架` `多智能体` · 领域:Agent 开发
+`编码 Agent` `Agent 框架` · 领域:Agent 开发
 
 ## 证据(README 行号)
 
-> L7: Humanize is infrastructure, not a flow. A flow is a Python program that says what to ask and of
+> L7: Humanize is infrastructure, not a flow. A flow is a program that says what to ask and of
 > L8: whom; Humanize is what it runs on. It schedules the many different nous a flow asks for -- a
-> L11: budget, and keeps the record it can be resumed and traced from.
+> L37: Humanize CLI needs Python 3.13 or newer, uv, and a coding agent
 
 ## 星数曲线
 
@@ -55,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-21 · 置信度 high · 依据 README sha `47ff5de826e5` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-30 · 置信度 high · 依据 README sha `55147dd227a4` · [字段定义](../../DATASET.md)*

@@ -2,9 +2,9 @@
 
 ⭐ 7,661 · TypeScript · NOASSERTION · 推送 2026-12-29 · [GitHub](https://github.com/CodeWithCJ/SparkyFitness) · [官网](https://codewithcj.github.io/SparkyFitness/) · 个人维护
 
-**自托管家庭健康追踪平台：饮食/锻炼/身体指标一站式记录，AI 可选**
+**自托管家庭健康追踪平台，可选 AI 聊天记录饮食运动**
 
-自托管的健身与健康追踪平台，由后端服务器、Web 前端、iOS/Android 原生应用及 Apple Watch/Wear OS 伴侣应用组成，数据存储在用户自有基础设施上。功能覆盖营养、锻炼、饮水、睡眠、禁食、情绪与身体测量追踪，支持多用户档案与家庭权限共享，可同步 Apple Health、Garmin、Fitbit 等 8+ 平台数据，并接入 13 个食物营养数据库。AI 功能（对话式记录、拍照识别餐食）为可选 Beta，需自带 API key 或本地模型。许可证为 source-available，禁止未经许可的商用。
+自托管的健康追踪平台，由后端服务器、Web 前端、iOS/Android 原生应用及 Apple Watch/Wear OS 伴侣应用组成，数据存储在用户自有基础设施上。功能覆盖营养、运动、水分、睡眠、 fasting、身体指标追踪，多用户档案与家庭共享权限，并与 20+ 可穿戴平台、16 个食物营养数据库对接。可选 SparkyAI 聊天功能支持通过对话记录饮食、上传食物图片自动记录（Beta）。许可证为 source-available，非商业用途需授权。
 
 ## 筛选速览
 
@@ -16,20 +16,21 @@
 | 模型依赖 | local-ok | 支持本地模型 |
 | 硬件要求 | — | 无带数字的原话,不猜 |
 | 安装摩擦 | `low` | 无编译、无系统依赖或容器化 |
-| 成熟度 | `idea` | |
+| 成熟度 | — | 结构信号不足 |
 
 ## 能力要点
 
-- 自托管：健康数据存储在用户控制的基础设施上
-- 同步 Apple Health、Google Health Connect、Garmin、Fitbit、Oura 等 8+ 平台数据
-- 接入 13 个食物营养数据库及 Strava、Hevy 等运动平台
-- 可选 SparkyAI：对话式记录、食物图片自动记录，支持本地模型与 BYOK
+- 自托管架构：后端 API + Web 前端 + 移动应用 + 手表伴侣应用
+- 集成 Apple Health、Garmin、Fitbit、Oura 等 20+ 健康平台与 16 个食物数据库
+- 可选 SparkyAI：聊天记录数据、食物图片自动记录、支持本地 Ollama/vLLM
+- 家庭共享与 7 级细粒度权限，OIDC/TOTP/Passkey/MFA 认证
 
 ## 适用场景
 
-- 家庭共享的健康与饮食追踪，按权限查看彼此数据
-- 在自有服务器上集中管理多平台穿戴设备健康数据
-- 通过聊天或拍照快速记录一餐的饮食摄入
+- 家庭共同追踪饮食、运动与健康数据
+- 在自有服务器上替代订阅制健身追踪应用管理数据
+- 通过手环/手表自动同步步数、睡眠、体重等指标
+- 用聊天或拍照方式快速记录一餐饮食
 
 ## 场景标签
 
@@ -38,8 +39,8 @@
 ## 证据(README 行号)
 
 > L24: A self-hosted, privacy-first alternative to MyFitnessPal, Flo, Hevy, Shotsy & more. Track nutrition, exercise, body
-> L143: ## Optional AI Features (Beta)
-> L156: Note: AI features are completely optional.
+> L146: ## Optional AI Features (Beta)
+> L159: Note: AI features are completely optional.
 
 ## 星数曲线
 
@@ -55,4 +56,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-24 · 置信度 high · 依据 README sha `f5819589ecd6` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-30 · 置信度 high · 依据 README sha `79d0d8a57df7` · [字段定义](../../DATASET.md)*

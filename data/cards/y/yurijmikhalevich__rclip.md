@@ -4,7 +4,7 @@
 
 **终端本地离线图像搜索工具：自然语言或示例图找图**
 
-命令行图像搜索工具，用 CLIP 类模型对本地文件夹建索引，支持自然语言文本查询、以图搜图，以及文本与图像查询的加减组合和权重前缀。模型与索引均在本地运行，无需上传或导入照片库，可在 SSH/headless 服务器上使用。结果以评分列表、JSON（--json）或交互式 UI（依赖 Kitty 图形协议的终端）输出，可管道接入 xargs、feh 等 Unix 工具。首次运行需索引全部图片，耗时随图片量与硬件而异；后续只索引新增或变更图片。提供 apt/dnf/zypper/brew/scoop/snap/cargo/PyPI 等多渠道安装。
+在本地文件夹（含 NAS、外接盘）上按内容搜索图像的命令行工具：支持自然语言查询、以图搜图及多查询加减组合与权重前缀，运行时对目录建索引并增量更新后退出，无需导入照片库或上传文件。结果可排序输出 JSON 供脚本与 AI agent 调用，支持管道接入 xargs/feh，交互式 UI 依赖支持 Kitty 图形协议的终端。安装覆盖 apt/dnf/zypper、Unraid、brew、scoop、snap、cargo、PyPI 等。
 
 ## 筛选速览
 
@@ -20,17 +20,17 @@
 
 ## 能力要点
 
-- 自然语言、示例图或两者组合（加减与权重前缀）的查询方式
-- 模型与索引全本地运行，支持 SSH 与 NAS 场景
-- --json 输出供脚本与 AI agent 调用，另提供 Agent Skills 安装
-- 交互式 UI 支持网格浏览、预览、复制与下载
+- 自然语言、示例图或二者组合（加减与权重）查询本地图片
+- 本地运行、索引留在本机，可在 SSH 无头服务器上使用
+- --json 输出带 score/filepath，可接入脚本与 AI agent skill
+- 交互式网格 UI：浏览、预览、复制与下载（Kitty/Ghostty/iTerm2/Konsole）
 
 ## 适用场景
 
-- 在本地照片文件夹中用自然语言找图
-- 通过 SSH 在 NAS/无头服务器上检索图片
-- 脚本中将搜索结果管道给 xargs/feh 等工具处理
-- 让 AI agent 通过 skill 调用图像搜索
+- 不导入照片库，直接在本地磁盘或 NAS 中按内容找图
+- 通过 SSH 在无头服务器上搜索图片目录
+- 脚本中将搜索结果管道给 xargs/feh 批量处理
+- 让 Claude Code 等 AI agent 通过 skill 调用图像搜索
 
 ## 场景标签
 
@@ -40,7 +40,7 @@
 
 > L5: Search any folder by what its images contain. Use natural language, an example image, or both – without tagging, upl
 > L7: **Runs on your machine. Works over SSH. Pipes into Unix tools.**
-> L25: - **Nothing leaves your machine.** Unlike cloud photo search, the model runs locally and the index stays on your co
+> L11: rclip "an orange cat"
 
 ## 星数曲线
 
@@ -56,4 +56,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-24 · 置信度 mid · 依据 README sha `c42978eb86d1` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-30 · 置信度 high · 依据 README sha `a41b91b1c853` · [字段定义](../../DATASET.md)*

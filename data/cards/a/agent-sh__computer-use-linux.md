@@ -2,9 +2,9 @@
 
 ⭐ 1,181 · Rust · MIT · 推送 2026-12-29 · [GitHub](https://github.com/agent-sh/computer-use-linux) · 组织维护
 
-**给 AI agent 提供 Linux 桌面控制的 MCP 服务器与 CLI**
+**让 AI agent 通过 MCP/CLI 控制 Linux 桌面的工具**
 
-Rust 编写的 MCP 服务器与 CLI，发布三个二进制：主服务器/CLI、COSMIC Wayland 助手与点击穿透活动指示器。供 MCP 宿主（Claude Code、Codex CLI、Pi、Hermes 等）读取 AT-SPI 无障碍树、截图、列举与聚焦窗口、点击/拖拽/滚动/输入文本、调用语义无障碍动作，并支持单次往返的 post-action 校验。覆盖 GNOME、KDE、Hyprland、niri、i3、Sway 等 Wayland 合成器及 X11/EWMH。预编译二进制要求 glibc 2.28+。
+以 Rust 编写的 MCP 服务器与 CLI，为 AI agent 提供对本地 Linux 桌面的结构化控制：语义 AT-SPI 无障碍树、有界截图、按合成器适配的窗口定位、Wayland/X11 输入合成，以及动作后单轮验证。支持 GNOME、KDE、Hyprland、niri、COSMIC、i3、Sway、labwc 等 wlroots 合成器及 X11。发布为 crates.io crate 与 npm 包，附带 x86_64/aarch64 预编译二进制（需 glibc 2.28+），可通过 Claude Code、Codex CLI、Pi、Hermes Agent 等 MCP 宿主接入，或直接命令行使用。
 
 ## 筛选速览
 
@@ -20,16 +20,16 @@ Rust 编写的 MCP 服务器与 CLI，发布三个二进制：主服务器/CLI�
 
 ## 能力要点
 
-- 语义 AT-SPI 选择器优先，像素坐标兜底，动作后同往返返回截图与树
-- 合成器感知的窗口定位，按序尝试多种后端并报告结果
-- doctor 命令输出结构化 JSON 就绪报告
-- 支持 GNOME/KDE/Hyprland/niri/COSMIC/i3/Sway/labwc 等多合成器与 X11
+- Rust MCP 服务器与 CLI，三个二进制（主程序、COSMIC 助手、屏幕活动指示器）
+- Wayland 输入走 /dev/uinput 或 freedesktop portal，截图走 grim/DBus/portal 多级回退
+- 语义选择器优先的点击/设值，动作后同轮返回截图与更新树
+- doctor 命令输出结构化 JSON 就绪报告（平台/portal/无障碍/窗口/输入）
 
 ## 适用场景
 
-- 让 MCP 宿主中的 agent 操作本地 Linux 桌面应用
-- 通过语义选择器点击输入控件而非像素坐标
-- 为隔离环境中运行的 agent 准备桌面控制后端
+- 让 Claude Code、Codex 等 MCP 宿主代理操作 Linux 桌面应用
+- 通过无障碍树语义定位元素，代替像素坐标点击
+- 为 agent 提供隔离的沙箱桌面以避免触碰真实输入
 
 ## 场景标签
 
@@ -37,7 +37,6 @@ Rust 编写的 MCP 服务器与 CLI，发布三个二进制：主服务器/CLI�
 
 ## 证据(README 行号)
 
-> L2:  Native Linux desktop control for AI agents over MCP, Pi native tools, and CLI.
 > L15: `computer-use-linux` gives AI agents real, structured control of a local Linux desktop: semantic AT-SPI accessibili
 > L57: `computer-use-linux` is a Rust MCP server and CLI for Linux desktop control. It ships three binaries: the main `com
 
@@ -55,4 +54,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-26 · 置信度 high · 依据 README sha `f233cd0202b2` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-30 · 置信度 high · 依据 README sha `98c528174b18` · [字段定义](../../DATASET.md)*

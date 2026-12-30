@@ -2,9 +2,9 @@
 
 ⭐ 452 · 推送 2026-12-28 · [GitHub](https://github.com/darkdevil3610/100-AI-Machine-learning-Deep-learning-Computer-vision-NLP) · [官网](http://gourav.is-a.dev/100-AI-Machine-learning-Deep-learning-Computer-vision-NLP/) · 个人维护
 
-**面向学习者的 AI/ML/DL/CV/NLP 项目与资源清单**
+**收录 200+ 个 AI/ML/DL/CV/NLP 项目代码链接的清单**
 
-以表格形式收录 218 条外部链接的聚合清单，覆盖传统机器学习、深度学习、计算机视觉、NLP 及 LLM/RAG 等主题，每条目为一行名称加跳转链接，不包含本仓库自身的代码或安装流程。清单声明持续更新并接受 pull request 贡献。条目既有项目合集（如 1000+ 计算机视觉代码、500+ 深度学习代码），也有单个实战项目（疾病预测、车牌检测、RAG 聊天机器人等），另含课程笔记、数据集与论文合集。
+一份项目链接聚合清单：以表格形式收录 218 条 AI、机器学习、深度学习、计算机视觉、NLP 相关项目条目，每条附外部链接。内容按主题分组描述，涵盖传统算法、CNN/RNN/Transformer、图像检测与分割、文本分类、LLM 集成与 RAG 应用等。维护者声明列表持续更新并接受 pull request 贡献。README 本身不含安装或运行说明，所有条目均为指向外部仓库的链接。
 
 ## 筛选速览
 
@@ -20,15 +20,15 @@
 
 ## 能力要点
 
-- 收录 218 条按编号组织的项目/资源链接
-- 主题覆盖 ML、DL、CV、NLP、LLM/RAG 等多领域
-- 声明清单持续更新并接受社区贡献
+- 表格收录 218 条项目条目并附外部链接
+- 覆盖 ML、DL、CV、NLP、LLM/RAG 等多个方向
+- 声明列表持续更新并接受社区贡献
 
 ## 适用场景
 
-- 为课程或毕业设计选题查找带代码的 AI 项目参考
-- 按主题浏览公开的机器学习与深度学习学习资源合集
-- 寻找数据集与项目灵感清单
+- 查找毕业设计或课程项目选题
+- 按方向浏览带代码的 AI 项目合集
+- 收藏可复用的项目学习资源链接
 
 ## 场景标签
 
@@ -38,7 +38,6 @@
 
 > L1: ***100 + AI Machine learning Deep learning Computer vision NLP Projects with code* !!!**
 > L21: |Sr No|Name|Link|
-> L19: ***This list is continuously updated.*** - You can take pull requests and contribute. All Links are tested and work
 
 ## 星数曲线
 
@@ -54,4 +53,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-26 · 置信度 high · 依据 README sha `719d88a9f069` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-30 · 置信度 high · 依据 README sha `882ccbeacca0` · [字段定义](../../DATASET.md)*

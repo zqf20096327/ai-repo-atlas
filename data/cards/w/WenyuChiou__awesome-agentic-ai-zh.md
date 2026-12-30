@@ -2,9 +2,9 @@
 
 ⭐ 9,413 · Python · MIT · 推送 2026-12-29 · [GitHub](https://github.com/WenyuChiou/awesome-agentic-ai-zh) · [官网](https://wenyuchiou.github.io/awesome-agentic-ai-zh/) · 个人维护 · 中文 README
 
-**中文 AI Agent 学习路线图：从 LLM 基础到多智能体**
+**繁中/简中/英三语的 AI Agent 学习路线图与资源清单**
 
-面向初学者的三语（繁中/简中/英文）AI Agent 学习地图，按 Stage 0–3 共用基础加三条路线组织：路线 A 使用现成 Personal Agent（免编程），路线 B 使用 Coding Agent 修改项目，路线 C 用 Python 亲手实现 Agent 工作流（含 RAG、评测、Human-in-the-loop）。提供名词表、可执行离线测试示例、Cookbook、课程地图，并按研究者/开发者/教师等五种角色给出练习入口。MIT 授权，含线上文档站与进度表。
+面向初学者的三语 AI Agent 学习地图：Stage 0–3 共用基础（认识 Agent、语言模型、提示词设计、工具与记忆）之后分三条路线——A 用现成 Personal Agent（免写代码）、B 用 Claude Code/Codex 类 Coding Agent 改项目、C 用 Python 自己写 Workflow，含 RAG、评测、MCP 接工具等章节，最后汇合到选修与结业专题。附名词表、设定指南、可执行离线示例、课程与认证地图等十类入口，README 称整理 240+ 资源。MIT 授权，有线上文档站与投稿指南。
 
 ## 筛选速览
 
@@ -20,27 +20,27 @@
 
 ## 能力要点
 
-- 三条学习路线：用 Personal Agent / 用 Coding Agent / 自己写 Agent
-- 240+ 策展资源，含名词表、设定指南与可执行离线测试示例
-- 共用章节覆盖提示词、工具连接、Skill、记忆、MCP、Harness 与 Loop
-- 按研究者、开发者、教师等五种角色提供针对性练习
+- 三语（繁中/简中/English）内容，共用基础后分 A/B/C 三条路线
+- 附名词表、零基础设定指南、可执行範例与离线测试
+- 提供按角色（研究者/开发者/教师/知识工作者等）挑选的练习
+- 含课程与认证地图、Cookbook、CLI 助手指南等学习入口
 
 ## 适用场景
 
-- 零基础入门 AI Agent，按周计划循序渐进学习
-- 想用 Claude Code 等 Coding Agent 改造自己的项目
-- 想用 Python 从零实现一个带工具调用与 RAG 的 Agent
-- 按自己的职业角色挑选对应的第一个练习
+- 零基础入门 AI Agent，按路线逐章练习
+- 想用 Claude Code 等 Coding Agent 改自己的项目
+- 想用 Python 把工具步骤接成自己的 Agent 工作流
+- 找中文的免费课程、官方文档与社区资源
 
 ## 场景标签
 
-`教程课程` `精选清单` · 领域:学习与行业
+`教程课程` · 领域:学习与行业
 
 ## 证据(README 行号)
 
 > L7: **一張引導初學者從零到一學習 AI Agent 的地圖。**
 > L40: ## 課程地圖
-> L154: ## 常用學習資源
+> L83: ### 路線 C：自己做 Agent
 
 ## 星数曲线
 
@@ -56,4 +56,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-24 · 置信度 high · 依据 README sha `ebea999a0978` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-30 · 置信度 high · 依据 README sha `ed894d5729af` · [字段定义](../../DATASET.md)*

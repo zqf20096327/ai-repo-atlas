@@ -2,9 +2,9 @@
 
 ⭐ 1,587 · Go · Apache-2.0 · 推送 2026-12-29 · [GitHub](https://github.com/web-casa/divemakeup) · [官网](https://dive.makeup) · 组织维护 · 中文 README
 
-**开源桌面 AI 伴侣：看屏幕、代操作或指路**
+**开源桌面 AI 伴侣：看屏幕、听语音、代你操作电脑**
 
-跨 macOS 14+/Windows/Linux 的开源桌面 AI 伴侣，纯 Go 原生实现，约占 30 MB 内存、无 Electron。用户语音或文字下达指令后，它读取屏幕内容，提供两种模式：代用户点击输入的 Do it for me，与圈出位置逐步讲解的 Just show me。内置四档安全模式（Full Auto 至 Read-Only）、撤销回放、独立审批进程与多进程隔离架构，支持 BYOK 接入云/本地模型并提供 MCP 2.0 服务器。默认读为主，终端命令、支付与删除需先批准。
+基于纯 Go 的桌面 AI 伴侣应用，通过语音指令查看屏幕并执行操作或指出操作路径，提供代做与演示两种模式，含四级安全模式（Full Auto/AI Auto/Approval/Read-Only）、可撤销操作、HMAC IPC 与多进程隔离架构。模型自选（BYOK）：云端语音模型、本地 llama-server/Ollama 等，并可作为 MCP 2.0 server 供其他 agent 调用。提供 macOS/Windows/Linux 安装包，约 30 MB 内存占用，无需 Electron。
 
 ## 筛选速览
 
@@ -20,17 +20,17 @@
 
 ## 能力要点
 
-- 纯 Go 原生，7 个隔离进程的纵深防御架构与独立审批二进制
-- 四档安全模式：Full Auto / AI Auto / Approval / Read-Only
-- BYOK：Qwen、Gemini、OpenAI 等云端模型与 llama-server、Ollama、LM Studio 等本地运行时
-- MCP 2.0 服务器（stdio + loopback HTTP/SSE）供其他 agent 接入
+- 语音+截图驱动的桌面操作 agent，代点击输入或圈注讲解
+- 四级安全模式与独立进程审批窗口，Esc 15 ms 内收回控制
+- BYOK：Qwen/Gemini/OpenAI/豆包等云端与 Ollama/llama-server 等本地模型
+- 内置 MCP 2.0 server（stdio/HTTP），并提供 Skydive-Arena 基准评测
 
 ## 适用场景
 
-- 语音指令让 AI 代为填写表单、整理文件、操作应用
-- 学习模式让 AI 圈点屏幕并逐步讲解操作方法
-- 以只读模式在桌面获得操作指引而不交出控制权
-- 通过 MCP 让其他 agent 调用桌面操作能力
+- 用一句话完成邮件回复、表单填写、文件整理等桌面任务
+- 学习模式下让 AI 圈注界面位置并逐步讲解操作
+- 通过 MCP 将桌面操作能力接入其他 agent
+- 在虚拟机中使用 Full Auto 模式批量自动操作
 
 ## 场景标签
 
@@ -39,8 +39,8 @@
 ## 证据(README 行号)
 
 > L15:  An open-source AI companion for your desktop. It sees your screen, then points the way or does it for you.
-> L54: - **Do it for me** — it clicks and types for you. Except in Full Auto, it asks first for terminal commands, payment
-> L89: - **Local, at no cost:** the built-in `llama-server`, or Ollama, LM Studio, Lemonade and oMLX.
+> L86: ## Bring your own model
+> L91: - **For other agents:** an MCP 2.0 server over `stdio` or HTTP.
 
 ## 星数曲线
 
@@ -56,4 +56,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-27 · 置信度 high · 依据 README sha `aee5704f861b` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-30 · 置信度 high · 依据 README sha `d37e10ae723f` · [字段定义](../../DATASET.md)*

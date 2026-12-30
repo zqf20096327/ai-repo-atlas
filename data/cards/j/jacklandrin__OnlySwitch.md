@@ -1,10 +1,10 @@
 # jacklandrin/OnlySwitch
 
-⭐ 6,135 · Swift · MIT · 推送 2026-12-28 · [GitHub](https://github.com/jacklandrin/OnlySwitch) · [官网](https://onlyswitch.click/) · 个人维护
+⭐ 6,135 · Swift · MIT · 推送 2026-12-28 · [GitHub](https://github.com/jacklandrin/OnlySwitch) · [官网](https://onlyswitch.click/) · 个人维护 · 中文 README
 
-**macOS 菜单栏一体化控制中心：开关、快捷键、监控、AI 助手与远程控制**
+**macOS 菜单栏一体化控制工具，附 AI 屏幕问答助手**
 
-将隐藏桌面图标、切换外观、保持唤醒、刘海管理等日常 macOS 控制集中到一个可自定义的菜单栏应用，支持增删、排序开关与 Shortcuts、绑定热键、放置桌面小组件。AI 部分：Skywalk 可用语音或文字询问屏幕内容并跨应用执行任务（macOS 26+），桌面宠物支持 AI 生成皮肤并随 Codex/Claude Code 工作状态动画，附带 Codex/Claude 用量标签页。另含音量混音器、均衡器、定时任务、iOS 远程控制（OnlyRemote）。通过 Homebrew 或 DMG 安装。
+将隐藏桌面图标、深色模式、保持唤醒、刘海管理等日常 macOS 控制集中到一个可自定义的菜单栏应用，支持增删排序开关、快捷键、桌面小组件与 Only Control 面板。AI 部分：Skywalk 可读取屏幕内容并以语音或文字问答、引导操作或在多个应用中代为执行任务（macOS 26+），桌面宠物支持 AI 生成皮肤并可显示 Codex/Claude Code 任务状态。通过 Homebrew 或 DMG 安装，iOS 端 OnlyRemote 可远程控制。
 
 ## 筛选速览
 
@@ -20,17 +20,17 @@
 
 ## 能力要点
 
-- Skywalk 屏幕问答与跨应用任务执行，逐步确认并识别密码/支付等风险步骤
-- 本地语音识别，录音不保存不上传
-- 桌面宠物支持 AI 生成皮肤、投喂互动与 agent 活动动画
-- 内置 40+ 开关、定时任务、10 段分 App 均衡器与 iOS 远程控制
+- Skywalk 屏幕问答与跨应用任务执行，逐步确认并拦截密码/支付等敏感步骤
+- 语音在本地识别，录音不保存、不上传
+- 桌面宠物支持 AI 生成皮肤与喂食互动
+- Sound Mixer 按应用调音量、10 段 EQ 与多输出路由
 
 ## 适用场景
 
-- 把常用的 macOS 系统开关集中到菜单栏一键切换
-- 用语音或文字让 AI 助手代为操作应用完成步骤
-- 从 iPhone/iPad 远程控制 Mac 的开关与播放
-- 用定时任务自动执行如定时暗屏、清空废纸篓等操作
+- 把常用系统开关和快捷方式集中到菜单栏管理
+- 用语音或文字询问屏幕上的内容并让 AI 代为操作应用
+- 从 iPhone/iPad 远程控制 Mac 开关
+- 定时自动化开关，如白天调暗屏幕、周六清空废纸篓
 
 ## 场景标签
 
@@ -40,6 +40,7 @@
 
 > L13: OnlySwitch puts everyday macOS controls—such as hiding desktop icons, changing appearance, keeping the Mac awake, a
 > L55: - Ask Skywalk about what is on your screen by voice or text, get step-by-step guidance, or let it carry out tasks a
+> L77: - **Tasks:** Turn on **Operate Apps by Asking** and grant Accessibility permission to let Skywalk press buttons, ch
 
 ## 星数曲线
 
@@ -55,4 +56,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-27 · 置信度 high · 依据 README sha `e043965ed6e6` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-30 · 置信度 high · 依据 README sha `30359ae52892` · [字段定义](../../DATASET.md)*

@@ -2,9 +2,9 @@
 
 ⭐ 449 · Python · MIT · 推送 2026-12-29 · [GitHub](https://github.com/ghost-in-the-droid/android-agent) · [官网](https://ghostinthedroid.com) · 组织维护
 
-**给 AI agent 提供真实手机操控身体的移动设备自动化框架**
+**给 AI agent 一个真实手机的设备控制框架（Android/iOS）**
 
-开源 Python 框架，让任意 LLM agent 操控真实 Android（ADB）或 iPhone（Appium/WebDriverAgent）：读取屏幕、点击、滑动、输入，提供 66 个 MCP 工具与 117 个技能的社区 Skill Hub。平台、模型（Claude Code/Anthropic/OpenRouter/Ollama/vLLM/端侧 llama.cpp 等）与驱动方式（MCP 客户端、LangChain、CLI、Web 面板、REST API）均可替换组合。已知流程可编译为零 LLM 调用的确定性技能。iOS 支持需 Mac/Xcode 并为 opt-in；默认零 App 安装、无需 root。
+开源 Python 框架，通过 ADB 控制 Android、通过 Appium + WebDriverAgent 控制 iOS，为任意 LLM agent 提供读屏、点按、滑动、输入等 66 个 MCP 工具。平台、大脑（LLM）、驱动方式三者均可替换：支持 Claude Code 订阅登录、Anthropic/OpenRouter API、Ollama/llama.cpp 本地推理及手机端侧模型。已知工作流编译为 YAML+Python 技能以便零 LLM 调用回放，内置 Skill Hub 社区技能注册表、多设备手机农场与任务队列。面向开发者与自动化用户。
 
 ## 筛选速览
 
@@ -20,26 +20,27 @@
 
 ## 能力要点
 
-- 66 个 MCP 工具控制 Android（ADB）与 iOS（WebDriverAgent）真机
-- 平台/模型/驱动三者均可替换组合，支持云端与端侧模型
-- YAML+Python 技能系统，已知工作流零 LLM 调用回放
-- Skill Hub 社区技能注册表（117 技能/113 应用）与多设备手机农场
+- 66 个 MCP 工具，任意 MCP 客户端可接入控制真实设备
+- 平台/大脑/驱动三列可组合替换，含 Docker+KVM 模拟器池
+- 技能机制：已知流程编译为 YAML+Python 回放，零 LLM 调用
+- Skill Hub 提供 113 个应用的 117 个社区技能，CLI 一键安装
 
 ## 适用场景
 
-- 让 Claude Code、Codex 等 MCP 客户端操控真实手机完成任务
-- 为常用 App 定义可复用技能，避免每次调用 LLM
-- 多设备手机农场上排队执行自动化与集成测试
+- 让 Claude Code/Cursor 等 agent 直接操作真实手机完成 App 任务
+- 用旧手机搭自动化农场，批量排队执行应用操作
+- 在手机端侧运行模型，飞行模式下完成设备内闭环自动化
+- 录制回放常见 App 操作，把已知流程从 LLM 依赖中剥离
 
 ## 场景标签
 
-`Agent 框架` `GUI 自动化` · 领域:Agent 开发
+`GUI 自动化` · 领域:效率与自动化
 
 ## 证据(README 行号)
 
-> L31: **Ghost is the body.** It gives any LLM agent a real Android phone or iPhone: it reads the screen, taps, swipes, an
-> L76: Open-source Python framework for controlling Android and iOS devices from one agent harness. Android runs through A
-> L221: ## Give any AI agent a mobile body (MCP)
+> L32: **Ghost is the body.** It gives any LLM agent a real Android phone or iPhone: it reads the screen, taps, swipes, an
+> L77: Open-source Python framework for controlling Android and iOS devices from one agent harness. Android runs through A
+> L224: Ghost ships an MCP server with **66 tools** for real-device control. Any MCP-compatible client can use them. Andro
 
 ## 星数曲线
 
@@ -55,4 +56,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-11-17 · 置信度 mid · 依据 README sha `6acae6917258` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-30 · 置信度 mid · 依据 README sha `ab0e2552d2a8` · [字段定义](../../DATASET.md)*

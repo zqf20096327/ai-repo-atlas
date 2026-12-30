@@ -2,9 +2,9 @@
 
 ⭐ 38,352 · Python · Apache-2.0 · 推送 2026-12-28 · [GitHub](https://github.com/mukul975/Anthropic-Cybersecurity-Skills) · [官网](https://mahipal.engineer/Anthropic-Cybersecurity-Skills/) · 个人维护
 
-**为 AI agent 提供 818 个网络安全技能的知识库**
+**为 AI agent 提供 818 项结构化网络安全技能的知识库**
 
-社区维护的 agentskills.io 标准技能库，含 818 个结构化网络安全技能（SKILL.md：YAML frontmatter + 分步 Markdown），覆盖 34 个安全域，并映射到 MITRE ATT&CK v19.1、NIST CSF 2.0、MITRE ATLAS、D3FEND、NIST AI RMF 与 MITRE F3 六个框架。技能采用渐进披露设计（frontmatter 约 30 token 扫描，完整加载 500–2000 token），供 Claude Code、Codex CLI 等兼容平台上的 agent 加载使用。声明为独立社区项目，与 Anthropic PBC 无隶属关系。
+社区维护的网络安全技能库，含 818 条遵循 agentskills.io 标准的技能，覆盖 34 个安全域（云安全、SOC、威胁狩猎、取证、红队等）。每条技能以 YAML frontmatter + Markdown 工作流构成，映射到 MITRE ATT&CK、NIST CSF 2.0、ATLAS、D3FEND、AI RMF、F3 六个框架，宣称渐进式披露降低 token 消耗。通过 npx 或 git clone 安装后供 Claude Code、Copilot、Cursor 等平台直接使用；README 明确为社区项目，与 Anthropic PBC 无隶属关系，并要求仅授权合法使用。
 
 ## 筛选速览
 
@@ -27,26 +27,26 @@
 
 ## 能力要点
 
-- 818 个技能覆盖 34 个安全域，映射 6 个行业框架
-- agentskills.io 标准：YAML frontmatter 支持亚秒级发现
-- 渐进披露：每个技能约 30 token 扫描、500–2000 token 全量加载
-- 支持 Claude Code、GitHub Copilot、Codex CLI、Cursor、Gemini CLI 等平台
+- 818 条技能覆盖 34 个安全域，遵循 agentskills.io 开放标准
+- 映射 6 个行业框架（ATT&CK v19.1、NIST CSF 2.0、ATLAS、D3FEND、AI RMF、MITRE F3）
+- 渐进式披露结构：frontmatter 约 30 token 扫描，完整加载 500–2,000 token
+- 含 MITRE F3 金融欺诈框架的 94 条欺诈相关技能（Positioning/Monetization 战术）
 
 ## 适用场景
 
-- 让 agent 按资深分析师流程执行内存取证、威胁狩猎等任务
-- 构建覆盖云安全、红队、事件响应等领域的 agent 技能库
-- 在授权渗透测试与安全研究中给 agent 提供结构化工作流
+- 给我的安全分析 agent 补充 DFIR/威胁狩猎的专家工作流
+- 让 Claude Code 或 Cursor 按标准 playbook 执行内存取证、事件响应
+- 按 ATT&CK/CSF 映射检索特定战术或合规场景的技能
 
 ## 场景标签
 
-`网络安全` · 领域:学习与行业
+`网络安全` `提示工程` · 领域:Agent 开发
 
 ## 证据(README 行号)
 
 > L33: This repo contains **818 structured cybersecurity skills** spanning **34 security domains**, each following the age
 > L123: **Anthropic Cybersecurity Skills** is not a collection of scripts or checklists. It is an **AI-native knowledge ba
-> L91: ```bash
+> L100: Works immediately with Claude Code, GitHub Copilot, OpenAI Codex CLI, Cursor, Gemini CLI, and any agentskills.io-c
 
 ## 星数曲线
 
@@ -62,4 +62,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-11 · 置信度 high · 依据 README sha `6df27f09ebdd` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-30 · 置信度 high · 依据 README sha `685f70ce7ee0` · [字段定义](../../DATASET.md)*

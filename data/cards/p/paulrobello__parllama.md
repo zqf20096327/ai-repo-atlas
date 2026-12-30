@@ -2,9 +2,9 @@
 
 ⭐ 502 · Python · MIT · 推送 2026-12-27 · [GitHub](https://github.com/paulrobello/parllama) · 个人维护
 
-**终端 TUI：管理并使用 Ollama 及多家云端 LLM 聊天**
+**管理 Ollama 及多家云 LLM 的终端 TUI 客户端**
 
-基于 Textual/Rich 构建的文本界面应用，面向在终端中管理 Ollama 模型并与其及多家云端 LLM 对话的用户。提供模型拉取/删除/复制/创建/量化、多标签会话管理、视觉模型图片对话、PDF/文本/Markdown 附件、自定义提示词库、Fabric 模式导入、跨会话记忆系统与加密密钥保险库。支持 OpenAI、Anthropic、Groq、xAI、OpenRouter、Deepseek、LiteLLM 等提供商，可连接远程 Ollama 实例，运行于 Windows/macOS/Linux/WSL。限制：原生量化仅支持 F16/F32 基础模型；应用内 Secrets 管理界面当前禁用/开发中。
+基于 Textual 和 Rich 构建的终端 TUI 应用，用于管理和使用 Ollama 模型，也可接入 OpenAI、Anthropic、Groq 等云服务商。功能覆盖多 provider 接入、会话保存导出、自定义提示词库、模型拉取/删除/量化（含 HuggingFace 模型经 Docker 量化）、图像对话、记忆系统与加密密钥库。跨 Windows/macOS/Linux/WSL 运行，需 Python 3.11+ 与已运行的 Ollama。
 
 ## 筛选速览
 
@@ -20,27 +20,26 @@
 
 ## 能力要点
 
-- Ollama 模型原生管理：拉取/删除/复制/创建/量化
-- 多提供商支持：OpenAI、Anthropic、Groq、xAI、OpenRouter、Deepseek、LiteLLM
-- 多标签会话、导出 Markdown、视觉模型图片对话、文档附件
-- PBKDF2+AES-GCM 加密密钥保险库存储 API key
+- 多 provider 接入：Ollama、OpenAI、Anthropic、Groq、XAI、OpenRouter、Deepseek、LiteLLM
+- 模型管理：拉取、删除、复制、创建与原生 Ollama 量化
+- 会话管理与 Markdown 导出、LLM 自动命名
+- PBKDF2+AES-GCM 加密 secrets vault 存放 API 密钥
 
 ## 适用场景
 
-- 在终端里管理本地 Ollama 模型并直接对话
-- 用一个客户端切换多家云端与本地 LLM 提供商
-- 管理多个并行聊天会话并导出为 Markdown
-- 在 WSL 中连接 Windows 侧 Ollama 服务
+- 在终端里管理和切换本地 Ollama 模型
+- 用同一个界面访问多家云 LLM 服务
+- 从 HuggingFace 下载模型并量化后导入 Ollama
+- 在 Windows WSL 下连接远程 Ollama 实例
 
 ## 场景标签
 
-`聊天机器人` `提示工程` · 领域:Agent 开发
+`聊天机器人` `模型网关` `模型量化` · 领域:Agent 开发
 
 ## 证据(README 行号)
 
 > L6: PAR LLAMA is a TUI (Text UI) application designed for easy management and use of Ollama based LLMs. (It also works w
 > L15: - **Multi-Provider Support**: Seamlessly work with Ollama, OpenAI, Anthropic, Groq, XAI, OpenRouter, Deepseek, and 
-> L66: * Install and run Ollama
 
 ## 星数曲线
 
@@ -56,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-10-21 · 置信度 mid · 依据 README sha `e082dab371b8` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-30 · 置信度 mid · 依据 README sha `df922d608c24` · [字段定义](../../DATASET.md)*

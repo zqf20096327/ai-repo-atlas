@@ -2,9 +2,9 @@
 
 ⭐ 6,348 · TypeScript · MIT · 推送 2026-12-29 · [GitHub](https://github.com/cloudflare/agents) · [官网](https://developers.cloudflare.com/agents/) · 组织维护
 
-**开发者在 Cloudflare 上构建和部署 AI Agents 的 SDK**
+**在 Cloudflare 上构建和部署有状态 AI Agent 的 SDK**
 
-基于 Cloudflare Durable Objects 的 SDK，提供持久化、有状态、可休眠的 Agent 运行环境，每个 Agent 拥有独立状态、存储与生命周期。内置持久化状态同步、类型安全 RPC、子 Agent 组合、定时任务、WebSocket、AI 聊天、MCP 服务端/客户端、多步工作流、语音管线、浏览器内 Agent、沙箱执行与可观测性等能力。以 npm 包分发，附 30+ 自包含示例，需 Node 24+ 参与开发。
+基于 Cloudflare Durable Objects 的 Agent 框架：每个 Agent 是持久的、有状态的执行环境，拥有独立的状态、存储与生命周期，空闲时休眠、按需唤醒。提供 TypeScript SDK，内置可调用方法 RPC、子 Agent 组合、定时任务、WebSocket 实时通信、AI 聊天消息持久化与可恢复流、MCP 服务端/客户端、多步工作流、邮件、语音（STT/TTS/VAD）、浏览器端 Agent、沙箱代码执行、x402 按次付费 API 与可观测性。含 30+ 示例与多个配套包（think、codemode、voice、hono-agents 等）。
 
 ## 筛选速览
 
@@ -20,17 +20,17 @@
 
 ## 能力要点
 
-- 基于 Durable Objects 的持久化有状态 Agent 运行环境，空闲休眠按需唤醒
-- MCP 服务端/客户端与 WebMCP 浏览器桥接
-- 语音管线（STT/TTS/VAD）与浏览器内 Agent（agents/browser）
-- Code Mode：LLM 生成可执行 TypeScript 调用工具
+- 基于 Durable Objects 的持久有状态 Agent，支持每用户/每会话粒度运行
+- 内置 MCP 服务端与客户端、多步工作流与人工审批
+- Code Mode：LLM 生成可执行 TypeScript 调用工具，沙箱隔离执行
+- 语音管线：持续 STT、流式 TTS、VAD 与打断处理
 
 ## 适用场景
 
-- 为每个用户/会话部署独立的有状态 AI 助手
-- 构建支持 MCP 的 Agent 服务端或客户端
-- 搭建带人工审批的多步 Agent 工作流
-- 开发实时语音 Agent 应用
+- 在 Cloudflare 上部署按用户/会话隔离的有状态聊天助手
+- 构建同时作为 MCP 服务端或客户端的 Agent 应用
+- 开发带人工审批的多步自动化工作流
+- 搭建电话/浏览器语音 Agent
 
 ## 场景标签
 
@@ -39,7 +39,7 @@
 ## 证据(README 行号)
 
 > L8: Agents are persistent, stateful execution environments for agentic workloads, powered by Cloudflare Durable Objects.
-> L82: |`agents`|Core SDK — Agents, routing, Voice, Channels, scheduling, MCP, workflows, x402, browser agents|
+> L81: |`agents`|Core SDK — Agents, routing, Voice, Channels, scheduling, MCP, workflows, x402, browser agents|
 
 ## 星数曲线
 
@@ -55,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-24 · 置信度 high · 依据 README sha `7ccf0932e7ce` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-30 · 置信度 high · 依据 README sha `f4a4ab316d57` · [字段定义](../../DATASET.md)*

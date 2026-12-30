@@ -2,9 +2,9 @@
 
 ⭐ 7,805 · Rust · MIT · 推送 2026-12-29 · [GitHub](https://github.com/mufeedvh/code2prompt) · [官网](https://code2prompt.dev) · 个人维护
 
-**把代码库转成单个 LLM 提示词的 CLI 工具**
+**把代码库转换为单一 LLM 提示词的 CLI 工具**
 
-Rust 编写的命令行工具，读取代码库并生成带源码树、Handlebars 模板化格式与 token 估算的单一 LLM 提示词。支持 glob 过滤与 .gitignore 规则、CSV/Notebook/JSONL 等格式简化读取、Git diff/log/分支比较注入，并提供 TUI 交互界面。形态包含 Rust 核心库、CLI、Python SDK（pip 可装）与本地 MCP Server，可用于手动复制上下文、构建 AI agent 或作为本地服务供 agent 读取代码库。通过 cargo、Homebrew、pip、二进制发布或源码编译安装，MIT 许可。
+Rust 编写的 CLI 工具，读取代码库并按 .gitignore 与 glob 过滤规则生成结构化提示词，支持 Handlebars 模板定制、token 计数估算、Git diff/日志集成，并提供交互式 TUI。除 CLI 外提供 Rust 核心库、Python SDK（PyPI）与 MCP Server 四种形态，可将本地代码库以服务形式提供给 agentic 应用读取；另提供 Agent Skill 供编码 agent 安装使用以减少探索往返。源码构建需 Git、Rust 与 Cargo。
 
 ## 筛选速览
 
@@ -20,16 +20,17 @@ Rust 编写的命令行工具，读取代码库并生成带源码树、Handlebar
 
 ## 能力要点
 
-- 生成含源码树与 Handlebars 模板的 LLM 提示词，带并行 token 估算
-- glob 过滤、.gitignore 规则、Git diff/log/分支比较注入
-- 生态包含 Rust 核心库、CLI/TUI、Python SDK、MCP Server 四种形态
-- 可用 npx skills 为编码 agent 安装 code2prompt 技能
+- CLI/TUI 双模式生成提示词，支持 Handlebars 模板
+- Python SDK 与 MCP Server 形态，可接入 RAG 管线与 agentic 应用
+- 支持 Imports/Calls 调用图导出（Mermaid/JSON，entity-map 特性）
+- 并行逐文件 token 计数与 token 分布分析
 
 ## 适用场景
 
-- 把整个仓库打包成提示词粘贴给 ChatGPT/Claude
-- 给编码 agent 提供仓库导航与范围化上下文收集
-- 在 RAG 或自动化脚本中用 Python SDK 获取代码库上下文
+- 为 ChatGPT 等模型手动准备代码库上下文
+- 通过 MCP Server 让 agent 读取本地代码库
+- 用 Agent Skill 减少编码 agent 的仓库探索往返
+- 将调用/导入关系图嵌入自定义提示词模板
 
 ## 场景标签
 
@@ -38,7 +39,8 @@ Rust 编写的命令行工具，读取代码库并生成带源码树、Handlebar
 ## 证据(README 行号)
 
 > L24: **Code2Prompt** is a powerful context engineering tool designed to ingest codebases and format them for Large Langu
-> L99: |The internal, high-speed library responsible for secure file traversal, respecting `.gitignore` rules, and structu
+> L147: |🧱 Core Library Rust Core Badge|💻 CLI Tool CLI Badge|🐍 Python SDK Python SDK Badge|🤖 MCP Server MCP Server Badge|
+> L149: |The internal, high-speed library responsible for secure file traversal, respecting `.gitignore` rules, and struct
 
 ## 星数曲线
 
@@ -54,4 +56,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-10-20 · 置信度 high · 依据 README sha `72018d6f0f08` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-30 · 置信度 mid · 依据 README sha `b04fa3459c92` · [字段定义](../../DATASET.md)*

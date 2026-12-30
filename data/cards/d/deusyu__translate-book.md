@@ -2,9 +2,9 @@
 
 ⭐ 2,657 · Python · MIT · 推送 2026-12-28 · [GitHub](https://github.com/deusyu/translate-book) · [官网](https://translate.dyu.sh/en/) · 个人维护 · 中文 README
 
-**用 AI agent 整本翻译书籍的技能与 CLI 工具包**
+**用 AI agent 翻译整本书的技能与 CLI 工具包**
 
-提供 Agent Skill 与 CLI 两种使用方式：安装到 Claude Code、Codex、Cursor、OpenClaw 等 agent 后即可发起翻译请求，也可用自带 CLI 把书拆成 chunk、跟踪进度并合并导出。支持 EPUB、MOBI、AZW3、PDF、DOCX、TXT、Markdown 输入，产出双语对照 HTML 或导出 EPUB/Word/PDF。内置术语表管理、按 chunk 断点续译、指定章节保留原文等机制；依赖 agent 能并行运行 subagent，且翻译费用由所用模型的 provider 收取。
+以 Agent Skill 和 CLI 两种形式提供的书籍翻译工具包：导入 EPUB、MOBI、PDF、DOCX、Markdown 等格式，由用户指定的 agent（Claude Code、Codex、Cursor、OpenClaw 或自带 agent）执行分块翻译。convert.py 拆分书籍、run_state.py 生成翻译计划、merge_and_build.py 校验并导出。输出双语对照 HTML 或导出为 EPUB/Word/PDF。按 chunk 保存进度可续翻，维护共享术语表以统一人名译名。依赖 Python 3.9+、Pandoc、Calibre；漫画翻译需 Pillow；模型费用由用户的 provider 收取。
 
 ## 筛选速览
 
@@ -20,21 +20,21 @@
 
 ## 能力要点
 
-- 支持 EPUB/MOBI/AZW3/PDF/DOCX/TXT/Markdown 输入，导出双语 HTML、EPUB、Word、PDF
-- 按 chunk 保存进度，可复用仍有效的译文断点续译
-- 共享术语表跨章节统一译名，改动前可查看受影响的 chunk
-- npx 一条命令安装为 agent 技能，另提供 convert.py/merge_and_build.py 等 CLI 工具
+- 双语 HTML 逐段对照原文与译文，可导出 EPUB/Word/PDF
+- 分块翻译并保存进度，新运行可复用有效译文
+- 共享术语表管理译名，修改条目可查看受影响 chunk
+- 支持漫画/漫画 CBZ 翻译，气泡内对照显示译文
 
 ## 适用场景
 
-- 用 Claude Code 或 Codex 把整本外文书翻译成中文并导出 EPUB
-- 生成原译逐段对照的双语 HTML 便于校对
-- 翻译长书时中断后从中断处继续
-- 统一书名人名术语后批量重新翻译受影响章节
+- 把整本 EPUB 电子书翻译成另一种语言
+- 逐段对照检查译本质量后再导出
+- 跨章节统一人名和术语的译法
+- 翻译日文漫画并保留气泡交互阅读
 
 ## 场景标签
 
-`AI 写作` · 领域:内容生成
+ · 领域:翻译/文档处理工具
 
 ## 证据(README 行号)
 
@@ -56,4 +56,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-27 · 置信度 high · 依据 README sha `1adeea39fe39` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-30 · 置信度 high · 依据 README sha `a3394e08f331` · [字段定义](../../DATASET.md)*

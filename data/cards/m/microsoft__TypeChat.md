@@ -1,10 +1,10 @@
 # microsoft/TypeChat
 
-⭐ 8,779 · JavaScript · MIT · 推送 2026-12-29 · [GitHub](https://github.com/microsoft/TypeChat) · [官网](https://microsoft.github.io/TypeChat/) · 组织维护 · 中文 README
+⭐ 8,779 · JavaScript · MIT · 推送 2026-12-29 · [GitHub](https://github.com/microsoft/TypeChat) · [官网](https://microsoft.github.io/TypeChat/) · 组织维护
 
-**给开发者提供用类型定义构建自然语言界面的库**
+**让开发者用类型定义构建自然语言界面的库**
 
-TypeChat 是一个库，用类型（schema）替代提示工程来构建自然语言接口：开发者定义表示应用支持的意图的类型，库负责构造发给 LLM 的提示、校验模型回复是否符合 schema，校验失败时通过与语言模型的进一步交互修复不合规输出，并用非 LLM 方式生成摘要以确认与用户意图一致。提供 TypeScript/JavaScript npm 包，另有 Python、TypeScript、C#/.NET 的源码使用方式，并附带示例项目。
+TypeChat 是微软开源的 TypeScript/JavaScript 库（并提供 Python、C#/.NET 源码形态），用于构建自然语言接口：开发者定义表示应用意图的类型（schema），库负责构造发送给 LLM 的 prompt、校验模型返回是否符合 schema 并在失败时通过进一步语言模型交互修复、最后以非 LLM 方式生成实例摘要以确认与用户意图一致。它以 schema 工程替代 prompt 工程来约束模型回复的结构与有效性。需要 Node.js 24.22.1 或更新版本，附带示例项目可在本地或 GitHub Codespace 运行。仓库另设半自动化维护实验与 GOALS.md 项目方向政策。
 
 ## 筛选速览
 
@@ -20,26 +20,27 @@ TypeChat 是一个库，用类型（schema）替代提示工程来构建自然�
 
 ## 能力要点
 
-- 用 schema engineering 替代 prompt engineering 构建自然语言接口
-- 校验 LLM 回复是否符合类型 schema，失败时通过模型交互修复
-- 支持以 discriminated union 添加意图、meta-schema 构建层级 schema
-- 提供 TypeScript/JavaScript、Python、C#/.NET 多语言使用方式
+- 以类型定义（schema engineering）替代 prompt engineering 驱动自然语言接口
+- 自动校验 LLM 响应是否符合 schema，失败时通过进一步模型交互修复
+- 不依赖 LLM 生成实例摘要以确认用户意图
+- 提供 TypeScript/JavaScript 包及 Python、C#/.NET 源码形态
 
 ## 适用场景
 
-- 为应用添加自然语言输入并映射到结构化意图
-- 对购物车、音乐应用等复杂意图集合做类型化建模
-- 需要约束并校验 LLM 输出结构的集成开发
+- 为应用添加自然语言意图识别接口（如情感分类、购物车操作）
+- 让 LLM 输出严格符合类型定义的结构化结果
+- 通过分层 meta-schema 根据用户输入选择子 schema
 
 ## 场景标签
 
-`代码生成` `Agent 框架` · 领域:Agent 开发
+ · 领域:LLM 基础设施/开发库
 
 ## 证据(README 行号)
 
 > L5: TypeChat is a library that makes it easy to build natural language interfaces using types.
+> L13: After defining your types, TypeChat takes care of the rest by:
 > L15: 1. Constructing a prompt to the LLM using types.
-> L16: 2. Validating the LLM response conforms to the schema. If the validation fails, repair the non-conforming output th
+> L23: The TypeScript/JavaScript package requires Node.js 24.22.1 or newer.
 
 ## 星数曲线
 
@@ -55,4 +56,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-26 · 置信度 high · 依据 README sha `999768bb602a` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-30 · 置信度 high · 依据 README sha `3471f8ef4b2e` · [字段定义](../../DATASET.md)*

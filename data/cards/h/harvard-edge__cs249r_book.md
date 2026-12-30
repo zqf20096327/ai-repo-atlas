@@ -1,10 +1,10 @@
 # harvard-edge/cs249r_book
 
-⭐ 30,833 · Python · NOASSERTION · 推送 2026-12-29 · [GitHub](https://github.com/harvard-edge/cs249r_book) · [官网](https://mlsysbook.ai) · 组织维护 · 中文 README
+⭐ 30,833 · Python · NOASSERTION · 推送 2026-12-29 · [GitHub](https://github.com/harvard-edge/cs249r_book) · [官网](https://mlsysbook.ai) · 组织维护
 
-**面向学生与教师的机器学习系统开源教材（四卷）**
+**哈佛 CS249r 开源机器学习系统教材系列（四卷）及配套教学工具**
 
-哈佛 CS249r 课程发展而来的开源教材系列，覆盖单机执行、分布式扩展、智能体系统与物理 AI 四卷；配套 TinyTorch（从零构建 ML 框架）、MLSys·im 模拟器、硬件套件、学习卡片、题库与讲义幻灯片等组件，各组件可独立使用。第一卷已由 MIT Press 出版，第三、四卷为开放草稿，作者声明尚不宜引用或教学使用。
+一套关于机器学习系统如何构建及其设计原理的开放教材，分四卷：单机执行、跨数据中心扩展、Agentic 系统、物理 AI。仓库内含配套组件：TinyTorch（20 个模块从零构建 ML 框架）、MLSys·im 模拟器、Arduino/Raspberry Pi 等硬件套件、学习单、讲师中心与讲义幻灯片。Vol I 已由 MIT Press 出版，Vol III/IV 为开放草稿，作者注明尚不可引用或用于教学。
 
 ## 筛选速览
 
@@ -26,16 +26,17 @@
 
 ## 能力要点
 
-- 四卷结构：单机系统、集群扩展、Agentic 系统、物理 AI
-- TinyTorch 以 20 个渐进模块让学生从零构建 ML 框架
-- MLSys·im 模拟器建模内存、算力、网络与能耗限制
-- StaffML 题库含 9000+ 系统设计题
+- 四卷结构覆盖单机、集群、Agent 与物理系统
+- TinyTorch：20 个渐进模块从张量到 transformer 构建框架
+- MLSys·im 模拟器对内存、计算、网络与能耗极限建模
+- 9,000+ 道系统设计题的 StaffML 题库
 
 ## 适用场景
 
-- 自学机器学习系统的原理与工程实践
-- 教师按 syllabus 组织系统方向的课程
-- 配合硬件套件在嵌入式设备上部署模型实验
+- 系统学习机器学习系统的原理与工程实践
+- 大学课程采用其大纲、幻灯片与硬件套件授课
+- 通过 TinyTorch 动手实现 ML 框架组件
+- 准备系统设计面试时练习 StaffML 题库
 
 ## 场景标签
 
@@ -45,7 +46,7 @@
 
 > L10:  An open textbook series on how machine learning systems are built and why they are built that way, with companion 
 > L121: The textbook spans four volumes. Each one widens the boundary of the system and raises the cost of failure, so the
-> L160: > ⚠️ *Volumes III and IV are open drafts. Chapters are added, reorganized, and rewritten as my understanding grows
+> L63: Teaching AI engineering this way takes more than a book, which is why everything lives in one repository. Each part
 
 ## 星数曲线
 
@@ -61,4 +62,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-26 · 置信度 high · 依据 README sha `259fa7f5b07b` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-30 · 置信度 high · 依据 README sha `4f817e625a73` · [字段定义](../../DATASET.md)*

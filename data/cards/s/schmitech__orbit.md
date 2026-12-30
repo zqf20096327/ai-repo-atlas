@@ -2,9 +2,9 @@
 
 ⭐ 383 · Python · Apache-2.0 · 推送 2026-12-29 · [GitHub](https://github.com/schmitech/orbit) · [官网](https://schmitech.ai) · 组织维护
 
-**自托管 AI 网关：统一端点做私有 RAG、数据问答与 agent**
+**自托管 AI 网关：私有 RAG、自然语言数据访问与 agent 工具调用**
 
-以 OpenAI 兼容端点形式对外提供的服务，用户通过同一接口查询数据库、文档与 API。管理面板内置监控、API key、用户、审计日志与 MCP 工具管理。通过 YAML 适配器接入 SQL/NoSQL/文件/向量库/API，带混合检索与重排序；支持本地或云端模型、provider 回退、MCP 工具调用、A2A 协调，以及带概率输出的结构化决策。数据存储可选 SQLite/PostgreSQL/MongoDB，支持气隙部署。Docker 镜像分五种 flavor，本地运行需 Python 3.12+ 与 Ollama。
+ORBIT（Open Retrieval-Based Inference Toolkit）是一个 Apache 2.0 的自托管 AI 网关，将 RAG、agent 托管与自然语言数据访问整合到一个 OpenAI 兼容端点后。用户通过 YAML 配置适配器连接文件、SQL、NoSQL、向量库和 API，经统一端点用本地或托管模型提问；支持 MCP 工具调用、A2A 多 agent 协作、结构化决策输出。内置监控、API key、用户管理、审计日志与预算控制的 admin UI。提供多种 Docker 镜像（内置 Ollama/llama.cpp 或对接 OpenAI/Gemini 等云 API），支持气隙部署。
 
 ## 筛选速览
 
@@ -20,27 +20,27 @@
 
 ## 能力要点
 
-- 一个 OpenAI 兼容端点接入文件、SQL、NoSQL、向量库与 API 适配器
-- 五种 Docker flavor：Ollama 内置本地推理，另支持 OpenAI/Gemini/OpenRouter/Cohere
-- 管理面板含 SSO、角色访问、PII 检测、配额、审计日志与成本估算
-- MCP 工具调用与 A2A/异步消息的 agent 协调
+- 一个 OpenAI 兼容端点统一查询文件、SQL、NoSQL、向量库与 API，支持混合检索与重排序
+- 本地（Ollama/llama.cpp）与托管（OpenAI/Gemini/OpenRouter/Cohere）多后端可切换，支持 provider fallback 与自动模型选择
+- MCP 工具调用、技能路由、A2A 多 agent 协作
+- 内置 SSO、RBAC、PII 检测、审计日志、预算与成本告警，无付费门槛
 
 ## 适用场景
 
-- 用自然语言查询自有 SQL/NoSQL 数据库与文档
-- 在内网或气隙环境自托管私有 LLM 网关
-- 为多个数据源构建统一 RAG 问答服务
-- 集中配置 MCP 工具并路由到专项 agent 技能
+- 在自己的基础设施（含气隙环境）上部署私有 RAG 问答
+- 用自然语言查询公司数据库、文档和 API
+- 为团队统一管理 LLM 接入的 key、配额、预算与审计
+- 构建调用 MCP 工具并协同执行的 agent 应用
 
 ## 场景标签
 
-`RAG` `模型网关` `数据分析` · 领域:Agent 开发
+`RAG` `模型网关` `数据分析` `多智能体` · 领域:Agent 开发
 
 ## 证据(README 行号)
 
 > L10:  Self-hosted AI gateway for RAG, agents, and natural-language data access. Works with local or hosted models.
-> L245: An AI gateway, retrieval engine, and agent host in one Apache 2.0 project, with no gated features.
-> L250: |**Your choice of models**|Use local or hosted models through one OpenAI-compatible API, with provider fallbacks. 
+> L260: An AI gateway, retrieval engine, and agent host in one Apache 2.0 project, with no gated features.
+> L296: |**Build agents**|MCP tools · Automatic skill routing · A2A · Adapter creation|
 
 ## 星数曲线
 
@@ -56,4 +56,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-28 · 置信度 mid · 依据 README sha `676b0ee41490` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-30 · 置信度 mid · 依据 README sha `5729ba2671f9` · [字段定义](../../DATASET.md)*

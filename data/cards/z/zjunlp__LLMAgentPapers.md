@@ -2,9 +2,9 @@
 
 ⭐ 3,156 · 推送 2026-12-29 · [GitHub](https://github.com/zjunlp/LLMAgentPapers) · 组织维护 · 中文 README
 
-**面向研究者的 LLM 智能体必读论文清单**
+**LLM Agent 论文精选清单：按主题分类的研究文献集**
 
-由浙江大学 zjunlp 团队维护的论文聚合仓库，收录 LLM Agent 领域必读论文，按 Overview、Agent（含 Personality、Memory、Planning 等子类）等类别组织，每条附 arXiv 摘要链接与作者、时间信息。仓库以 Awesome List 形式发布，采用 MIT 许可，并链接同团队的其他论文清单（推理、知识编辑）。本体是论文目录而非软件，无安装或运行方式。
+由浙江大学 zjunlp 团队维护的论文列表仓库，收录大语言模型 Agent 方向的论文条目，按 Overview、Agent（Personality/Memory/Planning 等小节）等类别组织，每条目附 arXiv 链接与作者信息。仓库以 MIT 许可开源，并连带维护 Prompt4ReasoningPapers、KnowledgeEditingPapers 等其他论文清单；News 区记录了仓库创建（2023-06，多智能体主题）及团队后续发布的论文（KnowAgent）。无安装或运行说明，属文献索引性质。
 
 ## 筛选速览
 
@@ -20,26 +20,25 @@
 
 ## 能力要点
 
-- 按类别组织的 LLM Agent 论文清单（综述/人格/记忆/规划等）
-- 每条论文附 arXiv 链接、作者与时间
-- 链接同系列清单：Prompt4ReasoningPapers、KnowledgeEditingPapers
-- 记录新增论文与仓库创建动态
+- 按 Overview/Agent 等类别组织论文条目，各条目附 arXiv 链接
+- 由浙大 zjunlp 团队维护，News 区跟踪团队相关论文发布
+- MIT 许可，并关联同团队多个论文清单仓库
 
 ## 适用场景
 
-- 科研入门时系统查找 LLM Agent 领域文献
-- 按人格/记忆/规划等主题定位相关论文
-- 跟踪该团队及其关联论文清单的更新
+- 入门 LLM Agent 研究前查找综述与代表性论文
+- 按人格/记忆/规划等主题检索相关文献
+- 跟踪 LLM Agent 领域的论文动态
 
 ## 场景标签
 
-`精选清单` · 领域:学习与行业
+`精选清单` `科研工具` · 领域:学习与行业
 
 ## 证据(README 行号)
 
 > L6: Must-read Papers on Large Language Model Agents.
+> L21: ## 📜Content
 > L25: ## 🌄 Papers
-> L81: ### 🤖 Agent
 
 ## 星数曲线
 
@@ -55,4 +54,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-27 · 置信度 high · 依据 README sha `79e46a7b9ff7` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-30 · 置信度 high · 依据 README sha `a8674b6b05cc` · [字段定义](../../DATASET.md)*

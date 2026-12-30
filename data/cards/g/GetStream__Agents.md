@@ -2,9 +2,9 @@
 
 ⭐ 8,274 · Go · Apache-2.0 · 推送 2026-12-29 · [GitHub](https://github.com/GetStream/Agents) · [官网](https://getstream.io/agents/) · 组织维护
 
-**给开发者的 Go 后端：用 YAML 与 SDK 快速搭建文本/语音/视频 Agent**
+**Go 后端框架：构建文本、语音、视频 AI Agent**
 
-Stream Agents 是一个以 Go 实现的 Agent 后端，用于构建文本、语音和视频 Agent，提供 Python、Node、Go、Ruby、PHP、.NET、Rust 等服务端 SDK 与 Swift/Kotlin/React/Flutter 等客户端 SDK。Agent 通过文件夹结构和 YAML 定义，集成路由、知识、工具、MCP、电话、沙箱、记忆与会话持久化等组件；内置模拟与监控、token 统计与消费限额。支持自托管或使用托管版（含免费额度与按量计费），声明 HIPAA/SOC 2/ISO 27001 合规。
+Stream Agents 是用 Go 编写的 Agent 后端框架，Agent 通过文件夹结构与 YAML 定义，服务端 SDK 覆盖 Python、Node、Go、Ruby、PHP、.NET、Rust，客户端 SDK 覆盖 Swift、Kotlin、React、Flutter、React Native。内置护栏、知识库、路由、连接器、沙箱、电话、记忆与持久化组件，支持会话监控、token 用量统计与按日/周/月的消费限额，可自托管或使用托管版（含免费额度与按量计费）。
 
 ## 筛选速览
 
@@ -21,20 +21,19 @@ Stream Agents 是一个以 Go 实现的 Agent 后端，用于构建文本、语�
 ## 能力要点
 
 - 文件夹结构 + YAML 定义 Agent，CLI 一键初始化与测试
-- 7 种后端语言 SDK 与 4 类客户端 SDK（Swift/Kotlin/React/Flutter）
-- 内置 LLM/STT 路由、知识、MCP 工具、电话收拨、沙箱与记忆
-- token 用量统计、按日/周/月的消费限额与模拟回归测试
+- 文本、语音、视频三类 Agent，多语言服务端与客户端 SDK
+- 内置模拟测试与监控，支持 token 用量统计和消费限额
+- 连接器生态：Slack、WhatsApp、Salesforce、Notion 等及自定义 MCP 服务器
 
 ## 适用场景
 
-- 为应用添加文本/语音/视频 AI Agent 能力
-- 构建客服支持或内容审核类 Agent
-- 需要自托管并控制模型与成本的团队
-- 在 Slack/WhatsApp 等渠道接入消息型 Agent
+- 为自己的应用添加客服/支持类对话 Agent
+- 搭建可接打电话的语音 Agent
+- 需要可控成本与自托管基础设施的 Agent 部署
 
 ## 场景标签
 
-`Agent 框架` · 领域:Agent 开发
+`Agent 框架` `语音 Agent` `聊天机器人` · 领域:Agent 开发
 
 ## 证据(README 行号)
 
@@ -55,4 +54,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-16 · 置信度 high · 依据 README sha `7a318cd78cc4` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-30 · 置信度 high · 依据 README sha `1209d8e5129a` · [字段定义](../../DATASET.md)*

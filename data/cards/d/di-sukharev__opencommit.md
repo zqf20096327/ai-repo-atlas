@@ -2,15 +2,15 @@
 
 ⭐ 7,560 · JavaScript · MIT · 推送 2026-12-28 · [GitHub](https://github.com/di-sukharev/opencommit) · [官网](https://www.npmjs.com/package/opencommit) · 个人维护
 
-**为开发者用 LLM 自动生成 git 提交信息的 CLI 工具**
+**面向开发者的 Git 提交信息生成 CLI 工具**
 
-以 `oco` 命令运行的 git 提交信息生成 CLI：对暂存更改调用 LLM 生成符合 Conventional Commit 的提交信息，支持 GitMoji、多语言输出、提交描述后缀、@commitlint 提示模块切换等配置项。默认使用 OpenAI，可切换至 Anthropic、Azure、Gemini、Groq、DeepSeek、OpenRouter 等十余个云端提供方，也支持通过 Ollama 或 llama.cpp 使用本地模型，并可配置任意 OpenAI 兼容网关地址。通过 npm 全局安装，API key 存于本地配置文件。
+以 CLI 命令 `oco` 运行的工具，读取暂存的改动并调用 LLM 生成提交信息。支持多 provider 配置（OpenAI、Anthropic、Azure、Gemini、Groq、Mistral、DeepSeek、OpenRouter 等），并可通过 Ollama 或 llama.cpp 使用本地模型。提供 GitMoji、提交说明、多语言、代理、自定义 prompt 模块（@commitlint）等配置项，API key 存于本地配置文件。需 npm 全局安装并配置 API key 或本地推理端点。
 
 ## 筛选速览
 
 | 维度 | 判定 | 备注 |
 |---|---|---|
-| AI 角色 | `ai-native` | 本体是模型或模型工具 |
+| AI 角色 | `ai-ecosystem` | LLM/agent 周边工具 |
 | 许可风险 | `permissive` | MIT |
 | 部署形态 | `library` | 以包/库形式分发 |
 | 模型依赖 | local-ok | 支持本地模型 |
@@ -20,26 +20,25 @@
 
 ## 能力要点
 
-- 对暂存更改一键生成提交信息，支持 GitMoji 与多语言输出
-- 支持十余个 LLM 提供方及 OpenAI 兼容网关自定义 URL
-- 可接入本地 Ollama 或 llama.cpp 服务，支持远程端点
-- 提供 @commitlint 提示模块与 7 天缓存的多提供方模型列表管理
+- 一条命令为暂存改动生成提交信息
+- 支持 10+ LLM provider 及 OpenAI 兼容网关自定义 URL
+- 支持 Ollama/llama.cpp 本地模型推理
+- GitMoji、多语言 locale、@commitlint prompt 模块可配置
 
 ## 适用场景
 
-- 为日常暂存的代码更改快速生成规范的提交信息
-- 在没有外网的开发机上用 Ollama 本地模型生成提交信息
-- 让团队提交信息遵循项目自己的 @commitlint 规则
+- 日常开发中快速生成规范的 conventional commit 信息
+- 断网或隐私敏感环境下用本地 Ollama/llama.cpp 模型生成提交信息
+- 团队统一提交信息风格并支持多语言描述
 
 ## 场景标签
 
-`代码生成` · 领域:编码与开发
+ · 领域:开发者工具/版本控制
 
 ## 证据(README 行号)
 
-> L5:  Auto-generate meaningful commits in a second
-> L36: You can call OpenCommit with `oco` command to generate a commit message for your staged changes:
-> L45: ### Running locally with Ollama
+> L14: ## Setup OpenCommit as a CLI tool
+> L166: OCO_AI_PROVIDER=<openai (default), anthropic, azure, ollama, llamacpp, mlx, gemini, flowise, groq, mistral, deepse
 
 ## 星数曲线
 
@@ -55,4 +54,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-02 · 置信度 high · 依据 README sha `05ac1e41ac72` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-30 · 置信度 high · 依据 README sha `64bc744a14fa` · [字段定义](../../DATASET.md)*

@@ -2,15 +2,15 @@
 
 ⭐ 3,841 · Python · Apache-2.0 · 推送 2026-12-29 · [GitHub](https://github.com/PrismML-Eng/Bonsai-demo) · [官网](https://prismml.com/) · 组织维护
 
-**在 Mac/CUDA/Vulkan/ROCm/CPU 本地运行 Bonsai 系列小模型的服务器与脚本集**
+**在 Mac/Linux/Windows 本地运行 Bonsai 系列小体积模型的演示脚本集**
 
-PrismML 的 Bonsai 模型本地运行演示仓库：通过 setup.sh 拉取 llama.cpp 分支二进制与模型权重（默认 Bonsai 2.5 27B，约 6.4-7.6 GB），启动本地推理服务器（localhost:8080）提供聊天、视觉输入、工具调用与 Open WebUI/代码解释器集成；Apple Silicon 可走 MLX 后端。支持 2B/4B/9B/27B 多尺寸、GGUF/MLX 两种格式、三种量化打包，通过环境变量配置 GPU offload、上下文长度、思考模式等。
+提供一组安装与启动脚本，本地下载并运行 PrismML 的 Bonsai 2.5 27B 及 Bonsai 2 系列（2B/4B/9B/27B）模型，输出聊天、视觉问答与工具调用能力；默认通过 llama.cpp fork 的预编译二进制在 8080 端口起服务，可选 MLX 后端（Apple Silicon）、Open WebUI 与代码解释器。setup.sh 自动检查系统依赖、创建 Python venv 并下载权重；默认打包为约 1.75 bits/weight 的低比特格式，模型文件也可在官方 llama.cpp b11556+ 上运行。
 
 ## 筛选速览
 
 | 维度 | 判定 | 备注 |
 |---|---|---|
-| AI 角色 | `ai-ecosystem` | LLM/agent 周边工具 |
+| AI 角色 | `ai-native` | 本体是模型或模型工具 |
 | 许可风险 | `permissive` | Apache-2.0 |
 | 部署形态 | `None` |  |
 | 模型依赖 | local-ok | 支持本地模型 |
@@ -20,26 +20,26 @@ PrismML 的 Bonsai 模型本地运行演示仓库：通过 setup.sh 拉取 llama
 
 ## 能力要点
 
-- Bonsai 2.5 GGUF 内置 MTP draft head，服务器默认启用投机解码
-- 支持视觉输入（图片/截图/PDF）、原生 tool_calls 与 MCP 服务器
-- 2B/4B/9B/27B 多尺寸，GGUF 与 MLX 2-bit 格式
-- 环境变量驱动的启动器：GPU offload、上下文、4-bit KV 缓存等可配
+- 两命令启动：setup.sh 下载模型与二进制，脚本起本地服务（localhost:8080）
+- 支持 GGUF 与 MLX 2-bit 两种格式，覆盖 CUDA/Vulkan/ROCm/Metal/CPU 后端
+- 原生 OpenAI 风格 tool_calls、MCP 支持、视觉输入与 262K 上下文
+- GGUF 内置 MTP draft head，默认启用投机解码
 
 ## 适用场景
 
-- 在没有云服务的 Mac/PC 上本地跑一个 27B 级 agentic 模型
-- 用本地服务器给 Open WebUI 或自写客户端提供 OpenAI 风格 API
-- 在 Apple Silicon 上通过 MLX 后端跑 Bonsai 2 的文本/图像/工具调用
+- 在本地电脑上跑通 Bonsai 模型的聊天与图像问答
+- 测试低比特量化模型的工具调用能力
+- 为 agent 应用接入本地小模型服务
 
 ## 场景标签
 
-`推理引擎` · 领域:训练与推理
+`推理引擎` `模型量化` · 领域:训练与推理
 
 ## 证据(README 行号)
 
-> L16: Run **Bonsai 2.5 27B**, and the **Bonsai 2** family (2B, 4B, 9B, 27B), locally on Mac (Metal),
-> L73: Quick Start below gets you there in two commands: `./setup.sh` downloads Bonsai 2.5 27B, then
-> L144: `setup.sh` fetches the llama.cpp binaries for your machine and the Bonsai 2.5 27B
+> L18: Run **Bonsai 2.5 27B**, and the **Bonsai 2** family (2B, 4B, 9B, 27B), locally on Mac (Metal),
+> L26: **Bonsai 2.5 27B is this demo's default**: the agentic release of the Bonsai 27B line, built for
+> L76: `./scripts/start_llama_server.sh` gives you chat, vision and tools at http://localhost:8080.
 
 ## 星数曲线
 
@@ -55,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-12 · 置信度 high · 依据 README sha `065a7387dae0` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-30 · 置信度 high · 依据 README sha `0d10ca1d1122` · [字段定义](../../DATASET.md)*

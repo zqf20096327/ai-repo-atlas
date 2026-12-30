@@ -2,9 +2,9 @@
 
 ⭐ 6,392 · TypeScript · NOASSERTION · 推送 2026-12-29 · [GitHub](https://github.com/KunAgent/Kun) · [官网](https://www.kun-agent.com) · 组织维护 · 中文 README
 
-**本地优先的 AI 工作台：代码/文档/论文/Agent 一体**
+**本地优先的多 Agent 工作台：编码/写作/设计/研究一站式**
 
-跨平台桌面应用，由本地 `kun serve` HTTP/SSE 运行时支撑，GUI 与终端 TUI 共享同一会话、审批、记忆与缓存。工作区覆盖代码与 Git、Design 画布、文档与 LaTeX 论文、Colab/Jupyter Notebook、Agent 单聊/群聊与编排（Autopilot、Graph Mode）。数据默认留在本地，工具调用需显式审批，记忆可查看编辑。采用 PolyForm Noncommercial 1.0.0 许可，支持 macOS/Windows/Linux 安装包及源码运行。
+Kun 是一个本地优先的桌面 AI 工作台，整合 Code（项目、终端、Git 与 diff 审查）、Design & 3D（原型画布与 3D 模型预览）、Work（文档、论文、LaTeX、表格）、Notebooks（Colab/Jupyter 训练管理）与 Agent 聊天编排等模块。桌面 GUI 与终端 TUI 共享本地 HTTP/SSE 运行时 `kun serve`，会话、审批与模型设置在两者间同步。模型接入支持 API key、订阅或本地服务，内置本地模型网关可复用同一套 provider 配置。采用 PolyForm Noncommercial 1.0.0 许可。
 
 ## 筛选速览
 
@@ -20,27 +20,27 @@
 
 ## 能力要点
 
-- GUI 与 TUI 共享同一本地运行时、会话与审批
-- 接入外部 Agent（Claude Code、Codex、OpenCode 等）与本地模型网关
-- LaTeX 论文项目与论文库、Colab GPU 训练任务监控
-- 本地优先：JSONL/Markdown 本地存储、显式审批、可检查的长期记忆
+- 桌面 GUI 与终端 TUI 共享同一 `kun serve` 本地运行时
+- 接入内置 Agent 与外部引擎（Claude Code、Codex、OpenCode 等 ACP/CLI）
+- 内置本地模型网关，provider 配置可被其他工具复用
+- 工具调用、工作区、远程桌面均需显式审批，数据留本地
 
 ## 适用场景
 
-- 在单一桌面端完成编码、写作、论文与 Agent 协作
-- 通过本地网关复用多家模型与本地 Ollama 配置
-- 用 Colab/Jupyter 跑训练并监控 GPU 与日志
-- 手机或浏览器远程访问桌面进行任务处理
+- 在一个工作台里完成编码、文档撰写与原型设计
+- 用 /swarm 并行执行多个任务并汇总结果
+- 管理 Colab/Jupyter 训练任务并监控 GPU 指标
+- 通过本地网关统一管理多个模型 provider 配置
 
 ## 场景标签
 
-`AI 助手` `编码 Agent` `多智能体` `模型网关` · 领域:Agent 开发
+`模型网关` `多智能体` `编码 Agent` `AI 助手` · 领域:Agent 开发
 
 ## 证据(README 行号)
 
-> L5:  A local-first AI workbench for code, documents, notebooks, and multi-Agent work.
-> L25: Kun is a cross-platform desktop app backed by a single local HTTP/SSE runtime (`kun serve`). Instead of splitting c
-> L40: - **Models, subscriptions & local gateway**: Bring your own API keys, subscriptions, or local models—covering DeepS
+> L5:  A local-first AI workbench for coding, design, documents, and notebooks with multiple Agents.
+> L40:  Agent chats: one-on-one or group chats with personal Agents, Codex, Claude Code and OpenCode
+> L50: - **Models, subscriptions & local gateway**: Bring API keys, subscriptions, or local models—DeepSeek (including nat
 
 ## 星数曲线
 
@@ -56,4 +56,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-21 · 置信度 high · 依据 README sha `fb0ffe71d84b` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-30 · 置信度 high · 依据 README sha `25dc0cbedbcc` · [字段定义](../../DATASET.md)*

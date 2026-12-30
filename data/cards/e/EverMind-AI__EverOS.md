@@ -2,9 +2,9 @@
 
 ⭐ 14,230 · Python · Apache-2.0 · 推送 2026-12-29 · [GitHub](https://github.com/EverMind-AI/EverOS) · [官网](https://evermind.ai/everos) · 组织维护 · 中文 README
 
-**为 AI Agent 提供共享本地 Markdown 长期记忆的运行时**
+**给 AI agent 共享的本地优先 Markdown 长期记忆运行时**
 
-以本地 ~/.everos/ 下的真实 .md 文件为存储的 Agent 共享长期记忆运行时，通过插件或 MCP 服务器接入 Claude Code、Codex、OpenClaw 等 31 个客户端，使不同 Agent 间可共享用户偏好、技能与知识；支持多模态输入（图片/PDF/音频/Office），检索依赖可选的 embedding 与 rerank 配置，零外部数据库服务器（内嵌 SQLite 与 LanceDB），Apache-2.0 许可，Python 3.12+ 运行，亦可连接云托管版。
+本地优先的 agent 长期记忆运行时：把记忆以真实 .md 文件存储在 ~/.everos/ 下，按 user_id/app_id/project_id 分层，包含用户画像、事件记录、可复用 SKILL.md 与共享知识；无需外部数据库服务，内置嵌入式 SQLite 与 LanceDB 做检索索引。以 Python 包提供（pip install everos），启动本地 MCP 服务器（Streamable HTTP），并通过插件、SDK 与 Cloud MCP 接入 31 个 agent 宿主（Claude Code、Codex、Cursor、OpenClaw、Dify 等），支持多模态输入（图片、PDF、音频、Office）。
 
 ## 筛选速览
 
@@ -27,16 +27,16 @@
 
 ## 能力要点
 
-- 记忆以本地 Markdown 文件存储，可用 VS Code/Obsidian/Git 查看与版本管理
-- 通过插件/MCP 接入 31 个 Agent 宿主，跨 Agent 共享记忆
-- 支持多模态输入：图片、PDF、音频、Office 文档
-- 内嵌 SQLite 与 LanceDB，无外部数据库服务器依赖
+- 记忆以真实 .md 文件落盘，可用 Git/Obsidian/VS Code 查看编辑
+- 本地 MCP 服务器（everos server start）与零安装 Cloud MCP 两种接入方式
+- 11 个官方宿主插件与覆盖 31 个本地宿主的 EverMe CLI
+- 多模态输入支持（图片/PDF/音频/Office，含声纹识别参考栈）
 
 ## 适用场景
 
-- 让多个编码 Agent 共享项目决策与上下文记忆
-- 为声纹会议室、智能座舱、智能眼镜等共享设备提供跨会话记忆
-- 本地自托管构建 Agent 记忆后端
+- 让 Claude Code 记住我在 Codex 里做过的决策
+- 多个 agent 共享同一份本地长期记忆与用户偏好
+- 在声纹会议室、智能座舱、眼镜等边缘设备上做按人记忆
 
 ## 场景标签
 
@@ -45,9 +45,8 @@
 ## 证据(README 行号)
 
 > L1: EverOS: shared, local-first Markdown memory for every AI agent
-> L13:  Real Markdown files on your disk — not a database black box, not a virtual filesystem.
-> L114: Self-host locally with **Python 3.12+** and one LLM API key (defaults to OpenRouter; supports any OpenAI-compatibl
-> L207:  EverOS (this repo) Local-first, Markdown-native long-term memory runtime for agents and devices.
+> L57: EverOS stores persisted memory as **real `.md` files in `~/.everos/`** — inspect in VS Code, browse in Obsidian, ve
+> L115: Self-host locally with **Python 3.12+** and one LLM API key (defaults to OpenRouter; supports any OpenAI-compatibl
 
 ## 星数曲线
 
@@ -63,4 +62,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-26 · 置信度 high · 依据 README sha `acfe41304925` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-30 · 置信度 high · 依据 README sha `ac44343451ce` · [字段定义](../../DATASET.md)*

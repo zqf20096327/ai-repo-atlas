@@ -2,9 +2,9 @@
 
 ⭐ 6,519 · Swift · MIT · 推送 2026-12-29 · [GitHub](https://github.com/onehumanbeing/esp32-iphone-agent) · [官网](https://manina.ai/llm?ref=github) · 个人维护 · 中文 README
 
-**用 $7 ESP32 让 AI 操控真 iPhone/Android 的开源 agent**
+**用 $7 ESP32 板让 AI 操控真实 iPhone 的开源 agent**
 
-以 ESP32-S3 板作眼睛（AirPlay 屏幕镜像接收 H.264）与手（USB/蓝牙 HID 注入点击滑动），iPhone 上的 ESP32 Agent 应用内运行 planner+actor 闭环：指针校准、细点微调、屏幕变化校验、运行录制回放。无需越狱、Mac、Xcode 或开发者账号，支持 iOS 16.4+ 与 Android 6.0+。视觉模型可用内置免费线路、Manina API 或任意 OpenAI 兼容端点；亦提供 Manina CLI、MCP server 及 Locate API（$0.0003/次）。限制：每步需数秒，热点模式消耗蜂窝流量。
+以 ESP32-S3 板替代 Mac/Xcode tether 方案：板子通过 AirPlay（H.264 over TCP :7201）获取屏幕画面作为"眼睛"，通过 USB/蓝牙 HID 注入点击与滑动作为"手"，配套 iOS/Android App 内运行 planner+actor 模型形成闭环（指针校准、屏幕变化验证、步骤回放）。兼容任何 OpenAI 兼容视觉模型或内置免费线路，支持 Siri/快捷方式触发、MCP 服务器与 CLI（esp32agent、manina）。无需越狱、开发者账号或 Mac。限制：每步需数秒，需购买板子，热点模式消耗蜂窝数据。
 
 ## 筛选速览
 
@@ -20,17 +20,17 @@
 
 ## 能力要点
 
-- ESP32-S3 一键网页烧录，手机独立运行任务（无电脑/越狱）
-- 内置 planner+actor 闭环：指针校准、变化验证、逐步回放
-- 支持 USB 与蓝牙 HID 双模式，可接入任意 OpenAI 兼容视觉模型
-- 提供 MCP server、Manina CLI 与付费 Locate API
+- $7 ESP32-S3 板实现 AirPlay 取屏 + USB/蓝牙 HID 输入，浏览器一键刷写固件
+- 支持任意 OpenAI 兼容视觉模型、内置免费 AI 线路或 Manina API
+- 提供 MCP 服务器（npx esp32agent mcp）与 Manina CLI 接入编码 agent
+- Manina-4B-HD-1.0 开源权重 grounding 模型，附 Locate API
 
 ## 适用场景
 
-- 让 AI 自主完成手机 App 内的任务操作
-- 在无 Mac/开发者账号条件下做 iPhone 自动化
-- 通过 MCP 在 Claude Code/Cursor 中驱动真机测试
-- 用 Midscene 在真 iPhone 上跑自然语言 E2E 测试
+- 让 AI 在真实 iPhone 上自动完成 App 操作任务
+- 为 iOS 应用做自然语言端到端自动化测试（Midscene 集成）
+- 从 Cursor/Claude Code 等编码 agent 通过 MCP 驱动手机
+- 无 Mac/开发者账号条件下的 iPhone 自动化
 
 ## 场景标签
 
@@ -39,8 +39,8 @@
 ## 证据(README 行号)
 
 > L18:  An AI agent that uses a real iPhone like a person.
-> L111: - **Closed-loop brain (the app).** Decodes frames in the background (with Dynamic Island status), runs planner + a
-> L126: |**Vision model**|Built-in free line, Manina API, or any OpenAI-compatible vision endpoint.|
+> L78: For commercial use, use the hosted Manina API or any OpenAI-compatible vision model.
+> L113: - **Closed-loop brain (the app).** Decodes frames in the background (with Dynamic Island status), runs planner + a
 
 ## 星数曲线
 
@@ -56,4 +56,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-19 · 置信度 high · 依据 README sha `308d2acfa00e` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-30 · 置信度 high · 依据 README sha `f6df5604ed9c` · [字段定义](../../DATASET.md)*

@@ -2,9 +2,9 @@
 
 ⭐ 3,624 · JavaScript · NOASSERTION · 推送 2026-12-29 · [GitHub](https://github.com/Natively-AI-assistant/natively-cluely-ai-assistant) · [官网](https://heynatively.com) · 组织维护
 
-**面向求职者的实时 AI 面试助手与无机器人会议笔记应用**
+**面向求职者的实时 AI 面试助手与无机器人会议记录工具**
 
-运行于 macOS 12+ 和 Windows 10/11 的桌面应用，为面试者提供屏幕共享不可见的悬浮层实时答题（行为面、编码、系统设计），并为会议生成笔记、行动项与跟进邮件草稿，无需机器人加入 Zoom/Meet/Teams。支持自带 API key 或 Ollama 本地模型（个人使用免费），也提供托管 API 与 Pro 订阅；会议数据存储在本机。许可为 source-available 个人使用许可，商用需书面授权。
+运行于 macOS 12+ 与 Windows 10/11 的桌面应用：面试场景下监听问题并在屏幕共享不可见的悬浮层中给出答案，支持编码与系统设计轮截图解题；通话结束后本地生成会议纪要、行动项与跟进邮件，无需机器人加入 Zoom/Meet/Teams。支持自带 API key、本地 Ollama 模型或官方托管 API；个人非商业用途免费，商业使用需书面许可。
 
 ## 筛选速览
 
@@ -20,16 +20,16 @@
 
 ## 能力要点
 
-- 隐藏于屏幕共享之外的悬浮层实时答题（⌘H 截题 / ⌘↵ 出答案）
-- 无机器人入会：从本机录音并生成转写、笔记、行动项与跟进邮件
-- 支持自带 API key、Ollama 本地模型与设备端语音识别
-- 提供 Pro 模板（29 种笔记模板）、GitHub 项目上下文等扩展功能
+- 悬浮层实时回答面试问题，屏幕共享中不可见
+- 端侧录音转写，无机器人加入会议，数据存于本机
+- 支持自带 API key、Ollama 本地模型或托管 API
+- 通话结束即生成纪要、跟进邮件与说话人标签
 
 ## 适用场景
 
-- 行为面/编码面/系统设计面试中获取实时提示与代码思路
-- 会议结束后自动生成总结、行动项与跟进邮件
-- 隐私敏感场景下用 Ollama 本地模型全程离线运行
+- 行为面/编码面/系统设计轮实时获取作答参考
+- 线上会议后自动产出纪要与跟进邮件
+- 隐私敏感场景下全程本地运行会议助手
 
 ## 场景标签
 
@@ -39,6 +39,7 @@
 
 > L5: **Natively is a desktop AI interview assistant that helps job seekers answer live interview questions, and a bot-fre
 > L105: Natively is for people in live conversations where a good answer matters: job seekers in behavioral, coding and sy
+> L113: |**Natively**|Free for personal use on your own keys or Ollama, no time limit; 30-minute free trial on Natively's 
 
 ## 星数曲线
 
@@ -54,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-24 · 置信度 mid · 依据 README sha `842ae4d28f60` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-30 · 置信度 mid · 依据 README sha `7f274798c6c9` · [字段定义](../../DATASET.md)*

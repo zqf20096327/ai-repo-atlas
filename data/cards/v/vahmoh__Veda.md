@@ -2,44 +2,44 @@
 
 ⭐ 378 · Rust · GPL-3.0 · 推送 2026-12-29 · [GitHub](https://github.com/vahmoh/Veda) · [官网](https://www.vedaos.org) · 个人维护
 
-**内置系统级 agent 的 Rust 桌面操作系统，双模式切换**
+**可用语音对话驱动的 Rust 从零编写的开源操作系统**
 
-用 Rust 编写的操作系统：能力型微内核、用户态服务、经hypervisor中的 Linux VM 驱动硬件，附带完整桌面（窗口系统、浏览器、文件管理器、终端等）。核心机制是系统级 agent：应用声明类型化动作供 agent 调用（内置超100个），危险操作需用户同意；提供本地语言模型（离线运行）或接入 Anthropic/OpenAI 模型的选项。限制：目前运行于 QEMU 或 x86-64 PC，构建需 Linux 主机与 KVM。
+用 Rust 从零编写的开源操作系统，围绕内置 agent 构建：应用向 agent 声明可执行动作（100 余项），通过语音或文本下发指令，由 agent 在应用内执行。支持本地语言模型离线运行（听、想、说均不联网），也可配置 Anthropic 或 OpenAI API key。不可逆操作需用户确认。提供 USB 启动试用镜像、QEMU 虚拟机运行与源码构建三种方式，支持与 Windows/Linux 并存安装。硬件支持尚处早期，AMD 处理器支持在 main 分支。
 
 ## 筛选速览
 
 | 维度 | 判定 | 备注 |
 |---|---|---|
-| AI 角色 | `ai-enhanced` | 去掉 AI 部分产品仍成立 |
+| AI 角色 | `ai-native` | 本体是模型或模型工具 |
 | 许可风险 | `viral` | GPL-3.0 |
 | 部署形态 | `None` |  |
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |
 | 安装摩擦 | `high` | 编译与系统依赖俱全 |
-| 成熟度 | — | 结构信号不足 |
+| 成熟度 | `idea` | |
 
 ## 能力要点
 
-- 应用声明类型化动作，agent 经键盘鼠标同代码路径操作，内置动作超100个
-- 同意机制：敏感与破坏性操作需用户批准，仅桌面 shell 可应答
-- 本地运行语言模型与语音，Wi-Fi 关闭时 agent 仍可工作；也可用自己的 Anthropic/OpenAI key
-- 微内核、用户态服务自动重启，Linux 驱动运行于受 IOMMU 约束的驱动 VM
+- 应用向 agent 声明 100 余项可执行动作，agent 执行与键鼠相同的代码路径
+- 本地语言模型离线运行，语音数据不出本机
+- 自研 bootloader、微内核、窗口系统与应用，非 Linux 发行版
+- Desktop/Agentic 双模式，Super+A 切换
 
 ## 适用场景
 
-- 在 QEMU 中体验带内置 agent 的桌面系统
-- 通过语音或文字让 agent 代为操作桌面应用
-- 为 Rust 操作系统研究提供微内核与 agent 集成参考
+- 通过语音让系统在应用中执行操作
+- 本地离线环境使用语音助手
+- 从源码构建并参与开发该操作系统
 
 ## 场景标签
 
-`AI 助手` · 领域:对话与助手
+`语音 Agent` · 领域:对话与助手
 
 ## 证据(README 行号)
 
-> L5: An operating system written in Rust, with an agent built into the system: use it as a desktop, or hand it the screen
-> L24:  An agent in the system A service from boot that wakes when you say its name. Its model, its voice and even its nam
-> L34:  Desktop Mode You work in windows; the agent assists from its corner. Veda in Desktop Mode: the wallpaper, desktop 
+> L3: ### The Agentic-Native Operating System
+> L17: An assistant bolted onto a system reads the screen and imitates a mouse. Veda was built around its agent.
+> L20: - **It stays on your computer.** Veda can listen, think and speak without the Internet, and the sound of your voice
 
 ## 星数曲线
 
@@ -55,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-28 · 置信度 mid · 依据 README sha `c71ff8446594` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-30 · 置信度 high · 依据 README sha `f60877612da8` · [字段定义](../../DATASET.md)*

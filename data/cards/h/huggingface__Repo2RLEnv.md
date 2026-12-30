@@ -2,9 +2,9 @@
 
 ⭐ 918 · Python · Apache-2.0 · 推送 2026-12-28 · [GitHub](https://github.com/huggingface/Repo2RLEnv) · [官网](https://huggingface.github.io/Repo2RLEnv/) · 组织维护
 
-**为 coding agent 把代码仓库转成可验证的 RL 环境任务**
+**给开发者把代码仓库转成可训练/评测的编码智能体 RL 环境**
 
-将仓库、Pull Request、agent 轨迹与任务种子转换为 Harbor 格式任务，每个任务包含指令、起始环境、验证器与参考解；本工具负责生成与审查任务，Harbor 负责在其上运行 agent。提供 pr_diff、pr_runtime、Tasksmith 及多项研究配方等流水线，任务质量通过统一标签（unverified/verified/needs_repair/blocked）标注，可发布到 Hugging Face Hub 的数据集集合。使用需 Python 3.12+ 与 GitHub CLI；执行任务需 Docker，PR-diff 评分需要模型裁判（API key）。默认开启使用量上报，可用环境变量关闭。
+Repo2RLEnv 以 Python 包和 CLI 形式提供，从仓库、agent 轨迹、技能、终端录像、种子问题或已有任务生成 Harbor 任务格式的 RL 环境，每个环境包含指令、起始工作区、参考解与验证器。内置 18 个研究配方（SWE-smith、Skill2Env、Tasksmith 等），支持质量检查循环与四类状态标签；环境可发布到 Hugging Face Hub 数据集与容器仓库。生成本身无需 Docker 或模型密钥，运行验证与 judge 需 Docker 与 ANTHROPIC_API_KEY，会产生模型费用；Tasksmith 与研究配方依赖 Modal 或 Daytona。
 
 ## 筛选速览
 
@@ -13,33 +13,34 @@
 | AI 角色 | `ai-ecosystem` | LLM/agent 周边工具 |
 | 许可风险 | `permissive` | Apache-2.0 |
 | 部署形态 | `self-host` | docker 或自建部署 |
-| 模型依赖 | — | README 未给出锁定关系 |
+| 模型依赖 | locked-api |  |
 | 硬件要求 | — | 无带数字的原话,不猜 |
 | 安装摩擦 | `low` | 无编译、无系统依赖或容器化 |
 | 成熟度 | — | 结构信号不足 |
 
 ## 能力要点
 
-- 多种输入源（仓库/PR/轨迹/种子）转 Harbor 任务，含指令、环境、验证器与参考解
-- 内置 SWE-smith、R2E-Gym、Tasksmith 等多项流水线配方，实现均在本仓库内
-- 任务带 unverified/verified/needs_repair/blocked 统一质量标签
-- 支持 Hugging Face Jobs 远程构建与任务发布到 Hub
+- 从仓库/agent 轨迹/技能/终端录像等 9 类输入生成 Harbor 格式 RL 环境
+- 实现 18 个研究配方（SWE-smith、R2E-Gym、Skill2Env、Tasksmith 等）
+- 质量检查循环输出 unverified/verified/needs_repair/blocked 四类标签
+- 生成环境可发布为 HF 数据集并推送容器镜像（默认 cr.hf.co）
 
 ## 适用场景
 
-- 把 merged PR 转成可训练/评测的 coding agent 任务
-- 基于录制的 agent 会话构建轨迹来源的环境任务
-- 发布私有 RL 环境数据集到 Hugging Face Hub
-- 用 Tasksmith 批量生成并审查任务环境
+- 为编码智能体的 RL 训练批量构造可验证任务
+- 从 Claude Code/Codex 会话日志中抽取可复用训练任务
+- 在 HF Hub 上发布与共享带验证器的任务数据集
+- 对已合并 PR 生成带私有测试的评测环境
 
 ## 场景标签
 
-`强化学习` · 领域:训练与推理
+`模型评测` `强化学习` · 领域:评测与运维
 
 ## 证据(README 行号)
 
-> L21: Repo2RLEnv turns repositories, pull requests, agent trajectories and task seeds into
-> L24: Repo2RLEnv generates and reviews the tasks; Harbor runs agents against them.
+> L13: **Repo2RLEnv** generates RL environments in the Harbor task format
+> L14: for training and evaluating coding agents.
+> L117: Native pipelines that execute code use local Docker. Tasksmith and research
 
 ## 星数曲线
 
@@ -55,4 +56,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-24 · 置信度 mid · 依据 README sha `9694c15c949f` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-30 · 置信度 high · 依据 README sha `0da446a8050b` · [字段定义](../../DATASET.md)*

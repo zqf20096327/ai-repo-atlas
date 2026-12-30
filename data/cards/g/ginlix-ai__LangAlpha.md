@@ -2,45 +2,45 @@
 
 ⭐ 2,451 · Python · Apache-2.0 · 推送 2026-12-29 · [GitHub](https://github.com/ginlix-ai/LangAlpha) · [官网](https://langalpha.ai) · 组织维护 · 中文 README
 
-**面向投资交易的 AI agent 框架：研究、建模到下单**
+**给交易者的代理式投资研究框架：从研究到下单**
 
-为金融市场构建的 agentic trading 框架：用户提出问题后并行子 agent 读取财报、拉取价格/期权/宏观数据并在代码中计算，研究结论以 workspace 形式持久化，供后续会话复用；支持定时报告与价格触发的自动化、DCF/可比公司等内置投研技能输出 Excel/PDF/HTML 交付物，以及 live 图表标注。交易侧通过受控下单路径接入 Robinhood、Interactive Brokers、moomoo、Webull 四家券商，权限由主机侧强制执行。提供托管 beta、桌面应用自托管、源码 Docker 部署与 Kubernetes 部署。
+开源的代理式交易 harness：用户提出问题后由多个并行分析师子代理读取财报、拉取价格与宏观数据并运行代码，研究结果存入按论题组织的持久工作区；支持定时简报、价格触发自动化，产出 Excel 模型、PDF/HTML 报告与交互式仪表盘。代理在用户设定的权限内操作券商账户，订单经由宿主侧强制执行的受控路径，可接 Robinhood、Interactive Brokers、moomoo、Webull。提供托管 beta、桌面应用与 Docker/Kubernetes 自托管。
 
 ## 筛选速览
 
 | 维度 | 判定 | 备注 |
 |---|---|---|
-| AI 角色 | `ai-ecosystem` | LLM/agent 周边工具 |
+| AI 角色 | `ai-native` | 本体是模型或模型工具 |
 | 许可风险 | `permissive` | Apache-2.0 |
 | 部署形态 | `library` | 以包/库形式分发 |
-| 模型依赖 | — | README 未给出锁定关系 |
+| 模型依赖 | locked-api |  |
 | 硬件要求 | — | 无带数字的原话,不猜 |
 | 安装摩擦 | `low` | 无编译、无系统依赖或容器化 |
 | 成熟度 | — | 结构信号不足 |
 
 ## 能力要点
 
-- 并行子 agent 研究团队，可中途追加问题改向
-- workspace 持久化论点、文件与 agent 笔记，跨会话累积
-- 价格/日程触发自动化，结果可推送到 Slack/Discord/Telegram/飞书/iMessage
-- 券商下单走单一受控路径，权限在主机侧强制，支持只读/模拟/实盘分级
+- 并行子代理研究团队，运行中可随时追加指令重定向
+- 按论题组织的持久工作区，跨会话保留文件、聊天与代理笔记
+- 定时与价格触发的自动化，可投递到 Slack/Discord/Telegram/飞书/iMessage
+- 宿主侧权限控制与单一受控下单路径，支持 4 家券商
 
 ## 适用场景
 
-- 让 agent 团队并行研究一只股票并产出 initiation 报告
-- 设置价格触发与每周假设检查的自动化盯盘
-- 连接自己的券商账户，在设定权限内让 agent 代为下单
-- 从已有研究构建可交互的投资仪表盘
+- 围绕一只股票做持续数周的论题跟踪与研究
+- 生成卖方风格的 initiate coverage 报告与 DCF 模型
+- 价格突破阈值时自动唤醒代理检查并通知我
+- 在权限受控的前提下让代理代为下单
 
 ## 场景标签
 
-`金融量化` `Agent 框架` `多智能体` · 领域:Agent 开发
+`金融量化` `多智能体` · 领域:Agent 开发
 
 ## 证据(README 行号)
 
 > L3:  The harness for agentic trading.
-> L108: We are committed to making LangAlpha the best harness for agentic trading. Brokers now let AI agents trade real ac
-> L141: **Self-host from source.** To change the code or run it on a server, all you need is Docker:
+> L5:  Open-source AI agents that research the market, build the thesis,
+> L133: **Use the model you already pay for.** Sign in with a Claude or ChatGPT subscription, use a coding plan from Kimi,
 
 ## 星数曲线
 
@@ -56,4 +56,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-23 · 置信度 mid · 依据 README sha `e2c5aa05d547` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-30 · 置信度 mid · 依据 README sha `bc5ebe1fc229` · [字段定义](../../DATASET.md)*

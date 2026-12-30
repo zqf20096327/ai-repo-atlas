@@ -2,9 +2,9 @@
 
 ⭐ 636 · Kotlin · NOASSERTION · 推送 2026-12-29 · [GitHub](https://github.com/jedzqer/manga-translator-android) · 个人维护 · 中文 README
 
-**给 Android 用户的 AI 漫画翻译与阅读器**
+**安卓端 AI 漫画翻译与阅读应用，自备翻译 API**
 
-在 Android 上运行的漫画翻译与阅读应用：可一次翻译整章或合集，内置阅读器支持横向翻页、连续滚动、悬浮窗翻译其他应用画面。OCR 可本机完成（随附分割模型），翻译交由用户自配的 AI 服务处理，支持 OpenAI 兼容 Chat、OpenAI Responses 与 Gemini 接口格式。提供普通翻译、AI OCR 补充、VL 整页直译、全文速译多种方式，以及气泡调整与一键嵌字。需 Android 7.0+ ARM64 设备并自备翻译 API。
+运行在 Android 7.0+ ARM64 设备上的漫画翻译应用：识别在本机完成（附带 tflite 分割模型），翻译由用户配置的 AI 服务处理。支持一次翻译整章或合集，导入图片、CBZ、ZIP、PDF，阅读器内可移动气泡、手动补框、一键嵌字，并通过悬浮窗翻译其他应用画面。提供普通翻译、AI OCR 补充、VL 整页直译、全文速译四种翻译方式，支持 OpenAI 兼容 Chat、OpenAI Responses 和 Gemini 接口格式。需自备翻译 API 密钥，源码按 AGPL-3.0 发布。
 
 ## 筛选速览
 
@@ -20,16 +20,16 @@
 
 ## 能力要点
 
-- 支持整章/合集批量翻译与一键嵌字
-- OCR 可本机完成，翻译由用户选择的 AI 服务处理
-- 支持 OpenAI 兼容 Chat、OpenAI Responses 和 Gemini 接口
-- 悬浮窗翻译其他应用里的画面
+- 整章/合集批量翻译，支持 CBZ、ZIP、PDF 导入
+- 四种翻译方式：本地 OCR、AI OCR 补充、VL 整页直译、全文速译
+- 悬浮窗翻译其他应用内的画面
+- 阅读器内移动气泡、手动补框、一键嵌字
 
 ## 适用场景
 
-- 翻译日文等原文的漫画后在手机上阅读
-- 把漫画译成自定义目标语言如巴西葡萄牙语
-- 用悬浮窗翻译其他应用里的漫画画面
+- 在手机上翻译日文漫画并按目标语言阅读
+- 翻译条漫或整章合集后导出
+- 用悬浮窗实时翻译其他应用里的漫画画面
 
 ## 场景标签
 
@@ -55,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-27 · 置信度 high · 依据 README sha `cef77cda42a4` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-30 · 置信度 high · 依据 README sha `ceba44658d81` · [字段定义](../../DATASET.md)*

@@ -1,10 +1,10 @@
 # heilcheng/awesome-agent-skills
 
-⭐ 6,544 · TypeScript · MIT · 推送 2026-12-28 · [GitHub](https://github.com/heilcheng/awesome-agent-skills) · [官网](http://agent-skill.co) · 个人维护 · 中文 README
+⭐ 6,544 · TypeScript · MIT · 推送 2026-12-28 · [GitHub](https://github.com/heilcheng/awesome-agent-skills) · [官网](http://agent-skill.co) · 个人维护
 
-**面向 AI 助手用户的 Agent Skills 策展目录与教程**
+**面向 AI 助手用户的 Agent Skills 社区目录与入门指南**
 
-社区策展的 Agent Skills 清单：收录来自 Anthropic、OpenAI、Google、Hugging Face、Cloudflare、Vercel 等工程团队实际使用的 SKILL.md 技能文件，按平台与基础设施类别组织，并提供技能概念解释与三级加载机制说明。用户从目录选取技能后，通过 Claude Code /skills add、粘贴 SKILL.md URL 或 npx skills CLI 加载到兼容 agent（Claude Code、Codex、Cursor、Gemini CLI 等）中。维护方同时运营 agent-skill.co 在线目录站点。
+由 Hailey Cheng 维护的社区策展清单：收录真实工程团队创建使用的 SKILL.md 格式 Agent Skills，按平台（Anthropic、OpenAI、Google、Hugging Face、Cloudflare、Vercel 等）与领域组织条目，并链接 agent-skill.co 在线目录。内容覆盖 Skill 概念解释、三阶段加载机制说明、兼容 Agent 清单与技能发现/安装工具（SkillsMP、skills.sh、npx skills CLI）。本仓库本身为目录与教程，不含可运行代码。
 
 ## 筛选速览
 
@@ -21,15 +21,15 @@
 ## 能力要点
 
 - 收录 Anthropic、OpenAI、Google、Hugging Face 等官方技能目录条目
-- 说明 SKILL.md 技能的三级加载机制（Browse→Load→Use）
-- 提供 npx skills CLI 与 SkillsMP、skills.sh 两种技能发现渠道
-- 列出 10 个兼容 agent 平台及其文档链接
+- 说明 SKILL.md 的三阶段加载机制（Browse/Load/Use）
+- 提供 npx skills 命令行发现、安装与管理技能的用法
+- 维护 10+ 兼容 Agent（Claude Code、Codex、Cursor 等）文档链接
 
 ## 适用场景
 
-- 为 Claude Code/Codex 等 agent 查找可直接加载的技能文件
-- 了解 agent skills 的概念与加载原理
-- 按平台浏览各公司官方维护的技能仓库
+- 为 Claude Code 或 Codex 查找可加载的现成技能
+- 了解 Agent Skills 的概念与加载原理
+- 通过 CLI 工具搜索和安装 GitHub 上的技能
 
 ## 场景标签
 
@@ -38,8 +38,7 @@
 ## 证据(README 行号)
 
 > L11: Never heard of "agent skills" before? You're in the right place. This is a community-curated list of simple text fi
-> L31: Think of **Agent Skills** as "how-to guides" for AI assistants. Instead of the AI needing to know everything upfron
-> L93: ## Official Skill Directories
+> L13: ## Quick Start (30 seconds)
 
 ## 星数曲线
 
@@ -55,4 +54,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-24 · 置信度 mid · 依据 README sha `aa8f41aa86d2` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-30 · 置信度 mid · 依据 README sha `04acf5be51bf` · [字段定义](../../DATASET.md)*

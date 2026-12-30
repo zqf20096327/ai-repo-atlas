@@ -2,9 +2,9 @@
 
 ⭐ 6,952 · Python · MIT · 推送 2026-12-29 · [GitHub](https://github.com/rlaope/oh-my-hermes) · [官网](https://omher.app/) · 个人维护 · 中文 README
 
-**为 Hermes Agent 提供多模型并行协作层的 agentic 编码框架**
+**为 Hermes Agent 提供多 agent 并行协作与验证的插件层**
 
-oh-my-hermes 是构建在 Hermes Agent 之上的操作层，不修改 Hermes 核心：按工作类别（ultrabrain、deep、quick 等）为每条任务通道分配模型链与推理强度，支持 Agents 并行分工、DAG 依赖编排、Persistent 持续推进目标，并提供 TUI（omh）与桌面应用（omher/omh-desktop）。内置 100+ 专家技能由路由器按需加载，带 LSP 集成与验证门槛（测试/评审/CI 通过才算完成）。提供 curl/brew/npm/bun 等安装方式及本地模型运行时检测。
+oh-my-hermes 是 Hermes Agent 的插件/技能层，不改补丁不替换 Hermes 本体：按工作类别（ultrabrain、deep、visual-engineering、quick 等）为每个任务泳道分配模型链与推理强度，提供 Agents 并行分工、DAG 依赖编排、Persistent 持续推进三种模式，以及百余个按需加载的 omh-* 专家技能。带状态验证机制，仅当测试/评审/CI 通过才计为 verified。含桌面端 OMH Desktop 与 omher 机器人管理应用；安装方式覆盖 curl 脚本、Homebrew、Bun、npm 与 Hermes skill tap。
 
 ## 筛选速览
 
@@ -20,27 +20,27 @@ oh-my-hermes 是构建在 Hermes Agent 之上的操作层，不修改 Hermes 核
 
 ## 能力要点
 
-- 多通道并行：每个 lane 按类别选模型链，provider 拒绝时自动切换下一模型
-- Agents/DAG/Persistent 三种工作流，DAG 按依赖顺序并行执行并验证结果
-- 100+ omh-* 专家技能由路由器按需加载为工具调用
-- 本地模型适配：omh local-setup 检测 Ollama/llama.cpp/LM Studio/vLLM/MLX 并生成预设
+- 按泳道类别选择模型链，provider 拒绝时自动切换下一模型
+- Agents 并行分工 / DAG 依赖编排 / Persistent 持续推进三种工作流
+- omh local-setup 自动发现 Ollama、llama.cpp、LM Studio、vLLM/MLX 本地运行时
+- 状态需测试/评审/CI 门通过才计为 verified
 
 ## 适用场景
 
-- 在终端里把一个开发任务拆给多个 agent 并行执行
-- 用 DAG 工作流按依赖顺序构建功能并自动验证
-- 在本地模型环境下运行多 agent 编码工作流
-- 用桌面应用统一管理 Hermes bot 与线程
+- 把一个大任务拆给多个 agent 并行执行并验证结果
+- 编排有依赖关系的多步骤开发工作流
+- 为不同任务类型指定不同模型与推理强度
+- 用本地模型跑 agent 会话并做工具调用恢复
 
 ## 场景标签
 
-`多智能体` `编码 Agent` `工作流自动化` `Agent 框架` · 领域:Agent 开发
+`多智能体` `编码 Agent` · 领域:Agent 开发
 
 ## 证据(README 行号)
 
-> L5: **The agentic coding framework built for Hermes-Agent**
 > L16: **oh-my-hermes** is an operating layer for Hermes Agent.
-> L102: > Hermes Agent by Nous Research The self-improving agent OMH runs on — independent plugin and skill layer with zer
+> L22:  omh — A Hermes Agent plugin that coordinates multiple agents and verifies their work.&thinsp;
+> L95: OMH is a Hermes Agent plugin that coordinates multiple agents and checks their work.
 
 ## 星数曲线
 
@@ -56,4 +56,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-27 · 置信度 high · 依据 README sha `bfec81804b89` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-30 · 置信度 high · 依据 README sha `58a935f9430b` · [字段定义](../../DATASET.md)*

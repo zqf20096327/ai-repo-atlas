@@ -2,15 +2,15 @@
 
 ⭐ 1,509 · Python · MIT · 推送 2026-12-29 · [GitHub](https://github.com/sepandhaghighi/pycm) · [官网](http://pycm.io) · 个人维护
 
-**多分类混淆矩阵 Python 库：分类模型评估指标计算**
+**面向数据科学家的 Python 多分类混淆矩阵评估库**
 
-面向数据科学家的分类模型评估库：接收实际/预测向量或直接输入矩阵，生成多分类混淆矩阵及各类与整体统计参数。支持样本权重、矩阵转置、重命名、合并（适用于 mini-batch 学习）、ROC/PR/Precision/Recall/F1 曲线（One-vs-Rest 扩展到多分类）、最优阈值计算，并根据数据集平衡性推荐评估参数。通过 pip、源码或 conda 安装，可结合 MATLAB 调用。
+用 Python3 编写的多分类混淆矩阵库，支持从数据向量或直接矩阵两种输入构建混淆矩阵，用于分类模型的事后评估，提供大量类级与整体统计指标。功能涵盖：阈值激活、从文件加载（.obj）、样本权重、矩阵转置与重标签、TP/TN/FP/FN 索引定位、转 NumPy 数组、合并多个混淆矩阵（mini-batch 学习）、Matplotlib/Seaborn 绘图，以及 ROC/PR/Precision/Recall/F1 曲线计算（One vs. Rest 二值化扩展）。另提供基于数据集特征（平衡性、二/多分类）的参数推荐和混淆矩阵比较评分。安装支持 PyPI、源码、Conda 与 MATLAB 调用；绘图需可选依赖 Matplotlib(>=3.0.0) 或 Seaborn(>=0.9.1)。
 
 ## 筛选速览
 
 | 维度 | 判定 | 备注 |
 |---|---|---|
-| AI 角色 | `ai-ecosystem` | LLM/agent 周边工具 |
+| AI 角色 | `ai-native` | 本体是模型或模型工具 |
 | 许可风险 | `permissive` | MIT |
 | 部署形态 | `library` | 以包/库形式分发 |
 | 模型依赖 | — | README 未给出锁定关系 |
@@ -20,16 +20,17 @@
 
 ## 能力要点
 
-- 同时支持输入向量与直接矩阵两种构建方式
-- ROC/PR/Precision/Recall/F1 曲线以 One-vs-Rest 扩展到多分类
-- combine 方法合并混淆矩阵，适用于 mini-batch 学习
-- 根据数据集平衡/多分类特征推荐评估参数
+- 支持向量输入与直接矩阵输入两种混淆矩阵构建方式
+- 提供 ROC/PR/Precision/Recall/F1 曲线及类级最优阈值计算（One vs. Rest 扩展到多分类）
+- 按数据集平衡性/二分类/多分类特征推荐评估参数
+- 支持混淆矩阵合并（mini-batch）与多矩阵比较评分
 
 ## 适用场景
 
-- 分类器训练后计算混淆矩阵与大量统计指标
-- 比较多分类器的性能并选最优阈值
-- mini-batch 场景下增量合并混淆矩阵
+- 分类模型训练后计算各类别与整体评估指标
+- 绘制多分类混淆矩阵热力图与评估曲线
+- mini-batch 学习中合并分批得到的混淆矩阵
+- 不平衡或多分类数据集下选择合适的评估参数
 
 ## 场景标签
 
@@ -54,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-10-21 · 置信度 high · 依据 README sha `15f4d49caf10` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-30 · 置信度 high · 依据 README sha `6b90dc6df264` · [字段定义](../../DATASET.md)*

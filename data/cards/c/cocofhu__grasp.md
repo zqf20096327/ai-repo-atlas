@@ -2,9 +2,9 @@
 
 ⭐ 359 · Go · MIT · 推送 2026-12-29 · [GitHub](https://github.com/cocofhu/grasp) · 个人维护 · 中文 README
 
-**自托管工作区：统一管理多个项目与并行编码 Agent**
+**自托管可视化工作区：统一管理多个项目与并行编码 Agent**
 
-Grasp 将编码 Agent、终端、预览与代码整合在一个项目工作区内，用户从任务描述出发，经 Agent 工作产出可供审查的 pull request。项目可脱离 Git 仓库创建，每个任务运行在独立沙箱目录，支持 Git worktree 分支隔离与并行审查；Agent 间通过 workspace_create 与 agent_handoff 两种 MCP 授权完成工作交接。Web 与 Go 服务端经 HTTP/WebSocket 通信，Runner 分配沙箱，支持 Docker/Kubernetes/E2B 部署，需 Linux 主机与 Docker Compose。
+自托管的工作区平台，将编码 Agent、终端、预览与代码集成在同一项目中，任务描述可推进到待评审的 Pull Request。支持两种工作方式：在当前工作区让另一个 Agent 检查未提交改动，或为对比实现创建带独立 Git worktree 的新工作区。任务内可开启 side chats 共享文件与制品、各自持有独立历史与模型配置。架构为 Web 前端 + Go 服务 + Gateway + 沙箱，支持 Docker 单节点、Kubernetes 集群与 E2B 部署。要求 Linux 主机，需要 Git、Docker 与 Docker Compose，MIT 许可。
 
 ## 筛选速览
 
@@ -20,17 +20,16 @@ Grasp 将编码 Agent、终端、预览与代码整合在一个项目工作区�
 
 ## 能力要点
 
-- 在一个可视化工作流中管理多项目与并行编码 Agent，产出可审查的 PR
-- 任务级沙箱隔离，支持 Git worktree 分支与 Isolated 并行审查
-- Agent 间 handoff 交接机制，MCP 双授权（workspace_create/agent_handoff），聊天记录与结果不自动转发
-- 支持 Docker、Kubernetes、E2B 三种部署方式，提供消息/用量追踪与断线恢复回执
+- 一个项目内集成终端、IDE、预览与聊天，仓库可选
+- 任务内多工作区：Git worktree 隔离、可复制含未提交改动的沙箱
+- Side chats：Agent 可通过 create_session/send_message 等工具协调并行会话
+- 提供 Docker、Kubernetes、E2B 三种部署指南与生产清单
 
 ## 适用场景
 
-- 同时运行多个编码 Agent 处理不同项目任务
-- 让两个 Agent 分别实现方案并对比代码
-- 团队自托管环境里审查并合并 Agent 产生的分支
-- 管理 Agent 会话的模型、工具与用量
+- 并行运行多个编码 Agent 处理不同任务或对比实现
+- 团队自托管管理多项目与 Agent 的模型用量
+- 让 Agent 在隔离沙箱中协作产出可评审的 PR
 
 ## 场景标签
 
@@ -38,9 +37,9 @@ Grasp 将编码 Agent、终端、预览与代码整合在一个项目工作区�
 
 ## 证据(README 行号)
 
-> L5:  A self-hosted workspace for coding Agents. Share changes, branch when needed and authorize Agents to hand off work.
 > L31: **Grasp** brings coding Agents, terminals, previews and code together in a project. Create a project on the home pa
-> L44: Requirements: a **Linux** host with Git, Docker and Docker Compose (services use host networking).
+> L5:  A self-hosted workspace for coding Agents. Work on files together in side chats or try separate branches.
+> L87: The web app connects to the Go server over HTTP and WebSocket. The project service manages directories and Git work
 
 ## 星数曲线
 
@@ -56,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-25 · 置信度 high · 依据 README sha `fe8fec56c0ab` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-30 · 置信度 high · 依据 README sha `fc0c6e755bc6` · [字段定义](../../DATASET.md)*

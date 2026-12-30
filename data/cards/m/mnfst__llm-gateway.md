@@ -2,9 +2,9 @@
 
 ⭐ 7,735 · TypeScript · MIT · 推送 2026-12-28 · [GitHub](https://github.com/mnfst/llm-gateway) · [官网](https://manifest.build) · 组织维护
 
-**面向 AI 应用与 agent 的开源自托管 LLM 网关**
+**自托管 LLM 网关：统一接入 API 密钥、订阅与本地模型**
 
-提供单一 OpenAI 兼容端点，将用户的 API key、订阅与本地模型统一接入并按策略路由（支持 "model": "auto" 自动选型）。附带全量请求日志、按 tag 的花费追踪与预算上限、失败时跨模型 fallback。通过 Docker 镜像自托管，或使用 $19/月 的云版本；支持 Railway/Render/AWS/GCP 等多平台一键部署，请求记录需持久化存储（PostgreSQL、S3 兼容存储或挂载卷）。
+面向 AI agent 与应用的开源 LLM 网关，将 API 密钥、订阅与本地模型接入单一 OpenAI 兼容端点，按请求路由到对应模型。内置 34 个 provider 连接，支持 700+ 模型与自定义 OpenAI/Anthropic 兼容端点；提供请求完整日志、按 tag 拆分支出的成本追踪与预算上限、失败时跨模型 fallback，以及 "model":"auto" 自动选型。以 Docker 镜像分发，支持 Railway/Render/AWS/GCP 等多种一键部署；另提供 $19/月云版本。npm 自托管路径已不再支持。
 
 ## 筛选速览
 
@@ -20,25 +20,26 @@
 
 ## 能力要点
 
-- OpenAI 兼容端点统一路由 700+ 模型、35 个内置 provider 连接与自定义端点
-- 18 种订阅接入流（ChatGPT/Claude Max/Copilot 等）与 BYOK API key
-- 全量成功/错误请求日志与按 tag 的花费追踪、预算上限与通知
-- 查询失败时自动 fallback 到其他模型
+- 34 个内置 provider 连接与 17 种订阅流，700+ 模型统一路由
+- OpenAI 兼容端点，"model":"auto" 自动选择模型
+- 逐请求成本追踪、按 tag 预算上限与通知
+- 失败跨模型 fallback 与请求完整日志（含错误）
 
 ## 适用场景
 
-- 为多个 AI 应用/agent 提供统一模型接入端点，避免单一供应商锁定
-- 追踪并限制团队或客户维度的 LLM 花费
-- 将 ChatGPT/Claude 等订阅与 API key、本地模型混合使用
+- 为多个 AI 应用聚合 API 密钥并统一计量支出
+- 在多个 provider 间做故障切换
+- 把订阅额度与本地模型纳入同一网关管理
+- 自托管掌控企业 AI 基础设施
 
 ## 场景标签
 
-`模型网关` `LLM 可观测性` · 领域:Agent 开发
+`模型网关` · 领域:Agent 开发
 
 ## 证据(README 行号)
 
 > L30: Manifest LLM Gateway is an open-source LLM gateway for AI agents and apps. Connect your API keys, subscriptions, an
-> L72: Manifest connects to **700+ models through 35 built-in provider connections** plus any custom OpenAI/Anthropic-comp
+> L72: Manifest connects to **700+ models through 34 built-in provider connections** plus any custom OpenAI/Anthropic-comp
 
 ## 星数曲线
 
@@ -54,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-17 · 置信度 high · 依据 README sha `cb50de7dfb60` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-30 · 置信度 high · 依据 README sha `99268aa17ae8` · [字段定义](../../DATASET.md)*

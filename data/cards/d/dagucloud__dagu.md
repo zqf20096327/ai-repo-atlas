@@ -2,9 +2,9 @@
 
 ⭐ 4,988 · Go · GPL-3.0 · 推送 2026-12-29 · [GitHub](https://github.com/dagucloud/dagu) · [官网](https://dagu.sh) · 组织维护
 
-**自托管工作流编排器：用 YAML 把脚本变成可调度流水线**
+**自托管工作流编排器：用 YAML 把脚本变成带调度与重试的流水线**
 
-面向运维与内部自动化的本地优先工作流引擎：以声明式 YAML 定义 DAG，无需改动即可编排 shell 命令、Docker 容器、Kubernetes Jobs、SSH 远程命令与 SQL/HTTP 步骤；工作流结构与业务脚本解耦，删除 YAML 脚本仍可独立运行。单一二进制内置 Web UI，状态存本地文件，无外部数据库与消息代理，支持 cron 调度、重试、人工审批步骤、运行历史、RBAC/SSO，并内置 MCP 服务器供 agent 客户端检查与控制工作流。可从单机扩展到分布式 worker。
+本地优先、可自托管的工作流引擎：以声明式 YAML 定义 DAG，将既有 shell 脚本、SSH 命令、Docker 容器、Kubernetes Job 编排为带调度（cron）、重试、依赖图、人工任务与运行历史的生产流程。单二进制运行，无需外部数据库或消息代理，状态存于本地文件，可扩展到多机 worker。面向以编排非主业、已有可运行脚本的团队。内置 Web UI、MCP 服务器，可通过 MCP 客户端检查与控制工作流。
 
 ## 筛选速览
 
@@ -20,17 +20,17 @@
 
 ## 能力要点
 
-- 单二进制自包含：无外部 DBMS 或消息代理
-- 声明式 YAML 定义 DAG，支持 cron 调度、重试、人工任务与子 DAG 复用
-- 内置 MCP 服务器，支持从 MCP 客户端运行/调试工作流
-- 提供单机、临时 worker、分布式 worker 三种部署拓扑
+- 单二进制安装，无外部 DBMS 或消息代理，支持 Linux/macOS/Windows 与桌面应用（beta）
+- 声明式 YAML 定义 DAG，无需把脚本改写为框架代码
+- cron 调度、重试、并行并发控制、Sub-DAG 复用与 webhook 触发
+- 内置 MCP 服务器，MCP 客户端可检查、修改与控制工作流运行
 
 ## 适用场景
 
-- 把散落的 ETL 脚本和 dbt 命令编排成带日志与重试的流水线
-- 替换难以维护的 cron 定时任务并保留运行历史
-- 通过 SSH 批量执行服务器运维命令并集中查看结果
-- 让非工程团队自助运行诊断和查询类内部流程
+- 把 cron 定时脚本升级为带依赖、重试和日志历史的 DAG 流程
+- 编排 ETL 与 dbt 命令形成可观测的数据管道
+- 通过 SSH 批量执行远程服务器运维命令并集中留存日志
+- 让非工程团队自助运行诊断、数据库查询等例行操作流程
 
 ## 场景标签
 
@@ -39,8 +39,8 @@
 ## 证据(README 行号)
 
 > L15: Dagu is a local-first workflow engine for operations and internal automation. It is open source and self-hostable: 
-> L229: |Standard|What you can do|
-> L231: |MCP|Write, run, and debug workflows from Claude Code, Codex, Cursor, ChatGPT, or any other MCP client.|
+> L29: - Built-in MCP server for inspecting workflows and runs, maintaining Wiki pages, applying changes, and controlling 
+> L225: ## Industry Standards for AI Agents
 
 ## 星数曲线
 
@@ -56,4 +56,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-27 · 置信度 high · 依据 README sha `795d54943485` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-30 · 置信度 high · 依据 README sha `16e8ec877afa` · [字段定义](../../DATASET.md)*

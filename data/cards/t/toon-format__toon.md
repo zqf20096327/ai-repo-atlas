@@ -2,9 +2,9 @@
 
 ⭐ 25,785 · TypeScript · MIT · 推送 2026-12-28 · [GitHub](https://github.com/toon-format/toon) · [官网](https://toonformat.dev) · 个人维护
 
-**面向 LLM 提示的 JSON 紧凑序列化格式与 TypeScript SDK**
+**面向 LLM 提示的 JSON 紧凑序列化格式及 TypeScript SDK/CLI**
 
-TOON 定义了一种面向 token 优化的 JSON 数据模型编码格式，用缩进结构和 CSV 式表格形式压缩统一结构数据，支持无损往返转换，并用长度与字段声明帮助 LLM 校验截断或畸形输出。项目提供 TypeScript SDK、CLI 与共享一致性测试套件，并有覆盖 4 个模型、244 个检索问题的 token 与准确率基准。README 明确指出对深度嵌套或非统一结构数据，JSON 可能更高效，纯表格数据 CSV 更小。
+TOON 定义了一种 JSON 数据模型的紧凑编码格式：结合 YAML 式缩进结构与 CSV 式表格形式，面向统一对象数据减少 token 占用，同时通过声明行数与字段列表提供结构校验能力。项目提供 TypeScript SDK、CLI 工具与跨格式基准测试。定位为程序中用 JSON、送入 LLM 时编码为 TOON 的无损转换层。README 明确指出对深度嵌套或非统一数据，JSON 可能更省 token；格式规范仍在演进中，欢迎社区贡献。
 
 ## 筛选速览
 
@@ -27,20 +27,20 @@ TOON 定义了一种面向 token 优化的 JSON 数据模型编码格式，用�
 
 ## 能力要点
 
-- JSON 数据模型的无损、确定性往返编码
-- 表格形式对统一对象声明字段列表一次、逐行输出
-- [N]/{fields} 声明长度与宽度，可检测截断或畸形输出
-- 提供 TypeScript SDK、CLI（npx @toon-format/cli）与多语言实现生态
+- JSON 无损往返编码，四种形式（inline/tabular/keyed tabular/list）自动选择
+- [N] 行数与 {fields} 字段声明可检测截断或畸形输出
+- 提供 npx CLI 直接转换并输出 token 节省统计
+- 244 个检索问题、4 个模型的跨格式准确率基准测试
 
 ## 适用场景
 
-- 把结构化 JSON 数据编码后送入 LLM 提示以减少 token
-- 需要 LLM 解析并校验结构化数据输出可靠性时
-- 评估不同序列化格式在自家数据上的 token 与准确率权衡
+- 把结构化数据编码进 LLM 提示词以减少 token 开销
+- 需要 LLM 可靠解析与校验的表格型数据传输
+- 评估不同序列化格式在模型检索准确率上的表现
 
 ## 场景标签
 
-`提示工程` · 领域:Agent 开发
+`模型评测` · 领域:评测与运维
 
 ## 证据(README 行号)
 
@@ -62,4 +62,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-04 · 置信度 high · 依据 README sha `918f51b00f45` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-30 · 置信度 high · 依据 README sha `7444e2e1c38e` · [字段定义](../../DATASET.md)*

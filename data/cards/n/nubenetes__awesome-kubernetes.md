@@ -2,9 +2,9 @@
 
 ⭐ 678 · HTML · Apache-2.0 · 推送 2026-12-29 · [GitHub](https://github.com/nubenetes/awesome-kubernetes) · [官网](https://nubenetes.com) · 个人维护
 
-**Kubernetes/云原生/Agentic AI 资源策展清单（22,000+ 链接）**
+**Kubernetes/云原生/Agentic AI 资源策展档案（2.2 万+链接）**
 
-自 2018 年维护的云原生技术资源存档，包含 V1 全量存档（193 个分类、21,800+ 链接）与 V2 AI 策展门户（182 页、AI 评分≥3.5、去重与成熟度徽章）双版本，另有 76 张 SVG 架构图集与 64 个视频播放列表。2026 年起采用基于 Google Gemini 与 MCP 的 Python agentic 引擎自动执行链接健康检查、许可合规监控、语义聚类与来源发现。
+自 2018 年起维护的云原生知识库，收录 22,000+ 条链接、200 个分类页面，覆盖 Kubernetes、GitOps、IaC、安全、可观测性、AI Agents/MCP 等领域。分为 V1 全量档案与 V2 精选门户双版本，V2 由 Python 编写的 agentic 引擎（基于 Google Gemini 与 MCP）自动完成链接打分、去重、健康检查与许可监控，并配套 YouTube 视频系列。
 
 ## 筛选速览
 
@@ -20,16 +20,16 @@
 
 ## 能力要点
 
-- 22,000+ 技术链接按 200 个 MD 页面与语义支柱组织
-- Python 3.11+ agentic 引擎（Gemini + MCP）自动化策展
-- 许可合规守卫：向限制性许可（如 BSL）迁移自动标记
-- 76 张架构蓝图 SVG 与 64 个策展视频播放列表
+- 22,000+ 链接按 193 个分类组织的云原生资源档案
+- Python agentic 引擎基于 Google Gemini 与 MCP 自动化策展
+- V2 门户含 76 个 SVG 架构蓝图与 64 个视频播放列表
+- 自动许可监控与链接失效救援机制
 
 ## 适用场景
 
-- 查找 Kubernetes/云原生各领域的参考资料与工具
-- 了解 AI Agents/MCP/MLOps 相关资源索引
-- 按架构蓝图与学习路径做技术选型调研
+- 查找 Kubernetes/云原生领域的学习资料与工具
+- 调研 GitOps、IaC、可观测性等方向的技术选型参考
+- 了解 AI Agents 与 MCP 在云原生语境下的资源脉络
 
 ## 场景标签
 
@@ -39,7 +39,7 @@
 
 > L11: **Nubenetes** is a high-density, curated archive of the Kubernetes, Cloud Native, and Agentic AI ecosystem. Since i
 > L32: |**Comprehensive Research & Deep Dives**|**V1: Exhaustive Archive**|`docs/`|21,800+ links across 193 specialized ca
-> L170: This distribution is calculated dynamically from `data/inventory.yaml` across indexed V1 category references (incl
+> L187: |**AI, Agents, MCP and MLOps**|1,335|5.9%|13|AI Agents and MCP, AI Engineering 2026 Roadmap, Forward Deployed Engi
 
 ## 星数曲线
 
@@ -55,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-27 · 置信度 high · 依据 README sha `f3b6cc0bebf1` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-30 · 置信度 high · 依据 README sha `3361a5855ee6` · [字段定义](../../DATASET.md)*

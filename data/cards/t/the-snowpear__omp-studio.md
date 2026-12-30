@@ -2,9 +2,9 @@
 
 ⭐ 372 · TypeScript · MIT · 推送 2026-12-29 · [GitHub](https://github.com/the-snowpear/omp-studio) · [官网](https://the-snowpear.github.io/omp-studio/) · 个人维护 · 中文 README
 
-**为 oh-my-pi 编程 Agent 提供多窗口桌面工作台**
+**oh-my-pi AI 编程 Agent 的跨平台桌面工作台**
 
-OMP Studio 是 oh-my-pi（omp）AI 编程 Agent 的开源桌面外壳，支持 Windows、macOS 与 Linux。功能覆盖多窗口对话、子 Agent 管理（Agent Hub）、Git/Worktree 与 GitHub/GitLab 阅读、终端、聊天浏览器、电脑操作、SSH/WSL 2 工作区、MCP 与 Skills 管理、评测工作区、语音输入等。模型与登录沿用 OMP 的 models.yml / omp login，仓库不内置供应商密钥。提供安装包、独立 Web 工作台运行环境包与源码构建路径，源码构建需 Node.js 24 LTS、Git 和 Bun。
+为 oh-my-pi（omp）AI 编程 Agent 提供的开源桌面外壳，支持 Windows、macOS 与 Linux，覆盖从任务准备、并行运行 Agent 到审查代码改动的流程。关键机制：多窗口可停靠/浮窗布局、子 Agent 集中管理（Agent Hub）、内置 Git/终端/浏览器/SSH/WSL 2 工作区、Time Travel 回合快照恢复、能力中心动态挂载 MCP 与 Skills。模型密钥不内置，走 OMP 的 models.yml 与 omp login；另有独立 Web 工作台支持局域网设备配对访问。
 
 ## 筛选速览
 
@@ -16,20 +16,21 @@ OMP Studio 是 oh-my-pi（omp）AI 编程 Agent 的开源桌面外壳，支持 W
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |
 | 安装摩擦 | `low` | 无编译、无系统依赖或容器化 |
-| 成熟度 | `idea` | |
+| 成熟度 | — | 结构信号不足 |
 
 ## 能力要点
 
-- 窗口可拖成浮窗、吸附分屏、停靠或独立系统窗口，重启后恢复布局
-- Agent Hub 集中查看子 Agent 状态、请求数与 Token 用量
-- Time Travel 按回合保存快照，可分别恢复代码或对话
-- 独立 Web 工作台支持局域网 HTTPS、设备配对与接管
+- 对话与工具可拖成浮窗、吸附分屏或独立系统窗口，重启恢复布局
+- Agent Hub 集中查看主对话与子 Agent 的状态、请求数与 Token 用量
+- 内置 Git/Worktree、SSH 与 WSL 2 工作区，可在远端运行 Agent
+- Web 工作台支持局域网 HTTPS 配对手机或平板接管会话
 
 ## 适用场景
 
-- 并行运行多个编程 Agent 并统一审查代码改动
-- 通过 SSH 或 WSL 2 在远程项目中运行 Agent
-- 在浏览器或手机上接管本地工作台的会话
+- 并行运行多个编码 Agent 并统一查看状态与用量
+- 在 SSH/WSL 2 远程项目中运行 Agent、编辑文件与 Git 操作
+- 按回合回滚或部分恢复代码与对话（Time Travel）
+- 在局域网内用手机或平板继续本地项目的会话
 
 ## 场景标签
 
@@ -37,7 +38,6 @@ OMP Studio 是 oh-my-pi（omp）AI 编程 Agent 的开源桌面外壳，支持 W
 
 ## 证据(README 行号)
 
-> L5:  AI coding workbench for oh-my-pi (<code>omp</code>) AI coding agent
 > L26: **OMP Studio** 是 oh-my-pi（`omp`）的开源 **AI 编程工作台**，支持 Windows、macOS 与 Linux。从准备任务、并行运行 Agent，到查看工具结果和审查代码改动，对话、Git、终端
 > L265: OMP Studio 是 omp 的桌面外壳。模型、登录、Skills 和会话都沿用 OMP 自己的配置与格式；Studio 通过 Bridge 调用 Runtime 的语义能力，不包装终端。上游 OMP 的缺陷请提交到 can
 
@@ -55,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-25 · 置信度 high · 依据 README sha `36349fb2484a` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-30 · 置信度 high · 依据 README sha `964862608081` · [字段定义](../../DATASET.md)*

@@ -2,9 +2,9 @@
 
 ⭐ 358 · TypeScript · MIT · 推送 2026-12-29 · [GitHub](https://github.com/fitchmultz/pi-cursor-sdk) · 个人维护
 
-**Pi 扩展：在 Pi 中运行 Cursor agent，本地或云端**
+**让 Pi 调用 Cursor agent 的扩展：本地或云端运行**
 
-pi-cursor-sdk 是 Pi 的扩展包，让用户从 Pi 会话中运行 Cursor agent：默认在本地代码检出中工作，模型请求发送至 Cursor，并通过桥接调用 Pi 扩展工具；可切换到 Cursor Cloud 在远程分支工作并打开 pull request。提供 plan/agent 模式切换、模型选择、用量估算、会话恢复与本地 agent 清理等命令。需要 Pi 1.9+、Node.js 24.x/26.x 及 Cursor SDK API key；Apple Silicon macOS 与 Linux 经主动测试，Windows 为尽力支持。
+一个 Pi 扩展（npm 包），把 Cursor agent 接入 Pi 会话：本地模式下 agent 在当前 checkout 工作、向 Cursor 发送模型请求，并可通过桥接调用 Pi 扩展工具；也可切换到 Cursor Cloud 在远程分支工作并提交 PR。提供 plan/agent 模式切换、fast 模式、工具共享检查、用量查看、会话恢复与本地 agent 清理等命令。需要 Pi 1.9+、Node.js 26.13.1+ 与 Cursor SDK API key；Apple Silicon macOS 与 Linux 经测试，Windows 为尽力支持。
 
 ## 筛选速览
 
@@ -20,16 +20,16 @@ pi-cursor-sdk 是 Pi 的扩展包，让用户从 Pi 会话中运行 Cursor agent
 
 ## 能力要点
 
-- 本地运行 Cursor agent 并通过桥接调用 Pi 扩展工具
-- 切换 Cursor Cloud 在远程分支提交、推送并开 PR
-- 提供 plan 模式、fast 模式、用量估算与会话恢复等命令
-- 可用 PI_CURSOR_NATIVE_TOOLS 控制原生工具与 MCP 工具开关
+- 本地 Cursor agent 通过桥接调用 Pi 扩展工具
+- /cursor-runtime cloud 切换云端运行，可 commit/push/开 PR
+- 支持上下文窗口、thinking 级别与 fast 模式选择
+- 会话重开后可重连或从 transcript 重建本地 agent
 
 ## 适用场景
 
-- 在 Pi 会话中让 Cursor agent 审查当前代码检出并建议测试
-- 在远程分支上启动云端 agent 并打开 pull request
-- 分离查看 Cursor 计费用量与 Pi 上下文用量
+- 在 Pi 里直接让 Cursor agent 审查本地代码改动
+- 让 agent 在 Cursor Cloud 远程分支上工作并开 PR
+- 统一查看 Cursor 的计费用量估算
 
 ## 场景标签
 
@@ -54,4 +54,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-28 · 置信度 high · 依据 README sha `d49b3378dae2` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-30 · 置信度 high · 依据 README sha `0b8bac8ed959` · [字段定义](../../DATASET.md)*

@@ -2,9 +2,9 @@
 
 ⭐ 7,066 · Rust · Apache-2.0 · 推送 2026-12-29 · [GitHub](https://github.com/lymvista/DeskDive) · [官网](https://deskdive.dev/) · 组织维护 · 中文 README
 
-**Rust 桌面控制工具：让 AI 模型/编码代理操控桌面，安全门控**
+**给编码 agent 提供桌面屏幕捕获与输入控制的开源 Rust 工具**
 
-以单一 Rust 二进制（约 14.8-19.5 MiB）提供的 Linux/macOS/Windows 桌面自动化工具，让 AI 模型或编码代理通过 stdio MCP 获得屏幕捕获与输入控制能力。内置物理输入暂停、本地 Confirm 门控（MCP 无法绕过）、Guide/Watch 等模式边界，零遥测。支持接入 6 种编码代理 CLI、本地 Ollama 离线运行、云/实时 API，任一模型分 5 个角色路由。安装方式含脚本、cargo 源码与发布归档（SHA256 校验）。
+以单个 Rust 原生二进制（官方发布包 14.8–19.5 MiB）形式提供桌面捕获、输入注入与 HUD 能力，支持 Linux（X11/Wayland）、macOS、Windows。通过 stdio MCP 向 Claude Code、Codex、Cursor 等 6 类编码 agent 暴露 6 个工具，也可反向启动 14 种已安装的 agent CLI，或经 Ollama 等本地模型运行。安全机制包括物理输入触发暂停、本地 Confirm 门（MCP 工具不可批准）与 Standard/Reduced/Unattended/Guide/Watch 五种模式。Wayland 当前仅支持捕获，macOS 未签名。
 
 ## 筛选速览
 
@@ -20,16 +20,17 @@
 
 ## 能力要点
 
-- 单一 Rust 二进制 ≤25 MiB，无 Electron、无 GPU 要求
-- 本地 Confirm 门控与物理输入暂停，安全检查在模型之外
-- 6 种编码代理经 stdio MCP 接入，或反向启动 14+ agent CLI
-- 本地 Ollama 路径可离线运行并设成本上限
+- stdio MCP 接入 6 类编码 agent，6 个工具与 workflow_v1（最多 12 步）
+- 物理输入移动即暂停自动化并立即释放按住的按键
+- 高风险动作经本地 HUD Confirm 门，MCP 工具无法点击或绕过
+- 单二进制 ≤25 MiB，默认无 GPU、离线自检
 
 ## 适用场景
 
-- 让 Claude Code/Codex 等代理直接查看并操作我的桌面应用
-- 本地 Ollama 离线跑桌面代理，数据不出设备
-- Guide 模式只标注不点击，指导我完成配置流程
+- 让编码 agent 查看屏幕上的浏览器或应用并据此修改代码
+- 让 agent 走查本地应用的设置与导出流程并报告问题
+- 用 Guide 模式在屏幕上标注目标而不注入任何输入
+- 通过 Ollama 在本地离线运行桌面自动化并设零成本上限
 
 ## 场景标签
 
@@ -37,9 +38,9 @@
 
 ## 证据(README 行号)
 
-> L2: description: Native Rust desktop control for any AI model or coding agent on Linux, macOS, and Windows. One stripped
-> L22: - **Plugs into your existing workflow.** Connect 6 coding agents over stdio MCP, launch installed agent CLIs from D
-> L83: 1. **Give your coding agent desktop tools over MCP**: `deskdive connect claude-code` (also `codex`, `opencode`, `cu
+> L6:  Native Rust open-source alternative to OpenAI Skydive. Give any AI model or coding agent desktop eyes and hands in 
+> L23: - **Built for your coding agent and any model.** Connect `Claude Code`, `Codex`, `OpenCode`, `Cursor`, `Antigravity
+> L88: 1. **Give your coding agent desktop tools over MCP**: `deskdive connect claude-code` (also `codex`, `opencode`, `cu
 
 ## 星数曲线
 
@@ -55,4 +56,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-26 · 置信度 mid · 依据 README sha `0250020d49db` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-30 · 置信度 high · 依据 README sha `5cfab37ee16a` · [字段定义](../../DATASET.md)*

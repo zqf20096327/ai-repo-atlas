@@ -2,9 +2,9 @@
 
 ⭐ 617 · Elixir · Apache-2.0 · 推送 2026-12-29 · [GitHub](https://github.com/agentjido/req_llm) · [官网](https://jido.run/ecosystem/req_llm) · 组织维护
 
-**给 Elixir 开发者统一调用多家 LLM API 的库**
+**Elixir 应用的统一 LLM 客户端库，多提供商一套接口**
 
-基于 Req 与 Finch 构建的 Elixir 包，统一各提供商的 LLM API 请求与响应格式。内置模型元数据目录（来自 LLMDB），支持文本生成、流式、嵌入、图像、语音、转写、重排、OCR 等操作；提供商接入分专属模块与共享目录网关两条路径。安装走 Hex 依赖（mix.exs 添加 {:req_llm, "~> 1.29"}），两个提供商的可选认证依赖需自行添加；README 记录了 1.9.0–1.28.0 的 TLS 证书验证安全公告并要求升级至 1.29.0。
+基于 Req 与 Finch 构建的 Elixir 客户端库，用于调用大模型 API。将各提供商各自的请求格式、认证、流式协议与用量报告封装为同一组函数与响应结构。提供文本生成、流式输出、schema 校验的结构化输出、工具调用、图像与视频生成、评估模型等能力。模型元数据（定价、上下文限制、能力）来自 LLMDB 依赖目录，并按 90 天新鲜度窗口记录各模型的验证支持层级。无 Jido 依赖；跨交互的 Agent 编排由宿主应用负责。
 
 ## 筛选速览
 
@@ -20,16 +20,17 @@
 
 ## 能力要点
 
-- 统一接口覆盖 40+ 托管 API 提供商与 Ollama/LM Studio/vLLM 本地运行时
-- 支持 text/embedding/image/speech/transcription/rerank/OCR 等多种操作类型
-- 专用提供商模块与共享 OpenAI 兼容目录网关两条接入路径
-- 结构化输出生成（generate_object/4、Output 描述符）与模型路由 behaviour
+- 统一调用形态与响应结构，含用量与估算成本
+- 流式输出带 usage 与 finish reason
+- schema 校验的结构化数据生成与工具调用
+- 专用 provider 模块与共享目录网关两条接入路径
 
 ## 适用场景
 
-- 在 Elixir 应用中用统一 API 调用多家 LLM 提供商
-- 通过 Ollama/vLLM 等本地运行时调用自托管模型
-- 为应用实现自定义模型路由策略
+- 在 Elixir 应用中以同一代码调用多个 LLM 提供商
+- 通过 Ollama/LM Studio/vLLM 离线调用本地模型
+- 生成带 schema 校验的结构化数据
+- 生成图像与视频并轮询任务结果
 
 ## 场景标签
 
@@ -37,9 +38,9 @@
 
 ## 证据(README 行号)
 
-> L13: A Req- and Finch-backed package to call LLM APIs that standardizes requests and responses across providers.
-> L17: LLM APIs are inconsistent. ReqLLM provides a unified, idiomatic Elixir interface with standardized requests and res
-> L257: - **Provider-agnostic model registry**
+> L10: ReqLLM is a client library for Elixir applications that call large language
+> L13: Ollama and other providers behind one set of functions built on Req and Finch,
+> L122: ReqLLM gets model metadata from LLMDB and sends each request through one of
 
 ## 星数曲线
 
@@ -55,4 +56,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-28 · 置信度 high · 依据 README sha `c59cf527cfb6` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-30 · 置信度 high · 依据 README sha `bcf1d9ac2e0a` · [字段定义](../../DATASET.md)*

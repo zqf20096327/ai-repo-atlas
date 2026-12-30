@@ -2,9 +2,9 @@
 
 ⭐ 371 · C++ · MIT · 推送 2026-12-29 · [GitHub](https://github.com/ModelEngine-Group/unified-cache-management) · [官网](https://ucm.readthedocs.io/en/latest/) · 组织维护 · 中文 README
 
-**LLM 推理的统一 KV Cache 管理层：跨引擎持久化复用缓存**
+**LLM 推理的统一 KV Cache 管理：复用缓存加速推理**
 
-位于推理引擎与存储之间的统一 KV Cache 层，管理缓存复用、放置与迁移，使兼容请求与推理实例可复用已有计算，减少重复 Prefill 并缓解加速器显存压力。面向 Agent 工作流、多轮对话、多模态等同上下文重复访问的场景，通过可插拔接口让引擎适配器、缓存机制（含 KV Bridge、PD 迁移、稀疏注意力支持）与存储后端独立演进。具体安装命令、镜像标签与配置示例维护在文档中，README 未直接给出；功能可用性依赖所选引擎/模型/平台/后端组合。采用 MIT 附加条件许可。
+UCM 定位为推理引擎与存储之间的统一 KV Cache 层，管理缓存的复用、放置与迁移，使兼容的请求和推理实例能复用已有计算，减少重复计算与加速器内存压力。适用于 Agent 工作流、多轮对话、多模态等重复访问相同上下文的场景。引擎适配器、缓存机制、存储后端通过可插拔接口独立演进；全局 KV Store 抽象覆盖文件系统、内存池等后端。功能可用性取决于所选引擎、模型、平台与后端。安装方式与配置示例维护在外部文档中。
 
 ## 筛选速览
 
@@ -20,16 +20,16 @@
 
 ## 能力要点
 
-- 推理引擎与存储之间的统一 KV Cache 生命周期管理（复用/放置/迁移）
-- 全局 KV Store 抽象：文件系统、内存池等可插拔后端
-- 支持 PD 迁移、共享前缀、多模态上下文与稀疏注意力相关策略
-- 引擎适配器、缓存机制、存储后端通过可插拔接口独立演进
+- 推理引擎与存储之间的统一 KV Cache 管理层
+- 可插拔引擎适配器、缓存机制与存储后端
+- 跨推理进程共享缓存并通过外部存储扩展容量
+- 支持 KV Bridge 缓存复用与 PD 迁移
 
 ## 适用场景
 
-- 多轮对话与 Agent 工作流中复用 KV Cache 减少重复计算
-- 通过外部存储扩展 KV Cache 容量，缓解显存压力
-- 为不同推理引擎接入统一的缓存管理层
+- 多轮对话场景复用历史上下文的 KV Cache
+- Agent 工作流减少重复 prefill 计算
+- 通过 SSD/NFS 等外部存储扩展缓存容量
 
 ## 场景标签
 
@@ -37,8 +37,8 @@
 
 ## 证据(README 行号)
 
+> L3:  Unified KV Cache management for LLM inference
 > L14: **Unified Cache Manager (UCM) is a unified KV Cache layer between inference engines and storage.** It manages cache
-> L24: - **Unified Cache** manages the cache's usage lifecycle: what to reuse, where to retain it, and when to move it. Pr
 
 ## 星数曲线
 
@@ -54,4 +54,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-10-22 · 置信度 high · 依据 README sha `b822e4ea0a42` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-30 · 置信度 high · 依据 README sha `30645adc2001` · [字段定义](../../DATASET.md)*

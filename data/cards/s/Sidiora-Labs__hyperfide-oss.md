@@ -1,10 +1,10 @@
 # Sidiora-Labs/hyperfide-oss
 
-⭐ 584 · TypeScript · Apache-2.0 · 推送 2026-12-29 · [GitHub](https://github.com/Sidiora-Labs/hyperfide-oss) · [官网](https://www.hyperfide.com) · 组织维护
+⭐ 584 · TypeScript · Apache-2.0 · 推送 2026-12-29 · [GitHub](https://github.com/Sidiora-Labs/hyperfide-oss) · [官网](https://www.hyperfide.com) · 组织维护 · 中文 README
 
-**单二进制 agent 工作流引擎：管理任务规划、代码图谱与记忆**
+**面向人机协作的单二进制 agent 工作流引擎**
 
-以单个二进制 hyperfide 提供的 agent 工作流引擎，维护代码图谱（符号/调用/导入，存于本地 SQLite）、内置内容寻址快照系统、kvx 规格任务板（依赖波次、验收校验）与 agent 记忆。hyperfide fleet up 启动可崩溃恢复的监督进程，驱动 Codex CLI 或 Claude Code 会话按任务并行执行、合并与拉取请求；内置 MCP 服务器暴露 71 个工具。核心循环无网络调用，遥测不发送；可选的 Jev 判定需 OPENROUTER_API_KEY。Node 22 + pnpm 运行，仓库含 apps/core/plugins 分层。
+Hyperfide 是以单个二进制 `hyperfide` 分发的 agent 工作流引擎，为项目维护四类信息并供给人类与 AI agent：源码索引图谱（符号/调用/导入/路由存于本地 SQLite）、内容寻址快照历史、kvx 规格文件生成的任务计划引擎，以及与任务关联的 agent 记忆库。通过 `hyperfide fleet` 以监督进程驱动 Codex 或 Claude Code 会话，在 worktree 中并行执行任务；内置 MCP 服务器暴露 71 个工具。核心循环无网络调用，Jev 判定等功能需设置 API key 且为可选项。
 
 ## 筛选速览
 
@@ -20,25 +20,26 @@
 
 ## 能力要点
 
-- 源码索引为可查询代码图谱，本地 SQLite 存储
-- fleet 层级驱动 Codex/Claude Code 会话并行执行任务并合并
-- 内置 MCP 服务器暴露 71 个工具/资源/提示
-- 核心循环零网络调用、无遥测，数据留在本机
+- 源码索引为可查询图谱并存储于本地 SQLite
+- 内容寻址快照系统提供提交/历史/差异/恢复，无需外部 VCS
+- 规格引擎生成依赖波次任务板，done 需通过可执行验证
+- 内置 MCP 服务器向 MCP 兼容 agent 暴露 71 个工具
 
 ## 适用场景
 
-- 在大仓库上让多个 AI agent 按规格任务并行开发并自动合并
-- 跨会话保留项目决策与记忆，供 agent 检索
-- 核验任务完成状态是否与代码图谱和历史一致
+- 多 agent 并行处理大型代码库的重构任务
+- 跨会话保留项目决策与任务上下文
+- 无外部 VCS 时进行快照与历史管理
 
 ## 场景标签
 
-`Agent 框架` `多智能体` `Agent 记忆` `工作流自动化` · 领域:Agent 开发
+`工作流自动化` `Agent 记忆` `多智能体` · 领域:Agent 开发
 
 ## 证据(README 行号)
 
 > L45: Hyperfide is an agent workflow engine in a single binary, `hyperfide`. It maintains the four things a project needs
 > L49: `hyperfide fleet up` starts a durable, crash-resumable supervisor for the main agent, wave managers and task worker
+> L61: **And it is present between the steps, not only at them.** `hyperfide work open` starts with a compact task packet,
 
 ## 星数曲线
 
@@ -54,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-11-17 · 置信度 high · 依据 README sha `57d2cd8b1e91` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-30 · 置信度 high · 依据 README sha `49f3b3198902` · [字段定义](../../DATASET.md)*

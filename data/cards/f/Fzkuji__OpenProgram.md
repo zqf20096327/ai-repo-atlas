@@ -2,9 +2,9 @@
 
 ⭐ 663 · Python · AGPL-3.0 · 推送 2026-12-28 · [GitHub](https://github.com/Fzkuji/OpenProgram) · [官网](https://openprogram.io/) · 个人维护 · 中文 README
 
-**开源 agent harness：以 Python 程序形式编写与运行 AI agents**
+**开源 agent harness：agent 即 Python 程序，可自编程与编排**
 
-OpenProgram 是一个 agent harness，核心机制是把 agents 表示为 Python 程序：分支、重试与校验是普通代码，self(...) 是模型调用；agent 可向自身类写入新方法作为下一轮可调用的工具，每次模型/函数调用是可检查、分支和重放的图节点。提供桌面 App（聊天、文件、终端、内置浏览器、computer use）、CLI、web UI 与 TUI，支持调度任务、Telegram/Discord/Slack/WeChat 接入，并在同一界面接入 Claude Code、Codex、Gemini CLI 等外部 agents。声明支持 300+ providers 与本地模型，多 key 限额自动切换。AGPL-3.0 许可。
+OpenProgram 是一个以 Python 程序形式编写 agent 的开源 harness：模型调用通过 self(...) 表达，分支、重试与校验以普通代码组织，每次模型/函数调用作为可检查、可回放的图节点；agent 可向自身类写入新方法作为下一轮可调用工具。提供桌面 App（聊天、文件、终端、内置浏览器、computer use）、CLI、Web UI 与 TUI，支持接入外部 agent（Claude Code、Codex、Gemini CLI 等）与 300+ 模型服务商及本地模型，含定时任务、Telegram/Discord/Slack/WeChat 消息接入。AGPL-3.0 许可。
 
 ## 筛选速览
 
@@ -20,27 +20,27 @@ OpenProgram 是一个 agent harness，核心机制是把 agents 表示为 Python
 
 ## 能力要点
 
-- agents 即 Python 程序，self(...) 为模型调用，agent 可自写方法扩展工具
-- 对话按图结构组织，节点可检查、分支与重放，子 agent 在独立分支返回结果
-- 桌面 App/CLI/Web/TUI 多形态工作区，内置浏览器与 computer use
-- 300+ providers 与本地模型接入，多 key 自动切换
+- agent 以 Python 程序表达，分支/重试/校验为普通代码
+- agent 可向自身写入新方法，下一轮成为可调用工具
+- 每次模型与函数调用为可检查、分支、回放的图节点
+- 桌面 App/CLI/Web/TUI 多形态工作区，支持 300+ 模型服务商
 
 ## 适用场景
 
-- 用 Python 代码编写带分支与校验的 agent 工作流
-- 在一个工作区中同时运行自己的 agents 与 Claude Code、Codex 等外部 agents
-- 通过定时任务让 agents 在后台持续运行并经 Telegram/Discord 等交互
-- 从终端或 SSH 在服务器上以 CLI 方式运行 agents
+- 用 Python 编写带分支与校验的 agent 工作流
+- 在同一界面中运行和管理多个外部编码 agent
+- 通过定时任务与消息渠道运行常驻 agent
+- 让 agent 操作桌面应用、浏览器页面与远程 VM
 
 ## 场景标签
 
-`GUI 自动化` `工作流自动化` `编码 Agent` · 领域:效率与自动化
+`GUI 自动化` `编码 Agent` `Agent 框架` · 领域:Agent 开发
 
 ## 证据(README 行号)
 
 > L3:  Agents program anything. Workflows, apps with AI inside, and the agents themselves. An open-source agent harness wh
 > L57:  Agents are Python programs Branches, retries and checks are ordinary code; <code>self(...)</code> is a model call.
-> L62:  Your other agents, too Claude Code, Codex, Gemini CLI, OpenCode, Goose and others answer in the same chats, on thi
+> L65:  Any model 300+ providers and local models; several keys per provider, switched automatically at a limit.
 
 ## 星数曲线
 
@@ -56,4 +56,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-27 · 置信度 high · 依据 README sha `9e4a67cdb7e3` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-30 · 置信度 high · 依据 README sha `eabceb7f83c9` · [字段定义](../../DATASET.md)*

@@ -1,10 +1,10 @@
 # requie/AI-Red-Teaming-Guide
 
-⭐ 1,103 · 推送 2026-12-28 · [GitHub](https://github.com/requie/AI-Red-Teaming-Guide) · 个人维护 · 中文 README
+⭐ 1,103 · 推送 2026-12-28 · [GitHub](https://github.com/requie/AI-Red-Teaming-Guide) · 组织维护
 
-**AI 系统红队测试与安全评估的综合指南**
+**面向组织的安全团队的 AI 红队测试指南**
 
-面向安全团队、AI/ML 工程师、风险管理者与合规人员的 AI 红队知识指南：定义 AI 红队核心概念（越狱、提示注入、模型抽取、数据投毒等），整理 2023–2026 年安全事件案例、监管驱动因素（欧盟 AI 法案、美国行政令），并系统介绍 NIST AI RMF（GOVERN/MAP/MEASURE/MANAGE）与 OWASP GenAI 红队指南等框架。内容以文档形式提供，含英/西/中/法多语言版本，另在工具章节列举红队工具（相关安装命令属所列工具，非本指南自身的安装途径）。
+一份关于 AI 系统对抗性测试与安全评估的指南文档：覆盖核心概念与定义（jailbreaking、prompt injection、模型窃取、数据投毒等）、NIST AI RMF / OWASP GenAI / MITRE ATLAS 等框架解读、真实安全事件案例，以及工具与资源清单。面向安全团队、AI/ML 工程师、风险管理者和合规人员等读者。以多语言文档形式发布，非可运行软件。
 
 ## 筛选速览
 
@@ -20,16 +20,15 @@
 
 ## 能力要点
 
-- 覆盖 NIST AI RMF、OWASP GenAI 红队指南、MITRE ATLAS 等框架
-- 整理 2023–2026 年 AI 安全事件案例（含 agent 劫持、提示注入相关 CVE）
-- 定义红队/蓝队/紫队、越狱、提示注入等核心术语
-- 提供英/西/中/法四语版本
+- 覆盖 NIST AI RMF、OWASP GenAI、MITRE ATLAS 等框架的方法论梳理
+- 整理 2023–2026 年间 AI 安全事件案例（prompt injection、MCP 投毒、agent 劫持等）
+- 提供红/蓝/紫队概念、攻击面等术语定义与核心原则对照表
 
 ## 适用场景
 
-- 作为安全团队搭建 AI 红队测试项目的入门与参考材料
-- 了解 AI 红队相关监管要求与合规框架
-- 查阅 AI 安全事件案例与攻击技术分类
+- 为公司搭建 AI 安全测试程序查找方法论与框架参考
+- 了解针对 LLM 应用与 agent 的攻击类型与评估要点
+- 合规团队对照 EU AI Act 等法规要求准备安全评估
 
 ## 场景标签
 
@@ -38,7 +37,8 @@
 ## 证据(README 行号)
 
 > L7: **A comprehensive guide to adversarial testing and security evaluation of AI systems, helping organizations identify
-> L53: - 🔐 **Security Teams** implementing AI security testing programs
+> L51: This comprehensive guide is designed for:
+> L63: - ✅ **Framework-Aligned**: Incorporates NIST AI RMF, OWASP, MITRE ATLAS, and CSA guidelines
 
 ## 星数曲线
 
@@ -54,4 +54,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-10-21 · 置信度 mid · 依据 README sha `8893190dde78` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-30 · 置信度 mid · 依据 README sha `3a88b53469cd` · [字段定义](../../DATASET.md)*

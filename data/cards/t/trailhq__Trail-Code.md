@@ -2,9 +2,9 @@
 
 ⭐ 11,897 · TypeScript · MIT · 推送 2026-12-29 · [GitHub](https://github.com/trailhq/Trail-Code) · [官网](https://trailhq.com/trail-code) · 组织维护
 
-**为团队编码 Agent 提供共享记忆的决策收件箱与会话共享工具**
+**给 Claude Code/Codex 多会话用户的统一决策收件箱**
 
-Trail-code 是一个 Claude Code 插件（npm 安装的 CLI），把多个并行会话中等待用户决策的事项汇总到 `/inbox` 决策收件箱，每条显示问题、已探索内容和等待时长；通过 `/share-session` 生成链接让队友在浏览器中查看同一会话、提问并回复，答案回流到原聊天。访客消息不会触发工具执行，由会话所有者承担用量。`trail init` 可从已连接的 Slack 和邮件读取近两周内容生成待办，数据在本机加密，遥测可关闭。MIT 许可。
+以 npm 包形式安装的 Claude Code/Codex 插件：用 /inbox 汇总多个编码会话中等待人工决定的问题、权限请求与计划，用户在单一界面作答后会话继续执行。支持将共享会话链接发给队友，在浏览器中只读查看或按权限介入；通过仓库内 .md 笔记保存已定决策，agent 提问前先查规则与笔记。不可撤销操作由 hook 强制人工确认；代码与收件箱留在本地，共享会话经加密中继传输，遥测可关闭。
 
 ## 筛选速览
 
@@ -20,25 +20,26 @@ Trail-code 是一个 Claude Code 插件（npm 安装的 CLI），把多个并行
 
 ## 能力要点
 
-- 决策收件箱 /inbox 汇总各会话等待用户的事项与等待时长
-- /share-session 生成链接，队友可只读、旁观并向会话提问，访客消息不执行工具
-- trail init 从 Slack 与邮件近两周内容生成至多五条待办，列表留在本机
-- npm 全局安装，以 Claude Code 插件形式运行，无独立应用
+- /inbox 汇总多会话待决事项并就地作答
+- 浏览器打开的共享会话，支持建议/完全访问两档权限
+- 决策笔记（.md）落库，agent 提问前先检索既往答案
+- 不可撤销操作由 hook 强制人工批准，无静默放行
 
 ## 适用场景
 
-- 同时运行多个 Claude Code 会话时集中处理各会话的等待决策
-- 需要队友协助判断某个会话中的问题时分享会话上下文
-- 把会话结论保存下来，让后续会话在同一代码上接着进行
+- 同时开多个 Claude Code 会话时统一处理等待项
+- 队友远程介入我的 agent 会话帮忙决策
+- 团队沉淀重复决策，避免 agent 反复询问同一问题
 
 ## 场景标签
 
-`Agent 记忆` · 领域:Agent 开发
+ · 领域:开发者工具/AI 编码工作流
 
 ## 证据(README 行号)
 
-> L65: Trail-code is a Claude Code plugin, so there's no new app to learn. The inbox opens beside your chat.
-> L5: Trail-code puts every decision your Claude Code sessions need from you in one inbox. When you need help with one, yo
+> L5: Trail-code is a decision inbox for Claude Code and Codex. Type `/inbox` to see which sessions are waiting on you and
+> L70: It lives inside Claude Code or Codex, so there's no new app, no account and no API key. For Codex, use `--agents ag
+> L160: Like every plugin, Trail-code runs with your permissions.
 
 ## 星数曲线
 
@@ -54,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-26 · 置信度 high · 依据 README sha `c1b8d6565c26` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-30 · 置信度 high · 依据 README sha `1f1e528c1ef3` · [字段定义](../../DATASET.md)*

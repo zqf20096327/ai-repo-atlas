@@ -2,9 +2,9 @@
 
 ⭐ 531 · TypeScript · MIT · 推送 2026-12-29 · [GitHub](https://github.com/viveknaskar/everything-ai-ml) · [官网](everythingaiml.thedeveloperstory.com) · 个人维护
 
-**AI/ML 学习资源策展清单：339 条资源按 33 个主题组织**
+**AI/ML 学习资源策展清单（357 条，33 个主题板块）**
 
-面向学习 AI/ML 的开发者与学习者的资源聚合清单：收录 339 条资源，按 33 个章节、26 个子章节组织，覆盖生成式 AI、RAG、微调、Agentic AI、MLOps、安全、认证与研究论文等主题，其中 107 条标记为 NEW、73 条指向 GitHub 仓库。资源主体托管在配套网站，仓库通过 resources.ts 生成 README，并由 Next.js 静态构建经 GitHub Actions 部署到 GitHub Pages 与 Cloudflare Workers。
+面向 AI/ML 学习者的资源聚合仓库：收录 357 条资源，按 AI/ML 基础概念、生成式 AI、Prompt 工程、RAG、微调、Agentic AI、MLOps 等 33 个板块（27 个子板块）组织，其中标注 NEW 的资源 124 条、GitHub 仓库 90 个，另含课程、书籍、论文、YouTube 频道与面试准备等类别。资源本体托管于 Next.js 构建的网站，由 resources.ts 生成 README，GitHub Actions 部署至 GitHub Pages 与 Cloudflare Workers，并提供交互式 cheatsheet 浏览。MIT 许可，声明仅用于教育目的。
 
 ## 筛选速览
 
@@ -20,26 +20,25 @@
 
 ## 能力要点
 
-- 339 条资源按 33 个章节、26 个子章节组织
-- 107 条资源标记为 NEW，73 条为 GitHub 仓库
-- resources.ts 自动生成 README 并部署为静态站点
-- 含课程、认证、书籍、论文、YouTube 频道等类型
+- 357 条资源覆盖 33 个板块，124 条标注 NEW
+- 主题覆盖 GenAI、RAG、Fine-tuning、Agentic AI、MLOps 等
+- Next.js 静态站点 + GitHub Actions 自动部署，含交互式 cheatsheet
 
 ## 适用场景
 
-- 系统性学习生成式 AI、RAG、微调等主题时查找资料
-- 按主题浏览 AI/ML 学习路线图与实践问题
-- 寻找 AI/ML 相关课程、认证与研究论文列表
+- 按主题系统学习生成式 AI 与 RAG 等方向
+- 准备 AI/ML 岗位面试时查找练习题与资料
+- 查找论文、课程、书籍等学习材料入口
 
 ## 场景标签
 
-`精选清单` · 领域:学习与行业
+`教程课程` `精选清单` · 领域:学习与行业
 
 ## 证据(README 行号)
 
 > L1: Everything AI/ML: curated resources for Generative AI, ML, Agentic AI, RAG, Fine-tuning and MLOps
-> L28: |Sections|33|
-> L36: Every resource lives on the website. Pick a topic to jump to it.
+> L30: |Resources|357|
+> L76: Architecture diagram: resources.ts generates the README and feeds a Next.js static build that GitHub Actions deploy
 
 ## 星数曲线
 
@@ -55,4 +54,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-28 · 置信度 high · 依据 README sha `07641325ffa7` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-30 · 置信度 high · 依据 README sha `2a718782dcc9` · [字段定义](../../DATASET.md)*

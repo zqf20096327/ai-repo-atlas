@@ -2,9 +2,9 @@
 
 ⭐ 85,745 · Python · Apache-2.0 · 推送 2026-12-29 · [GitHub](https://github.com/unslothai/unsloth) · [官网](https://unsloth.ai) · 组织维护
 
-**本地运行与微调 LLM 及扩散模型的桌面应用**
+**本地运行与微调 LLM/扩散模型的桌面应用与训练库**
 
-提供桌面应用、Web UI（Studio）与代码库（Core）三种形态，支持本地运行与训练 LLM、扩散、TTS、嵌入等模型，导出 GGUF、NVFP4、FP8 等格式；训练路径涵盖 LoRA、QLoRA、GRPO、DPO 与强化学习，并从 PDF/CSV/DOCX 构建数据集。以 OpenAI 兼容 API 提供服务，可接入 Claude Code、Codex 等 agent。支持 Windows、Linux、WSL 与 macOS，支持 NVIDIA、AMD、Intel GPU、CPU 与 Vulkan 后端。
+提供三种使用形态：Unsloth Desktop 桌面应用、Unsloth Studio Web UI、Unsloth Core 代码库，用于本地运行与训练 LLM、扩散、TTS、embedding 等模型。运行侧包含推理内核、MoE offloading、OpenAI 兼容 API、RAG/搜索、agent 接入（Claude Code、Codex、MCP）与远程/LAN 访问；训练侧支持 LoRA/QLoRA、GRPO、DPO、RL 等，宣称 2× 速度与 70% VRAM 降低，并可导出 GGUF 等格式。支持 Windows/Linux/macOS，提供安装包、脚本、Docker、Homebrew、winget 与 pip 安装路径。
 
 ## 筛选速览
 
@@ -27,21 +27,21 @@
 
 ## 能力要点
 
-- 本地运行与微调 LLM、扩散、决策、TTS、嵌入模型，支持 LoRA/QLoRA/GRPO/DPO
-- 通过 unsloth start 一条命令将 Claude Code、Codex 等 agent 接入本地模型
-- OpenAI 兼容 API 服务，支持 LAN 与 Cloudflare HTTPS 远程访问
-- 提供 Kaggle/Colab 免费训练 notebook
+- 本地运行与微调 LLM、扩散、TTS、embedding、视频等多类模型
+- 支持 LoRA、QLoRA、GRPO、DPO、RL、FP8 等训练方法
+- OpenAI 兼容 API，可通过 unsloth start 将本地模型接入 Claude Code、Codex 等 agent
+- 提供 Docker 镜像、免费 Colab 类 Notebook 与多平台安装包
 
 ## 适用场景
 
-- 在没有云端服务的情况下本地运行和微调开源模型
-- 把本地模型作为 Claude Code、Codex 等 agent 的后端
-- 将微调后的模型导出为 GGUF 等格式部署
-- 通过 Web UI 在局域网或远程设备上使用本地模型
+- 在本地 GPU 上运行 GGUF/MLX 等格式的开源模型
+- 用 LoRA/GRPO 等方法微调自己的模型并导出部署
+- 把本地模型一键接入 Claude Code/Codex 作为编程 agent 后端
+- 通过 Web UI 或 OpenAI 兼容 API 在局域网/远程使用本地模型
 
 ## 场景标签
 
-`微调` `强化学习` `模型量化` · 领域:训练与推理
+`微调` `强化学习` `推理引擎` · 领域:训练与推理
 
 ## 证据(README 行号)
 
@@ -63,4 +63,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-26 · 置信度 mid · 依据 README sha `4b809b5663e9` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-30 · 置信度 high · 依据 README sha `251ddd7fa46d` · [字段定义](../../DATASET.md)*

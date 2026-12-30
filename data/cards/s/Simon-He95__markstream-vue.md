@@ -2,9 +2,9 @@
 
 ⭐ 3,075 · Vue · MIT · 推送 2026-12-29 · [GitHub](https://github.com/Simon-He95/markstream-vue) · [官网](https://markstream.simonhe.me) · 个人维护 · 中文 README
 
-**为 AI 聊天应用提供流式 Markdown 渲染组件**
+**面向 AI 聊天的多框架流式 Markdown 渲染库**
 
-面向 Vue/React/SolidJS/Svelte/Angular 等多框架的流式 Markdown 渲染组件库，用于 AI 聊天场景中逐 token 到达的不完整 Markdown 文本渲染，支持 SSE/WebSocket 输入、流式代码块、Mermaid 渐进图表、KaTeX 公式、虚拟滚动长文档、SSR 与安全 HTML 策略。以 npm 包家族形式分发（markstream-vue/react/solid 等），本仓库为 Vue/Nuxt/VitePress 版本，提供各框架在线 playground。
+为 Vue/Nuxt、React/Next.js、Octane、SolidJS、Svelte、Angular、Vue 2 提供流式 Markdown 渲染组件的 npm 包家族：处理 LLM token 流、SSE/WebSocket 输出下的未完成 Markdown 状态，支持 Mermaid/KaTeX 图表渐进渲染、流式代码块（stream-diffs）、虚拟滚动长文档、SSR 导入及不信任内容的 HTML 转义策略。以组件库形式集成进开发者的 AI 聊天界面，核心是框架无关的 stream-markdown-parser 与 markstream-core，另提供 npx skills add 供 agent 读取仓库技能。
 
 ## 筛选速览
 
@@ -20,26 +20,25 @@
 
 ## 能力要点
 
-- 多框架组件包家族：Vue3/Vue2、React、Octane、SolidJS、Svelte、Angular
-- 两种渲染模式：虚拟窗口（长文档）与增量批处理（打字机效果）
-- Mermaid 渐进图表、KaTeX、stream-diffs 增强代码块（可选 peer 依赖）
-- SSR 导入、安全 HTML 策略（htmlPolicy=escape）与移动端 px 样式
+- 覆盖 Vue/Nuxt、React/Next.js、Octane、SolidJS、Svelte、Angular、Vue 2 的多框架渲染器家族
+- 两种渲染模式：虚拟窗口渲染长文档、增量批处理实现打字效果
+- 支持 Mermaid/KaTeX/D2 渐进图表、流式代码块与 diff 渲染
+- 提供 SSR 导入（Vite/Nuxt/VitePress）、虚拟滚动协调与 htmlPolicy="escape" 安全策略
 
 ## 适用场景
 
-- 在 AI 聊天 UI 中渲染 LLM 流式返回的不完整 Markdown
-- 在 VitePress/文档站点中集成流式内容渲染
-- 渲染包含代码 diff、图表与公式的长 AI 回复
+- 给 AI 聊天界面渲染逐 token 到达的流式 Markdown 回复
+- 在 Nuxt/VitePress 文档站点中处理未完成的 Markdown 内容
+- 在移动 WebView 中渲染长篇 AI 回答并控制内存占用
 
 ## 场景标签
 
-`聊天机器人` · 领域:对话与助手
+ · 领域:前端组件库/AI 聊天界面
 
 ## 证据(README 行号)
 
-> L1: # Markstream — Streaming Markdown renderers for AI chat
 > L3: Markstream is a streaming Markdown renderer family for Vue, React, Octane, SolidJS, Svelte, Angular, and Vue 2, with
-> L123: |build an AI chat UI or SSE stream|AI Chat & Streaming|Performance|
+> L124: |build an AI chat UI or SSE stream|AI Chat & Streaming|Performance|
 
 ## 星数曲线
 
@@ -55,4 +54,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-11-24 · 置信度 high · 依据 README sha `4b061fb3d17b` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-30 · 置信度 high · 依据 README sha `9612ca23fb5f` · [字段定义](../../DATASET.md)*

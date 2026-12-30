@@ -2,9 +2,9 @@
 
 ⭐ 2,057 · TypeScript · MIT · 推送 2026-12-29 · [GitHub](https://github.com/zhitongblog/solomd) · [官网](https://solomd.app) · 个人维护 · 中文 README
 
-**本地优先的 Markdown 编辑器，带 E2EE 同步与本地 AI**
+**本地优先的 Markdown 笔记编辑器，含 AI 重写与 MCP 服务器**
 
-基于 Tauri 2 + Rust + Vue 3 的 Markdown 编辑器，约 15 MB，无 Electron。提供纯所见即所得、Live Edit、分屏、整篇思维导图五种视图，内置 tldraw/Excalidraw 白板、Mermaid/KaTeX 渲染、9 种格式导出，以及通过 iCloud/WebDAV/网盘/Git 的端到端加密同步。AI 部分：自动发现本地 Ollama/LM Studio 等运行时或 20+ BYOK 云端供应商，提供选区改写、Agent 面板、离线 Rust RAG 搜索与 16 工具 MCP 服务器。MIT 许可，五平台提供安装包，也可从源码构建。
+基于 Tauri 2 + Rust + Vue 3 的开源 Markdown 编辑器，笔记以纯 .md 文件存储。核心功能：五种视图模式（含整篇笔记思维导图）、五平台 E2EE 同步（iCloud/WebDAV/网盘/Git 等后端）、tldraw 与 Excalidraw 白板、9 格式导出。AI 部分包括：选区锚定改写、多模型 Agent 面板、离线 Rust RAG 搜索，以及内置 16 工具的 solomd-mcp 服务器供 Claude Code/Cursor 等 AI 客户端读写本地笔记库。支持 Windows/macOS/Linux/iOS/Android 安装包，也可从源码构建。
 
 ## 筛选速览
 
@@ -20,17 +20,17 @@
 
 ## 能力要点
 
-- 五种视图模式，含无损整篇思维导图
-- 五平台 E2EE 同步（Argon2id + XChaCha20-Poly1305）
-- 自动发现本地 Ollama/LM Studio/Jan/vLLM/llama.cpp，20+ BYOK 云端供应商
-- 内置 16 工具 MCP 服务器（solomd-mcp）供 Claude Code/Cursor 等接入
+- 五种视图模式，含无损整篇笔记思维导图
+- 五平台免费 E2EE 同步，Argon2id + XChaCha20-Poly1305 加密
+- 自动发现本地 Ollama/LM Studio/Jan/vLLM/llama.cpp，支持 20+ BYOK 云端提供商
+- 内置 16 工具 MCP 服务器（solomd-mcp）与离线 RAG 搜索
 
 ## 适用场景
 
-- 在本地 .md 文件上做所见即所得写作与思维导图
-- 跨 macOS/Windows/Linux/iOS/Android 加密同步笔记库
-- 用本地模型或自带 API key 在笔记中做选区改写与 Agent 问答
-- 把笔记库通过 MCP 接入 Claude Desktop/Cursor 等 AI 客户端
+- 在本地以所见即所得方式编写和管理 Markdown 笔记
+- 在多设备间端到端加密同步笔记库
+- 让 Claude Code/Cursor 等 AI 客户端通过 MCP 读写本地笔记
+- 选中文本后用本地或云端模型改写内容
 
 ## 场景标签
 
@@ -55,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-27 · 置信度 mid · 依据 README sha `f965396f7c5f` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-30 · 置信度 mid · 依据 README sha `d61a8ceb200e` · [字段定义](../../DATASET.md)*

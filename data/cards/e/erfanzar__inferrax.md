@@ -2,9 +2,9 @@
 
 ⭐ 1,100 · Rust · MIT · 推送 2026-12-29 · [GitHub](https://github.com/erfanzar/inferrax) · 个人维护
 
-**面向 Apple Silicon 的 Rust+Metal LLM 推理与 API 服务器**
+**Apple Silicon 上的 Rust+Metal LLM 推理与 OpenAI/Anthropic 服务引擎**
 
-以 Rust 编写、基于 Metal 4.1 的 Apple Silicon 本地推理引擎，同时暴露 OpenAI 与 Anthropic 兼容的 HTTP/SSE 服务端点。直接读取 MLX SafeTensors、.rax 打包格式与 Hugging Face 仓库，无需 Python 或 MLX 运行时。针对 MoE 模型采用按需专家加载与有界 SLRU 显存池，使 95B-A7B 检查点在约 23 GiB 统一内存中运行且无 macOS swap；支持推测解码、视觉输入与 Ollama 风格的 agent CLI 启动器。仅限 macOS，仅推理。
+以 Rust 编写的原生 Metal 推理与服务引擎，读取 MLX SafeTensors、预打包 .rax 检查点与 Hugging Face 仓库，无需 Python 或 MLX 运行时。提供 OpenAI 与 Anthropic 兼容 API 端点、投机解码（DFlash2/DSpark/MTP）、SSD 持久化前缀 KV 缓存、MoE 有限驻留调度与量化（NVFP4/INT8 等）。仅支持 Apple Silicon macOS，推理专用；构建通过 cargo，基准数据在 M5 Max 上测得，M1–M4 覆盖仍在硬件验证中。
 
 ## 筛选速览
 
@@ -20,27 +20,25 @@
 
 ## 能力要点
 
-- OpenAI + Anthropic 兼容 HTTP/SSE 服务器（/v1/chat/completions、/v1/messages 等端点）
-- 有界 SLRU GPU 专家缓存，95B-A7B MoE 峰值内存约 23 GiB、0 swap
-- 支持 .rax 打包格式与 Hugging Face Hub 读写（纯 Rust TLS 客户端）
-- Ollama 风格 agent 启动器，支持 claude/codex/opencode 等 CLI
+- 提供 OpenAI 与 Anthropic 兼容 API 端点（/v1/messages、/v1/chat/completions 等）
+- SSD 持久化前缀 KV 缓存，跨会话/重启惰性恢复且位精确
+- 投机解码（DFlash2/DSpark/MTP）随 .rax 检查点自动挂载
+- 纯 Rust TLS Hugging Face Hub 客户端（断点续传、--offline、push）
 
 ## 适用场景
 
-- 在 32-36 GiB 内存的 Mac 上本地运行大参数 MoE 模型
-- 为 Claude Code 等本地 agent CLI 提供自托管 API 后端
-- 对 MLX 检查点做量化打包并发布到 Hugging Face Hub
-- 本地部署带图像输入的多模态推理服务
+- 在 Mac 上本地部署大模型并给 OpenAI/Anthropic 客户端供服务
+- 内存受限设备上运行大型 MoE 模型
+- 需要跨重启复用长提示词缓存的多轮服务场景
 
 ## 场景标签
 
-`推理引擎` · 领域:训练与推理
+`模型量化` `推理引擎` · 领域:训练与推理
 
 ## 证据(README 行号)
 
-> L5: Native Rust and Metal inference engine and OpenAI/Anthropic server for Apple Silicon. Reads MLX SafeTensors, pre-pac
-> L12: > Apple Silicon macOS only, inference-only. Developed and benchmarked on Apple M5 Max/Pro (Metal 4.1 NAX `tensor_op
-> L62: `inferrax serve` includes an OpenAI + Anthropic HTTP/SSE server (`/v1/chat/completions`, `/v1/responses`, `/v1/comp
+> L5: Rust and native Metal inference engine and OpenAI/Anthropic server for Apple Silicon. Reads MLX SafeTensors, pre-pac
+> L45: - **Agent harnesses & endpoints**: OpenAI (`/v1/chat/completions`, `/v1/responses`, `/v1/completions`), Anthropic (
 
 ## 星数曲线
 
@@ -56,4 +54,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-26 · 置信度 high · 依据 README sha `6896c6f45db0` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-30 · 置信度 high · 依据 README sha `b87f7bd284fd` · [字段定义](../../DATASET.md)*

@@ -2,9 +2,9 @@
 
 ⭐ 4,661 · TypeScript · Apache-2.0 · 推送 2026-12-29 · [GitHub](https://github.com/CaviraOSS/LongMemory) · [官网](https://cavira.app/projects/longmemory) · 组织维护
 
-**给 LLM 应用与 AI 代理提供本地持久化、可治理的长期记忆引擎**
+**给 LLM 应用与 agent 提供本地持久化、可治理的记忆存储引擎**
 
-面向 LLM 应用与自主代理的认知记忆引擎，以 SQLite 做本地优先存储，区分记录时间与有效时间以处理时序真值与事实取代，召回走严格/历史/联想/接地等多种模式并按权限与 token 预算约束证据输出。同一 TypeScript 引擎通过 npm 库、CLI、HTTP API、MCP、仪表盘与 VS Code 扩展多形态提供，并提供面向 Claude Code、Codex、Cursor、Copilot、n8n、Dify 等代理宿主与工作流工具的接入目录。无服务部署时可内存运行。
+TypeScript 实现的认知记忆引擎：基于 SQLite 的本地优先存储，提供不可变内容与溯源、时序真值（记录时间与有效时间分离）、多模式召回（strict/historical/associative/grounded）以及项目、租户、用户、团队等范围的权限治理与生命周期衰减机制。通过 npm 库、CLI、HTTP 服务、MCP server、dashboard 和 VS Code 扩展多种形态提供，为 Claude Desktop、GitHub Copilot、Codex 等约 50 个 agent 宿主与自动化工具提供集成配置。
 
 ## 筛选速览
 
@@ -13,23 +13,24 @@
 | AI 角色 | `ai-ecosystem` | LLM/agent 周边工具 |
 | 许可风险 | `permissive` | Apache-2.0 |
 | 部署形态 | `self-host` | docker 或自建部署 |
-| 模型依赖 | local-ok | 支持本地模型 |
+| 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |
 | 安装摩擦 | `low` | 无编译、无系统依赖或容器化 |
 | 成熟度 | — | 结构信号不足 |
 
 ## 能力要点
 
-- SQLite 本地持久化，含时序真值、事实取代与出处链
-- 多种召回模式：strict/historical/associative/grounded/multilingual
-- MCP 协议接入 Claude Code、Codex、Cursor、Windsurf、Cline 等宿主
-- npm/CLI/HTTP/MCP/VS Code 多形态交付，支持 Docker 自托管
+- SQLite 本地优先存储，内存使用无需外部服务
+- 5 种召回模式与时序真值、超ceded 事实标记
+- 通过 MCP 接入 VS Code、Cursor、Claude Desktop 等数十个宿主
+- 提供 npm 库、CLI、HTTP 服务、Docker 与 Python SDK 多种形态
 
 ## 适用场景
 
-- 让编码代理跨会话记住项目决策、架构与事故历史
-- 给自动化工作流（n8n/Dify/Flowise）挂接可审计的记忆
-- 团队共享同一份带权限治理的项目记忆空间
+- 让 Claude Code / Cursor 等 AI 编码工具记住项目决策与历史
+- 团队通过共享 server 维护一致的持久记忆
+- 为 agent 自动化流水线（n8n/Dify/Flowise）提供记忆能力
+- 用 Python 框架（LangGraph/CrewAI/AutoGen）通过 MCP client 接入记忆
 
 ## 场景标签
 
@@ -38,8 +39,8 @@
 ## 证据(README 行号)
 
 > L31: LongMemory is a cognitive memory engine for LLM applications and autonomous agents.
+> L115: LongMemory connects to your entire AI stack through **Model Context Protocol (MCP)**, the open standard for agent-
 > L38: - One TypeScript engine across npm, CLI, HTTP, MCP, dashboard, and VS Code
-> L190: LongMemory connects to your entire AI stack through **Model Context Protocol (MCP)**, the open standard for agent-
 
 ## 星数曲线
 
@@ -55,4 +56,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-26 · 置信度 high · 依据 README sha `d8e6e237641b` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-30 · 置信度 high · 依据 README sha `1efc6d3943a7` · [字段定义](../../DATASET.md)*

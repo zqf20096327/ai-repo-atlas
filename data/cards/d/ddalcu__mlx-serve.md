@@ -2,9 +2,9 @@
 
 ⭐ 3,041 · Zig · NOASSERTION · 推送 2026-12-29 · [GitHub](https://github.com/ddalcu/mlx-serve) · [官网](https://mlxserve.com/) · 个人维护
 
-**Mac 本地 LLM 与媒体推理服务器，兼容 OpenAI/Anthropic/Ollama API**
+**Apple Silicon 本地 LLM 推理服务器，兼容 OpenAI/Anthropic/Ollama API**
 
-面向 Apple Silicon 的本地推理服务器与 macOS 应用：一个本地服务同时提供 OpenAI、Anthropic 和 Ollama 兼容 API，支持聊天、编码 agent、图像/视频/音乐/语音/3D 生成与 30 种语言的语音转写。无 Python 依赖，离线运行，MIT 许可。后端以 Zig 构建（内含 MLX 与 llama.cpp），前端为 Swift 应用；提供 Homebrew 安装、源码构建与 Linux/NVIDIA GPU 下载。要求 macOS 26.2 及以上。
+面向 Mac 的本地推理服务器与原生应用：以 Zig 为后端、Swift 应用为前端，无需 Python 即可离线运行开源模型。覆盖聊天、编码 agent、图像/视频/音乐生成、语音识别与 TTS。单端口同时提供 OpenAI、Anthropic、Ollama 三种 API，支持流式、工具调用、JSON schema、视觉与推理。按内存档位推荐模型，支持从 SSD 流式读取专家权重跑超显存模型，也可从源码构建（需 Xcode）。MIT 许可。
 
 ## 筛选速览
 
@@ -20,16 +20,16 @@
 
 ## 能力要点
 
-- 单端口同时提供 OpenAI、Anthropic、Ollama 三种兼容 API，含流式与工具调用
-- 本地模型对接 Claude Code、Codex、OpenCode 等编码 agent
-- 支持图像/视频/音乐/TTS/语音识别/3D 等媒体生成端点
-- 按 Mac 内存推荐模型；支持 SSD 流式读取专家权重与多机协作
+- 单端口提供 OpenAI、Anthropic、Ollama 三种兼容 API
+- 图像/视频/音乐/语音/3D 媒体生成与转录能力
+- 按内存推荐模型，支持 SSD 流式读取专家权重与多机协同
+- 提供 brew 安装与源码构建（Zig/MLX/llama.cpp）
 
 ## 适用场景
 
-- 在 Mac 上离线运行本地模型并与编码 agent 配合使用
-- 为已有 OpenAI/Anthropic/Ollama 客户端提供本地推理后端
-- 在本地生成图片、视频、音乐并转写会议记录
+- 在 Mac 上离线运行本地模型并通过标准 API 接入现有工具
+- 让 Claude Code、Codex 等编码 agent 使用本地模型
+- 本地生成图像、视频、音乐与语音转录
 
 ## 场景标签
 
@@ -38,6 +38,7 @@
 ## 证据(README 行号)
 
 > L5: Run open models on your Mac: chat, coding agents, images, video, music, speech and 3D. One native app and one local 
+> L47: The server listens on `http://localhost:11234`. Point any OpenAI, Anthropic or Ollama client at it, or open that ad
 > L64: - **The APIs your tools already use.** OpenAI chat, completions and Responses, Anthropic Messages and Ollama, all o
 
 ## 星数曲线
@@ -54,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-21 · 置信度 high · 依据 README sha `6ec634ab676e` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-30 · 置信度 high · 依据 README sha `59ff25d33a25` · [字段定义](../../DATASET.md)*

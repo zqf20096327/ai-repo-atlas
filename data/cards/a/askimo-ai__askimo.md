@@ -1,10 +1,10 @@
 # askimo-ai/askimo
 
-⭐ 672 · Kotlin · AGPL-3.0 · 推送 2026-12-29 · [GitHub](https://github.com/askimo-ai/askimo) · [官网](https://askimo.chat) · 组织维护 · 中文 README
+⭐ 672 · Kotlin · AGPL-3.0 · 推送 2026-12-29 · [GitHub](https://github.com/askimo-ai/askimo) · [官网](https://askimo.chat) · 组织维护
 
-**本地优先的多模型 AI 桌面客户端：聊天、RAG、技能与 Agent**
+**本地优先的多模型 AI 桌面客户端：聊天、RAG、MCP 工具与 Agent**
 
-Compose Multiplatform 构建的桌面应用，聚合多家 LLM 提供商（含 OpenAI 兼容端点与本地 Ollama/LM Studio），提供聊天、本地 RAG（BM25+向量混合检索）、MCP 工具接入、YAML/自然语言定义的多步 Plans 工作流、聊天内脚本执行与跨 agent CLI 的可复用 Skills。数据（RAG 索引、会话、用量统计）全部存于本地 SQLite。面向希望在单应用内使用多模型并保持数据不出本机的桌面用户。macOS/Windows/Linux 提供下载包；源码构建需 JDK 25+。
+跨平台桌面应用（Kotlin/Compose Multiplatform 构建），整合多模型聊天、本地文件与网页 RAG、多步 AI 工作流（Plans）、脚本执行、MCP 工具接入，并可调度 Claude Code、Codex 等自主编码 Agent CLI 与可复用 Skills。内置 Whisper/Piper 离线语音输入输出，会话与 RAG 索引存储于本地 SQLite。需自行配置 API key 或本地模型端点；AGPLv3 许可，支持 macOS/Windows/Linux 安装包及源码构建。
 
 ## 筛选速览
 
@@ -20,27 +20,27 @@ Compose Multiplatform 构建的桌面应用，聚合多家 LLM 提供商（含 O
 
 ## 能力要点
 
-- 多提供商接入：内置 OpenAI/Claude/Gemini/Grok/Ollama，兼容任意 OpenAI 端点
-- 本地 RAG（BM25+向量混合检索），数据不出本机
-- 委托 Claude Code/Codex/Antigravity/Copilot CLI 等 agent 并流式展示工具调用
-- 本地离线语音：whisper.cpp 语音输入与 Piper 语音输出
+- 多 Provider 聊天：OpenAI/Claude/Gemini/Grok/Ollama 内置，兼容任意 OpenAI-compatible 端点
+- 本地 RAG：BM25 + 向量混合检索，数据不出本机
+- MCP 工具接入与多步 Plans 工作流（YAML 或自然语言定义）
+- 调度 Claude Code/Codex/Copilot CLI 等 Agent，Skills 跨 Agent 复用
 
 ## 适用场景
 
-- 在单一桌面应用中切换使用多家模型聊天
-- 对本地文件夹和网页建立索引并问答（RAG）
-- 用表单编排多步 AI 工作流并导出 PDF/Word
-- 从同一界面调度多个编码 agent CLI 执行任务
+- 在同一桌面应用中切换多家模型聊天，避免浏览器多标签切换
+- 对本地文件和文件夹建索引并问答检索
+- 通过表单串联多步 AI 流水线并导出 PDF/Word
+- 在聊天中调用 MCP 服务器工具或委派编码 Agent 任务
 
 ## 场景标签
 
-`工作流自动化` `编码 Agent` `RAG` · 领域:效率与自动化
+`RAG` `编码 Agent` · 领域:编码与开发
 
 ## 证据(README 行号)
 
 > L1: Askimo - AI toolkit for your workflows.
-> L5:  Chat · Search your files and the web · Run scripts · Build multi-step AI workflows · Execute AI agent skills - all 
 > L41: - **One app, every model.** Stop juggling browser tabs. Chat with OpenAI, Claude, Gemini, Grok, a local Ollama mode
+> L94: - **Local RAG** - Index local folders, files, and web URLs. Hybrid BM25 + vector retrieval with an AI classifier th
 
 ## 星数曲线
 
@@ -56,4 +56,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-19 · 置信度 high · 依据 README sha `70e01bb214af` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-30 · 置信度 high · 依据 README sha `378b54825ab2` · [字段定义](../../DATASET.md)*

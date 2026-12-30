@@ -2,9 +2,9 @@
 
 ⭐ 800 · Python · MIT · 推送 2026-12-29 · [GitHub](https://github.com/datamllab/OpenEBFM) · 组织维护 · 中文 README
 
-**训练与扩展能量基础模型的开源代码库**
+**训练与扩展能量基础模型的开源研究代码库**
 
-训练能量基础模型（EBFM）的完整代码库：提供 climbmix、dclm、fineweb、owt 语料的下载与分词脚本，预训练与 SFT 训练流程，BPB/QA 评估，以及基于 SFT 模型的浏览器聊天 Demo。用 TARGET_TOTAL_TOKENS 控制训练预算，发布 160M/520M/1B 预训练权重至 Hugging Face，并给出验证 BPB 与零样本准确率随模型规模和 token 数变化的 scaling law 实验。安装用 uv 管理，附技术报告与引用条目。
+提供能量基础模型（Energy-based Foundation Model）的完整训练代码：覆盖 climbmix、dclm、fineweb、owt 等语料的下载与分词、预训练与 SFT 两类训练任务、BPB 与 QA 评估、以及基于发布模型的浏览器聊天演示。面向研究者复现能量模型预训练与 scaling law 实验；通过 uv 管理依赖，检查点导出为 Transformers 格式并发布于 Hugging Face 集合，训练长度由 TARGET_TOTAL_TOKENS 控制，技术报告见 arXiv。
 
 ## 筛选速览
 
@@ -20,26 +20,26 @@
 
 ## 能力要点
 
-- 预训练+SFT+BPB/QA 评估的完整训练管线
-- 发布 160M、520M、1B 预训练 checkpoint（DCLM/FineWeb/ClimbMix）与 SFT 聊天模型
-- 验证 BPB 最优 checkpoint 自动导出与恢复训练时的分数保留机制
-- 提供模型规模与训练 token 的 scaling law 实验结果
+- 预训练与 SFT 全流程脚本，配置由 configs/train.yaml 与命令行参数控制
+- 发布 135M/477M/974M 预训练检查点及 FineWeb SFT 聊天模型于 Hugging Face
+- 内置 scaling law 实验：验证 BPB 与 zero-shot 准确率随模型规模与 token 数的变化
+- 按 valid_bpb 自动导出最优 HF 权重，含 export_provenance.json 溯源记录
 
 ## 适用场景
 
-- 训练自己的能量基础语言模型
-- 复现 scaling law 实验并做 BPB/QA 评估
-- 下载预训练权重跑浏览器聊天 Demo
+- 复现能量基础模型的预训练与 scaling law 实验
+- 基于发布的检查点做 SFT 微调与 QA 评估
+- 本地起浏览器聊天服务与 SFT 模型对话
 
 ## 场景标签
 
-`模型训练` `微调` · 领域:训练与推理
+`微调` `模型训练` · 领域:训练与推理
 
 ## 证据(README 行号)
 
 > L7:  Open-source code for training and scaling Energy-based Foundation Models
-> L43: TARGET_TOTAL_TOKENS=100000000 bash runs/train.sh
-> L49: Zero-shot accuracy scales with model size across ClimbMix, DCLM, and FineWeb,
+> L44: TARGET_TOTAL_TOKENS=100000000 bash runs/train.sh
+> L66: The collection includes 135M, 477M, and 974M models trained on DCLM, FineWeb, and
 
 ## 星数曲线
 
@@ -55,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-14 · 置信度 high · 依据 README sha `979aadc43064` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-30 · 置信度 high · 依据 README sha `799d3f2ef0b3` · [字段定义](../../DATASET.md)*

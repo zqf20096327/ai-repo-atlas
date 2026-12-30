@@ -2,9 +2,9 @@
 
 ⭐ 1,426 · Rust · AGPL-3.0 · 推送 2026-12-29 · [GitHub](https://github.com/fastcrw/crw) · [官网](https://fastcrw.com) · 组织维护
 
-**给 AI Agent 用的 Firecrawl 兼容网页抓取/爬取/搜索 API**
+**面向开发者与 AI agent 的网页抓取/爬取/搜索一体化 API 与 CLI**
 
-Rust 实现的网页抓取工具，单一引擎提供 scrape、crawl、map、search、extract 五种操作，输出 markdown、HTML、链接、截图或 schema JSON，提供 Firecrawl 兼容的 /scrape、/crawl、/search API。可本地运行单个 Rust 二进制文件或使用托管云 API；附 CLI、Python/Node SDK 及 MCP server，安装时自动注册到已配置的 AI 编码工具。README 以基准数据宣称速度与内存占用表现，未给出具体硬件要求。
+Rust 编写的网页抓取工具，提供 scrape、crawl、map、search、extract 五种操作，输出 markdown、HTML、链接、截图或结构化 JSON。可本地运行单个二进制，也可使用托管 API（含代理与 JS 渲染）。通过 MCP server 注册到已配置的 AI 编码工具，提供 Python/Node SDK 与 REST API，README 附自述基准数据与迁移指南。
 
 ## 筛选速览
 
@@ -20,16 +20,17 @@ Rust 实现的网页抓取工具，单一引擎提供 scrape、crawl、map、sea
 
 ## 能力要点
 
-- Firecrawl 兼容 API（/scrape、/crawl、/search），支持自托管
-- scrape/crawl/map/search/extract 五种操作，输出 markdown 与结构化 JSON
-- 提供 MCP server 与 CRW skill，安装时自动接入已配置的 AI 编码工具
-- 提供 CLI、Python SDK（pip install crw）与 Node SDK（crw-sdk）
+- 提供 Firecrawl 兼容 API（/scrape、/crawl、/search）
+- 内置 MCP server，可自动注册到已配置的 AI 编码工具
+- 支持 CLI、Python SDK、Node SDK 与 REST API 多种使用方式
+- 本地自托管与托管 API 两种部署模式
 
 ## 适用场景
 
-- 让 AI Agent 通过 MCP 抓取网页并转成 markdown 供 LLM 读取
-- 自托管爬虫服务，批量抓取站点页面并生成结构化字段
-- 用 Firecrawl 兼容 API 替换现有抓取接入点
+- 把网页 URL 转成 markdown 喂给 LLM 应用
+- 为 AI agent 提供网页搜索与抓取的 MCP 工具
+- 对指定站点做有界爬取或 URL 发现
+- 自托管环境下的私有化网页数据采集
 
 ## 场景标签
 
@@ -38,6 +39,7 @@ Rust 实现的网页抓取工具，单一引擎提供 scrape、crawl、map、sea
 ## 证据(README 行号)
 
 > L61: |**Scrape**|One URL to markdown, HTML, links, screenshots, or schema JSON|
+> L146: ||Managed API|Local / self-hosted|
 
 ## 星数曲线
 
@@ -53,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-22 · 置信度 high · 依据 README sha `3d069a41c105` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-30 · 置信度 high · 依据 README sha `b21b43c00725` · [字段定义](../../DATASET.md)*

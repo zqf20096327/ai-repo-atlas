@@ -2,9 +2,9 @@
 
 ⭐ 639 · Python · MIT · 推送 2026-12-29 · [GitHub](https://github.com/yuxiaopeng/Github-Ranking-AI) · [官网](https://yuxiaopeng.com/Github-Ranking-AI/) · 个人维护 · 中文 README
 
-**为开发者提供 GitHub 上 AI 主题仓库的星标排名清单**
+**AI 主题 GitHub 仓库星数排名清单，每日自动更新**
 
-按 GitHub 星标与 fork 数对 AI 相关主题仓库排序的清单，分设 LLM、ChatGPT、OpenAI、DeepSeek、LLaMA、Chatbot 等主题类别，每类给出含项目名、星标、fork、语言、open issues、描述与最近提交时间的排名表；每类展示 Top 10 并链接 Top 100 完整页，README 标注每日自动更新时间戳。面向需要了解 AI 开源项目生态分布的开发者与研究者。
+按 GitHub star 数编排的 AI 主题仓库排名清单，覆盖 LLM、ChatGPT、OpenAI、Deepseek、LLaMA、Chatbot 等分类，每类提供 Top 10 表格并链接 Top 100 完整榜单；表格字段包含排名、项目名、星数、fork 数、语言、issues、描述与最近提交时间。清单由自动化流程每日更新（README 标注最后自动更新时间），本身不安装、不运行，仅作为选型检索的数据源。
 
 ## 筛选速览
 
@@ -20,16 +20,16 @@
 
 ## 能力要点
 
-- 按 LLM/ChatGPT/OpenAI/Deepseek/LLaMA/Chatbot 等主题分类的星标排名
-- 排名表含星标、fork、语言、open issues、最近提交等字段
-- 每日自动更新（README 标注更新时间戳）
-- 每类提供 Top 100 完整排名链接
+- 按主题分类的仓库排名表（LLM/ChatGPT/OpenAI/Deepseek/LLaMA/Chatbot 等）
+- 每条含星数、fork、语言、issues、描述与最近提交时间字段
+- 每日自动更新，标注最后更新时间
+- Top 10 预览并链接 Top 100 完整榜单
 
 ## 适用场景
 
-- 按热度查找各 AI 主题下的开源项目
-- 跟踪 AI 领域仓库星标变化的榜单
-- 调研 LLM/Agent 生态中高星项目分布
+- 选型时查看某 AI 主题下星数最高的开源项目
+- 追踪 LLM/Agent 生态热门仓库的星数变化
+- 了解中文社区与海外 AI 项目的热度分布
 
 ## 场景标签
 
@@ -37,9 +37,9 @@
 
 ## 证据(README 行号)
 
+> L1: Github Ranking AI
 > L3: **A list of the most github stars and forks repositories.**
-> L9: ## LLM
-> L26: ## ChatGPT
+> L5: *Last Automatic Update Time: 2026-12-29T10:47:49Z*
 
 ## 星数曲线
 
@@ -55,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-27 · 置信度 high · 依据 README sha `9fd8883e8f73` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-30 · 置信度 high · 依据 README sha `bbddb33ee01c` · [字段定义](../../DATASET.md)*

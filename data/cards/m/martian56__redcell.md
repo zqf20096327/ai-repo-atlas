@@ -2,9 +2,9 @@
 
 ⭐ 559 · Python · MIT · 推送 2026-12-29 · [GitHub](https://github.com/martian56/redcell) · 个人维护
 
-**AI 代理在 Kali 容器中端到端执行渗透测试并生成报告**
+**授权渗透测试的 LLM 多智能体自动化平台：跑完测试并写报告**
 
-REDCELL 运行一组 LLM 代理完成渗透测试：orchestrator 规划任务并分派给 executor 代理，后者在 Kali 容器内运行 nmap、nuclei、Metasploit 等真实工具并记录 findings。引擎为 LangGraph plan/act 循环，模型经 LiteLLM 可插拔（含 OpenAI、Anthropic、DeepSeek、本地 Ollama 等），每次运行有 checkpoint 断点续跑。运营商控制台提供聊天驱动、活动流、代理浏览器实况、reverse shell 终端，报告导出 PDF/JSON/SARIF。仅限授权测试用途，栈为 FastAPI + React + PostgreSQL + Redis。
+REDCELL 由编排者与执行者两类 LLM agent 组成，在 Kali 容器内通过 docker exec 运行 nmap、nuclei、Metasploit 等真实工具完成渗透测试，并在控制台以聊天、活动流、agent 图、发现表与浏览器实况呈现过程。采用 LangGraph plan/act 循环，模型经 LiteLLM 可插拔，运行逐步 checkpoint 可断点恢复；支持只读/禁利用的工具级硬限制、playbook 编辑与代码审计会话，最终导出 PDF/JSON/SARIF 报告。
 
 ## 筛选速览
 
@@ -20,20 +20,20 @@ REDCELL 运行一组 LLM 代理完成渗透测试：orchestrator 规划任务并
 
 ## 能力要点
 
-- LangGraph plan/act 多代理引擎，orchestrator 分派目标给 executor 代理
-- 模型经 LiteLLM 可插拔，运行逐 checkpoint 可断点恢复
-- Kali 容器内执行 nmap/nuclei/Metasploit 等结构化工具并自动解析输出
-- run 指令中的 read-only/no-exploitation 限制在工具门强制执行
+- LangGraph plan/act 多 agent 引擎，编排者分派目标、执行者运行 shell 工具并记录发现
+- 模型经 LiteLLM 可插拔，指向 OpenAI/Anthropic/DeepSeek/Ollama 等
+- 工具级硬限制（read-only / no exploitation 在工具门强制拦截并记录）
+- 报告导出 PDF + JSON + SARIF，含执行摘要与方法论
 
 ## 适用场景
 
-- 对自己拥有授权的系统做自动化渗透测试
-- 对公开 git 仓库或本地目录做源码安全审查
-- 配合 DVWA/Juice Shop/WebGoat 等本地靶场练习
+- 对自己拥有书面授权的系统做自动化渗透测试
+- 在本地 DVWA/Juice Shop/WebGoat 靶场练习安全测试
+- 对公开 git 仓库或本地代码做源码安全审查
 
 ## 场景标签
 
-`网络安全` `代码审查` · 领域:编码与开发
+`多智能体` `网络安全` · 领域:Agent 开发
 
 ## 证据(README 行号)
 
@@ -55,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-28 · 置信度 high · 依据 README sha `f1ae7a49e589` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-30 · 置信度 high · 依据 README sha `0214626d973a` · [字段定义](../../DATASET.md)*

@@ -2,9 +2,9 @@
 
 ⭐ 1,510 · TypeScript · AGPL-3.0 · 推送 2026-12-29 · [GitHub](https://github.com/Oleafly/Oleafly) · [官网](https://oleafly.com) · 组织维护
 
-**面向科研写作的开源 LaTeX/Typst/Markdown 协作编辑器与 Overleaf 替代**
+**科研写作 IDE：LaTeX/Typst/Markdown 协作编辑与 AI agent**
 
-提供桌面端（macOS/Windows/Linux）、可自托管的实时协作服务器、CLI 工具和浏览器视图四种形态，编译 LaTeX、Typst 与 Markdown 且零配置。项目以 Git 仓库形式管理，含自动快照；内置 1,700+ 模板、Zotero 引用、arXiv/Semantic Scholar/PubMed 等文献检索、Preflight 投稿检查。AI 为可选项：内置助手接入自有模型或本地模型，另支持 Claude Code、Codex 等 16 个 CLI agent 在项目内工作，每次修改以 diff 呈现供审核。部分功能（Research Tasks、实时共编、Notes）为实验性、默认关闭。
+面向科研写作的开源工作区，包含桌面应用（macOS/Windows/Linux）、实验室自托管协作服务器、CLI 工具和浏览器端视图。编译 LaTeX、Typst、Markdown 零配置，项目以 Git 仓库保存并自动快照。提供 1,700+ 模板、Zotero 引用、arXiv/Semantic Scholar/Crossref/PubMed/OpenAlex 检索、Preflight 检查（断引用、缺图、盲审泄露、PDF/UA）。服务器一行命令安装，支持共享光标、评论、聊天、修订、角色与离线合并。Claude Code、Codex 等 16 个 AI agent 可在项目中工作，每次修改以 diff 形式供审阅；Research Tasks 在隔离 worktree 中后台运行文献综述或修订。
 
 ## 筛选速览
 
@@ -20,24 +20,25 @@
 
 ## 能力要点
 
-- 桌面端/自托管服务器/CLI/浏览器四形态，本地编译 LaTeX、Typst、Markdown
-- 实时协作：共享光标、评论、修订、角色权限与离线合并
-- 16 个 CLI agent 与可接入本地模型（Ollama/llama.cpp）的聊天助手
-- 每次 AI 修改以 diff 呈现，可逐条批准或撤销
+- 实时协作：共享光标、评论、聊天、tracked changes、角色权限与离线合并
+- 内置 Tectonic/Typst/Pandoc 编译，兼容 TeX Live/MacTeX/MiKTeX/TinyTeX
+- 支持 Claude Code、Codex、Gemini CLI 等 16 个 CLI agent，改动以 diff 审阅
+- Preflight 检查断引用、缺图、盲审泄露与 PDF/UA 可访问性
 
 ## 适用场景
 
-- 实验室自建服务器进行论文实时协作写作
-- 从 Overleaf 导入既有项目并本地编译
-- 让 AI agent 在项目内做文献综述或修改润色
-- 在 CI 中用 CLI 构建与检查 LaTeX 项目
+- 实验室自托管服务器，多人实时协作写论文
+- 从 Overleaf 导入项目继续本地/离线写作
+- 用 AI agent 在后台跑文献综述或修订一遍稿件
+- 投稿前检查盲审泄露与 PDF 可访问性
 
 ## 场景标签
 
-`编码 Agent` `科研工具` · 领域:编码与开发
+`科研工具` `AI 写作` · 领域:内容生成
 
 ## 证据(README 行号)
 
+> L15: **A live collaborative LaTeX, Typst & Markdown editor for research.**
 > L17: Oleafly is a free, open-source workspace for scientific research writing. It includes a desktop agentic development
 > L46: - Claude Code, Codex and 14 more agents work inside your project, or connect any model, local ones included. AI is 
 
@@ -55,4 +56,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-22 · 置信度 mid · 依据 README sha `bcdd8392880c` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-30 · 置信度 mid · 依据 README sha `4e3a28eb6008` · [字段定义](../../DATASET.md)*

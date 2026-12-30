@@ -2,9 +2,9 @@
 
 ⭐ 6,595 · Java · Apache-2.0 · 推送 2026-12-29 · [GitHub](https://github.com/bethington/ghidra-mcp) · 个人维护
 
-**面向逆向工程师的 Ghidra MCP 服务器，让 AI 客户端操控 Ghidra 分析二进制**
+**为 AI 客户端提供 Ghidra 逆向工程能力的 MCP 服务器**
 
-将 Ghidra 逆向工程能力通过 MCP 暴露给 AI 客户端的服务器：Ghidra 扩展在 GUI 内提供 HTTP 服务，Python bridge 作为 AI 客户端连接的 MCP 服务器，共 229 个工具，覆盖反编译、调用图、P-code 仿真、调试器集成、批量重命名/注释/类型创建与脚本执行。工具层内置命名与类型规范强制（auto-fix/warn/reject 三级），支持无 GUI 的 headless 模式、Docker 部署与 Ghidra Server 协作。前置依赖 Ghidra 12.2、Java 25 与 uv，扩展仅能加载对应构建版本。
+以 Ghidra 扩展 + Python MCP 桥接两层结构运行：扩展在 Ghidra 内提供 HTTP 服务，桥接进程作为 MCP 服务器供 AI 客户端调用，共暴露 229 个工具，覆盖反编译、调用图、P-code 模拟、调试器、脚本执行、批量重命名与跨版本文档传播。支持 GUI 与 headless 两种模式及 Docker 部署，面向做二进制逆向的工程师与 AI agent 工作流。限制：扩展仅加载对应精确 Ghidra 版本，本地 MCP 服务器尚未发布，需经由桥接。
 
 ## 筛选速览
 
@@ -20,16 +20,16 @@
 
 ## 能力要点
 
-- 229 个 MCP 工具，含写操作、P-code 仿真与实时调试器集成
-- 工具层强制命名/类型/文档规范（auto-fix/warn/reject 三级）
-- headless 模式与 Docker 部署，支持 CI/CD 流水线
-- 基于 SHA-256 函数哈希在二进制版本间传播文档
+- 229 个 MCP 工具，含写入操作（重命名、类型标注、注释、结构创建）
+- 约定强制执行：自动修正/警告/拒绝三级命名与类型规范
+- P-code 模拟与 16 个 /debugger/* 实时调试端点
+- headless 服务器与 Docker 部署支持 CI/CD 流水线
 
 ## 适用场景
 
-- 让 AI 客户端对二进制执行反编译、函数文档化与批量改名
-- headless/Docker 环境下批量自动化分析二进制
-- 连接共享 Ghidra Server 进行多用户协作逆向
+- 让 AI 客户端读取并文档化 Ghidra 中打开的二进制函数
+- 批量重命名、注释与类型标注多个二进制版本
+- 在 CI/CD 中以 headless/Docker 方式自动运行二进制分析
 
 ## 场景标签
 
@@ -38,6 +38,7 @@
 ## 证据(README 行号)
 
 > L26: A production-ready Model Context Protocol (MCP) server that bridges Ghidra's powerful reverse engineering capabilit
+> L34: > **You need both.** The extension serves HTTP from inside Ghidra; the bridge is
 > L118: - **Full MCP Compatibility** — Complete implementation of Model Context Protocol
 
 ## 星数曲线
@@ -54,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-27 · 置信度 mid · 依据 README sha `98a08cd55b20` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-30 · 置信度 mid · 依据 README sha `cc522d612b6e` · [字段定义](../../DATASET.md)*

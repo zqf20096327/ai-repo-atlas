@@ -1,10 +1,10 @@
 # CoWork-OS/CoWork-OS
 
-⭐ 592 · TypeScript · MIT · 推送 2026-12-29 · [GitHub](https://github.com/CoWork-OS/CoWork-OS) · [官网](https://coworkosapp.com) · 组织维护 · 中文 README
+⭐ 592 · TypeScript · MIT · 推送 2026-12-29 · [GitHub](https://github.com/CoWork-OS/CoWork-OS) · [官网](https://coworkosapp.com) · 组织维护
 
-**本地运行的开源桌面 AI agent，处理文件/收件箱/浏览器任务**
+**本地运行的免费开源桌面 AI 代理，Claude Cowork 的替代**
 
-面向 macOS 和 Windows 的开源桌面 AI agent 应用，以 MIT 许可发布，自称是 Claude Cowork 的替代品。agent 可在用户本机上操作文件与文档、生成表格/文档/PDF、分拣并起草邮件回复、在可视浏览器中做带来源的研究、运行定时机器人（Telegram/Slack/Discord/WhatsApp），并通过审批卡与时间线展示每一步操作，默认配置下越出工作区的动作需用户批准。模型可自选：粘贴 API key、OpenRouter 免费模型登录、或本地 Ollama/LM Studio。安装提供 curl 脚本、PowerShell 脚本与 npm 全局安装，另含 cowork CLI 与 Linux headless 服务器。
+面向 macOS 和 Windows 的开源桌面 AI 代理应用：在本机上以用户自选的模型（OpenAI、Anthropic、Gemini、OpenRouter API key 或 Ollama/LM Studio 本地模型）执行任务，操作文件、文档、浏览器、收件箱和定时机器人。关键机制包括行动时间线可视化、访问配置文件（Ask for approval 等）在动作离开工作区前请求批准、本地 markdown git 存储的记忆、WhatsApp/Telegram/Slack/Discord 消息接入。提供 CLI 与 Linux 服务器部署；计算机使用等功能在 Linux 上不可用。
 
 ## 筛选速览
 
@@ -12,7 +12,7 @@
 |---|---|---|
 | AI 角色 | `ai-native` | 本体是模型或模型工具 |
 | 许可风险 | `permissive` | MIT |
-| 部署形态 | `library` | 以包/库形式分发 |
+| 部署形态 | `desktop` | 安装包/桌面程序 |
 | 模型依赖 | local-ok | 支持本地模型 |
 | 硬件要求 | — | 无带数字的原话,不猜 |
 | 安装摩擦 | `low` | 无编译、无系统依赖或容器化 |
@@ -20,27 +20,27 @@
 
 ## 能力要点
 
-- 支持任意模型接入：API key、OpenRouter 免费模型、ChatGPT 登录、本地 Ollama/LM Studio
-- 审批卡与访问配置（Ask for approval 等 4 档）控制越界操作
-- 记忆以本地 git 文件夹中的 markdown 存储，可读可改
-- 支持从 Hermes/OpenClaw/Claude Code/Cursor 导入配置
+- 动作时间线可见，风险操作以批准卡片等待用户确认
+- 支持 API key、OpenRouter 免费登录、ChatGPT 登录或本地 Ollama/LM Studio 模型，按会话切换
+- 记忆为本地 git 文件夹中的 markdown，可读写并与 Obsidian/Git/Notion 关联
+- 支持从 Hermes、OpenClaw、Claude Code、Cursor 导入配置
 
 ## 适用场景
 
-- 把一堆发票文件夹变成汇总表格并继续修改
-- 让 agent 分拣收件箱并起草回复，发送前我审批
-- 在本机用 Ollama 本地模型跑定时 Telegram/Slack 机器人
-- 从 Hermes/OpenClaw 迁移到桌面端 agent
+- 让代理整理文件夹并生成电子表格等成品文件
+- 分类、摘要收件箱邮件并起草回复，发送前需人工批准
+- 运行定时 Telegram/Slack/Discord 机器人做定时汇总
+- 全程使用本地模型保持数据不出本机
 
 ## 场景标签
 
-`AI 助手` `浏览器自动化` `工作流自动化` · 领域:效率与自动化
+`AI 助手` `浏览器自动化` · 领域:效率与自动化
 
 ## 证据(README 行号)
 
 > L17: CoWork OS is a free, open-source alternative to Claude Cowork: an AI agent desktop app for macOS and Windows that d
-> L3:  The free, open-source Claude Cowork alternative that runs on your own machine.
-> L69: **macOS** (Apple Silicon, macOS 13 or later). No Gatekeeper dialog:
+> L54: |**Any model you choose, switch any time**|OpenRouter sign-in with free models, ChatGPT sign-in, local Ollama or LM
+> L111: 4. **Watch and approve.** The timeline shows each step. Work inside the workspace runs on its own; anything that s
 
 ## 星数曲线
 
@@ -56,4 +56,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-27 · 置信度 high · 依据 README sha `37c9d0fb03d4` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-30 · 置信度 high · 依据 README sha `c4dc1607e673` · [字段定义](../../DATASET.md)*

@@ -2,9 +2,9 @@
 
 ⭐ 557 · TypeScript · MIT · 推送 2026-12-29 · [GitHub](https://github.com/dreamshiftdev/dreamshift) · [官网](https://dreamshift.dev) · 组织维护
 
-**自托管后台 AI agent 平台：任务在服务器持续执行直至完成**
+**自托管后台 AI agent 平台：用你的工具与登录完成任务**
 
-Dreamshift（前身为 Taskdesk）是一个自托管的后台 AI agent 运行平台：把每个聊天作为在自有电脑或服务器上持续运行的 agent 会话（Claude Code、Codex、Antigravity 或自选模型），由编排器决定继续、代答或向用户提问，结果以卡片形式推送到网页、桌面应用、手机和 WhatsApp。支持密码管理器托管登录与支付、MCP 连接器、定时聊天与长期运行的 Bots，MIT 许可，数据留在本地。
+自托管的后台 AI agent 运行平台：把每个聊天作为真实 agent 会话（Claude Code、Codex、Antigravity 或自选模型）在用户自己的电脑或服务器上后台运行，编排器在会话停顿时决定继续、自行回答或以卡片形式询问用户；覆盖 web、桌面（macOS/Windows/Linux）、iPhone 与 Android 多端。登录与支付凭据来自密码管理器并按次批准，agent 不见明文；支持 MCP 连接器、定时任务、Bots 与团队多用户。MIT 许可，需自备模型账号；服务器建议 Ubuntu 24.04、4 vCPU/8GB。
 
 ## 筛选速览
 
@@ -20,26 +20,26 @@ Dreamshift（前身为 Taskdesk）是一个自托管的后台 AI agent 运行平
 
 ## 能力要点
 
-- 后台 agent 会话：合上电脑后任务继续运行至完成
-- 编排器在每次停顿时决定继续/代答/转为提问卡片
-- 登录与支付经由 1Password/Bitwarden/KeePassXC，agent 不接触密钥
-- 支持 Claude Code/Codex/Antigravity/OpenRouter/Ollama/LM Studio 等多引擎随时切换
+- 后台运行 agent 会话直至完成，编排器决定继续/自答/询问用户
+- 引擎可切换：Claude Code、Codex、Antigravity、OpenRouter、Ollama、LM Studio
+- 凭据经密码管理器（1Password/Bitwarden/KeePassXC）按次批准，agent 不接触明文
+- web/桌面/iOS/Android 多端，支持团队共享服务器与用量页面
 
 ## 适用场景
 
-- 让 agent 携带真实登录与工具在服务器上跑完长任务
-- 出门在外时通过手机审批 agent 的登录与提问
-- 团队共用一台服务器各自运行后台 agent
+- 挂后台让 agent 用我的登录完成线上任务，只在需要时手机批准
+- 把需要盯着的终端 agent 改为后台运行，完成时收到汇报卡片
+- 团队共用一台服务器，各自运行自己的 agent 与 Bots
 
 ## 场景标签
 
-`编码 Agent` `AI 助手` · 领域:编码与开发
+`编码 Agent` `Agent 框架` `AI 助手` · 领域:Agent 开发
 
 ## 证据(README 行号)
 
 > L29: laptop. Dreamshift runs each chat as a real agent session in the background (Claude Code, Codex, Antigravity or a m
 > L119: **Any engine, no lock-in.** Claude Code, OpenAI Codex, Google Antigravity, OpenRouter (any model), Ollama, LM Stud
-> L155: apps (web, desktop, phone) ──► service (Node) ──► Claude Agent SDK / Codex SDK / ACP ──► agent sessions
+> L139: **Which models, and what does it cost?** Dreamshift is free and open source. You bring your own model account: a
 
 ## 星数曲线
 
@@ -55,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-25 · 置信度 high · 依据 README sha `f26c0e0c9d52` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-30 · 置信度 high · 依据 README sha `c59ab190eed8` · [字段定义](../../DATASET.md)*

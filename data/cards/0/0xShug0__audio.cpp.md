@@ -2,35 +2,35 @@
 
 ⭐ 5,216 · C++ · NOASSERTION · 推送 2026-12-29 · [GitHub](https://github.com/0xShug0/audio.cpp) · 个人维护
 
-**面向开发者的纯 C++ 本地音频模型推理引擎**
+**纯 C++ 本地音频模型推理引擎：无需 Python 即可运行**
 
-基于 ggml 构建的 C++ 音频推理框架，通过共享的 CLI 与 server API 在本地运行 185 个模型家族、268+ 变体，覆盖 TTS、ASR、语音克隆/转换、源分离、音乐生成、VAD、对齐等任务。支持 CUDA、HIP/ROCm、Vulkan、Metal、WebGPU、SYCL 与 CPU 后端，无 Python 依赖；内置 WebUI（Studio、Arena、字幕导出等应用），提供 GGUF 打包、LoRA 适配器加载与流式推理。模型权重许可独立于本引擎许可。
+基于 ggml 的 C++ 音频推理框架，通过统一的 CLI 与 server API 在本地运行 TTS、ASR、音乐生成、语音克隆、转换、分离、VAD 等任务，收录 191 个模型家族、287+ 变体，模型以 GGUF 包分发。内置 WebUI（Studio/Arena/字幕生成等应用）。支持 CPU 与 CUDA、HIP/ROCm、Vulkan、Metal、WebGPU、SYCL 后端，覆盖 Windows/Linux/macOS。限制：v0.9.10-preview 阶段模型接口与配置可能变动，稳定接口需停留在 v0.9.9；模型权重保留原发布许可。
 
 ## 筛选速览
 
 | 维度 | 判定 | 备注 |
 |---|---|---|
-| AI 角色 | `ai-ecosystem` | LLM/agent 周边工具 |
+| AI 角色 | `ai-native` | 本体是模型或模型工具 |
 | 许可风险 | `none` | NOASSERTION |
 | 部署形态 | `desktop` | 安装包/桌面程序 |
-| 模型依赖 | local-ok | 支持本地模型 |
+| 模型依赖 | locked-api |  |
 | 硬件要求 | `cpu-ok` | |
 | 安装摩擦 | `low` | 无编译、无系统依赖或容器化 |
 | 成熟度 | — | 结构信号不足 |
 
 ## 能力要点
 
-- 185 个音频模型家族、268+ 变体，统一 CLI 与 server API
-- CUDA/HIP/Vulkan/Metal/WebGPU/SYCL/CPU 多后端，无 Python 依赖
-- 内置 WebUI：语音生成/克隆、模型对比 Arena、字幕导出等
-- GGUF 打包与 LoRA 适配器加载，支持流式会话
+- 191 个音频模型家族、287+ 变体，统一 CLI 与 server API 调用
+- 多后端：CUDA、HIP/ROCm、Vulkan、Metal、WebGPU、SYCL、CPU
+- WebUI 含 Studio、Arena、字幕生成、增强降噪等应用
+- GGUF 量化包（Q8 实测峰值显存降低 37%）与 LoRA 适配器加载
 
 ## 适用场景
 
-- 本地运行 TTS/ASR 等音频模型而无需配置 Python 环境
-- 在 NVIDIA/AMD/Apple Silicon/CPU 机器上部署音频推理服务
-- 转录、编辑并导出 SRT/VTT 字幕
-- 本地进行歌曲分离、音乐生成与语音克隆实验
+- 在本地离线运行 TTS 语音合成与语音克隆
+- 批量转录多语言语音（TinyASR 支持 23 种语言）
+- 从文本提示生成音乐或分离歌曲音轨
+- 在无 Python 环境的服务器上部署音频推理服务
 
 ## 场景标签
 
@@ -39,8 +39,7 @@
 ## 证据(README 行号)
 
 > L5: `audio.cpp` is a high-performance C++ audio inference framework built on top of `ggml`, designed to make modern loca
-> L41: ⭐ **185 audio model families and 268+ variants.** Run TTS, ASR, music generation, voice cloning, conversion, separa
-> L47: ⭐ **Portability.** A native `ggml` runtime supporting CUDA, HIP/ROCm, Vulkan, Metal, WebGPU, SYCL, and CPU through 
+> L36: ⭐ **191 audio model families and 287+ variants.** Run TTS, ASR, music generation, voice cloning, conversion, separa
 
 ## 星数曲线
 
@@ -56,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-26 · 置信度 mid · 依据 README sha `2e111fb909c1` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-30 · 置信度 mid · 依据 README sha `3a0a7888bd75` · [字段定义](../../DATASET.md)*

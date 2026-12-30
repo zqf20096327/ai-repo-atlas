@@ -4,7 +4,7 @@
 
 **把 MCP 客户端接入 Godot 编辑器的插件与服务器**
 
-为 Godot 引擎提供的 MCP server 与编辑器插件：通过 Python 服务器（uv 运行）与 Godot 插件，将 Claude Code、Codex、Cursor 等 MCP 客户端连接到运行中的 Godot 编辑器，使客户端可构建场景、编辑 GDScript/C# 脚本、连接信号、运行测试。提供 Godot Asset Store 安装与手动解压安装，要求 Godot 4.7+，支持多编辑器会话管理与端口配置。
+由插件与 Python MCP 服务器组成的 Godot 工具集：用户在运行中的 Godot 编辑器里连接 Claude Code、Codex、Cursor 等 MCP 客户端，通过对话构建场景、编辑 GDScript/C# 脚本、连接信号、运行测试。安装路径为 Godot Asset Store 或解压插件 zip，Python 服务器经 uv 运行或由 dock 内 Set Up for Me 自动下载。要求 Godot 4.7+，连接采用带轮换凭据的本地 HTTP/WebSocket。
 
 ## 筛选速览
 
@@ -16,20 +16,20 @@
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |
 | 安装摩擦 | `low` | 无编译、无系统依赖或容器化 |
-| 成熟度 | `idea` | |
+| 成熟度 | — | 结构信号不足 |
 
 ## 能力要点
 
-- MCP 客户端可直接操作 Godot 场景树、脚本、信号与测试
-- 自动配置与修复客户端的 MCP 连接条目
-- 多编辑器会话管理与并行 agent 的 session_id 支持
-- 连接链路含签名校验、轮换凭据与仅本地 WebSocket 限制
+- 通过 MCP 协议在编辑器内执行场景搭建、脚本编辑、信号连接与测试运行
+- dock 内自动配置/修复多个客户端的 MCP 条目，支持多编辑器会话管理
+- 连接链路为 stdio → 认证 HTTP → 本地认证 WebSocket，更新器校验发布签名
+- 支持 GDScript 语法检查与 C# 文件写入/补丁
 
 ## 适用场景
 
-- 让 AI 客户端在 Godot 编辑器里代为搭建和修改场景
-- 运行游戏场景测试并让 AI 解释失败原因
-- 在多个编辑器/项目间管理 AI 客户端连接
+- 用对话式 MCP 客户端在 Godot 中搭建与修改场景
+- 让客户端运行场景测试套件并解释失败原因
+- 在多个 Godot 编辑器与并行 agent 间管理会话
 
 ## 场景标签
 
@@ -38,8 +38,8 @@
 ## 证据(README 行号)
 
 > L12: Connect Claude Code, Codex, Cursor, or another MCP client
-> L13: to your running Godot editor. Ask it to build a scene, edit a script, connect
-> L129:   → Python server (authenticated HTTP)
+> L41: 2. Install **Godot AI** from Godot's **Asset Store** tab. For a manual install,
+> L105: Godot AI checks GDScript syntax, reloads scripts, and attaches them to nodes.
 
 ## 星数曲线
 
@@ -55,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-16 · 置信度 high · 依据 README sha `4ec00a42355b` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-30 · 置信度 high · 依据 README sha `e32c906bbde6` · [字段定义](../../DATASET.md)*

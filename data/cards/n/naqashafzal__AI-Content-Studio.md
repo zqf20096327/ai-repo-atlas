@@ -2,44 +2,45 @@
 
 ⭐ 1,104 · Python · MIT · 推送 2026-12-27 · [GitHub](https://github.com/naqashafzal/AI-Content-Studio) · [官网](http://ai.nullpk.com) · 个人维护
 
-**给内容创作者：本地自托管的脚本、配音、视频自动生成与上传工具**
+**自托管 AI 视频内容自动化工具：脚本、配音、视频生成与自动上传**
 
-自托管的开源 AI 视频内容生产工具，覆盖趋势发现（Google News RSS/Wikipedia/HackerNews 抓取并附来源）、脚本撰写、多语言配音（Edge-TTS 等）、剪辑合成（FFmpeg GPU 编码）与 YouTube OAuth 上传。架构为 Next.js 前端（:3000）+ FastAPI/SQLite 后端（:8008），内部由 Strategy/Trend/Research/CreativeDirector/QA 等 7 个 Agent 编排 6 阶段生产流程，QA 分数低于 80 触发自动重写。含 24h SQLite 响应缓存与硬性美元 API 预算上限，本地优先模式下经 Ollama 免费运行。
+本地优先的 AI 内容生产工具，采用 Next.js 前端 + FastAPI 后端的两层架构，通过 7 个专职 agent 组成的监督式多代理流程完成趋势发现、带来源引用的资料研究、分镜脚本生成、QA 自检重写、配音与渲染打包，最终支持 OAuth 认证的 YouTube 自动上传。渲染链路依赖 FFmpeg（支持 GPU 编码器自动检测），语音使用 Edge-TTS 等本地引擎，LLM 调用按本地 Ollama 优先路由，配合 SQLite 24 小时响应缓存与美元预算上限控制 API 支出。
 
 ## 筛选速览
 
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-native` | 本体是模型或模型工具 |
-| 许可风险 | `none` | MIT |
+| 许可风险 | `permissive` | MIT |
 | 部署形态 | `self-host` | docker 或自建部署 |
-| 模型依赖 | — | README 未给出锁定关系 |
+| 模型依赖 | local-ok | 支持本地模型 |
 | 硬件要求 | — | 无带数字的原话,不猜 |
 | 安装摩擦 | `low` | 无编译、无系统依赖或容器化 |
 | 成熟度 | — | 结构信号不足 |
 
 ## 能力要点
 
-- 7 个专职 Agent 组成的多智能体编排与 QA 自愈重写循环
-- FrugalGPT 路由：Ollama 本地优先 + 24h 缓存 + USD 预算硬上限
-- 5 人格合成观众留存模拟与一键脚本修复
-- 长视频到 10 种渠道内容的一键改写与 YouTube OAuth 上传
+- 7 个专职 agent 的多代理生产流水线，含 QA 自愈重写（低于 80/100 分触发）
+- 本地优先 LLM 路由：Ollama 优先 + SQLite 24h 缓存 + USD 预算硬上限
+- Edge-TTS 多语言配音（含乌尔都语语音优化）与 GPU 编码自动检测
+- 基于 Google News RSS / Wikipedia / HackerNews 的带来源引用事实研究
 
 ## 适用场景
 
-- 本地自动产出带配音与字幕的 YouTube 视频
-- 把长视频剪成 9:16 竖版短视频并生成字幕
-- 为视频批量生成标题、缩略图文案与多平台帖子
+- 无人出镜 YouTube 频道的脚本到成片自动化生产
+- 长视频一键切出 9:16 竖版短视频并生成逐词字幕
+- 已有视频多平台分发内容的批量再加工
+- 本地运行降低 API 成本的内容生产流程
 
 ## 场景标签
 
-`多智能体` `AI 写作` `语音合成` `视频生成` · 领域:Agent 开发
+`视频生成` `语音合成` `AI 写作` · 领域:内容生成
 
 ## 证据(README 行号)
 
 > L73: 2. **Supervisory Multi-Agent Direction** — Specialized AI agents (`StrategyAgent`, `TrendDiscoveryAgent`, `Research
-> L75: 4. **FrugalGPT Local-First & Zero-Waste Credit Guard** — Runs locally via **Ollama**, **Edge-TTS**, **Whisper / fas
 > L116: AI Content Studio is a **2-tier local full-stack engine**: a responsive **Next.js 16 (Turbopack)** web interface o
+> L129: 4. **FrugalGPT Model Routing (`model_gateway.py`):** Every LLM call checks the **24h SQLite Response Cache** first
 
 ## 星数曲线
 
@@ -55,4 +56,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-23 · 置信度 mid · 依据 README sha `da1f05c92fa9` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-30 · 置信度 high · 依据 README sha `3ef353dfcc18` · [字段定义](../../DATASET.md)*

@@ -2,9 +2,9 @@
 
 ⭐ 23,296 · Jupyter Notebook · 推送 2026-12-28 · [GitHub](https://github.com/spmallick/learnopencv) · [官网](https://www.learnopencv.com/) · 组织维护
 
-**面向 CV/AI 学习者的博客配套代码示例合集**
+**计算机视觉/深度学习教程代码库：配套博客文章的示例集合**
 
-LearnOpenCV.com 博客的文章代码集合，覆盖计算机视觉、深度学习与 AI 研究主题，以文章列表+对应代码链接的形式组织，内容从 OpenCV 基础操作（读写图像、边缘检测、相机标定）到目标检测、分割、3D 重建、VLM、RAG、模型部署等。由计算机视觉咨询公司 BigVision.AI 维护。仓库本体为教程代码合集，各示例的依赖与运行方式以对应文章为准。
+LearnOpenCV.com 博客文章的配套代码仓库，以 C++ 与 Python 示例覆盖计算机视觉、深度学习与 AI 研究主题，包括 OpenCV 基础操作、目标检测、图像分割、OCR、SLAM、3D 重建、多模态模型微调等。README 以表格列出文章标题与对应代码链接，由 BigVision.AI（计算机视觉与 AI 咨询公司）维护。部分条目仅含文章无代码；各示例的依赖与安装方式随文章而定。
 
 ## 筛选速览
 
@@ -26,25 +26,25 @@ LearnOpenCV.com 博客的文章代码集合，覆盖计算机视觉、深度学�
 
 ## 能力要点
 
-- 覆盖 OpenCV C++/Python 基础到深度学习与多模态的教程代码
-- 每篇文章附对应代码链接，持续更新
-- 主题包括检测、分割、SLAM、3D 重建、RAG、边缘部署等
+- 博客文章与代码一一对应的目录结构
+- 覆盖 OpenCV C++/Python 基础到深度学习、多模态等主题
+- 含 YOLO 系列、SAM、VLM、RAG 等多篇教程代码
 
 ## 适用场景
 
-- 按教程学习 OpenCV 的图像处理与视频操作
-- 查找目标检测、分割等任务的示例代码参考
-- 了解 VLM、RAG、3D 重建等主题的实践实现
+- 查找某个 OpenCV 功能的示例代码
+- 按教程学习目标检测/分割/3D 重建等主题
+- 为项目复用博客文章对应的实现
 
 ## 场景标签
 
-`教程课程` `图像视频处理` `目标检测` `RAG` · 领域:知识与检索
+`教程课程` `目标检测` `OCR` `图像视频处理` · 领域:学习与行业
 
 ## 证据(README 行号)
 
 > L3: This repository contains code for Computer Vision, Deep learning, and AI research articles shared on our blog LearnO
-> L11:  LearnOpenCV is maintained by BigVision.AI , a computer vision and AI consulting company. We help organizations des
 > L19: ## List of Blog Posts
+> L21: |Blog Post|Code|
 
 ## 星数曲线
 
@@ -60,4 +60,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-24 · 置信度 mid · 依据 README sha `5c5100b56cba` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-30 · 置信度 high · 依据 README sha `0450ea14012d` · [字段定义](../../DATASET.md)*

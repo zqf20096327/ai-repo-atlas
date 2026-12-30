@@ -2,9 +2,9 @@
 
 ⭐ 485 · C++ · MIT · 推送 2026-12-29 · [GitHub](https://github.com/bpx03/QEngine) · 个人维护
 
-**在 RTX 30/40/50 系显卡上本地运行大模型的推理引擎**
+**面向 RTX 30/40/50 系显卡的本地 LLM 推理引擎**
 
-QEngine 是一个 MIT 许可的本地 LLM 推理服务器，面向 NVIDIA RTX 3000/4000/5000 系消费级显卡（1-3 张 24 GB 卡），支持 9 个开源模型，Linux 与 Windows 可用。提供 OpenAI 与 Anthropic 兼容 API，含流式、工具调用与结构化输出；启动时按显卡数量、互联与空闲显存自动配置上下文与并发，支持投机解码、prompt cache、最长 1M token 上下文及部分模型的图像/视频输入。提供 Windows 安装包、Docker 镜像与源码构建三种运行方式，内置监控面板与 Prometheus 指标；服务器不校验 API key，需在可信网络使用。
+QEngine 是在自有 NVIDIA RTX 3000/4000/5000 系显卡（1–3 张 24 GB）上运行大语言模型的本地推理引擎，支持 Linux 与 Windows。提供 OpenAI 与 Anthropic 兼容 API（含流式、工具调用、结构化输出），按显卡数量组织可用模型，启动时自动适配上下文长度、并发数与内存占用；支持投机解码、prompt 缓存、最长 1M 上下文、部分模型的图像/视频输入与 steering vectors。Windows 提供安装器，Linux 支持 Docker 与源码构建。
 
 ## 筛选速览
 
@@ -20,16 +20,16 @@ QEngine 是一个 MIT 许可的本地 LLM 推理服务器，面向 NVIDIA RTX 30
 
 ## 能力要点
 
-- OpenAI 与 Anthropic 兼容 API，支持流式、工具调用与结构化输出
-- 启动时按显卡配置自动适配上下文、并发数与内存占用
-- 支持投机解码、prompt cache、最长 1M token 上下文
-- 三种运行方式：Windows 安装包、Docker 镜像、CMake 源码构建
+- OpenAI 与 Anthropic 兼容 API，含流式、工具调用与结构化输出
+- 启动时自动按显卡数量、互联与空闲内存适配上下文与并发
+- 所有模型支持投机解码，多数模型最长 1M token 上下文
+- Windows 安装器带聊天页面与模型下载
 
 ## 适用场景
 
-- 在自己的 NVIDIA 显卡上本地运行开源大模型
-- 为支持自定义 OpenAI 端点的聊天/编码应用提供本地后端
-- 通过 Open WebUI 或 Claude Code 使用本地模型
+- 在自己的 RTX 显卡上本地运行 Qwen、DeepSeek、GLM 等模型
+- 为本地应用提供 OpenAI/Anthropic 兼容的推理 API
+- 在多张消费级显卡间分配运行大参数模型
 
 ## 场景标签
 
@@ -38,8 +38,8 @@ QEngine 是一个 MIT 许可的本地 LLM 推理服务器，面向 NVIDIA RTX 30
 ## 证据(README 行号)
 
 > L15: QEngine runs large language models on your own NVIDIA cards (RTX 3000, 4000 and 5000 series), on Linux and Windows.
-> L36: - **OpenAI and Anthropic APIs,** with streaming, tool calls and, on most models, structured output
-> L100: docker run -d --name qengine --restart unless-stopped \
+> L37: - **OpenAI and Anthropic APIs,** with streaming, tool calls and, on most models, structured output
+> L101: docker run -d --name qengine --restart unless-stopped \
 
 ## 星数曲线
 
@@ -55,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-27 · 置信度 mid · 依据 README sha `7a2919fa4b32` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-30 · 置信度 mid · 依据 README sha `54b9b6fb87fd` · [字段定义](../../DATASET.md)*

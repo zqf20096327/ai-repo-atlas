@@ -2,9 +2,9 @@
 
 ⭐ 3,323 · Swift · MIT · 推送 2026-12-29 · [GitHub](https://github.com/PycKamil/skyfall) · [官网](https://skyfallmac.github.io/) · 个人维护
 
-**macOS 本地运行的 computer-use agent：读屏规划操作不上云**
+**macOS 本地运行的 computer-use agent：读屏规划操作**
 
-运行在菜单栏的 macOS 智能体应用：读取屏幕后通过即时规则层、模型路由和视觉定位生成下一步动作，经用户确认后才在允许的应用中执行点击与输入。推理基于 Gemma 4 E2B 微调模型，经 LiteRT-LM 在 Apple Neural Engine 上本地运行，语音输入用 Parakeet TDT 与 Silero VAD。设计目标明确拒绝任何托管模型 API。状态为 alpha，依赖 macOS 27 以上与 nightly 构建运行时，模型下载约 3.2 GB。
+面向 macOS（Apple silicon）的本地优先 computer-use agent：常驻菜单栏，用户语音或文字下达请求，应用读取屏幕后通过决策级联（规则层→路由→模型选元素→截图视觉定位）给出下一步操作，行动前需用户确认。规划与屏幕理解经 LiteRT-LM 在 Apple Neural Engine 上运行 Gemma 4 E2B 微调模型；语音输入可选 Parakeet TDT + Silero VAD 或 Apple SpeechAnalyzer。下载约 3.2 GB 模型后推理全程本地，拒绝托管 API。当前为 alpha，依赖 LiteRT-LM nightly 构建。
 
 ## 筛选速览
 
@@ -20,16 +20,16 @@
 
 ## 能力要点
 
-- 屏幕理解与规划在 Apple Neural Engine 本地推理，拒绝托管 API
-- 执行前确认机制：按应用授权，不可逆操作必须确认，带全局停止快捷键
-- 决策级联：即时规则层→模型路由（8 类动作，阈值 0.8）→模型选元素→截图查看
-- 可选离线语音输入（Parakeet TDT + Silero VAD）与 Apple SpeechAnalyzer
+- 屏幕理解与规划经 LiteRT-LM 在 Apple Neural Engine 本地运行，拒绝托管推理端点
+- 决策级联：即时规则层、模型路由、元素选择与截图视觉定位
+- 行动前确认机制：按应用授权（Allow Once/Always/Just Show Me），不可逆操作必须确认
+- 可选本地语音输入（Parakeet TDT 0.6B v3 int8 + Silero VAD）
 
 ## 适用场景
 
-- 用语音或文字让 Mac 代为执行点击、输入、打开应用等操作
-- 在不把屏幕内容发送到云端的前提下自动化桌面任务
-- 对邮件等应用中的重复操作进行分步执行与确认
+- 用语音或文字让 Mac 自动完成窗口、标签页、菜单等操作
+- 不希望屏幕内容离开本机的桌面自动化
+- 需要每一步操作先预览确认的可控 agent 工作流
 
 ## 场景标签
 
@@ -38,8 +38,8 @@
 ## 证据(README 行号)
 
 > L5:  A local-first computer-use agent for macOS.
-> L40: run on the Apple Neural Engine through LiteRT-LM and Gemma 4 E2B; vision
-> L51:  reject hosted inference.
+> L41: run on the Apple Neural Engine through LiteRT-LM and Gemma 4 E2B; vision
+> L51: - Run planning and screen understanding through models installed on this Mac;
 
 ## 星数曲线
 
@@ -55,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-27 · 置信度 mid · 依据 README sha `0187278daf69` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-30 · 置信度 mid · 依据 README sha `20f387f69263` · [字段定义](../../DATASET.md)*

@@ -2,9 +2,9 @@
 
 ⭐ 7,107 · JavaScript · MIT · 推送 2026-12-29 · [GitHub](https://github.com/conorbronsdon/avoid-ai-writing) · [官网](https://chainofthought.show/go/avoid-ai-writing/) · 个人维护
 
-**面向 AI agent 的英文写作模式审计与改写技能包**
+**供 AI agent 调用的写作技能：检测并改写 AI 文风痕迹**
 
-一个目录式 agent skill，检测并改写内容中的 AI 写作模式（"AI-isms"），附带检测器 CLI 与浏览器 playground。提供 Rewrite/Detect/Edit/Structure 四种模式，内置 13 类模式检测、116 条三档词替换表与 78 个模式类别，支持 voice profile 与 --iterate 编辑轮数上限。规则与检测器针对英文校准。MIT 许可，可通过 git clone、npm/clawhub、插件市场等方式安装到 Claude Code、Codex、OpenClaw 等目录式 agent。
+一个面向 agent 框架的技能目录（SKILL.md + references/patterns.md），内置检测引擎按 13 类/59 个 type 识别 AI 写作模式，基于 78 个模式类别与 116 词条的三级替换表工作。支持四种模式：重写（默认）、仅检测、就地编辑（拒绝处理源码/配置/生成数据）、结构审阅。改写只使用草稿已有事实，不发明内容；提供语气画像、语域、受众严格度等选项。仅针对英文校准，其他语言靠独立维护的改编版。
 
 ## 筛选速览
 
@@ -13,23 +13,24 @@
 | AI 角色 | `ai-native` | 本体是模型或模型工具 |
 | 许可风险 | `permissive` | MIT |
 | 部署形态 | `library` | 以包/库形式分发 |
-| 模型依赖 | — | README 未给出锁定关系 |
+| 模型依赖 | locked-api |  |
 | 硬件要求 | — | 无带数字的原话,不猜 |
 | 安装摩擦 | `low` | 无编译、无系统依赖或容器化 |
 | 成熟度 | — | 结构信号不足 |
 
 ## 能力要点
 
-- 四种模式：Rewrite/Detect/Edit/Structure，支持 --iterate 1|2 编辑轮数控制
-- 116 条三档词替换表与 78 个模式类别，附检测器打分
-- 可选 voice profile（casual/professional/technical/warm/blunt）与 --receipt 编辑回执
-- 浏览器离线 playground，文本留在浏览器内
+- 检测引擎按 P0/P1/P2 严重度标记 13 类 AI 写作模式，对干净改写打 0/100 分
+- 78 个模式类别 + 116 词条三级替换表，改写只用草稿已有事实
+- 四种模式：重写/仅检测/就地编辑/结构审阅，支持语气画像与受众严格度配置
+- 浏览器内可检查草稿，文本不出浏览器
 
 ## 适用场景
 
-- 让 Claude Code 等 agent 清理文章中的 AI 腔调
-- 只检测不改写，审计草稿中的 AI 写作痕迹
-- 在浏览器里离线检查一段英文是否带 AI 模式
+- 发布博客或社媒帖子前清理 AI 文风痕迹
+- 对已有稿件只做检测、按严重度查看问题清单
+- 按自己的语气画像或指定语域改写内容
+- CI 中对文档做 AI 文风审计
 
 ## 场景标签
 
@@ -38,7 +39,8 @@
 ## 证据(README 行号)
 
 > L3: Audit & rewrite content to remove AI writing patterns. A practical skill for any AI agent. Supports detect-only and 
-> L14: A portable writing skill for Claude Code, Codex, OpenClaw, Hermes, and any other agentskills.io-compatible agent. A
+> L14: A writing skill for Claude Code, Codex, OpenClaw, Hermes, and any other agentskills.io-compatible agent. Give it a 
+> L16: 1. **Finds** the patterns that make writing read as AI-generated, graded by severity (P0, P1, P2).
 
 ## 星数曲线
 
@@ -54,4 +56,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-24 · 置信度 high · 依据 README sha `e30f07e45ce5` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-30 · 置信度 mid · 依据 README sha `bc255fa900bc` · [字段定义](../../DATASET.md)*

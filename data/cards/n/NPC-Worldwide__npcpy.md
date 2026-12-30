@@ -2,9 +2,9 @@
 
 ⭐ 1,538 · Python · MIT · 推送 2026-12-28 · [GitHub](https://github.com/NPC-Worldwide/npcpy) · 组织维护
 
-**构建多智能体与知识图谱应用的 Python 库**
+**多模态 LLM、Agent 与知识图谱研发的 Python 库**
 
-npcpy 是面向多模态语言模型、智能体与知识图谱研发的 Python 库，提供 NPC/Agent/ToolAgent/CodingAgent 等原语、NPCArray 多智能体辩论、Team 团队编排，以及带睡眠/梦境生命周期的知识图谱模块。通过 .npc/.jinx/team.ctx 文件定义团队与技能，支持 MCP 服务器集成外部工具，提供 Flask 服务化与流式输出。支持本地（llama.cpp/LM Studio/ollama/omlx）与云端多种 provider，另有返回类型化决策结果的 Decision 模块。
+提供面向多模态语言模型、Agent 与知识图谱研发的基础原语：NPC 人格定义、Agent/ToolAgent/CodingAgent 类、NPCArray 多智能体辩论与 Team 编排，支持 .npc/.jinx/team.ctx 文件格式与 MCP 服务器接入。LLM 调用支持本地（llama.cpp、LM Studio、ollama、omlx）与云提供商，Decision 模块返回带概率的类型化决策，知识图谱提供 sleep/dream 生命周期函数，可用 Flask 起服务。以 pip 包形式分发。
 
 ## 筛选速览
 
@@ -20,17 +20,17 @@ npcpy 是面向多模态语言模型、智能体与知识图谱研发的 Python 
 
 ## 能力要点
 
-- NPC/Agent/ToolAgent/CodingAgent 多智能体原语与 Team 编排
-- .npc/.jinx/team.ctx 文件定义团队，可直接可执行
-- MCP 服务器集成与 Skills 指令化技能机制
-- Decision 模块返回带概率与置信度的类型化决策
+- NPC/Agent/ToolAgent/CodingAgent 多层 Agent 抽象与 Team 编排
+- 支持 llama.cpp、LM Studio、ollama、omlx 本地后端及多家云提供商
+- .npc/.jinx/team.ctx 文件定义团队，可直接执行，支持 MCP 服务器接入
+- Decision 模块返回 choice/noul/score 及置信度的统一结构
 
 ## 适用场景
 
-- 构建多智能体团队自动完成分析报告类任务
-- 给智能体挂载自定义工具或 MCP 服务器扩展能力
-- 需要结构化/类型化 LLM 输出而非散文的应用
-- 搭建带知识图谱记忆的智能体系统
+- 构建多智能体团队并编排任务委派
+- 用本地模型快速试验带工具调用的 Agent
+- 通过 MCP 服务器为团队扩展外部工具能力
+- 获取带概率与置信度的结构化决策结果
 
 ## 场景标签
 
@@ -40,6 +40,7 @@ npcpy 是面向多模态语言模型、智能体与知识图谱研发的 Python 
 
 > L10: `npcpy` is a library that provides key primitives for research and development with multimodal language models, age
 > L131: ### Agent with tools
+> L194: ### Knowledge Graph with Sleep/Dream Lifecycle
 
 ## 星数曲线
 
@@ -55,4 +56,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-24 · 置信度 high · 依据 README sha `7836d567d15b` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-30 · 置信度 high · 依据 README sha `fb943d3b7295` · [字段定义](../../DATASET.md)*

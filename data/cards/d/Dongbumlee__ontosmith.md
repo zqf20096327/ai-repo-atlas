@@ -2,9 +2,9 @@
 
 ⭐ 370 · Python · MIT · 推送 2026-12-29 · [GitHub](https://github.com/Dongbumlee/ontosmith) · [官网](https://dongbumlee.github.io/ontosmith/) · 个人维护
 
-**从文档构建受治理知识图谱的本体驱动工具，每条事实可溯源**
+**面向开发者的本体驱动知识图谱构建器，每条三元组带证据可溯源**
 
-以本体为起点的知识图谱构建流水线：用户先设计（或导入）扁平抽取契约式的 schema 并经人工批准，再由分阶段批处理管线在 schema 下建图——廉价模型提出候选三元组，Jev 决策模型对照证据判定是否写入，每条写入的三元组携带证据片段与溯源。图存于 Neo4j（5.x，Community 版即可），建前计价、花销入账。配套语料画像、验证核、检索服务（search/示例 API/MCP server）与四个领域 pack。要求 Linux（Windows 走 WSL2）、Python ≥3.11，步骤 1–2 无需 API key。
+从文档语料构建受治理的知识图谱的单一流水线：先由语料剖析（profile）确定性地普查语料，再起草本体并由人工批准生成 hash 固定的 pack，随后分阶段批处理（ingest→NER→候选→门控→路由→写入→索引→验证）。核心机制是提议与判定分离——LLM 提出候选事实，Jev 决策模型逐条对证据判定，只有通过判定的三元组才写入 Neo4j，且每条携带证据片段与出处；构建前先行计价并记录账本。需 Python≥3.11、LLM 连接与 Neo4j 5.x；检索与验证步骤可无 key 离线运行。
 
 ## 筛选速览
 
@@ -13,24 +13,24 @@
 | AI 角色 | `ai-native` | 本体是模型或模型工具 |
 | 许可风险 | `permissive` | MIT |
 | 部署形态 | `library` | 以包/库形式分发 |
-| 模型依赖 | locked-api |  |
+| 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |
 | 安装摩擦 | `low` | 无编译、无系统依赖或容器化 |
 | 成熟度 | — | 结构信号不足 |
 
 ## 能力要点
 
-- 提出/判定分离的建图管线，每条三元组携带证据片段与溯源
-- 本体作为数据打包（pack），sha256 锁定，仅在人工批准后产出
-- 构建前计价、花销台账与可选 USD 止损线
-- 检索服务三种出口：CLI search、示例 API、MCP server
+- 提议/判定分离的构建循环：廉价模型提议候选，Jev 决策模型逐条对证据判定后才写入
+- 每条三元组携带证据片段与出处，本体须人工批准后以 hash 固定 pack 发布
+- 构建前计价与花费账本，可设 USD 止损线；步骤 1–2 无 key 离线可跑
+- 提供 search/serve/MCP 五个只读工具等多种服务面，支持向量+词法+图混合检索
 
 ## 适用场景
 
-- 把合同、文档语料构建成可审计的知识图谱
-- 构建后为搜索和 AI agent 提供图谱检索问答
-- 为自有领域设计或导入本体 schema
-- 对自己语料先行画像评估是否适合建图
+- 把合同、文档语料转成带证据可审计的知识图谱
+- 在构建前先剖析语料判断是否适合建图
+- 为 AI 调用方通过 MCP 提供图谱只读检索
+- 导入领域已有本体并按其约束构建图谱
 
 ## 场景标签
 
@@ -38,7 +38,7 @@
 
 ## 证据(README 行号)
 
-> L23: happens to extract. OntoSmith starts from the ontology:
+> L9: **An ontology-driven knowledge-graph builder: design the
 > L26: the graph is then built *under* that schema by a pipeline
 > L30: Jev decision model decide what is true enough to write.
 
@@ -56,4 +56,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-17 · 置信度 high · 依据 README sha `fd67e97ff58a` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-30 · 置信度 high · 依据 README sha `e4c6803b3e31` · [字段定义](../../DATASET.md)*

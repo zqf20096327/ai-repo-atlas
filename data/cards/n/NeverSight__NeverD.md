@@ -1,10 +1,10 @@
 # NeverSight/NeverD
 
-⭐ 580 · C++ · NOASSERTION · 推送 2026-12-29 · [GitHub](https://github.com/NeverSight/NeverD) · 个人维护
+⭐ 580 · C++ · NOASSERTION · 推送 2026-12-29 · [GitHub](https://github.com/NeverSight/NeverD) · 个人维护 · 中文 README
 
-**给逆向工程师的 AI 友好二进制分析与反编译引擎**
+**给逆向/安全分析者的多格式二进制反编译引擎，输出可供 AI 助手使用的技能文件**
 
-基于 LLVM 的 1:1 指令级提升引擎：加载 PE/ELF/Mach-O、EVM 字节码与 Solana SBF 程序，产出 LLVM IR、C、Rust（SBF）、Solidity（EVM）或重写后的二进制；语义由手工编写，未命中提升器的指令默认抛错而非跳过。CLI、集成方与 agent 共享同一引擎库 libneverd，通过纯 C API 与结构化 JSON 输出交互；安装包附带 SKILL.md 技能文件供 AI 助手读取。支持源码构建与脚本安装的独立 CLI，另有可选的桌面工作台（标注 WIP）。
+基于 LLVM 的本地与智能合约分析与反编译引擎，采用手工语义的 1:1 指令级提升：加载 PE/ELF/Mach-O、EVM 字节码与 Solana SBF 程序，产出 LLVM IR、C、Rust（SBF）、Solidity（EVM）或重写后的二进制。CLI、集成方与 agent 通过纯 C API 共享同一引擎 libneverd，输出结构化 C、LLVM IR 与 JSON。默认严格模式，未实现提升的指令直接抛错而不静默跳过。提供独立 CLI 安装脚本、源码构建、可选桌面工作台，并附带 SKILL.md 供 AI 助手读取。
 
 ## 筛选速览
 
@@ -16,21 +16,21 @@
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |
 | 安装摩擦 | `medium` | 含编译或系统依赖之一 |
-| 成熟度 | `idea` | |
+| 成熟度 | — | 结构信号不足 |
 
 ## 能力要点
 
-- 1:1 指令级提升，严格模式默认开启，未提升指令抛 UnliftedInstruction
-- 支持 PE/ELF/Mach-O、EVM 150 个操作码、Solana SBF 等多目标
-- CLI 与 agent 通过纯 C API 共享 libneverd，输出结构化 C/LLVM IR/JSON
-- 安装包附带 SKILL.md 离线技能文件供 AI 助手使用
+- 1:1 指令级提升，严格模式未覆盖指令抛 UnliftedInstruction 而非跳过
+- 支持 PE/ELF/Mach-O、EVM、SBF，输出 LLVM IR/C/Rust/Solidity 或重写二进制
+- 通过 libneverd 纯 C API 与 C + Python SDK 对外提供同一引擎
+- 安装包附带 SKILL.md，供 AI 助手读取以学习 CLI 用法
 
 ## 适用场景
 
-- 将本地二进制反编译为 C 或 LLVM IR 做安全分析
-- 分析 EVM/Solana 智能合约字节码并还原源码
-- 在 AI 助手中调用 neverd CLI 完成二进制格式与架构识别
-- 重写（patch）PE/ELF/Mach-O 机器码
+- 把原生二进制或智能合约字节码反编译为 C/Rust/Solidity 源码
+- 对恶意软件做格式与架构识别等安全分析
+- 通过 patch 命令重写二进制机器码
+- 把 SKILL.md 喂给 AI 助手让其代为操作二进制分析
 
 ## 场景标签
 
@@ -39,8 +39,10 @@
 ## 证据(README 行号)
 
 > L7: **The AI-friendly binary analysis & decompilation engine — 1:1 lift, built on LLVM**
+> L28: NeverD is a native and smart-contract analysis and decompilation engine built on **1:1 instruction-level lifting**:
 > L32: - **Built for AI and integrators** — the CLI, integrators and agents share one engine, **`libneverd`**, through a p
 > L107: **Using an AI assistant:** Paste the path printed after `AI skill:` into a prompt like this:
+> L149: The optional desktop workbench follows the classic interactive-disassembler layout and shortcuts, with disassembly
 
 ## 星数曲线
 
@@ -56,4 +58,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-28 · 置信度 mid · 依据 README sha `fda85c7af4a9` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-30 · 置信度 high · 依据 README sha `c883557f2c15` · [字段定义](../../DATASET.md)*

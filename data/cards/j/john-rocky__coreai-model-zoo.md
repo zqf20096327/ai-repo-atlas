@@ -2,15 +2,15 @@
 
 ⭐ 472 · Python · NOASSERTION · 推送 2026-12-29 · [GitHub](https://github.com/john-rocky/coreai-model-zoo) · [官网](https://john-rocky.github.io/coreai-model-zoo/) · 个人维护
 
-**为 iOS/macOS 开发者提供 Core AI 端侧模型目录与转换配方**
+**苹果 Core AI 端侧模型目录：90+ 可下载模型与转换配方**
 
-面向 Apple Core AI 运行时（iOS 27/macOS 27，Core ML 后继者）的社区模型目录，收录 90+ 个转换为 .aimodel 的开源模型，覆盖聊天、视觉语言、语音识别、TTS、图像生成、时间序列等任务；每个模型附验证记录与转换配方，经 Hugging Face 下载，可用 CoreAI Zoo 应用试用，或经 CoreAIKit Swift 包按目录 id 加载集成。另为编程 agent 提供重建/移植模型的插件技能。声明非 Apple 官方项目。
+面向 iOS/macOS 开发者的社区维护模型目录（非 Apple 官方）：将 90 余个开源模型转换为 Apple Core AI 运行时的 .aimodel 格式，托管于 Hugging Face，覆盖聊天、视觉、语音、图像生成、时序等任务，每个模型附转换配方与与原模型输出的比对验证。提供三种使用途径：CoreAI Zoo 应用内下载运行、通过 CoreAIKit Swift 包按 catalog id 加载、按 PORTING.md 自行移植新模型；另为 Claude Code/Codex CLI/Gemini CLI 提供移植技能插件。运行需 iOS 27/macOS 27 与 Apple silicon。
 
 ## 筛选速览
 
 | 维度 | 判定 | 备注 |
 |---|---|---|
-| AI 角色 | `ai-ecosystem` | LLM/agent 周边工具 |
+| AI 角色 | `ai-knowledge` | 知识聚合/清单类 |
 | 许可风险 | `none` | NOASSERTION |
 | 部署形态 | `None` |  |
 | 模型依赖 | — | README 未给出锁定关系 |
@@ -20,26 +20,27 @@
 
 ## 能力要点
 
-- 90+ 转换模型按任务分类，每个附验证记录与转换配方
-- CoreAIKit Swift 包支持按目录 id 加载模型
-- coreai-torch 导出 .aimodel，运行于 GPU 或 Neural Engine
-- 提供 Claude Code/Codex CLI/Gemini CLI 的插件技能用于重建或移植模型
+- 90+ 已转换并验证的开源模型，按 14 类任务组织（chat/VL/ASR/TTS/检测/图像生成等）
+- 每模型附转换配方（recipe）与输出比对验证记录
+- CoreAIKit Swift 包按 catalog id 加载模型，含 ChatDemo 示例
+- 内置 AGENTS.md 与两个 coding agent 技能：复现已有模型/移植新模型
 
 ## 适用场景
 
-- 在 iPhone/Mac Swift 应用中集成端侧聊天、语音识别或图像生成模型
-- 将新的 Hugging Face 模型移植为 Core AI .aimodel 并发布
-- 参考各设备的实测基准选择适配 Apple 芯片的模型
+- 在 iPhone/Mac 上找可端侧运行的模型并直接下载试用
+- 在 Swift 应用中通过 CoreAIKit 集成聊天/语音/视觉模型
+- 把新的 Hugging Face 模型移植为 Core AI 格式并验证发布
+- 查阅社区设备实测吞吐数据（BENCHMARKS.md）
 
 ## 场景标签
 
-`图像生成` `语音合成` `语音识别` · 领域:内容生成
+`精选清单` · 领域:学习与行业
 
 ## 证据(README 行号)
 
 > L6: Core AI is Apple's on-device ML runtime in iOS 27 / macOS 27 and the successor to Core ML. This repo is a community 
-> L18: To use one in your own Swift app, add the package `https://github.com/john-rocky/coreai-kit` in Xcode. CoreAIKit is
-> L51: See MODELS.md for downloads, licenses and measured speeds.
+> L31: ## Models
+> L53: See MODELS.md for downloads, licenses and measured speeds.
 
 ## 星数曲线
 
@@ -55,4 +56,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-26 · 置信度 high · 依据 README sha `069f2343948a` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-30 · 置信度 high · 依据 README sha `79f02e547baa` · [字段定义](../../DATASET.md)*

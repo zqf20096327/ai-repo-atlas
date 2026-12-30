@@ -2,9 +2,9 @@
 
 ⭐ 7,024 · Go · Apache-2.0 · 推送 2026-12-29 · [GitHub](https://github.com/vllm-project/semantic-router) · [官网](https://vllm-sr.ai) · 组织维护
 
-**为 agent 提供多模型统一 API 的可编程路由决策层**
+**为多模型提供统一 API 的可编程语义路由决策层**
 
-vLLM Semantic Router 是一个可编程的模型与算力决策层：为 agent harness 提供一个 API 接入多个模型，按用户策略在每次调用时选择或组合模型，并在本地、私有云与云端后端之间路由。支持设置质量、延迟与成本优先级，独立模式下可直接提供推理 API 并在 CPU 上运行内置决策模型；提供 vllm-sr connect 将编码 agent 接入同一网关，Recipe Lab 用于构建路由配方并在分级任务上评估。安装方式为 shell 脚本，另支持 pip/uv。
+vLLM Semantic Router 是面向模型与算力的可编程决策层：为 agent 框架提供单一 API，按策略在多个配置后端（本地、私有、云端）间选择或组合模型，支持设置质量、延迟、成本优先级并约束调用位置。独立模式下 Router 直接提供推理 API，可在 CPU 上运行其内置决策模型；通过 `vllm-sr connect` 将编码 agent 接入同一网关。提供安装脚本与 pip/uv 安装途径，附 Recipe Lab 用于构建路由配方并在评分任务上评估变更。
 
 ## 筛选速览
 
@@ -13,23 +13,24 @@ vLLM Semantic Router 是一个可编程的模型与算力决策层：为 agent h
 | AI 角色 | `ai-ecosystem` | LLM/agent 周边工具 |
 | 许可风险 | `permissive` | Apache-2.0 |
 | 部署形态 | `None` |  |
-| 模型依赖 | — | README 未给出锁定关系 |
+| 模型依赖 | local-ok | 支持本地模型 |
 | 硬件要求 | — | 无带数字的原话,不猜 |
 | 安装摩擦 | `low` | 无编译、无系统依赖或容器化 |
 | 成熟度 | — | 结构信号不足 |
 
 ## 能力要点
 
-- 为 agent harness 提供统一 API，按策略选择或组合多个模型
-- 跨本地、私有与云端后端路由，可约束调用位置
-- 独立模式可直接提供推理 API，内置决策模型可在 CPU 运行
-- 提供 vllm-sr connect 接入编码 agent 与 Recipe Lab 配方评估
+- 单一 API 覆盖多个模型后端，按策略选择或组合模型
+- 独立模式下直接提供推理 API，内置决策模型可在 CPU 运行
+- vllm-sr connect 将编码 agent 接入同一网关
+- Recipe Lab 支持构建路由配方并评估
 
 ## 适用场景
 
-- 让 agent 系统按任务在多个模型间自动路由
-- 按质量、延迟、成本优先级管理模型调用
-- 在边缘、私有云与云端之间控制推理调用位置
+- 让 agent 框架通过一个 API 访问多个模型后端
+- 按质量、延迟、成本优先级在不同模型间路由调用
+- 将模型调用约束在批准的本地/私有/云位置
+- 为自有模型对构建并评估路由配方
 
 ## 场景标签
 
@@ -39,7 +40,7 @@ vLLM Semantic Router 是一个可编程的模型与算力决策层：为 agent h
 
 > L3:  An open, programmable decision layer for models and compute.
 > L30: Give your agent harness one API for many models. vLLM Semantic Router selects or combines models for each call, gui
-> L34: In standalone mode, the Router serves the inference API directly and can run its built-in decision model on a CPU. 
+> L32: Your harness keeps the agent loop, tools, and task state. The Router chooses among configured backends across local
 
 ## 星数曲线
 
@@ -55,4 +56,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-26 · 置信度 high · 依据 README sha `10f382fe28cc` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-30 · 置信度 high · 依据 README sha `bc525e792baf` · [字段定义](../../DATASET.md)*

@@ -2,9 +2,9 @@
 
 ⭐ 380 · TypeScript · MIT · 推送 2026-12-29 · [GitHub](https://github.com/tomehq/tome) · [官网](https://tome.center) · 组织维护
 
-**面向开发者的开源自托管文档站生成平台，写 Markdown 即得文档站点**
+**面向开发者的开源文档平台：写 Markdown 生成文档站点**
 
-开源文档平台：开发者编写 Markdown/MDX，生成静态文档站点，支持免费自托管或部署到 Tome Cloud。功能包括 Shiki 语法高亮、Pagefind/Algolia 搜索、从 OpenAPI 规范自动生成 API 参考页、内容源可从 GitHub/Notion/自定义 API 拉取、多语言与多版本文档、GitHub Actions CI/CD。AI 相关功能为嵌入式 AI 聊天（BYOK，支持 OpenAI 与 Anthropic 密钥）与面向 AI 工具的 MCP server 输出。提供 npx create-tome 脚手架与 tome CLI，配置文件为 tome.config.js/ts。
+面向开发者的开源文档平台：以 Markdown/MDX 编写内容，生成交互式文档站点，可自托管或使用官方云托管。内置 Pagefind/Algolia 搜索、OpenAPI 自动生成 API 参考、TypeDoc 支持、多语言与多版本管理、内容源对接（GitHub/Notion/API）、静态输出可部署至 Vercel/Netlify/S3 等。带完整 CLI、插件系统、CI/CD 工作流与迁移工具。AI 能力为本地开发环境下的文档对话（需用户自备 OpenAI/Anthropic key）与面向 AI 工具的 MCP 服务器输出。
 
 ## 筛选速览
 
@@ -20,25 +20,26 @@
 
 ## 能力要点
 
-- Markdown/MDX 编写，构建为可部署到任意静态托管的文档站
-- 从 OpenAPI 规范自动生成 API 参考页（含交互式 playground）
-- 嵌入式 AI 聊天助手，BYOK 模式支持 OpenAI 与 Anthropic
-- MCP server 输出机器可读内容供 AI 工具使用
+- Markdown/MDX 编写，Shiki 语法高亮与 6 套主题预设
+- OpenAPI 自动生成 API 参考（含交互 playground）与 TypeDoc
+- 本地 Pagefind 或 Algolia DocSearch 搜索
+- MCP server 为 AI 工具提供机器可读输出；AI 聊天仅限本地开发且需自备 OpenAI/Anthropic key
 
 ## 适用场景
 
-- 为软件项目搭建可自托管的 API 文档与用户文档站点
-- 从 GitHub 仓库或 Notion 数据库拉取内容统一生成文档站
-- 在文档站内提供基于自有 API key 的 AI 问答助手
+- 为开源项目或产品搭建自托管文档站
+- 从 OpenAPI 规范自动生成 API 参考文档
+- 管理多语言、多版本文档并自动部署
+- 从 GitBook/Mintlify 一条命令迁移文档
 
 ## 场景标签
 
- · 领域:开发者文档/静态站点生成
+ · 领域:开发者工具/文档
 
 ## 证据(README 行号)
 
 > L6: Tome is an open-source documentation platform for developers. Write Markdown, get a beautiful docs site. Self-host f
-> L39: - **AI chat** — Embedded AI assistant with BYOK (OpenAI + Anthropic)
+> L39: - **AI chat** — Use your own OpenAI or Anthropic key in local development only
 
 ## 星数曲线
 
@@ -54,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-10-21 · 置信度 high · 依据 README sha `452c306a8f2a` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-30 · 置信度 high · 依据 README sha `5fbe8461dec6` · [字段定义](../../DATASET.md)*

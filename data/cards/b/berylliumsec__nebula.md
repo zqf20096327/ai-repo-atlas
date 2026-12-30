@@ -2,9 +2,9 @@
 
 ⭐ 1,201 · Python · BSD-2-Clause · 推送 2026-12-29 · [GitHub](https://github.com/berylliumsec/nebula) · [官网](https://www.berylliumsec.com) · 个人维护
 
-**让 AI agent 在授权范围内做安全研究与渗透测试的 harness**
+**监督式 AI 安全研究 harness：长时程渗透测试任务管理**
 
-Nebula 以 Project 为单位组织安全评估：用户定义范围、审批策略与预算，agent 使用 Kali 容器、浏览器、代理、SSH、notebook 等真实工具完成任务，所有命令产出带 SHA-256 凭据与不可变工件。Butler 组件监督各项目目标，处理卡滞恢复与升级请求；完成需引用证据且禁止自审批。范围判定为确定性策略而非模型决策；报告支持离线确定性 PDF 渲染与签名。安装方式在 README 可见范围之外，仅见源码安装标记。
+面向安全研究的监督式运行环境：为 Codex、Claude、Grok 或自有模型设定需数天完成的目标，由内置监督者 Butler 跟踪目标、修复停滞任务、在需要时上报决策。项目承载范围、工具、证据、发现与报告，完成任务需引用证据并可经独立评审。代理运行于 Kali 容器、本机或 SSH，不内置攻击 playbook，使用常规安全工具与用户自带的 MCP 服务器和方法论。提供 Linux 桌面应用、浏览器与终端客户端。
 
 ## 筛选速览
 
@@ -20,16 +20,16 @@ Nebula 以 Project 为单位组织安全评估：用户定义范围、审批策�
 
 ## 能力要点
 
-- 确定性范围策略：域名/CIDR/端口允许列表、时间窗口、禁止动作不由模型决定
-- 每条命令记录 SHA-256 哈希、镜像摘要、策略版本与退出状态
-- Butler 监督目标进度、自动恢复卡滞并在用量限额时在 Codex/Claude 间切换
-- 证据链工件与带签发记录的确定性离线 PDF 报告
+- Butler 监督者可观察、引导或修复停滞目标（Watch/Act 权限分级）
+- 支持 20+ provider 类型与账号间故障转移、按阶段路由模型
+- 证据引用与独立评审作为完成门槛，报告可签名并导出 PDF
+- Docker 模式下限定容器可访问的域名、网络与端口
 
 ## 适用场景
 
-- 对自有系统做 Web 应用与 API 授权评估
-- 管理多个漏洞赏金项目的范围与证据
-- 长期运行的漏洞研究并沉淀经验记忆
+- 对自有系统运行数天的漏洞研究任务
+- bug bounty 项目中的 web 与 API 评估
+- 需要证据链与签名报告的授权渗透测试
 
 ## 场景标签
 
@@ -37,9 +37,9 @@ Nebula 以 Project 为单位组织安全评估：用户定义范围、审批策�
 
 ## 证据(README 行号)
 
-> L3:  The security research harness that supervises its own agents, proves what they find, and learns from every engageme
-> L26: Each engagement is a **Project**: its scope and rules of engagement, assets, browser sessions, terminals, code, not
-> L71: - **Failover at usage limits.** When Codex or Claude stops at a usage, rate, or credit limit, the chat moves to the
+> L3:  The supervised harness for long-running security research
+> L42: - **Your choice of engine.** Use Codex, Claude, and Grok harnesses with several accounts each, or more than 20 prov
+> L50: - **Real tools.** Agents work in a hardened Kali container, on your host, or over SSH, with notebooks and a code de
 
 ## 星数曲线
 
@@ -55,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-16 · 置信度 mid · 依据 README sha `38ddc90c3388` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-30 · 置信度 high · 依据 README sha `94dd4aaaa390` · [字段定义](../../DATASET.md)*

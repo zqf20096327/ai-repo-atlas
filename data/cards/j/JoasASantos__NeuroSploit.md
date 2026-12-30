@@ -2,15 +2,15 @@
 
 ⭐ 1,711 · Rust · MIT · 推送 2026-12-27 · [GitHub](https://github.com/JoasASantos/NeuroSploit) · [官网](https://neurosploitai.github.io/) · 个人维护
 
-**面向授权安全评估的自主渗透测试框架（Rust CLI）**
+**给安全团队的 Rust 自主渗透测试框架，多模型驱动自动出报告**
 
-以 Rust 编写的自主渗透测试框架：指向目标后自动完成侦察、利用、验证链与报告生成，无需逐步人工驱动。核心机制是多专业 agent 并行执行、对每个发现做线上重放验证（wire-check）、第二模型交叉投票确认；支持黑盒/白盒/灰盒/主机/LLM/移动/容器七种模式，内置 230+ 工具箱与 MCP 运行时配置切换（浏览器、C2、AD、云）。高影响模块默认关闭并由操作员检查点管控，输出含 SARIF、HTML/PDF 报告与攻击图。
+以 Rust 引擎为核心编排器的 CLI 渗透测试框架：指向目标后自动完成侦察、利用、链式攻击、验证并生成报告，规划器调度专家 agent 并行执行，每次发现经线上重放确认并由第二模型交叉投票。支持黑盒/白盒/灰盒/主机/移动/容器等 8 种模式，内置 230+ 工具箱、MCP 配置档、C2 会话复用与操作员检查点门控。安装脚本自动补齐 git、Node.js、nmap 等依赖，提供 Web 控制台与 SARIF/PDF 报告输出。
 
 ## 筛选速览
 
 | 维度 | 判定 | 备注 |
 |---|---|---|
-| AI 角色 | `ai-native` | 本体是模型或模型工具 |
+| AI 角色 | `ai-ecosystem` | LLM/agent 周边工具 |
 | 许可风险 | `permissive` | MIT |
 | 部署形态 | `None` |  |
 | 模型依赖 | local-ok | 支持本地模型 |
@@ -20,27 +20,27 @@
 
 ## 能力要点
 
-- Rust 引擎编排多 agent 并行渗透流程，LLM 仅作为执行端
-- 每个发现经线上重放验证 + 跨模型投票，降低误报
-- 28 个 LLM 提供商支持，含本地运行时与多模型投票
-- 230+ 工具集成与 MCP 配置运行时切换（C2/AD/云/移动）
+- Rust 编排引擎：侦察→选 agent→并行利用→线上重放→跨模型投票→报告
+- 支持 28 个 LLM 提供商，包括 AWS Bedrock 与 ollama/llama.cpp/vllm 本地运行时
+- 8 种测试模式与 MCP 配置档（Web/移动/二进制/C2/Kali 80+ 工具）
+- 高影响操作默认禁用，由操作员检查点门控并记录审计
 
 ## 适用场景
 
-- 对授权目标自动执行侦察到利用的完整安全评估
-- 对代码仓库做白盒 SAST 审查并给出 file:line 证据
+- 对授权目标执行端到端自动化渗透测试并输出报告
+- 对源码仓库做白盒 SAST 审查并给出 file:line 证据
 - 对 AI 应用做越狱与提示注入测试（OWASP LLM Top 10）
-- 输出 SARIF/HTML/PDF 报告用于 CI 与合规留档
+- 红队授权场景下复用 C2 会话与内网横向链路
 
 ## 场景标签
 
-`多智能体` `网络安全` · 领域:Agent 开发
+`网络安全` `代码审查` · 领域:编码与开发
 
 ## 证据(README 行号)
 
-> L5: **Autonomous penetration-testing harness — Rust, multi-model, CLI-first.**
-> L22: Point it at a target. It runs the security assessment autonomously and hands you a report — recon, exploitation, ch
+> L24: **The harness is the pentester, not the model.** A Rust engine runs the methodology: picks specialist agents for wh
 > L146: 28 LLM providers supported — API key, local subscription, or AWS Bedrock:
+> L95: - **Toolbox (230+ tools):** nmap, rustscan, httpx, nuclei, ffuf, netexec, impacket, bloodhound, trivy, apktool, ghi
 
 ## 星数曲线
 
@@ -56,4 +56,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-18 · 置信度 high · 依据 README sha `dee566a3eb5e` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-30 · 置信度 high · 依据 README sha `3677a2108d88` · [字段定义](../../DATASET.md)*

@@ -2,9 +2,9 @@
 
 ⭐ 355 · Python · MIT · 推送 2026-12-29 · [GitHub](https://github.com/mvalentsev/awesome-free-ai-coding) · [官网](https://mvalentsev.github.io/awesome-free-ai-coding/) · 个人维护
 
-**免费 LLM API 与编程 Agent 清单：每周两次探测校验可用性**
+**免费 LLM API 与编程 agent 清单：每周两次探测验证可用性**
 
-以清单形式聚合 135 条免费额度供给、148 个免费模型与无卡试用条目，按 Coding agents & CLIs、LLM APIs、Trials 等类别组织；每条记录通过自动探测流水线每周两次对照厂商 API 或定价页校验，失效条目移入 Archive 并链接证据；条目标注是否需要信用卡、数据是否用于训练、OpenAI 兼容性，并提供按需选型分组（一键多模型、免账号等）与客户端接入的 base URL/配置说明。面向寻找免费编程模型通道的开发者。
+以 awesome 清单形式维护的免费 AI 编程资源目录：收录 139 个有效优惠（133 个无需信用卡）、141 个免费模型，其中 96 个兼容 OpenAI API。每条记录每周由自动化探针对照供应商 API 或定价页验证两次，过期优惠移入 Archive 并保留证据链接。条目按编程 agent/CLI、API 接入、试用等类别组织，标注是否需要信用卡、数据是否用于训练，并附 Artificial Analysis 指数评分对比与客户端接入配置。
 
 ## 筛选速览
 
@@ -20,16 +20,16 @@
 
 ## 能力要点
 
-- 135 条 live 供给，其中 130 条无需信用卡，92 条 OpenAI 兼容
-- 每条记录每周两次自动探测校验，verified 日期链接证据页
-- 按 Coding agents & CLIs / LLM APIs / Trials 等类别组织条目
-- 附带 Artificial Analysis 指数对比图表与模型索引
+- 139 条免费优惠每条每周探测验证两次，验证日期链接到证据
+- 141 个免费模型按指数评分排序，标注各免费获取渠道
+- 96 个 OpenAI 兼容端点，附 base URL、key 与客户端配置
+- 条目标注是否需信用卡、数据训练用途与临时状态
 
 ## 适用场景
 
-- 寻找无需信用卡即可使用的免费编码模型通道
-- 为自己的 Agent/CLI 客户端挑选免费 base URL 与配置
-- 跟踪免费额度假期的失效与归档状态
+- 为零预算查找可用的免费编程 agent 与模型 API
+- 为 Claude Code 或 Codex CLI 配置免费路由与 profile
+- 核查某个免费优惠是否仍然有效及其使用限制
 
 ## 场景标签
 
@@ -37,9 +37,9 @@
 
 ## 证据(README 行号)
 
-> L1: awesome-free-ai-coding — 135 live offers, 130 need no card, 148 free models, 92 OpenAI-compatible; every offer probe
+> L1: awesome-free-ai-coding — 139 live offers, 133 need no card, 141 free models, 96 OpenAI-compatible; every offer probe
+> L9: > Verified dates cover the offer. A listed model can still fail in your client. Live probes check every row against 
 > L66: ## 📋 The list
-> L70: ### 🤖 Coding agents & CLIs
 
 ## 星数曲线
 
@@ -55,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-28 · 置信度 mid · 依据 README sha `0a9dceacb486` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-30 · 置信度 mid · 依据 README sha `ecc675d36333` · [字段定义](../../DATASET.md)*

@@ -2,9 +2,9 @@
 
 ⭐ 3,323 · Jupyter Notebook · 推送 2026-12-29 · [GitHub](https://github.com/datawhalechina/diy-llm) · [官网](https://datawhalechina.github.io/diy-llm/) · 组织维护 · 中文 README
 
-**中文学习者从零构建 LLM 的开源课程：16 章讲义加 6 项作业**
+**中文学习者从零掌握 LLM 全栈构建的教程与代码作业集**
 
-Datawhale 社区基于 Stanford CS336 重新组织的中文 LLM 学习课程，含 16 章正文与 6 个渐进式代码作业，覆盖分词器、模型架构、MoE、GPU 编程与分布式训练、Scaling Laws、推理、数据工程、评估、SFT/DPO/RLHF/GRPO 对齐与多模态。与原版相比按工程流程重排章节，补齐数学/PyTorch/GPU 前置知识，加入 Qwen、DeepSeek 等国产模型案例与 C-EVAL 评测，提供 CPU/Mac 调试方案与可离线阅读的 PDF 讲义。完整训练需 GPU，理论部分可在 CPU 学习。
+基于 Stanford CS336 的社区中文版学习项目，包含 16 章正文与 6 个可运行代码作业，覆盖分词器、模型架构、MoE、GPU 编程、分布式训练、Scaling Laws、推理、数据工程、对齐与评估。按构建 LLM 的工程流程重排知识体系，补齐数学、PyTorch、GPU 等前置知识，加入 Qwen、DeepSeek 等国产模型案例与 C-EVAL 中文基准；提供在线阅读、PDF 讲义与 B 站视频，作业支持 CPU/Mac 调试。
 
 ## 筛选速览
 
@@ -20,27 +20,27 @@ Datawhale 社区基于 Stanford CS336 重新组织的中文 LLM 学习课程，�
 
 ## 能力要点
 
-- 16 章正文 + 6 个渐进式代码作业，覆盖 LLM 构建全链路
-- 作业提供可运行实现，含 CPU 调试与 MacBook MPS 适配
-- 补充 Qwen、DeepSeek、DeepSeekMoE、R1/GRPO 等国产模型案例
-- 提供中文 PDF 讲义、在线阅读与配套视频
+- 16 章正文 + 6 个渐进式代码作业，覆盖 LLM 全栈链路
+- 中文本土化改写：补前置知识、国产模型案例、C-EVAL 评测
+- 作业含 BPE 分词器、Triton FlashAttention-2、GRPO 对齐等实现
+- 提供在线阅读、PDF 讲义与配套视频三种学习形式
 
 ## 适用场景
 
-- 跟着作业从零实现 tokenizer、模型架构与训练循环
-- 学习 CUDA/Triton 与分布式训练的系统优化
-- 搭建数据清洗、SFT 与 GRPO 对齐的完整流水线
-- 用 lm-evaluation-harness 与 C-EVAL 做模型评测
+- 跟着 6 个作业从零实现并训练一个语言模型
+- 系统学习分布式训练与 GPU 高性能编程
+- 用中文资料理解 SFT、DPO、GRPO 等对齐训练路径
+- 为模型评估寻找中文基准与评测工具的使用示例
 
 ## 场景标签
 
-`教程课程` `强化学习` · 领域:学习与行业
+`教程课程` · 领域:学习与行业
 
 ## 证据(README 行号)
 
 > L18:  从分词器、数据与训练，到系统优化、推理、对齐、评估与多模态，把构建 LLM 的整条链路连成一套知识体系。
 > L28: 目前课程包含 **16 章正文 + 6 个配套作业**，由 3 位项目负责人统筹、多位社区贡献者参与，并持续接受勘误与修订（名单见下方「贡献者」）。
-> L114: 2️⃣ 实践练习 → 完成 `coursework/` 目录下的 6 个作业
+> L63: - **一个从零实现的语言模型，以及它的架构变体**：手写 BPE 分词器，实现 RoPE、RMSNorm、SwiGLU、AdamW 与训练循环；也能把 FFN 换成 Top-K 路由的 MoE，说清负载均衡与 DeepSeekM
 
 ## 星数曲线
 
@@ -56,4 +56,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-16 · 置信度 high · 依据 README sha `3e6273bd1d24` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-30 · 置信度 high · 依据 README sha `84819a2827e4` · [字段定义](../../DATASET.md)*

@@ -1,36 +1,36 @@
 # dorylab/dory
 
-⭐ 503 · TypeScript · Apache-2.0 · 推送 2026-12-29 · [GitHub](https://github.com/dorylab/dory) · [官网](https://getdory.dev) · 组织维护
+⭐ 503 · TypeScript · Apache-2.0 · 推送 2026-12-29 · [GitHub](https://github.com/dorylab/dory) · [官网](https://getdory.dev) · 组织维护 · 中文 README
 
-**人与 AI agent 协作的数据分析工作区（SQL 客户端 + 报告生成）**
+**面向开发者的数据工作区：SQL 客户端与 AI 代理协作**
 
-Dory 是一个数据工作区：作为 SQL 客户端提供多标签查询编辑器、数据库对象浏览、模式关系图、结果图表化与导出；对 ClickHouse 另提供慢查询/延迟/吞吐监控与用户权限管理。其 Work 模块让用户向 AI agent 提问，agent 依据项目知识库中的指标定义生成带图表的报告，报告可回退到 SQL 工作区继续分析。通过 MCP 服务器把已有数据库连接暴露给 Codex CLI、Claude Code 等外部 agent（只读 SQL）。支持 Homebrew/安装包/AppImage/.deb 桌面安装与 Docker Compose 自托管，Apache-2.0 许可。
+Dory 是一个数据分析工作区，提供数据库浏览器、多标签 SQL 编辑器、结果图表导出与 schema 图；对 ClickHouse 另有慢查询监控和用户/权限管理。Work 区可让 AI 代理基于项目知识库中的指标定义生成报告图表，代理可在 SQL 工作区留下查询供人接手。桌面端支持 Homebrew、安装包与 AppImage/.deb 安装，另有 Docker Compose 自托管部署，通过 DORY_AI_PROVIDER 选择模型服务商，并提供 MCP 接口供 Codex CLI、Claude Code 等外部代理只读访问数据库连接。
 
 ## 筛选速览
 
 | 维度 | 判定 | 备注 |
 |---|---|---|
-| AI 角色 | `ai-native` | 本体是模型或模型工具 |
+| AI 角色 | `ai-enhanced` | 去掉 AI 部分产品仍成立 |
 | 许可风险 | `permissive` | Apache-2.0 |
 | 部署形态 | `self-host` | docker 或自建部署 |
-| 模型依赖 | — | README 未给出锁定关系 |
+| 模型依赖 | locked-api |  |
 | 硬件要求 | — | 无带数字的原话,不猜 |
 | 安装摩擦 | `low` | 无编译、无系统依赖或容器化 |
 | 成熟度 | — | 结构信号不足 |
 
 ## 能力要点
 
-- 多标签 SQL 编辑器、模式关系图（PNG/SVG 导出）与执行历史
-- AI agent 基于团队知识库的指标定义生成图表报告，可在报告与 Work 之间往返分析
-- 内置 MCP 服务器，Codex CLI / Claude Code 等客户端可复用 Dory 数据库连接并执行只读 SQL
-- ClickHouse 深度集成：慢查询、错误、延迟、吞吐监控与用户/角色管理
+- 多标签 SQL 编辑器、schema 图与结果图表导出
+- ClickHouse 深度集成：慢查询监控、用户/角色/集群权限管理
+- 代理基于项目知识库中的指标定义生成报告
+- MCP 接口让 Codex CLI/Claude Code 复用已配置的数据库连接（只读 SQL）
 
 ## 适用场景
 
-- 日常查询与浏览 ClickHouse/MySQL/PostgreSQL 等数据库
-- 让 AI agent 按团队口径生成数据分析报告并继续追问
-- 把本地数据库连接以 MCP 方式开放给外部编码 agent
-- Docker Compose 自托管并按团队选择模型服务商
+- 日常浏览数据库、写查询、出图表
+- 让 AI 代理按团队指标口径出分析报告，再手动核对调整 SQL
+- 把已有数据库连接开放给本地 CLI 代理做只读探索
+- Docker Compose 自托管部署数据工作区
 
 ## 场景标签
 
@@ -38,9 +38,9 @@ Dory 是一个数据工作区：作为 SQL 客户端提供多标签查询编辑�
 
 ## 证据(README 行号)
 
-> L5:  A data analysis workspace where people and AI agents work together
 > L12: Use Dory as your everyday SQL client to explore databases, run queries, and chart the results. In Work, you can als
 > L104: Codex CLI, Claude Code, and other MCP clients can use the database connections you’ve already set up in Dory. An a
+> L152: Use `DORY_AI_PROVIDER` to select OpenAI, Anthropic, Google Gemini, Qwen, xAI, or an OpenAI-compatible service. See
 
 ## 星数曲线
 
@@ -56,4 +56,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-26 · 置信度 low · 依据 README sha `5a9406182379` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-30 · 置信度 low · 依据 README sha `5758555bd3e6` · [字段定义](../../DATASET.md)*

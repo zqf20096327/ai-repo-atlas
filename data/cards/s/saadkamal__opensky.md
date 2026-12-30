@@ -2,9 +2,9 @@
 
 ⭐ 9,701 · JavaScript · MIT · 推送 2026-12-29 · [GitHub](https://github.com/saadkamal/opensky) · [官网](https://saadkamal.github.io/opensky/) · 个人维护
 
-**开源桌面 AI 代理：语音/文本控制 Mac、Windows、Linux 桌面**
+**语音/文本控制桌面操作的跨平台开源 AI 桌面代理**
 
-跨 macOS、Windows 与 Linux 的开源 AI 桌面代理，用户通过语音或文本指示其打开应用、指向按钮、点击、滚动与输入。接入方式包括 ChatGPT 账号登录、OpenAI/Google/OpenRouter 等多家 API key，或本地运行（内置 1.9 GB 本地模型下载，语音默认本地转写），也可连接 Ollama、LM Studio、vLLM 等自建服务器。执行发送、购买、删除等操作前需用户批准；支持编号选控、可保存的本地命令工作流。MIT 许可，提供各平台安装包与源码构建，内置自动更新。
+基于 Electron 的 AI 桌面代理，覆盖 macOS、Windows 和 Linux。用户通过语音或文本指示其打开应用、指向按钮、点击、滚动和输入。模型接入方式四种：登录 ChatGPT 账号、使用自有 API key（OpenAI、Google、OpenRouter、DeepSeek 等）、本地私有模型（1.9 GB 下载，Mac/Windows）、或连接自建服务器（Ollama、LM Studio、vLLM 等兼容 OpenAI API 的端点）。默认本地语音转文字；发送、购买、删除等操作前需用户确认；支持按编号选控件、保存重复工作流、开机自启与后台自动更新。
 
 ## 筛选速览
 
@@ -20,25 +20,26 @@
 
 ## 能力要点
 
-- 语音或文本控制桌面：打开应用、指向按钮、点击、滚动与输入
-- 四种模型接入：ChatGPT 登录、本地私有模型、API key、自建 OpenAI 兼容服务器
-- 本地语音识别默认开启，本地命中控件时可无需发送截图
-- 发送/购买/删除等敏感操作前显示具体动作并请求批准
+- 语音或文本控制桌面：打开应用、指向按钮、点击、滚动、输入
+- 四种模型接入：ChatGPT 登录、自有 API key、本地私有模型、自建服务器
+- 本地语音识别默认开启，发送/购买/删除等动作前请求确认
+- 支持保存工作流重复执行、按编号选择控件、74 种语言文档
 
 ## 适用场景
 
-- 不动手用语音完成购物页面查找与操作
-- 无账号或 API key 也能用本地命令控制电脑
-- 需要数据不出本机的私有桌面自动化
-- 用编号标记精确点击小按钮或填写网页表单
+- 不碰鼠标键盘，用语音操作桌面应用完成购物比价
+- 完全离线环境用本地模型控制电脑，数据不出本机
+- 把每天重复的页面搜索步骤存成工作流一键执行
+- Linux（Hyprland/GNOME/niri/Sway）桌面上的语音控制代理
 
 ## 场景标签
 
-`GUI 自动化` · 领域:效率与自动化
+`GUI 自动化` `AI 助手` · 领域:效率与自动化
 
 ## 证据(README 行号)
 
 > L5: **Opensky is a free AI desktop agent for macOS, Windows and Linux.** Tell it what to do by voice or text. It can ope
+> L64: |**Use ChatGPT**|Sign in with the account you have. Requests count toward your plan. Best for most people.|
 > L67: |**Connect your own server**|Enter the address of Ollama, MonstarX Studio, LM Studio, vLLM, Azure OpenAI or anythin
 
 ## 星数曲线
@@ -55,4 +56,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-27 · 置信度 high · 依据 README sha `6c7c969e1062` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-30 · 置信度 high · 依据 README sha `bb9f12fb08a7` · [字段定义](../../DATASET.md)*

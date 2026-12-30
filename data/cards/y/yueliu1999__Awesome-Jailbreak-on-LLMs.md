@@ -1,10 +1,10 @@
 # yueliu1999/Awesome-Jailbreak-on-LLMs
 
-⭐ 2,111 · MIT · 推送 2026-12-28 · [GitHub](https://github.com/yueliu1999/Awesome-Jailbreak-on-LLMs) · 个人维护
+⭐ 2,111 · MIT · 推送 2026-12-28 · [GitHub](https://github.com/yueliu1999/Awesome-Jailbreak-on-LLMs) · 组织维护
 
-**面向安全研究者的 LLM 越狱方法论文集清单**
+**面向安全研究者的大模型越狱方法论文与资源清单**
 
-按论文形式整理 LLM 越狱方法的文献清单，收录条目附带论文与代码链接，并包含数据集、评测与分析内容；条目按攻击对象与方式分类组织，如对大型推理模型的攻击、黑盒攻击等小节，标注发表时间与会议（ICLR、NeurIPS、ACL、ICML 等）。维护者来自新加坡国立大学，接受 PR 与 issue 补充条目，并附引用文献。清单为纯文献整理，不含本产品的安装或运行说明。
+按论文集形式组织的 LLM 越狱研究聚合仓库，收录越狱攻击方法的论文、代码、数据集、评测与分析链接，按攻击对象（大型推理模型）与攻击方式（黑盒攻击等）分类，表格形式标注发表时间、venue 与论文/代码链接。维护者来自新加坡国立大学，接受 PR 与 issue 补充，并要求引用其关联的防护模型论文。
 
 ## 筛选速览
 
@@ -20,25 +20,24 @@
 
 ## 能力要点
 
-- 收录 2024-2026 年 LLM/VLM 越狱攻击论文及对应代码链接
-- 按攻击类型分类：推理模型攻击、黑盒攻击等小节
-- 条目标注发表会议与时间，附引用文献
+- 收录越狱攻击论文、代码、数据集、评测与分析链接
+- 按攻击对象与攻击类型（LRM/黑盒等）分类组织
+- 持续更新，接受社区 PR 与 issue 补充
 
 ## 适用场景
 
-- 查找某个越狱攻击方法的原始论文与代码
-- 调研 LLM 安全对齐领域的研究进展
-- 构建安全评测时参考已有攻击数据集
+- 调研 LLM 安全与越狱攻击的最新研究进展
+- 为安全评测查找可复用的攻击方法代码与数据集
+- 撰写安全相关论文时追踪相关工作
 
 ## 场景标签
 
-`模型评测` `网络安全` `科研工具` `精选清单` · 领域:评测与运维
+`精选清单` `网络安全` · 领域:学习与行业
 
 ## 证据(README 行号)
 
 > L3: Awesome-Jailbreak-on-LLMs is a collection of state-of-the-art, novel, exciting jailbreak methods on LLMs. It contain
 > L20: ## Papers
-> L25: |Time|Title|Venue|Paper|Code|
 
 ## 星数曲线
 
@@ -54,4 +53,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-24 · 置信度 high · 依据 README sha `3b72196ce58e` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-30 · 置信度 high · 依据 README sha `a7531cc146ae` · [字段定义](../../DATASET.md)*

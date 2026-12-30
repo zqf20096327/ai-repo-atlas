@@ -1,10 +1,10 @@
 # samugit83/redamon
 
-⭐ 3,999 · Python · MIT · 推送 2026-12-29 · [GitHub](https://github.com/samugit83/redamon) · [官网](https://www.redamon.org) · 组织维护
+⭐ 3,999 · Python · MIT · 推送 2026-12-29 · [GitHub](https://github.com/samugit83/redamon) · [官网](https://www.redamon.org) · 个人维护
 
-**自托管 AI 渗透测试平台：图化攻击面、代理利用、PR 修复**
+**自托管 AI 渗透测试平台：图谱化攻击面并自主利用，修复以 PR 交付**
 
-RedAmon 是面向授权安全测试的自托管平台，支持多用户/多租户、基于角色的访问控制、RoE 强制与只追加审计日志。工作流为：并行侦察工具将攻击面（子域、端口、端点、参数）合并进 Neo4j 知识图谱，AI 代理在 Kali 沙箱内验证 CVE 可利用性并测试横向移动路径，人在审批门控制下执行；随后 CypherFix 代理对发现去重排序，CodeFix 代理克隆仓库并开出 GitHub 修复 PR。支持本地模型部署，通过 Docker Compose 一键部署，含内存门控检查与 OpenVAS 可选全栈。
+RedAmon 是自托管、多租户的 AI 驱动渗透测试平台，面向安全团队对其自有基础设施开展授权测试。机制上：并行侦察工具将子域名、端口、端点等攻击面汇入 Neo4j 知识图谱，自主 agent 在 Kali 沙箱内验证 CVE 可利用性与横向移动路径，人工审批门控每一步；CypherFix 对发现做分诊去重后由 CodeFix agent 修复代码并开 GitHub PR。本地模型可在数据不出环境时使用；RBAC、RoE 强制与只追加审计日志由平台提供。部署依赖 Docker，含内存门控检查。
 
 ## 筛选速览
 
@@ -20,17 +20,17 @@ RedAmon 是面向授权安全测试的自托管平台，支持多用户/多租�
 
 ## 能力要点
 
-- 并行侦察管道将攻击面实时合并为 Neo4j 知识图谱，可自然语言查询
-- AI 代理在 Kali 沙箱内执行利用，全程经人工审批门
-- CypherFix/CodeFix 代理对发现分级并开出 GitHub 修复 PR
-- 多用户多租户、RBAC、RoE 强制与只追加审计日志；支持本地模型
+- 并行侦察管线将攻击面合并为 Neo4j 知识图谱，支持自然语言查询
+- agent 在 Kali 沙箱内自主利用，经人工审批门控推进
+- CypherFix 分诊去重发现，CodeFix agent 以 GitHub PR 交付修复
+- 支持本地模型，提供 RBAC、RoE 强制与只追加审计日志
 
 ## 适用场景
 
-- 对自己拥有或书面授权的基础设施运行黑盒/白盒渗透评估
-- 将侦察发现整理为可查询的攻击面知识图谱
-- 自动生成漏洞修复 PR 供团队评审合并
-- 数据不出内网时用本地模型运行安全评估
+- 对自己拥有或获书面授权的基础设施开展黑盒/白盒渗透评估
+- 将侦察发现沉淀为知识图谱并自然语言查询攻击面
+- 让修复以可审查的 GitHub PR 形式交付给开发团队
+- 数据敏感环境下用本地模型驱动测试流程
 
 ## 场景标签
 
@@ -40,7 +40,7 @@ RedAmon 是面向授权安全测试的自托管平台，支持多用户/多租�
 
 > L7:  RedAmon is a next-generation, enterprise-grade platform for AI-driven penetration testing, at the forefront of agen
 > L64: RedAmon doesn't stop at finding vulnerabilities, it fixes them. The pipeline starts with a 6-phase reconnaissance e
-> L38: > 🏆 **Flagship result:** RedAmon solves **101 / 104 (97.1%)** of the XBOW web-security benchmark **fully black-box*
+> L98: - Docker Engine 28.0.0 or newer & Docker Compose v2+ (check with `docker version --format '{{.Server.Version}}'`)
 
 ## 星数曲线
 
@@ -56,4 +56,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-19 · 置信度 mid · 依据 README sha `ebce0de64342` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-30 · 置信度 low · 依据 README sha `4152c9c9b8e6` · [字段定义](../../DATASET.md)*

@@ -2,9 +2,9 @@
 
 ⭐ 5,554 · TypeScript · AGPL-3.0 · 推送 2026-12-29 · [GitHub](https://github.com/qixing-jk/all-api-hub) · [官网](https://all-api-hub.qixing1217.top/) · 个人维护 · 中文 README
 
-**AI 中转站多账号管理浏览器扩展：余额、签到、密钥一站式**
+**浏览器扩展：一站式管理 AI 中转站账号的余额、签到与密钥**
 
-面向 New API 兼容中转站用户的浏览器扩展（Chrome/Edge/Firefox 商店上架），提供多账号余额/用量看板、跨站模型价格对比、多站自动签到、API 密钥的搜索/创建/编辑与一键导出到 CC Switch、Cherry Studio、Claude Code Router 等客户端；支持 API 连通性与密钥有效性检测、模型能力测试（工具调用、结构化输出、图像视频生成）以及 OmniRoute、CLIProxyAPI、New API 等自建网关的渠道与模型同步管理。数据默认本地存储，可经 WebDAV 或 GitHub Gist 加密云同步。
+面向使用 New API 兼容中转站的用户，提供浏览器扩展形态的账号聚合管理：统一查看多站余额与用量、跨站价格对比、自动签到、密钥创建/搜索/一键导出到客户端工具、API 可用性测试与模型能力评估（工具调用、结构化输出、长文检索等）。另含自托管网关（New API、CLIProxyAPI 等）的渠道与模型同步管理。数据默认本地存储，支持 WebDAV/Gist 加密云同步。
 
 ## 筛选速览
 
@@ -20,27 +20,27 @@
 
 ## 能力要点
 
-- 统一看板查看多站余额、用量与账号状态
-- 多站自动签到（定时或一键），附结果通知
-- 跨站同模型价格对比与用量成本估算
-- 自建 AI 网关的渠道创建、迁移与模型同步/重定向
+- 多站余额/用量/趋势统一看板，无需逐站登录
+- 跨站模型价格换算对比与定时自动签到
+- API 设置一键导出到 CC Switch、Cherry Studio、Claude Code Router
+- 支持管理 OmniRoute/CLIProxyAPI/New API 等自托管网关的渠道与模型重定向
 
 ## 适用场景
 
 - 同时持有多个中转站账号时统一查看余额与用量
-- 定时自动领取多站每日签到奖励
-- 配置客户端前批量测试 API 可用性与模型能力
-- 管理自建 New API/CLIProxyAPI 网关的渠道与模型列表
+- 自动完成各站每日签到领取奖励
+- 配置客户端前批量测试 API 可用性与模型真实性
+- 集中管理自建 AI 网关的渠道与上游模型映射
 
 ## 场景标签
 
-`模型网关` · 领域:Agent 开发
+`工作流自动化` `模型网关` · 领域:Agent 开发
 
 ## 证据(README 行号)
 
 > L5: **One-stop management for New API-compatible relay accounts: balances, usage, model prices, check-ins, API credentia
-> L50: **All API Hub is your AI asset manager**: add your site URLs and let the extension handle the rest.
 > L84: - **Manage Popular AI Gateways in One Place**: Manage channels and providers for gateways such as OmniRoute, CLIPro
+> L93: ## 🚀 Quick Installation
 
 ## 星数曲线
 
@@ -56,4 +56,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-27 · 置信度 high · 依据 README sha `6f3ead5ed8b6` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-30 · 置信度 high · 依据 README sha `ef81cffe0c1c` · [字段定义](../../DATASET.md)*

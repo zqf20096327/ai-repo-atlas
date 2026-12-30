@@ -2,9 +2,9 @@
 
 ⭐ 691 · Python · MIT · 推送 2026-12-29 · [GitHub](https://github.com/ryanfrigo/kalshi-ai-trading-bot) · 个人维护
 
-**面向预测市场交易者的 Kalshi 交易机器人与策略构建工具包**
+**给预测市场交易者的 Kalshi 交易机器人与风控工具箱**
 
-提供 Kalshi 预测市场的 Python 交易工具集：REST 与 WebSocket 客户端、风险调控器（日损失与回撤上限、手动停机文件）、带护栏的下单封装、纸面交易（SQLite 记录并按真实结算）、边际度量（Brier 分数、对数损失、校准）与 CLI。附带的机器人包含 LLM 方向性策略、NO 侧纯数学策略与做市策略；MCP 服务器向 Claude 等 MCP 客户端暴露 11 个工具，其中交易类工具默认 dry-run 需确认。README 声明 AI 为可选。macOS/Linux 提供一键安装脚本，Windows 需 WSL、Railway 或 git checkout。
+面向 Kalshi 预测市场的 Python 交易机器人与构建工具集：提供 REST/WebSocket 客户端、风险治理器（日亏/回撤上限、手动停机文件）、带守卫的下单接口、SQLite 纸面交易、Brier/校准等优势测量，以及 CLI 与 MCP 服务器（11 个工具）。内置策略含数学规则型与 LLM 方向型两种，README 明确 AI 为可选项，所有可下单命令默认 dry run，需传 --live 才实际执行。
 
 ## 筛选速览
 
@@ -20,17 +20,16 @@
 
 ## 能力要点
 
-- 风险调控器：默认日损失 5%、回撤 15% 上限，手动停机文件可全局阻断
-- 纸面交易与边际度量：结算后用 Brier 分数、对数损失、校准评估策略
-- MCP 服务器暴露 11 个工具，交易工具默认 dry-run 需 confirm
-- demo 模式无需账号、密钥或安装依赖即可运行
+- 风险治理器：日亏 5%/回撤 15% 上限与手动停机文件
+- MCP 服务器向 Claude 等 MCP 客户端暴露 11 个工具，交易类默认 dry run
+- Edge 测量：Brier 分数、log loss、对盘口优势与校准
+- 纸面交易：信号写入 SQLite 并对真实结果结算
 
 ## 适用场景
 
-- 在真实下单前用纸面交易与回测检验自己的预测市场策略
-- 为 Kalshi 账户设置日损失与回撤护栏后再接入自动交易
-- 通过 MCP 客户端以代理方式执行扫描、研究与下单流程
-- 用 Brier 分数与校准分析衡量自己的概率预测质量
+- 在 Kalshi 上以预设风控规则进行纸面或实盘交易
+- 用历史结算记录测量自己策略的预测优势
+- 通过 MCP 让 Claude 按流程执行扫描、研究与下单
 
 ## 场景标签
 
@@ -39,8 +38,8 @@
 ## 证据(README 行号)
 
 > L7: Build a Kalshi strategy in Python. Compare it with a baseline, inspect fills and fees, then paper trade it. AI is op
-> L58: |MCP server|11 tools for Claude or any MCP client; the 2 that trade are dry-run until confirmed|`kalshi_toolbox/mcp
-> L60: |Shipped bot|LLM directional, NO-side "safe compounder", market making|`kalshi_toolbox/strategies/`, `kalshi_toolbo
+> L60: |Shipped bot|LLM directional, NO-side "safe compounder". Market making is disabled and places no quotes.|`kalshi_to
+> L170: The MCP server exposes the same tools to Claude Desktop, Claude Code or any other MCP client. It runs on your mach
 
 ## 星数曲线
 
@@ -56,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-22 · 置信度 mid · 依据 README sha `29914bf70de0` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-30 · 置信度 mid · 依据 README sha `53e28fed4026` · [字段定义](../../DATASET.md)*

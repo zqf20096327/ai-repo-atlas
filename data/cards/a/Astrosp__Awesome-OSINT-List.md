@@ -2,9 +2,9 @@
 
 ⭐ 4,839 · Shell · GPL-3.0 · 推送 2026-12-28 · [GitHub](https://github.com/Astrosp/Awesome-OSINT-List) · [官网](https://astrosp.github.io/osint-web/) · 个人维护
 
-**面向安全研究者的 OSINT 工具策展清单**
+**面向安全研究者的 OSINT 工具与资源清单**
 
-单文件维护的 OSINT 资源汇总，按 13 个类别组织：数据泄露与威胁情报、侦察与网络扫描、人物身份关联、社媒与地理定位、漏洞赏金与进攻性安全等，并单列 AI 章节，覆盖 AI 助手、AI 搜索引擎、OSINT/威胁情报 AI 工具与 LLM 安全测试工具（Garak、PyRIT、LLM Guard 等）。清单本身不含代码与安装说明，仅收录外部工具的链接与一句话简介，附 WebVetted、Zapply 赞助内容。
+单文件维护的 OSINT 资源策展清单，收录数据泄露查询、侦察扫描、身份溯源、社媒调查、地理定位、企业加密货币调查、漏洞赏金与 LLM 安全等分类的外部工具与平台链接，供渗透测试、反查与威胁情报场景检索使用。含一个独立 AI 章节罗列 AI 助手、AI 搜索引擎、AI 检测与 LLM 安全测试工具。本身不提供可安装软件或代码，页面含赞助商 WebVetted 的入口。
 
 ## 筛选速览
 
@@ -20,15 +20,15 @@
 
 ## 能力要点
 
-- 13 个类别组织的 OSINT 工具与资源清单
-- LLM 安全章节收录漏洞扫描、越狱测试、对抗样本库等工具
-- 单文件形态，仅提供链接与简介，不含代码
+- 13 个主题分类的单文件 OSINT 工具清单
+- 含 LLM 漏洞测试、对抗样本、模型隐私审计等 AI 安全工具条目
+- 覆盖泄露库查询、用户名枚举、社媒与地理定位等多类资源
 
 ## 适用场景
 
-- 为渗透测试与漏洞赏金项目查找侦察工具
-- 调查泄露数据库与凭证暴露情况
-- 查找 LLM 安全与红队测试工具
+- 查找某个邮箱或域名是否出现在已知泄露库
+- 为红队与渗透测试收集侦察类工具
+- 检索 LLM 安全测试与 prompt 注入相关工具
 
 ## 场景标签
 
@@ -37,8 +37,8 @@
 ## 证据(README 行号)
 
 > L3: A curated list of OSINT tools and resources for penetration testing, reverse searching, red team operations, informa
-> L35: #### 1. Artificial Intelligence (AI)
-> L121: ## AI
+> L100: ## AI
+> L14: #### 1. Artificial Intelligence (AI)
 
 ## 星数曲线
 
@@ -54,4 +54,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-24 · 置信度 high · 依据 README sha `3f9261fe7061` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-30 · 置信度 high · 依据 README sha `1b63dfb8b53a` · [字段定义](../../DATASET.md)*

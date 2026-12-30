@@ -1,10 +1,10 @@
 # lidge-jun/opencodex
 
-⭐ 19,253 · TypeScript · MIT · 推送 2026-12-29 · [GitHub](https://github.com/lidge-jun/opencodex) · [官网](https://opencodex.me/) · 个人维护 · 中文 README
+⭐ 19,253 · TypeScript · MIT · 推送 2026-12-29 · [GitHub](https://github.com/lidge-jun/opencodex) · [官网](https://opencodex.me/) · 个人维护
 
-**本地网关代理：让编码工具使用任意 LLM 提供商**
+**本地网关：让 Codex/Claude Code 等工具使用任意 LLM 提供方**
 
-opencodex 是一个本地网关，介于编码工具（Codex、Claude Code、Claude Desktop、Grok Build 等）与模型提供商之间；接受 Responses、Chat Completions 与 Anthropic Messages API 并翻译为提供商协议，支持流式、工具调用、推理与图像。内置 40+ 提供商配置，提供 Web 仪表盘（localhost:10100）、provider/model 路由、Combo 故障转移/加权轮询、子代理路由、OAuth 免 API key 登录。npm 安装（Node 18+，Bun 运行时捆绑），另有 macOS/Windows/Linux 桌面包。
+运行在本地（默认 localhost:10100）的轻量网关与 Web 控制台，接受 Responses、Chat Completions、Anthropic Messages 三种 API，将请求转换为各提供方的协议，并在支持范围内传递流式、工具调用、推理与图像。内置 40+ 提供方，支持 provider/model 路由语法、多提供方故障转移/加权轮询的 Combo、子代理模型选择、xAI/Anthropic/Kimi 的 OAuth 登录，以及 Web 搜索与视觉 sidecar。CLI 需 Node 18+，桌面应用无需 Node/Bun；`ocx stop` 可恢复原始配置。
 
 ## 筛选速览
 
@@ -27,26 +27,25 @@ opencodex 是一个本地网关，介于编码工具（Codex、Claude Code、Cla
 
 ## 能力要点
 
-- 接受三种 API 协议并翻译为各提供商的协议格式
-- 40+ 内置提供商及任意 OpenAI 兼容端点
+- 内置 40+ 提供方及任意 OpenAI 兼容端点接入
 - provider/model 路由语法与 Combo 故障转移/加权轮询
-- Web 仪表盘实时请求日志与内存预算管理
+- OAuth 免 API key（xAI/Anthropic/Kimi）与 Web 搜索/视觉 sidecar
+- Web 控制台含实时请求日志，缓存存储均有字节上限
 
 ## 适用场景
 
-- 让 Codex CLI 路由到非 OpenAI 的模型
-- 在 Claude Code/Claude Desktop 中切换多个提供商模型
-- 本地网络内统一管理多个 AI 编码工具的模型接入
+- 让 Codex CLI 或 Claude Code 走自选的模型提供方
+- 多个编码工具统一经一个本地代理管理模型与账号
+- 无 API key 场景下用 OAuth 登录接入模型
 
 ## 场景标签
 
-`模型网关` · 领域:Agent 开发
+`模型网关` `编码 Agent` `推理引擎` · 领域:Agent 开发
 
 ## 证据(README 行号)
 
 > L50: opencodex is a lightweight local gateway between your coding tools and your model providers. It
-> L53: model and provider support them. Use Claude, Gemini, Grok, GLM, DeepSeek, Kimi, Qwen, Ollama and other
-> L206: OpenAI (ChatGPT login or API key), Anthropic, Google Gemini, xAI, Kimi, Azure OpenAI, Ollama
+> L129: - **Use any LLM with Codex, Claude Code, Claude Desktop, and Grok Build** — 40+ providers out of
 
 ## 星数曲线
 
@@ -62,4 +61,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-24 · 置信度 high · 依据 README sha `104c1e7a0f68` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-30 · 置信度 high · 依据 README sha `fffec64e8bda` · [字段定义](../../DATASET.md)*

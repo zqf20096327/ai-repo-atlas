@@ -1,10 +1,10 @@
 # OmniJev/Flide
 
-⭐ 640 · Python · Apache-2.0 · 推送 2026-12-29 · [GitHub](https://github.com/OmniJev/Flide) · [官网](https://flide.org) · 个人维护
+⭐ 640 · Python · Apache-2.0 · 推送 2026-12-29 · [GitHub](https://github.com/OmniJev/Flide) · [官网](https://flide.org) · 组织维护 · 中文 README
 
-**Jev 决策模型的快速推理引擎，服务 /v1/systemone API**
+**Jev 决策模型的推理引擎，提供精确状态分叉加速**
 
-Flide 为 Jev 风格决策模型提供推理基础设施，核心机制是 exact state forking：将一个状态分叉为多个问题，每个问题在一次前向传播中回答，README 称比 vLLM 与 SGLang 快至多 9.5 倍。支持文本、图像、音频输入与数十个模型家族，提供 --quantize、--session-cache-gb、--batch-invariant、张量并行等选项，通过 uv 安装或 Docker 镜像运行，依赖 NVIDIA/AMD GPU 或 Apple silicon，Apache-2.0 许可。
+面向 Jev 风格决策模型的推理基础设施，核心机制为 exact state forking：将一个状态分叉为多个问题，每个问题在一次前向传播中回答。提供 `/v1/systemone` API 服务，支持文本、图像、音频输入及 LoRA 适配器、FP8/int8 量化、会话缓存、张量并行等选项。运行平台为 NVIDIA GPU（Linux/WSL2）、AMD Instinct GPU 与 Apple silicon（经 MLX）。通过 PyPI 或 Docker 镜像安装，附 arXiv 论文与验证工具 `flide verify`。README 中的速度倍数均为其自行测得的对比数值。
 
 ## 筛选速览
 
@@ -20,27 +20,25 @@ Flide 为 Jev 风格决策模型提供推理基础设施，核心机制是 exact
 
 ## 能力要点
 
-- exact state forking：一个状态分叉多问，一次前向各得答案
-- 支持文本、图像、音频输入与数十个决策模型家族
-- 提供 FP8/int8 量化、会话缓存与 batch-invariant 选项
-- 服务 Jev /v1/systemone API，支持单请求体多请求
+- exact state forking：一个状态分叉多问题，单次前向传播回答
+- 提供 `/v1/systemone` API 与 `flide serve`/`flide verify` 工具
+- 支持 FP8/int8 量化、张量并行、会话缓存与多进程前端
+- 支持 NVIDIA、AMD Instinct 与 Apple silicon（MLX）三类硬件
 
 ## 适用场景
 
-- 为 Jev 决策模型部署低延迟推理服务
-- 批量打标场景：28 秒内回答一万封邮件各八个问题
-- 在 NVIDIA/AMD GPU 或 Apple silicon 上运行 Qwen/Gemma 等聊天与决策模型
-- 用 flide verify 校验自有模型的精确分叉行为
+- 对批量请求（如邮件分类）做决策模型的推理服务
+- 部署支持图像/音频输入的决策与对话模型
+- 验证自己模型上的精确分叉行为
 
 ## 场景标签
 
-`推理引擎` `模型量化` · 领域:训练与推理
+`推理引擎` `多模态` `模型量化` · 领域:感知与多模态
 
 ## 证据(README 行号)
 
 > L21: Flide is fast inference infrastructure for Jev-style decision models. With exact state forking it is up to 9.5 time
-> L65: Flide runs on an NVIDIA GPU under Linux or Windows WSL2, on an AMD Instinct GPU under Linux, and on a Mac with Appl
-> L87: ## Models
+> L66: Flide runs on an NVIDIA GPU under Linux or Windows WSL2, on an AMD Instinct GPU under Linux, and on a Mac with Appl
 
 ## 星数曲线
 
@@ -56,4 +54,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-26 · 置信度 high · 依据 README sha `269e023a3813` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-30 · 置信度 high · 依据 README sha `a4419bd0784f` · [字段定义](../../DATASET.md)*

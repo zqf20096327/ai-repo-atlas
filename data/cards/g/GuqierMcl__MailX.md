@@ -2,9 +2,9 @@
 
 ⭐ 1,060 · Rust · Apache-2.0 · 推送 2026-12-29 · [GitHub](https://github.com/GuqierMcl/MailX) · [官网](https://mailxapp.com) · 组织维护 · 中文 README
 
-**本地优先的 AI 原生桌面邮件客户端，统一管理多邮箱**
+**面向多邮箱用户的本地优先 AI 邮件客户端**
 
-基于 Rust 核心 + 系统WebView（Tauri）构建的跨平台邮件客户端，支持添加多个 IMAP/SMTP/POP3 邮箱并统一收件箱，内置本地全文搜索、隔离沙箱渲染、发送队列与撤销重试。AI 部分：内置助手跨账户找出待回复邮件、起草回复并整理收件箱，可引用来源邮件并在改动前确认；支持接入自配模型提供商或本地 Ollama；内置本地 MCP 服务器供本地客户端连接。另可自托管 Server 版（预发布）在浏览器使用。提供 macOS/Windows/Linux 安装包。
+基于 Rust 与系统 WebView 构建的 Tauri 桌面邮件客户端，支持添加多个 IMAP/SMTP/POP3 邮箱统一收件，内置 AI 助手可跨账户找出待回复邮件、起草回复、整理收件箱，并解释其操作和引用来源邮件；另提供本地 MCP 服务器供外部工具接入。邮件、草稿与附件存储在本地，无云中继和遥测；消息正文在隔离沙箱中渲染，远程图片默认阻止。Windows/macOS/Linux 提供安装包，macOS 经签名公证，Windows 与 Linux 构建尚未代码签名。
 
 ## 筛选速览
 
@@ -20,26 +20,27 @@
 
 ## 能力要点
 
-- 多邮箱统一收件箱：Gmail/iCloud/Outlook/QQ/163 等 19 个服务一键配置，其余 IMAP/SMTP 手动添加
-- 内置 AI 助手起草回复并整理收件箱，可接自配提供商或本地 Ollama
-- 本地 MCP 服务器（默认关闭），供本地客户端安全操作邮件与草稿
-- 本地优先：邮件/草稿/附件存本机，零账户、零遥测，沙箱渲染与远程图片默认拦截
+- 内置 AI 助手：找待回复邮件、起草回复、解释操作并引用来源消息
+- 本地 MCP 服务器，可将邮件操作接入自己的工具（默认关闭）
+- 本地优先：邮件/草稿/附件存本地，全文本地搜索，零账户与遥测
+- 内置 Gmail、iCloud、Outlook、QQ 邮箱等 19 种服务的配置条目，支持手动添加任意 IMAP/SMTP
 
 ## 适用场景
 
-- 把 Gmail、QQ 邮箱、企业 Exchange 等多个账户收进同一个收件箱
-- 让 AI 助手找出待回复邮件并起草回复，人工确认后发送
-- 在离线状态下阅读本地缓存的邮件并全文搜索
-- 自托管 Web 版在浏览器管理个人邮件工作区
+- 把 Gmail、Outlook、QQ 邮箱等多个账户收进一个收件箱统一阅读
+- 让 AI 助手帮我找出需要回复的邮件并起草回复
+- 不依赖云服务、在本地管理和搜索全部邮件
+- 通过 MCP 让本地客户端代为操作邮件（如归档、草稿）
 
 ## 场景标签
 
- · 领域:桌面工具/邮件客户端
+`AI 助手` · 领域:对话与助手
 
 ## 证据(README 行号)
 
+> L5: The local-first, AI-native email client—lightweight, fast, and built to unite all your inboxes effortlessly.
 > L36: - **AI native** — The built-in assistant finds what needs a reply across all accounts, drafts responses, and helps 
-> L41: - **Local first** — Mail, drafts, and attachments live on your computer, with local full-text search and zero MailX
+> L30: - **Fast and light** — Built on a Rust core and the system WebView, with no bundled browser engine. MailX opens str
 
 ## 星数曲线
 
@@ -55,4 +56,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-26 · 置信度 high · 依据 README sha `68eff95b45b5` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-30 · 置信度 high · 依据 README sha `d1800e4ff3ba` · [字段定义](../../DATASET.md)*

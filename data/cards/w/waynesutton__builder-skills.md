@@ -2,9 +2,9 @@
 
 ⭐ 411 · JavaScript · Apache-2.0 · 推送 2026-12-29 · [GitHub](https://github.com/waynesutton/builder-skills) · [官网](https://www.npmjs.com/package/@waynesutton/builder-skills) · 个人维护
 
-**为用 Convex 开发应用的开发者提供编码 agent 工作流与安全技能包**
+**为使用 Convex 开发的构建者提供编码 agent 工作流/安全/写作技能包**
 
-面向使用编码 agent（Claude Code、Codex、Cursor、OpenCode 等）构建 Convex 应用的开发者，提供 14 个 SKILL.md 格式技能，覆盖工作流规划（PRD、任务清单、changelog 同步）、git 安全防护、发布前安全检查（含密钥扫描与鉴权审计）、写作与 PR 证据截图等环节。通过 npx CLI 安装到各 agent 的技能目录，也可作为 Claude Code 插件安装；Convex API 知识已移交官方技能，本仓库不覆盖。
+一个通过 npx 安装的技能包，包含 14 个 SKILL.md 格式技能，教编码 agent 如何管理项目：任务清单、changelog 与 git 同步、阻止破坏性 git 命令、部署前安全检查（sec-check 内置密钥扫描与脚本审计）、以个人文风写作、生成 PR 截图证据与 AI 编码会话统计卡片。安装器自动探测项目中的 agent 目录，支持安装到 claude/codex/cursor/opencode 等目标。3.0 版起 Convex API 知识移交官方 Convex skills，本包覆盖非 Convex API 的交付环节。
 
 ## 筛选速览
 
@@ -20,26 +20,26 @@
 
 ## 能力要点
 
-- 14 个 SKILL.md 技能：工作流、编码、安全、写作、分享五类
-- sec-check 自带密钥扫描脚本，覆盖泄漏密钥、无鉴权函数、prompt injection 等规则
-- wrap 读取本地 agent 会话日志生成 PNG/Markdown/HTML 统计卡片
-- CLI 自动发现项目内已有的 agent 目录，支持 --target 与 --link
+- 14 个技能覆盖工作流、编码、安全、写作、分享五类
+- sec-check 内置密钥扫描脚本，审计仓库内 agent 技能的风险行为
+- wrap 读取本地 agent 日志生成会话统计卡片，仅本地读取无网络调用
+- CLI 自动探测项目已有 agent 文件夹，支持 --target 与 --link
 
 ## 适用场景
 
-- 用编码 agent 开发 Convex 应用时规范规划、任务与文档流程
-- 部署或开源仓库前让 agent 执行安全检查
-- 生成每日/每周 AI 编程会话的统计卡片
+- 用 Claude Code/Codex 等开发 Convex 应用时规范工作流与文档
+- 部署或开源仓库前做安全检查
+- 生成 AI 编码会话的统计卡片
 - 为 issue/PR 生成前后对比截图证据
 
 ## 场景标签
 
-`编码 Agent` `网络安全` · 领域:编码与开发
+`编码 Agent` `代码审查` · 领域:编码与开发
 
 ## 证据(README 行号)
 
-> L6: Workflow, coding, security, and writing skills for builders shipping Convex apps. By Wayne Sutton.
 > L8: Fourteen skills that teach a coding agent how to run a project: plan before code, keep `task.md`, `changelog.md`, an
+> L90: Convex knowledge (functions, schema, auth, crons, migrations, components) now comes from the official Convex skills
 
 ## 星数曲线
 
@@ -55,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-28 · 置信度 high · 依据 README sha `096f2ebd9696` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-30 · 置信度 high · 依据 README sha `79fdac1d82c6` · [字段定义](../../DATASET.md)*

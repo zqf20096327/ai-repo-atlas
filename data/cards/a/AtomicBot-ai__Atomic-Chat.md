@@ -2,9 +2,9 @@
 
 ⭐ 4,978 · TypeScript · NOASSERTION · 推送 2026-12-29 · [GitHub](https://github.com/AtomicBot-ai/Atomic-Chat) · [官网](https://atomic.chat) · 组织维护
 
-**本地运行开源大模型的桌面聊天应用与推理引擎**
+**本地运行开源大模型的桌面 AI 应用与推理引擎，完全离线**
 
-Tauri 桌面应用，用于在本地下载并运行 HuggingFace 上的开源权重模型（Llama、Gemma、Qwen、Mistral、Phi 等），支持文本、视觉、图像、视频与音频模型；本地默认仅监听 127.0.0.1，会话与密钥留在本机。核心机制是多引擎管理：内置 llama.cpp 多个构建、MLX-VLM、TensorRT-LLM、vLLM、SGLang 等后端，由 atomic-chat-core 统一下载、启动与路由，并对外提供 OpenAI 兼容 API（localhost:1337/v1）。另可接入 OpenAI、Anthropic 等云厂商 API。
+基于 Tauri 的桌面端本地 AI 应用，可在 macOS/Windows/Linux 上本地运行 HuggingFace 上的开源权重模型，并内置 OpenAI 兼容 API 服务器（localhost:1337/v1），供任意 agent/CLI/IDE 插件接入。核心组件 atomic-chat-core 管理多个推理后端（llama.cpp、MLX、TensorRT-LLM、vLLM、SGLang 等），支持文本、视觉、图像、视频与音频模型；同时可配置 OpenAI/Anthropic/Groq 等云厂商 API 混合使用。提供桌面安装包、Linux 包管理器安装及 iOS/Android 移动端。
 
 ## 筛选速览
 
@@ -20,27 +20,26 @@ Tauri 桌面应用，用于在本地下载并运行 HuggingFace 上的开源权�
 
 ## 能力要点
 
-- OpenAI 兼容本地服务器（localhost:1337/v1），可直接对接各类 agent/CLI/IDE 插件
-- 多推理引擎管理：llama.cpp、MLX-VLM、TensorRT-LLM、vLLM、SGLang 等，切换无需改客户端配置
-- 支持 MTP、DFlash、EAGLE-3 投机解码与 TurboQuant KV cache
-- 内置 stable-diffusion.cpp 与 audio.cpp 构建生成图像、视频、语音与音乐
+- OpenAI 兼容本地 API 服务器（localhost:1337/v1），可作为 OpenAI SDK 的替换接入任意客户端
+- 管理十余个推理后端：llama.cpp/MLX/TensorRT-LLM/vLLM/SGLang/stable-diffusion.cpp/audio.cpp 等，覆盖文本、视觉、图像、视频、音频
+- 支持 MTP/DFlash/EAGLE-3 投机解码与 TurboQuant KV cache 等加速机制
+- 支持一键启动 Claude Code、Codex CLI、Cline 等多个 agent，并可连接多个 MCP 服务器
 
 ## 适用场景
 
-- 在本机离线运行开源大模型进行对话
-- 给本地 agent/CLI 工具提供 OpenAI 兼容的推理端点
-- 在一台应用中管理多种本地推理后端与模型
-- 本地生成图像、视频与语音音频
+- 在个人电脑上完全离线、私密地运行开源大模型聊天
+- 把本地模型通过 OpenAI 兼容 API 接入自己的 agent 或 IDE 插件
+- 本地生成图像、视频、语音与音乐
+- 混合使用本地与云端模型并按对话切换
 
 ## 场景标签
 
-`聊天机器人` `推理引擎` `图像生成` · 领域:对话与助手
+`推理引擎` `AI 助手` `图像生成` · 领域:对话与助手
 
 ## 证据(README 行号)
 
 > L5: Local AI app and inference engine for agents. Run open-weight LLMs locally — private, on your machine.
-> L39: Atomic Chat runs an **OpenAI-compatible server at `http://localhost:1337/v1`** — a drop-in replacement for the Open
-> L141: The engines are driven by **atomic-chat-core** — the core of Atomic Chat, in its own repository. It doesn't do inf
+> L143: The engines are driven by **atomic-chat-core** — the core of Atomic Chat, in its own repository. It doesn't do inf
 
 ## 星数曲线
 
@@ -56,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-26 · 置信度 high · 依据 README sha `a209acf23a3e` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-30 · 置信度 high · 依据 README sha `d4d8e5581381` · [字段定义](../../DATASET.md)*

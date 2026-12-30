@@ -2,9 +2,9 @@
 
 ⭐ 2,696 · Python · Apache-2.0 · 推送 2026-12-29 · [GitHub](https://github.com/Zafer-Liu/Data-Analysis-Agent) · [官网](https://sage-agent.online/) · 个人维护 · 中文 README
 
-**自托管 AI 数据分析工作台：自然语言生成可验证 SQL、图表与报告**
+**自托管对话式数据分析 Agent：自然语言转可验证 SQL 与图表**
 
-自托管的对话式数据分析工作台（Sage Agent），面向不写 SQL 的业务用户：上传 Excel/CSV 或连接 SQLite/MySQL/PostgreSQL/SQL Server 数据库，以自然语言提问后自动生成 SQL、执行查询、推荐图表并总结分析；支持 41 种图表、统计与聚类建模、时间序列预测，可导出 Excel/Word/PPT 报告。模型经 OpenAI 兼容 API 接入（DeepSeek/OpenAI/AtlasCloud 等），支持本地 MCP 服务器扩展、知识库输入与子代理（A2A）调度。README 自报 BIRD Mini-Dev 79.0% 执行准确率，并注明为自报结果而非官方排名。
+自托管的对话式数据分析工作区，接入 Excel/CSV/Parquet 文件与 SQLite/MySQL/PostgreSQL/SQL Server 数据库，将自然语言问题转为可核查的 SQL、41 种图表、统计分析（K-Means、决策树、缩尾/截尾处理）、时间序列预测与 Word/Excel/PPT 报告导出。模型侧支持 DeepSeek、OpenAI、AtlasCloud 及任意 OpenAI 兼容 API，可自定义 base_url；支持 MCP 工具扩展、业务知识库上传、子代理与 A2A 端点。README 自报 BIRD Mini-Dev 79.0% 执行准确率并声明非官方排名。默认仅监听 127.0.0.1，暴露网络需配置令牌。
 
 ## 筛选速览
 
@@ -20,17 +20,17 @@
 
 ## 能力要点
 
-- 自然语言到可验证 SQL 的完整分析链路，过程经 SSE 实时流式展示
-- 41 种图表类型（6 大类）自动推荐，支持 Excel/Word/PPT 导出
-- 支持 OpenAI 兼容 API 与本地兼容服务，自定义 base_url/model/api_key
-- MCP 工具扩展、业务知识库输入与 A2A 1.0 子代理调用
+- 自然语言生成 SQL 并自动推荐图表、汇总分析
+- 41 种图表分 6 大类，支持 Excel/Word/PPT 报告导出
+- 多模型接入：DeepSeek/OpenAI/AtlasCloud 与 OpenAI 兼容 API
+- MCP 服务器扩展、知识库输入与子代理（A2A 1.0）机制
 
 ## 适用场景
 
-- 用日常语言查询公司销售数据并生成趋势图表
-- 连接 MySQL/PostgreSQL 数据库做区域利润等业务分析
-- 把分析结果一键导出成 Word/PPT 汇报材料
-- 通过 slash 命令做缺失值填补、异常值处理等统计操作
+- 用中文提问直接得到 SQL、图表和业务解读
+- 连接公司数据库生成月度趋势与区域利润分析报告
+- 不需要写 SQL 的业务人员自助做数据探索
+- 通过 MCP 工具和知识库定制专属分析流程
 
 ## 场景标签
 
@@ -39,8 +39,8 @@
 ## 证据(README 行号)
 
 > L7:  Sage Agent (智析 Agent, also published as Data Analysis Agent ) is a self-hosted conversational workspace for busines
-> L49: |**Ask in plain language**|Turn a business question into SQL, a chart, and an explanation.|
-> L53: |**Choose your model**|Connect OpenAI-compatible APIs or discover compatible local services.|
+> L124: - Generate SQL
+> L173: - DeepSeek
 
 ## 星数曲线
 
@@ -56,4 +56,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-26 · 置信度 high · 依据 README sha `48d2cbb8cd13` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-30 · 置信度 high · 依据 README sha `f76696c3154d` · [字段定义](../../DATASET.md)*
