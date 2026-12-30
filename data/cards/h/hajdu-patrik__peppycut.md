@@ -2,9 +2,9 @@
 
 ⭐ 125 · Python · NOASSERTION · 推送 2026-12-28 · [GitHub](https://github.com/hajdu-patrik/peppycut) · [官网](https://peppycut.vercel.app) · 个人维护
 
-**本地 AI 视频切片工具：长视频自动产出 9:16 竖屏带字幕短片**
+**本地运行的 AI 视频剪辑器：长视频转带字幕竖屏短视频**
 
-Peppycut 是在本机运行的开源 AI 视频切片工具，输入长视频、播客与直播录像，输出面向 TikTok、YouTube Shorts 与 Instagram Reels 的带字幕 9:16 短片。流程：Demucs 人声分离、Whisper 转录与词级对齐、本地 LLM（Qwen3-14B via Ollama）评分选段、镜头/人脸/说话人跟踪虚拟摄像机、ASS 动态字幕、响度规范。提供聊天应用与 CLI 两种入口，支持局域网手机配对与反向代理服务器部署，可切换 Ollama/OpenRouter/Claude 等 AI 后端。
+Peppycut 是在本机运行的开源 AI 视频剪辑工具，把长视频、播客和直播流切成带逐字动画字幕的 9:16 竖屏片段，面向 TikTok/Shorts/Reels 发布者。流程为 yt-dlp 拉流 → Demucs 人声分离 → Whisper 转录与词对齐 → Qwen3-14B（经 Ollama）挑选高钩子片段并全局重排 → 虚拟相机取景 → NVENC 渲染与响度处理。提供聊天 Web 应用、CLI（peppycut clip）与局域网手机配对；LLM 可切换 ollama/openrouter/claude 等，支持 CPU 运行，推荐 NVIDIA 12-16 GB VRAM。
 
 ## 筛选速览
 
@@ -20,27 +20,27 @@ Peppycut 是在本机运行的开源 AI 视频切片工具，输入长视频、�
 
 ## 能力要点
 
-- 本地 LLM 选段：Qwen3-14B 全局对比重排，选不出重复片段
-- 完整本地流水线：人声分离、转录对齐、人脸跟踪、词级字幕、−14 LUFS 响度
-- 聊天式编辑：自然语言修改已生成切片并保留历史版本
-- CLI 与 Web 双入口，支持局域网配对与 HTTPS 反向代理服务器模式
+- 本地 LLM（Qwen3-14B/Ollama）挑选片段并全局重排，可切 openrouter/claude 等
+- Whisper 转录 + MMS_FA 词对齐，逐字动画字幕与词边界紧剪
+- 虚拟相机：镜头检测、YuNet 人脸与主动说话者跟踪
+- 聊天代理用自然语言编辑片段，每次修改保留为新版本
 
 ## 适用场景
 
-- 把播客和直播录像批量切成短视频发布
-- 本地处理视频，不经云端上传
-- 为剪辑代营客户按 brief 运行切片活动并统计播放量
-- 用聊天指令微调已生成短片的开场文字与配乐
+- 把播客和直播录像批量剪成竖屏短视频
+- 用聊天指令对生成的片段做追加编辑
+- 在局域网内用手机发起和管理剪辑任务
+- 以 campaign 方式追踪多个发布账号的播放数据
 
 ## 场景标签
 
-`图像视频处理` · 领域:感知与多模态
+`图像视频处理` `聊天机器人` · 领域:对话与助手
 
 ## 证据(README 行号)
 
-> L21: **Peppycut** is a free, open-source AI video clipper that runs on your own computer. It turns long videos and strea
-> L25: * **picks the moments with the strongest hooks** with a local LLM (Qwen3-14B through Ollama), ranked against each o
-> L106: video ─► Demucs voice isolation ─► Whisper large-v3-turbo, the clips again with large-v3 (hotwords, the video's ow
+> L22: **Peppycut** is a free, open-source AI video clipper that runs on your own computer. It turns long videos and strea
+> L26: * **picks the moments with the strongest hooks** with a local LLM (Qwen3-14B through Ollama), ranked against each o
+> L107: link (yt-dlp, ≤4K SDR) or file ─► Demucs voice isolation ─► Whisper large-v3-turbo, the clips again with large-v3 
 
 ## 星数曲线
 
@@ -56,4 +56,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-27 · 置信度 mid · 依据 README sha `e6a083319f62` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-30 · 置信度 mid · 依据 README sha `0d482aa035ce` · [字段定义](../../DATASET.md)*

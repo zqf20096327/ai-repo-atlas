@@ -2,9 +2,9 @@
 
 ⭐ 2,173 · TypeScript · MIT · 推送 2026-12-29 · [GitHub](https://github.com/zereight/gitlab-mcp) · [官网](https://zereight.github.io/gitlab-mcp/) · 个人维护
 
-**为 AI 客户端提供 GitLab 操作工具的 MCP 服务器**
+**让 AI 客户端通过 MCP 管理 GitLab 的服务器**
 
-通过 GitLab REST/GraphQL API 暴露 294 个工具的 MCP 服务器，覆盖项目、合并请求、issue、流水线、wiki、发布、标签、里程碑等操作。默认仅加载约 40 个工具以控制上下文 token 占用，可通过 discover_tools 按会话激活更多类别；提供 stdio/SSE/Streamable HTTP 三种传输，支持 PAT、本地 OAuth2、MCP OAuth 代理与远程授权四种认证方式，并内置 Skill + CLI 的无 MCP 使用路径。
+GitLab 的 MCP 服务器：默认加载 38 个 core 工具（共 294 个），覆盖项目、合并请求、issue、流水线、wiki、release、tag、milestone 等操作，通过 GitLab REST/GraphQL API 访问。支持 PAT、本地 OAuth2、MCP OAuth 代理、远程授权四种认证方式，支持 stdio/SSE/Streamable HTTP 三种传输；提供工具按需激活（discover_tools）控制 token 预算，并提供 jmespath 过滤与压缩结果。npm/Homebrew 安装，要求 Node.js >=20，另有免 MCP 的 Skill + CLI 使用路径。
 
 ## 筛选速览
 
@@ -20,25 +20,26 @@
 
 ## 能力要点
 
-- 默认 40 个核心工具、按需 discover_tools 激活，控制 tools/list token 预算
-- 支持 stdio、SSE、Streamable HTTP 三种传输方式
-- PAT、本地 OAuth2、MCP OAuth、远程授权四种认证路径
+- 294 个工具覆盖 GitLab 项目/MR/issue/流水线/wiki 等，默认仅加载 40 个以控制 token
+- 四种认证方式：PAT、本地 OAuth2、MCP OAuth 代理、远程授权
+- stdio/SSE/Streamable HTTP 三种传输模式，支持自托管 GitLab
 - 内置 Agent Skill 与 CLI，可不注册 MCP 直接使用
 
 ## 适用场景
 
-- 让 Claude Code、Cursor 等客户端直接查看与操作 GitLab 合并请求和流水线日志
-- 团队通过自托管 GitLab 实例配置远程 HTTP MCP 服务
-- 在终端用 CLI 获取完整 diff 和任务日志输出
+- 在 Cursor/Claude Code 里用自然语言查看 MR diff 和流水线日志
+- 团队托管共享的 MCP 服务器，多用户各自带 token 访问 GitLab
+- 让 AI agent 自动化 GitLab 的日常项目管理操作
 
 ## 场景标签
 
- · 领域:开发者工具/LLM 基础设施
+ · 领域:开发工具/MCP 服务器
 
 ## 证据(README 行号)
 
+> L3: # GitLab MCP Server
+> L21: **Default: 40 tools** (38 `core` + `discover_tools` + `help`). 294 tools exist in total (291 in toolsets + `execute
 > L142: **Agent-workflow-optimized GitLab MCP** — manage projects, merge requests, issues, pipelines, wiki, releases, tags
-> L144: Supports PAT, OAuth, read-only mode, dynamic API URLs, and remote authorization for VS Code, Claude, Cursor, Copil
 
 ## 星数曲线
 
@@ -54,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-27 · 置信度 high · 依据 README sha `b1ac69d13cfc` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-30 · 置信度 mid · 依据 README sha `92d55a6b6000` · [字段定义](../../DATASET.md)*

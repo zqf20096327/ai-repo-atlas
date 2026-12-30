@@ -1,10 +1,10 @@
 # srpadmanabhuni/agentest
 
-⭐ 137 · Python · Apache-2.0 · 推送 2026-12-29 · [GitHub](https://github.com/srpadmanabhuni/agentest) · [官网](https://srpadmanabhuni.github.io/agentest/) · 组织维护
+⭐ 137 · Python · Apache-2.0 · 推送 2026-12-29 · [GitHub](https://github.com/srpadmanabhuni/agentest) · [官网](https://srpadmanabhuni.github.io/agentest/) · 个人维护
 
-**对 AI agent 已记录轨迹运行 130 项可执行测试的离线工具**
+**AI Agent 行为的离线确定性测试框架：从记录轨迹核验真实行为**
 
-面向 agent 开发者与 QA 工程师：读取 agent 已记录的 OpenTelemetry GenAI 轨迹、A2A AgentCard 与 MCP 工具清单，运行 130 项确定性检查（8 大类，覆盖任务成功、依赖顺序、授权、提示注入、工具白名单、状态漂移、一致性等），输出 pass/fail/n/a 三态判定及证据行。无需账号、API key、网络或 LLM judge，同一轨迹结果可复现。支持 --strict 模式作 CI 门禁，输出 JUnit/SARIF/JSON/HTML/Markdown/CSV。原生导入 LangGraph、OpenAI Agents SDK、AutoGen、smolagents 和 n8n 日志；PyPI 包尚未发布，需从 GitHub 源码安装。限制：非认证，存在已知误报。
+开源（Apache-2.0）pytest 插件形式的 AI agent 评测框架：读取 OpenTelemetry GenAI 轨迹、A2A AgentCard 与 MCP 工具清单，运行规则检查，覆盖未实现却声称成功的回答、未授权工具调用、提示注入与 PII 泄露。完全离线、无需 API key、无 LLM judge，检查结果确定性可复现，可在 CI 中以退出码作门槛。内置示例轨迹可直接运行 demo，提供 GitHub Action 与 MCP server，支持从 LangGraph/LangChain、OpenAI Agents SDK、CrewAI、Google ADK 等框架导入已记录的运行。
 
 ## 筛选速览
 
@@ -20,17 +20,17 @@
 
 ## 能力要点
 
-- 130 项可执行检查，判定基于工具调用与结果而非仅文本
-- 确定性离线运行，无 LLM judge 与 API key，结果可复现
-- 读取 OpenTelemetry GenAI / A2A / MCP 开放标准，无框架锁定
-- --strict 退出码 1 可作 CI 门禁，多格式报告输出
+- 规则检查不依赖 LLM judge 与 API key，结果确定性
+- 捕获未earned成功声明、未授权工具调用、提示注入、PII 泄露
+- 内置示例轨迹，agentest demo 命令离线演示 FAIL/PASS
+- 提供 pytest 插件、GitHub Action 与 MCP server 集成
 
 ## 适用场景
 
-- 发布前对我的 agent 轨迹做确定性回归检查
-- prompt 修改后跑回归测试确认行为未劣化
-- 安全审查：捕捉提示注入、未授权操作与个人信息泄露
-- 评估其他团队交付的 agent 是否名副其实
+- 在 CI 中对 agent 轨迹做回归门槛检查
+- 核查 agent 是否真的执行了它声称完成的操作
+- 检测 agent 轨迹中的提示注入与 PII 泄露
+- 离线评测 LangGraph/CrewAI/OpenAI SDK 等框架记录的运行
 
 ## 场景标签
 
@@ -38,9 +38,9 @@
 
 ## 证据(README 行号)
 
-> L3: > **Catches AI agents that say "done" when they did not do it.** agentest runs 130 executable checks on the traces y
-> L48: - **QA and testers:** 130 ready-made executable checks with deterministic `pass` / `fail` / `n/a` verdicts and an e
-> L54: - **Deterministic and offline:** no LLM judge, API key or network.
+> L21: agentest (agentest-ai on PyPI) is an open-source, offline, deterministic evaluation framework for AI agents. Built 
+> L61: **Test what your agent did, not what it said.** agentest is an open-source (Apache-2.0) pytest plugin that checks w
+> L184: Most agent evals I tried needed an LLM grader or a specific framework. I wanted something I could run in CI like a
 
 ## 星数曲线
 
@@ -56,4 +56,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-11-18 · 置信度 mid · 依据 README sha `a104f8912177` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-30 · 置信度 mid · 依据 README sha `a68124515382` · [字段定义](../../DATASET.md)*

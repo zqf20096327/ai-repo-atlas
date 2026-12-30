@@ -2,9 +2,9 @@
 
 ⭐ 171 · C++ · NOASSERTION · 推送 2026-12-29 · [GitHub](https://github.com/DevDock-AI/Speedy) · 组织维护
 
-**消费级 GPU 上的本地 LLM 推理引擎，长上下文多卡运行**
+**面向消费级 GPU 的本地 LLM 推理引擎**
 
-面向消费级 GPU（RTX 20-50 系）与 Apple Silicon 的本地 LLM 推理引擎，Strata 的分叉。Setup 检测显卡与 RAM 自动生成配置，将 MoE 专家分层放 GPU 与 RAM，并用自调优 drafter 做投机解码以提升长上下文速度。支持 Qwen4、Qwen3.8-Flash-Next、DeepSeek、GLM、Mistral 等模型，单卡 512K、双卡 1M 上下文，提供 OpenAI 与 Anthropic 兼容 API。许可为个人非商业用途，商业使用需书面许可。
+Speedy 是一个本地 LLM 推理引擎，定位为 Strata（MIT）的调优分支，在单卡或双卡消费级 GPU 与 Apple Silicon Mac 上运行 Qwen、DeepSeek、GLM、Mistral 等开源模型，支持最高 1M 上下文。机制上采用 MoE 专家缓存（常用专家留在显卡、其余放内存）与自训练的投机解码 drafter 加速；setup 脚本检测硬件自动生成配置，并运行新旧引擎对比测试择优。提供 OpenAI 与 Anthropic 兼容 API 供编码 agent 接入。许可为个人非商业用途，商业使用需书面许可；模型权重不含在内。
 
 ## 筛选速览
 
@@ -20,16 +20,16 @@
 
 ## 能力要点
 
-- 提供 OpenAI 与 Anthropic 兼容 API，可接入 OpenCode、Claude Code、Codex CLI 等编码 agent
-- 单卡 512K、双卡最高 1M token 上下文
-- MoE 专家分层驻留 GPU/RAM 加 drafter 投机解码的推理机制
-- Setup 运行新引擎与旧引擎对比约三分钟并保留更优者
+- MoE 专家缓存 + 调优 drafter 的推理加速，单卡 RTX 5090 上给出实测吞吐数据
+- 提供 OpenAI 与 Anthropic 兼容 API（http://127.0.0.1:8080/v1）
+- setup 检测显卡与 RAM 自动写配置，并在新旧引擎间运行约三分钟对比择优
+- 双卡最长 1M token 上下文，附带 950K 长度下的 needle 检索测试结果
 
 ## 适用场景
 
-- 在自己电脑上本地运行大模型写代码
-- 给已有编码 agent 配本地推理后端
-- 在单卡或双卡消费级 GPU 上处理超长上下文文档
+- 在本地游戏显卡上跑大参数 MoE 模型给编码 agent 提供后端
+- 多轮长对话场景下保持长上下文推理速度
+- 一张卡或两卡组合部署本地推理服务供多个客户端并发调用
 
 ## 场景标签
 
@@ -55,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-27 · 置信度 high · 依据 README sha `e6358d205540` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-30 · 置信度 mid · 依据 README sha `dd4534af05c5` · [字段定义](../../DATASET.md)*

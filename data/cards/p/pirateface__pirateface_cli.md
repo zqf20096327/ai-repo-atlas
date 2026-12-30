@@ -1,10 +1,10 @@
 # pirateface/pirateface_cli
 
-⭐ 232 · Python · MIT · 推送 2026-12-29 · [GitHub](https://github.com/pirateface/pirateface_cli) · [官网](https://pirateface.co) · 个人维护
+⭐ 232 · Python · MIT · 推送 2026-12-29 · [GitHub](https://github.com/pirateface/pirateface_cli) · [官网](https://pirateface.co) · 组织维护
 
-**用 BitTorrent P2P 下载/做种 Hugging Face 模型的 CLI**
+**P2P 分享 Hugging Face 模型的 BitTorrent CLI 工具**
 
-基于 libtorrent 的命令行工具，从 Pirate Face 种子网络下载 Hugging Face 模型到 HF 缓存目录；通过 hooks 让 transformers、diffusers、hf download 等走 P2P 通道，文件经 HF SHA-256 校验，不可用时回退到 HF 官方下载。还提供做种功能：pf work 可从 HF 流式读取模型构建种子（支持断点续传、检查点、租约机制），pf seed --budget 按磁盘预算做种，并输出 JSON 状态与统计快照。需 Python 3.12/3.13。
+pirateface_cli 是一个命令行工具，通过 BitTorrent 协议从 Pirate Face 做种网络下载 Hugging Face 模型。提供 HF hook：transformers、diffusers 与 hf download 会从 swarm 拉取文件，文件经 Hugging Face SHA-256 校验后方可信任，模型不在 swarm 时回退到 Hugging Face 官方源。支持 magnet/infohash 下载、模型做种、torrent 构建工作器（含租约、断点续传、检查点机制）与 Smart Seeding 状态监控。需要 Python 3.12/3.13，Windows 需 VC++ Redistributable。
 
 ## 筛选速览
 
@@ -20,26 +20,25 @@
 
 ## 能力要点
 
-- HF 下载透明挂钩：transformers/diffusers/hf download 自动改走 P2P，SHA-256 校验后回退官方源
-- pf work 流式构建种子，断点续传与 checkpoint 机制，不落盘选项
-- pf seed --budget 按磁盘预算下载并做种，--stats-dir 输出 JSON 统计快照
-- JSON 日志/状态输出（--log-json、--status --json），可监控 worker
+- transformers/diffusers/hf download 自动改从 BitTorrent swarm 拉取模型
+- SHA-256 校验后信任文件，swarm 不可用时回退 Hugging Face
+- pf work/seed 支持 torrent 构建、做种与 JSON 事件监控
+- 断点续传与并发哈希（--hashing-threads）
 
 ## 适用场景
 
-- 在多台机器间用 P2P 分发大体积模型权重
-- 给社区做种以加速模型共享
-- 限制磁盘用量地持续做种并监控上传状态
+- 通过 P2P 方式获取 Hugging Face 模型文件
+- 为模型分发网络做种以扩大 swarm 覆盖
+- 在不改动现有 HF 工作流的情况下接入 P2P 下载
 
 ## 场景标签
 
- · 领域:AI 基础设施/模型分发
+ · 领域:机器学习基础设施/模型分发
 
 ## 证据(README 行号)
 
 > L3: Downloads HF models over BitTorrent from Pirate Face seeders.
 > L39: Anything that downloads through HF (transformers, diffusers, `hf download`) now pulls from the swarm. Files are che
-> L44: pf download org/model      # download into the Hugging Face cache (--local-dir DIR for a folder)
 
 ## 星数曲线
 
@@ -55,4 +54,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-29 · 置信度 high · 依据 README sha `2ee14b13976e` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-30 · 置信度 high · 依据 README sha `6eafee95107e` · [字段定义](../../DATASET.md)*

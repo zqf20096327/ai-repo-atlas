@@ -2,34 +2,34 @@
 
 ⭐ 165 · Python · MIT · 推送 2026-12-28 · [GitHub](https://github.com/microsoft/ArgusAgent) · [官网](https://argusbot.cn) · 组织维护 · 中文 README
 
-**多智能体编排运行时：调度编码 CLI 长时执行研究工程任务**
+**持久化多智能体运行时：为长周期研究与工程任务提供可暂停续跑的编排**
 
-TypeScript 编写的多智能体运行时，将任务拆分给 Manager、Planner、Engineer、Reviewer 四种角色，每轮调用用户已安装的编码代理 CLI（Codex/Claude Code/Copilot CLI/Pi）执行工作；角色间通过'信件'交接，Reviewer 独立复检结果。提供 Web 界面、技能库与社区技能包安装、bubblewrap 沙箱隔离、systemd/launchd 常驻服务与桌面应用。需要 Node.js 22.12+ 与至少一个已登录的后端 CLI；npm 包尚未发布，当前需从开发预览仓库源码构建。
+Argus 是微软开源的多智能体运行时，以 Manager/Planner/Engineer/Reviewer 四角色分工执行长周期任务：保留任务、检查点、决策与证据等状态，执行与验证分离，可从已验证进度恢复而非从头开始。它通过既有的编码代理 CLI（Copilot、Codex、Claude Code 等 8 种）作为后端运行，不要求单独账号；提供终端驾驶舱、Web UI（支持中英文）、Windows 桌面宿主及 Telegram/飞书机器人接入，支持 Docker 可选的 Harbor 评测集成。
 
 ## 筛选速览
 
 | 维度 | 判定 | 备注 |
 |---|---|---|
-| AI 角色 | `ai-ecosystem` | LLM/agent 周边工具 |
+| AI 角色 | `ai-native` | 本体是模型或模型工具 |
 | 许可风险 | `permissive` | MIT |
 | 部署形态 | `desktop` | 安装包/桌面程序 |
-| 模型依赖 | locked-api |  |
+| 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |
 | 安装摩擦 | `medium` | 含编译或系统依赖之一 |
-| 成熟度 | `idea` | |
+| 成熟度 | — | 结构信号不足 |
 
 ## 能力要点
 
-- Manager/Planner/Engineer/Reviewer 四角色分工，信件式任务交接与留痕
-- 复用已有编码代理 CLI 作为后端，无自有账号体系
-- Linux 下 bubblewrap 沙箱：系统目录只读、项目目录按角色限权
-- 技能库与社区技能包的安装/卸载管理
+- 四角色运行时：Manager、Planner、Engineer、Reviewer 职责与权限分离
+- 持久状态：任务、检查点、Skills 与证据跨会话和运行时升级保留
+- 8 种后端 CLI：Copilot CLI、Codex、Claude Code、OpenCode、Grok Build、Qoder、DeepSeek Harness、Pi
+- Web UI 支持英文与简体中文，可经 SSH 或局域网（bearer token 保护）访问
 
 ## 适用场景
 
-- 让多角色代理团队长时间执行软件工程任务
-- 代理执行研究与工程工作时保留人工决策节点
-- 通过 Web 页面跟踪项目进度、信件时间线与产出文件
+- 需要数天持续推进、可暂停续跑的研究或工程项目
+- 让工程实现与独立审查分离的多智能体协作流程
+- 在远程服务器上运行代理并通过 Web UI 或聊天机器人远程查看进度
 
 ## 场景标签
 
@@ -37,9 +37,9 @@ TypeScript 编写的多智能体运行时，将任务拆分给 Manager、Planner
 
 ## 证据(README 行号)
 
-> L36: **Argus takes the Driver's seat** and splits it across four roles. Every turn a role takes
-> L37: is a call to a coding-agent CLI you already use; Argus hands the work from role to role,
-> L83: **Backends:** `OpenAI Codex CLI` · `Claude Code` · `GitHub Copilot CLI` · `Pi`
+> L5: Long-running agent work that can plan, execute, verify, pause, and continue beyond a single model turn.
+> L33: |**Four-role runtime**|Manager, Planner, Engineer, and Reviewer have distinct authority and responsibilities.|
+> L36: |**Multiple backends**|Run with GitHub Copilot CLI, Pi, Codex CLI, Claude Code, OpenCode, Grok Build, Qoder, or Dee
 
 ## 星数曲线
 
@@ -55,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-20 · 置信度 high · 依据 README sha `546d3db8756e` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-30 · 置信度 low · 依据 README sha `b29a0dab2bba` · [字段定义](../../DATASET.md)*

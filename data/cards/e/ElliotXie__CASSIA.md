@@ -1,10 +1,10 @@
 # ElliotXie/CASSIA
 
-⭐ 114 · Python · MIT · 推送 2026-12-28 · [GitHub](https://github.com/ElliotXie/CASSIA) · [官网](https://elliotxie.github.io/CASSIA/) · 组织维护 · 中文 README
+⭐ 114 · Python · MIT · 推送 2026-12-28 · [GitHub](https://github.com/ElliotXie/CASSIA) · [官网](https://elliotxie.github.io/CASSIA/) · 组织维护
 
-**用多智能体 LLM 对单细胞测序数据做细胞类型注释**
+**给生信研究者的单细胞 RNA 数据细胞类型注释工具**
 
-CASSIA（Collaborative Agent System for Single-cell Interpretable Annotation）以多智能体 LLM 流水线对单细胞 marker 数据进行细胞类型注释，核心功能包括批量注释、质量评分、AnnotationBoost 难聚类处理、亚聚类与自动合并、自动基准评测。提供 Python 包与 CLI、R 包及 Web UI（cassia.bio）三种使用方式。任何 OpenAI 兼容 API 端点均可接入，也支持本地 LLM；首次使用需配置 API key。结果以带完整分析历史的 HTML 报告输出。
+基于多 Agent LLM 的单细胞细胞类型注释框架，提供 Python 包、CLI 与 R 包三种使用方式，并附在线 Web UI。工作流为读取 Seurat/Scanpy 的 marker 基因表，调用 LLM 对各 cluster 生成可解释的细胞类型注释，支持批量注释、亚群细分、质量评分与 AnnotationBoost 精炼 agent，输出 HTML 报告。模型接入通过 API key 配置，兼容 OpenAI 格式端点与本地模型；注释结果依赖所配置模型的能力。
 
 ## 筛选速览
 
@@ -20,26 +20,26 @@ CASSIA（Collaborative Agent System for Single-cell Interpretable Annotation）�
 
 ## 能力要点
 
-- 多智能体 LLM 单细胞注释流水线，含批量注释、质量评分与 AnnotationBoost 难聚类增强
-- 支持任意 OpenAI 兼容 API 端点及本地 LLM（localhost 免 API key）
-- 提供 Python 包+CLI、R 包、Web UI 三种使用方式
-- 内置自动注释基准评测，用 LLM 自动评估结果
+- 读取 Seurat/Scanpy marker 表并批量注释多个 cluster
+- 自动质量评分与 AnnotationBoost agent 精炼难定 cluster
+- 支持任意 OpenAI 兼容端点及 Ollama/LM Studio 本地模型
+- 提供 Python、CLI 与 R 包及在线 Web UI 四种入口
 
 ## 适用场景
 
-- 对 Seurat/Scanpy 输出的 marker 数据做细胞类型自动注释
-- 对注释置信度低的聚类运行 AnnotationBoost 深入分析
-- 批量评测不同 LLM 在单细胞注释任务上的准确率与成本
+- 对单细胞 RNA-seq 数据的各 cluster 自动标注细胞类型
+- 对不同 LLM 在注释任务上的准确率与成本做基准评测
+- 在本地运行开源模型以保护数据隐私
 
 ## 场景标签
 
-`多智能体` `模型评测` `科研工具` · 领域:Agent 开发
+`多智能体` `科研工具` `模型评测` · 领域:Agent 开发
 
 ## 证据(README 行号)
 
 > L3: **CASSIA** (Collaborative Agent System for Single-cell Interpretable Annotation) is a tool that enhances cell type a
-> L115: **You only need one API key to use CASSIA.** We recommend OpenRouter since it provides access to most models (Open
-> L204: Xie, E., Cheng, L., Shireman, J. et al. CASSIA: a multi-agent large language model for automated and interpretable
+> L166: You can choose any model for annotation and scoring. CASSIA also supports custom providers (e.g., DeepSeek) and lo
+> L157: runCASSIA_batch(
 
 ## 星数曲线
 
@@ -55,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-18 · 置信度 high · 依据 README sha `359a890b6036` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-30 · 置信度 high · 依据 README sha `f6c2a58142f7` · [字段定义](../../DATASET.md)*

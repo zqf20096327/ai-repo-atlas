@@ -2,9 +2,9 @@
 
 ⭐ 153 · JavaScript · MIT · 推送 2026-12-28 · [GitHub](https://github.com/dtzp555-max/ocp) · 个人维护
 
-**把 Claude Pro/Max 订阅转成本地 OpenAI 兼容 API 的代理**
+**把 Claude Pro/Max 订阅转为 OpenAI 兼容 API 的本地代理**
 
-OCP 是一个本地代理服务：将 OpenAI 协议的 /v1/chat/completions 请求翻译为官方 claude CLI 的 stream-json 调用，从而让任何接受 OPENAI_BASE_URL 的 IDE 插件或客户端使用现有 Claude Pro/Max 订阅。提供 LAN 多用户密钥、按 key 的日/周/月配额、可选的按 key 隔离响应缓存（singleflight 防击穿）、长推理 SSE 心跳。设计上紧密对齐 cli.js 实际行为并有 CI 守护，不做协议扩展、不补丁二进制。Node.js 22.13+，Windows 有功能限制（无 TUI 模式与 ocp CLI）。
+OCP 在 localhost:3456 将 OpenAI 兼容的 /v1/chat/completions 请求翻译为官方 claude CLI 的 stream-json 调用，从而让任意支持 OPENAI_BASE_URL 的工具（Cline、Aider、Continue.dev 等）使用已有订阅，无需单独 API key。关键机制：LAN 多用户 per-key 令牌与配额、可选 SHA-256 响应缓存（singleflight 防击穿）、长推理 SSE 心跳（opt-in）、以 ALIGNMENT.md 约束端点与 cli.js 对齐并用 CI 阻断漂移。限制：仅支持 Claude；Windows 不支持 TUI 模式与 ocp CLI；Anthropic 计费政策存在变动风险（README 中有说明）。
 
 ## 筛选速览
 
@@ -20,25 +20,24 @@ OCP 是一个本地代理服务：将 OpenAI 协议的 /v1/chat/completions 请�
 
 ## 能力要点
 
-- LAN 多用户密钥，每设备独立 token、用量跟踪与一键吊销
-- 按 key 的日/周/月请求配额与可选响应缓存
-- cli.js 对齐契约（ALIGNMENT.md）+ CI 阻止臆造端点的 PR
-- ocp-connect 一条命令自动配置客户端并探测 Cline/Cursor/Continue.dev/opencode
+- LAN 多用户 per-key 鉴权、独立用量跟踪与每日/每周/每月配额
+- 响应缓存按 key 隔离，singleflight 防并发击穿（默认关闭）
+- 以 ci 强制对齐 cli.js 端点，阻止引入不存在的端点
+- ocp-connect 一条命令自动配置客户端并检测已装 IDE 工具
 
 ## 适用场景
 
-- 让 Cline、Aider、Continue.dev 等 IDE 插件复用已有的 Claude 订阅
-- 家庭/团队通过 LAN 共享一个订阅并按设备设配额
-- 在 Pi/NAS/VPS 等无头设备上托管代理并管理密钥
+- 让多台设备上的 IDE 复用同一个 Claude 订阅
+- 给家庭成员的设备分别设置每日请求配额
+- 为长时推理场景保持 SSE 连接不被代理超时断开
 
 ## 场景标签
 
-`模型网关` · 领域:Agent 开发
+ · 领域:LLM 基础设施/API 代理
 
 ## 证据(README 行号)
 
 > L11: OCP turns your Claude Pro/Max subscription into a standard OpenAI-compatible API on localhost. Any tool that speaks
-> L34: - **`cli.js` alignment + CI guardrail.** LLM-assisted code drifts easily — it's tempting to invent plausible-lookin
 > L163: OCP translates OpenAI-compatible `/v1/chat/completions` requests into `claude --output-format stream-json` CLI cal
 
 ## 星数曲线
@@ -55,4 +54,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-26 · 置信度 high · 依据 README sha `bef4f6e5a674` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-30 · 置信度 mid · 依据 README sha `3b49c2f1c9ad` · [字段定义](../../DATASET.md)*

@@ -2,9 +2,9 @@
 
 ⭐ 345 · JavaScript · MIT · 推送 2026-12-29 · [GitHub](https://github.com/ClawLabsAI/free-ai-models) · [官网](https://www.zerolimitai.com/developers?utm_source=github&utm_medium=repo_about) · 组织维护
 
-**每日更新的免费 LLM API 排名清单与数据接口**
+**免费 LLM API 每日更新的排名清单，附数据 JSON**
 
-以列表形式收录当前可用的免费 LLM API，每日由仓库内 score.js 脚本按公开基准与 LM Arena 评分重算排序，并将结果与输入快照输出为 data/models.json。每条记录标注实际服务方、是否用提示词训练、保留时长、上下文/输出上限、工具支持与实时可用状态。附各免费供应商的 base_url 与限额表，id 采用 OpenRouter 格式，可直接用于 OpenAI SDK、LiteLLM 及 Cline 等编码工具；维护者另运营 ZeroLimitAI 路由服务。读取无需密钥，重新生成需 node 环境。
+每日更新的免费 LLM API 清单：按公开基准指数与 LM Arena 评分合成的开放评分排名 15 个免费聊天模型，并标注每个托管方是否会用用户提示词训练及保留时长。数据以 models.json 逐日重生成并保留历史快照，评分方法为可读可重跑的纯 JS 脚本，可通过 npm 测试与重建排名。附各托管方 base_url、免费额度与限制表，以及 ZeroLimitAI 托管路由的实时状态列。MIT 许可，读取数据无需 API key。
 
 ## 筛选速览
 
@@ -13,23 +13,24 @@
 | AI 角色 | `ai-knowledge` | 知识聚合/清单类 |
 | 许可风险 | `permissive` | MIT |
 | 部署形态 | `None` |  |
-| 模型依赖 | locked-api |  |
+| 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |
 | 安装摩擦 | `low` | 无编译、无系统依赖或容器化 |
 | 成熟度 | — | 结构信号不足 |
 
 ## 能力要点
 
-- 每日自动重算的质量排序，方法与输入全部公开可复现
-- 标注每个免费端点服务方是否用提示词训练及保留时长
-- data/models.json 稳定 URL 供程序消费，每日快照留存
-- 汇总 OpenRouter/Groq/Google AI Studio 等免费限额与限制表
+- models.json 每日重生成，历史快照存于 data/history/
+- 开放评分脚本 score.js 可改权重并重跑排名
+- 逐模型标注托管方数据使用政策与提示词保留时长
+- 附 OpenRouter/Groq/Google AI Studio 等免费额度与限制表
 
 ## 适用场景
 
-- 选免费模型 API 时查看每日排名与可用性
-- 程序化读取 models.json 按条件筛选无训练用途的模型
-- 查询各家免费额度、base_url 与数据政策后再接线
+- 选免费 LLM API 前查看哪个托管不会用我的提示词训练
+- 用 jq 或脚本读取当日最佳免费模型 id
+- 接入 Cline/Aider 等编码工具时挑支持工具调用的免费模型
+- 对评分权重有异议时改脚本重跑并提交 PR
 
 ## 场景标签
 
@@ -55,4 +56,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-28 · 置信度 high · 依据 README sha `2f940de97561` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-30 · 置信度 high · 依据 README sha `687cc56295a8` · [字段定义](../../DATASET.md)*

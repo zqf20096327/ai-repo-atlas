@@ -2,9 +2,9 @@
 
 ⭐ 100 · TypeScript · AGPL-3.0 · 推送 2026-12-29 · [GitHub](https://github.com/trafficflowhq/ohmail) · [官网](https://ohmail.app) · 组织维护
 
-**面向个人用户的本地优先邮件/日历客户端，可选 AI 分拣**
+**面向已有邮箱的同意优先邮件客户端，可自托管**
 
-ohmail 是连接现有邮箱（Gmail、iCloud、Fastmail、Microsoft 365 及任意 IMAP）的 consent-first 邮件客户端：首次来信者进入 Screener 等待用户按地址或域名决定，新闻通讯与账单自动归入 News/Receipts 分类，每次决定生成可读可撤销的规则，归档通过普通 IMAP move 完成，设置以版本化 JSON 存于邮箱内可随时迁移。提供桌面端、手机端、浏览器端与自托管服务器（Docker Compose），支持英文与德文。AI 建议与草稿为可选功能，可使用自有 API key 或本地模型。
+ohmail 是一个 consent-first 的邮件与日历客户端，连接用户已有邮箱：首次来信者进入 Screener 等待用户按地址或域名决定，通讯/订单/发票自动分入 News 与 Receipts，同意的发件人进入 Ohbox；每次决定生成可读可撤销的规则，归档通过 IMAP 移动完成，设置以版本化 JSON 消息存在邮箱内。提供桌面端（Linux/macOS/Windows 安装包）、移动端、浏览器访问及 Docker Compose 自托管服务端，AI 建议与草稿为可选项，支持本地或云端模型，界面有英文与德文及两种外观。
 
 ## 筛选速览
 
@@ -20,26 +20,25 @@ ohmail 是连接现有邮箱（Gmail、iCloud、Fastmail、Microsoft 365 及任�
 
 ## 能力要点
 
-- Screener 首次来信筛选，按地址或域名一次性决定并生成可撤销规则
-- 设置以版本化 JSON 消息存于邮箱，多端同步且可随时离开
-- AI 建议与草稿可选，支持自有 key 或本地模型
-- 桌面、手机、浏览器与自托管服务器多端部署
+- Screener 首次来信筛选，决定生成可读可撤销规则
+- 设置以版本化 JSON 存于邮箱内，可随时迁移
+- 支持 Gmail、iCloud、Fastmail、Microsoft 365 及任意 IMAP 服务器
+- AI 建议与草稿可选，可用自有 key 或本地模型
 
 ## 适用场景
 
-- 在现有 IMAP/Gmail/iCloud 邮箱上做同意制来信分拣
-- 自托管邮件服务并保留数据可迁移性
-- 无遥测的隐私优先邮件客户端
+- 把杂乱收件箱按同意/新闻/收据分类整理
+- 自托管一套连接已有邮箱的邮件与日历服务
+- 隐私优先场景下用本地模型处理邮件草稿
 
 ## 场景标签
 
-`工作流自动化` · 领域:效率与自动化
+ · 领域:办公/邮件工具
 
 ## 证据(README 行号)
 
 > L22: ohmail is a consent-first mail client for the mailboxes you already have. People who write to you for the first tim
-> L47: The whole stack (for web, desktop and phone, Calendar included) runs on your own box with Docker Compose, free and 
-> L91: AGPL-3.0 for the whole program: desktop, phone, web and server. The name and the icon are covered by TRADEMARK.md.
+> L5:  On your own mailboxes. &nbsp;AI accelerated if&nbsp;you&nbsp;want&nbsp;it. On &nbsp;Linux, &nbsp;macOS, &nbsp;Windo
 
 ## 星数曲线
 
@@ -55,4 +54,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-28 · 置信度 high · 依据 README sha `7ea454d89537` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-30 · 置信度 high · 依据 README sha `54c712ef439b` · [字段定义](../../DATASET.md)*

@@ -2,9 +2,9 @@
 
 ⭐ 106 · MIT · 推送 2026-12-29 · [GitHub](https://github.com/Scottcjn/awesome-agents) · [官网](https://rustchain.org) · 个人维护
 
-**AI agent 平台、框架、协议与工具的资源清单**
+**AI agent 平台、框架、协议与工具的策展清单**
 
-以 awesome 清单形式收录 AI agent 生态资源，按章节分类：平台（托管服务与自主 agent 产品）、框架（LangChain、CrewAI、Autogen 等程序化构建库）等，并涵盖多智能体框架、agent 间通信协议、社交平台、区块链激励系统与可观测性工具。每条为一句话简介并附仓库/产品链接。面向需要查找、比较 agent 构建与部署工具的开发者。可见范围内未包含本清单自身的安装说明。
+一份按类别组织的 AI agent 生态资源清单，收录托管平台、编程框架、通信协议、工具集成与可观测性资源等条目，每个条目附一句话描述与项目链接。覆盖从多 agent 协作框架、agent 间通信协议到社交平台、区块链激励系统与监控工具的范围。清单为纯目录形态，本身不提供运行能力，读者按条目自行访问对应项目；内容以英文条目列表呈现，持续更新收录新项目。
 
 ## 筛选速览
 
@@ -20,15 +20,15 @@
 
 ## 能力要点
 
-- 按 Platforms / Frameworks 等章节分类收录 agent 生态条目
-- 覆盖范围包括多智能体框架、通信协议、社交平台、区块链激励与可观测性工具
-- 收录条目涵盖 Claude Code、Dify、LangChain 等大量具名产品与框架
+- 按 Platforms / Frameworks 等类别组织的 agent 资源目录
+- 覆盖平台、框架、协议、工具与可观测性等生态维度
+- 每条目附一句话描述，标注开源属性与曾用名（如 OpenDevin→OpenHands）
 
 ## 适用场景
 
-- 为智能体项目挑选合适的框架或托管平台
-- 了解 agent 基础设施生态中各类工具的分类情况
-- 按类别浏览寻找社交、安全、运维等场景的 agent 工具
+- 为构建 agent 应用寻找合适的框架或平台
+- 调研多 agent 协作与通信协议的现状
+- 了解 agent 基础设施生态的收录全景
 
 ## 场景标签
 
@@ -38,7 +38,6 @@
 
 > L5: > A curated list of AI agent platforms, frameworks, protocols, tools, and resources.
 > L7: AI agents are autonomous software entities that perceive their environment, make decisions, and take actions to achi
-> L64: ## Frameworks
 
 ## 星数曲线
 
@@ -54,4 +53,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-28 · 置信度 high · 依据 README sha `6de4a9983fbe` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-30 · 置信度 high · 依据 README sha `48f86dd26938` · [字段定义](../../DATASET.md)*

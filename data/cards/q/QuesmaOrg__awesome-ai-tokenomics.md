@@ -2,9 +2,9 @@
 
 ⭐ 234 · Python · CC0-1.0 · 推送 2026-12-28 · [GitHub](https://github.com/QuesmaOrg/awesome-ai-tokenomics) · 组织维护
 
-**面向 LLM 与编码代理使用者的 AI token 成本治理清单**
+**AI token 成本经济学策展清单：计量、优化与治理工具**
 
-以 awesome 清单形式组织 AI token 经济学资源：按 Monitor（用量监控与仪表盘）、Optimize（缓存、本地模型、压缩、上下文工程、成本控制、网关代理）等类别收录工具、论文、基准与厂商文档，每条标注类型与许可证，GitHub 托管工具附带最近提交徽章。服务对象为使用 LLM 与编码代理并需要理解、计量和压缩 token 开支的开发者与团队。清单本身不提供安装命令，仅聚合第三方条目。
+围绕 LLM 与编码 agent 的 token 经济整理的 awesome 清单，按 Monitor（用量仪表盘、eBPF 采集、可观测性、追踪）、Optimize（缓存、本地模型、压缩、上下文工程、成本控制、网关代理）分类组织条目，覆盖工具、论文、基准与厂商页面。每条目带许可证类型与工具/论文/基准等种类标记，GitHub 工具附最近提交徽章。定位为索引型资源，本身不提供运行功能。
 
 ## 筛选速览
 
@@ -20,16 +20,15 @@
 
 ## 能力要点
 
-- 按监控、缓存、压缩、上下文工程、成本控制、网关代理分类组织条目
-- 每条带类型徽章（tool/paper/bench/data/co/report）与许可证标注
-- 收录本地日志用量计量工具与 eBPF 内核层捕获方案
-- 覆盖语义缓存、KV 缓存与上下文压缩等技术路线
+- 按 Monitor/Optimize 两大类组织 token 成本相关条目
+- 条目带种类徽章（tool/paper/bench/data/co/report）与许可证信息
+- 覆盖用量监控、缓存、prompt 压缩、上下文工程、网关预算控制等主题
 
 ## 适用场景
 
-- 查找监控 Claude Code/Codex 用量与配额的工具
-- 调研 agent 上下文压缩与提示缓存优化方法
-- 了解 LLM 成本观测与预算控制方案选项
+- 查找监控编码 agent token 用量与费用的工具
+- 研究 prompt 缓存与上下文压缩的优化方案
+- 为 LLM 网关选型预算与限流方案做调研
 
 ## 场景标签
 
@@ -38,7 +37,7 @@
 ## 证据(README 行号)
 
 > L1: # Awesome AI Tokenomics Awesome
-> L5: Tools, papers, benchmarks, and vendor pages on what AI tokens cost and where they go.
+> L3: > Pricing, measurement, optimization, and governance of tokens used by AI models.
 > L11: Each entry ends with a kind badge: tool: MIT (blue, with the license when known), or a gray badge for paper, bench,
 
 ## 星数曲线
@@ -55,4 +54,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-28 · 置信度 high · 依据 README sha `dda848dd1f79` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-30 · 置信度 high · 依据 README sha `7dda2f5c8eb3` · [字段定义](../../DATASET.md)*

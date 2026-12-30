@@ -2,9 +2,9 @@
 
 ⭐ 94 · TypeScript · MIT · 推送 2026-12-29 · [GitHub](https://github.com/gtapps/hermitd) · [官网](https://hermitd.dev) · 组织维护
 
-**本地自托管的常驻 Claude Code Agent 插件**
+**自托管、可定制的持久化 Claude Code 常驻 agent 插件**
 
-以 Claude Code 插件形式安装的常驻 Agent：运行在用户自己的机器与 Claude 订阅上，支持通过 Discord、Telegram、iMessage 等聊天渠道派发任务并接收结果。可自定义提示词、容器、技能、hooks、MCP 服务器与 mods，并提供心跳例程、定时任务、页面监视、内置 agent-browser、持久化知识库（raw/ → compiled/ wiki）、会话恢复 watchdog、评测与用量控制等机制。支持 Linux/macOS/WSL2，可经 Docker Compose 部署，需 Claude Code 2.1.354+ 与 Bun 1.5.0+。
+以 Claude Code 插件形式运行的常驻 agent：每个 agent 独立文件夹与 Git 仓库，支持持续工作状态、会话交接、外部 watchdog 会话恢复、心跳与定时例程、聊天渠道分派任务。可自定义 prompt、容器、skills、hooks、MCP servers 与 mods，提供角色与权限控制、用量上限、dashboard 与 evals。依赖既有 Claude 订阅或 API key，支持插件安装、bootstrap 脚本与 Docker Compose 部署三种安装路径。
 
 ## 筛选速览
 
@@ -20,16 +20,16 @@
 
 ## 能力要点
 
-- 以 Claude Code 插件运行，无需新增 wrapper 或独立 agent loop，可复用原生插件、Artifacts 与 evals
-- 多用户、多渠道接入（Discord/Telegram/iMessage/兼容渠道），支持逐人/逐聊天权限与审批策略
-- 心跳、例程、监视与 Monitor 预检可在模型外运行以节省 token
-- 支持导入 OpenClaw/Hermes 等其他 Agent 的技能、插件与聊天平台配置
+- 作为 Claude Code 插件运行，沿用原生 plugins、Artifacts 与 evals
+- 支持 Discord、Telegram、iMessage 等渠道接入与多用户权限控制
+- 心跳检查与例程 precheck 在模型外运行，节省 token
+- raw/ 到 compiled/ 的知识维护与 /recall 会话检索
 
 ## 适用场景
 
-- 为个人或团队搭建一个常驻本地、通过聊天软件派任务的 Claude Agent
-- 让 Agent 定时巡检网页、跑例行任务并在有变化时主动通知
-- 在团队群聊中让成员各自认领和跟踪任务，并按聊天配置权限
+- 让 agent 在自己机器上 7x24 常驻执行定时与主动任务
+- 团队通过现有聊天渠道共同分派工作并管理权限
+- 从 OpenClaw/Hermes 等其他 agent 迁移并复用其插件
 
 ## 场景标签
 
@@ -38,8 +38,8 @@
 ## 证据(README 行号)
 
 > L4:  Claude Code Plugin
-> L10: # Always-on Claude Code agent, local, fully customizable.
-> L14: Make it yours: change its prompt and container, add skills, routines, hooks, MCP servers and mods, and build your o
+> L10: # Persistent Claude Code agent, local, fully customizable.
+> L14: **Make it yours.** Change its prompt and container, add skills, routines, hooks, MCP servers and mods, and build yo
 
 ## 星数曲线
 
@@ -55,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-28 · 置信度 high · 依据 README sha `07d7e7404019` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-30 · 置信度 high · 依据 README sha `9262556d8595` · [字段定义](../../DATASET.md)*

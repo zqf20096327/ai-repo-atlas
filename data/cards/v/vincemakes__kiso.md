@@ -1,10 +1,10 @@
 # vincemakes/kiso
 
-⭐ 100 · TypeScript · MIT · 推送 2026-12-29 · [GitHub](https://github.com/vincemakes/kiso) · [官网](https://kiso.work) · 个人维护 · 中文 README
+⭐ 100 · TypeScript · MIT · 推送 2026-12-29 · [GitHub](https://github.com/vincemakes/kiso) · [官网](https://kiso.work) · 个人维护
 
-**持久化终端编码 agent 运行框架，崩溃可恢复**
+**终端与浏览器的持久化编码 Agent 框架**
 
-kiso 是一个用 TypeScript 编写的持久化 agent harness：内核限定在 2,200 行以内，其上构建了终端与浏览器两个编码 agent。核心机制为事件溯源式的持久会话存储（JSONL 日志），崩溃或 kill -9 后可从已提交前缀恢复，副作用结果未知的命令交由用户裁决而非静默重跑；支持四种审批模式、后台任务、上下文自动压缩、项目记忆笔记与 .mjs 扩展（内置 MCP、skills、subagents 等）。以 npm 全局包分发，支持 macOS 与 Linux，Windows 尚不支持。面向自行构建 agent 的开发者与在终端使用编码 agent 的用户。
+kiso 是一个持久化 agent 框架与编码 Agent：核心是 2,200 行 TypeScript 内核，会话为可读 JSONL 日志，崩溃或 kill -9 后可从已提交前缀恢复，副作用结果未知的命令交人工确认而非重复执行。提供终端 TUI 与本地浏览器界面（kiso web）两种形态，支持后台任务、审批模式链、上下文自动压缩、项目记忆、会话互发消息，并以 SDK（agent 工厂、会话存储、类型化事件流）供自行构建 Agent。仅支持 macOS 与 Linux，需 Node ≥ 22，不支持 Windows。
 
 ## 筛选速览
 
@@ -20,17 +20,17 @@ kiso 是一个用 TypeScript 编写的持久化 agent harness：内核限定在 
 
 ## 能力要点
 
-- 事件溯源持久会话：崩溃或 kill -9 后 kiso resume 从已提交前缀恢复
-- 终端与浏览器（kiso web）同一 agent，会话可在两侧接续
-- 四种审批模式与 deny>allow>ask 规则链，内置破坏性命令拒绝
-- harness 以库形式提供：会话存储、agent 工厂与类型化事件流
+- 崩溃或 kill -9 后 kiso resume 从持久化已提交前缀继续会话
+- 终端与浏览器同一 Agent，会话可在两端无缝交接
+- 四种审批模式（default/accept-edits/plan/full-access）与不可恢复路径硬拒绝
+- 2,200 行上限的内核，57 个 ADR 与每次发布的基准测试
 
 ## 适用场景
 
-- 长时间运行的编码任务在崩溃后从中断处继续
-- 在不同模型（DeepSeek/Claude/GPT/兼容端点）之间切换运行 agent
-- 通过浏览器或手机远程跟进本机 agent 的运行与审批
-- 基于 kiso-runtime 库自行构建带持久会话的 agent
+- 在终端用可换模型的编码 Agent 完成改码、写测试、跑测试
+- 长任务中途中断后从断点恢复而不重复执行副作用
+- 自建 Agent 时复用其持久会话存储与事件流 SDK
+- 通过手机或浏览器远程跟进与审批运行中的任务
 
 ## 场景标签
 
@@ -38,6 +38,7 @@ kiso 是一个用 TypeScript 编写的持久化 agent harness：内核限定在 
 
 ## 证据(README 行号)
 
+> L3: ### A durable agent harness that picks up where it left off.
 > L6: A TypeScript kernel capped at 2,200 lines, and a coding agent built on it.
 > L21: - **You build agents yourself.** The harness is a library: a durable session store, an agent factory and a typed ev
 > L142: The agent is built on `@vincemakes/kiso-runtime`: a durable, append-only session store, an agent factory and a typ
@@ -56,4 +57,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-27 · 置信度 high · 依据 README sha `0bf5d1c07355` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-30 · 置信度 high · 依据 README sha `b90dbe5f692b` · [字段定义](../../DATASET.md)*

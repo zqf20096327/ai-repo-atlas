@@ -2,9 +2,9 @@
 
 ⭐ 205 · C# · MIT · 推送 2026-12-28 · [GitHub](https://github.com/Glade-tool/glade-mcp) · [官网](https://www.gladekit.com/) · 组织维护
 
-**将 AI 客户端接入 Unity/Godot 编辑器的 MCP 服务器**
+**把 MCP 兼容 AI 客户端接入 Unity/Godot 编辑器的 MCP 服务器**
 
-GladeKit MCP 通过编辑器桥接插件把 Claude Code、Cursor、Windsurf 等 MCP 兼容客户端连接到 Unity（2021.3+，275 个工具/20 类）或 Godot（4.4+，116 个工具/17 类）编辑器，提供场景/脚本/资源操作、一键玩法脚手架模板、截图与运行时事件验证循环、引用查找与符号重命名、构建导出，以及 GLADE.md 项目上下文与脚本语义搜索。MCP 服务器自动探测运行中的编辑器端口（Unity :8765 / Godot :8766）。核心功能免费本地运行；云智能层（RAG、跨会话记忆）需 API key。不支持的分支（如 Godot C#）需注意。
+GladeKit MCP 是一个模型上下文协议（MCP）服务器，通过编辑器桥接把 Cursor、Claude Code、Windsurf、Claude Desktop、Cline、VS Code 等 AI 客户端连接到 Unity（2021.3+，275 个工具）或 Godot（4.4+，116 个工具）编辑器。服务器自动探测运行中的引擎（Unity :8765 / Godot :8766）并暴露对应工具集，覆盖场景/节点/脚本/资源编辑、语义脚本搜索、验证循环（截图与运行时观测）、一键玩法脚手架与构建导出。核心功能本地免费，云端 RAG 与跨会话记忆需 API key。
 
 ## 筛选速览
 
@@ -20,27 +20,26 @@ GladeKit MCP 通过编辑器桥接插件把 Claude Code、Cursor、Windsurf 等 
 
 ## 能力要点
 
-- Unity 275 + Godot 116 个细分工具，单服务器自动探测引擎
-- 一键玩法脚手架（控制器、敌人、战斗、存档系统等）
-- 验证循环：游戏视图截图、运行时事件观察、可玩性探针
-- 脚本语义搜索与真正的 find_references/rename_symbol
+- Unity 275 个工具（20 类）+ Godot 116 个工具（17 类），服务器自动探测引擎
+- 验证循环：look_at_game_view 截图、运行时事件观测、可玩性探测
+- 一键玩法脚手架（控制器、敌人、战斗、菜单、存档）与真实 find_references/rename_symbol
+- 支持 Claude Code、Cursor、Windsurf、Claude Desktop、Cline、VS Code 等多客户端配置
 
 ## 适用场景
 
-- 让 AI 编码客户端直接操作 Unity/Godot 编辑器完成场景搭建
-- 通过脚手架模板快速生成玩家控制器与战斗系统
-- 用截图与运行时探针让 agent 自行验证构建结果
-- 对游戏项目脚本做引用查找与符号重命名重构
+- 让 AI 编程客户端直接操作 Unity/Godot 编辑器搭建场景与脚本
+- 通过 AI 代理完成构建导出前的验证与修复循环
+- 为游戏项目接入 GLADE.md 项目上下文与语义脚本搜索
 
 ## 场景标签
 
-`代码生成` · 领域:编码与开发
+`编码 Agent` · 领域:编码与开发
 
 ## 证据(README 行号)
 
 > L5: Connect Cursor, Claude Code, Windsurf, Claude Desktop, and other AI clients directly to your Unity or Godot editor.
 > L13: The MCP server auto-detects which editor is running (Unity on `:8765`, Godot on `:8766`) and exposes the matching t
-> L178: |Feature|GladeKit MCP|unity-mcp (CoplayDev)|godot-mcp (Coding-Solo)|
+> L197: All core features are **free and local**. The cloud intelligence layer is optional and requires a `GLADEKIT_API_KE
 
 ## 星数曲线
 
@@ -56,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-28 · 置信度 high · 依据 README sha `9ad87756c734` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-30 · 置信度 mid · 依据 README sha `f1eff0dd36ba` · [字段定义](../../DATASET.md)*

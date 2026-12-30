@@ -2,15 +2,15 @@
 
 ⭐ 76 · TypeScript · MIT · 推送 2026-12-28 · [GitHub](https://github.com/AKzar1el/mcp-geo) · [官网](https://geo-mcp.digestseo.com/audit) · 个人维护
 
-**自托管 MCP 服务器：监测品牌在 AI 回答中的曝光与引用**
+**给 SEO 从业者测量品牌在 AI 引擎中提及与引用的 MCP 服务器**
 
-一个免费、可自托管的 MCP 服务器（TypeScript / Cloudflare Workers），用于测量品牌在多家 AI 回答界面中的提及与引用情况，面向 SEO 从业者与代理机构。工作流：track_brand 注册品牌并生成起始问题（建议替换为独立的买家提问以避免偏差），refresh_brand 执行扫描（预览模式不发请求），check_visibility 查看分引擎得分与证据，compare_competitors 做竞品份额对比，get_observation_evidence 检查存储的原始观察。扫描使用用户自己的 provider API key 并可能产生费用；结果为时点采样而非排名保证。
+开源、可自托管的 MCP 服务器，用于测量品牌在 ChatGPT、Claude、Gemini、Perplexity 等 AI 问答界面上的提及与来源引用。工作流程为三步：track_brand 建立品牌与提示词，refresh_brand 触发扫描，check_visibility/get_citations 查看分数与证据；另提供竞品份额对比、分数不确定性上下界、提示词集可比性警告、未测量引擎原因标注等审计机制。本地 stdio 运行，需用户自备各引擎 API key，扫描可能产生费用；亦支持 Cloudflare 托管。
 
 ## 筛选速览
 
 | 维度 | 判定 | 备注 |
 |---|---|---|
-| AI 角色 | `ai-ecosystem` | LLM/agent 周边工具 |
+| AI 角色 | `ai-enhanced` | 去掉 AI 部分产品仍成立 |
 | 许可风险 | `permissive` | MIT |
 | 部署形态 | `desktop` | 安装包/桌面程序 |
 | 模型依赖 | — | README 未给出锁定关系 |
@@ -20,26 +20,26 @@
 
 ## 能力要点
 
-- track_brand / refresh_brand / check_visibility 等 MCP 工具链，支持 stdio 本地运行
-- 分引擎得分、覆盖度、分数不确定性区间与提示词集可比性检查
-- 竞品提及份额按引擎分解，附证据样本引用
-- 区分『答案中被提及』与『答案含品牌链接』两类观测
+- 提供 track_brand/refresh_brand/check_visibility/get_citations/compare_competitors 等 MCP 工具
+- 分数不确定性上下界与 per-engine 可用/预期提示词数分解
+- 提示词集可比性、配置可比性警告与未测量引擎原因关联
+- 区分品牌提及（engines_mentioned_in）与品牌链接出现（engines_with_brand_link）
 
 ## 适用场景
 
-- 审计品牌在 ChatGPT、Claude、Gemini、Perplexity 等回答中的曝光情况
-- 与竞品按引擎对比提及份额，发现引擎级覆盖缺口
-- 为 SEO/GEO 报告提供可核查的证据样本与历史趋势
+- 跟踪品牌在多个 AI 问答引擎中的提及与引用情况
+- 与竞品按引擎对比提及份额并抽取证据样本
+- 审计扫描覆盖缺口、历史身份变更与提示词集更替的影响
 
 ## 场景标签
 
- · 领域:SEO/AI 可见性监测
+`数据分析` · 领域:效率与自动化
 
 ## 证据(README 行号)
 
-> L16: **mcp-geo** is a free, self-hostable MCP server for measuring brand mentions and, where providers return them, sour
-> L22: **Your first local scan, after connecting the stdio MCP server:**
-> L54: Runs locally over stdio with your own API keys. Brands, scan history, and cached responses are stored on your machi
+> L17: **mcp-geo** is a free, self-hostable MCP server for measuring brand mentions and, where providers return them, sour
+> L55: Runs locally over stdio with your own API keys. Brands, scan history, and cached responses are stored on your machi
+> L57: **Runtime:** Node.js 22.13+ (CI exercises Node 22 and 24).
 
 ## 星数曲线
 
@@ -55,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-18 · 置信度 high · 依据 README sha `d9c1c999b3f9` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-30 · 置信度 high · 依据 README sha `542aa38fe607` · [字段定义](../../DATASET.md)*

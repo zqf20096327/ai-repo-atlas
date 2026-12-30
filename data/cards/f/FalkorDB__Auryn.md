@@ -2,9 +2,9 @@
 
 ⭐ 486 · Python · MIT · 推送 2026-12-29 · [GitHub](https://github.com/FalkorDB/Auryn) · [官网](https://falkordb.com/products/codegraph-auryn) · 组织维护
 
-**把代码库建成代码图，供编码代理经 MCP 查询调用关系**
+**把代码库建成 FalkorDB 代码图，供编码 agent 经 MCP 查询调用关系**
 
-由 FalkorDB 开发的本地工具：将代码库索引为 FalkorDB 中的代码图（函数/类/端点及 CALLS、EXTENDS 等边），编码代理通过 MCP 服务器查询该图，获得带文件与行号引用的调用者、影响面与路径答案。auryn install 一条命令完成安装、注册 MCP 到检测到的代理并建图；支持 16 种语言，内嵌 FalkorDB 无需单独服务，默认收集除索引外不写其他位置。提供 quickstart 查看器可直接浏览图。README 给出 Django 上的对照测量数据。
+Auryn 将本地代码仓库索引为 FalkorDB 中的代码图（函数、类、端点及调用/继承边），通过 MCP 服务器暴露 locate、related、path_between、run_cypher 等工具供编码 agent 查询，回答带 file:line 引用；支持 16 种语言，可在提交/保存时增量刷新图，可选采集 Git 历史与 GitHub 元数据。本地运行，无需账号、API key 或遥测；本地嵌入数据库仅支持 Apple Silicon macOS 与 glibc ≥2.34 的 Linux，其他平台需指向远程 FalkorDB。面向经常使用编码 agent 处理跨文件、跨仓库结构问题的开发者。
 
 ## 筛选速览
 
@@ -20,17 +20,17 @@
 
 ## 能力要点
 
-- 将代码库索引为 FalkorDB 代码图，代理经 MCP 查询并获 file:line 引用
-- 支持 16 种语言，本地运行，无账号、API key 与遥测
-- auryn install 一步注册到 Claude Code/Codex/Cursor 等多个代理
-- 提供 locate/related/path_between/impact_of_diff 等 MCP 工具与只读 Cypher
+- 将仓库构建为 FalkorDB 代码图，agent 经 MCP 查询并返回 file:line 引用
+- 提供 locate/related/path_between/impact_of_diff 等图查询工具，语义搜索默认开启
+- auryn install 一次注册到 Claude Code、Codex、Cursor、Copilot 等检测到的 agent，并支持各平台的插件安装方式
+- 本地嵌入 FalkorDB 运行，无需账号、API key、遥测；auryn quickstart 可直接启动图查看器
 
 ## 适用场景
 
-- 改动共享函数前查谁在调用它、改动签名会波及哪里
-- 合并 PR 前评估分支 diff 的影响范围
-- 接手陌生代码库时追踪请求从端点到数据库的路径
-- 多服务互相调用时跨仓库追踪调用链
+- 改动共享函数前让 agent 列出直接与间接调用方
+- 评估分支 diff 的影响范围后再合并 PR
+- 在不熟悉的代码库中追踪请求从端点到数据库的路径
+- 跨多个相互调用的服务仓库做结构化查询
 
 ## 场景标签
 
@@ -40,6 +40,7 @@
 
 > L7: Auryn builds a graph of your code, on your machine.
 > L72: It then registers the `auryn` MCP server with every agent it detects (Claude Code, Codex, GitHub Copilot and Cursor
+> L78: On Claude Code you can install the plugin instead, with no `pip install` step. It needs uv and an installed Python 
 
 ## 星数曲线
 
@@ -55,4 +56,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-28 · 置信度 mid · 依据 README sha `c92059e3e0de` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-30 · 置信度 mid · 依据 README sha `3e34b4a0154e` · [字段定义](../../DATASET.md)*

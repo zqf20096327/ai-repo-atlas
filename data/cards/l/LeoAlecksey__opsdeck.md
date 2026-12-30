@@ -2,9 +2,9 @@
 
 ⭐ 232 · TypeScript · MIT · 推送 2026-12-28 · [GitHub](https://github.com/LeoAlecksey/opsdeck) · [官网](https://leoalecksey.github.io/opsdeck/) · 个人维护
 
-**DevOps 工程师一体化工作台：终端、K8s、SSH、AI 集于一个应用**
+**DevOps 工程师单窗口工作台：集成终端、K8s、SSH 等模块**
 
-面向 Linux/Windows/macOS 的 DevOps 工作台应用，将多类运维工具整合在单一窗口：带 AI 的终端、Kubernetes 管理、SSH 连接、带 git 的 IDE、数据库、Web 面板、告警、笔记、任务与密码库（KeePass）。通过 ⊞ 按钮按需启用分区，支持在应用内更新，提供命令面板（Ctrl+Shift+P）。安装方式为从 Releases 下载对应操作系统的安装包，详细安装与配置文档在 Wiki 中。
+面向 Linux、Windows 和 macOS 的 DevOps 工作台应用，将多个运维功能集成到一个桌面应用中：带 AI 的终端、Kubernetes 管理、SSH 连接、带 git 的 IDE、数据库访问、Web 面板、告警、笔记、任务与密码存储。用户可通过按钮按需启用各分区，添加 SSH 主机、kubeconfig 等连接，并提供命令面板（Ctrl+Shift+P）与应用内更新。安装方式为从 Releases 下载对应系统安装包，文档以 Wiki 形式提供（俄文为主）。
 
 ## 筛选速览
 
@@ -20,25 +20,26 @@
 
 ## 能力要点
 
-- 终端、Kubernetes、SSH、IDE、数据库、告警、笔记、KeePass 单窗口集成
-- 终端内置本地 AI
-- 分区按钮按需启用功能模块，应用内更新
-- 跨 Linux/Windows/macOS 三平台分发安装包
+- 将终端、Kubernetes、SSH、IDE、数据库、告警等集成于单一应用
+- 支持按需启用的分区开关与命令面板（Ctrl+Shift+P）
+- 终端内集成 AI（本地 AI）能力
+- 跨平台安装包，支持应用内更新
 
 ## 适用场景
 
-- 在一个窗口里完成 SSH 连接与 Kubernetes 集群操作
-- 通过带 AI 的终端辅助命令编写与问题排查
-- 集中管理数据库连接、告警与密码库
+- 在一个窗口内完成 SSH 连接、Kubernetes 操作与数据库查询
+- 为多平台运维环境配置统一工作台
+- 通过 kubeconfig 接入集群进行日常管理
+- 在终端工作中调用 AI 辅助
 
 ## 场景标签
 
-`AI 助手` · 领域:对话与助手
+ · 领域:开发运维工具
 
 ## 证据(README 行号)
 
 > L8: **Рабочее место DevOps-инженера для Linux, Windows и macOS.** Терминал с AI, Kubernetes, SSH, IDE с git, базы данных
-> L14: Скачайте пакет для своей ОС из Releases. Требования, инструкции установки и сборки — в руководстве. Обновление из п
+> L19: 2. Добавьте SSH-хост, kubeconfig или другое подключение в соответствующем разделе.
 
 ## 星数曲线
 
@@ -54,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-11-30 · 置信度 mid · 依据 README sha `3fce2aa0957a` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-30 · 置信度 mid · 依据 README sha `b657885008b3` · [字段定义](../../DATASET.md)*

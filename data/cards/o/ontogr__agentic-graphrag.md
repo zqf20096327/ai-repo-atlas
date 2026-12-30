@@ -2,9 +2,9 @@
 
 ⭐ 212 · Python · Apache-2.0 · 推送 2026-12-29 · [GitHub](https://github.com/ontogr/agentic-graphrag) · [官网](https://ontogr.github.io/agentic-graphrag/) · 组织维护
 
-**为 agent 构建企业知识、对话与决策关联图谱的框架**
+**企业知识与 agent 决策链合一的 GraphRAG 框架**
 
-开源 Python 框架，将企业文档、agent 对话历史与决策过程组织为一张图谱，每个决策回链到其依据的文档片段与任务事件，支持跨会话恢复任务与来源变更后的决策复核。提供引用校验、文档范围限制、增量更新与版本化、混合检索（关键词+向量+社区报告）、本体驱动抽取等机制。可通过 MCP server 供 Claude Code/Codex 等客户端使用，也可在 Python 中以库形式运行内置 agent；图存储支持内嵌 Relate 或 Neo4j/FalkorDB。
+开源 Python 框架，用一张图连接企业知识、agent 会话历史与决策轨迹：每个决策回链到其依据的文档片段与任务事件，来源变更时决策被标记待复核。机制包括引用与溯源检查、本体驱动的受限抽取（模型不得增删类型）、结构感知切块（Docling 解析）、关键词/向量混合检索与 GraphRAG 全局搜索、增量更新与版本化、无服务器内嵌图库 Relate 或 Neo4j/FalkorDB 后端。可通过 MCP 供 Claude Code/Codex 使用，也可从 Python 调用。
 
 ## 筛选速览
 
@@ -20,26 +20,26 @@
 
 ## 能力要点
 
-- 决策溯源：每个决策记录依据片段，源文档变更时标记待复核
-- 本体驱动抽取：只返回 schema 声明的实体与关系类型，支持 OWL/RDFS、Pydantic、YAML、JSON 输入
-- 混合检索：RRF 融合关键词与向量，支持二跳关系搜索与 GraphRAG 式全局搜索
-- MCP server 接入 Claude Code/Codex，图存储含内嵌 Relate 与 Neo4j/FalkorDB 选项
+- 决策轨迹：决策回链片段与事件，来源变更触发复核
+- 本体驱动抽取：仅返回 schema 声明的实体与关系类型
+- 混合检索：RRF 融合关键词/向量，Leiden 社区报告做全局搜索
+- MCP server 接入 Claude Code/Codex，内嵌 Relate 图库免服务器
 
 ## 适用场景
 
-- 给 coding agent 一个可检索、可引用的项目知识图谱
-- 让 agent 跨会话恢复任务并只重跑未完成步骤
-- 对文档变更后的历史决策做复核管理
+- 让编码 agent 检索项目文档并引用读过的原文片段
+- 跨会话恢复 agent 任务，只重跑未完成步骤
+- 企业知识图谱上做带引用出处的问答
+- 文档更新后追踪哪些既有决策需要重新确认
 
 ## 场景标签
 
-`知识图谱` `RAG` `Agent 记忆` · 领域:Agent 开发
+`RAG` `知识图谱` · 领域:知识与检索
 
 ## 证据(README 行号)
 
 > L16: Agentic GraphRAG is an open source framework that builds one graph connecting your enterprise knowledge to the conv
 > L26: - **Local-first, pluggable LLMs and databases:** Through the MCP server, Claude Code, Codex, or another MCP client 
-> L43: Build the graph from your own code, then ask the built-in agent a question and get an answer with numbered sources.
 
 ## 星数曲线
 
@@ -55,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-24 · 置信度 high · 依据 README sha `88fd53b70405` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-30 · 置信度 high · 依据 README sha `e98de4a50f18` · [字段定义](../../DATASET.md)*

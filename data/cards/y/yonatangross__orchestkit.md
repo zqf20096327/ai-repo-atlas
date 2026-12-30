@@ -2,9 +2,9 @@
 
 ⭐ 329 · Shell · MIT · 推送 2026-12-29 · [GitHub](https://github.com/yonatangross/orchestkit) · [官网](https://orchestkit.dev) · 个人维护
 
-**给 Claude Code 等编码 agent 提供技能、agent 与 hook 的开源插件集**
+**为 Claude Code 等编码 agent 提供技能、agent 与 hook 的插件集**
 
-以 Claude Code 插件形式分发的工具集（ork），包含 35 个技能、30 个专用 agent 与 10 个 hook，用于给编码 agent 注入持久化的工程模式知识，并覆盖评审、测试、安全与记忆环节。hook 仅做防护类拦截（密钥、破坏性命令、网络执行、输出脱敏），不联网、不跑模型、不发遥测。除 Claude Code 外，同一套技能还打包适配 Cursor、Codex、Devin、OpenCode 等宿主，各宿主支持程度在 README 中以实测矩阵标注。需 Claude Code 2.1.350+ 才能用全部功能，Context7 MCP 为 25 个 agent 的前置依赖但需用户自行配置。
+OrchestKit 以 Claude Code 插件形式分发 35 个技能、30 个专用 agent（如 backend-architect、security-auditor）与 10 个 hook，为编码会话提供生产模式知识、任务路由与防护（秘密泄露、破坏性命令、输出脱敏）。同一插件面向 Cursor、Codex、Devin、OpenCode、Pi、Antigravity 等宿主打包，并给出各宿主按实测记录的支持矩阵。数据仅写入本地文件，shipped hook 不发起网络调用。Context7 为 25 个 agent 的前置依赖但由用户自行配置。
 
 ## 筛选速览
 
@@ -20,26 +20,26 @@
 
 ## 能力要点
 
-- 一个插件包含 35 技能、30 agent、10 hook
-- 10 个 hook 提供命令防护、秘密掩码与 MCP 输出脱敏
-- 8 个宿主（Claude Code/Cursor/Codex/Devin 等）的实测支持矩阵
-- hooks 仅写本地文件，无网络调用与遥测
+- 35 个技能、30 个 agent、10 个 hook 的单插件分发（MIT 许可，无账号）
+- 8 个编码宿主的支持矩阵，标注各宿主可用的技能/agent/hook 数量
+- 10 个 hook：秘密防护、破坏性命令拦截、输出脱敏、会话交接
+- hooks 仅写本地文件，无网络调用、无模型调用、无遥测
 
 ## 适用场景
 
-- 让 Claude Code 记住团队的技术栈与编码模式，不必每次会话重复解释
-- 在提交前自动跑测试并拦截危险命令与密钥泄露
-- 把同一套技能装到 Cursor/Codex/OpenCode 等不同编码 agent
+- 在多个编码 agent 之间复用同一套技能与工作流
+- 为 Claude Code 会话添加秘密泄露与破坏性命令防护
+- 让 agent 持久记住团队的代码模式与偏好
 
 ## 场景标签
 
-`编码 Agent` `Agent 记忆` · 领域:Agent 开发
+`编码 Agent` · 领域:编码与开发
 
 ## 证据(README 行号)
 
 > L18: OrchestKit is free and open source (MIT, no account): skills and agents for Claude Code, Cursor, Codex and five mor
-> L42: |Claude Code|35|30|10|plugin (CLI)|Claude Code 2.1.350 or newer|
-> L106: |** 35 Skills**|Workflows, FastAPI, React 19, testing, security, database design. Each session carries the names a
+> L110: |** 35 Skills**|Workflows, FastAPI, React 19, testing, security, database design. Each session carries the names a
+> L112: |** 10 Hooks**|Harm prevention only: secrets, destructive commands, fetched code, output redaction. No nudges, no 
 
 ## 星数曲线
 
@@ -55,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-28 · 置信度 high · 依据 README sha `e89ba29ab89b` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-30 · 置信度 high · 依据 README sha `bd2963590913` · [字段定义](../../DATASET.md)*

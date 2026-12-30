@@ -2,9 +2,9 @@
 
 ⭐ 85 · TypeScript · MIT · 推送 2026-12-28 · [GitHub](https://github.com/philipbrembeck/pi-advisor) · [官网](https://www.npmjs.com/package/pi-advisor-flow) · 个人维护
 
-**为 Pi 编码 Agent 提供第二意见审查的插件**
+**Pi 编码代理的双模型顾问/执行者工作流插件**
 
-面向 Pi 编码 Agent 的插件，实现 Advisor/Executor 双模型流程：执行模型负责具体实现，仅在重大决策、多次失败或完成审查时调用顾问模型获取第二意见；Advisor 只标记风险、质疑假设、建议检查项，不运行工具、不接管任务。提供按需与门控审查（pre-plan、重复失败、完成）、工具调用循环检测、独立模型配置与回退、图像审查、隐私上下文控制及成本统计。通过各宿主的原生包管理器安装，要求 Pi 1.0.0+ 或 OMP 19.0.0+。
+为 Pi 编码代理及其衍生运行时提供的插件：保持快速 Executor 模型执行实现工作，仅在重大决策、停滞状态和最终审查时调用独立 Advisor 模型给出第二意见。Advisor 只标记风险、质疑假设、建议检查项，不接管会话也不运行工具。提供按需与门控审查、工具调用循环检测、双模型与白名单配置、图像审查、上下文与隐私控制及成本跟踪。通过各 harness 原生机制安装单个 npm 包。
 
 ## 筛选速览
 
@@ -20,25 +20,27 @@
 
 ## 能力要点
 
-- 按需与门控的 Advisor 审查（pre-plan、repeated failures、completion 三类门控）
-- 重复工具调用的自动循环检测（proceed/revise/blocked）
-- Executor 与 Advisor 独立模型配置、provider/model 白名单与单次回退
-- 隐私控制：秘密脱敏、图像上限（4 张、8 MiB）、成本与预算追踪
+- Executor/Advisor 双模型分离，同模型配置默认跳过
+- 重复工具调用自动循环检测（proceed/revise/blocked）
+- 门控审查：pre-plan、反复失败、完成时触发
+- 隐私控制：秘密脱敏、上下文预算、图像数量与体积上限
 
 ## 适用场景
 
-- 让低成本模型执行编码任务、关键节点用更强模型复核
-- 排查 Agent 陷入重复工具调用的僵局
-- 控制 Agent 会话的上下文披露范围与 token 成本
+- 让强模型只在关键节点审查，控制编码代理成本
+- 代理反复失败或卡住时自动请求第二意见
+- 提交前由 Advisor 做最终风险审查
+- 跨多个 Pi 系运行时统一使用同一插件
 
 ## 场景标签
 
-`编码 Agent` `代码审查` · 领域:编码与开发
+`工作流自动化` · 领域:效率与自动化
 
 ## 证据(README 行号)
 
 > L5: A second-opinion workflow for Pi coding agents, inspired by "Steering Black-Box LLMs with Advisor Models" and Claude
 > L9: Keep implementation on a fast **Executor** model and borrow a smarter **Advisor** model only for big decisions, stal
+> L36: One npm package, installed through each harness's native mechanism. Verified by the integration smoke suite (docs):
 
 ## 星数曲线
 
@@ -54,4 +56,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-24 · 置信度 high · 依据 README sha `5888a7405788` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-30 · 置信度 high · 依据 README sha `763b1371ca4f` · [字段定义](../../DATASET.md)*

@@ -2,9 +2,9 @@
 
 ⭐ 327 · Python · MIT · 推送 2026-12-29 · [GitHub](https://github.com/bibinprathap/VeritasGraph) · [官网](https://bibinprathap.github.io/VeritasGraph/studio/) · 个人维护
 
-**企业自托管 GraphRAG 框架：知识图谱问答带可验证溯源与治理**
+**带可验证溯源与治理的知识图谱 GraphRAG 框架**
 
-基于知识图谱的 GraphRAG 与 Agent 框架：从文档抽取实体关系建图，提供确定性图遍历检索、严格引用校验（grounded/unknown_citations/abstained 字段）与 governed 模式下的显式拒答。本体词汇走 proposed→certified 审批流，配 SHA-256 哈希链审计日志、快照、PII 策略（tag/redact/reject）与角色权限。提供 Studio Web 界面、REST API、CLI 与 MCP server（uvx 分发），可与 IDE Agent 集成；Docker Compose 支持本地 Ollama 栈。Python 3.10+，MIT 许可。
+Python 实现的 GraphRAG 框架：从文档构建知识图谱，答案携带 doc_id#chunk 级引用，governed 模式下引用不匹配则拒绝作答。核心机制包括确定性图遍历检索、本体（proposed→certified→deprecated）与编译器、SHA-256 链式审计日志、PII 检测策略、角色鉴权与快照恢复。提供 Studio 界面、CLI、REST API 与 MCP server，Studio/MCP/CLI 共享同一 SQLite 存储；支持 Docker Compose（含 Ollama 与 pgvector）本地或云端运行。
 
 ## 筛选速览
 
@@ -20,17 +20,16 @@
 
 ## 能力要点
 
-- 严格引用校验与显式拒答：答案带 grounded/abstained 状态与 answer_id 回执
-- 本体治理：certified 词汇驱动抽取，编译器只执行无歧义映射，其余转为可审建议
-- SHA-256 哈希链审计日志、快照/恢复与实体合并
-- PII 策略（off/tag/redact_before_extract/reject）与 Bearer 角色、SSRF/CORS 白名单
+- 答案级引用检查与显式拒答（grounded/unknown_citations/abstained 字段）
+- 本体生命周期管理与编译器：类型/谓词归一、重复实体合并建议、孤儿检测
+- SHA-256 哈希链审计日志、快照恢复与实体合并
+- PII 策略（off/tag/redact_before_extract/reject）与 Bearer 角色鉴权
 
 ## 适用场景
 
-- 在企业内网对自己的文档构建可溯源的知识图谱问答
-- 需要答案可审计、可拒答的合规场景（含医疗场景套件）
-- 通过 MCP 将图谱问答接入 IDE 中的 Agent
-- 对数据库建语义层，用自然语言生成受治理的 SQL 查询
+- 企业内部知识库问答且要求每条回答可追溯出处
+- 接入 IDE 中的 MCP agent 做图谱化检索与记忆
+- 对含敏感信息的文档在抽取前做脱敏治理
 
 ## 场景标签
 
@@ -38,9 +37,9 @@
 
 ## 证据(README 行号)
 
-> L1: # VeritasGraph — The Governed, On-Prem GraphRAG & Agent Framework
-> L38: |🛡️ **Governed answers**|`mode="governed"` answers only when certified terms cover the question, and withholds answ
-> L46: |🗄️ **Structured data layer**|Connect read-only to Postgres, MySQL, SQLite, DuckDB, ClickHouse, Trino, Hive, Snowfl
+> L3: **GraphRAG for Python and MCP agents that need to show their sources.** Build a knowledge graph from documents, foll
+> L46: |🛡️ **Governed answers**|`mode="governed"` answers only when certified terms cover the question, and withholds answ
+> L135: Studio, MCP and the CLI are thin layers over the same engine and store. A graph built in Studio can be queried fro
 
 ## 星数曲线
 
@@ -56,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-19 · 置信度 mid · 依据 README sha `6ea99d736305` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-30 · 置信度 high · 依据 README sha `695a3185b724` · [字段定义](../../DATASET.md)*

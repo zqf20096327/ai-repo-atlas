@@ -1,10 +1,10 @@
 # thefalconry/talon
 
-⭐ 79 · TypeScript · Apache-2.0 · 推送 2026-12-29 · [GitHub](https://github.com/thefalconry/talon) · [官网](https://thefalconry.github.io) · 组织维护
+⭐ 79 · TypeScript · Apache-2.0 · 推送 2026-12-29 · [GitHub](https://github.com/thefalconry/talon) · [官网](https://thefalconry.github.io) · 个人维护
 
-**多平台 agentic AI 守护进程：接入 Telegram/Discord 等前端与可插拔后端**
+**自托管多平台 agent 守护进程：接入 Telegram/Discord/Teams/终端**
 
-以 TypeScript 源码发布的 daemon（本仓库不含 GUI 客户端），将消息前端（Telegram、WhatsApp、Discord、Teams、Terminal、Native 桥接）与可插拔 agent 后端（Claude Agent SDK、Kilo、OpenCode、Codex、Antigravity、OpenAI Agents、Kimi）组合运行，前端与后端实现统一能力接口、可同时运行多个。通过 MCP 提供消息、媒体、文件系统、cron 等工具访问，支持热重载插件、SKILL.md 技能、持久后台代理（Heartbeat/Dream）、多日目标（Goals）与虚拟文件系统视图。
+一个自托管的 agentic AI 守护进程（仅服务端，不含 GUI），通过可插拔前端运行在 Telegram、WhatsApp、Discord、Teams、终端及 Native bridge 客户端上，后端可在 Claude Agent SDK、Kilo、OpenCode、Codex、Antigravity、Kimi、OpenAI Agents 间按进程选择，统一实现同一 Backend 能力接口。通过 MCP 提供消息、媒体、文件系统、cron、触发器等工具访问；支持热重载插件、SKILL.md 技能、持久后台代理（Heartbeat/Dream/Goals）、任务表与事件总线。要求 Bun 1.3+ 或 Node.js 24+，提供独立二进制。
 
 ## 筛选速览
 
@@ -20,20 +20,20 @@
 
 ## 能力要点
 
-- 多前端可同时运行，每个 chat id 由所属前端应答
-- 后端可插拔，统一 Backend 能力接口，按进程选择
-- 持久后台代理：Heartbeat 定时推进目标并主动发消息，Dream 做记忆整理
-- 插件（npm/git/本地）与技能（含 Anthropic skills 生态）可安装启用
+- 多前端并行运行（Telegram/WhatsApp/Discord/Teams/终端/Native bridge），按 chat id 路由
+- 可插拔后端统一实现同一 Backend 能力接口，支持流式输出、模型回退与上下文溢出恢复
+- 持久后台代理：Heartbeat（默认每小时推进 Goals）与 Dream（记忆整理）
+- MCP 工具访问与热重载插件系统（npm/git/本地源安装）
 
 ## 适用场景
 
-- 在 Telegram/Discord/WhatsApp 等聊天平台运行自己的 agent
-- 让 agent 承接多日目标并定时推进、主动汇报
-- 自托管一个可接多种 CLI 后端的 agent 服务器
+- 在 Telegram/Discord 等聊天平台运行自己的持久 agent
+- 为同一个 agent 配置多个可切换的模型后端
+- 给 agent 设定跨多天的持续目标并让其主动汇报进展
 
 ## 场景标签
 
-`Agent 框架` `聊天机器人` · 领域:Agent 开发
+`聊天机器人` `Agent 框架` · 领域:Agent 开发
 
 ## 证据(README 行号)
 
@@ -55,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-11-29 · 置信度 mid · 依据 README sha `91a2768424e4` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-30 · 置信度 mid · 依据 README sha `7fb4c5ac1348` · [字段定义](../../DATASET.md)*

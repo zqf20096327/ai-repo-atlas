@@ -2,9 +2,9 @@
 
 ⭐ 320 · Shell · MIT · 推送 2026-12-28 · [GitHub](https://github.com/shifulegend/claude-ready) · 个人维护
 
-**为 Claude Code 用户一键审计仓库并生成 CLAUDE.md 配置**
+**一键审计仓库并生成 Claude Code 配置的技能**
 
-以 Claude Code 技能形式提供的仓库初始化工具：在目标仓库运行 /claude-ready 后先做只读审计（检查 manifests、git 状态、既有 Claude 配置、测试/lint 命令、敏感路径与 MCP 服务器），输出 Gap Report（标记可提交的密钥、隐藏部署指令、开启写入的数据库服务器），随后通过 3-5 个问题确认配置，合并写入 CLAUDE.md、路径作用域规则、allow/ask/deny 权限与 hooks。支持 --dry-run 预览，不覆盖已有文件。依赖 Claude Code CLI、Git、Bash 与 jq。
+面向 Claude Code 用户的仓库配置脚手架技能：运行 /claude-ready 后先做只读审计（检查清单文件、git 状态、已有 Claude 配置、测试/ lint 命令、敏感路径、MCP 服务器），输出 Gap Report 标记可提交的密钥等风险，再通过 3-5 个问答确认默认项，最后合并写入 CLAUDE.md、路径级规则、allow/ask/deny 权限与 hooks。支持 --dry-run 预览，不覆盖已有工作；依赖 Claude Code CLI、Git、Bash 和 jq。
 
 ## 筛选速览
 
@@ -20,26 +20,25 @@
 
 ## 能力要点
 
-- 只读审计生成 Gap Report，标记密钥与危险配置
-- 写入 CLAUDE.md、路径作用域规则、权限规则与 hooks
-- 支持 --dry-run 预览与全局/单仓库/symlink 安装
-- 提供 Node/TypeScript 与 Python 起始模板及行为/安全测试套件
+- 只读审计生成 Gap Report，标记可提交密钥与敏感配置
+- 生成 CLAUDE.md、路径级规则、权限 allow/ask/deny 与 hooks
+- 支持 --dry-run 预览及全局/单仓库两种安装范围
+- 自带 validate.sh 校验器与行为/安全/hook 测试套件
 
 ## 适用场景
 
-- 新仓库接入 Claude Code 前生成测试/lint 命令与规则
-- 限制 AI 访问 .env 等敏感路径并减少重复授权确认
-- 为团队生成统一的 Claude Code 配置与 hooks
+- 新仓库接入 Claude Code 前统一生成项目规则与权限
+- 防止 AI 助手读取 .env 等敏感路径或执行危险操作
+- 团队共享一套仓库级 Claude Code 配置
 
 ## 场景标签
 
-`代码生成` `代码审查` · 领域:编码与开发
+ · 领域:开发者工具/AI 编码配置
 
 ## 证据(README 行号)
 
 > L11: Run `/claude-ready` once in any repo so Claude Code knows your exact test commands, stops nagging you to approve sa
-> L30: 1. **Launch Claude Code** inside your target repository and run `/claude-ready`.
-> L46: * `CLAUDE.md`: Exact build, test, and lint commands plus non-obvious repo conventions (under 80 lines).
+> L61: Claude Code CLI, Git, Bash, and `jq` (for command hooks).
 
 ## 星数曲线
 
@@ -55,4 +54,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-27 · 置信度 high · 依据 README sha `0462c6bf588a` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-30 · 置信度 high · 依据 README sha `c1e8c1fc0986` · [字段定义](../../DATASET.md)*

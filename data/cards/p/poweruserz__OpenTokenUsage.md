@@ -2,9 +2,9 @@
 
 ⭐ 101 · TypeScript · MIT · 推送 2026-12-29 · [GitHub](https://github.com/poweruserz/OpenTokenUsage) · [官网](https://opentokenusage.app) · 个人维护
 
-**在 Windows 11 任务栏显示 AI 编码工具用量与限额的托盘应用**
+**Windows 11 托盘应用：追踪 AI 编码工具的用量与限额**
 
-运行在 Windows 11 通知区的托盘应用，读取本机各 AI 编码工具已有的登录状态获取用量数据，无需粘贴 API key。提供会话与周限额、重置倒计时、消耗速度、项目级成本统计与用量提醒；支持托盘图标、任务栏条、桌面小组件与屏幕边缘栏多种展示形式，并通过本地插件机制接入各提供方。数据仅保存在本机，无遥测，提供本地回环 HTTP API。安装用 WinGet 或安装包，每用户安装无需管理员权限。
+驻留在 Windows 11 通知区的用量监控工具，读取本机已登录的 25 个 AI 编码工具（Claude Code、Codex、Cursor、Copilot 等）的使用数据，在托盘、任务栏条、桌面部件与屏幕边缘栏展示会话/周限额、重置时间、消耗速度、按项目的花费与告警通知。通过各工具本机已有的登录态读取数据，无需粘贴 API key；数据不出本机，提供仅回环的本地 HTTP API。需 Windows 11，安装器未签名（有 SmartScreen 提示），花费统计依赖 ccusage（需 Bun 或 Node.js）。
 
 ## 筛选速览
 
@@ -20,17 +20,16 @@
 
 ## 能力要点
 
-- 读取本机已有登录状态，无需粘贴 API key
-- 托盘/任务栏/桌面小组件/屏幕边缘栏多种用量展示
-- 项目级成本统计、CSV 导出与 13 种货币换算
-- 插件式提供方架构与 127.0.0.1:6736 本地 HTTP API
+- 读取本机登录态的用量，无需 API key，无遥测无服务器
+- 托盘/任务栏条/桌面部件/边缘栏四种展示方式，支持多显示器
+- 限额节奏预测、重置倒计时、异常 token 消耗告警
+- 按项目/分支的用量与花费统计，支持 CSV 导出与 13 种货币
 
 ## 适用场景
 
-- 同时使用 Claude Code、Codex、Cursor 等多个 AI 编码工具时统一查看限额
-- 在限额耗尽前收到提醒并查看消耗速度
-- 按 git 仓库与分支统计 AI 用量成本
-- 本地应用通过 HTTP API 读取用量数据
+- 同时使用多个 AI 编码订阅时集中查看各工具剩余额度
+- 在限额耗尽前收到通知并判断节奏是否够用到重置
+- 按仓库/分支统计团队或个人的 token 花费
 
 ## 场景标签
 
@@ -39,6 +38,7 @@
 ## 证据(README 行号)
 
 > L3: A free, open-source Windows&nbsp;11 tray app that tracks your limits and spend
+> L15: OpenTokenUsage sits in the notification area and reads your usage with the sign-in each tool already keeps on your 
 > L74: - **Plugin-based.** Each provider is a small plugin, so adding one is easy. New providers arrive with app updates.
 
 ## 星数曲线
@@ -55,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-24 · 置信度 mid · 依据 README sha `6471e80d444c` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-30 · 置信度 mid · 依据 README sha `58a27d4bba17` · [字段定义](../../DATASET.md)*

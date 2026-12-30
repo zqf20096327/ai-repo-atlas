@@ -2,9 +2,9 @@
 
 ⭐ 173 · Python · MIT · 推送 2026-12-28 · [GitHub](https://github.com/PrimeFoldTools/Andon) · [官网](https://primefold.tools) · 个人维护
 
-**给 AI 编码 agent 加质量防错钩子，杜绝无证据的完成声明**
+**给 AI 编码 agent 加质检钩子，防止无凭据宣称“完成”**
 
-借鉴精益生产的开源操作套件：以 Stop/UserPromptSubmit/PreToolUse 三类钩子拦截 AI 编码 agent 的典型失误——无验证记录的 "done" 声明、会话开始丢失上下文、隐藏退出状态的管道命令。核心机制是把反复出现的缺陷记录为“缺陷→根因→防错措施→结果”条目，并以测试套件强制复查控制措施。以 Claude Code / Codex 插件安装，或手动复制模板与脚本；脚本仅依赖 Python 标准库。钩子默认 warn 模式，block 模式需自行验证后启用。
+借鉴丰田 Andon 与精益生产的 AI 辅助开发质控工具包：以 Stop/UserPromptSubmit/PreToolUse 三类钩子拦截虚假的 "done" 宣称，要求 agent 写入验证条目；配合 MEMORY.md 记忆文件、Mistakes 日志与缺陷台账（defect→根因→对策→结果，含复核到期检查），把重复缺陷转为机械化反制（poka-yoke）。分四层渐进采用，Layer 1 无需代码。以 Markdown + 仅用标准库的 Python 脚本提供，可作为 Claude Code / Codex 插件安装。作者声明为个人开源项目，与 Andon Labs 无关联。
 
 ## 筛选速览
 
@@ -20,16 +20,17 @@
 
 ## 能力要点
 
-- claim-check Stop 钩子检测完成声明并核对验证记录（warn/block 模式）
-- pipe-guard 钩子拦截隐藏退出状态的测试命令（默认关闭）
-- MEMORY.md 结构化记忆文件 + 自动在会话开始读取
-- Defect Ledger 记录真实缺陷并对失效控制强制失败测试
+- claim-check 钩子检测完成类宣称并核对验证条目，支持 warn/block 模式
+- pipe-guard 钩子拦截会掩盖退出状态的测试命令（如 pytest | tail、npm test || true）
+- 缺陷台账：每条缺陷附验证结论与带复核日期的控制状态，逾期未复核将导致测试套件失败
+- 四层结构（记忆/指令/钩子/操作员系统），Layer 1 仅需复制模板文件
 
 ## 适用场景
 
-- 让 Claude Code/Codex 不再无验证就声称任务完成
-- 跨会话保留项目决策与规则，避免 agent 重复犯错
-- 并行多会话时防止文件冲突与上下文漂移
+- 防止 AI 编码 agent 在未验证的情况下宣称任务完成
+- 让 agent 跨会话保留项目决策与上下文，避免重复解释
+- 把反复出现的 AI 失误转化为钩子或测试级别的永久对策
+- 在 Claude Code/Codex 之外的 Cursor、Cline 等工具中手动套用模板
 
 ## 场景标签
 
@@ -39,7 +40,7 @@
 
 > L5: A Lean *quality system* for AI-assisted work — operators turn recurring defects into countermeasures. Built by a man
 > L60: The claim-check hook detects some completion phrases and checks their verification entries. In block mode, a failed
-> L81: ## Install as a Claude Code plugin
+> L130: |Open models|run Claude Code or Codex against a local model|the same as that app|
 
 ## 星数曲线
 
@@ -55,4 +56,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-28 · 置信度 high · 依据 README sha `caee2778740e` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-30 · 置信度 high · 依据 README sha `856164664291` · [字段定义](../../DATASET.md)*

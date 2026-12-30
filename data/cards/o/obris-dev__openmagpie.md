@@ -2,9 +2,9 @@
 
 ⭐ 136 · Python · NOASSERTION · 推送 2026-12-29 · [GitHub](https://github.com/obris-dev/openmagpie) · [官网](https://www.openmagpie.ai) · 组织维护
 
-**自托管社交聆听工具：LLM 过滤社区帖子中的相关提及**
+**开源自托管社媒监听：LLM 过滤帖子并推送匹配**
 
-自托管的开源社交聆听系统，聚合 X/Twitter、YouTube、Reddit、Hacker News、RSS/Atom、Product Hunt 等平台的公开讨论。用户用自然语言描述关注点，本地 LLM（通过任意 OpenAI 兼容端点调用）对每个新帖子打分，匹配项经 webhook、信号或日志交付。以 Docker 镜像部署，附 magpie CLI 管理 feed、watch、认证与回填，调度器分四阶段后台运行，支持自动升级且数据保留。
+自托管社交监听服务器，聚合 Reddit、Hacker News、RSS/Atom、X/Twitter、YouTube、Product Hunt 等来源为 Feed，用户用自然语言描述相关标准，由自选 LLM（本地或 OpenAI 兼容 API）对新帖打分，匹配项经 semantic_filter 门控的 action chain 投递到 webhook、OpenBower 或日志，每步执行留有审计记录。一条脚本命令部署为 Docker 服务，附带 magpie CLI、REST API 与遥测开关。适合需要盯社区讨论的产品与社区运营者。
 
 ## 筛选速览
 
@@ -12,7 +12,7 @@
 |---|---|---|
 | AI 角色 | `ai-enhanced` | 去掉 AI 部分产品仍成立 |
 | 许可风险 | `none` | NOASSERTION |
-| 部署形态 | `self-host` | docker 或自建部署 |
+| 部署形态 | `None` |  |
 | 模型依赖 | local-ok | 支持本地模型 |
 | 硬件要求 | — | 无带数字的原话,不猜 |
 | 安装摩擦 | `low` | 无编译、无系统依赖或容器化 |
@@ -20,25 +20,25 @@
 
 ## 能力要点
 
-- 自然语言相关性描述 + 本地 LLM 对新帖评分过滤
-- 支持 Ollama/vLLM/llama.cpp/LM Studio 等 OpenAI 兼容端点，BYO LLM
-- magpie CLI：feed/watch 创建、token 认证、backfill、magpie-admin 运维
-- 四阶段后台调度、cron 式持续运行与保留数据的升级流程
+- 自然语言相关标准 + LLM 对新帖语义打分过滤
+- 支持本地（Ollama/vLLM/LM Studio/llama.cpp）或托管 OpenAI 兼容后端
+- action chain 投递：webhook、OpenBower、日志，支持 instant/digest 模式
+- 每步执行与投递均留审计记录，可查 Activity 页
 
 ## 适用场景
 
-- 监控社交媒体上关于自家产品的讨论并及时回应
-- 追踪特定技术问题的社区求助帖
-- 替代人工翻看海量帖子的信息筛选
+- 监控社区里关于自己产品的问题与抱怨并及时回应
+- 用本地模型在自有基础设施上过滤敏感讨论
+- 把匹配帖自动推送到 webhook 接入自有工作流
 
 ## 场景标签
 
- · 领域:社交媒体监控/内容过滤
+ · 领域:社媒监控/信息聚合
 
 ## 证据(README 行号)
 
-> L21: You curate sources into a feed, write a natural-language description of what's relevant (for example, "someone frus
-> L86: OpenMagpie is BYO LLM; the dev stack doesn't bundle one. Whatever you already run almost certainly works, because *
+> L20: You curate sources into a feed, write a natural-language description of what's relevant (for example, "someone frus
+> L24: Social listening tools are almost all closed SaaS, behind a paid plan, a trial, or a sales demo. OpenMagpie is open
 
 ## 星数曲线
 
@@ -54,4 +54,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-28 · 置信度 high · 依据 README sha `bd12dd495d65` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-30 · 置信度 high · 依据 README sha `2c8422ca222c` · [字段定义](../../DATASET.md)*

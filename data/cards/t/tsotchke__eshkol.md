@@ -2,9 +2,9 @@
 
 ⭐ 189 · C++ · MIT · 推送 2026-12-29 · [GitHub](https://github.com/tsotchke/eshkol) · [官网](https://eshkol.ai) · 个人维护
 
-**给科研与 ML 开发者的 Scheme 系数学计算语言，AD 为编译原语**
+**为科研计算与 AI 提供原生自动微分的 Scheme 方言语言**
 
-基于 Scheme 的编程语言，将函数式编程与原生自动微分统一：AD 作为语言语义内置（符号/前向/反向模式及任意阶 Taylor 展开），经 LLVM 编译为原生代码，同时支持字节码 VM 与 WebAssembly。内存采用区域分配、无后台 GC。安装提供 macOS/Linux/Windows 安装脚本（含 xla 与可选 cuda 变体），也可 CMake+LLVM 从源码构建；浏览器 Playground 无需安装即可试用。面向科学计算、数值模拟与机器学习开发者。
+Eshkol 是基于 Scheme 的数学计算编程语言，将自动微分作为语言原语（符号、前向、反向三种模式），经 LLVM 编译为原生代码，同时支持编译到 WebAssembly 在浏览器运行。内存管理采用无 GC 的区域分配（OALR），并提供网络/TLS、能力沙箱、精确有理数线性代数、主动推理与全局工作空间等标准库模块。通过 install 脚本安装 lite SDK，或以 CMake+LLVM 从源码构建，macOS/Linux/Windows 提供 CUDA 变体。
 
 ## 筛选速览
 
@@ -20,26 +20,27 @@
 
 ## 能力要点
 
-- 自动微分为语言原语：符号/前向/反向模式与任意阶 Taylor 引擎
-- LLVM 生成原生代码，支持 macOS/Linux/Windows 与 WebAssembly
-- 区域内存模型无 GC 暂停，零拷贝互操作 C11 与 Fortran 2008
-- 浏览器 Playground（73-opcode 字节码 VM 的 WebAssembly REPL）
+- 自动微分（符号/前向/反向）为编译器原语，含任意阶 Taylor 展开
+- LLVM 原生编译与 WebAssembly 字节码 VM，浏览器 Playground 可运行 REPL
+- 无 GC 的确定性区域内存模型，与 C11/Fortran 2008 零拷贝互操作
+- 精确数学模块与子进程沙箱（Seatbelt/seccomp/Landlock）
 
 ## 适用场景
 
-- 训练线性/神经网络模型并自动求梯度
-- 求解 ODE 等数值模拟任务
-- 在浏览器中直接试用 REPL 与 AD 示例
-- 编译到 WebAssembly 做浏览器端张量计算
+- 在 Lisp 语法下进行基于梯度的优化与数值模拟
+- 训练小型模型或求解 ODE 等科学计算任务
+- 通过 WebAssembly 在浏览器中运行含自动微分的程序
+- 用主动推理与逻辑编程原语构建实验性 AI 程序
 
 ## 场景标签
 
-`模型训练` · 领域:训练与推理
+ · 领域:编程语言/科学计算
 
 ## 证据(README 行号)
 
 > L5: Eshkol is a Scheme-based programming language that unifies functional programming with native automatic differentiat
-> L160: Automatic differentiation is not a library feature—it is intrinsic to the language semantics. Eshkol provides thre
+> L46: - **True automatic differentiation** - Not numerical approximation. Exact symbolic, forward-mode, and reverse-mode 
+> L53: - **Web platform** - Compiles to WebAssembly with a 97-binding `web-*` browser API (`lib/web/web.esk`) and WebGPU t
 
 ## 星数曲线
 
@@ -55,4 +56,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-28 · 置信度 mid · 依据 README sha `f38e534c7f4a` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-30 · 置信度 high · 依据 README sha `db9ac9e6c35b` · [字段定义](../../DATASET.md)*

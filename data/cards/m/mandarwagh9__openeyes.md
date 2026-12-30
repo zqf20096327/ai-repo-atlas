@@ -2,9 +2,9 @@
 
 ⭐ 102 · Python · Apache-2.0 · 推送 2026-12-29 · [GitHub](https://github.com/mandarwagh9/openeyes) · [官网](https://www.openeyes.cc/) · 个人维护
 
-**面向边缘设备的开源机器人视觉框架，实时检测跟踪跟随人**
+**面向边缘设备的机器人视觉框架，实现检测跟踪跟随**
 
-OpenEyes 是面向边缘设备的机器人视觉框架，覆盖摄像头输入到检测、跟踪、深度估计、控制输出的完整管线。默认使用 YOLOv10n + TensorRT 做目标检测，集成 MediaPipe 的人脸/手势/姿态模型、MiDaS 与 Depth Anything 深度模型、ByteTrack 跟踪，并支持 DeepStream 硬件加速管线、ROS2 十余个话题发布与 Docker 部署。README 以 Jetson Orin Nano 为主目标，另支持树莓派 AI HAT、Intel NPU 与 Hailo 平台，附性能基准与 CLI 参数。
+开源机器人视觉框架，目标平台为 NVIDIA Jetson、Raspberry Pi 5 + AI HAT、Intel NPU 与 Hailo。处理链路为相机→检测→跟踪→深度→控制，集成 YOLOv10n/YOLO11n 检测、MediaPipe 人脸/手势/姿态、MiDaS 与 Depth Anything 深度估计、ByteTrack 跟踪与人物跟随，并通过 ROS2 发布 10+ 个 JSON 话题。提供 DeepStream 硬件加速管线、TensorRT/INT8 优化脚本与 Docker 部署，附性能基准测试工具。以 Python 包形式通过 git clone + pip 安装。
 
 ## 筛选速览
 
@@ -20,16 +20,16 @@ OpenEyes 是面向边缘设备的机器人视觉框架，覆盖摄像头输入�
 
 ## 能力要点
 
-- 检测/人脸/手势/姿态/深度/跟踪/跟随的完整视觉管线
-- DeepStream + TensorRT 硬件加速管线（README 称 Jetson 上 30-40 FPS）
-- ROS2 集成，发布 10+ 个视觉话题
-- Docker 容器化部署与 Jetson 性能优化脚本
+- DeepStream 硬件加速管线，Jetson 上 30-40 FPS（自报数据）
+- 集成 YOLO 检测、MediaPipe 人脸/手势/姿态、MiDaS/Depth Anything 深度估计
+- ROS2 全集成，发布 10+ 个 JSON 话题
+- 提供 TensorRT 优化脚本与 Docker 部署
 
 ## 适用场景
 
-- 给机器人加上实时人体检测与跟踪能力
-- 在 Jetson/树莓派等边缘设备上运行视觉管线
-- 通过 ROS2 话题向机器人系统提供检测结果与深度信息
+- 让机器人在边缘设备上实时检测、跟踪并跟随人物
+- 为 ROS2 机器人系统提供视觉感知话题输出
+- 在 Jetson 等硬件上部署硬件加速的视觉管线
 
 ## 场景标签
 
@@ -38,8 +38,8 @@ OpenEyes 是面向边缘设备的机器人视觉框架，覆盖摄像头输入�
 ## 证据(README 行号)
 
 > L13: OpenEyes is an open-source robot vision framework for edge devices. It runs on **NVIDIA Jetson**, **Raspberry Pi + 
-> L18: Camera → Detection → Tracking → Depth → Control
-> L39: |📡 **ROS2**|Full integration with 10+ topics|
+> L32: |🔍 **Object Detection**|YOLOv10n with TensorRT (80+ classes)|
+> L38: |🚶 **Person Following**|Autonomous person tracking|
 
 ## 星数曲线
 
@@ -55,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-17 · 置信度 high · 依据 README sha `406205a32494` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-30 · 置信度 high · 依据 README sha `6d03328bfd6f` · [字段定义](../../DATASET.md)*

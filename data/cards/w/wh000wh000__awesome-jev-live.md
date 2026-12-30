@@ -2,9 +2,9 @@
 
 ⭐ 348 · Python · NOASSERTION · 推送 2026-12-29 · [GitHub](https://github.com/wh000wh000/awesome-jev-live) · [官网](https://wh000wh000.github.io/awesome-jev-live/) · 个人维护 · 中文 README
 
-**围绕 Jev/System One 模型的证据分级资源索引（每2小时重建）**
+**Jev/System One 模型生态的证据分级索引清单，每 2 小时自动重建**
 
-由仓库内流水线自动收集、过滤与复核的 Awesome 清单，收录 790 条与 TypeSafe AI 的 Jev（System One 模型）相关的条目，涵盖官方 SDK、社区客户端、MCP 工具、agent、应用与开源模型，覆盖 26 种实现语言；条目按 official/observed/inferred/unverified 四级证据分级，可按级过滤，站点每两小时重建一次，提供 20 种语言界面。定位是给需要接入或评估 Jev 生态的开发者提供检索入口。
+围绕 TypeSafe AI 的 System One 模型 Jev 维护的自动化策展清单：由仓库内置流水线采集、过滤与复核条目（807 条、24 种实现语言），每 2 小时重建一次。条目按四级证据分级（official/observed/inferred/unverified）标注验证程度，覆盖官方 SDK、社区客户端、MCP 工具、agent 应用与开源复现，每类目按证据等级与 star 重算推荐位，并提供 20 种语言版本。索引本体不运行模型，仅组织与引用第三方项目。
 
 ## 筛选速览
 
@@ -12,7 +12,7 @@
 |---|---|---|
 | AI 角色 | `ai-knowledge` | 知识聚合/清单类 |
 | 许可风险 | `none` | NOASSERTION |
-| 部署形态 | `library` | 以包/库形式分发 |
+| 部署形态 | `None` |  |
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |
 | 安装摩擦 | `medium` | 含编译或系统依赖之一 |
@@ -20,15 +20,16 @@
 
 ## 能力要点
 
-- 790 条条目按 official/observed/inferred/unverified 证据分级
-- 流水线每两小时自动重建，数据与时间戳来自来源
-- 20 种界面语言，含官方 SDK 与社区客户端分类
+- 流水线自动采集与复核，每 2 小时重建索引
+- 条目按 official/observed/inferred/unverified 四级证据分级，可按验证程度过滤
+- 覆盖 807 条目、24 种实现语言、20 种 README 语言
+- 每类目按证据等级与 star 重算 Picks 推荐位
 
 ## 适用场景
 
-- 查找 Jev/System One 的官方 SDK 与社区客户端
-- 按证据等级筛选可信赖的生态项目
-- 跟踪 Jev 生态新增项目
+- 查找 Jev/System One API 的官方 SDK 与社区客户端
+- 按证据等级筛选 Jev 生态的 agent 工具与开源复现项目
+- 跟踪 Jev 相关评测、代理与本地部署方案的最新收录
 
 ## 场景标签
 
@@ -54,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-28 · 置信度 mid · 依据 README sha `c702352d92d3` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-30 · 置信度 mid · 依据 README sha `5a725c4c2b3f` · [字段定义](../../DATASET.md)*

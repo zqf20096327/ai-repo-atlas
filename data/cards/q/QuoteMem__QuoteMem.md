@@ -2,9 +2,9 @@
 
 ⭐ 90 · Python · MIT · 推送 2026-12-29 · [GitHub](https://github.com/QuoteMem/QuoteMem) · [官网](https://quotemem.github.io/QuoteMem/) · 组织维护 · 中文 README
 
-**为 AI agent 提供本地长期记忆的 MCP 服务器**
+**AI agent 的本地长期记忆 MCP 服务器：每条记忆附原文引用**
 
-以本地 MCP 服务器形式为 Claude Code、Codex、Cursor 等多种 agent 工具提供共享的长期记忆：每条记忆附带其来源原文的字节区间引用，事实更新保留旧版本并链接新条目，遗忘操作写入墓碑并可检查残留提及。控制台支持查看活跃 agent、手动增改记忆、导入 ChatGPT/Claude/Telegram 聊天记录、合并/拆分人物卡片，并有 Memory web 可视化与基于 OpenStreetMap 数据构建的 Parallel City 场景。需 Node.js 20.3+ 与 uv，或使用 Python 3.12 运行独立 HTTP 服务，另提供 Windows/macOS 桌面应用。
+以本地 MCP 服务器形式为 AI 编码工具提供跨工具共享的长期记忆库：保存记忆时校验引用原文至少匹配一次，更新时经模型复核将旧条目标记为过去并保留历史链接，遗忘操作需确认且部分遗忘保留其余内容。记忆存储在用户本机，默认发送文本前掩码敏感信息。需 Node.js 与 uv 或以桌面应用安装，默认使用阿里云模型服务的 DeepSeek 与 Qwen，亦支持 OpenAI 兼容端点与本地嵌入。
 
 ## 筛选速览
 
@@ -13,23 +13,24 @@
 | AI 角色 | `ai-ecosystem` | LLM/agent 周边工具 |
 | 许可风险 | `permissive` | MIT |
 | 部署形态 | `desktop` | 安装包/桌面程序 |
-| 模型依赖 | locked-api |  |
+| 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |
 | 安装摩擦 | `low` | 无编译、无系统依赖或容器化 |
 | 成熟度 | — | 结构信号不足 |
 
 ## 能力要点
 
-- 每条记忆保留来源引用（byte-range quote），可回溯原文上下文
-- 记忆更新保留历史版本，遗忘操作留墓碑记录
-- 多 agent 工具共享同一本地记忆库，数据存储在本机
-- 支持导入 ChatGPT/Claude/Telegram 聊天导出及自定义 JSON/CSV
+- 每条记忆保存其来源原文引用并校验匹配
+- 更新保留旧版本历史，遗忘需确认且可部分遗忘
+- 以 MCP 服务器接入 Claude Code、Cursor、Codex CLI 等多种工具
+- 数据存本机，支持 ChatGPT/Claude/Telegram 导入
 
 ## 适用场景
 
-- 让多个 AI 编码/对话工具共享一份跨会话的长期记忆
-- 需要审计记忆来源、查看历史版本的个人知识管理
-- 按需遗忘特定事实并核查其残留引用
+- 让多个 AI 编码工具共享同一份长期记忆
+- 需要记忆可溯源、可审计的 agent 工作流
+- 从 ChatGPT 或 Claude 导入历史对话建立记忆库
+- 在本地管理记忆的保存、合并与遗忘
 
 ## 场景标签
 
@@ -37,9 +38,9 @@
 
 ## 证据(README 行号)
 
-> L14:  One local, long-term memory for Claude Code, Codex, Cursor and your other AI tools.
-> L116:  Conversation, extraction with a byte-range quote, review against the nearby memories, memory with versions, then 
-> L149: Claude Code · Codex CLI · Cursor · Gemini CLI · Cline · goose · OpenCode ·
+> L5: With QuoteMem, Claude Code, Codex and Cursor share one memory on your
+> L99: ## Quick start
+> L194: The default preset uses DeepSeek for chat and review and Qwen for embeddings,
 
 ## 星数曲线
 
@@ -55,4 +56,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-28 · 置信度 high · 依据 README sha `f6d880d67f7a` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-30 · 置信度 high · 依据 README sha `14f8a3d25f4f` · [字段定义](../../DATASET.md)*

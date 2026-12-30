@@ -4,7 +4,7 @@
 
 **AI agent 将你拥有的游戏反编译为可逐字节重建的 C/C++**
 
-一款桌面应用：导入你拥有的游戏 ROM/光盘镜像/可执行文件，由 helper agent 编写 C/C++，用游戏原编译器构建，仅当结果与原游戏逐字节一致时判定函数匹配；autopilot 先免费匹配简单函数，导出时生成可重新构建游戏的反编译工程。支持 N64/PS1/PS2/GameCube/Wii/DS/GBA/Windows PC 等 13 个平台，agent 可接 API 模型或多种 CLI 工具，支持 MCP 接入外部 AI 工具，一切在本地运行。部分平台需 WSL 2 或专用编译器，尚无整游戏完成反编译。
+桌面应用：打开用户自有的游戏 ROM/镜像/可执行文件，autopilot 先免费匹配简单函数，helper agent 编写 C/C++，用原版编译器编译并与原游戏逐字节比对，匹配成功即计入；最终导出可重新构建游戏的 decomp 工程。支持 N64/PS1/PS2/GameCube/Wii/DS/GBA/Windows PC 等多平台，helper 可选多种 CLI agent（Claude Code、Codex 等）或任意 API/本地模型，另有 Deep permuter 本地无 token 改写与 MCP 接入。PS1/PS2/多数 N64 在 Windows 上需 WSL 2。
 
 ## 筛选速览
 
@@ -15,31 +15,31 @@
 | 部署形态 | `desktop` | 安装包/桌面程序 |
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |
-| 安装摩擦 | `low` | 无编译、无系统依赖或容器化 |
+| 安装摩擦 | `medium` | 含编译或系统依赖之一 |
 | 成熟度 | — | 结构信号不足 |
 
 ## 能力要点
 
-- 逐字节匹配判定：只有与原游戏 byte-identical 的函数才算通过
-- autopilot 免费匹配简单函数，Deep permuter 无 AI token 做本地重写
-- 可接任意 API 模型或 Claude Code/Codex/Cursor 等 CLI agent，多 agent 并行
-- 支持 MCP 将其他 AI 工具接入项目
+- 函数匹配以逐字节一致为判定标准，导出工程可重新构建游戏
+- 支持多种 CLI helper agent 与任意 API/本地模型，可多 agent 并行处理不同函数
+- autopilot 免费匹配简单函数，Deep permuter 本地改写不消耗 AI token
+- 支持 MCP 连接外部 AI 工具，并可编辑 agent 提示词模板与工具开关
 
 ## 适用场景
 
-- 把自己拥有的 N64/PS 游戏反编译成可重建的 C/C++ 工程
-- 用多个 agent 并行攻坚游戏内不同函数的匹配
-- 在无桌面服务器上通过 SSH 隧道在浏览器中运行完整 GUI
+- 把自己拥有的老游戏反编译成可重建的 C/C++ 工程
+- 用多个 AI agent 并行攻克不同函数的匹配
+- 接入自己的 Claude Code/MCP 工具参与反编译任务
 
 ## 场景标签
 
-`编码 Agent` · 领域:编码与开发
+`编码 Agent` `多智能体` · 领域:Agent 开发
 
 ## 证据(README 行号)
 
 > L10: decompdecomp is an app that decompiles games you own. Helper agents write C or C++, the game's original compiler bu
 > L92: 2. **Start helper agents.** Click **Start agents**. Choose any API model (Anthropic, DeepSeek, OpenRouter, OpenAI, 
-> L97: 4. **Export.** Use **Export** in the project header. You get a decomp project that builds your game again, byte for
+> L94: 3. **Watch the map.** Each square is a function and turns green when it matches. The autopilot matches the easy fun
 
 ## 星数曲线
 
@@ -55,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-28 · 置信度 high · 依据 README sha `99101da5af27` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-30 · 置信度 high · 依据 README sha `2ea22aacde49` · [字段定义](../../DATASET.md)*

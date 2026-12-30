@@ -2,9 +2,9 @@
 
 ⭐ 101 · TypeScript · Apache-2.0 · 推送 2026-12-29 · [GitHub](https://github.com/wiseria-ai-labs/pie-ai-agent) · [官网](https://pie.chat) · 组织维护 · 中文 README
 
-**开源 Chrome 侧边栏浏览器 AI 代理：代你操作网页完成任务**
+**Chrome 侧边栏 AI 浏览器 agent：读页面/填表单/自动执行任务**
 
-Pie 是 Chrome/Chromium 浏览器的 Manifest V3 扩展，以侧边栏形式运行：用自然语言描述任务后，它规划步骤并代为读取页面与 PDF、点击输入、切换标签页、跨标签汇总信息、填写表单、将页面数据导出为 CSV。支持把常用任务保存为可复用的 /command（Skills）、定时运行任务，可选安装 Pie Link 伴随程序以运行本地脚本并移交任务给本地 AI 编码工具。模型接入采用 BYOK（11 家服务商，密钥本机加密）或官方订阅；无遥测，不接受外部 PR。
+开源的 Chrome 浏览器 AI agent 扩展，驻留侧边栏，按自然语言任务在页面上执行读取、点击、输入、切换标签等操作；支持读取网页与 PDF、表单填写、数据提取导出 CSV、多标签整理、网页搜索、富文本编辑器输入、可复用 Skills 与定时任务。模型接入采用 BYOK（11 家提供商，密钥本地加密）或官方订阅两条路径；可选 Pie Link 伴生程序连接本地脚本与 AI 编码工具。无遥测，仅接受 issue 不接受外部 PR。
 
 ## 筛选速览
 
@@ -20,26 +20,27 @@ Pie 是 Chrome/Chromium 浏览器的 Manifest V3 扩展，以侧边栏形式运�
 
 ## 能力要点
 
-- 侧边栏代理读取页面与 PDF、填表、跨标签汇总、导出 CSV
-- BYOK 支持 11 家服务商，密钥本机加密、无遥测
-- Skills：录制或手写可复用 /command，支持定时后台任务
-- Pie Link 伴随程序可运行本地脚本并移交 Claude Code/Codex/Cursor
+- 侧边栏 agent 在当前页面上执行读取/点击/输入/切标签等操作
+- BYOK 支持 11 家提供商，密钥设备端加密，BYOK 路径不经 Pie 服务器
+- Skills 可录制并回放为 /command，支持定时后台任务
+- Pie Link 可运行本地脚本并交接给 Claude Code/Codex/Cursor
 
 ## 适用场景
 
-- 让 AI 代我填表、比价、汇总多个打开的标签页
-- 把网页表格数据抽取导出成文件
-- 把重复性网页操作录制成可复用的技能定时执行
+- 用自然语言让 AI 替我填写网页表单
+- 从多个打开的标签页汇总信息并导出 CSV
+- 把长文章或 PDF 丢给它总结提问
+- 把重复网页操作录制成可复用的 Skill 定时执行
 
 ## 场景标签
 
-`浏览器自动化` · 领域:效率与自动化
+`浏览器自动化` `文档问答` · 领域:效率与自动化
 
 ## 证据(README 行号)
 
 > L3:  Pie is a free, open-source AI browser agent for Chrome. It lives in the side panel and does tasks for you: reads pa
-> L70: - **Bring your own key (BYOK).** Paste an API key from any provider below.
-> L77: Supported BYOK providers: **Anthropic Claude · OpenAI · Google Gemini ·
+> L28: Pie is an AI assistant that *uses* your browser, not just chats in it. It
+> L31: page in front of you — reading, clicking, typing, switching tabs — so you don't
 
 ## 星数曲线
 
@@ -55,4 +56,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-11-28 · 置信度 mid · 依据 README sha `fb3443ab4b63` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-30 · 置信度 high · 依据 README sha `c4173bb577ef` · [字段定义](../../DATASET.md)*

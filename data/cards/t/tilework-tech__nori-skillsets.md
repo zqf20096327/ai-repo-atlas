@@ -2,9 +2,9 @@
 
 ⭐ 171 · TypeScript · Apache-2.0 · 推送 2026-12-28 · [GitHub](https://github.com/tilework-tech/nori-skillsets) · [官网](https://www.npmjs.com/package/nori-skillsets) · 组织维护
 
-**把编码 agent 技能统一 Git 管理并编译到各 agent 的工具**
+**用 Git 仓库统一管理编码 agent 技能并一键分发到多个工具**
 
-将团队的 coding-agent 技能、子代理与指令集中存放在一个 Git 仓库，通过 sks CLI 一条命令把它们写入 Claude Code、Codex、Cursor 等多个 agent 的各自配置目录；支持分层应用、状态查看与按记录回滚（unlayer），还能用 sks init 将项目中已有的 agent 配置收编为 skillset。要求 Git 与 Node 20.10+，提供 shell 脚本与 npm 两种安装方式，Apache-2.0 许可。
+将团队的 agent skills、subagents 和指令集中存放在一个 Git 仓库，通过 CLI 编译写入 Claude Code、Codex、Cursor 等多个编码 agent 的本地配置目录。核心机制是 layer 命令：拉取 skillset 的最新 release 并写入各 agent 自有文件夹，status 查看结果，unlayer 仅移除本工具写入的内容；sks init 可将项目已有配置捕获为 skillset。需要 Git 和 Node 20.10+，通过 curl 脚本或 npm 全局安装。
 
 ## 筛选速览
 
@@ -20,24 +20,25 @@
 
 ## 能力要点
 
-- 技能/子代理/指令集中在一个 Git 仓库管理
-- 一条命令写入多个 agent 各自的配置目录
-- unlayer 只移除本工具写入的内容
-- 支持从现有 agent 配置反向收编为 skillset
+- 单一 Git 仓库管理 skills、subagents、指令并一键编译到多个 agent
+- layer/status/unlayer 三个命令完成写入、查看与仅移除自身写入内容
+- sks init 可捕获项目已有 agent 配置为 skillset
+- 列出 Claude Code、Codex、Cursor、Gemini CLI 等多个支持的 agent
 
 ## 适用场景
 
-- 团队在多个编码 agent 间统一分发技能与指令
-- 用 Git 版本化管理 agent 配置并按 release 分发
-- 把已有项目里的 agent 配置迁移进统一仓库
+- 团队共享统一的编码 agent 技能与指令配置
+- 同一套 skillset 同时适配 Claude Code 和 Cursor 等多个工具
+- 把项目里已有的 agent 配置收编进 Git 管理
 
 ## 场景标签
 
-`编码 Agent` `提示工程` · 领域:Agent 开发
+ · 领域:开发工具/Agent 配置管理
 
 ## 证据(README 行号)
 
 > L3: Keep your coding-agent skills, subagents, and instructions in one Git repository, and compile
+> L26: Run `layer` in your project folder. It fetches the latest release of `skillsets/team` and writes its skills, subage
 > L33: ## Supported agents
 
 ## 星数曲线
@@ -54,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-28 · 置信度 high · 依据 README sha `f73612e810cf` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-30 · 置信度 high · 依据 README sha `2b659982aa1b` · [字段定义](../../DATASET.md)*

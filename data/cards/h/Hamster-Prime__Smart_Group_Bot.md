@@ -2,9 +2,9 @@
 
 ⭐ 130 · Python · MIT · 推送 2026-12-28 · [GitHub](https://github.com/Hamster-Prime/Smart_Group_Bot) · 个人维护 · 中文 README
 
-**Telegram 群聊的 LLM 管理机器人：聊天、审核、治理一体**
+**给 Telegram 群主和管理员：用 LLM 做群聊陪伴与群组治理的机器人**
 
-基于 aiogram 与 LiteLLM 的 Telegram 群聊机器人，将对话陪伴与群组治理合并到同一条消息管线。核心机制：独立决策模型判断是否回复；通过 LiteLLM 接入多家供应商并支持六种模型角色（main/decision/moderation/vision/compress/embed）与 fallback 回退链；内容审核按关键词/正则/LLM 语义三种规则分级处置；分层记忆用 SQLite FTS5/BM25 与向量召回检索历史消息。配置通过 Telegram Mini App 可视化完成，推荐 Docker 部署，需公网 HTTPS 地址供 Mini App 使用。
+由大模型驱动的 Telegram 群聊机器人，将聊天参与与群组治理合并到同一消息管线。治理功能包括三级内容审核（关键词/正则/LLM 语义）、入群人机验证（Cloudflare Turnstile/hCaptcha）、爆破防护、每日资料巡检与民主投票封禁；聊天功能包括独立决策模型判断是否发言、14 个 function calling 技能（联网搜索、网页抓取等）、分层记忆（500 条热窗口 + 7 天档案，FTS5/BM25 与向量融合召回）、贴纸学习与豆包 TTS。配置通过 Telegram Mini App 可视化完成，密钥加密入库；Docker 或源码部署，需公网 HTTPS 地址。
 
 ## 筛选速览
 
@@ -20,17 +20,16 @@
 
 ## 能力要点
 
-- 六种模型角色分别选型，支持 fallback 链自动降级
-- 三级内容审核：关键词、正则、LLM 语义，按置信度分级处置
-- 分层记忆：500 条热窗口 + 7 天档案，FTS5/BM25 与向量融合召回
-- 全部配置在 Telegram Mini App 内可视化完成，密钥加密入库
+- 六种模型角色（main/decision/moderation/vision/compress/embed）可分别选型并配 fallback 回退链
+- 基于 LiteLLM 接入 OpenAI/Anthropic/Gemini 及任意 OpenAI 兼容网关
+- 三级内容审核按 0.0–1.0 置信度分级处置（warn/delete/ban）
+- 分层记忆：SQLite FTS5/BM25 与向量融合检索 7 天历史消息
 
 ## 适用场景
 
-- 给 Telegram 群接入一个能聊天、查资料的 LLM 机器人
-- 自动审核群内广告与违规内容并分级处置
-- 入群人机验证与爆破防护等群组安全治理
-- 利用历史消息记忆让机器人延续群聊上下文
+- 管理成员众多的 Telegram 群，自动化入群验证与广告机清理
+- 让机器人参与群聊并按需调用联网搜索等技能
+- 用自然语言群规配置内容审核并对违规者分级处置
 
 ## 场景标签
 
@@ -40,7 +39,6 @@
 
 > L11: > 一个由大模型驱动的 Telegram 群聊智能机器人，把「聊天陪伴」和「群组治理」合并进同一条消息管线：既能自然地参与群聊、调用技能查资料，也能完成内容审核、入群验证、爆破防护和民主投票封禁。全部运行配置在 Telegram 
 > L33: |🔌 **多供应商大模型**|基于 LiteLLM 接入 OpenAI / Anthropic / Gemini / 任意 OpenAI 兼容网关；main、decision、moderation、vision、compress、
-> L321: - **分层记忆**：上下文只维护每群最近 500 条；更早原文进入 7 天档案，通过 FTS5/BM25 + 向量融合按当前问题渐进召回
 
 ## 星数曲线
 
@@ -56,4 +54,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-17 · 置信度 high · 依据 README sha `e1e2545293f3` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-30 · 置信度 high · 依据 README sha `0a8618de4a3c` · [字段定义](../../DATASET.md)*

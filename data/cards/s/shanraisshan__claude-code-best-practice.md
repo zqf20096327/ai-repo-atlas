@@ -2,9 +2,9 @@
 
 ⭐ 76,897 · HTML · MIT · 推送 2026-12-29 · [GitHub](https://github.com/shanraisshan/claude-code-best-practice) · [官网](https://linkedin.com/in/shanraisshan) · 个人维护
 
-**给 Claude Code 用户的最佳实践、工作流与技能清单**
+**Claude Code 最佳实践与工作流编目仓库，面向 agentic 编码用户**
 
-围绕 Claude Code 的实践资料聚合仓库：整理 Subagents、Commands、Skills、Hooks、MCP、Plugins 等特性的文件位置与用法索引，收录 Command→Agent→Skill 编排工作流的实现方式，汇总十余种社区开发工作流（Research→Plan→Execute→Review→Ship 模式）、跨模型协作机制（Plugin/MCP/Router）以及技能与子代理仓库清单，另附 84 条来自 Boris Cherny、Thariq 等人的使用技巧。内容以清单与索引形式组织，不包含可安装的软件本体。
+该仓库以清单形式整理 Claude Code 的使用资料：概念表（Subagents、Commands、Skills、Hooks、MCP、Memory、Sessions 等）给出对应的配置文件位置；提供 Command → Agent → Skill 编排工作流的实现与演示；汇总十余个开发工作流方法论（如 Matt Pocock Skills、Superpowers、BMAD-METHOD）及跨模型协作的三种机制（Plugin、MCP、Router）；另收录技能集合仓库、子代理集合仓库和 84 条来自 Boris Cherny 等人的使用技巧。以链接与表格为主，本身不含可安装软件。
 
 ## 筛选速览
 
@@ -26,27 +26,27 @@
 
 ## 能力要点
 
-- Claude Code 全部特性的文件位置与用法索引（agents/commands/skills/hooks/MCP 等）
-- Command→Agent→Skill 编排工作流的实现说明与演示
-- 跨模型协作三机制：Plugin、MCP、Router（含具体仓库表格）
-- 84 条技巧按 Prompting/Planning/Context 等分类组织
+- 概念到配置位置的映射表（agents/commands/skills/hooks/MCP/memory）
+- Command → Agent → Skill 编排工作流及演示
+- 跨模型协作三机制：Plugin、MCP、Router
+- 84 条使用技巧按提示/规划/上下文等分类
 
 ## 适用场景
 
-- 系统学习 Claude Code 的子代理、技能与钩子配置方法
-- 为团队挑选一套现成的 agentic 开发工作流
-- 查找适配 Claude Code 的技能与子代理仓库
-- 了解 Claude Code 搭配其他模型的接入方式
+- 查找 Claude Code 各功能的官方配置位置与用法
+- 为团队挑选一套 agentic 开发工作流方法论
+- 将 Claude Code 与 Codex、Gemini 等其他模型配合使用
+- 按类别查阅社区使用技巧
 
 ## 场景标签
 
-`教程课程` `精选清单` · 领域:学习与行业
+`精选清单` · 领域:学习与行业
 
 ## 证据(README 行号)
 
+> L1: # claude-code-best-practice
 > L20: ## 🧠 CONCEPTS
-> L83: ## Orchestration Workflow
-> L180: ## 💡 TIPS AND TRICKS (84)
+> L102: All major workflows converge on the same architectural pattern: **Research → Plan → Execute → Review → Ship**
 
 ## 星数曲线
 
@@ -62,4 +62,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-28 · 置信度 high · 依据 README sha `0c577e0d0f75` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-30 · 置信度 high · 依据 README sha `dcdf89ee85c4` · [字段定义](../../DATASET.md)*

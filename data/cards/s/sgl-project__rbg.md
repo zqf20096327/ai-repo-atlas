@@ -2,9 +2,9 @@
 
 ⭐ 325 · Go · Apache-2.0 · 推送 2026-12-29 · [GitHub](https://github.com/sgl-project/rbg) · [官网](https://rolebasedgroup.github.io/) · 组织维护 · 中文 README
 
-**面向开发者的 K8s 多角色 LLM 推理服务编排 API**
+**在 Kubernetes 上编排多角色 LLM 推理服务的 CRD 框架**
 
-RBG 是一个 Kubernetes CRD/API，把 LLM 推理服务视为由多个角色（如 gateway、prefill、decode）组成的有状态组进行统一管理，弥补 StatefulSets/Deployments 在多角色拓扑、原子化部署升级与 GPU/网络拓扑敏感场景上的不足。提供 CoordinatedPolicy 跨角色协调策略、拓扑感知服务发现、standalone 与 leader-worker 两种部署模式、helm 安装的控制器、kubectl-rbg CLI，以及 SGLang PD 分离、NVIDIA Dynamo、Mooncake 等推理示例。需 Kubernetes 集群，各版本有 K8s 版本兼容表。
+RoleBasedGroup (RBG) 是一个 Kubernetes 自定义 API，用于以单一单元编排分布式、有状态的 LLM 推理工作负载。它把推理服务抽象为基于角色的组（gateway→router→prefill→decode 等多角色拓扑），每个角色拥有独立 spec、生命周期与策略，通过 RoleInstance 支持原地更新，CoordinatedPolicy 控制跨角色滚动升级与扩缩容，并提供拓扑感知服务发现与 GPU-NVLink→PCIe→RDMA→VPC 的硬件亲和调度。提供 Helm 安装、kubectl-rbg CLI 及 SGLang/vLLM/Dynamo/Mooncake 的示例配置。
 
 ## 筛选速览
 
@@ -20,28 +20,26 @@ RBG 是一个 Kubernetes CRD/API，把 LLM 推理服务视为由多个角色（�
 
 ## 能力要点
 
-- 以 RoleBasedGroup CRD 将多角色推理服务作为单一单元管理
-- CoordinatedPolicy 控制跨角色滚动更新与扩缩容的 maxSkew/progression
-- standalonePattern 与 leaderWorkerPattern 两种部署模式
-- 提供 kubectl-rbg CLI 与 SGLang/Dynamo/Mooncake 示例 YAML
+- 将多角色推理服务（prefill/decode 分离）作为单一有状态单元管理
+- CoordinatedPolicy 跨角色协调滚动更新与扩缩容（maxSkew/progression）
+- 硬件亲和调度：GPU-NVLink→PCIe→RDMA→VPC 拓扑感知
+- 提供 kubectl-rbg CLI 与 standalone/leader-worker 部署模式
 
 ## 适用场景
 
-- 在 Kubernetes 上部署 prefill/decode 分离的 LLM 推理服务
-- 对多节点张量并行推理做原子化部署、升级与故障转移
-- 按 GPU NVLink/PCIe/RDMA 拓扑做硬件亲和调度
-- 管理跨角色的协调滚动更新与扩缩容
+- 在 Kubernetes 上部署 SGLang 的 prefill/decode 分离推理服务
+- 多节点张量并行推理的 leader-worker 编排部署
+- 对多角色推理服务做原子化的升级、扩缩容与故障恢复
 
 ## 场景标签
 
-`推理引擎` · 领域:训练与推理
+ · 领域:AI 基础设施/云原生编排
 
 ## 证据(README 行号)
 
 > L10: > 🎯 A Kubernetes API for orchestrating distributed, stateful AI inference workloads with **multi-role collaboration
 > L37: **RBG** treats an inference service as a **role-based group** — a topologized, stateful, coordinated multi-role org
-> L43: |**Role**|Basic scheduling and rollout unit. Each role (prefill, decode) has its own spec, lifecycle and policies.|
-> L44: |**RoleBasedGroup**|A group of roles forming one logical service (e.g., one LLM inference deployment).|
+> L144: SGLang PD-disaggregated examples in `examples/inference/`:
 
 ## 星数曲线
 
@@ -57,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-22 · 置信度 high · 依据 README sha `9a3972703834` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-30 · 置信度 high · 依据 README sha `7c03e310d3e9` · [字段定义](../../DATASET.md)*

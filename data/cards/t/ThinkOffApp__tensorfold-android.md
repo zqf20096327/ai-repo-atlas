@@ -2,9 +2,9 @@
 
 ⭐ 176 · Java · AGPL-3.0 · 推送 2026-12-29 · [GitHub](https://github.com/ThinkOffApp/tensorfold-android) · 组织维护
 
-**安卓离线语音文字聊天应用：模型完全在手机 GPU/NPU 上运行**
+**离线安卓语音/文字聊天应用：模型在手机 GPU 上本地运行**
 
-Android 应用 LocalFrontier，通过 TensorFold 引擎在手机本机运行四个模型（LFM3-1.7B 至 Qwen4-35B-A3B），语音识别与语音回复均在设备上完成，无云调用。要求 12 GB 以上内存、Vulkan 1.2 与模型所需存储空间（约 4–49 GB）。MoE 层的专家按需从存储读取，Fast 模式在特定 Snapdragon NPU 上读取提示词。提供 OpenAI 兼容 API 供本机其他应用或同 Wi-Fi 设备调用，另含 Canvas、工具调用、手机语音控制等版本差异功能。应用为 AGPL-3.0，引擎为 Apache 2.0。
+Android 端离线聊天应用 LocalFrontier，内置四个模型（LFM3-1.7B 至 Qwen4-35B-A3B），语音识别、语音回复与文本生成全部在手机上运行，无服务器与云端调用。引擎 TensorFold 通过 Vulkan 在 GPU 上运行模型，MoE 层按 token 按需从存储读取专家权重，并用 draft head 做两级推理。要求 12 GB 以上内存与 Vulkan 1.2。提供 OpenAI 兼容本地 API、语音控制手机、Canvas、本地工具调用。应用 AGPL-3.0，引擎 Apache 2.0。
 
 ## 筛选速览
 
@@ -20,27 +20,26 @@ Android 应用 LocalFrontier，通过 TensorFold 引擎在手机本机运行四�
 
 ## 能力要点
 
-- 四个模型可选，最大 Qwen4-35B-A3B（约 47 GB）在手机上运行
-- MoE 专家按需从存储读取加有界缓存，突破手机内存限制
-- Fast 模式在 Snapdragon Hexagon NPU (v81) 上读取提示词
-- OpenAI 兼容 API：本机应用与同 Wi-Fi 设备可共享该模型
+- 四个模型全部在手机 GPU（Vulkan 1.2）上离线运行，最大 Qwen4-35B-A3B 约 47 GB
+- MoE 专家按需从存储流式读取，配合 draft head 单次 GPU 产出两 token
+- 对外提供 OpenAI 兼容 API（本机 Connect / 局域网 Server mode）
+- 语音控制手机（control 版 APK）、本地工具调用与 Canvas 页面运行
 
 ## 适用场景
 
-- 无网络或不愿使用云端时在手机上离线对话
-- 把手机当作局域网内的私有模型服务器
-- 语音方式控制手机操作其他应用
-- 在聊天中生成并运行 HTML 页面（Canvas）
+- 无网络环境下在手机上运行大模型对话
+- 把手机作为局域网内的私有模型服务器供其他设备调用
+- 语音指令操控手机应用与系统功能
+- 聊天中生成并运行 HTML 页面
 
 ## 场景标签
 
-`聊天机器人` · 领域:对话与助手
+`语音识别` `聊天机器人` · 领域:对话与助手
 
 ## 证据(README 行号)
 
 > L7:  Offline voice and text chat on Android. Choose from four AI models, up to Qwen4-35B, all running on the phone
-> L117: No server and no cloud calls: the language models, speech recognition and spoken replies all run on the phone.
-> L104: LocalFrontier shares its on-device model through an OpenAI-compatible API, so other software can use a
+> L129: No server and no cloud calls: the language models, speech recognition and spoken replies all run on the phone.
 
 ## 星数曲线
 
@@ -56,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-25 · 置信度 high · 依据 README sha `5fd369c9dad2` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-30 · 置信度 high · 依据 README sha `2ba2445e55b9` · [字段定义](../../DATASET.md)*

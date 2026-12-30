@@ -2,9 +2,9 @@
 
 ⭐ 187 · TypeScript · MIT · 推送 2026-12-29 · [GitHub](https://github.com/kiyeonjeon21/vibeframe) · [官网](https://vibeframe.ai) · 个人维护
 
-**面向人和 agent 的媒体生成执行层：预算内可控成本**
+**面向个人与 agent 的媒体生成执行层：自带 key、先报价、硬性费用上限**
 
-在自有 provider key 上统一处理媒体模型调用周边事务：请求前估算价格并强制成本上限、以 take 记录每次调用的提示词/文件哈希/provider 任务/费用来源、对返回文件做检查并在失败时以 JSON 给出后续动作。终端走 CLI，编码 agent 走 MCP，应用走 HTTP API 与 TypeScript SDK，自动化走 YAML workflow。视频是首个经过真实 provider 验证的工作负载，通用执行层仅在 mock provider 上验证过，标注为 Experimental。MIT 许可。
+统一封装媒体生成模型调用周边的重复工作：认证、异步任务、轮询、重试、费用上限、下载、转换与结果校验，调用者自带各 provider 的 API key。每次付费运行可先无 key 估价，并在请求发出前强制费用上限（--max-cost）。以 take 记录保存提示词、文件哈希、provider 任务与费用来源。入口包括 CLI、MCP server（供 Claude Code/Codex/Cursor）、HTTP API 与 TypeScript SDK、YAML workflow。当前仅视频工作负载经真实 provider 验证；通用执行层仅在 mock provider 上测试。需 Node.js 20+、FFmpeg、Chrome/Chromium。
 
 ## 筛选速览
 
@@ -20,27 +20,26 @@
 
 ## 能力要点
 
-- 请求前无 key 估算价格，发送前强制执行 --max-cost 上限
-- take 记录每次付费调用的 prompt、文件哈希、provider 任务与费用
-- draft/final 双档位分层生成，廉价档先出草稿
-- MCP 服务器可配置到 Claude Code、Codex、Cursor 与 Claude Desktop
+- 付费前估价与硬性 --max-cost 上限，无 key 也可 dry-run
+- take 记录：prompt、文件哈希、provider 任务、费用及来源
+- CLI / MCP / HTTP API / SDK / YAML workflow 共用一套执行器
+- 结果校验（vibe inspect）与确定性修复（vibe scene repair）
 
 ## 适用场景
 
-- 让 coding agent 在预算上限内生成宣传视频
-- 为媒体生成流水线补齐鉴权、重试、成本控制等基建
-- 逐 shot 记录费用并回滚更好的 take
-- 无 key 时以本地旁白与 HTML 场景零成本跑通流程
+- 给 coding agent 一个可控制预算的视频生成工具
+- 多人/多 agent 复用同一套 provider key 与费用记录
+- 先用低价 tier 出草稿片段，再对保留镜头用 final tier
 
 ## 场景标签
 
-`语音合成` `视频生成` · 领域:内容生成
+`视频生成` · 领域:内容生成
 
 ## 证据(README 行号)
 
 > L7: Every application and agent that generates media rebuilds the same things around the provider call: authentication, 
-> L8: VibeFrame does that once, on your own provider keys:
 > L14: People reach it from a terminal, coding agents (Claude Code, Codex, Cursor) through the CLI or MCP, applications th
+> L16: What runs today: **video is the first workload**, used with live providers (Seedance, Grok, Runway, Kling, Gemini O
 
 ## 星数曲线
 
@@ -56,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-26 · 置信度 high · 依据 README sha `9421db7f157c` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-30 · 置信度 high · 依据 README sha `d6eabe3b9d5e` · [字段定义](../../DATASET.md)*

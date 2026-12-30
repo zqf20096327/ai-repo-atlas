@@ -1,10 +1,10 @@
 # Lourdle/cosyvoice.cpp
 
-⭐ 71 · C++ · MIT · 推送 2026-12-29 · [GitHub](https://github.com/Lourdle/cosyvoice.cpp) · 个人维护 · 中文 README
+⭐ 71 · C++ · MIT · 推送 2026-12-29 · [GitHub](https://github.com/Lourdle/cosyvoice.cpp) · 个人维护
 
-**CosyVoice TTS 的 C++/GGML 推理实现，供本地语音合成**
+**CosyVoice3 TTS 的 C++/GGML 推理移植，支持多后端与流式输出**
 
-Python CosyVoice 推理管线（当前聚焦 CosyVoice3）的 C++/GGML 移植，为社区维护、非官方团队项目。提供核心推理库、CLI 工具、兼容 OpenAI Speech API 的服务器（含嵌入式 WebUI）与 GGUF 量化工具；支持 zero-shot、instruct、cross-lingual 三种模式与流式输出。后端覆盖 CPU/CUDA/Metal/Vulkan/SYCL（另有 OpenCL 记录为可用）。运行需另行获取匹配的 llama.cpp 发行版 GGML 库，FFmpeg/ICU 等系统库按构建变体自行安装；预编译产物有 glibc/SDK 版本下限。
+将 Python CosyVoice 推理管线移植为 C++/GGML 实现，当前聚焦 CosyVoice3，支持 zero-shot、instruct、cross-lingual 三种 TTS 模式与流式输出。提供核心推理库、CLI 工具、兼容 OpenAI Speech API 的服务器（内置 WebUI）、GGUF 量化工具与 imatrix 工具。支持 CPU/CUDA/Metal/Vulkan/SYCL/OpenCL 后端、模型量化（Q2_K–F16）、DiT KV cache 与 prompt speech 复用。预编译二进制需配合 llama.cpp 的 GGML 库使用，也可从源码构建；项目为社区维护的非官方移植。
 
 ## 筛选速览
 
@@ -20,17 +20,17 @@ Python CosyVoice 推理管线（当前聚焦 CosyVoice3）的 C++/GGML 移植，
 
 ## 能力要点
 
-- 提供 CLI、OpenAI Speech 兼容服务器与嵌入式 WebUI 三种使用形式
-- 支持 Q2_K 到 F16 的 GGUF 量化与流式低延迟输出
-- 支持多推理后端：CPU、CUDA、Metal、Vulkan、SYCL、OpenCL
-- 支持 prompt_speech 复用以跳过 ONNX 前端
+- 提供 C++ 推理库、CLI、OpenAI Speech 兼容服务器与 WebUI
+- 支持 CPU/CUDA/Metal/Vulkan/SYCL/OpenCL 多后端
+- GGUF 量化（Q2_K–F16）与 KV cache 量化
+- 流式 TTS 与 prompt speech 跨会话复用
 
 ## 适用场景
 
-- 本地运行 CosyVoice3 进行文字转语音
-- 通过 OpenAI Speech 兼容 API 给应用提供 TTS 接口
-- 在无 Python 环境的设备上部署语音合成
-- 对 GGUF 模型量化以降低内存占用
+- 在本地 CPU/GPU 上离线运行 CosyVoice3 语音合成
+- 通过 OpenAI 兼容 API 向应用提供 TTS 服务
+- 对模型做 GGUF 量化以降低内存占用
+- 长文本流式合成低延迟语音
 
 ## 场景标签
 
@@ -40,7 +40,7 @@ Python CosyVoice 推理管线（当前聚焦 CosyVoice3）的 C++/GGML 移植，
 
 > L14: C++/GGML port of the Python CosyVoice inference pipeline, currently focused on **CosyVoice3**.
 > L19: - A core C/C++ inference library (`cosyvoice`)
-> L50: |**Multiple Backends**|CPU, CUDA, Metal, Vulkan, SYCL (see Backend Test Status)|
+> L21: - An OpenAI Speech-compatible API server with embedded WebUI (`cosyvoice-server`)
 
 ## 星数曲线
 
@@ -56,4 +56,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-18 · 置信度 high · 依据 README sha `70adff7470e3` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-30 · 置信度 high · 依据 README sha `7c486a01b40e` · [字段定义](../../DATASET.md)*

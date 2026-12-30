@@ -2,9 +2,9 @@
 
 ⭐ 110 · Rust · MIT · 推送 2026-12-29 · [GitHub](https://github.com/dmoliveira/scikit-learn-in-rust) · [官网](https://dmoliveira.github.io/scikit-learn-in-rust/) · 个人维护
 
-**用 Rust 复现 scikit-learn 算法的实验性机器学习教学项目**
+**用 Rust 复现 scikit-learn 算法的机器学习教育项目**
 
-以学习为目的、用 Rust 逐步实现 scikit-learn 算法的实验性项目：提供可在浏览器交互的 GitHub Pages 课程（3D 模型、Rust notebook、动手实验）、Rust 库（import 为 sklearn_rust）、cargo ml 命令行工具（fit/score/predict/update/inspect/forecast）以及可选 Python 绑定。项目自述为实验状态，API 与数值结果可能变化；完整目录与站点构建需 OpenBLAS，浏览器检查需 Chrome/Chromium。
+以浏览器交互方式教授机器学习实现的项目：在 Rust 中重建 scikit-learn 类算法（K-means、岭回归、DBSCAN、随机森林、SVM、MLP 等约 100 个估计器），提供 15 个 Jupyter 风格笔记本、Three.js 3D 模型演示、CLI 训练命令与可选 Python 绑定。学习者可在浏览器修改参数观察预测变化，并对比 Rust 与 scikit-learn 在真实数据上的结果。项目自标为实验状态，API 与数值结果可能变化；完整目录与部分估计器需安装 OpenBLAS。
 
 ## 筛选速览
 
@@ -20,17 +20,17 @@
 
 ## 能力要点
 
-- Rust 实现的岭回归、K-means、朴素贝叶斯、SVM、随机森林、NMF 等 scikit-learn 算法族
-- GitHub Pages 上的交互式 3D 模型与十五个可运行 Rust notebook
-- cargo ml CLI 支持从 CSV 训练、流式/在线更新与检查点保存（serde 特性）
-- 可选 Python 绑定，默认构建含 MLP、IsolationForest、SVM 等
+- 在浏览器中交互探索约 100 个估计器的 3D 模型与笔记本，无需安装
+- 提供 cargo ml CLI：从 CSV 训练、评分、预测并支持流式/在线更新与 serde 检查点
+- 可选 Python 绑定（uv pip install），复用 NumPy 接口习惯
+- Rust 与 Python 双语对照示例便于对比实现细节
 
 ## 适用场景
 
-- 通过动手实现来理解机器学习算法的数学原理
-- 在浏览器中交互式探索模型参数如何改变预测
-- 用命令行对 CSV 数据做训练、预测与在线更新
-- 在 Rust 项目中以 sklearn_rust 库调用估计器
+- 零安装地在浏览器里动手理解 K-means、岭回归等算法原理
+- 学习如何用 Rust 实现并对照 scikit-learn 验证数值结果
+- 用 CLI 对 CSV 数据做流式训练、预测与增量更新
+- 通过 Python 绑定在现有 NumPy 工作流中试用 Rust 估计器
 
 ## 场景标签
 
@@ -40,7 +40,6 @@
 
 > L13: **Explore how machine learning works by building scikit-learn algorithms in Rust.**
 > L154: In a Rust project, run `cargo add --git https://github.com/dmoliveira/scikit-learn-in-rust scikit-learn-in-rust`.
-> L269: From the clone, run `uv pip install .` inside a virtual environment.
 
 ## 星数曲线
 
@@ -56,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-21 · 置信度 high · 依据 README sha `f4868b5d4bbc` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-30 · 置信度 high · 依据 README sha `034eafd68d59` · [字段定义](../../DATASET.md)*

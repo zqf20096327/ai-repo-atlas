@@ -2,9 +2,9 @@
 
 ⭐ 85 · Rust · MIT · 推送 2026-12-29 · [GitHub](https://github.com/laolarou726/Pawsh) · [官网](https://pawsh.larou.io) · 个人维护 · 中文 README
 
-**GPU 加速的跨平台终端与 SSH 客户端，含可选 AI 助手**
+**GPU 加速的跨平台终端与纯 Rust SSH 远程工作台**
 
-用 Rust 与 GPUI 0.3 构建的终端模拟器与 SSH 客户端，覆盖 macOS/Windows/Linux。核心为 GPU 加速渲染的终端，围绕 31 个可实时开关的内置插件扩展：SSH/SFTP/端口隧道、Docker/Podman/Kubernetes、Mosh、串口、tmux 连接管理，配合拆分面板、命令面板、IntelliSense 补全、会话录制、加密云同步与 WASM/Lua 插件。AI 助手默认关闭，需自带 API key 或本地 Ollama，且不会自动执行命令。通过 Homebrew/Winget/预构建安装包分发，也可 cargo 源码构建。
+基于 Rust 与 GPUI 0.3 构建的终端模拟器，覆盖 macOS、Windows、Linux。核心终端引擎支持两级 GPU 文本渲染、多 shell 自动集成、命令历史与模糊补全；通过 36 个可热开关的内置插件扩展 SSH、SFTP、RDP/VNC 远程桌面、Docker/Podman/Kubernetes 管理、Mosh、串口、tmux 等连接方式。内置可选的 BYOK AI 助手（默认关闭），支持多家模型与 Ollama 流式输出、审批门控的 Agent 模式与 MCP 客户端。全部依赖纯 Rust 供应链，无 OpenSSL/libssh2/CMake。
 
 ## 筛选速览
 
@@ -20,26 +20,26 @@
 
 ## 能力要点
 
-- GPU 加速渲染，支持字体连字、CJK/emoji 对齐与终端内图片
-- 31 个内置插件可实时开关，支持第三方 WASM/Lua 插件
-- 统一侧栏管理 SSH/SFTP/Mosh/容器/串口/tmux 连接，双向同步 ~/.ssh/config
-- 凭据仅存于系统原生密钥链，可选加密云/团队同步
+- 36 个可不停机热开关的模块化内置插件，可一键退化为纯核心终端
+- 统一侧边栏管理 SSH/SFTP/RDP/VNC/Docker/K8s/Mosh/串口/tmux 连接
+- 可选 BYOK AI 助手：流式输出、审批门控 Agent 模式、MCP 客户端
+- FIDO2 硬件密钥、TOTP 自动填充、OS 钥匙链凭证存储等安全机制
 
 ## 适用场景
 
-- 远程服务器运维中统一管理 SSH 连接与文件传输
-- 通过 Docker/K8s 插件查看容器内会话
-- 在终端中使用拆分面板与命令块提升命令行工作效率
-- 中英双语界面下定制主题与字体链
+- 用单一工具统一管理 SSH 主机、容器与远程桌面会话
+- 在终端中通过可配置的 AI 助手解释或生成命令
+- 以插件开关定制轻量或全功能终端工作区
+- 从 Termius/PuTTY 等六种客户端导入已有主机配置
 
 ## 场景标签
 
-`AI 助手` · 领域:对话与助手
+ · 领域:开发者工具/终端
 
 ## 证据(README 行号)
 
-> L39: Press `Cmd+K` *(macOS)* or `Ctrl+Shift+K` *(Windows / Linux)* to jump anywhere instantly — connect to saved servers
-> L73: All **31 built-in plugins** can be turned on or off live in **Preferences → Plugins** (the AI Assistant is **off by
+> L5:  A fast, GPU-accelerated terminal and all-in-one remote workspace for macOS, Windows, and Linux.
+> L46: - **Optional BYOK AI Assistant 2.0 (`pawsh.ai`, off by default)** — Real-time pure-Rust SSE/NDJSON streaming across
 
 ## 星数曲线
 
@@ -55,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-28 · 置信度 high · 依据 README sha `3be1662587f2` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-30 · 置信度 high · 依据 README sha `b98951a4032a` · [字段定义](../../DATASET.md)*

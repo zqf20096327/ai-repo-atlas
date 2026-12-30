@@ -1,10 +1,10 @@
 # midagedev/bloomery
 
-⭐ 90 · Rust · MIT · 推送 2026-12-29 · [GitHub](https://github.com/midagedev/bloomery) · 个人维护
+⭐ 90 · Rust · MIT · 推送 2026-12-29 · [GitHub](https://github.com/midagedev/bloomery) · 组织维护
 
-**本地运行 MoE 大模型的 Rust 推理服务器，兼容 llama-server**
+**单工作站运行 MoE 大模型的 Rust 推理服务器，兼作 llama-server**
 
-用 Rust 编写（含 CUDA/Metal 内核）的混合 GPU+CPU 推理服务器，作为 llama-server 的直接替代，对外提供 OpenAI 与 Anthropic API。将专家分布到 GPU、系统内存与 NVMe，使可运行模型的规模超过显存；支持 GGUF、NVFP4、MXFP4、MLX 4-bit 等格式直接加载，内置提示缓存与压缩 K/V 缓存，支持多槽并发与多模态模型。面向想在工作站或 Mac 上跑前沿 MoE 模型并接入编码 agent 的用户。
+用 Rust 从 HTTP 层写到 CUDA/Metal 内核的混合 GPU+CPU 推理引擎，定位为 llama-server 的直接替换，提供 OpenAI 与 Anthropic 两种 API。核心机制是按热度把专家张量在 GPU、系统内存与 NVMe 之间自动分配，使可运行模型超过显存容量；直接读取 GGUF、NVFP4/MXFP4、MLX 4-bit 目录，无需转换。支持多槽并发、跨轮提示缓存、压缩 K/V 缓存与图像输入。提供安装脚本、Homebrew、Docker、Windows 预览包与源码构建文档。
 
 ## 筛选速览
 
@@ -20,16 +20,17 @@
 
 ## 能力要点
 
-- 专家自动分布到 GPU/RAM/NVMe，可运行超出显存的模型
-- 提供 OpenAI 与 Anthropic API，可直接对接 Claude Code 等编码 agent
-- 支持 GGUF、NVFP4、MXFP4、MLX 4-bit 文件夹原地加载，无需转换
-- 压缩 K/V 缓存（-ctk/-ctv）与多槽并发 serving
+- 混合 GPU+RAM+NVMe 专家分配，可运行超出显存的模型
+- 提供 OpenAI 与 Anthropic Messages 双 API，兼容现有客户端与编码 agent
+- GGUF/NVFP4/MXFP4/MLX 4-bit 原样加载，无需转换
+- 多槽并发、跨轮提示缓存与压缩 K/V 缓存（-ctk/-ctv）
 
 ## 适用场景
 
-- 在单台工作站上运行超出显存容量的 MoE 大模型
-- 为 Claude Code 或其他编码 agent 提供本地 API 后端
-- 在 Apple Silicon Mac 上以 Metal 运行量化模型
+- 在单张消费级 GPU 工作站上运行超出显存容量的 MoE 模型
+- 给 Claude Code 或编码 agent 提供本地推理后端
+- 用 Docker 在 Linux 服务器上部署多槽并发 LLM 服务
+- 在 Apple Silicon 上以 Metal 运行量化模型
 
 ## 场景标签
 
@@ -55,4 +56,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-28 · 置信度 high · 依据 README sha `3388c1920c2d` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-30 · 置信度 high · 依据 README sha `ec028ef1e189` · [字段定义](../../DATASET.md)*

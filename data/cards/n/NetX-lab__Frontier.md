@@ -2,9 +2,9 @@
 
 ⭐ 199 · Python · MIT · 推送 2026-12-28 · [GitHub](https://github.com/NetX-lab/Frontier) · 组织维护
 
-**面向研究者的 LLM 推理服务离散事件模拟器**
+**LLM serving 离散事件模拟器：在 CPU 上预测服务架构性能**
 
-Frontier 是一个 LLM serving 的离散事件模拟器，在 CPU 上追踪请求从到达、调度、GPU 执行、KV cache 传输到 token 交付的全过程，用于在部署到 GPU 集群前比较不同服务架构与并行配置的延迟、吞吐和内存表现。支持 co-located、PDD、AFD 三类架构，可按 vLLM 版本建模调度与算子行为，用 Roofline 预测器或实测 profile 做性能预测。模拟仅需 CPU 与 Python 3.10+；采集实测 profile 则需访问目标 GPU。
+面向 LLM 推理服务的基础设施模拟工具：将请求从到达、调度、GPU 执行、KV cache 传送到 token 交付的过程建模为离散事件，支持 Co-located、PDD、PD-AF 三类服务架构，可按 vLLM 版本模拟其调度与 CUDA Graph 行为，并支持 SGLang 风格调度。Roofline 预测器可从设备峰值速率估算算子耗时，或用实测 profile 训练预测器。模拟在 CPU 上运行，无需 GPU；profiling 需访问目标 GPU。提供 pip 安装与 Docker 镜像。
 
 ## 筛选速览
 
@@ -20,17 +20,16 @@ Frontier 是一个 LLM serving 的离散事件模拟器，在 CPU 上追踪请�
 
 ## 能力要点
 
-- 模拟 co-located、PDD、PD-AF 三类服务架构的请求全流程
-- 按 vLLM 版本（v0.10.2/v0.28.0 等）选择调度与算子 profile
-- Roofline 预测器可在无 GPU、无 profile 表条件下估算算子耗时
-- 对 vLLM 做端到端准确性测试以校准模拟结果
+- 在 CPU 上比较不同服务架构与并行配置的延迟、吞吐与内存占用
+- 按 vLLM 版本（v0.10.2/v0.28.0/step-5-preview）模拟引擎调度与算子 profile
+- 支持 dense 与 MoE 模型、chunked prefill、prefix caching、speculative decoding 等优化
+- 可选 htsim 通信后端（需编译子模块）与 measured 通信时间模式
 
 ## 适用场景
 
-- 部署前搜索满足 TTFT 与生成速度 SLA 的架构与并行配置
-- 评估异构 GPU 分配在分离式服务下的成本效率
-- 验证多轮推理工作负载的有状态调度策略
-- 测试 RL rollout 中动态切换并行布局对长尾时长的影响
+- 在部署到 GPU 集群前搜索满足 SLA 约束的服务架构与并行配置
+- 评估异构 GPU 分配下 PDD/AFD 分离式部署的成本效率
+- 验证多轮推理与 RL rollout 场景下的调度策略与并行重构
 
 ## 场景标签
 
@@ -40,7 +39,7 @@ Frontier 是一个 LLM serving 的离散事件模拟器，在 CPU 上追踪请�
 
 > L22: Frontier is a discrete-event simulator for LLM serving. It tracks requests from arrival through scheduling, GPU exe
 > L29: - **Engine behavior.** Select a vLLM version to model its scheduling, CUDA Graph capture sizes, and KV transfer beh
-> L31: - **Runtime optimizations.** Study how chunked prefill, prefix caching, speculative decoding, and CUDA Graphs affec
+> L36: - **Simulation** runs on a CPU with Python 3.10 or later. The Roofline examples need no GPU, profiling tables, or t
 
 ## 星数曲线
 
@@ -56,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-17 · 置信度 high · 依据 README sha `77b15e33e124` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-30 · 置信度 high · 依据 README sha `9c04db1c1892` · [字段定义](../../DATASET.md)*

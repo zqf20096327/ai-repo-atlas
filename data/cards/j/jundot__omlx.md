@@ -1,10 +1,10 @@
 # jundot/omlx
 
-⭐ 26,555 · Python · Apache-2.0 · 推送 2026-12-29 · [GitHub](https://github.com/jundot/omlx) · [官网](https://omlx.ai) · 个人维护 · 中文 README
+⭐ 26,555 · Python · Apache-2.0 · 推送 2026-12-29 · [GitHub](https://github.com/jundot/omlx) · [官网](https://omlx.ai) · 个人维护
 
 **macOS 菜单栏管理的 Apple Silicon LLM 推理服务器**
 
-面向 Apple Silicon Mac 的本地 LLM 推理服务器，支持文本 LLM、VLM、OCR 模型、embedding 与 reranker，提供 OpenAI 兼容 API（/v1）。核心机制包括连续批处理、热内存/冷 SSD 两级 KV 缓存、LRU 驱逐/模型钉住/每模型 TTL 的多模型管理，以及菜单栏 App 和 Web 管理面板。需 macOS 15+、Python 3.11–3.13、Apple Silicon；可通过 Homebrew cask、dmg、Homebrew formula 或源码安装。
+面向 Apple Silicon Mac 的本地 LLM 推理服务器，通过 macOS 菜单栏应用或 CLI 管理。提供连续批处理与两层 KV 缓存（RAM 热层 + SSD 冷层，safetensors 格式持久化，重启后可复用）；支持文本 LLM、VLM、OCR、嵌入与重排模型同服务器加载，配 LRU 驱逐、模型固定、按模型 TTL 等内存管理。暴露 OpenAI 兼容 API 于 localhost:8000/v1，内置 /admin Web 面板做监控、聊天与模型下载，并提供多工具一键接入。要求 macOS 15.0+、Python 3.11–3.13、Apple Silicon。
 
 ## 筛选速览
 
@@ -13,7 +13,7 @@
 | AI 角色 | `ai-ecosystem` | LLM/agent 周边工具 |
 | 许可风险 | `permissive` | Apache-2.0 |
 | 部署形态 | `desktop` | 安装包/桌面程序 |
-| 模型依赖 | — | README 未给出锁定关系 |
+| 模型依赖 | local-ok | 支持本地模型 |
 | 硬件要求 | — | 无带数字的原话,不猜 |
 | 安装摩擦 | `high` | 编译与系统依赖俱全 |
 | 成熟度 | — | 结构信号不足 |
@@ -27,16 +27,17 @@
 
 ## 能力要点
 
-- 热内存+冷 SSD 两级 KV 缓存，重启后前缀缓存仍可复用
-- OpenAI 兼容 API，自动发现 LLM/VLM/embedding/reranker 模型
-- 管理面板支持监控、内置聊天、HuggingFace 模型下载与一键集成配置
-- 实验性多 Mac 分布式推理与 Prefill 加速（含 NVIDIA GPU Linux 辅助机）
+- 两层 KV 缓存：SSD 冷层持久化，重启后前缀缓存仍可复用
+- 连续批处理（基于 mlx-lm BatchGenerator），并发数可配置
+- 同一服务器混合加载 LLM/VLM/OCR/嵌入/重排模型，LRU 驱逐与模型固定
+- 管理面板一键接入多个编码代理工具，模型目录从子目录自动发现
 
 ## 适用场景
 
-- 在 Mac 上本地部署多模型推理服务供编码工具调用
-- 在菜单栏管理多个模型的加载、钉住与卸载
-- 给本地 LLM 配置长上下文缓存以配合编码工作流
+- 在 Mac 上本地运行 LLM 服务给 OpenAI 兼容客户端调用
+- 把常用水货小模型驻留内存、大模型按需自动换入换出
+- 为 Claude Code 等编码工具配置本地模型后端
+- 在内存不等的两台 Mac 间做流水线并行推理
 
 ## 场景标签
 
@@ -62,4 +63,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-27 · 置信度 mid · 依据 README sha `3006128e137a` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-30 · 置信度 mid · 依据 README sha `fd4440aeb38f` · [字段定义](../../DATASET.md)*

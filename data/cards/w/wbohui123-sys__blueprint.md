@@ -2,9 +2,9 @@
 
 ⭐ 115 · JavaScript · AGPL-3.0 · 推送 2026-12-28 · [GitHub](https://github.com/wbohui123-sys/blueprint) · [官网](https://github.com/wbohui123-sys/blueprint/releases/latest) · 个人维护 · 中文 README
 
-**DSH 可视化多智能体插件：一句话目标长成 agent 团队**
+**DSH 插件：一句话目标在画布上生成多智能体团队协作**
 
-Blueprint 2.0 是 DeepSeek Harness（DSH）的可视化多智能体插件：用户输入一个目标，系统在画布上生成一组 AI agent 节点，进行规划、拆分任务、构建与整合；用户可在画布上跟踪进度、介入干预、向节点分配工作，并通过 Chat 查看节点回复、在 Files 中查看输出。以 .tgz 形式发布，需先安装 DSH Desktop（Windows 或 Apple silicon Mac）并配置模型，通过 Plugins → Add plugin 加载，采用 AGPL-3.0 许可。
+Blueprint 是 DeepSeek Harness (DSH) 的可视化多智能体插件：用户输入一个目标，系统在实时画布上生成多个 AI 节点进行规划、分工、构建与整合，可查看各节点对话与产出文件、中途介入干预。运行于 DSH Desktop（Windows 或 Apple silicon Mac），通过 Plugins 面板安装 .tgz 发布包，需在 DSH 中先配置模型。源码位于 blueprint/ 目录，许可为 AGPL-3.0。
 
 ## 筛选速览
 
@@ -20,16 +20,14 @@ Blueprint 2.0 是 DeepSeek Harness（DSH）的可视化多智能体插件：用�
 
 ## 能力要点
 
-- 在单一画布上可视化多 agent 的规划、分工与整合过程
-- 用户可介入画布：向节点分配工作、跟踪进度、干预执行
-- 节点输出通过 Chat 与 Files 面板查看
-- 以内置三页 User guide 提供使用说明
+- 实时画布上可视化多智能体分工与执行进度
+- 按节点查看对话回复与产出文件
+- 以 DSH 插件形式分发（.tgz 安装包）
 
 ## 适用场景
 
-- 用一个自然语言目标生成多 agent 团队协作完成任务
-- 在画布上监控并手动调整 agent 的任务分配
-- 在 DSH 中以插件方式扩展多智能体工作流
+- 输入一句话目标，让多智能体团队自动拆解并执行任务
+- 在画布上监控各智能体节点并中途介入调整
 
 ## 场景标签
 
@@ -38,7 +36,6 @@ Blueprint 2.0 是 DeepSeek Harness（DSH）的可视化多智能体插件：用�
 ## 证据(README 行号)
 
 > L5: Blueprint is a visual multi-agent plugin for DeepSeek Harness (DSH). Describe a goal, assign work to nodes, and use 
-> L7: ## Install
 > L9: 1. Install DeepSeek Harness Desktop for Windows or an Apple silicon Mac, then configure a model in DSH.
 
 ## 星数曲线
@@ -55,4 +52,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-17 · 置信度 high · 依据 README sha `88f615174741` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-30 · 置信度 mid · 依据 README sha `36c0c669c44c` · [字段定义](../../DATASET.md)*

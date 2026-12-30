@@ -2,9 +2,9 @@
 
 ⭐ 106 · 推送 2026-12-29 · [GitHub](https://github.com/GetStream/awesome-ai-news) · 组织维护
 
-**面向开发者的月度 AI 新闻与资源清单**
+**按月汇总 AI 新闻与资源的开发者清单**
 
-以 Markdown 清单形式按月整理 AI 领域的新闻条目，覆盖模型发布（Claude、GPT、Gemini、Qwen、DeepSeek 等）、语音/图像/视频模型、开发者工具与公司动态。每条为单行摘要并附官方公告、论文或博客链接。仓库本体不提供软件安装或运行方式，仅作为阅读与检索用的人工整理信息源，按月份章节组织条目。
+面向开发者的月度 AI 资讯聚合清单，按月份组织条目，逐条列出当月发布的模型、API、产品与工具的名称及一句话说明，覆盖语音、视频、图像生成、编程助手、网络安全等多个方向，条目附官方文档、博客或论文链接。README 仅提供清单内容，不含安装与运行说明；内容持续按月追加更新。
 
 ## 筛选速览
 
@@ -20,16 +20,15 @@
 
 ## 能力要点
 
-- 按月组织的 AI 新闻与资源条目集合
-- 覆盖模型发布、语音/视频/图像模型与开发者工具动态
-- 条目附官方公告、论文或博客链接
-- 包含 open-weight 模型与本地运行模型的发布信息
+- 按月份组织的 AI 新闻与资源条目列表
+- 条目覆盖模型发布、API 更新、产品上线等多类信息
+- 条目附官方文档、博客或论文链接
 
 ## 适用场景
 
-- 快速浏览本月 AI 行业发生了哪些模型与工具发布
-- 查找某家厂商（OpenAI/Google/Anthropic 等）近期动态的公告链接
-- 跟踪 open-weight 模型的发布与开源动态
+- 快速了解本月 AI 领域有哪些新发布
+- 查找新模型或工具的官方文档入口
+- 跟踪特定厂商的模型与产品动态
 
 ## 场景标签
 
@@ -37,8 +36,8 @@
 
 ## 证据(README 行号)
 
-> L1: # Awesome AI News & Tools For Developers
 > L3: AI is changing faster than developers can keep up. This repo is a monthly collection of AI news and resources for de
+> L5: ## December 2026
 
 ## 星数曲线
 
@@ -54,4 +53,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-24 · 置信度 high · 依据 README sha `a5443cc0f4dd` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-30 · 置信度 high · 依据 README sha `aebb0132ad6e` · [字段定义](../../DATASET.md)*

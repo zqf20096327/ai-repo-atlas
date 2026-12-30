@@ -2,9 +2,9 @@
 
 ⭐ 69 · Python · Apache-2.0 · 推送 2026-12-29 · [GitHub](https://github.com/xcena-dev/maru) · [官网](https://xcena-dev.github.io/maru/) · 组织维护
 
-**为 LLM 推理提供 CXL/RDMA 共享内存 KV 缓存存储引擎**
+**面向 LLM 推理的 CXL/RDMA 共享内存 KV 缓存存储引擎**
 
-Maru 是面向 LLM 推理的 KV cache 存储引擎：一个引擎计算 prompt 的 KV 并存入共享内存池，其他引擎加载该 KV 而非重算前缀。支持三种池：经 CXL 交换机直接映射的 CXL 内存池、单 GPU 节点内共享的本地 DRAM/CXL 池、无 CXL 的 GPU 节点经单向 RDMA 访问的内存节点池；MaruServer 仅管理元数据、不中继 KV 数据。通过原生 vLLM 连接器（MaruKVConnector，要求 vLLM v0.14+）接入 vLLM，并以 cxl 后端支持 LMCache 与 SGLang；附 marutop 监控工具与软失败插件机制。运行要求 Ubuntu 24.04+、Python 3.12+，CXL 路径需 DAX 设备，remote 存储需 RDMA NIC。
+Maru 是面向 LLM 推理的 KV 缓存存储引擎：一个推理引擎计算 prompt 的 KV 后存入共享内存池，其他引擎直接加载而无需重算前缀。支持三类池：经 CXL 交换机直连映射的 CXL 内存池、单 GPU 节点内共享的本地 DRAM/CXL/NVMe 池、无 CXL 的 GPU 节点经单向 RDMA 访问的内存节点池；MaruServer 仅管理元数据不中继 KV 负载。通过原生 vLLM 连接器、LMCache 存储后端与 SGLang 后端接入，附带 marutop 监控工具。要求 Ubuntu 24.04+、Python 3.12+，Apache 2.0 许可。
 
 ## 筛选速览
 
@@ -20,16 +20,16 @@ Maru 是面向 LLM 推理的 KV cache 存储引擎：一个引擎计算 prompt �
 
 ## 能力要点
 
-- CXL / RDMA / 本地节点三种共享内存池，KV 前缀跨引擎复用免重算
-- 原生 vLLM 连接器 MaruKVConnector，LMCache 与 SGLang 经 cxl 后端集成
-- marutop 监控与 DAX 设备管理工具随包安装
-- 软失败插件机制：插件缺失或损坏不影响 KV cache 运行
+- 多引擎共享 KV 池，复用已存 KV 避免重算前缀
+- 三种池类型：CXL 直连、节点本地 DRAM/CXL/NVMe、RDMA 内存节点
+- 原生 vLLM 连接器 MaruKVConnector，支持所有后端
+- 插件机制经 maru.handler_plugins 入口点注册，软失败加载
 
 ## 适用场景
 
-- 多个 vLLM 引擎间共享 KV cache，避免重复计算相同 prompt 前缀
-- 无 CXL 硬件的 GPU 节点经 RDMA 使用内存节点的 DRAM/CXL 池
-- SGLang 或 LMCache 场景下接入共享 CXL 内存做 P2P KV 共享与 disaggregated prefill
+- 多个 vLLM 引擎间共享 prompt 前缀的 KV 缓存
+- 无 CXL 硬件的 GPU 节点通过 RDMA 使用内存节点池
+- LMCache 场景下的 P2P KV 共享与分离式 prefill
 
 ## 场景标签
 
@@ -39,7 +39,7 @@ Maru 是面向 LLM 推理的 KV cache 存储引擎：一个引擎计算 prompt �
 
 > L8: **Maru** is a KV cache storage engine for LLM inference, built on shared memory pools. One engine computes the KV of
 > L21: - **vLLM, LMCache and SGLang** — The native vLLM connector (`MaruKVConnector`) supports every backend. LMCache and 
-> L134: `MaruKVConnector` is a KV connector that plugs Maru into vLLM directly, without LMCache. vLLM loads it from the `m
+> L136: `MaruKVConnector` is a KV connector that plugs Maru into vLLM directly, without LMCache. vLLM loads it from the `m
 
 ## 星数曲线
 
@@ -55,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-25 · 置信度 high · 依据 README sha `69918fd825f0` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-30 · 置信度 high · 依据 README sha `a99eb57c4447` · [字段定义](../../DATASET.md)*

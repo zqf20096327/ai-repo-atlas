@@ -2,9 +2,9 @@
 
 ⭐ 323 · Python · Apache-2.0 · 推送 2026-12-29 · [GitHub](https://github.com/DeepNeuron/open-recursion) · 组织维护
 
-**递归智能与 AI 治理的开源研究计划：可复现实验与声明审计**
+**递归智能与 AI 安全研究倡议：可复现实验与声明审计工具**
 
-一个开放研究计划，主题为递归智能、人类–AI 协作演化与认识论治理；当前处于文档与治理奠基阶段，作者明确说明尚非可运行的自主研究系统。实际内容为一系列浏览器运行的交互式实验（Craftax 回放、基准声明审计、PARALLAX 系列认识论实验）及可供编码 agent 安装的 claim-audit、independent-review 技能，后者可离线用 Python 复现四例。Apache 2.0 许可。
+一项关于递归智能、认知主权与人机协作的开放研究计划，目前处于文档与治理阶段，尚未提供可运行的自主研究系统。仓库提供浏览器可运行的实验回放（Craftax 剧本回放、基准声明审计）、PARALLAX 系列实验记录（含 Lean 证明与结果数据），以及可安装到编程代理的 claim-audit 与 independent-review 技能，用于核验基准声明的分母、超时计分与独立复核。采用 Apache 2.0 许可，设有一系列哲学性基础承诺（不可单边 root、可纠正性等）。
 
 ## 筛选速览
 
@@ -20,16 +20,16 @@
 
 ## 能力要点
 
-- 浏览器运行的交互式研究实验（Craftax 回放、声明审计、PARALLAX 系列）
-- 可安装到编码 agent 的 claim-audit / independent-review 技能
-- 基准声明审计可在浏览器本地测试，四例可离线 Python 复现
-- 提出基础性原则清单（有界权限、可纠正性、可复现科学等）
+- 浏览器可运行的实验回放与基准声明审计（timeout 计分示例）
+- 可安装到编码代理的 claim-audit 与 independent-review 技能
+- PARALLAX 系列实验记录，附 Lean 验证证明与结果数字
+- 书面的基础承诺清单与治理阶段声明
 
 ## 适用场景
 
-- 审计 AI 报告中基准改进声明的分母与超时计法
-- 为编码 agent 安装独立评审/证据审计技能
-- 在浏览器中回放多 agent 认识论实验并检验结论
+- 核验 AI 研究报告中基准提升声明的统计口径
+- 让编码代理对实验结论执行独立复核
+- 研究多智能体协作中的异议保留与审计机制
 
 ## 场景标签
 
@@ -39,6 +39,7 @@
 
 > L7: An open research initiative for recursive intelligence, epistemic sovereignty, human–AI coevolution and mutual flour
 > L48: This is a foundational documentation and governance phase, not an operational autonomous research system. No resear
+> L83: Install the claim-audit skill in a project
 
 ## 星数曲线
 
@@ -54,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-28 · 置信度 low · 依据 README sha `59d5ae31b290` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-30 · 置信度 low · 依据 README sha `933e13e51441` · [字段定义](../../DATASET.md)*

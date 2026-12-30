@@ -2,9 +2,9 @@
 
 ⭐ 101 · Rust · NOASSERTION · 推送 2026-12-29 · [GitHub](https://github.com/MikkoParkkola/mcp-gateway) · [官网](https://mikkoparkkola.github.io/mcp-gateway/) · 个人维护
 
-**自托管 MCP 网关：为 AI 客户端聚合工具目录并按需调用**
+**MCP 网关：聚合多后端工具为固定小工具集，控制上下文开销**
 
-单一 Rust 二进制实现的 MCP 网关与代理，置于 AI 客户端与其工具之间。它将全部 MCP 服务器与 REST API 目录移出暴露的工具列表，客户端只加载固定的少量元工具，通过 gateway_search_tools 搜索、gateway_invoke 调用后端工具。支持从 Claude Desktop、Cursor、Zed 等客户端自动导入配置，内置 110+ 能力、OpenAPI 导入、工具描述投毒校验、可选 mTLS、热重载、熔断与限流，并提供 Web 仪表盘。README 注明基准测试中元路径令牌用量更高，价值在于目录容量与策略路由。
+单个 Rust 二进制，运行在 AI 客户端与其工具之间：将 MCP 服务器与 REST API 聚合在网关后，客户端只见 9-17 个元工具（gateway_search_tools / gateway_invoke），按需检索并调用后端工具，使连接大量服务器时上下文占用保持固定。支持从 Claude Desktop/Cursor/Zed 等客户端配置自动导入、内置 48 个预注册服务器、OpenAPI 导入（110+ 内置能力）、每用户身份传递、热重载、熔断与限流。自身不做 chat-completions 或 embeddings 代理，模型调用仍由连接的客户端执行。
 
 ## 筛选速览
 
@@ -20,21 +20,20 @@
 
 ## 能力要点
 
-- 固定元工具表面（search/invoke）替代全部后端定义，支持大量工具目录
-- 内置 110+ 能力，可通过 YAML 或 OpenAPI 导入接入 REST API
-- 工具投毒校验、SHA-256 能力固定、可选 mTLS 与消息签名
-- 约 8ms 热重载后端与配置，附熔断、重试、限流与健康检查
+- 将全部工具目录收敛为固定元工具面，搜索后按需调用
+- setup wizard 自动扫描并导入已有 MCP 服务器配置，写入客户端配置并备份回滚
+- YAML/OpenAPI 导入 REST API，110+ 能力内置
+- 热重载后端与配置，带熔断、重试、限流、健康检查
 
 ## 适用场景
 
-- 把多个 MCP 服务器聚合到一个自托管网关后统一管理
-- 为接入大量工具的 agent 控制暴露的工具定义数量
-- 给 agent 添加自有 REST API 作为可调用工具
-- 对后端工具做投毒校验与按用户身份路由
+- 把分散在多个 MCP 服务器的工具聚合到一个网关统一管理
+- 客户端接入大量工具时控制上下文窗口占用
+- 将自有 REST API 快速暴露给 AI agent 调用
 
 ## 场景标签
 
- · 领域:LLM 基础设施/Agent 工具接入
+`模型网关` · 领域:Agent 开发
 
 ## 证据(README 行号)
 
@@ -56,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-11-28 · 置信度 mid · 依据 README sha `152cbcd70093` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-30 · 置信度 mid · 依据 README sha `19ee6dc9ab1f` · [字段定义](../../DATASET.md)*

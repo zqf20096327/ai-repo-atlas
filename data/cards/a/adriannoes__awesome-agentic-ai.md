@@ -2,9 +2,9 @@
 
 ⭐ 117 · Jupyter Notebook · MIT · 推送 2026-12-28 · [GitHub](https://github.com/adriannoes/awesome-agentic-ai) · 个人维护
 
-**面向产品构建者的 Agentic AI 资源知识库：技能、论文、教材聚合**
+**面向产品构建者的 Agentic AI 资源知识库**
 
-一个以知识聚合为主的资源中心：收录 411 个适用于 Cursor、Claude Code、Codex 的 SKILL.md 格式 agent 技能（本地 vendored），以及 110 篇论文、201 个 ML notebooks、9 本教材、131 个策展仓库、5,380 个 OpenClaw 技能与 21 个 n8n 模板的链接目录。使用方式为把仓库作为 agent 工作区打开，agent 读取 AGENTS.md 后可应用本地技能、研读本地资料或跳转外部链接；提供按角色（PM/设计师/开发者/学习者）划分的路径文档。MIT 许可。
+以仓库形式组织的 Agentic AI 学习与技能聚合中心：内置 412 个面向 Cursor/Claude Code/Codex 的 SKILL.md 技能包、110 篇论文、201 个 ML notebook、9 本教材、142 个策展项目链接及 5,380 个 OpenClaw 技能条目。使用方式是将本仓库作为 agent 工作区打开，agent 读取 AGENTS.md 后可应用本地技能、研读本地资料或跟随策展链接；并按产品经理/设计师/开发者/学习者提供分角色路径文档。
 
 ## 筛选速览
 
@@ -20,16 +20,16 @@
 
 ## 能力要点
 
-- 411 个本地 vendored SKILL.md 技能，适配 Cursor/Claude Code/Codex
-- 110 篇论文、9 本教材、201 个 notebooks 等 5,380+ 条本地与链接资源
-- AGENTS.md 驱动的 agent 工作区接入方式
-- 按角色划分的学习路径文档
+- 412 个本地 SKILL.md 技能包，支持 Cursor、Claude Code 与 Codex
+- 110 篇论文（11 主题）、9 本教材、201 个 notebook 的本地资料库
+- 按 PM/设计师/开发者/学习者提供四条路径文档
+- AGENTS.md 作为 agent 进入仓库的导向入口
 
 ## 适用场景
 
-- 为 Claude Code/Cursor 等 agent 查找并复制现成技能
-- 系统学习 AI 辅助开发相关的论文与教材
-- 浏览 agentic AI 生态的策展项目清单
+- 把仓库作为 agent 工作区，让 Claude Code/Cursor 直接应用本地技能
+- 为团队查找可复用的 agentic 编码技能与提示词快照
+- 按角色路径系统学习 AI 辅助产品开发
 
 ## 场景标签
 
@@ -38,8 +38,8 @@
 ## 证据(README 行号)
 
 > L10: # Learning Hub for Product Builders
-> L14: **What's inside:** **411** agent skills · **110** papers · **201** notebooks · **9** textbooks · **131** curated Gi
-> L22: - **Apply skills** already on disk under cursor-claude-codex/skills/ — 411 `SKILL.md` packages for Cursor, Claude C
+> L14: **What's inside:** **412** agent skills · **110** papers · **201** notebooks · **9** textbooks · **142** curated Gi
+> L20: Open this repository as the workspace. The agent reads AGENTS.md (Claude Code follows CLAUDE.md, which points there
 
 ## 星数曲线
 
@@ -55,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-07 · 置信度 high · 依据 README sha `577927c03a1f` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-30 · 置信度 high · 依据 README sha `2cd51debf24b` · [字段定义](../../DATASET.md)*

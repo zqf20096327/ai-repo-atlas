@@ -2,9 +2,9 @@
 
 ⭐ 121 · TypeScript · MIT · 推送 2026-12-28 · [GitHub](https://github.com/chen-985211/cleancode) · 个人维护 · 中文 README
 
-**多 AI 编码 Agent 协作的桌面画布工作区**
+**在画布上并行运行多个编程 Agent 的桌面开发环境**
 
-一个桌面端 Agentic Development Environment（ADE）：在同一画布上运行 Codex、Claude Code 等 33 种命令行编码 Agent、本地终端与 Git 工作区。提供图到源码的跳转、双 Agent 实现与审查协作、待办与 GitHub Issues 关联工作区、Git worktree 并行改动、终端命令保存为可复用工作流等机制。Agent 通过 CleanCode MCP 可画图、建工作流、管理待办、互相委派任务。安装包需校验 SHA-256；GitHub Issues 集成依赖本机安装并登录 GitHub CLI（gh）。
+CleanCode 是一个桌面应用（ADE），将 Codex、Claude Code 等 11 种命令行编程 Agent、本地终端与 Git 工作区放在同一画布上。Agent 通过内置 MCP 工具可在画布上绘制调用链图并链接源码，可委派实现与评审、管理项目待办、从 GitHub Issues 创建工作区、用 Git worktree 并行处理多项改动，并将终端命令编排为可保存的工作流。提供 macOS/Windows/Linux 安装包，无需 Node.js；源码构建需 Git、Node.js 24+ 与 pnpm 10+。
 
 ## 筛选速览
 
@@ -20,27 +20,27 @@
 
 ## 能力要点
 
-- 检测本机已装的 33 种 CLI 编码 Agent，任意 CLI Agent 也可在终端直接运行
-- CleanCode MCP 使 Agent 可画图、建工作流、管理待办并委派任务给其他 Agent
-- 图节点点击文件名跳转编辑器源码，支持 Explore/Ask Agent
-- Git worktree 并行工作区，各画布独立终端与 Agent 会话
+- 支持 11 种命令行编程 Agent 的自动检测与启动（Codex/Claude Code/OpenCode/Pi/Hermes 等）
+- CleanCode MCP 使 Agent 可画图、编排工作流、管理待办并互相委派任务
+- Git worktree 分工作区并行改动，含源码暂存对比与提交历史/分支图
+- 终端命令编排为可保存、快捷键运行的工作流模板
 
 ## 适用场景
 
-- 让一个 Agent 实现功能、另一个 Agent 审查未提交改动
-- 把安装依赖、启动前后端、跑测试的命令编排成工作流模板
-- 从待办卡片或 GitHub Issue 直接创建分支工作区
-- 让 Agent 画出项目调用链图并跳转到源码阅读
+- 让一个 Agent 实现功能、另一个 Agent 评审变更
+- 从架构图节点跳转到源码定位函数实现
+- 把装依赖、起服务、跑测试的命令编排成可复用工作流
+- 从 GitHub Issues 或待办卡片创建分支工作区
 
 ## 场景标签
 
-`多智能体` `编码 Agent` · 领域:Agent 开发
+`编码 Agent` `多智能体` `工作流自动化` · 领域:Agent 开发
 
 ## 证据(README 行号)
 
+> L15:  Build software with multiple AI agents on one canvas.
 > L34: CleanCode is a desktop app that brings coding agents like Codex and Claude Code, local terminals, and Git workspace
-> L200: CleanCode is a canvas-based Agentic Development Environment (ADE). An agent can find the right tools, work out the
-> L157: CleanCode is built on terminals and includes launch configurations for **33 Coding Agents**, with automatic detect
+> L178: CleanCode is a canvas-based Agentic Development Environment (ADE). An agent can find the right tools, work out the
 
 ## 星数曲线
 
@@ -56,4 +56,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-17 · 置信度 mid · 依据 README sha `6af8bc04f9bb` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-30 · 置信度 mid · 依据 README sha `410c6a9383ee` · [字段定义](../../DATASET.md)*

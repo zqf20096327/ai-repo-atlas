@@ -2,9 +2,9 @@
 
 ⭐ 227 · NOASSERTION · 推送 2026-12-29 · [GitHub](https://github.com/OpenCognit/OpenCognit) · [官网](https://opencognit.com) · 组织维护
 
-**桌面应用集中管理并编排多个编码 agent CLI**
+**在一个桌面窗口并行运行与编排多个编程 agent 的工具**
 
-桌面应用，将 Claude Code、Codex、Gemini、Kimi 等 CLI agent 放入同一窗口并行运行：每个 CLI 使用真实 PTY 会话，支持一个 agent 作为编排者向其他 agent 分发编号任务与文件。任务看板含 autopilot，可在夜间按限定自动处理卡片，仅通过测试的结果进入项目。所有 agent 共享同一 harness（AGENTS.md、MCP 服务器、防护规则），并按 A-D 分级提示配置偏差。所有 shell 命令先按规则检查，提交前扫描密钥，本地运行、无遥测。前开源平台已停止，现为专有商业产品，legacy 分支保留 MIT 代码。
+桌面应用，将 Claude Code、Codex、Gemini CLI、Kimi 等 CLI agent 放在同一界面并行运行，支持会话网格、可回溯编辑的对话、编排 agent 分派任务、任务板 autopilot、命令级 guardrails（拦截/询问/警告）与密钥扫描。通过各厂商已有订阅本地运行，无遥测。原开源平台已停更（legacy 分支保留 MIT），现为专有桌面产品，免费版限 4 个并发 agent 与 2 个项目，Pro 为一次性付费。
 
 ## 筛选速览
 
@@ -20,16 +20,17 @@
 
 ## 能力要点
 
-- 多 CLI agent 并行会话与编排者分发编号任务
-- 统一 harness：AGENTS.md、MCP 服务器与防护规则，A-D 分级
-- 命令拦截检查与提交前密钥扫描
-- 从本地日志统计各 CLI token 用量
+- 多 CLI agent 并行会话（PTY）与编排分派，agent 文件写入范围受限且任务不重叠
+- 每个 shell 命令按规则检查，提交前扫描密钥
+- 统一 harness：同一 AGENTS.md、MCP 服务器与 guardrails，并给出 A-D 分级
+- token 用量统计来自各 CLI 本地日志
 
 ## 适用场景
 
-- 在同一界面同时运行并监督多个编码 agent
-- 夜间让 autopilot 自动完成看板任务并通过测试验收
-- 统一管理各 agent 的规则配置与 token 消耗
+- 同时管理多个编程 CLI agent 的会话
+- 让编排 agent 把任务分派给其他 agent 并自动验证
+- 夜间用任务板自动处理卡片并通过本地测试筛选结果
+- 统计各 CLI 的 token 消耗与开销
 
 ## 场景标签
 
@@ -37,9 +38,9 @@
 
 ## 证据(README 行号)
 
-> L7: Run Claude Code, Codex, Gemini, Kimi and more in real terminals, side by side. Let one of them orchestrate the other
-> L23: > **This repository used to host the open-source OpenCognit agent platform.** That project is discontinued. Its cod
-> L39: Every coding CLI brings its own instructions, tools and approvals. OpenCognit puts **one harness** on top: the same
+> L7: Run Claude Code, Codex, Gemini, Kimi and more side by side, as conversations or in real terminals. Let one of them o
+> L41: Every coding CLI brings its own instructions, tools and approvals. OpenCognit puts **one harness** on top: the same
+> L95: OpenCognit runs on your machine and uses the subscriptions you already have with each CLI vendor. It has no server 
 
 ## 星数曲线
 
@@ -55,4 +56,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-27 · 置信度 mid · 依据 README sha `825df5a74ab7` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-30 · 置信度 mid · 依据 README sha `30d84e338b1c` · [字段定义](../../DATASET.md)*

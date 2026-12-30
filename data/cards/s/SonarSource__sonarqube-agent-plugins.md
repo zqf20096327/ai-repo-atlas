@@ -2,9 +2,9 @@
 
 ⭐ 124 · JavaScript · NOASSERTION · 推送 2026-12-29 · [GitHub](https://github.com/SonarSource/sonarqube-agent-plugins) · 组织维护
 
-**给 AI 编码 agent 接入 SonarQube 代码质量与安全检测的插件集**
+**让 AI 编码 agent 接入 SonarQube 代码质量与安全检查的插件集**
 
-由 SonarSource 维护的插件仓库，让 Claude Code、Copilot CLI、Codex、Cursor、Antigravity、Devin、Pi、OpenCode、Kiro、Factory Droid 等 agent 客户端接入 SonarQube：通过 SonarQube CLI 或 MCP Server 检测问题、检查质量门禁/覆盖率/重复度/依赖风险，并为支持的客户端安装 secrets 扫描与 Vortex 分析钩子。前提是拥有 SonarQube Cloud/Server/Community Build 账号并在本机安装 SonarQube CLI；Claude Code 场景需 Node.js 运行 SessionStart 钩子。许可证为 SSAL-1.0。
+SonarSource 官方发布的插件仓库，为 Claude Code、GitHub Copilot CLI、Codex、Antigravity、Devin、Kiro、OpenCode、Pi 等 agent 客户端提供插件包，通过 SonarQube CLI 与 SonarQube MCP Server 实现问题检测、质量门、覆盖率、重复度与依赖风险查询，并在 agent 循环内运行 secrets 扫描（部分客户端支持 Vortex 分析钩子）。前置条件为 SonarQube 账户与本机 SonarQube CLI；各客户端安装方式各异（marketplace/plugin 命令或 git 仓库），许可证为 SSAL-1.0。
 
 ## 筛选速览
 
@@ -20,26 +20,25 @@
 
 ## 能力要点
 
-- 支持约 10 种 agent 客户端的一键集成（sonar integrate <agent>）
-- 提供 sonar-quality-gate、sonar-fix-issue 等 slash 命令技能
-- 在 Claude Code/Copilot CLI/Cursor 附带 sonarqube-reviewer 做 PR/diff 审查
-- secrets 扫描与 Vortex 分析钩子可在 agent 循环内运行
+- 为 9 种 agent 客户端提供各自的插件包与 sonar integrate 接入命令
+- 通过 CLI 与 MCP Server 提供问题检测、质量门、覆盖率、依赖风险等技能（slash commands）
+- secrets 扫描与 Vortex 分析可在 agent 编辑循环内以钩子方式运行
+- 统一入口 /sonarqube:sonar-integrate 引导式配置
 
 ## 适用场景
 
-- 让 agent 编码后自动跑质量门禁与密钥泄漏扫描
-- 在对话中查看/修复 SonarQube 报出的代码问题
-- 接入 CI 之外的 agent 循环做代码安全验证
+- 在 Claude Code/Codex 等 agent 会话中直接查询 SonarQube 问题与质量门状态
+- 让 agent 每次编辑后自动执行代码分析与密钥泄露扫描
+- 用自然语言让 agent 检查覆盖率、重复度与依赖风险
 
 ## 场景标签
 
-`代码审查` `网络安全` · 领域:编码与开发
+`代码审查` · 领域:编码与开发
 
 ## 证据(README 行号)
 
-> L5: SonarQube is the AI code quality and security verification platform used by millions of developers to catch bugs, vu
 > L11: The Plugin helps agents connect to SonarQube CLI and SonarQube MCP Server for issue detection, checking project met
-> L17: - A SonarQube account (**SonarQube Cloud**, **Server**, or **Community Build**). Some features (for example Vortex 
+> L13: How to use: Run `/sonarqube:sonar-integrate` after installation for guided setup: CLI integration and hooks locally
 
 ## 星数曲线
 
@@ -55,4 +54,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-19 · 置信度 high · 依据 README sha `814615e7f135` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-30 · 置信度 high · 依据 README sha `e2897af01ff0` · [字段定义](../../DATASET.md)*

@@ -1,10 +1,10 @@
 # enapt/SwarmLLM
 
-⭐ 114 · Rust · Apache-2.0 · 推送 2026-12-29 · [GitHub](https://github.com/enapt/SwarmLLM) · [官网](https://enapt.github.io/SwarmLLM/) · 个人维护
+⭐ 114 · Rust · Apache-2.0 · 推送 2026-12-29 · [GitHub](https://github.com/enapt/SwarmLLM) · [官网](https://enapt.github.io/SwarmLLM/) · 组织维护
 
-**在本地与多机协作运行开源大模型的桌面应用与 API 服务器**
+**本地+P2P 分布式运行开源 LLM 的桌面应用与兼容 API 服务**
 
-Rust 编写的单二进制应用：内置 ChatGPT 风格聊天界面（支持 21 种语言），同时在 localhost:8800 提供 OpenAI 与 Anthropic 兼容 API（chat completions、Responses、embeddings、tool calls、MCP server）。模型以 GGUF 分片形式从 Hugging Face 获取，多台机器通过 libp2p（QUIC/TCP、hole punching、Kademlia 索引）按流水线并行共同运行 27B–70B 模型；自带基于 Candle 的推理引擎与投机解码辅助模型。无中央服务器、无账号、自动更新。
+Rust 编写的单二进制应用：在本地运行 GGUF 开源模型（Llama、Qwen、Gemma、Mistral 等），并提供 OpenAI/Anthropic 兼容 API（chat completions、Responses、Messages、embeddings、tool calls、MCP server）。当模型超出单机容量时，通过 libp2p 的 pipeline-parallel 方式让多台互联网计算机各持模型分段接力推理，最高支持 70B。模型经 Hugging Face 分片下载并做哈希校验，应用自动更新，含浏览器聊天界面与 Dashboard。
 
 ## 筛选速览
 
@@ -20,17 +20,17 @@ Rust 编写的单二进制应用：内置 ChatGPT 风格聊天界面（支持 21
 
 ## 能力要点
 
-- OpenAI/Anthropic 兼容 API，可接入 Claude Code、Continue、Cline、Open WebUI 等
-- 跨互联网流水线并行：多机各持模型分片接力推理，最高支持 70B
-- 基于 Candle 的自有推理引擎，含 CUDA 内核与投机解码辅助模型
-- 单二进制、自动更新、模型分片经哈希校验
+- OpenAI/Anthropic 兼容 API（localhost:8800），支持 embeddings、tool calls、JSON schema 与 MCP server
+- libp2p P2P 网络（QUIC/TCP、hole punching、Kademlia 索引）实现跨机器模型分段接力推理
+- 基于 Candle 的自研推理引擎，含 CUDA kernel 与 speculate 解码加速
+- 提供 Windows/Mac/Linux 安装包、Docker、.deb/.rpm 与无头模式 swamllm run
 
 ## 适用场景
 
-- 在自己电脑上离线运行私有聊天助手，对话不出本机
-- 让 Claude Code 等编码工具使用本地开源模型，无按 token 计费
-- 多台设备组网协作运行单机装不下的大模型
-- 为家庭、办公室或学校的应用与智能家居接入本地 AI API
+- 在本地离线运行聊天模型做私人助手，对话不出本机
+- 把 Claude Code、Continue、Cline 等编码工具指向本地 API 免按 token 计费
+- 多台设备组网共同运行单机装不下的大参数模型
+- 家庭/办公室/学校多台电脑组成一个推理群组（Private Mode）
 
 ## 场景标签
 
@@ -38,9 +38,8 @@ Rust 编写的单二进制应用：内置 ChatGPT 风格聊天界面（支持 21
 
 ## 证据(README 行号)
 
-> L11: A ChatGPT-style app for everyone, and an OpenAI- and Anthropic-compatible
 > L42: **Building something?** The same install is a drop-in API on `localhost:8800`:
-> L180: An AI model is built from a stack of layers. SwarmLLM cuts a model into parts,
+> L63: Headless on a server? Run `swarmllm run`, or use Docker.
 > L217: - **Its own inference engine.** Built on Candle with CUDA kernels of our own
 
 ## 星数曲线
@@ -57,4 +56,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-28 · 置信度 high · 依据 README sha `0346286ab227` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-30 · 置信度 high · 依据 README sha `e5efe69e16bc` · [字段定义](../../DATASET.md)*

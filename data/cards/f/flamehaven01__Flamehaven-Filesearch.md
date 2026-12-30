@@ -2,9 +2,9 @@
 
 ⭐ 109 · Python · MIT · 推送 2026-12-28 · [GitHub](https://github.com/flamehaven01/Flamehaven-Filesearch) · [官网](https://flamehaven.space/work/flamehaven-filesearch/) · 个人维护
 
-**自托管文档检索引擎：本地索引+混合检索+可选 LLM 答案**
+**自托管文档搜索引擎：本地索引+混合检索+可选多模型答案生成**
 
-自托管 RAG 文档搜索引擎：本地解析 34 种文件格式（PDF/DOCX/XLSX/LaTeX/图片等），提供 BM25、语义与混合三种检索模式，内置基于词哈希的向量器（无需下载模型），可选接入 Gemini/Ollama/OpenAI/Anthropic/OpenAI 兼容后端生成答案，不接模型时返回最佳段落。通过 Python SDK、FastAPI REST API 与浏览器仪表板提供服务，支持 SQLite/PostgreSQL+pgvector 存储、API key 权限与配额、OAuth2/OIDC，并为 LangChain/LlamaIndex/Haystack/CrewAI 提供适配器。文档与索引常驻内存，可按容量分片。
+面向需要在自己基础设施上检索文档的开发者：对 34 种文件格式做本地解析与分块索引，提供 BM25、语义、混合三种检索模式，检索产物存储在用户自控的存储（SQLite 或 PostgreSQL+pgvector）中，通过 Python SDK 或 FastAPI API 提供服务。答案生成为可选项，通过 LLM_PROVIDER 环境变量在 Gemini/Ollama/OpenAI/Anthropic/OpenAI 兼容端点间切换；不配置模型时返回最相关段落。内置四道文档安全门（隐藏文本过滤、提示注入防护、链接外泄拦截）与带权限、配额的 API key 体系。文档与向量驻留内存，大规模语料需拆分部署。
 
 ## 筛选速览
 
@@ -20,27 +20,26 @@
 
 ## 能力要点
 
-- 34 种文件格式的本地解析与索引（34 formats）
-- BM25/语义/混合三种检索模式，附 search_confidence 置信度与 missing_words 提示
-- 四种 LLM 后端经单环境变量切换，无模型时返回最佳段落
-- 针对文档来源的四道安全闸门（隐藏文本剔除、提示注入标记、外泄防护）与 28 项攻击基准
+- 34 种文件格式本地解析，BM25/语义/混合检索，支持英韩词形与自定义同义词
+- search_confidence / low_confidence / missing_words 检索置信机制
+- 面向 AI agent 的段落接口：引用校验、问题记忆，适配 LangChain/LlamaIndex/Haystack/CrewAI
+- 28 项攻击基准（run.py attacks）与文档级安全门（guard.py）
 
 ## 适用场景
 
-- 在自己的服务器上索引本地文档并提供搜索 API
-- 为 AI agent 提供带引用校验的检索通道（最多 20 个段落）
-- 检索 Obsidian 笔记库（frontmatter、别名、wikilink）
-- 离线环境下用 Ollama 本地模型生成文档问答
+- 自托管个人/团队知识库检索（含 Obsidian vault）
+- 为 AI agent 提供带引用校验的文档段落检索
+- 通过 REST API 或 Python SDK 在自有基础设施上提供文档搜索服务
 
 ## 场景标签
 
-`RAG` `文档解析` `文档问答` `知识库管理` · 领域:知识与检索
+`文档解析` `RAG` `语义搜索` · 领域:知识与检索
 
 ## 证据(README 行号)
 
 > L19: FLAMEHAVEN FileSearch indexes local documents, stores retrieval artifacts on infrastructure you control, and serves
 > L25: - optional answer generation through Gemini, Ollama, OpenAI-compatible, OpenAI, or Anthropic providers
-> L53: |**Search modes**|Keyword (BM25), semantic (vectors; similar spelling counts, so a typing error still finds the wor
+> L60: |**Answers**|Gemini, OpenAI, Anthropic, Ollama or any OpenAI-compatible server; without one you get the best passag
 
 ## 星数曲线
 
@@ -56,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-28 · 置信度 high · 依据 README sha `b3d0887eab95` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-30 · 置信度 high · 依据 README sha `a87578ed0f70` · [字段定义](../../DATASET.md)*

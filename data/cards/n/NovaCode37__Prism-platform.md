@@ -2,9 +2,9 @@
 
 ⭐ 246 · Python · MIT · 推送 2026-12-29 · [GitHub](https://github.com/NovaCode37/Prism-platform) · [官网](https://getprism.su) · 个人维护
 
-**自托管 OSINT 平台：输入目标聚合 26 个模块的侦察结果**
+**给安全调查员的自托管 OSINT 平台，26 模块并行扫描并出报告**
 
-自托管的开源情报（OSINT）平台，对域名、IP、邮箱、电话或用户名并行运行 26 个侦察模块（WHOIS、DNS、crt.sh、Shodan、VirusTotal、数据泄露查询、用户名搜索等），结果实时流入 WebSocket 驱动的仪表盘，含实体关系图、GeoIP 地图、0-100 OPSEC 暴露评分及 HTML/PDF/CSV/Markdown 报告导出。AI 部分是基于外部 LLM（OpenRouter 或 Groq）的发现摘要与追问聊天，需用户自备 API key，属可选功能。16/26 模块无需任何 API key，提供 CLI 无头扫描与定时重扫，MIT 许可。
+自托管 OSINT 平台：对一个域名、IP、邮箱、电话或用户名并行运行 26 个模块（WHOIS、DNS、crt.sh、Shodan、VirusTotal、漏洞数据库、50+ 与 3000+ 站点的用户名搜索等），结果经 WebSocket 实时推送到仪表盘，含 0-100 暴露风险评分、实体关系图、GeoIP 地图与 HTML/PDF/CSV/Markdown 报告导出。AI 部分为可选的 LLM 摘要与追问聊天，需自备 provider（OpenRouter 或 Groq）；16/26 模块无需 API key。Docker 一条命令部署，MIT 许可。
 
 ## 筛选速览
 
@@ -13,34 +13,34 @@
 | AI 角色 | `ai-enhanced` | 去掉 AI 部分产品仍成立 |
 | 许可风险 | `permissive` | MIT |
 | 部署形态 | `self-host` | docker 或自建部署 |
-| 模型依赖 | local-ok | 支持本地模型 |
+| 模型依赖 | locked-api |  |
 | 硬件要求 | — | 无带数字的原话,不猜 |
 | 安装摩擦 | `low` | 无编译、无系统依赖或容器化 |
 | 成熟度 | — | 结构信号不足 |
 
 ## 能力要点
 
-- 26 个并行侦察模块，16 个无需 API key
-- AI 摘要与追问聊天（OpenRouter/Groq，自备 key）
-- 实时仪表盘：实体关系图、GeoIP 地图、OPSEC 评分
-- HTML/PDF/CSV/Markdown 报告导出与扫描历史对比
+- 26 个并行情报模块，16 个无需 API key
+- LLM 摘要+可追问聊天，OpenRouter 或 Groq
+- 0-100 OPSEC 暴露评分、实体图与 GeoIP 地图
+- Firefox 扩展右键触发扫描；独立 CLI 支持 watchlist 定时重扫
 
 ## 适用场景
 
-- 做 bug bounty 前的子域名、端口与敏感路径侦察
-- 从可疑域名或邮箱入手做钓鱼调查与泄露暴露查询
-- 监控品牌仿冒子域名与暗网提及并通过 webhook 通知
-- 教学中作为被动侦察与威胁情报流程的自托管参考
+- 漏洞赏金里对目标域名做子域与端口侦察
+- 从可疑域名/邮箱展开钓鱼调查与泄露暴露核查
+- 品牌仿冒监控：watchlist 定时扫描并经 webhook 通知
+- 教学场景中作为自托管的被动侦察参考实现
 
 ## 场景标签
 
-`网络安全` `网页抓取` `聊天机器人` · 领域:效率与自动化
+`网页抓取` `网络安全` · 领域:效率与自动化
 
 ## 证据(README 行号)
 
 > L3: **Self-hosted OSINT platform with 26 modules, OPSEC scoring, AI summary, and a real-time web dashboard.**
+> L23: - **26 modules**: WHOIS, DNS, crt.sh, Wayback Machine, Shodan, VirusTotal, AbuseIPDB, Censys, dark-web mirrors, ema
 > L24: - **AI summary**: written summary of the findings, plus a chat you can ask follow-up questions in. Needs an LLM pro
-> L44: - **AI**: OpenRouter (Nvidia Nemotron) or Groq (Llama-3) for summary and chat
 
 ## 星数曲线
 
@@ -56,4 +56,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-13 · 置信度 mid · 依据 README sha `c22f96c3f8b4` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-30 · 置信度 mid · 依据 README sha `6c9c62b67c5a` · [字段定义](../../DATASET.md)*

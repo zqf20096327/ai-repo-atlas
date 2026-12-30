@@ -2,9 +2,9 @@
 
 ⭐ 159 · HTML · Unlicense · 推送 2026-12-27 · [GitHub](https://github.com/healsdata/ai-training-opt-out) · 个人维护
 
-**汇总各平台拒绝内容被用于 AI 训练的设置与标签**
+**汇总各平台退出 AI 训练数据使用的设置与标签清单**
 
-整理一份已知的选择退出方式清单：robots.txt 标签（如 ai.txt、TDMRep 等信号）用于网站层面阻止 AI 训练爬虫，并逐条列出各服务的关闭路径与限制——ChatGPT 账户设置、haveibeentrained.com 的 Stable Diffusion 3 退出请求、The Stack 的仓库退出入口、Substack/WordPress/Tumblr 的开关位置等。以清单加参考链接的形式维护，面向希望控制自己内容是否进入训练数据的人。
+一份知识型清单仓库，收录用于拒绝内容被用于 AI 训练的已知标签与设置：涵盖网站侧的 robots.txt 等 opt-out 标签，以及各服务的退出方式——ChatGPT 账户设置开关、Stable Diffusion 3 的 haveibeentrained.com 退出通道、Substack/WordPress/Tumblr 平台设置、The Stack 数据集退出请求等，并附参考文献与相关工具链接。面向希望控制自身内容不被用于模型训练的网站主与内容创作者。
 
 ## 筛选速览
 
@@ -20,15 +20,17 @@
 
 ## 能力要点
 
-- 汇总各平台退出 AI 训练的设置路径与注意事项
-- 提供 robots.txt/ai.txt/TDMRep 等站点级退出信号信息
-- 引用外部来源并链接相关工具
+- 汇总 OpenAI、StabilityAI、AWS、Substack、WordPress、Tumblr 等平台的训练退出设置步骤
+- 涵盖网站侧 robots.txt 类标签与 TDMRep 等信号
+- 提供 The Stack 数据集退出（Am I in The Stack?）操作指引
+- 附参考文献与第三方 opt-out 工具链接
 
 ## 适用场景
 
-- 关闭 ChatGPT 账户的训练改进选项
-- 为网站配置阻止 AI 训练爬虫的标签
-- 检查自己的代码仓库是否在 The Stack 中并提交退出请求
+- 作为网站主配置 robots.txt 拒绝 AI 爬虫抓取内容
+- 作为 ChatGPT 用户关闭'用于改进模型'设置
+- 检查自己的代码仓库是否被 The Stack 收录并提交退出请求
+- 为创作者整理各平台训练退出的操作清单
 
 ## 场景标签
 
@@ -53,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-06 · 置信度 high · 依据 README sha `f955efe5f7e4` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-30 · 置信度 high · 依据 README sha `e434dcb272f2` · [字段定义](../../DATASET.md)*

@@ -2,9 +2,9 @@
 
 ⭐ 146 · Rust · MIT · 推送 2026-12-29 · [GitHub](https://github.com/vfarcic/dot-agent-deck) · [官网](https://deck.devopstoolkit.ai) · 个人维护
 
-**并行运行并调度多个 AI 编码 agent 的桌面与终端工具**
+**并行运行与编排多个 AI 编码代理的桌面/终端工具**
 
-DOT Deck 提供桌面应用与终端 UI/CLI 两种客户端，共用同一后台 daemon，可并行运行 Claude Code、Codex、OpenCode 等多个 AI 编码 agent 并查看各 agent 实时状态（Idle/Thinking/Working 等）。通过 .dot-agent-deck.toml 定义编排角色（orchestrator/coder/reviewer/release），支持基于 git worktree 的派发、cron 定时任务、SSH 远程运行，以及发送到 OpenTelemetry 后端的元数据遥测（默认关闭）。桌面版支持 macOS Apple Silicon 与 Linux amd64，CLI 支持 macOS、Linux 与 Windows WSL。
+在桌面应用或终端 UI 中同时运行多个 AI 编码代理（Claude Code、Codex、OpenCode 等），展示每个代理的实时状态，并通过后台 daemon 统一管理。支持在 .dot-agent-deck.toml 中定义编排角色（orchestrator/coder/reviewer/release），通过 git worktree 派发任务而不触碰工作树，支持 cron 定时触发、ssh 远程运行、OpenTelemetry 遥测。桌面版支持 macOS Apple Silicon 与 Linux amd64，CLI 支持 Windows/WSL。
 
 ## 筛选速览
 
@@ -20,16 +20,16 @@ DOT Deck 提供桌面应用与终端 UI/CLI 两种客户端，共用同一后台
 
 ## 能力要点
 
-- 桌面应用与终端 UI 共用 daemon，agent 状态互通
-- 编排角色定义与多 agent 协作（orchestrator/coder/reviewer/release）
-- 派发模式基于 git worktree 复制仓库，不触碰用户工作树
-- cron 定时任务与 SSH 远程环境，daemon 脱离客户端持续运行
+- 桌面应用与终端 UI 共享同一 daemon，代理状态互通
+- 编排角色定义与 git worktree 任务派发，不触碰主工作树
+- 复用用户已有的代理客户端配置、skills 与 LLM 选择
+- OpenTelemetry 元数据遥测与 cron 定时触发
 
 ## 适用场景
 
-- 同时运行多个 AI 编码 agent 并在一个面板监控各自状态
-- 让派发 agent 在独立 worktree 中执行任务并汇报结果
-- 通过 SSH 在远程机器上运行 agent，断开连接后任务继续
+- 同时运行多个 AI 编码代理并查看各自进度
+- 让编排代理把任务分发给 coder/reviewer 等角色代理
+- 在远程机器上运行代理并断开本地连接
 
 ## 场景标签
 
@@ -39,7 +39,7 @@ DOT Deck 提供桌面应用与终端 UI/CLI 两种客户端，共用同一后台
 
 > L5: **Run several AI coding agents at once — Claude Code, Codex, OpenCode and others — and see what every one of them is
 > L46: - **Orchestration.** Define roles in `.dot-agent-deck.toml` — orchestrator, coder, reviewer, release — and start th
-> L48: - **Your agent client, as it is.** Claude Code, Codex, OpenCode, Pi, Devin and Antigravity CLI run with your own co
+> L48: - **Your agent client, as it is.** Claude Code, Codex, OpenCode, Pi and Antigravity CLI run with your own configs, 
 
 ## 星数曲线
 
@@ -55,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-21 · 置信度 high · 依据 README sha `6334b5dbb2e7` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-30 · 置信度 high · 依据 README sha `c5bb07f023fe` · [字段定义](../../DATASET.md)*

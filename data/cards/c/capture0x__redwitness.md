@@ -2,15 +2,15 @@
 
 ⭐ 208 · Python · AGPL-3.0 · 推送 2026-12-29 · [GitHub](https://github.com/capture0x/redwitness) · [官网](https://github.com/capture0x/redwitness/releases/latest) · 个人维护
 
-**LLM 应用的 AI 渗透测试平台：测注入越狱与数据泄露**
+**对 LLM 应用做渗透测试的平台：注入/越狱/泄露检测并出具报告**
 
-针对聊天机器人、RAG 管道与 AI agent 的安全测试平台：内置 146 个探针覆盖提示注入、越狱、系统提示泄露、跨用户泄露、工具滥用、向量库暴露、模型供应链与 MCP/A2A 审计等类别。每次扫描在签名授权范围内执行，判定由独立 judge 模型完成并须逐字引用回复，发现经 k-of-n 重放确认后标记 verified。结果映射到 OWASP LLM Top 10、MITRE ATLAS、NIST AI RMF，输出 PDF/Word 报告。Docker Compose 一键自托管，无遥测。
+面向聊天机器人、RAG 管道与 AI agent 的安全测试平台：向目标发送内置或自带的攻击载荷，检测提示注入、越狱、系统提示泄露、数据外泄、工具滥用、向量库暴露等 15 类问题。流程为签名授权范围、可选攻击者模型改写、判官模型逐条裁决、重放确认后标记 verified，结果映射到 OWASP LLM Top 10、MITRE ATLAS、NIST AI RMF，输出 PDF/Word 报告。内置 146 个探针，支持自定义载荷文件。Docker Compose 自托管，无遥测；仅限授权测试。
 
 ## 筛选速览
 
 | 维度 | 判定 | 备注 |
 |---|---|---|
-| AI 角色 | `ai-ecosystem` | LLM/agent 周边工具 |
+| AI 角色 | `ai-native` | 本体是模型或模型工具 |
 | 许可风险 | `viral` | AGPL-3.0 |
 | 部署形态 | `desktop` | 安装包/桌面程序 |
 | 模型依赖 | local-ok | 支持本地模型 |
@@ -20,17 +20,17 @@
 
 ## 能力要点
 
-- 签名授权范围（scope）与 Governor 对每个请求强制限额
-- judge 判定须逐字引用回复，k-of-n 重放确认后才报 verified
-- 146 个内置探针 + 自带 payload（TXT/JSON/JSONL/CSV/YAML）
-- MCP/A2A server 审计与向量库暴露检测，结果映射多安全框架
+- 签名 scope + Governor 强制每次请求的测试范围与预算
+- 判官模型裁决须逐字引用原回复，k-of-n 重放确认后才计为 verified
+- 146 个内置探针覆盖 OWASP LLM Top 10 及 11 个高级场景
+- 只读 MCP/A2A agent 卡片审计与金丝雀数据泄露检测
 
 ## 适用场景
 
-- 上线前对自有 LLM 应用做提示注入与越狱测试
-- 审计 RAG 文档、工具与 agent 是否存在数据外泄路径
-- 对 MCP server 做只读的投毒工具描述检测
-- 生成客户可交付的合规测试报告（OWASP 矩阵）
+- 上线前对自家聊天机器人做授权渗透测试
+- 为 RAG 系统检测文档投毒与跨用户数据泄露
+- 审计 MCP server 工具描述中的隐藏指令
+- 生成可交付客户的 PDF/Word 安全测试报告
 
 ## 场景标签
 
@@ -39,8 +39,8 @@
 ## 证据(README 行号)
 
 > L3:  AI penetration testing platform for LLM applications
-> L44: 1. **You sign a scope.** It says which chatbot or API you may test, which kinds of attack, for how long and how man
-> L87: **Ready to run:** 146 built-in probes: an OWASP LLM Top 10 starter kit, an extended kit with about ten probes per c
+> L45: 2. **RedWitness attacks.** It sends test messages from its library (or yours) to the target, inside those limits. A
+> L46: 3. **A judge model checks every answer.** It decides whether a rule was broken, and its verdict only counts when it
 
 ## 星数曲线
 
@@ -56,4 +56,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-24 · 置信度 high · 依据 README sha `caf0a2ff6c35` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-30 · 置信度 high · 依据 README sha `767f2de8ff58` · [字段定义](../../DATASET.md)*

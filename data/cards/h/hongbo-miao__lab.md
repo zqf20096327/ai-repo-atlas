@@ -2,9 +2,9 @@
 
 ⭐ 303 · Python · MIT · 推送 2026-12-29 · [GitHub](https://github.com/hongbo-miao/lab) · 个人维护
 
-**聚焦 AI agents 与 AI 模型的研发实验与技术清单仓库**
+**个人研发实验仓库：AI agents 与 AI 模型的技术探索清单**
 
-作者个人研发实验室仓库，目标是探索想法、实验与分享知识，当前重点是 AI agents 和 AI 模型。README 主体是一份结构化技术栈清单：按 Agent 沙箱/虚拟化/记忆/框架/通信协议、LLM 预训练与后训练（SFT/DPO/GRPO/LoRA 等）、推理与量化、多模态与生成模型、ML 框架与 MLOps 分类整理工具与概念；仓库附带架构图，并声明部分实验超出生产可用范围。
+名为 Jellyfish 的研发实验仓库，声明当前聚焦 AI agents 与 AI models。README 以分类清单形式组织技术栈：AI agents 部分（沙箱、虚拟化、记忆、框架、协议）、AI models 部分（LLM 架构、预训练/后训练/推理/评测、多模态与生成模型）、AI infrastructure 部分（Ray、MLOps、IaC、云平台服务）。仓库接入 GitHub Actions、Codecov、Codacy 等状态徽章，并以架构图展示整体结构，自述部分实验超出生产实用性范围。
 
 ## 筛选速览
 
@@ -20,15 +20,16 @@
 
 ## 能力要点
 
-- 按 Agent 沙箱、框架、协议、训练、推理、MLOps 分类的技术栈清单
-- 覆盖 LLM 预训练/后训练技术条目（CLM/MLM、DPO/GRPO/LoRA/QLoRA 等）
-- 附架构图与 CI/质量徽章（GitHub Actions、Codecov、Codacy 等）
+- 覆盖 AI agents 技术栈：沙箱运行时、虚拟化、记忆层、框架与通信协议（MCP/ACP/A2A）
+- 覆盖 LLM 全流程清单：预训练优化（DeepSpeed/ZeRO）、后训练微调（SFT/DPO/GRPO/LoRA）、推理（llama.cpp/vLLM/SGLang）
+- 含 AI infrastructure 部分：Ray、Kubeflow、MLflow 及 IaC 与 AWS/Nebius 云服务列表
+- 接入 GitHub Actions、Codecov、Codacy 等持续集成与质量检查
 
 ## 适用场景
 
-- 了解 AI agent 基础设施与沙箱方案的生态组成
-- 查阅 LLM 训练与推理相关工具的分类参考
-- 借鉴该仓库的实验性架构组织方式
+- 了解 AI agents 沙箱与运行时相关的技术选项
+- 查阅 LLM 训练、微调与推理的工具链清单
+- 参考 MLOps 与基础设施即代码的工具组合
 
 ## 场景标签
 
@@ -36,8 +37,8 @@
 
 ## 证据(README 行号)
 
-> L36: Exploring ideas, experimenting, and sharing knowledge. The current focus is AI agents and AI models.
-> L47: # 🐚 tech stack
+> L23: Exploring ideas, experimenting, and sharing knowledge. The current focus is AI agents and AI models.
+> L34: # 🐚 tech stack
 
 ## 星数曲线
 
@@ -53,4 +54,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-28 · 置信度 mid · 依据 README sha `a3396cf3c23f` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-30 · 置信度 mid · 依据 README sha `8f63c6d11de0` · [字段定义](../../DATASET.md)*

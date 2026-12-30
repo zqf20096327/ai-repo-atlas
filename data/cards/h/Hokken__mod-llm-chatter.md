@@ -2,9 +2,9 @@
 
 ⭐ 104 · Python · AGPL-3.0 · 推送 2026-12-29 · [GitHub](https://github.com/Hokken/mod-llm-chatter) · 个人维护
 
-**给 AzerothCore 服务器机器人生成角色扮演对话的 LLM 模块**
+**为 AzerothCore 私服机器人提供 LLM 驱动的角色扮演对话**
 
-AzerothCore（WotLK 3.3.5a）的 C++ 模块，为 mod-playerbots 机器人提供基于 LLM 的角色扮演对话。每个机器人拥有种族/职业/天赋塑造的稳定人格、生成式背景故事与共享经历记忆，并具备区域 lore、附近生物、天气、PvP 事件等世界感知。LLM 调用运行在独立 Python 桥接服务中，worldserver 非阻塞交付回复。配置 Provider/Model/API key 后编译安装，支持 Docker 或手动方式。依赖已运行的 AzerothCore + mod-playerbots 服务器与 Python 3.10+。
+AzerothCore WotLK 3.3.5a 的模块，配合 mod-playerbots 让自动机器人产生基于种族、职业、天赋与世界观设定的对话。机制包括：持久人格与背景故事生成（可在游戏内 /chatter addon 编辑）、3000+ 地区描述的环境感知、队伍互动、PvP/决斗反应、公会聊天与游戏内邮件；LLM 调用由独立 Python bridge 服务并发处理，worldserver 不阻塞等待。要求已运行的 AzerothCore + mod-playerbots 环境，Python 3.10+，通过配置文件指定 Provider 与模型，支持结构化 JSON 输出（需 jsonschema）。
 
 ## 筛选速览
 
@@ -20,16 +20,16 @@ AzerothCore（WotLK 3.3.5a）的 C++ 模块，为 mod-playerbots 机器人提供
 
 ## 能力要点
 
-- 机器人人格、背景故事与记忆的持久化，可通过配套 WoW 插件 /chatter 在游戏内编辑
-- 3000+ 区域描述的世界感知与战斗、PvP、公会聊天等多场景对话触发
-- 非阻塞架构：LLM 调用由并发 Python 桥接服务处理
-- 支持 Anthropic/OpenAI/Google/OpenRouter/Ollama 及任意 OpenAI 兼容服务器，可选 JSON Schema 结构化输出校验
+- 持久人格、生成背景故事与共享记忆，可经游戏内 addon 查看与重生成
+- 3000+ 地区/子区描述与附近生物、天气、节日等环境感知注入对话
+- 非阻塞架构：LLM 调用由独立并发 Python bridge 处理
+- 支持 JSON Schema 结构化输出并在本地校验响应
 
 ## 适用场景
 
-- 自建魔兽私服上让机器人伙伴有性格地陪玩对话
-- 跑团式体验：队伍机器人在副本、战场中互相闲聊并记住共同经历
-- 用本地 Ollama 模型零 API 费用跑机器人聊天
+- 给 AzerothCore 私服的 playerbots 配置能闲聊与角色扮演的队友
+- 搭建有公会问候、环境吐槽和 PvP 反应的沉浸式服务器
+- 用 Ollama 本地模型为机器人提供免费对话推理
 
 ## 场景标签
 
@@ -55,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-11-28 · 置信度 mid · 依据 README sha `6ef39b91e373` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-30 · 置信度 mid · 依据 README sha `4c9d7b1ead3e` · [字段定义](../../DATASET.md)*

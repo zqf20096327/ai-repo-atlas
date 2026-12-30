@@ -1,16 +1,16 @@
 # AtlasCloudAI/awesome-seedance-2.5-prompts-skills
 
-⭐ 309 · TypeScript · NOASSERTION · 推送 2026-12-29 · [GitHub](https://github.com/AtlasCloudAI/awesome-seedance-2.5-prompts-skills) · [官网](https://www.atlascloud.ai/prompts-hub/seedance-2-5-prompt?utm_source=github&utm_campaign=awesome-seedance-2.5-prompts-skills) · 组织维护 · 中文 README
+⭐ 309 · TypeScript · NOASSERTION · 推送 2026-12-29 · [GitHub](https://github.com/AtlasCloudAI/awesome-seedance-2.5-prompts-skills) · [官网](https://www.atlascloud.ai/prompts-hub/seedance-2-5-prompt?utm_source=github&utm_campaign=awesome-seedance-2.5-prompts-skills) · 组织维护
 
-**Seedance 2.5 视频提示词库与可安装的提示词/分镜 Agent Skill**
+**Seedance 2.5 视频提示词库 + 可安装的 Agent 技能**
 
-仓库分两部分：一是收录 150 条 Seedance 视频提示词的策展库，覆盖 33 个类别、附带 50 个真实预览视频，每条保留类别、来源平台、作者与出处链接；二是可安装的 Agent Skill，将创意简报或现有提示词加工为生产级提示词，按需用 Seedream 5.0 Pro 生成分镜图并自动质检，再经 Atlas Cloud 通道提交生成、按任务轮询并审查结果。Skill 会先探测模型实际可用性，Seedance 2.5 未上线时回退到 Seedance 2.0。经 npx 安装，执行需 Atlas Cloud API key。
+收录 150 条 Seedance 2.5 视频生成提示词，按 33 个类别组织，附 50 个真实预览视频，每条记录类别、来源平台、作者与输入参考。同时提供可安装的 Agent Skill：将创意简报或已有提示词改写为可执行提示词，按需用 Seedream 5.0 Pro 生成分镜并自动审查质量，再经 Atlas Cloud 通道提交视频生成任务并轮询至完成。执行默认为 Seedance 2.0，仅在所选 provider 实际开放 Seedance 2.5 时切换；技能会探测模型真实可用性并报告降级。
 
 ## 筛选速览
 
 | 维度 | 判定 | 备注 |
 |---|---|---|
-| AI 角色 | `ai-knowledge` | 知识聚合/清单类 |
+| AI 角色 | `ai-native` | 本体是模型或模型工具 |
 | 许可风险 | `none` | NOASSERTION |
 | 部署形态 | `library` | 以包/库形式分发 |
 | 模型依赖 | — | README 未给出锁定关系 |
@@ -20,26 +20,26 @@
 
 ## 能力要点
 
-- 150 条提示词、33 个类别、50 个预览视频，每条保留来源与出处
-- 七段式提示词结构：参考绑定/动作/空间/镜头/风格/音频/约束
-- 通用视频提示词 Skill 支持跨模型规格编译与能力降级报告
-- 异步任务按同一 prediction ID 每 2 秒轮询，防止重复付费提交
+- 150 条提示词、33 个类别、50 个预览视频，保留来源与作者信息
+- 7 要素提示词结构：参考绑定、可见动作、空间关系、镜头、风格、音频、约束
+- Universal Video Prompt Skill 输出模型无关的提示词规范，可编译到多个视频模型
+- 异步任务每 2 秒轮询同一 prediction ID，超时防重复付费提交
 
 ## 适用场景
 
-- 查找和复制带真实预览的 Seedance 视频提示词
-- 让 Agent Skill 把简报改写成生产级视频提示词并生成分镜
-- 同一创意简报需要在不同视频模型间迁移时使用通用提示词 Skill
+- 浏览并复制现成的 Seedance 提示词用于视频生成
+- 让技能把自己的创意简报改写为生产级提示词并生成分镜
+- 同一份简报跨多个视频模型复用与比较
+- 通过 API key 在 Agent 对话或 CI 脚本中批量生成视频
 
 ## 场景标签
 
-`视频生成` `提示工程` `精选清单` · 领域:Agent 开发
+`提示工程` `视频生成` `精选清单` · 领域:Agent 开发
 
 ## 证据(README 行号)
 
-> L9: A curated library of Seedance 2.5 video prompts plus **Seedance 2.5 Skill**, an installable Agent Skill that improve
 > L44: **Seedance 2.5 Skill** is the name of the installable Agent Skill in this repository. It turns a creative brief, ex
-> L138: |Total Prompts|**150**|
+> L60: - **Generate and review video:** use the best available Seedance model, submit through the selected Atlas Cloud cha
 
 ## 星数曲线
 
@@ -55,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-28 · 置信度 mid · 依据 README sha `bae9252eaf8e` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-30 · 置信度 mid · 依据 README sha `b116c9d28fb0` · [字段定义](../../DATASET.md)*

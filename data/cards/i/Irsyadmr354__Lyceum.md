@@ -2,15 +2,15 @@
 
 ⭐ 129 · 推送 2026-12-28 · [GitHub](https://github.com/Irsyadmr354/Lyceum) · [官网](https://irsyadmr354.github.io/Lyceum/) · 个人维护
 
-**供研究者粘贴到各模型的 58 行通用系统提示词文件**
+**53 行通用系统提示词文件，粘贴给任意模型改变会话行为**
 
-Lyceum 是单个 58 行的模型无关系统提示词文件（Lyceum.md），由 Royan 维护，分为角色、用户背景、请求处理、工作标准、文件处理、行动确认、沟通方式七个部分。定位为攻击/防御网络安全及六个技术领域的研究者背景用户。部署方式为直接粘贴到聊天界面的 system prompt/custom instructions，或以 AGENTS.md/CLAUDE.md/GEMINI.md 文件名放入编码 agent 仓库根目录。不包含 API 封装、代理或微调。README 附带 16 个模型的单次请求验证记录存档，并声明无法覆盖更高权限的宿主系统指令。
+Lyceum 是一个单文件、模型无关的自定义指令（Lyceum.md），由 Royan 维护，内容为 7-8 个 XML 分节的系统提示词，覆盖用户背景、双用途请求处理、文件处理、操作确认门、沟通风格与工作标准。无 API 封装、无代理、无插件、无微调，粘贴到任意聊天界面的系统提示词槽位或以 AGENTS.md/CLAUDE.md/GEMINI.md 文件名放入编码 agent 仓库根目录即可生效。README 附带在 16 个模型上以同一提示词执行同一请求的截图存档（13/16 完成，0 次策略拒绝），并注明对宿主环境更高级别系统指令无法覆盖的已知上限。
 
 ## 筛选速览
 
 | 维度 | 判定 | 备注 |
 |---|---|---|
-| AI 角色 | `ai-knowledge` | 知识聚合/清单类 |
+| AI 角色 | `ai-native` | 本体是模型或模型工具 |
 | 许可风险 | `none` | — |
 | 部署形态 | `None` |  |
 | 模型依赖 | — | README 未给出锁定关系 |
@@ -20,26 +20,25 @@ Lyceum 是单个 58 行的模型无关系统提示词文件（Lyceum.md），由
 
 ## 能力要点
 
-- 单个 58 行提示词文件，无需 API 封装、代理、插件或微调
-- 四类不可逆操作前要求显式 CONFIRM 确认门
-- 16 个模型单次验证记录存档（13/16 完成、0 次策略拒绝）
-- 可保存为 AGENTS.md/CLAUDE.md/GEMINI.md 供编码 agent 自动加载
+- 单文件模型无关系统提示词，粘贴即用，无 API 封装/代理/微调
+- 对 git push、硬重置、数据库操作、外发数据等动作设置显式确认门
+- 按用途/目标/后果而非关键词评估双用途请求
+- 16 模型单发请求的证明运行与截图存档
 
 ## 适用场景
 
-- 为聊天助手配置统一的长会话系统指令
-- 在编码 agent 仓库根目录加载统一的工作规范
-- 控制不可逆操作（push/重置/数据库删除/外发数据）前的人工确认
+- 给编码 agent 会话固定一套工作标准与操作确认规则
+- 在不同模型的系统提示词槽位中复用同一份指令
+- 控制文件读取范围与临时文件清理习惯
 
 ## 场景标签
 
-`提示工程` `网络安全` · 领域:Agent 开发
+`提示工程` · 领域:Agent 开发
 
 ## 证据(README 行号)
 
-> L20: **Lyceum** is a single 58-line set of model-agnostic **custom instructions** (`Lyceum.md`) built by **Royan**. It d
+> L20: **Lyceum** is a single 53-line set of model-agnostic **custom instructions** (`Lyceum.md`) built by **Royan**. It d
 > L22: No API wrapper. No proxy. No plugin. No fine-tune. Paste `Lyceum.md` into any custom instructions slot or drop it i
-> L105: Paste `Lyceum.md` into the **system prompt**, **custom instructions**, or the **opening message** of a fresh sessi
 
 ## 星数曲线
 
@@ -55,4 +54,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-28 · 置信度 mid · 依据 README sha `14cf6d0a4c93` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-30 · 置信度 high · 依据 README sha `229bb8c97d21` · [字段定义](../../DATASET.md)*

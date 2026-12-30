@@ -2,9 +2,9 @@
 
 ⭐ 233 · TypeScript · MIT · 推送 2026-12-29 · [GitHub](https://github.com/cramt/m365-copilot-proxy) · 个人维护
 
-**把已有 M365 Copilot 许可转为 OpenAI 兼容后端的代理**
+**把 M365 Copilot 企划许可证转成 OpenAI 兼容后端的代理**
 
-用 SignalR WebSocket 协议连接企业版 M365 Copilot，对外暴露 OpenAI 兼容的 /v1/chat/completions、/v1/responses 与 Anthropic Messages 端点，供 pi、OpenClaw、Codex、Claude Code 等编码 agent 作为模型后端使用。因 Copilot 不原生支持 tool_calls，以 Markdown 围栏格式模拟工具调用，并借助 Copilot Studio agent 与 shell 块路由实现多轮循环；支持会话复用节省每会话 600 条配额。需 Node.js 24+、pnpm、工作/学校 Entra ID 账户及 TOTP 密钥或交互式登录，个人账户不受支持。
+将 Microsoft 365 Copilot 的 SignalR WebSocket 协议封装为 OpenAI 兼容接口（/v1/chat/completions、/v1/responses、/v1/messages），供 pi、OpenClaw、Codex、Claude Code 等编码 agent 复用已有的企业 Copilot 许可。由于 M365 模型不支持原生 tool_calls，通过 Markdown fence 格式模拟工具调用，并借助 Copilot Studio agent 与 shell-routing 机制使多轮 agent 循环可行。需要 Node.js 24+ 与工作/学校 Entra ID 账户；仅支持企业账户，个人 Microsoft 账户不可用；登录需 TOTP 种子或交互式批准。
 
 ## 筛选速览
 
@@ -12,7 +12,7 @@
 |---|---|---|
 | AI 角色 | `ai-ecosystem` | LLM/agent 周边工具 |
 | 许可风险 | `permissive` | MIT |
-| 部署形态 | `self-host` | docker 或自建部署 |
+| 部署形态 | `library` | 以包/库形式分发 |
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |
 | 安装摩擦 | `low` | 无编译、无系统依赖或容器化 |
@@ -20,16 +20,16 @@
 
 ## 能力要点
 
-- OpenAI 兼容 HTTP 代理，附 Responses API 与 Anthropic Messages API 端点
-- 通过 Markdown 围栏与 shell 块路由模拟 tool_calls
-- 经 PowerPlatform API 自动创建并复用 Copilot Studio agent
-- 会话复用使 600 条消息限额按会话计
+- 将 M365 Copilot WebSocket/SignalR API 转为 OpenAI/Anthropic 兼容接口
+- Markdown fence 模拟 tool_calls，shell-routing 将 bash 块路由到 shell 工具
+- 首次使用时通过 PowerPlatform API 自动创建带工具指令的 Copilot Studio agent
+- 会话复用同一 M365 conversation 以节省配额，600 条限制按会话计
 
 ## 适用场景
 
-- 用已有的 M365 Copilot 企业许可为编码 agent 提供模型后端
-- 让 OpenClaw/pi 等支持工具调用的 agent 接入 M365 Copilot
-- 为 Codex 或 Claude Code 配置本地代理端点
+- 用已有的 M365 Copilot 许可作为编码 agent 的 LLM 后端
+- 让 OpenClaw/pi/Codex/Claude Code 等客户端接入企业 Copilot 服务
+- 在需要 tool calling 的多轮 agent 任务中复用 M365 模型
 
 ## 场景标签
 
@@ -38,6 +38,7 @@
 ## 证据(README 行号)
 
 > L3: Use Microsoft 365 Copilot as an LLM backend for OpenAI-compatible coding agents like pi and OpenClaw. Wraps M365 Cop
+> L9: M365 Copilot uses a SignalR WebSocket protocol, not the OpenAI API. This project translates between the two:
 > L11: 1. **Standalone proxy** — HTTP server with `/v1/chat/completions` and `/v1/models` endpoints. Works with any OpenAI
 
 ## 星数曲线
@@ -54,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-28 · 置信度 mid · 依据 README sha `cbed94664ed0` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-30 · 置信度 high · 依据 README sha `1c3ab81182cb` · [字段定义](../../DATASET.md)*

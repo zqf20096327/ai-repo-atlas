@@ -2,9 +2,9 @@
 
 ⭐ 346 · Python · MIT · 推送 2026-12-29 · [GitHub](https://github.com/hud-evals/hud-python) · [官网](https://www.hud.ai) · 组织维护
 
-**为 agent 开发者提供评测与 RL 环境框架**
+**给 agent 开发者提供的评测与强化学习环境框架**
 
-HUD SDK 是用于评测与强化学习环境的框架：编写一次任务，即可用 Claude Code、Codex 或自研 agent 运行，并从每次运行获取奖励信号与完整 trace。提供 CLI（uv tool install）与 Python 库两种安装方式，需在 hud.ai 获取 API key；提供 coding、cua、blank 等环境模板，由 HUD 公司维护并面向企业提供定制环境与基准服务，MIT 许可发布。
+HUD SDK 是用于评测和强化学习环境的框架：开发者编写一次任务定义，即可交给 Claude Code、Codex 或自有 agent 运行，每次运行返回奖励信号与完整 trace。通过 PyPI 提供 CLI 与 Python 库两种安装方式，需在 hud.ai 获取 API key 并配置环境变量。提供 hud init 脚手架与多种环境模板（含 cua 桌面环境、blank 空白模板），另有文档、CLI 参考与企业定制服务入口，采用 MIT 许可。
 
 ## 筛选速览
 
@@ -20,16 +20,16 @@ HUD SDK 是用于评测与强化学习环境的框架：编写一次任务，即
 
 ## 能力要点
 
-- 一次编写任务，兼容 Claude Code / Codex / 自研 agent 运行
-- 每次运行输出 reward 与完整 trace
-- CLI 与 pip 库两种安装方式，提供多种环境模板
-- 面向企业提供自定义环境与基准测试服务
+- 一次编写任务，多 agent 运行并返回奖励与完整 trace
+- 提供 CLI 与 Python 库两种安装形态（uv tool / pip）
+- hud init 脚手架含 cua、blank 等环境模板
+- 面向企业团队提供定制环境与基准服务
 
 ## 适用场景
 
-- 为 agent 搭建可复用的评测环境
-- 构建带奖励信号的 RL 训练环境
-- 团队规模化开发 agent 时定制环境与基准
+- 为 agent 搭建可复用的评测任务与环境
+- 运行强化学习（RL/GRPO）训练环境并获取奖励信号
+- 在桌面操作（cua）等模板上测试自己的 agent
 
 ## 场景标签
 
@@ -39,7 +39,6 @@ HUD SDK 是用于评测与强化学习环境的框架：编写一次任务，即
 
 > L3: The HUD SDK is the framework for evals and RL environments. Write a task once, run it with Claude Code, Codex or you
 > L15: ## Install
-> L19: uv tool install hud --python 3.12
 
 ## 星数曲线
 
@@ -55,4 +54,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-26 · 置信度 high · 依据 README sha `622f6bbfcac9` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-30 · 置信度 high · 依据 README sha `2a68d9352e59` · [字段定义](../../DATASET.md)*

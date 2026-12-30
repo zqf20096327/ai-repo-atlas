@@ -1,10 +1,10 @@
 # cuihuan/awesome-ai-gateway
 
-⭐ 173 · Python · CC0-1.0 · 推送 2026-12-29 · [GitHub](https://github.com/cuihuan/awesome-ai-gateway) · [官网](https://cuihuan.github.io/awesome-ai-gateway/) · 个人维护 · 中文 README
+⭐ 173 · Python · CC0-1.0 · 推送 2026-12-29 · [GitHub](https://github.com/cuihuan/awesome-ai-gateway) · [官网](https://cuihuan.github.io/awesome-ai-gateway/) · 个人维护
 
-**305+ AI/LLM 网关选型决策指南与成本基准清单**
+**325+ AI/LLM 网关选型决策清单：决策树+成本基准+手册**
 
-面向需要在多条 LLM 接入路径间做选择的工程师：以决策树组织 305+ 网关（托管型与自托管开源型），按路由、成本、可观测、合规、缓存、K8s、MCP 等需求分支推荐，并提供可复现的成本基准脚本、数据留存与 SSO 矩阵、网关原理手册（9 章）与 MCP 网关追踪。所有数字由单元测试脚本计算并附日期证据，声明无厂商赞助与推广链接，采用 CC0 许可，含英文与简体中文版本。
+以决策树组织 325+ 个 AI/LLM 网关的选型清单，按路由、成本、可观测性、合规、缓存、K8s、MCP 等需求分类，区分托管与自托管开源方案；所有成本数字由带单元测试的脚本从公开定价数据计算，stars 经 CI 每日刷新，每条声明附日期化证据，披露 CVE 与归档项目。附九章手册讲解网关工作原理与失效模式，提供 CC0 许可的机器可读 API 与在线站点。声明无厂商赞助与推广链接。
 
 ## 筛选速览
 
@@ -20,26 +20,26 @@
 
 ## 能力要点
 
-- 按需求分支的 305+ 网关决策树（托管/自托管）
-- 可复现成本基准：单元测试脚本 + 日期化证据
-- 数据留存与 SSO 对比矩阵、MCP/agent 网关追踪
-- 9 章网关工作原理与故障模式手册（HANDBOOK.md）
+- 325+ 网关的决策树，按需求（路由/成本/合规/MCP 等）分类推荐
+- 可复现成本基准：单元测试脚本计算，含 42x-55x 模型成本差数据
+- 数据留存、SSO 税矩阵与 MCP 网关跟踪
+- 独立实测各网关自身延迟开销（如 0.22ms–6.62ms/请求）
 
 ## 适用场景
 
-- 我要在自托管与托管网关之间选一个接入多模型
-- 我想估算不同模型写同一份报告的成本差异
-- 我需要评估网关对 Claude Code/Codex 等编程代理的兼容性
-- 我想了解网关的提示词缓存、故障转移与计费机制
+- 为新项目挑选合适的 LLM 网关方案
+- 评估自托管网关（LiteLLM/Bifrost 等）的延迟与功能取舍
+- 审计网关的数据留存与提示词可见性政策
+- 排查 Claude Code 等编码代理经网关路由的兼容性问题
 
 ## 场景标签
 
-`精选清单` `模型网关` · 领域:Agent 开发
+`模型网关` `精选清单` `模型评测` · 领域:Agent 开发
 
 ## 证据(README 行号)
 
-> L8: > **Pick one in ~10 seconds, understand why, and check every number yourself.** A decision tree over 305+ gateways, 
-> L24: ## Which gateway should I use
+> L8: > **Pick one in ~10 seconds, understand why, and check every number yourself.** A decision tree over 325+ gateways, 
+> L20:  How this list works, in four steps: pick by requirement (routing, cost, observability, compliance, supply-chain, c
 > L59: > **Why this matters:** the same task can cost **up to ~55× more** depending on the model behind your gateway (2026
 
 ## 星数曲线
@@ -56,4 +56,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-28 · 置信度 mid · 依据 README sha `e4d899b260e4` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-30 · 置信度 mid · 依据 README sha `f964d252f544` · [字段定义](../../DATASET.md)*

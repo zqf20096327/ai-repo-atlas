@@ -2,15 +2,15 @@
 
 ⭐ 259 · TypeScript · MIT · 推送 2026-12-29 · [GitHub](https://github.com/sagarmainkar/hermes-genui) · 个人维护
 
-**为 Hermes Agent 聊天回复绘制图表、表格、幻灯片等 UI 的插件**
+**Hermes Agent 聊天回复中绘制图表/表格/计算器的 GenUI 插件**
 
-一个 Hermes Agent 插件，让 agent 的回答以交互式 UI 呈现在 Hermes Desktop 与 Webapp 中：图表、表格、日程计划、带实时图形的计算器、表单、清单、分步讲解图，0.6 版新增幻灯片、笔记书页、动态数字影片与视频播放。模型决定展示内容，插件负责渲染样式，跟随深浅色主题与本地数字格式。需要 Hermes 0.22.5+，通过 hermes CLI 或 Desktop 的 Install from Git 安装；Telegram 与 CLI 场景回退为文本输出。
+以 Hermes Agent 插件形式提供的生成式 UI 层：让 agent 在 Hermes Desktop/Webapp 的聊天回复里直接绘制图表、表格、逐日计划、照片条、带实时图表的计算器、表单、可记忆勾选状态的清单、逐步讲解，0.6 版新增全屏演示幻灯片、翻页笔记、数字动画与视频播放。模型决定展示什么，插件负责呈现样式，输出遵循明暗主题与本地数字格式。通过 hermes plugins install 安装，需 Hermes 0.22.5+，Telegram/CLI 场景回退为文本。
 
 ## 筛选速览
 
 | 维度 | 判定 | 备注 |
 |---|---|---|
-| AI 角色 | `ai-ecosystem` | LLM/agent 周边工具 |
+| AI 角色 | `ai-native` | 本体是模型或模型工具 |
 | 许可风险 | `permissive` | MIT |
 | 部署形态 | `None` |  |
 | 模型依赖 | — | README 未给出锁定关系 |
@@ -20,25 +20,26 @@
 
 ## 能力要点
 
-- 聊天内交互式 UI：图表/表格/计算器/表单/幻灯片等十余种块
-- 模型决定内容、插件决定样式的双层架构，统一主题与数字格式
-- 支持 Hermes Desktop、Webapp、手机 App 多端展示，Telegram/CLI 回退文本
-- hermes CLI 与 Desktop Install from Git 两种安装方式
+- 在聊天回复中绘制交互式图表、表格、计划、计算器、表单与清单
+- 0.6 版支持最多 12 页幻灯片全屏演示、翻页笔记与数字动画
+- 模型决定内容、插件统一呈现样式，适配明暗主题与本地数字格式
+- 支持手机端展示，Telegram/CLI 等无法绘制的场景回退为 Markdown 文本
 
 ## 适用场景
 
-- 问行情数据时直接得到图表而非一段文字
-- 生成旅行计划、仪表盘并固定在侧边栏
-- 把数字变化播放成动态图表或演示幻灯片
+- 在 Hermes Desktop 里用图表对比股票行情而不是纯文字
+- 让 agent 生成带交互滑块的 401(k) 计算器做方案比较
+- 为学生生成带章节和插图的翻页式学习笔记
+- 在手机上的 Hermes 应用中查看聊天里的看板页面
 
 ## 场景标签
 
- · 领域:AI Agent / 前端渲染工具
+`数据分析` · 领域:效率与自动化
 
 ## 证据(README 行号)
 
-> L66: hermes plugins install sagarmainkar/hermes-genui --enable   # add -p <profile> for a profile other than default
 > L9: **Ask "How's the market?" and get a chart, not a paragraph.** Hermes GenUI lets your Hermes agent answer with
+> L10: **real, interactive UI** inside Hermes Desktop and the Hermes Webapp: charts, tables, day-by-day plans, photo strip
 > L35: The model decides **what** to show. The plugin decides **how** it looks, so every answer comes out in one
 
 ## 星数曲线
@@ -55,4 +56,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-28 · 置信度 high · 依据 README sha `5500aca2a1cc` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-30 · 置信度 mid · 依据 README sha `7ec110d40af2` · [字段定义](../../DATASET.md)*

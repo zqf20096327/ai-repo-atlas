@@ -2,9 +2,9 @@
 
 ⭐ 139 · TypeScript · MIT · 推送 2026-12-29 · [GitHub](https://github.com/llm-exe/llm-exe) · [官网](https://llm-exe.com) · 个人维护
 
-**TypeScript 库：简化 LLM 应用的构建与维护**
+**TypeScript/JS 库：简化 LLM 应用的构建与维护**
 
-面向 JavaScript/TypeScript 开发者的 LLM 应用构建库：将提示模板、LLM 调用与解析器绑定为带类型的 executor 异步函数，提供 Handlebars 提示模板、内置与自定义解析器（JSON/数字/布尔/列表）、跨提供商模型调用（OpenAI/Anthropic/xAI/Google/AWS Bedrock/Ollama/DeepSeek）、会话状态管理与成功/错误事件钩子，并支持函数调用。通过 npm 安装，ESM 优先且兼容 CommonJS，提供无网络调用的 mock 模型用于测试。
+llm-exe 是一个纯 JavaScript/TypeScript 包，提供将提示词、LLM 与解析器绑定为带类型的异步执行器（executor）的基础组件：用 Handlebars 编写提示模板，通过内置/自定义解析器把 LLM 文本回复转为 JSON、数字、布尔等类型化值，并提供状态管理、对话历史与 onSuccess/onError/onComplete 事件钩子。可在不改动代码的情况下调用多家服务商的模型，另提供无需 API key 的本地 mock 模型用于测试。ESM 优先，兼容 CommonJS，通过 npm 安装。
 
 ## 筛选速览
 
@@ -20,26 +20,27 @@
 
 ## 能力要点
 
-- executor 将提示、LLM 与解析器绑定为类型化异步函数
-- 内置解析器将 LLM 文本回复转为类型化值（JSON/数字/布尔等）
-- 不改变代码即可切换多个提供商的 LLM
-- 提供无需网络调用的 mock 模型与输入校验
+- executor 将 prompt、LLM、parser 绑定为带类型的异步函数
+- 内置 JSON/数字/布尔等解析器，支持 schema 校验与自定义解析器
+- 多服务商 LLM 调用接口，无需改代码即可切换模型
+- 提供无网络调用的 chat-mock 模型与 mockResponse 选项
 
 ## 适用场景
 
-- 在 TypeScript 项目中以类型安全方式调用 LLM
-- 构建需要解析结构化 LLM 输出的应用
-- 在不修改代码的前提下切换模型提供商
+- 在 TypeScript 项目中构建类型安全的 LLM 调用函数
+- 对 LLM 文本回复做结构化解析与 schema 校验
+- 跨多家模型服务商切换而不改动业务代码
+- 用 mock 模型离线测试提示与解析逻辑
 
 ## 场景标签
 
-`提示工程` · 领域:Agent 开发
+ · 领域:LLM 基础设施/开发框架
 
 ## 证据(README 行号)
 
 > L7: A package that provides simplified base components to make building and maintaining LLM-powered applications easier.
 > L9: - Write functions powered by LLMs with easy-to-use building blocks.
-> L47: An **executor** binds a prompt, an LLM, and a parser into one typed async function that you call with `.execute(inp
+> L14: - Call LLMs from different providers without changing your code. (OpenAI/Anthropic/xAI/Google/AWS Bedrock/Ollama/De
 
 ## 星数曲线
 
@@ -55,4 +56,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-18 · 置信度 high · 依据 README sha `4a2ab57cd2d4` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-30 · 置信度 high · 依据 README sha `a0366ee0888f` · [字段定义](../../DATASET.md)*

@@ -2,9 +2,9 @@
 
 ⭐ 116 · TypeScript · MIT · 推送 2026-12-29 · [GitHub](https://github.com/vuetifyjs/mcp) · 组织维护
 
-**向 AI 编程客户端提供 Vuetify 组件文档与 API 的 MCP 服务器**
+**向 MCP 客户端与 IDE 提供 Vuetify 组件文档的 MCP 服务器**
 
-Vuetify 官方维护的 Model Context Protocol 服务器，把 Vuetify 组件库的 API 类型、文档、安装指南、FAQ、发布说明及 v2→v3→v4 升级手册以工具形式提供给任意 MCP 兼容客户端或 IDE（VS Code、Claude、Cursor、Trae、Windsurf）。可使用官方托管的 HTTP 端点，或通过 npx 本地以 stdio/HTTP 传输运行并自托管；另支持 @vuetify/v0 无头组件与 71 个 composable 的文档查询。Claude Desktop 不支持 HTTP 传输，需 stdio 或 mcp-remote 桥接。
+实现 Model Context Protocol 的服务器，将 Vuetify 组件 API、安装指南、FAQ、发布说明及 v2→v3/v3→v4 升级工具暴露给 MCP 兼容客户端与 IDE。提供托管 HTTP 端点（含需 Vuetify One OAuth 的 /one）与本地 npx 运行方式，附交互式 CLI 自动配置 VS Code、Claude、Cursor、Trae、Windsurf，支持 stdio 与自托管 HTTP 传输及 API key 认证。开发需 Node.js，仓库用 pnpm 管理依赖。
 
 ## 筛选速览
 
@@ -20,25 +20,26 @@ Vuetify 官方维护的 Model Context Protocol 服务器，把 Vuetify 组件库
 
 ## 能力要点
 
-- 按版本返回组件/指令的 props、events、slots 等 API 信息
-- v2→v3→v4 升级工具：playbook、组件映射、破坏性变更目录
-- 托管 HTTP 端点与 npx 本地运行（stdio/HTTP 双传输）均可
-- 交互式 CLI 自动检测并配置 5 种受支持 IDE
+- 提供 24 个工具：API 查询、文档检索、升级 playbook、@vuetify/v0 composable/组件文档
+- 托管 HTTP 服务器与本地 npx 运行两种接入方式
+- 交互式 CLI 自动检测并配置 5 种 IDE
+- 支持 stdio 与 HTTP 传输，Bearer token / API key 两种认证头
 
 ## 适用场景
 
-- 在 AI 编程助手中生成符合规范的 Vuetify 组件代码
-- 升级 Vuetify v2 到 v3 时让 agent 查询组件映射与破坏性变更
+- 在 IDE 中让 AI 助手按正确的 props 生成 Vuetify 组件
+- AI 辅助执行 Vuetify v2→v3 或 v3→v4 升级迁移
 - 不离开 IDE 查询 Vuetify 安装指南与 FAQ
 
 ## 场景标签
 
-`代码生成` · 领域:编码与开发
+`代码生成` `文档问答` · 领域:编码与开发
 
 ## 证据(README 行号)
 
 > L8: Model Context Protocol (MCP) server providing Vuetify component information and documentation to any MCP-compatible 
-> L323: This project uses the `@modelcontextprotocol/sdk` package to create a Model Context Protocol server that Claude an
+> L14: This MCP server enables IDEs and other Model Context clients to assist with:
+> L240: The Vuetify MCP server provides a comprehensive set of tools to enhance your development experience. These tools a
 
 ## 星数曲线
 
@@ -54,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-10-23 · 置信度 high · 依据 README sha `89daca8c6051` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-30 · 置信度 high · 依据 README sha `785ed66dba02` · [字段定义](../../DATASET.md)*

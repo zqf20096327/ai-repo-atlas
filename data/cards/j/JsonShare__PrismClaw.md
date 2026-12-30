@@ -2,9 +2,9 @@
 
 ⭐ 103 · Python · MIT · 推送 2026-12-28 · [GitHub](https://github.com/JsonShare/PrismClaw) · [官网](https://jsonshare.github.io/PrismClaw/) · 组织维护 · 中文 README
 
-**面向医疗/法律等机构私有化部署的多 Agent 办公平台**
+**自托管多用户企业 AI Agent 工作台，任务产出可直接交付的文档文件**
 
-基于 B/S 架构的私有化部署 AI Agent 平台：系统运行在机构内网服务器，员工通过浏览器使用，无需装客户端。内置医疗与法律两个工作台（病历翻译、病历整理、文书起草、合同审查、法规检索）及通用助手，任务以可交付文件（Word/PDF/HTML 等）结束。提供 39 个专家包、12 个文件类技能、四级记忆、定时任务与多用户隔离；含敏感信息检查、审批拦截、审计回滚与一键熔断等机制。部署与架构细节另见技术文档。
+开源自托管的多用户 AI Agent 工作台，内置医疗与法律两套领域工作台：39 个专家包（33 专家+6 团队）、文件产出技能（Word/Excel/PPT/PDF）、四层记忆、定时任务、MCP 外部工具接入与多用户隔离。任务在组织自有服务器运行，交付为 Word/PDF/Excel 文件；安全机制包括沙箱隔离、敏感信息拦截、工具白名单、文件快照回滚。提供 Docker Compose 单节点部署与多 worker 高可用形态，当前为 beta。
 
 ## 筛选速览
 
@@ -12,35 +12,34 @@
 |---|---|---|
 | AI 角色 | `ai-native` | 本体是模型或模型工具 |
 | 许可风险 | `permissive` | MIT |
-| 部署形态 | `None` |  |
+| 部署形态 | `self-host` | docker 或自建部署 |
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |
 | 安装摩擦 | `low` | 无编译、无系统依赖或容器化 |
-| 成熟度 | — | 结构信号不足 |
+| 成熟度 | `idea` | |
 
 ## 能力要点
 
-- 私有化部署、B/S 架构，支持完全断网运行与敏感信息外出检查
-- 内置 39 个专家包（18 医疗 + 21 法律）与 12 个文件产出类技能
-- 任务产出可签署归档的文件，修改留痕可一键回滚
-- 多用户隔离、定时任务、四级记忆与外部工具集中管控
+- 39 个内置专家包，医疗 18 个、法律 21 个，按目录计数
+- 任务交付为 Word/PDF/Excel 等可直接使用的文件，含合同审查批注 PDF 与修订版 Word
+- 沙箱隔离、出站敏感信息拦截、工具地址白名单、文件修改前快照一键回滚
+- 内置超 120 万文件的法律知识库搜索服务（约 8.7 GB 语料随部署附带）
 
 ## 适用场景
 
-- 医院内做病历中英翻译与出院/检验报告整理
-- 律所起草 25 类诉讼文书与合同审查
-- 在纯内网环境运行 AI 助手并留存审计日志
-- 按自有业务场景装配定制工作台
+- 医院/律所内网部署 AI 工作台，数据不出域
+- 合同审查与法律文书起草，产出带风险分级与批注的文件
+- 病历资料整合为中英双语译文与全景结构化记录
 
 ## 场景标签
 
-`Agent 框架` `多智能体` `AI 助手` · 领域:Agent 开发
+`多智能体` `AI 助手` · 领域:Agent 开发
 
 ## 证据(README 行号)
 
-> L12: PrismClaw is an **AI Agent platform for private, in-house deployment**, built on a B/S architecture: the whole syst
-> L17: It is built for every organization where "data cannot leave the premises, yet AI must do real work" — hospitals, la
-> L46: |Task execution|The AI works through a complete "take the job — do the job — hand over the job" flow. Complex tasks
+> L5: **PrismClaw is an open-source, self-hosted, multi-user AI Agent workbench with built-in medical and legal AI experts
+> L37: |Expert system|39 built-in expert packs: 33 experts + 6 teams (counted from directories under `backend/.prismclaw/e
+> L43: |Integration|Web conversations survive disconnects, refreshes, and device switches; the backend exposes an OpenAI-c
 
 ## 星数曲线
 
@@ -56,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-21 · 置信度 high · 依据 README sha `0104f98cccc8` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-30 · 置信度 high · 依据 README sha `d39fd34f6c91` · [字段定义](../../DATASET.md)*

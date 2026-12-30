@@ -1,10 +1,10 @@
 # XHToken/spark-ace-harness
 
-⭐ 228 · JavaScript · Apache-2.0 · 推送 2026-12-28 · [GitHub](https://github.com/XHToken/spark-ace-harness) · 个人维护 · 中文 README
+⭐ 228 · JavaScript · Apache-2.0 · 推送 2026-12-28 · [GitHub](https://github.com/XHToken/spark-ace-harness) · 组织维护 · 中文 README
 
-**面向 1.7B 本地模型的边缘端 agent 运行时与办公基准**
+**面向 1.7B 本地模型的端侧 Agent 运行时：离线执行办公任务**
 
-针对本地小模型的 on-device agent 运行时：通过行为硬约束（流式重复守卫、预算强推）、注意力管理（技能路由、任务状态卡）、声明式结构化技能（确定性脚本处理计算与排版）、磁盘交付门（文件落盘校验与缺陷返工）四层机制运行本地 agent，覆盖表格计算、Word 报告、文件操作等办公任务。配套 Spark-ACE OfficeBench V1.1 20 任务基准与本地文本脱敏模块。支持任意 GGUF 模型或 OpenAI 兼容端点，原生 MCP 与 Agent Skills，Apache-2.0。
+SparkACEHarness 是一个零编译的本地 agent 运行时，面向 1.7B 级小模型，围绕五大机制组织：行为边界硬控制（预算强制、流式重复拦截）、注意力管理（任务状态卡、技能路由）、声明式结构化技能（模型表达意图、确定性代码处理计算与排版）、基于磁盘的交付校验（检查生成文件、缺陷检测、定向返工），以及本地推理加速。云侧编译工作流为确定性 Skills，端侧离线重复执行；越界任务经本地脱敏模型把关后交云。附带 Spark-ACE OfficeBench V1.1 基准（20 任务、磁盘校验）。运行时目标为 macOS ARM64 与 Windows x64，Linux 未发布运行时清单。
 
 ## 筛选速览
 
@@ -16,31 +16,31 @@
 | 模型依赖 | local-ok | 支持本地模型 |
 | 硬件要求 | — | 无带数字的原话,不猜 |
 | 安装摩擦 | `low` | 无编译、无系统依赖或容器化 |
-| 成熟度 | `idea` | |
+| 成熟度 | — | 结构信号不足 |
 
 ## 能力要点
 
-- 磁盘交付门：检查生成文件而非采信模型自报，缺陷自动返工
-- 云端编译 Skills、边缘离线执行：确定性脚本承担计算与排版
-- 本地脱敏门：1.7B 权重+LoRA 的字符级实体脱敏
-- 支持任意本地 GGUF 或 OpenAI 兼容端点，原生 MCP
+- 1.7B 全本地模型 + 端侧 harness，100% 离线端到端执行 OfficeBench 20 任务
+- 云侧编译 Skills 为确定性脚本，端侧离线零边际成本重复执行
+- 同基座本地脱敏门控：1.7B 权重 + LoRA + 字符跨度头，1.35s 中位时延（iGPU）
+- 支持任意本地 GGUF 或 OpenAI 兼容端点，原生 MCP 与 Agent Skills
 
 ## 适用场景
 
-- 在 16GB 笔记本上离线运行办公自动化 agent
-- 敏感文件不出设备地批量处理文档/表格/幻灯片
-- 可复现地评测小模型与 agent harness 的办公任务能力
-- 云端验证过的流程固化为 Skills 离线重复执行
+- 在 16GB 笔记本上离线运行办公 agent：文档综合、表格计算、幻灯片审阅
+- 将云端验证过的业务工作流固化为 Skills 定期批量离线执行
+- 上云前用本地脱敏模型清除敏感实体后再协同
+- 以磁盘校验基准对比小模型与 harness 的可复现表现
 
 ## 场景标签
 
-`模型评测` `Agent 框架` · 领域:Agent 开发
+`工作流自动化` `模型评测` `推理引擎` · 领域:效率与自动化
 
 ## 证据(README 行号)
 
-> L5:  Edge Models Need Edge-Native Agent Harnesses · High-Floor, Low-Burden Runtime for 1.7B Local Models
 > L81:  A reusable on-device harness reference—ships with Spark-X2.6-1.7B and works with any local GGUF or OpenAI-compatib
-> L156: First launch automatically fetches the prebuilt inference runtime and opens the local web UI. Download or import a
+> L5:  Edge Models Need Edge-Native Agent Harnesses · High-Floor, Low-Burden Runtime for 1.7B Local Models
+> L69:  Compile and verify complex workflows once in the cloud into Skills with deterministic scripts, then run recurring 
 
 ## 星数曲线
 
@@ -56,4 +56,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-23 · 置信度 mid · 依据 README sha `d0791cf2ffe3` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-30 · 置信度 mid · 依据 README sha `ff28c428a8e9` · [字段定义](../../DATASET.md)*

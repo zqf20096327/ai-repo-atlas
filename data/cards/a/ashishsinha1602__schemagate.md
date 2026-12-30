@@ -2,9 +2,9 @@
 
 ⭐ 130 · Python · Apache-2.0 · 推送 2026-12-29 · [GitHub](https://github.com/ashishsinha1602/schemagate) · [官网](https://ashishsinha1602.github.io/schemagate/) · 个人维护
 
-**Text-to-SQL 的 schema 选择与访问控制库：仅向 LLM 发送调用者有权读取的表**
+**给 Text-to-SQL 做按权限裁剪 schema 的库：模型只看到可读表**
 
-面向 SQL agent 的 schema 选择层：按调用者的授权过滤表清单，使受限表不出现在提示中而非被排低；使用 BM25 加离线哈希嵌入器在本地选择表，默认路径无需模型调用与 API key。支持 Postgres、Oracle、MySQL、SQL Server、SQLite，提供 Python 库、CLI、MCP server、本地 studio 页面，并可接入 LangChain、LlamaIndex、Pydantic AI 等。可选 AI 模型辅助选择，单次安装包含全部驱动与编译的表补全组件。pip 安装，唯一依赖 SQLAlchemy。
+面向把 LLM 接到数据库上的开发者：在选择阶段先按调用者的 grants 过滤表目录，被禁表直接不进入 prompt，而非靠 RLS 事后拦行；同时压缩 schema token（自报 50+ 表库中位减少 91.1%）。选择器默认离线（BM25+哈希嵌入器），可选接入自有模型加表；随 pip 包附 MCP server、多数据库驱动与本地编译组件。支持 Postgres/Oracle/MySQL/SQL Server/SQLite，集成 LangChain、LlamaIndex、MCP 等。附 hosted 版 schemagate.app（7 天试用）与付费 pilot 服务。
 
 ## 筛选速览
 
@@ -20,17 +20,16 @@
 
 ## 能力要点
 
-- 按调用者身份先过滤表：受限表不进入提示
-- 选择器本身不调用模型：BM25 + 离线哈希嵌入器，毫秒级
-- CLI demo 无需数据库与 key 即可运行（内置 42 表 schema）
-- pip install 同时包含 MCP server、多数据库驱动与本地编译选择补全组件
+- 按调用者身份过滤 schema，受限表不进入 prompt
+- 默认离线选择器（BM25+哈希嵌入器），无需 API key
+- 附带 MCP server、studio 页面与浏览器演示（1,789 用例与 Python 版对齐）
+- 一条 pip 命令包含 MCP server 与四大数据库驱动
 
 ## 适用场景
 
-- 给企业数据仓库上的 SQL agent 加权限感知的 schema 裁剪
-- 大 schema 下减少每次提问的提示 token 开销
-- 避免 RLS 静默过滤导致的『无记录』误导性回答
-- 在 VS Code/Copilot 中通过 MCP 连接数据库做权限受控问答
+- 给企业数据仓库上的 SQL agent 加按角色的表级权限控制
+- 大库上压缩 text-to-SQL 的 prompt token 成本
+- 在 VS Code/Claude Code 里通过 MCP 对数据库做受限自然语言问答
 
 ## 场景标签
 
@@ -38,7 +37,6 @@
 
 ## 证据(README 行号)
 
-> L3: # schemagate — fewer tokens for text-to-SQL, and only the tables the caller may read
 > L20: Most text-to-SQL prompts carry the whole schema, and on a big database that is most of the prompt, on every questio
 > L214: tables everywhere: Python, the CLI, MCP, Studio, LangChain, LangGraph, LlamaIndex and Pydantic AI. OpenAI, Anthrop
 
@@ -56,4 +54,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-27 · 置信度 mid · 依据 README sha `37dddf2feae7` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-30 · 置信度 mid · 依据 README sha `4165b09c662a` · [字段定义](../../DATASET.md)*

@@ -2,9 +2,9 @@
 
 ⭐ 213 · Python · MIT · 推送 2026-12-29 · [GitHub](https://github.com/john-rocky/CoreML-LLM) · [官网](https://john-rocky.github.io/) · 个人维护
 
-**在 Apple 神经引擎上本地运行 LLM 的 Swift 包**
+**在 Apple 设备 ANE 上运行 LLM 的 Swift 包**
 
-面向 iOS 18+/macOS 15+ 的 Swift Package，通过 Core ML 在 Apple Neural Engine（ANE）上运行 Gemma 4、Qwen3.5、Qwen3-VL、LFM2.5 等模型，支持文本、多模态、流式输出、多轮对话、函数调用（FunctionGemma）与句向量（EmbeddingGemma）；首次调用从 HuggingFace 路径下载模型并复用本地包。README 给出持续解码对比数据（ANE 相比 GPU 运行时保留更多吞吐），并提供模型转换流程文档与 Python 转换环境要求。App Store 提供 Models Zoo 预构建应用，也可从 Xcode 工程构建。
+面向 iOS/macOS 开发者的 Swift Package，通过 Core ML 将 Gemma、Qwen3.5、Qwen3-VL、LFM2.5 等模型运行在 Apple Neural Engine 上，提供文本生成、流式输出、多轮对话、图像/视频/音频输入、函数调用（FunctionGemma）与句向量（EmbeddingGemma）API。模型按注册 id 或 HuggingFace 路径在首次调用时下载。推理需 iOS 18+/macOS 15+；自定义模型转换需 Python 3.10–3.12 与 coremltools 8+。代码 MIT 许可，模型权重沿用原许可。
 
 ## 筛选速览
 
@@ -20,26 +20,25 @@
 
 ## 能力要点
 
-- ANE-first 推理，计算单元默认 .cpuAndNeuralEngine
-- 支持 13 个已转换模型，含多模态、函数调用与嵌入模型
-- 后台 URLSession 下载，支持暂停/恢复
-- 提供自有模型转换流程（coremltools 8+、PyTorch 2.2+）
+- Swift Package 一行代码加载并生成，支持注册模型 id 或 HuggingFace 路径
+- ANE 优先的计算单元配置，GPU 留给应用其余部分
+- 附 12 个模型的 iPhone 17 Pro 解码速度与模型体积对照表
+- 提供自有模型转换流程与后台断点续传下载器 ModelDownloader
 
 ## 适用场景
 
-- 在 iPhone 应用中本地运行 LLM 聊天而不占用 GPU
-- 在 iOS/macOS 应用中做设备端函数调用与 RAG 嵌入
-- 将自有 HuggingFace 模型转换为 Core ML 并在 ANE 上部署
+- 在 iPhone 应用里离线运行文本/多模态对话模型
+- 为输入法或听写类应用加载设备端语音识别与嵌入模型
+- 构建需要函数调用与 RAG 检索的设备端 Agent
 
 ## 场景标签
 
-`推理引擎` · 领域:训练与推理
+`推理引擎` `多模态` `语音识别` · 领域:感知与多模态
 
 ## 证据(README 行号)
 
-> L5: Where MLX Swift is the right call when you want maximum GPU throughput, CoreML-LLM is what you use when the LLM shou
-> L27: let llm = try await CoreMLLLM.load(repo: "lfm2.5-350m")
-> L104: Set your development team → build to an iOS 18+ device → **Get Model** → download → chat. Compute units default to
+> L3: **On-device LLMs on the Apple Neural Engine.** Run Gemma 4, Qwen3.5, Qwen3-VL, FunctionGemma, EmbeddingGemma, and Li
+> L23: .package(url: "https://github.com/john-rocky/CoreML-LLM", from: "1.9.0")
 
 ## 星数曲线
 
@@ -55,4 +54,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-10-22 · 置信度 mid · 依据 README sha `e6f9c5a2ad6c` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-30 · 置信度 mid · 依据 README sha `a0bfef61653d` · [字段定义](../../DATASET.md)*

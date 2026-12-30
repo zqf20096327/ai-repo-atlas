@@ -2,9 +2,9 @@
 
 ⭐ 154 · Python · MIT · 推送 2026-12-29 · [GitHub](https://github.com/RaguTeam/RAGU) · [官网](https://raguteam.github.io/web) · 组织维护 · 中文 README
 
-**模块化 GraphRAG 框架：从文本构建知识图谱并多策略检索问答**
+**模块化 GraphRAG 框架：把文本转成知识图谱并查询**
 
-面向开发者的 Python GraphRAG 框架：将原始文本抽取为 NEREL 本体类型化的实体与关系（29 实体/49 关系类型），经 Leiden 社区检测聚合成知识图谱，并提供本地邻域、全局社区摘要、朴素向量 RAG、混合引擎四种检索策略及查询规划包装器（复杂问题分解为子查询逐级传递）。抽取管线含单步 LLM、两阶段 LLM 与基于 Qwen-3-0.6B 微调的 RAGU-lm（面向俄语）。全程异步，支持批量嵌入、限速重试缓存客户端与流式输出。提供 PyPI 安装与源码安装两种途径，附带俄英文档与论文引用。
+RAGU 是一个从原始文本构建知识图谱并在其上回答问题的 Python 框架。文本经 LLM 抽取为 NEREL 本体（29 实体、49 关系类型）定义的实体与关系，再用 Leiden 算法聚类社区；检索提供局部图邻域、全局社区摘要、朴素向量 RAG、混合引擎四种策略，外加查询规划包装器将复杂问题分解为子查询。异步批处理嵌入与限流客户端贯穿全程，可在笔记本与服务器间迁移；支持 HTTP 服务部署、Prompt 覆盖与 few-shot 抽取。
 
 ## 筛选速览
 
@@ -20,27 +20,27 @@
 
 ## 能力要点
 
-- 四种检索策略（local/global/naive/mixed）+ 查询规划包装器
-- NEREL 本体类型化抽取（29 实体、49 关系类型）+ Leiden 社区聚类
-- 三种抽取管线：单步 LLM、两阶段 LLM、RAGU-lm（Qwen-3-0.6B 微调）
-- 异步设计：批量嵌入/向量查询、限速重试缓存客户端
+- 四种检索策略（局部/全局/朴素向量/混合）加查询规划包装器
+- NEREL 本体类型化抽取与 Leiden 社区检测，支持主题性问题
+- 单步与两-stage LLM 抽取管线，支持 few-shot 与自定义 Prompt
+- 限流、重试、缓存的异步客户端，Settings 可序列化持久化
 
 ## 适用场景
 
-- 把文档语料构建成知识图谱后做图谱增强问答
-- 对整个语料做宽泛主题性提问（全局社区摘要检索）
-- 俄语文本的知识图谱抽取与问答（RAGU-lm 路径）
-- 对比不同检索策略在同一语料上的效果
+- 把文档语料构建成知识图谱并做图检索问答
+- 对宽泛的语料级主题问题做全局社区摘要式回答
+- 以 HTTP 服务形式对外提供预构建图谱的问答接口
+- 需要自定义抽取类型或 Prompt 的 RAG 流水线开发
 
 ## 场景标签
 
-`知识图谱` `RAG` · 领域:知识与检索
+`RAG` `知识图谱` · 领域:知识与检索
 
 ## 证据(README 行号)
 
-> L17: RAGU builds a knowledge graph from raw text and answers questions over it. It is
-> L21: - **Retrieval that fits the question.** Local graph neighborhoods, global
-> L89: RAGU ships four retrieval strategies plus a query-planning wrapper. Each engine
+> L16: RAGU builds a knowledge graph from raw text and answers questions over it. It is
+> L99: RAGU ships four retrieval strategies plus a query-planning wrapper. Each engine
+> L307:       title={RAGU: A Multi-Step GraphRAG Engine with a Compact Domain-Adapted LLM},
 
 ## 星数曲线
 
@@ -56,4 +56,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-10-22 · 置信度 high · 依据 README sha `257c62f89e68` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-30 · 置信度 high · 依据 README sha `7cd24db1cb11` · [字段定义](../../DATASET.md)*

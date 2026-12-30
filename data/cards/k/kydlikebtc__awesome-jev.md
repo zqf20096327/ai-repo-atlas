@@ -2,9 +2,9 @@
 
 ⭐ 82 · Python · NOASSERTION · 推送 2026-12-29 · [GitHub](https://github.com/kydlikebtc/awesome-jev) · [官网](https://kydlikebtc.github.io/awesome-jev/) · 个人维护 · 中文 README
 
-**基于 Jev 决策模型的产品的发布看板与公开示例目录**
+**Jev 决策模型产品发布榜与公开用例目录**
 
-本仓库由两部分组成：每周发布看板（制作者提交基于 Jev 构建的产品、社区投票排名）和 Jev Decision Atlas 目录（按决策模式组织可找到的公开 Jev 使用示例）。每条记录包含来源引用、调用点核验记录（区分人读与模型读）、日期化链接检查；README 明确声明计数描述的是已保存记录，不代表当前链接可用性或运行时/性能测试通过，且非 TypeSafe AI 官方、不构成推荐。另提供徽章、JSON 数据与 MCP 工具。
+围绕 TypeSafe AI 的 Jev 决策模型维护的发布板与索引：产品方按周提交基于 Jev 构建的项目，社区在 Discussions 投票排名；目录按决策模式组织公开用例，每行记录来源、call-site 引文与核查状态（人工/模型读取），并提供 JSON 数据与 MCP 服务器工具供 agent 读取。声明与 TypeSafe AI 无隶属，排名是票数计数而非运行时或性能背书。
 
 ## 筛选速览
 
@@ -20,16 +20,16 @@
 
 ## 能力要点
 
-- 1,700 个产品的目录，1,864 条调用点引用记录，按决策模式组织
-- 每周发布看板：周四截止提交、周一至周日投票、次周一出结果
-- 记录区分人工核验与模型核验的调用点，投票与证据不相加
-- 提供 JSON 数据、MCP 服务器的 launch_board/top_launches 工具
+- 每周发布板：周四前提交、周一投票、次周一出排名
+- 记录每条目的来源与 call-site 引文，区分人工读取与模型读取
+- 按决策模式组织的 Jev 公开用例目录（Jev Decision Atlas）
+- 提供 JSON 数据接口与 MCP 服务器的 launch_board/top_launches 工具
 
 ## 适用场景
 
-- 查找按决策模式分类的 Jev 公开使用示例
-- 提交自己基于 Jev 构建的产品参与每周发布
-- 查看每周基于 Jev 的产品排名与投票结果
+- 发布我基于 Jev 构建的产品并参与每周投票
+- 按决策模式查找 Jev 的公开用例与参考实现
+- 通过 badge 在自己的 README 展示发布状态
 
 ## 场景标签
 
@@ -37,8 +37,8 @@
 
 ## 证据(README 行号)
 
+> L3:  awesome-jev — Jev Launches: 1,724 products built on Jev by 1,516 makers, with 1,894 call-site citation records. Cou
 > L156: - **This repo** is a launch board over a catalogue. The board above: products built on Jev, launched by their make
-> L3:  awesome-jev — Jev Launches: 1,700 products built on Jev by 1,496 makers, with 1,864 call-site citation records. Cou
 > L160: > Not the product, not an SDK, not affiliated with TypeSafe AI, and not a recommendation. Inclusion is a source re
 
 ## 星数曲线
@@ -55,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-28 · 置信度 high · 依据 README sha `8dab53a4915c` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-30 · 置信度 high · 依据 README sha `8e941d11d155` · [字段定义](../../DATASET.md)*

@@ -2,9 +2,9 @@
 
 ⭐ 158 · JavaScript · MIT · 推送 2026-12-29 · [GitHub](https://github.com/gaopengbin/cesium-mcp) · [官网](https://gaopengbin.github.io/cesium-mcp/) · 个人维护 · 中文 README
 
-**让 AI 通过 MCP/WebMCP/函数调用控制 CesiumJS 三维地图的运行时**
+**让 AI agent 通过 MCP/函数调用控制 CesiumJS 三维地图的运行时**
 
-由 bridge（命令执行核心，60+ 命令）加多个协议适配器组成：浏览器内 Agent、WebMCP 页面级工具、自有 Web 应用 function calling 嵌入、以及供 Claude Desktop/Cursor/Dify 调用的 MCP 运行时（stdio+HTTP）。命令按 12 个工具集组织（视角/实体/图层/热力图/3D Tiles 等），支持中英文工具描述与动态工具集激活；另有面向编码助手的 CesiumJS API 知识库包。运行时通过 npm 提供，浏览器路径无需后端。
+以 cesium-mcp-bridge 为协议无关的 CesiumJS 命令执行核心（60+ 命令），通过四种集成路径暴露给 AI 驱动：浏览器内 agent、WebMCP 页面本地工具、Web 应用内 function calling、MCP runtime（stdio/HTTP）。工具按 14 个 toolset 组织（88 个命令工具），覆盖视角控制、实体/图层操作、BIM 查询、热力图等；支持环境变量切换语言与 toolset。普通 MCP 用户只需 npx 运行 runtime 包即可连接 Claude Desktop、Cursor、Dify 等宿主。
 
 ## 筛选速览
 
@@ -20,27 +20,27 @@
 
 ## 能力要点
 
-- 协议无关的 bridge 执行核心提供 60+ 条 Cesium 命令
-- 四条集成路径：浏览器 Agent、WebMCP、function calling、MCP 运行时
-- 62 个工具按 12 个工具集组织，支持 CESIUM_LOCALE=zh-CN 中文描述
-- 通过官方 MCP server-stateless 一致性场景（28/28）
+- 协议无关 bridge 核心，四种集成路径复用同一命令层
+- 88 个命令工具、14 个 toolset，支持运行时动态激活
+- WebMCP 模式经 document.modelContext 暴露 87 个浏览器安全命令，零后端
+- MCP runtime 支持 stdio/HTTP 双传输，通过官方 server-stateless 一致性场景 28/28
 
 ## 适用场景
 
-- 在 Claude Desktop/Cursor/Dify 中通过对话操作三维地球场景
-- 给自己的 Web 应用嵌入 AI 地图助手（function calling）
-- 让浏览器内 Agent 发现并调用页面级 Cesium 工具
-- 用托管 Demo 无安装快速试玩 AI 控图
+- 在 Claude Desktop / Cursor / Dify 中对话式操作三维地图场景
+- 在自有 Web 应用中嵌入 AI 助手控制 CesiumJS Viewer
+- 让浏览器内 agent 直接发现并调用页面本地地图工具
+- 为编码助手提供 CesiumJS API 知识库
 
 ## 场景标签
 
-`AI 助手` `浏览器自动化` · 领域:效率与自动化
+`浏览器自动化` `编码 Agent` · 领域:效率与自动化
 
 ## 证据(README 行号)
 
-> L12:  A protocol-agnostic Cesium AI control runtime for MCP, WebMCP, function calling, and browser agents
 > L14:  cesium-mcp-bridge is the protocol-agnostic Cesium command executor. Separate adapters expose it to browser-only ag
-> L16:  Four integration paths: Browser Agent (simplest, zero backend) · WebMCP (page-local browser tools) · function call
+> L97: The bridge remains the execution core, while contracts and protocol adapters stay separate. Pick whichever driver m
+> L166: ### Path 3 — Use from Claude Desktop / Cursor / Dify (MCP)
 
 ## 星数曲线
 
@@ -56,4 +56,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-20 · 置信度 high · 依据 README sha `fc8fe4c85a69` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-30 · 置信度 high · 依据 README sha `e207bcf8459a` · [字段定义](../../DATASET.md)*

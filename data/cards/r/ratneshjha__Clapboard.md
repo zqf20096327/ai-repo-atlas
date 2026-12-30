@@ -2,9 +2,9 @@
 
 ⭐ 83 · Python · MIT · 推送 2026-12-29 · [GitHub](https://github.com/ratneshjha/Clapboard) · 个人维护
 
-**把故事生成分镜、静帧与 AI 视频片段的本地工具**
+**把故事文本转成分镜、剧照与 AI 视频片段的本地应用**
 
-以 Flask 桌面应用形式运行于本机浏览器：读取用户故事，规划场景节拍与对白（默认印地语），用角色/地点照片保持人物一致性，调用 Qwen-Image、Ideogram 生成静帧，经 ComfyUI 或 fal.ai 的 MiniMax H3 工作流生成视频片段并拼接成片。生成完成度检查、风险评分、字幕 .srt 与 DaVinci Resolve 导出。写作者（LLM）支持 Ollama 离线或云端 API；图像/视频需 ComfyUI 本地运行或付费云服务，作者仅在 Windows 上测试过。
+基于 Flask 的本地 Web 应用（浏览器打开）：读取用户故事，用 LLM 拆分为场景节拍并写对白（默认印地语），调用 Qwen-Image/P-H3/Ideogram 生成剧照，通过 ComfyUI 本地工作流或 fal.ai 云端生成 MiniMax H3 视频片段，最后拼接为完整影片。提供角色照片与服装计划保持人物一致、180 度轴线规则、连续性检查、语音样本配音、SRT 字幕及导出 EDL 给 DaVinci Resolve。Windows 提供安装包与便携 zip，Mac/Linux 从源码运行；写作者模型可完全离线（Ollama），云端方案不需强力显卡。
 
 ## 筛选速览
 
@@ -20,16 +20,16 @@
 
 ## 能力要点
 
-- 故事→节拍→对白→静帧→片段→成片的流水线，含 story bible 与场景线程机制
-- 写作者可选 Ollama（离线）、llama.cpp/LM Studio 或 OpenAI 兼容 API
-- 角色照片与服装计划保持人物与衣着跨场景一致
-- 导出 EDL 与镜头清单供 DaVinci Resolve 剪辑
+- 故事→节拍→对白→剧照→视频片段→成片的完整流水线
+- 写作者模型支持 Ollama/llama.cpp/LM Studio 离线运行，或 Gemini/NVIDIA/OpenAI 兼容 API
+- 角色照片多年龄段管理、服装计划与线程机制保持跨场景一致
+- 云渲染设置中带消费上限，渲染前可用小尺寸草稿与风险分数预览
 
 ## 适用场景
 
-- 把自己写的故事生成分镜和 AI 视频短片
-- 无强力显卡时用云服务按条付费渲染片段
-- 为剪辑软件导出片段、EDL 和字幕
+- 把自己的故事在本地转成带对白与配乐计划的短片
+- 无强力显卡时用 fal.ai/Ideogram 云服务渲染片段与剧照
+- 导出片段、EDL 和镜头清单交给 DaVinci Resolve 剪辑
 
 ## 场景标签
 
@@ -39,7 +39,6 @@
 
 > L5: Your story -> beats -> dialogue -> stills -> MiniMax H3 clips (ComfyUI or fal.ai) -> one finished film.
 > L21: Clapboard itself is a small app that runs on your computer and opens in your browser. The writer can be Ollama (off
-> L14: - **Makes the video clips** with a MiniMax H3 workflow in ComfyUI or on fal.ai (an LTX 2.5 workflow is optional), t
 
 ## 星数曲线
 
@@ -55,4 +54,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-27 · 置信度 mid · 依据 README sha `6b515b295a1e` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-30 · 置信度 high · 依据 README sha `2254b362caaf` · [字段定义](../../DATASET.md)*

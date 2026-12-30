@@ -2,9 +2,9 @@
 
 ⭐ 171 · Shell · CC0-1.0 · 推送 2026-12-28 · [GitHub](https://github.com/JosephHampton/awesome-gemini-cli-subagents) · [官网](https://josephhampton.github.io/awesome-gemini-cli-subagents/) · 个人维护
 
-**为 Gemini CLI / Antigravity CLI 提供的 81 个子代理清单库**
+**为 Gemini CLI/Antigravity CLI 提供子代理预设清单**
 
-策展的开源子代理库：每个子代理是单个 Markdown 文件，含系统提示词、工具范围与守则，覆盖代码审查、安全审计、测试、DevOps、数据/AI 与 17 种语言框架专家等类别。每个文件同时提供 Gemini CLI 与 Antigravity CLI 两种格式，改动经 CI 自动校验；通过 curl 一行脚本或 git clone 安装到用户级/项目级目录，由主代理委派或以 @名称直接调用。许可证为 CC0-1.0。
+面向 Gemini CLI 与 Antigravity CLI 子代理机制的策展仓库：收录百余个 Markdown 格式的子代理定义，每个包含系统提示、工具范围与输出规范，覆盖代码审查、安全审计、测试、DevOps、数据/AI 与 19 种语言专家等类别。每个子代理同时提供两种 CLI 格式并在变更时自动验证。通过 curl 脚本或 git clone 安装到用户级或项目级目录，主代理将工作委派给对应专家子代理。注意标题处数量表述不一致（81 与 104）。
 
 ## 筛选速览
 
@@ -20,25 +20,26 @@
 
 ## 能力要点
 
-- 81 个子代理按核心开发、语言、DevOps、安全、数据/AI 等 8 类组织
-- 每个子代理同时提供 Gemini CLI 与 Antigravity CLI 两种格式并经 CI 校验
-- 工具范围隔离：审查类代理无文件写入工具，仅报告问题
-- curl 一行安装脚本与 agy plugin 安装方式
+- 每个子代理为单一 Markdown 文件，含系统提示、工具范围与守则
+- 同时提供 Gemini CLI 与 Antigravity CLI 两种格式并经 CI 验证
+- 工具范围隔离：审查/审计类子代理无文件写入权限
+- 一条 curl 命令安装，支持用户级与项目级两种路径
 
 ## 适用场景
 
-- 给 Gemini CLI 项目按需装一组代码审查/安全审计子代理
-- 从 Gemini CLI 迁移到 Antigravity 时转换代理配置格式
-- 按 Recipes 组合多个子代理完成安全预检或重构流程
+- 让主代理把代码审查、安全审计委派给专职子代理
+- 按语言/框架挑选专家子代理辅助日常开发
+- 为团队统一配置一套子代理提示词库
 
 ## 场景标签
 
-`精选清单` `编码 Agent` `代码审查` `网络安全` · 领域:编码与开发
+`精选清单` `编码 Agent` `多智能体` `提示工程` · 领域:Agent 开发
 
 ## 证据(README 行号)
 
 > L19: Gemini CLI and Antigravity CLI both support **subagents**: specialist AI coding assistants the main agent delegates
 > L21: This repo is a curated, open-source library of production-ready subagents. Every agent is a single Markdown file wi
+> L62: ## 📚 The collection
 
 ## 星数曲线
 
@@ -54,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-11-28 · 置信度 mid · 依据 README sha `18b818110bf3` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-30 · 置信度 mid · 依据 README sha `3d44d215e649` · [字段定义](../../DATASET.md)*

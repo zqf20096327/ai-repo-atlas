@@ -2,9 +2,9 @@
 
 ⭐ 72 · Python · MIT · 推送 2026-12-28 · [GitHub](https://github.com/Chess-analysis-mcp/tintins-chess-analysis) · [官网](https://chess-analysis-mcp.github.io/tintins-chess-analysis/) · 个人维护
 
-**面向棋手：用 Stockfish+LLM 以通俗语言复盘讲解对局错误**
+**本地国际象棋复盘工具：引擎逐手讲解+可选 AI 教练**
 
-以 MCP 服务器与交互式网页棋盘两种形态运行的国际象棋复盘工具：本地 Stockfish 引擎完成整局审查，按 win%-drop 阈值列出错误、生成准确率报告与胜率曲线，并提供多 PV 箭头、威胁提示与自由探索棋盘。可选 AI 教练以引擎事实为上下文回答提问、讲解战术主题，默认经 Claude Code 接入，也可换用其他模型。可从 Lichess/Chess.com 按用户名拉取对局或粘贴 PGN。附带带 Glicko-2 评分的战术题训练器，并能把个人过往失误转成练习题。
+桌面应用（Mac zip 安装包，Windows/Linux 启动脚本），首次打开自动下载 Stockfish。对整局棋逐手生成自然语言点评，无需 AI 或联网；提供双方准确率报告、胜负曲线、互动棋盘与错题画像，并自动同步 Lichess/Chess.com 新对局。可选接入 AI 教练 Snowie：经 Claude Code/Codex CLI、Ollama/LM Studio 或 API key 回答走法问题；同一分析也可作为 MCP server 在 Claude Code 内调用。数据保留在本机。
 
 ## 筛选速览
 
@@ -12,7 +12,7 @@
 |---|---|---|
 | AI 角色 | `ai-native` | 本体是模型或模型工具 |
 | 许可风险 | `permissive` | MIT |
-| 部署形态 | `desktop` | 安装包/桌面程序 |
+| 部署形态 | `None` |  |
 | 模型依赖 | local-ok | 支持本地模型 |
 | 硬件要求 | — | 无带数字的原话,不猜 |
 | 安装摩擦 | `low` | 无编译、无系统依赖或容器化 |
@@ -20,17 +20,17 @@
 
 ## 能力要点
 
-- Stockfish 引擎审查 + 本地走法解释，AI 教练基于引擎事实作答以减少臆测
-- MCP 服务器与网页棋盘共享同一引擎进程，分析结果一致
-- 可从 Lichess/Chess.com 按用户名同步对局，支持任意 PGN
-- 战术题训练器：Glicko-2 评分、Storm 限时、个人失误转题
+- Stockfish 逐手自然语言讲解，无需 AI 或联网
+- 支持 Lichess/Chess.com 账号同步与 PGN 导入
+- AI 教练可接 Claude/ChatGPT 套餐、Ollama/LM Studio 或 API key
+- 同套分析可作为 MCP server 在 Claude Code 中使用
 
 ## 适用场景
 
-- 复盘自己在 Lichess/Chess.com 或 PGN 对局中的失误
-- 在 Claude Code 终端里用自然语言询问某步棋为何是错误
-- 做战术题训练并由 AI 讲解每题背后的战术模式
-- 查看一段时间内的对局统计与常见失误主题
+- 复盘自己 Lichess/Chess.com 的近期对局，找出反复出现的错误
+- 粘贴 PGN 让引擎逐手解释走法
+- 在 Claude Code 里直接下指令分析一局棋
+- 在 Lichess 题库上做带讲解的战术训练
 
 ## 场景标签
 
@@ -38,9 +38,8 @@
 
 ## 证据(README 行号)
 
-> L9: real **Stockfish** lines instead of guessed. Under the hood it reviews your game with the engine and
-> L26: > **AI coaching is optional.** The board, move notes, reports and personal puzzles work
-> L67: One Python process holds one Stockfish engine pool and one in-memory review session. The MCP server
+> L7: Stockfish reviews your whole chess game, and every move gets a note in plain words. Want to know more?
+> L47: - **Every move explained in words**, with no AI or internet needed
 
 ## 星数曲线
 
@@ -56,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-28 · 置信度 mid · 依据 README sha `0b698bb494da` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-30 · 置信度 high · 依据 README sha `4021efc83c04` · [字段定义](../../DATASET.md)*

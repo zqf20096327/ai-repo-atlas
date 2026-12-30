@@ -2,9 +2,9 @@
 
 ⭐ 196 · JavaScript · MIT · 推送 2026-12-29 · [GitHub](https://github.com/diandiancha/LittleAIBox) · [官网](https://littleaibox.com) · 个人维护 · 中文 README
 
-**无需注册的跨平台 AI 聊天应用：本地解析文档并调用模型对话**
+**无需注册的跨平台 AI 聊天应用：本地解析文档+流式富内容渲染**
 
-基于 Vite、Capacitor 与 Cloudflare 构建的跨平台 AI 聊天应用，面向受限地区用户、学生研究者、开发者与内容创作者。前端在浏览器内解析 PDF/Office 文档、渲染 Markdown/KaTeX/Mermaid/Vega 内容，服务层负责模型接入、检索、会话与密钥轮换熔断。支持双 API key 负载均衡、实时联网搜索、Semantic Scholar 学术检索与图像生成。本仓库仅发布前端快照，后端源码与支付等商业化部分未包含，需自行配置兼容服务。
+以 Vite、Capacitor 与 Cloudflare 构建的跨平台 AI 对话应用：浏览器端解析 PDF/DOCX/PPTX/XLSX 等文档，渲染 Markdown、KaTeX、Mermaid、Vega-Lite 与思维导图，支持联网搜索、学术检索（Semantic Scholar 接口）、图像生成、双 API Key 负载均衡与多语言界面（7 种语言）。仓库仅发布前端快照与部分核心机制；登录、云同步、搜索与模型回复依赖作者另行维护的服务端，其源码、支付与生产凭证不在仓库内。项目声明用于教学与研究目的。
 
 ## 筛选速览
 
@@ -16,30 +16,31 @@
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |
 | 安装摩擦 | `low` | 无编译、无系统依赖或容器化 |
-| 成熟度 | — | 结构信号不足 |
+| 成熟度 | `idea` | |
 
 ## 能力要点
 
-- 浏览器端解析 PDF/DOCX/PPTX/XLSX/CSV 等文档，本地处理内容后再发起模型请求
-- 双 API key 管理：智能负载均衡或备份回退模式，含密钥统计、重试与熔断（后端维护）
-- 搜索模式、研究模式（Semantic Scholar/OpenAlex 引用）与图像生成模式
-- Web/PWA/Capacitor 跨平台适配，7 种语言界面与 Canvas 工作台
+- 浏览器端解析 PDF/DOCX/PPTX/XLSX/XLS/CSV，本地解析与网络发送分离
+- 双 API Key 管理：混合模式（负载均衡）与单模式（备份回退）
+- Mermaid/Vega-Lite 图表渲染与 PNG/SVG 导出，Canvas 工作台支持 HTML/React/Vue 等卡片预览
+- Web/PWA 与 Capacitor 原生适配器，7 种语言界面
 
 ## 适用场景
 
-- 在浏览器中分析论文和文档并获得带引用的回答
-- 配置自己的 API key 进行私密对话，无需注册账号
-- 为受限网络环境配置服务中转以连接 Gemini
-- 导出含公式、图表、代码块的对话为 DOCX/PDF/PPTX/XLSX
+- 在浏览器中直接分析论文、演示文稿与文档
+- 通过联网搜索或学术模式获取带引用的最新信息
+- 向 Gemini 提问并获得公式、图表与代码高亮的流式回答
+- 导出聊天内容为 DOCX/PDF/PPTX/XLSX
 
 ## 场景标签
 
-`聊天机器人` `文档问答` `文档解析` `图像生成` · 领域:对话与助手
+`聊天机器人` `文档解析` `图像生成` · 领域:对话与助手
 
 ## 证据(README 行号)
 
 > L14: LittleAIBox combines browser-side document processing, AI request orchestration and streamed rich-content rendering
-> L60: > LittleAIBox is a full-stack, cross-platform AI chat application built with Vite, Capacitor and Cloudflare. Its fr
+> L58: > **Private, Global AI Chat & Integration Platform**
+> L153: - **Service-Backed Features**: Login, cloud sync, search and model replies require compatible services; a frontend
 
 ## 星数曲线
 
@@ -55,4 +56,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-11-26 · 置信度 high · 依据 README sha `9c8c823a3136` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-30 · 置信度 mid · 依据 README sha `188ac033554c` · [字段定义](../../DATASET.md)*

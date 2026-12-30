@@ -2,9 +2,9 @@
 
 ⭐ 81 · C# · MIT · 推送 2026-12-28 · [GitHub](https://github.com/youichi-uda/unity-mcp-pro-plugin) · [官网](https://unity-mcp.abyo.net/) · 个人维护
 
-**将 AI 助手接入 Unity 编辑器的 MCP 插件**
+**将 Claude/Cursor 等 AI 助手接入 Unity 编辑器的 MCP 插件**
 
-Unity 编辑器侧插件，通过 WebSocket 在本机 6605–6609 端口连接 Node.js MCP 服务器，使 Claude、Cursor、Windsurf、VS Code Copilot 等 MCP 客户端可操作 Unity 编辑器。提供 52 类 276 个工具（lite 模式 79 个），覆盖场景、GameObject、脚本、预制体、物理、光照、动画、材质、地形、UI、构建流水线、输入模拟、截图、测试、ECS、XR 等；场景编辑走 Unity Undo 系统，支持心跳、断线自动重连与域重载后保持连接。需配合外部 MCP 服务器使用（unity-mcp.abyo.net），要求 Unity 2021.3 LTS+ 与 Node.js 18+。
+Unity 编辑器端插件，通过 WebSocket 与 Node.js MCP 服务器通信，使 Claude、Cursor、Windsurf、VS Code Copilot 等 MCP 客户端可操作 Unity 编辑器：共 276 个工具、52 个类别（lite 模式 79 个），覆盖场景管理、GameObject、脚本、Prefab、物理、光照、动画、材质、地形、粒子、音频、UI、构建管线、输入模拟、截图、测试、ECS、XR 等。编辑操作走 Unity Undo 系统，写文件默认拒绝覆盖；连接层提供心跳、指数退避自动重连与多编辑器端口（6605–6609）。需 Unity 2021.3+ 与配套 MCP 服务器（Node.js 20+）。
 
 ## 筛选速览
 
@@ -20,20 +20,20 @@ Unity 编辑器侧插件，通过 WebSocket 在本机 6605–6609 端口连接 N
 
 ## 能力要点
 
-- 276 个工具覆盖 52 类编辑器操作，lite 模式提供 79 个
-- 场景编辑接入 Unity Undo 系统，文件写入需显式 overwrite 参数
-- WebSocket 连接支持心跳、指数退避自动重连与端口扫描
-- 支持多编辑器实例并行（UNITY_MCP_PORT 指定端口）
+- 276 个 MCP 工具、52 个类别（lite 模式 79 个）
+- 经 WebSocket 连接编辑器，支持心跳、自动重连与端口扫描
+- 场景编辑接入 Unity Undo 系统，文件写入需显式 overwrite
+- 内置编辑器窗口配置 MCP 服务器与 IDE 集成
 
 ## 适用场景
 
-- 让 Claude/Cursor 等 AI 助手直接操作 Unity 编辑器做场景搭建
-- 通过 AI 批量执行 GameObject、材质、光照等编辑器操作
-- 在 AI 辅助流程中调用构建流水线与测试工具
+- 让 AI 助手直接在 Unity 编辑器里建场景、改脚本、调材质
+- 多开 Unity 编辑器时按端口分别连接不同实例
+- 在 Cursor/Claude 等客户端中自动化 Unity 构建与测试流程
 
 ## 场景标签
 
-`编码 Agent` · 领域:编码与开发
+ · 领域:游戏开发/AI 助手接入
 
 ## 证据(README 行号)
 
@@ -55,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-28 · 置信度 mid · 依据 README sha `6a32c95ef572` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-30 · 置信度 mid · 依据 README sha `7c00e9c166fa` · [字段定义](../../DATASET.md)*

@@ -2,9 +2,9 @@
 
 ⭐ 684 · Python · Apache-2.0 · 推送 2026-12-29 · [GitHub](https://github.com/OnlyTerp/TerpPilot) · [官网](https://onlyterp.github.io/TerpPilot/) · 个人维护
 
-**面向 Windows 用户的开源语音助手，用语音操控本机应用**
+**Windows 开源语音助手：语音操控电脑应用并转交任务给 AI agent**
 
-TerpPilot 是面向 Windows 的开源语音助手：用户说出指令，它在后台操作已打开的应用与标签页、在屏幕上绘制图示、执行例程与提醒，并把任务转交给 Claude Code/Codex 等 agent。可接入 Claude/ChatGPT 订阅、API key 或本机模型服务器（Ollama/LM Studio/llama.cpp/vLLM）；本地语音加本机模型时输入不离开本机。高风险操作（发送/删除/购买）需用户确认。自称处于早期阶段，测试基于单台 PC。
+面向 Windows 的开源语音助手：语音下达指令后，回答问题、操作已打开应用中的真实按钮、在屏幕上绘图标注，并把任务转交给其他 AI agent，在后台运行不占用鼠标。运行模型可选 Claude/ChatGPT 订阅、API key 或本地模型服务器（Ollama/LM Studio/llama.cpp/vLLM）。发送、删除等操作前需用户确认。提供 Windows 一行脚本安装、ZIP 手动安装，Mac 与 Linux preview 另行分发。README 自述项目尚处早期。
 
 ## 筛选速览
 
@@ -12,7 +12,7 @@ TerpPilot 是面向 Windows 的开源语音助手：用户说出指令，它在�
 |---|---|---|
 | AI 角色 | `ai-native` | 本体是模型或模型工具 |
 | 许可风险 | `permissive` | Apache-2.0 |
-| 部署形态 | `None` |  |
+| 部署形态 | `desktop` | 安装包/桌面程序 |
 | 模型依赖 | local-ok | 支持本地模型 |
 | 硬件要求 | — | 无带数字的原话,不猜 |
 | 安装摩擦 | `low` | 无编译、无系统依赖或容器化 |
@@ -20,25 +20,25 @@ TerpPilot 是面向 Windows 的开源语音助手：用户说出指令，它在�
 
 ## 能力要点
 
-- 语音指令驱动后台操控真实应用按钮，不打断鼠标使用
-- 可配置云端（Claude/ChatGPT）或本地模型（Ollama/LM Studio/llama.cpp/vLLM）
-- 短指令无需 AI 模型即可即时执行
-- 通过 MCP 或命令行供自己的编码 agent 调用窗口操作
+- 语音操作真实 Windows 应用，发送/删除等操作先询问确认
+- 本地模型后端支持 Ollama、LM Studio、llama.cpp、vLLM
+- 短命令（翻页/调音量等）无需 AI 模型即时执行
+- 支持唤醒词免手启动与语音听写
 
 ## 适用场景
 
-- 语音操控 Windows 应用完成录入、表单填写等操作
-- 全本地配置下保持语音与窗口输入不出本机
-- 让编码 agent（Claude Code/Codex）代为设置并调用它
+- 语音向 ERP/表单类桌面应用录入订单等操作
+- 口述让 agent 并行处理比较类任务
+- 无障碍/免手场景下用语音浏览和操作电脑
 
 ## 场景标签
 
-`GUI 自动化` `语音 Agent` `编码 Agent` · 领域:效率与自动化
+`GUI 自动化` `语音 Agent` · 领域:效率与自动化
 
 ## 证据(README 行号)
 
-> L12: TerpPilot is an open source voice assistant for Windows that uses your PC with you. Say what you want: it answers, 
-> L57: |**A model server**|**Your own model** in Ollama, LM Studio, llama.cpp or vLLM, and a voice on your PC. Which model
+> L16: TerpPilot is an open source voice assistant for Windows that uses your PC with you. Say what you want: it answers, 
+> L75: |**A model server**|**Your own model** in Ollama, LM Studio, llama.cpp or vLLM, and a voice on your PC. Choosing a 
 
 ## 星数曲线
 
@@ -54,4 +54,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-26 · 置信度 high · 依据 README sha `c2fef01db6f2` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-30 · 置信度 high · 依据 README sha `540efb25e583` · [字段定义](../../DATASET.md)*

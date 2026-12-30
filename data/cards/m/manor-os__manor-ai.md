@@ -1,10 +1,10 @@
 # manor-os/manor-ai
 
-⭐ 137 · Python · NOASSERTION · 推送 2026-12-29 · [GitHub](https://github.com/manor-os/manor-ai) · [官网](https://manorai.xyz) · 组织维护 · 中文 README
+⭐ 137 · Python · NOASSERTION · 推送 2026-12-29 · [GitHub](https://github.com/manor-os/manor-ai) · [官网](https://manorai.xyz) · 组织维护
 
-**自托管 AI 工作区：团队在自有文档与工具上运行受治理的 agent**
+**给团队的自托管 AI 工作区：智能体在自有文档与工具上执行任务**
 
-Manor AI 是一个自托管 AI 工作区，将聊天、文档、agent、目标、任务、工作流、报告与集成整合在同一运行时中。agent 通过工作区上下文、范围化工具权限与人工审批门执行任务；敏感操作在触及外部系统前暂停等待人工确认，并留下状态、证据与审计记录。知识检索基于 PostgreSQL 16 与 pgvector，文件存储用 MinIO。采用 BYOK 模式：模型密钥配置在用户自己的部署中，运营数据留在自有基础设施内。OSS 部分面向自托管与本地评估，托管与商业云运营独立于本仓库。
+一个自托管的 AI 工作区平台，围绕 workspace 组织人员、智能体、文档、任务、目标、工具与凭证；智能体通过工具调用循环、模型路由、技能与工作区上下文执行任务，敏感操作在触及外部系统前经过人工审批门控（HITL），并留有任务状态、证据与审计日志。技术栈含 FastAPI、Celery、PostgreSQL+pgvector、Redis、MinIO 与沙箱执行服务。模型密钥由部署方自配（BYOK），通过 Docker Compose 运行；托管云与商业部署不含在本仓库内。
 
 ## 筛选速览
 
@@ -20,26 +20,27 @@ Manor AI 是一个自托管 AI 工作区，将聊天、文档、agent、目标�
 
 ## 能力要点
 
-- 人工审批门（HITL）：敏感操作先暂停再执行，附审计日志
-- BYOK 模型接入：provider 密钥保存在自有部署中，不需托管模型代理
-- pgvector 支持的工作区文档检索与 MinIO 对象存储
-- Docker Compose 一键栈：FastAPI API + Celery worker + 隔离沙箱
+- 智能体工具调用循环与模型路由，任务产出状态、证据与审计日志
+- HITL 治理：审批/拒绝策略在智能体影响外部系统前暂停动作
+- BYOK 模型密钥保留在用户自己的部署内，无需托管模型代理
+- Docker Compose 一栈部署：Web UI、FastAPI API、Celery worker、PostgreSQL/pgvector、MinIO 与沙箱
 
 ## 适用场景
 
-- 团队在自有服务器上部署 AI 工作区并保留数据控制权
-- 让 agent 自动化业务流程，同时敏感动作需人工审批
-- 基于上传文档构建可检索的团队知识库
-- 通过 MCP 目录、webhook 与 OAuth 将 agent 接入现有系统
+- 团队在自有基础设施内让智能体处理文档与任务
+- 自动化流程需要人工审批门控与审计留痕
+- 将上传文档建立 pgvector 检索的工作区知识库
+- 通过 webhook/OAuth/MCP 把智能体接入既有系统
 
 ## 场景标签
 
-`多智能体` `工作流自动化` `RAG` `知识库管理` · 领域:Agent 开发
+`RAG` · 领域:知识与检索
 
 ## 证据(README 行号)
 
-> L100: |Agent runtime|Tool-calling loop, model routing, skills, workspace context, task execution, and evidence logs.|
-> L102: |Governance|Human approval gates, scoped tools, workspace permissions, runtime signals, and audit-friendly task hi
+> L49: Manor AI brings the core surfaces of an AI workspace into one runtime: chat,
+> L97: |Agent runtime|Tool-calling loop, model routing, skills, workspace context, task execution, and evidence logs.|
+> L102: |Operations|Docker Compose stack, health checks, backup guidance, sandbox isolation, configuration docs, and upgra
 
 ## 星数曲线
 
@@ -55,4 +56,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-26 · 置信度 high · 依据 README sha `04dd595a385b` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-30 · 置信度 high · 依据 README sha `abfd3df6b789` · [字段定义](../../DATASET.md)*

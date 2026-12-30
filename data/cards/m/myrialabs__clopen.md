@@ -2,9 +2,9 @@
 
 ⭐ 77 · TypeScript · MIT · 推送 2026-12-29 · [GitHub](https://github.com/myrialabs/clopen) · [官网](https://clopen.myrialabs.dev) · 组织维护
 
-**面向 AI 编码 agent 的一体化工作区，统一管理多引擎会话**
+**自托管的 AI 编程 agent 统一工作区，浏览器多端访问**
 
-基于 Bun.js 的自托管 Web 工作区，为 Claude Code、OpenCode、Codex、Copilot、Qwen Code、Pi、Cline、Grok Build 等 AI 编码引擎提供统一界面：每个会话可切换引擎与账号、调节推理等级。工作区内置多标签终端、Git 管理、浏览器实时预览、数据库客户端、类 Git 的检查点回滚、远程设备访问与 Cloudflare Tunnel。引擎按需安装到 ~/.clopen 目录，凭据以 AES-256-GCM 加密存储。需 Bun.js v1.2.12+，通过 npm 全局安装或 Docker 运行。
+Clopen 是一个在本地电脑或服务器上运行、通过浏览器访问的 AI 编程 agent 工作区：一个界面接入 Claude Code、OpenCode、Codex、Copilot、Qwen Code 等 8 个 agent，支持每 agent 多账号、聊天中切换 agent、检查点回滚与逐行变更审查。同时内置文件编辑器、Git、终端、浏览器预览、数据库客户端、SSH、MCP 集成与 token 用量统计。要求 Bun.js 与至少一个受支持的 agent，agent 从设置面板按需安装并登录。
 
 ## 筛选速览
 
@@ -20,26 +20,25 @@
 
 ## 能力要点
 
-- 多引擎/多账号管理，按会话切换并同步到各设备
-- 内置终端、Git、浏览器预览、数据库客户端（含 SSH 隧道）
-- MCP 连接器：浏览官方注册表、OAuth 接入、按引擎控制工具暴露
-- 类 Git 的多分支检查点回滚，不影响实际 git 历史
+- 一个界面接入 8 个编程 agent，支持多账号与聊天中途切换
+- 检查点回滚恢复文件且不动 git 历史，逐行查看 AI 改动
+- 统一管理 Skills/MCP 集成/权限，一次配置对所有 agent 生效
+- 跨设备同步（手机/平板），支持 Telegram bot 与 Cloudflare 公网隧道
 
 ## 适用场景
 
-- 在手机/平板上远程查看和操控服务器上的 AI 编码会话
-- 同时使用多个 AI 编码引擎并按项目/账号切换
-- 为本地开发服务器一键生成 HTTPS 公网链接分享给他人
+- 在同一界面用多个 AI 编程 agent 开发项目
+- 在手机上继续和查看电脑上运行的 agent 会话
+- 管理个人与工作多个 agent 账号并跟踪 token 花费
 
 ## 场景标签
 
-`编码 Agent` · 领域:编码与开发
+`编码 Agent` `多智能体` · 领域:Agent 开发
 
 ## 证据(README 行号)
 
-> L19: All-in-one workspace for AI coding agents — Claude Code, OpenCode, Codex, Copilot, Qwen Code, Pi, Cline, and Grok B
-> L45: - **Multi-Engine Support** — Switch between Claude Code, OpenCode, Codex, GitHub Copilot, Qwen Code, Pi, Cline, and
-> L67: - Bun.js v1.2.12+
+> L19: Clopen is a workspace for AI coding agents that runs on your own computer or server and opens in any browser. Chat 
+> L94: - At least one supported AI agent — Claude Code, OpenCode, Codex, GitHub Copilot CLI, Qwen Code, Pi, Cline, or Grok
 
 ## 星数曲线
 
@@ -55,4 +54,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-27 · 置信度 high · 依据 README sha `c372bed138a7` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-30 · 置信度 high · 依据 README sha `650d50e9d4c7` · [字段定义](../../DATASET.md)*

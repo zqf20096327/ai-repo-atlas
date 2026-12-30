@@ -2,9 +2,9 @@
 
 ⭐ 178 · Rust · MIT · 推送 2026-12-29 · [GitHub](https://github.com/y0sif/whisrs) · [官网](https://y0sif.github.io/whisrs/) · 个人维护
 
-**Linux 桌面语音工具：听写、朗读、会议转录与语音驱动 LLM 命令**
+**Linux 桌面语音工具：语音输入、朗读与语音驱动的 LLM 命令**
 
-以 Rust 编写的后台守护进程加 CLI，按热键说话后文字以真实按键输入到光标处，支持 Wayland 与 X11（Hyprland、Sway、Niri、GNOME、KDE 等）。语音识别可选云端后端（Groq、Deepgram、OpenAI、OpenRouter）或本地离线运行 whisper.cpp、Parakeet、Cohere Transcribe。还提供选中文本朗读（TTS）、语音指令调用 LLM 重写文本、语音驱动编码 agent（Claude Code 等）以及带说话人标注与时间戳的会议转录。通过安装脚本、AUR、Cargo、Nix 或预编译包安装，MIT 许可。
+用 Rust 编写的语音转文字后台守护进程与 CLI：按热键说话后文字以真实按键输入到光标处，支持 Wayland 与 X11（Hyprland、Sway、Niri、GNOME、KDE）。语音识别可选云端后端（Groq 默认、Deepgram、OpenAI、OpenRouter）或本地离线（whisper.cpp、Parakeet、Cohere Transcribe）。另提供选中文本朗读（TTS）、语音指令改写文本、语音驱动编码 agent、会议录音转带说话人名的时间戳 Markdown 记录（含只读 MCP server）。MIT 许可，提供安装脚本、AUR、cargo、nixpkgs 与预编译 tarball。
 
 ## 筛选速览
 
@@ -20,17 +20,17 @@
 
 ## 能力要点
 
-- 按热键即说即输入，文字以真实按键形式出现在任意应用的键盘布局中
-- 云端与完全离线双模式：Groq/Deepgram/OpenAI 或本地 whisper.cpp/Parakeet
-- 语音驱动编码 agent（Claude Code、OpenCode、Codex、GitHub Copilot），回答通过 TTS 播报
-- 会议转录生成带说话人与时间戳的 Markdown 记录，并提供只读 MCP 服务器供 agent 检索
+- 云端与完全离线两种语音识别路径，本地支持 Vulkan/CUDA/HIP GPU 加速
+- 语音驱动编码 agent（Claude Code、OpenCode、Codex、GitHub Copilot）并以 TTS 回答
+- 会议录音转带说话人名的时间戳 Markdown 记录，附带只读 MCP server 供 agent 检索
+- 按键盘布局输入真实按键（含 AltGr 与死键），流式与批式后端均支持
 
 ## 适用场景
 
-- 在 Wayland 桌面上按热键把语音转成文字输入任意应用
-- 完全离线环境下的本地语音听写与朗读
-- 用语音给编码 agent 下达任务并听语音回复
-- 录制线上会议的麦克风与系统音频并生成带说话人的转录
+- 在 Wayland/X11 桌面任意应用中按热键语音输入文字
+- 无网络环境下用本地模型离线听写与朗读
+- 用语音向编码 agent 下达任务并听取回复
+- 录制线上会议并生成带说话人名的文字记录
 
 ## 场景标签
 
@@ -40,7 +40,7 @@
 
 > L14: **Voice for the Linux desktop: dictation, read-aloud, meeting transcription, voice-driven LLM commands and coding a
 > L16: Speech-to-text for Wayland, X11, Hyprland, Sway, Niri, GNOME, and KDE. Press a hotkey, speak, and your words appear
-> L136: whisrs is a background daemon and a CLI you bind to any hotkey, not a GUI app. It types real keystrokes in your ke
+> L18: Other hotkeys read selected text aloud, rewrite it with an LLM, or hand a task to a coding agent (Claude Code, Open
 
 ## 星数曲线
 
@@ -56,4 +56,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-25 · 置信度 high · 依据 README sha `3c2b1955b6e4` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-30 · 置信度 high · 依据 README sha `ef4b7a0f9025` · [字段定义](../../DATASET.md)*

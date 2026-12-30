@@ -2,9 +2,9 @@
 
 ⭐ 105 · Ruby · Apache-2.0 · 推送 2026-12-29 · [GitHub](https://github.com/IBM/aspera-cli) · [官网](https://ibm.github.io/aspera-cli/) · 组织维护
 
-**给管理员/开发者/AI agent 提供 IBM Aspera 的命令行自动化接口**
+**给管理员、开发者和 AI agent 的 IBM Aspera 命令行自动化工具**
 
-以 Ruby gem 形式发布的开源 CLI 工具（ascli），用于自动化与操作 IBM Aspera 系列：通过多个插件对接 Aspera on Cloud、Faspex 5、Shares、HSTS、Node、Console、Orchestrator 与云对象存储，执行 FASP 高速传输、包管理、文件管理与运维工作流；支持 JSON/YAML/CSV 结构化输出与 JMESPath 过滤、按环境复用的 preset 配置及 vault 密钥管理；另可作为 MCP server 供 AI 客户端调用，AI 默认不可执行代码、不可自选写入位置且不接触密钥。
+Ruby 编写的开源 CLI 工具包，用于自动化和管理 IBM Aspera 产品线：运行 FASP 高速传输、管理 Aspera on Cloud/Faspex 5/Shares/HSTS/Console/Orchestrator 的文件、软件包与管理工作流。每个产品对应一个插件，REST API 调用以命令形式提供，支持 JSON/YAML/CSV 输出与 JMESPath 过滤，预设与密钥存于 vault。AI 集成方式：shell 中的 agent skill（含 Claude Code 插件）与 MCP server，MCP 模式下 AI 不能执行代码、写任意文件且不可见密钥。安装需 Ruby ≥ 3.3，另有单文件可执行程序与容器镜像。
 
 ## 筛选速览
 
@@ -20,27 +20,27 @@
 
 ## 能力要点
 
-- 通过 aoc/faspex5/shares/node/server/console 等插件操作多种 IBM Aspera 产品
-- 作为 MCP server（ascli mcp server）向任意 MCP 客户端暴露全部命令，支持本地 stdio 或 HTTPS+token/OAuth
-- 提供 agent skill（skills/ascli）与 llms.txt，供编码 agent 自行发现命令与参数
-- MCP 模式下 AI 不能执行代码、不能自选位置写文件、不接触密钥
+- MCP server 暴露全部命令，支持本地 stdio 或 HTTPS+token/OAuth
+- agent skill 与 llms.txt 供编码类 agent 自行发现命令与参数
+- 传输代理可选：ascp、Transfer Daemon、HTTP Gateway、Node API
+- OpenSSF Best Practices 银牌、测试覆盖率高、密钥不进命令行与 AI 客户端
 
 ## 适用场景
 
-- 脚本化/定时执行高速文件传输与批处理任务
-- 通过命令行管理 Aspera on Cloud、Faspex 等多产品的文件、包与权限
-- 让 AI 助手或 agent 代替人工执行 Aspera 运维操作
-- 分析 ascp 日志定位传输失败或速度慢的原因
+- 脚本、调度器或 CI/CD 中批量执行高速文件传输
+- 用一条命令行界面管理 Aspera on Cloud、Faspex 5 等多个产品
+- 让 AI 助手代为操作 Aspera 文件传输与包管理
+- 分析 ascp 日志定位传输失败或变慢的原因
 
 ## 场景标签
 
- · 领域:文件传输/自动化运维工具
+ · 领域:文件传输/运维自动化
 
 ## 证据(README 行号)
 
 > L15: **`ascli`** is an open-source toolkit to automate, integrate and operate IBM Aspera products.
-> L74: ## Use with AI assistants
 > L26: - **Use AI**: let AI assistants and agents operate Aspera, in a shell or through the MCP server, without seeing sec
+> L84: `ascli` lets AI assistants and AI agents (LLM) operate IBM Aspera products for you, with the same commands, presets
 
 ## 星数曲线
 
@@ -56,4 +56,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-05 · 置信度 high · 依据 README sha `50e0caba2217` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-30 · 置信度 high · 依据 README sha `919b8b63a72a` · [字段定义](../../DATASET.md)*

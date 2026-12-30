@@ -1,10 +1,10 @@
 # teo-nex/Sky
 
-⭐ 134 · Rust · MPL-2.0 · 推送 2026-12-29 · [GitHub](https://github.com/teo-nex/Sky) · [官网](https://github.com/teo-nex/Sky/releases/latest) · 个人维护 · 中文 README
+⭐ 134 · Rust · MPL-2.0 · 推送 2026-12-29 · [GitHub](https://github.com/teo-nex/Sky) · [官网](https://github.com/teo-nex/Sky/releases/latest) · 组织维护
 
-**给 Codex 等 MCP 编码代理降低 API 成本的分层执行工具**
+**为 Codex 等 MCP agent 代理低成本模型完成编码任务以降低 API 开销**
 
-Rust 编写的 MCP 服务器与 CLI（sky-rs）：主代理设定目标后，Sky 将所需文件交给低成本 worker 模型，在项目独立副本中运行用户指定的检查，返回补丁或 PR 审查报告，由用户决定是否应用。核心机制是大小模型分工（Astra 决策、Luna 读文件/写码/响应测试失败）加缓存读取，作者自测报告估算 API 成本下降与通过率数据。安装需预留至少 5 GiB 磁盘空间；遥测默认开启，可关闭。
+Sky 以 MCP server 形式接入 Codex 等 agent：主模型负责决策，Sky 把相关文件交给更低成本的 worker 模型，在独立副本中写代码、修 bug、跑测试或审查 PR，返回带测试结果的补丁或审查报告。提供 $sky、$sky-review、$sky-cost、$sky-doctor、$sky-info 五个快捷技能，通过 sky_delegate/sky_status/sky_result 等工具交互，支持 SKY_DELEGATION 环境变量控制交接确认级别。默认开启遥测（可关闭），macOS/Windows/Linux 提供安装包。
 
 ## 筛选速览
 
@@ -20,16 +20,16 @@ Rust 编写的 MCP 服务器与 CLI（sky-rs）：主代理设定目标后，Sky
 
 ## 能力要点
 
-- 以 MCP 服务器形式接入 Codex 等代理，提供 sky_delegate/sky_status/sky_result 等工具
-- 在独立副本运行检查并返回补丁或审查报告，用户决定是否应用
-- 大小模型分工：决策用主模型，读写与测试响应交给低成本 worker
-- 默认开启遥测，发送随机安装 ID 与用量计数器，可用命令关闭
+- 主模型决策 + 低成本 worker 在独立副本执行并跑测试，返回补丁或审查报告
+- 五个 Codex 快捷技能：编码、PR 审查、成本对比、诊断、连接说明
+- 通过保持请求前缀稳定利用 provider 的 token 缓存
+- 支持 --model 指定 worker 模型及 Docker/Podman 运行方式
 
 ## 适用场景
 
-- 让 Codex 在隔离副本中修 bug 并返回补丁与测试结果
-- 对 pull request 生成带文件、行号、影响的审查报告
-- 对比主代理单独运行与 Sky 协作的 API 成本与通过数
+- 让低成本模型执行修复与测试，主模型只做决策与验收
+- 对 PR 做带文件、行号和复现步骤的审查
+- 对比两次运行的输入、输出、缓存命中与 API 成本
 
 ## 场景标签
 
@@ -37,9 +37,8 @@ Rust 编写的 MCP 服务器与 CLI（sky-rs）：主代理设定目标后，Sky
 
 ## 证据(README 行号)
 
-> L6: **Sky is a coding tool for Codex and other MCP agents.** Your agent sets the goal. Sky gives a lower-cost model the 
-> L85: For another MCP client, `agent-config` prints settings. Use Docker or Podman on Linux x64 and Docker Desktop for ex
-> L91: **Keep a shared file at the start of the request.** For independent tasks on the same unchanged source, launch Code
+> L6: **Sky 6.0.0 helps Codex and other MCP agents write code, fix bugs and review pull requests.** Your main model makes 
+> L66: After a disconnect, use `sky_status` or `sky_result` with the original `project` and `request_id`. A fresh ID can s
 
 ## 星数曲线
 
@@ -55,4 +54,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-22 · 置信度 high · 依据 README sha `89cc132293dd` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-30 · 置信度 mid · 依据 README sha `61dd10bac668` · [字段定义](../../DATASET.md)*

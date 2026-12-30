@@ -2,9 +2,9 @@
 
 ⭐ 320 · Python · AGPL-3.0 · 推送 2026-12-29 · [GitHub](https://github.com/yzr278892/arxiv-daily-researcher) · 个人维护 · 中文 README
 
-**面向科研人员的 arXiv 论文追踪与中文摘要报告生成工具**
+**自托管 arXiv 论文追踪工具：按研究方向生成中文日报与专题报告**
 
-定期检索 arXiv、PRL/PRB、Nature、Science、Hugging Face Papers 与自定义 OpenAlex 期刊来源，按关键词和个人偏好对论文评分筛选，用 OpenAI 兼容模型服务生成中文摘要、TL;DR、PDF 分析及 Markdown/HTML 报告，并可发送到邮件、企业微信、钉钉、Telegram、Slack 等渠道。提供 WebUI 完成配置、运行与阅读，支持 Docker Compose 部署（linux/amd64 与 arm64 镜像）、命令行入口及 GitHub Actions 工作流。限制：需自备 OpenAI 兼容模型 API；仅建议在可信局域网或配置 HTTPS 反代后使用。
+自托管的论文追踪与分析工具：Worker 定时采集 arXiv 新论文与修订版，按关键词策略（核心相关性 V2、加权扣分、作者加分）初筛，再对通过筛选的论文做 LLM 全文分析，生成可在线阅读的中文日报与专题报告。ASGI WebUI 默认端口 8501，支持补跑历史日期、趋势追踪、四级账户角色、MCP 服务接入，数据存于 SQLite，报告可输出 HTML/Markdown/manifest.json，通知支持邮件、企业微信、钉钉、Telegram、Slack 等。
 
 ## 筛选速览
 
@@ -20,25 +20,27 @@
 
 ## 能力要点
 
-- 四种论文评分策略（核心相关性/加权关键词/加权关键词＋扣分/偏好学习）
-- 多来源检索并跨来源关联同一论文
-- 中文摘要、PDF 方法/结论/局限分析与关键词趋势报告
-- 邮件/企业微信/钉钉/Telegram/Slack/Webhook 通知与 WebDAV 同步备份
+- 多模型供应商配置，初筛与深度分析可分别指定模型与评分策略
+- 支持 arXiv 分类、OpenAlex 期刊、Hugging Face Papers 等多数据源，词库可从 PDF 提取或 Zotero 同步
+- 按角色授权的 MCP 服务，可让 Codex 等客户端远程提交与查询任务
+- 四级账户角色、本地与 WebDAV 备份、失败渠道持久化重试
 
 ## 适用场景
 
-- 每天自动获取符合研究兴趣的论文中文摘要报告
-- 围绕主题和时间段做文献趋势分析
-- 将合格论文自动收藏并归档历史报告
+- 每天定时接收与自己研究方向相关的论文日报
+- 按日期区间补跑漏掉的日报或中断的任务队列
+- 按主题和时间范围做研究趋势与关键词演变分析
+- 把筛出的论文题录和 PDF 归档到 Zotero
 
 ## 场景标签
 
-`科研工具` · 领域:学习与行业
+`科研工具` `文档解析` · 领域:知识与检索
 
 ## 证据(README 行号)
 
-> L17: ArXiv Daily Researcher 定期检索 arXiv 与可选期刊来源，根据关键词和个人偏好筛选论文，生成中文摘要、PDF 分析及 Markdown / HTML 报告。通过浏览器完成配置、运行和阅读，也可将结果发送到
-> L35: 生成摘要译文、简短 TL;DR 和关键词；通过筛选后可继续分析 PDF 的方法、结论和局限。支持 PyMuPDF 本地解析、MinerU 服务，以及可关闭的 Semantic Scholar TL;DR 翻译。
+> L12: ArXiv Daily Researcher 是自托管的论文追踪与分析工具。配置研究方向、词库与模型后，Worker 采集新论文和修订版，按关键词策略筛选相关工作，再对通过筛选的论文做全文分析。管理面板采用现代 ASGI WebU
+> L22: 为初筛和深度分析分别配置模型供应商，支持多个 OpenAI 兼容服务、免密钥服务以及可选的 ChatGPT 订阅授权。提供核心相关性 V2 与加权扣分策略、作者加分和阅读偏好，PDF 解析支持 PyMuPDF 或 MinerU。
+> L132: 管理员在「系统 → MCP」启用服务后，具备权限的用户可按自身角色签发令牌，并在展开卡片中复制仅显示一次的明文令牌。令牌默认可查询报告、论文、用量与运行状态；签发包含「运行任务」权限的令牌后，客户端可提交研究、历史维护或 Zot
 
 ## 星数曲线
 
@@ -54,4 +56,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-10-23 · 置信度 high · 依据 README sha `d3536de96048` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-30 · 置信度 high · 依据 README sha `c8887d4e5ee4` · [字段定义](../../DATASET.md)*

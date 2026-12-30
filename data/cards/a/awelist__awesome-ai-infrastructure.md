@@ -2,9 +2,9 @@
 
 ⭐ 79 · Python · 推送 2026-12-29 · [GitHub](https://github.com/awelist/awesome-ai-infrastructure) · [官网](https://lnktr.net/awesome) · 个人维护
 
-**AI 基础设施工具与资源的策展清单**
+**AI 基础设施工具与资源分类清单（awesome list）**
 
-一个按主题组织的 AI 基础设施资源清单（awesome list），收录分布式训练、模型服务与部署、MLOps 自动化、数据管理、优化工具、Infrastructure as Code、云平台与学习资源等类别的条目，每条附一句话简介并链接到对应项目。维护者通过 CONTRIBUTING.md 规定投稿的格式、范围与分类要求，不符合规范的 PR 可能被关闭。清单采用 CC0 许可，并提供 GitHub Sponsor 等多种赞助渠道。
+一份按分布式训练、模型服务与部署、MLOps 与自动化、数据管理、优化工具、基础设施即代码、云平台、学习资源与书籍等类别组织的 AI 基础设施策展清单，每条以名称加一句功能描述收录工具、框架、平台与资源。贡献需遵循 CONTRIBUTING.md 的格式、范围与类别归属要求，不符合规范的 PR 可能被关闭，仓库采用 CC0 许可。
 
 ## 筛选速览
 
@@ -20,16 +20,16 @@
 
 ## 能力要点
 
-- 按 9 个类别组织条目：分布式训练、模型服务、MLOps、数据管理、优化工具、IaC、云平台等
-- 收录 Horovod、Ray、DeepSpeed、Triton、KServe 等基础设施项目的简介与链接
-- 含书籍与课程等学习资源板块
-- 贡献需遵循 CONTRIBUTING.md 的格式与分类规范
+- 按 9 个类别组织：分布式训练、模型服务、MLOps、数据管理、优化、IaC、云平台等
+- 每条目附一句功能描述
+- 包含 Coursera/AWS/Google Cloud 课程与 5 本专业书籍
+- CC0 许可
 
 ## 适用场景
 
-- 为分布式训练任务寻找可用框架
-- 调研 Kubernetes 上的模型服务与部署方案
-- 系统了解 MLOps 工具链与学习资料
+- 搭建分布式训练或模型部署方案前查找候选工具
+- 为 MLOps 流水线选型编排、版本控制与数据管理组件
+- 寻找 AI 基础设施方向的学习课程与书籍
 
 ## 场景标签
 
@@ -37,9 +37,9 @@
 
 ## 证据(README 行号)
 
-> L11: > A curated list of awesome tools, frameworks, platforms, and resources for building scalable and efficient AI infr
-> L13: ## Contents
-> L15: ## Distributed Training
+> L1: # Awesome AI Infrastructure
+> L5: > A curated list of awesome tools, frameworks, platforms, and resources for building scalable and efficient AI infra
+> L7: ## Table of Contents
 
 ## 星数曲线
 
@@ -55,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-21 · 置信度 high · 依据 README sha `64cce3949aad` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-30 · 置信度 high · 依据 README sha `84bebe403549` · [字段定义](../../DATASET.md)*

@@ -2,9 +2,9 @@
 
 ⭐ 170 · Python · MIT · 推送 2026-12-28 · [GitHub](https://github.com/ZhenHaoFu810/StataFlow) · [官网](https://pypi.org/project/StataFlow/) · 个人维护 · 中文 README
 
-**对齐 Stata 的 Python 计量经济学回归库，供研究者拟合模型**
+**让研究者在 Python 中用 Stata 命令做计量回归并核查结果**
 
-面向经济学/金融研究者的 Python 计量库：提供 14 条与 Stata 命令对齐的估计命令（OLS/固定效应、IV、Logit/Probit/Poisson/PPML、DID、断点回归），含 Stata 兼容命令层与 Python 原生估计器两层 API，支持高维固定效应 MAP 吸收、聚类稳健 VCE 与弱工具诊断。按文档化支持面做字段级 Stata 17 验证并公布偏差报告。运行无需 Stata 许可，要求 Python 3.10+，从 PyPI 用 pip 安装。
+面向经济学/金融研究者的 Python 计量估计库，提供 14 个与 Stata 命令同名的估计接口（OLS、固定效应、IV、logit/probit/poisson、PPML+HDFE、DID、RD），并支持查看样本行、协方差矩阵、边际效应与诊断。核心机制是与 Stata 17 做数值比对验证（1,220 项普通测试 + 122 个实机案例、71,422 次数值比较）。运行仅需 Python 3.10+ 与 NumPy/pandas/SciPy，无需 Stata 许可。
 
 ## 筛选速览
 
@@ -20,25 +20,25 @@
 
 ## 能力要点
 
-- 14 条估计命令与 Stata 17 对照验证，公布系数/标准误最大偏差
-- Stata 兼容命令层与 Python 原生估计器双层 API
-- 高维固定效应（MAP 吸收）、IV（2SLS/GMM2S/LIML）、DID 与 RD 等因果推断方法
-- result.display()/to_html() 输出完整 Stata 风格结果表
+- 14 个 Stata 兼容估计命令，覆盖 DID/RD/IV/高维固定效应
+- 与 Stata 17 实机数值比对验证，最大相对误差 9.456e-7
+- 可检视进入估计的样本行、标记过的系数行与完整协方差矩阵
+- 提供中文 User Guide 与 Cookbook，以及 9 个确定性示例脚本
 
 ## 适用场景
 
-- 在 Python 中复现 Stata 计量结果并核对系数与标准误
-- 做 DID 事件研究、IV 或断点回归的因果推断分析
-- 处理带高维固定效应的面板数据回归
+- 在 Python 中复现此前用 Stata 完成的计量分析
+- 做 DID/事件研究或断点回归并检查有效样本规则
+- 无需 Stata 许可证即可在部署环境运行这些估计
 
 ## 场景标签
 
- · 领域:科研工具/计量经济学
+`科研工具` · 领域:学习与行业
 
 ## 证据(README 行号)
 
 > L19: StataFlow lets researchers fit models in Python with familiar Stata commands and inspect coefficients, standard err
-> L23: - **14 estimation commands in Python**: `regress`, `xtreg_fe`, `areg`, `reghdfe`, `ivregress_2sls`, `ivreghdfe`, `l
+> L27: - Ask a supported fitted result for predictions or marginal effects. Missing numerical inference is exported as JSO
 
 ## 星数曲线
 
@@ -54,4 +54,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-05 · 置信度 mid · 依据 README sha `e627f9c565db` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-30 · 置信度 mid · 依据 README sha `384aaaf31e79` · [字段定义](../../DATASET.md)*

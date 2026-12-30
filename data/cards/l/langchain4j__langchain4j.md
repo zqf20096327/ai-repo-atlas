@@ -2,9 +2,9 @@
 
 ⭐ 13,579 · Java · Apache-2.0 · 推送 2026-12-29 · [GitHub](https://github.com/langchain4j/langchain4j) · [官网](https://docs.langchain4j.dev) · 组织维护
 
-**Java 开发者在 JVM 上构建 LLM 应用与 agent 的库**
+**为 Java/JVM 开发者提供构建 LLM 应用的统一框架**
 
-面向 JVM 平台的 Java 库，提供覆盖 20+ LLM 提供商与 40+ 向量存储的统一 API，用于构建 LLM 驱动的应用与 agent。关键机制包括：声明 Java 接口由库自动实现的 AI Services、工具调用与 MCP、可定制的 RAG 管线、agent 工作流（可挂起/持久化/恢复）、结构化输出、guardrails、聊天记忆、可观测性与模型即评判的测试支持。需要 Java 17 或更新版本；-beta 模块与 @Experimental API 仍可能变化。多数集成由社区在 langchain4j-community 仓库维护。
+开源 Java 库，用于在 JVM 上构建由大语言模型驱动的应用与 agent。通过统一 API 覆盖 20+ LLM 提供商和 40+ 嵌入向量库，可在不改代码的情况下切换后端。核心构件包括 AI Services（声明 Java 接口由框架实现）、工具调用与 MCP、RAG 管线、agent 工作流、结构化输出、聊天记忆、护栏、流式调用、可观测性与测试支持。需要 Java 17 或更新版本；与 Quarkus、Spring Boot、Helidon、Micronaut、Jakarta EE 等框架集成，部分社区集成在独立仓库维护，`-beta` 模块与 `@Experimental` API 可能变动。
 
 ## 筛选速览
 
@@ -25,21 +25,21 @@
 
 ## 能力要点
 
-- 20+ LLM 提供商与 40+ 嵌入向量存储的统一 API，切换无需重写代码
-- AI Services：声明 Java 接口由库实现，方法可返回对象或 token 流
-- 工具调用与 MCP、agent 工作流（顺序/循环/并行、supervisor、A2A）
-- 支持 Quarkus、Spring Boot、Helidon、Micronaut、Jakarta EE 集成
+- 统一 API 覆盖 20+ LLM 提供商与 40+ 向量库，切换不改代码
+- AI Services：声明 Java 接口由框架实现，支持结构化输出与流式 token
+- 工具调用含 MCP 服务器工具，agent 工作流支持持久化与恢复
+- 可观测性（监听器 + Micrometer 指标）与 mock 模型测试支持
 
 ## 适用场景
 
-- 用 Java 接口快速接入 LLM 并实现工具调用
-- 在 Spring Boot / Quarkus 应用中集成 RAG 与聊天记忆
-- 构建带 guardrails 与可观测性的 LLM agent 工作流
-- 在 JVM 内运行嵌入模型，接入多种向量存储
+- 在 Spring Boot 或 Quarkus 项目中接入 LLM 能力
+- 用 Java 接口 + 工具调用构建业务 agent
+- 基于自有文档搭建 RAG 问答管线
+- 使用本地 Ollama 模型进行开发调试
 
 ## 场景标签
 
-`Agent 框架` `RAG` `模型网关` · 领域:Agent 开发
+`Agent 框架` `RAG` `LLM 可观测性` · 领域:Agent 开发
 
 ## 证据(README 行号)
 
@@ -61,4 +61,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-12 · 置信度 high · 依据 README sha `aad5c8e99fb2` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-30 · 置信度 high · 依据 README sha `be6e47bcb42e` · [字段定义](../../DATASET.md)*

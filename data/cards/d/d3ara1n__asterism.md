@@ -1,10 +1,10 @@
 # d3ara1n/asterism
 
-⭐ 69 · TypeScript · MIT · 推送 2026-12-29 · [GitHub](https://github.com/d3ara1n/asterism) · [官网](https://asterism.dearain.dev) · 个人维护
+⭐ 69 · TypeScript · MIT · 推送 2026-12-29 · [GitHub](https://github.com/d3ara1n/asterism) · [官网](https://asterism.dearain.dev) · 个人维护 · 中文 README
 
-**桌面画布环境：为 agent 组织资源并协作推进工作**
+**桌面 agent 工作台：在画布上链接资源并编排多 agent 协作**
 
-基于 Electron 的桌面 agent 环境：在一张画布上创建 agent，并用有向链接将其关联到文件夹、笔记、终端、外部服务等资源；链接决定 agent 的可见上下文，未链接内容不进入。会话历史记录于本地 SQLite，可浏览并从早前节点分支。多 agent 可共享材料、互相通信、跨会话 Mesh 通道协作。资源、工具、模型预设与新范式均通过公开 Plugin SDK 加载，内置插件无私有宿主权限。提供 macOS/Windows/Linux 安装包，本地开发需 Node.js 22/24/26+ 与 npm。
+基于 Electron 的桌面 agent 环境：在画布上创建 agent，并与其所需的文件夹、笔记、终端、外部服务以有向链接相连，链接决定 agent 可见的上下文。同一会话可容纳多个独立 agent，通过消息、Mesh 通道与受限子代理池协作；会话历史存于本地 SQLite，可回看并从任意节点分叉。官方内置插件提供文件操作、PTY 终端、任务/定时、Web 搜索、MCP Host、Telegram/Discord/Slack/QQ 桥接等资源，所有能力经公开 SDK 加载。提供 macOS/Windows/Linux 安装包；链接不构成权限系统，工具以当前系统用户权限运行。
 
 ## 筛选速览
 
@@ -20,20 +20,21 @@
 
 ## 能力要点
 
-- 有向链接决定 agent 可见资源与通信对象，未链接不进上下文
-- 本地 SQLite 会话历史树，可从任一早前回合分支
-- 插件体系：资源、工具、视图、agent 范式统一经公开 SDK 加载
-- 支持 Telegram/Discord/Slack/QQ 消息桥接与 MCP 服务器调用
+- 画布上有向链接决定 agent 可见资源与 agent 间通信
+- SQLite 会话历史支持浏览与从早期节点分叉
+- 资源/工具/模型预设/新 agent 范式均经公开插件 SDK 加载
+- 内置 Telegram/Discord/Slack/QQ 外部消息桥与 MCP Host
 
 ## 适用场景
 
-- 在同一画布上为多个 agent 编排文件、终端与外部服务
-- 多 agent 协作会话中交接任务并保留可追溯的历史分支
-- 以 MCP 和消息桥接把 agent 接入已有工具与聊天平台
+- 把不同文件夹、终端与服务的上下文按需链接给 agent
+- 让多个 agent 共享同一批材料并互相交接任务
+- 在本地维护会话历史并从任意节点分叉继续
+- 将 agent 接入 Telegram/Discord/Slack/QQ 进行消息交互
 
 ## 场景标签
 
-`多智能体` `Agent 框架` · 领域:Agent 开发
+`多智能体` · 领域:Agent 开发
 
 ## 证据(README 行号)
 
@@ -55,4 +56,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-25 · 置信度 high · 依据 README sha `b2574a4e9a74` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-30 · 置信度 high · 依据 README sha `0d94cb952903` · [字段定义](../../DATASET.md)*

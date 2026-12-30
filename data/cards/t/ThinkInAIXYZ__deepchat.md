@@ -2,9 +2,9 @@
 
 ⭐ 6,469 · TypeScript · Apache-2.0 · 推送 2026-12-29 · [GitHub](https://github.com/ThinkInAIXYZ/deepchat) · [官网](https://deepchat.thinkinai.xyz/) · 组织维护 · 中文 README
 
-**开源本地优先的 AI Agent 桌面客户端，支持 MCP/Skills/ACP**
+**本地优先的开源 AI Agent 桌面客户端，聚合模型、工具与消息远程控制**
 
-基于 Electron 的跨平台 AI 桌面客户端，将云端 API 与本地 Ollama 模型、MCP 工具、可安装 Skills、ACP agent 与消息应用远程控制整合在同一应用中。会话遵循 Tape.systems 理念：保留进程与请求上下文，使工具调用与结果可恢复、可追溯。提供 Windows/macOS/Linux 安装包，采用 Apache License 2.0，数据本地存储并支持网络代理与界面加密预留。
+基于 Electron 的跨平台桌面应用（Windows/macOS/Linux），定位为本地优先的 AI Agent 客户端：在单应用内管理云 API 与本地 Ollama 模型，支持 MCP 服务、可安装的 Skills、ACP agent 集成，以及从 Telegram、飞书、QQBot、Discord、微信 iLink 远程控制会话。会话遵循 Tape.systems 理念，保留可恢复、可追溯的工作历史与 token 预算查看。通过 GitHub Releases、官网或 Homebrew 分发，采用 Apache License 2.0。
 
 ## 筛选速览
 
@@ -20,17 +20,17 @@
 
 ## 能力要点
 
-- 支持 MCP（Resources/Prompts/Tools、多种 transport、一键安装）与 ACP agent 集成
-- Skills 可从文件夹/ZIP/URL 安装，并与 Claude Code、Codex、Cursor 等工具互导入导出
-- 可从 Telegram、飞书、QQBot、Discord、微信 iLink 远程控制会话
-- 支持数十家云模型服务商与本地 Ollama 统一管理
+- MCP 全支持：Resources/Prompts/Tools、多传输方式与 inMemory 服务
+- Skills 可从文件夹/ZIP/URL 安装，与 Claude Code、Codex、Cursor 等工具互导
+- ACP agent 作为一等条目出现在模型选择器中
+- 消息应用远程控制：绑定会话、切换模型、停止生成、应答权限提示
 
 ## 适用场景
 
-- 在桌面端统一使用云端与本地大模型对话并调用工具
-- 给 agent 安装领域 Skills 做代码审查、文档、PDF/PPT 处理
-- 离开电脑时通过 Telegram/飞书继续操控桌面会话
-- 管理本地 Ollama 模型下载与部署而无需命令行
+- 在一个桌面应用里同时使用云端模型 API 和本地 Ollama 模型
+- 通过 Telegram/飞书/QQ 等消息应用远程操控桌面上的 AI 会话
+- 为编程、文档、PPT/PDF 处理等任务安装和启用领域 Skills
+- 需要保留、恢复和检查长时 agent 会话历史的工作流
 
 ## 场景标签
 
@@ -38,9 +38,9 @@
 
 ## 证据(README 行号)
 
-> L24: DeepChat is a powerful open-source, local-first AI agent desktop client that brings together models, tools, Skills,
-> L90:  - Select DeepChat, ACP, and remote-capable agents from one model-like entry point
-> L105: - 🌐 **Multiple Cloud LLM Provider Support**: DeepSeek, OpenAI, Moonshot/Kimi, Grok, Gemini, Anthropic, and more
+> L3:  DeepChat - Open-Source Local-First AI Agent Desktop Client
+> L5:  DeepChat is an open-source, local-first AI agent desktop client with rich agent capabilities, designed around the T
+> L89: - 🤖 **Local-First Agent Desktop Client**
 
 ## 星数曲线
 
@@ -56,4 +56,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-28 · 置信度 mid · 依据 README sha `9df03882c4c9` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-30 · 置信度 mid · 依据 README sha `e42a4cffd930` · [字段定义](../../DATASET.md)*

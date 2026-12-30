@@ -2,9 +2,9 @@
 
 ⭐ 314 · Python · 推送 2026-12-29 · [GitHub](https://github.com/MieMieeeee/ComfyUI-Mie-Tela) · 个人维护 · 中文 README
 
-**在 ComfyUI 中调用 Tela 生成带音频的 MiniMax H3 视频与图像**
+**ComfyUI 插件：调用 Tela 运行时生成带音频的视频并编辑/放大图像视频**
 
-ComfyUI 自定义节点插件，通过官方 Tela 运行时生成带音频的视频、编辑图像、替换片段中的主体，并对已有图像和视频做放大。功能节点覆盖 FL2VA、Ref2VA、RefVSR、ControlNet、视频续接、FaceFix（YOLO/SAM 3 检测）、配音、两阶段 AV Latent 放大与加速 LoRA。插件内置运行时检测与更新入口（Check Runtime/Update Tela），推荐 Tela v0.6.1（cu128 默认，cu134 可选），并给出多语言教程与低显存/内存配置选项。
+在 ComfyUI 中封装官方 Tela 运行时的自定义节点集：可生成带音频的视频（FL2VA）、从参考图/参考视频生成（Ref2VA）、替换主体、视频续接、配音替换、人脸修复（YOLO/SAM3 追踪）、ControlNet 控制（深度/姿态/边缘）以及两阶段 AV Latent 原生放大，支持加速 LoRA。插件内置运行时下载与版本管理（Check Runtime / Update Tela），推荐 Windows/Linux 使用 Tela v0.6.1（cu128 默认、cu134 可选）。无实体 32GB 内存的机器部分功能未经测试，显存与内存预算需按节点设置控制。
 
 ## 筛选速览
 
@@ -14,31 +14,31 @@ ComfyUI 自定义节点插件，通过官方 Tela 运行时生成带音频的视
 | 许可风险 | `none` | — |
 | 部署形态 | `None` |  |
 | 模型依赖 | — | README 未给出锁定关系 |
-| 硬件要求 | — | 无带数字的原话,不猜 |
+| 硬件要求 | `gpu-8g` | |
 | 安装摩擦 | `medium` | 含编译或系统依赖之一 |
 | 成熟度 | — | 结构信号不足 |
 
 ## 能力要点
 
-- 节点化接入 Tela 运行时，生成带音轨的 MiniMax H3 视频
-- Ref2VA V2 支持最多 16 个引导视频与 16 条独立音频参考
-- 原生放大与 RefVSR 的两阶段流程，含 Spark Warmup/Prefix Noise 控制
-- 内置运行时下载、版本检查与 VRAM 清理、模型驻留管理
+- 在 ComfyUI 节点图中调用官方 Tela 运行时生成带音频的视频
+- 支持最多 16 个参考视频与 16 个独立音频片段的 Ref2VA References V2
+- 两阶段 AV Latent 原生放大、续接（Extend V2）与配音替换（Dub Video）
+- 内置运行时下载/更新管理，支持 GITHUB_ENDPOINT 镜像下载
 
 ## 适用场景
 
-- 在 ComfyUI 工作流中生成带音频的短视频
-- 用多参考视频和语音样本驱动角色合成
-- 对已有视频做续接、配音、换主体或放大修复
+- 在 ComfyUI 工作流中生成带音轨的视频
+- 用参考视频提取人物动作并替换背景场景
+- 对已有视频续接、放大或替换配音
+- 低显存环境下按 VRAM Budget 运行 H3 模型
 
 ## 场景标签
 
-`图像生成` `视频生成` · 领域:内容生成
+`视频生成` `图像生成` · 领域:内容生成
 
 ## 证据(README 行号)
 
 > L19: Use the official Tela runtime in ComfyUI to generate videos with audio, edit images, replace a subject in a clip, o
-> L17: ## What this plugin implements
 > L21: **Recommended runtime for Windows and Linux: Tela v0.6.1** (cu128 by default, cu134 optional). Fresh installs and *
 
 ## 星数曲线
@@ -55,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-28 · 置信度 high · 依据 README sha `e5759aa1f32b` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-30 · 置信度 high · 依据 README sha `5f233f78f314` · [字段定义](../../DATASET.md)*

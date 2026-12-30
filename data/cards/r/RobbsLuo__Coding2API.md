@@ -2,9 +2,9 @@
 
 ⭐ 73 · Python · MIT · 推送 2026-12-29 · [GitHub](https://github.com/RobbsLuo/Coding2API) · [官网](https://github.com/RobbsLuo/Coding2API/pkgs/container/coding2api) · 个人维护 · 中文 README
 
-**把 14 个编码渠道凭证池封装成 OpenAI/Anthropic 兼容 API**
+**把多个编程助手渠道封装成 OpenAI/Anthropic 兼容 API 的网关**
 
-将 CodeBuddy/WorkBuddy Code、TRAE、Qoder、GitHub Copilot、Qwen Code 等 14 个内置渠道与可选通用 OpenAI 兼容上游统一封装为 OpenAI / Responses / Anthropic / Gemini 兼容 API。核心机制包括公共凭证池与健康度调度、多轮对话会话粘性、模型归一合并与自定义别名、额度探测与自动签到、按人/渠道/模型用量统计与 Key 配额限流，附三角色管理台与审计日志。README 声明为逆向接口，仅供学习研究，未做安全审计。
+自托管 API 网关：将 CodeBuddy/WorkBuddy Code、TRAE、Qoder、GitHub Copilot 等 15 个内置渠道与可选通用 OpenAI 兼容上游统一封装为 OpenAI/Responses/Anthropic/Gemini 兼容端点。机制包括公共凭证池与按健康度调度、多轮会话粘同一凭证、模型归一与别名、额度探测与自动签到、按人/渠道/模型用量统计与月度账单、三角色权限与审计日志。要求 Linux/macOS、Python 3.12+、uv、Node.js 24+；声明为逆向接口，仅供学习研究，未做安全审计。
 
 ## 筛选速览
 
@@ -20,24 +20,24 @@
 
 ## 能力要点
 
-- 多协议出口：/v1/chat/completions、/v1/messages、/v1/responses、Gemini generateContent、/v1/embeddings 等
-- 公共凭证池统一调度：健康度选号、免费渠道优先、多轮会话粘同一凭证
-- 模型三字段命名（原代号/归一键/展示名）与全局/Key 级别名、按请求特征分档选模型
-- 按人/渠道/模型用量统计、月度账单导出、Prometheus /metrics
+- 多协议出口：/v1/chat/completions、/v1/messages（Claude Code）、/v1/responses（Codex CLI）、Gemini 端点与 /v1/embeddings
+- 公共凭证池、统一模型名、健康度调度与会话粘性
+- 按人/渠道/模型用量统计、OpenRouter 刊例价成本估算、CSV/JSONL 导出
+- 管理台支持中英文界面切换、审计日志与服务端日志脱敏
 
 ## 适用场景
 
-- 团队共享多渠道编码凭证并按人统计用量
-- 让 Claude Code、Codex CLI 等 OpenAI/Anthropic 兼容客户端直连内部凭证池
-- 对多个上游渠道做统一模型目录与健康度调度
+- 让任意 OpenAI 兼容客户端接入已有的编程助手渠道凭证
+- 团队内按人统计用量并做 Key 配额限流
+- 统一管理多个渠道凭证并自动调度选号
 
 ## 场景标签
 
-`模型网关` · 领域:Agent 开发
+`模型网关` `编码 Agent` · 领域:Agent 开发
 
 ## 证据(README 行号)
 
-> L5: 把 14 个内置渠道（见 `KNOWN_PROVIDERS`，generic 不计入；CodeBuddy / WorkBuddy Code 国内 / 国际、TRAE SOLO、OpenCode Zen、OpenCode Go、Kil
+> L5: 把 15 个内置渠道（见 `KNOWN_PROVIDERS`，generic 不计入；CodeBuddy / WorkBuddy Code 国内 / 国际、TRAE SOLO、OpenCode Zen、OpenCode Go、Kil
 > L14: - **多协议出口**：`/v1/chat/completions`（流式 / 非流式）、`/v1/completions`、`/v1/responses`（Codex CLI）、`/v1/messages`（Claude Cod
 
 ## 星数曲线
@@ -54,4 +54,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-26 · 置信度 mid · 依据 README sha `5212d05acbb1` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-30 · 置信度 mid · 依据 README sha `9d72327df771` · [字段定义](../../DATASET.md)*

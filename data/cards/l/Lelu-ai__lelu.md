@@ -2,9 +2,9 @@
 
 ⭐ 117 · Go · MIT · 推送 2026-12-29 · [GitHub](https://github.com/Lelu-ai/lelu) · [官网](https://lelu-ai.com/) · 组织维护
 
-**为 AI agent 的工具调用提供策略、人工审批与审计的安全层**
+**为 AI agent 工具调用提供策略拦截、人工审批与审计的安全层**
 
-Lelu 是一个本地运行的 agent 安全组件，分两部分：hook 部分通过 setup 命令接入 Claude Code 与 Codex CLI，拦截删除、凭证读取、强制推送、数据外发等操作并转入人工审批；engine 部分通过 HTTP 调用为自建 agent 与 MCP 服务器提供授权决策，支持 YAML、OPA/Rego、Cedar 策略与签名审计日志，审批与 Slack/Teams/PagerDuty 集成。默认以 shadow 模式运行，仅记录不拦截。MIT 许可，可自托管，另提供托管云版本。
+Lelu 在 agent 执行动作前进行策略检查：以 hook 形式接入 Claude Code 与 Codex CLI，拦截危险 shell 命令、受保护文件读写、密钥读取和外发数据；也提供独立引擎，供自建 agent 与 MCP server 以 HTTP 调用获取 allow/deny/human_review/compute 四种决策，并产出哈希链签名的审计日志。人工审批绑定单次精确调用，支持 Slack/Teams/PagerDuty。本地运行，无账号；hook 无法看见脚本内部，README 自述其非沙箱。
 
 ## 筛选速览
 
@@ -20,26 +20,27 @@ Lelu 是一个本地运行的 agent 安全组件，分两部分：hook 部分通
 
 ## 能力要点
 
-- hook 接入 Claude Code/Codex，拦截 rm -rf、密钥读取、数据外发等操作
-- engine 通过 HTTP 提供 allow/deny/human_review/compute 四种决策，审批绑定到精确调用一次
-- 策略支持 YAML、OPA/Rego、Cedar 与参数级 CEL 条件
-- 审计日志带签名与哈希链，可重放、导出证据或推送 SIEM
+- hook 形式接入 Claude Code/Codex，含 shadow 模式渐进启用
+- 独立引擎输出 allow/deny/human_review/compute 四种决策
+- 策略支持 YAML、OPA/Rego、Cedar 与 CEL 参数条件
+- 哈希链审计日志可验证、重放并导出 SIEM
 
 ## 适用场景
 
-- 阻止编码 agent 删除主目录或读取 .env、SSH 密钥
-- 自建 agent 的敏感操作（如退款）需人工审批
-- 对 agent 会话做可验证的审计留痕与 SIEM 接入
+- 阻止编码 agent 执行 rm -rf 主目录等危险命令
+- agent 读取密钥后的数据外发转人工审批
+- 为自建 agent 加授权与审计层
+- 团队通过 Slack/PagerDuty 审批高危工具调用
 
 ## 场景标签
 
-`Agent 框架` `网络安全` · 领域:Agent 开发
+`网络安全` · 领域:学习与行业
 
 ## 证据(README 行号)
 
-> L86: **With the engine, an approval covers one exact call, once**, unless the reviewer chooses to grant more (docs/APPRO
+> L6:  Lelu blocks Claude Code and Codex from deleting your home folder, and stops for you on force-pushes,
+> L82: |Rules|Built in, plus your own in a JSON file|YAML, OPA/Rego, Cedar, and conditions on arguments|
 > L93: It's one HTTP call from any language or framework. Lelu sits next to your policy engine and identity provider, not 
-> L116: Works with OpenAI, Anthropic, LangChain, LangGraph, CrewAI, Strands Agents, Vercel AI SDK and MCP.
 
 ## 星数曲线
 
@@ -55,4 +56,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-28 · 置信度 high · 依据 README sha `b43182319a2d` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-30 · 置信度 high · 依据 README sha `4900a63cc8c9` · [字段定义](../../DATASET.md)*

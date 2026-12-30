@@ -1,10 +1,10 @@
 # bimwright/rvt-mcp
 
-⭐ 248 · C# · Apache-2.0 · 推送 2026-12-28 · [GitHub](https://github.com/bimwright/rvt-mcp) · [官网](https://bimwright.dev/rvt-mcp) · 组织维护
+⭐ 248 · C# · Apache-2.0 · 推送 2026-12-28 · [GitHub](https://github.com/bimwright/rvt-mcp) · [官网](https://bimwright.dev/rvt-mcp) · 组织维护 · 中文 README
 
-**供 MCP AI 客户端操作本地 Autodesk Revit 的 .NET 网关**
+**将 MCP 客户端接入本地 Autodesk Revit 的 .NET 网关，操作 BIM 模型**
 
-本地运行的 Model Context Protocol 网关，通过 .NET 10 stdio 服务器与按年份编译的 Revit 进程内插件，把支持 MCP 的 AI 客户端（Claude、Codex、OpenCode 等）接入本地 Autodesk Revit 2022-2027 会话。提供 24 个工具集共 266 个类型化工具（裸启动 68 个），覆盖 BIM 元素查询与编辑、视图/图纸、明细表、MEP 与结构建模、几何碰撞检查、多格式导出及本地 Roslyn C# 脚本执行。传输为本机回环 TCP/命名管道并带 token 认证，无云端中继；含 --read-only、PID/文档固定、警告回滚等安全控制。要求 Windows 与完整版 Revit（Viewer 不支持），Apache-2.0 许可。
+本地运行的 Model Context Protocol 网关，通过 .NET API 将支持 MCP 的 AI 客户端连接到本机的 Autodesk Revit 2022-2027 会话，提供 266 个类型化工具（24 个工具集），覆盖 BIM 元素查询与编辑、视图与图纸管理、明细表与参数、MEP/结构构件、几何检测、多格式导出及本地 Roslyn C# 脚本执行。传输为本地回环 TCP 或命名管道，带令牌认证；提供 `--read-only`、PID/文档确认、警告回滚等安全控制。需 Windows 桌面版 Revit，不支持 Revit Viewer，许可证 Apache-2.0。
 
 ## 筛选速览
 
@@ -20,27 +20,27 @@
 
 ## 能力要点
 
-- 24 个工具集共 266 个类型化 MCP 工具，覆盖查询、建模、明细表、导出、C# 脚本
-- 本地回环 TCP/命名管道传输，token 认证，无云端中继
-- 安全控制：--read-only（107 个只读工具）、PID/文档固定、警告回滚、原子批处理
-- 支持 Revit 2022-2027 六个年度版本与 15 种界面语言
+- 266 个 MCP 工具、24 个工具集，覆盖查询/建模/图纸/导出/C# 脚本
+- 本地回环传输与令牌认证，`--read-only` 模式下 107 个只读工具
+- 写入需 PID 与活动文档确认，未批准的警告默认回滚
+- 支持 Revit 2022-2027 六个版本，含代理辅助安装流程
 
 ## 适用场景
 
-- 用 AI 客户端检查模型、批量修改元素类型并读取回结果
-- 让 agent 给门窗图元添加标注并生成可点击定位的报告
-- 读取明细表字段与行、标记重复编号并导出 CSV
-- 通过 revit_send_code_to_revit 在 Revit 内运行受控 C# 脚本
+- 让 AI 客户端查询与批量修改 Revit 模型元素
+- 自动生成视图、图纸、标注并导出 PDF/IFC/DWG 等格式
+- 用自然语言检查明细表数据并导出 CSV
+- 在 Revit 内运行 AI 生成的 C# 脚本（可用开关禁用）
 
 ## 场景标签
 
- · 领域:AEC/BIM 工具
+ · 领域:建筑/工程/BIM 自动化
 
 ## 证据(README 行号)
 
 > L5:  Local Model Context Protocol (MCP) gateway for Autodesk Revit 2022-2027.
+> L18: `rvt-mcp` connects MCP-capable AI clients (Claude, Antigravity, Codex, Grok Build, Pi, OpenCode, Devin, Kilo, Herme
 > L23: |Architecture|.NET 10 MCP stdio server + in-process per-year Revit add-in|
-> L25: |Tool surface|266 typed tools across 24 toolsets (68 bare default)|
 
 ## 星数曲线
 
@@ -56,4 +56,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-27 · 置信度 high · 依据 README sha `a858d49b96d0` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-30 · 置信度 high · 依据 README sha `ac8076c1b971` · [字段定义](../../DATASET.md)*

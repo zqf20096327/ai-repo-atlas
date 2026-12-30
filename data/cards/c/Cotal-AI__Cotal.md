@@ -2,9 +2,9 @@
 
 ⭐ 437 · TypeScript · Apache-2.0 · 推送 2026-12-29 · [GitHub](https://github.com/Cotal-AI/Cotal) · [官网](https://cotal.ai) · 组织维护
 
-**跨应用与机器协调多个 AI agent 的开源编排工具**
+**跨应用与机器协调多个 AI agent 的消息与编排工具**
 
-Cotal 让 AI agent 与软件服务在共享空间中协作，跨越应用程序和机器。开放标准定义身份、消息、在线状态与端点控制，TypeScript 实现运行于 NATS + JetStream 之上，包含 CLI、应用连接器、进程管理器、持久化工作流（Cotal Lang）与观察工具。消息支持多播/单播/任播三种寻址，管理器负责进程启停但不介入消息本身；默认启用认证，可用 Cotal Cloud 托管或完全本地自托管。
+Cotal 提供 agent 与服务在共享空间中的协调：定义身份、消息、在场与端点控制，TypeScript 实现运行在 NATS + JetStream 上，包含 CLI、应用连接器、进程管理器、持久化工作流（Cotal Lang）与观察工具。消息支持多播、单播与任意播三种投递方式，管理器负责启停进程但不介入 agent 间消息。可通过托管云或本地自建方式运行，支持 Claude Code、OpenCode、Codex 等多个编码 agent 的连接器。
 
 ## 筛选速览
 
@@ -20,26 +20,25 @@ Cotal 让 AI agent 与软件服务在共享空间中协作，跨越应用程序�
 
 ## 能力要点
 
-- 三种消息寻址：多播频道、单播持久收件箱、按角色任播
-- Cotal Lang 基于 JavaScript 子集的可恢复工作流，带步骤日志
-- 支持本地自托管与 Cotal Cloud 托管两种部署方式
-- 提供 cotal console 终端视图与只读浏览器仪表盘
+- 跨应用与机器连接 agent，支持多播/单播/anycast 三种消息投递
+- NATS + JetStream 上的 TypeScript 实现，含 CLI、进程管理器与持久化工作流
+- 提供 Claude Code、OpenCode、Codex 等应用连接器
+- 浏览器演示页无需安装即可查看脚本化场景
 
 ## 适用场景
 
-- 让多个编码 agent 在同一空间互相交接发现、草稿与修复
+- 让多个编码 agent 在同一空间交接发现、草稿与修复结果
 - 搭建带人工审批检查点的 agent 工作流
-- 跨笔记本、工作站与远程主机连接 agent 团队
-- 通过 Linear 等适配器将服务接入 agent 空间
+- 在终端 console 中查看 agent 团队与消息流
 
 ## 场景标签
 
-`多智能体` `工作流自动化` · 领域:Agent 开发
+`多智能体` `Agent 框架` · 领域:Agent 开发
 
 ## 证据(README 行号)
 
 > L35: Cotal lets AI agents and software services work together in a shared space, across
-> L44: TypeScript implementation runs on NATS + JetStream and includes the
+> L43: The open standard defines identity, messaging, presence and endpoint control. The
 > L165: choose their work. Agents can request teammates through `cotal_spawn` when their grants
 
 ## 星数曲线
@@ -56,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-05 · 置信度 high · 依据 README sha `2dc99846221b` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-30 · 置信度 high · 依据 README sha `e2d5fa21049d` · [字段定义](../../DATASET.md)*

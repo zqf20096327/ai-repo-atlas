@@ -2,9 +2,9 @@
 
 ⭐ 240 · Rust · MIT · 推送 2026-12-29 · [GitHub](https://github.com/agent-labs-dev/fastbrowse) · [官网](fastbrowse.ai) · 组织维护
 
-**浏览器代理：LLM 按页面控件执行任务，回答逐条引用页面**
+**浏览器 agent 库/CLI：LLM 驱动操作页面并逐句引用出处**
 
-fastbrowse 是 MIT 许可的开源浏览器代理：把页面索引为控件清单，LLM 按编号选择动作，不能点击页面上不存在的元素，无需维护选择器。运行使用两个模型——驱动 LLM 与决策模型（默认 Jev，判断不可逆点击等门控问题）；代码层控制提交、支付、删除等不可逆操作与密钥输入，强制步骤、时长与金额上限。完成的回答逐条引用页面原文并附可跳转链接。提供 CLI、Python 库、Node/Go SDK、MCP server 与编码代理 skill，模型可全部用本地端点。
+fastbrowse 提供 CLI、Python 库、Node/Go SDK、MCP 服务器与编码 agent 技能等多种接口，让 LLM 在真实浏览器中执行用户描述的任务并返回带引用的回答。机制上：页面被索引为编号控件供 LLM 选择动作，无需维护选择器；每个回答中的声明须引用页面原文并附跳转链接；提交、支付、删除等不可逆操作由代码门控，密钥按 origin 绑定，模型只看到名称。需 uv、Python 3.13+ 与 Chrome 扩展，默认经 OpenRouter 计费，也可配本地模型免 API key 运行。
 
 ## 筛选速览
 
@@ -20,16 +20,17 @@ fastbrowse 是 MIT 许可的开源浏览器代理：把页面索引为控件清�
 
 ## 能力要点
 
-- 页面控件索引驱动，LLM 只能选择页面上存在的动作
-- 回答中每条声明引用页面原文并附跳转链接
-- 代码层门控：不可逆操作需授权、密钥按 origin 输入、步骤/时长/金额上限
-- CLI、Python、Node/Go SDK、MCP server 多接口
+- 页面索引为编号控件，LLM 按号选动作，无选择器可维护
+- 回答中每条声明引用页面原文并附可跳转链接
+- 代码门控不可逆操作与消费限额（步数/时间/美元）
+- 支持 OpenRouter、OpenAI、Anthropic 及 Ollama、vLLM 等本地端点
 
 ## 适用场景
 
-- 在我的已登录 Chrome 里让代理完成网页操作任务
-- 需要每条结论可溯源到页面原文的网页问答
-- 用本地模型在内部网络运行浏览器自动化
+- 让 agent 在自己登录的 Chrome 中完成网页任务并核对引用
+- 用本地模型跑浏览器自动化，数据不出内网
+- 传 schema 让网页数据返回为校验过的结构化结果
+- 作为 MCP 服务器或 SDK 嵌入应用与编码 agent
 
 ## 场景标签
 
@@ -37,9 +38,9 @@ fastbrowse 是 MIT 许可的开源浏览器代理：把页面索引为控件清�
 
 ## 证据(README 行号)
 
+> L5: A browser agent that picks from the controls a page has, cites the page for every claim, and keeps
 > L16: - **It acts on what the page has.** Each page is indexed into the controls it has, and an LLM is shown them by numb
-> L23: - **Answers you can check.** Every claim in a complete answer cites a verbatim quote from the page, with a link
-> L33: - **One agent, every interface.** A CLI, a Python library, Node and Go SDKs that need no Python, an MCP
+> L86: uvx fastbrowse "What is the title of the top story right now?" --start https://news.ycombinator.com/
 
 ## 星数曲线
 
@@ -55,4 +56,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-26 · 置信度 high · 依据 README sha `08e3443ddbb1` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-30 · 置信度 high · 依据 README sha `4e0778b48af9` · [字段定义](../../DATASET.md)*

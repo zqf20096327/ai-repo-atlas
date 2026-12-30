@@ -1,10 +1,10 @@
 # zidniryi/unbagrnd
 
-⭐ 221 · Rust · MIT · 推送 2026-12-29 · [GitHub](https://github.com/zidniryi/unbagrnd) · [官网](https://zidniryi.space/unbagrnd/) · 个人维护
+⭐ 221 · Rust · MIT · 推送 2026-12-29 · [GitHub](https://github.com/zidniryi/unbagrnd) · [官网](https://zidniryi.space/unbagrnd/) · 个人维护 · 中文 README
 
-**跨平台离线 AI 抠图与放大桌面应用，含自托管 API**
+**本地运行的 AI 抠图与放大桌面应用，多平台离线使用**
 
-基于 Tauri（Rust 后端）的图像背景移除与放大应用，覆盖 macOS/Windows/Linux/Android。抠图通过 ONNX Runtime 在本地运行 IS-Net 模型，支持多模型切换、批量处理、笔刷修边、AI 放大（Real-ESRGAN）、抠图导出与证件照/电商尺寸预设。另提供 docker compose 部署的自托管 REST API，复用同一推理核心。安装器从 Releases 页下载，模型首次使用时下载后离线运行；Android 版含 AdMob 广告。
+基于 Tauri + Rust 的桌面/移动应用，通过 ONNX Runtime 在本地运行 IS-Net 等 background-removal 模型生成抠图，附 Real-ESRGAN 2×/4× 放大；支持批量处理、笔刷修复、边缘羽化、背景填充、证件照/电商尺寸预设、alpha 遮罩导出。MIT 许可，无云 API 与账号；模型首次使用时一次性下载后完全离线。BEN2/BEN3 模型需要约 2.3–3.4 GB 内存。另提供自托管的 REST API 封装同一推理核心，Docker 部署。
 
 ## 筛选速览
 
@@ -20,17 +20,17 @@
 
 ## 能力要点
 
-- ONNX Runtime 本地推理 IS-Net 模型，多模型可选并本地缓存
+- IS-Net/BEN2/BEN3 多模型可选，ONNX Runtime 本地推理，模型缓存后离线使用
 - Real-ESRGAN 2×/4× 放大，模型内置应用内
-- 批量处理、边缘羽化/平滑、alpha 蒙版导出、多种尺寸预设
-- 自托管 REST API 与桌面端共用同一 Rust 推理核心
+- 批量处理支持统一背景/阴影/命名模板/ZIP 导出
+- 自托管 REST API 复用同一推理核心，docker compose 一键启动
 
 ## 适用场景
 
-- 无网络环境下本地批量去除图片背景
-- 为商品图批量生成统一底色/阴影/尺寸的输出
-- 自托管 API 在自己服务器上提供抠图服务
-- 导出 alpha 蒙版供设计工具做图层蒙版
+- 批量给电商产品图换背景并输出平台尺寸
+- 离线环境下给证件照换红/蓝底
+- 把抠出的 alpha 遮罩导入设计工具做图层蒙版
+- 自建服务器批量提供抠图 API
 
 ## 场景标签
 
@@ -39,8 +39,8 @@
 ## 证据(README 行号)
 
 > L16: A small desktop app that uses AI to remove the background from images —
-> L99: unbagrnd runs IS-Net "general use"
-> L101: Segmentation"*, ECCV 2022) as an ONNX model, via the `ort`
+> L103: unbagrnd runs IS-Net "general use"
+> L262: A self-hosted REST API wrapping the exact same on-device background-removal
 
 ## 星数曲线
 
@@ -56,4 +56,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-26 · 置信度 high · 依据 README sha `5f7a47aa49eb` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-30 · 置信度 mid · 依据 README sha `45ebd9dcfbb2` · [字段定义](../../DATASET.md)*

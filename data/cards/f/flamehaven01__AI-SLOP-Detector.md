@@ -2,9 +2,9 @@
 
 ⭐ 139 · Python · MIT · 推送 2026-12-29 · [GitHub](https://github.com/flamehaven01/AI-SLOP-Detector) · [官网](https://flamehaven.space/work/ai-slop-detector/) · 个人维护
 
-**检测 AI 生成代码中空壳函数与虚假文档的静态分析器**
+**检测表面完成实则有缺陷代码的本地静态分析工具**
 
-面向 Python、JS/TS、Go、Rust 的本地静态分析工具，读取代码而不运行，报告空函数、吞错误、未用参数、虚假文档等 57 条规则的告警，并给每个文件 0-100 分。分析不调用模型、不需要 API key、无网络请求，同一输入输出字节级相同的 JSON。面向开发者与 AI agent：提供终端/HTML/PDF 报告、CI 门禁（soft/hard 模式）、VS Code 插件，以及带 SHA-256 绑定与 snapshot/prove 回执的 AI 工单流程，人工最终复核。JS/TS 空壳审查为实验性可选项。
+本地运行的静态分析 CLI：按 57 条规则扫描 Python/JS/TS/Go/Rust 代码，识别空函数、吞异常、未使用参数、todo!() 等“看似完成”的缺陷，输出 0-100 缺陷分。三步流程：查找问题、生成绑定文件 SHA-256 的 AI 工作单（含 VERIFY 问题与禁用修补约束）、用 snapshot/prove 对比修复前后判定警告是被修复还是被隐藏。不调用 API、不下载模型、扫描不联网，输出确定性可复现。提供 VS Code 扩展、MCP server 与 Claude Code 技能，不判定代码作者是否为 AI，且不自动批准任何修改。
 
 ## 筛选速览
 
@@ -20,16 +20,16 @@
 
 ## 能力要点
 
-- 57 条规则覆盖 Python(39)/JS/TS(8)/Go(6)/Rust(4)，本地确定性输出
-- snapshot/prove 回执区分真修复与压制/删除函数等虚假消除
-- 面向 agent 的 AI 工单（ai-md 格式，SHA-256 绑定文件字节）与 MCP server
-- 提供 VS Code 插件与 GitHub Actions CI 门禁
+- 57 条规则覆盖 Python(39)/JS-TS(8)/Go(6)/Rust(4)，每文件 0-100 缺陷分
+- AI 工作单绑定文件 SHA-256，禁止用抑制注释等手段隐藏警告
+- snapshot/prove 对比修复前后，区分 FIXED_CANDIDATE 与 suppressed
+- 纯本地确定性运行：无 API key、无模型下载、扫描期无网络调用
 
 ## 适用场景
 
-- 在 CI 中拦截含空壳函数的 AI 生成代码合入
-- 审计 AI agent 修改代码后告警是否真被修复
-- review 时按工单逐项核对 agent 的修复声明
+- CI 门禁中拦截含空实现或吞异常的代码合入
+- 给编码 agent 下发带约束条件的修复工作单并核验结果
+- 审查 AI 生成代码中表面完成但实际为空壳的函数
 
 ## 场景标签
 
@@ -37,9 +37,9 @@
 
 ## 证据(README 行号)
 
-> L10:  No API key. No model download. No network calls during analysis.
-> L42: and gives every file a 0-100 score (higher = more warning signs). It does not
-> L49: - **Local only**: no API key, no model download, no network call during a scan
+> L9: Finds code that looks finished but is not, hands it to you or your coding agent,
+> L54: The tool never edits your code and never approves a change. **A person decides.**
+> L61: - **Local only**: no API key, no model download, no network call during a scan
 
 ## 星数曲线
 
@@ -55,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-24 · 置信度 high · 依据 README sha `946c122b946b` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-30 · 置信度 high · 依据 README sha `90c091b35c42` · [字段定义](../../DATASET.md)*

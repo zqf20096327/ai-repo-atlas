@@ -2,9 +2,9 @@
 
 ⭐ 169 · CC0-1.0 · 推送 2026-12-28 · [GitHub](https://github.com/ElNiak/awesome-ai-cybersecurity) · 个人维护
 
-**网络安全领域 AI 资源清单：为从业者与研究者组织学习与研究素材**
+**AI 在网络安全领域的资源策展清单（工具/论文/指南）**
 
-按 Gartner PPDR 模型（预测/预防/检测/响应/监控）与技术层（网络/终端/应用/用户/流程行为）组织的 AI+网络安全资源聚合清单。条目分为三类：可用于渗透测试各阶段的工具（含 AI 增强的 IDS、漏洞扫描、恶意软件分析）、 securing AI SaaS 的实践框架与工具、按 ML 技术（回归/分类/聚类）组织的综述论文与书籍。本身不提供可运行软件，仅收录与注释外部资源。
+以 Awesome 清单形式组织 AI 与网络安全交叉领域的资源，按 Gartner PPDR 模型（预测/预防/检测/响应/监控）与技术层（网络/终端/应用/用户）分类，收录渗透测试、恶意软件分析、漏洞发现与修补、逆向工程、安全运营与威胁情报等方向的工具与项目；另设 Securing AI SaaS 章节，覆盖 NIST AI RMF、MITRE ATLAS、OWASP 等安全框架与案例、工具、论文和教程。面向安全从业者、研究人员与爱好者。README 未提供安装或运行方式，仅以链接与条目描述形式呈现。
 
 ## 筛选速览
 
@@ -20,26 +20,27 @@
 
 ## 能力要点
 
-- 按 PPDR 五阶段与技术层双层维度组织条目
-- 覆盖渗透测试、恶意软件分析、IDS/IPS、威胁情报等子领域
-- 收录 LLM 安全工具（garak、promptfoo、PentestGPT）
-- 附综述论文、教程与认证资源
+- 按 PPDR 模型与技术层双维度分类组织条目
+- 覆盖渗透测试、恶意软件分析、漏洞发现、逆向工程、威胁情报等方向
+- 含 Securing AI SaaS 章节（NIST AI RMF、MITRE ATLAS、OWASP 等框架）
+- 收录论文综述、教程与认证资源
 
 ## 适用场景
 
-- 为安全团队调研 AI 检测与响应工具
-- 研究者查找入侵检测/恶意软件分类的综述文献
-- 了解 LLM 安全测试与红队工具生态
+- 查找某类网络安全任务（如入侵检测、恶意软件分类）可用的 AI 工具
+- 了解 AI 系统自身安全风险的框架与最佳实践
+- 检索 ML 用于入侵检测/网络异常检测的综述论文
+- 规划网络安全方向的职业学习路径
 
 ## 场景标签
 
-`精选清单` `网络安全` `科研工具` · 领域:学习与行业
+`精选清单` `网络安全` · 领域:学习与行业
 
 ## 证据(README 行号)
 
 > L5: # Awesome AI in Cybersecurity
+> L7: Welcome to the ultimate list of resources for AI in cybersecurity.
 > L8: This repository aims to provide an organized collection of high-quality resources to help professionals, researchers
-> L10: ## Contents
 
 ## 星数曲线
 
@@ -55,4 +56,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-11-27 · 置信度 high · 依据 README sha `7e0cdfdc2813` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-30 · 置信度 high · 依据 README sha `002c8083658e` · [字段定义](../../DATASET.md)*

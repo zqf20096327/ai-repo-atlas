@@ -2,9 +2,9 @@
 
 ⭐ 88 · Python · Apache-2.0 · 推送 2026-12-29 · [GitHub](https://github.com/agenticfabriq/mnemiq) · [官网](https://www.agenticfabriq.com/mnemiq) · 组织维护
 
-**可调优的文本转 SQL 引擎：在自有数据库上问答与评测**
+**可调优、可评测的开源 text-to-SQL 引擎**
 
-Apache-2.0 的 text-to-SQL 引擎，模型仅提出 SQL，确定性层强制只读、权限、方言编译与 EXPLAIN 校验后决定是否执行，拒绝时说明缺失列而非给出假答案。九阶段流水线（检索、语义增强、生成、decider、执行、验证）以配置项暴露，支持命名 profile 与 mnemiq sweep 自动寻优；内置评测 harness，按返回数据而非 SQL 字符串判分，区分对/拒/错三类结果；快速入门用 uv 管理依赖并生成演示 SQLite 库。
+在用户自己的数据库上回答自然语言问题的开源引擎（Apache-2.0），将问题到 SQL 之间的各阶段（模型选择、schema 检索、语义增强、拒绝阈值、行列策略）暴露为可读改的配置项。模型仅在中间阶段生成 SQL，前后由确定性层把关：只读、权限过滤、方言编译、EXPLAIN 校验，不合规即拒绝并说明原因。内置评测 harness 按返回数据而非字符串比对打分，区分正确/拒绝/错误三类结果；评分器 beacon 为独立仓库。通过 uv 运行，不依赖 Docker。
 
 ## 筛选速览
 
@@ -20,16 +20,17 @@ Apache-2.0 的 text-to-SQL 引擎，模型仅提出 SQL，确定性层强制只�
 
 ## 能力要点
 
-- 模型提议、确定性层裁决的执行前校验（只读/权限/EXPLAIN）
-- 流水线各阶段可配置：模型、检索量、语义增强层级、拒绝阈值
-- 内置评测 harness，支持 BIRD/Spider 基准与自建问题集判分
-- 任意 OpenAI 兼容 /v1 端点（vLLM/Ollama/llama.cpp 等）均可接入
+- 管道各阶段以命名 profile 配置，请求可不重启切换
+- 确定性 decider 层：只读、权限先行、EXPLAIN 校验，失败给出拒绝原因
+- 语义增强分 Tier 0-2，含代码值溯源（TTL/SKOS/OWL 或字典）
+- 评测 harness 支持自建问题集及 BIRD/Spider 基准，逐题结果可溯源
 
 ## 适用场景
 
-- 让业务同事用自然语言查询数据库并保留 SQL 审计轨迹
-- 在自己仓库上实测 text-to-SQL 准确率并调优配置
-- 通过行/列策略控制模型可见与可查的数据范围
+- 在自有数仓上评测 text-to-SQL 方案的真实准确率并调参
+- 为数据库提供带权限控制的自然语言问答接口
+- 通过 MCP/HTTP API 向 agent 或 Open WebUI 暴露数据库问答能力
+- 按行/列策略限制模型可见与可查的数据范围
 
 ## 场景标签
 
@@ -38,7 +39,7 @@ Apache-2.0 的 text-to-SQL 引擎，模型仅提出 SQL，确定性层强制只�
 ## 证据(README 行号)
 
 > L7: An open-source engine that answers natural-language questions over your database, built so that
-> L42: mnemiq is the engine and the evaluation harness for doing that.
+> L39: mnemiq is built to make both halves answerable. It is Apache-2.0, runs inside your own environment
 > L108: The evaluation harness is part of the engine, not a separate research project. It runs a question
 
 ## 星数曲线
@@ -55,4 +56,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-11-29 · 置信度 low · 依据 README sha `5dcf22362678` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-30 · 置信度 mid · 依据 README sha `c204dfe0f758` · [字段定义](../../DATASET.md)*

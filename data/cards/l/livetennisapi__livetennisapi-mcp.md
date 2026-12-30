@@ -2,9 +2,9 @@
 
 ⭐ 125 · TypeScript · MIT · 推送 2026-12-28 · [GitHub](https://github.com/livetennisapi/livetennisapi-mcp) · [官网](https://docs.livetennisapi.com) · 组织维护
 
-**给 MCP 客户端中的 LLM agent 提供实时网球比分与赔率的 MCP 服务器**
+**让 Claude/Cursor 等 MCP 客户端读取实时网球比分、赔率与胜率的 MCP server**
 
-Live Tennis API 的 MCP 服务器，向 Claude、Cursor、Zed、Codex 等 MCP 客户端暴露约 25 个只读工具：进行中/即将开始的比赛、比分、球员、赛程、排名、赔率、比赛统计，以及 1968–2022 历史战绩档案与模型胜率分析。按 FREE/BASIC/PRO/ULTRA 四档计划分级开放工具，遇档位限制时以普通结果返回可读的升级说明而非错误；提供 stdio（密钥留在本地）与托管 Streamable-HTTP 两种端点。分发方式为 npx 按需拉取，需 Node 20+ 与 API key。
+面向 Live Tennis API 的 MCP server：将实时比分、赛程、球员与赛事检索、1968–2022 历史档案与 H2H、赔率、排名、比赛统计、击球级 charting 及模型胜率封装为约 25 个只读工具（全部 GET）。数据按 FREE/BASIC/PRO/ULTRA 四档订阅分级，配额按分钟/日限制；遇配额墙时返回可读的升级提示而非裸 403。通过 npx 以 stdio 本地运行（密钥留在本机），也提供托管 Streamable-HTTP 端点与自托管 systemd 脚本。要求 Node 20+。
 
 ## 筛选速览
 
@@ -20,26 +20,26 @@ Live Tennis API 的 MCP 服务器，向 Claude、Cursor、Zed、Codex 等 MCP �
 
 ## 能力要点
 
-- 约 25 个只读 MCP 工具，覆盖实时比分、赔率、排名、统计与 1968–2022 历史档案
-- 档位感知：命中计划限制时返回可读说明与升级指引，check_api_status 可诊断 key 所在档位
-- 支持 stdio 本地运行（key 不离开本机）与托管 Streamable-HTTP 端点
-- 附带 polymarket-tennis Agent Skill，提供市场对齐与结算规则参考（仅观察，不下单）
+- 约 25 个只读工具覆盖实时比分、赔率、排名、历史档案、模型胜率
+- 分层感知：超档时以正常结果返回所需档位与升级指引
+- stdio 本地运行保 key 不出本机，另提供托管 HTTP 端点与自托管脚本
+- 附带 Claude Code 插件与 polymarket-tennis Agent Skill
 
 ## 适用场景
 
-- 在 Claude/Cursor 中直接问询正在进行的网球比赛比分与胜负概率
-- 查询球员排名、交手记录与历史大满贯成绩做数据研究
-- 体育交易场景下结合 Polymarket/Kalshi 规则核对网球市场数据
+- 在 Claude 里直接问正在进行的比赛比分与球员近期战绩
+- 查询跨时代 H2H 与 1968 年以来的比赛档案
+- 获取比赛赔率与模型胜率辅助分析
 
 ## 场景标签
 
-`数据分析` · 领域:效率与自动化
+ · 领域:体育数据/API 工具接入
 
 ## 证据(README 行号)
 
 > L5: **MCP server for the Live Tennis API.**
+> L7: Give Claude, Cursor, Zed or any MCP client live tennis scores, players and
 > L9: statistics, charting and model win-probability tools are included, and require
-> L51: ## Tools
 
 ## 星数曲线
 
@@ -55,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-19 · 置信度 mid · 依据 README sha `01dacb8567f3` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-30 · 置信度 mid · 依据 README sha `17f7d85c9e22` · [字段定义](../../DATASET.md)*

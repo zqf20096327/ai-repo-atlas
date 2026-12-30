@@ -1,10 +1,10 @@
 # wudahua/MCP_CREO_MechDog
 
-⭐ 105 · C · MIT · 推送 2026-12-29 · [GitHub](https://github.com/wudahua/MCP_CREO_MechDog) · 中文 README
+⭐ 105 · C · MIT · 推送 2026-12-29 · [GitHub](https://github.com/wudahua/MCP_CREO_MechDog) · 组织维护 · 中文 README
 
-**让 AI 客户端通过 MCP 直接在 Creo 中生成可编辑参数化模型**
+**让 AI 客户端经 MCP 在 Creo 中直接参数化建模的服务**
 
-本地 stdio MCP 服务，把 PTC Creo 官方 C/C++ Pro/TOOLKIT 封装为 130 个工具，供 Claude Desktop、Cursor 等 AI 客户端用自然语言在 Creo 中创建原生可编辑的参数化特征树（草图、拉伸、旋转、孔、钣金、装配、工程图、曲面），产出 .prt/.asm 而非导出网格。每次修改后自动保存并从磁盘重载核对特征、尺寸与体积；提供 revision 保护与失败回滚，几何计算全在本机 Creo 进程内完成。限制：仅 Windows，需自备 Creo 9/10/12、Toolkit SDK、MSVC 编译环境与 PTC 许可；Toolkit 串行单通道，不适合复杂自由曲面造型。
+本地 stdio MCP 服务，由机械狗社区开源，将 PTC Creo 官方 C/C++ Pro/TOOLKIT 封装为 130 个公开工具，供 WorkBuddy、Claude Desktop、Cursor 等 AI 客户端以自然语言在本机 Creo 中生成带草图、尺寸、约束与特征树的 .prt/.asm 文件。能力覆盖草图、拉伸、旋转、孔、钣金、装配、工程图、放样与翼型；每次修改后自动保存并重载核对特征、尺寸与体积，内置 revision 版本保护与失败回滚。限制：仅支持 Windows x64 与 Creo 9/10/12，需自备 Creo 许可与 Toolkit SDK，Toolkit 为串行单通道不排队。
 
 ## 筛选速览
 
@@ -20,26 +20,25 @@
 
 ## 能力要点
 
-- 调用 Creo 官方 Toolkit 创建可二次编辑的原生特征树
-- 保存即自动重载校验（saved_file_reloaded_and_verified）
-- revision 版本保护、执行入口状态守卫与失败自动回滚
-- 内置面向 AI 客户端的建模 skill 手册与工程配方
+- 封装官方 Creo Toolkit 为 130 个 MCP 工具，生成原生可编辑特征树
+- 每次建模后自动保存并从磁盘重载核对（saved_file_reloaded_and_verified）
+- 内置 revision 版本保护、入口状态守卫与失败自动回滚
+- 自带调用端建模 skill 手册，随仓库持续更新
 
 ## 适用场景
 
-- 一句话让 AI 在 Creo 中生成参数化零件
-- 批量修改尺寸/生成设计变体
-- AI 驱动的草图→实体→装配→工程图工作流
+- 用自然语言一句话生成参数化零件并保存校验
+- 批量修改已有模型尺寸、生成变体
+- 从草图到钣金、装配、工程图的 AI 驱动建模流程
 - 接管已有 Creo 模型继续修改
 
 ## 场景标签
 
-`代码生成` · 领域:编码与开发
+ · 领域:机械 CAD/AI 工具集成
 
 ## 证据(README 行号)
 
 > L22: **MCP_CREO_MechDog** 是由 **机械狗社区** 发起并开源的本地 MCP 服务（stdio）。它把 PTC Creo 官方 C/C++ Pro/TOOLKIT 封装成标准工具（当前 130 个公开工具，完整清单
-> L20: > 让 AI 客户端通过 MCP，直接在 Creo Parametric 里创建**原生可编辑的参数化特征**——不是导出死网格，也不是脚本录屏模拟。
 > L56: |CAD 与 SDK|Creo Parametric 9 / 10 / 12 及**对应版本的 Toolkit C/C++ SDK**（Creo 11 / 13 也可按同样方式适配，详见 Issue #26）|
 
 ## 星数曲线
@@ -56,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-28 · 置信度 high · 依据 README sha `fa577b71e428` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-30 · 置信度 high · 依据 README sha `7bd9059a5d3b` · [字段定义](../../DATASET.md)*

@@ -1,18 +1,18 @@
 # gaaiyun/joinquant-skill
 
-⭐ 95 · Python · NOASSERTION · 推送 2026-12-28 · [GitHub](https://github.com/gaaiyun/joinquant-skill) · 个人维护 · 中文 README
+⭐ 95 · Python · NOASSERTION · 推送 2026-12-28 · [GitHub](https://github.com/gaaiyun/joinquant-skill) · 组织维护 · 中文 README
 
-**给 Coding Agent 用的聚宽量化策略 API 知识库与代码检查工具**
+**让 AI 编程助手生成并检查聚宽 A 股回测策略的技能包**
 
-面向 Cursor、Claude Code、Codex 等 coding agent 的 JoinQuant 平台技能包：包含 14 类聚宽 API reference、5 个策略骨架模板、AST 静态 lint 脚本、API 搜索 CLI、9 个因子示例与本地因子研究模块，并可将搜索/生成/lint 暴露为 MCP 工具。定位是让 Agent 写策略前先查证 API、避免编造函数与混用运行环境；仓库不实现回测引擎，lint 通过不能证明无未来数据或策略有效，收益与实盘验证仍需在聚宽平台完成。CLI 无需第三方依赖，可选依赖含 jqdatasdk、MCP SDK 等。
+以 Agent Skill、MCP、CLI 三种形式提供的聚宽策略辅助工具：通过中文描述交易规则，由编程助手（Claude Code/Codex/Cursor）生成均线、多因子、ETF 轮动等策略代码；提供 7 个只读 MCP 工具用于查询聚宽 API 文档、生成策略与检查代码，覆盖未来数据引用、停牌/涨跌停判断等问题。安装依赖 Git 与 Python 3.10+，生成的策略需粘贴到聚宽策略编辑器运行回测。
 
 ## 筛选速览
 
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-ecosystem` | LLM/agent 周边工具 |
-| 许可风险 | `permissive` | NOASSERTION |
-| 部署形态 | `library` | 以包/库形式分发 |
+| 许可风险 | `none` | NOASSERTION |
+| 部署形态 | `None` |  |
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |
 | 安装摩擦 | `low` | 无编译、无系统依赖或容器化 |
@@ -20,27 +20,25 @@
 
 ## 能力要点
 
-- 14 类 API reference 按任务路由加载，附带 API 原始文档搜索
-- strategy_lint.py 做 AST 静态检查已知错误与可疑 API
-- 5 类策略骨架模板 CLI 生成（单股/多因子/ETF轮动/动量/均值回归）
-- MCP server 暴露 jq_* 工具（搜索、lint、骨架生成、研报 prompt）
+- 提供 7 个只读 MCP 工具供编程助手查文档、生成与检查策略
+- 支持生成均线、多因子、ETF 轮动、动量、均值回归等策略类型
+- 代码检查覆盖可疑 API 调用、未来数据引用、停牌与涨跌停遗漏
+- 支持用本地数据做因子检验与研报逻辑转策略
 
 ## 适用场景
 
-- 让 Cursor/Claude Code 等 Agent 生成可在聚宽运行的策略代码
-- 对已有聚宽策略做本地静态检查后再回平台回测
-- 从自持研报 PDF 提取文本并生成策略候选代码（LLM 调用由用户完成）
-- 本地配合 jqdatasdk 做因子 IC 与分组收益研究
+- 用中文描述规则让 AI 生成聚宽回测策略
+- 核对 get_price 等聚宽 API 的参数与返回值
+- 把研报中的选股逻辑转成策略草稿并回测
 
 ## 场景标签
 
-`金融量化` · 领域:学习与行业
+`金融量化` `代码生成` · 领域:编码与开发
 
 ## 证据(README 行号)
 
-> L19: 给 Coding Agent 使用的聚宽（JoinQuant）API 知识库、策略骨架与代码检查工具。
-> L23: 本仓库把聚宽 API 资料、策略骨架、静态检查、因子示例、研报解析流程和 MCP 工具放在同一个 skill 中。Agent 可以按任务加载所需资料，人也可以直接使用其中的 CLI。
-> L266: `cwd` 必须指向完整仓库。如果客户端找不到 `python`，先运行 `python -c "import sys; print(sys.executable)"`，再把输出的绝对路径填入 `command`。服务会暴露 A
+> L3:  用中文描述交易规则，让 AI 生成聚宽回测策略。
+> L14:  MCP 接入 通过 7 个只读工具，让编程助手查文档、生成策略和检查代码
 
 ## 星数曲线
 
@@ -56,4 +54,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-10-23 · 置信度 mid · 依据 README sha `c98883e3f2ee` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-30 · 置信度 high · 依据 README sha `308c48728ad1` · [字段定义](../../DATASET.md)*

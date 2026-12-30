@@ -2,9 +2,9 @@
 
 ⭐ 124 · C++ · MIT · 推送 2026-12-29 · [GitHub](https://github.com/Witek902/Caissa) · 个人维护
 
-**UCI 兼容的 C++ 国际象棋引擎，NNUE 评估**
+**面向棋手/开发者的 C++ NNUE 国际象棋引擎**
 
-由 Michał Witanowski 自 2021 年起用 C++ 从零编写的 UCI 兼容国际象棋引擎，MIT 许可。采用自定义神经网络评估（在 205 亿自对弈局面上训练），支持常规棋、FRC 与 DFRC 变体，配合 Syzygy 残局库（至 7 子）。搜索实现包含 Negamax、PVS、多线程、MultiPV 等机制。用户可在 UCI 图形界面中运行，或按 CPU 指令集（AVX-512/BMI2/NEON 等）下载对应发行版二进制，或用 Makefile/CMake 自行编译；网络文件 .pnn 构建时自动下载。
+从零用 C++ 编写的 UCI 兼容国际象棋引擎，MIT 许可。采用自定义 NNUE 风格神经网络评估（在 20.5+ 亿自对弈局面训练），支持常规棋、FRC 与 DFRC 变体、Syzygy 残局库（至 7 子）、多线程与 MultiPV 搜索。提供各 CPU 架构预编译可执行文件，也可用 Makefile 或 CMake 从源码编译；网络文件构建时自动下载。运行于任何 UCI 兼容棋类 GUI。
 
 ## 筛选速览
 
@@ -20,17 +20,16 @@
 
 ## 能力要点
 
-- UCI 协议完整支持，可在任意 UCI 棋类 GUI 中运行
-- 自定义 NNUE 风格神经网络评估，205 亿自对弈局面训练
-- 支持 Syzygy 残局库（至 7 子）与 FRC/DFRC 变体
-- 按 CPU 指令集提供多种二进制变体（AVX-512/BMI2/AVX2/NEON 等）
+- 自定义 NNUE 评估网络，训练于 20.5+ 亿自对弈局面
+- 支持 Syzygy 残局表库（最多 7 子）与 FRC/DFRC 变体
+- 多线程搜索、MultiPV、置换表与大页内存优化
+- 提供 AVX-512/AVX2/BMI2/NEON 等多种 CPU 架构变体
 
 ## 适用场景
 
-- 在 UCI 棋类 GUI 中对弈或分析棋局
-- 多线程分析多条变化线路（MultiPV）
-- 加载不同 .pnn 网络文件测试评估强度
-- 研究引擎搜索与 NNUE 推理实现
+- 在 UCI 兼容棋类 GUI 中进行人机对弈或引擎对局
+- 分析棋局多分支变化与胜负概率（WDL）
+- 在国际象棋引擎评级列表中参与测试
 
 ## 场景标签
 
@@ -39,8 +38,8 @@
 ## 证据(README 行号)
 
 > L13: **Caissa** is a strong, UCI-compatible chess engine written from scratch in C++ since early 2021 by Michał Witanows
-> L55: - ✅ **UCI Protocol** — full Universal Chess Interface support
 > L56: - ✅ **Neural Network Evaluation** — custom NNUE-style evaluation, see Neural Network
+> L87: `(32×768 + 59808 threats + 4560 pawn pairs → 768) × 2 → 16 → 32 → 1` — dual-perspective feature transformer (one ac
 
 ## 星数曲线
 
@@ -56,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-11-28 · 置信度 high · 依据 README sha `a4834a67a6ae` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-30 · 置信度 high · 依据 README sha `8825f11e4542` · [字段定义](../../DATASET.md)*

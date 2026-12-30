@@ -2,15 +2,15 @@
 
 ⭐ 82 · Shell · MIT · 推送 2026-12-28 · [GitHub](https://github.com/SashaMIT/24-7-ai-orchestrator) · 个人维护
 
-**用 Claude Code 全天候调度云端与本地模型的 AI 实验室蓝图**
+**让 Claude Code 24/7 编排云端与本地模型的混合 AI 实验室蓝图**
 
-一份搭建混合 AI 实验室的指南型仓库：由一个常驻的 Claude Code 会话担任总编排者，按心跳与告警日志唤醒，将构建、初审、复审、设计等任务作为可由云端模型或自有硬件上本地模型填充的"槽位"分配执行；合并前要求两个不同模型家族的审查与本地完整测试套件通过。提供 PDF 指南、docs 目录（概念、硬件、设置、流水线、安全、教训等）与模板脚本，从单台 Mac 起步可逐步扩展到多机实验室。
+一份搭建混合 AI 实验室的蓝图文档：以一个常驻 Claude Code 会话作为主导工程师，将构建、评审、测试等任务拆为槽位，云端 CLI 与自有硬件上的本地模型均可填充。规则包括双评审须来自不同 AI 家族、全量测试在本机运行、评审与测试通过前不合并，编排器经心跳与告警日志被唤醒并汇报进度。内容含设置指南（PDF）、三档预算方案、文档集与模板脚本。所有配置以示例实验室为具体案例，并给出小规模替代方案。
 
 ## 筛选速览
 
 | 维度 | 判定 | 备注 |
 |---|---|---|
-| AI 角色 | `ai-ecosystem` | LLM/agent 周边工具 |
+| AI 角色 | `ai-knowledge` | 知识聚合/清单类 |
 | 许可风险 | `permissive` | MIT |
 | 部署形态 | `None` |  |
 | 模型依赖 | locked-api |  |
@@ -20,25 +20,26 @@
 
 ## 能力要点
 
-- 槽位化任务分配：云端与本地模型可互换填充同一角色
-- 合并门槛：两家族审查 + 本地完整测试套件通过才可合并
-- 15 分钟心跳与告警日志驱动的 24/7 编排循环
-- 三档预算分层方案，从单 Mac 起步
+- 槽位化任务分配：云端 AI 与本地模型可互换填充构建/评审/设计角色
+- 固定规则：评审者须来自与构建者不同的 AI 家族，评审+全量测试通过才合并
+- 三档预算分层：从单台 Mac 起步到四台 DGX Spark 加两台 Mac Studio
+- 经 15 分钟心跳与告警日志唤醒编排器，手机远程审批关键操作
 
 ## 适用场景
 
-- 搭建全天候自动编码与审查的 AI 工作流
-- 在自有硬件上逐步承接云端模型的工作负载
-- 按角色组合多家云端 CLI 与本地开源模型
+- 用自有硬件搭建全天候运行的 AI 编码流水线
+- 把部分编码/评审工作从云端配额迁移到本地模型
+- 从单台 Mac 起步逐步扩展多机 AI 实验室
 
 ## 场景标签
 
-`编码 Agent` · 领域:编码与开发
+`编码 Agent` `多智能体` · 领域:Agent 开发
 
 ## 证据(README 行号)
 
-> L3: An AI coding assistant that waits for you to type is idle most of the day, and one that checks its own work lets its
+> L1: # 24/7 AI Orchestrator
 > L59: Every role in the lab is a slot, not a fixed product: each one can be filled by a cloud AI or by a model on your ow
+> L96: 1. **Keep a Mac awake.** In Terminal: `sudo pmset -a sleep 0` and `sudo pmset -a autorestart 1`.
 
 ## 星数曲线
 
@@ -54,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-23 · 置信度 high · 依据 README sha `2aee0b02b811` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-30 · 置信度 high · 依据 README sha `2ce0b4d40dec` · [字段定义](../../DATASET.md)*

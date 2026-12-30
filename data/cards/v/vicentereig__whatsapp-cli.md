@@ -2,9 +2,9 @@
 
 ⭐ 215 · Go · 推送 2026-12-29 · [GitHub](https://github.com/vicentereig/whatsapp-cli) · [官网](https://oss.vicente.services/whatsapp-cli/) · 个人维护
 
-**把 WhatsApp 消息收发接入 codex/claude 等 AI 编码工具的 CLI**
+**给 Codex/Claude 等 AI 工具接入 WhatsApp 的命令行工具**
 
-Go 编写的独立命令行工具，基于 WhatsApp Web 多设备协议接入 WhatsApp。扫码认证后可持续同步消息到本地 SQLite 数据库，支持发送文本消息、列出与搜索消息、搜索联系人、群聊收发、下载媒体附件；所有命令返回结构化 JSON，便于脚本与 AI 工具解析。需持有活跃 WhatsApp 账号的手机，会话约 20 天需重新扫码；不下载媒体本体，仅存元数据。提供 Homebrew、预编译二进制、源码与 go install 四种安装方式。
+基于 WhatsApp Web 多设备协议的独立 CLI，通过 QR 码认证后可持续同步消息到本地 SQLite 数据库，支持收发文本消息、搜索聊天与联系人、群组消息和媒体附件下载；所有命令返回结构化 JSON，便于脚本与 AI 工具（如 Codex、Claude Code）解析调用。单个编译二进制约 21MB，无运行时依赖，会话约 20 天有效。限制：send 仅支持文本消息，不下载媒体内容本体，仅存元数据。
 
 ## 筛选速览
 
@@ -20,20 +20,21 @@ Go 编写的独立命令行工具，基于 WhatsApp Web 多设备协议接入 Wh
 
 ## 能力要点
 
-- 单二进制 21MB、零运行时依赖，所有命令输出结构化 JSON
-- 扫码认证持久会话（约 20 天自动重连），本地 SQLite 存储、无云依赖
-- 支持消息收发/搜索、群聊、联系人检索与媒体附件下载
-- 预编译产物附 SHA-256 校验与 Sigstore cosign 签名
+- 单文件二进制，全部命令返回结构化 JSON
+- QR 码认证，会话自动重连约 20 天
+- 消息、联系人、群组本地 SQLite 存储与搜索
+- 提供 Homebrew、预编译二进制、go install 等多种安装方式
 
 ## 适用场景
 
-- 让 Codex/Claude Code 等 AI 编码工具代为读写 WhatsApp 消息
-- 用 shell 脚本、cron 或 CI/CD 自动化发送 WhatsApp 通知
+- 在 shell 脚本或 cron 任务中自动化收发 WhatsApp 消息
+- 让 Codex/Claude Code 等工具读取和操作 WhatsApp 会话
 - 导出并分析 WhatsApp 聊天记录
+- 在 WhatsApp 之上构建自定义工具
 
 ## 场景标签
 
- · 领域:通讯消息/开发者工具
+ · 领域:开发者工具/消息自动化
 
 ## 证据(README 行号)
 
@@ -54,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-24 · 置信度 high · 依据 README sha `0b6bf7f97556` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-30 · 置信度 high · 依据 README sha `752f74535dfa` · [字段定义](../../DATASET.md)*

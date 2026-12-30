@@ -1,10 +1,10 @@
 # smallchao/EvoForge
 
-⭐ 84 · 推送 2026-12-29 · [GitHub](https://github.com/smallchao/EvoForge) · [官网](https://evoforge.cc) · 个人维护
+⭐ 84 · 推送 2026-12-29 · [GitHub](https://github.com/smallchao/EvoForge) · [官网](https://evoforge.cc) · 组织维护 · 中文 README
 
-**具备记忆与技能沉淀能力的桌面智能体工作台**
+**本地优先的 agent 驱动游戏世界生成工作台，可导出 Godot/UE5**
 
-基于 Rust 和 Tauri 构建的本地优先桌面智能体工作台，覆盖 Windows 与 macOS。内置浏览器、终端、文件与 Git 面板，按“目标→计划→执行验证→交付→蒸馏”循环运行：任务后自动将可复用动作序列沉淀为技能、偏好写入记忆，并由内置策展器定期合并去重。支持三种沙箱级别、全文搜索历史会话、通过官方 CLI 一键接入 GitHub/Cloudflare/Supabase 及任意 MCP 服务器。仓库仅托管发布与问题跟踪，声明非开源（非商业许可），通过 GitHub Releases 分发安装包。
+Rust + Tauri 构建的桌面应用，核心是程序化世界引擎与自演化 agent 内核的组合：agent 通过与玩家相同的协议驱动引擎，按 8 层制作管线从种子与参数生成 2D/3D 世界，执行回放、时间线分叉、逐像素对象 ID 检查与遮挡修复，最终交付为原生桌面可执行文件、单文件 WebGPU 页面或可编辑的 Godot/UE5 工程。仓库声明其非开源、采用非商业许可，提供 Windows/macOS 安装包，运行需自行配置模型 provider 的 API key。
 
 ## 筛选速览
 
@@ -20,26 +20,26 @@
 
 ## 能力要点
 
-- 任务后自动蒸馏技能并写入记忆，内置策展器定期合并去双
-- 浏览器/终端/文件/Git 一体化面板与目标模式（令牌预算内自主执行）
-- 三种沙箱级别、破坏性操作强制确认与审计日志
-- MCP 服务器（stdio/远程 HTTP/OAuth）接入与官方 CLI 一键连接
+- 8 层世界美术与视觉 QA 管线，含自动遮挡检测与区域修复
+- 同一 game 目录可交付 Native/WebGPU/Godot 4.8/UE5 四种目标，Godot/UE5 输出可编辑工程
+- 运行后反思沉淀 skills 与 memory，带审核队列、账本与回滚机制
+- 三档沙箱（read-only/workspace-write/full-access），macOS Seatbelt 与 Windows Job Objects 隔离
 
 ## 适用场景
 
-- 让智能体长期积累项目经验，避免每次任务从零开始
-- 在一个窗口内完成浏览器、终端、文件与 Git 的操作任务
-- 托管长时间运行的目标任务并审计其执行过程
+- 用自然语言描述并生成可玩的 2D/3D 游戏世界
+- 将程序化世界导出为 Godot/UE5 可编辑工程继续开发
+- 在本地运行长期自动化 agent 任务并审计其学习产物
 
 ## 场景标签
 
-`GUI 自动化` `浏览器自动化` · 领域:效率与自动化
+`编码 Agent` · 领域:编码与开发
 
 ## 证据(README 行号)
 
-> L3:  Most AI agents start every day from zero. EvoForge remembers everything it learned yesterday.
-> L29:     B --> C([Execute & Verify<br/><small>browser · terminal · files · git</small>])
-> L35: After every task, EvoForge **reflects on the run**: action sequences worth repeating are distilled into **skills**,
+> L3:  The Agent-Native World Engine & Self-Evolving Desktop Workbench
+> L5:  Describe a world. An agent builds it, plays it, visually inspects and repairs it, and ships editable projects to Na
+> L99: ## 🧠 The Self-Evolving Agent Kernel & Workbench
 
 ## 星数曲线
 
@@ -55,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-10-23 · 置信度 high · 依据 README sha `3a80e863d784` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-30 · 置信度 high · 依据 README sha `6a8372a045c8` · [字段定义](../../DATASET.md)*

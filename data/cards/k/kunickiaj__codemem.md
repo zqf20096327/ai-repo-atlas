@@ -2,9 +2,9 @@
 
 ⭐ 87 · TypeScript · MIT · 推送 2026-12-29 · [GitHub](https://github.com/kunickiaj/codemem) · [官网](https://codemem.sh) · 个人维护
 
-**为 OpenCode/Claude Code 等编码 agent 提供跨会话持久记忆**
+**为 OpenCode/Claude Code 等 agent 提供跨会话持久编码记忆**
 
-codemem 是面向 OpenCode、Claude Code、Codex、Pi 等编码 agent 的持久化记忆插件：自动捕获会话中的决策、死路与仓库特有陷阱，存入本地 SQLite，经 FTS5 BM25 词法检索与 sqlite-vec 语义检索合并重排后，自动注入后续提示。支持多 agent 共享同一项目级存储、P2P 跨机器同步、本地 Web 查看器与远程 MCP 访问。observer 处理调用用户配置的模型，可能产生费用；Linux 需设环境变量跳过 ONNX Runtime GPU 下载。
+codemem 为 OpenCode、Claude Code、Codex 和 Pi coding agent 提供跨会话、跨机器的持久化编码记忆：自动捕获决策、死胡同与仓库特定陷阱，并在后续提示中自动注入相关上下文。存储采用本地 SQLite，检索结合 FTS5 BM25 词法搜索与 sqlite-vec 语义搜索后合并重排；支持点对点同步共享项目记忆、内置本地 Web 查看器、OAuth 保护的远程 MCP 端点。限制：要求 Node.js 24.15+，Linux 需设置 ONNXRUNTIME_NODE_INSTALL=skip 跳过 GPU provider 下载，observer 处理使用用户配置的模型提供商可能产生费用，0.53 升级前需备份数据库。
 
 ## 筛选速览
 
@@ -20,26 +20,25 @@ codemem 是面向 OpenCode、Claude Code、Codex、Pi 等编码 agent 的持久�
 
 ## 能力要点
 
-- 自动上下文注入：相关记忆无需手动搜索即可进入后续提示
-- 混合检索：FTS5 BM25 词法 + sqlite-vec 语义，合并重排
-- 本地优先存储于 SQLite，支持 P2P 同步与团队共享
-- 通过 MCP 端点暴露 memory_session_search 等 15 个记忆工具
+- BM25 词法 + sqlite-vec 语义的混合检索并合并重排
+- 自动上下文注入：记忆直接进入提示，无需手动搜索
+- OpenCode 1/2 双版本插件与 Claude Code 插件支持
+- 本地 SQLite 存储，可选点对点同步与团队共享
 
 ## 适用场景
 
-- 新会话中让 agent 记得此前的技术决策及其原因
-- 在多台机器或队友之间同步项目编码知识
-- 为多个编码 agent 共享同一份项目记忆库
+- 新会话中让 agent 记起之前任务的决策与原因
+- 团队间共享项目编码知识与踩坑记录
+- 在多台机器间同步项目记忆
 
 ## 场景标签
 
-`Agent 记忆` · 领域:Agent 开发
+`编码 Agent` `Agent 记忆` · 领域:Agent 开发
 
 ## 证据(README 行号)
 
 > L8: codemem is persistent coding memory across sessions, machines, and teammates for OpenCode, Claude Code, Codex, and t
-> L12: - **Local-first storage** — memories live in SQLite on your machine; observer processing uses your configured model
-> L13: - **Hybrid retrieval** — FTS5 BM25 lexical search + sqlite-vec semantic search, merged and re-ranked
+> L14: - **Automatic injection for OpenCode 1 and 2** — the plugin injects context into every prompt, no manual steps; the
 
 ## 星数曲线
 
@@ -55,4 +54,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-28 · 置信度 high · 依据 README sha `57d2457bb737` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-30 · 置信度 high · 依据 README sha `789a3b8733d5` · [字段定义](../../DATASET.md)*

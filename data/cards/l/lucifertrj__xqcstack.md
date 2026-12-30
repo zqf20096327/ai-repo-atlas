@@ -2,9 +2,9 @@
 
 ⭐ 74 · Python · MIT · 推送 2026-12-29 · [GitHub](https://github.com/lucifertrj/xqcstack) · 个人维护
 
-**给编码 Agent 用的 xQc 风格提示词技能包（9 个）**
+**为编程 Agent 提供 xQc 风格提示词技能包的插件仓库**
 
-从 xQc 直播编程片段整理出的 Agent Skills 集合，共 9 个技能：并行子代理分发（swarm）、构建循环（cook-mode）、评审循环（good-cop-bad-cop）、提示词翻译、氛围审查、游戏开发术语参考等。以插件/技能包形式安装到 Claude Code、Codex、Antigravity、Grok Build 等编码代理，技能按触发词或命令调用，并附 Python 校验脚本与评测脚本。声明为粉丝项目，与 xQc 无关联，MIT 许可。
+一组 Agent Skills，收集自 xQc 直播中的 vibe coding 提示风格，面向 Claude Code、Codex、Antigravity、Grok Build 等编程 Agent 安装使用。包含 9 个技能：swarm 将任务拆分给并行子代理、cook-mode 构建循环、narrate-it 游玩测试循环、good-cop-bad-cop 评审循环、translator 提示词翻译、aura-check 输出审计、game-glossary 游戏开发参考等，各自绑定触发短语或斜杠命令。提供各 Agent 的插件市场安装命令、skills CLI 安装方式与手动复制目录的替代路径，并附带离线校验脚本与通过 claude -p 运行的评测脚本。
 
 ## 筛选速览
 
@@ -13,22 +13,23 @@
 | AI 角色 | `ai-ecosystem` | LLM/agent 周边工具 |
 | 许可风险 | `permissive` | MIT |
 | 部署形态 | `library` | 以包/库形式分发 |
-| 模型依赖 | — | README 未给出锁定关系 |
+| 模型依赖 | locked-api |  |
 | 硬件要求 | — | 无带数字的原话,不猜 |
 | 安装摩擦 | `low` | 无编译、无系统依赖或容器化 |
 | 成熟度 | — | 结构信号不足 |
 
 ## 能力要点
 
-- 9 个 Agent Skills：并行子代理、构建循环、评审循环、提示词翻译等
-- 支持 Claude Code / Codex / Antigravity / Grok Build 插件安装，另有 skills CLI 通用安装
-- 提供 python3 校验脚本与基于 claude -p 的评测脚本（含免费离线检查）
+- 9 个技能，各有触发短语与斜杠命令两种调用方式
+- 支持 Claude Code、Codex、Antigravity、Grok Build 等多种编程 Agent 安装
+- 提供 skills CLI 一条命令安装到 Cursor、Copilot、Gemini CLI 等更多 Agent
+- 附带 validate_skills.py 离线校验与 run_evals.py 触发评测脚本
 
 ## 适用场景
 
-- 给编码代理安装多子代理并行协作的提示词流程
-- 按直播梗触发词驱动编码代理的构建与评审循环
-- 在 Cursor/Copilot/Gemini CLI 等代理中复用同一套技能文件夹
+- 让编程 Agent 按 swarm/cook 等工作流拆分和执行编码任务
+- 给 Claude Code 或 Codex 安装一套现成的提示词技能
+- 校验和评测自己的 agent skills 仓库结构
 
 ## 场景标签
 
@@ -37,8 +38,8 @@
 ## 证据(README 行号)
 
 > L5: **Prompt like XQC.** Agent skills taken from xQc's vibe-coding streams, where he builds Roblox games by shouting at 
+> L9: ## Skills
 > L62: One command with the `skills` CLI. It works with Cursor, Codex, Copilot, Gemini CLI, opencode and more. Add `-g` to
-> L82: |Agent|Plugin manifest|Skills folder (copy `skills/*` here)|
 
 ## 星数曲线
 
@@ -54,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-25 · 置信度 high · 依据 README sha `d99215bb5f1b` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-30 · 置信度 high · 依据 README sha `688571ccd073` · [字段定义](../../DATASET.md)*

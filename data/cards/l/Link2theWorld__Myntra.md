@@ -2,9 +2,9 @@
 
 ⭐ 346 · Dart · GPL-3.0 · 推送 2026-12-29 · [GitHub](https://github.com/Link2theWorld/Myntra) · [官网](https://link2theworld.github.io/Myntra/) · 组织维护 · 中文 README
 
-**防止 AI 编程代理泄露真实 IP 的开源桌面应用**
+**防止 AI 编程代理泄露真实 IP 的 Windows/macOS 应用**
 
-面向 Windows 与 macOS 的桌面应用，为运行 AI 编程代理的电脑提供 IP 泄露防护：流量默认经由用户自购服务器（VPS）转出，未走隧道的流量由系统防火墙强制拦截（Windows Filtering Platform/pf/nftables kill switch），TUN 常开、封锁 IPv6、DNS 在服务器端解析、默认阻断局域网与 WSL 逃逸。通过 Mintyx 面板在服务器上部署 VLESS+REALITY、NaiveProxy、Hysteria2 等线路，并提供流量统计、网络日志、指纹检查与服务器桌面化管理。限制：需自备 VPS，UDP 需配套节点，局域网设备默认被阻断需手动加白名单。
+面向在本地运行 AI 编程代理的用户：代理可能绕过代理设置直连网络、查询 ISP DNS 或经 UDP 发送请求，从而暴露真实 IP。Myntra 的做法是不依赖程序自觉——连接期间系统防火墙（Windows Filtering Platform/pf/nftables）阻断所有未进入 TUN 隧道的流量，DNS 解析移到服务器端，IPv6 与默认局域网被封锁，UDP 经 Hysteria2/TUIC 节点承载。服务器由用户自租 VPS，应用内一键部署 VLESS+REALITY、NaiveProxy、Hysteria2 线路。提供指纹检查、流量统计与网络日志，另附禁用条款与 Android 风险提示。
 
 ## 筛选速览
 
@@ -20,26 +20,26 @@
 
 ## 能力要点
 
-- 系统级防火墙 kill switch，开机即阻断隧道外流量
-- 服务器端 DNS 解析、IPv6 全阻断、局域网默认隔离
-- My Fingerprint 检查本机指纹并一键对齐出口时区/语言/地区
-- 通过服务器 App Center 安装并管理 Claude Code、Codex 等工具
+- 防火墙级 kill switch：未走隧道的流量（含转发容器/VM 流量）全部阻断
+- 服务器端 DNS 解析、IPv6 封锁、UDP 经 Hysteria2/TUIC 承载
+- My Fingerprint：检查系统时间区/语言/根证书等与出口匹配度并一键对齐
+- 流量统计与网络日志本地保存，可随时清除
 
 ## 适用场景
 
-- 让 AI 编程代理在电脑上运行命令时不暴露真实 IP
-- 自购 VPS 后一键部署代理线路并图形化管理服务器
-- 检查本机指纹、根证书与隐私设置是否与出口环境一致
+- 在本机运行 Claude Code/Codex 等 AI 编程代理时防止真实 IP 暴露
+- 给家庭成员设备添加访问者，共享自己的服务器出口
+- 核查本机指纹（时区/语言/根证书）是否与出口国家一致
 
 ## 场景标签
 
-`网络安全` · 领域:学习与行业
+ · 领域:网络隐私/安全工具
 
 ## 证据(README 行号)
 
 > L7: Myntra is a free, open-source app for Windows and macOS that helps keep AI coding agents from leaking your real IP a
-> L24: You let an AI agent write code and run commands on your computer, and you don't read every line it runs. It may ign
-> L123: - **Kill switch at the firewall.** Windows Filtering Platform on Windows, pf on macOS, and nftables on Linux
+> L28: So Myntra doesn't count on programs to behave. While it's connected, whatever doesn't go through the tunnel is bloc
+> L173: On Windows and macOS, the home page shows how many conversations Claude, Codex and Antigravity are running at once
 
 ## 星数曲线
 
@@ -55,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-28 · 置信度 high · 依据 README sha `1a8c8e3a6fe2` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-30 · 置信度 high · 依据 README sha `59dd92a8e83b` · [字段定义](../../DATASET.md)*

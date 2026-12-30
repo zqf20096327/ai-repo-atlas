@@ -2,9 +2,9 @@
 
 ⭐ 156 · TypeScript · Apache-2.0 · 推送 2026-12-29 · [GitHub](https://github.com/fazer-ai/agents) · [官网](https://fazer.ai/agents) · 组织维护
 
-**自托管 AI 客服代理平台，替企业接管 WhatsApp 等渠道的接待**
+**自托管的客户服务 AI Agent 平台，支持任意模型**
 
-自托管的多渠道 AI 客服平台：代理可转录语音、读取图片、以文字或语音回复，检索知识库（RAG）、调用 HTTP 工具与 MCP 服务器，执行预约、报价、收款、移动看板卡片，并将对话转接人工团队；渠道经由 Chatwoot 接入 WhatsApp 等多种收件箱。模型接入通过 OpenAI 兼容端点，支持云端与本地模型；部署为 Docker/compose，Coolify 或 Portainer，并提供 CLI 引导式 VPS 安装。Free 版 Apache 2.0，Pro 版为订阅制闭源。
+面向客服场景的自托管 AI Agent 平台：Agent 可转录语音、读取图片、以文本或语音回复、查询知识库（RAG）、通过 HTTP 工具与 MCP 服务器执行操作（预约、报价、移动看板卡片），并支持转接人工坐席。渠道层基于 Chatwoot 实现 WhatsApp 等多渠道接入。运行时为 LangGraph TS，持久化使用 PostgreSQL（pgvector），技术栈为 Bun + TypeScript + React。Free 版 Apache 2.0 开源，Pro 版为专有 EULA，提供多租户与白标能力。
 
 ## 筛选速览
 
@@ -20,16 +20,17 @@
 
 ## 能力要点
 
-- 多模态：音频转写（STT）、语音回复（TTS）、图片与文档识读
-- 任意模型接入：OpenAI/Anthropic/Google/DeepSeek/OpenRouter 及本地模型（Ollama、LM Studio、vLLM）
-- RAG 知识库（pgvector）、HTTP 自定义工具、外部 MCP 服务器与 toolpacks
-- LangGraph TS 运行时，Postgres 持久记忆，人工 handoff 与 Kanban 销售漏斗
+- 多模态：语音转录（STT）、语音回复（TTS）、图片与文档理解
+- 多模型接入：OpenAI/Anthropic/Google/DeepSeek/OpenRouter 及本地模型（Ollama、LM Studio、vLLM）经 OpenAI 兼容端点
+- RAG 知识库（pgvector）、自定义 HTTP 工具与外部 MCP 服务器
+- REST API、MCP 服务器与 Web 控制台三种操作方式，MCP 写操作默认 dry-run
 
 ## 适用场景
 
-- 在 WhatsApp 上用 AI 代理自动接待客户咨询与预约
-- 将现有客服流程接入自托管 AI 代理并保留人工转接
-- 以多收件箱路由方式统一管理多个渠道的客户对话
+- 在自有基础设施上部署 WhatsApp 客服机器人
+- 让 AI 自动处理预约、报价并转接人工坐席
+- 为多个品牌或客户运行隔离的多租户客服服务
+- 通过终端 AI 引导脚本在 VPS 上一键搭建整套环境
 
 ## 场景标签
 
@@ -39,6 +40,7 @@
 
 > L19: **fazer.ai agents** é a plataforma self-hosted de agentes de IA que tocam o atendimento: transcrevem áudios, leem i
 > L24: - 🧠 **Qualquer modelo, inclusive local:** OpenAI, Anthropic, Google, DeepSeek, OpenRouter ou modelos locais (Ollama
+> L57: - Runtime **LangGraph TS** com memória durável por conversa (checkpointer no Postgres).
 
 ## 星数曲线
 
@@ -54,4 +56,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-27 · 置信度 high · 依据 README sha `805c21dcc584` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-30 · 置信度 high · 依据 README sha `4410dde82f77` · [字段定义](../../DATASET.md)*

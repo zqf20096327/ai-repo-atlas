@@ -2,9 +2,9 @@
 
 ⭐ 102 · JavaScript · MIT · 推送 2026-12-29 · [GitHub](https://github.com/zou172866/Antigravity-agy-cmd) · 个人维护 · 中文 README
 
-**Google Antigravity 的任务路由与守卫插件**
+**给 Antigravity 开发者的插件：测试不过不放行、按任务自动路由**
 
-面向 Google Antigravity Desktop/IDE 的插件，在后台按任务规模路由指令：1–2 个文件的小任务直接执行，3 个以上文件或高风险改动先出计划待批准，批处理与多模块任务匹配 swarm/workflow 等原生流程。内置 Stop-hook 自动重试（默认 3 次，可 1–50 或无限），拦截假绿测试掩蔽、弱化断言与零编辑假完成；读-only Plan Mode 下阻止 exit_plan_mode 绕过，付费命令默认关闭。提供右侧 Auto-Router 面板管理更新与设置，支持 Ed25519 签名清单的静默更新与回滚。
+面向 Google Antigravity Desktop/IDE 的插件，在后台为编码 agent 提供守卫与自动路由：按改动规模决定直接执行或先出计划审批；通过 Stop 钩子让失败测试/构建阻止提前结束并自动重试（可设上限）；拦截假绿灯掩码、削弱断言、可执行桩与零编辑假完成；重复失败时切换只读诊断或 Boost 子智能体；右侧 Auto-Router 面板提供模式、档位与更新管理。提供一键安装脚本、离线 ZIP、git clone 与 npx 独立规则等安装方式。
 
 ## 筛选速览
 
@@ -20,26 +20,27 @@
 
 ## 能力要点
 
-- 按改动规模路由：小任务直通，大改动先计划后执行
-- Stop-hook 自动重试，测试失败阻止提前停止
-- 反捷径守卫：拦截 || true 假绿掩蔽与可执行 stub，零额外配额
-- 侧边面板一键更新，支持国内镜像与签名校验回滚
+- Stop-hook 自动重试：测试不过阻止提前停止，可设 1–50 或无限上限
+- Anti-shortcut 完整性守卫：零额外配额拦截假绿灯、弱断言与桩代码
+- 按任务规模路由：小改动直通，≥3 文件先出计划等审批
+- 免费档保护与付费档 Boost 自动派工（DeepCoder/DeepInvestigator）
 
 ## 适用场景
 
-- 防止 coding agent 在测试未通过时宣布完成
-- 免费额度账户避免误触付费命令
-- 多模块批量改动按计划与子智能体调度执行
+- 让编码 agent 修 bug 时不被失败测试提前中断
+- 防止 agent 用 || true 或弱断言伪造测试通过
+- 大改动强制先出计划并阻止绕过只读 Plan Mode
+- 免费账号避免误触付费专属命令
 
 ## 场景标签
 
-`编码 Agent` `多智能体` `工作流自动化` · 领域:Agent 开发
+`编码 Agent` · 领域:编码与开发
 
 ## 证据(README 行号)
 
 > L7: **Guardrail & auto-router plugin for Google Antigravity Desktop / IDE: never stop on failing tests · fresh-perspecti
-> L75: - **Scope-aware routing**: small edits run straight through; ≥3 files or risky changes wait for a plan; batch and m
-> L34: **Active immediately after reload:** **Free-Tier Protection**, **Auto-Retry (3×)**, and the zero-quota **Anti-Short
+> L22: Use the pinned installer for **Windows, macOS or Linux on x64 or ARM64**. It selects the matching Go ZIP and verifi
+> L73: Coding agents still announce "all done" on red tests, mask failures with `|| true` or weakened assertions, skip app
 
 ## 星数曲线
 
@@ -55,4 +56,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-28 · 置信度 high · 依据 README sha `15145aa00d4e` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-30 · 置信度 high · 依据 README sha `fc94969fd131` · [字段定义](../../DATASET.md)*

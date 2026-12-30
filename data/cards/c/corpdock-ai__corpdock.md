@@ -2,9 +2,9 @@
 
 ⭐ 941 · TypeScript · NOASSERTION · 推送 2026-12-28 · [GitHub](https://github.com/corpdock-ai/corpdock) · 组织维护 · 中文 README
 
-**中小企业私有部署的 AI Agent 办公工作台**
+**中小企业自托管 AI Agent 工作台：知识库+审批+三端融合**
 
-面向 100 人以下中小企业的开源 AI Agent 工作台，Go 后端 + React 前端，通过 Docker Compose 单机部署 6 个容器。核心机制：知识库检索与溯源问答（PG17 pgvector 混合检索、部门 RBAC 隔离）、34 项工具的断网沙箱执行、通用人工确认门控（HITL）、飞书/钉钉/企业微信三端群聊接入、内置部门 RBAC MCP Server 与 OpenAI 兼容网关、10 大 Go 接口可插拔替换。要求 Docker 与 Docker Compose 环境，模型调用依赖外部 API Key 或本地 Ollama。
+以 Docker Compose 单机交付的企业 Agent 平台：Go 控制面 + React Web + PostgreSQL pgvector + 对象存储等 6 容器组成，接入飞书/钉钉/企业微信与 Web 四端。功能含知识库检索溯源问答、34 项工具的 Agent 执行与断网沙箱、通用人工确认门控（HITL）、循环上限守卫、KV 缓存复用与部门 RBAC 权限隔离。模型经 OpenAI 协议直连多家厂家或本地 Ollama，另内置 MCP Server 与 OpenAI 兼容网关。部署要求 Docker、Docker Compose 与 Git。
 
 ## 筛选速览
 
@@ -20,27 +20,27 @@
 
 ## 能力要点
 
-- 飞书/钉钉/企业微信三端融合 + Web 工作台四端统一入口
-- 通用人工确认门控（HITL），支持执行前修改工具参数与拒绝重规划
-- 10 大 Go 接口全链路可插拔（RAG/解析/精排/存储/沙箱/IM）
-- 内置部门 RBAC MCP Server 与 OpenAI 兼容 API 网关
+- 单机 Docker Compose 部署，6 容器静置内存约 730 MiB
+- 通用 HITL 审批：技能与内置工具执行前可配置暂停确认
+- 静态前缀 KV 缓存编排与部门/个人预算熔断降级
+- 10 大 Go 接口可插拔（检索/解析/存储/沙箱/IM 等）
 
 ## 适用场景
 
-- 让员工在企业群聊里 @助手 查制度、审操作、问知识库
-- 用自有服务器私有化部署企业 AI 助手，数据留在内网
-- 给部门知识库配权限隔离并做离职资产交接
-- 给 Agent 配置循环上限与人工审批控制执行风险
+- 在公司内网自建受管控的企业 AI 助手工作台
+- 把知识库问答接入飞书/钉钉/企业微信办公群
+- 对 Agent 写文件、跑脚本设置执行前人工审批
+- 涉密环境用本地模型零外发部署知识问答
 
 ## 场景标签
 
-`多智能体` `AI 助手` `RAG` · 领域:Agent 开发
+`AI 助手` `文档问答` `RAG` · 领域:对话与助手
 
 ## 证据(README 行号)
 
-> L7:  CorpDock 企坞：面向 100 人以下中小企业的轻量开源企业级 AI Agent 办公工作台，单机 Docker 3 分钟部署，融合知识库、断网沙箱、MCP 与飞书/钉钉/企业微信三端办公群
-> L117: - **不锁任何模型厂家**：管理后台可视化配置 **DeepSeek、通义千问、智谱 GLM、Kimi、豆包、OpenAI、Claude、Gemini、vLLM 及本地 Ollama**，支持对话主备模型自动故障转移，还能用「
-> L121: - **通用人工确认门控（Universal HITL）**：像给 AI 装上“银行 U 盾”——不只外部 MCP，连**单个技能（`SKILL.md`）**与**内置写文件/跑脚本工具**都能配置执行前暂停审批；确认卡片直观展
+> L10:  CorpDock（企坞）— 专为中小企业打造的轻量开源企业级 AI Agent 工作台
+> L29: > **一台 2核4G / 4核8G 普通小主机 + 一条 `docker compose up -d`**，3 分钟拥有属于自己公司的私有 AI 办公工作台：**飞书 / 钉钉 / 企业微信三端融合** · **内置 RBAC 
+> L106:  01 知识检索与溯源问答：多格式解析、混合重排、原文溯源、部门硬隔离。02 自主干活与文件交付：34 项工具、断网沙箱、人工确认与审批。03 团队文档与三端融合：团队文档、三端群聊、预算熔断。
 
 ## 星数曲线
 
@@ -56,4 +56,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-24 · 置信度 high · 依据 README sha `f07539f37cde` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-30 · 置信度 high · 依据 README sha `ea68e0be38e6` · [字段定义](../../DATASET.md)*

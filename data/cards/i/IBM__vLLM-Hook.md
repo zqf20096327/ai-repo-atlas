@@ -2,9 +2,9 @@
 
 ⭐ 187 · Python · Apache-2.0 · 推送 2026-12-29 · [GitHub](https://github.com/IBM/vLLM-Hook) · [官网](https://arxiv.org/abs/2603.06588) · 组织维护
 
-**vLLM 插件库：让开发者检查与操控模型内部状态**
+**面向开发者的 vLLM 插件：检查与操控模型内部状态**
 
-MIA（vLLM-Hook）是 IBM Research 发起的 vLLM 插件库，提供对运行于 vLLM 推理引擎的大模型的内部状态检查、分析与操控能力，包括注意力模式/注意力头/隐藏态捕获与激活转向干预，无需改写模型文件。支持离线（MiaLLM）与服务器（vllm serve + MiaClient）两种运行方式，默认在 CUDA graphs 下运行；要求 vLLM 0.32 的 V2 model runner、Linux、NVIDIA GPU（CUDA 13 驱动，在 H100 80GB 上验证）。提供注意力追踪安全护栏、重排序、幻觉检测等示例应用。
+IBM Research 开发的 vLLM 插件库（MIA），用于在 vLLM 推理引擎上检查、分析与干预大模型内部操作，包括注意力模式、注意力头、激活值的动态捕获与 activation steering。提供两种运行方式：进程内引擎（MiaLLM）或服务端（vllm serve + MiaClient）。要求 Linux、NVIDIA GPU（CUDA 13）、vLLM V2 model runner，默认运行在 CUDA graphs 下，捕获与 steering 带来几个百分点的解码吞吐开销。支持张量并行，不支持流水线并行。通过 git clone 源码安装。
 
 ## 筛选速览
 
@@ -21,26 +21,24 @@ MIA（vLLM-Hook）是 IBM Research 发起的 vLLM 插件库，提供对运行于
 ## 能力要点
 
 - 模型无关的 vLLM 插件系统，不重写模型文件
-- 支持内部状态捕获（hidden states、Q/K、attention）与激活转向
-- 默认保留引擎 CUDA graphs，捕获/转向开销为解码吞吐的百分之几
-- 支持张量并行（部分用例）与 rpc/disk 两种存储方式
+- 内省（hidden states、Q/K 捕获）与干预（activation steering）能力
+- CUDA graphs 默认开启，捕获与 steering 保持引擎 CUDA graphs
+- 示例应用：安全护栏、重排序、幻觉检测、增强指令跟随
 
 ## 适用场景
 
-- 在 vLLM 服务运行时捕获与分析注意力/隐藏态
-- 通过激活转向增强指令遵循
-- 构建模型内安全护栏与幻觉检测
-- 调试开放权重模型的内部行为
+- 分析部署在 vLLM 上的模型注意力与激活行为
+- 在推理服务中运行安全护栏与幻觉检测
+- 通过 activation steering 增强指令跟随
 
 ## 场景标签
 
- · 领域:LLM 基础设施/模型内部检查与操控
+ · 领域:LLM 推理基础设施/可解释性
 
 ## 证据(README 行号)
 
 > L10: MIA is a plugin library designed to let developers and researchers **inspect**, **analyze**, and **steer** the inte
-> L118: MIA registers itself as a vLLM plugin, so every vLLM engine in this environment loads it: without
-> L290: vLLM-Hook MIA was started by IBM Research.
+> L18: MIA is vLLM-Hook for vLLM 0.32 and its V2 model runner, under CUDA graphs by default. Two ways to run it:
 
 ## 星数曲线
 
@@ -56,4 +54,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-17 · 置信度 high · 依据 README sha `80834ec99b9f` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-30 · 置信度 high · 依据 README sha `7e33b418dccf` · [字段定义](../../DATASET.md)*

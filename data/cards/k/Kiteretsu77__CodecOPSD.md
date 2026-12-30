@@ -1,17 +1,17 @@
 # Kiteretsu77/CodecOPSD
 
-⭐ 244 · Python · Apache-2.0 · 推送 2026-12-28 · [GitHub](https://github.com/Kiteretsu77/CodecOPSD) · [官网](https://kiteretsu77.github.io/CodecOPSD_website/) · 个人维护
+⭐ 244 · Python · Apache-2.0 · 推送 2026-12-28 · [GitHub](https://github.com/Kiteretsu77/CodecOPSD) · [官网](https://kiteretsu77.github.io/CodecOPSD_website/) · 组织维护
 
-**视频生成模型的条件 token 剪枝与 LoRA 蒸馏加速工具包**
+**面向 MiniMax-H3 视频/图像生成模型的条件 token 剪枝加速工具库**
 
-CodecOPSD 是针对 MiniMax-H3 Ref2VA、MiniMax-H3-Image 等序列式生成器的推理加速实现：用视频编解码器剪除冗余条件 token，再通过 on-policy 自蒸馏训练小 LoRA 补偿质量。README 报告在 Ref2VA 上平均剪除 70% 条件 token、去噪提速 1.9x，并提供一行式推理命令、Gradio demo、ComfyUI 双节点接入与 12–32 GB 消费级 GPU 的优化路径。需 Linux/Windows、Python 3.12、NVIDIA GPU 与较大磁盘空间，模型权重首次启动时下载。
+通过 H.264 运动向量与残差识别参考输入中的冗余条件 token，训练 LoRA 使模型在更少 token 下匹配完整模型输出，提供 Ref2VA 与 H3-Image 两个模型的推理代码及 Ref2VA 的蒸馏训练代码。提供 Gradio demo、ComfyUI 节点（Linux/Windows）与 Python pipeline。完整版要求 80 GB 以上 NVIDIA GPU；另提供面向 12–32 GB 消费级 GPU 的 INT8 优化路径。代码以 Apache 2.0 发布，LoRA 权重遵循 MiniMax H3 Community License。
 
 ## 筛选速览
 
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-native` | 本体是模型或模型工具 |
-| 许可风险 | `none` | Apache-2.0 |
+| 许可风险 | `permissive` | Apache-2.0 |
 | 部署形态 | `library` | 以包/库形式分发 |
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | `gpu-24g` | |
@@ -20,26 +20,27 @@ CodecOPSD 是针对 MiniMax-H3 Ref2VA、MiniMax-H3-Image 等序列式生成器�
 
 ## 能力要点
 
-- 用视频 codec 剪枝条件 token + on-policy 自蒸馏训练 LoRA
-- Ref2VA 平均剪 70% token，去噪 1.9x，极端设置达 8.4x
-- 支持 12–32 GB 消费级 GPU（RTX 3090/4090/5090 等），含 INT8/FP8 内核与 CPU offload
-- 提供 Gradio demo、CLI 推理与 ComfyUI 两个自定义节点
+- 用 codec 剪枝丢弃冗余参考 token，配合蒸馏 LoRA 加速去噪
+- 支持 12–32 GB 消费级 GPU 的 INT8 推理路径（RTX 3090/4090/5090 等）
+- 提供 Gradio demo、Python pipeline 与 ComfyUI 节点三种使用方式
+- 包含多 GPU 蒸馏训练管线（数据加载、codec 剪枝、LoRA 导出）
 
 ## 适用场景
 
-- 在参考图/视频驱动下生成视频或图像时缩短去噪时间
-- 在消费级显卡上运行 480p 参考生视频
-- 在 ComfyUI 工作流中加入 codec 剪枝节点
+- 从参考图片和视频生成带音频的视频并加速推理
+- 在消费级 GPU 上以 480p 运行参考到视频生成
+- 在 ComfyUI 工作流中使用 CodecOPSD 加速节点
+- 复现或扩展 on-policy 蒸馏训练流程
 
 ## 场景标签
 
-`视频生成` `微调` · 领域:内容生成
+`图像生成` `视频生成` `微调` · 领域:内容生成
 
 ## 证据(README 行号)
 
-> L18: We propose **CodecOPSD** to prune the redundant condition tokens with a video codec, and we train a small LoRA on t
-> L21: On average, CodecOPSD drops $\color{#4493F8}{\boldsymbol{\mathsf{70}}}$ \% of the condition tokens on MiniMax-H3 Re
-> L129: python app.py ref2va
+> L16: We introduce **CodecOPSD** for faster generation with **MiniMax-H3 Ref2VA** and **MiniMax-H3-Image**.
+> L18: using fewer tokens. This repository includes inference for both models and fine-tuning code for Ref2VA.
+> L149: python app.py ref2va
 
 ## 星数曲线
 
@@ -55,4 +56,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-17 · 置信度 high · 依据 README sha `2ee28c365b41` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-30 · 置信度 high · 依据 README sha `e95621a62728` · [字段定义](../../DATASET.md)*

@@ -2,9 +2,9 @@
 
 ⭐ 74 · Lean · NOASSERTION · 推送 2026-12-29 · [GitHub](https://github.com/nrdxp/grounding-necessity) · 个人维护
 
-**用 Lean 4 机器检验的闭式计算信息界与可废弃对齐条件定理集**
+**面向 AI 安全研究者的信息论边界 Lean 4 机器检验论文库**
 
-形式化研究仓库：用 Lean 4（mathlib）机器检验闭式计算（任意架构的学习系统）不能在训练/提示输入 Y 之外凭空产生关于未观测状态 X 的互信息，任何经验增益必须由外部接地通道 E 支付，并给出 KL-DPI、Fano 下界、多轮动作-观测有向信息界等 36 个核心定理。分两层：Grounding/ 与 Audit.lean 为形式层（339 个声明、零 sorry、零自定义公理），docs/paper.qmd 渲染为面向公众的白皮书 PDF/HTML。通过 nix-shell + lake build 验证，Apache 2.0 许可。
+包含两篇伴随论文及其独立的 Lean 4 形式化库：第一篇《Grounding Necessity》建立
 
 ## 筛选速览
 
@@ -20,16 +20,16 @@
 
 ## 能力要点
 
-- 36 个头条定理全部经 Lean 4 机器检验，零 sorry、零自定义公理
-- Audit.lean 自动扫描全部 339 个声明的外来公理与内核信任逃逸
-- 覆盖 MI-DPI、Fano 误差下界、n 轮自适应动作-观测信息界
-- 形式层与白皮书严格分层，附录 A 将每个数学主张链接到对应 Lean 声明
+- 39 个主定理、349 个声明的机器检验库（零 sorry、零自定义公理）
+- 伴随论文提供合成 PyTorch 实验验证可证伪预测
+- 定义限定于有限类型上的信息论，不依赖测度论
+- 包含审计门控的 Audit 模块对声明进行核验
 
 ## 适用场景
 
-- 研究 AI 对齐中接地必要性的形式化基础
-- 以机器检验的信息论界论证闭式计算的经验增益上限
-- 复现或扩展该 Lean 4 形式化并运行公理审计
+- 研究闭式计算与外部信息通道的信息论边界
+- 为 AI 对齐治理论证寻找可机器检验的形式化基础
+- 查阅基于数据处理不等式的可证伪模型预测
 
 ## 场景标签
 
@@ -37,9 +37,9 @@
 
 ## 证据(README 行号)
 
-> L3: **Information bounds on closed computation and the conditions for defeasible alignment—machine-checked in Lean 4.**
-> L38: All definitions live over `[Fintype α]` and `ℝ` (no `MeasureTheory`, no `Convex`, no `ENNReal`), verified in Lean `
-> L57: 2. **Exposition layer (docs/paper.qmd → grounding-necessity.pdf):** translates the checked theorems into plain Engl
+> L9: This repository contains two companion papers and their independent, audit-gated Lean 4 libraries (built on one shar
+> L18: This repository grew out of intuitions about alignment and "AI" systems that kept surfacing during my work on facto
+> L67: All definitions live over `[Fintype α]` and `ℝ` (no `MeasureTheory`, no `Convex`, no `ENNReal`), verified in Lean `
 
 ## 星数曲线
 
@@ -55,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-26 · 置信度 high · 依据 README sha `899f1d3a9bce` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-30 · 置信度 high · 依据 README sha `a447d8071b9f` · [字段定义](../../DATASET.md)*

@@ -2,9 +2,9 @@
 
 ⭐ 274 · TypeScript · Apache-2.0 · 推送 2026-12-29 · [GitHub](https://github.com/theBGuy/GitDesktop) · [官网](https://gitdesktop.app) · 个人维护
 
-**键盘优先的 Git 桌面客户端，集成 PR/Issue/Actions 与可选 AI 辅助**
+**键盘优先的 AI Git 桌面客户端：在应用内完成 PR 全流程**
 
-基于 Tauri + React 的开源 Git 桌面客户端，覆盖 Windows/macOS/Linux。核心是 Git 操作（staging、diff、分支、交互式 rebase、worktree）与 GitHub/GitLab/Bitbucket 的完整 PR 流程（review、checks、merge）、Issue、Discussion、Projects 与 Actions 管理。AI 部分提供提交信息与 PR 描述生成、代码评审、CI 失败日志分析，以及对接 Claude Code、Codex、Copilot 等 coding agent CLI 的受限会话；可在设置中隐藏全部 AI 功能，key 存于 OS keychain。
+基于 Tauri + React 的跨平台（Windows/macOS/Linux）开源 Git 桌面客户端，覆盖暂存、diff、分支、history 管理，可在应用内完成 GitHub/GitLab/Bitbucket 的 PR 审查、检查与合并，并集成 issues、Discussions、Jira、GitHub Actions 管理。AI 部分提供基于 diff 的提交信息与 PR 描述起草、迭代式代码审查、CI 失败日志根因分析，并可作为宿主驱动 Claude Code、Codex 等编码 agent CLI；支持多 AI 提供商与本地模型，可一键隐藏全部 AI 功能。安装依赖系统 git，GitHub/GitLab 功能分别经 gh/glab CLI 鉴权。
 
 ## 筛选速览
 
@@ -16,20 +16,21 @@
 | 模型依赖 | local-ok | 支持本地模型 |
 | 硬件要求 | — | 无带数字的原话,不猜 |
 | 安装摩擦 | `low` | 无编译、无系统依赖或容器化 |
-| 成熟度 | — | 结构信号不足 |
+| 成熟度 | `idea` | |
 
 ## 能力要点
 
-- GitHub/GitLab/Bitbucket 的 PR 评审、checks 与合并在应用内完成，无需浏览器
-- 本地离线 PR：任意两分支离线评审后发布为真实 PR
-- AI provider 可选云端 API、OpenAI 兼容端点、本地/局域网 Ollama 或 agent CLI
-- MCP 双向支持：向 agent 会话提供 MCP 服务器，或以只读方式暴露仓库
+- 在应用内完成 GitHub/GitLab/Bitbucket 的 PR 审查、检查与合并
+- AI 提交信息/PR 描述起草、迭代审查、CI 失败根因分析
+- 可驱动 Claude Code、Codex、Copilot、opencode 等 agent CLI 并带权限护栏
+- 双向 MCP 支持：向会话提供 MCP 服务器，或以只读方式暴露仓库给其他工具
 
 ## 适用场景
 
-- 在一个应用里处理多平台 Git 托管的 PR、Issue 与 CI
-- 用 AI 起草提交信息和 PR 描述，并可随时整体关闭 AI 功能
-- 让 coding agent 在独立 worktree 中做有护栏的代码修改
+- 不开浏览器完成 PR 的 review、check 跟踪与合并
+- 让 AI 根据 diff 起草提交信息与 PR 描述
+- 分析失败的 CI 日志找出根因与修复方案
+- 在单一收件箱中管理跨多个仓库的 PR、审查请求与 issue
 
 ## 场景标签
 
@@ -38,8 +39,8 @@
 ## 证据(README 行号)
 
 > L16: GitDesktop is a free, open-source Git client for Windows, macOS and Linux.
-> L19: Bitbucket without a browser tab. AI drafts commits, reviews code and explains
-> L130: - **Hide AI features** (Settings → General) hides every AI surface, mutes AI
+> L20: CI failures with the provider you choose, local models included. One switch
+> L21: hides all of it.
 
 ## 星数曲线
 
@@ -55,4 +56,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-26 · 置信度 mid · 依据 README sha `f2316f25bc62` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-30 · 置信度 mid · 依据 README sha `302a02e25ad2` · [字段定义](../../DATASET.md)*

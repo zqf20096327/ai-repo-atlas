@@ -2,9 +2,9 @@
 
 ⭐ 117 · Python · Apache-2.0 · 推送 2026-12-29 · [GitHub](https://github.com/Iturainfra/qix) · [官网](https://iturainfra.github.io/qix/) · 组织维护
 
-**面向 GPU 服务器的 LLM 推理引擎：一条命令按 GPU 逐层自动选优**
+**按 GPU 逐层自调优的大模型推理服务引擎**
 
-通用 LLM 推理运行时：qix-serve 读取 GPU 与 checkpoint，自动选择并行布局、KV cache 容量、CUDA graph 与逐层 kernel（FlashInfer/FlashMLA/CUTLASS/DeepGEMM 及自研 CUDA/Triton kernel），无需手动调参。调度器、分页 KV 管理、批处理、HTTP 服务与 tokenizer 以 C++ 实现，Python 仅执行模型 forward pass。对外提供 OpenAI 兼容 API，支持流式、tool calls、结构化输出与 /metrics。README 声明为早期开源版本（Apache-2.0），各服务规则标注测量来源或 UNMEASURED；基准章节含一次正确性探针未全部通过的自述记录。
+面向自建 GPU 服务器的 LLM 推理运行时：启动时读取 GPU 型号与模型 checkpoint，自动选择并行布局、KV cache 容量、CUDA graph 与逐层 kernel（FlashInfer/FlashMLA/CUTLASS/DeepGEMM 及自带 CUDA/Triton kernel）。调度、分页 KV、批处理、HTTP 服务与 tokenizer 在 C++ 中运行，Python 仅执行模型 forward。提供 OpenAI 兼容 API，支持 Docker、Helm、deb/rpm、pip/uv、云镜像等多种部署通道。README 自述为早期开源版本，部分基准测试中存在正确性探测未全部通过的情况。
 
 ## 筛选速览
 
@@ -20,17 +20,17 @@
 
 ## 能力要点
 
-- 一条命令探测 GPU 与 checkpoint，自动生成服务方案（--dry-run 可预览）
-- 逐层按 GPU 代际选择 kernel：FlashInfer、FlashMLA、CUTLASS、DeepGEMM 及自研 CUDA/Triton
-- OpenAI 兼容 HTTP API：chat/completions、流式、tool calls、结构化输出、/metrics
-- step loop（调度/分页 KV/批处理/HTTP server/tokenizer）运行在 C++，Python 仅做 forward pass
+- 一条命令探测 GPU 与 checkpoint，自动生成并行布局与 KV cache 配置，--dry-run 可仅打印方案
+- 逐层按 GPU 代际选择 kernel（Ampere 到 Blackwell Ultra）
+- OpenAI 兼容 API：chat/completions、流式、tool calls、结构化输出与 /metrics
+- 部署通道覆盖 Docker、Kubernetes/Helm、deb/rpm、pip/uv、安装脚本与云镜像
 
 ## 适用场景
 
-- 在自有 NVIDIA GPU 服务器上一条命令启动兼容 OpenAI API 的模型服务
-- 在 Kubernetes 集群用 Helm 或 manifest 部署推理服务
-- 在 Vast.ai/RunPod 按小时租用 GPU 运行推理
-- 在不手动调参的情况下为不同 GPU 代际自动匹配 kernel 与并行布局
+- 在自有 NVIDIA GPU 服务器上以一条命令起 LLM 服务
+- 用 OpenAI 兼容 API 接入现有客户端与 coding-agent 工作流
+- 在 Kubernetes 集群中以 Helm 部署多 GPU 模型服务
+- 按小时租用 GPU（Vast.ai/RunPod）运行推理
 
 ## 场景标签
 
@@ -39,8 +39,8 @@
 ## 证据(README 行号)
 
 > L13: **qix** tunes itself to your GPU, layer by layer. One command, `qix-serve`, reads your GPUs and the checkpoint,
+> L17: pass. A model starts with no hand-set flags, and existing clients connect over an OpenAI-compatible
 > L22: > **Status.** Early open-source release, licensed under the Apache License 2.0. Each serving rule names
-> L34: - **Existing clients work.** OpenAI chat and completions, streaming, tool calls, structured output and `/metrics`.
 
 ## 星数曲线
 
@@ -56,4 +56,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-26 · 置信度 high · 依据 README sha `c22ba9bf2114` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-30 · 置信度 high · 依据 README sha `dc9615dd6855` · [字段定义](../../DATASET.md)*

@@ -2,9 +2,9 @@
 
 ⭐ 136 · Rust · MIT · 推送 2026-12-29 · [GitHub](https://github.com/wansui976/CoursePilot) · [官网](https://wansui976.github.io/CoursePilot/) · 个人维护 · 中文 README
 
-**给网课自学者的本地优先 AI 学习工作台**
+**本地优先的 AI 网课学习工作台：字幕笔记复习一体化**
 
-Tauri 2（Rust + React）编写的开源学习工作台，MIT 协议，覆盖 macOS/Windows/iOS/Android。导入本地视频、B 站链接、网盘或 PDF/Word 教材后，自动生成字幕、章节、笔记、脑图、知识点与练习题；课件逐页 OCR，问答回答标注时间戳与课件页码并可跳转；复习卡用 FSRS-6 排期。数据存本机，多设备同步走用户自己的网盘，语音识别与 OCR 可本地运行实现完全离线。
+基于 Tauri 2（Rust + React）的开源桌面/移动应用，面向跟着网课自学、备考的学生。导入本地视频、B 站、YouTube 或 PDF/Word 教材后，自动完成语音转写、课件逐页 OCR，生成章节、笔记、脑图、知识点与练习题；问答回答标注视频时间与课件页码并可跳转，复习卡按 FSRS-6 排期。模型经 API Key 自行接入（DeepSeek、OpenAI 等）或用本机 Ollama，识别可在本机离线运行；数据存本机，多设备同步走用户自己的网盘。
 
 ## 筛选速览
 
@@ -20,17 +20,16 @@ Tauri 2（Rust + React）编写的开源学习工作台，MIT 协议，覆盖 ma
 
 ## 能力要点
 
-- 导入课程后自动生成字幕、章节、笔记、脑图、知识点与练习题
-- 问答回答标注时间和课件页码，点击跳回原片
-- FSRS-6 间隔复习排期，复习卡可回看出处片段
-- SenseVoice / Qwen3-ASR 本地语音转写与本地课件 OCR，可完全离线
+- 字幕转写与课件 OCR 支持本机离线运行（SenseVoice / Qwen3-ASR）
+- 问答与复习卡带出处，可跳回视频对应时刻和课件页码
+- FSRS-6 间隔复习、错题本与模拟考
+- 四端同步走用户自己的网盘，可端到端加密
 
 ## 适用场景
 
-- 跟着网课自学，把每节课整理成笔记和复习卡
-- 备考时按知识点抽题做模拟考、维护错题本
-- 把 PDF/Word 教材拆成讲次，带出处地阅读与刷题
-- 只想本地处理视频、不把资料传到服务商的服务器
+- 把 B 站课程和本地录屏课整理成笔记和复习卡
+- 备考时按知识点出题、模拟考并追踪薄弱项
+- 不联网学习本地视频课程并保持数据在本机
 
 ## 场景标签
 
@@ -39,8 +38,8 @@ Tauri 2（Rust + React）编写的开源学习工作台，MIT 协议，覆盖 ma
 ## 证据(README 行号)
 
 > L7: 开源、本地优先的 AI 网课学习工作台：导入一节课，得到字幕、笔记、脑图和练习题，
-> L37: - **识别可以不联网**：语音识别（SenseVoice / Qwen3-ASR）和课件 OCR 都能在本机跑，也可以换成云端服务。
-> L39: - **开源免费**：MIT 协议，Tauri 2（Rust + React）写成，macOS、Windows、iOS、Android 一套代码。
+> L38: - **用你自己的模型**：DeepSeek、通义千问、Kimi、智谱、OpenAI、Claude、Gemini、OpenRouter，或者本机的 Ollama，填上 API Key 就能用，费用直接付给服务商。
+> L41: - **开源免费**：MIT 协议，Tauri 2（Rust + React）写成，macOS、Windows、iOS、Android 一套代码。
 
 ## 星数曲线
 
@@ -56,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-28 · 置信度 high · 依据 README sha `6ecbf8fa7646` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-30 · 置信度 high · 依据 README sha `7305f0b7df21` · [字段定义](../../DATASET.md)*

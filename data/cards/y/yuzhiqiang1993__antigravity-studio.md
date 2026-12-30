@@ -2,9 +2,9 @@
 
 ⭐ 116 · Go · MIT · 推送 2026-12-29 · [GitHub](https://github.com/yuzhiqiang1993/antigravity-studio) · [官网](https://yuzhiqiang1993.github.io/antigravity-studio/) · 个人维护 · 中文 README
 
-**给 Antigravity 用户的桌面端多账号调度与本地模型代理工具**
+**Antigravity 本地桌面工具：账号/会话管理与外部模型接入**
 
-面向 Antigravity App/IDE/CLI/VS Code 插件用户的桌面工具：在本地起环回代理（默认 127.0.0.1:8321），提供多 Google 账号池调度（故障转移/重置优先/粘性会话/负载均衡四种策略）、BYOK 接第三方与本地模型（30 多个预设）、子代理分角色分流、跨端会话汇总与 AI 生成标题、Token 用量统计与网络体检、主题广场与 Composer HUD 输入框状态栏。纯本地运行，无中转服务器；更新校验 Ed25519 签名。macOS/Windows/Linux 提供安装包。
+面向 Antigravity 用户（App/IDE/CLI/VS Code 扩展）的本地桌面应用，功能覆盖账号保管与隔离浏览器绑定、多账号配额追踪与自动切换、本地网关（127.0.0.1:8321）将外部模型接入原生 Antigravity 模型选择器、用量统计与日志、Composer HUD、主题商店、跨设备备份与可选端到端加密同步。提供 studioctl CLI 与 SKILL.md/MCP 供 AI 助手代为安装与诊断。本地运行，无中继服务器。提供 macOS/Windows/Linux 安装包与 10 种 UI 语言。
 
 ## 筛选速览
 
@@ -20,17 +20,17 @@
 
 ## 能力要点
 
-- 多 Google 账号池调度，四种切换策略，统一看 Gemini 与 Claude 额度
-- BYOK 内置 30 多个预设，含 OpenAI/Anthropic/DeepSeek 及本地 Ollama/LM Studio/vLLM
-- 本地环回代理接入四个 Antigravity 客户端，含子代理分角色路由
-- 本地 Token 拆解用量统计、调用日志与网络体检
+- 内置 34 个 provider 预设，将 OpenAI/Anthropic/Gemini/DeepSeek 及本地 Ollama、LM Studio、vLLM 接入原生 Antigravity
+- 本地账号保管库与按账号隔离的浏览器配置（密码、2FA、代理、指纹）
+- 多账号配额追踪与 Failover/Sticky Session/Load Balancing 自动切换
+- studioctl CLI + SKILL.md/MCP 一键安装，可交给 AI 助手完成安装与排障
 
 ## 适用场景
 
-- 多个 Google 账号轮换使用 Antigravity，自动避开限流
-- 自带 Key 让 Antigravity 客户端调用 DeepSeek 或本地模型
-- 统计各模型 Token 用量、缓存命中率与花费
-- 给 Antigravity IDE/App 换主题、装输入框状态栏
+- 管理多个 Google 账号并在限额时自动切换
+- 在原生 Antigravity 中使用 DeepSeek、Ollama 等自有模型且保留上下文
+- 跨设备同步账号、浏览器配置与 BYOK 路由策略
+- 把安装与排障交给 AI 编码助手代为执行
 
 ## 场景标签
 
@@ -38,9 +38,9 @@
 
 ## 证据(README 行号)
 
-> L5: 给 Antigravity 用的桌面端多账号调度与模型代理工具。纯本地运行，没有中转服务器。
-> L41: - **自带 Key 接第三方和本地模型（BYOK）**：内置 30 多个预设，OpenAI、Anthropic、Gemini、Vertex AI（支持直接拖入服务账号 JSON 走项目赠金）、DeepSeek、OpenRoute
-> L103:                        ▼  本地请求发往 127.0.0.1:8321（仅环回监听，端口可改）
+> L5: A local desktop companion for Antigravity: manage account credentials & isolated browsers, plug external or local mo
+> L40: - **Plug other models into native Antigravity—without losing context**: Add OpenAI, Anthropic, Gemini, Vertex AI (d
+> L42: - **Covers all four clients**: Detects Antigravity App, Antigravity IDE, Antigravity CLI, and the VS Code extension
 
 ## 星数曲线
 
@@ -56,4 +56,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-28 · 置信度 high · 依据 README sha `3a33fc6f8691` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-30 · 置信度 high · 依据 README sha `bcde81aa7ebb` · [字段定义](../../DATASET.md)*

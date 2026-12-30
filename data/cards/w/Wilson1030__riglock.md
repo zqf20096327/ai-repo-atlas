@@ -1,10 +1,10 @@
 # Wilson1030/riglock
 
-⭐ 163 · Python · NOASSERTION · 推送 2026-12-29 · [GitHub](https://github.com/Wilson1030/riglock) · [官网](https://wilson1030.github.io/riglock/) · 个人维护
+⭐ 163 · Python · NOASSERTION · 推送 2026-12-29 · [GitHub](https://github.com/Wilson1030/riglock) · [官网](https://wilson1030.github.io/riglock/) · 个人维护 · 中文 README
 
-**为编码 agent 提供冷启动反自审批与 0-token Git 护栏的 CLI 工具**
+**给 coding agent 加防自审批与 Git 门禁的本地编排工具**
 
-面向编码 agent 的本地优先编排与护栏 CLI：将工作按 8 个确定性层级路由到已配置的提供商，强制作者与验证者为不同 dispatch（冷启动验证），并提供零 token 的静态检查与 Git 门禁，默认不强制 Git hook。支持 GitHub Actions 中以 check/ci-verify 两种模式运行，协调者以 HMAC-SHA256 签署 dispatch 元数据，密钥存放于 Git 仓库之外。需要 Python 3.10+ 与 Git，Node.js 18+ 仅为交互式 TUI 的可选依赖；默认零遥测。
+面向使用 Claude Code、Codex CLI、Cursor 等 coding agent 的开发者：提供多模型分层编排（8 个确定性层级）、冷启动防自审批校验（作者与校验者 dispatch 必须不同）、以及零 token 的静态 Git 门禁。支持 GitHub Actions 中以 0 token 运行 check/ci-verify，无需强制 Git hook，默认零遥测。要求 Python 3.10+ 与 Git，Node.js 仅 TUI 可选；0 提供商时可运行 gate-only 模式。
 
 ## 筛选速览
 
@@ -20,25 +20,26 @@
 
 ## 能力要点
 
-- 冷启动反自审批：强制 author_dispatch_id != verifier_dispatch_id
-- 0-token 静态门禁与 ci-verify 证明信封校验，可作为 5 行 GitHub Action
-- 8 层确定性任务路由，协调者目标 2–4 轮/任务
-- 支持 Claude Code、Codex CLI、Cursor、Grok 等多种宿主 agent
+- 冷启动校验：author_dispatch_id != verifier_dispatch_id，HMAC-SHA256 签名边界
+- 8 层确定性层级路由（编排/侦察/轻构建/构建/核心/校验/审计/外部研究）
+- 0-token 静态门禁与 GitHub Action（check / ci-verify 两种模式）
+- 支持 Claude Code、Codex、Cursor、Grok、Gemini、DeepSeek 等宿主代理
 
 ## 适用场景
 
-- 阻止编码 agent 审批自己提交的代码改动
-- 在 CI 中校验 PR 的签名验证证据（riglock-proof-v1）
-- 多提供商订阅降级时确定性地分配工程任务层级
+- 防止 coding agent 审批自己的代码修改
+- 多提供商订阅下按确定性降级矩阵编排 agent 任务
+- 在 CI 中对 PR 做零 token 门禁与签名证据校验
 
 ## 场景标签
 
-`代码审查` · 领域:编码与开发
+`多智能体` `Agent 框架` · 领域:Agent 开发
 
 ## 证据(README 行号)
 
 > L44: Coding agents frequently verify their own edits, skip checks under context pressure, or run expensive models on tri
-> L107: ## Supported Hosts & Agents
+> L113: |**Claude Code**|`CLAUDE.md`|`.riglock/manifest.json`|`.claude/skills/`|
+> L145: Each orchestrated workflow has one resident coordinator (`TIER_ORCHESTRATE`). It aligns scope and acceptance crite
 
 ## 星数曲线
 
@@ -54,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-28 · 置信度 mid · 依据 README sha `66f91438e8f4` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-30 · 置信度 mid · 依据 README sha `4341c2e32e70` · [字段定义](../../DATASET.md)*

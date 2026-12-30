@@ -2,9 +2,9 @@
 
 ⭐ 200 · C# · GPL-3.0 · 推送 2026-12-28 · [GitHub](https://github.com/Angel2mp3/AudioAuditor) · [官网](https://audioauditor.org/) · 个人维护
 
-**检测无损音质与AI生成痕迹的音频分析工具**
+**面向音乐收藏者的音频质量审计工具，含 AI 生成检测**
 
-面向 Windows 的桌面音频分析应用（Linux 桌面 Beta、跨平台 CLI），扫描音频库并给出结果：疑似有损转无损转码、削波、MQA 编码、频率截止估计、BPM/响度/动态范围等测量，以及 AI 溯源与水印信号检查（部分为可选、beta、需额外工具或 API key）。附带主题化播放器、10 段均衡器、空间音频、频谱图查看器与实时可视化，提供批量编辑、格式转换与报告导出。扫描按耗时分级，支持缓存与跳过慢项。
+运行于 Windows（Linux beta）的音频分析与播放应用：扫描音乐库并输出质量判定（疑似有损转无损 FAKE/REAL/UNKNOWN 等）、削波、MQA、HDCD、频率截止估计、LUFS/动态范围等测量，以及 AI 来源与水印信号证据（Content Credentials、可选本地检测模型、可选 COSMIC API 在线检查）。附带频谱图查看器、内置播放器、10 段参量均衡器与实时可视化。CLI 支持可续扫的批量扫描。
 
 ## 筛选速览
 
@@ -20,27 +20,27 @@
 
 ## 能力要点
 
-- 频率截止分析与可选 MDCT 深度转码检查，输出 REAL/FAKE/UNKNOWN/OPTIMIZED/CORRUPTED 判定
-- AI 证据检查：Content Credentials、本地水印检测包、元数据标记、实验性声学检查与 opt-in 在线服务（COSMIC API）
-- 内置播放器：10 段参量均衡器、空间音频、同步歌词、64 频段可视化器
-- Windows 安装包 + Linux AppImage/.deb/.tar.xz + Windows/Linux CLI
+- 质量判定：频率截止分析标记疑似有损转无损文件，另有 MDCT 深度转码检查
+- AI 证据分项报告：Content Credentials、本地水印检测包、可选 COSMIC API 在线检查
+- 可选 AI 生成音乐检测需个人 COSMIC API key，含上传确认与额度/计费机制
+- 内置 hi-res 播放器、10 段参量均衡器、空间音频与实时可视化
 
 ## 适用场景
 
-- 核验 FLAC 收藏是否存在有损转无损的假无损文件
-- 检查母带是否被 AI 生成或带有水印/溯源信号
+- 核对 FLAC 收藏中是否存在有损转无损的假无损文件
+- 检查母带的削波、响度与动态范围指标
+- 排查库里疑似 AI 生成的曲目并查看分项证据
 - 用频谱图对比两份音频文件的差异
-- 批量整理音乐库标签并转换格式
 
 ## 场景标签
 
- · 领域:音频/多媒体工具
+ · 领域:音频工具/媒体分析
 
 ## 证据(README 行号)
 
-> L64: **AudioAuditor** is an audio analysis app for Windows, with a desktop beta for Linux, that checks for **suspected l
-> L74: - **COSMIC AI detection:** add an optional check for AI-generated music using a personal COSMIC API key, with uploa
-> L95: - **AI evidence (beta)** — Content Credentials, decoded watermarks from an optional local detector pack, metadata m
+> L63: **AudioAuditor** is an audio analysis app for Windows, with a desktop beta for Linux, that checks for **suspected l
+> L73: - **COSMIC AI detection:** add an optional check for AI-generated music using a personal COSMIC API key, with uploa
+> L96: - **AI evidence (beta)** — Content Credentials, decoded watermarks from an optional local detector pack, metadata m
 
 ## 星数曲线
 
@@ -56,4 +56,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-20 · 置信度 mid · 依据 README sha `43c63f04d5ba` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-30 · 置信度 high · 依据 README sha `04b900152dbe` · [字段定义](../../DATASET.md)*

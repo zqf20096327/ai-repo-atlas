@@ -1,16 +1,16 @@
 # gianlucamazza/xllama
 
-⭐ 166 · C++ · MIT · 推送 2026-12-28 · [GitHub](https://github.com/gianlucamazza/xllama) · [官网](https://huggingface.co/collections/gianlucamazza/xllama-gguf-models-run-on-xbox-series-s-6aca0b32275cbe99dbf02d89) · 个人维护
+⭐ 166 · C++ · MIT · 推送 2026-12-28 · [GitHub](https://github.com/gianlucamazza/xllama) · [官网](https://huggingface.co/collections/gianlucamazza/xllama-gguf-models-run-on-xbox-series-s-6aca0b32275cbe99dbf02d89) · 组织维护
 
-**在 Xbox Series X|S 开发者模式上本地运行大语言模型**
+**在 Xbox Series X|S 上运行本地大模型并开放局域网 API 的应用**
 
-MIT 许可的独立开源项目（非 Microsoft 或 Ollama 官方），把 llama.cpp 推理带到 Xbox Series X|S 主机上：提供侧载的 Developer Mode 应用（聊天界面、局域网 OpenAI/Ollama 兼容 API、SD-Turbo 图像生成）和 Linux CLI 两种前端。推理在主机本地执行，模型以 GGUF/ONNX 从 Hugging Face 目录单独下载，不随应用打包。LAN API 默认关闭且无认证，多数模型上下文上限 2048 token，一次仅处理一个请求。附带可复现的 tok/s 与内存基准流程。
+MIT 许可的独立开源项目（非微软或 Ollama 官方），把 llama.cpp 推理带到 Xbox Series X|S：提供 Developer Mode 侧载版与 Microsoft Store 精简版两个发行形态。Developer Mode 版包含手柄多轮聊天、局域网 OpenAI 兼容 API（默认关闭、无认证）与 SD-Turbo 图像生成；CPU 与 D3D12 GPU 两种推理后端，模型以 GGUF 等格式按需从第三方下载，包内不含模型。附带可复现的基准测试流程与实验性端侧微调。
 
 ## 筛选速览
 
 | 维度 | 判定 | 备注 |
 |---|---|---|
-| AI 角色 | `ai-ecosystem` | LLM/agent 周边工具 |
+| AI 角色 | `ai-native` | 本体是模型或模型工具 |
 | 许可风险 | `permissive` | MIT |
 | 部署形态 | `None` |  |
 | 模型依赖 | local-ok | 支持本地模型 |
@@ -20,27 +20,26 @@ MIT 许可的独立开源项目（非 Microsoft 或 Ollama 官方），把 llama
 
 ## 能力要点
 
-- GGUF 经 llama.cpp 在 CPU 或自研 d3d12 GPU 后端推理，部分模型走 ONNX/DirectML
-- 局域网 OpenAI 兼容 API 与原生 Ollama 端点（/api/chat、/api/generate、/api/pull），默认关闭
-- 支持流式 tool_calls，工具由客户端执行；含 embeddings 与图像生成
-- 基准数据由提交的运行记录脚本生成，README 过期会触发 CI 失败
+- llama.cpp 推理运行在 Xbox 主机 CPU 与 D3D12 GPU 后端上
+- 局域网 OpenAI 兼容 API 与原生 Ollama 路由（/api/chat 等），支持流式 tool_calls
+- SD-Turbo 图像生成，模型目录内嵌测速数据且图表由提交的运行结果生成
+- 提供无需主机的 Linux CLI 前端与端侧 last-block 微调实验功能
 
 ## 适用场景
 
-- 在 Xbox 主机开发者模式下离线运行聊天模型
+- 在 Xbox 主机上离线跑本地小模型进行多轮对话
 - 把主机作为局域网内的 OpenAI/Ollama 兼容推理端点
-- 在主机上做小模型的速度与内存基准测试
-- 复用 MIT 推理代码进行实验性端上微调
+- 为客户端应用在主机上接入图像生成
+- 在游戏主机平台上复现并追踪推理基准数据
 
 ## 场景标签
 
-`推理引擎` `图像生成` · 领域:内容生成
+`推理引擎` `图像生成` `模型评测` `微调` · 领域:评测与运维
 
 ## 证据(README 行号)
 
+> L3: xllama is a free, MIT-licensed open-source project for running local language models on Xbox Series X|S. It comes in
 > L64: - **LAN API** — OpenAI-compatible and native Ollama chat (`/api/chat`, `/api/generate`, `/api/ps`) on your local ne
-> L124: Shared C++17 core, WinRT-free and host-testable, with two front ends (Linux CLI and the UWP app).
-> L125: Two runtimes, dispatched per model: GGUF through llama.cpp, on the CPU or on xllama's own `d3d12` GPU backend (GGU
 
 ## 星数曲线
 
@@ -56,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-23 · 置信度 high · 依据 README sha `7f84cb754ec9` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-30 · 置信度 high · 依据 README sha `ef174b5eaf35` · [字段定义](../../DATASET.md)*

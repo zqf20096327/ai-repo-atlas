@@ -2,9 +2,9 @@
 
 ⭐ 78 · Rust · Apache-2.0 · 推送 2026-12-29 · [GitHub](https://github.com/A79-ai/ampup-memory) · [官网](https://www.ampup.ai/) · 组织维护
 
-**给 AI agent 提供自托管长期记忆：从过往运行学习建议**
+**为 AI agent 提供可自托管的长期记忆库，存于自有存储**
 
-面向 AI agent 与应用的开源长期记忆组件：跨会话记住用户、检索团队知识，并从过往运行结果中学习建议（advice）供下次任务使用。事实条目带来源引用与来源级读取权限；存储为自有 S3、Snowflake、Databricks、Google Cloud 中的 Apache Iceberg 表或本机文件。提供 Python/TypeScript 客户端、HTTP API、MCP、Web UI（Studio）。无需打分标注即可学习：发送会话记录，由模型判断结果或由 judge 模型读取。
+AmpUp Memory 是面向 AI agent 与应用的开源长期记忆层：跨会话记住每个用户、搜索团队知识，并从既往运行中提炼建议（advice）供后续任务使用。事实条目带来源引用与逐条读取权限；数据以 Apache Iceberg 表形式存于用户自己的 S3、Snowflake、Databricks、Google Cloud 或本机。提供 Python/TypeScript 客户端、HTTP API 与 MCP 入口，配 LlamaIndex、LangGraph、OpenAI Agents SDK 等适配器，带 Web UI（Studio）。限制：无模型时仅按关键词排序，不做语义检索也不学习建议；pre-1.0，发布频繁需固定版本。
 
 ## 筛选速览
 
@@ -13,24 +13,23 @@
 | AI 角色 | `ai-ecosystem` | LLM/agent 周边工具 |
 | 许可风险 | `permissive` | Apache-2.0 |
 | 部署形态 | `self-host` | docker 或自建部署 |
-| 模型依赖 | locked-api |  |
+| 模型依赖 | local-ok | 支持本地模型 |
 | 硬件要求 | — | 无带数字的原话,不猜 |
 | 安装摩擦 | `low` | 无编译、无系统依赖或容器化 |
-| 成熟度 | — | 结构信号不足 |
+| 成熟度 | `idea` | |
 
 ## 能力要点
 
-- 从过往运行结果学习建议，任务开始时提供给 agent
-- 存储于自有桶中的 Apache Iceberg 表或本机 `serve --local`
-- 每条事实引用来源并执行来源级读取权限
-- 提供 Python、TypeScript、HTTP API、MCP 接入与 Studio Web UI
+- 记忆以 Apache Iceberg 表存于用户自有存储或本机
+- 从既往运行结果学习建议笔记，注入后续会话
+- 事实带来源引用并执行来源级读取权限
+- MCP 单命令接入 Claude Code/Cursor，支持 Python/TS/HTTP
 
 ## 适用场景
 
-- 让 agent 在重复性任务中利用过往运行经验
-- 为聊天应用保存跨会话的用户级记忆
-- 要求记忆数据留在自己云存储中的团队
-- 索引并复盘 Claude Code 历史会话
+- 让编码 agent 从过去会话的错误中学习，避免重复走弯路
+- 为多用户应用提供跨会话的按用户隔离记忆
+- 团队共享记忆且数据保留在自己的云存储中
 
 ## 场景标签
 
@@ -39,8 +38,8 @@
 ## 证据(README 行号)
 
 > L12: AmpUp Memory is open-source long-term memory for AI agents and apps. It remembers each user across sessions, search
-> L74: - **Storage you own.** Everything is kept as Apache Iceberg tables, in a catalog and bucket you run, or on your
-> L142: **Agent frameworks.** An adapter recalls before the agent answers, gives it `search_memory` and `remember_memory`
+> L147: **Agent frameworks.** An adapter recalls before the agent answers, gives it `search_memory` and `remember_memory`
+> L79: - **Storage you own.** Everything is kept as Apache Iceberg tables, in a catalog and bucket you run, or on your
 
 ## 星数曲线
 
@@ -56,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-28 · 置信度 high · 依据 README sha `3dbebc80e59a` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-30 · 置信度 mid · 依据 README sha `f3d88fe5953a` · [字段定义](../../DATASET.md)*

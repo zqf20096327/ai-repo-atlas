@@ -2,9 +2,9 @@
 
 ⭐ 139 · Python · MIT · 推送 2026-12-29 · [GitHub](https://github.com/ChrisChen667788/pixcull) · [官网](https://github.com/ChrisChen667788/pixcull) · 个人维护 · 中文 README
 
-**面向职业摄影师的本地优先 AI 选片工具，给出评分与理由**
+**面向摄影师的本地优先 AI 挑图与交付核对工具**
 
-PixCull 在本机完成 RAW 解码、六轴评分（技术/主体/构图/光线/瞬间/美感）、人脸聚类与 GPS 聚类，将照片分为保留/待定/淘汰，并为每帧生成可向客户解释的文字理由与引用摄影经典的建议。以 PyPI 包发布 Python 应用，通过 XMP sidecar 与 Lightroom、Capture One 衔接，支持联机拍摄监听、连拍峰值排序、主动学习队列与 iOS 伴侣应用（需自行用 Xcode 构建）。可选 DeepSeek 云端评审使用用户自己的 API token，照片不离开磁盘。
+PixCull 是一款本地优先的照片挑选（culling）与交付核对应用：对成组照片做 6 轴评分（技术/主体/构图/光线/瞬间/美学）、按题材切换阈值、支持本地文件夹分组比片与同步 1:1 缩放；生成带引用的建议清单（优点/缺点/建议），并可将评分与色标导出为 XMP sidecar 供 Lightroom 与 Capture One 使用。提供 InsightFace 人脸聚类、GPS 聚类、连拍峰值排序、成品文件夹独立核对等功能。macOS/Linux 上以 Python 3.11–3.13 运行，Studio 走本地服务无需云 API key；云端评分需 MiniMax key 与用户同意。
 
 ## 筛选速览
 
@@ -20,27 +20,26 @@ PixCull 在本机完成 RAW 解码、六轴评分（技术/主体/构图/光线/
 
 ## 能力要点
 
-- 六轴评分且每轴附简短理由，支持 10 个题材纵向预设
-- InsightFace ArcFace 嵌入 + DBSCAN 的本地人脸跨批次库
-- XMP/IPTC/HTML 画廊导出，Lightroom 与 Capture One 原生读取
-- 主动学习队列：根据用户修正调整轴权重与个人风格
+- 6 轴评分规则栈，每轴 1–5 星并附理由
+- XMP/IPTC 导出兼容 Lightroom 与 Capture One，含 tether 实时判定
+- InsightFace ArcFace 人脸聚类与跨批次人脸库
+- 本地与云端评分可选（--vlm-mode off / MiniMax key）
 
 ## 适用场景
 
-- 婚礼/活动摄影师在不上传客户照片的前提下批量选片
-- 向客户解释每张照片的取舍理由并留审计痕迹
-- 联机拍摄时对每张新照片实时给出保留/淘汰判断
-- 视频素材按同一六轴加时间轴评分并按镜头边界切分候选
+- 婚礼/活动摄影师从上千张照片中快速选出目标数量成片
+- 交付前核对成品文件夹是否漏掉客户确认的文件、混入已取消的文件
+- 在 Lightroom/Capture One 联机拍摄时实时给出保留/待定/剔除判定
 
 ## 场景标签
 
- · 领域:摄影/创意工具
+ · 领域:摄影/媒体工作流工具
 
 ## 证据(README 行号)
 
-> L98: - **Local-first.** RAW decode, scoring, faces, GPS — everything runs
-> L130: 1. **6-axis rubric scoring.** Technical, subject, composition, light,
-> L153: 4. **Local face clustering.** InsightFace ArcFace embeddings →
+> L13:  AI photo culling and delivery checks for photographers
+> L140: - **Choose where judging happens.** For local scoring, use `pixcull run /path/to/shoot --vlm-mode off`. With a Min
+> L163: 1. **6-axis rubric scoring.** Technical, subject, composition, light,
 
 ## 星数曲线
 
@@ -56,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-27 · 置信度 high · 依据 README sha `dd75a9825c54` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-30 · 置信度 high · 依据 README sha `395c7e60c5ee` · [字段定义](../../DATASET.md)*

@@ -2,9 +2,9 @@
 
 ⭐ 302 · Python · Apache-2.0 · 推送 2026-12-29 · [GitHub](https://github.com/dayuwang401/VidRouteBench) · [官网](https://arxiv.org/abs/2611.28099) · 个人维护
 
-**预算约束下文生图视频模型路由的评测基准（16 条 arm）**
+**预算约束下文生视频模型路由的公开评测基准**
 
-面向预算化 text-to-video 路由的基准数据集与评测框架：收录 16 条 arm（7 个开源模型家族×采样配置），实测单条成本跨度 121 倍，附带 1,625 条分组 prompt 与 26,928 条已标注片段，冻结质量目标按人类成对偏好校准。提供三个任务协议（预算路由、OPMU 冷启动、多效用场景）与冻结的评测驱动，方法以单文件接入 harness。所有片段已生成并打分，开发与评测在 CPU 上秒至分钟级完成，无需 GPU。
+面向固定预算视频生成服务的路由决策基准：在 16 个模型×配置 arm（成本跨度 121 倍）的统一面板上，度量三项决策——选择调用哪个配置、抽取多少片段、首片段评审分是否触发变更计划。提供五条独立排行榜赛道（单抽/多抽/反馈/预算/I2V）、20 万+条片段标签数据、Qwen3 与 SigLIP2 提示嵌入、SeqPolicy 提交接口与多组基线结果；测试集标签加密保留。评测回放无需 GPU。代码 Apache-2.0，数据许可另见 SOURCES.md。
 
 ## 筛选速览
 
@@ -12,24 +12,24 @@
 |---|---|---|
 | AI 角色 | `ai-knowledge` | 知识聚合/清单类 |
 | 许可风险 | `permissive` | Apache-2.0 |
-| 部署形态 | `library` | 以包/库形式分发 |
+| 部署形态 | `None` |  |
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |
 | 安装摩擦 | `low` | 无编译、无系统依赖或容器化 |
-| 成熟度 | `idea` | |
+| 成熟度 | — | 结构信号不足 |
 
 ## 能力要点
 
-- 16 arms（7 个模型家族）、26,928 条已标注 (prompt, arm, seed) 片段
-- 冻结质量目标经人类成对偏好校准，附 12 原始/9 可辨识质量维度分数
-- 三任务协议：预算路由、OPMU 冷启动、多效用 Pareto 评测
-- 全数据预生成并打分，路由方法开发与评测仅需 CPU
+- 五条独立排行榜赛道，分赛道排名且不定义聚合分
+- 数据资产含 2,029 条提示、100,275 条片段标签与 12 维评分
+- SeqPolicy 统一提交接口，支持单抽与序列决策方法
+- 评测基于 32 个固定随机排列的回放比较
 
 ## 适用场景
 
-- 在给定预算下为 prompt 选择视频生成 arm 并评估路由收益
-- 评测新模型家族只有少量标注时的冷启动路由方法
-- 按多效用方向检验方法对 prompt-agnostic hull 的 Pareto 支配
+- 在固定预算下为文生视频服务评估路由策略
+- 提交 SeqPolicy 策略与 HG-EI 等基线对比得分
+- 研究种子噪声与评审分对齐对反馈式路由的影响
 
 ## 场景标签
 
@@ -37,9 +37,9 @@
 
 ## 证据(README 行号)
 
-> L3: **A benchmark for budgeted text-to-video routing, OPMU (one probe set for many utilities), and a finding:
-> L28: **No GPU needed.** All clips are already generated and scored. Developing and evaluating a router or a
-> L20: - **1,625 grouped prompts** from VBench, VBench-2.0 and TA-Hard, with 26,928 labelled (prompt, arm, seed) clips.
+> L3: **VidRouteBench** is a public benchmark for budgeted video-generation routing. A video service with a fixed budget m
+> L23: |`data/gen/prompts.csv`|2,029 prompts: `prompt_id, split (train 1,220 / dev 405 / test 404), text, source, group`|
+> L34: |`data/test/test.csv.enc`|404 test prompts (encrypted; labels withheld)|
 
 ## 星数曲线
 
@@ -55,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-11-27 · 置信度 high · 依据 README sha `f20292729adf` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-30 · 置信度 high · 依据 README sha `ab79cb7a1123` · [字段定义](../../DATASET.md)*

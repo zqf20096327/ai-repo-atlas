@@ -2,9 +2,9 @@
 
 ⭐ 201 · Python · MIT · 推送 2026-12-28 · [GitHub](https://github.com/Sibyl-Labs/Sibyl-Memory) · [官网](https://sibyllabs.org/products/memory) · 组织维护
 
-**为 AI agent 提供本地文件式长期记忆的插件族**
+**给 AI agent 提供基于文件的长期记忆基础设施（五件套）**
 
-Sibyl Labs 出品的一组五个 PyPI 包：本地记忆 SDK、CLI、MCP 服务器、Hermes 适配器和 LangGraph BaseStore。基于 SQLite 五层分层架构（HOT/WARM/COLD/REFERENCE/ARCHIVE）与 FTS5 搜索，不依赖向量数据库或嵌入模型，记忆数据保留在本地。需要注册账号并通过服务端签名授权（entitlement）使用记忆工具，免费档有容量上限，Pro 档开放自学习、记忆 linter 与自动保存/瘦身功能。支持 Linux、macOS 与 Windows WSL2。
+五个 PyPI 包组成的插件家族：本地 SDK、CLI、MCP server、Hermes 适配器与 LangGraph BaseStore。记忆以单个 SQLite 文件形式存于 agent 所在机器，采用 HOT/WARM/COLD/REFERENCE/ARCHIVE 五层架构与 FTS5 全文检索，不使用向量数据库或嵌入模型。使用需通过 `sibyl init` 激活账号并持有服务端签名的 entitlement，离线最多可用 14 天；免费层有容量上限，Pro 层解锁自学习、记忆 linter 与自动保存/瘦身。平台支持 Linux、macOS 与 WSL2 下的 Windows。
 
 ## 筛选速览
 
@@ -20,17 +20,17 @@ Sibyl Labs 出品的一组五个 PyPI 包：本地记忆 SDK、CLI、MCP 服务�
 
 ## 能力要点
 
-- SQLite + FTS5 五层分层记忆架构，无向量数据库与嵌入模型
-- 通过 MCP 服务器接入 Claude Code、Codex、Cursor、Continue 等客户端
-- 提供 LangGraph BaseStore 适配器与 Hermes Agent 集成包
-- 会话保存（save）与上下文文件瘦身（debloat）功能，含自动保存策略
+- SQLite + FTS5 的文件式记忆，无向量数据库、无嵌入模型
+- 五层架构（HOT/WARM/COLD/REFERENCE/ARCHIVE），实体唯一性由 UNIQUE 约束在 schema 层强制
+- 通过 MCP server 接入 Claude Code、Codex、Cursor、Continue 等客户端
+- 提供 LongMemEval Oracle 基准成绩与复现脚本 memory-bench-kit
 
 ## 适用场景
 
-- 给 MCP 兼容的 coding agent 添加跨会话长期记忆
-- 在 LangGraph 应用中作为持久化 BaseStore
-- 本地保存 agent 会话决策与实体记录供后续召回
-- 自动精简 CLAUDE.md/AGENTS.md 等累积的上下文文件
+- 为基于 MCP 的编码 agent 提供跨会话长期记忆
+- 作为 LangGraph 应用的 BaseStore 持久化跨线程状态
+- 在会话结束时保存决策、实体与待办，下次会话召回
+- 测量并瘦身 CLAUDE.md/AGENTS.md 等上下文文件的历史堆积
 
 ## 场景标签
 
@@ -56,4 +56,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-05 · 置信度 high · 依据 README sha `5486ae03cdb3` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-30 · 置信度 high · 依据 README sha `7ee00c150a75` · [字段定义](../../DATASET.md)*

@@ -2,9 +2,9 @@
 
 ⭐ 3,455 · 推送 2026-12-29 · [GitHub](https://github.com/DSXiangLi/DecryptPrompt) · 个人维护 · 中文 README
 
-**为LLM研究者与工程师持续汇总Prompt/Agent论文与资源**
+**面向NLP学习者与科研者的Prompt/LLM论文与资源汇总清单**
 
-以中文维护的 Prompt 与 LLM 学习资源仓库：核心是「解密Prompt」系列博客（72 篇，覆盖 Prompt 微调、Instruction Tuning、RLHF/DPO 对齐、COT 推理、Agent 设计、RAG 优化、MCP 与 Context Engineering 等主题），另附 LLM 资源汇总（模型榜单、框架、数据集、AIGC 应用、教程）与按主题组织的论文清单（Agent Harness、Skill Evolution、图像生成、Post-Train/RL、Context Engineering）。以链接聚合形式持续更新，无安装或运行环节。
+持续更新的中文知识型仓库：以72篇『解密Prompt』系列博客串讲Prompt、CoT、RLHF、Agent、RAG、MCP等主题论文；汇总开源模型、推理/微调/Agent/RAG框架、SFT与RLHF数据集、AIGC应用与Prompt教程；另附Harness、Skill Evolution、Post-Train、Context Engineering等方向的论文列表。内容为索引与解读，不含可运行的模型或代码工程，无安装步骤。
 
 ## 筛选速览
 
@@ -20,26 +20,26 @@
 
 ## 能力要点
 
-- 72 篇「解密Prompt」系列论文解读，覆盖 Prompt、对齐、COT、Agent、RAG
-- 论文汇总按 Harness、Skill Evolution、Post-Train、Context Engineering 等主题组织
-- 附 LLM 资源汇总：开源模型榜单、推理/微调/Agent/RAG 框架、SFT/RLHF 数据集
-- 「和AI一起搞事情」系列记录 AI 编码与技能实战复盘
+- 72 篇『解密Prompt』系列论文解读博客（L14-L85）
+- LLM 资源汇总：模型榜单、框架、数据集、AIGC 应用（L5-L11）
+- Harness/Skill Evolution/Post Train/Context Engineering 论文分类清单（L100-L236）
+- 『和AI一起搞事情』实战复盘文章系列（L87-L96）
 
 ## 适用场景
 
-- 系统学习 Prompt 工程、RLHF 与思维链的发展脉络
-- 查找 Agent 训练、Context Engineering 方向的相关论文
-- 检索可用的开源微调数据集与 Agent/RAG 框架清单
+- 按主题查找 Prompt、CoT、RLHF、Agent 方向的经典与前沿论文
+- 寻找开源微调/预训练数据集与推理、RAG 框架线索
+- 跟进思维链与推理 scaling 相关的新论文更新
 
 ## 场景标签
 
-`提示工程` `教程课程` `精选清单` · 领域:Agent 开发
+`精选清单` `教程课程` · 领域:学习与行业
 
 ## 证据(README 行号)
 
+> L5: ## LLM资源汇总
 > L13: ## 跟着博客读论文
 > L98: ## 论文汇总
-> L226: ### Context Engineer
 
 ## 星数曲线
 
@@ -55,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-24 · 置信度 high · 依据 README sha `001e03ec8866` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-30 · 置信度 high · 依据 README sha `baafe1e17466` · [字段定义](../../DATASET.md)*

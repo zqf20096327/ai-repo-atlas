@@ -2,9 +2,9 @@
 
 ⭐ 1,361 · Python · MIT · 推送 2026-12-29 · [GitHub](https://github.com/EvolvingLMMs-Lab/LLaVA-OneVision-2.5) · 组织维护 · 中文 README
 
-**开源多模态模型家族：数据、代码、权重全量发布**
+**开源多模态模型全家桶：开放数据、代码与权重的视频/图像理解训练框架**
 
-LLaVA-OneVision 系列的最新版本，提供 4B/9B 指令模型，支持单图、多图与视频输入，可在同一权重与聊天模板下运行离线与流式（最高 30 fps）视频模式。核心机制包括基于编解码码流的 APC 视觉 token 化、fork-and-commit 双工流式推理，以及离线/在线统一训练方案。仓库同时发布 5 个数据集、视觉编码器权重、Megatron-Core 训练脚本与 HF↔Megatron 权重转换工具，训练脚本为单节点 demo，多节点通过环境变量配置。
+LLaVA-OneVision 系列的 2.5 版本发布仓库：提供 4B/9B 等多个模型权重、训练数据集、视觉编码器与基于 Megatron 的训练脚本，可复现完整训练流程。模型支持单图、多图与视频输入，2.5 版引入码流级视觉 token 化（APC）、流式边看边答的 fork-and-commit 双工推理，以及离线与流式样本的联合训练配方；训练以 Docker 环境加单节点 8 GPU 脚本提供。
 
 ## 筛选速览
 
@@ -20,25 +20,26 @@ LLaVA-OneVision 系列的最新版本，提供 4B/9B 指令模型，支持单图
 
 ## 能力要点
 
-- 4B/9B 模型支持图像、离线视频与流式视频（最高 30 fps）的统一输入
-- APC 编解码流 token 化：按码流位成本做时间分配与峰值帧选择
-- fork-and-commit 推理：父进程持续感知，子进程生成完整答案
-- 发布 5 个数据集、编码器权重、训练代码与权重转换脚本
+- 4B/9B 模型支持最高 30 fps 流式视频并自主决定何时应答
+- APC 从视频码流提取运动向量/残差用于时间预算分配
+- 开放 6 个数据集发布，含 180,497 长视频的时戳描述数据
+- 提供 Docker 训练环境与 1/8 GPU 的 SFT、64K 序列、冒烟测试脚本
 
 ## 适用场景
 
-- 训练或复现支持流式视频理解的多模态模型
-- 对长视频、文档 OCR、3D 空间推理做基准评测
-- 基于发布的指令数据集做继续训练
+- 复现或微调一个开源多模态视频理解模型
+- 搭建长视频/直播流式问答应用
+- 基于公开训练数据研究多模态训练配方
 
 ## 场景标签
 
-`多模态` `模型训练` `模型评测` · 领域:评测与运维
+`多模态` `模型训练` `微调` · 领域:感知与多模态
 
 ## 证据(README 行号)
 
-> L23: **LLaVA-OneVision-2.5** is the latest release of the family. LLaVA-OneVision-2.5-4B-Instruct and LLaVA-OneVision-2.
-> L39: ### 🚀 Fully Open, Reproducible from Day One
+> L3: **A unified multimodal model with open data, code, and weights**
+> L23: **LLaVA-OneVision-2.5** supports single images, multiple images, and video. The 4B and 9B models process live video
+> L136: Build the image from the repository root. The Dockerfile uses NVIDIA PyTorch 25.04 with `flash-linear-attention==0
 
 ## 星数曲线
 
@@ -54,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-26 · 置信度 high · 依据 README sha `f9f73fec799e` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-30 · 置信度 high · 依据 README sha `3a81760831e3` · [字段定义](../../DATASET.md)*

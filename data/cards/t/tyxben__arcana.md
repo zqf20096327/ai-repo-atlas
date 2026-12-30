@@ -1,10 +1,10 @@
 # tyxben/arcana
 
-⭐ 233 · Python · MIT · 推送 2026-12-28 · [GitHub](https://github.com/tyxben/arcana) · [官网](https://tyxben.github.io/arcana/) · 个人维护
+⭐ 233 · Python · MIT · 推送 2026-12-28 · [GitHub](https://github.com/tyxben/arcana) · [官网](https://tyxben.github.io/arcana/) · 个人维护 · 中文 README
 
-**LLM agent 的生产级 Python 运行时：预算控制与检查点恢复**
+**LLM agent 的生产级 Python 运行时：预算控制与断点恢复**
 
-面向生产环境的 Python agent 运行时，将运行时视为 Agent OS：LLM 负责策略，运行时负责硬边界。核心机制包括发送请求前的 USD/token 硬预算预检门控、基于 SQLite 的跨进程暂停与恢复检查点、按模型的 prompt-cache 计费、L0–L3 上下文压缩与大输出的分页 recall、以及工具与 MCP 的权限策略和子进程隔离。以 PyPI 包分发，附 CLI 诊断、JSONL trace 与 21 个示例脚本，要求 Python 3.11+。
+面向 LLM agent 的 Python 运行时库，将运行时定位为 Agent OS：LLM 负责策略，运行时负责强制边界。核心机制包括发送请求前的硬性 USD/token 预算门控、基于 SQLite 的暂停与跨进程恢复检查点、按模型缓存折扣计费、L0–L3 上下文压缩与大输出的分页 recall、MCP 工具的子进程隔离与权限策略。以 PyPI 包分发，要求 Python 3.11+，附 CLI、2,200+ 测试与 21 个示例脚本。
 
 ## 筛选速览
 
@@ -20,17 +20,17 @@
 
 ## 能力要点
 
-- 硬 USD/token 预算与请求前门控，超限暂停为 SQLite 校验检查点而非崩溃
-- 跨进程 resume 恢复运行，支持 additional_budget 与 Pydantic 结构化输出
-- 内置 8 家提供商的缓存感知计费率与跨提供商 fallback
-- 工具与 MCP 经统一边界：PermissionPolicy、guardrails、子进程隔离与回滚
+- 硬性 USD/token 预算门控，超限转为 SQLite 检查点并跨进程恢复
+- 8 家 provider 共用单一适配器，含缓存感知计费与跨 provider 回退
+- MCP 工具子进程隔离、权限策略与凭据剥离
+- L0–L3 上下文压缩加离窗原文存储与分页 recall
 
 ## 适用场景
 
-- 构建需严格控制成本上限的长期运行 agent
-- 预算耗尽后在新进程中断点续跑 agent 任务
-- 在多家 LLM 提供商之间切换而不改动工具与预算逻辑
-- 对 MCP 工具调用做权限控制与子进程隔离
+- 长时运行 agent 的成本硬上限与预算暂停恢复
+- 需要读取 200KB+ 工具输出且不能静默截断的场景
+- 多 provider 切换且保持工具调用与计费一致
+- 对 MCP 服务器做安全隔离与权限门控
 
 ## 场景标签
 
@@ -55,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-26 · 置信度 high · 依据 README sha `67616396f387` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-30 · 置信度 high · 依据 README sha `0480a92a3428` · [字段定义](../../DATASET.md)*

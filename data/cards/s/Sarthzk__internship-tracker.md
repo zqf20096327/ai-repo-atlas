@@ -2,9 +2,9 @@
 
 ⭐ 247 · Python · NOASSERTION · 推送 2026-12-29 · [GitHub](https://github.com/Sarthzk/internship-tracker) · [官网](https://t.me/tech_internships) · 个人维护
 
-**印度技术实习岗位自动追踪清单：学生找实习信息**
+**印度科技实习岗位自动追踪清单，附 Telegram 通知**
 
-通过 GitHub Actions 定时抓取 190+ 家公司官方招聘页面，筛选位于印度的技术类实习岗位，与上次结果对比后更新到 data/listings.json 并重新生成 README 页面。无服务器、无数据库，仓库本身即数据存储。按软件工程、数据与机器学习、量化交易、硬件等类别组织，附职位发布天数与公司类型标签，并通过 Telegram 频道 t.me/tech_internships 推送新岗位提醒，链接一律指向公司官方页面。
+通过 GitHub Actions 定时抓取 190+ 家公司官方招聘页，筛出印度地区的技术类实习岗位，与上次快照比对后将新增职位写入 listings.json 并自动再生成 README 页面。仓库本身即数据库，无服务器无数据库；另有 t.me/tech_internships 频道推送新职位，90 天内关闭的职位归档至 README-archive.md，各公司监控状态记录在 STATUS.md。README 声明为非官方社区项目，链接指向公司官方招聘页，并提醒用户在公司官网核实后再投递。
 
 ## 筛选速览
 
@@ -20,16 +20,16 @@
 
 ## 能力要点
 
-- GitHub Actions 定时抓取 190+ 家公司官方招聘页并做增量对比
-- 无服务器无数据库，仓库自身作为数据存储
-- 按 Software Engineering / Data & ML / Quant 等类别组织岗位
-- Telegram 频道推送提醒，附 90 天归档与监控健康状态页
+- GitHub Actions 定时抓取 190+ 家公司招聘页并自动更新清单
+- 无服务器无数据库，仓库即数据存储
+- Telegram 频道推送新职位（唯一官方渠道 t.me/tech_internships）
+- 按软件工程/Data & ML/量化/硬件/产品等类别组织职位
 
 ## 适用场景
 
-- 查找印度或远程印度的科技公司实习岗位
-- 订阅 Telegram 频道获取新发布的实习提醒
-- 核对目标公司在官方招聘页的实习 openings
+- 查找印度及 remote-India 地区的科技公司实习机会
+- 通过 Telegram 及时获知新发布的实习职位
+- 按公司类型（大厂/银行/初创等）筛选实习岗位
 
 ## 场景标签
 
@@ -37,7 +37,6 @@
 
 ## 证据(README 行号)
 
-> L5: An automatically updated list of **tech internships in India** (and remote-India) from the career
 > L12: A GitHub Actions job checks each company's official career page on a schedule, keeps only
 > L14: New postings are saved to `data/listings.json` and this page is regenerated.
 
@@ -55,4 +54,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-28 · 置信度 high · 依据 README sha `3e3dcdc6c898` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-30 · 置信度 mid · 依据 README sha `e90e4401d73b` · [字段定义](../../DATASET.md)*

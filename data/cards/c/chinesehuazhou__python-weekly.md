@@ -2,9 +2,9 @@
 
 ⭐ 1,909 · 推送 2026-12-27 · [GitHub](https://github.com/chinesehuazhou/python-weekly) · [官网](https://weekly.pythoncat.top) · 个人维护 · 中文 README
 
-**面向 Python 开发者的中英文内容精选周刊**
+**面向 Python 开发者的中英文内容策展周刊**
 
-由 Python Cat 出品的周刊，从 400+ 中英文信息源筛选文章、教程、开源项目、软件工具、播客视频与热门话题，每期含 12 篇文章与 12 个开源项目，附编辑摘要与补充材料。内容聚合环节使用 AI 技术处理信息流，再由人工编辑筛选。已发布 180 期，自第 47 期起转为付费订阅（Patreon），早期内容随发布进度逐步免费开放。
+由 Python Cat 维护的周刊，从 400+ 中英文信息源筛选文章、教程、开源项目、播客视频与热门话题；每期含 12 篇文章与 12 个开源项目，附编者摘要。自第 47 期起转为付费订阅（Patreon），早期内容随期数推移逐步免费。仓库归档 181 期目录，提供官网与 Telegram、微信、Twitter 等订阅渠道。
 
 ## 筛选速览
 
@@ -20,16 +20,16 @@
 
 ## 能力要点
 
-- 从 400+ 中英文信息源人工精选，每期 12 篇文章 + 12 个开源项目
-- AI 聚合信息流 + 人工编辑筛选的内容生产流程
-- 已积累 180 期、2179 篇文章与 2106 个项目的存档
-- 对 1000+ star 开源项目做特别标注
+- 每期精选 12 篇技术文章与 12 个开源项目，附摘要与编者点评
+- 采用 AI 聚合信息流 + 人工编辑筛选的策展流程
+- 累计收录 2192 篇文章、2119 个项目、148 个音视频资源
+- 支持 Telegram、微信、Twitter、官网等多渠道订阅
 
 ## 适用场景
 
-- 每周跟踪 Python 生态的文章、教程与新开源项目
-- 了解 PEP 进展、CPython 性能与版本动态
-- 发现 AI 与 Python 结合的实践内容
+- 每周跟进 Python 生态的新文章与开源项目
+- 了解 CPython、PEP 等社区热门议题动态
+- 为技术选型寻找经过筛选的开源工具
 
 ## 场景标签
 
@@ -38,8 +38,8 @@
 ## 证据(README 行号)
 
 > L18: Python Trending Weekly is produced by **Python Cat**, carefully curating over 400+ Chinese and English information 
-> L36: Each issue features 12 carefully selected technical articles plus 12 open-source projects, enhanced with multimedia
 > L38: ### 🤖 AI-Powered + Human-Curated
+> L52: Starting from issue #47, this weekly newsletter has transitioned to a paid model. If you'd like to learn more about
 
 ## 星数曲线
 
@@ -55,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-22 · 置信度 mid · 依据 README sha `e8eb4b3ac5e0` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-30 · 置信度 mid · 依据 README sha `f1a1cd36e85a` · [字段定义](../../DATASET.md)*

@@ -2,9 +2,9 @@
 
 ⭐ 100 · Rust · Apache-2.0 · 推送 2026-12-29 · [GitHub](https://github.com/AmaLS367/AmaFloat) · 个人维护
 
-**BF16 大模型无损压缩与 CUDA/Vulkan/Metal 推理运行时**
+**LLM BF16 权重无损压缩编解码器与多后端推理运行时**
 
-纯 Rust 编写的 BF16 无损压缩编解码器与多后端推理运行时：按指数实际所需位数编码权重并以 Huffman 存于显存，在 GEMV 内核寄存器中即时解码，输出与 BF16 位一致（SHA-256 校验），权重体积约为原 67%，无需校准数据。支持 CUDA（sm_75+）、Vulkan 1.2、Metal 3 与 CPU 后端，提供投机解码、无损 KV cache、MoE 专家缓存，并以 OpenAI/Ollama/Anthropic 兼容 API server 形式提供；集成 mistral.rs 与 diffusers/ComfyUI。PyPI wheel 免 Rust 编译与 CUDA toolkit。
+用 Rust 编写的 BF16 大模型与扩散模型无损压缩及推理运行时：按指数实际所需位数编码权重并以 Huffman 存于显存、GEMV 内核内即时解码，压缩至原大小约 67%，SHA-256 回环一致，无需校准数据。支持 CUDA（sm_75+）、Vulkan、Metal、CPU 与 PyTorch/ComfyUI 后端，提供投机解码、无损 KV 缓存与 MoE 专家缓存，并以 amafloat serve 提供 OpenAI/Ollama/Anthropic 兼容 API。PyPI wheel 内置 Vulkan 引擎，CUDA 路径需源码构建。
 
 ## 筛选速览
 
@@ -20,17 +20,17 @@
 
 ## 能力要点
 
-- BF16 权重无损压缩至 66.9–67.7%，SHA-256 位一致往返
-- 多后端推理：CUDA megakernel、Vulkan（AMD/Intel/NVIDIA）、Metal 3、CPU
-- OpenAI / Ollama / Anthropic 兼容 API server（amafloat serve）
-- 投机解码、无损 KV cache、MoE 专家缓存加速
+- BF16 权重无损压缩至约 66.9–67.7%，SHA-256 位级一致回环
+- CUDA megakernel（sm_75+）、Vulkan 1.2、Metal 3、CPU 多后端
+- 投机解码（--spec/--mtp）、无损 KV 缓存（--kvz）、MoE 专家缓存
+- amafloat serve 提供 OpenAI/Ollama/Anthropic 兼容 API 服务
 
 ## 适用场景
 
-- 在 4 GB 显存笔记本上运行原本放不下的 8B–9B 模型
-- 为已有 OpenAI 客户端提供本地推理服务
-- 把 .safetensors 权重压成 .amaf 减少磁盘与显存占用
-- 在 diffusers/ComfyUI 中对扩散模型做位一致省显存推理
+- 在 4–16 GB 显存显卡上以全精度运行原本装不下的模型
+- 为已有 OpenAI 客户端提供本地推理 API 服务
+- 将 .safetensors 权重压缩为 .amaf 以节省磁盘与显存
+- 在 diffusers/ComfyUI 中对扩散模型做无损显存节省
 
 ## 场景标签
 
@@ -38,8 +38,9 @@
 
 ## 证据(README 行号)
 
-> L41: **AmaFloat** is a lossless compression codec and multi-backend inference runtime for BF16 LLMs and diffusion models
-> L52: - 🌐 **One-line install & broad ecosystem.** `pip install amafloat` (Vulkan on Windows & Linux), portable CUDA megak
+> L54: **AmaFloat** is a lossless compression codec and multi-backend inference runtime for BF16 LLMs and diffusion models
+> L65: - 🌐 **One-line install & broad ecosystem.** `pip install amafloat` (Vulkan on Windows & Linux), portable CUDA megak
+> L99: |**CUDA** (`sm_75+`)|✅ Supported|Persistent megakernel (`amafloat-run` / `amafloat-serve`), speculative decoding (`
 
 ## 星数曲线
 
@@ -55,4 +56,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-28 · 置信度 high · 依据 README sha `8419797d75df` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-30 · 置信度 high · 依据 README sha `7d05232e47a7` · [字段定义](../../DATASET.md)*

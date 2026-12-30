@@ -2,9 +2,9 @@
 
 ⭐ 113 · TypeScript · MIT · 推送 2026-12-28 · [GitHub](https://github.com/kesha-antonov/react-native-chat) · [官网](https://kesha-antonov.com/react-native-chat) · 个人维护
 
-**给 React Native/Web 开发者的聊天 UI 组件库，支持流式 AI 消息**
+**React Native/Expo/Web 聊天 UI 组件库，支持流式 AI 消息**
 
-面向 React Native 与 Web 的聊天界面组件库，提供聊天列表、消息回复、表情回应、滑动归档、语音/视频消息、图片查看、链接预览、深色主题与 i18n 等功能；AI 相关能力为 token 级流式消息渲染（含打字光标与停止控制）。支持 TypeScript 泛型消息类型，可接入开发者自有后端，兼容 Expo 与 react-native-web。从 react-native-gifted-chat 迁移而来，接口兼容其 IMessage 结构，提供迁移指南与 codemod 命令。
+面向 React Native、Expo 与 Web 的聊天界面组件库，提供聊天列表、表情回应、滑动回复、语音/视频消息、照片查看器、链接预览、深色主题等功能；支持逐 token 流式渲染 AI 回复并带停止控件。TypeScript 编写，通过 npx expo install 安装并引入若干 peer 依赖；自称是 react-native-gifted-chat 的继任者，提供迁移指南与 codemod。后端需自行接入，文档托管在作者个人站点。
 
 ## 筛选速览
 
@@ -20,26 +20,25 @@
 
 ## 能力要点
 
-- token 级流式 AI 消息渲染，带打字光标与停止控制
-- 兼容 react-native-gifted-chat 的 IMessage 接口，提供迁移指南与 codemod
-- 聊天列表支持搜索、置顶、归档与拖拽，可接入自有后端
-- 完整的 TypeScript 定义、主题系统与组件级自定义
+- 支持逐 token 流式渲染 AI 回复，带输入光标与停止控件
+- 聊天列表、表情回应、滑动回复、语音/视频消息、照片查看器等完整聊天 UI 能力
+- 兼容 Expo 与 react-native-web，TypeScript 完整类型定义
+- 提供从 react-native-gifted-chat 的迁移指南与 codemod
 
 ## 适用场景
 
-- 在 React Native 或 Expo 应用里搭建带 AI 助手的聊天界面
-- 从 react-native-gifted-chat 迁移升级聊天组件
-- 需要支持语音、视频、图片与文件消息的即时通讯 UI
+- 在 React Native 或 Expo 应用中搭建聊天界面
+- 为接入 LLM 后端的助手应用渲染流式对话消息
+- 需要深色主题、表情回应、语音消息等完整交互的 IM 界面
 
 ## 场景标签
 
- · 领域:移动/Web 开发组件库
+`聊天机器人` · 领域:对话与助手
 
 ## 证据(README 行号)
 
-> L12:  The most complete chat UI for React Native &amp; Web
-> L62: - 🤖 **Streaming AI messages** - token-by-token replies with a typing caret and stop control
-> L74: - 📱 **Expo** & 🌐 **Web** - works with Expo and react-native-web
+> L12:  Chat UI for React Native, Expo and the web, with streaming AI messages. The most complete one
+> L63: - 🤖 **Streaming AI messages** - token-by-token replies with a typing caret and stop control
 
 ## 星数曲线
 
@@ -55,4 +54,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-28 · 置信度 high · 依据 README sha `81c28e6a05c7` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-30 · 置信度 high · 依据 README sha `31aff2d35934` · [字段定义](../../DATASET.md)*

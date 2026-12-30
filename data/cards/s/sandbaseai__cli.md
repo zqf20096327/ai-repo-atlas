@@ -2,9 +2,9 @@
 
 ⭐ 184 · TypeScript · Apache-2.0 · 推送 2026-12-29 · [GitHub](https://github.com/sandbaseai/cli) · [官网](https://sandbaseai.github.io/cli/) · 组织维护 · 中文 README
 
-**连接 26 个 AI 客户端与 4,500+ 模型/API 的 CLI 和本地 MCP 服务器**
+**连接 27 个 AI 客户端的 CLI 与本地 MCP 服务器，检索模型/API 目录**
 
-SandBase CLI 通过本地 MCP 桥接将 Cursor、Claude Code、Codex 等 26 个 AI 客户端接入 SandBase 模型与数据 API 目录，支持搜索模型、查询价格、检查 schema 并执行调用，免于分别管理各厂商 API key。提供发现、检查、运行状态、余额查询等工具，数据 API 每组织每日 100 次免费额度，模型按调用计费。需 Node.js 20+，通过 npm 或 Homebrew 安装，浏览器授权后使用。
+SandBase CLI 是一个终端工具与本地 MCP 服务器，将 Codex、Claude Code、Cursor、Gemini CLI 等 27 个 AI 客户端接入 5,200+ 模型与数据 API 目录，提供发现（discover）、检查输入 schema 与价格（inspect）、执行（run）、运行状态与成本追踪（runs）等命令。数据 API 提供每组织每日 100 次免费调用，模型按调用计费；发现与检查操作免费。要求 Node.js 20+，经 npm 或 Homebrew 安装，通过浏览器登录授权。
 
 ## 筛选速览
 
@@ -20,16 +20,16 @@ SandBase CLI 通过本地 MCP 桥接将 Cursor、Claude Code、Codex 等 26 个 
 
 ## 能力要点
 
-- 支持 26 个 AI 客户端的自动配置与连接
-- discover→inspect→run 可审计工作流，运行前展示价格
-- 本地 MCP 桥接无守护进程，密钥本地保存（0600 权限）
-- 离线目录与只读 catalog 命令无需账号即可查看
+- 通过本地 MCP 桥接为 27 个 AI 客户端提供统一连接，无需单独的提供商账户
+- discover/inspect/run/runs/account 命令链：先查目录与价格、确认后再执行
+- 数据 API 每组织每日 100 次免费调用，`sandbase inspect` 可在不调用时查看实时价格
+- 离线目录浏览（`sandbase catalog --json`）与 doctor 只读自检
 
 ## 适用场景
 
-- 在多个 AI 编码工具中统一接入模型与数据 API
-- 对比模型价格后再决定是否调用
-- 让 agent 在花费前先发现并检查候选端点
+- 在终端中为多个 AI 编码客户端统一配置模型与数据 API 接入
+- 比较模型价格后再决定调用哪些端点
+- 让 agent 按 discover→inspect→run 流程审计式调用搜索、媒体生成等 API
 
 ## 场景标签
 
@@ -37,9 +37,9 @@ SandBase CLI 通过本地 MCP 桥接将 Cursor、Claude Code、Codex 等 26 个 
 
 ## 证据(README 行号)
 
-> L14:  SandBase CLI connects AI clients to 4,500+ AI models and APIs
-> L29: Connect your AI assistant to SandBase models and data APIs through the Model Context Protocol. Search, work with so
-> L292: 2. API key saved locally (file permissions `0600`)
+> L1: SandBase CLI and MCP server
+> L18:  SandBase CLI connects AI clients to 5,200+ AI models and APIs
+> L41: Connect your AI assistant to SandBase models and data APIs through the Model Context Protocol. Search, work with so
 
 ## 星数曲线
 
@@ -55,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-28 · 置信度 high · 依据 README sha `e9c71b5f3454` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-30 · 置信度 high · 依据 README sha `943bb1c1123c` · [字段定义](../../DATASET.md)*

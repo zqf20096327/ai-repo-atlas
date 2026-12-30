@@ -2,9 +2,9 @@
 
 ⭐ 118 · MIT · 推送 2026-12-29 · [GitHub](https://github.com/AIPMAndy/AndySoul) · [官网](https://github.com/AIPMAndy/AndySoul) · 个人维护 · 中文 README
 
-**给 AI 编程 Agent 的 CLAUDE.md/AGENTS.md 规则模板**
+**放进项目根目录的 AI 编程 Agent 规则模板，减少返工**
 
-一份 MIT 许可的规则文件模板，下载后放进项目根目录，供 Claude Code、Codex、Cursor 等编程 Agent 读取。规则内容包括：先质疑需求、只改必须改的、每一步设验收标准、不确定就提问等，来源为认知公理、马斯克 5 步工程法与 Karpathy 编码原则。提供 6 个场景模板（极简版、全栈版、数据密集型、创业 MVP 等）与 5 组前后对比示例。不含脚手架、CI/CD 或技术栈，不能替代项目自身规则；规则风格偏谨慎，作者建议用于正式功能与多人协作场景。
+一份以 CLAUDE.md / AGENTS.md / .cursorrules 三种文件名分发的规则模板，放入项目根目录后被 Claude Code、Codex、Cursor 读取，约束 Agent 行为：先说计划、只改要求的部分、每步验收、不确定就问。规则来源为 9 条认知公理、马斯克 5 步工程法与 Karpathy 编码原则，另附 TEMPLATES.md 的 6 个场景模板与 EXAMPLES.md 的 5 组前后对比。通过 curl 下载即用，MIT 许可，不含脚手架与 CI/CD。
 
 ## 筛选速览
 
@@ -20,16 +20,15 @@
 
 ## 能力要点
 
-- 同一份内容按 CLAUDE.md/AGENTS.md/.cursorrules 文件名供三个编程 Agent 使用
-- 6 个场景模板与 5 组前后对比示例
-- curl 一条命令下载到项目根目录即可使用
-- 规则基于认知公理、马斯克 5 步工程法与 Karpathy 编码原则
+- 同一份内容适配 CLAUDE.md / AGENTS.md / .cursorrules 三种格式
+- 附 5 组前后对比示例与 6 个场景模板
+- curl 单命令下载到项目根目录即用
 
 ## 适用场景
 
-- 让 Claude Code 在改代码前先给出计划并按验收标准自查
-- 团队统一 AI 编程 Agent 的行为规则约定
-- 为全栈/数据密集型等不同项目挑选对应场景模板
+- 用 Claude Code/Codex/Cursor 写代码时约束 AI 改动范围
+- 为团队沉淀统一的 AI 编程协作规则
+- 给正式功能与生产系统的项目配置谨慎型规则
 
 ## 场景标签
 
@@ -37,7 +36,7 @@
 
 ## 证据(README 行号)
 
-> L13: > **TL;DR｜一句话**：AndySoul 是 AI 酋长 Andy 开源的 CLAUDE.md / AGENTS.md / .cursorrules 规则模板。适合用 Claude Code、Codex、Cursor 写代
+> L13: > **TL;DR｜一句话**：AndySoul 是 AI酋长Andy 开源的 CLAUDE.md / AGENTS.md / .cursorrules 规则模板。适合用 Claude Code、Codex、Cursor 写代码的
 > L17: **在找 CLAUDE.md / AGENTS.md 规则模板？** AndySoul 是一份可以直接放进项目根目录的规则文件。Claude Code 读 `CLAUDE.md`，Codex 读 `AGENTS.md`，Curso
 
 ## 星数曲线
@@ -54,4 +53,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-11-28 · 置信度 high · 依据 README sha `2ea77ba9566a` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-30 · 置信度 high · 依据 README sha `450551712a01` · [字段定义](../../DATASET.md)*

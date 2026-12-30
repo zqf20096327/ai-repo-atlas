@@ -2,9 +2,9 @@
 
 ⭐ 171 · TypeScript · MIT · 推送 2026-12-29 · [GitHub](https://github.com/ai-markdown/ai-markdown) · [官网](https://ai-markdown.github.io/) · 个人维护 · 中文 README
 
-**给 AI 聊天应用提供的流式 Markdown 渲染组件库**
+**面向 AI 应用的流式 Markdown 渲染库（React/Vue）**
 
-面向 React 与 Vue 的 Markdown 渲染组件，专门处理 AI 模型逐字生成中的消息展示：未完成的公式可即时排版，已完成的代码块被缓存复用、仅解析新增部分以保持长消息渲染速度，工具卡分割的消息可共享脚注与链接。支持 GFM、KaTeX、脚注与中英混排，代码高亮、Mermaid、图片预览等为可选组件。以多个 npm 包分发，另有框架无关的 engine 与 core 包供 Node.js 使用。不支持添加其他 remark/rehype 插件。
+为 AI 聊天界面提供 Markdown 渲染的组件库：支持增量流式更新（每条消息传入累积文本并标记 streaming 状态）、未完成 LaTeX 公式预览、GFM、CJK 排版、未闭合链接/加粗的显示端闭合处理、跨 tool 调用共享脚注与链接。架构上分为共享 core/engine 与 React、Mantine、Vue 三层集成包，支持 React/Vue SSR，并附带 Vercel AI SDK 示例与编码 agent 文档。基准测试显示块复用（blockMemo）可降低 2 万字符 334 次更新的总耗时。
 
 ## 筛选速览
 
@@ -20,25 +20,25 @@
 
 ## 能力要点
 
-- 增量解析：完成块缓存复用，仅解析新增文本（README 附性能测量数据）
-- 未完成 LaTeX 公式随流式输入即时排版
-- 一条消息多段共享脚注与链接（AIMarkdownDocuments）
-- React 与 Vue 共用同一引擎，语法与选项一致
+- 流式渲染未完成公式、闭合未完成链接/加粗（createRemendPreprocessor）
+- 已完成块复用与增量解析（blockMemo，React/Vue 默认开启）
+- 同一 documentId 跨 tool 调用共享脚注与链接
+- 支持 React/Vue SSR 与固定集合的 remark/rehype 插件
 
 ## 适用场景
 
-- AI 聊天界面流式渲染模型回复
-- 渲染含数学公式与代码高亮的技术问答内容
-- 优化长消息流式输出时的渲染性能
+- 为 LLM 聊天应用渲染逐段到达的流式回复
+- 渲染含数学公式与技术文档的模型输出
+- 用 CJK 排版支持中文等东亚语言的消息展示
 
 ## 场景标签
 
- · 领域:前端组件/LLM 应用界面
+ · 领域:前端组件库/AI 应用开发
 
 ## 证据(README 行号)
 
-> L5: A Markdown component for **React and Vue** that displays a message while an AI model is still writing it. It preview
-> L98: |`@ai-markdown/engine`|Markdown parsing, preprocessing, incremental updates and AST transforms|
+> L3: Render **streaming Markdown in React and Vue**. AI Markdown previews unfinished formulas, reuses completed blocks an
+> L87: ## Why ai-markdown?
 
 ## 星数曲线
 
@@ -54,4 +54,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-27 · 置信度 high · 依据 README sha `61d1c2eadb7b` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-30 · 置信度 high · 依据 README sha `6c176082b7af` · [字段定义](../../DATASET.md)*

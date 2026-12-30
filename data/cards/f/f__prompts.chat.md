@@ -2,9 +2,9 @@
 
 ⭐ 181,789 · MDX · NOASSERTION · 推送 2026-12-29 · [GitHub](https://github.com/f/prompts.chat) · [官网](https://prompts.chat) · 个人维护
 
-**开源提示词库与自托管平台：分享/发现/收集社区提示词**
+**开源 AI 提示词库：浏览/分享/自托管社区 prompts**
 
-自称最大开源提示词库（前身为 Awesome ChatGPT Prompts），提供面向 AI 聊天模型的提示词集合，数据以 prompts.csv、PROMPTS.md 与 Hugging Face Dataset 形式发布。站点还托管常驻 AI agent（Bots）与 Bot Teams 的分享发现、交互式提示工程教程（31+ 章、17 种语言）、儿童提示游戏。支持自托管：npx 脚手架或 git clone + npm 安装，配置品牌、主题与 GitHub/Google/Azure AD 认证，数据库用 PostgreSQL，并提供 CLI 与 MCP server 集成。
+前身为 Awesome ChatGPT Prompts 的社区提示词集合，以 prompts.csv、PROMPTS.md 与 Hugging Face Dataset 三种数据格式分发，用户可在网站浏览与提交提示词。除提示词数据外，还托管 bot 与 bot 团队条目、提供 31+ 章的交互式提示工程教程与儿童版学习页面。支持 npx 脚手架或 git clone 自托管私有实例，配置品牌、主题与 GitHub/Google/Azure AD 认证；可作 MCP server 接入 AI 工具。许可是双许可：代码与站点内容 MIT，提示词数据 CC0。
 
 ## 筛选速览
 
@@ -13,7 +13,7 @@
 | AI 角色 | `ai-knowledge` | 知识聚合/清单类 |
 | 许可风险 | `none` | NOASSERTION |
 | 部署形态 | `library` | 以包/库形式分发 |
-| 模型依赖 | — | README 未给出锁定关系 |
+| 模型依赖 | locked-api |  |
 | 硬件要求 | — | 无带数字的原话,不猜 |
 | 安装摩擦 | `low` | 无编译、无系统依赖或容器化 |
 | 成熟度 | `idea` | |
@@ -27,23 +27,24 @@
 
 ## 能力要点
 
-- 提示词以 CSV/MARKDOWN/Hugging Face Dataset 多格式发布
-- 自托管私有提示词库，支持自定义品牌、主题与 GitHub/Google/Azure AD 登录
-- 提供 CLI（npx prompts.chat）与 MCP server 集成，工具覆盖 prompts、bots、teams
-- 交互式提示工程教程 31+ 章、17 种语言
+- 提供 prompts.csv / PROMPTS.md / Hugging Face Dataset 三种数据格式
+- 自托管支持自定义品牌、主题与 GitHub/Google/Azure AD 认证
+- 提供 MCP server 与 Claude Code 插件接入方式
+- 31+ 章交互式提示工程教程，提供 17 种语言
 
 ## 适用场景
 
-- 为团队或组织自托管私有提示词库
-- 查找适配 ChatGPT/Claude/Gemini 等助手的提示词
-- 通过 MCP server 在自己的 AI 工具中检索提示词与 bot
+- 为 ChatGPT/Claude/Gemini 等助手查找现成提示词
+- 为组织自托管私有提示词库
+- 在 AI 工具中通过 MCP server 检索提示词与 bot
 
 ## 场景标签
 
-`提示工程` `教程课程` · 领域:Agent 开发
+`精选清单` `教程课程` · 领域:学习与行业
 
 ## 证据(README 行号)
 
+> L8:  The world's largest open-source prompt library for AI
 > L42: A curated collection of **prompts** for AI chat models. Originally created for ChatGPT, these prompts work great wi
 > L46: |prompts.chat|prompts.csv|
 
@@ -61,4 +62,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-11 · 置信度 high · 依据 README sha `4227f3143f9e` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-30 · 置信度 high · 依据 README sha `6d83c251e351` · [字段定义](../../DATASET.md)*

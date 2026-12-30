@@ -2,9 +2,9 @@
 
 ⭐ 174 · Python · AGPL-3.0 · 推送 2026-12-28 · [GitHub](https://github.com/0x0pointer/Agent-smith) · [官网](https://discord.gg/Pg6gBbr2Vj) · 组织维护
 
-**给授权渗透测试者的 AI hacking agent：自动执行侦察到报告的渗透流程**
+**给渗透测试人员的 LLM 驱动自动化渗透框架**
 
-面向授权安全测试者的开源渗透测试 agent 平台：内置 50+ 工具（nmap、nuclei、Kali、Metasploit）在 Docker 沙箱容器中运行，35+ 技能覆盖 Web、API、云、Active Directory、AI/LLM 红队等领域，按四步向导从侦察、利用到报告产出 Markdown/CSV/JSON/PDF 交付物。依赖 Docker Desktop、Poetry 和一个 LLM 客户端（Claude Code、Codex 或 OpenCode），可按扫描选择 Claude/GPT/Gemini 或本地 GPU 模型。README 强调仅限授权测试，真实交战须在隔离可丢弃 VM 中运行。
+以 Docker 隔离运行的渗透测试平台：内置 50+ 安全工具（nmap、nuclei、Kali、Metasploit）与 35+ 技能（Web、API、云、AD、AI/LLM 红队等），LLM 负责方法串联与攻击生成，输出带证据的发现、Burp PoC、PDF 报告、补丁与 CVE 请求包。平台提供仪表盘、四步扫描向导、并行扫描、人工介入或全自主模式、扫描记忆与训练数据蒸馏。需 Docker Desktop、Poetry 及一个 LLM 客户端，仅限授权测试。
 
 ## 筛选速览
 
@@ -20,17 +20,17 @@
 
 ## 能力要点
 
-- 50+ 渗透工具以 Docker 容器沙箱运行，扫描间网络隔离
-- 35+ 技能可链式执行，含 OWASP LLM Top 10 红队技能
-- 每条 finding 基于存储工件并通过审查门，附覆盖矩阵
-- 支持并行扫描、可完全自主运行或人工介入
+- 50+ 沙箱化工具，每个扫描器运行在独立 Docker 容器
+- 35+ 可串联技能，覆盖 AI/LLM 红队、云、AD、容器等
+- 每个发现绑定存储证据并通过审核门，附覆盖矩阵
+- 支持按扫描选择 LLM，含本地 GPU 模型
 
 ## 适用场景
 
-- 对自有系统执行黑盒/白盒授权渗透测试
-- 对 AI 端点做 LLM 红队测试
-- 白盒代码审查结合线上验证
-- 从扫描数据集蒸馏本地模型
+- 对授权目标执行从侦察到报告的完整渗透测试
+- 基于 OWASP LLM Top 10 对 AI 端点做红队测试
+- 白盒审查源码并在真实目标上验证发现
+- 将扫描数据蒸馏为本地模型
 
 ## 场景标签
 
@@ -39,8 +39,8 @@
 ## 证据(README 行号)
 
 > L7: **The pentest framework built for the tester who wants to think, not babysit.**
-> L8: You bring the expertise. agent-smith brings 50+ tools, the methodology, and the execution — and the two of you close
-> L47: - **35+ skills that chain themselves.** Web, API, business logic, AI/LLM red-teaming, cloud, Active Directory, netw
+> L46: - **Full pentests, black-box or white-box.** Recon → exploitation → post-exploitation, at four depths from *Recon* 
+> L54: - **Sandboxed tools.** Every scanner runs in a Docker container: 50+ tools across nmap, nuclei, Kali and Metasploit
 
 ## 星数曲线
 
@@ -56,4 +56,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-05 · 置信度 high · 依据 README sha `44d91f9df4b5` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-30 · 置信度 high · 依据 README sha `aa34f313d9ff` · [字段定义](../../DATASET.md)*

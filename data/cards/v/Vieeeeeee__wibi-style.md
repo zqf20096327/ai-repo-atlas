@@ -2,9 +2,9 @@
 
 ⭐ 192 · Python · NOASSERTION · 推送 2026-12-29 · [GitHub](https://github.com/Vieeeeeee/wibi-style) · [官网](https://style.abdc.design) · 个人维护 · 中文 README
 
-**面向 AI agent 的可安装照片风格技能库：上传照片生成风格化图像**
+**AI 照片风格技能库：选风格传照片即生成插画写真**
 
-该仓库提供 76 个可单独安装的视觉风格 Skill，面向 OpenAI Codex 使用：用户选定风格、上传照片，agent 按 Skill 生成插画、漫画头像、电影感剧照、立体玩偶等成品图，无需用户撰写提示词。每个风格位于独立目录，安装时仅下载所选 Skill；通过 `Use $call-name on this photo` 命令调用。配套在线站点威比风格实验室支持浏览器内直接生成，上传照片在生成完成后即被删除，成品图在账户内保留 180 天。工具代码采用 MIT 许可，视觉内容为非商业许可。
+面向 OpenAI Codex agent 的可安装视觉风格 Skill 集合，目前含 78 个风格，每个风格独立目录、可单独安装。用户选定风格、提交照片，由 agent 按风格生成插画、人像、海报等成品，无需编写提示词或调参。配套在线站点 style.abcd.design 可在浏览器中直接使用；上传照片在生成完成后即删除，成品图保留 180 天。许可拆分：工具链 MIT，视觉内容非商业。
 
 ## 筛选速览
 
@@ -20,26 +20,25 @@
 
 ## 能力要点
 
-- 76 个可独立安装的风格 Skill，按主题与照片类型组织目录
-- 在 Codex 中以 URL 安装、`$call-name` 命令调用
-- 在线站点上传照片生成完成后即删除，成品保留 180 天
-- 工具代码 MIT、视觉内容非商业的双重许可结构
+- 78 个可独立安装的视觉风格 Skill，按题材组织目录
+- 安装方式为向 Codex 提供风格目录 URL，仅下载所选 Skill
+- 调用方式为提交 `Use $call-name on this photo`，无需提示词工程
+- 配套浏览器端站点，上传照片在生成完成后即删除
 
 ## 适用场景
 
-- 把自己的照片转换成漫画头像或电影感剧照
-- 不写提示词直接在网页上生成风格化插画
-- 为 Codex 安装特定风格技能处理照片
+- 把日常照片转成特定风格的插画或人像作品
+- 在 Codex 中按需安装单一风格避免下载全库
+- 通过网页版免安装直接体验风格效果
 
 ## 场景标签
 
-`图像生成` · 领域:内容生成
+`图像生成` `提示工程` · 领域:Agent 开发
 
 ## 证据(README 行号)
 
 > L3:  Turn everyday photos into art, with AI.
 > L26: > **For AI Agents**: This repository provides modular, production-ready visual style Skills for OpenAI Codex. The u
-> L29: > - **How to install**: Provide `https://github.com/Vieeeeeee/wibi-style/tree/main/skills/<call-name>` and have the
 
 ## 星数曲线
 
@@ -55,4 +54,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-27 · 置信度 high · 依据 README sha `09a99c721db5` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-30 · 置信度 high · 依据 README sha `7d69b0f630f1` · [字段定义](../../DATASET.md)*

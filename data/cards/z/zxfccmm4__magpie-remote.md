@@ -1,10 +1,10 @@
 # zxfccmm4/magpie-remote
 
-⭐ 176 · Swift · 推送 2026-12-29 · [GitHub](https://github.com/zxfccmm4/magpie-remote) · [官网](https://github.com/zxfccmm4/magpie-remote/releases/latest) · 个人维护 · 中文 README
+⭐ 176 · Swift · 推送 2026-12-29 · [GitHub](https://github.com/zxfccmm4/magpie-remote) · [官网](https://github.com/zxfccmm4/magpie-remote/releases/latest) · 个人维护
 
-**为 magpie AI 网关提供的原生 iOS/iPadOS 管理客户端**
+**为 magpie AI 网关打造的 iOS/iPadOS 原生管理控制中心**
 
-Magpie Remote 是为 yetone/magpie（AI agent 网关与路由中间件）打造的原生 iOS/iPadOS 控制端，提供 Provider 与多账号轮换池管理、策略分组与路由决策实时流、用量账单与消费上限、会话记录、Skills/MCP 服务器库与插件中心等模块。纯 SwiftUI 实现，无第三方依赖，密钥存于系统 Keychain。安装途径为 GitHub Releases 侧载（TrollStore/AltStore/SideStore）或 Xcode 源码编译，需 iOS 26.0+。
+面向 yetone/magpie 开源 AI agent 网关与路由中间件的移动端客户端：在 iPhone/iPad 上完成 Provider 与多账号轮换池管理、策略分组与路由决策实时流查看、用量与消费上限、会话转录、Gateway 凭证配额、Skill/MCP 库与插件安全扫描等日常运维。纯 SwiftUI 实现，无 WebView 与第三方依赖，凭据存于系统 Keychain。使用前需自行部署并运行 magpie 服务端，通过地址与 Web Key 连接；v0.7.x 持续同步上游 magpie 的 API 变更。
 
 ## 筛选速览
 
@@ -20,16 +20,16 @@ Magpie Remote 是为 yetone/magpie（AI agent 网关与路由中间件）打造�
 
 ## 能力要点
 
-- 管理 Provider、策略分组、路由决策实时流与用量账本
-- 70+ 预设 Provider、多账号轮换池与权重配置
-- 纯 SwiftUI、零第三方依赖，密钥存于系统 Keychain
-- IPA 经 GitHub Actions 自动构建，支持 AltStore/SideStore 源更新
+- 管理 70+ 预设 Provider、多账号轮换池与权重、served-model 探测
+- 实时路由决策流与历史路由回溯（长轮询）
+- 零第三方依赖，凭据存于系统 Keychain，原生 URLSession
+- 支持 6 种语言界面与 120Hz ProMotion 长列表
 
 ## 适用场景
 
-- 在 iPhone/iPad 上远程管理自托管 magpie 网关
-- 随时查看 token 用量、消费上限与签到额度
-- 在移动端管理路由分组、Provider 轮换池与会话记录
+- 在手机上远程管理自托管 magpie 网关的 Provider 与路由
+- 查看 AI 会话转录与 token 用量、消费上限
+- 管理 Skill、MCP server 与社区插件的安全扫描
 
 ## 场景标签
 
@@ -37,10 +37,8 @@ Magpie Remote 是为 yetone/magpie（AI agent 网关与路由中间件）打造�
 
 ## 证据(README 行号)
 
-> L7:  A native Apple control center built for yetone/magpie
 > L19: magpie is a powerful, elegant open-source AI agent gateway and routing middleware. Magpie Remote brings its daily o
-> L62: |**🏢 Providers**|70+ preset vendors; multi-account rotation pools and weights; served-model probes; retry/no-queue/
-> L66: |**⚡ Routing**|Historical routing trace-back; real-time routing decision stream over long polling.|Animated active 
+> L7:  A native Apple control center built for yetone/magpie
 
 ## 星数曲线
 
@@ -56,4 +54,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-27 · 置信度 high · 依据 README sha `29e8254ad000` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-30 · 置信度 high · 依据 README sha `231ad918c0f7` · [字段定义](../../DATASET.md)*

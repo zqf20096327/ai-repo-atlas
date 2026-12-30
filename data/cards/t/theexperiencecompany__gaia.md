@@ -2,9 +2,9 @@
 
 ⭐ 346 · Python · NOASSERTION · 推送 2026-12-29 · [GitHub](https://github.com/theexperiencecompany/gaia) · [官网](https://heygaia.io) · 组织维护
 
-**面向个人用户的主动式日常 AI 助理，自动化邮件日历**
+**面向个人用户的日常自动化 AI 助理：管理邮件、日历与待办**
 
-开源（PolyForm Noncommercial 许可）的个人 AI 助理：连接 Gmail 后每天自动分拣邮件、起草回复、转成待办；连接日历后在会前给出简报。通过工作流按计划或事件自动运行，自然语言描述即可生成步骤；提供记忆管理、实时语音与本地唤醒词，可经 iMessage、WhatsApp、Telegram、Slack、Discord 及 web/桌面/移动端使用。采用三层 agent 架构，comms agent 只委派任务、后台执行长任务。云托管版开箱即用；自托管需 Linux 服务器或 Mac（约 8 GB 内存）、Node.js 与 Docker，商业用途需企业许可。
+GAIA 是一个开源个人 AI 助理：接入 Gmail 后每日自动分类邮件、起草回复、将邮件转为待办，接入日历后在会议前提供简报与提醒；用户可通过 iMessage、WhatsApp、Telegram、Slack、Discord、Web、桌面及移动端与其交互。提供云端托管（heygaia.io，付费计划）与自托管两条路径，自托管需 Linux/Mac 约 8 GB 内存与一个 AI key，通过 install.sh 脚本安装并依赖 Docker。许可为 PolyForm Noncommercial，商用需企业许可。
 
 ## 筛选速览
 
@@ -20,27 +20,27 @@
 
 ## 能力要点
 
-- 连接工具即自动运行工作流：邮件分拣、会议简报、提醒无需配置
-- 自然语言描述生成工作流，按计划或事件触发并跨工具串联
-- 三层 agent 架构：comms agent 仅委派，长任务后台并行执行
-- 支持自托管、自带 API key，任意 MCP 服务器即插即用
+- 连接 Gmail/Calendar 后自动启用收件箱分诊、会议简报等预置工作流
+- 支持通过 MCP server 接入任意工具，含社区市场与 gaia bridge 本机工具桥接
+- 三层 agent 架构：会话 agent 仅委派，长任务后台执行
+- 自托管可自行配置 AI provider（OpenAI、OpenRouter、Gemini 或本地 Ollama）
 
 ## 适用场景
 
-- 每天早晨自动分拣 Gmail 收件箱并起草回复
-- 会前自动调研与会者与议题生成简报
-- 跨多平台（iMessage/WhatsApp/Telegram 等）接收助理提醒
-- 在自己的服务器上自托管个人助理
+- 每天自动分类 Gmail 收件箱并起草回复
+- 会议前自动生成背景研究简报
+- 用自然语言创建定时或事件触发的工作流
+- 在自己的服务器上自托管并使用本地模型
 
 ## 场景标签
 
-`AI 助手` `语音 Agent` `工作流自动化` · 领域:效率与自动化
+`AI 助手` · 领域:对话与助手
 
 ## 证据(README 行号)
 
 > L12: GAIA is a personal AI assistant that can automate your whole day. Connect Gmail and it triages your inbox every mor
-> L238: GAIA runs three tiers of agents. The one you talk to never does the work itself — it hands off, so the conversatio
-> L73: > The licence is **noncommercial**. Personal and non-profit self-hosting is free; running GAIA inside a business ne
+> L35: - **Proactive** — connect a tool and jobs start running on their own, no setup
+> L44: - **Skills** — built on the open Agent Skills spec; install more from GitHub
 
 ## 星数曲线
 
@@ -56,4 +56,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-27 · 置信度 high · 依据 README sha `e943eb964a52` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-30 · 置信度 high · 依据 README sha `1f75724c165a` · [字段定义](../../DATASET.md)*

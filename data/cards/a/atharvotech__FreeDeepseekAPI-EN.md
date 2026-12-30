@@ -2,9 +2,9 @@
 
 ⭐ 134 · JavaScript · MIT · 推送 2026-12-28 · [GitHub](https://github.com/atharvotech/FreeDeepseekAPI-EN) · [官网](https://instagram.com/atharvotech) · 个人维护 · 中文 README
 
-**本地 OpenAI 兼容代理：把 DeepSeek 网页版接入各类 LLM 工具**
+**本地 API 代理：将 DeepSeek 网页版转为 OpenAI/Anthropic 兼容接口**
 
-Node.js 编写的本地 API 代理，将已登录的 DeepSeek 网页聊天（chat.deepseek.com）封装为 OpenAI 兼容接口（/v1/chat/completions），并提供 Anthropic Messages 与 OpenAI Responses 两个兼容 shim，供 Open WebUI、LiteLLM、Claude Code 及 OpenAI SDK 类客户端调用。支持 SSE 流式、reasoning_content 分离输出、工具调用解析、按 agent 隔离会话、多账号池故障切换与图片上传。零 npm 依赖，需 Node 18+（认证流程需 22+）与 Chrome/Chromium 浏览器会话。README 自述为实验性项目，DeepSeek 内部 Web API 变更可能导致失效。
+基于 Node.js 的零 npm 依赖本地代理服务器，把登录后的 DeepSeek Web Chat 会话暴露为 OpenAI 兼容端点，并提供 Anthropic Messages 与 OpenAI Responses 风格的 shim。支持 SSE 流式、reasoning_content 分离输出、工具调用解析、多账户池与按 agent 的会话隔离，支持图片上传。部署方式覆盖源码运行、systemd 服务与 rootless Podman 容器，附带 doctor 诊断命令。需用户自有浏览器会话，不绕过登录/验证码；README 声明仅供教育与本地测试用途。
 
 ## 筛选速览
 
@@ -20,16 +20,16 @@ Node.js 编写的本地 API 代理，将已登录的 DeepSeek 网页聊天（cha
 
 ## 能力要点
 
-- OpenAI/Anthropic/Responses 三种 API 兼容端点，支持流式 SSE
-- 按 agent/user 隔离 DeepSeek 会话并复用聊天链以减少重复发送
-- 多账号池：sticky 账号、自动故障切换与限流冷却
-- 支持 systemd 服务与 rootless Podman 容器部署，内置 doctor 诊断命令
+- OpenAI/Anthropic/Responses 三种 API 兼容端点，含流式 SSE 与工具调用解析
+- 多账户池：粘性账户、自动故障转移与限流冷却
+- 按 agent id 隔离 DeepSeek 会话并复用 parent_message_id 链
+- 零 npm 依赖，仅要求 Node.js 18+（auth 需 22+）
 
 ## 适用场景
 
-- 把 DeepSeek 网页账号接入 Open WebUI 等本地前端
-- 在 Claude Code / Anthropic SDK 工具链中使用 DeepSeek 模型
-- 在 VPS 上以 systemd 或容器方式运行个人 API 端点
+- 把 DeepSeek 网页账号接入 Open WebUI 等 OpenAI 兼容客户端
+- 在 Claude Code 中通过 Anthropic shim 使用 DeepSeek 模型
+- 在 VPS 上以 systemd 或 Podman 容器方式长期运行个人代理
 
 ## 场景标签
 
@@ -39,6 +39,7 @@ Node.js 编写的本地 API 代理，将已登录的 DeepSeek 网页聊天（cha
 
 > L14: FreeDeepseekAPI starts a local API server for **DeepSeek Web Chat** (chat.deepseek.com) and lets you connect DeepSe
 > L36: - **OpenAI-compatible API:** `POST /v1/chat/completions`
+> L44: - **Multi-account pool:** sticky accounts, automatic failover, and rate-limit cooldowns
 
 ## 星数曲线
 
@@ -54,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-28 · 置信度 high · 依据 README sha `78593f02ed1a` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-30 · 置信度 high · 依据 README sha `0a299956171c` · [字段定义](../../DATASET.md)*

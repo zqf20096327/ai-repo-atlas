@@ -1,10 +1,10 @@
 # Sma1lboy/rove
 
-⭐ 204 · TypeScript · MIT · 推送 2026-12-29 · [GitHub](https://github.com/Sma1lboy/rove) · [官网](https://rove.run) · 个人维护 · 中文 README
+⭐ 204 · TypeScript · MIT · 推送 2026-12-29 · [GitHub](https://github.com/Sma1lboy/rove) · [官网](https://rove.run) · 个人维护
 
-**在终端中并排运行多个编码 agent 的统一工作区**
+**终端里统一管理和调度多个编码 Agent 的工作区**
 
-面向终端的 agentic 开发环境（ADE）：将 Claude Code、Codex、Copilot 等编码 agent CLI 汇聚在一个界面中，每个任务使用独立的 git worktree 与分支并行运行，会话在断开连接后保持存活并可重连。机制包括任务在 agent 间转移（用量耗尽时切换引擎）、`rove api` 让脚本与其他 agent 调用同一任务模型、mod 系统扩展面板与引擎、以及终端/浏览器/桌面应用/手机多端访问同一会话。需要 git 与至少一个 agent CLI 在 PATH 上。
+Rove 是一个运行于终端的 agentic 开发环境（ADE）：在同一界面并排运行 Claude Code、Codex、Copilot 等十余个编码 Agent CLI，每个任务分配独立的 git worktree 与分支，断开连接后会话继续在主机上运行。支持任务在配额耗尽时切换到其他引擎并由其续接上下文、Agent 之间通过 `rove api` 直接交接工作、Kanban 看板、定时任务（Routines）、SSH 多机注册，以及 TUI、桌面应用、浏览器与手机多端查看同一会话。安装需 PATH 上有 git 与至少一个 Agent CLI；原生 Windows 需 Node.js 与 Git Bash。
 
 ## 筛选速览
 
@@ -20,27 +20,27 @@
 
 ## 能力要点
 
-- 每个任务独立 git worktree 与分支，多个 agent 并行互不覆盖
-- 任务可在 agent 间切换与互相派发（rove api），用量耗尽后继续同一分支
-- 终端 TUI、桌面应用、浏览器、手机、微信/飞书多端接入同一会话
-- mod 系统可添加面板、注册命令与贡献引擎
+- 内置与目录收录数十种编码 Agent CLI，按任务选择引擎
+- 每任务独立 git worktree 与分支，任务互不覆盖文件
+- 任务在引擎配额耗尽时可切换到另一 Agent 并续接同一分支
+- TUI/桌面/浏览器/手机多端访问同一会话，支持 WeChat/Lark 消息
 
 ## 适用场景
 
-- 同时用多个编码 agent 处理重构、修 bug、代码审查
-- 某 agent 用量耗尽时把任务切给另一个 agent 继续
-- 从手机或浏览器查看并回复正在运行的 agent 会话
-- 定时或 CI 失败时触发无人值守的 agent 任务
+- 在同一终端里并行管理多个编码 Agent 的任务
+- Claude Code 用量耗尽时把任务切换到 Codex 继续进行
+- 通过定时或 CI 事件触发 Agent 无人值守执行任务
+- 离开电脑后用手机或浏览器查看并回复 Agent 会话
 
 ## 场景标签
 
-`编码 Agent` `代码审查` `多智能体` · 领域:Agent 开发
+`编码 Agent` · 领域:编码与开发
 
 ## 证据(README 行号)
 
+> L3:  Rove: one workspace for every coding agent. One agent splits a job and hands the parts to Claude Code, Codex, Antig
 > L5: Rove is an agentic development environment (ADE) for your terminal. Claude Code, Codex, Copilot and a dozen more wor
-> L37:  Any agent CLI. Pick one per task. Built in: Claude Code, Codex, GitHub Copilot, Kimi Code, Pi, OMP, IBM Bob. From 
-> L40: - **The real CLIs.** Each task picks its engine; Rove runs that CLI with its own auth, permissions and models (Engi
+> L38:  Any agent CLI. Pick one per task. Built in: Claude Code, Codex, GitHub Copilot, Kimi Code, Pi, OMP, IBM Bob. From 
 
 ## 星数曲线
 
@@ -56,4 +56,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-25 · 置信度 high · 依据 README sha `2bcf50407efd` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-30 · 置信度 high · 依据 README sha `2247a5f6b5b7` · [字段定义](../../DATASET.md)*

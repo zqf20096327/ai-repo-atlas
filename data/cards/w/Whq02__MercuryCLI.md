@@ -1,10 +1,10 @@
 # Whq02/MercuryCLI
 
-⭐ 95 · Apache-2.0 · 推送 2026-12-28 · [GitHub](https://github.com/Whq02/MercuryCLI) · [官网](https://mercury-cli.ai) · 个人维护 · 中文 README
+⭐ 95 · Apache-2.0 · 推送 2026-12-28 · [GitHub](https://github.com/Whq02/MercuryCLI) · [官网](https://mercury-cli.ai) · 个人维护
 
-**终端内 AI 编码 agent 运行环境，管理多模型与多会话**
+**终端内运行的 AI 编码 agent 工具，接入多家模型提供商**
 
-面向开发者自有 git 仓库的终端原生 AI 编码 agent 环境：agent 读取/编辑文件、运行 shell 命令、执行测试与调试器；用户自选模型提供商与模型并设定权限边界。支持 24 个 provider 家族接入与本地权重（Ollama/LM Studio/vLLM/llama.cpp），提供会话管理、并行 git worktree 委派、混合 RAG 项目记忆（内置 BGE 嵌入+BM25）、57 语言 AST 搜索重写、DAP 调试、无密钥 WebSearch/WebFetch、语音输入与调度。通过安装包、brew、npm/bun/mise 分发，需单独安装 git。
+在终端中运行于用户自有 git 仓库的 AI 编码 agent 环境（macOS/Linux/Windows）：读取与编辑文件、运行 shell 命令、执行测试与调试器。用户自选模型提供商与模型并配置权限，24 个 provider 家族可同时登录，支持会话管理、跨提供商协作代理、Mneme 混合 RAG 项目记忆（BGE 嵌入+BM25）、LSP/57 语言 AST/DAP 调试、无头 CLI 与 JSON-RPC 自动化。安装器会下载 Node、Python、语言服务器与调试器，git 需单独安装。
 
 ## 筛选速览
 
@@ -20,24 +20,26 @@
 
 ## 能力要点
 
-- 24 个 provider 家族同时登录，可在对话中途切换模型
-- /localsetup 连接 Ollama、LM Studio、vLLM、llama.cpp 本地运行时
-- Mneme 混合 RAG 项目记忆：内置 118 MB BGE 嵌入 + BM25 + 引用追踪
-- 57 语言 tree-sitter 搜索/重写与 Python/JS/Go/Rust 的 DAP 调试
+- 24 个 provider 家族同时登录，对话中可切换模型
+- 跨提供商协作代理在隔离 git worktree 中并行工作
+- Mneme 混合 RAG 记忆：118 MB 本地 BGE 嵌入融合 BM25
+- DAP 调试 Python/JS/TS/Go/Rust 失败测试与 57 语言 tree-sitter 重写
 
 ## 适用场景
 
-- 在自己的 git 仓库中让 agent 完成编码、调试与测试
-- 并行运行多个 agent 会话并通过 git worktree 委派子任务
-- 接入本地模型权重进行离线/私有环境下的编码协作
+- 在自己仓库里让 agent 读写代码、跑测试并调试失败用例
+- 用 Session Manager 并行跑多个会话并委托给协作代理
+- 通过 mercury run/runner 把提示词与多轮会话接入脚本自动化
+- 用 /localsetup 连接本地权重推理服务
 
 ## 场景标签
 
-`编码 Agent` · 领域:编码与开发
+`编码 Agent` `RAG` · 领域:编码与开发
 
 ## 证据(README 行号)
 
 > L7:  A terminal-native environment for AI coding agents in your own git repos (macOS, Linux, Windows).
+> L37: An agent reads and edits files, runs shell commands, steps through tests and debuggers and checks the results. You 
 > L63: - **Model providers, `/llmhost` and `/localsetup`:** keep every provider signed in at once: 24 provider families (O
 
 ## 星数曲线
@@ -54,4 +56,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-24 · 置信度 high · 依据 README sha `a44a325fe451` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-30 · 置信度 high · 依据 README sha `3697640e9165` · [字段定义](../../DATASET.md)*

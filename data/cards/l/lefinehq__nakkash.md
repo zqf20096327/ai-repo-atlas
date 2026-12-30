@@ -2,9 +2,9 @@
 
 ⭐ 222 · Rust · Apache-2.0 · 推送 2026-12-29 · [GitHub](https://github.com/lefinehq/nakkash) · [官网](https://nakkash.lefine.ai) · 组织维护
 
-**面向 AI agent 的 JSON 场景驱动动态图形与视频渲染引擎**
+**面向 AI agent 的可编程动态图形与视频渲染引擎**
 
-用 Rust 编写的可编程动态图形/视频引擎：场景以 JSON 数据描述，一行改动即可重新渲染出新视频，`nakkash check` 以逐条数值化报告反馈问题与修复建议，原生渲染直接输出 H.264/HEVC/ProRes/AV1。为 agent 工作流设计，提供可安装到 Claude Code、Codex 等环境的技能包及 film/launch/shots/data/sound 等多个技能；支持从 .aep/.prproj/.fcpxml 等项目格式部分导入。通过 crates.io、预编译二进制或源码构建安装，需 Rust 1.92+。
+以 Rust 编写的视频/动态图形渲染引擎：场景以 JSON 数据描述，引擎逐帧计算并原生输出 H.264/HEVC/ProRes/AV1，无需浏览器。为 agent 工作流设计——一行改动即可重渲染、`nakkash check` 以数字逐条报告问题及修复。提供 Claude Code/Codex 等 agent 技能（标题、影片、数据图表、音效等 6 个 skill）、TypeScript SDK（Bun/Node 22+），并可部分导入 .aep/.prproj/.fcpxml/Lottie 等既有工程格式。面向使用 agent 生成视频的开发者与动效设计师。
 
 ## 筛选速览
 
@@ -16,21 +16,21 @@
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |
 | 安装摩擦 | `low` | 无编译、无系统依赖或容器化 |
-| 成熟度 | — | 结构信号不足 |
+| 成熟度 | `idea` | |
 
 ## 能力要点
 
-- 场景即数据：JSON 描述动效，引擎逐帧计算并原生渲染
-- 面向 agent 的闭环：一行编辑+数值化检查反馈，agent 可自动修复
-- 支持 .aep/.prproj/.fcpxml/.motn/.drp 等项目格式的部分导入
-- 提供 TypeScript SDK（@nakkash/sdk，Bun/Node 22+）与多个可安装技能包
+- 场景即 JSON 数据，改一行重渲染出新视频
+- check 机制以逐条数字报告问题与修复，供 agent 闭环迭代
+- 原生渲染引擎输出 H.264/HEVC/ProRes/AV1，无需浏览器
+- 支持导入 .aep/.prproj/.fcpxml/.mogrt/Lottie 等格式（部分兼容）
 
 ## 适用场景
 
-- 让 Claude Code 等 agent 按简报生成标题卡、启动视频等短片
-- 批量填充模板生成同一版式的多个视频变体
+- 让 agent 根据简报生成产品发布短片
+- 从 JSON 模板批量生成标题卡、字幕条、竖版社交短视频
 - 把小数据表转成图表影片
-- 在 Colab 中零安装试用并跑基准测试
+- 复用 After Effects 等工程的既有素材转成场景
 
 ## 场景标签
 
@@ -40,7 +40,7 @@
 
 > L3: **Motion graphics from a JSON file. Built for AI agents, open source, written in Rust.**
 > L79: - **Made for agents.** One-line edits, checks that answer in numbers, and no frames to look at.
-> L63: The agent writes the scene, `nakkash check` answers with one line per problem and its fix, and the agent applies it
+> L40: nakkash skill install --to claude-project   # Claude Code
 
 ## 星数曲线
 
@@ -56,4 +56,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-28 · 置信度 high · 依据 README sha `0a4b6a85c433` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-30 · 置信度 mid · 依据 README sha `f0a5fee9cd60` · [字段定义](../../DATASET.md)*

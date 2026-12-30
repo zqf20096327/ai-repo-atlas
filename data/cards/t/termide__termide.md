@@ -1,10 +1,10 @@
 # termide/termide
 
-⭐ 204 · Rust · MIT · 推送 2026-12-29 · [GitHub](https://github.com/termide/termide) · [官网](https://termide.github.io) · 个人维护
+⭐ 204 · Rust · MIT · 推送 2026-12-29 · [GitHub](https://github.com/termide/termide) · [官网](https://termide.github.io) · 组织维护
 
-**给开发者的一体化终端工作区：编辑器、文件管理、git、数据库与编程 agent 集于一体**
+**给开发者的一体化终端工作台：编辑器、文件管理、git 与编码 Agent 集于单二进制**
 
-Rust 编写的零配置静态单二进制 TUI 应用，集成带 LSP 的代码编辑器、双栏 SFTP/FTP 文件管理器、终端、git 面板、数据库查看器与资源监视器。内置编程 agent：支持任意 OpenAI/Anthropic 兼容端点、MCP 服务器、逐工具权限确认与 checkpoint 回退，可经 Agent Client Protocol 运行 Claude Code、Codex、Gemini CLI；默认不配置模型时 agent 不启用，其余功能照常工作。无遥测，远程连接密码存于加密保险库。提供脚本、Homebrew、AUR、Nix、二进制与 .deb 安装方式。
+用 Rust 编写的零配置静态二进制 TUI 工作台，集成带 LSP 的代码编辑器、双栏文件管理器（SFTP/FTP/SMB/NFSv3）、终端、git 面板、数据库查看器、hex 编辑器、资源监控与编码 Agent。Agent 部分支持任意 OpenAI 或 Anthropic 兼容端点（含本地 llama.cpp/Ollama/vLLM），逐工具调用需许可，提示词以明文文件可读可覆盖；未配置模型时 Agent 保持关闭，其余功能照常使用。提供安装脚本、Homebrew、AUR、Nix、.deb 与 Windows 安装器。
 
 ## 筛选速览
 
@@ -20,16 +20,17 @@ Rust 编写的零配置静态单二进制 TUI 应用，集成带 LSP 的代码�
 
 ## 能力要点
 
-- 单静态二进制集成编辑器/LSP、双栏文件管理、终端、git、数据库查看器
-- 内置编程 agent：OpenAI/Anthropic 兼容端点、MCP、plan mode、子 agent、headless 运行
+- 单静态二进制，无运行时依赖，支持 Linux/macOS/Windows/Termux
+- 编码 Agent 支持任意 OpenAI/Anthropic 兼容端点与 MCP 服务器
 - --detached 分离实例在 SSH 断开后保持工作区运行
-- 支持 Linux/macOS/Windows/Termux，无运行时依赖
+- 支持通过 Agent Client Protocol 在面板内运行 Claude Code、Codex、Gemini CLI
 
 ## 适用场景
 
-- 在服务器与工作站间用同一工具编辑代码并传输文件
-- 在终端内调用本地或托管模型完成编码任务
-- 通过 SFTP/SMB/NFS 管理远程主机文件与数据库数据
+- 在 SSH 服务器上保持编辑器、shell 与任务跨断连存活
+- 在单一 TUI 内完成代码编辑、文件传输、git 与数据库查看
+- 通过本地模型端点让编码 Agent 在不外发代码的情况下改代码
+- 在脚本与 CI 中以 --prompt/--output json 无头运行 Agent
 
 ## 场景标签
 
@@ -55,4 +56,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-27 · 置信度 high · 依据 README sha `e63084afa69e` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-30 · 置信度 high · 依据 README sha `d15d18551490` · [字段定义](../../DATASET.md)*

@@ -2,9 +2,9 @@
 
 ⭐ 263 · Python · Apache-2.0 · 推送 2026-12-29 · [GitHub](https://github.com/OpenQML-org/OpenQML) · [官网](https://openqml.org) · 组织维护
 
-**量子机器学习 Python 库：量子态 AI、混合训练、量化金融与电路转换**
+**给研究者的量子机器学习 Python 库：量子 AI、混合训练、金融与电路转换**
 
-面向量子机器学习研究的 Python 库，包含九个子包：直接在量子态/CPTP 通道/POVM 上建模的 Quantum AI、可嵌入 PyTorch/JAX/Flax 的参数化量子层混合训练、投资组合优化与期权定价的量化金融模块，以及通过共享 IR 在 Qiskit/PennyLane/Cirq/OpenQASM 3 间导出电路的互操作模块。核心仅依赖 NumPy/SciPy/packaging/psutil，子包懒加载，提供 pip 安装、CLI 诊断命令与多后端模拟路由。
+面向量子机器学习与量化金融研究者的 Python 库，提供四个方向的功能：将文本编码为量子态并以 MPS 作为权重的原生量子 AI 训练；可嵌入 PyTorch/JAX/Flax 模型的参数化量子层；组合优化、幅度估计等量化金融模块；以及可导出到 Qiskit/PennyLane/Cirq/OpenQASM 3 的共享电路 IR 与跨框架互操作。核心安装仅依赖 NumPy、SciPy、packaging、psutil，重型数值例程通过可选的 C99/OpenMP/SIMD CPU 扩展和 Linux GPU 上的 Triton CUDA/cuQuantum 加速，子包按需懒加载。实验以模拟量子态空间为主。
 
 ## 筛选速览
 
@@ -20,27 +20,27 @@
 
 ## 能力要点
 
-- 量子态原生 AI：MPS 状态权重、联合寄存器序列读取、四寄存器字符串转换
-- 量子层嵌入 PyTorch/JAX/Flax，单一损失下联合训练
-- 电路 IR 跨 Qiskit/PennyLane/Cirq/OpenQASM 3 导出与等价性验证
-- 多引擎模拟路由（statevector/张量网络/Clifford/稀疏 Pauli）
+- 原生量子态 AI：文本编码为量子态，MPS 权重训练与 Born-rule 读出
+- 参数化量子层可嵌入 PyTorch/JAX/Flax 并统一训练
+- 电路 IR 支持 Qiskit/PennyLane/Cirq/OpenQASM 3 导出与等价性验证
+- 金融模块含组合优化、迭代量子幅度估计与粗糙波动率期权定价
 
 ## 适用场景
 
-- 在自己的 CSV/JSONL 数据上训练量子态分类或序列模型
-- 在现有 PyTorch/JAX 模型中嵌入参数化量子层
-- 投资组合优化、风险估计与波动率期权定价
-- 将电路在不同量子框架间转换并检查目标 SDK 支持
+- 在模拟量子态空间中做量子机器学习实验
+- 在现有 PyTorch/JAX 模型中加入可训练的量子层
+- 做量化金融的组合优化与期权定价研究
+- 将同一电路定义转换导出到不同量子框架
 
 ## 场景标签
 
-`金融量化` · 领域:学习与行业
+`金融量化` `科研工具` · 领域:学习与行业
 
 ## 证据(README 行号)
 
 > L8: OpenQML (Open Quantum Machine Learning) is a Python library for native quantum-state AI, quantum-classical hybrid de
-> L37: `openqml.quantumai` builds models directly on quantum states, CPTP channels, and POVM measurements without Transfor
-> L55: `NativeQuantumStateAI` encodes text or numeric vectors into normalized `n`-qubit Matrix Product States (MPS) and st
+> L35: ### Quantum AI (`openqml.quantumai`)
+> L37: We pioneered a research and development approach to native quantum AI in which text is encoded directly into quantu
 
 ## 星数曲线
 
@@ -56,4 +56,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-28 · 置信度 high · 依据 README sha `5c241e964b11` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-30 · 置信度 high · 依据 README sha `74179a33233d` · [字段定义](../../DATASET.md)*

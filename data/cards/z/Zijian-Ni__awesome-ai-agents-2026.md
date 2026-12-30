@@ -1,10 +1,10 @@
 # Zijian-Ni/awesome-ai-agents-2026
 
-⭐ 264 · Python · MIT · 推送 2026-12-28 · [GitHub](https://github.com/Zijian-Ni/awesome-ai-agents-2026) · [官网](https://zijian-ni.github.io/awesome-ai-agents-2026/) · 个人维护
+⭐ 264 · Python · MIT · 推送 2026-12-28 · [GitHub](https://github.com/Zijian-Ni/awesome-ai-agents-2026) · [官网](https://zijian-ni.github.io/awesome-ai-agents-2026/) · 个人维护 · 中文 README
 
-**面向开发者的 2026 AI Agent 资源策展清单（40+ 类别）**
+**面向开发者与选型者的 2026 AI Agent 框架与工具目录**
 
-以 awesome-list 形式维护的 AI Agent 生态目录，收录模型、agent 框架、协议（MCP/A2A）、编码 agent、本地运行时、网关、RAG、评测等 40 余个类目的条目，并附数量统计。每条条目可携带状态标签（New/Stale/Archived/Unverified/Hot/China-first 等）供读者判断项目成熟度；另提供场景指南、技术栈配方、对比表与 Anti-Picks 等导航内容。收录范围含中文生态专章。本仓库为清单，本身不含可安装的软件产品。
+以清单形式收录 2026 年的 AI 模型、Agent 框架、协议、工具与学习资源，按 40+ 个类别组织（基础模型、多模态、MCP/A2A 协议、编程 Agent、本地运行时、网关、RAG、评测、中文生态等），每类给出条目计数。条目带状态标签（New/Stale/Archived/Unverified/Audited/China-first 等）用于提示维护与可信状态；另附场景指南、技术栈组合、对比表与 Anti-Picks 导航，提供中文与日文版本。面向 AI Agent 开发者与选型者。
 
 ## 筛选速览
 
@@ -20,16 +20,17 @@
 
 ## 能力要点
 
-- 40+ 类目、含条目数量统计的分类导航
-- 状态标签体系：Stale/Archived/Unverified/Hot 等标注项目活跃度
-- 场景指南、Stack Recipes、对比表与 Anti-Picks 等附加导航内容
-- 含中文 AI 生态专章（60+ 条目）
+- 按 40+ 类别组织的 Agent 生态资源目录，附各类条目计数
+- 条目带状态标签体系（New/Stale/Archived/Unverified/Audited/China-first 等）
+- 提供场景指南、Stack Recipes、对比表与 Anti-Picks（42 条）导航路径
+- 含中文 AI 生态专章（65+ 条目）与中文/日文版本
 
 ## 适用场景
 
-- 按场景查找适合的 agent 框架与工具组合
-- 了解某类 agent 基础设施（如网关、沙箱、记忆）的候选项目
-- 关注中文 AI 生态的开源项目动态
+- 想为 Agent 项目挑选框架或工具时按场景查目录
+- 了解 MCP/A2A 等 Agent 协议生态的条目分布
+- 查找中国团队的 AI Agent 项目
+- 通过 Anti-Picks 与状态标签辅助规避停更项目
 
 ## 场景标签
 
@@ -39,6 +40,7 @@
 
 > L15: **A curated list of AI models, agent frameworks, tools, protocols, and resources for 2026 — the year agents went ma
 > L35: Foundation Models · Multimodal AI · Protocols · Frameworks · IDEs & Builders · Memory · Tools · Sandboxing · Securi
+> L53: |Category|Description|Count|
 
 ## 星数曲线
 
@@ -54,4 +56,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-28 · 置信度 high · 依据 README sha `cd9d540c24b6` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-30 · 置信度 high · 依据 README sha `2f1c1228380a` · [字段定义](../../DATASET.md)*

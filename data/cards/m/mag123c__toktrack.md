@@ -2,9 +2,9 @@
 
 ⭐ 199 · Rust · MIT · 推送 2026-12-29 · [GitHub](https://github.com/mag123c/toktrack) · [官网](https://www.npmjs.com/package/toktrack) · 个人维护
 
-**为 AI 编码 CLI 用户持久保存并统计 token 用量与成本**
+**为 AI 编码 CLI 用户持久追踪 token 用量与成本的 TUI 工具**
 
-Rust 编写的 CLI/TUI 工具，读取本地 AI 编码 CLI 的会话日志，聚合 token 与成本数据。针对 Claude Code 默认 30 天后删除会话数据的问题，提供持久缓存使历史在日志被删除后仍可查询；缓存查询约 0.04s。提供 5 标签页 TUI 仪表盘、daily/weekly/monthly/stats 命令（支持 JSON 输出）、按项目分解、可分享的文本/SVG 报告、shell 提示符集成、SSH 远程 Codex 日志同步，以及从本地历史生成 15 秒年度回顾视频。成本估算基于 LiteLLM 价格快照，可离线工作。
+用 Rust 编写的命令行工具，读取多个 AI 编码 CLI（Claude Code、Copilot CLI、Codex CLI 等 11 种）的本地会话日志，聚合为统一的 token 与成本仪表盘。通过持久化缓存保留历史，即使上游 CLI 删除会话文件（30 天后）数据仍可查询；使用 simd-json 与 rayon 并行解析，缓存查询约 0.04 秒。提供 TUI 仪表盘、daily/weekly/monthly/stats 命令、JSON 输出、SVG 用量报告、年度回顾视频导出与 SSH 远端日志同步。成本按 LiteLLM 价格表估算并标记不确定项。
 
 ## 筛选速览
 
@@ -20,17 +20,17 @@ Rust 编写的 CLI/TUI 工具，读取本地 AI 编码 CLI 的会话日志，聚
 
 ## 能力要点
 
-- 持久缓存：CLI 删除会话文件后历史仍保留
-- 支持 11 种 AI 编码 CLI 的数据读取与统一仪表盘
-- simd-json + rayon 并行解析（约 3 GiB/s），缓存查询约 0.04s
-- 基于 LiteLLM 价格快照的成本估算，支持离线定价
+- 持久化缓存使成本历史在 CLI 删除会话文件后仍可保留
+- 11 种 AI 编码 CLI 的用量聚合到统一 TUI 仪表盘（5 个标签页）
+- 基于 LiteLLM 价格表的成本估算，含 cache/tier/fast 模式费率规则，离线使用打包价格快照
+- npx 安装免 Rust 工具链，支持 macOS/Linux/Windows 二进制
 
 ## 适用场景
 
-- 统一查看多个 AI 编码 CLI 的 token 与成本开销
-- 保留超过 30 天的 Claude Code 用量历史
-- 按项目维度追踪每日/每周/每月的模型花费
-- 生成本地 AI 编码使用年度回顾视频
+- 防止 Claude Code 30 天后删除会话导致成本历史丢失
+- 在多个 AI 编码 CLI 间统一查看 token 与费用用量
+- 按项目查看逐日、逐模型的 token 消耗明细
+- 生成分享用量的年度回顾视频与 SVG 报告
 
 ## 场景标签
 
@@ -38,9 +38,9 @@ Rust 编写的 CLI/TUI 工具，读取本地 AI 编码 CLI 的会话日志，聚
 
 ## 证据(README 行号)
 
-> L11: **The token & cost tracker that never loses your history.** Most tools re-read your CLI's session files on every ru
 > L13: Track usage across **all your AI coding CLIs** — Claude Code, GitHub Copilot CLI, Codex CLI, Gemini CLI, Qwen Code,
-> L61: - **TUI Dashboard** — 5 tabs (Overview, Stats, Models, Projects, Audit) with daily/weekly/monthly views
+> L59: - **Data Preservation** — Persistent cache keeps your cost history even after a CLI deletes its own session files
+> L211: |CLI|Status|Data Location|
 
 ## 星数曲线
 
@@ -56,4 +56,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-28 · 置信度 high · 依据 README sha `ea20ce2fa66d` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-30 · 置信度 high · 依据 README sha `d5aa637a0b5a` · [字段定义](../../DATASET.md)*

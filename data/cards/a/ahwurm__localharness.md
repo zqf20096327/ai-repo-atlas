@@ -2,9 +2,9 @@
 
 ⭐ 96 · Python · MIT · 推送 2026-12-28 · [GitHub](https://github.com/ahwurm/localharness) · [官网](https://localharness.dev) · 个人维护
 
-**面向本地 LLM 的自托管 coding agent 运行框架**
+**面向本地大模型的终端编码/研究 agent 运行框架**
 
-LocalHarness 是一个自托管的 agent harness：通过 OpenAI 兼容 API 接入本地模型（或代为启动模型服务），以 YAML 定义 agent，内置工具、MCP 服务器与每次工具调用前的权限门；核心运行 agentic 循环，记忆、手机端、Discord、图像生成、无头浏览器等以插件形式启停。支持 vLLM、llama.cpp、Ollama、LM Studio 等运行时，模型无原生工具调用时提供 XML 回退。要求 Python 3.12 与 uv，会话与日志全部存本地，零遥测，MIT 许可。
+自托管的 agent harness：通过 OpenAI 兼容 API 连接 vLLM、llama.cpp、Ollama、LM Studio 等本地推理服务，或代为启动。用 YAML 定义带工具与 MCP 服务器的 agent，所有工具调用前置权限门，helper agent 在独立上下文中运行。核心循环很小，memory、手机端、Discord、图像生成、自我改进循环、无头浏览器均为可开关插件。要求 Python 3.12+ 与 uv，MIT 许可，声明零遥测、无账户。
 
 ## 筛选速览
 
@@ -20,26 +20,27 @@ LocalHarness 是一个自托管的 agent harness：通过 OpenAI 兼容 API 接�
 
 ## 能力要点
 
-- 以 YAML 定义 agent，内置读写/搜索/bash/python/MCP 工具与权限门
-- 支持 vLLM、llama.cpp、Ollama、LM Studio、Strata、Basalt 六种运行时接入
-- 插件式架构（memory/mobile/dispatch/browser 等）一条命令启停
-- 兼容安装 Claude Code 布局编写的插件，并输出适配报告
+- 支持四种本地运行时（vLLM/llama.cpp/Ollama/LM Studio）并可代为启动服务器
+- YAML 定义 agent，内置读写/编辑/grep/bash/python/网页搜索/MCP 工具，权限门覆盖每个工具调用
+- 按模型文件尺寸选择上下文窗口与启动方式，无原生工具调用的模型提供 XML 回退
+- 插件化架构：memory、Discord、移动端、ComfyUI 图像、无头浏览器等一键启停，兼容 Claude Code 插件布局
 
 ## 适用场景
 
-- 在本地消费级硬件上运行编码/研究 agent，不依赖云端账户
-- 为自己的本地模型搭建或替换 agent harness
-- 通过手机或 Discord 在本地网络内驱动 agent 会话
+- 在自己机器上用本地模型跑编码或研究 agent
+- 为本地小模型配置工具、子代理与长任务跟进机制
+- 在终端、Zed、手机或 Discord 中驱动同一 agent 会话
+- 为本地模型评估不同推理运行时的工具调用与 token 计数支持
 
 ## 场景标签
 
-`Agent 框架` `编码 Agent` `图像生成` · 领域:Agent 开发
+`Agent 框架` `编码 Agent` · 领域:Agent 开发
 
 ## 证据(README 行号)
 
+> L7: **The agent harness, metaharness, and runtime for your local models**
 > L9: LocalHarness is an open-source, self-hosted agent harness for local LLMs. It connects to a model you serve over an O
-> L48: Point it at vLLM, llama.cpp, Ollama or LM Studio; the agents, tools, permission gate and plugins are the same on al
-> L76: Plugins written for Claude Code, in its plugin layout, install with `localharness plugins install <folder-or-git-ur
+> L50: Point it at vLLM, llama.cpp, Ollama or LM Studio; the agents, tools, permission gate and plugins are the same on al
 
 ## 星数曲线
 
@@ -55,4 +56,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-26 · 置信度 high · 依据 README sha `717bed8888ec` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-30 · 置信度 high · 依据 README sha `2b73d053a7c3` · [字段定义](../../DATASET.md)*

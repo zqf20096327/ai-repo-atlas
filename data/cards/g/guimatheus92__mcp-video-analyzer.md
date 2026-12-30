@@ -2,9 +2,9 @@
 
 ⭐ 161 · TypeScript · MIT · 推送 2026-12-28 · [GitHub](https://github.com/guimatheus92/mcp-video-analyzer) · [官网](https://glama.ai/mcp/servers/guimatheus92/mcp-video-analyzer) · 个人维护
 
-**MCP 视频分析服务器：为 AI agent 提供转录、关键帧、OCR 与元数据**
+**给 AI agent 用的 MCP 视频分析服务器：转录+关键帧+OCR**
 
-以 MCP server 与独立 CLI 两种形式运行的视频分析工具，支持 YouTube、Instagram、TikTok、Loom、X、Vimeo、Bilibili 等平台链接、直链与本地文件。提供 8 个工具，输出转录（原生字幕或 Whisper 回退）、场景变化检测的关键帧、Tesseract OCR 文本、注释时间线、元数据、评论与章节。依赖 Node.js 22.12+，平台 URL 下载依赖 yt-dlp，帧提取由打包的 ffmpeg-static 完成；无 yt-dlp/Chrome 时直链与本地文件仍可提取帧。结果内存缓存 10 分钟，支持 sidecar 持久化续跑。
+以 MCP server 形式运行的视频分析工具，支持 YouTube、Instagram、TikTok、Loom、X、Vimeo、直链与本地文件，输出转录文本、关键帧、OCR 文本、时间线与元数据。提供 8 个 MCP 工具（analyze_video、get_transcript、get_frames 等），无 MCP 客户端时可退化为 CLI 单次命令输出 JSON。转录优先用原生字幕，缺失时回退 Whisper；帧提取依赖捆绑的 ffmpeg-static。平台 URL 需要 yt-dlp，缺失时给出安装提示并降级。结果内存缓存 10 分钟，支持 MCP_WRITE_SIDECARS 持久化以便批量任务断点续跑。
 
 ## 筛选速览
 
@@ -20,26 +20,26 @@
 
 ## 能力要点
 
-- 8 个 MCP 工具：全量分析、批量处理、转录、元数据、关键帧、时间段深挖等
-- 转录支持原生字幕与 Whisper 回退，OCR 默认 eng+por 语言
-- 场景变化检测 + 密集采样的关键帧提取，1-60 帧自适应
-- brief/standard/detailed 三档分析深度，10 分钟内存缓存与可续跑 sidecar
+- 8 个 MCP 工具：全量分析、批量、转录、元数据、关键帧、时间段深挖、单帧、连帧
+- 无 MCP 客户端时自动退化为 CLI，stdout 输出单个 JSON 文档
+- 原生字幕优先、Whisper 回退的转录路径，支持每调用覆盖模型与语言
+- 场景切换检测抽帧并可稠密采样，支持 MCP_WRITE_SIDECARS 持久化续跑
 
 ## 适用场景
 
-- 让 AI 助手分析视频链接并回答内容问题
-- 批量转录与归档本地视频文件
-- 提取屏幕上的文字、错误信息与 UI 文本（OCR）
-- 定位视频中特定时刻的画面与对话
+- 让 Claude Code/Cursor 等 agent 直接分析视频链接并回答内容问题
+- 批量转录与抽帧本地视频文件供知识库或 RAG 处理
+- 提取屏幕录制中的 UI 文字、报错信息与代码（OCR）
+- 定位视频特定时间段并逐帧查看变化
 
 ## 场景标签
 
-`语音识别` `OCR` · 领域:感知与多模态
+`RAG` `语音识别` `OCR` `文档解析` · 领域:知识与检索
 
 ## 证据(README 行号)
 
 > L5:  Turn any video — YouTube, Instagram, TikTok, Loom, X, Vimeo, direct links, local files — into transcripts, key fram
-> L12:  mcp-video-analyzer MCP server
+> L14: No existing video MCP combines **transcripts + visual frames + metadata** in one tool. This one does — across Loom,
 > L28: There are three ways in: the **`/video` plugin** (Claude Code — slash command + MCP server auto-configured), a plai
 
 ## 星数曲线
@@ -56,4 +56,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-11-28 · 置信度 mid · 依据 README sha `17815af247a5` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-30 · 置信度 mid · 依据 README sha `55b5c22bf344` · [字段定义](../../DATASET.md)*

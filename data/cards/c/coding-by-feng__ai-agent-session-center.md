@@ -2,9 +2,9 @@
 
 ⭐ 98 · TypeScript · MIT · 推送 2026-12-29 · [GitHub](https://github.com/coding-by-feng/ai-agent-session-center) · [官网](https://aasc.work) · 个人维护
 
-**为 Claude Code/Codex 用户提供统一监控会话的仪表盘**
+**为 Claude Code 与 Codex 会话提供统一实时面板的工具**
 
-一个实时仪表盘，聚合本机上运行的 Claude Code 与 Codex CLI 会话：显示各 agent 的运行/等待/待批准状态并发出声音提醒，提供共享的实时终端、提示词队列、过载与限流时自动发送 continue、重启后恢复工作区布局。通过 hook 脚本采集事件，经服务器状态机与 WebSocket 推送到桌面应用（Electron）、浏览器或手机。安装方式包括各平台安装包、源码运行与无头服务器部署；依赖 Claude Code/Codex CLI 0.130+，macOS/Linux 需 jq。
+Electron 桌面应用（亦可浏览器访问），通过注册 hook 脚本收集 Claude Code 与 Codex CLI 会话事件，经状态机与 WebSocket 推送到面板。功能包括实时终端（xterm.js，桌面/手机共享）、提示词队列、会话状态提醒、自动续跑（错误重试）、重启后工作区恢复、项目文件浏览与对话检索，另提供可选 3D 视图。支持 macOS/Windows/Linux 安装包、Node 源码运行及无头服务器部署。
 
 ## 筛选速览
 
@@ -20,17 +20,16 @@
 
 ## 能力要点
 
-- 通过 hook 脚本采集会话事件，经状态机与 WebSocket 推送到仪表盘
-- 跨设备访问：手机浏览器、Android 应用、终端客户端 aasc、远程电脑配对
-- 提示词队列支持一次性/循环/定时发送与静默时段
-- 可选 3D 场景视图与 ten 种主题
+- 实时终端由服务器持有，浏览器、桌面应用与手机共享操作
+- 提示词队列支持单次/循环/定时发送，会话空闲时投递
+- 过载、5xx、限流错误时自动发送 continue 重试
+- 提供 macOS/Windows/Linux 安装包与无头服务器 tar 包
 
 ## 适用场景
 
-- 同时运行多个 Claude Code/Codex 会话时统一查看哪个 agent 需要处理
-- 通过手机在局域网或 Tailscale 上回复会话中的提问
-- 在无头 Linux 服务器上运行 agent 并从本地终端或浏览器接入
-- 重启电脑后恢复此前的会话布局与房间分组
+- 同时管理多个 Claude Code / Codex 会话并收到需要介入的提醒
+- 用手机查看并回复家里或服务器上正在运行的 agent 会话
+- 重启后恢复此前的面板布局与会话
 
 ## 场景标签
 
@@ -40,7 +39,6 @@
 
 > L3: **One dashboard for all your Claude Code and Codex sessions — see which agent needs you, work in live terminals, que
 > L80: Claude Code / Codex → hook script (background, never blocks the CLI)
-> L82:   → server (match event to session → state machine) → WebSocket → dashboard
 
 ## 星数曲线
 
@@ -56,4 +54,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-11-28 · 置信度 high · 依据 README sha `8609151a64d7` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-30 · 置信度 high · 依据 README sha `da552bfebdaf` · [字段定义](../../DATASET.md)*

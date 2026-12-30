@@ -2,9 +2,9 @@
 
 ⭐ 127 · Lua · 推送 2026-12-28 · [GitHub](https://github.com/DrVrej/VJ-Base) · [官网](http://steamcommunity.com/sharedfiles/filedetails/?id=131759821) · 个人维护
 
-**Garry's Mod 插件基础框架，用于开发 NPC、武器与实体插件**
+**Garry's Mod 插件开发基础框架，含可定制 NPC AI 系统**
 
-VJ Base 于 2012 年建立，用于协助开发 Garry's Mod 插件。其以脚本化 NPC 基础框架最为知名，提供可自定义的人工智能系统（游戏内 NPC 行为）。README 本身内容简短，仅链接 Steam Workshop 页面查看功能列表，以及变更日志与文档。安装与分发通过 Steam Workshop 进行，使用 Lua/GLua 编写，面向 Source 引擎的游戏模组开发者。
+VJ Base（Vrej Base）是 2012 年建立的 Garry's Mod 插件开发基础框架，用于辅助开发 GMod 的 NPC、武器、实体等插件。其以脚本化 NPC 基础最为知名，提供高度可定制的人工智能系统。功能概览由 Steam Workshop 页面的功能列表提供，README 另给出文档与更新日志链接。
 
 ## 筛选速览
 
@@ -16,26 +16,28 @@ VJ Base 于 2012 年建立，用于协助开发 Garry's Mod 插件。其以脚�
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |
 | 安装摩擦 | `low` | 无编译、无系统依赖或容器化 |
-| 成熟度 | — | 结构信号不足 |
+| 成熟度 | `idea` | |
 
 ## 能力要点
 
-- 提供可自定义的 NPC、武器与实体插件开发基础框架
-- 脚本化 NPC 基础带可自定义的人工智能系统（游戏内 NPC 行为）
-- 通过 Steam Workshop 分发，附文档与变更日志
+- 为 Garry's Mod 插件开发提供可定制基础框架
+- 脚本化 NPC 基础，含可定制的游戏内 AI 系统
+- 支持创建 NPC、武器、实体等多类插件
 
 ## 适用场景
 
-- 为 Garry's Mod 开发自定义 NPC 插件
-- 基于该基础框架制作武器与实体模组
+- 开发 Garry's Mod 的 NPC 插件
+- 创建自定义武器与实体插件
+- 为 GMod 内容创作复用统一的基础框架
 
 ## 场景标签
 
- · 领域:游戏模组/插件开发
+ · 领域:游戏/模组开发
 
 ## 证据(README 行号)
 
 > L2: VJ Base, short for Vrej Base, was established in 2012 with the aim of assisting in the development of Garry's Mod ad
+> L4: Steam Workshop Page
 
 ## 星数曲线
 
@@ -51,4 +53,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-11-28 · 置信度 mid · 依据 README sha `963cd3668b7a` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-30 · 置信度 mid · 依据 README sha `985478e79e3b` · [字段定义](../../DATASET.md)*

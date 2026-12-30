@@ -2,16 +2,16 @@
 
 ⭐ 163,944 · Python · Apache-2.0 · 推送 2026-12-29 · [GitHub](https://github.com/langgenius/dify) · [官网](https://dify.ai) · 组织维护 · 中文 README
 
-**团队构建 AI agent 与 RAG 应用的可视化工作区平台**
+**低代码工作台：团队构建 Agent、工作流与 RAG 应用**
 
-开源 LLM 应用开发平台：通过可视化编辑器连接模型、工具与数据，构建工作流、Agent、RAG 知识库问答、聊天流等应用，可发布为 Web 应用、嵌入聊天机器人或通过 API 调用。支持 MCP 服务器与自有 API 接入、Agent 沙箱执行、文档导入与分块索引、按调度或 webhook 触发，并提供运行日志、token 用量与 Langfuse/Opik 等追踪集成。可云端使用或经 Docker Compose 自托管，最低 2 CPU/4GiB RAM；企业版提供 SSO 与权限管理。
+Dify 提供可视化编辑器，将模型、工具与数据连接为 Agent、工作流、Chatflow 与 RAG 知识库应用，并发布为 Web 应用或 API。支持文件/网页导入、分块与索引配置、MCP 服务器与自定义 API 接入、Agent 沙箱运行命令与文件操作、运行日志与 token 用量监控，可对接 Opik/Langfuse/Arize Phoenix 追踪请求。可使用 Dify Cloud、VPC 部署，或以 Docker Compose 自托管 Community Edition；SSO、角色权限等企业功能在 Enterprise 版提供。
 
 ## 筛选速览
 
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-ecosystem` | LLM/agent 周边工具 |
-| 许可风险 | `none` | Apache-2.0 |
+| 许可风险 | `permissive` | Apache-2.0 |
 | 部署形态 | `self-host` | docker 或自建部署 |
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |
@@ -26,27 +26,27 @@
 
 ## 能力要点
 
-- 可视化编辑器构建工作流、Agent、RAG 与聊天流
-- Agent 支持 MCP 服务器、自有 API 与沙箱内命令执行
-- 知识库支持文件/网页导入、分块索引与检索测试
-- 云端、VPC 或 Docker Compose 自托管部署
+- 可视化编辑器构建工作流、Agent、Chatflow 与 RAG 应用
+- 支持接入 MCP 服务器与自定义 API，Agent 在沙箱中运行命令
+- 文档导入、分块索引配置与检索测试的知识库流水线
+- Cloud、VPC、Docker Compose 自托管三种部署方式
 
 ## 适用场景
 
-- 把文档变成可问答的客服助手
-- 把工单自动转为草拟回复并按主题路由
-- 同一提示词对比多个托管或本地模型的效果
-- 为团队提供从原型到生产的 AI 应用工作区
+- 团队低代码搭建客服助手与 RAG 问答应用
+- 用工作流自动化工单处理并接入人工审核
+- 在自托管环境从原型推进到生产而无需重建技术栈
+- 对比不同模型与提示词的翻译/生成效果
 
 ## 场景标签
 
-`聊天机器人` `RAG` `工作流自动化` `文档问答` · 领域:效率与自动化
+`工作流自动化` `RAG` · 领域:效率与自动化
 
 ## 证据(README 行号)
 
+> L1: Build AI agents and workflows with Dify
 > L3:  Use Dify’s open-source visual editor to connect models, tools, and data. Publish a web app or API.
 > L36: Workflows · Agents · Knowledge & RAG · Chatflows · Models · Publishing
-> L75: You need at least 2 CPU cores and 4 GiB of RAM, a running Docker daemon, Docker Compose v2.35.0 or later, and OpenS
 
 ## 星数曲线
 
@@ -62,4 +62,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-17 · 置信度 high · 依据 README sha `52cf2a2a2c8b` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-30 · 置信度 high · 依据 README sha `7361bf84c423` · [字段定义](../../DATASET.md)*

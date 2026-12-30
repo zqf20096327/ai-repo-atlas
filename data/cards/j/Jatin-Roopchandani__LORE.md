@@ -2,9 +2,9 @@
 
 ⭐ 338 · Python · MIT · 推送 2026-12-29 · [GitHub](https://github.com/Jatin-Roopchandani/LORE) · [官网](https://lore.jrvn.site) · 个人维护
 
-**自托管 AI 阅读器：电子书转知识图谱，逐句引用回答且不剧透**
+**电子书 AI 阅读器：知识图谱问答，每句附引用且不剧透**
 
-开源电子书阅读与问答应用：将 EPUB/PDF 解析为角色、地点、事件的知识图谱（Kuzu+LanceDB），问答时逐句附原文引用并二次校验剔除无依据内容。按用户设定的阅读进度在检索层做章节前过滤，避免模型读到未读内容。支持 Docker 自托管与托管 beta，提供 CLI（ingest/process/ask）与 MCP server，可被 Claude 等客户端调用。按书处理耗时较长，且书籍须可上传为 EPUB 或 PDF。
+开源电子书阅读器，支持在电脑或手机上阅读自有 EPUB/PDF。点击句子提问，回答基于书籍文本并逐句引用出处，且不检索当前章节之后的内容以防剧透。核心机制：LLM 抽取人物/地点/事件构建知识图谱（Kuzu）+ 向量库（LanceDB），问答前按阅读进度做预过滤。支持 Gemini/Claude/OpenAI 或本地模型，嵌入默认经 Ollama 本地运行；提供 MCP server 供 Claude 类客户端调用。可用 Docker 或源码自托管，需无 DRM 的书籍。
 
 ## 筛选速览
 
@@ -20,26 +20,26 @@
 
 ## 能力要点
 
-- 逐句引用原文并二次校验的问答管线（GraphRAG：Kuzu 图谱+LanceDB 向量）
-- 按阅读进度的章节级剧透防护，在检索层强制生效
-- MCP server 接入 claude.ai、Claude Desktop、Claude Code
-- 支持 Gemini/Claude/OpenAI 或本地模型（llama.cpp、vLLM、LM Studio、Ollama）
+- 逐句引用出处并做二次校验，剔除书中不支持的陈述
+- 按阅读进度做章节上限预过滤，检索不到后续章节
+- 为每本书构建知识图谱，支持人物档案、时间线与关系路径探索
+- MCP server 供 claude.ai/Claude Desktop/Claude Code 检索书库
 
 ## 适用场景
 
-- 阅读长篇小说或系列时提问角色与世界观且不被剧透
-- 跨系列追踪角色变化与人物关系
-- 用 Claude 客户端检索和提问自己的电子书库
+- 边读电子书边对看不懂的句子提问而不被剧透
+- 跨系列追问角色从第一册到第五册的变化
+- 自托管私人书库并接入 Claude 使用
 
 ## 场景标签
 
-`知识图谱` `文档问答` `文档解析` · 领域:知识与检索
+`知识图谱` `RAG` `文档问答` · 领域:知识与检索
 
 ## 证据(README 行号)
 
-> L19: LORE is an open-source AI reader for your e-books. It turns each book into a
-> L33: - **Bring your own model.** Gemini (the free tier works), Claude or OpenAI for reading and writing; embeddings run 
-> L104: LORE runs an MCP server, so Claude can search your library and ask LORE
+> L20: LORE is an open-source reader for your own e-books. Read an EPUB or PDF in it,
+> L22: and ask: LORE answers **from the text itself**, cites the passage behind every
+> L41: - **Never a spoiler.** LORE asks how much you've read, then follows you from chapter to chapter. Answers, the graph
 
 ## 星数曲线
 
@@ -55,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-24 · 置信度 high · 依据 README sha `85dfd122915f` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-30 · 置信度 high · 依据 README sha `4b17b85e1b5d` · [字段定义](../../DATASET.md)*

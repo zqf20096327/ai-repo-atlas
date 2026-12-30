@@ -2,15 +2,15 @@
 
 ⭐ 2,737 · Rust · NOASSERTION · 推送 2026-12-29 · [GitHub](https://github.com/Helvesec/rmux) · [官网](https://rmux.io) · 组织维护
 
-**Rust 编写的跨平台终端复用器，可从代码驱动 CLI/TUI 应用**
+**Rust 编写的跨平台终端复用器，带 SDK 供代码驱动 CLI/TUI**
 
-以 Rust 实现的异步终端复用引擎，覆盖 90+ 条 tmux 命令，原生运行于 Linux、macOS 与 Windows（无需 WSL）。可作为独立 CLI 使用，也可通过类型化 Rust SDK（rmux-sdk）嵌入应用，创建会话、控制面板、读取输出并等待终端状态；提供 Ratatui 部件、实验性端到端加密的浏览器终端共享（Web Share），以及本地守护进程架构。另提供 Claude Teammate 模式，在本机 tmux 环境下运行 Claude Code。通过 Homebrew、WinGet、Scoop、APT、DNF、Nix、Cargo 及直接下载分发，MIT/Apache-2.0 双许可。
+异步、带类型的终端复用器引擎，用 Rust 编写，实现 90+ 个 tmux 命令，在 Linux/macOS/Windows 原生运行（无需 WSL）。可作为独立 CLI 使用，也可嵌入 Rust 终端应用或通过 rmux-sdk 从代码创建会话、控制面板、读取输出并等待终端状态。附加机制包括：浏览器端端到端加密的 Web Share（实验性）、本地 daemon 架构、Ratatui 部件，以及运行 Claude Code teammate 模式的 `rmux claude` 命令；Python/TypeScript 包仍停留在 0.6 版本。
 
 ## 筛选速览
 
 | 维度 | 判定 | 备注 |
 |---|---|---|
-| AI 角色 | `ai-ecosystem` | LLM/agent 周边工具 |
+| AI 角色 | `ai-enhanced` | 去掉 AI 部分产品仍成立 |
 | 许可风险 | `none` | NOASSERTION |
 | 部署形态 | `desktop` | 安装包/桌面程序 |
 | 模型依赖 | — | README 未给出锁定关系 |
@@ -20,17 +20,16 @@
 
 ## 能力要点
 
-- 90+ tmux 命令的兼容命令面，配专项兼容测试
-- 类型化 Rust SDK：创建会话、控制面板、读取输出、等待终端状态
-- 原生 Linux/macOS/Windows 后端，无需 WSL
-- 实验性 Web Share：浏览器端到端加密共享终端
+- 90+ tmux 兼容命令，附兼容性测试
+- Rust SDK：创建会话、控制面板、读取输出、等待终端状态
+- Windows/Linux/macOS 原生后端，无需 WSL
+- Web Share 在浏览器共享终端，端到端加密（实验性）
 
 ## 适用场景
 
-- 在 Windows/Linux/macOS 上用统一 CLI 管理终端会话与面板
-- 从 Rust 代码自动化驱动 CLI 或 TUI 应用
-- 在浏览器中共享本地终端给他人查看
-- 在本地工作区以 tmux teammate 模式运行 Claude Code
+- 在 Windows 上原生使用 tmux 风格的会话与面板管理
+- 从 Rust 代码自动化驱动 CLI/TUI 程序
+- 在浏览器中共享一个正在运行的终端会话
 
 ## 场景标签
 
@@ -40,6 +39,7 @@
 
 > L38: RMUX is an async, typed terminal multiplexer engine written in Rust. It implements 90+ `tmux` commands and runs nat
 > L44: - **Rust SDK:** create sessions, control panes, read output and wait for terminal state.
+> L91: Run Claude Code inside a local RMUX workspace with
 
 ## 星数曲线
 
@@ -55,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-06 · 置信度 high · 依据 README sha `99586f9e0c8c` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-30 · 置信度 high · 依据 README sha `88b08a3e5eb1` · [字段定义](../../DATASET.md)*

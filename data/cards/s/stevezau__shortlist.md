@@ -2,9 +2,9 @@
 
 ⭐ 128 · Python · MIT · 推送 2026-12-29 · [GitHub](https://github.com/stevezau/shortlist) · [官网](https://shortlistapp.dev/) · 个人维护
 
-**为 Plex 服务器每个用户生成私有个性化推荐行的自托管工具**
+**为 Plex 服务器每位用户生成个性化影片推荐行的自托管服务**
 
-基于每个 Plex 用户的观看历史和媒体库内容，在其 Plex 主页生成私有推荐行（Picked for You、Because you watched、节日主题行等），其他用户不可见。通过 Docker 容器运行，内置相似度计算在本地完成，AI（Claude/GPT/Gemini 或本地模型）为可选增强，用于 AI agent 行和主题行。需要 Plex Pass、TMDB API key，支持与 Radarr/Sonarr/Overseerr 等联动，通过 MCP 供 AI 助手管理。
+自托管的 Plex 推荐行服务：基于各用户的观看历史为其生成 Picked for You、Because you watched X 等行，写入 Plex 主页，用户之间互不可见。可选接入 AI 后支持用一句话生成行、回答关于服务器的提问。需 Docker、较新版本 Plex Media Server、服务器主账号 Plex Pass 与 TMDB API key；仅支持 Plex，不含 Windows 安装包。带安全模式（dry run）、安装卸载可回滚、只改动自己创建的集合。
 
 ## 筛选速览
 
@@ -16,22 +16,21 @@
 | 模型依赖 | local-ok | 支持本地模型 |
 | 硬件要求 | — | 无带数字的原话,不猜 |
 | 安装摩擦 | `low` | 无编译、无系统依赖或容器化 |
-| 成熟度 | — | 结构信号不足 |
+| 成熟度 | `idea` | |
 
 ## 能力要点
 
-- 按用户观看历史生成每人独立的推荐行，行间互不可见
-- 相似度计算在本地服务器完成，无需 AI 也可工作
-- 可选接入 Claude/GPT/Gemini/Ollama/LM Studio 作为增强
-- 通过 shortlist_* 标签管理自有集合，卸载时还原原有限制过滤器
-- Safe mode 可预览变更而不写入 Plex
+- 按用户观看历史生成个性化行，用户间互不可见
+- 可选接入 AI（Claude/GPT/Gemini API、OpenRouter 或本地模型）生成行与答疑
+- 安全模式 dry run 只预览不写入 Plex，卸载可还原共享过滤器
+- 提供 MCP 接口，可由 Claude 类助手管理，敏感变更需人工批准
 
 ## 适用场景
 
-- 给 Plex 家庭服务器每位成员主页加个性化推荐行
-- 节假日自动上线/下线季节性主题推荐
-- 让 AI 根据一句话描述从本地媒体库生成主题片单
-- 将缺失影片自动提交给 Radarr/Overseerr 下载
+- 给家庭 Plex 服务器每位成员生成专属推荐行
+- 用一句自然语言描述生成一个影片集合行
+- 通过 Watchlist 请求并经管理员批准后由 Radarr/Sonarr 自动下载
+- 让 AI 助手通过 MCP 管理服务器推荐行
 
 ## 场景标签
 
@@ -39,9 +38,8 @@
 
 ## 证据(README 行号)
 
-> L14:  Personal recommendation rows for everyone on your Plex server, built from each person's own
-> L31: Shortlist builds rows for each person from their watch history and what's in your library: Picked for You,
-> L72: - AI agent rows: say what you want, and the AI looks things up and makes a new list from your library.
+> L14:  Free, self-hosted, one Docker container. Works without AI.
+> L73: - You can connect Claude, GPT or Gemini with an API key, a plan you already have such as ChatGPT or Claude, OpenRou
 
 ## 星数曲线
 
@@ -57,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-28 · 置信度 high · 依据 README sha `b9f8895b1108` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-30 · 置信度 high · 依据 README sha `09a732bddc7c` · [字段定义](../../DATASET.md)*

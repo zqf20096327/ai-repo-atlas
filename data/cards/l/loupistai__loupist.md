@@ -2,9 +2,9 @@
 
 ⭐ 212 · TypeScript · MIT · 推送 2026-12-29 · [GitHub](https://github.com/loupistai/loupist) · [官网](https://loupist.com) · 组织维护
 
-**给个人投资者的本地优先 AI 投研工作台**
+**面向投资者的本地优先 AI 投资工作台**
 
-macOS/Windows 桌面应用，将带引用的研究、图表、观察清单与投资机器人整合在同一工作区。核心机制：接入用户已有的 CLI AI 代理（Codex/Claude/Gemini/Grok/OpenCode），把核验过的事实写入本地 World 知识图谱、把分析写入 Obsidian 风格的 Lens wiki，并附带 0-LLM 精确小数检查；代理还可在应用内编写图表脚本、采集脚本与定时任务。数据本地存储、零遥测，不提供投资建议。
+macOS/Windows 桌面应用，围绕投资研究组织 AI agent 工作流：AI agent 在阅读财报、电话会议、PDF 等资料后将带逐字出处的事实写入本地图谱（World）与 Obsidian 风格 Markdown wiki（Lens），并可用确定性小数运算做 0-LLM 数值检查。支持在图表上绘制趋势线供 agent 读取、编写本地 Python/Node 数据采集脚本、接入券商 Open API 与自定义 MCP 服务器、调度定时投资简报。本地优先，无遥测，使用用户已有的 AI provider 订阅，无独立账号。
 
 ## 筛选速览
 
@@ -16,31 +16,31 @@ macOS/Windows 桌面应用，将带引用的研究、图表、观察清单与投
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |
 | 安装摩擦 | `low` | 无编译、无系统依赖或容器化 |
-| 成熟度 | — | 结构信号不足 |
+| 成熟度 | `idea` | |
 
 ## 能力要点
 
-- World 本地知识图谱：带逐字节来源引用的可核验事实与关系
-- Lens Markdown wiki + 0-LLM 精确小数检查（无幻觉、无 token 成本）
-- AI 代理读取图表手绘内容并生成自定义指标与信号脚本
-- 本地定时自动化与投资机器人，脚本改动经 SHA-256 校验后需人工确认
+- World 事实图谱带逐字字节范围出处引用，可跨会话复用与导出
+- Lens wiki 的 0-LLM 精确小数数值检查，零 token 成本
+- agent 读取图表绘制内容并编写 Chart Script 自定义指标与信号
+- 本地 Collectors 脚本经 SHA-256 校验后手动启动，券商实盘下单需人工批准
 
 ## 适用场景
 
-- 跨对话积累带引用的公司研究与供应链图谱
-- 用自有券商 Open API 同步只读持仓到本地组合
-- 定时生成早盘观察清单与财报/申报文件简报
-- 在 K 线图上画线并让 AI 生成突破信号脚本
+- 整理带出处的个股研究与供应链图谱
+- 让 agent 生成行情看板与模拟组合跟踪权重和盈亏
+- 接入券商 Open API 做只读持仓同步
+- 定时扫描持仓公告生成晨报
 
 ## 场景标签
 
-`知识图谱` `金融量化` `科研工具` · 领域:知识与检索
+`金融量化` `知识图谱` · 领域:知识与检索
 
 ## 证据(README 行号)
 
 > L3:  The local-first AI Investment OS.
-> L28: Use your existing AI provider, including OpenAI Codex, Claude, Gemini, Grok or OpenCode. Loupist requires no separa
-> L41: Turn on **Knowledge** in chat and your AI agent stops starting from zero. As it reads earnings calls, filings, tran
+> L39: Turn on **Knowledge** in chat and your AI agent stops starting from zero. As it reads earnings calls, filings, tran
+> L135: Loupist is local-first. Your workspaces, World graph, Lens wiki, scripts, and API credentials stay on your compute
 
 ## 星数曲线
 
@@ -56,4 +56,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-27 · 置信度 high · 依据 README sha `cb9f85807079` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-30 · 置信度 high · 依据 README sha `65c64439c142` · [字段定义](../../DATASET.md)*

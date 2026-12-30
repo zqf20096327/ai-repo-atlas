@@ -2,9 +2,9 @@
 
 ⭐ 167 · TypeScript · MIT · 推送 2026-12-29 · [GitHub](https://github.com/cacheplane/threadplane) · [官网](https://threadplane.ai) · 组织维护
 
-**给 React/Angular 开发者的 agent 聊天 UI 组件库**
+**给 React/Angular 开发者提供的 agent 聊天 UI 库，接入 LangGraph 与 AG-UI**
 
-面向 Angular 与 React 的开源 AI 聊天界面组件库，围绕 LangGraph 与 AG-UI 后端适配器构建，支持流式回复、工具调用展示、人工审批、持久化线程与注册自定义组件的生成式 UI。核心是框架中立的 AgentSession 契约，UI 组件只依赖该契约，可在 LangGraph 与 AG-UI 后端之间切换而不改动组件。提供无后端的 fake agent 用于在无服务器、无 API key 时构建与测试 UI，全部包以 MIT 许可发布。
+开源的 Angular 与 React AI 聊天 UI 组件库（MIT 许可），支持流式回复、工具调用展示、人工审批中断、持久化线程切换与生成式 UI。通过统一的 AgentSession 契约对接 LangGraph 与 AG-UI 两类后端，以 @threadplane/angular、react、core 等 npm 包分发；提供无后端的 fake agent 用于测试与先行构建 UI，生成式 UI 组件经注册表白名单渲染。要求 Angular 20–22 或 React 19。
 
 ## 筛选速览
 
@@ -20,27 +20,26 @@
 
 ## 能力要点
 
-- AgentSession 统一契约，UI 组件与后端类型解耦，可切换 LangGraph/AG-UI 适配器
-- 支持流式回复、工具调用进度、中断/人工审批、子代理与线程切换
-- 生成式 UI 通过开发者控制的组件注册表渲染，仅限白名单组件
-- 提供 fake agent 与 MockAgentTransport，支持无后端开发与测试
+- React 与 Angular 双框架聊天 UI，同一 AgentSession 契约适配 LangGraph 与 AG-UI 后端
+- 支持流式回复、工具调用展示、人工审批中断与子 agent 流
+- 生成式 UI 经组件注册表渲染，限制在应用自身设计系统内
+- 提供 fake agent 内存会话用于无后端开发与组件测试
 
 ## 适用场景
 
-- 在 React/Angular 应用中为 LangGraph agent 搭建聊天界面
-- 实现带人工审批的 human-in-the-loop 工作流
-- 在无后端阶段先行开发与测试聊天 UI
-- 用自定义组件渲染 agent 输出的生成式界面
+- 给已有 LangGraph 后端的 agent 应用加聊天界面
+- 在 AG-UI 协议后端上构建流式对话前端
+- 实现人工审批的中断-恢复交互流程
 
 ## 场景标签
 
- · 领域:AI 应用开发框架/UI 组件库
+ · 领域:agent 应用前端/开发框架
 
 ## 证据(README 行号)
 
 > L7:  Open-source Angular and React AI chat UI for LangGraph and AG-UI.
-> L32: Threadplane streams replies, displays tool calls and collects human approvals
-> L185: Every backend speaks one contract: the `AgentSession` in `@threadplane/core`.
+> L33: in your Angular or React app. Connect LangGraph or AG-UI to resume threads stored by
+> L186: Every backend speaks one contract: the `AgentSession` in `@threadplane/core`.
 
 ## 星数曲线
 
@@ -56,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-22 · 置信度 high · 依据 README sha `2f4f736e6a71` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-30 · 置信度 high · 依据 README sha `e8596075b2df` · [字段定义](../../DATASET.md)*

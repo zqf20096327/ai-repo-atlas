@@ -2,9 +2,9 @@
 
 ⭐ 202 · Python · MIT · 推送 2026-12-28 · [GitHub](https://github.com/DareDev256/fcp-mcp-server) · [官网](https://pypi.org/project/fcp-mcp-server/) · 个人维护 · 中文 README
 
-**连接 Claude 与 Final Cut Pro 的 MCP 服务器，读写真实时间线**
+**用 Claude 对话读写 Final Cut Pro 时间线的 MCP 服务器**
 
-一个 MCP 服务器，把 Claude 接入 Final Cut Pro：读取与写入 FCPXML，无需插件或补丁。提供 15 组共 124 个操作，覆盖修剪、分割、静音移除、标记、转写编辑、粗剪、关键帧、多机位对齐、跨 NLE 导出，以及推送到运行中的 Final Cut Pro。每次写入带 sha256 日志并可撤销，生成采用先报价后确认、按次限额的机制；带 195 项对抗输入安全测试与沙盒写入。需 Python 3.10+ 与 macOS 上的 Final Cut Pro 10.4–12.4，面向使用 Claude 的剪辑师。
+面向剪辑师的 MCP 服务器：读取和写入 FCPXML，无需插件即可连接 Claude 与 Final Cut Pro（10.4–12.4，macOS）。提供 15 组工具、124 种操作，涵盖剪切、静音移除、标记、多机位同步、字幕/转录编辑、跨 NLE 导出及推送到运行中的 Final Cut Pro。安全机制包括写操作日志与 sha256 校验、生成需 quote-then-confirm、沙箱写入，并支持 MCP Apps 内联预览时间线。需 macOS、Python 3.10+ 与 Final Cut Pro。
 
 ## 筛选速览
 
@@ -20,25 +20,25 @@
 
 ## 能力要点
 
-- 15 组工具、124 个操作读写 FCPXML，无插件无补丁
-- 每次写入带 sha256 日志、可撤销；生成走 quote-then-confirm 流程
-- MCP Apps 内联时间线视图，剪辑前后帧可预览检查
-- 转写驱动的剪辑：章节标记、重拍移除、字幕与 SRT 导出
+- 15 组工具、124 种操作读写 FCPXML 时间线
+- 每次写操作带 sha256 日志并可撤销，生成需确认后执行
+- 多机位对齐、从转录/节拍添加标记、转录编辑与 SRT 导出
+- MCP Apps 内联渲染时间线视图（ui://fcp/timeline）
 
 ## 适用场景
 
-- 用一句话让 Claude 完成粗剪、去除静音并批量加标记
-- 从转写文本生成章节标记或字幕文件
-- 把 Frame.io 评论转成时间线标记
-- 对时间线做健康检查并修复闪帧等问题
+- 用一句话让 Claude 剪掉采访中的静音并加标记
+- 从多个机位素材自动按说话人切换剪辑访谈
+- 从转录稿生成章节标记和字幕并导出 SRT
+- 生成粗剪并推送进 Final Cut Pro 继续手工调整
 
 ## 场景标签
 
-`图像视频处理` · 领域:感知与多模态
+ · 领域:视频剪辑工具/AI 工作流
 
 ## 证据(README 行号)
 
-> L3: # AI tools for Final Cut Pro: fcp-mcp-server
+> L5: **Edit Final Cut Pro by talking to Claude, and watch the cut change.**
 > L16: claude mcp add fcpxml -e FCP_PROJECTS_DIR=~/Movies -- uvx fcp-mcp-server
 > L68: **Cut it.** 15 grouped tools, 124 operations: trims, splits, silence removal,
 
@@ -56,4 +56,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-28 · 置信度 high · 依据 README sha `0fbfdaac54d7` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-30 · 置信度 high · 依据 README sha `502790fd5f60` · [字段定义](../../DATASET.md)*

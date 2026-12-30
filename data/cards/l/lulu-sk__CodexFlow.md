@@ -2,9 +2,9 @@
 
 ⭐ 84 · TypeScript · Apache-2.0 · 推送 2026-12-29 · [GitHub](https://github.com/lulu-sk/CodexFlow) · [官网](https://github.com/lulu-sk/CodexFlow/releases/latest) · 个人维护 · 中文 README
 
-**给 AI 编码 CLI 用户的统一桌面工作台**
+**Windows/WSL 下 AI 编码 CLI 的统一桌面工作台**
 
-基于 Electron + React 的桌面应用，为 Codex / Claude / Gemini / Antigravity CLI / Grok Build 等编码代理提供统一界面：按项目目录组织会话，顶部栏一键切换引擎并各自配置启动命令与执行环境（WSL/PowerShell/CMD），跨引擎只读索引并检索历史会话，支持 Git Worktree 并行任务与创建-运行-合并-清理流程，内置 Git 面板完成 diff 审查与提交，输入框支持粘贴图片、拖拽文件、@引用与全屏编辑。Windows 安装包发布，源码需 Node.js 22.12+ 构建。
+基于 Electron+React+xterm/node-pty 构建的桌面应用，将 Codex/Claude/Gemini/Antigravity CLI/Grok Build 等编码代理 CLI 聚合在同一界面：按项目目录组织会话，通过 Git Worktree 并行运行多任务，提供跨引擎的历史索引/搜索/一键续聊、完整 Git 面板（diff 审查/提交/推送），以及支持粘贴图片、拖拽文件、@引用的图形化输入框。引擎可配置启动命令与执行环境（WSL/PowerShell/CMD），支持 AI 互相协作和控制本应用（默认需授权）。通过 Releases 下载便携版运行，或 npm 构建开发。
 
 ## 筛选速览
 
@@ -20,20 +20,21 @@
 
 ## 能力要点
 
-- 一键切换多引擎工作台，支持自定义引擎与执行环境
-- 跨引擎历史中心：索引、搜索、Markdown 渲染、一键恢复会话
-- Git Worktree 并行任务流与完整 Git 审查/提交面板
-- 输入增强：粘贴图片、拖拽文件、@项目文件引用、草稿暂存
+- 一键切换多引擎（Codex/Claude/Gemini/Antigravity CLI/Grok Build/自定义）
+- Git Worktree 并行工作流与并发进度面板
+- 跨引擎只读历史索引：摘要/全文搜索、Markdown 渲染、一键续会话
+- AI 可互问/交接任务并受授权控制 CodexFlow 本体
 
 ## 适用场景
 
-- 在同一界面管理多个 AI 编码 CLI 的会话与历史
-- 用 Git worktree 同时并行运行多个代理任务后合并结果
-- 在图形界面中审查并提交代理生成的代码改动
+- 在多个 AI 编码 CLI 之间切换并按项目管理会话
+- 用 Git worktree 让多个 agent 并行开发不同任务
+- 统一浏览、搜索和恢复各引擎的历史对话
+- 图形化输入框增强 CLI 提示词编写效率
 
 ## 场景标签
 
-`编码 Agent` · 领域:编码与开发
+`编码 Agent` `工作流自动化` · 领域:效率与自动化
 
 ## 证据(README 行号)
 
@@ -54,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-27 · 置信度 high · 依据 README sha `bc8473e6f25d` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-30 · 置信度 high · 依据 README sha `ee0b5e54b5f6` · [字段定义](../../DATASET.md)*

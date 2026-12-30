@@ -1,10 +1,10 @@
 # promacanthus/awesome-golang-ai
 
-⭐ 124 · MIT · 推送 2026-12-28 · [GitHub](https://github.com/promacanthus/awesome-golang-ai) · [官网](https://promacanthus.github.io/awesome-golang-ai/) · 个人维护
+⭐ 124 · MIT · 推送 2026-12-28 · [GitHub](https://github.com/promacanthus/awesome-golang-ai) · [官网](https://promacanthus.github.io/awesome-golang-ai/) · 个人维护 · 中文 README
 
-**Go 语言 AI/ML 开发资源的策展清单**
+**为 Go 开发者整理的 AI/机器学习库、框架与工具清单**
 
-以 awesome list 形式收录使用 Go 进行 AI 与机器学习开发的资源，按基准测试、LLM 工具、RAG 组件、通用 ML 库、神经网络、MCP 实现、教程书籍等类别组织，每个条目附链接与简要说明。仓库本身不含可执行代码，仅作为发现与参考工具。面向 Go 开发者、ML 工程师、研究者、MLOps 工程师及学习者，用于浏览查找、评估模型、学习或集成资源。贡献遵循 awesome list 惯例，通过 pull request 提交条目。
+面向 Go 开发者的 AI 与机器学习资源清单（awesome list），按类别组织条目：LLM 开发（模型 API/SDK、应用框架、Agent 工作流、模型网关、本地推理）、MCP、检索增强生成（向量数据库与客户端）、机器学习通用库、NLP、计算机视觉、数值计算、DataFrame 与分类回归等。每个条目附一句话说明其功能。提供英文与中文双语版本，未包含本清单自身的安装步骤或运行说明。
 
 ## 筛选速览
 
@@ -20,16 +20,15 @@
 
 ## 能力要点
 
-- 按基准、LLM、RAG、MCP、ML 库、神经网络等类别组织的资源清单
-- 条目含链接与功能简述，遵循 awesome list 格式
+- 按 LLM 开发、MCP、RAG、机器学习等主题分类组织条目
+- 覆盖模型 API SDK、Agent 框架、模型网关、本地推理等多类 Go 库
 - 提供英文与中文双语版本
-- 覆盖文档解析、嵌入模型、向量数据库等 RAG 组件资源
 
 ## 适用场景
 
-- 查找用 Go 构建生产级 AI 应用所需的库和框架
-- 选用基准测试套件评估 LLM 的代码生成或推理能力
-- 系统学习用 Go 实现 AI 概念的书籍和教程
+- 查找用 Go 调用各家模型 API 的官方或社区 SDK
+- 为 Go 项目挑选 Agent 框架或 MCP 库
+- 了解 Go 生态中的机器学习与 NLP/CV 库
 
 ## 场景标签
 
@@ -37,8 +36,8 @@
 
 ## 证据(README 行号)
 
-> L15: The repository is a curated list of resources focused on artificial intelligence (AI) and machine learning (ML) dev
-> L17: This repository does not contain executable code or software projects. Instead, it serves as a discovery and refere
+> L3: A curated list of AI and machine learning libraries, frameworks, tools, and books for Go developers.
+> L14: ## LLM development
 
 ## 星数曲线
 
@@ -54,4 +53,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-11-28 · 置信度 high · 依据 README sha `be1bc75d1861` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-30 · 置信度 high · 依据 README sha `539bcd802abe` · [字段定义](../../DATASET.md)*

@@ -2,9 +2,9 @@
 
 ⭐ 207 · JavaScript · AGPL-3.0 · 推送 2026-12-29 · [GitHub](https://github.com/AI-WorkDeck/aiworkdeck) · [官网](https://workdeck.ai) · 组织维护 · 中文 README
 
-**面向律师的 AI 文档工作台：AI 修订以 Word 修订模式落地**
+**面向法律与文档工作的开源 AI 文档工作台**
 
-面向法律与文档密集工作的桌面工作台，按案件（matter）组织文档。关键机制：AI 编辑通过内嵌 LibreOffice WASM 编辑器写成原生 w:ins/w:del 修订标记，仅提议、经用户 Accept/Reject 后生效；每条结论锚定来源段落，锚点失效自动标记；Git 支撑版本历史与条款级对比。内置仅回环的本地 MCP 服务器供 Claude Code 等代理读取文档并提交结构化修订。AGPL-3.0，另有商业许可。
+以 Electron 桌面应用形式提供的法律文档工作台：按 matter 组织案例文件，AI 修改以原生 Word tracked changes（w:ins/w:del）形式写入嵌入式 LibreOffice WASM 编辑器，经人工 Accept/Reject 后生效。通过本地回环 MCP 服务器（127.0.0.1:5269）对接 Claude Code、Grok Build、Codex 等外部 agent，agent 只提出修改建议、不直接写文件。每个结论可链接到源文档段落，版本历史由 Git 管理，支持插件 SDK、Skills 市场与自托管白标。免费社区版覆盖 Windows/macOS，AGPL-3.0-or-later 许可。
 
 ## 筛选速览
 
@@ -20,21 +20,21 @@
 
 ## 能力要点
 
-- AI 编辑以原生 Word 修订（w:ins/w:del）呈现，须人工接受后才改动文件
-- 本地回环 MCP 服务器 + stdio bridge，支持 Claude Code/Grok Build/Codex 等客户端
-- 来源锚定：结论可点击跳转至证据段落，锚点变动自动标记
-- Git 版本时间线与条款级对比、三方合并；插件/Skill 市场带 SDK
+- AI 修改以原生 Word tracked changes 写入，经 Accept/Reject 人工确认
+- 本地回环 MCP 服务器，外部 agent（Claude Code 等）通过 propose_revision 提议修改
+- 结论锚定源文档段落，链接失效自动标记
+- Git 版本历史、条款级文档对比与段落级溯源
 
 ## 适用场景
 
-- 让 AI 代理以修订模式起草或修改合同条款，律师逐条接受或拒绝
-- 审查报告中的结论一键定位到案卷原文出处
-- 管理多版本合同，查看条款级差异并合并
-- 通过插件市场扩展技能或接入 iOS 伴侣App 上传现场材料
+- 律师让 agent 对合同提出 redline 修改并逐条审阅接受
+- 在案例文件中检索条款并引用出处
+- 按 matter 管理数百份文档的版本与合并
+- 自托管并使用自有品牌部署
 
 ## 场景标签
 
-`AI 写作` · 领域:内容生成
+`OCR` `文档问答` · 领域:知识与检索
 
 ## 证据(README 行号)
 
@@ -56,4 +56,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-27 · 置信度 low · 依据 README sha `6109bfb32d26` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-30 · 置信度 mid · 依据 README sha `9303dd552a35` · [字段定义](../../DATASET.md)*

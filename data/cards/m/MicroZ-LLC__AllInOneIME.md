@@ -1,36 +1,35 @@
 # MicroZ-LLC/AllInOneIME
 
-⭐ 92 · Swift · NOASSERTION · 推送 2026-12-29 · [GitHub](https://github.com/MicroZ-LLC/AllInOneIME) · [官网](https://allinoneime.com) · 组织维护 · 中文 README
+⭐ 92 · Swift · NOASSERTION · 推送 2026-12-29 · [GitHub](https://github.com/MicroZ-LLC/AllInOneIME) · [官网](https://allinoneime.com) · 组织维护
 
-**给 macOS 用户的输入法：任意输入框 @ 调 AI 与拼音输入**
+**macOS 输入法：任意文本框中调用 AI 润色/翻译/问答/代理**
 
-一款 macOS 输入法，在任意应用的文本框中键入 @ 触发命令列表：@improve 润色文本、@translate 翻译、@question 问答并延续对话、@agent 移交给 Claude Code/Gemini CLI 等编码代理、@open 打开文件与网址，结果可直接键入或替换选中文本。不带 @ 时是常规输入法，内置基于 Rime 和 rime-ice 的拼音/双拼，另支持注音、五笔、法语、韩语、印地语输入及自定义脚本命令。安装需 macOS 14+，DMG 免管理员权限按用户安装。
+一个 macOS 输入法，将 AI 功能嵌入系统级文本输入：在任何文本框中通过 @ 命令调用功能——@improve 润色所选文本、@translate 翻译、@reply 回复消息、@question 提问，@agent 可将任务交给 Claude Code 并把结果回填到消息框；同时是完整的拼音输入法，支持拼音、双拼、注音、五笔、速成及英法韩印地语输入。还提供自动补全（Beta）、剪贴板历史等。AI 后端可登录自带云服务或配置 Claude/Gemini/Bedrock 等。需 macOS 14+，以磁盘映像安装。
 
 ## 筛选速览
 
 | 维度 | 判定 | 备注 |
 |---|---|---|
-| AI 角色 | `ai-enhanced` | 去掉 AI 部分产品仍成立 |
+| AI 角色 | `ai-native` | 本体是模型或模型工具 |
 | 许可风险 | `none` | NOASSERTION |
-| 部署形态 | `desktop` | 安装包/桌面程序 |
-| 模型依赖 | — | README 未给出锁定关系 |
+| 部署形态 | `None` |  |
+| 模型依赖 | locked-api |  |
 | 硬件要求 | — | 无带数字的原话,不猜 |
 | 安装摩擦 | `low` | 无编译、无系统依赖或容器化 |
-| 成熟度 | `idea` | |
+| 成熟度 | — | 结构信号不足 |
 
 ## 能力要点
 
-- 任意输入框键入 @ 即触发命令建议列表，含 AI 润色/翻译/问答
-- @agent 可将输入移交给 Claude Code、Gemini CLI、Kiro CLI 等编码代理
-- 内置 Rime/rime-ice 拼音输入，另支持注音、五笔 86、Quick
-- 支持自定义 AI/脚本/网页命令、剪贴板历史与 iCloud 设置同步
+- 任意文本框内 @ 命令触发 AI：润色、翻译、回复、提问
+- @agent 将任务交给 Claude Code，结果回填消息框
+- 完整拼音输入法：拼音/双拼/注音/五笔/速成及多语言
+- 自动补全：算式、单位与时区换算，Tab 上屏
 
 ## 适用场景
 
-- 写邮件或文档时随时润色、翻译选中文本
-- 在任何输入框直接向 AI 提问并继续对话
-- 用拼音输入中文的同时使用 AI 命令
-- 把一句话移交给 Claude Code 处理编码任务
+- 在 Slack 等任意输入框里让 AI 润色或翻译要发的文字
+- 把任务交给 Claude Code 后继续工作，回来取结果
+- 在一个输入法里同时完成中文拼音输入与英文 AI 辅助
 
 ## 场景标签
 
@@ -38,9 +37,9 @@
 
 ## 证据(README 行号)
 
-> L40: A macOS input method with AI commands in every text field. Start a sentence with `@` and press ⏎ when done:
-> L44: and the list says what can be done with it, the likeliest first (One @). Without `@`, your keys go to the app as us
-> L84: |AI commands|A name and a prompt, preset or your own, run in one conversation you can go on with.|
+> L9: A macOS input method with AI in every text field.
+> L26: - **Type `@` to get things done**: ask a question, open an app or hand a task to Claude Code. No commands to learn:
+> L27: - **Chinese and English in one line**: Chinese in Pinyin, Shuangpin, Zhuyin, Wubi or Quick; English, French, Korean
 
 ## 星数曲线
 
@@ -56,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-25 · 置信度 high · 依据 README sha `328acc92d811` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-30 · 置信度 high · 依据 README sha `1abc2c45e551` · [字段定义](../../DATASET.md)*

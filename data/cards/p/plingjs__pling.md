@@ -2,9 +2,9 @@
 
 ⭐ 122 · TypeScript · Apache-2.0 · 推送 2026-12-29 · [GitHub](https://github.com/plingjs/pling) · [官网](https://plingjs.dev) · 组织维护 · 中文 README
 
-**为现有 Web 应用接入可调用页面操作的 AI 助手框架**
+**给现有 Web 应用声明式接入 AI 助手的框架**
 
-面向已有 Web 应用的前端框架库：开发者声明希望助手使用的页面动作、记录与状态，助手通过应用自身控件与业务逻辑执行操作，校验、授权与最终结果仍由应用掌控。按框架分包提供 Vue 3/React/Vue 2.7/Vanilla(jQuery) 适配器与助手 UI，核心包含 agent 循环、上下文组装、确认机制、Agent Surface 发现/调用协议、WebSocket 会话传输，以及 Node 端模型网关负责密钥、鉴权、限额与审计。当前为 0.1.0-alpha 预览版，API 可能变动。
+Pling 通过声明式方式向既有 Web 应用添加 AI 助手：开发者声明动作、记录与状态，助手调用应用自身的控件与业务逻辑，应用保留校验、授权与最终结果控制。包体系拆分为核心注册/策略/执行、Agent 循环、Agent Surface（describe/invoke）、网关（MCP、会话、审计）、跨设备任务连续性及 Vue 3/Vue 2.7/React/vanilla 适配器。模型密钥要求保存在服务端网关。当前为 0.1.0-alpha 预览版，API 可能变动。不是通用浏览器自动化 agent，也不替代后端授权。
 
 ## 筛选速览
 
@@ -20,20 +20,20 @@
 
 ## 能力要点
 
-- 支持 Vue 3/React/Vue 2.7/原生 JS 与 jQuery 的适配器接入
-- Agent Surface 供外部 agent 发现并调用应用暴露的能力
-- 模型网关管理密钥、鉴权、限额与审计，密钥保留在服务端
-- 应用自行决定哪些动作需要确认，支持交接与委托配置
+- 声明动作/记录/状态，助手复用页面既有处理逻辑与确认门
+- 多前端适配器：Vue 3、Vue 2.7、React、vanilla/jQuery
+- Node 模型网关管理密钥、认证、限额与审计
+- Agent Surface 支持外部 agent 发现与调用已授权能力
 
 ## 适用场景
 
-- 给现有 Vue/React 应用加一个能操作页面的 AI 助手
-- 让外部授权 agent 通过标准协议调用应用内的选定功能
-- 在需要人工确认与审计的场景中受控地执行 AI 任务
+- 为已有 Vue/React 应用添加页内 AI 助手
+- 让外部 agent 按授权范围调用应用能力
+- 密钥不出服务端的前提下托管助手对话
 
 ## 场景标签
 
-`Agent 框架` `模型网关` · 领域:Agent 开发
+`Agent 框架` · 领域:Agent 开发
 
 ## 证据(README 行号)
 
@@ -55,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-27 · 置信度 high · 依据 README sha `4ed6ba4c271c` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-30 · 置信度 high · 依据 README sha `7ba1fcc01937` · [字段定义](../../DATASET.md)*

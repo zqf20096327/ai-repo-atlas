@@ -1,10 +1,10 @@
 # AI4ROS/llama_ros
 
-⭐ 269 · C++ · MIT · 推送 2026-12-29 · [GitHub](https://github.com/AI4ROS/llama_ros) · [官网](https://ai4ros.github.io/llama_ros/) · 个人维护
+⭐ 269 · C++ · MIT · 推送 2026-12-29 · [GitHub](https://github.com/AI4ROS/llama_ros) · [官网](https://ai4ros.github.io/llama_ros/) · 组织维护
 
-**在 ROS 2 中运行 llama.cpp GGUF 模型的软件包集**
+**在 ROS 2 中集成 llama.cpp 以运行 GGUF 模型**
 
-一组 ROS 2 软件包，将 llama.cpp 集成到 ROS 2 项目中，支持运行 GGUF 格式的 LLM、VLM、音频语言、嵌入与重排序模型。提供 OpenAI 兼容的 chat completions 接口（含工具调用、推理与流式输出），支持投机解码、GBNF 语法与实时 LoRA 切换。覆盖 Humble 至 Lyrical 五个 ROS 2 发行版，提供原生安装与 Docker 镜像，构建时可选择 CUDA/Metal/CPU 后端。附带 llama_cli 命令行工具与 LangChain 集成示例。
+提供一组 ROS 2 软件包，将 llama.cpp 接入 ROS 2 项目，支持运行 GGUF 格式的 LLM、VLM、音频语言、嵌入与重排序模型。提供 OpenAI 兼容的 chat completions 接口，包含工具调用、推理与流式输出，并支持投机解码、GBNF 语法和运行时修改 LoRA。支持 Humble 到 Lyrical 多个 ROS 2 发行版，可从源码构建或使用 Docker，构建时可选择 CUDA、Metal 或 CPU 后端。
 
 ## 筛选速览
 
@@ -20,20 +20,21 @@
 
 ## 能力要点
 
-- 运行 GGUF 的 LLM/VLM/音频/嵌入/重排序模型
-- OpenAI 兼容接口：工具调用、reasoning、流式
-- 支持 CUDA/Metal/CPU 构建与 Docker 镜像
-- GBNF 语法与运行时 LoRA 修改
+- 以 ROS 2 包形式运行 GGUF 格式的 LLM/VLM/音频/嵌入/重排序模型
+- 提供 OpenAI 兼容的 chat completions 接口，支持工具调用、推理与流式输出
+- 支持 GBNF 语法与运行时修改 LoRA
+- 覆盖 Humble/Iron/Jazzy/Kilted/Lyrical 五个 ROS 2 发行版
 
 ## 适用场景
 
-- 在 ROS 2 机器人项目中本地运行 GGUF 大模型
-- 为机器人对话系统提供 LLM 推理服务
-- 在机器人端做嵌入与重排序检索
+- 在 ROS 2 机器人项目中本地运行 GGUF 大语言模型
+- 通过 ROS 2 接口进行文本生成、嵌入与重排序
+- 构建基于 whisper_ros 与 llama_ros 的语音聊天机器人
+- 用 LangChain 在 ROS 2 中做 RAG 与 agent 示例
 
 ## 场景标签
 
-`推理引擎` · 领域:训练与推理
+`推理引擎` `多模态` · 领域:感知与多模态
 
 ## 证据(README 行号)
 
@@ -54,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-16 · 置信度 high · 依据 README sha `303fac94f334` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-30 · 置信度 high · 依据 README sha `41d7301d1874` · [字段定义](../../DATASET.md)*

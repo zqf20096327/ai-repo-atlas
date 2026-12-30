@@ -2,9 +2,9 @@
 
 ⭐ 124 · Python · Apache-2.0 · 推送 2026-12-28 · [GitHub](https://github.com/calebevans/mulder) · 个人维护
 
-**本地 DFIR 调查 agent 与 MCP 服务器，分析磁盘镜像与内存转储**
+**本地 DFIR 调查 agent 与 MCP 服务器：分析磁盘镜像、内存、流量与日志**
 
-面向数字取证与事件响应的 MCP 服务器与自主调查 agent：检查磁盘镜像、内存转储、网络抓包与事件日志，工具在本地运行，包含证据目录编目、Windows 登录与进程活动关联、pcap DNS 提取；每个案件使用可搜索的 SQLite 数据库与工具调用审计日志。通过 Docker 镜像（Linux AMD64/ARM64）或 uvx/pipx 原生安装运行；agent 版本需配置模型提供商，部分提取器需额外二进制与约 2.2 GB 规则数据。
+mulder 提供 MCP 服务器与自主调查 agent 两种形态，用于检验磁盘镜像、内存转储、数据包捕获与事件日志：可编目证据目录、关联 Windows 登录与进程活动、从流量中提取 DNS 查询；每个案件配备可搜索的 SQLite 数据库与工具调用审计日志。工具本地运行，证据目录以只读方式挂载。agent 生成 Markdown/HTML 报告并要求结论引用已记录的工具调用；可导出 IOC 与 ATT&CK Navigator 层。原生安装约需 2.2 GB 规则与工具下载。
 
 ## 筛选速览
 
@@ -20,16 +20,16 @@
 
 ## 能力要点
 
-- MCP server 模式经 stdio 提供取证工具，无需模型凭据
-- 自主调查 agent 输出 Markdown/HTML 报告、SQLite 数据库与 JSONL 审计日志
-- 可导出 IOC 与 ATT&CK Navigator 层
-- 附 NIST CFReDS 案例的多模型基准测试记录
+- MCP server 形态经 Docker 或 uvx/Python 3.11+ 运行
+- 自主 agent 分阶段调查并要求发现引用工具调用记录
+- 案件数据持久化为 SQLite 数据库与 JSONL 审计日志
+- 提供 NIST CFReDS 数据集上的调查基准结果
 
 ## 适用场景
 
-- 对磁盘镜像与内存转储开展本地数字取证调查
-- 从数据泄露事件中提取 IOC 并生成 ATT&CK 层
-- 在 SIFT/Debian/Ubuntu 工作站上自动化证据编目与事件关联
+- 对磁盘镜像与内存转储做本地数字取证检验
+- 事件响应中关联登录与进程活动、提取 DNS 查询
+- 生成引用工具调用记录的调查报告并导出 IOC
 
 ## 场景标签
 
@@ -54,4 +54,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-18 · 置信度 high · 依据 README sha `2e22ac189a3c` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-30 · 置信度 high · 依据 README sha `80477667d736` · [字段定义](../../DATASET.md)*

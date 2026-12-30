@@ -2,9 +2,9 @@
 
 ⭐ 322 · Python · MIT · 推送 2026-12-29 · [GitHub](https://github.com/kLOsk/adloop) · [官网](https://getadloop.com) · 个人维护
 
-**Google Ads 的 MCP 服务器：让 AI 管理/查询广告，改动需人工批准**
+**Google Ads 的 MCP 服务器：让 AI 管理广告，变更需人工批准**
 
-开源的 Google Ads MCP 服务器，可从 Claude、ChatGPT、Cursor 等 AI 客户端操作 Google Ads、Microsoft Advertising、Reddit Ads 并报告 LinkedIn Ads 数据，另接入 GA4、Search Console、Tag Manager。提供诊断、读取类工具（账户、广告/关键词/搜索词、PMax、受众、品牌列表等）。安全机制：每项改动先以预览呈现、默认试运行，需用户点击批准卡才生效，新广告与系列默认暂停创建。支持云托管版（免费档）与自托管（pip 安装，需自建 Google Cloud 项目），MIT 许可。
+开源的 Google Ads MCP 服务器，支持从 Claude、ChatGPT、Cursor 或 Claude Code 读取和操作 Google Ads、Microsoft Advertising、Reddit Ads，并报告 LinkedIn Ads、GA4、Search Console、Tag Manager 等数据。核心机制是安全模型：每次变更先预览、默认测试运行、需用户点击批准卡才生效，新广告和campaign默认暂停，预算有上限且所有操作记录日志。提供云托管版（免费计划）与自托管版（pip 安装、需自有 Google Cloud 项目），MIT 许可。
 
 ## 筛选速览
 
@@ -13,24 +13,24 @@
 | AI 角色 | `ai-ecosystem` | LLM/agent 周边工具 |
 | 许可风险 | `permissive` | MIT |
 | 部署形态 | `library` | 以包/库形式分发 |
-| 模型依赖 | — | README 未给出锁定关系 |
+| 模型依赖 | locked-api |  |
 | 硬件要求 | — | 无带数字的原话,不猜 |
 | 安装摩擦 | `low` | 无编译、无系统依赖或容器化 |
 | 成熟度 | — | 结构信号不足 |
 
 ## 能力要点
 
-- 每个改动先预览、默认试运行，需用户点击批准卡才应用到账户
-- 将广告点击、GA4 会话与代码库中的转化事件交叉关联，区分 GDPR 同意缺口与追踪故障
-- 覆盖诊断、GA4、Ads 读取等数十个 MCP 工具，含 PMax、受众、品牌列表
-- 提供 AdLoop Cloud 托管版与自托管两种运行方式，MIT 许可
+- 所有变更先预览、默认测试运行、经批准卡确认后生效
+- 跨引用 Ads 点击、GA4 会话与代码库事件，区分 GDPR 同意缺口与跟踪故障
+- 提供数十个 GA4 读取工具与 Google Ads 读取工具（搜索词、否定关键词、PMax、Shopping 等）
+- 云托管版与自托管版运行相同工具与安全模型
 
 ## 适用场景
 
-- 在 IDE 对话中读取搜索词报告并添加否定关键词以减少无效花费
-- 诊断转化率下降的原因（GDPR 同意、追踪损坏或落地页问题）
-- 通过自然语言起草响应式搜索广告、创建系列与关键词
-- 交叉审计代码库事件、GTM 容器与 GA4 实际收到的事件是否一致
+- 在 IDE 对话中找出浪费的广告支出并添加否定关键词
+- 诊断转化率下降是 GDPR 同意、跟踪损坏还是落地页问题
+- 用自然语言起草响应式搜索广告并创建默认暂停的 campaign
+- 三方审计：对照代码库事件、GTM 容器与 GA4 实际接收的事件
 
 ## 场景标签
 
@@ -39,8 +39,7 @@
 ## 证据(README 行号)
 
 > L3: **The free, open-source Google Ads MCP server. Let your AI run your ads; you approve every change.**
-> L14: kLOsk/adloop MCP server
-> L43: |**Works with**|claude.ai, ChatGPT, Claude Code, Cursor, Gemini|Claude Code, Cursor, Claude Desktop, any local MCP 
+> L25: **Nothing changes without you.** Every change is a preview first, a test run by default, then your approval; in Cla
 
 ## 星数曲线
 
@@ -56,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-26 · 置信度 mid · 依据 README sha `0c30386b281e` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-30 · 置信度 high · 依据 README sha `822bcd4d265a` · [字段定义](../../DATASET.md)*

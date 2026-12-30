@@ -2,9 +2,9 @@
 
 ⭐ 187 · JavaScript · MIT · 推送 2026-12-29 · [GitHub](https://github.com/meshy-dev/meshy-3d-agent) · 组织维护 · 中文 README
 
-**让 AI agent 调用 Meshy 平台生成 3D 资产与准备打印的技能包**
+**驱动 Meshy 平台做 3D 生成与打印准备的 agent 技能包**
 
-为 Claude Code、Codex、Cursor、OpenClaw 等 agent 主机提供两个 SKILL.md 技能：meshy-3d-generation（文/图/2D/动作生成 3D、纹理、重网格、UV、绑骨动画）与 meshy-3d-printing（白模、多色 3MF、分析修复、切片器对接）。技能本身只是指令与参考、无内置脚本，通过驱动 Meshy CLI（npm 安装的原生二进制）调用 Meshy v2 API；会话中若列出 Meshy 托管 MCP 服务器工具则优先使用。CLI 需付费 Meshy 计划（Pro 及以上），生成消耗 Meshy 积分；本地打印处理不需账号。
+为 Claude Code、Cursor、Codex 等 agent 主机提供的 SKILL.md 指令与参考文档（当前版本 1.2.1），仅含说明文本、不含运行时脚本，驱动 Meshy CLI 1.x（npm 安装的原生二进制）与 Meshy v2 API 完成 3D 资产生成与 3D 打印准备。两个技能分别覆盖文/图转 3D、纹理、重网格、UV、绑骨骼动画，以及白模、多色 3MF、模型修复、切片等。支持 Meshy 托管 MCP 工具与 CLI 的自动分工；CLI 需付费 Meshy 计划（Pro 及以上）且生成消耗 credits，本地打印处理无需登录。
 
 ## 筛选速览
 
@@ -20,26 +20,25 @@
 
 ## 能力要点
 
-- 两个技能覆盖 3D 资产生成与 3D 打印准备两条工作流
-- 驱动 meshy-cli 原生二进制并可选搭配 Meshy 托管 MCP 服务器
-- 浏览器 OAuth 登录，凭证由 CLI 加密存储，技能不读取/打印令牌
-- 支持中国站点（api.meshy.cn）与 --region cn 登录
+- 两个 SKILL.md 技能：meshy-3d-generation（生成/纹理/UV/绑定）与 meshy-3d-printing（3MF/修复/切片）
+- 按会话可用工具自动在 Meshy 托管 MCP 工具与本地 CLI 间分工
+- 浏览器 OAuth 登录，凭据由 CLI 加密存储，技能不读取/打印 token
+- 以 Claude 插件与 Cursor 插件两种形式分发，Cursor 插件附带模型预览规则
 
 ## 适用场景
 
-- 让 agent 把照片转成带纹理的 GLB/FBX 模型文件
-- 在 agent 会话中完成缩放、LOD、格式转换等模型处理
-- 准备 3D 打印：重缩放 OBJ、生成多色 3MF、对接切片器
+- 用一句话把照片转成带纹理的 GLB 并保存到指定路径
+- 为 3D 打印准备多色 3MF 并送入切片器
+- 对生成模型做重网格、LOD 减面或格式转换
 
 ## 场景标签
 
- · 领域:3D 内容生成/agent 技能
+ · 领域:3D 内容生成/创作工具
 
 ## 证据(README 行号)
 
 > L3: Meshy skills for creating digital assets and preparing 3D prints. The skills drive
-> L78: |meshy-3d-generation|Text/image/2D/motion, textures, remesh, conversion, sizing, UV, rigging and animation|
-> L104: Meshy's hosted MCP server gives an agent Meshy's tools with nothing to install: generating,
+> L8: CLI; see Hosted tools. They are instructions and references only — no bundled
 
 ## 星数曲线
 
@@ -55,4 +54,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-23 · 置信度 high · 依据 README sha `619f324ec75f` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-30 · 置信度 mid · 依据 README sha `7b1a321f5e64` · [字段定义](../../DATASET.md)*

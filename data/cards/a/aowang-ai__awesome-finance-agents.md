@@ -1,10 +1,10 @@
 # aowang-ai/awesome-finance-agents
 
-⭐ 105 · JavaScript · CC0-1.0 · 推送 2026-12-29 · [GitHub](https://github.com/aowang-ai/awesome-finance-agents) · [官网](https://finance-agents.dev) · 个人维护 · 中文 README
+⭐ 105 · JavaScript · CC0-1.0 · 推送 2026-12-29 · [GitHub](https://github.com/aowang-ai/awesome-finance-agents) · [官网](https://finance-agents.dev) · 组织维护 · 中文 README
 
-**按金融职能组织的开源金融 AI Agent 双语清单**
+**开源金融 LLM agent 策展清单：按职能分类的入门目录**
 
-面向金融场景的 LLM Agent 策展清单，按投资研究、交易、量化、会计、风控合规、个人理财、评测与回测等 10 个章节组织条目，每章说明解决的问题、推荐项目与避坑提示。条目标注地区数据源（含中国 A 股项目）与模拟/实盘/模拟盘状态。提供使用路径建议（如构建研究 Agent 按 1→2→9 章阅读），每日维护审核新提交，每周检查存量链接，CI 运行 awesome-lint。定位为精选清单而非全量目录，声明非投资建议。
+双语（英文/简体中文）维护的开源金融 agent 清单，按金融职能组织为 10 章：数据与工具、投资研究、多 agent 决策、交易与组合、量化自动化、会计、风险合规、个人理财、评测、回测。每章说明要解决的问题、推荐的开源项目与一个陷阱提示，并按 (sim)/(live)/(paper) 与地区标记（如 🇨🇳 A股、🇹🇷、🇰🇷）标注条目属性。声明每日审核新提交、每周检查链接，CI 运行 awesome-lint 与周链接检查；自称是精选短清单而非全量目录，并声明非投资建议。
 
 ## 筛选速览
 
@@ -20,17 +20,16 @@
 
 ## 能力要点
 
-- 按 10 个金融职能章节组织条目，附核心问题与避坑提示
-- 双语（English | 简体中文）呈现，标记中国 A 股及多地区数据源项目
-- 收录大量 MCP 服务器条目，覆盖市场数据、SEC 文件、新闻等
-- 每日审核新提交、每周检查链接维护状态，CI 运行 awesome-lint
+- 按 10 个金融职能章节组织开源项目条目
+- 双语呈现（English | 简体中文）并标记中国 A 股等地区项目
+- 每日收录审核、每周链接与维护状态检查机制
+- 提供按使用目标（研究/交易/合规）的阅读路径
 
 ## 适用场景
 
-- 为金融研究 Agent 找可用的数据源和工具项目
-- 构建交易或量化 Agent 时按章节路径选型参考
-- 了解风控合规、会计等场景下有哪些开源 Agent 项目
-- 面试或设计评审时用各章避坑提示做失败模式清单
+- 我想构建金融研究 agent，按章节找开源项目入门
+- 挑选 MCP 数据源接入金融分析工作流
+- 面试或设计评审时用各章陷阱提示做失败模式清单
 
 ## 场景标签
 
@@ -39,7 +38,8 @@
 ## 证据(README 行号)
 
 > L3: > Open-source LLM agents for finance, organized by job: research, trading, operations, risk & compliance, personal f
-> L9: Each chapter answers: what problem it solves, which open-source projects to study, and one pitfall tip. Star counts 
+> L7: This list is organized by **financial function**. Trading is one chapter; for a deeper trading-only catalog, see LLM
+> L11: **Daily maintenance.** We review new submissions and look for finance-agent projects worth listing every day; proje
 
 ## 星数曲线
 
@@ -55,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-28 · 置信度 high · 依据 README sha `b8791a28d492` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-30 · 置信度 high · 依据 README sha `3e19ee5ca869` · [字段定义](../../DATASET.md)*

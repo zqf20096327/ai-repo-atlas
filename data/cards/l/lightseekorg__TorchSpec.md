@@ -2,9 +2,9 @@
 
 ⭐ 289 · Python · MIT · 推送 2026-12-29 · [GitHub](https://github.com/lightseekorg/TorchSpec) · [官网](https://pytorch.org/blog/torchspec-speculative-decoding-training-at-scale/) · 组织维护
 
-**为 LLM 训练投机解码草稿模型的开源框架**
+**训练推测解码草稿模型的 PyTorch 原生训练框架**
 
-TorchSpec 是一个 torch-native 的投机解码训练框架，采用推理与训练解耦的架构：推理引擎生成目标模型隐状态，经 Mooncake 存储流式传输给分布式训练 worker，两侧可独立扩缩。支持 EAGLE3、DFlash、DSpark 等草稿模型训练，推理后端一级支持 vLLM 与 TensorRT-LLM，SGLang 与 HuggingFace Transformers 为社区支持。提供断点续训、HF checkpoint 转换、词表剪枝与 W&B 日志等功能，源码安装需 Rust 工具链构建内置 Rust tokenizer。
+面向生产工作负载的 torch 原生推测解码草稿模型训练框架：将推理与训练完全解耦，推理引擎组通过 Mooncake store 直接向分布式训练 worker 流式传输隐状态，两侧可独立扩展。支持 EAGLE3、DFlash、DSpark 等草稿训练模式，提供离线回放训练、断点恢复/续训、FSDP 到 HF 格式转换与词表剪枝、验收长度基准测试等工具。提供多个已发布的草稿模型权重，采用 conda 脚本安装并支持多种推理后端。
 
 ## 筛选速览
 
@@ -20,25 +20,27 @@ TorchSpec 是一个 torch-native 的投机解码训练框架，采用推理与�
 
 ## 能力要点
 
-- 推理-训练解耦，经 Mooncake 流式传输隐状态，两侧独立扩缩
-- vLLM/TensorRT-LLM 一级推理后端支持，SGLang 与 HF 为社区支持
-- 支持 EAGLE3/DFlash/DSpark 草稿模型训练与离线回放训练模式
-- FSDP checkpoint 转 HF 格式与词表剪枝（d2t/t2d 映射）工具
+- 推理/训练解耦架构，经 Mooncake store 流式传输隐状态
+- 多推理后端：vLLM、TokenSpeed、TensorRT-LLM、SGLang、HF Transformers
+- 离线回放训练：开发场景可只用 1 张 GPU
+- FSDP→HF 转换、词表剪枝（d2t/t2d 映射）与验收基准工具
 
 ## 适用场景
 
-- 为自有推理平台训练 EAGLE3 等投机解码草稿模型
-- 利用推理引擎隐状态在独立训练集群上训练 draft model
-- 将训练好的草稿模型转成 HF 格式并做词表剪枝部署
+- 为大模型推理平台训练 EAGLE3/DSpark 草稿模型以加速推测解码
+- 用离线回放模式在单 GPU 上迭代草稿训练实验
+- 将 FSDP 训练检查点转换为 HuggingFace 格式发布
+- 对比不同草稿检查点的验收长度指标
 
 ## 场景标签
 
-`模型训练` `微调` · 领域:训练与推理
+`模型训练` `模型评测` · 领域:评测与运维
 
 ## 证据(README 行号)
 
-> L3: TorchSpec is a torch-native speculative decoding training framework. We introduce a disaggregated way of training sp
-> L62: |vLLM|First-class|Available|
+> L15: TorchSpec is a torch-native speculative decoding training framework. Our mission is to make draft model training fa
+> L17: We introduce a disaggregated way of training speculative decoding draft models where inference and training are ful
+> L78: |vLLM|First-class|Available|
 
 ## 星数曲线
 
@@ -54,4 +56,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-28 · 置信度 mid · 依据 README sha `e33988dd9e51` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-30 · 置信度 mid · 依据 README sha `834196215554` · [字段定义](../../DATASET.md)*

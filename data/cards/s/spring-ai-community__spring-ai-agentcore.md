@@ -2,9 +2,9 @@
 
 ⭐ 74 · Java · Apache-2.0 · 推送 2026-12-29 · [GitHub](https://github.com/spring-ai-community/spring-ai-agentcore) · 组织维护
 
-**为 Spring 开发者接入 Amazon Bedrock AgentCore 的集成库**
+**把 Amazon Bedrock AgentCore 接入 Spring AI 的集成库**
 
-面向 Spring 生态的开源 SDK，通过注解、自动配置与 advisor 组合模式把 Amazon Bedrock AgentCore 能力引入 Spring AI。模块覆盖 Runtime 端点与 SSE 流式、身份凭证（workload token/API key/OAuth 2.0）、x402 支付工具封装、短期与长期记忆、Playwright 浏览器、代码解释器、TTL 工件存储与 BOM 版本对齐。支持部署到托管 AgentCore Runtime（ARM64 容器推 ECR）或 EKS/ECS/EC2 独立运行。要求 Java 17+ 与 Spring Boot 4.x，通过 Maven Central 分发。
+以 Spring 生态惯用模式（注解、自动配置、advisor）将 Amazon Bedrock AgentCore 能力引入 Spring AI 的开源库。模块覆盖运行时端点与 SSE 流式、身份凭据（workload token/API key/OAuth2）、x402 支付工具封装、短期与长期记忆、Playwright 浏览器、代码解释器、Web 搜索与文件存储。要求 Java 17+、Spring Boot 4.x 与 AWS 账户；支持部署到托管 AgentCore Runtime（ARM64 容器推 ECR）或独立运行于 EKS/ECS/EC2/本地。
 
 ## 筛选速览
 
@@ -20,17 +20,16 @@
 
 ## 能力要点
 
-- 模块化设计：Runtime/Identity/Payments/Memory/Browser/Code Interpreter 等独立模块加 BOM
-- 自动配置 /invocations 与 /ping 端点，支持 SSE 流式与健康检查
-- 短期与长期记忆模块（语义、偏好、摘要、情景记忆）
-- 托管 AgentCore Runtime 与独立部署两种模式，含 Terraform 基础设施示例
+- 自动配置 /invocations 与 /ping 端点，SSE 流式、健康检查与限流
+- 记忆模块含短期会话历史与长期语义/偏好/摘要/情景记忆
+- 浏览器（Playwright）、代码解释器、Web 搜索、x402 支付等工具模块
+- 两种部署模式：托管 AgentCore Runtime 或任意环境独立运行
 
 ## 适用场景
 
-- 在 Spring Boot 服务中构建带流式输出与会话记忆的 Agent
-- 为付费 API 接入 x402 支付工具封装
-- 将 Agent 以 ARM64 容器部署到 AWS 托管 Runtime
-- 在应用中加入浏览器操作与 Python/JS 代码执行能力
+- 在 Spring Boot 服务中以注解方式构建并部署 agent 到 AgentCore Runtime
+- 为 agent 添加会话记忆与按用户隔离的凭据管理
+- 给 agent 接入浏览、联网搜索与代码执行工具
 
 ## 场景标签
 
@@ -40,6 +39,7 @@
 
 > L7: An open-source library that brings Amazon Bedrock AgentCore capabilities into Spring AI through familiar patterns: a
 > L13: |Runtime Starter|Auto-configures `/invocations` and `/ping` endpoints, SSE streaming, health checks, rate limiting|
+> L53: The SDK supports two deployment models:
 
 ## 星数曲线
 
@@ -55,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-17 · 置信度 high · 依据 README sha `40c29d4f1071` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-30 · 置信度 high · 依据 README sha `9246d2187517` · [字段定义](../../DATASET.md)*

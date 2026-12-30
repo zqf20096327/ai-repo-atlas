@@ -2,9 +2,9 @@
 
 ⭐ 185 · Python · Apache-2.0 · 推送 2026-12-28 · [GitHub](https://github.com/invana/invana) · [官网](https://invana.io/invana/) · 组织维护
 
-**面向人与 AI Agent 的本体治理知识图谱平台**
+**人与 AI agent 共用的本体治理型知识图谱操作系统**
 
-在单一受治理的知识图谱上做决策智能：连接多种数据源建模，并让人与 Agent 在统一策略下工作。核心机制包括按字段 Hidden/Masked/Readable 的 Agent 访问策略、对每个 LLM/MCP 目的地的用量上限、每次调用记录与拒绝说明、签名证据包与审批流程；支持 Neo4j 等 5 种图数据库及 Cypher/Gremlin 双查询语言编译，提供本体编辑器（LinkML/OWL/SHACL/RDF 导入导出）、自然语言生成实时看板与 LLM 可观测性追踪。尚无正式发布版本，需 Docker 从源码运行。
+将多来源数据接入统一知识图谱，提供本体建模编辑器（支持 LinkML/OWL/SHACL/RDF 导入导出与一致性检查）、面向 agent 的字段级访问策略（Hidden/Masked/Readable、用量上限、调用审批与签名的证据包）、自然语言生成实时数据看板，以及 LLM 调用的全链路追踪与用量统计（OpenTelemetry 导出）。通过 Studio Web 界面、REST API、CLI 与 Python SDK 使用。尚无发布版本，需从源码以 Docker Compose 运行。
 
 ## 筛选速览
 
@@ -20,16 +20,16 @@
 
 ## 能力要点
 
-- 按字段与目的地粒度的 Agent 访问策略、用量上限与审批机制
-- 支持 Neo4j/Memgraph/ArcadeDB/JanusGraph/TinkerGraph 五种图数据库
-- 本体编辑器支持 LinkML、OWL、SHACL、RDF 导入导出与一致性修复
-- 每次 LLM 调用与查询可追踪，OpenTelemetry 日志/追踪/指标
+- 每个 agent 字段级访问策略与 LLM 调用前置检查，输出被拒绝原因
+- 支持 Neo4j、Memgraph、ArcadeDB、JanusGraph、TinkerGraph 五种图数据库，查询计划编译为 Cypher 或 Gremlin
+- 助手以提议方式生成最多 12 面板的实时交互看板，每个数字可溯源
+- LLM/工具/查询调用全链路 tracing 与按人/连接/模型的用量统计
 
 ## 适用场景
 
-- 为多个 AI Agent 建立统一的数据访问与安全治理策略
-- 在受治理的知识图谱上做业务智能分析与可视化看板
-- 追踪审计 LLM 调用的用量、拒绝与失败记录
+- 在统一知识图谱上让团队与 AI agent 在同一套治理规则下协作
+- 对 agent 的 LLM 调用做字段脱敏、额度限制与活动审计
+- 用自然语言生成可追溯的实时 BI 看板
 
 ## 场景标签
 
@@ -37,9 +37,9 @@
 
 ## 证据(README 行号)
 
-> L3: **The ontology-governed operating system for humans and AI agents.**
-> L5: Decision intelligence on one governed knowledge graph: connect your sources, model them, and let people and agents
-> L16: - **A cap on every destination** ✅: each LLM provider and MCP server gets at most what its cap allows, and the
+> L9: Decision intelligence on one governed knowledge graph: connect your sources, model them, and let people and agents
+> L16: ### Governed AI access 🟡
+> L58: - **Every LLM call, tool call and query is traced**
 
 ## 星数曲线
 
@@ -55,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-17 · 置信度 high · 依据 README sha `30ec95034140` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-30 · 置信度 high · 依据 README sha `2f039ea82ed1` · [字段定义](../../DATASET.md)*

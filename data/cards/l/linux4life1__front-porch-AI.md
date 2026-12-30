@@ -2,9 +2,9 @@
 
 ⭐ 106 · Dart · AGPL-3.0 · 推送 2026-12-29 · [GitHub](https://github.com/linux4life1/front-porch-AI) · [官网](https://frontporchai.app) · 个人维护
 
-**本地优先的角色聊天与 roleplay 桌面应用，内置 Realism Engine**
+**本地优先的 AI 角色聊天与角色扮演桌面应用**
 
-基于 Flutter 的开源桌面应用，支持 Windows/macOS/Linux，面向角色聊天与 roleplay 用户。核心机制 Porch Life：每条消息由模型判定对好感、信任、心情的影响，故事时钟推进七项需求衰减，每个聊天维护独立 Journal 与长期变化记录，可精确回退。内置本地 RAG 记忆、世界与天气系统、群像场景、聊天转小说导出 EPUB/有声书。默认完全离线，需自行配置 KoboldCpp、oMLX、LM Studio 等后端或远程 API；The Stoop 社区功能需账号且限 18+。
+基于 Flutter 的开源桌面应用（Windows/macOS/Linux），提供角色聊天与角色扮演。核心机制是 Porch Life（Realism Engine）：每条消息影响角色的 bond、trust、mood，带故事时钟、七项需求衰减、每聊天独立的 Journal 与可回滚的 Growth Rings，长程记忆用本地 RAG。内置 KoboldCpp 下载与 GPU 构建选择、本地 TTS（Kokoro/Piper）与语音输入（Whisper）、Image Studio 生图。后端可换 KoboldCpp/oMLX/LM Studio 或远程 API；桌面应用可在局域网向手机分发界面。Stoop 社区中心需账号，其余功能完全离线。
 
 ## 筛选速览
 
@@ -20,27 +20,27 @@
 
 ## 能力要点
 
-- Porch Life：bond/trust/mood 评分、故事时钟、七项需求衰减与可回退的状态变化
-- 应用自动下载并管理 KoboldCpp，按 GPU（NVIDIA/AMD ROCm/Vulkan/Metal/旧 CPU）选择构建
-- 内置本地 TTS（Kokoro/Piper）与 Whisper 按键说话，图像生成对接 A1111/Forge/ComfyUI 等
-- 支持导入 Backyard AI .byaf、SillyTavern、Chub、Risu V2 角色卡
+- Porch Life 状态引擎：bond/trust/mood、故事时钟、七项需求与可回滚的角色成长
+- 本地 RAG 长程记忆、每聊天独立 Journal、群组场景与 Director 模式
+- 自动下载 KoboldCpp 并按 GPU（NVIDIA/ROCm/Vulkan/Metal/CPU）选择构建，加载前估算显存占用
+- 内置语音（Kokoro/Piper/Whisper 按键说话）与图像生成（A1111/Forge/ComfyUI 等）
 
 ## 适用场景
 
-- 在本地离线运行角色扮演聊天，数据留在自己控制的文件夹
-- 经营带状态变化与长期成长的角色故事
-- 把聊天内容整理成小说、EPUB 或配音有声书
-- 从已停运的 Backyard AI 迁移 .byaf 角色档案
+- 本地离线进行 AI 角色聊天与长线角色扮演故事
+- 从 Backyard AI/SillyTavern/Chub 导入既有角色卡与设定
+- 与角色组成编码团队协作完成代码项目（Waifu Coder）
+- 把聊天内容整理成小说并导出 EPUB 或有声书
 
 ## 场景标签
 
-`聊天机器人` `语音合成` `语音识别` `图像生成` · 领域:对话与助手
+`聊天机器人` `图像生成` `语音合成` `语音识别` · 领域:对话与助手
 
 ## 证据(README 行号)
 
 > L11: Front Porch AI is a free, open-source desktop app (Windows, macOS, Linux) for character chat and roleplay. It runs 
-> L68: The app downloads KoboldCpp, picks the right build for your GPU (NVIDIA, AMD ROCm, Vulkan, Metal, or a build for ol
-> L90: - **Chat:** streamed replies; regenerate, swipe, continue, impersonate, edit, fork; photo attach (vision models, or
+> L80: The app downloads KoboldCpp, picks the right build for your GPU (NVIDIA, AMD ROCm, Vulkan, Metal, or a build for ol
+> L105: - **Pictures:** Image Studio drives A1111, Forge, SD.Next, ComfyUI or Draw Things on your machine, or Nano-GPT, Op
 
 ## 星数曲线
 
@@ -56,4 +56,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-09 · 置信度 high · 依据 README sha `f280279acd81` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-30 · 置信度 high · 依据 README sha `eb726de3ffa4` · [字段定义](../../DATASET.md)*

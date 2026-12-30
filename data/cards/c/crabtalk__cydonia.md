@@ -2,15 +2,15 @@
 
 ⭐ 338 · Rust · MIT · 推送 2026-12-29 · [GitHub](https://github.com/crabtalk/cydonia) · [官网](https://cydonia.sh) · 个人维护
 
-**给编码 agent 用的本地原生知识库，存储与 MCP 读写条目**
+**面向编码 agent 的本地原生知识库：条目可被 AI 引用读写**
 
-用 Rust 基于 GPUI 与 Bezel 编写的开源知识库，面向编码 agent。条目（文章、看板、表格、画布、会话、设计稿）存放在项目目录 .cydonia/ 下，带编号引用机制（#12、#12:5-7），Claude Code、Codex 及任意 ACP agent 通过 MCP 读取和写入这些条目。支持安装 ACP registry 中的 agent 或自定义 agent，数据 local-first，MIT 许可。macOS/Linux 用 curl 脚本安装，Windows 有 PowerShell 脚本，也可 cargo install 从源码构建。
+用 Rust 基于 GPUI 与 Bezel 编写的开源知识库，内容以文章、看板、表格、画布、会话与设计稿等条目形式存放在项目目录的 `.cydonia/` 下，条目带编号供人与 agent 引用（如 `#12:5-7`）。Claude Code、Codex 及任意 ACP agent 通过 MCP 对条目进行读写；支持从 ACP 注册表安装 agent 或接入自己的 agent。提供 shell 脚本、Windows PowerShell 脚本与 cargo 源码安装途径，许可证为 MIT。
 
 ## 筛选速览
 
 | 维度 | 判定 | 备注 |
 |---|---|---|
-| AI 角色 | `ai-ecosystem` | LLM/agent 周边工具 |
+| AI 角色 | `ai-knowledge` | 知识聚合/清单类 |
 | 许可风险 | `permissive` | MIT |
 | 部署形态 | `library` | 以包/库形式分发 |
 | 模型依赖 | — | README 未给出锁定关系 |
@@ -20,15 +20,16 @@
 
 ## 能力要点
 
-- 条目统一编号，agent 可引用 #12 或 #12:5-7 行范围
-- 六类条目：文章/看板/表格/画布/会话/设计稿，落盘于项目目录
-- 任意 ACP agent 经 MCP 读写，支持从 ACP registry 安装 agent
+- 条目（文章/看板/表格/画布/会话/设计稿）存于项目目录，带可引用编号
+- Claude Code、Codex 及任意 ACP agent 通过 MCP 读写条目
+- 可从 ACP 注册表安装 agent 或使用自定义 agent
+- 提供 macOS/Linux、Windows 安装脚本及 cargo 源码构建
 
 ## 适用场景
 
-- 让 Claude Code/Codex 等 agent 读写项目内结构化知识文档
-- 团队以看板、表格形式把任务交给 agent 分批处理
-- 在本地保存与项目同源的设计稿和画布供 agent 引用
+- 为编码 agent 维护随项目目录存放的知识文档
+- 让多个 agent 通过 MCP 读写同一份项目条目
+- 以看板卡片方式向 agent 分派任务
 
 ## 场景标签
 
@@ -54,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-11-30 · 置信度 high · 依据 README sha `fe0648054572` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-30 · 置信度 high · 依据 README sha `fe077d78a9b6` · [字段定义](../../DATASET.md)*

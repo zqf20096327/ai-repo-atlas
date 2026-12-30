@@ -2,9 +2,9 @@
 
 ⭐ 579 · Python · AGPL-3.0 · 推送 2026-12-29 · [GitHub](https://github.com/Oathbreaker-AI/oathburn) · [官网](https://oathbreaker.ai) · 组织维护
 
-**免训练去除 LLM 拒绝行为的自动消融工具**
+**自动去除开源权重 LLM 拒答行为的无训练修改工具**
 
-Oathburn 是 Heretic 的维护分支，自动对开放权重 LLM 做消融（abliteration）以移除拒绝与审查行为，无需重新训练；还支持通过配置或自写 scorer 插件调整其他行为（减少冗词、谄媚、缩短回答等）。工作流程为 ARA 或 directional ablation 修改器加 Optuna TPE 优化器，默认 100 次试验搜索最小化修改。支持多数稠密、多模态、MoE 与混合架构，提供可复现模型清单与模型卡生成。安装需 Python 3.10+ 与 PyTorch 2.6+，本地运行需要 GPU，无 GPU 可用维护方的托管 API。
+对本地可运行的语言模型做自动化的拒绝行为抑制与行为调整：以 ARA/abliteration 两种修改器配合 Optuna TPE 优化器，搜索在最小改动下移除目标行为的参数，默认 100 次试验，输出可保存/上传/评测的模型。内置减 slop、减谄媚、缩短回答等配置与可自写的 scorer 插件。需要 Python 3.11+ 与 PyTorch 2.6+，大规模模型需 GPU，或改用官方按 token 计费的托管 API。
 
 ## 筛选速览
 
@@ -13,34 +13,34 @@ Oathburn 是 Heretic 的维护分支，自动对开放权重 LLM 做消融（abl
 | AI 角色 | `ai-ecosystem` | LLM/agent 周边工具 |
 | 许可风险 | `viral` | AGPL-3.0 |
 | 部署形态 | `library` | 以包/库形式分发 |
-| 模型依赖 | — | README 未给出锁定关系 |
+| 模型依赖 | local-ok | 支持本地模型 |
 | 硬件要求 | — | 无带数字的原话,不猜 |
 | 安装摩擦 | `low` | 无编译、无系统依赖或容器化 |
 | 成熟度 | — | 结构信号不足 |
 
 ## 能力要点
 
-- 免训练自动去除模型拒绝行为，默认 100 次试验的优化搜索
-- scorer 插件机制可自定义优化目标（拒绝率、KL 散度等）
-- 支持可复现模型：9 KB 清单可在匹配环境中字节级重建
-- 兼容 Heretic 2.x 的配置文件、环境变量与插件
+- 无需训练即可移除模型拒答/审查行为
+- scorer 插件机制可自定优化目标（拒答率+KL 散度默认）
+- 兼容 Heretic 的配置文件、插件与可复现模型
+- 支持 dense/多模态/MoE/混合架构与 bnb_4bit 量化
 
 ## 适用场景
 
-- 在自己硬件上对开源模型做消融处理生成 abliterated 版本
-- 将 Heretic 的既有配置与可复现模型迁移到维护分支
-- 通过 scorer 插件定制模型的冗词、谄媚、回答长度等行为
-- 无本地 GPU 时通过托管 API 调用已消融模型
+- 把本地开源模型改造成不拒答的 abliterated 版本
+- 对模型行为做定向调整（减 slop/谄媚/缩短回答）
+- 无 GPU 时通过 API 调用现成的 abliterated 模型
+- 租用 GPU 按任务价格跑一次模型修改
 
 ## 场景标签
 
- · 领域:LLM 基础设施/模型后处理
+ · 领域:LLM 工具/模型后训练修改
 
 ## 证据(README 行号)
 
 > L12: ### Automatic abliteration and refusal removal for language models
-> L219: ## How Oathburn works
-> L224: `modifier.py`) with a TPE-based optimizer powered
+> L18: Oathburn is a maintained fork of Heretic,
+> L123: Oathburn is free and runs on your own hardware, but a run needs a capable GPU,
 
 ## 星数曲线
 
@@ -56,4 +56,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-26 · 置信度 high · 依据 README sha `a6cfefa688bc` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-30 · 置信度 high · 依据 README sha `f4ea4636b56f` · [字段定义](../../DATASET.md)*

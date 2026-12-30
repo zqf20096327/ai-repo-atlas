@@ -2,9 +2,9 @@
 
 ⭐ 88 · Python · Apache-2.0 · 推送 2026-12-29 · [GitHub](https://github.com/rodmena-limited/stabilize) · [官网](https://stabilize.readthedocs.io) · 组织维护
 
-**为开发者提供的 Python 持久化 DAG 工作流引擎，内置 agent 工具包**
+**面向 Python 的持久化 DAG 工作流引擎，适合 Agent 系统**
 
-面向 Python 的队列式持久化工作流引擎：以有向图组织 stage，支持并行执行、崩溃后从提交状态恢复、消息去重与事件审计回放；嵌入式运行于 SQLite 或多节点 PostgreSQL，无需独立服务器。内置 agentic 工具包（OpenAI/Ollama 兼容的 LLMClient、ReAct AgentLoopTask、人工审批门、事件流），文档面向 AI coding agent 提供自述参考文件。需要 Python 3.11+，恢复清扫需显式开启，且仅覆盖 24 小时内的工作流（默认）。
+一个以队列与状态机为核心的 Python 工作流执行库：用户把工作描述为 DAG 阶段图，引擎并行执行、每步落库，崩溃后从最后存储的步骤恢复，可选事件溯源用于审计与回放。可嵌入式运行于 SQLite，或以 PostgreSQL 支撑多 worker，无需独立服务器或调度器。README 以构建 agentic 工作流为主线，内置 LLM 工具包（OpenAI 格式客户端、ReAct 循环、人工审批、进度流）与 28/43 控制流模式，要求 Python ≥3.11。
 
 ## 筛选速览
 
@@ -13,33 +13,33 @@
 | AI 角色 | `ai-ecosystem` | LLM/agent 周边工具 |
 | 许可风险 | `permissive` | Apache-2.0 |
 | 部署形态 | `library` | 以包/库形式分发 |
-| 模型依赖 | local-ok | 支持本地模型 |
+| 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |
 | 安装摩擦 | `low` | 无编译、无系统依赖或容器化 |
 | 成熟度 | — | 结构信号不足 |
 
 ## 能力要点
 
-- 单事务提交状态+消息+去重记录，崩溃后精确恢复
-- 实现 van der Aalst 工作流模式子集：N-of-M join、竞争、有界循环、里程碑
-- 内置 agent 工具包：ReAct 工具调用、HITL 审批、进度流式、fan-in reducer
-- 提供 stabilize prompt 生成供 coding agent 使用的 API 参考
+- 每步数据库事务提交，崩溃后从已存储步骤续跑，agent 保留已付费的模型调用
+- 实现 van der Aalst 43 种控制流模式中的 28 种（k-of-n join、竞速、有界循环、互斥等）
+- 内置 agentic 工具包：OpenAI 格式 chat 客户端、AgentLoopTask、持久化审批、进度流
+- 附 stabilize prompt 命令生成面向编码 agent 的完整 API 参考
 
 ## 适用场景
 
-- 构建多 agent 研究流水线（并行、仲裁、人工审批）
-- 长时运行 LLM 任务崩溃后从断点恢复
-- 需要审计与回放的有状态业务流水线
+- 为长时间运行、含昂贵外部调用的 LLM agent 系统提供崩溃恢复
+- 构建带人工审批门与并行研究分支的多 agent 工作流
+- 单进程 SQLite 嵌入式流水线或多 worker PostgreSQL 部署
 
 ## 场景标签
 
-`工作流自动化` `多智能体` · 领域:Agent 开发
+`工作流自动化` · 领域:效率与自动化
 
 ## 证据(README 行号)
 
 > L3: Stabilize is a durable workflow engine for Python. You describe work as a
-> L73: **Agents are first-class.** A small, dependency-light toolkit ships with the
-> L78: **It stays out of your way.** Stabilize is a library. Import it, point it at a
+> L11: It suits **agentic systems** well, because LLM agents run for a long time, make
+> L70: **A toolkit for agents is included.** It has a chat client for any
 
 ## 星数曲线
 
@@ -55,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-11-28 · 置信度 high · 依据 README sha `4b0dc967f8b8` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-30 · 置信度 high · 依据 README sha `e4f92ca07770` · [字段定义](../../DATASET.md)*

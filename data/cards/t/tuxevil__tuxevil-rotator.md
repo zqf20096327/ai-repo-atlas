@@ -2,9 +2,9 @@
 
 ⭐ 89 · TypeScript · MIT · 推送 2026-12-28 · [GitHub](https://github.com/tuxevil/tuxevil-rotator) · 个人维护
 
-**多提供商多账号 AI 代理轮换网关：配额路由与成本审计**
+**为 agent 用户提供多提供商多账号 LLM 代理轮换网关**
 
-以本地单一端点形式提供 OpenAI 兼容网关，任何 agent 客户端均可接入；功能包括多账号负载均衡、按模型配额路由、账号健康评分、Virtual Keys 访问控制与成本审计。最初为 Google Antigravity 的多账号轮换工具，现泛化为跨提供商轮换层（Google Antigravity、Antigravity AGY、Ollama Cloud、OpenAI Codex、OpenCode Zen）。README 明确警告该非官方代理可能触发提供商 ToS 执行，导致账号受限或封禁。面向非开发者提供 agent 安装提示文档。
+本地运行的 OpenAI 兼容网关，将多个免费额度 LLM 提供商聚合为单一端点，提供多账号负载均衡、按模型配额路由、账号健康评分、Virtual Keys 访问控制与成本审计。最初为 Google Antigravity 的多账号轮换工具，现支持 Antigravity、Antigravity AGY、Ollama Cloud、OpenAI Codex、OpenCode Zen 等，按账号凭据接入。非开发者可让 AI agent 按 docs/agent-install-prompt.md 的提示词完成安装。README 明确警告使用该代理可能触发提供商 ToS 风控，账号有被限制或封禁的风险。
 
 ## 筛选速览
 
@@ -20,16 +20,16 @@
 
 ## 能力要点
 
-- 多账号负载均衡与按模型配额路由，单账号亦可使用
+- OpenAI 兼容端点：/v1/chat/completions、/v1/responses、/v1/messages、/v1beta、/v1/images/generations
+- 多账号负载均衡、按模型配额路由与账号健康评分
 - Virtual Keys 访问控制与成本审计
-- 支持 Google Antigravity、Antigravity AGY、Ollama Cloud、OpenAI Codex、OpenCode Zen 等提供商
-- 提供 agent 安装提示文档（docs/agent-install-prompt.md，英文与西班牙文）
+- 提供 agent 安装提示词文件（英文/西语），支持非开发者零手动安装
 
 ## 适用场景
 
-- 为多个 AI agent 客户端提供统一的本地 OpenAI 兼容端点
-- 在多个免费额度账号间轮换以跟踪配额
-- 审计通过网关的请求成本与 token 用量
+- 为 Claude Code、Codex 等 agent 工具聚合多个免费额度账号
+- 按模型配额自动在多账号间轮换请求
+- 在仪表盘上审计成本与各账号配额状态
 
 ## 场景标签
 
@@ -55,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-27 · 置信度 high · 依据 README sha `a4e3a62a1dcd` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-30 · 置信度 high · 依据 README sha `0bd21d4d910b` · [字段定义](../../DATASET.md)*

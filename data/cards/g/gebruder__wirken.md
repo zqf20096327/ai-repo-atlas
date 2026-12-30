@@ -2,9 +2,9 @@
 
 ⭐ 226 · Rust · MIT · 推送 2026-12-29 · [GitHub](https://github.com/gebruder/wirken) · [官网](https://wirken.ai) · 组织维护
 
-**面向企业安全团队的自主 agent 网关：隔离、审计与凭证管控**
+**给企业安全团队管理自治 agent 的网关**
 
-Wirken 定位为自主 agent 的企业网关，介于团队消息渠道与为其工作的 AI agent 之间。核心机制包括：加密凭证金库（令牌与密钥不经手模型与 agent）、哈希链防篡改审计日志并按发送者归因、三层权限模型、默认无网络容器沙箱执行 shell 命令、按 agent 的预算上限，以及代理模式让外部编码 agent 的模型调用与 MCP 工具调用经过同一道闸门。以单个静态 Rust 二进制分发，MIT 许可，支持各渠道独立进程隔离。
+Rust 编写的单静态二进制网关，位于团队消息渠道与 AI agent 之间：每个渠道独立进程隔离，凭证存于加密 vault 且模型不可见，工具调用写入哈希链审计日志，shell 命令默认在无网络容器沙箱执行，三层权限模型加操作员审批。也以代理模式托管外部 agent 的模型与 MCP 调用。预装二进制覆盖 Linux/macOS/Windows，沙箱功能依赖 Docker，Linux 渠道适配器需 kernel 6.2 与 Landlock。
 
 ## 筛选速览
 
@@ -20,16 +20,16 @@ Wirken 定位为自主 agent 的企业网关，介于团队消息渠道与为其
 
 ## 能力要点
 
-- 凭证存于加密金库，agent 与 LLM 均不可见
-- 哈希链防篡改审计日志，每次工具调用先记录归因再执行
-- 三层权限模型与无网络容器沙箱（默认）
-- 代理模式：外部 agent 的模型调用与 MCP 工具调用经同一闸门
+- 凭证永不进入模型上下文：加密 vault 在边缘注入
+- 哈希链审计日志，每条工具调用含触发者签名链头
+- 默认无网络容器沙箱，egress 支持白名单代理路由
+- 单静态 Rust 二进制，可在隔离/气隙环境运行
 
 ## 适用场景
 
-- 为接入消息渠道的 AI agent 提供统一安全管控与审计
-- 安全团队对 agent 行为做防篡改追溯与归因
-- 让外部编码 agent 通过代理模式持有 Wirken 令牌而非平台密钥
+- 安全团队为 agent 行为建立可审计的执行门控
+- 把多个聊天渠道接入受控 agent 执行环境
+- 为不由自己运行的编码 agent 或脚本代理模型与 MCP 调用
 
 ## 场景标签
 
@@ -38,8 +38,8 @@ Wirken 定位为自主 agent 的企业网关，介于团队消息渠道与为其
 ## 证据(README 行号)
 
 > L5: Wirken is the enterprise gateway for autonomous agents: the switchboard
-> L12: points its model base URL and its MCP client at Wirken and holds a Wirken
-> L30: ## How it works
+> L11: It also stands in front of agents it does not run. A coding agent or a script
+> L44: - **Every action is logged and attributed.** Each tool call is written to a
 
 ## 星数曲线
 
@@ -55,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-28 · 置信度 high · 依据 README sha `090095df7e8c` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-30 · 置信度 high · 依据 README sha `59f031f9dcea` · [字段定义](../../DATASET.md)*

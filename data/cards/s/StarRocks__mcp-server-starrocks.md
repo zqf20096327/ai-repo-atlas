@@ -4,7 +4,7 @@
 
 **连接 AI 助手与 StarRocks 数据库的 MCP 服务器**
 
-StarRocks 官方 MCP 服务器，在 AI 助手与 StarRocks 集群之间提供桥接：支持只读 SELECT 与 DDL/DML 查询执行、数据库/表探索、表与库级概览（含列定义、行数、样本数据）、基于 Plotly 的查询结果可视化，以及内部系统指标读取；概览结果带内存缓存，支持通过环境变量或连接 URL 配置。提供 stdio/SSE/HTTP/Streamable HTTP 四种传输模式，可用 uv 运行已发布包或以 Docker 部署，HTTP 模式可接入多种 FastMCP 认证提供方。
+官方 StarRocks MCP Server，在 AI 助手与 StarRocks 集群之间提供桥接：支持执行 SELECT 查询与 DDL/DML 命令、列出数据库与表、读取表结构与系统指标，并生成含列定义、行数与样例数据的表/库概览（内存缓存）。需 Python 3.11+、可访问的 StarRocks FE 服务与 uv；通过 stdio/SSE/HTTP 等 MCP 传输模式由 MCP host 启动，另可 Docker 部署，HTTP 模式可选接入多种身份认证提供方。
 
 ## 筛选速览
 
@@ -20,16 +20,16 @@ StarRocks 官方 MCP 服务器，在 AI 助手与 StarRocks 集群之间提供�
 
 ## 能力要点
 
-- 提供 read_query/write_query 等 SQL 执行与 starrocks://、proc:// 资源访问
-- query_and_plotly_chart 工具从查询结果直接生成 Plotly 图表
+- 提供 read_query 与 write_query 两类 SQL 执行工具
+- starrocks:// 与 proc:// 资源路径读取 schema 与内部指标
 - 表/库概览内存缓存，可按需绕过
-- 支持文件、macOS Keychain、systemd 加密凭据等多种密码注入方式
+- 支持 stdio/sse/http/streamable-http 四种传输模式
 
 ## 适用场景
 
-- 让 AI 助手直接查询和探索 StarRocks 数据库
-- 通过对话生成查询结果的可视化图表
-- 以 MCP 协议为团队数据平台提供统一 AI 接入端点
+- 在支持 MCP 的 AI 助手中直接查询 StarRocks 数据
+- 让 AI 探索数据库结构与表概览后再写查询
+- 企业内网部署带认证的 MCP 数据库端点
 
 ## 场景标签
 
@@ -39,7 +39,7 @@ StarRocks 官方 MCP 服务器，在 AI 助手与 StarRocks 集群之间提供�
 
 > L3: # StarRocks Official MCP Server
 > L5: The StarRocks MCP Server acts as a bridge between AI assistants and StarRocks databases. It allows for direct SQL ex
-> L57: The MCP server is typically run via an MCP host. Configuration is passed to the host, specifying how to launch the 
+> L56: The MCP server is typically run via an MCP host. Configuration is passed to the host, specifying how to launch the 
 
 ## 星数曲线
 
@@ -55,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-17 · 置信度 mid · 依据 README sha `e0e46eaaae54` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-30 · 置信度 mid · 依据 README sha `ef1f226af6c3` · [字段定义](../../DATASET.md)*

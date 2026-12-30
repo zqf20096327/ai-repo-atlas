@@ -2,9 +2,9 @@
 
 ⭐ 163 · TypeScript · AGPL-3.0 · 推送 2026-12-29 · [GitHub](https://github.com/hotosm/fAIr) · [官网](https://hotosm.github.io/fAIr/) · 组织维护
 
-**人道主义制图者运行并微调地理 AI 模型的工具**
+**人道制图者的地理 AI 模型运行与微调平台**
 
-由 Humanitarian OpenStreetMap Team 开发的 AI 辅助制图工具：制图者选择共享模型库中的模型，在感兴趣区域上运行推理，验证识别结果，并用本地样本微调生成本地模型。输出以开放数据层发布到 Humanitarian Data Exchange 与 Hugging Face；明确声明将 AI 生成要素直接导入 OpenStreetMap 不在目标范围内。本地运行需 Docker Compose、Git 与至少 8 GB 内存，栈内含 Django REST 后端、React 前端及 STAC/MinIO/MLflow/ZenML 等服务。
+由 Humanitarian OpenStreetMap Team 开发的 AI 辅助制图工具：制图者选择地理 AI 模型，在感兴趣区域上运行推理、验证结果，并用本地样本微调生成区域模型。后端为 Django REST API，编排 ZenML 流水线与 STAC 目录，通过 fair-py-ops 管理，产物存于 MinIO/S3；前端为 React 单页应用。输出以开放数据层发布到 Humanitarian Data Exchange 与 Hugging Face；不负责将 AI 结果直接汇入 OpenStreetMap。
 
 ## 筛选速览
 
@@ -20,16 +20,16 @@
 
 ## 能力要点
 
-- 模型选择→区域推理→人工验证→本地微调的工作流
-- 输出以开放数据层发布到 HDX 与 Hugging Face
-- 后端通过 ZenML 管线编排训练与预测，artifacts 存于 MinIO/S3
-- 提供 docker compose 一键启动完整本地栈与 Swagger API 文档
+- 模型选择→区域推理→验证→本地微调的完整工作流
+- 输出作为开放数据层发布至 HDX 与 Hugging Face
+- 后端编排 ZenML 流水线与 STAC 目录，产物存 MinIO/S3
+- 提供 Helm chart 用于生产部署
 
 ## 适用场景
 
-- 人道主义制图前用模型预识别建筑等要素再人工校验
-- 用本地标注样本微调出适配本区域的模型
-- 自托管完整训练/推理栈并通过 REST API 集成
+- 在本地兴趣区运行地理 AI 模型提取要素
+- 用本地标注样本微调出区域专用模型
+- 将 AI 生成的制图要素作为开放数据层发布
 
 ## 场景标签
 
@@ -38,7 +38,7 @@
 ## 证据(README 行号)
 
 > L10: fAIr connects mappers with geo-AI models they can run and adapt in their own area. It is a shared collection of mod
-> L12: fAIr offers its outputs as open data layers on the Humanitarian Data Exchange and Hugging Face. Bringing AI-generat
+> L41: `backend/` holds the Django REST API. Its apps cover accounts, datasets, the model registry (base models and local 
 
 ## 星数曲线
 
@@ -54,4 +54,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-11-27 · 置信度 high · 依据 README sha `1318ad5e4ea7` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-30 · 置信度 high · 依据 README sha `3d5d59c20d86` · [字段定义](../../DATASET.md)*

@@ -2,15 +2,15 @@
 
 ⭐ 168 · C++ · NOASSERTION · 推送 2026-12-29 · [GitHub](https://github.com/objeck/objeck-lang) · [官网](https://objeck.org) · 个人维护
 
-**内置 MCP 与本地模型库的通用编程语言和 JIT 运行时**
+**带内置 AI/Agent/MCP 运行时的通用编程语言与 JIT VM**
 
-Objeck 是自带编译器与运行时的通用编程语言：`.obs` 源码经 `obc` 编译、`obr` 运行，JIT 编译覆盖 AMD64/ARM64。语言特性含类、泛型、闭包、线程；标准库覆盖 HTTP/1.1–3、WebSocket、JSON/XML/CSV 与内存数据 SQL 查询。面向 AI 开发：`@tool` 注释将函数声明为 MCP 工具，程序以 `obr --mcp` 作为 MCP 服务器运行，可对接 Claude Code/Claude Desktop 等 MCP 客户端；另内置 Ollama/Anthropic/OpenAI/Gemini 调用库、RAG 工具包与 ONNX/OpenCV 推理库。经 .msi/.pkg/.deb/.tgz 安装，另提供浏览器 Playground。
+Objeck 是自带编译器（obc）与运行时（obr）的通用面向对象/函数式语言，JIT 编译到 AMD64/ARM64。语言层面内置 Agent 与 MCP 支持：@tool/@resource/@prompt 声明即可把函数暴露为工具、程序作为 MCP 服务器，配套 typed 客户端、预算/取消/审批、Actor 与遥测。标准库含 LLM 调用（Claude/OpenAI/Gemini/Ollama）、RAG、ML/NLP/OpenCV/ONNX、人脸识别、本地 Phi-3 模型，以及网络（HTTP/1-3、WebSocket）、SQL 查询等。提供 Windows/macOS 安装包、Linux deb/tgz 及浏览器 Playground。
 
 ## 筛选速览
 
 | 维度 | 判定 | 备注 |
 |---|---|---|
-| AI 角色 | `ai-ecosystem` | LLM/agent 周边工具 |
+| AI 角色 | `ai-native` | 本体是模型或模型工具 |
 | 许可风险 | `none` | NOASSERTION |
 | 部署形态 | `desktop` | 安装包/桌面程序 |
 | 模型依赖 | local-ok | 支持本地模型 |
@@ -20,17 +20,16 @@ Objeck 是自带编译器与运行时的通用编程语言：`.obs` 源码经 `o
 
 ## 能力要点
 
-- `@tool` 注释即可将函数声明为 MCP 工具，程序作为 MCP 服务器运行（`obr --mcp`）
-- 内置调用 Ollama/Anthropic/OpenAI/Gemini 的库及 RAG 工具包、LLM 评估库
-- JIT 编译运行时，覆盖 x64/ARM64 含树莓派 4+
-- 标准库含 ONNX 推理、OpenCV 视觉、NLP、机器学习与 Phi-3 本地模型库
+- @tool 注解声明工具，程序经 obr --mcp 即为 MCP 服务器
+- 统一接口调用 Claude、OpenAI、Gemini 与本地 Ollama（无 key）
+- 内置 RAG、ML、NLP、OpenCV、ONNX 与 Phi-3 本地模型库
+- JIT 编译，跨 Linux/macOS/Windows（x64 与 ARM64，含树莓派）
 
 ## 适用场景
 
-- 把自己的代码以 MCP 工具形式提供给 Claude 等 AI 助手调用
-- 在本地无账号无 key 运行聊天模型并构建带预算与审批的 Agent
-- 编写跨平台的网络服务、Web 服务器与数据处理程序
-- 用内置库做图像处理、人脸识别或游戏搜索 AI
+- 把自己的函数暴露给 Claude 等 AI 助手调用
+- 在自己电脑上无 key 运行本地聊天模型并构建 Agent
+- AI/ML 原型、计算机视觉与实时应用开发
 
 ## 场景标签
 
@@ -56,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-28 · 置信度 high · 依据 README sha `4563f5621c78` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-30 · 置信度 high · 依据 README sha `18b9622e86d9` · [字段定义](../../DATASET.md)*

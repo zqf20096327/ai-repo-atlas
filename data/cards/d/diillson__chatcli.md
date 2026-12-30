@@ -2,9 +2,9 @@
 
 ⭐ 94 · Go · Apache-2.0 · 推送 2026-12-29 · [GitHub](https://github.com/diillson/chatcli) · [官网](https://chatcli.edilsonfreitas.com/) · 个人维护
 
-**终端里多厂商 LLM 对话与编码 Agent 的单一 Go 二进制客户端**
+**终端里的多模型 LLM 客户端：单一二进制接入 15 家提供商**
 
-以单一 Go 二进制分发的命令行 LLM 客户端：内置 15 个 provider 接入，可在终端、浏览器 UI、编辑器（ACP）、MCP 客户端、Telegram/Slack/Discord/WhatsApp、webhook、gRPC 服务器与 Kubernetes operator 等界面共享会话。核心机制包括：52 个内置工具、允许/询问/拒绝策略与影子仓库检查点的编码 agent；ReAct、Self-Refine、Chain-of-Verification、Reflexion、RAG+HyDE 与多模型交叉评审（MoA）等七种质量模式；APM 式运行时仪表盘、cron 调度器与 bot、YAML 评测套件。安全方面默认 AES-256-GCM 加密、签名发布、无遥测。文档以英文和葡萄牙语提供。
+以 Go 编写、发布为单一二进制的命令行 AI 客户端，内置 15 个 LLM 提供商接口与故障回退链。核心包括 /coder 编码代理（ReAct 循环、52 个内置工具、allow/ask/deny 策略与检查点）、七种模式的质量 harness（Self-Refine、Chain-of-Verification、RAG+HyDE、Mixture-of-Agents 等）、APM 式运行时面板、长期记忆与 BM25 知识库。同一会话可通过终端、浏览器 UI、ACP 编辑器、MCP 客户端、Telegram/Slack 等聊天网关、gRPC 服务器与 Kubernetes operator 使用。Homebrew 安装，Apache-2.0 许可。
 
 ## 筛选速览
 
@@ -20,27 +20,26 @@
 
 ## 能力要点
 
-- 15 个内置 LLM provider，单一接口下可中途切换模型并自动故障转移
-- 编码 agent 提供 52 个内置工具，动作受 allow/ask/deny 策略与检查点约束
-- 七种可组合的质量模式（ReAct、Self-Refine、CoVe、Reflexion、RAG+HyDE、MoA 等）
-- 跨会话记忆与上下文以 Obsidian vault 形式存储，附 LongMemEval-S 基准数据
+- 15 个内置提供商统一接口，支持会话中切换模型与自动故障回退
+- /coder 代理含 52 个工具、策略门控与可回退的影子仓库检查点
+- 七种可组合的质量模式：ReAct、Reflexion、RAG+HyDE、Self-Refine、Chain-of-Verification、MoA 等
+- 长期记忆以 Obsidian vault 形式同步为关联笔记图，含 BM25 无密钥检索
 
 ## 适用场景
 
-- 在终端里通过命令行与多家 LLM 交互式对话
-- 让 agent 在安全策略下读写、运行和测试代码
-- 把同一个 agent 接入 Telegram/Slack 等聊天渠道或 Kubernetes
-- 用 YAML 评测套件对 agent 输出做回归检查
+- 在终端用一条命令向不同 LLM 提问并管道化处理 git diff 等输出
+- 让编码代理在自定义安全策略下读写代码、跑测试
+- 通过 Telegram/Slack/Discord 网关与同一代理对话
+- 在 Kubernetes 上运行 AIOps operator 监控负载并生成事后分析
 
 ## 场景标签
 
-`聊天机器人` `编码 Agent` `RAG` `模型评测` · 领域:编码与开发
+`聊天机器人` `编码 Agent` · 领域:编码与开发
 
 ## 证据(README 行号)
 
-> L50: - **The same brain everywhere.** The terminal, a browser UI, editors over ACP, any MCP client, Telegram, Slack, Dis
-> L100: An MCP client (stdio, SSE, HTTP with OAuth, including pre-registered clients) that reads the server configs of Cla
-> L139: 15 built-in providers behind one interface, with a fallback chain, cross-provider reasoning control (`/thinking`) 
+> L7:  One binary for AI everywhere you work:
+> L140: 15 built-in providers behind one interface, with a fallback chain, cross-provider reasoning control (`/thinking`) 
 
 ## 星数曲线
 
@@ -56,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-28 · 置信度 high · 依据 README sha `6408c0866fa2` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-30 · 置信度 high · 依据 README sha `9938e3689995` · [字段定义](../../DATASET.md)*

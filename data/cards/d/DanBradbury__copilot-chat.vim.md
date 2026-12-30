@@ -2,15 +2,15 @@
 
 ⭐ 136 · Vim9 Script · MIT · 推送 2026-12-29 · [GitHub](https://github.com/DanBradbury/copilot-chat.vim) · 个人维护
 
-**在 Vim 内使用 GitHub Copilot Chat 的插件**
+**在 Vim 内使用 GitHub Copilot 聊天的插件**
 
-将 GitHub Copilot Chat 功能嵌入 Vim 的插件：通过设备码流程完成 GitHub 账号注册，在聊天窗口发送提示并接收 Markdown 渲染的回复。提供模型选择弹窗、选中代码加入对话、聊天历史保存/加载、提示词模板、`#file:` 文件路径补全及 `/tab all` 宏等功能。要求 Vim 9.0+ 与有效的 GitHub Copilot 订阅；通过 vim-plug、Vundle、Pathogen 或 Vim 8+ 包机制安装。
+一个 Vim 插件，在编辑器内提供 Copilot Chat 功能：通过 `:CopilotChat` 系列命令打开聊天窗口、选择模型、保存/加载会话历史，支持 `#file:` 文件路径补全、`/tab all` 宏、选中代码加入聊天、提示词模板与 Markdown 渲染回复。需要 Vim 9.0+ 和有效的 GitHub Copilot 订阅，首次使用经浏览器完成设备注册。面向使用 Vim 并已有 Copilot 订阅的开发者。
 
 ## 筛选速览
 
 | 维度 | 判定 | 备注 |
 |---|---|---|
-| AI 角色 | `ai-ecosystem` | LLM/agent 周边工具 |
+| AI 角色 | `ai-native` | 本体是模型或模型工具 |
 | 许可风险 | `permissive` | MIT |
 | 部署形态 | `None` |  |
 | 模型依赖 | — | README 未给出锁定关系 |
@@ -20,16 +20,16 @@
 
 ## 能力要点
 
-- 在 Vim 内直接与 Copilot 对话，支持模型选择与用量统计命令
-- `#file:` 智能文件路径补全与选中代码一键加入对话
-- 聊天历史以 JSON 文件保存于本地数据目录，可命名/加载
-- 回复以带语法高亮的 Markdown 渲染，无需 PrettyView
+- 提供 12 个 :CopilotChat 命令（打开/重置/保存/模型选择/用量统计等）
+- `#file:` 智能文件路径补全与 `/tab all` 标签页展开宏
+- 聊天历史以 JSON 保存于 ~/.vim/copilot-chat/history/
+- 回复以带语法高亮的 Markdown 渲染，代码块可一键复制
 
 ## 适用场景
 
-- 在 Vim 中不切换窗口即可向 Copilot 提问
-- 将选中代码发送给 Copilot 解释或重构
-- 按项目保存并复用常用提示词模板
+- 在 Vim 中不切换窗口直接与 Copilot 对话
+- 选中一段代码让 Copilot 解释或修改
+- 保存常用提示词模板复用
 
 ## 场景标签
 
@@ -37,8 +37,9 @@
 
 ## 证据(README 行号)
 
-> L5: Copilot Chat functionality without having to leave Vim.
-> L80: 4. Start chatting with Copilot (`:CopilotChatOpen`, `:CopilotChat simple question`, etc.)
+> L8: Copilot Chat functionality without having to leave Vim.
+> L20: - Active GitHub Copilot subscription
+> L83: 4. Start chatting with Copilot (`:CopilotChatOpen`, `:CopilotChat simple question`, etc.)
 
 ## 星数曲线
 
@@ -54,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-17 · 置信度 high · 依据 README sha `719d92ba0e69` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-30 · 置信度 high · 依据 README sha `7052e9a0a198` · [字段定义](../../DATASET.md)*

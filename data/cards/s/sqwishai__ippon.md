@@ -2,9 +2,9 @@
 
 ⭐ 165 · Python · Apache-2.0 · 推送 2026-12-29 · [GitHub](https://github.com/sqwishai/ippon) · [官网](https://sqwish.ai/blog/ippon) · 组织维护
 
-**Mac 上本地运行决策模型的推理运行时，供 agent 调用**
+**Mac 本地决策模型推理运行时：低延迟判定文本/音频/图像**
 
-面向 Apple silicon Mac 的本地决策模型运行时：以二进制安装器、pip 包或源码方式提供，用 `ippon decide` 在终端或 Python 进程内对文本、图片、音频、视频提出 yes/no、选项、评分类问题并返回概率；`ippon serve` 在本地开放 HTTP API，供 Claude Code、Codex、Cursor 等 agent 与 MCP 接入共享同一模型。带答案缓存与实时吞吐监控。需 macOS 15+ 与 Python 3.11+，运行模型前须接受模型创作者的许可。
+面向 Apple silicon Mac 的本地决策模型运行时，对文本、图像、音频、视频输出判定结果（yes/no 概率、选项概率、评分），提供 CLI（ippon decide）、Python 库（ippon.Decider）与 HTTP 服务（ippon serve）三种使用方式，兼容多组决策 API 端点。通过答案缓存与批量提问为 agent 工作流服务；安装器列出各模型精度与内存适配情况，运行前展示模型许可。要求 macOS 15+ 与 Apple silicon，Python 3.11+，Apache-2.0 许可。
 
 ## 筛选速览
 
@@ -13,34 +13,34 @@
 | AI 角色 | `ai-ecosystem` | LLM/agent 周边工具 |
 | 许可风险 | `permissive` | Apache-2.0 |
 | 部署形态 | `library` | 以包/库形式分发 |
-| 模型依赖 | local-ok | 支持本地模型 |
+| 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |
 | 安装摩擦 | `low` | 无编译、无系统依赖或容器化 |
 | 成熟度 | — | 结构信号不足 |
 
 ## 能力要点
 
-- 多模态输入：文本、图像、音频、视频按模型自身代码的方式读取
-- 本地 HTTP 服务（/v1/decide 等），兼容 OpenAI structured outputs、TypeSafe System One、Perplexity Decisions、SGLang、llama.cpp 模型列表等 API 形态
-- 一个模型可被多个 agent 共享，支持答案缓存与逐客户端监控
-- README 给出与 Ollama、oMLX、llama.cpp 及模型官方代码在同模型同请求下的耗时与内存对比数据
+- 同一模型服务多 agent 共享：ippon serve 后台服务与 ippon status 实时监控
+- 提供 MCP server，可接入 Claude Code、Codex、Cursor 等编码 agent
+- 多模态输入：图像、音频、视频、PDF 按模型原生方式读取
+- 本地运行，数据不出 Mac；支持 :q8 8-bit 降内存运行
 
 ## 适用场景
 
-- 让 coding agent 在本地对工单、评论做分类与判定，数据不出本机
-- 客服文本自动判断是否退款、分派团队、紧急程度
-- 对图片、音频、视频文件直接提问并获取概率化答案
-- 为多个 agent 应用共享一个本地模型服务
+- 让编码 agent 在会话中调用本地模型做批量判定任务
+- 客服/工单文本分类、意图识别等低延迟判定
+- 对图片、音视频、PDF 做本地化内容判定
+- 通过 HTTP 服务替代云端决策 API，保持既有代码不改
 
 ## 场景标签
 
-`推理引擎` `多模态` · 领域:感知与多模态
+`多模态` `推理引擎` · 领域:感知与多模态
 
 ## 证据(README 行号)
 
-> L1: ippon, run decision models on your mac
-> L47: - Made for agents, with many questions in one read, growing conversations and one model shared by all your agents.
 > L136: To share one model with every app and agent on your Mac, serve it. In a terminal, `ippon serve kettei-core` prints
+> L216: In your own Python process, `ippon.Decider` runs any model directly via `.decide()`, `.systemone()`, or `.sqwish()
+> L173: To keep it in every session, add ippon's MCP server.
 
 ## 星数曲线
 
@@ -56,4 +56,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-26 · 置信度 high · 依据 README sha `31ab2c59d1e3` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-30 · 置信度 high · 依据 README sha `0c4aad96b643` · [字段定义](../../DATASET.md)*

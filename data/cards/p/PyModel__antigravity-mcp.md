@@ -1,10 +1,10 @@
 # PyModel/antigravity-mcp
 
-⭐ 176 · TypeScript · MIT · 推送 2026-12-29 · [GitHub](https://github.com/PyModel/antigravity-mcp) · [官网](https://github.com/PyModel/antigravity-mcp#install) · 组织维护
+⭐ 176 · TypeScript · MIT · 推送 2026-12-29 · [GitHub](https://github.com/PyModel/antigravity-mcp) · [官网](https://github.com/PyModel/antigravity-mcp#install) · 个人维护
 
-**把 Pi/OpenCode/Codex/Claude Code 编码代理接入 Antigravity 模型的 MCP 桥**
+**将 Pi/OpenCode/Codex/Claude Code 等 agent 接入 Antigravity 模型的 MCP 桥**
 
-一个本地 MCP stdio 服务器，将支持 MCP 的编码代理（Pi、OpenCode、Codex、Claude Code 等）委托任务路由到经认证的 Antigravity CLI（agy）背后的 Gemini 等模型。提供模型 ID 解析、会话保持、用量报告与结果大小上限，支持 set_model 固定模型与 follow_up 续接会话。要求 macOS/Linux（Windows 为实验性）、Node.js 20+ 与已安装的 agy CLI。README 声明这是独立维护的集成，非官方产品。
+本产品是一个本地 MCP stdio 服务器，把支持 MCP 的编程 agent（Pi、OpenCode、Codex、Claude Code 等）通过 Antigravity CLI（agy）委托到 Gemini 系模型执行研究、代码审查与实现任务。机制上提供模型 ID 解析、会话保持、用量与部分失败报告、响应大小上限、follow_up 续聊，并支持 Claude Code 插件与 /agy 实时监控面板。限制：依赖已认证的 agy CLI，Windows 为实验性支持，模型可用性随账户计划与地区变化。
 
 ## 筛选速览
 
@@ -20,16 +20,16 @@
 
 ## 能力要点
 
-- 通过 agy CLI 将编码代理任务委托给 Gemini 4 等模型，支持模型路由与会话续接
-- 提供 analyze_files、deep_search、delegate、follow_up、set_model 等 MCP 工具
-- Claude Code 原生插件一键安装并带 /agy 实时监视面板
-- 从账户实时模型清单解析 ID，报告用量与不完整结果诊断
+- 通过 MCP stdio 将四类编程 agent 委托到 Antigravity/Gemini 模型
+- 模型路由：Gemini 4 优先链 + 遗留回退，可按 effort 等级固定具体模型 ID
+- 可恢复会话：follow_up 续聊，响应大小由 AGY_MAX_OUTPUT_CHARS 上限控制
+- 提供 Claude Code 原生插件与 /agy 实时监控面板，支持 marketplace 自动更新
 
 ## 适用场景
 
-- 让 Claude Code/Codex 等代理在保持自身工作流的同时把研究、代码评审任务委托给 Gemini
-- 在订阅计划内切换不同 Gemini 4 模型与 effort 等级执行实现任务
-- 多轮委托：大源材料留在委托会话中，宿主只取回结论
+- 让 Claude Code/Codex 等宿主调用 Gemini 模型做代码审查与实现
+- 在保留宿主原有模型与工作流的前提下委托部分任务给 Antigravity
+- 大型源码材料的委托分析，宿主只接收有界摘要结果
 
 ## 场景标签
 
@@ -38,8 +38,8 @@
 ## 证据(README 行号)
 
 > L16: **Connect your coding agent to Antigravity models for research, code review, and implementation.** Use Pi, OpenCode
+> L20: Choose Gemini 4 Neon or another model in your account's live inventory. The bridge resolves model IDs, preserves co
 > L116: 2. Antigravity MCP resolves the selected model against `agy models` and runs the task in an AGY conversation.
-> L145: - macOS or Linux, with a coding-agent host that supports local MCP stdio (serves **MCP `2026-07-28`** with `server
 
 ## 星数曲线
 
@@ -55,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-28 · 置信度 high · 依据 README sha `96585165a4c6` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-30 · 置信度 high · 依据 README sha `dd35f9e661da` · [字段定义](../../DATASET.md)*

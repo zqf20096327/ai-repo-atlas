@@ -2,9 +2,9 @@
 
 ⭐ 191 · Python · MIT · 推送 2026-12-29 · [GitHub](https://github.com/CHSZLab/AgenticAlgorithmEngineering) · [官网](https://chszlab.github.io/AgenticAlgorithmEngineering/) · 组织维护
 
-**把自主 agent 变成算法工程师的优化方法与技能包**
+**把 AI agent 变成算法工程优化者的方法论插件**
 
-提供一套称为 Agentic Algorithm Engineering 的方法定义及其在 Claude Code / Codex 中的技能/插件实现：agent 先与用户约定基准、指标、正确性检查与实验预算，然后自主运行"可证伪假设→实现改动→实验验证→保留或回退"的循环；每次被接受的改动生成一个编号补丁，整个会话产出 HTML/PDF 报告（每条假设一页），并维护社区知识库。安装方式为 Claude Code 插件命令或 git clone 到技能目录；PDF 报告需要 LaTeX，无 LaTeX 时仅输出 HTML。
+Agentic Algorithm Engineering (AAE) 是一套以可证伪假设驱动的方法论与技能/插件实现：agent 与用户先约定基准、指标、正确性检查与预算，随后自主运行"假设—实现—实验—裁决"循环，每次被接受的修改产出编号补丁，会话结束生成含指标轨迹与逐假设页面的 HTML/PDF 报告。以 Claude Code 插件或 Codex 技能形式安装，报告生成依赖 Python 3，PDF 版另需 LaTeX。README 还给出社区优化知识库。
 
 ## 筛选速览
 
@@ -20,16 +20,16 @@
 
 ## 能力要点
 
-- 每条被接受改动生成一个编号 Git 补丁，可按子集用 git am 合入
-- 每条假设一页的报告（直觉、预测、改动、测量、结论），无需 LaTeX 时生成 HTML
-- 改动后逐次运行正确性断言（如位一致输出）
-- 附带社区优化经验知识库（knowledge-base/INDEX.md）
+- 每次实验前给出可证伪假设与预测效果，每次修改后校验正确性断言
+- 每个被接受修改输出一个编号 Git 补丁（独立 commit，可用 git am 部分合并）
+- 会话产出 PDF/HTML 报告：每假设一页（直觉、预测、改动、测量、裁决）
+- 支持 Claude Code 插件与 Codex 技能两种安装方式，附带社区知识库
 
 ## 适用场景
 
-- 让 agent 对现有求解器代码做自主性能优化实验
-- 需要可审查、可部分合并的优化补丁而非整体大 diff
-- 为图算法等代码建立假设驱动的实验流程
+- 让 agent 自主优化现有求解器/库在给定基准上的性能
+- 需要对 agent 生成的每个改动逐条审查后再合并的团队
+- 为算法工程研究（如图划分、最小割）做系统化实验探索
 
 ## 场景标签
 
@@ -37,9 +37,8 @@
 
 ## 证据(README 行号)
 
-> L7: This repository contains the program definition for **Agentic Algorithm Engineering (AAE)**, a methodology that turn
+> L53: /plugin install aae --marketplace CHSZLab/AgenticAlgorithmEngineering
 > L95: |How it runs|an agent prompted with `program.md`|a Python framework calling language models|a skill or plugin in Cl
-> L117: Without the plugin system, a plain clone works too (the skill is then called `/aae`):
 
 ## 星数曲线
 
@@ -55,4 +54,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-17 · 置信度 mid · 依据 README sha `679a8e5c577c` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-30 · 置信度 high · 依据 README sha `c92e46a5176d` · [字段定义](../../DATASET.md)*

@@ -2,9 +2,9 @@
 
 ⭐ 80 · Rust · NOASSERTION · 推送 2026-12-29 · [GitHub](https://github.com/antonellof/frink) · [官网](https://www.fratepietro.com/frink/) · 个人维护
 
-**纯 Rust 实现的 GGUF 推理引擎，支持 CPU/Metal/CUDA 与 OpenAI 兼容服务**
+**给本地运行 GGUF 模型的开发者提供纯 Rust 推理引擎与 OpenAI 兼容服务**
 
-用 Rust 从加载器、量化内核到注意力与专家路由完整实现的 GGUF 推理引擎，无底层 C/C++ 引擎，支持 117 种模型架构（稠密与 MoE）。提供 CLI 与 OpenAI/Anthropic/Responses 兼容服务器，含工具调用、JSON schema、GBNF、嵌入、重排序与图像输入；支持连续批处理、前缀共享与投机解码，并附 download/quantize/imatrix/bench/parity 等工具。命令与参数与 llama.cpp 保持一致并以其为参照测试；性能基准表显示各后端与 llama.cpp 的速度对比结果。另以 frink-inference crate 暴露给 Rust 程序。
+纯 Rust 编写的 GGUF 推理引擎，支持 CPU、Apple Metal 与 CUDA 三种后端，加载器、内核、注意力与专家路由均无 C/C++ 依赖。提供命令行运行与 OpenAI/Anthropic/Responses 兼容服务器，支持 117 种架构、K-quants/IQ/MXFP4 等量化、连续批处理、前缀共享、投机解码及 download/quantize/bench/parity 等工具。命令与 flag 与 llama.cpp 一致并以其为参照做逐 logit 对比测试；README 同时公布各后端相对参照实现的实测差距。安装脚本仅覆盖 macOS arm64 与 Linux x86_64，其他平台需 Cargo 编译并选择后端特性。
 
 ## 筛选速览
 
@@ -20,17 +20,17 @@
 
 ## 能力要点
 
-- 支持 117 种 GGUF 架构，含稠密与 MoE，逐架构与参照实现做 logit 对比
-- OpenAI/Anthropic/Responses 兼容服务器，支持工具调用、JSON schema、GBNF、嵌入、重排序与图像输入
-- K-quants、IQ、MXFP4、F16/BF16 量化，权重内存映射且保持量化状态
-- 提供 frink-inference Rust 库供程序嵌入
+- 纯 Rust 实现，加载器、内核、注意力与专家路由无 C/C++ 引擎
+- OpenAI/Anthropic/Responses 兼容服务器，支持工具调用、JSON schema、GBNF 输出、嵌入与重排序
+- 支持连续批处理、前缀共享与多种投机解码（DFlash/DSpark/EAGLE-3/MTP/n-gram）
+- 附 download/quantize/imatrix/gguf-split/bench/parity 工具集与 Rust 库 frink-inference
 
 ## 适用场景
 
-- 在本地 CPU 或 Apple 芯片上运行 GGUF 格式大模型
-- 用兼容 OpenAI 的本地服务替代托管 API 做推理
-- 对模型做量化、imatrix 与基准测试
-- 在 Rust 程序中直接嵌入推理引擎
+- 在本地命令行下载并运行 Hugging Face 上的 GGUF 模型
+- 在本地起一个 OpenAI 兼容服务器供现有客户端调用
+- 用 frink bench 在自己的机器上与参照实现做性能对比
+- 在 Rust 程序中通过 frink-inference 库集成推理能力
 
 ## 场景标签
 
@@ -38,9 +38,9 @@
 
 ## 证据(README 行号)
 
-> L3: **A GGUF inference engine in pure Rust, for CPU, Apple Metal and CUDA.**
 > L21: Frink runs GGUF language models from the command line or behind an
 > L32: - **Server.** OpenAI, Anthropic and Responses APIs, tool calls, JSON
+> L53: With Cargo, choose the backend as a feature: `metal`, `cuda`, or none
 
 ## 星数曲线
 
@@ -56,4 +56,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-28 · 置信度 high · 依据 README sha `bcb8e6946f0b` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-30 · 置信度 high · 依据 README sha `25e0b53c2993` · [字段定义](../../DATASET.md)*

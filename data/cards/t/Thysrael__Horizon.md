@@ -2,9 +2,9 @@
 
 ⭐ 23,657 · Python · MIT · 推送 2026-12-29 · [GitHub](https://github.com/Thysrael/Horizon) · [官网](https://www.horizon1123.top) · 个人维护 · 中文 README
 
-**个人 AI 新闻雷达：聚合多源信息生成每日中英文简报**
+**面向个人用户的 AI 新闻雷达：聚合信息源并生成每日简报**
 
-面向个人读者的信息聚合与简报生成工具：从 RSS、Hacker News、Reddit、Telegram、X、GitHub、财经新闻等十个来源采集内容，经 0-10 评分、阈值过滤、话题去重与配额平衡后，按 Processing Profiles 定义的编辑规则生成中英文 Markdown 简报，可发布至 GitHub Pages 或推送至邮件、微信、飞书/Lark、钉钉、Slack、Discord webhook。支持 CLI 全流程运行，或通过 MCP 从 AI 助手调用单阶段任务，也可作为 Agent Skill 由 Claude Code、Codex 等助手完成配置。
+Horizon 是一个个人新闻聚合工具：从 RSS、Hacker News、Reddit、Telegram、X、GitHub、财经新闻等十余种信息源采集内容，按 Processing Profile 的评分规则打分、阈值过滤、话题去重与配额平衡后，生成中英文每日简报。分发渠道包括 Markdown 存档、GitHub Pages 站点、SMTP/IMAP 邮件订阅、飞书/钉钉/Slack/Discord webhook 推送及微信 iLink Bot。支持通过 CLI 全流程运行，或通过 MCP 让 AI 助手调用单个阶段，也提供可由 Claude Code、Codex 等助手安装的 Agent Skill。配置通过交互式向导生成。
 
 ## 筛选速览
 
@@ -13,34 +13,34 @@
 | AI 角色 | `ai-native` | 本体是模型或模型工具 |
 | 许可风险 | `permissive` | MIT |
 | 部署形态 | `self-host` | docker 或自建部署 |
-| 模型依赖 | — | README 未给出锁定关系 |
+| 模型依赖 | local-ok | 支持本地模型 |
 | 硬件要求 | — | 无带数字的原话,不猜 |
 | 安装摩擦 | `low` | 无编译、无系统依赖或容器化 |
 | 成熟度 | — | 结构信号不足 |
 
 ## 能力要点
 
-- 10 类来源聚合（RSS/HN/Reddit/Telegram/X/Bluesky/GitHub/OpenBB/GDELT/Google News）
-- Processing Profiles 按内容类型定制评分标准与输出结构，纯 Markdown 配置无需改代码
-- 多渠道投递：GitHub Pages、SMTP/IMAP 邮件订阅、微信 iLink Bot、多平台 webhook
-- 支持 MCP 工具与 Agent Skill 两种 AI 助手集成方式
+- 聚合 10+ 信息源（RSS/HN/Reddit/Telegram/X/Bluesky/GitHub/OpenBB/GDELT 等）
+- Profile 机制：0-10 评分规则、阈值过滤、去重与分类配额
+- 多渠道分发：GitHub Pages、邮件订阅、飞书/钉钉/Slack/Discord webhook、微信 iLink Bot
+- 提供 MCP 工具与 Agent Skill，可由 AI 助手安装与调度
 
 ## 适用场景
 
-- 每天自动生成一份按兴趣打分排序的中英文新闻简报
-- 把分散在论坛、订阅源里的内容去重后集中阅读
-- 将简报定时推送到微信/邮箱/飞书群
-- 让 AI 助手代为配置来源或撰写自定义 profile
+- 每天自动生成一份中英文科技/AI 新闻简报
+- 按自己的兴趣规则筛选并去重多个信息流
+- 将简报推送到微信或飞书群
+- 用 AI 助手代为配置信息源和调度每日运行
 
 ## 场景标签
 
- · 领域:资讯聚合/个人信息管理
+ · 领域:信息聚合/个人工具
 
 ## 证据(README 行号)
 
-> L58: Good reads are scattered across feeds, forums, and timelines, while your attention is finite. Horizon collects, fil
-> L87: **Profiles define editorial treatment; `config.json` holds your personal preferences.** Each collected item routes 
-> L144: The interactive wizard asks about your interests (e.g. `"LLM inference"`, `"嵌入式"`, `"web security"`) and generates
+> L59: Good reads are scattered across feeds, forums, and timelines, while your attention is finite. Horizon collects, fil
+> L89: **Profiles define editorial treatment; `config.json` holds your personal preferences.** Each collected item routes 
+> L27: 📡 Your own AI-powered news radar. Generates daily briefings in English & Chinese. | 构建你专属的 AI 新闻雷达
 
 ## 星数曲线
 
@@ -56,4 +56,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-27 · 置信度 high · 依据 README sha `5ded5ee333b5` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-30 · 置信度 high · 依据 README sha `e19befd2f361` · [字段定义](../../DATASET.md)*

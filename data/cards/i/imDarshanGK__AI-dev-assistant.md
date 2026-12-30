@@ -2,15 +2,15 @@
 
 ⭐ 96 · Python · MIT · 推送 2026-12-29 · [GitHub](https://github.com/imDarshanGK/AI-dev-assistant) · [官网](https://qyverixai.onrender.com/app) · 个人维护
 
-**面向开发者的 AI 代码分析工具：检测 bug、解释代码、给出改进建议**
+**给开发者的代码分析工作台：检测 bug、解释代码并给出改进建议**
 
-基于 FastAPI 的代码分析工作区：粘贴代码或上传 zip 项目，返回解释、45+ 模式的 bug 检测（覆盖 Python/JS/TS/Java/C++ 等）、质量评分与修改 diff；支持 SSE 流式分析、WebSocket 多人协作、AI 聊天、匿名历史与分享链接。核心分析无需账号与 API key，可完全离线以规则引擎运行；配置 LLM_API_KEY 后 /chat 等功能切换为 LLM 后端。提供 GitHub Action PR 机器人与 VS Code 扩展。
+FastAPI 后端加静态 HTML 前端的代码分析工作台：粘贴代码或上传 .zip（最多 20 个文件）即可获得语言检测、逐行 bug 检测（45+ 模式覆盖 7 种语言，Python 另有 AST 深度分析）、0-100 质量评分与前后对比 diff，另提供 AI 对话、SSE 流式分析、WebSocket 多人协作、JWT 账号体系与匿名历史记录。核心分析无需账号与 API key，完全离线可用；LLM 为可选项，未配置时 /chat 回退到规则引擎。提供 VS Code 扩展与 GitHub Action PR 机器人。
 
 ## 筛选速览
 
 | 维度 | 判定 | 备注 |
 |---|---|---|
-| AI 角色 | `ai-native` | 本体是模型或模型工具 |
+| AI 角色 | `ai-enhanced` | 去掉 AI 部分产品仍成立 |
 | 许可风险 | `permissive` | MIT |
 | 部署形态 | `desktop` | 安装包/桌面程序 |
 | 模型依赖 | local-ok | 支持本地模型 |
@@ -20,26 +20,26 @@
 
 ## 能力要点
 
-- 45+ bug 模式检测，5 种语言专用检查，Python 另有 AST 深度分析
-- 可选接入 OpenAI/Groq/Ollama 等 OpenAI 兼容后端，无 key 时回退规则引擎
-- zip 项目分析、SSE 流式输出、WebSocket 多人协作编辑
-- GitHub Action PR 机器人与 VS Code 扩展接入同一 API
+- 45+ bug 模式检测覆盖 Python/JS/TS/Java/C++，Python 含 AST 分析
+- 可选接入 OpenAI/Groq/Ollama 等 OpenAI 兼容提供商，未配置时回退规则引擎
+- WebSocket 多人实时协作与 SSE 流式分析
+- VS Code 扩展（v0.1.0）与 GitHub Action PR 分析机器人
 
 ## 适用场景
 
-- 提交代码前检查 bug 与质量问题并获取修复建议
-- 让初学者阅读不熟悉的代码并获得通俗解释
-- 在 PR 中自动分析变更文件并评论结果
-- 团队多人实时协作审查同一段代码
+- 提交代码前检查 bug 并获得带行号的修复建议
+- 对上传的整个项目 zip 生成聚合质量评分与逐文件报告
+- 团队通过共享会话实时协作编辑并评论代码
+- 在 PR 上自动评论变更代码的分析结果
 
 ## 场景标签
 
-`代码审查` `聊天机器人` · 领域:编码与开发
+`代码审查` · 领域:编码与开发
 
 ## 证据(README 行号)
 
-> L34: QyverixAI is a code analysis workspace. Paste any code - or drop a whole project as a `.zip` - and get this back in
 > L42: |**Ask AI**|Chat about your specific code - answered by an LLM when configured, or a rule-based fallback when not|
+> L73: |**LLM-Ready**|Plug in OpenAI, Groq, Ollama, or any OpenAI-compatible provider via env vars - with retry/backoff an
 > L140: The app can still run without external AI providers when `LLM_ENABLED=false`. Accounts, history, favorites, and li
 
 ## 星数曲线
@@ -56,4 +56,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-21 · 置信度 mid · 依据 README sha `2924f198b47f` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-30 · 置信度 mid · 依据 README sha `7fa4ac9f53ba` · [字段定义](../../DATASET.md)*

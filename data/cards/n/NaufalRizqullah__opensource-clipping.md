@@ -2,9 +2,9 @@
 
 ⭐ 693 · Python · MIT · 推送 2026-12-29 · [GitHub](https://github.com/NaufalRizqullah/opensource-clipping) · [官网](https://naufalrizqullah.github.io/opensource-clipping/) · 个人维护
 
-**把长视频/播客自动剪成 AI 高光短视频并自动上传的工具**
+**把长视频/播客自动剪成短片的 AI 工具，面向内容创作者**
 
-端到端自动剪辑管线：输入 YouTube 链接或本地 MP4，用 Faster-Whisper 做词级转写、Pyannote 做说话人分离，由 AI 提供方（Gemini 默认，可选 NVIDIA NIM/自托管 vLLM/LiteLLM）挑选高光片段，输出卡拉OK字幕、人脸追踪取景、B-roll、缩略图等成品，并支持 YouTube/Facebook 自动上传。依赖 Python 3.10+ 与 FFmpeg；推荐无本地 GPU 时经 Google Colab/Kaggle 运行，提供 Web Studio 前端、Managed Studio HTTP API 与 Python wheel 三种使用方式。
+一个 AI 自动剪辑流水线：读取长视频后用 Faster-Whisper 做词级转录，结合 YouTube 回放热区与转写内容选取高光片段，再经 MediaPipe 人脸追踪自动构图、生成卡拉OK逐词字幕、B-Roll 混剪、配音、缩略图，并可自动上传 YouTube/Facebook。支持 Google Colab 运行与 GitHub Pages 浏览器 Studio 面板，通过 Gemini/NVIDIA NIM/自托管 vLLM/LiteLLM 多种 AI 提供方切换，本地运行需 Python 3.10+、FFmpeg，推荐 CUDA GPU（Whisper 有 CPU 回退）。
 
 ## 筛选速览
 
@@ -20,26 +20,27 @@
 
 ## 能力要点
 
-- Faster-Whisper 词级转写 + Pyannote 说话人分离驱动分屏/切镜
-- AI 高光筛选与元数据生成支持 Gemini/NVIDIA NIM/vLLM/LiteLLM 多后端
-- MediaPipe BlazeFace 人脸追踪取景与词级卡拉OK ASS 字幕
-- GitHub Pages Studio 连接 Kaggle/Colab 后端的浏览器 GUI
+- Faster-Whisper 词级转录 + 回放热区/转写双通道高光选取
+- MediaPipe BlazeFace 人脸追踪自动构图与 Pyannote 说话人分离分屏
+- 卡拉OK逐词字幕、B-Roll、配音、缩略图到自动上传的端到端流水线
+- 浏览器 Studio 面板通过 ngrok 连接 Kaggle/Colab GPU 后端
 
 ## 适用场景
 
-- 把长视频或播客自动切成竖屏短视频
-- 为高光片段生成多平台标题与描述并定时上传
-- 没有本地 GPU 时通过 Colab/Kaggle 跑剪辑管线
+- 把播客长视频批量切成 9:16 短视频并自动排期发布
+- 游戏直播录像自动裁剪出高光片段
+- 无本地 GPU 时在 Colab 上跑剪辑流水线
+- 通过 Ollama 本地模型免去付费云 API 做高光选择
 
 ## 场景标签
 
-`语音识别` `图像视频处理` · 领域:感知与多模态
+`图像视频处理` `人脸识别` · 领域:感知与多模态
 
 ## 证据(README 行号)
 
-> L5:  Ultimate AI Auto-Clipper &amp; Teaser Generator
-> L29: |**YouTube replay heatmap**|The AI uses the moments viewers replay most to find highlights, then checks the transcr
-> L31: |**AI Content Curator**|Analyzes video transcripts, selects highlights, and generates metadata using Google Gemini,
+> L30: |**YouTube replay heatmap**|The AI uses the moments viewers replay most to find highlights, then checks the transcr
+> L32: |**AI Content Curator**|Analyzes video transcripts, selects highlights, and generates metadata using Google Gemini,
+> L63: If you don't have a local GPU, the easiest way to run this pipeline is via **Google Colab**.
 
 ## 星数曲线
 
@@ -55,4 +56,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-27 · 置信度 high · 依据 README sha `428659cd015f` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-30 · 置信度 high · 依据 README sha `a4f7fc6a7b3a` · [字段定义](../../DATASET.md)*

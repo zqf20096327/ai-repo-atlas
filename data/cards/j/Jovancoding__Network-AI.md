@@ -2,9 +2,9 @@
 
 ⭐ 95 · TypeScript · MIT · 推送 2026-12-29 · [GitHub](https://github.com/Jovancoding/Network-AI) · [官网](https://network-ai.org/) · 个人维护
 
-**给多 Agent 系统加共享状态、护栏与预算的 TS 编排库**
+**给多智能体 AI 系统提供共享状态、护栏与预算的 TypeScript 编排库**
 
-TypeScript/Node.js 多 Agent 编排器，为任意 Agent 技术栈提供协调、护栏与治理层：原子 blackboard（propose→validate→commit）避免并行 Agent 的竞态写入，提供每 Agent token 预算、HMAC/Ed25519+ML-DSA-65 审计链、权限门控与熔断 kill switch。33 个适配器对接 LangChain、AutoGen、CrewAI、MCP 等框架。可作为库、MCP server、CLI、Claude Code 插件等形式使用，需 Node.js 20.19+。自称捕捉事故而非沙箱。
+TypeScript/Node.js 多智能体编排器，为任意 agent 技术栈增加协调层：原子 propose→validate→commit 黑板防止并行 agent 写竞争，FSM 治理、每 agent token 上限、HMAC/Ed25519+ML-DSA-65 审计链与权限门控；GovernedModelGateway 处理模型拒绝→回退→计费链。提供 33 个框架适配器，可作为库、MCP 服务器、CLI、Claude Code 插件、Gemini CLI 扩展或 OpenClaw skill 使用，需 Node.js 20.19+。
 
 ## 筛选速览
 
@@ -20,25 +20,27 @@ TypeScript/Node.js 多 Agent 编排器，为任意 Agent 技术栈提供协调�
 
 ## 能力要点
 
-- 原子 blackboard 共享状态，防止 last-write-wins 的 split-brain 失败
-- GovernedModelGateway 治理模型拒答→回退→计费链路
-- 33 个跨框架适配器（LangChain/AutoGen/CrewAI/MCP 等）
-- 可选 ASI Strict Mode：BFT 共识、proof-carrying actions、kill switch
+- 原子 propose→validate→commit 黑板锁，防止并行 agent 的 last-write-wins 分裂状态
+- 33 个框架适配器，覆盖 LangChain、AutoGen、CrewAI、MCP、OpenAI Agents SDK 等
+- GovernedModelGateway 处理模型拒绝检测、跨模型回退与回退积分重定价
+- 可选 ASI Strict Mode：ProofGate、BFT 共识、审计回执与密码激活的 kill switch
 
 ## 适用场景
 
-- 多个并行 Agent 写共享状态时避免互相覆盖
-- 为 Agent 团队设置 token/美元预算与审计日志
-- 高风险部署中给 Agent 加审批门与熔断开关
+- 多个并行 agent 共享状态时防止写入竞争与分裂脑
+- 为 agent 调用设置 token/USD 预算与审计日志
+- 按 OWASP Agentic AI Top 10 逐项部署治理控制
+- 需要全局停止开关的生产 agent 集群运维
 
 ## 场景标签
 
-`多智能体` `Agent 框架` · 领域:Agent 开发
+`Agent 框架` `多智能体` · 领域:Agent 开发
 
 ## 证据(README 行号)
 
 > L40: Network-AI is a TypeScript/Node.js multi-agent orchestrator that adds coordination, guardrails, and governance to a
 > L45: - **33 adapters** — LangChain (+ streaming), AutoGen, CrewAI, OpenAI Assistants, OpenAI Responses (Assistants succe
+> L57: - A **TypeScript/Node.js library** — `import { createSwarmOrchestrator } from 'network-ai'`
 
 ## 星数曲线
 
@@ -54,4 +56,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-28 · 置信度 high · 依据 README sha `772aae24ea26` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-30 · 置信度 high · 依据 README sha `bbe29dc018a4` · [字段定义](../../DATASET.md)*

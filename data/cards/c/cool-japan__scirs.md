@@ -1,10 +1,10 @@
 # cool-japan/scirs
 
-⭐ 322 · Rust · Apache-2.0 · 推送 2026-12-29 · [GitHub](https://github.com/cool-japan/scirs) · [官网](https://github.com/cool-japan/scirs) · 组织维护
+⭐ 322 · Rust · Apache-2.0 · 推送 2026-12-29 · [GitHub](https://github.com/cool-japan/scirs) · [官网](https://github.com/cool-japan/scirs) · 组织维护 · 中文 README
 
-**给 Rust 用户提供 SciPy 兼容的科学计算与 ML 库**
+**为 Rust 开发者提供 SciPy 兼容的科学计算与 ML 基础设施**
 
-以 Rust 编写的科学计算与 AI/ML 基础设施，提供与 SciPy 兼容的 API，覆盖线性代数、统计、FFT、信号处理、机器学习、计算机视觉等领域，共 29 个 workspace crate。默认纯 Rust 实现（OxiBLAS/OxiFFT），无需 C/C++/Fortran 系统依赖，支持 Linux/macOS/Windows/WebAssembly，通过 cargo 从 crates.io 安装。发布说明中披露了此前版本多项数值错误与静默回退梯度等问题及其修复情况。
+纯 Rust 实现的科学计算与 AI/ML 基础设施，提供与 SciPy 兼容的 API，默认零 C/C++/Fortran 系统依赖（BLAS/LAPACK 用 OxiBLAS、FFT 用 OxiFFT），覆盖线性代数、统计、机器学习、信号处理、计算机视觉等模块，含 29 个 workspace crate 与 Python 绑定。通过 SIMD 优化性能，支持 Linux/macOS/Windows/WebAssembly。README 的发布说明中列出多项已知问题与跨版本行为变更（FFT、softmax、矩阵乘积等），并提醒使用者复核受影响的计算结果。
 
 ## 筛选速览
 
@@ -16,24 +16,24 @@
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |
 | 安装摩擦 | `high` | 编译与系统依赖俱全 |
-| 成熟度 | `idea` | |
+| 成熟度 | — | 结构信号不足 |
 
 ## 能力要点
 
-- SciPy 兼容 API，覆盖 29 个 crate 的科学计算与 ML 模块
-- 默认纯 Rust 实现，零 C/C++/Fortran 系统依赖
-- 支持 Linux/macOS/Windows/WebAssembly 平台
-- scirs2-autograd 自动微分与 scirs2-neural 神经网络模块
+- 纯 Rust 实现，默认零 C/C++/Fortran 依赖，跨 Linux/macOS/Windows/WebAssembly
+- SciPy 兼容 API，29 个 workspace crate、81,100+ 公开 API 项
+- SIMD 优化的线性代数/FFT/信号处理内核
+- 提供 scirs2-neural、scirs2-autograd 等机器学习与自动微分模块及 Python 绑定
 
 ## 适用场景
 
-- 在 Rust 项目中进行线性代数与统计分析
-- 用纯 Rust 工具链做信号处理与 FFT
-- 在 Rust 中训练与运行神经网络模型
+- 在 Rust 项目中做线性代数、统计与信号处理计算
+- 用 Rust 训练/运行神经网络模型
+- 需要无系统依赖、可编译到 WebAssembly 的科学计算库
 
 ## 场景标签
 
- · 领域:科学计算/机器学习库
+ · 领域:科学计算/机器学习基础设施
 
 ## 证据(README 行号)
 
@@ -55,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-27 · 置信度 high · 依据 README sha `d465fb6d8d80` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-30 · 置信度 high · 依据 README sha `282213d9145d` · [字段定义](../../DATASET.md)*

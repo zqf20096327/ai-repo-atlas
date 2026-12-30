@@ -2,9 +2,9 @@
 
 ⭐ 211 · TypeScript · AGPL-3.0 · 推送 2026-12-29 · [GitHub](https://github.com/openathleteorg/openathlete) · [官网](https://openathlete.org) · 个人维护
 
-**面向耐力运动员的自托管开源训练平台（TrainingPeaks 开源替代）**
+**可自托管的开源耐力训练平台：计划、同步手表、分析训练数据**
 
-自托管耐力训练平台，覆盖赛季规划、结构化训练课下发到手表（Garmin/COROS/Suunto）、活动分析（区间时间、爬坡检测、CTL/ATL/TSB 负荷指标）、教练看板与实时聊天。AI 为可选功能：从一句话生成或编辑训练课、生成活动解读，支持自带 API key 或本地模型，另提供 MCP server 供 Claude/ChatGPT/Cursor 读取训练数据并写入课表。AGPL-3.0，数据可随时导出；教练功能按运动员数量分档收费。
+面向跑者、铁三运动员、骑行者及教练的训练平台，覆盖赛季计划、结构化训练下发到 Garmin/COROS/Suunto 手表、多来源活动导入与强度指标（CTL/ATL/TSB）、教练多学员管理。支持 Docker 一键自托管，代码 AGPL-3.0，数据可随时导出。AI 功能为可选：从一句话生成/编辑训练课、对活动生成解读，需用户自带各厂商 API key，另提供 MCP server 供外部 AI 客户端读写日历。免费版含 5 名学员，教练功能按订阅分级。
 
 ## 筛选速览
 
@@ -20,17 +20,17 @@
 
 ## 能力要点
 
-- 结构化训练课下发至 Garmin、COROS、Suunto 手表
--  fitness/fatigue/form（CTL/ATL/TSB）负荷公式在仓库内公开
-- AI 自带 key（多供应商或本地模型），提供 MCP server 接入 Claude/ChatGPT/Cursor
-- Docker 一键自托管脚本，支持域名与自动 HTTPS
+- 结构化训练同步至 Garmin、COROS、Suunto 手表
+- 导入 Garmin/COROS/Suunto/Polar/Strava 及 FIT/GPX/TCX 文件
+- 自带 key 的可选 AI 功能与 MCP server 接入 Claude/ChatGPT/Cursor
+- Docker 脚本自托管，支持域名 HTTPS 自动证书
 
 ## 适用场景
 
-- 跑者/骑行者规划赛季并同步训练课到手表
-- 教练在一个看板管理多名运动员并即时沟通
-- 自托管并保留全部训练数据可导出
-- 通过 MCP 让 AI 助手读取训练数据并安排课表
+- 自托管管理我的跑步/骑行训练计划与手表课表同步
+- 作为教练在一屏管理多名学员的训练执行与身体状态
+- 把分散在各手表平台的活动汇总做长期体能趋势分析
+- 通过 MCP 让 AI 助手直接读写我的训练日历
 
 ## 场景标签
 
@@ -38,9 +38,9 @@
 
 ## 证据(README 行号)
 
-> L5:  Serious endurance training. Without the subscription.
+> L7:  The open-source training platform for runners, trail runners, triathletes, cyclists and their coaches.
 > L64: **AI, on your terms.** Generate or edit a session from a sentence, get a short read of each activity and three ques
-> L177: ### Self-hosting with Docker
+> L40: Training platforms keep years of your data, charge coaches per athlete, and can be bought or shut down. Today's Pla
 
 ## 星数曲线
 
@@ -56,4 +56,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-17 · 置信度 mid · 依据 README sha `edd1d0095dac` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-30 · 置信度 mid · 依据 README sha `6f5d0e0d8f96` · [字段定义](../../DATASET.md)*

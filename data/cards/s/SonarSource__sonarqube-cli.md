@@ -2,9 +2,9 @@
 
 ⭐ 313 · TypeScript · LGPL-3.0 · 推送 2026-12-29 · [GitHub](https://github.com/SonarSource/sonarqube-cli) · [官网](https://cli.sonarqube.com/) · 组织维护
 
-**接入 AI 编码代理的 SonarQube 命令行工具：本地扫描密钥与代码质量问题**
+**把 SonarQube 静态分析接入终端与 AI 编码代理的 CLI**
 
-由 SonarSource 维护的 CLI，将 SonarQube Server/Cloud 的静态分析接入终端与 AI 编码代理工作流。功能包括：密钥扫描（发现硬编码凭据时以退出码 51 报告并阻止其发送给 LLM 提供方）、本地变更的服务端问题检测、JSON/table/toon/csv 多格式输出（toon 为面向 LLM 的省 token 编码），以及为 Claude Code、GitHub Copilot CLI 等安装 pre-tool-use hook 与 MCP server。需具备 SonarQube Cloud 账户或自托管 Server（v2025.1+）方可使用；提供 brew/mise/choco/脚本多种安装方式。
+SonarSource 官方命令行工具，将 SonarQube Server/Cloud 的静态分析能力接入终端工作流：扫描代码中的硬编码凭据、本地获取服务端质量问题反馈、以 JSON/table/csv/toon 格式查询项目 issue，并支持 git hooks 与脚本化质量门禁。AI 相关机制包括：为 Claude Code、GitHub Copilot CLI 等九种编码代理安装 pre-tool-use 钩子（拦截密钥外发）、MCP 服务器接入，以及面向 LLM 的 token 紧凑输出格式 toon。需先接入 SonarQube Cloud 或自托管 Server 方可使用。
 
 ## 筛选速览
 
@@ -20,16 +20,17 @@
 
 ## 能力要点
 
-- 为 8 种 AI 编码代理提供 hook 集成与 MCP server
-- 密钥扫描阻止硬编码凭据发送给 LLM 提供方
-- 面向 LLM 解析的 toon 输出格式与 JSON 默认输出
-- 本地变更即可获得服务端问题检测，无需等待 CI
+- 为 9 种 AI 编码代理提供一键钩子集成（sonar integrate claude/copilot 等）
+- pre-tool-use 钩子扫描密钥，阻止凭据发送到 LLM 提供商
+- 安装 MCP 服务器，从代理内直接访问 SonarQube 数据
+- 面向 LLM 的 toon 输出格式与 JSON 默认输出，便于脚本化
 
 ## 适用场景
 
-- 在提交/推送前通过 git hook 扫描暂存文件中的密钥
-- 让 Claude Code 等代理在处理代码前自动执行密钥检查
-- 以脚本方式批量查询与导出 SonarQube 项目问题报告
+- 在提交/推送前自动扫描代码中的硬编码密钥
+- 让编码代理在读取代码前先做密钥扫描防护
+- 本地快速查看服务端代码质量问题而无需等 CI
+- 在脚本与流水线中批量查询项目 issue 生成报告
 
 ## 场景标签
 
@@ -38,8 +39,8 @@
 ## 证据(README 行号)
 
 > L8: SonarQube CLI integrates SonarQube Server and SonarQube Cloud into terminal and AI coding-agent workflows.
+> L14: The SonarQube CLI integrates enterprise-grade static analysis into your development workflow:
 > L19: - **🔗 Agent Integration** — Seamless hooks for Claude Code, GitHub Copilot CLI, Codex, Grok Build, Antigravity, Ope
-> L48: 2. **🖥️ Interactive CLI** — Start with `sonar init` to set up your repository, then run commands directly in your t
 
 ## 星数曲线
 
@@ -55,4 +56,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-23 · 置信度 high · 依据 README sha `d605c06dc567` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-30 · 置信度 high · 依据 README sha `5586418463a9` · [字段定义](../../DATASET.md)*

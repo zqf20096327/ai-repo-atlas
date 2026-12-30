@@ -2,9 +2,9 @@
 
 ⭐ 89 · TypeScript · MIT · 推送 2026-12-28 · [GitHub](https://github.com/obsfx/trekker) · [官网](https://omercan.io/trekker) · 个人维护
 
-**为 AI 编码 agent 提供本地任务与 issue 跟踪的 CLI 工具**
+**为 AI 编码 agent 提供本地任务/议题追踪的 CLI**
 
-Trekker 是一个面向 AI 编码 agent 的小型 CLI issue 跟踪器：任务、epic、依赖与评论存入项目内的 SQLite 文件，`trekker serve` 在本地打开看板网页 UI，无托管服务与账号。它提供 Claude Code 与 Codex 的官方插件，教 agent 先搜索再开工、保持单任务进行、关单前留总结；插件直接调用 trekker CLI，不含 MCP server。搜索为全文匹配而非语义检索；搜索每个词都必须命中。运行依赖 Bun 运行时。
+一个面向 AI 编码 agent 的轻量 CLI 议题追踪器：任务、epic、依赖与评论存储在项目内的 SQLite 文件中，无托管服务与账号。提供 `trekker serve` 本地 Web 看板（支持拖拽、过滤、内联编辑与实时更新）、TUI 紧凑视图，以及供 agent 调用的完整命令集；搜索为全文匹配而非语义匹配。通过 Claude Code / Codex 插件教会 agent 先搜索、保持单任务进行中并在关闭任务前留摘要。数据全部落盘于 `.trekker/trekker.db`，可多 agent 并发写入。
 
 ## 筛选速览
 
@@ -20,16 +20,16 @@ Trekker 是一个面向 AI 编码 agent 的小型 CLI issue 跟踪器：任务�
 
 ## 能力要点
 
-- 任务/epic/依赖/评论存储于项目内单个 SQLite 文件
-- 提供 Claude Code 与 Codex 插件，通过 CLI 直接调用
-- --toon 输出格式比 JSON 消耗更少 token
-- 本地 web 看板支持拖拽、筛选与 agent 操作的实时更新
+- 任务、epic、依赖与评论存入项目内 SQLite 文件，无托管服务
+- 提供 Claude Code 与 Codex 插件，直接运行 CLI，无 MCP 服务器
+- 本地 Web 看板支持拖拽、过滤与 agent 操作的实时更新，每次加载 50 行
+- 支持 TOON 输出格式以降低 agent 的 token 消耗
 
 ## 适用场景
 
-- 让 AI 编码 agent 在多次会话间保留任务状态与交接备注
-- 跟踪被多个 agent 并行处理的任务阻塞关系
-- 本地查看 agent 的任务进展并手动介入调整
+- 让编码 agent 跨会话接续任务，读取与更新任务清单
+- 在本地看板观察多个 agent 的进展并随时介入
+- 为大型项目维护任务依赖与优先级，查看阻塞关系
 
 ## 场景标签
 
@@ -39,7 +39,7 @@ Trekker 是一个面向 AI 编码 agent 的小型 CLI issue 跟踪器：任务�
 
 > L3: A small CLI issue tracker for AI coding agents. Tasks, epics, dependencies, and comments go into a SQLite file in yo
 > L9: Coding agents forget everything between sessions. Give them a task list they can read and update and they stay on tr
-> L57: The plugins teach the agent to search before it starts, keep one task in progress, and leave a summary before closi
+> L41: **Claude Code**
 
 ## 星数曲线
 
@@ -55,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-11-28 · 置信度 high · 依据 README sha `d9ffc72a28a0` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-30 · 置信度 high · 依据 README sha `8d74792ca37c` · [字段定义](../../DATASET.md)*

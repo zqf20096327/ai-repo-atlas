@@ -2,9 +2,9 @@
 
 ⭐ 91 · Python · AGPL-3.0 · 推送 2026-12-29 · [GitHub](https://github.com/0xwi11iam/Suijin) · 个人维护
 
-**面向渗透测试者与 CTF 选手的自主红队/Web 安全测试框架**
+**面向渗透测试者的自主红队/漏洞赏金安全测试框架**
 
-基于 LangGraph 的安全自动化平台，覆盖规划、侦察、利用、验证、报告的完整交战循环。核心机制是只记录经过 PoC 实际运行验证的发现，证据以内容寻址、防篡改形式存储并随报告重新哈希；内核为纯标准库实现，其余功能全部以带清单的模块组成，可按权限与依赖分层启停。子进程默认运行在平台沙箱（macOS sandbox-exec / Linux Landlock）内，工具层强制执行范围与速率限制。AGPL-3.0 许可，仅限授权测试。
+以 LangGraph 驱动的自主红队与 Web 渗透测试框架，覆盖侦察、利用、验证到报告的完整 engagement 流程。核心机制是只记录经 PoC 实际运行且目标返回预期标记的 findings，证据做内容寻址防篡改；提供 TUI/CLI、138+ 模块、已测试表面台账、本地漏洞实验环境与基准评分。仅在获得授权的系统上测试，AGPL-3.0-or-later 许可，当前 README 声明项目正在用 Rust 重写。
 
 ## 筛选速览
 
@@ -16,31 +16,31 @@
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |
 | 安装摩擦 | `low` | 无编译、无系统依赖或容器化 |
-| 成熟度 | — | 结构信号不足 |
+| 成熟度 | `idea` | |
 
 ## 能力要点
 
-- 经 PoC 运行验证的发现记录与内容寻址证据链，支持导出与合规映射（CWE/OWASP/ATT&CK）
-- 138+ 内置工具模块统一经能力与护栏层路由
-- 内核纯标准库，模块带清单声明层级、依赖与权限，可插拔
-- 内置多服务漏洞靶场（lab）与基准评分用于训练与评测
+- Verified findings：仅记录 PoC 实际运行成功的发现，证据内容寻址防篡改
+- 138+ 捆绑模块覆盖 recon/web/cloud/binary/exploitation/evidence
+- Red Team TUI 与可脚本化 CLI，单终端驱动端到端 engagement
+- 内置多服务漏洞实验环境与基准评分机制
 
 ## 适用场景
 
-- 对自有或获授权的 Web 目标做自动化渗透测试
-- 在本地多服务靶场上训练和评估红队 agent
-- 将测试发现映射到 CWE/OWASP/ATT&CK 出合规报告
-- 以 TUI/CLI 单终端驱动完整红队交战并断点续跑
+- 对授权目标执行自主化的 Web 应用渗透测试
+- 漏洞赏金项目中管理已测试表面并生成证据报告
+- CTF 训练中使用内置 lab 练习与基准对比
+- 将 findings 映射到 CWE / OWASP / ATT&CK 做合规输出
 
 ## 场景标签
 
-`网络安全` `模型评测` · 领域:评测与运维
+`网络安全` `Agent 框架` · 领域:Agent 开发
 
 ## 证据(README 行号)
 
-> L5:  Autonomous red teaming — from recon to verified findings.
-> L118: - **Autonomous engagement loop** — planning, recon, exploitation, validation,
-> L123: - **Provider routing** — configurable model providers with fallback, per-role
+> L9:  Autonomous red teaming — from recon to verified findings.
+> L122: - **Autonomous engagement loop** — planning, recon, exploitation, validation,
+> L127: - **Provider routing** — configurable model providers with fallback, per-role
 
 ## 星数曲线
 
@@ -56,4 +56,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-27 · 置信度 mid · 依据 README sha `1e9fb0368786` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-30 · 置信度 high · 依据 README sha `00d4dcdee230` · [字段定义](../../DATASET.md)*

@@ -2,9 +2,9 @@
 
 ⭐ 98 · JavaScript · MIT · 推送 2026-12-28 · [GitHub](https://github.com/rolecraft-sh/rolecraft) · [官网](https://rolecraft-sh.github.io/rolecraft/) · 组织维护
 
-**面向 AI agent 的技能/MCP 管理器，安装前做静态安全扫描**
+**给 AI agent 管理技能与 MCP 服务器、安装前做安全扫描的 CLI**
 
-零依赖的 Node.js CLI，用于在 90 种 AI agent（65 种经验证）间安装、列出、测试与移除 skills，并为其中 9 种安装 MCP 服务器。核心机制是安装前对技能文件做正则式静态分析，检测提示注入、命令注入、混淆代码与凭据收集并给出 0-100 分级（SAFE/REVIEW/DANGER）。支持本地目录、GitHub/GitLab/SSH、npm 等来源，提供 profile 配置系统、CI 锁文件重装与 Node.js API。README 明确列出扫描局限：不解读自然语言指令，uvx/pipx 等来源的 MCP 服务器不扫描。
+面向使用 AI agent 的开发者的技能管理 CLI：从本地目录、GitHub/GitLab/SSH 或 npm 安装 skill，并将其声明的 MCP 服务器一并安装；每次安装前运行静态安全扫描（prompt 注入、命令注入、混淆代码、凭据窃取），按 0–100 打分并分级放行/确认/阻断。支持 91 个 agent（66 个已验证）、profile 多 agent 配置、lockfile 的 CI 重装、技能测试与 shell 补全。零运行时依赖，仅需 Node.js ≥22；README 明确列出限制：扫描是正则匹配，不解析自然语言语义，--dry-run 不扫描，部分来源的 MCP 服务器不扫描。
 
 ## 筛选速览
 
@@ -20,16 +20,16 @@
 
 ## 能力要点
 
-- 安装前静态安全扫描（提示注入/命令注入/混淆代码/凭据收集），0-100 分级
-- 覆盖 90 种 agent 的 skill 管理，MCP 服务器单命令安装
+- 安装前静态安全扫描，按 0–100 分分级为 SAFE/REVIEW/DANGER
+- 支持 91 个 agent（66 个已验证）的技能与 MCP 服务器统一管理
 - 零运行时依赖，仅用 Node.js 内置模块
-- 提供 CI 锁文件重装（rolecraft ci）、profile 系统与 Node.js API
+- 提供 Node.js API、profile 配置系统与 CI 就绪的 lockfile 重装
 
 ## 适用场景
 
-- 在多个 AI agent 间统一安装和同步 skills 与 MCP 服务器
-- 安装社区技能前先做安全扫描再决定是否放行
-- 用 lockfile 在 CI 中重放技能安装
+- 在多个 AI agent 之间统一安装、同步和移除技能
+- 安装社区 skill 前自动筛查注入与凭据窃取模式
+- 在 CI 中用 lockfile 校验技能内容一致性
 
 ## 场景标签
 
@@ -37,8 +37,9 @@
 
 ## 证据(README 行号)
 
-> L6:  Static security scoring before any skill is installed · Skills across 90 agents (65 verified) · MCP servers for the
-> L62: - **Security scoring** — static analysis before every install: prompt injection, command injection, obfuscated code
+> L5:  The Security-First Skill Manager for AI Agents
+> L60: - **91 agents** — opencode, claude-code, cursor, copilot, aider, oh-my-pi, and more
+> L64: - **MCP + Skills** — install skills and their MCP servers in a single command
 
 ## 星数曲线
 
@@ -54,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-10-23 · 置信度 high · 依据 README sha `e9fc65fa426d` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-30 · 置信度 high · 依据 README sha `41f04d91d1a9` · [字段定义](../../DATASET.md)*

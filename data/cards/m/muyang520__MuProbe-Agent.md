@@ -2,15 +2,15 @@
 
 ⭐ 280 · Python · MIT · 推送 2026-12-29 · [GitHub](https://github.com/muyang520/MuProbe-Agent) · [官网](https://muprobe.com) · 个人维护 · 中文 README
 
-**移动逆向工作台：投屏抓包编解码与 AI 协同逆向闭环**
+**跨平台移动端安全研究与协议分析桌面工作台**
 
-基于 Rust + Tauri v2 + Go + C/SDL2 的跨平台桌面客户端，面向移动应用安全审计与协议分析研究者。核心模块包括 Android/越狱 iOS 真机 60FPS 同屏群控、自研 MuProxy 全协议抓包改包内核（HTTP/HTTPS/gRPC/WebSocket/QUIC 等）、85 种算子编解码工作台与 curl 转 21 语言沙箱执行，并内置 18 款 AI 命令行/桌面客户端统一配置中枢与 10 套开源移动逆向 SKILL.md 及零依赖 Python/Frida 脚本。限制：越狱 iOS 功能依赖已越狱设备，未越狱 iOS 仅支持 USB 画面查看。
+基于 Rust + Tauri v2 + Go + C/SDL2 构建的桌面端应用，将 Android/iOS 真机同屏操控、全协议抓包拦截（HTTP/HTTPS MITM/WebSocket/gRPC/SOCKS5）、内置 JS 逆向浏览器、85 种算子的编解码沙箱整合为单一原生应用，配置与会话存于本地 SQLite。AI 相关部分为多 Agent 配置中枢：统一管理 22 款命令行与桌面 AI 客户端，支持供应源池复用、四协议 SSE 收流与 MCP 工具总线；仓库另以 MIT 开源 10 套移动端逆向 SKILL.md 及配套 Python/Frida 脚本，可安装到外部 AI 工具。提供三平台安装脚本与手动安装包。
 
 ## 筛选速览
 
 | 维度 | 判定 | 备注 |
 |---|---|---|
-| AI 角色 | `ai-native` | 本体是模型或模型工具 |
+| AI 角色 | `ai-enhanced` | 去掉 AI 部分产品仍成立 |
 | 许可风险 | `permissive` | MIT |
 | 部署形态 | `desktop` | 安装包/桌面程序 |
 | 模型依赖 | — | README 未给出锁定关系 |
@@ -20,16 +20,17 @@
 
 ## 能力要点
 
-- Android/越狱 iOS 60FPS 多机同屏群控与免 Frida 砸壳
-- MuProxy 抓包内核：单端口复用多协议、9 合 1 规则引擎与 A/B 差分改包
-- 18 款 AI 客户端配置中枢，双模切换零侵入/全局接管
-- 10 套 SKILL.md 逆向 Skills，Python 脚本仅用标准库
+- 60FPS Android/iOS 真机同屏操控与 iOS 工具箱（越狱矩阵、IPA 签名、免 Frida 砸壳）
+- 全协议抓包引擎 MuProxy（9 合 1 规则引擎、20 种载荷视图、CA 热导入）
+- 22 款 AI 客户端统一配置中枢，支持四协议收流与 :18099/mcp 工具总线
+- 开源 10 套移动端逆向 SKILL.md 及配套脚本，可同步至外部 AI 客户端
 
 ## 适用场景
 
-- 对授权 App 做安全审计与协议签名还原
-- 多台真机同屏群控与抓包改包联调
-- 在外部 AI CLI 工具中安装移动逆向 Skills
+- 对 Android/iOS 应用做授权范围内的安全审计与协议分析
+- 抓包拦截与改包排查 Flutter 等跨端框架的网络问题
+- 统一管理本机多款 AI 命令行客户端的模型供应源
+- 在逆向分析中借助 AI 客户端运行技能脚本辅助初筛
 
 ## 场景标签
 
@@ -37,9 +38,9 @@
 
 ## 证据(README 行号)
 
-> L5:  AI 真机同屏移动逆向工作台 · Android / iOS 60FPS 多机同屏 × 全协议抓包改包 × 18 款 AI Agent 协同中枢 × 三栏编解码与可运行 cURL 沙箱 × 10 大防幻觉移动逆向 Skills
-> L33: |**1. 双平台 60FPS 原生同屏群控**|支持越狱 iOS（Rootless / RootHide / Rootful 免 Token Wi-Fi & USB 即连，配套 `muprobe_agent v1.0.0`）、未
-> L35: |**3. 18 款 AI 客户端配置中枢与双模工作台**|统一管理 `Claude Code`、`Codex`、`Antigravity`、`ZCode`、`WorkBuddy`、`Gemini CLI`、`OpenCode`、
+> L5:  跨平台移动端安全研究与协议分析工作台，集成 Android / iOS 真机同屏、全协议抓包拦截、内置 JS 逆向浏览器与多 Agent 协同中枢。
+> L26: **MuProbe Agent** 基于 `Rust + Tauri v2 + Go + C/SDL2` 构建，将真机控制、网络抓包、Web 逆向、编解码沙箱与本地 AI 客户端管理整合进单一原生桌面端，全量配置与会话存储于本地 
+> L36: |**多 Agent 配置中枢与协同工作台**|统一管理 Claude Code、Codex、Antigravity CLI (`agy`)、DeepSeek Harness (`dsh`，含 `$DSH_HOME/profile
 
 ## 星数曲线
 
@@ -55,4 +56,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-26 · 置信度 mid · 依据 README sha `07e319972705` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-30 · 置信度 high · 依据 README sha `d410d72eccec` · [字段定义](../../DATASET.md)*

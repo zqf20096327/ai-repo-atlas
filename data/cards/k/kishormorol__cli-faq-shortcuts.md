@@ -2,15 +2,15 @@
 
 ⭐ 136 · Python · Apache-2.0 · 推送 2026-12-27 · [GitHub](https://github.com/kishormorol/cli-faq-shortcuts) · [官网](https://kishormorol.github.io/cli-faq-shortcuts/) · 个人维护
 
-**把重复的编码 agent 提问提取为可复用斜杠命令**
+**把重复的编码 agent 提问转成斜杠命令的本地历史提取技能**
 
-以 Agent Skill 形式分发的开发者工具：本地 Python 脚本读取 Claude Code、Codex、Cursor 的历史记录文件，列出用户重复输入的提问，由编码 agent 按语义聚类并生成 SKILL.md 格式的快捷命令。脚本仅用标准库、无网络调用、无 API key，粘贴过的密钥默认替换为 [REDACTED]。限制包括仅读取本机留存的历史、按文件夹匹配项目、默认过滤超 400 字符的提示词。
+一个面向编码 agent（Claude Code、Codex、Cursor）的 Agent Skill：本地 Python 脚本读取三个工具的会话历史，列出用户重复输入的请求并自动脱敏；再由编码 agent 按语义聚类，用户挑选后生成 SKILL.md 斜杠命令写入项目。提取器仅用标准库、无网络调用、无 API key；写操作类命令需先干跑确认。限制包括仅读取本机保留的历史、按文件夹匹配项目、长于 400 字符的提示被过滤。
 
 ## 筛选速览
 
 | 维度 | 判定 | 备注 |
 |---|---|---|
-| AI 角色 | `ai-native` | 本体是模型或模型工具 |
+| AI 角色 | `ai-ecosystem` | LLM/agent 周边工具 |
 | 许可风险 | `permissive` | Apache-2.0 |
 | 部署形态 | `None` |  |
 | 模型依赖 | — | README 未给出锁定关系 |
@@ -20,16 +20,16 @@
 
 ## 能力要点
 
-- 读取三类 agent 的本地历史并统计重复提问
-- 密钥自动替换为 [REDACTED]，脚本无网络调用
-- 按语义聚类生成 SKILL.md 快捷命令并提交到项目供团队使用
-- 支持 Claude Code 插件方式安装及 Windows（junction 链接）
+- 本地历史提取，自动替换粘贴的密钥为 [REDACTED]，无网络调用
+- agent 按语义聚类重复提问并给出置信度与读写属性表
+- 生成的快捷方式以 SKILL.md 形式提交，可供团队共享
+- 支持 macOS/Linux/Windows 安装及 Claude Code 插件方式
 
 ## 适用场景
 
-- 把每天重复输入的长请求变成如 /sent、/project billing 的短命令
-- 查看某项目里自己提问最多的内容和频率
-- 让团队共享一套基于项目真实脚本与查询的快捷命令
+- 把每天反复输入的同一类编码请求变成短命令
+- 在团队项目中沉淀可提交共享的 agent 技能
+- 查看某项目里自己最高频的提问清单
 
 ## 场景标签
 
@@ -37,9 +37,8 @@
 
 ## 证据(README 行号)
 
+> L13: It works in Claude Code, Codex and Cursor.
 > L107: Four steps. Collect: a local script lists every prompt you typed and hides the secrets it recognises. Group: your 
-> L116: 5. **Write.** Each chosen shortcut becomes a `SKILL.md` in `.claude/skills/`, linked into
-> L21: - **Nothing to install but the skill.** The extractor is standard-library Python: no
 
 ## 星数曲线
 
@@ -55,4 +54,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-26 · 置信度 high · 依据 README sha `0b9e3b028e92` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-30 · 置信度 high · 依据 README sha `51fe3042efca` · [字段定义](../../DATASET.md)*

@@ -2,9 +2,9 @@
 
 ⭐ 115 · Python · MIT · 推送 2026-12-29 · [GitHub](https://github.com/OICWS/Coscribe) · [官网](https://oicws.github.io/Coscribe/) · 个人维护 · 中文 README
 
-**面向非技术用户的本地办公 AI 助手：可靠生成、编辑与校验 Office 文档**
+**面向非技术用户的本地 Office 文档 AI 助手**
 
-运行在用户 PC 上的办公代理助手，可创建真实格式的 .docx/.xlsx/.pptx 文件并对 PDF 重排扩展；内置独立只读校对代理核对文档内容与脚本输出，大任务拆分子代理。支持托管 API 或 Ollama/LM Studio 本地模型，带可控权限模式、审计日志与可定时/事件触发的工作流。Windows 提供便携版桌面应用，也可从源码以 Web UI 运行，另提供供其他 agent 调用的 MCP 服务器。
+Windows 桌面应用（Electron 外壳 + Python 后端 + React 前端），面向非技术用户生成、编辑并校验 .docx/.xlsx/.pptx 与 PDF 文件。核心机制包括带只读工具的独立审阅者自检、多子代理分工、内置浏览器操作、可定时/事件触发的工作流，以及展示图表来源的 Dashboard 面板。模型可经 API key 使用托管服务，也可经 Ollama/LM Studio 本地推理；另提供可被其他 agent 调用的 MCP 服务器（PyPI 发布）。文档含 OfficeVal、SpreadsheetBench Verified、DocOps 三项基准的自测成绩。
 
 ## 筛选速览
 
@@ -16,31 +16,31 @@
 | 模型依赖 | local-ok | 支持本地模型 |
 | 硬件要求 | — | 无带数字的原话,不猜 |
 | 安装摩擦 | `low` | 无编译、无系统依赖或容器化 |
-| 成熟度 | — | 结构信号不足 |
+| 成熟度 | `idea` | |
 
 ## 能力要点
 
-- 独立只读 reviewer 代理核对文档与脚本返回结果，报告未能执行的检查
-- 自研浏览器面板：填表、转存 CSV、验证码交还用户接管
-- 重复工作可保存为定时/事件触发的工作流，从固定步骤到自治运行
-- 提供 MCP 服务器，使外部 agent 可读 PDF、检查演示文稿并构建 PPT
+- 生成原生 .docx/.xlsx/.pptx，含图表、公式、修订与批注，并自检输出
+- 独立审阅者以只读工具核对文档与脚本实际返回
+- 支持托管 API 与 Ollama/LM Studio 本地模型，Anthropic/OpenAI/Gemini 直连及 OpenAI 兼容接口
+- MCP 服务器可被 Claude Code、Codex 等 agent 调用，附插件市场
 
 ## 适用场景
 
-- 让 AI 帮我生成和修改 Word/Excel/PPT 文档，无需自己写公式排版
-- 在本地跑模型处理公司敏感文档，数据不出电脑
-- 把每周重复的报表工作保存成定时任务自动执行
-- 让 Claude Code 等编码代理调用它的 PPT 与 Dashboard 插件
+- 不用写代码地创建和修改 Word、Excel、PowerPoint 文档
+- 整理与重排已有 PDF（重排序、重新编号、扩展）
+- 把重复性办公流程保存为定时或事件触发的工作流
+- 让本地模型处理文档以保持数据在个人电脑上
 
 ## 场景标签
 
-`AI 助手` `工作流自动化` `浏览器自动化` · 领域:效率与自动化
+`AI 助手` `工作流自动化` `AI 写作` · 领域:效率与自动化
 
 ## 证据(README 行号)
 
 > L5:  A local assistant for office work that checks what it makes.
-> L96:  🔌 Your models
-> L97:  Anthropic, OpenAI and Gemini directly, any OpenAI-compatible API or Azure OpenAI, with presets for DeepSeek, Kimi,
+> L100:  🔌 Your models
+> L85:  ✅ Checks its own work
 
 ## 星数曲线
 
@@ -56,4 +56,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-27 · 置信度 high · 依据 README sha `715d2c0db3f8` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-30 · 置信度 high · 依据 README sha `0a43cd78f17c` · [字段定义](../../DATASET.md)*

@@ -2,9 +2,9 @@
 
 ⭐ 95 · Go · MIT · 推送 2026-12-29 · [GitHub](https://github.com/wilbeibi/catchup) · [官网](https://catchup.pages.dev/) · 个人维护
 
-**本地 CLI：在多个编码 Agent 间交接并恢复会话上下文**
+**跨编码 Agent 的会话上下文交接 CLI 工具**
 
-catchup 是一个 local-first 的命令行工具，将编码 Agent（如 Claude Code、Codex、Cursor、Cline 等）的本地会话读取为 Markdown，并通过 fork 命令在同一或不同 Agent 中恢复工作，避免重新描述任务背景。支持按关键词跨项目、跨 Agent 搜索历史会话，可读取 IDE 桌面数据库与 Devin 网页会话（经 API key）。MIT 许可、无账号、无托管服务；以 Homebrew 与 Windows 二进制分发。限制包括单 Agent 操作、不合并历史、部分 Agent 无法作为 --into 目标启动。
+本地优先的开源命令行工具（MIT），用于在不同编码 Agent 之间交接会话：读取本地会话记录并转为 Markdown，通过 `catchup fork --into` 在同一或另一个 Agent 中恢复工作，无需重新描述任务；支持按关键词搜索历史会话、列出会话及其 fork 关系，并可输出供 Agent 读取的详细记录。支持的 Agent 包括 Claude Code、Codex、Cursor、Cline、Amp 等；部分 Agent 存在工具调用记录缺失、无法原生启动等限制。提供 Homebrew 安装与 Windows 二进制发布。
 
 ## 筛选速览
 
@@ -20,21 +20,21 @@ catchup 是一个 local-first 的命令行工具，将编码 Agent（如 Claude 
 
 ## 能力要点
 
-- 跨 Agent 会话交接：catchup fork --into 将会话种子到另一 Agent
-- 按关键词跨项目、跨 Agent 搜索并列出会话及 fork 关系
-- 读取 Cursor IDE 桌面库与 Devin 网页会话（v3beta1 端点）
-- Homebrew 与 Windows 二进制分发，MIT 许可，无托管服务
+- 跨 Agent 会话交接：`fork --into` 用转录种子启动另一个 Agent
+- 按关键词跨项目、跨 Agent 搜索会话并按 ID 打开
+- 读取本地会话生成人类可读 Markdown，默认剥离推理痕迹，`--show tools` 可含工具调用
+- 读取单个代理，仅限同一时间；fork 之外的只读操作
 
 ## 适用场景
 
-- Claude Code 达到用量上限后把会话交接给 Codex 继续
-- 中途换工具时恢复之前的任务上下文
-- 按关键词找回并重新打开旧的编码会话
-- 为发生过 compaction 的会话读取裁剪后的上下文
+- Claude Code 用量触顶后一条命令把会话交给 Codex 继续
+- 中途切换开发工具时免于重新解释整个任务
+- 翻找并恢复较早的历史会话
+- 需要生成发生了什么的干净记录存档
 
 ## 场景标签
 
-`编码 Agent` · 领域:编码与开发
+ · 领域:开发者工具/AI 编码生态
 
 ## 证据(README 行号)
 
@@ -56,4 +56,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-27 · 置信度 high · 依据 README sha `318d241ff4ad` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-30 · 置信度 high · 依据 README sha `04ecf14766fd` · [字段定义](../../DATASET.md)*

@@ -2,9 +2,9 @@
 
 ⭐ 1,416 · Python · NOASSERTION · 推送 2026-12-29 · [GitHub](https://github.com/starixs/StarDive) · [官网](https://starixs.github.io/StarDive/) · 组织维护 · 中文 README
 
-**给 macOS/Windows 用户的中中文语音桌面控制 Agent，可用自有密钥或本地模型**
+**开源语音桌面 Agent：语音/文本控制屏幕，macOS 与 Windows**
 
-面向 macOS 与 Windows 的原生中文语音桌面控制框架：按下快捷键后单句语音即执行，提供 Agent Island 随行小岛、后台（原生 AX/进程事件静默执行）与前台（真实键鼠投递）双模式，每次指令与批准步骤全量留痕，支持单应用共享边界、敏感字段加密与锁屏停麦等安全机制。模型接入方式：开源自编译版免登录、可用自有 API 密钥、自定义 Base URL 或本地模型（Ollama 等）；官方发行版需锐识账号、按积分计费。许可为 PolyForm 非商业许可，历史提交按 MIT。
+跨平台桌面语音 Agent，用户以英文或普通话语音/文本指令控制屏幕：后台模式通过 macOS AX 与 Windows UIA 执行操作而不占用光标，Drive 模式经许可后进行真实鼠标键盘输入，双击 Esc 随时停止。支持单屏隔离共享、任务历史审计、Agent Island 浮层与 A2UI 微件。模型接入方式包括 BYOK 云端 API、本地 Ollama/vLLM 端点与设备端 ASR（Qwen3-ASR/SenseVoice/Whisper）；官方安装版需 Raixis 账号并内置豆包实时语音，源码构建无登录。
 
 ## 筛选速览
 
@@ -16,21 +16,21 @@
 | 模型依赖 | local-ok | 支持本地模型 |
 | 硬件要求 | — | 无带数字的原话,不猜 |
 | 安装摩擦 | `low` | 无编译、无系统依赖或容器化 |
-| 成熟度 | — | 结构信号不足 |
+| 成熟度 | `idea` | |
 
 ## 能力要点
 
-- 后台静默（原生 AX）与前台真实键鼠双模式，双击 Esc 随时接管
-- 本地感知管线（macOS Swift Metal 帧差 + Windows 30fps 采样）与本地 ASR（Qwen3-ASR/SenseVoice/Whisper）
-- 自有密钥、自定义 Base URL、Ollama/LM Studio/vLLM 本地模型与 MCP 接入
-- MCP 服务暴露 11 个 freefall_* 工具，可连接其他 Coding Agent
+- Background/Drive 双模式：后台 AX/UIA 控制不劫持光标，Drive 需显式授权真实输入
+- 本地低延迟感知：macOS Swift Metal 32×32、Windows D3D11 30fps FastBrain
+- 多模型接入：BYOK 云端 API、Ollama/vLLM/LM Studio 本地端点、Codex CLI，及设备端 Qwen3-ASR/SenseVoice/Whisper
+- 提供 11 个 stdio MCP 工具供 Claude Code、Cursor、Codex 调用
 
 ## 适用场景
 
-- 用中文语音指令让电脑代为操作指定应用（如填写、搜索、试玩网页游戏）
-- 不希望键盘鼠标被接管时，用后台模式静默完成操作并全量留痕
-- 已有 API Key 或本地模型（Ollama 等）的用户接入自有模型做桌面自动化
-- 通过 MCP 把桌面操作能力挂到其他 Coding Agent 上
+- 双手离开键盘，用语音完成演示文稿、笔记整理等桌面操作
+- 在本地模型环境下自托管桌面语音控制流程
+- 通过 MCP 让编码 Agent 具备屏幕操作工具
+- Windows 上实现类似 Freefall 的跨平台语音桌面控制
 
 ## 场景标签
 
@@ -38,9 +38,9 @@
 
 ## 证据(README 行号)
 
-> L5:  面向 macOS · Windows 的原生中文语音桌面控制框架 开源版免登录可用自有密钥与本地模型 · 版本对比 · 工作方式 · 下载指南 · 交流群
-> L41: |**本地服务**|原生支持 **Ollama / LM Studio / llama-server / vLLM**、任意 OpenAI 兼容 `/v1` 接口（免 Key 可选）及 **ChatGPT 订阅（经 Codex C
-> L51: |**后台**|「在搜索框输入苹果并搜索。」|客户端按控件能力通过原生 AX / 进程事件执行|**后台静默**|鼠标留给你；焦点不符、共享变更或效果不明时停止|
+> L7:  One sentence. Hands free. Cross-platform Skydive &amp; Freefall desktop voice agent for macOS &amp; Windows — contr
+> L61: |**Models, Local ASR &amp; Languages**|**English &amp; Mandarin**; BYOK, **Ollama / vLLM**, Codex CLI, on-device **
+> L102: Unlike foreground-only **Skydive** tools that hijack your cursor, StarDive defaults to silent **Background** contr
 
 ## 星数曲线
 
@@ -56,4 +56,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-27 · 置信度 high · 依据 README sha `86d27b8b8fb0` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-30 · 置信度 high · 依据 README sha `472d1b75fbd3` · [字段定义](../../DATASET.md)*

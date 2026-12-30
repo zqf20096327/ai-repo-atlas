@@ -1,10 +1,10 @@
 # primaprashant/awesome-voice-typing
 
-⭐ 229 · Python · MIT · 推送 2026-12-29 · [GitHub](https://github.com/primaprashant/awesome-voice-typing) · [官网](https://www.agenticcodingweekly.com/p/5-best-open-source-speech-to-text-tools-in-2026) · 个人维护
+⭐ 229 · Python · MIT · 推送 2026-12-29 · [GitHub](https://github.com/primaprashant/awesome-voice-typing) · [官网](https://www.agenticcodingweekly.com/p/5-best-open-source-speech-to-text-tools-in-2026) · 个人维护 · 中文 README
 
-**面向各平台用户的语音输入/听写开源工具清单**
+**开源语音输入/语音转文字工具的跨平台策展清单**
 
-策展的开源语音转文字与语音输入工具目录，覆盖 Linux/macOS/Windows/Android/iOS 与 CLI，按 Local/Hybrid/Cloud 三种模式组织，附 30 天趋势星数榜、Hacker News 讨论索引与相关识别引擎列表。收录约 50 个工具，每条给出平台、运行模式、底层引擎与一句话摘要；范围限定于开源听写类应用，排除闭源产品、会议机器人与独立语音 API。
+收录面向 Linux、macOS、Windows、Android、iOS 的开源语音输入与听写工具，按 Local/Hybrid/Cloud 模式与所用的 ASR 引擎（Whisper、Parakeet、SenseVoice 等）在目录表中逐条列出平台、引擎与功能摘要；另提供 30 天增长排行、Hacker News 讨论收录、底层语音识别引擎（whisper.cpp、Faster Whisper、Vosk 等）的关联项目板块，并声明排除闭源产品、会议机器人与独立语音 API。
 
 ## 筛选速览
 
@@ -20,16 +20,16 @@
 
 ## 能力要点
 
-- 约 50 个开源听写工具，按平台/模式/引擎三列结构化组织
-- 30 天星数增长趋势榜与 HN 讨论索引
-- Related Projects 章节列出 Whisper、whisper.cpp、Parakeet、Vosk 等识别引擎
-- 明确收录范围（Scope 章节排除闭源与非听写工具）
+- 50+ 工具按平台/模式/引擎三列组织的目录表
+- 30 天 Star 增长排行与 HN 讨论收录
+- 关联项目板块介绍底层 ASR 引擎与模型
+- Scope 章节明确收录与排除标准
 
 ## 适用场景
 
-- 为我的桌面/手机找可离线运行的语音听写工具
-- 按底层引擎（Whisper/Parakeet/Vosk 等）筛选语音输入方案
-- 了解近期社区讨论度较高的语音转文字项目
+- 为自己的操作系统挑选开源听写/语音输入工具
+- 对比各工具支持的本地与云端 ASR 引擎
+- 关注语音输入类项目的社区热度与增长趋势
 
 ## 场景标签
 
@@ -38,6 +38,7 @@
 ## 证据(README 行号)
 
 > L7: A curated list of open-source speech-to-text tools for voice typing and dictation across desktop, mobile, and CLI.
+> L49: `Mode`: `Local` means on-device speech recognition. `Hybrid` means the tool supports both local and cloud or BYO-cl
 > L119: This list focuses on open-source apps, keyboards, and CLI tools for voice typing and dictation across desktop, mob
 
 ## 星数曲线
@@ -54,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-28 · 置信度 high · 依据 README sha `cb514a6516e7` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-30 · 置信度 high · 依据 README sha `3100ce8171a4` · [字段定义](../../DATASET.md)*

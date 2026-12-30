@@ -2,15 +2,15 @@
 
 ⭐ 130 · C++ · Apache-2.0 · 推送 2026-12-29 · [GitHub](https://github.com/ruisv/rcdl) · [官网](https://rcdl.org/) · 组织维护 · 中文 README
 
-**RK3588/RK3576 NPU 上的视觉、语音与大模型开发框架**
+**RK3588/RK3576 端侧与物理 AI 开发框架，本地跑视觉语音与大模型**
 
-面向 Rockchip RK3588 / RK3576 板卡的 AI 开发框架，以 C++17 与 Python 提供统一 API，覆盖 28 类视觉、10 类语音任务与大模型对话、文档解析、工具调用。自研 NPU 编译器、量化工具、运行时与内核驱动（.rnpu 格式），同时兼容官方 .rknn 模型；解码（VPU）、预处理（RGA）、推理（NPU）经 dma-buf 零拷贝串联。通过 conda 源在 linux-aarch64 板上安装，要求瑞芯微 BSP 内核的 rknpu 驱动；模型发布在 Hugging Face 供下载。
+面向机器人、智能相机和边缘设备的开发框架：用 C++、Python 或 ROS 2 在 Rockchip RK3588/S 与 RK3576 上本地运行视觉、语音与大语言模型。核心机制：VPU 硬编解码→RGA 预处理→NPU 推理的零拷贝 dma-buf 流水线；NPU 层为自研实现（编译器、量化工具、运行时、内核驱动全部开源），同时兼容官方 .rknn 模型。提供 36 类任务（检测、分割、OCR、语音识别/合成、LLM 对话与工具调用），经 conda 源安装。限制：仅支持 Linux aarch64 与瑞芯微 BSP 内核。
 
 ## 筛选速览
 
 | 维度 | 判定 | 备注 |
 |---|---|---|
-| AI 角色 | `ai-native` | 本体是模型或模型工具 |
+| AI 角色 | `ai-ecosystem` | LLM/agent 周边工具 |
 | 许可风险 | `permissive` | Apache-2.0 |
 | 部署形态 | `None` |  |
 | 模型依赖 | — | README 未给出锁定关系 |
@@ -20,27 +20,27 @@
 
 ## 能力要点
 
-- 自研 NPU 栈（编译器/量化/运行时/内核驱动），也可加载官方 .rknn 模型
-- 36 类视觉、语音与大模型任务统一 Engine + 任务类接口
-- VPU→RGA→NPU 全链路 dma-buf 零拷贝，提供 ffmpeg-rcdl 与 ROS 2 零拷贝节点
-- 约 2100 个测试覆盖板上完整硬件路径，模型带实测速度与精度说明
+- 自研 NPU 编译器、量化工具、运行时与内核驱动，全部开源，官方 .rknn 也可加载
+- VPU→RGA→NPU 零拷贝流水线，帧数据全程使用 dma-buf
+- 36 类任务（28 类视觉、10 类语音）开箱即用，含 Qwen3.5 对话与 PaddleOCR-VL 文档解析
+- ROS 2 生命周期节点零拷贝，conda 一步安装
 
 ## 适用场景
 
-- 在 RK3588/RK3576 板上做目标检测、分割、姿态等视觉应用
-- 整条语音链（唤醒词、识别、合成）在板上离线运行
-- 板上跑 Qwen3.5 对话与 PaddleOCR-VL 文档解析
-- RTSP 相机流到带框视频的一条命令流水线
+- 在 RK3588 板子上跑 YOLO 检测和 RTSP 相机视频流分析
+- 为机器人开发本地语音助手（唤醒词+识别+合成+LLM）
+- 板上整页文档解析并输出 Markdown
+- 从 ONNX 模型自编译 .rnpu 部署到 NPU
 
 ## 场景标签
 
-`目标检测` `文档解析` `语音合成` `模型量化` · 领域:内容生成
+`目标检测` `语音识别` `语音合成` `文档解析` · 领域:内容生成
 
 ## 证据(README 行号)
 
-> L2:  RK3588 / RK3576 NPU 通用 AI 开发框架：视觉 + 语音 + 大模型
-> L38: - **十行代码出结果。** `Engine` 加一个任务类，检测、分割、姿态、OCR、人脸、深度、跟踪等 28 类视觉任务和 10 类语音任务开箱即用。
-> L57: conda create -n rcdl -c https://mirrors.ruis.ai/conda -c conda-forge rcdl
+> L3:  用 C++、Python 或 ROS 2 为机器人、智能相机和边缘设备开发本地视觉与语音交互应用。当前支持 Rockchip RK3588（含 RK3588S）和 RK3576。
+> L39: - **自研 NPU 栈，自主可控。** 从 ONNX 到上板运行，编译器、量化工具、运行时和内核驱动都是 RCDL 自己的，全部开源，不需要 librknnrt、rknn-toolkit2 或瑞芯微的头文件（总览）。注册表里的每
+> L40: - **十行代码出结果。** `Engine` 加一个任务类，检测、分割、姿态、OCR、人脸、深度、跟踪等 28 类视觉任务和 10 类语音任务开箱即用。
 
 ## 星数曲线
 
@@ -56,4 +56,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-26 · 置信度 high · 依据 README sha `47a7671aa6b1` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-30 · 置信度 high · 依据 README sha `232980cafa15` · [字段定义](../../DATASET.md)*

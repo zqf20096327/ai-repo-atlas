@@ -2,9 +2,9 @@
 
 ⭐ 503 · Python · Apache-2.0 · 推送 2026-12-29 · [GitHub](https://github.com/inclusionAI/AReno) · 组织维护 · 中文 README
 
-**单节点本地运行 LLM RL 后训练的工具包**
+**单节点本地 LLM 强化学习后训练工具包**
 
-由蚂蚁集团 ASystem 团队发起、社区维护的单节点 LLM 后训练工具包，覆盖 RL（GRPO/GSPO/PPO）、SFT/DPO、推理服务与 agentic RL。采用自包含全栈设计，训练与推理集成在同一节点内，无需外部训练框架或推理服务器。提供统一 CLI 与 Python Trainer API 两条使用路径，支持自定义算法、模型适配器与奖励函数的扩展点。安装方式为源码脚本或官方 Docker 镜像，依赖 Python 3.10+ 与 PyTorch 2.6+。
+由 Ant Group ASystem 团队发起、社区维护的单节点 LLM 后训练工具包，覆盖 RL（GRPO/GSPO/PPO）、SFT/DPO、推理服务与 agentic RL。采用自包含全栈设计，训练与推理集成于单机内，无需外部训练框架或推理服务器。提供统一 CLI 与 Python Trainer SDK，支持自定义算法、模型适配器与奖励函数注册。要求 Linux+NVIDIA GPU、Apple Silicon（MLX）或 Ascend NPU 硬件后端。
 
 ## 筛选速览
 
@@ -20,26 +20,26 @@
 
 ## 能力要点
 
-- 统一 CLI 与 Python Trainer API 运行 SFT、DPO、GSPO、GRPO、PPO
-- 自包含训练+推理全栈，单节点运行，无外部后端
+- 统一 CLI 与 Python Trainer API 运行 SFT/DPO/GSPO/GRPO/PPO
+- 单节点集成训练+推理全栈，无需外部训练框架或推理服务器
 - 支持 NVIDIA GPU、Apple Silicon（MLX）与 Ascend NPU
-- 提供 agent skills，可通过 npx 安装到 Claude Code/Codex/Pi
+- areno-rsi 提供基于 Pi agent 的递归自我改进流程
 
 ## 适用场景
 
-- 在没有集群的条件下从基座模型训练出可服务化的模型
-- 研究者本地做 RL/SFT 后训练实验并对比配置
-- 通过 areno-rsi 让模型自我改进并保存 LoRA 适配器
+- 在单节点上从 base checkpoint 训练并部署 LLM
+- 研究者在本地跑 RL/SFT 后训练实验而无需搭建集群
+- 通过 coding agent 以自然语言发起和管理训练任务
 
 ## 场景标签
 
-`微调` `强化学习` · 领域:训练与推理
+`强化学习` `编码 Agent` `微调` · 领域:编码与开发
 
 ## 证据(README 行号)
 
 > L15: AReno is a local LLM post-training toolkit for RL, SFT/DPO-style training, serving, and agentic RL. It was original
 > L17: Built on a **self-contained, full-stack design**, AReno is optimized to extract maximum performance from a single n
-> L65: - 🔌 **Plug-and-play**: Run SFT, DPO, GSPO, GRPO, and PPO through a unified CLI or the Python Trainer API.
+> L66: - 🔌 **Plug-and-play**: Run SFT, DPO, GSPO, GRPO, and PPO through a unified CLI or the Python Trainer API.
 
 ## 星数曲线
 
@@ -55,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-25 · 置信度 mid · 依据 README sha `39de7246eed3` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-30 · 置信度 mid · 依据 README sha `903e91dd8663` · [字段定义](../../DATASET.md)*

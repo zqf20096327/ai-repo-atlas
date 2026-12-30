@@ -2,9 +2,9 @@
 
 ⭐ 76 · TypeScript · MIT · 推送 2026-12-29 · [GitHub](https://github.com/erayendes/app-store-connect-mcp) · [官网](https://npmjs.com/package/@erayendes/asc-mcp) · 个人维护
 
-**让 AI 通过 MCP 操作 App Store Connect 与 TestFlight**
+**让 AI 直接操作 App Store Connect/TestFlight 的 MCP 服务器**
 
-基于 Apple 官方 OpenAPI 规范生成的 App Store Connect MCP 服务器，覆盖 App Store Connect API 与 App Store Server API（StoreKit 2），提供 14 个 profile、790 个工具，按发布、TestFlight、订阅与内购、商店页面与评论等职能拆分，可按需增减。本地运行，通过 Keychain 读取密钥并签名短时令牌直连 Apple。写入类操作前要求确认，支持只读模式；匿名遥测可通过环境变量关闭。以 npm 包分发，一条 npx 命令完成安装配置。
+Heimdall 是一个本地运行的 MCP 服务器，基于 Apple 官方 OpenAPI 规范生成 801 个工具（14 个 profile、51 个子 profile），覆盖 App Store Connect API 与 App Store Server API（StoreKit 2）：订阅定价、内购、TestFlight、商店页面、评价分诊、Xcode Cloud 等。写入类操作前需确认，支持只读模式；密钥存于 macOS Keychain，通过 stdio 与本地 AI 应用通信。npm 分发，MIT 许可，附带 doctor 检查与 audit 写日志命令。
 
 ## 筛选速览
 
@@ -20,25 +20,24 @@
 
 ## 能力要点
 
-- 从 Apple OpenAPI 规范生成，14 profiles / 790 tools
-- 写入操作前确认机制与只读模式
-- 本地运行，密钥经 macOS Keychain 保存并签发短时令牌
-- 提供 doctor 检查与 audit 写操作日志命令
+- 由 Apple OpenAPI 规范生成 801 个工具，14 个 profile 按需加载
+- 写入前确认机制（CONFIRM 输入/弹窗）与只读模式
+- 本地运行，密钥存 Keychain，stdio 直连无中间网络
+- doctor 自检与 audit 写操作审计日志
 
 ## 适用场景
 
-- 让 AI 汇总一周一星评论并起草回复
-- 查询订阅在全球各国的定价并批量调价
-- 排查卡在审核中的构建与 Xcode Cloud 失败原因
+- 用自然语言让 AI 汇总差评并起草回复
+- 批量调整订阅在各国的定价
+- 查看被卡在审核中的构建并做分诊
 
 ## 场景标签
 
- · 领域:开发者工具/App Store 运营
+`工作流自动化` · 领域:效率与自动化
 
 ## 证据(README 行号)
 
 > L29: One package for the **App Store Connect API** and the **App Store Server API (StoreKit 2)**, built from Apple's own
-> L43: ### Runs on your machine
 > L49:   ai["Your AI app"] -->|"stdio, no network"| h
 
 ## 星数曲线
@@ -55,4 +54,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-17 · 置信度 high · 依据 README sha `ff8e9453afe3` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-30 · 置信度 high · 依据 README sha `21dcbd34931b` · [字段定义](../../DATASET.md)*

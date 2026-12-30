@@ -2,9 +2,9 @@
 
 ⭐ 197 · Python · Apache-2.0 · 推送 2026-12-29 · [GitHub](https://github.com/tenstorrent/tt-metal) · [官网](https://docs.tenstorrent.com/tt-metal/latest/ttnn/) · 组织维护
 
-**Tenstorrent AI 加速卡的神级算子库与内核编程模型**
+**Tenstorrent 硬件上的神经网络算子库与内核编程模型**
 
-TT-NN 是面向 Tenstorrent 硬件的 Python/C++ 神经网络算子库，TT-Metalium 是其底层内核编程模型；两者共同构成在 Wormhole/Blackhole 等 Tenstorrent 设备上开发与运行模型的技术栈。仓库给出 Llama、Qwen、Whisper、Mixtral 等模型在具体硬件上的 TTFT/吞吐性能数据，配套可视化、调试与性能分析工具（TT-NN Visualizer、TT-Exalens、TT-SMI、Tracy 等），并维护发布版本与赏金计划。Apache 2.0 许可。
+tt-metal 包含两部分：TT-NN 是 Python/C++ 神经网络算子库，提供针对 Llama、Qwen、Mixtral、Whisper 等模型的演示与性能指标（TTFT、吞吐、TP/DP 并行度）；TT-Metalium 是面向 Tenstorrent 硬件的低层内核编程模型，附带计算/数据搬运内核示例（Hello World、Matmul、Eltwise、分片等）。还提供可视化器、调试器、系统管理接口、Tracy Profiler、Watcher 等工具链，以及 Scale-Out/Scale-Up 多设备编程技术报告，面向在 Tenstorrent Wormhole/Blackhole 设备上开发与优化模型的开发者。
 
 ## 筛选速览
 
@@ -13,32 +13,33 @@ TT-NN 是面向 Tenstorrent 硬件的 Python/C++ 神经网络算子库，TT-Meta
 | AI 角色 | `ai-ecosystem` | LLM/agent 周边工具 |
 | 许可风险 | `permissive` | Apache-2.0 |
 | 部署形态 | `None` |  |
-| 模型依赖 | local-ok | 支持本地模型 |
+| 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |
 | 安装摩擦 | `low` | 无编译、无系统依赖或容器化 |
 | 成熟度 | — | 结构信号不足 |
 
 ## 能力要点
 
-- TT-NN：面向 Tenstorrent 硬件的 Python/C++ 神经网络算子库
-- TT-Metalium：低级内核编程模型，附大量内核示例
-- 提供 Llama/Qwen/Whisper/Mixtral 在 Wormhole/Blackhole 上的性能数据
-- 配套 Visualizer、TT-Exalens、TT-SMI、Tracy 等调试与性能工具
+- TT-NN 神经网络算子库（Python & C++）与模型性能指标表
+- TT-Metalium 低层内核编程模型与官方编程示例集
+- TT-NN Visualizer、TT-Exalens、TT-SMI、Tracy、Watcher 等调试与分析工具
+- 附 Apache 2.0 许可与 bounty 计划
 
 ## 适用场景
 
-- 在 Tenstorrent 加速卡上部署和优化 LLM 等模型
-- 为 Tenstorrent 硬件开发底层内核
-- 分析模型执行性能与调试设备运行状态
+- 在 Tenstorrent Wormhole/Blackboard 硬件上运行 LLM 与语音模型
+- 为 Tenstorrent 设备编写和调试自定义内核
+- 多设备 mesh 的 Scale-Up/Scale-Out 编程
 
 ## 场景标签
 
-`推理引擎` · 领域:训练与推理
+`图像生成` `语音识别` `推理引擎` · 领域:内容生成
 
 ## 证据(README 行号)
 
 > L8: **TT-NN** is a Python & C++ Neural Network OP library.
 > L83: **TT-Metalium** is our low-level programming model, enabling kernel development for Tenstorrent hardware.
+> L54: Blackhole software optimization is under active development. Please join us in shaping the future of open source AI
 
 ## 星数曲线
 
@@ -54,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-10-21 · 置信度 high · 依据 README sha `c17157d275e2` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-30 · 置信度 high · 依据 README sha `30e4ce24ba56` · [字段定义](../../DATASET.md)*

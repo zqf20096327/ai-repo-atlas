@@ -2,9 +2,9 @@
 
 ⭐ 151 · Python · MIT · 推送 2026-12-29 · [GitHub](https://github.com/anhnx000/viet-nhu-nguoi) · [官网](https://github.com/anhnx000/viet-nhu-nguoi#readme) · 个人维护
 
-**让 AI 写出越南语自然文风的 Claude Code/Codex/Cursor 技能**
+**让 AI 写出人味越南语文笔的 agent 技能**
 
-一个安装到 Claude Code、Codex、Cursor、Gemini CLI、OpenCode 等编码助手上的技能（SKILL.md），用于改写带有机器腔的越南语文本：去除套话句式、按身份调整称呼，并保留用户给的名字、数字、日期和否定表述。可对 .md/.txt/.pptx 文件直接修改，附带 scan.py 脚本按表面特征打 0-100 分。仓库内置 Vietnamese Humanizer Benchmark（89 题，含隔离题与触发判断题），用 claude -p 或 codex exec 运行并评分。MIT 许可，要求副本保留来源标注。
+一个安装到 Claude Code、Codex、Cursor、Gemini CLI、OpenCode 的技能包：按用户指令生成或改写越南语文本时去除模板化 AI 腔调，保留人名、数字、日期与否定词，并按称谓关系调整语气。支持直接修改 .pptx/.md 文件、将Teams/Outlook 格式文本写入剪贴板、把称谓规则写入 memory 或 CLAUDE.md。附带 Vietnamese Humanizer Benchmark（167 题）与 scan.py 检测脚本，MIT 许可。
 
 ## 筛选速览
 
@@ -13,33 +13,33 @@
 | AI 角色 | `ai-native` | 本体是模型或模型工具 |
 | 许可风险 | `permissive` | MIT |
 | 部署形态 | `library` | 以包/库形式分发 |
-| 模型依赖 | locked-api |  |
+| 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |
 | 安装摩擦 | `low` | 无编译、无系统依赖或容器化 |
 | 成熟度 | — | 结构信号不足 |
 
 ## 能力要点
 
-- 改写 AI 腔越南语文本并保留姓名、数字、日期与否定原样
-- 支持直接修改 .pptx 幻灯片与邮件、Facebook 帖子等文本
-- 附 Vietnamese Humanizer Benchmark（89 题）与 Python 评分脚本
-- 可把称呼规则写入项目 memory、CLAUDE.md、AGENTS.md 供跨会话复用
+- 针对 Claude Code/Codex/Cursor/Gemini CLI/OpenCode 的技能包，支持 plugin、git clone、npx skills add 三种安装方式
+- 保留人名、数字、日期与否定词，按称谓角色（上级/平级/下级/客户）调整语气
+- 附带 Vietnamese Humanizer Benchmark：167 道常规题、14 道隔离题、73 条触发测试
+- scan.py 脚本对 .md/.txt/.pptx 按 0-100 打分并逐行列出 AI 腔调特征
 
 ## 适用场景
 
-- 用 AI 起草但需要读起来像本人写的越南语邮件和汇报
-- 批量把 AI 生成的越南语 PPT/长文改掉机器腔
-- 测试不同模型用越南语写人味文本的实际水平
+- 让 AI 代写的越南语邮件、消息、周报读起来像自己写的
+- 批量修改 .pptx 幻灯片里的 AI 腔调标题与要点
+- 检测一段越南语文本中有哪些模板化表达
+- 评测不同模型写越南语的拟人程度
 
 ## 场景标签
 
-`AI 写作` · 领域:内容生成
+`AI 写作` `模型评测` · 领域:评测与运维
 
 ## 证据(README 行号)
 
 > L3: Skill cho Claude Code, Codex, Cursor: nhờ AI viết tiếng Việt mà đọc lên vẫn ra giọng mình. Bỏ câu sáo, xưng hô đúng 
 > L14: Mở Claude Code, Codex, Cursor, Gemini CLI hay OpenCode trên máy tính (bản web của Claude, ChatGPT không cài được), 
-> L144: Repo kèm một bộ đề để đo trợ lý AI viết tiếng Việt theo hai ý: bài viết ra có đọc như người Việt viết không, và tê
 
 ## 星数曲线
 
@@ -55,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-22 · 置信度 high · 依据 README sha `bd0f2cb46759` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-30 · 置信度 high · 依据 README sha `9a4a3967fb84` · [字段定义](../../DATASET.md)*

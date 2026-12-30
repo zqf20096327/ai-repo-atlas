@@ -2,9 +2,9 @@
 
 ⭐ 6,388 · Python · BSD-2-Clause · 推送 2026-12-29 · [GitHub](https://github.com/usemoss/moss) · [官网](https://moss.dev) · 组织维护
 
-**面向语音与长时 agent 的低延迟推理 API（含内置检索）**
+**面向语音与长时 agent 的低延迟托管 LLM 推理 API**
 
-Moss Inference 是托管式 LLM 推理服务：平台侧将模型与检索、动作工具、嵌入/SLM 同机共置以降低延迟，支持在请求中命名索引使网关先检索再回答；提供 Python/TypeScript/Elixir/Swift SDK 及 OpenAI 兼容端点，已有 OpenAI 客户端可改 base URL 与 key 直接迁移。本仓库包含客户端 SDK、示例与集成（agent 框架、语音、浏览器任务、评测 recipe），不含网关与模型本体。调用按项目积分计费，需注册获取 project id/key。
+Moss Inference 是托管式 LLM 推理服务：在单一平台上将模型与检索、action 工具、嵌入/SLM 同机部署以降低延迟，支持在请求中命名索引使网关在回答前执行检索。提供 Python/JS/Elixir/Swift SDK 与 OpenAI 兼容 API，可复用现有 OpenAI 客户端仅改 base URL。调用按项目 credit 计费，需注册获取 project id/key。仓库本身只含客户端、示例与集成，不含网关和模型。
 
 ## 筛选速览
 
@@ -20,26 +20,26 @@ Moss Inference 是托管式 LLM 推理服务：平台侧将模型与检索、动
 
 ## 能力要点
 
-- 托管推理 API，LLM 与检索、工具、嵌入同机共置以保持低延迟
-- OpenAI 兼容端点，现有 OpenAI SDK 改 base URL 与 key 即可使用
-- 内置索引检索：请求指定索引后网关先检索再生成回答
-- Python/JavaScript/Elixir/Swift SDK 源码随仓库提供
+- OpenAI 兼容 API，现有 OpenAI SDK 改 base URL 即可使用
+- 内置检索：请求中命名索引，网关先检索再作答
+- Python/JavaScript/Elixir/Swift 多语言 SDK
+- SDK 可脱离 Inference 在本地进程内搜索索引
 
 ## 适用场景
 
-- 构建实时语音对话 agent 并接入 LiveKit/Pipecat 等框架
-- 用自己的 FAQ 索引做有据回答（无法回答时明确拒答）
-- 从 OpenAI SDK 迁移到带内置检索的推理服务
-- 在自有问题上评测回答质量、延迟与成本
+- 构建实时语音 agent 并要求低首 token 延迟
+- 基于自有 FAQ 索引生成有依据的回答
+- 通过 recipes 接入 LangChain、Vercel AI SDK 等 agent 框架
 
 ## 场景标签
 
-`RAG` `推理引擎` · 领域:知识与检索
+`推理引擎` · 领域:训练与推理
 
 ## 证据(README 行号)
 
+> L14: Low-latency LLM inference with built-in retrieval for real-time and long-running agents.
 > L111: Moss Inference is a hosted API. This repo has the clients, examples and integrations, not the gateway or models.
-> L113: Your query goes to one platform, where Moss Inference runs a co-located LLM with retrieval, action tools, and embe
+> L55: Runnable versions, with streaming, are in `examples/inference/quickstart/`. Already using the OpenAI SDK? Keep it a
 
 ## 星数曲线
 
@@ -55,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-09 · 置信度 high · 依据 README sha `acb8dc9f0dc0` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-30 · 置信度 high · 依据 README sha `9c0ea6597958` · [字段定义](../../DATASET.md)*

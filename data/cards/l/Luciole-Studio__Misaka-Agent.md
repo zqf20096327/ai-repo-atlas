@@ -1,10 +1,10 @@
 # Luciole-Studio/Misaka-Agent
 
-⭐ 259 · Python · Apache-2.0 · 推送 2026-12-29 · [GitHub](https://github.com/Luciole-Studio/Misaka-Agent) · 组织维护 · 中文 README
+⭐ 259 · Python · Apache-2.0 · 推送 2026-12-29 · [GitHub](https://github.com/Luciole-Studio/Misaka-Agent) · 组织维护
 
-**面向人文社科研究的多智能体研究系统**
+**面向人文社科研究的多智能体系统，产出可溯源研究文章**
 
-以协调者 Last Order 与多名专家 Sisters 组成的研究团队为核心：把研究问题拆解为 DAG 图上的分支节点，每个节点经历计划、任务卡、结论、红队评审等七阶段，最终产出引用可溯源到页码与字符偏移的研究文章。项目文件以 Markdown 与 git 仓库形式保存，计划需经用户批准才执行。提供桌面 GUI（预发布安装包，含捆绑 CLI 与 Python 运行时）与独立 CLI（uv 从源码安装），需 uv/git/ripgrep/fd/poppler 及模型 API 访问。
+由 Luciole Studio 开发的多智能体研究系统，以 DAG 组织研究分支：协调者 Last Order 分解问题、制定计划，专家 Sister 执行检索与阅读，红队对结论做审查与症状式阅读。引用可追溯到页面与字符偏移，项目以 git 仓库保存计划、任务卡、结论各版本等 Markdown 文件。提供桌面 GUI（预发布安装包）与 Python CLI（uv 安装），支持 Claude、GPT、Gemini 或本地模型；运行依赖 uv、git、ripgrep、fd、poppler 及模型 API 访问。
 
 ## 筛选速览
 
@@ -20,16 +20,16 @@
 
 ## 能力要点
 
-- DAG 图展开的多分支研究流程，每分支独立团队与红队
-- 引用可溯源至页码与字符偏移，过程文件保留为 git 仓库
-- 分层加载的技能机制（DESCRIBE.md/SOUL.md/SKILL.md）
-- 覆盖表以空单元格声明研究缺口
+- 研究分支以有向无环图展开，收敛线索在交汇处整合或精确陈述分歧
+- 引用追踪到页面与字符偏移，结论演化过程以 git 历史保存
+- 红队审查结合 Althusser 症状式阅读，区分可修补疏漏与前提遮蔽的方向
+- 桌面工作bench提供多窗格对比、引文溯源查看，支持随时进入任一 agent 窗格
 
 ## 适用场景
 
-- 在人文社科领域对一个问题做多路径研究并产出文章
-- 追溯研究报告每条引用到原文位置
-- 用红队评审检验结论的隐含前提与缺口
+- 对人文社科问题做多路径文献研究与综述写作
+- 需要每条结论可回溯到原始文献页码的引用核查
+- 让红队审查暴露研究结论的隐含前提与盲区
 
 ## 场景标签
 
@@ -38,8 +38,8 @@
 ## 证据(README 行号)
 
 > L5:  Pairing a DAG with symptomatic reading to unearth plural narratives: an AI agent architecture built for the humanit
-> L23: Break the question down with **Last Order**, the coordinator, and refine the research plan; send
 > L97: `/research` is the core of MISAKA. A run takes one question and explores the different ways it
+> L34:  A division of means and ends Each Sister brings her own specialty, skills and model (Claude, GPT, Gemini or a loca
 
 ## 星数曲线
 
@@ -55,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-26 · 置信度 mid · 依据 README sha `c0b7b4fbb1f6` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-30 · 置信度 mid · 依据 README sha `1a11e9ada8e5` · [字段定义](../../DATASET.md)*

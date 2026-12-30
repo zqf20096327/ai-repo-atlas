@@ -1,10 +1,10 @@
 # bytesbay/pi-gpui
 
-⭐ 316 · Rust · MIT · 推送 2026-12-29 · [GitHub](https://github.com/bytesbay/pi-gpui) · [官网](https://pi-gpui.dev) · 组织维护 · 中文 README
+⭐ 316 · Rust · MIT · 推送 2026-12-29 · [GitHub](https://github.com/bytesbay/pi-gpui) · [官网](https://pi-gpui.dev) · 组织维护
 
-**为 pi 编码 agent 提供的原生桌面 GUI（Rust/GPUI）**
+**给 pi 编码 agent 的原生桌面 GUI 客户端**
 
-用 Rust 和 GPUI（Zed 的 UI 框架）编写的 pi 编码 agent 图形客户端，无 Electron 与 webview，通过 RPC 驱动用户已有的 pi，复用其模型、扩展、技能与会话。提供多项目会话侧栏、斜杠命令、内联 shell 命令、会话树与分支、跨会话全文检索、文件标签与 git 变更标注、插件系统、SSH 远程 pi、模型登录与订阅用量显示等功能。依赖系统已安装 pi 1.4+。macOS 走 brew 或签名安装包，Linux 提供脚本安装，Windows 提供解压版，均支持应用内自更新。
+用 Rust 与 GPUI（Zed 的 UI 框架）编写的 pi 编码 agent 图形客户端，经 RPC 运行用户已安装的 pi，沿用其在终端使用的模型、扩展、技能与会话。提供项目/会话侧栏、斜杠命令、文件面板与 git 变更审阅、会话树、跨会话搜索、插件（可内嵌实时视图）、多语言界面（含简体中文）。应用约 25 MB，需 pi 1.4+；macOS 走 Homebrew 或签名包，Linux 脚本安装（需 glibc 2.35+ 与 Vulkan），Windows 提供 zip；Intel 与 Linux/Windows 构建标注为 beta。
 
 ## 筛选速览
 
@@ -20,16 +20,16 @@
 
 ## 能力要点
 
-- 通过 RPC 运行已有 pi，共享同一套模型、扩展、技能与会话
-- 插件可在任意语言中为 pi 添加工具与工具调用内的实时视图
-- 跨全部项目的会话搜索、会话树与消息级 fork/回退
-- 支持 SSH 连接远程主机上的 pi（beta），界面含简体中文等 11 种语言
+- 原生 Rust/GPUI 实现，无 Electron 与 webview，经 RPC 驱动已有的 pi
+- 插件可在工具调用中绘制实时视图（任意语言），并提供多语言界面
+- 文件标签页、git 变更按行评论、Stage/Unstage、diff 分栏查看
+- 可经 SSH 连接远程机器上的 pi 会话，并支持多 pi setup（如按订阅区分）
 
 ## 适用场景
 
-- 在图形界面管理多个项目里的 pi 编码会话
-- 把终端里开始的 pi 会话迁移到桌面端继续
-- 通过 SSH 在笔记本上操作服务器上的 pi
+- 在桌面窗口里管理多个项目的 pi 编码 agent 会话
+- 查看 agent 修改的文件与 git 变更并逐行评论
+- 把终端里开始 pi 会话迁移到 GUI 中继续
 
 ## 场景标签
 
@@ -54,4 +54,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-28 · 置信度 high · 依据 README sha `1b3323bb6987` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-30 · 置信度 mid · 依据 README sha `6a1642fbb09b` · [字段定义](../../DATASET.md)*

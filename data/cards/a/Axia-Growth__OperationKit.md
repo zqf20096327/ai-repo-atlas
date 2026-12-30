@@ -2,9 +2,9 @@
 
 ⭐ 140 · TypeScript · Apache-2.0 · 推送 2026-12-29 · [GitHub](https://github.com/Axia-Growth/OperationKit) · [官网](https://operationkit.com) · 组织维护
 
-**面向 AI 实施顾问的自托管业务 agent 编排与知识库平台**
+**面向 AI 实施顾问的自托管业务 agent 编排工具**
 
-自托管的 agent 编排平台：将用户用自然语言描述的业务目标拆解为带验收标准的任务卡片，卡片在各自沙箱中运行编码 agent（默认 Claude Code），由独立 AI reviewer 按验收标准核验后交人工签收。内置客户端文件编译的知识库（带来源引用）、并行子卡编排、跨重启记忆、定时工作流、MCP 连接与加密密钥存储。每客户独立部署于其自有服务器，无共享云；Apache-2.0。
+为在客户业务内部署运行 AI agent 提供的基础设施：通过卡片陈述业务目标，规划阶段生成可审批的分解计划，每张卡片在独立沙箱内运行编码 agent（默认 Claude Code，亦支持 Codex/Grok），由独立 AI 审查者按验收标准核验结果。内置知识库编译（Excel/PDF/Word 等文件转链接笔记）、跨重启记忆、定时工作流、MCP 连接与加密密钥存储。定位为按客户自托管、无集中云的部署模式，供顾问向客户安装与交付。
 
 ## 筛选速览
 
@@ -20,26 +20,26 @@
 
 ## 能力要点
 
-- 任务卡拆解→并行子卡→AI reviewer 核验→人工签收的工作流
-- 客户端文件（Excel/CSV/PDF/Word 等）编译成带引用的知识库，纯 markdown 存储
-- 自托管于客户自有服务器，无共享云与中央数据库
-- MCP 连接与加密密钥存储，agent 按名使用密钥但不见其值
+- 卡片式任务分解：规划器生成带验收标准的计划，大任务拆分并行子卡片
+- 独立 AI 审查者按标准核验每张完成的卡片，代码变更经 CI 后以 PR 交付
+- 客户文件（Excel/CSV/PDF/Word/聊天记录）编译为带引用的知识库，纯 markdown 存储
+- 工作区多租户隔离、加密密钥存储、远程 MCP 服务器连接
 
 ## 适用场景
 
-- 顾问为客户搭建可自主运行的业务自动化任务板
-- 将网站新线索自动录入 CRM 并起草跟进
-- 按计划定时执行重复性业务流程并留有审核记录
+- 作为 AI 实施顾问为客户内部署一套自托管的 agent 工作系统
+- 将网站新线索自动写入 CRM 并起草跟进内容等业务流程自动化
+- 用聊天机器人把大型任务交给看板并行执行并由人签收
 
 ## 场景标签
 
-`Agent 框架` `编码 Agent` `工作流自动化` `知识库管理` · 领域:Agent 开发
+`Agent 框架` `工作流自动化` `聊天机器人` `知识库管理` · 领域:Agent 开发
 
 ## 证据(README 行号)
 
 > L19: 3. **The harness owns the plumbing.** Each card runs a coding agent (Claude Code by default; Codex and
-> L37: |**Breakdown and orchestration**|The Planning stage turns a stated outcome into a plan and acceptance criteria for 
 > L41: |**Connections**|Link GitHub and Google Workspace once in Settings, add remote MCP servers, and store API keys in a
+> L131: |Agent / HTTP / MCP API reference|docs/api/README.md|
 
 ## 星数曲线
 
@@ -55,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-09 · 置信度 high · 依据 README sha `aa1c3b5c673d` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-30 · 置信度 high · 依据 README sha `f1ef9fc412d5` · [字段定义](../../DATASET.md)*

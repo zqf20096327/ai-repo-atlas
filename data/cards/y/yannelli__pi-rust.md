@@ -2,9 +2,9 @@
 
 ⭐ 121 · Rust · MIT · 推送 2026-12-29 · [GitHub](https://github.com/yannelli/pi-rust) · [官网](https://pi-rust.com/) · 个人维护
 
-**pi 编码智能体 CLI 的 Rust 1:1 移植，单二进制运行**
+**pi 编码代理的 Rust 一比一移植版，单二进制可直接替换**
 
-将 TypeScript 编写的 pi 编码智能体工具移植为 Rust 实现，声称与上游 1:1 对等：复用同一个 `pi` 命令与 `~/.pi/agent` 配置，会话文件、设置键、RPC/JSON 事件与上游字节一致，并有每日 Parity 对比流程。单二进制内含多提供商 LLM 流式 API、调用工具的 agent 循环和 CLI。TypeScript 扩展、技能、提示模板经内嵌 QuickJS 引擎运行，无需 Node.js（也可切到 Node 22+）。文档列出与上游的差异清单及 SDK 尚存的缺口（子会话、资源加载、模型运行时）。
+用 Rust 重写的 pi 编码代理 harness，目标与上游 TypeScript 版逐字节对齐：同名 `pi` 命令、共用 `~/.pi/agent` 配置，会话文件、设置键与 RPC/JSON 事件与上游一致，并有每日对比更新的 parity 报告。单二进制内含多供应商 LLM 流式 API、调用工具的 agent 循环与 CLI。TypeScript 扩展、技能、提示模板经内嵌 QuickJS 引擎运行，无需 Node.js；也可切到 Node 22+ 后端。文档列出与上游的具体差异及 SDK 未支持项。
 
 ## 筛选速览
 
@@ -13,23 +13,23 @@
 | AI 角色 | `ai-ecosystem` | LLM/agent 周边工具 |
 | 许可风险 | `permissive` | MIT |
 | 部署形态 | `None` |  |
-| 模型依赖 | locked-api |  |
+| 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |
 | 安装摩擦 | `low` | 无编译、无系统依赖或容器化 |
 | 成熟度 | — | 结构信号不足 |
 
 ## 能力要点
 
-- 与上游 pi 共用同一配置目录与会话格式，可互换使用
-- 内嵌 QuickJS 运行 TypeScript 扩展，不依赖 Node.js
-- 单二进制包含多提供商 LLM 流式 API、agent 循环与 CLI
-- 支持 MCP 服务器配置与扩展市场
+- 单二进制替代：读取同一 ~/.pi/agent 配置，会话与 RPC 事件逐字节对齐
+- 扩展运行于内嵌 QuickJS，无需 Node.js；可切换 Node 22+ 后端
+- 内置多供应商 LLM 流式 API 与工具调用 agent 循环
+- 每日运行 parity 对比并发布差异报告
 
 ## 适用场景
 
-- 在终端以 CLI 方式运行 pi 编码智能体
-- 不装 Node.js 环境运行现有的 pi TypeScript 扩展
-- 在 Zed 等编辑器中通过 ACP 模式接入
+- 想在无 Node.js 环境运行 pi 编码代理
+- 复用现有 pi 的会话、设置与 TypeScript 扩展
+- 通过 CLI 在终端使用编码代理并支持 MCP 服务器配置
 
 ## 场景标签
 
@@ -38,7 +38,7 @@
 ## 证据(README 行号)
 
 > L7: pi-rust is a drop-in Rust port of the pi coding agent harness, built for 1:1 parity with pi. In this file, "upstream
-> L13: One binary has these parts:
+> L15: - A streaming API for large language models (LLMs) from many providers.
 > L16: - An agent loop that calls tools.
 
 ## 星数曲线
@@ -55,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-28 · 置信度 high · 依据 README sha `a511d19d298f` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-30 · 置信度 high · 依据 README sha `5bbd98f15cc1` · [字段定义](../../DATASET.md)*

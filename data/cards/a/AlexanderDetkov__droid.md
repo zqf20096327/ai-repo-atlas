@@ -2,9 +2,9 @@
 
 ⭐ 138 · Kotlin · GPL-3.0 · 推送 2026-12-29 · [GitHub](https://github.com/AlexanderDetkov/droid) · [官网](https://getdroid.app/) · 个人维护
 
-**在 Android 上代替你操作手机应用的 AI agent**
+**替你操作 Android 应用完成任务的 AI 代理应用**
 
-Droid 是一个运行在 Android 上的 GUI agent：在独立于用户手机的隐藏屏幕上点击、输入，跨应用查找信息并完成任务，同时用户可继续使用手机。支持免费模型（免账号）、ChatGPT 账号或 Claude 计划三种 AI 后端；长按电源键语音唤起，支持多语言界面与语音输入。无需自建服务器，登录信息保留在手机本地；无 root 时需开启 USB 调试与无线调试配对，部分银行应用可能拒绝在 USB 调试开启时运行。以 APK 分发，GPL 3.0 许可。
+运行在 Android 上的开源 AI 代理，通过独立虚拟屏幕模拟点击与输入，从而操作用户手机上的各类应用，跨应用查找信息并执行完整任务；支持并行任务、定时与重复例程、语音唤起，输出面向任务的小应用形式结果。无自有服务器，登录信息留在手机；无 root 模式依赖无线调试配对，需 Android 13+，并提供 GPL 3.0 许可与 APK 安装包。
 
 ## 筛选速览
 
@@ -20,16 +20,16 @@ Droid 是一个运行在 Android 上的 GUI agent：在独立于用户手机的�
 
 ## 能力要点
 
-- 通过模拟点击与输入操作几乎任意 Android 应用
-- 三个 AI 后端可选：免费模型（免账号）、ChatGPT 账号、Claude 计划
-- 无自建服务器，登录信息保留在手机本地，代码开源
-- 支持任务并行执行与多语言界面及语音输入
+- 以独立屏幕模拟点击与输入，适配几乎任意应用
+- 支持并行任务与定时/重复例程
+- 多后端选择：免费 OpenCode 模型或 ChatGPT/Gemini/Claude 账号
+- 无自有服务器，代码开源，GPL 3.0
 
 ## 适用场景
 
-- 让 AI 跨多个应用代为填写表单、完成事务
-- 保持手机正常使用的同时在后台并行执行任务
-- 在不为各应用单独操作的情况下汇总手机应用中的信息
+- 让 AI 代我在多个应用间填表、办杂事
+- 设定工作日早晨自动执行的例行任务
+- 不用 root 在普通手机上运行 GUI 代理
 
 ## 场景标签
 
@@ -39,7 +39,7 @@ Droid 是一个运行在 Android 上的 GUI agent：在独立于用户手机的�
 
 > L5:  Droid is an AI that uses your Android apps for you, on a screen of its own, while you keep using your phone. No pla
 > L17: - **Uses your apps.** It taps and types the way you do, on a screen of its own, so it works with almost any app.
-> L23: - **Your choice of AI.** Free models with no account, your ChatGPT account, or a Claude plan.
+> L24: - **Your choice of AI.** Free OpenCode models with no account or API key, your ChatGPT account (Codex), your Google
 
 ## 星数曲线
 
@@ -55,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-28 · 置信度 high · 依据 README sha `0168c6380b9d` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-30 · 置信度 high · 依据 README sha `b102996a030c` · [字段定义](../../DATASET.md)*

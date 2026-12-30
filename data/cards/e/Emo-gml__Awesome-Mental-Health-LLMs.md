@@ -2,9 +2,9 @@
 
 ⭐ 146 · Vue · MIT · 推送 2026-12-29 · [GitHub](https://github.com/Emo-gml/Awesome-Mental-Health-LLMs) · [官网](https://arxiv.org/abs/2609.25186) · 组织维护 · 中文 README
 
-**心理健康领域 LLM 论文每日更新清单，配套综述**
+**心理健康领域 LLM 论文日更策展清单（配套综述）**
 
-配套 TAFFC 综述《From Pattern Recognizers to Personalized Companions》的论文库，按 Evaluation、Emotional Support、Counseling、Depression & Anxiety、Safety & Ethics 等类别收录心理健康与大语言模型交叉研究的论文条目，每条含标题、发表期刊与标签链接，声明每日更新并按版本记录新增论文。提供中英文双语 README 与按主题、年份、作者检索入口，接受社区通过 issue 或邮箱补充遗漏文献。
+配套论文《From Pattern Recognizers to Personalized Companions: A Survey of Large Language Models in Mental Health》（TAFFC/ArXiv）的论文库仓库：按 Counseling、Evaluation、Depression & Anxiety、Emotional Support、Safety & Ethics、Multimodal LLMs、Suicide Risk 等主题标签组织文献条目，每条含期刊/年份、主题标签与论文链接，部分附代码链接；每日更新并按版本记录新增论文，提供中英文双语页面，接受社区通过 issue 或邮件补充文献。
 
 ## 筛选速览
 
@@ -20,25 +20,26 @@
 
 ## 能力要点
 
-- 配套发表于 TAFFC 的心理健康 LLM 综述（ArXiv 链接）
-- 论文按 Emotional Support、Counseling、Suicide Risk 等主题标签分类
-- 声明每日更新，以版本号（v1.x）滚动追加新论文
-- 中英双语 README 与按主题/年份/作者检索入口
+- 按主题标签（咨询、评估、抑郁焦虑、情感支持、安全伦理等）组织论文条目
+- 每日更新并以版本号记录新增论文（如 v1.11 单次收录 61 篇）
+- 提供中英文双语页面与按主题/年份/作者检索入口
+- 配套 ArXiv 综述论文并给出 BibTeX 引用
 
 ## 适用场景
 
-- 查找心理健康方向 LLM 研究的最新论文
-- 跟踪心理咨询、情感支持、自杀风险评估等细分主题文献
-- 科研选题或综述写作时收集相关参考文献
+- 查找心理健康方向 LLM 研究的相关文献
+- 跟踪该领域的最新论文动态（每日更新）
+- 撰写综述或引用时获取条目的 BibTeX
 
 ## 场景标签
 
-`科研工具` `精选清单` · 领域:学习与行业
+`精选清单` · 领域:学习与行业
 
 ## 证据(README 行号)
 
 > L28: ## 💙 From Pattern Recognizers to Personalized Companions: A Survey of Large Language Models in Mental Health
-> L44: ## 🔄 Updates (2026, Ongoing)
+> L46:  🆕 Update v1.16 · 4 papers — Counseling, Evaluation, Depression &amp; Anxiety · 2026-12-29
+> L8:  Search papers by topic, year, or author. Updated daily.
 
 ## 星数曲线
 
@@ -54,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-27 · 置信度 high · 依据 README sha `0d5f63a8a0b6` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-30 · 置信度 high · 依据 README sha `7b69e067cd9c` · [字段定义](../../DATASET.md)*

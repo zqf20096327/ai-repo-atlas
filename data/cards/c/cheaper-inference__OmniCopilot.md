@@ -2,9 +2,9 @@
 
 ⭐ 255 · TypeScript · MIT · 推送 2026-12-29 · [GitHub](https://github.com/cheaper-inference/OmniCopilot) · [官网](https://github.com/diegosouzapw/OmniRoute) · 个人维护
 
-**把数百个 AI 模型接入现有 Copilot Chat 模型选择器的 VS Code 扩展**
+**把 OmniRoute 数百模型接入 Copilot Chat 的 VS Code 扩展**
 
-VS Code 扩展，通过 VS Code 原生语言模型 provider API，把 OmniRoute 路由服务器聚合的数百个模型（OpenAI-compatible、Anthropic、Gemini、Ollama、本地等）注入用户已有的 Copilot Chat 模型下拉框，无需 Copilot 订阅。保留 agent mode、工具调用、MCP、视觉附件与推理流式输出；支持组合模型与自动 failover、状态栏连接指示、42 种语言 UI、API key 存入 OS keychain。需先以 npm 全局安装并运行 omniroute 服务器（默认 localhost:20128）。
+VS Code 扩展，将自托管 AI 路由 OmniRoute 服务的模型接入原生 Copilot Chat 的模型选择器，无需新 UI。支持 agent 模式、工具调用、MCP、视觉附件、思维链流式展示、combo 自动回退与按模型价格/上下文显示；密钥存于 OS keychain，UI 含 42 种语言。需先运行 OmniRoute 服务器（npm 全局安装），可选托管 API 但提示与代码会发往上游。VS Code 1.122 起无需 Copilot 订阅即可使用。
 
 ## 筛选速览
 
@@ -20,16 +20,16 @@ VS Code 扩展，通过 VS Code 原生语言模型 provider API，把 OmniRoute 
 
 ## 能力要点
 
-- 接入 VS Code 原生语言模型 API，Copilot Chat 原有功能（agent mode、工具调用、MCP）保持可用
-- 组合模型（priority、round-robin、cost-optimized、fusion）作为普通模型出现并自动跨提供商 failover
-- API key 存于 OS keychain，workspace 值被忽略以防仓库劫持服务器地址
-- 一条命令为 Codex CLI、Claude Code、Cline、Continue、Cursor、Aider 等生成 OmniRoute 配置
+- 接入 VS Code 原生 language-model provider API，保留 agent 模式、工具调用与 MCP
+- 模型选择器内显示价格、上下文窗口与 combo 回退策略
+- 一条命令为 Codex CLI、Claude Code、Cline、Cursor 等生成配置
+- API key 存于 OS keychain，工作区可独立配钥
 
 ## 适用场景
 
-- 无 Copilot 订阅时在 VS Code 中获得带 agent mode 的 AI 聊天
-- 在 Copilot Chat 中自由切换 OmniRoute 聚合的模型与组合
-- 为团队多个项目分别配置工作区级 API key
+- 在已有的 Copilot Chat 中使用自选/免费层模型
+- 无需 Copilot 订阅搭建带 agent 模式的 AI 聊天
+- 团队按项目用不同 key 并按工作区分组用量
 
 ## 场景标签
 
@@ -38,8 +38,8 @@ VS Code 扩展，通过 VS Code 原生语言模型 provider API，把 OmniRoute 
 ## 证据(README 行号)
 
 > L17: **Don't replace Copilot — power it up.** No new sidebar to learn, no new chat UI. This extension drops every model 
-> L23: - **Every model, one picker.** OmniRoute unifies hundreds of providers (OpenAI-compatible, Anthropic, Gemini, Ollam
-> L24: - **Agent mode, tool calling, MCP, instructions — all of it still works.** This plugs into VS Code's native languag
+> L35: - **Every model, one picker.** OmniRoute unifies hundreds of providers (OpenAI-compatible, Anthropic, Gemini, Ollam
+> L36: - **Agent mode, tool calling, MCP, instructions — all of it still works.** This plugs into VS Code's native languag
 
 ## 星数曲线
 
@@ -55,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-11-28 · 置信度 high · 依据 README sha `ce6a12ad7a7d` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-30 · 置信度 high · 依据 README sha `f4f4f1d6361d` · [字段定义](../../DATASET.md)*

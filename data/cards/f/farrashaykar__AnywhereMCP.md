@@ -2,9 +2,9 @@
 
 ⭐ 111 · Rust · MIT · 推送 2026-12-29 · [GitHub](https://github.com/farrashaykar/AnywhereMCP) · [官网](https://farrashaykar.github.io/AnywhereMCP/) · 个人维护
 
-**给 AI agent 连接本地工作区的自托管 MCP 网关**
+**自托管 MCP 网关：让远程 AI 助手受控访问你的机器**
 
-用 Rust 编写的自托管 MCP 网关，运行在保存代码签出目录的桌面机、开发服务器或 VPS 上；支持自定义 MCP 服务器与 Bearer token 的 Web 助手或本地 stdio 客户端接入。每个客户端持有独立 token 与访问范围，网关强制并发限制与工具规则；可执行任务默认拒绝，需所有者在控制台/CLI/Telegram/WhatsApp 等渠道人工审批。记忆与交接存于工作区私有 SQLite，支持关键词/语义/混合搜索。此构建面向单所有者与单一可信签出，监听默认绑定 loopback。
+以 Rust 编写的自托管 MCP 网关，为远程 AI 助手提供对开发机或服务器工作区的受控访问。每个客户端持有独立的带作用域 Bearer token，工具规则分为 Allow（直接执行）、Ask（等待所有者批准）、Deny（直接拒绝），所有决策写入审计账本。批准可通过桌面控制台、CLI 或 Telegram/WhatsApp/webhook/ntfy 通道完成；另提供 token 租期、并发上限、kill switch、SQLite 记忆、定时任务与 Rust SDK。MIT 许可，提供 npm 安装器、发布二进制与源码构建。
 
 ## 筛选速览
 
@@ -20,27 +20,26 @@
 
 ## 能力要点
 
-- 每客户端独立 Bearer token、生命周期与访问范围，并发与工具规则由网关强制
-- Ask 类请求需人工审批（控制台/CLI/Telegram/WhatsApp/webhook/ntfy），agent 不能自批
-- 工作区私有 SQLite 记忆与交接，支持关键词/语义/混合搜索
-- Kill switch 一键撤销全部 token 并停用调度与连接器
+- 每客户端独立 token 与 Allow/Ask/Deny 工具规则，Ask 等待所有者人工批准
+- 审计账本记录每次调用的决策结果，写入不可绕过
+- Telegram、WhatsApp、webhook、ntfy 远程批准通道，首个决定生效
+- kill switch 一键吊销全部 token 并停用任务与通道
 
 ## 适用场景
 
-- 让基于浏览器的 coding agent 通过隧道访问开发机上的签出
-- 审核 agent 的编辑请求并比较版本、按需回滚
-- 在会话间保存交接笔记供下一个 agent 读取
-- 从手机审批 agent 的文件读取与 Git 摘要请求
+- 让托管 AI 助手安全地操作本机代码仓库
+- 远程通过手机批准或拒绝代理的写操作请求
+- 为多个 AI 客户端分配不同作用域的访问权限
 
 ## 场景标签
 
-`编码 Agent` `Agent 记忆` · 领域:Agent 开发
+ · 领域:开发者工具/LLM 基础设施
 
 ## 证据(README 行号)
 
-> L10: Run a Rust gateway on the desktop, development server or VPS that holds your
-> L16: Give a reviewer access to Git summaries, let a coding agent request edits,
-> L50: The gateway binds its MCP listener (`:8931`) and owner API (`:8932`) to
+> L7:  A self-hosted MCP gateway for remote AI assistants. Each client gets its own scoped token, tool rules decide what r
+> L53: Every call carries an agent token. The gateway checks the token lease, the connection scope and the tool rule befor
+> L164: |Remote HTTP client|Your HTTPS hostname plus `/mcp`|Bearer agent token|
 
 ## 星数曲线
 
@@ -56,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-27 · 置信度 high · 依据 README sha `90f4b027d5e7` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-30 · 置信度 high · 依据 README sha `3a8f4edfdb11` · [字段定义](../../DATASET.md)*

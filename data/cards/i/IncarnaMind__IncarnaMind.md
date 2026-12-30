@@ -2,44 +2,45 @@
 
 ⭐ 864 · TypeScript · Apache-2.0 · 推送 2026-12-29 · [GitHub](https://github.com/IncarnaMind/IncarnaMind) · 个人维护 · 中文 README
 
-**面向 agent 的桌面文档层：核验 AI 写作与文件出处**
+**核验 AI 写作内容的桌面应用：逐句对照你的文件**
 
-开源桌面应用（macOS/Windows/Linux），将用户文件集中为可搜索的 Library，接入 Claude Code 等 agent 或自有 key 后，对 AI 写入的每个句子、图表逐句对照原文核验，标记需人工查看处并一键交付 AI 修改；支持 PDF/Word/PPT/Excel 原位读取与引用、本机会议转录、Word 编辑导出。当前为未签名的预发布测试构建，公开 alpha 计划于 2027 年初开放；苹果 Intel 芯片不受支持。
+开源桌面应用（macOS Apple silicon/Windows/Linux），把用户的文件集中在 Library 中供接入的 AI 读写：AI 产出的备忘、笔记以 Note 形式写入，应用逐句对照源文件标记支持程度，图表数字在本地重新计算并展示过程。还提供 PDF/Word/Excel 等格式的原位读取与引用问答、本地会议转录、Word 编辑导出、OpenAlex/arXiv/PubMed 检索与 Zotero/BibTeX 引用导入。无账户要求，无接入 AI 时仍可阅读、搜索、写作和录音；检查只能发现文件与文本不一致，文件本身错误无法发现。
 
 ## 筛选速览
 
 | 维度 | 判定 | 备注 |
 |---|---|---|
-| AI 角色 | `ai-native` | 本体是模型或模型工具 |
+| AI 角色 | `ai-enhanced` | 去掉 AI 部分产品仍成立 |
 | 许可风险 | `permissive` | Apache-2.0 |
 | 部署形态 | `desktop` | 安装包/桌面程序 |
-| 模型依赖 | locked-api |  |
+| 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |
 | 安装摩擦 | `low` | 无编译、无系统依赖或容器化 |
 | 成熟度 | `idea` | |
 
 ## 能力要点
 
-- 逐句核验 AI 写作与文件出处，引用可定位到原页并高亮
-- 连接 Claude Code 等 agent，或使用自有 key / ChatGPT 套餐 / 本地模型
-- 本机完成会议转录与表格数字重算
-- 支持搜索 OpenAlex、arXiv、PubMed 及 Zotero/BibTeX 文献导入
+- 逐句核验 AI 写作内容，标记支持程度并定位到源文件页面
+- 整表数字在本地由代码重算并展示过程
+- 本地会议转录与引用发言人的笔记
+- 支持中文与英文界面，原位读取 PDF/Word/PowerPoint/Excel
 
 ## 适用场景
 
-- 让 AI 基于本地文件撰写备忘录并逐句核对事实
-- 为客户文档做带引用的问答与批注
-- 会议实时转录并生成注明发言人的纪要
+- 让 Claude Code 依据本地文件写备忘，再逐句核对出处
+- 对收到的 PDF、Word、表格文件做逐句事实核查
+- 会议实时转录并生成引用发言的会议纪要
+- 将笔记导出为带脚注的 Word 文档
 
 ## 场景标签
 
-`AI 助手` `文档问答` `知识库管理` · 领域:对话与助手
+`文档问答` `知识库管理` `语音识别` · 领域:知识与检索
 
 ## 证据(README 行号)
 
 > L5:  The artifact layer for any agent: what your AI writes, checked against your files.
 > L60: |**Check**|Check a Note, or a PDF, Word file, deck or workbook someone sent you, against your files, sentence by se
-> L119: - **Which AI can I use?** Connect an agent you already use, such as Claude Code; docs/agents.md lists the others.
+> L64: |**Write and analyse**|Ask at the foot of a Note: your AI drafts there, charts your spreadsheets and works out figu
 
 ## 星数曲线
 
@@ -55,4 +56,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-24 · 置信度 mid · 依据 README sha `4864694a7e9c` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-30 · 置信度 high · 依据 README sha `c427af800c6e` · [字段定义](../../DATASET.md)*

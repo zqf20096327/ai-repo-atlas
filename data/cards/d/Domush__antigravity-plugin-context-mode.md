@@ -2,9 +2,9 @@
 
 ⭐ 250 · JavaScript · MIT · 推送 2026-12-28 · [GitHub](https://github.com/Domush/antigravity-plugin-context-mode) · [官网](https://domush.github.io/antigravity-plugin-context-mode/) · 个人维护
 
-**为 Google Antigravity 削减 90%+ 上下文占用的本地插件**
+**Google Antigravity 插件：拦截工具输出，削减上下文 token 占用**
 
-专为 Google Antigravity App 构建的本地优先插件：拦截终端命令输出、构建日志与大文件读取，避免其涌入对话历史；提供 7 个 MCP 工具（ctx_execute/ctx_search/ctx_batch 等），基于本地 SQLite FTS5 BM25+Trigram 检索已索引的工作区内容，v2.0 支持 15+ 语言的语法感知分块。数据全部留在本地，零网络调用，运行时零依赖（纯原生 Node.js）。通过 npx 安装到全局或单工作区。
+面向 Google Antigravity App 的本地优先插件，通过拦截终端命令、构建日志与大文件读取，阻止大段文本涌入对话历史。提供 7 个 MCP 工具（ctx_execute/ctx_search/ctx_batch 等），基于本地 SQLite FTS5 索引与 BM25+Trigram 检索，支持 15+ 编程语言的语法感知分块，保留完整方法与标题层级。数据全部存于本机 `~/.context-mode/context.db`，无网络调用。零运行时依赖，需 Node.js 原生 `node:sqlite`，Windows/macOS/Linux 可用。
 
 ## 筛选速览
 
@@ -20,25 +20,26 @@
 
 ## 能力要点
 
-- 拦截大文件读取与命令输出，官方实测节省 90%–99% token
-- 7 个 MCP 工具：沙箱脚本执行、FTS5 检索、批量命令、统计报告等
-- 15+ 语言 AST/语法感知分块，保持方法与标题完整
-- 100% 本地：SQLite 存储 + 零网络调用 + 零运行时依赖
+- 自动拦截大文件读取与命令输出，分页返回摘要
+- ctx_search 提供本地 SQLite FTS5 BM25+Trigram 检索，返回完整方法与行号范围
+- 15+ 语言的 AST 语法感知分块，不切断方法/标题/堆栈
+- 100% 本地索引与零网络调用，侧车面板实时统计节省 token
 
 ## 适用场景
 
-- AI 编码代理读取大型构建日志时避免上下文膨胀
-- 在 Antigravity 中搜索项目源码而不整文件倾倒进对话
-- 减少模型配额消耗与触发上下文上限的频率
+- 在 Antigravity 中跑测试套件或读取构建日志时避免上下文膨胀
+- 按项目工作区索引和搜索代码库而不用整文件塞进对话
+- 多轮 agent 会话中防止早期指令被淹没
 
 ## 场景标签
 
-`Agent 记忆` · 领域:Agent 开发
+`Agent 记忆` `编码 Agent` · 领域:Agent 开发
 
 ## 证据(README 行号)
 
 > L11: **Antigravity Context Mode** is a free, local-first plugin built specifically for the **Google Antigravity App**. I
 > L95: Once installed, Context Mode provides 7 specialized tools under `context-mode_ctx` that return clean, readable Mark
+> L74: * 🔒 **100% Local & Private**: All indexed data stays on your machine in `~/.context-mode/context.db`. Zero network 
 
 ## 星数曲线
 
@@ -54,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-24 · 置信度 high · 依据 README sha `ae631fb1b6f1` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-30 · 置信度 high · 依据 README sha `49cef186b13a` · [字段定义](../../DATASET.md)*

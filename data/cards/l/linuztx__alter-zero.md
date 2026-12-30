@@ -2,15 +2,15 @@
 
 ⭐ 214 · Rust · Apache-2.0 · 推送 2026-12-29 · [GitHub](https://github.com/linuztx/alter-zero) · 个人维护
 
-**给终端接入编码/安全/自动化 agent 的 Rust 工具**
+**面向开发者的终端 AI 编码 Agent，支持多模型与本地推理**
 
-Rust 编写的开源终端编码 agent，在项目目录内读取文件、编辑代码、运行命令并检查结果；同套工具可用于安全研究、技术调查与日常自动化。提供权限模式、变更审查、任务清单与持久会话等控制机制，支持子 agent、技能、hooks 与 MCP server 扩展。单二进制分发，内置离线演示模式；无模型配置时仅展示脚本化回合。基准表给出与 Codex CLI、Claude Code 等的启动、CPU 与内存测量数据及复现步骤。
+用 Rust 编写的开源终端 AI 编码 Agent，在项目目录内读取文件、编辑代码、运行命令并检查结果，另可用于安全研究、技术调查与日常自动化。模型接入支持订阅账号、API key、Ollama/LM Studio 本地服务器，以及经 providers.toml 添加的 OpenAI 兼容服务。提供权限模式、变更审阅、会话保存/恢复、子 Agent、技能、钩子与 MCP 扩展。README 附带启动时间与 CPU/内存占用对比表及复现步骤。安装方式含脚本、npm、AUR、Docker/Kali 容器与源码编译。
 
 ## 筛选速览
 
 | 维度 | 判定 | 备注 |
 |---|---|---|
-| AI 角色 | `ai-native` | 本体是模型或模型工具 |
+| AI 角色 | `ai-ecosystem` | LLM/agent 周边工具 |
 | 许可风险 | `permissive` | Apache-2.0 |
 | 部署形态 | `desktop` | 安装包/桌面程序 |
 | 模型依赖 | local-ok | 支持本地模型 |
@@ -20,26 +20,27 @@ Rust 编写的开源终端编码 agent，在项目目录内读取文件、编辑
 
 ## 能力要点
 
-- 单 Rust 二进制，README 附启动/CPU/RAM 基准数据与复现步骤
-- 权限模式、diff 审查与任务清单的可控执行流程
-- 支持子 agent、技能、hooks 与 MCP server 扩展
-- 无配置时提供离线脚本化演示模式
+- 单二进制终端应用，支持 Linux/macOS/Windows，含持久会话与内联图片
+- 多 provider 接入：订阅登录、API key、Ollama/LM Studio 本地服务器、自定义 OpenAI 兼容服务
+- 可扩展子 Agent、技能、生命周期钩子与 MCP 服务器
+- README 附启动时间、空闲 CPU 与内存的基准测量及复现步骤
 
 ## 适用场景
 
-- 在终端里让 agent 定位并修复测试失败的原因
+- 在终端里让 Agent 定位测试失败原因并修复运行
 - 审查代码仓库中的安全漏洞并追踪到具体代码
-- 梳理项目认证流程等结构性问题
-- 让 agent 编写日志汇总与报错标记脚本
+- 自动化编写日志汇总等日常脚本
+- 用本地模型服务器在自有机器上运行编码 Agent
 
 ## 场景标签
 
-`编码 Agent` `网络安全` · 领域:编码与开发
+`编码 Agent` · 领域:编码与开发
 
 ## 证据(README 行号)
 
 > L37: Alter Zero is an open-source AI coding agent written in Rust, inspired by Claude Code and Codex CLI. It works direc
 > L43: |**Your choice of model**|Connect with a supported subscription or API key, run local models with Ollama or LM Stud
+> L185: |Provider|How you connect|Good to know|
 
 ## 星数曲线
 
@@ -55,4 +56,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-28 · 置信度 high · 依据 README sha `b1eada8f0e76` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-30 · 置信度 high · 依据 README sha `5873a26b0f51` · [字段定义](../../DATASET.md)*

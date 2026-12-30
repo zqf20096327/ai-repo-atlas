@@ -2,15 +2,15 @@
 
 ⭐ 173 · Python · MIT · 推送 2026-12-28 · [GitHub](https://github.com/dcefferty/OpenGEO) · [官网](https://dcefferty.github.io/OpenGEO/) · 个人维护
 
-**检验页面改动能否提升 AI 答案引用率的可复现因果基准**
+**可复现因果基准：测试页面改动是否提高 AI 答案引用率**
 
-围绕生成式引擎优化（GEO）的公开基准与测试工具：通过配对实验——仅改动受测页面、固定文档集、对多个答案引擎重复提问——测量改动对引用率的影响，并输出带 95% 区间的引用率变化。每个结果附带预注册、语料哈希与原始模型响应，由 findings.json 台账驱动生成页面与 README 数据。附带 opengeo test 命令供用户在自己的页面上复现同类实验，约每问题 $0.30 成本；限制是只测合成阶段、不测检索发现。
+OpenGEO 是生成式引擎优化（GEO/AEO）的开源实验框架：对页面做单一改动，将页面文档固定送入多个 AI 答案引擎（检索恒定），重复提问并测量引用率变化，输出带 95% 区间的因果效应。已发布多轮结果：写明具体答案 +48 点，关键词重复 +3.8 点，填充加长与排版策略接近零效应。提供 `opengeo test` 命令对自有页面运行同款配对实验，附 Claude skill、预注册与结果账本机制，运行器仅用 Python 标准库。仅测量合成阶段，不测量检索是否找到页面。
 
 ## 筛选速览
 
 | 维度 | 判定 | 备注 |
 |---|---|---|
-| AI 角色 | `ai-ecosystem` | LLM/agent 周边工具 |
+| AI 角色 | `ai-native` | 本体是模型或模型工具 |
 | 许可风险 | `permissive` | MIT |
 | 部署形态 | `None` |  |
 | 模型依赖 | — | README 未给出锁定关系 |
@@ -20,16 +20,16 @@
 
 ## 能力要点
 
-- 配对设计使结果具因果性：仅页面改动，检索阶段固定
-- 预注册+台账驱动构建，所有数字单一来源、不可漂移
-- opengeo test 在用户自己的页面对真实竞争对手运行同类实验
-- 提供 Claude skill 以自然语言发起并解读测试
+- 配对因果设计：仅改动被测页面，语料、harness 与原始模型响应随结果发布可复现
+- 预注册流程与单一结果账本 findings.json，构建时校验防止声明漂移
+- `opengeo test` 对自有页面与真实竞品运行实验，支持 --dry-run 估算成本
+- 附带 Claude skill 以自然语言发起并解读测试
 
 ## 适用场景
 
-- 测试给页面加上具体答案数字后引用率是否提升
-- 按引擎对比查看各轮已发布的实验发现
-- 在花 API 费用前用 --dry-run 估算成本与检查前提
+- 测试给页面加入具体答案/价格后 AI 引用率是否上升
+- 复核关于 GEO 的常见建议是否真的有效
+- 对比自有页面与竞品页面在被引擎读取后的引用表现
 
 ## 场景标签
 
@@ -37,9 +37,9 @@
 
 ## 证据(README 行号)
 
+> L5: **Most advice on getting cited by AI has never been tested. OpenGEO tests it.** It is an
+> L38: **Try one on your own page.** Any of these changes can be tested on your page, against your
 > L55: competitors? `opengeo test` runs the same paired, controlled experiment as every published
-> L71: The rigour is in the defaults, so you don't have to know it to benefit from it: 24 runs per
-> L120: Python 3.9+. The runner is standard library only; `numpy` is used for analysis.
 
 ## 星数曲线
 
@@ -55,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-26 · 置信度 high · 依据 README sha `30490a475af6` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-30 · 置信度 mid · 依据 README sha `2560b5190b76` · [字段定义](../../DATASET.md)*

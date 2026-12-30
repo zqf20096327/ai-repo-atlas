@@ -2,9 +2,9 @@
 
 ⭐ 129 · Rust · Apache-2.0 · 推送 2026-12-29 · [GitHub](https://github.com/nambok/mentedb) · [官网](https://mentedb.com) · 个人维护
 
-**为 AI agent 提供跨轮记忆的 Rust 数据库引擎**
+**为 AI agent 提供持久记忆的 Rust 数据库引擎**
 
-以 Rust 从零实现的存储引擎，为 AI agent 管理跨轮记忆：每轮一次 process_turn 调用，检索与当前消息相关的历史记忆、保存新事实、合并重复并使闲置记忆淡出；事实抽取与用户画像需语言模型（本地插件走已登录的 Claude 账户，自建时配置环境变量），无模型时保存与检索仍可用。提供 Python/TypeScript/Rust 库、REST API、Docker 服务与托管云，嵌入模型可用内置本地模型。Apache 2.0 许可。
+用 Rust 从零构建的存储引擎，为 AI agent 提供跨轮次记忆：每轮调用一次 process_turn，检索相关记忆、保存对话、合并重复事实并让未使用记忆淡出，事实变更时关闭旧事实并保留历史。提供嵌入式库（Python/TypeScript/Rust）、自托管服务器（Docker/Cargo）、托管 API 和 Claude Code 插件等多种运行形态。事实抽取与用户画像需要语言模型；无模型时保存与检索仍可用，Node 包仅按关键词检索。
 
 ## 筛选速览
 
@@ -13,23 +13,23 @@
 | AI 角色 | `ai-ecosystem` | LLM/agent 周边工具 |
 | 许可风险 | `permissive` | Apache-2.0 |
 | 部署形态 | `self-host` | docker 或自建部署 |
-| 模型依赖 | — | README 未给出锁定关系 |
+| 模型依赖 | locked-api |  |
 | 硬件要求 | — | 无带数字的原话,不猜 |
 | 安装摩擦 | `low` | 无编译、无系统依赖或容器化 |
 | 成熟度 | — | 结构信号不足 |
 
 ## 能力要点
 
-- 每轮一次 process_turn 调用完成记忆检索、保存与链接
-- 事实修正保留历史，支持真实删除并返回回执
-- 语义与关键词联合检索，带查询语言
-- 按用户与按 agent 隔离记忆，记录每条记忆来源
+- 每轮一次 process_turn 调用完成记忆检索、保存与合并
+- 本地 candle 模型按语义检索，无需 API key
+- 事实修正关闭旧事实并保留历史，支持真实删除并返回回执
+- 五种运行形态：嵌入式库、自托管服务器、托管 API、MCP 插件
 
 ## 适用场景
 
-- 给 Claude Code、Cursor 等 AI 编码工具接入长期记忆
-- 在 Python/TypeScript/Rust 应用中为自建 agent 添加记忆
-- 自托管服务为多个应用提供记忆后端
+- 给 Claude Code、Cursor 等 AI 编码工具加跨会话记忆
+- 在自己的 Python/TypeScript/Rust 应用中嵌入 agent 记忆
+- 自托管服务器为多个应用统一提供记忆服务
 
 ## 场景标签
 
@@ -38,7 +38,8 @@
 ## 证据(README 行号)
 
 > L5: **Memory for AI agents.** MenteDB remembers what was said, finds what matters for the next message, and replaces fac
-> L26:   3. process_turn(user_message, reply), which returns `context` for the next turn
+> L20: Whichever you pick, memory is one call: `process_turn`.
+> L109: Build an agent has the full loop for each language. There are also packages for LangChain and CrewAI.
 
 ## 星数曲线
 
@@ -54,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-24 · 置信度 high · 依据 README sha `3874cb3701e7` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-30 · 置信度 high · 依据 README sha `87f232c845ef` · [字段定义](../../DATASET.md)*

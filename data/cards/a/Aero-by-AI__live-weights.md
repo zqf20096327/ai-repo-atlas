@@ -1,10 +1,10 @@
 # Aero-by-AI/live-weights
 
-⭐ 266 · Python · AGPL-3.0 · 推送 2026-12-29 · [GitHub](https://github.com/Aero-by-AI/live-weights) · [官网](https://aero-by-ai.github.io/live-weights/demo/) · 组织维护 · 中文 README
+⭐ 266 · Python · AGPL-3.0 · 推送 2026-12-29 · [GitHub](https://github.com/Aero-by-AI/live-weights) · [官网](https://aero-by-ai.github.io/live-weights/demo/) · 个人维护 · 中文 README
 
-**运行中本地 LLM 的实时权重编辑面板与自检实验台**
+**运行中本地 LLM 的实时权重编辑与调试工具**
 
-面向本地运行的大模型提供权重级调试与编辑面板：可在模型运行中查看/修改张量数值（乘、加、置零、加噪、撤销），支持层间断点调试、逐层追踪词的激活路径、专家剪枝、方向转向与编辑验证等 16 个标签页功能，并含让模型作为 agent 研究并编辑自身权重的沙盒。不做训练，磁盘文件不被改动，改动可回滚。平台为 Linux，需 root 运行，目前仅在 Qwen4-35B-A3B（Gufo 引擎）上完整验证，多数功能尚未在该模型上实测，且尚无编辑通过封存测试。
+面向已加载运行的本地 GGUF 模型：无需重载或训练，直接在内存中修改张量权重并立即提问对比效果。提供 46 个工具面板，覆盖激活追踪、MoE 专家扫描、权重编辑、修复答案、验证与导出到 GGUF；含类似 gdb 的断点调试器（可逐层停止、修改状态、单步继续）和自动定位最小修复编辑的 Pulse 流程。以 root 运行，写入其他进程内存，实验性质，当前主要在 Linux + AMD 上对 Qwen4-35B-A3B 验证。
 
 ## 筛选速览
 
@@ -20,27 +20,25 @@
 
 ## 能力要点
 
-- 模型运行中直接写入内存编辑权重，无需重载、不改动磁盘文件
-- 外部附加式逐层调试器：停在任一层读取/修改状态后单步继续
-- Pulse 流程自动扫描各层寻找恢复正确答案的最小编辑
-- Agent 沙盒让模型提出并应用对自身权重的编辑
+- 模型保持加载状态下编辑权重，改后立即提问、可撤销恢复
+- 断点式调试器：逐层停止、修改状态、单步继续、与不停机结果对比
+- Pulse 流程自动搜索最小修复编辑并经随机对照验证
+- 可导出编辑张量到 GGUF 副本，无转换与重量化
 
 ## 适用场景
 
-- 调试本地 LLM 在特定问题上的内部行为
-- 对运行中模型的权重做可回滚的实验性修改
-- 研究模型各层激活与专家路由情况
-- 让模型在沙盒中尝试修改自身权重并验证
+- 本地调试 LLM 给出的错误答案并定位相关层
+- 做机制可解释性研究时追踪词元经过各层的过程
+- 实验激活转向、专家剪枝等权重干预后导出保留
 
 ## 场景标签
 
- · 领域:LLM 工具/模型调试与可解释性
+`LLM 可观测性` · 领域:评测与运维
 
 ## 证据(README 行号)
 
 > L13: **live-weights** lets you change the weights of a local LLM while it is running. Ask a question, change a number, a
-> L134: You need Linux, root, Python 3 and a GGUF model already running on **Gufo**, the engine this was developed on. The
-> L57: As far as we know, this is the first debugger for language models that works from the outside, like gdb: it attache
+> L55: Breakpoints for a language model. The Debugger attaches from outside to an engine that is already running, like gdb
 
 ## 星数曲线
 
@@ -56,4 +54,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-28 · 置信度 high · 依据 README sha `cb811c7fba63` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-30 · 置信度 high · 依据 README sha `e7ebfddf342a` · [字段定义](../../DATASET.md)*

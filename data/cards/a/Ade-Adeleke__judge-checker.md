@@ -2,9 +2,9 @@
 
 ⭐ 291 · Python · Apache-2.0 · 推送 2026-12-29 · [GitHub](https://github.com/Ade-Adeleke/judge-checker) · [官网](https://judge-checker.dev/) · 个人维护
 
-**校验 LLM judge 是否可信并修正其评分的评测库**
+**校验 LLM 评审分是否可信并纠正其分数**
 
-面向已在使用 LLM 评审（judge）做评测的团队：将 judge 判定与人工标注对齐，计算 kappa、Krippendorff's alpha 等一致性指标及置信区间，输出 JSON/Markdown 的 judge card；支持 pass/fail、序数、名义与 pairwise（A/B/tie）量表及多标注者共识对比；可按 YAML 描述 judge 后用 estimate 命令得到一致性、跨次运行一致性与经错误率校正的通过率；probe 检查位置、长度与自偏好偏差；提供 GitHub Actions 门禁与 shields.io 徽章。经 pip 安装，CLI 与 Python API 两种用法。
+一个用于验证 LLM judge 可靠性的 Python 工具：将 judge 的判定与人工标注对比，计算 kappa、Krippendorff's alpha 等一致性指标及置信区间，支持 binary、ordinal、nominal、pairwise 四种量表和多标注人共识对比。通过 YAML 描述的 judge 可做跨次运行一致性检查与偏差探测（位置/长度/自偏好），并按 judge 的灵敏度与特异度对通过率做校正。输出 JSON/Markdown judge card、HTML 报告与 shields.io 徽章，提供 CLI、Python API、GitHub Action 门禁，适配 Promptfoo、Inspect、DeepEval、MLflow。
 
 ## 筛选速览
 
@@ -16,21 +16,21 @@
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |
 | 安装摩擦 | `low` | 无编译、无系统依赖或容器化 |
-| 成熟度 | `idea` | |
+| 成熟度 | — | 结构信号不足 |
 
 ## 能力要点
 
-- validate 命令对比 judge 与人工标注，支持 4 种量表与多标注者共识
-- correct_pass_rate 按灵敏度/特异度校正 judge 原始通过率并给出区间
-- adapters 读取 Promptfoo、Inspect、DeepEval、MLflow 中已有的 judge
-- GitHub Actions 工作流按 kappa 门禁拦截 PR 并生成 README 徽章
+- validate 命令支持 binary/ordinal/nominal/pairwise 四种量表与多标注人共识对比
+- probe 检查 judge 的位置、长度与自偏好偏差
+- 按 judge 灵敏度/特异度校正测试集通过率（correct_pass_rate）
+- 提供 GitHub Action 按 kappa 阈值门禁 PR，输出 judge card、HTML 报告与 README 徽章
 
 ## 适用场景
 
-- 上线前验证 LLM judge 与人工标注的一致程度
-- 在 CI 中按 kappa 阈值对评测门禁把关
-- 校正 judge 的原始 pass rate 偏差
-- 检测 judge 的位置/长度/自偏好偏差
+- 上线前验证评估系统里 LLM judge 与人工标注的一致性
+- 在 CI 中按 kappa 阈值拦截 judge 质量退化的 PR
+- 对 agent 重复试验计算 pass@k 与 pass^k 可靠性
+- 接入 Promptfoo/Inspect/DeepEval/MLflow 已有 judge 结果做校验
 
 ## 场景标签
 
@@ -38,9 +38,9 @@
 
 ## 证据(README 行号)
 
-> L8: Every eval tool asks an LLM for a score. judge-checker tells you whether to believe it.
+> L6: **Check whether your LLM judge can be trusted, and correct the scores it produces.**
+> L11: > `pip install "judge-checker[llm]"` to run LLM judges. Validate a judge you have already run
 > L18: > (`pip install "judge-checker[html]"`). Adapters read the judges you already run in Promptfoo,
-> L19: > Inspect, DeepEval and MLflow (`judge_checker.adapters`). For agents, `judge-checker reliability`
 
 ## 星数曲线
 
@@ -56,4 +56,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-28 · 置信度 high · 依据 README sha `980dfc3706de` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-30 · 置信度 high · 依据 README sha `59c3f7d807f2` · [字段定义](../../DATASET.md)*

@@ -2,15 +2,15 @@
 
 ⭐ 71 · Python · MIT · 推送 2026-12-27 · [GitHub](https://github.com/can1357/llm-git) · 个人维护
 
-**给开发者用 LLM 生成规范化 git commit 消息的 CLI 工具**
+**面向开发者的 LLM 驱动 git commit message 生成 CLI**
 
-名为 lgit 的 Python CLI 工具，从 git diff 生成符合 conventional commits 规范的提交消息（含 type、scope、过去式摘要）。关键机制包括：将大型暂存变更拆分为多个原子提交的 compose 模式、保留备份的全历史改写 rewrite 模式、无需 LLM 调用的格式化提交 fmt 模式，以及带私有隔离 checkout 和冲突解决的 rebase 流程。通过 uv 从 PyPI 安装，经 Anthropic、OpenRouter 或任何 OpenAI 兼容 API 调用模型。
+名为 lgit 的命令行工具，从 git diff 生成符合 Conventional Commits 规范的提交信息，并支持多提交拆分（compose mode）、CHANGELOG.md 自动维护、整段历史重写为规范提交（带备份）、隔离私有 checkout 的 rebase 与基于 GitHub PR 的合并。通过 Anthropic、OpenAI、OpenRouter 或任意 OpenAI 兼容 API 调用模型；大提交采用并行逐文件 map-reduce 分析避免截断。提供 format 模式在不调用模型的情况下识别各语言的纯格式化改动。
 
 ## 筛选速览
 
 | 维度 | 判定 | 备注 |
 |---|---|---|
-| AI 角色 | `ai-enhanced` | 去掉 AI 部分产品仍成立 |
+| AI 角色 | `ai-native` | 本体是模型或模型工具 |
 | 许可风险 | `permissive` | MIT |
 | 部署形态 | `self-host` | docker 或自建部署 |
 | 模型依赖 | locked-api |  |
@@ -20,17 +20,17 @@
 
 ## 能力要点
 
-- 从 git diff 生成 ≤72 字符 conventional commit 消息
-- compose 模式将大变更拆分为多个逻辑原子提交
-- fmt 模式在不调用 LLM 的情况下提交纯格式化变更
-- rebase 在私有 checkout 中验证结果后才发布
+- 从 git diff 生成含 type/scope、过去时摘要（≤72 字符）的规范提交信息
+- compose 模式将大型暂存变更拆分为多个原子提交
+- rewrite 模式将全部历史转换为规范提交并自动备份
+- format 模式识别 JS/TS/Python/Rust/Go 等多语言的格式化改动且不调用模型
 
 ## 适用场景
 
-- 为暂存的代码变更自动生成规范化提交消息
-- 将大型混合变更拆分为多个原子提交
-- 把整个 git 历史改写为 conventional commits 格式
-- 用 LLM 辅助解决 rebase 冲突
+- 为暂存的变更自动生成符合 Conventional Commits 的提交信息
+- 将旧仓库的提交历史批量重写为规范格式
+- 把一次大型改动拆分为多个逻辑提交
+- 在 rebase 冲突时借助模型辅助解决可证明的冲突
 
 ## 场景标签
 
@@ -38,9 +38,9 @@
 
 ## 证据(README 行号)
 
-> L10:  Generates conventional commits from git diffs using Claude AI or any OpenAI-compatible API.
-> L21: - **Any LLM provider** — Works with Anthropic, OpenAI, OpenRouter, or any OpenAI-compatible API
 > L3:  LLM-powered git commit message generator
+> L10:  Generates conventional commits from git diffs using Claude AI or any OpenAI-compatible API.
+> L22: - **Any LLM provider** — Works with Anthropic, OpenAI, OpenRouter, or any OpenAI-compatible API
 
 ## 星数曲线
 
@@ -56,4 +56,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-06 · 置信度 mid · 依据 README sha `d8421a5bc574` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-30 · 置信度 mid · 依据 README sha `d92c5667f0f7` · [字段定义](../../DATASET.md)*

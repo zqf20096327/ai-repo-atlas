@@ -2,9 +2,9 @@
 
 ⭐ 108 · Python · MIT · 推送 2026-12-29 · [GitHub](https://github.com/histeenn/VLESS-PO-GRIBI) · [官网](https://t.me/histeenn) · 个人维护
 
-**面向俄罗斯用户的免费 VPN 服务器订阅聚合清单**
+**每日更新的免费 VLESS/VPN 服务器订阅配置集合**
 
-该项目通过 GitHub Actions 每 3 小时自动从 25 个公开来源收集并检测免费 VPN 服务器，输出约 4400+ 条以文本订阅链接形式发布的节点列表，协议以 VLESS 为主。README 不涉及软件安装，而是提供 v2rayNG（Android）、V2Box（iOS）、Throne（Windows）、NekoRay（Linux）四款客户端的订阅导入、更新与连接步骤。附来源清单、Discord/Telegram 联系方式及免责声明，SS 协议因被限速可能不可用。
+自动化收集与验证公开来源的免费 VPN 服务器配置，每 3 小时通过 GitHub Actions 更新，当前含约 4400+ 服务器、25 个来源。输出为 25 个可复制的订阅链接文件（1.txt–25.txt），README 提供 Android（v2rayNG）、iOS（V2Box）、Windows（Throne）、Linux（NekoRay）四类客户端的订阅导入、更新与连接步骤。项目声明仅具教育与技术性质，SS 协议可能因被限速而不可用。
 
 ## 筛选速览
 
@@ -20,25 +20,25 @@
 
 ## 能力要点
 
-- GitHub Actions 每 3 小时自动收集与检测免费 VPN 服务器
-- 25 个订阅文件链接，总计约 4400+ 台服务器
-- 覆盖 Android/iOS/Windows/Linux 四平台的客户端配置教程
-- 公开列出全部 25 个数据来源仓库
+- 每 3 小时经 GitHub Actions 自动收集并验证服务器
+- 25 个订阅文件、约 4400+ 服务器节点
+- 覆盖 v2rayNG/V2Box/Throne/NekoRay 四平台使用教程
+- 列出全部 25 个上游来源仓库
 
 ## 适用场景
 
-- 在 v2rayNG/V2Box 等客户端导入订阅链接获取免费节点
-- 定期更新订阅以获得可用的 VPN 服务器列表
-- 查找 VLESS 协议的公开配置来源
+- 在 v2rayNG 中导入订阅链接获取免费代理节点
+- iOS 上用 V2Box 定期刷新订阅配置
+- Windows/Linux 桌面客户端配置免费 VLESS 订阅
 
 ## 场景标签
 
-`精选清单` · 领域:学习与行业
+ · 领域:网络工具/代理配置聚合
 
 ## 证据(README 行号)
 
 > L20: Этот проект автоматически собирает и проверяет **бесплатные VPN-серверы** из открытых источников. Обновление происх
-> L33: |1|`1.txt`|Dynamic JSON|`https://raw.githubusercontent.com/hiztin/VLESS-PO-GRIBI/main/deploy/subscriptions/1.txt`|
+> L31: |№|Файл|Количество серверов|Ссылка для копирования|
 
 ## 星数曲线
 
@@ -54,4 +54,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-28 · 置信度 high · 依据 README sha `4b5b1d0c1f26` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-30 · 置信度 mid · 依据 README sha `22c7162501af` · [字段定义](../../DATASET.md)*

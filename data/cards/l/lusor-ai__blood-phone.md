@@ -2,9 +2,9 @@
 
 ⭐ 155 · Shell · MIT · 推送 2026-12-29 · [GitHub](https://github.com/lusor-ai/blood-phone) · [官网](https://github.com/lusor-ai/blood-phone) · 组织维护
 
-**给 AI agent 提供手机控制的 CLI 与 stdio MCP 服务器**
+**给终端与 MCP 主机提供 Android/iPhone 设备控制的单二进制 CLI**
 
-单一原生二进制（1.45 MiB，零第三方依赖）工具：Android 经本地 adb、iPhone 经回环 WebDriverAgent HTTP 提供设备枚举、UI 快照（Markdown 输出、eN 引用）、点击/输入/滑动/截图等控制命令；内置 11 个工具的 stdio JSON-RPC 2.0 MCP 服务器，供 Claude Code、Codex、Cursor 等宿主一键接入，供 agent 读取屏幕并操作手机。预编译二进制覆盖 macOS arm64 与 Linux x86_64，其余架构需 Blood 0.0.22（pre-alpha）工具链从源码构建。无 TLS/云模式。
+以单个约 1.5 MiB 的原生二进制提供移动设备控制 CLI 与 stdio JSON-RPC 2.0 MCP 服务器（12 个工具），支持通过 adb 控制 Android（手机/平板/TV/Watch）、零 Xcode 的 iOS 27+ 配套 helper、vphone Unix socket 与 loopback WDA。命令输出 UI 树快照（seq/eN 引用）、Markdown 屏幕读取、点击/输入/滑动/按键/截图等操作，带 stale_ref 时的快照回传重试机制。面向需要在终端或 MCP 主机中驱动手机的开发者与 agent 使用者。
 
 ## 筛选速览
 
@@ -20,16 +20,16 @@
 
 ## 能力要点
 
-- 单一 1.45 MiB 原生二进制，零第三方依赖，1.17 ms 冷启动
-- 内置 11 工具的 stdio JSON-RPC 2.0 MCP 服务器
-- Markdown 屏幕输出带 eN 引用，stale_ref 时随错误返回新鲜快照供单轮重试
-- Android adb（Wi-Fi/USB/模拟器）与 iPhone 回环 WDA 双通道
+- 单文件 1.53 MiB 二进制，中位冷启动 1.17 ms，无外部语言包依赖
+- 内置 stdio JSON-RPC 2.0 MCP 服务器，暴露 12 个设备控制工具
+- 支持 adb、零 Xcode iOS 27+ helper、vphone socket、loopback WDA 多种通道
+- UI 快照带 eN 引用与跨轮次会话持久化，stale_ref 返回新快照供重试
 
 ## 适用场景
 
-- 让 Claude Code/Codex/Cursor 等 agent 通过 MCP 控制真机或模拟器
-- 终端下快速查看与操作 Android/iPhone 设备 UI
-- 为 agent 自动化提供可复现的屏幕快照与引用定位
+- 在 Claude Code、Cursor 等 MCP 主机中让 agent 操作手机 UI
+- 终端里对 Android/iOS 设备做截图、点击、输入等自动化操作
+- 通过 USB/Wi-Fi/Tailscale 连接远程设备的自动化测试
 
 ## 场景标签
 
@@ -37,9 +37,9 @@
 
 ## 证据(README 行号)
 
-> L28: blood-phone: control iPhone and Android phones from your terminal
-> L32: `blood-phone` has zero third-party dependencies, zero `std.Unsafe`, zero C FFI, and zero Blood TLS or cryptography.
-> L153: `blood-phone mcp` runs a pure-Blood stdio JSON-RPC 2.0 MCP server (`protocolVersion` `2025-03-26`). It reads newli
+> L3: A single 1.53 MiB pure-Blood binary for controlling Android and iPhone devices from the terminal or MCP, with zero X
+> L116: `blood-phone mcp` runs a pure-Blood stdio JSON-RPC 2.0 MCP server (`protocolVersion` `2025-03-26`). It reads newli
+> L118: Add it to Claude Code, Cursor, Codex, or any stdio MCP host:
 
 ## 星数曲线
 
@@ -55,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-28 · 置信度 high · 依据 README sha `7047b465a970` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-30 · 置信度 high · 依据 README sha `f36ef919ae50` · [字段定义](../../DATASET.md)*

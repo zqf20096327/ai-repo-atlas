@@ -2,9 +2,9 @@
 
 ⭐ 79 · JavaScript · MIT · 推送 2026-12-28 · [GitHub](https://github.com/JerryXiong/agy-bot) · 个人维护 · 中文 README
 
-**为 Google AI 订阅者提供的多端原生 AI 聊天应用，带多 bot 协作**
+**面向 Google AI 订阅者的多端多 agent AI 聊天客户端**
 
-一个 Grok 风格的原生 macOS/iPhone/Android/Web AI 消息应用，通过未修改的官方 Antigravity ACP 接口（`agy acp --stdio`）复用用户已有的 Antigravity 订阅模型，并可将专科 bot 路由到本地 OpenAI 兼容服务器。核心机制：单一 Chief（CEO）编排者的多 agent 委派模式、群组聊天与 @提及、工具调用内联审批、node:sqlite 本地持久化、绑定 127.0.0.1 的隐私设计。运行需 Antigravity Desktop 与 agy CLI 已登录，Node.js >= 22.13。
+为 Google AI / Antigravity 订阅者构建的 macOS/iPhone/Android/Web 原生 AI 消息应用：通过官方 ACP 接口（agy acp --stdio）接入 Antigravity 订阅模型，并支持将 bot 路由到本地 OpenAI 兼容服务。以单个 Chief（CEO）编排者启动，按需创建专家 bot 与群组，支持 Chief 委派模式、工具调用内联审批、文件/图片附件、定时任务、Tailscale QR 配对。零 npm 依赖，Node.js >= 22.13，数据本地 SQLite 存储；macOS DMG 为 ad-hoc 签名，需绕过 Gatekeeper 提示。
 
 ## 筛选速览
 
@@ -20,27 +20,26 @@
 
 ## 能力要点
 
-- 通过官方 ACP 接口复用 Antigravity 订阅模型（Gemini 4 Neon/Helium 等）
-- Chief Delegation 模式：单编排者创建专科 bot 并委派多步任务
-- 本地 LLM 路由（oMLX/LM Studio/Ollama），私有提示不出本机
-- macOS DMG、iOS IPA、Android APK 与 Web/PWA 多端，Tailscale QR 配对
+- 通过官方 Antigravity ACP（agy acp --stdio）接入订阅模型，绑定 127.0.0.1
+- 本地 OpenAI 兼容后端路由（oMLX / LM Studio / Ollama / 自定义端点）
+- Chief 委派模式：创建专家 bot、多步任务委派与群组 @提及
+- 定时任务调度器与 Grok Bot 人格/记忆/例程导入向导
 
 ## 适用场景
 
-- 在原生 macOS/iPhone 应用里使用 Antigravity 订阅的模型聊天
-- 让 Chief bot 委派多个专科 bot 协作完成多步任务
-- 把敏感对话路由到本地模型，避免提示词离开本机
-- 经 Tailscale 在手机上远程访问 Mac 上的 bot
+- 用自己的 Antigravity 订阅搭建多 bot 协作工作区
+- 敏感对话路由到本地模型，不离开本机
+- 在 iPhone/Android 上通过 Tailscale 远程访问 Mac 上的 bot 团队
+- 设置定时例程让 bot 自动执行并汇报
 
 ## 场景标签
 
-`聊天机器人` `多智能体` · 领域:Agent 开发
+`多智能体` `聊天机器人` · 领域:Agent 开发
 
 ## 证据(README 行号)
 
 > L5: A **Grok-style native macOS, iPhone, Android & Web AI messenger** built for **Google AI & Antigravity subscribers** 
 > L21: - **Clean CEO-First Onboarding, Delegation & Group Chats**: Starts with a single **Chief (CEO)** orchestrator. In *
-> L20: - **Privacy-First Local LLM Support**: Route specialist bots (such as casual chat or sensitive local tasks) to your
 
 ## 星数曲线
 
@@ -56,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-27 · 置信度 mid · 依据 README sha `e56469c1bf31` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-30 · 置信度 mid · 依据 README sha `057ce741e614` · [字段定义](../../DATASET.md)*

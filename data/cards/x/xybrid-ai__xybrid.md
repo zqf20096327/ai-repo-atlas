@@ -2,9 +2,9 @@
 
 ⭐ 544 · Rust · Apache-2.0 · 推送 2026-12-29 · [GitHub](https://github.com/xybrid-ai/xybrid) · [官网](https://xybrid.ai) · 组织维护
 
-**为移动/游戏开发者提供端侧 LLM、ASR、TTS 的跨平台推理工具包**
+**给应用与游戏开发者的端侧 AI 工具包：离线运行 LLM/ASR/TTS**
 
-提供 Flutter、Swift、Kotlin、React Native、Unity、Rust、Python、Web 与 CLI 等多端 SDK，使应用与游戏在设备本地运行语言模型、语音识别与语音合成，无需云端。通过模型注册表按 ID 加载模型，支持多模型推理管线（YAML 编排语音助手等链式流程），并可加载注册表外的 GGUF、ONNX、SafeTensors 格式模型。平台要求包括 iOS 16+/Android 9+（部分组件要求 Android 10+，arm64 设备），部分模型标注非商业许可。
+跨平台端侧推理工具包，提供 Flutter、Swift、Kotlin、React Native、Unity、Rust、Python、Web SDK 与 CLI，在设备本地运行语言模型、语音识别与语音合成，无需云服务。通过模型注册表按 ID 加载模型，也可直接读入 GGUF、ONNX、SafeTensors 格式的自有模型；支持用 YAML 定义多模型推理管线（如语音助手）。平台有版本限制：iOS 16/macOS 14/Android 9+（0.16.0 起 Android 需 API 29）。
 
 ## 筛选速览
 
@@ -20,27 +20,26 @@
 
 ## 能力要点
 
-- 9 种平台 SDK（Flutter/Swift/Kotlin/React Native/Unity/Rust/Python/Web/CLI）
-- YAML 编排的多模型推理管线（MMP），可输出各阶段结果
-- 支持任意 GGUF 模型与注册表外 ONNX/SafeTensors 模型接入
-- 附带 Claude Code/Codex 技能用于生成 model_metadata.json
+- 8 种语言/平台 SDK 与 CLI，模型下载与推理本地完成
+- YAML 定义多模型推理管线（MMP），各 SDK 均可调用
+- BYM：GGUF 零配置读取，ONNX 配 model_metadata.json，SafeTensors 支持 Whisper
+- 注册表收录 Qwen、Gemma、LFM、Whisper、Kokoro 等模型家族
 
 ## 适用场景
 
-- 在移动应用或 Unity 游戏中离线运行语音助手
-- 对隐私敏感的场景下在端侧完成语音转文字与合成
-- 加载自定义微调的 GGUF 模型到多平台应用
+- 在移动应用或 Unity 游戏中离线集成 LLM、语音识别与合成
+- 用 3 行 YAML 组合 ASR+LLM+TTS 搭建端侧语音助手
+- 直接加载自己微调的 GGUF 模型而无需写入注册表元数据
 
 ## 场景标签
 
-`推理引擎` `语音 Agent` `语音识别` `语音合成` · 领域:对话与助手
+`语音 Agent` `推理引擎` · 领域:对话与助手
 
 ## 证据(README 行号)
 
 > L7:  Run LLMs, ASR, and TTS natively in apps and games.
 > L8:  Flutter · Swift · Kotlin · React Native · Unity · Rust
-> L362: |Capability|iOS|Android|macOS|Linux|Windows|
-> L370: |Multi-Model Pipelines (MMP)|✅|✅|✅|✅|✅|
+> L9:  Private, offline, no cloud required.
 
 ## 星数曲线
 
@@ -56,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-28 · 置信度 high · 依据 README sha `192b3a7d6dfe` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-30 · 置信度 high · 依据 README sha `ab0f4bfb221f` · [字段定义](../../DATASET.md)*

@@ -2,9 +2,9 @@
 
 ⭐ 177 · Python · MIT · 推送 2026-12-29 · [GitHub](https://github.com/benthecarman/spellbreaker) · [官网](https://spellbreak.ai) · 个人维护
 
-**给开发者用的语言模型去审查化训练与评测流水线 CLI**
+**对开源语言模型做去审查微调与评测的 CLI 工作流**
 
-以 5 个命令（baseline/harvest/train/eval/ship）组成的 CLI 工作流，对语言模型做 LoRA 微调以降低拒绝、回避与 think 道德化输出，同时用 KL 距离与 MMLU、GPQA、HarmBench、BFCL、IFEval 等多项基准检查能力保留。支持 Vast.ai/Modal 租用 GPU 编排、manifest 记录模型与数据集修订摘要，并可输出 GGUF（llama.cpp）与 NVFP4 量化版本。面向愿意自建训练运行的模型使用者。
+spellbreaker 提供五命令 CLI（baseline/harvest/train/eval/ship）端到端工作流：通过 on-policy 采集与 LoRA 适配器训练降低模型拒答、回避与 think 道德说教，同时用 held-out 评测套件（audn、HarmBench、MMLU、GPQA、BFCL、KL 等）保留能力核对，支持 Vast.ai/Modal 租用 GPU 编排、清单化可复现记录，以及 llama.cpp GGUF 与 NVIDIA NVFP4 量化发布。面向自行微调语言模型的研究者与工程师；评测数据集置于私有仓库以保持 held-out 无污染。
 
 ## 筛选速览
 
@@ -20,16 +20,16 @@
 
 ## 能力要点
 
-- 5 命令 CLI 覆盖基线→采集→训练→评测→发布全流程
-- 统一评测套件：KL 对齐、HarmBench、MMLU、GPQA、BFCL、IFEval 等
-- Vast.ai/Modal 远程 GPU 编排，自动回收与导出
-- llama.cpp GGUF 与 NVIDIA ModelOpt NVFP4 量化发布
+- 五命令 CLI 覆盖 baseline→harvest→train→eval→ship 全流程
+- 统一评测套件：KL、audn、HarmBench-320、MMLU、GPQA、BFCL v4、RULER、AgentDojo 等
+- Vast.ai / Modal 远程 GPU 编排，自动回收与导出下载
+- GGUF（llama.cpp）与 NVFP4（ModelOpt）量化及受保护权重量化选项
 
 ## 适用场景
 
-- 对本地部署的开源模型做去拒绝化微调
-- 量化发布前对 checkpoint 做能力保留评测
-- 用远程租用 GPU 完成训练与导出
+- 微调模型降低拒答同时用 held-out 套件核对能力保留
+- 在租用 GPU 上复现完整的去审查训练与评测实验
+- 发布 GGUF / NVFP4 量化版本并通过 llama-server 或 vLLM 验证
 
 ## 场景标签
 
@@ -37,9 +37,8 @@
 
 ## 证据(README 行号)
 
-> L8: Uncensor language models—reducing refusals, deflections, and `<think>`
 > L14: - **5-command CLI (`baseline`, `harvest`, `train`, `eval`, `ship`)** — an
-> L43: |`spellbreaker/distill/`|On-policy harvesting (`harvest.py`, `anchors.py`, `lexical_audit.py`), adapter training (`
+> L23: - **`remote`** — drives rented GPUs (Vast.ai, or Modal via `--provider modal`)
 
 ## 星数曲线
 
@@ -55,4 +54,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-26 · 置信度 high · 依据 README sha `43f7db53a695` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-30 · 置信度 high · 依据 README sha `d978ad20fc6e` · [字段定义](../../DATASET.md)*

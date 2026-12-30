@@ -1,10 +1,10 @@
 # minipuft/claude-prompts-mcp
 
-⭐ 192 · TypeScript · MIT · 推送 2026-12-29 · [GitHub](https://github.com/minipuft/claude-prompts-mcp) · [官网](https://github.com/minipuft/claude-prompts-mcp/tree/main/docs) · 组织维护
+⭐ 192 · TypeScript · MIT · 推送 2026-12-29 · [GitHub](https://github.com/minipuft/claude-prompts-mcp) · [官网](https://github.com/minipuft/claude-prompts-mcp/tree/main/docs) · 个人维护
 
-**给 AI 编码客户端的 MCP 服务器：复用提示模板与多步工作流链**
+**给 AI 编程客户端提供可复用提示词与工作流链的 MCP 服务器**
 
-一个面向 AI 编码客户端的 MCP 服务器，提供可版本化的提示模板、推理框架、输出样式与验证门（gate）四类原语，通过 >>、-->、:: 等操作符在对话中组合多步工作流，支持步骤间上下文传递、子代理交接与 shell 命令验证循环。通过三个 MCP 工具（prompt_engine、resource_manager、system_control）暴露能力；工作流以 YAML 编写，可导出为 Claude Code、Cursor、Codex、OpenCode 的原生技能。通过插件、npm 或 MCP 配置接入 8 种客户端，hook 覆盖程度因客户端而异。
+以 MCP 服务器形式为 AI 编程客户端（Claude Code、Cursor、Gemini CLI 等 8 种）提供四类原语：版本化 YAML 提示词模板、自我评估/命令验证门、推理框架叠加、输出风格，支持用 `>>`、`-->`、`::` 等算子组合多步链并在步骤间传递上下文、向子代理移交步骤。内置 53 个提示词分 9 类，经 resource_manager 由 AI 创建与回滚；可编译导出为各客户端原生 skill。部分客户端 hooks 全量支持，其余仅 MCP 工具调用。
 
 ## 筛选速览
 
@@ -20,26 +20,26 @@
 
 ## 能力要点
 
-- 四类可组合原语：模板 >>、验证门 ::、推理框架 ^、样式 #，全部热重载并支持版本回滚
-- 多步链支持上下文线程、子代理交接与 shell 验证循环（:: verify:"npm test"）
-- YAML 一次编写，skills:export 编译为 Claude Code、Cursor、Codex、OpenCode 原生技能
-- 内置 52 个提示模板（9 类），AI 可经 resource_manager 自行创建与版本化新资源
+- 四类原语（模板/门/框架/风格）以 YAML 编写，支持热重载、版本化与回滚
+- 算子语法组合多步链，支持上下文传递与向客户端原生子代理移交
+- :: verify 运行 shell 命令读取退出码，测试失败自动循环重试
+- skills:export 将同一 YAML 源编译为 Claude Code/Cursor/Codex/OpenCode 原生 skill，并提供漂移检测
 
 ## 适用场景
 
-- 把重复使用的提示词沉淀为带参数的版本化模板供团队共享
-- 在对话中组合多步代码审查/实现链并在步骤间做验证门检查
-- 将同一套工作流导出为不同客户端的原生技能
+- 把团队里重复使用的提示词沉淀为版本化模板并共享
+- 在 AI 编程客户端里编排实现→扫描→验证的多步工作流
+- 让 AI 迭代执行直到 npm test 通过的自动修复循环
 
 ## 场景标签
 
-`提示工程` `工作流自动化` · 领域:Agent 开发
+`提示工程` · 领域:Agent 开发
 
 ## 证据(README 行号)
 
+> L7:  Your client executes with its own tools, agents, and context.
 > L8: Claude Prompts adds reusable prompt resources, composable chains, validation gates, and client-native skill export.
-> L25: |Client-native skill format|Author once as YAML, export to any client with `skills:export`|
-> L33: - **Works with** Claude Code, Claude Desktop, Cursor, VS Code, OpenCode, Gemini CLI, Codex, and Windsurf. Hook cove
+> L150: Everything above reaches your client through three MCP tools:
 
 ## 星数曲线
 
@@ -55,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-26 · 置信度 high · 依据 README sha `b624dd44d3e9` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-30 · 置信度 high · 依据 README sha `e20a286b3a9a` · [字段定义](../../DATASET.md)*

@@ -2,9 +2,9 @@
 
 ⭐ 216 · Rust · MIT · 推送 2026-12-29 · [GitHub](https://github.com/manurueda/dardo) · [官网](https://heydardo.com) · 个人维护
 
-**用语音操控 Mac 的桌面 agent，复用你已有的 Claude/ChatGPT 计划**
+**用语音控制 Mac 的开源桌面 agent，复用已有 Claude 套餐**
 
-用 Rust 编写的桌面 agent：用户通过语音指挥它操作 Mac——打开应用、查日历、写邮件、点击按钮、执行多步任务、定时轮询，付款类操作需口头确认。语音在本地用 Cohere Transcribe Nano 转录，决策通过用户自有的 Claude Code（Sonnet 5.6）完成，也可配置 ChatGPT 计划（Codex CLI）或本地/API 模型。理解 14 种语言，支持 Esc 双击中断、任务清单面板与 token 用量显示。macOS 提供 DMG 下载，Windows/Linux 为仅文字输入的预览版；macOS 需 Apple silicon、macOS 14+ 与付费 Claude 计划。
+Rust 编写的 macOS 语音控制 agent：语音经本地 Cohere Transcribe Nano 转写，思考由用户自己的 Claude Code（Claude 套餐）完成，通过屏幕截图与真实点击/键盘操作执行打开应用、查日程、发邮件、多步任务、定时重复等指令；本地语音不出 Mac，仅任务请求计入套餐额度。支持 14 种语言理解、Esc 双击 50ms 内急停、菜单栏面板与 token 用量显示；也可改配 ChatGPT 套餐、本地模型或 API key 后端。仅 macOS 支持全部功能，Windows/Linux 为预览版且只能按键说话。
 
 ## 筛选速览
 
@@ -16,30 +16,31 @@
 | 模型依赖 | local-ok | 支持本地模型 |
 | 硬件要求 | — | 无带数字的原话,不猜 |
 | 安装摩擦 | `low` | 无编译、无系统依赖或容器化 |
-| 成熟度 | — | 结构信号不足 |
+| 成熟度 | `idea` | |
 
 ## 能力要点
 
-- 语音驱动的多步桌面任务执行，含定时轮询与付款前确认
-- 语音经 Cohere Transcribe Nano 在本地转录，声音不上传
-- 复用已有 Claude Code/ChatGPT 计划，也可配置 ollama/vllm 等本地或 API 模型
-- Esc 双击 50 毫秒内停止全部操作
+- 本地语音转写（Cohere Transcribe Nano），语音不出 Mac
+- 通过用户自有 Claude Code/套餐驱动，无积分制
+- 多步任务清单、定时重复执行与 Esc 双击急停
+- 支持 14 种语言理解，可用 Ollama/LM Studio/vLLM 等本地后端
 
 ## 适用场景
 
-- 语音指令下完成打开应用、查日历、发邮件等日常操作
-- 让 agent 依次执行跨应用的多步任务（订票、记日历、通知他人）
-- 本地模型用户在不依赖云服务的情况下操控桌面
+- 全语音操作 Mac：打开应用、翻页、点按钮、输入并发送消息
+- 让 agent 执行多步流程，如查车票、加日历、通知联系人
+- 定时任务：每 10 分钟检查邮件是否到达并提醒
+- 在不额外购买积分的情况下全天使用语音助手
 
 ## 场景标签
 
-`GUI 自动化` `语音 Agent` · 领域:效率与自动化
+`语音 Agent` `GUI 自动化` · 领域:效率与自动化
 
 ## 证据(README 行号)
 
 > L7:  Dardo is an agent for your computer that you control by talking.
-> L168: Claude Code with Sonnet 5.6 does the thinking, and Cohere Transcribe Nano writes down what you say, on your Mac. O
-> L186: |A model of your own|`ollama:`, `lmstudio:`, `vllm:`, `openai-compatible:`|A model that sees pictures|
+> L191: Claude Code with Sonnet 5.6 does the thinking, and Cohere Transcribe Nano writes down what you say, on your Mac. O
+> L223: |🧠 **Thinks**|Claude Sonnet 5.6, through your own Claude Code. It writes the whole way at once, a line for each st
 
 ## 星数曲线
 
@@ -55,4 +56,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-28 · 置信度 high · 依据 README sha `15e51f7d82ba` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-30 · 置信度 high · 依据 README sha `7249e626d831` · [字段定义](../../DATASET.md)*

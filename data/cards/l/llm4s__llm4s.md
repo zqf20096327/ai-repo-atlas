@@ -2,9 +2,9 @@
 
 ⭐ 302 · Scala · MIT · 推送 2026-12-29 · [GitHub](https://github.com/llm4s/llm4s) · [官网](https://llm4s.org) · 组织维护
 
-**Scala/JVM 开发者构建 LLM 应用的统一工具包**
+**面向 Scala/JVM 开发者的 LLM 应用工具包：统一客户端接多模型**
 
-LLM4S 是面向 Scala 3 与 JVM 的 LLM 应用开发框架，通过单一 API 接入 18 家聊天服务商，提供 agent 与工具调用、RAG 与向量存储、memory、guardrails、追踪与指标、MCP 支持及图像语音 API。0.5.0 起按模块拆分（core/agent/observability/各 provider 客户端），七个冻结模块在 1.x 内保持源码与二进制兼容并由 MiMa 校验；发布于 Maven Central，要求 Scala 3.7.x 与 JDK 21。
+为 Scala 3/JVM 平台构建 LLM 应用提供框架：一个统一客户端接入 18 个聊天 provider，并提供 agent 框架、工具调用、RAG 与向量存储、memory、guardrails、tracing/metrics、MCP 支持及图像与语音 API。自 0.5 起按模块拆分发布（core/agent/openai/anthropic/gemini/ollama/observability 等），provider 通过 SPI 注册，七个冻结模块遵循语义化版本并由 MiMa 检查兼容性。当前发布 v1.1.0，要求 Scala 3.7.x 与 JDK 21，发布于 Maven Central。
 
 ## 筛选速览
 
@@ -20,25 +20,26 @@ LLM4S 是面向 Scala 3 与 JVM 的 LLM 应用开发框架，通过单一 API �
 
 ## 能力要点
 
-- 18 家聊天服务商统一 API，含 Ollama 本地模型与 JVM 内运行的 Jlama
-- agent 框架、工具调用、RAG、RAGAS 评测、MCP 支持
-- 七个冻结模块 1.x 源码/二进制兼容，MiMa 逐 PR 校验
-- Langfuse 追踪与 Prometheus 指标模块化集成
+- 18 个聊天 provider 共用一个 API（OpenAI、Anthropic、Gemini、Ollama、Azure 等）
+- agent 框架、工具调用、RAG、memory、guardrails、MCP 一体化模块
+- 七个冻结模块跨 1.x 源码与二进制兼容（MiMa 校验）
+- Langfuse/Prometheus 可观测性模块与 provider 原始交换日志
 
 ## 适用场景
 
-- 用 Scala/JVM 技术栈构建 LLM 应用而不切换到 Python
-- 同一套代码在多家云端与本地 Ollama 间切换或回退
-- 构建单/多 agent 工作流与工具调用管线
-- 需要追踪、指标与成本控制的 LLM 服务工程化
+- 在 Scala/JVM 企业系统中接入多家 LLM provider
+- 构建带工具调用的单/多 agent 工作流
+- 搭建含向量检索与 RAGAS 评估的 RAG 应用
+- 为 LLM 应用接入 tracing、metrics 与成本追踪
 
 ## 场景标签
 
-`Agent 框架` `RAG` · 领域:Agent 开发
+`Agent 框架` `多智能体` `RAG` `LLM 可观测性` · 领域:Agent 开发
 
 ## 证据(README 行号)
 
 > L53: LLM4S provides a simple, robust, and scalable framework for building LLM applications in Scala. While most LLM work
+> L61: The framework already provides multi-provider clients, agents and tool calling, RAG and vector stores, memory, guar
 > L82: - **Multi-Provider Support**: Eighteen chat providers behind one API: OpenAI, Azure OpenAI, Requesty, Anthropic, Go
 
 ## 星数曲线
@@ -55,4 +56,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-17 · 置信度 high · 依据 README sha `c4d83c86dd73` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-30 · 置信度 high · 依据 README sha `25678d29cc2a` · [字段定义](../../DATASET.md)*

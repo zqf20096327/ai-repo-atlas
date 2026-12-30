@@ -2,9 +2,9 @@
 
 ⭐ 330 · Python · MIT · 推送 2026-12-29 · [GitHub](https://github.com/he-yufeng/RepoWiki) · [官网](https://pypi.org/project/repowiki/) · 个人维护 · 中文 README
 
-**为任意代码库生成 wiki 文档的命令行与 Web 工具**
+**为任意代码库生成 wiki 文档的开源命令行工具**
 
-一个从终端或浏览器为任意代码库生成结构化 wiki 文档的工具：扫描目录并过滤二进制与敏感文件，跨 6 种语言解析 import 构建 PageRank 排序的文件图，分 4 个结构化步骤将文件树与关键文件交给 LLM 生成概览、模块文档、架构图与阅读路径，结果缓存于 SQLite 并可导出 Markdown/JSON/HTML/GitHub Pages。另提供带行号引用的问答 CLI 与纯本地静态分析（调用图、复杂度、死代码等，不依赖 LLM）。支持 40+ 语言检测，通过 litellm 接入任意提供商。
+RepoWiki 通过扫描代码目录树、解析跨语言 import 图并用 PageRank 排序文件重要性，再将文件树与关键文件分 4 轮发给 LLM，生成含项目概览、模块文档、架构图与阅读路径的结构化 wiki。静态分析部分不依赖 LLM（热点、死代码、循环依赖、密钥审计等），结果缓存于 SQLite 并支持增量重扫。输出 Markdown/JSON/自包含 HTML/GitHub Pages，提供 CLI 与 Web UI 两种入口及带行号引用的问答。安装为 pip 单命令，配置模型经 litellm 别名接入多家服务。
 
 ## 筛选速览
 
@@ -20,27 +20,27 @@
 
 ## 能力要点
 
-- pip 安装后 `repowiki scan . --site` 即可生成站点，支持本地仓库
-- 静态分析（调用图/复杂度/死代码/依赖检查等）不调用 LLM
-- LLM 部分经 litellm 支持任意 OpenAI 兼容端点与 100+ 提供商
-- 默认跳过 .env、SSH 私钥等本地敏感文件，并遵循 .gitignore
+- 扫描→建图→LLM 分析→SQLite 缓存→导出的五段式流水线
+- 静态分析无需 LLM：热点、死代码、import 环、密钥审计等 20+ 项检查
+- PageRank 阅读路径与全局符号索引
+- 支持 litellm 的 100+ 提供商与任意 OpenAI 兼容端点
 
 ## 适用场景
 
-- 快速为陌生开源仓库生成带阅读路径的 wiki 文档
-- 在终端对代码库进行带行号引用的问答
-- CI 中用 `repowiki annotations --check` 检查类型注解覆盖率
-- 离线做代码库热点、耦合与死代码分析
+- 接手陌生代码库时生成结构化阅读文档
+- 在 CI 中检查类型注解覆盖率、TODO 与硬编码密钥
+- 把私有仓库 wiki 发布到 GitHub Pages
+- 终端内基于代码库做带引用的问答
 
 ## 场景标签
 
- · 领域:开发者工具/代码文档
+`文档问答` `代码审查` `AI 写作` · 领域:编码与开发
 
 ## 证据(README 行号)
 
 > L10: **Open-source DeepWiki alternative** — generate comprehensive wiki documentation for any codebase from your termina
-> L51: Detects Python, JavaScript, TypeScript, Go, Rust, Java, Kotlin, C/C++, C#, Ruby, PHP, Swift, and 30+ more. Any of l
-> L86: 3. **Analyze** — Send file tree + key files to LLM in 4 structured passes (overview, modules, architecture, reading
+> L89: 3. **Analyze** — Send file tree + key files to LLM in 4 structured passes (overview, modules, architecture, reading
+> L54: Detects Python, JavaScript, TypeScript, Go, Rust, Java, Kotlin, C/C++, C#, Ruby, PHP, Swift, and 30+ more. Any of l
 
 ## 星数曲线
 
@@ -56,4 +56,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-28 · 置信度 mid · 依据 README sha `1f31a7a174dd` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-30 · 置信度 mid · 依据 README sha `4414f52258d2` · [字段定义](../../DATASET.md)*

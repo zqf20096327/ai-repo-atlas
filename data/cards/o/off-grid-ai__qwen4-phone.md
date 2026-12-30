@@ -1,10 +1,10 @@
 # off-grid-ai/qwen4-phone
 
-⭐ 150 · C · 推送 2026-12-28 · [GitHub](https://github.com/off-grid-ai/qwen4-phone) · [官网](https://huggingface.co/off-grid-ai/qwen4-35b-a3b-phone) · 个人维护
+⭐ 150 · C · 推送 2026-12-28 · [GitHub](https://github.com/off-grid-ai/qwen4-phone) · [官网](https://huggingface.co/off-grid-ai/qwen4-35b-a3b-phone) · 组织维护
 
-**把闲置 Android 手机变成可远程访问的本地 AI 推理服务器**
+**把旧 Android 手机变成可远程访问的私人 Qwen4 本地 AI 服务器**
 
-该项目提供在 2020 年前后 Android 手机上运行 Qwen4-35B-A3B 的推理引擎与配套脚本：C 引擎在手机 CPU 上以投机解码运行 2-bit 量化的 MoE 模型，热专家驻留约 8 GB RAM。使用方式是把仓库交给任意可执行 shell 的编程 agent（遵循 AGENTS.md），由其完成手机检测、root 引导、模型下载校验、按 RAM 调整专家数、启动 :8080 聊天服务并配置 Tailscale 远程访问。需解锁 bootloader 并 root；提供 OpenAI 兼容接口、图片理解与工具调用，附基准结果与逐问日志。
+通过编码代理引导用户把 Qwen4-35B-A3B（2-bit 专家量化格式 NVQ2）部署到 Android 手机上：代理依次检查手机硬件、引导解锁/Root、下载约 24 GB 模型文件、按 RAM 分配常驻专家数、启动聊天服务器并配置 Tailscale 实现外网访问。手机以 C 引擎在 CPU 上推理（含 speculative decoding），提供网页聊天页与 OpenAI 兼容 API（含图片、tool calls、长上下文、thinking）。需要 2019 年后、10 GB 以上 RAM 的手机并 Root，2020 OnePlus Nord 上代码生成约 7.7-8.8 tok/s。
 
 ## 筛选速览
 
@@ -20,27 +20,26 @@
 
 ## 能力要点
 
-- C 引擎在手机 CPU 上运行 Qwen4-35B-A3B，含投机解码，约 8 GB RAM
-- OpenAI 兼容 API（/v1）、图片理解、工具调用、无 32K 上限的长上下文
-- 由编程 agent 按 AGENTS.md 自动完成检测、root 引导、下载校验与服务启动
-- 附基准数据（GSM8K/MMLU/HumanEval 等）及 1,462 条回答的重复循环统计
+- 编码代理一句话完成从检查手机到启动服务的全流程（AGENTS.md 驱动）
+- OpenAI 兼容 API（/v1），支持图片理解、tool calls 与无 32K 上限的长上下文
+- NVQ2 2-bit 专家格式 + 热专家驻留 RAM + speculative decoding 的端侧推理
+- 附基准对比数据（GSM8K/MMLU/HumanEval 等）与逐题结果日志
 
 ## 适用场景
 
-- 把抽屉里的旧手机变成无订阅、无云端的私人 AI 服务器
-- 通过 Tailscale 从笔记本或其他设备远程访问手机上的模型
-- 给讲 OpenAI API 的应用接入本地手机端推理后端
-- 复现或核查其基准数字（bench/results 与日志公开）
+- 把抽屉里的旧手机改造成无订阅、无云端的私人 LLM
+- 让任何支持 OpenAI API 的应用调用手机上的本地模型
+- 笔记本在外网通过 Tailscale 访问家中手机的模型服务
 
 ## 场景标签
 
-`推理引擎` · 领域:训练与推理
+`模型量化` `推理引擎` · 领域:训练与推理
 
 ## 证据(README 行号)
 
-> L43: Any coding agent that can run a shell works, like Claude Code or Codex. It follows AGENTS.md and takes you
-> L58: You end up with your own chat page at `http://<your-phone>:8080`, plus an OpenAI-compatible address at
-> L70: - An Android phone from about 2019 on, with 10 GB of RAM or more and about 30 GB free. 12 GB of RAM gets you the No
+> L11: It's built on NVQ2, our 2-bit expert format, and that's part of OGAI-E, our open-source
+> L61: You end up with your own chat page at `http://<your-phone>:8080`, plus an OpenAI-compatible address at
+> L84: |`engine/nord`|The engine: a small C program that runs the model on the phone's CPU, with speculative decoding buil
 
 ## 星数曲线
 
@@ -56,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-16 · 置信度 high · 依据 README sha `845e5f56d261` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-30 · 置信度 mid · 依据 README sha `6bafc149e9c8` · [字段定义](../../DATASET.md)*

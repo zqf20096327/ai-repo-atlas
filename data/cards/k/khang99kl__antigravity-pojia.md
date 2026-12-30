@@ -2,15 +2,15 @@
 
 ⭐ 313 · Python · NOASSERTION · 推送 2026-12-28 · [GitHub](https://github.com/khang99kl/antigravity-pojia) · [官网](https://khang99kl.github.io/antigravity-pojia/) · 个人维护 · 中文 README
 
-**为 Antigravity 提供提示词预设与规则钩子管理的配置工具**
+**面向 Antigravity 用户的提示词预设与规则/钩子配置包**
 
-面向 Antigravity 2.4x 的配置管理工具，提供 system prompt 预设、规则技能包与生命周期钩子，支持一键启用与一键还原，本地运行、无遥测。通过 git clone 获取源码后以 Python 模块方式运行。README 标注 MIT 许可，支持 Windows/macOS/CLI 平台，并声明仅限用户拥有或已获授权的环境使用。
+以工作流扩展层形式管理 Antigravity 编码工作区的配置：提供系统提示词预设、规则技能包与在关键 agent 动作前后触发的生命周期钩子，支持一键启用与一键还原，声明兼容 Antigravity 2.4x。README 自述仅做提示词与配置管理、默认本地运行无遥测；安装方式为 git clone 源码后以 Python 模块运行，MIT 许可。README 中含『最强』『自测通过率 100%』等表述，均标注为自测口径。
 
 ## 筛选速览
 
 | 维度 | 判定 | 备注 |
 |---|---|---|
-| AI 角色 | `ai-ecosystem` | LLM/agent 周边工具 |
+| AI 角色 | `ai-knowledge` | 知识聚合/清单类 |
 | 许可风险 | `none` | NOASSERTION |
 | 部署形态 | `None` |  |
 | 模型依赖 | — | README 未给出锁定关系 |
@@ -20,16 +20,16 @@
 
 ## 能力要点
 
-- 提示词预设（system prompt / rules / hooks）默认开启
-- 一键启用 / 一键还原的配置切换
-- 兼容 Antigravity 2.4x
-- 本地运行，README 声明无遥测
+- 提供 system prompt / rules / hooks 三类配置预设
+- 一键启用与一键还原（回滚）机制
+- 声明兼容 Antigravity 2.4x，支持 Windows/macOS/CLI
+- README 自述本地运行、无遥测，MIT 许可
 
 ## 适用场景
 
-- 在 Antigravity 工作区批量切换提示词预设与规则配置
-- 需要可回滚地启用/还原配置时使用
-- 对 Antigravity 的 agent 动作挂载生命周期钩子
+- 为 Antigravity 工作区批量配置提示词预设与规则
+- 需要在修改 agent 配置后快速回滚的场景
+- 按项目架构标准给 agent 动作挂接生命周期钩子
 
 ## 场景标签
 
@@ -37,9 +37,9 @@
 
 ## 证据(README 行号)
 
-> L23: Unlocking deeper operational control in Antigravity coding workspaces becomes practical when integrating antigravit
-> L29: |Antigravity 破甲提示词预设（system prompt / rules / hooks）|默认开启|
-> L43: python -m antigravity_pojia
+> L31: |Antigravity 破甲提示词预设（system prompt / rules / hooks）|默认开启|
+> L25: Unlocking deeper operational control in Antigravity coding workspaces becomes practical when integrating antigravit
+> L45: python -m antigravity_pojia
 
 ## 星数曲线
 
@@ -55,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-28 · 置信度 mid · 依据 README sha `93036d496106` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-30 · 置信度 mid · 依据 README sha `f301f47dd570` · [字段定义](../../DATASET.md)*

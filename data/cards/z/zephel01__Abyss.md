@@ -2,9 +2,9 @@
 
 ⭐ 104 · Cuda · MIT · 推送 2026-12-29 · [GitHub](https://github.com/zephel01/Abyss) · [官网](https://huggingface.co/zephel01) · 个人维护
 
-**消费级 GPU 上运行 50-280 GB MoE 大模型的本地推理引擎**
+**在单张消费级 GPU 上运行 50-280 GB MoE 大模型的本地推理引擎**
 
-面向单机 PC 的 MoE 模型推理引擎：将常用专家驻留 VRAM、次级专家放入固定 RAM、其余放在 NVMe SSD，并随对话按需搬运，使超出显存的模型可运行。提供浏览器聊天界面及 OpenAI/Anthropic 兼容 API，支持思考与工具调用。通过 setup 脚本检查硬件、编译引擎（或下载预编译版）、下载并校验 GGUF 模型；MIT 许可，支持 Linux 与 Windows 11。
+面向单 PC 的 MoE 推理引擎：将高频 expert 常驻 VRAM、次级放入 pinned RAM、其余放在 NVMe SSD，按对话需要换入换出，使超过显存容量的模型可用速度运行。提供浏览器聊天界面与 OpenAI/Anthropic 兼容 API，支持 thinking 与 tool calls。通过 setup 脚本按 GPU/RAM 规格自动选择并下载 GGUF 量化文件，编译适配 GPU 的引擎，附带校准、自检与基准工具；无编译器时可下载预编译引擎。
 
 ## 筛选速览
 
@@ -14,26 +14,26 @@
 | 许可风险 | `permissive` | MIT |
 | 部署形态 | `None` |  |
 | 模型依赖 | local-ok | 支持本地模型 |
-| 硬件要求 | `gpu-8g` | |
+| 硬件要求 | — | 无带数字的原话,不猜 |
 | 安装摩擦 | `medium` | 含编译或系统依赖之一 |
 | 成熟度 | — | 结构信号不足 |
 
 ## 能力要点
 
-- 专家分层存放于 VRAM/RAM/NVMe SSD 的卸载推理
-- OpenAI 与 Anthropic 兼容 API 及浏览器聊天
-- 支持 DeepSeek V4/V4.1 Flash、GLM-5.3-Flash、Qwen 系列等 GGUF 模型
-- CUDA、ROCm 与 DGX Spark (ARM64) 后端
+- expert 分层放置于 VRAM/RAM/NVMe SSD 的推理引擎
+- 浏览器聊天 + OpenAI/Anthropic 兼容 API，支持 thinking 与 tool calls
+- 按 GPU VRAM 与 RAM 规格命名的自建 GGUF 仓库，一条命令完成部署
+- 支持 NVIDIA CUDA、AMD ROCm/HIP 与 DGX Spark
 
 ## 适用场景
 
-- 在单张消费级 GPU 上本地运行超大 MoE 模型
+- 在 12-32 GB 显存的消费级 GPU 上本地运行超显存容量的 MoE 模型
 - 本地起 OpenAI 兼容 API 供其他应用调用
-- 按自身 VRAM/RAM 配置一键选择匹配的量化模型
+- 在 DGX Spark 等统一内存设备上部署大模型
 
 ## 场景标签
 
-`推理引擎` · 领域:训练与推理
+`推理引擎` `模型量化` `聊天机器人` · 领域:对话与助手
 
 ## 证据(README 行号)
 
@@ -55,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-28 · 置信度 high · 依据 README sha `02d49ae7935b` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-30 · 置信度 high · 依据 README sha `9fe58c1ef6f0` · [字段定义](../../DATASET.md)*

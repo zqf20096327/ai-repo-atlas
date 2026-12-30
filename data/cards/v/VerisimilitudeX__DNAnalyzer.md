@@ -1,10 +1,10 @@
 # VerisimilitudeX/DNAnalyzer
 
-⭐ 187 · Java · MIT · 推送 2026-12-28 · [GitHub](https://github.com/VerisimilitudeX/DNAnalyzer) · 个人维护
+⭐ 187 · Java · MIT · 推送 2026-12-28 · [GitHub](https://github.com/VerisimilitudeX/DNAnalyzer) · 组织维护
 
-**本地隐私优先的 DNA/基因组分析平台，含 CLI 与 REST API**
+**面向基因组研究者的本地隐私 DNA 分析工具：序列与基因型分析不出本机**
 
-以 Java 实现的基因组分析工具：识别蛋白质编码区、GC 富集区与启动子元件，解析 FASTA/FASTQ 输入，支持从 23andMe/AncestryDNA 导出文件做多基因风险评分与祖源估计，Smith-Waterman 比对可选用 PyOpenCL GPU 加速。所有计算在本地设备完成，不上传数据。提供 CLI 脚本、Spring Boot REST API、Docker Compose 部署；配置 OpenAI key 后可生成研究者/普通读者两类报告，可用 --no-ai 跳过。性状预测仅声明用于教育用途，不得用于医疗决策。
+以 Java CLI 与 Spring Boot REST API 形式提供的基因组分析平台：检测蛋白质编码区、GC 富集区与启动子元件，解析 FASTA/FASTQ 输入，对 23andMe/AncestryDNA 基因型文件做多基因风险评分并标记缺失变异，Smith-Waterman 比对可经 PyOpenCL GPU 加速并带 CPU 回退。所有计算在本地设备执行，遗传数据不离开机器；可选配置 OpenAI key 生成研究者与普通读者双版本报告，可用 --no-ai 跳过。提供 Docker 与 Gradle 构建两条安装路径，性状预测声明仅供教育用途。
 
 ## 筛选速览
 
@@ -20,26 +20,27 @@
 
 ## 能力要点
 
-- FASTA/FASTQ/纯文本多格式解析与蛋白质、启动子元件检测
-- 解析 23andMe/AncestryDNA 基因型文件并对齐 PRS 权重表，标记缺失变异
-- 全部计算本地运行，无中心化存储
-- CLI、REST API、Web UI 与 Docker Compose 多种使用方式
+- 蛋白质编码区、GC 富集区、BRE/TATA/INR/DPE 启动子元件检测
+- 23andMe/AncestryDNA 基因型文件的多基因风险评分，逐 SNP 贡献与缺失标记
+- Smith-Waterman 比对可选 PyOpenCL GPU 加速，纯 Python CPU 回退
+- 可选 AI 报告：研究者版与普通读者版，--no-ai 可跳过模型调用
 
 ## 适用场景
 
-- 在本地脚本化批量分析 FASTA 序列文件
-- 用自己的 23andMe 导出数据计算多基因风险评分
-- 通过 REST API 将序列分析集成到其他流程中
+- 离线分析 FASTA/FASTQ 序列，生成 QC 图表与 HTML 报告
+- 对消费级基因检测导出数据计算疾病风险评分
+- 通过 REST API 把序列分析集成到自动化流程
+- 打包分析会话为 ZIP 用于归档与分享
 
 ## 场景标签
 
- · 领域:生物信息学/基因组学
+`科研工具` · 领域:学习与行业
 
 ## 证据(README 行号)
 
 > L19: DNAnalyzer is an AI-powered, privacy-first platform for genomic analysis. All computation happens locally on your d
-> L40: |Codon and protein detection|Identifies protein-coding regions, amino-acid chains, and genomic indicators|
-> L46: |Ancestry estimation|Continental ancestry from 23andMe or AncestryDNA exports, on device|
+> L43: |Neurological genomic markers|Screens for variants linked to autism, ADHD, and schizophrenia|
+> L124: ### Optional: AI-generated reports
 
 ## 星数曲线
 
@@ -55,4 +56,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-09 · 置信度 high · 依据 README sha `76a93f2b580c` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-30 · 置信度 high · 依据 README sha `1c418070942c` · [字段定义](../../DATASET.md)*

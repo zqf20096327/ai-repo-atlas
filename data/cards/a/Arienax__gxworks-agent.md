@@ -2,15 +2,15 @@
 
 ⭐ 148 · Python · AGPL-3.0 · 推送 2026-12-29 · [GitHub](https://github.com/Arienax/gxworks-agent) · [官网](https://github.com/Arienax/gxworks-agent) · 个人维护 · 中文 README
 
-**让 AI 智能体解析、生成、编译与调试三菱 PLC 工程**
+**让 AI 智能体读取、生成、编辑、编译与仿真测试三菱 PLC 工程的 MCP 工具链**
 
-面向三菱 PLC 工程的 MCP 工具链，支持 GX Works2 (.gxw) 与 GX Works3 (.gx3) 工程的离线解析、跨语言编辑（Ladder/ST/FBD/SFC）、语义检查、编译、Simulator2/3 回归测试与仿真监控。用户通过 MCP 客户端（Codex、Claude Desktop、DeepSeek Harness 等）接入自有模型，或使用打包的 Web 工作台进行 Direct 生成与设计评审。离线能力无需安装 GX Works2；原生编译、CSV 导入导出等操作需 Windows 上的本地许可安装。提供 Windows x64 ZIP 发行包。
+面向三菱 MELSEC PLC 的开源 MCP 服务器与工具链：直接读写 GX Works2 (.gxw)、GX Works3 (.gx3) 与 Simple Motion (.pcw) 原生工程，覆盖梯形图、ST、FBD、SFC 语言，提供解析、静态检查、设备追踪、原生编译、新进程重开验证与 GX Simulator2/3 场景测试；含 89 册官方手册的按需 PDF 检索与 Git 可审阅的文本 diff 导出。通过 stdio MCP 接入各类 AI agent 客户端；明确声明不操作物理 PLC，现场硬件仅限只读 Web 监控。提供 Windows x64 发布包与源码运行方式。
 
 ## 筛选速览
 
 | 维度 | 判定 | 备注 |
 |---|---|---|
-| AI 角色 | `ai-native` | 本体是模型或模型工具 |
+| AI 角色 | `ai-ecosystem` | LLM/agent 周边工具 |
 | 许可风险 | `viral` | AGPL-3.0 |
 | 部署形态 | `desktop` | 安装包/桌面程序 |
 | 模型依赖 | — | README 未给出锁定关系 |
@@ -20,17 +20,17 @@
 
 ## 能力要点
 
-- 通过 MCP stdio 服务向 Codex、Claude Desktop、DeepSeek Harness 等客户端暴露 PLC 工程工具
-- 离线解析与编辑 .gxw/.gx3，无需安装 GX Works2，保留未知记录
-- Simulator2 回归测试（逐步激励、断言、trace 回放）与 Simulator3 多步场景覆盖 21 个非安全 CPU
-- lint_gx3_project 检查六类工业控制模式与写入冲突、扫描顺序问题
+- 直接读写 .gxw/.gx3/.pcw 原生工程文件，保留未触及 POU、注释与布局
+- 通过 MCP 暴露检查、编辑、编译、重开、仿真测试等工具，可接入任意 stdio 客户端
+- GX Simulator2/3 官方仿真验证与故障注入、互锁静态检查
+- 内置 89 册三菱官方手册的按需 PDF 页检索
 
 ## 适用场景
 
-- 在 Claude Desktop/Codex 等智能体中读取、修改并保存三菱 PLC 工程
-- 对已存 Ladder 版本做 Simulator2 回归测试与在线监控
-- 离线检查与迁移 FX3→FX5、Q/L→iQ-R 的程序
-- 在本地 GX Works3 安装上编译、冷重开并导出 .gx3
+- 让 AI agent 检查与排查不熟悉的三菱 PLC 工程文件
+- 对生成的梯形图/ST 程序做编译与仿真器自动化验证
+- 对项目版本差异导出 Git 可审阅的 diff 评审
+- 跨代 CPU 设备错误在编译前做静态预检
 
 ## 场景标签
 
@@ -38,9 +38,8 @@
 
 ## 证据(README 行号)
 
-> L7: GXWorks Agent is an engineering toolkit for Mitsubishi PLCs. Connect your own model over MCP, or use the bundled Web
-> L17: |`GXWorks-Agent-MCP-windows-x64.zip`|Connecting MCP clients such as Codex, Claude Desktop, or DeepSeek Harness|`gxw
-> L44: Launch `GXWorks-Agent-Launcher.exe` from the Full package and select a port. Configure a model under **Settings → M
+> L7: **Open-source AI engineering toolchain and MCP server for Mitsubishi MELSEC PLC programming, troubleshooting, and au
+> L9: GXWorks Agent brings AI-assisted PLC programming and local engineering verification to native **GX Works2** (`.gxw`)
 
 ## 星数曲线
 
@@ -56,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-27 · 置信度 low · 依据 README sha `1ba3c100ace0` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-30 · 置信度 high · 依据 README sha `a45477f2c5ee` · [字段定义](../../DATASET.md)*

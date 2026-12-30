@@ -1,10 +1,10 @@
 # KaiWU5/Awesome-AI4AI
 
-⭐ 225 · Python · MIT · 推送 2026-12-28 · [GitHub](https://github.com/KaiWU5/Awesome-AI4AI) · [官网](https://kaiwu5.github.io/Awesome-AI4AI/) · 个人维护
+⭐ 225 · Python · MIT · 推送 2026-12-28 · [GitHub](https://github.com/KaiWU5/Awesome-AI4AI) · [官网](https://kaiwu5.github.io/Awesome-AI4AI/) · 组织维护
 
-**AI4AI（AI 改进 AI）方向论文与基准策展清单，每周更新**
+**面向 AI 研究者与构建者的自主 agent 论文每周策展清单（3262 篇）**
 
-围绕 AI-for-AI 主题的 awesome 清单：收录 3,233 篇论文，按 Benchmarks、Harness Design、Model Design 三类组织（源自 223 篇论文的综述），目录列表置于 catalog/ 目录。附配套综述（定义、可靠地平线、开放问题）、每周来源核验的新闻精选（近 30 天）、以及基于 Semantic Scholar/OpenAlex 引文与 GitHub stars 的动态排名。面向研究者与 agent 构建者，README 未提供安装或运行命令。
+一个每周更新的论文策展仓库，围绕自主长时程 AI agent 的 Benchmarks、Harness Design 与 Model Design 三个方向组织 3262 篇论文，完整列表放在 catalog/ 目录。配套一篇 223 篇论文的综述、按引用量与 GitHub star 的实时排名（基于 Semantic Scholar 与 OpenAlex，标注快照日期与核验状态）、每周新闻精选（仅引用一手来源）。README 明确说明排名是发现辅助而非质量评分，集合间有重叠，部分记录缺少已核验引用数。
 
 ## 筛选速览
 
@@ -20,25 +20,25 @@
 
 ## 能力要点
 
-- 3,233 篇策展论文，覆盖 Benchmarks/Harness/Model Design 三类
-- 基于 Semantic Scholar 与 OpenAlex 的标题核验引文排名与 GitHub stars 排名
-- 每周一更新的来源核验新闻精选与新增条目
-- 配套 AI4AI 综述：定义、可靠地平线与开放问题
+- 3262 篇论文按 Benchmarks/Harness/Model Design 三类组织，完整列表在 catalog/
+- 基于 Semantic Scholar 与 OpenAlex 的引用与 star 实时排名，每周刷新
+- 每周新闻精选仅引用一手来源并注明快照日期与核验缺口
+- 配套 AI4AI 综述（223 篇、23 作者、7 机构）与项目站点
 
 ## 适用场景
 
-- 调研长时程 agent 与自动化 AI 研究方向的文献
-- 为 agent 评测查找相关基准与 harness 研究线索
-- 每周跟进 AI4AI 领域的新论文与模型发布
+- 做 agent 基准评测时快速找到相关 benchmark 论文
+- 每周跟进 AI4AI 方向的新论文与新发布
+- 按引用趋势了解自主 agent 研究的活跃项目
 
 ## 场景标签
 
-`精选清单` `科研工具` · 领域:学习与行业
+`精选清单` `模型评测` `科研工具` · 领域:评测与运维
 
 ## 证据(README 行号)
 
-> L12:  Top AI-for-AI papers, open-source harnesses, and weekly news — curated for builders and researchers. Stay tuned 🔥
-> L14:  Living catalog: 3233 papers · 1357 benchmarks · 1897 harness studies · 870 model studies Collections overlap. The 
+> L14:  Living catalog: 3262 papers · 1367 benchmarks · 1918 harness studies · 877 model studies Collections overlap. The 
+> L32:  From long-horizon agents to recursive self-improvement across Benchmarks, Harness Design, and Model Design.
 > L41: 4. **Browse the collections →** — Benchmarks, Harness Design, and Model Design, with high-signal previews on this p
 
 ## 星数曲线
@@ -55,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-25 · 置信度 high · 依据 README sha `da7c25b0828e` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-30 · 置信度 high · 依据 README sha `4306c28a3da3` · [字段定义](../../DATASET.md)*

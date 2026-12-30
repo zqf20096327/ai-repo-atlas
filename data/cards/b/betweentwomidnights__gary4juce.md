@@ -2,9 +2,9 @@
 
 ⭐ 151 · C++ · AGPL-3.0 · 推送 2026-12-29 · [GitHub](https://github.com/betweentwomidnights/gary4juce) · [官网](https://thecollabagepatch.com) · 个人维护
 
-**把九个 AI 音乐模型嵌入 DAW 的 VST3/AU 插件**
+**把九个 AI 音乐模型装进 DAW 的 VST3/AU 插件**
 
-基于 JUCE 的音频插件与独立应用，将 YuE2、stable-audio-3、musicgen、stable-audio-open-small、foundation-1、ace-step、ACE Music、melodyflow、magenta-realtime 等九个 AI 音乐模型接入 Ableton、FL Studio、Reaper 等 DAW，提供文本生成音乐、音频续写/变换、BPM/调性感知循环生成、乐谱转 MIDI 拖放等功能，另含基于 stems.cpp 的本地人声/伴奏分离。后端可选远程服务或通过 gary4local 本地运行（Windows/Linux 用 CUDA/Vulkan，macOS 用 Metal）。提供 Windows/macOS/Linux 安装包，Linux 为预览版，LMMS 兼容尚未可用。
+基于 JUCE 的 VST3/AU 音频插件（另有 standalone 版本），让音乐人在 Ableton、FL Studio、Reaper 等 DAW 内直接调用九个 AI 音乐模型：YuE2 歌曲生成与 MIDI 乐谱、stable-audio-3 文本到音频、musicgen 续写、stable-audio-open-small 循环、foundation-1 节拍调性感知循环、ace-step 分轨、ACE Music、melodyflow 音频变换、magenta-realtime 伴奏，并内置基于 stems.cpp 的本地分轨分离。推理经远程自托管后端或本机 gary4local 完成，本地运行需 GPU。Windows/Linux/macOS 提供安装包，MRT1 后端可用 Docker 部署。
 
 ## 筛选速览
 
@@ -20,27 +20,27 @@
 
 ## 能力要点
 
-- 九个 AI 音乐模型直接在 DAW 内调用，含歌词歌曲生成与多语言支持
-- 生成结果附乐谱，可编辑、转调、变速并拖入 DAW 作为 MIDI
-- 内置 stems.cpp 分离器，本机拆分音频为 stems
-- 本地后端 gary4local 支持 CUDA/Vulkan/Metal，可跨机部署并经 Tailscale/SSH 桥接
+- 九个 AI 音乐模型以 VST3/AU 插件形式嵌入 DAW 会话
+- 内置基于 stems.cpp 的本地分轨分离器
+- 生成结果可导出为 MIDI 乐谱并拖入 DAW 编辑
+- 支持远程后端与本地 gary4local 两种推理方式（CUDA/Vulkan/Metal）
 
 ## 适用场景
 
-- 在 Ableton 等宿主里按工程 BPM/调性直接生成循环与伴奏
-- 录制一段音频后让模型续写、变风格或做 cover/remix
-- 把生成结果转成 MIDI 乐谱继续编辑编曲
-- 本机或局域网内另一台 GPU 机器上运行模型后端
+- 在 Ableton/FL Studio 会话中直接生成、续写与变换音频
+- 把 AI 生成结果作为 MIDI 乐谱拖入工程继续编曲
+- 用分轨分离器在本机把录音拆成分轨
+- 按 DAW 的 BPM 和调性生成对齐的循环段落
 
 ## 场景标签
 
- · 领域:音乐制作/AI 音频工具
+ · 领域:音乐/音频制作
 
 ## 证据(README 行号)
 
-> L5: a VST3/AU plugin for musicians who want AI to meet them where they actually
 > L44: gary4juce now gives you **nine AI music models** directly in your DAW:
-> L169: - **localhost** - your machine, requires GPU, full control
+> L164: - **remote backend** - self-hosted on a DGX Spark, free for now, limited to the models I have loaded
+> L171: Use gary4local for localhost. it's one app on windows, macOS (Apple
 
 ## 星数曲线
 
@@ -56,4 +56,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-24 · 置信度 high · 依据 README sha `85806656be44` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-30 · 置信度 mid · 依据 README sha `fa96e3125c82` · [字段定义](../../DATASET.md)*

@@ -2,15 +2,15 @@
 
 ⭐ 70 · Rust · Apache-2.0 · 推送 2026-12-29 · [GitHub](https://github.com/SandeepAi369/SearchWala) · [官网](https://sandeepai369.github.io/SearchWala/) · 个人维护
 
-**个人本地元搜索与引用式 AI 问答工具，可作 MCP 服务器**
+**本地运行的元搜索工具：聚合 19 个引擎并给出带引用的回答**
 
-单一 Rust 二进制，本地运行元搜索：并行查询 19 个引擎，按多索引共识对结果排序，读取整页并生成带可点击引用的 AI 回答，也可不接 LLM 直接输出来源引文。同一二进制内置零依赖 MCP 服务器，提供 search_web 等四个只读工具供 AI agent 调用。无账号、无遥测、无需搜索 API key，默认仅监听 127.0.0.1。支持 Homebrew、cargo、Docker 等多种安装方式。
+单个 Rust 二进制，提供网页 UI、CLI 与 MCP 服务器三种使用方式。搜索时并行查询 19 个引擎，按多个独立索引的一致性对结果排序，抓取整页内容后生成带可点击引用的回答；无 LLM 时仍返回排序来源与逐字摘录。支持 OpenAI、Anthropic、Gemini、Groq、DeepSeek、Ollama 等 OpenAI 兼容提供商。默认仅监听 127.0.0.1，无账号与遥测，通过 Homebrew、cargo、预编译二进制、源码构建或 Docker 安装。
 
 ## 筛选速览
 
 | 维度 | 判定 | 备注 |
 |---|---|---|
-| AI 角色 | `ai-enhanced` | 去掉 AI 部分产品仍成立 |
+| AI 角色 | `ai-native` | 本体是模型或模型工具 |
 | 许可风险 | `permissive` | Apache-2.0 |
 | 部署形态 | `self-host` | docker 或自建部署 |
 | 模型依赖 | local-ok | 支持本地模型 |
@@ -20,27 +20,26 @@
 
 ## 能力要点
 
-- 19 引擎并行搜索，按独立索引共识排序结果
-- 每个 [n] 引用链接到模型实际读取的原文文本
-- 同一二进制内置零依赖 stdio/HTTP MCP 服务器
-- 无需 LLM 仍可输出逐字引用的快速回答
+- 19 引擎并行元搜索，按独立索引共识排序
+- 回答中的每个引用链接到模型实际读取的原文片段
+- 同一二进制内置零依赖 stdio MCP 服务器，提供 4 个只读工具
+- 五种模式从 Fast（2–4 秒）到 Deep Research（约 150 页）
 
 ## 适用场景
 
-- 本地私人元搜索，获取带引用的答案
-- 给 Claude、Cursor 等 agent 提供搜索工具
-- 以 SearXNG 替代方式接入 Open WebUI 或 LibreChat
-- 无 LLM 场景下获取排序来源与逐字引文
+- 在本地隐私环境下做带引用来源的问答搜索
+- 为 Claude、Cursor、VS Code 等 AI 客户端提供搜索与网页提取工具
+- 作为 SearXNG 替代接入 Open WebUI 或 LibreChat
 
 ## 场景标签
 
-`网页抓取` · 领域:效率与自动化
+`RAG` `语义搜索` · 领域:知识与检索
 
 ## 证据(README 行号)
 
-> L3: ### A private meta-search, web scraper, and MCP server — in one Rust binary
 > L5: Ask a question or connect an AI agent. SearchWala searches 19 engines at once,
 > L34: - **Built for AI agents.** The same binary is an MCP server for Claude, Cursor,
+> L111: **Add an AI model (optional):** Settings → choose a provider → paste a key →
 
 ## 星数曲线
 
@@ -56,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-27 · 置信度 high · 依据 README sha `aa0e6789064b` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-30 · 置信度 high · 依据 README sha `f4341b18b7da` · [字段定义](../../DATASET.md)*

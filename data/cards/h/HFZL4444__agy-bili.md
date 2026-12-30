@@ -1,10 +1,10 @@
 # HFZL4444/agy-bili
 
-⭐ 91 · Python · MIT · 推送 2026-12-29 · [GitHub](https://github.com/HFZL4444/agy-bili) · [官网](https://glama.ai/mcp/servers/HFZL4444/agy-bili) · 个人维护 · 中文 README
+⭐ 91 · Python · MIT · 推送 2026-12-29 · [GitHub](https://github.com/HFZL4444/agy-bili) · [官网](https://glama.ai/mcp/servers/HFZL4444/agy-bili) · 个人维护
 
-**给 AI 编码代理读取 B 站视频字幕/评论的 MCP 服务器**
+**给 AI agent 读 B 站视频的 MCP 服务器与插件**
 
-以 Python 实现的 Bilibili 只读读取插件与 MCP 服务器，面向 Google Antigravity、Claude Code、Codex 等 MCP 客户端。采用 Transcript-First 架构：解析视频链接并返回官方 AI 大纲、章节与 CC/AI 字幕（游标分页、关键词检索），读取热门/最新评论、弹幕、搜索与历史/收藏列表，并按需用 FFmpeg 生成关键帧拼图、音频或短片段。支持本地扫码登录与 cookie 自动轮换，直连 B 站接口并默认剥离代理环境变量以规避 -352/-412 限流。需 Python 3.10+，FFmpeg 为可选依赖。
+为 Google Antigravity、Claude Code、Codex 等 MCP 客户端提供 Bilibili 只读读取能力：扫码登录并自动轮换 cookie，提取官方 AI 摘要、光标分页字幕、评论、弹幕、动态与专栏文章；支持多 P 课程/合集的跨分 P 字幕搜索与 Obsidian 批量导出，可按需用 FFmpeg 生成幻灯片拼图、关键帧、音频与片段，可选本地 faster-whisper/whisper-cli 转录；内置 SQLite FTS5 离线知识库。需 Python 3.10+，FFmpeg 为可选依赖，仅访问公开端点、限个人学习研究用途。
 
 ## 筛选速览
 
@@ -20,27 +20,27 @@
 
 ## 能力要点
 
-- MCP 工具集：字幕提取、评论雷达、弹幕、搜索、媒体抓帧等 8 个工具
-- 扫码登录一次，本地保存凭据并在过期前自动轮换
-- 弹幕密度峰值/均匀网格两种 6 帧拼图生成方式
-- 默认剥离代理环境变量，规避海外 IP 限流
+- 持久化扫码登录与 cookie 自动轮换刷新
+- 官方 AI 摘要、光标分页字幕、热门/最新评论雷达
+- FFmpeg 按需生成拼图/关键帧/音频/片段，可选本地 ASR 转录
+- SQLite FTS5 离线知识库与 Obsidian/Anki 导出
 
 ## 适用场景
 
-- 让 AI 代理总结我刚才在 B 站看的视频
-- 抓取教程视频的真实评论反馈（如失效提醒）
-- 用一张拼图让代理快速浏览整个视频内容
-- 导出带字幕与 AI 摘要的 Obsidian 笔记
+- 让编码 agent 总结 B 站教程视频的字幕与评论
+- 把多 P 课程批量导出为 Obsidian 笔记与 Anki 卡片
+- 在海外代理环境下避免 B 站风控限流地读取内容
+- 为看过的视频建立本地全文检索知识库
 
 ## 场景标签
 
-`网页抓取` · 领域:效率与自动化
+`知识库管理` · 领域:知识与检索
 
 ## 证据(README 行号)
 
 > L3: **100% Read-Only, Transcript-First Bilibili Reader Plugin & MCP Server for Google Antigravity, Claude Code, and Code
-> L15: `agy-bili` solves all three with a **Transcript First, On-Demand Vision** architecture inspired by `dsh-bilibili`, 
-> L71: ## Using with Any Standard MCP Client (Claude Code / Codex / Cursor)
+> L20: `agy-bili` solves all three with a **Transcript First, On-Demand Vision** architecture inspired by `dsh-bilibili`, 
+> L84: ## Using with Any Standard MCP Client (Claude Code / Codex / Cursor / Windsurf)
 
 ## 星数曲线
 
@@ -56,4 +56,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-27 · 置信度 high · 依据 README sha `11bdbc3adf3e` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-30 · 置信度 high · 依据 README sha `c63b672a0eda` · [字段定义](../../DATASET.md)*

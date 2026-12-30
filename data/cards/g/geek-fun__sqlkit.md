@@ -1,10 +1,10 @@
 # geek-fun/sqlkit
 
-⭐ 221 · TypeScript · Apache-2.0 · 推送 2026-12-29 · [GitHub](https://github.com/geek-fun/sqlkit) · [官网](https://www.geekfun.club/products/sqlkit/) · 组织维护 · 中文 README
+⭐ 221 · TypeScript · Apache-2.0 · 推送 2026-12-29 · [GitHub](https://github.com/geek-fun/sqlkit) · [官网](https://www.geekfun.club/products/sqlkit/) · 组织维护
 
-**支持 70+ 数据库的桌面 SQL 客户端，内置 AI 助手与 MCP**
+**面向开发者的跨平台桌面 SQL 客户端，内置 AI 助手与 MCP 服务器**
 
-GEEKFUN 开源的跨平台桌面 SQL 客户端，基于 Rust 与 Tauri v2，提供 SQL 编辑器（Monaco）、模式浏览、查询历史、结果导出、跨引擎数据迁移与 SSH 加密连接，支持 68 种连接配置。AI 部分：自然语言生成/优化 SQL 的 Agent 助手（自带 LLM key）、MCP server 可被 Claude Code/Cursor 等 agent 调用。社区版免费，AI Agent、MCP、ER 图等高级功能需付费订阅。
+GEEKFUN 开源的桌面数据库客户端，支持 68 种连接配置，覆盖 PostgreSQL、MySQL、Oracle、SQL Server、SQLite、ClickHouse、DuckDB 等数据库，提供表浏览、查询计划查看、结果导出、跨引擎数据迁移与 SSH 隧道等功能。基于 Rust 与 Tauri v2，内置驱动无需 Java，JDBC 配置可按需安装 Java 运行时与驱动。AI 部分：自然语言生成 SQL、慢查询优化、错误修复，支持 OpenAI/Anthropic/DeepSeek/Ollama 自带密钥；MCP 桥接可将连接暴露给 Codex、Claude Code 等代理。高级功能（AI、MCP、ER 图等）需付费订阅。
 
 ## 筛选速览
 
@@ -20,17 +20,17 @@ GEEKFUN 开源的跨平台桌面 SQL 客户端，基于 Rust 与 Tauri v2，提�
 
 ## 能力要点
 
-- 68 种连接配置，原生驱动免 Java，JDBC 桥按需安装驱动
-- 自然语言生成 SQL、优化慢查询、自动修复 SQL 错误
-- MCP 桥支持细粒度权限（No access/Read/Full 等）与 AST 查询分类
-- 本地 HTTP 桥（127.0.0.1），凭据存于 OS keychain
+- 68 种数据库连接配置，Rust 原生驱动加 JDBC/HTTP 桥接分层支持
+- AI 查询生成、SQL 优化与错误修复，支持 OpenAI、Anthropic、DeepSeek、Ollama 自带密钥
+- MCP 服务器通过本地 HTTP 桥接（127.0.0.1）向 AI 代理暴露连接，带分级权限与 AST 查询分类
+- Monaco 编辑器、SSH 隧道、OS 钥匙链加密存储、跨引擎数据传输
 
 ## 适用场景
 
-- 在一个桌面应用中管理多种 SQL/NoSQL 数据库连接
-- 用自然语言描述需求生成并优化 SQL 查询
-- 让 Claude Code/Cursor 等 agent 通过 MCP 查询数据库
-- 跨数据库引擎迁移数据无需中间文件
+- 用统一 GUI 管理多种数据库的连接、表结构与查询
+- 用自然语言生成并优化 SQL，自动修复查询错误
+- 通过 MCP 让 Codex、Claude Code、Cursor 等 AI 代理访问受控的数据库连接
+- 在 PostgreSQL、ClickHouse、MySQL 等引擎间做免中间文件的批量数据迁移
 
 ## 场景标签
 
@@ -40,7 +40,7 @@ GEEKFUN 开源的跨平台桌面 SQL 客户端，基于 Rust 与 Tauri v2，提�
 
 > L3: **SqlKit is GEEKFUN’s open-source desktop SQL client for macOS, Windows and Linux.** Browse tables, inspect query pl
 > L54: Describe what you need in natural language — the agent reads your schema, writes queries, optimizes slow SQL, expla
-> L63: SqlKit uses Rust and Tauri v2. The built-in PostgreSQL, MySQL, SQL Server and SQLite drivers run without Java. JDBC
+> L239: Yes — the **Community edition** is free and open source under the Apache 2.0 license. Connections, SQL editing, sc
 
 ## 星数曲线
 
@@ -56,4 +56,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-18 · 置信度 high · 依据 README sha `f935027a586a` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-30 · 置信度 mid · 依据 README sha `112b3bfbdfe0` · [字段定义](../../DATASET.md)*

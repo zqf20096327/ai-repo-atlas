@@ -1,10 +1,10 @@
 # felladrin/awesome-ai-web-search
 
-⭐ 1,565 · HTML · CC0-1.0 · 推送 2026-12-28 · [GitHub](https://github.com/felladrin/awesome-ai-web-search) · [官网](https://hf.co/spaces/felladrin/awesome-ai-web-search) · 个人维护
+⭐ 1,565 · HTML · CC0-1.0 · 推送 2026-12-28 · [GitHub](https://github.com/felladrin/awesome-ai-web-search) · [官网](https://hf.co/spaces/felladrin/awesome-ai-web-search) · 个人维护 · 中文 README
 
-**AI 网页搜索软件策展清单：收录开源与闭源产品及 Agent 搜索 API**
+**AI 网页搜索软件的策展清单（开源/闭源/Agent 搜索 API）**
 
-以时间线形式组织的 AI 网页搜索软件清单，聚焦 LLM 与网页搜索的结合。分三个板块：开源软件（含 Khoj、Open WebUI、Perplexica、Morphic 等，附 Demo/截图/视频预览链接）、闭源产品（Perplexity、Gemini 等）、以及供 Agent 接入的网页搜索 API（SERP API、元搜索、抓取+搜索等类型）。清单托管于 Hugging Face Spaces。仅提供条目列表与分类，不含安装或运行说明。
+按时间线组织的 AI 网页搜索软件清单，聚焦 LLM 与网页搜索的结合。分三部分：开源软件（Khoj、Perplexica、Morphic 等）、闭源产品（Perplexity、ChatGPT Search 等）、可接入自有 AI Agent 的网页搜索 API/构建块（SerpApi、Tavily、Exa 等），并说明领域专用搜索 API 不在收录范围。条目附 Demo/截图/主页链接，托管于 Hugging Face Space。
 
 ## 筛选速览
 
@@ -20,16 +20,16 @@
 
 ## 能力要点
 
-- 按时间线整理开源与闭源 AI 网页搜索软件
-- 收录可接入 Agent 的网页搜索 API 并注明类型（SERP/元搜索/抓取）
-- 开源条目附 Demo、截图或视频预览链接
-- 聚焦 LLM 摘要问答、函数调用搜索、Agent 深度研究三类用例
+- 按时间线整理的开源与闭源 AI 搜索软件清单
+- 收录 LLM 摘要搜索、function calling 聊天搜索、Agent 报告生成三类用例
+- 单独整理可接入 Agent 的网页搜索 API（含 MCP 服务器说明）
+- 托管于 Hugging Face Space 提供在线浏览
 
 ## 适用场景
 
-- 为搭建 AI 搜索应用选型时浏览可用的开源方案
-- 为自建 Agent 寻找可接入的网页搜索 API
-- 了解 AI 网页搜索产品的发展脉络
+- 为 AI 搜索类项目调研选型找参考清单
+- 为自己的 AI Agent 挑选可接入的网页搜索 API
+- 了解 LLM+搜索方向软件的时间演进
 
 ## 场景标签
 
@@ -38,8 +38,8 @@
 ## 证据(README 行号)
 
 > L3: A curated list of AI-powered web search software, focusing on the intersection of Large Language Models (LLMs) and w
-> L11: ## Open Source
-> L149: ## Tools for AI Agents
+> L5: The list is organized as a timeline, containing software that support the following use cases:
+> L151: Web-search APIs you can wire into your own AI agents by pointing the agent at the API docs, or via an MCP server w
 
 ## 星数曲线
 
@@ -55,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-27 · 置信度 high · 依据 README sha `2400cfc88a95` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-30 · 置信度 high · 依据 README sha `e972a8d7d475` · [字段定义](../../DATASET.md)*

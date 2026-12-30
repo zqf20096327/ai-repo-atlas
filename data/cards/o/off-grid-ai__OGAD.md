@@ -2,9 +2,9 @@
 
 ⭐ 229 · TypeScript · AGPL-3.0 · 推送 2026-12-29 · [GitHub](https://github.com/off-grid-ai/OGAD) · [官网](getoffgridai.co/pro) · 个人维护
 
-**本地运行的开源 AI 助手应用：聊天/图像/语音全在设备上**
+**macOS/Windows/Linux 本地运行的私人 AI 助手，无云无账号**
 
-面向 macOS/Windows/Linux 桌面用户的本地优先 AI 应用，包含三部分： studio（文本+视觉聊天、图像生成、语音输入输出、artifacts 画布、带引用的 RAG 项目、MCP 连接器）、本地 OpenAI 兼容 API 网关（127.0.0.1:7878，支持 chat/images/audio/embeddings，可 headless 运行）、以及付费的 Pro 层（屏幕 OCR 记忆、本地会议转录、听写、剪贴板历史、审批式动作）。推理通过捆绑的 llama.cpp/whisper.cpp 等在本地硬件运行，数据不离开设备。
+本地优先的桌面 AI 运行时与工作室，内置模型目录（支持任意 GGUF），推理全部在本机经自研引擎 OGAI-E 完成（聚合 llama.cpp、stable-diffusion.cpp、whisper.cpp、sherpa-onnx、Kokoro）。应用含三部分：聊天/图像生成/语音/RAG 项目的 studio、本地 OpenAI 兼容 API 网关（127.0.0.1:7878，可 headless 运行），以及付费 Pro 的屏幕感知、记忆、复盘与经审批执行层。Pro 为闭源私有包，需购买许可激活，一许可覆盖 5 台设备。
 
 ## 筛选速览
 
@@ -20,27 +20,26 @@
 
 ## 能力要点
 
-- 单 app 提供聊天/图像生成/语音输入输出/RAG 项目/MCP 工具调用
-- 本地 OpenAI 兼容网关可 headless 运行，支持 HTTP 管理模型
-- 从内置目录或 Hugging Face 拉取 GGUF 模型，推理捆绑 llama.cpp 等完成
-- Pro 层提供屏幕记忆、本地会议转录与审批式动作队列
+- 本地 OpenAI 兼容网关，覆盖 chat/图像/语音/embeddings 端点，支持 headless 运行
+- OGAI-E 引擎（MIT）聚合 llama.cpp/stable-diffusion.cpp/whisper.cpp/sherpa-onnx/Kokoro
+- Pro 层：屏幕 OCR→本地蒸馏记忆、本地转写会议与听写、审批队列执行
+- MCP 连接器可在聊天中调用，含预设目录
 
 ## 适用场景
 
-- 在无网络/无云依赖的环境下使用本地模型聊天和生成图像
-- 用本地 API 网关把开源模型接入自己的应用
-- 在文档上做带出处的本地 RAG 问答
-- 本地转录会议与语音听写
+- 在无网络/无云环境下本地使用文本、视觉、图像、语音模型
+- 给本机或局域网内其他应用提供 OpenAI 兼容的本地模型 API
+- 把日常屏幕活动转为可检索的本地记忆与会议纪要
 
 ## 场景标签
 
-`AI 助手` `图像生成` `RAG` `模型网关` · 领域:Agent 开发
+`AI 助手` `模型网关` `图像生成` `RAG` · 领域:Agent 开发
 
 ## 证据(README 行号)
 
 > L36: Off Grid AI is a **local-first AI runtime** for your desktop. Download open models from the
-> L45: 1. **A studio** — chat (text + vision + reasoning), on-device image generation, voice
-> L48: 2. **A gateway** — one local OpenAI-compatible API (`http://127.0.0.1:7878/v1`, no key)
+> L49: 1. **A studio** — chat (text + vision + reasoning), on-device image generation, voice
+> L52: 2. **A gateway** — one local OpenAI-compatible API (`http://127.0.0.1:7878/v1`, no key)
 
 ## 星数曲线
 
@@ -56,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-05 · 置信度 high · 依据 README sha `17b0b35a0ea3` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-30 · 置信度 high · 依据 README sha `3f72ff3ceb18` · [字段定义](../../DATASET.md)*
